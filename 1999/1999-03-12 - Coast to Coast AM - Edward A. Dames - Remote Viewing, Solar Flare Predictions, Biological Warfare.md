@@ -365,10 +365,10 @@ And electronic equipment generally. Would electronic equipment on Earth conceiva
 I'm not sure yet. I am not sure. I would be speculating. So we'll turn our attention toward that, looking at the series of impacts, the series of solar events, how much damage they will do, and where they will do the damage.
 
 [00:32:48] Art Bell:  
-Ed, may I tell you something that happened yesterday that I need to follow up with on my audience with my audience anyway? Yesterday, I received a fax from a first officer of an aircraft flying, I forget from one point toward Minneapolis, and he said, "You know, Art, when we got at altitude, I have never seen a display of northern lights the likes of the one I'm see I've seen tonight. This was last night." And he said, "My skin began to prickle. I began to feel some sort of strange sensation, as though we were being cooked in an oven." And I wasn't the only one. My pilot felt exactly the same thing. Today, I got a whole variety of faxes from other pilots who had been in the air, and they said, "You know what? I wouldn't have said anything because somebody would have thought I was crazy." But I experienced exactly the same thing that that first wrote to you about major airline. What do you suppose could be going on? Now we were having an intense geomagnetic storm at the time. We're having a lot of them. But what could they be observing, Ed? Any thoughts?
+Ed, may I tell you something that happened yesterday that I need to follow up with on my audience with my audience anyway? Yesterday, I received a fax from a first officer of an aircraft flying, I forget from one point toward Minneapolis, and he said, "You know, Art, when we got at altitude, I have never seen a display of northern lights the likes of the one I'm see I've seen tonight. This was last night." And he said, "My skin began to prickle. I began to feel some sort of strange sensation, as though we were being cooked in an oven." And I wasn't the only one. My pilot felt exactly the same thing. Today, I got a whole variety of faxes from other pilots who had been in the air, and they said, "You know what? I wouldn't have said anything because somebody would have thought I was crazy." But I experienced exactly the same thing that that first officer wrote to you about. Major airline. What do you suppose could be going on? Now we were having an intense geomagnetic storm at the time. We're having a lot of them. But what could they be observing, Ed? Any thoughts?
 
 [00:34:03] Edward A. Dames:  
-It's just an increased solar cycle, but this one is far more. It's deadly. The other solar cycles that we have had in the past in recorded history, you know, were big, but this one is going to be deadly.
+Yeah, it's just an increased solar cycle, but this one is far more. It's deadly. The other solar cycles that we have had in the past in recorded history, you know, were big, but this one is going to be deadly.
 
 [00:34:16] Art Bell:  
 This was radiation. It had to be radiation because it was at night, and they were saying they felt like they were out in the middle of a Florida sunshine day, getting irradiated by the sun. You know how your skin feels when you're getting irradiated, that's the way they felt. Except, it was nighttime.
@@ -914,7 +914,16 @@ Yeah, I saw it. I saw it on CNN back during the Iraq War. They were showing what
 Well, more than that, they had actual filters in their home and many of their homes were sealed.
 
 [01:07:12] Art Bell:  
-All right, hold on. We'll take a break here, Ed. We will be right back. I think, and we'll try and give you as many specifics of this Armageddon. Armageddon. Gee, that is just about where they said it would all begin, or the beginning of the end would begin. We'll back. Once again, here is Major Ed Dames. Ed, all right. We're talking about Jerusalem. We're talking about a place in Iraq called Mosul, where they have apparently put a whole lot of anthrax together. And you said their method of targeting Jerusalem is insidious.
+All right, hold on. We'll take a break here, Ed. We will be right back. I think, and we'll try and give you as many specifics of this Armageddon. Armageddon. Gee, that is just about where they said it would all begin, or the beginning of the end would begin. We'll be right back.
+
+[01:07:40] Art Bell:  
+Once again, here is Major Ed Dames. Ed?
+
+[01:07:44] Edward A. Dames:  
+Art.
+
+[01:07:44] Art Bell:  
+We're talking about Jerusalem. We're talking about a place in Iraq called Mosul, where they have apparently put a whole lot of anthrax together. And you said their method of targeting Jerusalem is insidious.
 
 [01:08:02] Edward A. Dames:  
 It's well. Once again, this was part of this was the critical element and the key, the core strategy in a larger plan. One of the small one of the supporting attacks was the what I reported on your last show. This three-man assassination team that would assassinate a key Israeli cleric or official.
@@ -1615,8 +1624,14 @@ I've changed the way it's affected me over the years, but I still feel, even tho
 [01:52:34] Art Bell:  
 Oh, I know.
 
+[01:52:35] Edward A. Dames:  
+But-
+
+[01:52:36] Art Bell:  
+Mm-hmm.
+
 [01:52:36] Edward A. Dames:  
-But I still feel I feel sad. I feel happy for myself, but I feel very guilty. The same way that I am on a personal level, the same way I did when all my friends were killed in Vietnam. I felt guilty because I was still alive. That's the way. That's similar to the feeling that I have now. That really hits hard. That hey, I have this wonderful tool. I'm a professional. I can see what's coming down. I can get out of the way. But all of these other people don't have these expertise. And some of these people are the ones that kept me alive. The doctors that repaired my bones when they were broken. That dentist who fixed my teeth. The guy who fixed my car so I could get to work. All those, all those poor guys are out there, and they're not where I am. And so that's what I mean about that feeling. That's the way it makes me feel, Art.
+But I still feel, I feel sad. I feel happy for myself, but I feel very guilty. The same way that I am on a personal level, the same way I did when all my friends were killed in Vietnam. I felt guilty because I was still alive. That's the way. That's similar to the feeling that I have now. That really hits hard. That hey, I have this wonderful tool. I'm a professional. I can see what's coming down. I can get out of the way. But all of these other people don't have these expertise. And some of these people are the ones that kept me alive. The doctors that repaired my bones when they were broken. That dentist who fixed my teeth. The guy who fixed my car so I could get to work. All those, all those poor guys are out there, and they're not where I am. And so that's what I mean about that feeling. That's the way it makes me feel, Art.
 
 [01:53:24] Art Bell:  
 All right.
@@ -1741,13 +1756,16 @@ Well, no, wait a minute. Slow up for a second. What does all this have to do wit
 [01:56:04] Caller 4 (Patrick):  
 Well, the primary allegation in Alex Constantine's book, Virtual Government, is that Major Dames and PSI TECH are essentially a front for illegal mind control experimentation, non-lethal weaponry, and electronic harassment.
 
-[01:56:19] Art Bell:  
+[01:56:18] Art Bell:  
 Oh Ed, have you been doing that? Have you been doing that, Ed?
 
-[01:56:21] Edward A. Dames:  
-Sir, see, I don't think so.
+[01:56:21] Caller 4 (Patrick):  
+Sir?
 
-[01:56:24] Caller 4 (Patrick):  
+[01:56:21] Edward A. Dames:  
+See, um, I don't think so.
+
+[01:56:25] Caller 4 (Patrick):  
 I have a few. I have a few other things I'd like to mention.
 
 [01:56:29] Art Bell:  
@@ -1763,7 +1781,7 @@ Barbara Honegger, sir, sir, sir, sir. Send me some phone numbers.
 I, sir, I presented a list of researchers to you in person in October of 1997.
 
 [01:56:57] Art Bell:  
-But I need, right? But I need contact numbers.
+Yeah, but I need- All right, but I need contact numbers.
 
 [01:57:00] Caller 4 (Patrick):  
 I gave you contact information with those names as well.
@@ -1859,10 +1877,16 @@ Yeah, I'm here.
 Okay. Is there anything that we should get on that we that you wanted to get on that we haven't managed to fit into the program?
 
 [02:00:02] Edward A. Dames:  
-I think I should just spend just a moment, just to reiterate some of the details on the Starman and how important this area is. It's not just this area; it's the idea that you can attract these things, these windows, and conduct an exchange. It's very much like a 3D virtual display area. Remember the movie Forbidden Planet, where a creature from the id was all of a sudden illuminated, and you could see its features.
+I think I should just spend just a moment, just to reiterate some of the details on the Starman and how important this area is. It's not just this area; it's the idea that you can attract these things, these windows, and conduct an exchange. It's very much like a 3D virtual display area. Remember the movie Forbidden Planet?
 
-[02:00:31] Art Bell:  
-Oh yes,
+[02:00:27] Art Bell:  
+Sure.
+
+[02:00:27] Edward A. Dames:  
+Where a creature from the id was all of a sudden illuminated, and you could see its features?
+
+[02:00:32] Art Bell:  
+Oh yes.
 
 [02:00:33] Edward A. Dames:  
 Like that, Art. It's just like that. Only these are diaphanous light forms that are projections of something from a parsecs away. Actually, I'm not sure how far away, but we'll find out when they tell us. But it will be a true exchange instead of just us watching some amorphous light flit around the sky.

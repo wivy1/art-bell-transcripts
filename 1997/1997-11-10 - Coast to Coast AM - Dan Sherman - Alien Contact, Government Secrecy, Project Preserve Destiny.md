@@ -2357,13 +2357,31 @@ Anyway, I was picked up by a van and I was transported to this place and we woul
 Did the van have windows or not?
 
 [02:37:33] Dan Sherman:  
-Or initially the van did have windows in the beginning. They changed the van in midstream though, and the second one I had had no windows at all. But the windows that I did have in the first one, they were all blacked out. You couldn't see anywhere. Okay, so you couldn't see out of them at all.
+Or initially the van did have windows in the beginning. They changed the van in midstream though, and the second one I had had no windows at all. But the windows that I did have in the first one, they were all blacked out. You couldn't see anywhere.
+
+[02:37:48] Caller 12 (Dan):  
+Okay, so you were-
+
+[02:37:49] Dan Sherman:  
+I mean, you couldn't see out of them at all.
 
 [02:37:51] Caller 12 (Dan):  
-Okay, so you don't know which way you were going.
+Okay.
+
+[02:37:51] Dan Sherman:  
+So-
+
+[02:37:51] Caller 12 (Dan):  
+Don't know which way you were going, really.
 
 [02:37:53] Dan Sherman:  
-No, I had absolutely no idea, and I tried. I even tried to, you know, because you can sense movement whether you're going right or left and all that. I tried to get a grasp on where we were going, but every single time that we went there, we went a different route. And I know they did this on purpose, but that we went a different route, and it took even different amounts of time. Sometimes it would take. It never took any shorter amount of time than maybe 15 minutes, but sometimes it took up to 45 minutes. So I have absolutely no idea where it was.
+No, I had absolutely no idea, and I tried. I even tried to, you know, because you can sense movement whether you're going
+
+[02:37:59] Caller 12 (Dan):  
+Sure.
+
+[02:37:59] Dan Sherman:  
+Right or left and all that. I tried to get a grasp on where we were going, but every single time that we went there, we went a different route. And I know they did this on purpose, but that we went a different route, and it took even different amounts of time. Sometimes it would take. It never took any shorter amount of time than maybe 15 minutes, but sometimes it took up to 45 minutes. So I have absolutely no idea where it was.
 
 [02:38:27] Caller 12 (Dan):  
 The all right. So let's see here. I've got a lot of notes. I'm calling from Cleveland, by the way.

@@ -377,7 +377,13 @@ We had set up a film camera on this storm. It was a very nice, very tight RFD co
 Right.
 
 [00:52:34] Lan Lamphere:  
-Excuse me. And so we did. You'll have to excuse me. I'm a little sleepy. I have I've had like phone call after this aired.
+Excuse me. And so we did. You'll have to excuse me. I'm a little sleepy. I've had like phone call after phone call after phone call
+
+[00:52:41] Art Bell:  
+Oh, I understand.
+
+[00:52:41] Lan Lamphere:  
+After this aired.
 
 [00:52:42] Art Bell:  
 Sure.
@@ -836,13 +842,19 @@ Well, let's put it this way. And until it's identified,
 I can say it's unidentified.
 
 [01:24:59] Art Bell:  
-Yeah, there you are. All right, Lan, get some sleep and relax, and we'll get back in touch with you and keep track of this story. Absolutely fascinating. Thank you, Lan. Thank you.
+Yeah, there you are. All right, Lan, get some sleep and relax, and we'll get back in touch with you and keep track of this story. Absolutely fascinating.
+
+[01:25:09] Lan Lamphere:  
+Thank you.
+
+[01:25:10] Art Bell:  
+Lan, thank you.
 
 [01:25:11] Lan Lamphere:  
-Okay,
+Okay. Anytime.
 
-[01:25:11] Art Bell:  
-Anytime. Good night.
+[01:25:12] Art Bell:  
+Good night.
 
 [01:25:13] Lan Lamphere:  
 Good night.
@@ -1235,7 +1247,7 @@ And Whitley Strieber is going to be here. I guess you knew that.
 Oh, I know.
 
 [01:56:06] Caller 6 (Glenda):  
-And Moat and Howell.
+Linda Moulton Howe and
 
 [01:56:06] Art Bell:  
 Oh yes.
@@ -1244,7 +1256,13 @@ Oh yes.
 All the big ones. So we're really excited about it. And I really love your show. And congratulations on your award.
 
 [01:56:13] Art Bell:  
-Thank you. Okay. And take care. Yes, it was very. I was very honored to receive that award. Very honored, very nice. And I'm up for another one. This one even bigger. It comes from the National Association of Broadcasters, and it's the Marconi. The Marconi. Marconi is somebody, of course, that I greatly respect. Anyway, so I am particularly interested in the Marconi, and I'm very honored to be in the final five. So, we'll see what happens. That won't be until, or at least we won't know until September. You know how it goes. Voting by program directors and managers and so forth, and then it is tabulated by the accounting firm, the same one that does the Oscars, I suppose. And the results are not known until the NAB conference in New Orleans in September. But we're probably going to go down there for it. And either way, you know, winning or not winning, honestly, and I really do mean this, you know, it's always nice to win, but it's a real honor to be nominated. Frankly, for it, it's very high honor. A National Association of Broadcasters is, as you know, the largest organization representing broadcasters in the country. So there you have it. Back to the lines we go west of the Rockies. You're on the air. Good morning.
+Thank you.
+
+[01:56:13] Caller 6 (Glenda):  
+Okay.
+
+[01:56:14] Art Bell:  
+And take care. Yes, it was very. I was very honored to receive that award. Very honored, very nice. And I'm up for another one. This one even bigger. It comes from the National Association of Broadcasters, and it's the Marconi. The Marconi. Marconi is somebody, of course, that I greatly respect. Anyway, so I am particularly interested in the Marconi, and I'm very honored to be in the final five. So, we'll see what happens. That won't be until, or at least we won't know until September. You know how it goes. Voting by program directors and managers and so forth, and then it is tabulated by the accounting firm, the same one that does the Oscars, I suppose. And the results are not known until the NAB conference in New Orleans in September. But we're probably going to go down there for it. And either way, you know, winning or not winning, honestly, and I really do mean this, you know, it's always nice to win, but it's a real honor to be nominated. Frankly, for it, it's very high honor. A National Association of Broadcasters is, as you know, the largest organization representing broadcasters in the country. So there you have it. Back to the lines we go west of the Rockies. You're on the air. Good morning.
 
 [01:57:52] Caller 7:  
 Hi, Art.
@@ -2309,13 +2327,13 @@ Yeah, from within, like there's a big magnet in there. I was thinking we'd all b
 I'm going to have to give it some thought.
 
 [02:48:37] Caller 21:  
-Me too. You know, I think this. I think this time compression thing is cool because if I'm late for work, I can just say, "Hey, you know, I used to say that. Well, I was abducted by.
+Me too. You know, I think this. I think this time compression thing is cool because if I'm late for work, I can just say, "Hey." You know, I used to say that, "Well, I was abducted by aliens."
 
 [02:48:48] Art Bell:  
-You're going to tell your boss time compression.
+You're going to tell your boss time compression, huh?
 
 [02:48:50] Caller 21:  
-Yeah, it's I accepted by the U.S. military. You know, in fact, the next time that somebody is a wall, I can come back and go, sir, it was time compression.
+Yeah, it's accepted by the U.S. military. You know, in fact, next time that somebody is AWOL, I can come back and go, "Sir, it was time compression."
 
 [02:48:59] Art Bell:  
 Time compression.
@@ -2447,10 +2465,16 @@ Your shelf life is kind of getting up there on yours too.
 I didn't forget her picture though.
 
 [02:51:33] Caller 21:  
-I know you did. I could tell your jaw was like you're tripping.
+I know you did. I could tell your jaw was like, um-
+
+[02:51:36] Art Bell:  
+Which-
+
+[02:51:37] Caller 21:  
+You're tripping over your-
 
 [02:51:37] Art Bell:  
-Did were you able to get it? Were you able to get up on the web and see her photograph?
+Did- Were you able to get it? Were you able to get up on the web and see her photograph?
 
 [02:51:42] Caller 21:  
 I didn't need to get up on the website and see your picture.

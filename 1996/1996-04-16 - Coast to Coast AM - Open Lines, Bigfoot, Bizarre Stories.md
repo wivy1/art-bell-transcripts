@@ -591,7 +591,13 @@ All right.
 And if it's going to be real thick, where he's going to crawl on his belly, his buddies out in the open from 50 yards, they're not going to be able to have that clear of a shot to shoot the you know other female in the head, I believe.
 
 [00:41:06] Art Bell:  
-Well, I don't know how tall the thicket was because the female was very tall, so maybe what yeah. So maybe she stood up above it when she stood up. He said he shot, and she stood up at that point.
+Well, I don't know how tall the thicket was because the female was very tall, so maybe-
+
+[00:41:14] Caller 10:  
+Yeah, that's what you're saying.
+
+[00:41:15] Art Bell:  
+Yeah. So maybe she stood up above it when she stood up. He said he shot, and she stood up at that point.
 
 [00:41:22] Caller 10:  
 Okay, that that could be. We'll give him the benefit of the doubt. I was just. I don't know.
@@ -1478,7 +1484,7 @@ Yeah. I was. I'm going to reserve comment on the Bigfoot thing till I hear a lit
 Sure.
 
 [01:21:15] Caller 20 (Mike):  
-I don't know. Maybe some of your listeners have heard this, but like their bass player after the group broke up, or you know, whatever, was some sort of like a computer wizard, you know, and evidently, just a couple of years ago. I mean, I guess he made a quite a decent amount of money. A couple of years ago, according to this article, he came upon some, worked out some sort of program, on this computer, some sort of big deal. They didn't really explain it too well. I'm hoping maybe somebody out there will know. But evidently, it involved communities faster. This is what it said: faster than light communication, which is pretty bizarre. You know, faster than light. Anything is pretty bizarre. But this, then, evidently now the guy is missing. You know, that was the main crux of the story. Was that he was missing?
+I don't know. Maybe some of your listeners have heard this, but like their bass player after the group broke up, or you know, whatever, was some sort of like a computer wizard, you know, and evidently, just a couple of years ago. I mean, I guess he made a quite a decent amount of money. A couple of years ago, according to this article, he came upon some, worked out some sort of program, on this computer, some sort of big deal. They didn't really explain it too well. I'm hoping maybe somebody out there will know. But evidently, it involved communities faster. This is what it said: faster than light communication, which is pretty bizarre. You know, faster than light. Anything is pretty bizarre. But this, then, evidently now he- the guy is missing. He's the- you know, that was the main crux of the story, was that he was missing.
 
 [01:22:15] Art Bell:  
 Vanished. A victim of his own new calculations, perhaps?
@@ -2250,7 +2256,7 @@ Okay. Well, this just just just quickly though, if he. basically, when you're do
 Well, he said he had a- they had a very very bright light. They were doing professional hunting.
 
 [02:02:35] Caller 33 (Ron):  
-Oh no! But they hit that when they spotted with the headlights.
+Oh no! But they hit that when they spot it with the headlights.
 
 [02:02:39] Art Bell:  
 Well, they spotted it with that big particular bright light they had, is what he said.
@@ -2280,7 +2286,7 @@ Right.
 And it was the whole thing was hairy. Now, and not dressed. I mean, that is not, to a hunter, a human.
 
 [02:03:30] Caller 33 (Ron):  
-No, that's I agree. But at that point, see, I mean, I'm just talking about things going really fast when this happens here. You put this, you see this thing crouch, and obviously you see when you're doing that. Usually the eyes give away the animal first thing. That's what's going to reflect. Okay, they see that they put the light on it, they bring the rifles right up to scope, and probably at that very instant the animal stands up in the scope so they can see it see through the scope, and that's when he said that he had no doubt of what it was.
+No, that's- I think- I agree. But at that point, see, I mean, I'm just talking about things going really fast when this happens here. You put this, you see this thing crouch, and obviously you see when you're doing that. Usually the eyes give away the animal first thing. That's what's going to reflect. Okay, they see that they put the light on it, they bring the rifles right up to scope, and probably at that very instant the animal stands up in the scope so they can see it see through the scope, and that's when he said that he had no doubt of what it was.
 
 [02:04:02] Art Bell:  
 Tell me something.
@@ -2620,7 +2626,13 @@ The one thing he did say they were out there. The reason they were hunting in th
 Yeah,
 
 [02:25:18] Caller 38 (Mark):  
-I guess like you said on the fax, why would anyone be using a 300 Weatherby to begin with when when you're hunting furs? I've done some of that quite a bit, and you got a gun like that, and you lose a lot of accuracy. The recoil on a 300 Weatherby is extremely violent.
+I guess like you said on the fax, why would anyone be using a 300 Weatherby to begin with when you're hunting furs?
+
+[02:25:26] Art Bell:  
+I don't know.
+
+[02:25:26] Caller 38 (Mark):  
+I've done some of that quite a bit, and you got a gun like that, and you lose a lot of accuracy. The recoil on a 300 Weatherby is extremely violent.
 
 [02:25:34] Art Bell:  
 Well, they had a lighter caliber gun as well, didn't they?
@@ -2794,13 +2806,13 @@ Well, freedom of religion, right to privacy. They didn't have any proof that the
 Yes, but they didn't have a look. There were law officers shot.
 
 [02:35:18] Caller 40 (Dee):  
-Yes, but we saw the early, the very first films, Art, and we-
+Yes, but we saw the early, the very first films, Art, and we saw-
 
 [02:35:22] Art Bell:  
-That will be forever, and ever, and ever controversial. Well,
+That will be forever, and ever, and ever controversial.
 
 [02:35:26] Caller 40 (Dee):  
-the very first films that came out, and they were later subdued, was they showed them going climbing up onto the second floor.
+Well, the very first films that came out, and they were later subdued, was they showed them going climbing up onto the second floor.
 
 [02:35:37] Art Bell:  
 Yep.

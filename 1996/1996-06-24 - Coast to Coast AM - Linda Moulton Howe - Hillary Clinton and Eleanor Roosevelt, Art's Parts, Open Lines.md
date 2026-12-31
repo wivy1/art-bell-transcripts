@@ -540,7 +540,7 @@ The you know of the bismuth in there. You know, this company, World's Largest Pr
 Right.
 
 [00:48:05] Unknown Speaker 2 (recording):  
-Now I know they have a million and one alloys that they produce, and maybe they would be the ones to give a call. Maybe they can take a guess as to how someone would have got the slayer magnesium. I'm sorry, bismuth between the magnesium. I don't know.
+Now I know they have a million and one alloys that they produce, and maybe they would be the ones to give a call. Maybe they can take a guess as to how someone would have got this layer magnesium. I'm sorry, bismuth between the magnesium. I don't know.
 
 [00:48:21] Linda Moulton Howe (recording):  
 Okay, now from your standpoint of working with exotic metals, what is the problem with sputtering bismuth on magnesium?
@@ -1768,7 +1768,7 @@ Yeah, exactly. Just somehow mass, massively produced.
 I like it.
 
 [01:37:40] Caller 28 (Jay):  
-And you know, I mean, it could be humans. It could be subplant the rainforest that is so important to them that they would come back in time to get it.
+And you know, I mean, it could be humans. It could be some plant in the rainforest that is so important to them that they would come back in time to get it.
 
 [01:37:50] Art Bell:  
 You know about the population explosion, right?
@@ -3142,7 +3142,7 @@ From Illinois.
 Okay.
 
 [02:24:15] Caller 52 (Ursula):  
-And I'm German, and Reichmeister Gerhard Coulson.
+And I'm German, and Reichmeister Gerd calls in.
 
 [02:24:20] Art Bell:  
 Yes.
@@ -3154,13 +3154,19 @@ And I want to explain what is his, what he does is his title. He's trying to say
 And what do you think he's saying?
 
 [02:24:27] Caller 52 (Ursula):  
-He's saying that he's Reich. It's not Reich, but it's really is Reich. Reich. And Reich means like judge master, like he can judge over everybody. Yeah. What is a little loony?
+He's saying that he's Reich. It's not Reich, but it's really is Reich. Reich. And Reich means like judge master, like he can judge over everybody.
+
+[02:24:35] Art Bell:  
+Yes.
+
+[02:24:36] Caller 52 (Ursula):  
+Well, it's a little loony.
 
 [02:24:37] Art Bell:  
-But
+Yes.
 
 [02:24:37] Caller 52 (Ursula):  
-I gotta tell you.
+But I thought I'd tell you.
 
 [02:24:38] Art Bell:  
 Well, I already knew that, but I appreciate that reinforcement. First-time caller line, you're on the air.

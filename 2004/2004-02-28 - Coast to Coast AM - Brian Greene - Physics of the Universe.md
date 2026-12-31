@@ -117,10 +117,10 @@ With what?
 The rebirth of Israel.
 
 [00:28:20] Art Bell:  
-The rebirth of it. Well, okay. I guess anywhere in the story of the final apocalypse, you could say it began with the rebirth of Israel or the Temple on the Mount or wherever you want to pick it up, right? East of the Rockies, you're on the air.
+The rebirth of it. Well, okay. I guess anywhere in the story of the final apocalypse, you could say it began with the rebirth of Israel or the Temple on the Mount or wherever you want to pick it up, right? East of the Rockies, you're on the air. Hi.
 
 [00:28:33] Caller 3 (Charlie):  
-Hi, hi. This is Charlie from the Daytona Beach area.
+Hi, this is Charlie from the Daytona Beach area.
 
 [00:28:36] Art Bell:  
 Hey, Charlie.
@@ -294,10 +294,10 @@ I've heard him speak several times, and I've also heard him tell about his exper
 Oh yes, I'm aware of all that.
 
 [00:33:24] Caller 6 (Kathy):  
-Okay, well, I would like to have him again on the air and have him speak about his experience, and I think that could kill two birds with one stone. All right.
+Okay, well, I would like to have him again on the air and have him speak about his experience, and I think that could kill two birds with one stone, because-
 
 [00:33:35] Art Bell:  
-If you've heard him before, perhaps you heard the interview I did with him or others have done. I don't know, but if you've heard him speak before, have you ever heard him saying, as a matter of a statement, "A few insiders know the truth, and are studying the bodies that have been discovered"? I mean, that's wild stuff. He never said anything like that to me.
+Well, all right. If you've heard him before, perhaps you heard the interview I did with him or others have done. I don't know, but if you've heard him speak before, have you ever heard him saying, as a matter of a statement, "A few insiders know the truth, and are studying the bodies that have been discovered"? I mean, that's wild stuff. He never said anything like that to me.
 
 [00:33:58] Caller 6 (Kathy):  
 No, that's not why I'm calling.
@@ -561,7 +561,31 @@ Easier than this, huh? That's easier. That's easier. Extraterrestrial life is ea
 Oh, that's right. That's right. Personally, personally, I personally, I believe there are extraterrestrials.
 
 [00:42:59] Art Bell:  
-There probably are. I listen, sir. Hold it, sir, sir. I'm sorry. I gotta go. This hour is over, so I gotta go. Thank you very much, and take care. When we get back, it's going to be Brian Greene. The Fabric of the Cosmos is the book he wrote. Time. We'll talk about time. All my favorite subjects. He's a sort of a Carl Sagan type, and it should be fun. So, if you'll just stay right where you are, we've got a fascinating entertainment lined up for you this evening. Don't move.
+There probably are. I- Listen.
+
+[00:43:00] Caller 9:  
+I've never seen any.
+
+[00:43:01] Art Bell:  
+Sir! Hold it. Sir, sir.
+
+[00:43:03] Caller 9:  
+I'm sorry.
+
+[00:43:03] Art Bell:  
+I gotta go. This hour is over, so I gotta go. Thank you very much.
+
+[00:43:07] Caller 9:  
+Okay, fair enough.
+
+[00:43:08] Art Bell:  
+And take care.
+
+[00:43:08] Caller 9:  
+Thank you.
+
+[00:43:09] Art Bell:  
+Mm-hmm. When we get back, it's going to be Brian Greene. The Fabric of the Cosmos is the book he wrote. Time. We'll talk about time. All my favorite subjects. He's a sort of a Carl Sagan type, and it should be fun. So, if you'll just stay right where you are, we've got a fascinating entertainment lined up for you this evening. Don't move.
 
 [00:43:40] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505.
@@ -585,7 +609,7 @@ Well, thank you very much. I'm glad to be here.
 So, what do you think about gay marriage?
 
 [00:47:14] Brian Greene:  
-Oh, subject! I don't really want to talk about.
+Oh, subject that I don't really want to talk much about, but-
 
 [00:47:17] Art Bell:  
 I'm just kidding.
@@ -1332,13 +1356,25 @@ We don't know yet. I mean, to some people, that is a description of hell. You kn
 Wait, we mean six six six the devil or something? I mean,
 
 [01:38:01] Art Bell:  
-Yeah,
+Yeah.
 
 [01:38:01] Brian Greene:  
-Yeah,
+Oh, okay.
 
 [01:38:02] Art Bell:  
-Yeah. I mean, devil, definitely devil. So you know, they feel that any such attachment between humans and machines is the beginning of the sign of the beast. And.
+Yeah, yeah.
+
+[01:38:02] Brian Greene:  
+I mean-
+
+[01:38:03] Art Bell:  
+Devil, definitely-
+
+[01:38:04] Brian Greene:  
+Man.
+
+[01:38:04] Art Bell:  
+Devil. So you know, they feel that any such attachment between humans and machines is the beginning of the sign of the beast. And.
 
 [01:38:14] Brian Greene:  
 It's unfortunate that some people think that way. My own feeling is that with better education in this country, and with more education that really describes what science does, what a computer does, how the human brain at the phenomenological level works, I think that a lot of this mythology associated with the devil, or a lot of these thoughts that somehow the beast is rearing its head by virtue of our interfacing with mechanical devices, I think we go a long way to eradicating these unfortunate ideas.

@@ -534,16 +534,19 @@ Sure.
 I mean, what, what, Robert? If you know, was the authorizing rationale to fire at something like this in the first place? Many of us have wondered about this. I mean, presumably something oval-shaped, defying gravity, having come light years to get here, probably wouldn't be something you want to shoot at. Mostly.
 
 [00:45:34] Robert Collins:  
-Well, I don't know the mentality of the people who made that decision. I don't. I don't know how much they knew about what the Air Force knew, starting from 1947, that period in 1959, right? I don't know who the bureaucrats were in the Pentagon that said, "Yeah, go ahead and try it." Maybe they just want to see how their new weapon systems work would affect these UFOs.
+Well, I don't know the mentality of the people who made that decision. I don't. I don't know how much they knew about what the Air Force knew, starting from 1947, up to that period in 1959.
+
+[00:45:47] Art Bell:  
+Right.
+
+[00:45:48] Robert Collins:  
+I don't know who the bureaucrats were in the Pentagon that said, "Yeah, go ahead and try it." Maybe they just want to see how their new weapon systems work would affect these UFOs.
 
 [00:46:00] Art Bell:  
 Remember, UFOs are not a threat to national security.
 
 [00:46:03] Robert Collins:  
-Right, we know that.
-
-[00:46:05] Robert Collins:  
-Right.
+Right, we know that. Right?
 
 [00:46:06] Art Bell:  
 So there was another incident, and then you tried to confirm these, and I'll be very interested in what you did. So, what is the other one?
@@ -579,13 +582,13 @@ Oh, it's been a big story for a long time, but it seems to get buried in the war
 Well, yeah. So, so all right. You heard this. You set out to try and confirm the stories. What did you do?
 
 [00:48:16] Robert Collins:  
-Well, it was a succession of steps. First, first I had to call a lot of people and I who knew Ernie and verified that this guy was really who he said he was, and they said yes, we've heard the same stories, and we know who he is, we know his background, and we don't doubt what he's saying to us that it might be true. Then I proceeded to call Bill Moore and of course
+Well, it was a succession of steps. First, first I had to call a lot of people and I who knew Ernie and verified that this guy was really who he said he was, and they said yes, we've heard the same stories, and we know who he is, we know his background, and we don't doubt what he's saying to us that it might be true. Then I proceeded to call Bill Moore, and now Bill Moore-
 
 [00:48:41] Art Bell:  
-Bill
+Of course, Bill Moore.
 
 [00:48:41] Robert Collins:  
-Moore, right? And Bill Moore took a very big interest in this in Ernie, and so he called Ernie, I believe. I don't know what he talked to.
+Right. And Bill Moore took a very big interest in this in Ernie, and so he called Ernie, I believe. I don't know what he talked to.
 
 [00:48:50] Art Bell:  
 Would you do me a favor and repeat Ernie's last name again?
@@ -756,13 +759,16 @@ You have these drawings now, Robert?
 Yeah, they're on the machine here, and they're also in the book. You've got a lot of the drawings are in that book. You have. I don't know if you have a copy of it.
 
 [00:56:37] Art Bell:  
-No, I do not, in fact.
+No, I do not in front of me.
 
 [00:56:39] Robert Collins:  
 Okay, I sent one to Lisa. I believe Lisa has a copy.
 
 [00:56:43] Art Bell:  
 Right. It just didn't make it to me in time. That's all right. We're on radio anyway, so what we've got to try to do is describe. You know, if somebody lost their security clearance over this, and you've got it in a book, then it's public knowledge, right?
+
+[00:56:57] Robert Collins:  
+I hope so.
 
 [00:56:58] Art Bell:  
 At this point.
@@ -1143,10 +1149,10 @@ Mm-hmm.
 Just over the mountain from me here. And I'd be very interested in how much you know about Area 51. How compartmentalized the whole thing is.
 
 [01:14:16] Robert Collins:  
-All I know about Area 51 is what's what the sources report, what's in the book, what Kit Green has told me. Kit Green said he was out there, but he never saw any UFOs. Gene Lakes was the chief of security there up to 1996, and he knows Kit Green. But Kit didn't have the access to go to the places that this stuff was kept. And even if you work at Area 51, you're extremely compartmentalized. They wear color-coded badges, and they're separated by containment areas. So unless you have the access, you won't see anything that's out of the unusual,
+All I know about Area 51 is what's what the sources report, what's in the book, what Kit Green has told me. Kit Green said he was out there, but he never saw any UFOs. Gene Lakes was the chief of security there up to 1996, and he knows Kit Green. But Kit didn't have the access to go to the places that this stuff was kept. And even if you work at Area 51, you're extremely compartmentalized. They wear color-coded badges, and they're separated by containment areas. So unless you have the access, you won't see anything that's out of the unusual.
 
-[01:15:00] Art Bell:  
-Then how do you know anything out of the unusual is there?
+[01:14:59] Art Bell:  
+Mm-hmm. Then how do you know anything out of the unusual is there?
 
 [01:15:05] Robert Collins:  
 Other than what the what's on the people videotaped these objects around Area 51, or what the sources have said, that's as much as I know.

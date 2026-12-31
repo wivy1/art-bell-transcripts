@@ -1489,10 +1489,16 @@ Okay, so let's see. You're underwater in a cave, finding human remains.
 Yeah, absolutely.
 
 [01:33:20] Art Bell:  
-Really?
+Really? Hmm.
 
 [01:33:20] Jill Heinerth:  
-Yeah in Mexico, in the Yucatan Peninsula, the caves, the sinkholes there they call them cenotes, were the portal to the underworld of Xibalba to the Mayans, and every you know detritus of their lives was you know thrown into this cenote, as well as you know ceremonial and sacrificial Acts, you know, committed around these locations, and so we find all kinds of things inside these caves.
+Yeah, in Mexico, in the Yucatan Peninsula, the caves, the sinkholes there they call them cenotes,
+
+[01:33:29] Art Bell:  
+Mm.
+
+[01:33:30] Jill Heinerth:  
+were the portal to the underworld of Xibalba to the Mayans, and every you know detritus of their lives was you know thrown into this cenote, as well as you know ceremonial and sacrificial Acts, you know, committed around these locations, and so we find all kinds of things inside these caves.
 
 [01:33:54] Art Bell:  
 And human remains survive the test of salt water and whatever currents may or may not be inside a cave.

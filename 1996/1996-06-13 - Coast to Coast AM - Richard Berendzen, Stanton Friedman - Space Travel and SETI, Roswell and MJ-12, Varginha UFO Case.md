@@ -224,10 +224,10 @@ Very unlikely. However, we know that when the dinosaurs were hit, if our theorie
 Apparently,
 
 [00:30:40] Richard Berendzen:  
-Apparently, and they are the little guys that sort of burrow down, and they didn't need the food chain that the large dinosaurs
+Apparently, and they are the little guys that sort of burrow down, and they didn't need the food chain that the large dinosaurs did.
 
 [00:30:45] Art Bell:  
-Did. So then, what about those who theorize, and there are many now doing it, that man has been here, not just this time, but previous times, and that Earth is very old indeed, and that man may have come and gone, or some version of man, any number of times? Possible?
+Mm-hmm. So then, what about those who theorize, and there are many now doing it, that man has been here, not just this time, but previous times, and that Earth is very old indeed, and that man may have come and gone, or some version of man, any number of times? Possible?
 
 [00:31:06] Richard Berendzen:  
 Well, I suppose it's possible. A lot of things are possible. The question is, what is the strong evidence? And I have not seen evidence that's compelling in that. I don't presume to be a expert in anthropology or archaeology, but I certainly read about those subjects. I teach history of science, and the story that I think that we generally present is certainly a very beautiful one, and it seems to me to have good documentation that the universe began about 12 to 15 billion years ago. Our sun is probably a second, maybe a third generation star, so that some of the elements in the sun and in the earth and indeed in our own bodies were made in the interior of stars now long dead. We could not be alive except the fact that another star died, and today we are made of its material. The director of the Harvard Observatory once said, "We're brothers of the boulders and cousins of the clouds. Indeed, we are. As for the origin and evolution of civilization, we think we're getting closer and closer to that. It appears that given the atmosphere and the early conditions of planet Earth, when acted upon by radiation from the sun and volcanism and radioactive decay and electrical discharge in the atmosphere, we think probably you could have formed the prebiological molecules necessary in the oceans to have led to the life. Is that miraculous or is it not? Well, I think it's pretty extraordinary. If you want to call it a miracle, that's no quarrel with me. In any case, it would have come about, and as far as I know, have arisen only once.
@@ -305,10 +305,10 @@ Are you going to talk about the redshift?
 Well, the redshift implies that the universe is getting larger. It doesn't necessarily imply that there was a big bang. I mean, Fred Hoyle over in England, for example, proposed way back in the '40s that there was a steady state model that the universe has been around forever and that matter is continuously coming into being.
 
 [00:38:06] Art Bell:  
-Yes, I would agree with the man I had on last night. Yeah,
+Yes, that would agree with the man I had on last night.
 
 [00:38:09] Richard Berendzen:  
-And that that was a view that was popular in England and a few other places about 50 or 60 years ago. But I think there is a great deal of evidence to indicate that it is not true. One of the fundamental tenets of that is that what is called the perfect cosmological principle, which says that there was no special point in time. I think many of the people who put forward the idea really disliked the idea of a big bang because it has an origin-like sound to it, a genesis moment, as it were.
+Yeah, and that was a view that was popular in England and a few other places about 50 or 60 years ago. But I think there is a great deal of evidence to indicate that it is not true. One of the fundamental tenets of that is that what is called the perfect cosmological principle, which says that there was no special point in time. I think many of the people who put forward the idea really disliked the idea of a big bang because it has an origin-like sound to it, a genesis moment, as it were.
 
 [00:38:41] Art Bell:  
 Yes.
@@ -869,7 +869,13 @@ Indeed, I know there have been a number of investigations by prestigious univers
 No, there really isn't. And for almost all of these things, you can come up with a counter explanation of why you got what might appear to be an anomalous finding. And by the way, it doesn't occur every time. It doesn't occur the same way for every observer, and therefore, from the standpoint of science, it just isn't real.
 
 [01:24:17] Art Bell:  
-Right. East of the Rockies, you're on the air with Dr. Richard Berendzen. Hi. Hello. Hello there. Where are you, please?
+Right. East of the Rockies, you're on the air with Dr. Richard Berendzen. Hi.
+
+[01:24:21] Caller 3:  
+Hello?
+
+[01:24:22] Art Bell:  
+Hello there. Where are you, please?
 
 [01:24:23] Caller 3:  
 I'm in Nashville.
@@ -1216,13 +1222,25 @@ I'll be happy to. I enjoy your program. You're a great host. You have great list
 It's about let's see, it's about 5 o'clock back there.
 
 [01:55:01] Richard Berendzen:  
-It is indeed. Okay. I just Heard my newspaper hit out front.
+It is indeed.
+
+[01:55:02] Art Bell:  
+Okay.
+
+[01:55:02] Richard Berendzen:  
+I just heard my newspaper hit out front.
 
 [01:55:04] Art Bell:  
 All right, well, time to go pick it up, Doctor. Thank you so very much.
 
 [01:55:08] Richard Berendzen:  
-All right, take care. Good night,
+All right.
+
+[01:55:08] Art Bell:  
+Take care.
+
+[01:55:09] Richard Berendzen:  
+Good night.
 
 [01:55:09] Art Bell:  
 Doctor Richard Berendzen and I just know you've enjoyed that. What a wonderful, wonderful three hours! Don't touch that dial, because we have another physicist, an atomic physicist, coming on next. He's Stanton Friedman, and he has some shocking news for you from Brazil. He's just back. That's coming up right after the top of the hour. All right, again reminding you, a full scientific report on what are affectionately being called Art's Parts, along with electron scanning microscope photographs and the spectrography charts, all up on my website right now. Be sure to take a look and comment for us. is `www.artbell.com` on the World Wide Web. `www.artbell.com`. We'll pause here at the top of the hour and a big piece of important information upcoming. Stay right there.
@@ -1456,7 +1474,10 @@ Okay, it is a good newspaper, and the people there have been most cooperative. B
 Sure.
 
 [02:13:11] Stanton Friedman:  
-In the Los Angeles Herald Express, full width headline: "Army finds flying saucer." It was all over the place in evening papers. And I stress the evening because of the timing of the press release, July 8th, 1947. The cover story went out five hours later from Fort Worth, Texas, from General Ramey. Next day's papers said, Ramey empties Roswell saucer, and that was the end until I got involved more than 30 years later. So, Major Marcel never sought attention. He talked to people who contacted him. I gave his name and number to several media people, did some television interviews, all that sort of thing, but he did not seek attention. And a noisy negativeist in England said Major Marcel sold his story to the National Enquirer,
+In the Los Angeles Herald Express, full width headline: "Army finds flying saucer." It was all over the place in evening papers. And I stress the evening because of the timing of the press release, July 8th, 1947. The cover story went out five hours later from Fort Worth, Texas, from General Ramey. Next day's papers said, Ramey empties Roswell saucer, and that was the end until I got involved more than 30 years later. So, Major Marcel never sought attention. He talked to people who contacted him. I gave his name and number to several media people, did some television interviews, all that sort of thing, but he did not seek attention. And a noisy negativist in England said Major Marcel sold his story to the National Enquirer.
+
+[02:14:02] Art Bell:  
+Mm.
 
 [02:14:02] Stanton Friedman:  
 Which is hogwash! There was an article in the Enquirer, 1980, after Bill Moore and I had talked to over 60 people, the Air Force, the villain in the piece, if you will, which has been playing hardball about Roswell the last couple of years after totally ignoring it for 40 some years, tells us that the story came to light when a tabloid, the National Enquirer, carried an article saying that Major Marcel was claiming that he recovered wreckage of a flying saucer in 1947. Also Also in 1978, a UFO researcher, Stanton Friedman, they can't say nuclear physicist, you see.
@@ -1495,7 +1516,13 @@ Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1
 My guest is a nuclear physicist named Stanton Friedman. We're going to talk about what are affectionately known as Art's Parts and an incredible thing that has just occurred down in Brazil, coming right up with Stan.
 
 [02:17:06] Art Bell:  
-Over the years, Stan, there have been a number of things that have been said to be Roswell artifacts, pieces of the crash craft, and so forth. One piece in particular was given to the Roswell Museum, and so we have that to talk about. And then, what do you make of that? If I can get your assessment first, what do you know, and what do you make of it?
+Over the years, Stan, there have been a number of things that have been said to be Roswell artifacts,
+
+[02:17:13] Stanton Friedman:  
+Yes.
+
+[02:17:14] Art Bell:  
+Pieces of the crash craft, and so forth. One piece in particular was given to the Roswell Museum, and so we have that to talk about. And then I- what do you make of that? If I can get your assessment first, what do you know, and what do you make of it?
 
 [02:17:30] Stanton Friedman:  
 Well, okay. The story is Party A gives it to who was supposedly there at the recovery site. Gives it to Party B, who is very fearful and he'll be killed if he says who he is. Who gives it to Party C, who goes to the museum in Roswell? The thing was in a frame, literally a picture frame. It's several inches long,
@@ -1531,10 +1558,19 @@ Yes, sir.
 Other people must have had pieces as well, especially from the Corona site where there was debris all over the place.
 
 [02:21:13] Art Bell:  
-All right. So it is reasonable to assume that people could have slipped them into pockets. People could have souvenirs, small pieces.
+All right. So it is reasonable to assume that people could have slipped them into pockets. People could have-
 
-[02:21:20] Art Bell:  
-Now, several months ago, Stan, as you well know, I was sent what was alleged to be pieces from the crash in New Mexico, wherever it occurred, or one of them. However, we look at this. Now, these pieces have been subjected to some fairly rigorous scientific investigation. We have on my website now a pretty good presentation with the electron microscope photographs and the scientific report, and there are a anomalies with regard to the aluminum, not as much as we originally thought, but still remaining anomalies. Even more interesting, though, Stan, we've got this piece that purports to be from the skin. Now, when you get something like this, you assume I've either got, as they said in New Mexico, trash or treasure. Who knows? And I thought, well, this stuff could be from a junkyard, but lo and behold, the scientific testing has shown that we have an incredibly strangely layered piece that purports to be from the skin of the spacecraft, layered with bismuth. I don't know what the hell bismuth is, and bismuth and magnesium. And this is clearly, you're a physicist. You tell me this isn't something that come out of a junkyard, is it?
+[02:21:20] Stanton Friedman:  
+In their shoe, whatever.
+
+[02:21:21] Art Bell:  
+Souvenirs, small pieces. Now,
+
+[02:21:23] Stanton Friedman:  
+Yeah.
+
+[02:21:24] Art Bell:  
+Several months ago, Stan, as you well know, I was sent what was alleged to be pieces from the crash in New Mexico, wherever it occurred, or one of them. However, we look at this. Now, these pieces have been subjected to some fairly rigorous scientific investigation. We have on my website now a pretty good presentation with the electron microscope photographs and the scientific report, and there are a anomalies with regard to the aluminum, not as much as we originally thought, but still remaining anomalies. Even more interesting, though, Stan, we've got this piece that purports to be from the skin. Now, when you get something like this, you assume I've either got, as they said in New Mexico, trash or treasure. Who knows? And I thought, well, this stuff could be from a junkyard, but lo and behold, the scientific testing has shown that we have an incredibly strangely layered piece that purports to be from the skin of the spacecraft, layered with bismuth. I don't know what the hell bismuth is, and bismuth and magnesium. And this is clearly, you're a physicist. You tell me this isn't something that come out of a junkyard, is it?
 
 [02:22:38] Stanton Friedman:  
 No, no, and it's interesting because these are sort of at opposite ends of the spectrum. Magnesium is lightweight, lower density than aluminum, and it's used in all kinds of applications. The first space satellite, Sputnik, was made out of magnesium because it's very lightweight. Bismuth, on the other hand, is up there with lead. It's much more expensive than lead, and it's got some peculiar properties, electronic properties, and other things. But the thought of putting the two together in a layered structure is quite remarkable, as a matter of fact. And now, one note of caution here: many people think that, well, gee, you just take this stuff to the lab, whatever this crazy wreckage is, you find out it's made of elements not from here, and it's so factual you've got an extraterrestrial remnant. But that isn't the way it works. One expects from all our studies of the stars out there, all over the galactic neighborhood, that the same elements are out there as are here, but they may be manufactured for a different purpose and with a different technique and have unusual properties, not always easy to discern. I mean, suppose somebody had found a chip from a computer,
@@ -1825,10 +1861,19 @@ Yeah, seemingly, and more than one creature. And the initial report involved thr
 All right.
 
 [02:44:20] Stanton Friedman:  
-And they were walking home, go past an empty lot. They look over, and one of the girls at first thought it was a statue. Here's a creature bent down, seemingly in distress, not moving or anything, and they screamed. I mean, you know,
+And they were walking home, go past an empty lot. They look over, and one of the girls at first thought it was a statue. Here's a creature bent down, seemingly in distress, not moving or anything, and they screamed. I mean, you know-
+
+[02:44:37] Art Bell:  
+I would too.
 
 [02:44:37] Stanton Friedman:  
-There are three bumps on the head as well, incidentally, and relatively large feet, and crouched down, and the girls scream, and one of them thought it might be the devil because it sounds a little, you know, red eyes, bumps on the head, the whole business.
+There are three bumps on the head as well, incidentally,
+
+[02:44:41] Art Bell:  
+Uh-huh.
+
+[02:44:41] Stanton Friedman:  
+And relatively large feet, and crouched down, and the girls scream, and one of them thought it might be the devil because it sounds a little, you know, red eyes, bumps on the head, the whole business.
 
 [02:44:53] Art Bell:  
 I understand.
@@ -2068,10 +2113,7 @@ Really crazy setting. I mean, I've never done such an exotic.
 Was it getting cold out there, Stan?
 
 [03:00:33] Stanton Friedman:  
-Yeah,
-
-[03:00:34] Stanton Friedman:  
-It was. Started at 5 p.m. local time. That was October 1st, 1994. However,
+Yeah, it was. It started at 5 p.m. local time. That was October 1st, 1994. However,
 
 [03:00:40] Art Bell:  
 Right.

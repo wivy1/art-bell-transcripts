@@ -1077,7 +1077,13 @@ So, but you did a flip at the same time, I take it.
 Well, I grew up.
 
 [01:05:48] Caller 11:  
-You got religious. Well, you discovered your God.
+You got religious.
+
+[01:05:51] Art Bell:  
+Well, um-
+
+[01:05:52] Caller 11:  
+You discovered your God.
 
 [01:05:54] Art Bell:  
 Look, look, I'm not religious about my politics. I'm- I've got a pretty open mind, actually. But I'm generally conservative, which is generally correct.

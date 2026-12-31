@@ -547,8 +547,14 @@ Yeah, that real dark, dark, dark energy, and so far in our ghost bustings, we ha
 [00:53:38] Art Bell:  
 Oh, I'm just a few miles from Amargosa.
 
-[00:53:42] Ronnie Rennae Foster:  
-You know, lucky you. We know that because we did a TV show in Pahrump. It was called Out There, and they took us over to the hotel. We called it Hotel California. It was one of the most haunted places we'd ever seen in our entire life, and there were a lot of entities there, but one, not only controlled the people, and he would push people down, and he would cause accidents, and he would do terrible things. But he also controlled all the other ghosts, so very tyrannical. And when we were taking a little tour in the back, where it was really dark and closed in, and it was pretty spooky, we walked into this room, and I heard as loud as can be in my ear, "Get out!"
+[00:53:41] Ronnie Rennae Foster:  
+I - you know, we -
+
+[00:53:43] Laura Lee Mistycah:  
+Lucky you!
+
+[00:53:44] Ronnie Rennae Foster:  
+We know that because we did a TV show in Pahrump. It was called Out There, and they took us over to the hotel. We called it Hotel California. It was one of the most haunted places we'd ever seen in our entire life, and there were a lot of entities there, but one, not only controlled the people, and he would push people down, and he would cause accidents, and he would do terrible things. But he also controlled all the other ghosts, so very tyrannical. And when we were taking a little tour in the back, where it was really dark and closed in, and it was pretty spooky, we walked into this room, and I heard as loud as can be in my ear, "Get out!"
 
 [00:54:37] Art Bell:  
 Oh wow! Oh, you know I've got a group that does EVPs, and I have heard an EVP say exactly that, yeah. And it's pretty chilling. It's - So again, this yeah, this goes back to people being. I want to be very specific. Ass souls is what you're saying, right? We want to be careful here. I have a rule on this program about language. I don't allow, even though you know, SiriusXM. You can do it. I don't allow bad language. And that's about as bad as gets. Ass souls.
@@ -562,8 +568,26 @@ Bad in life, bad in death. I guess.
 [00:55:20] Ronnie Rennae Foster:  
 Bad in death and controlling and tyrannical and wanting to cause problems and then feeding off the problems. But here's the thing: this story is in the back of our book in a lot more detail. But when we helped these trapped souls home, because that's basically our whole purpose, we feel these souls are trapped. We want to help them go home back to God. We had to contain this ass-soul because he wouldn't let us work, and we quarantined him, which is a long story.
 
+[00:55:58] Art Bell:  
+How?
+
+[00:55:59] Ronnie Rennae Foster:  
+Oh!
+
 [00:55:59] Art Bell:  
-Please just if you can. Well, we've got a lot of time. We do. This story, Ronnie. So tell the story. How do you control something like that?
+Please, just if you can. Well, we've got a lot of time.
+
+[00:56:03] Ronnie Rennae Foster:  
+We do!
+
+[00:56:03] Art Bell:  
+This is SiriusXM.
+
+[00:56:04] Laura Lee Mistycah:  
+Let's tell the story, Ronnie. Tell it all.
+
+[00:56:06] Art Bell:  
+So tell the story. How do you control something like that?
 
 [00:56:09] Ronnie Rennae Foster:  
 Oh, this was Laura Lee's brilliance at the time. We were sitting. We were standing out in this field outside the hotel, it's a full moon. We're getting ready to do our work, and then this ass-soul was really causing a lot of problems. So take it away, Laura Lee.
@@ -2146,14 +2170,20 @@ And it happens all the time.
 [02:31:36] Art Bell:  
 A lot of people think that's as much baloney as what they've been calling otherwise for tonight, and I don't think it is. I
 
-[02:31:44] Laura Lee Mistycah:  
-They always
+[02:31:43] Laura Lee Mistycah:  
+Well, they always
 
 [02:31:44] Art Bell:  
 I was married. I was married to a Wiccan, so I know
 
 [02:31:47] Laura Lee Mistycah:  
-They think it's baloney until it happens to them, and then it's not baloney and it's not funny.
+They think it's baloney until it happens to them, and then
+
+[02:31:50] Art Bell:  
+Hear, hear.
+
+[02:31:51] Laura Lee Mistycah:  
+It's not baloney and it's not funny.
 
 [02:31:53] Art Bell:  
 That's right, Steve in Canada, way up north. You're on the air.
@@ -2519,10 +2549,22 @@ Yeah, we used to get worn out before we started having our clients grid their ho
 Turning on the gas, trying to get somebody to harm themselves?
 
 [02:58:46] Laura Lee Mistycah:  
-Yeah, that is not cool, and they need to be dealt with immediately.
+Yeah, that is not cool,
+
+[02:58:49] Caller 14 (Lashawn):  
+All right.
+
+[02:58:49] Laura Lee Mistycah:  
+And they need to be dealt with immediately.
 
 [02:58:51] Ronnie Rennae Foster:  
-So after you've done everything in there, Lashawn, after you've tried all the things and you've done it, you can sense whether it's changed or not. And if you still have a problem, just drop us an email.
+So after
+
+[02:58:52] Caller 14 (Lashawn):  
+Right.
+
+[02:58:52] Ronnie Rennae Foster:  
+You've done everything in there, Lashawn, after you've tried all the things and you've done it, you can sense whether it's changed or not. And if you still have a problem, just drop us an email.
 
 [02:59:03] Art Bell:  
 Boy, I don't think you'd rest a moment until you figured it out. All right, Vicky in California, you're on with the Ghostbuster gals. Hello.
@@ -2671,7 +2713,7 @@ Would the indigos also be like for healing, like healing touch and all that kind
 Absolutely, absolutely. Yeah, that there's a lot of healers that are indigos and they do it different than other than has been done in the past, they do it their own way, and they're very proficient at it.
 
 [03:06:51] Caller 17 (Bert):  
-Oh, okay. So yeah. Well, that explains one thing. Okay. Right. No, it's just I was just wondering because you said it was late '50s, early '60s. A lot of indigos are
+Oh, okay. So yeah. Well, that explains one thing. Okay. Right. No, it's just I was just wondering because you said it was late '50s, early '60s. A lot of indigos are - were born?
 
 [03:07:07] Laura Lee Mistycah:  
 Correct. A lot of them came in right, and then there's some that were in the '40s and '30s. Nikola Tesla was a first wave indigo, and he was like way ahead of his time. And so there have been indigos, you know, dotting through history, but they came in en masse now. So it's like we had to wait till the internet came into being before we could network with each other, and that's when most of them came in, so they could be around during this time when we really can network with each other and make a difference here.

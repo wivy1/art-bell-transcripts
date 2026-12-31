@@ -38,10 +38,22 @@ Well, she had an undiagnosed aneurysm in her brain, which is a swelling in one o
 Well, that's like a time bomb. That's a-
 
 [00:10:19] Whitley Strieber:  
-Like a time bomb, and it just-
+Like a time bomb.
+
+[00:10:20] Art Bell:  
+It's a-
+
+[00:10:20] Whitley Strieber:  
+And it just-
 
 [00:10:21] Art Bell:  
-It's like a balloon. And in other words, the vein becomes like a balloon, and then like a balloon overblown, it finally bursts.
+It's like a balloon.
+
+[00:10:22] Whitley Strieber:  
+Goes that-
+
+[00:10:22] Art Bell:  
+And in other words, the vein becomes like a balloon, and then like a balloon overblown, it finally bursts.
 
 [00:10:28] Whitley Strieber:  
 Right, and it was simply an accident waiting to happen. And the irony of it was that it had happened to my sister. So I was very aware of this danger in people, but it never crossed either of our minds that Annie might be in jeopardy with this. Never. And she had no symptoms. Sometimes people do have symptoms of this; they have headaches or-
@@ -1028,7 +1040,7 @@ Probably.
 But I, in my- Look, my argument is an extremely simple one. Unless you can develop a form of electrical power that has essentially infinite fuel. Nuclear is a very difficult technology, and it probably isn't worthwhile unless it can take a very large portion of the nation and the world's energy needs. Service those needs.
 
 [01:24:26] Art Bell:  
-Is that- You know, I feel as I listen to you that you do feel that it is possible. I mean,
+Is that- You know, I feel as I listen to you that you do feel that that is- it is possible. I mean,
 
 [01:24:32] Charles Till:  
 It is possible. There is no question about that. But in order to, in my mind, there's no question about it. But in order to develop that, you have to have the right- I mean, if you're going to develop anything successfully, you have to have the right goals to begin with, and then a very informed notion as to what kind of technology will meet those goals, and then the will, in fact, to push on and do it. So, those none of those things are there, in my view, in the present small Department of Energy.
@@ -1889,10 +1901,22 @@ Yes is the answer. Now is much different. Now the plants are generally speaking 
 All right, all right.
 
 [02:38:35] Charles Till:  
-Technical- that low technical judgment being exercised in our plants or Canadian plants or you know Western Europe.
+Technical- that low technical judgment being exercised in our plants or Canadian plants or-
+
+[02:38:41] Art Bell:  
+Gotcha.
+
+[02:38:42] Charles Till:  
+You know, Western Europe.
 
 [02:38:43] Art Bell:  
-All right, first-time caller line. You're on the air with Dr. Till. Hi.
+All right, first-time caller-
+
+[02:38:44] Charles Till:  
+Today.
+
+[02:38:44] Art Bell:  
+Line. You're on the air with Dr. Till. Hi.
 
 [02:38:47] Caller 6:  
 Ah, good afternoon, Art, or good morning, or something like that. First-time caller, longtime listener.

@@ -671,13 +671,10 @@ Plus, you probably have day jobs, huh?
 Yes. Most of us do. There's one that works nights, but it's more quiet. The hubbub of the day is gone, and it's more quiet at that time, and so there's less interruption, and it you know we're able to use our infrared equipment in the dark better. It doesn't work during the day, but just to strictly record for EVP, you can do that any hour of the day. You don't have to wait for the sun to go down and go into a graveyard. You can take a stroll at noon.
 
 [00:53:01] Art Bell:  
-Mm-hmm.
+Mm-hmm. Ah, the implication being then, graveyards are good because the spirits of the dead hang around their old bodies, yes?
 
-[00:53:02] Art Bell:  
-Ah, the implication being then, graveyards are good because the spirits of the dead hang around their old bodies.
-
-[00:53:08] Brendan Cook:  
-Yes, that's true, and I also believe that the emotional feeling in graveyards is such that it can draw ghosts to it or keep them there.
+[00:53:10] Brendan Cook:  
+That's true, and I also believe that the emotional feeling in graveyards is such that it can draw ghosts to it or keep them there.
 
 [00:53:22] Art Bell:  
 Curious about something? I'm very curious about something, Brendan. When you die, what are your instructions? You're going to be buried or cremated?
@@ -707,10 +704,16 @@ Well, if I am able to stay as a ghost, which I would like to do for a while,
 You really do want to?
 
 [00:53:50] Barbara McBeath:  
-Oh yeah, I think it would be kind of a kick.
+Oh yeah, I think it would be kind of-
+
+[00:53:53] Art Bell:  
+A kick?
 
 [00:53:54] Barbara McBeath:  
 It'd be kind of interesting to see that experience. You know, to experience that. But I would like to be able to if I'm able to.
+
+[00:54:05] Art Bell:  
+All right, so-
 
 [00:54:06] Barbara McBeath:  
 I don't know if I have the state of mind to be one. I think most of them are quite miserable, and I'm not, so I don't know if I'll be able to.
@@ -842,10 +845,13 @@ Yeah.
 That's really creepy. That's really creepy. I mean, we went from a child to that lady sounded like she was 99 years old.
 
 [01:00:36] Barbara McBeath:  
-Yeah, she does.
+Yeah, she does. And I believe that
 
-[01:00:41] Barbara McBeath:  
-And I believe that they intend for us to hear them.
+[01:00:41] Art Bell:  
+Uh, can-
+
+[01:00:42] Barbara McBeath:  
+They intend for us to hear them.
 
 [01:00:44] Art Bell:  
 Can either one of you recall? You know, it tends to come in just a couple of or a few words. Just one in a million, you get a whole sentence. Has anything ever come to you that suggests the nature of the other side? Any anything spoken? You know, we've done hundreds of these clips now on the air, and I'm wondering if anything ever has told you what it's like there.
@@ -1064,7 +1070,13 @@ Oh boy!
 I'd like to meet that mosquito.
 
 [01:08:15] Art Bell:  
-Well, you've really got to you've got to have a sense of humor a little bit, I guess, about all of this, or else you wouldn't do it. All right, number five.
+Well, you've really got to you've got to have a sense of humor a little bit, I guess,
+
+[01:08:20] Barbara McBeath:  
+Yeah, you do.
+
+[01:08:21] Art Bell:  
+About all of this, or else you wouldn't do it. All right, number five.
 
 [01:08:27] Brendan Cook:  
 All right. Well, this one was also recorded by GIS member Jenny.
@@ -1550,12 +1562,15 @@ Yeah, obviously. Yeah, yeah, yeah. All right, hold on, you two. We'll be right b
 Even cyberspace is kind of weird sometimes, isn't it? it? I mean, I've sent this to Keith 10, 12 times, and it just it disappears in the ether. Flat disappears. Really weird stuff. All right, now back to my guests, and back to more EVP. We've got a little more to go before we can get to phone calls because we've got a pretty good list tonight. So number seventeen, I guess, is what's coming up next.
 
 [01:33:23] Brendan Cook:  
-All right, this one, Art, was recorded in the warden's house of the prison.
+All right, this one, Art, was recorded in the warden's house of the prison. And-
 
 [01:33:29] Art Bell:  
-Oh, really? The warden?
+Oh, really?
 
-[01:33:31] Art Bell:  
+[01:33:30] Brendan Cook:  
+Yeah.
+
+[01:33:30] Art Bell:  
 The warden's house?
 
 [01:33:32] Brendan Cook:  
@@ -1853,16 +1868,13 @@ It is.
 That's really weird because it has to go by the record head to get to the play head for you to hear it, right?
 
 [01:45:26] Brendan Cook:  
-That's correct.
-
-[01:45:27] Brendan Cook:  
-It's definitely a very weird experience not to hear that after I heard it through the headphones.
+That's correct. It's definitely a very weird experience not to hear that after I heard it through the headphones.
 
 [01:45:33] Art Bell:  
 Let's go.
 
-[01:45:36] Barbara McBeath (recording):  
-Will you talk with us?
+[01:45:37] Barbara McBeath (recording):  
+Please talk with us.
 
 [01:45:45] Art Bell:  
 Well, that was all easy to make out. Please talk with us, and then the yoo-hoo sound, kind of like almost taunting. Listen.
@@ -2378,7 +2390,7 @@ Yeah, battlefields, battlefields. That's the question, you two. Have you ever go
 We haven't gone to Gettysburg. We've gone up to areas where there have been
 
 [02:04:44] Brendan Cook:  
-Massacres,
+Massacres and-
 
 [02:04:44] Barbara McBeath:  
 Massacres, and things like that in the Old West days.
@@ -2444,13 +2456,16 @@ Yeah.
 Okay. Thank you.
 
 [02:07:19] Art Bell:  
-Are you gonna try it, caller?
+You're ver- You gonna try it, caller?
 
 [02:07:21] Caller 14 (Randy):  
 Yes, I am. I've actually had a voice say, "Help me, Randy, help me."
 
+[02:07:28] Brendan Cook:  
+Really?
+
 [02:07:28] Caller 14 (Randy):  
-And literally
+And literally-
 
 [02:07:28] Art Bell:  
 That came over what?

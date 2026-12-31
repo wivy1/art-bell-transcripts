@@ -1352,10 +1352,10 @@ My, my. And so again, let me ask: What time of day?
 Oh, what time of day? If well, if it's going to be a live broadcast thing, it would have to probably be around oh, I would say between five and seven in the evening.
 
 [01:28:45] Art Bell:  
-In the evening,
+In the evening?
 
 [01:28:46] Brian Walker:  
-Because that's that way it could be shown live on the East Coast as well. But that's you know, I've kind of I've had so many people coming at me with these things about this that it's diluted things a little bit.
+Mm-hmm. Because that's- that way it could be shown live on the East Coast as well. But that's you know, I've kind of I've had so many people coming at me with these things about this that it's diluted things a little bit.
 
 [01:29:01] Art Bell:  
 Well, NASA always has launch delays. Now, I'm not saying that would be the case with your rocket, but is that possible as you do the final checks?
@@ -2444,7 +2444,7 @@ How you doing?
 Good. How are you?
 
 [02:17:10] Caller 9 (Joe):  
-Okay. I wanted to talk a little bit, and if I could make a comment, also ask about the spaces because now they're putting heaters in the gloves, and they may or may not have them in the rest of the suit.
+Okay. I wanted to talk a little bit, and if I could make a comment, also ask about the spacesuits because now they're putting heaters in the gloves, and they may or may not have them in the rest of the suit.
 
 [02:17:20] Art Bell:  
 Yeah, but they're doing space walks up there, and they're out in the you know 200 below or whatever for a long time. He's going to be there, as he explained, a very short time.
@@ -2483,13 +2483,19 @@ That's easy to do. What exact frequency? I don't have a clue.
 Okay. Will there be a camera focused on you in the capsule, so that we can see your little face going?
 
 [02:19:23] Brian Walker:  
-Yes, but I have complete power as to which images I transmit to the ground. So I might not have the one on my face turned on a whole lot, depending on. But
+Yes, but I have complete power as to which images I transmit to the ground.
 
-[02:19:36] Art Bell:  
-Yeah,
+[02:19:31] Art Bell:  
+So-
+
+[02:19:31] Brian Walker:  
+So I might not have the one on my face turned on a whole lot, depending on how...
+
+[02:19:38] Art Bell:  
+All right.
 
 [02:19:38] Brian Walker:  
-There will be one camera in the cockpit looking at me. Then there'll be one on my helmet, so whatever I'm looking at, I'm seeing. And there'll be one in the nose looking down, and one in the fuel tank looking up.
+But there- yeah, there will be one camera in the cockpit looking at me. Then there'll be one on my helmet, so whatever I'm looking at, I'm seeing. And there'll be one in the nose looking down, and one in the fuel tank looking up.
 
 [02:19:47] Art Bell:  
 Will you actually transmit video to ground?
@@ -2633,10 +2639,10 @@ So, what do you think of what he's doing?
 I'm all for it. I wish him all the best. My brother actually lives close to him in Sisters, and we're planning on going to the launch. Might even come out for a visit sometime before then.
 
 [02:25:26] Brian Walker:  
-Yeah, I remember he emailed me a while back, and yeah, yeah, come on out. It's yeah, be great.
+Yeah, I remember he emailed me a while back, and yeah, yeah, come on out. It's- yeah, be great.
 
-[02:25:34] Caller 10 (Doug):  
-How much of a distance between launch and landing are you looking at? Are you projecting?
+[02:25:32] Caller 10 (Doug):  
+Sure. How much of a distance between launch and landing are you looking at? Are you projecting?
 
 [02:25:39] Brian Walker:  
 Well, depending on what the winds, a lot of that will depend on what the upper winds are doing. You know, all things being equal, it's a good chance that if I pass through winds blowing in one direction, eventually I'll hit another layer blowing another direction. But I'm going to be traveling so quickly that I'm going to pass through these layers of moving air very quickly, and they're not going to have an opportunity to push me in any one direction very much. So it depends a whole lot on what the conditions are that day. If there's not a lot of upper air activity, then I'm going to go pretty much straight up and come pretty much straight down.
@@ -3527,7 +3533,7 @@ Okay. Yeah. So and then also like for instance, suppose you go back to this scen
 Sounds fairly safe, actually. East of the Rockies, you're on the air with Brian Walker. Hello.
 
 [03:09:43] Caller 18 (Dale):  
-This is Dale calling from Texas.
+This is Dale calling from Texas. Morning.
 
 [03:09:45] Art Bell:  
 Hi, Dale.
@@ -3545,10 +3551,16 @@ Does your vehicle have a name yet?
 Earthstar One.
 
 [03:09:53] Caller 18 (Dale):  
-Earthstar One. Okay. How long will your launch last? Are you going to rotate the Earth?
+Earthstar One. Okay. How long will your launch last? Are you going to rotate the Earth? Fifteen or twenty?
 
-[03:09:58] Brian Walker:  
-No, no, no. I'm no suborbital flight, straight up, straight down. Total duration probably around 15 minutes.
+[03:09:59] Brian Walker:  
+No, no, no. I'm-
+
+[03:10:00] Art Bell:  
+No.
+
+[03:10:00] Brian Walker:  
+It's suborbital flight, straight up, straight down. Total duration probably around 15 minutes.
 
 [03:10:05] Art Bell:  
 These are people that have joined the show late, I suppose.

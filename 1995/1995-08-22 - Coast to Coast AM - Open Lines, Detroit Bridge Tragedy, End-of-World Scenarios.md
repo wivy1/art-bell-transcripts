@@ -1272,7 +1272,13 @@ Yes.
 Part of part part of your job. So would you use that?
 
 [01:34:18] Caller 15 (Charlie):  
-Yeah, and actually, actually, if society completely deteriorated, I'd have no problem with all with everybody having weapons. Unfortunately, that hasn't happened. I mean, not fortunately, but that hasn't happened yet. So I don't think there's no, there's no need to. But no, I'd have no problem with everybody carrying a weapon if we lived in a Mad Max society.
+Yeah, and actually, actually, if society -
+
+[01:34:20] Art Bell:  
+You would.
+
+[01:34:20] Caller 15 (Charlie):  
+Completely deteriorated, I'd have no problem with all with everybody having weapons. Unfortunately, that hasn't happened. I mean, not fortunately, but that hasn't happened yet. So I don't think there's no, there's no need to. But no, I'd have no problem with everybody carrying a weapon if we lived in a Mad Max society.
 
 [01:34:36] Art Bell:  
 Yeah, but, but according to your world, you're trying to get the guns away from people. So if it did turn into that, they wouldn't have guns.
@@ -1314,7 +1320,13 @@ Over the weekend, it was interesting. The BBC Science in Action mentioned them.
 Yes, sir.
 
 [01:35:09] Caller 16:  
-So did Deutsche Welle. They both tried to twist it around without actually saying they were untrue, but gave strong implications by going to outside experts, alleged experts. One fellow was a - had to do with human physiology, who claimed that 1 out of 2,000 Europeans has six fingers and has.
+And so did Deutsche Welle.
+
+[01:35:11] Art Bell:  
+Mm-hmm.
+
+[01:35:11] Caller 16:  
+They both tried to twist it around without actually saying they were untrue, but gave strong implications by going to outside experts, alleged experts. One fellow was a - had to do with human physiology, who claimed that 1 out of 2,000 Europeans has six fingers and has.
 
 [01:35:32] Art Bell:  
 Oh, they do not.
@@ -1326,7 +1338,7 @@ Well, that's what that's what that's what the Deutsche Welle had. Now the BBC we
 Well, okay, then end end of the credibility on that one. Next one.
 
 [01:35:44] Caller 16:  
-Well, the BBC what interviewed taxi cab drivers and got, got their reactions, and then a psychiatrist who said that people who had great interest in these things ought to see.
+Well, the BBC what interviewed taxi cab drivers and got, got their reactions, and then a psychiatrist who said that people who had great interest in these things ought to see the shrink.
 
 [01:35:56] Art Bell:  
 Well, my God, that there's another one now. Taxi cab drivers in London, was it?
@@ -1632,7 +1644,13 @@ Right.
 Yeah. Well, biblically speaking, and I'm not here to oppose nobody's opinion or nothing, but this is my opinion. Biblically speaking, Jesus said that we were in the last hour, or the last minute of the last hour. I don't think all this is really new. I really think instead that because of our modern technology and stuff that we're just hearing about it more, but that's not to say that I'm in disagreement with the fact that it's happening. Actually, I'm saying that it's been happening for a long time.
 
 [01:54:05] Art Bell:  
-Well, actually, I'm saying I've been doing this talk show for 11 years. During that 11 years, sir, I have had constant modern communications available to me: television, radio, wire services, all of the, with the exception maybe of internet that's come lately. But otherwise, I've had access to information for 11 years, solid, doing a show every night, five nights a week.
+Well, actually, I'm saying I've been doing this talk show for 11 years. During that 11 years, sir, I have had constant modern communications available to me: television, radio, wire services, all of the, with the exception maybe of internet that's come lately. But otherwise -
+
+[01:54:23] Caller 21:  
+Right.
+
+[01:54:24] Art Bell:  
+I've had access to information for 11 years, solid, doing a show every night, five nights a week.
 
 [01:54:31] Caller 21:  
 Right.
@@ -2173,7 +2191,7 @@ All they're missing is a statue of Vanna White on top. You know,
 Picture of Pat on the elevator.
 
 [02:19:21] Art Bell:  
-You know how you this is really going to see me reverent, but you know I believe it's down near Buenos Aires or and somewhere in where is it anyway? It's in I think maybe Brazil where they have this very dramatic statue that they'll zoom in on with a helicopter. You've seen it, haven't you?
+You know how you - this is really going to seem irreverent, but you know I believe it's down near Buenos Aires or and somewhere in where is it anyway? It's in I think maybe Brazil where they have this very dramatic statue that they'll zoom in on with a helicopter. You've seen it, haven't you?
 
 [02:19:42] Caller 29:  
 I might have. You describe it.
@@ -2345,10 +2363,13 @@ That's good. Do that.
 Oops, sorry.
 
 [02:26:32] Art Bell:  
-That's all right. You are a first-time caller?
+That's all right. You are a first-time caller, right?
 
 [02:26:35] Caller 32:  
 Yes, I am.
+
+[02:26:36] Art Bell:  
+Uh-huh.
 
 [02:26:37] Caller 32:  
 First-time caller on any show.
@@ -2916,7 +2937,7 @@ It's a great deal. I've done it myself. The one little teeny flaw that I found i
 Well, wait a minute now. You send them to your wife, and it was supposed to just say, "Guess who?"
 
 [02:55:08] Caller 40 (Bill):  
-Were they asked?
+Well, they asked -
 
 [02:55:09] Art Bell:  
 But they actually put your name when you didn't want them to. Is that correct?
@@ -2991,7 +3012,10 @@ I know, but the police, particularly now, probably have never in America been at
 I don't believe so. They've been kind of shunned into their own little group, you know, and they're just kind of amongst themselves as friends and their own personal tight-knit family.
 
 [02:57:56] Art Bell:  
-Hale-Bopp. Yeah.
+Hale-Bopp.
+
+[02:57:57] Caller 40 (Bill):  
+Yeah.
 
 [02:57:57] Art Bell:  
 All right. Thanks for the call, sir. Maybe I'll turn that one into a new expression. It depends on how you say it. You know, if you're really fed up with the world and its condition, you say "Hale-Bopp" as opposed to saying "Hale-Bopp." It's all a matter of emphasis. From Steve. Now Steve is the guy who faxed about the living earth. Remember, Steve? He was the guy I put on the air with my guest Sunday on Dreamland, dear Art, he says, point taken. I suppose the difference between you and I is that I will not believe anything anyone tells me when speaking of the paranormal. Words don't do it for me. Now I do understand that sometimes a theory can jive with one's own personal experiences. I'm not a bomb thrower, but when I was in college, I had many debates about the living earth idea. As long as I've been arguing this subject, nobody has ever presented anything more than a feeling for evidence. I don't mean to insult your beliefs. Sorry if I have. I've been around the world more than once. I've seen things that I would not think could happen. I just think it's important to separate what is known from what could be. It could be the black helicopters are out there to do unspeakable harm. But we use our common sense to judge these claims. So let me ask you this, and I don't mean to be confrontational, in all seriousness. What experiences of yours, or things you have learned, that lean you in the direction of believing, not knowing as fact, the Earth is of a consciousness? What is it that makes you not dismiss this as just so much rubbish? I'm genuinely interested. Steve in Santa Barbara.

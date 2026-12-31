@@ -106,13 +106,25 @@ Okay. Yeah. Okay. But look at it from a showbiz point of view. It's fine right u
 Yeah.
 
 [00:24:57] Art Bell:  
-Then the downside is bigger than the short term. I agree with you.
+Then-
+
+[00:24:58] Caller 2:  
+Well-
+
+[00:24:58] Art Bell:  
+Then the downside is bigger than the short-term upside.
 
 [00:25:00] Caller 2:  
-I agree with you on that point. A logical observation you've made, and I agree with you. He's a mentalist, or he markets himself or books himself as a mentalist. Is that what he's doing? He's playing with our heads.
+I agree with you. I agree with you on that point. A logical observation you've made, and I agree with you. He's a mentalist, or he markets himself or books himself as a mentalist. Is that what he's doing? He's playing with our heads?
 
 [00:25:14] Art Bell:  
-He says mentalist. Yeah. Sure. I mean, yeah. I think he does some hypnotic stuff and suggestions. But yeah, sure.
+Yeah, he says mentalist. Yeah.
+
+[00:25:16] Caller 2:  
+Yeah.
+
+[00:25:17] Art Bell:  
+Sure. I mean, yeah. I think he does some hypnotic stuff and suggestions. But yeah, sure.
 
 [00:25:22] Caller 2:  
 How about this?
@@ -712,7 +724,19 @@ Yeah, I guess I'd have to say that's possible because from what we've seen with 
 Exactly.
 
 [01:11:43] Ted Bryant:  
-The little bit of astronomy that I would know would have to say, well, yeah, why not? But if I went into the geological evidence, you don't find it. You're looking at I mean the Cretaceous-Tertiary extinction and the crater that was found. That was one of the big ones, and then you have to go back into what we know here is the Permian, getting back 200. Now you've got me on time. It may only be 120 million years, 200 million years, and we're still looking for the crater impact of that one. And part of the problem is that we just do not have. We start to recycle a lot of crust in 200 million years. Over the 200 million year period, we get a big object on average about every 1 million years, and by a big object, an object that would be big enough to perturb the atmosphere, dropped in the ocean would set up a tsunami that would affect most of the coastline around an ocean. Over geological time, they're not that rare. When we come up to modern times, people thought, well, they're very rare. The sky is perfectly clear, and what I know is the sky is not clear. We've had debris that's fallen in, well and truly, in the last 2,000 years, but not on the big level that you're talking about with this Nemesis star.
+The little bit of astronomy that I would know would have to say, well, yeah, why not? But if I went into the geological evidence, you don't find it. You're looking at I mean the Cretaceous-Tertiary extinction and the crater that was found. That was one of the big ones, and then you have to go back into what we know here is the Permian, getting back 200. Now you've got me on time. It may only be 120 million years, 200 million years, and we're still looking for the crater impact of that one. And part of the problem is that we just do not have. We start to recycle a lot of crust in 200 million years.
+
+[01:12:22] Art Bell:  
+Yeah.
+
+[01:12:24] Ted Bryant:  
+Over the 200 million year period, we get a big object on average about every 1 million years.
+
+[01:12:29] Art Bell:  
+Really?
+
+[01:12:30] Ted Bryant:  
+And by a big object, an object that would be big enough to perturb the atmosphere, dropped in the ocean would set up a tsunami that would affect most of the coastline around an ocean. Over geological time, they're not that rare. When we come up to modern times, people thought, well, they're very rare. The sky is perfectly clear, and what I know is the sky is not clear. We've had debris that's fallen in, well and truly, in the last 2,000 years, but not on the big level that you're talking about with this Nemesis star, Planet X.
 
 [01:12:58] Art Bell:  
 Well, there's Nemesis. There you go. So you didn't know about it. There's even this, Ted. You know, Mars is so interesting. Mars, the recent satellite data. I'm sure you've heard about this. If the there's so much water on Mars, they just found out that if it were to melt, it would cover the surface of Mars all the way around to a distance of 1,500 feet. Now that's a lot of water, frozen water. So Mars once had an atmosphere, probably, and a lot of water above it, and all the rest of it. And there could have been life there. And if an event of the kind you're talking about that occurs even once a million years, or one of the even worse than that occurred, you know, a lot of people figure that Martians, if they were at all advanced, would have figured out a way to get the hell off Mars. And the most logical, simple place to come and bring the seeds that some people believe are us would be here, you know, to Earth. It'd be the easiest place from Mars and most logical too, because you know we're seem to have an atmosphere.
@@ -940,7 +964,7 @@ If you target the nuclear reactor, then you've got a Chernobyl type event, and t
 Oh.
 
 [01:45:17] Ted Bryant:  
-Now in Australia, to my knowledge, we didn't have any fallout from Chernobyl. If you had a nuclear war in India-Pakistan, you had one of the nuclear actors anywhere-a nuclear reactor that was destroyed, opened up, then you would get enormous amounts of pollution, and you have to be careful about where you are in a nuclear war. You have to the country that is upwind has an advantage. The country that is downwind doesn't have an advantage. And India is, to my mind, a little bit downwind of Pakistan. So if it lobs nuclear bombs into Pakistan, then it's going to get the fallout. If Pakistan lobs nuclear bombs into India, well, it can wait for a couple weeks before that radiation goes around the globe, and hopefully most of it washes out in the Indian monsoon and falls in Bangladesh and Southeast Asia, Japan, and China.
+Now in Australia, to my knowledge, we didn't have any fallout from Chernobyl. If you had a nuclear war in India-Pakistan, you had one of the nuclear actors anywhere-a nuclear reactor that was destroyed, opened up, then you would get enormous amounts of pollution, and you have to be careful about where you are in a nuclear war. You have to the country that is upwind has an advantage. The country that is downwind doesn't have an advantage. And India is, to my mind, a little bit downwind of Pakistan. So if it lobs nuclear bombs into Pakistan, then it's going to get the fallout. If Pakistan lobs nuclear bombs into India, well, it can wait for a couple weeks before that radiation goes around the globe, and hopefully most of it washes out in the Indian monsoon and falls in Bangladesh and Southeast Asia, Japan, and China before it gets back-
 
 [01:46:23] Art Bell:  
 I'm sure. I'm sure there are people staying up very late right now, thinking about exactly those things, aren't there?

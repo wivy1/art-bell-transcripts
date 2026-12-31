@@ -481,7 +481,7 @@ Okay, well, I just know that there's plenty of other cases where the original fi
 Mm-hmm. No, I agree. It's just there were discussions of the kind of pain he was in, and I'm not saying I completely exclude any hankiness, but he was in incredible pain, and he was this discussion had come up, and he took his life the way he would have. You know,
 
 [01:22:34] Art Bell:  
-What was he dying of?
+What was he dying of, Professor?
 
 [01:22:35] Stephen Rorke:  
 He had a variety of ailments. You know, he was considered disabled. Every step resulted in great pain, and the specific ailment relating to the pain leading up to his death. I mean, he was in pain for about 38 years of his life leading up to his death. But it was the pain was flared incredibly by the fact that he was in a van accident, and so it just compounded all of his problems. And again, he was in terrible pain. Every evidence he took his life because of that.
@@ -970,7 +970,7 @@ Hey there. Art, your voice and your mind are golden.
 Thank you.
 
 [02:06:25] Caller 10 (Sam):  
-And previously, some of the callers did, and now Dr. has identified the Van Allen radiation belt. And I brought this concern up to Richard Conspiracy Hoagland, some time ago, and he dismissed it as so much poppycock nonsense. He said because, well, it was just a very brief period, and they did have quote radiation shielding technology on board. Well, it seems I heard somewhere recently, some NASA officials said or identified the very real radiation threat as a reservation in returning to the moon. And so, I just think, Art, we've been lied to so many times. I think John Lear would corroborate Doctor's claims here that there is a parallel secret-
+And previously, some of the callers did, and now Dr. has identified the Van Allen radiation belt. And I brought this concern up to Richard Conspiracy Hoagland, some time ago, and he dismissed it as so much poppycock nonsense. He said because, well, it was just a very brief period, and they did have quote radiation shielding technology on board. Well, it seems I heard somewhere recently, some NASA officials said or identified the very real radiation threat as a reservation in returning to the moon. And so, I just think, Art, we've been lied to so many times. I think John Lear would corroborate Doctor's claims here that there is a parallel secret astronaut program.
 
 [02:07:30] Art Bell:  
 Well, we obviously we have been lied to, and we've been lied to a lot. And so, of course, after a period of time, the American public begins to doubt just about everything that our government says. So, is there reason to doubt here? There certainly are legitimate questions to be answered. And again, I would love to have-I really would, Doctor. There's got to be a dosimeter that rode along. Probably tons of them, because they were so concerned about radiation. So, we should really know how much, in totality, radiation was taken during the trip itself, during the period on the moon, all the rest of it. We should know. It should be public record.

@@ -225,7 +225,13 @@ Yeah.
 I would guess. Completely silent.
 
 [00:35:27] Caller 3:  
-Moving like a blimp, except not like a blimp. Very like it was on rails, moving slowly.
+Moving like a blimp, except not like a blimp.
+
+[00:35:31] Art Bell:  
+Uh-
+
+[00:35:32] Caller 3:  
+Very, like it was on rails, moving slowly.
 
 [00:35:38] Art Bell:  
 I, you know, a blimp could move that way. I would presume, but a blimp has to be propelled, as you well know.
@@ -315,10 +321,10 @@ Exactly.
 Then if it's that bad, then it's going to be awful.
 
 [00:40:15] Caller 4 (Sammy):  
-Well, that's what the American the candlestick.
+Well, that's what the American, the Canadian delegate was saying.
 
 [00:40:18] Art Bell:  
-But you see, my country's economy and yours is largely made up of small companies, not big.
+Yeah, but you see, my country's economy and yours is largely made up of small companies, not big.
 
 [00:40:26] Caller 4 (Sammy):  
 Exactly, I agree.
@@ -740,10 +746,16 @@ It's the only time in my life that's ever happened. I don't know how to turn it 
 You don't need to have another dream like that because you got the message. It was showing you what your psychic mind can do-that there are other ways of receiving information.
 
 [01:17:22] Art Bell:  
-Yeah, but that's time travel, in a way. Well, well, yes. In other words, it's knowledge of an event prior to it occurring in any given timeline.
+Yeah, but that's time travel, in a way.
+
+[01:17:25] Katia Romanoff:  
+Well-
+
+[01:17:26] Art Bell:  
+Well, yes. In other words, it's knowledge of an event prior to it occurring in any given timeline. That's-
 
 [01:17:32] Katia Romanoff:  
-That's not necessarily time travel. You know all the different theories of time and time layering, layers of time.
+Not necessarily time travel. You know all the different theories of time and time layering, layers of time.
 
 [01:17:41] Lauri Quinn Loewenberg:  
 So you're bending of time, and then you can get into well, what is time really?
@@ -947,7 +959,13 @@ And maybe some guys all the time.
 Yeah, it's their driving factor, the driving force in their life is that testosterone.
 
 [01:25:20] Art Bell:  
-Is that then yes? Is that then reflected in their dreams?
+Is that then-
+
+[01:25:21] Katia Romanoff:  
+So they-
+
+[01:25:21] Art Bell:  
+Yes. Is that then reflected in their dreams?
 
 [01:25:24] Katia Romanoff:  
 Oh yes, whatever's happening to you in your waking life is gonna come around when you're sleeping.
@@ -1988,7 +2006,7 @@ I can shut it off. I know I've done it for a few years now, where I could feel i
 Oh, that's really...
 
 [02:07:51] Caller 9 (John):  
-But I don't try to sleep at that point.
+But I know if I go to sleep at that point,
 
 [02:07:53] Art Bell:  
 That's really...
@@ -2243,16 +2261,22 @@ Well, let's find out, ladies.
 Well, it's true, yes and no. Okay. If a dream, a nightmare, propels you into the waking state before you normally would awaken, then it's a frightening dream. It's a nightmare. It makes your palms sweat, your heart race, you feel paralyzed. That's by definition a nightmare. But when we're in the emergent stage one of sleep, we're coming out of the REM state. And it's a peaceful. We're naturally waking up, and those are dreams. They're not nightmares. There is a difference.
 
 [02:27:17] Caller 11 (David):  
-Well, what I wanted to share with you is that being with this woman and taking on that task every single night that I slept with her, I woke up in a sweat during a dream that involved aliens attacking planes, blowing up the block down the street, things you know, just stuff like that. And the moment we broke apart and I moved away, I slept like a baby and have not. Know, I'm just-it was just like night and day.
+Well, what I wanted to share with you is that being with this woman and taking on that task every single night that I slept with her, I woke up in a sweat during a dream that involved aliens attacking planes, blowing up the block down the street, things you know, just stuff like that. And the moment we broke apart and I moved away, I slept like a baby and have not. You know, I'm just-it was just like night and day.
 
 [02:27:48] Katia Romanoff:  
 You know what that means.
 
 [02:27:50] Caller 11 (David):  
-That meant you were not where none of this surprises me at all. You know, and I just wanted to share that with you and with the audience.
+Oh, I-
+
+[02:27:50] Katia Romanoff:  
+That meant you were not where you should-
+
+[02:27:51] Caller 11 (David):  
+None of this surprises me at all. You know, and I just wanted to share that with you and with the audience, you know.
 
 [02:27:59] Art Bell:  
-You know. Well, I appreciate that, ladies. You said you know what that means. What does that mean? Oh, you know what? I just knocked one of my guests off, so I only have Lady.
+Well, I appreciate that. Ladies, you said you know what that means. What does that mean? Oh, you know what? I just knocked one of my guests off, so I only have Lady.
 
 [02:28:11] Lauri Quinn Loewenberg:  
 Oh, I guess that would be me.

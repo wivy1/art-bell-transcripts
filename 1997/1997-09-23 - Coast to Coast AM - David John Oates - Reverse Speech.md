@@ -1115,7 +1115,7 @@ Yeah,
 The whole thing. He just wouldn't let up.
 
 [00:46:37] David John Oates:  
-No, he really wouldn't. And I think a lot of it was reacting to the reversals themselves, which were full of hatred and anger and violence. And this next one, which is which the last one I want to play on him, pretty well sums up the whole lot, along with denied faith deserves to die. He's talking about some of the anger the blacks feel in American society and the slave reissues discussed forwards as well
+No, he really wouldn't. And I think a lot of it was reacting to the reversals themselves, which were full of hatred and anger and violence. And this next one, which is which the last one I want to play on him, pretty well sums up the whole lot, along with denied faith deserves to die. He's talking about some of the anger the blacks feel in American society and the slavery issue is discussed forwards as well.
 
 [00:47:05] Brother Theron (recording):  
 Amongst the minds of the people where they recognize that we will not get anything from being here in America. We are the descendants of slaves brought here on slave ships,
@@ -2397,7 +2397,7 @@ And I think I personally, I'm leaning towards room too. And I think he's, you kn
 I think it certainly is.
 
 [01:45:34] David John Oates:  
-Let me play it one more time. Okay, you know, I mean, this is a guy who's very serious. He believes what he's saying. He's generally scared, but particularly in this next reversal, I'm going to play, which I would say, well over 50% of the people who emailed me also found this reversal as well.
+Let me play it one more time. Okay, you know, I mean, this is a guy who's very serious. He believes what he's saying. He's genuinely scared, but particularly in this next reversal, I'm going to play, which I would say, well over 50% of the people who emailed me also found this reversal as well.
 
 [01:45:58] Unknown Speaker 6 (recording):  
 They want the major population centers wiped out, so that the few that are left will be more easily controllable.
@@ -3198,13 +3198,37 @@ If for no other reason, as it was the very first reversal I ever found in human 
 It's one small step for man. One giant leap for mankind.
 
 [02:25:18] David John Oates:  
-Okay, and in reverse, man will spacewalk. Man will spacewalk. And again. Man will spacewalk. I mean, you know, it's very clear. Let's just run it forwards and backwards. It's one small step for man, man for space.
+Okay, and in reverse, "Man will spacewalk."
 
-[02:25:38] Art Bell:  
-Okay, no question about that one.
+[02:25:23] Neil Armstrong (reversed recording):  
+Man will spacewalk.
 
-[02:25:39] David John Oates:  
-Yeah, you know, it's obviously his hope for mankind as he moves towards into space.
+[02:25:25] Art Bell:  
+Hm.
+
+[02:25:25] David John Oates:  
+And again.
+
+[02:25:27] Neil Armstrong (reversed recording):  
+Man will spacewalk.
+
+[02:25:29] David John Oates:  
+I mean, you know, it's very clear. Let's just run it forwards and backwards.
+
+[02:25:33] Neil Armstrong (recording):  
+It's one small step for man.
+
+[02:25:36] Neil Armstrong (reversed recording):  
+Man will spacewalk.
+
+[02:25:38] David John Oates:  
+Okay, a classic.
+
+[02:25:39] Art Bell:  
+No question about that one.
+
+[02:25:40] David John Oates:  
+Yeah, you know, it's obviously his hope for mankind as he moves forwards into space.
 
 [02:25:46] Art Bell:  
 All right, I have a quick question for you, Arthur. Please ask David if he has ever reversed someone talking in their sleep. That's Mary in Longmont, Colorado.
@@ -3249,10 +3273,25 @@ Thank you, then. What is your celebration plan now?
 Oh, several cups of tea.
 
 [02:27:28] David John Oates:  
-Several cups of tea,
+Several cups of tea, and backwards he says, "Used to smoke the best marijuana."
 
-[02:27:31] David John Oates:  
-And back of these days used to smoke the best marijuana. Yes, the smoke will get her warm. Ha! And again. Yes, the smoke will get her warm. From the similar to reverse on Clinton tonight. They pay for dope, whatever that means, referring to the FDA. Okay, and here's your favorite reversal. I haven't played it for a while now. This is my daughter reaching. I'm chasing her around the room with the tape player.
+[02:27:35] Bob Hawke (reversed recording):  
+Used to smoke the best marijuana.
+
+[02:27:38] Art Bell:  
+Ha! Ha!
+
+[02:27:39] David John Oates:  
+And again.
+
+[02:27:41] Bob Hawke (reversed recording):  
+Used to smoke the best marijuana.
+
+[02:27:43] Art Bell:  
+Ha ha ha.
+
+[02:27:45] David John Oates:  
+Probably similar to the reverse on Clinton tonight. They pay for dope, whatever that means, referring to the FDA. Okay, and here's your favorite reversal. I haven't played it for a while now. This is my daughter reaching. I'm chasing her around the room with the tape player.
 
 [02:28:04] Art Bell:  
 This is my favorite. Yes, and he's actually got a tape player in her face. This is before she could talk, folks.

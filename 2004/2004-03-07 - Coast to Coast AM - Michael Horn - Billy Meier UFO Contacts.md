@@ -863,7 +863,13 @@ But we're on. What I want from you is the. You know, I guess that's sort of a ba
 Oh yeah, sure there were.
 
 [01:12:46] Art Bell:  
-Okay, then just give us examples. Okay, and you don't have to pull them all up on the...
+Okay, then just give us examples.
+
+[01:12:48] Michael Horn:  
+Okay.
+
+[01:12:48] Art Bell:  
+And you don't have to pull them all up on the computer.
 
 [01:12:50] Michael Horn:  
 Okay, because some of this I do know by heart, but the newspaper articles.
@@ -1058,10 +1064,10 @@ And by the way, if you want to reach me by email, it's easy to do. I'm `artbell@
 I agree.
 
 [01:30:41] Art Bell:  
-So what is it? Is it the Plejarens? Is that Plejarens?
+So what is it? Is it the Plejarens? Is that-
 
 [01:30:44] Michael Horn:  
-Yeah, they actually called you know they keep correcting us that they're something called the Plejaren, as in like the Plejaren people. Without an S, it's not going to kill it to say the Plejarens. I was calling them the Plejarens, and they got a letter from one of the people in Switzerland. Well, technically, it's the Plejaren. You know, okay, fine, all right, whatever. But what I wanted to say about this because we're going to lay out the stuff that you're just you know kind of announcing. Prophecy and prediction are two separate things by definition here, and prophecy, as far as they're concerned, relates or refers rather to events, negative events, because usually you don't have to be warned about positive things, but negative events that will occur if we don't alter thoughts, actions.
+Plejaren, yeah, they actually called you know they keep correcting us that they're something called the Plejaren, as in like the Plejaren people. Without an S, it's not going to kill it to say the Plejarens. I was calling them the Plejarens, and they got a letter from one of the people in Switzerland. Well, technically, it's the Plejaren. You know, okay, fine, all right, whatever. But what I wanted to say about this because we're going to lay out the stuff that you're just you know kind of announcing. Prophecy and prediction are two separate things by definition here, and prophecy, as far as they're concerned, relates or refers rather to events, negative events, because usually you don't have to be warned about positive things, but negative events that will occur if we don't alter thoughts, actions.
 
 [01:31:31] Art Bell:  
 Yes.
@@ -1118,7 +1124,31 @@ Let's hit the high points.
 Well, they're all low points because.
 
 [01:33:15] Art Bell:  
-That's fine. Right. Most news is the news at 5:30 by any of the networks. It's all low points. It's the nature of news. So just go ahead and.
+That's fine.
+
+[01:33:17] Michael Horn:  
+Right.
+
+[01:33:17] Art Bell:  
+Most news is the news at 5:30
+
+[01:33:19] Michael Horn:  
+Right.
+
+[01:33:19] Art Bell:  
+By any of the networks. It's all low points.
+
+[01:33:21] Michael Horn:  
+What I-
+
+[01:33:21] Art Bell:  
+It's the nature of news. So just go ahead
+
+[01:33:22] Michael Horn:  
+Nature of news.
+
+[01:33:22] Art Bell:  
+And let's do it.
 
 [01:33:22] Michael Horn:  
 Okay. So to do this, I have to just explain that the prophecies are not given in a chronological order for the reason they explain that if we knew exactly what was coming when, in an we would simply try to alter the event.
@@ -1130,7 +1160,19 @@ Isn't that the idea?
 Yes, but what they're trying to get us to do is to see the big picture and to make some very profound changes in our individual and collective behavior and consciousness.
 
 [01:33:48] Art Bell:  
-All right, having said all that, lay it on us. I want to hear it.
+All right, having
+
+[01:33:49] Michael Horn:  
+Oh-
+
+[01:33:49] Art Bell:  
+Said all that,
+
+[01:33:50] Michael Horn:  
+All right.
+
+[01:33:50] Art Bell:  
+Lay it on us. I want to hear it.
 
 [01:33:51] Michael Horn:  
 All right. So in order to do it, I have to read it from some of this document or try to paraphrase it. So I'm going to jump here to something in the middle of a page where it says, and it will be that the fanatics of Islam will rise up against the countries of Europe, and all will shake and quiver. This is from 1987. Everything in the West will be destroyed. England will be conquered and thrown down to the lowest level of misery, and the fanatics and warriors of Islam will retain their power for a long time. However, not only Europe will be affected, but ultimately all the countries and peoples of the Earth, as the Great Horror expands to a war that will encompass the entire world. After the turn of the Millennium, the Papacy will exist only a short period. Pope John Paul II is the third from last in this position. After him, only one additional Pope will follow. Then a Pontifex Maximus follows, who will be known as Petrus Romanus. I think other people have said this too. Under his religious rule, the end of the Catholic Church will come, and a total collapse becomes inevitable.
@@ -1281,7 +1323,13 @@ No, that's fine. Kevin in Richmond, Virginia, for example, says after reading se
 Well, they actually he has written about that. He's called them, you know, depraved and murderous and the fanatics now not all of Islam because they've also distinguished.
 
 [01:51:47] Art Bell:  
-Well, of course not all of Islam. Everybody knows that not right now.
+Well, of course not all of Islam. Everybody knows that. Not right now,
+
+[01:51:50] Michael Horn:  
+Right.
+
+[01:51:50] Art Bell:  
+But-
 
 [01:51:51] Michael Horn:  
 They talked about the fanatics, the people who and he's criticized Yasser Arafat and the and the Palestinians, the Israelis, the Iraqis. When the Serb, you know, when the war in Yugoslavia was going on, they were calling all these people wannabe Rambos and insane people. I'm focusing on this stuff because this now is the information that appears, and is here for us to either disregard if we don't like it, we can just ignore it.
@@ -1535,7 +1583,7 @@ Marcel Vogel held 32 patents at IBM. His video analysis is available. Buy my DVD
 You need to understand that all those tests do not prove. All that all they're going to do is say, well, okay, the densitometer is going to tell you how much light actually went through the film, how dense the media is on the film.
 
 [02:03:26] Michael Horn:  
-No, you'll get edge enhancement. You'll be able to -
+No, you'll get edge enhancement. You'll be able to find out-
 
 [02:03:28] Caller 1 (Vaughn):  
 Well, edge enhancement we can do with Photoshop, and that's been done before. But it still does not prove that that item in the photo is what it's claimed to be. Because hoaxes of photos have been going on since the mid 90s or 18th century.
@@ -2180,13 +2228,37 @@ If what exists already.
 Yes, but what you need to convince Billy of is that the American people aren't going to believe B until they believe A, and anything he can give you to confirm A will go a long way in promulgating the belief in B.
 
 [02:39:41] Michael Horn:  
-Okay, Art. I think we still have two things: the video that pans 300 feet across.
+Okay, Art. I think we still have two things: the video that pans 300 feet across in broa-
 
 [02:39:46] Art Bell:  
-You got a lot. That's why you're here, brother, on the air because there's a lot of evidence
+You've got a lot. That's why you're here, brother,
+
+[02:39:49] Michael Horn:  
+Right.
+
+[02:39:49] Art Bell:  
+On the air
+
+[02:39:49] Michael Horn:  
+Yeah.
+
+[02:39:50] Art Bell:  
+Because there's a lot of evidence.
 
 [02:39:51] Michael Horn:  
-And the sounds. I mean, that's still it's that's level one evidence. It's physical evidence. So I'll carry the message, but you know I'll do my best. That's all I can tell you.
+And the sounds. I mean, that's still, it's, that's-
+
+[02:39:53] Art Bell:  
+Yeah, yeah.
+
+[02:39:54] Michael Horn:  
+Level one evidence.
+
+[02:39:55] Art Bell:  
+Yep, yep.
+
+[02:39:55] Michael Horn:  
+It's physical evidence. So I'll carry the message, but you know I'll do my best. That's all I can tell you.
 
 [02:39:59] Art Bell:  
 All right, first-time caller line. You're on the air with Michael Horn. Hi.

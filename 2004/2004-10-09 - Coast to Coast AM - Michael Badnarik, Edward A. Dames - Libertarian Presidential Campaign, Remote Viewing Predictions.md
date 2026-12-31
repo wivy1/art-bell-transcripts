@@ -290,7 +290,7 @@ That website would be `badnarik.org`.
 That is?
 
 [00:25:43] Michael Badnarik:  
-B-A-D-N-A-R-I-K.
+B as in boy, A, D as in dog, N-A-R-I-K dot org.
 
 [00:25:47] Art Bell:  
 One more time.

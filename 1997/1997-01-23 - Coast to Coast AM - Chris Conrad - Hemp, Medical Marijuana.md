@@ -90,7 +90,10 @@ All right. So that's how it. I guess was there more to it yet? In other words, w
 Right, and that's why the news media, particularly the Hearst newspaper chains, started promoting all these stories about the dangers of marijuana because they had the timber resources and the papermaking resources that hemp was challenging.
 
 [00:09:52] Art Bell:  
-Is that a problem today, in the converse way?
+Is that a problem today?
+
+[00:09:55] Chris Conrad:  
+In the converse way-
 
 [00:09:56] Art Bell:  
 For them, in other words, if hemp was legal today, would they have a big money problem?
@@ -234,19 +237,31 @@ When then in America did the smoking of cannabis become popular?
 Well, there was a discovery by a British surgeon who went to India in the 1840s, who came over and when he did his work in India, he found all these medical benefits of cannabis. So he reported it to the British medical associations and societies, and that was later on worked its way into America. So around the 1850s or so, we had cannabis coming into this country. But when it really became popularized was after 1876, because at the Centennial Exposition, they had a Turkish booth, I believe it was Turkish, where they had hashish smoking was one of the things that people went in. You know, if you've been to a world fair, you know what it's like. So they had one of these, and you went into the Turkish booth, and you got got to lay on pillows and smoke hashish out of giant water pipes, which was quite a popular phenomenon. And from there on, it became rather popularized again with the idea that it only came from India. But meantime, we definitely had the jazz scene and the Mexican Americans that were smoking the herb. And so around the turn of the century, that was beginning to be popularized, and then became very popular once alcohol was prohibited.
 
 [00:30:38] Art Bell:  
-All right, and recall for me the year it became no longer illegal.
+All right, and recall for me the year it became no longer legal.
 
 [00:30:42] Chris Conrad:  
 1937.
 
 [00:30:43] Art Bell:  
-1937. Effective. So, so in other words, basically from 1876 through 1937, cannabis was legal.
+1937. So-
+
+[00:30:44] Chris Conrad:  
+Effective January the first, nineteen-
+
+[00:30:46] Art Bell:  
+So in other words, basically from 1876 through 1937, cannabis was legal.
 
 [00:30:54] Chris Conrad:  
-Yes, yeah,
+Yes, yeah, definitely.
 
 [00:30:57] Art Bell:  
-Definitely. But those were the good old days. Now there weren't a lot of random murders. The crime rate was much lower per capita. Things were not awful. Brains were not totally fried. I mean, that's a lot of years. 1876, 1937.
+But those were the good old days.
+
+[00:30:59] Chris Conrad:  
+Mm-hmm.
+
+[00:30:59] Art Bell:  
+Now there weren't a lot of random murders. The crime rate was much lower per capita. Things were not awful. Brains were not totally fried. I mean, that's a lot of years. 1876, 1937.
 
 [00:31:14] Chris Conrad:  
 Right, and in fact, when they had the hearings for the Marijuana Tax Act, one of the things that was quite conspicuous is that no one from the Department of Health came forward to say that marijuana was a risk. Nobody from the Department of Agriculture came forward and said that they were having a problem with cannabis being stolen from fields, and no one came from the Children's Department. And in fact, the American Medical Association, which testified against making cannabis illegal, pointed out all these facts. That the only people who were against it were a couple of newspaper headlines, and the Department of Narcotics, the Bureau of Narcotics, were the only people who were in favor of that law when it was introduced. And one other point that really is worth mentioning here is that at the time, one of the big reasons why Harry Anslinger was saying we need to make it illegal, he said it was becoming a big problem. 60,000 Americans smoked marijuana. Well, now that's been illegal for 60 years. They're saying 60 to 75 million Americans smoke marijuana.
@@ -621,10 +636,16 @@ The way that the clubs that I've been visiting and talking to the people that ar
 But it could be done on diagnosis only. They could come in, prove they're HIV positive, or they're presently being treated with chemotherapy, or glaucoma, or how many different things, and get issued an ID based on that, short of a physician recommendation, because you're not going to get those.
 
 [01:06:57] Chris Conrad:  
-Actually, this is really the big problem: is that because the law requires a physician's recommendation, there are thousands of patients who were before the election were getting marijuana from these clubs simply because they had a condition like AIDS, most commonly in San Francisco, I guess, and AIDS and cancer are the two biggest groups that are using this medicine right now. But since the election, because of that specific requirement for a physician's recommendation, the clubs are having to turn away a lot more people than they actually were before. It was an unfortunate aspect of the language that it actually had. Well, it wasn't intended to have a converse effect, but when the federal government threatened to all these doctors, a lot of doctors have in fact rescinded their recommendations. And the worst of all, Art, is the doctors who are dealing with the really people in the worst condition. You know, if you're a doctor who has patients, you have to prescribe morphine too. Right now, and then you tell them, well, they're afraid,
+Actually, this is really the big problem: is that because the law requires a physician's recommendation, there are thousands of patients who were before the election were getting marijuana from these clubs simply because they had a condition like AIDS, most commonly in San Francisco, I guess, and AIDS and cancer are the two biggest groups that are using this medicine right now. But since the election, because of that specific requirement for a physician's recommendation, the clubs are having to turn away a lot more people than they actually were before. It was an unfortunate aspect of the language that it actually had. Well, it wasn't intended to have a converse effect, but when the federal government threatened to all these doctors, a lot of doctors have in fact rescinded their recommendations. And the worst of all, Art, is the doctors who are dealing with the really people in the worst condition. You know, if you're a doctor who has patients you have to prescribe morphine to-
 
-[01:07:58] Art Bell:  
-Chris. They're afraid of that. Listen, hold on. We're at the top of the hour. We'll be right back, and we will open the lines.
+[01:07:55] Art Bell:  
+Right.
+
+[01:07:55] Chris Conrad:  
+Now, and then you tell them, well, try marijuana.
+
+[01:07:57] Art Bell:  
+They're afraid, Chris. They're afraid of that. Listen, hold on. We're at the top of the hour. We'll be right back, and we will open the lines.
 
 [01:09:25] Art Bell:  
 We are talking about marijuana with Chris Conrad, hemp, marijuana. Chris Conrad is founder and global operations director of the Business Alliance for Commerce in Hemp or BACH. B-A-C-H. Director of the Family Council on Drug Awareness and a board member of the Hemp Industries Association. He is the designing curator of the International Hash Marijuana Hemp Museum located in Amsterdam, Holland. And we're going to find out how much he had to do with Prop. 215 in a moment. I haven't actually asked that yet. And then we're going to go to the telephone. So if you have questions, and I know you do, because the lines have been in gridlock for some time now, warm up your auto dialer and come on in.
@@ -726,13 +747,13 @@ Yeah, but Chris, you know what though? Tell me, whether or not you're smoking po
 How do you know that, sir? I mean, what are you basing that on?
 
 [01:13:24] Caller 1:  
-Well, I'm basing it on true life story.
+Well, I'm basing it on true life story. I watched a woman die.
 
 [01:13:26] Art Bell:  
-No, you're basing it on your girlfriend, sir, who didn't smoke. You said she didn't smoke. She took the pills. Well,
+No, you're basing it on your girlfriend, sir, who didn't smoke. You said she didn't smoke. She took the pills.
 
 [01:13:32] Caller 1:  
-She did take the pills, and it didn't work. And then she smoked, and that didn't work either.
+Well, she did take the pills, and it didn't work. And then she smoked, and that didn't work either.
 
 [01:13:38] Art Bell:  
 Ah.
@@ -741,10 +762,7 @@ Ah.
 The only thing that worked was morphine.
 
 [01:13:41] Art Bell:  
-Ah.
-
-[01:13:42] Caller 1:  
-All right. Now.
+Ah. All right. Now you-
 
 [01:13:42] Chris Conrad:  
 Was she using it for pain, or for her appetite, or for rest? What exactly was she trying to achieve?
@@ -1161,10 +1179,22 @@ Yeah, please.
 You stated that the people who signed the Constitution and so forth stated that hemp should be considered to be necessary for the security of this country.
 
 [01:50:50] Chris Conrad:  
-Thomas, pardon? Thomas Jefferson said that.
+Thomas Jefferson.
+
+[01:50:51] Caller 9 (Monty):  
+Well, and- Pardon?
+
+[01:50:52] Chris Conrad:  
+Thomas Jefferson said that.
 
 [01:50:53] Caller 9 (Monty):  
-Right. Well, essentially at that time that was true because hemp was used in the making of ropes and it was needed for the rigging of ships and for carrying cargoes, you know, both on land and sea. As by all they had at that time, except for jute and flax, and the marijuana plant, seeing as at times can be seen growing as high as 15 feet, would have the longest fiber. Therefore, it was the most efficient. In fact, that's not necessarily true at this time. I mean, it's no longer that big a need for, for a natural...
+Right.
+
+[01:50:53] Chris Conrad:  
+Yeah.
+
+[01:50:54] Caller 9 (Monty):  
+Well, essentially at that time that was true because hemp was used in the making of ropes and it was needed for the rigging of ships and for carrying cargoes, you know, both on land and sea. As by all they had at that time, except for jute and flax, and the marijuana plant, seeing as at times can be seen growing as high as 15 feet, would have the longest fiber. Therefore, it was the most efficient. In fact, that's not necessarily true at this time. I mean, it's no longer that big a need for, for a natural...
 
 [01:51:27] Art Bell:  
 Officer and Chris, we're at the top of the hour. Officer, do you want to hang in there?
@@ -1609,7 +1639,19 @@ Well, they found two areas. Well, overall, the person who was had cannabis in th
 Right, alcohol works on everything.
 
 [02:28:26] Chris Conrad:  
-They weren't as straight driving down the road. They wove a little bit. They didn't go out of the lane, but they did within the lane. They tend to weave a little bit more. And the other one is that they didn't look at their speedometer as much. However, they were also driving slower. So even though they weren't looking at the speedometer, they were not speeding. In fact, they were driving faster than they were usually.
+They weren't as straight driving down the road. They wove a little bit. They didn't go out of the lane, but they did within the lane. They tend to weave a little bit more. And the other one is that they didn't look at their speedometer as much. However, they were also driving slower. So even though they weren't looking at the speedometer-
+
+[02:28:41] Art Bell:  
+Slower.
+
+[02:28:42] Chris Conrad:  
+They were not speeding.
+
+[02:28:43] Art Bell:  
+All right.
+
+[02:28:43] Chris Conrad:  
+They thought they were driving faster than they were usually, in fact.
 
 [02:28:45] Art Bell:  
 I see. All right. West of the Rockies, you're on the air with Chris Conrad. Hi.

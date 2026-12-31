@@ -97,10 +97,16 @@ I'll be darned! So there are plenty of spots. Anyway, after all, it's an RV. I t
 Yes, you can. Yes, you can. You can put it right on top of it, and any blend will work. And I'm using 100%. A lot of the truckers that run in cold weather like to use a B20, which they say runs better in cold weather, and when we get into cold weather in the winter, we'll probably use a blend also. But right now we're using 100%.
 
 [00:16:39] Art Bell:  
-So, what happens when it gets cold? Does it tend to congeal in somewhere?
+So, what happens when it gets cold? Does it tend to congeal in some way or some-
 
 [00:16:44] Willie Nelson:  
-It gets a little thicker, I think, in real cold weather. And if it wasn't for that, it could be used in airplanes. So, eventually, I think they'll work all that out.
+It gets a little thicker, I think.
+
+[00:16:46] Art Bell:  
+Okay.
+
+[00:16:47] Willie Nelson:  
+In real cold weather. And if it wasn't for that, it could be used in airplanes. So, eventually, I think they'll work all that out.
 
 [00:16:54] Art Bell:  
 All right, Willie. If it were in mass production, for you know all across America for the truckers, and they use a lot of fuel, and fuel's getting really expensive. Any idea what the cost per gallon, as compared to gasoline or you know regular diesel, might be?
@@ -550,13 +556,13 @@ It's not a rumor; it's a fact.
 It's a fact. And where are these seven?
 
 [00:38:47] Caller 9:  
-Well, I don't have their exact.
+Well, I don't have their exact location.
 
 [00:38:48] Art Bell:  
 Oh darn! You don't.
 
 [00:38:49] Caller 9:  
-It's a known fact.
+But it's a known fact.
 
 [00:38:50] Art Bell:  
 Is it? And who knows this fact?
@@ -1480,7 +1486,19 @@ And because they are so dysfunctional, you see evidence of mental illness in hau
 You're right. Well, I mean, a lot of it seems crazy. What's done, and you know the displays put on, and the rest of that. It does seem kind of crazy.
 
 [02:03:36] Peter Novak:  
-Yeah. The other half of the coin is the poltergeist. I think that the haunting ghost and the poltergeist, we're looking at two, the two different halves of the mind. Whereas the haunting ghost tends to be completely frozen in their own memories and their own emotions, and they're completely subjective and they're not aware of what's going on around them. The exact opposite is true about poltergeists. They don't seem to have any memories or emotions of their own, and they seem to be completely focused on what's going on around them. They're completely objective oriented.
+Yeah. The other half of the coin is the poltergeist. I think that the haunting ghost and the poltergeist, we're looking at two, the two different halves of the mind.
+
+[02:03:47] Art Bell:  
+Right.
+
+[02:03:48] Peter Novak:  
+Whereas the haunting ghost tends to be completely frozen in their own memories and their own emotions.
+
+[02:03:54] Art Bell:  
+Right.
+
+[02:03:55] Peter Novak:  
+And they're completely subjective and they're not aware of what's going on around them. The exact opposite is true about poltergeists. They don't seem to have any memories or emotions of their own, and they seem to be completely focused on what's going on around them. They're completely objective oriented.
 
 [02:04:11] Art Bell:  
 Huh. I suppose that's true. Huh. But there must be then also. Well, I guess I shouldn't say must. Are there a group then that go where it to a traditional? Do they get to a traditional heaven or something in between, or where do the rest of these souls that don't become poltergeists or ghosts go?
@@ -1855,7 +1873,7 @@ Hi there. I have a few things that might help clear a little bit of this up with
 Yes.
 
 [02:25:01] Caller 14 (Brandy):  
-Familiar?
+You familiar?
 
 [02:25:02] Art Bell:  
 Yes.
@@ -1933,7 +1951,13 @@ No, this is a Republican.
 This is a Republican, conservative.
 
 [02:29:27] Peter Novak:  
-The left brain mind recognizes details and differences between itself and other people, and that's because it sees itself as a whole unto itself. Everything else is separate from itself. Whereas the unconscious, the right brain, sees itself as -
+The left brain mind recognizes details and differences between itself and other people.
+
+[02:29:34] Art Bell:  
+Yes.
+
+[02:29:34] Peter Novak:  
+And that's because it sees itself as a whole unto itself. Everything else is separate from itself. Whereas the unconscious, the right brain, sees itself as -
 
 [02:29:47] Art Bell:  
 Yes.

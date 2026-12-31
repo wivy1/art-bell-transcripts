@@ -65,10 +65,16 @@ Mm-hmm. Do you think that this power- well, you have no way of knowing, of cours
 That's the real concern, Art. We certainly do need some sort of standby emergency powers for the president in the event of a catastrophic event, say like if the September 11th attacks had been directed against the White House in the Capitol instead of the World Trade Center.
 
 [00:10:40] Art Bell:  
-Some evidence actually, they they were and certainly yes,
+Some evidence, actually, they were, and the plane-
 
-[00:10:43] Harry Helms:  
-Flight 93 seems to have been heading toward either the White House or the Capitol.
+[00:10:42] Harry Helms:  
+Certainly, yes. Flight 93
+
+[00:10:44] Art Bell:  
+Yeah.
+
+[00:10:44] Harry Helms:  
+Seems to have been heading toward either the White House or the Capitol.
 
 [00:10:47] Art Bell:  
 Now, do they have vast underground control centers for all of this?
@@ -596,7 +602,13 @@ Nationwide, how many of these illicit stations do you think are on the air, Harr
 At any given time on the AM band, for example, I would say there must be dozens. It's hard to keep track because they come and go, and there's no central registry or database for these stations on shortwave, typically maybe a dozen to 18 pirates will be active on a given weekend.
 
 [00:33:51] Art Bell:  
-Uh huh. Have you ever? I know you can see you're a ham operator here. Earlier in your radio career, Harry, we all have some less than white blotches early in our life. Did did you ever venture into the world of? Maybe I shouldn't ask this. Should I? What? I'm not going to ask that at all.
+Uh huh. Have you ever? I know you can see you're a ham operator here. Earlier in your radio career, Harry, we all have some less than white blotches early in our life. Did did you ever venture into the world of? Maybe I shouldn't ask this. Should I?
+
+[00:34:14] Harry Helms:  
+Moi?
+
+[00:34:19] Art Bell:  
+I'm not going to ask that at all.
 
 [00:34:21] Harry Helms:  
 I take the Fifth Amendment.
@@ -770,10 +782,7 @@ Seven years, what?
 This month, I've been doing your show for seven years.
 
 [00:48:29] Art Bell:  
-Wow. Yeah, that's quite a while. All right. Long enough, some would suggest, for some of what you've forecast to have come true, and you know, some of it has. And that's what people forget when they. I had a guy calling up last night, frantically. Ed Dames is wrong.
-
-[00:48:45] Art Bell:  
-Ed Dames is wrong. Well, you know, I get these things in email, and I get them all the time. People who just hate your guts. I mean, they just hate your guts, and they say you've never had anything right, and that is incorrect. I've documented quite a bit over. And I got this in email, looking at the Coast to Coast website. I see Major Dames scheduled for this weekend. Please remember to tell him about the baby formula scandal. Told you about a few weeks ago. To remind you, FBI investigating baby formula ring in Texas and throughout the country with ties to Middle Eastern terrorist organizations. Now, you remember the whole big thing about baby formula, Ed?
+Wow. Yeah, that's quite a while. All right. Long enough, some would suggest, for some of what you've forecast to have come true, and you know, some of it has. And that's what people forget when they. I had a guy calling up last night, frantically. "Ed Dames is wrong! Ed Dames is wrong!" Well, you know, I get these things in email, and I get them all the time. People who just hate your guts. I mean, they just hate your guts, and they say you've never had anything right, and that is incorrect. I've documented quite a bit over. And I got this in email, looking at the Coast to Coast website. I see Major Dames scheduled for this weekend. Please remember to tell him about the baby formula scandal. Told you about a few weeks ago. To remind you, FBI investigating baby formula ring in Texas and throughout the country with ties to Middle Eastern terrorist organizations. Now, you remember the whole big thing about baby formula, Ed?
 
 [00:49:24] Edward A. Dames:  
 Well, what I mentioned was that as part of a as training officer for the military team, and this was about 16 years ago, we were looking ahead at events over the horizon. That had nothing to do with Department of Defense priorities, but as a training officer, I could slip Mickey's in now and then, which is good for the team because you want to work a variety of different targets to keep people on their toes, so their imagination doesn't, so you don't condition yourself to think that you're dealing with yet another military target, and you think yourself into a box. So I would give them targets over the horizon, and what we were seeing were a great number of human babies dying of starvation and disease. So when I hired all of the original military team members, and then later on trained civilians to be world-class remote viewers. We relooked this particular topic to see what was going on, and it looks at this juncture as if it isn't because of poison formula or milka, or it is because there are no cows. Cows are diseased and dying, and that appears to be the reason why over the horizon babies have no milk and cows' milk. That is.
@@ -1389,13 +1398,25 @@ We all know that's been going on, sure.
 Right, and they know what's going on too more than the U.S. does. We used to joke around as intelligence officers. If you really wanted to know what's going on in Area 51, you call the Soviet embassy. They'll tell you because they have to know.
 
 [01:37:39] Art Bell:  
-Yeah, the first clear pictures of Area 51 came from guess where Russian satellites. Yeah,
+Yeah.
+
+[01:37:39] Edward A. Dames:  
+We can do it as a hobby.
+
+[01:37:40] Art Bell:  
+The first clear pictures of Area 51 came from, guess where? Russian satellites.
+
+[01:37:45] Edward A. Dames:  
+Mm-hmm.
+
+[01:37:45] Art Bell:  
+Yeah. It's true.
 
 [01:37:46] Edward A. Dames:  
-They have to be on their toes. We can do it as a
+They have to be on their toes. We can do it as a- Oh, this will be interesting.
 
-[01:37:48] Art Bell:  
-Oh this will be interesting. Okay, well, so you're right about China. They're economic giants. They're not going to make the same mistake the Soviets made.
+[01:37:49] Art Bell:  
+Okay, well, so you're right about China. They're economic giants. They're not going to make the same mistake the Soviets made.
 
 [01:37:55] Edward A. Dames:  
 Now they're going into space soon.
@@ -1556,8 +1577,11 @@ You don't. You don't think they're aware?
 [01:45:59] Edward A. Dames:  
 No, they are not. They're aware of the possibility. But even if they're aware of the possibility, they would never be able to have chain of custody if it really happened, Art. That's why it's so classified. That's why clandestine special operations-you never know what hits you. Who was that masked man? You don't know what country it was.
 
+[01:46:17] Art Bell:  
+Sure enough.
+
 [01:46:18] Edward A. Dames:  
-Our CIA guys, who you know, were hired guns. They're not allowed to have any identifying characteristics, including tattoos. All their weapons are marked. You know, they're from Bulgaria and Sweden or wherever the heck. You don't have chain of custody tracked back to the United States. What it's all about.
+Our CIA guys, who, you know, are hired guns. They're not allowed to have any identifying characteristics, including tattoos. All their weapons are marked. You know, they're from Bulgaria and Sweden or wherever the heck. You don't have chain of custody tracked back to the United States. What it's all about.
 
 [01:46:35] Art Bell:  
 Gotcha, Ed. All right, stand by. We've got a lot of territory to cover. To be sure. Can you imagine letting a weapon of that nature go? No matter who it was who let it go, and suddenly all the wheat everywhere simply began to die, and pretty quickly at that. From the high desert in the middle of the night. This is Coast to Coast AM.
@@ -1768,11 +1792,17 @@ Well, if you're going to need to be underground for two weeks, Ed, that's a fair
 [02:05:26] Edward A. Dames:  
 You need to think about it now, right now. Where would you go? Are there subway tunnels around? Are there basements? Something else like that? If they're not, it's best to kind of keep that in the back of your mind now, in case this particular little announcement that I'm making, which I'm sure is just entertainment to most people, and just in case it's true, I would suggest to many of your listeners that you just might want to think about where would you go if the winds picked up to 300 miles an hour.
 
+[02:05:57] Art Bell:  
+Huh.
+
+[02:05:58] Edward A. Dames:  
+And-
+
 [02:05:58] Art Bell:  
-And
+Well, I-
 
 [02:05:59] Edward A. Dames:  
-Well, we haven't even talked about: what would happen to the to coastlines if the Earth turns on its axis, 17 degrees? Then we're looking at like the city off the coast of Cuba that's 2,200 feet underwater. How did that happen? It didn't just sink.
+Now we haven't even talked about what would happen to coastlines if the Earth turns on its axis, 17 degrees? Then we're looking at like the city off the coast of Cuba that's 2,200 feet underwater. How did that happen? It didn't just sink.
 
 [02:06:14] Art Bell:  
 You're suggesting something of this magnitude occurred to drop that city?
@@ -2302,7 +2332,10 @@ It's an honor to speak to you both. My question back with the appearance of Hale
 That's correct.
 
 [02:38:19] Caller 6 (Lele):  
-I wonder if that's still a viable projection, and if there's any correlation between that pathogen and the pathogen he speaks of with the Chinese weapon. Ed,
+I wonder if that's still a viable projection, and if there's any correlation between that pathogen and the pathogen he speaks of with the Chinese weapon.
+
+[02:38:31] Art Bell:  
+Ed?
 
 [02:38:32] Edward A. Dames:  
 No correlation with the Chinese weapon. The if I could, if I ever went back and could retract certain things I said, one would be that not because I don't think it's true, but because it's just too off the wall. What I said specifically was that something detached from Hale-Bopp or or near it entered the Earth's atmosphere. Something hard, like like a carbon piece of matter, and disintegrated in the Earth's atmosphere, but on that and embedded in it was a fungi like Claviceps purpurea, a fungi that that came down over Africa and infected some of the grasses in Africa, and that infection spread has already spread to Latin America and is moving up through Texas now. But that's the kind of thing I think I should have kept because that's what causes the baby to be thrown out with the bathwater, as far as I'm concerned.
@@ -2397,7 +2430,13 @@ Yeah,
 Inches a year. Here is a alleged city at 2,200 feet sitting on the ocean floor at 2,200 feet. That's not a. That's not subduction. That's the Earth tilting on its axis, and water not just inundating a city, but the changing what the globe looks like, the landscape of the globe.
 
 [02:42:37] Art Bell:  
-There is last time it happened. There's no scientist that I know of that's able to explain a movement of that magnitude, and I've spoken with quite a number of them.
+There is-
+
+[02:42:37] Edward A. Dames:  
+Last time it happened.
+
+[02:42:38] Art Bell:  
+There's no scientist that I know of that's able to explain a movement of that magnitude, and I've spoken with quite a number of them.
 
 [02:42:46] Edward A. Dames:  
 Oh, they don't want to. They don't want to talk about it because of its implications.
@@ -2408,11 +2447,14 @@ Well, yes. If it can happen once, it can. If I mean, after all, it may be that t
 [02:43:03] Edward A. Dames:  
 It's just. It's. I think nobody thinks it's going to happen on their watch because the vast spans of time between these kinds of global catastrophes are so great.
 
-[02:43:15] Art Bell:  
+[02:43:14] Art Bell:  
+Mm-hmm.
+
+[02:43:15] Edward A. Dames:  
 Not on our watch, right?
 
 [02:43:17] Art Bell:  
-Well, wild card line. You're on the air with Major Ed Dames. Hello.
+Oh, well, wild card line. You're on the air with Major Ed Dames. Hello. Hello?
 
 [02:43:22] Caller 9:  
 Hello?

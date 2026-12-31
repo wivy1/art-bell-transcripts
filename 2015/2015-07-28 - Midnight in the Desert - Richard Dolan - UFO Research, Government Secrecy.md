@@ -110,8 +110,8 @@ Yeah, yeah.
 [00:21:54] Art Bell:  
 Just disappeared.
 
-[00:21:55] Richard Dolan:  
-I mean, there are some good sightings. They go on in this century, and there's many, many more. I think those are the two spectacular ones, probably in America, of the 21st century, off the top of my head. Oh, and then of course, let's not forget the O'Hare Airport sighting in 2006.
+[00:21:54] Richard Dolan:  
+So, I mean, there are some good sightings. They go on in this century, and there's many, many more. I think those are the two spectacular ones, probably in America, of the 21st century, off the top of my head. Oh, and then of course, let's not forget the O'Hare Airport sighting in 2006.
 
 [00:22:12] Art Bell:  
 Oh, yes. Oh, yes.
@@ -220,13 +220,16 @@ Regarding your question about what to do regarding secrecy and telling the publi
 Wow.
 
 [00:36:56] Richard Dolan:  
-So I would say that the real fundamental issue is, you know, we've got secrecy now going on, not just for the first 5 years during the Truman administration, but it's gone on for an entire human lifetime, you know, 70 years basically. And I really think we need to ask as a society, hey, is this really what we want? I mean, in other words, being spoon-fed lies for the rest of our lives, which requires, by the way, control, total control over the mainstream establishment media, total control over the key academic institutions that are involved here because they have to be kept in line. Total control over the political institutions globally, in order to maintain secrecy on this fiction that there are no other beings being with us, when all the evidence shows that they are. So I think what it does is it just does bad things to a society and civilization and human psychology when you have to live a kind of fake reality, which I think is what's happened. So no, I actually come down on the side that look no matter how bad the situation may be, and I don't have all of the facts at my disposal, but I do I will retain a faith in the value of truth. I will always do that, and I retain a faith in the value of democratic rule. I'm never going to give up on that. So I think that if I'm going to live in this world as a human being and as a citizen of the world and a member of the human race, then I'm going to live in it as someone who believes in the value of truth over all things and in the value of human dignity. So I don't want to be treated like a child.
+So I would say that the real fundamental issue is, you know, we've got secrecy now going on, not just for the first 5 years during the Truman administration, but it's gone on for an entire human lifetime, you know, 70 years basically. And I really think we need to ask as a society, hey, is this really what we want? I mean, in other words, being spoon-fed lies for the rest of our lives, which requires, by the way, control, total control over the mainstream establishment media, total control over the key academic institutions that are involved here because they have to be kept in line. Total control over the political institutions globally, in order to maintain secrecy on this fiction that there are no other beings being with us, when all the evidence shows that they are. So I think what it does is it just does bad things to a society and civilization and human psychology when you have to live a kind of fake reality, which I think is what's happened. So no, I actually come down on the side that look no matter how bad the situation may be, and I don't have all of the facts at my disposal, but I do I will retain a faith in the value of truth. I will always do that, and I retain a faith in the value of democratic rule. I'm never going to give up on that. So I think that if I'm going to live in this world as a human being and as a citizen of the world and a member of the human race, then I'm going to live in it as someone who believes in the value of truth over all things and in the value of human dignity. So I don't want to be treated like a child. I think it's time that we have this out in the open.
 
-[00:38:32] Richard Dolan:  
-I mean, it's time that we have this out in the open. How do we get to it?
+[00:38:32] Art Bell:  
+How do we- Okay, so- Yeah.
+
+[00:38:35] Richard Dolan:  
+And we just deal with it.
 
 [00:38:36] Art Bell:  
-How do we get to it, Richard?
+How do we get to it? How do we get to it, Richard?
 
 [00:38:38] Richard Dolan:  
 Well, that's the question. I would say a couple of things. One, we're living in very revolutionary times. This isn't 1950. This isn't even 1990. This is we're in 2015. You know, organizations like WikiLeaks have only been around for about 10 years, and the only reason they've been around only 10 years is that they really couldn't exist more than 10 years ago because we didn't have a global infrastructure to accommodate groups like that. You know, organizations like Anonymous who could just take digital data and grab it and throw it out there for the world to see. And so it's a new world now. We're in a world where everyone's got smartphones, and admittedly that means an explosion of YouTube videos. But it, I still maintain the idea that at some point there's going to be a sighting that hits the proverbial sweet spot, and there's going to be multiple people capturing an object that's going to be maybe difficult to explain away. That's a matter of faith, I will grant you, but I think it's likely. So when I think it's going to happen, I think in such a tumultuous era that we are in, that to assume that tomorrow is going to look like today, I think, is a bit foolish. And I therefore believe that something's going to happen that's going to open this up unexpectedly. I don't believe that the powers that be have any real desire to acclimate us to the reality. Some people believe that. I'm not in that camp. I think they're going to keep the lid on this as long as possible. But the fact is that they can't do it forever. I mean, there are just too many factors involved. So I'm waiting for something explosive to happen, and I'm not sure I'm able to predict that. But it could be a sighting. It could be a leak.
@@ -952,7 +955,7 @@ Okay. Excellent. Go ahead.
 Yeah, I was wondering if he's familiar with Sitchin, and I'm kind of curious about us going into Iraq the last time, and the museum there being raided, and I would believe a lot of Sumerian texts missing. How does he feel about how this relates to you know the UFO and possibly what's really going on?
 
 [01:59:10] Richard Dolan:  
-Okay. Yeah, Zecharia Sitchin recently died a couple of years ago. For anyone who doesn't know, was best known as someone who was able to read ancient Sumerian cuneiform texts, which is not, you know, something that everyone can read. And he did, I guess, what we can call like a literal interpretation of the stories that he read. He didn't interpret them as myth; he interpreted them as possibly history. And so this had to do with the race that he talked about, known as the Anunnaki, which arrived almost 500,000 years ago, and on and on. I'm of mixed feelings about Sitchin, and in fact, I do think that there had been some very strong critiques of his work. In particular, there is a cylinder seal he talked a lot about, known as VA243, in which Sitchin said this has a sun-like image with lots of planets, and in fact many more planets than the Sumerians were supposed to have known about. And this was one of his pieces of evidence. It's been alternately interpreted, however, and actually my friend and colleague Michael Heiser's talked a bit about this, and he said the sun image on that seal is actually not the Sumerian symbol for the sun; it was only a star, as are the surrounding circles. I don't think it is what Sitchin interpreted. In other words, at least there's a real good reason.
+Mm-hmm. Okay. Yeah, Zecharia Sitchin recently died a couple of years ago. For anyone who doesn't know, was best known as someone who was able to read ancient Sumerian cuneiform texts, which is not, you know, something that everyone can read. And he did, I guess, what we can call like a literal interpretation of the stories that he read. He didn't interpret them as myth; he interpreted them as possibly history. And so this had to do with the race that he talked about, known as the Anunnaki, which arrived almost 500,000 years ago, and on and on. I'm of mixed feelings about Sitchin, and in fact, I do think that there had been some very strong critiques of his work. In particular, there is a cylinder seal he talked a lot about, known as VA243, in which Sitchin said this has a sun-like image with lots of planets, and in fact many more planets than the Sumerians were supposed to have known about. And this was one of his pieces of evidence. It's been alternately interpreted, however, and actually my friend and colleague Michael Heiser's talked a bit about this, and he said the sun image on that seal is actually not the Sumerian symbol for the sun; it was only a star, as are the surrounding circles. I don't think it is what Sitchin interpreted. In other words, at least there's a real good reason.
 
 There are claims that the U.S. went into Iraq for esoteric reasons having to do with these ancient mysteries. I think the U.S. went into Iraq for a lot of reasons. Certainly, theft is the biggest one. But you know, theft over some of the ancient things in the Baghdad Museum. Well, that museum was systematically plundered during the first week of the U.S. occupation, and no one stopped it. This was a huge news story at the time. I don't know if people remember this, and the people running the museum were pleading with the world and pleading with the Americans who had like a tank and a detachment, like two blocks over, during the whole raiding of that museum, and no one did a thing. They allowed that museum to be picked clean by people who knew exactly what they were doing. So, in fact, there's a lot of reasons you might steal out of the Baghdad Museum, not simply esoteric secrets, but maybe there's something to it.
 
@@ -975,10 +978,7 @@ Thank you, thank you.
 Richard, you are also one of the best. Thank you for everything that you've done. We've tried to learn a lot from you guys. It's just great to be able to talk to you.
 
 [02:01:56] Richard Dolan:  
-Thanks very much.
-
-[02:01:57] Richard Dolan:  
-Thank you.
+Thanks very much. Thank you.
 
 [02:01:57] Caller 5 (James):  
 Hey, I jumped in a little late. I'm not sure if you guys touched on MJ-12, but I just wanted to hear your thoughts on whether you figured that was legitimate or not.
@@ -987,7 +987,13 @@ Hey, I jumped in a little late. I'm not sure if you guys touched on MJ-12, but I
 Actually, a good one. No, we haven't.
 
 [02:02:08] Richard Dolan:  
-Yeah, yeah, it's a great question. That's another of the minefields. One of the you know the dangerous mines in the UFO field. My take on MJ-12, and again, for anyone who doesn't know, these are documents that were leaked or intentionally leaked back in 1980s that were purportedly a briefing to President-elect Dwight Eisenhower on the alien extraterrestrial situation. And then, you know, let's just add that during the 1990s, a large number of documents that are collectively known as the Majestic documents also came out. And Ryan and Bob Wood, primarily, have done a great amount of research on those. My take on the MJ-12 documents is that they are probably a form of disinformation, but saying that is not the same as saying that they're lies. Disinformation can't work if it's all lies. It has to be credible, it has to be believable. So there's got to be things in there that are legitimate. My take on MJ-12 is that it was part of a way to disable the threat that the UFO community was posing at that moment. You had the Freedom of Information Act of the 1970s, which was really a threat.
+Yeah, yeah, it's a great question. That's another of the minefields. One of the you know the dangerous mines in the UFO field.
+
+[02:02:15] Art Bell:  
+Yeah.
+
+[02:02:16] Richard Dolan:  
+My take on MJ-12, and again, for anyone who doesn't know, these are documents that were leaked or intentionally leaked back in 1980s that were purportedly a briefing to President-elect Dwight Eisenhower on the alien extraterrestrial situation. And then, you know, let's just add that during the 1990s, a large number of documents that are collectively known as the Majestic documents also came out. And Ryan and Bob Wood, primarily, have done a great amount of research on those. My take on the MJ-12 documents is that they are probably a form of disinformation, but saying that is not the same as saying that they're lies. Disinformation can't work if it's all lies. It has to be credible, it has to be believable. So there's got to be things in there that are legitimate. My take on MJ-12 is that it was part of a way to disable the threat that the UFO community was posing at that moment. You had the Freedom of Information Act of the 1970s, which was really a threat.
 
 [02:03:29] Art Bell:  
 Oh yeah.
@@ -1210,10 +1216,16 @@ Did you say? Did you, Amy? Did you say neuro research?
 Yes. Yes, that is correct.
 
 [02:22:27] Art Bell:  
-Okay. You might- contact me by email.
+Okay. You might make a- contact me by email.
 
 [02:22:30] Caller 9 (Amy):  
-Right, certainly. I just want to make a quick shout out to Chet Skinny Lazy on Twitter, as well as all of my followers on Haunted Skeptic. So, my question for Richard: Perhaps it will speak to your expertise on the subject matter of UFOs and the National Security State. You've mentioned a lot tonight about disinformation, credibility, MJ-12, and whatnot. According to some sources, your own pathways to disinfo started innocently with your involvement with the alleged Serpo hoax. That's alleged. That's what I've heard.
+Right, certainly.
+
+[02:22:31] Art Bell:  
+All right.
+
+[02:22:32] Caller 9 (Amy):  
+I just want to make a quick shout out to Chet Skinny Lazy on Twitter, as well as all of my followers on Haunted Skeptic. So, my question for Richard: Perhaps it will speak to your expertise on the subject matter of UFOs and the National Security State. You've mentioned a lot tonight about disinformation, credibility, MJ-12, and whatnot. According to some sources, your own pathways to disinfo started innocently with your involvement with the alleged Serpo hoax. That's alleged. That's what I've heard.
 
 [02:23:01] Richard Dolan:  
 What's I? What?
@@ -1234,7 +1246,7 @@ Okay. I was also going to say that some people-
 I've never had a comment on it. I've never been involved in it. I've never had anything to do with it.
 
 [02:23:16] Caller 9 (Amy):  
-Okay. Well, that was going to be my next question. I didn't know whether or not you were aware of your portrayal in Mark Pilkington's book, Mirage Men, and I wanted to know basically what you thought of that.
+Okay. Well, that was going to be my next question. I didn't know whether or not you were aware of your portrayal in Mark Pilkington's book, Mirage Men, and I wanted to know basically what you thought of that. And-
 
 [02:23:29] Richard Dolan:  
 Did he actually connect me to Serpo in that? I wasn't aware that he had done that.

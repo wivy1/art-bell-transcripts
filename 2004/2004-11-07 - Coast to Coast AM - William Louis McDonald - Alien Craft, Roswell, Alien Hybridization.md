@@ -331,7 +331,19 @@ Yeah, and I mean about a couple hours ago. I mean, I-
 What kind of colors?
 
 [00:34:42] Caller 6:  
-Oh, I'm seeing all kinds of colors: green, red, blue, white. I mean earlier when I was watching, I mean I seen-
+Oh, I'm seeing all kinds of colors: green, red, blue.
+
+[00:34:47] Art Bell:  
+Huh.
+
+[00:34:48] Caller 6:  
+White. I mean-
+
+[00:34:50] Art Bell:  
+They're-
+
+[00:34:50] Caller 6:  
+I mean earlier when I was watching, I mean I seen-
 
 [00:34:53] Art Bell:  
 Were they moving?
@@ -2020,13 +2032,19 @@ Oh well, see, you're not supposed to call. I'm afraid you called the wrong numbe
 I got two quick questions right now. My mom has been abducted by aliens a few times, but there's a couple of things I wanted to ask.
 
 [02:50:22] Art Bell:  
-Go ahead.
+Go ahead and ask.
 
-[02:50:24] Caller 21:  
-Where would they have the implants put in, and how would they be able to be detected?
+[02:50:22] Caller 21:  
+Where- where would they have the implants put in, and how would they be able to be detected?
 
 [02:50:32] Art Bell:  
-Okay, those are both good questions. Okay, where are implants typically?
+Okay, those are both good questions.
+
+[02:50:35] William Louis McDonald:  
+Okay, im-
+
+[02:50:36] Art Bell:  
+Where are implants typically?
 
 [02:50:38] William Louis McDonald:  
 Implants are usually located up in the brain or the nasal cavities or inside the skull behind the ear, and others are found near the shin bones or the wrist bones in legs and arms. They seem to be tagging devices of some kind that may identify people's family lineage DNA and may also delineate their location at any given moment.

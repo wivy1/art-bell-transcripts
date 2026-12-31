@@ -797,10 +797,13 @@ Yes.
 All right. Now, don't ask me how, but I know I'm in telepathic contact. And ever since this has happened, I've had, like...
 
 [00:58:32] Art Bell:  
-All right. Well, it's very important to understand.
+All right. Well, I- it's very important to understand.
+
+[00:58:33] Caller 4:  
+I know who's gonna call before they-
 
 [00:58:35] Art Bell:  
-Hold it, sir. What did they tell you? If you were in contact, what was this?
+Hold it, sir. What did they tell you? If you were in contact, what was th-
 
 [00:58:38] Caller 4:  
 What did they tell me?

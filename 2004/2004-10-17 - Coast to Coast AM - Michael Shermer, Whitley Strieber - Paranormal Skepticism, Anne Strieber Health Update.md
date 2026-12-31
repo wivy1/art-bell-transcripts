@@ -1136,7 +1136,19 @@ It's just that it has to be a better explanation. And typically, the new explana
 Well, let's stick with the ghost part of it for a second and drift over toward. Do you are you skeptical entirely of life after death, life or consciousness, continued consciousness of any sort after physical death?
 
 [01:11:18] Michael Shermer:  
-Yeah, I don't think there's any evidence for it at all. I think the best chance we have for that ever happening is through computer technology. That is, if we eventually can scan our neural patterns, our networks of information that represent our personalities and memories, ourselves into computers. Silicon is a much more durable medium than the electric meat of our protein, and that can last a lot longer until we have a still hardier medium to download our memories into and into the distant future. But that's pure science fiction at the moment. Although there are some people that are working on this.
+Yeah, I don't think there's any evidence for it at all. I think the best chance we have for that ever happening is through computer technology.
+
+[01:11:27] Art Bell:  
+Uh-huh.
+
+[01:11:27] Michael Shermer:  
+That is, if we eventually can-
+
+[01:11:29] Art Bell:  
+Download.
+
+[01:11:30] Michael Shermer:  
+Scan our, you know, neural patterns, our networks of information that represent our personalities and memories, ourselves into computers. Silicon is a much more durable medium than the electric meat of our protein, and that can last a lot longer until we have a still hardier medium to download our memories into and into the distant future. But that's pure science fiction at the moment. Although there are some people that are working on this.
 
 [01:11:55] Art Bell:  
 So you think the only way there'll be life after death is to leap into Microsoft's world?
@@ -2071,13 +2083,25 @@ Well, I guess it depends. In some cases, you know, there may be no harm. In othe
 Well, maybe, but again, if you believe that what that psychic says is true, and the placebo effect is constant in this area, and I believe that it is because it's don't you? I mean, don't you believe that the same percentage of placebo would occur with believed words from a psychic as believed words from a doctor followed by a sugar pill? I mean, how much difference is there? Not much.
 
 [02:05:53] Michael Shermer:  
-Yeah, except most of the stuff psychics tell people is just so inane and it's just so stupid. You know, if you burn a purple candle, you know your career will go better. No, it doesn't have anything to do with burning purple candles. It has to do with you making an effort. I know that. I'd rather
+Yeah, except most of the stuff psychics tell people is just so inane and it's just so stupid. You know, if you burn a purple candle, you know your career will go better. No, it doesn't have anything to do with burning purple candles. It has to do with you making an effort.
+
+[02:06:09] Art Bell:  
+I know that. I know that, but-
+
+[02:06:10] Michael Shermer:  
+I'd rather-
 
 [02:06:11] Art Bell:  
-The context of the question is that the person burning the purple candle does believe.
+The context of the question is that the person burning the purple candle does believe that it will-
 
 [02:06:16] Michael Shermer:  
-Yeah, but wouldn't it be better? I mean, I'd rather they go for somebody like a Tony Robbins, who is at least telling them to set goals and some practical things rather than you know pure foo stuff.
+Yeah, but wouldn't it be better? I mean, I'd rather they go for somebody like a Tony Robbins, who is at least telling them to set goals and-
+
+[02:06:23] Art Bell:  
+Yeah.
+
+[02:06:23] Michael Shermer:  
+And some practical things rather than, you know, pure foo-foo stuff.
 
 [02:06:27] Art Bell:  
 But where's the harm? And maybe I could even argue that it's a high enough percentage that there's a benefit.
@@ -2209,7 +2233,7 @@ No, I think it's. I think they have. It's a long shot that they'll succeed, a re
 Would you be against government money being used as any part of that effort?
 
 [02:17:19] Michael Shermer:  
-Well, you know, as a libertarian, I tend to be against government programs. However, there's a lot of big science that can't be done without it. So, you know, I suppose I'd be in favor of it, but you know, it would be a little bit inconsistent of me to do so. It's so cheap compared to say, you know, gee, the cost overrun on a single aircraft used for war. I mean, the search for extraterrestrial intelligence is such a worthwhile project, and success would be so spectacular. It would be wonderful if we had success in finding an extraterrestrial.
+Well, you know, as a libertarian, I tend to be against government programs. However, there's a lot of big science that can't be done without it. So, you know, I suppose I'd be in favor of it, but you know, it would be a little bit inconsistent of me to do so. It's so cheap compared to say, you know, gee, the cost overrun on a single aircraft used for war. I mean, the search for extraterrestrial intelligence is such a worthwhile project, and success would be so spectacular. It would be wonderful if we had success in finding an extraterrestrial intelligence signal.
 
 [02:17:56] Art Bell:  
 I certainly agree with that. All right, wild card line. You're on the air with Dr. Michael Shermer. Hello.

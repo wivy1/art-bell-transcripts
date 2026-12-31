@@ -404,10 +404,10 @@ Hey, yeah, I grabbed by an entity one night.
 I beg your pardon.
 
 [00:31:44] Caller 10:  
-I got grabbed by an entity
+I got grabbed by an entity one night.
 
 [00:31:48] Art Bell:  
-One night. While you were in your truck.
+While you were in your truck?
 
 [00:31:51] Caller 10:  
 Yes. You can tell I'm in my truck.
@@ -494,10 +494,10 @@ Yeah, get some kind of a movement or something going, and tell them, make them s
 I know it's rebellious, isn't it?
 
 [00:35:30] Caller 11 (Steve):  
-Yeah, it really is. I mean, I even keep my time on the same time. Like me and my neighbor, I walk, I wear a watch, around pocket watch around my neck, and I keep it on the same standard time all year. And I say, no, this is the time. I don't care what their time is. They're
+Yeah, it really is. I mean, I even keep my time on the same time. Like me and my neighbor, I walk, I wear a watch, around pocket watch around my neck, and I keep it on the same standard time all year. And I say, no, this is the time. I don't care what their time is. They're liars.
 
 [00:35:44] Art Bell:  
-Liars. Maybe state by state, we should begin switching, whether they like it or not. That's how we do it. See, at the grassroots level, we get our state legislatures say, Washington, take your time, and you know, whatever. In other words, Nevada. We could join Arizona very quickly. We're, you know, neighbors. Why not?
+Maybe state by state, we should begin switching, whether they like it or not. That's how we do it. See, at the grassroots level, we get our state legislatures say, Washington, take your time, and you know, whatever. In other words, Nevada. We could join Arizona very quickly. We're, you know, neighbors. Why not?
 
 [00:36:06] Caller 11 (Steve):  
 Yeah, especially in the southern states, because I mean, you know, when it stays light so doggone long, it makes it hotter in the evening time, and it doesn't save energy because it makes people have to run air conditioning longer because it doesn't. The sun doesn't set as early when people come home from work, so it makes it use up more electricity.
@@ -578,7 +578,13 @@ Hey, Art Bell.
 Yes.
 
 [00:38:30] Caller 13:  
-Hi. I really enjoy your show very much. Thank you. Tell you that.
+Hi. I really enjoy your show very much.
+
+[00:38:32] Art Bell:  
+Thank you.
+
+[00:38:32] Caller 13:  
+Want to tell you that.
 
 [00:38:34] Art Bell:  
 Thank you.
@@ -620,10 +626,22 @@ Yeah.
 That would do it all right. So were you actually seeing this? In other words, did you heard the walking and then you actually physically saw your blanket come flying off you?
 
 [00:39:38] Caller 13:  
-No, it was pitch dark, and I had I covered myself up and was laying there, and I heard it walk up to the bed,
+No, it was pitch dark.
+
+[00:39:40] Art Bell:  
+Yeah.
+
+[00:39:40] Caller 13:  
+And I had- I covered myself up and was laying there, and I heard it walk up to the bed. And then I-
 
 [00:39:45] Art Bell:  
-Oh my God! And then the cover came flying off. And then what?
+Oh my God!
+
+[00:39:47] Caller 13:  
+And I-
+
+[00:39:47] Art Bell:  
+And then the cover came flying off. And then what?
 
 [00:39:50] Caller 13:  
 And I just jumped up and ran and turned the light on.
@@ -1978,10 +1996,10 @@ Oh. Oh, all right. Well, female or male, it and whatever it said, it had despera
 Yes.
 
 [02:01:37] Art Bell:  
-Lots of desperation. You know, I don't blame people for tuning out. I mean, Ramona just she said, "That's it." I mean, that child wanted God to take it away, and so could-
+Lots of desperation. You know, I don't blame people for tuning out. I mean, Ramona just she said, "That's it." I mean, that child wanted God to take it away, and so could we be-
 
 [02:01:57] Barbara McBeath:  
-Voices themselves are very disturbing.
+The voices themselves are very disturbing.
 
 [02:01:59] Art Bell:  
 Could we be hearing purgatory?
@@ -2047,10 +2065,16 @@ Okay.
 It's an old frontier prison that they have turned into a museum, and they do tours, and it's a wonderful place to experience as far as prison life goes.
 
 [02:03:56] Art Bell:  
-I wouldn't choose words like wonderful. Well,
+I-
+
+[02:03:56] Barbara McBeath:  
+But, um-
+
+[02:03:57] Art Bell:  
+I wouldn't choose- use words like wonderful.
 
 [02:04:01] Barbara McBeath:  
-It's really eye opening, and I just to see the thing was built back in the 1800s, and it was a frontier prison, and the military helped get it started, and then they I think they used prisoners to work on a lot of the section of the prison.
+Well, it's really eye opening, and I just to see the thing was built back in the 1800s, and it was a frontier prison, and the military helped get it started, and then they I think they used prisoners to work on a lot of the section of the prison.
 
 [02:04:23] Art Bell:  
 Yes.

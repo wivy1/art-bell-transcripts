@@ -1192,13 +1192,19 @@ Right?
 Bringing them back to the United States to either reassign them. You will see, and this gets into other predictions as well because everything cascades from here. I've been saying on your program and on George Noory's show from February on, I kept saying, you know, look, Bush is going to win the fall election by a landslide, at least an electoral landslide.
 
 [01:24:40] Art Bell:  
-Yep, and
+Yep. Yep. And it looks like that.
 
 [01:24:42] Sean David Morton:  
-It looks like that. I was saying this when Bush was behind in the polls by 5 or 10 points, and you know, and George was saying, "Oh, you know, I don't know."
+And of course I was saying this. I was saying this when Bush was behind in the polls by 5 or 10 points, and you know, and George was saying, "Oh, you know, I don't know. It's looking pretty iffy."
 
 [01:24:48] Art Bell:  
-No, now it looks like an electoral landslide if it, you know, were to occur as surveyed today.
+No, now it looks like an electoral landslide-
+
+[01:24:51] Sean David Morton:  
+Of course.
+
+[01:24:51] Art Bell:  
+If it, you know, were to occur as surveyed today.
 
 [01:24:54] Sean David Morton:  
 Well, that's the, you know, and the debates aren't really going to change anything. Bush still has a $250 million war chest that he's going to use. You know, I think Kerry's running the lamest campaign I've ever seen. I mean, so much so that even Jon Stewart on the Daily Show makes fun of him, saying, "When's this guy going to actually start his campaign?" And I think he's going to be the Wendell Willkie of the twenty first century.
@@ -1823,7 +1829,7 @@ Every religion and every philosophy, whether it's Buddhism or Judaism or Baha'i 
 So she asked about mass consciousness.
 
 [02:23:53] Sean David Morton:  
-It's exactly what you're talking about. But remember, and it and we keep talking about mass consciousness, but let's talk about the importance of the individual. What she just said there is that I found that it is not the size of the battlefield that relates to the importance of the battle. That small, focused, concentrated groups of people. It usually takes just 12 people-a perfect, what we call life force battery of 6 men and 6 women in a circle, male, female, male, female, focusing, getting into the eye of the storm, focusing on that storm, dissipating it, taking control and command of it, almost feeling as if the storm itself is within your body, and then diffusing it in your mind, sending angelic force and angelic power to diffuse it. In the meditation CD that we have on the site, the Violet Fire God Force Meditation CD, one of the things that I teach that I think is one of the most powerful meditations ever is how to open up that veil between you and the God forces,
+It's exactly what you're talking about. But remember, and it and we keep talking about mass consciousness, but let's talk about the importance of the individual. What she just said there is that I found that it is not the size of the battlefield that relates to the importance of the battle. That small, focused, concentrated groups of people. It usually takes just 12 people-a perfect, what we call life force battery of 6 men and 6 women in a circle, male, female, male, female, focusing, getting into the eye of the storm, focusing on that storm, dissipating it, taking control and command of it, almost feeling as if the storm itself is within your body, and then diffusing it in your mind, sending angelic force and angelic power to diffuse it. In the meditation CD that we have on the site, the Violet Fire God Force Meditation CD, one of the things that I teach that I think is one of the most powerful meditations ever is how to open up that veil between you and the God Force and the Creator.
 
 [02:24:47] Art Bell:  
 Sean. Do you not have any concerns at all about whether it's 6 people or 6 million if they can affect a hurricane? If in fact consciousness can affect a hurricane, that a mistake and error could be made, it could be made to be less at a certain point, but then because of that, become even more at another point. And in other words, gosh, do we know what we're doing?
@@ -2003,15 +2009,25 @@ My last question was regarding our freedoms as Americans. We see them slowly dis
 Oh, good, good, good. Number three.
 
 [02:36:37] Sean David Morton:  
-That's a great question. Let me, you know, let's put this squarely where it belongs. I think before George Bush was even elected, you know, months before that. I, you know, and I was doing an analysis of what I felt his presidency was going to be like. I said specifically that the United States would be under martial law, that you would see a continued erosion of your freedoms with Patriot Act One and Two, both using 9/11 and using the specter of terrorism. We have now given George Bush more power than any Western ruler has had since Oliver Cromwell. This is going to continue, I think, as we, you know, once again, I believe that the draft is, and I've been saying this for I can't tell you how many years on the show that by next July, June, July of next year, we're going to see the draft reinstated, which is going to be a further involuntary servitude erosion. It's
+That's a great question. Let me, you know, let's put this squarely where it belongs. I think before George Bush was even elected, you know, months before that. I, you know, and I was doing an analysis of what I felt his presidency was going to be like. I said specifically that the United States would be under martial law, that you would see a continued erosion of your freedoms with Patriot Act One and Two, both using 9/11 and using the specter of terrorism. We have now given George Bush more power than any Western ruler has had since Oliver Cromwell. This is going to continue, I think, as we, you know, once again, I believe that the draft is, and I've been saying this for I can't tell you how many years on the show that by next July, June, July of next year, we're going to see the draft reinstated, which is going to be a further involuntary servitude erosion. It's going to be a hu-
 
 [02:37:30] Art Bell:  
-June or June or July for the draft next year.
+June or June or July for the draft?
 
-That's a big one. Yeah, that's a big one.
+[02:37:33] Sean David Morton:  
+Of next year.
+
+[02:37:34] Art Bell:  
+That's a big one.
+
+[02:37:34] Sean David Morton:  
+Specifically.
+
+[02:37:35] Art Bell:  
+Yeah, that's a big one.
 
 [02:37:35] Sean David Morton:  
-What's going to be, and I believe that there are going to be riots that are going to because of this. They're going to try to implement a universal military draft, which will be every boy and girl between the ages of 18 and 20 for two years of mandatory government slash military service. If you don't want to carry a gun, they're going to put you behind a desk or in the Peace Corps or whatever else. You are about to see because of the chaos. I think that's going to happen politically and economically, and terrorist attacks specifically on a city on the eastern eastern seaboard. A whole new phase of tearing up the Constitution, and it's just it's it is horrific. And I think that the only way that people can defend themselves against it is going to have to be people banding together to say exactly what this nice lady said-that enough is enough. There are ways to get out from underneath the federal umbrella, if you will. But you know, once again, if you want to travel through the airports, which are federally controlled territory,
+And what's going to be, and I believe that there are going to be riots that are going to because of this. They're going to try to implement a universal military draft, which will be every boy and girl between the ages of 18 and 20 for two years of mandatory government slash military service. If you don't want to carry a gun, they're going to put you behind a desk or in the Peace Corps or whatever else. You are about to see because of the chaos. I think that's going to happen politically and economically, and terrorist attacks specifically on a city on the eastern eastern seaboard. A whole new phase of tearing up the Constitution, and it's just it's it is horrific. And I think that the only way that people can defend themselves against it is going to have to be people banding together to say exactly what this nice lady said-that enough is enough. There are ways to get out from underneath the federal umbrella, if you will. But you know, once again, if you want to travel through the airports, which are federally controlled territory,
 
 [02:38:34] Art Bell:  
 Just as a curiosity, Sean, if we said enough is enough, expand on enough is enough. What good could happen?

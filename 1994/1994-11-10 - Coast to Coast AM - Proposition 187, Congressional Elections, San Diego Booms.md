@@ -744,10 +744,10 @@ You bet.
 Yeah, it's Jamestown, New York. That'll be fun. And I - that's right. I understand they've got quite a signal. And there are there's another New York affiliate coming. There's one in Liberal, Kansas, coming. All of this, all of this next week as we continue to expand, and we may soon be picking up a powerhouse, 50,000-watter, in the middle of the country. And I can tell you, we are picking up one in the north central part of the country. But I can't go any further into it right now. Secrets-they make me keep secrets. On the toll-free line, you're on the air. Hi.
 
 [00:57:02] Caller 12 (Dale):  
-Hey, Art. This is Dale from
+Hey, Art. This is Dale from Alabama.
 
-[00:57:04] Art Bell:  
-From Alabama. Hello, Dale. How's what part of Alabama?
+[00:57:05] Art Bell:  
+Hello, Dale. How's what part of Alabama?
 
 [00:57:07] Caller 12 (Dale):  
 Auburn.
@@ -1007,13 +1007,25 @@ Well, yeah, no, I can understand you guys. I know you're Republican. You got to 
 So somehow I I somehow, sir, I have more of the feeling that instead of seeing us stoked, you'd like to see us stuffed.
 
 [01:09:52] Caller 15 (Rob):  
-Huh. No, no, I'm stoked. I'm happy for the Republicans, you know. But good, good, good going. Good shot. Do your best.
+Huh. No, no, I'm stoked. I'm happy for the Republicans, you know.
+
+[01:09:57] Art Bell:  
+Well, mm-hmm.
+
+[01:09:58] Caller 15 (Rob):  
+But good, good, good going. Good shot. Do your best.
 
 [01:10:01] Art Bell:  
 Uh huh.
 
 [01:10:02] Caller 15 (Rob):  
-I just like to wish those guys the best luck, man. Please do do some good for our nation.
+I just like to wish those guys the best luck, man.
+
+[01:10:04] Art Bell:  
+Mm-hmm.
+
+[01:10:05] Caller 15 (Rob):  
+Please do do some good for our nation.
 
 [01:10:06] Art Bell:  
 All right, sir. Thank you very much. Somehow I read all that a little differently. Hey, I'm really stoked for you, Republicans. Yeah, I don't. I think "stuffed" was closer to the word he was wishing he could reach for. On the toll-free line, you're on the air. Good morning.
@@ -1236,7 +1248,25 @@ Yeah, we sure are. I had to pause for a minute about that man's comment from San
 Well, because it may be that America's immediate future is more important than Bill Clinton's political career.
 
 [01:20:36] Caller 20 (Chris):  
-Yeah, I understand that. And one last question before I let you go, and that is, what do you think about Kay Bailey Hutchison? You congratulated us on our new governor. Yeah, there you go. On our new governor.
+Yeah, I understand that. And one last question before I let you go,
+
+[01:20:41] Art Bell:  
+Sure.
+
+[01:20:41] Caller 20 (Chris):  
+And that is, what do you think about Kay Bailey Hutchison? You congratulated us on our new-
+
+[01:20:49] Art Bell:  
+Governor?
+
+[01:20:49] Caller 20 (Chris):  
+Yeah, there you go.
+
+[01:20:51] Art Bell:  
+Mm-hmm.
+
+[01:20:51] Caller 20 (Chris):  
+On our new governor.
 
 [01:20:51] Art Bell:  
 Yes.

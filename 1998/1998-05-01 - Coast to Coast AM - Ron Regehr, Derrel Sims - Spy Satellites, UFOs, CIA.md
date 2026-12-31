@@ -2112,7 +2112,19 @@ So it's the same system. In December, I'm not remembering the exact date, but De
 Sure.
 
 [01:55:28] Ron Regehr:  
-the Atlas blew up. Now this was in the '60s. If you recall, it was not a bit uncommon for our missiles to blow up in the '60s. It was almost a given for a while there, with the early ones always falling over. But anyway, he was called into Major Mansmann's, Florenz Mansmann's office, and shown a film. The film had taken, and on this film, he saw this shape objects flashing lights, light beams directed at the Atlas, encircling the Atlas missile. The second or third time they circled the Atlas and fired the light beams at it, the Atlas disintegrated and exploded. When he was asked what happened, he said, "I think those are UFOs." Management said, "No, we had a malfunction."
+the Atlas blew up. Now this was in the '60s. If you recall, it was not a bit uncommon for our missiles to blow up in the '60s. It was almost a given for a while there, with the early ones always falling over. But anyway, he was called into Major Mansmann's, Florenz Mansmann's office,
+
+[01:55:51] Art Bell:  
+Mm-hmm.
+
+[01:55:52] Ron Regehr:  
+And shown a film, the film he'd taken. And on this film, he saw this shape objects flashing lights, light beams directed at the Atlas, encircling the Atlas missile. The second or third time they circled the Atlas and fired the light beams at it, the Atlas disintegrated and exploded.
+
+[01:56:13] Art Bell:  
+Hmm.
+
+[01:56:13] Ron Regehr:  
+When he was asked what happened, he said, "I think those are UFOs." And Mansmann said, "No, we had a malfunction."
 
 [01:56:23] Art Bell:  
 How clear was the footage?
@@ -2160,7 +2172,13 @@ Derrel, good. We're going to pick. I don't want to make it that short. If it's, 
 Once again, here I am. Actually, tonight is a very good example of what I was telling a caller a little bit earlier, and he called me, said, "You know, Art, you ought to change your program. The only thing you ought to have on are mainstream scientists, physicists, astronomers, that sort of thing." And of course, I have those people on my program all the time. But the truth is not necessarily contained in any one single place or within one strict paradigm, whether that's conventional science or unconventional science or secret science. This day, my guests are Ronald Regehr, who designed and actually worked with spy satellites, and Derrel Sims, who's ex-CIA and has been a UFO investigator for many years now, so in search of the truth, I think requires many paths, and this is yet one more. We'll get back to them in a moment. All right, back now to my guest, and Derrel, you were right in the middle of explaining about these objects that appeared over our capital in 1952, I believe, and we sent up a couple of fighters. You said, and the pilots were then debriefed and told they didn't see a damn thing, but one of them now is out of the service, is a commercial pilot, and you said has told his story. What is his story?
 
 [02:02:42] Derrel Sims:  
-Basically, the gentleman he flew the and this is on July 26, 1952, and his individual flight record records that in him landing at Langley Air Airbase at the time. And he basically relates that during this event where the UFOs were over the Capitol building, they came back, they landed, and were placed in two different rooms, debriefed, and asked the question, "What basically did you see?"
+Basically, the gentleman he flew the and this is on July 26, 1952, and his individual flight record records that in him landing at Langley Air Base at the time.
+
+[02:02:59] Art Bell:  
+Mm-hmm.
+
+[02:03:00] Derrel Sims:  
+And he basically relates that during this event where the UFOs were over the Capitol building, they came back, they landed, and were placed in two different rooms, debriefed, and asked the question, "What basically did you see?"
 
 [02:03:17] Art Bell:  
 Right.
@@ -2304,7 +2322,7 @@ Well, interesting. You know the Washington D.C. overflight that Derrel was talki
 Yes.
 
 [02:12:39] Ron Regehr:  
-The following Monday, General Samford called a press release. It was the biggest press release since the end of World War II, and attempted to explain to the press that what they had seen our best interceptors that's been ours trying to intercept have been tracked by our best radars at the time. Tried to explain that these were either a temperature inversion, a meteor, or the planet Mars and Jupiter.
+The following Monday, General Samford called a press release. It was the biggest press release since the end of World War II, and attempted to explain to the press that what they had seen our best interceptors had spent hours trying to intercept have been tracked by our best radars at the time. Tried to explain that these were either a temperature inversion, a meteor, or the planet Mars and Jupiter.
 
 [02:13:08] Derrel Sims:  
 That's the reason they threatened these people, and they quit their career because of ionized air.

@@ -740,10 +740,16 @@ I was going to ask you real quick. I sent you an email concerning Windows 10, an
 Yeah, was that that was the thing about the privacy issues, right?
 
 [01:13:05] Caller 5 (Crypto Lord):  
-Yes.
+Yes. Mm-hmm.
 
 [01:13:06] Art Bell:  
-Yeah, I got it. Good, I got it, brother. And thank you. I'm it's I'm considering it. Believe me, I'm considering it. But I don't know when I'm going to make this. I've got seven computers, and the Windows advertisement for Windows 10 keeps getting bigger and bigger. Should I do it or not? Most of my computers have DVD machines. By the way, I'm not convinced. I am of the old school that if it works, leave it alone. Now I suppose eventually something might change my mind, but right now I'm just not of a mind to say okay, make the switch and then go to bed and hope, you know, for the best. Just not in me. I can't bring myself to click it. So you all tell me, is it a wise move, or is it wiser to, you know, wait a while? I think I'm voting and acting on the latter.
+Yeah, I got it.
+
+[01:13:08] Caller 5 (Crypto Lord):  
+Good. Yeah.
+
+[01:13:08] Art Bell:  
+I got it, brother. And thank you. I'm it's I'm considering it. Believe me, I'm considering it. But I don't know when I'm going to make this. I've got seven computers, and the Windows advertisement for Windows 10 keeps getting bigger and bigger. Should I do it or not? Most of my computers have DVD machines. By the way, I'm not convinced. I am of the old school that if it works, leave it alone. Now I suppose eventually something might change my mind, but right now I'm just not of a mind to say okay, make the switch and then go to bed and hope, you know, for the best. Just not in me. I can't bring myself to click it. So you all tell me, is it a wise move, or is it wiser to, you know, wait a while? I think I'm voting and acting on the latter.
 
 [01:14:06] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. The Salk Institute, doing research on experimental drugs for treating Alzheimer's disease claims to have discovered a host of anti-aging effects with the drug when used with animals. The drug candidate J147 displayed signs of improved memory, among cerebral vascularity and other cognitive improvements. Then, as one lead author writes, initially the impetus was to test the drug in a novel animal model that was more similar to 99% of Alzheimer's cases. We did not predict that we'd see this sort of anti-aging effect, but J147 made old mice look like they were young based upon a number of physiological parameters. While most drugs developed in the past 20 years target the amyloid plaque deposits in the brain, which are a hallmark of the disease, none have proven effective in the clinic. In this latest work, the researchers used a comprehensive set of assays to measure the expression of all genes in the brain, as well as over 500 small molecules involved with metabolism. The brains and bloods of three groups of the rapidly aging mice. The old mice that received J147 performed better on memory and other tests for cognition, and also displayed more robust motor movements. The mice treated with the drug also had fewer pathological signs of Alzheimer's in their brains. Because of the large amount of data collected, it was possible to demonstrate that many aspects of gene expression and metabolism in the old mice were similar to those of the young animals. These included markers for increased energy metabolism, reduced brain inflammation and reduced levels of oxidized fatty acids in the brain. Another notable effect was that J147 prevented the leakage of blood from the microvessels in the brains of old mice. Read more about this study at `sciencedaily.com`. The results of a study led by the Center for Space Medicine and Department of Pharmacology at Baylor College of Medicine suggest that pharmaceutical shelf life may be no different in space than it is on Earth. The study, spanning 550 Earth days aboard the International Space Station, is intended to prepare astronauts for future space missions to Mars and beyond. While the ISS is regularly resupplied with medicines to reduce those which have passed their expiry date, They may not be possible on exploration missions that travel to more distant points. On Earth, medicines degrade over time, particularly when exposed to light, oxygen, or humidity. Although temperature and humidity conditions on board the ISS are generally within ideal ranges for medicine storage on Earth, until now there has been little evidence of how medicines might react to factors which are unique to spaceflight, such as microgravity and constant exposure to elevated radiation levels. This has been Amy Martin with Dark Matter Network News.
@@ -1609,13 +1615,13 @@ Okay, sounds like you're in a windstorm. Where are you?
 I kind of I'm sitting outside. Sorry.
 
 [01:56:28] Art Bell:  
-That's right.
+That's all right.
 
 [01:56:28] Caller 18 (James):  
 Trying to catch a bus.
 
 [01:56:29] Art Bell:  
-That's right. You are in a windstorm. Then. Okay. Well, I'll consider it as I have said many times on the air, but I don't want to tamper with things that I don't fully understand. Simple as that. Let's go to First-time caller line. Let's try it out. Hello.
+That's all right. You are in a windstorm, then. Okay. Well, I'll consider it as I have said many times on the air, but I don't want to tamper with things that I don't fully understand. Simple as that. Let's go to First-time caller line. Let's try it out. Hello.
 
 [01:56:52] Caller 19:  
 Hello.
@@ -1717,7 +1723,13 @@ It is beginning to feel that way, isn't it?
 Yes, it is.
 
 [02:03:34] Art Bell:  
-If you're old enough, and I'm old enough, I can remember. Okay, well, I can remember, and then so can you. Back when we actually had freedoms. Thing is that a lot of these youngsters don't remember the kind of freedom that we enjoyed, and therefore don't really miss it. You know what I mean?
+If you're old enough, and I'm old enough, I can remember.
+
+[02:03:38] Caller 20 (Bill):  
+I got a few years on you.
+
+[02:03:39] Art Bell:  
+Okay, well, I can remember, and then so can you. Back when we actually had freedoms. Thing is that a lot of these youngsters don't remember the kind of freedom that we enjoyed, and therefore don't really miss it. You know what I mean?
 
 [02:03:54] Caller 20 (Bill):  
 And it's very sad and scary.
@@ -1945,7 +1957,7 @@ Oh yeah, I mean there was a time in a couple of the cities where the police chie
 I know it's political. Look, the whole thing is idiotic. If you look around, indeed, in places where they restrict guns, they have a lot of gun violence. In places where a lot of people carry guns, well, not so much.
 
 [02:21:21] Caller 26:  
-Well, getting back, and that's true. And getting back, but
+Well, getting back, and that's true. And getting back to the issue, you know-
 
 [02:21:23] Art Bell:  
 But wait, one more thing. Even more important than any of that is the record of people who are who have received instruction and received carry permits is very, very exemplary.
@@ -2005,10 +2017,10 @@ Hey, do you have time for one question?
 Quick, one, very quick, yes.
 
 [02:24:58] Caller 25 (Laura):  
-One, one, can you do four hours? And can you get weekend guests?
+When can you do four hours? And can you get weekend guests?
 
 [02:25:03] Art Bell:  
-Yeah, yeah, yeah.
+Ay yi yi yi yi.
 
 [02:25:04] Caller 25 (Laura):  
 Good night, America. Peace out, world.

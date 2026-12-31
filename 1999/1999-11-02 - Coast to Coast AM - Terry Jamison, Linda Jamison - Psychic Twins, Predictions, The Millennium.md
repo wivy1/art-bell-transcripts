@@ -425,16 +425,22 @@ Yeah, it's a bad connection.
 Yeah, sure is.
 
 [00:38:25] Caller 6:  
-Okay. just second up. Switching to it. It's on a low megahertz signal.
+Okay. Just a second. Switching to it. It's on a low megahertz signal.
 
-[00:38:30] Caller 6:  
+[00:38:33] Caller 6:  
 Here it is.
 
 [00:38:40] Caller 6:  
 Would you happen to know what that is?
 
 [00:38:41] Art Bell:  
-Well, I thought I heard code in there, CW, it's called, but then, but then, but then it turned into a long, weird kind of tone. Where are you hearing that?
+Well, I thought I heard code in there, CW, it's called. But-
+
+[00:38:46] Caller 6:  
+CW?
+
+[00:38:46] Art Bell:  
+Then, but then, but then it turned into a long, weird kind of tone. Where are you hearing that?
 
 [00:38:53] Caller 6:  
 Like what megahertz?
@@ -557,13 +563,7 @@ Listen, glad you had a good time, and thanks.
 Okay, you bet. Take care. We are presently dubbing from eight millimeter to VHS, and when I get the VHS dubbed here shortly, I'll probably put it up on streaming video for you to see. And you can see what we saw, at least a great deal of it at Mackinac. I had my camcorder going, so we'll probably put that up for you in a little bit. Coming up shortly, the Jamison twins, and they are psychic twins, and they're going to have some prophecy for us. And prophecy is something we're going to be doing a lot of as we head toward the two thousand year mark. Two thousand years, can you imagine that? Anyway, that's coming up next from the High Desert. I'm Art Bell. This is Coast to Coast AM.
 
 [00:45:24] Art Bell:  
-Good morning, everybody. We continue to play oldies, music of this recent music that is relatively of this millennium. As we prepare to turn the clock toward 2000, this is already November. Can you believe it? Well, we've got a likely pair coming up for the millennium. They actually call themselves the Millennium Twins. They are the Jamison Twins, and they are known the world over as the Psychic Twins. They're also accomplished painters, comedians, singers, songwriters, producers, designers, models.
-
-[00:46:03] Art Bell:  
-Yeah,
-
-[00:46:04] Art Bell:  
-They're lookers, authors, teachers, lecturers. Jamison Twins are truly Renaissance women. Turner Superstations featured them in the acclaimed documentary "Twin Stories," which recently aired globally. Matter of fact, they have been profiled in the 1997 Best of the Top, the 100 Top Psychics in America. They've been on Lisa. They've been on the other side. They've been on all kinds of shows, you know, worldwide, really. They entertained the Reagans at the White House, and on and on and on and on. And they are here. They're going to do some prophecy for you tonight, and we're going to talk to them about the whole concept of twins and what it's been for them, what it's been like for them. Most of us who do not have twins don't know what it's like. So I think we'll explore as best we can tonight and find out.
+Good morning, everybody. We continue to play oldies, music of this recent music that is relatively of this millennium. As we prepare to turn the clock toward 2000, this is already November. Can you believe it? Well, we've got a likely pair coming up for the millennium. They actually call themselves the Millennium Twins. They are the Jamison Twins, and they are known the world over as the Psychic Twins. They're also accomplished painters, comedians, singers, songwriters, producers, designers, models. Yeah, they're lookers, authors, teachers, lecturers. Jamison Twins are truly Renaissance women. Turner Superstations featured them in the acclaimed documentary "Twin Stories," which recently aired globally. Matter of fact, they have been profiled in the 1997 Best of the Top, the 100 Top Psychics in America. They've been on Lisa. They've been on the other side. They've been on all kinds of shows, you know, worldwide, really. They entertained the Reagans at the White House, and on and on and on and on. And they are here. They're going to do some prophecy for you tonight, and we're going to talk to them about the whole concept of twins and what it's been for them, what it's been like for them. Most of us who do not have twins don't know what it's like. So I think we'll explore as best we can tonight and find out.
 
 [00:48:36] Art Bell:  
 All right. By the way, for that young man who called me with the short wave sound prior to the top of this hour, I knew it was some sort of a digital mode, but I couldn't quite identify it. I said it sounded like a slow packet. What it actually was is CITOR, which is an error correcting data mode, used commercially, similar to ham radio's AMTOR. And as I suggested, when I heard it, it was slow. An AMTOR is slow. It's a very slow, but very sure error correcting, digital transmission. So that's what he was hearing. All right. Now, the Jamison twins. The Jamison twins, psychic twins. Ladies, welcome to the program.
@@ -644,7 +644,13 @@ It was. It was. What's the right word for it?
 Confusing.
 
 [00:51:14] Art Bell:  
-A little bit, because they were identical twins, and they didn't really define the difference between the two of them all that well. And they were so close that I was always a little unsure about how our relationship was being handled between the two of them. In other words, I had a feeling that everything that that, as a matter of fact, the twin I was dating was named Linda. that Glenda, the other twin, always knew exactly what was going on.
+A little bit, because they were identical twins, and they didn't really define the difference between the two of them all that well. And they were so close that I was always a little unsure about how our relationship was being handled between the two of them. In other words, I had a feeling that everything that that, as a matter of fact, the twin I was dating was named Linda- that Glenda,
+
+[00:51:47] Jamison twin:  
+Mm-hmm.
+
+[00:51:48] Art Bell:  
+The other twin, always knew exactly what was going on.
 
 [00:51:51] Unknown Speaker 5:  
 Right?
@@ -1888,19 +1894,22 @@ Yes, yes, we are.
 Here they come. First-time caller line, you're on the air with the Jamison twins. Hi.
 
 [01:54:20] Caller 19 (Jane):  
-Hi. Good morning.
+Hi. Good morning. It's-
 
-[01:54:21] Art Bell:  
+[01:54:21] Unknown Speaker 38:  
+Hi.
+
+[01:54:21] Jamison twin:  
 Good morning.
 
 [01:54:22] Caller 19 (Jane):  
 Jane from New York.
 
-[01:54:24] Art Bell:  
+[01:54:24] Jamison twin:  
 Hi, Jane.
 
 [01:54:25] Caller 19 (Jane):  
-Hi, Art. Hi twins.
+Hi, Art. Hi, twins.
 
 [01:54:26] Unknown Speaker 38:  
 Hi, Jane.
@@ -2676,11 +2685,8 @@ What do you call cold?
 [02:20:49] Caller 31 (Steve):  
 Well, it's down below 60 degrees.
 
-[02:20:52] Art Bell:  
-Okay.
-
-[02:20:53] Art Bell:  
-Well, they're not here anymore, And I'm sorry to not sound sympathetic and to laugh, but for a lot of people in the rest of the country, 60 degrees is not a frighteningly cold temperature. West of the Rockies, you're on the air. Hello. Hello. Going once, going twice, gone. First-time caller line. You're on the air. Hi.
+[02:20:57] Art Bell:  
+Okay. Well, they're not here anymore, and I'm sorry to not sound sympathetic and to laugh, but for a lot of people in the rest of the country, 60 degrees is not a frighteningly cold temperature. West of the Rockies, you're on the air. Hello. Hello. Going once, going twice, gone. First-time caller line. You're on the air. Hi.
 
 [02:21:25] Caller 32 (Mick):  
 Hey, this is Mick from Yakima, Washington.
@@ -2863,7 +2869,13 @@ Car registration, to $30 a year for everybody, no matter what your car's worth.
 Really?
 
 [02:26:43] Caller 34 (Ben):  
-Yeah. It used to be a lot higher, and also along with that, we you now that that this initiative passed, you can't the state can't raise taxes or increase taxes or come up with new taxes without a popular vote.
+Yeah. It used to be a lot higher, and also along with that, we- you- now that this initiative passed, you can't- the state can't raise taxes or increase taxes or come up with new taxes
+
+[02:26:58] Art Bell:  
+Mm.
+
+[02:26:58] Caller 34 (Ben):  
+Without a popular vote.
 
 [02:27:00] Art Bell:  
 Gotcha.

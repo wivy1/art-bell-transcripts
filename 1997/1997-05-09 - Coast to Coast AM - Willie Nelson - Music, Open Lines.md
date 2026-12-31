@@ -313,9 +313,10 @@ And this fits right in with a small farmer because there's a lot of farmers righ
 [00:22:33] Willie Nelson:  
 We could balance the budget in 20 minutes if we, if you, if you just pass the law where everyone could grow, and every business that was hemp-related could go ahead. At one time, the American government encouraged our farmers to grow hemp, even after they made it illegal back in 1937 by throwing it in with a lot of hard drugs like heroin and cocaine.
 
-[00:23:00] Willie Nelson:  
+[00:22:58] Art Bell:  
 Yeah.
 
+[00:22:59] Willie Nelson:  
 Even when they did that, they made it illegal, and then nobody could use it. The doctors who had been using it had been calling it cannabis, so they were upset when they heard that marijuana and cannabis was the same thing. When they made marijuana illegal, they also made cannabis illegal. So the doctors who had been prescribing various, you know, medicines using cannabis now had to quit. And then, what did our government do? I'm in what seventh or eighth grade in Abbott in school, and the war is breaking out. And all of a sudden, we're out in the gymnasium making rope out of hemp. They made it legal again, and they encouraged our farmers to grow hemp for the war. And so we do have rather a double standard on the issue. It's all politics. If there wasn't so much competition, if hemp didn't replace so many things that I think are bad for the country or for the land itself. The petrochemicals that we have, you know, when hemp came, when petrochemicals came along, when plastics came along, they replaced everything that was being made by hemp. Cellophane, the dynamite, the first Levi's in this country was made out of hemp.
 
 [00:24:23] Art Bell:  
@@ -717,6 +718,9 @@ But it seems like some things are headed to this one-world type deal, no matter 
 [00:48:54] Willie Nelson:  
 Well, it may be, and if that is the best way to run a planet, maybe somewhere along the way in the future, they may come up with the idea that that is the best way to do it. Right now, I personally think the best way to do it is to let Art handle his business, Willie handle his,
 
+[00:49:13] Art Bell:  
+Yeah.
+
 [00:49:14] Willie Nelson:  
 You know, Waylon handle his, and not let one guy somewhere handle all our business.
 
@@ -981,7 +985,13 @@ You know, it's like I had my little isolated part, compartmentalized part, and I
 Well, it happens both ways, you know. And some, if I get a chance to really work with the actors and the script and everything, well, then that's one thing. But and you're all shooting it there together and working together every day for weeks. But then when I did this King of the Hill show a few weeks ago. We met somewhere in some hotel or something, some building somewhere. Me and this guy and I read my lines, and he faked everybody else's lines, and then they went somewhere else and put it all together. So I had no idea what that was going to look like until it came out.
 
 [00:55:52] Art Bell:  
-Yeah, and it's a surprise. Yeah. First-time caller line, you're on the air with Willie Nelson. Where are you, please?
+Yeah, and it's a surprise.
+
+[00:55:53] Willie Nelson:  
+Yeah.
+
+[00:55:54] Art Bell:  
+First-time caller line, you're on the air with Willie Nelson. Where are you, please?
 
 [00:55:58] Caller 5 (Dave):  
 Yeah, I'm Dave, and I'm in Long Beach, California.
@@ -1830,16 +1840,10 @@ Thank you.
 Thank you.
 
 [01:24:35] Caller 13:  
-I was there and saw you at the very first farm aid in Champaign, Illinois, all those years ago. I believe it was 1981. First
+I was there and saw you at the very first farm aid in Champaign, Illinois, all those years ago. I believe it was 1981.
 
 [01:24:45] Willie Nelson:  
-First farm aid I believe was eighty. What David? Eighty four. First farm aid.
-
-[01:24:53] Caller 13:  
-The first farm aid was what?
-
-[01:24:53] Willie Nelson:  
-Eighty five.
+The first Farm Aid, I believe, was eighty- What, David? Eighty-four? First Farm Aid. The first Farm Aid was what? Eighty-five.
 
 [01:24:54] Caller 13:  
 Oh wow! Well, it sounds like my short-term memory is going.
@@ -1934,8 +1938,11 @@ All right. West of the Rockies, you're on the air with Willie Nelson. Good morni
 [01:28:33] Caller 15 (Marcus):  
 Good morning, Art. This is Marcus here, Pistol Packin' Bacon in Portland. How are you, gentlemen, doing?
 
+[01:28:39] Art Bell:  
+Fine.
+
 [01:28:39] Willie Nelson:  
-Fine. Hello there,
+Hello there.
 
 [01:28:40] Caller 15 (Marcus):  
 Heidi.
@@ -2101,9 +2108,10 @@ In Idaho, and lately we've been getting these people arrested. We got the trial 
 [01:38:32] Willie Nelson:  
 Well, personally, I feel like that if everybody gets out and votes against the people they don't like, then there won't be any need to get any guns and go shoot nobody.
 
-[01:38:44] Willie Nelson:  
+[01:38:44] Art Bell:  
 Yeah.
 
+[01:38:46] Willie Nelson:  
 To me, that's the way to do it. Once it gets to the point where you feel like you have to arm yourself and fight, then it's too late anyway. Because look at China. Look, you can't beat a tank. I don't care how mad you are or how big your shotgun is. You can't outshoot that tank.
 
 [01:39:06] Art Bell:  

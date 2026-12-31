@@ -491,13 +491,19 @@ Okay.
 Of what was it? When was I was on?
 
 [00:21:37] Art Bell:  
-Would have been 2000. You were on April of 2000, so
+Would have been 2000. You were on
+
+[00:21:39] Mel Waters:  
+Right.
+
+[00:21:39] Art Bell:  
+April of 2000, so
 
 [00:21:41] Mel Waters:  
 2001\.
 
 [00:21:42] Art Bell:  
-Well, it says 2000 here. Maybe the timekeeper.
+Well, it says 2000 here. Maybe the timekeepers have it screwed up.
 
 [00:21:45] Mel Waters:  
 Okay, then it was right before the millennium.
@@ -512,7 +518,7 @@ Okay, so in 1990-
 No, no, no. This was the millennium. I mean, you know, zero zero.
 
 [00:21:52] Mel Waters:  
-In 1999, in December, I'd come back, and I actually contacted you to appear on the air.
+Yeah. In 1999, in December, I'd come back, and I actually contacted you to appear on the air.
 
 [00:21:59] Art Bell:  
 Uh-huh.
@@ -2090,13 +2096,13 @@ When I'm gone?
 With some ceremony, dropped into the hole?
 
 [01:17:39] Mel Waters:  
-Hey, you know, just give me a decent. I don't know what it is when you put someone in a hole. Is that interred or?
+Hey, you know, just give me a decent. I don't know what it is when you put someone in a hole. Is that interned, or...?
 
 [01:17:47] Art Bell:  
-I don't know what you'd call that.
+Well, I don't know what you'd call that.
 
 [01:17:48] Mel Waters:  
-I don't know either. But one of these guys wanted to go into you know literally he wanted to be lowered into the hole. He wanted to you know be put in a gondola or something, and lower it, you know, from the winch into the hole, and go down as far as we had line, which again was 1,500 feet.
+Yeah, yeah, I don't know either. But one of these guys wanted to go into you know literally he wanted to be lowered into the hole. He wanted to you know be put in a gondola or something, and lower it, you know, from the winch into the hole, and go down as far as we had line, which again was 1,500 feet.
 
 [01:18:10] Art Bell:  
 I can assure you, Mel, we could get sponsors for you who would get you all the line you need.

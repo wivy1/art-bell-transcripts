@@ -445,13 +445,13 @@ And why not?
 Well, I mean, you're questioning his ability to make a leap of faith, and-
 
 [00:41:34] Caller 5:  
-No, no,
+No, no, I'm not questioning his ability.
 
 [00:41:34] Art Bell:  
-He's a sensitive guy. You know, you can- you could give- What?
+He's a sensitive guy. You know, you could- you could give- you know-
 
 [00:41:37] Caller 5:  
-No, no, no.
+What? No, no, no.
 
 [00:41:38] Art Bell:  
 Do you know that lately Art has been a little depressed over some things, and he could break out in tears right in public radio over something like that?
@@ -463,10 +463,16 @@ No, no, no.
 So I mean, you surely couldn't expect me to just slam you on the air and let him ask a question like that.
 
 [00:41:53] Caller 5:  
-Yeah, this is very intriguing because I know him from listening to him. That he's not someone who's going to break out in tears over something like this.
+You know, this is very intriguing because I know him from listening to him. That he's not someone who's going to break out in tears over something like this. I think he-
 
 [00:42:02] Art Bell:  
-Yeah, but he's feeling very. I'm telling you that I'm trying to- You gotta understand. I work with him, and he's emotional tonight. He can't handle it. I'm telling you.
+Yeah, but he's feeling very- I'm telling you-
+
+[00:42:04] Caller 5:  
+He would appreciate that I'm trying to-
+
+[00:42:06] Art Bell:  
+You gotta understand. I work with him, and he's emotional tonight. He can't handle it. I'm telling you.
 
 [00:42:12] Caller 5:  
 Okay, well,
@@ -1077,10 +1083,22 @@ Right.
 that otherwise would come down. Why wouldn't you do it in as stealth a manner as possible? Why would you go to places where there are big crowds?
 
 [02:07:11] William Thomas:  
-A similar question is why not do it over the oceans where no one will be affected if you simply want to spread a carbon cover and reflect sunlight? Why do it over cities?
+A similar question is why not do it over the oceans where no one will be affected if you simply want to spread a
+
+[02:07:18] Art Bell:  
+Hear, hear!
+
+[02:07:18] William Thomas:  
+cloud cover and reflect sunlight?
+
+[02:07:20] Art Bell:  
+Hear, hear!
+
+[02:07:20] William Thomas:  
+Why do it over cities?
 
 [02:07:21] Art Bell:  
-You're here-
+Hear, hear!
 
 [02:07:22] William Thomas:  
 And rural areas.
@@ -1929,19 +1947,40 @@ But that sequence I haven't heard that sequence before, Art.
 No, that's new, and I don't know. It's hard to ask people. You know, they have lives, and to sit out there with a video camera and to try to get all of this stuff, it's a lot to ask people.
 
 [03:07:01] William Thomas:  
-It is. You know, I used to have a life myself before this story.
+It is. You know,
 
-[03:07:04] Art Bell:  
-I bet you did. West of the Rockies, you're on the air with a man who has no life but knows about chemtrails. Will Thomas, hello.
+[03:07:02] Art Bell:  
+But-
 
-[03:07:13] Caller 19:  
+[03:07:02] William Thomas:  
+I used to have a life myself before this story.
+
+[03:07:05] Art Bell:  
+Yeah, I bet you did.
+
+[03:07:07] William Thomas:  
+That ended.
+
+[03:07:07] Art Bell:  
+West of the Rockies, you're on the air with a man who has no life but knows about chemtrails.
+
+[03:07:12] Caller 19:  
+Hi, Art.
+
+[03:07:12] Art Bell:  
+Will Thomas, hello.
+
+[03:07:14] Caller 19:  
 How you guys doing tonight?
 
-[03:07:14] Art Bell:  
-Okay,
+[03:07:15] Art Bell:  
+Okay.
 
-[03:07:15] Caller 19:  
-Great, good. I just want to give you a little bit of background. I've been following this for a couple of years since they flew over my area, and I immediately recognized them, what they were, from Art's website. So I drove to the top of the nearest mountain and got as many still photos as I could. And within the next day, I was immediately violently ill, really sick, dizzy, upper respiratory, coughing.
+[03:07:15] William Thomas:  
+Great.
+
+[03:07:16] Caller 19:  
+Good. I just want to give you a little bit of background. I've been following this for a couple of years since they flew over my area, and I immediately recognized them, what they were, from Art's website. So I drove to the top of the nearest mountain and got as many still photos as I could. And within the next day, I was immediately violently ill, really sick, dizzy, upper respiratory, coughing.
 
 [03:07:40] Art Bell:  
 Yep,
@@ -2250,7 +2289,13 @@ Oh, there you are, Will.
 Well, thank you very much. And of course, what your caller has described is a radical kink in the jet stream, which is moving these high pressure areas around. And here on the west coast, on Hornby Island and the islands here, we are also setting records for sunshine, records for lack of rainfall here on the rain coast of Canada, and our wells are drying up as well. And we have major disturbances in the jet stream that could be related to climate change and could be related to HAARP, and I believe actually related to a multiplicity of interacting factors. And boy, we had better not mess around with an atmosphere already on the verge of chaos in the scientific sense of that word.
 
 [03:27:16] Art Bell:  
-I am with you there, the old Mother Nature thing. First-time caller line, you're on the air with William Thomas. Cheerio.
+I am with you there, the old Mother Nature thing.
+
+[03:27:19] William Thomas:  
+Mm.
+
+[03:27:20] Art Bell:  
+First-time caller line, you're on the air with William Thomas. Cheerio.
 
 [03:27:23] Caller 25:  
 Hello.

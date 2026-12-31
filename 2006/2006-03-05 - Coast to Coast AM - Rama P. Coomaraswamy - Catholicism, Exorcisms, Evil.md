@@ -359,7 +359,7 @@ No, we're certainly not.
 And with regard to peace, dear lady, a lot of people, of course, have promulgated the idea of mass consciousness directed toward peace. What I worry about, and I know this may seem silly to you, I have now concluded and firmly believe that directed mass consciousness absolutely does work, but it doesn't always work as intended. So it could be, for example, that you would want, you would study and just concentrate and go into all kinds of, you know, we could have millions of people concentrating on peace, and then it could all get turned around on us. I mean, there could be a big nuclear war, and then there'd be peace. Pieces. All I'm trying to say is that somehow, without knowing exactly what we're doing in directing mass consciousness, I really am concerned that we would do the wrong thing. I think we need to do investigation-very heavy investigation-into this area and then begin to tentatively explore. West of the Rockies, you're on the air. Hi.
 
 [00:27:19] Caller 7:  
-Hey, Art. Hi. I think you're. First of all, you're absolutely right. We're not smart enough to do mass consciousness.
+Hey, Art. Hi. I think you're. First of all, you're absolutely right. We're not smart enough to do mass consciousness stuff yet.
 
 [00:27:25] Art Bell:  
 Not yet. Not yet.
@@ -1052,7 +1052,16 @@ Can you trace the origins of it at all?
 Well, mostly it is the spiritualists who have talked about reincarnation rather than theologians. And spiritualism kind of believe that they believe the soul evolves and grows and go through various reincarnations until somehow or other it gets to that stage where it becomes one with something or another, but
 
 [01:03:49] Art Bell:  
-One with something or another. Not sure quite what.
+One with something or another.
+
+[01:03:50] Rama P. Coomaraswamy:  
+Yes.
+
+[01:03:51] Art Bell:  
+That-
+
+[01:03:51] Rama P. Coomaraswamy:  
+I'm not sure quite what.
 
 [01:03:52] Art Bell:  
 Now, that's kind of an odd thing for a priest to say. With something or another, why do?
@@ -1346,7 +1355,13 @@ Oh, quite a while back. I couldn't give you the exact date.
 Then what? What exactly is done by a priest when he visits a recently a person passing away who has just passed away? What is it they do?
 
 [01:26:31] Rama P. Coomaraswamy:  
-They won't come anymore if the person isn't alive. They refuse to come. They say we we no longer are obliged to come for someone who's dead,
+They won't come anymore if the person isn't alive.
+
+[01:26:36] Art Bell:  
+Um-
+
+[01:26:37] Rama P. Coomaraswamy:  
+They refuse to come. They say we we no longer are obliged to come for someone who's dead,
 
 [01:26:42] Art Bell:  
 Father.

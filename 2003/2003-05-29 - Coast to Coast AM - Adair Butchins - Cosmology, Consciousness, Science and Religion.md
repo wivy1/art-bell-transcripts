@@ -685,10 +685,13 @@ This is basically the argument in design. Yes, it's also amazing.
 But it's also the hole in the argument at the same time, isn't it? Because it could be just simply our perception that all is so wonderful that it just had to have been God. Well, maybe, you know, I live in a state, Nevada, where you have gambling, right? Well, every now and then somebody trots in, drops a coin in a machine, and hits Mega Bucks. It happens.
 
 [01:09:09] Adair Butchins:  
-Yes.
+Yes. Well, you-
+
+[01:09:10] Art Bell:  
+So-
 
 [01:09:10] Adair Butchins:  
-So you have now got very, very astutely onto the scientific arguments against the existence of God.
+You have now got very, very astutely onto the scientific arguments against the existence of God.
 
 [01:09:18] Art Bell:  
 Yes.
@@ -1241,10 +1244,7 @@ Yes. However, with modern technology, we could introduce a messianic age of peac
 Oh yes, but the very thing that generally gets away, excuse me, prevents that process from continuing, or the road piece being paved. I don't know how you want to look at it. Are the very religions that we've been discussing?
 
 [01:56:20] Adair Butchins:  
-Yes, precisely.
-
-[01:56:21] Adair Butchins:  
-I mean, when you think
+Yes, precisely. I mean, when you think-
 
 [01:56:23] Art Bell:  
 Putting our cards on the table.
@@ -1337,13 +1337,22 @@ And how was that greeted?
 And it's read by scientists.
 
 [02:02:19] Art Bell:  
-I understand. How? That's why I ask. How was that greeted? Was I mean? Was there great excitement? My God, they are here, or what?
+I understand. How? That's why I ask. How was that greeted? Was- I mean, was there great excitement? My God, they-
+
+[02:02:24] Adair Butchins:  
+Sorry?
+
+[02:02:24] Art Bell:  
+are here, or what?
 
 [02:02:27] Adair Butchins:  
-No, I don't think. Everybody just read it and said, "Oh, how interesting." And that was about it.
+No.
 
-[02:02:33] Adair Butchins:  
-The paper investigates the different probabilities of the nature of this object.
+[02:02:27] Art Bell:  
+No.
+
+[02:02:28] Adair Butchins:  
+I don't think. Everybody just read it and said, "Oh, how interesting." And that was about it. The paper investigates the different probabilities of the nature of this object.
 
 [02:02:37] Art Bell:  
 You got to love our scientists.
@@ -1543,7 +1552,10 @@ In other words, if you pour hot water onto ice, the ice will melt. You won't get
 Well, my follow-up question concerns what amount of experimental evidence is there to support the concept that the universe is indeed closed, or is that endemic to the nature of the two geometries you mentioned.
 
 [02:20:16] Adair Butchins:  
-It doesn't have to be closed.
+It's completely-
+
+[02:20:18] Caller 5 (Eric):  
+Doesn't have to be closed.
 
 [02:20:19] Adair Butchins:  
 It's complete. Are you talking now about geometry or about entropy?
@@ -1572,8 +1584,11 @@ Ah.
 [02:20:47] Adair Butchins:  
 If the geometry is hyperbolic, the universe is open and infinite.
 
+[02:20:51] Caller 5 (Eric):  
+Well, and what's-
+
 [02:20:51] Adair Butchins:  
-Then also, if it's exactly critical, in other words, if there's neither hyperbolic nor ellipsoid, it's called flat, and it still becomes infinite and expands forever.
+Also, if it's exactly critical, in other words, if there's neither hyperbolic nor ellipsoid, it's called flat, and it still becomes infinite and expands forever.
 
 [02:21:05] Caller 5 (Eric):  
 And would the balance of current experimental data indicate that it was indeed closed, like you said, the hyperbolic?
@@ -1585,7 +1600,7 @@ No, it indicates that it is open, and that is hyperbolic because the actual the 
 Is there not some contrary data to that?
 
 [02:21:34] Art Bell:  
-All right. Well, I've told it there. Is I bet you're going to find out there is. Is there not some contrary data?
+All right. We'll have to hold it there. Is it- I bet you're going to find out there is. Is there not some contrary data?
 
 [02:21:41] Adair Butchins:  
 No, all the evidence, even I'm not talking. This is the latest one using supernovas, but certainly all the latest measurements from people, scientists concerned, have always produced a critical density less a density less than the critical density. They've all indicated an open universe of one sort or another.
@@ -2076,16 +2091,13 @@ I'm a retired telephone cable line troubleshooter, and so I've got some. I'll ju
 Oh, I'll look forward to that.
 
 [02:44:34] Caller 11 (Steve):  
-Some real familiar stuff to me. Electricity does exist in the ether.
+Some real familiar stuff to me. Electricity does exist in the ether. That's-
 
 [02:44:39] Art Bell:  
-That's, yeah. This is one of those things you just wouldn't believe unless you saw, and that's why I put photographs up. Do you have any quick questions? Seen it before?
+Yeah. This is one of those things you just wouldn't believe unless you saw, and that's why I put photographs up. Do you have any quick questions?
 
-[02:44:43] Caller 11 (Steve):  
-Yeah, I do. I would just like to observe that this continual denial of the creative force, or even though we admit there is this possibility of it in the design, if the universe is expanding and our guest knows this. Then why is that not considered change? And why the assumption that the creator isn't making that change?
-
-[02:45:10] Caller 11 (Steve):  
-That's question number one.
+[02:44:45] Caller 11 (Steve):  
+Seen it before. Yeah, I do. I would just like to observe that this continual denial of the creative force, or even though we admit there is this possibility of it in the design, if the universe is expanding and our guest knows this. Then why is that not considered change? And why the assumption that the creator isn't making that change? That's question number one.
 
 [02:45:11] Art Bell:  
 Well, that's a really good one. Actually, it's the only one we'll have time for. Adair?

@@ -608,13 +608,19 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is indeed. And earlier, I played kind of a oh, I don't know what you'd call it, a kind of a parody song called "The Kingdom of Nye," which a lot of you like. That was somebody called Smoky Franks who did that. Funny stuff, Smoky. Really funny stuff. Anyway, we've got on our hands right now Howard Bloom, and now he's talking about somebody I'm really, really interested in, Osama bin Laden. I there's a lot of things I want to know about Osama. Why he thinks what he thinks about us, so what he'll do about it, how big Al Qaeda is. Boy, I've just got all kinds of questions about that. So onward and upward. Would you? Well, I've got a lot of questions about this. I really do. You remember we had somebody on the show, or maybe it was a caller, who said, "Hey, Art, you remember how the CIA, for many years, underestimated the ability in many ways of the former Soviet Union?" I mean, it's pretty well generally admitted right now that occurred. And even though 9/11, of course, very much occurred, that was x number of men who gave their lives. And since then, what do we really know about Al Qaeda? What do we know about them? How big they are? Anything else? You know, we've gone to Afghanistan and blasted a lot of them into martyrdom, and we have arrested them all over the world. And about Osama bin Laden and about Al Qaeda, we really don't know one hell of a lot about them, and I mean, Howard, how many Al Qaeda do you think still exist out there? Has this organization actually grown since 9/11, or have we killed them off? Or where are we?
 
 [01:08:30] Howard Bloom:  
-Well, 9/11 is referred to as the blessed day of New York. It is referred to as the blessed day of the great victory. It when within two weeks of the time that nine that the towers went down, there were full color posters selling all over the Islamic world.
+Well, 9/11 is referred to as the blessed day of New York. It is referred to as the blessed day of the great victory. Within two weeks of the time that the towers went down, there were full color posters selling all over the Islamic world.
 
 [01:08:48] Art Bell:  
 I'm sure
 
 [01:08:48] Howard Bloom:  
-Of Osama and behind him all kinds of pictures of the towers falling. Yeah, in Nigeria, which we don't think of as an Islamic country, but the upper six states of Nigeria are all Islamic, and by the way, have had terrible brawls, a lot of people, hundreds of people killed in battles between Christians and Muslims.
+Of Osama and behind him all kinds of pictures of the towers falling.
+
+[01:08:54] Art Bell:  
+Yeah.
+
+[01:08:55] Howard Bloom:  
+In Nigeria, which we don't think of as an Islamic country, but the upper six states of Nigeria are all Islamic, and by the way, have had terrible brawls, a lot of people, hundreds of people killed in battles between Christians and Muslims.
 
 [01:09:09] Art Bell:  
 Yes.
@@ -704,10 +710,28 @@ Oh God, I would hope not. I would hope.
 I'm not talking about the entire Islamic world, Howard. I'm talking about the radicalized element, the number that have been radicalized so far. If we could exterminate those, I think we would.
 
 [01:14:28] Howard Bloom:  
-Well, okay. My, we're talking about basic values and personal values here. My personal values are whenever you can save your enemy. But if it's a choice between you or your enemy, kill your enemy. In other words, if it's your life versus his,
+Well, okay. My, we're talking about basic values and personal values here.
+
+[01:14:35] Art Bell:  
+Yeah.
+
+[01:14:35] Howard Bloom:  
+My personal values are whenever you can save your enemy. But if it's a choice between you or your enemy, kill your enemy. In other words, if it's your life versus his,
 
 [01:14:43] Art Bell:  
-Those are the only choices. That's it. That's it. So I mean, that is what George Bush is doing, is it not?
+That's what it comes down to.
+
+[01:14:44] Howard Bloom:  
+Those are the only choices.
+
+[01:14:45] Art Bell:  
+That's it. That's it.
+
+[01:14:47] Howard Bloom:  
+So-
+
+[01:14:47] Art Bell:  
+So I mean, that is what George Bush is doing, is it not?
 
 [01:14:50] Howard Bloom:  
 That's what apparently he has effectively done in Afghanistan. Here's another little story from another one of my Islamic friends. In the first two weeks after 9/11, one of my Islamic friends would not dare open his mouth about how he felt in the Islamic community because there was a sense of secret joy pulsing through the upper middle class, professional Islamic community
@@ -956,7 +980,13 @@ So, how in the world does Osama fit into this picture? Well, the real question h
 But again,
 
 [01:33:22] Howard Bloom:  
-Okay, now you-if you were Osama, and you had a Pervez Musharraf to whom the United States owed favor after favor after favor-how long would you keep Pervez in power? For example, if there were a third submarine of this sort being built entirely by Pakistanis in a next-generation Pakistani shipyard, and you're Osama, and remember one of the smarts you have, one of your advantages, is that you, Osama, always work in multiples. You always work with redundancy. You used four planes to get at the World Center-not one, not two, not three, but four. So that if one went down or two went down, it didn't matter.
+Okay, now you-if you were Osama, and you had a Pervez Musharraf to whom the United States owed favor after favor after favor-how long would you keep Pervez in power? For example, if there were a third submarine of this sort being built entirely by Pakistanis
+
+[01:33:38] Art Bell:  
+Yes.
+
+[01:33:38] Howard Bloom:  
+In a next-generation Pakistani shipyard, and you're Osama, and remember one of the smarts you have, one of your advantages, is that you, Osama, always work in multiples. You always work with redundancy. You used four planes to get at the World Center-not one, not two, not three, but four. So that if one went down or two went down, it didn't matter.
 
 [01:34:00] Art Bell:  
 It was going to still happen. Yes.
@@ -1130,7 +1160,7 @@ Right. And there's another thing to remember: the armed services and the ISI of 
 Yes.
 
 [01:43:43] Howard Bloom:  
-Worked very closely with us in 1979, and worked very. We also worked with the PLA, the Chinese People's Liberation Army.
+Worked very closely with us in 1979. We also worked with the PLA, the Chinese People's Liberation Army.
 
 [01:43:52] Art Bell:  
 Yes.
@@ -1664,7 +1694,13 @@ Gabriel says to Daniel. He says, "Let's see here."
 All right, caller. Apparently, you can't hear me, so I'm going to terminate this. I'm going to just take that caller's thrust, and it's clear what it was. All right, is this the Bible unwinding? Is this the end times? Is there? I don't know if you're a religious person, Howard, and you can look at it from that perspective. But have you ever looked at it from that perspective?
 
 [02:26:36] Howard Bloom:  
-Well, the Bible is very accurate in that it makes certain basic predictions that come true over and over again. And I mean, World War One was the catastrophe, the war to end all wars. World War Two was a catastrophe that killed 55 million people. There have been catastrophe after catastrophe after catastrophe. Art, what scares me is that if Osama has his way, he will plunge us into the next Dark Ages. Now, the Dark Ages engulfed the West for 700 years. When Rome was toppled, when the Pax Romana was destroyed, half of the population of Europe died of malnutrition and plague. And something even worse can happen if the embers that are left behind of New York and Washington glow with nuclear radioactivity. So yes, the beast can return in his own way, and yes, this can be an end time.
+Well, the Bible is very accurate in that it makes certain basic predictions that come true over and over again. And I mean, World War One was the catastrophe, the war to end all wars. World War Two was a catastrophe that killed 55 million people. There have been catastrophe after catastrophe after catastrophe. Art, what scares me is that if Osama has his way, he will plunge us into the next Dark Ages. Now, the Dark Ages engulfed the West for 700 years. When Rome was toppled, when the Pax Romana was destroyed, half of the population of Europe died of malnutrition and plague. And something even worse can happen if the embers that are left behind of New York and Washington glow with nuclear radioactivity.
+
+[02:27:29] Art Bell:  
+Um-
+
+[02:27:29] Howard Bloom:  
+So yes, the beast can return in his own way, and yes, this can be an end time.
 
 [02:27:34] Art Bell:  
 So this could be-he could be the beast. These could be the end times unfolding in front of our very eyes.
@@ -1832,16 +1868,22 @@ I'm always fascinated to hear Howard Bloom speak. He's so articulate and a fasci
 He certainly doesn't hold back on things.
 
 [02:40:29] Caller 12 (Michael):  
-No, he doesn't. He doesn't. Unfortunately, though, he hasn't gone to the bottom line on what we're talking about here tonight. If we take his figure of 2 billion Muslims, we're talking the Muslim
+No, he doesn't. He doesn't. Unfortunately, though, he hasn't gone to the bottom line on what we're talking about here tonight. If we take his figure of 2 billion Muslims-
 
-[02:40:46] Howard Bloom:  
-Figure.
+[02:40:45] Howard Bloom:  
+That's the Muslim figure.
 
-[02:40:47] Caller 12 (Michael):  
-Pardon me.
+[02:40:45] Caller 12 (Michael):  
+We're talk- Pardon me?
 
 [02:40:47] Art Bell:  
-He said that's the Muslim figure.
+He said that's their-
+
+[02:40:48] Howard Bloom:  
+That's the Muslim figure.
+
+[02:40:49] Art Bell:  
+Their figure.
 
 [02:40:49] Caller 12 (Michael):  
 Okay, well, that's the Muslim figure, but he used it one time as though it was his own. So I think he must lean in that direction. But anyway, whether it's 1.2 billion or 2 billion, if we take that figure and we assume that what he says is correct about Osama bin Laden and those who think like him,

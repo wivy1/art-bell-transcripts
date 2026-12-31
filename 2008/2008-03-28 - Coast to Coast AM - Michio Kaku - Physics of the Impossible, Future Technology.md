@@ -1237,7 +1237,13 @@ You cannot go faster than the speed of light, so this shock wave, this gamma ray
 Well, that's what I was going to next ask. Would it be instantaneous? Would there be some pre-shock? Would there be?
 
 [01:40:51] Michio Kaku:  
-Yeah, you would get some indication. In other words, your telescope would look into the past, see the light as it comes, and you would gradually see the initial explosion take place. But once the gamma ray burst comes out, like a gun, like a rifle bullet, right? Okay, then you're going to be fried very soon. Now we track these things in other galaxies, millions of light years away, they peak very rapidly. The spike lasts only for a few minutes. And by the way, in the 1970s, the Pentagon was shocked when they saw these things for the first time in outer space. They thought it was the Russians. They thought the Russians were detonating hydrogen bombs in outer space. Until we physicists, told the Pentagon that these are coming from other galaxies. And the Pentagon said, "Well, nothing can reach us from another galaxy." Well, here they are, gamma ray bursters. They are, in some sense, black holes in formation.
+Yeah, you would get some indication. In other words, your telescope would look into the past, see the light as it comes, and you would gradually see the initial explosion take place. But once the gamma ray burst comes out, like a gun, like a rifle bullet.
+
+[01:41:08] Art Bell:  
+Right.
+
+[01:41:08] Michio Kaku:  
+Okay, then you're going to be fried very soon. Now we track these things in other galaxies, millions of light years away, they peak very rapidly. The spike lasts only for a few minutes. And by the way, in the 1970s, the Pentagon was shocked when they saw these things for the first time in outer space. They thought it was the Russians. They thought the Russians were detonating hydrogen bombs in outer space. Until we physicists, told the Pentagon that these are coming from other galaxies. And the Pentagon said, "Well, nothing can reach us from another galaxy." Well, here they are, gamma ray bursters. They are, in some sense, black holes in formation.
 
 [01:41:45] Art Bell:  
 Okay. Well, a little morbid curiosity. How much time do you imagine we might have between when the best telescopes saw it begin to happen and the gamma rays hit us?
@@ -1486,7 +1492,13 @@ So that's a Dyson sphere. In fact, Dyson realized the Type II classification. Th
 Yeah, it was. That's where I was thinking of it because you mentioned transporters, and I got all stuck in this thought about Scotty stuck in a transporter for several years. If you remember that episode,
 
 [02:03:58] Michio Kaku:  
-Right. So Star Trek is a typical Federation of planets is a Type II civilization.
+Right.
+
+[02:03:59] Caller 10:  
+Yeah.
+
+[02:04:00] Michio Kaku:  
+So Star Trek is a- it's a typical Federation of planets is a Type II civilization.
 
 [02:04:04] Art Bell:  
 Okay. All right, caller. Thank you very much. Force fields, Professor. Ronald Reagan would have loved this one. Would it be possible one day to protect a country, America, for example, and have some sort of field that literally would protect us against something entering from space, something re-entering that had been fired from another country or whatever?
@@ -1618,7 +1630,7 @@ Well, clearly the American public or the world's public agrees with you, and tha
 Oh well, you know, in the old days, if you wrote a book that talked about these things, your fellow physicists would kind of snicker a bit, because that's talking to the unwashed masses. That's why talking to the ignorant. Well, you know, the ignorant people pay our tax, pay taxes, and they're the ones that fund research. And we physicists have to get used to the fact the Cold War is over, and we can't expect Congress to fund supercolliders anymore. They want to know what money they're going to get, what value they're going to get for their money. And so now physicists actually write books. Stephen Hawking, of course, has written monster bestsellers, and other physicists are saying, "Yeah, well, maybe we too should engage the public, because otherwise they may cut off our funding, and we can't stay in the ivory tower anymore." So my friends don't snicker anymore when I write books, and they say, "Well, why should a research physicist dabble with the unwashed masses?" Right. Sure. The unwashed masses pay our paycheck.
 
 [02:18:58] Art Bell:  
-Uh huh. I believe the Wall Street Journal says one of the best popular accounts of higher physics. Let's go east of the Rockies to Russ in Toronto.
+Uh huh. I believe the Wall Street Journal says one of the best popular accounts of higher physics. Let's go east of the Rockies to Russ in Toronto. You're on.
 
 [02:19:07] Caller 13 (Russ):  
 Good morning, Art.
@@ -1627,7 +1639,7 @@ Good morning, Art.
 Hi.
 
 [02:19:08] Caller 13 (Russ):  
-Good morning, Professor Kaku.
+And good morning, Professor Kaku.
 
 [02:19:11] Michio Kaku:  
 Uh-huh.
@@ -1690,10 +1702,22 @@ Fine, thank you very much. Appreciate it.
 Thank you, caller, and take care. Let's go to Chicago. You're on the air, Hillary.
 
 [02:27:14] Caller 15 (Hillary):  
-Hello, Art. Hello, Doctor. This is really a privilege, Art. I've got a comment for you, and for the doctor, I have two questions. The comment is, please have audio and visual in anybody taking care of your mother or your daughter, your family. I went through an abuse situation, and I am a nurse with my own mother. Also, I have the two questions, Doctor. First of all, you know those chips that they had put in the animals, and then the people in Florida, and they're finding out now that there are three or four fast spreading cancers that are occurring in some of the animals. What could be the cause of that? And also, you had mentioned about your friend having Lou Gehrig's disease. Now, if the brain can be rejuvenated, why cannot his brain or his cells be rejuvenated? And I'll leave that going.
+Hello, Art.
+
+[02:27:15] Art Bell:  
+Hi.
+
+[02:27:15] Caller 15 (Hillary):  
+Hello, Doctor. This is really a privilege, Art. I've got a comment for you, and for the doctor, I have two questions. The comment is, please have audio and visual in anybody taking care of your mother or your daughter, your family. I went through an abuse situation, and I am a nurse with my own mother. Also, I have the two questions, Doctor. First of all, you know those chips that they had put in the animals, and then the people in Florida, and they're finding out now that there are three or four fast spreading cancers that are occurring in some of the animals. What could be the cause of that? And also, you had mentioned about your friend having Lou Gehrig's disease. Now, if the brain can be rejuvenated, why cannot his brain or his cells be rejuvenated? And I'll leave that go.
 
 [02:28:01] Michio Kaku:  
-Okay. The first question about the cancers in, but Florida. What caused the cancers?
+Okay.
+
+[02:28:01] Art Bell:  
+All right.
+
+[02:28:02] Michio Kaku:  
+The first question about the cancers in, but Florida. What caused the cancers?
 
 [02:28:06] Art Bell:  
 I don't know. I think she was suggesting that these RFID chips that they put in pets.
@@ -1705,7 +1729,7 @@ Oh, identification chips. Oh, okay. Well, that's conceivable. The chips that I m
 I suppose any foreign body introduced could cause all kinds of problems.
 
 [02:28:51] Michio Kaku:  
-Yeah, you'd be careful about that.
+Yeah, you'd be careful about that. And-
 
 [02:28:54] Art Bell:  
 Professor, and Stephen Hawking?
@@ -1761,6 +1785,12 @@ Well, when we send space probes into outer space, in some sense, they are time t
 [02:32:37] Caller 16 (Scott):  
 Okay, that explains it. I just thought it's kind of we're going backwards, so I just thought that was a form of time travel, maybe not into a specific time.
 
+[02:32:43] Michio Kaku:  
+Yeah.
+
+[02:32:46] Caller 16 (Scott):  
+But-
+
 [02:32:46] Michio Kaku:  
 Yeah, well, these satellites actually go a little bit into the future. Astronauts, when they go for about a year in outer space, they're you know about a microsecond into the future. So that's traveling into the future via Einstein's special theory of relativity, we do that with our rocket ships every day. Going back into the past - that's the big one. Whether or not we can go into the past and change the past - that is a source of a lot of interest right now among physicists.
 
@@ -1768,7 +1798,13 @@ Yeah, well, these satellites actually go a little bit into the future. Astronaut
 All right, very quickly, west of the Rockies to Dale in Las Vegas. Hi, Dale.
 
 [02:33:20] Caller 17 (Dale):  
-Hi, Art. For this is for Mr. Professor Kaku. How many times have you been sworn to secrecy? And also, assume that a top scientist should get top samples. Have you ever seen anything you thought was from Mac Brazel's farm?
+Oh, hi, Art. For- this is for Mr.- Professor Kaku.
+
+[02:33:23] Michio Kaku:  
+Mm-hmm.
+
+[02:33:24] Caller 17 (Dale):  
+How many times have you been sworn to secrecy? And also, assume that a top scientist should get top samples. Have you ever seen anything you thought was from Mac Brazel's farm?
 
 [02:33:36] Michio Kaku:  
 Well, no. First of all, I'm a theoretician rather than an experimentalist, so I work with Einstein's theory. I work with the quantum theory. I work in a world of equations, which then allow us to explain what happens in the experimental world.

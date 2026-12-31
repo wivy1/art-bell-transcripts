@@ -490,7 +490,7 @@ Yeah.
 Affirmative action.
 
 [00:57:43] Caller 8 (Dennis):  
-Well, I don't think he's going to get the nomination. I think it's going to be Clinton and Dole.
+Yeah. Well, I don't think he's going to get the nomination. I think it's going to be Clinton and Dole.
 
 [00:57:47] Art Bell:  
 There's look. There is no way that a Republican convention is going to nominate somebody like Pete Wilson.
@@ -1383,10 +1383,10 @@ What about him?
 Well, he you know he used to play down here in Houston,
 
 [02:02:50] Art Bell:  
-right?
+Right.
 
 [02:02:51] Caller 20:  
-Oilers.
+with the Oilers.
 
 [02:02:51] Art Bell:  
 Right.
@@ -1856,16 +1856,22 @@ On the way to the bathroom. Nothing's safe on this earth. That's why we have not
 But women were going, arguably, together to the bathroom in pairs or more, as you put it, even before. I mean, when I was young.
 
 [02:19:23] Caller 25:  
-Correct. So did your mother not ever tell your sister that if you ever go out, make sure you go out double dating only, and if you go to the restroom or to some other place, make sure you go in pairs. Didn't your mother ever say that to your sister?
+Correct. So did your mother not ever tell your sister that if you ever go out, make sure you go out double dating only, and if you go to the restroom or to some other place, make sure you go in pairs. Didn't your
+
+[02:19:37] Art Bell:  
+I-
+
+[02:19:37] Caller 25:  
+mother ever say that to your sister?
 
 [02:19:38] Art Bell:  
 I wouldn't have any idea.
 
 [02:19:40] Caller 25:  
-Have no sister?
+Have no sisters?
 
 [02:19:41] Art Bell:  
-I would. I have two sisters, but I would not have been part of that conversation.
+I would- I have two sisters, but I would not have been part of that conversation.
 
 [02:19:44] Caller 25:  
 I guess that in this day and time, we females speak about things more openly than we did in those days and times.
@@ -3093,10 +3099,16 @@ Why? Why?
 Well, it was true. I just got carried away and I wanted to make a few more points and I just started freaking out, you know, because Charlie, Charlie exudes that kind of response to people, you know, he just kind of-
 
 [03:14:12] Art Bell:  
-He does, and he is a punk, so there's nothing to apologize.
+He does, and he is a punk, so there's nothing to apologize for.
 
 [03:14:15] Caller 42 (Derek):  
-Thank you kindly. I think women go to the restroom in groups to talk about men.
+Thank you kindly.
+
+[03:14:17] Art Bell:  
+Mm-hmm.
+
+[03:14:17] Caller 42 (Derek):  
+I think women go to the restroom in groups to talk about men.
 
 [03:14:20] Art Bell:  
 So do I.
@@ -3108,10 +3120,10 @@ I mean, talk about sex.
 So do I.
 
 [03:14:23] Caller 42 (Derek):  
-Do all their well?
+They do all their, you know, girl talk.
 
 [03:14:24] Art Bell:  
-I don't know. I don't know if it's sex, you know, but maybe it is. It may be. We have no way of knowing, but yeah, they go there to talk. I'm sure of it.
+Well, I don't know. I don't know if it's sex, you know, but maybe it is. It may be. We have no way of knowing, but yeah, they go there to talk. I'm sure of it.
 
 [03:14:33] Caller 42 (Derek):  
 You know, a nice thing happened to me today. Before we- before I forget to mention it, I was sitting here opening my mail that I hadn't gotten a while, and guess what I found?
@@ -3166,19 +3178,19 @@ Well, needless to say, it was the radio you advertised that piqued my interest. 
 Ooh, you got the big one, the good one.
 
 [03:16:28] Caller 43 (Pat):  
-Yes, yes, I did.
+Yes, yes, I did. And I found-
 
 [03:16:29] Art Bell:  
 All right. Well, what do you want to know about an external antenna?
 
 [03:16:33] Caller 43 (Pat):  
-Well, I bought one today,
+Well, I bought one today.
 
 [03:16:34] Art Bell:  
-And
+Okay.
 
 [03:16:35] Caller 43 (Pat):  
-I had to get a European coaxial adapter.
+And I had to get a European coaxial adapter.
 
 [03:16:37] Art Bell:  
 That's correct.
@@ -3244,7 +3256,13 @@ And I suspected that was the case, and I played with it, and obviously I haven't
 Believe me, when you get it connected- did you string it up properly outside?
 
 [03:18:26] Caller 43 (Pat):  
-By properly, I did not string it up as an inverted V, but I did string it up to the eaves of the house. Yes, I could.
+By properly, I did not string it up as an inverted V, but I did string it up to the eaves of the house
+
+[03:18:35] Art Bell:  
+Now wait a minute.
+
+[03:18:36] Caller 43 (Pat):  
+as best I could.
 
 [03:18:36] Art Bell:  
 The eaves of the house.

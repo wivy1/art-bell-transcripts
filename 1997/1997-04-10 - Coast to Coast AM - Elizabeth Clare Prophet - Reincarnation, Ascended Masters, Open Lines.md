@@ -560,10 +560,10 @@ Well, they have been building them for many, many years. I would say at least si
 Well, they may be right.
 
 [00:55:25] Elizabeth Clare Prophet:  
-Yes.
+Yes, they may.
 
 [00:55:26] Art Bell:  
-Or perhaps everybody is the victim. They've decided that at least some of them, no doubt, the elite shall survive. And to some degree, then it is fair to say that what you have built in Montana is your own, what your ex-husband, your former husband, told you to do.
+Or perhaps everybody is the victim. However, they've decided that at least some of them, no doubt, the elite shall survive. And to some degree, then it is fair to say that what you have built in Montana is your own, what your ex-husband, your former husband, told you to do.
 
 [00:55:52] Elizabeth Clare Prophet:  
 To build our shelters, to be prepared to survive. So many people today in the United States say, "Well, why should we do anything? Because we don't want to be here. We don't want to. We don't want to be in a world that's that's had a Holocaust and all of this fallout on our heads, on our houses, on our people. So we're not going to worry about building shelters. We're not going to worry about the future
@@ -647,7 +647,19 @@ I think so. I think that life will go on, but it may go on quite differently. An
 All right, Elizabeth, stand by. We're at the bottom of the hour. We'll be right back, and I will take some calls. Or Elizabeth, well, I guess I should say.
 
 [01:03:34] Art Bell:  
-It is indeed, and I'm not sure we're ever going back where we came from. But I guess that's the eternal struggle, isn't it? Once again, back to Elizabeth Clare Prophet. And Elizabeth, I would like to ask you kind of an off-the-wall question. I am very definitely married to my soulmate. It's not something that I had to consider. I knew it instantly, and I've known it ever since. How do people find that person out there that really is their soulmate? There's a lot of people on the planet right now. How do you go about searching out that person who is right for you?
+It is indeed, and I'm not sure we're ever going back where we came from. But I guess that's the eternal struggle, isn't it? Once again, back to Elizabeth Clare Prophet.
+
+[01:03:51] Elizabeth Clare Prophet:  
+Hello.
+
+[01:03:51] Art Bell:  
+And Elizabeth,
+
+[01:03:52] Elizabeth Clare Prophet:  
+Yes.
+
+[01:03:52] Art Bell:  
+I would like to ask you kind of an off-the-wall question. I am very definitely married to my soulmate. It's not something that I had to consider. I knew it instantly, and I've known it ever since. How do people find that person out there that really is their soulmate? There's a lot of people on the planet right now. How do you go about searching out that person who is right for you?
 
 [01:04:23] Elizabeth Clare Prophet:  
 I think if you clear your aura and the aura of the etheric the etheric mental physical, and desire body. If you make yourself a clear transparency, it's almost like you're a lighthouse. You have the light going out from you, and your soulmate may recognize it from the other side of the world. It's almost almost like when looking for one's soulmate, you almost have to be a sleuth because there's so many millions of people in the world. But truly, what God does is He brings together those whom He desires to bring together, and many, many people have married a soulmate.
@@ -1865,7 +1877,7 @@ You know, she gives a good explanation of why people don't always remember past 
 Yes.
 
 [02:22:42] Caller 20 (William):  
-Now, how many of us have done bad things, terrible things, or whatever kind of things that we feel guilty, right? Now, imagine having a thousand lifetimes,
+Now, how many of us have done bad things, terrible things, or whatever kind of things that we feel guilty, right? Now, imagine having a thousand lifetimes, say,
 
 [02:22:52] Art Bell:  
 Of course, yes,
