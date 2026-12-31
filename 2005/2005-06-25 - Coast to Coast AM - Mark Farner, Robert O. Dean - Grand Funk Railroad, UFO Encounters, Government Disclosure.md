@@ -50,7 +50,13 @@ Thanks, brother. I appreciate it.
 You betcha. Well, there was no choice. Believe me, your records hit it so hard and so big that everybody played them, and that must have really felt. I guess in the beginning, what did it feel like when all of a sudden your records were getting played nationwide?
 
 [00:06:07] Mark Farner:  
-Well, we were touring. We were doing two major tours a year, and then doing two studio albums a year. So we were kind of used up and didn't really realize until well into you know years into it just how big the band had actually gotten. We were kind of kept from the media by the manager Terry Knight, who recently passed away. He was actually murdered in an apartment in Texas at his daughter's apartment. But yeah, Terry wanted to create a mystique, and that was that's what he was telling us, anyways. But we found out that that was giving him the opportunity to do interviews and claim himself to be the mentor and creator of all of the great things that were going on with Grand Funk.
+Well, we were touring. We were doing two major tours a year, and then doing two studio albums a year. So we were kind of used up and didn't really realize until well into you know years into it just how big the band had actually gotten. We were kind of kept from the media by the manager Terry Knight, who recently passed away. He was actually murdered in an apartment in Texas at his daughter's apartment. But-
+
+[00:06:34] Art Bell:  
+Oh, my God.
+
+[00:06:35] Mark Farner:  
+Yeah, Terry wanted to create a mystique, and that was that's what he was telling us, anyways. But we found out that that was giving him the opportunity to do interviews and claim himself to be the mentor and creator of all of the great things that were going on with Grand Funk.
 
 [00:06:49] Art Bell:  
 I see, and they were great things. I mean, you guys were as hot as it gets. From, you know, from the song "American Band," I wonder if that was written, you know, if it was like reality written into a record. I mean, 40 days on tour, Little Rock, Arkansas, bunch of wonderful women, and all of that. Did that really happen?

@@ -147,13 +147,13 @@ Yes, this one was quite one. It's there's an elevator in a hospital here, and it
 Now you're talking. I want- Does it depend on what floor you push?
 
 [00:22:25] Caller 2 (Joyce):  
-Yes, the second floor. You get on the elevator and you
+Yes, the second floor. You get on the elevator and you push-
 
 [00:22:28] Art Bell:  
 Is there actually a second floor?
 
 [00:22:32] Caller 2 (Joyce):  
-Yes, you put you. There's four floors in the.
+Yes, you put you. There's four floors in the elevator.
 
 [00:22:35] Art Bell:  
 Does it matter? Oh, does it matter where you get on?
@@ -321,10 +321,10 @@ And that's where intensive care was supposed to be.
 But instead, what was there?
 
 [00:27:44] Caller 2 (Joyce):  
-That was those double doors. Just
+That was those double doors. So-
 
 [00:27:46] Art Bell:  
-Double doors.
+Just double doors.
 
 [00:27:46] Caller 2 (Joyce):  
 Yeah, and he went through them. So I thought, well, that's where intensive care was yesterday.

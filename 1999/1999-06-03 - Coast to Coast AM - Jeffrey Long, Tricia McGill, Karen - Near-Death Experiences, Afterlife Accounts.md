@@ -998,7 +998,13 @@ Then I didn't, you know, I didn't have that actual death experience.
 So you were more or less confused.
 
 [00:48:27] Karen:  
-Yes, I was very confused. And what they did to show me, you know, they told me that I had died, and I had it, you know, I didn't have any knowledge of me dying, you know, so how could that be true? And they ended up showing me the accident.
+Yes, I was very confused.
+
+[00:48:29] Art Bell:  
+Got you.
+
+[00:48:29] Karen:  
+And what they did to show me, you know, they told me that I had died, and I had it, you know, I didn't have any knowledge of me dying, you know, so how could that be true? And they ended up showing me the accident.
 
 [00:48:41] Art Bell:  
 They showed you the accident.
@@ -1310,7 +1316,13 @@ Yes.
 And she ended up treating this child differently than she treated my child. And when I saw that, then that broke my heart. And-
 
 [01:05:13] Art Bell:  
-Oh. In other words, obviously she would treat her own child in a more loving, caring, nurturing manner than yours.
+Oh. In other words-
+
+[01:05:15] Karen:  
+Still breaks my heart.
+
+[01:05:16] Art Bell:  
+In other words, obviously she would treat her own child in a more loving, caring, nurturing manner than yours.
 
 [01:05:27] Karen:  
 Yes.
@@ -1343,7 +1355,13 @@ But that most wouldn't. And my mom was just sobbing so much, and I walked away f
 Your emotion was just overwhelming. In other words, your own funeral was too much for you.
 
 [01:07:22] Karen:  
-Yeah. And I saw my husband, and he was far more upset than I realized that he would ever be. But again, I knew that he was going to be okay. And then I saw my son, and at seven and eight months old, you know, they don't realize what's going on. And he was sitting there laughing and, you know, giggling and playing and everything. And you know, it hit me: He doesn't realize anything, and he's not ever going to remember who I am. And he wasn't- I'm sorry. He wasn't ever going to know the love that I had for him.
+Yeah. And I saw my husband, and he was far more upset than I realized that he would ever be. But again, I knew that he was going to be okay. And then I saw my son, and at seven and eight months old, you know, they don't realize what's going on. And he was sitting there laughing and, you know, giggling and playing and everything. And you know, it hit me: He doesn't realize anything, and he's not ever going to remember who I am. And he wasn't- I'm sorry.
+
+[01:07:58] Art Bell:  
+It's all right.
+
+[01:07:58] Karen:  
+He wasn't ever going to know the love that I had for him.
 
 [01:08:06] Art Bell:  
 To know you.

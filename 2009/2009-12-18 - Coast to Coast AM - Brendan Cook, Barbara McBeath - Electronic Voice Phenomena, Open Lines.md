@@ -1932,7 +1932,7 @@ Then, as my door opens up, I see a figure. As like if you're in a dark room or e
 
 At this time my mind goes completely the opposite direction. Burglar, and just like almost any guy or whoever in the house, you have a baseball bat or something around laying around. I quick, you know, just about to go get the baseball bat, think it's a burglar, but just at that moment the figure, it's like a cloud of smoke, but not just the shape, but it just flew up over and came straight towards my bed, and then I just felt a huge weight on my body and I couldn't move. I was almost paralyzed, and then at that moment, I lie not, you know, as honest as I could say without sounding crazy. I saw hands that were the fingers about three times the size of normal, and the eyes were just sticking right out. I couldn't really make out anything else except for the big eyes and the hair, just gray hair, and it looked like a white face just right over me.
 
-And then I just jumped and I just swung at the thing, and then ran and flicked the lights on. I think I sat there for almost an hour and a half, wondering what the hell had just happened. About took me six months to shut the lights off before I went to bed. And I'm 28 years old. I'm not a child. And
+And then I just jumped and I just swung at the thing, and then ran and flicked the lights on. I think I sat there for almost an hour and a half, wondering what the hell had just happened. About took me six months to shut the lights off before I went to bed. And I'm 28 years old. I'm not a child. And I just really-
 
 [02:28:21] Art Bell:  
 As a skeptic, how come you didn't just think I well, I was a bad dream?

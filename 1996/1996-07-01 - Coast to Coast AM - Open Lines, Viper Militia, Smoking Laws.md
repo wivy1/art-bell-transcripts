@@ -816,7 +816,19 @@ Yeah. Although they just did settle with them for I think it was $1.3 million fo
 Yes, that that's correct. But I was simply responding to your statement that they never go after people on the left.
 
 [01:04:33] Caller 12:  
-What I'm always saying is our media doesn't go after them as much as the right is doing.
+What I was saying is our media doesn't go after
+
+[01:04:35] Art Bell:  
+All right.
+
+[01:04:35] Caller 12:  
+Them as much as
+
+[01:04:36] Art Bell:  
+All right.
+
+[01:04:36] Caller 12:  
+The rightist groups.
 
 [01:04:37] Art Bell:  
 All right, I've got to run. We'll be right back.
@@ -1288,10 +1300,16 @@ Well, I could ask him to make a copy, and if I do, I'll probably send it to you.
 If you'll send it to me, I will scan it, get it up there for computer people, and put it in my newsletter. How about that?
 
 [01:25:13] Caller 18 (Dan):  
-Well, I'll ask him about that, and you know, just
+Well, I'll ask him about that, and you know, just-
 
 [01:25:18] Art Bell:  
-So it's like you see, it's like you see the body of the chupacabra in the picture, and then you see the disengaged head in the photograph as well.
+So it's like you-
+
+[01:25:19] Caller 18 (Dan):  
+Ask him to send it in.
+
+[01:25:20] Art Bell:  
+It's like you see the body of the chupacabra in the picture, and then you see the disengaged head in the photograph as well.
 
 [01:25:28] Caller 18 (Dan):  
 Well, the only best way I can describe it is, but it's a good size of an iguana with little bat wings on it.
@@ -1349,7 +1367,13 @@ Tape recordings will be subpoenaed from the White House Counsel's office. Howeve
 
 And number one, from behind bars, Mrs. Clinton is read the oath of office by Chief Justice Rehnquist.
 
-It seems Filegate didn't matter to the voters. West of the Rockies, you're on the air. Hello. Hello. Yes. Yes. Turn your radio off, please.
+It seems Filegate didn't matter to the voters. West of the Rockies, you're on the air. Hello. Hello.
+
+[01:37:18] Caller 19 (Gary):  
+Yes?
+
+[01:37:19] Art Bell:  
+Yes. Turn your radio off, please.
 
 [01:37:21] Caller 19 (Gary):  
 Oh, hi, Art.
@@ -1464,7 +1488,7 @@ All right, have a good-
 [01:40:51] Unknown Speaker 1 (recording):  
 First-time callers, call area 702-727-1222.
 
-[01:40:57] Unknown Speaker 2:  
+[01:40:57] Caller 20 (Fran):  
 Have a-
 
 [01:40:58] Art Bell:  
@@ -1521,7 +1545,13 @@ Yeah, I was in the car when I heard it on the radio, and I was like, I just kind
 Well, how do you feel about it?
 
 [01:44:00] Caller 22 (Dave):  
-It makes me kind of nervous, knowing that you know I got two daughters, and kind of makes me wonder. You know, I'm sitting here, I'm raising them in what kind of society? I mean, everything's quickening. You know, as you've been teaching and talking about for going on a very long time now, and I'm wondering what what is it quickening to? What what is the final destination when?
+It makes me kind of nervous, knowing that you know I got two daughters, and kind of makes me wonder. You know, I'm sitting here, I'm raising them in what kind of society? I mean, everything's quickening. You know, as you've been teaching us and talking about for going on a very long time now, and-
+
+[01:44:15] Art Bell:  
+Yes.
+
+[01:44:16] Caller 22 (Dave):  
+I'm wondering what is it quickening to? What what is the final destination when?
 
 [01:44:20] Art Bell:  
 I'm not sure.
@@ -1622,9 +1652,6 @@ I just think the mistrust of the government and
 [01:47:14] Art Bell:  
 Yeah, but I think that is a fire fed to some degree by talk radio. How about that? I'm Art Bell. We'll be right back.
 
-[01:48:14] Unknown Speaker 3:  
-Oh.
-
 [01:49:18] Art Bell:  
 All right, for 30 more minutes, I am holding open my West of the Rockies line for Phoenix, Arizona. That is where they busted the Viper Militia that was all set to blow up a bunch of buildings in Phoenix, and I imagine they have some thoughts on that. I sure would if I lived there. I don't live there, and I have thoughts on it. Also, have the lines open for our new affiliate in New Haven, Connecticut, WELI. If that's where you are, let me give you the number to call. Everybody else, hold off, and we'll continue to do this until the top of the hour. You're listening to WELI in New Haven, 960 on the dial. The number to call is 1-800-825-5033. Everybody else, hold off. One eight 1-800-825-5033. Same for Kearney, Nebraska, KGFW. Call 1-800-825-5033, to our East of the Rockies line. You're on the air. Good morning.
 
@@ -1665,13 +1692,13 @@ I understood you were talking about you were going to be taking a trip to Russia
 I am.
 
 [01:50:45] Caller 24:  
-And I was wondering if it's possible you could pick me up at the Pushka doll. And I pay for it.
+And I was wondering if it's possible you could pick me up a babushka doll? And I pay you for it.
 
 [01:50:53] Art Bell:  
 Yeah, sure. I've heard that story before. So I go get myself a little doll, and I come home. Some customs guy raps it on the table, and white powder comes tumbling out, and I'm gone forever, and it's because of you.
 
 [01:51:06] Caller 24:  
-About a picture of a restroom there in the hotel.
+How about a picture of a restroom there in the hotel?
 
 [01:51:08] Art Bell:  
 Well, look, I'll work on it. I got to go. We're holding this line for people in New Haven and Kearney, Nebraska. Bring home a doll. See, they tell you don't do that. Don't do that. Don't carry things for other people. Well, I was getting it for this lady in Texas. Yeah, right, son. Tell it to the judge. East of the Rockies, you're on the air. Hello.

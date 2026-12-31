@@ -301,7 +301,7 @@ When we start in on bag o' parts for replacement, what do you think is going to 
 I think we have a lot of work to do, and that's why I'm so happy that you're bringing up this issue. Because what you're talking about with this show, Art, is you're talking about the immediate future of mankind, and you're talking about issues that the media is afraid to talk about because number one they don't understand it, and number two it's controversial, and the media doesn't like to handle the controversy.
 
 [00:25:28] Art Bell:  
-I love to handle it. It's-
+I love to handle it. It's my life-
 
 [00:25:30] Ronald Klatz:  
 I think you do a fabulous job.

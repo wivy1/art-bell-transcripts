@@ -1671,7 +1671,7 @@ Yeah.
 And I just, I felt like somebody was approaching me, and I knew we were the only three there. And I said, "Debbie, I'm still taking photographs. Debbie, I, there's somebody around us," and I said, "Take some pictures of me. I feel like there's somebody by me."
 
 [02:01:58] Art Bell:  
-Yeah.
+And did she?
 
 [02:01:58] Caller 19 (Candace):  
 And so she did. And as a matter of fact, I entered this photograph in the photo contest.

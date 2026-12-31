@@ -119,6 +119,9 @@ Oh, I know. I so surreptitiously, at least 1%, huh?
 [00:27:44] Caller 1:  
 I would say.
 
+[00:27:45] Art Bell:  
+Um-
+
 [00:27:46] Caller 1:  
 I would say there's definitely content out there where people are putting messages and not telling you that there are messages there. There's just no doubt about it.
 
@@ -183,7 +186,13 @@ Yes, and my theory about why you'd be okay with that is because you figure fast 
 No, not exactly. First of all, I'm not in that field, but I know why the TV man, the broadcasters aren't concerned with that. The reason is because many people, as they're skipping through the commercials, they see something that's interesting.
 
 [00:30:22] Art Bell:  
-Well, see, that's what I said. But
+Well, see, there you go.
+
+[00:30:22] Caller 1:  
+And-
+
+[00:30:23] Art Bell:  
+That's what I said. But
 
 [00:30:23] Caller 1:  
 They'll stop and listen.
@@ -2294,7 +2303,7 @@ Would you suggest we execute the child?
 Matthew? Remember the hot poker statement?
 
 [02:40:29] Matthew Alper:  
-Yeah, well, that was just me being.
+Yeah, well, that was just me being, you know.
 
 [02:40:31] Art Bell:  
 Well, but see, nobody's all that different, Matthew. They really aren't. If they're wrong, severely wrong, by God, they want a moment with the hot poker, you know.
@@ -2360,10 +2369,22 @@ Thank you for having Matthew on. He's a great guest.
 He is. Yes.
 
 [02:42:59] Caller 13 (Ed):  
-I have two questions for him, Art. The first question is, Matthew, hypothetically, if you could see God face to face, would that be something you'd be interested in?
+I have
+
+[02:42:59] Matthew Alper:  
+Thank you.
+
+[02:43:00] Caller 13 (Ed):  
+two questions for him, Art. The first question is, Matthew, hypothetically, if you could see God face to face, would that be something you'd be interested in?
 
 [02:43:07] Matthew Alper:  
-Absolutely. I would actually. I would. There's nothing I would want more. And maybe to find a soulmate, but other than that,
+Absolutely. I would actually. I would. There's nothing I would want more.
+
+[02:43:12] Art Bell:  
+And you-
+
+[02:43:12] Matthew Alper:  
+And maybe to find a soulmate, but other than that,
 
 [02:43:15] Art Bell:  
 You'd recall all your books, repay everybody the money they spent, and burn them.

@@ -223,7 +223,13 @@ No, not that I'm aware of. What evidence is that, sir? Go ahead and tell us.
 Ah, I thought that they relied on a lot of circumstantial stuff that maybe the.
 
 [00:30:25] Art Bell:  
-A lot of cases are made on strong circumstantial evidence. Right. Do you have evidence other than circumstantial that would show they were innocent and incorrectly executed?
+A lot of cases are made on strong circumstantial evidence.
+
+[00:30:29] Caller 3:  
+Right.
+
+[00:30:29] Art Bell:  
+Do you have evidence other than circumstantial that would show they were innocent and incorrectly executed?
 
 [00:30:36] Caller 3:  
 No, not that I can think of offhand.
@@ -656,7 +662,13 @@ I do have to.
 The word is that Timothy Leary had his head cut off and cryogenically frozen. Now, that's the big rumor. As a matter of fact, I understand in your movie that's about to come out. You show Timothy Leary's head being severed. Now there is great controversy, I suppose, about whether you have really shown that or whether you have done a gruesome reenactment of what you believe has occurred. The first question I must ask you is: Is there anything to the rumor that Timothy Leary's head was severed prior to the cremation of what was left?
 
 [01:04:18] Paul Davids:  
-Well, I've got to give you some background so that you'll understand the answer. That for 15 years Timothy planned this as a possible way to survive death. Other people have chosen cryogenics. You've heard the stories about the remains of Walt Disney, for example. I don't know to what extent they've ever been confirmed, and in many times it's not confirmed what someone plans for their remains, especially when you get into this realm of experimentation. But for some time, Tim was quite public about his intentions, and you know it's less expensive to preserve just the head than the whole body. Right. Baba Ram Dass in our film says, you know, jokingly that he wondered if Tim could have gotten some kind of a special deal for the whole body, but didn't think that he did.
+Well, I've got to give you some background so that you'll understand the answer. That for 15 years Timothy planned this as a possible way to survive death. Other people have chosen cryogenics. You've heard the stories about the remains of Walt Disney, for example. I don't know to what extent they've ever been confirmed, and in many times it's not confirmed what someone plans for their remains, especially when you get into this realm of experimentation. But for some time, Tim was quite public about his intentions, and you know it's less expensive to preserve just the head than the whole body.
+
+[01:04:58] Art Bell:  
+Right.
+
+[01:04:59] Paul Davids:  
+Baba Ram Dass in our film says, you know, jokingly that he wondered if Tim could have gotten some kind of a special deal for the whole body, but didn't think that he did.
 
 [01:05:10] Art Bell:  
 Oh no!
@@ -860,7 +872,31 @@ No, he didn't during that window. It was a window of opportunity. You see, when 
 All right.
 
 [01:15:57] Paul Davids:  
-He did not die during that period. All right. At the time when he died, the law was back in effect, and that affects everything. You see, it affects everything that you say. Everything that you can say. It affects how public you can be about it. It affects people's insurance policies because some insurance policies don't pay off for suicide. Read between the lines, sir. Do you understand what I'm saying?
+He did not die during that period.
+
+[01:15:58] Art Bell:  
+All right.
+
+[01:15:58] Paul Davids:  
+And at the time when he died, the law was back in effect, and that affects everything. You see, it affects
+
+[01:16:04] Art Bell:  
+Everything that you-
+
+[01:16:04] Paul Davids:  
+What you can say.
+
+[01:16:05] Art Bell:  
+Everything that you can say.
+
+[01:16:05] Paul Davids:  
+It affects how public you can be about it.
+
+[01:16:07] Art Bell:  
+Right.
+
+[01:16:07] Paul Davids:  
+It affects people's insurance policies because some insurance policies don't pay off for suicide. Read between the lines, sir. Do you understand what I'm saying?
 
 [01:16:16] Art Bell:  
 Clearly, yes.
@@ -1828,7 +1864,13 @@ And where are you, Nick?
 I'm up in Seattle.
 
 [02:19:10] Art Bell:  
-In Seattle. Yeah. All right. Let me see if I can punch the right buttons. And you are opposed to the death penalty, right?
+In Seattle.
+
+[02:19:11] Caller 12 (Nick):  
+Yeah.
+
+[02:19:11] Art Bell:  
+All right. Let me see if I can punch the right buttons. And you are opposed to the death penalty, right?
 
 [02:19:16] Caller 12 (Nick):  
 Yes, I am.
@@ -1942,7 +1984,13 @@ Hello.
 Hello.
 
 [02:25:00] Art Bell:  
-Yes, you're on the air, dear. Yes. Turn your radio off. We will try and wait.
+Yes, you're on the air, dear.
+
+[02:25:01] Caller 15:  
+Yes.
+
+[02:25:02] Art Bell:  
+Turn your radio off. We will try and wait.
 
 [02:25:06] Caller 15:  
 I've got it.
@@ -1978,7 +2026,13 @@ Suppose I tell you I don't care whether it's a deterrent. Suppose I tell you my 
 Well, see, for the whole state to kill a person is just group killing. Group killing isn't better than a single killing.
 
 [02:26:15] Art Bell:  
-No, there's killing. No, there's kill. No, there dear, there is murder, and then there is killing. You might say the state is killing, ah, but you wouldn't say that the state is murdering.
+No, there's killing.
+
+[02:26:15] Caller 15:  
+If the entire state-
+
+[02:26:16] Art Bell:  
+No, there's kill- no, there- dear, there is murder, and then there is killing. You might say the state is killing, ah, but you wouldn't say that the state is murdering.
 
 [02:26:25] Caller 15:  
 I would. I would say that the state is committing a murder, and that makes everybody who is participating in the state's murder
@@ -2023,7 +2077,13 @@ Don't let them out.
 Seven and a half years.
 
 [02:27:26] Caller 15:  
-Well, that just means that we need to change the law and don't let them out. Make sure that life really means life. They never get out. Right. I also think that it makes a lot more sense to let people defend themselves adequately with weapons, including killing an attacker, than to wait for them to commit murder and then commit a state murder of the perpetrator.
+Well, that just means that we need to change the law and don't let them out. Make sure that life really means life. They never get out.
+
+[02:27:34] Art Bell:  
+Right.
+
+[02:27:35] Caller 15:  
+I also think that it makes a lot more sense to let people defend themselves adequately with weapons, including killing an attacker, than to wait for them to commit murder and then commit a state murder of the perpetrator.
 
 [02:27:51] Art Bell:  
 So, if somebody was coming after you,
@@ -2412,7 +2472,13 @@ No child.
 Right. So then, when they sit down and they could just read the blow-by-blow reports of these prisoners' confessions and such.
 
 [02:50:55] Art Bell:  
-And you know what? When they go to trial, the defense attorney will usually say, "Oh, don't we move that you not be allowed to show the pictures of the victim all bloodied on the floor because it's going to prejudice the jury." Right. You know, I feel like saying what goes with the initials B.S.
+And you know what? When they go to trial, the defense attorney will usually say, "Oh, don't we move that you not be allowed to show the pictures of the victim all bloodied on the floor because it's going to prejudice the jury."
+
+[02:51:09] Caller 21 (Bill):  
+Right.
+
+[02:51:09] Art Bell:  
+You know, I feel like saying what goes with the initials B.S.
 
 [02:51:13] Caller 21 (Bill):  
 Right, right. Well, I'm sorry for you. Well, this is part of the evidence, and we're going to show it and let the court decide. That's see, that's the problem of the system, is we're not. I think you'd see a lot more. We'd have a. That'd just be lining up, and it would be a lot faster if people were able to see then and understand what truly is going on.

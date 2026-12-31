@@ -1874,10 +1874,10 @@ Well, I'm going to preface my answer by saying I'm an optimist, Art, and you kno
 Ah, it is indeed, and also somewhat evasive.
 
 [02:38:09] Gregg Braden:  
-Well, I think, but I'm encouraged by some things. You can't, based on what we see in the news, because the news focuses only on certain
+Well, I think, but I'm encouraged by some things. You can't, based on what we see in the news, because the news focuses only on certain-
 
 [02:38:17] Art Bell:  
-The negative.
+The negative. I'll give you that.
 
 [02:38:18] Gregg Braden:  
 Yeah, only on the negative. There are a lot of very good things. I'm seeing people all over the world, people in every nation. People are ready for peace. They're ready for more than the war and the suffering in the 20th century. That the thinking is out there. I think it's within a relatively small number, a handful of people that are still trying to achieve peace through the old methods of war. And I think that as consciousness changes, just like the Berlin Wall fell, just like the thinking in our world in our country changed so quickly, just a couple of years ago. I think it can happen that quickly. I think we're going to wake up one morning and we're going to say, you know, this war just doesn't make any sense any longer. War in general. Half of the world's nations are involved in armed conflict.

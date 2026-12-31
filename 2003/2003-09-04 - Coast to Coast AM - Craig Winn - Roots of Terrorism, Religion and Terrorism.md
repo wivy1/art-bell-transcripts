@@ -1901,10 +1901,13 @@ West of the Rockies?
 Yeah, it's you.
 
 [02:22:49] Caller 10:  
-Yeah, Craig. Last time I heard your interview, it was sobering and also courageous as a to go through this. I have a couple quick points. You know, I don't think that you know, I think you're kind of hard on George Bush. I don't think that he could have said anything about their religion without alienating the whole world and not allowing us to go in there in the first place, he
+Yeah, Craig. Last time I heard your interview, it was sobering and also courageous as a to go through this. I have a couple quick points. You know, I don't think that you know, I think you're kind of hard on George Bush. I don't think that he could have said anything about their religion without alienating the whole world and not allowing us to go in there in the first place.
 
 [02:23:16] Art Bell:  
-Does have a point there.
+He does have a point there.
+
+[02:23:17] Craig Winn:  
+Yes, he does.
 
 [02:23:17] Caller 10:  
 Also, I don't think circling an oil field is going to help. It's going to also alienate the whole world and make, especially whenever they're already part of the United Nations and considered a sovereign nation, not a private fiefdom or kingdom. And also,

@@ -1065,7 +1065,13 @@ I recall.
 [01:25:29] Richard C. Hoagland:  
 NASA in- deep in the halls of NASA has known Europa is stunningly important and interesting for the entire lifetime of these proposals. They just didn't learn about it on April 9th when the world got to see the excitement. This has been bubbling, pun intended, beneath the ice for months and months and months for years. All right. So the idea that this set of proposals was not tailored to take full advantage of the most extraordinarily interesting suspicions and to advance the story. 
 
-Remember, Galileo is a remote sensing probe. It's only able to take pictures and spectral data from occasional flybys, even during now the two-year extended mission. What is needed next, and Wes Huntress, who was the head of science for NASA, sat on Coppel Show the other night and said they were going to do next is go into orbit and use all kinds of neat instruments to try to find the weakest parts, the thinnest parts of that ice, and maybe try to do some kind of sensing or analysis of what the gunk is, the dark brown stuff around the cracks, to see if it's organic. That's exactly what this proposal was designed to do. No matter how you slice it, there's something very weird going on here politically.
+Remember, Galileo is a remote sensing probe. It's only able to take pictures and spectral data from occasional flybys, even during now the two-year extended mission.
+
+[01:26:13] Art Bell:  
+Mm-hmm.
+
+[01:26:13] Richard C. Hoagland:  
+What is needed next, and Wes Huntress, who was the head of science for NASA, sat on Koppel's show the other night and said they were going to do next is go into orbit and use all kinds of neat instruments to try to find the weakest parts, the thinnest parts of that ice, and maybe try to do some kind of sensing or analysis of what the gunk is, the dark brown stuff around the cracks, to see if it's organic. That's exactly what this proposal was designed to do. No matter how you slice it, there's something very weird going on here politically.
 
 [01:26:45] Art Bell:  
 Okay, well, cutting through the crap, does this mean basically that NASA doesn't want to find life?

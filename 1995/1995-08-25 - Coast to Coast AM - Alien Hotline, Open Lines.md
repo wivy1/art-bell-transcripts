@@ -164,13 +164,22 @@ Well, yes, I did. And then, from of course, from all over the West, Canada, even
 Oh, is that right?
 
 [00:25:29] Art Bell:  
-Oh yes, yes, yes. And everybody said, "Well, it doesn't have anything to do with it. The two things are not related." Do you believe? I'm not. I'm not sure. I believe that
+Oh yes, yes, yes. And everybody said, "Well, it doesn't have anything to do with it. The two things are not related." Do you believe-
+
+[00:25:35] Caller 2:  
+Huh. It hap-
+
+[00:25:36] Art Bell:  
+I'm not. I'm not sure I believe that.
 
 [00:25:37] Caller 2:  
 It happened right after. You know, I couldn't see them. They were falling in a diagonal. The minute I saw them out of sight, anyway, that's when the power failed, and I thought that was really strange.
 
 [00:25:51] Art Bell:  
-Well, it was, and there's still real. And you know, for all the newspaper stories and headlines and broadcasts, there was never any explanation for the power surge.
+Well, it was, and there's still real. And you know, for all the newspaper stories and headlines and broadcasts, there was never any explanation-
+
+[00:26:02] Caller 2:  
+For the power surge.
 
 [00:26:03] Art Bell:  
 That's right.

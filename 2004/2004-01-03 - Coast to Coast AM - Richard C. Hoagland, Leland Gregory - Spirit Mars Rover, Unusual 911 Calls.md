@@ -2924,19 +2924,25 @@ Okay, so it's a python and he's got a hold of the hand and it's around the rest 
 She's on his index finger.
 
 [01:47:48] Unknown Speaker 18 (recording):  
-Okay. She keeps wrapping around his arm and
+Okay.
 
-[01:47:50] Caller 14 (recording):  
-As soon as I get part of her off of him.
+[01:47:48] Caller 14 (recording):  
+And she keeps wrapping around his arm, and as soon as I get part of her off of him-
 
 [01:47:53] Unknown Speaker 18 (recording):  
-So you just need, do you need paramedics or just, just need some, some big strong men to help you?
+So you just need, do you need paramedics or just, just need some, some big strong men to help you out?
 
 [01:47:58] Caller 14 (recording):  
-Big strong. I can't get her to release her hold.
+Big strong. I can't get her to release her hold. She just-
 
 [01:48:01] Unknown Speaker 18 (recording):  
-Okay, okay, hang on just a minute. Okay. How how big is the snake?
+Okay, okay, hang on just a minute.
+
+[01:48:03] Caller 14 (recording):  
+Okay.
+
+[01:48:04] Unknown Speaker 18 (recording):  
+How how big is the snake?
 
 [01:48:05] Caller 14 (recording):  
 She's about 5 feet long.
@@ -2957,7 +2963,22 @@ Ma'am, is he just on the arm? The snake? It's not on any other part of his body.
 On his finger.
 
 [01:48:22] Unknown Speaker 18 (recording):  
-On his finger, and it's wrapped around his arm. Uh huh. Okay, we do have them on the way. Okay.
+It's on his finger.
+
+[01:48:23] Caller 14 (recording):  
+Yes.
+
+[01:48:23] Unknown Speaker 18 (recording):  
+And it's wrapped around his arm?
+
+[01:48:24] Caller 14 (recording):  
+Uh-huh.
+
+[01:48:25] Unknown Speaker 18 (recording):  
+Okay, we do have them on the way.
+
+[01:48:27] Caller 14 (recording):  
+Okay.
 
 [01:48:27] Unknown Speaker 19 (recording):  
 She's swallowing my finger. Ah. Ah.
@@ -3017,7 +3038,13 @@ She's yes. She's very hungry. He stuck his hand in the tank and she reached up a
 Oh.
 
 [01:49:09] Caller 14 (recording):  
-You can't feed her just one mouse. Gotta wait until we've got more. She's released. She's off him. Yeah.
+You can't feed her just one mouse. Gotta wait until we've got more. She's released.
+
+[01:49:15] Unknown Speaker 18 (recording):  
+She's off him?
+
+[01:49:16] Caller 14 (recording):  
+Yeah.
 
 [01:49:17] Unknown Speaker 18 (recording):  
 Oh, good. Okay, they should be getting real close.
@@ -3086,19 +3113,25 @@ Okay, so it's a python, and he's got a hold of the hand, and it's around the res
 She's on his index finger.
 
 [01:50:12] Unknown Speaker 18 (recording):  
-Okay, she keeps wrapping around his arm,
+Okay.
 
-[01:50:15] Caller 14 (recording):  
-As soon as I get part of her off of him,
+[01:50:13] Caller 14 (recording):  
+And she keeps wrapping around his arm, and as soon as I get part of her off of him-
 
 [01:50:17] Unknown Speaker 18 (recording):  
-So you just need you need paramedics, or just just need some some big strong men to help you out.
+So you just need you need paramedics, or just just need some some big strong men to help you out?
 
-[01:50:23] Caller 14 (recording):  
-I can't get her to release her hold.
+[01:50:22] Caller 14 (recording):  
+Big strong. I can't get her to release her hold. She just-
 
 [01:50:25] Unknown Speaker 18 (recording):  
-Okay, okay, hang on just a minute. Okay. How big is the snake?
+Okay, okay, hang on just a minute.
+
+[01:50:27] Caller 14 (recording):  
+Okay.
+
+[01:50:28] Unknown Speaker 18 (recording):  
+How how big is the snake?
 
 [01:50:30] Caller 14 (recording):  
 She's about 5 feet long.

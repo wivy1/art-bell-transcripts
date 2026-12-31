@@ -288,10 +288,7 @@ Yeah, it's too bad too because I think the guy's as guilty as sin. But
 And so then if he walks, what effect?
 
 [00:31:37] Caller 4 (Dan):  
-Well, I'm going to be a little disillusioned. The other thing you talked about was Mr. Buchanan. You know, I hate to tell you, he's no- he's no Reagan. Reagan's first term was stellar. His second term, of course, wasn't quite so impressive.
-
-[00:31:53] Caller 4 (Dan):  
-But
+Well, I'm going to be a little disillusioned. The other thing you talked about was Mr. Buchanan. You know, I hate to tell you, he's no- he's no Reagan. Reagan's first term was stellar. His second term, of course, wasn't quite so impressive, but-
 
 [00:31:53] Art Bell:  
 I agree with that.
@@ -1384,10 +1381,7 @@ Yeah. Just one of the last two numbers. If your finger slips off the button just
 Well, that is interesting. Wonder how many people think they've reached my program when they get that.
 
 [01:21:39] Caller 19:  
-I don't know, but she comes on right away. You don't have to wait for her to answer.
-
-[01:21:43] Caller 19:  
-But as far as O.J. Simpson goes, I'm getting tired of hearing about him. That's getting old. Newt Gingrich, as far as I'm concerned, about him, he's an idiot.
+I don't know, but she comes on right away. You don't have to wait for her to answer. But as far as O.J. Simpson goes, I'm getting tired of hearing about him. That's getting old. Newt Gingrich, as far as I'm concerned, about him, he's an idiot.
 
 [01:21:51] Art Bell:  
 Wait, wait, wait, wait, wait, wait a minute. What do you mean he's an idiot? Give me an example of what.
@@ -1410,8 +1404,11 @@ I mean, what- what is it about him, though, that- I mean, give me something spec
 [01:22:13] Caller 19:  
 Well, he just seems too arrogant and stuff. And everything. Like I seen him on what is that? Not CNN, but you know, on what was that? C-SPAN garbage.
 
-[01:22:20] Caller 19:  
-And I see him on there, sitting up there. You know, like old King Tut sitting up there. Like that one show where he's sitting up there next to Clinton. You know, like you know, like he's got the world by the tail and stuff. You know, I'm just saying, man. Just- just- just don't like him.
+[01:22:20] Art Bell:  
+Hmm.
+
+[01:22:21] Caller 19:  
+And I see him on there, sitting up there. You know, like old King Tut sitting up there. Like that one show where he's sitting up there next to Clinton. You know, like you know, like he's got the world by the tail and stuff. You know, I'm just- I don't know. I just don't like him.
 
 [01:22:32] Art Bell:  
 Okay.
@@ -1570,10 +1567,10 @@ Okay. Well, what happened?
 Well, it did reduce the craving, but it tasted lousy. And oh man, it just tasted lousy. It's pretty nasty.
 
 [01:29:35] Caller 22 (Heidi):  
-But what I did is, is I mean, you're going through some definite withdrawals. I mean, otherwise you wouldn't need it. So you start out chewing it like the directions say, and then what I would do is after the first week I cut them in half, and then I would only chew half of one, and then the next week I cut them in quarters, and the next week I started adding in regular dickum,
+But what I did is, is I mean, you're going through some definite withdrawals. I mean, otherwise you wouldn't need it. So you start out chewing it like the directions say, and then what I would do is after the first week I cut them in half, and then I would only chew half of one, and then the next week I cut them in quarters, and the next week I started adding in regular stick gum, you know, that you buy.
 
 [01:30:00] Art Bell:  
-Other, one other little problem.
+One other little problem.
 
 [01:30:02] Caller 22 (Heidi):  
 What?
@@ -1633,10 +1630,7 @@ I don't think so. The only other comment I have is the gentleman, the three-pack
 Yes.
 
 [01:31:16] Caller 22 (Heidi):  
-I think that he must be related to Clinton.
-
-[01:31:18] Art Bell:  
-He just must not be inhaling.
+I think that he must be related to Clinton. He just must not be inhaling.
 
 [01:31:21] Art Bell:  
 Yeah, that's it. Since you're a woman, I have a question for you.
@@ -1650,8 +1644,11 @@ Would you consider it to be fun to play with dynamite?
 [01:31:29] Caller 22 (Heidi):  
 Oh, absolutely not!
 
-[01:31:31] Caller 22 (Heidi):  
-You've been watching too many Roadrunner cartoons.
+[01:31:31] Art Bell:  
+Yeah, see?
+
+[01:31:32] Caller 22 (Heidi):  
+You've been watching too many Roadrunner commer- er, cartoons.
 
 [01:31:34] Art Bell:  
 All right, thank you very much. See, that really is typical, and I'm not putting women down at all. It's just that they don't think the same stuff is cool that men do. That's all. Look, I'm not joking. I'm telling you, it would be a blast. Sorry, it would be fun. F-U-N, fun. I don't mean to be hitting you with sickening, mistaken metaphors. It would be fun, and I played with M-80s. You remember those, don't you? Silver-colored with the fuse in the middle. They're about as close as you can get without really being there. Now, somebody who knows might tell me, one average stick of dynamite, how much more of a bang does that produce than an M80? I seem to recall somebody saying an M80 was like a quarter of a stick or something like that. East of the Rockies, you're on the air.
@@ -2322,7 +2319,7 @@ I remember when I was young, I used to try and stick a book in my shorts before 
 Yeah.
 
 [02:00:28] Caller 32 (Brett):  
-So that's kind of how I relate to punishment. On the Shannon Faulkner thing, I but but
+So that's kind of how I relate to punishment. On the Shannon Faulkner thing, I don't belie-
 
 [02:00:34] Art Bell:  
 But on the other hand, dead is dead.
@@ -2352,13 +2349,10 @@ He says you've got time to atone for all sin. The only sin that he says you don'
 But you know what? I just don't- I don't buy that. That's part of religion that I have a problem with. I mean, to murder somebody senselessly, or take their life, or torture somebody to death, you go to trial, you go to jail, you march down toward the electric chair, and just before they throw the switch, you say, "Gee, I'm sorry."
 
 [02:01:45] Caller 32 (Brett):  
-No, that's not. God looks at somebody's heart,
+No, that's not- God looks at somebody's heart, not just on what they say.
 
 [02:01:48] Art Bell:  
-Or even you say, "Well,"
-
-[02:01:50] Art Bell:  
-Or you even say, "I accept you, God."
+Or even you say, "Well," or you even say, "I accept you, God."
 
 [02:01:54] Caller 32 (Brett):  
 Well, that's- see, that's totally different from what the Bible says you have to do to atone for a sin. If you're just doing it to get out of it, God knows your heart and says, "Look, I know what you're trying to pull here."
@@ -2896,13 +2890,7 @@ That's great.
 Figured you wanted to hear that one.
 
 [02:26:06] Art Bell:  
-Yeah, I'm glad you told it. Thank you.
-
-[02:26:09] Art Bell:  
-Oh,
-
-[02:26:12] Art Bell:  
-There's another good one. How many of you would do something like that? I mean, catch somebody in a fairly reasonably minor kind of crime and turn it to your own benefit, make them at the point of something or another do some work. I wonder if they'll charge him. First-time caller line, you're on the air.
+Yeah, I'm glad you told it. Thank you. Oh, there's another good one. How many of you would do something like that? I mean, catch somebody in a fairly reasonably minor kind of crime and turn it to your own benefit, make them at the point of something or another do some work. I wonder if they'll charge him. First-time caller line, you're on the air.
 
 [02:26:36] Caller 39 (Joanne):  
 Oh, my! I got in right away.
@@ -3043,10 +3031,7 @@ All right, good. Because I've got a fax here that will interest you from Tacoma,
 Good morning, everybody, and welcome back. Oh no! Somehow my new little cat Shadow has managed to sneak in here during my break. Great. Come here, Shadow. Come on, cats. Big one's angry at me. The little one, the little one just loves me to death, and the big one used to be the buddy of my life, and now not. Yep, here we go. West of the Rockies, you're back on the air. Thank you for waiting.
 
 [02:31:39] Caller 40 (Bill):  
-You're welcome.
-
-[02:31:42] Caller 40 (Bill):  
-What was the fax you were going to read?
+You're welcome. What was the fax you were going to read?
 
 [02:31:47] Art Bell:  
 Oh, that's right. Check this out, sir. "Dear Art, just a quick note of interest for your information. UFOs are being sighted all up and down the Washington coast tonight. I and five others saw one tonight. Source of info about coastal sightings is the National UFO Reporting Agency." David in Tacoma. So a lot of sightings.

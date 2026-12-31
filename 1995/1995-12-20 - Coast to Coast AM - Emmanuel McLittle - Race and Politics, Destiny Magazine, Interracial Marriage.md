@@ -1648,7 +1648,7 @@ Mm-hmm. Mm-hmm.
 Yes.
 
 [01:39:08] Art Bell:  
-Well, I do agree with that. I do agree with that. I the sidetracked areas that we've been into occur in his views regarding interracial marriage and that sort of thing. So I'm not sure if that's a sidetrack.
+Well, I do agree with that. I do agree with that. I the sidetracked areas that we've been into occur in his views regarding interracial marriage and that sort of thing. So I'm not sure if that's a sidetrack or not.
 
 [01:39:25] Caller 5:  
 I have a divergent view from yours, Emmanuel. I think that black, particularly black males, have a benefit. Rodney King notwithstanding, when it comes to women, particularly black women, black women are a universe of diversity, ranging from ebony, beautiful, black women to women who look like Marilyn Monroe, who are black. Were you aware of that, Art?

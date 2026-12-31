@@ -812,7 +812,7 @@ Wouldn't bother me.
 But but it is kind of a mixed bag, and we have to take a balanced approach. Let me give you a different perspective, if I might.
 
 [01:01:36] Art Bell:  
-You mind?
+You might.
 
 [01:01:37] Charles Ostman:  
 You remember when Craig Venter launched the company Celera? And for those that are not familiar, perhaps there was a when the Human Genome Project was ongoing. There was a huge battle between the NSF, headed by Francis Collins, and then the private version called Celera. And Francis Collins and Craig Venter were kind of like blood enemies at one point because Francis Collins said it was going to take billions of dollars and 12 years or whatever it was to get the human genome cracked, and Craig Venter said, "I'll do it in three years for half a billion." You know, so I mean, clearly this was kind of a direct challenge to the traditional sort of government way of doing things.
@@ -1778,7 +1778,7 @@ I think we still don't.
 I well, I agree with you, and I'm, you know, this is a very tricky thing to work with because in the pure ideological world, nuclear power is actually a good solution for anything. I fully understand. The problem is that a the plants are not that reliable, and b the waste is undisposable. So what do you do? I mean, that's a. I thoroughly agree, and I also got wind recently that there is some debate about some potential fake documents being produced in terms of Yucca Mountain.
 
 [01:56:19] Art Bell:  
-So that was talking about.
+That's what I was talking about.
 
 [01:56:20] Charles Ostman:  
 And you know, this is not the first time this has been done. You know, sometimes people in their little political empires all they want to do is see a result that suits their political interest. Not really interested in the larger picture. And this is a classic example of just that kind of you know unfortunate aspect.
@@ -1823,7 +1823,7 @@ You know, so, I mean, it's complicated. There is no clear answer for that. It's 
 It's-
 
 [01:58:42] Charles Ostman:  
-And so should we be looking at something like that here? Well, to take a place like Yucca Mountain, which is right near where you are, I know the area well, and say, okay, this is safe, there's no damage or potential or whatever, is ludicrous. I don't know where you could put this stuff that would be safe. You're right. We don't have a ten years in ten thousand year period of history where anything's been stable for that long. That's a question that I'm not sure I have an answer for.
+And so should we be looking at something like that here? Well, to take a place like Yucca Mountain, which is right near where you are, I know the area well, and say, okay, this is safe, there's no damage or potential or whatever, is ludicrous. I don't know where you could put this stuff that would be safe. You're right. We don't have a ten-thousand-year period of history where anything's been stable for that long. That's a question that I'm not sure I have an answer for.
 
 [01:59:06] Art Bell:  
 Or can give.
@@ -1970,7 +1970,7 @@ Yes. That's the flip side of that coin, yeah.
 All right, East of the Rockies, you're on the air with Charles Ostman. Good morning.
 
 [02:04:10] Caller 15:  
-Good morning, Art. Good morning to your guest and good morning to the listening audience. All right, for biotechnology is concerned, it is suggested that the AIDS virus was manufactured in that vein. There is a website that that kind of stimulus stipulates that.
+Good morning, Art. Good morning to your guest and good morning to the listening audience. All right, for biotechnology is concerned, it is suggested that the AIDS virus was manufactured in that vein. There is a website that kind of stipulates that.
 
 [02:04:26] Art Bell:  
 I'm not going to allow you to put it on the air, but okay.
@@ -2911,7 +2911,13 @@ Very generous, actually.
 That's just my guess. That's just a guess.
 
 [02:51:19] Art Bell:  
-All right, international line. You're on the air with Charles Ostman. Hello. Hello. Hello.
+All right, international line. You're on the air with Charles Ostman. Hello.
+
+[02:51:23] Caller 29 (Ed):  
+Hello?
+
+[02:51:24] Art Bell:  
+Hello.
 
 [02:51:25] Caller 29 (Ed):  
 Yeah, this is Ed from Modesto, California.

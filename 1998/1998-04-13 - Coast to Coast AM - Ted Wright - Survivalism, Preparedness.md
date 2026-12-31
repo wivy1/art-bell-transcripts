@@ -299,7 +299,7 @@ Oh, okay. I'm sorry. Okay. I was visiting Moscow last month.
 Yes.
 
 [00:25:21] Caller 3 (Brent):  
-And my friend is in the military, and he was telling me that the government has some kind of machines that control El Nino. Was there any of you heard anything about that? Or
+And my friend is in the military, and he was telling me that the government has some kind of machines that control El Nino. I was wondering if you've heard anything about that, or-
 
 [00:25:29] Art Bell:  
 Yes, I have, and I'll tell you what I've heard. The Russian government made a legitimate offer to create cyclones, and they claim they've got satellites in place right now that can actually create cyclones. Now I don't know whether that offer has been accepted. I don't know whether they've actually tried it, but so far I think not, because I saw a report on CNN earlier. I think it was this morning, indicating that the Philippines and portions of Asia that would normally get rain because of El Nino have been getting nothing but drought, and it is now at the danger point in a lot of Asia. The rain they would normally get, we are now getting. So I don't know. The Russians, I know, made the offer. Have they been experimenting? I don't know. I know one thing for sure: our weather appears to be changing. Short term, long term, I'm-I haven't made up my mind yet. But I'm particularly nervous after listening to Stan the other day talk about weather changes that appear to be cooking now. He says cooking, indicating another El Nino is building. East of the Rockies, you're on the air. Hi.
@@ -683,10 +683,10 @@ You were worried about the weather and the tornadoes, and the earthquakes. There
 There was an earthquake. Yeah, that's right.
 
 [00:37:11] Caller 8:  
-Okay, well, since he's told me that, I've actually prophesied it at universities and on street corners in San Francisco, Northridge, Kobe in Japan, Loma. Well, now we have
+Okay, well, since he's told me that, I've actually prophesied it at universities and on street corners in San Francisco, Northridge, Kobe in Japan, Loma Prieta.
 
 [00:37:22] Art Bell:  
-No. How do we know that you were able to forecast all of that?
+Well, now we have no- how do we know that you were able to forecast all of that?
 
 [00:37:25] Caller 8:  
 Well, it comes out in poetry and rhyme, kind of like Nostradamus might do.
@@ -2021,10 +2021,16 @@ My answer to that would be, what does your inner voice say? My common sense says
 Oh, mine too. But tell that to a husband that don't want to move again when we're this old. About stored water, I hear that a drop of Clorox in each gallon might help too. What do you think about that, sir?
 
 [02:02:03] Ted Wright:  
-Well, there's a traditional theory that you use ten drops of bleach per gallon, etc. I like to clean my containers out very thoroughly with at least 4 ounces of bleach. I rinse the inside of the container very thoroughly. I empty it out and I immediately fill it with cut fresh clean water.
+Well, there's a traditional theory that you use ten drops of bleach per gallon, etc. I like to clean my containers out very thoroughly with at least 4 ounces of bleach. I rinse the inside of the container very thoroughly. I empty it out and I immediately fill it with fresh, clean water.
 
 [02:02:25] Art Bell:  
-All of this is in your book, isn't it? In other words, there are it. It is a detailed
+All of this is in your book, isn't it?
+
+[02:02:28] Ted Wright:  
+Yes, it is.
+
+[02:02:29] Art Bell:  
+In other words, there are- it is a detailed
 
 [02:02:31] Ted Wright:  
 Yes
@@ -2669,10 +2675,10 @@ It's not. It's probably not like he's listed in the directory.
 No, but I can find that out for you on the internet.
 
 [02:27:34] Art Bell:  
-Really?
+Can you really?
 
 [02:27:35] Caller 22 (Nathaniel):  
-I'll do that if I can. I
+I'll do that if I can. I'll try.
 
 [02:27:37] Art Bell:  
 I would give my left I don't know some important appendage of some sort to be able to interview the Dalai Lama.
@@ -3821,7 +3827,13 @@ Yes, and the power comes from the Vatican.
 The Vatican.
 
 [03:07:13] Caller 37:  
-Right. I am a Illuminata. Should have known that. We are Illuminati.
+Right. I am a Illuminata.
+
+[03:07:15] Art Bell:  
+Should have known that.
+
+[03:07:16] Caller 37:  
+We are Illuminati.
 
 [03:07:17] Art Bell:  
 The Vatican. So, in other words, the well, is it the Pope at the Vatican, or is it some behind-the-scenes thing?
@@ -4010,16 +4022,28 @@ Yes.
 NASA is going to go in and survey Chernobyl.
 
 [03:14:05] Caller 39 (Neil):  
-They're building a vehicle similar to the one they have on Mars because it's evidently it's still leaking, and the Russians have tried and tried, and they keep sending these vehicles that they've built, but the radiation is so intense that it's like melting the lens and the wires and stuff. They said, "Oh my God, yeah."
+They're building a vehicle similar to the one they have on Mars because it's evidently it's still leaking, and the Russians have tried and tried, and they keep sending these vehicles that they've built, but the radiation is so intense that it's like melting the lens and the wires and stuff, they said.
 
-[03:14:24] Art Bell:  
+[03:14:22] Art Bell:  
+Oh my God.
+
+[03:14:24] Caller 39 (Neil):  
+Yeah.
+
+[03:14:25] Art Bell:  
 I thought you were going to tell me they send little vehicles in with guys.
 
 [03:14:27] Caller 39 (Neil):  
-No, no, they said that the radiation is so intense that a man could go in there and he couldn't spend any longer than four minutes. Four minutes of exposure is like a year to a human. They said, "Yikes!"
+No, no, they said that the radiation is so intense that a man could go in there and he couldn't spend any longer than four minutes. Four minutes of exposure is like a year to a human, they said.
 
 [03:14:39] Art Bell:  
-So, so NASA is going to send their robot in, huh?
+Yikes.
+
+[03:14:40] Caller 39 (Neil):  
+So-
+
+[03:14:41] Art Bell:  
+So NASA is going to send their robot in, huh?
 
 [03:14:42] Caller 39 (Neil):  
 Yeah, and I bet you they won't have any malfunctions with this one.
@@ -4505,7 +4529,7 @@ Hi, Art. How you doing?
 Well, I don't know. The last call, it was hard.
 
 [03:27:10] Caller 46 (Jay):  
-Kind of strange, wasn't
+Kind of strange, wasn't it?
 
 [03:27:11] Art Bell:  
 Yeah.

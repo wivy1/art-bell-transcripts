@@ -2554,7 +2554,7 @@ Yeah, right. Thanks. Blame it on me. You know that's not true. You know that if 
 Well, in actuality, I'm a disabled person, so.
 
 [02:02:15] Art Bell:  
-Even more dangerous then.
+See, you're even more dangerous then.
 
 [02:02:16] Caller 12:  
 Yeah.

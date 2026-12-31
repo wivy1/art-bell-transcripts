@@ -531,7 +531,7 @@ So you actually you pushed one, I guess, pretty hard. Did he go reeling backward
 Yeah, it was softer and lighter than I expected, but it fell back pretty easily, and it was probably partly because it was totally unexpected. I think they were trying to maintain control of me, and it took me many years to figure out that it was probably some kind of neurological impairment due to this blast of energy from that craft that actually worked against their normal method of being able to control humans and keep them in some kind of trance or in an unconscious state. And that's why when they came around and I started flailing at them, and they stopped and stared at me, that I felt that stare was so excruciating. That was my nightmares for months after the incident that that stare gave me this horrible feeling in my head, and in support of that was the EEG that I was given immediately afterwards that showed there was some kind of anomalous pattern that, you know, I think is consistent with you know some kind of burst of energy hitting me in the head.
 
 [00:46:54] Art Bell:  
-Did they ever get control of you?
+Wow. Did they ever get control of you?
 
 [00:46:58] Travis Walton:  
 No, they were unable to get control of me, and I was thinking of fighting my way past them when they abruptly turned and left the room. They may have anticipated my move or just given up on. I mean, if the three of them combining their forces couldn't control me. They were going to have to go to Plan B of some kind.

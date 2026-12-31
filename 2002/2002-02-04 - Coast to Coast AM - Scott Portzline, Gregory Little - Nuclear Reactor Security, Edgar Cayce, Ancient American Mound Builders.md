@@ -221,10 +221,10 @@ I've heard of it, yes.
 Okay, mtDNA. Now within all within almost all of the cells of the body, there are these little organelles called mitochondria, and what they do is they take glucose and turn it into a usable form of energy. But mitochondria are not human, and they're not. They are probably some sort of a bacteria that developed a symbiotic relationship with us long ago. Anyway, mitochondria have their own unique DNA. Mitochondria are only passed through the female side, so that your children, for example, only have your wife's mitochondria, not yours. So it really traces the female lineage. Now, worldwide, right now there are 42 major types of mitochondrial DNA, and you might have heard of the seven daughters of Eve that idea, and that we can trace it back to Africa and this one person, and all that comes from mitochondrial DNA analysis. Which again, it only traces the female lineage with these 42 types of mitochondria. They can take any individual, living or dead, for that matter, and actually trace, figure out what their major type of mitochondria is, and they can actually tell when this individual's ancestors left their major group or migrated out from wherever they started. Wow! It's because of the way mitochondria, mitochondrial DNA mutates. It has a pretty steady rate of mutation, and it has truly revolutionized virtually all genetic research. And this is another area that archaeologists just hate because they've never been trained in it. They don't quite understand it, and the mitochondrial DNA, the results go against everything they've said.
 
 [00:14:14] Art Bell:  
-So in other words, we're relying on the mutation, the
+So in other words, we're relying on the mutation-
 
 [00:14:20] Gregory Little:  
-Mutation rate to tell us
+The mutation rate to tell us-
 
 [00:14:21] Art Bell:  
 Of mitochondrial DNA,
@@ -314,7 +314,13 @@ Oh yes.
 What are mounds? They're here in America, right?
 
 [00:21:05] Gregory Little:  
-Oh my gosh, yes. Most people think they're just little heaps of dirt, and they all hold burials. But the truth is, they're more than little heaps of earth. What are they? Well, in America, what I think they are symbols that connect the upper world to the lower world and this world.
+Oh my gosh, yes. Most people think they're just little heaps of dirt, and they all hold burials. But the truth is, they're more than little heaps of earth. And here-
+
+[00:21:15] Art Bell:  
+What are they?
+
+[00:21:16] Gregory Little:  
+Well, in America, what I think they are symbols that connect the upper world to the lower world and this world.
 
 [00:21:22] Art Bell:  
 The upper world to the lower world.
@@ -490,7 +496,7 @@ I didn't think you were going to try it right away.
 Oh yeah, I've got the stuff here, so why not?
 
 [00:33:50] Gregory Little:  
-I can give you, if you want to take it a step further, the most spectacular effect is doing it underwater.
+I can give you, if you want to take it a step further, the most spectacular effect is doing it underwater. You can-
 
 [00:33:57] Art Bell:  
 Underwater?
@@ -817,10 +823,10 @@ So have I.
 Carl Jung, actually, both Carl Jung and John Keel, who was author of the Mothman Prophecies,
 
 [00:55:20] Art Bell:  
-Had him on the show, right?
+Had him on the show.
 
 [00:55:22] Gregory Little:  
-Keel, I've talked to Keel a number of times and written about him quite a lot. Keel was the second person to say that UFOs come from the electromagnetic energy spectrum. The first person actually was Carl Jung, and Jung's last book was called Flying Saucers: A Modern Myth of Things Seen in the Sky, was published in 1959. And Keel, sorry, Jung actually said that he believed that UFOs and these intelligences, whatever they are, were archetypal forces that came from different ends of the EM spectrum. And that is where I initially got the idea. Then I stumbled upon Keel and basically build upon that idea. Then studied some of the ancient books, particularly the Hebrew. It's called Enoch 3, the Hebrew Book of Enoch, and in that the descriptions of the little gray creatures that are called the Watchers.
+Right. Keel, I've talked to Keel a number of times and written about him quite a lot. Keel was the second person to say that UFOs come from the electromagnetic energy spectrum. The first person actually was Carl Jung, and Jung's last book was called Flying Saucers: A Modern Myth of Things Seen in the Sky, was published in 1959. And Keel, sorry, Jung actually said that he believed that UFOs and these intelligences, whatever they are, were archetypal forces that came from different ends of the EM spectrum. And that is where I initially got the idea. Then I stumbled upon Keel and basically build upon that idea. Then studied some of the ancient books, particularly the Hebrew. It's called Enoch 3, the Hebrew Book of Enoch, and in that the descriptions of the little gray creatures that are called the Watchers.
 
 [00:56:24] Art Bell:  
 That's right.
@@ -871,7 +877,7 @@ All right. Well, so we have many descriptions of heaven. You told us what you th
 I think heaven is where energy is created. It's stellar nursery, cosmic rays at their most energetic, at the where all energy literally is spewed forth, which is in a. I love the term "cosmic nursery," and that's one that was coined by I believe Hawking came up with that also.
 
 [00:59:32] Art Bell:  
-Not bad. All right, so then you believe that souls continue to exist in this horrific manner in a purgatorial?
+Not bad. All right, so then you believe that souls continue to exist in this horrific manner in a purgahole?
 
 [00:59:40] Gregory Little:  
 Well, I think they. I think it.

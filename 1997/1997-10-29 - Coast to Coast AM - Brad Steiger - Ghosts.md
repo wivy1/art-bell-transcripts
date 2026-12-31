@@ -479,7 +479,19 @@ That's right.
 And then when she touches down, whoop! You know, are you a good witch or a bad witch? Well, that's what we've been asking about the UFO and all this phenomena. Are you good or bad? Do you mean us harm or are you here to help us? Are you benevolent? Are you malicious? Or is it all some kind of big Zen teaching riddle? Are we being led? I said, you know, that the UFO is a symbol that's pulling us into the future, and we go all back to ancient times, and it seems to be one of its facets. But certainly the area of psychic phenomena and ufology. We're not talking about denying extraterrestrial life. We're just saying that the great majority of what we experience is probably more in the realm of psychic phenomena.
 
 [00:41:39] Art Bell:  
-I really do. I really do agree. Somebody sent me kind of a double whammy here, a bit of a joke. It shows a shopkeeper behind his. The condition is you can haggle, but you can't cackle. And below it, there's a message for you or a question. What his belief system is regarding a belief in a higher power? Listen and watch his reaction. Well, I can listen but not watch. He has a, aha, perfect. He has a nervous laugh. Perhaps he is actually a perfectly possessed person himself. Do his books lead people to spiritual heights or depths? Have a nervous laugh. That's what they said. Yes, and if I read this, if I read that's a subjective. That's right. That's right. Between the lines of this, they're saying, where's Mister Steiger taking us? Is he taking us to a scary place, the depths of fear of the human soul, or is he trying to heighten us spiritually? And so I think we've got a fundamentalist on our hands here.
+I really do. I really do agree. Somebody sent me kind of a double whammy here, a bit of a joke. It shows a shopkeeper behind his. The condition is you can haggle, but you can't cackle. And below it, there's a message for you or a question. What his belief system is regarding a belief in a higher power? Listen and watch his reaction. Well, I can listen but not watch. He has a, aha, perfect. He has a nervous laugh. Perhaps he is actually a perfectly possessed person himself. Do his books lead people to spiritual heights or depths?
+
+[00:42:17] Brad Steiger:  
+Well... have a nervous laugh?
+
+[00:42:19] Art Bell:  
+That's what they said. Yes, and if I read this, if I read between-
+
+[00:42:23] Brad Steiger:  
+I guess that's a subjective evalua-
+
+[00:42:24] Art Bell:  
+That's right. That's right. Between the lines of this, they're saying, where's Mister Steiger taking us? Is he taking us to a scary place, the depths of fear of the human soul, or is he trying to heighten us spiritually? And so I think we've got a fundamentalist on our hands here.
 
 [00:42:45] Brad Steiger:  
 I would say making the same subjective evaluation in the category of my nervous laughter. I will make a subjective evaluation and say that's what's lurking behind that question. I have made no secret that I believe in a supreme being, a higher power. It would be very difficult being married to a Protestant minister and feel otherwise. I think that would not make harmony. But my own belief structure. I've said I think on this show that I was groomed until graduation day to go on to the seminary, but I just chose a larger congregation through my books. I have appeared and very recently with an extremely but along famously, because I have said so often that it's semantics. We are saying the same thing. I think people of spirit and goodwill should stop bickering and being picky on each other. There is a belief, if you will, that those of us of goodwill and spirit should be supporting one another. We don't have to agree with everything.
@@ -659,7 +671,13 @@ What do you hear?
 Just voices speaking, not in a negative way. This is a very happy house. This is a small town. It seems like half the town has, and everyone loves it, and it's just a happy house. But we'll hear. I often we'll get a person talking. We'll say, "Or are you listening to the radio? Are you listening to television?" No, I'm sitting here working. But you hear the sound of voices engaged, and those echoes of the past seem to be very common. I have heard. I don't see as often as I smell and hear. You're just talking to me. That's what it is to me. I certainly have never felt any threat in this house, and nothing. Again, as I say, it's a happy house, and the voices we hear sound happy. It's kind of like eavesdropping on people having happy conversations, but it does get deceptive when you think it's your spouse, or you know, you think you have company. And again, the sound of footsteps when you know you're all alone home is
 
 [01:04:41] Art Bell:  
-That's not good. No, I wouldn't think of that as good. Even if it's happy footsteps, to me would cause me to run for a gun.
+That's not good. I mean-
+
+[01:04:43] Brad Steiger:  
+No.
+
+[01:04:43] Art Bell:  
+I wouldn't think of that as good. Even if it's happy footsteps, to me would cause me to run for a gun.
 
 [01:04:49] Brad Steiger:  
 Well, see, again, I grew up in a house with this kind of manifestation, and I guess I again I had a beautiful, beautiful sign before the show, and I can't help, I can't stop thinking about it. And if you, I don't suggest that people go alone to these places. I have a friend with me, who was one of the toughest. He was a Green Beret. He was a black belt. He was everything. Right. And he, we were devoted to each other, and he was always with me. We always had police and others, but I always knew he was with me. And I guess I was kind of thinking about some of the experiences today. And your Ed Sherry left to do errands. I'm getting a little emotional here, so forgive me.

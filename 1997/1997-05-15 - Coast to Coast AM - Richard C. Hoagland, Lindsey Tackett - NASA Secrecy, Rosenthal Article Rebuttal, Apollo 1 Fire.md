@@ -320,7 +320,7 @@ All right.
 My question I have quickly, which was almost, I guess, basically answered a couple callers ago, but I like to maybe reword it. This journalistic misinformation that seems to be spreading throughout the country. Do you, Mr. Hoagland, do you feel that it's specifically pointed by, say, an American government, or is it a new world order that is trying to incite the paranoia in all of us, or is it is it, you know, any specific group that you can think of,
 
 [00:36:44] Art Bell:  
-Or is it it, or is it simple elitism, Richard? In other words, what's behind it?
+Or is it, or is it simple elitism, Richard? In other words, what's behind it?
 
 [00:36:49] Richard C. Hoagland:  
 Well, as you know, we have cast a very wide net in this investigation. We started out very narrowly focused on is there stuff on Mars, and then we broadened it. Is there stuff on the moon? Then we broadened it to well, has anybody known about this stuff, or is it just there in the data and no one noticed? And then we broadened it to okay, who has been hiding this stuff from us? Then we broadened it to oh my gosh, there is a very curious pattern in the landings in Apollo, which turns out to have ritual significance in certain secret society traditions. What is that doing in a scientific organization? And so we had to broaden it again. I don't know where the broadening is going to stop. I don't know who to blame yet, because I'm trying to do it by the numbers. I'm trying to stay grounded in a real process of figuring it out. Now, if you'd asked me five years ago, was there a group or groups involved? I would have said no, of course not. If you'd asked me two years ago, were there groups involved? I would have said yeah, they're probably government. All right. Now I'm not so sure we're dealing with governments. I think we're dealing with ad hoc secret society relationships and transnational memberships and agendas that are extraordinarily ancient and old, and the veneer of modern society is, in fact, in terms of these questions, just that-it's a veneer. And there are people manipulating honest folks who are working for agencies that we, you know, recognize, or government bureaus, or even nations that we recognize, who in fact don't even know that their agendas are being set and manipulated by people behind the scenes.
@@ -896,7 +896,7 @@ You're right. You're absolutely right, Richard. And and I, I...
 Did you, did you ever get a feeling for why he has it in for this investigation? Why he apparently has a personal peek regarding me?
 
 [01:17:24] Lindsey Tackett:  
-A peek? I asked him about the monuments of Mars and the Sphinx of Mars and the DNA pyramid. I asked him about all this, and I forgot exactly how I worded it. But he just came back and said it's all bunk. There's nothing to it. Richard doesn't have any. The scientists are all they're working for nothing, or something along those lines. It just seemed like
+A peek? I asked him about the monuments of Mars and the Sphinx of Mars and the DNA pyramid. I asked him about all this, and I forgot exactly how I worded it. But he just came back and said it's all bunk. There's nothing to it. Richard doesn't have any. The scientists are all they're working for nothing, or something along those lines. It just seemed like he-
 
 [01:17:46] Richard C. Hoagland:  
 They're working for nothing. What does that mean?
@@ -1438,10 +1438,10 @@ But how in God's name could they put blame at his feet? No pun intended. When th
 Well,
 
 [01:54:30] Art Bell:  
-Or
+Or somebody left-
 
 [01:54:31] Richard C. Hoagland:  
-Somebody left. It gets more interesting. I have tracked down now an engineer who was in that capsule the previous night. The last man, the last technician to check out the spacecraft before the astronauts went in for the test.
+It gets more interesting. I have tracked down now an engineer who was in that capsule the previous night. The last man, the last technician to check out the spacecraft before the astronauts went in for the test.
 
 [01:54:47] Art Bell:  
 Yes.
@@ -2226,10 +2226,10 @@ I'm a little curious about this. Haven't we had the ability to check ballistics 
 Well, it's going to be embarrassing for a whole range of people.
 
 [02:35:51] Art Bell:  
-Yeah, but I mean, you tell me. Didn't they have the ability back then to ballistically check? Now
+Yeah, but I mean, you tell me. Didn't they have the ability back then to ballistically check?
 
 [02:35:57] Richard C. Hoagland:  
-Again, I have not done my homework on this. I have not investigated the Martin Luther King assassination,
+Now again, I have not done my homework on this. I have not investigated the Martin Luther King assassination,
 
 [02:36:02] Art Bell:  
 Nor have I. I'm simply astounded that they are just now getting around to testing.

@@ -390,13 +390,16 @@ Right.
 I am maxed out there on my audio.
 
 [00:36:08] Art Bell:  
-Those are famous last words.
-
-[00:36:10] Art Bell:  
-You know, it works.
+Those are famous last words. You know, it works.
 
 [00:36:11] Patrick Burns:  
-Let's try this. Let's try this. This might be better. Let's see if this works.
+Let's try this.
+
+[00:36:12] Art Bell:  
+You really-
+
+[00:36:13] Patrick Burns:  
+Let's try this. This might be better. Let's see if this works.
 
 [00:36:16] Patrick Burns (recording):  
 I'm just doing a quick test recording here. The video camera.
@@ -1350,10 +1353,7 @@ Yeah.
 I wonder how your wife reacts to hearing her name in one.
 
 [01:29:59] Patrick Burns:  
-Yeah, she's listening in on the show on the stream in the other room. I'm sure when the when it catches up with her and she's actually hearing that, she's probably going to be a little put off by it.
-
-[01:30:12] Patrick Burns:  
-I just tried to amplify it a little bit. Let's see if this make helps any.
+Yeah, she's listening in on the show on the stream in the other room. I'm sure when the when it catches up with her and she's actually hearing that, she's probably going to be a little put off by it. I just tried to amplify it a little bit. Let's see if this make helps any.
 
 [01:30:18] Unknown Speaker 5 (recording):  
 Marley. Marley. Marley.
@@ -1434,7 +1434,19 @@ I'm not hearing it here.
 Okay, weird. Maybe it's on my end. It seems to be better now. Yeah, I've seen the Ghost Radar for many years, and it does have a spirit box function in it where it will randomly say words much like an Ovilus or a PX device will. It also has a radar sweep. It looks like a traditional radar screen, and every couple of minutes a little blip will appear on the radar. And of course, I tell people, you know, there's no radar sweep going on on this device. I don't think there's any capability that it could know where any sort of a magnetic disturbance or anomaly is occurring. Certainly, it wouldn't be able to range how far away that is.
 
 [01:34:33] Art Bell:  
-Okay. Well, here on Apple, it's got four and a half stars. It looks pretty good to me. So, Ghost Radar Connect, and yeah, I'm hearing a little bit of echo too. Do you still have that turned up? Turned.
+Okay. Well, here on Apple, it's got four and a half stars. It looks pretty good to me. So, Ghost Radar Connect, and yeah,
+
+[01:34:40] Patrick Burns:  
+Yeah.
+
+[01:34:40] Art Bell:  
+I'm hearing a little bit of echo too.
+
+[01:34:43] Patrick Burns:  
+Hmm.
+
+[01:34:44] Art Bell:  
+Do you still have that turned up? Turned.
 
 [01:34:46] Patrick Burns:  
 Didn't change my settings here, so I don't know what's going on.
@@ -1617,9 +1629,15 @@ So it's mixed in amongst the you know all the background noise. When I heard it 
 Yeah, I don't even think that's a close call. We'll see what the audience thinks.
 
 [01:43:12] Patrick Burns:  
-Yeah, we'll see what they think. Like I said, I this is the thing you know about EVP is sometimes people will point out something and say I hear this and you go back and listen and you totally hear something completely different. Okay, yeah.
+Yeah, we'll see what they think. Like I said, I this is the thing you know about EVP is sometimes people will point out something and say I hear this and you go back and listen and you totally hear something completely different.
 
 [01:43:24] Art Bell:  
+Okay.
+
+[01:43:24] Patrick Burns:  
+Yeah.
+
+[01:43:25] Art Bell:  
 Let's pause here. We're going to open the phone lines. So if you have questions about any of the past ones, you want them repeated? That's fine. If you have any comments, positive, negative, that's fine. Here are the phone numbers. The public line is area code 952-225-5278. Put a one in front of that, so it's 1-952-225-5278. If you're calling otherwise, of course, we are available on Skype. If you're in North America, MITD51, MITD51. Outside, rest of the world, MITD55. That's Midnight in the Desert, MITD55. Just go to the little plus sign in Skype, add us as a contact, and then you will find us in your contact list, and you can call us. So, all that said, let's take a break right here, and we'll come back with Patrick Burns and your questions, your observations, whatever it is you want to say. That's what we're here for. This is Midnight in the Desert, exploring some pretty unusual areas, some of them clearly beyond.
 
 [01:45:12] Ross Mitchell (recording):  
@@ -1665,10 +1683,19 @@ Well, yes. I really apologize, Patrick, but I just I don't know whether it's the
 So you're not hearing any voices at all?
 
 [01:47:06] Caller 1 (Marcy):  
-Oh, I'm hearing the voices. It just there's very little variance to them. I it sounds very much like birds chirping, and it's someone.
+Oh, I'm hearing the voices. It just there's very little variance to them. I it sounds very much like birds chirping, and it's somewhat hard to hear the content.
+
+[01:47:19] Patrick Burns:  
+That's the nature-
 
 [01:47:19] Art Bell:  
-I'm not hearing that. Yeah, I'm. To be fair, Marcy, I'm not hearing that. Birds chirping.
+Yeah, I'm not hearing that. Yeah, I'm-
+
+[01:47:21] Patrick Burns:  
+That's-
+
+[01:47:22] Art Bell:  
+To be fair, Marcy, I'm not hearing that. Birds chirping?
 
 [01:47:26] Caller 1 (Marcy):  
 Well, earlier it sounded like it. It might have been the audio itself. There was. It sounded like a lot of water in the background.
@@ -1698,7 +1725,22 @@ Yeah,
 Because I sure did. Anyway, I.
 
 [01:48:16] Caller 1 (Marcy):  
-No, I can't hear the voices, but it's there's the background noise is really disruptive, and it just I'm just I should listen longer. I'm just not buying it. This is the first time I've heard you, so I'll give it a chance.
+No, I can hear the voices, but it's there's the background noise is
+
+[01:48:23] Patrick Burns:  
+Yes. Well-
+
+[01:48:24] Caller 1 (Marcy):  
+Really disruptive, and it just I'm just I should listen longer. I'm just not buying it.
+
+[01:48:30] Art Bell:  
+Okay.
+
+[01:48:31] Patrick Burns:  
+You know, the problem is-
+
+[01:48:31] Caller 1 (Marcy):  
+But this is the first time I've heard you, so I'll give it a chance.
 
 [01:48:35] Patrick Burns:  
 You're expecting the voices that show up on these recordings to be crystal clear fidelity, and that's not the nature of EVP. These voices are very often buried in the background noise. You've heard the term "white noise." That's where these voices occur. And you know, I'm you know I'm not here to convince you one way or the other. You know, I invite people to make their own interpretation whether or not they believe is entirely up to them. That you know, if you come to Savannah, come on my tour and I'll show you real time in the field how we collect these.
@@ -2061,13 +2103,7 @@ Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA.
 I really, really do like that one. Hi everybody. My guest is a ghost hunter, Patrick Burns, and he's been playing EVPs for us. And some people love them, some people don't like them, some people believe them, some people give us nervous giggles. It just, you know, I guess it depends on who you are.
 
 [01:58:36] Art Bell:  
-And who is this? You're on the air with Patrick.
-
-[01:58:39] Caller 4 (Tom):  
-Hello.
-
-[01:58:40] Art Bell:  
-Oh wait.
+And who is this? You're on the air with Patrick. Hello? Oh wait.
 
 [01:58:41] Caller 4 (Tom):  
 Tom from Florida.
@@ -2433,16 +2469,22 @@ Got it. Right. Right. No, you're exactly right, caller. Thank you very, very muc
 Indeed, indeed. Yeah, I have a EVP recorded in a cemetery, and we play it forward, it sounds like it's saying shameless, and when we reversed it just on a whim, we reversed on it on a whim, and when it was played backwards, it said, I think it says something like save me, or I'm trying to recall exactly what it did, but it was it made more sense in reverse than it did forward.
 
 [02:14:14] Art Bell:  
-By the way, you've got to have a really perverted sense of humor, which I have. But there's a TV show on. I think it's. Oh, what's it on? It's called Shameless. Anyway, and it's hysterical. I mean, absolutely hysterical. It's like Married with Children times a hundred.
+By the way, you've got to have a really perverted sense of humor, which I have. But there's a TV show on. I think it's. Oh, what's it on? It's called Shameless. Anyway, and it's hysterical. I mean,
+
+[02:14:31] Patrick Burns:  
+Yeah.
+
+[02:14:31] Art Bell:  
+Absolutely hysterical. It's like Married with Children times a hundred.
 
 [02:14:36] Patrick Burns:  
 Oh my gosh.
 
 [02:14:36] Art Bell:  
-Yeah, give it
+Yeah, give it a shot.
 
 [02:14:38] Patrick Burns:  
-My alley.
+Sounds right up my alley.
 
 [02:14:38] Art Bell:  
 Showtime. That's it. All right, Livermore, California. I think you're on the air with Patrick. Hello.

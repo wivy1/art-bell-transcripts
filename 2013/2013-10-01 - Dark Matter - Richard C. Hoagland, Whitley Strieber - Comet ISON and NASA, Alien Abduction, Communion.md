@@ -518,7 +518,7 @@ This is the view, simulated view of what ISON should look like if Curiosity was 
 Hmm.
 
 [00:41:57] Richard C. Hoagland:  
-But because of the comet of the comet of the government shutdown, which coincidentally happened the night ISON flies by Mars, we're not going to see anything for we don't know how long. Now I am praying that the JPL folks actually pre-programmed Curiosity.
+But because of the comet of the comet of the government shutdown, which coincidentally happened the night ISON flies by Mars, we're not going to see anything for we don't know how long. Now I am praying that the JPL folks actually pre-programmed Curiosity to take it.
 
 [00:42:14] Art Bell:  
 Jim McCanney sent me a bunch of information, Richard. He thinks they're hiding data on purpose, and he thinks they're doing it because there's an electrical connection forming to Mars that they don't want everybody to know about.
@@ -843,7 +843,7 @@ Well, I do have a vague. I had a vague memory the next morning of being carried 
 That's where it came from.
 
 [01:12:49] Whitley Strieber:  
-That's where it came from. Yeah, exactly. However, I would like to mention to the listeners, just in passing, those who are snickering happily at this story, that it took me more than 20 years to even tell my wife what the doctor had told me about a five or six days afterwards when I had gone to him. He told me, "You have, Whitley," he said, "You have been raped." Those were his words, and I was not able to say that. As a result of which, I became a national laughing stock for having.
+That's where it came from. Yeah, exactly. However, I would like to mention to the listeners, just in passing, those who are snickering happily at this story, that it took me more than 20 years to even tell my wife what the doctor had told me about a five or six days afterwards when I had gone to him. He told me, "You have, Whitley," he said, "You have been raped." Those were his words, and I was not able to say that. As a result of which, I became a national laughing stock for having been raped.
 
 [01:13:25] Art Bell:  
 I completely understand, Whitley. I completely understand. Really, I do. And I've seen all the jokes about it. I've seen what Cartman said, all the rest of it. But you know what? That's what it is-is rape, and there's nothing funny about that.
@@ -1836,7 +1836,13 @@ Yeah, it is sort of the same track, except it's a very negative reference to it.
 I've come to learn that too, Whitley, but it's easier said than done.
 
 [02:51:28] Whitley Strieber:  
-Well, it is easier. It's very hard to do. It's very hard to really do it. But you know, I think if we die die heavy, it's not so good. I think we should die as light as we can when our time comes. I think that's part of the message of our experience-it's certainly my and an experience-and maybe part of what our message about the soul is about-that the soul is very real, and it is why we're here, and we need to live compassionate and forgiving lives, and that's hard to do. It's harder to do than it sounds.
+Well, it is easier. It's very hard to do. It's very hard to really do it. But you know, I think if we die die heavy, it's not so good. I think we should die as light as we can when our time comes. I think that's part of the message of our experience-it's certainly my and Anne experience-
+
+[02:51:51] Art Bell:  
+Hmm.
+
+[02:51:51] Whitley Strieber:  
+And maybe part of what our message about the soul is about-that the soul is very real, and it is why we're here, and we need to live compassionate and forgiving lives, and that's hard to do. It's harder to do than it sounds.
 
 [02:52:09] Art Bell:  
 All right, you're on the air with Whitley Strieber. Good, good evening or morning, whatever. Hello.
@@ -2172,10 +2178,28 @@ Yeah, it's very cool. You sound much more relaxed too.
 Well, I am.
 
 [03:21:38] Whitley Strieber:  
-Yeah, relaxed. I am thoughtful. It's very good. It's really, and I must tell you, I've really been enjoying the show tremendously. It is I so enjoyed your first show with Dick, and I enjoyed your show with Steven Greer, and the other shows have all been very enjoyable.
+Yeah, relaxed.
+
+[03:21:39] Art Bell:  
+I am.
+
+[03:21:40] Whitley Strieber:  
+Thoughtful. It's very good. It's really, and I must tell you, I've really been enjoying the show tremendously. It is-
+
+[03:21:47] Art Bell:  
+So am I.
+
+[03:21:47] Whitley Strieber:  
+I have- I so enjoyed your first show with Dick, and I enjoyed your show with Steven Greer, and the other shows have all been very enjoyable. So-
 
 [03:21:57] Art Bell:  
-So well, as I said, you can just sort of relax and get into the content and almost get lost, just get lost in it. You're on the air with Whitley Strieber. Hi,
+Well, as I said, you can just sort of relax and get into the content and almost get lost, just about-
+
+[03:22:03] Whitley Strieber:  
+Yeah.
+
+[03:22:04] Art Bell:  
+Lost in it. You're on the air with Whitley Strieber. Hi,
 
 [03:22:08] Caller 11:  
 Eric. I just wanted to tell you Mega Roswells, and I wanted to tell Whitley that I've enjoyed his books. I've read almost all of them, and I find them to be riveting and so informative. And the work that he's done has helped everybody by letting them know what's going on. And I was unaware that things had kind of gone downhill, but I pray that they are getting better.

@@ -320,7 +320,7 @@ There you go. That's exactly right.
 All right. So to catch everybody up, what will follow if prophecy about Hale-Bopp, as we've been discussing, it is correct? What will follow will be within seven years another comet. Is that the right word, comet?
 
 [00:47:09] Robert Morning Sky:  
-It's a word that I would use. See, I'm not sure that Hale-Bopp is a comet of ballin, and it's a ball of ice. I think there is an iron or metal content to it, which is making it act the way that it does. So, I will use the word comet because I think it conveys what we're trying to say, though it's probably technically incorrect.
+It's a word that I would use. See, I'm not sure that Hale-Bopp is a comet, a ball, and if it's a ball of ice, I think there is an iron or metal content to it, which is making it act the way that it does. So, I will use the word comet because I think it conveys what we're trying to say, though it's probably technically incorrect.
 
 [00:47:30] Art Bell:  
 All right, there will be something else that will appear, and when it enters our solar system, it will pause.
@@ -506,7 +506,7 @@ And it is. I have to tell you that that's quite a compliment to you, sir, becaus
 It is. I'm very honored.
 
 [01:08:14] Robert Morning Sky:  
-Yes, it's remarkable, and even though some people may think, well, now that's kind of a silly thing-they have to wait for the bus, and they have to wait for that time. That is precisely what you were describing a moment ago. You have to be able to live as a warrior in both worlds-that of the skeptic, science expert, and that in which the what am I the exercise in faith or belief or prophecy. When you look at them, they really aren't any different, and that's what I'm trying to do in our research: is to say, look, Mr. Bopp and Mr. Hale, Dr. Hale, are absolutely correct. It is a phenomena that has physics and dynamics behind it, but it is a signpost. It is there is meaning attached or brought by the appearance of this comet, and so I think you're going to find a receptive audience. I think you'll find some traditionalists who, in the traditional, civilized world, may not respond to you. But I think, by and large, I have been able to do programs on the reservation in the past. The response has been very good. I think, sir, that you should be complimented. I think you'll do quite well.
+Yes, it's remarkable, and even though some people may think, well, now that's kind of a silly thing-they have to wait for the bus, and they have to wait for that time. That is precisely what you were describing a moment ago. You have to be able to live as a warrior in both worlds-that of the skeptic, science expert, and that in which the what am I the exercise in faith or belief or prophecy. When you look at them, they really aren't any different, and that's what I'm trying to do in our research: is to say, look, Mr. Bopp and Mr. Hale, Dr. Hale, are absolutely correct. It is a phenomena that has physics and dynamics behind it, but it is a signpost. It is there is meaning attached or brought by the appearance of this comet, and so I think you're going to find a receptive audience. I think you'll find some traditionals who, in the traditional, civilized world, may not respond to you. But I think, by and large, I have been able to do programs on the reservation in the past. The response has been very good. I think, sir, that you should be complimented. I think you'll do quite well.
 
 [01:09:29] Art Bell:  
 Well, remains to be seen. It's been fun talking to them. When I get to talk to them, you don't talk to just a program director or a manager. You know, decisions are made by the tribal council.
@@ -1870,7 +1870,7 @@ Hello, Art?
 Yes. Hello. I'm going to have to hang up if you don't speak. Goodbye. Wildcard Line, you're on the air. Good morning.
 
 [02:42:50] Caller 21 (Machine Gun John):  
-Yeah, this is Machine Gun John from Bonneville, Washington.
+Yeah, this is Machine Gun John from Bonney Lake, Washington.
 
 [02:42:53] Art Bell:  
 Machine Gun John.

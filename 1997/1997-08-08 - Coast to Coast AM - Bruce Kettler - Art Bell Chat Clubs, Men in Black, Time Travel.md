@@ -300,12 +300,18 @@ So you are. Well, when you say you are the auditor.
 Yes.
 
 [00:26:41] Art Bell:  
-You.
+You... what function-
 
-[00:26:43] Caller 3 (the auditor):  
-What. I tell the hierarchy whether or not their functions are functioning correctly and whether they need to be updated or not. All right. They do need to be updated.
+[00:26:44] Caller 3 (the auditor):  
+I tell the hierarchy whether or not their functions are functioning correctly and whether they need to be updated or not.
 
-[00:26:51] Art Bell:  
+[00:26:49] Art Bell:  
+Ah. All right.
+
+[00:26:51] Caller 3 (the auditor):  
+They do need to be updated.
+
+[00:26:52] Art Bell:  
 I see. So the Men in Black are not human. We frequently hear they don't have lips, for example.
 
 [00:26:58] Caller 3 (the auditor):  
@@ -939,7 +945,7 @@ Yes, and that machine was not what helped me do it. The machine, although I'm st
 All right. On behalf,
 
 [00:54:04] Caller 5:  
-What do you call it-an air conditioner?
+That's all- What do you call it-an air conditioner?
 
 [00:54:06] Art Bell:  
 Yeah.
@@ -1650,7 +1656,13 @@ Absolutely. It's the first cyclical process technology object that will not brea
 Fine. Then what is a $100 fidget? I mean, I can now understand why a fidget would be basically inexpensive. Is your $100 fidget gold plated or something or what?
 
 [01:18:38] Caller 9:  
-Well, picture a flexible structure that can lay flat, can curl up into a ball, yes, can change into any form or shape at will as the commander commands the thing to do as you manipulate it with your hands, and then as you look at the object and as you receive the light impulses that come off of them, it's quite soothing to your mind. You're able to relax and lose track of time, which enables you to get out of the painful time and move into hopefully a pleasurable time.
+Well, picture a flexible structure that can lay flat, can curl up into a ball,
+
+[01:18:45] Art Bell:  
+Yes.
+
+[01:18:45] Caller 9:  
+can change into any form or shape at will as the commander commands the thing to do as you manipulate it with your hands, and then as you look at the object and as you receive the light impulses that come off of them, it's quite soothing to your mind. You're able to relax and lose track of time, which enables you to get out of the painful time and move into hopefully a pleasurable time.
 
 [01:19:07] Art Bell:  
 And what I have asked you, though you did not answer,
@@ -1662,16 +1674,16 @@ I apologize. What?
 In other words, it is a very simple device you have described.
 
 [01:19:15] Caller 9:  
-Labor intensive.
+Labor intensive. That's-
 
-[01:19:15] Art Bell:  
-Labor intensive.
+[01:19:16] Art Bell:  
+Labor intensive, but-
 
-[01:19:16] Caller 9:  
-It is the amount of work that I have to put into it. A little fidget, I can make 60 of them an hour. It's changed my whole economic picture. All right, I walk into a bike store. Fine, but
+[01:19:17] Caller 9:  
+It is the amount of work that I have to put into it. A little fidget, I can make 60 of them an hour. It's changed my whole economic picture, Art. I walk into a bike store, I get their old-
 
-[01:19:24] Art Bell:  
-I want to know what is the difference between a free fidget and a $100 fidget?
+[01:19:26] Art Bell:  
+Fine, but I want to know what is the difference between a free fidget and a $100 fidget?
 
 [01:19:32] Caller 9:  
 Well, the $100 fidget, specifically that I was thinking of when I said that.
@@ -3146,10 +3158,16 @@ I have no desire to contact him.
 No desire.
 
 [02:16:41] Caller 21:  
-Well, can you imagine? I know I sound like a fruit loop, but I know that this is ridiculous. And but I'm here to tell you that you were a wolf. Effectively, yes, I was.
+Well, can you imagine? I know I sound like a fruit loop, but I know that this is ridiculous. And but I'm here to tell you that-
+
+[02:16:50] Art Bell:  
+You were a wolf.
+
+[02:16:52] Caller 21:  
+Effectively, yes, I was.
 
 [02:16:55] Art Bell:  
-Not all right. Let me be clear: not a werewolf, not a supernatural wolf, a regular, everyday wolf. Wolf.
+Not- All right. Let me be clear: not a werewolf, not a supernatural wolf, a regular, everyday wolf. Wolf.
 
 [02:17:02] Caller 21:  
 Best that I can determine, Art, was that I was transformed into wolf form. From what my father explained to me, that this is something that has happened to firstborn males in my family for.
@@ -3203,7 +3221,7 @@ Well, hey, if it's not true, then then maybe I am a lunatic. But all I can tell 
 That's a hell of a story. I appreciate the call, sir. All right, back to the phones. And this man sent me an email. I don't know. It was a few days ago, and I put it in a stack of things that I should be thinking about and considering. It was entitled "Driving with a Corpse." His name is Dave, and he's up in Minneapolis. Dave, you're darn right. I put it in a pile of things, you know, to consider. So I'm glad I've got you on the line. I'm glad you called, Dave.
 
 [02:22:06] Caller 22 (Dave):  
-Well, it's good to talk to you, right?
+Well, it's good to talk to you, Art.
 
 [02:22:07] Art Bell:  
 Ah, good to talk to you too. Do you want to give everybody a brief outline? You were, you drove a mortician's assistant. A mortician's assistant for how long?
@@ -4112,13 +4130,25 @@ And what I was calling about, I have a question. You can ask your first man in b
 Ah, yes.
 
 [03:04:59] Caller 31 (Tony):  
-Ask him if he knows where the double triangle. This is stars. The double triangle in the sky is now. That is the space portal. I know where it's at, Annie. Well,
+Ask him if he knows where the double triangle. This is stars. The double triangle in the sky is now. That is the space portal. I know where it's at, and he-
 
 [03:05:21] Art Bell:  
-Then you should tell us.
+Well, then you should tell us.
 
 [03:05:23] Caller 31 (Tony):  
-I know, but if I tell you, he'll hear Well, I can tell you. I could tell you on another program where. All right. But that would be a definite thing because if he is from these other places, he should know that. Yeah, but
+I know, but if I tell you, he'll hear it.
+
+[03:05:27] Art Bell:  
+Well-
+
+[03:05:28] Caller 31 (Tony):  
+I can tell you. I could tell you on another program where.
+
+[03:05:33] Art Bell:  
+All right.
+
+[03:05:33] Caller 31 (Tony):  
+But that would be a definite thing because if he is from these other places, he should know that. Yeah, but
 
 [03:05:39] Art Bell:  
 Yeah, but if you're not on the line and we ask that question and he gives an answer, we've got to accept it.

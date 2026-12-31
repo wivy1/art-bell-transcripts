@@ -302,7 +302,7 @@ We were talking about when I was in high school, and I wrote that. And the compu
 And got an A.
 
 [00:28:33] Kevin Mitnick:  
-That's what we're talking about. So when I showed him the program, I mean, first of all, he was like shocked that I had his password all this time. But he actually, you know, took the program, put it up on the chalkboard, and showed all the other students, and gave me a whole bunch of Ada boys that this was the coolest program he's seen that he's seen. So back when I was in high school, the ethics taught, at least to me and to others, was hacking was a cool thing. You know, there were no laws against it, and that's kind of how I started on my path into this hacking endeavors.
+That's what we're talking about. So when I showed him the program, I mean, first of all, he was like shocked that I had his password all this time. But he actually, you know, took the program, put it up on the chalkboard, and showed all the other students, and gave me a whole bunch of attaboys that this was the coolest program he's seen that he's seen. So back when I was in high school, the ethics taught, at least to me and to others, was hacking was a cool thing. You know, there were no laws against it, and that's kind of how I started on my path into this hacking endeavors.
 
 [00:29:06] Art Bell:  
 So you were bad the adolescent bone.
@@ -503,13 +503,19 @@ Right.
 He goes, "Have you ever been outside the country?" I go, "No." "Have you ever had a passport?" "No." And we go into court, and the federal prosecutor starts telling this judge, "Not only do we have to hold Mister Mitnick without a without bond because he's such a danger to the community, we have to make sure he can't get access to a telephone." And then he goes on to say, if Mister Mitnick gets access to a telephone, even a payphone in custody, he could dial up to the modem at NORAD, and he could whistle into the modem and communicate with the modem and instruct it to pass the launch codes to the ICBMs and start a nuclear war.
 
 [00:35:38] Art Bell:  
-And you're telling me this judge?
+And you're telling me this judge-
 
-[00:35:40] Kevin Mitnick:  
-I started laughing. This judge or something? This judge
+[00:35:38] Kevin Mitnick:  
+When this guy said it, I started laughing.
 
-[00:35:43] Art Bell:  
-Bought it.
+[00:35:41] Art Bell:  
+This judge-
+
+[00:35:41] Kevin Mitnick:  
+Which I never heard of something so-
+
+[00:35:42] Art Bell:  
+This judge bought it?
 
 [00:35:45] Kevin Mitnick:  
 The judge bought it, or the judge maybe didn't buy it, but just figured
@@ -1952,10 +1958,10 @@ Art. Hi, Kevin. A couple of areas of interest. One is with the shift from analog
 Now there is that.
 
 [01:56:57] Caller 4:  
-So anyway, but the digital versus analog and phone freaking, and also how the smart TV snoop on us.
+So anyway, but the digital versus analog and phone phreaking, and also how the smart TVs snoop on us.
 
 [01:57:04] Kevin Mitnick:  
-All right, well, let's start with the phone freaking stuff. Well, you know, back in the day when we're dealing with analog, we could use you know multi freak, you know multi frequency tones because it was you know in band signaling per se, and you know monkey with the phone network. Today, that's all changed. Now it's out of band signaling. In fact, nowadays anyone could go to the Apple App Store and download a BlueBox app, which would have been a felony to have back in the you know probably the '80s or the '90s. As far as the smart TV stuff, you know that's definitely concerning from a privacy perspective. There's already been you know hacks that I heard about you know people that have you know the built webcam on their television about being able to enable that webcam and get access, obviously, to you know spy on somebody if they're on the same local network as the TV is on. But also, a lot of you know this new technology, this new emerging technology, actually allows you to wake it up by speaking to it, like some of the you know gaming systems. You could actually talk to it, and it will wake up when you know when you talk. And then you have to wonder, like, what where is that where is that? What you are saying that audio where is that being sent? Is it being sent to Microsoft? Does Microsoft basically store that information you know somewhere, even though you know even though you are not actually commanding the actual device, but you have some device in your home, that's actually intercepting your audio and passing it to some third party. That's kind of scary.
+All right, well, let's start with the phone phreaking stuff. Well, you know, back in the day when we're dealing with analog, we could use you know multi freak, you know multi frequency tones because it was you know in band signaling per se, and you know monkey with the phone network. Today, that's all changed. Now it's out of band signaling. In fact, nowadays anyone could go to the Apple App Store and download a BlueBox app, which would have been a felony to have back in the you know probably the '80s or the '90s. As far as the smart TV stuff, you know that's definitely concerning from a privacy perspective. There's already been you know hacks that I heard about you know people that have you know the built webcam on their television about being able to enable that webcam and get access, obviously, to you know spy on somebody if they're on the same local network as the TV is on. But also, a lot of you know this new technology, this new emerging technology, actually allows you to wake it up by speaking to it, like some of the you know gaming systems. You could actually talk to it, and it will wake up when you know when you talk. And then you have to wonder, like, what where is that where is that? What you are saying that audio where is that being sent? Is it being sent to Microsoft? Does Microsoft basically store that information you know somewhere, even though you know even though you are not actually commanding the actual device, but you have some device in your home, that's actually intercepting your audio and passing it to some third party. That's kind of scary.
 
 [01:58:35] Caller 4:  
 Well, I'm in trouble now because I've been talking back to my TV for years, so I better watch out.
@@ -1997,7 +2003,25 @@ You bet.
 Two quick questions. One is, I keep my passwords in a file, and I cut and paste them in instead of typing them in. Will that help with keyloggers?
 
 [02:00:43] Kevin Mitnick:  
-Well, I mean, if some attacker has a keylogger on your system, they've obviously could do much more than just simply keylogging. So they could probably just open up the file. I think it's a bad idea to simply have an Excel spreadsheet or a text file and cut and paste. Okay. And the key. Let me finish. The other issue is I think it's much better rather than you choosing your own passwords that you use a password manager. You know, there's free ones like KeePass and Password Safe, for example. And that way you randomly generate passwords for all the different you know sites that you're visiting, for example, and then you protect that with a master password. But again, if there's malware that ends up on your machine, the attacker could steal the database, keylog your master password, and it's game over. If you're, you know, if you're, yeah. So, so there you go.
+Well, I mean, if some attacker has a keylogger on your system, they've obviously could do much more than just simply keylogging.
+
+[02:00:51] Caller 5 (Mike):  
+Okay.
+
+[02:00:51] Kevin Mitnick:  
+So they could probably just open up the file. I think it's a bad idea
+
+[02:00:55] Caller 5 (Mike):  
+Okay.
+
+[02:00:55] Kevin Mitnick:  
+To simply have an Excel spreadsheet or a text file and cut and paste.
+
+[02:01:00] Caller 5 (Mike):  
+Okay.
+
+[02:01:00] Kevin Mitnick:  
+And the key- wait, let me finish. The other issue is I think it's much better rather than you choosing your own passwords that you use a password manager. You know, there's free ones like KeePass and Password Safe, for example. And that way you randomly generate passwords for all the different you know sites that you're visiting, for example, and then you protect that with a master password. But again, if there's malware that ends up on your machine, the attacker could steal the database, keylog your master password, and it's game over. If you're, you know, if you're, yeah. So, so there you go.
 
 [02:01:37] Caller 5 (Mike):  
 Well, thank you. The second question is: Has anybody, either maliciously or trying to impress you, tried to hack you or your company?
@@ -2285,13 +2309,28 @@ All right, to the phones and Clearwater, Florida, probably.
 My name is Stan, and I'm interested in knowing if he could tell me if Snort is effective in deterring any type of infection, or what would he recommend?
 
 [02:18:11] Kevin Mitnick:  
-Well, Snort is good for you know. Basically, Snort is like an intrusion detection system. You know, it's essentially free, I believe, open source, and it basically is a signature based system. So, basically, if you're running Snort on a network, you could detect when a when any of the signatures that are currently being used are triggered as some sort of attack. But that's not going to really problem. What
+Well, Snort is good for you know. Basically, Snort is like an intrusion detection system. You know, it's essentially free, I believe, open source, and it basically is a signature based system. So, basically, if you're running Snort on a network, you could detect when a when any of the signatures that are currently being used are triggered as some sort of attack.
+
+[02:18:35] Caller 10 (Stan):  
+One problem-
+
+[02:18:36] Kevin Mitnick:  
+But that's not going to really-
+
+[02:18:37] Caller 10 (Stan):  
+One problem-
+
+[02:18:38] Kevin Mitnick:  
+What?
 
 [02:18:40] Caller 10 (Stan):  
-One problem is that I've tried to get information from all type of sources, and say, for instance, like Geek Squad tells me that you have to go out and try to find the tech, and you're not going to be able to do that. They tell me, who would I be able to find? What are you trying to do? What are you trying to accomplish? All right,
+One problem is that I've tried to get information from all type of sources, and say, for instance, like Geek Squad tells me that you have to go out and try to find the tech, and you're not going to be able to do that, they tell me. Who would I be able to find?
+
+[02:18:55] Kevin Mitnick:  
+What are you trying to do? What are you trying to accomplish?
 
 [02:18:58] Art Bell:  
-What are you trying to do, caller?
+All right, what are you trying to do, caller?
 
 [02:19:01] Caller 10 (Stan):  
 Properly install the software so I could use it.
@@ -2312,7 +2351,13 @@ Either that, or get a razor blade, lay it out. Use a $100 bill.
 Yeah, it's kind of a complex question for this type of question.
 
 [02:19:36] Art Bell:  
-Yeah, it obviously is. Yes. Hello there on the phone. You're on with Kevin. Hello. Hello. Yes, there you are.
+Yeah, it obviously is. Yes. Hello there on the phone. You're on with Kevin. Hello?
+
+[02:19:48] Caller 11:  
+Hello?
+
+[02:19:48] Art Bell:  
+Go- yes, there you are.
 
 [02:19:50] Caller 11:  
 Yes, Mister Bell, Mister Mitnick. I was just curious if you were familiar with any of James Bamford's work, particularly the Shadow Factory. Now they have their. At least they used to have their yearly trade show at Crystal City by Fort Meade.

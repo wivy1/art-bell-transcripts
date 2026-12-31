@@ -1987,16 +1987,22 @@ Right.
 Both of those were recorded about the same way. They were just kind of left there. And what's interesting is both of those recorded about the time that that refrigeration unit kicked on.
 
 [01:47:23] Art Bell:  
-Yeah, I'm telling you, buddy, a good filter will take that right out, and all you'll be left with is the voice. So that's
+Yeah, I'm telling you, buddy, a good filter will take that right out, and all you'll be left with is the voice. So that's-
 
 [01:47:33] Barbara McBeath:  
-Advantage of that big mic is that you can't carry it around with you.
+Disadvantage of that big mic is that you can't carry it around with you.
 
 [01:47:37] Art Bell:  
-Yep, really, it's that big.
+Yep. Really? It's that big?
 
 [01:47:39] Brendan Cook:  
-Oh, it's a fairly good size, and then you add the mixer into it, and having to be connect to a hard drive to record the sound. It's
+Oh, it's a-
+
+[01:47:40] Barbara McBeath:  
+It's a good size.
+
+[01:47:40] Brendan Cook:  
+Fairly good size, and then you add the mixer into it, and having to be connect to a hard drive to record the sound. It's
 
 [01:47:47] Art Bell:  
 Right.

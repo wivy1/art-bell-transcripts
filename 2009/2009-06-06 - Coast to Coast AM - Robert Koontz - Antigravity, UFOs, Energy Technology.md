@@ -766,10 +766,10 @@ I don't think the knuckleheads listen to you.
 Oh, don't be! I think perhaps I think some are, and if you were to instruct them on how to proceed experimentally to prove what you're talking about, how what do you say to them?
 
 [01:53:56] Robert Koontz:  
-Okay, I would first say we don't need to do the experiment, and in the first instance, just tell me what happens to two photons. Just think about two canceling photons and try to explain that without gauge transformations, and you'll find that you can't. As far as I know, and maybe I'm wrong. Art, listen, I make mistakes all the time. I've made every mistake that can be made in physics. That's how I learned. I after I made all the, you know, not exactly, but anyhow, you know, I make mistakes. I'm willing to. If I'm wrong, Art, I'll come on and I'll tell you. I'll write you an email. I'll let you know. But I don't think I am. I'm pretty sure I'm right. And so
+Okay, I would first say we don't need to do the experiment, and in the first instance, just tell me what happens to two photons. Just think about two canceling photons and try to explain that without gauge transformations, and you'll find that you can't. As far as I know, and maybe I'm wrong. Art, listen, I make mistakes all the time. I've made every mistake that can be made in physics. That's how I learned. I after I made all the, you know, not exactly, but anyhow, you know, I make mistakes. I'm willing to. If I'm wrong, Art, I'll come on and I'll tell you. I'll write you an email. I'll let you know. But I don't think I am. I'm pretty sure I'm right. And so-
 
 [01:54:36] Art Bell:  
-I'm just asking how we prove you're right.
+No, I'm just asking how we prove you're right.
 
 [01:54:38] Robert Koontz:  
 Well, you do an experiment where there are gauge where you can engineer gauge transformations, and you look at what happens. And what happens is basically in these kinds of experiments is you generate energy. Now, actually, let me just be quite clear about this, Art.

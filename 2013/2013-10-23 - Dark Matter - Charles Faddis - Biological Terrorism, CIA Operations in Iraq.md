@@ -311,10 +311,16 @@ It's a cold game. In other words, those not control.
 Yeah, those who would say they're doing it because they believe in American democracy spreading around the world. You'd rather have somebody asking for a grant.
 
 [00:52:06] Charles Faddis:  
-You know what? I don't want to run a guy who's only all about money because if he's all about money and that's all there is, then I know that sooner or later somebody's going to show up with more, or he's just going to decide to double his cash by talking to me and somebody else. But so he needs to have some other motivations and some other reasons. But at the end of the day, if he's being paid, that's a hook.
+You know what? I don't want to run a guy who's only all about money because if he's all about money and that's all there is, then I know that sooner or later somebody's going to show up with more, or he's just going to decide to double his cash by talking to me and somebody else. But so he needs to have some other motivations and some other reasons. But at the end of the day, if he's being paid, that's a hook. To be cold-
 
 [00:52:30] Art Bell:  
-So if you're sure it is, yep, yep. If you're trying, if you're in the process of recruiting somebody, I imagine there's a very careful mental vetting that you do of this person before you decide to proceed, huh?
+So if you're-
+
+[00:52:31] Charles Faddis:  
+To be cold about it.
+
+[00:52:31] Art Bell:  
+Oh, sure it is. Yep, yep. If you're trying, if you're in the process of recruiting somebody, I imagine there's a very careful mental vetting that you do of this person before you decide to proceed, huh?
 
 [00:52:47] Charles Faddis:  
 Yeah, the you know if you're really recruiting a guy, if you're really recruiting a guy, in other words, we're not just talking about a guy that you speak to one time who shows up and tells you whatever fantastic story. If we're really talking about a guy that's going to be a source, that is a that's a whole game of mind melding with someone, and it's the same dance that's been done for centuries in this business. By the way, none of this is new. You know, the spy masters for Queen Elizabeth in the 1500s were doing the same thing. You're climbing into this guy's head. You're figuring out what buttons to push. You're figuring out what motivates him, what his vulnerabilities are, and then you're figuring out how to push those buttons and then you and exercise control him, manipulate him. And I know that sounds very cold, but it is a cold business. That's how it works.

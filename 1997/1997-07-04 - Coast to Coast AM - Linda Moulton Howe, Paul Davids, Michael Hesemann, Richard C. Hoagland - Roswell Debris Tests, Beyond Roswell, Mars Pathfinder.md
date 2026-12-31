@@ -524,7 +524,13 @@ Yes.
 So, if you know the possibility and the probability to have a young girl with a genetic disorder and the second genetic disorder polydactylyism and being the unique case in history before the English case, I mean, this probability is so extremely low. But even the probability that extraterrestrials came here and crashed is much, much, much higher. Especially under the circumstances, I mean, we have a film of a professional performed autopsy. So definitely, this would really be a young girl with a genetic disorder. It would be in the medical literature. It is not. No one could verify.
 
 [01:02:46] Art Bell:  
-Okay, you are in Roswell, so you can clearly see the UFO mania going on in the United States here right now. What is the difference between what's going on here and in Europe with the Santilli film coming out in Europe? Did it get a lot of publicity? Was it a big deal or not?
+Okay, you are in Roswell, so you can clearly see the UFO mania going on in the United States here right now.
+
+[01:02:57] Michael Hesemann:  
+Definitely.
+
+[01:02:58] Art Bell:  
+What is the difference between what's going on here and in Europe with the Santilli film coming out in Europe? Did it get a lot of publicity? Was it a big deal or not?
 
 [01:03:10] Michael Hesemann:  
 Oh, definitely, it was a very big deal. It was on major television stations all over the continent. Italian television did a very, very good and careful job.

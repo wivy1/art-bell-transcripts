@@ -1264,7 +1264,7 @@ The B-2 bombers on alert right now in Guam.
 In fact, I think the North Koreans scream bloody murder about the B-2s going out there.
 
 [01:28:11] Dale Brown:  
-We have supposedly they're only loaded with conventional weapons, but the
+We have supposedly they're only loaded with conventional weapons, but the B-2, the-
 
 [01:28:18] Art Bell:  
 Do you believe that?

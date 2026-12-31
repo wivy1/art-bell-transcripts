@@ -2138,10 +2138,10 @@ He did.
 Yeah, you know, it's the Great Seal of America. You know, the pyramid on the dollar bill
 
 [01:36:28] Art Bell:  
-With the eyeball, right?
+With the eyeball.
 
 [01:36:30] Caller 16 (John):  
-And then a lot of different people started visiting me, like really, really unusual people, come in and just kind of fill me in on strange things, and I never see them again.
+Right, and then a lot of different people started visiting me, like really, really unusual people, come in and just kind of fill me in on strange things, and I never see them again.
 
 [01:36:39] Art Bell:  
 Well, these are the risks you take when you wear a pyramid hat for how many years?
@@ -2417,10 +2417,10 @@ Well, once I was in a pub in London, and there was a glass in front of me with r
 Yeah.
 
 [01:47:50] Caller 19 (Di):  
-And nobody was touching the glass, and but my energy was on the glass, and suddenly it just exploded. And
+And nobody was touching the glass, and but my energy was on the glass, and suddenly it just exploded. And people-
 
 [01:47:58] Art Bell:  
-Your name isn't. You're not Carrie, are you?
+Your name isn't- You're not Carrie, are you?
 
 [01:48:00] Caller 19 (Di):  
 No, I'm Di.
@@ -2429,7 +2429,13 @@ No, I'm Di.
 Di.
 
 [01:48:02] Caller 19 (Di):  
-And there was a Diane. There was this table next to me, and they went, "How did you do that?" And I don't know, but and for a year, everything that my now ex-fiancee had given me was breaking, and these weird kind of things. I mean, that
+And there was a Diane. There was this table next to me, and they went, "How did you do that?" And-
+
+[01:48:07] Art Bell:  
+Uh-huh.
+
+[01:48:07] Caller 19 (Di):  
+I don't know, but- And for a year, everything that my now ex-fiancee had given me was breaking, and these weird kind of things. I mean, that
 
 [01:48:15] Art Bell:  
 Actually that didn't break up your relationship, did it?

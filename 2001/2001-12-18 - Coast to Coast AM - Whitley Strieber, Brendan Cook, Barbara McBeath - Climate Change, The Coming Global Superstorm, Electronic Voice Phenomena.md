@@ -423,7 +423,7 @@ Rogue wave, a la The Poseidon Adventure.
 Sure.
 
 [00:32:41] Whitley Strieber:  
-I mean, and the cruise line successfully covered the whole thing up. The story was not; it didn't make the news, and they claim that there was no damage and nobody was hurt. But one of the passengers claims that he saw bodies in the water. According to Der Spiegel, which is a pretty ripid, the Time Magazine of Germany.
+I mean, and the cruise line successfully covered the whole thing up. The story was not; it didn't make the news, and they claim that there was no damage and nobody was hurt. But one of the passengers claims that he saw bodies in the water. So, according to Der Spiegel, which is a pretty rip- it's the Time Magazine of Germany.
 
 [00:33:05] Art Bell:  
 Wow, I wonder how they kept this story of that magnitude under wraps. I mean, I can understand that a cruise company wouldn't reach out to publicize something like that.
@@ -2433,7 +2433,7 @@ Okay.
 Must be kind of weird cruising through the night in a truck, listening to this.
 
 [02:34:08] Caller 5 (Don):  
-Oh, it's terrific. I love it. I was up there in Wyoming just deeping it up, you know. Okay. My question is, okay, I go back east a lot, up into Massachusetts, and I ran into some just some ancient cemeteries up there, in the middle of nowhere, very quiet, weeds growing up, stones kind of half tipped over and stuff. Have you ever done an investigation like in a place like that, before?
+Oh, it's terrific. I love it. I was up there in Wyoming just eating it up, you know. Okay. My question is, okay, I go back east a lot, up into Massachusetts, and I ran into some just some ancient cemeteries up there, in the middle of nowhere, very quiet, weeds growing up, stones kind of half tipped over and stuff. Have you ever done an investigation like in a place like that, before?
 
 [02:34:32] Barbara McBeath:  
 Yes, we have, and we've recorded voices in those locations.

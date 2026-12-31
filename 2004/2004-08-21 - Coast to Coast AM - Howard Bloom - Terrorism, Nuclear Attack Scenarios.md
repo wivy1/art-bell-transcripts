@@ -506,10 +506,22 @@ Okay.
 Are you suggesting that Michael started by acting strangely for publicity or image reasons, and then slipped from acting strangely into that being his reality?
 
 [00:56:16] Howard Bloom:  
-Art. That is exactly what I'm saying. And but Michael slipped into the hands of some of the smartest people in the entertainment business. However, those people are smart at doing things to increase their own power and their own profits, and they do not care who they hurt or how. And I believe that they have been manipulating Michael. This is a belief. This is a suspicion based on six months of researching within the Michael Jackson camp to try to find out why things were going so terribly wrong. And I think Michael's been in the hands of those people ever since then. And I think that every tendency that he has that did begin as an attempt to keep his public astonished has been used against him. He's been isolated and manipulated in so many ways. Even let's get down to the charges against him. You know, I mentioned when I was talking to Lisa, and I think she probably mentioned to you a Billy Joel situation that relates to Michael Jackson. Why would Michael Jackson be heaped with so many lawsuits that have to do?
+Art. That is exactly what I'm saying. And but Michael slipped into the hands of some of the smartest people in the entertainment business. However, those people are smart at doing things to increase their own power and their own profits, and they do not care who they hurt or how. And I believe that they have been manipulating Michael. This is a belief. This is a suspicion based on six months of researching within the Michael Jackson camp to try to find out why things were going so terribly wrong. And I think Michael's been in the hands of those people ever since then. And I think that every tendency that he has that did begin as an attempt to keep his public astonished has been used against him. He's been isolated and manipulated in so many ways. Even let's get down to the charges against him. You know, I mentioned when I was talking to Lisa, and I think she probably mentioned to you a Billy Joel situation that relates to Michael Jackson. Why would Michael Jackson be heaped with so many lawsuits that have to do with his-
 
 [00:57:25] Art Bell:  
-You know, yeah. Listen, I first of all, we probably oughtn't talk about this. I mean, it's a court case ongoing, so that's something I'd probably rather avoid. But I am interested in his behavior. Really interested in his behavior, and you really think that's the answer? That he- it was sort of an image, crazy image, kind of thing. I'm told that if people are telling a lie, it's not a direct analogy, but after a while, they finally believe that lie themselves. They believe it to be true. They've told it so many times, they believe it to be true. And you think this weird acting slipped from something for the audience to becoming the reality for Michael. That's an incredible story in itself.
+You know, yeah. Listen, I first of all, we probably oughtn't talk about this. I mean, it's-
+
+[00:57:30] Howard Bloom:  
+Okay.
+
+[00:57:30] Art Bell:  
+It's a court case ongoing, so-
+
+[00:57:34] Howard Bloom:  
+Okay.
+
+[00:57:34] Art Bell:  
+That's something I'd probably rather avoid. But I am interested in his behavior. Really interested in his behavior, and you really think that's the answer? That he- it was sort of an image, crazy image, kind of thing. I'm told that if people are telling a lie, it's not a direct analogy, but after a while, they finally believe that lie themselves. They believe it to be true. They've told it so many times, they believe it to be true. And you think this weird acting slipped from something for the audience to becoming the reality for Michael. That's an incredible story in itself.
 
 [00:58:09] Howard Bloom:  
 Well, in a strange way, yes. I think that in all probability, I don't know what's going on with Michael's face, and it horrifies me when I see what's happened to Michael's face since the days when I knew him. But I do know that there are people around him who are encouraging him. People who work the way that the people around him work, usually try to get their stars hooked on drugs, and very, very isolated from reality. And they isolate them from reality by surrounding them. They say, "Look, your accountant, the guy that you've trusted for the last 20 years, he was good enough for you when you were a star. That now you're a megastar. Now you need a megastar accountant." And they put an accountant in place.
@@ -1220,7 +1232,13 @@ It's it is that big a mystery, and there's a very good reason. In military terms
 Yes,
 
 [01:55:08] Howard Bloom:  
-Surprise means absolutely befuddling the perceptions of your enemy. If one of the things that Julius Caesar would have told you is, if you are small, look big, and if you are big, look small. Always keep them confused. It is impossible to tell how many members and potential members there are of a group that operates in two ways. First of all, it filters through the cities of the West. It thrives in the cities of the West. After all, it lives off Western technology. Without the Internet, there would be no Al Qaeda. Al Qaeda literally means the equivalent of a computer database. Without what's called steganographic coding on computer screens, there would be no Al Qaeda. Without websites, there would be no Al Qaeda. I call Al Qaeda the world's first parallel distributed conspiracy, which means you don't even need coordination in Al Qaeda. The information is given out so publicly that a lot of groups operating totally independently can work toward the same end because they all share the same goals. Take a look, for example, at one of our areas of vulnerability, and that is our sonar. When I talk to my friends in government, and they get hushed by the people above them, the people above them say, "Oh, we know all about those subs. Oh, we have all kinds of means of keeping track of those subs." Well, that's not what the Navy says on its website about our sonar.
+Surprise means absolutely befuddling the perceptions of your enemy. If one of the things that Julius Caesar would have told you is, if you are small, look big, and if you are big, look small. Always keep them confused. It is impossible to tell how many members and potential members there are of a group that operates in two ways. First of all, it filters through the cities of the West. It thrives in the cities of the West. After all, it lives off Western technology. Without the Internet, there would be no Al Qaeda. Al Qaeda literally means the equivalent of a computer database.
+
+[01:55:48] Art Bell:  
+Huh.
+
+[01:55:49] Howard Bloom:  
+Without what's called stenographic coding on computer screens, there would be no Al Qaeda. Without websites, there would be no Al Qaeda. I call Al Qaeda the world's first parallel distributed conspiracy, which means you don't even need coordination in Al Qaeda. The information is given out so publicly that a lot of groups operating totally independently can work toward the same end because they all share the same goals. Take a look, for example, at one of our areas of vulnerability, and that is our sonar. When I talk to my friends in government, and they get hushed by the people above them, the people above them say, "Oh, we know all about those subs. Oh, we have all kinds of means of keeping track of those subs." Well, that's not what the Navy says on its website about our sonar.
 
 [01:56:38] Art Bell:  
 Right.

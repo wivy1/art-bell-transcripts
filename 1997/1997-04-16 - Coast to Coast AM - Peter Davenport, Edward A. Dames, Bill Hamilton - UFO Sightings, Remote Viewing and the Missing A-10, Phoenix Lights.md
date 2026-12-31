@@ -305,7 +305,13 @@ and south from Alaska.
 Yes.
 
 [00:35:23] Art Bell:  
-You're correct. Peter and I both noticed it, but we have not referenced it because, do you agree, caller, that the optical photograph, though in a slightly different scale shows the same object that is pictured in the infrared photograph?
+You're correct. Peter and I both noticed it, but we have not referenced it because, do you agree, caller, that the optical photograph, though in a slightly different scale
+
+[00:35:35] Caller 2:  
+Uh-huh.
+
+[00:35:35] Art Bell:  
+Shows the same object that is pictured in the infrared photograph?
 
 [00:35:40] Caller 2:  
 Yes.
@@ -313,8 +319,11 @@ Yes.
 [00:35:41] Art Bell:  
 Same location, roughly.
 
+[00:35:42] Caller 2:  
+Yeah.
+
 [00:35:42] Peter Davenport:  
-Yes.
+Yeah.
 
 [00:35:43] Caller 2:  
 Same location.
@@ -942,6 +951,9 @@ Where are you located, please, sir?
 
 [01:13:22] Caller 12:  
 I do not want to divulge that information, but I'm heading out west within the hour.
+
+[01:13:29] Peter Davenport:  
+Uh-huh.
 
 [01:13:29] Art Bell:  
 Can you tell us what kind of alert status?
@@ -1861,16 +1873,16 @@ Going on the subject of these sightings.
 Yes, sir.
 
 [02:08:05] Caller 18:  
-It doesn't seem like anybody's mentioned the fact that back last month that you asked everybody to join together.
+It doesn't seem like anybody's mentioned the fact that back last month that you asked everybody to join together. Remember?
 
-[02:08:15] Art Bell:  
-Remember? That's right, I do. That's a fine. Lay it on me.
+[02:08:16] Art Bell:  
+That's right, I do. That's a fine- Lay it on me.
 
-[02:08:19] Caller 18:  
-And careful.
+[02:08:20] Caller 18:  
+And, uh-
 
 [02:08:21] Art Bell:  
-Should this come under the category of be careful what you wish for?
+Careful- Should this come under the category of be careful what you wish for?
 
 [02:08:25] Caller 18:  
 Well, I guess you're right there. Now this could be, or it could not be, or it might have been something coming anyway. But

@@ -431,7 +431,7 @@ And perhaps again, the best analogy that I can use is that of a roller coaster. 
 Which group are you in?
 
 [00:50:34] Robert Morning Sky:  
-I'm going to throw my arms up. I'm going to paddle out, and I'm going to dance. I am not predicting the end of the world. I am not a doom theorist. I believe that the world as we know it will change. Yes, there are going to be some very interesting things that are going to occur. Perhaps the most dramatic is that the light switch is going to get turned off, and no one's going to be able to turn it back on. The question is, can an individual survive Without electricity, and that's a very, very real question that we have to answer. The world will change.
+I'm going to throw my arms up. I'm going to powwow, and I'm going to dance. I am not predicting the end of the world. I am not a doomsayer. I believe that the world as we know it will change. Yes, there are going to be some very interesting things that are going to occur. Perhaps the most dramatic is that the light switch is going to get turned off, and no one's going to be able to turn it back on. The question is, can an individual survive Without electricity, and that's a very, very real question that we have to answer. The world will change.
 
 [00:51:07] Art Bell:  
 In a way, it's interesting because in a lot of parts of the world they do it every day on a regular basis with no problem. Here in America, when the electricity goes off, just about everything we use to function in life stops.
@@ -999,7 +999,7 @@ Right.
 The other, I think, Robert, is roughly what Zecharia Sitchin refers to as the 12th planet.
 
 [01:36:43] Robert Morning Sky:  
-I am suggesting that again, if the data is accurate, that this figure, this Hale-Bopp comet that is going to be appearing in '97, is very likely the twelfth planet, Nebechu. The Hopi prophecies that I am speaking of are about a figure called Bahana, the Great White Brother, which I think is a very loose translation. But I am suggesting that there will be a brother to Hale-Bopp, which will probably appear roughly seven years after.
+I am suggesting that again, if the data is accurate, that this figure, this Hale-Bopp comet that is going to be appearing in '97, is very likely the twelfth planet, Nibiru. The Hopi prophecies that I am speaking of are about a figure called Bahana, the Great White Brother, which I think is a very loose translation. But I am suggesting that there will be a brother to Hale-Bopp, which will probably appear roughly seven years after.
 
 [01:37:13] Art Bell:  
 Would it be a comet?

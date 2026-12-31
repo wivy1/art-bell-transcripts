@@ -1818,7 +1818,19 @@ You're seeing things. You know, you work 12-hour shifts. The light's playing tri
 Right.
 
 [01:28:24] Caller 19 (Ed):  
-So you know, fast forward a few months, I would see things out of the corner of my eye, trying to forget about it. Go to that early spring, March, Aprilish, and laying in bed again one night watching TV, and I hear a noise in the kitchen. We had just recently got a puppy, so he was in his cage because he was still wasn't housebroken yet, and I hear him moving around, so I'm thinking he's making a mess in there. So I get up to go walk in there. What do I see standing in the kitchen? A 7-foot shadow figure. Yeah, and it looked up at me. He was looking down at the dog. It looked up at me like it was startled that I saw it.
+So you know, fast forward a few months, I would see things out of the corner of my eye, trying to forget about it. Go to that early spring, March, Aprilish, and laying in bed again one night watching TV, and I hear a noise in the kitchen. We had just recently got a puppy, so he was in his cage because he was still wasn't housebroken yet, and I hear him moving around, so I'm thinking he's making a mess in there. So I get up to go walk in there. What do I see standing in the kitchen?
+
+[01:28:55] Art Bell:  
+Oh, no.
+
+[01:28:55] Caller 19 (Ed):  
+A 7-foot shadow figure.
+
+[01:28:58] Art Bell:  
+Yeah.
+
+[01:28:59] Caller 19 (Ed):  
+And it looked up at me. He was looking down at the dog. It looked up at me like it was startled that I saw it.
 
 [01:29:05] Art Bell:  
 I've heard that many times about shadow people. They seem startled that we see them.
@@ -2851,7 +2863,19 @@ It is, and I honestly believe that these things follow certain people. That like
 Is Mike still alive?
 
 [02:11:41] Caller 33 (Millie):  
-I'm not sure. He we're not living in Tucson anymore, and I kind of lost track of him. He got a divorce, and things happened.
+I'm not sure. He- We're not living in Tucson anymore, and-
+
+[02:11:46] Art Bell:  
+Uh-huh.
+
+[02:11:47] Caller 33 (Millie):  
+I kind of lost track of him.
+
+[02:11:48] Art Bell:  
+Well, I-
+
+[02:11:49] Caller 33 (Millie):  
+He got a divorce, and things happened, and-
 
 [02:11:50] Art Bell:  
 Yeah, see, life just

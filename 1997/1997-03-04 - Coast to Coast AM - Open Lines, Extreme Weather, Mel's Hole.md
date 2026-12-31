@@ -33,7 +33,19 @@ It's been a long time since I've been able to talk to you, and I was the one tha
 And remind me that that's a-I should remember, and I vaguely do-but rock-sized. Let's get this straight. Rock-sized.
 
 [00:13:23] Caller 1 (Jim):  
-House-sized. House-sized ice blocks. Ice blocks. Yeah, it was really scary.
+House-sized.
+
+[00:13:24] Art Bell:  
+House-sized.
+
+[00:13:26] Caller 1 (Jim):  
+Ice blocks, if you will.
+
+[00:13:27] Art Bell:  
+Ice blocks. Uh-huh.
+
+[00:13:29] Caller 1 (Jim):  
+Yeah, it was really scary.
 
 [00:13:30] Art Bell:  
 Going to really ruin a lot of days now, for a lot of people. Now, when is this due to occur?

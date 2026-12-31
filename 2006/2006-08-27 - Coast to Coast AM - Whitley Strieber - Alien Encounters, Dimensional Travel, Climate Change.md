@@ -85,7 +85,13 @@ Oh, okay.
 We had spotted a mother-sized UFO. This thing did unbelievable things, bouncing up in the air, defying gravity. I mean, it was incredible, incredible. And what validated the whole thing is that we didn't even know, but there was a police officer that was searching the area. But our eyes were fixed on the sky, and there were people that lived up in this apartment-an elderly couple. They came out and they were looking at it. None of us even knew the police officer was there, and all of a sudden, he popped his head up out of nowhere, and he said, "Hey, what are you folks doing here?" And we all said, "Officer, we're looking at that up there in the sky." He looked up. He got on his walkie-talkie. He said, "Lieutenant, you're not going to believe this, but I'm looking at a UFO, and there's people all around here." And then all of a sudden the street was crowded with police officers and people from all over the place watching this thing for a good 15-minute show.
 
 [00:17:26] Art Bell:  
-All right, do you think that your experience with the UFO is in any way perhaps related to your ability to move into other areas of reality?
+All right, do you think that your experience with the UFO is in any way -
+
+[00:17:31] Caller 1 (Mike):  
+Connected?
+
+[00:17:31] Art Bell:  
+Perhaps related to your ability to move into other areas of reality?
 
 [00:17:37] Caller 1 (Mike):  
 Absolutely. I'll tell you why because I'm also a musician. I'm a former truck driver, and the things that I've seen out there and listening to. I was listening to your show a few years ago, and I guess you had a Hopi Indian prophet.

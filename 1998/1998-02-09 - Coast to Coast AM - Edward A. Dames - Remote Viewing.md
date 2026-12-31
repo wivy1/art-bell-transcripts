@@ -71,7 +71,19 @@ Actually, PSI TECH is working on it now, but we did not have that capability in 
 Actually, I've heard that Saddam Hussein eats more frequently and abundantly during times of stress and possible war, so he looks particularly robust and healthy to freak out his enemies.
 
 [00:11:37] Ed Dames:  
-I don't know, but I haven't heard that. Yeah, he does. I do know that when we tried to nail him as a military team, we were tipping off. Have to be careful about this. We were tipping off certain, let's say, action elements in the field that might want to attack Saddam Hussein's position. Note that I'm not calling this an assassination mission, U.S. does not do that. We're not in the business of assassinating. But were we to want to neutralize him, we'd want to attack his position. I'm mincing my words. One team was involved with tipping off the action elements, and many times, although there was a delay of up to 12 hours before we could get accurate descriptions of Saddam Hussein's position, we did the same thing with Manuel Noriega and Muammar Gaddafi. We could not drop bombs. U.S. could not drop bombs on Hussein because Hussein would often surround himself with small children, as CNN knows, and that made it very difficult, in fact impossible, because of the paradigm that we exist in. We're not a totalitarian dictatorship to take him out in an attack.
+I don't know. That's- I haven't heard that, Art.
+
+[00:11:39] Art Bell:  
+Yeah, he does.
+
+[00:11:40] Ed Dames:  
+I do know that when we tried to nail him as a military team, we were tipping off. Have to be careful about this. We were tipping off certain, let's say, action elements in the field that might want to attack Saddam Hussein's position. Note that I'm not calling this an assassination mission.
+
+[00:12:01] Art Bell:  
+Hmm.
+
+[00:12:01] Ed Dames:  
+U.S. does not do that. We're not in the business of assassinating. But were we to want to neutralize him, we'd want to attack his position. I'm mincing my words. One team was involved with tipping off the action elements, and many times, although there was a delay of up to 12 hours before we could get accurate descriptions of Saddam Hussein's position, we did the same thing with Manuel Noriega and Muammar Gaddafi. We could not drop bombs. U.S. could not drop bombs on Hussein because Hussein would often surround himself with small children, as CNN knows, and that made it very difficult, in fact impossible, because of the paradigm that we exist in. We're not a totalitarian dictatorship to take him out in an attack.
 
 [00:12:53] Art Bell:  
 Well, I know recently, with the saber rattling we've been doing of recent days, there has been talk of going after Saddam personally-a kind of veiled, careful talk of going after Saddam. So, would you expect in another attack that we would make every attempt to put something into one bunker where he might be?
@@ -1523,7 +1535,13 @@ If we were remote viewing, let's say one of the photos on your website of an imp
 Makes sense, Ed. If there are multiple dimensions, as we seem to be on the verge of proving, how can you be sure that what you remote view is in fact occurring in the dimension that we seem to be in now? I know it's a complicated issue, but I would enjoy an explanation. That's from Kevin in San Diego.
 
 [02:23:24] Ed Dames:  
-I don't have an explanation. The only statement I can make is that this tool was developed had its genesis as a military intelligence collection tool, and that's what it supported. It supported we're material guys, and they it supported the material physical world operations in the material physical world. How I relate to that world and other aspects of myself as I exist in other transdimensional states or transpsychological states, I'm not generally concerned about. Maybe I will be when my physical body is dead. Sure, I will be, but at this juncture, I'm just concerned with the physical, material world. And this tool, technical remote viewing, supports knowledge collection and working in that material world very effectively. That's all I can say about it.
+I don't have an explanation. The only statement I can make is that this tool was developed had its genesis as a military intelligence collection tool, and that's what it supported. It supported we're material guys, and they it supported the material physical world operations in the material physical world. How I relate to that world and other aspects of myself as I exist in other transdimensional states or transpsychological states-
+
+[02:23:56] Art Bell:  
+Right.
+
+[02:23:57] Ed Dames:  
+I'm not generally concerned about. Maybe I will be when my physical body is dead. Sure, I will be, but at this juncture, I'm just concerned with the physical, material world. And this tool, technical remote viewing, supports knowledge collection and working in that material world very effectively. That's all I can say about it.
 
 [02:24:21] Art Bell:  
 All right, first-time caller line, you're on the air with Major Ed Dames. Hello.

@@ -419,7 +419,13 @@ In the standard model, remember the one that NASA is claiming is real, You have 
 Richard, of course they would. Richard, we know.
 
 [00:15:22] Richard C. Hoagland:  
-So how do we get a warm Mars with a fluffy atmosphere and rain and liquid water, which all the evidence from Malin's camera has been showing us? Richard Gullies.
+So how do we get a warm Mars with a fluffy atmosphere and rain and liquid water, which all the evidence from Malin's camera has been showing us?
+
+[00:15:31] Art Bell:  
+Richard.
+
+[00:15:31] Richard C. Hoagland:  
+Remember the big gullies?
 
 [00:15:32] Art Bell:  
 Richard, two months ago there was this big story saying Mars was melting.
@@ -427,14 +433,17 @@ Richard, two months ago there was this big story saying Mars was melting.
 [00:15:36] Richard C. Hoagland:  
 Yes.
 
-[00:15:37] Richard C. Hoagland:  
+[00:15:37] Art Bell:  
+Well-
+
+[00:15:38] Richard C. Hoagland:  
 How can it melt even now?
 
 [00:15:41] Art Bell:  
-Well, if it does now, there are some pretty serious implications. I was going to say the property
+Well, if it does now, there are some pretty serious implications, considering the amount of water.
 
-[00:15:46] Richard C. Hoagland:  
-Will become a premium.
+[00:15:45] Richard C. Hoagland:  
+I was going to say beachfront property will become at a premium.
 
 [00:15:47] Art Bell:  
 Well, exactly, exactly. So, I mean, was that story accurate?
@@ -683,7 +692,13 @@ Yes,
 If we came from a Martian ecosphere or biosphere,
 
 [00:25:55] Art Bell:  
-I mean, they're worried about digging up flu virus from the 1918 or whatever, right? Right. So
+I mean, they're worried about digging up flu virus from the 1918 or whatever, right?
+
+[00:26:00] Richard C. Hoagland:  
+Right.
+
+[00:26:01] Art Bell:  
+So-
 
 [00:26:01] Richard C. Hoagland:  
 Which we know kill people.
@@ -1343,7 +1358,13 @@ And all right, you've got two engines. If one of those engines would fail, what 
 Yeah, the whole idea is to have the system designed for redundancy, so that it could operate on one engine. So I try to have some built-in redundancy there. It does increase the weight.
 
 [01:02:48] Art Bell:  
-So in other words, one yeah, but one engine would be enough to get you and both engines
+So in other words, one yeah, but one engine would be enough to get you-
+
+[01:02:53] James Cox:  
+Yeah.
+
+[01:02:54] Art Bell:  
+And both engines-
 
 [01:02:55] James Cox:  
 Descent. It would give you a slow enough descent that you wouldn't crash land.
@@ -1817,15 +1838,21 @@ I mean, there are people. Obviously, it sounds like you have limited resources, 
 So I would encourage people and will support people to do research on this, and in particular, the key thing to study is the oscillator, the physics of the oscillator, because we need to chip away at the physics mindset that says that the oscillator cannot move its center of gravity, and the whole key successful operation of this machine was a discovery about how this oscillator behaves. These unbalanced rotor rotors actually break corollary four. It's actually corollary four to Newton's third law, and corollary four says that no system of bodies can, by any interactions of their own parts, alter the state of motion of their center of gravity. So this it doesn't violate the third law of action and reaction. The oscillator still produces a backward and forward opposite and equal forces, but it does this with a time lag. In other words, the forces are not simultaneous. The action and reaction forces are not simultaneous. There's a time lag between them.
 
 [01:25:38] Art Bell:  
-Right, I've got.
+Right, I've got that.
 
 [01:25:39] James Cox:  
-And there's a trick. There's a trick or secret in how you design this oscillator to get this time lag. And it's basically called the Coriolis force. The Coriolis force is the force that you experience on a merry-go-round. Let's say you go on a merry-go-round, which is this toy that the children play with. It's a centrifuge.
+And there's a trick. There's a trick or secret in how you design this oscillator to get this time lag. And it's basically called the Coriolis force. The Coriolis force is the force that you experience on a merry-go-round. Let's say you go on a merry-go-round, which is this toy that the children play with.
 
 [01:26:02] Art Bell:  
-That's a centrifuge of its right.
+That's a centrifuge of its-
 
 [01:26:04] James Cox:  
+Right.
+
+[01:26:05] Art Bell:  
+Right.
+
+[01:26:05] James Cox:  
 It's a platform that rotates around. You spin it manually. You push on it, then you jump on it, and you got these handlebars.
 
 [01:26:12] Art Bell:  
@@ -2006,7 +2033,7 @@ Right.
 You can be sure of that.
 
 [01:31:36] James Cox:  
-I certainly need to publish all my research, which would be a lot of work just to do the documentation on it. But because of the enormous potentialities of this technology, right? Everybody has a risk level that they're willing to take to learn something new and break their own mindset about how the universe is. And I think we are now reached a point in this country where the independent researchers who are willing to take risks, many people like myself, hundreds of inventors, beautiful minds we might say, are taking risks to come up with new inventions and technology. And we're reducing the risk so that NASA can start looking at this without fear of their funding being cut off by.
+I certainly need to publish all my research, which would be a lot of work just to do the documentation on it. But because of the enormous potentialities of this technology, right? Everybody has a risk level that they're willing to take to learn something new and break their own mindset about how the universe is. And I think we are now reached a point in this country where the independent researchers who are willing to take risks, many people like myself, hundreds of inventors, beautiful minds we might say, are taking risks to come up with new inventions and technology. And we're reducing the risk so that NASA can start looking at this without fear of their funding being cut off by Congress.
 
 [01:32:32] Art Bell:  
 Gotcha. Hold it right there, James. We will be right back. Jay Cox is my guest. Anti-gravity backpack. That's what he's talking about. That's what he's going to be trying pretty soon. Up on website, you can see it right now.
@@ -3005,10 +3032,10 @@ In what way?
 By being neglected, I am like many inventors that come up with these technologies. We're being neglected. We're falling through the crack, and the government doesn't help. There's no place to help. I know Wayne Green was on here
 
 [02:13:45] Art Bell:  
-Yes, so yes
+Yes, oh yes.
 
 [02:13:46] James Cox:  
-Month ago, and he had a wonderful idea. He says every city ought to have an incubator, and what a great idea it is! And he's a wonderful guy, a wise person.
+A month ago, and he had a wonderful idea. He says every city ought to have an incubator, and what a great idea it is! And he's a wonderful guy, a wise person.
 
 [02:13:57] Art Bell:  
 Yes, he is.

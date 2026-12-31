@@ -1553,6 +1553,9 @@ That's right.
 [01:18:19] Caller 9:  
 What makes us think that this is not some liberal conspiracy to convince people that they shouldn't vote in the upcoming election? Excuse me, because you know, perhaps they see Bob Dole coming and they can't do anything about it.
 
+[01:18:32] Art Bell:  
+Yeah.
+
 [01:18:32] James Collier:  
 Well, did you hear all the other people calling you?
 
@@ -2082,10 +2085,10 @@ Right. Okay. But now here in Broward County,
 Jane Carroll, is your election supervisor.
 
 [01:31:35] Caller 14:  
-Right. Right. Right. Anyway, we also count them, and we're very careful. And we have so many ballots that we have to account for absentee. Well, you use
+Right. Right. Right. Anyway, we also count them, and we're very careful. And we have so many ballots that we have to account for: absentee, void-
 
-[01:31:46] James Collier:  
-Computers there.
+[01:31:45] James Collier:  
+I know, you use computers there.
 
 [01:31:47] Caller 14:  
 However, yeah, right. However, we take them over then, and then they throw them in the computer, and who knows what happens.
@@ -3633,10 +3636,16 @@ Well, I don't know if fair is the right word.
 Okay, how about only only your word of honor?
 
 [02:43:56] Art Bell:  
-My word of honor. Well, all right. So I will put out the word. How do you sneak into a premiere? Legally. Legal, legal. Well, oh, legally.
+My word of honor. Well, all right. So I will put out the word. How do you sneak into a premiere?
+
+[02:44:03] Caller 34:  
+Legally.
+
+[02:44:04] Art Bell:  
+Legal, legal. Well, I- oh, legally.
 
 [02:44:06] Caller 34:  
-Yes, I want to make sure everyone knows I'm there. That way, I won't get any trouble.
+Yes, I want to make sure everyone knows I'm there. That way, I won't get in any trouble.
 
 [02:44:10] Art Bell:  
 Well, what do you do for a living?

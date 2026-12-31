@@ -672,7 +672,13 @@ Comets are enormous balls of ice that travel at huge elliptical orbits around th
 They refreeze. That's right.
 
 [00:55:46] David B. Sereda:  
-So the theory is, and I ran this by Dr. Nuth. I said, could these water balls be droppings from the passing of the recent comet Hale-Bopp? And he said, no, because they've been observing these things constantly since 1985, whether a comet was passing or not. And he disagreed with Lou Frank's water hypothesis based on the fact that water could not survive getting this close to the sun in such small pockets, which, you know -
+So the theory is, and I ran this by Dr. Nuth. I said, could these water balls be droppings from the passing of the recent comet Hale-Bopp?
+
+[00:55:55] Art Bell:  
+Sure, sure.
+
+[00:55:55] David B. Sereda:  
+And he said, no, because they've been observing these things constantly since 1985, whether a comet was passing or not. And he disagreed with Lou Frank's water hypothesis based on the fact that water could not survive getting this close to the sun in such small pockets, which, you know -
 
 [00:56:14] Art Bell:  
 Mm, I don't know if I believe that. I mean, it might, as a - as you - that's pretty good size.
@@ -2242,13 +2248,28 @@ No, who said it was urine?
 No, I'm not saying it was. I'm saying, do you what do you think it was?
 
 [02:39:33] James Oberg:  
-But why did you bring urine up as a well?
+But why did you bring urine up as a mockery?
 
 [02:39:36] David B. Sereda:  
-Because I think in one of your emails to me, I mentioned a urine dump. I do think NASA also said it.
+Well, because I think in one of your emails to me -
 
-[02:39:42] James Oberg:  
-David, you just, David, you can't get anything straight.
+[02:39:38] James Oberg:  
+As a mockery.
+
+[02:39:38] David B. Sereda:  
+I think you mentioned a urine dump.
+
+[02:39:40] Art Bell:  
+I do think NASA also said -
+
+[02:39:40] James Oberg:  
+I never said that, David. You - David, you just -
+
+[02:39:43] Art Bell:  
+Didn't -
+
+[02:39:43] James Oberg:  
+David, you can't get anything straight.
 
 [02:39:44] David B. Sereda:  
 I got emails from you, James. I got about probably 20 or 30 emails from you, somewhere around there. Maybe, maybe two.

@@ -1090,7 +1090,16 @@ Well, what's happening now? I know the King of the South and the King of the Nor
 Well, the reason why I asked your context is that oftentimes when people come to ask me questions, whether it's about Buddhist prophecy or biblical prophecy or others, they come with their own ideas inside themselves, and they, you know, I sometimes need to know what your context is because there's a whole lot of different interpretations of that. For instance, Daniel, which was then later kind of put on steroids by Saint John the Divine in the Book of Revelation, was there's a very strong school of prophecy that says that a lot of what Daniel was talking about was indeed fulfilled by Alexander the Great and the Maccabean rebellion in Israel and other things. Similar, there's a movement in Christianity that also sees that the Book of Revelations is a metaphorical prediction for events that happened up to the sacking of Jerusalem by the Romans, and has nothing to do with our future. One of the most important and powerful evidences of this is Revelation 13, which talks about the number of the beast, where John, who was either the apostle or one of the many Johns in early Christianity, there's still some dispute about that. Basically, wanted people very badly to get this code broken, where he said if you take these, see number before the Arabs made numbers, letters in the alphabet had a numerical value. So if you to get the term 666, or 616, which are the two numbers in the biblical surviving scriptures, the way you can do that in Greek numerics of letters and Hebrew is 666 is Neron Kaisar because it was written in Greek, Book of Revelation. Neron Kaisar is Nero Caesar. That is the name of Nero, and that is the man who's supposed to be on the coin. That is the Antichrist. He is the Emperor of Rome. The 616 version of the Book of Revelation actually looks at the spelled out Neron Caligula. Now Caligula was also damned by a lot of Christian mystics and Jewish mystics because he attempted to build a temple of Jupiter in the holiest of holies in the shrine of the temple in Jerusalem.
 
 [02:26:50] Art Bell:  
-All right, we need to hold it there, and we need to keep these fairly short, John. We have a lot of people trying to get on. Somebody named Hollow Mountain says, "Come on, Art, you're not challenging him on anything." Nonsense. I've challenged him on all kinds of things. Hollow Mountain. I think your name should be Hollow Head. Unless you're willing, unless you're willing to come on here and intellectually defend what you're saying, then don't send me any more messages. I want to hear from you. The number is 855-REAL-UFO. Easy number. You're on the air with John Hogue. Hello. Hello.
+All right, we need to hold it there, and we need to keep these fairly short, John. We have a lot of people trying to get on. Somebody named Hollow Mountain says, "Come on, Art, you're not challenging him on anything." Nonsense. I've challenged him on all kinds of things. Hollow Mountain. I think your name should be Hollow Head. Unless you're willing, unless you're willing to come on here and intellectually defend what you're saying, then don't send me any more messages. I want to hear from you. The number is 855-REAL-UFO. Easy number. You're on the air with John Hogue.
+
+[02:27:24] Caller 6:  
+Hello?
+
+[02:27:25] Art Bell:  
+Hello.
+
+[02:27:26] John Hogue:  
+Hi there.
 
 [02:27:26] Caller 6:  
 Kumusta ka na?
@@ -1104,8 +1113,11 @@ I said, "Kumusta ka na?"
 [02:27:33] Art Bell:  
 Kumusta.
 
-[02:27:35] Caller 6:  
-Fabien. Anyways, my questions. I had two. One was if he thinks maybe Ted Cruz has any chance of maybe becoming a presidential candidate for the 2016s? Man, candidate, yeah.
+[02:27:35] John Hogue:  
+Está bien.
+
+[02:27:38] Caller 6:  
+Anyways, my questions. I had two. One was if he thinks maybe Ted Cruz has any chance of maybe becoming a presidential candidate for the 2016s? Man, candidate, yeah.
 
 [02:27:53] Art Bell:  
 Third party, but a presidential. Maybe of that third party you talked about.

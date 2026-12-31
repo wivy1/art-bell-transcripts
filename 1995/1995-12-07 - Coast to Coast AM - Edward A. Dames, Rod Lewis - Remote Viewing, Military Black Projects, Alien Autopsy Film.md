@@ -488,7 +488,13 @@ That was part and parcel of the breakthrough discovery by made by Ingo Swann, th
 An extremely gifted natural psychic who turned his attention on himself and said, "How am I doing this?" and was able to put together a model for how he himself, as a naturally gifted psychic, was communicating his unconscious to his conscious awareness. When he put together this model, which is a set of protocols, behavioral protocols that I teach and that he taught me, we're able to discriminate to teach ourselves how to distinguish imagination all the time from what we call the signal-that is, the data that's associated with our target.
 
 [00:53:28] Art Bell:  
-So the signal is just sort of a part of the overall noise level.
+So the-
+
+[00:53:29] Edward A. Dames:  
+It's a profound discovery.
+
+[00:53:30] Art Bell:  
+The signal is just sort of a part of the overall noise level.
 
 [00:53:34] Edward A. Dames:  
 The signal is that little weak voice, if you will, that is associated with the target, as opposed to our own background noise, the day-to-day, moment-to-moment conscious noise that we have, you know, in our conscious mind.
@@ -612,7 +618,7 @@ It was a mutual agreement.
 Mutual agreement. Where, Major, can this go? In other words, as these abilities continue to develop, where do you think the ceiling might be?
 
 [01:04:33] Edward A. Dames:  
-I don't know, Mr. Bell. I really don't know. would be a world without secrets. What kind of a world that would be? I think it might be a better world, but I can only speculate, as can you. It's a profound tool.
+I don't know, Mr. Bell. I really don't know. It would be a world without secrets. What kind of a world that would be? I think it might be a better world, but I can only speculate, as can you. It's a profound tool.
 
 [01:04:48] Art Bell:  
 I understand why it scares people. I don't want somebody in my mind.
@@ -1264,10 +1270,10 @@ Well, we went over that at the beginning of the hour. We-
 Yeah, and, and I'd be happy to review them. I have a bachelor's degree in biology and chemistry. I have a master's degree in clinical psychology. I attended the University of Texas Dental School at San Antonio. Graduated 1983. Practiced to 1991. I'm a full-time journalist now. I'm a member of the Federation of American Scientists, the National Association of Science Writers, and investigative editors and reporters.
 
 [01:53:30] Art Bell:  
-That ought to do it. East of the Rockies, you're on the air with Dr. Rod Lewis. Hello. Yeah,
+That ought to do it. East of the Rockies, you're on the air with Dr. Rod Lewis. Hello.
 
 [01:53:34] Caller 8:  
-Excuse me. Got to dive at the radio.
+Yeah, excuse me. Got to dive at the radio.
 
 [01:53:37] Art Bell:  
 Dive at the radio. All right. Always dive at the radio, folks. Right away when you get on the air, we have a delay system here.
@@ -1393,10 +1399,16 @@ Well, are they doing that? Are they messing, as you put it, with the weather?
 Well, they've stated that that's part of the project. Okay,
 
 [02:00:07] Art Bell:  
-I hadn't heard that. I heard the original charter was to heat the ionosphere, not necessarily to produce weather changes, but to try and affect in some way the ionosphere, or the way it reflects radio, or whatever, and to look for underground tunnels and bunkers. Right, that's what I heard.
+I hadn't heard that. I heard the original charter was to heat the ionosphere, not necessarily to produce weather changes, but to try and affect in some way the ionosphere, or the way it reflects radio, or whatever, and to look for underground tunnels and bunkers.
 
 [02:00:25] Dr. Rod Lewis:  
-Right, but weather modification was one of the. In fact, they called local weather modification one of the objectives.
+Right.
+
+[02:00:25] Art Bell:  
+That's what I heard.
+
+[02:00:26] Dr. Rod Lewis:  
+Right, but weather modification was one of the- In fact, they called local weather modification one of the objectives.
 
 [02:00:33] Art Bell:  
 Well, you know, I talked to Alaskans. We're on the air all over Alaska right now, and the Alaskans are telling me it's cold as hell. That's normal, but there's no snow on the ground. There's no snow virtually in Fairbanks and Anchorage and all the places where there ought to be snow, there isn't.
@@ -2668,13 +2680,13 @@ To kind of pick up where we left off, I mean, during the course of what you've b
 Apparently so, and even my last guest, who expanded on what the major said, still held back. Absolutely. And what's out there seems close and dark.
 
 [03:04:37] Caller 27 (Clayton):  
-Well, now that as they say, there's two sides to every story, you know, and where there's a dark side, that all it means is hasn't been lit up yet, and it is not dark as far as we think of demonic possession. I mean, what it is is just it's out there, it's unknown to us, and that's where this research is so inevitable. And well,
+Well, now that as they say, there's two sides to every story, you know, and where there's a dark side, that all it means is hasn't been lit up yet, and it is not dark as far as we think of demonic possession. I mean, what it is is just it's out there, it's unknown to us, and that's where this research is so inevitable. And it's-
 
 [03:04:58] Art Bell:  
-I'll just follow it. Well,
+Well, I'll just follow it. And-
 
 [03:05:00] Caller 27 (Clayton):  
-you're you're on it, but I mean, when we start talking about things like psychotronics, I mean, you're familiar with that, I'm sure.
+Well, you're you're on it, but I mean, when we start talking about things like psychotronics, I mean, you're familiar with that, I'm sure.
 
 [03:05:07] Art Bell:  
 Oh yes.
@@ -2749,16 +2761,28 @@ You can’t succeed unless you try.
 Yeah, let me tell you what I feel about all of this. I am glad to be alive to see all of this unfold, and I believe now that it will unfold in my time, and that is a short time, you know, in the larger scheme of things.
 
 [03:07:36] Caller 28:  
-Well, that's not an American proverb. That ought to be. You know why, Art? Is a mass hysteria caused by individual trauma. Do you think so?
+Well, if that's not an American proverb, that ought to be. You know why, Art?
+
+[03:07:41] Art Bell:  
+Hmm?
+
+[03:07:42] Caller 28:  
+Is mass hysteria caused by individual trauma? Do you think so?
 
 [03:07:51] Art Bell:  
 No, I don't. I think that mass hysteria or a mass belief is kind of like simply an intuitive thing, and that no single person can really infect the masses
 
 [03:08:07] Caller 28:  
-to where that it would be chaos with hysterical.
+To where that it would be chaos
+
+[03:08:08] Art Bell:  
+Uh-huh.
+
+[03:08:08] Caller 28:  
+With hysterical-
 
 [03:08:09] Art Bell:  
-No, like
+No, I-
 
 [03:08:10] Caller 28:  
 Well, Khomeini kind of did when he died at his funeral and everything.
@@ -2881,7 +2905,13 @@ Yeah, demonology or whatever he was. Yeah.
 Well, it could be. I think they don't know the nature of the source, and I think it's a pretty sure bet we're going to keep looking.
 
 [03:13:11] Caller 30:  
-Well, you know, don't you think it would be like a logical conclusion for Christians to be, to the at least can be concerned about what they're doing? I mean, you know, you had like the Ouija board experience, and you know, I don't know if you remember the devil story I told, but there's something to that stuff, and it ain't good.
+Well, you know, don't you think it would be like a logical conclusion for Christians to be, to the at least can be concerned about what
+
+[03:13:20] Art Bell:  
+Yes. Oh, yes.
+
+[03:13:21] Caller 30:  
+They're doing? I mean, you know, you had like the Ouija board experience, and you know, I don't know if you remember the devil story I told, but there's something to that stuff, and it ain't good.
 
 [03:13:33] Art Bell:  
 Well, there's something to it, and it's probably good and bad.

@@ -1494,7 +1494,7 @@ Only one God.
 Yes.
 
 [01:32:35] Art Bell:  
-God of the Bible?
+God of the Bible? Christian God?
 
 [01:32:36] Benjamin Baruch:  
 Absolutely.
@@ -1968,10 +1968,10 @@ No, well, no, but selling drives down a price.
 No,
 
 [01:57:43] Art Bell:  
-In a larger way, it does.
+In a larger way, it does. Yes, of course it does.
 
 [01:57:46] Benjamin Baruch:  
-Yes, well, my clients are a small percent of the total volume that's occurring on the exchanges.
+Well, my clients are a small percent of the total volume that's occurring on the exchanges.
 
 [01:57:52] Art Bell:  
 But I'm thinking of this like God would think about it. In other words, why would God involve Himself in the doggone stock market anyway? I mean, honestly.

@@ -1827,10 +1827,16 @@ Actually, I think he was talking something about a newer peroxide.
 Well, it's the MESMA.
 
 [02:38:31] Caller 17:  
-Yeah, that's-
+Yeah, that's the air-independent propulsion system they got going.
 
 [02:38:31] Howard Bloom:  
-The MESMA is more, I would imagine the MESMA is more energy intensive. It's just that you'll go instead of looking at a book, which is outdated. Go up to the DCN site, where DCN itself, the company that makes these, advertises its characteristics, and you'll see that the range is advertised as 10,000 nautical miles, which, as I said, is 11,000 miles.
+The MESMA is more, I would imagine the MESMA is more energy intensive.
+
+[02:38:34] Art Bell:  
+Caller, hold on.
+
+[02:38:35] Howard Bloom:  
+It's just that you'll go instead of looking at a book, which is outdated. Go up to the DCN site, where DCN itself, the company that makes these, advertises its characteristics, and you'll see that the range is advertised as 10,000 nautical miles, which, as I said, is 11,000 miles.
 
 [02:38:55] Caller 17:  
 Okay, no problem. I mean, you got your facts, and I just I say it's way too small.

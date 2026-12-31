@@ -94,10 +94,10 @@ Hi.
 Hi there.
 
 [00:17:10] Caller 3:  
-Real quick, are you familiar with who Chuck Shramek was, a AM news guy in Houston. He was,
+Real quick, are you familiar with who Chuck Shramek was, a AM news guy in Houston. He was-
 
 [00:17:16] Art Bell:  
-Of course, I'm familiar with Chuck Shramek, late Chuck Shramek. He's the one who really began all the talk about Hale-Bopp.
+Well, of course I'm familiar with Chuck Shramek, the late Chuck Shramek. He's the one who really began all the talk about Hale-Bopp.
 
 [00:17:27] Caller 3:  
 Yeah, and the chemtrails and all. I thought it was kind of strange. I live in the area, so I would listen to him every day. And what? Towards the last two weeks, he was on the air. The other DJs were saying, you know, oh, that's a bunch of hogwash.

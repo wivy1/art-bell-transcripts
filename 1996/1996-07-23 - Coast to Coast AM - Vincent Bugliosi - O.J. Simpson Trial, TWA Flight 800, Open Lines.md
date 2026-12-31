@@ -700,12 +700,24 @@ Okay, I'm sorry. I have got the answer in a roundabout way, but I don't want to 
 Now, why are you saying ultralight?
 
 [01:16:21] Caller 3:  
-Well, because I was a pilot in 1947, and I've been flying ultralights the last few years because I lost my license. Ultralight is the only airframe that you can fire a shoulder-mounted Stinger missile from because of the exhaust system. If you tried to fire one from a conventional airplane, you would fill the cockpit or whatever you were in with complete. At this early start of this thing, there was a pilot, a policeman from New York, and his wife were flying just about dark over this beach area, and they had come back and landed, and they were being interviewed by CNN,
+Well, because I was a pilot in 1947, and I've been flying ultralights the last few years because I lost my license. Ultralight is the only airframe that you can fire a shoulder-mounted Stinger missile from because of the exhaust system. If you tried to fire one from a conventional airplane, you would fill the cockpit
 
-[01:17:01] Art Bell:  
-I believe,
+[01:16:42] Art Bell:  
+Sure.
 
-[01:17:02] Caller 3:  
+[01:16:42] Caller 3:  
+Or whatever you were in with
+
+[01:16:43] Art Bell:  
+Sure, sure.
+
+[01:16:44] Caller 3:  
+Complete- At this early start of this thing, there was a pilot, a policeman from New York, and his wife were flying just about dark over this beach area, and they had come back and landed, and they were being interviewed by CNN, I believe.
+
+[01:17:02] Art Bell:  
+Mm-hmm.
+
+[01:17:03] Caller 3:  
 And CNN asked them the question, "Well, did you see any other airplanes?" And it caught my ear immediately when this pilot said that no, we didn't see any planes at all, except an ultralight. Now the ultralight doesn't have any lights on it,
 
 [01:17:21] Art Bell:  
@@ -936,10 +948,16 @@ I haven't heard anything about that.
 Oh well, that's why I asked to get calls. I look. I appreciate your call, sir. Thank you from Miami, and so I appreciate your call. But I'm looking for somebody that has heard and can confirm the rough details of the story I just gave. East of the Rockies, you're on the air.
 
 [01:40:29] Caller 8:  
-Hey, Art. Yes, it's a bear.
+Hey, Art.
+
+[01:40:30] Art Bell:  
+Yes.
+
+[01:40:31] Caller 8:  
+It's a bear.
 
 [01:40:32] Art Bell:  
-It's a bear.
+It's a bear?
 
 [01:40:33] Caller 8:  
 Yeah.
@@ -1234,10 +1252,13 @@ Well, no.
 I don't blame you a bit.
 
 [01:52:59] Caller 13:  
-Got to watch out for the turtles too this time of year.
+You got to watch out for the turtles too this time of year.
 
-[01:53:02] Caller 13:  
-Well, coming ashore.
+[01:53:03] Art Bell:  
+Well-
+
+[01:53:03] Caller 13:  
+Coming ashore.
 
 [01:53:03] Art Bell:  
 No, no. What turtle? You mean big monster turtles or something?
@@ -1390,10 +1411,10 @@ God, it figures in this day and age, doesn't it? I tell you, we live in strange 
 Yeah, I think that the chupa, whatever you call it, that's a little far-fetched.
 
 [01:56:15] Art Bell:  
-Ah, well, I mean,
+Ah, well-
 
 [01:56:16] Caller 14:  
-There's got to be something kind of logical
+I mean, there's got to be something kind of logical
 
 [01:56:19] Art Bell:  
 Explanation for what otherwise seems illogical, but what if? It is the chupa. Well, don't let the mosquitoes bite, sir.
@@ -1450,14 +1471,12 @@ Thank you for the call. Florida is one of the places that's had a little bit of 
 Hello.
 
 [01:58:10] Art Bell:  
-Where are you,
+Where are you?
 
 [01:58:11] Caller 16:  
-Davie,
+Davie, Florida.
 
 [01:58:12] Art Bell:  
-Florida?
-
 Where?
 
 [01:58:13] Caller 16:  
@@ -2274,16 +2293,22 @@ As as she reported, she was involved with this drug importer from in Miami, and 
 Secondhand information.
 
 [02:34:42] Caller 25 (Ed):  
-She also mentioned there's another agent named Joe Price who was going to turn state's evidence on this thing, and they ended up planting cocaine and money in his house. They found it and then jailed him. I mean, tried him, and he plea bargained out of it to keep his mouth shut. So there's something going on here, Art, and I think. Well,
+She also mentioned there's another agent named Joe Price who was going to turn state's evidence on this thing, and they ended up planting cocaine and money in his house. They found it and then jailed him. I mean, tried him, and he plea bargained out of it to keep his mouth shut. So there's something going on here, Art, and I think-
 
 [02:35:07] Art Bell:  
-I'm willing to listen to anything, Ed, but thank you. The evidence that I just asked for and you didn't supply. I mean, come on. Well, this lady saw some letters that was supposedly from Bush. Look, George Bush may have been a lot of things, many of which were not satisfactory to me. But George Bush dealing in doing cocaine, I don't think so. I don't think so. Jeb Bush as well. I don't think so. Come on, Ed. You're slipping and sliding slowly into the black helicopter class here. A lot of people, maybe the Bushes, maybe a lot of complaints. I've certainly had them myself about the Bushes. But I re I reject this on lack of evidence. And maybe this lady somehow convinced you. But when you're making serious charges like that, Ed, I'm surprised that you would even repeat them, frankly, without more of a basis than she said she saw letters. You know this kind of crap. I'm sorry. Wildcard line, you're on the air. Hello.
+Well, I'm willing to listen to anything, Ed, but thank you. The evidence that I just asked for and you didn't supply. I mean, come on. Well, this lady saw some letters that was supposedly from Bush. Look, George Bush may have been a lot of things, many of which were not satisfactory to me. But George Bush dealing in doing cocaine, I don't think so. I don't think so. Jeb Bush as well. I don't think so. Come on, Ed. You're slipping and sliding slowly into the black helicopter class here. A lot of people, maybe the Bushes, maybe a lot of complaints. I've certainly had them myself about the Bushes. But I re I reject this on lack of evidence. And maybe this lady somehow convinced you. But when you're making serious charges like that, Ed, I'm surprised that you would even repeat them, frankly, without more of a basis than she said she saw letters. You know this kind of crap. I'm sorry. Wildcard line, you're on the air. Hello.
 
 [02:36:17] Caller 26:  
 Hi, Art. I was calling one regarding that lady's phone call about the president getting a warning almost.
 
 [02:36:24] Art Bell:  
-Well, are the government getting a warning saying, "Look, this is about to happen. It could happen to Air Force One." That's very realistic.
+Well, are the government getting a warning saying, "Look-"
+
+[02:36:26] Caller 26:  
+This could happen.
+
+[02:36:26] Art Bell:  
+"This is about to happen. It could happen to Air Force One." That's very realistic.
 
 [02:36:30] Caller 26:  
 Well, I would think with terrorists, they usually try to target somebody and didn't somebody prominent, maybe that might have been on the plane, and it doesn't seem to be anybody that was. Just like with Oklahoma, you know, it was in front of the-
@@ -2556,10 +2581,10 @@ Because it's obvious that if we drain the country with this military weaponry li
 But at this point in the world, since the Cold War is at least not as cold as it was, or not as likely to become hot, instead of building a lot of offensive weapons, we can take what's left of the budget and shift it toward a good defense, and that does make sense to me.
 
 [02:44:06] Caller 28:  
-Well, since Republicans have already voted to increase the military budget just last week, they have. You know, I don't see why, and we can't, of course, keep our even our military planes from crashing because we haven't even perfected our own military technology. You know, to say that we're going to shift all of that to a shield, Tell me why that can't be used to spy on us or turn against its own people. If you're going to commit those kind of that kind of money, you better know who's running it, what it does beforehand before we spend that money. Well,
+Well, since Republicans have already voted to increase the military budget just last week, they have. You know, I don't see why, and we can't, of course, keep our even our military planes from crashing because we haven't even perfected our own military technology. You know, to say that we're going to shift all of that to a shield, Tell me why that can't be used to spy on us or turn against its own people. If you're going to commit those kind of that kind of money, you better know who's running it, what it does beforehand before we spend that money, and-
 
 [02:44:44] Art Bell:  
-all right. Let me try something out on you. If you were in charge of determining the budgetary priorities for our military money, what would you do?
+Well, all right. Let me try something out on you. If you were in charge of determining the budgetary priorities for our military money, what would you do?
 
 [02:44:56] Caller 28:  
 Well, first of all, I would look at our situation, and we have a real big problem with terrorism, both both at home and abroad.
@@ -3056,13 +3081,31 @@ Meteors come from above.
 Well, it's true, but at night and with the going across the sky, it's possible they might have seen this. What looks like a flare? You have to admit, when they're red and glowing.
 
 [03:15:06] Art Bell:  
-Now, I'm not real good at calculating stuff, but what do you suppose the odds are of a meteor that appears to rise from the ground hitting a 747? Well,
+Now, I'm not real good at calculating stuff, but what do you suppose the odds are of a meteor that appears to rise from the ground hitting a 747?
 
 [03:15:15] Caller 35 (Gary):  
-Certainly not one that kind of comes from the ground, but certainly one coming from above that might be true.
+Well, certainly not one that kind of comes from the ground, but certainly
+
+[03:15:19] Art Bell:  
+Well, tha-
+
+[03:15:19] Caller 35 (Gary):  
+One coming from above
 
 [03:15:20] Art Bell:  
-You know, but sir, but sir, the testimony is from 100 people. It came from the ground. I mean, I'm sorry. Your theory is sounds cool, but it came from the ground.
+Yeah.
+
+[03:15:20] Caller 35 (Gary):  
+That might be
+
+[03:15:21] Art Bell:  
+Yeah, but-
+
+[03:15:21] Caller 35 (Gary):  
+True, you know.
+
+[03:15:22] Art Bell:  
+But sir, but sir, the testimony is from 100 people. It came from the ground. I mean, I'm sorry. Your theory is sounds cool, but it came from the ground.
 
 [03:15:32] Caller 35 (Gary):  
 Well, if it came from the ground, I don't think it could be a meteor. But certainly, I think it's worth considering that
@@ -3161,10 +3204,16 @@ What do you know about that?
 Quite a bit. I've interviewed most of the people who are still alive who've had anything to do with it, so I know quite a bit about it. Al Bielek, for example.
 
 [03:18:41] Caller 37 (Katie):  
-Okay. Okay. Well, that's who Martin had on his the show, I couldn't remember the name, and he said there's some kind of base at the tip of New York.
+Okay. Okay. Well, that's who Martin had on his show.
+
+[03:18:45] Art Bell:  
+Okay.
+
+[03:18:45] Caller 37 (Katie):  
+I couldn't remember the name, and he said there's some kind of base at the tip of New York. And it was-
 
 [03:18:50] Art Bell:  
-Ah yes, ah yes.
+Ah yes, uh-huh, yes.
 
 [03:18:52] Caller 37 (Katie):  
 Well, what Martin is thinking is it's kind of like a time machine, type situation.
@@ -3319,79 +3368,145 @@ All right. Thank you very much. A B-52 found in Oregon with the crew as skeleton
 [03:22:17] Art Bell:  
 Quite sound right to me. East of the Rockies, you're on the air. Hello.
 
-[03:22:21] Caller 39:  
+[03:22:21] Caller 39 (Joe):  
 Howdy. How you doing, Art?
 
 [03:22:22] Art Bell:  
 Okay, sir. Where are you?
 
-[03:22:24] Caller 39:  
+[03:22:24] Caller 39 (Joe):  
 I'm calling from Detroit. I'm that listener that keeps trying.
 
-[03:22:27] Art Bell:  
+[03:22:28] Art Bell:  
 Ah, well, just hang in there.
 
-[03:22:29] Caller 39:  
-Okay, got a couple of questions. First of all, kilos, kilos,
+[03:22:29] Caller 39 (Joe):  
+Joe. Okay, got a couple of questions. First of all, kilos, kilos.
 
-[03:22:33] Art Bell:  
-Kilos, kilos.
+[03:22:34] Art Bell:  
+Kilos, kilos. Thank you.
 
-[03:22:35] Caller 39:  
-Now here's a question for you. I'm talking on a VTech. What's the government going to do?
+[03:22:36] Caller 39 (Joe):  
+Now here's a question for you.
+
+[03:22:38] Art Bell:  
+All right.
+
+[03:22:38] Caller 39 (Joe):  
+I'm talking on a VTech. What's the government going to do?
 
 [03:22:40] Art Bell:  
-Well, I'll tell you what I think they're going to do. Okay. Number one, just because you're on a VTech, what it means is you're on that VTech, which by the way sounds very good. Thank you. Nobody, your neighbors can't monitor you. Right. Nobody could sit outside in a little car monitoring what you're saying. Okay. But that doesn't mean that they couldn't tap your phone at the central office. At the oh, okay. Well, and that doesn't mean you may be well be coming to me by satellite right now, and they can listen that away.
+Well, I'll tell you what I think they're going to do.
 
-[03:23:10] Caller 39:  
+[03:22:44] Caller 39 (Joe):  
+Okay.
+
+[03:22:45] Art Bell:  
+Number one, just because you're on a VTech, what it means is you're on that VTech, which by the way sounds very good.
+
+[03:22:52] Caller 39 (Joe):  
+Thank you.
+
+[03:22:52] Art Bell:  
+Nobo- your neighbors can't monitor you.
+
+[03:22:55] Caller 39 (Joe):  
+Right.
+
+[03:22:55] Art Bell:  
+Nobody could sit outside in a little car monitoring what you're saying.
+
+[03:22:59] Caller 39 (Joe):  
+Okay.
+
+[03:22:59] Art Bell:  
+But that doesn't mean that they couldn't tap your phone at the central office.
+
+[03:23:04] Caller 39 (Joe):  
+At the- oh, oh, okay. Well-
+
+[03:23:05] Art Bell:  
+And that doesn't mean- you may be well be coming to me by satellite right now, and they can listen thataway.
+
+[03:23:12] Caller 39 (Joe):  
 Oh, okay.
 
 [03:23:12] Art Bell:  
-So
+So-
 
-[03:23:12] Caller 39:  
-So if the government and then it descrambles when it goes through the phone line.
+[03:23:13] Caller 39 (Joe):  
+Oh-
 
-[03:23:16] Art Bell:  
-Well, yes, that's right. In other words, by the time it reaches your base unit, it's back into analog, and goes into the presumably, hopefully secure phone line. Ha ha ha! And there they once it's there, they could get it. The only thing the VTech assures you of is that your neighbor's not listening, somebody parked outside isn't listening, somebody on a baby monitor or even a television set is not listening.
+[03:23:13] Art Bell:  
+So if the government-
 
-[03:23:44] Caller 39:  
+[03:23:14] Caller 39 (Joe):  
+It scrambles and then it descrambles when it goes through the phone line.
+
+[03:23:17] Art Bell:  
+Well, yes, that's right. In other words, by the time it reaches your base unit, it's back into analog.
+
+[03:23:23] Caller 39 (Joe):  
+Right.
+
+[03:23:23] Art Bell:  
+And goes into the presumably, hopefully secure phone line. Ha ha ha!
+
+[03:23:30] Caller 39 (Joe):  
+Ha!
+
+[03:23:31] Art Bell:  
+And there they- once it's there, they could get it.
+
+[03:23:34] Caller 39 (Joe):  
+Ah.
+
+[03:23:34] Art Bell:  
+The only thing the VTech assures you of is that your neighbor's not listening, somebody parked outside isn't listening, somebody on a baby monitor or even a television set is not listening.
+
+[03:23:44] Caller 39 (Joe):  
 Gotcha.
 
 [03:23:45] Art Bell:  
 Okay?
 
-[03:23:45] Caller 39:  
+[03:23:45] Caller 39 (Joe):  
 Gotcha.
 
 [03:23:46] Art Bell:  
 So you're-
 
-[03:23:46] Caller 39:  
+[03:23:46] Caller 39 (Joe):  
 It's a great phone anyway.
 
 [03:23:47] Art Bell:  
 Oh-
 
-[03:23:48] Caller 39:  
+[03:23:48] Caller 39 (Joe):  
 I love it.
 
 [03:23:49] Art Bell:  
 Look, there's nothing like it.
 
-[03:23:51] Caller 39:  
+[03:23:51] Caller 39 (Joe):  
 There isn't. And the way I got through was by the redial. It has the greatest redial in the world.
 
 [03:23:58] Art Bell:  
 It does indeed. You push it does. Thank you, sir.
 
-[03:24:01] Caller 39:  
-Oh wait, I got another question. Yeah, you yesterday or maybe it was anyways a while back. You said things twenty years ago or things I wish I knew twenty years ago.
+[03:24:01] Caller 39 (Joe):  
+Oh wait, I got another question.
+
+[03:24:03] Art Bell:  
+Yeah?
+
+[03:24:04] Caller 39 (Joe):  
+You, yesterday or maybe it was- anyways, a while back, you said things twenty years ago, or things I wish I knew twenty years ago? You there?
 
 [03:24:12] Art Bell:  
 That's right. Knowledge that I have today about life that I wish I'd known 20 years ago.
 
-[03:24:16] Caller 39:  
+[03:24:16] Caller 39 (Joe):  
 That time speeds up. I mean, I kind of understood it then, but I didn't realize it was a snowball going that fast.
 
 [03:24:24] Art Bell:  
@@ -3509,10 +3624,16 @@ Yeah.
 All right. Have a good morning, sir. I don't know how to advise you except broadcasting is a rough business. You know, it's like acting. There's a million for every person who does well. There are probably hundreds who are starving. And listen, I'm not telling you not to get into it because if it's your passion, go for it. But I'm just issuing you that warning. I know I've been there, I've done that for a lot of my life, hand to mouth, and it's the nature of broadcasting. Still, though, I wouldn't change it in the world. But you've got to have that passion inculcated in you. If not, then go do something and make some real money. Wildcard line, you're on the air. Hello.
 
 [03:29:10] Caller 42 (Victoria):  
-Hi, this is Victoria in Fairbanks.
+Hi, Art. This is Victoria in Fairbanks.
 
 [03:29:12] Art Bell:  
-Hello. Oh, way up in Fairbanks. Yes. Yes, we're it's good in summertime now, I guess.
+Hello. Oh, way up in Fairbanks.
+
+[03:29:14] Caller 42 (Victoria):  
+Mm-hmm.
+
+[03:29:14] Art Bell:  
+Yes. Yes, where it's good in summertime now, I guess, huh?
 
 [03:29:18] Caller 42 (Victoria):  
 Yeah, we had seventy-eight today.

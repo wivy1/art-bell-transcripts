@@ -183,7 +183,13 @@ I do know that. So I took the calls.
 I remember.
 
 [00:34:14] Art Bell:  
-Yeah, but the point was, Doctor, that after it went on like crazy on my program, not a word in the mainstream press the next day, nor the next week, nor the next month, and three months later, it broke on the front page of just about everything at once.
+Yeah, but the point was, Doctor, that after it went on like crazy on my program, not a word in the mainstream press the next day, nor the next week, nor the next month, and three months later,
+
+[00:34:28] Steven M. Greer:  
+Right.
+
+[00:34:29] Art Bell:  
+It broke on the front page of just about everything at once.
 
 [00:34:33] Steven M. Greer:  
 Interesting.

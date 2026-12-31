@@ -2210,13 +2210,19 @@ The thing also that I wanted to ask the listeners is that I had an experience la
 Yes.
 
 [02:01:53] Caller 27:  
-But I called myself the line. I said
+But I called myself the line. I said-
 
 [02:01:55] Art Bell:  
-I called yourself. I'm sorry. What
+You called yourse- I'm sorry, what?
 
 [02:01:57] Caller 27:  
-The line? The line. As in like I'm drawing the line in the sand.
+The line.
+
+[02:01:58] Art Bell:  
+The li-
+
+[02:01:58] Caller 27:  
+As in, like I'm drawing the line in the sand.
 
 [02:02:01] Art Bell:  
 Really?

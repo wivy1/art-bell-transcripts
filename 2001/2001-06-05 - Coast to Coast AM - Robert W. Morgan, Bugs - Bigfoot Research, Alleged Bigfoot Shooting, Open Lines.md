@@ -25,13 +25,31 @@ Hey, Jim.
 Two questions. First, when might we expect another program with Bonnie Crystal?
 
 [00:25:43] Art Bell:  
-I don't know. I haven't talked to Bonnie in a while. She's really, really, really involved in the business side of what she's doing very heavily right now. So we don't even get talked to on the ham radio because she's so damn busy. So
+I don't know. I haven't talked to Bonnie in a while. She's really, really, really involved in the business side of what she's doing very heavily right now. So-
+
+[00:25:53] Caller 1 (Jim):  
+Uh-huh. All right.
+
+[00:25:54] Art Bell:  
+We hardly- we don't even get to talk to her on the ham radio because she's so damn busy. So-
 
 [00:25:58] Caller 1 (Jim):  
-her program was so fascinating with the deep, deep-
+Oh, her program was so fascinating-
 
-[00:26:02] Art Bell:  
-Caves. We'll get back to Bonnie when she has the time.
+[00:26:00] Art Bell:  
+Right.
+
+[00:26:00] Caller 1 (Jim):  
+With the deep, deep-
+
+[00:26:03] Art Bell:  
+Caves. We'll-
+
+[00:26:04] Caller 1 (Jim):  
+Oh, yeah.
+
+[00:26:04] Art Bell:  
+We'll get back to Bonnie when she has the time.
 
 [00:26:05] Caller 1 (Jim):  
 All right. Second question, and I wouldn't think of asking you this if I wasn't aware of. Really believe in your honesty. Would you mind giving us a personal testimony of how a certain one of your products has benefited you?
@@ -475,7 +493,13 @@ Yes, I'm living somewhere in Montana, and as you know, it's a pretty large state
 I know.
 
 [00:44:52] Robert W. Morgan:  
-And I'm here on purpose, and it's carrying on some things. We've had some rather significant successes with those audio cassettes that I had mentioned to you at one time, right? And so far, 16 people so far, by following that, have had face-to-face meetings. Yes.
+And I'm here on purpose, and it's carrying on some things. We've had some rather significant successes with those audio cassettes that I had mentioned to you at one time.
+
+[00:45:06] Art Bell:  
+Right.
+
+[00:45:07] Robert W. Morgan:  
+And so far, 16 people so far, by following that, have had face-to-face meetings. Yes.
 
 [00:45:15] Art Bell:  
 Encounters. Yes. With Bigfoot.
@@ -583,7 +607,13 @@ Well, no bobcat would bring anywhere from three to seven hundred dollars. That p
 Yeah, that's not bad.
 
 [00:48:06] Bugs:  
-And a coyote is bringing like 40, 50 bucks apiece, and then we'd go out. And to be honest with you, we it was a little more than a hobby. We were real serious about it, right? And we hunted many, many nights all over this country.
+And a coyote is bringing like 40, 50 bucks apiece, and then we'd go out. And to be honest with you, we it was a little more than a hobby. We were real serious about it.
+
+[00:48:16] Art Bell:  
+Right.
+
+[00:48:17] Bugs:  
+And we hunted many, many nights all over this country.
 
 [00:48:20] Art Bell:  
 Were you making your living that way then?
@@ -694,7 +724,13 @@ Now was, excuse me, was it running on four legs or two?
 It's running on two legs, just like a human being. And I mean, it was
 
 [00:55:14] Robert W. Morgan:  
-Right. So it was running on two legs. Right. Something you've never seen before, but you three guys cut down on it.
+Right. So it was running on two legs.
+
+[00:55:17] Bugs:  
+Right.
+
+[00:55:17] Robert W. Morgan:  
+It's something you've never seen before, but you three guys cut down on it.
 
 [00:55:21] Bugs:  
 Well, we done shot, and we did not know what it was. It was hunched over. It really wasn't using its front legs. I mean, its front its arms as much as it was. It wasn't standing up straight. We still thought it was what I thought it was at first. To be honest with you, it was a bear.
@@ -706,10 +742,16 @@ Yeah,
 And that's why we fired.
 
 [00:55:45] Art Bell:  
-All right, so you had three of you fired initially, right? And we all
+All right, so you had three of you fired initially,
+
+[00:55:49] Bugs:  
+Right.
+
+[00:55:49] Art Bell:  
+Right? So you-
 
 [00:55:50] Bugs:  
-Fired three times.
+And we all fired three times.
 
 [00:55:51] Robert W. Morgan:  
 So you guys are all 'Nam vets, right?
@@ -811,7 +853,7 @@ That is correct, Art. I wouldn't have sent you that map otherwise.
 No, I believe you. I believed you the first time, and I believe you now. There are a lot of people who don't like it, but this is a very important story in view of the probable physical evidence that still exists.
 
 [01:07:04] Bugs:  
-You've got to remember something. At that point in time, we were making our living basically hunting, aren't? There was a many a night that I went out and I made $1,000 in a night.
+You've got to remember something. At that point in time, we were making our living basically hunting. Art, there was a many a night that I went out and I made $1,000 in a night.
 
 [01:07:17] Art Bell:  
 Really?
@@ -2323,7 +2365,13 @@ You mean forgiving?
 Well, that's a good place to go. Forgiving would be good, but more to the point, said that if they wanted him, they would have gone to his house and they'd have had him a long time ago, right?
 
 [02:23:43] Robert W. Morgan:  
-I, yes, I think that they have a long memory. I think that I'll give you an example. It's Skamania County, Washington. There was a fellow by the name of Sheriff Bill Closner, and I got to know Bill a little bit. And there had been an elk hunter killed in Skamania County, not too far from a town called Cougar. And the fellow had killed an elk and gone over and fired three more shells that were not in that elk, and he was killed. He was dead. And he that gun had been wrapped around a tree, had been bashed terribly, a Marine happened to be in that area of all things, a Marine, and he had seen something go through the woods. And it turned out that the likely scenario was that this fellow had shot the elk. He had tracked the elk for about 2 miles. He came up on it, and apparently a Bigfoot was there. He opened fire on the Bigfoot. The Bigfoot took the gun and wrapped it around a dang tree. You know, Bennett. Well, Closner was caught. I believe Bill passed away now, so it's okay to talk about it. But Closner apparently his organization was caught in a dilemma. What are they going to say? He was killed by a Bigfoot? No, they said that he had fired his gun and that the elk killed him. Yeah. And so what did they do? Another instance, not too far from there, there was a logger that had been chased, and after he had fired on a Bigfoot, and he had chased, and they hit him with a rock. It killed him. After he had fired on a Bigfoot, and yet the other people went into that area and they had zero problems.
+I, yes, I think that they have a long memory. I think that I'll give you an example. It's Skamania County, Washington. There was a fellow by the name of Sheriff Bill Closner, and I got to know Bill a little bit. And there had been an elk hunter killed in Skamania County, not too far from a town called Cougar. And the fellow had killed an elk and gone over and fired three more shells that were not in that elk, and he was killed. He was dead. And he that gun had been wrapped around a tree, had been bashed terribly, a Marine happened to be in that area of all things, a Marine, and he had seen something go through the woods. And it turned out that the likely scenario was that this fellow had shot the elk. He had tracked the elk for about 2 miles. He came up on it, and apparently a Bigfoot was there. He opened fire on the Bigfoot. The Bigfoot took the gun and wrapped it around a dang tree. You know, Bennett. Well, Closner was caught. I believe Bill passed away now, so it's okay to talk about it. But Closner apparently his organization was caught in a dilemma. What are they going to say? He was killed by a Bigfoot? No, they said that he had fired his gun and that the elk killed him.
+
+[02:25:03] Art Bell:  
+Huh.
+
+[02:25:04] Robert W. Morgan:  
+Yeah. And so what did they do? Another instance, not too far from there, there was a logger that had been chased, and after he had fired on a Bigfoot, and he had chased, and they hit him with a rock. It killed him. After he had fired on a Bigfoot, and yet the other people went into that area and they had zero problems.
 
 [02:25:24] Art Bell:  
 Okay, so you have seen or know a behavior like that?
@@ -2491,7 +2539,19 @@ At AOL.
 And that Big Sky. That's Montana.
 
 [02:31:58] Art Bell:  
-Gotcha. All right. That’s RWM, the number 4, Big Sky, all run together. Right. RWM4BigSky@aol.com.
+Gotcha. All right. That’s RWM, the number 4,
+
+[02:32:05] Robert W. Morgan:  
+Mm-hmm.
+
+[02:32:06] Art Bell:  
+Big Sky, all run together.
+
+[02:32:07] Robert W. Morgan:  
+Right.
+
+[02:32:08] Art Bell:  
+RWM4BigSky, all run together, at AOL dot com.
 
 [02:32:12] Robert W. Morgan:  
 Right.
@@ -3364,7 +3424,13 @@ Hey, this is Emily over in Hilo, on the Big Island.
 Yes, the Big Island of Hawaii. Hi there.
 
 [03:06:35] Caller 16 (Emily):  
-Before we came over here, and by the way, this is a real. That was a hard story to follow. Mine's not quite as interesting as that fellow's is, but it's all right. We were in East Texas. My son and I, husband, we had a farm down in East Texas and in the Piney Woods. And we were coming home from school one afternoon down a country road, not very traveled. Me and my son and we topped a hill, and as we topped the hill on the dirt road, over about a five-foot fence jumped this creature, and it seemed to be in slow motion. You know he was going, going, going. He ran across the road. He went over the next fence, and they were brand new fences. They were real tight. They were real high, real strong. And we approached it, and he was gone into the woods. So I lived about 3 miles from there, and about a week later, at night my dogs were barking, barking, barking, all night. And so about three o'clock in the morning I decided to get up, go out, and let them out of the kennel. I walked about 25 yards and I heard that exact same scream, yell that you've taped before that they put in. Right. I stopped dead still in the middle of the night. I thought, Oh my gosh, what is this? And I had 10 more feet to go to the dogs, so I ran to the pen. I let the dogs out, and the dogs ran straight to the house. Well, the next day, I had a post in the ground that was cemented in the ground about a foot deep in the ground, and that thing was broke off, smooth at the ground, and I don't know how it could have gotten broke off. But the sound that I've heard on your program was the exact same sound I saw.
+Before we came over here, and by the way, this is a real. That was a hard story to follow. Mine's not quite as interesting as that fellow's is, but it's all right. We were in East Texas. My son and I, husband, we had a farm down in East Texas and in the Piney Woods. And we were coming home from school one afternoon down a country road, not very traveled. Me and my son and we topped a hill, and as we topped the hill on the dirt road, over about a five-foot fence jumped this creature, and it seemed to be in slow motion. You know he was going, going, going. He ran across the road. He went over the next fence, and they were brand new fences. They were real tight. They were real high, real strong. And we approached it, and he was gone into the woods. So I lived about 3 miles from there, and about a week later, at night my dogs were barking, barking, barking, all night. And so about three o'clock in the morning I decided to get up, go out, and let them out of the kennel. I walked about 25 yards and I heard that exact same scream, yell that you've taped before of the Bigfoot, you know.
+
+[03:07:49] Art Bell:  
+Right.
+
+[03:07:49] Caller 16 (Emily):  
+And I stopped dead still in the middle of the night. I thought, Oh my gosh, what is this? And I had 10 more feet to go to the dogs, so I ran to the pen. I let the dogs out, and the dogs ran straight to the house. Well, the next day, I had a post in the ground that was cemented in the ground about a foot deep in the ground, and that thing was broke off, smooth at the ground, and I don't know how it could have gotten broke off. But the sound that I've heard on your program was the exact same sound I saw.
 
 [03:08:21] Art Bell:  
 That blood-chilling scream.

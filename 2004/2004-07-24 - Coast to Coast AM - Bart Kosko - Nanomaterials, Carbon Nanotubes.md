@@ -476,7 +476,13 @@ Usually, Art, when we throw that favorite adjective "smart" or "intelligent" abo
 Like water.
 
 [00:58:53] Bart Kosko:  
-Exactly. So if you shoot this shear thickening fluid, what they found was that suddenly it becomes rigid and absorbs the shock in that way. And then when that energy dissipates, it goes back to being soft. And a lot of the conjectures and many people looking at nano kind of structures to aid body armor have that same principle that you have a lot of, and we're looking at that as well. A lot of local decision-making units, and when there's a big change in the environment, like a bullet or heat or who knows what, or even a poison, that there's an appropriate change in the vest. So, some models propose using different kind of metals distributed around the fibers. You have to understand another thing about carbon nanotubes are, is that they can behave depending on how the chicken wire is twisted, either as a metal or as an insulator, even or the semiconductor. So you could achieve that by weaving appropriate nanotubes in, or using other methods.
+Exactly. So if you shoot this shear thickening fluid, what they found was-
+
+[00:58:59] Art Bell:  
+Huh.
+
+[00:58:59] Bart Kosko:  
+That suddenly it becomes rigid and absorbs the shock in that way. And then when that energy dissipates, it goes back to being soft. And a lot of the conjectures and many people looking at nano kind of structures to aid body armor have that same principle that you have a lot of, and we're looking at that as well. A lot of local decision-making units, and when there's a big change in the environment, like a bullet or heat or who knows what, or even a poison, that there's an appropriate change in the vest. So, some models propose using different kind of metals distributed around the fibers. You have to understand another thing about carbon nanotubes are, is that they can behave depending on how the chicken wire is twisted, either as a metal or as an insulator, even or the semiconductor. So you could achieve that by weaving appropriate nanotubes in, or using other methods.
 
 [00:59:50] Art Bell:  
 Professor, how is the knowledge to act programmed into the material? How does it know or understand to make that decision? What have you done to give it that-

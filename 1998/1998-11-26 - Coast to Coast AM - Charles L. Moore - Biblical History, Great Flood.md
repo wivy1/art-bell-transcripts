@@ -1726,7 +1726,13 @@ Yes, they do.
 Would you instead refer to Genesis?
 
 [01:45:21] Charles L. Moore:  
-No, I would try to explain Genesis in terms of the Big Bang. Rather, the thing is, I know a lot of people don't like the Big Bang theory, but I rather like it, and the reason I like it is because of what it deals with, and this is pretty abstract mathematics, the non-dimensional point, and this is a Kabbalistic concept from the Kabbalah of the Jews in the Middle Ages, it's called Kether, and Kether is the manifestation point of the Sefirot that our friend the lady was just talking about. And the idea of it is, it's a non-dimensional point, and points are all non-dimensional, of course, in which the unmanifest reality manifests as reality. Now I say that again: the non-dimensional point at which unmanifest reality manifests as reality, the way we know it. Now this point is clearly demonstrated by black hole theory among scientists, which is the idea that a black hole, which is at the center of our galaxy, for instance, has a tremendous appetite, and it rather eats up the galaxy as it goes over hundreds of billions of years. But the idea of it is that it is a place where mass is condensed to such a smallness as to make it almost impossible to imagine. For instance, just as a general idea, that if the Earth were in the black hole, it would be a microscopic planet.
+No, I would try to explain Genesis in terms of the Big Bang. Rather, the thing is, I know a lot of people don't like the Big Bang theory, but I rather like it, and the reason I like it is because of what it deals with, and this is pretty abstract mathematics, the non-dimensional point, and this is a Kabbalistic concept from the Kabbalah of the Jews in the Middle Ages, it's called Kether, and Kether is the manifestation point of the Sephirah that our friend the lady was just talking about.
+
+[01:45:54] Art Bell:  
+Mm-hmm.
+
+[01:45:55] Charles L. Moore:  
+And the idea of it is, it's a non-dimensional point, and points are all non-dimensional, of course, in which the unmanifest reality manifests as reality. Now I say that again: the non-dimensional point at which unmanifest reality manifests as reality, the way we know it. Now this point is clearly demonstrated by black hole theory among scientists, which is the idea that a black hole, which is at the center of our galaxy, for instance, has a tremendous appetite, and it rather eats up the galaxy as it goes over hundreds of billions of years. But the idea of it is that it is a place where mass is condensed to such a smallness as to make it almost impossible to imagine. For instance, just as a general idea, that if the Earth were in the black hole, it would be a microscopic planet.
 
 [01:47:03] Art Bell:  
 Oh yes. Oh, indeed.

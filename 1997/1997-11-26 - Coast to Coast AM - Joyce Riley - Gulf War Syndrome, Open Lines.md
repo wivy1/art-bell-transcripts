@@ -338,7 +338,7 @@ To listen. Did you receive the tape? Did you listen to it?
 Yes, I'm sure we've got it. But I don't recall having listened to it yet. I. You've got to understand that the show is so doggone big now that we bring our mail in here in bins, gigantic bins, and we're behind. So yes, of course, if you sent it, I'm sure I have it. But I can't tell you I've already listened
 
 [00:32:54] Caller 3 (Ken):  
-Because I because in that letter I wrote a three-page letter. General text letter, the other one is the text of the Area 51 conversation, and the other one are the eight reversals, legitimate reversals that I found, and which I explained to you on the air.
+Because I because in that letter I wrote a three-page letter. One is the general text letter, the other one is the text of the Area 51 conversation, and the other one are the eight reversals, legitimate reversals that I found, and which I explained to you on the air.
 
 [00:33:11] Art Bell:  
 Well, there shouldn't be a difference. In other words, reversals should be reversals should be reversals, right? And if there is a reversal there, and it is clear and not metaphoric, in other words, open to interpretation, now it should be the it should be read the same by everybody.
@@ -404,10 +404,10 @@ If what he says is correct, and this does happen in 1999, I was thinking that Gr
 Well, there is that, and I was talking to my webmaster Keith earlier, and he said, "You know, this sure will take care of the year 2000 problem."
 
 [00:36:52] Caller 4 (Robert):  
-It will. Well, you know, it also made me think that I better go on that cruise next. Was it May? You said May.
+It will. Well, you know, it also made me think that I better go on that cruise next. Was it May, you said?
 
 [00:36:59] Art Bell:  
-That's right. It's in May.
+May. That's right. It's in May.
 
 [00:36:59] Caller 4 (Robert):  
 Yeah, I've never been on a cruise, and I thought, of course, I'm used to having the best. I hope they've got a luxury suite for me.

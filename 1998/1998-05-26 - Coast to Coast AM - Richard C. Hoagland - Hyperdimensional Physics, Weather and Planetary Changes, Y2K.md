@@ -860,7 +860,13 @@ Remember all the records that were broken?
 Yes.
 
 [00:51:48] Richard C. Hoagland:  
-Remember the jumping records and the hurdle records and the running records?
+Remember the jumping records
+
+[00:51:50] Art Bell:  
+Yes.
+
+[00:51:51] Richard C. Hoagland:  
+and the hurdle records and the running records?
 
 [00:51:52] Art Bell:  
 I remember.
@@ -1544,7 +1550,13 @@ That would mean that the speed of light had to have changed by a substantial fra
 Yes,
 
 [01:33:34] Richard C. Hoagland:  
-The guys who everyone claims now validated relativity and proved that the Earth was not moving through the ether. Therefore, you throw out the ether. The speed of light seemed to be constant, no matter which way you measured it-forward, back, up, down, left, right. Right. They actually, one of them, I think, is Michelson, went on to measure two-way round-trip times for the speed of light at Mount Wilson, Southern California, and significant changes, Art, in the speed of light. So if you crank those changes into the model for the Schumann resonance change, doesn't work. Even the maximum change, either observed or in the model, doesn't produce the changing Schumann resonance. So then I went and I looked at the other parameter, which is the magnetic field, because you're not dealing with a mirror, but with a plasma.
+The guys who everyone claims now validated relativity and proved that the Earth was not moving through the ether. Therefore, you throw out the ether. The speed of light seemed to be constant, no matter which way you measured it-forward, back, up, down, left, right.
+
+[01:33:48] Art Bell:  
+Right.
+
+[01:33:49] Richard C. Hoagland:  
+They actually, one of them, I think, is Michelson, went on to measure two-way round-trip times for the speed of light at Mount Wilson, Southern California, and found significant changes, Art, in the speed of light. So if you crank those changes into the model for the Schumann resonance change, doesn't work. Even the maximum change, either observed or in the model, doesn't produce the changing Schumann resonance. So then I went and I looked at the other parameter, which is the magnetic field, because you're not dealing with a mirror, but with a plasma.
 
 [01:34:22] Art Bell:  
 Right.
@@ -1718,7 +1730,13 @@ Control these forces, and the model predicts how we can do it.
 And how much time have we got in this segment?
 
 [01:39:43] Art Bell:  
-Enough for me to ask you that question again, and the question is: at present rates of change, assuming that the curve continues for another say thousand years, yep. At what point in between now thousand years from now, will there be enough change that we will no longer be able to environmentally exist?
+Enough for me to ask you that question again, and the question is: at present rates of change, assuming that the curve continues for another say thousand years,
+
+[01:39:54] Richard C. Hoagland:  
+Yep.
+
+[01:39:55] Art Bell:  
+At what point in between now and a thousand years from now, will there be enough change that we will no longer be able to environmentally exist?
 
 [01:40:05] Richard C. Hoagland:  
 Unknown at the moment. I do believe that the change is specific. It's not planetary. In other words, everything is not bad all over. There are regions. What this will force is migrations from those regions where conditions are not conducive to normal existence to regions which are more stable. That's part of the planetary grid.
@@ -2108,7 +2126,19 @@ You know, I actually saw the first one, and then something happened, and I forgo
 Okay, well they give one segment to Apollo 13, but they were very light on the technical side of things.
 
 [02:06:12] Richard C. Hoagland:  
-Okay, on the way home, remember, they've turned everything off, and they've got their trajectory lined up, so they're going to enter the ocean or enter the atmosphere over the Pacific Ocean, and hopefully things work right. Right. They detected a mysterious shallowing of the trajectory. Remember that?
+Okay, on the way home, remember, they've turned everything off, and they've got their trajectory lined up, so they're going to enter the ocean or enter the atmosphere over the Pacific Ocean,
+
+[02:06:19] Art Bell:  
+Right.
+
+[02:06:20] Richard C. Hoagland:  
+and hopefully things work, right?
+
+[02:06:21] Art Bell:  
+Right.
+
+[02:06:22] Richard C. Hoagland:  
+They detected a mysterious shallowing of the trajectory. Remember that?
 
 [02:06:27] Art Bell:  
 Yes.
@@ -2432,13 +2462,37 @@ He paused because of the nuclear threat. I probably am in the minority when I sa
 Yeah, I've thought about that myself. Well, if India has it, then if India
 
 [02:27:22] Richard C. Hoagland:  
-Obviously easy to demonstrate how terrible that even madmen. We're not talking terrorists now. Remember, these are two nations that have national interests. They're not like Saddam Hussein. Saddam Hussein's interests are deviant on the world stage. Yes, but Pakistan and India both have national interests. They are highly competitive. If they're both equal, even with nuclear technology, I believe it will stabilize the region and not destabilize it. Well, I could be wrong.
+Obviously easy to demonstrate how terrible that even madmen. We're not talking terrorists now. Remember, these are two nations that have national interests. They're not like Saddam Hussein. Saddam Hussein's interests are deviant
+
+[02:27:35] Art Bell:  
+Yes.
+
+[02:27:36] Richard C. Hoagland:  
+on the world stage.
+
+[02:27:37] Art Bell:  
+Yes.
+
+[02:27:38] Richard C. Hoagland:  
+But Pakistan and India both have national interests. They are highly competitive. If they're both equal, even with nuclear technology, I believe it will stabilize the region and not destabilize it. Well, I could be wrong.
 
 [02:27:51] Art Bell:  
-If this model is a constant, Richard, then yes, I too have thought that if India has the bomb, then if I were a Pakistani, I'd damn well get it, and then there will be this cold war type standoff where everybody realizes it's suicidal.
+If this model is a constant, Richard, then yes, I too have thought that if India has the bomb, then if I were a Pakistani, I'd damn well get it, and then there will be this cold war type standoff where everybody realizes it's suicidal. Maybe.
 
-[02:28:09] Richard C. Hoagland:  
-Maybe because there is right intelligence as we are. Maybe we don't. The idea. The idea.
+[02:28:10] Richard C. Hoagland:  
+Because they're as bright-
+
+[02:28:11] Art Bell:  
+Maybe.
+
+[02:28:12] Richard C. Hoagland:  
+intelligent as we are.
+
+[02:28:12] Art Bell:  
+Maybe. We don't-
+
+[02:28:13] Richard C. Hoagland:  
+The idea, the idea-
 
 [02:28:15] Art Bell:  
 We don't have enough examples yet, Richard, to conclude that.
@@ -2453,25 +2507,37 @@ Yes, that is our one example.
 Exactly,
 
 [02:28:24] Art Bell:  
-But it's not an example. MAD, mutual assured destruction
+But it's not an example. MAD, mutual assured destruction may not be a constant.
 
 [02:28:28] Richard C. Hoagland:  
-May not be a crisis. Remember the ups and downs our relationship went through. Remember the you know we had that you know bemused radar hits off the moon.
+Now, remember the ups and downs our relationship went through. Remember the, you know, we had
+
+[02:28:33] Art Bell:  
+Sure.
+
+[02:28:34] Richard C. Hoagland:  
+that, you know, BMEWS radar hits off the moon
 
 [02:28:36] Art Bell:  
-Yep,
+Yep.
 
 [02:28:36] Richard C. Hoagland:  
-Were misread as missiles.
+that were misread as missiles.
 
 [02:28:37] Art Bell:  
 Yep,
 
 [02:28:38] Richard C. Hoagland:  
-We had a weird guy in the White House who you know put us on DEFCON three or four at one point. I'm talking about Richard Nixon at the end of his presidency. We had all kinds of possible traps that could have fallen in. Where Cuba? Nuked everybody.
+We had a weird guy in the White House who you know put us on DEFCON three or four at one point. I'm talking about Richard Nixon at the end of his presidency. We had all kinds of possible traps that could have fallen into-
+
+[02:28:51] Art Bell:  
+We had Cuba.
+
+[02:28:51] Richard C. Hoagland:  
+obliterated everybody.
 
 [02:28:52] Art Bell:  
-Where Cuba?
+We had Cuba.
 
 [02:28:52] Richard C. Hoagland:  
 And we had Cuba, and we had people arguing about invasion of Cuba, and we now know, a la McNamara, that they had tactical nukes, and if we had gone in, there would have been a holocaust. But we didn't. Wiser and saner heads prevailed because there was a sobering effect of having that kind of power. There is an interesting ironic karma to this, right? Remember what Oppenheimer said after the first nuclear test? He quoted from the Vedas. And I become death, the destroyer of worlds.

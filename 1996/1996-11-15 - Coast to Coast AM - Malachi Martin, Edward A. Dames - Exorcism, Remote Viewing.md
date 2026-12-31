@@ -83,10 +83,10 @@ Yes.
 And I was wondering if you knew the cardinal, if you ever met him, and if you had anything to say to those folks in Chicago who surely are going to miss him.
 
 [00:07:45] Malachi Martin:  
-Well, I'll tell you, the the all death is sort of a symbol of human defeat. You know, a life ends, and this end life ended rather abruptly. We did know that the cardinal was ill for quite a while, and I think they said pancreatic cancer, the ultimate identified cause. But it was a quick end because we did not expect it to be so sudden, and as in many cases like that, it's overnight almost. He disappears into the cold of eternity, as the French, le froid éternel, into the cold eternity. Although eternity itself needn't be so cold at all. That, if it's lit up by the love of God, or the fires of hell, whichever really one ends up with. So it's always a defeat. It's always a sense of loss, and that's what. Cardinal Bernardin was a very distinguished cleric. He he comes from came from South Carolina, and he ended up in the most populous and important Roman Catholic community of Chicago. In his final apotheosis, in his final development, he is missed because of the central position he occupied, and that position should be summed up, frankly and honestly, as being the man in charge of a huge
+Well, I'll tell you, the the all death is sort of a symbol of human defeat. You know, a life ends, and this end life ended rather abruptly. We did know that the cardinal was ill for quite a while, and I think they said pancreatic cancer, the ultimate identified cause. But it was a quick end because we did not expect it to be so sudden, and as in many cases like that, it's overnight almost. He disappears into the cold of eternity, as the French, le froid éternel, into the cold eternity. Although eternity itself needn't be so cold at all. That, if it's lit up by the love of God, or the fires of hell, whichever really one ends up with. So it's always a defeat. It's always a sense of loss, and that's what. Cardinal Bernardin was a very distinguished cleric. He he comes from came from South Carolina, and he ended up in the most populous and important Roman Catholic community of Chicago. In his final apotheosis, in his final development, he is missed because of the central position he occupied, and that position should be summed up, frankly and honestly, as being the man in charge of a huge machine.
 
 [00:09:14] Art Bell:  
-Machine. Many thought that he might have been the first American pope.
+Many thought that he might have been the first American pope.
 
 [00:09:19] Malachi Martin:  
 Yes, he he himself indeed would like to have been pope, and in the last big public statement of his, which amazed a lot of people and which we'll describe briefly in a moment, he sounded a papal note. That was a press conference and declaration he held in a couple of weeks ago only, in which he proposed that Catholics should seek a new ground of unity, as he called it, and this was astounding, aren't because for Catholics traditionally, since the time of the Emperor Constantine, the ground for unity has always been the papacy itself, the leader. And this time, Cardinal Bernardin was stepping out, and his fellow cardinals in the United States, especially Cardinal Law of Boston and O'Connor of New York, and the man in Philadelphia, the cardinal there, they disagreed with what he said because they recognized immediately the papal conclave character of that statement. What Bernardin was doing that day was stating what he thought the church should become. It was a papal speech, and I think that by that time he knew that he was doomed to die soon. But still, in all, he made a pitch for it because he did belong and was the leader of a faction amongst the cardinals, which is a very powerful faction. And that faction would rather diminish the importance of the papacy completely and make it much more an affair of consensus amongst the great cardinals and bishops of the church. So that was his contribution to it, and it stirred a lot of ire in Rome, and it stirred a lot of controversy here. Now, then, as regards his achievement as such, one cannot say that Catholicism flourished during his reign as Cardinal Archbishop of Chicago. Only one out of every six Catholics goes to mass in Chicago.
@@ -1347,10 +1347,10 @@ All right. I want to ask you about those three areas: that is, population, the o
 It's a pleasure to be here, and it's still early morning.
 
 [01:33:03] Art Bell:  
-It is, well, it is, yes, early morning. Early
+It isn- well, it is, yes, early morning. Would you look at that.
 
 [01:33:06] Malachi Martin:  
-Morning, and this conversation is so stimulating that I find it difficult to imagine going to sleep. Although I'm sure if you told me to go to sleep, I would do so immediately. In that lovely, that lovely condition.
+It is early morning, and this conversation is so stimulating that I find it difficult to imagine going to sleep. Although I'm sure if you told me to go to sleep, I would do so immediately. In that lovely, that lovely condition.
 
 [01:33:18] Art Bell:  
 All right.

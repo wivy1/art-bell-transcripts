@@ -581,7 +581,7 @@ Yes. For some reason, I was under the impression that Uri Geller was dead.
 No.
 
 [01:10:29] Caller 2 (Darren):  
-I didn't know where I got that idea, but I've read some of his books from quite a while ago actually, and I caught just the very end of the show that she didn't. She had him on.
+I didn't know where I got that idea, but I've read some of his books from quite a while ago actually, and I caught just the very end of the show that she did, and she had him on.
 
 [01:10:41] Art Bell:  
 Uh-huh.

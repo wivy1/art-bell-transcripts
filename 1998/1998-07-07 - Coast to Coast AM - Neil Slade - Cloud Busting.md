@@ -119,7 +119,7 @@ And I wouldn't even know. We don't even learn that in school anymore. What do yo
 Well, I just said centigrade. You weren't listening. I said 41, 42 degrees centigrade. So I got 41, 42.
 
 [00:15:54] Caller 2:  
-I've got in there before, not for a few years ago, but.
+It's gotten there before, not for a few years though, but-
 
 [00:15:56] Art Bell:  
 Ever up there?
@@ -809,7 +809,7 @@ Yeah, you're right. But a lot of us don't. But I think, in my opinion, from a Ch
 All right, I appreciate the call.
 
 [00:37:35] Caller 12 (Meredith):  
-Thanks, Lord.
+Thanks, Art.
 
 [00:37:36] Art Bell:  
 You take care. I think, from the point of view of many out there, of all kinds of disciplines, it's going to keep getting worse. The prophets, the religious people, people like Father Malachi Martin and many more, they know it. And if you listen to this show carefully, you know it too. The next step, I think, is to prepare.
@@ -1004,10 +1004,16 @@ Okay, but yes, but competitiveness is an important attribute for human beings.
 In a play type of environment. Well, you know when we have a football game, we know we're not really going to kill the other team.
 
 [00:52:44] Art Bell:  
-We wish for it sometimes. I've thought about it many times to break his leg.
+We wish for it sometimes. I've sat in front of my television many times, said,
+
+[00:52:47] Neil Slade:  
+But we're sort of in this half-
+
+[00:52:48] Art Bell:  
+"Break his leg!"
 
 [00:52:50] Neil Slade:  
-Break his leg. We're sort of in that halfway, like halfway between reptile and mammal. If everyone were in completely cooperative behavior at a football game, both teams would just start hugging each other and singing songs. Okay, so you've got to
+Break his leg. We're sort of in that halfway, like halfway between reptile and mammal. If everyone were in completely cooperative behavior at a football game, both teams would just start hugging each other and singing songs. Okay, so you've got to- in sport-
 
 [00:53:08] Art Bell:  
 Exactly right. Throw up.
@@ -2165,7 +2171,13 @@ But I felt a need to say it because of the conversation last night. So I really 
 Well, this is what George Green, when people used to come to his house 20 years ago and learn instant meditation, he would do two things. He would say, "Okay, first we're going to astral project into your future without meditation. What do you see?" And he had this amazing ability that people would be able to astral project 10 minutes within walking in his front door, and people would go into the future and they would see the consequences, what their life was like if they just kept doing the same stupid kinds of things, and if they didn't meditate or if they acted in selfish ways. Okay, so he would deliberately say, okay, look at the dark side. Okay, and then say, okay, now let's look at it. If you meditate for 10 minutes a day, okay, and if you change your life in this way, then what do you see? And then they saw the other side of the coin.
 
 [02:19:28] Art Bell:  
-Can interject something, and maybe you will have a word or two to say about this? And then at the bottom of the hour, after the break, I want to go to calls. I've got to go to calls. Okay. I want to say this. I have never had an out-of-body experience, but I think I just had one. I was in Paris, and I'm not going to be able to say words that are going to convey what I felt to you. But I was sleeping, ostensibly, kind of very lightly sleeping or not sleeping, and the damnedest thing happened. There was no warning. There was no humming. There was no paralysis. There was none of that baloney. I simply shot up out of my body to a high altitude, and I have never felt so ecstatic. So there are simply not words to describe what I felt at that instant. And I was so surprised, I was so shocked, I was so amazed that I woke my wife up, which she did not at that moment appreciate to tell her about. And even now, there is believe me, believe me when I tell you, there is no way to convey to you words that would make you understand what I felt. It was such an ecstatic experience. It was such a sudden, instantaneous freedom, but it lasted a very, very short time. I simply at the speed of, with an acceleration that you can barely imagine, and no feeling of acceleration. You know, like the astronauts who get in the shuttle and blast off. They have big acceleration. I had acceleration without the physical feeling of acceleration. Now that sounds strange, but it is true.
+Can I interject something, and maybe you will have a word or two to say about this? And then at the bottom of the hour, after the break, I want to go to calls. I've got to go to calls. But-
+
+[02:19:37] Neil Slade:  
+Okay.
+
+[02:19:38] Art Bell:  
+I want to say this. I have never had an out-of-body experience, but I think I just had one. I was in Paris, and I'm not going to be able to say words that are going to convey what I felt to you. But I was sleeping, ostensibly, kind of very lightly sleeping or not sleeping, and the damnedest thing happened. There was no warning. There was no humming. There was no paralysis. There was none of that baloney. I simply shot up out of my body to a high altitude, and I have never felt so ecstatic. So there are simply not words to describe what I felt at that instant. And I was so surprised, I was so shocked, I was so amazed that I woke my wife up, which she did not at that moment appreciate to tell her about. And even now, there is believe me, believe me when I tell you, there is no way to convey to you words that would make you understand what I felt. It was such an ecstatic experience. It was such a sudden, instantaneous freedom, but it lasted a very, very short time. I simply at the speed of, with an acceleration that you can barely imagine, and no feeling of acceleration. You know, like the astronauts who get in the shuttle and blast off. They have big acceleration. I had acceleration without the physical feeling of acceleration. Now that sounds strange, but it is true.
 
 [02:21:21] Neil Slade:  
 Oh, I believe you a hundred percent.
@@ -3008,10 +3020,13 @@ All right, caller.
 Yes.
 
 [03:07:59] Art Bell:  
-Okay, good. There you are. Wildcard line, you're on the air with Neil. First-time callers, call area 702-727-1222.
+Okay, good. There you are. Wildcard line, you're on the air with Neil.
+
+[03:08:03] Announcer (recording):  
+First-time callers, call area 702-727-1222.
 
 [03:08:09] Caller 23 (Mom USA):  
-Because Florida.
+Coast, Florida.
 
 [03:08:10] Art Bell:  
 Okay, hold on a sec. You're not allowed to give your last name on the air, so we're going to have to start all over again, and it's the only rule we have: no last name. So your first name is
@@ -3020,7 +3035,19 @@ Okay, hold on a sec. You're not allowed to give your last name on the air, so we
 Mom USA.
 
 [03:08:22] Art Bell:  
-Okay. In Florida, in the fires. All right.
+Okay.
+
+[03:08:23] Caller 23 (Mom USA):  
+In Florida.
+
+[03:08:24] Art Bell:  
+In Florida.
+
+[03:08:24] Caller 23 (Mom USA):  
+With the fires.
+
+[03:08:25] Art Bell:  
+All right.
 
 [03:08:27] Caller 23 (Mom USA):  
 So my question is, if I'm right here with the fires, and I think really hard about this, along with everyone in Palm Coast,
@@ -3029,13 +3056,13 @@ So my question is, if I'm right here with the fires, and I think really hard abo
 Right,
 
 [03:08:37] Caller 23 (Mom USA):  
-Who are probably sleeping right now, so I don't think that's going to be highly. They're dreaming of
+Who are probably sleeping right now, so I don't think that's going to be highly effective, but-
 
-[03:08:42] Neil Slade:  
-Rain.
+[03:08:41] Neil Slade:  
+They're dreaming of rain.
 
 [03:08:43] Caller 23 (Mom USA):  
-Rain?
+Pardon me?
 
 [03:08:44] Neil Slade:  
 They're probably dreaming of rain.

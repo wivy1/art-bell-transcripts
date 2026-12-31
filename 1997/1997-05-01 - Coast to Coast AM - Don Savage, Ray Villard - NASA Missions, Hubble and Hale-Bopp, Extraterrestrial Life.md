@@ -119,10 +119,7 @@ Yes, yes, sir.
 Claiming that we had a sharper picture but we degraded it.
 
 [00:14:45] Ray Villard:  
-Yes, sir. Yeah, no, that's pretty far-fetched, sir. We our astronomers go to great deal, great effort to try and extract as much sharpness. I can't imagine any reason why one would want to go out of the way to do that. These pictures are worked on very hard by Dr. Weaver and other astronomers, and they represent
-
-[00:15:09] Ray Villard:  
-Hubble at its peak performance.
+Yes, sir. Yeah, no, that's pretty far-fetched, sir. We our astronomers go to great deal, great effort to try and extract as much sharpness. I can't imagine any reason why one would want to go out of the way to do that. These pictures are worked on very hard by Dr. Weaver and other astronomers, and they represent Hubble at its peak performance.
 
 [00:15:10] Art Bell:  
 All right, Don. Let me address a question to you.
@@ -224,10 +221,16 @@ Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1
 Now here again, Art Bell.
 
 [00:21:39] Art Bell:  
-Good morning, NASA is here in the personages of Don Savage and Ray Villard. get back to them in a moment. K-R-C, or in numbers, 1-888-465-3572. Back now to Don Savage and Ray Villard, gentlemen. Good
+Good morning, NASA is here in the personages of Don Savage and Ray Villard. get back to them in a moment. K-R-C, or in numbers, 1-888-465-3572. Back now to Don Savage and Ray Villard. Gentlemen?
+
+[00:21:59] Don Savage:  
+Good morning.
+
+[00:22:00] Ray Villard:  
+Hello.
 
 [00:22:00] Art Bell:  
-Morning. Good morning again. All right. Back for a second to the Brookings Report. I can say his name, though you might not. His name is Richard Hoagland. He's been a guest here a bunch of times. He's one of the first people who've been saying things that no doubt have brought you to the program. Now, I have one great disagreement with Richard, and I've had it for a long time regarding the Brookings Report and its conclusions about how our institutions all sorts would react to announcement of life, and I'm here referring now to more than microbial life found in a rock from Mars. I happen to believe that the Brookings Report is probably right, and you know I sit here and do talk radio, and I talk to people of all stripes and sorts. I've done it for years, and I can tell you that a lot of fundamentalist religious folks out there would find the discovery of life extremely disturbing to their belief systems, and that it would cause quite a bit of social disruption. I believe that Richard Hoagland does not, and are you suggesting to me that you, in effect, agree with Richard that those findings with regard to Brookings are not true anymore?
+Good morning again. All right. Back for a second to the Brookings Report. I can say his name, though you might not. His name is Richard Hoagland. He's been a guest here a bunch of times. He's one of the first people who've been saying things that no doubt have brought you to the program. Now, I have one great disagreement with Richard, and I've had it for a long time regarding the Brookings Report and its conclusions about how our institutions all sorts would react to announcement of life, and I'm here referring now to more than microbial life found in a rock from Mars. I happen to believe that the Brookings Report is probably right, and you know I sit here and do talk radio, and I talk to people of all stripes and sorts. I've done it for years, and I can tell you that a lot of fundamentalist religious folks out there would find the discovery of life extremely disturbing to their belief systems, and that it would cause quite a bit of social disruption. I believe that Richard Hoagland does not, and are you suggesting to me that you, in effect, agree with Richard that those findings with regard to Brookings are not true anymore?
 
 [00:23:25] Don Savage:  
 Well, again, I don't call them findings exactly. Conclusions. They were, I guess, suggestions of the kinds of reactions that might occur, and they ran the gamut from you know disruptions and certainly in some societies and cultures would react more strongly than others, and then at the other end of the scale, it could possibly you know bring the world together in a new unity. So it just was all over the place in terms of what they said are possibilities, and we need to study it more. And that was really their bottom line: was this really needs to be studied by sociologists before we really understand.
@@ -398,10 +401,10 @@ Well, of all those you just mentioned, Don, do any of them have the possibility 
 You know, we never really know what discoveries are going to be made by spacecraft. But you know, certainly when you talk about life in our solar system, we outside of the Earth, of course, we look at Mars and we look at Europa. And with this recent excitement about Europa, and then of course these two missions, they were proposed that weren't selected. I think that there was some disappointment that people may have erroneously thought that we were just backing away for some inexplicable reason, but let me tell you that that's that's not true. We're not backing away from Europa. These two particular missions weren't deemed as being as high of scientific value to answer the kinds of questions that we would like as the others. But again, tell you what we are doing with Europa.
 
 [00:51:21] Art Bell:  
-Again, though, my question was: Do any of the missions that you mentioned have as much possibility of discovery of life as would a mission to Europa with the proper configuration? Well,
+Again, though, my question was: Do any of the missions that you mentioned have as much possibility of discovery of life as would a mission to Europa with the proper configuration?
 
 [00:51:35] Don Savage:  
-Specifically, I don't think that any of these missions were designed to look for life, and I don't really know whether the two Europa missions were I really don't know enough about those particular Europa missions, so I guess I can't answer that exactly. But let me tell you what we are doing with Europa. We have just extended the Galileo mission that is already at Jupiter to make eight more close flybys of Europa. We have done this $30 million study to make these flybys. What they have done is is find savings from other parts of that program and to fund these studies of eight more flybys. That's going to give us a huge amount of information. We also have requested $10 million in funding for FY98, that's fiscal year 98 funding for technology research on future missions to planets, including you know Europa, and that'll be a major topic of discussion at workshops this summer to determine how we can adequately follow up on the discoveries that we've made at Europa. There's a number of really interesting proposals that have come up, and to be able to do these successfully and spend the tax dollar wisely, so that we would have a the very best chance of finding life or signs of life or conditions that would be conducive for life. That's the kind of thing that we would want to ensure that we would be able to do. And as a taxpayer, certainly would want to have a mission that would have the best chance of doing that.
+Well, specifically, I don't think that any of these missions were designed to look for life, and I don't really know whether the two Europa missions were I really don't know enough about those particular Europa missions, so I guess I can't answer that exactly. But let me tell you what we are doing with Europa. We have just extended the Galileo mission that is already at Jupiter to make eight more close flybys of Europa. We have done this $30 million study to make these flybys. What they have done is is find savings from other parts of that program and to fund these studies of eight more flybys. That's going to give us a huge amount of information. We also have requested $10 million in funding for FY98, that's fiscal year 98 funding for technology research on future missions to planets, including you know Europa, and that'll be a major topic of discussion at workshops this summer to determine how we can adequately follow up on the discoveries that we've made at Europa. There's a number of really interesting proposals that have come up, and to be able to do these successfully and spend the tax dollar wisely, so that we would have a the very best chance of finding life or signs of life or conditions that would be conducive for life. That's the kind of thing that we would want to ensure that we would be able to do. And as a taxpayer, certainly would want to have a mission that would have the best chance of doing that.
 
 [00:53:19] Art Bell:  
 You understand why the public is mystified and somewhat upset to first hear about the great possibility of life and then to hear a mission is not going to go there. I mean, again, from a public relations point of view, it seems all wrong.
@@ -550,11 +553,8 @@ Well, yeah, you mentioned Dr. Malin. He, in fact, is the principal investigator 
 [01:09:17] Art Bell:  
 Okay. You seemed early on after the original images not to be at all interested, actively almost disinterested in re-imaging that area, talking about the shadows and so forth. And today's statements seem markedly different. Is that a result of scientific discovery in playing with the images, the old images we have, or is it a result of public pressure, Don?
 
-[01:09:40] Don Savage:  
-I think that we're.
-
 [01:09:44] Don Savage:  
-Interested in the Cydonia region. This is a fairly extensive region of what they call fretted terrain on Mars, of which the face formation and some other formations around there are in that area. That region is very scientifically interesting, and they have always included that on the list of images that they want to get to try to understand the terrain better and how the features may have been geologically formed and affected and evolved over time, which may tell us a lot about the water and the atmospheric conditions and the geology of Mars early in its history, so those kinds of things have always been very interesting. The face itself, to the degree that you know, people have enhanced the pictures. I don't think that the scientists that and planetary geologists that I've talked to feel that there's just not enough there to convince them that this is anything but a natural formation or that could have been formed by natural means. They can think of any number of explanations until we get better pictures that maybe would say something else. You know, it's a wait and see attitude. They feel that you know certainly worth going back and taking pictures. We know that the public is interested in it, and it's a you know when we first released the pictures back in 1976, we got a little bit of interest at that point, and you know, we acknowledge that, and we certainly want to let the public know when we're going to image that area.
+I think that we're very interested in the Cydonia region. This is a fairly extensive region of what they call fretted terrain on Mars, of which the face formation and some other formations around there are in that area. That region is very scientifically interesting, and they have always included that on the list of images that they want to get to try to understand the terrain better and how the features may have been geologically formed and affected and evolved over time, which may tell us a lot about the water and the atmospheric conditions and the geology of Mars early in its history, so those kinds of things have always been very interesting. The face itself, to the degree that you know, people have enhanced the pictures. I don't think that the scientists that and planetary geologists that I've talked to feel that there's just not enough there to convince them that this is anything but a natural formation or that could have been formed by natural means. They can think of any number of explanations until we get better pictures that maybe would say something else. You know, it's a wait and see attitude. They feel that you know certainly worth going back and taking pictures. We know that the public is interested in it, and it's a you know when we first released the pictures back in 1976, we got a little bit of interest at that point, and you know, we acknowledge that, and we certainly want to let the public know when we're going to image that area.
 
 [01:11:29] Art Bell:  
 All right, let me address this to Ray. Ray, if there were not a civilization on Earth, cities and other signs of civilization, and we had an orbiting spacecraft or the equivalent of Hubble in Mars orbit, and we looked at Earth, what would we probably conclude about the Giza area of Egypt and the pyramids there? Would we conclude that this is a trick of light and shadow?
@@ -701,10 +701,7 @@ That's both of us. of us. Yeah, and in fact I'd like to comment on that question
 All right, good. It is an important one. My guests are Don Savage and Ray Villard, both from NASA. A very unusual opportunity to ask the people of NASA questions. Now I am going to try and open the phone lines. As you know, I've got a new phone system here, and so I trust that it will work properly. But when we come back, we will deal with the question of who would be told and when, and we'll try and get the phone lines open. Okay, that's the deal. I'm Art Bell, and from the High Desert, this is CBC.
 
 [01:24:01] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC
-
-[01:24:28] Ross Mitchell (recording):  
-Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:24:28] Art Bell:  
 It is. I'm Art Bell, and my guests are Don Savage and Ray Villard, both NASA personnel. Don Savage, the Public Affairs Officer for the Office of Space Science, and Ray Villard, the Public Affairs Officer for Space Telescope Science Institute, have kindly agreed to stay another hour. So we'll try some phone calls here in a bit. No guarantees. I want to talk to you for a second. Again, Don Savage and Ray Villard from NASA, gentlemen, we're back on the air. The question before the top of the hour was an intriguing one, I guess, and that was if NASA, through whatever investigation, whether through Hubble or through one of our probes, were to discover something amazing, life, even intelligent life. I ask first: Would you, as public affairs officers, in your own opinion, honest opinion, be told immediately about that? And then, of course, would the public be told about that? You were beginning to respond to that.
@@ -740,10 +737,10 @@ Okay. Well, I was giving you the previous example because that is something that
 Okay, so there would be a period of time when the government would consider how to deal with all this and how to deal it out to the public.
 
 [01:30:12] Don Savage:  
-Well, depending on how this how the information came to light. Let's say in your example, the you know an alien space. Okay, here's a good example. We've got a spacecraft going to fly by next month an asteroid Mathilde. Right. The near spacecraft will be able to get some pictures. They they will be they won't be the highest quality. They'll have to work on them a little bit, but we'll have those coming back on the day of that that it is passing by there late in June and the reporters will be, you know, we certainly hope will be interested and will be there. We'll be watching them come in. Let's say that there's, you know, there's a an alien spacecraft on the surface there, and the aliens are, you know, down there waving at the NEAR spacecraft as it flies by. There
+Well, depending on how this how the information came to light. Let's say in your example, the you know an alien space. Okay, here's a good example. We've got a spacecraft going to fly by next month an asteroid Mathilde. Right. The near spacecraft will be able to get some pictures. They they will be they won't be the highest quality. They'll have to work on them a little bit, but we'll have those coming back on the day of that that it is passing by there late in June and the reporters will be, you know, we certainly hope will be interested and will be there. We'll be watching them come in. Let's say that there's, you know, there's a an alien spacecraft on the surface there, and the aliens are, you know, down there waving at the NEAR spacecraft as it flies by.
 
 [01:31:03] Art Bell:  
-You go. Good example.
+There you go. Good example.
 
 [01:31:05] Don Savage:  
 Okay. Well, this is going to be flashed on the TV screen for all to see, you know. And there you go.
@@ -845,13 +842,13 @@ Well, I think that we possibly do. The question of whether we would be able to o
 Yes.
 
 [01:47:47] Don Savage:  
-Any one of those fragments hitting the Earth would have caused tremendous devastation.
+Any one of those fragments hitting the Earth would have caused tremendous devastation. Now-
 
 [01:47:54] Art Bell:  
-So your answer sounds like a qualified probably not at the moment. Well,
+So your answer sounds like a qualified probably not at the moment.
 
-[01:47:58] Don Savage:  
-I don't know. There's been some studies on that. The Department of Defense and working with other agencies is studying various ways that comets and asteroids could be diverted or destroyed. And there's a number of ideas that they proposed. You know, it's so we're not short of ideas. I think we just don't really know what's going to work because first of all, we don't know enough about these bodies to know how densely packed they are. So what's really going to work? We've never really gotten a good close look at a comet nucleus. We did have one spacecraft, actually, the European Space Agency and other agencies around the world sent spacecraft to study Halley back in 1986. They were not able to really determine the kinds of characteristics that may bear on this, whether or not it's you know densely packed enough, or would fly apart, or could we stop it? Would you know? Would an explosion do it?
+[01:48:00] Don Savage:  
+Well, I don't know. There's been some studies on that. The Department of Defense and working with other agencies is studying various ways that comets and asteroids could be diverted or destroyed. And there's a number of ideas that they proposed. You know, it's so we're not short of ideas. I think we just don't really know what's going to work because first of all, we don't know enough about these bodies to know how densely packed they are. So what's really going to work? We've never really gotten a good close look at a comet nucleus. We did have one spacecraft, actually, the European Space Agency and other agencies around the world sent spacecraft to study Halley back in 1986. They were not able to really determine the kinds of characteristics that may bear on this, whether or not it's you know densely packed enough, or would fly apart, or could we stop it? Would you know? Would an explosion do it?
 
 [01:49:06] Art Bell:  
 I saw a recent bit of news about a proposed U.S. British joint project to fly some probes toward a couple of asteroids. One, I think, less than a mile, and one in two miles in size, in the next few years, photograph it as we approach it, and then slam into it at 42,000 miles an hour and see what happens. Have you heard about that?
@@ -1903,10 +1900,7 @@ You really do.
 I certainly do. And the other thing is the militias and all that. There's correlation between all these things. All these things are connected.
 
 [02:48:21] Art Bell:  
-Well,
-
-[02:48:23] Art Bell:  
-They maybe.
+Well, they may be.
 
 [02:48:23] Caller 17 (Kevin):  
 Well, they are, and it can actually be proven.
@@ -1948,10 +1942,4 @@ Wow.
 We're also at coincidentally, as has happened in prior civilizations on this planet, we're going to go through cataclysmic natural catastrophes, right coinciding with that time, and the social chaos and the breakdown that we're seeing in confidence in governments all over the world is just one example of how things are leading that way. It's all coming to a head, to a focal point, and that'll be shortly around the turn of the century.
 
 [02:50:39] Art Bell:  
-Well, it's what I call the quickening. It's just the process leading up to what you describe as one resolution to it. But you know, there will be something on the other side of what you're talking about. I don't know what, but something, sir. I've got to run. We're at the top of the hour now. From the high desert, I'm Art Bell, and this is the CBC Radio Network. Don't touch that dial, for in many markets we will be right back. Trust me, or morning shows
-
-[02:51:15] Art Bell:  
-Come next, whatever. Have you heard
-
-[02:51:44] Art Bell:  
-The good?
+Well, it's what I call the quickening. It's just the process leading up to what you describe as one resolution to it. But you know, there will be something on the other side of what you're talking about. I don't know what, but something, sir. I've got to run. We're at the top of the hour now. From the high desert, I'm Art Bell, and this is the CBC Radio Network. Don't touch that dial, for in many markets we will be right back. Trust me, or morning shows come next, whatever.

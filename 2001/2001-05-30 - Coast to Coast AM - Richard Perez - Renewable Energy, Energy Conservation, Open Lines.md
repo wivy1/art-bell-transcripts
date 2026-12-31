@@ -2186,13 +2186,31 @@ They're retooling. There's four generators offline right now. One and two is hav
 Yes.
 
 [02:20:23] Caller 14 (Robert):  
-And it was because well, they just found this out just recently that it was because there's a solar plant a mile from here, and of course, the intake and exhaust are going out in the same area that the plant is. So when all that mixes out there, and the water, it's sending it right back to the beach.
+And it was because well, they just found this out just recently that it was because there's a solar plant a mile from here, and of course, the intake and exhaust are going out in the same area that the plant is.
+
+[02:20:37] Art Bell:  
+Mm-hmm.
+
+[02:20:38] Caller 14 (Robert):  
+So when all that mixes out there, and the water, it's sending it right back to the beach.
 
 [02:20:42] Art Bell:  
-Yeah,
+Yeah.
 
 [02:20:43] Caller 14 (Robert):  
-Closing the beach. Yep, the economy's ruined. Yep, bad scenario. So they're spending all these millions to get it fixed, and the problem is still going to exist. So it's a mess out here, and I am in the process of actually. I'm an electrician.
+Closing the beach.
+
+[02:20:44] Art Bell:  
+Yep.
+
+[02:20:45] Caller 14 (Robert):  
+The economy's ruined.
+
+[02:20:46] Art Bell:  
+Yep.
+
+[02:20:47] Caller 14 (Robert):  
+Bad scenario. So they're spending all these millions to get it fixed, and the problem is still going to exist. So it's a mess out here, and I am in the process of actually. I'm an electrician.
 
 [02:20:57] Art Bell:  
 Well, look, here's the bottom line. It is, it's harmful to the. We didn't even really get into this, but to burn coal and oil, to generate power, is ultimately harmful to the ecology. It's harmful to our environment, and you know that's like a whole separate argument. But in order to get you interested in beginning to change something, I don't even think we need to talk about the environment. It's something that- it's so serious; it's not even funny. But it's not going to get people's attention. It's not going to get them to change. I just know it. I know how people are. Saving half on your power bill, that will get you to change. For that, you will change, and I understand that. I'm not in any way criticizing you because I understand how people are. So rather than approach it from an ecological point of view, although this caller is certainly absolutely correct, I don't think that's the way to sell people on beginning to really save and getting off the grid and all the rest of it. I just don't think it's the way, but he's absolutely correct. I mean, you know, we're fouling our nest, folks. Wildcard line, you're on the air.
@@ -3779,10 +3797,10 @@ Number one. Yeah, my husband was an electrical engineer, and we were, we were in
 Yes.
 
 [03:30:26] Caller 38:  
-Anyway, yeah, I know I met you, because Gordon and you got together. I know that, and he was a kick in the pants, and you liked him. He's a World War Two vet from Canada. Anyway, we were RVing full time, and it's a great way of life. Well, the other point I wanted to make was about going up space. You know, he'd been right with you if he was still here. Unfortunately, he's passed on, and the thing is. Well,
+Anyway, yeah, I know I met you, because Gordon and you got together. I know that, and he was a kick in the pants, and you liked him. He's a World War Two vet from Canada. Anyway, we were RVing full time, and it's a great way of life. Well, the other point I wanted to make was about going up space. You know, he'd been right with you if he was still here. Unfortunately, he's passed on, and the thing is-
 
 [03:31:00] Art Bell:  
-then he probably knows all about it.
+Well, then he probably knows all about it.
 
 [03:31:02] Caller 38:  
 Oh yeah, probably. Well, I don't feel he's far apart from us.

@@ -2230,7 +2230,7 @@ How you doing, Art?
 I'm doing all right.
 
 [01:53:12] Caller 32 (John):  
-John from Juno.
+This is John from Juno.
 
 [01:53:13] Art Bell:  
 Hi, John.

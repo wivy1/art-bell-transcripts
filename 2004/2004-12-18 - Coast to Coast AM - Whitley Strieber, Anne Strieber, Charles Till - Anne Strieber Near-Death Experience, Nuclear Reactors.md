@@ -323,7 +323,7 @@ But she wasn't there.
 No, it was Coe.
 
 [00:28:57] Art Bell:  
-It was your-
+It was your cat.
 
 [00:28:57] Anne Strieber:  
 It was good old Coe. And you know-

@@ -1562,7 +1562,7 @@ Ah, it sure would. That would be crazy.
 I don't think it could. You absolutely scared the life out of me when I turned the radio on and there you were reading about that story.
 
 [01:50:31] Art Bell:  
-Well, so then that portion of that fax, then I think at this point can be revealed, or at least Keith can untake the black away from just that portion. My God, we've had that posted up on the website now.
+Well, so then that portion of that fax, then I think at this point can be revealed, or at least Keith can un- take the black away from just that portion. My God, we've had that posted up on the website now.
 
 [01:50:49] Caller 11 (Joe):  
 Well, I was the one that at his request actually went someplace and faxed it off to you.

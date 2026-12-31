@@ -170,10 +170,7 @@ No, probably not.
 Absolutely not, huh?
 
 [00:08:57] Beverly Jaegers:  
-No, I had six kids. That wouldn't have been. No,
-
-[00:08:59] Beverly Jaegers:  
-No.
+No, I had six kids. That wouldn't have been- No, no, no.
 
 [00:09:00] Art Bell:  
 All right, so that wasn't it. So then, what was it? In other words, what we're talking about the Cold War. I mean, not a lot of information came out of Russia about this kind of thing or anything else, for that matter.
@@ -430,11 +427,17 @@ Yes.
 [00:21:38] Beverly Jaegers:  
 And when I took it, I started seeing these weird bushes with red berries and people picking them, and there weren't too many, and they were all dried up, and I didn't know what I was seeing. So I looked at him, and he was grinning from ear to ear. And he said, "Just go right on." He was a Texan, and so I did that. And when I got finished, I said, "Well, it looks like a crop's going to fail." I don't know what that could have to do with business. Then he told me that he was a futures investor.
 
-[00:22:06] Beverly Jaegers:  
-Huh. And I didn't know futures from futons at the time, but I understood that if he bought them at today's price, that if the crop failed, then he should make some money. Big time. So he bought 200 contracts,
+[00:22:08] Art Bell:  
+Uh-huh.
+
+[00:22:09] Beverly Jaegers:  
+And I didn't know futures from futons at the time, but I understood that if he bought them at today's price, that if the crop failed, then he should make some money.
+
+[00:22:19] Art Bell:  
+Big time.
 
 [00:22:20] Beverly Jaegers:  
-$24,000. That's all the money he had in the world. And I was terrified because what if what if I was wrong? And so after a amount of time, they hadn't really moved yet, although it had. There had been a terrible freeze.
+So he bought 200 contracts, $24,000. That's all the money he had in the world. And I was terrified because what if what if I was wrong? And so after a amount of time, they hadn't really moved yet, although it had. There had been a terrible freeze.
 
 [00:22:41] Art Bell:  
 If I may, let me ask this: How did you identify the fact that they were coffee beans?
@@ -608,10 +611,7 @@ Yes. To be accurate, I mean we've been testing this for years, both ways. We sta
 It usually is.
 
 [00:28:50] Art Bell:  
-Okay, here's a tough one for you. I have heard from a number of remote viewers that they they who have worked with the police that they really can't stand doing that kind of work because you literally have to live that crime, that you literally remote view that crime, and it that takes so much out of you to do. I suppose it would, you know, vary depending on individuals. But to have to remote view a crime like
-
-[00:29:26] Art Bell:  
-That-
+Okay, here's a tough one for you. I have heard from a number of remote viewers that they they who have worked with the police that they really can't stand doing that kind of work because you literally have to live that crime, that you literally remote view that crime, and it that takes so much out of you to do. I suppose it would, you know, vary depending on individuals. But to have to remote view a crime like that-
 
 [00:29:27] Beverly Jaegers:  
 Only usually the first time. And if I'm training somebody and they can't handle that, then they go no further with that. We'll sidetrack them into something that they prefer. Maybe archaeology is there.
@@ -983,10 +983,7 @@ He's never told me any different. When I met him with Suzelle Truman, oh goodnes
 Well, then, how is it that we do this, Beverly? Can you explain that at all? When I say we, I mean those who are able to do what you do. What is it? A natural function of the brain? Is it a sixth sense? What is it?
 
 [00:51:38] Beverly Jaegers:  
-Well, you know, there are people who make their living tasting coffee or smelling perfume. I can tell you exactly what went into it, what field it came from, what year it was bottled.
-
-[00:51:46] Beverly Jaegers:  
-The government has a whole crew of people who do the same thing to tell you where the food is tainted. So that's an extension of the natural sense. I believe that ESP should be extended sensory perception, not extra. We don't feel it's anything extra at all. I've never found anybody I couldn't train, and I prefer to teach people like policemen, pilots. A pilot will tell you no matter how complex the instrumentation, he flies by the seat of his pants.
+Well, you know, there are people who make their living tasting coffee or smelling perfume. I can tell you exactly what went into it, what field it came from, what year it was bottled. The government has a whole crew of people who do the same thing to tell you where the food is tainted. So that's an extension of the natural sense. I believe that ESP should be extended sensory perception, not extra. We don't feel it's anything extra at all. I've never found anybody I couldn't train, and I prefer to teach people like policemen, pilots. A pilot will tell you no matter how complex the instrumentation, he flies by the seat of his pants.
 
 [00:52:21] Art Bell:  
 Well, again, consider a homicide detective. I would imagine it would be invaluable to use- to have a homicide detective trained to be as sensitive, and use that along with all his other learned abilities as a police officer and detective, right?
@@ -1414,7 +1411,10 @@ All right, we're going back now to Beverly Jaegers. In a moment, we're going to 
 [01:19:53] Beverly Jaegers:  
 Well, you ask wonderful questions, hon.
 
-[01:19:56] Beverly Jaegers:  
+[01:19:56] Art Bell:  
+Mm.
+
+[01:19:57] Beverly Jaegers:  
 But I'll be happy to answer those from the audience as well.
 
 [01:19:59] Art Bell:  
@@ -1579,7 +1579,10 @@ Yeah, exactly.
 [01:26:01] Beverly Jaegers:  
 Some in the group are more or less medical intuitives, if you want to use a term like that.
 
-[01:26:09] Beverly Jaegers:  
+[01:26:09] Caller 1:  
+Mm-hmm.
+
+[01:26:10] Beverly Jaegers:  
 Yes, I, I, to be honest with you, my dear, I cannot think of a single profession, it wouldn't be bettered by learning this.
 
 [01:26:18] Caller 1:  
@@ -1991,9 +1994,12 @@ Nope,
 That's different.
 
 [01:42:05] Art Bell:  
-No, I'm not actually. I'm not. I had one absolute precognitive event in my life. I knew someone was going to hit my car. You know, it kept washing over me like ocean waves washing over me. Somebody was going to smack my car. And long story short, I went to the window twice. Second time I went to the window, I watched a guy go down the walkway, get in his car, started up, put it in reverse, and smash into my car.
+No, I'm not actually. I'm not. I had one absolute precognitive event in my life. I knew someone was going to hit my car. You know, it kept washing over me like ocean waves washing over me. Somebody was going to smack my car. And long story short, I went to the window twice. Second time I went to the window, I watched a guy go down the walkway, get in his car, start it up, put it in reverse, and smash into my car.
 
-[01:42:30] Art Bell:  
+[01:42:31] Beverly Jaegers:  
+Mm-hmm.
+
+[01:42:32] Art Bell:  
 And I guess it was good. I mean, I yelled out the window, "Hey, stop! I've got your license plate." So I'm stopping. I'm stopping. But you know, I knew, and it came washing over me in uncontrollable waves.
 
 [01:42:45] Beverly Jaegers:  
@@ -2108,10 +2114,10 @@ Yeah, we don't have a telephone service.
 Probably just as well.
 
 [01:48:22] Beverly Jaegers:  
-Yeah, actually, right. All right,
+Yeah, actually, right.
 
-[01:48:27] Art Bell:  
-Wildcard Line, you're on the air with Beverly Jaegers. Good morning. Now you are. Hello there.
+[01:48:26] Art Bell:  
+All right. Wildcard Line, you're on the air with Beverly Jaegers. Good morning. Now you are. Hello there.
 
 [01:48:35] Caller 6 (William):  
 Good morning, Art.
@@ -3292,7 +3298,25 @@ Well, fortunately, you survived that, and it sounds like a lot more. What I want
 That's right.
 
 [02:36:51] Caller 22 (Marcus):  
-I have to commend you. That first 45 minutes, I mean, you should be at the United Nations negotiating. I mean, how you diplomatically? I mean, these people. All you were asking is, does God hear prayers from other people other than Christians? And they couldn't answer the question. 45 minutes you spent, you know, well, as polite as possible. Well, yes, it was a waste of time. They couldn't just come out with yes, no, or we don't know. You know.
+I have to commend you. That first 45 minutes, I mean, you should be at the United Nations negotiating. I mean, how you diplomatically? I mean, these people. All you were asking is, does God hear prayers from other people other than Christians? And they couldn't answer the question. 45 minutes you spent-
+
+[02:37:12] Art Bell:  
+Um-
+
+[02:37:13] Caller 22 (Marcus):  
+You know-
+
+[02:37:14] Art Bell:  
+Well-
+
+[02:37:15] Caller 22 (Marcus):  
+As polite as possible, and-
+
+[02:37:17] Art Bell:  
+Well, yes.
+
+[02:37:17] Caller 22 (Marcus):  
+And it was a waste of time. They couldn't just come out with yes, no, or we don't know. You know.
 
 [02:37:21] Art Bell:  
 But the fact of the matter is, in order for that to come across to you, the listener, I would like to point out, it is not necessary to be jumping all over somebody. In fact, when you just do it calmly and reasonably, then the message couldn't come through stronger, as evidenced by your call just now.

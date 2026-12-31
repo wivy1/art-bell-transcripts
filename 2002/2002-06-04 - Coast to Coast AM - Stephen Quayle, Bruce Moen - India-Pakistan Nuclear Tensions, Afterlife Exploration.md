@@ -677,7 +677,13 @@ Well, the way I do that now, I've kind of developed my own system for that. But 
 Yes,
 
 [00:53:50] Bruce Moen:  
-Is to use our imagination as the means of perceiving. There's a story that claims that that someone once told Saint Joan of Arc, Joan, these voices you hear are just in your imagination. To which she supposedly replied, Well, of course, that's where you hear them.
+Is to use our imagination as the means of perceiving.
+
+[00:53:54] Art Bell:  
+Huh.
+
+[00:53:55] Bruce Moen:  
+There's a story that claims that that someone once told Saint Joan of Arc, Joan, these voices you hear are just in your imagination. To which she supposedly replied, Well, of course, that's where you hear them.
 
 [00:54:07] Art Bell:  
 Yeah, that's good point.
@@ -2036,10 +2042,7 @@ Yes.
 Beings that were never human.
 
 [02:21:02] Bruce Moen:  
-Yes, in fact, in my third book, Voyages into the Afterlife, there's quite a bit of information about contact with a group of beings that I called 2ndGathGroup.
-
-[02:21:15] Bruce Moen:  
-It's an odd name, but these essentially were a group of beings who claimed to live on a home world, a physical planet within our physical universe, who claimed that they were in an area that Monroe described as the Gathering, an area in which the reason they were here was that they were observing these Earth changes we talked briefly about, and in communication with them a number of times and over a period of years, sort of following along with their progress. This particular group was a group that I would describe as a telepathic race. And a number of these beings I've encountered, you know, we humans tend to think of ourselves as isolated, separated individuals. This particular group was a group that had a completely different form of consciousness. They were a very large population, but essentially all shared the same mind-a telepathic race, if you will. I've encountered some others, a few others, but none with as much.
+Yes, in fact, in my third book, Voyages into the Afterlife, there's quite a bit of information about contact with a group of beings that I called 2ndGathGroup. It's an odd name, but these essentially were a group of beings who claimed to live on a home world, a physical planet within our physical universe, who claimed that they were in an area that Monroe described as the Gathering, an area in which the reason they were here was that they were observing these Earth changes we talked briefly about, and in communication with them a number of times and over a period of years, sort of following along with their progress. This particular group was a group that I would describe as a telepathic race. And a number of these beings I've encountered, you know, we humans tend to think of ourselves as isolated, separated individuals. This particular group was a group that had a completely different form of consciousness. They were a very large population, but essentially all shared the same mind-a telepathic race, if you will. I've encountered some others, a few others, but none with as much.
 
 [02:22:34] Art Bell:  
 Would you go as far as say, like a hive mentality?

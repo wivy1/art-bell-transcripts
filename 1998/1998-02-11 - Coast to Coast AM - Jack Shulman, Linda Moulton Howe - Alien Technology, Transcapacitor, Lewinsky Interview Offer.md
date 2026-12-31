@@ -287,7 +287,13 @@ They may replace some of those warheads that are smart with fuel air explosives 
 Yeah, but sir, you're missing the point. The president has signed an order which changes our nuclear policy, allowing the targeting of Iraq. Forget fuel air explosives. They're talking about nuclear devices. We are targeting nuclear devices at Iraq now. Again, that comes from Newsday. I mean, you think a little bit about that: nuclear weapons in the Middle East. Think about the story that ran just prior to the top of the hour about Russia having given biological weapons materials and makings to Iraq or selling them in 1995. You better think about all of this a little bit. First-time caller line, you're on the air.
 
 [00:32:53] Caller 6 (Norm):  
-Hello, yes. Good evening, Mr. Bell. This is Norm from Campbell, California. I'm a first-time caller.
+Hello, Art.
+
+[00:32:54] Art Bell:  
+Yes.
+
+[00:32:54] Caller 6 (Norm):  
+Good evening, Mr. Bell. This is Norm from Campbell, California. I'm a first-time caller.
 
 [00:32:58] Art Bell:  
 Hi, Norm.
@@ -1541,7 +1547,13 @@ Yeah, well, that's for sure, and in fact, interestingly or oddly, we've had a ra
 Saddam Hussein.
 
 [02:29:47] Art Bell:  
-Yes, indeed. All right. I've got a fax here from the Electrical Engineering Department at Stanford. It says most of the questions asked thus far focus on the past, how we got where we are now.
+Yes, indeed.
+
+[02:29:47] Jack Shulman:  
+Correct.
+
+[02:29:48] Art Bell:  
+All right. I've got a fax here from the Electrical Engineering Department at Stanford. It says most of the questions asked thus far focus on the past, how we got where we are now.
 
 [02:29:59] Jack Shulman:  
 Right.

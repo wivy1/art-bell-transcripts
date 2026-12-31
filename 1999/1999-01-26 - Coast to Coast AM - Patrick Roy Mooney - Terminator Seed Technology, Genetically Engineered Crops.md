@@ -162,7 +162,13 @@ Yes,
 Was not in fact an earthquake. It was in fact three earthquakes spread over the course of four days.
 
 [00:32:20] Art Bell:  
-But the significant one was 4.6, and the others were in the two scale. They're not.
+But the significant one was 4.6.
+
+[00:32:24] Caller 3:  
+Well,
+
+[00:32:24] Art Bell:  
+And the others were in the two scale. They're not so bad.
 
 [00:32:26] Caller 3:  
 The significant one was the first one because it's been months since there was any kind of a shake down there at all.
@@ -3445,10 +3451,10 @@ Do you remember hearing that?
 Well, certainly, jets do dump fuel in emergency situations. For example, they do it over land. They don't like to, but it can happen. So it might have been that, or on the other hand, it might have been something else entirely.
 
 [03:35:30] Caller 38:  
-Yeah, because people were calling in and they were livid because they were saying, "We are not this stupid that we could not differentiate the difference between." And this is, I was very surprised last night because this is what they were describing.
+Yeah, because people were calling in and they were livid because they were saying, "We are not this stupid that we could not differentiate the difference between." And this is, I was very surprised last night because this is what they were describing it as.
 
 [03:35:44] Art Bell:  
-Jet fuel. Could have been alien poop. Listen, my program is over. Tell everybody good night.
+Could have been jet fuel. Could have been alien poop. Listen, my program is over. Tell everybody good night.
 
 [03:35:50] Caller 38:  
 Good night, everybody.

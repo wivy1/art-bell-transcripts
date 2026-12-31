@@ -1570,7 +1570,13 @@ I'm familiar with this.
 Can you get somebody? Have you looked at this, or do you know anybody who has looked at this with remote viewing?
 
 [02:29:35] Stephan A. Schwartz:  
-I have been thinking about doing a remote viewing on this because it's a classic experiment. I mean, it's just wonderful because it's completely unknown. Everybody acknowledges it's unknown, and yet it's going to be known, and it's all going to be widely publicized. So it's just a it's a whiz bang remote viewing experiment. In fact, people could do it themselves, and we might even organize. I think we talked a little bit about this. We could even organize an experiment. It's a lovely experiment because you will be able to
+I have been thinking about doing a remote viewing on this because it's a classic experiment. I mean, it's just wonderful because it's completely unknown. Everybody acknowledges it's unknown, and yet it's going to be known, and it's all going to be widely publicized. So it's just a it's a whiz bang remote viewing experiment. In fact, people could do it themselves, and we might even organize. I think we talked a little bit about this.
+
+[02:30:01] Art Bell:  
+We did.
+
+[02:30:01] Stephan A. Schwartz:  
+We could even organize an experiment. It's a lovely experiment because you will be able to
 
 [02:30:07] Art Bell:  
 Verify it.

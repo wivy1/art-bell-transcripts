@@ -461,7 +461,7 @@ Exactly, and I think what the government did at that time, there was something a
 Well, what a lot of people think when they think Y2K was a giant non event was that, sir, there were billions and billions of dollars spent on Y2K remedial action before the event, and so a lot of it didn't happen because they fixed it beforehand.
 
 [00:46:02] Caller 7 (Jim):  
-Right, but you know I was a follower of yours, Denny, and quite a few people that time too, and the general consensus at that time, and I recall you going into quite in depth too, was that regardless of the amount of money spent, it wasn't a question you could throw money at it. There was only going to be a certain amount that could be done, and there was going to be some repercussions. I look at it back and it now, and I said, what a tremendous exercise in controlled panic, yeah, in trying to keep people, you know, in a mind frame where you know we're dealing with this issue, we want you to prepare, but you know limit limit the amount of times where people are going to be involved in it. I think it was very effective if that's what it was meant to do. And well, maybe I'm taking a little bit to the edge of conspiracy now, but it certainly would be applicable if this was coming up. Coming up, we could get people gradually acclimated to the idea there was something coming our way. But don't worry, we can deal with it. It's probably going to be minimal, and maybe that's what we're looking at.
+Right, but you know I was a follower of Yardeni and quite a few people that time too, and the general consensus at that time, and I recall you going into quite in depth too, was that regardless of the amount of money spent, it wasn't a question you could throw money at it. There was only going to be a certain amount that could be done, and there was going to be some repercussions. I look at it back and it now, and I said, what a tremendous exercise in controlled panic, yeah, in trying to keep people, you know, in a mind frame where you know we're dealing with this issue, we want you to prepare, but you know limit limit the amount of times where people are going to be involved in it. I think it was very effective if that's what it was meant to do. And well, maybe I'm taking a little bit to the edge of conspiracy now, but it certainly would be applicable if this was coming up. Coming up, we could get people gradually acclimated to the idea there was something coming our way. But don't worry, we can deal with it. It's probably going to be minimal, and maybe that's what we're looking at.
 
 [00:46:53] Art Bell:  
 Well, once you admitted it existed, that'd be some tough sell. But yeah, you'd try it, I guess.
@@ -512,16 +512,28 @@ Well, let's think about that a little bit for a second. All right. Wasn't there 
 Right.
 
 [00:49:15] Art Bell:  
-Yeah. And and there was everybody perished. Right. Except for Noah and his- well, yeah.
+Yeah. And and there was everybody perished. Right. Except for Noah and his-
 
-[00:49:21] Caller 8 (Ookie):  
-And that's when the planets realigned.
+[00:49:19] Caller 8 (Ookie):  
+Well, yeah, and that-
+
+[00:49:19] Art Bell:  
+And his collection, yeah.
+
+[00:49:20] Caller 8 (Ookie):  
+And that's when the planets realigned, and-
 
 [00:49:22] Art Bell:  
-Well, I know, but sir, okay, you know, granted, you know, we had mixtures between fallen angels and human women, and all the rest of it, and so it was a mess. And God said, "You know, reset button." If you examine the world today and what's going on, how upside down everything is, you know, if you're if you're a staunch believer in the creator, then
+Well, I know, but sir-
+
+[00:49:23] Caller 8 (Ookie):  
+Okay.
+
+[00:49:24] Art Bell:  
+You know, granted, you know, we had mixtures between fallen angels and human women, and all the rest of it, and so it was a mess. And God said, "You know, reset button." If you examine the world today and what's going on, how upside down everything is, you know, if you're if you're a staunch believer in the creator, then
 
 [00:49:46] Caller 8 (Ookie):  
-Needs to make perfect sense to me.
+Seems to make perfect sense to me.
 
 [00:49:47] Art Bell:  
 Why wouldn't he hit the button again? You know, and just keep hitting reset until he gets it right.
@@ -2287,10 +2299,16 @@ Oh, you're talking about the radiation shelters.
 Yeah. Well, wouldn't they, if they can withstand, you know, an atom bomb, shouldn't they withstand wind?
 
 [01:58:03] Art Bell:  
-Do you know how long it's been since I've seen one of those triangles denoting a shelter? I can't remember the last time that I've seen one of those. I'm sure they still exist, but I cannot remember seeing one. And I've been in a lot of cities lately. Any of you out there remember seeing recently one of these yellow things, the triangles? Back in the Cold War, of course, they were all over the place, and you knew that that's what you're going to run for when they when the flag when a balloon went up. East of the Rockies, you're on the air. Hello. Hello. Hello.
+Do you know how long it's been since I've seen one of those triangles denoting a shelter? I can't remember the last time that I've seen one of those. I'm sure they still exist, but I cannot remember seeing one. And I've been in a lot of cities lately. Any of you out there remember seeing recently one of these yellow things, the triangles? Back in the Cold War, of course, they were all over the place, and you knew that that's what you're going to run for when they when the flag when a balloon went up. East of the Rockies, you're on the air. Hello. Hello.
 
-[01:58:42] Caller 27 (Keith):  
-Yes. Yes. Yes. This is Keith, but from Hamilton, Ontario.
+[01:58:41] Caller 27 (Keith):  
+Hello, Art.
+
+[01:58:42] Art Bell:  
+Yes. Yes.
+
+[01:58:43] Caller 27 (Keith):  
+Yes. This is Keith, but from Hamilton, Ontario.
 
 [01:58:46] Art Bell:  
 Okay.
@@ -2368,9 +2386,7 @@ And I would have to say that I would travel the last three months. Travel. Yeah,
 Don't you think though that travel would be next to impossible? I mean,
 
 [02:00:25] Caller 28 (Natalie):  
-Backpack.
-
-I don't think.
+Not backpack, I don't think. Walking?
 
 [02:00:26] Art Bell:  
 Oh, oh, you mean walking?
@@ -2379,7 +2395,13 @@ Oh, oh, you mean walking?
 Yeah.
 
 [02:00:28] Art Bell:  
-Uh huh. So you would sort of be on a mission.
+Uh huh.
+
+[02:00:29] Caller 28 (Natalie):  
+You know?
+
+[02:00:29] Art Bell:  
+So you would sort of be on a mission.
 
 [02:00:33] Caller 28 (Natalie):  
 Yeah, calm people down. Say you know if you're going to die, you're going to die. Why fight it? You know, I mean, really, what can you do?
@@ -3264,7 +3286,13 @@ That'll have to take a lot of hands.
 Well, Hands Across America, hands across the world. You are international.
 
 [02:35:20] Art Bell:  
-Well, what about and if the planet? Wait a minute, hold on. Wait about the poor people there in the Pacific and the Atlantic. They'd, they'd, they'd be gurgling down as they-
+Well, what about the poor pe-
+
+[02:35:20] Caller 37:  
+And if the planet was coming-
+
+[02:35:21] Art Bell:  
+What about- wait a minute, hold on. Wait about the poor people there in the Pacific and the Atlantic. They'd, they'd, they'd be gurgling down as they-
 
 [02:35:31] Caller 37:  
 No, this is before Planet X. You said you know we'd have maybe three months' notice.

@@ -1925,10 +1925,10 @@ Absolutely, sex sells. You know, and particularly in this period where the focus
 And yet you say it's all lost souls.
 
 [01:55:38] Alan Mesher:  
-I'm not saying it's all lost souls. I'm-
+I'm not saying it's all lost souls. I'm just saying that-
 
 [01:55:40] Art Bell:  
-Just the majority, or a big part of them, or a lot of them.
+Well, the majority, or a big part of them, or a lot of them.
 
 [01:55:42] Alan Mesher:  
 Well, a lot of them are. I mean, they really don't know who they are, and that's why they're actors. You know, it's easy for those types of people to go into being someone else rather than being who they are because they don't know who they are. It's very common, but there's also because there's a lot of blocked energy with a number of folks who are in the lost soul category in that sexual energy. They will misuse sexual energy; it gets misused.

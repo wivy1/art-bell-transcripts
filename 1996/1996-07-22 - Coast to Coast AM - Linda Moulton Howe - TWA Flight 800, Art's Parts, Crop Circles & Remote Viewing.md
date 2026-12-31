@@ -503,7 +503,13 @@ Didn't Ross Perot warn us about a giant sucking sound from Mexico?
 Yes, he did, sir. Thank you. That's at least 7 on a scale of 10. The giant sucking sound. Ah, yes, good old Ross Perot, and he's going to run again, you know. West of the Rockies, you are on the air. Hi.
 
 [00:34:53] Caller 7 (Tim):  
-Good evening, Art. Hi. Tim in Denver.
+Good evening, Art.
+
+[00:34:54] Art Bell:  
+Hi.
+
+[00:34:54] Caller 7 (Tim):  
+Tim in Denver.
 
 [00:34:55] Art Bell:  
 Yes, sir.
@@ -619,10 +625,22 @@ And I faxed you last week about them. Everybody, it's strange. The result, the r
 Close Encounters.
 
 [00:38:07] Caller 7 (Tim):  
-Close Encounters of the Third Kind. You know when they were kept doing the things with the mashed potatoes. This means something.
+Close Encounters of the Third Kind. You know when they were kept doing the things with the mashed potatoes. "This means something" type deal.
 
 [00:38:13] Art Bell:  
-That's right. That's right. So oh, that's a good comparison. Very good, sir. I appreciate your call. Thank you. Okay, have a good idea. Yes, I suggest you take a very, very good look at those crop circles, and listen to this while you do. Take a good, hard look. We'll be right back.
+That's right. That's right. So-
+
+[00:38:15] Caller 7 (Tim):  
+That's the response-
+
+[00:38:15] Art Bell:  
+Oh, that's a good comparison. Very good, sir. I appreciate your call. Thank you.
+
+[00:38:18] Caller 7 (Tim):  
+Okay, have a good night, Art.
+
+[00:38:19] Art Bell:  
+Yes, I suggest you take a very, very good look at those crop circles, and listen to this while you do. Take a good, hard look. We'll be right back.
 
 [00:39:20] Art Bell:  
 Dangerous, but it's still nice out here.
@@ -1449,13 +1467,25 @@ They had large eyes, but they weren't real, real big like that.
 Not overly large. What did they do to you?
 
 [01:25:06] Caller 18:  
-All right, I. They told me they didn't open their mouth or anything, but they told me not to be afraid, and I said I wasn't. In fact, I was very peaceful. It was a very peaceful thing.
+All right, I. They told me they didn't open their mouth or anything, but they told me not to be afraid, and I said I wasn't. In fact, I was very peaceful. It was a very peaceful thing, you know?
 
 [01:25:18] Art Bell:  
 Yeah, kind of like when a dentist says, "This isn't going to hurt."
 
 [01:25:20] Caller 18:  
-It didn't. It didn't. And good aliens. They brought me to like to a table, and they pointed to it, and I went willingly and got up on the table.
+It didn't. It didn't.
+
+[01:25:22] Art Bell:  
+Huh. Hmm.
+
+[01:25:22] Caller 18:  
+Um, and-
+
+[01:25:24] Art Bell:  
+Good aliens.
+
+[01:25:24] Caller 18:  
+They brought me to like to a table, and they pointed to it, and I went willingly and got up on the table.
 
 [01:25:33] Art Bell:  
 And see now, why would you do that? I mean, you know that aliens do stuff to people who get on tables.
@@ -2621,7 +2651,13 @@ I have just wanted to tell you how much I enjoyed Courtney Brown. I have bought 
 Well, everybody called and bitch like crazy because we didn't replay it yesterday. But there's a plan here, and it's going to be perhaps one of the jewels that we play while I'm on vacation.
 
 [02:03:32] Caller 32 (Robin):  
-Well, it was wonderful. There's just one other concern I wanted to share with you, which you may or may not be aware of. On one of your sponsors, Microtech, the 800 number does not work from Hawaii. And when I had a friend from the mainland call it, the man answered the phone. Yeah, so you might want to have somebody check it out.
+Well, it was wonderful. There's just one other concern I wanted to share with you, which you may or may not be aware of. On one of your sponsors, Microtech, the 800 number does not work from Hawaii. And when I had a friend from the mainland call it, the man answered the phone, "Yeah."
+
+[02:03:49] Art Bell:  
+Yeah?
+
+[02:03:49] Caller 32 (Robin):  
+So you might want to have somebody check it out.
 
 [02:03:52] Art Bell:  
 All right, we will do so.
@@ -2633,12 +2669,22 @@ Okay.
 Now, hopefully, you're calling the right number.
 
 [02:03:57] Caller 32 (Robin):  
-Oh yes, in fact, I taped your broadcast, and I went through and made sure I had the correct number.
+Oh yes, in fact, I taped your broadcast, and I went through and-
+
+[02:04:01] Art Bell:  
+Checked it out.
+
+[02:04:01] Caller 32 (Robin):  
+Made sure I had the correct number.
 
 [02:04:03] Art Bell:  
-All right. All right. Thank you, sir.
+All right. All right.
 
-Thank you. Hard to believe they would answer the phone yet. Well, maybe it's not good in Hawaii. We'll have to ask them about that. You know, our sponsors don't know, but really, their 800 lines should be extended out to the Caribbean and Hawaii, the other direction. Certainly, to include Alaska, you've got to be very careful about that because we have listeners all over the place. First-time caller line, you're on the air.
+[02:04:04] Caller 32 (Robin):  
+Thank you, sir.
+
+[02:04:05] Art Bell:  
+Thank you. Hard to believe they would answer the phone "Yeah." Well, maybe it's not good in Hawaii. We'll have to ask them about that. You know, our sponsors don't know, but really, their 800 lines should be extended out to the Caribbean and Hawaii, the other direction. Certainly, to include Alaska, you've got to be very careful about that because we have listeners all over the place. First-time caller line, you're on the air.
 
 [02:04:32] Caller 33:  
 Good morning from the Caribbean.
@@ -3033,7 +3079,7 @@ Well, actually, I don't know. Two things I wanted to say. I really enjoyed the C
 Good.
 
 [02:19:35] Caller 39 (Kay):  
-I thought that was really some good stuff. And a couple of weeks, I called you. Go, I called you. And sorry, I'm kind of nervous.
+I thought that was really some good stuff. And a couple of weeks, I called you- ago, I called you. And sorry, I'm kind of nervous.
 
 [02:19:45] Art Bell:  
 No, that's all right. Don't worry about it.
@@ -3459,13 +3505,19 @@ Yeah.
 And then everything went silent, and you can't find anything since. So something obviously was discovered and went down and dirty and dark some years ago. So we don't know what we've got on our hands. We will continue to test. Did you hear the report we did tonight?
 
 [02:30:43] Caller 43:  
-Yes, it was very interesting. Very interesting. A colleague and I were discussing this, and you know, I've been focusing on those three metals, and zinc seemed to be a pivoting point for me that led me to super. Let's just see. I was looking at sputtering, and PM powder metallurgical, where they powderize the metal, and then they charge it and spray it through an atomizer. Right. Hit it with a plasma.
+Yes, it was very interesting. Very interesting. A colleague and I were discussing this, and you know, I've been focusing on those three metals, and zinc seemed to be a pivoting point for me that led me to super. Let's just see. I was looking at sputtering, and PM powder metallurgical, where they powderize the metal, and then they charge it and spray it through an atomizer.
+
+[02:31:08] Art Bell:  
+Right.
+
+[02:31:08] Caller 43:  
+Hit it with a plasma.
 
 [02:31:09] Art Bell:  
 Right.
 
 [02:31:10] Caller 43:  
-And basically, like paint metal.
+And basically, like painting metal.
 
 [02:31:12] Art Bell:  
 It is very much like that. It is a fascinating technology. Thank you. Fascinating how it is done, and that gentleman obviously is following it closely. We are obviously on to something here, folks. What we have is no common part from any common source. What we have is anomalous, weird. Nobody's made it. Nobody knows how to make it. Nobody understands what it would be for. And it is now clearly leading in a direction. Well, as a matter of fact, Richard Hoagland is going to have quite a bit to say about Art's Parts this coming Friday night, Saturday morning. You're not going to want to miss that. It is weird to be in receipt of such materials. That's all I can tell you. It is also pain in the butt. If you want to know the truth, in other words, not only is it expensive and difficult and worrisome, but it's a trail that you cannot not follow, so you, as Linda would tell you and has, you just have to keep going forward, and that is what we are doing, to wherever it's going to lead. First-time caller line, you're on the air. Hi.
@@ -3582,13 +3634,13 @@ But I will do that.
 How about maybe taking the course yourself and finding out when Art's Parts were originally made?
 
 [02:40:48] Art Bell:  
-Well, because Major Dames are all originally made.
+Well, because Major Dames ar- Oh, originally made.
 
 [02:40:51] Caller 45:  
-Yeah, and who actually made them, and just hang out when the guy was doing it. It's a good point.
+Yeah, and who actually made them, and just hang out when the guy was doing it.
 
 [02:40:57] Art Bell:  
-I would like to take a remote viewing course actually, and I may do that
+It's a good point. I would like to take a remote viewing course actually, and I may do that
 
 [02:41:04] Caller 45:  
 Because that would be pretty cool to see when it was designed and its first testing and everything.
@@ -4077,7 +4129,13 @@ Not at all.
 Have a good morning. On the first-time caller line, you're on the air.
 
 [02:59:15] Caller 50 (Felix):  
-Hi, Art. Hi, this is Felix.
+Hi, Art.
+
+[02:59:16] Art Bell:  
+Hi.
+
+[02:59:16] Caller 50 (Felix):  
+This is Felix.
 
 [02:59:17] Art Bell:  
 Hello.

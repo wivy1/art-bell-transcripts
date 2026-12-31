@@ -679,7 +679,13 @@ First, I had a quick question for you before I asked your guest. What album is t
 All right. We'll get that information on the air for you. It's called "The Oh of Pleasure."
 
 [00:48:09] Caller 4 (Moki):  
-Okay. All right. And then I was wondering if he listened or on Friday that they were talking about that Plato project, and I was wondering if he knew if he knew anything about what he was talking about on Friday.
+Okay.
+
+[00:48:10] Art Bell:  
+All right.
+
+[00:48:10] Caller 4 (Moki):  
+Thanks. And then I was wondering if he listened or on Friday that they were talking about that Plato project, and I was wondering if he knew if he knew anything about what he was talking about on Friday.
 
 [00:48:25] Peter Davenport:  
 I'm afraid I don't know. I don't know much about Plato, and I'm really not able to comment very intelligently on it.

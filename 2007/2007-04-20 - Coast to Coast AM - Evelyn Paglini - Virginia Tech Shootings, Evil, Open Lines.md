@@ -1109,7 +1109,13 @@ Right. I mean, for example, in late '80s and early '90s, what happened? It wasn'
 Yeah, and I think we've begun to make bartenders responsible. If somebody gets drunk and goes out and gets in a car and kills somebody, we'd take it all the way back to the bartender that served the booze.
 
 [01:48:09] Caller 20 (Terry):  
-Right, exactly. And whether it had anything to do with religion or morals and values, I don't know. But you look at some other classic examples. In the mid-'90s, we had a president of the United States who was engaged in some things that weren't exactly right. Yes, and you know he wasn't held accountable. I don't believe he was held accountable for it. And most recently, I think it was last year. I don't remember the state, but the woman who put her baby and microwaved it to death, and it wasn't her fault. No, it couldn't be her fault because she had postpartum depression, and all I know is women have been giving birth for thousands of years, and what in the last 20 years this thing has come up, and now it's just okay for women to do that.
+Right, exactly. And whether it had anything to do with religion or morals and values, I don't know. But you look at some other classic examples. In the mid-'90s, we had a president of the United States who was engaged in some things that weren't exactly right.
+
+[01:48:27] Art Bell:  
+Yes. Yes, we did.
+
+[01:48:27] Caller 20 (Terry):  
+And you know he wasn't held accountable. I don't believe he was held accountable for it. And most recently, I think it was last year. I don't remember the state, but the woman who put her baby and microwaved it to death, and it wasn't her fault. No, it couldn't be her fault because she had postpartum depression, and all I know is women have been giving birth for thousands of years, and what in the last 20 years this thing has come up, and now it's just okay for women to do that.
 
 [01:48:57] Art Bell:  
 Well, now there's an excuse for everything, isn't there?

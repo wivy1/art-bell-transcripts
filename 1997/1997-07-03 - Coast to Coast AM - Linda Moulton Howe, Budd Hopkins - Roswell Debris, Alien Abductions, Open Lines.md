@@ -474,10 +474,10 @@ How can you be writing this book now? And I have not heard of this case.
 I don't know. I guess that says something about the publicity department at Pocket Books, my publisher. Wow. Any rate, it's and the this case occurred. The incident occurred, the central incident, on November 30th, 1989, and that was a date in the real center of the breakup of the Soviet Union, when all kinds of international events were boiling left and right. It was the day that, for instance, that Gorbachev met with the Pope. It was the day before Bush began his summit meeting with Gorbachev at Malta, and there were there was a general strike across Czechoslovakia. This was really a wild time internationally, and at that moment, it seemed the UFO occupants decided to stop this procession, which contained some very, very important political figures, more or less to show what they could do.
 
 [01:04:01] Art Bell:  
-And you then had to approach these people and try and get them to tell their story. I mean, yeah,
+And you then had to approach these people and try and get them to tell their story. I mean, were they-
 
 [01:04:07] Budd Hopkins:  
-Well, most of them won't come, go public with it. You know, Art, when and you know this as well as any of us. The major weapon that the skeptics have used over the years, I think, to try to attack all of the work that we do is essentially witness intimidation.
+Yeah, well, most of them won't come, go public with it. You know, Art, when and you know this as well as any of us. The major weapon that the skeptics have used over the years, I think, to try to attack all of the work that we do is essentially witness intimidation.
 
 [01:04:26] Art Bell:  
 Yes. Oh, yes.
@@ -770,7 +770,13 @@ Well, you might. There are people who hate me who listen. I mean, they love to h
 You're questioning everyone's sincerity when they listen to the show, even though you don't know whether they're.
 
 [01:35:23] Art Bell:  
-No, no, no, no. We were talking only about you. Okay. All right. I'm not questioning. Of course, I'm not questioning everybody's sincerity. I'm simply you asked a question, and I said, it may be that subconsciously you hate me or hate my show, and you might find that out in examination of your reverse speech, or on the other hand, you might find out that you are totally congruent, and the reversal might say something like, the show is great, or something like that that that would tend to be congruent with what you're saying forward and means you're telling the truth.
+No, no, no, no. We were talking only about you.
+
+[01:35:26] Caller 1 (Ed):  
+Okay. All right.
+
+[01:35:27] Art Bell:  
+I'm not questioning. Of course, I'm not questioning everybody's sincerity. I'm simply you asked a question, and I said, it may be that subconsciously you hate me or hate my show, and you might find that out in examination of your reverse speech, or on the other hand, you might find out that you are totally congruent, and the reversal might say something like, the show is great, or something like that that that would tend to be congruent with what you're saying forward and means you're telling the truth.
 
 [01:35:58] Caller 1 (Ed):  
 So so what is this science supposed to prove, in other words?
@@ -1079,21 +1085,21 @@ Okay. Something very significant is going to happen on Roswell on that day, and 
 Yeah okay all right thank you. There is a lot of synchronicity. There's no question. We talked to Linda a little while ago, and there was a tremendous thunderstorm building over Roswell. A gigantic cumulus cloud building over Roswell, and they had some pretty big winds earlier tonight. And there is in fact a new moon. It's pitch dark out there. I'll tell you what, where I am, the Milky Way extends clearly from one horizon in roughly the south all the way across the top of the sky to the other horizon in the north. It is absolutely incredible, and this is occurring on a new moon night, and so that gentleman is absolutely correct-not full moon, as he first suggested, but new moon. There is a big new moon out there. All right, we're going to break, but not with that. I wanted to break with this. This is what I want. All right, we're going to break here at the bottom of the hour, and again, we're holding the line open for Roswell. Those of you down there involved in all that's going on, Roswell only-it's a new moon. I wonder if it's going to be a new beginning. And just about 12 hours from now, we'll be half an hour away from the first Pathfinder signals. I'm Art Bell.
 
 [01:50:28] Art Bell:  
-Good morning, everybody. Great to be here. Last night, Art, at the beginning of your program, you said there was developing news in Phoenix that you would not discuss that night, that you would address possibly tonight. You also said it was something that you weren't sure you could deal with. Now, if that wasn't a tease, then nothing is. Yes, it was a tease in the sense that I wanted to inform you that something we believe may be going on there. But again, I'm going to say it again as clearly as I can. Until we know what's going on, and I'm in contact with people in Phoenix and elsewhere, it would be utterly irresponsible to air it. I'm not going to. So if you consider that a tease, then go ahead. It's really not. It's the honest state of affairs, and I just I simply can't go forward with it until we understand exactly what we're dealing with. We've got a lot of material, but until it makes sense, until it comes together in a way that we can explain it to you, it would not be responsible to proceed. So that has to be the answer to your question. If you want to consider that a tease, go ahead. I don't intend it that way. I intended. I intend for you to think or to know that I am trying to develop something that I consider potentially important, and that it's not yet at a stage that it can be presented, or that it would be responsible to present it. And yet I want you to know it's an ongoing thing. So for now, I'm afraid that will have to satisfy you. Not at all intended to be a tease. Just telling you what's going on on my Roswell line. You're on the air. Hello. Hello, Rock.
+Good morning, everybody. Great to be here. Last night, Art, at the beginning of your program, you said there was developing news in Phoenix that you would not discuss that night, that you would address possibly tonight. You also said it was something that you weren't sure you could deal with. Now, if that wasn't a tease, then nothing is. Yes, it was a tease in the sense that I wanted to inform you that something we believe may be going on there. But again, I'm going to say it again as clearly as I can. Until we know what's going on, and I'm in contact with people in Phoenix and elsewhere, it would be utterly irresponsible to air it. I'm not going to. So if you consider that a tease, then go ahead. It's really not. It's the honest state of affairs, and I just I simply can't go forward with it until we understand exactly what we're dealing with. We've got a lot of material, but until it makes sense, until it comes together in a way that we can explain it to you, it would not be responsible to proceed. So that has to be the answer to your question. If you want to consider that a tease, go ahead. I don't intend it that way. I intended. I intend for you to think or to know that I am trying to develop something that I consider potentially important, and that it's not yet at a stage that it can be presented, or that it would be responsible to present it. And yet I want you to know it's an ongoing thing. So for now, I'm afraid that will have to satisfy you. Not at all intended to be a tease. Just telling you what's going on on my Roswell line. You're on the air. Hello.
 
-[01:52:11] Caller 8 (Rock):  
-It's cool enough here in the desert in this area too tonight.
+[01:52:10] Caller 8:  
+Hello, Art. It's cool enough here in the desert in this area too tonight.
 
 [01:52:15] Art Bell:  
 So you're in Roswell, huh?
 
-[01:52:16] Caller 8 (Rock):  
+[01:52:16] Caller 8:  
 There's a lot of people down here, and it looks like that we're all getting excited. And I hope that your correspondent Linda Moulton Howe will bring the entire broadcast of the 9 o'clock conference to the airwaves tomorrow night, hopefully.
 
 [01:52:34] Art Bell:  
 Well, I'm sure that we will get an encapsulated version of it tomorrow night, without question. And by midday, I should know what's going on. And of course, you'll know right away because you are there. What's it like? What's Roswell like? It's a small town, usually a quiet town.
 
-[01:52:49] Caller 8 (Rock):  
+[01:52:49] Caller 8:  
 Yes, everybody's very friendly. Just like back in my hometown in Nebraska, they greet people with a smile. They treat people with respect, and everybody down here is conducting themselves in a very interesting fashion because they're just here for one reason, and that's to listen to this news conference and to enjoy the sights down here, and to reminisce about 50 years ago, and we just wish that you had a booth down here. We think we could you could sell over 300,000 books here tomorrow morning.
 
 [01:53:29] Art Bell:  
@@ -1762,22 +1768,31 @@ Yes, sir.
 Good to hear you. Your show is always interesting. I need your fax number.
 
 [02:30:34] Art Bell:  
-Area code seven zero two seven eight four nine nine. Whatever you do, do not send more than three pages, for my fax machine will.
+Area code-
+
+[02:30:36] Caller 19 (Mark):  
+Mm-hmm.
+
+[02:30:36] Art Bell:  
+Seven zero two seven two seven eight four nine nine. Whatever you do, do not send more than three pages, for my fax machine will.
 
 [02:30:48] Caller 19 (Mark):  
 Oh yeah, I know better than that.
 
 [02:30:49] Art Bell:  
-Yeah. Well,
+Yeah.
 
 [02:30:49] Caller 19 (Mark):  
-Anyway, this was Mark in Phoenix,
-
-[02:30:51] Caller 19 (Mark):  
-And it's good to hear you.
+Well, anyway, this was Mark in Phoenix, and it's good to hear you.
 
 [02:30:52] Art Bell:  
-Okay, I'll look forward to the fax. Take care. Art, a few nights ago, you were talking about a time capsule, and what we would put into it. I know exactly what to put in a time capsule of the 1990s: a cell phone embedded in a deployed airbag attached to the steering wheel of a BMW. Let's get that straight: a cell phone embedded in a deployed airbag attached to the steering wheel of a BMW. Does that say '90s or what? West of the Rockies, you're on the air. Hello?
+Okay.
+
+[02:30:53] Caller 19 (Mark):  
+Thanks.
+
+[02:30:53] Art Bell:  
+I'll look forward to the fax. Take care. Art, a few nights ago, you were talking about a time capsule, and what we would put into it. I know exactly what to put in a time capsule of the 1990s: a cell phone embedded in a deployed airbag attached to the steering wheel of a BMW. Let's get that straight: a cell phone embedded in a deployed airbag attached to the steering wheel of a BMW. Does that say '90s or what? West of the Rockies, you're on the air. Hello?
 
 [02:31:36] Caller 20:  
 Hello.
@@ -1924,7 +1939,7 @@ Yeah, it is, and it's official towards the French government and the Chinese gov
 Huh?
 
 [02:39:10] Caller 22 (Charlie):  
-And they have certain people there, and they built an altar with rocks and such. And if you take a rock, your car won't start. And this person who has built this altar will be will come out, and he has placed exactly where you took picked it up, and your car would automatically start up again.
+And they have certain people there, and they built an altar with rocks and such. And if you take a rock, your car won't start. And this person who has built this altar will be will come out, and he has to place it exactly where you t- picked it up, and your car would automatically start up again.
 
 [02:39:35] Art Bell:  
 Weird.

@@ -1088,10 +1088,10 @@ This is something that happened to me personally. Oh gosh, good 25 years ago. I 
 All right, Doctor.
 
 [01:49:04] Barry Taff:  
-Voices like that actually have been. We've encountered people telling us anecdotes about that, and I've run into it personally myself in a number of cases. One of them I'll discuss, you know, a little later, where we heard them and we, you know, repeatedly tried to record them, which didn't succeed. But which would
+Voices like that actually have been. We've encountered people telling us anecdotes about that, and I've run into it personally myself in a number of cases. One of them I'll discuss, you know, a little later, where we heard them and we, you know, repeatedly tried to record them, which didn't succeed. But we definitely-
 
-[01:49:21] Art Bell:  
-Indicate, wouldn't it, that you're hearing them telepathically rather than vocally?
+[01:49:20] Art Bell:  
+Which would indicate, wouldn't it, that you're hearing them telepathically rather than vocally?
 
 [01:49:26] Barry Taff:  
 Not when three or four people independently of each other are hearing them. The chance of that being a group telepathic experience would be almost astronomical.

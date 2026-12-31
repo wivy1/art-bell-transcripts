@@ -815,10 +815,10 @@ No, no, no. I meant electrical storage. In other words, once you had the inducto
 Not that way that we got it set up. No, no. It was just at that moment you had the energy. It could transmit signals. It could receive signals at that time. But once you moved out of range, that's it.
 
 [00:53:44] Art Bell:  
-Got.
+Gotch-
 
 [00:53:44] Kevin Warwick:  
-I think that's the same with the ADS thing. I'm not 100% sure, but I think it's the same.
+And I think that's the same with the ADS thing. I'm not 100% sure, but I think it's the same.
 
 [00:53:49] Art Bell:  
 Okay. So then, after you have had plenty of experience with that chip in you, you recently, I know, decided to have this operation.

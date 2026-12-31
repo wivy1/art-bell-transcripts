@@ -1990,7 +1990,13 @@ Sure.
 Thank you. I wanted your thoughts on that because oh, you're very well.
 
 [01:52:01] Art Bell:  
-It could work out that way. It could be that a clone engineered by a human being would simply be a receptacle for a soul. Yeah, sure, it could be of a certain sort. The problem though is we don't know, do we?
+It could work out that way. It could be that a clone engineered by a human being would simply be a receptacle for a soul. Yeah, sure, it could be.
+
+[01:52:10] Caller 25 (Bridget):  
+Of a certain sort. Thank you, Art.
+
+[01:52:11] Art Bell:  
+The problem though is we don't know, do we?
 
 [01:52:15] Caller 25 (Bridget):  
 No. I'm using my imagination, and I wonder if that's possible in your imagination.

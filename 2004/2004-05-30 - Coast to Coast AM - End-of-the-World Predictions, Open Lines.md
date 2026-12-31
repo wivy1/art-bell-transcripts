@@ -637,7 +637,7 @@ Right. And the other thing is, this past winter, I spent in a winter rental down
 Yes.
 
 [00:34:29] Caller 7 (Nancy):  
-We had a lot of giant tankers that came in from Novia in Russia.
+We had a lot of giant tankers that came in from Monrovia in Russia.
 
 [00:34:36] Art Bell:  
 Yes.

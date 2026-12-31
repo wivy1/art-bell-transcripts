@@ -404,16 +404,16 @@ Proceed.
 I wanted to mention three examples if I get time. One is the fact that during the run-up to the Bush, senior Bush's attack on Iraq back in '90, there was an absolutely outrageous propaganda hoax that was orchestrated by the Bush administration against Iraq. It wasn't admitted until in the margins, until a couple of years after the end of the war.
 
 [00:26:34] Art Bell:  
-Oh, I remember. There were quite a number about the hospitals in Kuwait, that kind of thing. You mean
+Oh, I remember. There were quite a number about the hospitals in Kuwait, that kind of thing, you mean?
 
 [00:26:39] Caller 6:  
 The incubator babies?
 
 [00:26:40] Art Bell:  
-Yes,
+Yeah, yeah.
 
 [00:26:40] Caller 6:  
-They dressed up.
+Yes, they dressed up-
 
 [00:26:40] Art Bell:  
 Yeah, I remember. I remember.

@@ -1593,7 +1593,7 @@ Well, I almost took the last two, seventeen and eighteen, as kind of -
 Possible threats.
 
 [01:56:38] Brendan Cook:  
-Ominous, yeah, yeah.
+I don't know. Ominous, yeah, yeah.
 
 [01:56:40] Art Bell:  
 Right, come and stay with us. We're over here.

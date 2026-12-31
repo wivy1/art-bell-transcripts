@@ -1749,8 +1749,17 @@ Art. We had Richard Hoagland there. Let that sink in. You know, and along those 
 [02:23:27] Richard C. Hoagland (recording):  
 The only ungodly thing, Art, is they made me get up at 7 o'clock on a Sunday morning. As I said, I've never been anywhere on a Sunday morning talking about God for many years.
 
+[02:23:37] Art Bell (recording):  
+I bet.
+
 [02:23:37] Michael Heiser (recording):  
-Well, we wanted to show. Look, it's not the Christians who are who have this interest that are shutting the you know the non you know Christians out or the non you know evangelicals or whatever label you want. It's it usually works the other way around. I mean, we don't get invited to a lot of things. I've said before on the air, and I'll say it again because and I'll stand by it. Coast to Coast is one of the few shows that will even have me on. Hey, it is the other side that tends to be closed-minded, and I appreciated what Richard said earlier about there is a significant section of Christianity that's used to thinking cosmically, you know, the big picture kind of thing. That's the thing. So I would- I'm inviting you right now, Art. I mean, come to 2004, be a spectator, be a speaker. I think you'll be surprised.
+Well, we wanted to show. Look, it's not the Christians who are who have this interest that are shutting the you know the non you know Christians out or the non you know evangelicals or whatever label you want. It's it usually works the other way around. I mean, we don't get invited to a lot of things. I've said before on the air, and I'll say it again because and I'll stand by it. Coast to Coast is one of the few shows that will even have me on. Hey, it is the other side that tends to be closed-minded, and I appreciated what Richard said earlier about there is a significant section of Christianity that's used to thinking cosmically, you know, the big picture kind of thing.
+
+[02:24:16] Richard C. Hoagland (recording):  
+That's the thing that blew me away.
+
+[02:24:17] Michael Heiser (recording):  
+So I would- I'm inviting you right now, Art. I mean, come to 2004, be a spectator, be a speaker. I think you'll be surprised.
 
 [02:24:26] Art Bell (recording):  
 But I'm telling you that even though this and we covered this earlier, it's a very open-minded audience, probably 10, 20 times more open-minded than the average audience for you know a talk radio program. But even this audience has a high percentage of people who would just utterly. I can't even. If you could sit in my seat and read the emails, you would know these people believe what you're discussing is absolutely the work of the devil.

@@ -747,7 +747,7 @@ No, I wouldn't.
 Not even to get the proof?
 
 [00:52:14] Caller 14 (Patrick):  
-No, I don't believe in killing anything without the without killing anything without the use of with a bigfoot's. That's my belief.
+No, I don't believe in killing anything without the without killing anything without the use of- whether it be a food source. That's my belief.
 
 [00:52:25] Art Bell:  
 Yeah, I'm with you there. All right, thank you very much. I also agree with you. I killed a squirrel when I was 12. I guess I was 12, maybe almost 13. And my dad gave me a twenty-two, and we were living in Maryland at the time. And I guess I couldn't resist. And from my room, I had a you know like a little radio room up on the third floor of the house, and I shot this squirrel. And oh God, I cried and I cried. It was, I suppose, kind of silly. I'm no Sarah Palin. I can't kill things, and I have never since that time, other than an occasional mosquito or something of that sort, have I killed anything that lives. And you know, I just I'm like that. I just I guess that really taught me a lesson. Killing that squirrel, I don't think I ever felt so awful in my life. It just was a lifelong lesson for me, and so I don't kill anything that lives. And even to get the evidence of Bigfoot, no way would I shoot and obviously that caller as well. Wild card line, you're on the air. Good morning.

@@ -646,10 +646,10 @@ Yes.
 And I woke up and I saw this kind of a, it wasn't a mist, it was almost like a gelatinous fog breaking above my head. And the room was pitch black dark, which was really a strange thing. So anyway, I stumbled out in the dispatch center and asked the people if you know what the heck was going on, and you know why are they playing games? And they all gave a conspiratorial look to each other and said, "Now go back to bed. We'll tell you about the ghosts later." Right?
 
 [00:47:24] Art Bell:  
-Yes.
+Yes. Sleep well.
 
 [00:47:24] Caller 6:  
-I said, "Real good."
+So I slept real good after that.
 
 [00:47:25] Art Bell:  
 Yeah, right.
@@ -2431,7 +2431,13 @@ It went fine after that. Besides, everybody was just - they all thought that it 
 So they never really knew. They thought that was part of the act.
 
 [02:30:46] Caller 22 (Heidi):  
-No, I think they just thought it was part of the act. Yeah. Afterwards, like the backstage people told their families and stuff, but yeah, it was. We all felt it, you know, and we're pretty serious about our craft, so we wouldn't really do anything like that because it's pretty unprofessional anyway. So, it was something else. It was pretty interesting.
+No, I think they just thought it was part of the act. Yeah. Afterwards, like the backstage people told their families and stuff, but yeah, it was. We all felt it, you know, and we're pretty serious about our craft, so we wouldn't really do anything like that because it's pretty unprofessional anyway.
+
+[02:31:08] Art Bell:  
+Uh-huh.
+
+[02:31:08] Caller 22 (Heidi):  
+So, it was something else. It was pretty interesting.
 
 [02:31:15] Art Bell:  
 I really appreciate your story, Heidi.
@@ -2746,7 +2752,13 @@ So at the time, I decided to take a part-time job to get away from my situation,
 Oh yes.
 
 [02:56:21] Caller 26 (Tracy):  
-You know, and not being in a great situation as I was, it was very difficult for me. And so things proceeded, and one afternoon I just got fed up, and not to be, you know, caught, I used a payphone and looked in the yellow pages. I was desperate, and I looked under abortion. This wonderful lady came on the phone, and I said, "I need help." And she says, "Let me pick you up this afternoon. I'm going to take you to my office here in Mitchell." I said, "You have it, got it." So she shows me all these films, and I was totally disgusted. And she says, "I'm going to give you another option." "Got this wonderful lady who lives down the street. She's 73 years old. She's looking for a roommate." I said, "Really?" "Because you know you don't want to do this." I said, "You're right, I don't." So I moved in with this lady. She was 73 years old, and she got me back into church.
+You know, and not being in a great situation as it was,
+
+[02:56:24] Art Bell:  
+Not at all.
+
+[02:56:24] Caller 26 (Tracy):  
+It was very difficult for me. And so things proceeded, and one afternoon I just got fed up, and not to be, you know, caught, I used a payphone and looked in the yellow pages. I was desperate, and I looked under abortion. This wonderful lady came on the phone, and I said, "I need help." And she says, "Let me pick you up this afternoon. I'm going to take you to my office here in Mitchell." I said, "You have it, got it." So she shows me all these films, and I was totally disgusted. And she says, "I'm going to give you another option." "Got this wonderful lady who lives down the street. She's 73 years old. She's looking for a roommate." I said, "Really?" "Because you know you don't want to do this." I said, "You're right, I don't." So I moved in with this lady. She was 73 years old, and she got me back into church.
 
 [02:57:12] Art Bell:  
 Mm-hmm.

@@ -1185,7 +1185,13 @@ Very good. I have a prediction for you.
 Good.
 
 [01:16:18] Caller 23:  
-And I do not want this to be like you think I'm stealing from you, like plagiarism or anything. But I think there's going to be a superstorm, but nothing like your book. I think it's going to be like a hurricane or a typhoon that doesn't quit. It's going to just keep going.
+And I do not want this to be like you think I'm stealing from you, like plagiarism or anything. But I think there's going to be a superstorm, but nothing like your book.
+
+[01:16:29] Art Bell:  
+Okay.
+
+[01:16:29] Caller 23:  
+I think it's going to be like a hurricane or a typhoon that doesn't quit. It's going to just keep going.
 
 [01:16:37] Art Bell:  
 That's an interesting prediction, isn't it?
@@ -1348,7 +1354,13 @@ Okay. And your first name and location.
 I am in Pahrump, Nevada.
 
 [01:28:07] Art Bell:  
-Ah, are you really?
+Ah.
+
+[01:28:08] Caller 27:  
+And my name is-
+
+[01:28:08] Art Bell:  
+Are you really?
 
 [01:28:10] Caller 27:  
 Yes, I am. I live right down the street from you, where you used to live.

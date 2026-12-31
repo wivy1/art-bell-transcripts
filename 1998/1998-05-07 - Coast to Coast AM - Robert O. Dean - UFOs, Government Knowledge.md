@@ -449,7 +449,13 @@ Well, this is going to throw everything they thought they knew into the "we're n
 Right on. Yeah. Well, Van Flandern, it was kind of prophetic in what he was saying just last week. Not prophetic, but kind of led into this. He was talking about the his I think it was a plasma cosmology about the a local Big Bang within a much larger universe, And doesn't that seem to be what we seem to be witnessing?
 
 [00:36:39] Art Bell:  
-I don't know what we're witnessing. I mean, anybody's guess is as good as another's, including the professors right now, but I'll tell you what my private thoughts are. My private thoughts are that at the edge of our known universe, where there would be nothing else but, you know, this timeless nothing, there is now the beginnings of another universe.
+I don't know what we're witnessing. I mean, anybody's guess is as good as another's, including the professors right now, but I'll tell you what my private thoughts are.
+
+[00:36:48] Caller 4 (Steve):  
+Go ahead.
+
+[00:36:48] Art Bell:  
+My private thoughts are that at the edge of our known universe, where there would be nothing else but, you know, this timeless nothing, there is now the beginnings of another universe.
 
 [00:37:07] Caller 4 (Steve):  
 Wouldn't that be something?
@@ -2453,10 +2459,10 @@ Of course.
 No burn mark.
 
 [02:34:45] Art Bell:  
-No burn mark.
+No burn mark?
 
 [02:34:46] Caller 10 (William):  
-No evidence that this missile had been fired.
+No burn mark. No evidence that this missile had been fired.
 
 [02:34:49] Art Bell:  
 But the missile was gone.

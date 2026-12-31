@@ -900,7 +900,7 @@ We have too many situations of UFOs connected with abductions. So with these exp
 All right. All right. On the first time, wild card line three. You're on the air with Budd Hopkins in Las Vegas. Good evening.
 
 [01:15:52] Caller 4:  
-Good evening. This subject is it all about just people who have been captured, or can it be about one that had left on the ground and the person went over to investigate after he'd left?
+Good evening. This subject is it all about just people who have been captured, or can it be about one that had lit on the ground and the person went over to investigate after he'd left?
 
 [01:16:07] Budd Hopkins:  
 Well, no, that's I'm interested in all kinds of things. Tell me your experience.

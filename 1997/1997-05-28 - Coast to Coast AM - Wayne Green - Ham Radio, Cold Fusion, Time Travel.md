@@ -4091,7 +4091,19 @@ Sure, right. So here we go. Thank you, caller. Let's see. We've done in America,
 Right, and white flour.
 
 [03:08:07] Art Bell:  
-White flour and the apples are good. NASA, yeah, good. Yeah, so in other words, everything that we hold dear may not be so. And you know what really worries me, Wayne, is that in the traditional medical world, there's a lot of quackery and BS. But in the alternative medical world, there may even be more.
+White flour, and-
+
+[03:08:10] Wayne Green:  
+But the apples are good.
+
+[03:08:10] Art Bell:  
+NASA. NASA.
+
+[03:08:12] Wayne Green:  
+The apples are good.
+
+[03:08:12] Art Bell:  
+And- yeah, so in other words, everything that we hold dear may not be so. And you know what really worries me, Wayne, is that in the traditional medical world, there's a lot of quackery and BS. But in the alternative medical world, there may even be more.
 
 [03:08:36] Wayne Green:  
 Exactly.

@@ -623,7 +623,19 @@ That's what I said. You cut. You grew up on a farm, right?
 Yeah, yeah.
 
 [00:39:45] Art Bell:  
-You're where you've always been. Yeah, yeah. Cows and chickens. Cows and chickens. Were you born there?
+You're where you've always been.
+
+[00:39:47] Steven Gibbs:  
+Yeah, yeah.
+
+[00:39:47] Art Bell:  
+Were you-
+
+[00:39:48] Steven Gibbs:  
+Cows and chickens.
+
+[00:39:48] Art Bell:  
+Cows and chickens. Were you born there?
 
 [00:39:50] Steven Gibbs:  
 At child birth, and so I basically don't know who my real parents are, which is really a mystery.
@@ -1973,13 +1985,16 @@ This is Doug in Honolulu, Hawaii.
 Yes, sir.
 
 [01:46:03] Caller 2 (Doug):  
-And I just wanted to ask you, Mr. Gibbs, have you had anyone with time travel actually having problems of especially if they physically go into the future of having problems with diseases or any kind of viruses or at all?
+And I just wanted to ask you, Mr. Gibbs, have you had anyone with time travel actually having problems of especially if they physically go into the future of having problems with diseases or any kind of viruses or at all, that are not introduced at this time?
 
-[01:46:22] Steven Gibbs:  
-No, I'm not. There's nothing at all from what I've heard.
+[01:46:23] Art Bell:  
+You know, I never thought about that.
+
+[01:46:25] Steven Gibbs:  
+Nothing at all from what I've heard.
 
 [01:46:26] Art Bell:  
-God, I never thought about that, Steven. If you were to go, we already have emerging viruses at a ridiculous rate. New viruses all the time, and one can only imagine as time goes on, there'll be more and more. What if somebody went into the future, contracted something, and brought the damn thing back with them? In fact, let's think about it this way. Maybe some of these emerging viruses came back with some of your customers.
+My God, I never thought about that, Steven. If you were to go, we already have emerging viruses at a ridiculous rate. New viruses all the time, and one can only imagine as time goes on, there'll be more and more. What if somebody went into the future, contracted something, and brought the damn thing back with them? In fact, let's think about it this way. Maybe some of these emerging viruses came back with some of your customers.
 
 [01:46:51] Steven Gibbs:  
 Yeah, yeah. But see, the thing that people don't realize is the unit puts an extremely powerful tachyon field around you that repels any chance for coming down with any of these viruses. And not only that, you probably wouldn't stay there long enough to contract something.

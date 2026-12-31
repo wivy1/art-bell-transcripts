@@ -488,7 +488,7 @@ And it's never been, I guess, politically correct to have a mother full term in 
 Right.
 
 [00:30:49] David Adair:  
-So that everything would be just pretty much normal with any difference.
+So that everything would be just pretty much normal without any difference.
 
 [00:30:53] Art Bell:  
 Right.
@@ -626,7 +626,7 @@ If you would grab a toy model by the cargo bay and grab that nose and break it, 
 Right.
 
 [00:37:51] David Adair:  
-In the very beginning, we asked for a Rolls Royce in a spacecraft, and we started off with one. We really did. But when the budget cuts came, by the time we got through with it, we almost got a Ford Pinto. Well, I bet Ford's going to hate me on that one. But the thing is, the point is that it we tuck a lot away from it. One of the things that the design engineers wanted to do was build an explosive collar that goes between the end of the cargo bay and the nose section, the cabin crew of the shuttle.
+In the very beginning, we asked for a Rolls Royce in a spacecraft, and we started off with one. We really did. But when the budget cuts came, by the time we got through with it, we almost got a Ford Pinto. Well, I bet Ford's going to hate me on that one. But the thing is, the point is that it- we took a lot away from it. One of the things that the design engineers wanted to do was build an explosive collar that goes between the end of the cargo bay and the nose section, the cabin crew of the shuttle.
 
 [00:38:28] Art Bell:  
 So they could separate right.
@@ -1358,7 +1358,7 @@ So they sent me to. We put the thing on a track and trailer. A lowboy, and my da
 Wright-Patt.
 
 [01:21:36] David Adair:  
-Yeah, because that's well, it's right there. We were in Melbourne, Ohio, right. You know, Dayton, Ohio, just a little ways from us.
+Yeah, because that's well, it's right there. We were in Mount Vernon, Ohio, right. You know, Dayton, Ohio, just a little ways from us.
 
 [01:21:43] Art Bell:  
 Right.
@@ -1886,13 +1886,19 @@ It's picking up the radiation off my body and reflecting it into a pattern.
 And reflecting it into a pattern that lagged your movement a little bit.
 
 [01:51:46] David Adair:  
-Sure, because I moved, it would have to focus once you get in front of it. So you got, you know, a little.
+Sure, because I moved-
+
+[01:51:47] Art Bell:  
+Wow!
+
+[01:51:48] David Adair:  
+It would have to focus once you get in front of it. So you got, you know, a little.
 
 [01:51:52] Art Bell:  
 I understand.
 
 [01:51:52] David Adair:  
-Sense of a second lag, which is kind of fun. I was waving my arms in front of it, and I looked over down; they were frowning a little bit because I guess they figured I'd caught on to something already. And I'm going, "This is cool." And so anyway, when I grab hold these panels, that was the second thing that was. Well, it's the third thing. First thing I noticed is no seams, lines, welds, marks, nothing. Looks like it grew. Then you got this weird shadow pattern on it. And next thing happens when I grab hold of the baffle things to pull myself up. That's where it got interesting. These baffles type things are translucent somewhat, and they're about an inch thick. And when you grab hold of them, wherever your skin is touching it, this really neat swirl-looking pattern would run through the alloy and radiate away from you, and it kind of looked like a, you know how you.
+A tenth of a second lag, which is kind of fun. I was waving my arms in front of it, and I looked over at them; they were frowning a little bit because I guess they figured I'd caught on to something already. And I'm going, "This is cool." And so anyway, when I grab hold these panels, that was the second thing that was. Well, it's the third thing. First thing I noticed is no seams, lines, welds, marks, nothing. Looks like it grew. Then you got this weird shadow pattern on it. And next thing happens when I grab hold of the baffle things to pull myself up. That's where it got interesting. These baffles type things are translucent somewhat, and they're about an inch thick. And when you grab hold of them, wherever your skin is touching it, this really neat swirl-looking pattern would run through the alloy and radiate away from you, and it kind of looked like a, you know how you.
 
 [01:52:42] Art Bell:  
 I can imagine that.

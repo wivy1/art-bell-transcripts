@@ -554,7 +554,7 @@ Ooh, you sound like the voice on the threat. You're on a cell phone, right?
 No, sir. Yes, I am. Unfortunately.
 
 [00:26:22] Art Bell:  
-Okay, all right.
+Okay, all right. Go ahead.
 
 [00:26:23] Caller 6:  
 I know what you think of cell phones.

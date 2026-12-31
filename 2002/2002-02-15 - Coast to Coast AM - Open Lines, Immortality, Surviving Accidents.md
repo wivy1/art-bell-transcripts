@@ -556,10 +556,10 @@ Oh my God.
 We hit the guardrail. It threw both of us out at 110 miles per hour.
 
 [00:52:49] Art Bell:  
-Oh my God.
+Oh my gosh.
 
 [00:52:49] Caller 7 (Anne):  
-Yeah, and it was about 11 o'clock at nighttime, on Labor Day weekend, on a Saturday night. There was lots of traffic. The incoming traffic should have killed me alone, much less the-
+Yeah, and it was about 11 o'clock at nighttime, on Labor Day weekend, on a Saturday night. There was lots of traffic. The incoming traffic should have killed me alone, much less the, you know-
 
 [00:53:00] Art Bell:  
 Where did you land?
@@ -625,7 +625,13 @@ Connor from Tampa.
 Yes.
 
 [00:54:25] Caller 8 (Connor):  
-Listening to you on 970. WFLA. You got it.
+Listening to you on 970.
+
+[00:54:27] Art Bell:  
+WFLA.
+
+[00:54:28] Caller 8 (Connor):  
+You got it.
 
 [00:54:29] Art Bell:  
 Okay.
@@ -1084,7 +1090,7 @@ Yeah, yeah.
 I don't know about unbreakable. Probably means exactly that-that you can't really be harmed.
 
 [01:12:12] Caller 12 (Chris):  
-Yeah, he has it.
+Yeah, he has been harmed, but always recovers.
 
 [01:12:14] Art Bell:  
 But if you can be harmed, but recover, then it's the nine lives syndrome.
@@ -1114,7 +1120,13 @@ Sounds like fibromyalgia, which is something that I suffer from, and you know, c
 Ah, well, there may well be, sir. As a matter of fact, next week, I am Tuesday, I believe. I'm going to have a guest on weather modification. Now, he's a journalist who has deeply researched weather modification. I'm sure a lot of you have been waiting for this program, and I have too. Until we do it, I'll not know whether it's the one that I've been waiting to do. But we're going to take a stab at it. I believe that weather modification experiments have already been done. We all know about seeding clouds, but I'm talking about something that goes far beyond the seeding of clouds, and that a very serious weather modification has already been done. Certainly, the Russians promised a cyclone to Southeast Asia when they needed it. Said they could do that by satellite. Said they'd do it free, free of charge, first time around. So, if the Russians can do it, we can do it, and have done it. And so we're going to have a guest on weather modification. West of the Rockies, you're on the air. Hello.
 
 [01:13:46] Caller 13 (Dan):  
-Hi, Art. Hi, Dan in Idaho Falls.
+Hi, Art.
+
+[01:13:47] Art Bell:  
+Hi.
+
+[01:13:47] Caller 13 (Dan):  
+Dan in Idaho Falls.
 
 [01:13:48] Art Bell:  
 Hey, Dan.
@@ -1234,7 +1246,13 @@ This is Vic in Vicksburg.
 Vic in Vicksburg, yes, sir.
 
 [01:16:02] Caller 14 (Vic):  
-I wanted to talk a little bit about immortality. I think the Green Mile movie was a pretty good commentary on what a blessing immortality could be. But you mentioned predestination.
+I wanted to talk a little bit about immortality. I think the Green Mile
+
+[01:16:10] Art Bell:  
+Ah, yes.
+
+[01:16:10] Caller 14 (Vic):  
+movie was a pretty good commentary on what a blessing immortality could be. But you mentioned predestination.
 
 [01:16:23] Art Bell:  
 Yes.
@@ -1818,8 +1836,8 @@ Yeah, I do. Now, I think if somebody came up and tried to shoot me on purpose, t
 [01:43:11] Art Bell:  
 Well, I'd be disinclined to test the theory.
 
-[01:43:13] Caller 21 (Doug):  
-Maybe accidents. I think I've been protected.
+[01:43:12] Caller 21 (Doug):  
+In cases of maybe accidents, I think I've been protected.
 
 [01:43:19] Art Bell:  
 Incredible. Thank you.
@@ -2386,10 +2404,10 @@ Oh yes.
 And control the population on this planet that way.
 
 [02:19:21] Art Bell:  
-Oh.
+Ah.
 
 [02:19:21] Caller 28:  
-I also
+And I also-
 
 [02:19:22] Art Bell:  
 That would be an option, sure.
@@ -2449,7 +2467,7 @@ Yeah, and I didn't have my seatbelt on.
 You didn't?
 
 [02:21:48] Caller 29 (Greg):  
-Didn't. And all it did was like, my flooding my mouth.
+Didn't. And all it did was like, bloodied my mouth.
 
 [02:21:55] Art Bell:  
 That's all.
@@ -2476,7 +2494,7 @@ And you came out of it
 With three stitches, and I had some glass in my eyes. The mirror hit my nose once the windshield broke; it there went flying.
 
 [02:22:44] Art Bell:  
-I see you should be long gone, but here you are.
+Now see, you should be long gone, but here you are.
 
 [02:22:47] Caller 29 (Greg):  
 Yeah, and when I wrecked the truck two days before that, my dog was sitting in my lap, and he knocked the mirror off.
@@ -3031,7 +3049,7 @@ It's dark, so I'm carrying the garbage out, and right as I walk out the garage, 
 Yeah, I know the feeling.
 
 [02:44:14] Caller 38:  
-And the house that's next to me is vacant, and for some reason, the realtor has got all the lights on and everything. And as I'm carrying the garbage cans out, I see this image. This is a big boy pass between me. It's probably about 50 yards away, and he's like screaming, "Ooh!" And was not human.
+And the house that's next to me is vacant, and for some reason, the realtor has got all the lights on and everything. And as I'm carrying the garbage cans out, I see this image. This is a big boy pass between me. It's probably about 50 yards away, and he's like screaming, "Ooh!" And was not human. It was way too big.
 
 [02:44:57] Art Bell:  
 What do you? And so, what do you think it was?

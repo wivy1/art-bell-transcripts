@@ -1538,16 +1538,22 @@ No, no, how much weed killer is fit for human consumption?
 Right. Too bad they don't have that that same little analogy on how much it's going to take for the fish to survive. Of course, you know that Louisiana's probably one of the areas in the world where we have some of the largest fish kills. I know. A little over a couple of thousand square miles of dead zones, and it's phenomenal that the number of fish and the oxygen being depleted from the water down there. It's you know it's just getting larger and larger, larger and larger every year.
 
 [01:45:26] Art Bell:  
-Well, you better than anybody else could tell people if it's really going on or it's a bunch of balms.
+Well, you better than anybody else could tell people if it's really going on or it's a bunch of bunk.
 
 [01:45:31] Caller 15:  
-It's absolutely correct, and then the part you were talking about Louisiana as far as being a bad place for living and the way the well, I don't mean yeah,
+It's absolutely correct, and then the part you were talking about Louisiana as far as being a bad place for living and the way the-
 
 [01:45:41] Art Bell:  
-I don't mean to slam Louisiana, but I this is an Associated Press list of the ten most.
+Well, I don't mean to-
 
-[01:45:46] Caller 15:  
-Absolutely correct. We live in a section. At least I operate in a section of what they call the cancer corridor, and it's you know it's not a day that goes by that you can't smell some you know notorious chemical being discharged from some of the smokestacks around, but besides that, with the floods and everything that you know that comes year round, this past year was one of the greatest floods that I can remember. The waters were so high and they stayed for so long. It's just going to be interesting to see how long the Corps of Engineers were able to build and construct these levees that that contain the Mississippi. How long it's going to be before they start depleting at a rapid rate and maybe causing some major catastrophes down here in this area?
+[01:45:41] Caller 15:  
+Floods and everything.
+
+[01:45:42] Art Bell:  
+Yeah, I don't mean to slam Louisiana, but I this is an Associated Press list of the ten most.
+
+[01:45:47] Caller 15:  
+Oh yes, it's absolutely correct. We live in a section. At least I operate in a section of what they call the cancer corridor, and it's you know it's not a day that goes by that you can't smell some you know notorious chemical being discharged from some of the smokestacks around, but besides that, with the floods and everything that you know that comes year round, this past year was one of the greatest floods that I can remember. The waters were so high and they stayed for so long. It's just going to be interesting to see how long the Corps of Engineers were able to build and construct these levees that that contain the Mississippi. How long it's going to be before they start depleting at a rapid rate and maybe causing some major catastrophes down here in this area?
 
 [01:46:28] Art Bell:  
 There is another thing I would think you would be very concerned about this year, or I would be concerned for you, and that is hurricanes. I don't think it's going to be a good year for hurricanes in the Gulf.
@@ -3977,13 +3983,13 @@ But there's actually kind of like a part two out. There's a book out I just fini
 Yes,
 
 [03:27:09] Caller 32:  
-Stefan Polacek. I guess you've heard of it.
+Stefan Paulus. I guess you've heard of it.
 
 [03:27:10] Art Bell:  
 I have.
 
 [03:27:12] Caller 32:  
-Man, is it?
+Man, is it just-
 
 [03:27:12] Art Bell:  
 It'd be a good interview.

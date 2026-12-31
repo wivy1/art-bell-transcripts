@@ -337,7 +337,13 @@ And the book I got that I'm holding now, *The Monuments of Mars*.
 Yes.
 
 [00:52:09] Caller 6:  
-I bought it one week before the Mars Observer went out, and I was so excited about the Mars Observer. It was headlined on U.S. News and World Report as approaching Mars, and they did a small article about Hoagland in it. And I was showing people pictures of his book and what was in it, and saying they've either got to show it or cover it up? Yes, in Lombio they covered it up.
+I bought it one week before the Mars Observer went out, and I was so excited about the Mars Observer. It was headlined on U.S. News and World Report as approaching Mars, and they did a small article about Hoagland in it. And I was showing people pictures of his book and what was in it, and saying they've either got to show it or cover it up.
+
+[00:52:30] Art Bell:  
+Yes.
+
+[00:52:31] Caller 6:  
+And lo and behold, they covered it up.
 
 [00:52:34] Art Bell:  
 Well, that of course is also the opinion of Richard C. Hoagland, as you're well aware. And I have no way of knowing. I'm not a scientist. I'm slightly technically inclined.
@@ -643,7 +649,13 @@ Well, okay. Let's find out if you agree, Doctor.
 I don't disagree with that. In fact, we were talking about ancient, ancient prophecies, so to speak, earlier. There's an Alaska Native prophecy prophecy that says that at the end of the age, that through man's manipulation, that the sky will turn red like fire. And it's interesting correlation to what Richard just described.
 
 [01:30:11] Richard C. Hoagland:  
-Now we go back to the number of antennas and the number of transmitters. I mean, this almost sounds like numerology, Art, but we have some evidence of some levels of this government playing with this physics, almost like a ritual magic, a talisman. All right, this physics, almost like a ritual magic, a talisman. All right, where if you do certain things by the numbers, while you're, is it place to happen, and it's very interesting, Nick, that you bring up these native traditions because it looks like somebody is almost trying to follow a script.
+Now we go back to the number of antennas and the number of transmitters. I mean, this almost sounds like numerology, Art, but we have some evidence of some levels of this government playing with this physics, almost like a ritual magic, a talisman. All right, this physics, almost like a ritual magic, a talisman. All right, where if you do certain things by the numbers, while you're... is supposed to happen.
+
+[01:30:47] Art Bell:  
+All right.
+
+[01:30:47] Richard C. Hoagland:  
+And it's very interesting, Nick, that you bring up these native traditions because it looks like somebody is almost trying to follow a script.
 
 [01:30:55] Art Bell:  
 All right, you two. On that note, the script note. Hold on, we'll be right back. We'll do another half hour. You're listening to Dr. Nick Begich in Alaska, Richard C. Hoagland in New York. I'm Art Bell in the High Desert. Stay right where you are.
