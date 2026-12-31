@@ -259,8 +259,14 @@ It's happened.
 [00:19:09] Lorraine Day:  
 All right. Why?
 
+[00:19:12] Art Bell:  
+Um.
+
+[00:19:12] Lorraine Day:  
+Because-
+
 [00:19:13] Art Bell:  
-Because. Because I didn't. Well, I might make the argument that I didn't suck up the germ.
+Because I didn't. Well, I might make the argument that I didn't suck up the germ.
 
 [00:19:17] Lorraine Day:  
 Well, no. I mean, the thing is, you've got germs all around you right now. You're breathing in millions of them.
@@ -1057,7 +1063,13 @@ If you have a tumor in your brain, you say, "Well, I need to. I need to know if 
 Yes.
 
 [01:15:46] Lorraine Day:  
-Okay. So you know now. What are you going to do about it? Are you going to go have an operation? Well, you're going to go have chemotherapy or going to have go have radiation. If you have a problem, what you know how to reverse that problem. At least I know how to reverse that problem.
+Okay. So you know now. What are you going to do about it? Are you going to go have an operation?
+
+[01:15:51] Art Bell:  
+Well-
+
+[01:15:51] Lorraine Day:  
+Are you going to go have chemotherapy or going to have- go have radiation? If you have a problem, what you know how to reverse that problem. At least I know how to reverse that problem.
 
 [01:16:00] Art Bell:  
 Okay, but you've got to initially know that you've got the problem. And-
@@ -1387,13 +1399,10 @@ I'm a Seventh Day Adventist, and I believe I heard that you are or were a Sevent
 Well, I was raised a Seventh Day Adventist, but I was out of the church for many years, and I am a Christian now, and I believe in many of the Seventh Day Adventist doctrines, but I'm not a member of a church.
 
 [01:35:11] Caller 3 (Dale):  
-I understand. I think that's good. I don't have a problem with that. So I wondered if you would comment on the writings of Ellen White, who's a writer of many books for our church, who claimed to have visions and messages from God. I know that, as you know probably, that the health message figures very prominently in her writings. Where in some of her works, she basically said that as we approach the last days of you know right before Christ's second coming, that there would be basically be impossible to eat meat, that meat would become totally unsafe to eat. My second question: I would like to know what one can do theoretically. I know this is taking a lot of this will take a lot of speculation, but what can do if they have or may have already been contaminated with mad cow prions? Does the body have any way to naturally eliminate prions, or like something like oral chelation, or any type of herbs that help eliminate, you know, something. Because I know proteins have to break down and they are eliminated. Is it simply a process to where the addition of more prions takes over the ability of the body to eliminate it? Is it kind of a balance or we call a war going on with good proteins versus bad proteins? And just what could you?
-
-[01:36:23] Art Bell:  
-Okay.
+I understand. I think that's good. I don't have a problem with that. So I wondered if you would comment on the writings of Ellen White, who's a writer of many books for our church, who claimed to have visions and messages from God. I know that, as you know probably, that the health message figures very prominently in her writings. Where in some of her works, she basically said that as we approach the last days of you know right before Christ's second coming, that there would be basically be impossible to eat meat, that meat would become totally unsafe to eat. My second question: I would like to know what one can do theoretically. I know this is taking a lot of this will take a lot of speculation, but what can do if they have or may have already been contaminated with mad cow prions? Does the body have any way to naturally eliminate prions, or like something like oral chelation, or any type of herbs that help eliminate, you know, something. Because I know proteins have to break down and they are eliminated. Is it simply a process to where the addition of more prions takes over the ability of the body to eliminate it? Is it kind of a balance or, what do you call, a war going on with good proteins versus bad proteins? And just what could you speculate?
 
 [01:36:23] Lorraine Day:  
-Well, first of all, you're working against yourself because the first thing you talked about was Ellen White and her predictions about what would happen to the food supply. And if you look on my website at `www.drday.com` and click on where it says Mad Cow Disease at the bottom of my homepage, you will see a whole section on Mad Cow Disease. At the end of that, I have an addendum, because she predicted over 100 years ago exactly what's happening now. She said there is no safety in the eating of the flesh of dead animals, and in a short time it will not be safe to use anything that comes from the animal creation. That was written in 1898. All right, and she wrote many things way back in 1865 and 1870, which predicted exactly what's happening now. She said what the farmers would do to the animals and how they would raise them and how they would get very diseased, including milk and eggs and all those things. So yes, she did predict that, but she also wrote out a plan how we can get well, which is the natural laws of health, and so that can reverse any disease, and that's the way I got well. So there is no disease that's irreversible, including mad cow disease. But herbs and things like that are not the cure. It is reversing the factors that cause them, and those are the ten laws of health. By the way, if anybody I know, I don't want to discriminate against those who are not on the internet. If you want more information about these kinds of things, you can go to the phone and dial a toll-free number, which is 1-800-574-2437.
+Okay, well, first of all, you're working against yourself because the first thing you talked about was Ellen White and her predictions about what would happen to the food supply. And if you look on my website at `www.drday.com` and click on where it says Mad Cow Disease at the bottom of my homepage, you will see a whole section on Mad Cow Disease. At the end of that, I have an addendum, because she predicted over 100 years ago exactly what's happening now. She said there is no safety in the eating of the flesh of dead animals, and in a short time it will not be safe to use anything that comes from the animal creation. That was written in 1898. All right, and she wrote many things way back in 1865 and 1870, which predicted exactly what's happening now. She said what the farmers would do to the animals and how they would raise them and how they would get very diseased, including milk and eggs and all those things. So yes, she did predict that, but she also wrote out a plan how we can get well, which is the natural laws of health, and so that can reverse any disease, and that's the way I got well. So there is no disease that's irreversible, including mad cow disease. But herbs and things like that are not the cure. It is reversing the factors that cause them, and those are the ten laws of health. By the way, if anybody I know, I don't want to discriminate against those who are not on the internet. If you want more information about these kinds of things, you can go to the phone and dial a toll-free number, which is 1-800-574-2437.
 
 [01:37:57] Art Bell:  
 Is that a 24-hour number?
@@ -1534,10 +1543,10 @@ Okay, thank you very much.
 Okay.
 
 [01:43:46] Art Bell:  
-All right, thank you. So almost everything has almost has the same answer. But for a lot of people, you're saying that are taking some sort of pharmaceutical medication now, there could be damage by going off it too soon-
+All right, thank you. So almost everything has almost has the same answer. But for a lot of people, you're saying that are taking some sort of pharmaceutical medication now, there could be damage by going off it too soon or too- too abruptly.
 
 [01:43:59] Lorraine Day:  
-Or too. You don't want to stop medication abruptly, but you have to you know get off of it slowly. Although I will say that even my 85-year-old mother, I was able to get her off of all of her four high blood pressure medications she'd been on for 35 years. I got her off in three weeks.
+Oh yeah. You don't want to stop medication abruptly, but you have to you know get off of it slowly. Although I will say that even my 85-year-old mother, I was able to get her off of all of her four high blood pressure medications she'd been on for 35 years. I got her off in three weeks.
 
 [01:44:14] Art Bell:  
 Well, okay. Hold it right there, doctor. We'll be right back from the high desert. This is Coast to Coast AM. That's kind of the revenge of the daughter, I guess, huh? Remember when she said you got to drink milk? Well, mom, you got to take this. I guess mom took it. Anyway, hang in and we'll be right back.
@@ -1810,7 +1819,10 @@ Yeah.
 Away from it. So, do you want to be healthy or do you want to be a doctor?
 
 [02:00:08] Art Bell:  
-Or do you want to be rich? Both.
+Or do you want to be rich?
+
+[02:00:09] Caller 8:  
+Both.
 
 [02:00:09] Lorraine Day:  
 That's right. See, the point is, doctors have a shorter life expectancy than the general population, and they have a higher suicide rate. So, why would you want to go to them for your health?
@@ -2068,7 +2080,13 @@ First, I'll just give them to you both at the same time. What kind of damage do 
 Very good point. All right, well, let's take the last one first.
 
 [02:11:33] Lorraine Day:  
-Okay, the last one first. Now, if you have to go back to the Book of Genesis, God did not create animals for our food. That occurred after sin. In the Garden of Eden, they ate fruits, grains, and vegetables in their most natural form. Animals ate straw, and they were all vegetarians. They did not start eating each other until after sin entered. Okay. So, and when God gave the perfect diet to the Israelites when they were coming out of Egypt. He gave them manna, which was totally vegetarian. When humans were allowed to eat meat, was after the flood when the earth was covered with water. So if you look in Genesis, you will find those things. So it's totally compatible with being a Christian to understand that. And I know that many Christians enjoy their meat, and so they look at different places in the Bible. But did you go back to the beginning? That's the way it is. All right. The ecosystem.
+Okay, the last one first. Now, if you have to go back to the Book of Genesis, God did not create animals for our food. That occurred after sin. In the Garden of Eden, they ate fruits, grains, and vegetables in their most natural form. Animals ate straw, and they were all vegetarians. They did not start eating each other until after sin entered. Okay. So, and when God gave the perfect diet to the Israelites when they were coming out of Egypt. He gave them manna, which was totally vegetarian. When humans were allowed to eat meat, was after the flood when the earth was covered with water. So if you look in Genesis, you will find those things. So it's totally compatible with being a Christian to understand that. And I know that many Christians enjoy their meat, and so they look at different places in the Bible. But did you go back to the beginning? That's the way it is.
+
+[02:12:26] Art Bell:  
+All right.
+
+[02:12:27] Lorraine Day:  
+The ecosystem. The worst-
 
 [02:12:27] Art Bell:  
 Yes. The ecosystem.
@@ -2436,7 +2454,7 @@ Yeah. Good evening. It's Missing Learjet Tim from Cold Lake, Alberta, Canada.
 Yes. Yes. Welcome.
 
 [02:34:30] Caller 15 (Missing Learjet Tim):  
-In the desert of the White Sea, if you know it, white doesn't snow. Lorraine, when you started tonight on the program, I was plugging in. I was right at the stove plugging in the coffee pot, and you started talking. And you know what I did?
+In the desert of the White Sea, if you know it. White as in snow. Lorraine, when you started tonight on the program, I was plugging in. I was right at the stove plugging in the coffee pot, and you started talking. And you know what I did?
 
 [02:34:43] Lorraine Day:  
 What?
@@ -2541,7 +2559,7 @@ Hi. I got one question.
 Yes.
 
 [02:38:28] Caller 16 (Jerry):  
-Gary Null had a- he was quoting from The Lancet and was a test done late last year and it had something to do with a triggering mechanism possibility that creates mad cow because he had rats. The scientists tested on like 30 rats that showed the symptoms. I had the spongiform in the brain, but they didn't show the symptoms that rats would normally have going through mazes. They didn't bump into walls, all that kind of stuff that would indicate that they were infected. Then they ground, but these animals lived a normal life and they had no symptoms at all. But their brain was Swiss cheese. Then they did they ground up the brain tissue and injected it into the animals unaffected. Within 60 days, these animals came down with the disease and died, thereby hinting that there might be a triggering mechanism. My thinking is, with these five-year-olds that were getting it in England, could this prion be attaching itself to, let's say, the sperm or the ovum, and have a let's say an already a 15-year or 20-year cycle to its existence, and when it gets into a child, its immune system is already compromised by all the dumb food they're eating and the fact that they have an immature immune system. Bang! All of a sudden, they get the disease and they die.
+Gary Null had a- he was quoting from The Lancet and was a test done late last year and it had something to do with a triggering mechanism possibility that creates mad cow because he had rats. The scientists tested on like 30 rats that showed the symptoms- had the spongiform in the brain, but they didn't show the symptoms that rats would normally have going through mazes. They didn't bump into walls, all that kind of stuff that would indicate that they were infected. Then they ground, but these animals lived a normal life and they had no symptoms at all. But their brain was Swiss cheese. Then they did they ground up the brain tissue and injected it into the animals unaffected. Within 60 days, these animals came down with the disease and died, thereby hinting that there might be a triggering mechanism. My thinking is, with these five-year-olds that were getting it in England, could this prion be attaching itself to, let's say, the sperm or the ovum, and have a let's say an already a 15-year or 20-year cycle to its existence, and when it gets into a child, its immune system is already compromised by all the dumb food they're eating and the fact that they have an immature immune system. Bang! All of a sudden, they get the disease and they die.
 
 [02:40:00] Lorraine Day:  
 Well, first of all, I'd have to look at that article and look at it to see if clearly that's what it says.

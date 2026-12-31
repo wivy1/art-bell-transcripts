@@ -255,16 +255,22 @@ Yes, sir.
 And and as soon as you noticed that it was a frozen image, that the eyes weren't looking as your eyes were, then it suddenly-how quickly did it catch up to you?
 
 [00:33:07] Caller 1 (Sandy):  
-Then the eyes looked up, and
+Then the eyes looked up, and, uh-
 
 [00:33:10] Art Bell:  
-The eyes looked up.
+The eyes looked up?
 
 [00:33:11] Caller 1 (Sandy):  
 Yes.
 
 [00:33:11] Art Bell:  
-Oh, that's really creepy. Oh, that's very creepy.
+Oh, that's really cr-
+
+[00:33:11] Caller 1 (Sandy):  
+The eyes looked up.
+
+[00:33:12] Art Bell:  
+Oh, that's very creepy.
 
 [00:33:14] Caller 1 (Sandy):  
 And then I popped out of this like trance-like state, and I had like ghost temple. I was like, whoa.
@@ -913,13 +919,13 @@ You are connected to infinity at that point.
 [01:08:41] Art Bell:  
 And you know, oh God, that's a fascinating concept. You are connected to infinity at that point. You are connected to infinity. You're right. And another thing, have you ever noticed this? That when you have the camera there, if you move the camera to the left or to the right, long tunnel of endlessly repeating images will-you'll see the curve in the tunnel.
 
-[01:09:10] Caller 9 (Mike):  
-Yeah, yeah. Now that is
+[01:09:08] Caller 9 (Mike):  
+Yeah, yeah. Now-
 
-[01:09:11] Art Bell:  
-Totally awesome.
+[01:09:10] Art Bell:  
+That is totally awesome.
 
-[01:09:11] Caller 9 (Mike):  
+[01:09:12] Caller 9 (Mike):  
 Oh, it is! It's a great effect, and not only in infinity. If you take-if you roll tape while you're doing this, play it back and capture still frames, you will see some of the most incredible imagery. And I'm not just talking, you know, a cool-looking graphic, but I'm talking faces, entities, and anyone with a camera and a monitor can try this.
 
 [01:09:35] Art Bell:  
@@ -1247,10 +1253,10 @@ Well, no, I knew him personally before he passed on.
 Oh, oh. Okay.
 
 [01:21:20] Caller 11 (Tom):  
-And what's really amazing is there are times that you could smell. He would wear the grease in his hair is more like a Vaseline, and it's just her and I in the house now. It's a very large home, 3,000 square feet. Just
+And what's really amazing is there are times that you could smell. He would wear the grease in his hair is more like a Vaseline, and it's just her and I in the house now. It's a very large home, 3,000 square feet. Just her and I.
 
 [01:21:38] Art Bell:  
-Her and I. You can also smell it,
+You can also smell it.
 
 [01:21:40] Caller 11 (Tom):  
 And you would smell it. It is amazing. And then there's other. There's I can go on and on about some really neat things that have happened.
@@ -1588,10 +1594,10 @@ Yeah, that's kind of like what it looks like when you see one of these things. Y
 I've got you. I'm with you all the way there.
 
 [01:42:50] Caller 20 (Lisa):  
-And the cloud, you can do the cloud. You could learn it. You yourself could learn it. But then the cloud starts to get stronger than you are if you do it too much or you don't do it right. And
+And the cloud, you can do the cloud. You could learn it. You yourself could learn it. But then the cloud starts to get stronger than you are if you do it too much or you don't do it right. And then, you know-
 
-[01:43:01] Art Bell:  
-Then, so you know about this cloud.
+[01:43:02] Art Bell:  
+So you know about this cloud.
 
 [01:43:04] Caller 20 (Lisa):  
 Oh yeah, it's when you get into all of these like Rosicrucian or whatever, or if you go into the Midday One, which is our secret society, all these teachings are the same. The higher you go, the closer together you come in the teachings.
@@ -1801,7 +1807,7 @@ Well, that's true.
 In the long term.
 
 [01:49:18] Caller 21:  
-In the long term,
+In the long term, yeah.
 
 [01:49:19] Art Bell:  
 But you would get a record.
@@ -1819,7 +1825,7 @@ You were. You wouldn't be saved.
 So. All right. Well, extremely interesting and somewhat pathetic.
 
 [01:49:28] Caller 21:  
-Yeah, it's too bad that one guy couldn't share well at all. He had done last Friday. I'm sure he's got a lot of stories to tell too.
+Yeah, it's too bad that one guy couldn't share what all he had done last Friday. I'm sure he's got a lot of stories to tell too.
 
 [01:49:35] Art Bell:  
 No doubt, sir. Thank you very much.
@@ -2899,10 +2905,10 @@ Can tell you, sometimes I can control it, and I can tell you what it feels like 
 We all know what that feels like,
 
 [02:44:43] Caller 30:  
-And that's what it feels like. And then I'm sitting in front of you, and you're moving your mouth, and you're talking, and you haven't even noticed I've been somewhere else, and I can't tell you where I've been, and I have no idea what you're saying. So it's weird in that respect, but
+And that's what it feels like. And then I'm sitting in front of you, and you're moving your mouth, and you're talking, and you haven't even noticed I've been somewhere else, and I can't tell you where I've been, and I have no idea what you're saying. So it's weird in that respect, but also with the-
 
 [02:44:56] Art Bell:  
-Also okay. Well, we'll have to hold it there. But that's a very interesting way to describe it. I'm always looking to try and understand what it really feels like, and getting words that will describe it. And she described the elevator falling. You know that feeling, right? That that just a little change in gravity, and you don't like that. And that's exactly when she says it occurs. A very, very interesting. East of the Rockies, you're on the air, hi.
+Well, does it, does it- Okay. Well, we'll have to hold it there. But that's a very interesting way to describe it. I'm always looking to try and understand what it really feels like, and getting words that will describe it. And she described the elevator falling. You know that feeling, right? That that just a little change in gravity, and you don't like that. And that's exactly when she says it occurs. A very, very interesting. East of the Rockies, you're on the air, hi.
 
 [02:45:31] Caller 31 (Mark):  
 Hi, Art.
@@ -3313,16 +3319,16 @@ All right.
 And, uh-
 
 [03:07:06] Art Bell:  
-Well, I mean, at, at some point, I mean, my God, you see something that looks not of this earth with with no identify with marks that are as you probably well know the kind of thing that we believe we saw at Roswell. So somebody has to be thinking, Hey, maybe alien crashed vehicle of some kind or not of this earth. I mean, that would
+Well, I mean, at, at some point, I mean, my God, you see something that looks not of this earth with with no identify with marks that are as you probably well know the kind of thing that we believe we saw at Roswell. So somebody has to be thinking, Hey, maybe alien crashed vehicle of some kind or not of this earth. I mean, that would be-
 
 [03:07:30] Caller 31 (Mark):  
 That. That conversation was going on in the vehicle. Yes.
 
 [03:07:32] Art Bell:  
-It yeah. I thought. And
+It- yeah. I thought-
 
-[03:07:34] Caller 31 (Mark):  
-Not not relayed via radio to the surface for a number of reasons, but you know we don't want to be immediately brought to the surface for psych evaluation. Intercept of the communication was another concern. You know, just on conversation within the vehicle.
+[03:07:33] Caller 31 (Mark):  
+And not, not relayed via radio to the surface for a number of reasons, but you know we don't want to be immediately brought to the surface for psych evaluation. Intercept of the communication was another concern. You know, just on conversation within the vehicle.
 
 [03:07:52] Art Bell:  
 Right.
@@ -3460,17 +3466,27 @@ Right. The one lieutenant commander and I are still very much in communication.
 And what does he think? What are his what conclusions? I mean, what is when you're sitting around having a beer or something, and you're talking? What does he think you brought up?
 
 [03:20:23] Caller 31 (Mark):  
-He believes that it was something extraterrestrial. He very much firmly believes that it was. And there was one other individual on the original dive. It was a weapons officer. He immediately was of that belief. He's the one that kind of started that conversation with him. Can
+He believes that it was something extraterrestrial. He very much firmly believes that it was. And there was one other individual on the original dive. It was a weapons officer. He immediately was of that belief. He's the one that kind of started that conversation with him.
+
+[03:20:43] Art Bell:  
+Can you-
+
+[03:20:43] Caller 31 (Mark):  
+And I never-
 
 [03:20:44] Art Bell:  
-You can you put me in touch with either one of those people?
+Can you put me in touch with either one of those people?
 
 [03:20:47] Caller 31 (Mark):  
-I can put you in touch with the pilot of our craft, the lieutenant commander. That will actually
+I can put you in touch with the pilot of our craft, the lieutenant commander that actually
 
 [03:20:54] Art Bell:  
-Do you believe.
+Do you believe-
 
+[03:20:54] Caller 31 (Mark):  
+Piloted the DSRV.
+
+[03:20:55] Art Bell:  
 Do you believe he would talk about it?
 
 [03:20:58] Caller 31 (Mark):  
@@ -3902,7 +3918,7 @@ No, it isn't.
 Dogs growling. You know, dogs know something evil this way comes, and they don't growl for no reason.
 
 [03:39:30] Caller 35:  
-And I hear the whistling, but it's like
+And I hear the whistling, but it's like it-
 
 [03:39:32] Art Bell:  
 If I were you, I'd be sending the mirror to Cincinnati.

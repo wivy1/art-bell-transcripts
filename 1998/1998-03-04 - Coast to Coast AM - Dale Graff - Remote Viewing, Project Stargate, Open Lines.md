@@ -17,13 +17,13 @@ Well, I feel so victorious. You have no idea. I lose myself in projects, whether
 It's great to be here this morning, and I really mean that. Yesterday I was haunted because, you know, when things don't work the way you want them to, I just can't stand it. It drives me absolutely up a tree. Somebody writes from New Jersey: Art, there are 52 states. Puerto Rico would be 53. Yes, Mike, but that assumes that Alaska and Hawaii or Texas don't leave us in the meantime. But you're right. Again, I ask if you had the opportunity to vote now on statehood, I wonder how you would vote. We had to do a whole national survey about that, or something. All right, open lines now. East of the Rockies, you're on the air. Good morning.
 
 [00:20:18] Caller 1:  
-Good morning.
+Hello, Art Bell.
 
 [00:20:19] Art Bell:  
 Hi there.
 
 [00:20:20] Caller 1:  
-I can't believe I caught in. I've been trying for some time.
+I can't believe I got in. I've been trying for some time.
 
 [00:20:23] Art Bell:  
 Well, here you are.
@@ -104,9 +104,21 @@ Of flesh-eating?
 Yes, and he had the flesh-eating disease. He waited five hours to see a doctor, and by the time he saw a doctor, he died.
 
 [00:22:13] Art Bell:  
-Well, thank you very much for that. And that, ladies and gentlemen, is the kind of call and email, hundreds of them, I'm telling you, and faxes that I'm getting. This is a big story, and somebody out there is intentionally ignoring it-not me. Something has happened, and no doubt, if they do begin running the story in the next few days, they're going to bring in some scientists who are going to say, "Well, we've always had this round, and these numbers really are not out of line with what we've seen in previous years." Yes, they are way out of line. So this is a big story, and I'm going to follow it very closely. West of the Rockies, you're on the air, top of the morning. Hello, hello, hello. Turn your radio off. That's number one.
+Well, thank you very much for that. And that, ladies and gentlemen, is the kind of call and email, hundreds of them, I'm telling you, and faxes that I'm getting. This is a big story, and somebody out there is intentionally ignoring it-not me. Something has happened, and no doubt, if they do begin running the story in the next few days, they're going to bring in some scientists who are going to say, "Well, we've always had this round, and these numbers really are not out of line with what we've seen in previous years." Yes, they are way out of line. So this is a big story, and I'm going to follow it very closely. West of the Rockies, you're on the air, top of the morning.
+
+[00:23:04] Caller 2 (Terry):  
+Hello?
+
+[00:23:04] Art Bell:  
+Hello, hello, hello. Turn your radio off. That's
 
 [00:23:07] Caller 2 (Terry):  
+Okay.
+
+[00:23:08] Art Bell:  
+number one.
+
+[00:23:08] Caller 2 (Terry):  
 Okay, I'm turning it off right now.
 
 [00:23:09] Art Bell:  
@@ -269,7 +281,13 @@ Yeah.
 I wanted to hear more about that, and
 
 [00:28:58] Art Bell:  
-Well, a lot of what she said, of course, was right down as you well know the alley of Richard C. Hoagland. But then I think when she got to some of the other stuff, I was thinking Richard's out there jumping up and down, you know, because it began with tetrahedral. Yeah. But then, but then, but then it degenerated to you can't see stars in space and a vegetation and trees on the moon, and I bet Richard sat back down again.
+Well, a lot of what she said, of course, was right down as you well know the alley of Richard C. Hoagland. But then I think when she got to some of the other stuff, I was thinking Richard's out there jumping up and down, you know, because it began with tetrahedral.
+
+[00:29:12] Caller 3 (Vince):  
+Yeah, you know, I-
+
+[00:29:12] Art Bell:  
+But then, but then, but then it degenerated to you can't see stars in space and a vegetation and trees on the moon, and I bet Richard sat back down again.
 
 [00:29:25] Caller 3 (Vince):  
 Yeah, yeah. I know that tetrahedral device. I wish I could get my hands on that thing and walk into my local Old Navy store, and I'd probably get some real good deals over there.
@@ -782,7 +800,13 @@ Well, one of the reasons that I've heard was the big accusation that we canceled
 Well, now I was talking about the early discontinuation in 1973.
 
 [00:54:17] Art Bell:  
-I realize that, but I mean the ultimate end of the program. And by the way, I don't believe it's ended. We'll talk about that. Okay. But the ultimate reason for cancellation and supposedly why the government is now no longer doing this sort of thing is because it didn't work. Would you like to address that?
+I realize that, but I mean the ultimate end of the program. And by the way, I don't believe it's ended. We'll talk about that.
+
+[00:54:23] Dale Graff:  
+Okay.
+
+[00:54:24] Art Bell:  
+But the ultimate reason for cancellation and supposedly why the government is now no longer doing this sort of thing is because it didn't work. Would you like to address that?
 
 [00:54:33] Dale Graff:  
 Well, yes. The final report, the report that was finally published in 1995, which was sponsored by the CIA, the CIA didn't do the report; they just paid for an external agency to do that. Recommended that the effort be discontinued, but that was only based on the last two years of the project activity, which by that time had been named Stargate.
@@ -1178,7 +1202,13 @@ Well, yeah, but you could do that with a computer.
 Yeah, you probably could.
 
 [01:22:07] Art Bell:  
-Ah, but you probably couldn't remote view with a computer. So there's some difference between a computer, which is great at running through probabilities, yeah, and a human being, which seems to be required for remote viewing.
+Ah, but you probably couldn't remote view with a computer. So there's some difference between a computer, which is great at running through probabilities,
+
+[01:22:16] Dale Graff:  
+Yeah.
+
+[01:22:17] Art Bell:  
+and a human being, which seems to be required for remote viewing.
 
 [01:22:21] Dale Graff:  
 Yeah, I'm sure there is. In fact, I would be the last one to say that there that would be the same. But in terms of what is actually going on, I'm more comfortable with the idea of a subconscious way of accessing future probabilities. And it just happens to be where I
@@ -1688,7 +1718,13 @@ Dale, I'm going to tell you a story that the audience is probably sick to death 
 Wonderful.
 
 [02:04:39] Art Bell:  
-Lived in Santa Barbara, California. Worked at a radio station. I've been in radio all my life. Lived in a little garden apartment. Came home one day from work. Sat down. I'm a news junkie. Put on the evening news, and sat there watching evening news, it was a tight garden apartment in Santa Barbara where you had a sliding door, big double sliding door that would open, and I could look out at the street where I would park my car, which was right in front of the apartment, so I could always keep an eye on my car. Right. But the curtains were closed, and I was watching the news. All of a sudden, I had the only way I can describe it is ocean waves, tremendous, giant ocean waves washing over me mentally, saying, "Hey, someone's going to hit your car. Somebody, something terrible is about to occur to your car."
+Lived in Santa Barbara, California. Worked at a radio station. I've been in radio all my life. Lived in a little garden apartment. Came home one day from work. Sat down. I'm a news junkie. Put on the evening news, and sat there watching evening news, it was a tight garden apartment in Santa Barbara where you had a sliding door, big double sliding door that would open, and I could look out at the street where I would park my car, which was right in front of the apartment, so I could always keep an eye on my car.
+
+[02:05:08] Dale Graff:  
+Right.
+
+[02:05:09] Art Bell:  
+But the curtains were closed, and I was watching the news. All of a sudden, I had the only way I can describe it is ocean waves, tremendous, giant ocean waves washing over me mentally, saying, "Hey, someone's going to hit your car. Somebody, something terrible is about to occur to your car."
 
 [02:05:29] Dale Graff:  
 Right.
@@ -1892,10 +1928,10 @@ Yes, and one organization was called Psi Energetics. It's still going on. Psi Wo
 Uh huh.
 
 [02:20:48] Caller 9:  
-Fellowship of the Inner Light. Well,
+Fellowship of the Inner Light was-
 
 [02:20:50] Art Bell:  
-that's okay. You don't need to run through them all. Dale, there are many organizations like that. Would remote viewing lend itself to medical diagnosis? In other words, is that the lady was asking? Those kinds of organizations are they? I know you're going to turn that back on me, so I don't know what words to use. Remote sensing.
+Well, that's okay. You don't need to run through them all. Dale, there are many organizations like that. Would remote viewing lend itself to medical diagnosis? In other words, is that the lady was asking? Those kinds of organizations are they? I know you're going to turn that back on me, so I don't know what words to use. Remote sensing.
 
 [02:21:14] Dale Graff:  
 All right, I'm aware of a number of groups that explore the possibility of medical diagnostics using intuitive methods or their psi sensitivities, or if you want to call it remote viewing, but in this case you'd be accessing knowledge within someone else's mind. I would imagine that would be the source of it. Yes, I'm aware of these activities. There's been a long-standing interest throughout the country for decades in this type of thing. Usually they keep a low profile, but I'm aware of some of them.
@@ -2030,7 +2066,19 @@ Yeah, again, with a positive twist, I can see why you can get some influence. Bu
 What about remotely influencing the president to walk out unexpectedly, stand in front of the mics, and tell the whole story of Monica Lewinsky? How about that?
 
 [02:27:39] Dale Graff:  
-I think there's going to be a lot of analytical overlay. To quote a term from the people I worked with over the years. All right, I really don't think, quite frankly, from what I've seen in looking at this issue over the years, that it's really a benign situation is possible unless the individual has bought into that concept and that system totally. But if you shrug it off, or if you lead a normal life, or you're well balanced, you're in harmony with nature, or whatever. You, we have our own self-defense system. We call it the immune system, and also we have, I think, an inner immune system that guards against this kind of stuff.
+I think there's going to be a lot of analytical overlay. To quote a term
+
+[02:27:46] Art Bell:  
+Yeah.
+
+[02:27:46] Dale Graff:  
+from the people I worked with over the years.
+
+[02:27:49] Art Bell:  
+All right.
+
+[02:27:50] Dale Graff:  
+I really don't think, quite frankly, from what I've seen in looking at this issue over the years, that it's really a benign situation is possible unless the individual has bought into that concept and that system totally. But if you shrug it off, or if you lead a normal life, or you're well balanced, you're in harmony with nature, or whatever. You, we have our own self-defense system. We call it the immune system, and also we have, I think, an inner immune system that guards against this kind of stuff.
 
 [02:28:22] Art Bell:  
 Okay, but here's my take on it: remote viewing, remote sensing, whatever it is we want to call it, psi ability,
@@ -3038,7 +3086,19 @@ So, well, another way of looking at it, you just might have picked up in a kind 
 Either that, or you killed her.
 
 [03:25:39] Dale Graff:  
-No, I don't think that. You know, that puts a guilt trip on people. Yeah, I know. I don't think that's possible, really. In some cultures, you may buy into the system, and it can happen. But then, a cultural acceptance thing.
+No, I don't think that. You know, that puts a guilt trip on people.
+
+[03:25:42] Art Bell:  
+Yeah, I know.
+
+[03:25:43] Dale Graff:  
+I don't think that's possible, really.
+
+[03:25:44] Art Bell:  
+There was that chuckle in my voice there.
+
+[03:25:45] Dale Graff:  
+In some cultures, you may buy into the system, and it can happen. But then, a cultural acceptance thing.
 
 [03:25:50] Art Bell:  
 For example, voodoo simply requires that the person that you are trying to affect believe believes that you can do that, and once they do, you got them.

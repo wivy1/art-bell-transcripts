@@ -886,8 +886,17 @@ We're kind of in an acoustic sweet spot here in the Midwest.
 [00:35:06] Art Bell:  
 Good.
 
+[00:35:07] Kathy Keeton:  
+Mm-hmm.
+
 [00:35:07] Caller 7 (Daniel):  
-I get you from all over the country, but not out of Detroit. Okay. You aren't Kathy. I really appreciated your book, Longevity.
+I get you from all over the country, but not out of Detroit.
+
+[00:35:12] Art Bell:  
+Okay.
+
+[00:35:12] Caller 7 (Daniel):  
+Where you aren't. Kathy, I really appreciated your book, Longevity.
 
 [00:35:15] Kathy Keeton:  
 Oh, thank you.
@@ -1420,7 +1429,13 @@ Good morning, everybody. It's great to be here. The moon outside is coming on fu
 “Dear Art, you are right on about the stock market.” I will add how unusual, but yes, I was. “Have you heard of a fellow by the name of Donald S. McAlvany?” Of course. The editor of the McAlvany Intelligence Advisor, and we've had him as a guest, and we should have him back. Now, on to the market. “Greenspan will not raise rates because it would be political suicide to do so.” I agree. “He has to drink from the well like the rest of the numbskulls who believe this market is going to continue to go up forever. This market will crash under its own weight. Good luck, Robayo from Chicago.” Well, thank you. Yes, I think that's a little overblown right now, and it's just my view. The first bit of bad, indigestible news is going to cause it to take about a 20% correction, and then it'd be good time to get back in again. That's my feeling. And by the way, while we're on the subject of stock markets, while you're on my website, one of the things in the new latest news items, which is a great long list now, down at the bottom, is the Rogue Stock Market. I became aware of the Rogue Stock Market about three weeks ago, and I found out that I am a commodity that is up there being traded, along with Rush Limbaugh, Dr. Laura Schlessinger, Howard Stern, Ollie North, and several others. And I am a commodity. A commodity. At any rate, I thought pretty interesting. You know, it's just in that area, talk radio. In other words, you've got to go to the talk radio area, and there you will find me. But it's kind of cute, and it's kind of fun because you can register with the Rogue Market, and they will give you $10,000 worth of meaningless money, which you can then go invest. And of course, I hope you will invest in my stock, but you can invest in any stock, and sort of learn how to play in the market and how the market works. It's a wonderful tutorial. Wonderful. So, go immediately to the Rogue Market via my page, www.artbell.com, and buy every share of me you can get. Already ahead. Just last time I checked, I was a little bit ahead of Rush Limbaugh, and not yet caught up to Howard and one other, I believe, Don Imus. Maybe I think Imus and Howard are having a war as usual among their listeners on the Rogue Market. So I thought I'd see if I could give them a run for my money. So if you have a computer, go on up to my website, under the new items, last item down there, be the Rogue Market. Chug on up there and blow your ten grand on me, and you'll do well. He says, "Don't trust a word I say." East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
 
 [01:07:32] Caller 14 (Ryan):  
-Yeah, hi. Hi, Ryan from Phoenix, Ground Zero, as you like to say.
+Yeah, hi.
+
+[01:07:34] Art Bell:  
+Hi.
+
+[01:07:34] Caller 14 (Ryan):  
+Ryan from Phoenix, Ground Zero, as you like to say.
 
 [01:07:36] Art Bell:  
 Ground Zero, as we affectionately call it.
@@ -2767,7 +2782,19 @@ Absolutely true.
 However, your fidgets are pure artistic work.
 
 [02:13:49] Caller 24 (Mr. Fidget):  
-Thank you. One other thing about what I've, you know, I opened up in a big way yesterday and did something that a lot of people would never imagine would ever happen, and you know, I'm continuing it this evening. And of those five dollar fidget orders that come, I'm going to take like $3 from every order and put it into a nonprofit corporation that I've already met with a consultant to set up, who's an ex IRS auditor and very good at dealing with the nonprofit sector. Yes, I will have my federal and state exemptions, 501(c)(3) status, bylaws, articles of incorporation, and the entire thing. And $3 from every fidget will go into this nonprofit to distribute people in areas of need that need a fidget or want a fidget or are willing to certify on paper and send to the foundation that they need this thing for this reason, or I meet them at a group home, or see I want to be involved in the philanthropy. The
+Thank you. One other thing about what I've, you know, I opened up in a big way yesterday and did something that a lot of people would never imagine would ever happen, and you know, I'm continuing it this evening. And of those five dollar fidget orders that come, I'm going to take like $3 from every order and put it into a nonprofit corporation that I've already met with a consultant to set up,
+
+[02:14:14] Art Bell:  
+Uh-huh.
+
+[02:14:14] Caller 24 (Mr. Fidget):  
+Who's an ex IRS auditor and very good at dealing with the nonprofit sector.
+
+[02:14:19] Art Bell:  
+Yes.
+
+[02:14:19] Caller 24 (Mr. Fidget):  
+I will have my federal and state exemptions, 501(c)(3) status, bylaws, articles of incorporation, and the entire thing. And $3 from every fidget will go into this nonprofit to distribute people in areas of need that need a fidget or want a fidget or are willing to certify on paper and send to the foundation that they need this thing for this reason, or I meet them at a group home, or see I want to be involved in the philanthropy. The
 
 [02:14:43] Art Bell:  
 And so then in the with the remaining two dollars, you will retire to a lush South Pacific island,
@@ -2797,7 +2824,13 @@ Oh, you're not kidding!
 I would very. Be like swallowing a fidget or something.
 
 [02:15:33] Caller 24 (Mr. Fidget):  
-I would never do it. Here's the thing: as I found with the fidgets, it's users' actions, users' results. You know, and when you pick up a thing of matter, you kind of have to know a little bit about matter. And like, if you put a fidget in a wrist rocket, yes, shoot it, it's very brutal. But if you take a fidget, put it in a little fuzzy box, it can get somebody through the hardest dentist appointment, or all the way through four years of law school.
+I would never do it. Here's the thing: as I found with the fidgets, it's users' actions, users' results. You know, and when you pick up a thing of matter, you kind of have to know a little bit about matter. And like, if you put a fidget in a wrist rocket,
+
+[02:15:45] Art Bell:  
+Yes.
+
+[02:15:45] Caller 24 (Mr. Fidget):  
+You shoot it, it's very brutal. But if you take a fidget, put it in a little fuzzy box, it can get somebody through the hardest dentist appointment, or all the way through four years of law school.
 
 [02:15:54] Art Bell:  
 Now I don't know if I believe that.
@@ -3322,7 +3355,19 @@ Yeah, yeah. I mean, you know, if I kind of got tired of it, so well, you know, I
 Suppose you had to virtually live at night. Of course, it's very much my time right now, and you're probably a night person anyway, so it wouldn't bother you, huh?
 
 [02:32:52] Caller 28:  
-No, it would. I actually am a night person. You know, I mean, I just always have been very nocturnal. But you know, I'm not going to go around and ask people if I can drink their blood. So I mean, I don't, you know. But I've always just I remember seeing you know, oh, when Bela Lugosi, yes, and just the whole the idea of living for that long, knowing, yeah, that's what appeals to me.
+No, it would. I actually am a night person. You know, I mean, I just always have been very nocturnal. But you know, I'm not going to go around and ask people if I can drink their blood. So I mean, I don't, you know. But I've always just I remember seeing you know, oh, when Bela Lugosi, you know,
+
+[02:33:12] Art Bell:  
+Yes.
+
+[02:33:13] Caller 28:  
+And just the whole, the idea of living for that long,
+
+[02:33:18] Art Bell:  
+On and on.
+
+[02:33:19] Caller 28:  
+And knowing, yeah, that's what appeals to me.
 
 [02:33:21] Art Bell:  
 Well, you sound very much like a potential to me.
@@ -4036,7 +4081,19 @@ I don't like. He's a vampire. Art likes to be up at night. So do a lot of other 
 Yeah, but most don't like to bite people and draw blood and drink it though, and I do.
 
 [02:50:41] Caller 29:  
-All right. He was doing good there for a second, Art. All right. Started to slide at the end.
+Mm-hmm.
+
+[02:50:43] Art Bell:  
+All right.
+
+[02:50:43] Caller 29:  
+He was doing good there for a second, Art.
+
+[02:50:45] Art Bell:  
+All right.
+
+[02:50:45] Caller 29:  
+Started to slide at the end.
 
 [02:50:46] Art Bell:  
 All right. All right. Well, I thank you both for the call. Have a good morning, the both of you. Are as good as it gets for people who either hunt. I guess both hunt, don't they? Boom. West of the Rockies, you're on the air. Good morning.
@@ -4342,7 +4399,13 @@ I've been listening and hearing a lot about New Orleans, and I wonder how Mardi 
 All my guess would be it would be a premium time for a vampire because of all the activity and the noise and the distractions going on, that sort of thing.
 
 [02:59:40] Caller 36:  
-And all the well, it sounds like it would be a really you have elements of like lust and you know and yep disorientation and intoxication,
+And all the- Well, it sounds like it would be a really- You have elements of like lust and, you know, and-
+
+[02:59:48] Art Bell:  
+Yep.
+
+[02:59:48] Caller 36:  
+Disorientation and intoxication,
 
 [02:59:51] Art Bell:  
 Pagan celebration.
@@ -4684,7 +4747,13 @@ Hi, how are you?
 Well.
 
 [03:12:48] Caller 39:  
-You're getting some calls that pretty strange. Yeah, some calls were pretty strange, and what bothers me most is some of the people are obviously just playing games with you.
+You're getting some calls that-
+
+[03:12:51] Art Bell:  
+Pretty strange.
+
+[03:12:53] Caller 39:  
+Yeah, some calls were pretty strange, and what bothers me most is some of the people are obviously just playing games with you.
 
 [03:13:00] Art Bell:  
 Think so?

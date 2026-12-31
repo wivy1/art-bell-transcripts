@@ -134,25 +134,25 @@ I do know what I say.
 It is possible that some bounce might be achieved by a large mirror in space. Some scatter, sure.
 
 [00:21:45] Caller 3:  
-Yeah, what I really called for was your knowledge of radios. Okay.
+Yeah, what I really called for was your knowledge of radios, okay?
 
 [00:21:50] Art Bell:  
 Okay.
 
-[00:21:50] Caller 3:  
-I have a question for you.
+[00:21:51] Caller 3:  
+I have a question for you. All right. I have an ATS-909, right?
 
-[00:21:52] Art Bell:  
-All right.
+[00:21:55] Art Bell:  
+Right.
 
-[00:21:53] Caller 3:  
-I have an ATS-909.
+[00:21:56] Caller 3:  
+Great radio.
 
-[00:21:56] Art Bell:  
-Right. Right. Great radio.
+[00:21:57] Art Bell:  
+I know.
 
-[00:21:57] Caller 3:  
-I know. I've had it for quite some time. How does it rank alongside the Sanyo 55? Are you familiar with that one?
+[00:21:58] Caller 3:  
+I've had it for quite some time. How does it rank alongside the Sanyo 55? Are you familiar with that one?
 
 [00:22:09] Art Bell:  
 No, I'm not.
@@ -701,7 +701,13 @@ Mm-hmm.
 I said, honey, it was so incredible, so amazing that I came right back to tell you, and I don't know what happened to me, Albert. I don't know what happened to me, but I know that it was no dream. It was no flying dream. I can assure you, this was something in a whole new realm.
 
 [00:50:49] Albert Taylor:  
-Right. It's what I've been talking about, Art. Yeah, but no very long.
+Right. It's what I've been talking about, Art, for-
+
+[00:50:52] Art Bell:  
+Yeah, but-
+
+[00:50:52] Albert Taylor:  
+So very long.
 
 [00:50:53] Art Bell:  
 No notice.
@@ -1499,7 +1505,13 @@ Gotcha. All right, east of the Rockies, you're on the air with Albert Taylor.
 Yes, this is Amy from Ohio.
 
 [01:41:49] Art Bell:  
-Amy from Ohio is going to have to yell at us because she's not too loud. Barely hear. Yeah, I know.
+Amy from Ohio is going to have to yell at us because she's not too loud.
+
+[01:41:52] Albert Taylor:  
+I can barely hear her.
+
+[01:41:53] Art Bell:  
+Yeah, I know.
 
 [01:41:53] Caller 16 (Amy):  
 KRC.
@@ -1562,10 +1574,16 @@ Yeah, oh, definitely a major difference.
 All right, what is that difference?
 
 [01:44:54] Albert Taylor:  
-Astral projection is just that projection to the astral plane, and that is one level above the physical plane that vibrates at a higher level, but there are multiple levels beyond that. So, in order to achieve that, what I found in my case is I had to leave the astral body behind on the astral plane or close to the physical body to achieve these higher areas of consciousness or vibrational areas like the etheric plane, which is one of the highest states you can get to. Okay. Astral projection is very, very limited.
+Astral projection is just that projection to the astral plane, and that is one level above the physical plane that vibrates at a higher level, but there are multiple levels beyond that. So, in order to achieve that, what I found in my case is I had to leave the astral body behind on the astral plane or close to the physical body to achieve these higher areas of consciousness or vibrational areas like the etheric plane, which is one of the highest states you can get to.
+
+[01:45:25] Art Bell:  
+Okay, Al-
+
+[01:45:26] Albert Taylor:  
+Astral projection is very, very limited.
 
 [01:45:29] Art Bell:  
-Okay. What do you think, based on as limited a description as I was able to give you? What do you think I had?
+Okay, Al. What do you think, based on as limited a description as I was able to give you? What do you think I had?
 
 [01:45:37] Albert Taylor:  
 Well, because you said that you looked down and you didn't see a physical, now the first thing you would have noticed is your as it were your astral body. Your hands would have been transparent and glowing, and little lights going through them. It would have been something that you definitely would have remembered. The fact that you didn't remember that, and the fact that you had this euphoric kind of experience, shows me that you may have had something. You may have had an experience in the etheric body, but not necessarily on the etheric plane.
@@ -1772,7 +1790,13 @@ I had a question about once you're entering sleep, you know, sometimes you start
 Well, this is how I look at it, and through my experiences, is first of all I don't believe in a negative force. I don't believe in sucking me anywhere or doing anything to me because what I found out is that I'm very much on even terms with them. The only time a lot of things have happened to me now there are spirits out there who will play games with you? The only time I have really been, I'd say, a victim, if you want to call it that, is when I didn't know that we were very much on even ground. But since then, I don't have any negative experiences, and I'm not alone when I'm having these experiences. There is another, let's see, people call it a guide, a higher self, or they have numerous names for it. That is definitely there with you, monitoring your progress. So you are never alone, and you are never ever in danger of something doing something to you.
 
 [01:54:35] Art Bell:  
-I can in no way connect what happened to me with anything even approaching negative. Right. No way, Jose.
+I can in no way connect what happened to me with anything even approaching negative.
+
+[01:54:41] Albert Taylor:  
+Right.
+
+[01:54:42] Art Bell:  
+No way, Jose.
 
 [01:54:43] Albert Taylor:  
 Now to tell you truth, the only negative and evil that I have known in this life on Earth is in the waking walking state.
@@ -2363,10 +2387,7 @@ And all of a sudden, right before he got to what he was talking about, it was li
 Yeah, I heard about that.
 
 [02:33:29] Caller 29:  
-That was absolutely hilarious.
-
-[02:33:31] Caller 29:  
-Also, I also believe that might be what's happening to your website.
+That was absolutely hilarious. Also, I also believe that might be what's happening to your website.
 
 [02:33:36] Art Bell:  
 My website?
@@ -2375,13 +2396,25 @@ My website?
 Well, your junk bonds.
 
 [02:33:40] Art Bell:  
-Junk bonds? Bonds. Are you talking about the rogue market?
+Junk bonds?
+
+[02:33:41] Caller 29:  
+No, your bond, your-
+
+[02:33:43] Art Bell:  
+Are you talking about the rogue market?
 
 [02:33:45] Caller 29:  
 Yeah, the rogue.
 
 [02:33:46] Art Bell:  
-First of all, the rogue market is not my website. My website is `www.artbell.com`. Right. Okay.
+First of all, the rogue market is not my website. My website is `www.artbell.com`.
+
+[02:33:51] Caller 29:  
+Dot com. Right.
+
+[02:33:53] Art Bell:  
+Okay.
 
 [02:33:54] Caller 29:  
 Well, I'm sorry. I'm kind of like you, nocturnal. I've been working nights for too many years. Believe me. But I'm really excited to talk to you. It's been a while. I've been listening to you for a lot of years.
@@ -2444,7 +2477,19 @@ I'm going, if you got about, I know you don't have a lot of time because we're n
 Coyotes?
 
 [02:36:13] Caller 30:  
-Yeah. Why? Home coyotes. Why? Well, a little biological science one and one. When you nocturnal animals, as opposed to diurnal animals, have cones and rods in the back of their eye. We all have both. Nocturnal animals have more rods. Diurnal animals, or daytime animals, have more cones.
+Yeah.
+
+[02:36:14] Art Bell:  
+Mm-hmm. Why?
+
+[02:36:14] Caller 30:  
+Call 'em coyotes.
+
+[02:36:15] Art Bell:  
+Why?
+
+[02:36:16] Caller 30:  
+Um, a little biological science 101. When you- nocturnal animals, as opposed to diurnal animals, have cones and rods in the back of their eye. We all have both. Nocturnal animals have more rods. Diurnal animals, or daytime animals, have more cones.
 
 [02:36:37] Art Bell:  
 Okay.
@@ -2495,16 +2540,16 @@ Listen, you were right. I'm now out of time. I gotta go. All right, you bet. All
 Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [02:41:15] Art Bell:  
-A pretty song, isn't it? I'm Art Bell, and this is Coast to Coast AM. Good morning, open lines. Here's somebody who writes. It's them from Tucson. "Hey Art, I have a chupacabra for sale. I'm looking for a buyer. I'm asking a firm fifty grand. I'll be listening to your program for a response. I'll fax you shortly with my contact info." Not me. I don't think I'd pay to get a chupacabra. I don't think so. I have an interesting comment about the electronics that are self-changing. I watched a show on the Learning Channel on robotics. It showed small robots that would learn from its mistakes. Then the next generation of robots would learn or know about the mistakes that the last generation made without having to make them itself. So in other words, they're better than us because we don't do that, do we? We continue to make the same mistakes and go through the same learning curves again and again. They call this robotic evolution. Show said the robotics could have hundreds of generations in just a few weeks or even months. There are also some robots that have circuits that can reroute around damaged areas. Great. One day we're going to wake up, and there will have been a coup d'état, and we will be run by a machine. West of the Rockies, you're on the air.
+A pretty song, isn't it? I'm Art Bell, and this is Coast to Coast AM. Good morning, open lines. Here's somebody who writes. It's them from Tucson. "Hey Art, I have a chupacabra for sale. I'm looking for a buyer. I'm asking a firm fifty grand. I'll be listening to your program for a response. I'll fax you shortly with my contact info." Not me. I don't think I'd pay to get a chupacabra. I don't think so. I have an interesting comment about the electronics that are self-changing. I watched a show on the Learning Channel on robotics. It showed small robots that would learn from its mistakes. Then the next generation of robots would learn or know about the mistakes that the last generation made without having to make them itself. So in other words, they're better than us because we don't do that, do we? We continue to make the same mistakes and go through the same learning curves again and again. They call this robotic evolution. Show said the robotics could have hundreds of generations in just a few weeks or even months. There are also some robots that have circuits that can reroute around damaged areas. Great. One day we're going to wake up, and there will have been a coup d'état, and we will be run by a machine. West of the Rockies, you're on the air. Hello.
 
 [02:43:01] Caller 31 (Ben):  
 Hello.
 
-[02:43:01] Art Bell:  
-Hello.
+[02:43:02] Art Bell:  
+Yes.
 
 [02:43:02] Caller 31 (Ben):  
-Yes. Hi, Bell. This is Ben calling from Montana.
+Art Bell. This is Ben calling from Montana.
 
 [02:43:06] Art Bell:  
 Yes.
@@ -2516,9 +2561,15 @@ And I have a few comments to say about the P38.
 Okay.
 
 [02:43:14] Caller 31 (Ben):  
-I just got a degree in physics, and I can tell you right now that he is breaking. He's basically just broke the law of conservation of energy. Oh, I believe so.
+I just got a degree in physics, and I can tell you right now that he is breaking. He's basically just broke the law of conservation of energy.
 
-[02:43:28] Art Bell:  
+[02:43:27] Art Bell:  
+Oh, I believe so.
+
+[02:43:27] Caller 31 (Ben):  
+And momentum.
+
+[02:43:29] Art Bell:  
 I think that's why he wrote the letter.
 
 [02:43:31] Caller 31 (Ben):  

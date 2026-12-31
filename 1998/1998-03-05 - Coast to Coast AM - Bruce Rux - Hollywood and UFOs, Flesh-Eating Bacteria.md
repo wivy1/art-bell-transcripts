@@ -125,10 +125,10 @@ And let me move into one other area, and that is the old senseless crime area.
 Right.
 
 [00:10:46] Art Bell:  
-I hear something that alone.
+Here's something that people-
 
 [00:10:47] Bruce Rux:  
-Not.
+The lone nut.
 
 [00:10:47] Art Bell:  
 Yeah, people have wondered about this for a long time. Every time there's a piece of gun control legislation pending in Congress, now this goes back, of course, to prior to the Republican Congress we have now. Every time they would get gun control because they more or less had the votes. Just prior to a vote, somebody would go postal and kill a whole bunch of people, get arrested, or be killed. Usually in the ensuing gun battle with the police or the SWAT teams or whatever, and I have thought, as many others have, that these could be Manchurian candidate types. What do you think?
@@ -692,10 +692,10 @@ In other words, you are going to politically assassinate me if I open my mouth.
 Oh, we don't even have to. You'll assassinate yourself if you do. You'll lose confidence. You'll lose credibility. No one will listen to you again. Is not a single one of us is going to stand up and back you.
 
 [00:39:16] Art Bell:  
-Rather convincing argument. All right, the movie Contact. This is one of my favorite movies of all time. Because I
+Rather convincing argument. All right, the movie Contact. This is one of my favorite movies of all time.
 
 [00:39:24] Bruce Rux:  
-Carl Sagan, who was involved in Mars, he was studying all the stuff from the Mars probes immediately, from the start.
+Written by Carl Sagan, who was involved in Mars, he was studying all the stuff from the Mars probes immediately, from the start.
 
 [00:39:30] Art Bell:  
 Indeed. Now, in that movie, we bounce back the other way. No Independence Day slaughter. No, we're going to kill you. We're here to kill you. We don't want anything. We just want you dead. In Contact, on the other hand, we are in effect. I guess the first step is taken, and we are welcomed into the Galactic Federation, sort of.
@@ -752,13 +752,19 @@ Yeah.
 But yeah, all we have to do is intimidate them or condition them. And I mean, these are all military boys in the first place, except for Neil Armstrong.
 
 [00:42:44] Art Bell:  
-Then, well, I'm glad you mentioned the name Neil Armstrong because he went to the White House. He hardly ever says anything publicly, but he
+Then, well, I'm glad you mentioned the name Neil Armstrong because he went to the White House. He hardly ever says anything publicly, but he did.
 
 [00:42:53] Bruce Rux:  
 None of them do.
 
 [00:42:54] Art Bell:  
-He did. He was ironed into yeah, yeah. But two years ago or three, at Christmas, he went to the White House and said and gave strong hints that there are things out there, and I can't remember the exact quote. I'm sorry, but we cannot possibly imagine adventures to have. I mean, he just went on and on and on. He did everything but say, "We'll meet him when we get there."
+He did.
+
+[00:42:55] Bruce Rux:  
+They all kind of retire and disappear.
+
+[00:42:56] Art Bell:  
+Yeah, yeah. But two years ago or three, at Christmas, he went to the White House and said and gave strong hints that there are things out there, and I can't remember the exact quote. I'm sorry, but we cannot possibly imagine adventures to have. I mean, he just went on and on and on. He did everything but say, "We'll meet him when we get there."
 
 [00:43:19] Bruce Rux:  
 Sure. Yeah, it's like again with Carl Sagan. Publicly, if you bring up UFOs or anything like that, this is a guy who would always scoff. He would debunk. He would give a very soft performance, making it look like it was completely idiotic. But if you catch what he had to say at American Astronautical Society conventions and things like that, he take the exact opposite stance and say that it was even probable that we'd been visited a great many times in antiquity by superior extraterrestrials. That they probably left behind landmarks that we would recognize. That there were probably such landmarks on the far side of the moon. He made all kinds of very you know categorical statements that are completely opposed to his public stance. And then when you see him writing something like Contact, well, this is a guy who would know how the whole intimidation policy works, and he's pretty much laying it out for you. So yeah, I'm pretty sure the astronauts went through the same thing. And if you get some of them now talking or beginning to talk, I mean you know they're getting older. What have they got to worry about now? Plus I think there's a bit more openness coming on all this, and we're getting much more awareness on UFOs publicly than has ever been at any time before.
@@ -1597,16 +1603,28 @@ What I'm saying is-
 All right. Listen, listen. Let Bruce respond, Bruce.
 
 [01:25:06] Bruce Rux:  
-Well, the point is, Les. He was trying to tell you under a period of conditioning. If you combine that with narcosynthesis, when the CIA did have success with this kind of project, what's in their records? What they did was convince someone that a friend of hers was actually an enemy, and at that point, she did actually fire on that person with blanks and did not have any memory of it later. At least according to the official CIA documents on it. And I did that with every single person in the population.
+Well, the point is, Les. He was trying to tell you under a period of conditioning. If you combine that with narcosynthesis, when the CIA did have success with this kind of project, what's in their records? What they did was convince someone that a friend of hers was actually an enemy, and at that point, she did actually fire on that person with blanks and did not have any memory of it later. At least according to the official CIA documents on it.
+
+[01:25:29] Caller 5:  
+And they did this strictly through-
+
+[01:25:29] Bruce Rux:  
+You can't do it with every single person in the population. It's only-
 
 [01:25:31] Caller 5:  
-And what you're telling me is they did that strictly through hypnosis.
+And what you're telling me is they did that strictly through hypnosis?
 
-[01:25:33] Bruce Rux:  
-They did
+[01:25:35] Bruce Rux:  
+But they did it through a hypnotic process.
 
 [01:25:35] Caller 5:  
-It strictly through hypnosis. Because I mean, I agree with you. During the Second World War, they got people to do all kinds of crazy things.
+This was not through-
+
+[01:25:37] Bruce Rux:  
+It was hypnotic-
+
+[01:25:37] Caller 5:  
+Because I mean, I agree with you. During the Second World War, they got people to do all kinds of crazy things.
 
 [01:25:41] Art Bell:  
 All right, look, look, look, hold it, hold it, hold it, hold it. Both of you, hold on. I'll bring you both back after the break. All right? Okay. Okay. Stand by. So Bruce Rux is saying, look, folks, they've already done it. Read the literature. Bruce Rux, what do you think of the idea of my Hollywood line?
@@ -1696,7 +1714,19 @@ Yeah, a friend of mine turned me on to you not too long ago, and I've been a fan
 Good. Where are you?
 
 [01:28:45] Caller 6:  
-Michigan. All right. Rapids. All right. I got a question for your interviewer.
+Michigan.
+
+[01:28:46] Art Bell:  
+All right.
+
+[01:28:46] Caller 6:  
+Grand Rapids.
+
+[01:28:47] Art Bell:  
+All right.
+
+[01:28:48] Caller 6:  
+I got a question for your interviewer.
 
 [01:28:52] Art Bell:  
 I'm the interviewer. He's the guest.
@@ -2200,10 +2230,10 @@ Sure.
 What is the name of your movie?
 
 [01:46:04] Caller 12 (Dusty Garza):  
-Oh, the name of the movie is Chupacabra, and the working title is Chupacabra: The Blood Hunt. But we don't know if we're going to keep the Blood Hunt title because more and more it turned into really interesting film, and the subtitle doesn't apply as much anymore. But it will be later. It will be out later this year. As a matter of fact, Art, I have. I know you hate to do movies. I know you hate to do television, but I've got the perfect audio role for you in this movie as a dispatcher, something I know you've been in your as a matter of fact,
+Oh, the name of the movie is Chupacabra, and the working title is Chupacabra: The Blood Hunt. But we don't know if we're going to keep the Blood Hunt title because more and more it turned into really interesting film, and the subtitle doesn't apply as much anymore. But it will be later. It will be out later this year. As a matter of fact, Art, I have. I know you hate to do movies. I know you hate to do television, but I've got the perfect audio role for you in this movie as a dispatcher, something I know you've been in your past career.
 
 [01:46:35] Art Bell:  
-I have that's right. I might be willing to do audio.
+As a matter of fact, I have. That's right. I might be willing to do audio.
 
 [01:46:38] Caller 12 (Dusty Garza):  
 You know what? I will send you a script. It's perfect for you. And since you inspired the movie, boy, what a tribute! Anyway, Bruce, you know I've heard of all kinds of crazy things going on in the Hollywood of old, but let me tell you the real reason we did this movie and the reason why we didn't spend two years in development hell with it was because it was independently produced. We raised most of the money ourselves from independent sources who were not you know related to covert operations. And then the other reason is in the past two years, the number one movies at the box office have been ID4 and Men in Black and two movies that handled aliens in completely different ways, but did have Will Smith in common, oddly enough. And the other thing is that we feel that the box office potential for a movie like Chupacabra, especially for an independent film like ours, which doesn't have big stars in it, featuring a chupacabra is like having a huge star in our movie without having to pay him for it.
@@ -2745,7 +2775,13 @@ Okay, for one thing, we were going into opposition with Mars, which would fit ex
 All right. On my Hollywood line, you're on the air. Hello.
 
 [02:12:16] Caller 19:  
-Yes. Since when is Bill Cooper a source of disinformation? I have that. I have that tape of the driver shooting Kennedy. I've seen it. It is clearly visible on.
+Yes. Since when is Bill Cooper a source of disinformation? I have that. I have that tape of the driver shooting Kennedy.
+
+[02:12:24] Art Bell:  
+I've seen it.
+
+[02:12:24] Caller 19:  
+It is clearly visible on-
 
 [02:12:26] Art Bell:  
 No, it isn't. No, I've seen it too, caller. And what you see is a flash. That doesn't mean you shot.

@@ -753,13 +753,13 @@ Art, Linda, this like deja vu. I talked to you guys almost 30 years ago when you
 Right.
 
 [02:25:57] Caller 7:  
-Anyway, I guess my main question is, Linda, you in your Alien Harvest, or excuse me, the documentary that you did, A Strange Harvest. You mentioned
+Anyway, I guess my main question is, Linda, you in your Alien Harvest, or excuse me, the documentary that you did-
 
-[02:26:14] Linda Moulton Howe:  
-Strange Harvest, yes.
+[02:26:12] Linda Moulton Howe:  
+A Strange Harvest.
 
-[02:26:16] Caller 7:  
-You mentioned a woman that was either taken underground or off-world, and she was she witnessed a pool or a vat of human parts.
+[02:26:13] Caller 7:  
+You mentioned- Strange Harvest, yes. You mentioned a woman that was either taken underground or off-world, and she was she witnessed a pool or a vat of human parts.
 
 [02:26:34] Linda Moulton Howe:  
 Right.

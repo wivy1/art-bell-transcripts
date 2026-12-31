@@ -1022,13 +1022,13 @@ Sure. So on the one hand, you're thinking Yale, Harvard, my career, right? Every
 Right, exactly. I said my colleagues would rather be having me on another planet. But here's how we write it in the book, and this is very important. What had happened to me was that I had fallen in love with Linda's love for her father. I'm going to repeat this. I had fallen in love with Linda's love for her father and her dream to know scientifically one way or another if he was still here. So I looked into her eyes and I said, "Okay, Linda, I'll help you, but only under one circumstance. We don't tell anyone." And actually, the way this work began was for the first couple of years, we began our research secretly, in quietly, in Boca Raton, Florida. And when the results continued to be to positive, Linda moved to Tucson, and the rest, as they say, is history.
 
 [01:12:47] Art Bell:  
-What now?
+What kind of-
 
 [01:12:48] Gary E. Schwartz:  
-What's the flaw? What? What?
+Now what's the flaw? What?
 
 [01:12:49] Art Bell:  
-Well, I'll get to that in a second. Now, what? What kind of results were you getting?
+What? What? Well, I'll get to that in a second now. What- what kind of results were you getting?
 
 [01:12:54] Gary E. Schwartz:  
 Well, we were starting to do research. I mean, this was Linda. What Linda wanted to do, she wanted to know whether, if there was a way, as we said, to prove whether her father was still here. And since we were using this kind of systemic memory resonance kind of model, and since Linda had posited that it was possible that his energy might not only be weak, obviously because it was he was no longer in a physical body, right? You know, like the light from distant stars, right? But also, he might be in frequencies that we're not consciously aware of.
@@ -1547,7 +1547,13 @@ Today, we take it all for granted. Now, here's what we say. Today, if I asked yo
 Oh boy!
 
 [01:59:07] Gary E. Schwartz:  
-If not, actually have, and this is predicted by the systemic memory hypothesis, actually have technology to visualize the dynamic energy and information of our loved ones right in front of us. Okay, and not only that. You ready for this? 10 to 20 years. No, all of this we will take for granted. That the distant, that here and there are just two sides of the same coin. That we're all going to take it for granted. And most people would say, "I can't imagine that." And what I would say is, the people who can't imagine that are probably the same people who couldn't imagine airplanes 100 years ago.
+If not, actually have, and this is predicted by the systemic memory hypothesis, actually have technology to visualize the dynamic energy and information of our loved ones right in front of us. Okay, and not only that. You ready for this?
+
+[01:59:21] Art Bell:  
+Hmm?
+
+[01:59:21] Gary E. Schwartz:  
+10 to 20 years now, all of this we will take for granted. That the distant, that here and there are just two sides of the same coin. That we're all going to take it for granted. And most people would say, "I can't imagine that." And what I would say is, the people who can't imagine that are probably the same people who couldn't imagine airplanes 100 years ago.
 
 [01:59:40] Art Bell:  
 Yeah, probably Sprint will be offering the other side for 25 cents a minute. Big weekend plan, something I don't know.
@@ -1667,12 +1673,18 @@ Well, there actually are ways. Would you like some examples?
 Sure.
 
 [02:11:20] Gary E. Schwartz:  
-I mean, if you're really interested, here's an example. If, for example, this was telepathy with the living, then theoretically, with the sitter, for example, then theoretically, the mediums would be very good at getting the information that the sitters wanted. So, let's say you want to talk to your mother, right? You've got a specific question you want to answer, right? What the medium should do is most readily pick up what you want. Well, what the data shows is that that often doesn't happen. Very often, for example, you want to talk to your mother, but who comes through is your grandfather, who you haven't been thinking about, or even people that you don't want to talk to, but they come through because they want to talk to you. Number two, and we actually have published some data on this, that that not that it's not infrequent that the medium will get information that the sitter doesn't know, and the sitter after the information is received ends up calling other family members and friends and finds out that the medium is correct. So that it's clear, therefore, that not all of the data could be explained as being due to the medium reading the mind of the sitter. You got it.
+I mean, if you're really interested, here's an example. If, for example, this was telepathy with the living, then theoretically, with the sitter, for example, then theoretically, the mediums would be very good at getting the information that the sitters wanted. So, let's say you want to talk to your mother, right? You've got a specific question you want to answer, right? What the medium should do is most readily pick up what you want. Well, what the data shows is that that often doesn't happen. Very often, for example, you want to talk to your mother, but who comes through is your grandfather, who you haven't been thinking about, or even people that you don't want to talk to, but they come through because they want to talk to you. Number two, and we actually have published some data on this, that that not that it's not infrequent that the medium will get information that the sitter doesn't know, and the sitter after the information is received ends up calling other family members and friends and finds out that the medium is correct. So that it's clear, therefore, that not all of the data could be explained as being due to the medium reading the mind of the sitter. You got it?
 
 [02:12:23] Art Bell:  
-Mm-hmm. Of course.
+Mm-hmm.
 
 [02:12:24] Gary E. Schwartz:  
+Okay.
+
+[02:12:24] Art Bell:  
+Of course.
+
+[02:12:25] Gary E. Schwartz:  
 Now the question is, what about the idea that what the medium is doing is simply picking quote dead information up?
 
 [02:12:31] Art Bell:  
@@ -1898,13 +1910,19 @@ Well, I mean, why would you for this reason? Because there is a false assumption
 Absolutely, the physical microphone has no longer existed, but the information and energy about the microphone.
 
 [02:23:35] Caller 3 (Michael):  
-But these are two.
+But these are two- See, you're-
 
 [02:23:37] Gary E. Schwartz:  
-Yes, you're not. Listen,
+Yes, you're not- Listen-
 
 [02:23:38] Caller 3 (Michael):  
-You're confusing apples with oranges. Wait a second. Let me suggest. An echo is not a voice.
+You're confusing apples with oranges.
+
+[02:23:40] Gary E. Schwartz:  
+Wait a second. Let me suggest-
+
+[02:23:41] Caller 3 (Michael):  
+These are two different things. An echo is not a voice.
 
 [02:23:44] Gary E. Schwartz:  
 I got you. I got you. Let me suggest that maybe. Have you read the book?
@@ -2045,7 +2063,13 @@ Not at your house, but in another house.
 Okay.
 
 [02:31:29] Caller 3 (Michael):  
-I believe him to be in Pahrump right now. Right, but now I walk into this other room and suddenly I see him standing there. Okay, so, so I say, well, this can't be you because you're in Pahrump. This must be somebody else, even though you're exactly the person that I've known for 25 years. But I know you're in Pahrump, so you can't be here. Well, that is not a logic. That is not the way logical, reasonable human beings behave. We change our theory based on overwhelming evidence. The doctor, by his own brilliantly explained systemic memory theory, is the man in the other room that tells us we don't have to look to another theory. We don't have to come up with some other explanation. It can't be you that's here. It must be a vision or something else that I'm seeing. That's the point. A scientist doesn't do that.
+I believe him to be in Pahrump right now.
+
+[02:31:32] Art Bell:  
+Right.
+
+[02:31:32] Caller 3 (Michael):  
+But now I walk into this other room and suddenly I see him standing there. Okay, so, so I say, well, this can't be you because you're in Pahrump. This must be somebody else, even though you're exactly the person that I've known for 25 years. But I know you're in Pahrump, so you can't be here. Well, that is not a logic. That is not the way logical, reasonable human beings behave. We change our theory based on overwhelming evidence. The doctor, by his own brilliantly explained systemic memory theory, is the man in the other room that tells us we don't have to look to another theory. We don't have to come up with some other explanation. It can't be you that's here. It must be a vision or something else that I'm seeing. That's the point. A scientist doesn't do that.
 
 [02:32:46] Gary E. Schwartz:  
 Okay, can I make a response to that?
@@ -2624,13 +2648,19 @@ Yeah, the electrical part, but not the magnetic part. Let me repeat this. Let me
 Yeah, go ahead.
 
 [03:01:31] Gary E. Schwartz:  
-You do not lose the magnetic fields. For example, if you put a compass in the room, a compass will still point north because it still picks up the Earth magnetic field, even though the electrical wave has been eliminated. Under those circumstances, the average medium picks up information better. It's as if the radio waves are the electrical waves are distracting. Now you put people in what's called a mu shielded room. A mu shielded room is where you have a shield that shields the magnetic signals, which is not what's happening with MRI. MRI is actually integrating the signals or synchronizing them. When you eliminate the magnetic signals, under those circumstances, the average medium is less able to pick up communication from the deceased, implying that the communication is magnetic in nature.
+You do not lose the magnetic fields. For example, if you put a compass in the room, a compass will still point north because it still picks up the Earth magnetic field, even though the electrical wave has been eliminated. Under those circumstances, the average medium picks up information better. It's as if the radio waves are the electrical waves are distracting. Now you put people in what's called a mu shielded room. A mu shielded room is where you have a shield that shields the magnetic signals, which is not what's happening with MRI. MRI is actually integrating the signals or synchronizing them. When you eliminate the magnetic signals, under those circumstances, the average medium is less able to pick up communication from the deceased, implying that the communication is magnetic-
 
 [03:02:22] Art Bell:  
-Sure,
+In nature, sure.
 
-[03:02:22] Gary E. Schwartz:  
-In nature, not as now. Why I'm sharing that is because that clicks with what your last caller said.
+[03:02:23] Gary E. Schwartz:  
+In nature.
+
+[03:02:23] Art Bell:  
+Not a surprise.
+
+[03:02:23] Gary E. Schwartz:  
+Now why I'm sharing that is because that clicks with what your last caller said.
 
 [03:02:28] Art Bell:  
 Sure,
@@ -2909,7 +2939,7 @@ Yeah,
 And I think it's a very I'm fascinated.
 
 [03:16:06] Caller 10 (Ed):  
-You know, you mentioned also heaven and hell, and I was thinking, hell might be, and it kind of relates to karma. Hell might be having to observe myself. It might be a dominant part.
+You know, you mentioned also heaven and hell, and I was thinking, hell might be, and it kind of relates to karma. Hell might be having to observe myself as a spirit on this side.
 
 [03:16:19] Art Bell:  
 It might. It might be actually somebody sent. Thank you, a message, a Fast Blast message about hell and said, you know, if there was open communications with our Sprint 25 cents a minute or whatever to the other side. Who would want to hear about all the negatives of hell?
