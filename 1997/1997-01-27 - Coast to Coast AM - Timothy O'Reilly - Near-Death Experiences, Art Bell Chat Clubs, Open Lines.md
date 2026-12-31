@@ -1791,67 +1791,67 @@ But I would emphasize though, do examine the quality of the products that you bu
 [02:18:54] Art Bell:  
 You're correct about that right now. Thank you very much for the call. I mean, you remember when Japanese products were laughed at? Junk. Japanese junk, they called it. Do you remember that? Well, nobody's laughing anymore, and Japanese junk turned into the best quality product you could find, and that's the process that is going to occur with China. You've got to trust me on this. I saw it happening. All right, I've got once again here from the J. Allen Hynek Center for UFO Studies a statement on Telstar 401 missing from orbit. Let me read this to you. Scientists at AT&T are still scratching their heads, wondering what might have happened to their multi-million dollar geosynchronous communication satellite, Telstar 401, that disappeared from its Earth orbit Saturday. That's important. Disappeared from its Earth orbit. No signs of impending problems were detected, and all circuits functioning normally when suddenly all signals coming from the bird stopped. The North American Air Defense Command, located in Colorado Springs, Colorado, did a report- did report, rather, a large unknown object near the position of Telstar 401 just moments before the satellite quote quit working. The Major General John Yancey there said it looked like a large meteor closing in on 401. However, on the next sweep of the tracking radar, there was nothing there, no meteor, no satellite, no debris, and we don't know what happened. But if the two bodies had collided, we would expect to find some debris left behind. That, folks, is from NORAD, and that I'm sure is something you did not hear in the mass media, and I expect you will not. West of the Rockies, you're on the air.
 
-[02:21:19] Mark:  
+[02:21:19] Caller 18 (Mark):  
 Good morning, Art.
 
 [02:21:20] Art Bell:  
 Hello.
 
-[02:21:20] Mark:  
+[02:21:20] Caller 18 (Mark):  
 This is Mark from San Jose.
 
 [02:21:22] Art Bell:  
 Hi, Mark.
 
-[02:21:23] Mark:  
+[02:21:23] Caller 18 (Mark):  
 Hi. I'm calling about conversations with Father Malachi.
 
 [02:21:28] Art Bell:  
 Yes, sir.
 
-[02:21:29] Mark:  
+[02:21:29] Caller 18 (Mark):  
 Okay. My brother-in-law moved into a house in Pittsburgh, Pennsylvania, and right from the start, he saw images of a Confederate soldier.
 
 [02:21:40] Art Bell:  
 Mm-hmm.
 
-[02:21:42] Mark:  
+[02:21:42] Caller 18 (Mark):  
 And next, his wife saw them and wanted to cleanse the house, and she started hanging crucifixes up. And she just went crazy, started stomping around the house, and mucus was flowing out of her nose. And she was screaming at her husband, and they had to put her in an institution and put her on drugs. But she was released the next week, and it started again. So I was wondering if maybe there was entities in the house that need to be cleansed, or if she's just going off the deep end.
 
 [02:22:28] Art Bell:  
 Well, I'm in a very poor position to answer that, obviously.
 
-[02:22:31] Mark:  
+[02:22:31] Caller 18 (Mark):  
 Yeah, I was wondering how I would Father Malachi.
 
 [02:22:35] Art Bell:  
 You contact a priest. That's how you do it. If Father Malachi were here, he would tell you, "Contact a priest," and if you don't find one that's cooperative, contact another one until you find one that is.
 
-[02:22:46] Mark:  
+[02:22:46] Caller 18 (Mark):  
 Yeah, because I'm under the understanding that you know the priest won't-
 
 [02:22:52] Art Bell:  
 Some won't.
 
-[02:22:53] Mark:  
+[02:22:53] Caller 18 (Mark):  
 Sanction exorcism.
 
 [02:22:53] Art Bell:  
 Some- some- well, it depends. They will investigate. Most will at least investigate, and you've got to go shopping, literally, and find a priest that will look into it.
 
-[02:23:06] Mark:  
+[02:23:06] Caller 18 (Mark):  
 Okay, you were talking about Catholic priests?
 
 [02:23:08] Art Bell:  
 Yes.
 
-[02:23:10] Mark:  
+[02:23:10] Caller 18 (Mark):  
 Okay.
 
 [02:23:11] Art Bell:  
 All right. That's all I can offer.
 
-[02:23:13] Mark:  
+[02:23:13] Caller 18 (Mark):  
 Okay.
 
 [02:23:14] Art Bell:  
@@ -1860,619 +1860,619 @@ Thank you. Sorry. I'm not the Bruce Williams of the paranormal world. You know, 
 [02:25:38] Art Bell:  
 Top of the morning, everybody. I'm Art Bell. Great to be here. Whatever you want to talk about is fair game. We've got a lot on the table. Whatever else you do, you get up tonight or tomorrow at the very latest and read this medical report. It's eminently readable. It's not too technical for the average person. On my web page about weight loss at the instant of death, it is a great found article that I was so very thankful to get, and I want you to take a look at it. It is amazing. And then, if you want to send me feedback by email or some other means, you're certainly welcome to do it. So we've had quite a bit of discussion about that, as you might imagine, and some other things as well. Back to it we go. West of the Rockies, you're on the air. Good morning.
 
-[02:26:34] Caller 18 (Don):  
+[02:26:34] Caller 19 (Don):  
 Yeah, let me turn my radio down.
 
 [02:26:35] Art Bell:  
 Off, please, all the way off.
 
-[02:26:37] Caller 18 (Don):  
+[02:26:37] Caller 19 (Don):  
 It is off.
 
 [02:26:37] Art Bell:  
 There you go.
 
-[02:26:38] Caller 18 (Don):  
+[02:26:38] Caller 19 (Don):  
 Yeah, this is Don in Northern California.
 
 [02:26:40] Art Bell:  
 Yes, sir.
 
-[02:26:40] Caller 18 (Don):  
+[02:26:40] Caller 19 (Don):  
 Yeah, I was just, you know, this business about the weight loss.
 
 [02:26:44] Art Bell:  
 Yes, sir.
 
-[02:26:44] Caller 18 (Don):  
+[02:26:44] Caller 19 (Don):  
 Death. I was thinking it's an obtuse but elegant proof of Einsteinian physics. Energy equals mc squared.
 
 [02:26:52] Art Bell:  
 Well, that's what somebody else said. That's what Danielle said.
 
-[02:26:55] Caller 18 (Don):  
+[02:26:55] Caller 19 (Don):  
 Yeah. So that was it, Art.
 
 [02:26:57] Art Bell:  
 I'm all right. Unfortunately, there is no proof of that, and I don't know how you would get it. I don't know how you would proceed with a newer test that would confirm that fact. But boy, I'm telling you, this is one fascinating article. Wildcard line, you're on the air. Hi.
 
-[02:27:17] Caller 19 (Pat):  
+[02:27:17] Caller 20 (Pat):  
 Good morning, Art, and fellow Earth travelers around the world.
 
 [02:27:19] Art Bell:  
 Yes, sir.
 
-[02:27:20] Caller 19 (Pat):  
+[02:27:20] Caller 20 (Pat):  
 I wanted to point out my name is Pat in Burbank.
 
 [02:27:24] Art Bell:  
 Yes, Pat.
 
-[02:27:25] Caller 19 (Pat):  
+[02:27:25] Caller 20 (Pat):  
 Yes, I was thinking about that nervousness again. The remote viewer, if he had the ability to go to a particular person who is being perfectly weighed, and then had somebody remote view to this to a person, and measure the weight as he tried to possess or enter into his body.
 
 [02:27:54] Art Bell:  
 Much easier, much easier experiment with regard to remote viewers. If remote viewing is essentially out-of-body travel, that that that essence of the soul or whatever, right, is traveling somewhere, actually not in the body. Then why not simply measure the remote viewer while remote viewing?
 
-[02:28:20] Caller 19 (Pat):  
+[02:28:20] Caller 20 (Pat):  
 I believe that we're onto something there. That we can see through experiments a positive increase in weight and a negative increase in weight.
 
 [02:28:29] Art Bell:  
 And then if you want to try and validate remote viewing beyond that, yes, you could try and remote view the target if it were a person. That'd be a little harder, but you could do that.
 
-[02:28:43] Caller 19 (Pat):  
+[02:28:43] Caller 20 (Pat):  
 Well, they are able to get to rooms where they show symbols and stuff, and then they report back what symbol they saw.
 
 [02:28:48] Art Bell:  
 That's correct.
 
-[02:28:49] Caller 19 (Pat):  
+[02:28:49] Caller 20 (Pat):  
 And I would imagine it wouldn't be too much harder to move to the left a little bit and enter into a body.
 
 [02:28:55] Art Bell:  
 Well, that'd be a little more complicated. My- but I thank you for the thought. My thinking was, why not simply weigh the remote viewer while the session is in progress? And if in fact that which we believe to be the soul leaves the body. East of the Rockies, you're on the air. Hello.
 
-[02:29:23] Caller 20 (Tim):  
+[02:29:23] Caller 21 (Tim):  
 Hi, Art. This is Tim, Clarksville, Arkansas.
 
 [02:29:25] Art Bell:  
 Hi, Tim.
 
-[02:29:26] Caller 20 (Tim):  
+[02:29:26] Caller 21 (Tim):  
 How you doing?
 
 [02:29:27] Art Bell:  
 All right.
 
-[02:29:28] Caller 20 (Tim):  
+[02:29:28] Caller 21 (Tim):  
 Boy, my fingers are tired from trying to dial in.
 
 [02:29:30] Art Bell:  
 Well, here you are.
 
-[02:29:31] Caller 20 (Tim):  
+[02:29:31] Caller 21 (Tim):  
 Referencing the remote viewing that you were just talking about-
 
 [02:29:36] Art Bell:  
 Yes.
 
-[02:29:37] Caller 20 (Tim):  
+[02:29:37] Caller 21 (Tim):  
 A little bit ago.
 
 [02:29:37] Art Bell:  
 Mm-hmm.
 
-[02:29:39] Caller 20 (Tim):  
+[02:29:39] Caller 21 (Tim):  
 You're saying that if a body does travel out of its, or if a-
 
 [02:29:42] Art Bell:  
 Soul travels.
 
-[02:29:42] Caller 20 (Tim):  
+[02:29:42] Caller 21 (Tim):  
 Soul travels out of its body,
 
 [02:29:45] Art Bell:  
 Yes.
 
-[02:29:45] Caller 20 (Tim):  
+[02:29:45] Caller 21 (Tim):  
 You could be able to weigh it.
 
 [02:29:46] Art Bell:  
 Yes.
 
-[02:29:46] Caller 20 (Tim):  
+[02:29:46] Caller 21 (Tim):  
 Well, perhaps maybe the breath, you know, the breathing and so forth like that, wouldn't that have an effect on person's weight?
 
 [02:29:54] Art Bell:  
 No.
 
-[02:29:54] Caller 20 (Tim):  
+[02:29:54] Caller 21 (Tim):  
 Whenever they're dying.
 
 [02:29:56] Art Bell:  
 No. No. If you read this medical study, which I hope you will-
 
-[02:30:01] Caller 20 (Tim):  
+[02:30:01] Caller 21 (Tim):  
 Mm-hmm.
 
 [02:30:02] Art Bell:  
 That it addresses that question.
 
-[02:30:04] Caller 20 (Tim):  
+[02:30:04] Caller 21 (Tim):  
 Okay, I did look at the webpage. I didn't get to read all the way through before I got to work, so I guess I will need to read a little further-
 
 [02:30:10] Art Bell:  
 Yes.
 
-[02:30:11] Caller 20 (Tim):  
+[02:30:11] Caller 21 (Tim):  
 Into it.
 
 [02:30:11] Art Bell:  
 Exactly.
 
-[02:30:11] Caller 20 (Tim):  
+[02:30:11] Caller 21 (Tim):  
 Okay.
 
 [02:30:13] Art Bell:  
 All right.
 
-[02:30:13] Caller 20 (Tim):  
+[02:30:13] Caller 21 (Tim):  
 I appreciate it.
 
 [02:30:13] Art Bell:  
 Thank you very much. Yeah, you've got to read the article. You can't just peruse it, but it addresses the question of taking in and expiring air, and they very carefully measured all of that. No, read the article. Read the article. I'm telling you, get up to my website. Get my newsletter, whatever it takes to be able to read that article. West of the Rockies, you're on the air. Hi.
 
-[02:30:41] Caller 21 (Ken):  
+[02:30:41] Caller 22 (Ken):  
 Yes, my name is Ken. I'm in California.
 
 [02:30:45] Art Bell:  
 Hi, Ken.
 
-[02:30:46] Caller 21 (Ken):  
+[02:30:46] Caller 22 (Ken):  
 Okay, from what I heard years ago on the article that you have up on your web page, is that when the person died, they lost a specific amount of weight.
 
 [02:30:59] Art Bell:  
 That's correct.
 
-[02:31:00] Caller 21 (Ken):  
+[02:31:00] Caller 22 (Ken):  
 I was told that this specific amount of weight is on a par or fairly equal to a mustard seed, which was-
 
 [02:31:11] Art Bell:  
 No. It's three-quarters of an ounce, sir.
 
-[02:31:15] Caller 21 (Ken):  
+[02:31:15] Caller 22 (Ken):  
 Three-quarters of an ounce.
 
 [02:31:17] Art Bell:  
 Yes, sir.
 
-[02:31:18] Caller 21 (Ken):  
+[02:31:18] Caller 22 (Ken):  
 Hmm.
 
 [02:31:19] Art Bell:  
 When you read the article, it'll be apparent.
 
-[02:31:23] Caller 21 (Ken):  
+[02:31:23] Caller 22 (Ken):  
 Okay. Thank you very much.
 
 [02:31:24] Art Bell:  
 You're welcome. Take care. You see, people coming up with things that don't relate to this specific exact medical study. This is not conjecture in this article. This is, well, this is an actual study. I mean, read it. Wildcard line, you're on the air. Hello.
 
-[02:31:47] Caller 22:  
+[02:31:47] Caller 23:  
 Yeah, let me get the radio here.
 
 [02:31:49] Art Bell:  
 All right.
 
-[02:31:52] Caller 22:  
+[02:31:52] Caller 23:  
 Ah, this is a local in Seattle.
 
 [02:31:54] Art Bell:  
 Yes.
 
-[02:31:55] Caller 22:  
+[02:31:55] Caller 23:  
 Wow, I think that is a wonderful idea. Weigh a remote viewer. That is interesting.
 
 [02:32:01] Art Bell:  
 It would be. I mean, if the problem is, though, that we don't exactly know what mechanism is occurring when people are remote viewing. In other words, is their soul fully, really leaving their body, or is it a way of simply projecting some energy from it? And if so, you might not detect a weight loss.
 
-[02:32:24] Caller 22:  
+[02:32:24] Caller 23:  
 Yeah, we don't know on that. But anyway, the main reason I called in was I sent you an email a couple of weeks back about Hale-Bopp.
 
 [02:32:33] Art Bell:  
 Yes, sir.
 
-[02:32:33] Caller 22:  
+[02:32:33] Caller 23:  
 And I think it'd be wonderful to be able to see and watch Hale-Bopp live on the web. And you know, for amateur astronomers around the world who have got good-quality telescopes and you know tied into computers. No question about it.
 
 [02:32:50] Art Bell:  
 No question about it. Talk about a good use of a QuickCam, huh?
 
-[02:32:55] Caller 22:  
+[02:32:55] Caller 23:  
 Boy, it sure would be.
 
 [02:32:56] Art Bell:  
 It sure would be.
 
-[02:32:57] Caller 22:  
+[02:32:57] Caller 23:  
 Yeah, you know, Chuck Shramek said that, you know, the viewing time is pretty short, like a half hour. So you'd have to have a lot of different ones.
 
 [02:33:04] Art Bell:  
 Well, that is only at present. The viewing time is going to increase. The degree above the horizon is going to increase as we head toward April.
 
-[02:33:15] Caller 22:  
+[02:33:15] Caller 23:  
 Uh-huh.
 
 [02:33:16] Art Bell:  
 So, oh no, it's going to get better and better.
 
-[02:33:19] Caller 22:  
+[02:33:19] Caller 23:  
 Well, I hope some amateur astronomers will do that because I'd sure love to watch it.
 
 [02:33:21] Art Bell:  
 So do I. It's a hell of an idea. Thank you. Very, very, very good idea. We have this QuickCam set up now. God, computers are wonderful, aren't they? And yes, yes, indeed, some amateur astronomer out there who's also computer-wise could put together something on the web that would be a real knockout, and you know, we'll get a link to it like that. So you could sit out there and watch Hale-Bopp. First-time caller line, you're on the air. Hello.
 
-[02:33:55] Caller 23 (Judy):  
+[02:33:55] Caller 24 (Judy):  
 I'm going to turn the radio down.
 
 [02:33:57] Art Bell:  
 Oh, turn it off, please.
 
-[02:33:58] Caller 23 (Judy):  
+[02:33:58] Caller 24 (Judy):  
 Oh, okay. It'll even work better. Thanks.
 
 [02:34:01] Art Bell:  
 I can barely hear you.
 
-[02:34:02] Caller 23 (Judy):  
+[02:34:02] Caller 24 (Judy):  
 Okay, my name's Judy, and the man who called in about the CDC, and they're taking, they've had a recall on the polio vaccine.
 
 [02:34:12] Art Bell:  
 That's what he said. Yes.
 
-[02:34:14] Caller 23 (Judy):  
+[02:34:14] Caller 24 (Judy):  
 I'm concerned. My daughter just got her polio on Friday.
 
 [02:34:18] Art Bell:  
 Ah.
 
-[02:34:18] Caller 23 (Judy):  
+[02:34:18] Caller 24 (Judy):  
 She's only four months old. Did he say what book that came out of? And.
 
 [02:34:23] Art Bell:  
 Well, not that news. No. Ah, no. So.
 
-[02:34:28] Caller 23 (Judy):  
+[02:34:28] Caller 24 (Judy):  
 No, my daughter's been sick ever since she got it.
 
 [02:34:31] Art Bell:  
 Oh.
 
-[02:34:31] Caller 23 (Judy):  
+[02:34:31] Caller 24 (Judy):  
 That's why I'm concerned.
 
 [02:34:33] Art Bell:  
 Well, there's a big controversy now about vaccinations.
 
-[02:34:38] Caller 23 (Judy):  
+[02:34:38] Caller 24 (Judy):  
 Yeah, I guess. I'm just really concerned, and I taped it because I've been taping your shows. I've become a big fan of yours since my daughter was born because I'm usually up all night.
 
 [02:34:51] Art Bell:  
 I see.
 
-[02:34:52] Caller 23 (Judy):  
+[02:34:52] Caller 24 (Judy):  
 And so.
 
 [02:34:54] Art Bell:  
 Well, it was Dr. Horowitz. He was referring to Dr. Horowitz, who was a guest.
 
-[02:34:58] Caller 23 (Judy):  
+[02:34:58] Caller 24 (Judy):  
 Uh-huh.
 
 [02:34:59] Art Bell:  
 But I think the news on the CDC was later than that book, so he was referring to something he had heard.
 
-[02:35:05] Caller 23 (Judy):  
+[02:35:05] Caller 24 (Judy):  
 Uh-huh.
 
 [02:35:06] Art Bell:  
 And he didn't specify where he heard it.
 
-[02:35:08] Caller 23 (Judy):  
+[02:35:08] Caller 24 (Judy):  
 Or what date or anything.
 
 [02:35:10] Art Bell:  
 Well, you've got the tape.
 
-[02:35:12] Caller 23 (Judy):  
+[02:35:12] Caller 24 (Judy):  
 Right.
 
 [02:35:13] Art Bell:  
 You know as much as I do.
 
-[02:35:14] Caller 23 (Judy):  
+[02:35:14] Caller 24 (Judy):  
 Okay. I was just trying to figure out if it was from that interview of Dr. Horowitz.
 
 [02:35:20] Art Bell:  
 No, I don't believe so. I think it's later news than that. That was my impression from the call. But I mean, listen back to your tape, see what you think.
 
-[02:35:29] Caller 23 (Judy):  
+[02:35:29] Caller 24 (Judy):  
 Alrighty, we'll certainly do that. And I love you, and say hi to Ramona.
 
 [02:35:34] Art Bell:  
 I will. Thank you. I sure will. And by the way, I was wrong about something earlier. I am not going to have the sister of the drummer to the song In-A-Gadda-Da-Vida, which is the way I remember Iron Butterfly on tomorrow night or tonight, if you will. Actually, tomorrow night was correct. Tonight, I'm going to have Scott Portzline. Portzline, I guess it is. We'll find out tonight. On- well, he's got some incredible things to say about Three Mile Island. He does not think it was an accident. He's testified in front of the Senate, the NRC, on matters nuclear, and he will be here tomorrow night talking to you. West of the Rockies, you're on the air. Hi.
 
-[02:36:24] Caller 24:  
+[02:36:24] Caller 25:  
 Yes. Good morning.
 
 [02:36:25] Art Bell:  
 Good- good morning.
 
-[02:36:26] Caller 24:  
+[02:36:26] Caller 25:  
 I'm Rick from Hicksville, Long Island.
 
 [02:36:27] Art Bell:  
 Yes, sir.
 
-[02:36:28] Caller 24:  
+[02:36:28] Caller 25:  
 I get Levitron. I get supercharger. I found out.
 
 [02:36:34] Art Bell:  
 It's the perpetuator.
 
-[02:36:35] Caller 24:  
+[02:36:35] Caller 25:  
 The perpetuator. Yes.
 
 [02:36:37] Art Bell:  
 Yeah.
 
-[02:36:37] Caller 24:  
+[02:36:37] Caller 25:  
 I figured out what that is.
 
 [02:36:39] Art Bell:  
 What?
 
-[02:36:39] Caller 24:  
+[02:36:39] Caller 25:  
 It's a combination of that thing that came out a few years ago with the spinning top that was- you spin it on this like little beveled round, one inch high by three inches, you know, long, and you spin it, and it would keep going around and around and around. And it had a little 9-volt battery underneath with a little like a brushless electric motor, and it would spin forever. And when you combine that with the Levitron, you end up with a top that not only do you spin and does it keep on going, but it's also being told to spin underneath as a po- and also being pushed up high.
 
 [02:37:15] Art Bell:  
 I don't know. I think it's a magnetic pulsing that they're doing, but I'm not sure about that.
 
-[02:37:21] Caller 24:  
+[02:37:21] Caller 25:  
 Same kind of thing like a brushless motor. It keeps it turning like that top thing that you buy, and all those.
 
 [02:37:27] Art Bell:  
 The trick, though, with the Levitron is it's so delicately balanced in that magnetic field-
 
-[02:37:34] Caller 24:  
+[02:37:34] Caller 25:  
 Right.
 
 [02:37:34] Art Bell:  
 Then how do you apply any force to it, magnetic or otherwise, without disturbing that balance?
 
-[02:37:40] Caller 24:  
+[02:37:40] Caller 25:  
 If you have like a vortex of- right in the center of it that turns, you're not pushing it to either side. You're actually just turning it because of the frictionless situation.
 
 [02:37:51] Art Bell:  
 That would require a very narrow bandwidth pulse, wouldn't it?
 
-[02:37:55] Caller 24:  
+[02:37:55] Caller 25:  
 I guess that's probably why it costs whatever it does. And it's great. I mean, it's a wonderful combination of two items to go.
 
 [02:38:03] Art Bell:  
 It is. It is just a plain old amazing thing. Even a Levitron as it presently is configured. But imagine it with that perpetuator.
 
-[02:38:11] Caller 24:  
+[02:38:11] Caller 25:  
 You know. You know what's great about your show, Art?
 
 [02:38:13] Art Bell:  
 What?
 
-[02:38:14] Caller 24:  
+[02:38:14] Caller 25:  
 As opposed to television, I can go and repair everything in the house. I can walk around. I'm not tied to my chair. I can clean things up and enjoy a tremendous program at the same time.
 
 [02:38:26] Art Bell:  
 Well, I appreciate that. Thank you.
 
-[02:38:27] Caller 24:  
+[02:38:27] Caller 25:  
 And I do care a lot about you. And I want you to know that the first night that I ever spoke to you was- I mean, not spoke to you, but listened to you-
 
 [02:38:34] Art Bell:  
 Yes, sir.
 
-[02:38:34] Caller 24:  
+[02:38:34] Caller 25:  
 Was while I was installing a brand new AM/FM stereo in my car,
 
 [02:38:38] Art Bell:  
 Oh.
 
-[02:38:38] Caller 24:  
+[02:38:38] Caller 25:  
 Thanksgiving night. And I'm going around
 
 [02:38:40] Art Bell:  
 Oh, man.
 
-[02:38:40] Caller 24:  
+[02:38:40] Caller 25:  
 Putting in the stations, and I'm going, "Hey, wait a minute! This guy's on every part of the band. What the heck is going on here?" I thought that I had a problem with my selectivity.
 
 [02:38:49] Art Bell:  
 I see.
 
-[02:38:50] Caller 24:  
+[02:38:50] Caller 25:  
 And you were all over, and I thought it was wonderful when I tuned into the Hale-Bopp thing.
 
 [02:38:54] Art Bell:  
 Well, there you go. Thank you. Thank you very much for the call. That must have been some night to tune in, huh? Yep. I've got a feeling that we haven't heard the end of that story yet. I'm referring, of course, to the Thanksgiving program. I don't know what more there is going to be, but I can tell you that I'm trying to do some follow-up. East of the Rockies, you're on the air. Hi.
 
-[02:39:22] Caller 25:  
+[02:39:22] Caller 26:  
 Hello, Art?
 
 [02:39:23] Art Bell:  
 Yes.
 
-[02:39:23] Caller 25:  
+[02:39:23] Caller 26:  
 Yeah, I think I'm nuclear infected.
 
 [02:39:25] Art Bell:  
 Well, you are if you don't turn your radio off. Are you there? I guess you're not. I think you probably are too, sir. And if you'll turn off the light, you'll find you're glowing. Wildcard line, you're on the air.
 
-[02:39:41] Caller 26 (Ethan):  
+[02:39:41] Caller 27 (Ethan):  
 Yeah, it's Ethan in San Diego.
 
 [02:39:43] Art Bell:  
 Yes, sir.
 
-[02:39:44] Caller 26 (Ethan):  
+[02:39:44] Caller 27 (Ethan):  
 Yeah, with Bannum's book, I believe had- Supernature is by Watson, and he mentioned about that where he measured the souls of people dying, lost weight.
 
 [02:39:54] Art Bell:  
 Who did that?
 
-[02:39:55] Caller 26 (Ethan):  
+[02:39:55] Caller 27 (Ethan):  
 Mr. Watson, I believe.
 
 [02:39:57] Art Bell:  
 Who is Mr. Watson?
 
-[02:39:59] Caller 26 (Ethan):  
+[02:39:59] Caller 27 (Ethan):  
 Well, that was the author. Supernature was the name of the book that came out like 20 years or so ago. I had- I lost track of it. It mentions all sorts of things like Kirlian photography and all that.
 
 [02:40:10] Art Bell:  
 Uh-huh.
 
-[02:40:10] Caller 26 (Ethan):  
+[02:40:10] Caller 27 (Ethan):  
 That kind of thing.
 
 [02:40:12] Art Bell:  
 Well, a lot of people, sir, have mentioned it, but I've never seen the actual medical study that documented it until now.
 
-[02:40:23] Caller 26 (Ethan):  
+[02:40:23] Caller 27 (Ethan):  
 I was getting a call. It was actually was about the solar system. Had an idea. He's mentioning about the asteroid belt. Now we talked about that before on another show about where it could have come from. Is I was thinking maybe if we had a binary star system, which most stars, larger number of them are, and had a collision, created the asteroid belt and caused nuclear fusion,
 
 [02:40:48] Art Bell:  
 Mm-hmm.
 
-[02:40:48] Caller 26 (Ethan):  
+[02:40:48] Caller 27 (Ethan):  
 nova, created the Jupiter, Neptune, Uranus, Neptune, the gaseous planets outward, and all the gases that went towards the sun was absorbed, and would create the asteroid belt that Neptune, at a different orbit, angular orbit from the other planets and the like, was occurring to me might be a thought, and Earth might have been the center when it fused, basically class the view.
 
 [02:41:16] Art Bell:  
 Well, that might be. I appreciate the thought. I don't know how it was all formed. I don't know. Wildcard line? No. First-time caller line. You're on the air. Hi.
 
-[02:41:28] Caller 27 (Jack):  
+[02:41:28] Caller 28 (Jack):  
 Hi, Art. This is Jack from Kansas City, Missouri.
 
 [02:41:30] Art Bell:  
 Hi, Jack.
 
-[02:41:30] Caller 27 (Jack):  
+[02:41:30] Caller 28 (Jack):  
 I just joined the show about like 15 minutes ago.
 
 [02:41:33] Art Bell:  
 Right.
 
-[02:41:33] Caller 27 (Jack):  
+[02:41:33] Caller 28 (Jack):  
 I listened to you in like the morning. I just got home from work. I'm curious about the moment of death weight loss.
 
 [02:41:38] Art Bell:  
 All right. It's an- it's the find, I think, of the year for me. All my life, adult life, I've heard rumors of this medical study that was done about weight loss at the exact precise moment of death. Well, guess what? I've got it. Guess what? We've got it typed in. It's on the website.
 
-[02:42:00] Caller 27 (Jack):  
+[02:42:00] Caller 28 (Jack):  
 Okay. It's not. It's. I don't have like a computer or anything. So I was wondering if it was an article in some magazine or something.
 
 [02:42:08] Art Bell:  
 It was published originally in 1907.
 
-[02:42:11] Caller 27 (Jack):  
+[02:42:11] Caller 28 (Jack):  
 Oh, really?
 
 [02:42:12] Art Bell:  
 In American Medicine, Complete Series, volume number 8.
 
-[02:42:17] Caller 27 (Jack):  
+[02:42:17] Caller 28 (Jack):  
 Uh-huh.
 
 [02:42:18] Art Bell:  
 And it's entitled "Hypothesis Concerning Soul Substance Together with Experimental Evidence of the Existence of Such Substance" by Duncan MacDougall, M.D., Haverhill, Massachusetts. And he did actual medical experiments with six human beings who died.
 
-[02:42:39] Caller 27 (Jack):  
+[02:42:39] Caller 28 (Jack):  
 Okay.
 
 [02:42:40] Art Bell:  
 And he documented-
 
-[02:42:42] Caller 27 (Jack):  
+[02:42:42] Caller 28 (Jack):  
 And it was always a three-quarter of an ounce?
 
 [02:42:44] Art Bell:  
 Yes, sir. Three-quarters of an ounce.
 
-[02:42:46] Caller 27 (Jack):  
+[02:42:46] Caller 28 (Jack):  
 Okay, and it had nothing to do with like, you know, the moment of death, your bladder and everything like-
 
 [02:42:49] Art Bell:  
 No, no, no, no. All of- no, no, no. All of that is accounted for and explained.
 
-[02:42:53] Caller 27 (Jack):  
+[02:42:53] Caller 28 (Jack):  
 I understand that. Because it sounded really interesting, and I- because I tuned in Sunday night, and I- you were saying that you were going to talk about it tonight. I'm glad I caught it- the show tonight, too.
 
 [02:43:03] Art Bell:  
 Yes, sir.
 
-[02:43:04] Caller 27 (Jack):  
+[02:43:04] Caller 28 (Jack):  
 It was very interesting.
 
 [02:43:05] Art Bell:  
 All right.
 
-[02:43:05] Caller 27 (Jack):  
+[02:43:05] Caller 28 (Jack):  
 Well, I wish I had a computer, and it's like I like listening to you. You incite me a lot, and everything, but-
 
 [02:43:10] Art Bell:  
 It will also be in our newsletter.
 
-[02:43:12] Caller 27 (Jack):  
+[02:43:12] Caller 28 (Jack):  
 Okay.
 
 [02:43:12] Art Bell:  
 All right.
 
-[02:43:13] Caller 27 (Jack):  
+[02:43:13] Caller 28 (Jack):  
 Thank you very much.
 
 [02:43:13] Art Bell:  
 Thank you very much. There is no other way presently I can think of to share this with everybody, and if there was, I'd be doing it. I realize everybody does not have a computer by a long shot, so this is the first effort. The second level of effort is to get it into the newsletter, and we will of course discuss it this coming weekend. West of the Rockies, you're on the air. Hi.
 
-[02:43:39] Caller 28:  
+[02:43:39] Caller 29:  
 Hi, Art. I won't be able to reach an internet cafe till tomorrow, but I was wondering if you could put up on your website the thing about the Star satellite, also. I-
 
 [02:43:51] Art Bell:  
 Telstar 401?
 
-[02:43:53] Caller 28:  
+[02:43:53] Caller 29:  
 Yes. That would be much appreciated if you could do that, because that sounds very important. It sounds official.
 
 [02:44:00] Art Bell:  
 Ah, it is official. I mean, it's gone. Now they don't know what killed it, but what can kill a satellite and not even leave a trace of it in orbit?
 
-[02:44:10] Caller 28:  
+[02:44:10] Caller 29:  
 You say it was the Defense Department or something? They had saw something coming toward it?
 
 [02:44:15] Art Bell:  
 NORAD, according to the- according to what I just read you here, NORAD. Yes.
 
-[02:44:20] Caller 28:  
+[02:44:20] Caller 29:  
 So is it possible you may put that up on your UFO part of your website?
 
 [02:44:26] Art Bell:  
 I'll see what I can do.
 
-[02:44:27] Caller 28:  
+[02:44:27] Caller 29:  
 That would be great. Thank you.
 
 [02:44:28] Art Bell:  
 All right.
 
-[02:44:29] Caller 28:  
+[02:44:29] Caller 29:  
 Bye.
 
 [02:44:29] Art Bell:  
