@@ -1294,7 +1294,7 @@ I've got to go, John. Thank you very much. Have a good morning. I'm trying to ge
 I am here.
 
 [01:21:29] Art Bell:  
-Oh man, you know so many people are trying to call in, Wayne. That when I lost you, when it just dumped, I thought I had you back, but I didn't, and I couldn't even clear a line. I couldn't even get a line to call out on. So something's going on with the phone company lately. I want to cover as much as I can very quickly. Did you mention this is a fax from somebody and they say it's urgent? Did you mention a book called Kinship with All Life?
+Oh man, you know so many people are trying to call in, Wayne, that when I lost you, when it just dumped, I thought I had you back, but I didn't, and I couldn't even clear a line. I couldn't even get a line to call out on. So something's going on with the phone company lately. I want to cover as much as I can very quickly. Did you mention this is a fax from somebody and they say it's urgent? Did you mention a book called Kinship with All Life?
 
 [01:21:57] Wayne Green:  
 Yes.
