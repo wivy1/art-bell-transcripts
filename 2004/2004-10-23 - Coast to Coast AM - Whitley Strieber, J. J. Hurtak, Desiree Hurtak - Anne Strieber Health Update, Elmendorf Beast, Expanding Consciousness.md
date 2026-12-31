@@ -1121,7 +1121,7 @@ Hi, I'm doing great. Am I on the air?
 You are on the air.
 
 [02:16:33] Caller 1:  
-Hi, I'm so glad I have been listening for a long time. I'm a musician. I heard you talk about musicians or music, and I have gone as far as Juilliard, and I have a lot of experience sitting in an orchestra or a band, and I have, well, developed something that all classical musicians or all people in musical groups develop.
+Hi, I'm so glad, Art. I've been listening for a long time. I'm a musician and I heard you talk about musicians or music, and I have gone as far as Juilliard, and I have a lot of experience sitting in an orchestra or a band, and I have, well, developed something that all classical musicians or all people in musical groups develop.
 
 [02:16:59] Art Bell:  
 What is that?

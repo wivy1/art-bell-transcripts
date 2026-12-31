@@ -662,7 +662,13 @@ Yeah, yeah! I mean, think of that. I mean, think of that.
 Well, you know, all right. What would you say are the main components of the messages that are so urgently being dispersed through people like yourself and others who have had these experiences? So many of them.
 
 [01:12:56] Brad Steiger:  
-Well, you know that's now that it's what you know 30 some years later. I see that now the messages are you know continually repeated, and I guess I put it into my style and touched people at that time. I see others coming out with similar books now. It's basically that we are more than physical beings; that we have within us more powers, more abilities than we believe we are able to use. We can extend ourselves to become more completely functioning human beings, and that this message is continually broadcast and repeated. And since that time, I've encountered so many people. I mean, people in the big listening bowls who get like Kahlil Gibran and the Bhagavad Gita broadcast from a what goes into the newspaper next day is calling it an erratic meteor, that this ball of light that keeps going back and forth, back and forth.
+Well, you know that's now that it's what you know 30 some years later.
+
+[01:13:02] Art Bell:  
+Mm-hmm.
+
+[01:13:05] Brad Steiger:  
+I see that now the messages are you know continually repeated, and I guess I put it into my style and touched people at that time. I see others coming out with similar books now. It's basically that we are more than physical beings; that we have within us more powers, more abilities than we believe we are able to use. We can extend ourselves to become more completely functioning human beings, and that this message is continually broadcast and repeated. And since that time, I've encountered so many people. I mean, people in the big listening bowls who get like Kahlil Gibran and the Bhagavad Gita broadcast from a what goes into the newspaper next day is calling it an erratic meteor, that this ball of light that keeps going back and forth, back and forth.
 
 [01:13:56] Art Bell:  
 Yeah, but other than my program, Brad, some other programs perhaps like it, the work you do, and some others do. I mean, we're still a very tiny minority, right? And so, the larger picture is that if that's the message, it's not being received. And/or if it is being received, it's not being acted on. In other words, the world is going straight down a technological, perhaps even suicidal path.
@@ -878,7 +884,13 @@ Well, that is very interesting.
 Yeah,
 
 [01:31:20] Art Bell:  
-That's really interesting. Where did he create this biodome?
+That's really interesting.
+
+[01:31:21] Brad Steiger:  
+Yeah.
+
+[01:31:22] Art Bell:  
+Where did he create this biodome?
 
 [01:31:28] Brad Steiger:  
 We have Doctor Antelman, who is in Israel at the Weizmann Institute, and I believe Doctor Ba is in Canada.
@@ -890,10 +902,10 @@ Canada, all right. And so they actually simulated conditions as we know they wou
 Yeah, as we know they would have been.
 
 [01:31:44] Art Bell:  
-And he's creating giants.
+And you ga-
 
-[01:31:47] Brad Steiger:  
-I mean, of lower species. He doesn't have any people in there.
+[01:31:44] Brad Steiger:  
+And he's creating giants. I mean, of lower species. He doesn't have any people in there, but-
 
 [01:31:51] Art Bell:  
 Uh-huh.
@@ -992,19 +1004,25 @@ Then there ought to be a lot of Sioux legend, shouldn't there?
 Yes, and there are Sioux legends. They tell of when the giant people came from the east, and the Delaware and the Iroquois talk about you know how the giants terrorized them for so long. So they're in the Native American myths, or legends, or folklore, or history, oral history, oral history. That's the best part.
 
 [01:38:15] Art Bell:  
-You know, I can see how you might get some biblical students to perhaps agree with you that all of this might be possible. But there are many, and I've interviewed them here, Brad, who think that man did not walk upon this earth until 6,000 years ago. Period. End of story. That's it. 6,000 years-that's when man first stepped upon the earth.
+You know, I can see how you might get some biblical students to perhaps agree with you that all of this might be possible. But there are many, and I've interviewed them here, Brad, who think that man did not walk upon this earth until 6,000 years ago. Period. End of story. That's it. 6,000 years.
 
-[01:38:41] Brad Steiger:  
-I have sat in their classrooms.
+[01:38:36] Brad Steiger:  
+Mm-hmm.
+
+[01:38:36] Art Bell:  
+That's when man first stepped upon the earth.
+
+[01:38:39] Brad Steiger:  
+Mm-hmm. I have sat in their classrooms.
 
 [01:38:43] Art Bell:  
-Now, all you-
+Now, all of-
 
 [01:38:44] Brad Steiger:  
-You remember my background.
+Yeah, you remember my background.
 
 [01:38:46] Art Bell:  
-So, so there you are. So, so I mean, there is a large group that is just going to go. This is just ridiculous. Not possible. You're just telling stories.
+Well, so, so there you are. So, so I mean, there is a large group that is just going to go. This is just ridiculous. Not possible. You're just telling stories.
 
 [01:38:55] Brad Steiger:  
 No, I think the and even when I was sitting in their classrooms, hearing that these things could not be, I kept saying even then back in 1953. What about all the skeletal remains? What about the artifacts? What about the relics that people are digging up? So again, I'm at peace with it. Worlds before worlds, there were before Adam was. We have our Adamic world, which we are a part of, and that began roughly 6,000 years ago in Sumer, and then spread to the Tigris-Euphrates throughout the Tigris-Euphrates Valley, and that is the people who we are. We came from Sumer.
@@ -1982,7 +2000,16 @@ Well, the extra nipple thing is quite apart from the other things we're discussi
 Maybe when I was little, but I don't remember. But nothing lately.
 
 [02:19:18] Brad Steiger:  
-But again, this extraordinary, and what it means, the vestigial tail. We know that many evolutionists believe that at one time our evolving species did have tails, but I don't know of any of the greater apes or monkeys or any of our hominid cousins who have rows of nipples. Other than you know dogs and cats and that type of thing.
+But again, this extraordinary, and what it means, the vestigial tail. We know that many evolutionists believe that at one time our evolving species did have tails, but I don't know of any of the greater apes or monkeys or any of our hominid cousins who have rows of nipples.
+
+[02:19:44] Art Bell:  
+That's r-
+
+[02:19:44] Brad Steiger:  
+Other than you know dogs and cats and that type of thing.
+
+[02:19:47] Caller 3:  
+Mm.
 
 [02:19:47] Art Bell:  
 Please, by all means, send the photograph.
@@ -1991,13 +2018,34 @@ Please, by all means, send the photograph.
 Okay, and then you say if I ask the doctor, what would the doctor say? I mean,
 
 [02:19:54] Art Bell:  
-Well, that's what we want to know.
+Well, I don't know. That's what we want to know.
 
 [02:19:56] Brad Steiger:  
-Well, that's why we were asking. What?
+Well, that's why we were asking.
+
+[02:19:58] Caller 3:  
+Yeah.
+
+[02:19:58] Brad Steiger:  
+What?
 
 [02:19:59] Art Bell:  
-So next time you go to the doctor, show him. Okay. And ask him.
+So next time you go to the doctor,
+
+[02:20:00] Caller 3:  
+Okay.
+
+[02:20:01] Art Bell:  
+Show him.
+
+[02:20:01] Caller 3:  
+Okay.
+
+[02:20:02] Art Bell:  
+And ask him.
+
+[02:20:02] Caller 3:  
+I'll ask him.
 
 [02:20:02] Brad Steiger:  
 Ask him.
@@ -2345,13 +2393,13 @@ Did you feel it was observing you?
 It was observing me. And all I could think of, I'm 44 now, so this happened like when I was 18. But the Merv Griffin guys were real popular. The ones down in Louisiana or somewhere that several fishermen had got picked up or something like that. And so I was.
 
 [02:35:04] Brad Steiger:  
-Oh yeah, in Pascagoula, the two fishermen, right, right,
+Oh yeah, in Pascagoula, the two fishermen-
 
-[02:35:08] Caller 6:  
-That one. So I that was in the news at the time or whatever, and I really got scared and flew on down the road.
+[02:35:07] Caller 6:  
+Right, right, that one. So I- that was in the news at the time or whatever, and I really got scared and flew on down the road, got to my dad's house.
 
 [02:35:15] Brad Steiger:  
-You didn't want to go through what they had gone through.
+Yeah, you didn't want to go through what they had gone through.
 
 [02:35:17] Caller 6:  
 Slid into the driveway and telling them I seen a UFO up the street and when I turned around, I said, "And there it is right there," and it sit out over our pasture over a pine tree for twenty two to half a minute or so and then just took off just like that just
@@ -2399,7 +2447,7 @@ Well, we live in an amazing electronic age. Even though I couldn't bring the pic
 Already?
 
 [02:36:35] Art Bell:  
-Under, already under What's New, the first item is magnetic wheel at Coral Castle. It's the damnedest picture you've ever seen. Sherry still awake?
+Under, already under What's New, the first item is magnetic wheel at Coral Castle. It's the damnedest picture you've ever seen. Is Sherry still awake?
 
 [02:36:47] Brad Steiger:  
 I'm not sure, but I will check it as soon as I can. There.

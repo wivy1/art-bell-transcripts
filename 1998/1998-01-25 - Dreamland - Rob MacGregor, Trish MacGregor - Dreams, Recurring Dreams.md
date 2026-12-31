@@ -263,7 +263,13 @@ Who knows? I mean, that could have.
 Oh, that's really a weird experience.
 
 [00:17:11] Trish MacGregor:  
-The only other thing I would like to ask you is: Do you know this woman well? I mean, is she? Is she? Is there anything going on in her life that maybe you subconsciously picked up on?
+The only other thing I would like to ask you is: Do you know this woman well?
+
+[00:17:16] Art Bell:  
+Um.
+
+[00:17:17] Trish MacGregor:  
+I mean, is she? Is she? Is there anything going on in her life that maybe you subconsciously picked up on?
 
 [00:17:22] Art Bell:  
 Who are you referring to?
@@ -356,13 +362,19 @@ Like a trigger.
 Like a trigger.
 
 [00:21:00] Caller 4:  
-Yeah, I practice thinking every time I hear that commercial, I will wonder if I'm dreaming, and it works very easily. I fall asleep listening to the radio anyway. It's great, and the second method to have lucid dreams, which I find also works, is I keep I connect it to the word it. I keep thinking it. I might be dreaming now, so I repeat it. I might be dreaming now. Meditating for a few minutes, so that automatically when I'm awake or dreaming, if I say or think the word it, I automatically think I might be dreaming now. You know, because I connected that by habit to the word it, and to remember dreams, which works very well, is I selected for instance the word bottle, and when I'm having a lucid dream, I point at something, and at least three times I say "bottle shopping center," so that I connect the content of the dream to the word bottle. So that after I wake up and I think of the word bottle, then I automatically think shopping center, and the memory comes back to me. And I then I just choose a new word to do the same.
+Yeah, I practice thinking every time I hear that commercial, I will wonder if I'm dreaming, and it works very easily. I fall asleep listening to the radio anyway. It's great, and the second method to have lucid dreams, which I find also works, is I keep I connect it to the word it. I keep thinking it. I might be dreaming now, so I repeat it. I might be dreaming now. Meditating for a few minutes, so that automatically when I'm awake or dreaming, if I say or think the word it, I automatically think I might be dreaming now. You know, because I connected that by habit to the word it, and to remember dreams, which works very well, is I selected for instance the word bottle, and when I'm having a lucid dream, I point at something, and at least three times I say "bottle shopping center," so that I connect the content of the dream to the word bottle. So that after I wake up and I think of the word bottle, then I automatically think shopping center, and the memory comes back to me. And I then I just choose a new word to do the same thing.
 
 [00:22:04] Art Bell:  
 I think I get the idea. Are there things like that that one can do to help recall dreams to enter a lucid state, as that man was talking about?
 
 [00:22:19] Trish MacGregor:  
-Sure. I mean, the thing that Rob mentioned before about Carlos Castaneda looking for your hand in a dream, and also the thing that Seth had mentioned, where you train yourself to bring a camera into your dream and then you find the camera and you use it to take snapshots.
+Sure. I mean, the thing that Rob mentioned before about Carlos Castaneda looking for your hand in a dream-
+
+[00:22:24] Art Bell:  
+Mm-hmm.
+
+[00:22:24] Trish MacGregor:  
+and also the thing that Seth had mentioned, where you train yourself to bring a camera into your dream and then you find the camera and you use it to take snapshots.
 
 [00:22:33] Rob MacGregor:  
 Another thing. Another thing you can do is set your alarm and wake up during the night. If I don't recommend it for people who have trouble sleeping, but if it's one way of triggering dreams because when the alarm goes off you pull up out of a dream and have a better chance of recalling the dream. And the important thing is to not say oh that's the not get lazy about it and go back to sleep, but write down that dream. Have a dream journal right by your side or a tape recorder because you won't remember it if you just fall back asleep.
@@ -644,7 +656,7 @@ That's no joke.
 You did not.
 
 [00:35:21] Caller 8:  
-I went to sleep, and when you started the show, and I had a dream of flying to your place-
+I went to sleep, and when you started the show, and I had a dream about flying to your place-
 
 [00:35:27] Art Bell:  
 And knocking-
@@ -689,7 +701,7 @@ There's a-
 This brings us, Rob, to that thing we were talking about before, where you, where sometimes, quite often, I think, events in your waking life are things you can interpret like you might a dream.
 
 [00:36:57] Rob MacGregor:  
-In fact, something that happened to Carl Jung and Sigmund Freud as they were talking and actually in a heated argument about psychic dreams, the psychic abilities and dreams very similar to this. Jung was describing these dreams as being realistic, and Freud was dismissing them, and all of a sudden there was an explosion on Jung's bookcase, and they both looked up at this loud noise. And Jung and Freud got up and left, never mentioned it again. And it-
+Mm-hmm. In fact, something that happened to Carl Jung and Sigmund Freud as they were talking and actually in a heated argument about psychic dreams, the psychic abilities and dreams very similar to this. Jung was describing these dreams as being realistic, and Freud was dismissing them, and all of a sudden there was an explosion on Jung's bookcase, and they both looked up at this loud noise. And Jung and Freud got up and left, never mentioned it again. And it-
 
 [00:37:42] Art Bell:  
 Wow.

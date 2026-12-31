@@ -740,7 +740,7 @@ I am a professional survival instructor, and so I went on an outdoor survival sk
 I know you did.
 
 [00:58:05] Cody Lundin:  
-Producers,
+With producers,
 
 [00:58:05] Art Bell:  
 Yeah.
@@ -1116,7 +1116,13 @@ Oh yeah.
 I mean that's what it comes down to when you go through what you and I have gone through with corporations, and you're at a more angry stage than I am right now regarding this. I did that. I just said the hell with it, man. I'm going to go do it myself the way I want to do it and the way I think it ought to be done.
 
 [01:21:50] Cody Lundin:  
-And that's what I think is cool about you, you know. And we do have a lot in common. And the cool thing about technology is you can do that. Art Bell can say, you know, screw that. You know, I'm tired of X, Y, and Z. And with technology, you can do your own thing, and I can too through this thing called streaming. You know, because cable's a dinosaur. Cable are rolling newspapers, and they know that. I know a lot of television executives, and they're all nervous because of things like Hulu and Amazon Prime and Netflix.
+And that's what I think is cool about you, you know. And we do have a lot in common. And the cool thing about technology is you can do that. Art Bell can say, you know, screw that. You know, I'm tired of X, Y, and Z. And with technology, you can do your own thing, and I can too through this thing called streaming. You know, because
+
+[01:22:11] Art Bell:  
+Absolutely.
+
+[01:22:11] Cody Lundin:  
+Cable's a dinosaur. Cable are rolling newspapers, and they know that. I know a lot of television executives, and they're all nervous because of things like Hulu and Amazon Prime and Netflix.
 
 [01:22:22] Art Bell:  
 Oh yeah.
@@ -1694,7 +1700,13 @@ Stuff like that.
 Sure.
 
 [01:57:04] Cody Lundin:  
-So really, this I will answer your question, but people always ask me, "Hey man, Cody, what's like your like ultimate bug out bag, dude?" And I'm saying, well, think about just basic backpacking equipment. If you think about what a backpacker has, they don't have to interact with nature at all. They can walk around blissfully ignorant of how the natural world works because they've got everything on their back. And you could be a backpacker and camp out in Central Park. You know, a lot of people are in tents after earthquakes, right? You know, because the buildings are unstable.
+So really, this I will answer your question, but people always ask me, "Hey man, Cody, what's like your like ultimate bug out bag, dude?" And I'm saying, well, think about just basic backpacking equipment. If you think about what a backpacker has, they don't have to interact with nature at all. They can walk around blissfully ignorant of how the natural world works because they've got everything on their back. And you could be a backpacker and camp out in Central Park. You know, a lot of people are in tents after earthquakes, right?
+
+[01:57:32] Art Bell:  
+Oh yes.
+
+[01:57:32] Cody Lundin:  
+You know, because the buildings are unstable.
 
 [01:57:34] Art Bell:  
 Sure.

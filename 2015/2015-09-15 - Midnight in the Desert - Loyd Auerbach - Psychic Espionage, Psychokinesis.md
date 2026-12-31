@@ -590,7 +590,7 @@ Right.
 Anyway, so with the poltergeist - funny, I just watched Poltergeist 2015, incidentally. Oh God, I, you know, I hear the groan in the- So you watch these movies, right?
 
 [00:50:00] Loyd Auerbach:  
-Some of them are just, to me, almost going to be a waste of- I'm not a big horror fan except for the old school stuff and more horror comedy, so I don't always watch them but I you know certainly will probably watch Poltergeist just because it's- it is what it is.
+Some of them. Some of them are just, to me, almost going to be a waste of- I'm not a big horror fan except for the old school stuff and more horror comedy, so I don't always watch them but I you know certainly will probably watch Poltergeist just because it's- it is what it is.
 
 [00:50:18] Art Bell:  
 Well, there's a great recommendation. I'll watch it because it is what it is.
@@ -662,13 +662,13 @@ You know what I find is that I'm stressed out. My things just don't work right, 
 I'm probably fully capable of a telekinetic temper tantrum.
 
 [00:54:11] Loyd Auerbach:  
-Uh-huh.
+Uh-huh. Uh-huh.
 
 [00:54:11] Art Bell:  
 If I could do it-
 
 [00:54:12] Loyd Auerbach:  
-Pretty much everybody is in our society.
+Pretty much everybody is in our society today.
 
 [00:54:13] Art Bell:  
 Now that you've taught me how to do it, look out! I'm kidding, kind of. I think it's very interesting. I think the whole thing is interesting. I always thought that there really were poltergeists in the way I thought of them, and you've completely turned me around on that. So it's generally somebody in the family, somebody around you, or yourself, and it's not conscious thought doing it.

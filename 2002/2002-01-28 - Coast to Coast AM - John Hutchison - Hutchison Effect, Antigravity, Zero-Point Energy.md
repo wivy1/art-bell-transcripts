@@ -463,7 +463,7 @@ I mean, yeah.
 And and and say what? I mean, surely they're scientific minds.
 
 [00:18:45] John Hutchison:  
-They just go wild. They want to get funding to put this into a more controlled laboratory situation. There's reports written about it, and like people from Donald Douglas or from Boeing or from other national laboratories, they want to see it go. But I guess perhaps the effects are so dramatic, so astounding in some ways that a lot of the funding, of course, would be turned down.
+Oh, they just go wild. They want to get funding to put this into a more controlled laboratory situation. There's reports written about it, and like people from McDonnell Douglas or from Boeing or from other national laboratories, they want to see it go. But I guess perhaps the effects are so dramatic, so astounding in some ways that a lot of the funding, of course, would be turned down.
 
 [00:19:11] Art Bell:  
 It says metal samples turn transparent. You mean like steel? What kind of metal?
@@ -487,16 +487,22 @@ Mm-hmm.
 What do you know about that? Anything?
 
 [00:19:36] John Hutchison:  
-Well, I do know that there's some unique, very exotic subatomic structures that I feel that would perhaps allow us to decouple. I actually believe in gravitons and chronons, time particles, and many other subatomic particles, and also believe that there's an amazing amount of energy out there that, if it's triggered, or tickled, or tweaked. And
+Well, I do know that there's some unique, very exotic subatomic structures that I feel that would perhaps allow us to decouple. I actually believe in gravitons and chronons, time particles, and many other subatomic particles, and also believe that there's an amazing amount of energy out there that, if it's triggered, or tickled, or tweaked.
 
 [00:20:00] Art Bell:  
-That's what you think you're doing.
+And that's what you think you're doing.
 
 [00:20:01] John Hutchison:  
 That's what I think I'm doing. Now the results have been duplicated a tiny bit by friend and well-respected scientist Ken Shoulders and well-respected scientist Richard Hull on the invisibility factor.
 
 [00:20:16] Art Bell:  
-Invisibility. Again, boy, I'll tell you, we're really brushing up against the Philadelphia Experiment in more ways than one. So the tale told of the Philadelphia Experiment, at least technically, I don't know whether you've ever heard it or not, but what they used really sounded an awful lot like what you're doing.
+Invisibility. Again, boy, I'll tell you, we're really brushing up against the Philadelphia Experiment-
+
+[00:20:22] John Hutchison:  
+Yeah.
+
+[00:20:22] Art Bell:  
+In more ways than one. So the tale told of the Philadelphia Experiment, at least technically, I don't know whether you've ever heard it or not, but what they used really sounded an awful lot like what you're doing.
 
 [00:20:37] John Hutchison:  
 I was highly fascinated by the Philadelphia Experiment. I read some of the books that were published in the early days, and some U.S. scientist in New York, Dr. Guy Obolensky, suggested to me to fine-tune the frequencies I was using, and I got similar results, and which I did do. But unbeknownst to me, was after analysis of the metals and videos and that that these things would show up later on.
@@ -2378,7 +2384,7 @@ Hi there. This is Clark calling from the Cryogenic Center of Canada, Winnipeg.
 Yes, sir.
 
 [01:40:47] Caller 10 (Clark):  
-John, I had emailed you a couple times in the last month. We've had, I guess, a couple correspondents, and I'm very glad to make both of your acquaintances on the air today.
+John, I had emailed you a couple times in the last month. We've had, I guess, a couple correspondence, and I'm very glad to make both of your acquaintances on the air today.
 
 [01:40:59] John Hutchison:  
 Cool.

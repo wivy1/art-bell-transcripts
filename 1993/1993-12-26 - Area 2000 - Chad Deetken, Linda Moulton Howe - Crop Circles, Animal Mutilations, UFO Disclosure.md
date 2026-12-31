@@ -349,7 +349,19 @@ And yet it isn't, is it? It's only affecting the crops. Have there have you dete
 [00:50:06] Chad Deetken:  
 We have never detected any dead animals in any of the formations except for two cases, and these occurred in Saskatchewan, in Canada. Very odd cases.
 
-One that I was involved in, and it was a dead porcupine found in the middle of a crop circle. It was. It was not only dead, but it was completely flat and dehydrated. It had been twisted about twice, and all of its fangs were swirled in the same direction as the swirl of the circle itself.
+One that I was involved in, and it was a dead porcupine found in the middle of a crop circle. It was. It was not only dead, but it was completely flat and dehydrated. It had been squished to about two inches
+
+[00:50:34] Art Bell:  
+Mm-hmm.
+
+[00:50:35] Chad Deetken:  
+In thickness.
+
+[00:50:36] Art Bell:  
+Ooh.
+
+[00:50:36] Chad Deetken:  
+The quills on its back were swirled in the same direction as the swirl of the circle itself.
 
 [00:50:43] Art Bell:  
 Oh, now that is significant.
@@ -745,10 +757,13 @@ Yes, two questions. One for Mr. Bell and one for Mr. Deetken. First, Mr. Bell, y
 Well, was allegedly. No, you go right ahead if you wish.
 
 [01:20:43] Caller 1:  
-I don't know. I was waiting.
+I don't know. I was waiting-
 
 [01:20:45] Art Bell:  
 Oh, I see.
+
+[01:20:46] Caller 1:  
+Bated breath.
 
 [01:20:46] Art Bell:  
 All right. Well, we'll get further into that. It was kind of a side topic from what we're now on. So you had a question, otherwise?
@@ -844,10 +859,10 @@ This was supposedly a crop circle in England.
 All right, Chad. Have you heard anything of that?
 
 [01:26:13] Chad Deetken:  
-Not of that particular one, but it sounds an awful like the one in Germany.
+Not of that particular one, but it sounds an awful like the one in Germany. There w-
 
 [01:26:18] Art Bell:  
-All right, caller, thank you. There was one like that in Germany.
+All right, caller, thank you. There was one like that in Germany?
 
 [01:26:21] Chad Deetken:  
 The famous case in Germany of a complex crop formation. There was many circles joined together by lines, and a fellow went into it. A lot of mystery around this one, but we know the facts.
@@ -1148,10 +1163,10 @@ Vancouver, British Columbia. Area code 604-732-0092.
 Right.
 
 [01:42:23] Caller 8:  
-Okay. And the other thing is that I was in England in '78, around Stonehenge, and traveling around the country, and remember seeing these large indentations in the these very low cut grass fields, and it was almost like looking at a golf course, and seeing these big round circles that had little channels going into other circles, and there was also mounds that were protruding above the ground, that were very strange, and I never got an explanation for those.
+Okay. And the other thing is that I was in England in '78, around Stonehenge, and traveling around the country, and remember seeing these large indentations in the these very low cut grass fields, and it was almost like looking at a golf course, and seeing these big round circles that had little channels going into other circles, and there was also mounds that were protruding above the ground, that were very strange, and I never got an explanation for those, and-
 
 [01:42:51] Chad Deetken:  
-And what year was that?
+What year was that?
 
 [01:42:52] Caller 8:  
 In '77.

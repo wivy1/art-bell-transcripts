@@ -19,7 +19,7 @@ At any rate, let me quickly give you my schedule. I know this much. I'm going to
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:20:18] Art Bell:  
-Once again, here I am. All right, I got a fax from somebody saying KNST made an announcement that they're having some technical difficulties. First day hitches are not unusual. Bear with them. I'm sure they'll get it straightened out. Even though we may not be there yet, or we might just be getting there. Rest assured, we're coming to Tucson. Actually, moving in Tucson to a full timer. That is ten o'clock at night to three o'clock in the morning on KNST 790. It will happen. This is such a wild piece of music, isn't it? You can get it in a few places, but not too many, just yet. Not just yet, but it's coming. Apurimac III. It's Cusco, and it is incredible. Man, I'll tell you, This stuff absolutely gets in your blood. It's return to Native America. Apurimac III, actually, and it completes the trilogy from Cusco. Hey Art, I was just looking at the latest photo of Area 51 on your website, and I noticed something interesting in it. If you've seen this and addressed it on your show, I apologize for not knowing. Anyway, if you look at the right side of the photo, about halfway down, you'll see an object either on the mountainside or flying above the base. It appears to have a rounded top with a flat bottom. If in fact this object is flying above the base, could it be one reason the photo was taken? You know, I do see the object in question. I've got the photo in front of me. And it is one of two things: it is this person imagines, or it is a water tower. And I can't quite make out which, but indeed this factor is correct. There is an object there that appears to be suspended above the others, but I'm not sure enough to say what it is. Interesting. Thank you very much. That photo on the website now of Area 51. All right, we are about to enter the realm of unscreened, open line talk radio. Anything can happen, good or bad. So get ready.
+Once again, here I am. All right, I got a fax from somebody saying KNST made an announcement that they're having some technical difficulties. First day hitches are not unusual. Bear with them. I'm sure they'll get it straightened out. Even though we may not be there yet, or we might just be getting there. Rest assured, we're coming to Tucson. Actually, moving in Tucson to a full timer. That is ten o'clock at night to three o'clock in the morning on KNST 790. It will happen. This is such a wild piece of music, isn't it? You can get it in a few places, but not too many, just yet. Not just yet, but it's coming. Apurimac III. It's Cusco, and it is incredible. Man, I'll tell you, This stuff absolutely gets in your blood. It's return to Native America. Apurimac III, actually, and it completes the trilogy from Cusco. Hey Art, I was just looking at the latest photo of Area 51 on your website, and I noticed something interesting in it. If you've seen this and addressed it on your show, I apologize for not knowing. Anyway, if you look at the right side of the photo, about halfway down, you'll see an object either on the mountainside or flying above the base. It appears to have a rounded top with a flat bottom. If in fact this object is flying above the base, could it be one reason the photo was taken? You know, I do see the object in question. I've got the photo in front of me. And it is one of two things: it is this person imagines, or it is a water tower. And I can't quite make out which, but indeed this faxer is correct. There is an object there that appears to be suspended above the others, but I'm not sure enough to say what it is. Interesting. Thank you very much. That photo on the website now of Area 51. All right, we are about to enter the realm of unscreened, open line talk radio. Anything can happen, good or bad. So get ready.
 
 First, let me talk to you about Valdada. What I'm going to do is take their commercial and kind of throw it away, because it just doesn't impart what really needs to be imparted to you. They sell two things. They sell the best military-grade binoculars that ought to cost at least $1,000. I mean, there is no question about it. These are military-spec binoculars. They are the best optics I have ever seen in my entire life. They have multi-layered, multi-coated, anti-reflex treated lenses, glass manufactured, you know, optics by the Schott company, the world-famous Schott company in Germany. Pearl prism block design, whatever all that means. What it means to me is, as a matter of fact, these binoculars go on every cruise with me. Of course, nitrogen filled so you don't get any fogging. I mean, these are just so spectacular. You will know when you hold them in your hot little palm that you have the best there is. I have never seen optics this good in my whole life, and when I saw them, I called, I chased this company down and got them as a sponsor. I said, you've got to sell these. Now they also have a rifle scope of equal quality, which can be used for hunting or their word tactical. You know, I would imagine that police departments and that sort of thing would be interested in something of this quality. So, I suggest. And by the way, what should be $1,000 begins at $349. 1-800-569-6268. Trust me on this. Trust me on this. Everybody I've shown them to has now and bought them. That's 1-800-569-6268. It's really cool to be able to offer quality. Three, the C. Crane Company. All right, here we go. East of the Rockies, you're on the air. Good morning.
 
@@ -123,7 +123,7 @@ Right. Well, actually, I think they've won some sort of court battle, and then i
 Well, we very well may have a 30-year run. I'm speaking. We as one of the volunteers. Anyway, Judge Claudia Wilken said that when she had made it, she would hand it down, and we are still waiting.
 
 [00:28:27] Art Bell:  
-Okay, so it's still. That's what I said. It'll said. It'll be legally hung up forever, and even if she hands it down, you know there's going to be they'll figure out another way to come at you. You know they will. I mean it's going to be a war forever.
+Okay, so it's still. That's what I said. It'll be legally hung up forever, and even if she hands it down, you know there's going to be they'll figure out another way to come at you. You know they will. I mean it's going to be a war forever.
 
 [00:28:43] Caller 2 (Paul):  
 Oh, certainly. For instance, the city of Berkeley has told the people at the station that we need a use permit to operate a radio station in Berkeley.
@@ -233,14 +233,26 @@ Yes.
 [00:31:59] Caller 2 (Paul):  
 Which all turned out to be a bunch of bull.
 
-[00:32:03] Art Bell:  
+[00:32:02] Art Bell:  
 How do you know?
 
 [00:32:04] Caller 2 (Paul):  
-Because it was revealed that there was no companion object. There is no question that it was a doctored up image.
+Because it was revealed that there was no companion object.
+
+[00:32:07] Art Bell:  
+There is no question about-
+
+[00:32:08] Caller 2 (Paul):  
+And that it was a doctored up image.
 
 [00:32:11] Art Bell:  
-Yeah, I proved that. I proved that. But thank you very much. Listen on the air. How do you know where those people are right now? Those 39 who took their lives. How do you know where they are? The answer is you don't. If you read their suicide note, it clearly stated in it that whether or not Comet Hale-Bopp had a companion was irrelevant, and I'm surely not suggesting to you that what they did was a good, proper thing. But you know, I'm pretty much of a libertarian. I have very strong feelings against suicide. Very strong. But that's my personal conviction, and I would not endeavor through law or any other means. That on you, so I'm not so sure that I know where they are. Are you? And while we're on the subject, I have been contacted. Let's see, how can I put this to you in a general sense? I have been contacted, as you know, I never had a thing to do with the Heaven's Gate people. The first I knew of those people is the day that the news began these suicides. But there are more Heaven's Gate people out there than you are aware of. I have been contacted by a representative of some of those Heaven's Gate people that remain out there. I will be talking to these people in the next few days, and we may do an interview. I thought I'd sort of let that one slip. No guarantees. It's not a done deal. We're going to do a pre-interview and see what happens. But these are people you don't know about. As a matter of fact, people I didn't know about until just recently. We'll see. East of the Rockies, you're on the air. Hi.
+Yeah, I proved that. I proved that.
+
+[00:32:13] Caller 2 (Paul):  
+Okay.
+
+[00:32:13] Art Bell:  
+But thank you very much. Listen on the air. How do you know where those people are right now? Those 39 who took their lives. How do you know where they are? The answer is you don't. If you read their suicide note, it clearly stated in it that whether or not Comet Hale-Bopp had a companion was irrelevant, and I'm surely not suggesting to you that what they did was a good, proper thing. But you know, I'm pretty much of a libertarian. I have very strong feelings against suicide. Very strong. But that's my personal conviction, and I would not endeavor through law or any other means. That on you, so I'm not so sure that I know where they are. Are you? And while we're on the subject, I have been contacted. Let's see, how can I put this to you in a general sense? I have been contacted, as you know, I never had a thing to do with the Heaven's Gate people. The first I knew of those people is the day that the news began these suicides. But there are more Heaven's Gate people out there than you are aware of. I have been contacted by a representative of some of those Heaven's Gate people that remain out there. I will be talking to these people in the next few days, and we may do an interview. I thought I'd sort of let that one slip. No guarantees. It's not a done deal. We're going to do a pre-interview and see what happens. But these are people you don't know about. As a matter of fact, people I didn't know about until just recently. We'll see. East of the Rockies, you're on the air. Hi.
 
 [00:34:32] Caller 3:  
 Good morning, Art.
@@ -273,10 +285,10 @@ Endlessly. There was a big.
 I mean, you were basically almost blamed for that, and I thought that was pretty bad. I mean, you know, I don't think you're responsible for that.
 
 [00:35:04] Art Bell:  
-Well, the press always needs somebody. They need to peg everything. And as far as the press was concerned, the angle on Heaven's Gate was the supposed UFO that was behind it. And once they heard that, they came after me. Once they read the suicide note, they went away. So you know they tried. I mean, the press always tries to do that. The national press-they want to put the blame somewhere, make a story.
+Well, the press always needs somebody. They need to peg everything. And as far as the press was concerned, the angle on Heaven's Gate was the supposed UFO that was behind it. And once they heard that, they came after me. Once they read the suicide note, they went away. So you know they tried. I mean, the press always tries to do that. The national press-they want to put the blame somewhere.
 
-[00:35:27] Caller 3:  
-May I ask you, how long have you been interested in UFOs per se? How long have you had an interest in that?
+[00:35:25] Caller 3:  
+Make a story. May I ask you, how long have you been interested in UFOs per se? How long have you had an interest in that?
 
 [00:35:36] Art Bell:  
 Well, I had a mild interest about four and a half, five years ago, when I saw one close up and for real. And then I be I began to get an intense interest in anybody who has a very, very close sighting like that. Who does not become very interested is brain dead.

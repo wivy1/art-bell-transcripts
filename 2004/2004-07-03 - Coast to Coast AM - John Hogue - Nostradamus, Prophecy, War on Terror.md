@@ -1312,7 +1312,13 @@ But it also was a massive example of the human brain coming back on the ethics o
 Yeah, but the singularity was the goal of winning the war.
 
 [02:06:52] John Hogue:  
-Yes, but the reason being that people perceived an evil of that reptilian brain that was about to take the world down. And even people in the Soviet Union who had no love for Joseph Stalin, who was the Hitler that got away. You know, a lot of people, if Hitler hadn't invaded Russia, they all came together because they saw Hitler as a as something that had to be stopped. And they may have had the hope that because of the freedoms that happened in those few years, that Stalin relinquished a lot of his controls, let religion come back, let a lot of things come back to fight the Great Patriotic War. They of course had their hopes dashed, and Stalin put the screws on again afterwards. But there was a feeling even in such countries like that of we call it the reptilian brain, the forces of evil. One could call it the forces of reaction. People responded and rose up to it, and out of it also came attempts to try to find a way to sort out our problems for better or worse. The attempt of the United Nations. I hear a lot of people in your audience going groaning, crazy. Whether it worked or not, the point was that is a an attempt of the human brain to rise above the reactive territorial animal brain to make a better world. And I'll say this to all your groaners out there, whether you like it or not. Just like Smiths didn't like the coming of automobiles, which ended all the horse industries of the previous century, the future is global. The future, sooner or later, has to be sorted out by a global government, better or worse.
+Yes, but the reason being that people perceived an evil of that reptilian brain that was about to take the world down. And even people in the Soviet Union who had no love for Joseph Stalin, who was the Hitler that got away. You know, a lot of people, if Hitler hadn't invaded Russia, they all came together because they saw Hitler as a as something that had to be stopped. And they may have had the hope that because of the freedoms that happened in those few years, that Stalin relinquished a lot of his controls, let religion come back, let a lot of things come back to fight the Great Patriotic War. They of course had their hopes dashed, and Stalin put the screws on again afterwards. But there was a feeling even in such countries like that of we call it the reptilian brain, the forces of evil. One could call it the forces of reaction. People responded and rose up to it, and out of it also came attempts to try to find a way to sort out our problems for better or worse. The attempt of the United Nations. I hear a lot of people in your audience going groaning, crazy. Whether it worked or not, the point was that is a an attempt of the human brain to rise above the reactive territorial animal brain to make a better world. And I'll say this to all you groaners out there, whether you like it or not. Just like Smiths didn't like the coming of automobiles, which ended all the horse industries-
+
+[02:08:25] Art Bell:  
+Yeah.
+
+[02:08:25] John Hogue:  
+Of the previous century, the future is global. The future, sooner or later, has to be sorted out by a global government, better or worse.
 
 [02:08:34] Art Bell:  
 Now you got a bad one. You got a lot worse than groans out of that one.
@@ -1321,7 +1327,13 @@ Now you got a bad one. You got a lot worse than groans out of that one.
 I know.
 
 [02:08:37] Art Bell:  
-All right, people. Hold on, hold on. We're at the top of the hour. We'll come back. When we do, we'll start taking phone calls, and you'll get a lot more than groans. I guarantee. Everything's going to have to be dealt with at a world scale. By what? A world government? I think that would be the conclusion.
+All right.
+
+[02:08:38] John Hogue:  
+People-
+
+[02:08:39] Art Bell:  
+Hold on, hold on. We're at the top of the hour. We'll come back. When we do, we'll start taking phone calls, and you'll get a lot more than groans. I guarantee. Everything's going to have to be dealt with at a world scale. By what? A world government? I think that would be the conclusion.
 
 [02:10:26] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1657,7 +1669,13 @@ Well, myth, of course, has no trouble promulgating itself, but you're saying tha
 Well, he did it by creating this unique cryptic language, that is a wonderful device. That whether one makes a career out of making Nostradamus look like a charlatan, or makes a career out of trying to understand that he might not have been a charlatan, but using a charlatan's device at times, that is being obscure and indirect, is actually in the book goes through the whole evolution of how he did this to create the situation that 500 years after his birth, you and I are speaking to millions of people across the world about him, and whether we are saying he's full of it, or whether we are believers, blind believers, or blind debunkers of Nostradamus. One thing he created through this language was that we're talking about our future. Every generation since his books have been published in 1555 have been discussing and debating where we're going from here.
 
 [02:36:19] Art Bell:  
-Again, with the war for a second, John. This is pretty critical stuff. Even right after 9/11, and certainly now, the administration, our administration, is trying its doggonest to foster the view that we're certainly not at war with Islam. We've said it again and again and again and again and again and again. We're not. But you know, the question is whether before this is all over we are going to essentially be at war with Islam.
+Again, with the war for a second, John. This is pretty critical stuff. Even right after 9/11, and certainly now, the administration, our administration, is trying its doggonest to foster the view that we're certainly not at war with Islam. We've said it again and again and again and again and again and again. We're not.
+
+[02:36:43] John Hogue:  
+Hmm.
+
+[02:36:43] Art Bell:  
+But you know, the question is whether before this is all over we are going to essentially be at war with Islam.
 
 [02:36:51] John Hogue:  
 Sorry to say it, but it is a war between two cultures. It is a war between two points of view. It is not only a war over resources, but it will evolve into a war between two religious ideas.

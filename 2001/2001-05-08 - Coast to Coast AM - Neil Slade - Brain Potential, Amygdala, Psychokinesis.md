@@ -476,16 +476,22 @@ Well, I've actually had that acupuncture done myself.
 You have?
 
 [00:54:35] Neil Slade:  
-Yes, and it causes absolutely no discomfort.
+Yes, and it causes absolutely no discomfort or pain.
 
 [00:54:38] Art Bell:  
-I thought it was a wire. I'm going to sit here and I'm going to watch it again. Oh my God!
+I thought it was a wire. I'm going to sit here and I'm going to watch it again. Oh my God! There it goes.
 
 [00:54:43] Neil Slade:  
-Yes, and you can see him twisted into his skull.
+Yes, and you can see him twist it into his skull there.
 
-[00:54:45] Art Bell:  
-Oh, you're right. I'm watching it right now. Twist, twist. Oh, oh no! Hey, give me an eye infection any day.
+[00:54:44] Art Bell:  
+Ah! Oh, you're right. I'm watching it right now. Twist, twist. Oh, oh no! Hey,
+
+[00:54:50] Neil Slade:  
+Then- and then what-
+
+[00:54:50] Art Bell:  
+Give me an eye infection any day.
 
 [00:54:53] Neil Slade:  
 Yeah. So this needle-it looks like it's in back of the eyeball and in the region of the amygdala.
@@ -1535,7 +1541,7 @@ Or another way of picturing this would be those adjustable nozzles that you put 
 Oh, yes.
 
 [01:56:41] Neil Slade:  
-Right, and you kind of make it loose, and it covers a very wide area. Now, most of the time, most of us, this is how we're using our mind, brain energy. Okay. We have one little sprinkler head hole, and it's going over here, and that's the brain energy that we use to wash our car, then we've got another little hole that's pointing over here to Monday night football, and then we've got another little hole that's pointed over to doing our video computer game, and so our brain force mind energy is scattered in a hundred a thousand different directions all at once. We flit from activity to activity, and what we get is we get a sort of a gentle force that's accomplishing all the things that we accomplish in our life. But let's say we were to slowly eliminate those holes one by one, or tape up or plug up the holes. What happens to that gentle force? It's kind of like when you turn the nozzle on that hose, you know, turn the end of the nozzle thing, and you bring the spray, the gentle spray, so it's focusing on a more narrow and narrow and narrower beam. And suddenly, what was a gentle spray that was covering the whole lawn is now become a very powerful single beam of water energy that will reach across the street, or that we can wash the windows 30 feet away from, or we can move, you know, rocks out of the garden with this very powerful force. What we've done is we've taken all these multitude of forces and we've narrowed it down to a single beam. In the same way that a transformer steps up a current by eliminating the scatter and focusing on one thing, we get a much more powerful force. And this is what the process of focusing the mind, either through a meditation or an abstract imagery exercise, does. You remove all of these scattered thoughts and you bring it to one thought.
+Right, and you kind of make it loose, and it covers a very wide area. Now, most of the time, most of us, this is how we're using our mind, brain energy. Okay. We have one little sprinkler head hole, and it's going over here, and that's the brain energy that we use to wash our car, then we've got another little hole that's pointing over here to Monday night football, and then we've got another little hole that's pointed over to doing our video computer game, and so our brain force mind energy is scattered in a hundred a thousand different directions all at once. We flit from activity to activity, and what we get is we get a sort of a gentle force that's accomplishing all the things that we accomplish in our life. But let's say we were to slowly eliminate those holes one by one, or tape up or plug up the holes. What happens to that gentle force? It's kind of like when you turn the nozzle on that hose, you know, turn the end of the nose thing, and you bring the spray, the gentle spray, so it's focusing on a more narrow and narrow and narrower beam. And suddenly, what was a gentle spray that was covering the whole lawn is now become a very powerful single beam of water energy that will reach across the street, or that we can wash the windows 30 feet away from, or we can move, you know, rocks out of the garden with this very powerful force. What we've done is we've taken all these multitude of forces and we've narrowed it down to a single beam. In the same way that a transformer steps up a current by eliminating the scatter and focusing on one thing, we get a much more powerful force. And this is what the process of focusing the mind, either through a meditation or an abstract imagery exercise, does. You remove all of these scattered thoughts and you bring it to one thought.
 
 [01:59:14] Art Bell:  
 Focus.
@@ -1568,7 +1574,13 @@ Sounds like that. It kind of sounds like a bunch of crap.
 Well, no, it's actually something that's been practiced in China for centuries.
 
 [02:00:59] Art Bell:  
-I know. To I mean, to the average American, it's all baloney. I mean, the placement of things affects everything.
+I know. To- I mean, to the average American, it sounds like baloney.
+
+[02:01:02] Neil Slade:  
+Oh, sure.
+
+[02:01:03] Art Bell:  
+I mean, the placement of things affects everything.
 
 [02:01:07] Neil Slade:  
 Well, I'll give you a good example, and I think most people could relate to this. Do you ever walk into your house when it was when things were just thrown all over the place, and things were scattered, and you didn't know where anything was, and you have got clothes that are thrown on the floor?
@@ -2768,10 +2780,16 @@ Yeah, how you doing, Art?
 I'm doing all right. Where are you?
 
 [03:10:02] Caller 15:  
-I am in Wichita. Listen at 1330.
+I am in Wichita, listening to 1330.
 
 [03:10:06] Art Bell:  
-On a cell phone. On a cell phone, right?
+On a cell phone.
+
+[03:10:07] Caller 15:  
+KFH.
+
+[03:10:07] Art Bell:  
+On a cell phone, right?
 
 [03:10:08] Caller 15:  
 Yeah, I'm driving my truck.

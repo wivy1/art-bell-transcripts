@@ -381,10 +381,7 @@ Gone.
 And- not there. She's disappeared. So then they stop at the toll plaza, which is on either side of the bridge, and they tell what happened to them. And the toll plaza people have had so many people stop and tell them about this that they're pretty blasé about it. And they say yes, yes, we'll tell the highway patrol and and go on and about their business. In fact, one of the toll pl the lady that is the manager of the north toll plaza on the Sunshine Skyway Bridge has actually seen the ghost herself, and she's a pretty plausible witness.
 
 [00:23:07] Art Bell:  
-Uh-huh.
-
-[00:23:09] Art Bell:  
-What history is there of this young lady? I mean, do we know that she was killed at that location, or that a blonde was killed, or anything at all?
+Uh-huh. What history is there of this young lady? I mean, do we know that she was killed at that location, or that a blonde was killed, or anything at all?
 
 [00:23:20] Bill Miller:  
 One psychic has said that they feel that it's a woman who rode her moped to the top of the bridge and jumped.
@@ -405,10 +402,16 @@ Let me tell you real quick about the ghost of the romantic trout fisherman. This
 Yes.
 
 [00:26:29] Bill Miller:  
-And and women report going out to the park and they're out there fishing, and they report seeing a very handsome man in his late 30s or early 40s, and he's wading along the flats, casting his lure out, trout fishing. And and he gets closer to them, and he's kind of smiling at them and kind of flirting and winking, but he doesn't speak. And and when they when he seems to get closer, you know, they kind of move down the shore, trying to get a little closer, hoping maybe he'll speak to them and they can get something going. And as they get closer, he disappears, and and the women have gone to the bait shop and and talked about this and mentioned it to the bait shop clerk, and the bait shop clerk says, "Oh, you saw Dalton, the ghost of the romantic trout fisherman, and he's only seen by women,
+And and women report going out to the park and they're out there fishing, and they report seeing a very handsome man in his late 30s or early 40s, and he's wading along the flats, casting his lure out, trout fishing. And and he gets closer to them, and he's kind of smiling at them and kind of flirting and winking, but he doesn't speak. And and when they when he seems to get closer, you know, they kind of move down the shore, trying to get a little closer, hoping maybe he'll speak to them and they can get something going. And as they get closer, he disappears, and and the women have gone to the bait shop and and talked about this and mentioned it to the bait shop clerk, and the bait shop clerk says, "Oh, you saw Dalton, the ghost of the romantic trout fisherman, and he's only seen by women."
 
 [00:27:16] Art Bell:  
-Only by women." All right, we did a show once, an entire program, on spontaneous human combustion. Right, it is a very strange topic, Captain. As a matter of fact, I've got some photographs of one doctor, for example, who burned up. They're very gory up on my website, and all that you see is this spot. He was in the bathroom, doing his thing at the moment that he burned, and all that's left is his leg, and the charred remains of a very incredibly intense fire that occurred locally. Didn't even set the house on fire. Charred it. In fact, burned right through the floor, but didn't set any of the rest of the house on fire. But burned him up completely, with the exception of one leg. Pretty horrible, but it's a real photograph. And I understand there was a combustion incident in the Tampa Triangle, wasn't there?
+Only by women. All right, we did a show once, an entire program, on spontaneous human combustion.
+
+[00:27:25] Bill Miller:  
+Right.
+
+[00:27:26] Art Bell:  
+It is a very strange topic, Captain. As a matter of fact, I've got some photographs of one doctor, for example, who burned up. They're very gory up on my website, and all that you see is this spot. He was in the bathroom, doing his thing at the moment that he burned, and all that's left is his leg, and the charred remains of a very incredibly intense fire that occurred locally. Didn't even set the house on fire. Charred it. In fact, burned right through the floor, but didn't set any of the rest of the house on fire. But burned him up completely, with the exception of one leg. Pretty horrible, but it's a real photograph. And I understand there was a combustion incident in the Tampa Triangle, wasn't there?
 
 [00:28:15] Bill Miller:  
 That's right. Perhaps one of the most studied scientifically instances of spontaneous human combustion did occur right here in St. Petersburg, Florida, in the heart of the Tampa Triangle. It was the case of Mary Hardy Reeser. And you know what you're saying is right. It just takes incredible heat to consume a body. Funeral directors say that to cremate a human body, it takes temperatures of at least 2,500 to 3,000 degrees Fahrenheit for several hours.
@@ -611,13 +614,19 @@ Yep,
 We can't keep them. They sell out, and then they're so sold out that we about every six months we get a shipment. They go.
 
 [00:40:17] Bill Miller:  
-Just top of the line. They're great. They're great units. Real quick, real quick. Remember, we were talking about Mary Hardy Reeser. Yes, lady, spontaneously human combusted.
+Just top of the line. They're great. They're great units. Real quick, real quick. Remember, we were talking about Mary Hardy Reeser?
+
+[00:40:24] Art Bell:  
+Yes, of course.
+
+[00:40:24] Bill Miller:  
+The lady who spontaneously human combusted.
 
 [00:40:26] Art Bell:  
 Yes.
 
 [00:40:27] Bill Miller:  
-Well, her spirit came back. Her son, who was the doctor, reported that family members would encounter her her ghost in their home, and they smelled the distinctive odor of her odor of her perfume, and it was particularly found powerful in the guest room, which was entirely furnished with her furniture from her home in Pennsylvania. The researcher dog, Riggs, refused to enter the guest room where the mother's furniture was kept. Doctor Reeser said that after they sold the furniture, the spirit left with the furniture, and he said it wasn't the house that was haunted; it was Mother Reeser's furniture. Maybe she just loved it too much. Doctor Reeser said, and that's from a medical doctor who has encountered his mother's ghost. That was kind of fun.
+Well, her spirit came back. Her son, who was the doctor, reported that family members would encounter her her ghost in their home, and they smelled the distinctive odor of her odor of her perfume, and it was particularly found powerful in the guest room, which was entirely furnished with her furniture from her home in Pennsylvania. The Reesers’ dog, Riggs, refused to enter the guest room where the mother's furniture was kept. Doctor Reeser said that after they sold the furniture, the spirit left with the furniture, and he said it wasn't the house that was haunted; it was Mother Reeser's furniture. Maybe she just loved it too much. Doctor Reeser said, and that's from a medical doctor who has encountered his mother's ghost. That was kind of fun.
 
 [00:41:20] Art Bell:  
 Yeah, you know, how do you take all this in? I mean, how do you absorb it? When I absorb it, it puts me in a very strange state, as I think I've already described to you, because I'm so concerned about what might come after. How do you assimilate all this information? I mean, you hear about all these things, you write about all these things. What does it do to you?
@@ -806,10 +815,16 @@ Very ancient and probably very polluted with all kinds of things, human remains.
 Well, listen. One of the first compartments he goes into, he opens the door, watertight door, into the engine room, and as he shines his light around the engine room, he starts to see the corpses of the German sailors. But there's something odd about them. They're tanned. And he looks a little closer, and he can't understand how these guys could be under the water for 25, 20 years.
 
 [00:51:18] Art Bell:  
-Wait, wait, wait, wait, wait. First of all, a, you said there was an atmosphere in there. Second of all, there shouldn't have been anything but bones. Oh
+Wait, wait, wait, wait, wait. First of all, a, you said there was an atmosphere in there.
+
+[00:51:24] Bill Miller:  
+Right.
+
+[00:51:24] Art Bell:  
+Second of all, there shouldn't have been anything but bones.
 
 [00:51:26] Bill Miller:  
-No,
+Oh no.
 
 [00:51:27] Art Bell:  
 Much less tanned. Tanned?
@@ -1120,10 +1135,7 @@ Well, when you look at Florida, Gulf Breeze is up in the curve as you head towar
 Maybe there's something just generally weird about Florida and the water adjacent to it. Who knows? East of the Rockies, you're on the air with Captain Bill Miller. Hi.
 
 [01:06:00] Caller 7 (Dave):  
-Hi, Art. I'm Dave, St. Petersburg, Florida.
-
-[01:06:04] Art Bell:  
-Yes, you've got us all.
+Hi, Art. I'm Dave, St. Petersburg, Florida. Yes, you've got us all listening.
 
 [01:06:06] Art Bell:  
 Hi, Dave.
@@ -1216,11 +1228,12 @@ Penalty, yes. Well, he had that part of it right anyway. All right, thank you ve
 800-929-7447. 800-929-7447.
 
 [01:11:15] Art Bell:  
-All right, stay right where you are. We'll be right back to you to get a cop.
+All right, stay right where you are. We'll be right back to you. To get a cop-
 
-[01:11:21] Art Bell:  
-Done tonight.
+[01:11:21] Caller 9 (Jim):  
+Doing tonight?
 
+[01:11:23] Art Bell:  
 All right, sir, where are you?
 
 [01:11:24] Caller 9 (Jim):  
@@ -1299,7 +1312,13 @@ In Nebraska.
 Oh, okay.
 
 [01:14:31] Caller 10 (Brad):  
-Yeah, here in the Big Plains. I had a theory on the on a spontaneous human combustion. You were saying that since the body was 98 water, water is made up of hydrogen and oxygen. If you did have a substantial heat source, you might be able to break those down, and I believe hydrogen would be a real real goodie fuel source.
+Yeah, here in the Big Plains. I had a theory on the on a spontaneous human combustion.
+
+[01:14:38] Art Bell:  
+Yeah.
+
+[01:14:38] Caller 10 (Brad):  
+You were saying that since the body was 98 percent water, water is made up of hydrogen and oxygen. If you did have a substantial heat source, you might be able to break those down, and I believe hydrogen would be a real real goodie fuel source.
 
 [01:14:53] Art Bell:  
 Okay, fine. But where do you get that kind of ignition temperature?
@@ -1341,10 +1360,16 @@ At my farm. Ah, my dad, I've got a great bunch of ghost stories for you. But I w
 Aha.
 
 [01:16:11] Caller 11:  
-Area 51 or whatever that.
+Area 51 or whatever that building is.
 
 [01:16:13] Art Bell:  
-No, Area 51 is here in the desert. But oh, the building. Wright-Patterson is indeed a very unusual area.
+No, Area 51 is here in the desert, but Wright-
+
+[01:16:16] Caller 11:  
+Oh, the buildings.
+
+[01:16:17] Art Bell:  
+Wright-Patterson is indeed a very unusual area.
 
 [01:16:22] Caller 11:  
 Okay. Well, my dad was-he was kind of high up in Secret Service, so I can't say a whole lot. But he's retired and moved to West Virginia. And I had the privilege to live in West Virginia for three years with Dad and Mom in a remote area.

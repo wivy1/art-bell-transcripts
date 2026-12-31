@@ -321,7 +321,13 @@ Listen, I'm on your side. I'm a button pusher. I'm just sort of thinking ahead h
 Oh, it's and that's very, very possible, but that's always so. I mean, you have to remember there was a time before radio and television.
 
 [00:50:22] Art Bell:  
-No, not before radio. Wait for it. I said no, not before radio.
+No, not before radio.
+
+[00:50:23] Ronald L. Mallett:  
+And - Hmm? Beg your pardon?
+
+[00:50:26] Art Bell:  
+I said no, not before radio.
 
 [00:50:29] Ronald L. Mallett:  
 Oh, right. And the thing is, is that it already has unintended consequences. I mean, you know, this is part of the way in which when we try to control nature, that this is part of what you know happens. And but it doesn't mean that we stop exploring. In fact -

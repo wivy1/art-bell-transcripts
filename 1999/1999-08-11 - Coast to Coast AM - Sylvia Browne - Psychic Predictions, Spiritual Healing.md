@@ -116,10 +116,16 @@ Have you tried since?
 I've tried and tried, and I keep seeing nothing but just blank.
 
 [00:10:30] Art Bell:  
-Oh my God! By 2100, have you tried? Are you able to actually calibrate it by century, or can you get right down to years?
+Oh my God! By 2100.
+
+[00:10:33] Sylvia Browne:  
+Mm-hmm.
+
+[00:10:34] Art Bell:  
+Have you tried? Are you able to actually calibrate it by century, or can you get right down to years, or-
 
 [00:10:41] Sylvia Browne:  
-Or uh huh, I've been able to pretty much pinpoint you know years, whether it's you know 1999 to 2001 or 2045. I'm pretty close within that. And the only thing that I can tell you is that my spirit guide, who doesn't always help me with predictions, in a lot of cases, and it's been validated, notarized, and whatever else we had to do, is that so many of these things that she told me very much like what you- The Quickening told me 20, 30 years ago, and I went, oh haha, sure. What a stupid thing that is, you know. And then it all came about. So once you keep validating what is being said, then after a while you start picking up your ears and saying, wait a minute, there's something to this.
+Uh-huh, I've been able to pretty much pinpoint you know years, whether it's you know 1999 to 2001 or 2045. I'm pretty close within that. And the only thing that I can tell you is that my spirit guide, who doesn't always help me with predictions, in a lot of cases, and it's been validated, notarized, and whatever else we had to do, is that so many of these things that she told me very much like what you- The Quickening told me 20, 30 years ago, and I went, oh haha, sure. What a stupid thing that is, you know. And then it all came about. So once you keep validating what is being said, then after a while you start picking up your ears and saying, wait a minute, there's something to this.
 
 [00:11:40] Art Bell:  
 Are you happy with your gift? Are you glad that you have your gift?
@@ -1655,7 +1661,19 @@ But not something you really want to do to excess.
 No, I don't believe in it honestly myself. I mean, I believe that it exists.
 
 [01:57:41] Art Bell:  
-Oh, it happens. It happened to me once, and it so surprised me. It shocked me, and it was instantaneous. It so shocked me that I popped right. I went right back into my body. But-
+Oh, it happens. It happened to me once, and it so surprised me.
+
+[01:57:47] Sylvia Browne:  
+Mm-hmm.
+
+[01:57:47] Art Bell:  
+It shocked me, and it was instantaneous. It so shocked me that I popped right. I went right back into my body.
+
+[01:57:53] Sylvia Browne:  
+Mm-hmm.
+
+[01:57:54] Art Bell:  
+But-
 
 [01:57:54] Sylvia Browne:  
 I did not. I wasn't thrilled about it. I did it once during a tantric yoga situation, and I was like you. I popped out, and I said, "Well, I don't like anything where I feel out of control." And for that moment, I really felt out of control, and I thought-
@@ -1880,10 +1898,10 @@ I don't know of any period in time. I know that there was a convent in France ap
 Indeed. All right. East of the Rockies, you're on the air with Sylvia Browne. Good morning.
 
 [02:09:11] Caller 16:  
-Hey, how you doing, Art? You would not believe how incredibly impossible it is to get through to you.
+Hey, how you doing, Art? You would not believe how incredibly impossible it is to get through to you. But-
 
 [02:09:15] Art Bell:  
-And yet, and yet,
+And yet, and yet, you-
 
 [02:09:18] Caller 16:  
 And yet, I did.
@@ -2044,8 +2062,8 @@ In my years of being sensitive, I find it comes to me, and yet there seems to be
 [02:16:47] Sylvia Browne:  
 Well, I think that's a primordial fear that maybe came, you know, out of a lot of dogma. But I think it's sort of, you know, I've always said let God and let go. I think the fear also comes from the fear of being wrong, you know, because the stupid ego gets in the way. But if you just open your mouth and say, "God, hit it," you know, I mean, it really comes so much easier. It takes practice to have that kind of courage, but once you do it enough, it's like a muscle that begins to respond. You know, it just comes.
 
-[02:17:19] Art Bell:  
-All right, east of the Rockies. You're on the air, Sylvia Browne. Good morning. Hello.
+[02:17:18] Art Bell:  
+Hmm. All right, east of the Rockies. You're on the air with Sylvia Browne. Good morning. Hello.
 
 [02:17:25] Caller 20 (Keith):  
 Hi, this is Keith calling in Ohio.

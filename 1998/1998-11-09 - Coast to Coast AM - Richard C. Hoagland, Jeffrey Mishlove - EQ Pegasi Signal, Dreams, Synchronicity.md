@@ -474,7 +474,13 @@ And the candles and music.
 Your portrait hanging in the halls of NASA.
 
 [00:25:32] Richard C. Hoagland:  
-With candles around it, stuffed candles, and all right.
+With candles around it, stuffed candles-
+
+[00:25:33] Art Bell:  
+Yes.
+
+[00:25:34] Richard C. Hoagland:  
+And all right.
 
 [00:25:34] Art Bell:  
 Yes.
@@ -1372,7 +1378,7 @@ I hope so.
 Where does your research go from here?
 
 [01:31:12] Jeffrey Mishlove:  
-Well, I took Owens' training myself. At the end, after the Challenger disaster, when I decided I had to study him more carefully, and it was right before his death in 1986, a year before he died, I decided to take his training program, he had been training many people, and one of the things that he asked me when I first took the training is why I wanted to do it. What did I hope to get out of it? And I told him my-
+Well, I took Owens' training myself. At the end, after the Challenger disaster, when I decided I had to study him more carefully, and it was right before his death in 1986, a year before he died, I decided to take his training program, he had been training many people, and one of the things that he asked me when I first took the training is why I wanted to do it. What did I hope to get out of it? And I told him my goal-
 
 [01:31:42] Art Bell:  
 That's a good question, actually.
@@ -2032,7 +2038,7 @@ Yeah, hi. This is John in Houston.
 Hi, John.
 
 [02:16:46] Caller 11 (John):  
-Yeah, hi. My subject I'd like to talk about. We had a lot of experience in this area, and it's gotten a lot of bad hype over the years as the good old Ouija board.
+Yeah, hi. My subject I'd like to talk about (we had a lot of experience in this area, and it's gotten a lot of bad hype over the years) is the good old Ouija board.
 
 [02:16:54] Art Bell:  
 Oh yes.
@@ -2601,8 +2607,8 @@ No, but on Curtis Sliwa's show, you're mentioned the whole time because he's ver
 [02:49:36] Art Bell:  
 Oh, he's not- go away, Tommy.
 
-[02:49:39] Caller 19 (Mark):  
-One second, Art. Art, you got such a good program. You got a great time. You're gaining affiliates every day. All he wants is his one hour. Leave him with his one hour.
+[02:49:38] Caller 19 (Mark):  
+You got- one second, Art. Art, you got such a good program. You got a great time. You're gaining affiliates every day. All he wants is his one hour. Leave him with his one hour.
 
 [02:49:46] Art Bell:  
 I wouldn't take away his hour.

@@ -5,7 +5,7 @@
 **Topics:** SARS, Programmable Matter  
 
 [00:00:30] Art Bell:  
-From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon, whatever may be the case, wherever you are around the world. Howdy, folks. I'm Art Bell, and I'd like to thank George Noory and Premiere Radio for this opportunity to pop back in the seat for a night. It's going to be kind of strange. I wonder if I could still do it. It's great to be here, actually. And I'm going to answer a few questions that I know almost everybody is probably asking, and so in that way, I hope to avoid the questions on the air. Let's review. I'll tell you what. Let's review what's going on in the world first. It's never any good. Scott Peterson arrested, as you know by now. I'm sure Friday, and the death of his wife Laci, who was eight months pregnant when she vanished on Christmas Eve, that arrest coming as authorities confirm, the two bodies that washed ashore this week were in fact Laci and her baby. He may face, with options, the death penalty for this, if convicted. The Iraqis exercise their new freedoms and jockeyed for power in what's the new era, I guess, in Iraq on Friday and marched to Baghdad. And they're getting used to freedom very quickly, aren't they? Demonstrating for the quick withdrawal of us, as in U.S. That's incredible. They're already demonstrating for us to leave.
+From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon, whatever may be the case, wherever you are around the world. Howdy, folks. I'm Art Bell, and I'd like to thank George Noory and Premiere Radio for this opportunity to pop back in the seat for a night. It's going to be kind of strange. I wonder if I could still do it. It's great to be here, actually. And I'm going to answer a few questions that I know almost everybody is probably asking, and so in that way, I hope to avoid the questions on the air. Let's review. I'll tell you what. Let's review what's going on in the world first. It's never any good. Scott Peterson arrested, as you know by now, I'm sure, Friday in the death of his wife Laci, who was eight months pregnant when she vanished on Christmas Eve, that arrest coming as authorities confirm, the two bodies that washed ashore this week were in fact Laci and her baby. He may face, with options, the death penalty for this, if convicted. The Iraqis exercise their new freedoms and jockeyed for power in what's the new era, I guess, in Iraq on Friday and marched to Baghdad. And they're getting used to freedom very quickly, aren't they? Demonstrating for the quick withdrawal of us, as in U.S. That's incredible. They're already demonstrating for us to leave.
 
 [00:02:09] Art Bell:  
 An Iraqi nerve agent has turned himself in. A top scientist involved in the country's development of a sophisticated nerve agent. In fact, has turned himself in to American authorities, and I'm sure we'll have many, many, many questions for him about the weapons of mass destruction. Speaking of which, North Korea shook up the world today. Plans for U.S.-North Korean talks in China on Pyongyang's nuclear weapons program were thrown into uncertainty Friday after the communist state appeared to announce steps that could yield, say, six to eight more atomic bombs. Now that's interesting. In the case of North Korea, there is no question at all about whether or not they have weapons of mass destruction, only how many. The oil well fires in Iraq are now out. In fact, we now say, we now predict that Iraq's southern oil fields might be producing 1.1 million barrels a day within seven weeks. But of course, it's not about oil.
@@ -330,10 +330,10 @@ Right, and those are all light elements, and so the plastic feels light when you
 However, the atoms in my telephone and the atoms in the lead they act roughly the same way. In other words, they have the center, they have the revolving cloud, same to that degree.
 
 [00:51:22] Wil McCarthy:  
-Yes, absolutely. And in fact, other than the mass, the main differences that you see between plastic and lead have to do only with the pattern of electrons inside them. So, in other words, if you could shift the pattern, if you could move the electrons around in a block of lead, you could, in potential, in principle, make it look more like plastic,
+Yes, absolutely. And in fact, other than the mass, the main differences that you see between plastic and lead have to do only with the pattern of electrons inside them. So, in other words, if you could shift the pattern, if you could move the electrons around in a block of lead, you could, in potential, in principle, make it look more like plastic.
 
 [00:51:47] Art Bell:  
-And and way more like plastic.
+And weigh more like plastic?
 
 [00:51:49] Wil McCarthy:  
 No, you couldn't change the mass of it, not unless you remove particles from the nucleus, and that involves large amounts of energy. You do that in nuclear reactors, not on your desk.
@@ -612,10 +612,10 @@ You know when you've kept your own books that no one has gone in and changed the
 That's right.
 
 [01:10:57] Wil McCarthy:  
-And I think that we're going to find that programmable matter has a very similar dark side. That.
+And I think that we're going to find that programmable matter has a very similar dark side. That there-
 
 [01:11:04] Art Bell:  
-How what would the imagine it for me as a sci-fi writer? That shouldn't be hard. Imagine a scenario of a downside with regard to the hacking of matter.
+How- what would the- imagine it for me as a sci-fi writer. That shouldn't be hard. Imagine a scenario of a downside with regard to the hacking of matter.
 
 [01:11:15] Wil McCarthy:  
 Well, when we build things in our everyday world out of programmable matter rather than out of conventional matter,
@@ -642,7 +642,13 @@ Yeah,
 And you could reach in. You could make things invisible. You could put bugs in walls, just make them appear. You could collapse buildings. You could, my God, well, that's actually a fairly serious downside to the technology. It's a godlike power, but it's not always going to be a godlike person using it.
 
 [01:12:25] Wil McCarthy:  
-Well, that's true, and you'll need to defend yourself against those kinds of intrusions in the same way that you defend your computer today. I mean, most computers that operate on the internet have a firewall. Right. They have antivirus software.
+Well, that's true, and you'll need to defend yourself against those kinds of intrusions in the same way that you defend your computer today. I mean, most computers that operate on the internet have a firewall.
+
+[01:12:36] Art Bell:  
+Right.
+
+[01:12:37] Wil McCarthy:  
+They have antivirus software.
 
 [01:12:39] Art Bell:  
 You bet.
@@ -1510,7 +1516,10 @@ A careful statement.
 [02:11:37] Wil McCarthy:  
 For example, there are physicists who will tell you that if you could travel all the way around the universe, if you could make sort of a giant loop around the universe and come back to the point where you started, that depending on the exact shape of the universe, you might come back to a time before you left.
 
-[02:11:56] Wil McCarthy:  
+[02:11:57] Art Bell:  
+Hmm.
+
+[02:11:57] Wil McCarthy:  
 So I don't think that it's prohibited per se, by the laws of physics. But I do think that in terms of practicality, you talked about being a Type Zero civilization, or a Type One, or a Type Two, Type Three civilization. I think that the energies involved, the distances involved, you know, it's a very, very difficult engineering problem, which I don't think that we will be solving anytime soon. Maybe when we're Q.
 
 [02:12:27] Art Bell:  
@@ -1525,8 +1534,11 @@ Have you contemplated time travel at any? I would imagine most science fiction w
 [02:12:41] Wil McCarthy:  
 Yeah, there's been a lot of time travel science fiction. I personally haven't written any. I'm not opposed to the idea, but I generally try to restrict myself first of all to stories that could actually happen.
 
-[02:12:56] Wil McCarthy:  
-Huh. So I'd have to come up with a mechanism for the time travel to work, and I haven't thought of one yet that I find sufficiently interesting and plausible. But also, there's already been so much written about time travel that I haven't really focused on that. I try to break fresh ground when I can.
+[02:12:56] Art Bell:  
+Uh-huh.
+
+[02:12:57] Wil McCarthy:  
+So I'd have to come up with a mechanism for the time travel to work, and I haven't thought of one yet that I find sufficiently interesting and plausible. But also, there's already been so much written about time travel that I haven't really focused on that. I try to break fresh ground when I can.
 
 [02:13:17] Art Bell:  
 All right. Well, I'm going to give you a chance to break some fresh ground because I've got people who want to talk to you.
@@ -1601,13 +1613,22 @@ Or else it's oops, goodbye, Seattle.
 Right. So yeah, you want to avoid those dangers if you're careful at the start, it's not very difficult to avoid them. But it is difficult to overcome that skepticism factor. It's difficult to convince Congress that this is the year that we want to build giant solar power satellites. I think they're always going to say, well, maybe in 20 or 30 years we'll do that, but not this year.
 
 [02:16:52] Art Bell:  
-This year, it's not about oil. Wildcard line, you're on the air with Wil McCarthy. Hello.
+This year, it's not about oil.
 
-[02:16:57] Caller 2 (Karen):  
-Hi, Wil. Some of your-
+[02:16:54] Wil McCarthy:  
+Right.
 
-[02:17:00] Caller 2 (Karen):  
-This is Karen from Iowa, listening on WMT. Your houses that you're talking about how manipulate sunlight and things that sounds really neat. I had a challenge 25 years ago to design a house 50 years in the future, in a college term paper type, and I really soul searched on this and I designed a house that was two stories, was three foot concrete, had four windows in the house, but yet there was a window in every room because the windows were on each corner. On the top of the house was a greenhouse and solar panels on the sides and a windmill to hook up your car.
+[02:16:55] Art Bell:  
+Wildcard line, you're on the air with Wil McCarthy. Hello.
+
+[02:16:58] Caller 2 (Karen):  
+Hi, Wil. Some of your- this is Karen from Iowa.
+
+[02:17:02] Art Bell:  
+Karen.
+
+[02:17:03] Caller 2 (Karen):  
+Listening on WMT. Your houses that you're talking about how manipulate sunlight and things that sounds really neat. I had a challenge 25 years ago to design a house 50 years in the future, in a college term paper type, and I really soul searched on this and I designed a house that was two stories, was three foot concrete, had four windows in the house, but yet there was a window in every room because the windows were on each corner. On the top of the house was a greenhouse and solar panels on the sides and a windmill to hook up your car.
 
 [02:17:48] Art Bell:  
 A little biodome.
@@ -2021,10 +2042,10 @@ It's very interesting. He talks about the relation between quantum mechanics and
 Well, how do you see it as applying to what he's talking about?
 
 [02:42:47] Caller 7:  
-Well, the
+Well, the-
 
 [02:42:48] Art Bell:  
-Manipulation of matter.
+The manipulation of matter.
 
 [02:42:49] Caller 7:  
 Well, the way that the particles react-they've kind of correlated between human behavior, synchronicity that they describe as a meaningful coincidence. And it's, you really have to read the book. I mean, it's very interesting. It's called *Synchronicity*, and George talks a lot about that. He well, he doesn't believe in coincidences, but a synchronicity being explained as a meaningful coincidence. I also had a

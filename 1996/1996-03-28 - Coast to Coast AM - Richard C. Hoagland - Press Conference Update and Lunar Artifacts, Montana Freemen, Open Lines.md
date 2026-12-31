@@ -833,7 +833,13 @@ Wow. If I am not able to get to the website, how do I how can I obtain a picture
 The next best thing, I guess, thank you, would be to subscribe to our newsletter. We're going to be getting them in there. I realize there are many people who don't have computers. The only other thing I can think to do as a way of getting all this out there is to put them in the newsletter and publish them, and hope that they are then published by others. So, naturally, anybody wanting to publish what we put in the newsletter needs to come to us and secure our permission to do so. But we have been very liberal with that, and will continue to be because the object is to get them out there. So, if you want a copy of our newsletter, ongoing every month, we do more and more and more. It's in there. Subscribe. The number is 1-800-917-4278. 1-800-917-4278. West of the Rockies, you're on the air. Hi.
 
 [01:10:09] Caller 5:  
-Yes. Hello. Hello. I went to Idaho for a while, and while I was there, I had a girlfriend, who her manager lived in Billings.
+Yes. Hello.
+
+[01:10:11] Art Bell:  
+Hello.
+
+[01:10:12] Caller 5:  
+I went to Idaho for a while, and while I was there, I had a girlfriend, who her manager lived in Billings.
 
 [01:10:22] Art Bell:  
 Why did she have a manager?
@@ -1435,10 +1441,7 @@ On such a charge. I mean, that's-
 Well, that- you can be booked if you allow yourself, but you don't have to be. That is your constitutional right.
 
 [01:38:16] Art Bell (recording):  
-Yeah. Another thing you got to volunteer for.
-
-[01:38:18] Art Bell (recording):  
-All right, thank you very much for the call. What a bunch of tripe!
+Yeah. Another thing you got to volunteer for. All right, thank you very much for the call. What a bunch of tripe!
 
 [01:38:30] Art Bell:  
 All right, there. Yes, now that I listen to it, it reminds me how much tripe it was. You can be volunteered to be booked. They're going to book you on a charge. You don't have to be booked. Only if you volunteer to be booked, do you have to be booked. Gee, maybe that's true in China. Economic survival-it's becoming more difficult every single year. So, how do those of us without college degrees learn to become financially independent. Take charge of our own lives. The answer is simple: the commodities market. And I know that for a lot of people, commodities is a dirty word because the press has made it so. Ken Roberts, though, is a man who makes it a good word. He's nationally renowned, internationally renowned, as being very ethical, very moral, and he doesn't tell you what to invest in. He teaches you how to invest yourself. It's not a get-rich-quick scheme. I've spoken with all sorts of people now who have been through his proven method. It is a simple, step-by-step learning process. You learn how to invest. You do it on paper. You don't risk a penny. Then, when you're ready, you begin using real money. So listen to me closely. This man is making you a real offer here. It is a free money kit. It'll tell you how he does what he does, and how you can do it. And all of this will not cost you a penny. In fact, it might make you a lot of money. So go at least this far. Get the information on what this is. Take a good look and decide for yourself. It's a good offer from a very reputable company. Call one eight hundred gold K R C. That's one eight hundred gold G O L D K R C. One eight hundred gold, as in that which glitters, and then K R C, as in Ken Roberts Company. They'll send you a free money kit. The rest is up to you. West of the Rockies, you're on the air. Would have been on the air. First-time caller line, you're on the air. Good morning.
@@ -1780,10 +1783,16 @@ Okay.
 However, if you were at NBC and they did that, what would you do?
 
 [01:54:22] Art Bell:  
-What would I do if I was at NBC? If somebody pulled a shotgun out, if somebody pulled a shotgun out on me, no, no, listen to me.
+What would I do if I was at NBC? If somebody pulled a shotgun out, if somebody pulled a shotgun out on me-
 
 [01:54:29] Caller 11 (Richard):  
-You didn't. This is you do this. You get part of an answer and you jump on it. I said, you're back in New York. You hear this happen to your guys out there. You're going to sit on it. You're going to let it happen, or you're going to take some action right then.
+No, no, no, listen to me. You didn't. This is- you do this. You get part of an answer and you jump on it. I said, you're back in New York. You hear this happen to your guys out there.
+
+[01:54:37] Art Bell:  
+Yes.
+
+[01:54:37] Caller 11 (Richard):  
+You're going to sit on it? You're going to let it happen, or you're going to take some action right then.
 
 [01:54:40] Art Bell:  
 Like what?
@@ -2298,7 +2307,13 @@ And the gore is almost unbearable. It's unbearable, but almost plays second fidd
 Absolutely does.
 
 [02:33:17] Caller 19:  
-And the ending is. I'm just going to say the ending really surprised me.
+And the ending is-
+
+[02:33:18] Art Bell:  
+No! Ah-ah-ah-ah-ah-ah-ah!
+
+[02:33:20] Caller 19:  
+I'm just going to say the ending really surprised me.
 
 [02:33:22] Art Bell:  
 Yes, well that's why you can say because

@@ -724,9 +724,7 @@ And he really started getting nervous. And well, he put his foot on the pedal an
 Sure.
 
 [00:54:43] Caller 6 (Erin):  
-And he looked in the mirror, and it wasn't any. As a matter of fact, it was getting closer to him.
-
-It was getting closer to his car.
+And he looked in the mirror, and it wasn't any. As a matter of fact, it was getting closer to him. Now, this is- it was getting closer to his car.
 
 [00:54:51] Art Bell:  
 Really.
@@ -1231,7 +1229,13 @@ That's right. This story happened to me. I would say it was '91, '92. I don't re
 Guam.
 
 [01:27:41] Caller 12:  
-And I was at a friend's house, and he was on his way out of the door. I'd just shown up, and he's like, "Well, hey, look, I'm going to a rosary, which is really common up there. It's very, very Catholic, and it's kind of like the remembrance of the of their loved ones that have passed away."
+And I was at a friend's house, and he was on his way out of the door. I'd just shown up, and he's like, "Well, hey, look, I'm going to a rosary," which is really common up there. It's very, very Catholic, and it's-
+
+[01:27:53] Art Bell:  
+Sure.
+
+[01:27:54] Caller 12:  
+It's kind of like the remembrance of their loved ones that have passed away.
 
 [01:28:00] Art Bell:  
 Sure.
@@ -1550,7 +1554,7 @@ I fell through the ground.
 Through the ground. In other words, you...
 
 [01:45:47] Caller 15 (Linda):  
-Dug a hole which I assumed was a grave.
+Into a hole which I assumed was a grave.
 
 [01:45:49] Art Bell:  
 Grave, yeah, right.
@@ -2389,7 +2393,13 @@ I understand.
 That every time I look in her eyes, there's somebody I- I've known for years in there. It, but I don't know. I just thought I'd tell you about that one because it's my favorite.
 
 [02:25:21] Art Bell:  
-I appreciate it, sir, and I appreciate your call. Thank you. I, of course I know what you mean. And to look into your daughter's eyes and to see him. Well, that is one way we live on, isn't it?
+I appreciate it, sir.
+
+[02:25:23] Caller 22 (Cameron):  
+Thank-
+
+[02:25:23] Art Bell:  
+And I appreciate your call. Thank you. I, of course I know what you mean. And to look into your daughter's eyes and to see him. Well, that is one way we live on, isn't it?
 
 On the first-time caller line, you're on the air.
 
@@ -2652,15 +2662,25 @@ No, I can understand. Well,
 That reminds me of that fireplace story.
 
 [02:32:54] Art Bell:  
-Yeah, the same type of thing.
+Yeah, it is.
 
+[02:32:55] Caller 25:  
+The same type of thing.
+
+[02:32:56] Art Bell:  
 It's kind of like that, isn't it? It's energy. It's energy from someplace else. It's a projection, or it's a time slip, or who knows what it is.
 
 [02:33:08] Caller 25:  
 Right.
 
 [02:33:09] Art Bell:  
-But. But it's something.
+But-
+
+[02:33:09] Caller 25:  
+And I-
+
+[02:33:09] Art Bell:  
+But it's something.
 
 [02:33:11] Caller 25:  
 And, Art, I wrote you a note. Oh, must have been a year ago when you first started fooling around with the Ouija board.

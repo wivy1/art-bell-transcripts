@@ -488,10 +488,16 @@ Yeah, that'd do it.
 So people were very shocked at this.
 
 [00:54:52] Art Bell:  
-What do you know? What in fact the target was? Is that well,
+What- do you know what, in fact, the target was? Is that-
 
 [00:54:56] Russell Targ:  
-The target was this facility at Semipalatinsk in the Soviet Union, and they wanted to know what was going on there. So the thing that we were told is what they always say is, well, you described very accurately what you were, what we already knew was there. You're looking at the right place. Can you tell me about what they're building inside that building, which nobody in the Western world knows?
+Well, the target was this facility at Semipalatinsk in the Soviet Union,
+
+[00:55:00] Art Bell:  
+Huh.
+
+[00:55:01] Russell Targ:  
+And they wanted to know what was going on there. So the thing that we were told is what they always say is, well, you described very accurately what you were, what we already knew was there. You're looking at the right place. Can you tell me about what they're building inside that building, which nobody in the Western world knows?
 
 [00:55:21] Art Bell:  
 Yes.
@@ -704,7 +710,7 @@ In the course of remote viewing, is there anywhere, Russell, or anything that oc
 Now, I would say the fact of a creator is not part of either remote viewing or my personal ontology. I think that we can experience the divine as participating in the love that's in the universe and the love that allows us to experience oneness with the universe and peace with the universe and a feeling of spaciousness and what the Buddhists call timeless awareness, so you become in contact with a universe filled with consciousness. But to say that there is a person who is a creator, is does not come out of that.
 
 [01:23:30] Art Bell:  
-Okay, that's.
+Mm-hmm. Okay. That's-
 
 [01:23:32] Russell Targ:  
 There's no separation. That is it's that we think it is not the case that there is a powerful God up there and a puny you down here, and you're struggling to get from down here to up there. That kind of dualistic approach creates suffering, and I think is an error. The divine that we want to communicate with is who we are. We are one with that divine, and that experience is available to anyone who learns to quiet his mind.
@@ -755,10 +761,16 @@ I expected an interesting opinion from you, but not a fact.
 In fact, Douglas Dean published a book called Executive ESP, talking about how it is that executives use their psychic ability in their work, and they can enhance their decision making by whatever ESP comes their way. By the way, I'd like to give out my website because people are beginning to send me emails as I chat with you. My website is `www.espresearch.com`.
 
 [01:33:05] Art Bell:  
-And what is at www dot? It is dot right. Yeah. `espresearch.com`.
+And what is at www dot- it is dot, right?
+
+[01:33:09] Russell Targ:  
+Yeah.
+
+[01:33:09] Art Bell:  
+`espresearch.com`. What is there?
 
 [01:33:12] Russell Targ:  
-There is a number of the papers that I've published describing the data for psychic research and how it works. I have a description of my new book, Limitless Mind, where I talk about stories that I've never told before. Someday, sometime tonight, we should talk about the search for Patricia Hearst that we were involved with.
+What there is a number of the papers that I've published describing the data for psychic research and how it works. I have a description of my new book, Limitless Mind, where I talk about stories that I've never told before. Someday, sometime tonight, we should talk about the search for Patricia Hearst that we were involved with.
 
 [01:33:34] Art Bell:  
 All right.
@@ -794,10 +806,16 @@ For example, if the executive is waiting for all the answers before he makes a d
 Well, I've got all that. What I guess I'm asking is what's the difference between those who are unconsciously using this power, or this ability, and those who are not subconsciously using it or using it incorrectly.
 
 [01:35:31] Russell Targ:  
-The ones who are not using it are overcome with what we would call conditioned awareness, which is a source of suffering in addition to a source of diminishing your ESP. When your awareness is conditioned, everything you experience is governed and colored by your previous training, your previous experiences, the meaning you assign to things, what you learned in Sunday school, the past betrayals, injuries that you've experienced, so that everything you look at is colored by all of your past experience. The remote viewer is able to quiet his or her mind and experience the essence of the thing, without memory or imagination or naming it. Ingo Swann was the one who told us about the problems of what he called analytical overlay, where you must learn to quiet your mind and describe directly what you're experiencing, without the coloration and the naming that you want to do. For example, if I hold something up in my hand here, and you say, "I know what it is. It's a Swiss Army knife, or it's a stapling machine." I would always tell the remote viewer, "No, no, don't name it. I'm holding something very unusual here. If you can just describe what you're experiencing without naming it, then you have a chance of doing it." So the skill that people learn is to deal directly with their mental images without assigning a name or an attribution, or coloring it with a memory or something from their imagination. All right, they have to learn to separate the psychic signal from the mental noise.
+The ones who are not using it are overcome with what we would call conditioned awareness, which is a source of suffering in addition to a source of diminishing your ESP. When your awareness is conditioned, everything you experience is governed and colored by your previous training, your previous experiences, the meaning you assign to things, what you learned in Sunday school, the past betrayals, injuries that you've experienced, so that everything you look at is colored by all of your past experience. The remote viewer is able to quiet his or her mind and experience the essence of the thing, without memory or imagination or naming it. Ingo Swann was the one who told us about the problems of what he called analytical overlay, where you must learn to quiet your mind and describe directly what you're experiencing, without the coloration and the naming that you want to do. For example, if I hold something up in my hand here, and you say, "I know what it is. It's a Swiss Army knife, or it's a stapling machine." I would always tell the remote viewer, "No, no, don't name it. I'm holding something very unusual here. If you can just describe what you're experiencing without naming it, then you have a chance of doing it." So the skill that people learn is to deal directly with their mental images without assigning a name or an attribution, or coloring it with a memory or something from their imagination.
+
+[01:37:16] Art Bell:  
+All right.
+
+[01:37:16] Russell Targ:  
+So learning- they have to learn to separate the psychic signal from the mental noise.
 
 [01:37:21] Art Bell:  
-All right. Here's one for you.
+All right. Here's one for you, Russell.
 
 [01:37:23] Russell Targ:  
 And that can be taught.
@@ -821,10 +839,10 @@ Well, certainly going to sleep is a quieting of the conscious mind. No question 
 Yes.
 
 [01:38:57] Art Bell:  
-A quieting of the conscious mind. So, perhaps then you know without the clatter and the clutter of the conscious input, even if it's directed at a specific problem, suddenly the rest of your mind goes to work on it, or is quieted to the point that it receives the answer from this great library that seems to be out there. I don't know. I it's.
+A quieting of the conscious mind. So, perhaps then you know without the clatter and the clutter of the conscious input, even if it's directed at a specific problem, suddenly the rest of your mind goes to work on it, or is quieted to the point that it receives the answer from this great library that seems to be out there. I don't know. I- it's- All right, let-
 
 [01:39:21] Russell Targ:  
-I think the answer. I think the library is out there, and I've been since I left SRI. I've been traveling all over the world teaching people to do remote viewing, and the consequences of that is that I've seen startlingly good remote viewing from all sorts of people who had never done it before and are just blown away by their ability to do it.
+I think the answer- I think the library is out there, and I've been since I left SRI. I've been traveling all over the world teaching people to do remote viewing, and the consequences of that is that I've seen startlingly good remote viewing from all sorts of people who had never done it before and are just blown away by their ability to do it.
 
 [01:39:46] Art Bell:  
 All right, let us talk about the Patty Hearst case. And I had no idea that remote viewers were involved in any way in that. But what was done, and how?
@@ -878,7 +896,7 @@ They didn't train me this in graduate school at Columbia.
 Yes.
 
 [01:44:26] Russell Targ:  
-So he, of course, did not find them there, and I gave them back as automatic, and we went back to Berkeley. But that was a memorable moment in the search for Patty Hearst.
+So he, of course, did not find them there, and I gave him back his automatic, and we went back to Berkeley. But that was a memorable moment in the search for Patty Hearst.
 
 [01:44:36] Art Bell:  
 Yes, I'll bet.
@@ -1418,7 +1436,7 @@ Right. All right. Let me go ahead and carry on for you. He obviously wants enhan
 I can tell you easier from the point of view of a remote viewer.
 
 [02:39:14] Art Bell:  
-And I was going to be second.
+And I was- that was going to be second.
 
 [02:39:16] Russell Targ:  
 That is, it would be very, from a physics point of view, it would be very hard to tell whether somebody is shipping in 2 kilograms of plutonium in a lead-lined box using ordinary radiation detectors. On the other hand, a experienced remote viewer who's hired to scan cargo containers could just scan the cargo containers on the dock, and say I'd have a look at that one. That one looks like it has a problem. He may not know that it's a radiation source, but we've done experiments like that where we had said which of 10 filing cabinets contains the simulated bar, or in this case, was a revolver, or which box contains the-

@@ -258,7 +258,13 @@ All right, I do a program on that kind of thing, Michael. It's called Dreamland,
 [00:23:28] Michael H. Brown:  
 Well, not all of it. I mean, for instance, you take the near-death experiences that you just alluded to, without relating to any one researcher. I think there are some cases that are extremely interesting and very valid and very uplifting and very true.
 
-We have to be careful, Art. I mean, I I know I know parapsychology inside out. I mean, I was to Mind Science Foundation. I interviewed J. B. Rhine, who coined the expression ESP. You know, I mean, I used to investigate scientific experiments with this stuff and wrote a book about it. And I understand that a lot of it is valid, but a lot of it can get into occultism, and that degenerates very quickly into New Age and witchcraft and all of these other things that you have to be very careful about.
+We have to be careful, Art. I mean, I I know I know parapsychology inside out. I mean, I was to Mind Science Foundation. I interviewed J. B. Rhine, who coined the expression ESP. You know, I mean, I used to investigate scientific experiments with this stuff and wrote a book about it. And I understand that a lot of it is valid, but a lot of it can get into occultism.
+
+[00:24:13] Art Bell:  
+Oh, yes.
+
+[00:24:13] Michael H. Brown:  
+And that degenerates very quickly into New Age and witchcraft and all of these other things that you have to be very careful about.
 
 [00:24:21] Art Bell:  
 Here's a very good- we'll get to that. A very good question for you. If I were to ask you, what is the best evidence that there really, really is a God? What would you say?
@@ -512,7 +518,7 @@ Maybe.
 [00:49:40] Michael H. Brown:  
 Something- something from another dimension as opposed to another planet.
 
-And we have to once again, we have to be careful of the dark side. We're told in the Bible that Satan will send lying wonders in the air. Wonders in the air, we're warned about biblically as well as through some of these Marian prophecies. And we look - I think that there was one study that indicates as many as 8 million Americans are claiming sometime in their lives to have been abducted by UFOs.
+And we have to once again, we have to be careful of the dark side. We're told in the Bible that Satan will send lying wonders in the air. Wonders in the air, we're warned about biblically as well as through some of these Marian prophecies. And we look - I think that there was one study that indicates as many as 8 million Americans are claiming sometime in their lives to have been abducted by UFOnauts.
 
 [00:50:15] Art Bell:  
 That's right. That's right.
@@ -783,7 +789,19 @@ I don't know. I still would feel a little more comfortable, I guess, with the li
 Well, and then there's one other aspect that we haven't touched on yet with the near-death experiences. And they're not told, Michael. They're rarely told, but there are people who have near-death experiences that don't involve the light. They don't involve a good experience. In fact, just the opposite. They involve something very frightening, Michael.
 
 [01:11:58] Michael H. Brown:  
-That's right, that's right. And what do they see? They, when they have these experiences in that tunnel, instead of seeing an angel of light, they see demonic faces and beast-like claws heading towards them, and they usually come back and change their lives. Matter of fact, there's- I just read a book that's out now about a woman who had an experience that seemed like very close to hell. So there are positive and negative experiences after life, just like there are during life.
+That's right, that's right. And what do they see? They, when they have these experiences in that tunnel, instead of seeing an angel of light, they see demonic faces and beast-like claws heading towards them, and they-
+
+[01:12:13] Art Bell:  
+Mm-hmm.
+
+[01:12:13] Michael H. Brown:  
+Usually come back and change their lives.
+
+[01:12:15] Art Bell:  
+Yes.
+
+[01:12:15] Michael H. Brown:  
+Matter of fact, there's- I just read a book that's out now about a woman who had an experience that seemed like very close to hell. So there are positive and negative experiences after life, just like there are during life.
 
 [01:12:28] Art Bell:  
 Isn't that a little like the experience you had with that dream?
@@ -828,10 +846,16 @@ Of Gabriel.
 Gabriel, yes.
 
 [01:13:46] Caller 3:  
-Yes, that's it. What exactly is that? Can you explain what that is and the significance here of what that meant by, say, the hitchhiker?
+Yes, that's it. What exactly is that? Can you explain what that is and the significance here of what that meant by, say, the-
+
+[01:13:55] Art Bell:  
+We abs-
+
+[01:13:55] Caller 3:  
+The hitchhiker, and what-
 
 [01:13:56] Art Bell:  
-Yes, we we absolutely will, sir. Listen on the air. Michael, there is a movie I've seen that I've recommended to people because it was such a shocker. Have you ever seen a movie called The Rapture?
+Yes, we absolutely will, sir. Listen on the air. Michael, there is a movie I've seen that I've recommended to people because it was such a shocker. Have you ever seen a movie called The Rapture?
 
 [01:14:08] Michael H. Brown:  
 I have not.

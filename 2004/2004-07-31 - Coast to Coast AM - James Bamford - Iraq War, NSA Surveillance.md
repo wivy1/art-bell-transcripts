@@ -623,7 +623,13 @@ Well, when I was in the army, I'll tell you, I was in the Big Red One, and we we
 Yes.
 
 [00:37:43] Caller 9:  
-And we were supposed to just kind of go over there and get blown up. But anyway, when the Berlin Wall came down, that kind of became a moot point, and it became so moot that the army actually did a little exchange program, and they.
+And we were supposed to just kind of go over there and get blown up. But anyway, when the Berlin Wall came down, that kind of became a moot point.
+
+[00:37:52] Art Bell:  
+Mm.
+
+[00:37:53] Caller 9:  
+And it became so moot that the army actually did a little exchange program, and they sen-
 
 [00:37:57] Art Bell:  
 No, I know a lot of the Big Red One was certainly exchanged to Iraq in the first war. They.
@@ -647,10 +653,10 @@ Well, yeah, and he told us that there was no way that they had the gasoline or t
 Well, there was a vast overestimation of Russian or Soviet capabilities, sir. But on the other hand, they really did have all those nuclear weapons, and still do.
 
 [00:39:18] Caller 9:  
-Oh, they have
+Oh, they have that.
 
 [00:39:18] Art Bell:  
-Perched atop ICBMs, multiple reentry things that could destroy America's stem to stern. So
+Perched atop ICBMs, multiple reentry things that could destroy America stem to stern. So
 
 [00:39:26] Caller 9:  
 That's very scary, right?
@@ -752,10 +758,10 @@ Is this? I thought this was a kind of an ongoing thing anyway. That we had this 
 Well, we do. We do have it now. The difference is in 1978, they passed a new law called the FISA Act, the Foreign Intelligence Surveillance Act, where they sort of codified what NSA can do and what it can't do.
 
 [00:50:05] Art Bell:  
-And that was a period of time when they can't or shouldn't.
+And that was a period of time when they can't or shouldn't, or-
 
 [00:50:09] James Bamford:  
-Well, now there's a. It says what they can do and what they can't do, and they can eavesdrop on certain domestic U.S. communications, and they can't eavesdrop on others. Before 1975, NSA believed that it was its activities were illegal. In other words, they didn't have to comply with the regular U.S. law, which is kind of amazing.
+Well, now there's a. It says what they can do and what they can't do, and they can eavesdrop on certain domestic U.S. communications, and they can't eavesdrop on others. Before 1975, NSA believed that it was its activities were a-legal. In other words, they didn't have to comply with the regular U.S. law, which is kind of amazing.
 
 [00:50:30] Art Bell:  
 Well, there may be other areas in which they don't have to comply with regular U.S. law. Have you ever been concerned for your life?
@@ -977,7 +983,13 @@ Well, it's absolutely true. Was I was amazed to find that out. I was actually sh
 Again, do you have any motive for that? I mean, you would think the exact opposite. So why did they send them home, or is that?
 
 [01:17:19] James Bamford:  
-Well, they were afraid of being the next target on the list. So both NSA, well, CIA sent their people home, and they kept a skeleton crew of core employees, but everybody else was sent home. And at NSA, it was the same thing. They completely evacuated the buildings, sent most people home. They kept, I think, a core group of people that they put in some of the lower buildings. And even the next day, they didn't have people come in the next day. So it was amazing to me that the first response of the intelligence community was to evacuate.
+Well, they were afraid of being the next-
+
+[01:17:23] Art Bell:  
+Targets?
+
+[01:17:24] James Bamford:  
+Target on the list. So both NSA, well, CIA sent their people home, and they kept a skeleton crew of core employees, but everybody else was sent home. And at NSA, it was the same thing. They completely evacuated the buildings, sent most people home. They kept, I think, a core group of people that they put in some of the lower buildings. And even the next day, they didn't have people come in the next day. So it was amazing to me that the first response of the intelligence community was to evacuate.
 
 [01:18:01] Art Bell:  
 There was recent news, which we also talked about in the first hour, of a plan. I'm sure you've heard about it. One in which would the U.S. elections would be called off or postponed should a terrorist attack occur? Have you heard about that?
@@ -1622,7 +1634,7 @@ Well. Technically, they're not allowed to. They weren't allowed to reveal anythi
 Okay. Very quickly, west of the Rockies, you're on the air with James Bamford. Hi.
 
 [02:28:03] Caller 13 (Joe):  
-Hey, how you doing there, Mr. Brown? This is Joe. I'm calling you from the mean streets of East Los Angeles.
+Hey, how you doing there, Mr. Art Bell? This is Joe. I'm calling you from the mean streets of East Los Angeles, and-
 
 [02:28:09] Art Bell:  
 Okay, Joe.
@@ -1805,13 +1817,31 @@ Okay, my other issue, if I might, my other issue: what the heck is wrong with th
 Oh yes, but the fact that a threat is made on their lives, or even a plan is made to kill them, is not a reason for nations to go to war. It just isn't, sir. I don't see how you could make that into a reason to go to war.
 
 [02:44:32] James Bamford:  
-Not only that, after that plan was revealed, that's when President Clinton launched a number of cruise missiles attacking Baghdad for a number of days. So there was a retaliation for that.
+Not only that, after that plan was revealed, that's when President Clinton launched a number of cruise missiles-
+
+[02:44:40] Art Bell:  
+That's right.
+
+[02:44:40] James Bamford:  
+Attacking Baghdad-
+
+[02:44:41] Art Bell:  
+That's right.
+
+[02:44:42] James Bamford:  
+For a number of days. So there was a retaliation for that.
 
 [02:44:45] Art Bell:  
 Yeah, but not full-scale war.
 
 [02:44:47] James Bamford:  
-No, right, exactly. What shouldn't have been.
+No, right, exactly.
+
+[02:44:49] Art Bell:  
+Uh, wha-
+
+[02:44:49] James Bamford:  
+Which it shouldn't have been.
 
 [02:44:49] Art Bell:  
 West of the Rockies, you're on the air with James Bamford. Hello.

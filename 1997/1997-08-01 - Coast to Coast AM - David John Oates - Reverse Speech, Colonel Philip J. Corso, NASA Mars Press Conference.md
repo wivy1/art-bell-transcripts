@@ -68,7 +68,19 @@ Not quite two.
 But certainly over a year, and hundreds of reversals have been played over the airways. It's been a long time.
 
 [00:07:56] Art Bell:  
-I personally have become convinced it's real, and there's no, there's simply no question any longer in my mind. Now, the audience is at various stages of belief because a lot of them are fairly new to the concept, and when they first hear about it, they react as I did, and they, "Oh, what a bunch of crap!" You know, this is-we're just hearing what we're being told here. Or there are various responses people will have, and the questions are always the same. You know, do you get it in a foreign language? Right, this sort of thing, that sort of thing. So, reverse speech one oh one for the newbies out there. Please try as best you can to tell them what it is.
+I personally have become convinced it's real, and there's no, there's simply no question any longer in my mind. Now, the audience is at various stages of belief because a lot of them are fairly new to the concept, and when they first hear about it, they react as I did, and they, "Oh, what a bunch of crap!" You know, this is-we're just hearing what we're being told here. Or there are various responses people will have, and the questions are always the same. You know, do you get it in a foreign language?
+
+[00:08:28] David John Oates:  
+Right.
+
+[00:08:29] Art Bell:  
+This sort of thing, that sort of thing. So-
+
+[00:08:30] David John Oates:  
+Yeah.
+
+[00:08:31] Art Bell:  
+Reverse speech one oh one for the newbies out there. Please try as best you can to tell them what it is.
 
 [00:08:38] David John Oates:  
 Well, I try to explain it as simply as I can, and I my theory is that this is another form of human communication. As the human brain puts together the sounds of speech, it puts them together in such a fashion that two messages are communicated simultaneously. The first is forwards, and the second is in reverse. Now these don't happen continuously, as some people think. That's actually it's actually occurring once every 10, 15 seconds. Depends on the emotional state of the conversation. As very short and quick phrases embedded amongst the backwards run gibberish, they occur. You know, they are normally four or five words in length. They have direct contextual relationship to the forward dialogue. In other words, they will usually, not always, but usually relate directly to what's being spoken forwards. I maintain it is the way the brain constructs the speech sound.
@@ -889,10 +901,10 @@ When your students graduate, David, what use do most of them generally go and ma
 Okay. Well, I've got two analysts in San Diego now who have set up, who have set themselves up in full-time practice in therapy, which is the majority of my work. They're doing exceptionally well. I've got another one of my students who's actually gone over to Germany to start reverse speech over there, and she's lecturing and doing seminars and workshops, doing amazingly well. I've got one of my-
 
 [00:57:26] Art Bell:  
-So in other words, let me stop you. Most of this is done and used for therapy, for bringing things out that help people deal with their own problems.
+So in other words, let me stop you. Most of this is done and used for therapy, for bringing things out that help people deal with their own problems. Yes?
 
-[00:57:35] David John Oates:  
-Yes, that is correct. It's well, it's used in therapy is just monumental. I mean, in one half an hour session, you can get right to the source and cause of any person's problem. Also cases, you really can as a diagnostic tool alone, without getting into the change side. But diagnostically, it is stunningly accurate, probably too accurate for some people.
+[00:57:36] David John Oates:  
+That is correct. It- well, its use in therapy is just monumental. I mean, in one half an hour session, you can get right to the source and cause of any person's problem. Also cases, you really can as a diagnostic tool alone, without getting into the change side. But diagnostically, it is stunningly accurate, probably too accurate for some people.
 
 [00:58:00] Art Bell:  
 All right. Have you had this? Is a natural question. Psychiatrists, people who do therapy of varying kinds.
@@ -2143,7 +2155,13 @@ Even I, even I can grasp the metaphoric significance of that.
 Oh, absolutely! It when I heard that one, it flipped me out.
 
 [02:17:32] Art Bell:  
-David, I have a few faxed questions that I consider to be good ones. Can I ask?
+David, I have a few faxed questions-
+
+[02:17:36] David John Oates:  
+Yeah.
+
+[02:17:36] Art Bell:  
+That I consider to be good ones. Can I ask?
 
 [02:17:38] David John Oates:  
 Oh, sure. Let's go for it.
@@ -2254,13 +2272,13 @@ Sorry, you
 Wait wait. You are going to explain to us what you thought the significance of that was.
 
 [02:21:59] David John Oates:  
-Oh yeah, I actually think there's a second mission going on, doing something else. The alpha is a either a name for a vehicle or a metaphor for maybe the first one that landed or something. Why are they shaking the loose dirt? I'm not too sure. But the next reversal says with our seeds in it, which I found very significant. With our seeds in it. With our seeds in it. I don't know what it means. Okay,
+Oh yeah, I actually think there's a second mission going on, doing something else. The alpha is a either a name for a vehicle or a metaphor for maybe the first one that landed or something. Why are they shaking the loose dirt? I'm not too sure. But the next reversal says with our seeds in it, which I found very significant. With our seeds in it. With our seeds in it. I don't know what it means.
 
-[02:22:29] Art Bell:  
-You didn't play the forward portion of that.
+[02:22:28] Art Bell:  
+Okay, you didn't play the forward portion of that.
 
 [02:22:31] David John Oates:  
-Oh, that was all on the same.
+Oh, that was all on the same one.
 
 [02:22:33] Art Bell:  
 Oh, I see. It was a further reversal.
@@ -2362,7 +2380,7 @@ We play with it. We play with it. Play with what?
 Yeah, that's right. Play with.
 
 [02:26:50] David John Oates:  
-The next one is a big question which I will let Richard answer next time he's on your program, and it says we feel we'll beat the law. We feel we'll beat the law. Will be blown. And once more. Oh, here we go. Will be blown. There we go. Actually, let me squeeze just one final one.
+The next one is a big question which I will let Richard answer next time he's on your program, and it says we feel we'll beat the law. We feel we'll beat the law. Will be blown. And once more. Oh, here we go. Will be blown. There we go. Actually, let me squeeze just one final one. This was-
 
 [02:27:10] Art Bell:  
 Sure.

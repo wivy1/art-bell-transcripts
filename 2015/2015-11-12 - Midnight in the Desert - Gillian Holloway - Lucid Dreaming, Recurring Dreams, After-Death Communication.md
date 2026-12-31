@@ -486,7 +486,19 @@ Can you get in and mess with the story?
 Yes, then you can get in and mess with the story some, and to a greater or lesser degree. That's the fascinating part because you'd think once you know you're dreaming, the jig's up, and then you could, you know, be on the beach somewhere, right? But no, it tends that the story unfolds and you can manipulate it more effectively, but it isn't that the dream goes away. It's just that you know what kind of landscape you're in.
 
 [00:36:12] Art Bell:  
-All right, you know we're here pretty late at night. Well, it's going on ten o'clock now here in the west, and you know, really, really early morning back east. So I'm going to risk this. A lot of dreams surround sex, right? I mean, I think every adult knows that. So here is my question: I don't want to say some of the best sex I've had is when I was asleep because that just sounds bad and gets me in big trouble. But it's been pretty good with one really super major complaint, and that is, I always, without exception, every single time, wake up just before I'm done. Now, is that a universal thing or not?
+All right, you know we're here pretty late at night. Well, it's going on ten o'clock now here in the west, and you know, really, really early morning back east. So I'm going to risk this. A lot of dreams surround sex.
+
+[00:36:31] Gillian Holloway:  
+Mm-hmm.
+
+[00:36:31] Art Bell:  
+Right?
+
+[00:36:32] Gillian Holloway:  
+Mm-hmm.
+
+[00:36:33] Art Bell:  
+I mean, I think every adult knows that. So here is my question: I don't want to say some of the best sex I've had is when I was asleep because that just sounds bad and gets me in big trouble. But it's been pretty good with one really super major complaint, and that is, I always, without exception, every single time, wake up just before I'm done. Now, is that a universal thing or not?
 
 [00:37:18] Gillian Holloway:  
 It's not universal, but it is prevalent.
@@ -747,7 +759,19 @@ Holy moly!
 "Gee, I hate when that happens." And went on with the dream as a dead person. And so, and I've talked to a number of people to whom that's happened as well. So,
 
 [00:47:36] Art Bell:  
-Holy moly! I- you went on with the dream as a dead person.
+Holy moly!
+
+[00:47:38] Gillian Holloway:  
+I suspect that-
+
+[00:47:38] Art Bell:  
+You went on with the dream
+
+[00:47:40] Gillian Holloway:  
+Yeah.
+
+[00:47:40] Art Bell:  
+as a dead person.
 
 [00:47:41] Gillian Holloway:  
 Oh yeah.
@@ -1409,7 +1433,13 @@ Hi, Art. I'm in the UK.
 In the UK, okay. Early morning.
 
 [01:31:08] Caller 6 (Raymond):  
-Yeah. Well, what it is, I had a dream, and it was a really vivid dream that I'll never forget. I was on the sun. I was actually inside the sun.
+Yeah. Well, what it is, I had a dream, and it was a really vivid dream that I'll never forget.
+
+[01:31:15] Gillian Holloway:  
+Mm-hmm.
+
+[01:31:16] Caller 6 (Raymond):  
+I was on the sun. I was actually inside the sun.
 
 [01:31:20] Art Bell:  
 You were on the sun, in the sun, really?
@@ -1417,7 +1447,7 @@ You were on the sun, in the sun, really?
 [01:31:23] Caller 6 (Raymond):  
 Yeah.
 
-[01:31:24] Art Bell:  
+[01:31:24] Gillian Holloway:  
 Wow.
 
 [01:31:24] Caller 6 (Raymond):  
@@ -2030,7 +2060,13 @@ Yes, Dennis, Massachusetts. I'm Joe. I wanted to. Well, an earlier caller touche
 Yes.
 
 [02:02:21] Caller 14 (Joe):  
-And this is a common theme in many of my dreams. You know, to get around instead of just walking like everybody else, I like hover like a foot off the ground. And I just I move around that way, and sometimes I could go a little higher up in the air. And people look at me and say, "Wow, how do you do that?" And I say, "Well, I've always been able to do that." And that's all I really remember from it.
+And this is a common theme in many of my dreams. You know, to get around instead of just walking like everybody else, I like hover like a foot off the ground.
+
+[02:02:34] Gillian Holloway:  
+Mm-hmm.
+
+[02:02:35] Caller 14 (Joe):  
+And I just I move around that way, and sometimes I could go a little higher up in the air. And people look at me and say, "Wow, how do you do that?" And I say, "Well, I've always been able to do that." And that's all I really remember from it.
 
 [02:02:50] Art Bell:  
 That's enough. I'd love to do that. That sounds like fun.

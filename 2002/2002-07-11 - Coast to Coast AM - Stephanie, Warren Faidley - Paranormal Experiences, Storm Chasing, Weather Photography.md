@@ -482,10 +482,22 @@ Hi.
 I'm Aliza, and I'm calling you from KFI 6.40 in Norwalk, out of LA County.
 
 [00:20:28] Art Bell:  
-That's, well, the point is in the wrong place. It's just 640.
+That's, well, the point is in the wrong place.
+
+[00:20:31] Caller 2 (Aliza):  
+Oh.
+
+[00:20:31] Art Bell:  
+It's just 640.
 
 [00:20:32] Caller 2 (Aliza):  
-Well, just 640. Okay. You know the gentleman that called last night about the birds dying here in LA count in LA?
+Well, just 640. Okay.
+
+[00:20:33] Art Bell:  
+And, mm-hmm.
+
+[00:20:34] Caller 2 (Aliza):  
+You know the gentleman that called last night about the birds dying here in LA Count- in LA and everything?
 
 [00:20:39] Art Bell:  
 Oh yes, I do.
@@ -2327,7 +2339,13 @@ I'm an expert on hurricanes.
 Where are you?
 
 [02:03:53] Caller 12:  
-I'm in New Orleans, Louisiana. Ah, but I grew up on the East Coast, New Jersey.
+I'm in New Orleans, Louisiana.
+
+[02:03:54] Art Bell:  
+Ah.
+
+[02:03:55] Caller 12:  
+But I grew up on the East Coast, New Jersey.
 
 [02:03:57] Art Bell:  
 Yes, sir.

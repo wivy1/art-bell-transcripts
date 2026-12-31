@@ -50,7 +50,7 @@ I know.
 Also blends into the problem.
 
 [00:26:15] Art Bell:  
-That's part of it. It is part of it. I mean, there have been the Larry Nichols and people like that who have been on battering, battering, battering, battering, with seemingly important, big breaking stories that go absolutely nowhere. And after a while, the American people get sort of glassy-eyed, and they get filled to the brim, and they just can't take anymore. And so, when something finally comes along that really does count, they go, "Oh..."
+No, that's part of it. It is part of it. I mean, there have been the Larry Nichols and people like that who have been on battering, battering, battering, battering, with seemingly important, big breaking stories that go absolutely nowhere. And after a while, the American people get sort of glassy-eyed, and they get filled to the brim, and they just can't take anymore. And so, when something finally comes along that really does count, they go, "Oh..."
 
 [00:26:46] Caller 1 (Ron):  
 Well, I agree. But it's a known fact even today that the registered Democrats outnumber the registered Republicans, and with the majority of the people out there being registered Democrats, and you have this constant pounding. It's kind of a us against them kind of scenario.
@@ -262,19 +262,25 @@ And the communication between the Saudis and our military. There was. I'm gettin
 Yes, sir.
 
 [00:36:24] Caller 4 (Bob):  
-A mutual carried an item just before you came on the air, where the general or the ranking officer in for the military there in Saudi Arabia had not mentioned anything to his superiors about the problem associated with moving those barriers further. So I'm wondering whether Perry even knew anything about the fact that we had, through our military request, that the barriers.
+A mutual carried an item just before you came on the air, where the general or the ranking officer in for the military there in Saudi Arabia had not mentioned anything to his superiors about the problem associated with moving those barriers further. So I'm wondering whether Perry even knew anything about the fact that we had, through our military, request that the barriers be moved.
 
 [00:36:53] Art Bell:  
 Well, look, sir. Yes, he did because he would not answer the question. Now, if in fact he had a lack of knowledge about that subject, or had never heard it, then he would have easily come back and said, "Oh no, no, there was nothing like that. The cooperation between the U.S. and the Saudis has been ideal." That's what he would have said. Instead, he did the biggest tap dance I've ever seen my whole life around the whole question, refusing to answer it.
 
 [00:37:20] Caller 4 (Bob):  
-Well, that's a possibility, all right. But I.
+Well, that's a possibility, all right. But I-
 
 [00:37:22] Art Bell:  
 No, no, no, no, no, no. It's not a possibility.
 
 [00:37:25] Caller 4 (Bob):  
-I heard you're not hearing what I'm saying.
+No-
+
+[00:37:25] Art Bell:  
+I heard-
+
+[00:37:26] Caller 4 (Bob):  
+No, no, you're not hearing what I'm saying.
 
 [00:37:27] Art Bell:  
 Oh yes, I am. Yes, I am.
@@ -750,10 +756,16 @@ Good. How are you today?
 I'm doing fine.
 
 [01:02:56] Caller 12:  
-Let me turn off my radio.
+Let me turn off my radio real quick.
 
 [01:02:57] Art Bell:  
-Oh yes, do that right away. Where are you?
+Oh yes, do that
+
+[01:02:58] Caller 12:  
+Yeah.
+
+[01:02:58] Art Bell:  
+Right away. Where are you?
 
 [01:03:00] Caller 12:  
 Milwaukee, Wisconsin.
@@ -1948,7 +1960,7 @@ Love the phone.
 Of course.
 
 [01:58:39] Caller 28 (Larry):  
-So does General, my cat. The male he keeps wanting to jump at the- he keeps stabbing at the little aerial at the-
+So does General, my cat. The male he keeps wanting to jump at the- he keeps stabbing at the little aerial at- on top of-
 
 [01:58:46] Art Bell:  
 Well, that's because it wiggles in a very cat-like fashion.
@@ -1994,16 +2006,22 @@ My own feeling on this Viper bit, I would rather sort of wait and see what the f
 Yes.
 
 [02:00:28] Caller 30 (Bill):  
-Rather than make a judgment based on all the hype. About six months ago, when the Freeman bit was coming down, they had another, I guess you'd say, raid on a so-called militia member and a Freeman that was stockpiling ammunition and arms and all that. It turned out to be a 65-year-old dentist. Well, they stun gunned his stun grenade his home.
+Rather than make a judgment based on all the hype. About six months ago, when the Freeman bit was coming down, they had another, I guess you'd say, raid on a so-called militia member and a Freeman that was stockpiling ammunition and arms and all that. It turned out to be a 65-year-old dentist.
+
+[02:00:47] Art Bell:  
+Well, in th-
+
+[02:00:47] Caller 30 (Bill):  
+They stun-gunned his ho- stun grenade his home.
 
 [02:00:50] Art Bell:  
-Yes.
+Yes, in this-
 
 [02:00:50] Caller 30 (Bill):  
-Yes.
+And dropped all charges.
 
 [02:00:50] Art Bell:  
-But in this particular case, sir, they have a videotape detailing exactly how to place the explosives and so forth to bring down buildings in your town.
+But- yes, but in this particular case, sir, they have a videotape detailing exactly how to place the explosives and so forth to bring down buildings in your town.
 
 [02:01:00] Caller 30 (Bill):  
 I'll tell you, using 400 pounds of ammonium nitrate to bring down the buildings mentioned is sort of like saying, let's take out an M1A1 tank with a .22.

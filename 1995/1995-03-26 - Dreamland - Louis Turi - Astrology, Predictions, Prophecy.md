@@ -242,7 +242,7 @@ Okay. Now, as far as earthquakes are concerned, the dates I'm giving you, you're
 Of course.
 
 [00:17:16] Louis Turi:  
-So if you want to use common sense, and I'm sure you have plenty of that, because I have your stars in Ponto, me, I know you're critical and rational. Went down to Earth. If not, you wouldn't be where you are.
+So if you want to use common sense, and I'm sure you have plenty of that, because I have your stars in front of me, I know you're critical and rational and down to Earth. If not, you wouldn't be where you are.
 
 Okay. What I'm trying to tell you here, when you're sitting on a fault, you can expect to be jumping up and down. Now, if you don't want any tremor around you, either you leave the area or you go on the Moon. The Moon is a dead planet. So the Earth moving and shaking now and then, it's a good sign that she is alive. It's a good sign.
 
@@ -434,7 +434,7 @@ I arrived here, no job, no green card, and I arrived here, of course, no place t
 
 And then I joined the Universal Life Church in Sacramento, where I graduate and I go to my doctorate, metaphysics. And I actually painted my first apartment, but I did I painted and overloaded with symbols of astrology, UFOs. Every single walls and my door were painted with mystical symbols and UFOs. I could not help myself to do that.
 
-Then this is where I realized that I had something in prediction because I was thinking, okay, this is going to happen and this is going to happen, and it, it happened. So I made the news and on the Los Angeles Times in predicting a bunch of things, also in different newspaper in different cities, and then the city of Council Bluffs in California, the city of Oceanside, San Diego, the city board of director were impressed with my work, and I am the first astrologer that was paid by the city to make the horoscope of their city -
+Then this is where I realized that I had something in prediction because I was thinking, okay, this is going to happen and this is going to happen, and it, it happened. So I made the news and on the Los Angeles Times in predicting a bunch of things, also in different newspaper in different cities, and then the city of Carlsbad in California, the city of Oceanside, San Diego, the city board of director were impressed with my work, and I am the first astrologer that was paid by the city to make the horoscope of their city -
 
 [00:28:49] Art Bell:  
 Of the, of the whole city?
@@ -635,13 +635,19 @@ On those dates. However, don't think - again, repeat myself - California is goin
 All right. Do you have anything specifically for Mount Shasta?
 
 [00:38:42] Louis Turi:  
-As far as Mount Shasta is concerned, again, this is where I need to have the longitude and latitude of that specific location, and I could be more precise. Remember, I am also a scientist, and I need to find out the location of all these planets and base it on a longitude and latitude to be more precise. All right. Prediction.
+As far as Mount Shasta is concerned, again, this is where I need to have the longitude and latitude of that specific location, and I could be more precise. Remember, I am also a scientist, and I need to find out the location of all these planets and base it on a longitude and latitude to be more precise-
 
 [00:38:58] Art Bell:  
-All right. I understand. You're on the air with Doctor Turi, from-
+All right.
+
+[00:38:58] Louis Turi:  
+Prediction.
+
+[00:38:59] Art Bell:  
+All right. I understand. You're on the air with Doctor Turi-
 
 [00:39:01] Caller 5:  
-Pennsylvania.
+From Pennsylvania.
 
 [00:39:02] Art Bell:  
 Pennsylvania, all right?
@@ -832,10 +838,16 @@ If there is really something to all of these psychic predictions, Doctor, why do
 [00:48:12] Louis Turi:  
 Well, that's a very good question. First of all, first of all, you have to see the source of the information, the person that gives you this information. Now, is he live on TV giving data of earthquake and it happened? For example, is he sold his magazine and his books sold all over the world like it happened to me, or did I fell out of a roof and then start to give direction and make maps of the world?
 
-You have to understand. You have to be practical when it comes to this world. There is such a little education for the general mass out there. The mass is gullible. The mass is fearful, and this is obviously how religion- and it feeds it.
+You have to understand. You have to be practical when it comes to this world. There is such a little education for the general mass out there. The mass is gullible. The mass is fearful, and this is obviously how religion-
 
 [00:48:48] Art Bell:  
-Yes, Doctor. All right, hold on. I do, yes. Hold on. We're at the top of the hour. You're listening to CBC.
+And it feeds it. Yes, Doctor. All right, hold on.
+
+[00:48:50] Louis Turi:  
+You understand what I'm saying here?
+
+[00:48:52] Art Bell:  
+I do, yes. Hold on. We're at the top of the hour. You're listening to CBC.
 
 [00:48:58] Unknown Speaker 1 (recording):  
 Now, as a public service, Talk 102 presents this radio quiz. Many stations.
@@ -1172,7 +1184,13 @@ I am listening.
 Yes, I have a question about specific anything coming up for the New Madrid Fault.
 
 [01:05:55] Art Bell:  
-Okay, now he's not doing that, sir. Everybody needs to listen very carefully. He is not predicting specific fault troubles. He's simply giving us dates, which indicate a great deal of negative energy is present. And whether it's the New Madrid Fault or the California faults or faults anywhere, these will be days, correct, Doctor, that something could happen. Doesn't that even have to be an earthquake?
+Okay, now he's not doing that, sir. Everybody needs to listen very carefully. He is not predicting specific fault troubles. He's simply giving us dates, which indicate a great deal of negative energy is present. And whether it's the New Madrid Fault or the California faults or faults anywhere, these will be days, correct, Doctor-
+
+[01:06:17] Louis Turi:  
+That's correct, yes.
+
+[01:06:17] Art Bell:  
+That something could happen. Doesn't even have to be an earthquake.
 
 [01:06:21] Louis Turi:  
 That's correct. Now we are beginning to understand here that we are talking about energy that may manifest itself in anything drastic. For example, on the Earth Tribulation Report that goes out to about 5,000 people or so, I gave the date of March the 20th, and I said on that specific day that there will be some negative energy.
@@ -1333,7 +1351,7 @@ All right, well that's the next subject, and I'm going to have to make you do it
 [01:14:22] Louis Turi:  
 Okay, first of all, they could get our Earth Tribulation Report, which is from L.A., the New World Medium Institute. They can call our voicemail at 714-219-4503. Then they can line up to get all my prediction month after month.
 
-Now, if they want my book, then they have to call another number, which is the record 602
+Now, if they want my book, then they have to call another number, which is area code 602
 
 [01:14:48] Art Bell:  
 602
@@ -1511,10 +1529,10 @@ All right, very good. On the first-time caller line, you're on the air with Dr. 
 Yes, my name is Clayton. I'm in Laughlin.
 
 [01:21:09] Art Bell:  
-Laughlin, Nevada. Yes. Yes.
+Laughlin, Nevada. Yes.
 
 [01:21:10] Caller 20 (Clayton):  
-And I'd like to ask a couple questions. One is, what is the difference between his divine astrology and psychic astrology? As myself, okay. I'm a professional psychic, and I use the psychic astrology, and I predicted Megabucks two years in a row.
+Yes. And I'd like to ask a couple questions. One is, what is the difference between his divine astrology and psychic astrology? As myself, okay. I'm a professional psychic, and I use the psychic astrology, and I predicted Megabucks two years in a row.
 
 [01:21:25] Louis Turi:  
 Very good, very good. What happened is, you see, I was born in the same village that Nostradamus in the south of France, and before they turned his house into a museum, I was lucky enough to go and look and study his type of astrology.
@@ -1549,16 +1567,28 @@ And I have a contradiction, I think, referring to the O.J. Simpson prediction.
 Yes.
 
 [01:23:09] Caller 21:  
-You referred to him as a Gemini, and yet you gave us.
+You referred to him as a Gemini, and yet you gave his birth-
 
 [01:23:11] Louis Turi:  
-Yes, I remember. Don't do modern astrology. I do divine astrology, Danny.
+He's a Cancer, yes. I remember. Don't do modern astrology. I do divine astrology, darling. I-
+
+[01:23:17] Caller 21:  
+Oh, okay. Because you-
+
+[01:23:17] Louis Turi:  
+That's what it is.
 
 [01:23:18] Caller 21:  
-Oh, okay. Because first day you said was July 9.
+His birthday you said was July 9.
 
 [01:23:20] Louis Turi:  
-Mm-hmm. Yes, he's a Cancer. I'm aware of that, but remember, do with divine astrology. We classified him as a Gemini.
+Mm-hmm.
+
+[01:23:21] Caller 21:  
+Which is Cancer.
+
+[01:23:21] Louis Turi:  
+Yes, he's a Cancer. I'm aware of that, but remember, do with divine astrology. We classified him as a Gemini.
 
 [01:23:29] Caller 21:  
 Okay.
@@ -1774,7 +1804,19 @@ Doctor, we are out of time.
 Okay.
 
 [01:28:33] Art Bell:  
-We must go. It has been a pleasure, and lines are still all stacked up. But we only have so much time. So, so I want to thank you. We will have you back again. We will. We have recorded your dates. Thank you. Believe me, we will be checking.
+We must go. It has been a pleasure, and lines are still all stacked up. But we only have so much time. So-
+
+[01:28:39] Louis Turi:  
+I understand.
+
+[01:28:40] Art Bell:  
+So I want to thank you. We will have you back again. We will. We have recorded your dates-
+
+[01:28:45] Louis Turi:  
+Thank you.
+
+[01:28:45] Art Bell:  
+And believe me, we will be checking.
 
 [01:28:47] Louis Turi:  
 Thank you very much. God bless you all.

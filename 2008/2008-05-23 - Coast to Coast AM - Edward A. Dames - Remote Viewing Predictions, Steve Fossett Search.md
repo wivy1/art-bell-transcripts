@@ -244,13 +244,19 @@ Okay. In America, most people in the United States of America don't do anything 
 Well. It's interesting that for the most part, the transportation you're talking about is done by trucks that run on diesel, and diesel has escalated to the point it used to be way down cheaper than regular gas. You'll notice diesel is now actually way above premium in price.
 
 [00:35:51] Caller 4 (Bob):  
-You got it. You know what's going on here? I've talked to a few people about the SPP. How we're trying to unite. Some people are trying to unite Canada, Mexico, and the United States with one economy to make the euro to compete. I mean the Amero in order to compete with the euro.
+You got it. You know what's going on here? I've talked to a few people about the SPP. How we're trying to unite. Some people are trying to unite Canada, Mexico, and the United States with one economy to make-
+
+[00:36:02] Art Bell:  
+Mm-hmm.
+
+[00:36:02] Caller 4 (Bob):  
+The euro to compete. I mean the Amero in order to compete with the euro.
 
 [00:36:05] Art Bell:  
 Yes.
 
 [00:36:06] Caller 4 (Bob):  
-So what's intensely they're doing is they're deflating our the value of our dollar to match the other countries so we could blend in easily. So we're trying to devalue the dollar so it matches the peso, believe it or not, and the Canadian loon, what they call loonie, I guess. So we so the transition of the amero fits perfectly. So there's a that's what I heard. What's going on with the deflating of our economy? But if you look back at this, I told you a long time ago this thing too as well. If you look back at '39, the crash of Wall Street. Okay, what happened there was a major crash, economic crash, and that it branched off and it basically was a pivotal point, working into a global crisis. And what happened after that? We had World War II. After that global economy crunch, I think that powers may be the powers that be may be planning World War and deflating the entire global economy in order to push us into World War III. It's and this is how it works. Intelligence networks know this for sure. Whoever pulls out the first gun, pulls out their gun first, wins. If our CIA is deflating our economy, global economy, and stacking the deck for us to win World War III, it looks like that's what's going on because we have. I've heard because I worked in the we've got some new technology that's unbelievable. That if World War III would waged right now, if Bush were to get successful and piss off Iran, we have weapons that would scare the living hell out of any other country. I'll tell you something. We've got stuff. I could probably talk about this. We've got weapons right now that you remember. You know why United States is a superpower? Because we had a nuclear bomb. We had a bomb that defied logic. We dropped it on Japan. When we did that, the whole world bowed to the United States. We were god to the world. And now everybody has a bomb. We're not so important anymore. And it's a counterfeiting our money by billions of dollars.
+So what's intentionally they're doing is they're deflating our- the value of our dollar to match the other countries so we could blend in easily. So we're trying to devalue the dollar so it matches the peso, believe it or not, and the Canadian loon, what they call loonie, I guess. So we so the transition of the amero fits perfectly. So there's a that's what I heard. What's going on with the deflating of our economy? But if you look back at this, I told you a long time ago this thing too as well. If you look back at '39, the crash of Wall Street. Okay, what happened there was a major crash, economic crash, and that it branched off and it basically was a pivotal point, working into a global crisis. And what happened after that? We had World War II. After that global economy crunch, I think that powers may be the powers that be may be planning World War and deflating the entire global economy in order to push us into World War III. It's and this is how it works. Intelligence networks know this for sure. Whoever pulls out the first gun, pulls out their gun first, wins. If our CIA is deflating our economy, global economy, and stacking the deck for us to win World War III, it looks like that's what's going on because we have. I've heard because I worked in the we've got some new technology that's unbelievable. That if World War III would waged right now, if Bush were to get successful and piss off Iran, we have weapons that would scare the living hell out of any other country. I'll tell you something. We've got stuff. I could probably talk about this. We've got weapons right now that you remember. You know why United States is a superpower? Because we had a nuclear bomb. We had a bomb that defied logic. We dropped it on Japan. When we did that, the whole world bowed to the United States. We were god to the world. And now everybody has a bomb. We're not so important anymore. And it's a counterfeiting our money by billions of dollars.
 
 [00:37:59] Art Bell:  
 Yeah, you're on a cell phone. You're beginning to break up a little bit. Are you suggesting that we've got something that would make the nuclear weapons as we know them small potatoes?
@@ -262,7 +268,7 @@ Ah, yeah. If I'm not being stepped on, can you hear me out?
 I hear you.
 
 [00:38:14] Caller 4 (Bob):  
-Yeah, we've got weapons that are so powerful that defy logic. I'm telling you, they don't blow things up anymore. It's the thing is that they were going to release this information to Islamic countries that say this weapon will not only would will actually kill you, it will destroy your soul. It what it is? It's a matter disruption weapon. It makes things disappear. It's a matter disruptor. That's what they call it. Matter disruptor. Matter disruptor. I can't say the word.
+Yeah, we've got weapons that are so powerful that defy logic. I'm telling you, they don't blow things up anymore. It's the thing is that they were going to release this information to Islamic countries that say this weapon will not only would will actually kill you, it will destroy your soul. What it is, it's a matter disruption weapon. It makes things disappear. It's a matter disruptor. That's what they call it. Matter disruptor. Matter disruptor. I can't say the word.
 
 [00:38:44] Art Bell:  
 I get the idea. I think I get the idea. I don't know about the destruction of souls. However, it may well be the United States has in its arsenal some sort of weapon that would, if not disrupt all matter and make things disappear, then certainly take the living souls and virtually erase them. Now that would change the price of oil. We'll be back.
@@ -645,7 +651,7 @@ So it's got quite a bit of application in medicine.
 Oh, tremendous! We've saved many lives in our careers as professional remote viewers, many. By, I've taught two of the world's leading doctors. I taught the- they were my students. The world's leading orthopedic surgeon and the world's leading ear doctor were students of mine. In class, I tell them, "Here's what I want you to do, doc. I want you to bring me as a practicum, your most intractable case in your history, the ones that you could not diagnose or cure." And what we do is use that as a practicum in remote viewing to show what could have been done with the patient or what can be done if the patient is still alive.
 
 [01:15:33] Art Bell:  
-You had tend not to highlight your successes. It's very hard to get you to talk about your successes. And as a result of that, I think people tend to focus, and they do that anyway on those failures you've had.
+You, Ed, tend not to highlight your successes. It's very hard to get you to talk about your successes. And as a result of that, I think people tend to focus, and they do that anyway on those failures you've had.
 
 [01:15:50] Edward A. Dames:  
 I just don't like bragging. I never have like that.
@@ -747,7 +753,7 @@ Well, not too many people have tubes anymore.
 No, I know.
 
 [01:28:22] Art Bell:  
-The warm glow is on the spot.
+The warm glow is almost gone.
 
 [01:28:23] Edward A. Dames:  
 We don't have to worry about EMP. I'm just saying that it's going to be ham radio that people are going to have to depend upon for long periods of time.
@@ -1226,7 +1232,7 @@ Yes, this is DJ, and I have a question.
 Fire away.
 
 [02:05:49] Caller 7 (DJ):  
-Have you done your guest? Has you done remote viewing? Viewing some of the China's development of a needleless injection device that's disposable. Something about they had the developer of PVC over there in China, and they also something about they need gold dust in order to introduce a an antidote or some type of serum to help with the pandemic plagues that are coming up. Some people are saying that they're investing heavily in U.S. gold mines, and I was wondering if they had remote viewed any of this, or if our country is also following suit with a needleless injection devices.
+Have you done- your guest, has he done remote viewing, viewing some of the China's development of a needleless injection device that's disposable. Something about they had the developer of PVC over there in China, and they also something about they need gold dust in order to introduce a an antidote or some type of serum to help with the pandemic plagues that are coming up. Some people are saying that they're investing heavily in U.S. gold mines, and I was wondering if they had remote viewed any of this, or if our country is also following suit with a needleless injection devices.
 
 [02:06:47] Edward A. Dames:  
 Well, negative in terms of the connectivity or association with the gold, but there are, as you might know, pneumatic injection devices.
@@ -1368,25 +1374,37 @@ Oh, this is really great. I can't tell you how happy, personally pleased I am to
 Hi.
 
 [02:16:56] Caller 11 (Roger):  
-I have four quick things, and then I'll just be quiet and let you guys take it. In terms of the viruses, I'm a firm believer, as a Desert Storm veteran with depleted uranium issues, that colloidal silver, and I'll say it for you, Art, be sure to consult your doctor. But I quit going to the VA doctors and I took on alternative healing. And the thing about colloidal silver-that's four nine silver, not three nine. The thing about it is, is that it actually can be produced for pennies and it lasts forever. Whereas the other gentleman that called about the oregano-excellent suggestion. However, I mean, in long periods of, you might say, drought, where are you going to get the stuff and how are you going to pay for it? But the silver's cheap, and I'll just leave that to anybody to investigate, like I had to do. The second thing is a question regarding once things start getting worse, are we still going to pay property taxes and mortgages? I mean, when there's bodies everywhere and things are terrible. Number three, you made a quick little reference to zombies, and it might have been a joke, but I'm curious, what did that mean? And number four, I just want to mention regarding the earthquakes in China. I would like to submit a respectfully request slip for Mr. Benjamin Fulford to come back on your show because he talked about this ultimatum against the Rockefellers, which we might just call the Illuminati family brotherhood, and then all of a sudden, boom, this happens over there, and it almost seems like they got their bluff called. And maybe I'm wrong. I'm reaching, and this is the different program. But those first three in particular.
+I have four quick things, and then I'll just be quiet and let you guys take it. In terms of the viruses, I'm a firm believer, as a Desert Storm veteran with depleted uranium issues, that colloidal silver, and I'll say it for you, Art, be sure to consult your doctor. But I quit going to the VA doctors and I took on alternative healing. And the thing about colloidal silver-that's four nine silver, not three nine. The thing about it is, is that it actually can be produced for pennies and it lasts forever. Whereas the other gentleman that called about the oregano-excellent suggestion. However, I mean, in long periods of, you might say, drought, where are you going to get the stuff and how are you going to pay for it? But the silver's cheap, and I'll just leave that to anybody to investigate, like I had to do. The second thing is a question regarding once things start getting worse, are we still going to pay property taxes and mortgages? I mean, when there's bodies everywhere and things are terrible. Number three, you made a quick little reference to zombies, and it might have been a joke, but I'm curious, what did that mean? And number four, I just want to mention regarding the earthquakes in China. I would like to submit a respectfully request slip for Mr. Benjamin Fulford to come back on your show because he talked about this ultimatum against the Rockefellers, which we might just call the Illuminati family brotherhood, and then all of a sudden, boom, this happens over there, and it almost seems like they got their bluff called. And maybe I'm wrong. I'm reaching, and this is the different program. But those first three in particular, I wanted to-
 
 [02:18:47] Art Bell:  
 Okay, well, we'll tackle everything except we'll leave Rockefeller with the earthquake, and we'll take on the property taxes. That's going to be a personal decision for you to make it over all the bodies and get down there to the city hall and pay your taxes. Zombies, Ed, you mentioned zombies.
 
 [02:19:03] Edward A. Dames:  
-I was being facetious, but what I meant was the people that want what you have because they don't have it, and that is a position where if you can avoid it is the best thing to avoid.
+I was being facetious, but what I meant was the people that want what you have because they don't have it, and that is a position where if you can avoid it is the best thing to avoid. Otherwise-
 
 [02:19:18] Art Bell:  
-Otherwise, you meant thieves.
+So you meant- you meant thieves.
 
 [02:19:20] Edward A. Dames:  
-I'm sorry.
+I'm sorry?
 
 [02:19:21] Art Bell:  
 You meant thieves.
 
 [02:19:22] Edward A. Dames:  
-Yes, I mean thieves. Or actually, they could be more than thieves.
+Yes.
+
+[02:19:23] Art Bell:  
+Yeah.
+
+[02:19:23] Edward A. Dames:  
+I mean thieves.
+
+[02:19:24] Art Bell:  
+Okay.
+
+[02:19:24] Edward A. Dames:  
+Or actually, I- they could be more than thieves.
 
 [02:19:27] Art Bell:  
 Oakland, California brings Robin.
@@ -1680,19 +1698,37 @@ Thank you, sir, and have a good morning, East of the Rockies, Mississippi. Cal, 
 Hi, I'm so glad to get through to you. I really appreciate it. It's great talking to you, Art. I've had a really rough time since Hurricane Katrina, and we've tried to get back on our feet here. We have a small farm, and we raise cattle and sheep and goats and various animals. I'm wondering if Major Dames sees any future for such an agricultural enterprise in face of all the problems. Is there a future for animal husbandry in the United States?
 
 [02:30:44] Edward A. Dames:  
-Well, you're talking to a vegan for one thing, so I'm a little bit biased.
+Well, you're talking to a vegan for one thing, so-
+
+[02:30:48] Caller 18 (Cal):  
+Well-
+
+[02:30:48] Edward A. Dames:  
+I'm a little bit biased.
 
 [02:30:49] Caller 18 (Cal):  
-Actually, you know, the sheep can raise the wool and the goats can make goat cheese, so-
+Actually, you know, the sheep can raise for wool and the goats can make goat cheese.
 
-[02:30:53] Edward A. Dames:  
-Even to a vegan, probably not your customers. So, no, I don't know. I actually don't know. I do know that, as we forecast many, many years ago, there's a situation where there's no milk for human babies, no cow's milk, and that appears to be a result of not just starvation on the part of dairy cows, but of disease. So that's a very complex situation, and I see disease not only as an influenza pandemic, but also a bovine diseases. Of right now, I'm not sure which what that is, but the future looks bleak.
+[02:30:52] Edward A. Dames:  
+Yes, I'm quite aware of that.
+
+[02:30:53] Caller 18 (Cal):  
+So even to a vegan.
+
+[02:30:54] Edward A. Dames:  
+But that's probably not your customers. So, no, I don't know. I actually don't know. I do know that, as we forecast many, many years ago, there's a situation where there's no milk for human babies, no cow's milk, and that appears to be a result of not just starvation on the part of dairy cows, but of disease. So that's a very complex situation, and I see disease not only as an influenza pandemic, but also a bovine diseases. Of right now, I'm not sure which what that is, but the future looks bleak.
 
 [02:31:33] Caller 18 (Cal):  
 Well, let me ask you this. I've heard that the United States government has moved their agricultural studies from the hoof and mouth disease from an out of the United States island to Florida. One of the possible locations is Florida, Mississippi, and that they're going to actually experiment with this deadly bacteria in Florida, Mississippi, or another state.
 
 [02:31:55] Edward A. Dames:  
-You're not going to experiment outside of a P4 facility. I was this country's biological warfare case officer, so I know all the principal people in the biological warfare arena. Defense, defense, and I helped establish the Biological Threat Analysis Center that's owned by DIA now by convincing Congress of certain things. So I know these people, and they're not going to experiment on you and your animals. It'll be kept in a laboratory until there's an accident.
+Well, they're not going to experiment outside of a P4 facility. I was this country's biological warfare case officer, so I know all the principal people in the biological warfare arena.
+
+[02:32:07] Caller 18 (Cal):  
+Yes, sir.
+
+[02:32:08] Edward A. Dames:  
+Defense, defense, and I helped establish the Biological Threat Analysis Center that's owned by DIA now by convincing Congress of certain things. So I know these people, and they're not going to experiment on you and your animals. It'll be kept in a laboratory until there's an accident.
 
 [02:32:24] Caller 18 (Cal):  
 So you feel that's not a threat to the local farmers?
@@ -1703,8 +1739,11 @@ Negative.
 [02:32:28] Caller 18 (Cal):  
 Okay. Well, thank you very much.
 
+[02:32:29] Edward A. Dames:  
+Sure.
+
 [02:32:29] Art Bell:  
-Sure. Until there's an accident.
+Until there's an accident.
 
 [02:32:31] Edward A. Dames:  
 Well, unless there's an accident.

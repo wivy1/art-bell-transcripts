@@ -162,7 +162,13 @@ That what we've gone through and suffered through and our joys and everything th
 Has some meaning. Yes, of course.
 
 [00:17:50] James Napier:  
-Yes, of course. And I asked Mrs. O'Hair, "What do you believe is the purpose of life?"
+Yes.
+
+[00:17:50] Art Bell:  
+Of course.
+
+[00:17:51] James Napier:  
+And I asked Mrs. O'Hair, "What do you believe is the purpose of life?"
 
 [00:17:57] Art Bell:  
 Mm-hmm.
@@ -174,13 +180,25 @@ And she said, "I don't see that there needs to be any purpose." And she shot me 
 That was her charm.
 
 [00:18:16] James Napier:  
-That was her charm. So I said, "Well, all right. Why do you think we're here? Is there a meaning, a purpose, a reason for the fact that, as you and I were talking before the show, and I mentioned the fact that to her that somehow we've been thrown into a life script written by who knows whom, and someone went to central casting, and all these people showed up in our lives. Some we wish weren't there, and others who've been a great source of joy for us." So I said, "Here is, here we are looking for meaning in our lives." And she looked, and I said, "We seem to need that. We need more than the immediate presence." And she looked at me and she said, "Only fools need meaning."
+That was her charm. So I said, "Well, all right. Why do you think we're here? Is there a meaning, a purpose, a reason for the fact that, as you and I were talking before the show, and I mentioned the fact that to her that somehow we've been thrown into a life script written by who knows whom, and someone went to central casting, and all these people showed up in our lives. Some we wish weren't there, and others who've been a great source of joy for us." So I said, "Here is, here we are looking for meaning in our lives." And she looked, and I said, "We seem to need that. We need more than the immediate presence."
+
+[00:18:59] Art Bell:  
+Mm-hmm.
+
+[00:18:59] James Napier:  
+And she looked at me and she said, "Only fools need meaning."
 
 [00:19:03] Art Bell:  
 Only fools need-
 
 [00:19:04] James Napier:  
-"Only fools need meaning." So that was the direction we were going.
+"Only fools need meaning."
+
+[00:19:07] Art Bell:  
+Okay.
+
+[00:19:07] James Napier:  
+So that was the direction we were going.
 
 [00:19:09] Art Bell:  
 Yeah, that's entirely consistent with somebody that you would imagine to be an atheist.
@@ -324,7 +342,13 @@ And as I watched this program last week, I looked at my partner Kate and I said,
 Well, yes, but maybe nobody but you ever asked her the right question.
 
 [00:28:37] James Napier:  
-I think you know, and I notice this as you do your program. You don't give everything up front. You pace the show so that it reaches a certain point where the information that you want your guest to give comes out in a timely fashion.
+I think you know, and I notice this as you do your program. You don't give everything up front. You pace the show so that it reaches a certain point where the information that you want your guest to give
+
+[00:28:53] Art Bell:  
+Yep.
+
+[00:28:53] James Napier:  
+Comes out in a timely fashion.
 
 [00:28:55] Art Bell:  
 It's just a you know, I've been doing this so many years now. It's all kind of autom- It runs on automatic. I just do what I do.
@@ -1025,7 +1049,7 @@ Well, I know the kind of numbers you're talking about in the hundreds of thousan
 That's right.
 
 [01:35:53] Art Bell:  
-Right?
+Right? Per pa-
 
 [01:35:54] Robert Bigelow:  
 That's correct.
@@ -1580,7 +1604,13 @@ Could do what Russia did to us in '57.
 Yeah, and that country would be China.
 
 [02:19:11] Robert Bigelow:  
-And they almost- Russia came within a hair. People don't realize how close Russia came to beating us to the moon. They came within just months. It was a very short period of time, and they and then they didn't do it. But they had already orbited people before we did, closer to the moon than we did, they had a, you know, the Russian people can be extremely proud of their programs because they've had a huge chain of successes, and we were just nip and tuck in getting there first. But if, but you know, there's some really good scientists in a lot of other countries, and they're working on really good systems. The Long March rocket that the Chinese are putting together, they're saying that they're going to put people in space in a couple years.
+And they almost- Russia came within a hair. People don't realize how close Russia came to beating us to the moon.
+
+[02:19:17] Art Bell:  
+Mm-hmm.
+
+[02:19:18] Robert Bigelow:  
+They came within just months. It was a very short period of time, and they and then they didn't do it. But they had already orbited people before we did, closer to the moon than we did, they had a, you know, the Russian people can be extremely proud of their programs because they've had a huge chain of successes, and we were just nip and tuck in getting there first. But if, but you know, there's some really good scientists in a lot of other countries, and they're working on really good systems. The Long March rocket that the Chinese are putting together, they're saying that they're going to put people in space in a couple years.
 
 [02:19:56] Art Bell:  
 Bob, I went to China a couple of years ago, Hong Kong, then on up into Communist China and Canton and so forth, and it scared the hell out of me. I had never seen so much commerce in my whole life. It was like seeing America in the early industrial days. When it, I mean, it was scary. And Bob Crane, a good friend of mine, just went to China last week, and he said, "If you thought it was scary then, you should see it now." And of course, China. If we don't get on the move, China. The only thing we're going to be able to do is join them because they're going to go racing past us like we're standing still. They're really moving.

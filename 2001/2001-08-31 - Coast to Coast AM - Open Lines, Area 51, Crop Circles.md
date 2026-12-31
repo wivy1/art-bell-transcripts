@@ -2056,7 +2056,13 @@ Not they, but a man I call my radon earthquake predictor, who's been doing this 
 Well, I was just wondering because I'm actually going out there in the next for the next nine days, and my husband was getting kind of freaked out about it, so I just want to know like how right he was.
 
 [01:36:36] Art Bell:  
-Well, he's predicting a. He's been very right for a decade now. He's predicting a real whopper for Northern California and something in the area of about six in Southern California.
+Well, he's predicting a. He's been very right for a decade now.
+
+[01:36:40] Caller 26:  
+Really?
+
+[01:36:40] Art Bell:  
+He's predicting a real whopper for Northern California and something in the area of about six in Southern California.
 
 [01:36:46] Caller 26:  
 Well, I'll be in Northern California.
@@ -2347,10 +2353,10 @@ Well, what kind of work were you doing?
 Well, I've actually spoken to you in the past through several years now.
 
 [01:48:35] Art Bell:  
-I repeat, what kind of work?
+I repeat, what kind of work were you doing?
 
 [01:48:37] Caller 31 (John):  
-I'm an RF engineer.
+I'm an RF engineer. RF engineer.
 
 [01:48:41] Art Bell:  
 Okay.
@@ -2380,10 +2386,10 @@ And we were flying a Predator around, and we actually did fly it over towards wh
 Oh well, I'll tell you something, sir. A lot of your colleagues have. I appreciate the call. Thank you.
 
 [01:49:41] Caller 31 (John):  
-All right, bye bye.
+All right, bye bye. All right.
 
 [01:49:42] Art Bell:  
-All right, take care. Yeah, look, I know. You should see, you should hear the things that fly over my home. I know damn well they listen to me up there. You know, Area 51, as you know, is just adjacent to where I am, and there are several really, really strong 50,000-watt signals that just bear down on Area 51. So at this time of night, this show is heard almost exclusively up there. I mean, you can pick up other things, but we would be by far the strongest thing. And I've been told by many, many, many that the workers there listen to this program. No surprise there, none at all. I'm still curious about that door. That's been the most interesting thing to come out of the night so far. So far, that portal door. A wild card line, you're on the air. Hello.
+Take care. Yeah, look, I know. You should see, you should hear the things that fly over my home. I know damn well they listen to me up there. You know, Area 51, as you know, is just adjacent to where I am, and there are several really, really strong 50,000-watt signals that just bear down on Area 51. So at this time of night, this show is heard almost exclusively up there. I mean, you can pick up other things, but we would be by far the strongest thing. And I've been told by many, many, many that the workers there listen to this program. No surprise there, none at all. I'm still curious about that door. That's been the most interesting thing to come out of the night so far. So far, that portal door. A wild card line, you're on the air. Hello.
 
 [01:50:35] Caller 32 (Doug):  
 Art.

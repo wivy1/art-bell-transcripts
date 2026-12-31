@@ -498,7 +498,7 @@ Are you aware that December 31st at midnight, Zahi Hawass, Dr. Hawass is going t
 You know, I have this comedic image that he's going to do that, and then suddenly, like the Hall of Records will open up right underneath his feet when he does that.
 
 [01:24:31] Art Bell:  
-I know. I'm trying to decide whether I'd like to be there or not. Hold on, Kevin. We'll be right back to you. Kevin Ryerson is my guest. This is Coast to Coast AM.
+I know. I know. I'm trying to decide whether I'd like to be there or not. Hold on, Kevin. We'll be right back to you. Kevin Ryerson is my guest. This is Coast to Coast AM.
 
 [01:24:49] Art Bell:  
 All right, back now to Kevin Ryerson. Kevin, you said you were in Egypt at Giza. Have you ever had the opportunity to go to the top of the Great Pyramid and lie in the sarcophagus?

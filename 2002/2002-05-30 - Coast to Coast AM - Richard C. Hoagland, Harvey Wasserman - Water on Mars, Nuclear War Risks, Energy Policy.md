@@ -2566,10 +2566,10 @@ Okay.
 Pennsylvania, Maryland border when Three Mile Island happened, and what I do remember is that the local news media, and I guess national, but I can tell you for sure local because I was there at the beginning of Three Mile Island. They lied their asses off.
 
 [02:20:15] Harvey Wasserman:  
-Oh God! Yes. Most definitely.
+Oh God! Yes.
 
-[02:20:17] Caller 3:  
-Yes.
+[02:20:16] Caller 3:  
+Oh, most definitely. Yes.
 
 [02:20:17] Harvey Wasserman:  
 Well, they said there was no meltdown. They said there was no melting of fuel. They said it a time and time again. And then 9 years later, when the cameras went into the core, they found that virtually all the fuel melted.
@@ -2590,15 +2590,21 @@ My guest is the Senior Advisor to Greenpeace, Harvey Wasserman. We're talking ab
 That's cute. That's nice. Well, you know, tell him that tax paper makes good rolling paper.
 
 [02:22:25] Art Bell:  
-Caller, you're on the line with Harvey. Hello.
+Caller, you're back on the line with Harvey. Hello.
 
 [02:22:28] Caller 3:  
 Hello. Yes, Mister Wasserman. I was wondering if you could tell me. I'm sure you remember since when TMI leaked in '79.
 
 [02:22:38] Harvey Wasserman:  
-Right. It was March 28th.
+Right. It was-
 
-[02:22:40] Caller 3:  
+[02:22:39] Caller 3:  
+Okay, and-
+
+[02:22:40] Harvey Wasserman:  
+March 28th.
+
+[02:22:41] Caller 3:  
 Right, and I was just curious. How long do you think it would have taken for the radiation to affect someone within a 50-mile radius? How many years until they see-
 
 [02:22:50] Harvey Wasserman:  
@@ -2829,18 +2835,28 @@ Yeah, that idea has merit certainly with regard to the reactors. East of the Roc
 [02:36:06] Caller 7:  
 Hi, Art, Harvey.
 
-[02:36:07] Harvey Wasserman:  
-Hi, how are we going?
-
-[02:36:08] Art Bell:  
-Okay,
+[02:36:08] Harvey Wasserman:  
+Hi, how are you?
 
 [02:36:08] Caller 7:  
+How's it going?
+
+[02:36:09] Art Bell:  
+Okay.
+
+[02:36:09] Harvey Wasserman:  
 Great.
 
-Yeah, first I should tell you guys I'm from Minnesota. Minneapolis.
+[02:36:10] Caller 7:  
+Yeah, first I should tell you guys I'm from Minnesota.
 
-[02:36:12] Art Bell:  
+[02:36:13] Harvey Wasserman:  
+Hey!
+
+[02:36:13] Caller 7:  
+Minneapolis.
+
+[02:36:13] Art Bell:  
 Yes, sir.
 
 [02:36:13] Caller 7:  

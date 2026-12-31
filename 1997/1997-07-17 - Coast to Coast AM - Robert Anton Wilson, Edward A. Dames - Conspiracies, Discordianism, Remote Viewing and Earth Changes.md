@@ -1391,7 +1391,7 @@ All right. Thank you very much.
 Thank you.
 
 [01:29:02] Art Bell:  
-Take care. That's right. I, it'd be so boring, wouldn't it, talking about the same thing every night? I just couldn't do it, so I don't. You know, where is some rule written down in talk radio that you will discuss the following things for three to five hours every night? You will inject the latest political conspiracy to discuss. You will talk of Newt Gingrich's spine or how he just had a purge and got rid of somebody who might have been trying to get rid of him. And you know, that's okay to talk about, but not for five hours every night. There's more to life. East of the Rockies, you're on the air. Hi,
+Take care. That's right. I, it'd be so boring, wouldn't it, talking about the same thing every night? I just couldn't do it, so I don't. You know, where is some rule written down in talk radio that you will discuss the following things for three to five hours every night? You will inject the latest political conspiracy to discuss. You will talk of Newt Gingrich's fine or how he just had a purge and got rid of somebody who might have been trying to get rid of him. And you know, that's okay to talk about, but not for five hours every night. There's more to life. East of the Rockies, you're on the air. Hi,
 
 [01:29:42] Caller 18 (Tracy):  
 Mr. Bell. My name is Tracy. I'm calling from Shenandoah Valley, Virginia.

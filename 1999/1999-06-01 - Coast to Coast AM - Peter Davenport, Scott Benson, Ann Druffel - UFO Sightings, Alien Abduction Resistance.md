@@ -1524,7 +1524,13 @@ As I was saying, I felt an electrical current that didn't hurt go through my fin
 No, well, the thing about the animals though is very interesting. Ann, could that have been an abduction?
 
 [01:36:44] Ann Druffel:  
-Well, you say you were paralyzed for 3 minutes. In other words, you were aware of the passage of time?
+Well, you say you were paralyzed for 3 minutes.
+
+[01:36:48] Caller 5 (Tony):  
+Yes.
+
+[01:36:48] Ann Druffel:  
+In other words, you had a- you were aware of the passage of time?
 
 [01:36:53] Caller 5 (Tony):  
 Yes.
@@ -2615,11 +2621,14 @@ Ann?
 [02:27:14] Caller 20 (Mona):  
 That might sound kind of strange, but-
 
-[02:27:15] Art Bell:  
-No, no, no, no.
+[02:27:14] Ann Druffel:  
+Well-
 
-[02:27:17] Ann Druffel:  
-No. No, I'm not oriented toward that way. I had. I wrote a book with a very fine psychic called Armand Marcotte. It's called Past Lives: Future Growth, and he had this theory of Western reincarnation, where you work out your problems, you know, your karma from a previous life in the present life, and this is the only way that I could accept reincarnation or the rejoining, the coming back of souls. I haven't read. Is it Peter Novak?
+[02:27:15] Art Bell:  
+No, no, no, I'm-
+
+[02:27:16] Ann Druffel:  
+No, no. No, I'm not oriented toward that way. I had. I wrote a book with a very fine psychic called Armand Marcotte. It's called Past Lives: Future Growth, and he had this theory of Western reincarnation, where you work out your problems, you know, your karma from a previous life in the present life, and this is the only way that I could accept reincarnation or the rejoining, the coming back of souls. I haven't read. Is it Peter Novak?
 
 [02:27:55] Art Bell:  
 Yes.

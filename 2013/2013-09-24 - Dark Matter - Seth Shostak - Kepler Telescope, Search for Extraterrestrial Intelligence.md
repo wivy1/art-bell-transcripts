@@ -668,7 +668,7 @@ Yeah, well, I think so, but hey, I mean, maybe you'll prove me wrong. But this i
 All right, all right, all right, fine, fine, all right, fine. Let's do this, Seth. Let's say that a signal came from 50 light years away, and we decode the signal, and the decoding essentially says, "Hello there, we are your makers. We seeded your planet x number of millions of years ago, and we're going to be coming to visit you." But you know that's oversimplified, but essentially that's what the message would say: "We are your makers."
 
 [01:17:03] Seth Shostak:  
-Well,
+Mm-hmm. Well,
 
 [01:17:05] Art Bell:  
 Yeah, there was kind of a lilt to your voice there.
@@ -728,7 +728,13 @@ Well, there are people who've said it could be on purpose. That maybe there are 
 Now, well, I mean, look at us, Seth. If we could do it, we would do it. If we could send life elsewhere, we would do it.
 
 [01:21:09] Seth Shostak:  
-Yeah, and we have done it in a way. We sent it to Mars quite accidentally, but we got
+Yeah, and we have done it in a way. We sent it to Mars quite accidentally,
+
+[01:21:12] Art Bell:  
+Right.
+
+[01:21:13] Seth Shostak:  
+But we got-
 
 [01:21:13] Art Bell:  
 Right.
@@ -942,10 +948,10 @@ I do. I hate the dentist. I worry a great deal about it.
 The facts are, in all of recorded history, I don't think a single person is known to have been killed by one of these asteroids. On the other hand,
 
 [01:46:34] Art Bell:  
-Yeah,
+Yet. Yet.
 
 [01:46:35] Seth Shostak:  
-Yeah, yeah, and maybe in antiquity, before they wrote things down, you know, maybe 50,000 years ago, there were people killed. So we don't know. It's also the case that if you do the statistics, it turns out that unless we do something to forestall this, your chances of being killed by an asteroid are greater than your chances of being killed in a commercial airline accident.
+Yet. And maybe in antiquity, before they wrote things down, you know, maybe 50,000 years ago, there were people killed. So we don't know. It's also the case that if you do the statistics, it turns out that unless we do something to forestall this, your chances of being killed by an asteroid are greater than your chances of being killed in a commercial airline accident.
 
 [01:46:56] Art Bell:  
 There you have it.
@@ -1023,10 +1029,22 @@ Yeah, well, they had more, they had a bigger food requirement every day than we 
 All right, so let's say something 5 or 6 miles in size is coming toward us. What could we do about it?
 
 [01:53:50] Seth Shostak:  
-Well, there are various approaches. One is you could just buy a lot of frozen pizza and head for the hills and wait it out, and just hope it didn't hit you. But if it's 5 or 6 miles in diameter, that's going to be so destructive that you really do have to do something about it because it doesn't matter which hills you go to, you're going to.
+Well, there are various approaches. One is you could just buy a lot of frozen pizza and head for the hills and wait it out, and just hope it didn't hit you. But if it's 5 or 6 miles in diameter, that's going to be so destructive that you really do have to do something about it because it doesn't matter which hills you go to, you're going to suffer.
 
-[01:54:06] Art Bell:  
-No, no, see, I'm not saying where do you run to. I'm saying what do we do about it? As in, we don't have much of a space program right now. We don't even have a shuttle, as a matter of fact. So
+[01:54:05] Art Bell:  
+Yeah. No, see,
+
+[01:54:06] Seth Shostak:  
+So-
+
+[01:54:07] Art Bell:  
+I'm not saying where do you run to. I'm saying what do we do about it?
+
+[01:54:11] Seth Shostak:  
+Yeah.
+
+[01:54:11] Art Bell:  
+As in, we don't have much of a space program right now. We don't even have a shuttle, as a matter of fact. So
 
 [01:54:18] Seth Shostak:  
 That's true.
@@ -1947,16 +1965,22 @@ Yes, yeah.
 Sure, these things. Some of them can change very quickly. That's not necessarily a very good strategy for life, by the way, because if you get a good design, you don't want to change too quickly. Most changes are for the worst, not for the better. But you know, it's not impossible. It strikes me as very unlikely, but it's not impossible. And NASA does worry about this, not in terms of alien spacecraft coming along and you know releasing bugs into our atmosphere by accident or whatever.
 
 [03:05:51] Art Bell:  
-Right.
+Right, right.
 
 [03:05:51] Seth Shostak:  
 But they do worry about, for example, if you bring samples back from Mars,
 
 [03:05:56] Art Bell:  
-Right?
+Mm-hmm.
 
-[03:05:58] Seth Shostak:  
-You know, could you be bringing some sort of pathogen back here, so you know they put them in isolation boxes and they make sure that there's nothing dangerous in there. So, I mean, it's a serious enough problem that they might worry about it. I'll tell you what I think is a much more worrisome problem is the fact that these days there are plenty of people doing what's called biohacking, where they buy some you know equipment off of eBay or wherever you can buy it for very little money, and you can you know make a bacteria that glow in the dark or whatever. But you could also make pathogens, and I think that that's a much more immediate threat.
+[03:05:57] Seth Shostak:  
+Right. You know, could you be bringing some sort of pathogen back here? So,
+
+[03:06:02] Art Bell:  
+Mm-hmm.
+
+[03:06:02] Seth Shostak:  
+You know they put them in isolation boxes and they make sure that there's nothing dangerous in there. So, I mean, it's a serious enough problem that they might worry about it. I'll tell you what I think is a much more worrisome problem is the fact that these days there are plenty of people doing what's called biohacking, where they buy some you know equipment off of eBay or wherever you can buy it for very little money, and you can you know make a bacteria that glow in the dark or whatever. But you could also make pathogens, and I think that that's a much more immediate threat.
 
 [03:06:32] Art Bell:  
 Yes, I'm going to have some experts on that, and we're going to talk about it because I think that's what'll get us more than anything else. The little things. You're on the air with Seth on Dark Matter. Hello.
@@ -2123,10 +2147,19 @@ Yes.
 [03:13:19] Caller 15:  
 Okay, so that's the pinnacle of our civilization. Now, I submit to you that on a cosmological scale, the light speed is known to be the slowest, and I do mean universally, fundamentally, the slowest method of communication. So why wouldn't a civilization simply throw the towel in and say, "Look, we know this is not going to work. We're just going to wait until we figure out how to get between these great distances, and then we'll communicate."
 
-[03:13:47] Seth Shostak:  
-Well, if they knew that they were going to develop that, maybe they would make that decision. But you know, what if you could go back to 1492 and talk to Chris Columbus there in Spain and say, "You know, Chris, it's possible to cross the Atlantic in six hours in an uncomfortable seat, eating peanuts off your lap. So forget these wooden ships." I mean, is he going to sit around and wait for that? He might, but I doubt it. I think he'd just say, look, maybe the wooden ship's good enough.
+[03:13:47] Art Bell:  
+Hmm.
 
-[03:14:18] Art Bell:  
+[03:13:47] Seth Shostak:  
+Well, if they knew that they were going to develop that, maybe they would make that decision. But you know, what if you could go back to 1492 and talk to Chris Columbus there in Spain and say, "You know, Chris, it's possible to cross the Atlantic in six hours in an uncomfortable seat, eating peanuts off your lap. So forget these wooden ships." I mean, is he going to sit around and wait for that? He might,
+
+[03:14:14] Caller 15:  
+Oh, Seth-
+
+[03:14:14] Seth Shostak:  
+But I doubt it. I think he'd just say, look, maybe the wooden ship's good enough.
+
+[03:14:18] Caller 15:  
 I think it's a great argument, but Seth, I think you're trying to go to the moon on a tricycle. I think you've got all the effort and gumption, and you really want to make it there, but the technology and the science is just not there. It's too vast. I don't care if you're using 21-centimeter radio or lasers. It's just it's a needle in the haystack. No one's going to use it. They're going to wait until they have a technology that can actually be done.
 
 [03:14:38] Seth Shostak:  
@@ -2136,10 +2169,10 @@ All right. So what you're suggesting is don't do the experiment. Sit around and 
 Well, you're the experiment. Well, you're only on one side of the experiment. Experiment's only listening, not sending so much. So I mean, why don't we look at other possibilities? Somebody brought up these other things. Like, okay, let me ask you this then, Seth. Is there another form that is not electromagnetic that is not within you know from an audio spectrum all the way to an X-ray spectrum that we could somehow receive that would allow us to communication?
 
 [03:15:08] Seth Shostak:  
-Well, Art brought up gravity waves a little earlier in the discussion, and you know those are not electromagnetic waves. So yeah, you could conceivably communicate that way. You could use neutrinos. You could just send a beam of neutrinos and turn them on and off very quickly, and that way send information. You could. Some guys at Rutgers said the best thing to do is to load up a rocket with a lot of Blu-ray discs filled with data and just rocket it.
+Well, Art brought up gravity waves a little earlier in the discussion, and you know those are not electromagnetic waves. So yeah, you could conceivably communicate that way. You could use neutrinos. You could just send a beam of neutrinos and turn them on and off very quickly, and that way send information. You could. Some guys at Rutgers said the best thing to do is to load up a rocket with a lot of Blu-ray discs filled with data and just rocket it out there.
 
 [03:15:31] Caller 15:  
-Oh, that's just silly. But I mean, come on, honestly,
+Oh, that's just silly. But I mean, come on, honestly, Seth, don't you-
 
 [03:15:33] Seth Shostak:  
 It's not so silly. It's the fastest bit rate of any of these schemes. It's just that the first bit takes a long time to get there, but you get lots of bits.

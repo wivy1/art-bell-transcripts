@@ -154,7 +154,7 @@ Do you? Do you think he knows that his words are carried?
 He knows that a lot of credence is given to his words. I have to say one thing that Skipp mentioned, he said that these words were premeditated.
 
 [00:16:33] Art Bell:  
-Yes, well, he said that because they apparently had the graphic to go up on the screen as he was.
+Yes, well, he said that because they apparently had the graphic to go up on the screen as he was saying-
 
 [00:16:39] Danuta Soderman:  
 That is, that graphic comes on after the live show is done, and then the show is taped live.
@@ -543,19 +543,19 @@ You're not letting me finish the story, James. Well, you go on. I'm not under in
 It is though, Richard. Fair to ask, how would you prove that that was true?
 
 [00:52:22] Richard C. Hoagland:  
-Because I'm going to put him in touch with Charlie Wyckoff. All right.
+Because I'm going to put him in touch with Charlie Wyckoff.
 
-[00:52:26] James Collier:  
-That's-
+[00:52:25] James Collier:  
+All right. That's-
 
 [00:52:26] Richard C. Hoagland:  
 Charlie's own records.
 
-[00:52:28] James Collier:  
-Let's drop that point until I can get to Charlie.
+[00:52:27] James Collier:  
+Let's drop that point until I can get to Charlie Wyckoff.
 
 [00:52:29] Richard C. Hoagland:  
-Charlie's own records are separate from Kodak. All right. Now let me leap ahead of the story. The reason I was interested in the film in later years, long after my association with Mr. Wyckoff, is because it's the film record of what they shot on the moon and from lunar orbit, which is the basis of our hypothesis that there are alien structures built by somebody that NASA went and photographed and then has hid from the American people and rest of the world for over 30 years. So the cornerstone of the evidentiary file is a photographic record. If we don't have photographs of those structures, ergo, there can be no structures that we can prove. So I'm extremely interested in the photographic process of documentation. That's why I've been pursuing the photographic angle for so long.
+Charlie's own records are separate from Kodak's. All right. Now let me leap ahead of the story. The reason I was interested in the film in later years, long after my association with Mr. Wyckoff, is because it's the film record of what they shot on the moon and from lunar orbit, which is the basis of our hypothesis that there are alien structures built by somebody that NASA went and photographed and then has hid from the American people and rest of the world for over 30 years. So the cornerstone of the evidentiary file is a photographic record. If we don't have photographs of those structures, ergo, there can be no structures that we can prove. So I'm extremely interested in the photographic process of documentation. That's why I've been pursuing the photographic angle for so long.
 
 [00:53:17] Art Bell:  
 So you can lead him then to the proof.
@@ -840,7 +840,7 @@ No, no, that I said that's one explanation.
 And what's the other?
 
 [01:07:46] Richard C. Hoagland:  
-The other explanation is that because this was in the late '60s and early '70s, 30 years before the rise of computer technology, if you wanted to fake a picture, if you basically wanted to hide something so obvious that you couldn't do it in a computer because the computer didn't exist yet to do it, you'd have to fake it photographically. So some of the photographs that I think James has looked at that show remarkable anomalies are in fact studio
+The other explanation is that because this was in the late '60s and early '70s, 30 years before the rise of computer technology, if you wanted to fake a picture, if you basically wanted to hide something so obvious that you couldn't do it in a computer because the computer didn't exist yet to do it, you'd have to fake it photographically. So some of the photographs that I think James has looked at that show remarkable anomalies are in fact studio shots.
 
 [01:08:15] James Collier:  
 I agree.
@@ -2179,7 +2179,7 @@ That's depending upon the energy and the strains and all that. Look, there are n
 All right. So anyway, Van Allen says this in his paper, and it was standard up to that point, 1961, that you could not travel through the belt. He didn't say paper would stop it or that aluminum would stop it. He said you needed extraordinary protection from radiation in space. The solar flares being trapped on the in the Earth.
 
 [02:10:22] Richard C. Hoagland:  
-No, you've introduced a second variable. We're talking about the constant belts versus what happens during a solar flare event. The Apollo astronauts did not go to and from the moon during any solar flare.
+No, you've introduced a second variable. We're talking about the constant belts versus what happens during a solar flare event. The Apollo astronauts did not go to and from the moon during any solar flare event.
 
 [02:10:35] James Collier:  
 As a matter of fact, in 1972, it was one of the worst flares ever done, according to the material that Ralph Rene gathered, and it was

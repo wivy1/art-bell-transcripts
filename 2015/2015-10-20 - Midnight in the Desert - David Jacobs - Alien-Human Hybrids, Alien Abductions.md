@@ -122,7 +122,13 @@ Right.
 You know, in other words, it's been going on a long time.
 
 [00:24:09] David Jacobs:  
-We don't have the evidence for cows and horses being abducted, that is, enough evidence to make a strong case for it. We know that they're interested in them. We know that they have a vague passing interest in a dog or a cat or something, but it's humans that they're focused on. They're definitely focused on humans.
+We don't have the evidence for cows and horses being abducted, that is, enough evidence to make a strong case for it. We know that they're interested in them. We know that they have a vague passing interest in a dog or a cat or something, but it's humans that they're focused on.
+
+[00:24:31] Art Bell:  
+Got it.
+
+[00:24:31] David Jacobs:  
+They're definitely focused on humans.
 
 [00:24:32] Art Bell:  
 Got it.
@@ -316,7 +322,13 @@ Well, I don't know. It's for them everything is a learning situation. In other w
 Maybe they didn't need to ask about that. Maybe their own observations had already told them all they needed to know.
 
 [00:48:35] David Jacobs:  
-That is entirely possible. My guess was, though, and I still think that this is true, is that we will be living under these structures of the leaders of the group of the what I call the insectalins, the insect-like ones, who apparently appear to be the ones in control, the ones in charge, that they will have the structures. And when you take a look at what's going on on board the UFO, everybody is bred for a task. Everybody knows exactly what they're doing. Everything runs smoothly, from what we can tell. Every once in a while, there's a problem. An abductee will get loose and run down a hallway. They have they know how to. There's a standard operating practice for them to deal with that. They've probably seen this a million times, and everything runs extremely smoothly. I don't know how this thing is going to be played out. I don't know if they're going to take over the White House or anything like that. I don't know if they'll just control the president or anything like that. Or you know, I. And the interesting thing about that, once again, in all these I don't know situations, it all leads to the authenticity of the accounts that we hear from abductees. Because if they were making it up, if it was fake, if they were it was just psychological, they would make up what was going to happen in the future as well. They just make it up. The aliens told me that they were going to sit in the Oval Office, you know, they don't know what an Oval Office is. My guess is they don't know what a president is. They don't know what the name of the country is, the United States of America.
+That is entirely possible. My guess was, though, and I still think that this is true, is that we will be living under these structures of the leaders of the group of the what I call the insectalins, the insect-like ones, who apparently appear to be the ones in control, the ones in charge, that they will have the structures. And when you take a look at what's going on on board the UFO, everybody is bred for a task. Everybody knows exactly what they're doing. Everything runs smoothly, from what we can tell. Every once in a while, there's a problem. An abductee will get loose and run down a hallway. They have they know how to. There's a standard operating practice for them to deal with that. They've probably seen this a million times, and everything runs extremely smoothly. I don't know how this thing is going to be played out. I don't know if they're going to take over the White House or anything like that. I don't know if they'll just control the president or anything like that. Or you know, I. And the interesting thing about that, once again, in all these I don't know situations, it all leads to the authenticity of the accounts that we hear from abductees. Because if they were making it up, if it was fake, if they were it was just psychological, they would make up what was going to happen in the future as well.
+
+[00:50:11] Art Bell:  
+Sure.
+
+[00:50:11] David Jacobs:  
+They just make it up. The aliens told me that they were going to sit in the Oval Office, you know, they don't know what an Oval Office is. My guess is they don't know what a president is. They don't know what the name of the country is, the United States of America.
 
 [00:50:27] Art Bell:  
 Or there's another possibility, professor, and that is that they don't care because the way they're doing it right now, they don't need to care.
@@ -409,10 +421,10 @@ And what stage would you imagine that to be?
 Young adult, late adolescence, young adult.
 
 [00:59:08] Art Bell:  
-Oh.
+Oh, okay.
 
 [00:59:10] David Jacobs:  
-And they're moving in in apartments in twos, threes, and fours.
+For moving in. And they're moving in in apartments in twos, threes, and fours.
 
 [00:59:15] Art Bell:  
 Okay, got it. Got it. Got it. Got it. All right. So this is the reason abductees need to help them. They need to teach them about how to live every day, how to go to the supermarket, how to do a million different things that you have to do-
@@ -1024,9 +1036,15 @@ The whole thing makes me uneasy. I'm trying to get to these people.
 Hello there, you're on the air with Professor Jacobs.
 
 [01:56:45] Caller 7:  
+Hi, Art.
+
+[01:56:45] Art Bell:  
 Hello.
 
-[01:56:47] Art Bell:  
+[01:56:46] Caller 7:  
+Can you hear me?
+
+[01:56:46] Art Bell:  
 Hi. Yes, you.
 
 [01:56:48] Caller 7:  

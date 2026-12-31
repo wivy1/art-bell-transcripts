@@ -287,7 +287,19 @@ That they did plow into the buildings. That it wasn't missiles. It seemed to me 
 Right?
 
 [00:26:59] Art Bell:  
-And that's what happened and since we've been going after Al Qaeda in Afghanistan and to some degree even in Iraq now, I suppose. And that's the truth of it. So it's not that- It's not more complicated than that. It's not a plot hatched out of the White House at the CIA. And the moment you say something that has a fair amount of logic like that, an Occam's razor-like thing, it's unbelievable. Anyway-
+And that's what happened and since we've been going after Al Qaeda in Afghanistan and to some degree even in Iraq now, I suppose. And that's the truth of it. So-
+
+[00:27:13] Caller 6:  
+Yeah.
+
+[00:27:13] Art Bell:  
+It's not that- It's not more complicated than that. It's not a plot hatched out of the White House at the CIA.
+
+[00:27:19] Caller 6:  
+No.
+
+[00:27:19] Art Bell:  
+And the moment you say something that has a fair amount of logic like that, an Occam's razor-like thing, it's unbelievable. Anyway-
 
 [00:27:28] Caller 6:  
 Yeah, they're- Yes, they're burning Art Bell effigies out in the street because how dare you admit that there might be another way of looking at things?
@@ -1928,7 +1940,7 @@ Well, you know that's money. That's big money. You get a sign up there, you know
 Now, I think that it's much that kind of thing is not a real worry for a lot of technical engineering reasons.
 
 [02:27:19] Art Bell:  
-Well, there -
+Well, there have, actually-
 
 [02:27:19] Robert Zimmerman:  
 There are other things they can do that are more effective, and have been doing. Like Coca-Cola and Pepsi have done repeated commercials in orbit with the Russians.
@@ -2132,7 +2144,7 @@ Okay, well, I'll-
 You do have the military program in space is large and robust and has its goals, but its goals are not to go to the moon because the moon does not have any at this stage, at least military value.
 
 [02:39:49] Art Bell:  
-I don't know. You would think the moon would have strategic value.
+I don't know. You would think the moon would have strategic value. I mean-
 
 [02:39:52] Caller 21:  
 Very strategic is what it boils down to. Is what they were saying, and the reason they were going to pull it away from NASA is the bureaucratic reason they can use. You know, I don't know exactly all the terminology. I'm not really military. You know, some kind of executive privilege or something that they could use to get the money to go to do it.
@@ -2291,7 +2303,7 @@ Yes, sir.
 And I have a question for your guest. Is there a possibility that we could use the moon to protect us, a base on there to divert an asteroid from hitting our Earth?
 
 [02:46:22] Art Bell:  
-Ha ha.
+Aha.
 
 [02:46:23] Robert Zimmerman:  
 It's a good question.

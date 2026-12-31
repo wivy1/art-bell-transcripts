@@ -506,7 +506,13 @@ Well, it could be some of his lost notebooks.
 Do you ever wonder about that?
 
 [00:55:12] Michio Kaku:  
-It's conceivable. You know, he was an eccentric. You know, he lived in the New Yorker Hotel here in New York, and he was definitely afraid of being poisoned. And he had special cooks prepare his food every day, and as a consequence, it was pretty easy for RCA and other big corporations to perhaps swindle him. This, of course, is still historical conjecture. But the conjecture that a lot of the big boys, you know, were able to swindle him because he was not savvy with the law. He did not have teams of lawyers to protect his patents, and as a consequence, it was pretty easy for the big boys to rip off his inventions, which are now incorporated into the fabric of you know radio and television.
+It's conceivable. You know, he was an eccentric. You know, he lived in the New Yorker Hotel here in New York.
+
+[00:55:17] Art Bell:  
+Uh-huh.
+
+[00:55:17] Michio Kaku:  
+And he was deathly afraid of being poisoned. And he had special cooks prepare his food every day, and as a consequence, it was pretty easy for RCA and other big corporations to perhaps swindle him. This, of course, is still historical conjecture. But the conjecture that a lot of the big boys, you know, were able to swindle him because he was not savvy with the law. He did not have teams of lawyers to protect his patents, and as a consequence, it was pretty easy for the big boys to rip off his inventions, which are now incorporated into the fabric of you know radio and television. But-
 
 [00:55:55] Art Bell:  
 Professor, why do you think so many people like Tesla, and like so many other great minds, operate part of the time on tilt? I mean they're kind of mixed. They're a little bit sort of out there on the edge in most social ways. Not quite right.
@@ -1259,10 +1265,22 @@ That's right. And nanotechnology, by the way, is going to be a big business with
 Gray goo,
 
 [01:49:45] Michio Kaku:  
-Gray goo that is self-replicating molecules that simply reproduce themselves like a virus and simply reproduce themselves so that you know we humans are pushed out of existence by a gray goo. However, I should point out that even if we have a desktop computer and we ask a computer to replicate itself, he can't do it. Even machines that are the size of a table, it would be quite difficult to build a machine that could replicate itself.
+Gray goo that is self-replicating molecules that simply reproduce themselves like a virus and simply reproduce themselves so that you know we humans are pushed out of existence by a gray goo. However, I should point out that even if we have a desktop computer-
+
+[01:50:02] Art Bell:  
+Mm.
+
+[01:50:02] Michio Kaku:  
+And we ask a computer to replicate itself-
+
+[01:50:04] Art Bell:  
+Mm-hmm.
+
+[01:50:05] Michio Kaku:  
+He can't do it. Even machines that are the size of a table, it would be quite difficult to build a machine that could replicate itself.
 
 [01:50:13] Art Bell:  
-But isn't the basic job of nanotechnological machines replication? So that's a sort of a basic thing it does is replication. It's
+But isn't the basic job of nanotechnological machines replication? So that's a sort of a basic thing it does is replication. It's how-
 
 [01:50:22] Michio Kaku:  
 No, but you see that has not been done yet.

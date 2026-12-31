@@ -535,7 +535,13 @@ Right.
 [01:41:57] Jim Sparks:  
 "Nothing's going to hurt you. They're going to take you on board. They're going to teach you this alphabet," and then the telepathic voice from the alien says, "You're telling her too much. Just calm her." And so then there was a guy.
 
-There was one man that was standing up, and he was standing up next to me, and he was the only one that was standing there. And this is a person that all these abductions that I later on saw when I got back home, because of all the people I did have abductions where I could see people on other people instead of being trapped into that room, and that's where this was moving to. But that one particular person I did get to see back home, and it was interesting how that turned out. And I can talk a little bit about him as I go into this part of it, and so I calmed her. And this guy that was standing up, which I didn't mention earlier, he was the only the one was standing, and he was dazed. He was saying, "I was driving in my car. I was driving in my car. I was driving in my car." So he had got abducted, and he was riding along in his vehicle. So you could imagine how he was feeling. Yeah, and so
+There was one man that was standing up, and he was standing up next to me, and he was the only one that was standing there. And this is a person that all these abductions that I later on saw when I got back home, because of all the people I did have abductions where I could see people on other people instead of being trapped into that room, and that's where this was moving to. But that one particular person I did get to see back home, and it was interesting how that turned out. And I can talk a little bit about him as I go into this part of it, and so I calmed her. And this guy that was standing up, which I didn't mention earlier, he was the only the one was standing, and he was dazed. He was saying, "I was driving in my car. I was driving in my car. I was driving in my car." So he had got abducted, and he was riding along in his vehicle. So you could imagine
+
+[01:43:08] Art Bell:  
+Sure.
+
+[01:43:08] Jim Sparks:  
+You know, how he was feeling. Yeah, and so
 
 [01:43:10] Art Bell:  
 He was riding, Jim, or he was driving?
@@ -821,10 +827,10 @@ As you probably know, that was an era where there were a lot of downed crafts. W
 Well, we certainly do know that all of this began when we did drop the bomb. When we were testing the bomb, when we dropped the bomb, there was an immense number of UFO sightings, and as you pointed out, crashes. There were crashes. So maybe you're right. Maybe they got in each other's way.
 
 [02:33:16] Jim Sparks:  
-Well, you know, according to them, this is what took place, and I surmise it to be that period. They actually came down and did the right thing. They followed the proper protocol. They went to the government leaders, leaders of the world, and got with them and said, "This is what we think you should do, and this is why, and because they're involved." And they gave a message is that they would like to see the human species evolve, and part of evolving is to clean up our own backyard, so to speak, so we can join the galactic neighborhood. So that's the positive aspect. That's what I mean about this. So we can be part of what this cosmos, this galaxy, this universe has to offer, because there's action going on all the time out there, and we're not a part of it. And so they said what they did was when they came to these people that they exchanged. We said we weren't ready. That according to them, this is what I was advised that our people aren't ready for this, and that we would need time. And so agreements were made, and according to them, there's not one single agreement that we ever kept. When I say we, I mean the people at the time in charge, up to this day. They said that they gave they wanted this to stop nuclear, and I don't know why they were so specific in biological weapons. They didn't want to see that anymore, and you know we were in the forefront. So I'm talking about America. I'm talking about USA. You know, we've seen I can't in my time I've seen different people from different parts of the world, and you know either Hispanic and I've seen Asian and I've seen you know in all these abductions. So, but we were the people on top of that at the day, and in exchange they gave technologies to better this planet. They were used. They could be used to clear the skies, take the toxins out of the water, just advanced stuff.
+Well, you know, according to them, this is what took place, and I surmise it to be that period. They actually came down and did the right thing. They followed the proper protocol. They went to the government leaders, leaders of the world, and got with them and said, "This is what we think you should do, and this is why, and because they're involved." And they gave a message is that they would like to see the human species evolve, and part of evolving is to clean up our own backyard, so to speak, so we can join the galactic neighborhood. So that's the positive aspect. That's what I mean about this. So we can be part of what this cosmos, this galaxy, this universe has to offer, because there's action going on all the time out there, and we're not a part of it. And so they said what they did was when they came to these people that they exchanged. We said we weren't ready. That according to them, this is what I was advised that our people aren't ready for this, and that we would need time. And so agreements were made, and according to them, there's not one single agreement that we ever kept. When I say we, I mean the people at the time in charge, up to this day. They said that they gave they wanted this to stop nuclear, and I don't know why they were so specific in biological weapons. They didn't want to see that anymore, and you know we were in the forefront. So I'm talking about America. I'm talking about USA. You know, we've seen I can't in my time I've seen different people from different parts of the world, and you know either Hispanic and I've seen Asian and I've seen you know in all these abductions. So, but we were the people on top of that at the day, and in exchange they gave technologies to better this planet. They were used. They could be used to clear the skies, take the toxins out of the water, just advanced stuff that probably-
 
 [02:35:30] Art Bell:  
-To whom was the yes? To whom was this technology given?
+To whom was the- Yes. To whom was this technology given?
 
 [02:35:35] Jim Sparks:  
 Well, they didn't say names and they didn't point fingers and they didn't say specific names. But it graduated to be what we would consider the darkest of the black ops today. So those are the ones. And well, in my experience, you've got three forms of government, and this is how I see it. This is how Jim sees it. We've got the government at face value, the one that we deal with every day, the general public does.
@@ -995,16 +1001,28 @@ Well, no one's ever asked me that. I just mean I have. I mean, I have nothing to
 That doesn't answer my question. In other words, look, what you're saying is so important to the world, so important to people, and you know, people are sitting out there digesting what you're saying tonight, and probably saying, you know, it sounds good, it sounds right, but if you came back with the results of a lie detector test and it said you were being truthful, boy, oh boy, would that, you know, add a gigantic weight to your story?
 
 [02:58:59] Jim Sparks:  
-Well, I mean, I wouldn't object to it, and you know, this is how I always come out with this. I know that what I have to say, there's going to be a tremendous amount of people, and this is what I've learned over the years. Right. I, you know, you're going to have people that are going to throw, you know, eggs and tomatoes at you.
+Well, I mean, I wouldn't object to it, and you know, this is how I always come out with this. I know that what I have to say, there's going to be a tremendous amount of people, and this is what I've learned over the years.
+
+[02:59:15] Art Bell:  
+Right.
+
+[02:59:15] Jim Sparks:  
+I, you know, you're going to have people that are going to throw, you know, eggs and tomatoes at you.
 
 [02:59:19] Art Bell:  
 Oh yes.
 
 [02:59:20] Jim Sparks:  
-Say, "This is, this, this is phooey."
+Say, "This is, this, this is phooey." And actually I respect- I-
 
 [02:59:23] Art Bell:  
-And well, you know the story. You know the story, right, about incredible claims and all that, requiring incredible, yeah.
+Well, you know the story. You know the story, right, about incredible claims and all that, requiring
+
+[02:59:28] Jim Sparks:  
+Sure.
+
+[02:59:28] Art Bell:  
+Incredible- yeah. Mm-hmm.
 
 [02:59:30] Jim Sparks:  
 Well, I actually I respect a lot of that because it wasn't too long ago. Well, it's been a long time now that I would have been the same way, until it happens to you, and so and then. But what I've what has surprised me over the years is, is that it's kind of a popular thing to have me when I speak because I'm finding out that people aren't as critical as I thought they would be, and they're not coming out that hard. So you know, almost all the time, I you know, I'm going to get the - you know.
@@ -1175,7 +1193,7 @@ Some of them, over the years, particularly in the early years, I would say, had 
 It sure would.
 
 [03:11:16] Jim Sparks:  
-Circumstances, yeah, yeah.
+Considering the circumstances, yeah, yeah.
 
 [03:11:19] Art Bell:  
 All right, let's go to Lauren in Illinois.
@@ -1235,7 +1253,7 @@ And yeah, over the years, I definitely have picked up on that. Definitely.
 All right, to Canada up north, and John.
 
 [03:14:45] Caller 11 (John):  
-Hello. Yeah, just a quick question there for your guest, or Jim. Good day, Mike. Did you ever ask them by chance? Because I know I would if they had any hands in the pyramids or the Aztec ones. Evidence of them being here.
+Hello. Yeah, just a quick question there for your guest, or Jim. G'day, mate. Did you ever ask them by chance? Because I know I would if they had any hands in the pyramids or the Aztec ones. Evidence of them being here.
 
 [03:15:02] Art Bell:  
 Okay, did they have any hand in the construction, the design, whatever of the pyramids?

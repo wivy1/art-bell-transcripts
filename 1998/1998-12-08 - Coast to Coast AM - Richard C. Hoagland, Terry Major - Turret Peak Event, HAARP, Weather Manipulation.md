@@ -100,12 +100,12 @@ Snow is made of crystalline flakes.
 Sure.
 
 [00:11:07] Richard C. Hoagland:  
-Which are, guess what, tetrahedral. They're actually hexagonal, and no two snowflakes are alike.
+Which are, guess what, tetrahedral. They're actually hexagonal, and no two snowflakes are alike. We've all heard that, all right?
 
 [00:11:14] Art Bell:  
-We've all heard that, all right. We have heard that.
+We have heard that.
 
-[00:11:14] Richard C. Hoagland:  
+[00:11:15] Richard C. Hoagland:  
 There are trillions of snowflakes in this storm right over central Arizona, snowing on Phoenix. And at about 8:07 on Sunday evening Greenwich time, which was Sunday afternoon Phoenix time, right when the center of the state is socked in, pow! You have this beautiful, perfect bullseye ring of snow, all organized, all polarized, all ordered into a stunning circular geometry, just for one snapshot, one one-hour snapshot. And simultaneous, because of your friend Charlie Plyler, we get an electromagnetic pulse.
 
 [00:11:54] Art Bell:  
@@ -331,7 +331,13 @@ Now you took photographs.
 We took photos. I've been going through them trying to get them up on my little website, and I haven't got them all up yet. I've been working with Snappy tonight trying to get some of the video cut into some snapshots.
 
 [00:24:42] Richard C. Hoagland:  
-We have some from your partner. We have one shot in the Enterprise website showing you know at the top around 4:30, right? Beautiful, clear with some wispy hanging stuff, but it basically looks pretty amazing.
+We have some from your partner. We have one shot in the Enterprise website showing you know at the top around 4:30.
+
+[00:24:50] Terry Major:  
+Right.
+
+[00:24:50] Richard C. Hoagland:  
+Beautiful, clear with some wispy hanging stuff, but it basically looks pretty amazing.
 
 [00:24:55] Terry Major:  
 Right, I'm not sure that's Turret Peak.
@@ -442,7 +448,19 @@ Terry. When you were standing up there, I mean, I take it you have now seen the 
 Yes, I have.
 
 [00:30:02] Art Bell:  
-Okay, so you know what was going on all around you. I mean, all around you, and it was heavy, really, really heavy. Right? Is there any way in the world? I mean, you were looking out. Could you actually see the circle around you?
+Okay, so you know what was going on all around you. I mean, all around you, and it was heavy -
+
+[00:30:10] Terry Major:  
+Right.
+
+[00:30:10] Art Bell:  
+Really, really heavy.
+
+[00:30:12] Terry Major:  
+Right.
+
+[00:30:12] Art Bell:  
+Is there any way in the world? I mean, you were looking out. Could you actually see the circle around you?
 
 [00:30:19] Terry Major:  
 Well, the one circle that I saw was when we first entered the area, getting very close to the peak, and that's when it was open and clear sky. And that's the only time in the day that it was clear. As we got to the windmill and went beyond the windmill, it got heavier again, and we were afraid it was going to get dark.

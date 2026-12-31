@@ -410,10 +410,16 @@ Anyway, you're on. So, what's on your mind?
 Well, I, you know, I listened to a bunch of the JC calls, and I really got a good kick out of that. And I was wondering, did he ever mention anything about? I never actually heard him talk about the commandments. Of all things, I never actually heard him talk about the commandments.
 
 [00:34:10] Art Bell:  
-Well, I think he more or less accused me of breaking most of them without quite quoting them. But you are correct, right?
+Well, I think he more or less accused me of breaking most of them-
+
+[00:34:15] Caller 5:  
+Right.
+
+[00:34:15] Art Bell:  
+Without quite quoting them. But you are correct.
 
 [00:34:19] Caller 5:  
-And something that I did think was funny: the new revelation. What happened to the old one?
+Right. And something that I did think was funny: the new revelation. What happened to the old one?
 
 [00:34:27] Art Bell:  
 I don't know.
@@ -464,13 +470,25 @@ About who it is?
 Yeah.
 
 [00:35:47] Art Bell:  
-I wouldn't say. Okay. You know, I mean, libel laws would prevent us from saying somebody did it.
+I wouldn't say.
+
+[00:35:49] Caller 6 (Matt):  
+Okay.
+
+[00:35:49] Art Bell:  
+You know, I mean, libel laws-
+
+[00:35:51] Caller 6 (Matt):  
+Is that-
+
+[00:35:51] Art Bell:  
+Would prevent us from saying somebody did it.
 
 [00:35:56] Caller 6 (Matt):  
-Okay. And also, and
+Okay. And also-
 
 [00:35:57] Art Bell:  
-I don't certainly don't think Jim Dilettoso is the one. Jim Dilettoso does not run a laser light show.
+And I don't- certainly don't think Jim Dilettoso is the one. Jim Dilettoso does not run a laser light show.
 
 [00:36:06] Caller 6 (Matt):  
 Okay.
@@ -569,13 +587,13 @@ It might be. And I really do think, Art, that in those parts of the world where 
 Well, yeah, I wouldn't rule that out. In other words, if you're right about A, then you certainly might be right about B.
 
 [00:38:19] Caller 7:  
-I might. Now, are you ever going to have anyone on your program that is an ask that does astronomical reports?
+I might. Now, are you ever going to have anyone on your program that is an as- that does astronomical reports?
 
 [00:38:27] Art Bell:  
 That does what?
 
 [00:38:28] Caller 7:  
-It they're called professional astrologers and they do ask astronomical reports. You know, have you ever heard of those people?
+It- they're called professional astrologers and they do astronomical reports. You know, have you ever heard of those people?
 
 [00:38:39] Art Bell:  
 You mean like when you call up and say hi? I was born on so and so.
@@ -977,10 +995,10 @@ Right.
 But you put a stress on them, like heat or magnetic disturbances, and or energy waves that at least the public is not aware of, and you subject them to those things, then you get these failures. That's what I think we've been seeing all week with these crashes,
 
 [01:41:16] Art Bell:  
-Military crashes, more military crashes than we've seen in years,
+Military crashes, more military crashes than we've seen in years.
 
 [01:41:20] Gordon-Michael Scallion:  
-And it could be what something that may have happened, you know, with your satellite, or it could be something very logical like something, some, you know, a human error. But the coincidences today, statistically, are such that we have to question that something else is going on. I mean, I am totally amazed. I'm amazed that we're looking at the news at night and we're seeing 10, 12 degrees of rise in ocean temperature.
+Yeah. And it could be what- something that may have happened, you know, with your satellite, or it could be something very logical like something, some, you know, a human error. But the coincidences today, statistically, are such that we have to question that something else is going on. I mean, I am totally amazed. I'm amazed that we're looking at the news at night and we're seeing 10, 12 degrees of rise in ocean temperature.
 
 [01:41:50] Art Bell:  
 Yeah, we'll pick up on that. We're at the bottom there. I've got a break, so we'll be right back. Gordon-Michael Scallion is my guest, and we will be back.
@@ -1343,10 +1361,10 @@ How you doing, Mr. Scallion? It's a pleasure to get your views on some things. I
 All right,
 
 [02:32:40] Caller 12 (John):  
-And then lastly, I wanted to know there is something I think with respect to Nostradamus. There is something about a planetary alignment. Now I don't know. I guess it's open to interpretation that the planetary alignment would cause a. I heard this somewhere. There's going to be an alignment, and this, in fact, could cause a. Okay,
+And then lastly, I wanted to know there is something I think with respect to Nostradamus. There is something about a planetary alignment. Now I don't know. I guess it's open to interpretation that the planetary alignment would cause a. I heard this somewhere. There's going to be an alignment, and this, in fact, could cause a-
 
 [02:33:08] Art Bell:  
-Caller, caller, caller. 2005 is the planetary alignment, I believe, and these events are forecast now to occur far before that. But let's go back to a couple of the earlier ones, Gordon. The crop circles are amazing. They have become more complex and incredibly more frequent. Any comment on the crop circles?
+Okay, caller, caller, caller. 2005 is the planetary alignment, I believe, and these events are forecast now to occur far before that. But let's go back to a couple of the earlier ones, Gordon. The crop circles are amazing. They have become more complex and incredibly more frequent. Any comment on the crop circles?
 
 [02:33:32] Gordon-Michael Scallion:  
 The crop circles tie in with Earth changes very specifically, and a shift in consciousness. I felt it was so important that I devoted a whole chapter in my book Notes from the Cosmos on it, and basically, what these crop circles are, are messages for us. They're... we study them, and I also want to say that there's a percentage of those things, and which may be as high as 20%,
@@ -1361,13 +1379,13 @@ That are fraudulent. They're just boguses.
 I'm sure.
 
 [02:34:02] Gordon-Michael Scallion:  
-But the ones that there's magnetic residues, the ones that we see spiraling.
+But the ones that- where there's magnetic residues, the ones that we see spiraling.
 
 [02:34:07] Art Bell:  
 Yes.
 
 [02:34:08] Gordon-Michael Scallion:  
-Wait. I went there before they really began. My source told me they were going to come, tell me what the patterns would be like, and I went and I had a chance to explore that England in particular, and really got to see what I was seeing in visions. They're created by if you can imagine, you pass over, and then you're a spirit. You're a ghost, and so most of us might say, you know, okay, I see the possibility of that. That after death there is something else.
+Wheat. I went there before they really began. My source told me they were going to come, tell me what the patterns would be like, and I went and I had a chance to explore that England in particular, and really got to see what I was seeing in visions. They're created by if you can imagine, you pass over, and then you're a spirit. You're a ghost, and so most of us might say, you know, okay, I see the possibility of that. That after death there is something else.
 
 [02:34:40] Art Bell:  
 Yes.

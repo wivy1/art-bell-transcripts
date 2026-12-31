@@ -1578,7 +1578,7 @@ If it could intellectualize, if it could,
 And of course we are creating them in our image,
 
 [02:20:18] Art Bell:  
-as we may have been.
+As we may have been created.
 
 [02:24:41] Caller 1:  
 Good evening, fellas.
@@ -1932,13 +1932,25 @@ Yeah, because I thought I was going nuts. I was all alone.
 No, no, and I think you remember my saying when I was I hesitated and said yes. No, I think you remember my mentioning that it seems. This sounds terrible to say, but it's people who are associated with me or friends or now former friends who have had the bad experiences, and
 
 [02:32:04] Art Bell:  
-I'm beginning to feel the same aura, Brad. The whole thing concerns me. Careful before something else explodes in our studio. Oh, that's exactly right. Caller, thank you.
+I'm beginning to feel the same aura, Brad. The whole thing concerns me.
+
+[02:32:11] Brad Steiger:  
+Careful before something else explodes in Art's studio there.
+
+[02:32:14] Art Bell:  
+That's right. Oh, that's exactly right. Caller, thank you.
 
 [02:32:17] Caller 2 (Dave):  
 All right.
 
 [02:32:18] Art Bell:  
-All right, take care. Brad, I want to talk to you when we come back. Can you stay, by the way?
+All right, take care.
+
+[02:32:18] Caller 2 (Dave):  
+Bye-bye.
+
+[02:32:19] Art Bell:  
+Brad, I want to talk to you when we come back. Can you stay, by the way?
 
 [02:32:24] Brad Steiger:  
 Surely.

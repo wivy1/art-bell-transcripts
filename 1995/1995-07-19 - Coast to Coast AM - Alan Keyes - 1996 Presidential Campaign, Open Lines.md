@@ -150,7 +150,7 @@ Let's see how pro, really pro-life you are. You know, the big test, of course, i
 No abortion. The rape-incest exceptions have no ground in principle. You cannot punish an innocent human being for the sins of one of its parents. And the notion that you can take the life of an innocent child because the father is guilty of rape is, I think, a travesty of justice.
 
 [00:11:53] Art Bell:  
-What about the psychological survival of the victim?
+Mm-hmm. What about the psychological survival of the victim in this case?
 
 [00:11:59] Alan Keyes:  
 Well, I think that you would want to do everything you can, but I think that in the context of that moral universe, you know, the mother also I would would understand that the innocent life of the child is not to be abused for the sake of the father, and I think that that moral balance would, would, you know, properly counsel prevent psychological damage from being permanent.
@@ -868,10 +868,10 @@ Yes, sir.
 First of all, I wanted to express concern. I haven't heard Leonard call on any talk shows across the nation at all. I wonder if he's okay.
 
 [01:20:09] Art Bell:  
-Well, that's unknown. You're right. You're also right,
+Well, that's unknown. You're right. You're absolutely right.
 
-[01:20:13] Caller 5 (Bryce):  
-Leonard. He's ubiquitous. He's on every - he used to be on everywhere. But anyway, I got a question for you, Art.
+[01:20:12] Caller 5 (Bryce):  
+The king of talk radio, Leonard. He's ubiquitous. He's on every - he used to be on everywhere. But anyway, I got a question for you, Art.
 
 [01:20:19] Art Bell:  
 You know, if Leonard has died, you think he's up there?
@@ -1414,8 +1414,8 @@ If you look at every single law enforcement agency, and I've done this in Southe
 [01:48:23] Caller 9 (DJ):  
 And you will find a person of color in every single one.
 
-[01:48:26] Caller 8 (Charles):  
-If you the majority of people at the power structure and all- most of the supervisors are white men, I took a fireman's test about four years ago. I didn't even talk to a black person. I wasn't interviewed by a black person. I didn't see a black man.
+[01:48:24] Caller 8 (Charles):  
+The majority of people- if you- the majority of people at the power structure and all- most of the supervisors are white men, I took a fireman's test about four years ago. I didn't even talk to a black person. I wasn't interviewed by a black person. I didn't see a black man.
 
 [01:48:42] Caller 9 (DJ):  
 Maybe you were there on the wrong day, Charlie. Did you go back and find out if there was anyone in that position that happened to be out sick that day or on another assignment?
@@ -1475,10 +1475,22 @@ I don't give a damn what color your skin is, but unfortunately, there are a lot 
 You will never get rid of racism, Charlie, because racism is an idea.
 
 [01:49:57] Caller 8 (Charles):  
-Well, then it's a thought process.
+Well, then if it's a-
 
-[01:49:58] Caller 9 (DJ):  
-All you can do is try educate people. And my- the only thing that you are doing is digging your own affirmative action grave because you are really angering those racists out there.
+[01:49:57] Caller 9 (DJ):  
+It is a thought process.
+
+[01:49:58] Caller 8 (Charles):  
+Unfortunately-
+
+[01:49:59] Caller 9 (DJ):  
+All you can do is try to educate people.
+
+[01:50:00] Caller 8 (Charles):  
+Unfortunately, there are a lot of people-
+
+[01:50:02] Caller 9 (DJ):  
+And my- and the only thing that you are doing is digging your own affirmative action grave because you are really angering those racists out there.
 
 [01:50:12] Caller 8 (Charles):  
 You know something. You know something. A racist- you know, this is what I don't. This is what I don't like about you, conservative. You're really angering those racists out there.

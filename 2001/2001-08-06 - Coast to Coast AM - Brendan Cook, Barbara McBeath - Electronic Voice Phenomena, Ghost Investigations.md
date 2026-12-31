@@ -1829,7 +1829,10 @@ A brand new tape,
 And a brand new, never recorded upon tape,
 
 [01:48:33] Barbara McBeath:  
-Fresh batteries,
+Fresh batteries.
+
+[01:48:35] Art Bell:  
+And a-
 
 [01:48:35] Barbara McBeath:  
 And a desire.
@@ -2099,7 +2102,7 @@ Okay. And what sort of things?
 We've gotten the orbs, ectoplasm. We've got shadow human form. We've gotten
 
 [02:03:54] Brendan Cook:  
-Actually gotten apparition.
+Actually gotten apparitions there now.
 
 [02:03:54] Barbara McBeath:  
 Apparition walking by me and Sean, guy that was there at the location at this school.
@@ -2108,6 +2111,9 @@ Apparition walking by me and Sean, guy that was there at the location at this sc
 And this is all on your website.
 
 [02:04:05] Barbara McBeath:  
+Yes.
+
+[02:04:05] Brendan Cook:  
 Yes.
 
 [02:04:06] Art Bell:  
@@ -2318,7 +2324,13 @@ Those are two different things.
 All right, Wildcard line, you're on the air with Barbara McBeath and Brendan Cook. Hello.
 
 [02:16:28] Caller 9 (Karen):  
-Yes. Hi, Barbara and Brendan, hello. This is Karen, WMT 600, Cedar Rapids, Iowa. I would just like to say number fourteen and number seventeen sound distinctly like: number fourteen, "My name is Jack O."
+Yes. Hi, Barbara and Brendan.
+
+[02:16:31] Barbara McBeath:  
+Hello.
+
+[02:16:31] Caller 9 (Karen):  
+This is Karen, WMT 600, Cedar Rapids, Iowa. I would just like to say number fourteen and number seventeen sound distinctly like: number fourteen, "My name is Jack O."
 
 [02:16:44] Art Bell:  
 Really?
@@ -2690,7 +2702,7 @@ And then another one. Well, then some of the others we couldn't really make out 
 Yeah, do.
 
 [02:29:16] Brendan Cook:  
-If you have the capability to transfer those to WAV files, we'd love to hear them.
+Yeah, if you have the capability to transfer those to WAV files, we'd love to hear them.
 
 [02:29:19] Caller 14:  
 Yeah.
@@ -2759,7 +2771,13 @@ Exactly. Especially almost like it's breaking through a barrier.
 Yeah, yeah, especially when if you hear you know like one of you guys talking, and then right after that you hear the voice and it's completely different.
 
 [02:31:46] Barbara McBeath:  
-Yes, there's a completely different quality to it.
+Yes, there's a-
+
+[02:31:46] Brendan Cook:  
+Exactly.
+
+[02:31:47] Barbara McBeath:  
+A completely different quality to it.
 
 [02:31:50] Art Bell:  
 Caller, I'm curious, when you hear these, how does it make you feel?
@@ -3012,6 +3030,9 @@ Night all.
 
 [02:40:55] Barbara McBeath:  
 Good night.
+
+[02:40:55] Brendan Cook:  
+Night.
 
 [02:40:56] Art Bell:  
 All right. That's it for now. As I mentioned to you, a problematic my presence for tonight. I'm going to the dentist this morning for a terrible procedure that you don't even want to know about. In the meantime, have a good night. I'm Art Bell from the High Desert. Ta-da!

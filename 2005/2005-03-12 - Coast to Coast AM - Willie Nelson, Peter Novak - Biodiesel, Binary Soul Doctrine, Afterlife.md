@@ -1279,16 +1279,28 @@ See, I could have understood if it was the unconscious part because that would a
 But see, memory is contained in the unconscious. Memory is stored in the unconscious. The conscious mind, by itself, alone by itself, it has no memory. It has no emotion. It has no. It's completely dispassionate. It's verbal. It has free will. It has the ability to make choices, but it does not contain memory. All the ancient religions specified this. They said that one half of the soul, it had free will. It had intellect. It had the spark of life. You know, it never died. The other half, the soul, it had memory. It had emotion.
 
 [01:43:31] Art Bell:  
-Okay, I think I do understand where you're coming from. So the unconscious part of the mind storing all the memories is what goes to heaven or hell or on to the next level. I guess we'll talk about that here in a while, but goes in that direction while the conscious portion, which is only in the here and now and doesn't contain all the memories, that's what reincarnates and that accounts for the fact that -
+Okay, I think I do understand where you're coming from. So the unconscious part of the mind storing all the memories is what goes to heaven or hell or on to the next level. I guess we'll talk about that here in a while, but goes in that direction while the conscious portion, which is only in the here and now and doesn't contain all the memories, that's what reincarnates, and that
+
+[01:43:53] Peter Novak:  
+Right.
+
+[01:43:54] Art Bell:  
+accounts for the fact that -
 
 [01:43:55] Peter Novak:  
 That you lose your memory between life -
 
-[01:43:57] Art Bell:  
-That you lose your memory. It's just the here and now part of the mind. That's kind of interesting. So, and then okay, so let's break over to the other part. That part, that unconscious part that has memories, that's what has the near-death experience.
+[01:43:55] Art Bell:  
+There's - that you lose your memory. It's just the here and now part of the mind. That's kind of interesting. So, and then okay, so let's break over to the other part. That part, that unconscious part that has memories, that's what has the near-death experience.
 
 [01:44:16] Peter Novak:  
-Well, Art, that's what has part of the near death experience. The near death experience. Remember, it has two parts. It has the dark part. It has the dark phase and the light phase. And I believe that these two phases are actually being experienced by the two different parts of the mind. I think that the dark phase is being experienced by the conscious mind. Now, if you look at different reports of people that are going through the dark phase, you'll see something very interesting. You'll see that they have a sudden reduction in their emotional intensity. They seem to suddenly not be very concerned about their family or about their loved ones or really about much of anything. But then, when the story changes and all of a sudden they start describing the light phase, where in the realm of light, everything changes and all of a sudden they are experiencing extreme emotions and they're totally focused on the memories of their past life, and these distinctions reflect the characteristics of the conscious and the unconscious.
+Well, Art, that's what has part of the near death experience. The near death experience. Remember, it has two parts. It has the dark part. It has the dark phase and the light phase. And I believe that these two phases are actually being experienced by the two different parts of the mind. I think that the dark phase is being experienced by the conscious mind. Now, if you look at different reports of people that are going through the dark phase, you'll see something very interesting. You'll see that they have a sudden reduction in their emotional intensity. They seem to suddenly not be very concerned about their family or about their loved ones or really about much of anything.
+
+[01:44:56] Art Bell:  
+Huh.
+
+[01:44:58] Peter Novak:  
+But then, when the story changes and all of a sudden they start describing the light phase, when they're in the realm of light, everything changes and all of a sudden they are experiencing extreme emotions and they're totally focused on the memories of their past life, and these distinctions reflect the characteristics of the conscious and the unconscious.
 
 [01:45:20] Art Bell:  
 Somebody once said something to me. It was actually John Lear repeating something somebody else said. But the bottom line is, maybe even Whitley. The bottom line is the line was, and it's always bothered me, Peter. When you die, you know you'll be given the choice of going to the light or the darkness. Don't go to the light. They said it's a trick. Go to the darkness; that the light is a trick, and nothing has ever bothered me as much since, Peter.
@@ -1579,16 +1591,34 @@ So would a split soul that goes to what we think of as heaven be in a better pla
 No, I think that they would be in a worse place, but they may not realize it because without their conscious mind, they do not have the intellectual capacity to realize the limitations of their existence. They don't have the ability to make choices. They don't have the ability to be free and independent and creative. But they wouldn't realize that either, so it wouldn't be a big problem for them.
 
 [02:07:46] Art Bell:  
-In other words, their free will is gone, but they don't.
+In other words, their free will is gone, but they don't -
 
 [02:07:52] Peter Novak:  
-They're basically having a happy dream.
+They're basically
+
+[02:07:53] Art Bell:  
+They don't -
+
+[02:07:53] Peter Novak:  
+having a happy dream.
 
 [02:07:54] Art Bell:  
-Yeah, they're having a happy dream, so they don't care. They don't care that their free will is gone.
+Yeah, they're having a happy dream, so they don't care. They don't care that their free will is gone because -
 
 [02:07:59] Peter Novak:  
-Because they don't really realize it. But there's a whole different level. A whole different level of people, I believe, whose minds do not divide apart at death, and I can only look to different traditions that have reported the experiences of these people. They actually describe them as like many gods. They are immortal. They have supreme happiness and complete freedom. And I think to be perfectly honest, it's probably close to impossible for us to describe what it is they're experiencing.
+Right, because they don't really realize it.
+
+[02:08:02] Art Bell:  
+Huh.
+
+[02:08:02] Peter Novak:  
+But there's a whole different level.
+
+[02:08:04] Art Bell:  
+Huh.
+
+[02:08:04] Peter Novak:  
+A whole different level of people, I believe, whose minds do not divide apart at death, and I can only look to different traditions that have reported the experiences of these people. They actually describe them as like many gods. They are immortal. They have supreme happiness and complete freedom. And I think to be perfectly honest, it's probably close to impossible for us to describe what it is they're experiencing.
 
 [02:08:37] Art Bell:  
 Well, I'm appreciative of the fact that you're doing the best you can anyway. This is a whole different way of looking at all of this for me, and it's perhaps a logical way. I can sort of understand what you've been saying. I really can. So the split minds that go to a heaven. It's really not as high a calling as the whole mind that goes forward and becomes another complete person, and their life continues for, well, indefinitely.
@@ -1831,7 +1861,7 @@ It is. What was the first thing you said again?
 He's gone now.
 
 [02:23:19] Peter Novak:  
-He's gone now. He said that- I forgot what it was. It is a conventional view, however, the Bible actually does describe a person as having two separate parts. He said that he believed that the Bible said that when you're born, God gives you an immortal soul at that point in time. Actually, the Bible does not say that. That was a decision that a basically a political group decided to believe in around in the fourth century. Actually,
+Oh, he's gone now. He said that- I forgot what it was. It is a conventional view, however, the Bible actually does describe a person as having two separate parts. He said that he believed that the Bible said that when you're born, God gives you an immortal soul at that point in time. Actually, the Bible does not say that. That was a decision that a basically a political group decided to believe in around in the fourth century. Actually,
 
 [02:23:59] Art Bell:  
 Well, Peter, I think he said that man was created in God's image, right?
@@ -1924,7 +1954,13 @@ What kind of feedback do you generally get from traditional Christians? You're g
 Well, you know, I get the whole spectrum. There are a lot of I think that really a lot more today than maybe 20 years ago, 50 years ago. People are a lot open, a lot more open minded. They have been exposed to a lot more different perspectives, and they're a lot more interested in seeing a an integration of the different kind of perspectives that are out there.
 
 [02:27:46] Art Bell:  
-So you do get some are receptive to what you're saying.
+So -
+
+[02:27:46] Peter Novak:  
+Well -
+
+[02:27:47] Art Bell:  
+So you do get - some are receptive to what you're saying.
 
 [02:27:50] Peter Novak:  
 Yes, some are receptive, and some definitely are not. Some are very dyed in the wool. They have been taught what to believe, and I don't think they've ever actually considered things for themselves. They simply accepted what it is that they were taught by from generations past, and they've not tried to adapt that to any new information, any new data, such as we've seen in the last 50 years or so.
@@ -2299,7 +2335,13 @@ And like, what have I done?
 Exactly.
 
 [02:49:41] Art Bell:  
-Yeah, I felt same thing when I was in Air Force boot camp.
+Yeah.
+
+[02:49:42] Caller 20 (Morris):  
+But -
+
+[02:49:42] Art Bell:  
+I felt same thing when I was in Air Force boot camp.
 
 [02:49:45] Caller 20 (Morris):  
 Oh yeah.

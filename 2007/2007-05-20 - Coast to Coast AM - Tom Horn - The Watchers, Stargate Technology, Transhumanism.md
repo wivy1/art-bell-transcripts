@@ -512,10 +512,16 @@ Mm-hmm.
 And had an emergency C-section 21 years ago, and I did fine. It was scary, so you are very much better off having it scheduled.
 
 [00:33:53] Art Bell:  
-Well, Airyn is only 4 feet 8 inches tall, so early on in the pregnancy, when her OB/GYN doctor, who by the way was Ramona's doctor, and offered to be the doctor for Airyn as well, he took a look at her and said, "Why don't we do a C-section?" And you know, it was pretty obvious. She's a little girl, and my goodness, her tummy is pretty good size now, right now.
+Well, Airyn is only 4 feet 8 inches tall, so early on in the pregnancy, when her OB/GYN doctor, who by the way was Ramona's doctor, and offered to be the doctor for Airyn as well, he took a look at her and said, "Why don't we do a C-section?" And you know, it was pretty obvious. She's a little girl, and my goodness, her tummy is pretty good size now, right now, or at the moment. So-
 
 [00:34:18] Caller 10:  
-I want to know that she will do fine. She will breeze through it. I was so scared, and it would have been better if they would have scheduled me.
+I want to know that she will do fine.
+
+[00:34:21] Art Bell:  
+Yeah.
+
+[00:34:21] Caller 10:  
+She will breeze through it. I was so scared, and it would have been better if they would have scheduled me.
 
 [00:34:30] Art Bell:  
 Now you would have known what to expect,
@@ -673,7 +679,7 @@ It's not fiction, no.
 Not fiction. All right.
 
 [00:43:51] Tom Horn:  
-Yeah. In order to write the Ahriman Gate, we had to do a significant amount of research into the actual sciences of biotechnology and other things. But the curious thing, I guess, we could talk about tonight is our where that led us in that we actually started seeing stories in ancient history, that were reminding us of what we were now studying in terms of biotechnology, especially with regard to blending species. Either, you know, like you had, I think you had Smith on a couple nights ago with his "Seeds of Deception," and I've
+Yeah. In order to write the Ahriman Gate, we had to do a significant amount of research into the actual sciences of biotechnology and other things. But the curious thing, I guess, we could talk about tonight is, Art, where that led us in that we actually started seeing stories in ancient history, that were reminding us of what we were now studying in terms of biotechnology, especially with regard to blending species. Either, you know, like you had, I think you had Smith on a couple nights ago with his "Seeds of Deception," and I've
 
 [00:44:33] Art Bell:  
 Well, that wasn't me, but that may well be
@@ -823,7 +829,7 @@ Well, the Watchers.
 Yes.
 
 [01:14:00] Tom Horn:  
-You note this implication in Genesis 6:2. The Benai Elohim saw the daughters of Adam that they were fit extensions, and this term "fit extensions," could be understood to mean portals. That's why, when you asked me earlier, you know, different people mean different things about stargates. Do I mean by it? This would be this use of molecular energy to format a navigational dimensional pathway. Now, what if, as many transhumanists want to do today, what if by corrupting the species barrier, the Watchers had mingled human and animal DNA and combined the hereditary traits of different species into a single new mutation, now known as the Nephilim, that suddenly possessed the combined intelligence, the instincts, the seeing and hearing and smelling and reacting to the environment of different life forms. Does Birkbeck Law Schools need to be able to say what we know about crime scene analysis is not going to work in the future?
+You note this implication in Genesis 6:2. The Benai Elohim saw the daughters of Adam that they were fit extensions, and this term "fit extensions," could be understood to mean portals. That's why, when you asked me earlier, you know, different people mean different things about stargates. Do I mean by it? This would be this use of molecular energy to format a navigational dimensional pathway. Now, what if, as many transhumanists want to do today, what if by corrupting the species barrier, the Watchers had mingled human and animal DNA and combined the hereditary traits of different species into a single new mutation, now known as the Nephilim, that suddenly possessed the combined intelligence, the instincts, the seeing and hearing and smelling and reacting to the environment of different life forms? Thus Birkbeck Law School's need to be able to say what we know about crime scene analysis is not going to work in the future.
 
 [01:15:15] Art Bell:  
 Come back to the Watchers for me, Tom. Who are the Watchers?
@@ -1233,7 +1239,13 @@ You know, I'm like I said earlier on this program. I'm neither a scientist. I'm 
 But when you don't know the answer to a question, just better to say you don't know. Terry in Wisconsin, you're on with Tom Horn.
 
 [02:14:39] Caller 18 (Terry):  
-Hi, Tom, I want to refer you back to that experience I guess your sister had with an encounter with some other life intelligence or intelligence intelligent life rather. You mentioned that she was terrified by it, but did she have recurring encounters? And if she had, she must have developed an opinion about what these creatures wanted from her or were going to do with her. And I'd be interested to hear what you have to say about that.
+Hi, Tom, I want to refer you back to that experience I guess your sister had with an encounter with some other life intelligence or intelligence intelligent life rather. You mentioned that she was terrified by it, but did she have recurring encounters? And if she had, she must have developed an opinion about what these creatures wanted from her or-
+
+[02:15:14] Art Bell:  
+Mm-hmm.
+
+[02:15:15] Caller 18 (Terry):  
+Were going to do with her. And I'd be interested to hear what you have to say about that.
 
 [02:15:20] Art Bell:  
 Okay, did the encounters recur, Tom?

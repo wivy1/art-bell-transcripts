@@ -334,7 +334,19 @@ Okay.
 And that's where we're going to go. Now, orbs are generally 90- I'm going to say 90%, 80%, of basic consciousness in its basic state, because it has to meet some type of three-dimensional standard, and that term orb or globe has been around for a long time. A Dave Oester coined that phrase. We just kept it, and so the orb is a three-dimensional sphere, and that sphere is basically energy in a wave packet. It's a packet of energy.
 
 [00:37:54] Art Bell:  
-All right, Doctor. So what you and I are going to tangle a little bit on orbs, I think, or maybe not. Yeah, well, maybe you can prove to me that I'm wrong. Let's back up. How do you know, or do you know that ghosts are real? And let's define it so that we know what we're talking about. When I say ghost, I mean an entity that has once been alive as a human being and is now presenting itself in a different form. That is what I mean by ghost.
+All right, Doctor. So what you and I are going to tangle a little bit on orbs, I think, or maybe not.
+
+[00:38:00] Michael Lynch:  
+Yeah, yeah, well, that-
+
+[00:38:00] Art Bell:  
+I mean, maybe you can prove to me that I'm wrong. Let's back up.
+
+[00:38:04] Michael Lynch:  
+Okay.
+
+[00:38:04] Art Bell:  
+How do you know, or do you know that ghosts are real? And let's define it so that we know what we're talking about. When I say ghost, I mean an entity that has once been alive as a human being and is now presenting itself in a different form. That is what I mean by ghost.
 
 [00:38:27] Michael Lynch:  
 Right, right. Now, a ghost. How do we know that it is real? Because it has an energy signature that reveals itself, and that is what we're after. A 10-watt light bulb has a glow signature, just like a you know similar to a hundred, but we can tell by the basic density of the light that it is a different type of entity, so a lot of this deals with energy. It is energy signature. It is a plasma form.
@@ -559,13 +571,19 @@ Yes, yes, it was. It's on the Dave Glover 97.1 website. He has reactivated all o
 Oh man, you really, really should have told me about this before airtime. I would have put-
 
 [00:50:14] Michael Lynch:  
-Sorry, I. Yeah, I'm sorry.
+I'm sorry, I've- Yeah, I'm sorry.
 
 [00:50:16] Art Bell:  
-That's right. Next time. Next time. We do EVPs on this program, and it's a whole separate category. I'd love to talk to you about sometime. I think.
+That's right. Next time.
+
+[00:50:18] Michael Lynch:  
+Next time. Yeah.
+
+[00:50:18] Art Bell:  
+We do EVPs on this program, and it's a whole separate category. I'd love to talk to you about sometime. I think.
 
 [00:50:24] Michael Lynch:  
-Yeah.
+Oh, yeah.
 
 [00:50:24] Art Bell:  
 I think it is perhaps the best evidence for ghosts, frankly, if it's done right.
@@ -577,10 +595,10 @@ Yeah, a lot of people say that. A lot of people say you know EVPs, you know, and
 Wait, wait, wait, wait a minute, wait a minute. We're up against a very brief break here.
 
 [00:51:27] Michael Lynch:  
-I'm sorry.
+Oh, I'm sorry. I'm sorry.
 
-[00:51:27] Art Bell:  
-I'm sorry. No no you got to just the right point. We'll hold it right there. Suddenly something really awful happens, and we've got video evidence of that at my website. Do what I said: go to `artbell.com`, click on the guest I have for tonight, and start looking at the photographs immediately below. It's a great week. This week, Dead Air.
+[00:51:29] Art Bell:  
+No, no, you got to just the right point. We'll hold it right there. Suddenly something really awful happens, and we've got video evidence of that at my website. Do what I said: go to `artbell.com`, click on the guest I have for tonight, and start looking at the photographs immediately below. It's a great week. This week, Dead Air.
 
 [00:52:00] Art Bell:  
 See, I can't even wait. My guest is Dr. Michael Lynch, and he's been investigating the paranormal for 27 years. So he should know what he's talking about. And he was just telling us about this series of photographs that I'm telling you right now. You can see at `artbell.com`. I wouldn't direct you up there for, I don't know, just any little old thing. I just wouldn't. You need to see these. Go to my website, click on his photograph, and then the four photographs it will lead you to.
@@ -901,7 +919,25 @@ Because two things: one, it's a fractal, and it's a torus. It creates a torus fi
 That was torus, not torsion, right?
 
 [01:11:30] Michael Lynch:  
-Yeah, right. Torus. Yes, torus. It's an energy field inside. So, so it's a replica. It's a replica of what we see in these orbs in this anatomy. So the consciousness of the afterlife is the same, like these orbs. The anatomy is almost identical, and the torus is a common, common field effect in our reality. So, it emulates from an intelligent mind through the frequencies to support our dimension.
+Yeah, right. Torus.
+
+[01:11:31] Art Bell:  
+Okay, torus.
+
+[01:11:31] Michael Lynch:  
+Yes, torus. It's an energy field-
+
+[01:11:33] Art Bell:  
+Yes.
+
+[01:11:33] Michael Lynch:  
+Inside. So-
+
+[01:11:34] Art Bell:  
+Mm.
+
+[01:11:34] Michael Lynch:  
+So it's a replica. It's a replica of what we see in these orbs in this anatomy. So the consciousness of the afterlife is the same, like these orbs. The anatomy is almost identical, and the torus is a common, common field effect in our reality. So, it emulates from an intelligent mind through the frequencies to support our dimension.
 
 [01:12:09] Art Bell:  
 Okay, a lot of people who do photography, Doctor,
@@ -1283,7 +1319,19 @@ In afterlife, there is so much energy and there is so many frequencies that the 
 Yeah-into our genetic makeup, and so we are born with the consciousness for those genes. And this is where we get into a lot of debate: on is it nature or nurture? Is it you know epigenetics, or is it something else? You know, is it handed down? If you have an abnormality through genes, is it handed down and things like that?
 
 [01:45:23] Art Bell:  
-All right. Well, here's another one for you, doctor. It has to do with reincarnation. The Buddhists firmly believe in reincarnation. Thank you. I also believe that when a person dies, it seems as though their presence or whatever they are, their soul, seems to remain in the area for a certain amount of time, typically three or four days, and then they do move on. Have you heard anything like that?
+All right. Well, here's another one for you, doctor. It has to do with reincarnation. The Buddhists-
+
+[01:45:30] Michael Lynch:  
+Mm-hmm.
+
+[01:45:30] Art Bell:  
+Firmly believe in reincarnation.
+
+[01:45:32] Michael Lynch:  
+Thank you.
+
+[01:45:33] Art Bell:  
+I also believe that when a person dies, it seems as though their presence or whatever they are, their soul, seems to remain in the area for a certain amount of time, typically three or four days, and then they do move on. Have you heard anything like that?
 
 [01:45:56] Michael Lynch:  
 Yes, I've heard variations of stories. I've heard that sometimes it's every 100 years a person gets reincarnated, and I've heard it being within a few years. And in India, there was a little girl not too long ago who came out and said she was one of the astronauts who died in the space shuttle incident. She actually knew her father's name. She knew the village where she lived, and she was, you know, less than five or six years old.
@@ -1484,13 +1532,22 @@ Hello, Art Bell. This is Jeremy in Aransas Pass. Thanks for having me on, Art Be
 Let me ask you this: Did you feel it happen to you at the moment it happened, or only when you woke up did you see this stuff?
 
 [02:00:16] Caller 3 (Jeremy):  
-Yeah, only when I woke up. Like you know, I never felt it in the night. You know, it was always like whenever I woke up the next day, and it was only when I went to the ranch. It was only when I went up there and we spent the time at the ranch with my grandparents and stuff. It never happened to me like at my house where we lived. It was always only at the ranch, and you know I know it wasn't from playing because I was a pretty careful kid. You know I would remember these scratches, but I just remember him being you know the size of a hand, and they would be on my stomach, and they would be sometimes on my chest, and even I think sometimes on my back. But I would just like to get Mister Lynch's retrospect on that.
+Yeah, only when I woke up. Like you know, I never felt it in the night. You know, it was always like whenever I woke up the next day, and it was only when I went to the ranch. It was only when I went up there and we spent the time at the ranch with my grandparents and stuff. It never happened to me like at my house where we lived. It was always only at the ranch, and you know I know it wasn't from playing because I was a pretty careful kid. You know I would remember these scratches, but I just remember him being you know the size of a hand, and they would be on my stomach, and they would be sometimes on my chest, and even I think sometimes on my back. But I would just like to get Mister Lynch's-
+
+[02:00:54] Art Bell:  
+Doctor.
+
+[02:00:54] Caller 3 (Jeremy):  
+Retrospect on that.
 
 [02:00:55] Art Bell:  
-Okay,
+Okay. Doctor Lynch.
 
 [02:00:56] Caller 3 (Jeremy):  
-Doctor Lynch. I appreciate you having me on.
+And I appreciate you having me on.
+
+[02:00:58] Michael Lynch:  
+Yeah.
 
 [02:00:58] Art Bell:  
 Right, thank you.

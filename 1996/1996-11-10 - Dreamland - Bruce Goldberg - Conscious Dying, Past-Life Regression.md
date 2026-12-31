@@ -8,7 +8,7 @@
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland.
 
 [00:00:39] Art Bell:  
-It is, and it's going to be a very busy Dreamland. Good evening, everybody. I'm Art Bell. Of course, Linda Moulton Howe from Philadelphia in a moment, and among other things, she has a significant update on Art's Parts, so-called parts from an alleged UFO crash at or near Roswell. Followed by Dr. Bruce Goldberg, and we're going to talk about something called conscious dying. Conscious dying. I'm not sure who would do that or why, but we're sure going to find out. Now, without going into detail because we don't have time right now, I've got several new, very important items on the website. Goldberg, speaking of fascinating things, is coming up next, and he's going to talk to us about conscious dying. Now, Doctor Bruce Goldberg received his Doctor of Dental Surgery degree from the University of Maryland School of Dentistry, and his hypnosis training from the American Society of Clinical Hypnosis. He earned his master's degree in counseling psychology from Loyola College. He's been all over radio and television for many years in this country. He wrote a book called The Search for Grace. And from the L.A. area, here is Doctor Bruce Goldberg. Hi. Hi,
+It is, and it's going to be a very busy Dreamland. Good evening, everybody. I'm Art Bell. Of course, Linda Moulton Howe from Philadelphia in a moment, and among other things, she has a significant update on Art's Parts, so-called parts from an alleged UFO crash at or near Roswell. Followed by Dr. Bruce Goldberg, and we're going to talk about something called conscious dying. Conscious dying. I'm not sure who would do that or why, but we're sure going to find out. Now, without going into detail because we don't have time right now, I've got several new, very important items on the website. Goldberg, speaking of fascinating things, is coming up next, and he's going to talk to us about conscious dying. Now, Doctor Bruce Goldberg received his Doctor of Dental Surgery degree from the University of Maryland School of Dentistry, and his hypnosis training from the American Society of Clinical Hypnosis. He earned his master's degree in counseling psychology from Loyola College. He's been all over radio and television for many years in this country. He wrote a book called The Search for Grace. And from the L.A. area, here is Doctor Bruce Goldberg. Hi.
 
 [00:02:05] Bruce Goldberg:  
 Hi, Art. How are you doing this evening?
@@ -453,10 +453,10 @@ Near-death experiences in that group.
 Well, they don't. I've never read that. I mean, they don't classify. I don't. I've never seen a study where they say we only want to get a skewed sample of people who are really nasty people, karmically. I mean, if anybody knows of one, please let me know because I've never seen one. The only ones you get are the people who are supposedly relatively isolated from the near-death experience by pre-knowledge or the cultural. They go by racial and cultural breakdowns, but I've never seen you know good karma versus bad karma, good guy, bad guy, the criteria for that. I've never seen that. But but I'll say I'll send a message out. I mean I'm you know I'm doing this new Collins State magazine now. I'll put a little message in there about whether that's done. My people they read the journals, but I may not. And if anybody's doing it, I'd like to know. That might be a university project, but I've never ever heard of it. So again, I would have to say that I don't have any experience.
 
 [00:31:11] Art Bell:  
-Well, if we want to discover whether or not there's a hell, that's a good way to find out. It is, but
+Well, if we want to discover whether or not there's a hell, that's a good way to find out, I suppose.
 
 [00:31:15] Bruce Goldberg:  
-It's not going to convince the skeptic because skeptics don't believe in near-death experiences being proof of death anyway. But let me give you a good example of how you can actually prove it. And I brought this up on the Rich Page show.
+It is, but it's not going to convince the skeptic because skeptics don't believe in near-death experiences being proof of death anyway. But let me give you a good example of how you can actually prove it. And I brought this up on the Rich Page show.
 
 [00:31:24] Art Bell:  
 I like that. Go ahead.
@@ -735,7 +735,7 @@ Yes.
 But then they eventually go up to the higher or the regular astral planes, if you will, the higher astral planes, as some refer to it, and then eventually they go to the soul plane and reincarnate.
 
 [00:44:47] Art Bell:  
-Only after-
+Only after shov-
 
 [00:44:47] Bruce Goldberg:  
 So they're not trapped there for eternity.
@@ -1721,8 +1721,17 @@ Well, that doesn't to me sound like negative. You said that you alluded to a dem
 [01:18:31] Caller 7:  
 Well, I felt the presence, felt the evil.
 
+[01:18:34] Bruce Goldberg:  
+You felt evil.
+
 [01:18:34] Caller 7:  
-I didn't see it. I just felt it.
+I didn't see it.
+
+[01:18:36] Bruce Goldberg:  
+Okay.
+
+[01:18:36] Caller 7:  
+I just felt it.
 
 [01:18:37] Bruce Goldberg:  
 All right, now see. Here's the problem. You if you really had a demonic entity there, I don't think we'd be having this conversation. I think this demonic entity would have done a real number on you. However, if you had an experience there of an entity that was maybe trying to communicate, but you were half in and half out, you might not be in a very receptive position and would be more concerned about the experience you were having, half in and half out, plus the presence of an entity that obviously wasn't earthbound. And I think that would fit into the category of bizarre rather than than

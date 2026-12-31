@@ -364,13 +364,13 @@ Really?
 Yes.
 
 [00:30:03] Caller 7 (Mike):  
-Have you ever devoted a particular night or a particular open lines line to people that are just remote viewers that are amateur that are?
+Have you ever devoted a particular night or a particular open lines line to people that are just remote viewers that are amateur, that are-
 
 [00:30:12] Art Bell:  
 It's a good idea.
 
 [00:30:12] Caller 7 (Mike):  
-Known just to share, or
+Not known, just to share, or-
 
 [00:30:14] Art Bell:  
 No, I never have. It's a very good idea, though.
@@ -706,10 +706,10 @@ You know, I think the problem is and people ought to understand this. A lot of g
 Stanley, I'm not sure whether you can comment on this or not. But right now, in the world's oceans, there are all of these really weird, really scary dead spots-literally areas where nothing is living, nothing, not even microbes. I mean, really dead areas. And I wonder how much ocean dumping gets caught. I have this awful feeling that an awful high percentage of what's dumped into the oceans just gets dumped, and nobody ever gets caught.
 
 [00:57:47] Stanley Alpert:  
-My feeling is the same as yours, Art. It's way too easy to do. I mean, we've caught some people. I mean, you know, we did prosecute companies. You know, you have to keep special logs of how much oil is going over the side of your boat. I mean, because you're not allowed to dump it over, so you have to keep records of all this stuff. And you know, we've caught companies like that and prosecuted them and put people in jail. There's there was also a really cool prosecution down in Miami of you know one of these big cruise liners that was just dumping their garbage over the side.
+My feeling is the same as yours, Art. It's way too easy to do. I mean, we've caught some people. I mean, you know, we did prosecute companies. You know, you have to keep special logs of how much oil is going over the side of your boat. I mean, because you're not allowed to dump it over, so you have to keep records of all this stuff. And you know, we've caught companies like that and prosecuted them and put people in jail. There's there was also a really cool prosecution down in Miami of you know one of these big cruise liners that was just dumping their garbage over the side. You know, 'cause-
 
 [00:58:19] Art Bell:  
-You know, oh yeah,
+Oh yeah.
 
 [00:58:20] Stanley Alpert:  
 Remember that one?
@@ -1549,7 +1549,13 @@ Yeah.
 I've seen- we've had guys here that the company has no way of stopping what's going to occur, and nobody afterwards tries to help the individual unless, for example, one person that did get shot got some help. We've had several drivers shot.
 
 [02:16:36] Art Bell:  
-Yeah. All right. Listen, we're way short on time. I'm sorry to hear about all that, Stanley. We seem to be getting stories of people who decided to fight back, and that's kind of exactly the opposite. The advice you gave, right?
+Yeah.
+
+[02:16:36] Caller 16 (Michael):  
+One-
+
+[02:16:37] Art Bell:  
+I- All right. Listen, we're way short on time. I'm sorry to hear about all that. Stanley, we seem to be getting stories of people who decided to fight back, and that's kind of exactly the opposite the advice you gave, right?
 
 [02:16:50] Stanley Alpert:  
 Yeah. I tell you what, Art. I've put up a blog for people who want to talk about their crime stories, and you know, and so people can go to `stanleyalpert.com` if they want to talk about these things. I don't advise that. What he's done, I think these are deeply personal choices, and I do understand that when you're victimized, you're very angry, and your natural instinct is to fight back, and especially for men, you know. There's the thought that

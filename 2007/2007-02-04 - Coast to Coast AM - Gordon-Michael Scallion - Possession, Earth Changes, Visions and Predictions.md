@@ -122,7 +122,7 @@ Well, I've read a lot. You know, many of your guests, I've ordered many of the b
 In other words, nothing is going to be -
 
 [00:19:18] Caller 2 (Tim):  
-Worker bees.
+And it's going to be the worker bees.
 
 [00:19:19] Art Bell:  
 Yeah, nothing's going to change is really what you want to say, and that's really true. We are headed toward a global economy. I've said this many times before. We began as little towns and groups trading with each other, then we began trading between states, then we began trading between regions. Now we're to the point where we're trading between hemispheres. We have hemispheric trading blocs, right? And I suppose the next step from that is one single global economy. And I suppose you'll have to have identification in that. And what will it be? Well, probably some sort of a. Oh, I don't know, eyeball scan or perhaps DNA. I hope whatever it is they do, they make it so hard that identity theft is no longer possible. If they actually get to that point, might all be worth it. I don't know. I'm Art Bell. Here I am.
@@ -1220,13 +1220,25 @@ Hi. How you doing, Anne?
 I had a question for you. Back in the '70s, we used to study the you know alpha meditation, and what?
 
 [02:07:17] Art Bell:  
-No, no, no. We've got to try to have one conversation at a time here.
+No, no, no. We-
+
+[02:07:18] Caller 13 (Anne):  
+Are you still there? I'm sorry.
+
+[02:07:18] Art Bell:  
+We've got to try to have one conversation at a time here, hon.
 
 [02:07:22] Caller 13 (Anne):  
 Pardon me?
 
 [02:07:23] Art Bell:  
-We've got to try to have one conversation here at a time. Okay. Somebody's talking to you in the background or something.
+We've got to try to have one conversation here at a time.
+
+[02:07:26] Caller 13 (Anne):  
+Okay.
+
+[02:07:26] Art Bell:  
+Somebody's talking to you in the background or something.
 
 [02:07:28] Caller 13 (Anne):  
 Yeah. Okay. I'm sorry. During the alpha meditation, I became aware of a matrix, and they are now in this particular period saying "divine matrix." And I'm wondering if you know if there's a difference, or it's the same, or is it just a exchange of words? Is it the same thing?
@@ -1262,7 +1274,7 @@ And then you know, little by little, we get more scientific background that kind
 Okay, well, we're certainly going down that path. Carolyn in New York City, you're on with Gordon-Michael Scallion. Hi.
 
 [02:10:53] Caller 14 (Carolyn):  
-Do you mean Carolyn?
+Do you mean Carolyn? New York City?
 
 [02:10:55] Art Bell:  
 Well, C-A-R-O-L-Y-N is how they spelled it.
@@ -1325,12 +1337,15 @@ Oh, on the West Coast, Art?
 Yes, it was.
 
 [02:18:37] Caller 16 (Michael):  
-Oh, because I kept everyone was listening tonight and hearing that and thinking, I wonder if that was something similar to what you had seen.
-
-[02:18:45] Art Bell:  
-Go ahead, Gordon.
+Oh, because I kept everyone was listening tonight and hearing that and thinking, I wonder if that was something similar to what you had seen. But my-
 
 [02:18:45] Gordon-Michael Scallion:  
+It was-
+
+[02:18:45] Caller 16 (Michael):  
+Go ahead, Gordon.
+
+[02:18:46] Gordon-Michael Scallion:  
 Yeah, it was similar in the sense that you know glass, but no, it was definitely the West Coast, and it was specifically was Los Angeles.
 
 [02:18:55] Caller 16 (Michael):  
@@ -1349,10 +1364,10 @@ Thank you.
 I was just wondering. Mr. Scallion, how do you feel about God? Do you believe there's a God, or
 
 [02:20:22] Gordon-Michael Scallion:  
-Yeah, absolutely. There's no question. As you get more into metaphysics, as you begin to see that, you know, people tend to separate science from God, you know, but yet it's all the same, and, you know, and I right now I happen to have a lot of young grandchildren, and so I spend a lot of time with them, and I find that you know I'm totally different than I was you know 20 years ago, you know when I go out with them and they ask me what you know a flower is or what something is or an animal is you know I see that God in it, you know. I see it everywhere. 20 years ago, I didn't see it at all, you know. I was blind. So the simple answer to your question is yes.
+Yeah, absolutely. There's no question. As you get more into metaphysics, as you begin to see that, you know, people tend to separate science from God, you know, but yet it's all the same, and, you know, and I right now I happen to have a lot of young grandchildren, and so I spend a lot of time with them, and I find that you know I'm totally different than I was you know 20 years ago, you know when I go out with them and they ask me what you know a flower is or what something is or an animal is you know I see that God in it, you know. I see it everywhere. 20 years ago, I didn't see it at all, you know. I was blind. So the simple answer to your question is yes. There is a creator.
 
 [02:21:08] Art Bell:  
-There is quite a change for you, Gordon.
+There's quite a change for you, Gordon.
 
 [02:21:12] Gordon-Michael Scallion:  
 I think the out-of-body experience in '79 got me started, and then I was then I went into a period of denial where I was just terrified of what I was experiencing, and then you know I had a religious background, very strong. You know, I was the altar boy. I you know I went to church you know every day of the year. I never missed any days, and so I had the religious background, but I didn't have the awareness. I didn't have this what I would call a higher consciousness awareness. And when that happens, something changes in you. Now it took a long time for that to finally, you know, take hold of me, you know, because I, you know, as a, you know, you and I, Art, have similar backgrounds in electronics and communication.

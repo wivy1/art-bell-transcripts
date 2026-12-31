@@ -1354,10 +1354,10 @@ What I was calling about was the, of course, like everybody else, the French att
 Yes, sir. I think what you've brought up is really important. I imagine in France they're going to have a lot of discussion about this now. Don't you?
 
 [01:44:42] Caller 14 (William):  
-That's kind of what I'm thinking too. But I'm thinking on the other hand it may have that opposite effect here. You know, a mask. You know, well, you know, gunman going in. So that's more fuel to the current political. You know, thinking around here is now we need to get rid of everybody's. You know, firearms. So it could happen.
+That's kind of what I'm thinking too. But I'm thinking on the other hand it may have that opposite effect here. You know, a mask. You know, well, you know, gunman going in. So that's more fuel to the current political. You know, thinking around here is now we need to get rid of everybody's. You know, firearms. So it could have an oppos-
 
 [01:45:01] Art Bell:  
-Not in America, sir. A lot of things might happen in America, but that'd be about last on the list. Americans are not going to give up their guns. I have had a carry permit for most of my adult life and wouldn't be without it.
+Not, not in America, sir. A lot of things might happen in America, but that'd be about last on the list. Americans are not going to give up their guns. I have had a carry permit for most of my adult life and wouldn't be without it.
 
 [01:45:15] Caller 14 (William):  
 I totally agree. I'm in the process of getting mine myself, just waiting on the next class to start here in town, and then so that'll be good. Yeah, I just think that it's you know a decent idea because you may not be able to prevent the entire tragedy, but if you can save one life, I mean, it's well worth it.
@@ -1435,7 +1435,7 @@ I got it.
 Security police intercepting and killing the enemy. That's exactly what we did every day. We trained. We critiqued. We trained. We could, and we did the job.
 
 [01:47:34] Art Bell:  
-Well, Spike, what is it that you think should be done with all this ISIS business?
+Okay. Well, Spike, what is it that you think should be done with all this ISIS business?
 
 [01:47:40] Caller 15 (Spike):  
 Well, the first thing we need to do is we need to fix our country. Along our southern and northern borders, we don't build a wall. We build two, and inside of it, we put it about a mile apart. And inside of it, we put prisons.

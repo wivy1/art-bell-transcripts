@@ -392,10 +392,22 @@ Louis in Seattle.
 Hey.
 
 [00:38:58] Caller 7 (Louis):  
-Yeah. You know, I did. I do remember when I was a kid that the sun was more yellower than it is today.
+Yeah. You know, I did. I do remember when I was a kid that the sun was more yellower,
+
+[00:39:03] Art Bell:  
+Hmm.
+
+[00:39:04] Caller 7 (Louis):  
+Than it is today.
 
 [00:39:05] Art Bell:  
-I've had many people say that to me, but you would think, if the scientists here are right about the dimming, that it would appear more yellow than it would white. I understand if you're in space and look at the sun, it'd be pure white. You'd also then be blind, so you shouldn't do that. But generally, it's whiter, and the more diffused it would be, it would be a lighter color, right?
+I've had many people say that to me, but you would think, if the scientists here are right about the dimming,
+
+[00:39:12] Caller 7 (Louis):  
+Mm-hmm.
+
+[00:39:12] Art Bell:  
+That it would appear more yellow than it would white. I understand if you're in space and look at the sun, it'd be pure white. You'd also then be blind, so you shouldn't do that. But generally, it's whiter, and the more diffused it would be, it would be a lighter color, right?
 
 [00:39:28] Caller 7 (Louis):  
 Well, now that is true. You know, you do have a point there, although, well, it could be like corn. You know, some corns are lighter than the other corns, and the atmosphere and the air pollution and la da da. But anyway, hey, let me run this one by you. What if people like Nostradamus, who like look into a brass bowl and see the future, that if in fact they weren't picking up like television programs, and they may have been watching Armageddon or 10.5, and-
@@ -823,7 +835,7 @@ So we can see his clock at any time. At any time, we can even touch his clock an
 [01:11:16] Art Bell:  
 Huh. All right. You said time travel to the past, a very difficult, much more difficult.
 
-[01:11:22] Art Bell:  
+[01:11:22] Michio Kaku:  
 That's much more difficult, right?
 
 [01:11:23] Art Bell:  
@@ -1326,7 +1338,7 @@ I don't think it has to be that way, you know, because you know, in some sense, 
 But on the other hand, if the nerds suddenly got the babes, they might be so distracted that they'd never become Einsteins.
 
 [02:15:20] Michio Kaku:  
-Yes, that's a problem too. If the nerds get the babes too early, they have to get the babes later in life after they've created relativity theory and quantum mechanics.
+Yes, that's a problem too. If the nerds get the babes too early, they have to get the babes later in life after they've created relativity theory and quantum mechanics, right?
 
 [02:15:31] Art Bell:  
 Exactly.

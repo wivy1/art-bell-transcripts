@@ -763,13 +763,19 @@ Okay. How do you verify? How do you prove gauge transformations?
 Well, you know that's about the only way you can analyze these. Well, there are ways to do it. I don't know if I can do it right. Discuss it right now. It's a little complex. I think maybe I've already gotten complex enough with some of this, but there are experiments that have been done and can be done, but they haven't been done by the mainstream physicists because there are some real knuckleheads that are physicists. You would think.
 
 [01:53:28] Art Bell:  
-Well, that's yeah. What I'm asking you to do is you are speaking to some of those knuckleheads right now. You're speaking to certainly a lot of the mainstream physics world, and I guess I need to.
+Well, that's yeah. What I'm asking you to do is you are speaking to some of those knuckleheads right now. You're speaking to certainly a lot of the mainstream physics world, and I guess I need to-
 
-[01:53:41] Robert Koontz:  
-I don't think the knuckleheads listen to you.
+[01:53:40] Robert Koontz:  
+Unfortunately, I don't think the knuckleheads listen to you.
 
 [01:53:43] Art Bell:  
-Oh, don't be! I think perhaps I think some are, and if you were to instruct them on how to proceed experimentally to prove what you're talking about, how what do you say to them?
+Oh, don't be! I think perhaps I think some are, and if you were to instruct them on how to proceed experimentally to prove what you're talking about, how-
+
+[01:53:54] Robert Koontz:  
+Well, okay-
+
+[01:53:54] Art Bell:  
+what do you say to them?
 
 [01:53:56] Robert Koontz:  
 Okay, I would first say we don't need to do the experiment, and in the first instance, just tell me what happens to two photons. Just think about two canceling photons and try to explain that without gauge transformations, and you'll find that you can't. As far as I know, and maybe I'm wrong. Art, listen, I make mistakes all the time. I've made every mistake that can be made in physics. That's how I learned. I after I made all the, you know, not exactly, but anyhow, you know, I make mistakes. I'm willing to. If I'm wrong, Art, I'll come on and I'll tell you. I'll write you an email. I'll let you know. But I don't think I am. I'm pretty sure I'm right. And so-
@@ -1045,6 +1051,12 @@ I'm not sure, but he's a mechanical engineer, and I met him first time. I met hi
 I see.
 
 [02:20:05] Art Bell:  
+Really?
+
+[02:20:05] Robert Koontz:  
+Okay.
+
+[02:20:06] Art Bell:  
 Really?
 
 [02:20:06] Robert Koontz:  

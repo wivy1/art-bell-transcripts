@@ -3088,19 +3088,31 @@ Oh my God!
 And so we got back, and here's the helicopter landing, life flight, and the ambulances down, and they're performing CPR on him and everything.
 
 [02:22:49] Art Bell:  
-Well, then wait a minute. You said took his head off.
+Well, now wait a minute. You said took his head off.
 
 [02:22:51] Caller 31 (Mary):  
 Yeah.
 
 [02:22:52] Art Bell:  
-Well,
+Boy.
 
 [02:22:52] Caller 31 (Mary):  
-The top of his head. They were trying anyway.
+Well, the top of his head. They were trying anyway.
+
+[02:22:54] Art Bell:  
+Oh.
+
+[02:22:55] Caller 31 (Mary):  
+He died.
 
 [02:22:55] Art Bell:  
-He died. I get the picture. He died. He didn't make it.
+Okay, I get the picture. He d-
+
+[02:22:56] Caller 31 (Mary):  
+He died.
+
+[02:22:57] Art Bell:  
+He didn't make it.
 
 [02:22:57] Caller 31 (Mary):  
 No. But what was weird was it turned out like six months later, a person that we knew came to us and kind of apologized, and she said that a couple days before, my brother-in-law, as being a Wiccan, was out in the forest doing some sort of ceremony with a couple of his friends, and she didn't know what was going on, so she just like came up and la la la la, and put her cigarette out in the middle of their circle, and they got really upset, and all of a sudden this like horrible dog kind of growling kind of monster sounding thing came from the top of the hill, and they said, "Get out of the circle, get out of the circle," and tried to fix whatever it was, but they couldn't do it. So he was worried, and he wouldn't tell me why he was worried for you know like two days before the party, and so some people think you know some of us think that whatever it was came and got him, but yeah,

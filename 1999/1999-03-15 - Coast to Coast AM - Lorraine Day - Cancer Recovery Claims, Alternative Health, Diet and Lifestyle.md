@@ -323,7 +323,7 @@ Hello.
 This is Chris from Spokane.
 
 [00:33:00] Art Bell:  
-Hi, Chris.
+Hey, Chris.
 
 [00:33:01] Caller 7 (Chris):  
 KGA.
@@ -332,7 +332,13 @@ KGA.
 Of course, the monster. 1510.
 
 [00:33:05] Caller 7 (Chris):  
-1510\. Hey, back in January, he had a guest on. You guys were talking about ghost pictures or angel pictures.
+1510\. Hey, back in January, you had a guest on. You guys were talking about ghost pictures?
+
+[00:33:12] Art Bell:  
+Yeah.
+
+[00:33:12] Caller 7 (Chris):  
+Or angel pictures?
 
 [00:33:13] Art Bell:  
 Yes, I have many of both.
@@ -3259,7 +3265,7 @@ Yeah, me too. You know, I live in you know Chattanooga. We're in the Appalachian
 Right. Well, that's one of the areas he said would be pretty good.
 
 [03:21:29] Caller 34:  
-Yeah, I live in the mountains myself, and the only problem I have is see, I've done everything you know that you can think of. I've already got the Baygen radio. I've got rain barrels already connected up, collecting rainwater and things, storing food and everything. My only problem is defense. I'll have to call my family and say I'm visually impaired, and I'll have to call them in to stay with me to help protect my home.
+Yeah, I live in the mountains myself, and the only problem I have is see, I've done everything you know that you can think of. I've already got the Baygen radio. I've got rain barrels already connected up, collecting rainwater and things, storing food and everything. My only problem is defense. I'll have to call my family in. See, I'm visually impaired, and I'll have to call them in to stay with me to help protect my home.
 
 [03:21:53] Art Bell:  
 Well, that's what family is for.

@@ -51,9 +51,15 @@ Oh God, impression! It changes your life. Yes, this thing was not flying; it was
 You can't. And with mine in particular, it was going about 20 miles an hour, and was about 500 feet off the ground and about 1,200 feet downrange from us. And I was at 16. I was taking flying lessons at the time, so I knew when you bank an aircraft, you know you're going to lose altitude, and unless you're you got a missile, and even then you alter the orientation of the aircraft, you're going to drop a bit.
 
 [00:14:31] Art Bell:  
-Well, yeah, there's a altitude speed trade off, right? When you oh yeah,
+Well, yeah, there's a altitude speed trade off, right? When you do that.
 
 [00:14:37] David Pares:  
+Oh yeah.
+
+[00:14:37] Art Bell:  
+Yeah.
+
+[00:14:38] David Pares:  
 Oh yeah, absolutely. And this thing was about 60 feet in diameter, and had about a 12 or so foot girth to it. It was a saucer. It was silver, and but the thing that caught my interest the most was that there wasn't any sound, there weren't any smoke, there weren't any greenhouse, you know, in other words, glass.
 
 [00:14:58] Art Bell:  
@@ -711,10 +717,16 @@ I think that we need to do something now. We need to have a device that allows u
 I'm so with you.
 
 [01:04:48] David Pares:  
-Yeah, we need to get it down to $1.50, less than $10 a pound, to get it to space and back. And this opens up a whole new cadre of production, manufacturing in space. It allows people to go to space and come back and sleep in their own bed if they wanted to, or go to the moon and mine, go to Mars, go to the asteroid belt, and instead of taking 10 years to get to Pluto, and make it there in about 15 minutes if you have adequate amount of energy and you're compressing the fabric of space in the same manner to which we're doing it at a lower power component here. But as I'm seeing and as a direct observer of my experience at 16, that's exactly what this thing was doing. As I'm and I'm making a supposition here. I can't actually state emphatically that that spaceship that I saw the flying saucer was powered by a warp field, but it sure looks like it. You know, from my investigations here. Now I may be totally off base, but the results that I see here with this exponential component here on the predictive line and the amount of power needed, there's a break point here, and once that thing starts to go up, it doesn't take much more power to literally go in a new equivalent velocity versus.
+Yeah, we need to get it down to $1.50, less than $10 a pound, to get it to space and back. And this opens up a whole new cadre of production, manufacturing in space. It allows people to go to space and come back and sleep in their own bed if they wanted to, or go to the moon and mine, go to Mars, go to the asteroid belt, and instead of taking 10 years to get to Pluto, and make it there in about 15 minutes if you have adequate amount of energy and you're compressing the fabric of space in the same manner to which we're doing it at a lower power component here. But as I'm seeing and as a direct observer of my experience at 16, that's exactly what this thing was doing. As I'm and I'm making a supposition here. I can't actually state emphatically that that spaceship that I saw the flying saucer was powered by a warp field, but it sure looks like it. You know, from my investigations here. Now I may be totally off base, but the results that I see here with this exponential component here on the predictive line and the amount of power needed, there's a break point here, and once that thing starts to go up, it doesn't take much more power to literally go in a new equivalent velocity versus the amount of tonnage.
 
 [01:06:16] Art Bell:  
-Professor, a quick question: is there a way to slow down the speed? In other words, everything we've talked about is like a very fast instantaneous transfer. Would there be a way to essentially damn near hover using the same technology? And before you answer that, this is where we have to break. So consider that answer. The craft you saw was, I think you said, doing 20, 25 miles an hour. All the previous instances of this kind of thing have been very fast and very instantaneous. So how would you modulate that? I wonder. We'll be right back.
+Professor, a quick question: is there a way
+
+[01:06:20] David Pares:  
+Mm-hmm.
+
+[01:06:20] Art Bell:  
+To slow down the speed? In other words, everything we've talked about is like a very fast instantaneous transfer. Would there be a way to essentially damn near hover using the same technology? And before you answer that, this is where we have to break. So consider that answer. The craft you saw was, I think you said, doing 20, 25 miles an hour. All the previous instances of this kind of thing have been very fast and very instantaneous. So how would you modulate that? I wonder. We'll be right back.
 
 [01:08:14] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
@@ -939,10 +951,10 @@ Well, and that's another thing that again research will prove out what happens w
 What about the effect on biologics?
 
 [01:28:59] David Pares:  
-We have taken measurements or radiation measurements off the motor, and it's negligible. It's like seven tenths of one thousandths of a rem of radiation, so we've done the measurements. It's nothing. The background radiation is like eight to twelve, and then during the strong side of the sun during the day, you can get up to 25 microrems. So there's 1,000 microrems in one rem, and so we're seven tenths of one thousandths of a microrem. So it's negligible. As and here's the other thing, where a lot of people say, "Well, you're heating the air." Well, we have infrared temperature sensors, and we look at the ambient temperature between the arrays. Tell them,
+We have taken measurements or radiation measurements off the motor, and it's negligible. It's like seven tenths of one thousandths of a rem of radiation, so we've done the measurements. It's nothing. The background radiation is like eight to twelve, and then during the strong side of the sun during the day, you can get up to 25 microrems. So there's 1,000 microrems in one rem, and so we're seven tenths of one thousandths of a microrem. So it's negligible. As and here's the other thing, where a lot of people say, "Well, you're heating the air." Well, we have infrared temperature sensors, and we look at the ambient temperature between the arrays. There's no-
 
 [01:29:52] Art Bell:  
-So does lightning.
+Tell them so does lightning.
 
 [01:29:54] David Pares:  
 Well, lightning can heat up until 50,000 degrees Kelvin, you know, easily or 50,000 degrees Fahrenheit. In our arrays, when we shine the infrared sensor down there and to the ambient air, there's no difference in the temperature. So we're not generating temperature, and we're not in that sense of what a lot of people are accusing us of, charging the air. I've discussed this with a couple of other scientists that are that work with the space metric of the fabric of space. In this case, space warp, and so they're on a theoretical basis. They're working on teams that are trying to evolve motors and stuff, and all the characteristics that we have identified and have actually presented on our websites are the characteristics of what you would expect to see if you definitely had a working component in this case, an actual warp drive?
@@ -990,10 +1002,10 @@ Oh man, you're really into something here.
 Well, I mean, you know, the results of our experiments right now indicate we just hang this stuff from a vertical spring scale, and it pulls it down, and we measure how many newtons of force, and it's minuscule at this juncture, but it's all due to the amount of power that goes into the system. That's why we're building model 14. This thing can take a ton of current going through it. That was that's the whole impetus behind the design. We are at the point where we can't burn these on boards anymore. We got to get more and more copper on there to take the current that comes across. We have to do matching circuits and all this type of stuff. There are intrinsically, like I said before, all this equipment is handmade, and this is why I don't push this stuff right off the bat. Hey, here's 2,000 watts. Just gun, turn the throttle up, and see what happens. I can't afford to do that kind of stuff. These things cost like $1,500 to $1,800 a unit when it's all completed, and I've got all four units purchased. In other words, all the equipment for it. And so we're in the final state of putting together one more amp and integrating that into a quad combiner, and so we can generate this 4,000 watts of output. And this is where we feel that, based on our predictive line chart here, and the results that we've been able to verify over and I don't just do the experiments one time. We do these over and over and over again. The science is.
 
 [01:34:16] Art Bell:  
-You know, I think at the point that you can prove this, professor, you're not going to have a hard time getting funding at all. You're going to be turning people away. And well,
+You know, I think at the point that you can prove this, professor, you're not going to have a hard time getting funding at all. You're going to be turning people away. And, uh-
 
 [01:34:26] David Pares:  
-We already actually have turned people away.
+Well, we already actually have turned people away.
 
 [01:34:29] Art Bell:  
 Oh.
@@ -1104,7 +1116,13 @@ Right.
 And when Gernon came out of his thing and he was over Miami Beach, there was no discrepancies. No one observed anything in the atmosphere of any odd occurrences going on, nor the sea level, ocean surface being any kind of abnormal characteristics there either. I have not noticed any abnormal effects of bending the light around there. But again, you know, we're only working with a few thousand watts of power at this juncture, and I don't think you're going to really see any kind of dramatic effect until you get up into say 100,000 watts of power. My projection is that the way this exponential curve is going, and I've run it out beyond what I posted onto the Facebook, and man, it keeps running up, and it doesn't really go past like 5,000 watts of power between 5 and 6 thousand watts at the max, and it just keeps going up in a straight line. Now, however, with that said, you know we can get too giddy about this, and that as I continue with the methodical experiments and increase the wattage, 100 watts at a time, and take those measurements. As we get approach 2,000, and as we put approach 4,000 watts, we will get a better predicted line graph, where we have a better R squared value.
 
 [01:49:49] Art Bell:  
-I think a lot of people listening are getting lost in some of the technical details. Don't understand how this would change, and don't. Oh no, it's all right. I don't mind at all. I just I'm trying to get people to understand how this would change the world. Well, have you thought about that?
+I think a lot of people listening are getting lost in some of the technical details. Don't understand how this would change-
+
+[01:49:56] David Pares:  
+Oh, I'm sorry.
+
+[01:49:58] Art Bell:  
+And don't- Oh no, it's all right. I don't mind at all. I just I'm trying to get people to understand how this would change the world. Well, have you thought about that?
 
 [01:50:11] David Pares:  
 Yes, and a lot of it, you know, it carries a heavy weight on my shoulder because of what could happen with this particular system. In other words, being, you know, for peaceful uses, this thing could revolutionize the way we do business. In other words, transport stuff, go to space exploration, create an unlimited amount of jobs, a people who want to live on another planet, go to the moon and start a colony, go to Mars, terraform and set up colonies there.
@@ -1272,7 +1290,7 @@ And there is a voltage on it that is inexplicable. That voltage is not coupling 
 Uh-huh.
 
 [02:02:30] Art Bell:  
-About 75 feet on average, with the center feed at 100 feet, and it's truly all number double number 10 wires going around, and it collects a tremendous amount of energy. I actually killed a few transceivers before I figured out what was going on. I now shunt it to ground, but I have watched this 13 tower array around goes around both properties I have, and during thunderstorms, it is most particularly interesting. I have never been hit by lightning in 20 years. I've not been hit by lightning. Knock on wood, if I could. Yeah, here's time. Every time I say that, I have to knock on wood. But what I do see is very interesting. During a lightning storm, I will see a kind of a purplish plasma form at the top of the towers. They're all grounded, and then I'll see the lightning strike. Sometimes inside the loop. Never, but never hitting the towers. And then that plasma immediately dissipates, just like that.
+About 75 feet on average, with the center feed at 100 feet, and it's truly all number double number 10 wires going around, and it collects a tremendous amount of energy. I actually killed a few transceivers before I figured out what was going on. I now shunt it to ground, but I have watched this 13 tower array around goes around both properties I have, and during thunderstorms, it is most particularly interesting. I have never been hit by lightning in 20 years. I've not been hit by lightning. Knock on wood, if I could- Yeah, here's some. Every time I say that, I have to knock on wood. But what I do see is very interesting. During a lightning storm, I will see a kind of a purplish plasma form at the top of the towers. They're all grounded, and then I'll see the lightning strike. Sometimes inside the loop. Never, but never hitting the towers. And then that plasma immediately dissipates, just like that.
 
 [02:03:34] David Pares:  
 Now let me guess. Your soil's out there, very sandy, right?
@@ -1446,10 +1464,7 @@ This is why, if you have looked on our website and to the Facebook, the Bluebird
 Ah, thank you, excellent show, Art. Thank you.
 
 [02:12:09] Art Bell:  
-Right, thank you, and take care.
-
-[02:12:12] Art Bell:  
-Let's go here. I don't know. To the phone. Hi, you're on the air.
+Right, thank you, and take care. Let's go here. I don't know. To the phone. Hi, you're on the air.
 
 [02:12:18] Caller 4:  
 Hi, Art. Thank you for taking my call, and a quick shout out to my friends for listening. I wanted to thank the professor for his courage in the face of adversity, and hopefully in the future it's going to serve as inspiration. And I just have two brief questions.
@@ -1536,7 +1551,25 @@ Well, he spent the whole show explaining that as much as he could.
 Yeah, I mean, yeah. Well, I guess he's using composites then, right? Carbon fiber.
 
 [02:17:48] David Pares:  
-Well, well, it's not a plasma drive. Okay, that's the EM drive guys over there in Eagleworks in Houston. Right. Ours is what we can determine at this point with all the results that we have, that it is a warp drive. It alters the fabric of space. Now, as far as the materials that the Bluebird is made out of, it's 063 materials aluminum T6 that we use for the bulkheads, and we skin it with the 0023 aluminum T6. It's weldable, but we don't weld it. We rivet everything. So there's like thousands of hours that's gone into that thing to make all put all this together. But our whole idea and concept has been to keep it as light as possible, so that due to our power limitations, that you know, we need to overcome the so many newtons for so much weight, and this is what was encouraging with our new predicted line graph. Is that with our current power capabilities? Well, in the next month or so, that when we go up to from 2,000 to 4,000 watts, this is where we have the breakpoint. That now we can do some serious stuffs, serious lifting with this.
+Well, well, it's not a plasma drive. Okay.
+
+[02:17:51] Art Bell:  
+Right.
+
+[02:17:51] David Pares:  
+That's the EM drive guys over there in Eagleworks in
+
+[02:17:55] Art Bell:  
+Right.
+
+[02:17:56] David Pares:  
+Houston. Ours is what we can determine at this point with all the results that we have, that it is a warp drive. It alters the fabric of space. Now, as far as the materials that the Bluebird is made out of, it's 063 materials aluminum T6 that we use for the bulkheads, and we skin it with the 0023 aluminum T6. It's weldable, but we don't weld it. We rivet everything. So there's like thousands of hours that's gone into that thing to make all put all this together. But our whole idea and concept has been to keep it as light as possible, so that due to our power limitations, that you know, we need to overcome the so many newtons for so much weight, and this is what was encouraging with our new predicted line graph. Is that with our current power capabilities? Well, in the next month or so, that when we go up to from 2,000 to 4,000 watts, this is where we have the breakpoint. That now we can do some serious stuffs,
+
+[02:19:09] Art Bell:  
+Mm-hmm.
+
+[02:19:10] David Pares:  
+Serious lifting with this.
 
 [02:19:12] Art Bell:  
 All right, JC 12 or 1520. You're on the air.

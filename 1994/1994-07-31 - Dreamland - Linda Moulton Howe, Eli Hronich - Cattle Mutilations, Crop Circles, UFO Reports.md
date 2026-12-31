@@ -494,13 +494,10 @@ Did he actually write that in the report?
 [00:54:42] Linda Moulton Howe:  
 That's- no, it was in the interview and it's in my documentary. In other words, he's on the film and it's in the documentary. He's on camera saying this, and it was very important because I had heard things similar to this from other law enforcement, but Lou Girodo was the first law enforcement guy to go on the record. It's in the documentary. He's never changed his tune. If you talk with him today, he would say the same thing.
 
-That if this is an advanced intelligence and they have work to do on this planet, that it made sense to him that they would camouflage their operations so that we wouldn't pay any attention to what they were doing. Just like, as he said, a good undercover police officer uses camouflage.
-
-[00:55:27] Art Bell:  
-And that was the official point of view?
+That if this is an advanced intelligence and they have work to do on this planet, that it made sense to him that they would camouflage their operations so that we wouldn't pay any attention to what they were doing. Just like, as he said, a good undercover police officer uses camouflage. And that was the- his official point of view.
 
 [00:55:32] Art Bell:  
-All right, wild card line. You're on the air with Linda Moulton Howe. Hi.
+Hmm. All right, wild card line. You're on the air with Linda Howe. Hi.
 
 [00:55:35] Caller 3:  
 Yes, I was calling to ask her why. Why is it only small groups of people, maybe one or two or three, ever see UFOs?
@@ -628,11 +625,14 @@ Still, wouldn't it be strange, Linda, if in the end all of this circled back to 
 [01:07:23] Linda Moulton Howe:  
 Right. It would be very ironic if, in the end, all of this was an environmental contamination story
 
+[01:07:26] Unknown Speaker 1:  
+The following program has been pre-recorded for broadcast at this time.
+
 [01:07:30] Linda Moulton Howe:  
 Of concern, both by ETs and humans.
 
 [01:07:33] Art Bell:  
-Yes, it would be. All right, first-time caller line. You're on the air with Linda Moulton Howe. Hi, where are you calling from, please?
+Yes, it would be. All right, first-time caller line. You're on the air with Linda Howe. Hi, where are you calling from, please?
 
 [01:07:38] Caller 5:  
 Illinois.
@@ -786,7 +786,7 @@ It is also part of the same kind of communication. It is said that there are oth
 And that's why I think it is so important for all of us to keep paying a great deal of attention to whatever physical evidence and eyewitness testimony we can get, because this may be the only way we get any clue into whether or not we are dealing with a conflict, and if there's a conflict, what is it about, and what are the implications for us, the human race, in the future?
 
 [01:15:02] Art Bell:  
-All right, good. On the toll-free line, you're on the air with Linda Moulton Howe. Hi.
+All right, good. On the toll-free line, you're on the air with Linda Howe. Hi.
 
 [01:15:07] Caller 7 (Martin):  
 Hi, Art. This is- excuse me. This is Martin up in Anchorage, Alaska.
@@ -897,7 +897,7 @@ Well, there were cases reported in Arkansas, I think one other southern state, i
 Blowflies don't exist in the Rocky Mountain states and above certain altitude. You have blowflies really only in the more southern and lower altitude climes. So where that was reported, there was never any, to my knowledge- If there was an analysis that the government went there and secretly did something, it has not been made public.
 
 [01:22:24] Caller 9 (Tim):  
-Well, this was about 12 years ago up in Elsberry, Missouri, and I still have a branch of the flies because I broke one off and kept-
+Well, this was about 12 years ago up in Elsberry, Missouri, and I still have a branch of the flies because I broke one off and kept it.
 
 [01:22:30] Linda Moulton Howe:  
 Right. Well, if you've got something that we could get to an entomologist, if it was not too old and too dry, it's amazing what they can find on- out of dead insects.
@@ -1063,7 +1063,7 @@ Colin Andrews reported in, I think it was around '90, '91, that there was a crew
 Now again, he didn't see the orange light make the circle. The circumstantial link is there was this strange thing in the wheat field that scared the farmer who found the circle the next morning, and, unfortunately, the link between the alleged UFO phenomenon and the crop circle has been that kind of not really direct eyewitness as much as circumstantial.
 
 [01:36:39] Art Bell:  
-All right, on the toll-free line, you're on the air with Linda Moulton Howe. Hello.
+All right, on the toll-free line, you're on the air with Linda Howe. Hello.
 
 [01:36:42] Caller 12 (Mike):  
 Yeah, Mike from San Diego.
@@ -1097,7 +1097,7 @@ So the answer is it would appear to be a different energy.
 Something different.
 
 [01:40:04] Art Bell:  
-All right, on the toll-free line, you're on the air with Linda Moulton Howe. Where are you calling from, please?
+All right, on the toll-free line, you're on the air with Linda Howe. Where are you calling from, please?
 
 [01:40:10] Caller 13:  
 KEX, Portland, Oregon.
@@ -1118,7 +1118,7 @@ That's what he's suggesting.
 I think any transplant surgeon in the world would tell you, if we can't take the heart from one human and put it in the chest of another human without major, uh, uh, autoimmune reactions or, or trying to- the, the rejection. You know, when they have the problems with rejection, you're not going to be able to take parts from cows and use them in humans. I mean, that's just-
 
 [01:41:26] Art Bell:  
-Makes sense to me too. Wild card line, you're on the air with Linda Moulton Howe. Hello.
+Makes sense to me too. Wild card line, you're on the air with Linda Howe. Hello.
 
 [01:41:31] Caller 14 (Fred):  
 Hello, this is Fred, Missoula, Montana.
@@ -1138,7 +1138,7 @@ Got a- like two questions, actually. I'd like to know if hypnotic regression has
 [01:41:49] Linda Moulton Howe:  
 There was one case in which I worked on this one with Budd Hopkins. He was a farmer in the Midwest. He was on a tractor. He saw what he thought was a helicopter land near some hay that he was going back to bale, and he saw what he thought were blond humanoids around the helicopter.
 
-And when Budd worked with hypnosis with that farmer, when he got to that part of the scene, I remember the farmer became very, very agitated and surprised in his regression that the helicopter was actually a round silver disc, and that the blond humanoids weren't blond humanoids, but were some other kind of being. That's the one case that I know where I've heard myself the regression, and it involved specifically a helicopter that-
+And when Budd worked with hypnosis with that farmer, when he got to that part of the scene, I remember the farmer became very, very agitated and surprised in his regression that the helicopter was actually a round silver disc, and that the blond humanoids weren't blond humanoids, but were some other kind of being. That's the one case that I know where I've heard myself the regression, and it involved specifically a helicopter that, under hypnosis-
 
 [01:42:58] Art Bell:  
 All right. What I'm going to do is ask you both to hold on. The caller has one more question, so hang on. We'll be back to you in a moment. You're listening to Dreamland on the CBC Radio Network. My guest is Linda Moulton Howe, normally featured at the beginning of each one of these programs on a weekly basis. So stay right where you are. There is more to come.
@@ -1159,7 +1159,13 @@ Now again, here I am. Back to Linda Howe in just a moment. The al- Now to Linda 
 Yeah.
 
 [01:44:22] Art Bell:  
-We have a caller who I believe hung in there and he had one other question. Caller, are you there?
+We have a caller who I believe hung in there and he had one other question.
+
+[01:44:26] Linda Moulton Howe:  
+Right.
+
+[01:44:26] Art Bell:  
+Call- caller, are you there?
 
 [01:44:27] Caller 14 (Fred):  
 I sure am.
@@ -1324,7 +1330,7 @@ On the wild card, or on the toll-free line, you're on the air with Linda Moulton
 Yes, let me point something out. Earlier, I didn't think that we were transplanting cow parts into people. What I wanted to point out -
 
 [01:56:34] Art Bell:  
-All right, sir. I'm sorry, but we only allow one call per program. First-time caller line, you're on the air with Linda Moulton Howe.
+All right. All right, sir. I'm sorry, but we only allow one call per program. First-time caller line, you're on the air with Linda Howe.
 
 [01:56:40] Caller 18 (John):  
 Hi, this is John from Silverdale, Washington.

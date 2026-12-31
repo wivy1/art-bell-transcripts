@@ -113,13 +113,19 @@ Yeah, yeah. You know, it just grows so fast. I don't know how long my hair would
 In other words, you might be trailing it like a bridal thing.
 
 [00:10:11] Crystal Gayle:  
-Yeah. When I started stepping on it, I said that's too long. So that's when I cut it back.
+Yeah. When I started stepping on it, I said that's too long. So I had- That's when I cut it back.
 
 [00:10:18] Art Bell:  
 So 9 to 12 is like how much it grows in a year?
 
 [00:10:20] Crystal Gayle:  
-Yeah, you know, I think the normal is like for most people, I think is about 6 inches. But I started measuring my trimmings through the year, and it was from 9 to 12 inches.
+Yeah, you know, I think-
+
+[00:10:22] Art Bell:  
+Okay.
+
+[00:10:23] Crystal Gayle:  
+The normal is like for most people, I think is about 6 inches. But I started measuring my trimmings through the year, and it was from 9 to 12 inches.
 
 [00:10:34] Art Bell:  
 Well, it's absolutely gorgeous, and I think that's why when you appear somewhere, they frequently get television shots or you know photo shots of you from the rear to show your hair.

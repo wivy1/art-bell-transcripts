@@ -23,7 +23,7 @@ I was in Eureka Springs this weekend at the Eureka Springs conference that discu
 
 In my new book Glimpses of Other Realities, I show a drawing that he used in the first edition of the book when it was published in 1974 and was never published again after that. And he explained to me some time back, and I'm going to play an excerpt actually with more details here in a minute. That this drawing was made in the presence of Department of Defense officials who had the photograph in 16mm taken from two cameras at Holloman Air Force Base in May of 1971, when there was what appeared to be a pre-arranged landing at Holloman Air Force Base in the White Sands Missile Range area.
 
-And what I'm going to play for you right now is an excerpt of his telling, really for the first time, the blow-by-blow as he understands what happened.
+And what I'm going to play for you right now is an excerpt of his telling, really for the first time, the blow-by-blow as he understands what happened. And-
 
 [00:03:29] Art Bell:  
 All right, Linda. Linda, let me ask: Are you able to hear me, Linda?
@@ -206,9 +206,21 @@ I certainly can. I hope you can hear me.
 Just fine, clear as can be. Budd, first of all, welcome back. We had had you on Area 2000. Now the program is syndicated, and we're sure glad to have you back again. Listen, what did happen? I speculated there a little bit. I had my own sighting, Budd, and I had to sit back for a long time after it and think about it. Was that the case with you?
 
 [00:15:49] Budd Hopkins:  
-Yeah, that was the case. And of course, I didn't think of myself at any point of someone who was going to do investigations. I was making my art and exhibiting, and that was my life. And it wasn't until this friend of mine reported an object landing near his car and little guys getting out, little figures and so forth, in a quite dramatic way, that I just simply thought, I've got to look into this. And so, I think I was sort of pulled into this business by circumstance rather than by choice.
+Yeah, that was the case. And of course, I didn't think of myself at any point of someone who was going to do investigations. I was making my art and exhibiting, and that was my life. And it wasn't until this friend of mine reported an object landing near his car and little guys getting out, little figures and so forth,
 
-But I think you're right about sitting back and thinking it over. You see, no one can overestimate really the resistance all of us have to what this really implies. This is the biggest change, the biggest event in all of human history that's going on, and the evidence is there. And it is so absolutely shocking that people who have the experiences are sometimes even more hesitant to accept their reality than the people who are just reading about them on the outside because it is so shocking.
+[00:16:08] Art Bell:  
+Right.
+
+[00:16:08] Budd Hopkins:  
+in a quite dramatic way, that I just simply thought, I've got to look into this. And so, I think I was sort of pulled into this business by circumstance rather than by choice.
+
+But I think you're right about sitting back and thinking it over. You see, no one can overestimate really the resistance all of us have to what this really implies. This is the biggest change, the biggest event in all of human history that's going on, and the evidence is there. And it is so absolutely shocking that people who have the experiences are sometimes even more hesitant to accept their reality than the people who are just reading about them on the outside
+
+[00:16:47] Art Bell:  
+Sure.
+
+[00:16:47] Budd Hopkins:  
+because it is so shocking.
 
 [00:16:48] Art Bell:  
 Sure. As you got down line from your experience a year or so, Budd, did you find that you began to question the experience yourself in your own mind, or did you find it became more clear to you?
@@ -216,7 +228,13 @@ Sure. As you got down line from your experience a year or so, Budd, did you find
 [00:17:01] Budd Hopkins:  
 Well, that's an interesting question. I would say, depending upon the day you might have asked the question, one or the other might have been the answer. There is a strange way in which, if everything's going well and the world seems orderly and the edges are nice and clean, you just convince yourself it just must have been something. You don't know what it was. It must have been something. So you convince yourself as best you can that it's just something that's going to go away because it has to have an explanation.
 
-On the days when the imagery comes back in your mind vividly, and God forbid you've read about somebody else having a similar thing, it comes back to haunt you. This really happened.
+On the days when the imagery comes back in your mind vividly, and God forbid you've read about somebody else having a similar thing, it comes back to haunt you.
+
+[00:17:42] Art Bell:  
+Right.
+
+[00:17:42] Budd Hopkins:  
+This really happened.
 
 [00:17:43] Art Bell:  
 Right.
@@ -252,7 +270,13 @@ Yeah, that's true. Well, well, this is excuse me. I've just finished writing an 
 Yes.
 
 [00:19:23] Budd Hopkins:  
-The basic point is that we're winning the bat the war about bringing this material and this phenomenon, the abduction phenomenon, to more and more serious mainstream attention. Matter of fact, just last week I had Susan Spencer here from 48 Hours doing some work. They're going to be coming back next week on a 48 Hours special. But I mean, the New York Times, Time Magazine. I've been interviewed recently by you know a lot of very fine mainstream people. We are winning the war for simply the idea that this has got to be taken seriously. Whatever idea about it you want to have, whether you think it's some completely strange new modern psychological aberration or whatever, or whether you feel that these events are real, still more and more people come to a conclusion. You can't just sit on the sidelines without looking into it.
+The basic point is that we're winning the bat the war about bringing this material and this phenomenon, the abduction phenomenon, to more and more serious mainstream attention. Matter of fact, just last week I had Susan Spencer here from 48 Hours doing some work. They're going to be coming back next week on a 48 Hours special. But I mean, the New York Times, Time Magazine. I've been interviewed recently by you know a lot of very fine mainstream people. We are winning the war for simply the idea that this has got to be taken seriously. Whatever idea about it you want to have, whether you think it's some completely strange new modern psychological aberration or whatever, or whether you feel that these events are real, still more and more people come to a conclusion. You can't just sit on the sidelines
+
+[00:20:10] Art Bell:  
+Right.
+
+[00:20:10] Budd Hopkins:  
+without looking into it.
 
 But the battle we're losing is the fact that a particularly virulent group of what I call true believers are people who believe that this cannot possibly be true. In other words, they have a very narrow belief system. These people like to think of themselves as debunkers or skeptics or whatever, but there's a very narrow group of them who have set about almost single-handedly to make a climate exist to bring about a climate of opinion that makes it almost impossible for serious people with a lot at risk to come forward and talk about their experiences.
 
@@ -475,7 +499,19 @@ Well, they seem to be monitoring it, but they seem to be taking material from us
 
 So they are taking from us our genetic material and our DNA, our particular genetic makeup, because it seems, and this is the basic theme of my book, Intruders.
 
-And really, this has been replicated and is accepted by virtually all abduction researchers that I know of. They are picking people up in childhood and picking them up again at intervals throughout their lives as objects of study, and they seem to be taking sperm and ovum samples and genetic material in what is apparently an attempt to create a mixture of themselves and ourselves, a hybrid being, and quite along with that, they seem extremely interested in understanding our emotions, our thoughts, our feelings about one another, our sense of relationship with one another, love we feel for one another, for our children, and so forth. All of those wonderful human things they seem to lack, and they seem to be very anxious upon to acquire them.
+And really, this has been replicated and is accepted by virtually all abduction researchers that I know of. They are picking people up in childhood and picking them up again at intervals throughout their lives
+
+[00:39:32] Art Bell:  
+Right.
+
+[00:39:33] Budd Hopkins:  
+as objects of study, and they seem to be taking sperm and ovum samples and genetic material in what is apparently an attempt to create a mixture of themselves and ourselves,
+
+[00:39:46] Art Bell:  
+Hmm.
+
+[00:39:47] Budd Hopkins:  
+a hybrid being, and quite along with that, they seem extremely interested in understanding our emotions, our thoughts, our feelings about one another, our sense of relationship with one another, love we feel for one another, for our children, and so forth. All of those wonderful human things they seem to lack, and they seem to be very anxious upon to acquire them.
 
 [00:40:09] Art Bell:  
 Well, as you look at their behavior, Budd, would you say they're more likely? Oh, let's see. How can I put this? Would you say they're more likely our creators, or they are tampering with what has been created?
@@ -627,7 +663,19 @@ And then I remember trying to yell or scream for my fiance, and all I remember b
 Mm-hmm.
 
 [00:51:35] Caller 1:  
-And then after that had happened, I still couldn't move or hear or anything. And then there was like this loud wind in my ears, and then I was able to get up and scream and tell them to turn the lights, and that's basically all I remember. Except for that, the next morning I woke up and had a bruise across my shoulder that hadn't been there before.
+And then after that had happened, I still couldn't move or hear or anything. And then there was like this loud wind in my ears,
+
+[00:51:46] Budd Hopkins:  
+Mm-hmm.
+
+[00:51:46] Caller 1:  
+and then I was able to get up and scream and tell them to turn on the lights,
+
+[00:51:51] Budd Hopkins:  
+Mm-hmm.
+
+[00:51:51] Caller 1:  
+and that's basically all I remember. Except for that, the next morning I woke up and had a bruise across my shoulder that hadn't been there before.
 
 [00:51:59] Budd Hopkins:  
 Well, this is something that should definitely be looked into, and we have some people in Portland. You're very fortunate to be in the city where there's a very sensitive investigator, whose name I don't want to give over the air here.
@@ -1016,10 +1064,16 @@ And how likely are they right now? How likely do you think that they are?
 All right, thank you. That's a question about the credibility of Al Bielek.
 
 [01:09:07] Budd Hopkins:  
-Yes, well, that's a hard question for me to answer because I'm not as familiar with it as I should be. I'm aware of it. I know that he has devoted a lot of time to writing about it, lecturing about it, and I would prefer to just let this one kind of dangle. I don't like to step out and pontificate in areas that I'm not as sure as my knowledge and information as I should be. All right, well, let's let this one go.
+Yes, well, that's a hard question for me to answer because I'm not as familiar with it as I should be. I'm aware of it. I know that he has devoted a lot of time to writing about it, lecturing about it, and I would prefer to just let this one kind of dangle. I don't like to step out and pontificate in areas that I'm not as sure as my knowledge and information as I should be.
+
+[01:09:33] Art Bell:  
+All right, well, let's-
+
+[01:09:33] Budd Hopkins:  
+Let this one go.
 
 [01:09:34] Art Bell:  
-All right, let's go away from Al Bielek though, and let me ask you about the Philadelphia Experiment. Did something, in your view, but happen?
+All right, let's go away from Al Bielek though, and let me ask you about the Philadelphia Experiment. Did something, in your view, Budd, happen?
 
 [01:09:42] Budd Hopkins:  
 My general sense is that no, It did not happen in the way it was originally reported. Now, of course, Mr. Moore, who wrote the book about the Philadelphia Experiment with Berlitz, I believe, together, has since felt that the evidence is not really compelling that such an event took place. That was a long time ago, and obviously, every single one of these issues, such as that that amazing event, the disappearance and reconstitution of a ship, and so forth. If something like that were feasible, I think we would have used this in one way or another, militarily or commercially, whatnot.
@@ -1983,7 +2037,13 @@ But our organization-that's one of the things with Intruders Foundation-we have 
 All right, and I presume they could contact get that through the same address. Is that correct?
 
 [01:53:53] Budd Hopkins:  
-Yes, exactly that same address. All right. For information, we will send the material.
+Yes, exactly that same address.
+
+[01:53:54] Art Bell:  
+All right.
+
+[01:53:54] Budd Hopkins:  
+If they ask for information, we will send the material.
 
 [01:53:56] Art Bell:  
 All right, and that address is IF, IF, Box 30233, New York, New York, zip code 10011. That's IF, Box 30233, New York, New York, 10011. Do I have it correct?

@@ -1396,7 +1396,7 @@ Doing all the things that had your dad lived, he would want it. It would have wa
 I think that my dad was saying that hey, the old Dan is going to die in a year. There's going to be somebody. There's going to be a new Dan. That's the way I see it. That there's a responsible. There's a totally different man, responsible, taking responsibility in his life, doing the things in his life that he should be doing.
 
 [01:41:06] Art Bell:  
-I've got you. I've got it.
+I've got you. I've got to go.
 
 [01:41:08] Caller 22 (Chris):  
 I would like to know, though, what the other message was.
@@ -1586,13 +1586,13 @@ He looks exactly like he did the day he died. He looks like a four-year-old chil
 How do you handle that? I mean,
 
 [01:54:49] Caller 25:  
-Well, it's been ever since I was a little tiny child, so it's normal for me. I mean, I don't tell anybody about this. I wouldn't be telling you if it wasn't on the.
+Well, it's been ever since I was a little tiny child, so it's normal for me. I mean, I don't tell anybody about this. I wouldn't be telling you if it wasn't on the-
 
 [01:54:59] Art Bell:  
-What about your parent?
+What about your par- what- what ab-
 
 [01:55:00] Caller 25:  
-What who I am?
+Who I am.
 
 [01:55:00] Art Bell:  
 I know. What about your parents?

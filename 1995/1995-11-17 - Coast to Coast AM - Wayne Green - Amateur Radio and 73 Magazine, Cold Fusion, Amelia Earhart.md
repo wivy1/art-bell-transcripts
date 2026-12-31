@@ -446,10 +446,16 @@ And then you add a t, and when a dash goes by, you hear a da, and you write the 
 All right, so to sum up where we are so far, you can start out by no code, or you can start with the novice license, five words a minute, which is the path I suppose many would suggest to the general license, which requires the 13 words a minute. Now, when you get a general license, you're then allowed to operate a lot more frequencies and a lot more modes of operation. In other words, more higher license, more privilege, right?
 
 [00:25:31] Wayne Green:  
-That's correct. You are able, you're allowed to operate on almost all amateur bands that way, and there are a few restricted frequencies for the advanced class license, which is also 13 words a minute, and then we have the extra class license. Well,
+That's correct. You are able, you're allowed to operate on almost all amateur bands that way, and there are a few restricted frequencies for the advanced class license, which is also 13 words a minute, and then we have the extra class license.
 
 [00:25:47] Art Bell:  
-Before we go past advanced, advanced simply is the same code speed, but it's a little bit tougher technical test, right?
+Well, before we go past
+
+[00:25:48] Wayne Green:  
+Yeah.
+
+[00:25:48] Art Bell:  
+Advanced, advanced simply is the same code speed, but it's a little bit tougher technical test, right?
 
 [00:25:54] Wayne Green:  
 That's correct.
@@ -596,7 +602,13 @@ So that's why when the first microcomputer came out in January 1975, I had alrea
 That's a true fact,
 
 [00:36:17] Wayne Green:  
-And because it was so much fun, I loved it. Back in 1970, I was skiing on mountains with my you know out west and up here in New England with my little handie-talkie in my pocket, and I could talk to people for 100 to 200 miles around by way of repeaters. I could make phone calls, and I said, "This is something everybody needs to have. Everybody's going to want this." And the people, the hams in Chicago, developed the cellular system where they had receivers all around the town to receive these mobile and handie-talkies, and then relay them through one master transmitter and up on top of the Sears building. So that was the prototype for cellular radio, and of course many of those hams worked at Motorola, and that didn't hurt. At any rate, when the first microcomputer came on the market, it was a kit put out by a little outfit down in Albuquerque, New Mexico, named MITS, and they were advertising in my magazine. So I said, "Hey, I bet I can do this again," and that's when I started Byte magazine for microcomputers. Right, and sure enough, I was right. That turned out to be one of the largest magazines in the country.
+And because it was so much fun, I loved it. Back in 1970, I was skiing on mountains with my you know out west and up here in New England with my little handie-talkie in my pocket, and I could talk to people for 100 to 200 miles around by way of repeaters. I could make phone calls, and I said, "This is something everybody needs to have. Everybody's going to want this." And the people, the hams in Chicago, developed the cellular system where they had receivers all around the town to receive these mobile and handie-talkies, and then relay them through one master transmitter and up on top of the Sears building. So that was the prototype for cellular radio, and of course many of those hams worked at Motorola, and that didn't hurt. At any rate, when the first microcomputer came on the market, it was a kit put out by a little outfit down in Albuquerque, New Mexico, named MITS, and they were advertising in my magazine. So I said, "Hey, I bet I can do this again," and that's when I started Byte magazine for microcomputers.
+
+[00:37:33] Art Bell:  
+Right.
+
+[00:37:33] Wayne Green:  
+And sure enough, I was right. That turned out to be one of the largest magazines in the country.
 
 [00:37:36] Art Bell:  
 But then I remember a lot of articles began to sneak sneak into 73 about computers.
@@ -959,11 +971,11 @@ Right. Well, there's several. There's a couple of really good books out on that,
 [00:59:25] Art Bell:  
 Really?
 
-[00:59:25] Wayne Green:  
-And oh, that
+[00:59:26] Wayne Green:  
+And to the extent-
 
 [00:59:27] Art Bell:  
-That really is. I'm going to be asking you about that. We're coming up here on the bottom of the hour here, but I.
+Oh, that really is- I'm going to be asking you about that. We're coming up here on the bottom of the hour here, but I.
 
 [00:59:34] Wayne Green:  
 Well, that's the kind of things I talk about in my editorial.
@@ -979,9 +991,15 @@ Once again, here I am. My guest is Wayne Green, 73 magazine, ham radio, and much
 
 Hey, Art, have you ever heard of the low-level electrical unit that you can use to kill off viruses, bacteria, s and other bugs in our bodies? Supposedly, it'll kill off flu bugs, cancer, and all that enters our bodies by virtually electrocuting them. I'll be giving it a try next week, and I'll let you know how it works. There's a book on this, how to build the machine. I have candida, and and they say it'll kill it off too. I'll gladly send you the name of the book next week, if you're interested. It's from Annie in L.A.
 
-The reason I read this fax is now already apparent to Wayne Green. Wayne believes that he has a fast cure for AIDS, and no doubt other diseases. And I knew that fax would set you off, Wayne, and that's a good way to get into this. I'm not immune to new ideas. You've been a leader in many areas, and this is yet another one. You believe, don't you, Wayne, that it is possible to kill viruses, bacteria, in blood, with with electrical. Well,
+The reason I read this fax is now already apparent to Wayne Green. Wayne believes that he has a fast cure for AIDS, and no doubt other diseases. And I knew that fax would set you off, Wayne, and that's a good way to get into this. I'm not immune to new ideas. You've been a leader in many areas, and this is yet another one. You believe, don't you, Wayne, that it is possible to kill viruses, bacteria, in blood, with-
 
-[01:03:07] Wayne Green:  
+[01:03:06] Wayne Green:  
+Well-
+
+[01:03:06] Art Bell:  
+With electrical-
+
+[01:03:08] Wayne Green:  
 Let's not make it a matter of religious belief, okay? The Albert Einstein College of Medicine in New York, which transcends religious beliefs, I believe, reported in a paper that they had stopped the growth of HIV by passing a 50 microampere current. Now, this is a very small current through the blood, and that that prevented the virus from replicating and caused it to die. So this is this is fact. Now the next step is well, do we take the blood out and pass the current through it, or can we do it while it's in the body? Well, it's very simple to do it while it's in the body. The blood is the path of least resistance through the body. So, what a scientist in California said: Well, let's put a little contact on the ankle of each leg, because all of the blood in the body flows through these very large leg arteries.
 
 [01:04:05] Art Bell:  
@@ -1057,10 +1075,10 @@ Well, you know, we are biological, electrical, biological beings, and I don't th
 You know, let's give it a real try. But as I say, there are clinics now in Mexico and in Jamaica and several other countries that are using this with great success, and they're having enormous success with a number of other illnesses also, and even with cancer.
 
 [01:07:37] Art Bell:  
-So,
+It's incredible.
 
 [01:07:37] Wayne Green:  
-Good heavens, let's give it an honest try. Oh, one of the things that I was starting to talk about was this communication
+So, good heavens, let's give it an honest try. Oh, one of the things that I was starting to talk about was this communication
 
 [01:07:46] Art Bell:  
 With animals.
@@ -1777,10 +1795,13 @@ Okay.
 Okay. Go ahead.
 
 [01:38:20] Caller 9:  
-I was going to ask Wayne Green if he has any theory on time travel. I heard the other facts yesterday, and I have my own theory, and I was wondering if you had one.
+I was going to ask Wayne Green if he has any theory on time travel. I heard the other facts yesterday, and I have my own theory, and I was wondering if you had one, because you seem to have a-
 
-[01:38:32] Wayne Green:  
-Because why don't you send me a copy of your theory? I would be most interested to see what ideas you have. Yes, I have some thoughts on that, but there's nothing that can go in a 20-minute segment. I also, as a result of the developments in cold fusion, which seems to be centering about the transmutation of elements, and it seems as though the lithium in the lithium solution that is used in this combination is changing into boron, and the palladium is changing into silver, and the hydrogen is changing into helium,
+[01:38:33] Art Bell:  
+Do-
+
+[01:38:33] Wayne Green:  
+Well, why don't you send me a copy of your theory? I would be most interested to see what ideas you have. Yes, I have some thoughts on that, but there's nothing that can go in a 20-minute segment. I also, as a result of the developments in cold fusion, which seems to be centering about the transmutation of elements, and it seems as though the lithium in the lithium solution that is used in this combination is changing into boron, and the palladium is changing into silver, and the hydrogen is changing into helium,
 
 [01:39:13] Art Bell:  
 Really,

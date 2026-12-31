@@ -1249,10 +1249,16 @@ Well, it just seems funny to me.
 Why? It's not funny.
 
 [01:02:53] Caller 17 (Mr. Negative):  
-Because
+Because you-
 
 [01:02:53] Art Bell:  
-When you're selling something that's very popular, you don't want to run out of it. It's not funny.
+When you're selling something that's very popular,
+
+[01:02:55] Caller 17 (Mr. Negative):  
+Mm.
+
+[01:02:55] Art Bell:  
+You don't want to run out of it. It's not funny.
 
 [01:02:58] Caller 17 (Mr. Negative):  
 Well, it seems to me that they should have somewhat more control over their inventory.
@@ -1888,9 +1894,15 @@ Right.
 I think there's some sweat.
 
 [01:22:41] Caller 27:  
-Also, I was wanting to relate an experience. About four years back, I was out stargazing with a friend, and I saw a few lights in the sky. And as we were watching, a little light broke off of one of these, and went and seemed to connect to another light, and it seemed to me to be some kind of alien thing. I don't know if I believe in that or not, but it was.
+Also, I was wanting to relate an experience. About four years back, I was out stargazing with a friend, and I saw a few lights in the sky. And as we were watching, a little light broke off of one of these, and went and seemed to connect to another light, and it seemed to me to be some kind of alien thing. I don't know if I believe in that or not, but it was-
 
 [01:23:07] Art Bell:  
+Why do you-
+
+[01:23:07] Caller 27:  
+Interesting.
+
+[01:23:08] Art Bell:  
 Why do you presuppose it would be alien?
 
 [01:23:11] Caller 27:  

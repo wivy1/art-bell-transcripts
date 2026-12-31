@@ -110,7 +110,13 @@ Going into M2, Art. That's why I'm so big on inflation. I think inflation is goi
 Oh, wait a minute. M2.
 
 [00:16:01] Andrew Gause:  
-M2. All checking accounts. It's interesting. The phenomenon today. People were jumping out of their stocks and going into three-month treasury bills, six-month treasury bills, money market funds, cash equivalents, and that's M2. That's the portion of the money supply that is all of the money in checking accounts and mutual funds, money market funds, things like that. Okay. It does not include bonds. And so what it means is that it's ready money, ready to purchase goods and services right now, or before yesterday, that number was at 4.7 trillion. I think we'll end the week over 5 trillion, and probably by the end of next week we'll be at 5.5 trillion as all of this money rushes out of the stock market and into M2.
+M2. All checking accounts. It's interesting. The phenomenon today. People were jumping out of their stocks and going into three-month treasury bills, six-month treasury bills, money market funds, cash equivalents, and that's M2. That's the portion of the money supply that is all of the money in checking accounts and mutual funds, money market funds, things like that.
+
+[00:16:23] Art Bell:  
+Okay.
+
+[00:16:23] Andrew Gause:  
+It does not include bonds. And so what it means is that it's ready money, ready to purchase goods and services right now, or before yesterday, that number was at 4.7 trillion. I think we'll end the week over 5 trillion, and probably by the end of next week we'll be at 5.5 trillion as all of this money rushes out of the stock market and into M2.
 
 [00:16:43] Art Bell:  
 Well, before today, what was the shape of the market? I viewed it as oversold, and I thought that any little excuse, whether it was inflation, some new comment by Mr. Greenspan, whatever it would be, any little thing would trip it and start it.
@@ -224,7 +230,13 @@ All right. Earlier today, I was watching CNNfn, and they were all saying, "Oh, t
 Well, sure. I mean, from the perspective of the folks running the market, that's a great idea. The first breaker, let's not forget, at 50 points suspends program trading. So now the guys who rely on their computers to measure the swings back and forth have to do manual entry. The second breaker occurs, of course, at 350. It used to be 250, but they raised it just in the nick of time. So at 350, the idea is that the market shuts down for an hour and lets everyone assess their position, lets the ticker catch up, lets the brokers catch their breath, and then cooler heads are supposed to prevail. And that's when people are supposed to come in and buy on these dips.
 
 [00:30:02] Art Bell:  
-Yeah, but it didn't happen. At 350, they broke. A half hour went by, and it got worse. Now, since it in all history has never occurred before, in other words, they never got to that 350 break point before. Right? Could it be true that the psychology is not what they thought it would be, but rather the opposite? In other words, if you're a small guy, you're somebody like me, sitting out there looking at the market plunging, and they suddenly tell you you're not allowed to sell your stock.
+Yeah, but it didn't happen. At 350, they broke. A half hour went by, and it got worse. Now, since it in all history has never occurred before, in other words, they never got to that 350 break point before.
+
+[00:30:17] Andrew Gause:  
+Right.
+
+[00:30:17] Art Bell:  
+Could it be true that the psychology is not what they thought it would be, but rather the opposite? In other words, if you're a small guy, you're somebody like me, sitting out there looking at the market plunging, and they suddenly tell you you're not allowed to sell your stock.
 
 [00:30:32] Andrew Gause:  
 That's right. That's right, Art. That's the quickest way to get somebody to sell something is to tell them they can't.
@@ -506,7 +518,19 @@ Does that make sense to you, Andrew?
 Absolutely. I was going to ask this trader which side he was on.
 
 [00:53:37] Caller 2 (Mike):  
-Oh, I was selling all day today. Okay. It was well, the screen was pure red, so there was you know there was no reason to even buy. I don't—I don't know that there were—there wasn't any buyers in there for most of the day.
+Oh, I was
+
+[00:53:38] Andrew Gause:  
+How'd you do?
+
+[00:53:38] Caller 2 (Mike):  
+Selling all day today.
+
+[00:53:40] Andrew Gause:  
+Oh, good.
+
+[00:53:40] Caller 2 (Mike):  
+It was, well, the screen was pure red, so there was you know there was no reason to even buy. I don't—I don't know that there were—there wasn't any buyers in there for most of the day.
 
 [00:53:49] Andrew Gause:  
 Well, that's that was the scary part that you know when you have all sellers and no buyers, it makes you wonder where the bottom is.
@@ -848,7 +872,13 @@ Well, good. I was ducking a little there for a second. I'm glad it's been good t
 Well, the question would be, he keeps Andrew talks about gold, and I'm wondering on the commodities market if that would represent a good buy, say tomorrow.
 
 [01:15:12] Andrew Gause:  
-I like all. Yeah, I like all commodities, though I don't want to limit it to gold. I do like the industrial commodities as well as the agricultural ones. So I think inflation will hit across the board. I would, if you're going to buy commodities and you're not going to take physical possession of something, look at the CRB index or maybe the XAU. Again, though, they're all paper. You know, I still remember that the tin exchange hasn't settled from its late 1800s runup. So I would urge you, if you're going to buy gold, buy physical gold. Don't buy paper gold or options on gold or futures on gold because if this gets protracted, those settlements will never occur. Those exchanges will simply go bust, and you know you're left holding the bag. All your paper profits disappear.
+I like all.
+
+[01:15:12] Caller 7:  
+Or this week?
+
+[01:15:13] Andrew Gause:  
+Yeah, I like all commodities, though I don't want to limit it to gold. I do like the industrial commodities as well as the agricultural ones. So I think inflation will hit across the board. I would, if you're going to buy commodities and you're not going to take physical possession of something, look at the CRB index or maybe the XAU. Again, though, they're all paper. You know, I still remember that the tin exchange hasn't settled from its late 1800s runup. So I would urge you, if you're going to buy gold, buy physical gold. Don't buy paper gold or options on gold or futures on gold because if this gets protracted, those settlements will never occur. Those exchanges will simply go bust, and you know you're left holding the bag. All your paper profits disappear.
 
 [01:15:55] Caller 7:  
 Well, that's very, very interesting. One more question here, and it is in relation to the dollar index. Do you see if do you perceive that there's going to be an interest rate increase, and if so, would you go long or short on the dollar index?
@@ -1607,7 +1637,7 @@ I hear you. All right.
 But all my money is tied up in the 401(k) from my job and the mutual funds.
 
 [03:10:07] Art Bell:  
-I understand. All right.
+I understand. All right. Tha-
 
 [03:10:08] Caller 13:  
 All getting concerned.
@@ -1652,9 +1682,9 @@ What about the drive toward a single currency? Is is is something like this even
 Yeah, it could very well. You know, they're moving towards a single currency in '98 or '99 over in Europe called the euro.
 
 [03:14:50] Art Bell:  
-Oh, I know.
+I know. Oh, I know.
 
-[03:14:50] Don McAlvany:  
+[03:14:51] Don McAlvany:  
 And that's part of the whole new world order set up where and we're supposed to eventually go into a yeah. That's the direction we're hope we're moving is into a one world currency. I don't think they'll be able to pull that off in the next few weeks or anything, but we're moving in that direction very, very rapidly. I have to share one idea that has come to me. If Bill Clinton and the head of the Fed right now, if they backed off and didn't do much and let this thing tumble now, they could say, "Oh, you know, it was because of the Japanese and the Chinese and the you know what happened in Hong Kong and Singapore and Thailand. It was this all the crisis to start over there, and we didn't have anything to do with it, and our hands are clean."
 
 [03:15:29] Art Bell:  

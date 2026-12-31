@@ -506,7 +506,13 @@ When Hitler installed his dictatorship, and Lenin in Russia, Mao in China, Castr
 
 Okay, that's a problem they've got. They've got newsletters out there which are like the letters of correspondence before the American Revolution, and there's hundreds of those, and then there's tens of thousands of little private newsletters that people that are free that people are sending around the country. So whether it's a national newsletter like mine or private ones, those are punching major holes in their information monopoly.
 
-Then they've got the fax machine, and high high tech is certainly a weapon the establishment will use to enslave us. But it's a double-edged sword. When they do some kind of mendacity - these guys don't function well except in the dark. Okay, they do their dastardly deeds in the darkness, and suddenly they try to do something, and people with fax machines back in Washington fax it out, and it goes out to a few hundred, a few thousand, 10,000, 100,000, 50,000, and before you know it, and then there's like, like, you know, when they drop the nuclear bomb, and there's this gigantic rush of wind in one direction, and the wind goes back in the other direction. Then all of a sudden you got hundreds of thousands of faxes going back again to Washington, and so they cannot do what they've done in the darkness. We've got this information now, and then and think about computers, which are even faster than faxes and so forth.
+Then they've got the fax machine, and high high tech is certainly a weapon the establishment will use to enslave us. But it's a double-edged sword.
+
+[00:55:56] Art Bell:  
+You bet.
+
+[00:55:57] Don McAlvany:  
+When they do some kind of mendacity - these guys don't function well except in the dark. Okay, they do their dastardly deeds in the darkness, and suddenly they try to do something, and people with fax machines back in Washington fax it out, and it goes out to a few hundred, a few thousand, 10,000, 100,000, 50,000, and before you know it, and then there's like, like, you know, when they drop the nuclear bomb, and there's this gigantic rush of wind in one direction, and the wind goes back in the other direction. Then all of a sudden you got hundreds of thousands of faxes going back again to Washington, and so they cannot do what they've done in the darkness. We've got this information now, and then and think about computers, which are even faster than faxes and so forth.
 
 So the so-called - the people who believe - I don't like the word conservative anymore. I'm not a conservative. I'm a believer in traditional values. I believe in biblical values. I believe in family values. I believe in the Constitution. I believe in those values which made America great, and there are millions and millions of Americans out there that do, and they're getting informed by all of these things from your talk show to my newsletter to the faxes to the computer networks and so forth. And this is one of the reasons I think that the Clintonistas and their establishment bosses are panicked and are moving so fast, they know that the sleeping giant is beginning to wake up. They are beginning to panic, and so they're beginning to move faster and faster. And boy, you said it right. There is a collision coming.
 
@@ -1213,11 +1219,23 @@ Well, there are no nice guys in North Korea. They're the nastiest communists in 
 
 But I will also say this: just as we kept poking Saddam Hussein in the eye with the sharp stick because we wanted a war in Operation Desert Storm, George Bush said it was a stepping stone of the New World Order. So we have been poking the North Koreans in the eye with the sharp stick. I agree that they have nuclear weapons, but they're only one of 23 countries that are developing nuclear weapons. Why aren't we worried about the Chinese? If we're so worried about North Korean nuclear weapons, why aren't we worried about the nuclear weapons program in Red China, which is infinitely larger, which is a hundred times larger than that in North Korea? We don't say a word about do that. That do we? So there's something. I think they're looking for another regional war, and I'm saying the establishment people. So I'm not. I'm not endorsing the North Koreans, are the bloodiest, wickedest communists around.
 
-But I'm saying that there's something strange because there's other communists, including Iran, which is now getting nuclear weapons, and we've decided to poke the sharp stick in North Korea's eye. Why do we want another wars? Another one of these operation distraction type things.
+But I'm saying that there's something strange because there's other communists, including Iran, which is now getting nuclear weapons, and we've decided to poke the sharp stick in North Korea's eye.
 
-But I remember the Korean War. I'm old enough to remember the Korean War, and you get, you get in a war with North Korea. Let me tell you something. Those guys are tough. That's not like fighting Iraq.
+[02:06:11] Art Bell:  
+Mm.
 
-[02:06:41] Art Bell:  
+[02:06:11] Don McAlvany:  
+Why? Do we want another war? Is it another one of these operation distraction type things?
+
+But I remember the Korean War. I'm old enough to remember the Korean War, and you get, you get in a war with North Korea. Let me tell you something. Those guys are tough.
+
+[02:06:23] Art Bell:  
+You bet.
+
+[02:06:23] Don McAlvany:  
+That's not like fighting Iraq.
+
+[02:06:24] Art Bell:  
 You bet, Don. Make another prediction for me. When are we likely to see another atomic weapon detonated in anger?
 
 [02:06:52] Don McAlvany:  

@@ -1037,7 +1037,7 @@ That's what they did. Yes, in the Council of Nicaea.
 Yes.
 
 [01:26:26] Brian L. Weiss:  
-Lose control. I don't think so, Art.
+You lose control. I don't think so, Art.
 
 [01:26:28] Art Bell:  
 It is a fair argument, though.
@@ -1469,10 +1469,10 @@ I do find that people change sex, they change race, they change religions, becau
 Oh, really?
 
 [01:56:12] Brian L. Weiss:  
-Because that's how you get pulled back.
+Because that's how you get pulled back. That's how you learn.
 
 [01:56:14] Art Bell:  
-There's always cosmic justice for you.
+There's cosmic justice for you.
 
 [01:56:16] Brian L. Weiss:  
 There always is, and I do think though that we have. It's like in college where you take a major, but you have to take electives also. So you may choose to come back as male or female more often in one sex, but you still have to take some elective courses.

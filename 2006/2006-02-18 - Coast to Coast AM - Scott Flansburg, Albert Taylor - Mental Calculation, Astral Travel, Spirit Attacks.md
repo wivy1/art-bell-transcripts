@@ -1960,7 +1960,7 @@ Remote viewing is like being - watching a football game on television, and soul 
 Well, I don't know that I'd want to be the quarterback on the field. They get trounced just about every single play they're on their back.
 
 [01:50:23] Albert Taylor:  
-Make touchdown too. Did you watch the USC Texas game?
+Yeah. They also make touchdowns, too. Did you watch the USC Texas game?
 
 [01:50:28] Art Bell:  
 And so there's no yeah, there you go. So there's no real danger. He asks again in for example being the quarterback and getting severely injured.
@@ -2260,13 +2260,13 @@ Thank you.
 Hi, Sandra.
 
 [01:59:38] Caller 3 (Sandra):  
-The 360-degree vision that you mentioned is part of an OBE state. I've had a few fully conscious OBEs myself, and I've experienced the same type of vision in my mediumship work, sometimes in a solid meditative state. But I wanted, I was hoping you could comment on the concept of lucid dreaming. I've had a few lucid dreams, also, or a number of them through my whole life, but a few where I was in two or three places at the same time, at seeming to view from two or three vantage points. Where in one I would be me thinking consciously as the human part of Sandra, looking out through my eyes, and then suddenly I'm at another vantage point where I have more knowing of what's going on in the situation, and I'm observing myself doing some kind of stupid, ignorant things, which I guess I would normally do in my waking state. And then from there, I'm sometimes in a third perspective, looking at the two of me. We're all observing kind of each other. The more ignorant human part not being aware of the other two parts.
+The 360-degree vision that you mentioned is part of an OBE state. I've had a few fully conscious OBEs myself, and I've experienced the same type of vision in my mediumship work, sometimes in a solid meditative state. But I wanted, I was hoping you could comment on the concept of lucid dreaming. I've had a few lucid dreams, also, or a number of them through my whole life, but a few where I was in two or three places at the same time, at seeming to view from two or three vantage points. Where in one I would be me thinking consciously as the human part of Sandra, looking out through my eyes, and then suddenly I'm at another vantage point where I have more knowing of what's going on in the situation, and I'm observing myself doing some kind of stupid, ignorant things, which I guess I would normally do in my waking state. And then from there, I'm sometimes in a third perspective, looking at the two of me. We're all observing kind of each other. The more ignorant human part not being aware of the other two parts. And at one time-
 
 [02:00:43] Albert Taylor:  
 You're too hard on yourself, Sandra.
 
 [02:00:45] Caller 3 (Sandra):  
-Exactly. And at one point, I had a dream a few months ago where I actually turned in my ignorant state and realized someone was looking at me, and it was that classic vision of the higher self, the long gray hair type of thing. But this is the first time I was able to turn and look at that being and look into that being's eyes, and in the black part where the pupil actually should be, this brilliant white light came out, and then suddenly I was in that being's place, looking out at the ignorant human self, and all this knowledge came forth.
+Well, yeah, exactly. And at one point, I had a dream a few months ago where I actually turned in my ignorant state and realized someone was looking at me, and it was that classic vision of the higher self, the long gray hair type of thing. But this is the first time I was able to turn and look at that being and look into that being's eyes, and in the black part where the pupil actually should be, this brilliant white light came out, and then suddenly I was in that being's place, looking out at the ignorant human self, and all this knowledge came forth.
 
 [02:01:15] Art Bell:  
 All right, let's back up a little bit and ask for a definition of lucid dreaming, Albert.

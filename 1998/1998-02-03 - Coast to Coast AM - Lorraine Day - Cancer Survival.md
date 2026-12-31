@@ -86,10 +86,16 @@ Okay, I was an associate professor and vice chairman of the Department of Orthop
 Sure.
 
 [00:06:58] Lorraine Day:  
-Well, of course, I couldn't believe that. I was very high up in academic medicine, and I said, "Couldn't possibly be true." And yet, I knew that I had been astonished by the big cover up with AIDS, so I started investigating this possible cover-up in cancer cures, and I spent time going around the country and out of the country to talk to people who I had heard had either gotten well by other methods and practitioners who had gotten these people out.
+Well, of course, I couldn't believe that. I was very high up in academic medicine, and I said, "Couldn't possibly be true." And yet, I knew that I had been astonished by the big cover up with AIDS, so I started investigating this possible cover-up in cancer cures, and I spent time going around the country and out of the country to talk to people who I had heard had either gotten well by other methods and practitioners who had gotten these people well.
 
 [00:07:31] Art Bell:  
-Uh huh. That makes sense. That's a proper way to investigate a cure. There's no question about it. Look at people who have spontaneously gone into remission for one reason or another.
+Uh huh. That-
+
+[00:07:32] Lorraine Day:  
+So I-
+
+[00:07:32] Art Bell:  
+That makes sense. That's a proper way to investigate a cure. There's no question about it. Look at people who have spontaneously gone into remission for one reason or another.
 
 [00:07:43] Lorraine Day:  
 Actually, that's what we talk about it as spontaneous remission in medicine. But that's not what it is. I didn't go spontaneously into remission. I went through a whole treatment program. I just didn't do the treatment programs that I was taught in medical school was the only way to treat this. So these are not spontaneous remissions. Spontaneous remissions to me are cancers that disappear without the patient doing any treatment plan.
@@ -116,7 +122,13 @@ No, I haven't.
 Well, then you should. It investigates somebody who was looking for a cure, just like the kind of cure you were looking for. But they began looking at spontaneous remissions, virtual miracles, and they looked toward the genetic answer. Now, there is some reason to believe, isn't there, that there is a genetic disposition to a sort of a switch being thrown at a certain age and cancer taking off?
 
 [00:10:18] Lorraine Day:  
-Actually, no, I don't believe that anymore. I used to believe that, but I don't believe it anymore. From what I have seen and from what has taken place in my own case, I that genetics is responsible for way less than 5% of all cancer. When you see a woman walking down the street who is very, very large, obese, and she has two children with her, one on either side, and they are very young and also very obese, that is not genetic. She feeds herself and she feeds them. The same thing happens if a woman has breast cancer and her mother had breast cancer and her grandmother had breast cancer. It is the grandmother that taught the mother how to eat and handle stress, and it is the mother who taught the daughter how to eat and handle stress. And that chain can be broken easily. It is not genetic. Medicine is constantly looking for genetic causes of disease. There's a gene now they say for obesity. There's a gene now they even for adultery. There's a gene for adultery. I mean, this is absolutely ludicrous. And what is happening is everybody is being told that they are not responsible for what happens to them and that there's nothing they can do. And this is not true. You look at those pictures. I am alive and well. There is everything that a person can do. Even the AMA admits that 65% of all cancers could be prevented by a major change in diet and lifestyle.
+Actually, no, I don't believe that anymore. I used to believe that, but I don't believe it anymore. From what I have seen and from what has taken place in my own case, I feel that genetics is responsible for way less than 5% of all cancer.
+
+[00:10:36] Art Bell:  
+Hmm.
+
+[00:10:37] Lorraine Day:  
+When you see a woman walking down the street who is very, very large, obese, and she has two children with her, one on either side, and they are very young and also very obese, that is not genetic. She feeds herself and she feeds them. The same thing happens if a woman has breast cancer and her mother had breast cancer and her grandmother had breast cancer. It is the grandmother that taught the mother how to eat and handle stress, and it is the mother who taught the daughter how to eat and handle stress. And that chain can be broken easily. It is not genetic. Medicine is constantly looking for genetic causes of disease. There's a gene now they say for obesity. There's a gene now they even for adultery. There's a gene for adultery. I mean, this is absolutely ludicrous. And what is happening is everybody is being told that they are not responsible for what happens to them and that there's nothing they can do. And this is not true. You look at those pictures. I am alive and well. There is everything that a person can do. Even the AMA admits that 65% of all cancers could be prevented by a major change in diet and lifestyle.
 
 [00:11:58] Art Bell:  
 All right. Now, it's my understanding, though, that you, by the time you got the cancer, really had changed your lifestyle. You had retired. You weren't under the same sort of stress levels that you had previously been under. Is that not true?
@@ -253,7 +265,13 @@ Right.
 Caffeine is a diuretic. It takes twice as much water out of your body as comes in with the drink. I was a big coffee drinker. I drank soda all the time. I was up all night, so I was drinking coffee. So I dehydrated my body. I figured out that I was 18 years behind in my water drinking. I still drink 16 to 20 glasses of water a day.
 
 [00:23:53] Art Bell:  
-And try to catch up. And that flushes your system.
+And that-
+
+[00:23:53] Lorraine Day:  
+Try to catch up.
+
+[00:23:54] Art Bell:  
+And that flushes your system.
 
 [00:23:56] Lorraine Day:  
 It not only flushes your system. It turns out that water is an architectural component of every cell, and your brain and central nervous system, your peripheral nerves are 85% water. The average brain weighs 3.5 pounds. If you squeeze the water out of it, it weighs 10 ounces. But your brain runs on water. The neurotransmitters that transmit your nerve impulses run on waterways. When you don't have enough water, those impulses do not work, and you start getting diseases like multiple sclerosis and Parkinson's and things like that. So water is an absolute necessity for your body. When your grandmother told you to drink water, she was right. But nobody drinks it anymore because nobody understands why they need it.
@@ -346,7 +364,13 @@ Well, I saw too many. Every physician has seen thousands of patients die from ch
 Right.
 
 [00:33:40] Lorraine Day:  
-We stopped and we put the hood up and looked under the hood, and I got out my wire clippers, and I cut the wires to the dash warning light, and I said, "There, he's taking care of the problem." And you would say, "You're crazy, right?" All we have done is made it so we can't see that there's a problem. We haven't fixed the problem. That's what drugs do. Drugs cover up the symptoms while the disease continues to get worse.
+We stopped and we put the hood up and looked under the hood, and I got out my wire clippers, and I cut the wires to the dash warning light, and I said, "There, he's taking care of the problem." And you would say, "You're crazy."
+
+[00:33:56] Art Bell:  
+Right.
+
+[00:33:56] Lorraine Day:  
+All we have done is made it so we can't see that there's a problem. We haven't fixed the problem. That's what drugs do. Drugs cover up the symptoms while the disease continues to get worse.
 
 [00:34:09] Art Bell:  
 Even in the case of antibiotics.
@@ -424,7 +448,7 @@ Thank you.
 I've got a message here, email message. It says, "Art, save us from the con. Look what happened to Jim Fixx and Euell Gibbons on their no meat diet and exercise and sun. Just another Californian making a buck."
 
 [00:38:06] Lorraine Day:  
-Well, I could certainly make a lot more bucks by practicing medicine rather than going on the air and taking abuse from people who don't want to believe. What I found is that people prefer to believe what they prefer to be true, and see the people hang on to their diets even as they're dying. I had a friend while I was going through this. I had a friend, very wealthy. He could have had fifteen cooks. He could have had anything he wanted, and the doctors gave him chemotherapy and radiation for his cancer, and they destroyed him completely. Then they sent him home to die, and I took him over some of the food that I was eating and some of the carrot juice and all that. He came home unable to walk. He was wheelchair bound. He started getting better. He was able to get up out of a wheelchair. He was out gardening and all that nice. That George, now if you go ahead and eat like this and you change your diet and you change all the other things about your lifestyle, you can get well still. And he said, "Oh, but I like my hamburgers and hot fudge sundaes." And my husband, I said to him, "George, would you rather eat those things and die?" And he thought for a minute. He said, "Well, I guess I would." And about nine months later, we buried him. So the thing is that people want to hang on to it, and I tell you know, folks, go ahead. You don't have to believe. All I'm doing is sharing my experience with you. I'm telling you what works and what worked for me and has worked for thousands of people. And if you don't want to believe it, it's okay. If you want to continue eating and living like you are, and you know, by the year 2000, the government estimates that one out of two Americans will have cancer sometime in their lifetime. If you want to continue doing that, you know, it's okay with me. You go ahead and do it. You don't want to believe it's all right.
+Well, I could certainly make a lot more bucks by practicing medicine rather than going on the air and taking abuse from people who don't want to believe. What I found is that people prefer to believe what they prefer to be true, and see the people hang on to their diets even as they're dying. I had a friend while I was going through this. I had a friend, very wealthy. He could have had fifteen cooks. He could have had anything he wanted, and the doctors gave him chemotherapy and radiation for his cancer, and they destroyed him completely. Then they sent him home to die, and I took him over some of the food that I was eating and some of the carrot juice and all that. He came home unable to walk. He was wheelchair bound. He started getting better. He was able to get up out of a wheelchair. He was out gardening and all that, and I said, "George, now if you go ahead and eat like this and you change your diet and you change all the other things about your lifestyle, you can get well still." And he said, "Oh, but I like my hamburgers and hot fudge sundaes." And my husband, I said to him, "George, would you rather eat those things and die?" And he thought for a minute. He said, "Well, I guess I would." And about nine months later, we buried him. So the thing is that people want to hang on to it, and I tell you know, folks, go ahead. You don't have to believe. All I'm doing is sharing my experience with you. I'm telling you what works and what worked for me and has worked for thousands of people. And if you don't want to believe it, it's okay. If you want to continue eating and living like you are, and you know, by the year 2000, the government estimates that one out of two Americans will have cancer sometime in their lifetime. If you want to continue doing that, you know, it's okay with me. You go ahead and do it. You don't want to believe it's all right.
 
 [00:39:57] Art Bell:  
 How did you? In what way did you get the photographs? It seems to me somebody in that condition would not take photographs. I mean, it's as though you knew you were going to get better and you wanted to prove it.
@@ -496,13 +520,19 @@ Yes, I do.
 Doctor Duesberg claims that AIDS is an environmental disease that drugs and diet and all the rest of it-all the things you're talking about that cause cancer also cause AIDS.
 
 [00:44:35] Lorraine Day:  
-Well, certainly, the main people, the two main groups that are most heavily infected with AIDS are the homosexuals and the drug addicts. They have destroyed their immune system with their lifestyle, with drugs and promiscuity and things like that.
+Well, certainly, the main people, the two main groups that are most heavily infected with AIDS are the homosexuals and the drug addicts. They have destroyed their immune system with their lifestyle, with drugs and promiscuity and
 
 [00:44:52] Art Bell:  
 Yes.
 
+[00:44:52] Lorraine Day:  
+Things like that.
+
+[00:44:53] Art Bell:  
+Yes.
+
 [00:44:53] Lorraine Day:  
-So you can review. I know of AIDS patients who have quit their destructive lifestyle and gotten well in a plan much like mine. You can get well from AIDS, but you can't get well from AIDS by taking AZT and using drugs and continuing on with your self destructive lifestyle.
+So you can rebu- I know of AIDS patients who have quit their destructive lifestyle and gotten well in a plan much like mine. You can get well from AIDS, but you can't get well from AIDS by taking AZT and using drugs and continuing on with your self destructive lifestyle.
 
 [00:45:11] Art Bell:  
 All right, wildcard line. You're on the air with Dr. Day. Hello.

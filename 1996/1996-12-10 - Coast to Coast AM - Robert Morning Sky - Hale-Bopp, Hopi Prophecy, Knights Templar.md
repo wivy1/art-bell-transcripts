@@ -146,16 +146,22 @@ Exactly. It is, as a matter of fact, it is a form of ancient history of records 
 All right. After the long-tailed comet. Bahana, the Great White Companion, will appear with the Purifier. Help me out. Help help me out with this one. What does all that mean?
 
 [00:21:54] Robert Morning Sky:  
-Well, the Hopi prophecy that this the basis of this prophecy is a relatively lengthy story that talks about two brothers who are given the task of caring for the Hopi people and Earth in general. The younger brother is ordered, instructed by the Great Spirit, to remain behind with the Hopi people and with Earth, and to take care of it and to measure his steps to walk the land to discover all there is to know about Mother Earth. The older brother is instructed to go to a specific point, a specific destination. Now he is not given a task, only that he must go to this point, and as soon as he reaches it, he must immediately return. That sentence alone, that statement, is very indicative of an orbit. To go to a point and to immediately return suggests to me, at least, that this is a heavenly body with an orbit. The return of this great white companion, and this is where I must tell you I do differ with the interpretation of some of the elders on the Hopi reservation, and I do this with great respect. I am not trying to cause trouble, but it is my suggestion that the literal interpretation of Bahana is Great White Companion. The general consensus of the Hopi elders now is that Bahana is literally a Great White Brother, and they interpret it as a physical human being, a living, breathing person, and in general described to be the president of the United States. So essentially, Mr. Clinton is the Great White Brother. All right. And it sounds amusing now that I say it, but well,
+Well, the Hopi prophecy that this the basis of this prophecy is a relatively lengthy story that talks about two brothers who are given the task of caring for the Hopi people and Earth in general. The younger brother is ordered, instructed by the Great Spirit, to remain behind with the Hopi people and with Earth, and to take care of it and to measure his steps to walk the land to discover all there is to know about Mother Earth. The older brother is instructed to go to a specific point, a specific destination. Now he is not given a task, only that he must go to this point, and as soon as he reaches it, he must immediately return. That sentence alone, that statement, is very indicative of an orbit. To go to a point and to immediately return suggests to me, at least, that this is a heavenly body with an orbit. The return of this great white companion, and this is where I must tell you I do differ with the interpretation of some of the elders on the Hopi reservation, and I do this with great respect. I am not trying to cause trouble, but it is my suggestion that the literal interpretation of Bahana is Great White Companion. The general consensus of the Hopi elders now is that Bahana is literally a Great White Brother, and they interpret it as a physical human being, a living, breathing person, and in general described to be the president of the United States. So essentially, Mr. Clinton is the Great White Brother.
+
+[00:23:50] Art Bell:  
+All right.
+
+[00:23:52] Robert Morning Sky:  
+And it sounds amusing now that I say it, but-
 
 [00:23:56] Art Bell:  
-He just returned for another four.
+Well, he just returned for another four.
 
 [00:23:58] Robert Morning Sky:  
-Yes. Well, he's a Great White, but I'm not sure. Brother
+Yes. Well, he's a Great White, but I'm not sure.
 
-[00:24:02] Art Bell:  
-Bob, well, all right.
+[00:24:01] Art Bell:  
+Yeah, well, Brother Bob, well, all right.
 
 [00:24:03] Robert Morning Sky:  
 Yes, and the prophecies suggest that when the Great White Brother returns, when Bahana returns, that he would be accompanied by another figure known as the Purifier. When he returns,
@@ -218,7 +224,7 @@ Exactly. Another corollary: any major changes in nature are a sign of the end of
 Oh, by the way, as we go down the litany here, there was a 6.6 earthquake earlier today. That's a big one in the Mid-Atlantic. It is the second six-plus earthquake in two days in the Mid-Atlantic, along the Mid-Atlantic Ridge between Africa and South America. Just thought I'd throw that in.
 
 [00:27:57] Robert Morning Sky:  
-Well, it fits in earthquakes, unnatural diseases, airborne diseases. In other words, are we experiencing things which are not natural? Are we seeing something that, for example, seems to be mutations? For example, the AIDS virus and these other things.
+Well, it fits in. Earthquakes, unnatural diseases, airborne diseases. In other words, are we experiencing things which are not natural? Are we seeing something that, for example, seems to be mutations? For example, the AIDS virus and these other things.
 
 [00:28:15] Art Bell:  
 Oh, let me give you one again. Yesterday, I read it here on the air. A new bug, Robert, that not only is resistant to penicillin, but eats it up, likes it, actually uses it and metabolizes penicillin as food.
@@ -293,7 +299,13 @@ Cobwebs.
 Cobwebs. And the moment that I heard the net.
 
 [00:36:11] Art Bell:  
-It's like a big web. You mean the web? You mean the web?
+It's like-
+
+[00:36:12] Robert Morning Sky:  
+I-
+
+[00:36:12] Art Bell:  
+A big we- You mean the web? You mean the web?
 
 [00:36:14] Robert Morning Sky:  
 The web. We're talking about the internet.
@@ -761,10 +773,28 @@ You saw the photographs, sir?
 Yes, I did.
 
 [01:43:23] Art Bell:  
-Can anybody look at all those photographs without saying, "Hey, hey, hey," something is obviously there no matter what the so-called experts say, dismiss these.
+Can anybody look at all those photographs without saying, "Hey, hey, hey,"
+
+[01:43:28] Caller 3:  
+Mm.
+
+[01:43:28] Art Bell:  
+Something is obviously there no matter what these so-called experts say, dismiss these.
 
 [01:43:34] Caller 3:  
-No, there's no way that anyone could look at those and say without doubting their own mind that there's something going on.
+No, there's no way that anyone could look at those and-
+
+[01:43:36] Art Bell:  
+That's what I thought.
+
+[01:43:36] Caller 3:  
+Say without doubting their own mind-
+
+[01:43:38] Art Bell:  
+Yeah.
+
+[01:43:39] Caller 3:  
+That there's something going on.
 
 [01:43:40] Art Bell:  
 All right.
@@ -1111,7 +1141,13 @@ And when the second one was born in was it '96?
 Yeah.
 
 [02:16:25] Robert Morning Sky:  
-Yes. It absolutely confirmed that this was the harbinger. This was the sign that the end times are imminent. And Native American elders across the United States had to go back home and start making decisions as to whether or not they would speak out on what they knew. So, yes, I'm aware of it. It is the confirmation that the prophecies are being fulfilled.
+Yes.
+
+[02:16:26] Caller 10:  
+May-
+
+[02:16:26] Robert Morning Sky:  
+It absolutely confirmed that this was the harbinger. This was the sign that the end times are imminent. And Native American elders across the United States had to go back home and start making decisions as to whether or not they would speak out on what they knew. So, yes, I'm aware of it. It is the confirmation that the prophecies are being fulfilled.
 
 [02:16:50] Art Bell:  
 I also heard about the birth of the second one, by the way.

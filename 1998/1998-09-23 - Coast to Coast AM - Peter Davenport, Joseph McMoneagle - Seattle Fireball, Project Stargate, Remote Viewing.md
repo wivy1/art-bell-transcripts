@@ -1342,7 +1342,13 @@ Where my whole body and mind goes to where I'm looking, and when I'm like in a s
 Well, actually, that's really easy to answer. In part of the prelude to actual sleep, or to the processes of the body going to sleep, there is a disconnect that occurs where you mentally are wide awake and functioning, but you're disconnected in a sense physically from the rest of your body, and it translates into a form of paralysis where you think you'd like to move your arm, but it won't move, and that sort of thing. And that's a very normal occurrence, and it occurs with everyone who can retain consciousness long enough as they're going to sleep, or retain consciousness early enough when they're waking up to notice.
 
 [01:54:35] Art Bell:  
-Joe, we've done extensive talking on this program about out-of-body experiences, the Monroe Institute, and on and on and on and on, a lot of guests on the subject. I've got kind of a funny story. For a few years now, as we've discussed all of this, I've come to that state where I've been paralyzed, even heard the buzzing, and frankly, I'm such a control freak that it made me nauseated, and I yank myself out of it every single time. I could no more let that go than the man in the moon. I can't lose that kind of control, and so I've never been able to allow myself to go from that point and actually have an OBE. But I was recently in Paris, Joe, and I was lying in bed with my wife, and without any warning, without any paralysis, without any precursor of any sort, I shot up at an indescribable velocity out of my body and above the city of Paris in some kind of space. All I've been able to do is describe it as the greatest feeling of ecstasy that I have ever felt. So great, there are not words to describe it. It shocked me so badly, I snapped right back and I woke my wife up and I started telling her about it, and it's never happened before. I can't say it won't ever happen again, but it's nothing I willed to occur, knew was occurring or had any warning about. Boom! It just happened. Now I was completely out of my current- I do a radio show every day. Very structured life. I was on vacation in Paris. Total change. That's when it happened.
+Joe, we've done extensive talking on this program about out-of-body experiences, the Monroe Institute, and on and on and on and on, a lot of guests on the subject. I've got kind of a funny story. For a few years now, as we've discussed all of this, I've come to that state where I've been paralyzed, even heard the buzzing, and frankly, I'm such a control freak that it made me nauseated, and I yank myself out of it every single time. I could no more let that go than the man in the moon. I can't lose that kind of control, and so I've never been able to allow myself to go from that point and actually have an OBE. But I was recently in Paris, Joe, and I was lying in bed with my wife, and without any warning, without any paralysis, without any precursor of any sort, I shot up at an indescribable velocity out of my body and above the city of Paris in some kind of space. All I've been able to do is describe it as the greatest feeling of ecstasy that I have ever felt. So great, there are not words to describe it. It shocked me so badly, I snapped right back and I woke my wife up and I started telling her about it, and it's never happened before. I can't say it won't ever happen again, but it's nothing I willed to occur, knew was occurring or had any warning about. Boom! It just happened. Now I was completely out of my current- I do a radio show every day. Very structured life. I was on vacation in Paris. Total change.
+
+[01:56:37] Joseph McMoneagle:  
+Right.
+
+[01:56:37] Art Bell:  
+That's when it happened.
 
 [01:56:38] Joseph McMoneagle:  
 Well, in fact, probably 90% of the OBEs are spontaneous with people.
@@ -1597,12 +1603,12 @@ From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 I'm curious. I'm very curious. Would it be possible? I mean, here they were. Darndest thing, my little desert town, and they were digging up a vault the other day with $26 million worth of silver in it. That's a true story. I mean, there was right next to the grocery store. Is there any application at all, Joe, in looking for - trying to remote view treasure?
 
 [02:21:11] Joseph McMoneagle:  
-There is, however, in this case, I probably would have used a magnometer.
+There is, however, in this case, I probably would have used a magnometer. It would have-
 
-[02:21:16] Art Bell:  
-That's true.
+[02:21:18] Art Bell:  
+That's true. Wow.
 
-[02:21:18] Joseph McMoneagle:  
+[02:21:19] Joseph McMoneagle:  
 It would have certainly lit that machine up in a hurry, but-
 
 [02:21:21] Art Bell:  
