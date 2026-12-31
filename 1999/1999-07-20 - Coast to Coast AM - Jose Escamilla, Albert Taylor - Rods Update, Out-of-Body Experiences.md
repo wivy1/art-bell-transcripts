@@ -1246,7 +1246,13 @@ I believe his name was.
 Of course, yes.
 
 [01:36:32] Albert Taylor:  
-Yes. All three, all three volumes.
+Yes. All three-
+
+[01:36:33] Caller 2:  
+Oh, okay.
+
+[01:36:34] Albert Taylor:  
+All three volumes.
 
 [01:36:35] Caller 2:  
 Yeah. Okay. Yeah, I'm an old, old reader of those books, and I'm also a fellow soul traveler.
@@ -1473,11 +1479,20 @@ No, no, no, no. You send me the photographs. Send me any medical literature or r
 [01:44:31] Caller 3 (Linda):  
 The tests and everything?
 
+[01:44:32] Art Bell:  
+Yep.
+
 [01:44:32] Albert Taylor:  
 Definitely, I'd be very interested in seeing that.
 
 [01:44:33] Caller 3 (Linda):  
-And one last thing, I wanted to ask you.
+And-
+
+[01:44:34] Art Bell:  
+Would you-
+
+[01:44:34] Caller 3 (Linda):  
+One last thing I wanted to ask you.
 
 [01:44:36] Art Bell:  
 Yes.
@@ -1820,6 +1835,9 @@ Huh.
 
 [02:08:03] Caller 4:  
 I live in an area where I don't have electricity, haven't had for about three years, and that's my daily radio.
+
+[02:08:08] Art Bell:  
+Oh, no kidding.
 
 [02:08:09] Albert Taylor:  
 Wow.
@@ -2482,7 +2500,7 @@ That- well, that's what I found in the child that I had a chance to talk to, is 
 Wonderful. Thank you for your time.
 
 [02:36:10] Art Bell:  
-Okay, sir. Thank you for your call. First-time caller line. You're on the air with Albert Taylor.
+Okay, sir. Thank you for your call. First-time caller line. You're on the air with Albert Taylor. Hi.
 
 [02:36:14] Caller 11 (John):  
 Hi.
@@ -2508,8 +2526,11 @@ Hi, John.
 [02:36:20] Caller 11 (John):  
 How you doing?
 
+[02:36:21] Art Bell:  
+Okay.
+
 [02:36:21] Albert Taylor:  
-I'm good.
+Pretty good.
 
 [02:36:21] Caller 11 (John):  
 Yeah, I started listening to you a couple hours ago, and when I was a kid, I- seems to me, anyway, I remembered it, and then I you know you forget after a while, but when I was a kid, I used to do that all the time, and well, some kids went off, and I you know I sat by a tree and I went over and listened to what they were saying, and later I started telling them what they were saying, and my sister freaked. We was real religious. It was "Oh, the devil's in you." So I quit doing it.
@@ -2559,11 +2580,20 @@ All right, I'm gonna work on it then.
 [02:38:13] Art Bell:  
 All right.
 
+[02:38:13] Albert Taylor:  
+Good luck.
+
 [02:38:13] Caller 11 (John):  
 And great show. I've only been listening for about six months, but I like it.
 
 [02:38:16] Art Bell:  
-I appreciate your call. Thank you. Good to have you on the air.
+I appreciate your call. Thank you.
+
+[02:38:17] Caller 11 (John):  
+All right. Bye.
+
+[02:38:18] Art Bell:  
+Good to have you on the air.
 
 [02:38:18] Albert Taylor:  
 Good luck.
@@ -2642,6 +2672,9 @@ Yeah.
 
 [02:40:37] Caller 12 (Bob):  
 And you know, I start going through the vibration thing, and you know,
+
+[02:40:40] Art Bell:  
+That's right.
 
 [02:40:41] Albert Taylor:  
 Well, you just said the key-
@@ -3241,7 +3274,7 @@ And so yeah, so that was a validation from someone from external, you know, who 
 Well, that's you know what? I have never heard that before.
 
 [03:00:33] Caller 16:  
-Albert, you- I know you probably heard of cases like that.
+Albert, you- I know you probably heard of cases like that where people external-
 
 [03:00:36] Albert Taylor:  
 Oh yeah, yeah, yes, I have.
@@ -3328,7 +3361,19 @@ No, I think you just move your accounts on that one.
 That'll bring you back.
 
 [03:02:21] Caller 16:  
-Or at least it's the bigger body of your account. I did once had a, you know, I guess, paralysis, but that was under different situation, and I did move a finger, and I called for help. I broke loose, and it worked. But that was a different type of paralysis that people get when they're- before they're abducted. And there might be a correlation between that and moving the astral body out and kind of having an astral-
+Or at least it's the bigger body of your account. I did once had a, you know, I guess, paralysis, but that was under different situation, and I did move a finger, and I called for help. I broke loose, and it worked.
+
+[03:02:35] Albert Taylor:  
+Uh-huh.
+
+[03:02:35] Caller 16:  
+But that was a different type of paralysis that people get when they're- before they're abducted.
+
+[03:02:40] Albert Taylor:  
+Mm.
+
+[03:02:40] Caller 16:  
+And there might be a correlation between that and moving the astral body out and kind of having an astral-
 
 [03:02:47] Art Bell:  
 That's also a very very interesting observation. Thank you.

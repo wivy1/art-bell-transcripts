@@ -116,7 +116,7 @@ I don't really have any. I don't really have any difficulty, you know, theologic
 Don't you don't you think, Mike? Don't you think that, in this era of discovering suddenly hundreds and hundreds of exoplanets, you know, planets that are like Earth that could conceivably support life. That's a major discovery. You've got to admit, in terms of the probability of life being discovered.
 
 [00:26:29] Michael Heiser:  
-Yeah, I think those kind of finds are better than something like the Drake equation. I tend to be in the crowd that has a fairly low view of the Drake equation because I don't know.
+Yeah, I think those kind of finds are better than something like the Drake equation. I tend to be in the crowd that has a fairly low view of the Drake equation because I don't know how else to put it.
 
 [00:26:41] Art Bell:  
 Explain explain for everybody the Drake equation, please.
@@ -1472,10 +1472,16 @@ Yeah.
 Right?
 
 [02:57:42] Michael Heiser:  
-Yeah, I would say not on the basis of things that are built, a lot of people, a lot of people really don't. Again, I know it's boring. Okay, I'll admit that. But a lot of people don't really spend the time to read the high-level, dense, detailed stuff, you know, by specialists like in ancient engineering and technology that you know are put out in what we call in academia the fugitive literature that only people in the guild are going to read. But I do read a lot of that stuff, and I don't think we need aliens to explain the pyramids and Baalbek and all these sorts of things. But having said that, I thought you were going to go to time travel with the question. You know,
+Yeah, I would say not on the basis of things that are built, a lot of people, a lot of people really don't. Again, I know it's boring. Okay, I'll admit that. But a lot of people don't really spend the time to read the high-level, dense, detailed stuff, you know, by specialists like in ancient engineering and technology that you know are put out in what we call in academia the fugitive literature that only people in the guild are going to read. But I do read a lot of that stuff, and I don't think we need aliens to explain the pyramids and Baalbek and all these sorts of things. But having said that, I thought you were going to go to time travel with the question. You know, and again-
 
 [02:58:25] Caller 11 (Josh):  
-No, I mean, time travel might be possible, but you know, there's other theories out there.
+No, I mean-
+
+[02:58:26] Michael Heiser:  
+Theoret-
+
+[02:58:26] Caller 11 (Josh):  
+Time travel might be possible, but you know, there's other theories out there.
 
 [02:58:31] Michael Heiser:  
 Yeah, I mean, let's say that that you know, science, you know, physicists at some point were able to, you know, really nail this down. It was possible, not only possible, but you know, we know it can be done. And then the question comes: Well, did somebody else figure this out and do it? I mean, that's again, it's a different kind of question. But I actually think that's worth more time thinking about than stuff like the ancient alien view puts out. I mean, to me, that there's more of a rational basis for that, assuming we ever get that point of knowledge that it's real.

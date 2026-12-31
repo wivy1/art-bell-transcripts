@@ -182,10 +182,16 @@ How can you do that? I mean, to rely on computers completely. Normally, a human 
 Well, you know, it sounds right, but it doesn't, in fact, sound right if you do it, because when you're listening to your radio, your radio is able to respond to changes in the signal that are happening in you know less than a thousandth of a second. I mean that's what sound's all about. It's something that's changing thousands of times a second, right?
 
 [00:13:45] Art Bell:  
-Okay.
+Mm-hmm.
 
 [00:13:46] Seth Shostak:  
-Now, in order to build up the sensitivity of a SETI receiver, we don't do that. We average the signal over seconds or minutes. This is pretty much like taking a time exposure with your camera. You know, you leave the shutter open longer, and you know if you take a picture of the city at night, then you see the fainter lights and all that. But the lights that are flashing on and on, or you know the traffic lights that are changing from red to green and back, all of those, all that temporal information, all that information that's changing with time, that all gets lost. You just see a traffic light, and all three lights look on in your photo, right? Red, green, and yellow. All three look on. So you lose that information that's changing. Well, we do the same thing down there. So in fact, if you listen to it, you wouldn't really hear anything. It's much easier to look at it, and that's what we do. We look at it on the computer screen, and you see the signal is a thin white line coming down the screen, right? Maybe changing frequency, and in fact, they do change frequency, particularly if they're satellites because they're moving overhead, and that means there's a what's called a Doppler shift. Their motion past us.
+Okay. Now, in order to build up the sensitivity of a SETI receiver-
+
+[00:13:51] Art Bell:  
+Mm-hmm.
+
+[00:13:51] Seth Shostak:  
+We don't do that. We average the signal over seconds or minutes. This is pretty much like taking a time exposure with your camera. You know, you leave the shutter open longer, and you know if you take a picture of the city at night, then you see the fainter lights and all that. But the lights that are flashing on and on, or you know the traffic lights that are changing from red to green and back, all of those, all that temporal information, all that information that's changing with time, that all gets lost. You just see a traffic light, and all three lights look on in your photo, right? Red, green, and yellow. All three look on. So you lose that information that's changing. Well, we do the same thing down there. So in fact, if you listen to it, you wouldn't really hear anything. It's much easier to look at it, and that's what we do. We look at it on the computer screen, and you see the signal is a thin white line coming down the screen, right? Maybe changing frequency, and in fact, they do change frequency, particularly if they're satellites because they're moving overhead, and that means there's a what's called a Doppler shift. Their motion past us.
 
 [00:14:56] Art Bell:  
 Yeah, I assume that you guys have all of the Clarke Belt stuff- you don't make mistakes in that area. I mean, they're all fixed relative to Earth, so you don't stumble across those, do you?
@@ -2654,7 +2660,7 @@ Well, yeah, but one might imagine a civilization that did make it to Type One or
 Yeah, well, they might regard us as, you know, sort of like a nature preserve. That's certainly possible that they come across this planet you know Earth and say, "Oh, biological intelligence, you know, that's kind of messy and, you know, squishy and, you know, mostly disgusting," but it's kind of an interesting place for people to perhaps for aliens, as it were, to study. So you know, we'll just put it off limits. Don't touch it, but you can take pictures or something like that. You know, maybe the way we treat some selected areas of our own planet that's possible.
 
 [02:29:28] Art Bell:  
-Okay, that would allow then for visitation, occasional sighting, but no contact.
+Uh-huh. Okay, that would allow then for visitation, occasional sighting, but no contact.
 
 [02:29:36] Seth Shostak:  
 Yeah, well, in a scenario like that, yes, that's right. That we're just a zoo, and occasionally we spot the visitors on the other side of the bars.

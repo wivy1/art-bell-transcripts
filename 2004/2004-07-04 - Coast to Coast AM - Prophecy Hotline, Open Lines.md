@@ -796,10 +796,16 @@ While they saw it go running towards shore, so it goes kind of half skipping ove
 So this was a water creature that now is on land.
 
 [00:57:17] Caller 11:  
-Exactly. Well, it gets weirder, Art. It gets weirder.
+Exactly.
+
+[00:57:17] Art Bell:  
+Yeah.
+
+[00:57:17] Caller 11:  
+Well, it gets weirder, Art. It gets weirder.
 
 [00:57:19] Art Bell:  
-Okay.
+All right. Okay.
 
 [00:57:20] Caller 11:  
 And I've heard some other stories like this anyway. So it gets to land. It is running on land. Okay, these guys are freaky. They're thinking what some sort of bird, maybe a big pelican or something. They're not sure. It gets to a tree. It climbs the tree.
@@ -1357,7 +1363,7 @@ Yep.
 Well, how have you seen this?
 
 [01:22:44] Caller 17 (John):  
-Someone named Elgin told me.
+Fellow named Elgin told me.
 
 [01:22:46] Art Bell:  
 Who?

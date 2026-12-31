@@ -2510,10 +2510,16 @@ It could be that you're simply resolved to making a transition on some level, or
 I do.
 
 [03:01:52] Caller 21:  
-So you know, when someone says, "Well, where is there a safe place?" If someone is not, and I'm not a quote Christian, I'm pretty much a little bit of everything, just a spiritual person, and I believe that if you are unsettled in your heart and living in fear, it doesn't matter if you're seen in the middle of a quote vortex that's supposed to be a safe area. I believe it's totally where you are in your heart.
+So you know, when someone says, "Well, where is there a safe place?" If someone is not, and I'm not a quote Christian, I'm pretty much a little bit of everything, just a spiritual person, and I believe that if you are unsettled in your heart and living in fear, it doesn't matter if you're sitting in the middle of a quote vortex that's supposed to be a safe area. I believe it's totally where you are in your heart.
 
 [03:02:19] Art Bell:  
-Well, I agree with that completely, and you can imagine a million different scenarios. And I am comfortable with the fact that we are ground zero here, and that I am meant to live through this, or live to this, might be a more appropriate way to put it. And I am not discomforted at the thought of being here. On the other hand, if I had a month's notice, I might run like hell. Who knows?
+Well, I agree with that completely, and it-
+
+[03:02:22] Caller 21:  
+I-
+
+[03:02:22] Art Bell:  
+Yeah, you can imagine a million different scenarios. And I am comfortable with the fact that we are ground zero here, and that I am meant to live through this, or live to this, might be a more appropriate way to put it. And I am not discomforted at the thought of being here. On the other hand, if I had a month's notice, I might run like hell. Who knows?
 
 [03:02:48] Caller 21:  
 That remains to be seen.

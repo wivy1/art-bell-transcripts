@@ -1010,13 +1010,19 @@ And left, and now they-they then they com then they confiscated all my tapes,
 Including the Elizabeth Clare Prophet interview.
 
 [01:00:34] John McKinnon:  
-The Elizabeth Clare Prophet tape, to the best of my knowledge, is at the police department right now. As we-
+The Elizabeth Clare Prophet tape, to the best of my knowledge, is at the police department right now as we speak.
 
 [01:00:40] Art Bell:  
 What?
 
 [01:00:40] John McKinnon:  
-I am not kidding. This is absolutely remarkable. And what they had done is not only beyond all this, they had just yanked the plug to the station.
+I am not. I am not kidding.
+
+[01:00:44] Art Bell:  
+Um.
+
+[01:00:45] John McKinnon:  
+This is absolutely remarkable. And what they had done is not only beyond all this, they had just yanked the plug to the station.
 
 [01:00:56] Art Bell:  
 You mean they? Wait a minute. You mean they turned it off the air?
@@ -1118,7 +1124,13 @@ All of them.
 God, what you know? What I gave you my assessment or what I thought. What do you think happened?
 
 [01:06:46] John McKinnon:  
-Geez, Art, I don't know. I've heard so many different things. I've heard Billy D was suspected that they had been tipped by people that said, "Hey, you know, get this guy off the air before he does some damage in terms of covert operations," which I'm very suspect of because I'm not a conspiracy-oriented person. But after all that, this is all that's happening. I'm starting to be a little bit beginning to wonder. Well, yeah, it's a little peculiar. One of my guests that I was going to have on the show declined to be on the show because of a death threat. I mean, he and not only was he threatened with a death threat, but his niece and nephew out on the west coast were also quote unquote targeted. It was the whole thing is so out of sync with the way things had been going with the station that.
+Geez, Art, I don't know. I've heard so many different things. I've heard Billy D was suspected that they had been tipped by people that said, "Hey, you know, get this guy off the air before he does some damage in terms of covert operations," which I'm very suspect of because I'm not a conspiracy-oriented person. But after all that, this is all that's happening. I'm starting to be a little bit-
+
+[01:07:18] Art Bell:  
+Beginning to wonder, huh?
+
+[01:07:19] John McKinnon:  
+Well, yeah, it's a little peculiar. One of my guests that I was going to have on the show declined to be on the show because of a death threat. I mean, he and not only was he threatened with a death threat, but his niece and nephew out on the west coast were also quote unquote targeted. It was the whole thing is so out of sync with the way things had been going with the station that.
 
 [01:07:49] Art Bell:  
 Have you heard anything from the board of directors or the station since the day you had to hand over the keys to the police chief?
@@ -1385,10 +1397,10 @@ Yes.
 Okay. See, my assumption is number one the reason that the police chief got involved is could be due to the fact that possibly a show like you were you know having on the radio could cause some type of-
 
 [01:15:59] Art Bell:  
-TV, TV.
+Oh, he- TV, TV.
 
 [01:16:00] Caller 14:  
-Oh, I am sorry. TV could cause some type of you know panic in the town. Also, if it goes against their religious, if it's a you know religious town, it may conflict with their beliefs and their social standards or their ways of you know the living.
+Oh, I'm sorry. TV could cause some type of you know panic in the town. Also, if it goes against their religious, if it's a you know religious town, it may conflict with their beliefs and their social standards or their ways of you know the living.
 
 [01:16:18] Art Bell:  
 Yeah, but this, sir, he was, for example, doing a show with Billy D, and he was talking about a guy who claimed abduction. That's not going to cause anybody to panic, or for that matter, a fair interview with Elizabeth Clare Prophet is not going to cause people to go running into the streets screaming. Well, these are not the things of which panics are made.

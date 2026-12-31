@@ -840,13 +840,13 @@ Well, because the Middle East is where two-thirds of the remaining oil in the wo
 Bingo! I believe every American president of recent vintage, historically, has said we would, if necessary, go to war, meaning even nuclear conflict, to protect the access to and from the Persian Gulf. Right.
 
 [01:14:40] James Howard Kunstler:  
-Well, it was pretty much the Carter Doctrine. Jimmy Carter defined this doctrine, which said that declared that the Middle East was an important strategic area to the United States, and that we would do what was necessary to secure its stability, and that's pretty much exactly what we did. Secondly, the Iraq War was prosecuted to moderate and influence the behavior of the states adjoining Iraq, namely Iran and Saudi Arabia-
+Well, it was pretty much the Carter Doctrine. Jimmy Carter defined this doctrine, which said that declared that the Middle East was an important strategic area to the United States, and that we would do what was necessary to secure its stability, and that's pretty much exactly what we did. Secondarily, the Iraq War was prosecuted to moderate and influence the behavior of the states adjoining Iraq, namely Iran and Saudi Arabia-
 
 [01:15:19] Art Bell:  
-Syria, and-
+Syria.
 
 [01:15:20] James Howard Kunstler:  
-Well, yeah, Syria too, the Emirates, all the states down there, but principally Iran and Saudi Arabia because they're two of the most important oil producers in the world.
+And, well, yeah, Syria too, the Emirates, all the states down there, but principally Iran and Saudi Arabia because they're two of the most important oil producers in the world.
 
 [01:15:31] Art Bell:  
 Is it working?

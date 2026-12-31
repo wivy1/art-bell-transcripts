@@ -88,7 +88,7 @@ In Mexico City. And he reports to me that they are having the same things report
 Then why can't we get a good astronomer to come on the air and comment? Are they afraid of? I guess they're afraid of it, huh?
 
 [00:13:18] Peter Davenport:  
-You know, I would like them to speak on their own behalves. In fact, I would invite them to come on sometime and state their opinions as to what they think these things are. Clearly 60 seconds for a fireball is too long. The minimum velocity for a fireball in the Earth's atmosphere that is incandescent, that is glowing,
+You know, I would like them to speak on their own behalves. In fact, I would invite them to come on sometime and state their opinions as to what they think these things are. Clearly 60 seconds for a fireball is too long. The minimum velocity for a fireball in the Earth's atmosphere that is incandescing, that is glowing,
 
 [00:13:42] Art Bell:  
 Yes,

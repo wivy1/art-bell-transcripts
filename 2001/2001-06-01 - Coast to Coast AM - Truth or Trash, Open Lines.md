@@ -1579,16 +1579,22 @@ I was huddled in the corner, and no one would let them in. They were there's peo
 Oh my! What a story.
 
 [01:10:00] Caller 24 (Tom):  
-Yeah, I have.
+Yeah, I have-
 
 [01:10:01] Art Bell:  
-All right, all right. Do you want to hold it there and be judged?
+All right, all right.
 
-[01:10:05] Caller 24 (Tom):  
-Yes.
+[01:10:01] Caller 24 (Tom):  
+Haunted me to this day.
 
-[01:10:06] Art Bell:  
-Is that a yes?
+[01:10:02] Art Bell:  
+You want to hold it there and be judged?
+
+[01:10:04] Caller 24 (Tom):  
+Sure.
+
+[01:10:05] Art Bell:  
+Yes? Is that a yes?
 
 [01:10:07] Caller 24 (Tom):  
 Yes.
@@ -1729,7 +1735,13 @@ Just about. So they went and grabbed the bumper on the side where it was, where 
 Yeah.
 
 [01:15:01] Caller 28 (Tim):  
-And they lifted up as hard as they could, and that's when the wheel continued to roll over my chest, and I want to tell you, felt like my eyeballs were going to shoot right out.
+And they lifted up as hard as they could, and that's when the wheel continued to roll over my chest, and I want to tell you-
+
+[01:15:08] Art Bell:  
+Oh!
+
+[01:15:08] Caller 28 (Tim):  
+Felt like my eyeballs were going to shoot right out of their sockets.
 
 [01:15:10] Art Bell:  
 Well, they probably were. Jeez. All right, so the van went where?
@@ -1813,7 +1825,7 @@ I think that's trash.
 Trash. Okay. One more for trash, and he has been trashed. First-time caller line. You're on the air. Truth or trash on the van on the chest story.
 
 [01:16:52] Caller 32:  
-Definitely trash.
+Definitely trash, sir.
 
 [01:16:52] Art Bell:  
 Trash. That's three in a row for trash. All right. Let's go back to our storyteller. All right, my friend, you're back on the air.
@@ -2740,7 +2752,7 @@ Oh, it's great. I'm so. My name is Tom. I'm from New Jersey.
 Yes, Tom.
 
 [01:42:55] Caller 54 (Tom):  
-All right. Here's a story. So it's placed out here, and what happened was very eccentric, get a loner man out here in Piscataway, New Jersey. What he did was he was a strange man. Nobody by. He died in the year 1963. And when that happened, he had no family to, I guess, give away his stuff to, or in any kind of will of that nature. So his local parish or priest of that nature went over and checked out the house to, I guess, account for some of the things that he may have had. I guess to help them see if they could find some heirs to the whatever-
+All right. Here's a story. Took place out here, and what happened was very eccentric, get a loner man out here in Piscataway, New Jersey. What he did was he was a strange man. Nobody by. He died in the year 1963. And when that happened, he had no family to, I guess, give away his stuff to, or in any kind of will of that nature. So his local parish or priest of that nature went over and checked out the house to, I guess, account for some of the things that he may have had. I guess to help them see if they could find some heirs to the whatever-
 
 [01:43:36] Art Bell:  
 Whatever it was.
@@ -5287,7 +5299,7 @@ It sounds like an aqua phone. It probably comes in soft blue.
 Maybe that's what the diver was using an aqua phone, right?
 
 [03:08:03] Art Bell:  
-An aqua phone.
+Yeah, an aqua phone.
 
 [03:08:03] Caller 97:  
 I'd say this happened to me 10 years ago.

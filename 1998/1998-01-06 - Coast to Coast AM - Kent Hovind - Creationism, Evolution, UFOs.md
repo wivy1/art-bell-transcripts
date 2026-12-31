@@ -473,7 +473,7 @@ Oh, okay. It may be, but see, beer does not become athletic by association.
 No, that's right. It doesn't.
 
 [00:37:53] Kent Hovind:  
-Evolution does not become scientific by association. It's true. It's thoroughly mixed in our curriculum, and that's the fault of the educators in the last 100 years who've allowed this to happen. But that still doesn't make it science. They might want it to be, and they might loudly proclaim that it is. But all they're, you know, telling the lie long enough and loud enough and often enough, like Hitler said, you know, might make the people believe it, but it doesn't make it true.
+Okay, and evolution does not become scientific by association. It's true. It's thoroughly mixed in our curriculum, and that's the fault of the educators in the last 100 years who've allowed this to happen. But that still doesn't make it science. They might want it to be, and they might loudly proclaim that it is. But all they're, you know, telling the lie long enough and loud enough and often enough, like Hitler said, you know, might make the people believe it, but it doesn't make it true.
 
 [00:38:16] Art Bell:  
 What should be presented to our high school students? Creation as a theory, evolution as a theory, creation as the way it really happened, evolution. I mean, how should it be presented? What sort of? If you were in a position to lay down the curriculum yourself, how would it be laid out?
@@ -989,22 +989,16 @@ My web is `drdino.com`. But none of those pictures are on there yet. But we have
 Oh, we need to get them up there.
 
 [01:11:32] Kent Hovind:  
-Yeah, I could make a CD for anybody, which is you know thousands of pictures and several people who speak on creation. You know, use my material. None of it's copyrighted. I encourage them to do that.
-
-[01:11:43] Art Bell:  
-That's an idea.
-
-[01:11:44] Kent Hovind:  
-I'll tell Brian in the morning when he comes in to.
+Yeah, I could make a CD for anybody, which is you know thousands of pictures and several people who speak on creation. You know, use my material. None of it's copyrighted. I encourage them to do that. That's an idea. I'll tell Brian in the morning when he comes in to-
 
 [01:11:47] Art Bell:  
-Absolutely. Put some of that on there.
-
-[01:11:50] Kent Hovind:  
 Absolutely.
 
+[01:11:49] Kent Hovind:  
+Put some of that on there.
+
 [01:11:50] Art Bell:  
-All right, then we'll look for that the next 24 hours. In the meantime, we will get a link up here, and that believe me, probably as we're speaking, it's going up. So, folks, if you want to see his website, `www.artbell.com`. Just go on down to the good doctor's name, click on that, and you will go over to `drdino.com`, and you can take a look. And then in the next couple of days or so, we'll get the pictures of dinosaurs up there. I'm really looking forward to that. All right, we're about to go to the phones, but I've got a couple of questions I've got to ask. One from Sioux Falls, South Dakota. A series of questions. Ask the good doctor the age of Mount Everest.
+Absolutely. All right, then we'll look for that the next 24 hours. In the meantime, we will get a link up here, and that believe me, probably as we're speaking, it's going up. So, folks, if you want to see his website, `www.artbell.com`. Just go on down to the good doctor's name, click on that, and you will go over to `drdino.com`, and you can take a look. And then in the next couple of days or so, we'll get the pictures of dinosaurs up there. I'm really looking forward to that. All right, we're about to go to the phones, but I've got a couple of questions I've got to ask. One from Sioux Falls, South Dakota. A series of questions. Ask the good doctor the age of Mount Everest.
 
 [01:12:31] Kent Hovind:  
 Okay. Well, I think all of the mountains were formed during the last few months of the flood. The Bible says in Psalms 104, the mountains arose and the valleys sank down during the last part of the flood. The flood lasted 13 months altogether. Noah's flood did. So the crust of the Earth is very thin compared to the size of the Earth. The ocean crust averages about 3 miles thick, 3 to 5 miles, whereas the continental crust averages about 30 miles thick. Compared to an 8,000-mile Earth, that's nothing. Actually, the crust of the Earth compared to the size of the Earth is less than the skin of an apple compared to the apple.

@@ -1284,7 +1284,7 @@ Yeah, and I did that three times because I figured, well, maybe I'd like miss, m
 And the third time you did it, I take it that's when your laser blew up.
 
 [00:49:01] Michael Marcum:  
-Yeah, I was, I was like going to that several times. I was, I was like, want to like turn on, bar a camcorder and get it on tape.
+Yeah, I was, I was like going to that several times. I was, I was like, want to like turn it off and borrow a camcorder and get it on tape.
 
 [00:49:08] Art Bell:  
 Oh, boy, I wish you'd done that.
@@ -1813,7 +1813,7 @@ Yeah, pretty much. Everybody's got their opinion.
 Yeah, they sure do. And here's another one for you. East of the Rockies. You're on the air with Michael Marcum. Hi.
 
 [01:10:25] Caller 7 (Christoph):  
-Hello, this is Christoph from Kansas City.
+Hello, Art, this is Christoph from Kansas City.
 
 [01:10:27] Art Bell:  
 Yes, sir. Right near Michael's home.
@@ -4517,7 +4517,7 @@ But I did go through an awful, dark period.
 [03:06:16] Art Bell:  
 Yeah, it's see, it's all right. Thank you. It's an act of faith. You see, you accept it on faith. I've never had that luxury. I have this horrid, horrid little intellectual thing that burdens me that I have to be able to lay my hands on. I have to be able to see it and prove it and touch it and understand it and pick it apart and be able to be satisfied myself that this is so, whatever it is, and it makes it very difficult for me to accept things purely on faith. That's all.
 
-East of the Great Rockies, you're on the air.
+East of the Great Rockies, you're on the air. Good morning.
 
 [03:07:13] Caller 39 (Nan):  
 Hey, Art, it's Nan from San Antonio.

@@ -32,7 +32,13 @@ The next thing they want to do is not turn him over to the UN for some tribunal.
 Well, that's an interesting thought because I would think an Iraqi court and jury is probably going to be considerably more severe than one here in the U.S. What do you think?
 
 [00:06:30] Caller 1 (Jeffrey):  
-Actually, if he gets the trial done here, a lot of the global nations are going to say no, that's foul because it's Bush wanting to take revenge.
+Actually, if he gets the trial done here, a lot of the global nations are going to say no, that's foul
+
+[00:06:39] Art Bell:  
+Mm.
+
+[00:06:39] Caller 1 (Jeffrey):  
+Because it's Bush wanting to take revenge.
 
 [00:06:43] Art Bell:  
 Well,
@@ -728,7 +734,7 @@ Louis from New Jersey.
 Yes, Louis.
 
 [00:36:56] Caller 16 (Louis):  
-Now listen, everybody's taking this twist about the hacky old bump theory looking man. As a Roman Catholic Christian, I like to maybe when I saw that face.
+Now listen, everybody's taking this twist about the haggard old bum theory looking man. As a Roman Catholic Christian, I like to maybe when I saw that face.
 
 [00:37:05] Art Bell:  
 Yes.
@@ -1277,7 +1283,19 @@ It came about, Art, years ago when I first visited a site along the Eastern Sier
 Oh yes.
 
 [01:11:37] Harry Helms:  
-I have had an interest in ghost towns and archaeological sites, and suddenly I saw what appeared to be a couple of Japanese pagodas against the Sierra Nevada mountains. Checking it out, I got into the history of the place and found about the several thousand Japanese Americans who were relocated there during World War II. And as I got into the history, learned that these people were American citizens. Most of them were American citizens. None of them were charged with espionage or any other crime, nor were they ever convicted of a crime. They were kept there for the duration by a direct order of the president, not an act of Congress, and they were basically held as prisoners in their own country. And I started to say, "How was this possible?" And as I dug deeper into it, I discovered that the mechanisms, the tools that allowed President Roosevelt to order people on the basis of a race to be held on a military camp indefinitely, those tools were still in place, still valid, could still be used by an American president, and in fact, have been greatly expanded over the years. The term "shadow government" is not original with me. This came from a May 2002 article in the Washington Post.
+I have had an interest in ghost towns and archaeological sites, and suddenly I saw what appeared to be a couple of Japanese pagodas against the Sierra Nevada mountains. Checking it out, I got into the history of the place and found about the several thousand Japanese Americans who were relocated there during World War II. And as I got into the history, learned that these people were American citizens. Most of them were American citizens. None of them were charged with espionage or any other crime, nor were they ever convicted of a crime. They were kept there for the duration by a direct order of the president,
+
+[01:12:16] Art Bell:  
+Mm-hmm.
+
+[01:12:16] Harry Helms:  
+Not an act of Congress, and they were basically held as prisoners in their own country.
+
+[01:12:23] Art Bell:  
+Mm-hmm.
+
+[01:12:23] Harry Helms:  
+And I started to say, "How was this possible?" And as I dug deeper into it, I discovered that the mechanisms, the tools that allowed President Roosevelt to order people on the basis of a race to be held on a military camp indefinitely, those tools were still in place, still valid, could still be used by an American president, and in fact, have been greatly expanded over the years. The term "shadow government" is not original with me. This came from a May 2002 article in the Washington Post.
 
 [01:12:57] Art Bell:  
 Let's try this. Define for me. Define for me what you mean when you say "shadow government." What define it?

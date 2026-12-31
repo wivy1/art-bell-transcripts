@@ -1028,10 +1028,16 @@ I found the moon. Give me a break. That's all I found is the moon.
 So the first time I took it out, I got Polaris, and then I got Mars, and tonight will be the second night I'm taking it out. And I'm going to go out and try to get Hale-Bopp on it here in a couple hours.
 
 [01:51:18] Art Bell:  
-Well, if I don't look, if it doesn't get high enough, as I say, I've got this big mountain range. And what do you estimate Hale-Bopp to be above the horizon now? About 20 degrees?
+Well, if I don't look, if it doesn't get high enough, as I say, I've got this big mountain range. And what do you estimate Hale-Bopp to be above the horizon now? About 20 degrees at best?
 
 [01:51:26] Caller 7 (Smoker Dave):  
-Yeah, it's about 20 degrees, and actually, you can still see it. I mean, here with the city lights, we can only see the very brightest stars, and you just look for a bright star that looks fuzzy.
+Yeah, it's about 20 degrees.
+
+[01:51:28] Art Bell:  
+About twen-
+
+[01:51:28] Caller 7 (Smoker Dave):  
+And actually, you can still see it. I mean, here with the city lights, we can only see the very brightest stars, and you just look for a bright star that looks fuzzy.
 
 [01:51:40] Art Bell:  
 All right. Yes, I've got you. Thank you very much. And then I would assume once you get a telescope on it that you can see a very definitive tail. I'm jealous. As I say, I've got this large mountain range that rises directly to the east of me, and eventually, of course, it's going to move to the west. And then I'll have it made. But I'm jealous, jealous. East of the Rockies, you're on the air. Hello.
@@ -1595,10 +1601,10 @@ Really?
 Well, for that matter, my family too. It was just comical.
 
 [02:08:06] Art Bell:  
-Yeah, it was.
+Yeah, it was. Tammy-
 
 [02:08:08] Caller 13:  
-And then again, I'm also a Calvinist.
+But then again, I'm also a Calvinist.
 
 [02:08:11] Art Bell:  
 Tammy was a lot of fun too. What's a Calvinist?
@@ -2224,7 +2230,7 @@ Certainly is. I think it requires further investigation.
 I absolutely agree with you. Look, I'll tell you something. I've got the guy's phone number here.
 
 [02:29:56] Caller 20 (Dave):  
-Don't get it.
+No kidding.
 
 [02:29:57] Art Bell:  
 Yep. So.
@@ -2458,13 +2464,31 @@ That's a lot of- That's a whole lot of miles of- Yeah.
 40,000. That'd be about 8 miles. That's like 16. Anyway, I got an idea. This guy could put some stronger line on it using this big hose reel, for like a fishing reel, and rig like a downrigger, like a pole and an eye, you know, so he could drop it over. Why doesn't he drop a video camera down there on the end of this line?
 
 [02:40:05] Art Bell:  
-With a light. That's a cool idea. That's a cool idea. Quarter thousand feet. We're talking journey to the center of the earth here, or if not to the center of the earth, then certainly pretty far down.
+With a light. That's a cool idea.
+
+[02:40:06] Caller 24 (Joe):  
+Yeah.
+
+[02:40:07] Art Bell:  
+That's a cool idea.
+
+[02:40:07] Caller 24 (Joe):  
+You know, a little camcorder.
+
+[02:40:08] Art Bell:  
+I mean, 80,000 feet. We're talking journey to the center of the earth here, or if not to the center of the earth, then certainly pretty far down. Wouldn't it-
 
 [02:40:18] Caller 24 (Joe):  
-Well, you know, quite a bit of line.
+Well, you could get, you know, quite a bit of line on there.
 
 [02:40:20] Art Bell:  
-Now he says this hole is what, 9 foot 9 inches? That's big enough for a human being to be lowered.
+Now he says this hole is what, 9-
+
+[02:40:23] Caller 24 (Joe):  
+9 foot 9 inches.
+
+[02:40:24] Art Bell:  
+9? That's big enough for a human being to be lowered.
 
 [02:40:28] Caller 24 (Joe):  
 Yeah, I just wondered. There's a lot of mines around here.
@@ -2521,10 +2545,22 @@ But first, please have a show on dirty, filthy airline filters.
 I'm going to do it.
 
 [02:42:06] Caller 25 (Will):  
-I've gotten sick a couple times in the head.
+I've gotten sick a couple times.
+
+[02:42:07] Art Bell:  
+I don't know about- It's not-
+
+[02:42:08] Caller 25 (Will):  
+Woozy in the head, I'll tell you, it's bad.
 
 [02:42:09] Art Bell:  
-I'll tell you exactly. It's not their filters, Will. It's their recirculating air.
+It's not their-
+
+[02:42:09] Caller 25 (Will):  
+My question-
+
+[02:42:10] Art Bell:  
+It's not their filters, Will. It's their recirculating air.
 
 [02:42:14] Caller 25 (Will):  
 Now you're talking.
@@ -2833,10 +2869,10 @@ Well, sure.
 And I, you know, I made, you know, I talked to the neighbors around there, you know, which are, you know, on, you know, when you're out there in the country, your neighbors are pretty far away, but they all know the hole out there.
 
 [02:56:00] Art Bell:  
-They all know about it. So it's like-
+They all know about it. So it's like, well-
 
 [02:56:01] Mel Waters:  
-Yeah, because they all bring their trash out there.
+Well, yeah, because they all bring their trash out there.
 
 [02:56:03] Art Bell:  
 So the local legend of the hole.
@@ -3472,10 +3508,10 @@ You know. Again, if I can find out something from the local Native Americans on,
 And you can drop a big rock, and you can hear it going down, probably bouncing off the walls or something, but you never hear a splash.
 
 [03:13:17] Mel Waters:  
-You never hear a splash. I've even taken like old television tubes, you know, the picture tubes, and-
+You never hear a splash. I've even taken like old television tubes, you know, the picture tubes, and, you know-
 
 [03:13:24] Art Bell:  
-You dropped picture tubes down there?
+You've dropped picture tubes down there?
 
 [03:13:25] Mel Waters:  
 Yeah, I've dropped- I hate to say this here, but I've dropped more than one of them down there, and I've never heard it implode or anything. Nothing.
@@ -3808,10 +3844,10 @@ Right. I know. Well, this was- it was open lines a minute ago. Now you switched 
 Well, I switched it because I've got Mel.
 
 [03:21:31] Caller 37 (Ken):  
-Oh well. Anyway, as far as the hole goes, isn't it possible there could be like an aquifer or something, and the water or something?
+Oh well. Anyway, as far as the hole goes, isn't it possible there could be like an aquifer or something, and the- there- water or something?
 
 [03:21:41] Art Bell:  
-Mel has not found any water, any water at all. He lowered Life Savers in, and the Life Savers came back, and that was how far, Mel?
+Well, Mel has not found any water, any water at all. He lowered Life Savers in, and the Life Savers came back, and that was how far, Mel?
 
 [03:21:51] Mel Waters:  
 4,500 feet.

@@ -1722,13 +1722,31 @@ Hello, George.
 Hi, George.
 
 [02:26:02] Caller 12 (George):  
-And I, you were asking about a you know the force of ideas, and you were looking for the using the outer space powering source, and I thought maybe I could mention to you about interspace powering for your crafting and your device based on experience. And what I wanted to mention to you is that if you take a any spinning device, brass or otherwise, and get a 2,000 revolutions, you can measure a potential drop from the center out to a peripheral or a dimensional from the center, which winds up as an electromagnetic field.
+And I, you were asking about a you know the force of ideas, and you were looking for the using the outer space powering source, and I thought maybe I could mention to you about interspace powering for your crafting and your device based on experience. And what I wanted to mention to you is that if you take a any spinning device, brass or otherwise, and get a 2,000 revolutions, you can measure a potential drop from the center out to a peripheral or a dimensional from the center,
+
+[02:26:40] Howard Bloom:  
+Right.
+
+[02:26:40] Caller 12 (George):  
+Which winds up as an electromagnetic field.
 
 [02:26:43] Howard Bloom:  
 Right.
 
 [02:26:44] Art Bell:  
-Caller, you're absolutely correct, but the power, the energy, is something that they can just barely even detect. They can barely even measure, so it's nowhere near being a viable anything.
+Caller,
+
+[02:26:44] Caller 12 (George):  
+Now-
+
+[02:26:44] Art Bell:  
+You're absolutely correct, but the
+
+[02:26:45] Caller 12 (George):  
+N-
+
+[02:26:45] Art Bell:  
+Power, the energy, is something that they can just barely even detect. They can barely even measure, so it's nowhere near being a viable anything.
 
 [02:26:56] Caller 12 (George):  
 No, what I wanted to do is to say that is the interspace, so to speak, powering. But now, I took that and was able to do counter fields at a high revolutions. They kind of sustain themselves, which then you take the power to feed and control it. After that, you wind up with a electromagnetics or a plasma in the area, and you wind up with a craft that will actually be anti gravity and it floats. And I did it. See, so I'm telling the reality.

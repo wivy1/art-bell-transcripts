@@ -1546,7 +1546,13 @@ Well, not just David John Oates, but all the people out there now who now know t
 I know, but this would be the end of politics as we know it.
 
 [01:15:54] David John Oates:  
-It would be the end of a lot of things as we know it. You know, a lot of end time prophecies talk about the last days coming. A environmental shockwave.
+It would be the end of a lot of things as we know it. You know, a lot of end time prophecies talk about the last days coming.
+
+[01:16:03] Art Bell:  
+All right, we're gonna-
+
+[01:16:03] David John Oates:  
+A monumental shockwave.
 
 [01:16:05] Art Bell:  
 All right, we'll get to that. Stay right where you are. Rest. We'll be right back. This is CBC. I'm Art Bell. Stay right there.

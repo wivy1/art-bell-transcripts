@@ -248,7 +248,7 @@ Well, I do. I do. And now, once again, this is sort of jumping to a tremendous c
 That's all right. We do that here all the time.
 
 [00:30:07] David M. Jacobs:  
-Well, everything sort of leads to this in my own research, and that is that the key is is these little hybrid babies because people describe them as fetuses being taken from them, and every once in a while we show them these little fetuses,
+Well, everything sort of leads to this in my own research, and that is that the key is is these little hybrid babies because people describe them as fetuses being taken from them, and every once in a while they'll be shown these little fetuses,
 
 [00:30:24] Art Bell:  
 Right.
@@ -1181,13 +1181,25 @@ This was a fresh tape.
 Oh, I see.
 
 [01:52:30] Caller 3:  
-I have a friend that works. This we were in Charlotte then, and he worked with a big security firm, and had all the expertise for this stuff. He does even government jobs before Bragmal.
+I have a friend that works. This we were in Charlotte then, and he worked with a big security firm, and had all the expertise for this stuff. He does even government jobs for Fort Bragg and all.
 
-[01:52:43] Art Bell:  
+[01:52:43] David M. Jacobs:  
 Uh-huh.
 
 [01:52:44] Caller 3:  
-He took the video. I said, check this. See if somebody's tampered with it. And I figured it had been tampered with. And he said no. And I said, can you copy it? And he said, well, yes, because it was a fresh tape. I had asked him to copy tapes before, and if they weren't fresh, been recorded over and over, he couldn't get a good copy. So this one was fresh.
+And he took the video. I said, check this. See if somebody's tampered with it.
+
+[01:52:49] Art Bell:  
+And?
+
+[01:52:49] Caller 3:  
+I figured it had been tampered with.
+
+[01:52:51] Art Bell:  
+And?
+
+[01:52:51] Caller 3:  
+And he said no. And I said, can you copy it? And he said, well, yes, because it was a fresh tape. I had asked him to copy tapes before, and if they weren't fresh, been recorded over and over, he couldn't get a good copy. So this one was fresh.
 
 [01:53:06] David M. Jacobs:  
 Well, you know, we do get these sort of anomalies. I have a tape of a flash of light in a woman's room. This is the woman living in an apartment, and which wakes her up. You see her getting up and looking around. What was that? And in other words, you could tell it wasn't a tape anomaly, something on the tape itself. And yeah,
@@ -1931,10 +1943,22 @@ You know, yeah, that's right.
 Yeah. Good point.
 
 [02:33:59] Caller 11 (Tom):  
-And then, you know, if they take you out to the moon or something, or the sun or whatever, just use that solar panel.
+And then, you know, if they take you out to the moon or something, or the sun or whatever,
+
+[02:34:03] Art Bell:  
+Mm.
+
+[02:34:03] Caller 11 (Tom):  
+Just use that solar panel.
 
 [02:34:06] Art Bell:  
-Well, yeah. If you're actually at the sun, sir.
+Mm-hmm. Well,
+
+[02:34:07] Caller 11 (Tom):  
+Yeah.
+
+[02:34:07] Art Bell:  
+If you're actually at the sun, sir.
 
 [02:34:10] Caller 11 (Tom):  
 Oh no, I've never been there. I've never been up to the moon either. I just I remember the gray room with the lights. The lights are really weird, and lighting is really weird up there. I remember waking up on the table once, and you know, I remember this. This is the light.
@@ -2096,13 +2120,13 @@ All right, I've got it. I appreciate the call. Thank you. Fascinating. West of t
 Hi, hi. I'm Lynn from a small town in Alaska.
 
 [02:39:30] Art Bell:  
-From a small town in Alaska?
+From a small town in Alaska? Okay.
 
 [02:39:32] Caller 13 (Lynn):  
-Okay, let's put it that way. It's a small town.
+Let's just put it that way. It's a small town.
 
-[02:39:35] Art Bell:  
-That's fine.
+[02:39:34] Art Bell:  
+Well, that's fine.
 
 [02:39:35] Caller 13 (Lynn):  
 Know who I was.

@@ -816,7 +816,13 @@ Well, you know, I when I first came up with these ideas, I did some real fun thi
 Oh, you did!
 
 [01:22:44] John Kierein:  
-And tried to get some measurements like that. There have been some things that some people have claimed to see some results. There's some people who talk about electrogravitics, where they try to convert static charge into increases in mass. What you do when you do a shield is based, you know, basically you're just creating the effect of having more mass there. So if you're attracted to a more massive object, you should be attracted to the shield. And I haven't found out a way yet to create a shield that is any different from just stacking up a whole bunch of mass. But it would be a real fun thing to try to do. All right. Yeah, I'm very much interested in stimulating people's thoughts along those lines. Maybe there's some breakthroughs we come up with.
+And tried to get some measurements like that. There have been some things that some people have claimed to see some results. There's some people who talk about electrogravitics, where they try to convert static charge into increases in mass. What you do when you do a shield is based, you know, basically you're just creating the effect of having more mass there. So if you're attracted to a more massive object, you should be attracted to the shield. And I haven't found out a way yet to create a shield that is any different from just stacking up a whole bunch of mass. But it would be a real fun thing to try to do.
+
+[01:23:26] Art Bell:  
+All right.
+
+[01:23:26] John Kierein:  
+Yeah, and I'm very much interested in stimulating people's thoughts along those lines. Maybe there's some breakthroughs we can come up with here.
 
 [01:23:33] Art Bell:  
 Maybe there are. First-time caller line, you're on the air with John Kierein. Hi.
@@ -1550,7 +1556,13 @@ Well, from somebody-
 Or vice versa.
 
 [02:11:27] Art Bell:  
-Yeah, I see. For you know, the casual listener in Reno listening to you would not exactly get the feeling that you're promoting community.
+Yeah, I see. For you know, the casual listener in Reno-
+
+[02:11:31] Caller 23 (Sam):  
+Mm-hmm.
+
+[02:11:31] Art Bell:  
+Listening to you would not exactly get the feeling that you're promoting community.
 
 [02:11:36] Caller 23 (Sam):  
 Why is that?
@@ -2396,13 +2408,13 @@ I told you when when you was all hyped up on that '94 election. Gosh darn, you s
 I was. That was a very interesting election. This one's boring.
 
 [02:45:21] Caller 34:  
-You were all hyped up on this, and I called you that night. You didn't even want to talk to me. And I told you then that this was the best thing that could happen to the Democrats. For one thing, all these bullweevils, these Southern Democrats, jump ship. So we kind of purged the party, if you will, purged
+You were all hyped up on this, and I called you that night. You didn't even want to talk to me. And I told you then that this was the best thing that could happen to the Democrats. For one thing, all these bullweevils, these Southern Democrats, jump ship. So we kind of purged the party, if you will.
 
 [02:45:38] Art Bell:  
-The party,
+Purged the party, yeah.
 
 [02:45:40] Caller 34:  
-Now you know my theory was these people will expose themselves.
+And now, you know, my theory was these people will expose themselves.
 
 [02:45:45] Art Bell:  
 With regards to a purge, you've got a lot in common with other people who have countries that have purged.
@@ -2498,13 +2510,19 @@ But you know, I was pretty hyped up about the '92 election, and I was in college
 Yeah,
 
 [02:50:58] Caller 36 (Eric):  
-Sick of hearing, sick of talking about it. We're not going to change each other's minds. And so, why bother? We believe what we believe. And
+Sick of hearing, sick of talking about it. We're not going to change each other's minds. And so, why bother? We believe what we believe. And-
 
 [02:51:06] Art Bell:  
-There's other things in life.
+And there's other things in life.
 
 [02:51:08] Caller 36 (Eric):  
-Yeah, there's a lot more stuff that we can get along with. And we had a lot better time when we went out there and didn't talk politics. I mean...
+Yeah.
+
+[02:51:08] Art Bell:  
+Mm.
+
+[02:51:08] Caller 36 (Eric):  
+There's a lot more stuff that we can get along with. And we had a lot better time when we went out there and didn't talk politics. I mean...
 
 [02:51:14] Art Bell:  
 Well, I might, I might get engaged, but so far, I, I don't see Bob Dole winning. I don't see Bob Dole articulating any difference between himself and Bill Clinton. I see Bill Clinton pretty much taking whatever Bob Dole does have. I don't see them arguing the real issues. I just, I'm not engaged.

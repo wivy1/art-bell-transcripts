@@ -503,7 +503,7 @@ Yeah, well, maybe.
 All right, bye, Art.
 
 [00:34:38] Art Bell:  
-Yeah, yeah. Take. I suppose we're all conditioned to believe that we cannot do these things, right? And I suppose then that if you took a four-year-old and told him he could do it, and a four-year-old had never considered nor tried nor didn't know he could not do it, maybe he could. But me, I'm 59, so I've been conditioned. I know I'm not supposed to be able to do that stuff. So maybe that's it. West of the Rockies, you're on the air, huh?
+Yeah, yeah. Take. I suppose we're all conditioned to believe that we cannot do these things, right? And I suppose then that if you took a four-year-old and told him he could do it, and a four-year-old had never considered nor tried nor didn't know he could not do it, maybe he could. But me, I'm 59, so I've been conditioned. I know I'm not supposed to be able to do that stuff. So maybe that's it. West of the Rockies, you're on the air. Hi.
 
 [00:35:06] Caller 9 (Olin):  
 This is Olin in Culver City, California.

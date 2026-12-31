@@ -2243,8 +2243,14 @@ No, nobody should ever implicitly trust their government any more than they shou
 [01:36:29] Caller 19 (Dave):  
 No, we should have all learned that during Y2K.
 
+[01:36:32] Art Bell:  
+Both-
+
+[01:36:32] Caller 19 (Dave):  
+Now I know.
+
 [01:36:33] Art Bell:  
-Both will invite attack eventually. You know, any weakness, demonstration of weakness, will invite attack. Thank you very much. I've got to scoot. We're at the bottom of the hour. We'll do one more debate, or maybe a couple. I don't know. It's kind of fun. Kind of interesting. So, rabid anti-war, rabid pro-war. However you want to put it, we'll continue to listen to both sides, and I remain amazed, astounded, actually, at what I've been getting this morning. And I think that people who pay attention to things like this should be listening this morning and paying attention, close attention, because there may be some sort of sea change underway out there. I'm Art Bell. This is Coast to Coast AM.
+Both will invite- Both will invite attack eventually. You know, any weakness, demonstration of weakness, will invite attack. Thank you very much. I've got to scoot. We're at the bottom of the hour. We'll do one more debate, or maybe a couple. I don't know. It's kind of fun. Kind of interesting. So, rabid anti-war, rabid pro-war. However you want to put it, we'll continue to listen to both sides, and I remain amazed, astounded, actually, at what I've been getting this morning. And I think that people who pay attention to things like this should be listening this morning and paying attention, close attention, because there may be some sort of sea change underway out there. I'm Art Bell. This is Coast to Coast AM.
 
 All right, riders on the storm. Here we go again, and let's begin here. On the first-time caller line, you're on the air. Hello.
 
@@ -3503,10 +3509,10 @@ Well, it seems to me, and I was in Vietnam. Seems to me that there were argument
 Yeah, it's reprehensible. I couldn't understand if the government wanted our government wanted more people to support the Central American, you know, conflicts and our involvement there.
 
 [02:19:27] Art Bell:  
-Even arguments there
+Even arguments there that you can make.
 
 [02:19:28] Caller 27:  
-That well, I'm not to make any kind of comparison in terms of what's going on now, but the type of when I was young, people would lie about their age to get into the military to go fight in Vietnam because they really felt there was some, you know, patriotic thing going, and there really wasn't that for the Central American wars, and here there is a lot of patriotism in terms of you know the country being somewhat galvanized about the atrocities against us, and we'd feel the same way if it was in it happened in another country, really, but maybe not as intense. But the idea of going to war scares people, and the idea of third world, you know, World War III scares people, and the idea these people are going to retaliate. Well, you know, it's funny because I for 30 years, expected this kind of stuff to go on in the world-the quickening, the end of the world-and you know, I'm like, you know, going, gee, late, finally got here. You know, it's, and then they say 7 out of 10 people are depressed. Well, you know, I guess, well, that's why I've been depressed all my life because I've been expecting all these things to happen.
+Well, I'm not to make any kind of comparison in terms of what's going on now, but the type of when I was young, people would lie about their age to get into the military to go fight in Vietnam because they really felt there was some, you know, patriotic thing going, and there really wasn't that for the Central American wars, and here there is a lot of patriotism in terms of you know the country being somewhat galvanized about the atrocities against us, and we'd feel the same way if it was in it happened in another country, really, but maybe not as intense. But the idea of going to war scares people, and the idea of third world, you know, World War III scares people, and the idea these people are going to retaliate. Well, you know, it's funny because I for 30 years, expected this kind of stuff to go on in the world-the quickening, the end of the world-and you know, I'm like, you know, going, gee, late, finally got here. You know, it's, and then they say 7 out of 10 people are depressed. Well, you know, I guess, well, that's why I've been depressed all my life because I've been expecting all these things to happen.
 
 [02:20:31] Art Bell:  
 Indeed, sir.

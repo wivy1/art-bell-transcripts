@@ -617,13 +617,25 @@ So they were able to go back in, but the problem was, and it seems like it still
 It was new then.
 
 [00:49:08] Sue Kovach:  
-It was very new then. In fact, this was, he says, the first time the DNA was used and had a hit in the islands at that point.
+It was very new then.
+
+[00:49:10] Art Bell:  
+Mm-hmm. Okay.
+
+[00:49:10] Sue Kovach:  
+In fact, this was, he says, the first time the DNA was used and had a hit in the islands at that point.
 
 [00:49:18] Art Bell:  
 Oh, okay.
 
 [00:49:20] Sue Kovach:  
-So, so the case is still essentially open. Unsolved.
+So, so the case is still essentially-
+
+[00:49:24] Art Bell:  
+Open.
+
+[00:49:24] Sue Kovach:  
+Unsolved.
 
 [00:49:25] Art Bell:  
 That is, nevertheless, a remarkable story, and it leads me to ask you the question that I ask a lot of people, and it's going to call for your giving an opinion, and you certainly don't have to. But when you're talking about ghosts or apparitions, it is central to one of the great questions that mankind has before him now, and may always have. We may never answer it, and that is whether there is a life, an actual consciousness that extends beyond the one we have right now. What happens when we die? Now, there are a couple of theories regarding apparitions, ghosts. One that they are actual remnants, actual souls who are bound for some unknown reason to Earth and not- have not gone on, and that frequently happens in cases of murder, in cases of unrequited love, in cases of unexpected death and murder with or suicide, that kind of thing. And the other, Sue, is that these apparitions are simply echoes of what once was, repeating in a kind of an endless loop, and they're not really the souls of the departed. Do you have a theory of which you think it is?

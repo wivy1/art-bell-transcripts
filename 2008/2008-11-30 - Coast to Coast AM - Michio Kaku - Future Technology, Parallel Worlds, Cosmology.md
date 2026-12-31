@@ -59,10 +59,10 @@ The banks aren't lending the money yet; they're sitting on it like it was someth
 Well, it is in a way exactly that. There's right now. There's not a whole lot of people approaching banks for loans in the first place, so it's not entirely the bank's fault. But banks tend to do that. You know, they're going to until they really feel you know that warm in the pit of your stomach warmth that that you want to loan money out again. It's just not going to happen.
 
 [00:26:08] Caller 2 (Nick):  
-And there's a large chunk of money gone somewhere, and nobody can account for it out of this first $150-some billion that was put out. I don't know if you're aware of that. I know you probably are, but there's a huge chunk of money that gone someplace and they and nobody can account. And that was the other thing that was kind of scary when they passed this bill. You know, there is no recourse. Paulson doesn't have to answer to anybody. Apparently,
+And there's a large chunk of money gone somewhere, and nobody can account for it out of this first $150-some billion that was put out. I don't know if you're aware of that. I know you probably are, but there's a huge chunk of money that gone someplace and they and nobody can account. And that was the other thing that was kind of scary when they passed this bill. You know, there is no recourse. Paulson doesn't have to answer to anybody, apparently.
 
 [00:26:33] Art Bell:  
-All right. No, I know. And there's going to be a lot of voices that are going to be asking exactly where the money went. And as you point out, and every penny, and there are pieces of it that we don't know about. And I guess you can do that when you've got such a dire emergency, you can just throw money where you think it needs to go. I don't know. He's got that authority,
+All right. All right. No, I know. And there's going to be a lot of voices that are going to be asking exactly where the money went. And as you point out, and every penny, and there are pieces of it that we don't know about. And I guess you can do that when you've got such a dire emergency, you can just throw money where you think it needs to go. I don't know. He's got that authority,
 
 [00:26:56] Caller 2 (Nick):  
 But without any re- I mean, without any accountability. That's kind of-
@@ -113,10 +113,10 @@ Yeah. Well, this has happened since you were last on in May. Okay.
 All right.
 
 [00:29:49] Caller 3:  
-Yeah, they claimed to have shot a Bigfoot and they had it in the freezer and they released some photographs and you know, and it turned out to all be a big hoax, of course. You know, so it got me thinking a long time ago. I've been listening to your show forever, but a long time ago, I guess a guy in Texas or somewhere sent you a map of where he supposedly buried a
+Yeah, they claimed to have shot a Bigfoot and they had it in the freezer and they released some photographs and you know, and it turned out to all be a big hoax, of course. You know, so it got me thinking a long time ago. I've been listening to your show forever, but a long time ago, I guess a guy in Texas or somewhere sent you a map of where he supposedly buried a Bigfoot.
 
 [00:30:10] Art Bell:  
-Yeah. That'd be bugs.
+Yeah. That'd be Bugs.
 
 [00:30:12] Caller 3:  
 Bugs, yeah. So, are you still in possession of the map and all that? Or
@@ -578,10 +578,10 @@ And turn inward, while the West turned outward. And you know, why are we speakin
 For the moment. For the moment, and I hope it remains so. But I don't know, Professor. So, on balance, you'd rate yourself optimistic or no?
 
 [01:19:34] Michio Kaku:  
-Well, I don't know. Current trends are not very good with the-
+Well, I don't know. Current trends are not very good with the crisis-
 
 [01:19:39] Art Bell:  
-No, they're not. I'm sorry. I've got to hold it right there. We'll be right back.
+No, no, they're not. I'm sorry. I've got to hold it right there. We'll be right back.
 
 [01:19:44] Art Bell:  
 Morning, everybody. My guest is one of the best minds, one of the brightest minds in the world, Dr. Michio Kaku, and his new book, newest book, I guess, is Physics of the Impossible, which is an awful lot of fun. Some of what you're hearing this morning and some of what we have yet to touch on certainly is laid out in a very articulate manner in this book. I suggest you go out and get it if you like listening to Professor Kaku. He explains things in a way that, well, you can understand, you know, physics that you can understand, and we'll get back to him in a moment. I've had, you know, he said he's perhaps not quite as optimistic as he's been as he looks around the world and looks at what's currently going on in the world, and certainly I've had to reorder some of my thinking. Watching this financial crisis unwind recently worldwide has been astounding to me. I just is just mind boggling to me that the United States, now of course the rest of the world as well, Asia, Europe, all of us could go down the drain, the proverbial drain so quickly, you know, a couple of weeks, a couple of months, and what has taken so long to build, you know, appeared to be virtually disintegrating, really disintegrating. It's been one of the most frightening things that I think I've ever seen. Day by day by day, watching it happen, watching those experts comment on how could this be happening, how could our financial world be ending? What took so long to build could end so quickly, so abruptly. Just absolutely amazing. Back to Dr. Kaku in a moment.
@@ -1355,7 +1355,13 @@ I wonder what she's thinking when she does that. Uh huh. Thinking that I'm enjoy
 Howdy! Thanks so much, Art, for making Coast to Coast so great. Thank you so much. My question is this: Have you ever checked the DNA of like a parrot? Like parrots can talk, and like but caterpillars turn into butterflies, and they even well. This you probably didn't do this, but reptilians supposed to become humans, vice versa. Have you ever done? Have different experiments done with the DNA of these things?
 
 [02:32:29] Michio Kaku:  
-Ah, yeah. In fact, most living organisms are being tested right now for their DNA, because each animal has a very unique way in which expressing themselves. Birds, for example, some species of birds live much longer than they should by rights. Some birds live to be older than humans, and we're beginning to understand that by looking at the genome of these birds. They have repair mechanisms for DNA damage that are quite interesting, really, and much more efficient than human repair mechanisms, and that's why some birds regularly outlive humans, including parrots. As I understand, people sometimes have a household parrot that outlives the whole family, and we now understand more or less why, because they have repair mechanisms. So aging, for example, is one thing that we study with animals, and different animals have different lifespans. And by analyzing their DNA, we're getting a better understanding of that. For example, crocodiles have no known finite lifespan. No one has ever seen a crocodile die of old age. Textbooks say that they only live to be 70 years of age. That's because the zookeeper died at age 70, and they just apparently live forever. They never age. They simply get bigger, and you don't see gigantic alligators in the wild, because of course accidents and they don't get enough food. But in a zoo, alligators and crocodiles don't die; they never age.
+Ah, yeah. In fact, most living organisms are being tested right now for their DNA, because each animal has a very unique way in which expressing themselves. Birds, for example, some species of birds live much longer than they should by rights. Some birds live to be older than humans, and we're beginning to understand that by looking at the genome of these birds. They have repair mechanisms for DNA damage that are quite interesting.
+
+[02:32:56] Art Bell:  
+Really? Really?
+
+[02:32:58] Michio Kaku:  
+And much more efficient than human repair mechanisms, and that's why some birds regularly outlive humans, including parrots. As I understand, people sometimes have a household parrot that outlives the whole family, and we now understand more or less why, because they have repair mechanisms. So aging, for example, is one thing that we study with animals, and different animals have different lifespans. And by analyzing their DNA, we're getting a better understanding of that. For example, crocodiles have no known finite lifespan. No one has ever seen a crocodile die of old age. Textbooks say that they only live to be 70 years of age. That's because the zookeeper died at age 70, and they just apparently live forever. They never age. They simply get bigger, and you don't see gigantic alligators in the wild, because of course accidents and they don't get enough food. But in a zoo, alligators and crocodiles don't die; they never age.
 
 [02:33:54] Art Bell:  
 Why do we know why?

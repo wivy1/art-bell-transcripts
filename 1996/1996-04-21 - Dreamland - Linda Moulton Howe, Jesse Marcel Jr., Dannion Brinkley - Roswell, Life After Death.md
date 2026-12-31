@@ -100,7 +100,7 @@ He never confided that with me. The one thing that we did do shortly before he d
 Since there is now what appears to be, anyway, testimony emerging that would say that there were a number of crash sites in different localities, and even confusion now about whether there was a crash site between Corona and Roswell, or a crash site that was further toward the Capulin Mountain. Do you know if you're right now? Could you say whether your father ever defined the latitude and longitude where he was?
 
 [00:14:04] Jesse Marcel Jr. (recording):  
-No, I. He never told me about that. He did say, "I think he was involved in only one collection area, and that was one on Roswell's ranch."
+No, I. He never told me about that. He did say, "I think he was involved in only one collection area, and that was one on Brazel's ranch."
 
 [00:14:12] Linda Moulton Howe:  
 So there you have this from Doctor Jesse Marcel Jr., which is one of the few people alive who allegedly had their hands on some kind of crash debris from what was described as a flying saucer in the early part of July 1947. All right,
@@ -261,7 +261,13 @@ Oh yeah, I mean, there's no question. Happened in a medical university. I have l
 Well, did you ask any of the medical people? I mean, after 28 minutes, Dannion, there should have been irreversible brain damage at room temperature.
 
 [00:27:59] Dannion Brinkley:  
-Well, you know, it's a lot of two, and you know, a lot of times people say there's oxygen brain deprivation that causes near-death experiences, and after five minutes you have brain damage. But I never argue that point because I mean that could be part of my problem. But the key is that they're resuscitating people now, aren't up to three hours. You know, the old adage of five minutes to the brain is just not true anymore because of ventilators, because of things that you can do, because of where the body is, and because we have such advancements in cardiopulmonary resuscitation that the point of death, of the moment of death, is no longer as stable as the five-minute theorem that was advanced about 15 years ago. People have to remember that the near death experience art is a byproduct of the advancement of cardiopulmonary resuscitation in the world of medicine. Why people are having this is because they're being, and it's being so widespread is because of the advancement of medicine. So you know, I'm everyone knows that I am pro medicine in some aspects, and I'm very adverse to medicine in other aspects in dealing with extended life by any means necessary. I'm an advocate of free of living wills and amas because I think it's really important to the. the fact that I've been struck by lightning, I've been clinically dead. I did the standard system that would occur. I floated above myself. I watched them work on me. I watched the amazement that comes in seeing yourself as a spiritual being. I watched them load me in the ambulance. A tunnel forms. I move down this tunnel. I come into the place of the most awesome, bright, brilliant, beautiful light. What is the amazing part about it? Is people always say who've had this experience that they're always surrounded by love. The key is that's them feeling themselves again. It's not some external force. It's you feeling you. That's that love and great comfort and great peace. And why? Because all of a sudden for me, Art-I began to look at the system, not so much that I was afraid of anything that was going on because it was safe, but the system of how you come into the light, that you're met by someone that you feel safe with, and a lot of people say they're met by relatives, and you hear this continuously in the process.
+Well, you know, it's a lot of two, and you know, a lot of times people say there's oxygen brain deprivation that causes near-death experiences, and after five minutes you have brain damage. But I never argue that point because I mean that could be part of my problem. But the key is that they're resuscitating people now, Art, up to three hours. You know, the old adage of five minutes to the brain-
+
+[00:28:22] Art Bell:  
+Uh-huh.
+
+[00:28:22] Dannion Brinkley:  
+Is just not true anymore because of ventilators, because of things that you can do, because of where the body is, and because we have such advancements in cardiopulmonary resuscitation that the point of death, of the moment of death, is no longer as stable as the five-minute theorem that was advanced about 15 years ago. People have to remember that the near death experience art is a byproduct of the advancement of cardiopulmonary resuscitation in the world of medicine. Why people are having this is because they're being, and it's being so widespread is because of the advancement of medicine. So you know, I'm everyone knows that I am pro medicine in some aspects, and I'm very adverse to medicine in other aspects in dealing with extended life by any means necessary. I'm an advocate of free of living wills and amas because I think it's really important to the. the fact that I've been struck by lightning, I've been clinically dead. I did the standard system that would occur. I floated above myself. I watched them work on me. I watched the amazement that comes in seeing yourself as a spiritual being. I watched them load me in the ambulance. A tunnel forms. I move down this tunnel. I come into the place of the most awesome, bright, brilliant, beautiful light. What is the amazing part about it? Is people always say who've had this experience that they're always surrounded by love. The key is that's them feeling themselves again. It's not some external force. It's you feeling you. That's that love and great comfort and great peace. And why? Because all of a sudden for me, Art-I began to look at the system, not so much that I was afraid of anything that was going on because it was safe, but the system of how you come into the light, that you're met by someone that you feel safe with, and a lot of people say they're met by relatives, and you hear this continuously in the process.
 
 [00:30:16] Art Bell:  
 Dannion, let me ask you a question. When you began the process of being outside your body and observing your body, and then the tunnel and all the rest of it, were you able during that time to sort of consciously think yourself, well, gee, look at me-I guess I'm dying. They're trying to bring me back, but I'm dying, and I wonder where I'm going, and isn't it strange that I'm up here? And in other words, have a kind of a conversation with yourself-that kind of consciousness.
@@ -304,6 +310,9 @@ This this is the illusion.
 
 [00:33:00] Dannion Brinkley:  
 There is no question about it in the context of which we're discussing this.
+
+[00:33:04] Art Bell:  
+How astounding.
 
 [00:33:04] Dannion Brinkley:  
 Let me get the panoramic life in, Art, because-
@@ -572,7 +581,7 @@ And not only that, see, not only that, in the early days, Art, when people, when
 All right, with such a good track record, Dannion, the obvious question to ask is about the as yet unfulfilled prophecies. In other words, what's yet to come?
 
 [00:57:06] Dannion Brinkley:  
-We live to two thousand in the event I saw from I went to the year 2004. But remember what it's predicated on: art that between the year 2004 and 2014, and somewhere between 2011 and 2012, the nature of how we exist and expect experience ourselves as physical beings will become highly spiritually evolved. There is almost like you know they say the dawn of their Aquarian age, the end of the Mayan calendar, the Hopi's.
+We live to two thousand in the event I saw from I went to the year 2004. But remember what it's predicated on, Art, that between the year 2004 and 2014, and somewhere between 2011 and 2012, the nature of how we exist and expect experience ourselves as physical beings will become highly spiritually evolved. There is almost like you know they say the dawn of their Aquarian age, the end of the Mayan calendar, the Hopi's.
 
 [00:57:37] Art Bell:  
 Yes.
@@ -716,10 +725,10 @@ Okay.
 And it's- and when pe- when I hear people, Art, tell me that they're being punished, and why is God doing this to us, and the earth changes, do you realize that this is one little small planet in a solar system, and in that solar system, the Hubble telescope has just discovered another universe right next to this one, and then a universe slightly to the north of this one. Each one of them contains roughly 4 billion planets and 150,000 stars. What the Earth is doing is it is in its growth cycle, like we in our physical spiritual cycles. What it's doing is it's working in conjunction with 8 billion other planets to keep alignment, to keep evolving the way the universe has set forth for us to spiritually do to evolve.
 
 [01:08:33] Art Bell:  
-The American Native has had a long held belief that Earth is almost a living entity. Oh,
+The American Native has had a long held belief that Earth is almost a living entity.
 
 [01:08:41] Dannion Brinkley:  
-It is. Now that's panentology. You know, the next thing a bunch of fundamentalists will call you up and threaten you, but please give them my address when they do call you.
+Oh, it is. Now that's panentology. You know, the next thing a bunch of fundamentalists will call you up and threaten you, but please give them my address when they do call you.
 
 [01:08:50] Art Bell:  
 Oh, oh, we better get back to that, Dannion. If they want an autograph, that's quite a. That's a real. I autograph books. I know how tough it is. That's quite an offer.
@@ -752,16 +761,22 @@ Where are you going to be busy, Dannion Brinkley? Post Office Box One Nine One N
 $13.50. Regular cost 20 bucks, and I'll sign it, send it back to you. For as long as you know that, as I have them, and I'm trying to figure out a way to do the same thing with that piece, but I'm having to negotiate that, and I'm trying on my own to give to everybody at a in our own way a place to draw their reference from. Like peace in the light is you know it's out there still, and what I want people to do is this is how to deal with the issues of mom and dad and loss and how in 150 experiences to create closure. I think, Art, one of the most horrendous things that happen is we have not set up a methodology by which people can develop closure by using the near-death experience as a way to look at life. All the things that's happened to me and this near-death experience, as both of them, has only brought me closer to understanding that we are powerful spiritual beings. We're heroes. We're not subject as little waves cast upon the land. We have a certain job and a mission because there is a great event about to take place. It'll either be the most perfect, wonderful change, or it will be the biggest mess we've ever been in. But it will be self-wrought. And mine is to say, hey guys, I'm not from India. I didn't, you know, I may talk like Deepak Chopra because I always laugh at Deepak and tell him he talks funny. But when he listens to this Southern American accent, he says I really don't have any place to talk to him. But
 
 [01:11:52] Art Bell:  
-Dannion, as you look down the thread of what might happen, either a wonderful event or a horrible event, is there something? Is there something? Should the horrible event occur? Is there something on the other side of that? Do you know? Oh
+Dannion, as you look down the thread of what might happen, either a wonderful event or a horrible event, is there something? Is there something? Should the horrible event occur? Is there something on the other side of that? Do you know?
 
 [01:12:07] Dannion Brinkley:  
-Yeah.
+Oh yeah.
 
 [01:12:08] Art Bell:  
-In other words, it doesn't really matter what we do. Do we? Do we?
+In other words, do we-
 
-[01:12:13] Dannion Brinkley:  
-2012\. That event will be here.
+[01:12:09] Dannion Brinkley:  
+It doesn't really matter, Art, what we do.
+
+[01:12:11] Art Bell:  
+Do we? Do we?
+
+[01:12:12] Dannion Brinkley:  
+By 2012, that event will be here.
 
 [01:12:14] Art Bell:  
 Do we rise like a phoenix?
@@ -887,10 +902,7 @@ It was terrific.
 And let me tell you a little story, just real quickly, and maybe you can react to it. About two or three years ago now, Dannion, I heard this music, which is written by a fellow named Michael Holm, who lives in Bavaria, and it was inspired by a trip to Cusco, Peru. Hence the name of the group, Cusco. And I was so drawn to it, so drawn to it. And then I met in person. Michael Holm came to my home from Bavaria, came here, and I told him that I was very drawn to it, very drawn to the idea of going to visit Cusco, Peru. Mind you, not E. T. style. I wasn't mashing potatoes and making them into little things, but I've been kind of drawn and been wanting to go to Cusco, Peru. Would it be a good experience?
 
 [01:22:43] Dannion Brinkley:  
-For anybody that can get the little cash together to go.
-
-[01:22:47] Dannion Brinkley:  
-It changes your whole perspective. And I'm listening. See, Art, I wanted to ask you: Do you think that the nature of the two different people that you knew-one that rowdy, you know, evangelist-and then this side of me that's this way?
+For anybody that can get the little cash together to go. It changes your whole perspective. And I'm listening. See, Art, I wanted to ask you: Do you think that the nature of the two different people that you knew-one that rowdy, you know, evangelist-and then this side of me that's this way?
 
 [01:23:02] Art Bell:  
 Yes.
@@ -982,7 +994,7 @@ Well, that's even better because listen and look at who Neil Armstrong is.
 So you're telling me Neil Armstrong's going to come on Paranormal Borderline May seventh, same show you're on?
 
 [01:26:29] Dannion Brinkley:  
-May seventh at nine o'clock, and he's going to say, "Listen, I saw him. I not only know that there are there are unidentified flying objects from somewhere outside. I know it. I saw him. The government took pictures of them. You know, Edgar Mitchell wasn't at Roswell.
+May seventh at nine o'clock, and he's going to say, "Listen, I saw him. I not only know that there are there are unidentified flying objects from somewhere outside. I know it. I saw him. The government took pictures of them. You know, Edgar Mitchell wasn't at Roswell. He was-
 
 [01:26:47] Art Bell:  
 I understand. You're going to say, are you sure of this? I mean, you you were there when he said this.
@@ -1170,16 +1182,19 @@ When you break those deeply held faiths, or even cause them, a lot of people rea
 Oh yeah, those are the ones I like the best.
 
 [01:41:18] Art Bell:  
-You know, things that are not so easily put in a box. As it says, what I like about you. But Dannion, people will call me sometimes during the week, and they will be just raging at me. I had one, probably the devil himself. I'm leading people down the path. Anything else? Actually, I do.
+You know, things that are not so easily put in a box, as it says-
+
+[01:41:21] Dannion Brinkley:  
+That's what I like about you.
+
+[01:41:22] Art Bell:  
+But Dannion, people will call me sometimes during the week, and they will be just raging at me. I had one, probably the devil himself. I'm leading people down the path. Anything else? Actually, I do.
 
 [01:41:34] Dannion Brinkley:  
-They're the most delightful people.
-
-[01:41:36] Dannion Brinkley:  
-Look at I'm sorry,
+They're the most delightful people. Go ahead, I'm sorry, I didn't mean to interrupt.
 
 [01:41:38] Art Bell:  
-Dannion. No, that was it. I mean, I took a call. Well, how must we be? The said I was leading people to the devil and everything else.
+No, that was it. I mean, I took a call. Well, how must we be? The said I was leading people to the devil and everything else.
 
 [01:41:44] Dannion Brinkley:  
 Well, and when people ask me, they say, Dannion, what about people who are skeptical and sometimes even the stuff that you say? If I get along with them, great. Because if they think they've got a cynical, skeptical person, then they think they are. They should have met the Dannion Brinkley thing. Art. When you start listening, and I asked him, I said, "Well, do you mean to tell me that something that took so long it's been good to me because I've worked my? "
