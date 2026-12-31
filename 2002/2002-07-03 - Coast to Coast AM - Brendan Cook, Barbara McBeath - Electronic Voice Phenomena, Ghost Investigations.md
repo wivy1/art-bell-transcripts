@@ -625,8 +625,8 @@ Yep. That may be the case, Barbara. So, I mean, this is no matter how what it is
 [00:50:03] Brendan Cook:  
 No, it doesn't. And I think to the majority of people, it's more of a shock because the majority of people have been taught that this doesn't exist. I mean, since they were children, they've been taught that this doesn't exist. It's like the Sandman and the Boogeyman. It just it isn't out there. And then for us to come along and play these recordings on your show, it can bother people.
 
-[00:50:27] Art Bell:  
-It is out there. That's the trouble. It is out there. Whatever the heck it is, it is out there. It's real. Now,
+[00:50:26] Art Bell:  
+Trouble is, it is out there. That's the trouble. It is out there. Whatever the heck it is, it is out there. It's real. Now,
 
 [00:50:32] Barbara McBeath:  
 As we have people contact us, you know, they went out and tried it, and they're shocked that they've gotten, you know, recorded a voice at the location that they went.

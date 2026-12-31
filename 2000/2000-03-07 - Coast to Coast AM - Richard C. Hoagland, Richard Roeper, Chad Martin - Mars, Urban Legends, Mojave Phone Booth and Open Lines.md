@@ -509,7 +509,13 @@ And you know we're coming up to the year, and then a different film premiered, c
 Yeah.
 
 [00:28:07] Richard C. Hoagland:  
-So I look. I am praying that Brian De Palma, because of the relationship with Bruce De Palma, may I ask a question? Who was our colleague?
+So I look. I am praying that Brian De Palma, because of the relationship with Bruce De Palma,
+
+[00:28:11] Art Bell:  
+May I ask a question?
+
+[00:28:12] Richard C. Hoagland:  
+The physicist who was our colleague,
 
 [00:28:14] Art Bell:  
 Yes.
@@ -2136,10 +2142,7 @@ And nobody's ripped it out or destroyed it.
 No, and our it rings 24 hours a day, seven days a week from around the world. I talk to Switzerland. I talk to Australia, Africa. Of course, I talk to Kansas, Milwaukee, Wisconsin.
 
 [02:01:30] Art Bell:  
-What? Why?
-
-[02:01:34] Art Bell:  
-Gee, a million whys. Why do people call from all over the world? How do they even know to call this phone booth in the middle of nowhere?
+What? Why? Gee, a million whys. Why do people call from all over the world? How do they even know to call this phone booth in the middle of nowhere?
 
 [02:01:42] Chad Martin:  
 I'm not really sure how fast, or I don't understand the how fast the phenomenon swept up, but it's only been recently starting to be appearing in magazines. I'll be out there camping, Art, for instance, and one day I'll I have to take the phone off the hook at night to sleep, and I can't sleep.
@@ -2148,7 +2151,13 @@ I'm not really sure how fast, or I don't understand the how fast the phenomenon 
 You're kidding.
 
 [02:01:59] Chad Martin:  
-I know, and I feel guilty about that. It rings that much. It rings that much, and I feel guilty about taking it off the hook. But I feel guilty if it's ringing and I don't get out of my van and answer it.
+I know, and I feel guilty about that.
+
+[02:02:00] Art Bell:  
+It rings that much?
+
+[02:02:01] Chad Martin:  
+It rings that much, and I feel guilty about taking it off the hook. But I feel guilty if it's ringing and I don't get out of my van and answer it.
 
 [02:02:07] Art Bell:  
 So in other words, when I called you, it was about a week and a half ago, I think. I actually dialed it on the air, and all I could get was a busy signal.
@@ -2160,12 +2169,18 @@ I was talking to the world.
 You were you were actually awake at that hour.
 
 [02:02:21] Chad Martin:  
-I get up in the mornings before the sun comes up, get my coffee on. I put the phone in receiver, and I have stood in that phone booth to-up to three eight, from 7 to 3. 7 in the morning till 3 in the morning.
+I get up in the mornings before the sun comes up, get my coffee on. I put the phone in receiver, and I have stood in that phone booth up to 3 A- from 7 to 3.
 
-[02:02:33] Art Bell:  
-Till 3 in the morning.
+[02:02:31] Art Bell:  
+7 in the morning till-
 
-[02:02:34] Chad Martin:  
+[02:02:33] Chad Martin:  
+3 in the morning.
+
+[02:02:34] Art Bell:  
+Till 3 in the morning?
+
+[02:02:35] Chad Martin:  
 Yes. I leave the phone booth. I can't speak for three days.
 
 [02:02:39] Art Bell:  
@@ -2298,16 +2313,34 @@ Oh no, it's not yet. But you know what? It's the popularity of it is so is sprea
 They're not going to like it.
 
 [02:08:10] Chad Martin:  
-Yeah, I read an article in the L.A. Times not long ago. It said ‘Mojave Rangers declare war on the booth.’ War on the booth. War on the booth. What? The Rangers I have met have been very nice to me.
+Yeah, I read an article in the L.A. Times not long ago. It said ‘Mojave Rangers declare war on the booth.’
+
+[02:08:16] Art Bell:  
+War on- war on the booth?
+
+[02:08:16] Chad Martin:  
+The Mojave- yeah, declare war on the booth.
+
+[02:08:19] Art Bell:  
+What?
+
+[02:08:20] Chad Martin:  
+The Rangers I have met have been very nice to me.
 
 [02:08:24] Art Bell:  
-Why? Why would they? Why would they not? Well, because they don't want people spoiling the area environmentally?
+Why? Why would they? Why would they not? Well, because they don't want people spoiling the area environmentally, is that it?
 
-[02:08:27] Chad Martin:  
-Yeah, it's a natural preserve, and it's a place. It's not a place for tourists. Don't usually go. So if people start crowding there, that means they have to go out of their way to drive 15 miles up that road just to make sure things are right. At least 15 miles. Well, I'm sure. Yeah, it's 15 miles from the nearest paved road.
+[02:08:29] Chad Martin:  
+Yeah, it's a natural preserve, and it's a place. It's an out-of-way place where tourists don't usually go. So if people start crowding there, that means they have to go out of their way to drive 15 miles up that road just to make sure everything's all right at least once a day.
+
+[02:08:41] Art Bell:  
+15 miles.
+
+[02:08:42] Chad Martin:  
+So I'm sure- yeah, it's 15 miles from the nearest paved road.
 
 [02:08:45] Art Bell:  
-What? That would not be easy to find.
+Boy, that would not be easy to find.
 
 [02:08:47] Chad Martin:  
 No, it's not easy to find. I just found it by sheer luck.
@@ -2400,7 +2433,13 @@ No one's ever solicited me, but people have sent me gifts in the mail. I talked 
 A record producer in Istanbul, Turkey,
 
 [02:11:16] Chad Martin:  
-And I talked to a fireman in Columbus, Ohio, who's sending me a fire hat from the station he lives in. And this is a good one, Art. Yes, right before I left, yeah, even before yesterday,
+And I talked to a fireman in Columbus, Ohio, who's sending me a fire hat from the station he lives in. And this is a good one, Art. Yes, right before I left,
+
+[02:11:28] Art Bell:  
+Yeah.
+
+[02:11:28] Chad Martin:  
+Day before yesterday,
 
 [02:11:30] Art Bell:  
 Yeah.
@@ -2418,13 +2457,19 @@ Yes. Now I'm not saying you know if anybody goes up there, you're going to get s
 How many of the people that call on the phone think you're crazy, and it ought to be called crazy, Chad?
 
 [02:12:05] Chad Martin:  
-Well, a lot of them, you know, I get a lot of calls from Florida, and they're just shocked that someone answers the phone, and they all say the same thing: "You're a nut." They love that word "nut" down there. You're a nut. You're a nut. And I can't believe people just. And I suppose the best believe you're standing in the desert. I suppose the best comeback
+Well, a lot of them, you know, I get a lot of calls from Florida, and they're just shocked that someone answers the phone, and they all say the same thing: "You're a nut." They love that word "nut" down there. You're a nut. You're a nut. And I can't believe- people just crack up.
 
-[02:12:21] Art Bell:  
-Is, " Well,
+[02:12:17] Art Bell:  
+And I suppose the best-
 
-[02:12:22] Chad Martin:  
-What are you doing calling me?" Yeah, exactly. And you know, I just want to connect. It's just a, it's a, it's a crazy thing.
+[02:12:18] Chad Martin:  
+"I can't believe you're standing in the desert." Especially France.
+
+[02:12:20] Art Bell:  
+I suppose the best comeback is, "Well, what are you doing calling me?"
+
+[02:12:23] Chad Martin:  
+Yeah, exactly. And you know, I just want to connect. It's just a, it's a, it's a crazy thing.
 
 [02:12:29] Art Bell:  
 Do you get more guys or more girls?

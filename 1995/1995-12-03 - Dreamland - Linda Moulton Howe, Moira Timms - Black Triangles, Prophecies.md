@@ -191,7 +191,7 @@ You'd see that there's just a labyrinth underneath the ocean depths of trenches 
 Huh, to the Kamchatka Peninsula, and then it goes across to Alaska. So this is just slightly northwest of the major area where, as Edgar Cayce said, would be the most turmoil, and you have to watch that area for changes. Well, all part of the scheme of things, and we can't say we're surprised really. Although, you know, the idea of loss of life is always upsetting.
 
 [00:25:45] Art Bell:  
-Well, it is. Fortunately, of course, this is an area where there is not a lot of life to begin with. The problem is that it may be, as one of my facters suggested, the beginning of Gordon-Michael Scallion's predicted four quake scenario in the eight point range. Now, I understand before the announcement of the quake today and earlier today, you spoke with Gordon-Michael Scallion.
+Well, it is. Fortunately, of course, this is an area where there is not a lot of life to begin with. The problem is that it may be, as one of my faxers suggested, the beginning of Gordon-Michael Scallion's predicted four quake scenario in the eight point range. Now, I understand before the announcement of the quake today and earlier today, you spoke with Gordon-Michael Scallion.
 
 [00:26:08] Moira Timms:  
 I spoke to him two days ago.
@@ -467,7 +467,7 @@ Yes.
 Well, I know there has been a new chamber recently confirmed as discovered, and Gordon-Michael's indicating there's going to be a lot more in the year to come.
 
 [00:47:38] Moira Timms:  
-Yes, there have been myths that have come down to us through the Greek historians, you know Herodotus and Eudocy. Some of the Arabic sources that have been preserved, and they always spoke about a complex of tunnels and chambers beneath the Giza plateau, beneath the Sphinx and the pyramids, that would be that are, a repository of knowledge from previous civilizations, and we're thinking probably Atlantis. Okay, knowledge of their technology, their arts, their sciences, things like that.
+Yes, there have been myths that have come down to us through the Greek historians, you know Herodotus and Edgar Cayce. Some of the Arabic sources that have been preserved, and they always spoke about a complex of tunnels and chambers beneath the Giza plateau, beneath the Sphinx and the pyramids, that would be that are, a repository of knowledge from previous civilizations, and we're thinking probably Atlantis. Okay, knowledge of their technology, their arts, their sciences, things like that.
 
 [00:48:13] Art Bell:  
 Moira, I wonder if they, you know, I'm one who believes that this may be discovered also. And if it were to be discovered, do you think the discovery would be made public?

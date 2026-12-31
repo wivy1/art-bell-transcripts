@@ -149,7 +149,13 @@ Well, my wife does work for a local university here, and you know, we've been ta
 Have you ever thought of winding it all back up again?
 
 [00:07:14] Mel Waters:  
-Well, when I let up the first 1,500 yards of line, I reeled all of that back in, and I wanted to know if I hit water down there because I thought that's a lot of feet.
+Well, when I let out the first 1,500 yards of line, I reeled all of that back in.
+
+[00:07:23] Art Bell:  
+Yeah.
+
+[00:07:23] Mel Waters:  
+And I wanted to know if I hit water down there because I thought that's a lot of feet.
 
 [00:07:31] Art Bell:  
 You bet.
@@ -2149,22 +2155,34 @@ I would come back with a gun.
 Well,
 
 [01:17:14] Caller 14 (Philip):  
-And they hauling a bunch of
+And they haul in a bunch of trailers.
 
 [01:17:16] Art Bell:  
-Then you know what you'd be a dead martyr. You take a gun up to a military.
+Then you know what you'd be? You'd be a dead martyr. You take a gun up to a military checkpoint.
 
 [01:17:20] Caller 14 (Philip):  
-No, I've had the press with me, and I mean I would not go at this alone.
+No, I'd have the press with me, and I mean I would not go at this alone.
 
 [01:17:24] Art Bell:  
 Oh, I see.
 
 [01:17:24] Caller 14 (Philip):  
-You know, but they're not going to drag in a bunch of military trailers to examine a drug lab. Well, you know that's just not.
+You know, but they're not going to drag in a bunch of military trailers to examine a drug lab.
+
+[01:17:34] Art Bell:  
+Well, I-
+
+[01:17:34] Caller 14 (Philip):  
+You know, that's just not-
 
 [01:17:35] Art Bell:  
-I agree. Logical. I agree with you. I agree with you. So they're obviously after the secret of the hole. West of the Rockies, you're on the air with Mel. Hello.
+I agree.
+
+[01:17:36] Caller 14 (Philip):  
+Logical.
+
+[01:17:37] Art Bell:  
+I agree with you. I agree with you. So they're obviously after the secret of the hole. West of the Rockies, you're on the air with Mel. Hello.
 
 [01:17:44] Caller 15 (Stan):  
 Hi, this is Stan from San Diego.
@@ -3024,10 +3042,10 @@ All right, take care. That's Mel and the story of Mel's Hole, and that's the lat
 One of the greatest stories ever told was told on this program. How long ago was it? God, you know, I don't even remember now. About a hole in the ground that had no end, or no end that anybody could find. It was a damnedest story you ever heard in your whole life. Anybody remember Mel's Hole? Well, guess who I've got on the line? I think Mel. Mel, is it you?
 
 [01:55:39] Mel Waters:  
-It is him.
+It is him. It is I.
 
 [01:55:40] Art Bell:  
-Is I can't believe it, Mel.
+Mel, I can't believe it, Mel!
 
 [01:55:42] Mel Waters:  
 Yes, indeed.
@@ -4041,7 +4059,13 @@ Holy smokes! I know they can do this kind of thing, but I mean,
 Yeah,
 
 [02:35:24] Art Bell:  
-It tells you how important this hole yeah must be.
+It tells you how important this hole-
+
+[02:35:27] Mel Waters:  
+Yeah.
+
+[02:35:27] Art Bell:  
+Must be.
 
 [02:35:28] Mel Waters:  
 They were basically willing to give me $3 million a year for the use of the property, and you know basically nondisclosure on certain aspects, and you know I can only disclose as much as I can disclose, and there's a lot of things I don't know.
@@ -4167,13 +4191,19 @@ Right.
 And so you know, we moved him down there and all of that, and we got him down here. And then I was going to basically, we had to return the truck back to the Tacoma area. So we got him all settled here. I got up to Tacoma, returned the truck, and I was going to take the bus down to Olympia. Just take the transit. There's a bus that runs from Tacoma to Olympia. So I get on the bus and went down there. And I got on the bus, and there was an altercation on the bus. There was fighting. There was commotion going on. Anyway, we pulled into the, and some of you listeners might actually remember this, but we, if they were on the bus or they might have heard of it, but we pulled into the 512 Park and Ride, and some apparent transit people got on the bus, and they wanted to ask questions about what happened on the bus, and you know, I got off the bus, and I said I'd talk to these guys here, but I have to get back. I have to get back to Olympia here because they're going to do all of this here, and so they said that's no problem. We're gonna, you know, we'll, you know, we've got the transit bus here. We'll just take you back to Olympia. I says okay, and that's the last thing I remember.
 
 [02:40:00] Art Bell:  
-The last thing you remember about what do you mean?
+The last thing you remember?
+
+[02:40:02] Mel Waters:  
+About-
+
+[02:40:07] Art Bell:  
+What do you mean?
 
 [02:40:07] Mel Waters:  
 Was it about 12 days later? I found myself in San Francisco.
 
 [02:40:13] Art Bell:  
-Somebody hit you? Did what did you give you?
+Somebody hit you or did what to you? Gave you a-
 
 [02:40:15] Mel Waters:  
 I have no idea. At that point, I found myself in San Francisco, in a pretty rough part of town, in an alley. These bums were basically trying to wake me up.

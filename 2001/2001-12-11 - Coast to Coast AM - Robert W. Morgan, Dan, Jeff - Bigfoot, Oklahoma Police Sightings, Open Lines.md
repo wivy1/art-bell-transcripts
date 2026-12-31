@@ -209,7 +209,7 @@ Hey, Art. This is Michael from Bakersfield.
 Hello, Michael.
 
 [00:33:43] Caller 4 (Michael):  
-I noticed you had about two years ago. You had a guest on named Reverend Andre Flessinger from the Church of Satan in San Francisco.
+I noticed you had about two years ago. You had a guest on named Reverend André Schlesinger from the Church of Satan in San Francisco.
 
 [00:33:51] Art Bell:  
 I remember, yes.

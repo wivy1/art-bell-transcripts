@@ -527,7 +527,7 @@ Because they were getting millions of dollars for hot fusion research, and you k
 God, everything's money, right?
 
 [00:30:05] Wayne Green:  
-With the medical industry, another wonderful book I just got recently called "Innocent Casualties: The FDA's War Against Humanity," and marvelous book. I'm not only about three quarters done with that, but any rate, the FDA supporting the AMA and the NIH and all of the other letters makes sure that any inexpensive cure for an expensive illness is buried. And this is a group of people that came up with a nutritional product, not a drug, a nutritional product. It was curing AIDS.
+With the medical industry, another wonderful book I just got recently called "Innocent Casualties: The FDA's War Against Humanity," and marvelous book. I'm not- I'm only about three quarters done with that, but any rate, the FDA supporting the AMA and the NIH and all of the other letters makes sure that any inexpensive cure for an expensive illness is buried. And this is a group of people that came up with a nutritional product, not a drug, a nutritional product. It was curing AIDS.
 
 [00:30:50] Art Bell:  
 Curing AIDS?
@@ -3638,7 +3638,7 @@ Okay, sure, sure. The I understand what you're saying. Absolutely, it's like the
 But I'm not talking mercury. I'm talking the microbes that live in the catacomb structure of the root canal tooth, which is now dead, and hot and wet, and provides a wonderful climate for that.
 
 [02:48:07] Caller 10:  
-Well, absolutely. A lot of the diseases, like the tic douloureux and whatnot, where there's par paralization of the face, the nervous system is caused by the infection in the tooth.
+Well, absolutely. A lot of the diseases, like the tic douloureux and whatnot, where there's paralyzation of the face, the nervous system is caused by the infection in the tooth.
 
 [02:48:17] Wayne Green:  
 Right.

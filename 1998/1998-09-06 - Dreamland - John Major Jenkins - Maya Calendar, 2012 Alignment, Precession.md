@@ -644,10 +644,16 @@ I agree with you. I was about to pin him down on that. And a lot of people who t
 I guess my question, based on some of the things I've read, I don't know if your guest has had a chance to read any of William Sullivan's work with The Secret of the Incas, a fairly recent book. And the great pains they went to try to simulate the galactic star formations when they would take their children out to sacrifice them on the winter solstice. They out the precise same moment, no matter how many miles it took to match those points to the various spots. And again, the Aztecs, of course, they carried it to an extreme with sacrificing people to satisfy the sun, so that the sun would leave them alone. And I don't know what kind of insight you had to offer on that. And then maybe one other thing as to what correlation some of the creation myths of the Mayans might have with the Hopi creation.
 
 [01:01:44] Art Bell:  
-Boy, that's an awful lot to ask. So let's stay on the line. And your first question again had to do with the
+Boy, that's an awful lot to ask. So let's-
 
-[01:01:57] Caller 2:  
-Inca secrets that they that William Sullivan brought up to where they went to such great pains to take their children to sites that matched. They finally concluded galactic situations where the stars were certain alignments and sacrificed them so that wouldn't happen again because they feared that the Earth would turn over.
+[01:01:47] Caller 2:  
+Sorry, yeah.
+
+[01:01:48] Art Bell:  
+Stay on the line. And your first question again?
+
+[01:01:51] Caller 2:  
+Had to do with the Inca, the secrets that they- that William Sullivan brought up to where they went to such great pains to take their children to sites that matched. They finally concluded galactic situations where the stars were certain alignments and sacrificed them so that wouldn't happen again because they feared that the Earth would turn over.
 
 [01:02:15] Art Bell:  
 All right, hold on. I'm going to put you on hold because we're near the top of the hour. Are you aware of that, John?

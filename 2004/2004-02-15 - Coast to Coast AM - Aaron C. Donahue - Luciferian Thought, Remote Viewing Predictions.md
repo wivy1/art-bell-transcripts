@@ -869,7 +869,13 @@ It means societal collapse.
 I could not agree more. If there is going to be a war to end them all,
 
 [00:59:28] Aaron C. Donahue:  
-The over natural resources will be over oil. The reason why we're looking for these weapons of mass deception in the Middle East, it's about energy crisis.
+Be over natural resources, and it'll be over oil.
+
+[00:59:31] Art Bell:  
+Yes.
+
+[00:59:31] Aaron C. Donahue:  
+The reason why we're looking for these weapons of mass deception in the Middle East, it's about energy crisis.
 
 [00:59:36] Art Bell:  
 Yes,

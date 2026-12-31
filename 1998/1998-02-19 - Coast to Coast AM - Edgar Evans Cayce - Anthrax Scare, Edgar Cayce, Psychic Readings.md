@@ -92,13 +92,13 @@ He cured himself. That's right. That was the first so-called reading. I think th
 Well, what he did sounds like diagnosis and treatment.
 
 [00:09:27] Edgar Evans Cayce:  
-Well, that's true. He that was his main the main focus of his reading were the physical readings. He gave over 14,000 of these readings in his lifetime, and about 60% of them were diagnosis of other individuals' physical condition. He didn't actually treat the condition himself, as he did for himself there, but he
+Well, that's true. He that was his main the main focus of his reading were the physical readings. He gave over 14,000 of these readings in his lifetime, and about 60% of them were diagnosis of other individuals' physical condition. He didn't actually treat the condition himself, as he did for himself there, but-
 
 [00:09:47] Art Bell:  
-Did diagnosis.
+He did diagnosis.
 
 [00:09:48] Edgar Evans Cayce:  
-He did diagnosis.
+He did diagnosis, and he sugges-
 
 [00:09:49] Art Bell:  
 14,000 of them, Edgar.

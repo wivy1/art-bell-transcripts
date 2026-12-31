@@ -1661,7 +1661,13 @@ When I first-
 I wish it hadn't.
 
 [02:16:24] Robert Raith:  
-When I first talked to Jonathan and we started and he started to relate the event to me, one of the hardest points, and it took a long time to get through, and extremely emotional, was the loss of the dog. Is that the dog to him was family.
+When I first talked to Jonathan and we started and he started to relate the event to me, one of the hardest points, and it took a long time to get through, and extremely emotional, was the loss of the dog.
+
+[02:16:39] Art Bell:  
+That-
+
+[02:16:39] Robert Raith:  
+Because the dog to him was family.
 
 [02:16:41] Art Bell:  
 No, all believe me, I understand. Here's somebody asking, Doctor, when your home was ransacked, when people were trying to run you off the road, at any point did you call the police? Did you file any reports?
@@ -2219,13 +2225,13 @@ Yes. There again, there is a huge section about that in the book, and it's very 
 Your watch had stopped.
 
 [02:47:57] Jonathan Reed:  
-Yeah.
+Yes.
 
 [02:47:58] Art Bell:  
 Do you know-
 
 [02:47:58] Jonathan Reed:  
-It stopped at 2:55.
+My watch stopped at 2:55.
 
 [02:48:00] Caller 19 (Phil):  
 Did you delve into any hypnosis yet, or lie detector test?
@@ -2249,7 +2255,7 @@ You have?
 Goodness.
 
 [02:48:11] Jonathan Reed:  
-I have.
+Yes, I have.
 
 [02:48:12] Art Bell:  
 And those results will be published, I presume, with the book.
@@ -2722,16 +2728,22 @@ Yeah.
 Oh.
 
 [03:28:10] Caller 24:  
-Oh yeah, because I mean, when you said that, I thought, how could you just walk away from that situation and sit on it? I would have to tell somebody if it were me.
+Oh yeah, because I mean, when you said that, I thought, how could you just walk away from that situation and sit on it? I would have to tell somebody if it were me, you know?
 
-[03:28:18] Jonathan Reed:  
-Believe me, I didn't walk away and just sit on it. I did everything I could.
+[03:28:17] Jonathan Reed:  
+Well, believe me, I didn't walk away and just sit on it. I did everything I could.
 
 [03:28:23] Caller 24:  
 Oh no, no, I'm talking about the girlfriend.
 
 [03:28:25] Jonathan Reed:  
-Right, right, but I mean, with her, I was. This was a long-term relationship. In fact, we had been very seriously talking about being married, but this was kind of like the last straw, and she didn't want to have anything to do with it. She was afraid of what was going on because I did keep in contact with her during this 10-day period, and you know she was being followed, her family was being followed. It was a nightmare.
+Right, right.
+
+[03:28:26] Caller 24:  
+Right.
+
+[03:28:26] Jonathan Reed:  
+But I mean, with her, I was. This was a long-term relationship. In fact, we had been very seriously talking about being married, but this was kind of like the last straw, and she didn't want to have anything to do with it. She was afraid of what was going on because I did keep in contact with her during this 10-day period, and you know she was being followed, her family was being followed. It was a nightmare.
 
 [03:28:57] Caller 24:  
 Oh, how scary! Well, okay. Well, I was just curious. So you are still in contact with her?
@@ -2776,7 +2788,7 @@ Okay, and is he just your friend? I mean-
 He's a freelance writer.
 
 [03:30:08] Caller 25 (John):  
-Okay. Okay. And then, so, because I just maybe I missed some of this, so, but you guys both witnessed the creature here?
+Okay. Okay. And then, so, Art, because I just maybe I missed some of this, so, but you guys both witnessed the creature here?
 
 [03:30:19] Jonathan Reed:  
 No, just myself.
@@ -3217,9 +3229,9 @@ Hi, this is Alan. I'm in Pennsylvania.
 Yes, sir.
 
 [03:56:10] Caller 31 (Alan):  
-I was wondering if you got any pictures of the vans or any of the vehicles that might have been-
+I was wondering if he got any pictures of the vans or any of the vehicles that might have been following him.
 
-[03:56:14] Art Bell:  
+[03:56:15] Art Bell:  
 Ah, that's a very good question, Doctor.
 
 [03:56:18] Jonathan Reed:  

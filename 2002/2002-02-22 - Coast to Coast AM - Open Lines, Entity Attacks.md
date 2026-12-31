@@ -2845,13 +2845,13 @@ Makes sense that everybody comes to the same conclusion.
 Sure.
 
 [02:07:58] Caller 26:  
-I'll tell you probably the most interesting one I had was a double in one night. It was shortly after Desert Storm. I was in the army, and I was doing paramilitary operations. We were part of a actually a military experiment, which I don't know a whole lot about. I was more or less a schlumpy.
+I'll tell you probably the most interesting one I had was a double in one night. It was shortly after Desert Storm. I was in the army, and I was doing paramilitary operations. We were part of a actually a military experiment, which I don't know a whole lot about. I was more or less a schleppy.
 
 [02:08:16] Art Bell:  
 Really?
 
 [02:08:17] Caller 26:  
-Yeah.
+In it, yeah.
 
 [02:08:18] Art Bell:  
 What sort of experiment?
@@ -3264,10 +3264,10 @@ Its action.
 Yes. Yes. It had this, like I said, it was a mesmerizing, extremely powerful, hypnotic kind of a being, and it not only did it have outrageous sexual encounters with me for hours over the CB, but it was on open line. The key was down, and it was not it was the darkest thing. I've always lived, you know, in on the light side and the sunny side, and I've never delved into the occult. And I thought I was immune from the stuff because I just figured if anything evil came around me, I'd say, "Hey, get thee behind me," because I'm busy and I don't have any time for you. Let me tell you, if you think you're safe, you might not be safe.
 
 [02:26:18] Art Bell:  
-You might not be.
+You might not be. You-
 
 [02:26:19] Caller 28:  
-Devil is extremely powerful.
+Evil is extremely powerful.
 
 [02:26:23] Art Bell:  
 You've never been back, I take it.

@@ -1741,7 +1741,7 @@ Yes, because we don't have to worry about the any. It's set. It's locked in ston
 Did you look at the assassination of President Kennedy?
 
 [02:32:56] Edward A. Dames:  
-Absolutely, Mel Riley and I did that together and the JFK was shot through the. Although he was hit by a high caliber round, he was also shot through the Adam's apple by a flashe that was fired from a device in the dashboard of the car, which means that it was a conspiracy, which very, very greatly upset me at the time because I didn't believe there was a conspiracy. So again, he was shot through the Adam's apple with a flashe that went straight through, and that was fired from the inside of his car from a device in the dashboard.
+Absolutely, Mel Riley and I did that together and the JFK was shot through the. Although he was hit by a high caliber round, he was also shot through the Adam's apple by a flechette that was fired from a device in the dashboard of the car, which means that it was a conspiracy, which very, very greatly upset me at the time because I didn't believe there was a conspiracy. So again, he was shot through the Adam's apple with a flechette that went straight through, and that was fired from the inside of his car from a device in the dashboard.
 
 [02:33:33] Art Bell:  
 Rick in Nashville, Tennessee, you're on with Major Ed Dames.

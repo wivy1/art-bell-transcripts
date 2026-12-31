@@ -32,10 +32,16 @@ I think I was possessed by either the devil or one of his minions.
 Do you? Why do you think the devil or one of his minions would pick on you?
 
 [00:09:38] Caller 1 (Joseph):  
-I think it's because my mom also was picked on by one of the devil devils and she ended up doing sit-ups in bed. actually, with one of her axes, and also, since she also named her dog Lucifer and stuff, and
+I think it's because my mom also was picked on by one of the devils, and-
+
+[00:09:46] Art Bell:  
+Oh.
+
+[00:09:46] Caller 1 (Joseph):  
+She ended up doing sit-ups in bed, actually, with one of her axes, and also, since she also named her dog Lucifer and stuff, and since I'm-
 
 [00:09:59] Art Bell:  
-She named her dog. She named your dog Lucifer.
+She named her dog- She named your dog Lucifer?
 
 [00:10:03] Caller 1 (Joseph):  
 No, she named her old dog Lucifer, and since I that I'm one of her children, I think that the devil wanted to pick on me too.
@@ -668,7 +674,7 @@ It is so hard to go and listen to Coast to Coast. Like there, it's very hard to 
 Yes.
 
 [00:34:31] Caller 8 (Max):  
-It's like
+It's like when-
 
 [00:34:31] Art Bell:  
 Even though we do have a string of them, pretty much from the east to the west coast of Canada, you're a very spread out country. You're like we are.

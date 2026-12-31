@@ -1592,10 +1592,16 @@ Well, you got another one today. You might spend the loot, but it is worth every
 There you go. All right, all right, all right. Red Elk, back, back. If you don't mind, to the inner earth. It's something people are really interested in. I have a question for you. If Red Elk, if I have an opportunity to go to Mel's Hole, to go to this second hole here in my described by Mel. Should I go, or would it be dangerous?
 
 [02:42:08] Red Elk:  
-Well, sir, it's only dangerous when the military owns it, and it's only dangerous if you happen to fall into it.
+Well, sir, it's only dangerous when the military owns it.
+
+[02:42:14] Art Bell:  
+That was a good point.
+
+[02:42:14] Red Elk:  
+And it's only dangerous if you happen to fall into it.
 
 [02:42:17] Art Bell:  
-Well, short of all of that, short of I guess Mothert doesn't have this one yet. That's what I've heard.
+Well, yeah, but short of all of that, short of- I guess the military doesn't have this one yet. That's what I've heard, right?
 
 [02:42:24] Red Elk:  
 Give him time. Give him time.

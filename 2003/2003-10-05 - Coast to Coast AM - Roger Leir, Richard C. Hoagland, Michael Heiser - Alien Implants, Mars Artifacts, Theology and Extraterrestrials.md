@@ -2129,10 +2129,10 @@ How can you be both?
 It's real simple.
 
 [01:54:33] Art Bell:  
-Either man and the no,
+Either man and the-
 
 [01:54:35] Michael Heiser:  
-There's a prior creation in Genesis 1:1. I can justify that grammatically. After which there was a recreation in literal 24-hour days. I think I don't. I'm amazed that the people, especially grammarians, people who do Hebrew, just haven't seen.
+No, there's a prior creation in Genesis 1:1. I can justify that grammatically. After which there was a recreation in literal 24-hour days. I think I don't. I'm amazed that the people, especially grammarians, people who do Hebrew, just haven't seen.
 
 [01:54:50] Art Bell:  
 Boy, talk about having your cake and eating it too.
@@ -2213,16 +2213,34 @@ I would say very little.
 Damn right, very little. And so, what would be changing?
 
 [01:57:09] Michael Heiser:  
-I think you're overestimating the percentage of the Christian world that is fundamentalist. I mean,
+I think you're overestimating-
+
+[01:57:11] Art Bell:  
+Uh-huh.
+
+[01:57:12] Michael Heiser:  
+The percentage of the Christian world that is fundamentalist. I mean, I-
+
+[01:57:14] Art Bell:  
+Ah, I think you're under-
+
+[01:57:15] Michael Heiser:  
+I live-
 
 [01:57:15] Art Bell:  
-I live. You're underestimating them.
+You're underestimating them.
 
 [01:57:17] Michael Heiser:  
-No, I live in this world, and even within even within Christianity, fundamentalism. I mean, if it's defined historically, is a very small percentage of the evangelical, the believing Christian world.
+No, I live in this world, and even within-
+
+[01:57:18] Art Bell:  
+You do.
+
+[01:57:19] Michael Heiser:  
+Even within Christianity, fundamentalism. I mean, if it's defined historically, is a very small percentage of the evangelical, the believing Christian world.
 
 [01:57:32] Art Bell:  
-But I sure like to write email.
+But they sure like to write email.
 
 [01:57:34] Richard C. Hoagland:  
 See, to me, this is the fun and important part of this. We're all basically speaking, kind of theoretically. I Art has one database, which is the email that he gets, but most people, Art, you will agree, who write email, particularly nasty, negative email, are predisposed against what they're writing about. You get far less positive, supportive email than you get, you know, hoots and catcalls if they think you've done something wrong. I was on CBN. I have been asked on Christian radio many times. The response I got, my database is that the people who are interested, who show up, are very curious and very open and are willing to see where this leads.

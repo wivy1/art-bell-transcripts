@@ -1764,13 +1764,13 @@ Under pressure. This is.
 You must have, yeah. You must have followed up and said what pressure?
 
 [01:39:22] William Thomas:  
-Obviously, I did. Now, Mister Fitrakis, to my knowledge, Art, is the only reporter who has been able to interview Mister Kucinich on this matter, and the pressure was not specified. What was made clear is, and we must make this clear tonight, is that all bills before Congress routinely go through committee, all bills. They pass through a series of committees, and they are routinely altered and handled until they are made palatable to Congress people in hopes of passage.
+Obviously, I did. Now, Mister Fitrakis, to my knowledge, Art, is the only reporter who has been able to interview Mister Kucinich on this matter, and the pressure was not specified. What was made clear is, and we must make this clear tonight, is that all bills before Congress routinely go through committee, all bills. They pass through a series of committees, and they are routinely altered and handled until they are made palatable to Congress people in hopes of passage. And of course-
 
 [01:39:58] Art Bell:  
-I'm very well aware of that.
+I'm very well aware of that, yes.
 
 [01:39:59] William Thomas:  
-Yes, of course, Mister Kucinich has an uphill battle trying to pass a bill outlining space weapons, given the money being thrown at this project. What I was startled to learn, Art, was that Dennis Kucinich, the congressman, heads the oversight committee of the Armed Services. This man looks over his term now. His words: the X-Files projects of the U.S. military, including chemtrails.
+Of course, Mister Kucinich has an uphill battle trying to pass a bill outlawing space weapons, given the money being thrown at this project. What I was startled to learn, Art, was that Dennis Kucinich, the congressman, heads the oversight committee of the Armed Services. This man looks over his term now. His words: the X-Files projects of the U.S. military, including chemtrails.
 
 [01:40:28] Art Bell:  
 Well, you've got to imagine a person in such a position would just not lightly insert the word "chemtrails" in the bill. I mean, in the very first place, it would not lightly be done by somebody in his position, right?

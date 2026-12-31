@@ -1188,7 +1188,7 @@ Now, how is it manifested through those priests, bishops, cardinals, monsignors 
 You must have authority from them. They must authorize you, otherwise you haven't got the power and when you try to exorcise, you'll be caught.
 
 [01:51:50] Caller 4 (Michael):  
-But if they do, but I mean, I've just been here and listened to you pen on them for two hours, which I believe the church does need an enema, so to speak. Even when it comes down to when I go to Catholic church in the morning masses of watching the fathers delegate the responsibility of giving out the Eucharist to other people to sick people when they're punting that off, it makes me wonder, you know, just how serious are they taking certain responsibilities?
+But if they do, but I mean, I've just been here and listened to you pen on them for two hours, which I believe the church does need an enema, so to speak. Even when it comes down to when I go to Catholic church in the morning masses of watching the fathers delegate the responsibility of giving out the Eucharist to other people to sick people when they're pawning that off, it makes me wonder, you know, just how serious are they taking certain responsibilities?
 
 [01:52:14] Malachi Martin:  
 Well, Michael, you now you've put your finger on a very sore spot. The difficulty is, first of all, we're not sure at all that the Novus Ordo, the new form of the mass, is valid. And even if it were valid, there are certain laws that the priests and bishops are breaking now, as regards the distribution of the sacrament. Yeah, it's a very complex question, and you can't trust their judgment. It's very hard to give you a hard and fast rule for single instances, but you've got to be very careful.

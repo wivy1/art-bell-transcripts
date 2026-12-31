@@ -3119,7 +3119,7 @@ I need a man with guns up here.
 You do.
 
 [01:42:41] Unknown Speaker 23 (recording):  
-I do. I'm in the same room. I don't know what's going on, but this ****** is chasing a deer, you know what I'm saying? And this ****** is chasing a deer into my car. Now I'm going to pick the deer up and put him in the back seat. I'm going to tell you to get him sick, you know what I'm saying? That ****** is tearing my car apart.
+I do. I'm in the same room. I don't know what's going on, but this ****** is chasing a deer, you know what I'm saying? And this ****** is chasing a deer into my car. Now I'm going to pick the deer up and put him in the back seat. I'm going to tell you to get him sick, you know what I'm saying? That ****** is tearing my ****** car apart there.
 
 [01:43:01] 911 Call (recording):  
 You know what I'm saying?
@@ -3149,10 +3149,10 @@ Whereabouts?
 I'll tell you where the fog is. They said there was fog over here. Fog. You know them cars? Fog. By the Mobil station. Mobil. I was in the gas station. A dog came back and chained me in the downed telephone booth.
 
 [01:43:45] Unknown Speaker 24 (recording):  
-You're saying it's not a smoker station?
+You sure it's not a Sunoco station?
 
 [01:43:47] Unknown Speaker 23 (recording):  
-Let me see. I mean, yeah, that one is the open station. This a**hole kicked my back with me. I didn't take him with me there to get him sick, you understand?
+Let me see. I mean, yeah, that one is the Sunoco station. This a**hole kicked my back window- I didn't take him with me there to get him sick, you understand?
 
 [01:44:09] 911 Call (recording):  
 I'll send somebody with a gun to shoot you down. Okay. Okay, we'll send a car over. Big red Cadillac. He crashed into the back window now. There. Okay. Boston Basin, get my motor. See. Okay. Okay. You have.

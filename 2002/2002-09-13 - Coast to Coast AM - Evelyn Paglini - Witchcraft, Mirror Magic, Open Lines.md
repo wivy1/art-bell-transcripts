@@ -986,10 +986,10 @@ I can imagine getting out of a shower, looking in the mirror, and seeing a messa
 Could be.
 
 [01:14:11] Art Bell:  
-And I know who to be coming from too.
+And I know who it'd be coming from too.
 
 [01:14:15] Evelyn Paglini:  
-But the only 15% is here in the physical. 85% is in the astral. But what the 15% that you can use right here is just tremendous. Health and well-being and happiness can be enhanced by using the mirror and the mirror of the mind in order to work on rebuilding, revitalizing, rejuvenating the body.
+But see, only 15% is here in the physical. 85% is in the astral. But what the 15% that you can use right here is just tremendous. Health and well-being and happiness can be enhanced by using the mirror and the mirror of the mind in order to work on rebuilding, revitalizing, rejuvenating the body.
 
 [01:14:44] Art Bell:  
 That seems a moral goal.
@@ -1340,7 +1340,19 @@ There's people out there willing to blow up themselves to kill others to pay the
 Yes, and anybody that gets into magic is going to be tested. And there are those people who are willing to take the power and use it negatively. But what I'm trying to do is level the playing field. Give enough knowledge and power into the people so that they can at least learn how to put up a shield of protection. Understand that there is energies and forces out there that can come through portals. So here's how you change that. Here's how you protect yourself. Here's how you can remove an evil or a negativity. How you can repel it. Put up a block.
 
 [01:35:51] Art Bell:  
-I'm curious. I'm curious about something, Evelyn. I mean, in all, I'm curious about something. In all the years that you've been in this world that you're in, that I know that you're in. How many times have you had to go to the negative side and fight a battle?
+I'm cur-
+
+[01:35:51] Evelyn Paglini:  
+Send it back.
+
+[01:35:52] Art Bell:  
+I'm curious about something, Evelyn.
+
+[01:35:54] Evelyn Paglini:  
+Pardon me?
+
+[01:35:54] Art Bell:  
+In all- I'm curious about something. In all the years that you've been in this world that you're in, that I know that you're in. How many times have you had to go to the negative side and fight a battle?
 
 [01:36:11] Evelyn Paglini:  
 I'm a spiritual warrior, and that's what I do. When I discuss worker mirrors, I am giving you insight into secrets that have been used for thousands of years. I go into the interdimensions. I go into the astral plane. I bring in the elementals, and I use force against force.
@@ -1367,16 +1379,34 @@ It is the real truth. It always has been. There have always been secret societie
 Well, there's an interesting one. All these secret societies that exist, do many of them, Evelyn, ultimately have some part of the puzzle, some ritual that they've discovered that the societies formed around that really does work and is known to those at the top, the very top of those societies. That it's a glue that holds them together.
 
 [01:37:37] Evelyn Paglini:  
-It is the glue that holds them together because it is ancient, proven mysteries. It is forces and techniques, beings and entities that you can call upon, and that you can use and manipulate. I always said that the goal, that the nectar of the gods is blood. The metal of the gods, blood.
+It is the glue that holds them together because it is ancient, proven mysteries. It is forces and techniques, beings and entities that you can call upon, and that you can use and manipulate. I always said that the goal, that the nectar of the gods is blood.
+
+[01:37:57] Art Bell:  
+Blood.
+
+[01:37:57] Evelyn Paglini:  
+The metal of the gods is gold.
 
 [01:37:58] Art Bell:  
-You know, I've always known, Evelyn, that you knew so much more than you've said on the radio during all the interviews that we've done. We've sort of taken steps into these areas and then sort of withdrawn from it. And you know, it's kind of like you're giving us a little piece at a time. But my general overall impression is that you're into some pretty rough stuff from a witch's point of view.
+Blood. You know, I've always known, Evelyn, that you knew so much more than you've said on the radio during all the interviews that we've done. We've sort of taken steps into these areas and then sort of withdrawn from it. And you know, it's kind of like you're giving us a little piece at a time. But my general overall impression is that you're into some pretty rough stuff from a witch's point of view.
 
 [01:38:26] Evelyn Paglini:  
-Yes, I am, and you have gotten more out of me than anybody else has because I wanted to share this knowledge. I wanted to give the opportunity for people to, like I said, take it and own it themselves. But now this knowledge, knowledge owned.
+Yes, I am, and you have gotten more out of me than anybody else has because I wanted to share this knowledge. I wanted to give the opportunity for people to, like I said, take it and own it themselves.
+
+[01:38:40] Art Bell:  
+But, Evelyn, this knowledge-
+
+[01:38:41] Evelyn Paglini:  
+Knowledge gained is knowledge owned.
 
 [01:38:43] Art Bell:  
-Yeah, but this has been kept secret for so long. Why do you think it's appropriate now?
+Yeah, but this has been kept secret for so long. Why-
+
+[01:38:46] Evelyn Paglini:  
+Yes.
+
+[01:38:46] Art Bell:  
+Why do you think it's appropriate now?
 
 [01:38:50] Evelyn Paglini:  
 Because we are lifting our level of awareness. We have the veil being lifted. Our intuition, our psyche, is going into another vibration. We are now going into spirituality. We are going to achieve the oneness with nature and the elements, and there must be a balance there, because there are people out there that, for centuries, have been using this power and knowledge in order to control, to manipulate, to subjugate, and to kill other people. And now they're not going to have it as easy.
@@ -1832,7 +1862,13 @@ Are you also familiar with when it occurs in people spontaneously, they're not f
 It has been very rare that I have found that someone has actually spontaneously brought down Kundalini. It's very rare. Kundalini is known as the serpent fire, and most people who have drawn it down, unless they are an extremely masterful practitioner, will experience exactly what you are saying. They are destroyed from the inside out.
 
 [02:16:13] Caller 9:  
-Absolutely. Is there any-
+Absolutely.
+
+[02:16:13] Art Bell:  
+Mm.
+
+[02:16:14] Caller 9:  
+Is there any-
 
 [02:16:14] Evelyn Paglini:  
 That is as such. It is one of the most powerful elements that can be used and directed as the Kundalini force.
@@ -2081,13 +2117,19 @@ Why they call you Tuesday?
 After Tuesday Weld, my father slipped in and signed the birth certificate.
 
 [02:24:37] Art Bell:  
-Ah, dads are like that. Well, Tuesday's a good name, even if it's after Tuesday Weld.
+Ah, dads are like that. Well, Tuesday's a good name, even if it's after Tuesday Weld. She was-
 
 [02:24:41] Caller 12 (Tuesday):  
 Yes, it is,
 
 [02:24:42] Art Bell:  
-And I agree. She was very cute. All right. So.
+She was-
+
+[02:24:42] Caller 12 (Tuesday):  
+And I agree.
+
+[02:24:43] Art Bell:  
+She was very cute. All right. So.
 
 [02:24:45] Caller 12 (Tuesday):  
 Thank you. I have only wished that I was one of the persons who sought protection first. Before I've had, for the last four months, a what I would call a being without a body attacking me at night.
@@ -2351,10 +2393,16 @@ Okay, he told me he used to have dreams about demons, and just he told me he had
 Leukemia,
 
 [02:38:53] Caller 14:  
-Right? With cancer, I'm 24 now.
+Right. With cancer. I'm 24 now.
 
 [02:38:56] Art Bell:  
-So he told you now. I presume this was when you were breaking up or broken up or whatever at the downside of the relationship, obviously.
+So he told-
+
+[02:38:56] Caller 14:  
+And-
+
+[02:38:57] Art Bell:  
+He told you. Now, I presume this was when you were breaking up or broken up or whatever at the downside of the relationship, obviously.
 
 [02:39:04] Caller 14:  
 Well, yeah, it was. It was after our daughter was born. I had got sick.

@@ -1229,7 +1229,13 @@ And he told me. He said, "I was given-" He was given a questionnaire in which he
 Well, yeah, that's the entire philosophical scenario that turned this man around.
 
 [01:52:01] Caller 7:  
-Okay, but here's what he told me. He said, "I put down, I would disobey the commander if he told me to target innocent human beings instead of a military target." And he said, after I ruled this out, he said, "I thought, well, there goes my navy career."
+Okay, but here's what he told me. He said, "I put down, I would disobey the commander if he told me to target innocent human beings instead of a-
+
+[01:52:18] Art Bell:  
+Military.
+
+[01:52:18] Caller 7:  
+Military target." And he said, after I wrote this out, he said, "I thought, well, there goes my navy career."
 
 [01:52:26] Art Bell:  
 Well, he was right.

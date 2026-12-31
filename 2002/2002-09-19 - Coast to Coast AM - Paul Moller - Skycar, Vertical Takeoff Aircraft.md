@@ -1067,7 +1067,13 @@ No, I suppose it's just that great fear.
 I know. I know. I know. I know exactly. I mean, I've always been very, very careful about this, and gone out of my way not to. I've accepted money for unmanned versions of this for military and civilian applications, but I've never got a dollar for the Skycar or ever tried to get a dollar for the Skycar from the military. But you can always sell the hardware. That's very different. You know, build vehicles, sell them to the civilian market, and also make them available for people that want to buy them for the military.
 
 [01:45:02] Art Bell:  
-All right. Well, you know, yeah. Okay, fine. Let's discuss for that reason what the military application would be. I mean, what do you see our military using something like this for?
+All right. Well, you know, let's-
+
+[01:45:03] Paul Moller:  
+That's a little different.
+
+[01:45:04] Art Bell:  
+Yeah. Okay, fine. Let's discuss for that reason what the military application would be. I mean, what do you see our military using something like this for?
 
 [01:45:12] Paul Moller:  
 Well, you know, the military, interesting enough, and I'll speak specifically about the army right now, has this vision that in the future what they would like to do is break gravity. They have a term called breaking gravity. They want to see an airborne army, and I don't mean by that necessarily so much of the fighting component, but say the medevac component, the logistics component, where they can bring a payload about 4 by 4 by 5 foot payload to the front lines when it's needed in an emergency, and the Skycar is that vehicle. In fact, they've even given it a name within the military called a LAMV, L-A-M-V, standing for Light Airborne Multi-Purpose Vehicle. It's very promising for them.

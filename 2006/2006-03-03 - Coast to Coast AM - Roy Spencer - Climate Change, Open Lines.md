@@ -1165,7 +1165,19 @@ I agree,
 But that's still not what I'm talking about. I'm talking about a much larger climate type event, some big change in the world. I just can feel it.
 
 [01:32:39] Caller 5 (Laurie):  
-Yeah, like it's going to be drastic, and I don't think we're going to be able to handle it unless the powers that be get a grip on what they're doing. And I do believe that carbon monoxide. Sorry, but I believe it. All the stuff we're making, are Is ruining our oceans, our water, the atmosphere, and then to go to your aliens, I do believe we've been visited for probably eons.
+Yeah, like it's going to be drastic, and I don't think we're going to be able to handle it unless the powers that be get a grip on what they're doing. And I do believe that carbon monoxide. Sorry, but I believe it. All the stuff we're-
+
+[01:32:57] Art Bell:  
+Dioxide.
+
+[01:32:57] Caller 5 (Laurie):  
+We're making,
+
+[01:32:58] Art Bell:  
+Mm-hmm.
+
+[01:32:59] Caller 5 (Laurie):  
+Are- is ruining our oceans, our water, the atmosphere, and then to go to your aliens, I do believe we've been visited for probably eons.
 
 [01:33:15] Art Bell:  
 I wonder how they...

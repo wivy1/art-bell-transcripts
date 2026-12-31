@@ -661,12 +661,18 @@ The thing that struck strikes me about Bean is that Bean was a visual guy. Alan 
 Well, this makes it all the more difficult.
 
 [00:56:28] Richard C. Hoagland:  
-Listen to this. He was asked in an interview. Art, if this was simple, anybody would be doing it. There's a profound mystery here. We got to get to the bottom of the mystery. All right. When Alan Bean was asked by Newsweek in nineteen what two years ago? When was the 25th anniversary of Apollo 11? All right, the 25th anniversary was 1995. Five.
+Listen to this. He was asked in an interview. Art, if this was simple, anybody would be doing it. There's a profound mystery here. We got to get to the bottom of the mystery. All right. When Alan Bean was asked by Newsweek in nineteen what two years ago? When was the 25th anniversary of Apollo 11? All right, the 25th anniversary was 1995?
 
-[00:56:53] Art Bell:  
-Okay. Last year.
+[00:56:55] Art Bell:  
+Five.
 
-[00:56:55] Richard C. Hoagland:  
+[00:56:56] Richard C. Hoagland:  
+Okay.
+
+[00:56:56] Art Bell:  
+Last year.
+
+[00:56:57] Richard C. Hoagland:  
 Last year, when Newsweek did a special, you know, issue on Apollo and the space program.
 
 [00:57:01] Art Bell:  
@@ -3041,10 +3047,16 @@ Really?
 How are you doing tonight?
 
 [03:22:53] Art Bell:  
-I'm just fine. You know, I've actually I always thought of Missoula, Montana, as not real liberal. Actually, I thought of it as probably extremely conservative. Probably, probably a lot of farming in the area. No, no. The is, it's a college town and very liberal.
+I'm just fine, sir. And I- you know, I've actually I always thought of Missoula, Montana, as not real liberal. Actually, I thought of it as probably extremely conservative. Probably, probably a lot of farming in the area.
+
+[03:23:10] Caller 31 (Amson):  
+No, no. It's-
+
+[03:23:11] Art Bell:  
+Truth is, it's a college town and very liberal.
 
 [03:23:13] Caller 31 (Amson):  
-Yeah, it's the most liberal place in Montana. I've lived all over Montana, born and bred in Montana, and it is it's the most liberal place here. But it is still too conservative for me. I'm headed to Seattle, buying a sailboat. I'm going to stay there for a while. But I was calling just because. Oh, Elizabeth rocked tonight!
+Yeah. Yeah, it's the most liberal place in Montana. I've lived all over Montana, born and bred in Montana, and it is it's the most liberal place here. But it is still too conservative for me. I'm headed to Seattle, buying a sailboat. I'm going to stay there for a while. But I was calling just because. Oh, Elizabeth rocked tonight!
 
 [03:23:30] Art Bell:  
 I know.

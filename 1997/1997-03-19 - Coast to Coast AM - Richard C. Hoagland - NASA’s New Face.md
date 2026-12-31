@@ -2621,7 +2621,7 @@ And exactly, and someone has left us clues. Now, when you read Bauval and Hancoc
 Guardians,
 
 [02:49:07] Richard C. Hoagland:  
-Guardians, building because they have preserved a stash of information from before the catastrophe, and they then try to feed back at some level information at what they think is the appropriate time to help this process of resocializing a bunch of savages gone wild in the wake of an awful catastrophe that we can only imagine, and then you have to get to where would this group have started from?
+Guardians, building because they have preserved a stash of information from before the catastrophe, and they then try to feed back at some level information at what they think is the appropriate time to help this process of re-civilizing a bunch of savages gone wild in the wake of an awful catastrophe that we can only imagine, and then you have to get to where would this group have started from?
 
 [02:49:38] Art Bell:  
 The trouble with this whole model, to use your words, your word, is that if this incredible information existed, instead of guarding it through generations and guiding it, you would present it as the Holy Grail. Here it is. You want to avoid catastrophe on a world scale? We can do it. Here's the information. Why keep it secret? Why have a secret little handshake and a cabal to guard this for generations and try and gently move us towards some sort of resolution? Why not just?

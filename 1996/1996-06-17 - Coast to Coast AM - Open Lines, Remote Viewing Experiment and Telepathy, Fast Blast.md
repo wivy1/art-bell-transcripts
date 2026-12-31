@@ -522,7 +522,13 @@ How How do you know that doesn't might not mean that you're not perfect?
 I'm not.
 
 [00:36:17] Art Bell:  
-I mean, I could be perfect, and the areas of disagreement that we have could merely point toward your imperfection.
+I mean, I could be perfect, and the areas-
+
+[00:36:19] Caller 6 (Gale):  
+But you're not.
+
+[00:36:20] Art Bell:  
+Of disagreement that we have could merely point toward your imperfection.
 
 [00:36:24] Caller 6 (Gale):  
 I well, nobody on this earth is perfect, and you are just making this life on this earth tolerable.
@@ -3034,7 +3040,13 @@ If I loved her, I'd probably- I don't know. I don't know.
 I mean, would you issue a pardon?
 
 [02:01:41] Caller 39 (Dan):  
-Oh man, Art, don't ask me this. I mean, you know, he's such an illegitimate president. I mean, okay, I'll make it easy. I just cut her loose. How's that? That's the easiest answer.
+Oh man, Art, don't ask me this. I mean, you know, he's such an illegitimate president. I mean, okay, I'll make it easy. I just cut her loose. How's that?
+
+[02:01:53] Art Bell:  
+You cut her loose.
+
+[02:01:53] Caller 39 (Dan):  
+That's the easiest answer.
 
 [02:01:54] Art Bell:  
 All right, thank you very much. The way I picture it happening is, as I said, on the first day when the press goes to Bill Clinton, he will say, "I have 100% confidence in my wife, 100%. She will be vindicated." Then there will be more leaks, and there will be then the indictment will get close, and he still will say, "I have 100% confidence, but we are looking into the matter." And that's how you'll know when there's some little qualifier like that, some little qualifier, you'll know. And then there'll be this big White House conference where there'll be a divorce announced, or that Bill has filed from divorce and is disappointed in his wife. But see, he couldn't really do that, could he? Because if there's anybody, anybody who knows where every one of the skeletons are buried, in fact, has documentation of those buried skeletons, it would be Hillary. So there would have to be a pardon. Ooh, that'd be a rough one, wouldn't it? First time caller line, you're on the air.
@@ -3246,10 +3258,10 @@ The object?
 The object.
 
 [02:09:40] Caller 42 (Terry):  
-It's just the aurora borealis. They say it can be
+It's just the aurora borealis. They say it can be maybe-
 
-[02:09:42] Art Bell:  
-Maybe. No, no, no. The object. The remote viewing we're doing here.
+[02:09:43] Art Bell:  
+No, no, no. The object. The remote viewing we're doing here.
 
 [02:09:45] Caller 42 (Terry):  
 Oh. A beach ball.

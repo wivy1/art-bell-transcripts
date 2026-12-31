@@ -20,10 +20,16 @@ I've got it, and I appreciate the time because you've been an important guest. A
 So we generated a few calls for you.
 
 [00:03:08] The Amazing Kreskin:  
-You sure have calls from Ireland, from I will go on and on. Yes, yes. But I owe this. I owe this out of all integrity. First of all, since I'm going to, I made it. I'm going to announce nationally, and the Associated Press is going to attend on Monday, the day that this incident will happen. It will happen next week. I'm going to announce the approximate time of the day it will take place. All right. However, there's concern. There's concern with the police and everybody else of masses. I don't want to go in, but because documentary cues are coming in as well as press and everything else, I think what I have to do is this. We've thought this out. I'm going to just hold a meeting, not a show. No one is to come here. Please, folks, do not come here expecting a show. The Silverton here in Las Vegas is going to set aside a gigantic room. Those who want to attend the event as a group, because we don't want chaos on the desert. I've been on the desert at night. I have visions. Don't worry, look,
+You sure have. Calls from Ireland, from- I will go on and on.
 
-[00:04:14] Art Bell:  
-You don't worry about my listeners. They can handle this.
+[00:03:13] Art Bell:  
+Yes, yes.
+
+[00:03:13] The Amazing Kreskin:  
+But I owe this. I owe this out of all integrity. First of all, since I'm going to, I made it. I'm going to announce nationally, and the Associated Press is going to attend on Monday, the day that this incident will happen. It will happen next week. I'm going to announce the approximate time of the day it will take place. All right. However, there's concern. There's concern with the police and everybody else of masses. I don't want to go in, but because documentary cues are coming in as well as press and everything else, I think what I have to do is this. We've thought this out. I'm going to just hold a meeting, not a show. No one is to come here. Please, folks, do not come here expecting a show. The Silverton here in Las Vegas is going to set aside a gigantic room. Those who want to attend the event as a group, because we don't want chaos on the desert. I've been on the desert at night. I have visions, Art.
+
+[00:04:12] Art Bell:  
+Ah, that- don't worry. Look, you don't worry about my listeners. They can handle this.
 
 [00:04:16] The Amazing Kreskin:  
 No, no, but but at the same time, people can't be running about with press to interview them and understand, you know how, you know what has happened. So I'm going to have a meeting at 7:30 Monday here, and those who are really serious, I will explain to them exactly where we've picked the site where people can gather with relative safety. I mean, this is not these places are not lit. You're going to get to get.
@@ -129,10 +135,16 @@ Hi there.
 How are you doing?
 
 [00:19:45] Art Bell:  
-I'm doing. Get close to that phone and yell at us. You're not too loud, so you're going to.
+I'm doing. Get close to that phone and yell at us.
+
+[00:19:46] Caller 1:  
+How you doing, Art?
+
+[00:19:47] Art Bell:  
+You're not too loud, so you're going to-
 
 [00:19:48] Caller 1:  
-I'm not too loud.
+I'm not too loud. Okay.
 
 [00:19:49] Art Bell:  
 You're going to have to yell at us. So where are you?
@@ -1049,15 +1061,24 @@ Pakistanis would be mad as hell, but
 There might be some other people mad as hell too. Russia might be mad as hell.
 
 [01:15:30] Edward A. Dames:  
-Not necessarily because they would see their strategic pile of nuclear weapons as total rubble, and the Chinese, of course, they might go totally berserk because they think right now they're a big nuclear power. If we go and we prove that we can destroy everything sitting there on the pad, or just as it leaves the pad, or whatever, then we've got some other situations.
+Not necessarily.
+
+[01:15:31] Art Bell:  
+Because they would see their strategic pile of nuclear weapons as total rubble, and the Chinese, of course, they might go totally berserk because they think right now they're a big nuclear power. If we go and we prove that we can destroy everything sitting there on the pad, or just as it leaves the pad, or whatever, then we've got some other situations.
 
 [01:15:53] Edward A. Dames:  
-It's a big risk because if we these weapons like this, if they were if they exist, the kinds of weapons I'm talking about. Let's say Aurora can is let's say Aurora. Let's say Aurora.
+It's a big risk because if we these weapons like this, if they were if they exist, the kinds of weapons I'm talking about.
 
-[01:16:04] Art Bell:  
-That's good.
+[01:16:00] Art Bell:  
+Yeah.
 
-[01:16:06] Edward A. Dames:  
+[01:16:00] Edward A. Dames:  
+Let's say Aurora can- is- let's say Aurora.
+
+[01:16:03] Art Bell:  
+Let's say Aurora. That's good, yeah.
+
+[01:16:05] Edward A. Dames:  
 Okay. If they exist now, now we tip our hand. We show our hand.
 
 [01:16:09] Art Bell:  
@@ -1115,7 +1136,19 @@ Thank you.
 By the way, in the first hour, I don't know whether you've listened to the program, you know, over the last week or two or whatever, but I've had Kreskin on, the Amazing Kreskin, and he's made an interesting prediction that there'll be the biggest UFO sighting in this century in the Nevada desert. Of course, right above my head, no doubt. The biggest UFO sighting in the century. It will be seen by hundreds, he says. And now he's going to pin it down to the date and the time. Do you think this is a foolish thing to attempt to predict, or do you think psychically it's possible?
 
 [01:20:03] Edward A. Dames:  
-I think anything is possible. I think it's foolish. Yes, I think it's foolish. huh. But who am I to say?
+I think anything is possible. I think it's foolish. Yes, I think it's foolish.
+
+[01:20:07] Art Bell:  
+Uh-huh.
+
+[01:20:08] Edward A. Dames:  
+But-
+
+[01:20:09] Art Bell:  
+But, uh-
+
+[01:20:09] Edward A. Dames:  
+Who am I to say?
 
 [01:20:10] Art Bell:  
 And he put up $50,000 if he's wrong.
@@ -1541,10 +1574,10 @@ Yeah, my guess is three months from the time it's spotted in the around the orbi
 Well, that's going to make some talk radio, Ed. That three months?
 
 [01:46:30] Edward A. Dames:  
-Yeah, it's going to make a lot. It's dicey. It's dicey because you know lots of people are going to start wondering, well, how close is this coming? You know, what are the effects going to be, and all that. Well, as remote viewers, we see the effects. The one good thing
+Yeah, it's going to make a lot. It's dicey. It's dicey because you know lots of people are going to start wondering, well, how close is this coming? You know, what are the effects going to be, and all that. Well, as remote viewers, we see the effects. The effects are extremely high winds.
 
-[01:46:43] Art Bell:  
-Here's the one good thing. I mean, if something as horrible as this happened, and our atmosphere would survive, and we could survive by being underground, and we had three months, a warning, we could dig lots of holes.
+[01:46:42] Art Bell:  
+Well, the one good thing. Here's the one good thing. I mean, if something as horrible as this happened, and our atmosphere would survive, and we could survive by being underground, and we had three months, a warning, we could dig lots of holes.
 
 [01:47:00] Edward A. Dames:  
 Yeah, you could, but remember, it's going to take a while to rebuild infrastructure, and a lot of the places that are hit by those kinds of winds, and you've got a Mad Max scenario in a lot of spots. So it's important to have a lot of fresh water.
@@ -1967,10 +2000,13 @@ No, no, I don't think's going to pull anything with it because what we're seeing
 You know though, Ed, it's it is interesting, Ed, because I think late science news tells us that relatively small objects like asteroids, a high percentage of the time, have companions that are orbiting them. So what he's suggesting is something that mass that magnitude would probably carry with it a lot of stuff.
 
 [02:11:39] Edward A. Dames:  
-Yeah, we're just not picking that up. Art, it's clean. It's clean. It's like radiation. When CIA used to ask us to go and check out a place that they wanted to go into and see how hot it was, and it's the way a remote viewer perceives radiation. You know, there's something dangerous there, but you can't put your finger on it. It's sort of like a green pressure or whatever. Same thing here. When we're not picking up any physical particles, and just this big gravitational pressure wave. And on the first question, our instruments now are increasingly sophisticated, so we pick up things we've never seen before, too. A good example is this soft X-ray emitter, periodic emitter on Jupiter that you asked us to look at. Oh,
+Yeah, we're just not picking that up. Art, it's clean. It's clean. It's like radiation. When CIA used to ask us to go and check out a place that they wanted to go into and see how hot it was, and it's the way a remote viewer perceives radiation. You know, there's something dangerous there, but you can't put your finger on it. It's sort of like a green pressure or whatever. Same thing here. When we're not picking up any physical particles, and just this big gravitational pressure wave. And on the first question, our instruments now are increasingly sophisticated, so we pick up things we've never seen before, too. A good example is this soft X-ray emitter, periodic emitter on Jupiter that you asked us to look at last show.
 
 [02:12:19] Art Bell:  
-Oh yes, yes, yes, yes.
+Oh! Oh yes, yes, yes, yes.
+
+[02:12:21] Edward A. Dames:  
+And that was just-
 
 [02:12:21] Art Bell:  
 This giant burst of radio frequencies.

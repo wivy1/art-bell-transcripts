@@ -356,7 +356,7 @@ And I wanted to say thank you very much for finally admitting on the air that yo
 Well, sir, it was just you I had in mind when I said it. I knew it would please you, and
 
 [00:40:06] Caller 6 (Jack):  
-My name is Jack. I'm calling from Olympia.
+My name is Jack. I'm calling from Olympia, and I-
 
 [00:40:08] Art Bell:  
 Okay, Jack.
@@ -2899,7 +2899,7 @@ Hey, really, really interesting guest. You know what he was describing kind of s
 Close. Yeah. In fact, he said black magic.
 
 [03:12:57] Caller 30:  
-Yeah, demonology or whatever he was. Yeah.
+Yeah, demonology or whatever he was, you know-
 
 [03:13:02] Art Bell:  
 Well, it could be. I think they don't know the nature of the source, and I think it's a pretty sure bet we're going to keep looking.

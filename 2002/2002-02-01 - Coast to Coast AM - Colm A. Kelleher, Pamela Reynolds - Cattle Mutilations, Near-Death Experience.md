@@ -932,10 +932,10 @@ No, no decision
 Death on the table.
 
 [01:00:15] Art Bell (recording):  
-No decision to make. You were just going to go for it, right?
+No decision to make. You were just going to go for it.
 
 [01:00:17] Pamela Reynolds (recording):  
-Exactly. But again, Dr. Spetzler is very-he's downright inspirational in his personal discipline.
+Right. Exactly. But again, Dr. Spetzler is very-he's downright inspirational in his personal discipline.
 
 [01:00:27] Art Bell (recording):  
 Confidence.
@@ -1148,13 +1148,19 @@ I see.
 So.
 
 [01:10:26] Art Bell (recording):  
-So then, so in you go, and it looks pretty good, and I guess they're saying we're about to give you a little bit of this or that and count backwards for us or the traditional, you know, whatever.
+So then, so in you go, and it looks pretty good, and I guess they're saying we're about to give you a little bit of this or that and count backwards for us or the traditional,
+
+[01:10:36] Pamela Reynolds (recording):  
+Right.
+
+[01:10:37] Art Bell (recording):  
+you know, whatever.
 
 [01:10:38] Pamela Reynolds (recording):  
 Right.
 
 [01:10:39] Art Bell (recording):  
-Right. And away you went, huh?
+And away you went, huh?
 
 [01:10:40] Pamela Reynolds (recording):  
 Mm-hmm.
@@ -1724,16 +1730,28 @@ Oh man, did I crash! I'll tell you what, it shocked me, Pam.
 Crash landing.
 
 [01:35:35] Art Bell (recording):  
-I crash landed, and when I came back, I woke up my wife and I said, "Oh my God, you wouldn't believe what just happened." And I was telling her about it, and that's not a good thing to do. Wake up your wife like that, but I, you know, I couldn't stop talking about it. I was so excited. It was so amazing what happened to me. It was like I took a shot like the fastest elevator up you've ever. And you experienced something just like that, didn't you?
+I crash landed, and when I came back, I woke up my wife and I said, "Oh my God, you wouldn't believe what just happened." And I was telling her about it, and that's not a good thing to do. Wake up your wife like that, but I, you know, I couldn't stop talking about it. I was so excited. It was so amazing what happened to me. It was like I took a shot like the fastest elevator up you've ever-
+
+[01:35:59] Pamela Reynolds (recording):  
+Mm-hmm.
+
+[01:36:00] Art Bell (recording):  
+And you experienced something just like that, didn't you?
 
 [01:36:03] Pamela Reynolds (recording):  
-Exactly. Really, that's why I have to believe that this thing happens to all of us-that it's physical law.
+Exactly.
+
+[01:36:04] Art Bell (recording):  
+Really?
+
+[01:36:04] Pamela Reynolds (recording):  
+That's why I have to believe that this thing happens to all of us-that it's physical law.
 
 [01:36:10] Art Bell (recording):  
-Physical law, right?
+Physical law.
 
 [01:36:11] Pamela Reynolds (recording):  
-Belief system being belief systems, and faith being a thing that is unprovable. Physical law has no basis in belief system. You don't have to believe the sun will come up in the morning for the sun to come up, because it's physical law.
+Right. Belief system being belief systems, and faith being a thing that is unprovable. Physical law has no basis in belief system. You don't have to believe the sun will come up in the morning for the sun to come up, because it's physical law.
 
 [01:36:27] Art Bell (recording):  
 Well, you mentioned you were raised as a Christian, a very strict Christian household.
@@ -2456,7 +2474,13 @@ I yeah I would have told you the same thing. Oh God, you've got to tell. I mean,
 Well, and not only on a spiritual level, but again, on a medical level. Why did my brain store this information? How did it store it, and how did it keep it when there was no activity? If we solve that problem, we open the door to all kinds of healing techniques, from Parkinson's to Alzheimer's to epilepsy.
 
 [02:06:58] Art Bell (recording):  
-You know, somebody, you name it. Somebody might say, "Well, look, you had this experience when you were either on the way out or on the way back, but that cannot possibly explain your ability to document what went on during the whole operation when your brain was gone."
+You know, somebody-
+
+[02:06:59] Pamela Reynolds (recording):  
+You name it.
+
+[02:07:00] Art Bell (recording):  
+Somebody might say, "Well, look, you had this experience when you were either on the way out or on the way back, but that cannot possibly explain your ability to document what went on during the whole operation when your brain was gone."
 
 [02:07:17] Pamela Reynolds (recording):  
 Precisely.

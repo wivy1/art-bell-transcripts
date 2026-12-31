@@ -569,13 +569,13 @@ No, I can't turn it off. But I can set a value. See what we have to find out it,
 I know.
 
 [01:39:10] Dannion Brinkley:  
-I may not.
+I mean, I- This is-
 
 [01:39:11] Art Bell:  
 I know you do, and
 
 [01:39:13] Dannion Brinkley:  
-This is ease.
+This is easy.
 
 [01:39:14] Art Bell:  
 And I, you know, I just, I can't help but wonder how much of a curse it remains. In other words, that

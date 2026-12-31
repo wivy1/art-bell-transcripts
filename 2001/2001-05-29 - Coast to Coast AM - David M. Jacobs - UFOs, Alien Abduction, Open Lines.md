@@ -656,7 +656,13 @@ Yeah. And the answer is no, it doesn't affect anything they say. They don't. The
 Right.
 
 [01:09:26] David M. Jacobs:  
-And but in other words, I tried to in some way put some sort of checks on what I'm hearing just to make sure that that what I'm hearing is what are the coming out of me?
+And but in other words, I tried to in some way put some sort of checks on what I'm hearing just to make sure that that what I'm hearing is-
+
+[01:09:34] Art Bell:  
+What are the-
+
+[01:09:34] David M. Jacobs:  
+Is not coming out of me.
 
 [01:09:35] Art Bell:  
 Yeah, I hear you. What are the ethics of what you do? In other words, if you have somebody under and they tell you of their abduction experience and it is bad. It is like most of the ones you hear when they're out of it. How do you deal with telling them what happened to them? How frank and open are you with them?
