@@ -227,7 +227,13 @@ Yeah, I heard that too.
 Did you?
 
 [00:25:48] Whitley Strieber:  
-Yeah, they. You know, people are threatened by it, and some of them are. I don't know. There's almost a hostility, like when we were with Matt Lauer, and when I remember when I was pre-interviewing with Matt Lauer's producer, nothing I said would get through. I know. And remember, this was after those terrible storms that had occurred in Europe. It just was like talking to a wall. You know, I have on my website this thing called, which I devised, called a Superstorm Watch. It's a and it's updated weekly. And basically, what I did was I took four key points, data points, which you can, which the information from which, when added together, would tell us whether or not the climate was destabilizing. And the problem basically is this: the more polar ice melts on both poles, and the warmer the temperature gets close to the poles, the more likely it is the sudden climate change is going to occur. Because they had that UN report that Michio Kaku talked about.
+Yeah, they. You know, people are threatened by it, and some of them are. I don't know. There's almost a hostility, like when we were with Matt Lauer, and when I remember when I was pre-interviewing with Matt Lauer's producer, nothing I said would get through.
+
+[00:26:07] Art Bell:  
+I know.
+
+[00:26:07] Whitley Strieber:  
+And remember, this was after those terrible storms that had occurred in Europe. It just was like talking to a wall. You know, I have on my website this thing called, which I devised, called a Superstorm Watch. It's a and it's updated weekly. And basically, what I did was I took four key points, data points, which you can, which the information from which, when added together, would tell us whether or not the climate was destabilizing. And the problem basically is this: the more polar ice melts on both poles, and the warmer the temperature gets close to the poles, the more likely it is the sudden climate change is going to occur. Because they had that UN report that Michio Kaku talked about.
 
 [00:27:02] Art Bell:  
 Sure.
@@ -299,7 +305,13 @@ Yeah, absolutely.
 All right. Well, be that as it may, maybe all of this actually winds into your new book a little bit.
 
 [00:30:04] Whitley Strieber:  
-It winds in a certain way into The Key. Yeah. The Key was a- it was a funny thing. I had a- at the end of the writing of every one of these books, sort of about the close encounter flashes you're experiencing. There's been something that happened that sort of suggested the next book. And I had finished the last one, Confirmation, and nothing had happened. I've done the complete author's report, and then I was called to go to Canada, Toronto, to do another day. And I thought, okay, I'll do it. And so I flew up there, and I did my time in Canada, and I was in the Delta Chelsea Hotel, a big hotel in the in downtown Toronto. Middle of the night, I had just fallen asleep. I had- I guess I'd been asleep for an hour or two, gotten in late, and there came a knock at the door, and I was confused. I thought that it might be a room service man coming up with a tray, and why I thought that I don't know. I mean, and I jumped out of bed and threw the door open, and a guy comes into the room, a man about seventy, wearing normal clothing, and he was just a normal-looking person, and for a moment I thought I didn't know what to think, and I didn't know what to think and then I thought to myself, this guy is going to want to have a long conversation because people who show up at your hotel room unexpectedly in the middle of the night always do. And I did not want this to happen, and I started trying to get rid of him. Yes. And he turns around. He's now at the- across the room where the air conditioner and the window are. The curtains are closed. He turns around and he just starts talking. And for a second, my next thought was, it's a nut-not just somebody who would like to talk to me, but an actual living, breathing nut.
+It winds in a certain way into The Key. Yeah. The Key was a- it was a funny thing. I had a- at the end of the writing of every one of these books, sort of about the close encounter flashes you're experiencing. There's been something that happened that sort of suggested the next book. And I had finished the last one, Confirmation, and nothing had happened. I've done the complete author's report, and then I was called to go to Canada, Toronto, to do another day. And I thought, okay, I'll do it. And so I flew up there, and I did my time in Canada, and I was in the Delta Chelsea Hotel, a big hotel in the in downtown Toronto. Middle of the night, I had just fallen asleep. I had- I guess I'd been asleep for an hour or two, gotten in late, and there came a knock at the door, and I was confused. I thought that it might be a room service man coming up with a tray, and why I thought that I don't know. I mean, and I jumped out of bed and threw the door open, and a guy comes into the room, a man about seventy, wearing normal clothing, and he was just a normal-looking person, and for a moment I thought I didn't know what to think, and I didn't know what to think and then I thought to myself, this guy is going to want to have a long conversation because people who show up at your hotel room unexpectedly in the middle of the night always do. And I did not want this to happen, and I started trying to get rid of him.
+
+[00:31:44] Art Bell:  
+Yes.
+
+[00:31:45] Whitley Strieber:  
+And he turns around. He's now at the- across the room where the air conditioner and the window are. The curtains are closed. He turns around and he just starts talking. And for a second, my next thought was, it's a nut-not just somebody who would like to talk to me, but an actual living, breathing nut.
 
 [00:32:05] Art Bell:  
 Yes.
@@ -437,7 +449,13 @@ Well, thank you.
 So that's the truth.
 
 [00:36:41] Whitley Strieber:  
-There's a very extraordinary mystery about The Key, too, which has just sort of appeared in my life in the past few days, which I'd like to talk about in a couple of minutes, but I want to stay for... I will talk-I'd like to talk about in a couple of minutes-but I want to stay for just a little while longer on what the guy said. Yeah. I think the most important thing-he talked a lot about things about ways of living that are close to what we do now-is very profound stuff about that. In it, the most, some of the more practical things he said had to do with the need basically to do two things. One is to increase the amount of intelligence we have available to us by creating intelligent machines, and two is to get an ability to overcome gravity, so we can get off the planet. Because if we don't, basically we use this place up. That's going to happen.
+There's a very extraordinary mystery about The Key, too, which has just sort of appeared in my life in the past few days, which I will talk-I'd like to talk about in a couple of minutes, but I want to stay for just a little while longer on what the guy said.
+
+[00:36:59] Art Bell:  
+Yeah.
+
+[00:37:00] Whitley Strieber:  
+I think the most important thing-he talked a lot about things about ways of living that are close to what we do now-is very profound stuff about that. In it, the most, some of the more practical things he said had to do with the need basically to do two things. One is to increase the amount of intelligence we have available to us by creating intelligent machines, and two is to get an ability to overcome gravity, so we can get off the planet. Because if we don't, basically we use this place up. That's going to happen.
 
 [00:37:41] Art Bell:  
 Oh, we're well on the way toward doing that.
@@ -566,7 +584,13 @@ I know, and I'm worried about global superstorms happening.
 Well, I'm very worried about it happening because what's so scary is it's happening. It's so much faster than I thought it would.
 
 [00:50:53] Art Bell:  
-All right, let's proceed with what the gentleman who fed you the white liquid. I'll never get over that, I have to say, he said there is a much larger world behind your backs, meaning humans, of course. Right. It is this world to which man is blind, man is soul blind, and God blind.
+All right, let's proceed with what the gentleman who fed you the white liquid. I'll never get over that, I have to say, he said there is a much larger world behind your backs, meaning humans, of course.
+
+[00:51:08] Whitley Strieber:  
+Right.
+
+[00:51:09] Art Bell:  
+It is this world to which man is blind, man is soul blind, and God blind.
 
 [00:51:16] Whitley Strieber:  
 Yes.
@@ -707,13 +731,13 @@ We're barely, but we're beginning to see it more and more. And it's ironic, isn'
 Well, it's not that remarkable as I think about it because the machines that you speak of are able to exceed in what they can pick up what our eyes can see.
 
 [01:09:59] Whitley Strieber:  
-Yes, that's right.
+Yes, that's right. That is correct. They do pick up more than the eye can see, and especially things that are moving very fast.
 
-[01:10:01] Art Bell:  
-That is correct.
+[01:10:08] Art Bell:  
+Right.
 
-[01:10:02] Whitley Strieber:  
-They do pick up more than the eye can see, and especially things that are moving very fast. Right. Above a certain speed, the eye filters things out automatically because it you know in the time when we were evolving beyond a certain speed wasn't important because nothing that concerns us could go that fast. It was so fast.
+[01:10:09] Whitley Strieber:  
+Above a certain speed, the eye filters things out automatically because it you know in the time when we were evolving beyond a certain speed wasn't important because nothing that concerns us could go that fast. It was so fast.
 
 [01:10:28] Art Bell:  
 Now, he says the teachings of Buddha, Christ, and Muhammad are interlinked. They are one system in three, not three separate religions. Well, no. Well, not so much to me. I... they would almost... religions would almost have to be interlinked, and really are. When you study various religions, so many of the precepts in the various religions are very much the same. I mean, they really are. There may be differences, but there are more similarities than there are differences.
@@ -1004,10 +1028,10 @@ I mean, sort of a song that seems to have enormous meaning.
 Yeah, I mean something that maybe you've heard a ton of times, but
 
 [01:34:52] Whitley Strieber:  
-Nothing that that tends not to happen to me. I am not the kind of person. I'll tell you, my the strangest thing that happens in my everyday life is always has to do with electronic equipment, which has nothing to do with what you're talking about. But I drive under streetlights and they go out. I get excited and the TV turns on or turns off, or has happened or it's happened to all the light bulbs that my brakes blew out the other day for, uh, uh, uh, uh,
+Nothing that that tends not to happen to me. I am not the kind of person. I'll tell you, my the strangest thing that happens in my everyday life is always has to do with electronic equipment, which has nothing to do with what you're talking about. But I drive under streetlights and they go out. I get excited and the TV turns on or turns off, or it's happened-all the light bulbs in my brakes blew out the other day for, uh, or-
 
-[01:35:20] Art Bell:  
-Or, you know, you can stay away from my radio studio. I can tell you that.
+[01:35:21] Art Bell:  
+Yeah, well, you can stay away from my radio studio. I can tell you that.
 
 [01:35:25] Whitley Strieber:  
 Yeah, listen. I have friends who won't let me touch any of their stuff because I've walked. I once walked into a friend's apartment and the TV just turned off while his mother was watching it, and they found out that the TV, the stereo, the radio in the kitchen were all blown.
@@ -1364,7 +1388,7 @@ Anyway, Whitley, I want to mention something to you. You said that a lot of the 
 It's absolutely something you've got to consider.
 
 [02:00:19] Caller 9:  
-Yeah, I think so. I would agree with the. I mean, I'm not. I you know I noticed when you were talking about the fact of whether or not you know Whitley signed something. You know they're kind of got Whitley's boots. And I wasn't making any reference to that, but I mean it's something to think about in the effect that you know in any battle you're going to the enemy is going to camouflage himself to make himself look like someone good. So therefore, you take it in, you know, probably going like, who knows what a ghost is? If a ghost comes to you as a passed on relative, you know, and then tells you all kinds of stuff, do you take that as from God or do you take it as from the evil side, dressing itself up to look like good? I mean...
+Yeah, I think so. I would agree with the. I mean, I'm not. I you know I noticed when you were talking about the fact of whether or not you know Whitley signed something. You know they're kind of got Whitley spooked. And I wasn't making any reference to that, but I mean it's something to think about in the effect that you know in any battle you're going to the enemy is going to camouflage himself to make himself look like someone good. So therefore, you take it in, you know, probably going like, who knows what a ghost is? If a ghost comes to you as a passed on relative, you know, and then tells you all kinds of stuff, do you take that as from God or do you take it as from the evil side, dressing itself up to look like good? I mean...
 
 [02:00:59] Whitley Strieber:  
 Well, if it's a relative that we like, most of us probably think of it as good. These are the associations we make.
