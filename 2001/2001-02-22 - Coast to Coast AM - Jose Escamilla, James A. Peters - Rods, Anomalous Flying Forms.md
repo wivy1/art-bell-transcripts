@@ -2666,7 +2666,7 @@ In other words, what's at the top of your?
 You're talking about a kid in a candy store.
 
 [02:35:50] Art Bell:  
-Yeah. What's at the top of your list?
+Yeah. What's at the top of your wish list?
 
 [02:35:51] James A. Peters:  
 The very first thing on my list, and I think Jose would agree with me on this is a motion analysis camera, a camera that's capable of filming at very high frame rates and very high resolution at the same time, and also be able to do it more than you know eight seconds at a time or something like that. We've found a couple of cameras would fit the bill and would have to be portable and something we can use in the field. We know they're out there, but we're talking about 50 grand and up just to show up.
