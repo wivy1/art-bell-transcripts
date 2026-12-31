@@ -346,7 +346,7 @@ Yeah, I do.
 Are you serious?
 
 [00:30:45] Art Bell:  
-Well, of course. Let's just put it this way. I'm as dear. I'm as serious as you are. If what you tell me is true about the pens, and you and you've got that, and you have that on tape,
+Well, of course. Let's just put it this way. I'm as serious, dear. I'm as serious as you are. If what you tell me is true about the pens, and you and you've got that, and you have that on tape,
 
 [00:30:55] Caller 1 (Teresa):  
 He's got me on the tape with my head over to where he was. The pens all of a sudden started levitating, and all of a sudden my head went back when I started backing up, and you could see the pens floating.
