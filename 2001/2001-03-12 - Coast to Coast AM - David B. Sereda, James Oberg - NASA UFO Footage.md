@@ -2056,7 +2056,7 @@ Are you aware of that, James?
 Yeah, they're looking for laser pulses as well.
 
 [02:32:52] Art Bell:  
-So if they're looking in other spectrums, then doesn't it make sense that if we're looking for something nearby, it may well also be in another spectrum one we don't see so readily.
+So if they're looking in other spectrums, then doesn't it make sense that if we're looking for something nearby, it may well also be in another spectrum, one we don't see so readily?
 
 [02:33:02] James Oberg:  
 No, it doesn't, Art.
