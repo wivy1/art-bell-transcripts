@@ -1030,7 +1030,13 @@ Well, I'm suspicious of the notion which has been expressed in some rather badly
 Regarding current social behaviour, Graham, my hopes are not met by my observation of current reality.
 
 [01:52:23] Graham Hancock:  
-Current, we live in dark times. Yes, we live in dark dark times and a dark night of the soul, and terrible forces are at loose in the world today, which are leading mankind on the path of destruction, and too many people are prepared to go along with this, and to make excuses for cruel and vicious behaviour towards others, and to turn a blind eye to cruelty and unkindness and wickedness in the world. And this is a terrible mistake that we are making. One thing that the ancient Egyptian texts make absolutely clear is that in the life beyond death there is a reckoning, and that we will confront with absolute clarity and truth the consequences of our own actions and also of what we failed to do during life. And that's why I think it's so important for everybody to wake up to the mystery of life and to realize that this life is an opportunity that we've been given to prepare and not to waste it away and not to allow the darkness that is engulfing the world to continue to spread. We can resist it. We can oppose it. And on what we do about this, we will ourselves be held accountable in the final reckoning. That I am sure of.
+Current- We live in dark times.
+
+[01:52:27] Art Bell:  
+Yes.
+
+[01:52:27] Graham Hancock:  
+We live in dark, dark times and a dark night of the soul, and terrible forces are at loose in the world today, which are leading mankind on the path of destruction, and too many people are prepared to go along with this, and to make excuses for cruel and vicious behaviour towards others, and to turn a blind eye to cruelty and unkindness and wickedness in the world. And this is a terrible mistake that we are making. One thing that the ancient Egyptian texts make absolutely clear is that in the life beyond death there is a reckoning, and that we will confront with absolute clarity and truth the consequences of our own actions and also of what we failed to do during life. And that's why I think it's so important for everybody to wake up to the mystery of life and to realize that this life is an opportunity that we've been given to prepare and not to waste it away and not to allow the darkness that is engulfing the world to continue to spread. We can resist it. We can oppose it. And on what we do about this, we will ourselves be held accountable in the final reckoning. That I am sure of.
 
 [01:53:46] Art Bell:  
 I am too. West of the Rockies, you're on the air with Graham Hancock. Hello.
@@ -2025,13 +2031,13 @@ They're trying to say Clinton did that. You know yourself, Art, that the Secret 
 Well, you know, Doc, that was a poor decision.
 
 [02:49:49] Caller 28 (Doctor Democrat):  
-Well, then you should criticize the conservatives. Should criticize the Secret Service chief, not President Clinton. Clinton has nothing to do with it. But yet, there's. See what they're doing.
+Well, then you should criticize- The conservatives should criticize the Secret Service chief, not President Clinton. Clinton has nothing to do with it. But yet, there's. See what they're doing.
 
 [02:49:59] Art Bell:  
-Well, I know, but it's telling of an atmosphere, Doc. And there's there's. If I were you, I wouldn't be quick to defend that. Criticism of the president of the United States at a rally or otherwise is pretty much covered by the First Amendment,
+Well, I know, but it's telling of an atmosphere, Doc. And there's there's. If I were you, I wouldn't be quick to defend that. Criticism of the president of the United States at a rally or otherwise is pretty much covered by the First Amendment.
 
 [02:50:13] Caller 28 (Doctor Democrat):  
-right? But Clinton didn't say lock those people up. The head Secret Service guy makes the-
+Right. But Clinton didn't say lock those people up. The head Secret Service guy makes the-
 
 [02:50:17] Art Bell:  
 You're missing my point, Doc. Don't defend it. It's not defensible. You're doing what you're you right. What you're doing right now is as damaging as what Bob Dole is doing.
@@ -2046,7 +2052,7 @@ I haven't said any such damn thing.
 No, no, I know not you, but I'm saying a lot of people, you know, Rush Limbaugh and a lot of people all over the conservative talk airways. Or, or, or.
 
 [02:50:41] Art Bell:  
-Well, that's their business.
+Well, that's their business, Doc.
 
 [02:50:42] Caller 28 (Doctor Democrat):  
 They're losing their credibility. That's my point.
@@ -2268,16 +2274,22 @@ Hi. How are you?
 I'm okay, sir.
 
 [03:02:00] Caller 32:  
-I've been listening to your show for a couple months. I kind of found it accidentally. Listen, I just wanted to say a couple things real quick. Are you broadcasting out of Reno?
+I've been listening to your show for a couple months. I kind of found it accidentally. Are you broadcasting out of Reno?
 
 [03:02:08] Art Bell:  
-No, no, no.
+No.
+
+[03:02:09] Caller 32:  
+No?
+
+[03:02:09] Art Bell:  
+No.
 
 [03:02:10] Caller 32:  
 Oh, okay. Because I'm in Central California, and I'm getting it from some Reno station.
 
 [03:02:15] Art Bell:  
-In that sense, yes. I'm broadcasting, sir, on 277 radio stations. One of them is indeed in Reno. It's KOH.
+Well, in that sense, yes. I'm broadcasting, sir, on 277 radio stations. One of them is indeed in Reno. It's KOH.
 
 [03:02:26] Caller 32:  
 Yeah, that's the one.
@@ -2298,13 +2310,25 @@ You know, I was. I'm a devout Republican for some unknown reason, and
 Nothing wrong with that.
 
 [03:02:41] Caller 32:  
-No. Well, the thing is, I've been kind of hard times, but that's for sure.
+No. Well, the thing is, I've been-
+
+[03:02:43] Art Bell:  
+Kind of hard times, but-
+
+[03:02:45] Caller 32:  
+That's for sure.
 
 [03:02:46] Art Bell:  
 Yeah,
 
 [03:02:47] Caller 32:  
-You know. But the thing is, I was listening to they've had some stuff on C-SPAN, and I was listening to these independents talking, and I was kind of like their viewpoints. But the thing is that I feel that's unfair about the system, is that these little guys that make sense to you never get in the limelight.
+You know. But the thing is, I was listening to they've had some stuff on C-SPAN, and I was listening to these independents talking, and I was kind of like their viewpoints. But the thing is that I feel that's unfair about the system, is that these little guys that make sense to you-
+
+[03:03:04] Art Bell:  
+Yeah.
+
+[03:03:04] Caller 32:  
+Never get in the limelight.
 
 [03:03:06] Art Bell:  
 Well,
