@@ -175,7 +175,13 @@ No, thank you.
 Well, the reason why I know this was time travel was because as I progressed through this dream over the last 52 years, because like I said, I'm pushing 60.
 
 [00:27:32] Art Bell:  
-Yeah, we don't have a lot of time. And I'm taking up, so we got to get to it here.
+Yeah, we don't have a lot of time.
+
+[00:27:33] Caller 1 (Steve):  
+And I'm taking up-
+
+[00:27:34] Art Bell:  
+So we got to get to it here.
 
 [00:27:35] Caller 1 (Steve):  
 Okay, the entity that was taking me, there was an entity taking me.
@@ -388,7 +394,7 @@ You know, there's a lot of things that, but that's what I'm talking about. I'm t
 But that is, you know, on the other side of the coin. That's always the answer you get when it's inexplicable and
 
 [00:33:14] Caller 2 (Mike):  
-Inexplicable.
+Inexplainable.
 
 [00:33:16] Art Bell:  
 Yes, it cannot be explained. Then inevitably you get the God works His ways. You know, it's mysterious ways. That's the only answer you get. And for many, it's enough. It's not for me. It's not for me. And I'm not saying that I don't believe in God because I think I do. Actually, I absolutely think I I absolutely think that's quite a phrase, huh? I'm pretty sure there is a God. You know. I really lean heavily on that side, but I do have questions, and a lot of clergy are not able to answer them. And I think that's true for a lot of people. And a lot of times, that's the only thing you get in answer to the bad things, the terrible things that happen. Well, you know, he works in mysterious ways. Well, they really are mysterious. You got to accept that, or else. East of the Rockies, you're on the air. Hello.
@@ -702,7 +708,7 @@ Nobody.
 But nevertheless, you did call my special time traveler line, so you are a time traveler, right?
 
 [00:45:38] Caller 6 (Nunnehi):  
-Yes.
+Yes. Yes.
 
 [00:45:39] Art Bell:  
 All right. All right. So, what shall we call you?
@@ -1038,13 +1044,19 @@ And as a result, there's the author mentions that the antenna had to be grounded
 Yeah, I know. Well, this is not trivial, and while what you're saying is absolutely true, I mean it's undeniable. It's true. I'm experiencing it right here. What I want to know is why hasn't this ever been pursued as a power source? Short of what Tesla might have been pointing us toward, what the hell went wrong that we just sort of dropped the ball on this and we make it as an observation? My God, look at all the voltage! But we haven't attempted to do anything with it.
 
 [01:01:33] Caller 9 (Dave):  
-Well, you're not going to get current. Well, well,
+Well, you're not going to get current.
 
 [01:01:35] Art Bell:  
-Now don't wait. Be a little careful. It's being
+Well-
+
+[01:01:35] Caller 9 (Dave):  
+Because it's-
+
+[01:01:36] Art Bell:  
+Well, now, now, wait. Be a little careful.
 
 [01:01:38] Caller 9 (Dave):  
-Delivered through a very high impedance.
+It's being delivered through a very high impedance.
 
 [01:01:40] Art Bell:  
 Well, then you might like to explain to me how I can take one side of that antenna when it's off ground, slap it to ground. I get a big bang, just like you were talking about.
@@ -1733,10 +1745,10 @@ Very dry. The point is, see, that telescope is only a six-foot telescope, 72 inc
 Big telescopes,
 
 [01:40:24] Caller 17 (Joe):  
-Really. But it's a substantial telescope, and the fact that they have it to themselves means that they can use it every single night
+Really. But it's a substantial telescope, and the fact that they have it to themselves means that they can use it every single night they need-
 
 [01:40:33] Art Bell:  
-And look in exactly the direction and what they can look and try and find what it is they're looking at. The question is, what are they looking for, sir?
+And look in exactly the direction and what they- they can look in and try and find what it is they're looking at. The question is, what are they looking for, sir?
 
 [01:40:43] Caller 17 (Joe):  
 Oh, the whole the whole works. That is, you know, everything from every specialty, beginning at galaxy studies, elementary studies of stellar evolution. That is, you know, the lifetime, the life cycle of normal stars, supernovae, even planetary work.
@@ -3305,7 +3317,13 @@ All right.
 Okay. Very good.
 
 [02:43:52] Art Bell:  
-All right. Thank you very much, sir, and take care. On my time traveler line, you are on the air. Good morning.
+All right. Thank you very much, sir, and take care.
+
+[02:43:54] Caller 28 (Jay):  
+You bet.
+
+[02:43:55] Art Bell:  
+On my time traveler line, you are on the air. Good morning.
 
 [02:43:59] Caller 29 (David):  
 Good morning.

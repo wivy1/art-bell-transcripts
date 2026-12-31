@@ -2132,16 +2132,22 @@ Oh Thule, Thule, as in okay.
 Okay. Well, anyway, when he was navigating, he was taken into basically the hole. He went past the mantle, and it was actually tropical. The floral and fauna was actually the trees were actually 800 to 1,200 feet tall. Everything was more plush and greener.
 
 [01:32:08] Art Bell:  
-Those are very-
+Those are big trees.
 
 [01:32:09] Dallas Thompson:  
-It's all heard with mammoths.
+He saw herds of mammoths.
 
 [01:32:10] Art Bell:  
 Yeah, those are very large trees.
 
 [01:32:11] Dallas Thompson:  
-Yes, and mushrooms, plants. And he saw herds of mammoths, and so that tells us basically that,
+Yes, and mushrooms, plants. And he saw herds of mammoths.
+
+[01:32:17] Art Bell:  
+Mm-hmm.
+
+[01:32:17] Dallas Thompson:  
+And so that tells us basically that-
 
 [01:32:20] Art Bell:  
 Like the woolly mammoths?
@@ -2183,7 +2189,7 @@ Right.
 of faith with you, right?
 
 [01:33:33] Dallas Thompson:  
-Right. Well, you know, people say, you know, how can you prove this or that? Well, how can you prove angels? How can you prove it? Ghosts, you know, they're there.
+Right. Well, you know, people say, you know, how can you prove this or that? Well, how can you prove angels? How can you prove ghosts? You know, they're there. I've seen them.
 
 [01:33:41] Art Bell:  
 But these are the things that you just know about the inner Earth,
@@ -2363,10 +2369,10 @@ They're amazing. They're actually skulls from tribes within the Hollow Earth.
 How do you know that that's where they're from as opposed to just I don't know, ancient above Earth skulls?
 
 [01:36:47] Dallas Thompson:  
-Okay, because if they roamed on the upper Earth, then they would be seen and not hidden, and so they wouldn't be they would be common, not uncommon. They've managed to-
+Okay, because if they roamed on the upper Earth, then they would be seen and not hidden, and so they wouldn't be they would be common, not uncommon. They've managed to be eluded.
 
 [01:36:56] Art Bell:  
-Well. What is the difference if I were to be able to see right now between a regular human skull or even an ancient skull and the skulls you're talking about?
+Well, what's the- what is the difference if I were to be able to see right now between a regular human skull or even an ancient skull and the skulls you're talking about?
 
 [01:37:03] Dallas Thompson:  
 They have a longer, I would say, bigger heads, a longer, I would say, brain. It's a bigger brain.
@@ -2758,11 +2764,17 @@ Hi. How are you tonight?
 [01:50:38] Caller 8:  
 I have two questions for you, sir.
 
-[01:50:40] Art Bell:  
-Okay, quickly.
+[01:50:40] Dallas Thompson:  
+Okay.
 
 [01:50:40] Caller 8:  
-Alrighty. You're familiar with the 1964 book, The Hollow Earth, by Dr. Raymond Bernard. I'm sure.
+Quickly.
+
+[01:50:41] Dallas Thompson:  
+Alrighty.
+
+[01:50:41] Caller 8:  
+You're familiar with the 1964 book, The Hollow Earth, by Dr. Raymond Bernard. I'm sure.
 
 [01:50:47] Dallas Thompson:  
 Yes, I've actually heard about that and looked into it a little bit.
