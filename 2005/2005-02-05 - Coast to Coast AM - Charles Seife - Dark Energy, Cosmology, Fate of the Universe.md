@@ -2319,7 +2319,7 @@ That's a good question.
 Yeah.
 
 [02:49:43] Charles Seife:  
-Part of what Einstein says is that there is no stationary signpost to tell you when you're at rest with respect to the universe. It's hard to say what velocity we're moving. We on Earth are spinning around at 1,000 miles an hour plus, and then we're moving around the sun at. I don't even know the velocity.
+Part of what Einstein says is that there is no stationary signpost to tell you when you're at rest with respect to the universe. It's hard to say what velocity we're moving. We on Earth are spinning around at 1,000 miles an hour plus, and then we're moving around the sun at - I don't even know the velocity.
 
 [02:50:12] Art Bell:  
 It doesn't matter, but it's calculated. It can be easily calculated and proven, and all the rest of it. That's science. We know because we have two objects, one measured against the speed of the other. But in terms of the larger movement, we have no reference.
