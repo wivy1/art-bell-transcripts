@@ -404,7 +404,7 @@ Thanks. We will continue this experiment for 48 hours. 48 hours. The frequency a
 Hello.
 
 [00:32:23] Art Bell:  
-Yes, sir.
+Go- Yes, sir.
 
 [00:32:25] Caller 7:  
 What show is this?
@@ -650,10 +650,10 @@ Well, the ongoing problems that they're looking at have to do with the descripti
 We haven't actually seen a quark yet, have we?
 
 [00:49:03] Paul W. Dixon:  
-No, they're bound within the particles, but you can sort of deduce their presence by splitting other particles, and in this way you might be able then to understand the building blocks of the universe. So that the use then of the accelerator is just this to understand the building blocks of the universe. So as
+No, they're bound within the particles, but you can sort of deduce their presence by splitting other particles, and in this way you might be able then to understand the building blocks of the universe. So that the use then of the accelerator is just this to understand the building blocks of the universe. Also, of course-
 
-[00:49:33] Art Bell:  
-As we look at these little tiny things, sorry to interrupt these, quarks or whatever else we're looking at, how is it possible that we might, by mistake, stumble into the creation of a hole, if you will, and a supernova type explosion?
+[00:49:32] Art Bell:  
+So as we look at these little tiny things, sorry to interrupt, these quarks or whatever else we're looking at, how is it possible that we might, by mistake, stumble into the creation of a hole, if you will, and a supernova type explosion?
 
 [00:49:50] Paul W. Dixon:  
 Well, the understanding in physics then is that there is this very large potential barrier between our continuum and the other space. So if we break or puncture this potential barrier, then we would release this energy on Earth. So that I think in everyday language this would be a side effect. The experiment, so they're looking for one thing, and then they would discover this other energy.
@@ -1040,7 +1040,7 @@ Yes, ma'am.
 And well, I remember hearing a lot about this over the years. I'm a little surprised that you know, you're not giving your audience credit for being aware of this because I remember not supporting the super collider in Texas not only because of the danger but because of the incredible expense.
 
 [01:43:14] Art Bell:  
-Well, I remember the expense issue. I don't-
+Well, I remember the expense issue. I don't remem-
 
 [01:43:17] Caller 9:  
 Not the danger.
@@ -1421,7 +1421,7 @@ Ah, and we're fighting it terribly. I don't understand why we have to fight so h
 Well, because you're fighting economic interests.
 
 [02:11:42] Caller 16:  
-True, but we're also fighting for survival.
+True, but we're also fighting for survival, which-
 
 [02:11:45] Art Bell:  
 I understand.
@@ -1694,16 +1694,22 @@ Well, now you're through.
 Oh, cool.
 
 [02:18:59] Art Bell:  
-B Productions.
+Be productive.
 
 [02:19:02] Caller 20 (Rand):  
-Well, this is a great show. I've been listening all night. Listen since about what New Year's now. And you know, I thought I find interesting all the stuff you talk about holes.
+Well, hey, this is a great show. I've been listening all night. Listen since about what New Year's now. And you know, I find interesting all the stuff you talk about holes.
 
 [02:19:14] Art Bell:  
 In the ground.
 
 [02:19:15] Caller 20 (Rand):  
-Yeah, those deep holes.
+Yeah.
+
+[02:19:16] Art Bell:  
+Yes.
+
+[02:19:16] Caller 20 (Rand):  
+Those deep holes?
 
 [02:19:17] Art Bell:  
 Oh yes.

@@ -875,13 +875,13 @@ Right. Well, even though I didn't hear for almost a day after he'd actually been
 You two have been the vocal ones about this whole incident, but there were several several other guys involved. They took a lie detector test. Except for Dalis, they passed. What have they had to say publicly, in all these years?
 
 [00:55:52] Mike Rogers:  
-Well, they-
+Well, they- you know-
 
 [00:55:53] Travis Walton:  
 Exactly the same thing they've always said.
 
 [00:55:55] Mike Rogers:  
-Yeah, it's not like they don't have anything to say whenever they're given the opportunity. They speak freely, but it's just that you know whenever they do these TV things or a radio thing, they don't they only have so much room. Travis and I still live in the same area, and the other guys are all scattered out.
+Yeah, it's not like, like they don't have anything to say whenever they're given the opportunity. They speak freely, but it's just that you know whenever they do these TV things or a radio thing, they don't they only have so much room. Travis and I still live in the same area, and the other guys are all scattered out.
 
 [00:56:12] Art Bell:  
 I see.
@@ -926,7 +926,7 @@ Ah, so well, this is very interesting. So he decided apparently that he wanted t
 That's right.
 
 [00:58:22] Mike Rogers:  
-Yeah, he did talk us into it. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they got that going, and then he wanted me to take one, and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't valid somehow, you know?
+Yeah, he did talk us into it. He talked- he talked me into getting Allen Dalis to, to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they got that going, and then he wanted me to take one, and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't valid somehow, you know?
 
 [00:58:52] Art Bell:  
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain.

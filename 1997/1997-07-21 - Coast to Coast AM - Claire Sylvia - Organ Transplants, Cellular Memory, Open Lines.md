@@ -559,13 +559,13 @@ Because of my fruits, because of the things I do. Listen, I do want to say hey t
 All right. Well, you go in there and you prove to them you're not possessed.
 
 [00:40:48] Caller 11 (Professor Alien Storm):  
-No, hey, Art. One more.
+No, hey, Art. One more thing.
 
 [00:40:49] Art Bell:  
 I suggest everybody—what chat room is it?
 
 [00:40:51] Caller 11 (Professor Alien Storm):  
-It's. I like your chit chat. All of them on your on. You know the Blue Room.
+It's. I like your chit chat. All of them on your on. You know the Blue Room. They are so cool.
 
 [00:40:57] Art Bell:  
 You're talking on my website.

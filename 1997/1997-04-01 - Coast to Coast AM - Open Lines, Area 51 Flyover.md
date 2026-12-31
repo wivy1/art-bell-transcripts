@@ -64,7 +64,7 @@ Listen to me. When you fly, when you fly into that zone, they are going to eithe
 Well, you know, I've been in a lot of Air Force bases, and I'm in the Air Force for many years. I'm an ex-Air Force, but I'm just going to tell you that you know, as American citizens, we have the right to know what's up there in this Area 51. And I've been listening to you boys talk about this. Hold on here. I'm taking a turn right now. Just a sec here. And I'm going to go on up there and see what's going on. And I just wanted to let you go about that before I do that. Don't you know?
 
 [00:02:07] Art Bell:  
-How long, how long do you estimate it's going to be before you?
+How long, how long do you estimate it's going to be before you, um, en-
 
 [00:02:12] Caller 1 (Jimmy Joe):  
 I think about 14, 12, 14 minutes. Let's crank this baby up a little bit here. Let's do that. Let's crank this thing on up. We've got some pretty good mountains here off to my west, don't you know? I'm turning up north right now, and I can see, I can see the Air Force Base out there in the distance. It's got three runways. It looks like they're all lit up, and A-shaped. Looks like north-south. Got a lot of desert up here, don't you boys?
@@ -172,10 +172,16 @@ I would advise you to turn on your radio.
 Come on, baby. Come on, baby. Come on, baby. We can do this now. Come on here. Hold on, this old boy's coming up here. Now he's got his lights. He's got his lights on and he's flashing me.
 
 [00:07:31] Art Bell:  
-Yeah, he's probably.
+Yeah, he's probably-
 
 [00:07:32] Caller 1 (Jimmy Joe):  
-I'm waving at him. No radio, no radio, no radio. He don't know that.
+And I'm waving at him.
+
+[00:07:34] Art Bell:  
+W-
+
+[00:07:34] Caller 1 (Jimmy Joe):  
+No radio, no radio, no radio. He don't know that.
 
 [00:07:38] Art Bell:  
 Well, if I were you, I'd turn it on.
@@ -196,7 +202,4 @@ You're making a bad calculation because if they're not listening, you're going t
 I don't know what he's going to do here. He's rocking his wings at me right now. Just he's rocking his wings and he's cutting in front of me. And you know, just oh, don't cut from me now, because if he cuts that close, stay off. Stay off. He get his vortex from his engine. Pratt and Whitney engine. Well, just like twin tornadoes, If he gets too close, stay off, boy. Hold on here. I'm getting down on the deck. I'm going in. I'm getting down here. He ain't gonna get me. I'm a Vietnam veteran. Ain't gonna get me. They- They didn't get me over there. They're not going to get me over here now. Looks like some kind of rail gun coming up out of that elevator, that flat area over there, that the doors opened up. It's got some kind of a weird-looking barrel on it with a light. And oh hell, they're doing something. They're shooting at me now. Oh God. No, baby, I'm going in. I think I'm going in.
 
 [00:08:58] Art Bell:  
-Huh.
-
-[00:09:04] Art Bell:  
-Well, I'm not sure what we just heard. All I can tell you is I got a fax that read, "Art, answer the wild card line. My boyfriend is in a small plane north of Las Vegas and ready to fly into Area 51. He's been trying to call you by cell phone." I withheld the signature at the bottom of the fax so I could be sure that if I did get the person, I could verify it. Indeed, it was signed by Jill. Now, whether what you just heard was a hoax or the real thing, I have no way of telling you, and I have no way of knowing. You tell me.
+Huh. Well, I'm not sure what we just heard. All I can tell you is I got a fax that read, "Art, answer the wild card line. My boyfriend is in a small plane north of Las Vegas and ready to fly into Area 51. He's been trying to call you by cell phone." I withheld the signature at the bottom of the fax so I could be sure that if I did get the person, I could verify it. Indeed, it was signed by Jill. Now, whether what you just heard was a hoax or the real thing, I have no way of telling you, and I have no way of knowing. You tell me.

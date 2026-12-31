@@ -41,16 +41,22 @@ Hello.
 Hi.
 
 [00:18:40] Art Bell:  
-Yes. Go ahead. Go ahead.
+Yes. Go ahead. Go ahead. Proceed.
 
 [00:18:43] Caller 2:  
 Am I on the air right now?
 
 [00:18:44] Art Bell:  
-Yes, that's when I say you're on the air. That asks me.
+Yes, that's- When I say you're on the air, that has meaning.
 
 [00:18:47] Caller 2:  
-Okay, I'm leaving the room right now. I turned my radio off because I know I are.
+Oh, okay.
+
+[00:18:48] Art Bell:  
+Yes.
+
+[00:18:48] Caller 2:  
+I'm leaving the room right now. I turned my radio off because I know how you are.
 
 [00:18:52] Art Bell:  
 All right, go ahead.
@@ -149,7 +155,7 @@ Yeah, and what I wanted to say was that I appreciate so much, and I noticed that
 Thank you. That's a very high level compliment for me. I really, really appreciate it. It is a high level compliment for me. That is what I try to do. I try to anticipate, I guess, and that should be the mark of any decent interviewer. You ask the questions that should be occurring to the audience out there at about the same time, and then follow up on them. And one important element in all of that is listening to what your guest or your caller actually is saying. That leads down some very interesting roads. Let's put it that way. So, no matter who they are, whether I agree or disagree with them, really does not matter. There is, however, something I would like to note that's going on, and that is that people who disagree with you, no matter what the subject, conclude that you're bad at what you do. Now, a person's interviewing skills are what they are, good, bad, or indifferent, and their opinions are something else altogether. And I guess it takes some measure of intellect to discern between the two. That is to say, between an opinion that you might or might not agree with, and their skill at doing their job, no matter who they happen to encounter. That may seem a little difficult to understand, but those who need to hear it, I'm sure, understand it. Wildcard line two, you're on the air. Hi.
 
 [00:28:52] Caller 6 (Mark):  
-Hi, I'm Mark. I took care of it.
+Hi, Art. Mark, a truck driver from Canada.
 
 [00:28:53] Art Bell:  
 Hey, Mark.
@@ -167,7 +173,7 @@ Oh, great. I was just calling. I wonder if you ever heard of anybody speaking of
 It sounds to me as though that's what you saw.
 
 [00:29:16] Caller 6 (Mark):  
-That is what I experienced. Yes, one evening in northern Pennsylvania, they're coming down south through New York State. Just as I crossed the state line, there's a slight grade and a I wouldn't say a mountain, but a pair of hills. And as I was climbing the hill, I saw from the left a big blue orb with a long streaking tail, almost like as if you played with a glowing stick from a fire and you're swinging around.
+That is what I experienced. Yes, one evening in northern Pennsylvania there, coming down south through New York State. Just as I crossed the state line, there's a slight grade and a I wouldn't say a mountain, but a pair of hills. And as I was climbing the hill, I saw from the left a big blue orb with a long streaking tail, almost like as if you played with a glowing stick from a fire and you're swinging around.
 
 [00:29:42] Art Bell:  
 Yeah, I know exactly what you're talking about. I've seen many of the same sort. I've seen green orbs, if you want to call them that, glowing balls of almost plasma that leave a trail behind them. Blue ones. Now, look, most times, more times than not. I guess it's fair to call them UFOs because they're unidentified flying objects, or they appear to be flying. Probably the majority of them are meteorites, and you know that's a fair and reasonable thing to say, and I'm sure it's also true. But not all of them are. Some of them are moving in ways that meteorites or aircraft, if you will, simply don't move in. And that's a problem that we run into in ufology, and that is that it's easily debunked, because of course the majority of the reports are something else. The majority of the reports are not real UFOs, and even I violate my own dictate. Real UFOs. What's a real UFO? A real unidentified flying object. I guess I'm trying to say something either man-made or not man-made, as in not human-made. There are some of those out there, but they are in the distinct minority. And most of what we see, like that truck driver, I'm sure, is probably a meteorite. Though even those, I caution everybody: look until you get to the smoking rock, as it were. Don't say you only saw a meteorite because you don't know that. Hello there, west of the Rockies. You're on the air.
@@ -1323,19 +1329,76 @@ Okay. I was taking readings. It was late one night. We were off the coast of Vie
 No, I'm not.
 
 [02:07:56] Caller 11 (William):  
-It's that little island off of Puerto Rico that the military uses as a targeting range.
+It's that little island off of Puerto Rico that-
+
+[02:07:59] James Gilliland:  
+Oh.
+
+[02:08:00] Caller 11 (William):  
+The military uses as a targeting range.
+
+[02:08:02] Art Bell:  
+Ah, that's right. Okay.
 
 [02:08:02] James Gilliland:  
 Oh, there's a lot of sightings there.
 
+[02:08:04] Art Bell:  
+Yeah.
+
 [02:08:04] Caller 11 (William):  
-Hey, I tell you what, we were about 25 miles just west of Vieques Island, and it was late. It was about three in the morning, and I was on watch, and of course, quartermaster stand the bridge, and there was a throbbing. It looked like to me a throbbing blue light underneath the water. It was about a mile away, I guess, and-
+Hey, I tell you what, we were about 25 miles just west of Vieques Island, and it was late. It was about three in the morning, and I was on watch, and of course, quartermaster stand the bridge, and-
+
+[02:08:19] James Gilliland:  
+Mm-hmm.
+
+[02:08:20] Caller 11 (William):  
+There was a throbbing. It looked like to me a throbbing blue light underneath the water. It was about a mile away, I guess, and-
 
 [02:08:30] Art Bell:  
 Under the water?
 
 [02:08:31] Caller 11 (William):  
-Under the water, and it appeared to pulse in and out. I thought it was a buoy at first, and the closer we got to it, we noticed that it was under water. And I asked the officer of the deck if there was any kind of submarine contacts, if there was anything under the water there. Nothing was on our charts, and it was very deep water there. And the officer of the deck seemed kind of freaked out about a little bit. He just kind of shrugged it off. I couldn't even believe it. He was like, you know, he talked about it for a second with me, but then he just disappeared. Went inside the top of the ship there, and I just sat there and watched it for a little while. The watch that was there with me was watching it too, and I got on the iCast. Are you familiar with that? It's like a heat sensing device. It's for watches. When people fall into the water, man overboard, we can find them really quick, or anything else that delivers heat. And I took a look at what it was underwater there, and it must have been about a half a mile away now, and I could tell that there was a some kind of weird disc shape underneath the water. It just the very, very faint outline of it. There was some kind of heat signature was giving off, and then it appeared. It appeared to shoot some kind of lightning bolt underwater, out of where it was, and the lightning bolt seemed to go underwater and light up these little orbs all around the ship. It was very strange, and they were still pretty far away. And this blue white, this blue light underwater, just kind of faded out, disappeared. But these other little orbs came out of the water. They were all different colors, red and blue and yellow. And then I logged it down in the book. I just, you know, I had to write something about it down. And all at once, they just disappeared. It was very, very strange. I've never seen anything like that before. And I knew it was not.
+Under the water, and it appeared to pulse in and out. I thought it was a buoy at first, and the closer we got to it, we noticed that it was under water. And I asked the officer of the deck if there was any kind of submarine contacts, if there was anything under the water there. Nothing was on our charts, and it was very deep water there. And the officer of the deck seemed kind of freaked out about a little bit.
+
+[02:08:59] James Gilliland:  
+Hmm.
+
+[02:09:00] Caller 11 (William):  
+He just kind of shrugged it off. I couldn't even believe it. He was like, you know, he talked about it for a second with me, but then he just disappeared. Went inside the-
+
+[02:09:11] Art Bell:  
+Huh.
+
+[02:09:14] Caller 11 (William):  
+Went inside the top of the ship there, and-
+
+[02:09:18] James Gilliland:  
+Mm-hmm.
+
+[02:09:19] Caller 11 (William):  
+I just sat there and watched it for a little while. The watch that was there with me was watching it too, and I got on the iCast. Are you familiar with that? It's like a heat sensing device. It's-
+
+[02:09:32] James Gilliland:  
+Yeah.
+
+[02:09:33] Art Bell:  
+Uh-huh.
+
+[02:09:33] Caller 11 (William):  
+It's for watches. When people fall into the water,
+
+[02:09:34] James Gilliland:  
+Mm-hmm.
+
+[02:09:35] Caller 11 (William):  
+Man overboard, we can find them really quick, or-
+
+[02:09:37] Art Bell:  
+Right.
+
+[02:09:38] Caller 11 (William):  
+Or anything else that delivers heat. And I took a look at what it was underwater there, and it must have been about a half a mile away now, and I could tell that there was a some kind of weird disc shape underneath the water. It just the very, very faint outline of it. There was some kind of heat signature was giving off, and then it appeared. It appeared to shoot some kind of lightning bolt underwater, out of where it was, and the lightning bolt seemed to go underwater and light up these little orbs all around the ship. It was very strange, and they were still pretty far away. And this blue white, this blue light underwater, just kind of faded out, disappeared. But these other little orbs came out of the water. They were all different colors, red and blue and yellow. And then I logged it down in the book. I just, you know, I had to write something about it down. And all at once, they just disappeared. It was very, very strange. I've never seen anything like that before. And I knew it was not.
 
 [02:10:53] Art Bell:  
 Yeah. How was your log entry received?

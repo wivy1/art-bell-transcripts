@@ -35,10 +35,10 @@ Green clouds.
 Yes, sir.
 
 [00:05:20] Art Bell:  
-All right. Is there any way to assess the damage so far as you can see?
+All right. Is there any way to assess the damage so far? I suppose not.
 
-[00:05:24] Caller 1 (Matt):  
-What was that?
+[00:05:23] Caller 1 (Matt):  
+They're like illuminated green clouds. What was that, Art?
 
 [00:05:25] Art Bell:  
 Is there any way to assess damage so far? I suppose it's too dark and too stormy for that. But do you have any sense of how much structural damage and damage there is going to be to Florida?

@@ -1103,7 +1103,7 @@ Got it. East of the Rockies, Joan in Washington D.C. You're on the air with the 
 [02:24:20] Caller 14 (Joan):  
 Hello. Okay. All right. Just want to say one thing before I ask the question. My deceased husband was an engineer at Raytheon, and I found a card among his papers that said he was a little card that said that he was present at the Apollo 11 moon landing. Just wanted to let you know and let the audience know.
 
-[02:24:41] Ronald Mallett:  
+[02:24:41] Art Bell:  
 Wow.
 
 [02:24:41] Caller 14 (Joan):  
@@ -1112,8 +1112,11 @@ Okay.
 [02:24:43] Art Bell:  
 Yeah, that's a wow. Go ahead.
 
-[02:24:44] Caller 14 (Joan):  
-Yeah. Now my question is: Everybody has been saying that time has been just go whizzing by lately. The one year has been going, and there's another year. We just had Christmas. Now it's here again.
+[02:24:44] Ronald Mallett:  
+Yeah.
+
+[02:24:45] Caller 14 (Joan):  
+Now my question is: Everybody has been saying that time has been just go whizzing by lately. The one year has been going, and there's another year. We just had Christmas. Now it's here again.
 
 [02:25:01] Art Bell:  
 Mm-hmm.

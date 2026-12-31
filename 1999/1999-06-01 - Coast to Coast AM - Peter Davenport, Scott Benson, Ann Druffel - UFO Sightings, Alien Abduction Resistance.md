@@ -270,7 +270,13 @@ Yeah.
 And I guess you're reduced pretty much to that choice too, aren't you?
 
 [00:17:40] Scott Benson:  
-Yes, it's a sense of awe, wonderment, not fear, but it's really a sense of curiosity to find out what was it, why is it there?
+Yes, it's a sense of awe, wonderment, not fear, but it's really a sense of curiosity to find out what was it?
+
+[00:17:48] Art Bell:  
+Mm-hmm.
+
+[00:17:48] Scott Benson:  
+Why is it there?
 
 [00:17:49] Art Bell:  
 Right.
@@ -1116,6 +1122,12 @@ Absolutely, and they believe this unconditionally, don't they?
 They did, they did, and now they're more sophisticated, and they do not present themselves as believing in fairies now, but they will show you fairy rings in the middle of a meadow that has been protected for hundreds of years. Nobody dares plow it up because they fear that that is the realm of the fairy, and they will get into trouble, and the fairies will make trouble for them.
 
 [01:14:14] Art Bell:  
+Maybe I'm-
+
+[01:14:15] Ann Druffel:  
+If they plow it up.
+
+[01:14:16] Art Bell:  
 Maybe I'm from the same realm. In recent years, there was this creature, mythical perhaps, called the chupacabra, and it, otherwise known as the goat sucker. I think that's what it means in Spanish, chupacabra. It began in Puerto Rico, moved into South America, Central America, and then finally into America itself, and then suddenly stopped. But if you go to Mexico to this very day, Ann, I can assure you, while people up here might chuckle about this creature and make light of it, if you go into Mexico, nobody there makes light of it.
 
 [01:14:52] Ann Druffel:  

@@ -744,7 +744,7 @@ That's right, but this was well in advance of when the max was supposed to be.
 Yeah, there's more to this.
 
 [01:10:55] Art Bell:  
-That's true.
+That's true. That's true. Yeah.
 
 [01:10:55] Stewart Best:  
 Actually, Art, I just downloaded an article from the BBC. I'll just read you part of it. He said, "The evidence for an increasingly energetic sun comes from a new analysis of the magnetic field between the planets carried out by scientists at Rutherford Appleton Laboratory near Oxford, UK. Scientists produced evidence that since 1964, the interplanetary magnetic field has increased in strength by 40%."
@@ -864,7 +864,7 @@ It's unnamed, and I believe it was about six months, six, seven months ago, when
 Was there any explanation with it?
 
 [01:16:58] Earl Crockett:  
-Nope.
+Nope. None.
 
 [01:16:59] Gary Goodwin:  
 New things are occurring. I mean, almost on a weekly basis, these new records. For instance, over the last couple of weeks, we've had new records in sunspot numbers. For instance, on the sun, at- before the record was broken from 1957, and it just shot up. And now today we're 240, and the scale is still going up today.
@@ -2025,7 +2025,7 @@ I hear you. Yes.
 [02:51:48] Caller 6:  
 My biggest question is, I mean, I do not doubt anything this man is saying, Stewart.
 
-[02:51:53] Art Bell:  
+[02:51:53] Stewart Best:  
 Mm-hmm.
 
 [02:51:54] Caller 6:  
@@ -2305,16 +2305,10 @@ Relevant, isn't it? When they wrote it, they said it really doesn't mean anythin
 Oh yes.
 
 [03:09:18] Art Bell:  
-All right, let's go then. First-time caller line, you're on the air with Stewart Best.
+All right, let's go then. First-time caller line, you're on the air with Stewart Best. Hello. Hello?
 
-[03:09:22] Caller 11:  
-Hello.
-
-[03:09:24] Art Bell:  
-Hello?
-
-[03:09:25] Caller 11:  
-Mr. Bell.
+[03:09:24] Caller 11:  
+Ar- Mr. Bell?
 
 [03:09:26] Art Bell:  
 Yes.

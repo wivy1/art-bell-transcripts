@@ -1725,17 +1725,20 @@ That'd be about when it was published, yeah.
 [02:46:10] Caller 4 (Tim):  
 Yeah. So I took it. It might have been a summer. I took the book and I put it on the counter. I was looking on. I go, "Oh, what is that?" And I was like, "Oh, I've seen those on television." You know, that's an alien or something. You know, whatever. And I made a comment about it to my mom, and then we didn't think anything of it. You know, put the groceries away and stuff like that. And then all of a sudden, we were all you know kind of like walking through, and my little brother was staring at. He was laughing, and he said, "I know that man." And this is a true story. I'm 43 years old. I don't tell lies, and I've never seen any UFOs in my life. But come to find out, when my little brother took off from my mom's side that day, there was a craft in the air, and he said that he saw that man in that craft.
 
+[02:46:53] Whitley Strieber:  
+Wow.
+
 [02:46:53] Art Bell:  
-Wow, that would be you, Whitley.
+Oh God. That would be you, Whitley.
 
 [02:46:56] Whitley Strieber:  
 Me?
 
 [02:46:59] Caller 4 (Tim):  
-No, no, no, no, no. No, no.
+No, no, no, no, no.
 
 [02:47:00] Whitley Strieber:  
-He means the front cover, not the back.
+No, no, he means the front cover, not the back.
 
 [02:47:03] Caller 4 (Tim):  
 Yes.
@@ -1744,7 +1747,13 @@ Yes.
 Oh, okay.
 
 [02:47:04] Caller 4 (Tim):  
-Yes, front cover. Anyway, I thought I would call and share that. I believe you. I totally believe you. I follow this stuff. I try to. I'm fascinated with it, but I've never seen anything myself. Maybe someday I will, but I'd never want to have to go through the experience that you went through. And anyway, Roswells again to you guys, and thank you for taking my call.
+Yes.
+
+[02:47:04] Art Bell:  
+Front cover.
+
+[02:47:06] Caller 4 (Tim):  
+Anyway, I thought I would call and share that. I believe you. I totally believe you. I follow this stuff. I try to. I'm fascinated with it, but I've never seen anything myself. Maybe someday I will, but I'd never want to have to go through the experience that you went through. And anyway, Roswells again to you guys, and thank you for taking my call.
 
 [02:47:23] Art Bell:  
 Thank you very much for the story. I thought he saw you.
@@ -2272,10 +2281,10 @@ Great. Hey, listen. I was listening to you the other day, and you were telling m
 I did.
 
 [03:23:14] Caller 12:  
-Man, Man, great! Because I saw this movie, The Fourth Kind, and that really kind of-it was a really disturbing movie, but it made me kind of believe a lot.
+Man, Man, great! Because I saw this movie, The Fourth Kind, and that really kind of-it was a really disturbing movie, but it made me kind of believe a lot. What is your opinion on that?
 
 [03:23:26] Whitley Strieber:  
-Well, it's a fiction. The Fourth Kind. It's called a faux documentary. In other words, it's a false documentary. There, it didn't really happen.
+Well, it's a work of fiction, The Fourth Kind. It's called a faux documentary. In other words, it's a false documentary. There, it didn't really happen.
 
 [03:23:33] Caller 12:  
 Oh, okay. That's what I wanted to know.
@@ -2299,7 +2308,7 @@ Right.
 It's getting a little hard to discern.
 
 [03:24:15] Whitley Strieber:  
-It is getting, and I would have I wasn't too in favor of it of of what the way he went about it, but you know, it's I guess when what was it Blair Witch Project and then Paranormal Activity came out.
+It is getting- and I would have- I wasn't too in favor of it, of putting- the way he went about it, but you know, it's I guess when what was it Blair Witch Project and then Paranormal Activity came out.
 
 [03:24:31] Art Bell:  
 Oh yes,

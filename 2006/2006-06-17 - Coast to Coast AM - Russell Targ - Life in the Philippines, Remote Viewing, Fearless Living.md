@@ -128,10 +128,22 @@ Yes.
 My name is Nena. Remember when we when I was, I wanted to talk to Ramona before.
 
 [00:23:18] Art Bell:  
-Oh, I do, I do, I do. Yeah, so you're Filipina, is that correct?
+Oh, I do, I do, I do.
+
+[00:23:20] Caller 3 (Nena):  
+Yeah. Remember-
+
+[00:23:21] Art Bell:  
+So you're Filipina, is that correct?
 
 [00:23:23] Caller 3 (Nena):  
-You said. Okay. Clark Air Base. Anyway, I'm really, me and Tom are really, really happy that you are settled in the Philippines because you know I'm Filipino. I know where you live because you know I live in Manila.
+You said-
+
+[00:23:23] Art Bell:  
+Okay.
+
+[00:23:24] Caller 3 (Nena):  
+Clark Air Base. Anyway, I'm really, me and Tom are really, really happy that you are settled in the Philippines because you know I'm Filipino. I know where you live because you know I live in Manila.
 
 [00:23:37] Art Bell:  
 You know where Global City is then?
@@ -520,7 +532,13 @@ All right.
 Does that make sense?
 
 [01:17:21] Art Bell:  
-All right. It does. It's in my opinion not. It's not absolute proof.
+All right. It does. It's in my opinion not-
+
+[01:17:24] Russell Targ:  
+A person can say, "I don't-"
+
+[01:17:25] Art Bell:  
+It's not absolute proof.
 
 [01:17:26] Russell Targ:  
 A scientist...
@@ -790,10 +808,28 @@ Yeah. What did he do besides work at Lockheed?
 He worked two jobs and pushed, pushed, pushed, pushed. Workaholic. All that whole group of friends of his all worked at this second job as well. That's and I worked with them as a youth, 14 years old. I am 50 now. That's why I knew all of them. We all carpooled together. I saw them always, two three times a week, weekends. We worked at the sports arena at the L.A. Coliseum.
 
 [01:59:10] Art Bell:  
-Why do you think he survived? Why do you think he survived, caller, when others did not? Why?
+Why do you think he survived?
+
+[01:59:10] Russell Targ:  
+I'm very happy that he was able-
+
+[01:59:13] Art Bell:  
+Why do you think he survived, caller, when others did not? Why?
 
 [01:59:17] Caller 8:  
-Because my father was a quality assurance officer and worked in that clean inspection environment, and all these other fellows worked around some of the experimental stuff and the composite. This is when problems came. Okay. And some of the -
+Because my father was a quality assurance officer and worked in that clean inspection environment.
+
+[01:59:22] Art Bell:  
+Okay.
+
+[01:59:22] Caller 8:  
+And all these other fellows worked around some of the experimental stuff and the composite. This is when problems came.
+
+[01:59:29] Art Bell:  
+Okay.
+
+[01:59:29] Caller 8:  
+And some of the -
 
 [01:59:30] Art Bell:  
 All right, all right. I've got it. In other words, Russell, he's saying that his father, he thinks, survived not for any other reason other than he was not exposed to the kind of stuff that others were exposed to. You have a very different take on it.
@@ -991,7 +1027,13 @@ My God.
 Well, I know that twins frequently will share a dream because I know a pair of identical twins who talk to me about often going down to their father the next day and telling them about the dream they had.
 
 [02:16:25] Caller 14 (Kathy):  
-So we aren't twins. We're two years apart.
+So we aren't twins.
+
+[02:16:26] Russell Targ:  
+But-
+
+[02:16:26] Caller 14 (Kathy):  
+We're two years apart.
 
 [02:16:27] Russell Targ:  
 But you must be close to one another. So I'm just saying that the idea of shared dreams is something that I am familiar with, and just as a manifestation of the closeness of the two of you to each other.
@@ -1179,7 +1221,7 @@ Since April.
 I'm getting a lot of heartfelt letters from people who said that although I've written lots of stuff about psychic abilities, this is a book that actually changed people's lives by telling them why they should bother with ESP and how learning who they really are is a life-changing experience.
 
 [02:31:38] Art Bell:  
-Well, I'm sure it would do exactly that, and it's a book I would like to have myself, Russell. So if you get in the mood to fire one off toward Manila, I think I'd like to read it since I just went for something.
+Well, I'm sure it would do exactly that, and it's a book I would like to have myself, Russell. So if you get in the mood to fire one off toward Manila, I think I'd like to read it since I just went through something myself.
 
 [02:31:47] Russell Targ:  
 I'm happy to do that. Thank you very much for the opportunity to be on with you.

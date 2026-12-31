@@ -1378,13 +1378,37 @@ Well,
 We don't have a lot of time now, so.
 
 [01:02:33] Caller 23 (Clifford):  
-Okay, I'm trying to get the point real quick. We're about to get to it. Well, what happens is we get as we go through the path up in front of us. There's this big black object, like a big old bat, you know, stand up with the arms out, you know. Well, my dad is my dad. Speaks to it, but it doesn't say anything to him. He speaks to it again, doesn't say nothing to him. So my dad says he gets a few, he quotes a few adjectives, tells him that he's gonna. If you don't talk to me, you're gonna get out of the path because my family's coming through. Well, dad, well, like that, dad just draws back, gets one of these runs on him, you know. He hit that thing, that big old black object, with his hands, arms hanging out, just really, really, really hard, and hits it with a real loud thump. You know, you hear that, and a poof.
+Okay, I'm trying to get the point real quick. We're about to get to it. Well, what happens is we get as we go through the path up in front of us. There's this big black object, like a big old bat, you know, stand up with the arms out, you know.
+
+[01:02:45] Art Bell:  
+Mm-hmm.
+
+[01:02:46] Caller 23 (Clifford):  
+Well, my daddy speaks to it, but it doesn't say anything to him.
+
+[01:02:49] Art Bell:  
+Mm-hmm.
+
+[01:02:50] Caller 23 (Clifford):  
+He speaks to it again, doesn't say nothing to him. So my dad says he gets a few, he quotes a few adjectives,
+
+[01:02:54] Art Bell:  
+Hmm.
+
+[01:02:54] Caller 23 (Clifford):  
+Tells him that he's gonna. If you don't talk to me, you're gonna get out of the path because my family's coming through. Well, dad, well, like that, dad just draws back, gets one of these runs on him, you know.
+
+[01:03:04] Art Bell:  
+Yeah.
+
+[01:03:05] Caller 23 (Clifford):  
+And he hits that thing, that big old black object, with his hands, arms hanging out, just really, really, really hard, and hits it with a real loud thump. You know, you hear that, and a poof.
 
 [01:03:13] Art Bell:  
 Yeah.
 
 [01:03:14] Caller 23 (Clifford):  
-Well, a pop, he just falls back on the ground, halfway knocked out. Looks like he's laying there half unconscious, and you can just barely hear him moaning and groaning. And my mama, she's looking, she's trying to call the daddy. You all, his name is Everett. Everett, you okay? You know, and he doesn't say anything. He's just laying there moaning.
+Well, my pop, he just falls back on the ground, halfway knocked out. Looks like he's laying there half unconscious, and you can just barely hear him moaning and groaning. And my mama, she's looking, she's trying to call the daddy. You all, his name is Everett. Everett, you okay? You know, and he doesn't say anything. He's just laying there moaning.
 
 [01:03:30] Art Bell:  
 Yeah.
@@ -2413,10 +2437,10 @@ As I'm up talking to the guy, notice that there's no key in the ignition. It's n
 Oh yes.
 
 [01:34:36] Caller 42 (Ed):  
-So I have the guy get out of the car, and I know he's acting a little hinky, because I knew something was up. Anyways, I realized I saw he had a gun in his front belt, so I stepped back, told him to freeze, and he came at me. Anyways, the struggle was on, and we struggled for a few minutes, and pretty soon Rex is on top and bit him right on top of the head. Oh, that's guy excruciating pain.
+So I have the guy get out of the car, and I know he's acting a little hinky, because I knew something was up. Anyways, I realized I saw he had a gun in his front belt, so I stepped back, told him to freeze, and he came at me. Anyways, the struggle was on, and we struggled for a few minutes, and pretty soon Rex is on top and bit him right on top of the head. Caused this guy excruciating pain. Rex the dog.
 
-[01:34:59] Art Bell:  
-Your dog. Your dog bit him on the head.
+[01:35:00] Art Bell:  
+Your dog bit him on the head?
 
 [01:35:02] Caller 42 (Ed):  
 Yep.
@@ -2740,10 +2764,16 @@ what they do is they keep, they count it. They put it aside, and what they do is
 The house is gone.
 
 [01:44:29] Caller 54 (Tom):  
-The house is gone. There's not a board. There's not a splinter. There's not a thing there. The only thing they found was the only thing was found is they found some holes around the property. So they think maybe word got out and people you know started raiding the home for money. But the entire house was gone.
+The house is gone. There's not a board. There's not a splinter. There's not a thing there. The only thing they found was the only thing was found is they found some holes around the property. So they think maybe word got out and people you know started raiding the home for money. But the-
 
 [01:44:47] Art Bell:  
-How would they take the whole house? People might raid it, but how are they going to take every last stick of everything?
+How would they take the-
+
+[01:44:47] Caller 54 (Tom):  
+The entire house was gone.
+
+[01:44:49] Art Bell:  
+Well, how would they take the whole house? People might raid it, but how are they going to take every last stick of everything?
 
 [01:44:53] Caller 54 (Tom):  
 I honestly I couldn't tell you. I guess you'll have to put that up to the jury.
@@ -2842,7 +2872,7 @@ It's a lie.
 It's a lie. All right. Well, listen. Let me tell you. You sold me. I would have said that was true. Thank you very much. I'm afraid that I would have bid on that one. Oh my! We'll be right back.
 
 [01:51:29] Art Bell:  
-Good morning, and the Truth or Trash light is lit. That's what we're doing right now. If you've got a good story, fine. Otherwise, if you're calling, you're subject to be immediately corralled as a juror. That's where it goes in real life too. I mean, you just get a little notice says you will report. Right? That's how it works. So that's how it works here too. All right, we've got a story, I think, right here. You're on the air, sir.
+Good morning, and the Truth or Trash light is lit. That's what we're doing right now. If you've got a good story, fine. Otherwise, if you're calling, you're subject to be immediately corralled as a juror. That's the way it goes in real life too. I mean, you just get a little notice says you will report. Right? That's how it works. So that's how it works here too. All right, we've got a story, I think, right here. You're on the air, sir.
 
 [01:51:57] Caller 59 (Jim):  
 Yes.
@@ -5008,7 +5038,13 @@ And you know what we found out? We called the people that we got it from. We sai
 Yeah.
 
 [03:00:23] Caller 90 (Ruth):  
-And we said, "Your goat that you gave us moos," and they said, "Oh, of course." We said, "Excuse me." When the goat was little, her mama died. Her mother died, and they had cows, and the cows raised that goat, and that's what that goat heard.
+And we said, "Your goat that you gave us moos," and they said, "Oh, of course." And I said-
+
+[03:00:29] Art Bell:  
+Oh.
+
+[03:00:29] Caller 90 (Ruth):  
+We said, "Excuse me?" When the goat was little, her mama died. Her mother died, and they had cows, and the cows raised that goat, and that's what that goat heard.
 
 [03:00:40] Art Bell:  
 And so it mooed. It learned to moo.
@@ -5608,13 +5644,19 @@ Oh yeah, because that was about when they passed the law that killing Bigfoot wa
 That's right.
 
 [03:22:14] Caller 99 (Matt):  
-Right. And even though we don't know it exists, he's going to get acquitted just because we have to prove it exists first to have that law be validated.
+Right. And even though we don't know it exists, he's going to get a acquittal just because we have to prove it exists first to have that law be validated.
 
 [03:22:23] Art Bell:  
-Right. Well.
+That's r- well.
 
 [03:22:23] Caller 99 (Matt):  
-So, right, he didn't murder anybody.
+So.
+
+[03:22:25] Art Bell:  
+Right.
+
+[03:22:26] Caller 99 (Matt):  
+He didn't murder anybody.
 
 [03:22:27] Art Bell:  
 I don't believe that either. No,

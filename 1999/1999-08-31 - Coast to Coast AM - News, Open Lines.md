@@ -418,10 +418,16 @@ Well, I'm not sure whether that's normal or abnormal.
 I've never not been. I mean, it's a half moon. It's huge.
 
 [00:20:17] Art Bell:  
-Yeah. Huge, yeah.
+Yeah.
 
 [00:20:18] Caller 6 (Jeanette):  
-And we couldn't see it.
+And we-
+
+[00:20:18] Art Bell:  
+Huge, yeah.
+
+[00:20:19] Caller 6 (Jeanette):  
+We couldn't see it.
 
 [00:20:20] Art Bell:  
 You think that's something? You ought to see it out here, where we've got all this smoke from these terrible wildfires going on.

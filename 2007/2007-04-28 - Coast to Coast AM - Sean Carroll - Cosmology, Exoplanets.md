@@ -52,7 +52,13 @@ Very quickly, sure.
 Okay, well, basically, what we discovered is something to satisfy the solution you were just talking about, which is how to approach light speed, and it has to do with a breakdown of relativistics, and essentially, what I believe had been sought by Einstein, whether or not he came to it, I don't know. But it seems that it has to do with interfacing with matter on a very unique level, at which you can manipulate the actual way that gravity flows through it. If you follow me?
 
 [00:20:13] Art Bell:  
-Not yet. I don't follow you yet, but I hope to. So, what I will do is hold you over the break. We're coming up on a break very rapidly here, so I'll hold you over and I'll try to break it down for me in language that everybody will understand. Okay? Good. Hold it right there, and we will be right back. That really is an exciting story, my God. We found another planet like Earth. The implications of that, and it being billions of years ahead of us-not millions, but billions of years ahead of us-and in terms of a possible evolutionary building time-that really is exciting. And you know, they indicate that unless we're specifically looking, even if we were specifically looking for signals, or they were, they would barely be able to hear. Assuming they were aimed right at us, our strongest military radio transmission. So, getting something outside the Earth's atmosphere in terms of a radio telescope that'll look for signals-I'll tell you, this is the first place I'd be pointing. How about you? We'll be right back. Well, all right, back to our caller, and you were talking about as fast as light. Or do you contemplate even faster-than-light travel as being possible?
+Not yet. I don't follow you yet, but I hope to. So, what I will do is hold you over the break. We're coming up on a break very rapidly here. So I will-
+
+[00:20:23] Caller 1 (Clark):  
+Sure.
+
+[00:20:23] Art Bell:  
+I'll hold you over and I'll- Try to break it down for me in language that everybody will understand. Okay? Good. Hold it right there, and we will be right back. That really is an exciting story, my God. We found another planet like Earth. The implications of that, and it being billions of years ahead of us-not millions, but billions of years ahead of us-and in terms of a possible evolutionary building time-that really is exciting. And you know, they indicate that unless we're specifically looking, even if we were specifically looking for signals, or they were, they would barely be able to hear. Assuming they were aimed right at us, our strongest military radio transmission. So, getting something outside the Earth's atmosphere in terms of a radio telescope that'll look for signals-I'll tell you, this is the first place I'd be pointing. How about you? We'll be right back. Well, all right, back to our caller, and you were talking about as fast as light. Or do you contemplate even faster-than-light travel as being possible?
 
 [00:21:42] Caller 1 (Clark):  
 Well, that opens up a big can of worms.
@@ -73,10 +79,16 @@ Oh, okay. Well, the can actually can produce the results of all of the above tha
 Meaning what? You can't tell me about it?
 
 [00:22:27] Caller 1 (Clark):  
-I can tell you about some of it, but this is all time pertinent. If I was on for three hours, we could go into a lot of it, but and some of it I can't talk about. But what we could is much detail.
+I can tell you about some of it, but this is all time pertinent. If I was on for three hours, we could go into a lot of it, but-
+
+[00:22:33] Art Bell:  
+Uh.
+
+[00:22:33] Caller 1 (Clark):  
+And some of it I can't talk about. But what we could is much detail. So-
 
 [00:22:38] Art Bell:  
-So tell me what you can.
+Tell me what you can.
 
 [00:22:40] Caller 1 (Clark):  
 Right.
@@ -205,13 +217,25 @@ Excuse me.
 I said, how do you know a lot of them are not Catholics, Jews, Protestants, whatever?
 
 [00:28:20] Caller 3:  
-Actually, they are, Art. Actually, they are, and
+Actually, they are, Art.
+
+[00:28:22] Art Bell:  
+Oh.
+
+[00:28:22] Caller 3:  
+Actually, they are, and-
 
 [00:28:24] Art Bell:  
 And Luciferians at the same time?
 
 [00:28:27] Caller 3:  
-Only in name are they. Do they refer to themselves as other than Luciferians? They refer to themselves as Luciferians among themselves, and they do control our society in this country as well as throughout the world. And through the multifaceted beast of what is referred to as social engineering, thus we see manifested the evils of the crimes against one another, the war, and the crime, and everything else that you would think of is what's going wrong in society. These things are done intentionally to bring about a certain result.
+Only in name are they. Do they refer to themselves as other than Luciferians? They refer to themselves as Luciferians among themselves.
+
+[00:28:35] Art Bell:  
+Hmm.
+
+[00:28:35] Caller 3:  
+And they do control our society in this country as well as throughout the world. And through the multifaceted beast of what is referred to as social engineering, thus we see manifested the evils of the crimes against one another, the war, and the crime, and everything else that you would think of is what's going wrong in society. These things are done intentionally to bring about a certain result.
 
 [00:28:59] Art Bell:  
 You think so? You think it's their fault?
@@ -313,10 +337,10 @@ Way back with Terence, I said that?
 That might have been that. That might have been, sir, a regional thing, but certainly not national. With-
 
 [00:32:24] Caller 5 (Corey):  
-You said the world's honeybees.
+Nope. You said the world's honeybees.
 
-[00:32:26] Art Bell:  
-27 states now affected here in the U.S.
+[00:32:25] Art Bell:  
+You know, we've got, what, 27 states now affected here in the U.S.
 
 [00:32:30] Caller 5 (Corey):  
 You said the world's honeybees, and you even grabbed a piece of paper. You should go back and check it out. It was.
@@ -349,10 +373,22 @@ Yeah, I think you're right. I mean, they've got a lid on the whole UFO situation
 Oh look, our government operates on secrecy. It's the currency of the realm. So my opinion is it would be held secret. It would be discussed, and whether or not to make it public would be a heated argument indeed.
 
 [00:34:32] Caller 6:  
-Yeah, I think you're right about that. But I'm just maybe we'd get lucky, and one of the SETI people would go under their shoes or under the rug and sort of feed info to the media or something. I don't really know much about Seth's character, but I think that would be the right thing to do.
+Yeah, I think you're right about that. But I'm just maybe we'd get lucky, and one of the SETI people would go under their shoes or under the rug and sort of feed info to the media or something.
+
+[00:34:44] Art Bell:  
+Oh-
+
+[00:34:44] Caller 6:  
+I don't really know much about Seth's character, but-
+
+[00:34:46] Art Bell:  
+Okay, the-
+
+[00:34:47] Caller 6:  
+I think that would be the right thing to do.
 
 [00:34:48] Art Bell:  
-The well, so do I. The answer is that I do, in a way, agree with Seth. In other words, as various observatories were called upon to confirm the finding or the signal, that eventually word would leak out. But I think that for a while, for a period of time, particularly depending on where the signal came from, how close it was deemed to be. In other words, if it was 20 light years away, well, they might tell us. If the signal appeared to be a lot closer, my opinion is it would be a matter of national, if not world, security, and it might be some time before we'd hear about it. West of the Rockies, you're on the air, hi.
+The an- Well, so do I. The answer is that I do, in a way, agree with Seth. In other words, as various observatories were called upon to confirm the finding or the signal, that eventually word would leak out. But I think that for a while, for a period of time, particularly depending on where the signal came from, how close it was deemed to be. In other words, if it was 20 light years away, well, they might tell us. If the signal appeared to be a lot closer, my opinion is it would be a matter of national, if not world, security, and it might be some time before we'd hear about it. West of the Rockies, you're on the air, hi.
 
 [00:35:30] Caller 7:  
 Well, hey, Art, this is not a bootlicker. I just wanted to say hi to you, and I had a great guest idea.
@@ -741,10 +777,10 @@ Well, as scientists, what we're looking for is an explanation that is as simple 
 The mind of God, as it were.
 
 [01:13:51] Sean Carroll:  
-As it were, you get into that's the kind of thing that scientists want to sell newspapers.
+As it were, you get into it- That's the kind of thing that scientists will say when they want to sell newspapers.
 
-[01:13:56] Art Bell:  
-I know it's troubling, but-
+[01:13:54] Art Bell:  
+I know that's troubling. I know it's troubling, but-
 
 [01:13:58] Sean Carroll:  
 It's not troubling. I mean, George Smoot, who won the Nobel Prize just last year, sold a lot of newspapers in 1992. He was one of the people. He was a lead investigator on NASA's COBE satellite, which was a satellite that measured properties of the background radiation left over from the Big Bang. It used to be that we knew that it was there. Penzias and Wilson won the Nobel Prize in the '70s for discovering it, but it was perfectly smooth. You looked in every direction, and the microwave background radiation, which is what we call it, looked the same in every direction. But we knew that couldn't be precisely right. We knew that there had to be tiny little deviations from place to place. And Smoot was the one who built the instrument that discovered them. And when they were discovered, he said, "It's like seeing the face of God." And the word "like" was very important there. But that's the kind of reaction that it invokes when you're faced with these wonderful things about the universe that are helping you understand things that you never could have understood before, it's a natural kind of reaction.
@@ -776,8 +812,8 @@ I wouldn't bet on that in the next 50 years. But one of the so let me just empha
 [01:17:40] Art Bell:  
 Yes. Well, if it happened once and we come to an understanding of how it occurred, then it's reasonable to speculate.
 
-[01:17:47] Sean Carroll:  
-Gone terribly wrong.
+[01:17:46] Sean Carroll:  
+We could be some science fair project gone terribly wrong.
 
 [01:17:49] Art Bell:  
 It's reasonable to speculate we might be able to do it again, which of course could be catastrophic.
@@ -1347,7 +1383,7 @@ Jim in Bellevue, Washington. You're on with Dr. Sean Carroll.
 Yes, I have a couple of hypothetical questions. I was wondering, let's say, for the sake of argument, there was a black hole that was oriented in such a way that the jet from the black hole were to stream down onto the solar system. What effect that would have on us here on Earth? And the second question I have is, if a large brown dwarf-sized body were to move very fast so that it wouldn't actually collide with the Earth, but was to pass, let's say, within the orbit of the Moon, what kind of tidal effect that would have on the ocean?
 
 [02:24:37] Sean Carroll:  
-So these are good questions. I think that they're very different answers for the one for the black hole that is beaming stuff. The there's very well in either case there's very good news, which is that the universe is a very sparsely populated place. This is bad news if you want to travel from star to star; they're light years away from each other. But it's very good news if you have some concern about running into some other celestial object. The chance that the solar system will be invaded by another black hole or brown dwarf or anything like that is very, very, very small, from everything that we understand about how the galaxy is arranged. But it could happen. I mean, there's a chance, even though it's small. So you're certainly allowed to think about what would it look like if a brown dwarf came into the solar system. Then that would depend a lot on exactly how heavy it was. Brown dwarfs are generally heavier than the planet Jupiter, but smaller than the Sun. So Jupiter already exists in the solar system, and it has a tiny but measurable effect on the motion of the Earth and the Moon. If it came very close to the Earth, that would have a huge effect. I mean, would it wipe out life here on Earth? It would, you know, roll the oceans from side to side and tremendous earthquakes and all that. But the chances of that happening are really, really small. The chances of a black hole being anywhere close enough to Earth to have some substantial effect are even smaller than that, we think that the galaxy is full of brown dwarfs, but there are very few black holes compared to the number of stars. It's much more worrisome to just worry about if another star came right into the solar system. So, I would worry about that more than black holes, but I wouldn't worry about either one of them very much at all.
+So these are good questions. I think that they're very different answers for the one for the black hole that is beaming stuff. The there's very well in either case there's very good news, which is that the universe is a very sparsely populated place. This is bad news if you want to travel from star to star; they're light years away from each other. But it's very good news if you have some concern about running into some other celestial object. The chance that the solar system will be invaded by another black hole or brown dwarf or anything like that is very, very, very small, from everything that we understand about how the galaxy is arranged. But it could happen. I mean, there's a chance, even though it's small. So you're certainly allowed to think about what would it look like if a brown dwarf came into the solar system. Then that would depend a lot on exactly how heavy it was. Brown dwarfs are generally heavier than the planet Jupiter, but smaller than the Sun. So Jupiter already exists in the solar system, and it has a tiny but measurable effect on the motion of the Earth and the Moon. If it came very close to the Earth, that would have a huge effect. I mean, it would wipe out life here on Earth. It would, you know, roll the oceans from side to side and tremendous earthquakes and all that. But the chances of that happening are really, really small. The chances of a black hole being anywhere close enough to Earth to have some substantial effect are even smaller than that, we think that the galaxy is full of brown dwarfs, but there are very few black holes compared to the number of stars. It's much more worrisome to just worry about if another star came right into the solar system. So, I would worry about that more than black holes, but I wouldn't worry about either one of them very much at all.
 
 [02:26:34] Art Bell:  
 The possibility of another star?
@@ -1368,7 +1404,7 @@ Marlin in Flagstaff, Arizona. You're on with Dr. Carroll. Hi.
 Greetings, gentlemen. It's a pleasure to speak with you. I have two quick questions. My first question is regarding the concept of infinity. I don't understand the idea of saying how something without measure can be bigger and then bigger again, because to suggest bigger means that it was one thing and now that it's another thing. My second question is: Why doesn't light puddle on the ground?
 
 [02:27:48] Sean Carroll:  
-Could you repeat the second question? I thought I understood the first one, but the second one didn't quite.
+Could you repeat the second question? I thought I understood the first one, but the second one didn't quite sink in.
 
 [02:27:52] Caller 17 (Marlin):  
 The second question is: I mean, the sun is ejecting particles of light, photons.

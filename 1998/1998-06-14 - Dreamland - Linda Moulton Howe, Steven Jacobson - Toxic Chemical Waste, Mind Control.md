@@ -390,10 +390,22 @@ Okay. Well, I'll give you that. I mean, you sit in front of TV and you are absor
 That's right. You're fixated and in a trance state. Now, this state of mind, the hypnotic state of mind, is a very natural state. We go in and out of this throughout the day. The quickest and simplest way to define it would be as a twilight state of mind, just like when we are drifting off to sleep at night or just waking in the morning. There is no conscious mental activity going on. The mind is a blank slate.
 
 [00:39:00] Art Bell:  
-All right, but Steven, here is where I want you to delineate something for me. I more or less get in the same state when I sit down and read an engrossing book. Describe the difference to me.
+All right, but Steven, here is where I want you to delineate something for me. I more or less get in the same state when I sit down and read an engrossing book.
+
+[00:39:11] Steven Jacobson:  
+Yes.
+
+[00:39:11] Art Bell:  
+Describe the difference to me.
 
 [00:39:13] Steven Jacobson:  
-There's no difference because it all hypnosis is is focused attention. Right, you're focusing the attention of one of the five senses. In the case of media or reading, using the sense of sight or sense of hearing as well when you're talking about television. So the whole point, even a hypnotist, the whole point is using language and his voice as a mechanism to create triggers of sound to get his subject to lock on to the sound and the sing-song pattern of his voice, so that the mind goes into this trance state, this blank state where there is no conscious mental activity going on.
+There's no difference because it- all hypnosis is, is focused attention.
+
+[00:39:17] Art Bell:  
+Right.
+
+[00:39:17] Steven Jacobson:  
+You're focusing the attention of one of the five senses. In the case of media or reading, using the sense of sight or sense of hearing as well when you're talking about television. So the whole point, even a hypnotist, the whole point is using language and his voice as a mechanism to create triggers of sound to get his subject to lock on to the sound and the sing-song pattern of his voice, so that the mind goes into this trance state, this blank state where there is no conscious mental activity going on.
 
 [00:39:56] Art Bell:  
 All right, we are at the top of the hour, so you've got several minutes to relax. Go ahead and relax, and I will certainly accept what you have said. That sitting in front of the television, or reading, or doing any concentrated work, will cause you to go into a kind of a trance state and a very receptive state, in general terms. And we'll pick up on it when we get back. I'm Art Bell. This is Dreamland.
@@ -417,7 +429,7 @@ The picture, although it appears to be stationary, it is actually flickering. We
 That's right. What you're talking about is 30 frames per second.
 
 [00:42:45] Steven Jacobson:  
-Per second. Yes, the but it is the pulsing that induces the trance state, regardless of what we're watching. Now there are techniques that are used to deepen that state of mind, deepen the hypnotic state of mind.
+Yes, the pul- but it is the pulsing that induces the trance state, regardless of what we're watching. Now there are techniques that are used to deepen that state of mind, deepen the hypnotic state of mind.
 
 [00:42:59] Art Bell:  
 Okay.
@@ -591,13 +603,19 @@ Sure.
 The type of movie or the type of television program that you're talking about is one that the American people want. In other words, the ratings of any given show and/or its financial success as a motion picture generally determine what the content of movies six months from now or a year will be. I'm saying it's driven by what the public is telling the industry by its dollar that it wants to see.
 
 [00:53:09] Steven Jacobson:  
-Well, the public can be conditioned to want certain things by the mere repetition of whatever is being presented. This was learned back in the days of radio, where a song could be made popular by virtual repetition of the repetition.
+Well, the public can be conditioned to want certain things by the mere repetition of whatever is being presented. This was learned back in the days of radio, where a song could be made popular by virtue of-
+
+[00:53:23] Art Bell:  
+Repetition.
+
+[00:53:24] Steven Jacobson:  
+Of the repetition,
 
 [00:53:25] Art Bell:  
 No question about it.
 
 [00:53:27] Steven Jacobson:  
-Play it.
+Of playing.
 
 [00:53:27] Art Bell:  
 No question about it. I do it with bumper music all the time.
@@ -1322,7 +1340,7 @@ I want to share something interesting with you. Back in '93, I stopped watching 
 Yes.
 
 [01:56:45] Caller 7 (Larry):  
-It changed my life because I started focusing, started reading books, I started getting into my spiritual life and consciousness and things like Robert Goldsworthy talks about, and others. And it's it. And I guess what I would say is that since I stopped watching TV, that when I get together, meet with people my own age group, economic group, that what I find is that they're so caught up into the materialism, and they don't understand why my life is simplified, and I find it more and more difficult to relate to people. And when I do occasionally, like at the fitness club, I'll watch a commercial or a news break, whatever, I can't believe how fast it is and how confusing it is and how unsettling this to my very being. And I
+It changed my life because I started focusing, started reading books, I started getting into my spiritual life and consciousness and things like Robert Ghost Wolf talks about, and others. And it's it. And I guess what I would say is that since I stopped watching TV, that when I get together, meet with people my own age group, economic group, that what I find is that they're so caught up into the materialism, and they don't understand why my life is simplified, and I find it more and more difficult to relate to people. And when I do occasionally, like at the fitness club, I'll watch a commercial or a news break, whatever, I can't believe how fast it is and how confusing it is and how unsettling this to my very being. And I
 
 [01:57:26] Art Bell:  
 Caller, you've made the best call of the night, but we're out of time, Steven. We are utterly out of time, and we need, we really, really, really need a lot more time for your point to be driven home. But I'm beginning to get it here toward the end of the program.

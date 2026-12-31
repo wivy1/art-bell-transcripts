@@ -351,7 +351,13 @@ Yeah, and I think, but he's referring to you know, and he's referring to like a 
 Exactly, exactly.
 
 [00:47:52] Charles Cagle:  
-And which means that all these taxes that we've been paying to these guys, you know, it's like spit because they're not going to be able to help us a bit. They won't be able to help themselves. So now, so what do people need to be? One, we said, you know, avoid obvious places of destruction. Two, you know, have some preparedness. You know, have some extra blankets. Have you know, have a good store of chopped wood if you have wood stoves. If you don't buy one, you know, then. But on top of this, and I think maybe even primary and more to that, now is a time that men need to actually begin to call on the living God, and to ask for Him, start seeking His face because until, you know, no matter what you prepare, if you aren't prepared to meet the living God, then you know he's going to destroy you. And so, what it means is people.
+And which means that all these taxes that we've been paying to these guys, you know, it's like spit because they're not going to be able to help us a bit. They won't be able to help themselves. So-
+
+[00:48:04] Stan Deyo:  
+I know.
+
+[00:48:04] Charles Cagle:  
+Now, so what do people need to be? One, we said, you know, avoid obvious places of destruction. Two, you know, have some preparedness. You know, have some extra blankets. Have you know, have a good store of chopped wood if you have wood stoves. If you don't buy one, you know, then. But on top of this, and I think maybe even primary and more to that, now is a time that men need to actually begin to call on the living God, and to ask for Him, start seeking His face because until, you know, no matter what you prepare, if you aren't prepared to meet the living God, then you know he's going to destroy you. And so, what it means is people.
 
 [00:48:58] Art Bell:  
 All right, Stan.

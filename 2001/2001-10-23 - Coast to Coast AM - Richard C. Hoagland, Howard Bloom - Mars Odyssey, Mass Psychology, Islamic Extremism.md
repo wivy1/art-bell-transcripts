@@ -167,10 +167,10 @@ And they went into an orbit which is roughly 19.5 hours long.
 Of course it is.
 
 [00:14:45] Richard C. Hoagland:  
-Which they will refine down through a process called aerobraking in the next 76 days. They'll literally dip the sucker into the upper atmosphere of Mars, and using the friction of the upper atmosphere will slow it down a little bit on each orbit, like kind of like dragging your toe in the water. If you're
+Which they will refine down through a process called aerobraking in the next 76 days. They'll literally dip the sucker into the upper atmosphere of Mars, and using the friction of the upper atmosphere will slow it down a little bit on each orbit, like kind of like dragging your toe in the water if you're in a motorboat.
 
 [00:15:03] Art Bell:  
-Yeah, I know. Isn't this where we got into trouble with another spacecraft when we started dragging our toes?
+Yeah, I know. Isn't this- isn't this where we got into trouble with another spacecraft when we started dragging our toes?
 
 [00:15:09] Richard C. Hoagland:  
 Well, that was the Mars Global Surveyor, and the problem there had to do with the solar panel, which was one of the kind of resistance objects on the spacecraft to slow it down. Yes, it never properly deployed en route from Earth, so it was bending too far. So they had to kind of call a hiatus until they understood the process better, and that gave us the window in the spring of '98 to get those first pictures of Cydonia. Remember, it was during that hiatus and the aerobraking that gave them the opportunity.
@@ -455,7 +455,13 @@ Nuclear material, be it uranium or plutonium, which is the most fissionable two 
 Right.
 
 [00:37:33] Richard C. Hoagland:  
-They emit radiation. They emit neutrons. They emit gamma rays.
+They emit radiation. They emit neutrons.
+
+[00:37:36] Art Bell:  
+Correct.
+
+[00:37:36] Richard C. Hoagland:  
+They emit gamma rays.
 
 [00:37:37] Art Bell:  
 Correct.
@@ -467,7 +473,13 @@ Profusely.
 Correct.
 
 [00:37:39] Richard C. Hoagland:  
-Just standing near uranium or plutonium without shielding is will give you a bad hair.
+Just standing near uranium or plutonium without shielding is-
+
+[00:37:45] Art Bell:  
+Deadly.
+
+[00:37:45] Richard C. Hoagland:  
+Will give you a- will give you a bad hair-
 
 [00:37:45] Art Bell:  
 Absolutely.
@@ -629,10 +641,10 @@ Our response would probably be equivalent to what the Israelis is. We would. I a
 Yes,
 
 [00:44:33] Richard C. Hoagland:  
-That if this happens, you're toast. All right, we're not going to go and.
+That if this happens, you're toast. All right, we're not going to go and get evidence.
 
 [00:44:37] Art Bell:  
-Or what about a big biological hit? Same thing, Richard.
+Or what about- what about a big biological hit? Same thing, Richard.
 
 [00:44:41] Richard C. Hoagland:  
 But it doesn't have the symbolic value. It doesn't take out the monuments, and you don't wind up looking at a crater on global television.
@@ -1103,7 +1115,7 @@ Rhetoric.
 Rhetoric.
 
 [01:25:35] Howard Bloom:  
-What in the world did Winston Churchill do that so incredible that threw British society through a virtual phase transition?
+What in the world did Winston Churchill do that so incred- that threw British society through a virtual phrase- phase transition?
 
 [01:25:45] Art Bell:  
 It's true.
@@ -1615,13 +1627,19 @@ Yes, you're facing them, but despite all of that, not only did the troops run,
 Yes,
 
 [02:10:04] Howard Bloom:  
-Darius ran. Now Alexander, on the basis of those palisades, that sheer message given off by the equivalent of what George Bush wants to put up as our anti-ballistic missile capabilities, our new Maginot line, he's flashing our weakness as a people. And when Darius then sent an emissary to Alexander saying, "I will give you half my empire," Alexander should have been satisfied, right? That's a huge amount to get,
+Darius ran. Now Alexander, on the basis of those palisades, that sheer message given off by the equivalent of what George Bush wants to put up as our anti-ballistic missile capabilities, our new Maginot line, he's flashing our weakness as a people. And when Darius then sent an emissary to Alexander saying, "I will give you half my empire."
+
+[02:10:31] Art Bell:  
+Mm-hmm.
+
+[02:10:31] Howard Bloom:  
+Alexander should have been satisfied, right? That's a huge amount to get.
 
 [02:10:34] Art Bell:  
 Big offer.
 
 [02:10:35] Howard Bloom:  
-But Alexander said, "Oh no, I realize this guy is a coward and he'll fold. I can get the whole thing." And Alexander went and got the whole thing. Now, who was Alexander? He was a barbarian. He was a barbarian from Macedonia. He was a barbarian from a territory so out of it, so primitive that not even a Greek would take it seriously.
+Yeah. But Alexander said, "Oh no, I realize this guy is a coward and he'll fold. I can get the whole thing." And Alexander went and got the whole thing. Now, who was Alexander? He was a barbarian. He was a barbarian from Macedonia. He was a barbarian from a territory so out of it, so primitive that not even a Greek would take it seriously.
 
 [02:10:59] Art Bell:  
 So the barbarians are at our gates.
@@ -1927,10 +1945,10 @@ But- So we're stuck with that.
 That's right.
 
 [02:30:04] Howard Bloom:  
-But, but the fact is that about the same time that we can trace a written record of the desire for peace and a desire for the elimination for war is another human dream that arose, and it's the dream of flying. It's in the myth of Daedalus, which is approximately the same time came up at approximately the same time as Isaiah's pronouncements. Well, we dreamed of flying, and we didn't seem to be able to do anything about it. These fantasies of making wings out of wax and feathers were nonsense. They simply couldn't work. Then, in 200 A.D.,
+But, but the fact is that about the same time that we can trace a written record of the desire for peace and a desire for the elimination for war is another human dream that arose, and it's the dream of flying. It's in the myth of Daedalus, which is approximately the same time came up at approximately the same time as Isaiah's pronouncements. Well, we dreamed of flying, and we didn't seem to be able to do anything about it. These fantasies of making wings out of wax and feathers were nonsense. They simply couldn't work. Then, in 200 A.D., the Chinese-
 
 [02:30:41] Art Bell:  
-A lot in fact, a lot of people crashed trying to prove it could be done.
+A lot- matter of fact, a lot of people crashed trying to prove it could be done.
 
 [02:30:43] Howard Bloom:  
 Well, here's the history. About 200 A.D., the Chinese invented this new stuff called paper. Paper turned out to be remarkably helpful in flight. In 1450 A.D., Leonardo da Vinci sat down and, with pieces of paper, drew all kinds of flying machines. He still couldn't make them. Nobody could fly, but it was a contribution. In 1783, there were two sons of somebody who made products out of that paper. They were called bags, paper bags, brand new thing. 1783. The papermaker's son realized that if they turned a bag upside down, a paper bag, and put it over a candle, so that it was filled with warm air, it would rise. So they made a giant paper bag, and they put two men in the little carriage that it carried underneath it, the basket it carried underneath it. These guys were the Montgolfiers, and they sent two friends drifting over Paris in the first manned long-distance flight. Now we were beginning to get somewhere. Benjamin Franklin, who made some very interesting contributions to science, Benjamin Franklin started speculating about putting some sort of propulsion engine on these flying devices the Montgolfiers had made.

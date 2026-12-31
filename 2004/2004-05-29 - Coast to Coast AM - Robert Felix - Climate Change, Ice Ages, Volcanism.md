@@ -1294,11 +1294,11 @@ Well, one of the things during an ice age, if it's if that's what it is as an ic
 [01:53:37] Art Bell:  
 You see, things like this would be very meaningful. I've got a lot of listeners in Seattle.
 
-[01:53:41] Robert Felix:  
-Yes,
+[01:53:40] Robert Felix:  
+Yeah. Yes. Well-
 
 [01:53:42] Art Bell:  
-Well, when they hear covered with a half mile of ice, this has meaning to them.
+When they hear covered with a half mile of ice, this has meaning to them.
 
 [01:53:46] Robert Felix:  
 It was. It was covered by more than a half a mile of ice. The ice extended as far south as Olympia, but 150 miles south of Olympia, and scientists know this from the plants that were growing in the area. 150 miles south of Olympia, it was only about 7 degrees colder than it is right now.
@@ -2195,7 +2195,13 @@ I appreciate all that, but I want the answer to that. Why? Why?
 Well, I found Zecharia Sitchin, and I read him, and that's when everything started to make sense. Well, the secret societies that are in control of Earth right now, they have a time schedule, and they will circle the Earth just as the Anunnaki did in the previous flood after Utnapishtim was warned by Enki.
 
 [02:38:06] Art Bell:  
-You think that the New World Order people are going to fire missiles at the Antarctic and melt us?
+You think-
+
+[02:38:06] Caller 13:  
+I'm sure you-
+
+[02:38:07] Art Bell:  
+That the New World Order people are going to fire missiles at the Antarctic and melt us?
 
 [02:38:15] Caller 13:  
 When they return to this earth, they'll be worshipped as gods.
@@ -2384,10 +2390,16 @@ I'm calling you from Louisville, Kentucky. I'm listening here on WHAS.
 Big, big one, yes.
 
 [02:45:01] Caller 17:  
-I was just going to say that in my short lifetime of thirty one, I've seen both extremes of weather here in Kentucky, which would just support pretty much you know the radical change of weather. In '94 or '95, we had a 22 below, the lowest ever recorded here, and then in '99, in a very hot summer, we had 104. And then the floods that he talked about earlier, they said it was like a 100 year type thing, and then like two years later, we had the same kind of rain again.
+I was just going to say that in my short lifetime of thirty one, I've seen both extremes of weather here in Kentucky, which would just support pretty much you know the radical change of weather. In '94 or '95, we had a 22 below, the lowest ever recorded here, and then in '99, in a very hot summer, we had 104. And then the floods that he talked about earlier, they said it was like a 100 year type thing.
+
+[02:45:33] Art Bell:  
+I know.
+
+[02:45:33] Caller 17:  
+And then like two years later, we had the same kind of rain again.
 
 [02:45:36] Art Bell:  
-I know, I know, it's been incredible.
+I know, I know, it's been incredible what's been going on.
 
 [02:45:39] Caller 17:  
 So I've seen both extremes, and I kind of think that we live in an area south of the north of the equator, where we get you know equal like when you put the balance right between left and right of the cold and hot, and yet these are extremes for us.

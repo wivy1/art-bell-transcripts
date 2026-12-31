@@ -315,7 +315,19 @@ I'm just curious, John. If you were to do projections,
 Yeah.
 
 [00:24:47] Art Bell:  
-As they do with nuclear warfare, right? And this were to occur, based on current technology, right? How many people, if anybody, would survive?
+As they do with nuclear warfare,
+
+[00:24:49] John Zajac:  
+Right.
+
+[00:24:50] Art Bell:  
+And this were to occur, based on current technology,
+
+[00:24:54] John Zajac:  
+Right.
+
+[00:24:54] Art Bell:  
+How many people, if anybody, would survive?
 
 [00:24:58] John Zajac:  
 Maybe, you know, handfuls of people would survive. Let me give you a for instance. For instance, in the American arsenal, we talk about having 10,000 nuclear weapons, thermonuclear weapons. The Russians claim to have 9,000 or 10,000, but our resources suggest perhaps 40,000. However, the average size of the American arsenal is about half a megaton. It's roughly a little bit bigger than that, approaching one megaton for the Russians.
@@ -344,7 +356,13 @@ Well, you know, one blast would be enough to do it, but we might not have the lu
 
 You know, here on planet Earth, it's kind of interesting. People have looked at the farm - at the Farmers' Almanac for years and said, "Gee, isn't it funny? They, they have a whole bunch of things which kind of tend to make sense that come true." And one of them is, is that a severe winter always has an early snowfall. But that's not coincidence. That's absolute fact. And the reason why is, is when the first snow, snow falls, the white area reflects 97% of the sunlight coming in, guaranteeing the temperatures directly after snowfall to be cooler than they would have been if there wasn't the snowfall, causing additional precipitation in the form of snow, causing additional sunlight to be reflected, therefore causing the winter to be more severe.
 
-In fact, scientists have recently put together reasons why we have colder winters, or some - one of the reasons for having some colder winters, and it's got to do with whether or not the first snowfall takes place on the northern or the southern slopes of the Tibetan Mountains. They say, "Now, wait a minute. That's for sure the other side of the globe. What's going on?" Right. Well, what happens is, is that with the first snowfall, just as we've mentioned, additional sunlight's reflected, causing a colder region. Hot and cold cause high and low pressure areas, and as the jet stream smacks into the Tibetan Mountains, it needs to make a choice whether to go over the - you know, go up and around the north or down around the south. However, when it moves around the Tibetan Mountains, it sets up a pattern which tends - I use the word "tends" here carefully - which tends to encourage either northern or southern movement of the jet stream around the rest of the hemisphere. Therefore, the first snowfall in Tibet can very much affect what we see in terms of our winter, because our weather patterns are very much controlled by the jet stream.
+In fact, scientists have recently put together reasons why we have colder winters, or some - one of the reasons for having some colder winters, and it's got to do with whether or not the first snowfall takes place on the northern or the southern slopes of the Tibetan Mountains. They say, "Now, wait a minute. That's for sure the other side of the globe. What's going on?"
+
+[00:28:20] Art Bell:  
+Right.
+
+[00:28:21] John Zajac:  
+Well, what happens is, is that with the first snowfall, just as we've mentioned, additional sunlight's reflected, causing a colder region. Hot and cold cause high and low pressure areas, and as the jet stream smacks into the Tibetan Mountains, it needs to make a choice whether to go over the - you know, go up and around the north or down around the south. However, when it moves around the Tibetan Mountains, it sets up a pattern which tends - I use the word "tends" here carefully - which tends to encourage either northern or southern movement of the jet stream around the rest of the hemisphere. Therefore, the first snowfall in Tibet can very much affect what we see in terms of our winter, because our weather patterns are very much controlled by the jet stream.
 
 In fact, when we look at the weather patterns we've had lately with droughts and so forth, we see that it's really because the jet streams are not where they - we typically want to find them. Our droughts in California have been caused because the jet stream has been about 400 miles too far north. It's been raining buckets up in Washington, Oregon, but California has been having Mexican weather and has been very, very dry, causing a six-year drought and mandatory water rationing, cutback of agriculture and so forth in California, the most productive area in the country, by the way, for produce. We produce more - more produce is produced in California. And by produce, we're talking about fruits and vegetables, not particularly wheat, than any place else in the country. But many of the orchards have been forced to literally have their trees die for lack of water and so forth because of our long drought.
 
@@ -512,7 +530,7 @@ Oh, good.
 [00:43:03] John Zajac:  
 However, that may not be the only cause for such things to occur. So it's not the black body, figuratively called the Nemesis, that would necessarily cause this. But if anything's out there that far, barely held on to our sun's gravity, it too may have changed its path and so forth. So we really don't know. That's the whole mystery here, is that we have barely understood some of what's going on, understanding why it may fall out of balance. If we had a real good handle on when things would fall out and when we'd be in deep straits, that would make, make things easier. Right now, we're just barely smart enough to understand that these conditions occur and they could fall out of balance quickly.
 
-The - what we're talking about is whether or not mankind, with its infinite wisdom and technological abilities, would just simply send up our nukes and blast the thing out of the sky. Well, it's kind of interesting that even just recently on CBS News, and I'm talking just three days ago, they were saying, yes, this is one of the few natural disasters that, that modern science can, can prevent. We can't prevent hurricanes. Not exactly true. We could nuke those too, I know. Predict or stop earthquakes? Something we really should talk about later on. We can't do those type of things. Climatic change, but sure, big rocks flying through space. Yeah, we can blast those puppies out of the sky.
+The - what we're talking about is whether or not mankind, with its infinite wisdom and technological abilities, would just simply send up our nukes and blast the thing out of the sky. Well, it's kind of interesting that even just recently on CBS News, and I'm talking just three days ago, they were saying, yes, this is one of the few natural disasters that, that modern science can, can prevent. We can't prevent hurricanes. Not exactly true. We could nuke those too, I suppose. We can't, you know, predict or stop earthquakes. Something we really should talk about later on. We can't do those type of things. Climatic change, but sure, big rocks flying through space. Yeah, we can blast those puppies out of the sky.
 
 But think about it for one second. Number one, we don't have any deep space probes. Number two, we don't have a Saturn V anymore, which it - which was required to get to the moon.
 
@@ -602,7 +620,13 @@ And it's kind of interesting as we approach the close of the bottom here of the 
 
 And indeed, Miguel de Nostradamus speaks of - and he's misinterpreted very widely - but speaks of great devastation happening on planet Earth because of climatic changes, great drought, and pestilence, probably due to food shortages and so forth as well, when the great comet makes its run, and that was from other quatrains shown to be in the latter part of the 20th century, and everyone said, "Ah, Halley's Comet. Halley's Comet. Nostradamus is predicting worldwide drought and famine in 1986."
 
-But that's not true, and it wasn't true for several reasons. He was speaking of an unknown comet because it does things that Halley's never could come close to doing, including drying up the lakes and rivers and so forth. Not to say we don't have drought and famine presently, but not on the scale that Nostradamus was talking about it being severe worldwide. Right. So Miguel de Nostradamus, it was talking about this great comet - when the great comet makes its run - that all of these universal effects of Earth start changing.
+But that's not true, and it wasn't true for several reasons. He was speaking of an unknown comet because it does things that Halley's never could come close to doing, including drying up the lakes and rivers and so forth. Not to say we don't have drought and famine presently, but not on the scale that Nostradamus was talking about it being severe worldwide.
+
+[00:52:43] Art Bell:  
+Right.
+
+[00:52:44] John Zajac:  
+So Miguel de Nostradamus, it was talking about this great comet - when the great comet makes its run - that all of these universal effects of Earth start changing.
 
 John in the Book of Revelation also speaks of a time when a great mountain, flaming mountain, is hurled onto the Earth, and that it destroys a great city. It's called Babylon, but it's a representation of Babylon, a place of sin, if you will, but where a great trade center. For he says that all the merchants at sea will wail and grind their teeth, saying, "But what city could compare to this great city?" Which would cause, by the way, because of its impact, a worldwide earthquake that would leave, quote-unquote, "no island left in the sea, no mountain left in its place."
 
@@ -1014,8 +1038,12 @@ Yeah. Well, either way, most people would say 365 and a quarter, which would be 
 
 Bottom line is, the exact length of the Earth year is 365.24 days, something that the average citizen is not quite aware of, something that we didn't adopt throughout the world until roughly George Washington's time, 200 years ago. Yet 4,614 years ago, built into the Great Pyramid, is this wonderful little thing called the exact length of the Earth day.
 
-We've also heard that the Great Pyramid points perfectly due north. That is not true. It is off by six minutes of arc. Now, each degree, you know, 260 degrees in a circle. You could break a circle down into 60 minutes, and it's off by six of those minutes. Okay.
+We've also heard that the Great Pyramid points perfectly due north. That is not true. It is off by six minutes of arc. Now, each degree, you know, 260 degrees in a circle. You could break a circle down into 60 minutes, and it's off by six of those minutes.
 
+[01:21:16] Art Bell:  
+Okay.
+
+[01:21:18] John Zajac:  
 Turns out that in the International Geophysical Year, modern science, in its infinite wisdom, decided to build a perfect monument to the Earth and decided to point it due north. Oh, I'm sorry. I said that the Great Pyramid was off by six minutes of arc. That's not true. It's off by three minutes of arc. The best that science could do in building that monument was to make one six minutes of arc off, twice the error of the Great Pyramid. But since the Great Pyramid was built, there has been a movement of the North Pole. In moving that backwards as best we possibly can, 4,600 years, we find that the Great Pyramid pointed to 0.001 minutes of arc when it was first built.
 
 [01:22:03] Art Bell:  
@@ -1052,14 +1080,30 @@ In any case, from that point, he says, if I measure in what he called sacred Jew
 Yes.
 
 [01:27:10] John Zajac:  
-What he does then is looks closely at that triangle that we mentioned. The horizontal floor of the Queen's Chamber intersects the ascending passage right at the beginning of that chamber. And again, if we consider this a triangle, the horizontal leg would be equal to the beginning of that great passage opening, if you will, and that coincides not only with the year 33 A.D., but the Great Pyramid, measured by laser and other techniques, is the most heavily measured structure on planet Earth, measured to thousandths of an inch, comes out to not only a year, but they can actually pick the day, and that comes up to the year 33 A.D. on April 3rd, coinciding with the crucifixion of one man of Earth that we call Jesus Christ. Right. If we look further at that triangle, we will see that where the corner of the triangle comes together, comes together on September 29th, 2 B.C. Christ's birth.
+What he does then is looks closely at that triangle that we mentioned. The horizontal floor of the Queen's Chamber intersects the ascending passage right at the beginning of that chamber. And again, if we consider this a triangle, the horizontal leg would be equal to the beginning of that great passage opening, if you will, and that coincides not only with the year 33 A.D., but the Great Pyramid, measured by laser and other techniques, is the most heavily measured structure on planet Earth, measured to thousandths of an inch, comes out to not only a year, but they can actually pick the day, and that comes up to the year 33 A.D. on April 3rd, coinciding with the crucifixion of one man of Earth that we call Jesus Christ.
 
-You say, "Wait a minute, wait a minute. Christ was born in the year one." So most people think, I suppose, think he was born in the year zero, but there was never a year zero, so it had to been born in the year one. Right. But there's a two-year error in our calendar, and in the past we always used the same references going back, and we used the reigns of kings to determine how long ago things took place, and one king in history ruled twice, second time under a different name, caused the two-year error in our calendars. So indeed, we now know that Christ was probably born in the year 2 B.C. Some will argue 3 B.C., but basically we know this error in our calendar. It's about two years. Two years places it into the BC two.
+[01:27:59] Art Bell:  
+Right.
+
+[01:28:00] John Zajac:  
+If we look further at that triangle, we will see that where the corner of the triangle comes together, comes together on September 29th, 2 B.C. Christ's birth.
+
+You say, "Wait a minute, wait a minute. Christ was born in the year one." So most people think, I suppose, think he was born in the year zero, but there was never a year zero, so it had to been born in the year one.
+
+[01:28:21] Art Bell:  
+Right.
+
+[01:28:22] John Zajac:  
+But there's a two-year error in our calendar, and in the past we always used the same references going back, and we used the reigns of kings to determine how long ago things took place, and one king in history ruled twice, second time under a different name, caused the two-year error in our calendars. So indeed, we now know that Christ was probably born in the year 2 B.C. Some will argue 3 B.C., but basically we know this error in our calendar. It's about two years. Two years places it into the BC two.
 
 So here we have this Christ triangle, as it's called. The Christ triangle depicts three dates depending upon which leg you measure: either Christ's birthday, his crucifixion, or the other leg comes up at October 14th, 29 A.D., the date of his baptism.
 
 Interestingly, if we take that Christ angle, keeping the angle very precise, and it is very precise. It's 26 degrees, 28 minutes, 9.63 seconds. Trust me, nothing gets more accurate than those numbers. You place that over an area of - on a map of the Middle East or where the Great Pyramid is. Putting that triangle exactly as depicted here over that - over the Great Pyramid itself, so that one of the corners of the Great Pyramid, we find that there is a horizontal line running parallel to the equator. The other line goes right through Bethlehem. Goes right through Bethlehem. In fact, if standing on the Great Pyramid, one would see the sun rise literally on the longest day of the year directly over Bethlehem.
 
+[01:29:59] Art Bell:  
+Bethlehem.
+
+[01:30:00] John Zajac:  
 So what we have is something that is mind-boggling. What we have is a structure using science, modern science can understand but can't duplicate. That is putting together a prophetic message of the future, for it was built 4,614 years ago, talking about the greatest natural event or the greatest event to affect mankind on planet Earth to be a person born in Bethlehem in the year 2 B.C., the way our calendar counts, and that is absolutely mind-boggling. For whoever built this could no longer be just a clever Martian understanding science, technology, and the Earth, but has to be someone who is able to either foresee the future thousands of years in advance or control the future so importantly that far in advance that we could only call it supernatural. If you combine that with the fact that this is obviously a message of a spiritual leader, you end up with an amazing paradox that it can't be a human, and it really can't be, quote-unquote, intelligent life forms from another planet.
 
 [01:31:14] Art Bell:  
@@ -1401,7 +1445,13 @@ Absolutely. If I wanted to find my birth date by finding the 77th tier, two inch
 
 However, one must realize that if you want to contrive things, tell me how. All we looked at is the height of the pyramid, its periphery. Period. There's nothing contrived about that. When we got into the pyramid, all we measured was, was the length of the passages, period. And we used the same unit of measure throughout from the outside to the inside. So if you want to contrive things, be my guest. But it's really hard to contrive things.
 
-When you talk about Barney and the number 666, well, 666 is easy to buy. Who said it was Ronald Reagan in his house address? Yeah, that's right. 666 is not an exclusive number, and they tried to get there. The trick is going the other way. If you look at something and only measure its height and its periphery and the length of passages, all in the same measurement, and all these things fit in place, that's not being contrived.
+When you talk about Barney and the number 666, well, 666 is easy to come by. Who said it was Ronald Reagan in his house address?
+
+[01:47:31] Art Bell:  
+Yeah, that's right.
+
+[01:47:32] John Zajac:  
+666 is not an exclusive number, and they tried to get there. The trick is going the other way. If you look at something and only measure its height and its periphery and the length of passages, all in the same measurement, and all these things fit in place, that's not being contrived.
 
 [01:47:45] Art Bell:  
 All right, what about graduate student projects that have created pyramids?

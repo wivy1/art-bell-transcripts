@@ -97,7 +97,7 @@ Sure,
 Kind of an orange. I call it a salmon color, not quite orange and not quite pink, but an orangish glow.
 
 [00:07:14] Art Bell:  
-All right, I should tell you that I've got a report here from a listener that said the newest round of lights over Phoenix, according to Channel Five, they're reporting the Air Force said the lights were, get this, once again flares being deployed over the very Goldwater Gunnery Range located south of Gila Bend. Now they're saying that the flares were oddly bright and large due to the high moisture content of the air and the pollution of the air over Phoenix. Does that sound like? Do you believe it could be flares?
+All right, I should tell you that I've got a report here from a listener that said the newest round of lights over Phoenix, according to Channel Five, they're reporting the Air Force said the lights were, get this, once again flares being deployed over the Barry Goldwater Gunnery Range located south of Gila Bend. Now they're saying that the flares were oddly bright and large due to the high moisture content of the air and the pollution of the air over Phoenix. Does that sound like? Do you believe it could be flares?
 
 [00:07:50] Caller 1 (David Johnson):  
 Well, I'm not too sure if I've ever seen flares that I could judge that by. But the lights were down from where from my vantage point down over South Mountain towards the Sierra Estrella Mountains, which are just to the southwest of Phoenix.
@@ -166,7 +166,13 @@ Well, it appeared that way, and that's why after I landed, I thought it was unus
 Well, David, I really appreciate it. Did you have a conversation with your first officer about all of this afterwards?
 
 [00:11:28] Caller 1 (David Johnson):  
-Oh yeah, as not a detailed conversation because it was our last flight. We both left to go home, but I'm we talked about the fact that they were unusual, and I and after we had parked the airplane, I said to him, I said, you know, those kind of look similar to what I had seen on some video about a month or two ago. I saw some video on one of the TV shows in the- of the March 13th famous lights in Phoenix, right? And the difference being the lights that I saw in the video were, I believe, in like a wedge or a V formation.
+Oh yeah, as not a detailed conversation because it was our last flight. We both left to go home, but I'm we talked about the fact that they were unusual, and I and after we had parked the airplane, I said to him, I said, you know, those kind of look similar to what I had seen on some video about a month or two ago. I saw some video on one of the TV shows in the-
+
+[00:11:53] Art Bell:  
+Of the March 13th famous lights in Phoenix.
+
+[00:11:56] Caller 1 (David Johnson):  
+Right. And the difference being the lights that I saw in the video were, I believe, in like a wedge or a V formation.
 
 [00:12:02] Art Bell:  
 That's correct.
@@ -184,13 +190,19 @@ Since 1983.
 How many times have you seen something like this?
 
 [00:12:22] Caller 1 (David Johnson):  
-Like the lights I saw.
+Like the lights I saw?
 
 [00:12:23] Art Bell:  
-Yes, sir. Never?
+Yes, sir.
 
-[00:12:27] Caller 1 (David Johnson):  
-Never. No. I mean, I've seen lights in the air, and usually it's landing lights or things like that, but nothing. And the color is what really struck me is that odd orange glow, and it kind of they pulsed. They'd get slightly brighter and slightly dim.
+[00:12:24] Caller 1 (David Johnson):  
+Never.
+
+[00:12:25] Art Bell:  
+Never?
+
+[00:12:26] Caller 1 (David Johnson):  
+No. I mean, I've seen lights in the air, and usually it's landing lights or things like that, but nothing. And the color is what really struck me is that odd orange glow, and it kind of they pulsed. They'd get slightly brighter and slightly dim.
 
 [00:12:45] Art Bell:  
 Was there an unusual amount of pollution over Phoenix that night?
@@ -311,7 +323,13 @@ Okay, and answer the question one at a time.
 Okay. All right.
 
 [00:22:08] Art Bell:  
-There are there were experiments that went on in Japan and were given up. I understand. In Europe, they are ongoing, and they believe that they have cold fusion well underway. But the American scientists who invented it had to flee to Europe. So the amount of news we get on the progress of cold fusion slim and none. I don't have much information for you. I'm sorry. Okay. You know what's going on over there, not here.
+There are there were experiments that went on in Japan and were given up. I understand. In Europe, they are ongoing, and they believe that they have cold fusion well underway. But the American scientists who invented it had to flee to Europe. So the amount of news we get on the progress of cold fusion is slim and none. I don't have much information for you. I'm sorry.
+
+[00:22:35] Caller 3:  
+Okay.
+
+[00:22:35] Art Bell:  
+You know, it's going on over there, not here.
 
 [00:22:37] Caller 3:  
 Yeah. Okay. The other one was many months ago. Somebody had called in a few times over a hole that they had in Washington.
@@ -323,13 +341,19 @@ Mel's hole.
 Yeah. Yeah, it was several miles deep or something.
 
 [00:22:53] Art Bell:  
-Well, it had no.
+Well, it had no appa-
 
 [00:22:55] Caller 3:  
-I mean, the military took it over.
+I mean, the military took it over?
 
 [00:22:58] Art Bell:  
-That's the way the story goes. Yes.
+That's the way the story goes.
+
+[00:22:59] Caller 3:  
+And that's the-
+
+[00:22:59] Art Bell:  
+Yes.
 
 [00:23:00] Caller 3:  
 That's the last that we know?
@@ -680,10 +704,16 @@ I am okay. You're back in action.
 Yes, it would appear so.
 
 [00:30:52] Caller 7:  
-I'm glad to hear it. New to the program. Listen for about six months, and this is the first time I've gotten through. Okay. Amazing. I think about a month ago.
+I'm glad to hear it. New to the program. Listen for about six months, and this is the first time I've gotten through.
+
+[00:31:00] Art Bell:  
+Okay.
+
+[00:31:00] Caller 7:  
+Amazing. I think about a month ago.
 
 [00:31:06] Art Bell:  
-Where are you?
+Mm-hmm. Where are you?
 
 [00:31:07] Caller 7:  
 I'm in Ohio.
@@ -821,7 +851,13 @@ Reserves?
 Yeah, the UN, the land grabs.
 
 [00:33:48] Art Bell:  
-What about them? What has the UN taken?
+What about them?
+
+[00:33:50] Caller 8:  
+Well-
+
+[00:33:50] Art Bell:  
+What has the UN taken?
 
 [00:33:52] Caller 8:  
 Oh my goodness gracious! My daughter went into the website today and called me back and said, "Mom, you won't believe it. Millions of acres. A woman in Montana, her land was taken. She has relocated in Maine. Her land was taken, and they made it a no-noise area."
@@ -925,8 +961,11 @@ Oh my!
 [00:37:41] Art Bell:  
 I mean, it's getting gross.
 
-[00:37:42] Art Bell:  
-Yeah. There's no question. In fact, I've got a really gross story here someplace about exactly this kind of thing. That's going to be buried. But I'm just getting story after story after story after story. I mean, this kind of thing is going on everywhere now. We are moving into an area with this cloning business that is really beginning to frighten me a little bit. Yeah. Here, here, check this one out. This is from United. Would it be man or mate? That's M A P E. Scientist wants to mate human creature and have mapes in the world. A mape presumably is what you would get if you crossbred a man and an ape. Creation of this hybrid by artificial mating-get this-artificial mating between humans and apes recently was proposed by Dr. Sydney William Britton, University of Virginia psychologist, said that it was scientifically possible and might help our hairy forest cousins speed up their evolution, bring them out of the woods and into civilized sidewalks.
+[00:37:42] Caller 10 (Lulu):  
+Yeah.
+
+[00:37:43] Art Bell:  
+There's no question. In fact, I've got a really gross story here someplace about exactly this kind of thing. That's going to be buried. But I'm just getting story after story after story after story. I mean, this kind of thing is going on everywhere now. We are moving into an area with this cloning business that is really beginning to frighten me a little bit. Yeah. Here, here, check this one out. This is from United. Would it be man or mate? That's M A P E. Scientist wants to mate human creature and have mapes in the world. A mape presumably is what you would get if you crossbred a man and an ape. Creation of this hybrid by artificial mating-get this-artificial mating between humans and apes recently was proposed by Dr. Sydney William Britton, University of Virginia psychologist, said that it was scientifically possible and might help our hairy forest cousins speed up their evolution, bring them out of the woods and into civilized sidewalks.
 
 [00:38:51] Caller 10 (Lulu):  
 We might wind up with something like those prehistoric fossils they find.

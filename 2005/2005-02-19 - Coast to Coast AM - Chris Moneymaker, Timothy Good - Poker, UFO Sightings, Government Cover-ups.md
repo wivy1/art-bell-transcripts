@@ -1810,11 +1810,11 @@ All right. Well, it's a reasonable enough question. If it's a genetic connection
 [02:37:32] Timothy Good:  
 Well, I think indirectly the maybe you know the whole planet has been affected in some way by genetic manipulation going way, way back.
 
-[02:37:43] Art Bell:  
-So one way or the other -
+[02:37:42] Art Bell:  
+Huh. So one way or the other -
 
 [02:37:45] Timothy Good:  
-I don't. I you know, one way or the other, I can't say that I know that to be a fact. But you know, it's my belief that there was genetic manipulation of primitive man when we first made our appearance on this planet.
+But I don't- I, you know, one way or the other, I can't say that I know that to be a fact. But you know, it's my belief that there was genetic manipulation of primitive man when we first made our appearance on this planet.
 
 [02:38:03] Art Bell:  
 Another question would be, and I think I'll ask you: Do you think that there's any possibility that we are not the first? And by that I mean the first intelligent occupants of Earth.
@@ -1919,7 +1919,13 @@ I absolutely agree.
 Because that's my beliefs, and you know what? Let me say this, Art. I believe you're a man that's searching. I really feel that. I've listened to you for almost a year, and God, I hope you find the true hope.
 
 [02:44:51] Art Bell:  
-Well, answer my question though. I know it's hard, but answer it anyway. If it turned out irrefutably that they were our creators, not the way it's in the Bible, that would put you in tilt, wouldn't it?
+Well, answer my question though. I know it's hard, but answer it anyway. If it turned out irrefutably that they were our creators, not the way it's in the Bible-
+
+[02:45:00] Caller 6 (Rick):  
+Mm-hmm.
+
+[02:45:01] Art Bell:  
+That would put you in tilt, wouldn't it?
 
 [02:45:03] Caller 6 (Rick):  
 Well, I guess that would. Well, let me just say this. Okay, I understand that. If there is a God that is a perfect God, right, and makes no mistakes, then why would He make the horrible mistake of sending His Son to be our Savior?
@@ -1985,7 +1991,7 @@ I did indeed, and we talked about that. He came on the show in August with Georg
 Yeah, I was going to ask you.
 
 [02:48:31] Timothy Good:  
-And then these unidentified submarine objects appeared in a completely smooth sea. The sea suddenly went smooth. Two circular craft and two triangular crafts with all sorts of lights on them came up from the sea and the scene, and there's a lot, lot more to that story. But I don't want to compromise Bill in any way, and I don't want to compromise my own investigations because I am in touch with some naval people about this case.
+And then these unidentified submarine objects appeared in a completely smooth sea. The sea suddenly went smooth. Two circular craft and two triangular craft with all sorts of lights on them came up from the sea and the scene, and there's a lot, lot more to that story. But I don't want to compromise Bill in any way, and I don't want to compromise my own investigations because I am in touch with some naval people about this case.
 
 [02:48:59] Caller 7 (Kerry):  
 Ah, well, I'll let him know. Okay.
@@ -1994,19 +2000,19 @@ Ah, well, I'll let him know. Okay.
 Sorry?
 
 [02:49:02] Caller 7 (Kerry):  
-I'll let him know because I tried to get hold of him tonight, but I couldn't get a hold of him.
+I'll let him know because I tried to get hold of him tonight, but I couldn't get a hold of him. I wanted him to-
 
 [02:49:08] Timothy Good:  
-I want- he's not on the internet, of course, and I was going to phone him, but it was it just slipped my mind at the last time, and I and so forth. But I because I would have liked him. Usually, he listens to this show always.
+I want- he's not on the internet, of course, and I was going to phone him, but it was it just slipped my mind at the last time, and I and so forth. But I because I would have liked him. Usually, he listens to this show always, so-
 
 [02:49:21] Caller 7 (Kerry):  
 Yeah, I don't know where he is tonight. I tried to get a hold of him.
 
 [02:49:24] Timothy Good:  
-Give him my warmest regards.
+Yeah. Give him my warmest regards.
 
 [02:49:25] Art Bell:  
-I can tell you this: he wouldn't have a chance of getting in. We've got you know every single phone line is locked up. Internet, you're on the air with Timothy Good. Hello.
+Well, I can tell you this: he wouldn't have a chance of getting in. We've got you know every single phone line is locked up. Internet, you're on the air with Timothy Good. Hello.
 
 [02:49:35] Caller 8 (Patrick):  
 Hello.

@@ -1533,7 +1533,13 @@ Don't we all?
 Yeah. On their - on how the ghosts will be in the future, you know. I mean, there is so much turmoil.
 
 [01:33:03] Art Bell:  
-Well, we are the future ghosts, and then as they will then be. One other question, and that is about suicides, Barbara. Have you discerned anything at all about suicides versus natural or even unnatural deaths?
+Well, we are the future ghosts, and then as they will then be. One other question, and that is about suicides, Barbara.
+
+[01:33:14] Barbara McBeath:  
+Mm-hmm.
+
+[01:33:15] Art Bell:  
+Have you discerned anything at all about suicides versus natural or even unnatural deaths?
 
 [01:33:25] Barbara McBeath:  
 I've known some people that have committed suicide, and their families have all experienced activity. They're. I don't believe their soul and their spirit is at peace after they've died. I think they're still in turmoil.
@@ -2162,10 +2168,16 @@ Oh, sorry. How's this?
 Better.
 
 [02:10:47] Caller 12 (Robert):  
-Okay. Cool. Anyways, me and my cousin, we usually go to these.
+Okay. Cool. Anyways, me and my cousin, we usually go to these -
 
 [02:10:56] Art Bell:  
-Robert again. Robert, you and I have to have a talk. This call isn't going to work. I, you've called me about six times now, still not having fixed whatever it is going on. I'm so sorry with your audio, but you're going to have to work on that. Here's what I recommend: there is a Skype Echo server, Robert, and you can call it, talk to it, and it will play back your audio, and then you'll hear what your audio is doing. I'm terribly sorry we can't get you on. I really truly am, but you've tried that about half dozen times now with the same setup, and it's just not going to do the job. So, try the Skype Echo; it will work for you. It's pretty cool, anyway. So, let's try this one on Skype. Hello.
+Robert, again. Robert -
+
+[02:10:59] Caller 12 (Robert):  
+Oh, s-
+
+[02:10:59] Art Bell:  
+You and I have to have a talk. This call isn't going to work. I, you've called me about six times now, still not having fixed whatever it is going on. I'm so sorry with your audio, but you're going to have to work on that. Here's what I recommend: there is a Skype Echo server, Robert, and you can call it, talk to it, and it will play back your audio, and then you'll hear what your audio is doing. I'm terribly sorry we can't get you on. I really truly am, but you've tried that about half dozen times now with the same setup, and it's just not going to do the job. So, try the Skype Echo; it will work for you. It's pretty cool, anyway. So, let's try this one on Skype. Hello.
 
 [02:11:44] Caller 13:  
 Hello.

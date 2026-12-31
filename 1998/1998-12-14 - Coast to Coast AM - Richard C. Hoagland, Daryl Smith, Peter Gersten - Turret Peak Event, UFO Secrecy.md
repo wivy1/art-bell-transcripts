@@ -468,7 +468,7 @@ Yeah, I was after going through our long journey through the night. I was in the
 And Kevin is still not totally back to normal.
 
 [00:30:34] Daryl Smith:  
-Yeah, me, I'm pretty much back to normal. My voice is not 100% there, but I'm back to normal. And Kevin -
+Yeah, me, I'm pretty much back to normal. My voice is not 100% there, but I'm back to normal. And Kevin is still -
 
 [00:30:39] Art Bell:  
 I understand that according to some doctors' reports, you very nearly died?
@@ -743,10 +743,10 @@ My, my. That's quite a background. What takes you from that very solid legal bac
 Well, when I was a kid, I was interested in two subjects, and that was mysteries and UFOs. I wasn't even interested in science fiction for some reason, and I guess because UFOs, at least at that time, and probably to a certain extent to this time, is the greatest mystery of all time. So I had a fascination. I guess it was part of my program, the reason that I'm here. And there came a time when I could professionally use my talents to get involved in UFOs, and I did that. And without getting into the details, because that was 1977, and there's a lot of things going on now. And I live in the present moment, and the past is the past. But in any event, I represented the Central - I represented the - That's going to be great. You know, David Oates. David Oates doesn't have to reverse that.
 
 [00:45:41] Art Bell:  
-I know where that was going.
+Yeah, I knew where that was going.
 
 [00:45:42] Peter Gersten:  
-You got me now.
+Oh, you got me now.
 
 [00:45:43] Art Bell:  
 Did you actually do that?
@@ -818,13 +818,7 @@ Well, I think it's just typical. I don't know if we have any absolute rights in 
 Are you serious? That's the case they made.
 
 [00:50:32] Peter Gersten:  
-Well, that's the inference they made. They didn't come out and say it, but they inferred that, well, maybe this is a true UFO, and thus we are not responsible.
-
-[00:50:41] Art Bell:  
-Ah, so
-
-[00:50:42] Peter Gersten:  
-It's and but it would be Catch-22. Even if we could prove it was theirs, they would invoke. There's a discretionary I forgot power associated with sovereign immunity. They're allowed to test certain devices, certain experimental devices, without the responsibility of any injury.
+Well, that's the inference they made. They didn't come out and say it, but they inferred that, well, maybe this is a true UFO, and thus we are not responsible. So it's - and - but it would be Catch-22. Even if we could prove it was theirs, they would invoke. There's a discretionary I forgot power associated with sovereign immunity. They're allowed to test certain devices, certain experimental devices, without the responsibility of any injury.
 
 [00:50:59] Art Bell:  
 Now, reflecting on last hour's testimony, eyewitness testimony about what happened at Turret Peak, one could begin to talk about not only a single person's rights, but many, many, many people's rights not to be experimented upon without their knowledge. Yes? No?
@@ -1148,10 +1142,10 @@ That would make a great sitcom.
 It would make actually a great trial because they would be required to prove something they're never going to be able to prove.
 
 [01:08:08] Peter Gersten:  
-Yeah, it's interesting, Art, because part of my I guess programming involves a trial. I wrote about it in The Ultimate Secret. Some of the things I wrote about in The Ultimate Secret, a day after I took the bar exam in Arizona, basically starting to come true. And in that story, there is a trial. Now, I don't know if I'm going to be representing Richard in the trial myself, but there is some type of trial that's in this story. So I can see myself back in the courtroom arguing. I don't know what yet, but I would guess it has something to do with sovereignty and our right of self determination.
+Yeah, it's interesting, Art, because part of my I guess programming involves a trial. I wrote about it in The Ultimate Secret. Some of the things I wrote about in The Ultimate Secret, a day after I took the bar exam in Arizona, basically starting to come true. And in that story, there is a trial. Now, I don't know if I'm going to be representing Richard in the trial myself, but there is some type of trial that's in this story. So I can see myself back in the courtroom arguing. I don't know what yet, but I would guess it has something to do with sovereignty and our right of self determination. How about that?
 
 [01:08:48] Art Bell:  
-How about that? That's pretty basic, all right.
+That's pretty basic, all right.
 
 [01:08:49] Peter Gersten:  
 Yeah, right. Any, you know,
@@ -1159,8 +1153,8 @@ Yeah, right. Any, you know,
 [01:08:52] Art Bell:  
 Sovereignty and our right of self determination.
 
-[01:08:54] Peter Gersten:  
-I think that's the scenario that we are being basically set up for every sentient life. This is my story. This is what I've been told. It has only to do with me. I believe that every sentient life form, and we are a sentient life form, comes to a place and where whether they're entitled, whether they have a right to sovereignty and self determination is tested. I think that is coming to the local theater in our neighborhood now. I think we're going to be tested to see if we can maintain our right of sovereignty, or will we give it up to something or someone else again?
+[01:08:53] Peter Gersten:  
+And self determination. 'Cause I think that's the scenario that we are being basically set up for every sentient life. This is my story. This is what I've been told. It has only to do with me. I believe that every sentient life form, and we are a sentient life form, comes to a place and where whether they're entitled, whether they have a right to sovereignty and self determination is tested. I think that is coming to the local theater in our neighborhood now. I think we're going to be tested to see if we can maintain our right of sovereignty, or will we give it up to something or someone else again?
 
 [01:09:36] Art Bell:  
 How close do you think we are to that crunch point?

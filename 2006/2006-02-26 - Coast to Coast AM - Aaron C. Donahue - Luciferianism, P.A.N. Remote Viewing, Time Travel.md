@@ -1868,13 +1868,16 @@ Well, that's why you would be an excellent practitioner of PAN. By the way, you 
 All right. So in other words, you're really telling him that there is no proof you can offer him now, other than perhaps the lottery numbers you hit or whatever. He's got to experience this for himself.
 
 [02:07:00] Aaron C. Donahue:  
-Well, right from here through the internet, he can't touch or experience this thing the way he can firsthand. That's all I'm saying. I do have proof, by the way. I have I haven't released the movies of the demons. I have not released the movies of the UFOs that we have called down. There are many things that I'm not ready to release, but when I do, they're undeniable. Right now, I'm only allowed to release the proof that I can see the future through numbers. Now, if I can see the future through the lottery and prove it to you, then when I say the Earth is dying, and you look at the empirical evidence, you look at the data that's available today, then you can come safely to a conclusion and join me into level two truth and say, "Yes, he's right. We're in trouble. Let's do something together. Let's really raise consciousness and do something about this problem. We have first identified it." So, your, I think I, I do know that people who pay attention to details such as you do would be an excellent practitioner of PAN. And so, I want to invite you to learn this and explore it. And of course, I have proof.
+Well, right from here through the internet, he can't touch or experience this thing the way he can firsthand. That's all I'm saying. I do have proof, by the way. I have I haven't released the movies of the demons. I have not released the movies of the UFOs that we have called down. There are many things that I'm not ready to release, but when I do, they're undeniable. Right now, I'm only allowed to release the proof that I can see the future through numbers. Now, if I can see the future through the lottery and prove it to you, then when I say the Earth is dying, and you look at the empirical evidence, you look at the data that's available today, then you can come safely to a conclusion and join me into level two truth and say, "Yes, he's right. We're in trouble. Let's do something together. Let's really raise consciousness and do something about this problem. We have first identified it." So, your, I think I, I do know that people who pay attention to details such as you do would be an excellent practitioner of PAN. And so, I want to invite you to learn this and explore it. And of course, I have proof, but there's no way I can do it -
 
 [02:08:00] Caller 13:  
-You remind me of a few of the old managers I had at call centers. But thanks for the offer, anyways.
+Man, you remind me of a few of the old managers I had at call centers. But thanks for the offer, anyways.
 
-[02:08:07] Aaron C. Donahue:  
-All right. If you're mentioning this, I mean, it's almost like you're just poking fun at it, not really making a clear, concise point about it. You should actually come here saying that you're going to do something, instead of say, "Well, yeah, thanks, but no thanks." Why did you call? Unless you're here to mock me.
+[02:08:08] Art Bell:  
+All right.
+
+[02:08:08] Aaron C. Donahue:  
+If you're mentioning this, I mean, it's almost like you're just poking fun at it, not really making a clear, concise point about it. You should actually come here saying that you're going to do something, instead of say, "Well, yeah, thanks, but no thanks." Why did you call? Unless you're here to mock me.
 
 [02:08:23] Caller 13:  
 I'm not mocking you, man.
@@ -2426,7 +2429,13 @@ Ultimate cycle. You're now part of it.
 East of the Rockies, your turn with Aaron Donahue.
 
 [02:27:43] Caller 22:  
-Yeah, I'd like to know how the experiment with Gabriel to hold and stop the other three archangels. How well has that affected them? And will the Gabriel eventually displace them entirely? And how will that direct human energies that have been directed toward the other archangels? Oh, thank you, John. How will that, like, you know, will that will Gabriel then become the medium through which all that orgone energy is redirected toward the great social change and other works?
+Yeah, I'd like to know how the experiment with Gabriel to hold and stop the other three archangels. How well has that affected them? And will the Gabriel eventually displace them entirely? And how will that direct human energies that have been directed toward the other archangels?
+
+[02:28:10] Aaron C. Donahue:  
+Oh, thank you, John.
+
+[02:28:10] Caller 22:  
+How will that, like, you know, will that will Gabriel then become the medium through which all that orgone energy is redirected toward the great social change and other works?
 
 [02:28:22] Art Bell:  
 All right.

@@ -451,7 +451,13 @@ Well, you might be right, and this scientist might be right. I never really thou
 Well, yeah, if we're going to live a hunting and gathering type existence, it have.
 
 [00:39:44] Art Bell:  
-Well, but we live. Hey, look! If it's cold, we heat the house. If it's hot, we cool the house. We prevent disease that otherwise would get us. We do all kinds of things that protect us and allow us to do things we would not ordinarily do, and protect us from things that ordinarily we would not be protected from. Now,
+Well.
+
+[00:39:45] Caller 6 (Tom):  
+But-
+
+[00:39:45] Art Bell:  
+We live and- Hey, look! If it's cold, we heat the house. If it's hot, we cool the house. We prevent disease that otherwise would get us. We do all kinds of things that protect us and allow us to do things we would not ordinarily do, and protect us from things that ordinarily we would not be protected from. Now,
 
 [00:40:04] Caller 6 (Tom):  
 And all that comes from technology.
@@ -472,7 +478,7 @@ Even you know he wouldn't have made it as a hunter-gatherer, unless he invented 
 It's a good counter argument. I'll give you that. It's a good counter argument.
 
 [00:40:37] Caller 6 (Tom):  
-When you narrow an evolutionary path,
+When you narrow an evolutionary path, it leads to specialization.
 
 [00:40:39] Art Bell:  
 And I want you to be. By the way, I want you to be right. I'm on your side. I would much rather believe what you're saying than I would what the scientists are saying.
@@ -609,8 +615,11 @@ Certain cemeteries that we go to.
 [00:53:50] Art Bell:  
 All right. Well, I don't think anybody wants to think that they're going to hang around their old rotting body once they're gone. You know, there's got to be something better than that waiting around. So it worries me that you find so many in cemeteries. Now, the two of you must have thought a lot about this, haven't you?
 
-[00:54:09] Barbara McBeath:  
-Oh yeah. Yes, we have, and I can't explain why there would be, especially like in this one that we go to that has always yielded up some of our best voices. Why there would be
+[00:54:09] Brendan Cook:  
+Oh yeah.
+
+[00:54:10] Barbara McBeath:  
+Yes, we have, and I can't explain why there would be, especially like in this one that we go to that has always yielded up some of our best voices. Why there would be
 
 [00:54:24] Art Bell:  
 So many,
@@ -946,13 +955,13 @@ Your son. I see. All right.
 I've adopted him and Jenny.
 
 [01:15:59] Art Bell:  
-I see. All right. Just sort of wanted to check. I've never asked about that, and so I thought it would.
+I see. All right. Just sort of wanted to check. I've never asked about that, and so I thought I would.
 
 [01:16:05] Barbara McBeath:  
 No, I've been happily married for 35 years, going on 36.
 
 [01:16:09] Art Bell:  
-Then I'm sorry.
+Then I'm sorry I even asked.
 
 [01:16:10] Barbara McBeath:  
 And it's not to Brendan, he hasn't been alive that long.
@@ -1522,13 +1531,16 @@ I believe they do. I think, in fact, those two that we played tonight, the Bye B
 Right.
 
 [01:53:18] Barbara McBeath:  
-They knew we were leaving.
+They-
 
 [01:53:19] Art Bell:  
 Good point. See Ya.
 
+[01:53:20] Barbara McBeath:  
+They knew we were leaving.
+
 [01:53:23] Art Bell:  
-See Ya is a is an interesting phrase.
+See Ya is an interesting phrase.
 
 [01:53:26] Barbara McBeath:  
 Yes.
@@ -2122,13 +2134,19 @@ Hi, I have a question for Barbara. I was wondering, you know, these EVP recordin
 Do you recall what it said?
 
 [02:25:12] Caller 11 (Angela):  
-Oh yeah, I have it.
+Oh yeah.
 
-[02:25:14] Art Bell:  
-What? What?
+[02:25:13] Art Bell:  
+What?
+
+[02:25:13] Caller 11 (Angela):  
+I have it.
+
+[02:25:13] Art Bell:  
+What? What, what, what?
 
 [02:25:14] Caller 11 (Angela):  
-Well, this woman was there was only four people in the Whaley House at the time: the head docent and I, and this woman and her husband. And she was really in tune with things going on in that house, and she kind of she tape recorded this. She was talking to them, asking them questions, saying, "You know, why are you here? You know, hello, hello, hello, hello, all of you." And all of a sudden, you hear this woman's voice, loud and clear, say, "Come." Twice, and I am not kidding you. I have never heard anything in my life like that. That really changed the way I felt about it. And I, you know, you've got some of my pictures posted on your website from the Whaley House.
+Well, this woman was- There was only four people in the Whaley House at the time: the head docent and I, and this woman and her husband. And she was really in tune with things going on in that house, and she kind of she tape recorded this. She was talking to them, asking them questions, saying, "You know, why are you here? You know, hello, hello, hello, hello, all of you." And all of a sudden, you hear this woman's voice, loud and clear, say, "Come." Twice, and I am not kidding you. I have never heard anything in my life like that. That really changed the way I felt about it. And I, you know, you've got some of my pictures posted on your website from the Whaley House.
 
 [02:26:06] Art Bell:  
 Might I ask what made you decide to begin to investigate EVP, ma'am?
@@ -2436,14 +2454,17 @@ Yeah, I believe we have talked about this before.
 [02:46:01] Art Bell:  
 And there's a really good answer to it. You don't seem to get things on DAT machines, and the answer probably is as follows: Most ghost manifestations, no matter how they are-physical, a light you see, a voice you hear, whatever-involve electromagnetic radiation. And tape recorders, obviously, with tape heads, are very sensitive electromagnetic devices, to imprint or to play back, very very sensitive, and so obviously if the mode is electromagnetic, then you can imagine that it would show up on a tape received on a tape head, but not in digital form, not at all in digital form. That's why tapes. Is that the right answer?
 
-[02:46:52] Brendan Cook:  
-Yes. Yes. And there's one other problem. We have had members use the little MiniDisc recorders and the DAT recorders.
+[02:46:52] Barbara McBeath:  
+Yes.
+
+[02:46:53] Brendan Cook:  
+Yes. And there's one other problem. We have had members use the little MiniDisc recorders and the DAT recorders.
 
 [02:47:01] Art Bell:  
 Right.
 
 [02:47:01] Brendan Cook:  
-The problem of digital static, which could actually sound somewhat like a voice.
+There's the problem of digital static, which could actually sound somewhat like a voice.
 
 [02:47:08] Art Bell:  
 Really.

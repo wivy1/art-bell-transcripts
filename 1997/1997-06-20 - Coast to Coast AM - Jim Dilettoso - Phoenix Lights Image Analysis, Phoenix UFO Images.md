@@ -275,10 +275,10 @@ I was the coordinating scientist in the Billy Meier case, and carefully found la
 Oh yes,
 
 [00:26:03] Jim Dilettoso:  
-In ufology, representing the humanoid good guys, and at the same time, the UFO community polarized itself behind it, but being against it, claiming that all these tests had been done to disprove it. Well, as the years have gone on, we have discovered that all they've been able to do is level personal attacks. Bruce Maccabee inevitably said to Bob Kiviat, a producer of, well, you know, Bob produced the, was with Encounters and produced the autopsy. Told Bob, according to Bob Kiviat, that he had never actually really tested the Billy Meier pictures, the Kal Korff books, and as you know, all the things on the net by Kal Korff about the case being a hoax and everyone connected with it is a fraud and a liar and incompetent. Now that this has happened, yet another case like the Meier case, we're sitting back saying, "Okay, are we being set up for a fall again?" That the national media is going to have it, and then the attacks are going to roll
+In ufology, representing the humanoid good guys, and at the same time, the UFO community polarized itself behind it, but being against it, claiming that all these tests had been done to disprove it. Well, as the years have gone on, we have discovered that all they've been able to do is level personal attacks. Bruce Maccabee inevitably said to Bob Kiviat, a producer of, well, you know, Bob produced the, was with Encounters and produced the autopsy. Told Bob, according to Bob Kiviat, that he had never actually really tested the Billy Meier pictures, the Kal Korff books, and as you know, all the things on the net by Kal Korff about the case being a hoax and everyone connected with it is a fraud and a liar and incompetent. Now that this has happened, yet another case like the Meier case, we're sitting back saying, "Okay, are we being set up for a fall again?" That the national media is going to have it, and then the attacks are going to roll in.
 
 [00:27:18] Art Bell:  
-In. Well, what was your conclusion with regard to the Billy Meier case, and what is it today?
+Well, what was your conclusion with regard to the Billy Meier case, and what is it today?
 
 [00:27:24] Jim Dilettoso:  
 Well, my conclusion back then was that the pictures that Billy Meier took in the '70s are absolutely without fail a large object over 20 feet in diameter. I believe that as the years went on and the organization of East German patriots grew up around Billy, that they began to create their own evidence to tell the story, the legend of Billy Meier, who has really become a recluse in his own home. But the materials, the real materials in the Billy Meier case, have never reached the public or the UFO community. By 1979, we withdrew. No more evidence out to the UFO community.
@@ -629,10 +629,10 @@ Yes.
 But we can't talk to her.
 
 [00:50:38] Caller 1 (Richard Motzer):  
-And what we're going to try to do, Art, is to go further on that and through Freedom Information try to get that for you. Let me kind of give you a quick rundown how we used a very unsophisticated method to help us come to this decision. We had seven videos all shot at 10 o'clock from various angles and various altitude, and you had to be high in altitude, like the doctor Elst home up on the backside of the Camelback. That's approximately 40th Street and Lincoln, Mister.
+And what we're going to try to do, Art, is to go further on that and through Freedom Information try to get that for you. Let me kind of give you a quick rundown how we used a very unsophisticated method to help us come to this decision. We had seven videos all shot at 10 o'clock from various angles and various altitude, and you had to be high in altitude, like the doctor Elst home up on the backside of the Camelback. That's approximately 40th Street and Lincoln. Mister-
 
 [00:51:14] Art Bell:  
-Now listen, Jim. Jim is right about one thing. The national audience is not going to understand these streets.
+All right, now listen. Jim- Jim is right about one thing. The national audience is not going to understand these streets.
 
 [00:51:22] Caller 1 (Richard Motzer):  
 Okay. Anyway, let's go to the simple test. We picked three of the clips that were either shot on tripod or the camera is rested on a steady surface.
@@ -691,11 +691,29 @@ Absolutely, I would agree with that, and that needs to be investigated. And Coun
 [00:54:41] Art Bell:  
 Yeah.
 
-[00:54:42] Caller 1 (Richard Motzer):  
-No, what they will do is they will try to find exactly the people who would shoot up flares, locate those people, and have them identify themselves. Why were they doing it? Let's have them do that. Well, no one is coming forward because you haven't done it.
+[00:54:42] Jim Dilettoso:  
+No, what they will do is they will try to find exactly the people who would shoot up flares, locate those people, and have them identify themselves. Why were they doing it?
+
+[00:54:54] Caller 1 (Richard Motzer):  
+Let's have them do that.
+
+[00:54:55] Art Bell:  
+Well, does it-
+
+[00:54:56] Jim Dilettoso:  
+Well, no one is coming forward.
+
+[00:54:58] Caller 1 (Richard Motzer):  
+Because you haven't done it.
 
 [00:54:59] Art Bell:  
-Yeah, I've got the same question. Does it seem reasonable to both of you that with the amount of national coverage, and it has been incredible, yeah, that if there was somebody out there who shot flares on that night, that they would have by now come forward?
+Yeah, I've got the same question. Does it seem reasonable to both of you that with the amount of national coverage, and it has been incredible-
+
+[00:55:09] Jim Dilettoso:  
+Yes.
+
+[00:55:09] Art Bell:  
+That if there was somebody out there who shot flares on that night, that they would have by now come forward?
 
 [00:55:14] Caller 1 (Richard Motzer):  
 That is correct.
@@ -956,10 +974,28 @@ Supposedly flares, and I've been insulted to this degree about my motivation. Wh
 Once you have your flares, people can do that. Submit the papers.
 
 [01:07:11] Jim Dilettoso:  
-Yes. Anyone that has gotten a video taped off of these network programs can scan it into their computer and compare all the lights. They can run optical waveform modulation functions and see what is exaggerated.
+Yes. Anyone that has gotten a video taped off of these network programs can scan it into their computer and compare all the lights. They can run optical waveform modulation functions and see what it is.
 
-[01:07:27] Caller 1 (Richard Motzer):  
-Jim, you know that there's only 230 lines of resolution compared to four thousand thirty-five millimeter film. We have 35-millimeter film, by the way, of this, and the person has now forbid me to show it to anybody. Jim has seen it. It's a structured object, not plasma gas. And all we need to do now is get another thirty-five print when they do another flare thing, and we have a hundred percent match. Okay. Laugh it off if you want.
+[01:07:26] Caller 1 (Richard Motzer):  
+The CCD chip is saturated, Jim. You know that. There's only 230 lines of resolution compared to four thousand-
+
+[01:07:32] Jim Dilettoso:  
+Yeah.
+
+[01:07:32] Caller 1 (Richard Motzer):  
+35-millimeter film. We have 35-millimeter film, by the way-
+
+[01:07:35] Jim Dilettoso:  
+Yeah.
+
+[01:07:36] Caller 1 (Richard Motzer):  
+Of this, and the person has now forbid me to show it to anybody. Jim has seen it.
+
+[01:07:42] Jim Dilettoso:  
+Mm-hmm.
+
+[01:07:42] Caller 1 (Richard Motzer):  
+It's a structured object, not plasma gas. And all we need to do now is get another thirty-five print when they do another flare thing, and we have a hundred percent match. Okay. Laugh it off if you want.
 
 [01:07:56] Jim Dilettoso:  
 I'm not. I'm being very serious about what I'm doing, and I can't believe that a discussion about an event of this importance has deteriorated into this.
@@ -1105,8 +1141,11 @@ Let me do this, Art. I will include that with the package I'm sending you.
 [01:12:59] Art Bell:  
 Okay, look, that's fair enough. Look, look, we've got a break coming up. We've got literally 8 minutes at the top of the hour.
 
+[01:13:04] Caller 1 (Richard Motzer):  
+Art, let me see if I can do it. It's on a camcorder, okay?
+
 [01:13:05] Jim Dilettoso:  
-Do it. I thought the audiences need to hear the tape. If I said that, I'm willing to be caught nationally.
+I think the audiences need to hear the tape. If I said that, I'm willing to be caught nationally.
 
 [01:13:11] Caller 1 (Richard Motzer):  
 All right, let me try to get. I got to put an AC adapter on the camera. Let me try to get the proper tape and find the spot.

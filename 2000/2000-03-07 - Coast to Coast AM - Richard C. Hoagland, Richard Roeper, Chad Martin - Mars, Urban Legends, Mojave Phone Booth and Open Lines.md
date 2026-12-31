@@ -174,10 +174,16 @@ So this is de rigueur. This is par for the course. Nothing of this yet would be 
 $120 million is on the line.
 
 [00:11:15] Richard C. Hoagland:  
-Exactly. But for De Palma, it's not his money. It was the studio's money, but it's his reputation.
+Exactly. But, but for De Palma, it's not his money. It was the studio's money, but it's his reputation.
 
 [00:11:20] Art Bell:  
-Well, I know, but the studio would have every reason to have this guy in front of every camera and microphone they could find over the next few days.
+Well-
+
+[00:11:20] Richard C. Hoagland:  
+So what you-
+
+[00:11:20] Art Bell:  
+I know, but the studio would have every reason to have this guy in front of every camera and microphone they could find over the next few days.
 
 [00:11:27] Richard C. Hoagland:  
 One would think there'd be an incentive from De Palma himself to talk over the heads of a few press that didn't get the film.
@@ -398,10 +404,10 @@ This is. It goes back decade after decade after decade. You know, the U.S. gover
 Well, maybe.
 
 [00:24:27] Richard C. Hoagland:  
-Not just in NASA,
+Not just in NASA, but throughout the entire DOD family.
 
 [00:24:28] Art Bell:  
-Maybe maybe this is but Richard, you've got to imagine this also might be a De Palma thing. In other words, he may have.
+Maybe, maybe this is- yeah, but Richard, you've got to- yeah, but Richard, you've got to imagine this also might be a De Palma thing. In other words, he may have.
 
 [00:24:35] Richard C. Hoagland:  
 No, no, no, no, no.
@@ -694,11 +700,8 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [00:38:28] Art Bell:  
 That's exactly what it is. Good, good morning, everybody. Evening for some of you. Whatever, whatever time zone you're in, we're about to talk about urban legends. Do you know what an urban legend is? Well, we'll have the. I guess we'll define that right off the bat. And there are a gazillion of them out there. I've almost been taken in. Well, I have been taken in by a couple actually. And I'll tell you about them. My guest though, is an expert in this area. I'll tell you more about him in a moment. This is not an urban legend, but I wanted to mention it because I've been seeing it on television, and I think it's a riot. I have no idea what the movie is coming out shortly. It's a trailer for a movie coming out shortly, and these two guys are in a car. They're going down the highway, and on the right-hand side here is this really shapely, good looking chick, and she's got a miniskirt on. And you know, they look at each other and they look at the girl, and she's trying to hitch a ride, right? And the driver says, "Oh man, you know this is how a lot of horror movies start, just like this." And the other guy says, "Yeah, I know. That's also the way a lot porn movie star too, pick her up. Not an urban legend. What is an urban legend? We're about to find out. For more than a decade, Richard Roeper has been tracking urban legends on a daily basis in his Chicago Sun-Times column. That's right, the Chicago Sun-Times. He writes for the Chicago Sun-Times, which is also syndicated by the New York Times Syndicate to newspapers just everywhere. Roeper has appeared on NBC Nightly News with Tom Brokaw, CBS Evening News with Dan Rather, has appeared on Nightline, Oprah, appears twice weekly as a commentator on Fox News, has been a Chicago radio personality throughout the nineties. Boy, he's done it all. As a journalist, Richard has been honored with many awards, including the National Headliner Award as the outstanding newspaper columnist in the country. No small matter, indeed. So, in a moment, urban legends.
 
-[00:40:43] Art Bell:  
-Right
-
 [00:40:49] Art Bell:  
-Now, it is the deal of the century. The new Super BayGen radio is out. All right, here we go. Richard Roeper, welcome to the program.
+Right now, it is the deal of the century. The new Super BayGen radio is out. All right, here we go. Richard Roeper, welcome to the program.
 
 [00:41:02] Richard Roeper:  
 Art, it's a thrill to be here. And you know, you mentioned that you have maybe been the subject of some urban. You actually are an urban legend.
@@ -1748,7 +1751,7 @@ Yeah, or a hitchhiker,
 And then picked up, and they they they issue the apocalyptic story, and then they disappear.
 
 [01:44:21] Caller 3:  
-Yeah, suddenly they're out of the car.
+Yeah, suddenly they're out- they're out of the car.
 
 [01:44:23] Art Bell:  
 Oh yeah, there's a lot of stories about that.
@@ -2907,7 +2910,7 @@ Even though Art, these guys from Iran. Ooh, let me tell you something about this
 You got calls from Iran?
 
 [02:29:34] Chad Martin:  
-There's this- I can't even say the word on radio, but there's this. Ooh, this guy, he gets me all the time, and I don't let him get me riled on the phone. But sometimes I'm getting a little sick of him. I don't know how he gets through so many times, but he tells me all these nasty things about my mother. And in the background, I hear these guys screaming, "Down with America! Down with America!"
+There's a- there's this- I can't even say the word on radio, but there's this. Ooh, this guy, he gets me all the time, and I don't let him get me riled on the phone. But sometimes I'm getting a little sick of him. I don't know how he gets through so many times, but he tells me all these nasty things about my mother. And in the background, I hear these guys screaming, "Down with America! Down with America!"
 
 [02:29:52] Art Bell:  
 He insults you?

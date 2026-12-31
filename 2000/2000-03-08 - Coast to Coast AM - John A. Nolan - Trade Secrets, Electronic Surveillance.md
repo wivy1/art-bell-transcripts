@@ -1695,7 +1695,22 @@ Well, let's see how that translates. Hypothetical situation: You are in one of t
 Yeah.
 
 [01:31:58] Art Bell:  
-Who cares? NSA, CIA, whatever. Even if yeah, mothers against crack days.
+Who cares? NSA, CIA.
+
+[01:32:00] John A. Nolan:  
+Whatever.
+
+[01:32:00] Art Bell:  
+Even FBI.
+
+[01:32:01] John A. Nolan:  
+Yeah.
+
+[01:32:01] Art Bell:  
+And-
+
+[01:32:01] John A. Nolan:  
+Mothers Against Cracked Eggs.
 
 [01:32:02] Art Bell:  
 Yeah, whatever. And so you get this assignment that has you, in essence, listening to a person you know to be a political opponent of the administration now in office,

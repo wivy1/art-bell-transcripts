@@ -215,10 +215,10 @@ Really? Now, how many of you were there at the time? Yourself, the other Russ an
 There were about - there were over a dozen people there, somewhat less than two dozen.
 
 [00:11:48] Art Bell:  
-Huh.
+Uh-huh.
 
 [00:11:48] Russ:  
-There was only three in our group per se. The others came independently on their own.
+There's only three in our group per se. The others came independently on their own.
 
 [00:11:52] Art Bell:  
 And out of curiosity, when these appearances began, what you know, in a small group like that, what were the dynamics? I mean, were people going, "Oh my God," or what?
@@ -269,7 +269,13 @@ Right?
 Were extremely interesting. There's nobody climbing a mountain at night, Art. And -
 
 [00:15:06] Art Bell:  
-I hear you, Russ. The other Russ, do you agree with what you just heard described? You saw the same thing?
+I hear you, R-
+
+[00:15:06] Russell:  
+Those conditions.
+
+[00:15:07] Art Bell:  
+The other Russ, do you agree with what you just heard described? You saw the same thing?
 
 [00:15:12] Russ:  
 Oh, I definitely saw the same thing, and it was an impressive moment. And for when it happened, the crowd just lit up. Just people let out a cheer, and they were pointing and jumping, and it was quite something. And one thing that I will mention is, I do think there was a connection there with James Gilliland because he had told us earlier in the evening that he had a sense or a mental impression that we were going to see something tonight, and it was going to be around like ten or eleven o'clock. And as we approached that point in time, he brought out a 10-million-candlepower lantern and turned it on and was pointing it around in the sky and shortly after that this device appeared.
@@ -352,8 +358,8 @@ I think that's pretty obvious, Art.
 [00:21:06] Russ:  
 I think I agree with that.
 
-[00:21:07] Russell:  
-Flashed and set off lights left and right. It was - they weren't trying to hide up there.
+[00:21:06] Russell:  
+Yeah, they flashed and set off lights left and right. It was - they weren't trying to hide up there.
 
 [00:21:12] Art Bell:  
 Yeah, exactly. And so I wonder what the tease is. I mean, if we're being contacted now, I'm asking you to go out on a limb, and you don't have to. But if we're being contacted, why the light show? Why the tease? Why not just get it over with and make contact? Anybody have any guesses?
@@ -905,13 +911,19 @@ The rest of it.
 Well, the rest of it is this. Now, part of it is that the political appointee that the Bush administration hired George Deutsch that caused all the problems. He did lie on his press his resume. That indicates something about him. He was a little young, inexperienced, and he was trying to impose, I think, a little bit of the political. Michael Griffin, the administrator, said this recently, like a week ago at a press breakfast. He pointed out, you know, we want to be open. We want to let scientists do things, but we the scientists can't be making statements that are policy oriented, as if that's what NASA stands for. They have to separate their beliefs on what policy should be from what NASA's beliefs on policy. NASA's not - it's not their job to tell the world what NASA's policy is.
 
 [00:59:52] Art Bell:  
-So what do you think? You're thinking he was a little overzealous? Is that the word?
+So what do you think?
+
+[00:59:52] Robert Zimmerman:  
+Right. So -
+
+[00:59:53] Art Bell:  
+You're thinking he was a little overzealous? Is that the word?
 
 [00:59:55] Robert Zimmerman:  
-George Deutsch got a little overzealous.
+Well, George Deutsch got a little overzealous.
 
 [00:59:57] Art Bell:  
-Overzealous.
+Overzealous, yeah.
 
 [00:59:58] Robert Zimmerman:  
 But on the other side of it, you've got James Hansen, who has been over the years an extremely partisan, pro-global warming guy. A lot of his press stuff is infuriatingly overstating what we know. That's happened with him in the past. So you got it coming from both directions. I think in this case, most of the fault though was in the press offices' overzealousness, trying to they're trying to control policy statements from the scientists, and they overdid it. And the kind of Hansen got a little bit annoyed at that, and he also doesn't like the Bush administration because they won't sign the Kyoto Accords. So it's a little bit of both of those things all rolled up in one. And you know, once again, the NASA press office should let scientists make their statements.
@@ -1630,7 +1642,7 @@ I agree. We adapt.
 All right, east of the Rockies, you're on the air with Robert Zimmerman. Hello.
 
 [01:57:10] Caller 6 (Kent):  
-Hi, Kent in Kansas City, and I'm normally a sports talk caller, but you got me hooked, and I'd just like to say, Art, I understand your frustration. All the people out there typing you. It's a privilege to be on the radio any chance I get. So, folks, pick up the phone. The trick is redial, redial, redial. My question: I am in the National Guard. I had the privilege of serving this country. September down in New Orleans, and I heard you all talk about New Orleans earlier in the show. What I saw there was what I thought was pretty much a sacked city, and I'm really shocked to hear that they're rebuilding the Superdome. They plan on the Saints playing there next season. Even as I was there, they were rebuilding the city, and when Rita came in, they ushered us up into Jackson, Mississippi, because they didn't think the levees could hold the water back for Rita. After Rita brought us back down, and I've not heard that the levees have been repaired, and to me, it's absolute nonsense for them to rebuild the city if the levees aren't fixed yet. And how we're supposed to think that these sandbags can hold back more hurricanes? And I just I'm clueless as to why they're rebuilding and why they would expect anyone to move back in there. And if you all know something to enlighten me,
+Hi, Kent in Kansas City, and I'm normally a sports talk caller, but you got me hooked, and I'd just like to say, Art, I understand your frustration. All the people out there typing you. It's a privilege to be on the radio any chance I get. So, folks, pick up the phone. The trick is redial, redial, redial. My question: I am in the National Guard. I had the privilege of serving this country. September down in New Orleans, and I heard you all talk about New Orleans earlier in the show. What I saw there was what I thought was pretty much a sacked city, and I'm really shocked to hear that they're rebuilding the Superdome. They plan on the Saints playing there next season. Even as I was there, they were rebuilding the city, and when Rita came in, they ushered us up into Jackson, Mississippi, because they didn't think the levees could hold the water back for Rita. After Rita brought us back down, and I've not heard that the levees have been repaired, and to me, it's absolute nonsense for them to rebuild the city if the levees aren't fixed yet. And how we're supposed to think that these sandbags can hold back more hurricanes? And I just I'm clueless as to why they're rebuilding and why they would expect anyone to move back in there. And if you all know something to enlighten me on that situation.
 
 [01:58:15] Art Bell:  
 No, I think that clueless is a reasonable word in this situation, Robert.
@@ -1744,10 +1756,10 @@ I don't disagree with that. The government is a blunt instrument.
 I mean, New Orleans is a great demonstration of how poorly they can do things. Now, that doesn't mean we shouldn't. The government is a player in this. We are in a nation. I don't believe in anarchy. We are - humans do need government and it has a function, but to see it as the first and only savior in this, I think, is a terrible thing.
 
 [02:05:25] Art Bell:  
-Well, I agree with that. East of the Rockies, you're on the air with Robert Zimmerman.
+Well, I agree with that. East of the Rockies, you're on the air with Robert Zimmerman. Hi.
 
-[02:05:29] Caller 8:  
-Hi, Dr. Zimmerman.
+[02:05:30] Caller 8:  
+Dr. Zimmerman, are you familiar-
 
 [02:05:31] Robert Zimmerman:  
 Well, I'm not a doctor.
@@ -1756,10 +1768,16 @@ Well, I'm not a doctor.
 No, Robert Zimmerman.
 
 [02:05:33] Caller 8:  
-I'm sorry. Oh, Mr. Zimmerman. Are you familiar with the Greenland ice sheet altimeter data from the ERS-1 and ERS-2 satellite?
+Oh, I'm sorry. Oh, Mr. Zimmerman. Are you familiar with the Greenland ice sheet altimeter data from
 
-[02:05:42] Robert Zimmerman:  
-Yes, I was mentioning that earlier on. I actually was looking at the actual data earlier this evening out of curiosity.
+[02:05:40] Robert Zimmerman:  
+Yes.
+
+[02:05:40] Caller 8:  
+The ERS-1 and ERS-2 satellite?
+
+[02:05:41] Robert Zimmerman:  
+Yes, in fact, I was mentioning that earlier on. I actually was looking at the actual data earlier this evening out of curiosity.
 
 [02:05:48] Caller 8:  
 Well, at the above 1,500 meters, the ice sheet has actually gotten thicker by 6 centimeters per year in the last over those nine years.
@@ -1837,12 +1855,15 @@ Let him do it.
 Yeah, let me read specifically. Quote: "Greenhouse gases are accumulating in the Earth's atmosphere as a result of human activities. Temperatures are rising globally," and that was the first sentence of this report.
 
 [02:10:33] Robert Zimmerman:  
-Yes, you're reading the executive summary at the beginning.
+Yes, you're reading
+
+[02:10:34] Caller 9:  
+Go on.
+
+[02:10:34] Robert Zimmerman:  
+The executive summary at the beginning. That's correct.
 
 [02:10:36] Caller 9:  
-That's correct.
-
-[02:10:36] Robert Zimmerman:  
 Yes.
 
 [02:10:37] Art Bell:  
@@ -1855,7 +1876,13 @@ Yep, that is correct, Art.
 That seems like a definitive statement, Robert.
 
 [02:11:16] Robert Zimmerman:  
-Well, I pulled up the report during the break because I wanted to be able to quote things from it as well.
+Well, I pulled up the report during the break
+
+[02:11:18] Art Bell:  
+Uh-huh.
+
+[02:11:18] Robert Zimmerman:  
+Because I wanted to be able to quote things from it as well.
 
 [02:11:21] Art Bell:  
 Okay.
@@ -1873,28 +1900,52 @@ Yes, that's exactly right, and that's the other aspect of that. This is a Nation
 Yes.
 
 [02:12:12] Robert Zimmerman:  
-And one has to be very careful how one views National Academy of Science reports. Sometimes they're very good.
+And one has to be very careful how one views National Academy of Science reports.
+
+[02:12:17] Art Bell:  
+Ah, really?
+
+[02:12:17] Robert Zimmerman:  
+Sometimes they're very good.
 
 [02:12:18] Art Bell:  
 Yes.
 
 [02:12:19] Robert Zimmerman:  
-Sometimes they're not so good. This is not a bad report, by the way.
+Sometimes they're not so good.
+
+[02:12:19] Art Bell:  
+Oh.
+
+[02:12:20] Robert Zimmerman:  
+This is not a bad report, by the way.
 
 [02:12:22] Caller 9:  
-Mr. Zimmerman.
+Wait, Mr. Zimmerman.
 
 [02:12:22] Robert Zimmerman:  
 One of the reasons I'm saying, I have been saying during this show, that the evidence is tilting towards global warming is the analysis of a report like this. But this report is not as conclusive as that first sentence makes it out to be.
 
 [02:12:42] Art Bell:  
-Tom, caller?
+Caller? Okay, all right. Let the-
 
 [02:12:43] Robert Zimmerman:  
-Okay, all right. Let's talk. The interesting phenomenon about the report itself. That if you read the whole report, they analyze the situation very carefully, but they repeatedly talk about the uncertainties and the unknown.
+And that's an interesting phenomenon about the report
+
+[02:12:45] Art Bell:  
+Okay.
+
+[02:12:45] Robert Zimmerman:  
+Itself, that if you read the whole report, they analyze the situation very carefully, but they repeatedly talk about the uncertainties and the unknown.
+
+[02:12:52] Caller 9:  
+Mr. Zim-
 
 [02:12:53] Art Bell:  
-All right, all right. Let the caller say something. Go ahead, caller.
+All right, all right, all right. Let the caller say something. Go ahead, caller.
+
+[02:12:55] Robert Zimmerman:  
+Go ahead.
 
 [02:12:56] Caller 9:  
 Thank you, Art. What I'd like to say is, is what I was reading from were the bullet point conclusions from the beginning of the National Academy of Sciences task force summary, and I just wanted to read one additional sentence and then make a brief comment.
@@ -2185,13 +2236,7 @@ Oh yeah, it's available everywhere. Bookstores, Amazon. It's by publishers Josep
 All right, buddy. That's it. We're out of time. Thank you for being here. Have a great night.
 
 [02:29:04] Robert Zimmerman:  
-All right.
-
-[02:29:05] Art Bell:  
-All right.
-
-[02:29:05] Robert Zimmerman:  
-Thanks for having me.
+All right, Art. Thanks for having me.
 
 [02:29:05] Art Bell:  
 It has been a pleasure indeed. Good night.

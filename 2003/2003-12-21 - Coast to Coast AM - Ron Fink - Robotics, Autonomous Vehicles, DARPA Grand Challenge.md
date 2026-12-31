@@ -2100,7 +2100,19 @@ And it's not going to be just roads. A lot of it, most of it, in fact, is going 
 Really.
 
 [01:24:16] Ron Fink:  
-Because that's where the true obstacles are. That's where you're going to find the down trees, the water hazards, the ruts, the rocks.
+Because that's where the true obstacles are. That's where you're going to find the down trees,
+
+[01:24:17] Art Bell:  
+Good point.
+
+[01:24:18] Ron Fink:  
+The water hazards,
+
+[01:24:19] Art Bell:  
+Very good point.
+
+[01:24:19] Ron Fink:  
+The ruts, the rocks.
 
 [01:24:23] Art Bell:  
 Oh yes.
@@ -2562,7 +2574,7 @@ Indeed, and I'm sorry, I couldn't resist. Well, all right. Here's the thing, Ron
 I completely understand.
 
 [01:50:12] Art Bell:  
-We, you know, we hit one of the highways around here. I mean, we're both living here in Nevada, same state. You know, with the highways. I mean, you can get out on, you know, like way out up north on 95 or one of these back roads, well maintained, and you can pour it on a little run and have fun. Now, it seems like a vehicle of the sort you've described would hate people wanting to have fun.
+We, you know, we hit one of the highways around here. I mean, we're both living here in Nevada, same state. You know, with the highways. I mean, you can get out on, you know, like way out up north on 95 or one of these back roads, well maintained, and you can pour it on a little, Ron, and have fun. Now, it seems like a vehicle of the sort you've described would hate people wanting to have fun.
 
 [01:50:38] Ron Fink:  
 I completely disagree.
@@ -2964,7 +2976,7 @@ Well.
 But we don't want to achieve sentience literally until we have the ethics.
 
 [02:05:06] Art Bell:  
-That's what I say. You perceive then a danger in sentience prior to being really sure about the ethics part of it. Why do you imagine such a stopper? Why do you think sentient without direction would be dangerous? And how do you imagine it might be dangerous? For example,
+That's what I say. You perceive then a danger in sentience prior to being really sure about the ethics part of it. Why do you imagine such a stopper? Why do you think sentience without direction would be dangerous? And how do you imagine it might be dangerous? For example,
 
 [02:05:25] Ron Fink:  
 Well, it's dangerous even in humans. If you damage the prefrontal lobe of a human, or some other accident of birth or whatever damages the prefrontal lobe, then he loses that seat of ethics and care about other people. And now, losing that, he can slide into a number of aberrations which are dangerous to the rest of humanity.

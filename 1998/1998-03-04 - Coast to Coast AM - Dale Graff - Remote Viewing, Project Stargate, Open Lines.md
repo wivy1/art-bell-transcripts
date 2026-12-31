@@ -1187,7 +1187,7 @@ Okay, here it may be that anyone with the psi talent or remote viewing talent, w
 Well, if we're talking about a future or an event distant geographically, but in our current timeline, right? If I understood you correctly, you said the remote viewer is somehow able to read, or through the PSI talent, actually report what he will know in the future, and that's one idea. And to me, that's time travel.
 
 [01:21:37] Dale Graff:  
-You can call it that. I'm not sure if I would call it that. I would call it accessing probabilities of the future in real time. Yeah, maybe we're just quibbling over semantics.
+You can call it that. I'm not sure if I would call it that. I would call it accessing probabilities of the future in real time. You know, maybe we're just quibbling over semantics.
 
 [01:21:47] Art Bell:  
 We are.
@@ -3131,13 +3131,25 @@ For example, voodoo simply requires that the person that you are trying to affec
 I think there's a lot to be said by that. I'm sure not in everyone in that culture, but perhaps to those that are particularly prone to that negative kind of image, yeah, that might happen there. But I think it's a cultural overlay that really drives even the remote possibility of that kind of thing happening.
 
 [03:26:20] Art Bell:  
-But caller, to make you feel better, this is probably the world's expert on all of this, and you didn't, caller.
+But caller, to make you feel better, this is probably the world's expert on all of this, and you didn't kill her.
 
 [03:26:29] Caller 22 (Mike):  
-Okay, and this last question is: we you talked about it too about animals having the you know the remote viewing thing, or they did a thing on Animal Planet, and you know a station called Animal Planet, and they showed a scientific study, and this dog, they this woman came at three different times, and this dog was at the front door every time, waiting on her.
+Okay, and this last question is: we you talked about it too about animals having the you know the remote viewing thing, or-
+
+[03:26:36] Art Bell:  
+Yes.
+
+[03:26:36] Caller 22 (Mike):  
+They did a thing on Animal Planet, and you know, it's a station called Animal Planet, and they showed a scientific study, and this dog, they this woman came at three different times, and this dog was at the front door-
+
+[03:26:49] Art Bell:  
+Oh, yeah.
+
+[03:26:49] Caller 22 (Mike):  
+Every time, waiting on her.
 
 [03:26:50] Art Bell:  
-Yep, we covered that earlier. I know we could do and will do programs on that. Believe me, we will. West of the Rockies, you're on the air with Dale Graff. Hi.
+Yep, yep, yep, yep, yep. We covered that earlier. I know we could do and will do programs on that. Believe me, we will. West of the Rockies, you're on the air with Dale Graff. Hi.
 
 [03:27:02] Caller 23 (Brad):  
 Hi. Good morning, Art and Dale. This is Brad from Santa Cruz, California.

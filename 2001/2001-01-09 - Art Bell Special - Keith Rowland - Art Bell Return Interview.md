@@ -89,7 +89,25 @@ Mm-hmm.
 Been in the works for some time. What's the update on-
 
 [00:04:33] Art Bell:  
-Well, we've been working on that for five years, actually five years, and we finally have the CP, which is a construction permit. We are applying to raise the tower higher than it is right now. That'll be resolved very shortly, and then we're going to put it on the air. It's 95.1 KNYE here in Pahrump, and it will be an all-talk station. And one of the things that my contract provides for is that I will receive Premiere product. That means Rush and Laura, and oh, I don't know, Mike Reagan, and that guy who does all those parodies of me, Phil Hendrie, Phil Hendrie, and of course my program. So we're going to bring talk radio to the Pahrump Valley.
+Well, we've been working on that for five years, actually five years, and we finally have the CP, which is a construction permit. We are applying to raise the tower higher than it is right now. That'll be resolved very shortly, and then we're going to put it on the air. It's 95.1 KNYE here in Pahrump, and it will be an all-talk station. And one of the things that my contract provides for is that I will receive Premiere product. That means Rush and Laura,
+
+[00:05:04] Keith Rowland:  
+Mm-hmm.
+
+[00:05:05] Art Bell:  
+And oh, I don't know, Mike Reagan, and that guy who does all those parodies of me, Phil Hendrie?
+
+[00:05:10] Keith Rowland:  
+That guy Phil, yes.
+
+[00:05:10] Art Bell:  
+Phil Hendrie.
+
+[00:05:11] Keith Rowland:  
+Mm-hmm.
+
+[00:05:12] Art Bell:  
+And of course my program. So we're going to bring talk radio to the Pahrump Valley.
 
 [00:05:16] Keith Rowland:  
 Well, there was a lot of speculation before an announcement that you were coming back, that people thought that KNYE was your way to get back on the air, and everybody thought that that was your way back in. But tell us a little bit about that.
@@ -179,7 +197,13 @@ Of course.
 And really assuring to know that when you have your life's partner behind you, it really makes all the difference in the world.
 
 [00:11:38] Art Bell:  
-Couldn't do it without her, Keith, and I wouldn't even try. Wouldn't even try.
+Couldn't do it without her, Keith,
+
+[00:11:39] Keith Rowland:  
+Yeah.
+
+[00:11:39] Art Bell:  
+And I wouldn't even try. Wouldn't even try.
 
 [00:11:42] Keith Rowland:  
 Well, so is the setup the same here in the studio? You're still going to run your own board, do your own commercials, everything. How's it going to be any different?
@@ -320,7 +344,7 @@ Well, let's clear up a few other things that... Questions have come up along the
 Sure.
 
 [00:15:54] Keith Rowland:  
-There was a few things that happened that we just kind of need to clear up about. When you left, it was like all of a sudden you disappeared entirely off the internet. We had to take all of the content about you off of the website, and it now became coasttocoastam.com. Tell people a little bit about whose decision that was. People think the network just, you know, yanked you right off.
+There was a few things that happened that we just kind of need to clear up about. When you left, it was like all of a sudden you disappeared entirely off the internet. We had to take all of the content about you off of the website, and it now became coasttocoastam.com. Tell people a little bit about whose decision that was. People think the network just, you know, yanked you right off and, you know, threw you out.
 
 [00:16:15] Art Bell:  
 Now people think... Yeah, that's right. People think that was Premiere, and that's not true. That was me. I immediately requested when I was off the air that my material come down, all my material come down from the website, and I did that for a number of reasons. One, of course, I was striving to be as non-public as I could, but also, you know, it was Mike Siegel, and Mike Siegel does not need to live with the images of Art Bell and all his personal doings and all the rest of that on the website. So no, I felt that should come down, and I called you and asked you to take it down and talk to Premiere about it, and they agreed. And so down it came.
@@ -434,13 +458,13 @@ Well, I know that you've separated very well spirituality and the afterlife and 
 Well, I've only done that because I cannot firmly attach a line between those. I don't know that there is a line. There may well be, and it may be when, you know, we get up there and we knock on the doors up there, why, we'll find out that some little religious sect in the northwest part of the country had it right, and everybody else was wrong, and so they're the only ones who are going to get in. You know, but I somehow don't think that's the way it's going to work. And I do... I am a very spiritual person, although not necessarily a deeply religious person from any specific religious point of view. You know, Catholicism or...
 
 [00:22:14] Keith Rowland:  
-Yeah, I know you've been criticized in that they've labeled you as a New Age type of person. But my experience is that you've covered topics in the spirituality and religious areas...
+Yeah, I know you've been criticized in that they've labeled you as a New Age type of person. But my experience is that you've covered topics in the spirituality and religious areas that tend to blanket it all.
 
 [00:22:24] Art Bell:  
 I'm just an aged person, not a New Age person.
 
 [00:22:27] Keith Rowland:  
-Not a New Age.
+Not a New Age. Okay.
 
 [00:22:28] Art Bell:  
 Just aged, that's all.
