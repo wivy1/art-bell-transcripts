@@ -327,10 +327,10 @@ Larry, if you don't mind, is that a political or a scientific decision?
 [01:04:27] Larry Schweiger:  
 I think it's it starts with a scientific decision. You know the idea of first of all, the Russians do things that you know a little bit more on the edge than we have. You know, they've disposed old nuclear subs under the ocean. They've thrown canisters into the deep sea. You know, things that we would never even consider. And someday we'll come back to frankly haunt people who live nearby. And you know, and I think we learned with Chernobyl that they, you know, they were using technology that had much higher risk than anything we would ever do. So I wouldn't compare what Russians do with what we should do.
 
-The other thing that I would point out is that it would be a violation of international treaties to do such a thing. And beyond that, though, you know, the idea of setting off a nuclear bomb in the clathrates because of all this methane that is under the sea,
+The other thing that I would point out is that it would be a violation of international treaties to do such a thing. And beyond that, though, you know, the idea of setting off a nuclear bomb in the clathrates because of all this methane that is under the sea, I think,
 
 [01:05:27] Art Bell:  
-I think that's a good point.
+That's a good point.
 
 [01:05:29] Larry Schweiger:  
 would be another very very dangerous thing. So you know, it- That is an option that's clearly off the table from the Energy Department and from the others involved. I think the effort to intercept this well with secondary wells is the greatest hope that we have, and so we can you know expect in the next several weeks, maybe two months, to get to the point where they can do a bottom kill on this well, and you know, the chances of that working are, you know, are not great, but they're certainly a lot better than what we've seen to date.
@@ -473,7 +473,7 @@ Actually-
 [01:32:06] Larry Schweiger:  
 Yeah, we actually have good ice records going back 800,000 years that show the pattern that I just described and the scientists have estimated that we have not seen the levels that we're currently seeing for probably about 1 million years. But you know, clearly we know in the last 800,000 years from the ice record, we know that we've not been anywhere near this, and it's been you know we're about 100 parts per million above what we've previously seen.
 
-And you know, we also know that the you know the Earth in the ancient time was actually much warmer than it is today. But we also know that the Earth was very different. It was inhabited by cold-blooded animals and had a lot of ferns and other you know vegetative species that handle low light conditions. And you know, as you heat up the Earth, you put more moisture in the sky, and you lower the amount of over time. You will lower the amount of sunlight entering the system, and that ultimately will be the stabilizer that occurs. But unfortunately, the planet will be enveloped in a cloud when that happens. So it's not
+And you know, we also know that the you know the Earth in the ancient time was actually much warmer than it is today. But we also know that the Earth was very different. It was inhabited by cold-blooded animals and had a lot of ferns and other you know vegetative species that handle low light conditions. And you know, as you heat up the Earth, you put more moisture in the sky, and you lower the amount of over time. You will lower the amount of sunlight entering the system, and that ultimately will be the stabilizer that occurs. But unfortunately, the planet will be enveloped in a cloud when that happens. So it's not something-
 
 [01:33:20] Art Bell:  
 Well, if you go back to the time you just talked about, when the levels were that high, if humans had been on the Earth, how would they have fared?

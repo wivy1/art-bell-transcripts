@@ -2989,7 +2989,7 @@ Oh yes.
 And from my vantage point, right across is a restaurant which we shared the property with, and they were already closed. But there was one man left in there, and he was cleaning up. And there is a phone link. Like you hit three numbers, and we could call each other back and forth if we need to during the day.
 
 [02:21:22] Art Bell:  
-Gosh.
+Gotcha.
 
 [02:21:23] Caller 31:  
 Okay. Well, anyway, he was in the back, and suddenly he came running out into the to the lobby. Well, just before he did, I mean, just seconds before he did, the phone rang, and it was from the restaurant. I could tell by the switchboard it was a restaurant. And I thought he was calling me, so I looked over to see who it was. Nobody was there. And I thought, what is this? Well, he came over, and he had. This is around Christmas time. This must have been maybe three years ago, and he had one of those little heads like you're talking about, but a Santa Claus one that would say ho ho ho.

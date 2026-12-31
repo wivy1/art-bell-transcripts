@@ -2338,6 +2338,9 @@ I am too.
 [02:47:58] Caller 22:  
 This goes beyond that.
 
+[02:47:59] Art Bell:  
+Uh-
+
 [02:47:59] Caller 22:  
 Let me be a correspondent.
 
@@ -2348,10 +2351,10 @@ Okay,
 Let me be part of the inner circle.
 
 [02:48:03] Art Bell:  
-Okay, you're well. I can't do that, or I'd have to, you know, mortally wound you.
+Okay, you're- Well, I can't do that, or I'd have to, you know, mortally wound you.
 
 [02:48:07] Caller 22:  
-That's all right.
+That's all right. I've been dead before.
 
 [02:48:07] Art Bell:  
 Leave a scar that we could all recognize.
@@ -2363,7 +2366,7 @@ Art,
 Listen, I gotta go. If you don't have me,
 
 [02:48:12] Caller 22:  
-You want me to help you.
+Don't you want me to help you?
 
 [02:48:13] Art Bell:  
 Bye. Yeah, bye. West of the Rockies, you are on the air with John Cogan. Good morning. Whoops, sorry about that. First-time caller line. You're on the air with John Cogan. Hello.

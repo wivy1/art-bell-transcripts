@@ -194,13 +194,19 @@ So that's why I think a lot of them are still in the country.
 Yeah. Well, maybe they'll find them. You never know. But as of yet,
 
 [00:24:28] Caller 2 (Bob):  
-Driving over them every day, ten times a day, and don't realize.
+Probably driving over them every day, ten times a day, and don't realize.
 
 [00:24:31] Art Bell:  
-Could easily be true, I suppose.
+Could easily be true, I suppose, yeah.
 
 [00:24:33] Caller 2 (Bob):  
-Definitely there. But sir, if I can change the subject, thanks for taking my call, and I love your show. But Sir Charles was great. You had him on last week, I think it was.
+But they're definitely there.
+
+[00:24:34] Art Bell:  
+Yeah.
+
+[00:24:34] Caller 2 (Bob):  
+But sir, if I can change the subject, thanks for taking my call, and I love your show. But Sir Charles was great. You had him on last week, I think it was.
 
 [00:24:42] Art Bell:  
 No, no, no. It's been much longer than that.
@@ -2064,7 +2070,7 @@ Actually, no. I think that Phobos is a captured asteroid, and that other asteroi
 Remember the giant pummeling that, was it, Jupiter took?
 
 [02:41:51] Charles Shults III:  
-Yes, just a few years back.
+Yes, just a few years back. That's right.
 
 [02:41:53] Art Bell:  
 Yes, I mean quite a pummeling. In fact, at the time, scientists said if Earth had even a portion of that sort of pummeling, we wouldn't be here at all.
@@ -2073,7 +2079,7 @@ Yes, I mean quite a pummeling. In fact, at the time, scientists said if Earth ha
 No, that's right. It would have destroyed us.
 
 [02:42:04] Art Bell:  
-Would have.
+Would have destroyed us.
 
 [02:42:04] Charles Shults III:  
 Now the reason it didn't do any damage to Jupiter is because it's basically all fluid. There is no solid ground. It is a gaseous atmosphere that increases in density as you go toward the core of the planet, and it reaches a point where the transition between gas and liquid can't even be found, and so once you reach that point, you're in a liquid, and then you go all the way down to a rocky core at its center.

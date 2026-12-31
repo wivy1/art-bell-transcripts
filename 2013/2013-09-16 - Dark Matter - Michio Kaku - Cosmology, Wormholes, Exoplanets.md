@@ -449,10 +449,22 @@ Yeah, that's right. Last time we talked, you know, we were just hoping that we w
 It is astounding, and it begs the question: Where the hell are they?
 
 [01:03:11] Michio Kaku:  
-Yeah, well, that's the Fermi paradox. I have my own point of view, and that is: if they can visit us from these fantastic distances, right, hundreds and hundreds of light years, they're probably Type II or more likely Type Three. And you know, our galaxy could be teeming with information being exchanged by different Type Three civilizations. Right? There could be a galactic empire. We could be in the middle of it,
+Yeah, well, that's the Fermi paradox. I have my own point of view, and that is: if they can visit us from these fantastic distances, right, hundreds and hundreds of light years, they're probably Type II or more likely Type Three. And you know, our galaxy could be teeming with information being exchanged by different Type Three civilizations. Right? There could be a galactic empire.
+
+[01:03:34] Art Bell:  
+And we're ants.
+
+[01:03:36] Michio Kaku:  
+We could be in the middle of it, but we're clueless.
 
 [01:03:37] Art Bell:  
-But we're ants. We're nothing but ants. They haven't even noticed we're here yet.
+Yeah, and we're ants. We're nothing but ants. They don't even-
+
+[01:03:40] Michio Kaku:  
+We're so cl-
+
+[01:03:41] Art Bell:  
+Haven't even noticed we're here yet.
 
 [01:03:43] Michio Kaku:  
 That's right. We could be in the middle. We could be in the middle of this intergalactic communication network, and we're so primitive that we don't even know it.
@@ -884,19 +896,37 @@ The ozone layer, which surrounds the Earth, is very sensitive to radiation. It p
 Mm.
 
 [01:39:46] Michio Kaku:  
-Without the ozone layer, we would get sunburned very rapidly going outside. So if the gamma ray bursts were to hit us, it would knock out maybe 50% of the ozone layer, depending upon which calculation you look at. But you know, if 50% of the ozone layer is knocked out, that's a huge amount of X-rays coming from the sun, just bathing all life forms on the planet Earth.
+Without the ozone layer, we would get sunburned very rapidly going outside. So if the gamma ray bursts were to hit us, it would knock out maybe 50% of the ozone layer, depending upon which calculation you look at. But you know, if 50% of the ozone layer is knocked out, that's a huge amount of
+
+[01:40:06] Art Bell:  
+Oh yeah.
+
+[01:40:06] Michio Kaku:  
+X-rays coming from the sun,
+
+[01:40:07] Art Bell:  
+Absolutely.
+
+[01:40:08] Michio Kaku:  
+Just bathing all life forms on the planet Earth.
 
 [01:40:11] Art Bell:  
 Oh my God!
 
 [01:40:12] Michio Kaku:  
-So it would not be-
+So it would not be pleasant.
 
 [01:40:12] Art Bell:  
-Slow roast. Slow roast.
+So it'd be a slow roast. Slow roast.
 
 [01:40:14] Michio Kaku:  
-It would not be pleasant, right? However, as some people have pointed out, it means that we humans, because we're intelligent, would have to live underground. We would have to put cities underground in order to survive the scorching radiation coming from the sun.
+Yeah, it would not be pleasant,
+
+[01:40:14] Art Bell:  
+Yeah.
+
+[01:40:16] Michio Kaku:  
+Right? However, as some people have pointed out, it means that we humans, because we're intelligent, would have to live underground. We would have to put cities underground in order to survive the scorching radiation coming from the sun.
 
 [01:40:28] Art Bell:  
 Okay, quick question. Quick question. Would this radiation come, sterilize, and then go, or would the radiation be bathing us for the next, you know, whatever?
@@ -2057,7 +2087,7 @@ I don't know about that, but I will be one day.
 Thank you, Art.
 
 [03:13:32] Art Bell:  
-All right, take care. Will I do Ghost to Ghost? Not so called. Just as I don't call. And by the way, I'm really sorry. A million of you have sent me messages, and it's kind of hard to track. I'm having you know having to concentrate very hard on what I'm doing, seeing as this is my first show in a while, and so I've not paid as much attention to the wormhole as I should have. But I'm getting a lot of very you know good messages there, congratulatory, and thank you very much. I will try and pay more attention to it. The wormhole is at `artbell.com`. Feel free to take you know run over there, type in a message. It'll go in Arizona and out the other side of the wormhole, right here on my trusty computer. And I will, as I mentioned, try and pay more attention. Sorry. Well, hi there. You're on the air.
+All right, take care. Will I do Ghost to Ghost? Not so called. Just as I don't call. And by the way, I'm really sorry. A million of you have sent me messages, and it's kind of hard to track. I'm having you know having to concentrate very hard on what I'm doing, seeing as this is my first show in a while, and so I've not paid as much attention to the wormhole as I should have. But I'm getting a lot of very you know good messages there, congratulatory, and thank you very much. I will try and pay more attention to it. The wormhole is at `artbell.com`. Feel free to take you know run over there, type in a message. It'll go in, in Arizona and out the other side of the wormhole, right here on my trusty computer. And I will, as I mentioned, try and pay more attention. Sorry. Well, hi there. You're on the air.
 
 [03:14:31] Caller 16 (Kirby):  
 Hi, Art. This is Kirby up in Lewistown, Montana. How are you tonight?

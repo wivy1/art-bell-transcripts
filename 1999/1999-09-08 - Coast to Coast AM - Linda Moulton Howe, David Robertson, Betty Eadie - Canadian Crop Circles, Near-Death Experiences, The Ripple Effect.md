@@ -366,7 +366,13 @@ Oh, he's terrific.
 I understand that a lot of farmers are really ticked off about this because it brings people tromping into their field. But it well may be that he's so remote that hopefully that won't occur. But-
 
 [00:44:06] Linda Moulton Howe:  
-Well, I think his attitude is refreshingly right. That he's not angry. He's curious, and he wants to understand what's happening, like the rest of us. And I thought it was wonderful to be able to hear from a farmer himself who walked into a field and was as baffled as he is.
+Well, I think
+
+[00:44:07] Art Bell:  
+I don't know.
+
+[00:44:07] Linda Moulton Howe:  
+his attitude is refreshingly right. That he's not angry. He's curious, and he wants to understand what's happening, like the rest of us. And I thought it was wonderful to be able to hear from a farmer himself who walked into a field and was as baffled as he is.
 
 [00:44:26] Art Bell:  
 Well, again, I thought an interesting answer was the one he gave to whether, with all his farm equipment, he could create this, and he can't. So I don't know what we've got on our hands, Linda, but I guess we better struggle to find out because I have a feeling it's important.
@@ -2155,10 +2161,16 @@ No, they don't. I didn't know.
 Yeah, we believe that he is the Messiah. We believe that he is the Word of God. We believe in his miraculous birth. We believe in Virgin Mary, but nobody knows this for sure.
 
 [03:12:04] Betty Eadie:  
-But how did you learn about Elizabeth? I mean that fact.
+But how did you learn about Elizabeth? I mean, that fascinates-
 
 [03:12:07] Caller 7:  
-Because it's in the Holy Quran, and I was going to suggest you to read the Holy Quran. And whatever you saw up there is in the Quran.
+Because it's in the Holy Quran, and I was going to suggest you to read the Holy Quran.
+
+[03:12:11] Betty Eadie:  
+Wow.
+
+[03:12:11] Caller 7:  
+And whatever you saw up there is in the Quran.
 
 [03:12:13] Betty Eadie:  
 Is that right?

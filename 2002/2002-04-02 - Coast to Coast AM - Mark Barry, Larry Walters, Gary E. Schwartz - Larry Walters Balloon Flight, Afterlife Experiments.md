@@ -1603,7 +1603,13 @@ And we actually had documented cases of verified precognitive information, where
 Still on the job.
 
 [01:33:57] Gary E. Schwartz:  
-Still on the job. You know, it gives new meaning to the work. New sort of phrase. Our work is never done.
+Still on the job. You know, it gives new meaning to the work.
+
+[01:33:59] Art Bell:  
+Makes sense.
+
+[01:34:00] Gary E. Schwartz:  
+New sort of phrase. Our work is never done.
 
 [01:34:02] Art Bell:  
 All right. I really would like to know the results of the experiments. In other words, what dropped your jaw? Tell me and tell everybody because we weren't there. We've heard how the experiments were controlled. I really want to hear what you got.

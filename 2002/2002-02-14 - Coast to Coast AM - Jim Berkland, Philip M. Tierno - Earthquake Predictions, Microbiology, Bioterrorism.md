@@ -1204,13 +1204,31 @@ Well, you really need heavy incineration. Yes, that could do it. You can use pur
 Oh, but I was talking about the farmer going out into the field, piling the dead cows together and burning them. Not necessarily a good idea.
 
 [01:52:16] Philip M. Tierno:  
-Yes, no, that's okay. You can incinerate them. You can use things like autoclaving, which is steam under pressure, like a pressure cooker. Sure, that can kill them. Sure, or break them up. Interestingly, we first recognized the cases of prion disease in 1977 in New Guinea, in the New Guinea Highlands. But we coined the term kuru, K-U-R-U, as designating the disease. Researchers linked it actually to funeral practices, which involve these natives, these New Guineans, eating the parts of the dead.
+Yes, no, that's okay. You can incinerate them. You can use things like autoclaving, which is steam under pressure, like a pressure cooker.
+
+[01:52:25] Art Bell:  
+Sure.
+
+[01:52:25] Philip M. Tierno:  
+That can kill them.
+
+[01:52:26] Art Bell:  
+Sure.
+
+[01:52:27] Philip M. Tierno:  
+Or break them up. Interestingly, we first recognized the cases of prion disease in 1977 in New Guinea, in the New Guinea Highlands. But we coined the term kuru, K-U-R-U-
+
+[01:52:45] Art Bell:  
+Hmm.
+
+[01:52:45] Philip M. Tierno:  
+As designating the disease. Researchers linked it actually to funeral practices, which involve these natives, these New Guineans, eating the parts of the dead.
 
 [01:52:56] Art Bell:  
 Oh,
 
 [01:52:56] Philip M. Tierno:  
-In fact, as an act of mourning and like a final affirmation of kinship, and when the New Guineans stopped eating their dead, the disease stopped. They would eat, of course, as part of the dead, the brain. And that's cool.
+In fact, as an act of mourning and like a final affirmation of kinship, and when the New Guineans stopped eating their dead, the disease stopped. They would eat, of course, as part of the dead, the brain. And that's kuru.
 
 [01:53:12] Art Bell:  
 Well, then that that goes back then to the practice that many said caused mad cow disease, which was feeding cows other cow or animal parts.

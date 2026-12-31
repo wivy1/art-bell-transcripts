@@ -1174,10 +1174,16 @@ Yeah.
 Now, have we been getting slow release information designed to do exactly that and build us toward, you know, a consensus to? By God, we've got to get to Mars. Do you believe that's been going on?
 
 [01:07:53] Michael C. Luckman:  
-Yeah, I think so. I think so. I don't think that all these pictures necessarily would be available to us. Obviously, when they dumped 65,000 pictures out, they knew that it would be pored over by people like you and me and so many other scientists, astronomers, and whatnot. And so they allowed them out. I think that that says quite a lot right there. There is also a very much a I would say a political effect.
+Yeah, I think so. I think so. I don't think that all these pictures necessarily would be available to us. Obviously, when they dumped 65,000 pictures out, they knew that it would be pored over by people like you and me and so many other scientists, astronomers, and whatnot. And so they allowed them out. I think that that says quite a lot right there. There is also a very much a I would say a political factor.
 
 [01:08:22] Art Bell:  
-Well, I know, but that's a little like you know if you're an attorney, you're in the middle of a lawsuit. You request a document, and they bring in a warehouse. You know, and they bring in a warehouse of documents, and you've got to go through that warehouse to maybe find the document you're looking for.
+Well, I know, but that's a little like you know if you're an attorney-
+
+[01:08:27] Michael C. Luckman:  
+Mm-hmm.
+
+[01:08:28] Art Bell:  
+You're in the middle of a lawsuit. You request a document, and they bring in a warehouse. You know, and they bring in a warehouse of documents, and you've got to go through that warehouse to maybe find the document you're looking for.
 
 [01:08:39] Michael C. Luckman:  
 Yeah.

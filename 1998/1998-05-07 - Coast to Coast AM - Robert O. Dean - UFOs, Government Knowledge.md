@@ -503,7 +503,19 @@ I haven't, because we don't get a lot of fog here in the desert.
 I didn't
 
 [00:38:06] Art Bell:  
-Actually. We more or less never get it. So I can't tell you for sure, but I would imagine the infrared would cut through to it, cut through to some degree, and of course, yeah. So I would think so.
+Actually. We more or less never get it. So I can't tell you for sure, but I would imagine the infrared
+
+[00:38:14] Caller 4 (Steve):  
+Yeah.
+
+[00:38:14] Art Bell:  
+Would cut through to it, cut through to some degree, and of course-
+
+[00:38:17] Caller 4 (Steve):  
+I would think.
+
+[00:38:18] Art Bell:  
+Yeah. So I would think so.
 
 [00:38:19] Caller 4 (Steve):  
 How about your range? How far out can you see?
@@ -2234,13 +2246,13 @@ Art, there are thousands of young men out there like that. Many of them have com
 Sure.
 
 [02:18:52] Robert O. Dean:  
-Because there, many of them are drawing benefits and pensions and all the rest of it, and the last damn thing they need is to have the IRS come down on them, for example, or whatever. And there are a million ways that they can hassle people like this. But I commend this young man for speaking out, and if there are any others out there listening, I
+Because there, many of them are drawing benefits and pensions and all the rest of it, and the last damn thing they need is to have the IRS come down on them, for example, or whatever. And there are a million ways that they can hassle people like this. But I commend this young man for speaking out, and if there are any others out there listening, I, I suggest-
 
 [02:19:11] Art Bell:  
-Oh, there are. Yes, there are. That's why I opened that line. That's why I restricted that line away because I knew there would be.
+Oh, there are. There are. That's why I opened that line. That's why I restricted that line away because I knew there would be. And I think-
 
 [02:19:18] Robert O. Dean:  
-And some have given me their names, Art.
+Some have given me their names, Art.
 
 [02:19:19] Art Bell:  
 One of the very best ways to prove to the American public that what we're saying is as real as can be is to put people like that young man on the air, even if they're not willing to come forward.

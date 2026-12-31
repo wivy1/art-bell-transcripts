@@ -1106,7 +1106,13 @@ Well, it could be Panic City.
 So really, you're suggesting then that of the three possibilities I named, previous civilization, aliens, and something that we're doing now. You'd probably say something that is happening now. In other words, something very contemporary. They could talk, I think, about an ancient civilization, a find of an ancient civilization, don't you? Just as they could in SETI, if the signal was very old and took billions of years to get here. But if it's happening right now and it's disabling nuclear weapons or whatever other mischief is going on, and they can't explain it, then I agree with you. They would not tell us.
 
 [01:44:04] Don Ecker:  
-Now you know you. We discussed what happened with NASA Ames when these photographs were taken up to Doctor Nathalie Cabrol, and after agreeing to go on, she looked at the photographs, and they backed out. Now, it's not up to me, or it shouldn't be up to me to ask, you know, hey Don, why did they do that? They should be asked, and should have been asked by UPN. Why are you backing out of this broadcast after you agreed to go on? You didn't like the proof, you didn't like the photographs, or what is it? You're afraid of being embarrassed. Well, I think it actually shows something.
+Now you know you. We discussed what happened with NASA Ames when these photographs were taken up to Doctor Nathalie Cabrol, and after agreeing to go on, she looked at the photographs, and they backed out. Now, it's not up to me, or it shouldn't be up to me to ask, you know, hey Don, why did they do that? They should be asked, and should have been asked by UPN. Why are you backing out of this broadcast after you agreed to go on? You didn't like the proof, you didn't like the photographs, or what is it? You're afraid of being embarrassed-
+
+[01:44:39] Art Bell:  
+Well, I think-
+
+[01:44:40] Don Ecker:  
+Because this actually shows something?
 
 [01:44:41] Art Bell:  
 Yeah, afraid of being embarrassed, or afraid that, you know, it's a closeup of something that's interpretive, and I, as a NASA person, am never going to be able to explain it satisfactorily, ever. It's just an interpretive thing, and yeah, it looks like the back of a satellite dish or whatever, but you know that.

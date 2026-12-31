@@ -2056,25 +2056,25 @@ Oh yeah, definitely. I'd buy it. I'd buy it to see if the cat would eat.
 That's right. But other people have called and said, well, it wouldn't work unless it ran around.
 
 [01:47:57] Caller 33 (Barry):  
-Right. Well, you know, I'm I've seen I've heard him crunch the skulls, so that they definitely do eat them and swallow the tails. I've watched them do it,
+Right. Well, you know, I'm I've seen I've heard him crunch the skulls, so that they definitely do eat them and swallow the tails. I've watched them do it.
 
 [01:48:07] Art Bell:  
-Even the tails. That's
+Even the tails?
 
 [01:48:08] Caller 33 (Barry):  
-Right.
+That's right.
 
 [01:48:08] Art Bell:  
-And they like the sound when the little skulls crunch and whole mouth.
+And they like the sound when the little skulls crunch and-
 
-[01:48:14] Caller 33 (Barry):  
-Yeah.
+[01:48:12] Caller 33 (Barry):  
+The whole mouse. Yeah. Yeah.
 
-[01:48:14] Art Bell:  
-I appreciate the call. Yes, sir.
+[01:48:16] Art Bell:  
+I appreciate the call.
 
-[01:48:18] Caller 33 (Barry):  
-Thanks.
+[01:48:17] Caller 33 (Barry):  
+Yes, sir. Thanks.
 
 [01:48:18] Art Bell:  
 All the way from Georgia, huh?
@@ -4749,7 +4749,7 @@ But then they said they were space vehicles, so-
 Well, I-
 
 [03:22:10] Caller 69 (Devin):  
-Out of the atmosphere, I don't know.
+Get out of the atmosphere, I don't know.
 
 [03:22:11] Art Bell:  
 Okay. Thank you. I think that what you're referring to is an engine that, even in the upper recesses of the atmosphere, is capable of blasting itself along. It's not exactly a rocket, and it's not exactly a jet. I'm not an expert in the field, but it does operate in the upper reaches of the atmosphere, and then may actually be able to leave the atmosphere and go to a yet another mode of propulsion. Very interesting stuff. West of the Rockies, you're on the air. Hi.

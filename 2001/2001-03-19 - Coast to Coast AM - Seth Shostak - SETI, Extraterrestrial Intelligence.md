@@ -191,7 +191,37 @@ Okay. Now, in order to build up the sensitivity of a SETI receiver-
 Mm-hmm.
 
 [00:13:51] Seth Shostak:  
-We don't do that. We average the signal over seconds or minutes. This is pretty much like taking a time exposure with your camera. You know, you leave the shutter open longer, and you know if you take a picture of the city at night, then you see the fainter lights and all that. But the lights that are flashing on and on, or you know the traffic lights that are changing from red to green and back, all of those, all that temporal information, all that information that's changing with time, that all gets lost. You just see a traffic light, and all three lights look on in your photo, right? Red, green, and yellow. All three look on. So you lose that information that's changing. Well, we do the same thing down there. So in fact, if you listen to it, you wouldn't really hear anything. It's much easier to look at it, and that's what we do. We look at it on the computer screen, and you see the signal is a thin white line coming down the screen, right? Maybe changing frequency, and in fact, they do change frequency, particularly if they're satellites because they're moving overhead, and that means there's a what's called a Doppler shift. Their motion past us.
+We don't do that. We average the signal over seconds or minutes. This is pretty much like taking a time exposure with your camera. You know, you leave the shutter open longer, and you know-
+
+[00:14:03] Art Bell:  
+Yes.
+
+[00:14:03] Seth Shostak:  
+If you take a picture of the city at night-
+
+[00:14:05] Art Bell:  
+Yes.
+
+[00:14:05] Seth Shostak:  
+Then you see the fainter lights and all that.
+
+[00:14:07] Art Bell:  
+Right.
+
+[00:14:07] Seth Shostak:  
+But the lights that are flashing on and on, or you know the traffic lights that are changing from red to green and back, all of those, all that temporal information, all that information that's changing with time, that all gets lost. You just see a traffic light, and all three lights look on in your photo, right? Red, green, and yellow.
+
+[00:14:25] Art Bell:  
+Yes.
+
+[00:14:25] Seth Shostak:  
+All three look on.
+
+[00:14:26] Art Bell:  
+Yes.
+
+[00:14:26] Seth Shostak:  
+So you lose that information that's changing. Well, we do the same thing down there. So in fact, if you listen to it, you wouldn't really hear anything. It's much easier to look at it, and that's what we do. We look at it on the computer screen, and you see the signal is a thin white line coming down the screen, right? Maybe changing frequency, and in fact, they do change frequency, particularly if they're satellites because they're moving overhead, and that means there's a what's called a Doppler shift. Their motion past us.
 
 [00:14:56] Art Bell:  
 Yeah, I assume that you guys have all of the Clarke Belt stuff- you don't make mistakes in that area. I mean, they're all fixed relative to Earth, so you don't stumble across those, do you?
@@ -1432,7 +1462,13 @@ Cockpit error here at Arecibo?
 Cockpit error, right, pilot error. Okay, so you know, okay, so they go to work and they bolt on the right receiver and they tune it up and you know they spend a couple hours or maybe you figure maybe you're going to lose half a day or a day there. Now at that point you're beginning to think this is for real. But I can assure you that at this point you're already reading it about it in the checkout line at your local supermarket, because the media are all over this. Okay, whenever we get a signal, the media call up, and you know, any interesting.
 
 [01:27:05] Art Bell:  
-Even if the media was sitting right there at Arecibo, and they sat there through your confirmation of it, the point where you were calling somebody else, at the point that a call came in from somebody else, that's where I think the media would be escorted out by guys in suits or guys in uniforms, one of the two, either way.
+Even if the media was sitting right there at Arecibo, and they sat there through your confirmation of it, the point where you were calling somebody else-
+
+[01:27:15] Seth Shostak:  
+Right.
+
+[01:27:15] Art Bell:  
+At the point that a call came in from somebody else, that's where I think the media would be escorted out by guys in suits or guys in uniforms, one of the two, either way.
 
 [01:27:26] Seth Shostak:  
 Well, but the thing is, I mean, you might say that, but you know, who's that guy going to be down there in the jungles of Puerto Rico? I mean, they don't know anything about this, right? You're an hour and a half from San Juan.
@@ -2154,7 +2190,19 @@ Well, wouldn't it be a whole lot easier, Seth, to build something that would com
 Well, I think that's you know that depends on physics. We don't know, so it's that's a you know just putting your finger up to the wind and saying, well, you know, is that possible? We don't know that. I do think it is easier to send information, though.
 
 [02:02:31] Art Bell:  
-But think of the logic of it. I mean, if something is coming from or is going to take 2,000 years to get to us, then it better have some instructions that are meaningful. Otherwise, as you point out, 2,000 years, ho hum. You know, at best ho hum. It would be something to idly chat about, but wouldn't mean much of anything to anybody.
+But think of the logic of it. I mean, if something is coming from or is going to take 2,000 years to get to us-
+
+[02:02:38] Seth Shostak:  
+Mm-hmm.
+
+[02:02:38] Art Bell:  
+Then it better have some instructions that are meaningful. Otherwise, as you point out, 2,000 years, ho hum.
+
+[02:02:44] Seth Shostak:  
+Yeah.
+
+[02:02:44] Art Bell:  
+You know, at best ho hum. It would be something to idly chat about, but wouldn't mean much of anything to anybody.
 
 [02:02:50] Seth Shostak:  
 Yeah, well, that's if they're sending something deliberately to instruct us. And indeed, their first step might be, look, we've got to get around this very slow speed communication barrier, so build this machine.
@@ -2633,10 +2681,10 @@ You know, that sounds like a great idea. The Prime Directive: don't interfere wi
 Monitor, but don't interfere.
 
 [02:28:15] Seth Shostak:  
-I'm trying to think back on any time in human history when we explored-
+I'm trying to think back on any time in human history any explorer-
 
-[02:28:20] Art Bell:  
-Something like that.
+[02:28:19] Art Bell:  
+When we've adhered to something like that?
 
 [02:28:21] Seth Shostak:  
 Yeah, when any explorer said, "Well, you know, we've discovered these new islands here in the South Pacific, but let's not bother to land because we've got this Prime Directive. Let's leave them alone."

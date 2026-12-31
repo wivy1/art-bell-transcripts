@@ -1132,7 +1132,13 @@ I think I have a lot of information that would back up everything that you're fi
 Just in case you two don't have each other's phone numbers, I will see to it you get them. How's that?
 
 [01:42:23] Richard C. Hoagland:  
-All right. Before I go, let me ask one question.
+Thanks a lot.
+
+[01:42:24] Art Bell:  
+All right?
+
+[01:42:24] Richard C. Hoagland:  
+Before I go, let me ask one question.
 
 [01:42:25] Art Bell:  
 Go ahead.
@@ -1282,13 +1288,13 @@ To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial yo
 Good morning, everybody. Pass the word. There has been a major archaeological find in the Rocky Mountains of America. Robert Ghost Wolf has found a Sphinx and a lot more. So, pass the word. We're going to leave the photographs up on our website, and if you have not yet seen them, go beg, borrow, don't steal a computer. Go to a library on the weekend. Do whatever you have to do, and see these photographs. They're at `www.artbell.com`. All you do is scroll down to Robert Ghost Wolf's name, click on the link, and it will take you right to the photographs. We, because of bandwidth problems, because obviously so many thousands and thousands of you are going up there right turned off the studio cam to conserve bandwidth, so please don't go there and try to look at the studio cam because it's off. We also, of course, you can go to Robert Ghost Wolf's site, and we'll tell you about that in a moment. But the reactions are pretty uniform. For example, Hey Art, Jason from Wisconsin, holy, and you know what he said, holy something. I'm working graveyard right now at a rock station in Madison, and was listening to you on satellite. Wow, I am a Christian still, and always will be, no matter what's discovered. But wow, it really causes oneself to begin to think. It has to. I mean, you can't look at this and not begin to think. Where did I come from? Did I really come from what I think I did? Did mankind come from the origins that we all imagined we came from? These photographs are, in my opinion, conclusive. Carbon dating, I'm sure to follow. I don't know how much is going to be allowed in terms of access right now. Robert Ghost Wolf is not telling you where this is, for obvious reasons. It would quickly be ruined, and I'm not really sure exactly how he's going to proceed with an investigation under these conditions. We'll ask in a moment, and we will go to the phones. You've got nothing to lose but the pain. This has got to be one of the most important archaeological discoveries in North America in my memory. I could read you faxes forever. Hey, Art, great show. Definitely a Sphinx. Talk about paradigm busting. People who'd get upset over having their beliefs challenged are forgetting that an infinite God is not going to have a hard time surprising limited human minds. If God is a God of truth, then truth is never something to attack. Boy, do I agree. God is God, whether the Earth is seven thousand years old or umpteen gazillion years old. After all, the Bible says that to God, a day is like a thousand years, and a thousand years like a day. Could it be that our Creator is not shackled to the notion of time? That we are the ones shackled to that notion. Once again, Robert Ghost Wolf, and we will begin to take calls shortly. Robert, again, for those who may have joined late, you are not disclosing the location of these incredible artifacts.
 
 [01:54:40] Robert Ghost Wolf:  
-No, no, we won't.
+No, no, we can't.
 
 [01:54:42] Art Bell:  
-You've got to get close to the phone.
+You've got to get close to the phone there.
 
 [01:54:44] Robert Ghost Wolf:  
-It's impossible.
+We can't. It's impossible.
 
 [01:54:46] Art Bell:  
 Obviously.

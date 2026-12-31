@@ -304,7 +304,7 @@ Yeah, and actually, it seems to me that it should have stopped at the local leve
 All right, sir. Thank you. I, you know, I wonder about the Canadians. Now, I get calls from Canadians, and they say, you know, we pay for pack cigarettes up here are four or five dollars. Try and imagine that-four or five dollars for a pack of cigarettes. Now, I imagine that's done a lot to curb smoking. I wonder what they do up in Canada. I mean, the person who smoked an average of say a couple of packs a day in Canada-that's a $10 habit a day. How could you handle that? Might roll your own, I suppose. I don't know. Such an incredible price. Wildcard line, you're on the air. Hi.
 
 [00:56:50] Caller 6 (Owen):  
-Hey, all right. This is Owen from Princeton, Minnesota.
+Hey, Art. This is Owen from Princeton, Minnesota.
 
 [00:56:52] Art Bell:  
 Hello, Owen.
@@ -596,7 +596,13 @@ Oh, I'm in Redding, California.
 Redding.
 
 [01:14:53] Caller 8:  
-Yeah. All right. Of course, I live in California. Where all these things. He also was talking about. He was also talking about a meteorite. This is before I even heard this. That we had a near miss. I'm sure you've heard that from your astronaut friends. That we have had a near miss. What they call a near miss in our constellation area.
+Yes.
+
+[01:14:54] Art Bell:  
+All right.
+
+[01:14:54] Caller 8:  
+Of course, I live in California. Where all these things. He also was talking about. He was also talking about a meteorite. This is before I even heard this. That we had a near miss. I'm sure you've heard that from your astronaut friends. That we have had a near miss. What they call a near miss in our constellation area.
 
 [01:15:12] Art Bell:  
 Yes, several of them.
@@ -1555,19 +1561,19 @@ But it may be a different time, you know, in the other time zones.
 I understand.
 
 [01:51:02] Caller 19 (Ellen):  
-I mean, they may have it a different time of the evening.
+I mean, they may have it a different time of the evening, but-
 
 [01:51:03] Art Bell:  
-Or it may be 8 o'clock in all time zones, right?
-
-[01:51:05] Caller 19 (Ellen):  
-Right.
-
-[01:51:05] Art Bell:  
-It might be.
+Or it may be 8 o'clock in all time zones-
 
 [01:51:06] Caller 19 (Ellen):  
-I saw the rerun program, and I know for sure because they advertised it last Monday.
+Right. Right.
+
+[01:51:06] Art Bell:  
+Except Rocky Mountain.
+
+[01:51:07] Caller 19 (Ellen):  
+It might be. I saw the rerun program, and I know for sure because they advertised it last Monday.
 
 [01:51:12] Art Bell:  
 Well, I can't wait.
@@ -1914,11 +1920,17 @@ Yes.
 [02:05:20] Caller 23:  
 Back in the '70s, when I used to do drugs, and I don't do them anymore, we used to call the drugs sunshine, paradise, that type of thing.
 
-[02:05:27] Art Bell:  
+[02:05:28] Art Bell:  
+L-S-
+
+[02:05:28] Caller 23:  
 It's really amazing how it's changed.
 
-[02:05:29] Caller 23:  
-LSD. Yeah. Okay. Thanks, buddy.
+[02:05:29] Art Bell:  
+LSD.
+
+[02:05:30] Caller 23:  
+Yeah. Okay. Thanks a lot, Art.
 
 [02:05:32] Art Bell:  
 Take care. Yeah, you know he's got a good point there. They were. Do you remember that they were called sunshine? Remember what was it? Orange barrels. Remember little orange barrels, barrels of sunshine. Anybody remember those? And today they call them by names like suicide. And somewhere I've got all of the all the names here. They're awful. This new heroin they're selling. Body bag. Now there's a good product, Dave. Something you want to ingest right away. Give me a little body bag. Well, it's selling like crazy. I'm sorry to say, East of the Rockies, you're on the air. Hello.
@@ -3132,7 +3144,7 @@ Well, that's. That's not rejection.
 You know, rejection. I don't know what it is.
 
 [02:51:08] Art Bell:  
-Well, that's. I'll tell you. I still say he's the man could beat Bill Clinton. You know, you're too.
+Well, that's. I'll tell you. I still say he's the man could beat Bill Clinton. You know, you're too dependent on surveys here.
 
 [02:51:13] Caller 39 (Doctor Democrat):  
 No, he's too radical, Art. He's too radical. He's intelligent, but his ideas, his philosophy, is too far right, and he's way out of the mainstream.

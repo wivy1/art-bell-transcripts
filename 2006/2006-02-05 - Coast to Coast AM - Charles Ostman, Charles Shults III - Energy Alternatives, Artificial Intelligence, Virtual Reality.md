@@ -1271,13 +1271,19 @@ Ah, you know, you get into a very, very interesting subject and one that a lot o
 Lay it on me.
 
 [01:17:39] Charles Shults III:  
-All right. I don't know if many of your users are similar with a site, or your listeners are similar. I'm sorry. Familiar with a site called RealDoll. They make artificial people. They're
+All right. I don't know if many of your users are similar with a site, or your listeners are similar. I'm sorry. Familiar with a site called RealDoll. They make artificial people. They're basically dummies.
 
 [01:17:52] Art Bell:  
-What was the site again? RealDoll.
+What was the site again? RealDoll?
 
 [01:17:54] Charles Shults III:  
-RealDoll. RealDoll.
+RealDoll.
+
+[01:17:55] Art Bell:  
+RealDoll.
+
+[01:17:56] Charles Shults III:  
+And-
 
 [01:17:56] Art Bell:  
 Oh boy.
@@ -1352,10 +1358,16 @@ They take they want. Do they take credit cards?
 Yes, they have spare parts, which has an entirely new meaning now.
 
 [01:21:21] Art Bell:  
-You just never, never know where you're going to go on talk radio. I swear, and you know, I'm sorry to say, or I guess I'm sorry to say that the direction you're talking about is in all likelihood going to be one of the first commercial applications of this kind of technology. Holy
+You just never, never know where you're going to go on talk radio. I swear, and you know, I'm sorry to say, or I guess I'm sorry to say that the direction you're talking about is in all likelihood going to be one of the first commercial applications of this kind of technology. Holy smokes.
 
 [01:21:38] Charles Shults III:  
-In my estimation, it will be the prime economic motivator, and then if you simply combine the existing virtual reality interface, a VR helmet, with this sort of technology, you can create any sort of a world or situation you want on demand, and you and other people can participate in it. And there are already virtual worlds on the internet that many people do participate in. So this is just you know a prelude to what's going to come.
+In my estimation, it will be the prime economic motivator, and
+
+[01:21:41] Art Bell:  
+Mmm.
+
+[01:21:41] Charles Shults III:  
+Then if you simply combine the existing virtual reality interface, a VR helmet, with this sort of technology, you can create any sort of a world or situation you want on demand, and you and other people can participate in it. And there are already virtual worlds on the internet that many people do participate in. So this is just you know a prelude to what's going to come.
 
 [01:22:05] Art Bell:  
 As you describe all of this that you see coming, Sir Charles, what kind of a world do you honestly imagine it's going to produce?

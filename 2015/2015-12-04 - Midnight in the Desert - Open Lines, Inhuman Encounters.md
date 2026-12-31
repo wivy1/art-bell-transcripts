@@ -2056,7 +2056,19 @@ Anyway, okay.
 Yes.
 
 [01:46:29] Caller 20 (Fontaine):  
-So back to the story. Okay, so there, I had been doing these practices, and I had gone to bed that evening, and I was laying in my bed on my side, facing the doorway, and I was in that kind of relaxed place, kind of in between waking and sleep. And I suddenly perceived a being at my door, and I was told immediately, "Do not open your eyes, or you will lose your mind. Be still, do not move." And I did not let the fear of it override my reason, so I complied. The being approached my bed and started working on my body, leaning over me, and I could see through my eyelids. I could see that it was hooded.
+So back to the story. Okay, so there, I had been doing these practices, and I had gone to bed that evening, and I was laying in my bed on my side, facing the doorway, and I was in that kind of relaxed place, kind of in between awake and sleep.
+
+[01:46:44] Art Bell:  
+Right.
+
+[01:46:44] Caller 20 (Fontaine):  
+And I suddenly perceived a being at my door, and I was told immediately, "Do not open your eyes, or you will lose your mind."
+
+[01:46:55] Art Bell:  
+Ooh.
+
+[01:46:55] Caller 20 (Fontaine):  
+"Be still, do not move." And I did not let the fear of it override my reason, so I complied. The being approached my bed and started working on my body, leaning over me, and I could see through my eyelids. I could see that it was hooded.
 
 [01:47:15] Art Bell:  
 What do you mean, working on your body?

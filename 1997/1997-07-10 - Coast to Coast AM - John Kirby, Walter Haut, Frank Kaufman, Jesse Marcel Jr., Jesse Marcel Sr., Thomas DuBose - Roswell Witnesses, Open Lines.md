@@ -737,10 +737,16 @@ Huh.
 So that's basically the end of the Frank Kaufmann testimony. Got other things. We can move on to Jesse Marcel when you want to do that.
 
 [01:03:10] Art Bell:  
-All right, we'll do that after the bottom of the hour. Ah, the little people. But definitely, again, and this is an important point: not of this earth. A good look. I guess you would use the word "people" naturally, right?
+All right, we'll do that after the bottom of the hour. Ah, the little people. But definitely, again, and this is an important point: not of this earth. A good look. I guess you would use the word "people" naturally.
 
 [01:03:25] John Kirby:  
-But made it clear that it was not of this earth. That's what he told.
+Right.
+
+[01:03:26] Art Bell:  
+But not-
+
+[01:03:26] John Kirby:  
+Made it clear that it was not of this earth. That's what he told.
 
 [01:03:28] Art Bell:  
 The other interesting thing was an orange ball. I've not heard it described that way before. Falling, and then his description of the craft itself as glowing after it hit the ground.
@@ -3391,7 +3397,13 @@ Well, I'm all ears.
 The year 2012 is an interesting year. Like going through my time, I see where you guys have great predictions, but it's nothing what you guys think it is.
 
 [03:13:47] Art Bell:  
-No. Nope. Well, don't let it be a cliffhanger. What occurs in 2012?
+No?
+
+[03:13:48] Caller 30:  
+Nope.
+
+[03:13:48] Art Bell:  
+Well, don't let it be a cliffhanger. What occurs in 2012?
 
 [03:13:53] Caller 30:  
 2012, and this is about all they're going to let me say.
@@ -3502,7 +3514,13 @@ And I was thinking about this the other day, and as I just call you and bounce t
 Okay.
 
 [03:16:18] Caller 31:  
-You know, a lot of people think that you know time is kind of a linear thing, and right. Of course, for example, Native Americans see it as a circle. What would you think about the possibility of people being reincarnated into the past?
+You know, a lot of people think that you know time is kind of a linear thing, and-
+
+[03:16:23] Art Bell:  
+Right.
+
+[03:16:23] Caller 31:  
+Of course, for example, Native Americans see it as a circle. What would you think about the possibility of people being reincarnated into the past?
 
 [03:16:42] Art Bell:  
 That's an interesting proposition.

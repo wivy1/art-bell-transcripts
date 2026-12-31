@@ -818,13 +818,25 @@ About your website. Since I'm in a week, I'm going to be leaving to day shift.
 Oh no!
 
 [00:39:18] Caller 10 (Andrew):  
-Yeah, 1997. I was put on night shift.
+Yeah, nineteen-
+
+[00:39:19] Art Bell:  
+Oh no!
+
+[00:39:19] Caller 10 (Andrew):  
+1997 I was put on night shift. Now-
 
 [00:39:23] Art Bell:  
 Why don't you go and beg them not to do this?
 
 [00:39:26] Caller 10 (Andrew):  
-Well, I have a six-month-old baby. I'd like to see when I'm when she's awake.
+Well, I have a six-month-old baby. I'd like to see when I'm-
+
+[00:39:29] Art Bell:  
+I se-
+
+[00:39:30] Caller 10 (Andrew):  
+When she's awake.
 
 [00:39:31] Art Bell:  
 I see.
@@ -1610,16 +1622,16 @@ No, I hadn't. Never heard about it, but I knew about it.
 So you never heard it.
 
 [01:49:18] Eric Burdon:  
-Never ever had a chance to receive it. I'm always traveling, and but I'm glad that you're there. Keeping, I always keep you know thinking of the human mind as a parachute. Only it's only going to work if it's open. And that's
+Never ever had a chance to receive it. I'm always traveling, and but I'm glad that you're there. Keeping, I always keep you know thinking of the human mind as a parachute. Only it's only going to work if it's open. And, uh-
 
 [01:49:36] Art Bell:  
-Right.
+That's right.
 
 [01:49:36] Eric Burdon:  
 Whether one believes in UFOs or not, I always throw UFOs out in conversations just to find out how open people are.
 
 [01:49:47] Art Bell:  
-You said you knew what you saw. What did you see?
+Well, you said you knew what you saw. What did you see?
 
 [01:49:50] Eric Burdon:  
 Fast-moving lights in the sky, like a star, but making erratic,
