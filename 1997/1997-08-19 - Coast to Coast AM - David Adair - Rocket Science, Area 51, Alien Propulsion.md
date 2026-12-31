@@ -674,7 +674,7 @@ You probably did because I told you earlier. Nine months earlier, I took photos 
 Sure.
 
 [00:49:29] David Adair:  
-Well, that's exactly what happens to them O-rings. So you flip those engines on, and I don't know if you know this, but solid rocket boosters do not burn from the bottom up like a fourth stage light rocket. They burn from the top down. The fuel is stacked in there like a stack of donuts, and the center hole is where the fire comes out. So there's a star ring at the top that ignites everything. So it starts from the top down. By the time it gets to the lower sections of the SRB, you're about 74, 75 seconds into flight. The temperature now is over 6,000 degrees Fahrenheit, hotter than a cutting torch that cuts steel. It goes right out. Oh, by the way, that O-ring.
+Well, that's exactly what happens to them O-rings. So you flip those engines on, and I don't know if you know this, but solid rocket boosters do not burn from the bottom up like a Fourth of July rocket. They burn from the top down. The fuel is stacked in there like a stack of donuts, and the center hole is where the fire comes out. So there's a star ring at the top that ignites everything. So it starts from the top down. By the time it gets to the lower sections of the SRB, you're about 74, 75 seconds into flight. The temperature now is over 6,000 degrees Fahrenheit, hotter than a cutting torch that cuts steel. It goes right out. Oh, by the way, that O-ring.
 
 [00:50:05] Art Bell:  
 Yeah.
@@ -1136,7 +1136,7 @@ Well, I'm 17. They think, yeah, you know, just naive kid here, and I'm just goin
 Yes.
 
 [01:15:19] David Adair:  
-And it fires up. And Stephen was right about something. He said I'm not sure about this power curve, and I went, you know, Mr. Ogden, I absolutely agree. I'm not sure about this either because when the engine took off, it was a little bit more than I was expecting. It left so fast we didn't see it. You ever tried to see a rifle bullet leave a barrel?
+And it fires up. And Stephen was right about something. He said I'm not sure about this power curve, and I went, you know, Mr. Hawkins, I absolutely agree. I'm not sure about this either because when the engine took off, it was a little bit more than I was expecting. It left so fast we didn't see it. You ever tried to see a rifle bullet leave a barrel?
 
 [01:15:43] Art Bell:  
 No.
@@ -1295,7 +1295,13 @@ Doctor Steven? Oh, of course, Doctor Greer. I've interviewed Doctor Greer many t
 Yeah, Steve got he taught he really put a bait out there. I went for it, and because it's just possible that we might get a disclosure on information, and that's why for 27.5 years I did not tell a single human being about this story.
 
 [01:27:37] Art Bell:  
-Nope, I understand. All right, let's continue with the story. So the floor is dropping in this hangar.
+I understand. Nope, I understand. All right, let's continue with the story.
+
+[01:27:40] David Adair:  
+Okay.
+
+[01:27:41] Art Bell:  
+So the floor is dropping in this hangar.
 
 [01:27:42] David Adair:  
 Right. It went down, and I was looking at the worm screws. They're huge. They must be about in diameter. They've got to be the size of a semi in diameter. And they're giant. There's 12 of them. And they're lowering this floor down, and we're going down rather quickly. And the floor must weigh hundreds of tons. And the worm screws can carry tremendous loads. Whatever they roll out on this thing is pretty heavy. So we go down. I guess about oh, must be about 200 feet.
@@ -1346,7 +1352,7 @@ There are no shadows cast. See, in a paint booth, if you're painting a car and y
 Right.
 
 [01:31:23] David Adair:  
-This room was lit the same way. There was no shadows anywhere on the floor, and I thought, "Boy, that's interesting." And so anyhow, there was this big thing, whatever it was, sitting on a huge platform-type table, and they looked to be about the size of a, under the tarps, about the size of a school bus or a Greyhound. When they pulled the tarps back, and my engine is about the size of a football in my rocket.
+This room was lit the same way. There was no shadows anywhere on the floor, and I thought, "Boy, that's interesting." And so anyhow, there was this big thing, whatever it was, sitting on a huge platform-type table, and it looked to be about the size of a, under the tarps, about the size of a school bus or a Greyhound. When they pulled the tarps back, and my engine is about the size of a football in my rocket.
 
 [01:31:51] Art Bell:  
 Yeah.

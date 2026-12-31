@@ -327,7 +327,7 @@ I was wondering the news of the day coming from Korea, if David would comment on
 All right. The IAEA inspectors are now there, but the fuel rods have been pulled. And David, what are your comments?
 
 [00:26:36] David Aikman:  
-Well, the inspections the North Koreans are permitting would give the International Atomic Energy Agency a chance to look at the sort of nuclear history of the last few months, which is one of the things that has most concerned the UN. Because if you can follow the nuclear history, you can find out whether plutonium has been removed or not, and if plutonium has not been removed, at least that means that the North Koreans have not been doing anything that they shouldn't have been doing in the last, let's say, eight weeks, and that's an important change.
+Well, the inspection that the North Koreans are permitting would give the International Atomic Energy Agency a chance to look at the sort of nuclear history of the last few months, which is one of the things that has most concerned the UN. Because if you can follow the nuclear history, you can find out whether plutonium has been removed or not, and if plutonium has not been removed, at least that means that the North Koreans have not been doing anything that they shouldn't have been doing in the last, let's say, eight weeks, and that's an important change.
 
 [00:27:13] Art Bell:  
 It is, but the consensus seems to be that they may well already have one or two nuclear devices, perhaps crude, and our president had said the North Koreans must not be allowed to have one.
@@ -696,7 +696,13 @@ Medford, Oregon.
 Yes.
 
 [00:55:23] Caller 7 (Brian):  
-I had to put a reward out to get a copy of that America with a K because it's not in any of the video stores. Kris Kristofferson's name is not even listed as having done the movie.
+I had to put a reward out to get a copy of that America with a K-
+
+[00:55:27] David Aikman:  
+Oh, really?
+
+[00:55:27] Caller 7 (Brian):  
+Because it's not in any of the video stores. Kris Kristofferson's name is not even listed as having done the movie.
 
 [00:55:33] Art Bell:  
 Well, it wouldn't be because it's owned by the network. So unless they release it to video, you're not going to get it, Brian.
@@ -1066,13 +1072,16 @@ Bearing arms advocates, I certainly understand that point of view. But I think, 
 So you tend to want Big Brother to come and keep the streets clean, and you don't mind too much if he takes away your rights because you don't really know what rights are.
 
 [01:15:11] Art Bell:  
-I guess when we get enough of those and a government willing to listen, and we have one right now, there is this inevitable clash that's coming, David. And I hate to say that your fictional book will come true, but a lot of us feel it's getting closer and closer and closer. And I it saddens me because maybe we had to talk a little bit about civil war, David. If you look around the world at all the civil wars that have occurred, it's a real crapshoot, and the odds aren't very good that you will come out on the other side with anything that you recognize as what you once loved,
+I guess when we get enough of those and a government willing to listen, and we have one right now, there is this inevitable clash that's coming, David. And I hate to say that your fictional book will come true, but a lot of us feel it's getting closer and closer and closer. And it saddens me because maybe we ought to talk a little bit about civil war, David. If you look around the world,
 
-[01:15:46] David Aikman:  
+[01:15:37] David Aikman:  
 Right.
 
-[01:15:47] David Aikman:  
-Well, that's true.
+[01:15:37] Art Bell:  
+At all the civil wars that have occurred, it's a real crapshoot, and the odds aren't very good that you will come out on the other side with anything that you recognize as what you once loved.
+
+[01:15:46] David Aikman:  
+Right. Well, that's true.
 
 [01:15:47] Art Bell:  
 So-
@@ -1144,7 +1153,7 @@ I'm on a different time zone out here, so don't zap me. Here's the point: I'd li
 Right.
 
 [01:18:19] Caller 14 (Marty):  
-A lot of people, like myself, have made some preparations in case something was to ever happen. And I thought, along with these other folks, that well, if it gets bad enough, I'll get real elaborate and I'll make specific preparations. And now it seems like it's getting ready to hit the fans. And a lot of people that I know, professionals, good people, preachers, doctors, etc., are now getting more and more ready for what they think is going to come down.
+A lot of people, like myself, have made some preparations in case something was to ever happen. And I thought, along with these other folks, that well, if it gets bad enough, I'll get real elaborate and I'll make specific preparations. And now it seems like it's getting ready to hit the fan. And a lot of people that I know, professionals, good people, preachers, doctors, etc., are now getting more and more ready for what they think is going to come down.
 
 And I have a friend tomorrow. As a matter of fact, we're going to go out and buy a couple AR-15s. So it doesn't matter if it's really going to happen or not. If the general or if the population perceives it as going to happen, then it might as well. And people around here are scared. And I don't believe that the federal government has any clue as to how scared and how proactive a lot of these people are going to be.
 

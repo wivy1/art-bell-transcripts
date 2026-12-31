@@ -268,10 +268,10 @@ So it is evolution.
 Yeah.
 
 [00:19:47] Art Bell:  
-All right. All right. So we-
+All right. All right. So we've got the-
 
 [00:19:49] Neil Slade:  
-Opinion of most everybody.
+The opinion of most everybody.
 
 [00:19:51] Art Bell:  
 Well, believe me, I could light up the phones, and we could have a fight about that for the next three hours. We won't do that. So you've got the reptile brain,
@@ -580,7 +580,7 @@ It turns on the kill instinct. You turn into Charlie Manson. Okay.
 So let's be sure-
 
 [00:38:55] Neil Slade:  
-So we don't want to stimulate that part, and we know from at the brain lab when people did that deliberately, They got really, really weird.
+So we don't want to stimulate that part, and we know from at the brain lab when people did that deliberately, they got really, really weird and scary.
 
 [00:39:02] Art Bell:  
 Can we call this the American tickler?
@@ -2191,7 +2191,7 @@ I don't think there's- I don't see any limits whatsoever, especially when you're
 All right. Well, the world is still puzzling over how the pyramids were built. The world is puzzling over how one man in Florida built this incredible thing that was just impossible for one man to have built, and a lot of things that we simply don't understand. Is it possible that certain individuals throughout history have really managed mind over matter manipulation, not just with busting clouds, but with lifting stones and doing things that otherwise could not be done?
 
 [01:50:15] Neil Slade:  
-Oh, absolutely, and I know people who have met people like that. Typically, they're not. Oh, I got some email about a fellow, and I'm trying to remember his name. He was able to levitate objects, knock blocks over with his mind. There's a very, very well-known holy man in India with millions of followers. His name is Sathya Sai Baba, and people I know personally have witnessed him materializing objects, religious objects, in the open palm of his hand. There's a Ram Dass. There's a fellow named Ram Dass who's a very well-known psychologist who went to India, and his guru, you know, his traditional guru in India was also able to do miraculous feats such as materializing objects. There are reports of this particular Maharishi being in two places simultaneously, and so you know there's ongoing reports of human people in human incarnations that have mastered this mind over matter phenomenon, and you know they're very rare people. They're not somebody you would walk into walking down the street.
+Oh, absolutely, and I know people who have met people like that. Typically, they're not. Oh, I got some email about a fellow, and I'm trying to remember his name. He was able to levitate objects, knock blocks over with his mind. There's a very, very well-known holy man in India with millions of followers. His name is Sathya Sai Baba, and people I know personally have witnessed him materializing objects, religious objects, in the open palm of his hand. There's a Ram Dass. There's a fellow named Ram Dass who's a very well-known psychologist who went to India, and his guru, you know, his traditional guru in India was also able to do miraculous feats such as materializing objects. There are reports of this particular Maharishi being in two places simultaneously, and so you know there's ongoing reports of human people in human incarnations that have mastered this mind over matter phenomenon, and you know they're very rare people. They're not somebody you would walk into walking down the street all the time.
 
 [01:51:45] Art Bell:  
 Well, then the work going on at Princeton.

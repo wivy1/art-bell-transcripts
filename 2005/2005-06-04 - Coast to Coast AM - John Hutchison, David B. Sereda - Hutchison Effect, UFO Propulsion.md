@@ -1841,7 +1841,13 @@ I have all the stuff on paper.
 And you've seen that, David?
 
 [02:25:19] David B. Sereda:  
-Yeah, I've seen all the letters and I've read them. I had a whole pile of them. I had photocopies, and you know, to me, Canada. I mean, these guys up there. I mean, the Avro Arrow story. Prime Minister Diefenbaker. They were doing over Mach 2. He dismantled all the planes because the Americans told him that they weren't interested in doing Mach 2 because we had missiles. He destroys the whole program, destroys all the airplanes that were built up there, and then all the engineers get hired by Boeing and NASA down here, and they revolutionize aerospace. John should be swallowed by the Canadian government right now, but no one up there, you know.
+Yeah, I've seen all the letters and I've read them. I had a whole pile of them.
+
+[02:25:22] John Hutchison:  
+Tons and tons of letters.
+
+[02:25:23] David B. Sereda:  
+I had photocopies, and you know, to me, Canada. I mean, these guys up there. I mean, the Avro Arrow story. Prime Minister Diefenbaker. They were doing over Mach 2. He dismantled all the planes because the Americans told him that they weren't interested in doing Mach 2 because we had missiles. He destroys the whole program, destroys all the airplanes that were built up there, and then all the engineers get hired by Boeing and NASA down here, and they revolutionize aerospace. John should be swallowed by the Canadian government right now, but no one up there, you know.
 
 [02:25:57] John Hutchison:  
 No, no. I mean, it's like -

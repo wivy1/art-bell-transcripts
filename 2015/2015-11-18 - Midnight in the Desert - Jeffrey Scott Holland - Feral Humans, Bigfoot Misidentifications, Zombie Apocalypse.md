@@ -710,7 +710,13 @@ No, no, not pot. Gee, that sounds like a setup for another government movie. You
 Yeah, the Reefer Madness 2.
 
 [00:58:37] Art Bell:  
-Yeah, that's right. Ooh, where do I get in these discussions? So in other words, it's most prevalent where there is water. Well, now where is there water? Well, there's water all up and down the East Coast, all up and down the West Coast, right? Not to mention the Gulf. So we've got lots of not to mention what?
+Yeah, that's right. Ooh, where do I get in these discussions? So in other words, it's most prevalent where there is water. Well, now where is there water? Well, there's water all up and down the East Coast, all up and down the West Coast, right? Not to mention the Gulf. So we've got-
+
+[00:58:58] Jeffrey Scott Holland:  
+Not to mention-
+
+[00:58:59] Art Bell:  
+Lots of- Not, not to mention what?
 
 [00:59:01] Jeffrey Scott Holland:  
 Not to mention the Great Lakes, rivers,

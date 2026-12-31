@@ -949,7 +949,7 @@ Very good, John R. Searl.
 All right, well, we'll certainly -
 
 [01:54:14] Caller 15 (George):  
-Published in, you know, on the net and everything.
+Published in, you know, on the net and everything. But-
 
 [01:54:17] Art Bell:  
 Published on the net, okay. Well, Paul, what he's talking about, you know, what overunity is, don't you?
@@ -1046,13 +1046,19 @@ In the event of a water landing, I'd say forget it. Start saying the Lord's Pray
 Hey, I just wanted to. Well, first of all, I wanted to say I love you, man. You are just super huge out here in New Mexico. You and George both.
 
 [02:04:00] Art Bell:  
-Wow.
+Wow, thank you.
 
 [02:04:01] Caller 20:  
-And I would love to see you guys do some sort of like live show or something like that, maybe on the-
+And I would love to see you guys do some sort of like live show or something like that, maybe on the anniversary of Roswell out there.
 
 [02:04:06] Art Bell:  
-Well, what do you think we're doing here? That's what we're doing. It's all live. It's all live radio. You know how much. Do you know how much live is left in the world? Almost everything is taped. There are very few live shows left of any kind on television or radio.
+Well, what do you think we're doing here? That's what we're doing. It's all live. This is live radio.
+
+[02:04:11] Caller 20:  
+Well, you know, in front of an audience, I mean.
+
+[02:04:12] Art Bell:  
+You know how much- Do you know how much live is left in the world? Almost everything is taped. There are very few live shows left of any kind on television or radio.
 
 [02:04:22] Caller 20:  
 Yeah, it's amazing. Anyway, first of all, very concerned for your safety down there with any kind of death threats because I think you and I both know that life is fairly cheap down in the Philippines, and money buys everything, and it doesn't take that much.

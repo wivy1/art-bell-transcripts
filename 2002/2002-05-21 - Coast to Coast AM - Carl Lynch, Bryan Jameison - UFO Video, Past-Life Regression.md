@@ -443,7 +443,13 @@ Ah, me too. Any anything else, hon?
 Yes. And this and the catalog called Things You Never Knew Existed. We, when you had that open lines about invisibility.
 
 [00:37:46] Art Bell:  
-Oh, oh, oh, oh, oh! Let me tell you, let me tell you. You know what's coming up?
+Oh!
+
+[00:37:46] Caller 2 (Maureen):  
+Being invisible?
+
+[00:37:46] Art Bell:  
+Oh, oh, oh, oh! Let me tell you, let me tell you. You know what's coming up?
 
 [00:37:53] Caller 2 (Maureen):  
 What?
@@ -455,13 +461,25 @@ On Friday.
 Huh.
 
 [00:37:55] Art Bell:  
-Ah, the, ah, the gal who wrote that whole thing that I read, ah, Donna, ah, Donna Good Higbee.
+Ah, the, ah, the gal who wrote that whole thing that I read, ah, Donna-
+
+[00:38:01] Caller 2 (Maureen):  
+Yeah.
+
+[00:38:01] Art Bell:  
+Ah, Donna Good Higbee.
 
 [00:38:03] Caller 2 (Maureen):  
 Uh huh.
 
 [00:38:03] Art Bell:  
-Is going to be on the program. Ah, that's actually coming up Thursday, not Friday. Thursday night, Friday morning. Okay. Donna Good Higbee on human invisibility, spontaneous human invisibility.
+Is going to be on the program. Ah, that's actually coming up Thursday, not Friday. Thursday night, Friday morning.
+
+[00:38:09] Caller 2 (Maureen):  
+Okay.
+
+[00:38:09] Art Bell:  
+Donna Good Higbee on human invisibility, spontaneous human invisibility.
 
 [00:38:14] Caller 2 (Maureen):  
 Oh, that's good, because from this catalog, I bought this book called "Invisibility and Levitation."
@@ -1160,13 +1178,19 @@ And I'm sure there are a few people that feel that way about you.
 Oh, you'll never know
 
 [01:11:54] Bryan Jameison:  
-One or two, and so that's my intention. I feel perfectly righteous in doing that. Then it shouldn't bother me too much. If 50 or 100 years from now, I'm a talk show host and somebody comes in and blows me away for exactly the same reasons I killed you, it's not necessarily that you are going to come back and blow me away, but somebody else will.
+One or two, and so that's my intention. I feel perfectly righteous in doing that. Then it shouldn't bother me too much. If 50 or 100 years from now, I'm a talk show host and somebody comes in and blows me away for exactly the same reasons I killed you, it's not necessarily that you are going to come back and blow me away-
+
+[01:12:13] Art Bell:  
+Yeah.
+
+[01:12:13] Bryan Jameison:  
+But somebody else will.
 
 [01:12:14] Art Bell:  
-Yeah. Well, okay, that's
+Yeah. Well, okay, that's-
 
 [01:12:15] Bryan Jameison:  
-Whole level we're aware of it.
+At soul level we're aware of this.
 
 [01:12:16] Art Bell:  
 Okay, well, that's a hellish deal, all right.
@@ -2327,10 +2351,22 @@ Art Bell. And I guess Mr. Jameison, I wish to compliment you on your soulmate op
 In my case, sir, it's not an opinion. It's an absolute belief.
 
 [02:12:45] Caller 7:  
-Well, I agree with you. I'm just agreeing with you. And if I could talk to Mr. Jameison for a moment, I'm wondering if he has thought about one thing instead of reincarnation as one life after another, in other words, a linear type thing. Right. What about if it's all at once?
+Well, I agree with you. I'm just agreeing with you. And if I could talk to Mr. Jameison for a moment, I'm wondering if he has thought about one thing instead of reincarnation as one life after another, in other words, a linear type thing.
+
+[02:13:00] Bryan Jameison:  
+Right.
+
+[02:13:01] Caller 7:  
+What about if it's all at once?
 
 [02:13:04] Bryan Jameison:  
-Well, you know that Seth was the one that came up with that. Jane Roberts was the first one to advance that idea. And yet, when Seth was speaking from an earthly point of view,
+Well, you know that Seth was the one that came up with that. Jane Roberts
+
+[02:13:07] Caller 7:  
+Uh-huh.
+
+[02:13:08] Bryan Jameison:  
+Was the first one to advance that idea. And yet, when Seth was speaking from an earthly point of view,
 
 [02:13:15] Caller 7:  
 Right,
@@ -2621,7 +2657,13 @@ Yes, it could.
 If you understood enough about all of your previous lives, or not all of I don't know. Can you get to all of them? Do you ever get to all of them? Or
 
 [02:27:38] Bryan Jameison:  
-I don't know why anybody would want to. I really don't. See, I look at our past lives like a Visa MasterCard system. You know, some of those things you paid off. They're not affecting your monthly balance. You know, you squared that away. That's done, and you're on to charging new material. So I look at the current balance, and that's what I'm attempting to help people resolve is what's going on with their current life, and we could clean the slate as far as this lifetime is concerned, and then they reincarnate.
+I don't know why anybody would want to. I really don't. See, I look at our past lives like a Visa MasterCard system, you know?
+
+[02:27:48] Art Bell:  
+Yes.
+
+[02:27:48] Bryan Jameison:  
+Some of those things you paid off. They're not affecting your monthly balance. You know, you squared that away. That's done, and you're on to charging new material. So I look at the current balance, and that's what I'm attempting to help people resolve is what's going on with their current life, and we could clean the slate as far as this lifetime is concerned, and then they reincarnate.
 
 [02:28:07] Art Bell:  
 Well, only from a pure research point of view. In other words, let's ask this: How far back can you go? What is the farthest back you've ever taken anybody?
@@ -2660,16 +2702,46 @@ Before there was light.
 Well, I'm not sure there was such a thing as before life.
 
 [02:29:00] Art Bell:  
-No, no light, light. I said before light, as in let there be light. Oh no! In other words, the moment of either the Big Bang, or creation, or whatever it is that happened that began time. Right. In other words, previous to two objects to measure distance or velocity against each other, before there was things, there was not time.
+No, no, light.
+
+[02:29:01] Bryan Jameison:  
+Oh.
+
+[02:29:01] Art Bell:  
+Light. I said before light, as in let there be light. And-
+
+[02:29:05] Bryan Jameison:  
+Oh, no, no, because-
+
+[02:29:05] Art Bell:  
+In other words, the moment of either the Big Bang, or creation, or whatever it is that happened
+
+[02:29:12] Bryan Jameison:  
+Right.
+
+[02:29:12] Art Bell:  
+That began time. In other words, previous to two objects to measure distance or velocity against each other,
+
+[02:29:22] Bryan Jameison:  
+Right.
+
+[02:29:22] Art Bell:  
+Before there was things, there was not time.
 
 [02:29:24] Bryan Jameison:  
 Right.
 
 [02:29:24] Art Bell:  
-Could not have been time. Right. So that's when time began. And you're saying you've taken people back before that?
+Could not have been time.
 
-[02:29:32] Bryan Jameison:  
-When they were nothing but light. In other words, they were light. That's what they described themselves as being. And in that state, they described themselves as knowing everything, being totally aware of everything, and yet knowing nothing, which is really kind of interesting. They knew everything and knew nothing.
+[02:29:26] Bryan Jameison:  
+Right.
+
+[02:29:26] Art Bell:  
+So that's when time began. And you're saying you've taken people back-
+
+[02:29:29] Bryan Jameison:  
+Before that. When they were nothing but light. In other words, they were light. That's what they described themselves as being. And in that state, they described themselves as knowing everything, being totally aware of everything, and yet knowing nothing, which is really kind of interesting. They knew everything and knew nothing.
 
 [02:29:49] Art Bell:  
 Eh huh.

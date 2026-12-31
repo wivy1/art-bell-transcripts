@@ -100,19 +100,25 @@ I know.
 Ah, I'm just-you know-I'm kidding with you a little bit. Oh, I mean, that is incredible. That I've never talked to anybody who had died at birth was more likely born dead. Do you have any idea what condition it was that caused?
 
 [00:36:06] Caller 1:  
-Well, it's very odd. My mother was torn up having her first baby. She had a twin still, and we believe it's another. That's a whole other show. But there was a lot of scar tissue, and when I was coming through the birth canal two and a half years later, I couldn't fit, and I had to use ether on my mom at the last minute.
+Well, it's very odd. My mother was torn up having her first baby. She had a twin still, and we believe it's another. That's a whole other show. But there was a lot of scar tissue, and when I was coming through the birth canal two and a half years later, I couldn't fit, and they had to use ether on my mom at the last minute.
 
 [00:36:21] Art Bell:  
 Wow!
 
 [00:36:21] Caller 1:  
-Back at the Stamford Hospital, and I died. And for some reason, the doctor gave up on me.
+Back at the Stamford Hospital, and I died.
+
+[00:36:27] Art Bell:  
+And for some reason-
+
+[00:36:28] Caller 1:  
+The doctor gave up on me.
 
 [00:36:29] Art Bell:  
 Gave up on you?
 
 [00:36:31] Caller 1:  
-And this big nurse, I know she was Irish. I know because my mom had an Irish surname at the time.
+Mm-hmm. And this big fat nurse, I know she was Irish. I know because my mom had an Irish surname at the time.
 
 [00:36:35] Art Bell:  
 Yes.
@@ -853,7 +859,13 @@ Oh.
 And they covered me up with a sheet. And one of the paramedics looked over. I don't know how long, you know, what another time had passed, but they saw my chest moving up and down.
 
 [01:24:21] Art Bell:  
-Wow. And now, okay. During this period of time, what do you? Is there any memory whatsoever? Do you have any memory of what happened?
+Wow.
+
+[01:24:23] Caller 10:  
+And-
+
+[01:24:25] Art Bell:  
+Now, okay. During this period of time, what do you? Is there any memory whatsoever? Do you have any memory of what happened?
 
 [01:24:33] Caller 10:  
 No. And this is going to be hard to explain because you know it's been 12 years that I've been going over it in my head, and I haven't told too many people.
@@ -1030,7 +1042,7 @@ I know what it is now. It was the Quran she was reading to me.
 The Quran,
 
 [01:43:34] Caller 12:  
-And she, when I would be sick, I used to have severe head problems. I mean, my head would just feel like it was bursting, and had they used to take me to doctors and everything. But when she would read something over me and rub my head, it would go away. Just go away. Later, I had the chance 10 years ago. I became a Muslim, unbeknownst to anything that she was doing. I thought, and I realized there's a science now that that I've been to Saudi and studied called ruqyah, which is reading a certain verses of the Quran over a person. It will relieve all kinds of things. So I wanted to mention that, but she also had the smell of roses always around her.
+And she, when I would be sick, I used to have severe head problems. I mean, my head would just feel like it was bursting in half. They used to take me to doctors and everything. But when she would read something over me and rub my head, it would go away. Just go away. Later, I had the chance 10 years ago. I became a Muslim, unbeknownst to anything that she was doing. I thought, and I realized there's a science now that that I've been to Saudi and studied called ruqyah, which is reading a certain verses of the Quran over a person. It will relieve all kinds of things. So I wanted to mention that, but she also had the smell of roses always around her.
 
 [01:44:22] Art Bell:  
 Mm-hmm.
@@ -2670,7 +2682,13 @@ Okay, well, I don't wish to be at all insensitive, but has it occurred to you th
 It was so beautiful up there, and telepathically we were speaking so nicely and everything, but they were stern and very, very insensitive, you might say. And when I was in the and you know, I was coming alive, and you know, I, it was just horrible. All I can say is that all I, what I said was, darn. Well, it was a little worse than darn, you know. I mean, I was so disappointed, you know, that I had to come back in the condition, and that my mission had never been fulfilled. I never, I lost my singing voice.
 
 [03:40:12] Art Bell:  
-Okay, well, how do you feel now about death? Do you have a normal fear of death now, or an enhanced fear of death?
+Okay, well-
+
+[03:40:13] Caller 25 (Barbara):  
+Everything.
+
+[03:40:14] Art Bell:  
+How do you feel now about death? Do you have a normal fear of death now, or an enhanced fear of death?
 
 [03:40:23] Caller 25 (Barbara):  
 I have an indifferent feeling toward death. I feel that when a person dies, you will remember just as you before you were born. It'll be nothing, because to go through what I went through and have to, you know, to have a life like I've had now is hell.

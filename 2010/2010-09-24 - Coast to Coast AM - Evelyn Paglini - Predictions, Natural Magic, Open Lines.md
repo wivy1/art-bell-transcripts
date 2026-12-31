@@ -161,7 +161,13 @@ Good morning, Art. How are you doing? Good to hear your voice again, sir.
 Great to be here.
 
 [00:35:55] Caller 5 (Richard):  
-Yeah, no, I had spoken to you a couple of months ago, and you had a fascinating conversation about consciousness. I forget who it was who was on, and I made a suggestion about a book called "Consciousness Speaks." And I was wondering if you remember that, or whether you had a chance to pick that book up and take a look at it. Because I
+Yeah, no, I had spoken to you a couple of months ago, and you had a fascinating conversation about consciousness. I forget who it was who was on, and I made a suggestion about a book called "Consciousness Speaks."
+
+[00:36:07] Art Bell:  
+Mm-hmm.
+
+[00:36:07] Caller 5 (Richard):  
+And I was wondering if you remember that, or whether you had a chance to pick that book up and take a look at it. Because I thought-
 
 [00:36:13] Art Bell:  
 Well, I haven't seen it over here. I comb bookstores like crazy over here, and I haven't seen it yet.
@@ -1075,6 +1081,9 @@ I didn't hear you, honey.
 [01:46:15] Caller 7 (Michael):  
 Cannabis hemp.
 
+[01:46:16] Art Bell:  
+Cannabis hemp.
+
 [01:46:17] Evelyn Paglini:  
 Oh yes, very definitely.
 
@@ -1151,7 +1160,7 @@ How many people sitting in psychiatric institutions right now, around the world,
 40 to 45%.
 
 [01:52:51] Art Bell:  
-Good lord!
+Good lord! That's, uh-
 
 [01:52:56] Evelyn Paglini:  
 It's very misunderstood. You try to talk to somebody, even if it's a counselor, a psychiatrist, even a priest. Most of the time, they will not believe it. They don't want to believe it even exists. There's a man out there that all of his life went through all of the martial arts, loved it, was drawn to it, didn't understand why, and yet today he knows why, because the last few years he became under psychic attack, and he is now a spiritual warrior. But he needed to know the discipline of the mind to be able to fight the kind of evil he is up against now.

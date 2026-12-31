@@ -1155,13 +1155,25 @@ Yeah.
 Two Viking probes themselves. What if we have subterranean water and it's just a bacterium after all? You could get bacteria grow pretty darn fast. Not totally far-fetched.
 
 [01:53:02] Art Bell:  
-Well, this argument will never end, then, will it? This is-
+Well, this argument will never end, then, will it? This is a-
 
 [01:53:06] Peter Ward:  
-Well, that's the scary thing, Art. Let's say we get the microbes and they have DNA just like ours. There's two possibilities: either you know DNA independently evolved there, or as a cross contaminant? How would you know?
+Well, that's the scary thing, Art. Let's say we get the microbes and they have DNA just like ours. There's two possibilities.
+
+[01:53:13] Art Bell:  
+Yes.
+
+[01:53:13] Peter Ward:  
+Either, you know, DNA independently evolved there, or it's a cross-contaminant. How would you know?
 
 [01:53:20] Art Bell:  
-Well, you wouldn't, but except again to say, to evolve, to be sufficiently progressed to produce that kind of methane would seem unlikely in that period of time.
+Well, you wouldn't, but-
+
+[01:53:21] Peter Ward:  
+You wouldn't! I know- you wouldn't.
+
+[01:53:23] Art Bell:  
+Except again to say, to evolve, to be sufficiently progressed to produce that kind of methane would seem unlikely in that period of time.
 
 [01:53:35] Peter Ward:  
 Well, this is what? They got there '76, it's 25 years.

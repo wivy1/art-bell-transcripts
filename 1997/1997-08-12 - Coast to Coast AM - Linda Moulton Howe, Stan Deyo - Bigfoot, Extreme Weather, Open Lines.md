@@ -1439,10 +1439,16 @@ Well, okay. Another thing, little off the line on that. Talking about Linda Howe
 Yes.
 
 [01:41:00] Caller 14 (Fred):  
-Did she happen to mention to you about a guy in Pennsylvania that woke up one morning and called her because he had a triangle with a line underneath of his the triangle with a line underneath of it burnt into his thumbs?
+Did she happen to mention to you about a guy in Pennsylvania that woke up one morning and called her because he had a triangle with a line underneath of his- the triangle with a line underneath of it burnt into his thumbs?
 
 [01:41:15] Art Bell:  
-No, no, no. But I can ask.
+No.
+
+[01:41:16] Caller 14 (Fred):  
+No?
+
+[01:41:17] Art Bell:  
+No, but I can ask.
 
 [01:41:19] Caller 14 (Fred):  
 Well, I'll tell you what. I sent her a tape, and I talked with her at length on it. And the thing was, you know, what is shocking was when the thing appeared on my right hand, or just below the first knuckle on the thumb, right? I didn't really pay too much attention to it. I thought, well, okay, no big deal. I must have injured it somehow. Well, three days later, the exact same mirror image appeared on my left thumb, and I can verify that I didn't.

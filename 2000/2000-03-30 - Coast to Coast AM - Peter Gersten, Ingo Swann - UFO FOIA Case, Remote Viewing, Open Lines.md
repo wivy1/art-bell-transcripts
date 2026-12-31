@@ -380,7 +380,7 @@ Well, that's what I was debating here. Was I don't think that was proper to do t
 Yeah, it would have hurt. Keith, thank you so much for explaining that. Such a good point.
 
 [00:26:41] Keith Rowland:  
-Yeah, sure.
+Yeah, sure. Talk to you later.
 
 [00:26:41] Peter Gersten:  
 Good night, Keith.
@@ -389,7 +389,7 @@ Good night, Keith.
 Take care.
 
 [00:26:43] Keith Rowland:  
-Bye.
+Uh-huh. Bye.
 
 [00:26:43] Art Bell:  
 So that was really good. He's absolutely correct. That's probably how they got you.
@@ -1760,10 +1760,10 @@ Involving, involving what?
 Well, some people were going to do things that I didn't think should be done, and I had no way of stopping them except to will it.
 
 [02:06:35] Art Bell:  
-Except to do that.
+Except to-
 
 [02:06:36] Ingo Swann:  
-Except it did not get done.
+And in fact it did not get done.
 
 [02:06:38] Art Bell:  
 Except to will it.
@@ -2132,10 +2132,22 @@ That brings a lot with it.
 Yes, it do indeed.
 
 [02:31:35] Art Bell:  
-Have you ever done targets like, for example, the man Jesus, the Son of God, so said that walked upon earth?
+Have you ever done targets like, for example, the man Jesus, the Son of God-
+
+[02:31:46] Ingo Swann:  
+Nope.
+
+[02:31:47] Art Bell:  
+So said, that walked upon earth?
 
 [02:31:49] Ingo Swann:  
-No, I don't do targets where there's no feedback potential. I never did one that didn't have a feedback potential. If you don't have feedback, then you don't know what you have. You know, anybody can say anything. So I have always had, right from the first. By the way, in 1970 when I started, I had to decide to do only experiments where there was almost immediate feedback as to whether you were right or wrong or what was going on. Okay, and I maintained that attitude up until I retired. So if there was no feedback potential, then I did not do it. And this isn't to say that it can't be done, because I think it can. But-
+No.
+
+[02:31:49] Art Bell:  
+No?
+
+[02:31:50] Ingo Swann:  
+I don't do targets where there's no feedback potential. I never did one that didn't have a feedback potential. If you don't have feedback, then you don't know what you have. You know, anybody can say anything. So I have always had, right from the first. By the way, in 1970 when I started, I had to decide to do only experiments where there was almost immediate feedback as to whether you were right or wrong or what was going on. Okay, and I maintained that attitude up until I retired. So if there was no feedback potential, then I did not do it. And this isn't to say that it can't be done, because I think it can. But-
 
 [02:32:31] Art Bell:  
 Right.
@@ -2435,7 +2447,19 @@ And not only that, Art, we know, like-
 No, I'm not done. No blood immediately around her. Very little of it compared to what had been done. And then, finally, very convincingly, no predation. No predators would touch the carcasses. Now, that one is really scary.
 
 [02:46:57] Caller 2 (Tim):  
-That is very scary. And there's one other factor here that you know about when it comes to police work and about convictions and getting arrests and the information stream you get. You know, nine times out of ten, people convict themselves by what they say or whether they give a statement or there's an informant. There's nothing to do with informants in this. There's no information coming from second or third parties, tips. This is a cold avenue. It's going down a dead end. And why is that? Because there's something that we don't know about that's happening here. And this is really big news.
+That is very scary. And there's one other factor here that you know about when it comes to police work and about convictions and getting arrests and the information stream you get. You know, nine times out of ten, people convict themselves by what they say or whether they give a statement or there's an informant.
+
+[02:47:13] Art Bell:  
+Right.
+
+[02:47:13] Caller 2 (Tim):  
+There's nothing to do with informants in this. There's no information coming from second or third parties.
+
+[02:47:18] Art Bell:  
+That's right.
+
+[02:47:19] Caller 2 (Tim):  
+No tips. This is a cold avenue. It's going down a dead end. And why is that? Because there's something that we don't know about that's happening here. And this is really big news.
 
 [02:47:29] Art Bell:  
 I'm with you. I agree completely. That's why we have concentrated on what's going on in Oregon. It's really big news. It has to be really big news when you consider what's been going on. There is no reasonable logical explanation. And occasionally I get faxes from people who say, "Oh, it's the Satan worshippers out there doing their thing." Yeah, right. Sure. With all of the perfect surgical cuts, with a lack of blood, with a lack of any, you know, footprints nearby, or any other forensic evidence indicating humans had something to do with it, and quite to the contrary. And oh, by the way, how do you get a cow in a tree? No, it's pretty interesting stuff. East of the Rockies, you're on the air. Hi.
@@ -2687,7 +2711,7 @@ Well, no, no, I'm talking about at a dairy.
 Hold on, hold on a moment. Most the situations we're talking about are out in the forest, out in the clear where you would expect predation to occur. I'll tell you a little secret about rendering plants. Have you ever taken a pet, like a pet dog, for example, into an area near a rendering plant? Have you ever done that?
 
 [02:54:45] Caller 4:  
-Yeah, oh yeah. No, they don't. They don't like being around there.
+Oh yeah, oh yeah. No, they don't. They don't like being around there.
 
 [02:54:48] Art Bell:  
 Don't like being around there. That's putting it mildly. They will start screaming, screeching, screaming, howling, making the most god awful noises, and they will run from a rendering plant because they can smell what's going on.
@@ -2864,10 +2888,10 @@ Did they ever find out what was on the backside of the moon? I've heard that sev
 Well, on the moon, period. I look, Richard C. Hoagland has talked about the things that are on the moon many times, as well as Mars. And if you listen to Ingo Swann tonight, and you didn't do double and triple take when he talked about the moon. I mean, you had to read the guy very carefully as he talked.
 
 [03:03:05] Caller 6 (Doug):  
-No, I just woke up. I didn't. I missed.
+No, I just woke up. I didn't hear- I missed the program.
 
 [03:03:07] Art Bell:  
-Oh boy, did you miss it?
+Oh, oh boy, did you miss it!
 
 [03:03:09] Caller 6 (Doug):  
 I don't know why. I just woke up.
@@ -3137,10 +3161,10 @@ Well, that's enough for me. I would go and I would go to a doctor. Get an X-ray.
 I'm just kind of tripping on this because I've had periods where I've sat on my bed. I just thought I'd been having seizures, you know, kind of all seizures. I don't have epilepsy, but I have, I think I have the past three years because I'll be sitting on the edge of my bed and I'll come out of it 10 hours later, sitting in the same spot without have gone to sleep or anything. Just like I don't remember anything.
 
 [03:13:24] Art Bell:  
-All right.
+All right, well-
 
 [03:13:24] Caller 9:  
-And I have too many periods of.
+And I have too many periods of "I remember nothing."
 
 [03:13:26] Art Bell:  
 Yeah, that's absolutely classic. All right. Well, you do me a favor then. You go get an X-ray, you get an MRI. Don't tell the doctor the whole story because then you probably won't get it. Just tell him you think you might have had an accident and you might have a foreign object in your neck, and he will give you an X-ray or an MRI, whatever is appropriate. Find out what's in there. If there's something intriguing in there, get hold of me and I'll see what I can do. Help you out, hook you up with the right people. Wildcard line, you're on the air.

@@ -1074,7 +1074,7 @@ I mean, we don't even really know how many bees, at this point, percentage wise,
 I know that it's impacted a lot of beekeepers in the United States and worldwide.
 
 [01:11:48] Art Bell:  
-No doubt. Okay, well, that would be fascinating. Number 19: the reason for the bee die-off is suddenly found, and I wonder what it is. They've, I mean, they've looked at this every way but Sunday and haven't really found the reason yet. So, sure, that would be. That's a very interesting prediction. So we are getting some interesting predictions this year, and every year I do it, I say, please make it from your psychic center, not something you want, some not some political something or another, but something you really think is going to happen in 2010. It gives us a better chance of having a good year. Wildcard line, you're on the air. Good morning.
+Mm-hmm. No doubt. Okay, well, that would be fascinating. Number 19: the reason for the bee die-off is suddenly found, and I wonder what it is. They've, I mean, they've looked at this every way but Sunday and haven't really found the reason yet. So, sure, that would be. That's a very interesting prediction. So we are getting some interesting predictions this year, and every year I do it, I say, please make it from your psychic center, not something you want, some not some political something or another, but something you really think is going to happen in 2010. It gives us a better chance of having a good year. Wildcard line, you're on the air. Good morning.
 
 [01:12:29] Caller 21 (Archimedes):  
 Hi, Art Bell.
@@ -1555,13 +1555,19 @@ Good morning. I'm Art Bell. Here I am. The lie detector party. I love it. That's
 All right, back to the prediction business. Let's see. First-time caller line. You're on the air.
 
 [01:38:02] Caller 30:  
-Yes, sir. One of the-
+Yes, Art. One of the mili-
 
 [01:38:03] Art Bell:  
 You truly are a first-time caller, right? You never called before.
 
 [01:38:07] Caller 30:  
-No. One of our military personnel in Afghanistan is going to steal a body of one of the terrorists there after a terrorist attack and bury the body in a pigskin. It's going to become well known, and terrorism is going to drop off. And another soldier is going to do the same thing, and it's just going to stop the terrorists dead in their tracks because they won't get their 77 virgins. And they're going to get the idea because at the turn of the century, the American soldiers.
+No.
+
+[01:38:08] Art Bell:  
+Hmm.
+
+[01:38:09] Caller 30:  
+One of our military personnel in Afghanistan is going to steal a body of one of the terrorists there after a terrorist attack and bury the body in a pigskin. It's going to become well known, and terrorism is going to drop off. And another soldier is going to do the same thing, and it's just going to stop the terrorists dead in their tracks because they won't get their 77 virgins. And they're going to get the idea because at the turn of the century, the American soldiers.
 
 [01:38:47] Art Bell:  
 Sir, I think it was 72, 72 virgins, maybe.
@@ -1915,10 +1921,22 @@ Yeah. That. Yeah. That's what I thought. I don't know. But I don't know how viab
 Really?
 
 [01:51:58] Caller 37 (Melanie):  
-Not just in the south, but yeah, like I think like it's going to be like a ton of people are going to start getting hurt. I am, but I'm bisexual, but yeah.
+Not just in the south, but yeah, like I think like it's going to be like a ton of people
+
+[01:52:05] Art Bell:  
+Are you gay?
+
+[01:52:05] Caller 37 (Melanie):  
+are going to start getting hurt. I am, but I- well, I'm bisexual, but yeah.
+
+[01:52:11] Art Bell:  
+Okay.
+
+[01:52:12] Caller 37 (Melanie):  
+So.
 
 [01:52:13] Art Bell:  
-Okay. I- you know what shocked me and it really does shock me that they now are allowing same-sex marriages in Mexico City, and that's just amazing. I mean, that's a predominantly Catholic country, and for them to have done that just blew me away.
+I- you know what shocked me and it really does shock me that they now are allowing same-sex marriages in Mexico City, and that's just amazing. I mean, that's a predominantly Catholic country, and for them to have done that just blew me away.
 
 [01:52:27] Caller 37 (Melanie):  
 Yeah, and like that's why like I wouldn't think that this would happen because it seems like everything is becoming so much more accepting. But I think it won't be the government necessarily that'll be anti-gay or whatever. It's going to be like the population, the masses. You know.
@@ -2300,10 +2318,10 @@ That's right.
 Yeah, and I've been trying to get a hold of you for a while now, but it's great to talk to you. You're awesome. I'm a huge fan.
 
 [02:10:05] Art Bell:  
-Oh, thank you.
+Oh, well, thank you.
 
 [02:10:06] Caller 45 (Heather):  
-And the Obamas got a Portuguese water dog.
+Oh, and- and the Obamas got a Portuguese water dog.
 
 [02:10:10] Art Bell:  
 A Portuguese water dog?
@@ -2363,7 +2381,19 @@ Yeah. Well, I don't know. I so I saw that, but I figured it. I thought it was a 
 Well, we do. A lot of the electric infrastructure in the United States now is very, very old.
 
 [02:13:06] Caller 46:  
-Yeah, yeah. So okay. Anyway, all right. That's what I saw and thought I'd call it in and Happy New Year! And again, thanks for taking my call.
+Yeah, yeah. So-
+
+[02:13:08] Art Bell:  
+Okay.
+
+[02:13:08] Caller 46:  
+Anyway.
+
+[02:13:08] Art Bell:  
+All right.
+
+[02:13:09] Caller 46:  
+That's what I saw and thought I'd call it in and Happy New Year! And again, thanks for taking my call.
 
 [02:13:14] Art Bell:  
 Take care, sir. Very interesting prediction. A major blackout hits Las Vegas. Well, I'll tell you what would happen. A lot of the casinos, of course, have generators, and they'd fire them up, and a lot of the people sitting playing would barely even notice what's going on. On the international line, you are on the air. Hello.

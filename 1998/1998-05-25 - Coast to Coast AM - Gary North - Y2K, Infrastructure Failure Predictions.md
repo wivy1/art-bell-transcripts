@@ -1301,7 +1301,13 @@ Yeah, I hear you. All right, this is an average Joe kind of question, and then w
 Yeah.
 
 [01:42:53] Art Bell:  
-I mean, we certainly have those and utility payments. Now, if the power goes off, I have drawn out for you about the utilities. But what about car payments? What about people that we owe money to? What about mortgage payments? Are our cars going to be repossessed? Are houses going to be foreclosed on?
+I mean, we certainly have those and utility payments. Now, if the power goes off, I have drawn out for you about the utilities. But what about car payments? What about people that we owe money to? What about mortgage payments? Are our cars going to be repossessed?
+
+[01:43:09] Gary North:  
+No.
+
+[01:43:09] Art Bell:  
+Are houses going to be foreclosed on? Wh-
 
 [01:43:11] Gary North:  
 Very doubtful. And now we get back to that original question you raised, Art, which was, well, if I think it's going to happen, do I go out and run up the charge card? The answer is, of course, people are going to do that because they'll figure out there'll be almost no way to get repossessions. The court system will be so jammed up if it exists at all, it will be so jammed up with who owes me what in the billion dollar range, that the little nickel and dime stuff of a thousand here and a thousand there is not going to be relevant. Those issues will never get settled. The difficulty is the companies that relied upon those payments will be out of business. That's why I think you're going to have a horrendous bankruptcy rate for what you have just described. People won't pay.
@@ -1498,11 +1504,14 @@ Sir, there ain't going to be any banks. There's no compliant bank on earth. Ther
 [01:55:46] Caller 7:  
 I want to ask you a question.
 
-[01:55:47] Gary North:  
-Well, answer it.
+[01:55:47] Art Bell:  
+Well, then answer- Wait a minute. He asked- Well, hold it, caller. He asked you a valid question.
 
-[01:55:48] Art Bell:  
-Wait a minute. Hold it, caller. He asked you a valid question. What's that? There is no compliant bank. How are you going to write a check?
+[01:55:51] Caller 7:  
+What's that?
+
+[01:55:52] Art Bell:  
+There is no compliant bank. How are you going to write a check?
 
 [01:55:55] Caller 7:  
 Okay, I want to ask him a question.
@@ -1586,7 +1595,7 @@ I understand.
 But David Hall, the programmer. He hit me with a new one just in the last week. He estimates 40 billion chips have been produced, and he's estimating now above 1, possibly as high as 5%, are defective.
 
 [02:02:09] Art Bell:  
-Oh my!
+Oh my Lord!
 
 [02:02:10] Gary North:  
 Now that means not only must you find those chips, you got to find a way of locating them in the system, then testing them, then you've got to replace them by hand. Now the difficulty is if they're over three years old, they're probably out of production, and they won't fit in the motherboards. Now these chips run our satellites.
@@ -2012,7 +2021,16 @@ The simplest answer is there are 7,800 companies in the United States who make m
 Well, one thing I was thinking is, you know, you were saying earlier that you couldn't get access to the old data. I was thinking, worst case, you could print it out on paper and then scan it into the new systems, and they have software that will take text off of a scanned page and put it into computer format.
 
 [02:32:05] Gary North:  
-To solve the embedded chip problem, right? Yes, I've got 1,650 documents on my website, of which about 1,600 are negative. I publish the positive if I find them. I suggest you spend a couple of hours looking through that on those questions and just see what you conclude afterwards.
+Doesn't solve the embedded chip problem.
+
+[02:32:07] Art Bell:  
+Right.
+
+[02:32:08] Caller 13 (John):  
+Yes.
+
+[02:32:08] Gary North:  
+I've got 1,650 documents on my website, of which about 1,600 are negative. I publish the positive if I find them. I suggest you spend a couple of hours looking through that on those questions and just see what you conclude afterwards.
 
 [02:32:26] Art Bell:  
 Oh, plenty of people are going to be doing that, I imagine.

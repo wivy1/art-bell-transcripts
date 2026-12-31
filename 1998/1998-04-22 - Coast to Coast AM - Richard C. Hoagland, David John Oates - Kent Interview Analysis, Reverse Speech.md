@@ -431,13 +431,19 @@ In this case, by simply doing a pattern match, in other words, you don't have to
 Well, we will in a second. You know, if the intent of this was disinformation to destroy my credibility, that's a pretty pathetic goal. Because, Richard, I'll put anything on the air. You know that. That's me. I'm an open forum, and I'll put anything on the air, and I do. And I when I put it on the air in the first place, I didn't warranty it to be the truth. Simply his story. So if he was a disinformation agent, part of a government agency trying to discredit me, you know, is like ridiculous. It's just ridiculous. Nothing there is going to discredit me. I will continue to put interesting stories on the air without guaranteeing to anybody that it's absolutely the truth, unless I know it to be.
 
 [00:29:25] Richard C. Hoagland:  
-I think one of the problems is that there are people in NASA. Remember, I've always separated the small group of what I call the rogue element from the larger body of the honest folks that really believe in the same things that we believe in. That rogue element, I think, is so
+I think one of the problems is that there are people in NASA. Remember, I've always separated the small group of what I call the rogue element from the larger body of the honest folks that really believe in the same things that we believe in.
+
+[00:29:41] Art Bell:  
+Mm-hmm.
+
+[00:29:42] Richard C. Hoagland:  
+That rogue element, I think, is so-
 
 [00:29:46] Art Bell:  
-Pissed off.
+Pissed off?
 
 [00:29:47] Richard C. Hoagland:  
-No prejudice in their analysis of what it is that we do, and other guests you have on that talk about similar investigations.
+No, prejudiced in their analysis of what it is that we do, and other guests you have on that talk about similar investigations.
 
 [00:29:58] Art Bell:  
 Pissed off.
@@ -707,13 +713,31 @@ So then we moved on to the next reversal, and here's the forward dialogue here.
 She had said, "Okay, that the courier would bring them by," and so then I didn't have much to do until Federal Express got there.
 
 [00:46:38] David John Oates:  
-So he was just talking about the courier, which he was going to bring her him more cylinders for the photos. Right. I mean, a reversal here that says they were smart. They were smart. Okay.
+So he was just talking about the courier, which he was going to bring her him more cylinders for the photos.
+
+[00:46:43] Art Bell:  
+Right.
+
+[00:46:44] David John Oates:  
+And we hear a reversal here that says, "They were smart."
+
+[00:46:48] Kent (recording):  
+They were smart.
+
+[00:46:49] David John Oates:  
+Okay?
 
 [00:46:50] Art Bell:  
 They were smart. Very clear.
 
 [00:46:51] David John Oates:  
-Do it again. They were smart. And the clarity of reversals also struck me as well. I take great note when I hear very clear reversals.
+Do it again.
+
+[00:46:53] Kent (recording):  
+They were smart.
+
+[00:46:55] David John Oates:  
+And the clarity of reversals also struck me as well. I take great note when I hear very clear reversals.
 
 [00:47:00] Art Bell:  
 Yes, that's very clear. But again, they were smart.
@@ -722,7 +746,7 @@ Yes, that's very clear. But again, they were smart.
 Yep.
 
 [00:47:05] Art Bell:  
-Was that me?
+What does that mean?
 
 [00:47:07] David John Oates:  
 Once again, it's not related to the forward dialogue. He's clearly talking about someone else. You put that with the reversal we do with the snide bigot. They were smart. I started to see an ulterior motive here, a plan running out. They were smart in setting up this entire scenario. Is how I came to the conclusion as I did more and more reversals.
@@ -1130,18 +1154,36 @@ Now the reversal is-he talking about the bigwigs down there? The reversal actual
 Oh no no no! I heard it. No, I heard it. I heard it. They planned to kill him.
 
 [01:04:29] David John Oates:  
-Yeah, well, the actual hum was actually quite pronounced when I found it. I just cut the gain, and I just stepped on it.
+Yeah, well, the actual "him" was actually quite pronounced when I found it. I just cut the end off it.
 
-[01:04:35] Art Bell:  
-So can you turn up the gain, David?
+[01:04:33] Art Bell:  
+And I just stepped on it, so, uh, repeat-
+
+[01:04:35] Richard C. Hoagland:  
+Can you turn up the gain, David?
+
+[01:04:37] Art Bell:  
+Yeah, and repeat it.
 
 [01:04:37] David John Oates:  
-Yeah, okay, right. I had it actually too loud before, so turn it down. So now we'll turn the gain up and let's do this. Reverse speech. Reverse speech.
+Oh, okay, right. I had it actually too loud before, so I turned it down.
 
-[01:04:46] Art Bell:  
-Okay, that's clear.
+[01:04:41] Art Bell:  
+Yeah.
 
-[01:04:47] Kent:  
+[01:04:41] David John Oates:  
+So now we'll turn the gain up and let's do this.
+
+[01:04:43] Kent (recording):  
+Reverse speech. Reverse speech.
+
+[01:04:46] David John Oates:  
+Okay?
+
+[01:04:47] Art Bell:  
+That's clear.
+
+[01:04:47] Kent (recording):  
 Reverse speech.
 
 [01:04:49] David John Oates:  
@@ -1313,12 +1355,12 @@ Let's do it again.
 Oh, I've got it.
 
 [01:12:39] David John Oates:  
-Yeah, pretty clear. The Wolfenstein, and all of a sudden. Okay, he planned it, Little Moffat. And so what we got here on a preliminary analysis that was done just this afternoon under great pressure is a series of reversals that do not gel with what is saying forward. It closes. It shows a clear undercurrent, a hidden motive, a hidden agenda, a man who knows far more information than what he should know, working in a conspiratorial. I mean, a conspiracy- the only word you can say with we, they, you, your.
+Yeah, pretty clear. The Wolfenstein, and all of a sudden. Okay, he planned it, Little Moffat. And so what we got here on a preliminary analysis that was done just this afternoon under great pressure is a series of reversals that do not gel with what is saying forward. It closes. It shows a clear undercurrent, a hidden motive, a hidden agenda, a man who knows far more information than what he should know, working in a conspiratorial. I mean, a conspiracy- the only word you can say with we, they, you, your, us.
 
 [01:13:15] Art Bell:  
-Sure, a lot of that,
+Sure. A lot of that.
 
-[01:13:15] David John Oates:  
+[01:13:17] David John Oates:  
 And that's what we've got.
 
 [01:13:18] Art Bell:  
@@ -1478,7 +1520,13 @@ Sure.
 The hair would stand up on the back of your neck.
 
 [01:22:44] Art Bell:  
-Well, lies stand it up too, and you. Your forum has you. You intentionally chose to call here and weave a completely false story. Why?
+Well, lies stand it up too, and you-
+
+[01:22:49] Kent:  
+Your forum has-
+
+[01:22:50] Art Bell:  
+You intentionally chose to call here and weave a completely false story. Why?
 
 [01:22:57] Kent:  
 I have my orders, just like everybody else does in the world of soldiering. And what I told Richard was the exact truth. I am tired of the games.

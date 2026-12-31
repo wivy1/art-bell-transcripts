@@ -1793,7 +1793,7 @@ This is why there's such great emphasis put on Isaiah, some 150 BC. He predicted
 So there can be no question about it. The genetic structure would have to be
 
 [01:55:33] Hal Lindsey:  
-Absolutely because God is His Father. You see, God is the Father of the human nature of Jesus, part of the Bible. So, his genetic structure would be entirely different.
+Absolutely because God is His Father. You see, God is the Father of the human nature of Jesus, according to the Bible. So, his genetic structure would be entirely different.
 
 [01:55:46] Art Bell:  
 Well, then, if we had a sample of the blood of Jesus and we deciphered his genetic structure,

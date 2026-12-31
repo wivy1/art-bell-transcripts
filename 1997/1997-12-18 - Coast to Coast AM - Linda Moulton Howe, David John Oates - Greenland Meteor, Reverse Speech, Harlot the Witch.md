@@ -677,13 +677,22 @@ There's hundreds of reversals on that. Let's look at just one more on John Ramse
 It's been wonderful. So we've come out of this perhaps differently than you would expect in believing that there really is a lot of goodness in the world, and that's been a an outcome that I think we certainly didn't wouldn't have anticipated with this kind of tragedy.
 
 [00:33:45] David John Oates:  
-Tell me how the reversal I'm about to play can occur by pure coincidence. This is a very long, articulated sentence, and it's actually accessing right down into his unconscious mind and particularly his unconscious attitudes towards little girls. The reversal simply says nice little girl, then there's a little bit of gibberish followed by let me look, let me nurse you, you get down on my fire. So nice little girl, gibberish, let me look, let me nurse you, you get down on my fire. Nice little girl, sister, never knew that you're a sister. You get down on my fire. Yeah,
+Tell me how the reversal I'm about to play can occur by pure coincidence. This is a very long, articulated sentence, and it's actually accessing right down into his unconscious mind and particularly his unconscious attitudes towards little girls. The reversal simply says nice little girl, then there's a little bit of gibberish followed by let me look, let me nurse you, you get down on my fire. So nice little girl, gibberish, let me look, let me nurse you, you get down on my fire.
 
-[00:34:23] Art Bell:  
-I heard it
+[00:34:16] John Ramsey (reversed recording):  
+Nice little girl, sister, never knew that you're a sister. You get down on my fire.
+
+[00:34:22] Art Bell:  
+Yeah, I heard it.
 
 [00:34:23] David John Oates:  
-Straight backwards. Hear it again. Nice little girl, sister, never knew that you're a sister. You get see, this is where reverse speech gets really dangerous because it's not just accessing our conscious thoughts, what we are thinking and feeling at the time of speaking, but it's also accessing unconscious attitudes and behavior and the motive and agenda, literally on the deeper levels, which we won't get into tonight. But it actually accesses the core structures of consciousness, why we are the people that we are, and how our personality and behavior is literally formed at the very base level.
+Straight backwards. Here it is again.
+
+[00:34:25] John Ramsey (reversed recording):  
+Nice little girl, sister, never knew that you're a sister. You get down on my fire.
+
+[00:34:31] David John Oates:  
+And see, this is where reverse speech gets really dangerous because it's not just accessing our conscious thoughts, what we are thinking and feeling at the time of speaking, but it's also accessing unconscious attitudes and behavior and the motive and agenda, literally on the deeper levels, which we won't get into tonight. But it actually accesses the core structures of consciousness, why we are the people that we are, and how our personality and behavior is literally formed at the very base level.
 
 [00:35:06] Art Bell:  
 Okay, we have a couple of minutes before the top of the hour, and you are welcome to run in that couple of minutes. Anything you want?

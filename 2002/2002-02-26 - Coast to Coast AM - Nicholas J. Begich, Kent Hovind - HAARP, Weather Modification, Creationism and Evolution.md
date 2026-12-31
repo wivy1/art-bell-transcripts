@@ -1142,7 +1142,7 @@ I'll explain to them that it is. It's something they believe in.
 Well, all right then. As I said earlier, then any strong belief in something based on what you consider to be evidence, I'm trying to be as careful as I can, could be called religion, right?
 
 [01:13:32] Kent Hovind:  
-Well, I guess if you look at definition of religion, it's a belief in a power or powers that created the universe, is one typical dictionary definition. Well, that's evolution certainly fits that quality. It's a supposed power that they think you know created the universe. You asked about carbon dating. I just got my computer crashed too. I'll give you just a couple quick examples of how it doesn't work.
+Well, I guess if you look at definition of religion, it's a belief in a power or powers that created the universe, is one typical dictionary definition. Well, evolution certainly fits that quality. It's a supposed power that they think you know created the universe. You asked about carbon dating. I just got my computer crashed too. I'll give you just a couple quick examples of how it doesn't work.
 
 [01:13:56] Art Bell:  
 Okay.
@@ -1805,13 +1805,31 @@ Huh? Look at America. You guys have twice. You guys have twice the population, a
 Yes, Canadian. Right. Well, onward. Wildcard line. You're on the air with Doctor Kent Hovind. Hello.
 
 [01:44:49] Caller 10:  
-Yes. Good evening, Art. Good evening, Doctor. Good evening. First of all, I have a scientific explanation for the gentleman that called about Joshua. It's called a pole shift. Speaking of shifting, which could certainly cause the sun to appear to be standing still in the sky, and incidentally, on the other side of the world, the new world, the annals of their history talk about a night that never ended, or that lasted a long time.
+Yes. Good evening, Art. Good evening, Doctor.
 
-[01:45:11] Art Bell:  
-Yeah, pole shift might do that.
+[01:44:51] Kent Hovind:  
+Good evening.
+
+[01:44:52] Caller 10:  
+First of all, I have a scientific explanation for the gentleman that called about Joshua. It's called a pole shift. Speaking of shifting, which could certainly cause the sun to appear to be standing still in the sky, and incidentally, on the other side of the world, the new world, the annals of their history talk about a night that never ended,
+
+[01:45:10] Kent Hovind:  
+Correct.
+
+[01:45:10] Caller 10:  
+or that lasted a long time.
+
+[01:45:12] Art Bell:  
+Yeah.
+
+[01:45:12] Caller 10:  
+But-
+
+[01:45:12] Art Bell:  
+Pole shift might do that, yes.
 
 [01:45:13] Caller 10:  
-Yes, yes.
+Yes.
 
 [01:45:14] Art Bell:  
 Actually, the land masses would be moving.
@@ -2075,10 +2093,22 @@ Well, no, my point is though they'd go out, they'd have an affair, and they'd ge
 Well, suppose we did have strict. I mean, how many people now are worried about crime?
 
 [02:02:02] Art Bell:  
-Oh, many, many,
+Oh, many.
 
 [02:02:03] Kent Hovind:  
-Everybody. I mean, how many people get robbed and raped and murdered and stuff like that? I visit prisons all the time. Many, many, sure, many. Okay, there's no question. The way we're doing it now in our society is not working. Okay, I don't know exactly what I would do if I were in charge, nor do I want to be in charge. But I think that the Old Testament laws were given because they knew what's in the heart of man. That man is basically bent toward evil, and he needs this constraint to keep him in line. You know, you commit certain crimes, and you get killed. I don't see the penitentiary system anywhere in Scripture. I think for certain crimes, you pay back four times. You know, you steal a sheep, you pay back for four sheep. Now, if you commit murder, then you're executed.
+Many. Everybody. I mean, how many people get robbed and raped and murdered and stuff like that? I visit prisons all the time.
+
+[02:02:07] Art Bell:  
+Many.
+
+[02:02:08] Kent Hovind:  
+Sure.
+
+[02:02:08] Art Bell:  
+Many.
+
+[02:02:08] Kent Hovind:  
+Okay, there's no question. The way we're doing it now in our society is not working. Okay, I don't know exactly what I would do if I were in charge, nor do I want to be in charge. But I think that the Old Testament laws were given because they knew what's in the heart of man. That man is basically bent toward evil, and he needs this constraint to keep him in line. You know, you commit certain crimes, and you get killed. I don't see the penitentiary system anywhere in Scripture. I think for certain crimes, you pay back four times. You know, you steal a sheep, you pay back for four sheep. Now, if you commit murder, then you're executed.
 
 [02:02:47] Art Bell:  
 Well, and if a woman is unfaithful, stoned to death. I mean, come on now, really? If the book is good and we followed it to the letter, that's where we'd be, right?
@@ -2159,7 +2189,7 @@ All right. Well, anyway, let's hear it.
 All right. Well, talking on, there's been a lot of talk about Noah's Ark tonight,
 
 [02:05:19] Art Bell:  
-Right?
+That's right.
 
 [02:05:20] Caller 12:  
 The idea that all life was wiped out on the Earth, save that which was stored in a 450-foot boat.
@@ -2385,6 +2415,12 @@ Yeah, at least.
 
 [02:13:31] Kent Hovind:  
 Yeah. Okay. And so, since the flood, there's been a lot of variations within the kinds of animals. You know, long hair, short hair. You know, adapting to hot weather and cold weather, etc. But it's still the same kind. So I would like to meet the guy who's deciding when we have a new species. You know, who makes this call? I had a scientist in Indiana. I was in a debate, and he said we've created a new species of soybean plant in the laboratory that's resistant to frost. I said, well, that'll be handy. But what did you start with? He said, well, we started with a soybean plant. I said, what do you have now? He said, we have a soybean plant, but it's resistant to frost. A new species. Okay, it's the same kind of plant. The soybean plant.
+
+[02:14:09] Art Bell:  
+Mm-hmm. All right.
+
+[02:14:10] Kent Hovind:  
+That's not-
 
 [02:14:10] Art Bell:  
 What about this? And just as kind of a general comment from somebody with your belief system, I'm very curious what you think about where we're headed very quickly now. Which, of course, is to cloning. Very soon, a human being, if not already, but from cloning, we would move to genetic manipulation of human beings and superhumans, and we would then become, by science, the architects of our own evolution. You thought any about that?

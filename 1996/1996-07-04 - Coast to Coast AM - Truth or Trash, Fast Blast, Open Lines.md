@@ -2835,7 +2835,13 @@ Ash Meadows. Now I don't know where that is.
 Well, that is a house of ill repute that has a little runway over there.
 
 [01:52:36] Art Bell:  
-Yeah, they have them here.
+Yeah.
+
+[01:52:37] Caller 75 (Rich):  
+But-
+
+[01:52:37] Art Bell:  
+They have them here. True.
 
 [01:52:38] Caller 75 (Rich):  
 It's about 50 miles north of my takeoff.
@@ -4656,7 +4662,7 @@ You mean, you mean my special, my special weird voice effect machine?
 Exactly.
 
 [02:57:00] Art Bell:  
-I told the ads it's only at a secret location. I can't give it away. But maybe I'll get them on as an advertiser. Then you'll know. All right.
+It's only at a secret location. I can't give it away. But maybe I'll get them on as an advertiser. Then you'll know. All right.
 
 [02:57:09] Caller 158:  
 Okay.
@@ -5453,7 +5459,7 @@ Yet you also said that discrimination is incorrect.
 That's right.
 
 [03:22:14] Caller 262:  
-Now this is a hypocritical.
+Now this is hypocritical.
 
 [03:22:15] Art Bell:  
 No, no, no, it's not hypocritical at all. Actually, it's a very constant position. It's one of libertarianism. First-time caller line, you're on the air.

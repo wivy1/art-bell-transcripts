@@ -1931,10 +1931,10 @@ There you go.
 It's a much distorted fact, but it's a fact.
 
 [02:16:31] Caller 22 (Jim):  
-It's just like when they asked that one philosopher, and now his name slips my mind. Do you believe in God? And his response was, "I know." And I can't think of his name, philosopher. Shoot, the way his name's written isn't the way it's pronounced. Anyway, but I'm agnostic. There is no ag in my agnosticism because agnostic is an American creation.
+It's just like when they asked that one philosopher, and now his name slips my mind. Do you believe in God? And his response was, "I know." And I can't think of his name, philosopher. Shoot, the way his name's written isn't the way it's pronounced. Anyway, but I'm a Gnostic. There is no ag in my Gnosticism because agnostic is an American creation.
 
 [02:17:02] Art Bell:  
-It doesn't sound like you're happy.
+It doesn't sound like you're happy at all.
 
 [02:17:05] Caller 22 (Jim):  
 I'm really happy. I'm always happy. I have to be happy because Jesus is my brother on Earth.

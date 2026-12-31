@@ -1163,7 +1163,10 @@ Okay, go right ahead.
 Mr. Adams, I had a similar experience like you about the involuntary, and it was from my father's rage that I learned at a very early age, and then I guess my teenage years, I went and tore up the house, so they locked me in the little lunatic asylum, and I had about the same treatment you did, plus brutalized by the staff a little bit, and so I decided I said, well, after I got out, I had an awakening sort of like you did, and I said, well, I'm going back, and I'm going to work at this mental hospital in particular. I went back to work, and my supervisor says I was getting too close to the patients, too personal, and it always blew my mind that I had this type of battle with my administrators and supervisors just to treat these people as human beings instead of these quote what we're supposed to call them, patients all the time, and I know exactly what you're talking about.
 
 [01:21:06] Patch Adams:  
-Thank you. Thank you.
+Thank you.
+
+[01:21:08] Caller 1:  
+Thank you.
 
 [01:21:09] Art Bell:  
 Take care, sir. Y'all, that you write about that and write about that and write about that in your book.
@@ -2144,10 +2147,22 @@ So she gave me the copy of the film, and I've never watched it.
 Well, you should.
 
 [02:23:12] Caller 15:  
-I probably should now because I thought
+I probably should now because I thought-
 
-[02:23:14] Art Bell:  
-I tell you what
+[02:23:15] Art Bell:  
+I tell you what.
+
+[02:23:15] Caller 15:  
+Saw the trailer, I said-
+
+[02:23:16] Art Bell:  
+I tell you what.
+
+[02:23:17] Caller 15:  
+"This isn't him."
+
+[02:23:17] Art Bell:  
+I tell you what. I tell you what. I tell you what.
 
 [02:23:19] Caller 15:  
 Yeah.
@@ -2348,7 +2363,13 @@ Yeah, hi, Art. Hello. They're out of San Antonio here. I'm listening to the Alph
 The Monster of Texas, WOAI 1200.
 
 [02:33:14] Caller 18:  
-Oh yeah. Yes, sir. I've been trying to get hold of you for years and years. I'm a truck driver. I've listened to you for a long time. Yes, sir. I had an incident happen to me in 1980, and I kind of kept it to myself for a long time, and I've told my girlfriend everything about it, and I was coming out of Nogales one time in a big truck, and I went 850 miles, and I laid down and went to sleep. Went 850 miles and don't remember a thing about it.
+Oh yeah. Yes, sir. I've been trying to get hold of you for years and years. I'm a truck driver. I've listened to you for a long time.
+
+[02:33:23] Art Bell:  
+Yes, sir.
+
+[02:33:23] Caller 18:  
+I had an incident happen to me in 1980, and I kind of kept it to myself for a long time, and I've told my girlfriend everything about it, and I was coming out of Nogales one time in a big truck, and I went 850 miles, and I laid down and went to sleep. Went 850 miles and don't remember a thing about it.
 
 [02:33:48] Art Bell:  
 Oh my God!
@@ -2516,7 +2537,19 @@ And I have never tried cloud busting, although I've been busted by a cloud more 
 You know what the trouble is, sir?
 
 [02:40:24] Caller 20 (Barbara Carroll):  
-Yeah. What's the alternative? Well, let me put it this way, Art. For five years in Sonoma County, California, five years in Guerneville, specifically five years. Although it was eight years before that, and then a break, and then five years. In the last five years, 1991 through 1995. Yes, I publicly consulted the oracle through the *Yi King*, *I Ching*.
+Yeah, wha-
+
+[02:40:24] Art Bell:  
+What's the alternative?
+
+[02:40:27] Caller 20 (Barbara Carroll):  
+Well, let me put it this way, Art. For five years in Sonoma County, California, five years in Guerneville, specifically five years. Although it was eight years before that, and then a break, and then five years. In the last five years, 1991 through 1995.
+
+[02:40:48] Art Bell:  
+Yes.
+
+[02:40:49] Caller 20 (Barbara Carroll):  
+I publicly consulted the oracle through the *Yi King*, *I Ching*.
 
 [02:40:54] Art Bell:  
 What? What? What? Wait a minute. You consulted who?
@@ -2828,7 +2861,19 @@ Well, and but the other part about how the image actually got on the shroud.
 Yeah, well, that important too. Yes,
 
 [02:54:43] Caller 24 (Paul):  
-And that's why I was saying like with the light, yes, the emitting of the light, yes. And why I thought that's interesting is in the Bible, there's a part where Paul, some people bow down to Paul like he's God,
+And that's why I was saying like with the light,
+
+[02:54:46] Art Bell:  
+Yes.
+
+[02:54:46] Caller 24 (Paul):  
+The emitting of the light,
+
+[02:54:47] Art Bell:  
+Yes.
+
+[02:54:48] Caller 24 (Paul):  
+And why I thought that's interesting is in the Bible, there's a part where Paul, some people bow down to Paul like he's God,
 
 [02:54:55] Art Bell:  
 Yes.
@@ -3320,7 +3365,13 @@ Well, the place is just down the road from me, and there's been a few occurrence
 Oh yes.
 
 [03:16:25] Caller 31:  
-Yeah, I mentioned a young person I happened to come across, and then I came across a story that, saying could be just a rumor that they had found a young person locked in a basement room of a local pool hall. Pool hall. Yeah, and I thought, well, you know, what kind of person would be locked in there if it was just a young person? The parents would miss it after a week or two, three weeks. They said this person was down there and abused and all this stuff, and just a rumor never really got in the media or anything. And then I connected it to the person that I had found. I say this like four years ago. Well, what kind of person lives like that?
+Yeah, I mentioned a young person I happened to come across, and then I came across a story that, saying could be just a rumor that they had found a young person locked in a basement room of a local pool hall.
+
+[03:16:43] Art Bell:  
+Pool hall.
+
+[03:16:44] Caller 31:  
+Yeah, and I thought, well, you know, what kind of person would be locked in there if it was just a young person? The parents would miss it after a week or two, three weeks. They said this person was down there and abused and all this stuff, and just a rumor never really got in the media or anything. And then I connected it to the person that I had found. I say this like four years ago. Well, what kind of person lives like that?
 
 [03:17:06] Art Bell:  
 No, things like that do happen. Thank you, they do happen. And you have to wonder in modern America how somebody, a young person, would not be misreported, and sometimes they are, and still they are enslaved and abused and killed, and those things do go on. West of the Rockies, you are on the air. Good morning.
@@ -3482,7 +3533,13 @@ What are you trying to say to me?
 Well, I'm trying to be clear. I was trying to say it was trying to give you some kind of message.
 
 [03:21:41] Caller 34:  
-Yes, and I got injured in a log truck in 1999, I'm an outpatient at the VA hospital. I'm back in Anaheim. Yes, and I discovered the computer through my disability, and I was praying for these two young people on the line. Oh, we.
+Yes, and I got injured in a log truck in 1999, I'm an outpatient at the VA hospital. I'm back in Anaheim now.
+
+[03:21:50] Art Bell:  
+Yes.
+
+[03:21:52] Caller 34:  
+And I discovered the computer through my disability, and I was praying for these two young people on the line. Oh, we.
 
 [03:22:00] Art Bell:  
 You're going to have to speak up. I can barely hear you. You discovered a computer or computers.

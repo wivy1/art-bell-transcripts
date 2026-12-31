@@ -692,10 +692,16 @@ Okay. How many people by percentage have these kinds of dreams?
 It's very rare, and many researchers suggest that when you're having a propensity for precognition, you're always dreaming of things that are going to come true. It's not necessarily good. It's trying to point out to you that you are ignoring this side of life, the unseen side. So you're being sent these dreams to show you that yes, there are forces that we aren't aware of. There are paranormal, ESP-type forces. So we're gonna wake you up by showing you constantly in your dreams that there is an interface between you and the psychic realm. You know, we all have a psychic core deep within us. You know, each of us is psychic because the word psyche means the soul. That's sort of our connection to humanity's collective pool of you know brain power and power energy and all that good paranormal stuff. So,
 
 [01:12:37] Art Bell:  
-Well, I've had one precognitive experience, but it was while I was fully conscious. There was no question about it. It met all of the criteria that you just talked about with regard to a dream, but it didn't occur in a dream. It occurred wide awake. Yeah,
+Well, I've had one precognitive experience, but it was while I was fully conscious. There was no question about it. It met all of the criterion that you just
+
+[01:12:48] Katia Romanoff:  
+Oh, good.
+
+[01:12:48] Art Bell:  
+talked about with regard to a dream, but it didn't occur in a dream. It occurred wide awake. How about that?
 
 [01:12:53] Katia Romanoff:  
-That's that happens. What probably occurred there? You know, when you meditate, when a person meditates, or when a person's on LSD or other substances, the mind will reach the same brain waves, the same brain speed of dreaming.
+Yeah, that happens. What probably occurred there, you know, when you meditate, when a person meditates, or when a person's on LSD or other substances, the mind will reach the same brain waves, the same brain speed of dreaming.
 
 [01:13:12] Art Bell:  
 Oh, really?
@@ -851,7 +857,13 @@ And your boundaries are thin. What Ernest Hartmann, the great nightmare research
 Well, look, I think the American Psychiatric Association says that one in four people in this country and or in the world maybe suffer mental illness. You aware of that?
 
 [01:21:28] Katia Romanoff:  
-Yes, and what do they term illness? You know, mental illness may be a state that's preferred. You know, in ancient scriptures, we often hear that out of the mouth of the fool. The fool is the one with the wisdom. So you know.
+Yes, and what do they term illness? You know, mental illness may be a state that's preferred.
+
+[01:21:38] Art Bell:  
+That's right.
+
+[01:21:38] Katia Romanoff:  
+You know, in ancient scriptures, we often hear that out of the mouth of the fool. The fool is the one with the wisdom. So you know.
 
 [01:21:45] Art Bell:  
 Yeah, yeah. Well, I haven't thought of it that way, but it may well be that the one in four are comforted by thinking of it that way.
@@ -2195,10 +2207,16 @@ Well, I don't know. Both of my grandparents on my mother's side have passed away
 Cats are psychic. They symbolize the feminine side. They symbolize psychic ability.
 
 [02:23:56] Art Bell:  
-Cats do.
+Cats do?
 
 [02:23:58] Katia Romanoff:  
-Yeah, cats are so psychic. There have been cases of real live cats being separated by thousands of miles from their owners. The owner even moves, so it's not like the dog who can find the owner because he remembers where the home was, the house was. The cat can find the person by their brainwave.
+Yeah.
+
+[02:23:58] Art Bell:  
+Feminine side?
+
+[02:23:58] Katia Romanoff:  
+Cats are so psychic. There have been cases of real live cats being separated by thousands of miles from their owners. The owner even moves, so it's not like the dog who can find the owner because he remembers where the home was, the house was. The cat can find the person by their brainwave.
 
 [02:24:19] Art Bell:  
 And that's only the feminine side, huh?

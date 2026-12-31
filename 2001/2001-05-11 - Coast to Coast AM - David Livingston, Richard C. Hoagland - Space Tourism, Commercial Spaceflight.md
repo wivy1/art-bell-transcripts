@@ -95,13 +95,19 @@ Well, I just wanted to touch on the Oklahoma City bombing deal.
 All right, where are you, pray tell?
 
 [00:25:42] Caller 2:  
-From Dallas. All right. You know, I think with McVeigh, you know, we have part of the story with McVeigh that's come out, but we don't have the whole story that's come out. I'm almost certain of that.
+From Dallas.
+
+[00:25:43] Art Bell:  
+All right.
+
+[00:25:44] Caller 2:  
+You know, I think with McVeigh, you know, we have part of the story with McVeigh that's come out, but we don't have the whole story that's come out. I'm almost certain of that.
 
 [00:25:51] Art Bell:  
 Yeah, I think most people feel that.
 
 [00:25:53] Caller 2:  
-Well, you know, in Oklahoma, I've been, sadly, from Dallas, not too far away, and I'm I've been naturally very curious about all these things, and I've made contact with several of the people really involved with the alternative investigations up there. There's a survivor bombing survivor group up there that was once covered on 20/20, and I have that report, but they're actually trying to get the whole truth out, and they're coming close to releasing a report. And I was wondering if you'd be interested in having some of these people on. Charles Key would be excellent. He was at the time.
+Well, you know, in Oklahoma, I've been- I live here in Dallas, not too far away, and I'm I've been naturally very curious about all these things, and I've made contact with several of the people really involved with the alternative investigations up there. There's a survivor bombing survivor group up there that was once covered on 20/20, and I have that report, but they're actually trying to get the whole truth out, and they're coming close to releasing a report. And I was wondering if you'd be interested in having some of these people on. Charles Key would be excellent. He was at the time.
 
 [00:26:29] Art Bell:  
 Well, what is the new news?
@@ -644,7 +650,7 @@ And she called them pimps because of their decision to launch a paying customer 
 Well, let's review. They were worried about the safety of the space station and those personnel on it. Now that Mr. Tito is back home, was the International Space Station put into some fatal spin by a flip of the switch that Mr. Tito hit, or did he break anything when he was up there, or did he do anything that put our astronauts and cosmonauts in mortal jeopardy?
 
 [01:03:00] David Livingston:  
-Well, actually, the only thing that I'm aware of that happened is a couple of days before Mr. Tito went up there, something happened to NASA's computer system on the international system.
+Well, actually, the only thing that I'm aware of that happened is a couple of days before Mr. Tito went up there, something happened to NASA's computer system on the International Space Station.
 
 [01:03:09] Art Bell:  
 Oh yes, that's right. They all got wiped out. Every computer.

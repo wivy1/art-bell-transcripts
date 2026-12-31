@@ -1195,6 +1195,9 @@ Yes, this is Michael in Wichita, Kansas.
 [01:43:25] Art Bell:  
 Hi, Michael.
 
+[01:43:25] John Rhodes:  
+Hi, Michael.
+
 [01:43:25] Caller 5 (Michael):  
 And I have a material comment about blackouts in the coast, both coasts, and if that has anything to do with Project HAARP that I've heard related to on your show before.
 

@@ -638,10 +638,10 @@ It does. It-
 It is-
 
 [01:06:42] Caller 14:  
-The president has to do with raising children in this country. The Republicans passed this welfare reform. Clinton number one said to ameliorate it as much as he can. But
+The president has to do with raising children in this country. The Republicans passed this welfare reform. Clinton, number one, says he'll ameliorate it as much as he can. He'll correct the thing.
 
 [01:06:54] Art Bell:  
-Look, it's patently ridiculous to suggest that it takes a president to raise a child. The president has as much to do with raising children in this country as a rock does with drinking water.
+Hey, but look, it's patently ridiculous to suggest that it takes a president to raise a child. The president has as much to do with raising children in this country as a rock does with drinking water.
 
 [01:07:06] Caller 14:  
 Okay, I can prove you wrong. You going to not interrupt me?
@@ -3000,7 +3000,7 @@ Oh, I must. God, I must have must have misdialed. As I say, I haven't.
 All right. Well, listen, I've got to run. Then thank you very much for the call, but that is for first-time callers only. Area code 702-727-1222. So you got to actually listen to what people say to West of the Rockies, you're on the air. Hello.
 
 [02:56:08] Caller 44 (Don):  
-Howdy. Here I've been sitting, being good, not calling on the first-time caller line. This gag gets through.
+Howdy. Here I've been sitting, being good, not calling on the first-time caller line. This guy gets through.
 
 [02:56:14] Art Bell:  
 Well, I caught him though, didn't I?

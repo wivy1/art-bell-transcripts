@@ -725,10 +725,16 @@ So if you and I decide to write a book called Gone with the Wind, there's nothin
 Well, I assure you, I did not consciously steal your book title.
 
 [01:13:23] Stuart Wilde:  
-No, you didn't, Art. You know, and if I borrowed somebody else's title, well, I'm sorry, but you know, there's lots of books out there that have similar titles or the same titles, and I know he intends to you know, steal a title intentionally because that's you know, be silly to do.
+No, you didn't, Art. You know, and if I borrowed somebody else's title, well, I'm sorry, but you know, there's lots of books out there that have similar titles or the same titles, and nobody intends to, you know, to steal a title intentionally because that's you know, be silly to do, you know?
 
 [01:13:39] Art Bell:  
-You know, maybe we're going to talk a little bit about The Quickening. Yeah, I have not read your version.
+Maybe we're going to talk a little bit about The Quickening.
+
+[01:13:42] Stuart Wilde:  
+Yeah.
+
+[01:13:42] Art Bell:  
+And I have not read your version.
 
 [01:13:45] Stuart Wilde:  
 Yeah, and I haven't read yours. I've tried to figure out how to get it, but I didn't know where to actually go for it, you know?
@@ -1145,7 +1151,13 @@ And that is so unnecessary because most people are very law abiding. You know, I
 Well, you know why they do that, don't you? They dust your computer to find out if there's any trace of explosives in your computer.
 
 [01:42:27] Stuart Wilde:  
-Oh right. Well anyway, I just didn't know what it was, but I mean here I am. And that's what it was. So now I'm this law abiding citizen. I don't have any bombs in my computer. And I suppose they found something. Yeah, you know it could be anything. Like I had incense in there.
+Oh right. Well anyway, I just didn't know what it was, but I mean here I am.
+
+[01:42:30] Art Bell:  
+Well, that's what it was. So now they, now obviously-
+
+[01:42:31] Stuart Wilde:  
+Yeah, I'm just a law-abiding citizen. I don't have any bombs in my computer. And I suppose they found something. Yeah, you know it could be anything. Like I had incense in there.
 
 [01:42:40] Art Bell:  
 Oh, incense?
@@ -1760,7 +1772,19 @@ Mm-hmm. Yeah, I've had that experience too.
 Have you? Yeah.
 
 [02:27:57] Caller 4:  
-And I was so terrified and I was fascinated at the same time. It was like dragons with fire coming out of their mouths with three heads.
+And I was so terrified and I was fascinated at the same time. It was like-
+
+[02:28:02] Stuart Wilde:  
+Yeah.
+
+[02:28:02] Caller 4:  
+Dragons with fire coming out of their mouths with-
+
+[02:28:05] Stuart Wilde:  
+Yeah.
+
+[02:28:06] Caller 4:  
+You know, three heads.
 
 [02:28:06] Art Bell:  
 Well, he says if you're not afraid, you can't be hurt. So-
@@ -2324,10 +2348,10 @@ The Infinite Self.
 The Infinite Self. Well, it sure is nice having you here in the States. And when do you come back?
 
 [02:54:31] Stuart Wilde:  
-I'll be back in March, April next year, probably. Thank you very much for having me on your show, Art, and good night.
+I'll be back in March, April next year, probably. Thank you very much for having me on your show, Art, and good night to you, sir.
 
 [02:54:36] Art Bell:  
-Don't wait. In the meantime, you're going to appear in San Francisco. Where and when?
+Now wait a minute. In the meantime, you're going to appear in San Francisco. Where and when?
 
 [02:54:42] Stuart Wilde:  
 At the Crowne Plaza at 6 o'clock tomorrow night.

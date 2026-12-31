@@ -557,10 +557,16 @@ Okay, I'm sorry, I'm a little bit hoarse here, so I'm doing the best I can. I wa
 Don Wilhelms, who is one of the official geologists whose source data in his book published by the University of Arizona Press, *To a Rocky Moon*, we cite in terms of the Apollo data that we're going to talk about later this evening, Wilhelms, in his book, describes a very disturbing incident to him, and he's one of the guys that's completely oblivious that there's anything unusual going on in the entire Apollo program. But he raises his head up and he makes note in his book that he actually saw NASA people at JSC dumping photos and maps and flight plans and other priceless data in dumpsters at the Johnson Space Center back at the close of the Apollo program. And I know for a fact, 2 years ago when I took eight of our people to the National Space Science Data Center in Washington D.C. out of Goddard, that the head of the lab there told me that he had been instructed to get rid of a lot of stuff that they had and he was just dumping it in dumpsters because they couldn't think of anything to do with it. So it's not that it was 30 years ago, Ken. It's still going on, and this priceless legacy is being nibbled to death by ducks. It is. It is literally being frittered away by mindless bureaucrats who haven't a clue as to how valuable this is to the American people, or, what's worse, who are being controlled and manipulated and inspired by people who do have a clue and basically want this legacy to go away.
 
 [00:55:18] Art Bell:  
-That stuff cost us a lot of money. Dollars, a lot of money.
+That stuff cost us- us, the taxpayers, a lot of money.
+
+[00:55:21] Richard C. Hoagland:  
+Twenty billion dollars!
+
+[00:55:22] Art Bell:  
+A lot of money.
 
 [00:55:23] Richard C. Hoagland:  
-Nineteen sixty nine dollars.
+In 1969 dollars.
 
 [00:55:25] Art Bell:  
 That's incredible. And Ken, again, there is no question about the fact that you showed a film to one group of astronomers, I think you said, and then went back the next day, checked the film back out again, and that which they had found so amazing, which you were prepared to call attention to, was gone.
@@ -809,7 +815,13 @@ Well, I'm not saying they don't exist. I'm saying that you don't predicate an en
 All right, hold it right there, and we'll be right back to you. We're going to take a break here at the top of the hour. My guests are Richard C. Hoagland in Manhattan and Ken Johnston in the Seattle area. I'm Art Bell, and this is the CBC Radio Network.
 
 [01:17:00] Richard C. Hoagland:  
-That that matter of the third, I asked him to basically put down in a succinct form, four-page paper, why this incredible coincidence of Apollo 11 landing in homage to Osiris and Isis could not and can never have been simply a happy coincidence, an accident, which he did, with great references and great detail. What we then went on to find, and what we laid out at the Cape last Sunday night, was, you know, example after example after example, going from the original Apollo 8 circumlunar mission in December of 1968, the so-called Christmas mission, where I first joined Cronkite, to Apollo 10, which was the precursor mission, the one that given us some of this remarkable photography over Sinus Medii that we've talked about on your show many, many times, sure, and I showed it at Ohio State, through Apollo 11, of course, Apollo 12, the landing south of the crater Copernicus. Apollo 13, which was launched at 13:13, and whose accident took place on the 13th, which was code named Aquarius and Odyssey. That was the call signs for the spacecraft, and whose patch signified a flying horse or three flying horses, Pegasus. Which, if you know your mythology, is really a code for Horus, the four Horus, the four sons of Horus, which of course are connected. Horus was the son of Osiris and Isis, i.e. Orion, and when Apollo 13 was originally designed to go to the moon, Horus, i.e. Pegasus, was located precisely on the lunar horizon of its projected landing site at the time it was supposed to land before the accident. And then Apollo 14, which had Leo precisely on the horizon, which of course is the Sphinx in Egypt at the base of the pyramid, and then Apollo 15, and 16, and 17, Apollo 16, for instance, whose lunar module was called Orion. Did you know that, Art?
+That that matter of the third, I asked him to basically put down in a succinct form, four-page paper, why this incredible coincidence of Apollo 11 landing in homage to Osiris and Isis could not and can never have been simply a happy coincidence, an accident, which he did, with great references and great detail. What we then went on to find, and what we laid out at the Cape last Sunday night, was, you know, example after example after example, going from the original Apollo 8 circumlunar mission in December of 1968, the so-called Christmas mission, where I first joined Cronkite, to Apollo 10, which was the precursor mission, the one that given us some of this remarkable photography over Sinus Medii that we've talked about on your show many, many times.
+
+[01:17:55] Art Bell:  
+Sure.
+
+[01:17:56] Richard C. Hoagland:  
+And I showed it at Ohio State, through Apollo 11, of course, Apollo 12, the landing south of the crater Copernicus. Apollo 13, which was launched at 13:13, and whose accident took place on the 13th, which was code named Aquarius and Odyssey. That was the call signs for the spacecraft, and whose patch signified a flying horse or three flying horses, Pegasus. Which, if you know your mythology, is really a code for Horus, the four Horus, the four sons of Horus, which of course are connected. Horus was the son of Osiris and Isis, i.e. Orion, and when Apollo 13 was originally designed to go to the moon, Horus, i.e. Pegasus, was located precisely on the lunar horizon of its projected landing site at the time it was supposed to land before the accident. And then Apollo 14, which had Leo precisely on the horizon, which of course is the Sphinx in Egypt at the base of the pyramid, and then Apollo 15, and 16, and 17, Apollo 16, for instance, whose lunar module was called Orion. Did you know that, Art?
 
 [01:19:23] Richard C. Hoagland:  
 Ah,
@@ -875,13 +887,13 @@ He was the director of the Apollo command and service module portion of the prog
 Well,
 
 [01:29:22] Richard C. Hoagland:  
-It's like all they wrote, Art. We've got them, and we've got them good. The question now is, and this is a critical question for the country to think about tonight: is this a bad thing or a good thing? Now, my interpretation, all right, is that it is a good thing. And it went wrong. It went south when John Fitzgerald Kennedy was murdered. The plan that he and the people around him had set in motion to basically create this incredible enterprise, which he called the Enterprise, and to go to the moon and retrieve something of an essential value to the enlightenment and uplifting of the whole human condition and every American, that grand vision got sacrificed and stolen when John Fitzgerald Kennedy was murdered, and something else took its place. And the people in the system who were Mason, people like Buzz Aldrin, who were participating, did not realize that their own dream had been stolen, that their own participation in this grand plan had been subverted, had been sabotaged, had been taken over by a palace coup by something else. And I think in response to the facts that I'm that I just got that was sent to you. By the way, your fax machine is ringing, and there's no response. I'm told. Mr. Reed from Santa Cruz says, "Can you ask your guest?" This is directed to you, Art. It's a good question. There is dissension among the astronauts on the questions we are discussing.
+It's like all they wrote, Art. We've got them, and we've got them good. The question now is, and this is a critical question for the country to think about tonight: is this a bad thing or a good thing? Now, my interpretation, all right, is that it is a good thing. And it went wrong. It went south when John Fitzgerald Kennedy was murdered. The plan that he and the people around him had set in motion to basically create this incredible enterprise, which he called the Enterprise, and to go to the moon and retrieve something of an essential value to the enlightenment and uplifting of the whole human condition and every American, that grand vision got sacrificed and stolen when John Fitzgerald Kennedy was murdered, and something else took its place. And the people in the system who were Mason, people like Buzz Aldrin, who were participating, did not realize that their own dream had been stolen, that their own participation in this grand plan had been subverted, had been sabotaged, had been taken over by a palace coup by something else. And I think in response to the fax that I'm- that I just got that was sent to you. By the way, your fax machine is ringing, and there's no response, I'm told. Mr. Reed from Santa Cruz says, "Can you ask your guest?" This is directed to you, Art. It's a good question. There is dissension among the astronauts on the questions we are discussing.
 
 [01:31:04] Art Bell:  
 Yes.
 
 [01:31:04] Richard C. Hoagland:  
-From Apollo photographs to NASA decisions, what's your explanation? Thanks, Art, and Charlie Charles Reed.
+From Apollo photographs to NASA decisions, what's your explanation? Thanks, Art. Sincerely, Charles Reed.
 
 [01:31:11] Art Bell:  
 Right.
@@ -926,7 +938,13 @@ Layers.
 There are places to go beyond belief. This is a man who walked on the moon, the first American to walk on the moon. Now, what you need to know about Neil Armstrong is there's a lot of rumors out there that Neil Armstrong is a Mason. Ken Johnston has been able to ascertain through his sources and his scholarship Unequivocally, that Neil Armstrong is not-I repeat, not a Mason. But this is where the story gets really interesting because Neil Armstrong, when he came home, was offered. Well, Ken, you pick up the story.
 
 [01:33:11] Ken Johnston:  
-Okay, Neil Armstrong Jr. is not a Mason. The Grand Lodge of Ohio put together a an award, a presentation for you know contributions that they award Masons for good service, and they were prepared to present him with that, and he declined it and wanted to have nothing to do with it. My research went out a little further and found out that Neil Armstrong Jr. is a 32nd degree Mason. I thought he's a 33rd degree Mason.
+Okay, Neil Armstrong Jr. is not a Mason. The Grand Lodge of Ohio put together a an award, a presentation for you know contributions that they award Masons for good service, and they were prepared to present him with that, and he declined it and wanted to have nothing to do with it. My research, we dug a little further and found out that it's Neil Armstrong Sr. is a 32nd degree Mason.
+
+[01:33:40] Art Bell:  
+Uh-huh.
+
+[01:33:40] Ken Johnston:  
+In fact, he's a 33rd degree Mason.
 
 [01:33:41] Art Bell:  
 Oh my!
@@ -983,7 +1001,7 @@ And it got sidetracked.
 That's right. If what you imagine is true, then these are closely held secrets. And so if what you're saying is true, You've got to imagine that people would go some distance to see to it that people like you don't tamper with these basic forces.
 
 [01:36:52] Richard C. Hoagland:  
-Yeah, but there are lots of people like me. Remember, I am now talking to how many million people?
+Yeah, but there are lots of people like me. Remember, I am now talking to how many million people, Art?
 
 [01:36:57] Art Bell:  
 There's not a lot of Richard folks.
@@ -1554,10 +1572,7 @@ Okay. Thank you. I'm sure you feel fine tonight, Richard, but I'd like to give y
 Yes there is. Yes there is. And one generally generates the other. Thank you, my friend Richard. Hold tight. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell. And then we'll go into the stretch run here in just a moment. Stay right there.
 
 [02:01:47] Richard C. Hoagland:  
-This caller is a friend of-
-
-[02:01:48] Richard C. Hoagland:  
-I think she's in fact got a pretty good head on her shoulders, and she understands that there are connections between Christian tradition, as opposed to belief. All right, Christian tradition takes a lot of the trappings from the much more ancient systems, including the Egyptian, because Horus in fact is Christ in the tradition, and is Mary, and there are statues which, if you didn't know that it was Isis holding Horus, you would think it was Mary holding Jesus Christ. And yet they're separated. We believe by thousands of years. How do you explain that? The answer is that our traditions have been bought and borrowed and paid for and assembled like a patchwork quilt by political compromise and political fiat, among others, Constantine, who borrowed politically heavily from Eastern and West and put together a kind of a melange for a political purpose around the time of the Council of Nicaea. So when Christians start quoting scripture and telling me that what we're looking at is opposed to the Bible or opposed to this or whatever that. Those people have not done their homework and understand how deeply their own traditions are rooted in these much more ancient systems of belief. It's much more interesting and important than most people give credit to because they don't have time.
+This caller is a funda- I think she's in fact got a pretty good head on her shoulders, and she understands that there are connections between Christian tradition, as opposed to belief. All right, Christian tradition takes a lot of the trappings from the much more ancient systems, including the Egyptian, because Horus in fact is Christ in the tradition, and Isis is Mary, and there are statues which, if you didn't know that it was Isis holding Horus, you would think it was Mary holding Jesus Christ. And yet they're separated. We believe by thousands of years. How do you explain that? The answer is that our traditions have been bought and borrowed and paid for and assembled like a patchwork quilt by political compromise and political fiat, among others, Constantine, who borrowed politically heavily from Eastern and West and put together a kind of a melange for a political purpose around the time of the Council of Nicaea. So when Christians start quoting scripture and telling me that what we're looking at is opposed to the Bible or opposed to this or whatever that. Those people have not done their homework and understand how deeply their own traditions are rooted in these much more ancient systems of belief. It's much more interesting and important than most people give credit to because they don't have time.
 
 [02:03:22] Art Bell:  
 All right, caller.

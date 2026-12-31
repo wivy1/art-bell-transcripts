@@ -59,10 +59,16 @@ Well, you ought to remember that. Anybody who sees a Bigfoot would mark that day
 Yeah.
 
 [00:11:00] Art Bell:  
-But I guess little things were happening before this. You know, you mentioned, I guess, something about the rabbits. Yeah,
+But I guess little things were happening before this. You know, you mentioned, I guess-
+
+[00:11:05] Elaine:  
+Well-
+
+[00:11:05] Art Bell:  
+Something about the rabbits.
 
 [00:11:06] Elaine:  
-Yeah. My son and I, you know, were we moved into a fixer-upper, and there was a lot of work that needed to be done, and half the house needed fixing up, and I was just kind of scared. I'm not a scary type person. I'm an adventurous type person, but I was kind of scared at times, and almost every night. And I'm a painter, and I was I used to paint in one of the rooms next to a light late at night, and I always felt for sure there was somebody out there looking at me.
+Yeah. Yeah. My son and I, you know, were- we moved into a fixer-upper, and there was a lot of work that needed to be done, and half the house needed fixing up, and I was just kind of scared. I'm not a scary type person. I'm an adventurous type person, but I was kind of scared at times, and almost every night. And I'm a painter, and I was I used to paint in one of the rooms next to a light late at night, and I always felt for sure there was somebody out there looking at me.
 
 [00:11:36] Art Bell:  
 Well, I know the feeling. You know you kind of know when you're being watched.
@@ -260,13 +266,19 @@ Well, it gets pretty disgusting at times, and we have wanted to just move away b
 Have you done anything threatening toward him? I mean, my inclination be go run get the shotgun.
 
 [00:21:48] Elaine:  
-Oh no, no way, no way. I do have a pistol that I sleep with, and if he were, I would try to protect myself if he came through the house or something. I keep my doors locked. When we moved in, there weren't no curtains on any of the windows or anything, and when I put curtains up, he growled.
+Oh no.
+
+[00:21:49] Art Bell:  
+No?
+
+[00:21:50] Elaine:  
+Uh-uh. No way, no way. I do have a pistol that I sleep with, and if he were, I would try to protect myself if he came through the house or something. I keep my doors locked. When we moved in, there weren't no curtains on any of the windows or anything, and when I put curtains up, he growled.
 
 [00:22:11] Art Bell:  
 He growled.
 
 [00:22:13] Elaine:  
-Yeah, he was watching through the windows.
+Yeah, he was watching through the windows, and-
 
 [00:22:16] Art Bell:  
 Wonderful.
@@ -1734,13 +1746,19 @@ Okay, I have one more question for you, Elaine. At any time when you've had a cl
 Yeah, yeah, yeah. And when we first met, or when we first had that face-to-face encounter, he tried to talk to me the night before. I mean, the night after that.
 
 [01:57:13] Art Bell:  
-In what way? In what way? He mentioned telepathy. You're talking about vocal sounds, or
+In what way? In what way? He mentioned telepathy. You're talking about vocal sounds, or-
 
 [01:57:20] Elaine:  
+Yeah, vocal sound.
+
+[01:57:21] Art Bell:  
+Okay. Out loud then.
+
+[01:57:22] Elaine:  
 Yeah.
 
-[01:57:20] Art Bell:  
-Vocal sounds out loud. Then, okay,
+[01:57:22] Art Bell:  
+Okay.
 
 [01:57:23] Elaine:  
 It was kind of a chirping, bird-type sound, and it had a lot of feeling in it. I could feel what he was feeling, so it may have been both telepathy and voice type. And then again, at the side of the house one night, about maybe a month or so later, he was next to the house, and I could hear him trying to get my attention, but I just didn't have the courage to go out there and try to talk to him.
@@ -1992,13 +2010,16 @@ I don't. I don't. I don't. I don't. My camcorder was bought in '05, and that's a
 Listen, I would think if this Bigfoot is a creature that you've been encountering for years, at some point along the way, you would, you know, you could buy something like that for 30 bucks.
 
 [02:14:44] Art Bell:  
-You could.
+You could?
+
+[02:14:44] Caller 18:  
+You know?
 
 [02:14:44] Elaine:  
 You can't buy something like that for 30 bucks.
 
-[02:14:47] Art Bell:  
-I agree with you. You can't. That was just sort of rude, actually. Again, this Bigfoot is only out at night. That was at the very beginning of the interview. I'm not sure whether you heard that or not, and Elaine is not exactly the Donald Trump of East Texas. In other words, she can't afford to move from where she is. I imagine, Elaine, you mostly live paycheck to paycheck, or whatever it is you get for income. Doesn't sound like a lot, right?
+[02:14:45] Art Bell:  
+You could? No, I agree with you. You can't. That was just sort of rude, actually. Again, this Bigfoot is only out at night. That was at the very beginning of the interview. I'm not sure whether you heard that or not, and Elaine is not exactly the Donald Trump of East Texas. In other words, she can't afford to move from where she is. I imagine, Elaine, you mostly live paycheck to paycheck, or whatever it is you get for income. Doesn't sound like a lot, right?
 
 [02:15:18] Elaine:  
 Right. Well, Social Security.
@@ -2187,7 +2208,13 @@ Right.
 It took about the first month, month and a half. We realized I realized something was going going on. You know, our dogs. We had dogs. They were acting funny. They wouldn't go outside. All sorts of stuff was going on. A couple months after that, I actually saw one. And before that,
 
 [02:22:54] Art Bell:  
-Describe what you please. Describe what you saw.
+Describe what you s-
+
+[02:22:55] Caller 22:  
+I saw-
+
+[02:22:55] Art Bell:  
+Please, describe what you saw.
 
 [02:22:58] Caller 22:  
 We were actually coming up. My husband was with me. We were coming up. We live a mile up a dirt road, up a hill. We're on the top. We're about almost the end of the house. End of the houses. There's only seven houses up here, and then beyond that, there's nothing but woods. But we were coming up, and he was navigating the road because there was a bunch of switchbacks. And I was looking off to the side, and it was about I could have touched the car. It was so close to me that to the vehicle, I couldn't see this him fully when we were right next to him. It's just they're huge. The chest is huge. There's tons of muscle definition on the in the chest area down into the stomach area. Big bubble butt. The legs, they're built like a bodybuilder. At least the one I saw. Tilted. They weren't. Was he wasn't standing straight up. Tilted. got different views because we were going up the hill and around a corner, and he was staying stationary. He didn't move, so I got different views of them as well.

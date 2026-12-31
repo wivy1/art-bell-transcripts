@@ -371,10 +371,10 @@ That your daughter had?
 Yeah, she's a 10-year-old. She showed it to me actually.
 
 [00:41:19] Art Bell:  
-She women. She's 10 years old.
+She- wait a minute. She's 10 years old?
 
 [00:41:21] Caller 8:  
-Yeah, it was about 7:30 in the evening, about two weeks ago, and it was a large rectangular object flying about jet altitude, maybe a little bit higher. And I was just wondering if maybe anyone else had ever had seen it. It was down in Tennessee.
+Yes, it was about 7:30 in the evening, about two weeks ago, and it was a large rectangular object flying about jet altitude, maybe a little bit higher. And I was just wondering if maybe anyone else had ever had seen it. It was down in Tennessee.
 
 [00:41:38] Art Bell:  
 Oh, sir, listen, my own sighting that I had with my wife was of a triangular object, not as far away. So you know, there's no question about it. These triangles, whatever the hell they are, they're flying in our skies. They might be our triangles, or they might be somebody else's triangles, but triangles they are. Make no mistake about it, and they are flying in our skies and flying in the skies of Europe, Scandinavia, all over the world. These triangles have been reported hundreds, no, make that thousands of times. These flying triangles. They make no noise. They don't fly as in aerodynamic flight. They float as in defying gravity or defying air. You know, people said, well, they're balloons of some kind. I don't think so. I had one go right over my head. There was nothing balloon-like about it at all. It actually looked rather metallic and real heavy, and not real likely to float at about 30 miles an hour. Float is a you know an understatement. What that thing did was to defy gravity, and they're really out there. I'm Art Bell from the High Desert. This is Coast to Coast AM.
@@ -584,7 +584,13 @@ And do quite well. I mean, it's a high performance. It's not a jet plane, of cou
 And that's because of small wings.
 
 [01:03:53] Paul Moller:  
-Small wings, right? You see, you normally have large wings because you have to take off from a runway. You really don't want large wings, but that's the only way you can fly slow speed.
+Small wings, right? You see, you normally have large wings because you have to take off from a runway.
+
+[01:03:59] Art Bell:  
+Uh-huh.
+
+[01:03:59] Paul Moller:  
+You really don't want large wings, but that's the only way you can fly slow speed.
 
 [01:04:01] Art Bell:  
 Oh, I'll tell you an interesting big wing story when we get back. We're at the bottom of the hour, Doctor Moller. Stay right there. Yeah, big wings and turbulence. I've got a couple stories about that. He's right about that. Big wings. Look at it's got a small wing. You're going to want to see this. So go to my website and take a look. You can see a new M400 design, the Skycar that Doctor Moller is building for you and me.

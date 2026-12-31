@@ -156,13 +156,22 @@ Her name's Paulette.
 Paulette, thank you for being my largest fan in all the world. You want to let her say something?
 
 [00:26:37] Caller 1:  
-Sure. Here. Let me-
+Sure. Here.
+
+[00:26:38] Art Bell:  
+All right.
+
+[00:26:38] Caller 1:  
+Let me-
 
 [00:26:38] Art Bell:  
 Hand her the phone.
 
-[00:26:39] Caller 2 (Paulette):  
-Thank you. Hi, Art.
+[00:26:40] Caller 1:  
+Thank you.
+
+[00:26:41] Caller 2 (Paulette):  
+Hi, Art.
 
 [00:26:41] Art Bell:  
 Hello, Paulette. How are you?
@@ -861,7 +870,7 @@ Well, no, not when there's a possibility that Hillary would come out and greet w
 But you'd have a certain responsibility
 
 [00:44:55] Art Bell:  
-Out there talking about a village or something, and they'd zap the entire planet.
+Be out there talking about a village or something, and they'd zap the entire planet.
 
 [00:45:01] Caller 7 (Bert):  
 It would take a pretty powerful focusing to.
@@ -2479,7 +2488,7 @@ And that's how we work.
 So that the laws are not broken and not seeing anything burned down. I, you know, I see your position as very inconsistent.
 
 [02:23:57] Bruce Friedrich:  
-We don't,
+We don't put any time-
 
 [02:23:57] Art Bell:  
 And that's kind.
@@ -3283,10 +3292,10 @@ And I'm also-I'm an anthropologist, and I've studied you know the diets of peopl
 Yep.
 
 [03:03:05] Caller 15 (Chris):  
-Iron is a big one, and there's a big iron deficiency in most people. And you said
+Iron is a big one, and there's a big iron deficiency in most people, especially women.
 
 [03:03:09] Art Bell:  
-You said you live in a in a liberal a center, and you do.
+And you said you live in a liberal center, and you do.
 
 [03:03:15] Caller 15 (Chris):  
 Yeah.
@@ -3361,10 +3370,16 @@ I will do that right now. Whoops. Art, I would like to kind of go on your guest 
 but there's a reason for that. Is because America is a pretty moderate place.
 
 [03:05:49] Caller 16:  
-No, we aren't. We overeat. We overdrink. We overdo cosmetics. Americans overdo many things. Yeah,
+No, we aren't. We overeat. We overdrink. We overdo cosmetics. Americans overdo many things.
 
 [03:05:56] Art Bell:  
-Well, okay, that's true. That's true.
+Yeah, well, okay.
+
+[03:05:56] Caller 16:  
+And the guest only said-
+
+[03:05:57] Art Bell:  
+That's true. That's true.
 
 [03:05:58] Caller 16:  
 Excuse me, Art. The guest only said that it would be wiser, whatever his words were, for McDonald's to be burned down. He wasn't actually breaking the law. He only said that McDonald's has been breaking the law.
@@ -3793,10 +3808,10 @@ Yeah, I know.
 But at the same time, okay, I like a good good well marbled rib steak and on occasion. But you know, he really didn't touch much on fish.
 
 [03:24:43] Art Bell:  
-Well, yes, he did. Well, actually, and he felt as strongly about fish as he does about beef. Well,
+Well, yes, he did. Well, actually, and he felt as strongly about fish as he does about beef.
 
-[03:24:53] Caller 21:  
-whatever.
+[03:24:52] Caller 21:  
+Well, whatever. I guess I slept through that part.
 
 [03:24:53] Art Bell:  
 The poor screeching, twitching death of a fish. He was talking about.
@@ -3808,13 +3823,19 @@ Well, you know, that and poultry. But I don't know if you catch Doctor Wallach o
 You know, I'll buy that, and I'll even go further. What about with respect to vegetables and grains, all the pesticides that are sprayed on them, and all the rest of that?
 
 [03:25:42] Caller 21:  
-Well, some of them, no doubt, have an effect. But at the same time, you know, here's the FDA. You know, they outlawed cyclamates when they found out they were toxic in the same levels that salt would be toxic. You know, and then they approved NutraSweet, and I think the other shoe is going to have to drop on that because. Well,
+Well, some of them, no doubt, have an effect. But at the same time, you know, here's the FDA. You know, they outlawed cyclamates when they found out they were toxic in the same levels that salt would be toxic. You know, and then they approved NutraSweet, and I think the other shoe is going to have to drop on that because-
 
 [03:26:03] Art Bell:  
-we'll see.
+Well, we'll see.
 
 [03:26:03] Caller 21:  
-We'll have to see. But anyway, we enjoy your show, Art. Appreciate getting in.
+We'll have to see. But anyway, we enjoy your show, Art.
+
+[03:26:06] Art Bell:  
+All right.
+
+[03:26:06] Caller 21:  
+Appreciate getting in.
 
 [03:26:06] Art Bell:  
 Thank you very much for the call. You know, longevity rates in the United States continue to climb. Another, they got knocked in the teeth for a little while with AIDS, and then we began to get control of people with AIDS, began to live longer, and so forth and so on. And so they're going back up again, and we're living longer and longer and longer. Now, why is that? Well, it has to do with a million different things, but certainly, food is one of them. If our food really was killing us at unheard of rates, then the mortality factor would be telling us that we are doing something terribly wrong, and it's not telling us that. Quite the contrary, the mortality rate is improving all the time, and humans are living longer and longer and longer. And since the majority of us are meat eaters, how would you account for that? I guess I should have asked Bruce that. First, wait a minute. First-time caller line, you're on the air. Hi.

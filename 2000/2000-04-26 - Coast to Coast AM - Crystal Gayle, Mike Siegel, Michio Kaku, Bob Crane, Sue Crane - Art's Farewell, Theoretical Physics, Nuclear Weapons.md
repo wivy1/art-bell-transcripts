@@ -597,7 +597,13 @@ Yeah, I did a review for the Discovery Channel, which is going to air on Friday,
 It's about a ham operator?
 
 [01:11:58] Michio Kaku:  
-Yeah, who then communicates to his dead father of 30 years ago, and as a consequence tells his dead father how to avoid dying in a fire 30 years ago, and then he saves his father from being burned, only to then endanger other people. Yes, because by accident a mass murderer, a serial murderer, is unleashed who will then go on to kill his mother, and so by talking in the past with his ham radio when the northern lights are lighting up the night sky,
+Yeah, who then communicates to his dead father of 30 years ago, and as a consequence tells his dead father how to avoid dying in a fire 30 years ago, and then he saves his father from being burned, only to then endanger other people.
+
+[01:12:18] Art Bell:  
+Yes.
+
+[01:12:18] Michio Kaku:  
+Because by accident a mass murderer, a serial murderer, is unleashed who will then go on to kill his mother, and so by talking in the past with his ham radio when the northern lights are lighting up the night sky,
 
 [01:12:30] Art Bell:  
 Like now.
@@ -823,7 +829,13 @@ Right.
 [01:32:50] Michio Kaku:  
 We now realize that emptiness is not empty, and emptiness is frothing with particles, virtual particles dancing in and out of the vacuum. The Nobel Prize was given to physicists who actually calculated the energies of these virtual particles, and on a universal scale, this creates what is called the cosmological constant or anti-gravity, which pushes the galaxies apart. Now, this is not the anti-gravity you see in science fiction stories where you jump on a platform and you hover to the moon by standing on a platform. That's not the anti-gravity I'm talking about. This is a very mild anti-gravity which is pushing the galaxies apart faster and faster, and it does seem to fit the data.
 
-It does seem to fit the fact that the universe has a cosmological constant, which in some sense I find kind of depressing because well, it is. It means that our universe will die in ice rather than fire. It means our universe will become very cold in the future, and we'll be like homeless people huddled next to the dying embers of neutron stars and black holes.
+It does seem to fit the fact that the universe has a cosmological constant, which in some sense I find kind of depressing because it means-
+
+[01:33:43] Art Bell:  
+Well, it is.
+
+[01:33:44] Michio Kaku:  
+It means that our universe will die in ice rather than fire. It means our universe will become very cold in the future, and we'll be like homeless people huddled next to the dying embers of neutron stars and black holes.
 
 [01:33:56] Art Bell:  
 Well, actually, it means we'll be all alone, more or less, doesn't it? In other words, everything finally moving away from us, isolating us more and more.
@@ -1800,7 +1812,7 @@ Yeah, sure.
 People reverted back to savagery, trying to find any amount of oil to keep their rotting machines going.
 
 [02:49:27] Art Bell:  
-There'd be little phaetons, I suppose.
+There'd be little fiefdoms, I suppose.
 
 [02:49:29] Michio Kaku:  
 That's right. Strong men would emerge that that ruled with the force of their oil-fired contraptions.
@@ -1999,10 +2011,10 @@ And pretty soon, everyone's going to have their own personal bomb - a Scientolog
 Do you think, Doctor, that if an accident would occur, horrible as it would be, it would move the world toward a true comprehensive ban?
 
 [03:04:43] Michio Kaku:  
-It may take that. You know, we humans really don't move off our butt until a disaster happens, and then we say, "My God, it was obvious. Why didn't we do anything beforehand?" That's right.
+It may take that. You know, we humans really don't move off our butt until a disaster happens, and then we say, "My God, it was obvious. Why didn't we do anything beforehand?" Right?
 
 [03:04:55] Art Bell:  
-That's right.
+That's right. That's right.
 
 [03:04:56] Michio Kaku:  
 And people often say that humanity is like a balloon looking for a needle. Right? It's just waiting to burst. Except the balloon says, "Nah, it can't happen." I mean, you know, I've been inflating for a long time. There's no needles out there, and the bubble could burst. It doesn't take much to deflate, you know, all our Pollyannaish optimism about maintaining nuclear weapons without an accident. I think sooner or later it may take a big accident with people dying, unfortunately, to shock the world to initiate the process of disarmament.

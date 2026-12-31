@@ -146,13 +146,19 @@ President?
 No, you're not. Wildcard line, you're on the air. Hi.
 
 [00:15:33] Caller 5:  
-Hello. I heard the program last night, and I'd like to mention something I think is very relevant. Mark Lane was one of the major researchers into.
+Hello. I heard the program last night, and I'd like to mention something I think is very relevant. Mark Lane was one of the major researchers into-
 
 [00:15:43] Art Bell:  
-Sir, you're going to have to raise your voice a little bit,
+Sir, you're going to have to raise your voice a little bit.
 
 [00:15:45] Caller 5:  
-Mark Lane. Mark Lane, who was one of the major researchers into evidence of CIA involvement in the Kennedy assassination, wondered why he had been bashed by the media, and he finally, after a lot of suits, got his Freedom Information Act file from the CIA. And it turns out that the director of plans of the CIA had been ordering all of its agents and all of its assets throughout the media to discredit him, and he even gave them the types of talking points they should use. And among them were that he was a conspiracy nut, he was just in it for the money, that any newspaper would be glad to have this because it would be such a Jimmy Olsen type of scoop. They would never cover this up. Exactly the kinds of cliches I heard from your guest last night from Popular Mechanics, and I also
+Mark Lane.
+
+[00:15:46] Art Bell:  
+Okay.
+
+[00:15:46] Caller 5:  
+Mark Lane, who was one of the major researchers into evidence of CIA involvement in the Kennedy assassination, wondered why he had been bashed by the media, and he finally, after a lot of suits, got his Freedom Information Act file from the CIA. And it turns out that the director of plans of the CIA had been ordering all of its agents and all of its assets throughout the media to discredit him, and he even gave them the types of talking points they should use. And among them were that he was a conspiracy nut, he was just in it for the money, that any newspaper would be glad to have this because it would be such a Jimmy Olsen type of scoop. They would never cover this up. Exactly the kinds of cliches I heard from your guest last night from Popular Mechanics, and I also
 
 [00:16:33] Art Bell:  
 No, no, wait a minute. The guest last night, sir, only commented on scientifically investigated items, 16 of them, in fact.
@@ -356,7 +362,13 @@ Yeah. Well, they found that they had convolutions of the brain, which means adva
 Where'd you get all this?
 
 [00:30:22] Caller 8:  
-Well, there was a guy that was on KISN radio station K-I-S-N here in Portland.
+Well, there was a guy that was on KISN radio station K-I-S-N.
+
+[00:30:26] Art Bell:  
+Mm-hmm.
+
+[00:30:26] Caller 8:  
+Here in Portland.
 
 [00:30:27] Art Bell:  
 Yes.
@@ -599,19 +611,7 @@ Uh huh.
 All the pictures of things that I had found, and I like to find out if I'm really right in what I have found that alien dead body in the city square, or if it's a statue. It could be a statue that has fallen over.
 
 [00:38:41] Art Bell:  
-Well, okay, sir. I wouldn't have any way of confirming for you, of course, what it is or isn't. That would be up to Richard C. Hoagland. So you're going to have to await a reply from him. But I can assure you that if what you sent Richard actually looked like an alien dead body, he'd be hot on the case, would be my guess. First-time caller line, you're on the air.
-
-[00:39:03] Caller 14 (John):  
-Hello.
-
-[00:39:05] Art Bell:  
-Wait a minute. I didn't push the button. Now you're on the air.
-
-[00:39:07] Caller 14 (John):  
-Hello.
-
-[00:39:09] Art Bell:  
-Hello there.
+Well, okay, sir. I wouldn't have any way of confirming for you, of course, what it is or isn't. That would be up to Richard C. Hoagland. So you're going to have to await a reply from him. But I can assure you that if what you sent Richard actually looked like an alien dead body, he'd be hot on the case, would be my guess. First-time caller line, you're on the air. Hello. Wait a minute. I didn't push the button. Now you're on the air. Hello. Hello there.
 
 [00:39:10] Caller 14 (John):  
 John from Boise, Idaho.
@@ -986,10 +986,10 @@ Well, that's a good question. I'm now just giving you the plan. I can get into t
 Okay.
 
 [01:10:06] Robert Zimmerman:  
-So, know what is what's hopefully going to happen.
+So you know what is hap- what's hopefully going to happen.
 
 [01:10:08] Art Bell:  
-All right, design and fly.
+Well, all right, design and fly.
 
 [01:10:10] Robert Zimmerman:  
 Design and fly, and what they're doing is the guy in charge of the exploration department at NASA is a guy named Admiral Chuck Steidle, and he came out of the military and was involved in the Joint Strike Fighter program, and where the Defense Department was not very happy with the kind of results they were getting for their procurement contracts, they needed new jets, and they weren't getting them. They'd give out the proposals. They'd get the winner would get the contract, build something that wasn't very good or useful, and but they'd been paid anyway. So they started to come up with this idea of having flyoffs, having two competing companies compete for the contract, and then they do a prototype, and then they pick the company they like best, and that increased the chances of success. And actually, for the military, it's been reasonably successful. There's a lot of criticisms you can make about it, and it's once again government program and bloated, but it's worked. So NASA has brought people in from that military end, and they're starting to copy that. So they're going to have a flyoff in '08, and that will be exciting in itself. And then the plan is that the winner that flyoff will then build and fly a manned mission by 2014. Now, having laid that out, I can already I can lay out several problems with that framework. One, where's the money?
@@ -1022,19 +1022,31 @@ It's got to be taxpayer money. Under this plan, it's taxpayer money. Now, now wi
 Right.
 
 [01:12:38] Robert Zimmerman:  
-The second aspect that makes this whole program somewhat of a problem is that the International Space Station is going to be assembled by 2010, and then we have retired the shuttle, and then what? And then the Crew Exploration Vehicle, the CEV, doesn't fly manned until 2014. Well, from 2010 to 2014, how are we going to get humans to our own space station? According to me, that's a question that NASA has not clarified yet at this moment in time. We cannot go to the Russians because the Iran proliferation treaty outlaws paying Russians any money for this kind of technology until they certify they will not provide nuclear weaponry or nuclear technology to Iran. Well, that's not going
+The second aspect that makes this whole program somewhat of a problem is that the International Space Station is going to be assembled by 2010, and then we have retired the shuttle, and then what? And then the Crew Exploration Vehicle, the CEV, doesn't fly manned until 2014. Well, from 2010 to 2014, how are we going to get humans to our own space station? According to me, that's a question that NASA has not clarified yet at this moment in time. We cannot go to the Russians because the Iran proliferation treaty outlaws paying Russians any money for this kind of technology until they certify they will not provide nuclear weaponry or nuclear technology to Iran.
 
-[01:13:20] Art Bell:  
-So well. As a matter of fact, they just made a deal with Iran.
+[01:13:19] Art Bell:  
+Well, that's not going so well.
+
+[01:13:19] Robert Zimmerman:  
+And the Russians refuse to do that.
+
+[01:13:21] Art Bell:  
+As a matter of fact, they just made a deal with Iran. So-
 
 [01:13:23] Robert Zimmerman:  
-They absolutely did. So they're refusing to do it, and Congress and Congressman Boehlert, who runs the House Science Committee, said at a recent hearing, he said, "Look, I have to tell you, I consider whether we get blown up much more important than NASA's budget." And so they can't go to the Russians. So how do we get out? So that's another gap in this plan. Without question, it is possible they could accelerate the program of the CEV. It's very drawn out. I mean, they fly a prototype in '08, and they don't fly a manned mission till 6 years later. And I always go back to the American Gemini program in the '60s. They can see they realized they needed a mid-program between the Mercury and the Apollo program, so they decided in late 1961 that they're going to create a third mid-ground program called Gemini in late '61, and they were flying their first mission in 1965. Less than five four years, that's pretty amazing, and that's a lot shorter than six years after you built your first prototype.
+They absolutely did. So they're refusing to do it, and Congress and Congressman Boehlert, who runs the House Science Committee, said at a recent hearing, he said, "Look, I have to tell you, I consider whether we get blown up much more important than NASA's budget." And so they can't go to the Russians. So how do we get out? So that's another gap in this plan. Without question, it is possible they could accelerate the program of the CEV. It's very drawn out. I mean, they fly a prototype in '08, and they don't fly a manned mission till 6 years later. And I always go back to the American Gemini program in the '60s. They can see they realized they needed a mid-program between the Mercury and the Apollo program, so they decided in late 1961 that they're going to create a third mid-ground program called Gemini in late '61, and they were flying their first mission in 1965.
+
+[01:14:18] Art Bell:  
+Mm-hmm.
+
+[01:14:18] Robert Zimmerman:  
+Less than five- four years. That's pretty amazing, and that's a lot shorter than six years after you built your first prototype.
 
 [01:14:25] Art Bell:  
 Well, those were amazing times, Robert. I'm not sure they're as amazing now, in that sense. We don't have that kind of drive, even though I feel it, and I feel that the world, this country, certainly needs it. I'm not sure that we have it.
 
 [01:14:40] Robert Zimmerman:  
-Well, the we there is very important to distinguish because when you what you're really referring to is whether NASA and the government has it.
+Well, the we there is very important to distinguish, Art, because when you- what you're really referring to is whether NASA and the government has it.
 
 [01:14:48] Art Bell:  
 That's right.

@@ -2272,7 +2272,7 @@ Do you think it's ever going to get to that where we seriously?
 Yes, I do. Yes, I do. I think that the sovereignty movements, these Tenth Amendment movements, and possibly secession movements are beginning to coalesce, and there's going to be a breaking point and a crunch point with the federal government. When that will come and what issue it will be over, I cannot tell you, but I tell you it's coming.
 
 [01:45:22] Caller 19 (Bob):  
-Well, you know, what is it, Sarah Brady? The was it gun control incorporator? They call themselves.
+Well, you know, Art, on the- what is it, Sarah Brady? The- was it Gun Control Incorporated they call themselves?
 
 [01:45:28] Art Bell:  
 Yeah, that issue might do it.
@@ -2841,10 +2841,10 @@ Well, you can project that any and just about any good economist and will projec
 [02:13:47] Caller 30:  
 Okay, let me point out something I think you will agree with. We'll see that at least if he, I personally, I think that he should have held out for more human for some minimal human rights at least in Tibet.
 
-But failing that, he could have at least gotten some concrete concessions, enforcing them to make the North Koreans allow total inspection of their country for nuclear material. We,
+But failing that, he could have at least gotten some concrete concessions, enforcing them to make the North Koreans allow total inspection of their country for nuclear material.
 
 [02:14:11] Art Bell:  
-I'll tell you, sir, we may have to go to war with Korea.
+We- oh, I'll tell you, though, sir, we may have to go to war with Korea.
 
 [02:14:15] Caller 30:  
 I agree with you. I hate it, but I mean he didn't get. What I'm saying is he did not get one concession.

@@ -1293,10 +1293,16 @@ If I remember right, because I don't have it in front of me, at least three hour
 Three hours. Really?
 
 [01:51:16] John Burroughs:  
-I've been under a couple other times too that were very, very disturbing.
+And I've been under a couple other times too that were very, very disturbing. So-
 
 [01:51:21] Art Bell:  
-Really? So other things came out.
+Really?
+
+[01:51:22] John Burroughs:  
+Yeah.
+
+[01:51:22] Art Bell:  
+So other things came out.
 
 [01:51:24] John Burroughs:  
 Well, this is the whole thing that's just hard to explain. A few years later, this would have been probably around 2009, '10. There was a hypnotherapist that got involved. That there was some stuff that was done through Stanford and everything, and she actually wanted to take a look, and the weird thing about it was when I went under, there are certain things that started with interesting things like went to a door I saw pie, and then tried to take me back, and all of a sudden, and it's really bizarre. It was out at one point, but it's I think it's not online anymore. But my whole body almost lifts off the chair, and I'm shaking when I tried. There was like this opening, like a vortex or something appeared, and I was trying to go through it, and the blue lights and something else interfered and wouldn't let me go down and go back in time again. And-
@@ -1523,13 +1529,19 @@ Hello.
 Hello.
 
 [02:09:11] Caller 9:  
-Yes. Great. Great show, Art. Yes, John. Yeah. Question regarding kind of future happenings and stuff. Out of curiosity, with does pole shift fit into the future stuff, John?
+Yes. Great. Great show, Art. Yes, John. Yeah. Question regarding kind of future happenings and stuff. Out of curiosity, with- Does pole shift fit into the future stuff, John?
 
 [02:09:28] John Burroughs:  
-I'm sorry, I didn't hear what-
+I'm sorry, I didn't hear. What does what?
 
 [02:09:29] Art Bell:  
-He asked about a if a pole shift is in the offing. I as if you maybe you know.
+He asked about a-
+
+[02:09:30] Caller 9:  
+Oh.
+
+[02:09:30] Art Bell:  
+If a pole shift is in the offing. I- As if you- Maybe you know?
 
 [02:09:35] John Burroughs:  
 It really didn't say under my hypnosis. It didn't say that, but it did make it clear that whatever we're doing, which is not nothing to do with nuclear weapons, but it had to do with EM fields and frequencies would affect mankind. So when you say a pole shift, I mean, I suppose if we did something bad enough to the frequencies, it could affect the poles itself. Which I know that there's a lot of speculation out there that they're shifting as we talk.

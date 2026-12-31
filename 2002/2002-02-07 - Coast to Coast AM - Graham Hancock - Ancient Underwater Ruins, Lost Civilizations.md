@@ -75,7 +75,7 @@ Yes, very strong.
 And then I tried picking up KOH again, which has been coming in good. Oh, they bombed down here. And all of a sudden, all I got was static. And I kept trying, you know, all through the you know kept scanning the radio, and then a couple hours later, I picked up KFBK in Sacramento.
 
 [00:33:19] Art Bell:  
-Uh huh. All right. Well, I
+Uh huh. All right. Well, I- Listen-
 
 [00:33:20] Caller 1 (Rose):  
 And that was strong.
@@ -628,7 +628,25 @@ Are you talking about Mothman?
 No, no, no, no, no. When Thunder Strikes was talking about the different pictures that people were sending in, he described a guy in like a monk's robe and a black face. You couldn't see a face, and he said, "Well, I can't talk about that one. That's a whole nother show." It was like a black military project, and that's the only thing that that honestly, that I was interested in because I haven't seen shadow people, and I just wanted to see if you could get him back on to do that. This was before everything happened with the twin towers and all that, and I figured military maybe you couldn't do it.
 
 [01:06:12] Art Bell:  
-Let me tell you something. Since we opened the subject of the shadow people, it has never, never stopped. Every day I have, every day, ma'am, I have dozens of shadow people stories and emails, and I mean dozens.
+Let me tell you something. Since we opened the subject of the shadow people, it has never, never stopped. Every day I have, every day, ma'am, I have
+
+[01:06:23] Caller 11 (Donna):  
+Mm-hmm.
+
+[01:06:24] Art Bell:  
+dozens of shadow people stories
+
+[01:06:26] Caller 11 (Donna):  
+Mm-hmm.
+
+[01:06:26] Art Bell:  
+and emails,
+
+[01:06:27] Caller 11 (Donna):  
+Mm-hmm.
+
+[01:06:27] Art Bell:  
+and I mean dozens. Think about that.
 
 [01:06:28] Caller 11 (Donna):  
 Well, this thing wasn't a shadow person, so I'm really curious to know what it was.
@@ -679,7 +697,7 @@ Okay. Well, you know, I totally agree. You're talking about the cat earlier find
 Yes.
 
 [01:08:33] Caller 12 (Nathan):  
-Of carrier pigeons actually find their way to wherever they're going by their brain actually senses the electromagnetic lines in the Earth.
+Carrier pigeons actually find their way to wherever they're going by their brain actually senses the electromagnetic lines in the Earth.
 
 [01:08:44] Art Bell:  
 Well, that may be. That's kind of a theory, and we're not altogether sure that's true. It may well be true, but it does not answer how an animal- electromagnetic lines or not, I mean that that certainly answers how a migratory animal might migrate, right? But it does not answer how an animal finds an owner hundreds or thousands of miles away. It would have absolutely no way whatsoever of understanding where that owner is or has moved to abruptly. And yet these animals find their way back to their owners. Now, clearly, something else is at play here-not just magnetic lines on the Earth, but something really far from our understanding as human beings is going on. Wildcard line, you're on the air. Hello.

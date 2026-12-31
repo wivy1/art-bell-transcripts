@@ -38,11 +38,17 @@ I think you need a little of both, actually.
 [00:10:58] Warren Faidley:  
 Well, you need a little both, plus you need to have some kind of a survival instinct. You know, I had that. I was told when I was a journalist, and I think it kind of transitioned into storm chasing, has probably kept me out of a lot of trouble over the years.
 
-[00:11:11] Art Bell:  
-Where are you located, by the way?
+[00:11:09] Art Bell:  
+Mm-hmm. Where are you located, by the way?
 
 [00:11:13] Warren Faidley:  
-This time of year, I'm in Tucson, Arizona. Tucson is usually the slowest time of the year for severe weather. Although of course tonight there's some areas that are getting hit, but generally this time of year is one of the few times I can actually sit back and not worry too much about chasing.
+This time of year, I'm in Tucson, Arizona.
+
+[00:11:15] Art Bell:  
+Tucson.
+
+[00:11:15] Warren Faidley:  
+Is usually the slowest time of the year for severe weather. Although of course tonight there's some areas that are getting hit, but generally this time of year is one of the few times I can actually sit back and not worry too much about chasing.
 
 [00:11:29] Art Bell:  
 Are things changing? That's a pretty comprehensive question. When I say are things changing, I mean when we talked in 2002, the tornado season was one thing. The typhoon and hurricane seasons they were something else. And since 2002, Warren, if you think about it, have things changed?
@@ -569,12 +575,12 @@ I sometimes wonder when a storm chaser gets his vehicle pounded by giant hail, a
 Well, I've been really good because any hail damage I've ever suffered, I paid for myself. I didn't go to the insurance company and say, "Hey." I figured that would be the end of the insurance policy. A lot of chasers like to keep the hail dents as kind of as souvenirs. I think that's one of the old words we used to call them in the old days. I call it chasers flak, but you know in the old days you would almost keep those dents in your car. As a matter of fact, a lot of chasers, if you look at their cars, they don't even bother to fix them. And matter of fact, they need a new car, they'll just go over to the car lot there in Oklahoma or Texas and pick up a hail-damaged car and just might as well start out with a few hail dents in it, anyways.
 
 [01:22:06] Art Bell:  
-All right, well let's try a couple of calls here. Shall we and see what's out there. Hello there on Skype. You're on with Warren Faidley.
+All right, well let's try a couple of calls here. Shall we and see what's out there. Hello there on Skype. You're on with Warren Faidley. Hello on Sk-
 
 [01:22:17] Caller 1 (Stephen):  
 Yes, my name-
 
-[01:22:18] Art Bell:  
+[01:22:20] Art Bell:  
 Okay, something is up and it's not good with your audio. I don't know what's going on, but you're hard to hear. Hello. Going once, going twice, and gone. You'll have to work that out. Frequently, when you start out on Skype, the best thing you can do is go to the Skype Echo Server, and you can talk into it. It will then play that back to you, and you can decide whether you sound good or bad. And if you sound bad, you can fix it before you call. Anyway, let's go to the phone and Lexington, I think Tennessee. Hello.
 
 [01:22:58] Caller 2:  
@@ -629,7 +635,7 @@ I'm glad to get to you. I've been listening to you since the mid-'90s. Isn't it 
 Well, there, yeah. I hear what you're saying. They're in the part of the country that gets hit again and again and again. So, what do you say about that, Warren?
 
 [01:28:15] Warren Faidley:  
-Well, you know that is a good question, and I have talked to people in Moore in Oklahoma City in those areas who have left. They've gone. They're done. Especially Moore being hit what two or three times now. They're gone. They're leaving. They're getting out of there. But the odds of getting hit by a tornado-I mean, we went through some really weird years here. Very, very slim. But then you have to ask yourself-you know-the other question is, why do people live in San Francisco or LA? Which-
+Well, you know that is a good question, and I have talked to people in Moore in Oklahoma City in those areas who have left. They've gone. They're done. Especially Moore being hit what two or three times now. They're gone. They're leaving. They're getting out of there. But the odds of getting hit by a tornado-I mean, we went through some really weird years here. Very, very slim. But then you have to ask yourself-you know-the other question is, why do people live in San Francisco or LA? Which, you know-
 
 [01:28:43] Art Bell:  
 Earthquake.
@@ -731,7 +737,13 @@ Hmm.
 Yeah. Hmm.
 
 [01:38:07] Caller 5 (Adam):  
-Don't know what to say there. Hey, I heard the comment earlier about the lightning protection, and I just wanted to say that we had a company come in and put a system in for us, and it was sort of the booklet really described how it works, and it was pretty interesting. They put up these things called spline ball ionizers. It looks like a dandelion.
+Don't know what to say there. Hey, I heard the comment earlier about the lightning protection, and I just wanted to say that we had a company come in and put a system in for us, and it was sort of the booklet really described how it works, and it was pretty interesting. They put up these things called spline ball ionizers.
+
+[01:38:26] Art Bell:  
+Right.
+
+[01:38:26] Caller 5 (Adam):  
+It looks like a dandelion.
 
 [01:38:28] Art Bell:  
 That's right.
@@ -1084,8 +1096,8 @@ I found it online, just a random place. I think it was an old auctioneer's gavel
 [01:55:27] Art Bell:  
 Yeah, I was going to say, did you go to like a judge store or where you buy a gavel?
 
-[01:55:35] Caller 10 (Tim):  
-eBay, eBay or Amazon, one of the two.
+[01:55:33] Caller 10 (Tim):  
+No, just eBay, eBay or Amazon, one of the two.
 
 [01:55:37] Art Bell:  
 Yeah, these days I guess you can find anything online, right?
@@ -1444,10 +1456,10 @@ Yes.
 And you want to talk about knocking my socks off? I've been hooked to you ever since. Some of the things that he said, and he had no need for profit. No.
 
 [02:17:14] Art Bell:  
-No! No! No! No! No! John was not about profit at all.
+Oh, no! No! No! No! No! John was not about profit at all.
 
 [02:17:18] Caller 16 (Bill):  
-Is he still around?
+Is he still around? I mean-
 
 [02:17:19] Art Bell:  
 He is.
