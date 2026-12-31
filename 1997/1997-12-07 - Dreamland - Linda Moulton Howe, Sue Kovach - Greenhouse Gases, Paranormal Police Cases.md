@@ -914,7 +914,7 @@ That is a remarkable story.
 Wow.
 
 [01:07:23] Art Bell:  
-Ask and you shall receive, sir. I really, really appreciate your coming forward with that. I take it to this day you remain in law enforcement.
+Ask and ye shall receive, sir. I really, really appreciate your coming forward with that. I take it to this day you remain in law enforcement.
 
 [01:07:30] Caller 2:  
 I am in law enforcement, and I can promise you this: I carry a flashlight everywhere I go.
@@ -953,7 +953,7 @@ And I'm going to stay here. I'm going to put my 25 years in. So I doubt very ser
 Well, I heartily appreciate your coming forward and telling the story.
 
 [01:09:23] Caller 2:  
-Anytime.
+Anytime, Art.
 
 [01:09:23] Sue Kovach:  
 How many years do you have now?
@@ -962,7 +962,7 @@ How many years do you have now?
 I have 17 years right now.
 
 [01:09:27] Sue Kovach:  
-I had the case of a guy in Florida had almost 25 years and he lost his job.
+Uh-huh. I had the case of a guy in Florida had almost 25 years and he lost his job.
 
 [01:09:32] Caller 2:  
 Yeah, it can happen. It can happen.
@@ -1292,13 +1292,19 @@ Which is very unique. And we've also other stories.
 Now let me get this straight in my head. You're saying this has been seen with night vision, but not otherwise optically.
 
 [01:29:07] Caller 6:  
-Absolutely right. And the radar has no reasoning why they're not Why we're not seeing anything with our night vision?
+Absolutely right. And the radar has no reasoning why they're not- why we're not seeing anything with our night vision goggles out there.
 
 [01:29:16] Art Bell:  
-Oh, listen, I
+Oh, I- listen, I can-
 
-[01:29:18] Caller 6:  
-Radar sees it, but our night vision doesn't.
+[01:29:18] Sue Kovach:  
+Radar sees it.
+
+[01:29:20] Caller 6:  
+Absolutely.
+
+[01:29:20] Sue Kovach:  
+But the night vision doesn't.
 
 [01:29:21] Art Bell:  
 Oh, that would indicate. God, that's incredible, sir. Can you hold on through the break?

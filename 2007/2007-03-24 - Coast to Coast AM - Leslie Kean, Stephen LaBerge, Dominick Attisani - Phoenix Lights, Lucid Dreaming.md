@@ -220,10 +220,10 @@ On O'Hare, basically, you know, the story was broken by Jon Hilkevitch from the 
 Oh yes.
 
 [00:23:10] Leslie Kean:  
-People know what it's about, so I did a follow-up piece to his piece. Basically, I wanted to put the whole thing in a kind of a bigger context of dealing with aviation safety issues, and also I did an interview with the FAA about it, following up on Hilkevitch's interview. But they told me they you know that it was something you know that they first of all they said it was weather, right? As you know, but then they got more specific with me and said it was something called a hole punch cloud, which is a very specific phenomenon that occurs very rarely, but it does happen where you'll see this clear cut hole in a cloud, you know, like people described that this object caused this hole, and anyway, I was able to interview a bunch of cloud physicists and climatologists, and I find out that it absolutely could not have been a hole punch cloud because it was too warm that day. A hole punch cloud can only occur in below freezing temperatures. I mean, that's a simple answer. So here, the FAA is suggesting that it's something that can't even exist in those kinds of conditions. It pretty much wipes out their argument. They've been able to offer nothing else to explain away this situation. So I was hoping in my story.
+People know what it's about, so I did a follow-up piece to his piece. Basically, I wanted to put the whole thing in a kind of a bigger context of dealing with aviation safety issues, and also I did an interview with the FAA about it, following up on Hilkevitch's interview. But they told me they you know that it was something you know that they first of all they said it was weather, right? As you know, but then they got more specific with me and said it was something called a hole punch cloud, which is a very specific phenomenon that occurs very rarely, but it does happen where you'll see this clear cut hole in a cloud, you know, like people described that this object caused this hole, and anyway, I was able to interview a bunch of cloud physicists and climatologists, and I find out that it absolutely could not have been a hole punch cloud because it was too warm that day. A hole punch cloud can only occur in below freezing temperatures. I mean, that's a simple answer. So here, the FAA is suggesting that it's something that can't even exist in those kinds of conditions. It pretty much wipes out their argument. They've been able to offer nothing else to explain away this situation. So I was hoping in my story to-
 
 [00:24:15] Art Bell:  
-Not to mention, I'm sorry. Not to mention-
+Well, not to mention- I'm sorry. Not to mention-
 
 [00:24:17] Leslie Kean:  
 Yeah, no, I just wanted to keep the attention on the subject. You know,
@@ -1002,7 +1002,13 @@ Well, then that would seem to sort of rule out a world that is not, at least in 
 Well, well, the experiences that we have of the world are samples of it. It's as if, let's suppose that the real reality is a multi-dimensional, infinite number of, you know, a multiverse. But what we experience is one tiny segment of it. In terms of higher dimensions, we're talking about a lower dimensional reduction of it-a great simplification of the world-and that's what our physical reality is. And it's limited, of course, to the historical senses. For example, vision and sense of touch and hearing-they all have an evolutionary history that it meant something to the organisms that we were millennia of millennia ago, and so that's how it has come to have the particular meaning it has. Now, it doesn't mean that there aren't other realities that we can conceive of in some way that's different from sensory. It's more like we can come to understand, right? Understanding is not the same thing as seeing. We can say, "I see what you mean," but we don't mean literally see.
 
 [01:44:14] Art Bell:  
-Okay. In the experiments, yes, Dominick, in the experiments that you've participated in, was there any external influence that helped you in lucid dreaming?
+Okay.
+
+[01:44:14] Stephen LaBerge:  
+So it's metaphoric seeing.
+
+[01:44:15] Art Bell:  
+In the experiments- yes, Dominick, in the experiments that you've participated in, was there any external influence that helped you in lucid dreaming?
 
 [01:44:28] Dominick Attisani:  
 I'm not sure I understand the question, Art.
@@ -1026,10 +1032,22 @@ Right.
 So that's the fundamental technology we've used for many years to encourage people to one practice and two to begin developing dream signs, become aware of this different state.
 
 [01:46:27] Stephen LaBerge:  
-Yeah. Well, we have a new version of the NovaDreamer that we're bringing out in probably a couple of months now. And so, if people are interested, they ought to just go to the website and sign up the mailing list of lucid dreams.
+Yeah. Well, we have a new version of the NovaDreamer that we're bringing out in probably
+
+[01:46:32] Art Bell:  
+Oh?
+
+[01:46:32] Stephen LaBerge:  
+A couple of months now. And so, if people are interested, they ought to just go to the website and sign up the mailing list of lucid dreams.
 
 [01:46:39] Art Bell:  
-Well, I'm interested. How does it work? How does it sense?
+Well, I'm interested.
+
+[01:46:41] Stephen LaBerge:  
+Yeah.
+
+[01:46:41] Art Bell:  
+How does it work? How does it sense?
 
 [01:46:42] Stephen LaBerge:  
 The basic idea, Art, is that remember we're saying how do the key of lucid dreaming is that you're going to remember to do something later on when you're dreaming. Well,
@@ -1173,10 +1191,28 @@ Well, that's why I said be careful about taking us too literally when we critiqu
 Okay, all right, I could come up with a million more questions, but I'm going to turn it to the audience, Joe in Salt Lake City. You're on the air with Dominick. Hi,
 
 [02:04:15] Caller 1 (Joe):  
-Hey, Art. I just want to thank you for everything. You've really enriched my life. I have two questions, real quick. Just wondering, in Dominick's research, if they ever experienced two people entering the dream state, sharing a dream, coming out of it, writing down their you know observations, and then had them coincide. So that they, yeah. And then my second question.
+Hey, Art. I just want to thank you for everything. You've really enriched my life. I have two questions, real quick. Just wondering, in Dominick's research, if they ever experienced two people entering the dream state, sharing a dream, coming out of it, writing down their you know observations, and then had them coincide. So that they-
+
+[02:04:32] Art Bell:  
+Ah.
+
+[02:04:32] Caller 1 (Joe):  
+Yeah.
+
+[02:04:32] Art Bell:  
+Uh-huh.
+
+[02:04:33] Caller 1 (Joe):  
+And then my second question-
 
 [02:04:34] Art Bell:  
-No, wait, wait, wait, wait, wait. That's such a good one. Let's tackle that.
+No, no, wait, wait, wait, wait, wait.
+
+[02:04:35] Caller 1 (Joe):  
+Okay.
+
+[02:04:36] Art Bell:  
+That's such a good one. Let's tackle that.
 
 [02:04:37] Dominick Attisani:  
 So that's a mutual dream. They're very, very common. When we're in fact, when we're at Dream Camp, I like to call it boot camp. We usually have 15 or 20 people in the same room working very hard for 10 days on dreaming and lucid dreaming in particular. And very frequently, we'll have people talking about having a dream of somebody else in the room, and lots of correlations. I can't say that the correlations in the reports are provable that there is a telepathy going on because most descriptions are of you know we were in the same room talking about this and that, which is in fact the conversation topic we were having that afternoon in the lecture. So there's a lot of commonalities that come up, but whether to say that telepathy or not, I can't say that we have proven it in the laboratory. Although we do know that there is something called telepathy, as there is something called remote viewing, so there's no reason why it can't occur. But I think once I say that now, people will run off and say, well, you know, I had a dream of you last night. You were in my dream, and therefore it must have been a telepathic experience. I think that's the jump that we make on every one of our experiences that can be dangerous, or at least can be diluting. Dangerous, perhaps, is an overreach.
@@ -1317,7 +1353,19 @@ Good morning.
 My question is, I have, I frequently remember my dreams, and they're mostly all positive. And in particular, I will dream about, or I will think, or I have my dad on my mind during the day, and the next night or the next morning, I have I wake up and remember a dream that I've had with him, and oftentimes I think of a question that I would like to ask him. He's no longer with us, and I wonder if I practice your technique, can I ask him that question and work that that way?
 
 [02:22:34] Dominick Attisani:  
-Sure, you can. In fact, I highly recommend it. You know, especially when there is pining, longing for a person who's passed on or just no longer around. Somebody oversees parts of a relationship.
+Sure, you can. In fact, I highly recommend it. You know, especially when there is pining, longing for a person who's passed on or just no longer around. Somebody overseas.
+
+[02:22:48] Caller 4 (Peggy):  
+Uh-huh.
+
+[02:22:49] Dominick Attisani:  
+Parts of a relationship-
+
+[02:22:49] Art Bell:  
+But-
+
+[02:22:50] Dominick Attisani:  
+Yeah.
 
 [02:22:50] Art Bell:  
 But Dominick, you take no position on whether it's actually her father answering or her mind providing the answer, right?
@@ -1395,10 +1443,13 @@ What I was going to get at was not that it's a nicotinic supplement. I was going
 Okay, let me just interrupt you, Dominick, and ask the caller. Caller, how did you do with it as time went on? Because I kind of bailed out fairly quickly as this intense dreaming began. It actually bothered me. I didn't like it.
 
 [02:27:21] Caller 5 (Charles):  
-Yeah. Okay. After I actually quit smoking, the dreams went away. But until I quit, they continued. So while I was smoking, while taking the medication, I kept having them. But after I quit, the dreams went away.
+Yeah. Okay. After I actually quit smoking, the dreams went away. But until I quit, they continued. So while I was smoking, while taking the medication, I kept having them. But after I quit, the dreams went away. And-
 
 [02:27:39] Art Bell:  
 Fascinating.
+
+[02:27:40] Dominick Attisani:  
+Yeah.
 
 [02:27:40] Caller 5 (Charles):  
 Yeah.
@@ -1407,7 +1458,13 @@ Yeah.
 Did you have you now discontinued the medication?
 
 [02:27:44] Caller 5 (Charles):  
-No, I'm still taking it. No dreams at all.
+No, I'm still taking it.
+
+[02:27:46] Art Bell:  
+Okay.
+
+[02:27:46] Caller 5 (Charles):  
+No dreams at all.
 
 [02:27:47] Art Bell:  
 Okay, well, very good. All right, you might want to look into this. Chantix, Dominick, he's absolutely right. I experienced the same thing. My God, the dreaming was heavy.

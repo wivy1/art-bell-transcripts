@@ -170,7 +170,13 @@ Yeah, and of course you know you get all the character assassination stuff that 
 Well, you actually were.
 
 [00:14:47] Roger Leir:  
-Yeah, it was true for the moment, but certainly not forever.
+Yeah, it was true for the moment.
+
+[00:14:51] Art Bell:  
+Yeah.
+
+[00:14:52] Roger Leir:  
+But certainly not forever.
 
 [00:14:53] Art Bell:  
 Right.
@@ -335,7 +341,7 @@ Yeah, how did the slug get mummified to the state in which it was found? Now we 
 New Zealand
 
 [00:27:33] Roger Leir:  
-And a 94% match to a sea slug. How did either one of those get into Gary?
+And a 94% match to a sea slug. How did either one of those get into Gary's-
 
 [00:27:39] Art Bell:  
 Well, maybe whoever it was who had been conducting the abductions had a sense of humor, and you mentioned that it had recognized apparently the towel with the aluminum foil for the footprints. So maybe it just said to its little alien self, "Hey, let's have some fun. Let's drop one of these New Zealand slug claws."
@@ -578,16 +584,34 @@ And here is Richard C. Hoagland. Yay, Richard!
 You know, we've got to stop meeting like this.
 
 [00:46:31] Art Bell:  
-Yeah, it's been running for years and years. How you doing, buddy?
+Yeah.
+
+[00:46:32] Richard C. Hoagland:  
+People are beginning to talk.
+
+[00:46:32] Art Bell:  
+It's been running for years and years. How you doing, buddy?
 
 [00:46:35] Richard C. Hoagland:  
-I'm doing great. And you?
+I'm doing great.
+
+[00:46:37] Art Bell:  
+Good.
+
+[00:46:37] Richard C. Hoagland:  
+And you?
 
 [00:46:37] Art Bell:  
 I'm just fine.
 
 [00:46:38] Richard C. Hoagland:  
-There's a lilt in your voice that I have not heard in quite a while. You're like the old Dalmatian and the damn fire engine.
+There's a lilt in your voice that I have not heard in quite a while.
+
+[00:46:42] Art Bell:  
+Mm?
+
+[00:46:43] Richard C. Hoagland:  
+You're like the old Dalmatian and the damn fire engine.
 
 [00:46:46] Art Bell:  
 I wonder if my cheeks have a little rosy tint to them. Anyway, look, you've got something pretty big, in my opinion.
@@ -2162,7 +2186,7 @@ It's real simple.
 Either man and the-
 
 [01:54:35] Michael Heiser:  
-No, there's a prior creation in Genesis 1:1. I can justify that grammatically. After which there was a recreation in literal 24-hour days. I think I don't. I'm amazed that the people, especially grammarians, people who do Hebrew, just haven't seen.
+No, there's a prior creation in Genesis 1:1. I can justify that grammatically. After which there was a recreation in literal 24-hour days. I think I don't. I'm amazed that the people, especially grammarians, people who do Hebrew, just haven't seen some of these things.
 
 [01:54:50] Art Bell:  
 Boy, talk about having your cake and eating it too.
@@ -2171,7 +2195,7 @@ Boy, talk about having your cake and eating it too.
 No, it.
 
 [01:54:54] Art Bell:  
-Ah, yeah, yeah. In other words, we were here with the dinosaurs, Mike. We were here with the dinosaurs. Created, boom, just down there like that.
+Ay-yi-yi. In other words, we were here with the dinosaurs, Mike. We were here with the dinosaurs. Created, boom, just down there like that.
 
 [01:55:01] Michael Heiser:  
 No.
@@ -3121,7 +3145,13 @@ Yeah, I bet I have it somewhere.
 If you could quickly find it, because that would tell Art a lot about how the straws are blowing in the wind.
 
 [02:44:28] Michael Heiser:  
-Well, I'd like to invite Art to the next one, AOD 2004. I know Art doesn't. You might. You don't do too many things, but you're welcome.
+Well, I'd like to invite Art to the next one, AOD 2004. I know Art doesn't-
+
+[02:44:33] Art Bell:  
+You might not-
+
+[02:44:34] Michael Heiser:  
+I know you don't do too many things, but you're welcome.
 
 [02:44:35] Art Bell:  
 I don't. But you might. You might not want to have me there because I, I really do have certain beliefs that.

@@ -587,7 +587,7 @@ It's a component of a jet fuel called JP-8. It is also one of the most tightly c
 Okay, JP-8. I don't know about eight, but that's jet fuel, right?
 
 [00:57:35] William Thomas:  
-That's right. Now, in 1991, military commercial aircraft changed over from JP-4, which is essentially a kerosene,
+That's right. Now, in 1991, military and commercial aircraft changed over from JP-4, which is essentially a kerosene,
 
 [00:57:45] Art Bell:  
 Right.
@@ -1208,10 +1208,16 @@ Ms. O'Leary, yes.
 And human radiation and scientific experiments, Cold War era human subject experimentation.
 
 [01:48:15] Art Bell:  
-All right. Look, I don't doubt any of that. But we are talking now about a specific current program, specifically spraying by jet planes with God knows what, with what ostensibly appear to be contrails. Now,
+All right. Look, I don't doubt any of that. But we are talking now about a specific current program, specifically spraying by jet planes with God knows what, with what ostensibly appear to be contrails. Now-
+
+[01:48:34] Caller 4:  
+Right.
+
+[01:48:35] Art Bell:  
+Now-
 
 [01:48:35] Caller 4:  
-Now that's what he talking about. A while ago, far as going over some of the things that had been done already, far as spraying over all the different cities across the country.
+And that's what you- he was talking about a while ago, far as going over some of the things that had been done already, far as spraying over all the different cities across the country.
 
 [01:48:45] Art Bell:  
 Yeah,
@@ -1379,7 +1385,7 @@ The weak.
 All right, first-time caller line. You're on the air with William Thomas.
 
 [02:03:30] Caller 7:  
-Yeah. These contrails. I live in Utah and Logan.
+Yeah. These contrails. I live in Utah up in Logan.
 
 [02:03:33] Art Bell:  
 Yes, sir.

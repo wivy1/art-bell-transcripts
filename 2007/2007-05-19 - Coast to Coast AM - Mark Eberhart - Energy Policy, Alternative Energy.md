@@ -246,7 +246,7 @@ I had a couple of comments. I believe it was either I don't remember whether it 
 Well, I'm Art, first of all.
 
 [00:22:13] Caller 7 (John):  
-Oh, excuse me. You or George.
+Oh, excuse me. Either you or George.
 
 [00:22:15] Art Bell:  
 Right.
@@ -779,10 +779,10 @@ And you're wondering why?
 Yeah, and you're obviously not going to have the answer.
 
 [00:45:12] Mark Eberhart:  
-Well, but you do realize that they can build things that, for instance, computers that come up to military specifications, they are much more reliable, but by the same token, they're much more expensive. And so you know, it's playing the game. I mean, how much do you want to pay for your computer, and you want it to last long enough that it that the next generation of computers going to get there. But I agree with you. There's a lot of design that could make things much, much easier. We could.
+Well, but you do realize that they can build things that, for instance, computers that come up to military specifications, they are much more reliable, but by the same token, they're much more expensive. And so you know, it's playing the game. I mean, how much do you want to pay for your computer, and you want it to last long enough that it that the next generation of computers going to get there. But I agree with you. There's a lot of design that could make things much, much easier. We could-
 
 [00:45:44] Art Bell:  
-I want it. I want it to last long enough so that I look at it one day and say this sucker is too slow. It's out. I want a new one.
+I want it to last long enough so that I look at it one day and say this sucker is too slow. It's out. I want a new one.
 
 [00:45:54] Mark Eberhart:  
 Uh huh.
@@ -1100,7 +1100,7 @@ All right, all right, hold it right there. We're at the top of the hour. We'll b
 All right, Dr. Eberhart, welcome back. Our president, not long ago, was talking about converting all our internal combustion engines to hydrogen to move to a hydrogen economy. What has happened with that? Is the idea good, bad, or is it what is it?
 
 [01:19:57] Mark Eberhart:  
-Well, it's interesting because if you look at his proposal, he gave that in the State of the Union address. The idea is, of course, when you burn hydrogen, you don't get greenhouse gases; you just get water vapor, which is very nice. The problem is, you hydrogen doesn't exist in its unburned form; its burned form is water. So, what you have to do is isolate the hydrogen, and the question is, where does the energy come from to do that? The hydrogen, and if you look at his proposal, well, that was going to come from burning fossil fuels. So, we're going to burn fossil fuels to make hydrogen, to burn hydrogen to get water. Not a way to get energy independent, certainly, and probably not even a way to save energy. So, hydrogen has some promise, but it's something that the technological hurdles there are big ones. That wouldn't be where I would be putting my immediate money. My that's not where I would be doing immediately to become energy independent.
+Well, it's interesting because if you look at his proposal, he gave that in the State of the Union address. The idea is, of course, when you burn hydrogen, you don't get greenhouse gases; you just get water vapor, which is very nice. The problem is, you hydrogen doesn't exist in its unburned form; its burned form is water. So, what you have to do is isolate the hydrogen, and the question is, where does the energy come from to do that? The hydrogen, and if you look at his proposal, well, that was going to come from burning fossil fuels. So, we're going to burn fossil fuels to make hydrogen, to burn hydrogen to get water. Not a way to get energy independent, certainly, and probably not even a way to save energy. So, hydrogen has some promise, but it's something that the technological hurdles there are big ones. That wouldn't be where I would be putting my immediate money. That's not where I would be doing immediately to become energy independent.
 
 [01:21:00] Art Bell:  
 You would be going to nuclear energy.
@@ -1580,10 +1580,16 @@ Good, Dr. Eberhart. I have some information that would probably be helpful. I ha
 And how many miles per gallon was he getting?
 
 [02:10:58] Caller 26 (Dennis):  
-He was getting around 74 to 78 miles to the gallon on his car, and then Mr. Wagner, which was a developer, he was getting approximately 103 miles to the gallon on his small pickup truck. It was like a Ford,
+He was getting around 74 to 78 miles to the gallon on his car, and then Mr. Wagner, which was a developer, he was getting approximately 103 miles to the gallon on his small pickup truck. It was like a Ford one-
 
 [02:11:21] Art Bell:  
-Something or another. It doesn't matter, right? We've heard a million of these stories, Doctor Eberhart. I told you we would hear them tonight, and there you have it. Shell Oil bought it up, he says.
+Something or another. It doesn't matter. All right, we've heard a million of these stories, Doctor Eberhart. I told you we would hear them tonight, and there you have it.
+
+[02:11:28] Mark Eberhart:  
+Uh-huh.
+
+[02:11:28] Art Bell:  
+Shell Oil bought it up, he says.
 
 [02:11:31] Mark Eberhart:  
 Yeah, I can't comment. I don't know for sure. Of course, I've seen, and I've actually been involved in litigation on a number of these things where people you can get stuff now. You can order stuff that's supposed to increase your mileage dramatically.
@@ -1688,7 +1694,7 @@ Absolutely.
 All right, Dick in Bailey, Colorado. You're on with Dr. Eberhart.
 
 [02:19:03] Caller 29 (Dick):  
-Yes, this is Dick in Bailey, in the mountains of Colorado, not east of them or west of them. Anyway, I think you ought to have a new line there. Anyway, my statement has to do. Hello, Doc. I'm really glad to join the air. Maybe you could enlighten me as to why there we aren't using parabolic dish to reflect the sun's light to a focus point where we could heat water to steam and be able to use that for however we harness it.
+Yes, this is Dick in Bailey, in the mountains of Colorado, not east of them or west of them. Anyway, I think you ought to have a new line there. Anyway, my statement has to do- Hello, Doc. I'm really glad that you're on the air. Maybe you could enlighten me as to why there we aren't using parabolic dish to reflect the sun's light to a focus point where we could heat water to steam and be able to use that for however we harness it.
 
 [02:19:51] Mark Eberhart:  
 Yeah.

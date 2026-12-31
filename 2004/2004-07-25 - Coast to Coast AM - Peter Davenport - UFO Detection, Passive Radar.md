@@ -1439,7 +1439,7 @@ Yeah.
 That's what they're-
 
 [02:40:16] Peter Davenport:  
-There are rumors that the I believe we lost an F-117, a stealth fighter, in Bosnia several years ago during the Clinton administration, and it is rumored that it had been detected by the Bosnians using a passive radar system.
+There are rumors that the I believe we lost an F-117B, a stealth fighter, in Bosnia several years ago during the Clinton administration, and it is rumored that it had been detected by the Bosnians using a passive radar system.
 
 [02:40:37] Art Bell:  
 Oh,

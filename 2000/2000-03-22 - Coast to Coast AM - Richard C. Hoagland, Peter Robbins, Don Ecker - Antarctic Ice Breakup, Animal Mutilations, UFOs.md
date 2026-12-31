@@ -67,17 +67,20 @@ Yeah, that's the same storm that was clobbering us for the last couple of days.
 [00:03:54] Art Bell:  
 Yeah, that's right. Baseball-sized hail. Now, I don't know a lot, but doesn't wouldn't a piece of hail that big have attained terminal velocity in its fall?
 
-[00:04:08] Richard C. Hoagland:  
-It depends on the thrust up thrust of the convection currents in the thunderstorms. The more violent the winds, meaning the more energy there is to be dissipated through convection, up and down, the longer you can hold up a piece of ice so it goes up and down and up and down and it grows like an onion. It puts shell after shell after shell of ice until it gets too heavy.
+[00:04:06] Richard C. Hoagland:  
+It depends on the thrust, upthrust of the convection currents in the thunderstorms.
+
+[00:04:12] Art Bell:  
+Mm-hmm.
+
+[00:04:12] Richard C. Hoagland:  
+The more violent the winds, meaning the more energy there is to be dissipated through convection, up and down, the longer you can hold up a piece of ice so it goes up and down and up and down and it grows like an onion. It puts shell after shell after shell of ice until it gets too heavy.
 
 [00:04:29] Art Bell:  
 And then, like Wile E. Coyote…
 
 [00:04:30] Richard C. Hoagland:  
-It will fall.
-
-[00:04:31] Richard C. Hoagland:  
-But the baseball size-I mean, remember a few months ago, maybe it was weeks ago-the reports from Spain and Italy of the huge chunks of ice falling from clear skies.
+It will fall. But the baseball size-I mean, remember a few months ago, maybe it was weeks ago-the reports from Spain and Italy of the huge chunks of ice falling from clear skies.
 
 [00:04:40] Art Bell:  
 The reports continue, by the way.
@@ -137,7 +140,7 @@ This is pretty creepy. This is pretty interesting. I've been following the cattl
 Right.
 
 [00:06:44] Richard C. Hoagland:  
-And when I first met Linda, I mean, no one knows this. Me, she may not even remember this. But Linda Howe and I met around the situation of cattle mutilations. I went to visit her in Denver when she lived there, and I spent about a week, you know, going over a whole range of things from the Cydonia research to the areas that she was highly intrigued with, which involved the cattle mutilations. And I actually wrote a white paper for Linda, an analysis of what we knew of the cattle mutilations at that time. And one of the things that I identified and laid out long before I realized how important it was going to become to our work, descending from Cydonia-
+And when I first met Linda, I mean, no one knows this. She may not even remember this. But Linda Howe and I met around the situation of cattle mutilations. I went to visit her in Denver when she lived there, and I spent about a week, you know, going over a whole range of things from the Cydonia research to the areas that she was highly intrigued with, which involved the cattle mutilations. And I actually wrote a white paper for Linda, an analysis of what we knew of the cattle mutilations at that time. And one of the things that I identified and laid out long before I realized how important it was going to become to our work, descending from Cydonia-
 
 [00:07:22] Art Bell:  
 Yes.
@@ -167,19 +170,37 @@ Exactly.
 Of some kind, yeah.
 
 [00:08:20] Richard C. Hoagland:  
-My theory is, and it's been consistent ever since I laid this white paper on Linda, is that no, this is heavily symbolic. It's heavily ritual. It's a message. It has no practical use whatsoever, but it's meant to communicate fear and horror and loathing in the parts that are taken and in the meta-message for the human condition, and that whoever is behind it, whether it's terrestrial or non-terrestrial, is trying to send a message.
+My theory is, and it's been consistent ever since I laid this white paper on Linda, is that no, this is heavily symbolic. It's heavily ritual. It's a message. It has no practical use whatsoever, but it's meant to communicate fear and horror and loathing in the parts that are taken and in the meta-message for the human condition, and that whoever is behind it, whether it's terrestrial or non-terrestrial, is trying to send a message. Now-
 
-[00:08:48] Art Bell:  
-Now. Well, let's think now. What would the message be from being mutilated?
+[00:08:49] Art Bell:  
+Well, let's think now. What would the message be from a mutilated cow?
 
 [00:08:53] Richard C. Hoagland:  
-Well, look at the parts that are taken. There are. See, this gets into the sexual organs. It gets into the series of the origins of mankind. It well how well it gets into the theme the end theme of Mission to Mars the other night because if you go back to many traditions you find that cows and cow goddesses mother goddesses particularly in the Egyptian tradition in the Sumerian tradition and even in the Indian tradition figure prominently in the origin of the human species. So if you look at this from an anthropological or mythological perspective, you can say that whoever's behind this is trying to tell us via the vehicle of the cow, which is the metonym for the human species. You know the eyes are removed, the tongues removed, the ears removed, the sexual organs, all the major parts that make a human being function-to communicate, to be able to think, to speak, to reproduce-are taken away. It's almost as if the message is: you are down on the farm, you're stuck on the farm, and you're going to stay on the farm forever.
+Well, look at the parts that are taken. There are- See, this gets into the-
+
+[00:08:56] Art Bell:  
+Sexual organs.
+
+[00:08:58] Richard C. Hoagland:  
+It gets into the series of the origins of mankind.
+
+[00:09:01] Art Bell:  
+It- Well, uh-
+
+[00:09:01] Richard C. Hoagland:  
+This gets-
+
+[00:09:02] Art Bell:  
+How?
+
+[00:09:03] Richard C. Hoagland:  
+Well, it gets into the theme, the end theme of Mission to Mars the other night because if you go back to many traditions you find that cows and cow goddesses mother goddesses particularly in the Egyptian tradition in the Sumerian tradition and even in the Indian tradition figure prominently in the origin of the human species. So if you look at this from an anthropological or mythological perspective, you can say that whoever's behind this is trying to tell us via the vehicle of the cow, which is the metonym for the human species. You know the eyes are removed, the tongues removed, the ears removed, the sexual organs, all the major parts that make a human being function-to communicate, to be able to think, to speak, to reproduce-are taken away. It's almost as if the message is: you are down on the farm, you're stuck on the farm, and you're going to stay on the farm forever.
 
 [00:10:01] Art Bell:  
 What in your way of thinking, Richard, could cause them for a judge to put a gag order on something like this?
 
 [00:10:08] Richard C. Hoagland:  
-Because somebody's wise up to what the message is. Finally, after almost 20 years, and this is the most interesting new wrinkle because this has been going on, and you know, FBI agents have been called in, and sheriffs have tried to get investigations, and medical people, and Linda has been all over this. You know, written a couple of books on it.
+Because somebody's wised up to what the message is. Finally, after almost 20 years, and this is the most interesting new wrinkle because this has been going on, and you know, FBI agents have been called in, and sheriffs have tried to get investigations, and medical people, and Linda has been all over this. You know, written a couple of books on it.
 
 [00:10:24] Art Bell:  
 I know, years and years.
@@ -200,7 +221,13 @@ I mean, there's got to be a justification for it.
 I would imagine public safety. You know, general public welfare, which means it's a big story. It's a big thing they're trying to cover up. So I hope Linda is there, and I hope she's safe and I hope we can track her down and you have her on tomorrow night.
 
 [00:11:18] Art Bell:  
-No, no, I don't. No, the minute that listen, I'm telling you what happened. I sent her this story. I got it very early about Oregon, and she called me back and she said, "Art, there's a gag order." I talked to the gentleman up there named Lewis who is investigating all of this, and he said he can't talk about it. And then all of a sudden-
+No, no, I don't.
+
+[00:11:19] Richard C. Hoagland:  
+Oh.
+
+[00:11:19] Art Bell:  
+The minute that- Listen, I'm telling you what happened. I sent her this story. I got it very early about Oregon, and she called me back and she said, "Art, there's a gag order." I talked to the gentleman up there named Lewis who is investigating all of this, and he said he can't talk about it. And then all of a sudden-
 
 [00:11:41] Richard C. Hoagland:  
 Kimball... right?
@@ -566,8 +593,18 @@ And I listened to his commentary on a BBC broadcast this afternoon. That unfortu
 Curious.
 
 [00:26:40] Richard C. Hoagland:  
-Against JPL that doesn't want to go anywhere near Mars because it claims it will lose all its unmanned robots and its funding. That's at least what the story is out in front. And the accusations are flying back and forth. And Goldin, Dan Goldin, the head of NASA, was in front of a Senate committee, a subcommittee this afternoon, headed by the chairman, Senator Bill Frist from Tennessee, and what you need to know, and everybody in the country needs to know, who's listening to us, is that the Art Bell audience has struck again. Because who do you think one of the prominent members of the subcommittee was asking Dan Goldin key critical questions for one of the very first times I can remember? Who? Senator John McCain. Oh, that's neat.
+Against JPL that doesn't want to go anywhere near Mars because it claims it will lose all its unmanned robots and its funding. That's at least what the story is out in front. And the accusations are flying back and forth. And Goldin, Dan Goldin, the head of NASA, was in front of a Senate committee, a subcommittee this afternoon, headed by the chairman, Senator Bill Frist from Tennessee, and what you need to know, and everybody in the country needs to know, who's listening to us, is that the Art Bell audience has struck again. Because who do you think one of the prominent members of the subcommittee was asking Dan Goldin key critical questions for one of the very first times I can remember?
 
+[00:27:18] Art Bell:  
+Who?
+
+[00:27:19] Richard C. Hoagland:  
+Senator John McCain.
+
+[00:27:21] Art Bell:  
+Oh, that's neat.
+
+[00:27:22] Richard C. Hoagland:  
 Now, John McCain. I have some quotes from him right here. John McCain has just gotten back from Bora Bora. He just lost his primary bid for president. He's got this huge national constituency. George W. is courting him madly. He's throwing accusations at Al Gore, and suddenly, in the midst of coming back and being courted and all the big Republican stuff, you know, is he going to endorse? Is he not going to endorse? He takes time out today, Art, to sit in on the hearings on NASA, called by a Republican from Tennessee, and said the following things, which are really critical because folks out there in Radio Land, you are having an effect. Listen to this. Senator John McCain said that in reports examining the 1999 problems of NASA, quote, the extent of mismanagement is very startling. Over the past year, I have continually been amazed by the reports coming out of NASA about mission failures and program delays. And I tell you, boys and girls, that without your faxes and emails and letters and phone calls to NASA and to McCain's office, I don't think the senator would have been there, and I don't think he would have expressed an interest in this going back.
 
 [00:28:31] Art Bell:  

@@ -260,7 +260,10 @@ Well, it's my pleasure to be here tonight.
 It's amazing to have you here tonight. Now, I've interviewed, oh my gosh, every manner of doctor and scientist and theoretical physicist and physicists and you name it. I've interviewed them over the years, I generally somewhere in the interview, doctor, I get to the point where I ask them if they believe in a creator. It's a difficult question for them; they don't like it, and they usually politely either sidestep it or give me a no, just a flat no, depending on their degree of honesty. Frankly, most scientists, most doctors, do not believe in God.
 
 [00:43:10] Bernard Haisch:  
-You're absolutely right.
+Well, you're absolutely right.
+
+[00:43:10] Art Bell:  
+And so-
 
 [00:43:11] Bernard Haisch:  
 You're right.
@@ -365,7 +368,7 @@ Well, I think consciousness is something that we have inherited from and share w
 In other words, God.
 
 [01:00:35] Bernard Haisch:  
-I would say God. Yes, the intelligence, the supreme intelligence, transcendent intelligence. Call it God. It's talking. We're talking about.
+I would say God. Yes, the intelligence, the supreme intelligence, transcendent intelligence. Call it God. It's talking- We're talking about the same thing.
 
 [01:00:43] Art Bell:  
 All right, all right, doctor. Hold it right there. We're at a break point. We'll be right back. I'm Art Bell.
@@ -527,13 +530,16 @@ Well, the multiverse theory is of course the alternative theory to the one that 
 Gee, doctor, you've put yourself in a unique position. You're going to have everybody angry at you.
 
 [01:31:54] Bernard Haisch:  
-Well, I hope I have people curious about what I say because I would like I would like.
+Well, I hope I have people curious about what I say because I would like, um, I would like to sell my book.
 
 [01:31:58] Art Bell:  
 Oh, of course!
 
-[01:31:59] Art Bell:  
-But no, no, no, no. It's fascinating, and I'm with you. I'm just saying that the scientific community is probably going to be banging on your head, and the religious community is probably going to be trying to sock you in the stomach.
+[01:31:59] Bernard Haisch:  
+But, uh, I-
+
+[01:32:01] Art Bell:  
+No, no, no, no. It's fascinating, and I'm with you. I'm just saying that the scientific community is probably going to be banging on your head, and the religious community is probably going to be trying to sock you in the stomach.
 
 [01:32:12] Bernard Haisch:  
 Well, that's quite possible, and I would suggest that both sides go to my website, the Calphysics or the website, `thegodtheory.com`, and see some of my questions and answers, and some of my perspective on why I've written this book. Because I wrote it because I think that ideas like this could put the planet on a better trajectory. If we could put behind us some of the outdated ideas of religion, some of the aspects of religion that are causing more problems than they're benefiting mankind, we would be in much better shape. And on the other hand, I don't think that a kind of materialistic philosophy that says, "Look, there there is no purpose behind the universe. There's no purpose behind our lives. It's all just an accident. It's all just statistics. Move on and don't worry about there being any God or any purpose for your life." That's not a good philosophy for a civilization to have. In fact, I think that's ultimately a deadly philosophy for a civilization to have.

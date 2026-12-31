@@ -29,7 +29,7 @@ I'm in Indianapolis.
 Indianapolis, okay. Good to have you.
 
 [00:25:06] Caller 1:  
-I just wanted to comment on the lady with the grenade on the plane. The news reports I've heard today have said that she didn't inadvertently pick the bag up; that she actually stole it. She saw a sweater or a jacket in the bag that she liked, so she took it. And on the plane, she went to get it out of the bag and didn't realize that with the grenade rolled out.
+I just wanted to comment on the lady with the grenade on the plane. The news reports I've heard today have said that she didn't inadvertently pick the bag up; that she actually stole it. She saw a sweater or a jacket in the bag that she liked, so she took it. And on the plane, she went to get it out of the bag and didn't realize it, but the grenade rolled out.
 
 [00:25:25] Art Bell:  
 Well, however it happened, as I said, I've. I picture myself, you know, sitting in a plane, and a little nervous anyway. Most people, I- don't you think most people are a little nervous?
@@ -272,10 +272,10 @@ Your heart stopped.
 Yes.
 
 [00:32:11] Art Bell:  
-Now, I could for how long?
+Now, I could- for how long?
 
 [00:32:14] Caller 3 (Diana):  
-I was dead for minutes.
+I was dead for 47 minutes.
 
 [00:32:15] Art Bell:  
 47 minutes.
@@ -590,10 +590,22 @@ Okay.
 Oh, that's great.
 
 [00:41:04] Art Bell:  
-Don't tell me any more than that. All right. All right. So it's a really good game. I mean, this I understand was to determine if New Orleans was going to make it into the wild card into a wild card slot. Right. Yeah. Okay. Well, don't tell me about it.
+Don't tell me any more than that. All right. All right. So it's a really good game. I mean, this I understand was to determine if New Orleans was going to make it into the wild card into a wild card slot.
+
+[00:41:16] Caller 6 (Adam):  
+Right.
+
+[00:41:16] Art Bell:  
+Yeah. Okay. Well,
+
+[00:41:17] Caller 6 (Adam):  
+Right.
+
+[00:41:18] Art Bell:  
+don't tell me about it.
 
 [00:41:18] Caller 6 (Adam):  
-Okay, we'll do.
+Okay, will do.
 
 [00:41:19] Art Bell:  
 But on the other hand, feel free to call me about it after today.
@@ -647,7 +659,13 @@ Well, I think getting in is quite easy. The problem is getting out. This all sta
 All right. Well, then explain to me what it was like walking in when you walked into that crop circle. What was strange? Did you feel strange? Do you mean things that you noticed that were strange? What?
 
 [00:52:02] Eltjo Haselhoff:  
-Well, I'm very much like we say down to the bare metal. I mean, I'm not psychic. I'm not sensitive or anything. Many people around me tell me they feel strange. They feel sick. They feel well. They feel whatever. I have had those experiences in a very limited fashion. But what I refer to actually is that when you get there and there's this huge circle in a field of wheat, it's just a strange thing to see. Anyway, you're entering that place, and it's when it's strange. And in this particular case, this very first circle in 1988. Of course, the first thing you do is try to flatten the crop somewhere in the where it's still standing upright to see what happens. You know, I mean, how would you do this? So you just take a small piece and you try to push it down, and then you find that there actually some sort of recoil. I mean, if you try to push these plants over, they tend to jump upward anyway. Right. They don't lie flat.
+Well, I'm very much like we say down to the bare metal. I mean, I'm not psychic. I'm not sensitive or anything. Many people around me tell me they feel strange. They feel sick. They feel well. They feel whatever. I have had those experiences in a very limited fashion. But what I refer to actually is that when you get there and there's this huge circle in a field of wheat, it's just a strange thing to see. Anyway, you're entering that place, and it's when it's strange. And in this particular case, this very first circle in 1988. Of course, the first thing you do is try to flatten the crop somewhere in the where it's still standing upright to see what happens. You know, I mean, how would you do this? So you just take a small piece and you try to push it down, and then you find that there actually some sort of recoil. I mean, if you try to push these plants over, they tend to jump upward anyway.
+
+[00:53:00] Art Bell:  
+Right.
+
+[00:53:00] Eltjo Haselhoff:  
+They don't lie flat.
 
 [00:53:01] Art Bell:  
 Come right back at you. They come right back to you.
@@ -1019,10 +1037,7 @@ Well, I did it in a more structured way than I'm doing it tonight, I think, beca
 Professor, that would be like an electromechanical scalpel.
 
 [01:45:50] Eltjo Haselhoff:  
-Something like that. It is so strange, and you don't need to be a rocket scientist to conclude that nobody has been walking around in that formation because try stepping on carrots, try walking on carrot leaves. You can't do that without leaving imprints. And nevertheless, the entire floor was covered with carrot leaves, but they were all intact. There was not a single trace of mechanical damage. Nobody has been walking in that field.
-
-[01:46:17] Art Bell:  
-Very clearly.
+Something like that. It is so strange, and you don't need to be a rocket scientist to conclude that nobody has been walking around in that formation because try stepping on carrots, try walking on carrot leaves. You can't do that without leaving imprints. And nevertheless, the entire floor was covered with carrot leaves, but they were all intact. There was not a single trace of mechanical damage. Nobody has been walking in that field. Very clearly.
 
 [01:46:18] Art Bell:  
 What about residual effects measured? Radiation? I've heard of electrostatic charges being measured in these fields. What do you know about that?
@@ -1037,10 +1052,7 @@ All right, professor.
 So-
 
 [01:47:12] Art Bell:  
-Hold on. We're at the bottom of the hour once again, so we'll take a quick break.
-
-[01:47:15] Art Bell:  
-In this case, it was many, many times normal background.
+Hold on. We're at the bottom of the hour once again, so we'll take a quick break. In this case, it was many, many times normal background.
 
 [01:47:21] Art Bell:  
 From the high desert, this is Coast to Coast AM.
@@ -1202,7 +1214,13 @@ Yes, that is correct. Actually, obviously, the ones in crops are much more repor
 Yeah, or a pilot.
 
 [02:08:38] Eltjo Haselhoff:  
-Or a pilot. If there's a formation in snow, like we've had several in snow and ice, and in Canada there have been several snow and ice formations. They may not last very long because you know just when the snow melts, they're gone. We're having many formations in grass, for example, in the Netherlands. Except that a circle in grass will last about one or two days, and then the grass is very strong. It will just lift itself up, and you can't see it anymore. And it's more difficult to see as well. Or the cows will eat it. Formations in sand probably only last a few minutes because it's a little bit of wind will just blow them away. Right. Except the ones in cereal crops will last for weeks or even months.
+Or a pilot. If there's a formation in snow, like we've had several in snow and ice, and in Canada there have been several snow and ice formations. They may not last very long because you know just when the snow melts, they're gone. We're having many formations in grass, for example, in the Netherlands. Except that a circle in grass will last about one or two days, and then the grass is very strong. It will just lift itself up, and you can't see it anymore. And it's more difficult to see as well. Or the cows will eat it. Formations in sand probably only last a few minutes because it's a little bit of wind will just blow them away.
+
+[02:09:14] Art Bell:  
+Right.
+
+[02:09:15] Eltjo Haselhoff:  
+Except the ones in cereal crops will last for weeks or even months.
 
 [02:09:19] Art Bell:  
 All right, Professor, we are at the top of an hour, and I've got to ask you whether you want to stick around and answer a few questions from the audience.
@@ -1241,7 +1259,13 @@ Okay. All right. Very good. All right. Well, then here come a few questions. Let
 Yes, sir. Florida.
 
 [02:14:50] Art Bell:  
-Florida. Okay. Go ahead.
+Florida. Okay.
+
+[02:14:51] Caller 7:  
+Yes, sir.
+
+[02:14:52] Art Bell:  
+Go ahead.
 
 [02:14:52] Caller 7:  
 Good evening, Mr. Bell. Good evening. Actually, good morning, Professor. I've got a kind of remark. Maybe you can, if I can get your ideas on it, and I believe Einstein touched something about the subject-the striking similarities between quantum physics and Buddhism-and I will get off the line. Thank you so much.
@@ -1409,13 +1433,19 @@ An observation to your guest. I've noticed that I just turned into the program l
 Oh.
 
 [02:28:52] Caller 10 (Bart):  
-A 3D camera takes two pictures at the same time, oh, and one picture is just slightly to the left of the other picture.
+A 3D camera takes two pictures at the same time,
+
+[02:28:55] Art Bell:  
+Oh!
+
+[02:28:55] Caller 10 (Bart):  
+and one picture is just slightly to the left of the other picture.
 
 [02:28:58] Art Bell:  
-Yeah, that's right.
+Yeah, that's right. Yes.
 
-[02:28:58] Caller 10 (Bart):  
-Yes, that might account for what you're seeing. And if I, for the sake of argument, want to give you misleading information, I'll give you a picture taken on 3D, and I'll give you the left one and the right one, and say that's inside the circle, and then take a normal picture with another camera outside.
+[02:28:59] Caller 10 (Bart):  
+That might account for what you're seeing. And if I, for the sake of argument, want to give you misleading information, I'll give you a picture taken on 3D, and I'll give you the left one and the right one, and say that's inside the circle, and then take a normal picture with another camera outside.
 
 [02:29:14] Art Bell:  
 Oh, but listen, I'm going to take your idea and run with a little bit. What an interesting thought, Professor. What if somebody were to, after what you've told me about this photograph you have, to go into a crop circle with a three-dimensional camera? I wonder then if the result might be the crop circle looking normal while the adjacent field would be distorted.

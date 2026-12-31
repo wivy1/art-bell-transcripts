@@ -1588,7 +1588,7 @@ Holy smokes!
 The same guy, and I and we described it, and she just you know she independently verified that this exact same looking kind of ghostly creature in on the astral realm had similarly violated her in not exactly the same way, but in a similar manner.
 
 [02:15:39] Art Bell:  
-I can't tell you how I appreciate your calling. That is strange to get these two calls a row, huh?
+I can't tell you how I appreciate your calling. That is strange to get these two calls in a row, huh?
 
 [02:15:46] Caller 12:  
 And I have plenty other things if you want, but you probably want to get on to other people. But
@@ -1921,10 +1921,10 @@ And it was very spooky going in. You just your skin crawled.
 Your hair stood on end. Hawaiians say chicken skin.
 
 [02:39:41] Caller 16 (Melody):  
-Oh, worse, worse, porcupine skin. So we walked into the bedroom, and sure enough, there was a mural, and this boy had painted all the graves to the family shut as they died, and it was kind of
+Oh, worse, worse, porcupine skin. So we walked into the bedroom, and sure enough, there was a mural, and this boy had painted all the graves to the family shut as they each died, and it was kind of-
 
 [02:39:56] Art Bell:  
-Brother. That's creepy.
+Oh, brother. That's creepy.
 
 [02:39:58] Caller 16 (Melody):  
 We decided we were going to look at the rest of the house, and I would say this house was built in the 1800s. It was very old.

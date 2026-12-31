@@ -332,7 +332,7 @@ Well, the first thing to comment on on the last caller, I think that I have enou
 I hope to hell you're right.
 
 [00:29:04] Caller 6 (Larry):  
-And the other reason is I think that people do good. The American people do good when they can control things, that things that they can put their hand on, whether it's voting or whether they're you know waving flags after nine eleven, they can't control ethereal things like meteorites and the Securities and Exchange Commission. And one example,
+And the other reason is I think that people do good. The American people do good when they can control things, that things that they can put their hand on, whether it's voting or whether they're you know waving flags after nine eleven, they can't control esoteric things like meteorites and the Securities and Exchange Commission. And one example,
 
 [00:29:26] Art Bell:  
 You put the SEC up there with meteorites.
@@ -983,7 +983,7 @@ You know, so us, you know, the bartenders, the groundskeepers, the busboys, the 
 The little people, yeah.
 
 [01:08:55] Gerald Celente:  
-We're the ones that are keeping it going, so they can make all the mistakes they want. But guess what? They'll get the money from us one way or another to keep them living in the style that they've been accustomed to.
+Yeah, we're the ones that are keeping it going, so they can make all the mistakes they want. But guess what? They'll get the money from us one way or another to keep them living in the style that they've been accustomed to.
 
 [01:09:07] Art Bell:  
 Well, there is perhaps one mistake they can't afford to make, and that's one they may be making right now, and that's to absolutely lose the confidence of the investor. If that occurs, and it's you know it's you've said it. I mean, it really is close. It's close. When people are afraid to put their money someplace because they think there's crooks there, then, oh, I tell you, you could be. I mean, it could be just a collapse. Period.
@@ -1843,7 +1843,13 @@ And do it. Sounds great.
 Yeah. Also, you might want to look into Mr. Ernest Callenbach's book, Ecotopia, as a pretty sane way of living on the earth. Sometimes.
 
 [02:14:24] Art Bell:  
-All right. So you don't discourage anybody from plunging into a new business world. You don't say the atmosphere is so bad that you just throw up your hands and give up and don't.
+All right. So you don't discourage anybody from plunging into a new business, Gerald?
+
+[02:14:28] Gerald Celente:  
+No.
+
+[02:14:29] Art Bell:  
+You don't say the atmosphere is so bad that you just throw up your hands and give up and don't.
 
 [02:14:33] Gerald Celente:  
 Not at all. Not at all. And again, you have to keep on living. And you know, as I said, I'm trying to boogie until the lights go out. You know, I try to enjoy every day and every moment. So yeah, just live your dream. You know, whatever's going to happen is going to happen with or without you, and nothing might happen. That's the other thing. You know, this could just we could be in this stalemate kind of situation where it's a stagnation kind of feeling of life.

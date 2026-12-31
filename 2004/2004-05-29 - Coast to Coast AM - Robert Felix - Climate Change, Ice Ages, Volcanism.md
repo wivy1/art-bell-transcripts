@@ -2081,7 +2081,7 @@ Yes.
 And I did in fact move to Arizona, and I got there and I realized my daughter lives back here, my granddaughter lives back here.
 
 [02:35:11] Art Bell:  
-It was sort of an oh my God, what have I done?
+It was sort of an "Oh my God, what have I done?" moment.
 
 [02:35:13] Robert Felix:  
 What have I done?

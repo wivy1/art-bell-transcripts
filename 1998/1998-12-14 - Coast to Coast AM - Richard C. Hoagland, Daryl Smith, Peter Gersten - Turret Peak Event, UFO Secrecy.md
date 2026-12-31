@@ -944,7 +944,7 @@ And he testified to the best evidence that he felt was would make the case. And 
 If you had had your choice of abductees to come to a witness stand in that sort of trial, who would you have picked?
 
 [00:57:28] Peter Gersten:  
-Well, if I have to bring in people, and I classify personal contact experience, if I had to bring in people, I probably would bring in a person maybe that had an abduction experience, a person that had a contact experience that was uplifting, a person that probably had another type of channeled, you know, experience. There are different experiences by different people. You know, the typical abductee, I don't know, that comes to mind maybe Betty Andreasson because she's -
+Well, if I have to bring in people, and I classify it personal contact experience, if I had to bring in people, I probably would bring in a person maybe that had an abduction experience, a person that had a contact experience that was uplifting, a person that probably had another type of channeled, you know, experience. There are different experiences by different people. You know, the typical abductee, I don't know, that comes to mind maybe Betty Andreasson because she's -
 
 [00:57:54] Art Bell:  
 Sure.
@@ -1280,7 +1280,7 @@ You know that's going on.
 Let's take EQ Peg as the most recent example because you said you had done some work on that. I watched your mailing list very carefully during the EQ Peg business and at this point, what do you make of it?
 
 [01:16:40] Peter Gersten:  
-Well, I think it was a wake-up call. I think it was to get somebody's attention. It got Richard's attention. I think it was to get people's attention. I think somebody saw something and wanted to bring it to the public's attention in a way that they wouldn't be discovered, possibly. And that's what it was. And I think on one level, on the three-dimensional level, it was a message. And luckily, Richard saw the message because he connected it. If it wasn't for Richard, EQ would have died a quick death. Richard on your show connected it to an event that he was told was going to happen sometime in December in north of Phoenix. So he connected it and kept it alive. So as far as the signal, what do I think? I think it's interesting that NASA in September picked up the same signal, even though it was earlier, which happened to be the same name or signal, at least the hoaxer. So
+Well, I think it was a wake-up call. I think it was to get somebody's attention. It got Richard's attention. I think it was to get people's attention. I think somebody saw something and wanted to bring it to the public's attention in a way that they wouldn't be discovered, possibly. And that's what it was. And I think on one level, on the three-dimensional level, it was a message. And luckily, Richard saw the message because he connected it. If it wasn't for Richard, EQ Pegasi signal would have died a quick death. Richard on your show connected it to an event that he was told was going to happen sometime in December in north of Phoenix. So he connected it and kept it alive. So as far as the signal, what do I think? I think it's interesting that NASA in September picked up the same signal, even though it was earlier, which happened to be the same name or signal, at least the hoaxer. So
 
 [01:17:43] Art Bell:  
 It was SETI that picked it up.
@@ -1558,10 +1558,16 @@ Yep.
 Now -
 
 [01:37:03] Richard C. Hoagland:  
-It was on cue because the camera operator -
+And it was on cue because the camera operator had to -
 
 [01:37:06] Art Bell:  
-Definitely on cue. I agree with that. It was on cue. It was obvious they were looking for that, and it was incredible what happened. Now -
+It was definitely on cue. I agree with that.
+
+[01:37:07] Richard C. Hoagland:  
+Yep.
+
+[01:37:07] Art Bell:  
+It was on cue. It was obvious they were looking for that, and it was incredible what happened. Now -
 
 [01:37:12] Richard C. Hoagland:  
 And that began a whole series of other events that took place over 19.5 over the Amazon at dawn with Orion on the horizon. That's all part of the larger pattern of this NASA mystery that we've been attempting to figure out with these alignments and these rituals and all the other weird stuff.

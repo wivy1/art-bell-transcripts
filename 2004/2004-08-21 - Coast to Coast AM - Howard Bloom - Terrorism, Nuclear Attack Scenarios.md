@@ -1867,8 +1867,8 @@ there's a whole other life form just waiting to take over and feast on the remai
 [02:40:02] Art Bell:  
 And so the real answer is-
 
-[02:40:04] Howard Bloom:  
-And so life will go on with us or without us.
+[02:40:03] Howard Bloom:  
+So there- so life will go on with us or without us.
 
 [02:40:06] Art Bell:  
 And it shall be the bugs inheriting,

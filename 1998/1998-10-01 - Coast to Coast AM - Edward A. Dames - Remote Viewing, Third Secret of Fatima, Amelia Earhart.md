@@ -107,7 +107,13 @@ If we hook them up to any number of biofeedback devices... and then simply say, 
 So then you've got an agent on the other side of the world. He conjures up the color blue. It registers on your end, and the color blue means extraction. Get me the hell out of here.
 
 [00:06:03] Edward A. Dames:  
-Whatever, but the trick is to unhook. It has to be non-contact. It has to be done in a non-contact modality. In other words, not no wires attached.
+Whatever, but the trick is to unhook. It has to be non-contact. It has to be done in a non-contact modality. In other words -
+
+[00:06:12] Art Bell:  
+I understand.
+
+[00:06:12] Edward A. Dames:  
+Not - no wires attached.
 
 [00:06:13] Art Bell:  
 No, no. I hear you. I understand exactly what you're talking about. But what I'm driving at is, was it that simple? The goals were that simple to produce a few biofeedback signals that would indicate certain things like extraction or accomplished or whatever message you wanted to send.
@@ -212,7 +218,13 @@ They're transmitting.
 Not- They're all- We're always transmitting. We're always transmitting. What we have is a receiver.
 
 [00:10:47] Art Bell:  
-And you have a spike, and in other words, you have trained this individual to, in effect, do the equivalent of changing his heartbeat. He does that. It provides a spike out of an otherwise noise.
+And you have a spike, and in other words, you have trained this individual to, in effect, do the equivalent of changing his heartbeat. He does that.
+
+[00:10:57] Edward A. Dames:  
+Well -
+
+[00:10:58] Art Bell:  
+It provides a spike out of an otherwise noise.
 
 [00:11:01] Edward A. Dames:  
 Not necessarily. The receiver which has the switch in it, it's really a receiver.

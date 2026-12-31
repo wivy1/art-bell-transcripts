@@ -880,7 +880,7 @@ You knew that was coming.
 Well, I it wasn't a hard guess. Mausoleum. Okay, mausoleum.
 
 [00:57:22] Barbara McBeath:  
-We have them posted on the website so that people can go and-
+And we have them posted on the website so that people can go and-
 
 [00:57:27] Art Bell:  
 Oh, you know, plug your website. This way, you can listen and you know, like hit it again and again and again, and really determine if you're hearing what you think you're hearing. What is your website?
@@ -1102,16 +1102,16 @@ Yes.
 Yeah. And so that's kind of how it's. I guess the GIS membership supports itself for the most part.
 
 [01:05:15] Barbara McBeath:  
-Yes, you know you have to eat and have a roof over your head, and then be able to purchase equipment on the. You know, well,
+Yes, you know you have to eat and have a roof over your head, and then be able to purchase equipment on the- you know.
 
 [01:05:22] Brendan Cook:  
-Yeah.
+Well, and this-
 
 [01:05:23] Art Bell:  
-That's right.
+Yeah, that's right. So-
 
 [01:05:24] Brendan Cook:  
-So, mentioned this, I don't know how many times on your show this whole thing is just it's a labor of love for us. We enjoy it so much, and to with us, we've proved without a shadow of a doubt to ourselves that this exists. This is really out there, and anything else that we do is the equivalent to you know the old sixth grade show and tell.
+We've mentioned this, I don't know how many times on your show this whole thing is just it's a labor of love for us. We enjoy it so much, and to with us, we've proved without a shadow of a doubt to ourselves that this exists. This is really out there, and anything else that we do is the equivalent to you know the old sixth grade show and tell.
 
 [01:05:43] Art Bell:  
 Yeah.
@@ -2841,7 +2841,10 @@ Thank you.
 [02:19:13] Caller 16:  
 It's good to have your guests on tonight. It's a really good program. I had an experience with EVPs without a tape recorder, like you said, they might be audible somewhere away from a tape recorder. Well, I had a ghost speak to me for many years. The past seven years, I've had a woman that lives in my house. She speaks to me all the time. She's a ghost. I mean, she won't respond to anything I say to her or anything like that. But I can hear her talking.
 
-[02:19:39] Barbara McBeath:  
+[02:19:40] Art Bell:  
+Huh.
+
+[02:19:41] Barbara McBeath:  
 You hear her audibly?
 
 [02:19:42] Caller 16:  

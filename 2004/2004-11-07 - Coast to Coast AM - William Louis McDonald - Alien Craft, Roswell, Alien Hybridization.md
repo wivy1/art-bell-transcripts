@@ -1543,7 +1543,7 @@ Ah, there was three ovals. I have panorexes, three panorexes already, to the pas
 All right, hold it right there. We're very short on time.
 
 [02:08:41] William Louis McDonald:  
-Okay-
+Okay, the-
 
 [02:08:41] Art Bell:  
 That is a very good question.
@@ -1795,13 +1795,13 @@ But that doesn't change the fact that the overwhelming number of abductions worl
 30-second warning, gentlemen. Caller, any other comment?
 
 [02:30:48] Caller 14:  
-Yeah, I would like to say that, you know, this runs through my mind a lot as well. And I, yeah, there's obviously a lot of pretty things I'd like to believe, and I'm not sure if I can really believe them. But the one thing that leads me to believe that maybe that's not all there is, for better or for worse, is that it seems like if they really wanted us completely only as cattle, why not do this by force? It seems that they have the overwhelming power to be able to do that if they just wanted to lock us up-
+Yeah, I would like to say that, you know, this runs through my mind a lot as well. And I, yeah, there's obviously a lot of pretty things I'd like to believe, and I'm not sure if I can really believe them. But the one thing that leads me to believe that maybe that's not all there is, for better or for worse, is that it seems like if they really wanted us completely only as cattle, why not do this by force? It seems that they have the overwhelming power to be able to do that if they just wanted to lock us up all in-
 
 [02:31:15] William Louis McDonald:  
 Okay, I absolutely have to answer that. That's a major component of the Oasis Earth-
 
 [02:31:19] Art Bell:  
-Absolutely, hold on to your answer, Bill, and we'll tackle it when we get back. I thought it was by force.
+All right. Absolutely, hold on to your answer, Bill, and we'll tackle it when we get back. I thought it was by force.
 
 [02:33:09] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell

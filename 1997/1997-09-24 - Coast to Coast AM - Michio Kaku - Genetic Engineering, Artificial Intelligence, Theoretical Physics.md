@@ -164,7 +164,13 @@ They could be replaced.
 That's right. Now, within about thirty forty years now, I had one Nobel Prize winner predict that almost every organ of the body, except the brain, that's one thing that's going to be hard to replace. Every organ except the brain will have some sort of cellular regeneration mechanism.
 
 [00:14:55] Art Bell:  
-Well, let me ask this: let us assume, for the sake of the discussion, that we could regenerate any organ, save the brain, and that physically we could go on and on. What would the condition of the brain be? What do we know about that? In other words, now people in their 60s, 70s, sometimes even earlier, begin to get Alzheimer's. The longer we live, the more Alzheimer's we're seeing. Would the brain be able to keep up with it?
+Well, let me ask this: let us assume, for the sake of the discussion, that we could regenerate any organ, save the brain,
+
+[00:15:02] Michio Kaku:  
+Mm-hmm.
+
+[00:15:03] Art Bell:  
+And that physically we could go on and on. What would the condition of the brain be? What do we know about that? In other words, now people in their 60s, 70s, sometimes even earlier, begin to get Alzheimer's. The longer we live, the more Alzheimer's we're seeing. Would the brain be able to keep up with it?
 
 [00:15:25] Michio Kaku:  
 Well, you know, there have been several tantalizing genetic clues to Alzheimer's. The APO gene, it's not certified yet, but a certain fraction of people who come down with Alzheimer's do have a very specific genetic mutation. And again, if we have gene therapy, we'll be able to take a shot. According to Dr. French Anderson at University of Southern California, and correct some of these genes, but not all Alzheimer's is caused by this defect in this one particular gene. Okay. So also, we were beginning to figure out how brain cells can regenerate. You know that as a child, your brain is growing rapidly and brain cells are multiplying, but then it stops, and then brain cells just don't regenerate anymore. Look at Christopher Reeve, right? That horrible accident that he had with the horse. His spinal cord was severed at a certain point, and there's no way known today to regenerate it. But you see, now that we know the DNA of brain cells and we can tease that apart, we'll eventually find the genes that will kick in, cell regeneration, and already in mice now, we can actually make certain cells in mice regenerate, even if their spinal cords are cut. Now this is hopeful because one of these days, once we understand how nerve cells, you know, stop reproducing, we'll be able to simply, you know, inject baby brain cells that are growing, just like in a child, into an aging person, and they'll simply regenerate the brain again.

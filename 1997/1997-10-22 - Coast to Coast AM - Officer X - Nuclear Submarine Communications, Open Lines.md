@@ -673,10 +673,10 @@ Well, let us discuss the philosophical implications of that for a moment. I can 
 Right, and I mean those are kind of advanced, you know, military tactical type discussions, and obviously philosophical discussions. And that's, you know, I think every individual has to kind of figure out where they stand. You know, obviously where I stood was that I think that's ludicrous. I think that using one, unfortunately, there's another axiom, kind of like MAD, that basically says use them or lose them, and you hear that a lot in the military. In other words, if somebody launches a nuclear weapon and I don't use mine, the next nuclear weapon launched may be launched at my launch sites or at my submarine or at my whatever.
 
 [00:59:54] Art Bell:  
-Of course, use them or lose them,
+Of course.
 
-[00:59:56] Officer X:  
-And that kind of thinking on either side, you know, could mean the end of everything.
+[00:59:55] Officer X:  
+Use them or lose them. And that kind of thinking on either side, you know, could mean the end of everything.
 
 [01:00:02] Art Bell:  
 And do you think anything in that realm has changed, or is that still the working psychology today?
@@ -1961,6 +1961,12 @@ Well, let me just continue to say that-
 [02:17:13] Art Bell:  
 Do you understand?
 
+[02:17:14] Caller 14 (Gerhard):  
+Every-
+
+[02:17:15] Art Bell:  
+You understand?
+
 [02:17:15] Caller 14 (Gerhard):  
 Yes, I do.
 
@@ -2052,7 +2058,7 @@ Hello.
 This is Rittmeister Gerhard.
 
 [02:22:01] Art Bell:  
-I know who it is.
+Yeah, I know who it is.
 
 [02:22:02] Caller 14 (Gerhard):  
 The NRA hippie. And we were talking about Bill Clinton being a liar in this whole global warming.

@@ -601,7 +601,19 @@ Yes.
 Did you tell him? Look, we just were having a kegger up here.
 
 [00:24:02] Caller 4:  
-I guess he got the general picture when I like raised on him. I beg get drunk off my breath, threw chunks all over his floor. No, no. They kept me dope about three days.
+I guess he got the general picture when I, like, breathed on him. I bet he could get drunk off my breath.
+
+[00:24:10] Art Bell:  
+Threw chunks all over his floor?
+
+[00:24:13] Caller 4:  
+No.
+
+[00:24:13] Art Bell:  
+To prove it? No?
+
+[00:24:15] Caller 4:  
+Um, they kept me dope about three days.
 
 [00:24:20] Art Bell:  
 Three days.
@@ -1627,13 +1639,13 @@ I know I do. Why do you think I made the offer?
 Well, let me seriously consider that.
 
 [00:59:38] Art Bell:  
-All right, you've got my address. You seriously consider it, and I'll look for it.
+All right, you've got my address. You seriously consider it, and I'll look for it. All right?
 
-[00:59:41] Caller 9:  
-All right, your address.
+[00:59:42] Caller 9:  
+What is your address?
 
 [00:59:43] Art Bell:  
-Just oh, you want my address?
+Just- Oh, you want my address?
 
 [00:59:44] Caller 9:  
 Mm-hmm.
@@ -1774,7 +1786,7 @@ No, no, no. You can see it through binoculars.
 Really?
 
 [01:02:55] Caller 10:  
-It doesn't- Now when the moon occults a star, the star like winks out. I mean, it just.
+It doesn't- Now when the moon occults a star, the star like winks out. I mean, it just instantaneously disappears.
 
 [01:03:00] Art Bell:  
 Yeah, I'm. I'm not sure that's dramatic enough to justify going outside. You know.
@@ -1885,7 +1897,13 @@ Like going, sort of sounding paranoid, schizophrenic?
 Yeah. Like crying and everything.
 
 [01:07:53] Art Bell:  
-Yeah, yeah, yeah. And how far into the conversation was it when it went off?
+Yeah, yeah, yeah.
+
+[01:07:54] Caller 12:  
+Yeah.
+
+[01:07:55] Art Bell:  
+And how far into the conversation was it when it went off?
 
 [01:07:58] Caller 12:  
 Just a couple, about 15, 20 seconds, I'd say.

@@ -770,10 +770,10 @@ Really?
 Yeah. And that was a major eye opener for me and several of my colleagues. And so we're planning. Even after two or three weeks, if you don't even have enough food to get you through a month or so, you know, you can hit problems. So.
 
 [01:03:37] Joel Skousen:  
-Even good people can start to act irrationally.
+Even good people can start to act irrationally, can't they?
 
 [01:03:39] Caller 1:  
-And the truth.
+It's the truth.
 
 [01:03:40] Art Bell:  
 So you said you're a police officer.
@@ -1727,10 +1727,16 @@ Well, I will be saying yes man when you all come up to take our water in a few y
 But it isn't, you know, there isn't any maliciousness of America towards Canada or Canada towards America, but there is a maliciousness of certain government leaders, and that's what I'm talking about, to take away your national sovereignty and my national sovereignty, so that we have nothing to say about whose water is what. It will be controlled by international organizations and courts.
 
 [02:05:59] Caller 13 (Stacey):  
-I guess I'm just I'm listening to this all night long and I've heard it before and I guess in the end I guess my mind just cannot comprehend what the guys at the top are really trying to gain. You know, it just it seems to like it's a dead end. You have an irradiated world with mutant kids with three heads and in the end like nobody really gets anything.
+I guess I'm just I'm listening to this all night long and I've heard it before and I guess in the end I guess my mind just cannot comprehend what the guys at the top are really trying to gain. You know, it just it seems to like it's a dead end. You have an irradiated world with mutant kids with three heads and in the end like nobody really gets anything good.
 
 [02:06:19] Joel Skousen:  
-That's not true. That's not true. That's a real misnomer. Nuclear warfare, in fact, doesn't kill everybody and mutate everybody. It still look at what happened in Hiroshima. As bad as it was, outside that blast zone, almost everybody survived. And even within the blast zone, people within basements still survived.
+But that's not true. That's not true. That's a real-
+
+[02:06:21] Art Bell:  
+All right.
+
+[02:06:22] Joel Skousen:  
+Misnomer. Nuclear warfare, in fact, doesn't kill everybody and mutate everybody. It still look at what happened in Hiroshima. As bad as it was, outside that blast zone, almost everybody survived. And even within the blast zone, people within basements still survived.
 
 [02:06:38] Art Bell:  
 Those were virtually firecrackers compared to the megatonnage we have now, with multiple reentry warheads.

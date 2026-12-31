@@ -2252,8 +2252,11 @@ And Billy Joe Shaver, I mean, to me, he's still a young, a young writer. You kno
 [01:44:44] Caller 20 (Gary):  
 Correct. Well, thank you, Willie. It's been a great pleasure.
 
+[01:44:46] Willie Nelson:  
+Same here.
+
 [01:44:46] Art Bell:  
-Same here. Thank you very much. Wildcard line, you're on the air with Willie Nelson. Good morning.
+All right. Thank you very much. Wildcard line, you're on the air with Willie Nelson. Good morning.
 
 [01:44:51] Caller 21:  
 Good morning. I'm so glad I got through.
@@ -2409,10 +2412,10 @@ Oh yeah.
 And I was wondering if you would consider. She's also former Miss Idaho, but would you consider doing a crop circle cattle mutilation aid? And this is Martin in Oceanside.
 
 [01:50:07] Art Bell:  
-All right, in Oceanside,
+All right, in Oceanside. You know-
 
 [01:50:09] Willie Nelson:  
-You know, I would. I'd like to know more about it. I'm not sure what you're talking about.
+I would. I'd like to know more about it. I'm not sure what you're talking about.
 
 [01:50:13] Art Bell:  
 Well, you know, in a lot of parts of the country, in fact, all over the world, there have been these really strange incidents of cattle mutilations that make absolutely no sense at all. And crop circles, well, those are these strange designs, Willie, that show up in the middle of farmers' fields, wheat fields, those kinds of things that appear to be nothing that a human being could do. You know, as though it came from somewhere else or something else, or whether it's a message or nobody really knows what the hell it is. But they're beautiful. They're intricate, and nobody knows what they are.

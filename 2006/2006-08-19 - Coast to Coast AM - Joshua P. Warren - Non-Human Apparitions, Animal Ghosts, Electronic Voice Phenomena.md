@@ -204,6 +204,12 @@ Hi, Art. How are you? This is not Rose, but this is a listener from Boston.
 I can tell it's not Rose. It's Joe from Boston, right?
 
 [00:28:15] Caller 6 (Joe):  
+Yeah.
+
+[00:28:16] Art Bell:  
+Okay.
+
+[00:28:16] Caller 6 (Joe):  
 I want to talk to you about two subjects, and I want your honest opinion. I've never met these women. They're Filipino women. I've met them. I mean, I've never really gotten to talk to them a lot. But one of the questions I asked, and my correspondent was one on the internet, and one is a credit card lady. I asked this question. I heard you mention it, and I tested it. I said, "Is it true, girls, that you people don't stray that much down there? You're very dedicated." She says, "Absolutely. We the girl I know is separated. They don't believe in divorce. They don't like it when they hear about families that are in this country, but they do not stray." These one before I even got into the conversation. That was one of the questions I asked them, and I guess you're right.
 
 [00:28:56] Art Bell:  
@@ -246,7 +252,7 @@ Oh, hi, Art. This is Kathy. How are you?
 Quite well, Kathy.
 
 [00:30:38] Caller 7 (Kathy):  
-Quite well. I have a story about my son. And first off, I want to say that we're - you know, I believe in God, but we haven't gone to church a lot. So, at the time that he told me the story, he had probably been to church maybe three times, and he had asked me. He said, "Mom, if I tell you a story, will you think that I'm odd?" And I said, "No, of course not." So he started telling me the story, and I about drove off the road because we were in our car. So when we got back home, I set him down and I had him tell me the whole story. It took about an hour.
+Right. Well, I have a story about my son. And first off, I want to say that we're - you know, I believe in God, but we haven't gone to church a lot. So, at the time that he told me the story, he had probably been to church maybe three times, and he had asked me. He said, "Mom, if I tell you a story, will you think that I'm odd?" And I said, "No, of course not." So he started telling me the story, and I about drove off the road because we were in our car. So when we got back home, I set him down and I had him tell me the whole story. It took about an hour.
 
 [00:31:11] Art Bell:  
 Well, I don't have an hour, so give me the short version, will you?
@@ -741,7 +747,7 @@ Just taking a very small step backwards, Susie in Petaluma, California says Josh
 Yeah, that's a perfect example because our team has been in places before where paranormal activity occurs. We have three or four cameras set up. We have three or four people. Something anomalous happens, and each camera captures something different, and each person experiences something different. And talking about questioning reality, I mean that makes you really question what is real and what is not. And the fact of the matter is, there is no correct perception of reality. Indeed, cameras are capable of capturing things that we cannot see with our naked eyes, for one thing, because of shutter speed, and secondly, because especially digital cameras are all able to see somewhat into the infrared realm. And it seems like that so many of these paranormal anomalies are within the infrared, but that may only be because that our digital technology is currently able to capture infrared easily, we don't have digital cameras readily available that can capture into the UV realm, and that's something our team is working closer toward, trying to see what is in the UV realm that might be just as extraordinary as what we see in the infrared. But that's absolutely true. Cameras are able to perceive things that the naked eye cannot.
 
 [01:45:27] Art Bell:  
-The Bigelow Ranch. I guess you're probably familiar with Bob Bigelow, right? He's now in aerospace, launched a spacecraft, but he was very much into paranormal research, and at his ranch, using night vision equipment. Some very credible people that I've interviewed were able to actually view an opening, some sort of dimensional opening, and something crawling through it. I know this sounds strange as hell, but it's true, and it was seen by a number of people. And anyway, look, I want to get back to this surveillance business. I started thinking about that. Why would our government surveil somebody like you? What would they be interested in? Well, probably nothing that they don't already know. In other words, they've done a lot of work in this area, so they must already know something. What they must be concerned about, Joshua, is that one of you all will discover something they already know that they don't want made public.
+Mm-hmm. The Bigelow Ranch. I guess you're probably familiar with Bob Bigelow, right? He's now in aerospace, launched a spacecraft, but he was very much into paranormal research, and at his ranch, using night vision equipment. Some very credible people that I've interviewed were able to actually view an opening, some sort of dimensional opening, and something crawling through it. I know this sounds strange as hell, but it's true, and it was seen by a number of people. And anyway, look, I want to get back to this surveillance business. I started thinking about that. Why would our government surveil somebody like you? What would they be interested in? Well, probably nothing that they don't already know. In other words, they've done a lot of work in this area, so they must already know something. What they must be concerned about, Joshua, is that one of you all will discover something they already know that they don't want made public.
 
 [01:46:29] Joshua P. Warren:  
 Well, in my experience, government agencies - and by the way, it's not directly the government. Instead, it is private businesses, private corporations that are contracted with the government who are doing the real research because they are protected by privacy rights that public agencies don't have.
@@ -828,13 +834,13 @@ There is something happening here, and I don't pretend to know what it is. And I
 Well, as you know, there are many people who have said there are things on the moon that have been hidden from us, from large glass crystalline structures that Richard C. Hoagland and others have talked about, to many other things. There are those who even suggest the soul that there's some sort of repeater that collects souls on the moon. I mean, there's all kinds of lore about the moon, and there is some evidence that there may be something on the moon that they don't want us to know about. You believe that?
 
 [01:59:13] Joshua P. Warren:  
-Oh, absolutely. At this point, you know it's funny. If you are the kind of person who says I am never going to form an opinion until I know something 100%, well, then you may as well just keep your mouth shut and never say anything because you're never going to know anything 100%. That's not the nature of reality. For all we know, this whole experience is just some kind of dream. You know, I. How do you know the difference between the two? Because a dream seems realistic. But if you are the kind of person who realizes, okay, there comes a certain point. Okay, yeah, there are.
+Oh, absolutely. At this point, you know it's funny. If you are the kind of person who says I am never going to form an opinion until I know something 100%, well, then you may as well just keep your mouth shut and never say anything because you're never going to know anything 100%. That's not the nature of reality. For all we know, this whole experience is just some kind of dream. You know, I. How do you know the difference between the two? Because a dream seems realistic. But if you are the kind of person who realizes, okay, there comes a certain point. Okay, you there, Art?
 
 [01:59:53] Art Bell:  
-I'm right here.
+I'm right here, yeah.
 
 [01:59:53] Joshua P. Warren:  
-Yeah, I just heard myself talking to myself.
+Okay, I just heard myself talking to myself.
 
 [01:59:56] Art Bell:  
 I know. I heard the same thing. It was some sort of glitch back there. That's all right.
@@ -1149,7 +1155,13 @@ Can you hear me?
 I hear you.
 
 [02:31:53] Caller 21 (Jason):  
-Okay, yes, I want to make a couple comments. They all tie into the same thing, particularly the guy from Savannah a moment ago and the earthquake phenomena, as well as ties at the EVP. But let me try to be concise, please bear with me. I believe that it may not be the manifestation of these sightings may not be so much the opening of portals or actually you know opening of a doorway or as you suggested earlier, but it could actually be interferometry. That, like you were saying that there is the generation of electromagnetic fields or frequencies previous to an earthquake and there's a sighting of these winged beings. It could actually be that the generated frequencies are interacting with emanations or reflected frequencies that create yet another frequency that become visible to us, like optoacoustics. Also, I wanted to comment that EVP could be the same thing. It could be not so much that they're manipulating this, that the white noise, but it's actually that it's sort of like the inverse of a Hail Mary pass, rather than throwing one ball, like a ball into a group of people, hoping they're catching, like throwing a whole bunch of balls at one person. You're throwing out a whole bunch of frequencies, white noise being a broad range of frequencies, and if and the interaction between any one of those frequencies and another frequency can then in turn create the interaction creates the third frequency that then becomes audible.
+Okay, yes, I want to make a couple comments. They all tie into the same thing, particularly the guy from Savannah a moment ago and the earthquake phenomena,
+
+[02:32:06] Art Bell:  
+Mm-hmm.
+
+[02:32:06] Caller 21 (Jason):  
+As well as ties it to EVP. But let me try to be concise, please bear with me. I believe that it may not be the manifestation of these sightings may not be so much the opening of portals or actually you know opening of a doorway or as you suggested earlier, but it could actually be interferometry. That, like you were saying that there is the generation of electromagnetic fields or frequencies previous to an earthquake and there's a sighting of these winged beings. It could actually be that the generated frequencies are interacting with emanations or reflected frequencies that create yet another frequency that become visible to us, like optoacoustics. Also, I wanted to comment that EVP could be the same thing. It could be not so much that they're manipulating this, that the white noise, but it's actually that it's sort of like the inverse of a Hail Mary pass, rather than throwing one ball, like a ball into a group of people, hoping they're catching, like throwing a whole bunch of balls at one person. You're throwing out a whole bunch of frequencies, white noise being a broad range of frequencies, and if and the interaction between any one of those frequencies and another frequency can then in turn create the interaction creates the third frequency that then becomes audible.
 
 [02:33:40] Art Bell:  
 Okay, well, you know, it's certainly reasonable. I mean, any range of frequencies could provide a medium for something to become visible, or something to become heard, or something that, as somebody put it earlier, I think they said we were living in the middle of some sort of spiritual soup. We may be, and it just is those split seconds, those moments when the right frequencies or vibrations are happening when we get to see these things. I don't know, Joshua.

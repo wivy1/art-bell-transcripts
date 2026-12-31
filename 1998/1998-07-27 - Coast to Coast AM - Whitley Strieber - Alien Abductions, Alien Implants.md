@@ -2279,7 +2279,7 @@ Hi. My name's Stewart, and I'm calling from Portland.
 Hi, Stewart.
 
 [02:17:38] Whitley Strieber:  
-Hi.
+Hi, Stewart.
 
 [02:17:38] Caller 13 (Stewart):  
 Hi, and I saw Whitley about a month ago, I think, when he was up here in Portland at the Powell's Bookstore. And I guess first off, I'd like to ask you: Are you familiar with the book called The Starseed Transmissions?
@@ -2939,7 +2939,7 @@ All right, east of the Rockies, you're on the air with Whitley Strieber and Art 
 [03:05:57] Caller 20 (Yhoen):  
 Hello, Art. Hello, Whitley.
 
-[03:05:58] Art Bell:  
+[03:05:58] Whitley Strieber:  
 Hi.
 
 [03:06:00] Caller 20 (Yhoen):  

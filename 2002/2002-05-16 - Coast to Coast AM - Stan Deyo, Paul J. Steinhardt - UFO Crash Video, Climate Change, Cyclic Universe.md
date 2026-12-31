@@ -134,7 +134,13 @@ Oh, isn't that it? Boy, you should be a detective. You really should. I didn't g
 That's really good, and I think it ties in with some of the stuff you've already gotten over the years that people have sent you.
 
 [00:11:25] Art Bell:  
-Yeah, deep throats out there. Just out of no deep throat is right out of nowhere, and maybe there's a history to this. We'll find out and go. Okay, that explains it. But I'm we'll see what it'd be interesting to see what people say.
+Yeah.
+
+[00:11:25] Stan Deyo:  
+Some of the Deep Throats out there.
+
+[00:11:26] Art Bell:  
+Just out of no- Deep Throat is right. Out of nowhere, and maybe there's a history to this. We'll find out and go. Okay, that explains it. But I'm we'll see what it'd be interesting to see what people say.
 
 [00:11:39] Stan Deyo:  
 You remember what happened that last? And you got several packages over a period of weeks.
@@ -965,10 +971,16 @@ So the stars away from us, the stars in the night sky, will go away.
 Well, our stars in the night sky are mostly in our own galaxy, so they will not be stretched away from us. They're bound by the strong, you know, by the clump of matter in the center of our galaxy.
 
 [01:14:58] Art Bell:  
-Okay, but-
+Okay, but the-
 
 [01:14:59] Paul J. Steinhardt:  
-The but distant galaxies, all the most of the nebulae that are really the distant galaxies, they will recede from our field of view to a point where after trillions of years, they will be beyond where we can see. So in a sense, we'll return to a picture that one had 100 years ago of the universe being an island universe, a single clump of stars separated by empty space from the rest of the universe.
+But distant galaxies,
+
+[01:15:01] Art Bell:  
+I gotcha.
+
+[01:15:01] Paul J. Steinhardt:  
+all the- most of the nebulae that are really the distant galaxies, they will recede from our field of view to a point where after trillions of years, they will be beyond where we can see. So in a sense, we'll return to a picture that one had 100 years ago of the universe being an island universe, a single clump of stars separated by empty space from the rest of the universe.
 
 [01:15:24] Art Bell:  
 Then, so we'd see this event coming, and again, at its moment of climax, how would it be a very fast event, or would it be over hundreds of years? The actual major event itself.
@@ -1226,10 +1238,22 @@ Well, I think that's a repeated theme in U.S. history that you know during warti
 So, but your argument for proceeding in this area would be very different than, say, the Pentagon's. The Pentagon, no doubt, would have their own ideas about what advances a giant cyclotron might yield. You'd probably disagree on those things, wouldn't you?
 
 [01:47:07] Paul J. Steinhardt:  
-I don't know what the Pentagon's view would be. I think the main motivation for being building these accelerators is to probe the fundamental laws of physics and-
+I don't know what the Pentagon's view would be. I think the-
+
+[01:47:12] Art Bell:  
+Well, let's say that-
+
+[01:47:12] Paul J. Steinhardt:  
+I think the main motivation for being- building these accelerators is to probe the fundamental laws of physics and-
 
 [01:47:19] Art Bell:  
-Fill in their application might be a little different than what you might imagine.
+Yeah, but their-
+
+[01:47:20] Paul J. Steinhardt:  
+And fill in-
+
+[01:47:20] Art Bell:  
+Their application might be a little different than what you might imagine.
 
 [01:47:23] Paul J. Steinhardt:  
 Yeah, well, I mean, there's a lot of spinoff that when you attack a problem as difficult as this, there's definitely a lot of technological spinoff that comes along with it, and not just spinoff in terms of specific devices, but spinoff in the sense of people who are trained to work on extraordinarily difficult experiments, extraordinarily challenging experiments, and succeed in that challenge. So, I think those are contributors in many ways to our national defense.
@@ -1403,7 +1427,7 @@ Well, it was a sort of self-conscious effort. I should say that I you mentioned 
 From our point of view on Earth, Professor, would there be cycles within cycles? I mean, life as we know it certainly exists on a very narrow margin. Everything has to be just right, you know-the oxygen in our air and the-you know-it's a fairly delicate balance that keeps us here. And it wouldn't take a whole lot of change for us not to be here. Sure, the globe would continue to spin, but would there be cycles within these cycles? Do you imagine that?
 
 [02:08:56] Paul J. Steinhardt:  
-Well, you have- there are many aspects of the universe that seem to be cyclic in nature. Just because, well, as you mentioned, our globe is orbiting the sun.
+Well, you have- certainly, there are many aspects of the universe that seem to be cyclic in nature. Just because, well, as you mentioned, our globe is orbiting the sun.
 
 [02:09:17] Art Bell:  
 Yeah.

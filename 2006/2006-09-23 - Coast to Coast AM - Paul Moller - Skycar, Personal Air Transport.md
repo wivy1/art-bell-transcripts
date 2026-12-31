@@ -372,8 +372,8 @@ Gee, I wonder, Paul, does that really have to be your goal that nothing can go w
 [00:44:37] Paul Moller:  
 Certainly, and one of the advantages is that you can really computerize the vehicle, and you can computerize the so-called highway in the sky. The acronym is HITS. That's really coming into place right now. And if you do that, you take the pilot out of the loop. And as you know, and most people probably realize, most of the accidents today are due to error on the part of the driver. So if we can get that out of the loop, which we believe we can, we've already improved things. But clearly, you have to make the vehicle very safe as well.
 
-[00:45:11] Art Bell:  
-All right. Now you have, to some degree or another, and perhaps more so since we last spoke, tested the unmanned version. I know of the Skycar. How well did it fly? What kind of test was it? And tell me about it.
+[00:45:09] Art Bell:  
+Mm-hmm. All right. Now you have, to some degree or another, and perhaps more so since we last spoke, tested the unmanned version, I know, of the Skycar. How well did it fly? What kind of test was it? And tell me about it.
 
 [00:45:24] Paul Moller:  
 Well, we of course the Skycar is the end of a series. We had an early aircraft that was much more like the Jetsons. It's easy to describe that way because I think most people have an image of the Jetson car, and we flew that vehicle very successfully many, many times. But what it wasn't capable of doing was flying fast, and we really knew that if you're going to make a change in transportation, you're going to have to make a change in the speed at which we get around as well. And so we moved from that Jetson-like vehicle to what we have today, which is often described as a Batmobile-type vehicle.

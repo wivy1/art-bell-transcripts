@@ -501,7 +501,7 @@ Hi.
 Hi.
 
 [00:35:51] Caller 5 (Lori):  
-I'm glad I got to say hi to you finally, Art. I talked to George, so hi.
+I'm glad I got to say hi to you finally, Art. I've talked to George, so hi.
 
 [00:35:56] Art Bell:  
 Hi.
@@ -1343,7 +1343,7 @@ This guy was able to make the transition by going to the multiple sizes with ver
 Mm-hmm.
 
 [01:53:02] Richard C. Hoagland:  
-His experiments worked fine. Other times of the year, he couldn't make them work at all. Now, what's that?
+His experiments worked fine. Other times of the year, he couldn't make them work at all. Now, what's that about?
 
 [01:53:09] Art Bell:  
 Science really hates that.
@@ -1388,7 +1388,7 @@ As you know, it's in Europe as well. It's not just here.
 Now, get this: it's only in the northern hemisphere. Did you know that?
 
 [01:55:18] Art Bell:  
-I think I did. I know that Australia has no such
+I think I did. I know that Australia has no such problem.
 
 [01:55:22] Richard C. Hoagland:  
 Nope, nope and South America and you know now why is that? Because it turns out from Kozyrev's work that the torsion field physics based on a spinning Earth is asymmetric. The northern hemisphere is different in the rotating frame than the southern hemisphere.

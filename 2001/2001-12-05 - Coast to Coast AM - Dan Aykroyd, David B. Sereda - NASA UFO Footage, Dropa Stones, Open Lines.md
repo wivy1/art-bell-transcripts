@@ -521,10 +521,16 @@ Well, then how can you say there's not magic?
 And-
 
 [00:37:23] Art Bell:  
-No, wait, wait, answer that. If you
+No, wait, no, wait.
+
+[00:37:24] Caller 6 (Barb):  
+And-
+
+[00:37:24] Art Bell:  
+Answer that. If you-
 
 [00:37:25] Caller 6 (Barb):  
-First thing I thought of,
+The first thing I thought of-
 
 [00:37:26] Art Bell:  
 Hold it, hold it, hold it. You just said you saw him levitate, and you said it without question. And I asked you, "Are you sure you had a view of both feet?" Now, if that isn't magic, what is it?
@@ -1341,7 +1347,7 @@ Yeah, that was Robert Kiviat.
 There, Kiviat. Yeah, that's right.
 
 [01:38:48] Dan Aykroyd:  
-And it's round. It's got the notch. It's got the spirals. Now, David, the dimensions of these craft. If in fact you've got the shuttle, you've got the 12 miles away is the tether. I mean, 100 miles away is the tether. 12 miles long. What are the dimensions in scale as you look at this footage? What does it seem the dimensions of these
+And it's round. It's got the notch. It's got the spirals. Now, David, the dimensions of these craft. If in fact you've got the shuttle, you've got the 12 miles away is the tether. I mean, 100 miles away is the tether. 12 miles long. What are the dimensions in scale as you look at this footage? What does it seem the dimensions of these craft are?
 
 [01:39:08] David B. Sereda:  
 Well now there's a couple of ways that I take the measurements. Firstly, we have a 12-mile-long tether, and again I've done very deep research at NASA into this. We have
@@ -1609,7 +1615,7 @@ Yes, I know, but we have this evidence though of these craft traversing our atmo
 Oh, I think they know, Art. I mean, again, people I know at NASA. There's a couple of physicists that I mentioned in my investigation who are absolutely baffled by these videotapes. Dr. Louis A. Frank was so baffled, and his research team was so baffled he couldn't even. He said, "We've seen the tape over and over several times, and I want to speak to you about it because it's basically he's saying he's mystified." And this is an national space act award winning astrophysicist admitting to me he can't explain what these things are.
 
 [02:15:34] Art Bell:  
-I understand, but again, playing the devil's advocate, this is what the NASA guys said on my program. They said we would at least announce something about this to get our budget cooking. So there's got to be.
+I understand, but again, playing the devil's advocate, this is what the NASA guys said on my program. They said we would at least announce something about this to get our budget cooking. So there's got to be some greater-
 
 [02:15:46] David B. Sereda:  
 Well, you've got a good point, or I think you have a great point. But I also, I think some people at NASA have figured out what I figured out, and I'll tell you again. You've had Richard Hoagland, a profound space research scientist, on your show, and two incidences he reported that really got my attention. Again, I've been in the business of detection with physicists, and I understand how we make detections on a vast level. In night, I think it was called the Pegasus incident. Remember the Pegasus incident?

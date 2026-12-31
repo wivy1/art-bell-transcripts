@@ -160,7 +160,7 @@ That's possible.
 Okay. I think I heard Mister Noory too. Well, I've always, I got thinking if that's true, you know, our astronauts that we send up on the shuttles and that, when these astronauts got killed and everything, wouldn't that mean that the government let them die for nothing?
 
 [00:23:45] Art Bell:  
-Yes, it would mean that if we have saucers, if we have alien technology, and we're still using old rocket propulsion, then yes, that's exactly what it would mean. Now, I didn't say for sure that our government has saucers. I didn't say for sure that we have alien bodies or that we have anything else, because I don't know what to be true. It's something that a number of people on the show have said. That doesn't make it so, and I want to be very clear about that. Despite all the interesting testimony we've had here on the air from various people who believe this or believe that, we don't have the smoking saucer, as it were. So there you have it. I've got to be honest. While I believe this might be true, while I believe we have certain knowledge, I can't know it, and I'm not going to say it's true if I don't know it. I can tell you what I've seen. I can tell you what I think, but only if I certainly know it to be true would I say it is so. West of the Rockies, you're on the air. Hello.
+Yes, it would mean that if we have saucers, if we have alien technology, and we're still using old rocket propulsion, then yes, that's exactly what it would mean. Now, I didn't say for sure that our government has saucers. I didn't say for sure that we have alien bodies or that we have anything else, because I don't know it to be true. It's something that a number of people on the show have said. That doesn't make it so, and I want to be very clear about that. Despite all the interesting testimony we've had here on the air from various people who believe this or believe that, we don't have the smoking saucer, as it were. So there you have it. I've got to be honest. While I believe this might be true, while I believe we have certain knowledge, I can't know it, and I'm not going to say it's true if I don't know it. I can tell you what I've seen. I can tell you what I think, but only if I certainly know it to be true would I say it is so. West of the Rockies, you're on the air. Hello.
 
 [00:24:57] Caller 6 (Rory):  
 Hi, Art. This is my name is Rory, and I'm calling from San Diego.
@@ -358,7 +358,19 @@ To their satisfaction. Well, I think that if they had found the so-called tomb o
 Well, that's that just basically plays into the fact of how preposterous it was, and I was going to say as well. In addition to that, that it would also turn the other monotheistic religions like Judaism and Islam, who would also have an impact on this.
 
 [00:36:45] Art Bell:  
-Well, I would think so. Look, I don't know what to say about that, except as far as I'm concerned, I've not heard a word, and I peruse the news very carefully before I go on the air at any given time. And that includes not just major happening news, but what's behind the news and the stories that don't quite make it into the mainstream. So, I'm sure I would have seen that if it had been proven beyond somebody's opinion. On the wild card line or a wild card line, you're on the air. Good morning. Hello. Going once, going twice, gone. Let's move to another wild card line. You're on the air. Good morning. Hello. Going once, going twice. All right. Yes, yes, sir.
+Well, I would think so. Look, I don't know what to say about that, except as far as I'm concerned, I've not heard a word, and I peruse the news very carefully before I go on the air at any given time. And that includes not just major happening news, but what's behind the news and the stories that don't quite make it into the mainstream. So, I'm sure I would have seen that if it had been proven beyond somebody's opinion. On the wild card line or a wild card line, you're on the air. Good morning. Hello. Going once, going twice, gone. Let's move to another wild card line. You're on the air. Good morning. Hello.
+
+[00:37:29] Caller 12 (Bo):  
+Morning!
+
+[00:37:30] Art Bell:  
+Going once, going twice.
+
+[00:37:32] Caller 12 (Bo):  
+Art?
+
+[00:37:33] Art Bell:  
+Yes, yes, sir.
 
 [00:37:34] Caller 12 (Bo):  
 Good morning.
@@ -403,7 +415,7 @@ Good morning.
 We have very little time before the top of the hour, so let her rip.
 
 [00:39:09] Caller 13:  
-Well, I'm going to call about Step It Up.
+Well, I want to call about Step It Up.
 
 [00:39:13] Art Bell:  
 Step It Up. Hello.
@@ -577,7 +589,13 @@ It. The pictures are incredibly dramatic. We've been fortunate to see satellites
 Doctor, why is it so much worse in the north?
 
 [01:08:58] Brenda Ekwurzel:  
-That is a really good question. A lot of it has to do with if you go out on a if you go in California if you go up to the Sierras and you are out there skiing in the Sierra Mountains, you know just how fast you can get a sunburn on your face and you need the glasses. And anywhere you have snow the sunlight coming down basically 90% of that sunlight is reflected back out to space. When you melt back that snow say in the Sierra Nevadas, or up in the Arctic you have the sea ice that is very white, you melt it back and now you expose a dark ocean or in the Sierra Nevada Mountains you are exposing a dark soil. Now the sunlight comes down, hits that dark soil or the dark ocean and now you're absorbing most of the energy that before was reflected back into space, and now what you've done is that's accelerating the warming because as soon as you melt back a little bit, you've changed from reflecting 90% of your energy to almost reflecting 90% to absorbing that energy. Then you're now heating up the ocean and you're heating up the ground, and then that hotter ground can in turn melt the adjacent ice or snow. And
+That is a really good question. A lot of it has to do with if you go out on a if you go in California if you go up to the Sierras and you are out there skiing in the Sierra Mountains, you know just how fast you can get a sunburn on your face and you need the glasses. And anywhere you have snow the sunlight coming down basically 90% of that sunlight is reflected back out to space. When you melt back that snow say in the Sierra Nevadas, or up in the Arctic you have the sea ice that is very white, you melt it back and now you expose a dark ocean or in the Sierra Nevada Mountains you are exposing a dark soil. Now the sunlight comes down, hits that dark soil or the dark ocean and now you're absorbing most of the energy that before was reflected back into space, and now what you've done is that's accelerating the warming because as soon as you melt back a little bit, you've changed from reflecting 90% of your energy to almost reflecting 90% to absorbing that energy. Then you're now heating up the ocean and you're heating up the ground.
+
+[01:10:04] Art Bell:  
+Mm-hmm.
+
+[01:10:04] Brenda Ekwurzel:  
+And then that hotter ground can in turn melt the adjacent ice or snow. And it just accelerates.
 
 [01:10:08] Art Bell:  
 All right, well, one question associated with that is: Is there a kind of a- is there a switch point, Doctor, when it's going to be too late?
@@ -724,7 +742,19 @@ Well, what we see is that no matter what, we have another degree Fahrenheit of w
 Sure.
 
 [01:45:50] Brenda Ekwurzel:  
-That's just a small change. We who live in the northern hemisphere, and on land, and if you're in the interior of the continent, you have much higher local average temperatures going up. And if you're in the Arctic, you are really, really warming up. So the polar bears and the ringed seal and the people who are living up there will see dramatic changes. And we ourselves, in where the United States is located, and especially Alaska, will see the Alaska residents will see more rapid warming than we will in the lower 48. And so we're parts of the world that will see a lot of change. And so when you see that type of heat, you've got to up the local temperatures much more for the average temperature. So, for example, the tri-state area. Okay, go ahead.
+That's just a small change. We who live in the northern hemisphere, and on land, and if you're in the interior of the continent, you have much higher local average temperatures going up. And if you're in the Arctic, you are really, really warming up. So the polar bears and the ringed seal and the people who are living up there will see dramatic changes. And we ourselves, in where the United States is located, and especially Alaska, will see the Alaska residents will see more rapid warming than we will in the lower 48. And so we're parts of the world that will see a lot of change. And so when you see that type of heat, you've got to up the local temperatures much more for the average temperature.
+
+[01:46:35] Art Bell:  
+Well, we could-
+
+[01:46:35] Brenda Ekwurzel:  
+So, for example, the tri-state area-
+
+[01:46:37] Art Bell:  
+On- I'm sorry.
+
+[01:46:38] Brenda Ekwurzel:  
+Oh, okay, go ahead.
 
 [01:46:39] Art Bell:  
 I'm sorry. We could get people from Alaska on here now, and they would tell you right now they're already seeing what they would describe as gigantic changes in their climate.

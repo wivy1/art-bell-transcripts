@@ -1204,13 +1204,19 @@ Absolutely, they concluded forgery. They didn't say, well, it could have been, i
 Well, whoever would be involved presumably would not have had a lot of time.
 
 [01:18:21] Christopher Ruddy:  
-Yeah, they apparently there was several days. Of course, as you know, it took about a week. There were several days apparently to put this together. The experts believe that they used known handwriting of Vince Foster and copied them. And of course, you know this machine that the White House has, the government has to simulate handwriting.
+Yeah, they apparently there was several days. Of course, as you know, it took about a week. There were several days apparently to put this together. The experts believe that they used known handwriting of Vince Foster-
+
+[01:18:33] Art Bell:  
+Mm-hmm.
+
+[01:18:33] Christopher Ruddy:  
+And copied them. And of course, you know this machine that the White House has, the government has to simulate handwriting.
 
 [01:18:41] Art Bell:  
-No, I did not.
+No, I did not. Well-
 
 [01:18:42] Christopher Ruddy:  
-Well, yes, they have high high high powered scanners and also pen machines that can mimic the president's signature. Well,
+Yes, they have high high high powered scanners and also pen machines that can mimic the president's signature. Well,
 
 [01:18:52] Christopher Ruddy:  
 More than that. And in fact, they believe that some of the words and sentences were so similar in stroke structure within the document itself that there's the possibility that in fact whole sentences were lifted from other documents.

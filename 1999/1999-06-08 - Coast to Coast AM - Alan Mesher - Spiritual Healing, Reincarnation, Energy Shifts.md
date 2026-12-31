@@ -220,10 +220,7 @@ Yep.
 And I was wondering. I know that you're not a research investigator or anything, but I was curious if maybe you could do a show on the ship that they found in the Ahora Gorge on Mount Ararat, or half of the ship. The other half is up on the mountain.
 
 [00:34:48] Art Bell:  
-Now I don't know that they actually found it.
-
-[00:34:52] Art Bell:  
-That's what I'm saying.
+Well, now. Now I don't know that they actually found it. That's-
 
 [00:34:53] Caller 2:  
 Yeah, they did.
@@ -662,7 +659,7 @@ Well, they're basically astrological cycles, and oh, they have to do with variou
 No, no, but you're suggesting the cycles are absolute, and if that is true, then no matter how we try, things are going to get worse before they get better. And how do we? Are you suggesting we can actually modify, change the cycles?
 
 [01:03:22] Alan Mesher:  
-Yes, absolutely, absolutely, because a cycle creates a certain energy, a certain dynamic gets created, but that doesn't mean it can't be altered by our action. We have power. We are not hopeless in this stuff. We have power to change anything that happens if we so-
+Yes, absolutely, absolutely, because a cycle creates a certain energy, a certain dynamic gets created, but that doesn't mean it can't be altered by our action. We have power. We are not hopeless in this stuff. We have power to change anything that happens if we so choose to take it.
 
 [01:03:38] Art Bell:  
 Yeah, but you're talking about planetary positions and their influence on human beings and what goes on in the world generally, right?
@@ -851,13 +848,19 @@ Trauma.
 Trauma. So in order to really be able to realize what you've achieved from doing what you did that was good, you've also got to face that negative, and you've got to release the trauma and convert that energy into positive within yourself.
 
 [01:17:25] Art Bell:  
-Alan-
+Alan, if-
 
 [01:17:25] Alan Mesher:  
 Then you get to reap the fruit of your labor.
 
 [01:17:28] Art Bell:  
-If our Creator intended for us to understand and participate in the process of reincarnation so we could grow, then why is it not a readily apparent thing to all of us on the planet? That is to say, how we are being affected in this life by past, our past life or past lives. If it was intended to be sort of an ongoing evolution of the human spirit, would we not have consciousness of the last life?
+If our Creator-
+
+[01:17:30] Alan Mesher:  
+Mm-hmm.
+
+[01:17:32] Art Bell:  
+Intended for us to understand and participate in the process of reincarnation so we could grow, then why is it not a readily apparent thing to all of us on the planet? That is to say, how we are being affected in this life by past, our past life or past lives. If it was intended to be sort of an ongoing evolution of the human spirit, would we not have consciousness of the last life?
 
 [01:18:04] Alan Mesher:  
 Not necessarily. Not necessarily. That's buried in the subconscious and only comes to light when people become ready to deal with it. It's not going to come up to be ready to be dealt with until you're really ready to deal with something. Let me give you another example that's fairly similar to the one I just gave you. In a workshop some time ago in Illinois, this fellow came in that had had testicular cancer, and unfortunately a few years before this workshop he had had a testicle removed and part of the lymph nodes in his groin.
@@ -994,10 +997,16 @@ And what you hear was this leaking air coming out of the poodle. We rushed it to
 Wow
 
 [01:33:42] Alan Mesher:  
-that meditation. So I said, "Wow, there's really something to this. Maybe I can do something."
+that meditation. So I said, "Wow, there's really something to this."
 
-[01:33:46] Art Bell:  
-All right. All right. Let's talk about this healing for a second. I've got an Electronic Telegraph story in front of me. Ah, that just cleared the wires, and it's entitled "Doctors Put Faith in the Healing Touch." Healers are increasingly working alongside conventional practitioners with positive results, and they talk about Doctor Craig Brown in Sussex, who actually now employs healing in his own practice. But you know what he says about the power? He says, "Energy colon the therapist does not heal; he is a facilitator who allows energy to flow and to be used by patients to repair themselves." Would you argue with that?
+[01:33:45] Art Bell:  
+All right, Alan.
+
+[01:33:45] Alan Mesher:  
+"Maybe I can do something."
+
+[01:33:47] Art Bell:  
+All right. Let's talk about this healing for a second. I've got an Electronic Telegraph story in front of me. Ah, that just cleared the wires, and it's entitled "Doctors Put Faith in the Healing Touch." Healers are increasingly working alongside conventional practitioners with positive results, and they talk about Doctor Craig Brown in Sussex, who actually now employs healing in his own practice. But you know what he says about the power? He says, "Energy colon the therapist does not heal; he is a facilitator who allows energy to flow and to be used by patients to repair themselves." Would you argue with that?
 
 [01:34:41] Alan Mesher:  
 I think that's fairly accurate, but I don't think it's completely accurate because what it's also saying is that the healer is just a conduit of the energy and nothing more, and that whatever is going on with the client has little to do with any skill in the healer.
@@ -1228,7 +1237,13 @@ For a few minutes, anyway. But let me tell you, you know, I'm not conducting a r
 I know, but it's a good parallel, though.
 
 [01:45:58] Alan Mesher:  
-I know it seems to be on the surface, but it truly isn't because I'm working in a much more rational, much more sedate, much more calm atmosphere where we're just talking, and I'm saying. And but I am. I'll tell you, one of the things that happens: my voice will shift. It gets very soft, and it becomes very gentle, and it becomes very soothing, and it takes people into the places inside them where they have to go to face the stuff, to bring it up and release it. I'm very good and very adept at getting people into those places, and if that's the placebo, give me more. Give me more, because you know, if that's what all it is, it's still working and it's doing great. But
+I know it seems to be on the surface, but it truly isn't because I'm working in a much more rational, much more sedate, much more calm atmosphere where we're just-
+
+[01:46:10] Art Bell:  
+Mm.
+
+[01:46:10] Alan Mesher:  
+Talking, and I'm sa- and, but I am. I'll tell you, one of the things that happens: my voice will shift. It gets very soft, and it becomes very gentle, and it becomes very soothing, and it takes people into the places inside them where they have to go to face the stuff, to bring it up and release it. I'm very good and very adept at getting people into those places, and if that's the placebo, give me more. Give me more, because you know, if that's what all it is, it's still working and it's doing great. But
 
 [01:46:41] Art Bell:  
 I don't think anybody's arguing about the fact that it works. It does work.
@@ -1252,10 +1267,10 @@ Oh, it's absolutely a real force. I've had-I've-and I've done experiments. All r
 All right, all right. Hold, hold that thought, Alan. We'll be right back. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [01:49:19] Art Bell:  
-Gordon Lightfoot. Good morning. It's great to be here. Alan Mesher is my guest, and he's a healer. All right, my guest
+Gordon Lightfoot. Good morning. It's great to be here. Alan Mesher is my guest, and he's a healer.
 
 [01:49:38] Art Bell:  
-is Alan Mesher. He is a healer. Now we're about to go to the phones, but with one caveat. On this program, I do not do astrological readings. I do not do healings. I do not do readings. I don't do any of that on the radio. But if you wish to discuss, power, this, whatever it is with Alan Mesher, then you are more than welcome to call, or any aspect of it. But we're not actually going to do any of this on the air. I don't do that on my show for some reason. I've just never felt it was productive. Very interesting for the person calling in, kind of boring for everybody listening. So I don't do that on the air when we're doing interviews. Aside from that, if you have any questions for Alan Mesher, we're about to go to the phones. I do want to ask him about one thing though, Alan. Are you familiar with the discipline that is called remote viewing?
+All right, my guest is Alan Mesher. He is a healer. Now we're about to go to the phones, but with one caveat. On this program, I do not do astrological readings. I do not do healings. I do not do readings. I don't do any of that on the radio. But if you wish to discuss, power, this, whatever it is with Alan Mesher, then you are more than welcome to call, or any aspect of it. But we're not actually going to do any of this on the air. I don't do that on my show for some reason. I've just never felt it was productive. Very interesting for the person calling in, kind of boring for everybody listening. So I don't do that on the air when we're doing interviews. Aside from that, if you have any questions for Alan Mesher, we're about to go to the phones. I do want to ask him about one thing though, Alan. Are you familiar with the discipline that is called remote viewing?
 
 [01:50:39] Alan Mesher:  
 Yes.
@@ -1387,7 +1402,7 @@ Call it what you—these are just words and terms.
 Right.
 
 [01:56:29] Alan Mesher:  
-We're talking about an energy.
+We're talking about an energy. Call it what you will.
 
 [01:56:30] Caller 7 (Carrie):  
 I also found that by pressing the frontal nasal veins in your head, you can see this light that's coming from the incisive canal, which runs through all your teeth and through your bones, where this great source of this electricity and light is from, and I think that would be a great thing for you, Art, to tell Terence to do because he can track that himself, and then send that electricity, which is so much in the brain, to surround the tumor itself, and actually electrocute the cancer cells. It's one of the things Dean had told me that he had done.
@@ -1414,7 +1429,7 @@ And after taking so many, it actually zapped me to where I couldn't heal myself 
 What does it feel like?
 
 [01:58:40] Caller 8 (Chris):  
-I had to stop this person in the middle of it because I didn't want to think that I was doing it myself. But he would kind of check you out, look you over, and then he would ask you a few questions as to, you know, what type of nutrition you're taking, what activities? Well, I was down to where he wanted to change diets and stuff like that too. But he, I had a candidus on my skin that was the worst he'd ever seen, and so that's why he changed what I was eating. But he sat me and he started kind of moving without touching me, real close, maybe 6 inches away, down through my limbs, and it was like I have a right knee that is just totally wasted, and the left one has been holding all the support, so it has like an arthritic condition going on. And while he's working on my right knee for a while, my left knee is moving over, and I had to stop him in the middle of it to ask him if that is what was supposed to be going on because it was like a magnetic pull. And what it is is we all are little balls of energy, no matter what. And but if it's not flowing freely and circulating freely, the blocks that Alan was talking about, they have to be unblocked. So then he would lay you down on the table, and do like acupressures on you, actually touching you, and kind of jiggling me a little bit here above my shoulders and down through your body. And then he would do the up above, quite a you know few inches away. And you can feel him even though you're so relaxed with your eyes closed. You know where he is even though he's not touching you at all. And the very first experience, because I had four treatments of this, this man told me just treat it with respect, and I didn't know quite what he meant. But for the first time in two years, I could actually walk without a limp. But you know, you say that maybe the mind has a lot to do with it. It does. You have to want to be healed. I was so accepting to this that within four, I walked for the first time.
+I had to stop this person in the middle of it because I didn't want to think that I was doing it myself. But he would kind of check you out, look you over, and then he would ask you a few questions as to, you know, what type of nutrition you're taking, what activities? Well, I was down to where he wanted to change diets and stuff like that too. But he, I had a candidus on my skin that was the worst he'd ever seen, and so that's why he changed what I was eating. But he sat me and he started kind of moving without touching me, real close, maybe 6 inches away, down through my limbs, and it was like I have a right knee that is just totally wasted, and the left one has been holding all the support, so it has like an arthritic condition going on. And while he's working on my right knee for a while, my left knee is moving over, and I had to stop him in the middle of it to ask him if that is what was supposed to be going on because it was like a magnetic pull. And what it is is we all are little balls of energy, no matter what. And but if it's not flowing freely and circulating freely, the blocks that Alan was talking about, they have to be unblocked. So then he would lay you down on the table, and do like acupressures on you, actually touching you, and kind of jiggling me a little bit here above my shoulders and down through your body. And then he would do the up above, quite a you know few inches away. And you can feel him even though you're so relaxed with your eyes closed. You know where he is even though he's not touching you at all. And the very first experience, because I had four treatments of this, this man told me just treat it with respect, and I didn't know quite what he meant. But for the first time in two years, I could actually walk without a limp. But you know, you say that maybe the mind has a lot to do with it. It does. You have to want to be healed. I was so accepting to this that within four, I walked for the first time in four years.
 
 [02:00:52] Art Bell:  
 All right, but to sum up, beyond any shadow of a doubt, you felt.

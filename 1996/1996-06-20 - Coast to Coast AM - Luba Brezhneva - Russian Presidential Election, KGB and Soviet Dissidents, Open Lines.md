@@ -1783,19 +1783,19 @@ No. No, I don't.
 I think that's portrayed in the media, but if you talk to people on the streets, they don't seem to. I don't run into that. Everybody's very concerned about the country, and they do want to make a correction.
 
 [02:17:21] Art Bell:  
-Well, you've got. How do you account for the polls, Barb?
+Mm-hmm. Well, you've got- How do you account for the polls, Barb?
 
 [02:17:25] Caller 24 (Barb):  
 I've never been called in a poll.
 
 [02:17:27] Art Bell:  
-So, so because they never
+So th- so, so because they never-
 
-[02:17:29] Caller 24 (Barb):  
-Washington D.C.
+[02:17:27] Caller 24 (Barb):  
+Did they call everybody living in Washington, D.C.?
 
 [02:17:30] Art Bell:  
-So because they never called you, they're wrong.
+So because they never called you, they're wrong?
 
 [02:17:32] Caller 24 (Barb):  
 No, but who are they polling? They never identify where they've called the geographic area.

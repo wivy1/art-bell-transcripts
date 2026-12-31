@@ -1277,7 +1277,13 @@ Yes, yes, all of that is true. But objectively, if you look at both sides, I don
 [02:07:07] Michio Kaku:  
 Well, it's a race against time. We do have, I think, a few decades to go before we hit the point of no return, where the degradation of the atmosphere and the oceans will be so severe that nobody will be able to reverse it. I think we still have a window, but the window is closing pretty rapidly. But my attitude is, well, we have to organize.
 
-We take all the information. We need a political answer. One, about that tool, not only to converse with each other and entertain each other, but also to be part of the political process, to influence candidates, to influence initiatives. You know, we physicists helped to create the internet to fight a nuclear war. It was to be used to you know rebuild America after World War III.
+We take all the information. We need a political answer. One, about that tool, not only to converse with each other and entertain each other, but also to be part of the political process, to influence candidates, to influence initiatives. You know, we physicists helped to create the internet-
+
+[02:07:47] Art Bell:  
+Yes, you did.
+
+[02:07:47] Michio Kaku:  
+To fight a nuclear war. It was to be used to you know rebuild America after World War III.
 
 [02:07:54] Art Bell:  
 Is that really what the beginning of it was?

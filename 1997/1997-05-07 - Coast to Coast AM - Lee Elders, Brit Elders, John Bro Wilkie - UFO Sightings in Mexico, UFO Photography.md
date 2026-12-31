@@ -488,13 +488,16 @@ But now humans.
 Now humans, yes.
 
 [00:46:36] Art Bell:  
-I hope there are not any reports of humans who have lived after the blood has been drained from them.
+I hope there are not any reports of humans who have lived after the blood has been drained from them, are there?
 
 [00:46:42] Brit Elders:  
-Not that we've heard of. No, no.
+Not that we've heard of.
 
-[00:46:47] Art Bell:  
-Huh. Good. If you had to make a guess about this creature, and I know, I've had a million emails and faxes from people who say, you know, people up in America right now laugh about this. It's on T-shirts and coffee cups, and you know, they chuckle about it. But when you bring the subject up in Mexico, nobody laughs.
+[00:46:44] Lee Elders:  
+No, no.
+
+[00:46:45] Art Bell:  
+Uh-huh. Good. If you had to make a guess about this creature, and I know, I've had a million emails and faxes from people who say, you know, people up in America right now laugh about this. It's on T-shirts and coffee cups, and you know, they chuckle about it. But when you bring the subject up in Mexico, nobody laughs.
 
 [00:47:08] Lee Elders:  
 It's very serious in Mexico, also Puerto Rico and other areas. In that they've had experience, especially some of these poor villages, people that do not have too much, especially indoor plumbing. They now form groups to go out at night. They're very frightened by it.
@@ -577,8 +580,11 @@ Right.
 [00:51:48] Art Bell:  
 So if things are flying around in our airspace that they don't recognize or understand, aren't they supposed to go and investigate them, no matter what?
 
-[00:51:57] Lee Elders:  
-One would think so. But that's also a two-edged sword. If it's flying around in our airspace, that means they can't protect the airspace.
+[00:51:57] Brit Elders:  
+One would think so.
+
+[00:52:00] Lee Elders:  
+But that's also a two-edged sword. If it's flying around in our airspace, that means they can't protect the airspace.
 
 [00:52:06] Art Bell:  
 And so the oh, that's a good point. And so you think if they cannot do anything about it,
@@ -641,13 +647,22 @@ Right.
 But the ozone problem was extreme the last three days. They had ozone alerts.
 
 [00:58:24] Art Bell:  
-Well, this runs us into another pet theory, and that is, as you well know. Linnault-How investigates them all the time. We have animal mutilations, mutilations of cows, that are just mind-boggling, done with high heat and precision. Certain parts of these animals removed, generally reproductive organs, that sort of thing. And generally, these are associated with UFO reports. Even, even to the degree of cows seen rising by eyewitnesses in beams of light, that kind of thing. Now, the following question presents itself: If you were going to be monitoring this planet for its ecological state, you would need samples like this, and you would, and in the reproductive organs of cows, you would find satisfactory samples to monitor where we are ecologically, and we may well be on the brink of something, and so there is a theory that one of the reasons they, in quotes, are here is to monitor where we are and when we're about to go over the bridge, ecologically. Makes sense.
+Well, this runs us into another pet theory, and that is, as you well know. Linnault-How investigates them all the time. We have animal mutilations, mutilations of cows, that are just mind-boggling, done with high heat and precision. Certain parts of these animals removed, generally reproductive organs, that sort of thing. And generally, these are associated with UFO reports. Even, even to the degree of cows seen rising by eyewitnesses in beams of light, that kind of thing. Now, the following question presents itself: If you were going to be monitoring this planet for its ecological state, you would need samples like this, and you would, and in the reproductive organs of cows, you would find satisfactory samples to monitor where we are ecologically, and we may well be on the brink of something, and so there is a theory that one of the reasons they, in quotes, are here is to monitor where we are and when we're about to go over the bridge,
+
+[00:59:44] Brit Elders:  
+Mm-hmm.
+
+[00:59:45] Art Bell:  
+Ecologically. Makes sense?
 
 [00:59:46] Brit Elders:  
 Yeah, makes a lot of sense.
 
 [00:59:46] Lee Elders:  
 Oh, definitely, absolutely.
+
+[00:59:49] Art Bell:  
+Hm.
 
 [00:59:49] Lee Elders:  
 It's, I mean, what a better way to monitor human life than to monitor the food chain that we're involved with, or water or air, at one time we felt Mexico City the height of the flap in that area was primarily because you have such a desperate situation there for living conditions because of this valley you're in because of the bad air water etc that perhaps they were just monitoring that situation but then it expanded from there to volcanoes to solar eclipses we also have seven video clips showing unknown activity near television and radio towers in the near field so to speak.
@@ -863,10 +878,10 @@ Seeing, I don't have a camera. I would go constantly over to Martha's house. She
 I reacted to it. All right. Yes.
 
 [01:18:57] John Bro Wilkie:  
-Okay. Now the thing about this picture, when this object or objects, pair of objects, passed through the frame, it went through in a frame and a half. This wasn't something that just kind of zoomed by on its leisure. If you know anything about the cameras, there's approximately 30 frames per second. That's
+Okay. Now the thing about this picture, when this object or objects, pair of objects, passed through the frame, it went through in a frame and a half. This wasn't something that just kind of zoomed by on its leisure. If you know anything about the cameras, there's approximately 30 frames per second.
 
 [01:19:17] Art Bell:  
-Correct.
+That's correct.
 
 [01:19:18] John Bro Wilkie:  
 In a digital frame.

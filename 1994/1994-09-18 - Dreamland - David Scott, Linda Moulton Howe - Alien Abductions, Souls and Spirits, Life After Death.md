@@ -73,7 +73,13 @@ Do you think that this is anything to be actually afraid of?
 [00:09:36] Unknown Speaker 1 (recording):  
 I guess it's a human thing. It must be because spiritually, I feel like I'm tied into God and things like that. But each time you're abducted, you don't get self-assured. It's not like, 'Okay, I've been abducted several times. I'm coming back. I'm going to be okay.' Each time they take you, you don't- you wonder if you're ever coming back, because there's nothing to guarantee. They don't talk to you. They don't tell you, 'It's okay. We're just taking you for this and this, and we'll bring you back.' It's the most isolated, loneliest feeling any person can experience because you're in an environment that is somewhere else that you can't do anything about. You don't know where you're at or how it works. You just know one minute you see something, they're taking you through the doors, taking you through the walls, through the windows.
 
-Oh, you feel relieved when you return, but you're traumatized when you return, usually with losing time. Right? Not always. Not always. It depends if you're looking at a clock or what. You know, if you can keep track of it.
+Oh, you feel relieved when you return, but you're traumatized when you return.
+
+[00:10:42] Linda Moulton Howe (recording):  
+Usually with missing time, right?
+
+[00:10:44] Unknown Speaker 1 (recording):  
+Not always. Not always. It depends if you're looking at a clock or what. You know, if you can keep track of it.
 
 [00:10:55] Linda Moulton Howe (recording):  
 Now, in terms of people who are hearing about the abduction syndrome and conferences in which there are discussions with abductees and with researchers and investigators, if you were personally, from the basis of multiple interactions with this, whatever this non-human intelligence or non-human intelligences are, were to just speculate on how things might unfold in the future about whether we're going to have some kind of public interaction, what would you speculate?

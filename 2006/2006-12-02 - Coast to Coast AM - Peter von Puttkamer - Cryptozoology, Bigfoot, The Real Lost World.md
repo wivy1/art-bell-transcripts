@@ -407,7 +407,13 @@ Peter, the other thing is this is it's not just New Jersey. It's not just the Am
 Well, certainly in the wing creatures, I mean, you know, the Texas big bird, and I mean, those things have been tied in. The Thunderbird, of course, and there was that sighting. I'm sure you covered back in 2004, I believe. That was, you know, incredible sighting up in Alaska of a some creature with a 15-foot wingspan, sighted by a pilot and the passengers, and two independent sighters on the ground, and they described it as looking like something out of Jurassic Park.
 
 [00:59:55] Art Bell:  
-No, you know, how could I have missed that? No, the answer is no. I guess you're going to have to tell me about that one. Something out of Jurassic Park, huh? All right. Peter von Puttkamer is my guest. He's an adventurer, kind of guy who heads off into the wild and tries to put a face, a fact, on these otherwise mythological creatures. From Manila in the Philippines. I'm Art Bell. It is. My guest is Peter von Puttkamer. Now, Peter puts together expeditions, camera crews, groups going out and looking for things like the Jersey Devil, a Bigfoot, and various other monsters. He was getting all set to tell us about one, which he will indeed do in just one moment. Don't move. Don't move.
+No, you know, how could I have missed that? No, the answer is no. I guess you're going to have to tell me about that one.
+
+[01:00:02] Peter von Puttkamer:  
+Sure.
+
+[01:00:02] Art Bell:  
+Something out of Jurassic Park, huh? All right. Peter Puttkamer is my guest. He's an adventurer, kind of guy who heads off into the wild and tries to put a face, a fact, on these otherwise mythological creatures. From Manila in the Philippines. I'm Art Bell. It is. My guest is Peter von Puttkamer. Now, Peter puts together expeditions, camera crews, groups going out and looking for things like the Jersey Devil, a Bigfoot, and various other monsters. He was getting all set to tell us about one, which he will indeed do in just one moment. Don't move. Don't move.
 
 [01:01:05] Art Bell:  
 Once again, Peter, Peter von Puttkamer, Peter, welcome back. And we were about to talk about something seen in Alaska, and somehow that one got past me. What? Tell me.
@@ -487,11 +493,14 @@ You found this place?
 [01:07:20] Peter von Puttkamer:  
 So we went there. It's you know it's known. It's on the borders of Guyana, Brazil, and Venezuela. It's one of the oldest places on Earth. It's 3.5 billion years old. This is where Africa and South America were ripped apart.
 
-[01:07:39] Peter von Puttkamer:  
-Huh.
+[01:07:39] Art Bell:  
+Uh-huh.
+
+[01:07:40] Peter von Puttkamer:  
+And-
 
 [01:07:41] Art Bell:  
-And how do you even? I mean, where is it recorded? What did you use for a reference to even know where to go?
+How do you even? I mean, where is it recorded? What did you use for a reference to even know where to go?
 
 [01:07:48] Peter von Puttkamer:  
 Well, it's been speculated for some time. You know, what is the plateau? Because people, you know, they read about this land forgotten by time, and they wondered, well, where did Arthur Conan Doyle, the author of Sherlock Holmes, where did he come up with this place? And people have speculated about Brazil because, and I can tell you a bit about that, Colonel Fawcett, a legendary Amazonian explorer who was looking for Atlantis, lost cities of gold. He was looking. He had run-ins with dinosaurs and giant anacondas. He was a friend of Doyle's and certainly influential in this story. But when you look into it, all the facts seem to point to this place. And there's a clue in the book, "The Lost World," where one of the characters, Lord Roxton, he points to a map and he says, "Down here in the Amazon, where the three countries meet, this is a place where anything could exist. Anything is possible." And well, the place where the three countries meet is Mount Roraima. And if you look at it, I mean, it's a 9,200-foot plateau, and it rises over a mile above the surrounding jungle.
@@ -548,10 +557,22 @@ Yeah. And so, what I wanted to do on this trip, and I would say my grandest adve
 Good for you! I love high definition. It's one thing I'm missing terribly over here. High definition is an absolute new world into whatever is being shot. It's just wonderful.
 
 [01:16:39] Peter von Puttkamer:  
-Oh, it's phenomenal. I mean, we're going to be premiering the show on a big screen here in Los Angeles tomorrow night, actually, and it's just fabulous. Even like 40, 30, 40 feet across, it still looks amazing. And no,
+Oh, it's phenomenal. I mean, we're going to be premiering the show on a big screen here in Los Angeles tomorrow night, actually, and it's just fabulous. Even like 40, 30, 40 feet across, it still looks amazing. And, um, no one-
 
 [01:16:57] Art Bell:  
-Well, Peter, I've got to ask you. Don't have to answer because the you know you're very close to the debut. But did you? I've got to try. Did you catch anything on film that you've been describing?
+Well, Peter, I've got to ask. You don't have to answer-
+
+[01:17:00] Peter von Puttkamer:  
+Yeah.
+
+[01:17:00] Art Bell:  
+-because the, you know, you're very close to the debut. But did you-
+
+[01:17:04] Peter von Puttkamer:  
+Yeah.
+
+[01:17:06] Art Bell:  
+I've got to try. Did you catch anything on film that you've been describing?
 
 [01:17:13] Peter von Puttkamer:  
 Well, this is what I'm going to tell you. I think if we caught a dinosaur, you might have heard about it by now.
@@ -620,10 +641,22 @@ Well, I just want to yes, we did, but it was unexpected, and it may lead us to c
 What?
 
 [01:23:28] Peter von Puttkamer:  
-So I what what what I'm going to get to that in a second. What we did look at, what we did really look at, because you have to understand that Colonel Fawcett, who was a friend of Conan Doyle's, described in his journal shooting a 62-foot anaconda, very close to that area. So we wanted to pursue that and find out. And we have Dean is actually setting up camera traps and so on to see what he can capture. There's also the 23-foot Orinoco crocodile that weighs as much as a Honda Civic, and so our question was, could some of these tales be related to existing animals, to giant versions of these huge reptiles that we know exist there? And you know, that was very intriguing because Colonel Fawcett describes a Diplodocus, a huge brontosaurus-like creature that he spotted in the swamps there. There was a sighting by a European in the 1950s in the lagoon of a plesiosaur-like creature. We also had descriptions from like not villagers but actual guides and game people on one of in one of the wildlife refuge areas we were in who were telling you know as a child seeing anaconda coming up to a man's hip in thickness so a school bus had to stop to let it cross so this thing was at least 60 feet long it's like a thicker than a telephone pole around so if you start to think about dinosaurs and these you know what these could be then you know maybe they relate you know to anaconda tales and that's part of what we were investigating are you know That
+So I what what what I'm going to get to that in a second. What we did look at, what we did really look at, because you have to understand that Colonel Fawcett, who was a friend of Conan Doyle's, described in his journal shooting a 62-foot anaconda, very close to that area. So we wanted to pursue that and find out. And we have Dean is actually setting up camera traps and so on to see what he can capture. There's also the 23-foot Orinoco crocodile that weighs as much as a Honda Civic, and so our question was, could some of these tales be related to existing animals, to giant versions of these huge reptiles that we know exist there? And you know, that was very intriguing because Colonel Fawcett describes a Diplodocus, a huge brontosaurus-like creature that he spotted in the swamps there. There was a sighting by a European in the 1950s in the lagoon of a plesiosaur-like creature. We also had descriptions from like not villagers but actual guides and game people on one of in one of the wildlife refuge areas we were in who were telling you know as a child seeing anaconda coming up to a man's hip in thickness so a school bus had to stop to let it cross so this thing was at least 60 feet long it's like a thicker than a telephone pole around so if you start to think about dinosaurs and these you know what these could be then you know maybe they relate you know to anaconda tales, and that's part of what we were investigating, are, you know, that angle.
 
 [01:25:30] Art Bell:  
-Here's a question, just off the hip, before we get to this big thing you want to talk about. Look, Peter, suppose you had actually found dinosaurs. Suppose you had actually found something that eats people. I mean, were you prepared to deal with something of that kind? I mean, did you take along a lot of guns, a lot of something to protect yourself?
+Here's a question, just off the hip-
+
+[01:25:32] Peter von Puttkamer:  
+Yeah.
+
+[01:25:32] Art Bell:  
+-before we get to this big thing you want to talk about.
+
+[01:25:35] Peter von Puttkamer:  
+Yeah.
+
+[01:25:36] Art Bell:  
+Look, Peter, suppose you had actually found dinosaurs. Suppose you had actually found something that eats people. I mean, were you prepared to deal with something of that kind? I mean, did you take along a lot of guns, a lot of something to protect yourself?
 
 [01:25:55] Peter von Puttkamer:  
 Well, I don't know. I don't think that would have gone across too well with the Venezuelan paramilitary forces that are ever present when you're down there. So-

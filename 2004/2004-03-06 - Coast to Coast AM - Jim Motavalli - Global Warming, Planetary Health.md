@@ -76,7 +76,13 @@ Are they?
 Yes.
 
 [00:26:27] Caller 1:  
-Well, you're talking about yours like it's somewhat intense or something. I mean, I have heard on your show before that some of those kind of things can induce hallucin hallucinations and that kind of thing.
+Well, you're talking about yours like it's somewhat intense or something. I mean,
+
+[00:26:32] Art Bell:  
+It appears to be pretty intense.
+
+[00:26:32] Caller 1:  
+I have heard on your show before that some of those kind of things can induce hallucin hallucinations and that kind of thing.
 
 [00:26:39] Art Bell:  
 Well, one never knows.
@@ -121,7 +127,7 @@ I'm all right, sir.
 Listen, I was listening to your story about the antenna, and I just wanted to relay a quick story to you about a friend of mine.
 
 [00:28:38] Art Bell:  
-All right, get right into the phone and yell at us. You're not true.
+All right, get right into the phone and yell at us. You're not too loud.
 
 [00:28:40] Caller 2:  
 Okay, I'm sorry, Art.
@@ -1356,10 +1362,13 @@ To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The fi
 I wonder if that's what we've done, you know, break the chain. Cynthia in Newburgh, Indiana says, "Hey, Art, top news story during the break was a hundred mile an hour winds in Denver, Colorado." She heard that she says on ABC. I don't know if it's true, but if it is, it wouldn't surprise me. You know, inevitably, I'm sure this will sound like an anti-Bush segment. It's not really. I'm a libertarian. You know, President Bush is all right, even with regard to the Iraq War. If he did that for oil, I said that shockingly on a previous show. You know, he did it in our best interests, which is what you would expect a U.S. president to do: act in the best interests of the people that he governs. I mean, that's what a president does, right? So I think he's doing that. However, you know, you just can't talk about this topic ultimately without talking about politics and the Bush administration. Of course, is thought to be an oil administration. There's lots in the family, and you know, it's just one of those things. And I guess they are to some degree. Well, they have not been real warm with regard to the Kyoto Treaty or anything else that would have an impact on oil consumption, have an impact on our economy, and rightfully so. Presidents are elected and tossed out of office based on economic performance. So obviously, things that would degrade economic performance are not good. So that tells you, I guess, why they're acting in the way they're acting. You want to give me your take on this, Jim?
 
 [01:51:56] Jim Motavalli:  
-Well, I can understand why presidents are worried about the economic effect of global warming.
+Well, I can understand why presidents are worried about the economic effect of global warming. Certainly,
 
-[01:52:03] Jim Motavalli:  
-Certainly, it has the potential to be catastrophic. But it has the potential to be catastrophic whether we do something about it or even if we don't. And I think the long-term effects, if we don't do anything, are much greater than the economic disruption if we start taking action now. And people like Lester Brown of the Worldwatch Institute have outlined how many of the sustainable changes we could make actually have net economic positives. I think we should be looking at solar power. I think we should be looking at wind power. I think we should be looking at a hydrogen energy economy fueled by these technologies.
+[01:52:04] Art Bell:  
+Yeah. Yeah.
+
+[01:52:05] Jim Motavalli:  
+It has the potential to be catastrophic. But it has the potential to be catastrophic whether we do something about it or even if we don't. And I think the long-term effects, if we don't do anything, are much greater than the economic disruption if we start taking action now. And people like Lester Brown of the Worldwatch Institute have outlined how many of the sustainable changes we could make actually have net economic positives. I think we should be looking at solar power. I think we should be looking at wind power. I think we should be looking at a hydrogen energy economy fueled by these technologies.
 
 [01:52:46] Art Bell:  
 But we're not.
@@ -1706,7 +1715,13 @@ A wild card line. You're on the air with Jim Motavalli. Hello.
 Hi, Art and Jim. I've been listening to you for years. Hey, I've got two questions. One is regarding the ozone layer that this orchestrated. I I my feeling is it might be an orchestrated hoax. This depletion of ozone. Am I on?
 
 [02:17:55] Jim Motavalli:  
-Yes, you're on, and let me just tell you that it's not an organized hoax. The holes in the ozone layer have been very, very real. They've caused large increases in skin cancer in places like Australia and New Zealand.
+Yes, you're on, and-
+
+[02:17:57] Caller 11:  
+Okay.
+
+[02:17:57] Jim Motavalli:  
+Let me just tell you that it's not an organized hoax. The holes in the ozone layer have been very, very real. They've caused large increases in skin cancer in places like Australia and New Zealand.
 
 [02:18:09] Art Bell:  
 True.

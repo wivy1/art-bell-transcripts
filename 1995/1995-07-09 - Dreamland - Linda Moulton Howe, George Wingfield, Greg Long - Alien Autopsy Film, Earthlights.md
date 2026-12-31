@@ -12,7 +12,19 @@ Good evening. It is Sunday evening and this indeed is Dreamland. If you're just 
 
 First, way out in Seattle, is Linda Moulton Howe, and Linda is at the MUFON convention, a big confab going on up in the Seattle area. Obviously, of the big people in the UFO world, and so since we have a reporter on the spot, that's where we'll go in just a moment. That will be first.
 
-Hello, Linda. Are you there, Linda? Oh, gee, have we lost Linda? Let's try this again. Hello, Linda. All right, Linda. Oh, you are there.
+Hello, Linda. Are you there, Linda? Oh, gee, have we lost Linda? Let's try this again. Hello, Linda.
+
+[00:02:51] Linda Moulton Howe:  
+Yeah. Art?
+
+[00:02:52] Art Bell:  
+Linda.
+
+[00:02:52] Linda Moulton Howe:  
+Hear me?
+
+[00:02:52] Art Bell:  
+Oh, you are there.
 
 [00:02:53] Linda Moulton Howe:  
 Yeah, we've never left the phone. Maybe there was a button on your end or something that just didn't get pushed. We're right here.
@@ -33,7 +45,13 @@ Oh, wonderful!
 It is KSTP AM, Minneapolis, Saint Paul, Minnesota, 50,000 watts, covering a good part of the central part of the country. So I wanted to get that. Thank you, Linda.
 
 [00:04:09] Linda Moulton Howe:  
-Right, and we also are sitting in a city where there's another 50,000-watt AM 1000, KOMO, that's carrying Dreamland right now. You did. This is one of these areas where we're always getting reports from lights to abductions to animal mutilations to the possible Bigfoot screams that we were discussing a month ago, but this weekend the subject that I think has captured everyone's imagination is what happened in Roswell, New Mexico, in 1947. And is there a factual basis for looking at the film that's going to be released concerning the controversial Ray Santilli Merlin Productions purchase 16-millimeter film that we have discussed on Dreamland with Ray, with everybody from Stanton Friedman to many others, including Dan Silver, who saw that London screening?
+Right, and we also are sitting in a city where there's another 50,000-watt AM 1000, KOMO, that's carrying Dreamland right now, and-
+
+[00:04:18] Art Bell:  
+You bet.
+
+[00:04:19] Linda Moulton Howe:  
+This is one of these areas where we're always getting reports from lights to abductions to animal mutilations to the possible Bigfoot screams that we were discussing a month ago, but this weekend the subject that I think has captured everyone's imagination is what happened in Roswell, New Mexico, in 1947. And is there a factual basis for looking at the film that's going to be released concerning the controversial Ray Santilli Merlin Productions purchase 16-millimeter film that we have discussed on Dreamland with Ray, with everybody from Stanton Friedman to many others, including Dan Silver, who saw that London screening?
 
 With me right now is George Wingfield, who is from England, was here and one hour ago presented to the 500-some MUFON assembly approximately five black-and-white photographs of a being that is seen lying on some kind of a table. There is no hair. It is nude. The head is much larger in proportion to a human head, but many other parts of this torso are human-like. There are six distinct fingers on the hands, and there are six distinct toes on the foot. The eyes are larger. It- these appear to be photographs from the autopsy.
 
@@ -52,7 +70,7 @@ Hi, George.
 What would you right now say is the very best argument for the veracity of this film, given the fact that Congressman Schiff and possibly other congressmen have been being shown this Ray Santilli film as recently as the last two weeks in Washington?
 
 [00:07:02] George Wingfield:  
-Well, there are several things about this film which are very curious indeed, and we have to consider very carefully. When the autopsy sequence was screened on May 5 in London, Ray Santilli invited one of England's leading pathologists to view this and give an opinion on what he saw. People have denigrated Ray Santilli at the event. Charlotte Ford, only emerged later. They'd invited the pathologist along, and this doesn't strike me as being the action of a guilty man. He's trying to put across a scam.
+Well, there are several things about this film which are very curious indeed, and we have to consider very carefully. When the autopsy sequence was screened on May 5 in London, Ray Santilli invited one of England's leading pathologists to view this and give an opinion on what he saw. People have denigrated Ray Santilli and said that he's a charlatan, a fraud and everything else. But this only emerged later, that he'd invited the pathologist along, and this doesn't strike me as being the action of a guilty man. He's trying to put across a scam.
 
 Now it's interesting to know what the pathologist actually thought of this autopsy sequence. First of all, he thought we're definitely dealing with a dead body. We're not dealing with any kind of a plastic dummy or a totally contrived Hollywood dummy or something of this kind made to look like an alien. Now, although it has a lot of human characteristics, it also does look very peculiar, as Linda has just described. The figure's about five foot tall, which is not you know is rather larger than we'd expect an alien gray to be the traditional description. It has a large head, but it's not that large. It has very large eyes, which apparently had some kind of a dark membrane across them. Which during the autopsy is scraped off into a bowl by the surgeon, who evidently looks as if he's done this before. There are various other features like the six fingers, six toes on each hand and foot. It appears to be a female. There is no head hair or body hair at all.
 
@@ -77,7 +95,13 @@ And when you see a close-up on the foot, especially, it is definitely like looki
 Linda, are these photographs of reasonable quality?
 
 [00:10:57] Linda Moulton Howe:  
-They're very high quality, actually. George has two very good photographs that Ray Santilli gave him of the foot, and another of, I believe, it was the head. We also have what we were describing in the six photographs that were shown here at MUFON. They were actually taken from apparently documentary footage that's being prepared by M4 in England, right? Channel Channel Four, yes, M4. The freeway, Channel Four in England for release, I believe, in August. And this was a trailer for this upcoming film. And some enterprising person videotaped and then put out in the computer scanned images, and that was part of what you were showing today.
+They're very high quality, actually. George has two very good photographs that Ray Santilli gave him of the foot, and another of, I believe, it was the head. We also have what we were describing in the six photographs that were shown here at MUFON. They were actually taken from apparently documentary footage that's being prepared by M4 in England, right?
+
+[00:11:22] George Wingfield:  
+Oh, Channel Four.
+
+[00:11:23] Linda Moulton Howe:  
+Channel Four, yes. M4, the freeway. Channel Four in England for release, I believe, in August. And this was a trailer for this upcoming film. And some enterprising person videotaped and then put out in the computer scanned images, and that was part of what you were showing today.
 
 [00:11:43] Art Bell:  
 All right, it's beginning to sound a little exciting, Linda. I know you. We've talked to you now for years, and I would like you to now break out a little bit and give me. I mean, you're sitting there looking at the photos. I haven't. What is your assessment?
@@ -181,7 +205,7 @@ Yes, I am, Art. Can you hear us?
 Hear you just fine.
 
 [00:22:12] Linda Moulton Howe:  
-All right. Well, one of the things I think that George Wingfield and I would like to let the Dreamland viewers know is that there is always a distinct possibility that the film and the photographs are a desperate effort on somebody's part to discredit Roswell. That's always been a possibility, and we've talked about that on Dreamland, and we have talked about the issue of why is it that anyone working for the United States government in 1947 on something as sensitive as an autopsy of a non-human being taken out of a unknown craft from someplace else in the universe, why would they ever be allowed to have any copies of Eddie's film?
+All right. Well, one of the things I think that George Wingfield and I would like to let the Dreamland viewers know is that there is always a distinct possibility that the film and the photographs are a desperate effort on somebody's part to discredit Roswell. That's always been a possibility, and we've talked about that on Dreamland, and we have talked about the issue of why is it that anyone working for the United States government in 1947 on something as sensitive as an autopsy of a non-human being taken out of a unknown craft from someplace else in the universe, why would they ever be allowed to have any copies of any film?
 
 George Wingfield, who is with me, has talked with Ray Santilli, who purchased this film, about the photographer, and I think it's worth our hearing some comments.
 
@@ -204,7 +228,13 @@ And George, isn't it true that the photographer explained to Santilli that he ha
 [00:25:12] George Wingfield:  
 That's correct. The cameraman says that he worked for the military in the 1940s. And in June of 1947, this is a month earlier than is generally supposed, he was called. He was sent from Washington, D.C., down to Roswell to take part in a clear-up operation, which was to clear up the debris of a crashed flying disc. And also, this involved, he didn't know it at the time, but it involved the recovery of alien bodies, which was subsequently autopsied in a military hospital in Dallas, Texas.
 
-And he took several hours of film footage. Sixteen-millimeter film. This is sixteen-millimeter film. He took probably five or six hours. And most of it he developed himself and submitted to his superiors, which is what they wanted. And they got what they wanted, but there's quite a lot of footage left behind at the end of it. In fact, about 90 minutes' worth.
+And he took several hours of film footage.
+
+[00:25:51] Linda Moulton Howe:  
+Sixteen-millimeter film.
+
+[00:25:52] George Wingfield:  
+This is sixteen-millimeter film. He took probably five or six hours. And most of it he developed himself and submitted to his superiors, which is what they wanted. And they got what they wanted, but there's quite a lot of footage left behind at the end of it. In fact, about 90 minutes' worth.
 
 [00:26:09] Art Bell:  
 So then, this footage that we now have is what was left over, rather than extra copies that he made?
@@ -987,7 +1017,13 @@ Pennsylvania.
 Well, welcome.
 
 [01:41:04] Caller 8:  
-Hello. You're talking about ball lightning. Well, maybe. Okay. When I was 12, I stepped out on the porch of my uncle's house. It was about 10 a.m. in the morning, and about 2 feet in front of me, this ball about the size of a basketball, made of what appeared to be some sort of electrical charge, just passed in front of me, scared the life out of me, and I ran in the house, came back out, and was gone.
+Hello. You're talking about ball lightning?
+
+[01:41:09] Art Bell:  
+Well, maybe.
+
+[01:41:11] Caller 8:  
+Okay. When I was 12, I stepped out on the porch of my uncle's house. It was about 10 a.m. in the morning, and about 2 feet in front of me, this ball about the size of a basketball, made of what appeared to be some sort of electrical charge, just passed in front of me, scared the life out of me, and I ran in the house, came back out, and was gone.
 
 [01:41:37] Art Bell:  
 Well, you know that. There you go. See, that would be my reaction. Ball of energy right in front of me. Goodbye.

@@ -1250,10 +1250,10 @@ Let me give that one more time in case it didn't get out. It's `www.talkradio.co
 Thank you, Art.
 
 [01:49:35] Art Bell:  
-All right, Dr. Reed, you're in shock. You go back to your pack to get water. I think that's where you're-
+All right, Dr. Reed, you're in shock. You go back to your pack to get water. I think that's where we were.
 
 [01:49:40] Jonathan Reed:  
-I've got some water, and at the same time, I remembered, "God, I've got some cameras." I have my cameras with me.
+Get some water, and at the same time, I remembered, "God, I've got some cameras." I have my cameras with me.
 
 [01:49:46] Art Bell:  
 Mm-hmm.
@@ -1433,13 +1433,13 @@ Well, not in some circumstances. I mean, I wanted out of there.
 You probably had enough adrenaline going actually to pick up a car and carry it. But anyway.
 
 [02:01:18] Jonathan Reed:  
-Anyway, I looked for a place to put it, and I ended up back where my jeep was. In like no time. In fact, it was incredible how little time it felt like it took.
+Anyway, I looked for a place to put it, and I ended up back where my jeep was. In like no time.
 
-[02:01:29] Art Bell:  
-Yeah.
+[02:01:25] Art Bell:  
+Mm-hmm.
 
-[02:01:29] Jonathan Reed:  
-To the jeep, I walked up to the jeep. I opened the back end and I put this body in the back end of my jeep and closed the door. I was like a walking zombie, and I crawled into the driver's seat and sat there and thought, what is going on? This has got to be an illusion. None of this is real. And I looked over where my dog normally sat, and she wasn't there. And she was always there when I was in this place. And I looked in the rearview mirror and saw this rolled up thermal blanket, and I knew-
+[02:01:25] Jonathan Reed:  
+In fact, it was incredible how little time it felt like it took. And once back to the jeep, I walked up to the jeep. I opened the back end and I put this body in the back end of my jeep and closed the door. I was like a walking zombie, and I crawled into the driver's seat and sat there and thought, what is going on? This has got to be an illusion. None of this is real. And I looked over where my dog normally sat, and she wasn't there. And she was always there when I was in this place. And I looked in the rearview mirror and saw this rolled up thermal blanket, and I knew-
 
 [02:02:14] Art Bell:  
 It was all real.

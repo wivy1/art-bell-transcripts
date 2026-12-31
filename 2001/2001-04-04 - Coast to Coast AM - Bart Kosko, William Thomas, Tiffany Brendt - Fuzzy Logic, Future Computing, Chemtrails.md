@@ -1859,7 +1859,13 @@ To... in terms of how we would define a god, I think that's absolutely right.
 Yes.
 
 [01:47:36] Bart Kosko:  
-But I think Arthur tried to take that a little further, and the idea that more advanced species will have shed these mortal coils and the constraints of what Arthur has called the tyranny of matter. Sir Arthur, I should say now, the tyranny of matter. And again, if there's a relationship between mass and energy equals mc squared, and a relationship between energy and information, it follows that there's a relationship between information and matter. And here it is. It's something given to us by what's called the Hawking-Bekenstein equation. You can measure the information content of anything, of you, of a book, by throwing it into a black hole and seeing how big the black hole's belly swells. And so the question arises: Can we view the entire world as made of information? And some thoughtful physicists answer that by saying, if we threw the whole universe into a black hole, we would get an amount of information that's 10 to the number 120, which roughly is the number of all possible chess games, by the way. And that's what we are worth in this universe, where the bit count is bigger than a googol, which is 10 to the 100. It's 10 to the 120. There is a deep connection between information and matter, and we're exploring it. So one concept that a lot of folks have looked at is what about the idea of the universe as a kind of chip? And now we're turning that around here, seeing the chip can be a kind of universe. And that's ultimately behind the idea.
+But I think Arthur tried to take that a little further, and the idea that more advanced species will have shed these mortal coils and the constraints of what Arthur has called the tyranny of matter. Sir Arthur, I should say now, the tyranny of matter. And again, if there's a relationship between mass and energy equals mc squared, and a relationship between energy and information, it follows that there's a relationship between information and matter. And here it is. It's something given to us by what's called the Hawking-Bekenstein equation. You can measure the information content of anything, of you, of a book, by throwing it into a black hole and seeing how big the black hole's belly swells. And so the question arises: Can we view the entire world as made of information? And some thoughtful physicists answer that by saying, if we threw the whole universe into a black hole, we would get an amount of information that's 10 to the number 120, which roughly is the number of all possible chess games, by the way. And that's what we are worth in this universe, where the bit count is bigger than a googol, which is 10 to the 100. It's 10 to the 120. There is a deep connection between information and matter, and we're exploring it. So one concept that a lot of folks have looked at is what about the idea of the universe as a kind of chip? And now we're turning that around here, seeing the chip can be a kind of universe.
+
+[01:48:56] Art Bell:  
+Hmm.
+
+[01:48:57] Bart Kosko:  
+And that's ultimately behind the idea.
 
 [01:48:58] Art Bell:  
 All right, let me try a couple of questions. Mike in Las Vegas wants to know if a large number of people are ported into computers, who's going to pay to keep the electricity on for them? Will they be imprisoned in computers as slaves, working for juice forever, imprisoned?
@@ -2342,7 +2348,13 @@ Not such fuzzy moments. When we-
 But Art, my point is, I think we can take our existing legal system and adapt that. Just think about the legal system of 100 years ago adapted to the computer industry. It did it just fine. Yeah, there were a lot of cases and so forth, but it made it just fine. And I don't think it'll be that much different here. There's nothing in principle different about bringing someone into being through sex the old-fashioned way or through in vitro fertilization, a variety of other techniques, and that shades into cloning. The probabilities or possibilities of damage are a different matter, and the law has traditionally dealt with that in terms of expanding the sphere of liability.
 
 [02:18:35] Art Bell:  
-Yes, but we're not that far away from the ability to improve human beings. The genome is now unraveled, I'm told, and the next step, of course, is the manipulation of the genome, and then you can begin to improve human beings. And then, when you have improved human beings, you have a problem.
+Yes, but we're not that far away from the ability to improve human beings. The genome is now unraveled, I'm told, and the next step, of course, is the manipulation of the genome, and then you can begin to improve human beings.
+
+[02:18:48] Bart Kosko:  
+Sure.
+
+[02:18:50] Art Bell:  
+And then, when you have improved human beings, you have a problem.
 
 [02:18:54] Bart Kosko:  
 Why?
@@ -2504,10 +2516,10 @@ An old woman who is basically our grandmother figure. There'll be about 40 peopl
 All right. Well, I appreciate that, and I'm sure the old woman does too. Scientists are really lousy at selling books, so I'm going to take time here, and we're going to sell your book. It's Heaven in a Chip. Now, I presume it's available nationwide.
 
 [02:34:35] Bart Kosko:  
-Yes, it is. It is.
+Yes, it is.
 
 [02:34:36] Art Bell:  
-Is it in bookstores?
+It is. Is it in bookstores?
 
 [02:34:37] Bart Kosko:  
 In bookstores, and I have a lot of books, Art. And `amazon.com` or your website's the easiest way to go to get them. And if you want the hardcore stuff, I have textbooks, you know, with mathematics and problems in it. You can take a shot at it. If you're an instructor, you can even get a solutions manual.

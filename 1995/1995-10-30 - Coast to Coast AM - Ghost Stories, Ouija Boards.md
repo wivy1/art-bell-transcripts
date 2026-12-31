@@ -1033,7 +1033,7 @@ Absolutely not.
 Can't talk you into it, huh?
 
 [01:11:46] Art Bell:  
-No, that's one story I really won't tell. It scares me, and I don't like telling it. Not not even on this day. It scares the hell out of me. That's one thing that really did scare me, and that's so. I warn people about Ouija boards. How about you? Do you have a story?
+No, that's one story I really won't tell. It scares me, and I don't like telling it. Not not even on this day. It scares the hell out of me. That's one thing that really did scare me, and that's- so I- so I warn people about Ouija boards. How about you? Do you have a story?
 
 [01:12:01] Caller 9:  
 Yeah, I got a quick one for you.
@@ -2564,13 +2564,17 @@ Oh, now that's weird.
 [02:30:10] Caller 24:  
 Now, have you ever heard of anything like that?
 
+[02:30:12] Art Bell:  
+No, no.
+
+[02:30:13] Caller 24:  
 I know it happened. Everybody that worked there knew it.
 
 [02:30:17] Art Bell:  
-Did it happen?
+Did it happen-
 
 [02:30:17] Caller 24:  
-We could never come up with an explanation.
+But we could never come up with an explanation.
 
 [02:30:19] Art Bell:  
 Did it happen frequently?
@@ -3559,14 +3563,23 @@ Covers are supposed to protect you.
 [03:07:48] Caller 35 (Mary):  
 Well, these didn't.
 
+[03:07:49] Art Bell:  
+Well.
+
 [03:07:49] Caller 35 (Mary):  
-Since then, I've never slept with the covers on my head ever since then. Ha
+Since then, I've never slept with the covers on my head ever since then.
 
 [03:07:53] Art Bell:  
-Ha ha ha ha!
+Ha ha ha ha ha ha! I g- I-
 
 [03:07:55] Caller 35 (Mary):  
-But all of a sudden, there was a scream in my ear, just a shrill scream. That my head just-you know how you feel when you've been screamed in your ear when you were small before, you know, kids.
+But all of a sudden-
+
+[03:07:56] Art Bell:  
+Boy.
+
+[03:07:57] Caller 35 (Mary):  
+There was a scream in my ear, just a shrill scream. That my head just-you know how you feel when you've been screamed in your ear when you were small before, you know, kids.
 
 [03:08:08] Art Bell:  
 Sure.
