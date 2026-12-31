@@ -1289,13 +1289,13 @@ Well, they were going to let them sell $1 billion worth of oil.
 Right, and
 
 [01:45:54] Art Bell:  
-And that is now suspended.
+And that is now suspended, so-
 
 [01:45:56] Caller 11:  
 That is correct.
 
 [01:45:56] Art Bell:  
-Yeah, you
+Yeah, they- I-
 
 [01:45:57] Caller 11:  
 You will notice that it's a lot of oil has been taken off the market.
@@ -1550,10 +1550,7 @@ If ever, exactly.
 Mm-hmm.
 
 [01:58:22] Caller 14:  
-Oh, that was my two. My only two points, except other than, go Cubs.
-
-[01:58:28] Caller 14:  
-The year the Cubs are going to win, and I have the feeling.
+Oh, that was my two. My only two points, except other than, go Cubs. The year the Cubs are going to win, and I have the feeling.
 
 [01:58:31] Art Bell:  
 All right, thanks very much for the call. I had a very good weekend of football betting, by the way. Three out of four, not bad, huh? The only one I missed was the Raiders. I was disheartened by the Raiders' performance, and I expected more out of them in their first game of the season. The other three I called, but I just I missed that Raiders game. I just know what happened to the Raiders. Back in Oakland, they should get mean again. Not just get penalties, but get mean. This is CBC.

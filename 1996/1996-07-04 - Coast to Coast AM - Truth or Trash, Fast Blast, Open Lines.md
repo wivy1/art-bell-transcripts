@@ -1214,7 +1214,19 @@ I went from dead broke to a million. That day, I just got the job. Like I said, 
 Oh, this is a superior story, Roger. I've got the story. Stand by. Roger goes from zero to a million, finds $20, hits a $72,000 jackpot, invests $50,000, and is now a millionaire. What do you think of Roger's rags to riches story? It's one of the best I've ever heard. Truth or trash? What a great story, whichever it is. East of the Rockies, you're on the air. Rogers, rags to riches story, truth or trash?
 
 [00:54:53] Caller 26:  
-All right, nobody makes money like that. I'm calling from Detroit, and I think his story is total bullcrap. Total. I mean, it can't be real. We don't. People just don't make Money like that on penny stocks.
+All right, nobody makes money like that. I'm calling from Detroit, and I think his story is total bullcrap.
+
+[00:54:58] Art Bell:  
+Trash. Total-
+
+[00:54:59] Caller 26:  
+I mean, it can't be real.
+
+[00:55:01] Art Bell:  
+We don't say, we-
+
+[00:55:01] Caller 26:  
+People just don't make money like that on penny stocks.
 
 [00:55:04] Art Bell:  
 All right. Well, we don't say bullcrap. We say trash.

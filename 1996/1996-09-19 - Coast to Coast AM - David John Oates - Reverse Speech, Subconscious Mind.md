@@ -1319,10 +1319,13 @@ And backwards, he says, "Denounce this evil."
 Denounce this evil.
 
 [01:10:33] Art Bell:  
-Oh man,
+Oh man, that was-
 
-[01:10:34] David John Oates:  
-That was. Denounce this evil. Denounce this evil. Okay, that's
+[01:10:34] Bill Clinton (reversed recording):  
+Denounce this evil. Denounce this evil.
+
+[01:10:39] David John Oates:  
+Okay, that's
 
 [01:10:40] Art Bell:  
 Holy mackerel. Was that clear?

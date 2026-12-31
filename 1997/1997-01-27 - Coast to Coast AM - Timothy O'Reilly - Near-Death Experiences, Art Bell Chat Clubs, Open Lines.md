@@ -2287,7 +2287,13 @@ Was while I was installing a brand new AM/FM stereo in my car,
 Oh.
 
 [02:38:38] Caller 24:  
-Thanksgiving night. And I'm going around putting in the stations, and I'm going, "Hey, wait a minute! This guy's on every part of the band. What the heck is going on here?" I thought that I had a problem with my selectivity.
+Thanksgiving night. And I'm going around
+
+[02:38:40] Art Bell:  
+Oh, man.
+
+[02:38:40] Caller 24:  
+Putting in the stations, and I'm going, "Hey, wait a minute! This guy's on every part of the band. What the heck is going on here?" I thought that I had a problem with my selectivity.
 
 [02:38:49] Art Bell:  
 I see.
