@@ -259,7 +259,7 @@ But, yeah, the quarantine, though, it's not a satisfactory thing for the quarant
 [00:28:03] Lindsey Williams:  
 Well, quarantining Africans, Zaires, is quite a different story too. Now you must understand that we're dealing with another culture here. We're not dealing with modern day America, where things are affluent and clean and all the rest.
 
-[00:28:17] Unknown Speaker 1:  
+[00:28:17] Art Bell:  
 Right.
 
 [00:28:17] Lindsey Williams:  
@@ -1431,9 +1431,6 @@ This is something you have to go into the laboratory. You need to look into the 
 
 [02:20:36] Art Bell:  
 All right, I'm going to hold on to you for 30 more minutes. I just wanted to be sure we got all that out because so much of the content is so serious, Lindsey. Hold on, we'll be right back with you. I'm going to take an hour with my audience because I am going on vacation after this program this morning. But we'll do another half hour of your phone calls and Lindsey Williams subject subject. I'm sorry to say, Ebola. We'll be right back.
-
-[02:21:58] Unknown Speaker 2:  
-We shouldn't
 
 [02:22:50] Art Bell:  
 Do you feel plagued, Pookie? Yeah, me too. There could be a happier topic for discussion. But then again, this show has always dealt with whatever's out there, and I'm always going to keep doing that for as long as I'm out here. And I hope that's for a while yet.
