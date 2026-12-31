@@ -890,7 +890,13 @@ She's, uh-
 She?
 
 [00:55:04] Steve Grohman:  
-She- Well, we call her a she. There's a specific reason for that, but her name is Roadie. Roadie. Roadie is about she's only about I guess 18 or so inches long, you know total.
+She- Well, we call her a she. There's a specific reason for that, but her name is Roadie.
+
+[00:55:09] Art Bell:  
+Roadie?
+
+[00:55:09] Steve Grohman:  
+And, uh, Roadie is about, uh- She's only about I guess 18 or so inches long, you know total.
 
 [00:55:15] Art Bell:  
 Yes.
