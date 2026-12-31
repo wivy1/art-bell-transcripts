@@ -1942,415 +1942,445 @@ Right. There's a lot of people who be are very affected and go off way to the ri
 [01:59:47] Art Bell:  
 All right, I will give you yet another example of a destructive reaction. Let's say you get canned. I mean, I've been canned before. Believe me. In radio, anybody who hasn't been canned hasn't worked in radio. And there are various reactions you can have to it. You can get all sullen and sulky and self-defeating and go home and just sort of wallow, let your beard grow, become a bum for a while, go through a real crisis in life, or you can walk across the street, get a job with a competitor, and bury that SOB who canned you. My reaction is the latter, not the former. But I've seen a lot of people who have the former.
 
-[02:00:37] Caller 6 (Don):  
-You've made me think, 'Cause I'm with you. You know, I love listening to you because you always ask those kind of questions. I'm sitting here going, boy, I wish I'd. Hey, ask that guy that. And you do. It's like you ask really great questions. And with this Finley guy, is he like he makes me think. And well, that's good.
+[02:00:37] Caller 7:  
+You've made me think, 'Cause I'm with you. You know, I love listening to you because you always ask those kind of questions. I'm sitting here going, boy, I wish I'd- he'd ask that guy that. And you do. It's like you ask really great questions. And with this Finley guy, is he like he makes me think. And, um-
+
+[02:01:02] Art Bell:  
+Well, that's good.
+
+[02:01:02] Caller 7:  
+Getting off track here a little bit.
 
 [02:01:04] Art Bell:  
 No, that's good. Anybody who makes you think, that's good.
 
-[02:01:06] Caller 6 (Don):  
-Oh, he does. Because I'm like you. I'm like, man, if somebody, like W. C. Fields, the quote you said, that's like, I understand where you're coming from. But then I think of like Buddhist monks and people who are, you know, really into enlightenment. And I always, that's the one question I wonder about. Are they, you know, are they right about this revenge thing? And when you say that Jesus, you know, could do it, but you're not Jesus. I'm not. That's my line too, you know. But then I wonder, you know, the teachings of Jesus, and I am not a Jesus freak.
+[02:01:06] Caller 7:  
+Oh, he does. Because I'm like you. I'm like, man, if somebody, like W. C. Fields, the quote you said, that's like, I understand where you're coming from. But then I think of like Buddhist monks and people who are, you know, really into enlightenment. And I always, that's the one question I wonder about. Are they, you know, are they right about this revenge thing? And when you say that Jesus, you know, could do it, but you're not Jesus.
+
+[02:01:35] Art Bell:  
+I'm not.
+
+[02:01:36] Caller 7:  
+That's my line too, you know. But then I wonder, you know, the teachings of Jesus, and I am not a Jesus freak.
 
 [02:01:42] Art Bell:  
-The one thing that Guy Finley said that was correct is that if you react in a negative way and it turns up, it ends up eating you alive. Then indeed you have lost, and your enemy is the victor. He's correct about that. But there is a reaction that Mr. Finley did not seem to consider, and that is getting even, whatever getting even entails, and allowing that to be your satisfaction and allowing yourself to be done with it and go on to whatever is next. That is the competitive Type A nature within me, and that's not everybody.
+The one thing that Guy Finley said that was correct is that if you react in a negative way and it turns up, it ends up eating you alive. Then indeed you have lost, and your enemy is the victor. He's correct about that. But there is a reaction that Mr. Finley did not seem to consider, and that is getting even, whatever getting even entails, and allowing that to be your satisfaction and allowing yourself to be done with it and go on to whatever is next. That is the competitive Type A nature within me,
 
-[02:02:24] Guy Finley:  
-No, and me too. That's why I'm, you know, I'm so glad you're asking these questions because it's like me being able to talk to somebody like that myself. And you know, and the question makes me think is like when he talked about, it's like when you really have faith. As I mean, is this the way it is? Is if you really have faith and you know the justice will be done on the karmic level, then it's like you almost don't react with that revenge thing because you know it's going to be taken care of anyway.
+[02:02:22] Caller 7:  
+Me too.
+
+[02:02:22] Art Bell:  
+And that's not everybody.
+
+[02:02:24] Caller 7:  
+No, and me too. That's why I'm, you know, I'm so glad you're asking these questions because it's like me being able to talk to somebody like that myself. And you know, and the question makes me think is like when he talked about, it's like when you really have faith. As I mean, is this the way it is? Is if you really have faith and you know the justice will be done on the karmic level, then it's like you almost don't react with that revenge thing because you know
+
+[02:02:52] Art Bell:  
+Hmm.
+
+[02:02:54] Caller 7:  
+It's going to be taken care of anyway.
 
 [02:02:57] Art Bell:  
-Well, I believe that God helps those who help themselves, and I don't wait for the cosmic level to take care of things. I take it into my own hands, and I can almost see Guy sitting there shaking his head. But that's the way it is. Thank you very much for the call. There are a lot of people who just lay down, and I mean lay down, and they say, "Well, karma will eventually take care of him," and maybe it will. For me, Type A, I can't wait for karma. Wildcard line, you're on the air. Good morning.
+Well, I believe that God helps those who help themselves, and-
 
-[02:03:35] Caller 7 (Jake):  
+[02:03:01] Caller 7:  
+Yeah.
+
+[02:03:02] Art Bell:  
+I don't wait for the cosmic level to take care of things. I take it into my own hands, and I can almost see Guy sitting there shaking his head. But that's the way it is. Thank you very much for the call. There are a lot of people who just lay down, and I mean lay down, and they say, "Well, karma will eventually take care of him," and maybe it will. For me, Type A, I can't wait for karma. Wildcard line, you're on the air. Good morning.
+
+[02:03:35] Caller 8 (Jake):  
 Oh. Good morning, Art.
 
 [02:03:37] Art Bell:  
 Hello there.
 
-[02:03:38] Caller 7 (Jake):  
+[02:03:38] Caller 8 (Jake):  
 So happy to hear- to get to you on this program.
 
 [02:03:41] Art Bell:  
 Well, I'm glad you're here.
 
-[02:03:43] Caller 7 (Jake):  
+[02:03:43] Caller 8 (Jake):  
 I'd like to make a few points. First of all, you didn't get, and were very adamant again and argumentative against what Mr. Finley had to say, what Guy had to say.
 
 [02:03:54] Art Bell:  
 I didn't agree with him.
 
-[02:03:55] Caller 7 (Jake):  
+[02:03:55] Caller 8 (Jake):  
 I understand, but you have had numerous people on the program, and yesterday's program was terrific with the doctor.
 
 [02:04:03] Art Bell:  
 Oh yes.
 
-[02:04:04] Caller 7 (Jake):  
+[02:04:04] Caller 8 (Jake):  
 And in fact, I'm going to draw a parallel to something the doctor said about the ant and what Mr. Finley said tonight. All right. But you have allowed people with no backup, no substantiation, no pile of books to their credit, to say all sorts of things, and you were not the least argumentative. You let them spin their tales. You said, "Golly gee," and so forth. Now, yesterday, when the doctor said an ant caught on a crumpled piece of paper, thinks that he's being pulled and pushed and buffeted about,
 
 [02:04:40] Art Bell:  
 Yes.
 
-[02:04:41] Caller 7 (Jake):  
+[02:04:41] Caller 8 (Jake):  
 And because the ant has two, can only see in two dimensions.
 
 [02:04:45] Art Bell:  
 Correct.
 
-[02:04:45] Caller 7 (Jake):  
+[02:04:45] Caller 8 (Jake):  
 He's a flatlander.
 
 [02:04:46] Art Bell:  
 That's correct.
 
-[02:04:47] Caller 7 (Jake):  
+[02:04:47] Caller 8 (Jake):  
 We in three dimensions can say, "Ant, don't you realize that you are being trapped in a dimensionality, or you think you're being trapped in a dimensionality that doesn't even exist? We are able to see that." Finley was saying that perhaps, and there's an expression that says, "If you keep on doing what you what you've always done, you'll always get what you get now," and what Finley was trying to say is, if we look above, we are more than our bodies, we are more than our emotions, we are more than what we think we are, and we have to pull back a little, and we'll see that the conflicts and the difficulties that we have are only because we see ourselves as being limited. And one, you care to jump in here?
 
 [02:05:49] Art Bell:  
 No. I believe that there are two. This is where I differed with Guy Finley, that there are two possible reactions to anger or a stressful situation, as in being fired, or whatever other situation we want to use to talk about, one being very destructive to you, and the other being constructive.
 
-[02:06:12] Caller 7 (Jake):  
+[02:06:12] Caller 8 (Jake):  
 Okay, let me come at the very beginning of the conversation that you had with Guy Finley. You used the very same political campaign tactics.
 
 [02:06:25] Art Bell:  
 Yes, I did.
 
-[02:06:25] Caller 7 (Jake):  
+[02:06:25] Caller 8 (Jake):  
 That George Bush used.
 
 [02:06:27] Art Bell:  
 I did
 
-[02:06:27] Caller 7 (Jake):  
+[02:06:27] Caller 8 (Jake):  
 Against the man in the tank.
 
 [02:06:29] Art Bell:  
 There's no question about it.
 
-[02:06:31] Caller 7 (Jake):  
+[02:06:31] Caller 8 (Jake):  
 I mean, you can do better than that. You have done better than that so much. I will just leave the my phone call with this question for you to ask while you're on vacation.
 
 [02:06:43] Art Bell:  
 Well, I gave him. No, let me finish. I gave, I did use that, but then I used many other examples of a lesser nature, of a less extreme nature as well as the program went on. So, I think I proved my point, not just at that first level, but at-
 
-[02:07:01] Caller 7 (Jake):  
+[02:07:01] Caller 8 (Jake):  
 You had a mindset. It seems to me, you asked him, "Do you have call holding?" He said no, and then he proceeded to you go into his exposition. You asked him again.
 
 [02:07:12] Art Bell:  
 That's because I-
 
-[02:07:13] Caller 7 (Jake):  
+[02:07:13] Caller 8 (Jake):  
 You had distanced yourself from wanting to understand what he. In my estimation, at the inception, and by the way, this is Jake from South Florida.
 
 [02:07:24] Art Bell:  
 Okay, Jake. The reason I asked a second time is because when I hear an interruption of the audio, that generally indicates that the party on the other end has call waiting.
 
-[02:07:41] Caller 7 (Jake):  
+[02:07:41] Caller 8 (Jake):  
 Yeah.
 
 [02:07:41] Art Bell:  
 And that it's making a tone. We don't hear the tone. We just hear a short blip of missing audio from the caller.
 
-[02:07:48] Caller 7 (Jake):  
+[02:07:48] Caller 8 (Jake):  
 I see.
 
 [02:07:48] Art Bell:  
 That's why I asked.
 
-[02:07:49] Caller 7 (Jake):  
+[02:07:49] Caller 8 (Jake):  
 Well, anyway, Art, I would like you to question why you allow some people so much time to run off with all sorts of flights of fancy, something hidden behind the comet and such and such and such. But this man, you adopted that.
 
 [02:08:06] Art Bell:  
 Wait a minute. You used a very poor example because in the case of Hale-Bopp, which is what you're referring to, right?
 
-[02:08:14] Caller 7 (Jake):  
+[02:08:14] Caller 8 (Jake):  
 Yes, sir.
 
 [02:08:14] Art Bell:  
 We had-
 
-[02:08:15] Caller 7 (Jake):  
+[02:08:15] Caller 8 (Jake):  
 Avid listener.
 
 [02:08:16] Art Bell:  
 We had. Let me put it this way to you: if I had somebody of the caliber of Professor Courtney Brown, who provided his word, photographic evidence, and a graduate physics student, all of which were standing by their story, I would go on the air with that story again today. Okay. Okay, I've got to run. We're at the bottom there.
 
-[02:08:41] Caller 7 (Jake):  
+[02:08:41] Caller 8 (Jake):  
 Thank you so much, Art, for the program.
 
 [02:08:42] Art Bell:  
 All right, you betcha. Take care. All right, we are at the bottom of the hour, so we will break. Hi, turn your radio off, please.
 
-[02:08:52] Caller 8:  
+[02:08:52] Caller 9:  
 I am turning it off right now, sir.
 
 [02:08:54] Art Bell:  
 Okay.
 
-[02:08:56] Caller 8:  
+[02:08:56] Caller 9:  
 Yes, on the subject of your guest tonight I would like to tell you that my husband had a little placard above his desk because he knew he had a very bad temper, and this little placard said, "Anger is the wind that blows out the lamp of the mind."
 
 [02:09:20] Art Bell:  
 It does. If it's a mindless, undirected anger, it does indeed do that.
 
-[02:09:25] Caller 8:  
+[02:09:25] Caller 9:  
 Yeah. Well, I believe that patience is required to make your cake turn out, you have to have the ingredient of patience with any of your emotions. But my philosophy is, you're alone in the company of others, and you will experience your life from birth to death alone, individually, and responsible only for your own actions. And that it is not what happens to you in life that is paramount; it's what you do, or what you choose to do with, and to learn from what happens to you as you struggle to reach the highest road. And that my belief is that payback is the ultimate surrender of your control of your life. The victimizer is consuming your life now.
 
 [02:10:42] Art Bell:  
 Only if you let it.
 
-[02:10:45] Caller 8:  
+[02:10:45] Caller 9:  
 And I think that forgiveness is a very difficult work in progress. That when it's finally achieved, frees the victim. It's not a gift to the victimizer. It's not for the person that has perpetrated some ill deed against you. It's for you and you alone to forgive, for your own sake, because it does.
 
 [02:11:14] Art Bell:  
 Yes, if you allow it to eat you alive, then indeed it will negatively affect you forever.
 
-[02:11:24] Caller 8:  
+[02:11:24] Caller 9:  
 And I just on a lighter note, I read something, no, I heard something, and on the Tom Snyder show back in February of '96, he was talking about, I believe it was a book possibly called Sweet Revenge: How to Get Even Nicely.
 
 [02:11:53] Art Bell:  
 Uh-huh.
 
-[02:11:53] Caller 8:  
+[02:11:53] Caller 9:  
 And the story that he was just cracked up over was this: a first wife, sewed popcorn shrimp into the hem of the drapes before she left. And wife number two, you know, a little babe, redid the carpet, the septic tank, and finally moved, taking those drapes along.
 
 [02:12:22] Art Bell:  
 Well, all right, thank you very much. Yes, yes, yes, yes. Well, it is true, I do not walk on water, and popcorn shrimp sounds like my kind of idea. First-time caller line, you're on the air. Hello.
 
-[02:12:46] Caller 9 (Jim):  
+[02:12:46] Caller 10 (Jim):  
 Hello, Art. How are you?
 
 [02:12:47] Art Bell:  
 I'm fine.
 
-[02:12:48] Caller 9 (Jim):  
+[02:12:48] Caller 10 (Jim):  
 Jim from Bloomington, Illinois.
 
 [02:12:50] Art Bell:  
 Yes, Jim.
 
-[02:12:51] Caller 9 (Jim):  
+[02:12:51] Caller 10 (Jim):  
 I was listening to your guest before. I was trying to get through with Guy Finley.
 
 [02:12:56] Art Bell:  
 Yes. Uh-huh.
 
-[02:12:58] Caller 9 (Jim):  
+[02:12:58] Caller 10 (Jim):  
 And I think there was just some confusion. There was just a different level of where he was coming from. You know, you were coming from, and you know, as we all do, like you know, from the world level, and he was talking on a spiritual level.
 
 [02:13:15] Art Bell:  
 Uh-huh.
 
-[02:13:16] Caller 9 (Jim):  
+[02:13:16] Caller 10 (Jim):  
 I'll try to give you a concrete example, which is what you were asking him for all the time.
 
 [02:13:22] Art Bell:  
 Well, it was just-it's very difficult to have a discussion in complete generality. So I was trying to.
 
-[02:13:29] Caller 9 (Jim):  
+[02:13:29] Caller 10 (Jim):  
 I understand that. Well, I'm going to try to like, you know.
 
 [02:13:32] Art Bell:  
 Sure.
 
-[02:13:32] Caller 9 (Jim):  
+[02:13:32] Caller 10 (Jim):  
 I heard something in what he was saying, and I'll relate it to your book, The Quickening. Okay.
 
 [02:13:41] Art Bell:  
 Okay.
 
-[02:13:43] Caller 9 (Jim):  
+[02:13:43] Caller 10 (Jim):  
 What he was saying was, is that in The Quickening, you are on the right path, like we all are. There's a tremendous interest. We all see it's a moot point. We all understand the world is going at an insane pace.
 
 [02:13:58] Art Bell:  
 Yes.
 
-[02:13:59] Caller 9 (Jim):  
+[02:13:59] Caller 10 (Jim):  
 There are all these things happening that, like, you know, we know that something is, you know, coming about. What he was saying was, is that there's a. If you, I'll try to give you an example. Okay. Yeah, I remember.
 
 [02:14:16] Art Bell:  
 Go ahead, sir.
 
-[02:14:17] Caller 9 (Jim):  
+[02:14:17] Caller 10 (Jim):  
 I remember about three weeks ago. You were talking about I do radios. I ordered a lot of stuff through UPS. Is that problem with that ham equipment you ordered in Vegas?
 
 [02:14:27] Art Bell:  
 Yes.
 
-[02:14:28] Caller 9 (Jim):  
+[02:14:28] Caller 10 (Jim):  
 And I had five or six packages out. I was all concerned about it. And yes, what happened was, is like you know, at that time I was consumed emotionally about something that I could not control.
 
 [02:14:46] Art Bell:  
 Ah, but you see, you can control it. In other words, I tracked and I tracked and I tracked
 
-[02:14:53] Caller 9 (Jim):  
+[02:14:53] Caller 10 (Jim):  
 Right.
 
 [02:14:54] Art Bell:  
 until I found out what happened.
 
-[02:14:56] Caller 9 (Jim):  
+[02:14:56] Caller 10 (Jim):  
 Right.
 
 [02:14:56] Art Bell:  
 Then I took steps and went and got my delivery.
 
-[02:15:00] Caller 9 (Jim):  
+[02:15:00] Caller 10 (Jim):  
 Yeah.
 
 [02:15:01] Art Bell:  
 I became proactive. I didn't just steam. I steamed, but then I did. I reacted. I did a positive thing that ended up in a positive resolution for me.
 
-[02:15:14] Caller 9 (Jim):  
+[02:15:14] Caller 10 (Jim):  
 Okay. Well, I'll try to put it in another context. Okay. Okay. What he was saying, what I think Mr. Finley was saying, is that we're all concerned about what's happening. We know, like your book addresses that. There's a an unknown, you know, quantity. Like you know, the world is going at the pace it's going is self-destructing. We know that. What he's saying is, is that if you get yourself involved emotionally, and if you're overwhelmed by it, there's no way that you can see the outcome or the explanation for it. Do you understand what I'm saying?
 
 [02:15:56] Art Bell:  
 Yes, I do. And I appreciate your call, but I adhere to the adage that one should think globally and act locally. In other words, I understood and was frustrated by the UPS strike. On the one hand, but on the other hand, I acted locally. I got on the telephone. I began to do traces. I began to find out where my box was, and when I did, I took steps to see to it that I got it, strike or no strike, and so for me the resolution was a positive one. I took that frustration, and I think this is a very good example. I'm glad you brought it up, and I channeled it into a positive action that had a positive result for me. On the other hand, I could have said, "Damn, there's nothing I can do about this," and just been frustrated and allowed it to get the best of me and been angry until, who knows what? You know, it was lost or there was another shipment or some other resolution or cancelled my credit card order or there were a lot of options, but I chose not to take those. Instead, I took my frustration and channeled it into positive action. I was proactive on the issue, and I got it done. Well, there you are. That's you know, since you brought that example up, there you are. East of the Rockies, you are on the air. Good morning.
 
-[02:17:31] Caller 10 (Scott):  
+[02:17:31] Caller 11 (Scott):  
 Hi, Art Bell. This is Scott in Sioux Falls, South Dakota.
 
 [02:17:35] Art Bell:  
 Hi, Scott.
 
-[02:17:35] Caller 10 (Scott):  
+[02:17:35] Caller 11 (Scott):  
 Listen to you for about two years now. I've tried.
 
 [02:17:43] Art Bell:  
 Listen to. Well, it's a lot easier when you talk about specifics and how you should or shouldn't react to a specific situation and what's positive and what's negative. I understand in general terms what he was saying, but until you get to specifics, it doesn't make sense.
 
-[02:18:00] Caller 10 (Scott):  
+[02:18:00] Caller 11 (Scott):  
 I think that he did agree with what you were saying on some points, and I don't think that it was, you know, I mull over these things a lot myself, and I think first for our nation you got to have a big stick. It's the only thing they're going to understand, and then personally too, when you bring Jesus into it, he said, "Be on guard, watch out for him, don't trust him." And I think the best thing for me to do is to try and keep myself in a position where I'm not going to be hurt. That's the best defense, and I'll let it go at that. Keep up the good work.
 
 [02:18:32] Art Bell:  
 All right, thank you very much. But if you apply that, for example, to a relationship, then you will miss a lot. In other words, if in a relationship you cannot open up to love because you are afraid that if you do, you'll be wounded. Then you will miss the intimate relationship that otherwise would have occurred. And I perfectly well understand that. So you've got to let it hang out sometimes, folks, or you're going to miss life. But on the other hand, you don't have to. When wrong, a wrong is perpetrated upon you don't have to hang your head and just say that's my cosmic fate and sort of hang your head and walk away. That is not the way I react to difficulties and bumps in life as I go along. But that's me. I'm Type A. First-time caller line, you're on the air. Hi.
 
-[02:19:31] Caller 11 (Sally):  
+[02:19:31] Caller 12 (Sally):  
 Yes. Hi, Art.
 
 [02:19:33] Art Bell:  
 Hello.
 
-[02:19:34] Caller 11 (Sally):  
+[02:19:34] Caller 12 (Sally):  
 I am Sally from Seattle.
 
 [02:19:36] Art Bell:  
 Sally from Seattle.
 
-[02:19:38] Caller 11 (Sally):  
+[02:19:38] Caller 12 (Sally):  
 Right. First-time call. Yeah. I enjoyed the conversation. It was a little frustrating because I felt like there was a big gap between the two of you there.
 
 [02:19:50] Art Bell:  
 Well, there is.
 
-[02:19:51] Caller 11 (Sally):  
+[02:19:51] Caller 12 (Sally):  
 A huge gap.
 
 [02:19:52] Art Bell:  
 Oh, but there are gaps between many people, and that doesn't mean we can't have discussions.
 
-[02:19:56] Caller 11 (Sally):  
+[02:19:56] Caller 12 (Sally):  
 Oh no.
 
 [02:19:57] Art Bell:  
 But that's what makes an interesting discussion.
 
-[02:19:59] Caller 11 (Sally):  
+[02:19:59] Caller 12 (Sally):  
 Yeah, and I was kind of positioning myself with each one of you. I think, Art, you know, I think I my starting point is where you start from. You know that when I was, I must have been really young when I made the decision that I was never going to be hurt, and so the best you know the best defense is a good offense.
 
 [02:20:29] Art Bell:  
 Right.
 
-[02:20:29] Caller 11 (Sally):  
+[02:20:29] Caller 12 (Sally):  
 And I think you know I you really come strong from that point of view, but you know then I think about Dannion and I think about my own near-death experience and I think man, there were there have been so many times when I've had to face the results of my own actions in the form of somebody else's experience of it.
 
 [02:21:01] Art Bell:  
 Okay, let me go back to what you said. You said that you believe my philosophy is the best defense is good offense. That's not necessarily true. The best defense, I think, is to have lots of good special team players within yourself. In other words, if somebody comes after you, I don't just go after people. But on the other hand, if somebody comes after me, I don't run from the fight.
 
-[02:21:31] Caller 11 (Sally):  
+[02:21:31] Caller 12 (Sally):  
 Okay, but so
 
 [02:21:32] Art Bell:  
 That's a little different than the best defense is a good offense.
 
-[02:21:37] Caller 11 (Sally):  
+[02:21:37] Caller 12 (Sally):  
 Yeah, but I mistrust anyone who says I'll go for the revenge, that I'll go for the for blood if blood is taken from me.
 
 [02:21:51] Art Bell:  
 Well, I will. I will.
 
-[02:21:53] Caller 11 (Sally):  
+[02:21:53] Caller 12 (Sally):  
 Yeah, I know. I've I hear that very strongly. But I've shifted from out of that position, and I'm trying to trace what made the difference for me. What change? What shifted me over? And I think it was experiencing a learning to experience pain. I didn't know pain. I did not know pain until I was well into my thirties, and reluctantly then. And you know, and I've taken 20, 30 years to actually experience pain from somebody else's point of view and come to a place where I can't hurt another person, and I can't act out of.
 
 [02:22:54] Art Bell:  
 No, in other words, no matter what would be done to you wouldn't be reactive.
 
-[02:22:59] Caller 11 (Sally):  
+[02:22:59] Caller 12 (Sally):  
 Okay.
 
 [02:23:00] Art Bell:  
 Is that what you're saying?
 
-[02:23:01] Caller 11 (Sally):  
+[02:23:01] Caller 12 (Sally):  
 We're gonna reach an impasse again because you see it as an interaction, a thing happening between you and somebody else, when in fact, you know, let's put it this way: if it wasn't somebody coming in and raping your wife,
 
 [02:23:25] Art Bell:  
 Uh-huh.
 
-[02:23:28] Caller 11 (Sally):  
+[02:23:28] Caller 12 (Sally):  
 But some terrible thing happened.
 
 [02:23:31] Art Bell:  
 Yes.
 
-[02:23:32] Caller 11 (Sally):  
+[02:23:32] Caller 12 (Sally):  
 That was not that you could not perceive as being at the hand of another human being.
 
 [02:23:39] Art Bell:  
 Well, then the discussion is moot.
 
-[02:23:42] Caller 11 (Sally):  
+[02:23:42] Caller 12 (Sally):  
 Well, wait a minute, though.
 
 [02:23:44] Art Bell:  
 In other words, if life
 
-[02:23:44] Caller 11 (Sally):  
+[02:23:44] Caller 12 (Sally):  
 Where do you put your anger and your frustration?
 
 [02:23:47] Art Bell:  
 In other words, ma'am, if life kicks you in the butt, and it's not at the hand of another individual, then any exercise of frustration or vengeance is totally useless. Only when you have been wronged at the hand of another is vengeance to even be considered. You can't have vengeance on the ups and downs of life. You've got to roll with those.
 
-[02:24:12] Caller 11 (Sally):  
+[02:24:12] Caller 12 (Sally):  
 I like that. But you see God as just a sort of cosmic force, is that right? And you can accept God's acts, but you can't accept the acts of the people around you.
 
 [02:24:29] Art Bell:  
 No, I would say I'll put it this way, thank you. And that is that if somebody wrongs me, really wrongs me or mine, my family, whatever, then I will not simply sit back and say God'll get him. I'll get him. In other words, my view is that God helps those who help themselves, and I don't just rely on some sort of on the possibility of some sort of cosmic justice to right things. On the other hand, I want to be very clear, as I just thought I was with you, that if life comes along and just gives you a kick in the butt, well then there's no point in having anger or feelings of vengefulness against anybody, because it just happened, and so you pick yourself up and keep going and learn and grow. West of the Rockies, you're on the air. Hi.
 
-[02:25:32] Caller 12:  
+[02:25:32] Caller 13:  
 Hi, hi, Art.
 
 [02:25:33] Art Bell:  
 Hello.
 
-[02:25:33] Caller 12:  
+[02:25:33] Caller 13:  
 Hi. I heard there was an earthquake in Italy.
 
 [02:25:37] Art Bell:  
 That's right. It has killed three.
 
-[02:25:40] Caller 12:  
+[02:25:40] Caller 13:  
 Ooh. How you doing tonight?
 
 [02:25:44] Art Bell:  
 I'm fine.
 
-[02:25:46] Caller 12:  
+[02:25:46] Caller 13:  
 About your guest tonight.
 
 [02:25:49] Art Bell:  
 Yes.
 
-[02:25:51] Caller 12:  
+[02:25:51] Caller 13:  
 I think what bothered me about him is he was using too many generalities about. He was saying we all do this. We all react.
 
 [02:26:01] Art Bell:  
@@ -2362,25 +2392,25 @@ Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. Th
 [02:27:06] Art Bell:  
 It is, and you're welcome. I in a moment I'm going to bring I'm going to talk to this lady I've got on hold here in a moment. And then I'm going to do my commercial break. Then I'm going to bring Ramona on because we are headed off on a very extensive trip. She'll tell you about it. But really what she's going to tell you applies to any of you who get up and go to the other side of the world. There are a lot of hints and kinks and things you can do that will help. And so I think you'll enjoy that. She'll spend a few moments with those of you who are coming along on this massive trip. And you can either take or reject some of the ideas, but we've done it so many times now that she knows what she is doing. West of the Rockies, you're back on the air again. Thank you for holding.
 
-[02:27:54] Caller 12:  
+[02:27:54] Caller 13:  
 Oh, no problem. Yeah, what bothered me about the guest was his sweeping generalities about that we all do this whenever any of us are feeling anger that the anger's in control and that's negative. And I know a lot of people that are more emotionally mature than that. Like, for instance, if one of their children is in danger and they're angry, that's a signal to them to do something constructive about it and help other people that are unfortunate. So.
 
 [02:28:28] Art Bell:  
 Well, I couldn't agree more. I simply agree. I mean, we there are many different types of people walking the earth, and we were different type of people. That's all there is to it.
 
-[02:28:39] Caller 12:  
+[02:28:39] Caller 13:  
 Yeah, and I'm enjoying watching the IRS hearings. I think a lot of people are angry, and you know we could all stand up and say no. This needs to be corrected, and if we don't move on our anger, it won't happen.
 
 [02:28:57] Art Bell:  
 Well, what I would like to see constructively, and I've been angry. Believe me, every time I look at my paycheck, I get very angry at the IRS. What I would like to see occur is a nice, simple, or only slightly modified flat tax system that would straighten out an awful lot of things. But they won't do that, and the reason they won't do that is because it removes the power to socially manipulate us. The tax code is used to socially manipulate us.
 
-[02:29:25] Caller 12:  
+[02:29:25] Caller 13:  
 And that would be an enemy that's not within, I would think.
 
 [02:29:29] Art Bell:  
 No, that's an external enemy.
 
-[02:29:31] Caller 12:  
+[02:29:31] Caller 13:  
 Yeah.
 
 [02:29:32] Art Bell:  
@@ -2405,517 +2435,517 @@ To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area 
 [02:45:54] Art Bell:  
 That's what it is, all right. Good morning. And if all the clouds and the rain weren't there, I suspect we'd have a nice, clear desert night, and it would be sand, not mud. But that's not the case, as the tropical storm spreads itself out. All right. Ramona wanted to add that any of you with additional questions, and I can understand you might have some, you should address them to Cruise Masters now through the weekend and or whenever you leave. And you can reach Cruise Masters at 1-800-848-7120. That's 1-800-848-7120. We're preparing to embark on a fairly serious journey here. East of the Rockies, you're on the air. Hi.
 
-[02:46:43] Caller 13 (Brian):  
+[02:46:43] Caller 14 (Brian):  
 Hello, Art.
 
 [02:46:44] Art Bell:  
 Hello.
 
-[02:46:44] Caller 13 (Brian):  
+[02:46:44] Caller 14 (Brian):  
 Hi. Change your voice here. This is Brian from Philadelphia.
 
 [02:46:47] Art Bell:  
 Hi, Brian.
 
-[02:46:49] Caller 13 (Brian):  
+[02:46:49] Caller 14 (Brian):  
 Hello. First, I guess to wish you a great trip.
 
 [02:46:52] Art Bell:  
 Thank you.
 
-[02:46:53] Caller 13 (Brian):  
+[02:46:53] Caller 14 (Brian):  
 I've I'm not going to elaborate, but I've sent you a number of emails and faxes. Brian from Philadelphia.
 
 [02:47:00] Art Bell:  
 Yes.
 
-[02:47:01] Caller 13 (Brian):  
+[02:47:01] Caller 14 (Brian):  
 I just wanted to let you know that probably by the time you come back, I'll have the an audio tape and my phone bill. So please look for the package. It'll be in a I guess a priority mail from the post office.
 
 [02:47:14] Art Bell:  
 All right.
 
-[02:47:15] Caller 13 (Brian):  
+[02:47:15] Caller 14 (Brian):  
 That's it.
 
 [02:47:16] Art Bell:  
 All right, Brian. Thank you.
 
-[02:47:17] Caller 13 (Brian):  
+[02:47:17] Caller 14 (Brian):  
 Thank you. Have a great trip.
 
 [02:47:19] Art Bell:  
 Right. Take care. Wildcard line, you're on the air. Good morning.
 
-[02:47:25] Caller 14 (Edna):  
+[02:47:25] Caller 15 (Edna):  
 Yeah, Art?
 
 [02:47:26] Art Bell:  
 Yes.
 
-[02:47:26] Caller 14 (Edna):  
+[02:47:26] Caller 15 (Edna):  
 Oh, this is Edna from Florida.
 
 [02:47:28] Art Bell:  
 Hello, Edna from Florida. How are you doing?
 
-[02:47:29] Caller 14 (Edna):  
+[02:47:29] Caller 15 (Edna):  
 I'm doing good, thank you. I was concerned about Dannion Brinkley. I hadn't heard. Last time I heard, he was in intensive care.
 
 [02:47:38] Art Bell:  
 No, he is out of intensive care now. You must have missed a report.
 
-[02:47:42] Caller 14 (Edna):  
+[02:47:42] Caller 15 (Edna):  
 I did.
 
 [02:47:42] Art Bell:  
 And doing quite well and recovering. He has a clot left to deal with, but the bleeding has stopped and the pressure is off and he feels much better.
 
-[02:47:56] Caller 14 (Edna):  
+[02:47:56] Caller 15 (Edna):  
 Oh, thank you. Thank God. That's good news. Now I can go to sleep.
 
 [02:48:01] Art Bell:  
 The next trick is trying to keep him in the hospital because he's a restless soul-
 
-[02:48:05] Caller 14 (Edna):  
+[02:48:05] Caller 15 (Edna):  
 Yeah.
 
 [02:48:06] Art Bell:  
 Who wants to escape. And I told him earlier today-
 
-[02:48:09] Caller 14 (Edna):  
+[02:48:09] Caller 15 (Edna):  
 Yeah.
 
 [02:48:09] Art Bell:  
 I'll never talk to him again if he doesn't stay there long enough to. And Dannion, if you're listening, I mean that.
 
-[02:48:17] Caller 14 (Edna):  
+[02:48:17] Caller 15 (Edna):  
 Yeah, Dannion, we love you. Okay, Art. Thanks very much. Have a nice evening.
 
 [02:48:22] Art Bell:  
 Take care. All right. Let's see. On our international line, you are on the air. Good morning.
 
-[02:48:29] Caller 15 (John):  
+[02:48:29] Caller 16 (John):  
 Art Bell.
 
 [02:48:29] Art Bell:  
 That's me.
 
-[02:48:30] Caller 15 (John):  
+[02:48:30] Caller 16 (John):  
 Hi. This is John. I'm calling from Okinawa.
 
 [02:48:35] Art Bell:  
 Okinawa.
 
-[02:48:36] Caller 15 (John):  
+[02:48:36] Caller 16 (John):  
 Yes.
 
 [02:48:36] Art Bell:  
 Oh, John, I spent so much time on Okinawa. I love that island.
 
-[02:48:40] Caller 15 (John):  
+[02:48:40] Caller 16 (John):  
 I just found that out a while ago. Yeah. I'm calling about couple days ago. You talked about pyramids.
 
 [02:48:48] Art Bell:  
 That's right.
 
-[02:48:50] Caller 15 (John):  
+[02:48:50] Caller 16 (John):  
 They were found in Okinawa or something.
 
 [02:48:53] Art Bell:  
 Well, they're off the Ryukyu Islands, John. By a little bit. I can't tell you exactly what direction. Linda Moulton Howe is going to cover it this week on Dreamland. But yes, they found pyramids and construction below the sea off the islands you're on now, the island chain you're on now.
 
-[02:49:13] Caller 15 (John):  
+[02:49:13] Caller 16 (John):  
 Really, below the sea?
 
 [02:49:14] Art Bell:  
 Yes, sir. Well,
 
-[02:49:14] Caller 15 (John):  
+[02:49:14] Caller 16 (John):  
 And concerning your that caller that called, what was it, three weeks ago or two, three weeks ago?
 
 [02:49:25] Art Bell:  
 Yes.
 
-[02:49:26] Caller 15 (John):  
+[02:49:26] Caller 16 (John):  
 That knocked you off the air.
 
 [02:49:28] Art Bell:  
 Yes.
 
-[02:49:29] Caller 15 (John):  
+[02:49:29] Caller 16 (John):  
 Do you think there's any possibility that someone may try to get you off the air? Like, what types of possibilities would there be?
 
 [02:49:42] Art Bell:  
 Um, well, I don't know.
 
-[02:49:44] Caller 15 (John):  
+[02:49:44] Caller 16 (John):  
 I don't- um, I don't know any of the radio, you know, any radio regulations and all that. Know what I'm talking about?
 
 [02:49:54] Art Bell:  
 No.
 
-[02:49:57] Caller 15 (John):  
+[02:49:57] Caller 16 (John):  
 Well, if someone were to try to get you off the air,
 
 [02:50:01] Art Bell:  
 Yes.
 
-[02:50:02] Caller 15 (John):  
+[02:50:02] Caller 16 (John):  
 Well, how do you think they would go about doing that?
 
 [02:50:06] Art Bell:  
 Well, I don't know. If it depends on your point of view, you can view what occurred as a coincidence that satellite just happened to lose Earth lock, which is what GE Americom said at the moment that caller got to a critical point, and it was a great, incredible coincidence. Or you could take the point of view that somebody knocked us off the air. I don't know which is true. What do you think?
 
-[02:50:32] Caller 15 (John):  
+[02:50:32] Caller 16 (John):  
 Well, I think that somebody did knock you off the air.
 
 [02:50:34] Art Bell:  
 Mm-hmm. Well…
 
-[02:50:35] Caller 15 (John):  
+[02:50:35] Caller 16 (John):  
 I seriously think that.
 
 [02:50:37] Art Bell:  
 It's…
 
-[02:50:37] Caller 15 (John):  
+[02:50:37] Caller 16 (John):  
 And, uh, I mean, I seriously think that. Who knows if this story is true or not?
 
 [02:50:44] Art Bell:  
 Ah, that's right. But I would think that knocking us off the air in the middle of something like that only underlines the probability that the story was true. And if they had left him on the air, people might dismiss it as a total nutcase. But the fact that we went off the air gives credence to what he was saying. So, you know, if their aim was to somehow censor what he was saying, it had the opposite effect. By the way, what are you doing on Okinawa?
 
-[02:51:18] Caller 15 (John):  
+[02:51:18] Caller 16 (John):  
 I'm in the Air Force out here.
 
 [02:51:21] Art Bell:  
 Oh, Kadena?
 
-[02:51:22] Caller 15 (John):  
+[02:51:22] Caller 16 (John):  
 Yes, yes.
 
 [02:51:23] Art Bell:  
 No kidding, my old alma mater, Kadena.
 
-[02:51:26] Caller 15 (John):  
+[02:51:26] Caller 16 (John):  
 Really?
 
 [02:51:27] Art Bell:  
 Yes.
 
-[02:51:27] Caller 15 (John):  
+[02:51:27] Caller 16 (John):  
 I listen to the show all over the internet.
 
 [02:51:30] Art Bell:  
 Uh-huh. How's Gate Two Street, still about the same?
 
-[02:51:33] Caller 15 (John):  
+[02:51:33] Caller 16 (John):  
 Gate Two Street is about the same.
 
 [02:51:37] Art Bell:  
 All right. Well, thanks for the call, and you call me again, please.
 
-[02:51:40] Caller 15 (John):  
+[02:51:40] Caller 16 (John):  
 Okay. Thank you.
 
 [02:51:40] Art Bell:  
 Take care. That's the island of Okinawa, where the day is different, and believe me, the life is very different. First-time caller line, you're on the air. Hi.
 
-[02:51:52] Caller 16:  
+[02:51:52] Caller 17:  
 Hello, Mr. Bell. Yes, all in Fresno, California.
 
 [02:51:55] Art Bell:  
 Hi there.
 
-[02:51:56] Caller 16:  
+[02:51:56] Caller 17:  
 Hi there. I find that your guest, Mr. Finley, had plenty of good content. I mean, I like just the content. If I could read it on paper, I'd say it was great. But his presentation was lacking, and I think he can improve on it. By that I mean his speaking style, his tone. It was just a little. He had a little sharp tone, so it looked. It sounded like he was scolding us. But I really do think he knows what he's talking about, and it had plenty of meaning in it.
 
 [02:52:29] Art Bell:  
 Mm-hmm. Well, it is, of course, the spiritual way. There's no question. I mean, he was on the righteous side of things.
 
-[02:52:39] Caller 16:  
+[02:52:39] Caller 17:  
 Yes.
 
 [02:52:39] Art Bell:  
 And that is what Jesus preached, and that is to turn the other cheek and all the rest of it.
 
-[02:52:46] Caller 16:  
+[02:52:46] Caller 17:  
 Mm-hmm.
 
 [02:52:46] Art Bell:  
 However, I guess I would offer up the fact that he also seemed to go after the money changers with some diligence.
 
-[02:52:57] Caller 16:  
+[02:52:57] Caller 17:  
 I see. I just what I thought, perhaps on your part, Mr. Bell, and a few other callers, is they reacted very negatively to his tone of voice and really couldn't get the value of his message because his oral presentation was just.
 
 [02:53:13] Art Bell:  
 Well, how you deliver a message very important.
 
-[02:53:16] Caller 16:  
+[02:53:16] Caller 17:  
 Yes, and that's how I found that was the biggest the weakest link in his chain, so to speak.
 
 [02:53:23] Art Bell:  
 Well, it's very important. I mean, when you're dealing with a vocal medium, you've got to be able to deliver the message in that medium well to be understood.
 
-[02:53:32] Caller 16:  
+[02:53:32] Caller 17:  
 Mm-hmm. And I found a few writers that I've met in my life have that problem. They're very good in choosing their words.
 
 [02:53:40] Art Bell:  
 On paper.
 
-[02:53:40] Caller 16:  
+[02:53:40] Caller 17:  
 Yes, sir.
 
 [02:53:41] Art Bell:  
 And not so well at vocally expressing them. Yes, that's true.
 
-[02:53:46] Caller 16:  
+[02:53:46] Caller 17:  
 So if we could just see what he said on paper, if we had a transcript of tonight's show, it would just all be swell. But well, perhaps we could take some exception as you pointed out about the money changers. However, generally, I just don't think you would have had such negative reactions.
 
 [02:54:00] Art Bell:  
 Mm-hmm.
 
-[02:54:01] Caller 16:  
+[02:54:01] Caller 17:  
 That's my take on it.
 
 [02:54:02] Art Bell:  
 All right, well I appreciate your call.
 
-[02:54:03] Caller 16:  
+[02:54:03] Caller 17:  
 Well, thank you, Mr. Bell. Keep up-
 
 [02:54:04] Art Bell:  
 Thank you. It is merely a forum in which people are allowed to say what they wish to say. Wildcard line, you're on the air. Hello.
 
-[02:54:11] Caller 17 (Stan):  
+[02:54:11] Caller 18 (Stan):  
 Hi, this is Stan. I'm calling from Mount Vernon, Washington, just about 60 miles north of Seattle.
 
 [02:54:16] Art Bell:  
 Okay.
 
-[02:54:18] Caller 17 (Stan):  
+[02:54:18] Caller 18 (Stan):  
 Really, a whole series of incidents have happened since January to me, to include meeting and talking with Nick Bunick, who he had on the line at one time.
 
 [02:54:30] Art Bell:  
 As a guest, yes.
 
-[02:54:31] Caller 17 (Stan):  
+[02:54:31] Caller 18 (Stan):  
 Yeah, as a guest. And I went to his first seminar after surgery for cancer of the thyroid gland and the tonsil.
 
 [02:54:40] Art Bell:  
 Yes.
 
-[02:54:41] Caller 17 (Stan):  
+[02:54:41] Caller 18 (Stan):  
 And I was extremely impressed with Nick, and I have already read his book and I have his cassette. I was very, very pleased at the way that you received him.
 
 [02:54:54] Art Bell:  
 Well, I'm glad you enjoyed it.
 
-[02:54:56] Caller 17 (Stan):  
+[02:54:56] Caller 18 (Stan):  
 I enjoyed it immensely. Since then I've had other surgeries and I'm cancer free at this moment in time. And this whole subject of religious fervor, dealing with God and His direct line, and what Nick Bunick had to say about the angels interceding and giving him messages that were important for us to pay attention to, have really hit home with me.
 
 [02:55:27] Art Bell:  
 Well, I don't discount any of it. Thank you. It is entirely possible that what he says is exactly true, or perhaps it's not. I don't know, but he did affect a very, very good interview. There was no question about it, and I think a lot of people were prepared to object strenuously to what he was going to say, and found it difficult to do because of the manner of his delivery, which reflects back to the previous caller. West of the Rockies, you're on the air.
 
-[02:56:01] Caller 18 (Dean):  
+[02:56:01] Caller 19 (Dean):  
 Hello, Mr. Bell. Good evening.
 
 [02:56:02] Art Bell:  
 Good evening.
 
-[02:56:03] Caller 18 (Dean):  
+[02:56:03] Caller 19 (Dean):  
 My name is Dean. I'm calling from Vacaville, California.
 
 [02:56:06] Art Bell:  
 Vacaville, yes, sir.
 
-[02:56:07] Caller 18 (Dean):  
+[02:56:07] Caller 19 (Dean):  
 I had a question for you. I'm about to go on a trip of my own pretty soon.
 
 [02:56:11] Art Bell:  
 Okay.
 
-[02:56:11] Caller 18 (Dean):  
+[02:56:11] Caller 19 (Dean):  
 I'm in the Air Force, as you once were. And I'm about to go to Germany for two years. I was wondering if your show is covered overseas in Europe.
 
 [02:56:20] Art Bell:  
 Well, if you've got the internet, yes.
 
-[02:56:22] Caller 18 (Dean):  
+[02:56:22] Caller 19 (Dean):  
 No. No. Well, on my salary.
 
 [02:56:26] Art Bell:  
 All you need is a. Well, listen, computers are getting cheaper.
 
-[02:56:29] Caller 18 (Dean):  
+[02:56:29] Caller 19 (Dean):  
 That's true.
 
 [02:56:31] Art Bell:  
 Now I don't know whether they have WebTV over there, but that's really cheap.
 
-[02:56:34] Caller 18 (Dean):  
+[02:56:34] Caller 19 (Dean):  
 Right.
 
 [02:56:35] Art Bell:  
 Short of that, a computer. I mean, you can buy computers that'll do this now for around three or four hundred bucks.
 
-[02:56:40] Caller 18 (Dean):  
+[02:56:40] Caller 19 (Dean):  
 Mm-hmm.
 
 [02:56:41] Art Bell:  
 And, you know, they're, they're not top of the line, but they will accomplish the task. And you can sit over there for whatever charge it is and sit and listen to the show, worldwide, including Germany.
 
-[02:56:55] Caller 18 (Dean):  
+[02:56:55] Caller 19 (Dean):  
 You're not on shortwave or anything.
 
 [02:56:57] Art Bell:  
 No.
 
-[02:56:58] Caller 18 (Dean):  
+[02:56:58] Caller 19 (Dean):  
 Rats.
 
 [02:56:59] Art Bell:  
 No, although we are in the middle of a deal with British Radio, that wouldn't help you out in Germany.
 
-[02:57:09] Caller 18 (Dean):  
+[02:57:09] Caller 19 (Dean):  
 Okay, well keep my eye on the computer market then.
 
 [02:57:12] Art Bell:  
 All right. Thank you very much for the call. The internet pretty much takes care of things internationally, and as a matter of fact, is beginning to rapidly replace the need for shortwave, which of course is spotty at best. We're not in a good part of the sun cycle right now. Shortwave is a little difficult. The internet seems to be in effect replacing shortwave as a reliable means of international communications. First for broadcast, first-time caller line. You're on the air. Hi.
 
-[02:57:46] Caller 19 (Steve):  
+[02:57:46] Caller 20 (Steve):  
 Art Bell, how you doing, buddy?
 
 [02:57:48] Art Bell:  
 Okay. Excellent. All right.
 
-[02:57:50] Caller 19 (Steve):  
+[02:57:50] Caller 20 (Steve):  
 Hey, this is Steve from Milwaukee. I just wanted to make a quick comment. I just heard you had a guy named Brian from Philadelphia just called in.
 
 [02:57:59] Art Bell:  
 Yes.
 
-[02:57:59] Caller 19 (Steve):  
+[02:57:59] Caller 20 (Steve):  
 And he said he was going to send you or had sent you some stuff. Just something caught my ear real quick. He sounded a lot to me like the guy who called in claiming to be the Area 51 employee who was cut off due to the satellite lock.
 
 [02:58:12] Art Bell:  
 That's what he claims to be.
 
-[02:58:13] Caller 19 (Steve):  
+[02:58:13] Caller 20 (Steve):  
 Ha ha. Okay. All right. I was wondering about that because—
 
 [02:58:18] Art Bell:  
 However.
 
-[02:58:20] Caller 19 (Steve):  
+[02:58:20] Caller 20 (Steve):  
 Yeah.
 
 [02:58:20] Art Bell:  
 However, I have about 50 people claiming to be that.
 
-[02:58:24] Caller 19 (Steve):  
+[02:58:24] Caller 20 (Steve):  
 Well, I'll tell you, man. My, you know, I listen to your show. I'm a third shift patrol officer, and I listen to your show all the time. I got the radio on constantly, and I've pretty much been listening for the last several weeks straight through. And that guy, when I heard his voice, I immediately thought, "My God, that's the guy."
 
 [02:58:43] Art Bell:  
 Oh, it might be.
 
-[02:58:44] Caller 19 (Steve):  
+[02:58:44] Caller 20 (Steve):  
 So I mean, I wasn't. I was just. I was going to fax you, and I thought, no, I'll just try to get through tonight before you go off the air. I mean, I don't know if there was any way you could possibly do a, you know, a voice analysis or just you yourself compare the phone call to his voice, but as soon as I heard him, I just immediately thought that sounds to me like the guy. And I don't know if any of your other listeners, you know, thought the same thing, but it just really it caught my ear immediately. I mean, I perked up and I said, "Wait a second, that's the guy," and especially when you had you know David John Oates on and he was doing the reverse speech on him, and of course he played it several times. Being able to hear it those several times really brought it back clearly, and I thought that is the guy.
 
 [02:59:28] Art Bell:  
 Well, if I'm really able to determine that is the guy, and voices can be somewhat deceiving.
 
-[02:59:35] Caller 19 (Steve):  
+[02:59:35] Caller 20 (Steve):  
 Right.
 
 [02:59:37] Art Bell:  
 We're trying to. I told him to supply me with proof in the way of you know phone records that kind of thing.
 
-[02:59:42] Caller 19 (Steve):  
+[02:59:42] Caller 20 (Steve):  
 Right.
 
 [02:59:42] Art Bell:  
 If he can do that and we can match it up and really prove it's him, then we'll have him on the air and we'll get the whole story.
 
-[02:59:49] Caller 19 (Steve):  
+[02:59:49] Caller 20 (Steve):  
 Right. Well, is he is now is he claiming that he really did work for Area 51 or is he claiming that he did that as a prank just to prove that he could do it and is is was the whole thing was a hoax?
 
 [03:00:01] Art Bell:  
 I don't know.
 
-[03:00:02] Caller 19 (Steve):  
+[03:00:02] Caller 20 (Steve):  
 You don't know?
 
 [03:00:02] Art Bell:  
 No, I don't know. That's what I say. I'm not going to bother delving into even asking him that kind of question until I can conclusively prove he is one.
 
-[03:00:11] Caller 19 (Steve):  
+[03:00:11] Caller 20 (Steve):  
 Gotcha, gotcha. Well, hey, if nothing else, man, I love listening to the show. It's great. You're fantastic. I got both your books. I've read them both. I got them in reverse order, actually. I read The Quickening first, and then I read your first book, but-
 
 [03:00:22] Art Bell:  
 Oh, you did.
 
-[03:00:23] Caller 19 (Steve):  
+[03:00:23] Caller 20 (Steve):  
 Yeah.
 
 [03:00:23] Art Bell:  
 That's interesting.
 
-[03:00:24] Caller 19 (Steve):  
+[03:00:24] Caller 20 (Steve):  
 Yeah. Well, I first heard about The Quickening actually early. I've been listening to you for about a year now, and I first got The Quickening, read it, was lucky enough to get one of the signed copies, and then I ordered The Art of Talk. I got a friend who works for a bookstore, so I can get them at discounted prices, so it was just kind of nice.
 
 [03:00:43] Art Bell:  
 All right.
 
-[03:00:43] Caller 19 (Steve):  
+[03:00:43] Caller 20 (Steve):  
 But yeah, that was- I've enjoyed both your books. I love listening to the show, man, and it helps. It helps the nights go by. It keeps the mental stimulation going when I'm driving around in the dark all night and look up in the sky and I think of you. And I hope you and your wife have a great time-
 
 [03:00:59] Art Bell:  
 Thank you.
 
-[03:00:59] Caller 19 (Steve):  
+[03:00:59] Caller 20 (Steve):  
 Over in Europe and in Egypt and just. I'm looking forward to hear how everything goes for you guys.
 
 [03:01:05] Art Bell:  
 Oh, it'll be an adventure.
 
-[03:01:06] Caller 19 (Steve):  
+[03:01:06] Caller 20 (Steve):  
 Excellent, man.
 
 [03:01:07] Art Bell:  
 You take care.
 
-[03:01:08] Caller 19 (Steve):  
+[03:01:08] Caller 20 (Steve):  
 Thanks a lot, Art.
 
 [03:01:10] Art Bell:  
 Bye bye. All right. I am going to do a book signing. You can get The Quickening, which is on the New York Times bestseller list now, at any bookstore. And if they don't have it, they can get it. However, I will do one, one book signing, one only. So mark it on your calendar. It's going to be at Barnes & Noble, which is located at, let me see, 1040 North El Camino Real. In it is Encinitas, isn't it? Yes, Encinitas, California. And we'll begin about 10 o'clock in the morning on October 25th. And it will only be one book signing. I guarantee only one. So you might mark it on your calendar if you're in an area where you can, you know, it'll be a Saturday, October 25th. So if you can drive, we're kind of trying to position ourselves in North County, so that LA will have an opportunity to come in, as will San Diego and perhaps points east toward Arizona. And if you can take the time on a Saturday, we'd love to have you come out. And I will endeavor to get everybody's book signed. I will certainly stay there and try as hard as I can. West of the Rockies, you're on the air. Good morning.
 
-[03:02:32] Caller 20:  
+[03:02:32] Caller 21:  
 All right. It was funny that last guy that called said that when he looked up in the sky. He said it really quickly though. But when he said he looked up in the sky, he sees Art Bell.
 
 [03:02:42] Art Bell:  
 No, he said he thinks of me.
 
-[03:02:45] Caller 20:  
+[03:02:45] Caller 21:  
 Well, that's exactly what I do though. It's like I think that there's about a 30 or 40 million of us that think the same thing that you're somebody on the air that's willing to accept that there's something out there.
 
 [03:03:02] Art Bell:  
 Well, there's worse ways to be thought of.
 
-[03:03:06] Caller 20:  
+[03:03:06] Caller 21:  
 Yeah, there are. But I still want to know who shot President Kennedy. I've got to go Bye.
 
 [03:03:13] Art Bell:  
 Okay, bye. We'll never know. We're never ever going to know who did that. And even if somebody came forth and told the total truth about who shot President Kennedy, we still wouldn't buy it. East of the Rockies, you're on the air, but there's no more time, so you're going to get the honors. Where are you?
 
-[03:03:28] Caller 21:  
+[03:03:28] Caller 22:  
 Ah, Oklahoma City.
 
 [03:03:30] Art Bell:  
 Oklahoma City. Oh, that's fitting. From the very center, the heartland of America. Tell them good night.
 
-[03:03:37] Caller 21:  
+[03:03:37] Caller 22:  
 Good night, America.
 
 [03:03:38] Art Bell:  
