@@ -714,10 +714,22 @@ We just know that it will come. We just- we don't know when.
 Right.
 
 [00:54:26] Matthew Alper:  
-The anxiety of living with that awareness, the perpetual mortal crisis that we suffered, forced the selection of a cognitive modification, a new region in the brain that compels us to believe that there's something else out there, and whether we call them gods, ghosts.
+The anxiety of living with that awareness, the perpetual mortal crisis that we suffered, forced the selection of a cognitive modification, a new region in the brain that compels us to believe that there's something else out there, and whether we call them gods, ghosts, forces.
 
 [00:54:47] Art Bell:  
-This is a very good question, then, Matthew. I've been at terms a long time with my own mortality. I'm comfortable with it. You know, maybe I'd have a foxhole conversion. Who knows? But I mean, basically, I am really pretty comfortable with it. And there are many people like that around the world who are pretty comfortable with it. Fully understand they're going to die, and they're not particularly frightened or unnerved or stressed by that fact. Are these people less likely to be religious?
+All right, all right. This is a very good question, then, Matthew.
+
+[00:54:50] Matthew Alper:  
+Mm-hmm.
+
+[00:54:51] Art Bell:  
+I've been at terms a long time with my own mortality.
+
+[00:54:56] Matthew Alper:  
+Mm-hmm.
+
+[00:54:57] Art Bell:  
+I'm comfortable with it. You know, maybe I'd have a foxhole conversion. Who knows? But I mean, basically, I am really pretty comfortable with it. And there are many people like that around the world who are pretty comfortable with it. Fully understand they're going to die, and they're not particularly frightened or unnerved or stressed by that fact. Are these people less likely to be religious?
 
 [00:55:24] Matthew Alper:  
 Well, probably. The only thing is, they have found in studies done on atheists that there is in fact a higher incidence of suicide, for instance, among atheists. So it seems that it is a fairly useful coping mechanism.
@@ -1182,7 +1194,19 @@ No, because I don't. I mean, it's not like I want there not to be a God. It's no
 You want there to be a God?
 
 [01:30:54] Matthew Alper:  
-Absolutely. If he's out there. He can come sit next to me right now, and I'll tell you all about it. And I'll, you can, I'll have you there for my first book bonfire. You can help me toss the remaining, what's left of my books into it.
+Absolutely.
+
+[01:30:55] Art Bell:  
+You do?
+
+[01:30:55] Matthew Alper:  
+If he's out there, he can come sit next to me right now.
+
+[01:30:58] Art Bell:  
+Well-
+
+[01:30:58] Matthew Alper:  
+And I'll tell you all about it. And I'll, you can, I'll have you there for my first book bonfire. You can help me toss the remaining, what's left of my books into it.
 
 [01:31:08] Art Bell:  
 Into it, yeah. If we were contacted, if SETI got a hit, and we were contacted by an alien race, and we began to correspond with them over the light years or whatever, even if maybe they landed, would you? Would your

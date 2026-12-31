@@ -897,7 +897,13 @@ Well, yeah. I thought this time I would just tell you the first thing that came 
 Okay.
 
 [00:43:15] Caller 18 (Catherine):  
-So what it is is this time I had a vision of tree death across the United States, and I think it's some kind of microorganism that is affecting the roots of all the trees, and I've just seen forests dying across the United States, probably in the fall and later part of next year, 2008. And I know that's dismal news. And I know you've had a lot of depressing predictions this year, but I can't help it.
+So what it is is this time I had a vision of tree death across the United States, and I think it's some kind of microorganism that is affecting the roots of all the trees, and I've just seen forests dying across the United States.
+
+[00:43:29] Art Bell:  
+Wow.
+
+[00:43:30] Caller 18 (Catherine):  
+Probably in the fall and later part of next year, 2008. And I know that's dismal news. And I know you've had a lot of depressing predictions this year, but I can't help it.
 
 [00:43:43] Art Bell:  
 Well, they're depressing every year.

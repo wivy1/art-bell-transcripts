@@ -674,7 +674,13 @@ Yeah, they're-
 Okay.
 
 [00:41:29] Caller 8 (Laura):  
-Yeah. And she woke up, and there was like a bull's head or a demon-looking thing hanging over her bed, and she heard a voice coming out of it that was not English. She couldn't understand what it was saying, but she was petrified. She said she couldn't move at all. And after a little bit, she was able to move, and she looked at her husband, and his mouth was mouthing the words, and the voice was coming from his mouth. So finally, she was able to wake him, and when she woke him, he jumped out of bed.
+Yeah. And she woke up, and there was like a bull's head or a demon-looking thing hanging over her bed, and she heard a voice coming out of it that was not English. She couldn't understand what it was saying, but she was petrified. She said she couldn't move at all. And after a little bit, she was able to move, and she looked at her husband, and his mouth was mouthing the words, and the voice was coming from his mouth.
+
+[00:41:55] Art Bell:  
+Oh, my.
+
+[00:41:58] Caller 8 (Laura):  
+So finally, she was able to wake him, and when she woke him, he jumped out of bed.
 
 [00:42:02] Art Bell:  
 Yes.
@@ -820,13 +826,19 @@ And you know and then you know as I started to calm down, I realized it looked l
 Oh.
 
 [00:48:12] Caller 10 (Adam):  
-And he had gone to the emergency room.
+And he had gone to the emergency room. He didn't want to go.
 
 [00:48:17] Art Bell:  
-Your grandfather had been in the house or not?
+Your grandfather had been in the house or not? Did he-
 
 [00:48:20] Caller 10 (Adam):  
-Yeah, he lived with us. Both of my grandparents.
+Yeah, he lived with us.
+
+[00:48:21] Art Bell:  
+Okay.
+
+[00:48:21] Caller 10 (Adam):  
+Both of my grandparents.
 
 [00:48:21] Art Bell:  
 I see. All right.
@@ -2442,13 +2454,13 @@ Because my dad was at work. Anyways, the light went on. As soon as that light we
 Good move.
 
 [02:03:55] Caller 26 (Johnny):  
-As soon as we opened up that back door and let our German Shepherd come in, the dog just started barking like crazy. It just was going down the hall. Whatever was in the house, whatever spirit, or whatever it was, the dog was actually backing the spirit away to keep the spirit away from us.
+As soon as we opened up that back door and let our German Shepherd come in, the dog just started barking like crazy. It just was going down the hall. Whatever was in the house, whatever spirit, or whatever it was, the dog was actually backing the spirit away to keep the spirit away from us, in other words.
 
 [02:04:16] Art Bell:  
 I believe that animals can sense them.
 
 [02:04:18] Caller 26 (Johnny):  
-Right, and I'll tell you what. None of us, the rest of that night, got any sleep whatsoever. And within, I think the next day or so, I don't remember exactly how many days it was, but I'm pretty sure it was like the next day when my dad got home. We called the priest and had a priest come over and bless the house and everything. And ever since that time, we've never felt, you know, never had any problems with it.
+Right, and I'll tell you what. None of us, the rest of that night, got any sleep whatsoever. And within, I think the next day or so, I don't remember exactly how many days it was, but I'm pretty sure it was like the next day when my dad got home. We called the priest and had a priest come over and bless the house and everything. And ever since that time, we've never felt, you know, never had any problems with it at all.
 
 [02:04:44] Art Bell:  
 Well, it works, and thank you. Things do haunt places. There is no question about it. Personally, I never liked closets. I still don't. When I was young, well, I really don't want to relate all of the story. Suffice it to say that as an adult, I don't go to sleep with open closets. I close them. I'd really rather not relate the experience that has me doing this, but I close closets. I will absolutely, even if I'm on the edge of sleep and I detect there is an open closet, I will. I guarantee you. I guarantee you go and close it first. Get up and go close it. First-time caller line, you're on the air. Good morning.
@@ -3366,8 +3378,8 @@ That's horrible, sir. And I wouldn't like that one bit. Whether he was alive or 
 [02:38:41] Caller 35:  
 Right, but I believe in the spiritual world. But I believe in well, I don't believe it was actually his spirit. I believe in demons, and I believe that it was probably something that he did that caused that to happen for sure. But I don't actually believe that was.
 
-[02:38:55] Art Bell:  
-I'm sure so. I mean, if he laughed, it was obvious he knew. So he had projected himself into that house in a physical form. That takes a lot of power. I've got to run. Thank you.
+[02:38:54] Art Bell:  
+Yeah. I'm sure so. I mean, if he laughed, it was obvious he knew. So he had projected himself into that house in a physical form. That takes a lot of power. I've got to run. Thank you.
 
 [02:39:06] Caller 35:  
 Okay. Good night.

@@ -5,7 +5,7 @@
 **Topics:** Paranormal Experiences, SETI Debate  
 
 [00:00:00] Art Bell:  
-Israel suffers another bombing, bus bombing, and now it's moving. and And will hold Palestinian lands. By the way, now they say until the terror attacks against civilians there end. You know, President Bush was on the verge of talking about a Palestinian state, and he's been sort of talking about it. And the Palestinians are likely to change his mind. I think he's maybe on the verge of that. So the Middle East news is really lousy. 
+Israel suffers another bombing, bus bombing, and now it's moving in and will hold Palestinian lands. By the way, now they say until the terror attacks against civilians there end. You know, President Bush was on the verge of talking about a Palestinian state, and he's been sort of talking about it. And the Palestinians are likely to change his mind. I think he's maybe on the verge of that. So the Middle East news is really lousy. 
 
 President Vicente Fox, Vicente Fox. Somebody sent me an email saying there is no real word for Fox in Spanish. The name Fox, but Fox in Spanish means Zorro. Therefore, the president of Mexico is Zorro. Anyway, Vicente Fox opened to public scrutiny nearly 80 million once-secret files that could expose a government legacy of dirty tricks and the torture and murder of opponents. So he says, you know, it shows that Mexico is now beginning to come clean. 
 
@@ -667,10 +667,10 @@ Don't. Don't you believe in that? Because it's the second time he's given me mes
 Ma'am, I'm not sure what I believe. I think I do believe that such things can occur. And if I received that, and I thought as you do, I would avoid malls.
 
 [00:29:51] Caller 3:  
-Well, thank you and happy birthday, Mr. Oh,
+Well, thank you and happy birthday, Mr. Bell.
 
 [00:29:53] Art Bell:  
-Thank you very much. I would avoid malls. You know, if, you know, you've got to follow your gut on this stuff, as it is with a lot of life. You know, you've got to be true to yourself, honest with yourself, and if you're not, then you're going to make a hell of a lot of mistakes. If you're not true to yourself, if you don't follow what you believe in and pursue that, then you're going to make mistakes. And maybe there's a lot of people who don't listen to things and they make the ultimate mistake. You know, and they're immediately sent to the other side. Of course, we never never hear any complaints about those mistakes because they were the last mistakes made of that sort. Wildcard line, you're on the air. Hello.
+Oh, thank you very much. I would avoid malls. You know, if, you know, you've got to follow your gut on this stuff, as it is with a lot of life. You know, you've got to be true to yourself, honest with yourself, and if you're not, then you're going to make a hell of a lot of mistakes. If you're not true to yourself, if you don't follow what you believe in and pursue that, then you're going to make mistakes. And maybe there's a lot of people who don't listen to things and they make the ultimate mistake. You know, and they're immediately sent to the other side. Of course, we never never hear any complaints about those mistakes because they were the last mistakes made of that sort. Wildcard line, you're on the air. Hello.
 
 [00:30:40] Caller 4 (Colin):  
 Hello, Art. This is Colin calling from Evansville, Indiana.
@@ -826,10 +826,10 @@ No. The story. I appreciate the call, but the story hasn't changed. It was a ver
 Hello, Art.
 
 [00:35:58] Art Bell:  
-Hello, sir. You must be in a truck. Yeah,
+Hello, sir. You must be in a truck.
 
 [00:36:00] Caller 7:  
-I'm a truck driver. I'm in Chattanooga now, headed down to Atlanta.
+Yeah, I'm a truck driver. I'm in Chattanooga now, headed down to Atlanta.
 
 [00:36:05] Art Bell:  
 Yes, sir.
@@ -1003,10 +1003,16 @@ I make no assumptions along those lines. I have to agree with Stan in some regar
 Where do you disagree with them?
 
 [00:51:45] H. Paul Shuch:  
-For one thing, my friends at the SETI Institute are, for the most part, professional radio astronomers. They, many of them, are former employees of the late NASA SETI program. You see, the U.S. government did fund SETI for an eye blink of human history. Yes, yes. For a short moment, there was a NASA SETI office at the Ames Research Center in Mountain View, California, and that office was operating on a shoestring budget of 5¢ per U.S. citizen per year. That's quite literally pocket change, but in its aggregate, it did amount to $12.5 million a year. And in 1993, the budget balancers decided they could find better uses for that money. So the NASA SETI program was canceled. Whereupon, many government employees regrouped under the private sponsorship of the nonprofit SETI. Well,
+For one thing, my friends at the SETI Institute are, for the most part, professional radio astronomers. They, many of them, are former employees of the late NASA SETI program. You see, the U.S. government did fund SETI for an eye blink of human history.
+
+[00:52:01] Art Bell:  
+Yes, yes.
+
+[00:52:02] H. Paul Shuch:  
+For a short moment, there was a NASA SETI office at the Ames Research Center in Mountain View, California, and that office was operating on a shoestring budget of 5¢ per U.S. citizen per year. That's quite literally pocket change, but in its aggregate, it did amount to $12.5 million a year. And in 1993, the budget balancers decided they could find better uses for that money. So the NASA SETI program was canceled. Whereupon, many government employees regrouped under the private sponsorship of the nonprofit SETI Institute.
 
 [00:52:33] Art Bell:  
-That's a little interesting history about SETI, but it doesn't say where you disagree with him.
+Well, that's a little interesting history about SETI, but it doesn't say where you disagree with him.
 
 [00:52:37] H. Paul Shuch:  
 Well, no, it does in a way because my organization is composed primarily of amateurs. The SETI Institute are very good scientists, and they have the training and the abilities, and also the mindset of professional radio astronomers.
@@ -1483,7 +1489,7 @@ This is interesting speculation, but I think we have the opportunity to do some 
 Yeah, but there's a difference in the immediacy. If the government recovered a crash-flying saucer, two of them actually in Roswell, and wreckage pieces as well as bodies, that puts a whole different look at things than say listening for signals.
 
 [01:27:37] H. Paul Shuch:  
-Well, there's no question that the government recovered something at Roswell. There's no question that something crashed in the desert on I think July 5th or so of 1947. Well,
+Well, there's no question that the government recovered something at Roswell. There's no question that something crashed in the desert on I think July 5th or so of 1947.
 
 [01:27:45] Stanton Friedman:  
 Well, I'll make it the second. Yeah, I'll go along with that.
@@ -1713,10 +1719,10 @@ I certainly don't expect that anybody's going to be beaming Encyclopedia Galacti
 I think aliens would realize that we haven't learned to look after ourselves here on this planet.
 
 [01:39:20] Art Bell:  
-You do know we haven't been sending out signals. In other words, other than the ambient radiation that occurs from Earth, or even the microwave or military radar, other than that, and one attempt early on at Arecibo. Actually,
+You do know we haven't been sending out signals. In other words, other than the ambient radiation that occurs from Earth, or even the microwave or military radar, other than that, and one attempt early on at Arecibo.
 
 [01:39:32] H. Paul Shuch:  
-There have been two attempts.
+Actually, there've been two attempts, one at Arecibo.
 
 [01:39:33] Art Bell:  
 Even all right, even two. Who cares? Two very short attempts. I'm talking about a sustained, high output transmission, Just to bang away at the universe and send a signal. Now we're not doing that. Do you two agree on why?
@@ -1746,10 +1752,10 @@ Or maybe it's because they are just plain afraid of the consequences of their ac
 You know what, guys? That's another thing we want to talk about. Maybe we should be afraid of the consequences of those kinds of actions. Who's to say they're going to be friendly? Anybody know that for sure that they're friendly?
 
 [01:40:44] Stanton Friedman:  
-No. But except that they've been here long enough to say if their intention was just to swat us like a fly on the table, they haven't done it. So that. Well,
+No. But except that they've been here long enough to say if their intention was just to swat us like a fly on the table, they haven't done it. So that-
 
 [01:40:53] H. Paul Shuch:  
-On this much, I think Stan and I can agree. If an extraterrestrial civilization is malevolent and sufficiently advanced, we're already goners.
+Well, on this much, I think Stan and I can agree. If an extraterrestrial civilization is malevolent and sufficiently advanced, we're already goners.
 
 [01:41:01] Stanton Friedman:  
 Yeah, not much we can do about it. Bye, fellas. You know, enjoy. And some people have suggested that one of the reasons for the cover-up is the government knows something absolutely terrible is going to happen, and there's nothing we can do about it. So, you know, eat, drink, and be merry for tomorrow we die, kind of thing. I don't have to buy that viewpoint because I think-
