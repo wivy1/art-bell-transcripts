@@ -2064,7 +2064,7 @@ Oh, that's unfortunate.
 Yeah. So she and at the moment she has nowhere else to be.
 
 [02:34:47] Art Bell:  
-Now these photos went up on the website earlier in the day, and I got several photographs, who said they thought the photographs emails about photographs, which said that they thought it was somehow thought it was your house, Laurie, and they said, "Why don't you tell this woman when you get around the area tonight? Clean up, clean up your damn house."
+Now these photos went up on the website earlier in the day, and I got several photographs, who said they thought the photographs emails about photographs, which said that they thought it was somehow thought it was your house, Laurie, and they said, "Why don't you tell this woman when you get her on the air tonight, clean up, clean up her damn house?"
 
 [02:35:10] Laurie Jacobson:  
 It's not my house.
@@ -3024,7 +3024,13 @@ Yes, I don't know, but. But what I wanted to say is that if they would just crea
 But people with alternative theories are always going to be persecuted. Always.
 
 [03:23:19] Caller 19 (Paul):  
-I know, but I want them not to be damaged. Anyway, I want world peace. That would give me more faith in them, and then they'd have they'd be able to defend themselves against things like the young evolutionists that I just read about in the New York Times. You know, the young creationists who say it's only a few thousand years old the Earth and it's bothering them. If they'd allow for a little bit more leeway in the scientific community, then they could cause us to have some faith, and then people would calm down.
+I know, but I want them not to be, damn it. Anyway.
+
+[03:23:23] Art Bell:  
+Yeah. I want world peace too.
+
+[03:23:24] Caller 19 (Paul):  
+But, uh, this- that would give me more faith in them, and then they'd have they'd be able to defend themselves against things like the young evolutionists that I just read about in the New York Times. You know, the young creationists who say it's only a few thousand years old the Earth and it's bothering them. If they'd allow for a little bit more leeway in the scientific community, then they could cause us to have some faith, and then people would calm down.
 
 [03:23:47] Art Bell:  
 Yeah, pretty much so. If you were to take a select group from each of the two groups that you just mentioned and lock them in a room together for 24 hours,

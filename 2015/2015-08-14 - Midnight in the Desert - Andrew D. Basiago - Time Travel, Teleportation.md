@@ -167,7 +167,13 @@ Right.
 However, I and my childhood colleagues, I like to say that we were small mediums at large. We were doing conventional remote viewing for the Office of Naval Intelligence no later than the fall of 1969, and in fact, we were tasked. And it makes sense why we were, because John McCain's father was then the commander of the entire Pacific Fleet of the United States Navy. We were asked to determine whether Lieutenant Commander McCain was in the POW compound known as the Hanoi Hilton, and if so, where he was in the building. I imagine they either wanted to bomb his location or maybe extricate him from that location.
 
 [00:28:46] Art Bell:  
-Okay, this very typical target for a remote viewing.
+Okay,
+
+[00:28:46] Andrew D. Basiago:  
+So we were-
+
+[00:28:46] Art Bell:  
+This very typical target for a remote viewing.
 
 [00:28:49] Andrew D. Basiago:  
 Right. We were doing conventional remote viewing for the United States Navy. Then they began manipulating our environment, or at least our perception. One of the things they were doing was spinning us, and by spinning us, inducing out-of-body experiences. During one of those OBEs, I came to a mechanical limit beyond which my consciousness could not go any farther. When I described that machine or that limit to the astral plane, this was a direct quote from the lady from DARPA who was debriefing me.
@@ -339,10 +345,10 @@ And that implicates the grandfather paradox, what I call the kill Hitler paradox
 Right?
 
 [00:49:48] Andrew D. Basiago:  
-What if you go back in time and kill Adolf Hitler when he's still an obscure Viennese postcard painter? How would you know about his rise to power? You'd prevent his rise to power, and you wouldn't know about him to have the motive to go back and kill him before his awful rise to terror- to the political prominence. The grandfather paradox, of course, being if you went back in time and killed one of your immediate ancestors, what would happen? Would you suddenly blink out? Would a new timeline start? Would you be able to kill your ancestor to prevent your own existence? The answer to all of these questions basically is that, in quantum physics, we have what we call the collapse of the wave function, which is to say that at a certain moment in time, the present falls into existence and then continues dimensionally passing through the time stream perpetually.
+What if you go back in time and kill Adolf Hitler when he's still an obscure Viennese postcard painter? How would you know about his rise to power? You'd prevent his rise to power, and you wouldn't know about him to have the motive to go back and kill him before his awful rise to terror- to the political prominence. The grandfather paradox, of course, being if you went back in time and killed one of your immediate ancestors, what would happen? Would you suddenly blink out? Would a new timeline start? Would you be able to kill your ancestor to prevent your own existence? The answer to all of these questions basically is that, in quantum physics, we have what we call the collapse of the wave function, which is to say that at a certain moment in time, the present falls into existence and then continues dimensionally passing through the time stream perpetually. Okay. So really what happens when you go back-
 
 [00:50:40] Art Bell:  
-Okay, so really, what happens? I don't know if it's okay. You may have to break that down into English for me. I understand physicists, for example, theoretical ones, talk about in instead of a paradox developing a different bubble with a different timeline results. Is that what you're essentially saying?
+I don't know if it's okay. You may have to break that down into English for me. I understand physicists, for example, theoretical ones, talk about in instead of a paradox developing a different bubble with a different timeline results. Is that what you're essentially saying?
 
 [00:51:03] Andrew D. Basiago:  
 No, that doesn't happen. Actually, what happens when you go back and you try to change the past? You're in the original event, so the paradox actually is the paradox of retrocausation. Let me use an example. When in 1972, I was sent by Dr. Sterling Colgate and my father from a time lab in East Hanover, New Jersey. The building's still there. It's the brick daycare center at a Presbyterian church on School Road in East Hanover, New Jersey. That was a time lab in the early '70s. There, I was sent there via a technology called plasma confinement to the day that Lincoln gave the Gettysburg Address, which was November 19th of 1863. And I was photographed by a photographer that I think was Mathew Brady. It's disputed. Some people believe it was a photographer assistant of Brady named Bachrach, but it looked like Mathew Brady because I saw him as he was taking the photograph of the citizens of Gettysburg gathering to see President Lincoln give a speech, which was the caption of that famous photograph that I'm in from Gettysburg of that day.
@@ -522,10 +528,10 @@ According to one estimate, the multiverse contains as many timelines as would be
 Okay, that's a lot. Does the end result though still tend to be the same? It must.
 
 [01:08:17] Andrew D. Basiago:  
-No.
+No. Well, in the-
 
 [01:08:17] Art Bell:  
-Well, I mean, you're talking about minor changes, not major changes.
+I mean, you're talking about minor changes, not major changes.
 
 [01:08:22] Andrew D. Basiago:  
 Well, essentially, that's what we found out about the adjacent timelines: that the big things remained constant, like the notion that Abraham Lincoln gets assassinated at Ford's Theater on April 14, 1865. Garth Brooks becomes a you know a gazillionaire-selling recording artist. The Beatles become the greatest group in the history of rock and roll. Art Bell becomes the great legendary number one voice in talk radio. Okay, so the big magnitude events are immutable between timelines, or at least they're almost immutable. You know, nineteen out of twenty times Barack Obama becomes the first African American to be elected president, but sometimes the big events change, but usually they don't. But what we found is the small interstitial events are highly mutable. So, for example, who was taking tickets that night that Lincoln got shot on all of those six or seven timelines I was sent to, where he did get shot, was always a different person, and my movement through the theater was always a different journey. But I was always there visiting the Lincoln assassination.
@@ -671,15 +677,39 @@ Okay,
 Plasma confinement.
 
 [01:27:12] Art Bell:  
-Right. I've got a question. Is it possible to bring physical items back?
+Right. I've got a question. Is it possible
+
+[01:27:14] Andrew D. Basiago:  
+Okay.
+
+[01:27:14] Art Bell:  
+To bring physical items back?
 
 [01:27:18] Andrew D. Basiago:  
-Yes, if you get the person, if you're the person carrying the item, or the person carrying the thing jumps through the portal with you. If you're in for more than 15 minutes via chronovision, that's one way. We can't do it with teleportation because that you would get stranded going there and being in the past. But we could bring George Washington or somebody back, or let's say who was the man who got trapped in the whale in the Bible? Noah, Job, Job, Job. Was it Noah, Job? Anyway, if we could open up a time space portal, If we were to try to do that, we could do it by opening up a time-space portal via chronovision, inserting a portal, and bringing the person through with us. In fact, that happened several times accidentally when we were jumping back from the past, and we had to send the person back. We had to chronovize them back to their time-space.
+Yes, if you get the person, if you're the person carrying the item, or the person carrying the thing jumps through the portal with you. If you're in for more than 15 minutes via chronovision, that's one way. We can't do it with teleportation because that you would get stranded going there and being in the past. But we could bring George Washington or somebody back, or let's say who was the man who got trapped in the whale in the Bible?
+
+[01:27:50] Art Bell:  
+Noah?
+
+[01:27:51] Andrew D. Basiago:  
+Job?
+
+[01:27:52] Art Bell:  
+Job, Job.
+
+[01:27:52] Andrew D. Basiago:  
+Was it Noah? Job? Anyway, if we could open up a time space portal, If we were to try to do that, we could do it by opening up a time-space portal via chronovision, inserting a portal, and bringing the person through with us. In fact, that happened several times accidentally when we were jumping back from the past, and we had to send the person back. We had to chronovize them back to their time-space.
 
 [01:28:17] Art Bell:  
 Probably had to have them see a psychiatrist as well.
 
 [01:28:21] Andrew D. Basiago:  
+Yeah.
+
+[01:28:23] Art Bell:  
+Um,
+
+[01:28:23] Andrew D. Basiago:  
 Yeah.
 
 [01:28:23] Art Bell:  
@@ -882,10 +912,10 @@ Okay, there was something very familiar about that voice that I just heard, and 
 Hi, Art. This is Celestial from Montana.
 
 [01:48:51] Art Bell:  
-Okay, Montana
+Okay, Montana.
 
 [01:48:52] Caller 2 (Celestial):  
-Roswells. I want to ask your guest. Please tell us about your connection to Obama because I know you have a connection with our president.
+And Roswells. I want to ask your guest. Please tell us about your connection to Obama because I know you have a connection with our president.
 
 [01:49:03] Art Bell:  
 Okay.
@@ -989,7 +1019,13 @@ Yeah, Art, I think the analogy is to the Lincoln assassination. I mean, the six 
 I'll say this, Andy. You know, I talked about motive for a book and a movie. You sure as hell ought to proceed with it because you've definitely got it down. I mean, you know, I-it's so believable because of the way you deliver with such confidence. And look, here we go, Biff on Skype. You're on the air with Andy.
 
 [02:00:58] Caller 5 (Biff):  
-Hello, hello. I'm just gonna. I got a quick story from the Civil War photo. Actually, reminded me of a story I heard from my great grandfather. He was back in the 1890s. Encountered a blacksmith, did a really bad job with a horseshoe. My great grandfather was not a nice man at all. Threatened to kill this blacksmith, and before he could do it, the blacksmith and a strange young man they disappeared on a train. And I'm wondering if Andy knows if that's connected to Project Pegasus at all. I'll take my answer off the air.
+Hello.
+
+[02:00:59] Art Bell:  
+Hello.
+
+[02:00:59] Caller 5 (Biff):  
+I'm just gonna- I got a quick story from the Civil War photo. Actually, reminded me of a story I heard from my great grandfather. He was back in the 1890s. Encountered a blacksmith, did a really bad job with a horseshoe. My great grandfather was not a nice man at all. Threatened to kill this blacksmith, and before he could do it, the blacksmith and a strange young man they disappeared on a train. And I'm wondering if Andy knows if that's connected to Project Pegasus at all. I'll take my answer off the air.
 
 [02:01:36] Art Bell:  
 Right, thank you.

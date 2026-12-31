@@ -137,16 +137,16 @@ I don't encourage anything. What I do allow the person to do is to have their ex
 All right,
 
 [00:21:49] John Mack:  
-I have been accused of influencing people, for instance, and a woman that transcribed 2,200 pages of tapes of mine says there's not one sentence.
+I have been accused of influencing people, for instance, and a woman that transcribed 2,200 pages of tapes of mine says there's not one sentence-
 
 [00:21:59] Art Bell:  
-All right, doctor, we've.
+All right, we- Doctor, we've got to-
 
 [00:22:00] John Mack:  
-Influenced anybody.
+In there where I influenced anybody.
 
 [00:22:01] Art Bell:  
-Doctor, we've got to break off there, Harvard professor John Mack. Right back.
+Doctor, we've got to break off there. Profes- Harvard professor John Mack. Right back.
 
 [00:22:17] Ross Mitchell (recording):  
 With Art Bell. To participate in the program, call toll-free, 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
@@ -615,10 +615,13 @@ All right,
 [00:55:26] John Mack:  
 I'm going to try to answer the two questions together because they both have to do with the matter of subtlety. Okay, the implants. I mean, there was a time when I was first starting out, and I heard-this was about five years ago-and I heard about these implants, and then I I got recovered a wiry object from the nose of a woman I was working with, and I heard of several other implants that had been found from, like you say, from people's orifices of people's bodies, and and I thought, well, this is going to give us that that smoking gun. You know, this is going to prove that something you know bizarre is going on here, and the you know there'll be some elements that will be found in strange combinations, or that are not found on Earth, and that kind of thing. Well, actually, that has not proven to be the case.
 
-There have been several implants that found following abductions, small part objects that have been looked at carefully. David Pritchard, MIT, has examined one, but they haven't been shown to contain any unusual combinations of elements. They, again, whatever is at work here is not handing us a smoking gun. It's a subtle phenomenon, and I think that applies to the other question as well. Is that, that you don't have a situation-he's quite correct-where you and I walking along the street, A UFO hovers over the street, 100, 200 yards away, and zap! Several pedestrians walking along are floated up in the sky before us, and all of downtown Boston, Las Vegas, or whatever. That does not happen. He's quite correct. It happens. Usually, there have been cases where more than one person has been taken.
+There have been several implants that found following abductions, small part objects that have been looked at carefully. David Pritchard, MIT, has examined one, but they haven't been shown to contain any unusual combinations of elements. They, again, whatever is at work here is not handing us a smoking gun. It's a subtle phenomenon, and I think that applies to the other question as well. Is that, that you don't have a situation-he's quite correct-where you and I walking along the street, A UFO hovers over the street, 100, 200 yards away, and zap! Several pedestrians walking along are floated up in the sky before us, and all of downtown Boston, Las Vegas, or whatever. That does not happen. He's quite correct. It happens. Usually, there have been cases where more than one person has been taken. There are-
 
-[00:57:28] John Mack:  
-There are several quite well-known case in Nebraska where several people were taken from an amusement park. It's not always cars. It's not always the you know from the bedroom. There's been children that Budd Hopkins has described from schoolyards. The one woman who was talked with myself was taken off a snowmobile in a field. I mean, there are unusual situations, but they tend to be relatively difficult to get vivid documentation of the abduction itself. In other words, it tends to occur with a certain amount of disguise.
+[00:57:28] Art Bell:  
+Mm-hmm.
+
+[00:57:29] John Mack:  
+Sever- the quite well-known case in Nebraska where several people were taken from an amusement park. It's not always cars. It's not always the you know from the bedroom. There's been children that Budd Hopkins has described from schoolyards. The one woman who was talked with myself was taken off a snowmobile in a field. I mean, there are unusual situations, but they tend to be relatively difficult to get vivid documentation of the abduction itself. In other words, it tends to occur with a certain amount of disguise.
 
 And I answer the two questions together because I think it points to the fact that the phenomenon has a good deal of subtlety. In other words, it doesn't satisfy us in the kind of gross material way we want. And I don't know the reason for that. I think where it's there, there's evidence for it. There's a lot that can't be explained, but it's not as if a you know a fleet of UFOs came down over Washington and just floated up the Congress or something.
 
@@ -683,10 +686,7 @@ Doctor Mack, this may be off-topic, or there may be a relationship. A lot of peo
 One, do you see any relationship between NDE and the possibility of another dimension with regard to these aliens? And how do you feel about that that physical explanation of the phenomena?
 
 [01:03:16] John Mack:  
-Well,
-
-[01:03:18] John Mack:  
-I think it would be hard to, I mean, Michael Sabom, who's a cardiologist who studied the near-death experiences, has several cases where people who were otherwise in a coma have actually been able to have their consciousness floated above the operating table, reported what the surgeons were wearing, reported what was on the instruments in the anesthesia instruments in the OR, or they could even see what was going on down the corridor with relatives of theirs.
+Well, I think it would be hard to- I mean, there's Michael Sabom, who's a cardiologist who's studied the near-death experiences, has several cases where people who were otherwise in a coma have actually been able to have their consciousness floated above the operating table, reported what the surgeons were wearing, reported what was on the instruments in the anesthesia instruments in the OR, or they could even see what was going on down the corridor with relatives of theirs.
 
 I mean, it's the near-death experience has a whole lot of elements to it which are difficult to explain purely in terms of the phenomenon of the dying brain, and I mean the consistency with which people report complex, extremely powerful, vivid encounters with light and with relatives and with beings down this tunnel, which they experience as altogether in a reality. I don't know. I mean, it doesn't. Just, why would the dying brain necessarily throw off that kind of experience? We don't know. We don't have much other evidence of a dying brain creating that kind of complex and replicable experience. So I don't know. I mean, I.
 

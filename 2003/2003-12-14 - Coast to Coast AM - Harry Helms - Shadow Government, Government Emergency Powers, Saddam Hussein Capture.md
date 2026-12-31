@@ -1583,7 +1583,7 @@ I would ask the question: How many times has government ever received an increas
 Rarely. Very rarely. Yes. Very rarely. So it would be your view then that if we really went off the cliff with this and began to invoke the really serious aspects of this, Harry, that we might not come back.
 
 [01:44:05] Harry Helms:  
-It would. I could see us lapsing into a state of this permanent national emergency, leading to a permanent curtailment of certain key rights, particularly those relating to freedom of expression, assembly, property ownership rights, those sorts of things.
+It would. I could see us lapsing into a state of this permanent national emergency, leading to a permanent curtailment of certain key rights, particularly those relating to freedom of expression, assembly, property ownership rights, those sorts of things. It would be-
 
 [01:44:22] Art Bell:  
 Those are some pretty serious rights you're talking about.

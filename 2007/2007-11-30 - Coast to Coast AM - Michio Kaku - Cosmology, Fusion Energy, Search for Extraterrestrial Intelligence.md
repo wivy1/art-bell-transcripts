@@ -473,10 +473,10 @@ That would be optimistic, right? Because you know you don't have to be a weather
 Now, maybe you've changed your worldview, and maybe you're more optimistic than you once were. Is that?
 
 [00:47:24] Michio Kaku:  
-Well, there's a small ray of optimism in the sense that the world seems to be more galvanized than before. It's on people's agenda. You know, mom and dad are talking about it. It's not something that you know climatologists discuss in hushed tones. It's something that is now being talked about seriously by governments around the world. The question is, is it too little, too late? That's another problem, right? And you know, when you came out with The Day After Tomorrow, right
+Well, there's a small ray of optimism in the sense that the world seems to be more galvanized than before. It's on people's agenda. You know, mom and dad are talking about it. It's not something that you know climatologists discuss in hushed tones. It's something that is now being talked about seriously by governments around the world. The question is, is it too little, too late? That's another problem, right? And you know, when you came out with The Day After Tomorrow, right? The movie.
 
 [00:47:56] Art Bell:  
-In the movie, people laughed. Yeah,
+Mm-hmm. People laughed, yeah.
 
 [00:47:58] Michio Kaku:  
 Yeah. People thought that well, this is Star Trek; it's science fiction, right? Well, they're not laughing anymore, you know.
@@ -491,7 +491,13 @@ The projections given by you know the United Nations and other organizations sho
 They were conservative.
 
 [00:48:23] Michio Kaku:  
-One was conservative. Every single one missed the mark by failing to predict the actual change in temperature, the actual slow breakup of the Arctic, and huge chunks of the Antarctic breaking off. You realize that the North Pole is going to be completely free of ice in summertime in the coming decades, and I was just speaking in Switzerland last year, and in the Alps, the Alps were melting. There was almost no snow. It was a disaster for the ski season, and now the economies are being disrupted because, of course, tourism is a huge business in the Alps. But we may just have to get used to it. You know, droughts, melting of glaciers, recession of the glaciers, and you know, the spreading of disease north. All these dire predictions are coming to pass much faster than anyone expected.
+Every single one was conservative.
+
+[00:48:24] Art Bell:  
+Mm-hmm.
+
+[00:48:24] Michio Kaku:  
+Every single one missed the mark by failing to predict the actual change in temperature, the actual slow breakup of the Arctic, and huge chunks of the Antarctic breaking off. You realize that the North Pole is going to be completely free of ice in summertime in the coming decades, and I was just speaking in Switzerland last year, and in the Alps, the Alps were melting. There was almost no snow. It was a disaster for the ski season, and now the economies are being disrupted because, of course, tourism is a huge business in the Alps. But we may just have to get used to it. You know, droughts, melting of glaciers, recession of the glaciers, and you know, the spreading of disease north. All these dire predictions are coming to pass much faster than anyone expected.
 
 [00:49:21] Art Bell:  
 Professor, come back to too little, too late. Is it?
@@ -518,13 +524,22 @@ Yeah, I don't get it, Professor. I mean, if you go back to the '70s, we had the 
 Right
 
 [00:50:50] Art Bell:  
-At that point, Detroit began to make smaller cars, copying the Japanese. But the moment oil eased, there was nobody looking ahead another 10 or 20 years, 30 years. Nobody,
+At that point, Detroit began to make smaller cars, copying the Japanese. But the moment oil eased, there was nobody looking ahead another 10 or 20 years-
+
+[00:51:02] Michio Kaku:  
+Right.
+
+[00:51:02] Art Bell:  
+30 years. Nobody.
 
 [00:51:03] Michio Kaku:  
-Nobody,
+Nobody, yeah.
 
 [00:51:04] Art Bell:  
 And so we went right back to making big cars again, SUVs, all the rest of it.
+
+[00:51:08] Michio Kaku:  
+Mm-hmm.
 
 [00:51:09] Art Bell:  
 And now here we are again, same deal.
@@ -662,7 +677,7 @@ Well, once we hit a full second, you will then attain Lawson's criterion. It'll 
 All right. Okay. Well, I'm still working on hot fusion in my mind. Now, let's say we get it going for a second, and it becomes self-sustaining.
 
 [01:03:19] Michio Kaku:  
-Sustaining.
+Sustaining, right.
 
 [01:03:19] Art Bell:  
 It's a kind of thing that ratchets up.
@@ -1100,13 +1115,13 @@ Mm-hmm.
 And so you imagine it might not occur that way, but that it would become a national security issue. It would go to the highest levels and stay there.
 
 [01:43:48] Michio Kaku:  
-Right, and given the fact that the government is, you know, putting up the other half of the bill, you know, Paul Allen is not putting up 100%. Well, that
+Right, and given the fact that the government is, you know, putting up the other half of the bill, you know, Paul Allen is not putting up 100%.
 
 [01:43:56] Art Bell:  
-Ensures.
+Oh, that ensures-
 
-[01:43:57] Michio Kaku:  
-Five million.
+[01:43:56] Michio Kaku:  
+He only put up twenty-five million.
 
 [01:43:58] Art Bell:  
 Yes.
@@ -1316,10 +1331,16 @@ No, I mean it's a free country. People are definitely allowed to you know have o
 Okay. Well, that said, that of course in religion you have these you know these Ten Commandment things and all these precepts that dictate that even though it's not followed all the time, that evil not be done. What precepts, similar precepts, are in science ensuring that evil not be done?
 
 [02:03:11] Michio Kaku:  
-Well, doctors, for example, have to take the Hippocratic oath, and the first principle of the Hippocratic oath is do no harm. Right. Well,
+Well, doctors, for example, have to take the Hippocratic oath, and the first principle of the Hippocratic oath is do no harm.
+
+[02:03:18] Art Bell:  
+No harm.
+
+[02:03:19] Michio Kaku:  
+Right?
 
 [02:03:20] Art Bell:  
-That'd be doctors. But what about the guys working on? Well, I don't know, nanotechnology, for example, or.
+Well, that'd be doctors. But what about the guys working on? Well, I don't know, nanotechnology, for example, or.
 
 [02:03:26] Michio Kaku:  
 Well, what motivates people is you know fame, government grants, possibility of tenure, and not necessarily the loftiest motivation. But it's worked very well for the last several hundred years. Scientists want to get recognition. They want to crack open codes, solve mysteries, and look at what we've gotten. We've gotten the modern industrial age, as well as hydrogen bombs, as well as designer germs, as well as all the other things that go along with it. But just remember that it's governments. It's governments meddling with the pure science. They gave us the atomic bomb. It wasn't scientists themselves who said, "Oh, let's make an atomic bomb today." Oh no, it was the government who jumpstarted it with the Manhattan Project. Same thing with designer germs. Scientists were very happy to crack the DNA code back in the 1950s, but it was governments who said, "Okay, you cracked the code. Now let's make some designer germs to fight the next war." So scientists left to themselves do not build atomic bombs. They don't build gas chambers. They don't build designer germs. Scientists, up to themselves, simply want to investigate. You know what makes the universe tick, and a lot of them do it for very altruistic reasons. They could make a lot more money on Wall Street, but instead they want to pursue knowledge for the sake of knowledge and also for the sake of uplifting. You know the state of humanity. Politicians come in that they want to build atomic bombs and designer germs.
@@ -1391,7 +1412,7 @@ And we gave up.
 People are wondering how come it's a European machine? How come it's not an American machine? Well, Congress canceled our machine. The Congress gave us $1 billion back in the '90s to dig a hole for this machine. Congress canceled our machine and gave us a second billion dollars to fill up the hole. I can't think of anything more stupid than giving scientists $1 billion to dig a hole, canceling it, and giving us a second billion dollars to fill up that hole.
 
 [02:10:22] Art Bell:  
-Isn't that what we do with most of our money, throwing holes?
+Isn't that what we do with most of our money, throw it in holes?
 
 [02:10:25] Michio Kaku:  
 That's right, literally. Literally, that's what we did outside Dallas, Texas. A huge hole was dug to build a machine, but then the Congress got cold feet. You know, $11 billion was too much for Congress. Now, of course, we spend $500 billion in Iraq, but $10 billion was considered too much. Well, the Europeans are not shy about this. They spent $10 billion building their machine, and it's going to go online in just a few more months. Now,

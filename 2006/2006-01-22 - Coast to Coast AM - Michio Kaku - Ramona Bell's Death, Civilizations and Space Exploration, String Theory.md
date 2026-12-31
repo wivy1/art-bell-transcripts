@@ -633,7 +633,7 @@ Well, the United States, you know, immigration authority has authority over immi
 But I mean, who sits in a paneled room somewhere saying, "All right, here go these visas." You know, we found these people. I mean, there must be some great decision making apparatus in place to even do this.
 
 [01:23:12] Michio Kaku:  
-So, but after 9/11, you know, MIT were all howling at the fact that the brightest minds of the world were not coming to America because their visas were not being approved. Because you know the Homeland Security got overcautious and denied permission. At our university, quite a few of our Chinese PhD students could not come to the United States because Homeland Security got too antsy, as if these Chinese young students are going to be future terrorists in America, right?
+You'd think so, but after 9/11, you know, MIT, Stanford, they were all howling at the fact that the brightest minds of the world were not coming to America because their visas were not being approved. Because you know the Homeland Security got overcautious and denied permission. At our university, quite a few of our Chinese PhD students could not come to the United States because Homeland Security got too antsy, as if these Chinese young students are going to be future terrorists in America, right?
 
 [01:23:41] Art Bell:  
 But we got smart.
@@ -1164,7 +1164,7 @@ We might be able to send ourselves.
 No, I got that, but you're suggesting that well, maybe not too, and maybe the only thing we could send would be our DNA.
 
 [01:59:09] Michio Kaku:  
-Well, and our memories and our personalities to recreate them on the other side, so that you would send robots, tiny molecular-sized robots, to then create DNA vats that would then clone the species with their memories, which is nothing but information, right?
+Well, and our memories and our personalities to recreate them on the other side, so that you would send robots, tiny molecular-sized robots, to then create DNA vats that would then clone the species with their memories, which is nothing but information, right? Information-
 
 [01:59:26] Art Bell:  
 I'm not clear how the DNA transports memory.
@@ -1173,16 +1173,34 @@ I'm not clear how the DNA transports memory.
 The DNA does not, but you would send binary code through the wormhole, which encodes the personalities, memories of everyone in the previous civilization.
 
 [01:59:41] Art Bell:  
-Oh my God! So and all you believe that, for example, a planet full of people, however many there would be at that time, could be reduced to memories and molecules?
+Oh my God! So all-
+
+[01:59:42] Michio Kaku:  
+And then-
+
+[01:59:43] Art Bell:  
+All, you believe that, for example, a planet full of people, however many there would be at that time, could be reduced to-
 
 [01:59:52] Michio Kaku:  
-That's right.
+Memories and molecules. That's right.
 
 [01:59:54] Art Bell:  
 Memories and molecules.
 
 [01:59:56] Michio Kaku:  
-Right, and you would send both the molecules, which would then form DNA factories and clone the species without a memory, and then the information would go through the wormhole, which would then program the brains to have the memories and personalities of their predecessors.
+Right, and you would send both the molecules, which-
+
+[01:59:58] Art Bell:  
+Wow!
+
+[01:59:59] Michio Kaku:  
+Would then form DNA factories, which-
+
+[02:00:00] Art Bell:  
+Got it.
+
+[02:00:01] Michio Kaku:  
+Would then clone the species without a memory, and then the information would go through the wormhole, which would then program the brains to have the memories and personalities of their predecessors.
 
 [02:00:12] Art Bell:  
 Professor, then why isn't it possible that that's how we got here? That somebody did exactly that. And

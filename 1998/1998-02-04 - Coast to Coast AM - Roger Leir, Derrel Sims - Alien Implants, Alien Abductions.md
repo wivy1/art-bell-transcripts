@@ -137,7 +137,13 @@ Houston. All right. Gee, NASA country, huh?
 Yes.
 
 [00:11:10] Art Bell:  
-What are you, down the road? Were you aware of what Dr. Leir was going to say?
+What are you-
+
+[00:11:10] Derrel Sims:  
+Right down the road.
+
+[00:11:11] Art Bell:  
+Were you aware of what Dr. Leir was going to say?
 
 [00:11:13] Derrel Sims:  
 As a matter of fact, I was, and I've tried to get a confirmation or denial, one way or the other, from some people in NASA that I know that would be able to validate that or not. And I was not able to, for some strange reason, was not able to get in touch with the people tonight.
@@ -858,7 +864,7 @@ All right. Now a question for Derrel. Derrel, how long had this person that we k
 The first, the very good question. The first knowledge of the alleged implant came to this lady on 11/4/86. What happened was she went to a doctor for a different reason. She had a splinter in her foot, and she went in and had him remove it. Went back the next day because there was swelling, naturally an inflammatory response. And he, of course, like most doctors would do, x-rayed the foot and said, "Oh, when did you have the surgery?" And she says, "What surgery is that?"
 
 [01:06:19] Art Bell:  
-And that's
+And that's when-
 
 [01:06:20] Derrel Sims:  
 He says the surgery on your feet. He says for those surgical clips in there. She says, "I've never heard of surgery in my life." He said, "Well, obviously you have."
@@ -998,8 +1004,11 @@ That's, I guess, as good a name as any.
 [01:18:49] Art Bell:  
 All right, listen to two of you. I've got another hour available, and we might divide it between continuing with this discussion and taking a few calls. Are you up for it?
 
-[01:18:57] Roger Leir:  
-Of course, sure.
+[01:18:57] Derrel Sims:  
+Of course.
+
+[01:18:58] Roger Leir:  
+Sure.
 
 [01:18:58] Art Bell:  
 All right, gentlemen, hold on. Dr. Leir, Derrel Sims. I'm Art Bell. This is Coast to Coast AM.
@@ -1314,7 +1323,13 @@ I hear a phone ringing, Doctor. That's RKLeir, L-E-I-R, at first. No, wrong. RKL
 That's it.
 
 [01:48:45] Art Bell:  
-And you can order the tapes at 805-495-2613, and the doctor will shortly be turning that number over to an answering service. I suspect. It's off. West of the Rockies. Do the wild thing. It's 702-727-1295. Interesting. Digestive difficulties. Wildcard line, you're on the air with Doctor Roger Leir and Derrel Sims.
+And you can order the tapes at 805-495-2613, and the doctor will shortly be turning that number over to an answering service, I suspect.
+
+[01:48:57] Roger Leir:  
+It's off.
+
+[01:48:58] Art Bell:  
+West of the Rockies. Do the wild thing. It's 702-727-1295. Interesting. Digestive difficulties. Wildcard line, you're on the air with Doctor Roger Leir and Derrel Sims.
 
 [01:49:12] Caller 2 (Aaron):  
 Hi, this is Aaron from Anacortes.

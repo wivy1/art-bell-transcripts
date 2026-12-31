@@ -593,9 +593,15 @@ Oh, we did. We brought some. And whatever the presence was in terms of the reduc
 But you felt.
 
 [00:57:59] Barry Taff:  
-Oh, it was very distinct physically. I mean, it was like you walk in and you felt like you know there was a the AC was on full.
+Oh, it was very distinctive physically. I mean, it was like you'd walk in and you felt like you know there was a-
 
 [00:58:05] Art Bell:  
+Gotcha.
+
+[00:58:05] Barry Taff:  
+The AC was on full.
+
+[00:58:06] Art Bell:  
 All right.
 
 [00:58:07] Barry Taff:  
@@ -872,7 +878,13 @@ Anything stuffed behind there, as we always try to rationally, you know, reduce 
 Yes.
 
 [01:18:31] Barry Taff:  
-And there was no body back there, no no animals back there, and we're left with, well, we don't know where it came from. Why? What human blood plasma doing seeping out of somebody's cupboard in San Pedro. So the case went on. On September, I think it was fourth or ninth. I don't have it in front of me. We're back again. We're again in the attic, and no weird lights. We're seeing objects, caught fire, and things like that. We're in the attic, and we're about to come down. And the last person to come down was Jeff, because he was again the curious. They heard sounds, and we heard this moan, like a yell. And the man who came down was starting to come down just before Jeff heard this. Turned back and fired the camera at Jeff to see where he was going because the attic was dark. And Jeff was basically strung up by a plastic clothesline that had wrapped itself around his neck in a bowline knot, and pulled itself over the rafter on a bolt or a nail, and was hanging him.
+And there was no body back there, no no animals back there, and we're left with, well, we don't know where it came from. Why? What human blood plasma doing seeping out of somebody's cupboard in San Pedro. So the case went on. On September, I think it was fourth or ninth. I don't have it in front of me. We're back again. We're again in the attic, and no weird lights. We're seeing objects, caught fire, and things like that. We're in the attic, and we're about to come down. And the last person to come down was Jeff, because he was again the curious. They heard sounds, and we heard this moan, like a yell. And-
+
+[01:19:10] Art Bell:  
+Oh.
+
+[01:19:10] Barry Taff:  
+The man who came down was starting to come down just before Jeff heard this. Turned back and fired the camera at Jeff to see where he was going because the attic was dark. And Jeff was basically strung up by a plastic clothesline that had wrapped itself around his neck in a bowline knot, and pulled itself over the rafter on a bolt or a nail, and was hanging him.
 
 [01:19:33] Art Bell:  
 He was being hung by an entity

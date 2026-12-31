@@ -115,11 +115,20 @@ Where?
 [00:27:36] Caller 1:  
 More than 1 billion light years out.
 
+[00:27:39] Art Bell:  
+Hmm. So-
+
 [00:27:41] Caller 1:  
-And we're experiencing a very high neutrino intensity yesterday and today.
+And we're experiencing a very high neutrino intensity-
+
+[00:27:45] Art Bell:  
+What-
+
+[00:27:45] Caller 1:  
+Yesterday and today.
 
 [00:27:46] Art Bell:  
-Huh, and oh my!
+Uh-huh, and oh my!
 
 [00:27:48] Caller 1:  
 And it's so high that the annihilations are occurring inside of bodies.
@@ -380,7 +389,13 @@ Yeah, you know, I tuned in about 10 minutes into the interview, and he was talki
 That's right.
 
 [00:35:14] Caller 3 (John):  
-On Honduras, imagine that happening. What would it create? And it's a pretty scary scenario. I haven't read your book yet. I'm about into the second chapter.
+On Honduras.
+
+[00:35:16] Art Bell:  
+Yep.
+
+[00:35:16] Caller 3 (John):  
+Imagine that happening. What would it create? And it's a pretty scary scenario. I haven't read your book yet. I'm about into the second chapter.
 
 [00:35:24] Art Bell:  
 Well, you will find, you will find so much synchronicity in what you just said, and in our book that you call me when you're done.
@@ -633,7 +648,7 @@ Yes.
 You said that northern latitudes and North America, for example, would suffer more than the southern latitudes, like Australia. There is an exchange that goes on. In other words, weather is global, and there is an exchange there between North America, for example, and southern latitudes like Australia.
 
 [01:11:41] Linda Moulton Howe:  
-Well, in fact, I ask.
+Well, in fact, I asked-
 
 [01:11:43] Art Bell:  
 So it must be lessened a little bit as it exchanges into the other part of the world.
@@ -648,10 +663,10 @@ I'm neither optimistic nor pessimistic. I'm realistic. I don't think we're going
 And so we're going to end up with people who may be forced, actually, to move from islands or from low coastal areas because there is no option.
 
 [01:14:45] Tom Wigley (recording):  
-That's true, and there are other problems as well, not just related to sea level rise directly, but in a country like Bangladesh, for example, very low-lying for a large part of its area. It's affected by tropical storms in the Bay of Bengal. If sea level rises, then the storm surges associated with those tropical storms are going to be far more damaging. So they're going to get, basically, get it in
+That's true, and there are other problems as well, not just related to sea level rise directly, but in a country like Bangladesh, for example, very low-lying for a large part of its area. It's affected by tropical storms in the Bay of Bengal. If sea level rises, then the storm surges associated with those tropical storms are going to be far more damaging. So they're going to get, basically, get it in spades.
 
 [01:15:18] Linda Moulton Howe (recording):  
-State. And if they get it in state, where does that huge population go?
+And if they get it in spades, where does that huge population go?
 
 [01:15:24] Tom Wigley (recording):  
 It's not just the huge population that's there now, but there's a very substantial population growth rate in Bangladesh and many of these countries too. So if we think about what it might be like 30 years in the future, higher sea level, a remote possibility of stronger and more frequent tropical storms, and you know, perhaps double the population. I just don't know how we can possibly cope with problems like that. You know, by "by we" I mean the global population. This is a global problem, and we have to tackle them as a we have to tackle the problem as a global community. One of the trigger points is that the Mediterranean basin, the southern part of Europe, is almost certainly going to get a lot warmer and probably drier. So that means that people around the Mediterranean basin, you know, the people in Africa, for example, are going to find that they are living in a climate that they cannot cope with, so what do they do?
@@ -1501,13 +1516,25 @@ It's good to have you back. This is Chris in Eugene. Listening to you on 1120 KP
 Yes, sir.
 
 [02:09:46] Caller 12 (Chris):  
-Hey, I just want to let you know. I kind of moved out here to the West Coast to experiment and with riding my bicycle and not riding, you know, not driving my car and stuff because I'm environmentally conscious. Yes, and it's interesting because everybody's driving these four-wheel-drive vehicles all around, and the weather is kind of weird. And I live between two rivers, the Willamette and the McKenzie.
+Hey, I just want to let you know. I kind of moved out here to the West Coast to experiment and with riding my bicycle and not riding, you know, not driving my car and stuff because I'm environmentally conscious.
+
+[02:09:59] Art Bell:  
+Yes.
+
+[02:10:01] Caller 12 (Chris):  
+And it's interesting because everybody's driving these four-wheel-drive vehicles all around, and the weather is kind of weird. And I live between two rivers, the Willamette and the McKenzie.
 
 [02:10:14] Art Bell:  
 Right.
 
 [02:10:14] Caller 12 (Chris):  
-And honestly, I wanted to call and tell you this because it's kind of weird that when I lie in bed and listen to you, I actually feel the ground shake. It feels like many earthquakes almost every night. It's really interesting.
+And honestly, I wanted to call and tell you this because it's kind of weird that when I lie in bed and listen to you, I actually feel the ground shake. It feels like mini earthquakes almost every night.
+
+[02:10:25] Art Bell:  
+Hmm.
+
+[02:10:26] Caller 12 (Chris):  
+It's really interesting.
 
 [02:10:27] Art Bell:  
 Well, that is weird.
@@ -1849,10 +1876,10 @@ Yes, that's right.
 But at this time in the future. But I wanted to ask you.
 
 [02:27:21] Art Bell:  
-I personally considered it a big honor to live to the year 2000. Well,
+I personally considered it a big honor to live to the year 2000.
 
 [02:27:27] Caller 17:  
-Yeah, I didn't disagree with you on that. That is a big honor. Let me ask you. I found something that you might be interested in in a Esquire magazine. Strangely enough.
+Well, yeah, I didn't disagree with you on that. That is a big honor. Let me ask you. I found something that you might be interested in in a Esquire magazine. Strangely enough.
 
 [02:27:38] Art Bell:  
 Okay.
@@ -1906,10 +1933,7 @@ And you mentioned the Russians at the beginning of the show about the glitches i
 Glitches hell. There's five to seven hours every day now. They've lost so many satellites that they can't even monitor whether we have launched against them. Can you imagine how dangerous that is?
 
 [02:30:38] Caller 18:  
-Yeah, exactly. Because when you were kind of mentioning that, I came across this article from the Guardian. Russia raises its nuclear threat. I think I faxed it to you.
-
-[02:30:48] Caller 18:  
-Anyway, Putin is coming out tomorrow with this new military doc- or today, it's going to be published today. When you read this thing, it's exactly a 180-degree turn. Now, remember those rumors that Russia was now going to use their nuclear missiles in a conventional war?
+Yeah, exactly. Because when you were kind of mentioning that, I came across this article from the Guardian. Russia raises its nuclear threat. I think I faxed it to you. Anyway, Putin is coming out tomorrow with this new military doc- or today, it's going to be published today. When you read this thing, it's exactly a 180-degree turn. Now, remember those rumors that Russia was now going to use their nuclear missiles in a conventional war?
 
 [02:31:03] Art Bell:  
 Yes.

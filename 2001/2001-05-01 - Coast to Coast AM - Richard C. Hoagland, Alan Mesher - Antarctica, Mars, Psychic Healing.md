@@ -272,10 +272,22 @@ All right. Well, the big question is why, and we'll ask that when we get back. I
 Hell yes! That's what Tito did. That's what he's doing right now. And can you blame him? I certainly don't. But the big question is why? Why would he have to go to the Russians? Why would an American with money have to go to the Russians to get a ride on the International Space Station, to which I believe we are the largest contributor? It's a really, really, really good question. By the way, remember the rumor last night there had been ET contact by SETI? There have been reports and rumors on the internet by certain irresponsible parties that a SETI detection has been made at the Parkes Radio Telescope in Australia. Well, actually, this all evolved apparently from a publicity stunt by two students involved in a Science Week festival in Geneva, Switzerland. There has been no detection by Parkes, or by the SETI Australia experiment, which runs in tandem with other radio astronomy at this telescope. So there you have it, folks. A Science Week festival in Geneva. Oh, by the way, if you go to my website and you- on the left-hand side you'll see Library there, and the first item is News and Web Links. You click on that, scroll down a little bit, to where it says Related Websites and Interesting News, and there is a website. There's a link to a website called How to Build an H Bomb. That's right, how to build an H bomb, and I believe they may actually give instructions there on how to do it. But a lot of it is pretty funny. It begins. Making and owning an H bomb is the kind of challenge real Americans seek. Who wants to be a passive victim of nuclear war when, with just a little effort, you can be an active participant? Bomb shelters are for losers. Who wants to huddle together underground eating canned? Winners want to push the button themselves. Make your own H bomb is a big step in nuclear assertiveness training. It's called taking charge. We're sure you'll enjoy the risks and the heady thrill of playing nuclear chicken. Anyway, it then goes on to say exactly how you would build your own H bomb, and then of course at the bottom it will give you the various uses that one might have for such a valuable possession. Richard C. Hoagland, back in a moment.
 
 [00:24:44] Art Bell:  
-Once again, from the mountains of New Mexico, here is Richard C. Hoagland, and now we get to the why part. Tito gets to take a ride, but has to go to the Russians. Well,
+Once again, from the mountains of New Mexico, here is Richard C. Hoagland, and now we get to the why part. Tito gets to take a ride, but has to go to the Russians. And-
 
 [00:24:54] Richard C. Hoagland:  
-Originally he was trying to get to Mir. There was a corporation called MirCorp out of Holland that was trying to raise cash for the Russians, who are cash-strapped.
+Well, originally he was trying to get to Mir. There was a corporation called Mir Space.
+
+[00:24:59] Art Bell:  
+Right.
+
+[00:24:59] Richard C. Hoagland:  
+Out of Holland.
+
+[00:25:00] Art Bell:  
+Right.
+
+[00:25:01] Richard C. Hoagland:  
+That was trying to raise cash for the Russians, who are cash-strapped.
 
 [00:25:03] Art Bell:  
 Right.
@@ -1676,7 +1688,7 @@ This is usually the end, you know. And she was starting a course of chemotherapy
 Right.
 
 [01:41:28] Alan Mesher:  
-And we started working, and I probably worked on her five, six, seven times. And what the results of that were that, number one, going through the chemotherapy was much easier. She was able to endure it much more. You know, you just- it was just easier. It didn't just destroy her. And she was a very sensitive and fairly frail woman, so that that was fairly amazing. But what also happened is that there were some tests that they do for the kind of cancer she had, ovarian cancer, that- I forget the name of it, but her testing levels had been exceedingly high. Like she was up about 64 to 66 when she first came in to see me. I think we did two sessions, and she went in for her first chemo session. Then after the chemo session, they ran that test to find out what the numbers were, and it had decreased by half. The doctor was in shock because he had never seen this. I mean, this was- how could this be? It was this chemotherapy.
+And we started working, and I probably worked on her five, six, seven times. And what the results of that were that, number one, going through the chemotherapy was much easier. She was able to endure it much more. You know, you just- it was just easier. It didn't just destroy her. And she was a very sensitive and fairly frail woman, so that that was fairly amazing. But what also happened is that there were some tests that they do for the kind of cancer she had, ovarian cancer, that- I forget the name of it, but their testing levels had been exceedingly high. Like she was up about 64 to 66 when she first came in to see me. I think we did two sessions, and she went in for her first chemo session. Then after the chemo session, they ran that test to find out what the numbers were, and it had decreased by half. The doctor was in shock because he had never seen this. I mean, this was- how could this be? It was this chemotherapy.
 
 [01:42:24] Art Bell:  
 All right, Alan. Where does the power to physically heal in the way you do come from? Where do you believe the power comes from?

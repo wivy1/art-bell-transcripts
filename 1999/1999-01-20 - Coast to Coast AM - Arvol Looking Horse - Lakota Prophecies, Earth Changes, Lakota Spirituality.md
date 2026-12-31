@@ -817,7 +817,13 @@ Are these the same kinds of questions that you get?
 Yeah, I do get about the same questions, and a lot of people think we're living on the reservation, that on in tepees and riding horseback, and but there's a lot of changes that has happened. They kind of freeze frame us back in like in 1800s.
 
 [01:22:22] Art Bell:  
-Movies. Yeah, it's movies that does that. You know, there is one thing happening on the reservations that I would like to ask you about, though. There's great controversy in many places now about gaming, about gambling on reservations. Do you have any comment on that?
+Movies.
+
+[01:22:23] Arvol Looking Horse:  
+Yeah.
+
+[01:22:24] Art Bell:  
+It's movies that does that. You know, there is one thing happening on the reservations that I would like to ask you about, though. There's great controversy in many places now about gaming, about gambling on reservations. Do you have any comment on that?
 
 [01:22:43] Arvol Looking Horse:  
 No, I have no comment on that. But other than that, a lot of our relatives dress up nice and go have a nice job. But I do like to say that. No, it's. I think the way that we are as today, we need to all survive one way or another, and at gambling or casinos. That's very like some of the ways that
@@ -1294,16 +1300,10 @@ Okay, so in other words, check the website, and they'll be listed there. But any
 Yeah.
 
 [01:56:53] Art Bell:  
-First-time caller line. You're on the air with Chief Arvol Looking Horse.
+First-time caller line. You're on the air with Chief Arvol Looking Horse. Hi.
 
 [01:56:57] Caller 13:  
-Hi.
-
-[01:56:57] Arvol Looking Horse:  
-Hi.
-
-[01:56:58] Caller 13:  
-Hey, Chief Arvol Looking Horse, I've got an article here written by a fellow. He's an Indian fellow. His name is Monte Church, director of Native Ministries, North Pacific and Canada. And I wanted to ask you. You mentioned the vision of Crazy Horse, and he has presented this here in a kind of concise way. And I want to get your opinion about this. He said the visions of Crazy Horse of the Oglala were well known during his lifetime. But many non-natives know nothing of this prediction that the Creator would come to Earth and cleanse and recreate it. And then in 1995, Crazy Horse's great grandson began having dreams in which he was told that those prophecies were about to be fulfilled. Now, for centuries, the Sioux and the Cheyenne, or actually, we should say the Lakota and the Cheyenne, have passed down a prediction that the Creator will return to the earth to renew the earth and heal all who are sick and restore the peace and harmony. And the sign that this is about to take place will be the birth of a white buffalo. And for centuries there was no white buffalo, and now, in the past three years or so, we've had a lot more than one. And also, at the same on the same subject, there's a Eskimo by the name of Maniilaq, who lived long before the arrival of white men and the Bible, and predicted that the day would come when the Creator would return to the skies with glory much greater than the splendor of the northern lights. And Maniilaq taught that the Creator's return would be seen by all people around the globe, and that he- and when he returned, he would recreate a land of peace in which people would live forever without sickness or death. And before that day came, he taught that people would actually travel from place to place through the air with great speed, and boats loaded with supplies would skim across the water. And I just wondered now with those now his records, the records of all of his prophecies are recorded in the Northern History books and the old ledgers of the Hudson Bay Trading Company. And I just wondered, Chief Looking Horse, if you had an account of that, or how that fits in with what you believe.
+Hi. Hey, Chief Arvol Looking Horse, I've got an article here written by a fellow. He's an Indian fellow. His name is Monte Church, director of Native Ministries, North Pacific and Canada. And I wanted to ask you. You mentioned the vision of Crazy Horse, and he has presented this here in a kind of concise way. And I want to get your opinion about this. He said the visions of Crazy Horse of the Oglala were well known during his lifetime. But many non-natives know nothing of this prediction that the Creator would come to Earth and cleanse and recreate it. And then in 1995, Crazy Horse's great grandson began having dreams in which he was told that those prophecies were about to be fulfilled. Now, for centuries, the Sioux and the Cheyenne, or actually, we should say the Lakota and the Cheyenne, have passed down a prediction that the Creator will return to the earth to renew the earth and heal all who are sick and restore the peace and harmony. And the sign that this is about to take place will be the birth of a white buffalo. And for centuries there was no white buffalo, and now, in the past three years or so, we've had a lot more than one. And also, at the same on the same subject, there's a Eskimo by the name of Maniilaq, who lived long before the arrival of white men and the Bible, and predicted that the day would come when the Creator would return to the skies with glory much greater than the splendor of the northern lights. And Maniilaq taught that the Creator's return would be seen by all people around the globe, and that he- and when he returned, he would recreate a land of peace in which people would live forever without sickness or death. And before that day came, he taught that people would actually travel from place to place through the air with great speed, and boats loaded with supplies would skim across the water. And I just wondered now with those now his records, the records of all of his prophecies are recorded in the Northern History books and the old ledgers of the Hudson Bay Trading Company. And I just wondered, Chief Looking Horse, if you had an account of that, or how that fits in with what you believe.
 
 [01:59:08] Arvol Looking Horse:  
 Did you say that Crazy Horse's grandson?
@@ -1876,7 +1876,13 @@ He's pretty sharp too. So
 Yeah, and I'm just waiting for a real hole. I mean, I understand what you're saying. Obviously, some people are always going to break the law.
 
 [02:27:49] Caller 21 (Paul):  
-Right. But what do you do about news groups and stuff like that? I mean, there's a whole other hole.
+Right.
+
+[02:27:50] Art Bell:  
+But I'm-
+
+[02:27:50] Caller 21 (Paul):  
+What do you do about news groups and stuff like that? I mean, there's a whole other hole.
 
 [02:27:56] Art Bell:  
 Yeah, you're right. You're absolutely correct. News groups, there's a problem.

@@ -334,6 +334,9 @@ He was the subject of the lead story on 60 Minutes this last Sunday. He is an au
 [00:42:47] William Pierce:  
 Yeah, you know, the truck bomb is the weapon of choice for the terrorist who wants to blow up a building.
 
+[00:42:58] Art Bell:  
+Mm-hmm.
+
 [00:42:58] William Pierce:  
 It was a truck bomb that was used to blow up the Marine barracks in Lebanon. When was that? 1984. It was a truck bomb which was used to blow up the World Trade Center.
 
@@ -436,11 +439,17 @@ Specifically, an example.
 [00:51:09] William Pierce:  
 Yeah, he has complained about what this over industrialized lifestyle has done to us as a people, what it's done to the world, and when I was studying history, I was struck by the changes that the Industrial Revolution made in the life and in the thinking of people. It took people off the farms, out of the countryside, away from the villages and urbanized them and packed them together into factory towns, into mill towns, and I think that by and large this was an unhealthy change. Now I'm not a Luddite like Mr. Kaczynski. I'm a bit of a technology freak myself. I've always been interested in computers and other devices, but I do think that the way in which technology has been applied to our lives has not been well thought out. That it has had some very unfortunate consequences, and I could see Mr. Kaczynski agonizing over these things in his manifesto, and I sympathize with a lot of what he said.
 
-[00:52:32] Art Bell:  
-What about his method?
+[00:52:31] Art Bell:  
+Mm-hmm. What about his method?
 
 [00:52:34] William Pierce:  
-You mean of sending out mail bombs to various people? And his eventual. I don't. I really don't agree with that at all. Often I wondered why he chose some particular guy as a target when I couldn't really see that this guy was responsible for the things that Mister Kaczynski was complaining about. And I got the impression that maybe Mister Kaczynski was acting more out of frustration, out of the feeling that he just had to do something and hadn't really worked out an effective plan of action to change the things that he found disagreeable.
+You mean of sending out mail bombs to various people?
+
+[00:52:40] Art Bell:  
+And his eventual-
+
+[00:52:40] William Pierce:  
+I don't. I really don't agree with that at all. Often I wondered why he chose some particular guy as a target when I couldn't really see that this guy was responsible for the things that Mister Kaczynski was complaining about. And I got the impression that maybe Mister Kaczynski was acting more out of frustration, out of the feeling that he just had to do something and hadn't really worked out an effective plan of action to change the things that he found disagreeable.
 
 [00:53:16] Art Bell:  
 Mr. Kaczynski said that the reason I killed was because had I not, would you have published me? Would you have listened to me? The answer is no. So he claims he did what he did so that what he had to say would be heard.
@@ -521,10 +530,16 @@ Okay. Do you think that that which you describe? You said you believe in God. Th
 You're making God anthropomorphic.
 
 [00:58:11] Art Bell:  
-I am
+I am, yes.
 
 [00:58:11] William Pierce:  
-Here, and I don't look at it that way at all. I am a person of European ancestry. I value more the things that my people have done. I value things like Western civilization and the values that are at the root of Western civilization, I value the history of my own people. I value the great men of my own people more than I do the values and the people and the history associated with other racial groups.
+Here, and I don't look at it that way
+
+[00:58:15] Art Bell:  
+Mm-hmm.
+
+[00:58:15] William Pierce:  
+At all. I am a person of European ancestry. I value more the things that my people have done. I value things like Western civilization and the values that are at the root of Western civilization, I value the history of my own people. I value the great men of my own people more than I do the values and the people and the history associated with other racial groups.
 
 [00:58:55] Art Bell:  
 Okay, well,
@@ -1295,7 +1310,7 @@ Oh, yeah.
 And this is an area of your expertise.
 
 [01:57:01] Andrew Gause:  
-Sure, I wrote an article about it for the Newsmakers.
+Sure, I wrote an article about it for The Numismatist last month.
 
 [01:57:04] Art Bell:  
 What actually is going on? They printed the $100 bills. We're all hearing
@@ -1661,7 +1676,7 @@ Wouldn't the fair tax movement help save us from a lot of this trouble?
 Fair tax in what regards, sir?
 
 [02:18:45] Caller 5:  
-The 800 fair tax movement when they helped save us.
+The 800 fair tax movement, wouldn't they help save us?
 
 [02:18:48] Andrew Gause:  
 I'm sorry, I'm not familiar with that one.

@@ -1597,10 +1597,10 @@ I, I'm predicting that I don't know if it would be with the Hubble telescope its
 Right.
 
 [01:45:40] Caller 34:  
-That with advanced technology, we are soon going to get a picture a whole lot more clearer than the Hubble Ultra Deep Field, and because the galaxies in that image are so far away, we're not only seeing a picture, we're seeing back in time. I'm thinking that we're going to get a picture of something that's going to show maybe the beginning of time, or more evidence in the- for the Big Bang theory, or maybe we might-
+That with advanced technology, we are soon going to get a picture a whole lot more clearer than the Hubble Ultra Deep Field, and because the galaxies in that image are so far away, we're not only seeing a picture, we're seeing back in time. I'm thinking that we're going to get a picture of something that's going to show maybe the beginning of time, or more evidence in the- for the Big Bang theory, or maybe we might be-
 
 [01:46:13] Art Bell:  
-Say it would show the Big Bang, right?
+I was going to say, it would show, it would show the Big Bang, right?
 
 [01:46:18] Caller 34:  
 I would imagine. I mean, if it's true that a galaxy that we see in the image, the Hubble Ultra Deep Field, is 13 billion light-years away, that's what it looked like 13 billion years ago, and scientists predict that the universe is only about 13 or 14 billion years old. So, I would hope that we can produce the technology to get something like that.
@@ -1639,16 +1639,10 @@ Yeah.
 What I need from you is something that specifically you believe will occur in the year 2010. That's just sort of saying another year will go by and-
 
 [01:48:12] Caller 35 (Dan):  
-Right, right. Let me see. How about the just like any cut or wound, I believe that the economy will get better because I believe that you know we as a nation have lasted two hundred from now- 236 years and we've came through a lot worse the Great Depression to name one and what will come because we have as Americans the capacity within ourselves to do whatever needs to be done to ensure this. What I'd like to say, last bastion of freedom. You know,
+Right, right. Let me see. How about the just like any cut or wound, I believe that the economy will get better because I believe that you know we as a nation have lasted two hundred from now- 236 years and we've came through a lot worse the Great Depression to name one and what will come because we have as Americans the capacity within ourselves to do whatever needs to be done to ensure this. What I'd like to say, last bastion of freedom. You know.
 
 [01:48:49] Art Bell:  
-That one I'll put down.
-
-[01:48:50] Caller 35 (Dan):  
-All right.
-
-[01:48:51] Art Bell:  
-Thank you very much. Number 90, the economy gets better. That's entirely possible. You know, again, this big crash we had. It seems to me that there were very few options. If they had let the dominoes continue to fall, it seems to me we would have been in a very serious-not you know, economic recession, but a very serious depression-and the numbers of people who would be out of work right now would be in the 20 percentile, 25%, 30%. I mean, it would be horrible. So they almost had to do what they did, but the consequences of that are yet to be realized. Now, it is possible, I suppose, the economy will continue to improve, and for the sake of all, I hope that's true. First-time caller line, you're on the air.
+That one I'll put down. All right. Thank you very much. Number 90, the economy gets better. That's entirely possible. You know, again, this big crash we had. It seems to me that there were very few options. If they had let the dominoes continue to fall, it seems to me we would have been in a very serious-not you know, economic recession, but a very serious depression-and the numbers of people who would be out of work right now would be in the 20 percentile, 25%, 30%. I mean, it would be horrible. So they almost had to do what they did, but the consequences of that are yet to be realized. Now, it is possible, I suppose, the economy will continue to improve, and for the sake of all, I hope that's true. First-time caller line, you're on the air.
 
 [01:49:51] Caller 36 (Fred):  
 Hello.
@@ -2461,7 +2455,7 @@ They said that that should have been an immediate trigger.
 Oh, oh, we won't even. It would take us a week sitting here to have for everything that should have been done and shouldn't even had to. I mean, that's a whole another show, you know. What? I mean, it's so ridiculous the list that he should even never ever been anywhere close, you know. And for the FAA and the NTSB and all Homeland Security to say, and basically what they're saying, Art, is, well, we didn't know. I mean, what's it going to take? You know, I pick up, I turn on the news in the morning, and this guy's on an airplane, and he had PETN.
 
 [02:29:22] Art Bell:  
-I know. I look when some guy's dad goes to a U.S. embassy and says, "Listen, my son is mixed up with some bad people. I think he's a threat." And then he gets on an airplane and manages to go halfway around the world to do his dirty deed, unmolested and untouched, with a bomb in his underwear.
+You know, I- I know. I- Look, when some guy's dad goes to a U.S. embassy and says, "Listen, my son is mixed up with some bad people. I think he's a threat." And then he gets on an airplane and manages to go halfway around the world to do his dirty deed, unmolested and untouched, with a bomb in his underwear.
 
 [02:29:44] Caller 54 (John):  
 Huh.

@@ -3175,7 +3175,7 @@ Is this Mr. Bell?
 It is. Yes. Hi, sir.
 
 [02:28:48] Caller 34:  
-Yeah, I was going to ask you a little bit. I was just talking or listening to you about the Chinese war that we possibly might have. And my father, who's passed away now, when he came back from Korea, had said that that the Chinese could walk across the ocean six abreast, and that they could take or one of their leaders, I can't remember his name, have said that they would take democracy and this country without ever firing a shot. I can't.
+Yeah, I was going to ask you a little bit. I was just talking or listening to you about the Chinese war that we possibly might have. And my father, who's passed away now, when he came back from Korea, had said that that the Chinese could walk across the ocean six abreast, and that they could take or one of their leaders, I can't remember his name, have said that they would take democracy and this country without ever firing a shot. I can't remember.
 
 [02:29:24] Art Bell:  
 Well, I think it is important. Where are you calling from, sir?
@@ -3673,10 +3673,10 @@ Does the paragliding?
 Are those part of the militia?
 
 [02:46:54] Art Bell:  
-All right, hold it, hold it, yeah, hold it. You you cannot both talk at the same time.
+All right, hold it, hold it, yeah, hold it. You cannot both talk at the same time.
 
 [02:46:57] Caller 38 (Charlie, Big C):  
-Let's face it: people doing people. Everybody who owns a gun is not part of the militia.
+Let's face it: people doing- people- everybody who owns a gun is not part of the militia because there are some-
 
 [02:47:03] Caller 41:  
 Yes, they are.
@@ -3720,10 +3720,13 @@ We can talk about it.
 In the past few months alone, the rate of gun sales and gun ammunition in this country has surpassed the rate of it for the several previous years combined.
 
 [02:48:40] Caller 38 (Charlie, Big C):  
-I know, and I would have imagined that because you do have a lot of gun extremists out there?
+I know, and I would have imagined that because you do have a lot of gun extremists out there.
+
+[02:48:45] Caller 41:  
+Gun-
 
 [02:48:46] Caller 38 (Charlie, Big C):  
-I think the majority.
+I think the majority of them-
 
 [02:48:47] Caller 41:  
 No, we're not having extremists, sir.
@@ -3732,10 +3735,16 @@ No, we're not having extremists, sir.
 But the tide-
 
 [02:48:50] Caller 41:  
-The people that are-the people that are buying the guns are the and weapons are people who would never have thought about buying a weapon before.
+The people that are buying the guns are the- and weapons are people who would never have thought about buying a weapon before.
 
 [02:49:00] Caller 38 (Charlie, Big C):  
-Sir, the inevitable-they will die. The inevitable tide is turning. You don't. And I'm. You want to know something? I'm happy that you do not see that the tide is turning because when because by the time you realize that it's going to be too late for you. And I think that'll be and I think that'll be best for this country. You're going to wake up. You're going to wake up.
+Sir, the inevitable-
+
+[02:49:00] Caller 41:  
+They are afraid they will not get one again.
+
+[02:49:02] Caller 38 (Charlie, Big C):  
+The inevitable tide is turning. You don't. And I'm. You want to know something? I'm happy that you do not see that the tide is turning because when because by the time you realize that it's going to be too late for you. And I think that'll be and I think that'll be best for this country. You're going to wake up. You're going to wake up.
 
 [02:49:20] Caller 41:  
 That the militia as a whole will not tolerate that.
@@ -3791,7 +3800,19 @@ When we take your weapons, don't blame us.
 When you take my weapons, you're going to kill me. When you take the American people's weapons, you're going to kill a lot of Americans.
 
 [02:50:41] Caller 38 (Charlie, Big C):  
-The American people, the American people will voluntarily give up their weapons. And you want to know why?
+The American people-
+
+[02:50:42] Caller 41:  
+And-
+
+[02:50:42] Caller 38 (Charlie, Big C):  
+The American people-
+
+[02:50:44] Caller 41:  
+And when we-
+
+[02:50:44] Caller 38 (Charlie, Big C):  
+Will voluntarily give up their weapons. And you want to know why?
 
 [02:50:47] Caller 41:  
 How many people-
@@ -3815,31 +3836,52 @@ California.
 That's your state. Come on, let's talk here.
 
 [02:51:00] Caller 38 (Charlie, Big C):  
-No, no, let me tell you.
+No, no, let me tell you-
 
 [02:51:01] Caller 41:  
 Come on, put up or shut up.
 
 [02:51:03] Caller 38 (Charlie, Big C):  
-You something your timetable is obviously different from mine. I'm not saying I'm not saying the American people are going to have. I am not saying that the American people
+Let me tell you something. Your timetable is obviously different from mine.
 
-[02:51:10] Caller 41:  
-Turned their weapons in the state of California.
+[02:51:04] Caller 41:  
+Put up or shut up, Charlie.
+
+[02:51:06] Caller 38 (Charlie, Big C):  
+I'm not saying it's going to hap-
+
+[02:51:07] Caller 41:  
+Put up or shut up. What percentage-
+
+[02:51:08] Caller 38 (Charlie, Big C):  
+I am not saying that the American people-
+
+[02:51:09] Caller 41:  
+Of people turned in their weapons in the state of California?
 
 [02:51:12] Caller 38 (Charlie, Big C):  
 I am no, but I'm not saying the American people are going to wake up tomorrow.
 
 [02:51:17] Caller 41:  
-The American people are going to wake up and start turning their weapons on these people who want to confiscate it.
+The American people are going to wake up-
+
+[02:51:18] Caller 38 (Charlie, Big C):  
+But I guarantee they will wake up.
+
+[02:51:19] Caller 41:  
+And start turning their weapons on these people who want to confiscate it.
 
 [02:51:20] Caller 38 (Charlie, Big C):  
 Let me tell you something. I can give you a perfect example. Perfect example was the civil rights movement in the 1960s. Somebody had gone if somebody out of 1962 had been told that you could go into the South right now and a black guy could go and do anything he basically wanted in the South, that person would have told you that you're crazy. That was only 25, 30 years ago,
 
 [02:51:45] Caller 41:  
-The right to keep their arms is also a civil right.
+The right to keep and bear arms is also a civil right.
 
-[02:51:49] Caller 38 (Charlie, Big C):  
+[02:51:46] Caller 38 (Charlie, Big C):  
 I can guarantee you.
+
+[02:51:49] Caller 41:  
+It is an inalienable right.
 
 [02:51:51] Caller 38 (Charlie, Big C):  
 It is not an inalienable right. You guys are going to find out.

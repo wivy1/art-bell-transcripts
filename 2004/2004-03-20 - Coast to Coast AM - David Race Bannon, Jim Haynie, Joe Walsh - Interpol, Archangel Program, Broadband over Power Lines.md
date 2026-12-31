@@ -926,7 +926,13 @@ So, better-
 About 18 years.
 
 [01:35:47] Art Bell:  
-Yeah, wow, a long time. So when I there must have been a point, yet another point, when this caught up with you and you decided to talk to somebody at Interpol about what you were doing. How did that one go?
+Yeah, wow, a long time.
+
+[01:35:51] David Race Bannon:  
+Yeah.
+
+[01:35:52] Art Bell:  
+So when I- there must have been a point, yet another point, when this caught up with you and you decided to talk to somebody at Interpol about what you were doing. How did that one go?
 
 [01:36:05] David Race Bannon:  
 Well, my primary contact was always my friend, colleague, father figure, and enemy-all in one. My supervisor, Jacques Defere, and over the years, we spoke frequently about the work I was doing. And in 1989, the European Council became aware of the Archangel's existence. And in their meeting in 1989, they said that this organization, quote, was above the laws of any land and not legally accountable for its acts. And they insisted that Archangel be disbanded, or they would curtail funding from Interpol, and nothing is more powerful than pulling the purse strings. And so, over the course of two years, from 1989 to 1991, Archangel was slowly disbanded. However, after that, the assignments I had were either with truly legitimate law enforcement cooperation, or they continued to work in this rather shadowy type of assignment, although not under the auspices of Archangel.

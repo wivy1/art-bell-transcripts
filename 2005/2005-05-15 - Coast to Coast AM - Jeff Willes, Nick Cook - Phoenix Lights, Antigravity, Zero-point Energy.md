@@ -23,7 +23,13 @@ Was your organization born out of the original Phoenix Lights thing, or what?
 It actually was. I videotaped the original Phoenix Lights at 7:30 that night, before the other incidences happened. So it pretty much inspired me to start hunting these things on video full time.
 
 [00:03:21] Art Bell:  
-Full time. Okay. When you say full time, are you out every night, every other night, what?
+Full time.
+
+[00:03:22] Jeff Willes:  
+Mm-hmm.
+
+[00:03:22] Art Bell:  
+Okay. When you say full time, are you out every night, every other night, what?
 
 [00:03:26] Jeff Willes:  
 Every night.
@@ -550,7 +556,13 @@ Okay. On that note, you know, personally, I tend to think that they are most of 
 By that you mean extraterrestrial craft?
 
 [00:37:46] Caller 6:  
-Correct. Yes, extraterrestrial craft. And with that thought in mind, you know, as long as the government, I don't doubt that they do have experimental aircraft. But as long as people have been reporting seeing these triangular-shaped craft,
+Correct. Yes,
+
+[00:37:47] Art Bell:  
+Mm-hmm.
+
+[00:37:47] Caller 6:  
+Extraterrestrial craft. And with that thought in mind, you know, as long as the government, I don't doubt that they do have experimental aircraft. But as long as people have been reporting seeing these triangular-shaped craft,
 
 [00:38:04] Art Bell:  
 Yes.
@@ -1336,7 +1348,13 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Quite obviously, Nick Cook's search for zero point has led him in many, many esoteric areas. So, your range of questions could go just about anywhere. That's what we're doing. You and Nick Cook coming right up. Stay right there.
 
 [02:13:20] Art Bell:  
-Once again, all the way from Great Britain. Here is Nick Cook. Nick, welcome back. Sure. Surely there are some things you can tell us about your new book. Some give us an idea of direction where you would go from the hunt.
+Once again, all the way from Great Britain. Here is Nick Cook. Nick, welcome back.
+
+[02:13:25] Nick Cook:  
+Thanks, Art.
+
+[02:13:25] Art Bell:  
+Surely there are some things you can tell us about your new book. Some give us an idea of direction where you would go from the hunt.
 
 [02:13:37] Nick Cook:  
 Sure. Well, as I said earlier, this past couple of years has just really been this amazing kind of ride, and I found myself kind of caught in this kind of roller coaster, which has taken me to all these wonderful and exotic places that I really never expected to go before I wrote the book. So, to a degree, the format of the first book will certainly be continued. It will be very much my personal journey, the places that I have visited, the places that I'm able to take the reader to, that are perhaps beyond their most people's. You know, I'm very fortunate doing what I do, which is working on the edges of the aerospace and defense industry, to go to some very strange and exotic places.
@@ -1453,13 +1471,19 @@ There seems to be two schools of levitation out there, two camps. You've got you
 But caller, the fact that they've pulled back so hard on heavy rocketry might indicate to you that they know there's something else afoot, eh?
 
 [02:22:01] Caller 13 (Publius Rex):  
-I well either that or they could be fooling themselves or they've stumbled onto something that, like I said, it's something that if you might have a small effect, but if you wanted to build you know a true zero-g research lab in a natural zero-g setting, you would have something where you could actually grow grav plates. Where if you tried to have a grav plate grow other ones, it'd be like holding a mic up to a-
+I well either that or they could be fooling themselves or they've stumbled onto something that, like I said, it's something that if you might have a small effect, but if you wanted to build you know a true zero-g research lab in a natural zero-g setting, you would have something where you could actually grow grav plates. Where if you tried to have a grav plate
+
+[02:22:21] Art Bell:  
+Hmm.
+
+[02:22:21] Caller 13 (Publius Rex):  
+Grow other ones, it'd be like holding a mic up to a-
 
 [02:22:25] Art Bell:  
-Got it.
+Got it. Feedback.
 
 [02:22:26] Caller 13 (Publius Rex):  
-Yeah, it'd be a feedback loop. I just hope we don't undermine our heavy lift rocketry research. Especially seeing both Boeing's Sea Launch and the Lockheed Martin Atlas V use engines that wound up, you know, that started off being used on the Energia Buran space shuttle.
+Yeah, I mean, it'd be a feedback loop. I just hope we don't undermine our heavy lift rocketry research. Especially seeing both Boeing's Sea Launch and the Lockheed Martin Atlas V use engines that wound up, you know, that started off being used on the Energia Buran space shuttle.
 
 [02:22:42] Art Bell:  
 All right. Well, let's talk to Nick about that a little bit, Nick. We are sort of pulling back. I mean, in the heavy rocketry category, could that be because we know we're on the verge of something that will eclipse all of that? I understand this gentleman was no doubt concerned about jobs in that industry and all the rest of it, but could it be we're onto something else?
@@ -1507,13 +1531,19 @@ Yeah, I think that is true. I mean, there are undeniably things in the black wor
 Really?
 
 [02:29:47] Nick Cook:  
-Absolutely. There is a surge of activity now in hypersonics. That's in fact there are White World demonstrations planned to get a hypersonic cruise vehicle flying within about eight years, and but there are enormous technical challenges involved in that. I mean, we tend to blithely say, "Oh, you know, a plane like Aurora must have flown because."
+Absolutely. There is a surge of activity now in hypersonics. That's in fact there are White World demonstrations planned to get a hypersonic cruise vehicle flying within about eight years, and but there are enormous technical challenges involved in that. I mean, we tend to blithely say, "Oh, you know, a plane like Aurora must have flown because-"
 
 [02:30:12] Art Bell:  
-I was just about to mention Aurora. So yeah,
+I was just about to mention-
+
+[02:30:12] Nick Cook:  
+People have seen contrails and-
+
+[02:30:14] Art Bell:  
+I was just about to mention Aurora. So-
 
 [02:30:16] Nick Cook:  
-Well, you know, I'm a believer in Aurora in the sense that something was tested and flown. I don't think that it was put into long-term operational service, but I've seen enough evidence to think and believe that some kind of capability was tested, and I think it was put up there for a short while. The concept was validated, and it was then kind of boxed away and mothballed when satellites were shown to do shown to be able to do the job more cheaply because, of course, in you know, particularly in today's era of more constrained budgets, that sort of activity is really frowned upon. You know, overlapping activity when you've got satellites to do the job just as well.
+Yeah, well, you know, I'm a believer in Aurora in the sense that something was tested and flown. I don't think that it was put into long-term operational service, but I've seen enough evidence to think and believe that some kind of capability was tested, and I think it was put up there for a short while. The concept was validated, and it was then kind of boxed away and mothballed when satellites were shown to do shown to be able to do the job more cheaply because, of course, in you know, particularly in today's era of more constrained budgets, that sort of activity is really frowned upon. You know, overlapping activity when you've got satellites to do the job just as well.
 
 [02:31:01] Art Bell:  
 Yes, but speaking of aircraft and invisibility, do you know of any work going on to make aircraft invisible

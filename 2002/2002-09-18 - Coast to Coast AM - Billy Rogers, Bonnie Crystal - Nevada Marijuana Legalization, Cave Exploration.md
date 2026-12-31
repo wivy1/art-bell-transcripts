@@ -264,22 +264,22 @@ Driving under the influence, absolutely, it would remain illegal. But what our o
 Oh yeah, what about that?
 
 [00:29:04] Billy Rogers:  
-Well, the legislature in our
+Well, the legislature, in our initiative-
 
 [00:29:07] Art Bell:  
 Oh, no, no, no, wait a minute. He said a mecca for drug dealers?
 
 [00:29:10] Billy Rogers:  
-Mecca for drug dealers.
+A mecca for drug dealers.
 
 [00:29:11] Art Bell:  
-Well, no, wait a minute. I think the drug dealers would leave the state.
+Well, no, wait a minute. I-
 
-[00:29:14] Billy Rogers:  
-Yeah, so do I.
+[00:29:12] Billy Rogers:  
+I think the drug dealers would leave the state.
 
-[00:29:15] Art Bell:  
-In other words, didn't you say that it would be sold in stores under control?
+[00:29:14] Art Bell:  
+Yeah, so do I. In other words, didn't you say that it would be sold in stores under control?
 
 [00:29:21] Billy Rogers:  
 In state-licensed shops? And I guess here's my point. I don't think the state of Nevada is going to license drug dealers to sell marijuana.
@@ -378,13 +378,19 @@ And you know, during the you know during the certainly the '70s and '80s, I thin
 Do you think there's a quite a bit of grassroots support at the street level with cops for what you're doing?
 
 [00:36:59] Billy Rogers:  
-I think there's some. I think the law enforcement community is divided, just like the state is divided on this issue. I mean, I've had a lot of cops tell me privately that they support this. We've had people going door to door. Obviously, we've been knocking on law enforcement officers' door. They say, you know, we're supporting it, but I can't sign your volunteer card. I can't sign your supporter card. I might get fired. You know, at the top, you know, and again, you have to look at law enforcement agencies, and you know, they make money off of this and you know and it justifies their budgets and
+I think there's some. I think the law enforcement community is divided, just like the state is divided on this issue. I mean, I've had a lot of cops tell me privately that they support this. We've had people going door to door. Obviously, we've been knocking on law enforcement officers' door. They say, you know, we're supporting it, but I can't sign your volunteer card. I can't sign your supporter card. I might get fired. You know, at the top, you know, and again, you have to look at law enforcement agencies, and you know, they make money off of this and you know and it justifies their budgets and so-
 
 [00:37:36] Art Bell:  
-Yeah, but it's not like police are going to be out of jobs if marijuana laws change. There's plenty of crime out there. They
+Yeah, but it's not like police are going to be out of jobs if marijuana laws change.
+
+[00:37:41] Billy Rogers:  
+No, I mean-
+
+[00:37:41] Art Bell:  
+There's plenty of crime out there. They-
 
 [00:37:43] Billy Rogers:  
-Andy Anderson, who's the former president of the largest police union here, I think he said it best when he said you know what law enforcement officers live for is to be there when the big one happens.
+No. Andy Anderson, who's the former president of the largest police union here, I think he said it best when he said you know what law enforcement officers live for is to be there when the big one happens.
 
 [00:37:55] Art Bell:  
 Yeah.
@@ -1435,7 +1441,13 @@ Good morning, Bonnie Crystal, ham radio operator KQ6XA, and a very good friend i
 Well, it's very possible that we can get one that, you know, maybe could take us down to molten lava. That's very possible.
 
 [01:46:26] Art Bell:  
-That's how far down is that? Probably.
+That's-
+
+[01:46:26] Bonnie Crystal:  
+And-
+
+[01:46:26] Art Bell:  
+How far down is that, probably?
 
 [01:46:28] Bonnie Crystal:  
 Well, on some islands in the Pacific, that such as Hawaii, that may not be very far. That may be only you know 1,000 feet or hundreds of feet in some cases, depending on when the lava is there. So, but there are definitely fissures in the earth in Iceland and in Hawaii that go you know 500 feet or so deep and that have still not reached the lava. But
@@ -1516,16 +1528,16 @@ And so I get down there and I find this chamber.
 Well, before you get to the chamber, wait a minute. You named this rock Ramona Rock. That's my wife's name. As a heart-shaped rock, it was just teetering there, and I, and in there you are dangling on this rope down below Ramona Rock, and I'm thinking, Ramona's heart, let's go, and she breaks you into little beady human pieces. That must have been. I mean, when you got down below Ramona Rock, didn't you start thinking about it possibly? You know.
 
 [01:51:02] Bonnie Crystal:  
-Yes, that's something you have to watch out for in any cave is rock fall. There's a lot of danger.
+Yes, that's something you have to watch out for in any cave is rock fall. There's a lot of danger-
 
 [01:51:09] Art Bell:  
 Dying.
 
 [01:51:09] Bonnie Crystal:  
-Cave.
+In caves.
 
 [01:51:10] Art Bell:  
-Watch out for.
+Gotta watch out for dying.
 
 [01:51:10] Bonnie Crystal:  
 It'll kill you.
@@ -1866,7 +1878,7 @@ We are less than a percent, less than 1% of the depth of the Earth has been expl
 Okay. Well, you've been down perhaps lower than any living human being, or very close. Now, you know there are a lot of people who have theories that there have been civilizations on Earth before modern man, and when I say that, I mean that achieved some level of technological development that we don't imagine today. If that were true, Bonnie, there might be artifacts or suggestions of that far beneath the Earth. That, for one reason or another, geologically, God knows what went on in the Earth. You know, big asteroids hit, things happened. That might be, in other words, artifacts that might be found underground that would not be so easily explained. Have you run into any?
 
 [02:15:36] Bonnie Crystal:  
-We've certainly run into a lot of artifacts and that sort of thing. And generally, cave explorers don't touch those kind of things. Or we almost there. There is some, I will say, some amount of superstition involved among cave explorers, as well as there is among other types of explorers.
+We've certainly run into a lot of artifacts and that sort of thing. And generally, cave explorers don't touch those kind of things. Or we almost- There is some, I will say, some amount of superstition involved among cave explorers, as well as there is among other types of explorers.
 
 [02:15:54] Art Bell:  
 And that's one of those.
@@ -1878,7 +1890,7 @@ You don't take anything out of the cave.
 Really, really.
 
 [02:15:58] Bonnie Crystal:  
-One of the number of rules because it's just part of the superstition. You don't change anything in the cave. You try to go through with the least amount of disturbance of the cave and treat it with respect.
+That's one of the number one rules because it's just part of the superstition. You don't change anything in the cave. You try to go through with the least amount of disturbance of the cave and treat it with respect.
 
 [02:16:14] Art Bell:  
 But though, but, but, but, if you found something of, you know, great significance, some artifact that could be from some previous civilization or something of that magnitude, how could you leave it?
@@ -1941,7 +1953,13 @@ So they get down. Oh my God, 155 degrees.
 And they're following a seam of gold that goes down deep, deep, deep, deep towards the center of the earth.
 
 [02:21:33] Art Bell:  
-Those are Jessica temperatures. Jessica, of course, as Bonnie goes around, I live adjacent to. I see them frequently because they loved Jessica. Loves Death Valley when it gets to be 126 degrees, Jessica's come on. Let's go visit Art and Pahrump and go to Death Valley and roast.
+Those are Jessica temperatures. Jessica, of course, as Bonnie goes around, I live adjacent to. I see them frequently because they loved- Jessica loves Death Valley.
+
+[02:21:44] Bonnie Crystal:  
+Yeah.
+
+[02:21:44] Art Bell:  
+When it gets to be 126 degrees, Jessica's come on. Let's go visit Art and Pahrump and go to Death Valley and roast.
 
 [02:21:52] Bonnie Crystal:  
 Yeah, we can hike to the lowest point in Death Valley. You know, minus 130 feet below sea level. You know,
@@ -2088,7 +2106,13 @@ I'm currently I'm in Lake Charles, Louisiana, but I'm originally from Mamou.
 Okay.
 
 [02:30:59] Caller 3:  
-And my question just answered whether you enjoy cave diving. Oh. Oh. But since
+And my question just answered whether you enjoy cave diving.
+
+[02:31:05] Art Bell:  
+Oh.
+
+[02:31:06] Caller 3:  
+Oh. But since-
 
 [02:31:09] Bonnie Crystal:  
 Well, caves are very fascinating because some types of caves you go down and you get to hot lava, and other types of caves you go down into the cave and as further down you get to water. Okay, because there's a lot of water and subsurface aquifers where there's this vast underground lakes or filled with water. And so, if you want to keep exploring deeper, then the only way to do it is with scuba equipment or even what they call rebreathers now, which were really originally developed to explore caves and to explore underwater.
@@ -2142,19 +2166,16 @@ Wherever you are. So if it's hot, then it's hot.
 Yeah.
 
 [02:33:23] Art Bell:  
-Yeah, that makes sense.
-
-[02:33:24] Bonnie Crystal:  
-All right.
-
-[02:33:24] Art Bell:  
-West of the Rockies, you're on the air with Bonnie Crystal. Hello.
+Yeah, that makes sense. All right. West of the Rockies, you're on the air with Bonnie Crystal. Hello.
 
 [02:33:27] Caller 4 (Kathy):  
 Hi, Bonnie. Hi, Art.
 
+[02:33:29] Bonnie Crystal:  
+Hi.
+
 [02:33:29] Art Bell:  
-Hi. Hi.
+Hi.
 
 [02:33:30] Caller 4 (Kathy):  
 This is Kathy in Phoenix. Got a question. Recently, a friend told me about a Reader's Digest article, and they were talking about these gigantic crystals that had been recently discovered somewhere. And she said it looked like they were maybe 50 or 60 feet long.

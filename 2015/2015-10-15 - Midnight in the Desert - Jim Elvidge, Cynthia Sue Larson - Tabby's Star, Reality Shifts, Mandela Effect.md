@@ -357,8 +357,11 @@ Yes.
 [00:37:23] Jim Elvidge:  
 To almost anybody. Access to those things, access to nukes, and so forth-if that is outpacing our you know conscious evolution, then we're in trouble. The thing that I kind of look at, though, in a big picture way, is every generation we have something like this. In the '60s, there was the nuclear fear. In the '70s, there was overpopulation fear. Back in you know the Industrial Revolution, we thought that that was going to destroy civilization, and somehow it never quite does. You know, we seem to push ourselves to the brink, and something comes along to
 
+[00:38:03] Art Bell:  
+Save us.
+
 [00:38:03] Jim Elvidge:  
-save us, even us out. And I think that's an interesting effect. I'm not, you know, betting the farm on that that's going to continue, but it does seem to be that there is this evening out effect of society that happens over the years.
+Save us, even us out. And I think that's an interesting effect. I'm not, you know, betting the farm on that that's going to continue, but it does seem to be that there is this evening out effect of society that happens over the years.
 
 [00:38:19] Art Bell:  
 Well, there are many scientists who believe, with respect to the environment, Jim, there is a tipping point.
@@ -370,7 +373,19 @@ Right.
 And the big debate now seems to be whether we've already passed it or not.
 
 [00:38:32] Jim Elvidge:  
-And one of the things that I don't think they consider, and again, I hate to rely on our ingenuity, our potential ingenuity to solve these things, but they haven't necessarily considered ideas like, oh, I don't know, you probably read about this teenager that came up with a way to clean up the ocean, or nanotechnology where these little bots just go out there and clean up the mess.
+And one of the things that I don't think they consider, and again, I hate to rely on our ingenuity, our potential ingenuity to solve these things, but they haven't necessarily considered ideas like, oh, I don't know, you probably read about this teenager that came up with a way to clean up the ocean.
+
+[00:38:52] Art Bell:  
+Mm-hmm.
+
+[00:38:52] Jim Elvidge:  
+Or nanotechnology where these little bots just go out there
+
+[00:38:56] Art Bell:  
+Oh.
+
+[00:38:56] Jim Elvidge:  
+And clean up the mess. Or-
 
 [00:38:57] Art Bell:  
 I so want to talk to you about that. We're going to do a whole show on that and other nanotechnological events that could happen,
@@ -1168,16 +1183,28 @@ Let's go to this one. Hi, you're on the air. Hello, hello. Going once, going twi
 Can you hear me, Art?
 
 [01:52:20] Art Bell:  
-Oh, sir, I hear you. Yes.
+Go- Oh, sir.
+
+[01:52:21] Caller 3 (Jeff):  
+You hear me?
+
+[01:52:22] Art Bell:  
+I hear you. Yes.
 
 [01:52:26] Caller 3 (Jeff):  
 Hey, it's Jeff in Aberdeen, Maryland.
 
 [01:52:29] Art Bell:  
-Okay, Jeff. Something weird happened with the phones. Anyway, go ahead.
+Okay, Jeff. Something weird happened
+
+[01:52:30] Caller 3 (Jeff):  
+I was gonna-
+
+[01:52:31] Art Bell:  
+With the phones. Anyway, go ahead.
 
 [01:52:33] Caller 3 (Jeff):  
-I was probably on speakerphone. Must be the it. That's what happened. I send a shout out to the Art Bell Undercover fans. Everybody, we're always listening to you and chatting while we're listening to you. And just the guest tonight is awesome.
+I was probably on speakerphone. Must've been. That's what happened. Gotta send a shout out to the Art Bell Undercover fans. Everybody, we're always listening to you and chatting while we're listening to you. And just the guest tonight is awesome.
 
 [01:52:47] Art Bell:  
 Yes.
@@ -1303,10 +1330,7 @@ Yes. Well, it's this again. We were talking earlier about time gates in quantum 
 Yokohama, Japan.
 
 [01:57:56] Art Bell:  
-Yes, we got that Yokohama, Japan. Thank you.
-
-[01:58:00] Art Bell:  
-So, people arriving, did you say before they left?
+Yes, we got that Yokohama, Japan. Thank you. So, people arriving, did you say before they left?
 
 [01:58:05] Cynthia Sue Larson:  
 Yes, it's people arrive before they get there. So it's kind of it seems almost like teleportation or something or like kind of like an echo effect or something. You'll hear this happened to me actually. I heard my daughter and her friends coming to the front door, which was open, and I could hear voices and lots of noise. I was in the kitchen, and by the time in just a couple seconds that it took me to get from the kitchen to the front door, I found there was nobody there, nobody at all, and then some period of time later, like several minutes later, my daughter and her friends arrived, and I asked, "Did you get here earlier, and then you went somewhere?" And no, that was definitely they have a word for it in Norwegian, vardøger, and so in some cultures, it's expected and understood that these kind of phenomenon exist. But I think the caller wanted to know if some kind of time traveler might have been initiating all of these things,
@@ -1439,7 +1463,19 @@ And-
 That's right.
 
 [02:08:17] Cynthia Sue Larson:  
-You might think that only happens in a movie. You know. But then, when it actually happens in real life, that's when things get weird. And I've seen a sequence of repeating events happen twice in my life so far, and it's quite extraordinary. And I've had witnesses, actually, both times. But the first time that it happened, I was at a conference, and I was in a lobby where I was talking with another woman, and we both saw a woman enter from the parking lot, come through the doors, and she was a well dressed lady coming back from somewhere, maybe dinner or something. It was nighttime. She walked right past us, and then she entered the you know the other part of the hotel, going back to her room, I presume. I didn't follow her, and I continued talking to my friend. And then a few minutes later, exactly the same woman came through the doors and started walking toward us. And I had been talking with my friend, and she knew that I was interested in reality shifts, so I immediately took the opportunity to turn to her and ask, "Did you do you notice anything unusual here about this woman?" And my friend said, "Isn't that the same woman that just walked through the door a second few? I mean, really, not that long ago."
+You might think that only happens in a movie. You know. But then, when it actually happens in real life, that's when things get weird. And I've seen a sequence of repeating events happen twice in my life so far, and it's quite extraordinary. And I've had witnesses, actually, both times. But the first time that it happened, I was at a conference, and I was in a lobby where I was talking with another woman, and we both saw a woman enter from the parking lot, come through the doors, and she was a well dressed lady coming back from somewhere, maybe dinner or something. It was nighttime. She walked right past us, and then she entered the you know the other part of the hotel, going back to her room, I presume. I didn't follow her, and I continued talking to my friend. And then a few minutes later, exactly the same woman came through the doors and started walking toward us. And I had been talking with my friend, and she knew that I was interested in reality shifts, so I immediately took the opportunity to turn to her and ask, "Did you do you notice anything unusual here about this woman?" And my friend said, "Isn't that the same woman that just
+
+[02:09:27] Art Bell:  
+Mm-hmm.
+
+[02:09:28] Cynthia Sue Larson:  
+Walked through the door
+
+[02:09:29] Art Bell:  
+Yeah.
+
+[02:09:29] Cynthia Sue Larson:  
+A second few? I mean, really, not that long ago."
 
 [02:09:31] Art Bell:  
 I wonder, Doctor, how many of these micro or macro reality shifts occur, and people just don't register them and or simply dismiss them.

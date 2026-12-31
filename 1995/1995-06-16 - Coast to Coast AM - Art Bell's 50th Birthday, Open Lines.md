@@ -921,7 +921,7 @@ Well, then I get to listen to the sound of my own voice, and I make myself feel 
 What else do you do when you're warm and fuzzy?
 
 [01:03:05] Art Bell:  
-Well, but nearly anything. When a person gets warm and fuzzy enough, where can it go?
+Well, I don't- but nearly anything. When a person gets warm and fuzzy enough, where can it go?
 
 [01:03:11] Caller 12 (Tony):  
 Okay, I'll leave it at that.
@@ -2205,19 +2205,25 @@ This is Jana in Oklahoma City.
 Oh yes.
 
 [02:05:28] Caller 28 (Jana):  
-I have a little bit of news, and I was waiting. I've been trying to call for a long time, but I wanted to see if someone else would record it. And this is about that test site at KFOR. Jayna. Report.
+I have a little bit of news, and I was waiting. I've been trying to call for a long time, but I wanted to see if someone else would record it. And this is about that suspect that KFOR
+
+[02:05:40] Art Bell:  
+Jayna?
+
+[02:05:41] Caller 28 (Jana):  
+Reported.
 
 [02:05:42] Art Bell:  
-I think her name is Jayna.
+Jayna, I think her name is Jayna.
 
 [02:05:44] Caller 28 (Jana):  
 Yeah.
 
 [02:05:44] Art Bell:  
-Well,
+Jayna Davis.
 
-[02:05:46] Caller 28 (Jana):  
-This is about you know when they said they found John Doe number two.
+[02:05:45] Caller 28 (Jana):  
+Well, this is about you know when they said they found John Doe number two.
 
 [02:05:48] Art Bell:  
 Yes.

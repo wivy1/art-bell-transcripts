@@ -188,10 +188,10 @@ And what frequencies were they monitoring, again?
 Less than 10 hertz.
 
 [00:13:33] Art Bell:  
-10 hertz. That's down near the ULF
+10 hertz. That's down near the-
 
-[00:13:35] Jim Berkland:  
-And ELF category.
+[00:13:36] Jim Berkland:  
+ULF and ELF category.
 
 [00:13:38] Art Bell:  
 Oh, it certainly is.
@@ -817,7 +817,7 @@ By the way, how did West Nile virus get here? Do you have any idea?
 Well, that's a very good point. I have my own idea, and in the book I go into it in detail. In fact, it's a speculation, but it is a possibility. The way I speculate, and I believe it got here most probably on a plane as a rider, just as passengers are riding the plane, probably in the luggage hold, or perhaps on a passenger's sweater or hair, as the mosquito took its ride after the landing. Let's say at Kennedy, it maybe bit a few of the passengers, and then went to some swampy area, as we would find around the Kennedy Airport. Actually, even find it around LaGuardia. And from there on, it went through its cycle, biting some birds, and then probably passing the virus in that way. Other mosquitoes picked up the virus and propagated it.
 
 [00:59:30] Art Bell:  
-Well, we have planes crisscrossing every landmass and ocean in the world in mass quantities today, as compared to yesteryear, and so that's going on constantly. What is that level to bring us more little goodies like this,
+Well, we have planes crisscrossing every landmass and ocean in the world in mass quantities today, as compared to yesteryear, and so that's going on constantly. What- is that liable to bring us more little goodies like this?
 
 [00:59:51] Philip M. Tierno:  
 I would say, absolutely. It's a obvious thing that a disease, let's say, that is infecting a rural African city, or some little country in Asia, or even South America, a an individual from that country can make a trip to New York or to London or to some other major city,
@@ -1230,13 +1230,19 @@ I have, yes.
 [01:54:11] Philip M. Tierno:  
 Yeah, that's very similar to kuru, and that's the naturally occurring prion disease that we've been used to, and that's a rare entity. But the new Creutzfeldt-Jakob disease, or mad cow, it's actually called V, V for variant Creutzfeldt-Jakob, in that Creutzfeldt-Jakob used to be what I referred to earlier as a slow viral disease, which took maybe 20 years, 30 years to develop, to reach fruition. Whereas the new variant Creutzfeldt-Jakob, or what we commonly refer to as Mad Cow, only takes a few months or years to fully develop. And once it does, the patient invariably dies.
 
-[01:54:59] Art Bell:  
-It's almost 100% fatal at that point. Yes,
+[01:55:00] Art Bell:  
+It's-
 
-[01:55:02] Philip M. Tierno:  
-At that point, when they express symptoms, it's fatal.
+[01:55:00] Philip M. Tierno:  
+There is-
 
-[01:55:07] Art Bell:  
+[01:55:01] Art Bell:  
+It's almost 100% fatal at that point.
+
+[01:55:03] Philip M. Tierno:  
+Yes. At that point, when they express symptoms, it's fatal, unfortunately.
+
+[01:55:08] Art Bell:  
 Too late when you get to symptoms.
 
 [01:55:09] Philip M. Tierno:  
@@ -1324,7 +1330,13 @@ I think I would issue it because periodically we need to be, or should I say, re
 Everybody stay alert. The right time. Again, with regard to this anthrax thing, we all and we did all sort of go through it because we have no idea of the extent of it. Doctor, if you were to guess, would you say that this was perpetrated by a foreign nation of some sort, with regard to origin or the money or the power behind the action, or would you say that's more likely homegrown? Just if you were to guess.
 
 [02:04:24] Philip M. Tierno:  
-Okay, if I were to guess, how is it a guess? I would say this looks like it's an internal situation.
+Okay, if I were to guess, hazard a guess-
+
+[02:04:27] Art Bell:  
+Uh-huh.
+
+[02:04:28] Philip M. Tierno:  
+I would say this looks like it's an internal situation.
 
 [02:04:30] Art Bell:  
 Homegrown.
@@ -1570,10 +1582,22 @@ I had two family members, a great aunt and a great uncle, who both died from it.
 Well, I'm not going to give you any medical advice.
 
 [02:32:32] Art Bell:  
-Can't do that on the air, really. But no, but is there a test?
+Can't do that on the air, really. But-
 
-[02:32:36] Philip M. Tierno:  
-That's a fair question. There is a test that is available. It's a special test that your doctor has access to. It's an expensive test. As to its efficacy, it may not be the highest in sensitivity. I guess the best way to detect is by doing brain scans and to examine by doing a MRI. You know whether you do have any evidence of such lesions on the brain.
+[02:32:35] Caller 1:  
+No.
+
+[02:32:35] Art Bell:  
+But-
+
+[02:32:36] Caller 1:  
+No, I wasn't-
+
+[02:32:36] Art Bell:  
+Is there a test? That's a fair question.
+
+[02:32:37] Philip M. Tierno:  
+There is a test that is available. It's a special test that your doctor has access to. It's an expensive test. As to its efficacy, it may not be the highest in sensitivity. I guess the best way to detect is by doing brain scans and to examine by doing a MRI. You know whether you do have any evidence of such lesions on the brain.
 
 [02:33:07] Art Bell:  
 So, short of those sorts of procedures, if you were advising a surgeon, you would say do all that before operating under those circumstances.
@@ -1633,9 +1657,21 @@ Two summers ago, my daughter was one of the children in this area who came down 
 What was the organism of encephalitis?
 
 [02:35:11] Caller 2 (Brandy):  
-See, we never got. You know, we were. I was there for a week, and you know, you talk to the other parents when you're, you know, in a hospital for a week, and they never really gave us much. They said that it was most likely a mosquito-borne encephalitis. Okay. Other than that, that's all they told us.
+See, we never got. You know, we were. I was there for a week, and you know, you talk to the other parents when you're, you know, in a hospital for a week, and they never really gave us much.
 
-[02:35:32] Philip M. Tierno:  
+[02:35:26] Art Bell:  
+Mm.
+
+[02:35:26] Caller 2 (Brandy):  
+They said that it was most likely a mosquito-borne encephalitis.
+
+[02:35:31] Philip M. Tierno:  
+Okay.
+
+[02:35:31] Caller 2 (Brandy):  
+But other than that, that's all they told us.
+
+[02:35:34] Philip M. Tierno:  
 So then it's a viral encephalitis, much like the equine encephalitis carried by mosquitoes, much like West Nile. No, there would be no connection of those organisms. Okay. With that syndrome, you sure it was encephalitis and not meningitis?
 
 [02:35:53] Caller 2 (Brandy):  
@@ -1744,9 +1780,15 @@ So, was the first thing they created the scientists when they were creating thes
 No. What they were doing is they used in the early Earth. The atmosphere had no gaseous oxygen. It was comprised mostly of methane, hydrogen, and ammonia, and some water vapor. And what they did is they synthesized. Remember the experiments of the Russian biochemist Oparin and the British biologist Haldell, Haldane, rather. Well, Miller and Urey used their model and constructed the primordial conditions of the Earth and showed that with an electrical spark, as would occur with lightning, you can make amino acids and you can make other types of building blocks of life. The idea here is to show how life began, rather than to create life.
 
 [02:45:56] Caller 4 (JD):  
-But I don't understand if life began mostly as like simple organisms that had to have RNA, you know, to start synthesizing the proteins. It's kind of like a chicken and the egg. Which came first? You can't have RNA, you know, to make the proteins, but you have to have the proteins to make the organisms. Right. How did that start?
+But I don't understand if life began mostly as like simple organisms that had to have RNA, you know, to start synthesizing the proteins. It's kind of like a chicken and the egg. Which came first? You can't have RNA, you know, to make the proteins, but you have to have the proteins to make the organisms.
 
 [02:46:12] Philip M. Tierno:  
+Right.
+
+[02:46:12] Caller 4 (JD):  
+So how did that start?
+
+[02:46:14] Philip M. Tierno:  
 Okay, scientists currently believe that life was in a primordial soup, which was replete with all the necessary ingredients for the propagation of life, for example, they didn't need to be photosynthetic. Life started with all the ingredients in a pool, and the first cell coalesced into a rounded micelle. It's called, and that micelle was able to get nutrients. Later, organisms had to be able to produce what they needed. So it evolved over a long period of time. It's not like the chicken and the egg. It's really like the a cell was formed in this primordial sea that was able to utilize whatever was accumulated over the time of the evolution of the Earth, enabling it to survive and divide. Later, it depleted that store, so that evolution favored those organisms that were able to become autotrophic, able to produce their own materials to survive, and killed off the so-called heterotrophs in that primordial sea.
 
 [02:47:30] Art Bell:  

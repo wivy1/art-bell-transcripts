@@ -1600,7 +1600,25 @@ You know, I wanted to have a little adventure. My last 30 years of productivity 
 What's it- Okay, yes. What's it like living in China? Can you tell me? And everybody?
 
 [01:32:19] Caller 17 (Tom):  
-It is constant. Oh, well, let me tell you, it's constant people. There's so many people wherever you go. I mean, of course, it's just so crowded. The buses and the subways. You know, if you hit it a bad time, you know, you've seen the probably seen the YouTube videos. They're packed like sardines. The food is very good. I mean, if you like Chinese, of course. So I get my chow mein and chow fun, whatever you know, when I can. And but what it's like, it's you know, I'm sort of an oddity because I'm a Westerner, and the section that I live in is far. It's far west of like Tiananmen Square downtown. So even though where I live, it still looks like a big giant megapolis. But it's actually considered like the suburb of Beijing. And so where I live is, I'm one of probably about eight, I don't know, four or five Westerners living in this area. So when I walk out, you know, you get the stares and you get, you know, people are constantly looking at you. But I mean, for the most part, what it's like, it's been a bit of a culture shock. I got to tell you, I kind of missed the blue skies of Pennsylvania where I'm from, and I missed the pretty gardens and you know the slow traffic. The traffic is horrible.
+It is constant. Oh, well, let me tell you, it's constant people. There's so many people wherever you go. I mean, of course, it's just so crowded. The buses and the subways. You know, if you hit it a bad time, you know, you've seen the probably seen the YouTube videos. They're packed like sardines. The food is very good. I mean, if you like Chinese, of course. So I get my chow mein and chow fun, whatever you know, when I can. And but what it's like, it's you know, I'm sort of an oddity because I'm a Westerner, and the section that I live in is far. It's far west of like Tiananmen Square downtown. So even though where I live, it still looks like a big giant megapolis. But it's actually considered like the suburb of Beijing. And so where I live is, I'm one of probably about eight, I don't know, four or five Westerners living in this area. So when I walk out, you know, you get the stares and you get,
+
+[01:33:25] Art Bell:  
+Sure.
+
+[01:33:25] Caller 17 (Tom):  
+You know, people are
+
+[01:33:26] Art Bell:  
+Sure.
+
+[01:33:26] Caller 17 (Tom):  
+Constantly looking at you. But I mean, for the most part, what it's like, it's been a bit of a culture shock. I got to tell you, I kind of missed the blue skies of Pennsylvania where I'm from, and I missed the pretty gardens and you know the slow traffic.
+
+[01:33:42] Art Bell:  
+Sure.
+
+[01:33:42] Caller 17 (Tom):  
+The traffic is horrible here.
 
 [01:33:43] Art Bell:  
 Oh, I know about traffic.
@@ -2302,7 +2320,13 @@ Yes, sir. It was a dark night, just like this. It was the same time of year. I l
 Mm.
 
 [02:08:46] Caller 25 (Jerry):  
-And it was about midnight, and I was stocking the cigarettes. I heard the ding, ding, and I looked up, and I saw the door opening. And it was-I don't know-about late forties looking Italian man.
+And it was about midnight, and I was stocking the cigarettes. I heard the ding, ding, and I looked up,
+
+[02:08:55] Art Bell:  
+Mm.
+
+[02:08:55] Caller 25 (Jerry):  
+And I saw the door opening. And it was-I don't know-about late forties looking Italian man.
 
 [02:09:03] Art Bell:  
 Mm.

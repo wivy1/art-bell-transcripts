@@ -591,13 +591,19 @@ The universe is accelerating away from itself.
 I know, and one day, if we live long enough as a species, we will be all alone with nothing in the night sky.
 
 [00:44:33] Howard Bloom:  
-No, I don't think that's going to happen because the Bloom theory is called the Big Bagel. It's the toroidal theory of the cosmos, and it says -
+No, I don't think that's going to happen because the Bloom theory is called the Big Bagel. It's the toroidal theory of the cosmos, and it says that the -
 
 [00:44:40] Art Bell:  
 Big Bagel?
 
 [00:44:41] Howard Bloom:  
-The Big Bagel. Well, I'm Jewish, so of course a torus is a donut,
+The Big Bagel. Well, I'm Jewish, so of course -
+
+[00:44:44] Art Bell:  
+Yeah, okay. That's fine.
+
+[00:44:45] Howard Bloom:  
+A torus is a donut,
 
 [00:44:46] Art Bell:  
 Uh-huh.
@@ -1022,7 +1028,13 @@ Once they fired those missiles, we'd know exactly where they are,
 Oh, yeah, then we might have an idea. We might.
 
 [01:06:48] Art Bell:  
-Yes, and we would take them out with nukes. That would be starters.
+Yes, and we would take them out with nukes. That -
+
+[01:06:50] Howard Bloom:  
+Yeah.
+
+[01:06:50] Art Bell:  
+That would be starters.
 
 [01:06:51] Howard Bloom:  
 Well, we couldn't do that because these would be off our shores, and we would be hitting ourselves.
@@ -1840,7 +1852,7 @@ That indicates the fuels you can use. Or you go to `howardbloom.net`. You go to 
 All right.
 
 [01:53:08] Howard Bloom:  
-Flex-fuel vehicles.
+They're flex-fuel vehicles.
 
 [01:53:09] Art Bell:  
 Kim from where? Okada, USA, whatever that is, says biofuel and a horsepower increase is just false. It actually is about 2% less power. Now you can absolutely refute that.
@@ -2533,10 +2545,10 @@ All right, what did it? What did he say that made you buy into it?
 Well, Mr. Green Party himself came out and pointed out that the Office of Congressional Research had shown that ethanol and methanol is very harsh fuel on vehicles. You definitely have to have a vehicle -
 
 [02:24:28] Howard Bloom:  
-It is. It's very harsh on vehicles, and that's why the invention of the flex-fuel engine has been such a remarkable thing. Because whereas these fuels will corrode a normal vehicle, they'll just eat through it. They will not eat through a flex-fuel vehicle. These are vehicles that have been specially made so they can handle either ethanol, methanol, or gasoline.
+It is. It's very harsh on vehicles, and that's why the invention of the flex-fuel engine has been such a remarkable thing. Because whereas these fuels will corrode a normal vehicle, they'll just eat through it. They will not eat through a flex-fuel vehicle. These are vehicles that have been specially made so they can handle either ethanol, methanol, or gasoline. So your friend is -
 
 [02:24:50] Caller 17:  
-Regardless of that, Nader pointed out that the Office of Congressional Research has shown that the ethanol and methanol vehicles increased, in some cases, hydrocarbons, definitely increased ozone pollution, and were known to produce the carcinogen formaldehyde when you burn any type of alcohol.
+In regards to that, Nader pointed out that the Office of Congressional Research has shown that the ethanol and methanol vehicles increased, in some cases, hydrocarbons, definitely increased ozone pollution, and were known to produce the carcinogen formaldehyde when you burn any type of alcohol.
 
 [02:25:08] Art Bell:  
 Okay, let me step in, Howard. Make it easy on you. You're not really suggesting these as permanent replacements for oil.

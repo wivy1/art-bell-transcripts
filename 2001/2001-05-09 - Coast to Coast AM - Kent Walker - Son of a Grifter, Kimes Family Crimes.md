@@ -536,10 +536,10 @@ Where were you born?
 I was born in Sacramento, California, as far as what my birth certificate says. I have very little documents; don't mean a whole lot to me in my life.
 
 [00:52:44] Art Bell:  
-Uh huh. Do you suspect you might not have been born in Sacramento? I mean, it's
+Uh huh. Do you suspect you might not have been born in Sacramento? I mean-
 
 [00:52:48] Kent Walker:  
-You know, I know it's a strange statement, and I know rings of conspiracy theory and all that stuff. But anyone who's going to read this book is going to understand that statement pretty loud and clear. In fact, my mother's birth certificate is you know, it's been a question for years and years. I finally got a copy of the official certificate from the state of Oklahoma, and this is a certified copy that if you call up and they'll send you the copy. And I tell you what, you put that birth certificate next to a copy of one of her letters that she would have written in the '70s, and the writing is just so similar; it's just incredible.
+It's, you know, I know it's a strange statement, and I know rings of conspiracy theory and all that stuff. But anyone who's going to read this book is going to understand that statement pretty loud and clear. In fact, my mother's birth certificate is you know, it's been a question for years and years. I finally got a copy of the official certificate from the state of Oklahoma, and this is a certified copy that if you call up and they'll send you the copy. And I tell you what, you put that birth certificate next to a copy of one of her letters that she would have written in the '70s, and the writing is just so similar; it's just incredible.
 
 [00:53:23] Art Bell:  
 You mean like she wrote her own birth certificate?
@@ -2318,10 +2318,13 @@ Well, I believe there is, and I have a woman who claims, and I have talked to he
 You have my attention. I'll tell you that you definitely have my attention.
 
 [02:41:54] Art Bell:  
-Get hold of them.
+Get hold of him.
 
-[02:41:54] Caller 11:  
-Get hold of me.
+[02:41:54] Kent Walker:  
+Right, give me- get hold of me.
+
+[02:41:55] Caller 11:  
+Yeah.
 
 [02:41:55] Kent Walker:  
 I'm not hard to find.
@@ -3377,13 +3380,13 @@ Yeah.
 Right, and if it explodes, well, actually, large portions of the Earth become untenable for a while.
 
 [03:29:15] Caller 25 (Christopher):  
-Well, I think it's Mother Nature is adjusting to the global warming. It's like the Gaia principle. It's like you know maybe there's no mind consciousness to the Earth, but there's a certain kind of a physical balance that goes on. When it gets a little bit too warm, it cools things off. When it gets too cool, it warms things up. Right now, we've been warming things up, so the Earth decides let's shoot off a few volcanoes
+Well, I think it's Mother Nature is adjusting to the global warming. It's like the Gaia principle. It's like you know maybe there's no mind consciousness to the Earth, but there's a certain kind of a physical balance that goes on. When it gets a little bit too warm, it cools things off. When it gets too cool, it warms things up. Right now, we've been warming things up, so the Earth decides let's shoot off a few volcanoes-
 
 [03:29:39] Art Bell:  
-and cool it down.
+And cool it down.
 
 [03:29:40] Caller 25 (Christopher):  
-Ash up there and cut out some sunlight and let's cool things down a bit.
+Put some ash up there and cut out some sunlight and let's cool things down a bit.
 
 [03:29:43] Art Bell:  
 I'm with you. I think that there's a kind of a natural reset awaiting, and that's what everybody says they feel something coming, and I agree. Indeed, there is something coming, and it may well be what you just said, and it may be when the Earth gets too warm, the Earth's reaction to that-the way to sort of reset the scales-is to let a big one off, a big volcano that would put so much into the atmosphere that it would begin to cool the Earth. Why not?

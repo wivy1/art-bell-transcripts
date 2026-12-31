@@ -900,13 +900,10 @@ But it looks like a being, a flying being of some sort. Clearly a flying being. 
 It could be an angel.
 
 [01:21:43] Art Bell:  
-I don't know. It's like a Rorschach test.
+I don't know. It's like a Rorschach test. What what what do you-
 
-[01:21:44] Robert Ghost Wolf:  
-Test.
-
-[01:21:45] Robert Ghost Wolf:  
-What what what do you? And one of the things that could be interpreted also, as you look at it, again, these are up here for people to draw their own interpretations from. If I say what they are, then people will say, well, this is what they are.
+[01:21:47] Robert Ghost Wolf:  
+And, and, and one of the things that could be interpreted also, as you look at it, again, these are up here for people to draw their own interpretations from. If I say what they are, then people will say, well, this is what they are.
 
 [01:22:01] Art Bell:  
 Well, well, no-
@@ -1561,19 +1558,13 @@ And I got three quick questions. The first one is the landings. Has there been l
 Do you know of any landings, Robert?
 
 [03:12:27] Robert Ghost Wolf:  
-There have been landings in the White Mountains in Arizona.
-
-[03:12:31] Caller 2 (Dan):  
-What transpired at those landings?
-
-[03:12:33] Robert Ghost Wolf:  
-I don't. I do not have personal knowledge of. I only have secondhand knowledge of. So I would be reserved in making my comments because they would only be opinions.
+There have been landings in the White Mountains in Arizona. Um, what transpired at those landings, I don't- I do not have personal knowledge of. I only have secondhand knowledge of. So I would be reserved in making my comments because they would only be opinions.
 
 [03:12:43] Art Bell:  
 Okay. The answer is yes.
 
 [03:12:45] Caller 2 (Dan):  
-The second question is, I had a great opportunity to go to the Philippines about two years ago and visit some sacred caves. And my spiritual teacher gave me an amulet that looks very similar to what you have on the website.
+Okay. The second question is, I had a great opportunity to go to the Philippines about two years ago and visit some sacred caves. And my spiritual teacher gave me an amulet that looks very similar to what you have on the website.
 
 [03:13:00] Art Bell:  
 Really?

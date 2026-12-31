@@ -1112,7 +1112,13 @@ Abduction experience. There's his wife obviously must have had an abduction expe
 Right.
 
 [01:07:26] Michelle LaVigne:  
-To find out that they're lactating after an experience. Theory is that they could have been carrying a fetus for the ETs, and after the fetus was taken, just like in a normal pregnancy, after the baby is born, or just before the mother stops lactating to provide sustenance to the baby, it could also be that the hormones after a fetus is delivered are such that the woman stops to lactate for several days after. It actually happens to many women, and many women are sort of embarrassed to talk about it.
+To find out that they're lactating after an experience. Theory is that they could have been carrying a fetus for the ETs, and after the fetus was taken, just like in a normal pregnancy, after the baby is born, or just before the mother starts lactating to provide sustenance to the baby, it could also be that the hormones after a fetus is delivered are such that the woman starts to lactate for several days after. It actually happens to many women.
+
+[01:07:58] Art Bell:  
+All right.
+
+[01:07:59] Michelle LaVigne:  
+And many women are sort of embarrassed to talk about it.
 
 [01:08:01] Art Bell:  
 Sure. Well, I can imagine. Sure. East of the Rockies, you're on the air with Michelle LaVigne. Where are you calling from, please?
@@ -1247,10 +1253,10 @@ Where are you?
 Hello.
 
 [01:13:25] Art Bell:  
-Yes, where are you, sir? In
+Yes, where are you, sir?
 
 [01:13:27] Caller 6 (Chris):  
-Chris in Seminole, Florida.
+In- Chris in Seminole, Florida.
 
 [01:13:28] Art Bell:  
 All right.
@@ -1295,7 +1301,13 @@ Yes, sir.
 I just had a thought that had just occurred to me the other day, and I don't know if it's really a brilliant thought or comment, but I just thought I'd ask your guest. A lot of the scientists say that the there's when they investigate the possibility of alien life on other planets, they just go from a real scientific point of view and check atmospheric conditions to see if the weather is not the climate there is suitable for somebody to live, and they always seem to compare things to us. Isn't that kind of an arrogant way to approach things when you may want to consider that there might possibly be alien life that could live in a climate that say is 300 below zero, that or 400 degrees above zero, or something like that?
 
 [01:16:08] Art Bell:  
-All right, a fair question. Scientists the other day announced, Michelle, they found two planets 35 light years from here that they believe can sustain or capable of sustaining life. However, these planets are larger than Jupiter. That would mean the kind of life they would sustain would have to be. Well, it's hard for us to imagine. And should that life ever come here, it would it'd be like Superman coming from Krypton. In other words, they would be so dense, so strong, probably so short, they'd be horrors.
+All right, a fair question. Scientists the other day announced, Michelle, they found two planets 35 light years from here that they believe can sustain- are capable of sustaining life.
+
+[01:16:22] Michelle LaVigne:  
+Mm-hmm.
+
+[01:16:23] Art Bell:  
+However, these planets are larger than Jupiter. That would mean the kind of life they would sustain would have to be. Well, it's hard for us to imagine. And should that life ever come here, it would it'd be like Superman coming from Krypton. In other words, they would be so dense, so strong, probably so short, they'd be horrors.
 
 [01:16:43] Michelle LaVigne:  
 But you know, you're assuming then in this question that these beings that we're encountering are indeed from another planet. We don't really know that, and they aren't really telling anyone. I mean, they could be extra-dimensional. They've alluded to that fact. There have been abductions that have sort of alluded to that fact. They could be extra-temporal. They could be from another time. They could be from another reality that we don't know-a parallel universe. They're really-they, as far as I know, they really haven't sat anyone down and said, "Hey, guys, as far as this question goes, this is where we're from." I know that they've pointed to stars, to people, and said, "Well, you know, this is our star, or that's our star." But as far as that goes,

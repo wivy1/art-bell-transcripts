@@ -3304,7 +3304,7 @@ Yes.
 And up there in Grand Junction, I don't know. It's letters a ZZ at the end or something.
 
 [02:46:41] Art Bell:  
-KZZ, I think.
+KNZZ, I think.
 
 [02:46:42] Caller 38:  
 Yeah, and I get to listen to them for the last hour, and I appreciate that from them.

@@ -935,7 +935,13 @@ They did have a piece of metal detection equipment with them as well, which is a
 Okay.
 
 [01:06:54] Glenn Kimball:  
-So there were really four pieces of equipment used on the site. They wanted to they drug these this equipment over just to check out to see if this guy was lying because you know maybe we'll hold crucifixions on his lawn you know type of thing you know.
+So there were really four pieces of equipment used on the site. They wanted to they drug these this equipment over just to check out to see if this guy was lying because you know maybe we'll hold crucifixions on his lawn you know type of thing
+
+[01:07:07] Art Bell:  
+Mm.
+
+[01:07:07] Glenn Kimball:  
+You know.
 
 [01:07:08] Art Bell:  
 So you got permission from the owner of the land to

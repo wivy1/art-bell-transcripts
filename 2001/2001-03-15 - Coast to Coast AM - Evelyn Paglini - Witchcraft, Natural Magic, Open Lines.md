@@ -1124,7 +1124,19 @@ Yes. Well, okay. What you can use is an herb like an holy herb or an archangel. 
 So then, if I were to tell you that I have, for years now, found little balloons full of black salt around my house in corners, you wouldn't be surprised about that.
 
 [01:01:21] Evelyn Paglini:  
-Not at all. It's supposed to be there, along with maybe a little bit of five finger grass, or maybe some boldo leaves, or even some rosemary. And you know what's so good about rosemary, Art? Not only can you use it as an herb to sprinkle in the corners of your home for protection, but you can grow rosemary outside of the home.
+Not at all. It's supposed to be there, along with maybe a little bit of five finger grass,
+
+[01:01:26] Art Bell:  
+Uh-huh.
+
+[01:01:27] Evelyn Paglini:  
+Or maybe some boldo leaves,
+
+[01:01:29] Art Bell:  
+Uh-huh.
+
+[01:01:29] Evelyn Paglini:  
+Or even some rosemary. And you know what's so good about rosemary, Art? Not only can you use it as an herb to sprinkle in the corners of your home for protection, but you can grow rosemary outside of the home.
 
 [01:01:42] Art Bell:  
 Oh, yes, absolutely. Evelyn, hold on. We're already at the bottom of the hour. Little balloons full of black salt, others full of herbs. What is this? Never mind. Just leave it there. This is Coast to Coast AM.
@@ -1982,13 +1994,13 @@ I know there are actual laws in some states where if a house has a history of ha
 Yes, because there is a reality to it, and there have been many lawsuits that have been won. I know because that has not been informed.
 
 [02:00:31] Art Bell:  
-I know it seems incredible that a court could rule based on something like that, and yet they have, and yet there are actual laws on the books about all of this today,
+I know it seems incredible that a court could rule based on something like that, and yet they have, and yet there are actual laws on the books about all of this today. And they're-
 
 [02:00:40] Evelyn Paglini:  
-And it shows you it exists, and-
+And it shows you it exists.
 
 [02:00:42] Art Bell:  
-They're enforced. Well, I know all of this exists, and I wonder how the audience is going to react. Those who have been listening probably by now, Evelyn, are beginning to think, well, gosh, it does seem real. Magic is practical, magic is powerful, magic is real, and once you realize that, I guess it's gonna tug at a lot of what you believe, isn't it? Challenge a lot of what you believe.
+And they're enforced. Well, I know all of this exists, and I wonder how the audience is going to react. Those who have been listening probably by now, Evelyn, are beginning to think, well, gosh, it does seem real. Magic is practical, magic is powerful, magic is real, and once you realize that, I guess it's gonna tug at a lot of what you believe, isn't it? Challenge a lot of what you believe.
 
 [02:01:11] Evelyn Paglini:  
 Well, it will in the beginning. Until again, you cannot get into nature and the elements without touching the spark of the divine because God created all things. It is up to you whether you decide to use it black or white.
@@ -2894,10 +2906,10 @@ Well, they're doing real well then because I can't even that's beyond my.
 Some night, open up your lines and ask people who have escaped that kind and have witnessed what I am talking about. Have them call in, Art.
 
 [02:46:38] Art Bell:  
-I can do that now. I've got a couple people waiting, but then I can do that.
+I can do that now. I've got a couple people waiting, but then I can do that. Actually, I c-
 
-[02:46:43] Evelyn Paglini:  
-Actually, there will be people who will come out of the woodwork and say, "Yes, this is true. I have witnesses. I have lived it. I have been brought up in it."
+[02:46:44] Evelyn Paglini:  
+There will be people who will come out of the woodwork and say, "Yes, this is true. I have witnesses. I have lived it. I have been brought up in it."
 
 [02:46:52] Art Bell:  
 All right, everybody who is presently on the line waiting, I'm going to get you on. Everybody else, hang up. Just hang up, cooperate, and hang up. And what we want is exactly what you just heard from Evelyn. Are there people out there that actually have been part of a breeding farm or have been about to be used in a ritual sacrifice and have escaped? Do you really have personal knowledge of this? If you do, then I want to hear from you and only you. Everybody else, hang up. Listen to me because you're not going to get on the air anyway. So hang up. Wildcard line, you're on the air with Dr. Evelyn Paglini.

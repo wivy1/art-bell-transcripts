@@ -275,10 +275,7 @@ Well, all right. Let's talk about silanes. If it turned out to be silica-based l
 Ah, there's a good question. Would it be glass-like because it's silica, or would it have? Would it be prickly? I imagine still it might still look just like our common bacteria. That microbes seem to rule the earth. Perhaps they rule outer space as well. But no one, no one has yet done any sort of biomechanical analysis of what carbon silica life would be like. Fascinating question.
 
 [00:48:07] Art Bell:  
-Ah. All right, so you could, I guess, whatever you could come up with in your imagination is a possibility, is equally possible, yes?
-
-[00:48:21] Art Bell:  
-In other words, anything?
+Ah. All right, so you could, I guess, whatever you could come up with in your imagination is a possibility, is equally possible, yes? In other words, anything?
 
 [00:48:23] Peter Ward:  
 No, I think there's still going to be laws, and there will do everything's ruled by chemistry. Now the question is, it's so cold. Would that life, because chemical reactions are so slow in the cold, would that life be moving so slowly that we fast life wouldn't even know it's alive? I mean, you're talking about-
@@ -567,7 +564,13 @@ This reminded him of the first phase of that particular plague, which actually w
 That's exactly right. In fact, the 1918 virus came in the spring, was really scary, then went away, sort of went away, just as this one is presently doing, and then came ravaging back between August and November. It killed millions and millions. It actually went around the Earth two or three times, and that was in an era when there weren't airplanes carrying it around the Earth. So, you have heard you've heard that rumor. Have you heard the one that says that it may have been something that was worked on in a lab and got away from them?
 
 [01:18:24] Peter Ward:  
-No, but then again, I'm already on record as being very worried about aliens being produced by people. Yes, I guess I'd be the last person that I'm already concerning certain various groups for having the temerity to question some of this progress, if we call it progress.
+No, but then again, I'm already on record as being very worried about aliens being produced by people.
+
+[01:18:32] Art Bell:  
+Yes.
+
+[01:18:32] Peter Ward:  
+I guess I'd be the last person that I'm already concerning certain various groups for having the temerity to question some of this progress, if we call it progress.
 
 [01:18:41] Art Bell:  
 Well, for a long time, I've been very concerned that it's not going to be the big things that get us. It's going to be little things, as in viruses and little tiny nanotechnological, who knows what, with many legs and probably a big jaw and lots of teeth. And anyway, listen, my guest is Professor Peter Ward, and we're we are going to drag things back to Earth and talk about our Earth and our climate and all of that sort of thing when we continue from Southeast Asia.
@@ -634,7 +637,13 @@ Well, of course, that is a great danger because we've got the Ross Ice Shelf the
 Yeah.
 
 [01:26:20] Art Bell:  
-Then the sea level rise really does begin in earnest, and that's yeah, yeah, that's scary stuff.
+Then the sea level rise really does begin in earnest, and that's-
+
+[01:26:25] Peter Ward:  
+Yeah, yeah, yeah, yeah.
+
+[01:26:27] Art Bell:  
+That's scary stuff.
 
 [01:26:29] Peter Ward:  
 Absolutely.
@@ -661,7 +670,7 @@ Yep.
 There's just virtually nothing going on in the sun, and by this time, ham operators like myself and those who study the sun expected we would be well into a new solar, on our way to a new solar maximum. It hasn't happened. The sun is just dead, dead quiet, and there are many who believe, and we'll find out if you're one of them, that the action on the sun ultimately affects the climate here on Earth, and it does seem a reasonable hypothesis that it would be so. Are you one of those people or no?
 
 [01:28:46] Peter Ward:  
-Well, I mean, who could deny that the sun affects climate? And all we need to look at are the fact that the Earth goes around in an ellipse, not a circle, and that the great Milutin Milankovitch was the one who showed that these three aspects of orbit totally affect climate. The fact that we went into ice age, out of ice age, into ice age, is all about where you are in those orbital parameters. Sometimes you're closer to the sun every year, sometimes you're farther away every year. So just even a minimal change in our distance really radically changes weather. Now the longer term is the sun fluctuating in the energy output. I mean that's what we're really looking at, isn't it? Do we have
+Well, I mean, who could deny that the sun affects climate? And all we need to look at are the fact that the Earth goes around in an ellipse, not a circle, and that the great Milutin Milankovitch was the one who showed that these three aspects of orbit totally affect climate. The fact that we went into ice age, out of ice age, into ice age, is all about where you are in those orbital parameters. Sometimes you're closer to the sun every year, sometimes you're farther away every year. So just even a minimal change in our distance really radically changes weather. Now the longer term is the sun fluctuating in the energy output. I mean that's what we're really looking at, isn't it? Do we have times
 
 [01:29:25] Art Bell:  
 Yes, it is.
@@ -1162,7 +1171,13 @@ Good to hear you again, Art. Been listening since '87.
 Yeah, been around a long time.
 
 [02:24:06] Caller 15 (Steve):  
-Yeah, I used to pick you up out of Las Vegas. Anyway, my questions are two. One, if every male was required to get a vasectomy after their first child, wouldn't that cut the population in two generations down to less than 1 billion? And second, did you catch the NOAA report here recently that clearly states that 9 out of 10 of their weather stations no longer meet their own criteria as being a weather station because of encroachment of artificial heat sources such as asphalt? 7 out of 10 of them have a two-degree temperature variant, and 5 out of 10 of them have a five-degree temperature variant, meaning they're worthless in determining whether or not there's global warming.
+Yeah, I used to pick you up out of Las Vegas. Anyway, my questions are two. One, if every male was required to get a vasectomy after their first child, wouldn't that cut the population in two generations down to less than 1 billion? And second, did you catch the NOAA report here recently that clearly states that 9 out of 10 of their weather stations no longer meet their own criteria as being a weather station because of encroachment of artificial heat sources such as asphalt? 7 out of 10 of them have a two-degree temperature variant, and 5 out of 10 of them have a five-degree temperature variant, meaning they're worthless
+
+[02:24:42] Art Bell:  
+Wow.
+
+[02:24:42] Caller 15 (Steve):  
+In determining whether or not there's global warming.
 
 [02:24:45] Art Bell:  
 All right, stay there.
@@ -1179,8 +1194,8 @@ And if you still insist that it's man-made global warming, how do you explain NA
 [02:24:59] Art Bell:  
 Okay. Well, wait a minute. No, no, no. Hold on. Don't go away. All those changes you referred to at the NOAA stations as a result of asphalt and all the rest of it. Who did that?
 
-[02:25:11] Caller 15 (Steve):  
-NOAA reported it here about two weeks ago. The local radio stations have been carrying the report.
+[02:25:10] Caller 15 (Steve):  
+Right. NOAA reported it here about two weeks ago. The local radio stations have been carrying the report.
 
 [02:25:16] Art Bell:  
 No, no, no, no. My point is, man is the one that laid down the asphalt.
@@ -1189,7 +1204,13 @@ No, no, no, no. My point is, man is the one that laid down the asphalt.
 Well, this is true, but the point is, is NOAA has regulations saying that there has to be 100 yards difference between any artificial heat source, such as an air conditioner blower or asphalt or tar from a roof, etc. That's creating an artificial bubble of heat.
 
 [02:25:34] Art Bell:  
-Right. And a lot of that's getting more difficult to achieve all the time.
+Right.
+
+[02:25:35] Caller 15 (Steve):  
+And a lot of these weather stations-
+
+[02:25:35] Art Bell:  
+Well, my point is that's getting more difficult to achieve all the time.
 
 [02:25:39] Caller 15 (Steve):  
 And 9 out of 10 of these weather stations have been encroached upon by airports, asphalt roadways, and other buildings going up near them, and they don't have NOAA's own regulations for being a weather station anymore.

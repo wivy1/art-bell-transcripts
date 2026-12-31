@@ -2812,16 +2812,34 @@ It's an honor to speak to you, Father Martin.
 Thank you very much for doing that.
 
 [03:46:15] Caller 10 (Thomas):  
-Yes, I just finished reading. I just finished reading your book, *Hostage to the Devil*. Ah. And I thought it was one of the best books I've ever read. It was fascinating. And in one of the chapters, you spoke about a professor who was one of the leaders in parapsychic development and astral travel.
+Yes, I just finished reading. I just finished reading your book, *Hostage to the Devil*.
+
+[03:46:20] Malachi Martin:  
+Ah.
+
+[03:46:21] Caller 10 (Thomas):  
+And I thought it was one of the best books I've ever read. It was fascinating.
+
+[03:46:24] Malachi Martin:  
+Mm.
+
+[03:46:25] Caller 10 (Thomas):  
+And in one of the chapters, you spoke about a professor who was one of the leaders in parapsychic development-
+
+[03:46:32] Malachi Martin:  
+That's right. That's right.
+
+[03:46:33] Caller 10 (Thomas):  
+And astral travel.
 
 [03:46:34] Malachi Martin:  
 That's right.
 
 [03:46:34] Caller 10 (Thomas):  
-And I was wondering if that has any connection with what is widely known now as remote viewing. Yes,
+And I was wondering if that has any connection with what is widely known now as remote viewing?
 
 [03:46:41] Malachi Martin:  
-It has.
+Yes, it has.
 
 [03:46:42] Caller 10 (Thomas):  
 And if there is any demonic possession related to remote viewing.
@@ -3262,13 +3280,49 @@ Yes.
 Who was a guest on Art's show, and read it. And in that book, I- The question is this, and let me throw the question out before I give the background. Are people sometimes deceived in believing they are following truth and light when they might not be? And let me give you, for instance, in that book, he said that the good spirit that he thought was Christ was a translucent being, but at the same time he said the purpose of his visitation to this man was to write the book, and at the same time he renounced the time of Christ in there, the time or the name of Jesus. And I wonder if you could expand on that as to why the name of Jesus. There's no other name under heaven wherein mankind might be glorified.
 
 [04:04:29] Malachi Martin:  
-Yeah. Well, I'll tell you, the only thing is that Christianity holds there was one Savior. His name was Jesus. He was born in Nazareth. He died in Calvary, and he was the Son of God, and that in his name all men can be saved, all men and women can be saved, to be expanded as we moderners are now. Although all men- But the point is that that's the essence of Christianity, and there's no other name. There's no other name given to us as that of a Savior, the universal Savior, who is God and man. About as much light as I can shed on it.
+Yeah. Well, I'll tell you, the only thing is that Christianity holds there was one Savior. His name was Jesus. He was born in Nazareth. He died in Calvary, and he was the Son of God, and that in his name all men can be saved, all men and women can be saved, to be expanded as we moderners are now. Although all men- But the point is that that's the essence of Christianity, and there's no other name. There's no other name given to us as that of a Savior, the universal Savior, who is God and man. That's about as much light as I can shed on it.
 
-[04:05:16] Art Bell:  
-Question that has always bothered me, and maybe you can answer it. If I understand correctly, a child that is not a Christian, who becomes an adult and dies without Christianity, may not go to heaven.
+[04:05:15] Art Bell:  
+A question that has always bothered me, and-
 
-[04:05:33] Malachi Martin:  
-May not. May well go to heaven too. It all depends on the child's will, what he or she does with her will. Put it like this, not crudely, but put it as bluntly as possible, Art. If a good Muslim, or a good Jew, or a good Mormon, or a good Buddhist lives their life according to their lights as best they can, if they really avoid sin, then they can get the grace of going to heaven, but that grace comes to them through Jesus, even though they don't know him. So no, they're not excluded from heaven.
+[04:05:18] Malachi Martin:  
+Yes.
+
+[04:05:18] Art Bell:  
+Maybe you can answer it. If I understand correctly,
+
+[04:05:23] Malachi Martin:  
+Yes.
+
+[04:05:23] Art Bell:  
+A child that is not a Christian,
+
+[04:05:25] Malachi Martin:  
+Yes.
+
+[04:05:26] Art Bell:  
+Who becomes an adult and dies
+
+[04:05:29] Malachi Martin:  
+Yes.
+
+[04:05:29] Art Bell:  
+Without Christianity,
+
+[04:05:31] Malachi Martin:  
+Yes.
+
+[04:05:32] Art Bell:  
+May not go to heaven. May not-
+
+[04:05:35] Malachi Martin:  
+May well go to heaven too. It all depends.
+
+[04:05:37] Art Bell:  
+On?
+
+[04:05:39] Malachi Martin:  
+It all depends on the child's will, what he or she does with her will. Put it like this, not crudely, but put it as bluntly as possible, Art. If a good Muslim, or a good Jew, or a good Mormon, or a good Buddhist lives their life according to their lights as best they can, if they really avoid sin, then they can get the grace of going to heaven, but that grace comes to them through Jesus, even though they don't know him. So no, they're not excluded from heaven.
 
 [04:06:24] Art Bell:  
 It may be that answers the question I long had. I always was under the impression that if one is not baptized-

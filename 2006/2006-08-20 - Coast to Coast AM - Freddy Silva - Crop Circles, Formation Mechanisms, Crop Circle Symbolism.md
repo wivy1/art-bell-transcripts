@@ -68,10 +68,10 @@ Hi, Art. This is Mike. Nice talking to you again.
 Hey, Mike.
 
 [00:26:48] Caller 2 (Mike):  
-I was telling that you played the exorcism tape about three years ago.
+I'm the gentleman that you played the exorcism tape about three years ago.
 
 [00:26:54] Art Bell:  
-Huh.
+Uh-huh.
 
 [00:26:54] Caller 2 (Mike):  
 Remember?
@@ -80,7 +80,7 @@ Remember?
 Okay. Yeah, I do.
 
 [00:26:56] Caller 2 (Mike):  
-I just thought I was praying on a prayer line for a certain ministry one time, and this is an exorcism on an animal.
+I just thought - I was praying on a prayer line for a certain ministry one time, and this is an exorcism on an animal. And -
 
 [00:27:05] Art Bell:  
 Ah, no, no, no! Don't play it for me.
@@ -302,16 +302,16 @@ And that accounts for why you're now on an international show telling us the sto
 Well, this was done about maybe about 30 years ago, but time really is nothing to God, you know.
 
 [00:39:53] Art Bell:  
-So I've heard.
+So I've heard. Yes.
 
 [00:39:54] Caller 7:  
-Yeah.
+But I believe it's -
 
 [00:39:57] Art Bell:  
 So it could be any time.
 
 [00:39:58] Caller 7:  
-You're going in the Middle East, and there things going on. It's got to be soon.
+It's soon, the way things are going in the Middle East and everything's going on. It's got to be soon.
 
 [00:40:03] Art Bell:  
 It could be soon, sir. There's no question about it. It is said no man shall know the time. So I'm surprised he indicated to you that the time was nigh. At any rate, we're going to take a break. When we come back, Freddy Silva is going to be here. Now, Freddy Silva abandoned a rather lucrative career to begin a study of crop circles, one of the greatest mysteries of our time. He's quite knowledgeable in the field, and anybody who gives up a lot of money to study something like crop circles deserves a listening. He's coming up next. This is Coast to Coast AM.
@@ -769,10 +769,10 @@ Okay. What I wanted to bring up was pertaining to the Barbury Castle drawing in 
 All right. Well, I'll tell you what. But tell you what, ma'am. Let's just go ahead and ask Freddy if Freddy, in all of your research, is there anything at all to indicate what this lady seemed to be suggesting that there is some demonic influence here?
 
 [02:07:27] Freddy Silva:  
-It's an interesting proposition. Well, first of all, I need - I should clarify that 666. Actually, it's actually the number of the sun. It has nothing to do with the devil. I mean, the devil is a an invention of the human mind. It's just basically the unbalanced dark side of life. And 666 really has to do with the angles of the hexagon, which traditionally has been the sacred geometrical shape, which has been associated with the solar principle. So it's a series of numbers which has neither you know good or bad attached to it. It's just an energy principle. The other thing I'd say in defence of the Barbury Castle tetrahedron and also every crop circle that I've seen so far in my experience is that people who or beings or entities or energy that's inherently dark usually does not create beauty, and all of these things are beautiful. They are incredible, beautiful works of art. So I probably would err on the side of this being a good thing. It's a positive thing. It certainly has nothing to do with dark forces or anything. So
+It's an interesting proposition. Well, first of all, I need - I should clarify that 666. Actually, it's actually the number of the sun. It has nothing to do with the devil. I mean, the devil is a an invention of the human mind. It's just basically the unbalanced dark side of life. And 666 really has to do with the angles of the hexagon, which traditionally has been the sacred geometrical shape, which has been associated with the solar principle. So it's a series of numbers which has neither you know good or bad attached to it. It's just an energy principle. The other thing I'd say in defence of the Barbury Castle tetrahedron and also every crop circle that I've seen so far in my experience is that people who or beings or entities or energy that's inherently dark usually does not create beauty, and all of these things are beautiful. They are incredible, beautiful works of art. So I probably would err on the side of this being a good thing. It's a positive thing. It certainly has nothing to do with dark forces or anything. So -
 
 [02:08:35] Art Bell:  
-I don't know. There's nothing to say, Freddy, that something on the dark side or evil could not be disguised as something beautiful. There are many people who believe that could be so, and certainly I believe 666 is pretty well known as the number of the beast. Is it not?
+I don't know. I mean, there's nothing to say, Freddy, that something on the dark side or evil could not be disguised as something beautiful. There are many people who believe that could be so, and certainly I believe 666 is pretty well known as the number of the beast. Is it not?
 
 [02:08:50] Freddy Silva:  
 Absolutely, but it's the interpretation that was attached to the number of the beast. I mean, there's been many interpretations of the Bible, and it's becoming quite obvious that there were many translation errors and also ideological interpretations that were built into the modern translations of the Bible, as far as I'm aware. And these were the interpretations of the day, which is mostly the interpretations of people who were living in the Dark Ages, which were very, very dark times in Europe. So, of course, the whole concept of the devil and the dark side of nature was very much predominant in people's minds at the time when they were translating this. So, you got to take that into consideration. But people who are working on the sort of more original interpretation of the Bible, from what I understand, seem to suggest that a lot of these principles that were turned into the sign of the devil actually were constructs of the Roman Catholic Church, which were using the powers of evil, of dark, of fear, to try and keep whole populations under control by using fear as a motive. So you've got to keep that into perspective, I believe.

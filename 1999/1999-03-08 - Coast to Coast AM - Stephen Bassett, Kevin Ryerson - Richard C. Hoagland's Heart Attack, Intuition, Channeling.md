@@ -55,13 +55,13 @@ Whether our Constitution and Bill of Rights really means what's written there or
 It is the pop. It is the citizens of these countries, many of which are completely out of the loop, who have no knowledge of this, who are going to be blindsided by this transition. That whether we like it or not, the people that have spent years at this are in a sense a position of responsibility and are representing these people's interests, since nobody else will. And it is about them that this is what this is about. And this endless battle and catfighting and nonsense that goes on amongst the ufologists and their close-in followers is becoming incestuous and debilitating, and completely forgets that we have a certain responsibility, whether we like it or not, to represent the larger interests of the greater citizenry, and those people are completely out of the loop. And this movement has been a citizen movement from the beginning. It has involved a lot of different kinds of people, some with degrees and some without. And as far as I can tell, and I've studied it pretty well, there are no perfect people in this field. And if I find one, I'll be the first to call you up and tell you who it is. And there is just no justification for this endless attack, to the extent, of course, that if it is orchestrated as a strategic plan in some degree by members of the government, well, then you could just call it a good ploy in the game.
 
 [00:20:52] Art Bell:  
-Well, that is what I believe. In other words, wherever it comes from, Stephen, I see an absolute agenda here, and what I see is, in other words, look. In our field, we have a lot of people out on a limb with MacLaine, like Richard.
+Well, that is what I believe. In other words, wherever it comes from, Stephen, I see an absolute agenda here, and what I see is, in other words, look. In our field, we have a lot of people out on a limb with MacLaine, like Richard. Richard's always out on a limb,
 
-[00:21:07] Stephen Bassett:  
+[00:21:09] Stephen Bassett:  
 Mm-hmm.
 
-[00:21:07] Art Bell:  
-Richard's always out on a limb, and that's fine. And I can extraordinary claims require extraordinary proof, or at least extraordinary debate. And when people come along and debate Richard on his scientific beliefs or findings, then I have no problem with it at all. But that is not what's been going on, Stephen. What's been going on are lies, intentional deceit, and straight out character assassination. That's what's been going on, and that's not debating the facts. That's not forwarding the field at all.
+[00:21:09] Art Bell:  
+and that's fine. And I can- Extraordinary claims require extraordinary proof, or at least extraordinary debate. And when people come along and debate Richard on his scientific beliefs or findings, then I have no problem with it at all. But that is not what's been going on, Stephen. What's been going on are lies, intentional deceit, and straight out character assassination. That's what's been going on, and that's not debating the facts. That's not forwarding the field at all.
 
 [00:21:44] Stephen Bassett:  
 Let me make another point, and that is that I have sort of an unusual position. I'm not a ufologist. I'm not a researcher. Rather, I don't have a body of research that I pursue and I have to defend against all attackers. I'm in the politics. I'm in a representative activist type position, and I've tried to work with everybody that I could, and I have talked with a lot of people in this field, a lot of people that are considered highly controversial, as well as some of the more established hirsute types. And one of the most interesting things that I have learned in the three years after talking with a lot of these people and getting to know them at a reasonable level and understand some of their background is that the level of misunderstanding that exists in this field between members of the field. In other words, this person thinks that of somebody else thinks that happened. They did this. They did that. They said this. This is unbelievable. In other words, 90% of most of the acrimony that goes on and most of the attacks occurs on the basis of sheer misunderstanding, and maybe 10% of it is actually grounded in some sort of fundamental fact that could be established and to create a basis for a beef. The rest is nothing more than misunderstanding. It's like a giant rumor machine and people acting on it without circumspection, and it's extremely troubling to me because the fact is that when you add all of that acrimony and attacks and personal stuff on top of the pressure that this field generates, and let me tell you, it generates a lot of pressure.
@@ -905,7 +905,19 @@ Oh, I think that the I think the idea of sacred mathematics is fascinating. Like
 That's right.
 
 [01:49:23] Kevin Ryerson:  
-Even what we consider to be standards in physics itself that we base our sciences on has some flexibility, but one thing we do know is that in relationship, for instance, to say some of the sacred math proposed by the pyramid is that just the division of its of the height to the measurements of the base does begin to derive some of the numbers that he was mentioned contained in Genesis. So it's rather intriguing.
+Even what we consider to be standards in physics itself that we base our sciences on has some flexibility, but one thing we do know is that in relationship, for instance, to say some of the sacred math proposed by the pyramid is that just the division of its of the height to the measurements of the base
+
+[01:49:45] Art Bell:  
+Absolutely.
+
+[01:49:45] Kevin Ryerson:  
+Does begin to derive some of the numbers that he was mentioned contained in Genesis. So
+
+[01:49:49] Art Bell:  
+Mm-hmm.
+
+[01:49:49] Kevin Ryerson:  
+It's rather intriguing.
 
 [01:49:51] Art Bell:  
 All right, Wildcard Line, you're on the air with Kevin Ryerson. Hi.
@@ -1292,10 +1304,28 @@ Or as pristine a state as I possibly can.
 Mm-hmm.
 
 [02:14:40] Caller 11:  
-But I believe there's a lot. I guess I would call it on the left wing of this type of thing, on the opposite side of the right wing religious groups who are saying that you know trying to pull down the ecological movement. Is that I think it may be a little on the arrogant side to presume that we can really affect the Earth in any really in any real significant.
+But I believe there's a lot. I guess I would call it on the left wing of this type of thing, on the opposite side of the right wing religious groups who are saying that you know trying to pull down the ecological movement. Is that I think it may be a little on the arrogant side to presume that we can really affect the Earth in any re-
 
-[02:15:06] Art Bell:  
-All right, all right, caller. Caller, caller, caller. Hold on. Your point is well taken. There is extremism on both sides. However, I think you are correct that it is arrogant of us to presume that we could destroy the world. We will not destroy the world. It was here long before we began to walk upon it. It will be here. Wait. It will be here long after we no longer walk upon it. What we can do, what humanity can do, is to ruin our chances to continue to walk on the Earth. After we're gone, it will continue to go around.
+[02:15:05] Art Bell:  
+All right.
+
+[02:15:05] Caller 11:  
+In really, in any real significant fashion.
+
+[02:15:07] Art Bell:  
+All right, all right, caller, now-
+
+[02:15:07] Caller 11:  
+I mean, I really do. I really do.
+
+[02:15:08] Art Bell:  
+Caller, caller, caller. Hold on.
+
+[02:15:10] Caller 11:  
+Yes.
+
+[02:15:10] Art Bell:  
+Your point is well taken. There is extremism on both sides. However, I think you are correct that it is arrogant of us to presume that we could destroy the world. We will not destroy the world. It was here long before we began to walk upon it. It will be here. Wait. It will be here long after we no longer walk upon it. What we can do, what humanity can do, is to ruin our chances to continue to walk on the Earth. After we're gone, it will continue to go around.
 
 [02:15:41] Caller 11:  
 Right. So basically, we're not the. I guess it's a terminology thing that kind of grates me a little bit because it plays on the fears that really.

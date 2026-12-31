@@ -104,6 +104,9 @@ And there is, of course, a provision in the constitution of the state of Texas t
 [00:26:42] Caller 2:  
 Right. Right. Which happened about 160 years ago.
 
+[00:26:45] Art Bell:  
+Mm-hmm.
+
 [00:26:45] Caller 2:  
 Right. Okay. I'm just curious if you had anything more on it.
 
@@ -561,16 +564,16 @@ Not income tax.
 Remarkable. How do you avoid that?
 
 [00:50:15] Caller 7 (Chris):  
-I simply don't pay. It's entirely voluntary, and there's.
+I simply don't pay. It's entirely voluntary, and there's-
 
 [00:50:19] Art Bell:  
-Wait a minute!
+Well, no, no, no, wait a minute. Do you-
 
 [00:50:20] Caller 7 (Chris):  
-I can give you lots.
+I can give you lots-
 
 [00:50:21] Art Bell:  
-Slow down, sir.
+Oh, slow down, sir.
 
 Do you work for yourself?
 
@@ -1698,22 +1701,28 @@ Here's my take on it, anyway. This is this has been going on for years and years
 Understood.
 
 [01:52:25] Caller 20 (Murph):  
-And half the town, the the is related to these guys in the small town. The law enforcement is related to some of these guys, and we're very patient people out here. You know what I mean? It was like, well, let's just sit back and wait and see what happens here. And some of the militia wannabe types in the state, the militant types, said, "Well, here, here, guys, here's what you do. You know, set up a phony account, get on this," and they said, you know, at least you could live on your land, and you know, so you're trying to go into the big city and get a job?
+And half the town, the the is related to these guys in the small town. The law enforcement is related to some of these guys, and we're very patient people out here. You know what I mean? It was like, well, let's just sit back and wait and see what happens here. And some of the militia wannabe types in the state, the militant types, said, "Well, here, here, guys, here's what you do. You know, set up a phony account, get on this," and they said, you know, at least you could live on your land, and you know,
+
+[01:53:02] Art Bell:  
+You're- so you're trying to-
+
+[01:53:02] Caller 20 (Murph):  
+Not have to go into the big city and get a job working at a 7-Eleven or whatever.
 
 [01:53:04] Art Bell:  
-Yeah, hold on, sir, hold on, hold, hold, hold. You're trying to tell us the militia instructed the free?
+Yeah, hold on, sir. Hold it, hold, hold, hold, hold. You're trying to tell us the militia instructed the Freemen?
 
 [01:53:09] Caller 20 (Murph):  
 No, no, no, no, no.
 
 [01:53:11] Art Bell:  
-That's what you said.
+That's what you just said.
 
 [01:53:11] Caller 20 (Murph):  
-Militia type, the militia wannabe.
+Militia type, the militia wannabe types.
 
 [01:53:13] Art Bell:  
-All right. want to be clear about that.
+All right. I want to be clear about that.
 
 [01:53:16] Caller 20 (Murph):  
 Yeah, exactly. No, and never, never, ever dreaming that this thing would get this out of hand, this out of control, this much coverage, this much attention. These are generally.
@@ -2593,8 +2602,8 @@ Well, I'd love them to say there is no income tax.
 [02:22:38] Caller 24 (Bob):  
 Well, that's what they're saying.
 
-[02:22:40] Caller 25 (Jim):  
-Pardon?
+[02:22:39] Caller 25 (Jim):  
+'Course I'd be out of a job. Pardon?
 
 [02:22:41] Caller 24 (Bob):  
 That's what they're saying. See, there's a huge. The Supreme Court's saying there's no income tax. Let me finish.
@@ -2657,7 +2666,13 @@ Wow.
 Anyway, go go ahead, Bob. Lay some on him here. I'm sorry, Jim.
 
 [02:25:39] Caller 25 (Jim):  
-Well, I don't know. I've been really concerned about radio these days, and I mean, I'm get getting the mood of the country through the radio. Whether that's whether it in fact applies or not, I don't know. But I've been getting worried. I hear a lot of people on the radio these days are talking about if we don't do this, we're going to start shooting. And you know, I'll pick up a gun if I have to, but I want to live my life in peace with my wife and kids. I don't want to have to go out front, you know, and you know, beat back whatever. And I somewhat rely on the police for that, and government in general. And if I happen to fall, I hope hope someone will be there to catch me. or and I will catch others, and I hope someone will catch me and mine and you and everybody else out there. I don't. I'm not afraid of people, and I'm starting to get the feeling out there and from the radio that everybody's afraid of everybody. Yeah.
+Well, I don't know. I've been really concerned about radio these days, and I mean, I'm get getting the mood of the country through the radio. Whether that's whether it in fact applies or not, I don't know. But I've been getting worried. I hear a lot of people on the radio these days are talking about if we don't do this, we're going to start shooting. And you know, I'll pick up a gun if I have to, but I want to live my life in peace with my wife and kids. I don't want to have to go out front, you know, and you know, beat back whatever. And I somewhat rely on the police for that, and government in general. And if I happen to fall, I hope hope someone will be there to catch me. or and I will catch others, and I hope someone will catch me and mine and you and everybody else out there. I don't. I'm not afraid of people, and I'm starting to get the feeling out there and from the radio that everybody's afraid of everybody.
+
+[02:26:41] Art Bell:  
+Yeah.
+
+[02:26:41] Caller 25 (Jim):  
+And-
 
 [02:26:41] Caller 24 (Bob):  
 Well, you're absolutely right. And this, like I said, this configuration didn't exist. Sorry, my other phone wouldn't is unplugged. I was using it for another.
@@ -2803,7 +2818,7 @@ That's it. You've got me.
 Art, how you doing?
 
 [02:33:16] Art Bell:  
-Why?
+Fine.
 
 [02:33:16] Caller 26:  
 Turn my stereo down, partner. Please listen to me. You don't understand. I'm from California. Those two last two that you just talked to from California.
@@ -2833,7 +2848,13 @@ Who's trying to steal? Wait a minute. Who's trying?
 Says the crooks. I call them the crooks. In this city, it's Shafter County. We've already got T-shirts printed up about them.
 
 [02:34:28] Art Bell:  
-Oh wait a minute. Wait a minute. Wait a minute. Wait a minute. Wait. Wait a minute. Slow way down. All right. Slow down.
+Oh, wait a minute.
+
+[02:34:29] Caller 26:  
+I was on federal government prop-
+
+[02:34:29] Art Bell:  
+Wait a minute. Wait a minute. Wait a minute. Wait. Wait a minute. Slow way down. All right. Slow down.
 
 [02:34:34] Caller 26:  
 Take another.

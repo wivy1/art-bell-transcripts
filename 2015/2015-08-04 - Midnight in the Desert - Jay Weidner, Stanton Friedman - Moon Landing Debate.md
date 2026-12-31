@@ -177,10 +177,16 @@ They're not.
 They are.
 
 [00:24:45] Jay Weidner:  
-If you look at every- Art, if you go to any Apollo site where they have all the photographs, go to the photographs and begin looking, and you will see a telltale break in the horizon behind the astronauts. It's in every shot. The grain on the ground changes. It's a direct straight line right behind it, and you can see the granularity of the surface of the ground changes in every shot. That is a fingerprint, telltale fingerprint of the use of front screen projection. He perfected it in the ape scenes in 2001: A Space Odyssey, which were all shot in a studio. He, everybody in Hollywood agrees. Nobody could do front screen projection like Stanley Kubrick.
+If you look at every- Art, if you go to any Apollo site where they have all the photographs, go to the photographs and begin looking, and you will see a telltale break in the horizon behind the astronauts. It's in every shot. The grain on the ground changes. It's a direct straight line right behind it, and you can see the granularity of the surface of the ground changes in every shot. That is a fingerprint, telltale fingerprint of the use of front screen projection. He perfected it in the ape scenes in 2001: A Space Odyssey, which were all shot in a studio. He, everybody in Hollywood agrees. Nobody could do front screen projection like Stanley Kubrick. And-
 
 [00:25:33] Art Bell:  
-Jay, Jay, I'm not a photographic expert, but what about what Stan? What about okay? I'll take that from you. What about what Stanton said? What if that is an indication of somebody who has enhanced or done a little something with the photographs? Doesn't mean they're totally fake. It means perhaps they've been upgraded.
+Jay, Jay, I'm not a photographic expert, but what about what Stan-
+
+[00:25:38] Jay Weidner:  
+I am.
+
+[00:25:38] Art Bell:  
+What about- Okay, I'll take that from you. What about what Stanton said? What if that is an indication of somebody who has enhanced or done a little something with the photographs? Doesn't mean they're totally fake. It means perhaps they've been upgraded.
 
 [00:25:56] Jay Weidner:  
 Okay, so the way- that's a good word. I like that.
@@ -705,7 +711,13 @@ Okay, so you're saying we weren't, we were not in that position, so we could not
 So then we didn't go to the moon?
 
 [01:14:37] Stanton Friedman:  
-That's what I'm saying, and also, if we had such craft, why wouldn't we be using it instead of some of our airplanes that are currently, you know, how expensive they are? But all right. Well, I. What I'm trying to say is, it. I don't think that if we had advanced technology, that would be useful in the building of call them bombers as a generic class of craft able to put destruction all over the place. I don't think that we would not do it. You know what bothers me is that the military budget on this planet this year is approximately $1 trillion. That's an awful lot of dough. That tells you something about the people on this planet. And I think if we had the kind of technology that would enable you to build a bunch of fancy vehicles, aircraft in particular, I think we would. And so, you know, there's a disconnect, in other words, between the idea of well, we've got all this technology, but we're not using it or we're hiding it. But I don't,
+That's what I'm saying, and also, if we had such craft, why wouldn't we be using it instead of some of our airplanes that are currently, you know, how expensive they are? But-
+
+[01:14:49] Art Bell:  
+Okay. All right. Well, I-
+
+[01:14:52] Stanton Friedman:  
+What I'm trying to say is, it- I don't think that if we had advanced technology, that would be useful in the building of call them bombers as a generic class of craft able to put destruction all over the place. I don't think that we would not do it. You know what bothers me is that the military budget on this planet this year is approximately $1 trillion. That's an awful lot of dough. That tells you something about the people on this planet. And I think if we had the kind of technology that would enable you to build a bunch of fancy vehicles, aircraft in particular, I think we would. And so, you know, there's a disconnect, in other words, between the idea of well, we've got all this technology, but we're not using it or we're hiding it. But I don't,
 
 [01:15:52] Jay Weidner:  
 I don't understand because the military for sure has advanced technologies, aircraft, and things. And the two maxims of the military to win a battle is take the high ground and keep everything secret. And so the U.S. perfecting this kind of technology would thoroughly you know satisfy those two things that you need to have to win a battle, a war.
@@ -966,7 +978,13 @@ We don't live in a perfect world, that's for sure. No, I think there are a numbe
 No, we don't.
 
 [01:41:58] Stanton Friedman:  
-So they well, even that means that it was a lie as well. I mean,
+So they-
+
+[01:41:58] Jay Weidner:  
+Don't know anything.
+
+[01:41:59] Stanton Friedman:  
+Well, even that means that it was a lie as well. I mean, they were taking credit.
 
 [01:42:02] Jay Weidner:  
 It's deeper than that, Stanton. It's deeper than that. That's why I brought up the incidences with Edgar Mitchell and Buzz Aldrin. There's some kind of psychological operation going on where these guys, there's no way in the world that I'm going to go to the moon and not remember it. Period. I don't care what you say. I'm going to remember every second. I'm going to relive those moments my entire life. And neither Buzz Aldrin or Edgar Mitchell can even say it. They can't even talk about what happened to them on the moon. They just can't say it. Neil Armstrong never did an interview. He stayed on his ranch in Ohio and never went out. Never did anything. It's over and over again. You find these odd reactions by the astronauts. And again, I don't think they're lying. I don't think it's. I think it's much more complicated than that. I think it's. I don't know. Brainwashing, if you will. Well, I was at a party with a bunch of NASA people, and this is in '94 in Cody, Wyoming. And if Richard Hoagland's listening, he knows what I'm talking about.
@@ -984,16 +1002,16 @@ That's a great line.
 You know, there is a lot of this. There is a lot of unusual behavior on the part of the astronauts, and then there's this clown running around holding Bibles up in front of them. I think he's been clocked by astronauts a few times.
 
 [01:43:40] Jay Weidner:  
-Buzz Aldrin clocked him. Yeah, he knocked his clock. Buzz did.
+Buzz Aldrin clocked him. Yeah, he knocked his clock out. Yeah.
 
-[01:43:43] Stanton Friedman:  
-Yes.
+[01:43:42] Stanton Friedman:  
+Buzz did, yes.
 
 [01:43:44] Art Bell:  
 All right, you two.
 
 [01:43:45] Jay Weidner:  
-He's got quite a temper, so you don't want to.
+Buzz got quite a temper, so you don't want to-
 
 [01:43:47] Art Bell:  
 Hold tight, you two. We'll come back and we'll start to take questions from listeners. Okay.
@@ -1089,10 +1107,16 @@ There are several different questions here. I do think we went there. I don't th
 It does.
 
 [01:51:34] Stanton Friedman:  
-You know, so there's a whole gray area here, if you'll pardon the expression. Okay. That
+You know, so there's a whole gray area here, if you'll pardon the expression.
+
+[01:51:41] Art Bell:  
+Okay.
+
+[01:51:41] Stanton Friedman:  
+That-
 
 [01:51:42] Jay Weidner:  
-Speaking of gray, Stanton, I'd like to point something out. I'm glad you brought that up. When the Chinese sent the rabbit, the Jade Rabbit, to the moon a year ago or whatever, they took pictures of the moon surface. You agree that's probably true, right? But surface of the moon is brown in those pictures, not slate gray like it is in all the Apollo photographs. And I haven't heard anybody explain why is there such a huge difference in the color of the moon between the two operations, especially when you consider that the astronauts were shooting Ektachrome, which is far superior to digital. So I don't know.
+Well, speaking of gray, Stanton, I'd like to point something out. I'm glad you brought that up. When the Chinese sent the rabbit, the Jade Rabbit, to the moon a year ago or whatever, they took pictures of the moon surface. You agree that's probably true, right? But surface of the moon is brown in those pictures, not slate gray like it is in all the Apollo photographs. And I haven't heard anybody explain why is there such a huge difference in the color of the moon between the two operations, especially when you consider that the astronauts were shooting Ektachrome, which is far superior to digital. So I don't know.
 
 [01:52:19] Stanton Friedman:  
 I'm glad to hear you say that last thing. I get people telling me we live in a digital world, and everything's more advanced than it was before, and I say, hey-
@@ -1407,10 +1431,13 @@ Boy, no kidding.
 And it sure as heck hasn't happened. And so that's what I mean by leadership guts, if you want to put it that way.
 
 [02:07:53] Art Bell:  
-All right. Well, Jacob. Oh, hold on, guys. We're in calls.
+All right. Well, Jacob-
 
-[02:07:56] Art Bell:  
-Jacob on Skype. You're on the air.
+[02:07:53] Jay Weidner:  
+Yeah, but again-
+
+[02:07:54] Art Bell:  
+Oh, hold on, guys. We're in calls. Jacob on Skype. You're on the air.
 
 [02:07:59] Caller 7 (Jacob):  
 Good evening. I had a question for Jay. If you believe that we had been to the moon, but what we were shown on video was not in fact what happened, then what would have happened with all the astronauts who actually went up there? Were they the same people, but under different circumstances, or did they just kind of disappear out of history and never get heard from again?

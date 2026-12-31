@@ -424,10 +424,10 @@ All right. Anything, John?
 Well, I've not really looked into that at all, so I really can't comment on that.
 
 [00:52:23] Art Bell:  
-All right. Then
+All right. Then try-
 
-[00:52:23] John Kierein:  
-Try. Very well. Be interesting.
+[00:52:24] John Kierein:  
+Might very well be interesting.
 
 [00:52:25] Art Bell:  
 All right. Try commenting on this. The Andromeda galaxy is blue shifted, supposedly because it is moving toward us. Now, how do you explain the blue shift?
@@ -532,7 +532,7 @@ Isn't bismuth used as a getter to gather electrons in vacuum tubes? Didn't they 
 I think that might be right, John.
 
 [01:01:14] John Kierein:  
-Possible. Maybe they were picking up some, using that to capture some of these energetic electrons that are getting heavier and heavier as they are, and tapping some of that energy that stored in them. That would be a fun thing to think about if you want to talk about speculation.
+It's possible. Maybe they were picking up some, using that to capture some of these energetic electrons that are getting heavier and heavier as they are, and tapping some of that energy that stored in them. That would be a fun thing to think about if you want to talk about speculation.
 
 [01:01:29] Art Bell:  
 Yes, indeed. All right. I appreciate the answer. Thank you. East of the Rockies, you're on the air with John Kierein.
@@ -1601,13 +1601,25 @@ Ah, well, as long as the water table holds out and we can irrigate, we'll eat A 
 Well, if it doesn't keep raining, the water table will not hold up.
 
 [02:13:05] Caller 24:  
-No, it won't. They draw water out of the Ogallala, I think that's the right way to pronounce it, Aquifer, down into the Texas Panhandle, and it's gone up a lot. I don't know the footage rate. I used to keep up with it. I don't know what it is now.
+No, it won't. They draw water out of the Ogallala-
+
+[02:13:07] Art Bell:  
+Mm-hmm.
+
+[02:13:07] Caller 24:  
+I think that's the right way to pronounce it- Aquifer, which covers back down into the Texas Panhandle, and-
+
+[02:13:16] Art Bell:  
+Well, one-
+
+[02:13:17] Caller 24:  
+It's dropped a lot. I don't know the footage rate. I used to keep up with it. I don't know what it is now.
 
 [02:13:21] Art Bell:  
-I figure I'm ahead of the game because I already live in the desert. Yeah,
+I figure I'm ahead of the game because I already live in the desert.
 
 [02:13:26] Caller 24:  
-That's true. I had a few points I wanted to bring up, just kind of one liners, I guess. On these black churches, they've also been, according to Kim Hamlin on his talk show, 25 white churches firebombed or burned also. And so I don't know necessarily that this is the work of white supremacists. If it is, I hope they catch them and nail them to the wall.
+Yeah, that's true. I had a few points I wanted to bring up, just kind of one liners, I guess. On these black churches, they've also been, according to Kim Hamlin on his talk show, 25 white churches firebombed or burned also. And so I don't know necessarily that this is the work of white supremacists. If it is, I hope they catch them and nail them to the wall.
 
 [02:13:54] Art Bell:  
 Well, you know, I was beginning to buy into that scenario myself, that Ken Hamblin was talking about.
@@ -1619,7 +1631,7 @@ Yes, sir.
 But if a roughly equal number of white churches and black churches have been burned in the South, and you consider that the black population is about between 10 and maybe 14% per capita, there's an awful lot more black churches burning than white.
 
 [02:14:20] Caller 24:  
-Oh, I agree. I think it's regardless. It's totally totally wrong. Period. But it was it's just something that has not been mentioned very much that they are also. I think a couple of days ago, what 51, 26 black and 25 white.
+Oh, I agree. I think it's- Irregardless, it's totally, totally wrong. Period. But it was it's just something that has not been mentioned very much that they are also. I think a couple of days ago, what 51, 26 black and 25 white.
 
 [02:14:39] Art Bell:  
 Yep.
@@ -2102,13 +2114,10 @@ No.
 But what happened is you may have heard the story. The you know after he said he'd buy it, the whole family came out and they were celebrating. They were having this big celebration, and Bob couldn't figure out why. And somewhere along the line, it hit him that they were celebrating his purchase.
 
 [02:31:38] Caller 31:  
-They're Having a feast.
+They're having a feast.
 
-[02:31:40] Caller 31:  
-So he couldn't.
-
-[02:31:40] Art Bell:  
-Yeah, that's right. So he couldn't very well go back on it.
+[02:31:39] Art Bell:  
+So he couldn't- Yeah, that's right. So he couldn't very well go back on it.
 
 [02:31:44] Caller 31:  
 So, do you think that the desert can become farmland then?

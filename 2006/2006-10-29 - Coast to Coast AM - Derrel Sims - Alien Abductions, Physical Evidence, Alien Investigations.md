@@ -795,13 +795,19 @@ Well, for you to even bring this up, you had to have had some sort of look at it
 Sure, that is correct. I'm interested. It's got my interest. It has certainly got my interest.
 
 [01:49:58] Art Bell:  
-It certainly got mine too, and I certainly wish you could tell me more about it.
+It certainly got mine too -
+
+[01:50:00] Derrel Sims:  
+It's got mine.
+
+[01:50:00] Art Bell:  
+And I certainly wish you could tell me more about it.
 
 [01:50:02] Derrel Sims:  
-I wish I could too. Yet you have no idea. I have no. I am not.
+I wish I could too. Yet you have no idea. I have no - I am not the -
 
 [01:50:06] Art Bell:  
-Let me give you an example of how you could tell me about this. You could say, "Look, in the southwest part of the country, or the northwest. It doesn't matter. I've got a story from somebody without giving any names that says that a craft came down, and that we actually have this physical craft at a certain location, which I could take you to and allow you to collect all the physical evidence you want, or there is a being, or there is a body, or there is a live alien, or something." In other words, you could give me a kind of a general idea of what it is you're working on without telling me any specifics.
+Look, let me give you an example of how you could tell me about this. You could say, "Look, in the southwest part of the country, or the northwest. It doesn't matter. I've got a story from somebody without giving any names that says that a craft came down, and that we actually have this physical craft at a certain location, which I could take you to and allow you to collect all the physical evidence you want, or there is a being, or there is a body, or there is a live alien, or something." In other words, you could give me a kind of a general idea of what it is you're working on without telling me any specifics.
 
 [01:50:48] Derrel Sims:  
 You should have been in the intelligence field. That's good. Answer is no, and respectfully so, because if once if you knew the story, you would get onto me for even mentioning it, especially if it were true. If it turns out to be everything the that it's supposed to be, or even if it turns out to be half what it's supposed to be, the so anyway, it's just my job to explore, and that's what I do. That's the detective part of this. I'm a licensed private investigator in the state of Texas, and this is what I also do. I mean, this is my policing background. All this is brought together in this field because I know that the events are real. We've got a sample of an alien hair that was left by a woman. You remember the Chalker case in Australia?
@@ -1307,7 +1313,13 @@ Yes.
 Yeah. And I'd be able to open my eyes and look around a little bit, and then all of a sudden these beings would be there. And the memories are sort of short, but you know, it's left me very disturbed, and having continuing problems with sleep because of it. So you know, I was wondering, is there any type of you know any kind of support groups or anything like that?
 
 [02:35:56] Derrel Sims:  
-As a matter of fact, I have one online, and if you'll email me, I'll be glad to put you online with a support group of a bunch of wonderful people. In fact, MUFON LA is a wonderful organization out there with the indomitable Jolene Rae Harrington and others out there. And the staff are fixing to put some of their people in our support group there as well. It's all online. It's available.
+As a matter of fact, I have one online.
+
+[02:35:58] Caller 19 (Larry):  
+Okay.
+
+[02:35:58] Derrel Sims:  
+And if you'll email me, I'll be glad to put you online with a support group of a bunch of wonderful people. In fact, MUFON LA is a wonderful organization out there with the indomitable Jolene Rae Harrington and others out there. And the staff are fixing to put some of their people in our support group there as well. It's all online. It's available.
 
 [02:36:17] Art Bell:  
 Well, this gentleman is in Buffalo, New York. I think he needs something a little further east.

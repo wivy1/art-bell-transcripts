@@ -296,7 +296,7 @@ Well, look. On your program, when we did the program a few weeks ago, I made a v
 All right, but I want to pin you down. It's not easy to do, Richard. The symbol of the phoenix rising from the ashes obviously implies that before the rising there will be ashes.
 
 [00:42:38] Richard C. Hoagland:  
-Calling the fearmongers.
+Call him a fearmonger.
 
 [00:42:41] Art Bell:  
 I simply am trying to understand the chain of logic here and

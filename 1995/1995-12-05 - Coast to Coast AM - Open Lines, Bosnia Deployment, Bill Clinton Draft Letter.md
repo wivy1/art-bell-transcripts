@@ -76,7 +76,7 @@ Mm-hmm.
 What we have is a treaty with member nations of the UN, Anthony. And what I have said for so long and will continue saying, again and again and again, is that Michael New has disobeyed a lawful, legal order. And the way to protest that, if you don't want any involvement in the UN, is to put pressure on our politicians to withdraw either from the UN or from the treaties that we have signed, not to join the military, hold your hand up, and swear to obey lawful, lawfully given orders, and then not do so. No, no, no, no.
 
 [00:29:26] Caller 1 (Anthony):  
-Maybe you have that right, but I'm going to let you go, and I just want to say hi to Karamaya.
+Maybe you have that right, but I'm going to let you go, and I just want to say hi to Jeremiah.
 
 [00:29:31] Art Bell:  
 All right, thank you very much for the call. So there we are with that one again, Michael New. Look, policy is made out here in the private sector. Policy is made by politicians, and by you who vote for those politicians. If the U.S. makes a treaty with nations and says we will do the following, then our armed forces are obligated to do the following: You do not join the service, and then refuse a lawful order. If you want, if you object to something, you get out into the private sector. You run for office. You pressure your guy to vote to get us out of these treaties. You do it the lawful way. If you disobey a direct order, you get something called a court martial, and he deserves it. East of the Rockies, you're on the air.
@@ -401,10 +401,16 @@ Yes. Yes.
 Yeah, like they say, Christ may have been a walk-in. I'm not sure. I don't know.
 
 [00:38:18] Art Bell:  
-Well, it to me, you must. I mean, this child truly was dead. It was, you know, purple. You turn color. You get cold. The heart stops. The brainwave stops. D E A D, dead. Three and a quarter hours in its mother's arms, and after three and a quarter hours, it takes a breath, begins gasping. That's not just an oddity. That's not just, you know, a quirk. That's that's like
+Well, it to me, you must. I mean, this child truly was dead. It was, you know, purple. You turn color. You get cold. The heart stops. The brainwave stops. D E A D, dead. Three and a quarter hours in its mother's arms, and after three and a quarter hours, it takes a breath, begins gasping. That's not just an oddity. That's not just, you know,
+
+[00:38:46] Caller 5:  
+I agree.
+
+[00:38:46] Art Bell:  
+A quirk. That's- that's-
 
 [00:38:52] Caller 5:  
-Makes you speechless.
+Like you s- makes you speechless.
 
 [00:38:53] Art Bell:  
 Yeah, I don't know what that is. That's a miracle. That's reanimation. That's-
@@ -1810,7 +1816,13 @@ Well, I don't know. I would say call KFH.
 Okay.
 
 [01:52:14] Art Bell:  
-And you know, now if you know when radio stations begin their morning show at like 5 o'clock, then there's not a lot you can do about it because that's when they start their morning show, and that's reasonable. But if they've got another program on in there, you might ask them to carry one more hour, and you know, if enough people ask, maybe they will do it.
+And you know, now if you know when radio stations begin their morning show at like 5 o'clock, then there's not a lot you can do about it because that's when they start their morning show.
+
+[01:52:25] Caller 24:  
+Right.
+
+[01:52:25] Art Bell:  
+And that's reasonable. But if they've got another program on in there, you might ask them to carry one more hour, and you know, if enough people ask, maybe they will do it.
 
 [01:52:33] Caller 24:  
 I'll do that. I have several things I want to get in here, so I'll go quick.
@@ -2353,7 +2365,13 @@ Well, I would say it's not viable.
 Considering our present moral code, all of the moral handwringing and hypocrisy, I take it you're referring to that.
 
 [02:12:38] Art Bell:  
-No, I'm referring to it's not the government's job to be into death any more than it is into a lot of the rest of our personal lives. People want to do themselves in. There's a multitude ways to do that. You don't need the government help.
+No, I'm referring to it's not the government's job to be into death any more than it is into a lot of the rest of our personal lives.
+
+[02:12:47] Caller 29 (Carl):  
+Oh, yeah.
+
+[02:12:47] Art Bell:  
+People want to do themselves in. There's a multitude ways to do that. You don't need the government help.
 
 [02:12:51] Caller 29 (Carl):  
 Mm-hmm. Mm-hmm. Well, since the government is, uh, into-

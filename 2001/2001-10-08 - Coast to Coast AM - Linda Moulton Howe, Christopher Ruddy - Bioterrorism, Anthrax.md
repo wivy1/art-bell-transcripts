@@ -284,7 +284,13 @@ Well, this is what they're reporting.
 Why would they be sending that to- Do you know to whom it was addressed, or-
 
 [00:46:44] Christopher Ruddy:  
-They haven't revealed that information. But what's interesting, Art, is that of course, you know, this is the Enquirer; they deal in celebrities. So I guess if they wanted people in the building to pay attention to something, they would suggest that, or it would be linked to something involving a celebrity. Now we don't know exactly what was in the letter that made people interested in it, and the reason it was passed around. Now there must have been something in there that that caused people some interest in the office that they would pass it around.
+They haven't revealed that information. But what's interesting, Art, is that of course, you know, this is the Enquirer; they deal in celebrities. So I guess if they wanted people in the building to pay attention to something, they would suggest that, or it would be linked to something involving a celebrity. Now we don't know exactly what was in the letter that made people interested in it, and the reason it was passed around. Now there must have been something in there that that caused people some interest in the office
+
+[00:47:16] Art Bell:  
+Yeah.
+
+[00:47:16] Christopher Ruddy:  
+that they would pass it around.
 
 [00:47:17] Art Bell:  
 Indeed.
@@ -1169,7 +1175,13 @@ Well, yeah, it is, but unfortunately, we're at a point where the inertia of the 
 All right, all right, all right. I think that we are rethinking everything right now, and I think that we're rethinking. For example, as Chris and I were discussing, our policy always was to keep Saddam Hussein down, but not out, and we had certain political reasons for doing that. We had certain real world reasons for doing that. We thought, however, with what's going on now, I'm sure that policy is being revisited. And as was as the UN was warned earlier, there will be other countries that will be attacked. In all likelihood, there will be other countries, and no doubt that will include Iraq. And if you think for one second that we would go and not finish the job this time, then either we're crazy if that's the tack we took, or and I don't think we are. So I think we would go and finish the job. I'm sure all of that is being reconsidered now in Washington. On the international line, you're on the air. Hello.
 
 [02:07:01] Caller 8 (David):  
-Hello, Art. Hi, David in Copenhagen, Denmark.
+Hello, Art.
+
+[02:07:02] Art Bell:  
+Hi.
+
+[02:07:02] Caller 8 (David):  
+David in Copenhagen, Denmark.
 
 [02:07:04] Art Bell:  
 Hi, David. How are you? And how's Copenhagen?

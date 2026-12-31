@@ -922,7 +922,13 @@ You're cooked.
 You're cooked is quite literally true. So, what do you say to people in these harsh climates, one way or the other, about how to stay alive should the power go out? Certainly a possibility.
 
 [01:00:11] Philip Hoag:  
-Well, you know, I've got a whole chapter in my book on heating, and this is a real important subject. After we get through water and food, we move to heat. Obviously, if you've got electrically powered heating, you're in trouble. You can't depend on it, and that even includes natural gas furnaces because they require electricity to work. And a lot of people don't realize this.
+Well, you know, I've got a whole chapter in my book on heating, and this is a real important subject. After we get through water and food, we move to heat. Obviously, if you've got electrically powered heating, you're in trouble. You can't depend on it, and that even includes natural gas furnaces because they require electricity to work. And a lot of people don't
+
+[01:00:42] Art Bell:  
+That's right.
+
+[01:00:42] Philip Hoag:  
+Realize this.
 
 [01:00:43] Art Bell:  
 That's correct.
@@ -991,13 +997,13 @@ All right.
 And you can get it quicker from us because we mail everything priority mail.
 
 [01:03:59] Art Bell:  
-I heard an echo in the background. Say,
+I heard an echo in the background saying,
 
 [01:04:01] Philip Hoag:  
 That's my wife.
 
-[01:04:03] Art Bell:  
-Quicker from us. All right. No Such Thing as Doomsday with a lot of practical info in it. And the number is?
+[01:04:02] Art Bell:  
+Quicker. Quicker from us. All right. No Such Thing as Doomsday with a lot of practical info in it. And the number is?
 
 [01:04:10] Philip Hoag:  
 1-800-327-7656.
@@ -1480,13 +1486,25 @@ And if you want an autographed copy, you dial 1-800-327-7656, and that number is
 Yes, Art, thank you. Philip, my question was, as far as your family and how you're preparing them, what, and you probably alluded to this in your book, and I'm gonna try to get it. But, as far as protocol, you know, our lifestyles are pretty lavish. In, you know, as far as you know, other countries and everything is what we're used to having. Have you prepared your family in any way? And, you know, is there? What have you set up? You know, or what have you told them? As far as you know, if things were to get a, you know, a little bit sketchy.
 
 [01:22:21] Philip Hoag:  
-Well, number one, I intentionally positioned myself out in a rural area, and you know, I don't want to discourage people in the cities, and we can talk about that another time or later. You know what can people do in the cities? But obviously, if you're standing on the railroad track and you see a train coming, what's the best thing to do? Get off the track, get out of the way, and there's a lot more odds against you in a metropolitan area. I live in the country. I've got you know elk herds back up in the hills behind me. I've got deer all around me. I can grow a garden here. I have dairy goats. You know, I've got a couple of horses, and so and I'm kind of integrated with the local community. I'm part of emergency services here, and that's an ideal situation. Not everybody can do it, but you know my suggestion to people is number one: you need to, as much as possible, put yourself in a position of self-sufficiency and self-reliance. Self-reliance could be as simple as having a water filtration device and a long-term food storage program stored underneath your double bed in your apartment. But you know, this goes by degrees. I've got a portable diesel generator out here. I've got inverters. I've got deep-cycle batteries for my house. You know, I've got kerosene and kerosene lamps. I've been heating my house with a wood stove.
+Well, number one, I intentionally positioned myself out in a rural area, and you know, I don't want to discourage people in the cities, and we can talk about that another time or later. You know what can people do in the cities? But obviously, if you're standing on the railroad track and you see a train coming, what's the best thing to do? Get off the track, get out of the way, and there's a lot more odds against you in a metropolitan area. I live in the country. I've got you know elk herds back up in the hills behind me. I've got deer all around me. I can grow a garden here. I have dairy goats. You know, I've got a couple of horses, and so and I'm kind of integrated with the local community. I'm part of emergency services here, and that's an ideal situation. Not everybody can do it, but you know my suggestion to people is number one: you need to, as much as possible, put yourself in a position of self-sufficiency and self-reliance. Self-reliance could be as simple as having a water filtration device and a long-term food storage program stored underneath your double bed in your apartment. But you know, this goes by degrees. I've got a portable diesel generator out here. I've got inverters. I've got deep-cycle batteries for my house. You know, I've got kerosene and kerosene lamps. I've been heating my house with a wood stove for-
 
 [01:23:49] Art Bell:  
 And what is your address?
 
 [01:23:53] Philip Hoag:  
-Boondock. Take a turn at the Yellowstone River. No.
+Boondock.
+
+[01:23:54] Caller 3 (Alan):  
+Yeah.
+
+[01:23:54] Philip Hoag:  
+Take a turn at
+
+[01:23:55] Caller 3 (Alan):  
+Philip.
+
+[01:23:55] Philip Hoag:  
+The Yellowstone River. No.
 
 [01:23:56] Caller 3 (Alan):  
 Philip, a little more to my point was: have you told your children? You know, you are not going to have TV. Maybe you are not going to have some of these things, and you know, maybe need to start thinking about, you know, that maybe our existence, maybe for a short time, like Art says, or who knows.

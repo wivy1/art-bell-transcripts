@@ -1540,7 +1540,7 @@ My brother, who is her certify or excuse me, her power of attorney.
 Yes.
 
 [01:45:39] Caller 11 (Richard):  
-Finds out does Leroy's course and serves the notice and lien, and Shepard does all the steps, and winds up by getting a warrant check for $72,777, which he sends off to them. When the manure hit the air conditioner at the beginning of this week, we're thinking, "oh, are they going to come for us?" What came instead was a letter from the IRS to my mother today saying, "We are crediting your overpayment, the extra $10 beyond what you owed us, to some other account." We know nothing because this is the first they've ever said it about anything. She's already stopped filing, and it's gone. These things work.
+Finds out does Leroy's course and serves the notice and lien, et cetera, does all the steps, and winds up by getting a warrant check for $72,777, which he sends off to them. When the manure hit the air conditioner at the beginning of this week, we're thinking, "oh, are they going to come for us?" What came instead was a letter from the IRS to my mother today saying, "We are crediting your overpayment, the extra $10 beyond what you owed us, to some other account." We know nothing because this is the first they've ever said it about anything. She's already stopped filing, and it's gone. These things work.
 
 [01:46:27] Art Bell:  
 Oh well, look, there may be a lot of legal maneuvering that does work. I'm not suggesting it doesn't.

@@ -1562,7 +1562,7 @@ And Amazon.
 Oh, Amazon. Okay.
 
 [01:53:24] Charles Proser:  
-Library video, and soon it'll be on VOD, but not right now.
+And library video, and soon it'll be on VOD, but not right now.
 
 [01:53:30] Art Bell:  
 How's it been received so far?
@@ -1610,7 +1610,7 @@ Hi there.
 Hi there.
 
 [01:54:50] Caller 8:  
-Firstly, I'd like to say that I've been listening to your show since I was about a junior in high school, and that's about 11 years. And now that you're only on twice a month, I appreciate you more than ever.
+Firstly, Art, I'd like to say that I've been listening to your show since I was about a junior in high school, and that's about 11 years. And now that you're only on twice a month, I appreciate you more than ever.
 
 [01:55:02] Art Bell:  
 Oh, bless your heart. Thank you.
@@ -1923,6 +1923,9 @@ Good morning, Chip. Good morning, Art.
 
 [02:17:16] Art Bell:  
 Hi.
+
+[02:17:16] Charles Proser:  
+Morning.
 
 [02:17:17] Caller 13 (Paul):  
 Paul calling from Canada, long-time listener, first-time caller.

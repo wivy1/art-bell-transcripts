@@ -1197,7 +1197,7 @@ They turned my bike into guns.
 All right. Well, different than plowshares, I guess. Paul, you're not the guy who's got the picture of himself back in the Civil War, are you? Or are you?
 
 [01:11:47] Caller 9 (Paul):  
-Art. I couldn't tell you about.
+Art, I couldn't tell you. About Civil War? No.
 
 [01:11:49] Art Bell:  
 There is. Well, I'm telling you, there is a guy who claims he's a time traveler, and he

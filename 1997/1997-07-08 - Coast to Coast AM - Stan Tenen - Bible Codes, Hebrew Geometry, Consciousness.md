@@ -440,7 +440,13 @@ Okay, well that's a careless person in any context. That's not just here. But if
 Yes, you can.
 
 [00:56:40] Stan Tenen:  
-And in fact, we are suffering. One of the reasons we haven't done the animation so far is because we haven't gotten any funding. And one of the reasons our funding dried up was because a plagiarist took this work and made believe he was us, and still doing it. So you know, you can't win with that. You have to you just have to go forward.
+And in fact, we are suffering. One of the reasons we haven't done the animation so far is because we haven't gotten any funding. And one of the reasons our funding dried up was because a plagiarist took this work and made believe he was us, and he's still doing it.
+
+[00:56:53] Art Bell:  
+I can- I can-
+
+[00:56:54] Stan Tenen:  
+So you know, you can't win with that. You have to you just have to go forward.
 
 [00:56:58] Art Bell:  
 I can imagine though that with computer 3D graphics, you could take the letters, you could form the shapes, show how they are formed.

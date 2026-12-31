@@ -1139,12 +1139,12 @@ Oh, of course it is.
 Because I've run across people that they think you're-I don't know if you have any ability, you're some evil, weird person.
 
 [01:32:46] Sylvia Browne:  
-Well,
+Well, you see, not to get-
 
 [01:32:47] Art Bell:  
-How about a witch?
+How about a witch? Uh-huh.
 
-[01:32:47] Caller 5 (Jenny):  
+[01:32:48] Caller 5 (Jenny):  
 Well, yeah, that too.
 
 [01:32:48] Sylvia Browne:  
@@ -1315,7 +1315,7 @@ But there are people who have been very adept at astral projection that have act
 [01:40:25] Art Bell:  
 Right.
 
-[01:40:28] Caller 6 (Dwayne):  
+[01:40:26] Caller 6 (Dwayne):  
 Right.
 
 [01:40:28] Sylvia Browne:  

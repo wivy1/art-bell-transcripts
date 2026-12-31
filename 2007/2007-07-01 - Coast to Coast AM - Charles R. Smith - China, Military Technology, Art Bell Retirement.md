@@ -374,7 +374,7 @@ Okay, a common vehicle can go 80 miles on a gallon of straight gasoline. A commo
 Do you have a car that does this?
 
 [00:39:24] Caller 10:  
-It's this this these are documented. They've.
+It's this this these are documented. They've been test-
 
 [00:39:27] Art Bell:  
 Do you have a car that does this?
@@ -1001,7 +1001,13 @@ So one of the reasons why we can tell when they're really deadly serious is when
 I'm not sure there was a day certainly when we would have sent carrier battle groups to the rescue of Taiwan. I'm not sure that day remains. I'm not sure that we would go to the mat for Taiwan.
 
 [01:35:40] Charles R. Smith:  
-Well, we're also looking at other aspects of this. The low-level war is going to continue. You're going to see another just a little notch up in the maneuver of its sophisticated weapons being distributed sometimes to third parties to terrorists and government
+Well, we're also looking at other aspects of this. The low-level war is going to continue. You're going to see another just a little notch up in the maneuver of its sophisticated weapons being distributed sometimes to third parties,
+
+[01:35:58] Art Bell:  
+Mm-hmm.
+
+[01:35:58] Charles R. Smith:  
+To terrorists and government-
 
 [01:36:01] Art Bell:  
 That I can clearly see, Charles. That I can clearly see happening.

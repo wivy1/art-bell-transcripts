@@ -246,13 +246,13 @@ Actually, ringing their country, they've got 10,000 to 12,000.
 Holy smokes!
 
 [00:19:52] Jeffrey Nyquist:  
-Yeah, and you know how they got away with it? This is the fascinating part. They built these things to- and pawned them off as surface-to-air missiles.
+Yeah, and you know how they got away with it? This is the fascinating part. They built these things to- and pawned them off as surface-to-air missiles. To shoot-
 
 [00:20:02] Art Bell:  
-Oh well, they are that. Yeah, they are that.
+Oh, well, they are that.
 
-[00:20:03] Jeffrey Nyquist:  
-And of course there was actually a debate within the CIA as to whether these were ABMs or really SAMs, and of course, being wishful thinkers, the party of the wishful thinkers won because the powers that be in the White House did not want a big flap over ABM.
+[00:20:04] Jeffrey Nyquist:  
+Yeah, they are that. And of course there was actually a debate within the CIA as to whether these were ABMs or really SAMs, and of course, being wishful thinkers, the party of the wishful thinkers won because the powers that be in the White House did not want a big flap over ABM.
 
 [00:20:22] Art Bell:  
 I hear you. So, in other words, you're telling me they have a full anti-ballistic missile system in place around their whole country, essentially Star Wars.
@@ -1149,7 +1149,7 @@ I'm actually on the West Coast. The actual location I'd like to kind of keep to 
 That's fine. Get good and close to your phone. You're a little hard to hear.
 
 [01:22:18] Caller 7:  
-I'm terribly sorry. A couple of things I'd like to point out. Number one, we already do have actual ground troops in the area. Those gentlemen that are risking their lives to paint these targets were so lovingly seen splashed all across-
+I'm terribly sorry. A couple of things I'd like to point out. Number one, we already do have actual ground troops in the area. Those gentlemen that are risking their lives to paint these targets we're so lovingly seeing splashed all across CNN.
 
 [01:22:30] Art Bell:  
 Absolutely.
@@ -1429,7 +1429,7 @@ They're talking about sending 300 more airplanes over there right now. Do they h
 Well, the question is, do they have enough cruise missiles to back them up?
 
 [01:43:03] Art Bell:  
-All right, that way.
+To ba- All right, that way.
 
 [01:43:05] Jeffrey Nyquist:  
 Yeah, I, you know, certainly they do if they want to expend a good portion of the rest of the missiles. The problem is that once the navy, what do we say? Once the navy goes down to 1,500 or 1,000 cruise missiles, what's the vulnerability of the navy?
@@ -1444,7 +1444,13 @@ Yes, Mr. Nyquist. I want to say thanks to Art Bell for letting me talk. But who 
 Sir, yeah, there is a vulnerability to- in North America. You know, I talked to Colonel Lunev about this, and his expertise was Russian plans. The Russians, they have amphibious and airlift capacity. The Chinese as well, and what fascinates them about World War II is Hitler's invasion of Norway, in which Hitler put troops in merchant ships and sent troops into Norway disguised as civilians, and perpetrated this kind of stealth invasion when Norway was still a neutral country.
 
 [01:44:20] Caller 13:  
-And, sir, is this possible with what China's trying to do with the Long Beach and in Gulf for, you know, the overseas shipping company COSCO?
+Mm.
+
+[01:44:21] Jeffrey Nyquist:  
+And-
+
+[01:44:22] Caller 13:  
+Sir, is this possible with what China's trying to do with the Long Beach and in Gulf for, you know, the overseas shipping company COSCO?
 
 [01:44:31] Jeffrey Nyquist:  
 Yeah, it's been suggested, and it's very interesting because Hitler stockpiled arms in Norway before the war started with Norway in Germany, and the German soldiers didn't claw their way up any Normandy beach. They walked into the country on airliners and in freighters.
@@ -1570,7 +1576,7 @@ I had a thought that came to mind regarding this thing in Kosovo, and I've never
 Jeffrey, are you aware of any of this?
 
 [01:48:52] Jeffrey Nyquist:  
-Well, yes, that's what he's describing as standard Blitzkrieg tactics. The Russians believe in pre-positioning military supplies.
+Well, yes, that's- what he's describing is standard Blitzkrieg tactics. The Russians believe in pre-positioning military supplies.
 
 [01:49:00] Caller 15:  
 And the only thing that to me that makes sense about Sarajevo and the Kosovo, and like Art says, I can't understand anything except for one thing: if Sarajevo is sitting on top of a huge cache of nuclear weapons and missiles and tanks and launchers and everything else, and they want to get everybody out of there so they can turn it into a missile base.
@@ -1714,7 +1720,13 @@ West of the Rockies, call toll free 1-800-618-8255.
 I'm going to have to cut that out.
 
 [01:55:54] Caller 18 (Bill):  
-I got it. Sorry, I forgot.
+I got it. Sorry, I-
+
+[01:55:56] Art Bell:  
+So, wh-
+
+[01:55:57] Caller 18 (Bill):  
+I forgot.
 
 [01:55:57] Art Bell:  
 That's all right. Let us start all over again, fresh. You are Bill, and where are you calling from, Bill?

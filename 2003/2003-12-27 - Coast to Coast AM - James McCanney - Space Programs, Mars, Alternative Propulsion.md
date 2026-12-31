@@ -944,7 +944,7 @@ From some archaeological information.
 You do.
 
 [01:13:08] James McCanney:  
-Yeah. Yes. Yeah. And both him and Tesla, I am thoroughly convinced. In fact, Tesla is known to have said that he had seen documents that came through his father to him, who was in the archives in the Vatican. So that's where he got his first glimpse of these electromagnetic devices that he later perfected and developed into.
+Yeah. Yes. Yeah. And both him and Tesla, I am thoroughly convinced. In fact, Tesla is known to have said that he had seen documents that came through his father to him, who was in the archives in the Vatican. So that's where he got his first glimpse of these electromagnetic devices that he later perfected and developed into everything.
 
 [01:13:35] Art Bell:  
 Do you think that Tesla had a deal with somebody or an entity? In other words, do you believe that the U.S. government or governments have been uncovering this secretly, this archaeological data, and passing it to people like Nikola Tesla, and then allowing us to believe that that development came from Tesla or Edison or you know many of the great discoveries that we just talked about?
@@ -1625,19 +1625,19 @@ Why? Well, all right then. Tell me why is it a secret?
 It's a secret for me because I'm waiting to see who figures out how to do this. And I, the reason I'm not going to announce it is because it's one of the critical aspects of, say, getting to the moon. There may be an element of national security here, and so there's a there's just it's just something that I've decided to keep under my hat.
 
 [01:59:57] Art Bell:  
-Okay.
+Okay. All right.
 
 [01:59:57] James McCanney:  
-All right. For the time being.
+For the time being.
 
 [01:59:59] Art Bell:  
-All right. That's fine. I will ask you in private. Anyway, all right, okay. So, but
+All right. That's fine. I will ask you in private. Anyway, all right, okay. So-
 
 [02:00:07] James McCanney:  
-It's very simple. It's like baking a cake, and the Chinese are going to figure out how to do it.
+But it's very simple. It's like baking a cake, and the Chinese are going to figure out how to do it.
 
 [02:00:11] Art Bell:  
-Gotcha.
+Gotcha. But-
 
 [02:00:11] James McCanney:  
 And they're going to be populating the moon. And by the time we get there with our congressional funding and our current plans for moving in space, there's not going to be a square inch of it left.
@@ -1922,10 +1922,10 @@ Correct, and we'd be replacing nuclear power reactors, which, by the way, have t
 All right, east of the Rockies, you're on the air with Dr. McCanney. Hello.
 
 [02:21:23] Caller 14:  
-Hello, Art and the professor. I think you both are very brilliant men. I actually had a comment first, and then a question. My comment was I had been on the air a few weeks ago talking about the flag that was on the moon, and actually a girlfriend of mine had her grandmother was approached at a company in Milwaukee by the U.S. government to hand sew the flag that would be going to the moon. Well, in her instructions, what she did is she actually hand sewed her name in the corner of the flag. So when I called a couple weeks ago, the screener actually asked me, "So, well, how do you know it's even there?" And I didn't. So what I did is I
+Hello, Art and the professor. I think you both are very brilliant men. I actually had a comment first, and then a question. My comment was I had been on the air a few weeks ago talking about the flag that was on the moon, and actually a girlfriend of mine had her grandmother was approached at a company in Milwaukee by the U.S. government to hand sew the flag that would be going to the moon. Well, in her instructions, what she did is she actually hand sewed her name in the corner of the flag. So when I called a couple weeks ago, the screener actually asked me, "So, well, how do you know it's even there?" And I didn't. So what I did is I-
 
-[02:22:05] James McCanney:  
-Please have him speak up a bit.
+[02:22:04] James McCanney:  
+Art, please have him speak up a bit.
 
 [02:22:07] Art Bell:  
 All right, he's telling us that a flag had somebody's name sewn into it secretly.

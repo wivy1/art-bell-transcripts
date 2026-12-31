@@ -14,19 +14,31 @@ Good morning, Art. I sure appreciate the opportunity again. I guess the best way
 Everything you knew as an investigator into aircraft accidents told you what you were hearing had holes in it, problems, little problems, big gaping holes. What?
 
 [00:06:14] William S. Donaldson:  
-Major, major holes, and it would be smart to tell the audience that in a way there are things in aviation that you can count on. You literally do every time you get on a jetliner and go somewhere. The history, the safety history of Boeing built jet airliners is amazing, and in particular the 747. That is the safest way a human being can transport himself across the of the earth, and I want to re-emphasize that because what Chairman Hall was saying way back then, this was at least nine months ago, is that this airliner, this Flight 800, somehow blew itself up in the sky over Long Island, and I've got to reiterate that has never happened. What he specifically said happened has never happened in the history of aviation. There's never been a 747 that had an internal failure in a fuel tank that caused an explosion. So knowing that and knowing that they were, he was basically beginning a program that's culminated in the demonization of the fuel system, and the aircraft itself, and it's what it amounts to is about a hundred million dollars' worth of propaganda, culminating in that public hearing beginning on the 8th of December in Baltimore.
+Major, major holes, and it would be smart to tell the audience that in a way there are things in aviation that you can count on. You literally do every time you get on a jetliner and go somewhere. The history, the safety history of Boeing built jet airliners is amazing, and in particular the 747. That is the safest way a human being can transport himself across the face of the earth, and I want to re-emphasize that because what Chairman Hall was saying way back then, this was at least nine months ago, is that this airliner, this Flight 800, somehow blew itself up in the sky over Long Island, and I've got to reiterate that has never happened. What he specifically said happened has never happened in the history of aviation. There's never been a 747 that had an internal failure in a fuel tank that caused an explosion. So knowing that and knowing that they were, he was basically beginning a program that's culminated in the demonization of the fuel system, and the aircraft itself, and it's what it amounts to is about a hundred million dollars' worth of propaganda, culminating in that public hearing beginning on the 8th of December in Baltimore.
 
 [00:07:46] Art Bell:  
 Bill, I would be asking you for an opinion, but I guess I will do it anyway. After what you just said, would you conclude? Do you conclude that they're focus on the center fuel tank and an explosion, an accident in quotes? Do you believe that they're focusing on that because they really think that could be the only thing that did it, or they're focusing on that because they are lying to us?
 
 [00:08:25] William S. Donaldson:  
-Well, that's a pretty direct and blunt way to say it. But I go for option two because what I've found is it's incredible to me that the amount of data that exists and has even leaked out before this massive release of documents in Baltimore, virtually everything that I'm seeing points to an external explosion being the beginning of the sequence. Now the opportunity is there on their part to make it appear that there was a problem in the fuel tank because the fuel tank did explode. We should be make sure the audience understands that I'm not maintaining that the tank didn't explode. Right, but it was a product of a prior event, which was probably about somewhere around a second, one second in time prior to the actual fuel tank exploding. There was a massive explosion outside the fuselage.
+Well, that's a pretty direct and blunt way to say it. But I go for option two because what I've found is it's incredible to me that the amount of data that exists and has even leaked out before this massive release of documents in Baltimore, virtually everything that I'm seeing points to an external explosion being the beginning of the sequence. Now the opportunity is there on their part to make it appear that there was a problem in the fuel tank because the fuel tank did explode. We should be make sure the audience understands that I'm not maintaining that the tank didn't explode.
+
+[00:09:16] Art Bell:  
+Right.
+
+[00:09:16] William S. Donaldson:  
+But it was a product of a prior event, which was probably about somewhere around a second, one second in time prior to the actual fuel tank exploding. There was a massive explosion outside the fuselage.
 
 [00:09:32] Art Bell:  
 Last time you were on, you were accompanied by two eyewitnesses, one in a Black Hawk helicopter, and the other who happened to be on Long Island. And I have some very interesting letters from pilots on the ground who saw some very unusual aircraft movement on Long Island just at about the time of this whole thing occurring. Ah, but still, Bill, we've got a long way to go to prove that what you're saying is true. And of course, I asked you bluntly, and you said they were lying. All right. The next question before we get into what you've got tonight is why, Bill, would they lie about this? Why would they lie if it was a terrorist action? Why lie?
 
 [00:10:26] William S. Donaldson:  
-Well, unfortunately, I think what- there's a pretty strong indication that we as a nation or as a government may have had tippers so to speak that something was going to happen, and I believe that like the various other terrorist acts that have occurred, particularly the trade center situation in New York. In this case, it happened to be Flight 800 was the victim, and I do believe that the FBI and some other parts of our government knew that there was a threat, and they may have even acted to intercept the threat. There's some indications of that, but they didn't make it. So, in fact, the aircraft was lost, and in that process, and because of the timing, you know, was right at the point of the Olympics. It was 15 weeks before the presidential election. This became an untenable. It would have been an untenable fact in the political climate, you know, for this administration. I mean, that's my guess. That's the guess for the motive of keeping the lid on this thing. And senior officials have were heard at the right after this accident. I think Mr. Kallstrom was overheard saying words to the effect White House is really embarrassed about this, and we're going to take control of it. That was on the first day on the job. I've had that relayed to me. So, and there's a lot of other indicators. We don't have time to get into that. But what I'm trying to do is get out the science, the hard facts. I understand, particularly to pilots, to you know, to aeronautical engineers, and those kind of people that are in your audience.
+Well, unfortunately, I think what- there's a pretty strong indication that we as a nation or as a government may have had tippers so to speak that something was going to happen, and I believe that like the various other terrorist acts that have occurred, particularly the trade center situation in New York. In this case, it happened to be Flight 800 was the victim, and I do believe that the FBI and some other parts of our government knew that there was a threat, and they may have even acted to intercept the threat. There's some indications of that, but they didn't make it. So, in fact, the aircraft was lost, and in that process, and because of the timing, you know, was right at the point of the Olympics. It was 15 weeks before the presidential election. This became an untenable. It would have been an untenable fact in the political climate, you know, for this administration. I mean, that's my guess. That's the guess for the motive of keeping the lid on this thing. And senior officials have were heard at the right after this accident. I think Mr. Kallstrom was overheard saying words to the effect White House is really embarrassed about this, and we're going to take control of it. That was on the first day on the job. I've had that relayed to me. So, and there's a lot of other indicators. We don't have time to get into that. But what I'm trying to do is get out the science, the hard facts.
+
+[00:12:16] Art Bell:  
+I understand.
+
+[00:12:17] William S. Donaldson:  
+Particularly to pilots, to you know, to aeronautical engineers, and those kind of people that are in your audience.
 
 [00:12:23] Art Bell:  
 Oh, and so we shall. But just one more thing, Bill.
@@ -44,10 +56,10 @@ Right.
 For it to be a cover-up, how many people would, of necessity, have to be part of it?
 
 [00:12:37] William S. Donaldson:  
-It's not really as simple as that because of the way the organized particularly, and the FBI on the way they investigate things. The NTSB, for instance, will have all these different working groups, and each one of these groups will focus on a narrow range of the investigation. One group may be looking at just at the edges of pieces of metal, and they'll come out with a report, and they have literally almost no idea what the group right next to them is doing. So they'll see something that'll point, hey, this looks pretty suspicious, but it's not overwhelming because they don't know all the other pieces that are coming together, pointing at the conclusion.
+It's not really as simple as that because of the way the NTSB is organized particularly, and the FBI on the way they investigate things. The NTSB, for instance, will have all these different working groups, and each one of these groups will focus on a narrow range of the investigation. One group may be looking at just at the edges of pieces of metal, and they'll come out with a report, and they have literally almost no idea what the group right next to them is doing. So they'll see something that'll point, hey, this looks pretty suspicious, but it's not overwhelming because they don't know all the other pieces that are coming together, pointing at the conclusion.
 
 [00:13:25] Art Bell:  
-Okay, Bill, but there was one group that concentrated, for example, on the eyewitnesses, and there are what nigh on 200 people who think they saw a missile head toward this airplane. That's now that would be a lot of field agents, and boy, it sure is hard to imagine, Bill, that they'd be cooperative in an effort to.
+Okay, Bill, but there was one group that concentrated, for example, on the eyewitnesses, and there are what nigh on 200 people who think they saw a missile head toward this airplane. That's now that would be a lot of field agents, and boy, it sure is hard to imagine, Bill, that they'd be cooperative in an effort to- Yes.
 
 [00:13:48] William S. Donaldson:  
 Well, here's the point: there were estimated over 400 FBI agents on Long Island.
@@ -170,10 +182,22 @@ Right. Now, the only reason you put a flight data recorder in an aircraft is to 
 Of course.
 
 [00:25:16] William S. Donaldson:  
-All right. Now, it's almost laughable. When I got to the data on the flight data recorder, I didn't even catch it at first. It was one of these retired captains from TWA I've been working with, another crash investigator. We've been looking at this together. A guy by the name of Howard Mann picked it up. And the reason I didn't notice it was the last line of data was literally lined out by the NTSB.
+All right. Now, it's almost laughable. When I got to the data on the flight data recorder, I didn't even catch it at first. It was one of these retired captains from TWA I've been working with, another crash investigator. We've been looking at this together. A guy by the name of Howard Mann picked it up. And the reason I didn't notice it was the last line of data was literally lined out by the NTSB. They-
 
 [00:25:41] Art Bell:  
-Now wait a minute. We're talking about now the flight data recorder. All right. Now, well, the last line was lined out.
+Now wait a minute. We're talking about now the flight data recorder.
+
+[00:25:46] William S. Donaldson:  
+Recorder.
+
+[00:25:47] Art Bell:  
+All right.
+
+[00:25:47] William S. Donaldson:  
+Now- well, let me explain.
+
+[00:25:48] Art Bell:  
+And you said the last line- the last line was lined out.
 
 [00:25:50] William S. Donaldson:  
 Right. What they did, I mean, you can see the aircraft performance and all kinds of things. It shows the altitude readout. It shows the attitude of the airplane. It shows all about 15 or 20 items. And as the aircraft goes along, every second there's a data block recorded in all these different categories.
@@ -422,13 +446,7 @@ Right. And you can even see it in the engine. I mean, there's two or three other
 Bill, how can you know for certain or even nearly certain that that last line belongs to Flight 800?
 
 [00:37:37] William S. Donaldson:  
-Because it's sequentially and it's the time is there.
-
-[00:37:43] Art Bell:  
-In other words, everything is- is it sequentially there?
-
-[00:37:45] William S. Donaldson:  
-You've got-
+Because it's sequentially and it's the time is there. In other words, everything is- is it sequentially there. You've got-
 
 [00:37:46] Art Bell:  
 Oh God, you mean the in other words they have time hacks?

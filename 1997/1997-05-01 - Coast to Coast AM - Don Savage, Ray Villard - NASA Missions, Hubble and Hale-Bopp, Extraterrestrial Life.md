@@ -524,16 +524,16 @@ Yeah, let me say that. You know, I don't know that we've been hedging exactly. W
 Essentially,
 
 [01:05:46] Don Savage:  
-What they what they hope they can get with possibly the medium resolution camera is a swath of territory that would include a pretty decent, probably much better resolution than we got with Viking. And if we can, you know, we'll do that, and we'll tell everybody in advance. The problem is we don't know now when we're going to be able to do that because it's not possible to predict right now exactly how the orbit is going to be established and where it's going to be on any given day until it gets into its mapping orbit, which will be later in March. You're talking about the Mars Global Surveyor,
+What they what they hope they can get with possibly the medium resolution camera is a swath of territory that would include a pretty decent, probably much better resolution than we got with Viking. And if we can, you know, we'll do that, and we'll tell everybody in advance. The problem is we don't know now when we're going to be able to do that because it's not possible to predict right now exactly how the orbit is going to be established and where it's going to be on any given day until it gets into its mapping orbit, which will be later in March. You're talking about the Mars Global Surveyor
 
 [01:06:27] Art Bell:  
-Yes,
+Yes, that's correct.
 
 [01:06:28] Don Savage:  
-That's correct.
+Spacecraft.
 
 [01:06:29] Art Bell:  
-Don, years ago, after the original imaging of the face and the artifacts at Cydonia or whatever they are, NASA seemed very intent on continually saying that these are nothing but tricks of shadow and light and all the rest of it. I mean, very much so. A lot of statements of that sort. Is that accurate?
+Mm-hmm. Don, years ago, after the original imaging of the face and the artifacts at Cydonia or whatever they are, NASA seemed very intent on continually saying that these are nothing but tricks of shadow and light and all the rest of it. I mean, very much so. A lot of statements of that sort. Is that accurate?
 
 [01:06:54] Don Savage:  
 Yeah, that was, I guess, one of the original, I guess, Sea of the Pans estimates on what possibly caused the formation to look the way it does, and it does sort of look like a face. You you sort of see, which I don't have a picture here in front of me, but I'm sure a lot of people are familiar with it. It has a kind of a vague, either somewhat human or semi and possibly look to it.
@@ -766,11 +766,8 @@ In the pictures, so-
 [01:32:25] Art Bell:  
 All right. The internet is a wonderful tool, really, truly a wonderful tool in this day and age. When you begin getting images back from one of your probes, wherever it might go, I think I've got a whole pile of angry faxes here regarding our earlier conversation about a proprietary period, anywhere from six months to the outside of a year, when a scientist the scientist who proposes the mission has an opportunity to pour over the data before we get to see it. Everything is public. The money the scientist uses is grant money, public money, your money is public money, NASA money. Actually, a analog to digital or digital to analog conversion in this modern day and age is very possible. It's possible to be done very quickly indeed. And you were talking about the time it takes to convert the data that you get to image data. So, are you saying that? Do you still maintain that it could not be converted and dumped real time into the internet or whatever other resource to be distributed to the public?
 
-[01:33:37] Ray Villard:  
-Boy, that's a good question, Art.
-
-[01:33:43] Ray Villard:  
-Again, I think a basic problem is it would not be worth scientists, certainly people using Hubble, it would not be worth them to use their research time if they didn't have some amount of time to work with this. I know in the case of the Hubble images, there's a lot of image processing that needs to take place to clean up the image. Basically, the image is impacted with cosmic rays and such, so there's a technical problem. But again, this whole issue of how long does somebody have or deserve time to figure out what they've got-that that's a trickier issue.
+[01:33:39] Ray Villard:  
+Um, boy, that's, that's a good question, Art. I- again, I think a basic problem is it would not be worth scientists, certainly people using Hubble, it would not be worth them to use their research time if they didn't have some amount of time to work with this. I know in the case of the Hubble images, there's a lot of image processing that needs to take place to clean up the image. Basically, the image is impacted with cosmic rays and such, so there's a technical problem. But again, this whole issue of how long does somebody have or deserve time to figure out what they've got-that that's a trickier issue.
 
 [01:34:19] Art Bell:  
 But is it as though if the information were relatively or instantly given to the public, and there were a great, there was some sort of great discovery, one would have to imagine that the scientists who had proposed the mission would still receive credit for that discovery, since he had proposed the mission. So it's just confusing a lot of people in the public. This proprietary time they they just and I'm not even sure I quite understand it.
@@ -794,10 +791,22 @@ Well, there's a number of theories, course, and we are looking to the scientific
 Do you consider it to be possible that we are undergoing a change right now? Certainly, our weather seems to be heating. You know, I realize it could be just cyclical, but things appear to be getting very much more radical. Even our vice president the other day suggested he believes the weather is going to be much more severe in every way as time goes on, indicating he believes that model. Don, I want to ask you, and then I've got a question for Ray after the break. But Don, there are a lot of near Earth crossing asteroids. What is NASA doing to keep track of these asteroids so one of these 1 or 2 mile monsters doesn't plow into us and do to us what was probably done to the dinosaurs?
 
 [01:42:47] Don Savage:  
-Well, that's a very good question. Just a few weeks ago, there was an interesting hearing in Congress, and Eugene Shoemaker, who is a big proponent of studying near-Earth asteroids and comets, testified. I don't have all the hard numbers and so forth, but there could be a couple of thousand of these Earth-crossing
+Well, that's a very good question. Just a few weeks ago, there was an interesting hearing in Congress, and Eugene Shoemaker, who is a big proponent of studying near-Earth asteroids and comets, testified. I don't have all the hard numbers and so forth, but there could be a couple of thousand of these
+
+[01:43:10] Art Bell:  
+Yes.
+
+[01:43:10] Don Savage:  
+Earth-crossing
 
 [01:43:11] Art Bell:  
-Asteroids. The question is, are we doing enough, Don?
+Oh, yes.
+
+[01:43:12] Don Savage:  
+Asteroids.
+
+[01:43:13] Art Bell:  
+The question is, are we doing, are we doing enough, Don?
 
 [01:43:16] Don Savage:  
 Well, it's going to take us a number of years. We're working with the Air Force, and it's a modest level of effort right now. And of course,
@@ -1523,6 +1532,9 @@ And I wonder if you'd heard of Project Stardust.
 Actually, he even said that what they were going to try to do would be to, in effect, rendezvous with a comet and fly with it, taking a you know a good long series of photographs.
 
 [02:39:35] Caller 13:  
+Uh, I don't-
+
+[02:39:35] Art Bell:  
 Very exciting.
 
 [02:39:37] Caller 13:  
@@ -1538,7 +1550,7 @@ Also, some of the solar wind.
 Right.
 
 [02:39:44] Caller 13:  
-Some of the stellar and currently the plans for it to land are somewhere in a deserted area in southern Nevada.
+Some of the stellar wind. And currently the plans for it to land are somewhere in a deserted area in southern Nevada.
 
 [02:39:52] Art Bell:  
 Figures.

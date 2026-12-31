@@ -1828,7 +1828,7 @@ No.
 Oh, okay.
 
 [01:34:34] Caller 24 (Sheila):  
-But it's interesting because I went in. I'm a very I'm a writer, so I'm very curious minded, and I went in and did some googling, you know, searching, and I found because I know he died of alcoholism. He was an alcoholic, so I.
+But it's interesting because I went in. I'm a very I'm a writer, so I'm very curious minded, and I went in and did some googling, you know, searching, and I found because I know he died of alcoholism. He was an alcoholic, so I went in-
 
 [01:34:53] Art Bell:  
 So you're telling me you googled up your ex life?
@@ -1845,8 +1845,8 @@ His ex life.
 [01:35:01] Art Bell:  
 That is so cool, and you know you're right. Google knows everything.
 
-[01:35:06] Caller 24 (Sheila):  
-I found a singer.
+[01:35:04] Caller 24 (Sheila):  
+And then I found a singer. I found a singer.
 
 [01:35:06] Art Bell:  
 Yes.

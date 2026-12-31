@@ -313,10 +313,10 @@ Hmm. All right, we're obviously at a break point. That's what the music means. S
 Spooky, spooky action at a distance. Let me demonstrate what I'm talking about by going to a program I love, Medium. You see, what we're talking about right now may explain all of these psychic things that happen in our world that people scoff at, and other people know are true. Take Medium as an example. A recent episode of Medium had Allison DuBois waking up in the middle of the night, the way she usually receives information, and having dreams about a poor little boy who was stuck down in a hole, and she could hear him screaming for help. And finally, she figured out where he was, what geographic area he was in, and she actually went out and found him. And she looked down. Bear in mind, she's a medium. She looked down into this hole, and lo and behold, here is this little boy screaming for help. Now she threw him some water and some food, and got on her cell phone and called the authorities, who sent a helicopter at great expense to retrieve the little boy from the hole. Helicopter came, whizzing in, touched down. The paramedics rushed over to the hole and looked in. Shined a light down to the bottom of the hole. And what they found, were the, oh, actually was the skeleton, of the little boy who had died many, many years, earlier. Charles, that's kind of what we're talking about here, isn't it?
 
 [01:01:07] Charles Seife:  
-In some sense, I mean, the preservation of information long after that information seems to have dissipated, is a physical law of the universe. Whether or not the information of a human being is preserved after death, that's beyond physics. But no, I don't know.
+In some sense, I mean, the preservation of information long after that information seems to have dissipated, is a physical law of the universe. Whether or not the information of a human being is preserved after death, that's beyond physics. But-
 
 [01:01:28] Art Bell:  
-Is still information
+No, I don't know. It's still information.
 
 [01:01:30] Charles Seife:  
 Still information, but not necessarily in a form that's easily retrievable. Of course, it's theoretically possible, and that's one of the really powerful things about information. But once you know it is out there, I mean, it is the theory says that it is possible to assemble it. Whether it's practical or happens in this universe, that physicists don't really answer.
@@ -409,10 +409,10 @@ Maybe the one special guy in your audience. We should find him.
 It could be one special person. It could be the fact that millions really did do it. I don't know. I don't know. But again, consciousness and the experiments they're doing with consciousness fits right into this information superhighway you're talking about.
 
 [01:15:17] Charles Seife:  
-Absolutely. I think.
+Absolutely.
 
-[01:15:18] Art Bell:  
-Yeah.
+[01:15:17] Art Bell:  
+I think. Yeah.
 
 [01:15:19] Charles Seife:  
 I mean, the puzzle of consciousness is one of the things that brain researchers are working on. They really can't even define consciousness very well. And all the problems that I mean, part we saw very graphically when people were arguing over Terri Schiavo, defining whether or not she was truly conscious and whether there was a person in there, caused political problems. And fundamentally, our brains are information processors.
@@ -507,7 +507,25 @@ Yes, there's several types of parallel universes, which is kind of interesting. 
 Isn't this all based on decision making? In other words, if you make a radical, make it a radical decision that sends your life suddenly in another direction, there are those who believe that you are you created another universe.
 
 [01:28:34] Charles Seife:  
-Yeah, and in some sense that's the case. That it's not even doesn't have to be a radical decision. It any decision, any measurement, any interaction with the universe splits. So it's like that. I forget the name of the movie, but the one with Meg Ryan, I think, with the subway train. Every action, every measurement that we take changes the universe, and it's we split away from the universe where that action isn't taken. And it's physicists are beginning to believe that. All right, it's crazy.
+Yeah, and in some sense that's the case. That it's not even doesn't have to be a radical decision. It- any decision,
+
+[01:28:39] Art Bell:  
+Right.
+
+[01:28:40] Charles Seife:  
+Any measurement,
+
+[01:28:41] Art Bell:  
+Right.
+
+[01:28:41] Charles Seife:  
+Any interaction with the universe
+
+[01:28:43] Art Bell:  
+Right, right.
+
+[01:28:44] Charles Seife:  
+Splits it. So it's like that. I forget the name of the movie, but the one with Meg Ryan, I think, with the subway train. Every action, every measurement that we take changes the universe, and it's we split away from the universe where that action isn't taken. And it's physicists are beginning to believe that. All right, it's crazy.
 
 [01:29:10] Art Bell:  
 All right, how would you? What do you believe occurs when we die?
@@ -761,7 +779,13 @@ I worry, in some ways, about science. I think I worry about how humans use scien
 Well, we also we have this little problem of storage. In other words, I live very close to a place called Yucca Mountain. They have these plans to put this stuff in there that's going to have to be guarded, and we're going to have to be the guardians of for hundreds of thousands of years. Now, we don't have a record of doing anything for hundreds of thousands of years.
 
 [01:55:00] Charles Seife:  
-That's absolutely right. I mean, we humans are lucky if we can see 20 years ahead of time, and for Yucca Mountain, the plans are just to vitrify things, to put them in glass, and to hope for the best for hundreds of thousands of years. Yes, it's a scary prospect. It may be that in the future, if we get a fusion plant, that we won't have those nuclear wastes on hundreds of thousands of years, but a couple of decades instead. It's still a problem, but a fusion plant would help, but...
+That's absolutely right. I mean, we humans are lucky if we can see 20 years ahead of time, and for Yucca Mountain, the plans are just to vitrify things, to put them in glass, and to hope for the best for hundreds of thousands of years.
+
+[01:55:16] Art Bell:  
+Yes.
+
+[01:55:17] Charles Seife:  
+It's a scary prospect. It may be that in the future, if we get a fusion plant, that we won't have those nuclear wastes on hundreds of thousands of years, but a couple of decades instead. It's still a problem, but a fusion plant would help, but...
 
 [01:55:33] Art Bell:  
 It would be manageable.
@@ -800,14 +824,20 @@ You just don't believe that.
 [02:01:28] Charles Seife:  
 I don't tend to. I tend to think it's a random process. But again, it's something that it's not a great answer. It's something of a cop-out. Just as in some sense, saying it's God is a cop-out. You always get to the edge of your knowledge, and then you have to punt somehow and take a guess.
 
-[02:01:46] Art Bell:  
-Yeah. You heard the comment about death, right?
+[02:01:45] Art Bell:  
+Hmm. Hmm. Yeah.
+
+[02:01:47] Charles Seife:  
+And-
+
+[02:01:47] Art Bell:  
+You heard the comment about death, right?
 
 [02:01:49] Charles Seife:  
 Yes.
 
 [02:01:49] Art Bell:  
-Why? Be are you afraid of death?
+Why be- Are you afraid of death?
 
 [02:01:53] Charles Seife:  
 I'm afraid of death in the same way that most humans are that want to avoid it and push it off as long as possible. But I don't fear death in the sense that I think I'm pretty much in agreement with you that I don't want pain, but I expect it'll be unconsciousness and won't be that unpleasant. I mean, considering how much time I want to spend sleeping, I expect it wouldn't be so bad.
@@ -840,13 +870,10 @@ Yeah, it's about ten to the hundred twenty operations before us, and about ten t
 Maybe we're having a midlife crisis.
 
 [02:04:06] Charles Seife:  
-Yes, I'd love to see what happens when the universe buys its car.
-
-[02:04:10] Art Bell:  
-I'd love to see it.
+Yes, I'd love to see what happens when the universe buys its car. I'd love to see it.
 
 [02:04:12] Art Bell:  
-Here we go. Wildcard line, Sandra in Cleveland, Ohio. You're on the air with Charles Seife.
+All right. Here we go. Wildcard line, Sandra in Cleveland, Ohio. You're on the air with Charles Seife.
 
 [02:04:19] Caller 6 (Sandra):  
 Yes, hello there. I have a couple of things I'd like Charles to comment on if he can. The first one is about his superimposition of the two cellophane interwoven universes and the alive but dead cat. Could this explain why so many people have clear, detailed memory of a famous individual having died, and yet many others have the same clear memory of that individual still being alive? And the second thing I wanted to bring up, and this might have to do with those universes also, just for background, I work as a professional psychic, but I've also worked in the medical sciences. And when I do a psychic consultation for someone, I usually sense and sometimes mentally see several future possibilities for that person, right down to the percentage of potential of each of those possibilities happening or manifesting for that person, at least at that moment of the reading. And then sometimes that individual will come back in a month or several months, and without a word for them from them, I'll sense that something has changed, and I'll ask, "What have you done differently about such and so?" And most times, the reply is, "Well, nothing, but I did make a decision. I haven't acted on it yet, but I made a decision." So I'm wondering if I'm somehow scanning these other universes of potential futures, and that they, by simply these people, simply by changing their consciousness or shifting their mental emotional positions, that these people are beginning to experience that alternate universe already.
@@ -885,7 +912,13 @@ No, no. Although, I mean, the point is interesting that the idea of isolating wh
 It really is sure. West of the Rockies, Richard in California, you're on with Charles.
 
 [02:12:33] Caller 8 (Richard):  
-Hello, Charles. Hello. My question is on the understanding of the perception of distance and space, and I know that at the speed of light, all distances are zero, and that. And with quantum entanglement, you have two particles with pretty much no separation between them in a sense. So my question is, is the perception of con or the perception of consciousness of the distance of and separation is it connected to the speed of light, and are we perceiving the separation of space and time through consciousness or not? I know it's a strange question, but that I always struggle with that. So-
+Hello, Charles.
+
+[02:12:34] Charles Seife:  
+Hello.
+
+[02:12:35] Caller 8 (Richard):  
+My question is on the understanding of the perception of distance and space, and I know that at the speed of light, all distances are zero, and that. And with quantum entanglement, you have two particles with pretty much no separation between them in a sense. So my question is, is the perception of con or the perception of consciousness of the distance of and separation is it connected to the speed of light, and are we perceiving the separation of space and time through consciousness or not? I know it's a strange question, but that I always struggle with that. So-
 
 [02:13:19] Charles Seife:  
 No, it's a very good question. I mean, one of the weird things about relativity, and you allude to this, is that the faster you go, as you move through space, you are changing your motion through time, and you are changing certain properties. The faster you go, the smaller the outside things look, or in fact, the smaller they are. That if you are going close to the speed of light, someone holding a yardstick, it would be much, could be just a few inches long from your perception. This is actually independent of consciousness. It does not need to have a conscious observer. It just is smaller. That an unconscious instrument trying to measure that yardstick would see it as a few inches in length. Consciousness is really tricky, and the science. Some scientists, like Hameroff, who working with Roger Penrose, believes that there is a quantum component to consciousness. That perhaps there is something in our brain that is exploiting quantum computation that gives us this emergent property of consciousness. It's not a terribly well developed theory at this point, and it seems that it probably is not correct. But you know, scientists are arguing about this all the time. So it the what role perception plays and what role quantum mechanics plays in consciousness is a real open question.

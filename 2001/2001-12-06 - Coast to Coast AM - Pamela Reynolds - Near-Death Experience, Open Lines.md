@@ -1622,7 +1622,19 @@ And your awareness of self was either as good or better than ever.
 Absolutely, and I was not changed in terms of self. I still had my same mind, my same attitudes, my same likes and dislikes. It was absolutely me without the body.
 
 [01:12:04] Art Bell:  
-Well, you say without the body. So you were seeing your body operated on from a detached place.
+Well, you say without the body.
+
+[01:12:06] Pamela Reynolds:  
+Mm-hmm.
+
+[01:12:07] Art Bell:  
+So you were seeing your body operated on-
+
+[01:12:10] Pamela Reynolds:  
+Right.
+
+[01:12:10] Art Bell:  
+From a detached place.
 
 [01:12:11] Pamela Reynolds:  
 Exactly, and I looked down at the body, realized it was my body.
@@ -1664,7 +1676,13 @@ Well, no, no. But here you are again talking about the physical now.
 Exactly.
 
 [01:13:14] Art Bell:  
-But you were detached from your body, so when you say belly button, what do you mean?
+But you were detached from your body, so when you-
+
+[01:13:17] Pamela Reynolds:  
+Right.
+
+[01:13:18] Art Bell:  
+When you say belly button, what do you mean?
 
 [01:13:20] Pamela Reynolds:  
 I mean that there were properties to the soul that had well physical properties. They weren't the same. They were very different from the physical properties of the body.
@@ -2216,10 +2234,10 @@ Yes, that they were with us. That they were with me.
 Well, boy, that sure accounts for a lot.
 
 [01:36:45] Pamela Reynolds:  
-I sense them to this day. I sense them around me.
+And I sense them to this day. I sense them around me.
 
 [01:36:48] Art Bell:  
-You feel them around.
+You feel them around you.
 
 [01:36:49] Pamela Reynolds:  
 Mm-hmm.
@@ -2726,10 +2744,16 @@ And you were racing toward that light.
 Absolutely, yes.
 
 [01:56:59] Art Bell:  
-You know, in an attempt to explain what you're talking about right now, a lot of neurosurgeons have said, "Oh well, you know, the brain dies from the outside, moving inward. So this pinpoint of light is the very center of the brain, or the last a place where the neurons are firing, and so they explain that as the tunnel and the light at the end of the tunnel."
+You know, in an attempt to explain what you're talking about right now, a lot of neurosurgeons have said, "Oh well, you know, the brain dies from the outside, moving inward. So this pinpoint of light is the very center of the brain, or the last a place where the neurons are firing, and so they-"
+
+[01:57:23] Pamela Reynolds:  
+Right.
+
+[01:57:24] Art Bell:  
+"They explain that as the tunnel and the light at the end of the tunnel."
 
 [01:57:29] Pamela Reynolds:  
-But that's real hard to do when you don't have the brainwaves.
+Mm-hmm. But that's real hard to do when you don't have any brainwaves.
 
 [01:57:32] Art Bell:  
 Yes, ma'am.
@@ -2783,7 +2807,13 @@ Well, Dr. Michael Sabom, who has been on your show, and I'm sure you're familiar
 Oh yes.
 
 [01:59:03] Pamela Reynolds:  
-Wrote a book, and he investigated my case. I was very reluctant to talk about it. I thought that it was just one of many big deals that happens to everybody. But he said because of the monitoring, it bore investigation, and he went and investigated it, and lo and behold, learned that there were some real funny things going on here. And as he began to release his book, of course the news media showed up, and-
+Wrote a book, and he investigated my case. I was very reluctant to talk about it. I thought that it was just one of many big deals that happens to everybody. But he said because of the monitoring, it bore investigation, and he went and investigated it, and lo and behold, learned that there were some real funny things going on here.
+
+[01:59:29] Art Bell:  
+Mm-hmm.
+
+[01:59:29] Pamela Reynolds:  
+And as he began to release his book, of course the news media showed up, and-
 
 [01:59:37] Art Bell:  
 Prior to the operation.
@@ -2807,10 +2837,16 @@ See, I wouldn't discuss it with anyone but family, friends, and doctors up until
 What made you decide to suddenly go ahead and talk about it?
 
 [01:59:54] Pamela Reynolds:  
-Well, it was put to me like this: You have to tell because you can.
+Well, it was put to me like this: You have to tell because you can. And you're the only one can.
 
 [02:00:00] Art Bell:  
-I would, yeah, I would have told you the same thing. Oh God, you've got to tell! I mean, people need to be able to hear this.
+I would, yeah, I would have told you the same thing. Oh God, you've got to tell!
+
+[02:00:04] Pamela Reynolds:  
+Mm-hmm.
+
+[02:00:04] Art Bell:  
+I mean, people need to be able to hear this.
 
 [02:00:07] Pamela Reynolds:  
 Well, and not only on a spiritual level, but again, on a medical level. Why did my brain store this information? How did it store it, and how did it keep it when there was no activity? If we solve that problem, we open the door to all kinds of healing techniques, from Parkinson's to Alzheimer's to epilepsy.
@@ -3014,7 +3050,13 @@ You know that kind of makes sense, though. If it is a better place, then there i
 Right.
 
 [02:11:30] Art Bell:  
-With me, when I had my little blast in Paris, I just- it was so overwhelming and so shocking that I blasted myself back into my body very, very quickly. But boy, talk about an overwhelming, indescribable! I tried to find words for it and tell my audience, and I really couldn't. Words don't do it justice.
+With me, when I had my little blast in Paris, I just- it was so overwhelming and so shocking that I blasted myself back into my body very, very quickly.
+
+[02:11:42] Pamela Reynolds:  
+Right.
+
+[02:11:42] Art Bell:  
+But boy, talk about an overwhelming, indescribable! I tried to find words for it and tell my audience, and I really couldn't. Words don't do it justice.
 
 [02:11:51] Pamela Reynolds:  
 Right, and the speed at which things seem to happen. You think a thing, and there you are.
@@ -3194,10 +3236,10 @@ There are many people in the world who believe in reincarnation that souls come 
 I don't personally have any experience with reincarnation, so I cannot confirm or deny that that is or is not true.
 
 [02:18:05] Art Bell:  
-It wasn't part of yours.
+It wasn't part of your experience.
 
 [02:18:07] Pamela Reynolds:  
-I can tell you, I have a very strong sense that I'm older than the stars, and I'll probably be here long after they all burn out. So, whatever that means.
+But I can tell you, I have a very strong sense that I'm older than the stars, and I'll probably be here long after they all burn out. So, whatever that means.
 
 [02:18:16] Art Bell:  
 Did is this is all post the procedure, right? Or did you have these same feelings?

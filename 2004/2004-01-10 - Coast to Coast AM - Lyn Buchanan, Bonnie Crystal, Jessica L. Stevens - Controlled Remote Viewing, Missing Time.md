@@ -1337,7 +1337,13 @@ Well, I think people can get there, and I'm sure we probably have a link or some
 This is true.
 
 [01:26:04] Art Bell:  
-Now you see yes, but when I asked a lot of remote viewers before about this, they either said, "Well, I don't think so," or "We don't do that," or "we don't talk about that," or one of the above.
+Now you see yes, but when I asked a lot of remote viewers before about this, they either said, "Well, I don't think so," or "We don't do that," or-
+
+[01:26:14] Lyn Buchanan:  
+Absolutely. There's a lot of-
+
+[01:26:15] Art Bell:  
+"We don't talk about that," or one of the above.
 
 [01:26:17] Lyn Buchanan:  
 Right, there's a lot of hemming and hawing going on there.

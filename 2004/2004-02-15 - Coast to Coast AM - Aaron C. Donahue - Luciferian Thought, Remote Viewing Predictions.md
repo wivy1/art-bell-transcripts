@@ -508,8 +508,8 @@ They're totally worth hearing. I mean, those are gems that should be sort of kep
 [00:37:47] Caller 8:  
 Right. I heard that in high school about five years ago.
 
-[00:37:52] Art Bell:  
-Yeah, those were very important interviews, very compelling, dramatic, important, educational interviews.
+[00:37:51] Art Bell:  
+Mm-hmm. Yeah, those were very important interviews, very compelling, dramatic, important, educational interviews.
 
 [00:37:58] Caller 8:  
 When did he pass away?
@@ -575,13 +575,13 @@ Hmm.
 I keep looking. Okay, it happens about once a month, and I looked again at September 11th, 2002, and you know, Mercury was somewhere else.
 
 [00:39:47] Art Bell:  
-All right. Now, see, not everybody understands what all this means. So, cut to the chase here and tell me what is this alignment you're talking about?
+All right. Now, see, not everybody understands what all this means. So, cut to the chase here and tell me what does this alignment you're talking about mean?
 
 [00:39:53] Caller 9:  
-Okay, my prediction.
+Okay, my prediction?
 
 [00:39:54] Art Bell:  
-Yeah.
+Yes.
 
 [00:39:55] Caller 9:  
 I've been doing this about 12 years. My prediction is this: between the bird flu, possibility of blackouts, like the global superstorm that you guys have been talking about, I am telling you now that it starts tomorrow, it lasts for 18 days, and it's over March 5th. It is five planets that intersect at 13 degrees. It's statistically highly improbable. If you'll go on the internet and just do a basic search, you will come up with a whole. You will be able to basically verify what I'm saying.
@@ -1085,7 +1085,13 @@ You know why it isn't? Because the Earth ecosystem is in such a bad-it's in such
 So, so we are headed for the end. I mean, complete extinction. All humans gone.
 
 [01:20:48] Aaron C. Donahue:  
-Complete extinc- Yes. Gone. The human being is on a pathway of extinction now, and there's no way to turn around. We're not smart enough to fix this.
+Complete extinc- Yes. Gone. The human being is on a pathway of extinction now, and there's no way to turn around.
+
+[01:20:53] Art Bell:  
+If noth-
+
+[01:20:53] Aaron C. Donahue:  
+We're not smart enough to fix this.
 
 [01:20:54] Art Bell:  
 If nothing changed, when would this extinction be complete?

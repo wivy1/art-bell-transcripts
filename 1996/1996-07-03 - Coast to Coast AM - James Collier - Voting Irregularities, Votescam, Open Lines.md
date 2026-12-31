@@ -421,10 +421,10 @@ Right.
 Television cameras in tow. And he goes in. He waives immunity, which they made him do to intimidate him. Which means if you're lying, we can prosecute you.
 
 [00:25:38] Art Bell:  
-And
+Mm-hmm.
 
 [00:25:39] James Collier:  
-Lawyers won't generally sign that. And he gave his report to the state attorney. And he comes out, and I'm sure we're got the Pulitzer now, man. This is it. The story's about to bust wide open. And he stands in front of the mic and he says, "State Attorney Janet Reno has told me to tell you that the statute of limitations has run out on the crime, and she refuses to prosecute." And he runs out of the building.
+And lawyers won't generally sign that. And he gave his report to the state attorney. And he comes out, and I'm sure we're got the Pulitzer now, man. This is it. The story's about to bust wide open. And he stands in front of the mic and he says, "State Attorney Janet Reno has told me to tell you that the statute of limitations has run out on the crime, and she refuses to prosecute." And he runs out of the building.
 
 [00:26:01] Art Bell:  
 I'll be damned.
@@ -2163,7 +2163,13 @@ One other question.
 And by the way, the reel of tape that the vote is counted on in L.A. goes 20 miles away to Downey to be counted.
 
 [01:34:53] Caller 15:  
-Well, you can invalidate a ballot, and I'm trying to explain this to Art by just punching an extra hole if it says vote for only three of the following.
+Well, you can invalidate a ballot, and I'm trying to explain this to Art by just punching an extra hole if it says-
+
+[01:34:58] James Collier:  
+Yeah.
+
+[01:34:58] Caller 15:  
+Vote for only three of the following.
 
 [01:35:00] Art Bell:  
 Oh no, I-
@@ -2178,7 +2184,13 @@ I'm with you.
 The whole ballot is- Okay, the question is-
 
 [01:35:05] Art Bell:  
-I'm with you. That's what that guy in California just said he had been doing. He admitted he had been doing it.
+I'm with you. That's what that guy in California just said he had been doing.
+
+[01:35:09] James Collier:  
+Right.
+
+[01:35:09] Art Bell:  
+He admitted he had been doing it.
 
 [01:35:09] Caller 15:  
 Exactly. The question is, if it's counted at the precinct level, we still have cards here, the paper. If it's counted, how can they invalidate it when it gets to the county seat and the main election? In other words, how can they invalidate what's already been validated on the precinct level? What does that tell you?
@@ -3572,8 +3584,8 @@ Every Man Is Atomic.
 [02:42:06] Caller 33:  
 That's right. Hey, you know, good, I'm going-
 
-[02:42:13] Art Bell:  
-I think he wigged out on us. You know, as you listen to something like that, you sort of picture somebody self-immolating. I had a guest on that once. Even got a picture. It's really pathetic. All you can see is a guy's leg, and the rest of it's all burned up. It's horrible. I mean, it sounds like he might have just sort of caught on fire, and you know, east of the Rockies, you're on the air. Hello.
+[02:42:14] Art Bell:  
+Well, I think he wigged out on us. You know, as you listen to something like that, you sort of picture somebody self-immolating. I had a guest on that once. Even got a picture. It's really pathetic. All you can see is a guy's leg, and the rest of it's all burned up. It's horrible. I mean, it sounds like he might have just sort of caught on fire, and you know, east of the Rockies, you're on the air. Hello.
 
 [02:42:38] Caller 34:  
 Let me turn this down.
@@ -3591,10 +3603,10 @@ That's all right.
 I have an unusually stupid question for you, sir.
 
 [02:42:45] Art Bell:  
-I get them all the time. Okay,
+I get them all the time. It's quite all right.
 
-[02:42:47] Caller 34:  
-How do people of your stature, of your reputation, get a hold of copies of scripts of movies? Because you kept saying that you have a copy of the script of Independence Day.
+[02:42:46] Caller 34:  
+Okay. How do people of your stature, of your reputation, get a hold of copies of scripts of movies? Because you kept saying that you have a copy of the script of Independence Day.
 
 [02:42:59] Art Bell:  
 They have secret friends in Hollywood.
@@ -3804,7 +3816,13 @@ Hello, my God, I'm always on the cutting edge through my whole life. The only ti
 Well, hi, sir.
 
 [02:47:08] Caller 36:  
-It's such a delight to talk to you after trying for weeks and weeks of getting in contact with you.
+It's such a delight to talk to you after trying for weeks and weeks-
+
+[02:47:12] Art Bell:  
+Mm-hmm. Don't say that.
+
+[02:47:13] Caller 36:  
+Of getting in contact with you.
 
 [02:47:15] Art Bell:  
 Where are you?
@@ -4264,16 +4282,22 @@ Oh, you didn't hear that?
 No, I did not.
 
 [03:04:26] Art Bell:  
-Oh,
+Oh, gee.
 
-[03:04:26] Caller 42 (George):  
-Gee. I missed that one.
+[03:04:27] Caller 42 (George):  
+I missed that one.
 
 [03:04:28] Art Bell:  
-Let's see, what else would be good for you, Warday. Warday. Yes, you've got to read a book called. Oh, that's
+Let's see, what else would be good for you? Warday.
+
+[03:04:33] Caller 42 (George):  
+Warday?
+
+[03:04:34] Art Bell:  
+Yes, you've got to read a book called-
 
 [03:04:35] Caller 42 (George):  
-Whitley. Whitley Strieber.
+Oh, that's Whitley. Whitley Strieber.
 
 [03:04:38] Art Bell:  
 No, I can't remember who it is, but it's called Warday.

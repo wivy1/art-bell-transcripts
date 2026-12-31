@@ -191,10 +191,16 @@ Good evening, everybody. We are involved with Whitley Strieber right now, and we
 Okay,
 
 [00:24:47] Art Bell:  
-You know something about the Pentagon, right? They've apparently tell us.
+You know something about the Pentagon, right? They've apparently-
 
-[00:24:52] Whitley Strieber:  
-Well, they have produced a report, and the Fortune magazine story is in part based on it. And one of the things that it does is it discusses the vulnerabilities around the world, and the what basically they're concerned about is that disruptions of growing of crop disruptions are going to cause starvation, and this is going to lead to what they call a raider mentality, which is they point out always been true. When people are starving, they just they don't just sit down and take it. They go and try to find something to eat.
+[00:24:50] Whitley Strieber:  
+Yeah.
+
+[00:24:51] Art Bell:  
+Tell us.
+
+[00:24:51] Whitley Strieber:  
+There's been- Well, they have produced a report, and the Fortune magazine story is in part based on it. And one of the things that it does is it discusses the vulnerabilities around the world, and the what basically they're concerned about is that disruptions of growing of crop disruptions are going to cause starvation, and this is going to lead to what they call a raider mentality, which is they point out always been true. When people are starving, they just they don't just sit down and take it. They go and try to find something to eat.
 
 [00:25:32] Art Bell:  
 That's right.
@@ -646,16 +652,22 @@ Well, did we leave Saudi Arabia when we placed troops in Saudi Arabia when we sa
 No.
 
 [01:03:41] Sean David Morton:  
-Have we ever left anywhere really that we haven't of say maybe Vietnam, I suppose where you know we got run out
+Have we ever left anywhere really that we haven't, you know, outside of, say, maybe Vietnam, I suppose where you know we got run out
 
 [01:03:48] Art Bell:  
 Somalia,
 
 [01:03:48] Sean David Morton:  
-Yeah, in Somalia possibly. But yeah,
+Yeah, in Somalia possibly.
+
+[01:03:49] Art Bell:  
+But-
+
+[01:03:50] Sean David Morton:  
+But, you know-
 
 [01:03:50] Art Bell:  
-I mean basically beyond that, no, we haven't.
+But yeah, I mean basically beyond that, no, we haven't.
 
 [01:03:53] Sean David Morton:  
 And the scope of influence is, and this was another prediction that I made on Coast to Coast.
@@ -697,10 +709,10 @@ Do you think, Sean, that you're tapping into the mass consciousness that's out t
 Well, in some ways, I mean, obviously we're all part of that. You're dipping into this, you know, this mass overmind, as Carl Jung called it, and you're trying to. And it's very, very strange because I you know I will get because I work with teams of people, and because I have a lot of people who contribute to my newsletter. I mean, there have been many occasions where I've had, say, a dozen people from all different parts of the world call me and say that they believe a certain event is going to happen, and they think it's something's going to happen. It's not like there's not disagreement, you know, within the group. And I'll feel it out. You know, I mean, ultimately, my name goes on the newsletter, so I'm either taking the, I'm either when we get something right, I try to spread all the credit around. When I get something wrong, I usually take the fall for it. So it's a, it's on the one hand, I've seen it's very much like trying to predict which wave is going to hit the shore, and I've seen things collect in the mass consciousness, many things, many times that never occur, that sort of peter out before they reach the shore, if you will.
 
 [01:10:32] Art Bell:  
-Okay, well,
+Okay, well, one-
 
 [01:10:33] Sean David Morton:  
-Seen other things that are completely unexpected.
+Seen other things that are completely unexpected as well.
 
 [01:10:34] Art Bell:  
 Yeah, one of the things you've had a lot of luck predicting the waves of would be the stock market. You get a lot of credit for that. I get a lot of email saying, "Man, Sean's right on the money so far this year with his predictions." Take me through what you think the market's going to do.
@@ -790,7 +802,7 @@ You would then see three years of relative economic chaos. Then, from 2000 until
 Yes,
 
 [01:15:05] Sean David Morton:  
-Made the prediction. Watch the August nineteenth thing. It was the same day he bombed. I think Khartoum was.
+Made the prediction. Watch the August nineteenth thing. It was the same day he bombed, I think Khost it was.
 
 [01:15:09] Art Bell:  
 Your record is pristine. Where is the market going?
@@ -967,10 +979,10 @@ Well, maybe I should ask you why are you thinking of getting out of L.A.? What's
 Because I think that the once again I'm seeing this is all 2005. It's about 18 months away. I mean this is where the rubbers meet the road. Art, for all the years that we've been doing the program and coming together on this. And years ago, I never thought that I would live to see this phase where everything's falling into place. Now,
 
 [01:34:00] Art Bell:  
-All right, what you would see?
+All right, what do you-
 
-[01:34:02] Sean David Morton:  
-Sorry, with the economic collapse, you're going to see riots in the major cities, and along the same aspects of I need to use the word race war because it's not really going to be that. It's going to be economic classes and religious classes. I think you're going to see a huge backlash against Muslims in this country for terrorist attacks that are about to occur not only in Israel but more more.
+[01:34:01] Sean David Morton:  
+That you would see- sorry, with the economic collapse, you're going to see riots in the major cities, and along the same aspects of- I hate to use the word race war because it's not really going to be that. It's going to be economic classes and religious classes. I think you're going to see a huge backlash against Muslims in this country for terrorist attacks that are about to occur not only in Israel but more more.
 
 [01:34:28] Art Bell:  
 Yes, you're predicting a smallpox attack on Israel, aren't you, that you claim will kill over 14,000 people? That,
@@ -1278,7 +1290,13 @@ Yeah, well, because when you read the entire story, there are just things that h
 But wouldn't their efficiency, if they're really what he thought they were, have him dead long ago? If they, you know, if he really had been violating the tenets of the runners of the world, come on, he'd be-
 
 [02:05:59] Sean David Morton:  
-What you would think, but yes, he's you know he's a pretty smart guy, and I think that he's on the one hand I think he's managed to escape them. I think he's managed to successfully run himself into ground, and it's you would think that they would be all powerful, but his by his own admission, he says these people are not all powerful; they're just as flawed as anybody else, you know, and they have their own agendas that they deal with. But yeah, should he be dead? Who knows? I think he's done well enough, and he's smart enough, and he knows enough about the inner workings of what's going on that he's managed to successfully go to ground.
+That's what you would think, but-
+
+[02:06:00] Art Bell:  
+Yes.
+
+[02:06:00] Sean David Morton:  
+He's you know he's a pretty smart guy, and I think that he's on the one hand I think he's managed to escape them. I think he's managed to successfully run himself into ground, and it's you would think that they would be all powerful, but his by his own admission, he says these people are not all powerful; they're just as flawed as anybody else, you know, and they have their own agendas that they deal with. But yeah, should he be dead? Who knows? I think he's done well enough, and he's smart enough, and he knows enough about the inner workings of what's going on that he's managed to successfully go to ground.
 
 [02:06:35] Art Bell:  
 On the other hand, maybe an organization of that sort would simply be best by making no comment and doing nothing because the whole story sounds ludicrous on the face of it, and so people just brush it off.
@@ -1494,10 +1512,10 @@ But my question was, has have they applied the people that use the deciphering t
 If I heard him correctly, you mean to the apocryphal books in the Bible?
 
 [02:25:58] Caller 2:  
-Exactly.
+Exactly, or-
 
 [02:25:58] Sean David Morton:  
-Or it only works with the first five books. All the other books are the only thing it works with is Genesis, Exodus, Leviticus, Numbers, Deuteronomy. The stuff that Moses supposedly brought down, because as I said, it's in a it's a unbroken string of Hebrew letters, very much like if you take the letters like you know Alpha's being one and Beth is that Beth are being two, it looks like an unbroken string of numbers that would come out of a supercomputer.
+No, it only works with the first five books. All the other books are the only thing it works with is Genesis, Exodus, Leviticus, Numbers, Deuteronomy. The stuff that Moses supposedly brought down, because as I said, it's in a it's a unbroken string of Hebrew letters, very much like if you take the letters like you know Alpha's being one and Beth is that Beth are being two, it looks like an unbroken string of numbers that would come out of a supercomputer.
 
 [02:26:24] Art Bell:  
 I have not researched all this to have confidence in it, but Sean, in the research you've done of the Bible code method being used on a scale of 0 to 100, with 100 being absolute confidence, how much confidence do you have in what's coming from this Bible decoding?
@@ -1575,13 +1593,13 @@ Well, yeah.
 You know, we look at. I try to look at results and outcomes, and so there you go. I mean, it's it doesn't matter. I will say Kerry because I think Kerry probably has the least likelihood of actually winning against Bush.
 
 [02:33:06] Art Bell:  
-And funny, the Democrats are saying he has the best chance, and that's why they're easily in the pack. Anyway,
+And funny, the Democrats are saying he has the best chance, and that's why they're- he's leading the pack. Anyway-
 
 [02:33:12] Sean David Morton:  
-Getting everything they want. My opinion is they're getting everything they want with Bush.
+They're getting everything they want. My opinion is they're getting everything they want with Bush, and-
 
 [02:33:15] Art Bell:  
-All right, East of the Rockies. Your turn, with Sean David Morton.
+Sure. All right, East of the Rockies. Your turn, with Sean David Morton.
 
 [02:33:20] Caller 3:  
 Yeah, I would like to ask you that if society is really in decline and all these things are going to happen, then you know what should we do about it? I mean, I don't have a lot of money or anything. I mean, should I move to another country? Should I move to a different part of this country?
