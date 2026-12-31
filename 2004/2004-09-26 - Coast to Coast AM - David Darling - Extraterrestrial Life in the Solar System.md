@@ -925,7 +925,7 @@ Precisely, exactly. That's right.
 Other than that, we've never sent anything.
 
 [00:53:48] David Darling:  
-Well, we have actually sent a few more recently. There's
+Well, we have actually sent a few more recently. There's been
 
 [00:53:53] Art Bell:  
 Oh.
