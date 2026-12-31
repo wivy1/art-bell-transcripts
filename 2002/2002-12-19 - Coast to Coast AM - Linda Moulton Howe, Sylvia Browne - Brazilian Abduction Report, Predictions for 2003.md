@@ -470,7 +470,7 @@ Right.
 And so I wonder, in your case, how are you able to know that you're separating what might be wandering in your mind from what is clearly information coming from elsewhere?
 
 [00:46:42] Sylvia Browne:  
-I don't know how to explain it to you. It just feels different. You know what I mean? It just feels different. It's like saying, do you know the difference between? I know this sounds corny, but love and hate. I mean, it's just very distinctively different. It just is more picturesque. It's just more. I want to use the word thicker, maybe.
+I don't know how to explain it to you. It just feels different. You know what I mean? It just feels different. It's like saying, do you know the difference between, I know this sounds corny, but love and hate? I mean, it's just very distinctively different. It just is more picturesque. It's just more. I want to use the word thicker, maybe.
 
 [00:47:06] Art Bell:  
 Thicker. Oh, that's okay. There is a descriptive word: thicker, heavier, thicker,
