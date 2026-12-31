@@ -388,7 +388,13 @@ Yes, sir. It was incredibly quick. I had gone to bed about 2 to 3 o'clock that d
 Well, what people have to do, thank you, is prepare. They have to prepare. It's getting to the point where I'm advising you to prepare. I really mean that. That doesn't mean go crazy. It means have food on hand. It means have water on hand. Have light. Have emergency communications. The basics. Because things are changing, and there are going to be more and more people without power and telephone and all the basics that you take for granted because they're always there. And believe me, when the weather goes, they are the first to go. East of the Rockies. You're on the air. Hi.
 
 [00:30:27] Caller 6 (Matt):  
-Yeah. Good morning, Art. I just had to hit the switch on the tube radio here. Thank you. This is Matt in Ellendale, Minnesota.
+Yeah. Good morning, Art. I just had to hit the switch on the tube radio here.
+
+[00:30:31] Art Bell:  
+Thank you.
+
+[00:30:32] Caller 6 (Matt):  
+This is Matt in Ellendale, Minnesota.
 
 [00:30:34] Art Bell:  
 Did you say tube radio?
@@ -445,7 +451,13 @@ However, having said that, I think there are a lot of areas where FM allocations
 Yeah.
 
 [00:32:06] Art Bell:  
-In the present band, I think that the Federal Communications Commission could consider an area, for example, just above the present band in the expansion area, where people could be allowed to put small, low-power stations on the air, and I am a supporter.
+In the present band, I think that the Federal Communications Commission could consider an area, for example, just above the present band in the expansion area-
+
+[00:32:15] Caller 6 (Matt):  
+Yep.
+
+[00:32:15] Art Bell:  
+Where people could be allowed to put small, low-power stations on the air, and I am a supporter.
 
 [00:32:22] Caller 6 (Matt):  
 Yeah, I agree with you there. Another, I guess, I have a question. You first of all, in your book, is your book going to be available on audio tape?
@@ -1203,7 +1215,7 @@ Okay, that I haven't seen. I certainly clearly recall after the initial blast, I
 Right.
 
 [01:18:05] Art Bell:  
-If you examine the structural nature of the damage and try to compare it to the crater and other aspects of the explosion, not everything adds up, and there may well have been something inside. Now, does that lead where Mr. Fletcher might imagine it leads, or not? I don't. I don't know. That proves that. In other words, who put them there?
+If you examine the structural nature of the damage and try to compare it to the crater and other aspects of the explosion, not everything adds up, and there may well have been something inside. Now, does that lead where Mr. Fletcher might imagine it leads, or not? I don't. I don't know that proves that. In other words, who put them there?
 
 [01:18:28] Caller 17 (Brett):  
 Okay. Well, there were some real quick points here that I want to point out. That it doesn't seem like it's ever been brought up on your show. Is that truck bomb that went off?
@@ -1617,13 +1629,31 @@ Yeah, but you know what? If you really think about it.
 Yes.
 
 [01:32:49] Caller 21 (Kim):  
-The all of the crimes that are called caused, you know, by guns.
+The all of the crimes that are cau- caused, you know-
+
+[01:32:56] Art Bell:  
+Caused?
+
+[01:32:56] Caller 21 (Kim):  
+By guns?
 
 [01:32:59] Art Bell:  
-Ah, no, no, they're not. They're caused by people with guns.
+Ah-
+
+[01:32:59] Caller 21 (Kim):  
+People-
+
+[01:32:59] Art Bell:  
+No, no, they're not. They're caused by people with guns.
 
 [01:33:01] Caller 21 (Kim):  
-Well, see, that's what I'm saying. The people who cause a lot of crimes with guns-yeah-their guns. A lot of times, come from underground, anyways. They buy them on the black market. They don't have them legally registered or anything, anyways. And the only thing the gun control is going to do is going to monitor more these citizens who are legally getting their guns and stuff.
+Well, see, that's what I'm saying. The people who cause a lot of crimes with guns-
+
+[01:33:08] Art Bell:  
+Yeah.
+
+[01:33:08] Caller 21 (Kim):  
+Their guns, a lot of times, come from underground, anyways. They buy them on the black market. They don't have them legally registered or anything, anyways. And the only thing the gun control is going to do is going to monitor more these citizens who are legally getting their guns and stuff.
 
 [01:33:33] Art Bell:  
 That's correct. That is the traditional view. In other words, when we have complete gun control, the saying goes, only the criminals will have guns, and that is absolutely correct. Look, look, this is not even forget the Bill of Rights. We have, in my opinion, a God-given right to protect ourselves with a force equal to that likely to be used against us, and that is lethal force. And we're talking guns here. So, as far as I'm concerned, we have a God-given right to have a gun to protect ourselves with if we need it or want it. That's all.
@@ -2185,31 +2215,37 @@ Clerical, just doing clerical work.
 What were they testing?
 
 [02:02:32] Caller 27:  
-What they didn't tell us. They told us they were that each of us was part of one of two groups, and one of us was going to be. I mean, they didn't tell us, but I knew the-
+What they didn't tell us. They told us they were that each of us was part of one of two groups, and one of us was going to be. I mean, they didn't tell us, but I knew the drill, because-
 
 [02:02:41] Art Bell:  
 So each little group got to drink some pink bubbling juice, and one group just got pink bubbling tainted juice, while the other-
 
 [02:02:50] Caller 27:  
-Actually, it was pills.
+Just pills, actually.
 
-[02:02:52] Art Bell:  
+[02:02:51] Art Bell:  
+It was pills?
+
+[02:02:52] Caller 27:  
 Pills.
 
-[02:02:53] Caller 27:  
-Yeah. And I assume that one group was the placebo group, and one group was yeah control, and that's the way it works. Yeah, right. Because I work in the department.
+[02:02:53] Art Bell:  
+Yeah.
+
+[02:02:55] Caller 27:  
+And I assume that one group was the placebo group, and one group was-
+
+[02:03:00] Art Bell:  
+Yeah, control, and that's the way it works. Yeah.
+
+[02:03:02] Caller 27:  
+Right, because I work in the department, so-
 
 [02:03:04] Art Bell:  
 Yes, and so what do you think happened?
 
 [02:03:07] Caller 27:  
-Nothing happened for, I'd say, a week, and then it started happening.
-
-[02:03:13] Art Bell:  
-Is that every?
-
-[02:03:14] Caller 27:  
-Well, not quite every night, but I'll say every two nights. Maybe no more than that. Maybe five or six times a week.
+Nothing happened for, I'd say, a week, and then it started happening. Is that every- Well, not quite every night, but I'll say every two nights. Maybe- no, more than that. Maybe five or six times a week.
 
 [02:03:20] Art Bell:  
 Hair began growing on your palms.
@@ -3311,7 +3347,13 @@ I'm telling you, it says it's him and his brother Fred.
 Are you serious?
 
 [02:50:37] Caller 39:  
-I'm serious as a heart attack. Those two guys, they go out in the desert and they take pictures of rocks. Okay. So whatever. I guess you know.
+I'm serious as a heart attack. Those two guys, they go out in the desert and they take pictures of rocks.
+
+[02:50:45] Art Bell:  
+Okay.
+
+[02:50:46] Caller 39:  
+So whatever. I guess you know.
 
 [02:50:47] Art Bell:  
 Well, you know, somebody famous once said that if you take two boards and nail them together in any certain way and take them out to a swap meet, eventually somebody will come along and buy them as an object of art.

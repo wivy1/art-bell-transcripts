@@ -179,13 +179,13 @@ Thank you.
 Where were we?
 
 [00:15:25] Edward A. Dames:  
-We were meandering about, and you were talking about some bolides, possible other things. You know, when we remote view, we don't make any preconceived. We have no preconceived notions or assumptions about what a target, a person, a place, a thing, an event may be, even though the reports will state unequivocally that that this was such and such or so and so, we as remote viewers, as professionals, to never go into a target or problem set with any preconceived notions about what something may be. Okay.
+We were meandering about, and you were talking about some bolides, possible other things. You know, when we remote view, we don't make any preconceived. We have no preconceived notions or assumptions about what a target, a person, a place, a thing, an event may be, even though the reports will state unequivocally that that this was such and such or so and so, we as remote viewers, as professionals, to never go into a target or problem set with any preconceived notions about what something may be.
 
 [00:16:05] Art Bell:  
-Are you an NFL fan?
+Okay. Are you an NFL fan?
 
 [00:16:07] Edward A. Dames:  
-I'm not a sports fan.
+I'm not a sports fan, Art.
 
 [00:16:08] Art Bell:  
 Uh huh. So then, would it be tough for you to view the winner of the Super Bowl?
@@ -359,7 +359,19 @@ In a very different way. In a very different. This skill has changed my life ver
 I'm still not sure that you have come back whole. the same Ed Dames from having remote viewed Satan.
 
 [00:23:18] Edward A. Dames:  
-Well, I think I'm a whole lot more whole than I was before I did that. Well, entered the gates of hell, figuratively speaking. Well, come back in one piece. It's a bigger piece.
+Well, I think I'm a whole lot more whole than I was before I did that.
+
+[00:23:25] Art Bell:  
+Well-
+
+[00:23:25] Edward A. Dames:  
+You know, you enter the gates of hell, figuratively speaking, you know, and-
+
+[00:23:29] Art Bell:  
+Well-
+
+[00:23:30] Edward A. Dames:  
+Come back in one piece, it's a bigger piece.
 
 [00:23:31] Art Bell:  
 You may be more whole because there's something else in you. I thought that was a really freaky thing for you to have done.
@@ -383,7 +395,13 @@ Ah, the answer to your first question is: We remote viewed- a team of remote vie
 Before releasing them.
 
 [00:26:15] Edward A. Dames:  
-Yeah, and the one reason that happened was I followed this vehicle into the Martian atmosphere, remote viewing, remote viewing this, and it began to bounce off the atmosphere. The atmosphere appears to be a whole lot different than planetary geophysicists have calculated. There wasn't a problem so much with the trajectory or the mission itself. The problem was not understanding the Martian atmosphere. This is not my guess. Not understanding the Martian atmosphere enough to be able to predict what would happen. This probe began to actually bounce off the atmosphere, jerk around, hitting like wave fronts, a very thick atmosphere, and it began to bounce up and down and bounce around, became disoriented. And every time it bounced, the trajectory changed. And if, as a remote viewer, you can actually see the sparks, the ablation, the surfaces begin to peel away on the spacecraft to the point where it became very hot. It looked like a locomotive that was trying to conduct an emergency stop, where the sparks fly off the rails. Right, right. That's what this thing looked like every time it bounced around in the atmosphere of Mars before it finally burned up completely. So I remoted particular event as well, and I conduct a double check on my own information. The current location of the Mars Polar Lander spacecraft, okay?
+Yeah, and the one reason that happened was I followed this vehicle into the Martian atmosphere, remote viewing, remote viewing this, and it began to bounce off the atmosphere. The atmosphere appears to be a whole lot different than planetary geophysicists have calculated. There wasn't a problem so much with the trajectory or the mission itself. The problem was not understanding the Martian atmosphere. This is not my guess. Not understanding the Martian atmosphere enough to be able to predict what would happen. This probe began to actually bounce off the atmosphere, jerk around, hitting like wave fronts, a very thick atmosphere, and it began to bounce up and down and bounce around, became disoriented. And every time it bounced, the trajectory changed. And if, as a remote viewer, you can actually see the sparks, the ablation, the surfaces begin to peel away on the spacecraft to the point where it became very hot. It looked like a locomotive that was trying to conduct an emergency stop, where the sparks fly off the rails.
+
+[00:27:36] Art Bell:  
+Right, right, right.
+
+[00:27:37] Edward A. Dames:  
+That's what this thing looked like every time it bounced around in the atmosphere of Mars before it finally burned up completely. So I remoted particular event as well, and I conduct a double check on my own information. The current location of the Mars Polar Lander spacecraft, okay?
 
 [00:27:57] Art Bell:  
 Yes.
@@ -704,10 +722,16 @@ I have said over and over again that Y2K events will be eclipsed by the sun by t
 To your credit, Ed, you have been saying this now. My God, as you said for two or three years, you've been saying that Y2K would be eclipsed by other events. Now, Y2K is only 23 days away. The solar maximum is also just about upon us, and what I said about 40% less ice at the Arctic-that's not it. It's a non-trivial event. Sheets of ice breaking off in the Antarctic and melting hunks the size of Rhode Island just breaking off. I mean, these are real events that are taking place right now, and you're saying they are effects from the sun. Is that correct?
 
 [00:53:51] Edward A. Dames:  
-That's correct. So I want to cover just these few things for really the last time. I've been saying this for years now, and I just want to review the bidding so that people are fully apprised of what to expect in the next couple of decades, particularly the next decade, and that's increased volcanism, a lot of new volcanoes, a lot of new volcanic activity, but more than that, that these that the activity of the sun will result in a tremendous amount of crop loss and loss of fresh water. Fresh water will be an extremely important thing consideration in the future. I'm in the Hawaiian Islands. There's a lot of fresh water here. Think about that. You know, if you really do want to move, fresh water is important. It's also important to live in a community where if the lights go out, you don't have to arm yourself. You know what I mean. But to get back to the geophysics here, crop loss. We're going to face a tremendous amount of crop loss. That means starvation. The first thing that will starve will be cattle. Cattle will starve, and then and I'll tell you what that will mean. It will mean that there'll be a lot less milk, and mothers will really have to start thinking ahead about alternatives to feed their babies, human babies. That's going to be very important very soon, because as crops fail, there won't you know cattle eat eat eat eat green things. Yeah,
+That's correct. So I want to cover just these few things for really the last time. I've been saying this for years now, and I just want to review the bidding so that people are fully apprised of what to expect in the next couple of decades, particularly the next decade, and that's increased volcanism, a lot of new volcanoes, a lot of new volcanic activity, but more than that, that these that the activity of the sun will result in a tremendous amount of crop loss and loss of fresh water. Fresh water will be an extremely important thing consideration in the future. I'm in the Hawaiian Islands. There's a lot of fresh water here. Think about that. You know, if you really do want to move, fresh water is important. It's also important to live in a community where if the lights go out, you don't have to arm yourself. You know what I mean. But to get back to the geophysics here, crop loss. We're going to face a tremendous amount of crop loss. That means starvation. The first thing that will starve will be cattle. Cattle will starve, and then and I'll tell you what that will mean. It will mean that there'll be a lot less milk, and mothers will really have to start thinking ahead about alternatives to feed their babies, human babies. That's going to be very important very soon, because as crops fail, there won't you know cattle eat eat eat eat green things.
 
 [00:55:33] Art Bell:  
-And I know it's been true in past droughts that a cattle, of course, can no longer be supported, and when they can't be, they are slaughtered for their meat.
+Yeah, and I-
+
+[00:55:34] Edward A. Dames:  
+As far as we know.
+
+[00:55:34] Art Bell:  
+I know it's true, it's been true in past droughts that cattle, of course, can no longer be supported, and when they can't be, they are slaughtered for their meat.
 
 [00:55:42] Edward A. Dames:  
 That's right, and there's going to be super droughts now, very, very quickly, and crops will fail very quickly, and as they do, the stresses on crops in terms of phytopathology and plant pathology, a lot of opportunistic microbial plant diseases will pop up and decimate crops. The things that are not crops that are not killed by drought will be decimated by microbial diseases, crop diseases and this is a very important consideration. That will happen fast, so and and soon. Yes, very soon. Beginning, beginning now, right now, and it will increase on exponentially in the out years. In the next century, you can look for a return of another ice age in the northern hemisphere, and that you're right on the money if you wrote about that. I did not read your new book yet. I don't even know if it's out on the stand.
@@ -1609,10 +1633,10 @@ Yeah, and then-
 Collective-
 
 [01:41:34] Caller 6:  
-Everybody- so everybody starts thinking along those lines. Oh yeah, that's going to happen, whether they know it or not. Yeah,
+Everybody- so everybody starts thinking along those lines. Oh yeah, that's going to happen, whether they know it or not.
 
 [01:41:38] Art Bell:  
-Oh no, it's a tremendous question. Ed, a sort of a subliminal thought injected into the collective unconscious, possible?
+Yeah. Yeah, oh no, it's a tremendous question. Ed, a sort of a subliminal thought injected into the collective unconscious, possible?
 
 [01:41:48] Edward A. Dames:  
 Well, I mean that's really in terms of memes and paradigms. Are you familiar with the concept of a meme? A modern concept. A meme is an idea, true or false, right or wrong, that gets started and picks up speed, and then it becomes the paradigm, the-
@@ -1713,10 +1737,10 @@ God, we're idiots. All right, here’s the fax. “Hi, Art. Sorry for the interr
 On Mars?
 
 [01:46:53] Art Bell:  
-Yes, below Mars,
+Yes. Mm-hmm. Below Mars, actually.
 
 [01:46:55] Edward A. Dames:  
-Actually. Yeah, very, very interesting things below Mars. Ancient and advanced, very interesting things. There are certain structures like this on Earth, Moon, own Moon too. So old, both on the surface and below below the surface.
+Yeah, very, very interesting things below Mars. Ancient and advanced, very interesting things. There are certain structures like this on Earth, Moon, own Moon too. So old, both on the surface and below below the surface.
 
 [01:47:13] Art Bell:  
 Old and new at the same time.
@@ -1830,10 +1854,13 @@ Yeah.
 You asked the question. See, our unconscious is like- it's like an iceberg, where our conscious awareness, the one that you're using right now, that part of your brain to listen to me and focus on what I'm saying, is only the tip of the iceberg. Our unconscious mind is all that surface area that that both the surface and the bulk below the liminal gate, and that is extremely knowledgeable about many, many things. Very very powerful. So we think we know a lot, but the unconscious portion of our mind is really the powerful one, and to be able to utilize that is what we teach people how to do.
 
 [01:53:10] Caller 8 (Tim):  
-Or yeah, sure. Or perhaps what's that old saying? Ask and Yeah, exactly.
+Or yeah, sure. Or perhaps what's that old saying? Ask and ye shall receive?
+
+[01:53:15] Art Bell:  
+Yeah, exactly.
 
 [01:53:16] Edward A. Dames:  
-Or shall be open unto ye.
+Knock and the door shall be open unto you. Yeah.
 
 [01:53:17] Art Bell:  
 Exactly. In other words, what you, your question could have been prompted by a precognitive experience. That's one certainly possible answer.

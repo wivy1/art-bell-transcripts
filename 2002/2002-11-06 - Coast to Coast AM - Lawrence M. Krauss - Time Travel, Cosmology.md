@@ -491,7 +491,13 @@ Well, you know, I've always been kind of a doubting Thomas on these big. There a
 Well, that's the thing, you know. If it walks like a duck and quacks like a duck, it's a duck. And if the world acts and functions as though such a conspiracy or such a structure were in place, then it may as well be true, even if in fact technically it isn't.
 
 [00:42:18] Art Bell:  
-All right, I appreciate your call, sir. It's an interesting immediate future we all face, isn't it?
+All right, I appreciate your call, sir.
+
+[00:42:20] Caller 6 (John):  
+You bet. Thank you.
+
+[00:42:20] Art Bell:  
+And it's an interesting immediate future we all face, isn't it?
 
 [00:42:24] Caller 6 (John):  
 Absolutely.
@@ -1436,7 +1442,19 @@ We. And we know that it didn't because of the fact that we life and many other f
 Well, yes, but what I'm saying is, perhaps this 3,600 years it would be a bit closer than it was last 3,600 years. That would change, would it not, some degree past pass.
 
 [02:05:16] Lawrence M. Krauss:  
-Yeah, I mean, it's not impossible. It's highly unlikely, but it's not impossible.
+Yeah, I mean, it's not impossible.
+
+[02:05:20] Art Bell:  
+Yes.
+
+[02:05:20] Lawrence M. Krauss:  
+It's highly unlikely,
+
+[02:05:21] Art Bell:  
+I see.
+
+[02:05:21] Lawrence M. Krauss:  
+But it's not impossible.
 
 [02:05:22] Art Bell:  
 I see.

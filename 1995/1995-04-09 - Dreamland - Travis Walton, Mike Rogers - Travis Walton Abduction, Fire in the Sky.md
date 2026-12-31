@@ -881,7 +881,13 @@ Well, not really. We all knew that we were telling the truth. There was no doubt
 And they wanted us to go down to the county seat, which we did the following day, and they had it all set up for us. They had a lie detector man up from Phoenix, DPS, state police polygraph operator. His name was Cy Gilson, and he looked like a mean guy. Yeah, we-
 
 [00:42:21] Art Bell:  
-See, and you know, in the movie, they made him look like Mister Friendly, and everybody said, 'He's the best. You'll be happy with this,' and all the rest of it.
+See, and you know, in the movie, they made him look like Mister Friendly, and
+
+[00:42:25] Mike Rogers:  
+Well-
+
+[00:42:25] Art Bell:  
+Everybody said, 'He's the best. You'll be happy with this,' and all the rest of it.
 
 [00:42:28] Mike Rogers:  
 He- today he sort of looks like Mister Friendly, you know, 20 years later. But back at the time, he looked pretty stern, and he acted real stern, and he was very intimidating.

@@ -636,6 +636,9 @@ Mm-hmm.
 [00:40:07] Caller 9:  
 And I think, and it's really interesting. That's also like their New Year, and so I was thinking maybe the millennium is the same type of thing, only on a much grander scale, and that's why we have like the quickening and all that, because like the spirit world and our world, like maybe the door is wider open or something because of the millennium.
 
+[00:40:25] Art Bell:  
+Hmm.
+
 [00:40:25] Caller 9:  
 Interesting, huh?
 

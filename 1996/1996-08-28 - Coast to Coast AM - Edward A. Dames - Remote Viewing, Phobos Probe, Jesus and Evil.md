@@ -1559,10 +1559,16 @@ Sure.
 And we can walk into that specific person and say, "You have the answer to this engineering problem or something else." In the case of AIDS, we really have looked at remote viewers have independently come up with at least three separate individuals worldwide. And there's mutually supporting data here that indicates that three individuals have three separate possible solutions, near-term solutions to the AIDS problem. Until we do this as a corporate contract, because there's so much work involved, we're really not going to be able to make a public statement about this or to go in and solve it.
 
 [02:02:42] Art Bell:  
-In other words, resources resources are important, and if you set your people to work, your company to work on a project, and you have no support for that, you are in essence doing charity work. Yeah, we're
+In other words, resources resources are important, and if you set your people to work, your company to work on a project, and you have no support for that, you are in essence doing charity work. And-
 
 [02:02:56] Edward A. Dames:  
-Capacity constrained, sure, and we do business like any other business, and there are very few corporate contracts that I will accept these days. Most of the time, as I've said in the past, in the earlier years of this company, I founded it in 1989, that we did a lot of corporate contracts. But now I almost insist that corporations send their chief scientists, engineers, or researchers to take the course of the problems are solved in house, and I send back a PSI TECH acting as a cadre. I send back trained professionals. But in some cases where we would anticipate a very important piece of work, for instance, a solution to the AIDS problem,
+Yeah, we're capacity constrained, and-
+
+[02:02:58] Art Bell:  
+Sure.
+
+[02:02:59] Edward A. Dames:  
+And we do business just like any other business, and there are very few corporate contracts that I will accept these days. Most of the time, as I've said in the past, in the earlier years of this company, I founded it in 1989, that we did a lot of corporate contracts. But now I almost insist that corporations send their chief scientists, engineers, or researchers to take the course of the problems are solved in house, and I send back a PSI TECH acting as a cadre. I send back trained professionals. But in some cases where we would anticipate a very important piece of work, for instance, a solution to the AIDS problem,
 
 [02:03:41] Art Bell:  
 Yes,

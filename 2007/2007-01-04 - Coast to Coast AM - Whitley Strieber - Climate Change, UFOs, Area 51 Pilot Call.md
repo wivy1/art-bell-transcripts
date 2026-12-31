@@ -191,7 +191,13 @@ That's my girlfriend.
 Ah, yes, sir. Where are you?
 
 [00:25:10] Caller 3 (Jimmy Joe) (recording):  
-Well, I'm up here from Fort Worth in my little airplane. It's a long easy. I built myself. It's a Bert Bruten design, with a forward canard. I'm not sure if you know the kind. An experimental aircraft. No, I'm not. Classified that, but not anymore.
+Well, I'm up here from Fort Worth in my little airplane. It's a Long-EZ I built myself. It's a Burt Rutan design, with a forward canard. I'm not sure if you know the kind. An experimental aircraft.
+
+[00:25:21] Art Bell (recording):  
+No, I'm not.
+
+[00:25:22] Caller 3 (Jimmy Joe) (recording):  
+Classified that, but not anymore.
 
 [00:25:23] Art Bell (recording):  
 No, tell me about it. What kind of airplane is it?

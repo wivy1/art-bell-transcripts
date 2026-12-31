@@ -686,13 +686,7 @@ What do you think about dreams?
 Well, dreams are the way. My experience of dreams is, it's the way the subconscious is trying to tell me what I'm repressing.
 
 [01:08:32] Caller 6:  
-Tell
-
-[01:08:32] John Hogue:  
-What?
-
-[01:08:32] Caller 6:  
-What repressing?
+Tell- what, repressing?
 
 [01:08:33] John Hogue:  
 Yes, I have the belief from meditating for 20 years that human beings are basically trained from day one to repress a lot of their truth and their feelings to survive in a world that wants theocrites. And so, when you start coming out of that, you suddenly realize that there's a whole lot of things that your subconscious is trying to tell you that because you don't find ways to express it or cathartic in a meditation or something to release it to see it, it it becomes many of the diseases and problems that that happen to people. And many of the people who suddenly freak out and kill a bunch of people with guns are people who hold up their rage all inside of them. Many of people who beat their wives and children are people that don't beat a pillow 20 minutes a day. I mean, if everybody beat a pillow 20 minutes a day, you would lose a lot of the rage that you would throw on your fellow man and woman.

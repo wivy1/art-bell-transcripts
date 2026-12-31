@@ -214,10 +214,7 @@ It allows you to. Yeah, because his money's coming in from and not from a grassr
 Well, I'm sure. I'm sure you don't doubt for one second he will come up with money if he has to send it himself. Steve, I hear you drawing breath like you want to say something.
 
 [00:24:53] Stephen Bassett:  
-Yeah, I want to add, I think an important comment. One of the things that's been lost in the television electioneering that we've become used to in the last 20 years is that elections in America aren't just about winning. They're really about ideas and about debate and talking to each other and talking to candidates and getting things out there. I can tell you that a great deal of the things we enjoy in this country were came to us because of ideas, concepts, and struggles of candidates that did not win elections. The media has made it so much about winning that we've lost sight of that. The money Heather is talking about, Doctor Harder is talking about $100,000.
-
-[00:25:34] Stephen Bassett:  
-Nothing. I invite your readers to consider this. Whoever
+Yeah, I want to add, I think an important comment. One of the things that's been lost in the television electioneering that we've become used to in the last 20 years is that elections in America aren't just about winning. They're really about ideas and about debate and talking to each other and talking to candidates and getting things out there. I can tell you that a great deal of the things we enjoy in this country were came to us because of ideas, concepts, and struggles of candidates that did not win elections. The media has made it so much about winning that we've lost sight of that. The money Heather is talking about, Doctor Harder is talking about $100,000. Nothing. I invite your readers to consider this. Whoever they think-
 
 [00:25:38] Art Bell:  
 I have listeners, Steve.
@@ -542,8 +539,11 @@ And here is another example. And this is these are the two strongest questions, 
 [01:01:45] Richard C. Hoagland:  
 If enough ordinary folks, the people who got the pictures of Mars, you know, through the activities of this program, if they were to stand up these town meetings in the next six days and ask every one of the candidates, particularly John McCain, and I'll get to why John McCain is a critical part of this strategy in a couple of minutes, you would see a remarkable set of things happen in the entire election. People would be forced to address both internally and externally, the concept of the national security state-that major players, both in the intelligence community, the defense community, the astronaut community-are making extraordinarily serious, documented accusations, and nothing is being done.
 
-[01:02:31] Richard C. Hoagland:  
-That's right. Let's focus now on McCain. Senator McCain is especially vulnerable for two reasons, and this is why. If you all went to McCain's and asked these questions, I guarantee you, you will get explosive, positive results. I mean, this is a minimalist effort with a maximum, you know, effect for very few dollars. I mean, you know, what what what's a tenth of a tank of gas to go and go to a town meeting in the next few days?
+[01:02:31] Art Bell:  
+That's right.
+
+[01:02:32] Richard C. Hoagland:  
+Let's focus now on McCain. Senator McCain is especially vulnerable for two reasons, and this is why. If you all went to McCain's and asked these questions, I guarantee you, you will get explosive, positive results. I mean, this is a minimalist effort with a maximum, you know, effect for very few dollars. I mean, you know, what what what's a tenth of a tank of gas to go and go to a town meeting in the next few days?
 
 [01:02:55] Art Bell:  
 I can guess. I know what it is.
@@ -750,7 +750,10 @@ First of all, I think you need 19.5 questions.
 19.5, no question about that, yeah.
 
 [01:21:12] Peter Gersten:  
-If you have that number, then you can be sure that they will be asked. Well, in about 11 days, knock on wood, I will be appearing in the U.S. District Court in Phoenix, Arizona, to argue CAUS's position against the Department of Defense's motion to dismiss the lawsuit involving those objects that you saw, Art, triangles that fly in our skies.
+If you have that number, then you can be sure that they will be asked. Well, in about 11 days, knock on wood, I will be appearing in the U.S. District Court in Phoenix, Arizona, to argue CAUS's position against the Department of Defense's motion to dismiss the lawsuit involving those objects that you saw, Art.
+
+[01:21:32] Art Bell:  
+Triangles that fly in our skies.
 
 [01:21:34] Peter Gersten:  
 Yeah. The issue will be whether the Department of Defense did a reasonable search, and hopefully, unlike the Army lawsuit that CAUS brought involving Colonel Corso that was dismissed a week before I was scheduled to argue the case. This case will not be dismissed, and I will be arguing.
@@ -1083,8 +1086,11 @@ Subject to the Freedom of Information Act,
 [01:46:29] Stephen Bassett:  
 And and possibly, and this is where it gets interesting. If it's possible to use NASA's relationship with JPL as a basis to try to get at JPL documents with respect to the last three Mars missions, and particularly the one that filmed Cydonia, that could be very intriguing. And I would encourage you to do it. One reason being that the public is a little less sympathetic to FOIs at the Defense Department, Army, intelligence agencies, because they sort of know that well, you know, we have to have our secrets and we all keep them safe. NASA is a civilian, supposedly space agency doing science, and I think they'd be much more supportive of efforts to get information about extremely interesting stuff. And and upset if you get the same kind of stonewalling that you're getting from the agent and military agencies. So, you know, I would certainly encourage you to come up with some good, cleverly done FOIAs targeting NASA and, if possible, JPL.
 
-[01:47:25] Richard C. Hoagland:  
-Well, NASA, go ahead, Peter.
+[01:47:24] Peter Gersten:  
+Well-
+
+[01:47:24] Richard C. Hoagland:  
+Well, NASA- Go ahead, Peter.
 
 [01:47:25] Peter Gersten:  
 Richard's idea last year to take a look at NASA was the inspiration to bring the lawsuit under Article Four, Section Four, because basically Richard said to me, Peter, you have to think creatively, and unfortunately at that time my focus wasn't with NASA; it was with the Department of Defense and alien abductions and so forth. But I think now I'm getting several emails from some of the CAUS members saying, why don't we take a look at NASA? You know, what's going on with all these missions to Mars that are failing?
@@ -1111,9 +1117,15 @@ I have to get up early. I have to go to visit a death row inmate tomorrow.
 Oh my.
 
 [01:48:09] Richard C. Hoagland:  
-All right. I'm going to lay a bombshell about missing missions after the top of the hour. All right. I got a couple of things.
+All right. I'm going to lay a bombshell about missing missions after the top of the hour.
 
 [01:48:13] Art Bell:  
+All right. Peter-
+
+[01:48:13] Stephen Bassett:  
+I got a couple of things.
+
+[01:48:14] Art Bell:  
 All right. All right. Stephen, then hold on. Peter, thank you very much and good night.
 
 [01:48:17] Peter Gersten:  
@@ -1934,10 +1946,10 @@ It's not quite opposite. So look at the geometry. If the Mars Polar Lander is on
 Which means if they're timing it for optimum reception from the South Polar site, they actually might have by accident picked up the faint signal coming around the bend from where it really is.
 
 [02:29:31] Art Bell:  
-Well, it's a possibility. I know those telescopes are hard to get time on, so they would probably only listen at a specific time. And you're saying they ought to vary that a little bit. All right, I've got it. First-time caller line. You're on the air with Richard C. Hoagland.
+Well, it's a possibility. I know those telescopes are hard to get time on, so they would probably only listen at a specific time. And you're saying they ought to vary that a little bit. All right, I've got it. First-time caller line. You're on the air with Richard C. Hoagland. Hi.
 
-[02:29:47] Caller 1:  
-Hi. Yeah, I'm me calling from Gainesville, Florida.
+[02:29:48] Caller 1:  
+Yeah, me calling from Gainesville, Florida.
 
 [02:29:52] Art Bell:  
 Okay.
@@ -1981,13 +1993,13 @@ Correct.
 All right, wildcard line. You're on the air with Richard C. Hoagland.
 
 [02:31:45] Caller 2 (Missing Learjet Tim):  
-Ah, Richard, it's missing Learjet Tim calling from Cold Lake, Alberta, Canada.
+Ah, Richard, Art, it's missing Learjet Tim calling from Cold Lake, Alberta, Canada.
 
 [02:31:50] Art Bell:  
-Yes.
+Yes. Long, long story.
 
-[02:31:51] Caller 2 (Missing Learjet Tim):  
-Long, long story. That's a long story. We, I'm on an airbase up here in Canada, a regular caller to our show, and I've been on, well, I don't know, four times in the last couple months, and I've been maintaining that the MPL landed and was there, and mildly trashed by Art, who said it burned up the atmosphere. But I hope I'm vindicated here within the next couple days.
+[02:31:52] Caller 2 (Missing Learjet Tim):  
+Yeah, that's a long story. We, I'm on an airbase up here in Canada, a regular caller to Art's show, and I've been on, well, I don't know, four times in the last couple months, and I've been maintaining that the MPL landed and was there, and mildly trashed by Art, who said it burned up the atmosphere. But I hope I'm vindicated here within the next couple days.
 
 [02:32:10] Richard C. Hoagland:  
 But it may take longer. But yeah, this see, well, when I read this, is, there's just too much coincidence about this. I think that we've got honest guys and dishonest guys, and the honest guys has figured out they've been snookered. Frankly, I don't think this was accidental. I don't think Linscott just because he had nothing better to do was looking for this signal, and I think that he persisted in a way that had to politically get through the system to get the right kind of test. And the fact that he's not himself holding a press conference tonight is because now that he's got a signal and he's got proof in hand that this thing is not gone, he's got a real problem. What the hell really happened?
@@ -2527,7 +2539,7 @@ Yes, sir. Richard, it's great pleasure to speak with you again. This is John Vin
 Hi, John.
 
 [02:57:13] Caller 6 (John Vincent Sanders):  
-Again for helping me with that Fate magazine article in 1998, it was a big success. I'd like to suggest to you an alternative scenario for why NASA astronauts might be training in Arctic conditions. Okay, as you know, there's the U.S. Air Force and Boeing Space Systems were trying to develop a mini shuttle called the X-48, and also there's the ongoing X-33 VentureStar program, Lockheed Martin. Right. Now the Air Force has wanted its own private space fleet for years, going all the way back to the old Boeing X-20 and Dyna-Soar,
+Thank you again for helping me with that Fate magazine article in 1998, it was a big success. I'd like to suggest to you an alternative scenario for why NASA astronauts might be training in Arctic conditions. Okay, as you know, there's the U.S. Air Force and Boeing Space Systems were trying to develop a mini shuttle called the X-48, and also there's the ongoing X-33 VentureStar program, Lockheed Martin. Right. Now the Air Force has wanted its own private space fleet for years, going all the way back to the old Boeing X-20 and Dyna-Soar,
 
 [02:57:47] Richard C. Hoagland:  
 Which was X-20,

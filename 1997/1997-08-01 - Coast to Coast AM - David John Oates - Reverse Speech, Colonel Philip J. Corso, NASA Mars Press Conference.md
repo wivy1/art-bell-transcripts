@@ -1098,8 +1098,11 @@ That's right.
 [01:16:21] David John Oates:  
 He's describing it now.
 
-[01:16:23] Philip J. Corso (recording):  
-How big would you say this creature was? Well, it wasn't even 5 feet tall. In fact, I thought it was a small child when I first saw it.
+[01:16:23] Art Bell (recording):  
+How big would you say this creature was?
+
+[01:16:25] Philip J. Corso (recording):  
+Well, it wasn't even 5 feet tall. In fact, I thought it was a small child when I first saw it.
 
 [01:16:29] David John Oates:  
 And backwards he says it was so real. Real, little bit on. Real,

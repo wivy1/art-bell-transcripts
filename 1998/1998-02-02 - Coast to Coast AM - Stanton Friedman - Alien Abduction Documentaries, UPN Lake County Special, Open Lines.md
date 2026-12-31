@@ -563,7 +563,13 @@ No, that's going to be that was going to be my next point.
 I mean, you know, you'd be knocking on the door and there'd be no answer.
 
 [00:36:01] Caller 9:  
-Oh, absolutely not. I mean, and they when they televised this and they talked about how this underground installation was for the Congress and the presidential people and how they had enough food and water the last 25 years down there. They had pools. They had electric subways
+Oh, absolutely not. I mean, and they when they televised this and they talked about how this underground installation was for the Congress and the presidential people and how they had enough food and water to last 25 years down there. They had pools.
+
+[00:36:17] Art Bell:  
+That's it.
+
+[00:36:18] Caller 9:  
+They had electric subways
 
 [00:36:19] Art Bell:  
 Hardened against brimstone.
@@ -1847,13 +1853,31 @@ Well, I don't think anybody knows. The number that I saw was that, as of that Sa
 No, I've just had the reaction of people like this.
 
 [02:25:45] Caller 18 (Nikki):  
-It was that this was a home video, and you couldn't even see the credits at the end. It was like the newscast, like you were mentioning before. The screen stuff. Yeah, yeah, and the minute I saw it, I said, "Oh, come on, please." Yeah, that's right. It was just bad acting. I mean, even the little girl; she looked like she was like so bored.
+It was that this was a home video, and you couldn't even see the credits at the end. It was like the newscast, like you were mentioning before.
+
+[02:25:53] Stanton Friedman:  
+The split-screen stuff, yeah.
+
+[02:25:54] Caller 18 (Nikki):  
+Yeah, and the minute I saw it, I said, "Oh, come on, please."
+
+[02:25:58] Stanton Friedman:  
+Yeah, that's right. I-
+
+[02:25:58] Caller 18 (Nikki):  
+It was just bad acting. I mean, even the little girl; she looked like she was like so bored.
 
 [02:26:03] Stanton Friedman:  
-Yeah, it's unbelievable. It wasn't well done. Let's face it.
+Yes.
+
+[02:26:04] Caller 18 (Nikki):  
+Unbelievable.
+
+[02:26:06] Stanton Friedman:  
+It wasn't well done. Let's face it. On the other hand, it clearly wasn't a home movie.
 
 [02:26:08] Caller 18 (Nikki):  
-On the other hand, it clearly it was the worst acting I've ever seen since my last school play or something. Unbelievable.
+Yeah, it was-it was the worst acting I've ever seen since my last school play or something. Unbelievable.
 
 [02:26:15] Art Bell:  
 Well, there you go, Stan. There's a typical reaction for you.

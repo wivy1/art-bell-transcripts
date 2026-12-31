@@ -3542,16 +3542,28 @@ Well, all of you consult your doctor before doing any of this. But it worked for
 But it worked for me. My feet finally turned gray, and large patches of dead skin fell off.
 
 [03:41:15] Art Bell:  
-Well, I don't know if that sounds so attractive. Your feet- your feet turn gray.
+Well, I don't know if that sounds so attractive. Your feet-
 
-[03:41:19] Caller 25:  
-Well, where the
+[03:41:18] Caller 25:  
+Well-
 
-[03:41:20] Art Bell:  
-Beta carotene, you would think they turn orange.
+[03:41:18] Art Bell:  
+Your feet turn gray?
+
+[03:41:20] Caller 25:  
+Well, where the rash was, it turned gray.
+
+[03:41:21] Art Bell:  
+With that much beta carotene, you would think they'd turn orange.
 
 [03:41:25] Caller 25:  
-I never got up high enough with the beta carotene to turn orange. A million units, that's a lot. Yeah, that's a lot, but it was eaten up by the microorganism.
+I never got up high enough with the beta carotene to turn orange.
+
+[03:41:31] Art Bell:  
+A million units. That's a lot.
+
+[03:41:33] Caller 25:  
+Yeah, that's a lot, but it was eaten up by the microorganism.
 
 [03:41:38] Art Bell:  
 So, so your feet turned gray, and all the skin fell off.

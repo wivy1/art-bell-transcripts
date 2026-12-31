@@ -564,13 +564,25 @@ They're actually they're done with a combination of recorders. You know, there's
 No kidding.
 
 [00:57:21] Brendan Cook:  
-So
+So, I -
 
 [00:57:22] Art Bell:  
-With, or I guess with a microphone. Okay.
+With, or I guess with a microphone -
 
 [00:57:25] Brendan Cook:  
-Yeah, definitely with an external mic.
+Oh, yeah.
+
+[00:57:25] Art Bell:  
+Right?
+
+[00:57:25] Brendan Cook:  
+Yeah.
+
+[00:57:25] Art Bell:  
+So -
+
+[00:57:25] Brendan Cook:  
+Definitely with an external mic.
 
 [00:57:27] Art Bell:  
 So now beginning to use a laptop, in other words, going directly to hard drive, right?
@@ -2012,6 +2024,9 @@ This voice was recorded. It says, "Be careful."
 [02:23:59] Brendan Cook:  
 Okay. This is another child, I believe.
 
+[02:24:01] Barbara McBeath:  
+Oh, yeah.
+
 [02:24:01] Art Bell:  
 Oh, again! All right.
 
@@ -2037,6 +2052,9 @@ Please come and talk with us.
 Be careful.
 
 [02:24:27] Unknown Speaker 13 (recording):  
+Be careful.
+
+[02:24:32] Unknown Speaker 13 (recording):  
 Be careful.
 
 [02:24:34] Art Bell:  
@@ -2493,7 +2511,13 @@ I have a brother who is an electronics genius, and I have really tried to take t
 Very good question.
 
 [02:43:12] Brendan Cook:  
-I do actually. If you could, he'd actually ask that we don't give his name out publicly. Okay. If you can email me, I will. I will give you his email address, and you can contact him.
+I do actually. If you could - he'd actually asked that we don't give his name out publicly.
+
+[02:43:18] Caller 10:  
+Okay.
+
+[02:43:19] Brendan Cook:  
+If you can email me, I will give you his email address, and you can contact him.
 
 [02:43:25] Caller 10:  
 I tried to email you regarding this. How do I put in the subject line so I can really get your attention?
@@ -2625,7 +2649,13 @@ See, that's not what I heard at all. I heard her saying like hello back, as if t
 Really?
 
 [02:47:34] Caller 12 (Laurie):  
-Yeah. I mean, I don't know if she could play it again, but I didn't hear at all what you guys thought. It sounded like she said either like hello there or well hello there.
+Yeah. I mean, I don't know if she could play it again, but -
+
+[02:47:37] Art Bell:  
+Right.
+
+[02:47:37] Caller 12 (Laurie):  
+I didn't hear at all what you guys thought. It sounded like she said either like hello there or well hello there.
 
 [02:47:42] Art Bell:  
 Really?

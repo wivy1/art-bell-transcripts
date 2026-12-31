@@ -1675,10 +1675,10 @@ And I've seen that thing three times or more in my life.
 Well, you're in good company. A lot of people have seen it. We've had a million calls.
 
 [01:39:46] Caller 24:  
-Yeah. Okay. I don't know. I just called because I believe that that thing that that guy shot was real. Yeah,
+Yeah. Okay. I don't know. I just called because I believe that that thing that that guy shot was real.
 
 [01:39:54] Art Bell:  
-I do too. I don't. I don't. I don't blame him. I understand his reaction now. You know, he went on the air for 30 minutes. He was very. I had to talk to him very hard and talk him into going on the air, and I did, and now he's regretting it. And had he you know sat up and listened to the show, which is logical, he would do. He probably wasn't able to get sleep. I can understand. He's getting cold feet here.
+Yeah, I do too. I don't. I don't. I don't blame him. I understand his reaction now. You know, he went on the air for 30 minutes. He was very. I had to talk to him very hard and talk him into going on the air, and I did, and now he's regretting it. And had he you know sat up and listened to the show, which is logical, he would do. He probably wasn't able to get sleep. I can understand. He's getting cold feet here.
 
 [01:40:19] Caller 24:  
 Yeah. I've got tempted to shoot that thing a couple times, but I mean, I'd get in trouble up here, you know. Get in trouble for anything for shooting a moose off. You know, you just shoot a moose, you get in a little trouble. So he never hurt me, so I just left it alone.
@@ -2202,10 +2202,10 @@ It's off now.
 That's good.
 
 [02:00:35] Caller 33 (Ron):  
-Okay, calling about the gentleman. They called in about the Bigfoot.
+Okay, calling about the gentleman that called in about the Bigfoot.
 
 [02:00:39] Art Bell:  
-Yes.
+Yes, uh-huh.
 
 [02:00:40] Caller 33 (Ron):  
 First of all, I want to say that I totally believe that these things could be possible. The problem with his story is, if I may, is that, but going from the end forward, he described this thicket as 150 feet by 50 feet. Did he not?
@@ -2214,7 +2214,7 @@ First of all, I want to say that I totally believe that these things could be po
 Well, he said he was 50 feet into it, and that it was only what 4 or 5 feet tall, something like that.
 
 [02:01:05] Caller 33 (Ron):  
-Well, I think he described the side in it being about 150 feet long, 50 feet.
+Well, I think he described the side in the ravine of 150 feet long, 50 feet wide.
 
 [02:01:10] Art Bell:  
 In totality, yes, but he only went 50 feet in.
@@ -2349,10 +2349,10 @@ Sure.
 That it's a true story, and it's an opportunity to finally find out.
 
 [02:10:43] Caller 34 (Brett):  
-You know, people who face death in such a way like that don't tend to lie about it,
+You know, people who face death in such a way like that don't tend to lie about it, you know.
 
-[02:10:49] Art Bell:  
-You know. Yeah, yeah. I mean, you know, you can never tell. I mean, people might make up a story, but you could almost feel it. You almost had. I just, you know, it's hard. Maybe I'm just too naive. Some lady called yesterday said I'm real.
+[02:10:51] Art Bell:  
+Yeah, yeah. I mean, you know, you can never tell. I mean, people might make up a story, but you could almost feel it. You almost had. I just, you know, it's hard. Maybe I'm just too naive. Some lady called yesterday said I'm real.
 
 [02:11:04] Caller 34 (Brett):  
 Yeah, but he had a believability in his voice.
@@ -2923,7 +2923,7 @@ All right, we'll see what we can find out. Thank you. I'll get a report later to
 All right, the last communication from Bugs is as follows: Artie Bullet Green could have been seventy five. I don't remember. I know that I use a Sierra boat tail bullet, whatever that is, I don't know. But he says, "I know I use a Sierra boat tail bullet." I have not shot a weapon since that time. I sold all my rifles, all my pistols. I'll write the entire story in detail to you tomorrow and fax it to you. Then my fax machine is just absolutely burning up with people. It's sort of come down to people arguing with people, callers arguing with callers here, and it's beginning to remind me of the Kennedy assassination discussions that have gone. In other words, we're getting away from the original story that Bugs told, and we're getting into sort of an argument about the minutia, the detail, and I'm not sure that that is that important as you try to judge the story. Don in Escondido writes out of the Midway reloading catalog, Barnes rifle bullets, 243 caliber, goes to 150 grain, 300 Weatherby magazine, 30 caliber bullet weights up to 250 grain. Also Speer bullets, whatever those are, to 105 grain in 243 caliber, page 36. Sierra bullets go up to 107 grains in 243 caliber, page 37. So, who knows? Art, the solution to your Bigfoot problem is easy. Bugs should return to the burial site and mark it with spray paint. He should then mail you a detailed map so that you can remail it to the Bigfoot organization. This will keep bugs completely anonymous. Nothing would reveal his identity: no name, no mailing point, no nothing but a map. Dave in Independence, Missouri. I suppose that's possible, but the sense, and I'm just going to give you the sense that I get from this man, is that he wants it settled in his life. I guess he doesn't want to, at least ultimately, anonymously talk about this. He wants to get it behind him. At least that's the sense that I have of it. Then this art. Now, see, there's more of it. Listen to this art. The guy on now, referring to a caller he heard, I guess, is full of it. You can buy 125 grain bullets from Sierra. Why meat hunters or varmint hunters would carry a 300 Weatherby, I guess, is in question. But indeed, you could get such a gun. I don't know if you're going to be out hunting. I would assume that you'd have a variety of calibers with you. Or this. Good morning, Art. I'm just giving you a sense of some of what's coming in. I couldn't possibly read all of them. I've hunted since I was nine years old. I'm 48 now. I've been around firearms all my life and have hunted many North American big game animals. The phone conversation with Bugs sounds very real. I shoot a Winchester 300 mag, which is very close to the 300 Weatherby mag. Even with a hard impact of a high-velocity, heavy-grain bullet, animals can still run for some distance. The ideal shot most hunters try for is a long shot, if possible, unless the bullet impacts the backbone, which would immobilize the animal immediately. An animal can run a long distance. Usually, after the impact of the first bullet, the animal's adrenaline kicks in, and in the following shots, unless bones are hit, seem to have very little effect. With reference to the caller that stated that the impact of a bullet would not knock the animal back three or four feet, I have a video of 200-pound deer actually being lifted off their feet and knocked back at least three feet. Gentleman may have been a sniper, but apparently he's not shot any live animals? Bug story sounds very credible. He's either done his homework well, or it really happened. Wade in Idaho. Art heard the story about the Bigfoot. Quite impressive. Just a couple of questions. Why did it take him 23 years to come forward with this incredible information? Why didn't they anonymously notify the authorities? Well, first of all, they are not involved in this at that point. At this point, if you listen to his story, the other two are not part of what he has had to say so far, and in fact, he needs to check with them before he goes very much further with this. And as far as why come forward after all these years, well, there's been a lot of that lately, hasn't there? People coming forward after a lot of years, and you always say why, and there's there really is an answer to it. It's the one I gave last hour, and I'll give you again now. As you get older, you begin to review your life. It is a very natural process, and when you're 20 or 30, you don't think so, but I can assure you, as you reach the midway point, you will begin to review what you've done in your life. Things weigh upon you. You're not alone. It will happen to all of us, or nearly all of us. And so I understand it personally. Or this finally, and I'll hold it at that. Art the Bigfoot story was told sincerely. Forty-four mag hitting a 350-pound object is like me throwing you a bowling ball. The law of physics says you will be moved backward a few feet. So it just goes on and on. You know we're going to argue over the minutia of this, and I'm not sure that the grain weights and all the rest of it, or how he recalled it, were that important. And he said that, in essence, himself in this last communication, could have been. He said, "This is a guy who, over two decades ago, stopped using guns, sold his guns." You're back on the air again. Thank you for waiting.
 
 [02:48:23] Caller 38 (Mark):  
-Hey, thanks, Art. With regard to the 44, hey, I believe that, and I really think this guy's story is credible. But you know, the data I have on a 220 grain, and he says he's the 280 grain bullet with that 300 Weatherby.
+Hey, thanks, Art. With regard to the 44, hey, I believe that, and I really think this guy's story is credible. But you know, the data I have on a 220 grain, and he says he used the 280 grain bullet with that 300 Weatherby.
 
 [02:48:40] Art Bell:  
 Yeah.
@@ -2941,15 +2941,27 @@ Which is, I mean, that's a lot of energy.
 Yep.
 
 [02:48:49] Caller 38 (Mark):  
-He's talking that they each shot him four times. They shot the Bigfoot four times.
+He's talking that they each shot him four times.
 
 [02:48:53] Art Bell:  
 Yep.
 
-[02:48:55] Caller 38 (Mark):  
-I just well, it would. The problem I have.
+[02:48:53] Caller 38 (Mark):  
+They shot the Bigfoot four times.
+
+[02:48:54] Art Bell:  
+Yep.
+
+[02:48:56] Caller 38 (Mark):  
+I just-
 
 [02:48:57] Art Bell:  
+Well, it would-
+
+[02:48:57] Caller 38 (Mark):  
+That's the only other problem I have.
+
+[02:48:58] Art Bell:  
 It would depend, like the fax I just got through. It would depend on where hits were made.
 
 [02:49:03] Caller 38 (Mark):  
@@ -2995,10 +3007,16 @@ Right. You going to replay it again tomorrow night?
 I am.
 
 [02:51:54] Caller 43 (Randy):  
-Yeah. Well, I'll be sure to catch that.
+Yeah. Well, I'll make sure to catch that.
 
-[02:51:55] Art Bell:  
-All right, sir. Okay. Right. Take care. Yes, the answer to that is yes, and I hope that some of you will crank out recorders. I know that you didn't expect it tonight. I didn't, so you weren't prepared for it. Tomorrow night, get out your recorders. Fine, record it, tear it apart, listen to it. At least that way, you'll have the facts, or you'll have them as they were given. And so we don't have to try to remember what he said. We'll hear again what he said, and you'll be able to record it. And if you wish, transcribe it and tear it apart. East of the Rockies, you're on the air.
+[02:51:56] Art Bell:  
+All right, sir.
+
+[02:51:56] Caller 43 (Randy):  
+Appreciate it, Art.
+
+[02:51:57] Art Bell:  
+Thanks. Take care. Yes, the answer to that is yes, and I hope that some of you will crank out recorders. I know that you didn't expect it tonight. I didn't, so you weren't prepared for it. Tomorrow night, get out your recorders. Fine, record it, tear it apart, listen to it. At least that way, you'll have the facts, or you'll have them as they were given. And so we don't have to try to remember what he said. We'll hear again what he said, and you'll be able to record it. And if you wish, transcribe it and tear it apart. East of the Rockies, you're on the air.
 
 [02:52:37] Caller 44:  
 Yes, I'm calling about the Bigfoot story.

@@ -62,7 +62,7 @@ Yes, that is what I'm trying to figure out. And as the very brief captions point
 What do you figure such an operation would cost?
 
 [00:11:53] Peter Davenport:  
-Well, I have pinned it out, and this is why the whole thing is a bit mysterious. It's got to be a $1 million operation. Those whales consume, I'm told, between 20 and 50 kilograms of fish every day in captivity, and that fish runs, let's say, in rough round figures, between $1 and $2 per pound. So we're talking hundreds of dollars per day of board for these or these organisms, these whales, and there are about 12 to 16 of them. Now, it is unexplained at this point who picked up the tab for those whales, but even at this early part or early point in their rehabilitation, it looks like a government job. I know a very few organizations, let's say, aquariums, that have that kind of budget to commit to the resurrection of whales, only to release them 13 months ago.
+Well, I have pinned it out, and this is why the whole thing is a bit mysterious. It's got to be a $1 million operation. Those whales consume, I'm told, between 20 and 50 kilograms of fish every day in captivity, and that fish runs, let's say, in rough round figures, between $1 and $2 per pound. So we're talking hundreds of dollars per day of board for these or these organisms, these whales, and there are about 12 to 16 of them. Now, it is unexplained at this point who picked up the tab for those whales, but even at this early part or early point in their rehabilitation, it looks like a government job. I know a very few organizations, let's say, aquaria, that have that kind of budget to commit to the resurrection of whales, only to release them 13 months ago, or 13 months later.
 
 [00:12:51] Art Bell:  
 Our government, our government is not like that. They're not in the whale saving business.
@@ -1022,10 +1022,10 @@ This is a horrid thing to contemplate, Pamela. But has it occurred to you that t
 Well, obviously.
 
 [01:17:41] Art Bell:  
-Obviously, on to you that these men may have snooped, peeped, recorded your encounter with Mr. Reptile here.
+Obviously, on to you that these men may have snooped, peeped, recorded your encounter with Mr. Reptile here. And-
 
 [01:17:57] Pamela Stonebrooke:  
-I tell you, Art, the research that I've been doing has been pretty heavy since we since I first became aware of this. And I know that many people that have had military abductions right after going public. And I've had a couple experiences that are actually almost too scary to talk about. And I know that it happens. I have a couple theories about it. I've been researching mind control, and have found out some pretty startling things about you know the disposal program for the mind control victims who are implanted with extraterrestrial abduction experiences to cover covert operations they might that they might have been involved in, and so many records are destroyed once they're disposed of. I mean, it's very possible that on one hand they're muddying the waters of research for abduction because they've already set the ridicule campaign for abduction in action. That was a planned scheme on their part to discredit all of us.
+I've- I tell you, Art, the research that I've been doing has been pretty heavy since we since I first became aware of this. And I know that many people that have had military abductions right after going public. And I've had a couple experiences that are actually almost too scary to talk about. And I know that it happens. I have a couple theories about it. I've been researching mind control, and have found out some pretty startling things about you know the disposal program for the mind control victims who are implanted with extraterrestrial abduction experiences to cover covert operations they might that they might have been involved in, and so many records are destroyed once they're disposed of. I mean, it's very possible that on one hand they're muddying the waters of research for abduction because they've already set the ridicule campaign for abduction in action. That was a planned scheme on their part to discredit all of us.
 
 [01:19:03] Art Bell:  
 Well, you know, I really can't accept a couple of things that happened to me that are too scary to talk about. I'm going to have to try and pry that from you, of course.
@@ -1322,16 +1322,22 @@ I know. Well, that's what the mind control people say, but I really, I can't bel
 As a matter of fact, a man out there, even me, might choose to believe that the reason you said you prefer the lizard guy to human guys is because of mind control.
 
 [01:33:52] Pamela Stonebrooke:  
-Well, the thing is, extraterrestrials, I'm sure, have much have as much power as the government to mind control. I mean, let's get real here. The mind control program has been ongoing since World War II. Over 800 German scientists were brought here after the war and filtered into the mind control program. And our tax dollars are paying for this.
+Well, the thing is, extraterrestrials, I'm sure, have much have as much power as the government to mind control. I mean, let's get real here. The mind control program has been ongoing since World War II. Over 800 German scientists were brought here after the war and filtered into the mind control program.
 
-[01:34:19] Art Bell:  
+[01:34:16] Art Bell:  
+Mm-hmm. MKUltra.
+
+[01:34:17] Pamela Stonebrooke:  
+And our tax dollars are paying for this.
+
+[01:34:20] Art Bell:  
 MKUltra.
 
-[01:34:20] Pamela Stonebrooke:  
-That's one of 147 arts that we don't know about.
+[01:34:21] Pamela Stonebrooke:  
+That's one of 147, Art, that we don't know about.
 
 [01:34:27] Art Bell:  
-147 programs.
+147 programs?
 
 [01:34:29] Pamela Stonebrooke:  
 Yeah, that's what we know about.
@@ -2540,7 +2546,13 @@ Yes,
 You yes, my driveway right now with a crown of thorns. You know.
 
 [02:11:53] Art Bell:  
-No, you should absolutely go into it. I mean, I mean, will you tell me? Will you tell me one of your scary episodes? How Pamela? Can it be any worse than having grays? Than having I mean, if there was a sexual coupling, then of all there could be. I mean, it's an important thing to understand whether a reproduction can occur between different races of beings.
+No, you should absolutely go into it. I mean, I mean-
+
+[02:11:58] Pamela Stonebrooke:  
+Will you tell me? Will you tell me one of your scary episodes if I do?
+
+[02:12:02] Art Bell:  
+How, Pamela, can it be any worse than having grays? Than having I mean, if there was a sexual coupling, then it follows there could be- I mean, it's an important thing to understand whether a reproduction can occur between different races of beings.
 
 [02:12:22] Pamela Stonebrooke:  
 Yeah.
@@ -2549,10 +2561,10 @@ Yeah.
 Yeah, I mean, the grays are-they may have just done some sort of artificial insemination, but this is an entirely different matter. So did you bear a half lizard?
 
 [02:12:35] Pamela Stonebrooke:  
-I suspect because I had a false pregnancy last November, and it was the first time that I had-I had had the other false pregnancies 10 years ago, and I didn't think anything of them because I thought I was doing too many drugs and I just sluffed it all off. But this time, I was consciously aware of my experiences.
+I suspect because I had a false pregnancy last November, and it was the first time that I had-I had had the other false pregnancies 10 years ago, and I didn't think anything of them because I thought I was doing too many drugs and I just sluffed it all off. But this time, I was consciously aware of my experiences, and I was freaked out.
 
-[02:12:52] Art Bell:  
-You were doing-you were doing drugs?
+[02:12:53] Art Bell:  
+You were doing-you were doing drugs? You were doing drugs?
 
 [02:12:56] Pamela Stonebrooke:  
 Oh, long ago.
@@ -2666,7 +2678,13 @@ And you know, they really wanted to be on your show, and I understand that you n
 Pamela is my guest right now. Good morning, everybody. It's great to be here, and we're sort of letting it all hang out tonight. We'll hold on to Pamela for another 25 minutes or so and see what information we can glean, additional information about the secret love life of Pamela. Let's see where to go. East of the Rockies. You're on the air.
 
 [02:18:11] Caller 8 (Mike):  
-Hello, Pamela. Yeah. This is Mike from Atlanta. How are you doing?
+Hello, Pamela.
+
+[02:18:11] Pamela Stonebrooke:  
+Yeah.
+
+[02:18:12] Caller 8 (Mike):  
+This is Mike from Atlanta. How are you doing?
 
 [02:18:13] Pamela Stonebrooke:  
 Hi, Mike. How are you?

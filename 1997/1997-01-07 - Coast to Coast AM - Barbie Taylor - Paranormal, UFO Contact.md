@@ -49,6 +49,9 @@ How much of the brain have we actually mapped? Do we know everything that goes o
 [00:09:37] Barbie Taylor:  
 I really wouldn't be able to answer that. When I was in graduate school, my minor was psychophysiology.
 
+[00:09:43] Art Bell:  
+Mm-hmm.
+
 [00:09:43] Barbie Taylor:  
 But that was... I graduated in 1978. There's so much that has been done since then, and I just don't feel that my expertise is in the physiology of the brain.
 
@@ -141,6 +144,9 @@ Disinformation can definitely. In fact, that's really interesting because I'm ve
 
 [00:14:57] Barbie Taylor:  
 And what's so curious to me is that I happen to have an associate that I work with, who is a retired FAA person who has the gift, although sometimes he has felt it's a curse, to tune in to airplane crashes. And this has just been something that has gone on with him for many years. It's not something that he wants. It's something that has just happened to him. And we worked together very closely during the time right after that crash.
+
+[00:15:25] Art Bell:  
+What did-
 
 [00:15:25] Barbie Taylor:  
 We definitely came up with material, detailed material that would be much more supportive of Courtney Brown's group. And in fact, we put all of the transcripts together with a cover letter from me and sent them to the FBI and received a thank-you note and offered his services to help them. And then nothing ever happened after that.
@@ -429,6 +435,9 @@ And for how long were you without, you know, pulse and respiration?
 
 [00:50:03] Caller 1:  
 Well, I don't know because when I was back in my body again, I was told I was on the operating table for 10 hours or something like that, and my daughter said I was green. I turned green. The way it happened, I came out of a fast food restaurant. I was sitting at a stoplight waiting for a left turn behind a car, and all of a sudden I heard a voice. I heard a voice in the car tell me, "Turn into the gas station, Walter." And it said it three times, "Turn into the gas station, Walter." So I listened to the voice because it got pretty rough at the third time they told me. It was my mother's voice.
+
+[00:50:39] Art Bell:  
+Right. Mm-hmm.
 
 [00:50:40] Caller 1:  
 So I turned into the gas station, and she said, "Turn your engine off on ACC and turn your blinkers on." And then that was the last thing I remember there.
@@ -1005,6 +1014,9 @@ Yes.
 
 [01:29:31] Caller 5:  
 And doctor, or excuse me, Art, you're absolutely right. Time is our creation, just as my former better half was wont to quote someone who said that if God did not exist, it would be necessary for man to invent him.
+
+[01:29:50] Art Bell:  
+Mm.
 
 [01:29:51] Caller 5:  
 And I think he was absolutely right because he fancied himself agnostic, and by the time we separated and ultimately divorced, he fell in love with a woman who was an active Christian, and he was reading a book on how to think about God when he came to visit me one weekend, and he ultimately married the woman and embraced God, so he did find a need to invent God. And just as you said about time, it is a figment of our imagination, allows us to have a time frame in which to-
@@ -2476,6 +2488,9 @@ Right.
 [02:40:13] Caller 31 (Ron):  
 And they took me in and put me on the table, and I don't remember much more after that, for until about a week later.
 
+[02:40:24] Art Bell:  
+Hmm.
+
 [02:40:25] Caller 31 (Ron):  
 And the only thing I can remember in that period of time was- well, when I finally come to my senses, about a week later, I woke up and I was profusely soaking, sweating. My bed was just drenched.
 
@@ -2537,10 +2552,19 @@ But I have a couple good reasons why you should simulcast your show at least one
 Why?
 
 [02:42:53] Caller 32:  
-For all the people out here in your listening audience who don't have a computer or don't have access to a computer, you could get on the air and show all these photographs that you haven't been able to see.
+For all the people out here in your listening audience who don't have a computer or don't have access to a computer, you could get on the air.
+
+[02:43:03] Art Bell:  
+And show all these photographs that you haven't been able to see.
 
 [02:43:07] Caller 32:  
-Exactly. Now, the only downside I have that you would have is the inconvenience of being of having a TV truck in front of your house would be that everybody could see that you have a face made only for radio.
+Exactly.
+
+[02:43:08] Art Bell:  
+Huh.
+
+[02:43:08] Caller 32:  
+Now, the only downside I have that you would have is the inconvenience of being of having a TV truck in front of your house would be that everybody could see that you have a face made only for radio.
 
 [02:43:25] Art Bell:  
 Well, I'm sure that I do, and I've always thought the same thing, sir, that I have a face made for radio, but it is actually, in a lot of ways, a good idea.
@@ -2660,13 +2684,10 @@ Yeah, it was fun though. I mean, it was so funny the way he just clipped her rig
 All right. Well, thank you very much.
 
 [02:47:37] Caller 33:  
-Thanks much.
+Yep. Thanks much.
 
 [02:47:38] Art Bell:  
-Right.
-
-[02:47:40] Art Bell:  
-Yeah, not unusual. A lot of the other hosts don't understand what we are doing here, don't like it. Since they don't understand it, and since it seems to be very popular, they don't like it, and they are therefore somewhat fearful of it. Oh hum. West of the Rockies, you're on the air.
+Right. Yeah, not unusual. A lot of the other hosts don't understand what we are doing here, don't like it. Since they don't understand it, and since it seems to be very popular, they don't like it, and they are therefore somewhat fearful of it. Oh hum. West of the Rockies, you're on the air.
 
 [02:48:01] Caller 34 (Jason):  
 Hi, I have an answer to your polygamy question.
@@ -2891,7 +2912,7 @@ Well, I'm not sure that well that may relate to welfare and safety. I don't know
 Yes, good morning, Art. This is Ken in Petaluma, California.
 
 [02:56:07] Art Bell:  
-Yes, I.
+Yes, hi.
 
 [02:56:09] Caller 39 (Ken):  
 Hi, I enjoyed your first Truth or Trash version recently. It was fantastic, and it reminds me of the following incident. Now, this is not a submission. This actually happened about a year ago. Congratulations on the new addition to your family, by the way, the telescope. I recently treated myself to one for Christmas, exactly similar to the one you have.
@@ -3268,7 +3289,19 @@ Yeah.
 Yeah. Yep. All right. Well, thank you very much. I would like to suggest the following to you. If the perfect drug was ever discovered, that is to say, a substance which gave you a great sense of euphoria, of some sort, with absolutely no side effects, no after effects, no ill effects, but a simple, straightforward euphoric state. That that drug would still be either outlawed or controlled by the government. I believe that to be true, and I think that may make the case. Under no circumstances would the government or society in general want you to have a drug without consequence that would produce euphoria, and that would be controlled or outlawed. I'll bet you. West of the Rockies, you're on the air. Hi.
 
 [03:20:19] Caller 46 (J.C.):  
-Hey, so this is J.C. and I'm glad that I finally got through to you. That that you're not able to keep me from getting through to spread the word because what you had the other night was unbearable. How dare you let someone smoke marijuana on the air? Don't you know what marijuana does to people? What does it do? What does it do? It can cause people to go crazy. They go into a pot rage and murder and rape and kill. You know how about the other two fifteen and two hundred? How about the parent or the teenager that smokes the joint for the first time and thinks he can fly and jumps off the Empire State Building or a bridge? How can you stand there and say that they should be legal?
+Hey, so this is J.C. and I'm glad that I finally got through to you. That that you're not able to keep me from getting through to spread the word because what you had the other night was unbearable. How dare you let someone smoke marijuana on the air? Don't you know what marijuana does to people?
+
+[03:20:34] Art Bell:  
+What does it do?
+
+[03:20:34] Caller 46 (J.C.):  
+Marijuana-
+
+[03:20:35] Art Bell:  
+What does it do?
+
+[03:20:36] Caller 46 (J.C.):  
+It can cause people to go crazy. They go into a pot rage and murder and rape and kill. You know how about the other two fifteen and two hundred? How about the parent or the teenager that smokes the joint for the first time and thinks he can fly and jumps off the Empire State Building or a bridge? How can you stand there and say that they should be legal?
 
 [03:20:54] Art Bell:  
 They get squished. That's what happens when you jump off a bridge.

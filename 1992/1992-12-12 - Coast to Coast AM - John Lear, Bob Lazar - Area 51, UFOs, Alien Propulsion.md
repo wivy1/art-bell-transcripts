@@ -995,13 +995,13 @@ No, I saw. I bought the Bob Lazar video, and the last part he goes, "Heat is tak
 Yes.
 
 [01:32:47] Caller 7:  
-So that means that their gravitational system is electricity.
+So that means that their gravitational system is electricity?
 
 [01:32:51] John Lear:  
 No.
 
 [01:32:52] Caller 7:  
-That they use to...
+Is that what they use to...
 
 [01:32:53] John Lear:  
 The thermoelectric generator is separate. That's what provides the positive voltage for the operation of the ship. What the tape didn't describe and what the next one will describe is how the gravity wave works. And basically, the gravity B wave forms like an electrostatic charge on the top of the antimatter reactor, and it's channeled and amplified through the waveguides down to the gravity amplifiers, and that's what's used to make the pull the space towards you.
@@ -2124,7 +2124,7 @@ That was one of the theories that a small black hole collided there. A piece of 
 Would the damage done there fit what would probably occur were we to ever collide with a black hole? Collide with us would be more likely.
 
 [02:59:21] Bob Lazar:  
-It would have to be very small, and who knows what happens when you collide with a black hole? That's the only problem. As far as the antimatter explanation, I think they've almost ruled that out because there would be some residual Byproducts of that reaction that could probably still be detected today, but there again, it's an after the fact. It was a long time ago. I think it was in 1918, maybe 1930. Boy, that date just slips my mind. But that's
+It would have to be very small, and who knows what happens when you collide with a black hole? That's the only problem. As far as the antimatter explanation, I think they've almost ruled that out because there would be some residual Byproducts of that reaction that could probably still be detected today, but there again, it's an after the fact. It was a long time ago. I think it was in 1918, maybe 1930. Boy, that date just slips my mind. But, you know-
 
 [03:00:00] Art Bell:  
 Fascinating. Line three in Las Vegas, you're on the air, Coast to Coast with the group here. Good morning, Las Vegas line three. I guess not, gentlemen. Las Vegas line one, you're on the air.

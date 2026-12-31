@@ -1473,11 +1473,17 @@ That's what I thought.
 [01:56:36] Howard Bloom:  
 Exactly. And Dar al-Harb means the land of war or the land of the unbeliever. The two terms are interchangeable. They are synonymous. Now, what does that imply to you, Art, about a long-term Islamic attitude?
 
-[01:56:51] Art Bell:  
-The obvious
+[01:56:55] Art Bell:  
+The obvious.
 
-[01:56:54] Howard Bloom:  
-That making war and having a holy war is a perpetual goal of Islam until at last, all the world has peace.
+[01:56:56] Howard Bloom:  
+That making war
+
+[01:56:57] Art Bell:  
+Yeah.
+
+[01:56:57] Howard Bloom:  
+And having a holy war is a perpetual goal of Islam until at last, all the world has peace.
 
 [01:57:01] Art Bell:  
 Oh well, then, Howard, what's changed? Nothing.
