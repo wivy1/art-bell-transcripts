@@ -1009,13 +1009,13 @@ Hello, ABC. Uh, Fred?
 Yep.
 
 [00:36:46] Art Bell:  
-This is Art Bell. How you doing, sir?
+This is Art Bell.
 
-[00:36:49] Caller 7 (Fred):  
-Well, I'm doing just fine.
+[00:36:48] Caller 7 (Fred):  
+How you doing, sir?
 
-[00:36:51] Art Bell:  
-I got a fax from you that says you worked at Area 51 for 15 years.
+[00:36:49] Art Bell:  
+Well, I'm doing just fine. Um, I got a fax from you that says you worked at Area 51 for 15 years?
 
 [00:37:02] Caller 7 (Fred):  
 That's correct. So, what can I help you out with, sir? I've-

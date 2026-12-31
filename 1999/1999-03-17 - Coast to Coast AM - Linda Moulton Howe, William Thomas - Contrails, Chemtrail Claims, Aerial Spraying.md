@@ -2068,10 +2068,10 @@ But don't you think -
 Time compression.
 
 [03:29:43] Caller 16 (Larry):  
-Don't you think, Art, that if you knew the name of this and you talked to some pilots that did have a conscience, as William spoke earlier, that they would then start to loosen up? I mean, these people are not from another planet. They live off base. Yeah,
+Don't you think, Art, that if you knew the name of this and you talked to some pilots that did have a conscience, as William spoke earlier, that they would then start to loosen up? I mean, these people are not from another planet. They live off base. They come -
 
 [03:29:56] Art Bell:  
-of course. Has it occurred to you though that they might not even know what they're really doing?
+Yeah, of course. Has it occurred to you though that they might not even know what they're really doing?
 
 [03:30:01] Caller 16 (Larry):  
 I think from I think that some of them are probably listening to us right now, and they know exactly what they're doing because
