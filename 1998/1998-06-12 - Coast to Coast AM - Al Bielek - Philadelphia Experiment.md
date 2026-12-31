@@ -2053,205 +2053,205 @@ Well, not really. The public is not really that much aware of them. Doesn't try 
 [01:52:13] Art Bell:  
 I see. Yeah, as far as I know, you see, unfortunately for you, sir, he hasn't written a book. It was one of the key questions last night. Hey Ed, have you written or are you going to write a book? Answer, no. So you're reading, you may be reading some book or another, but it wasn't by Ed Dames. East of the Rockies, you're on the air. I look at it daily. West of the Rockies, you're on the air. Hi.
 
-[01:52:41] Caller 18 (Billy):  
-Hi, Art. This is Billy.
+[01:52:41] Caller 18 (Joe):  
+Hi, Art. This is-
 
-[01:52:45] Art Bell:  
-West of the Rockies, you're on the air. Hi.
+[01:52:44] Art Bell:  
+-aily. West of the Rockies, you're on the air. Hi.
 
-[01:52:48] Caller 19 (Joe):  
+[01:52:48] Caller 18 (Joe):  
 Hi, Art. This is Joe from Klamath Falls.
 
 [01:52:50] Art Bell:  
 Hello, Joe.
 
-[01:52:51] Caller 19 (Joe):  
+[01:52:51] Caller 18 (Joe):  
 Listening to the radio station KAGO.
 
 [01:52:54] Art Bell:  
 Yes, sir.
 
-[01:52:55] Caller 19 (Joe):  
+[01:52:55] Caller 18 (Joe):  
 I was going to ask you a couple things. I wanted to talk to you before. I never did get a chance to get my subject out. My dad, I believe, was on the Eldridge was the Philadelphia Experiment.
 
 [01:53:08] Art Bell:  
 Your dad?
 
-[01:53:09] Caller 19 (Joe):  
+[01:53:09] Caller 18 (Joe):  
 I believe so.
 
 [01:53:12] Art Bell:  
 Well, why do you believe that? Did he tell you that, or-
 
-[01:53:14] Caller 19 (Joe):  
+[01:53:14] Caller 18 (Joe):  
 Well, he told me a lot of facts that I had no idea what he was talking about, and then I started listening to your show, and someone on your show, I think it was some old colonel or something, he was about my dad's age, and he said something was quote unquote exactly what my dad said. He was in a hospital, after having been on the navy.
 
 [01:53:41] Art Bell:  
 In the navy, could it have been Al Bielek?
 
-[01:53:44] Caller 19 (Joe):  
+[01:53:44] Caller 18 (Joe):  
 What you could what have been Al Bielek?
 
 [01:53:47] Art Bell:  
 The person-
 
-[01:53:48] Caller 19 (Joe):  
+[01:53:48] Caller 18 (Joe):  
 No, my dad?
 
 [01:53:49] Art Bell:  
 No, the person who-
 
-[01:53:51] Caller 19 (Joe):  
+[01:53:51] Caller 18 (Joe):  
 Oh, yeah, it might have been. I don't remember his name.
 
 [01:53:53] Art Bell:  
 I interviewed Al Bielek. He did the Philadelphia Experiment story.
 
-[01:53:58] Caller 19 (Joe):  
+[01:53:58] Caller 18 (Joe):  
 It was yeah, it was the person who said that they were one of the survivors of the 25 guys, I believe 23 of them alive.
 
 [01:54:05] Art Bell:  
 That's right.
 
-[01:54:06] Caller 19 (Joe):  
+[01:54:06] Caller 18 (Joe):  
 2 of them died.
 
 [01:54:07] Art Bell:  
 Yep.
 
-[01:54:09] Caller 19 (Joe):  
+[01:54:09] Caller 18 (Joe):  
 The story was that he was saying was that there was a hospital. He was, or no, they called it soul transplanting.
 
 [01:54:17] Art Bell:  
 Is your dad still alive?
 
-[01:54:19] Caller 19 (Joe):  
+[01:54:19] Caller 18 (Joe):  
 My dad's alive. He underwent shock treatment after this situation in the Navy, where all he told me was he got on the ship. He was in the ship, getting ready to go across the ocean, and then he was diagnosed with some medical problem, taken off the ship, and given shock treatment, and called crazy, and in my opinion, brainwashed. Because now, if I every time I ask him, the more and more I got into probing him. The less and less he would tell me. He's a recluse that lives way out on a ranch, far far away from any city as you can get. Something similar to what I'm sure maybe you sounds like you're in. I mean this guy. I don't know what it is about it, but then he now he tells me he never even went on the ship. Each time I get closer to telling him, you know, it's like he knows the whole story, but he's trusting in the government and he won't disclose the information.
 
 [01:55:15] Art Bell:  
 Why don't you put me in touch with your father?
 
-[01:55:18] Caller 19 (Joe):  
+[01:55:18] Caller 18 (Joe):  
 I've been trying to get a hold of you for so long and tell you the story. I got on the air twice, but I wanted to be polite and talk the subject and ask the caller.
 
 [01:55:27] Art Bell:  
 I see. Well, all right. This is open lines. Talk about anything you want. But what I'm asking is, why not put your dad in touch with me?
 
-[01:55:35] Caller 19 (Joe):  
+[01:55:35] Caller 18 (Joe):  
 The thing, I would do that, but one, one I know he'd clam up, and two, he's been called crazy to the point that he believes he himself is crazy. He doesn't even trust anything he would say or think about it. He's fairly slow too. He doesn't answer quickly.
 
 [01:55:55] Art Bell:  
 I see.
 
-[01:55:56] Caller 19 (Joe):  
+[01:55:56] Caller 18 (Joe):  
 But see, when I talk to him, he's totally clear. He's totally clear. It's almost as if he uses that they told him he was crazy as an excuse to you know do whatever he wants to do or say whatever he wants to say. But when I, the thing is, is I was taken away from my father, my mother, at birth, they didn't know who my father was for sure, and I was adopted by a colonel in the Air Force. And I, this is a true story. This now it's going to sound far fetched because it's so. Since I started listening to your show, I've been trying to get through to you. I was adopted out of Roswell, New Mexico.
 
 [01:56:35] Art Bell:  
 Mm-hmm.
 
-[01:56:36] Caller 19 (Joe):  
+[01:56:36] Caller 18 (Joe):  
 Is that strange or what?
 
 [01:56:39] Art Bell:  
 Well, there's lots of normal. You got to remember, there's lots of normal citizens in Roswell.
 
-[01:56:46] Caller 19 (Joe):  
+[01:56:46] Caller 18 (Joe):  
 Oh no! This is why I'm coming to believe. I didn't know that. I thought it was just an Air Force base because I was adopted on an Air Force base, and I never even knew that that was actually like a city or anything. And then-
 
 [01:56:58] Art Bell:  
 It was a town.
 
-[01:56:58] Caller 19 (Joe):  
+[01:56:58] Caller 18 (Joe):  
 Then I heard your term. Somebody mentioned a double-dimple baby's adopted from Roswell. Have you heard that before?
 
 [01:57:04] Art Bell:  
 No.
 
-[01:57:06] Caller 19 (Joe):  
+[01:57:06] Caller 18 (Joe):  
 Okay.
 
 [01:57:06] Art Bell:  
 Well, that probably didn't come from my show. I appreciate the call, but I'm not exactly sure where you're coming from, other than Roswell. Interesting, though. And I have wondered many times: those people that we call crazy, or that we convince institutionally that they are crazy, how many really are? And how many perhaps are not so crazy, just conveniently labeled that way? International line.
 
-[01:57:37] Caller 20 (Aileen):  
+[01:57:37] Caller 19 (Aileen):  
 Aileen from Vancouver.
 
 [01:57:38] Art Bell:  
 Welcome to the program.
 
-[01:57:40] Caller 20 (Aileen):  
+[01:57:40] Caller 19 (Aileen):  
 Thank you. You know, if there's one thing that Kent Smith should have taught us all is how to tell a liar. And I noticed it from the reversals because there's a lot of stalling in his speech, a lot of pauses.
 
 [01:57:55] Art Bell:  
 And that's where reversals tend to occur.
 
-[01:57:59] Caller 20 (Aileen):  
+[01:57:59] Caller 19 (Aileen):  
 Yeah, and the words like er, ah,
 
 [01:58:04] Art Bell:  
 That's right.
 
-[01:58:05] Caller 20 (Aileen):  
+[01:58:05] Caller 19 (Aileen):  
 And repeating words to fill empty air so that you can think about your fabrication that you're going to say.
 
 [01:58:11] Art Bell:  
 The other problem though is that there are a lot of people who have a slight halting type of speech as a normal course of events. And how do you tell between the two?
 
-[01:58:24] Caller 20 (Aileen):  
+[01:58:24] Caller 19 (Aileen):  
 Well, I think that if somebody's speaking truth, it just pours out of them. They don't have to stop to think about the alter the alternative dialogue in their mind.
 
 [01:58:33] Art Bell:  
 Well, yeah, but there are a lot of people with slight speech impediments. Take David Oates as an example. He has a speech impediment. That's what led him to the study of speech in the first place. So, there are people with varying degrees of speech ability. Some of them have halting thought processes, and it results in halting speech. And so, you know, I'm not sure how you tell the difference.
 
-[01:59:01] Caller 20 (Aileen):  
+[01:59:01] Caller 19 (Aileen):  
 Well, I think that it was Kent that made me skeptical about people like that. And Robert, the interdimensional traveler.
 
 [01:59:09] Art Bell:  
 Yes.
 
-[01:59:10] Caller 20 (Aileen):  
+[01:59:10] Caller 19 (Aileen):  
 He had a couple of contradictions that I noticed. He was here studying history, he was saying, but then he said he wasn't a history buff, so that doesn't make any sense to me. And also, he said that our timelines split at a certain point. When was that? Can you recall?
 
 [01:59:29] Art Bell:  
 I seem to recall him saying 1920 something six.
 
-[01:59:33] Caller 20 (Aileen):  
+[01:59:33] Caller 19 (Aileen):  
 Exactly, and then he went and said that their automobile in their timeline was invented in the 1840s.
 
 [01:59:41] Art Bell:  
 Yes.
 
-[01:59:41] Caller 20 (Aileen):  
+[01:59:41] Caller 19 (Aileen):  
 Which would have been if our timelines split in nineteen-
 
 [01:59:46] Art Bell:  
 Twenty-six.
 
-[01:59:47] Caller 20 (Aileen):  
+[01:59:47] Caller 19 (Aileen):  
 Something, then they would have been the same. Now, when was our automo- Then the automobile would have been discovered at the same time.
 
 [01:59:52] Art Bell:  
 Oh, I see your point.
 
-[01:59:55] Caller 20 (Aileen):  
+[01:59:55] Caller 19 (Aileen):  
 See what I'm saying?
 
 [01:59:55] Art Bell:  
 I see your point. Well, maybe it may be that many things followed in the two alternate universes, not precisely. So I mean, he did say there were a lot of differences. That we mainly followed a similar plane. I don't see that as necessarily a contradiction. It may be that their technical civilization developed before ours.
 
-[02:00:20] Caller 20 (Aileen):  
+[02:00:20] Caller 19 (Aileen):  
 But the timelines were the same, he said, up until 1940 or 1920s.
 
 [02:00:24] Art Bell:  
 Not precisely the same. Pretty much the same. Okay.
 
-[02:00:31] Caller 20 (Aileen):  
+[02:00:31] Caller 19 (Aileen):  
 Alrighty then.
 
 [02:00:31] Art Bell:  
 All right. Thanks for the call. In other words, if you recall, he said pretty much the same. There were differences, but we were fairly similar until and then it was. I think it was in the 1920s. West of the Rockies, you're on the air.
 
-[02:00:46] Caller 21:  
+[02:00:46] Caller 20:  
 Hi, Art. How you doing?
 
 [02:00:48] Art Bell:  
@@ -2263,91 +2263,91 @@ First-time callers, call area 702-727-1222.
 [02:00:56] Art Bell:  
 East of the Rockies, you're on the air.
 
-[02:01:00] Caller 22 (Jim):  
+[02:01:00] Caller 21 (Jim):  
 Hi, this is Jim calling from Maryland.
 
 [02:01:02] Art Bell:  
 Hello, Jim.
 
-[02:01:03] Caller 22 (Jim):  
+[02:01:03] Caller 21 (Jim):  
 Apollo 13 was headed for the moon when it blew up. Remember?
 
 [02:01:11] Art Bell:  
 Uh, no. When it blew up?
 
-[02:01:14] Caller 22 (Jim):  
+[02:01:14] Caller 21 (Jim):  
 Yeah, the oxygen tank blew.
 
 [02:01:16] Art Bell:  
 Oh, yes.
 
-[02:01:17] Caller 22 (Jim):  
+[02:01:17] Caller 21 (Jim):  
 And they got them back.
 
 [02:01:18] Art Bell:  
 Yes, I recall.
 
-[02:01:19] Caller 22 (Jim):  
+[02:01:19] Caller 21 (Jim):  
 Flings slingshot around the moon came back.
 
 [02:01:21] Art Bell:  
 Yes, correct. Well, so so it is said. Others say we never went.
 
-[02:01:25] Caller 22 (Jim):  
+[02:01:25] Caller 21 (Jim):  
 A lack of a 79¢ electrical thing, as it's called.
 
 [02:01:32] Art Bell:  
 That's right. I mean, that's all it takes. You're dealing with a very, very high-tech machine, and one little part not working can bring the whole machine down.
 
-[02:01:42] Caller 22 (Jim):  
+[02:01:42] Caller 21 (Jim):  
 NASA called somebody I'm very close to and asked him what happened. At the time, anyway, your time traveler should be able to tell you what happens tomorrow. What's the New York Times headline if he's a good time traveler? Shouldn't he?
 
 [02:01:59] Art Bell:  
 I guess I could ask that.
 
-[02:02:01] Caller 22 (Jim):  
+[02:02:01] Caller 21 (Jim):  
 Yeah, that'll be a good one. The problem with ufology?
 
 [02:02:06] Art Bell:  
 Yes.
 
-[02:02:07] Caller 22 (Jim):  
+[02:02:07] Caller 21 (Jim):  
 To make it more, I've been a journalist for 32 years. Retired now. I think that if they would be less condescending and pompous about what they've got, and be more explicit, and try to get more down to earth, because the mainline press-
 
 [02:02:28] Art Bell:  
 You're talking about ufologists,
 
-[02:02:30] Caller 22 (Jim):  
+[02:02:30] Caller 21 (Jim):  
 Yeah.
 
 [02:02:31] Art Bell:  
 You think they're pompous?
 
-[02:02:32] Caller 22 (Jim):  
+[02:02:32] Caller 21 (Jim):  
 A little bit and condescending, from what I've heard. Been listening to you about two months now, and they've got to get to the mainstream press deals in the here and now. They don't understand or don't see what the relevance is to what happened 10,000 years ago to our lives today. In other words, news is north, east, south, and west, as you know.
 
 [02:03:03] Art Bell:  
 I'm going to be doing an interview later today with the New York Times. What would you suggest I say?
 
-[02:03:09] Caller 22 (Jim):  
+[02:03:09] Caller 21 (Jim):  
 Try to get them to ask NASA some pertinent questions. And you certainly are loaded with them. Try to get them to ask some of those questions that you'd like to ask.
 
 [02:03:30] Art Bell:  
 Well, actually, I'm going to be interviewed, so I can make that.
 
-[02:03:33] Caller 22 (Jim):  
+[02:03:33] Caller 21 (Jim):  
 Oh, you're going to be interviewed.
 
 [02:03:34] Art Bell:  
 Oh yeah, they're going to interview me.
 
-[02:03:36] Caller 22 (Jim):  
+[02:03:36] Caller 21 (Jim):  
 Oh.
 
 [02:03:36] Art Bell:  
 New York Times wants to interview me. Mm-hmm.
 
-[02:03:38] Caller 22 (Jim):  
+[02:03:38] Caller 21 (Jim):  
 Okay. Where do the pictures stand? The latest. I know that the overnight picture.
 
 [02:04:03] Art Bell:  
