@@ -554,7 +554,7 @@ Well, listen.
 You can always follow the light to a source.
 
 [01:06:41] Art Bell:  
-It is.
+It is an i-
 
 [01:06:41] Caller 1 (David):  
 You can never follow darkness to a source.
@@ -604,8 +604,11 @@ Mm-hmm.
 [01:07:48] Kevin Ryerson:  
 Mm-hmm.
 
+[01:07:49] Caller 2:  
+But, um-
+
 [01:07:50] Art Bell:  
-But that may be.
+That may be somewhat-
 
 [01:07:51] Caller 2:  
 I think it's very interesting all this stuff you guys are talking about.
@@ -1856,10 +1859,46 @@ And my great-great-grandfather was the Rebbe of Riga, Latvia, and lived his life
 Fascinating.
 
 [02:17:17] Caller 14:  
-And I had learned that another thing I've never heard anyone say. Everyone says Jesus, but historically he was never called that. That's not his name. His name was Yehoshua, and Joseph and Mary, son of Joseph and Mary, Hebrew name Jehovah. And Jesus was an abomination that was created in the New Testament. And I never hear anyone using his correct name.
+And I had learned that another thing I've never heard anyone say. Everyone says Jesus, but historically he was never called that. That's not his name. His name was Yehoshua.
+
+[02:17:29] Kevin Ryerson:  
+Mm-hmm.
+
+[02:17:29] Caller 14:  
+And Joseph and Mary, son of Joseph and Mary.
+
+[02:17:31] Kevin Ryerson:  
+Mm-hmm.
+
+[02:17:32] Caller 14:  
+Hebrew name Jehovah.
+
+[02:17:33] Kevin Ryerson:  
+Mm-hmm.
+
+[02:17:34] Caller 14:  
+And Jesus was an abomination that was created in the New Testament.
+
+[02:17:38] Kevin Ryerson:  
+Mm-hmm.
+
+[02:17:39] Caller 14:  
+And I-
+
+[02:17:39] Kevin Ryerson:  
+Well-
+
+[02:17:39] Caller 14:  
+I never hear anyone using his correct name.
 
 [02:17:43] Kevin Ryerson:  
-Well, it is Yeshua, Yehoshua, and there are many different you know Hebrew terms you know that have come to be oh sort of like shall we say anglicized over the years per se, and simply put, I think the name has come to be anglicized, you know, probably through the King James Version of the Bible. And Jesus, in my opinion, was a brilliant rabbi, you know, light master.
+Mm. Well, it is Yeshua, per se.
+
+[02:17:45] Caller 14:  
+Yehoshua.
+
+[02:17:46] Kevin Ryerson:  
+And there are many different you know Hebrew terms you know that have come to be oh sort of like shall we say anglicized over the years per se, and simply put, I think the name has come to be anglicized, you know, probably through the King James Version of the Bible. And Jesus, in my opinion, was a brilliant rabbi, you know, light master.
 
 [02:18:12] Caller 14:  
 Another quick one: Peter Hurkos. Did you know him?
@@ -2033,13 +2072,7 @@ A what?
 Punxsutawney, you know.
 
 [02:29:19] Kevin Ryerson:  
-Yes, yes, yes, yes, yes, yes, yes.
-
-[02:29:20] Art Bell:  
-Exactly what it is.
-
-[02:29:21] Kevin Ryerson:  
-It's a matter of whether or not the Lords of Karma see their shadow or not. Whether or not we'll have six more weeks of winter. But in that, he then began to ask Situ, you know. He says, "You know, do you feel this is relevant to UFOs?" And the teacher himself, he goes, "I sometimes wonder." He goes, "That's a good question." So the ancient myths and the ancient story keepers, this knowledge, they are very, very keenly aware that it has- that there is a holistic linkage between these times extraterrestrials, and that knowledge indeed is becoming more forthcoming.
+Yes, yes, yes, yes, yes, yes, yes. Exactly what it is. It's a matter of whether or not the Lords of Karma see their shadow or not. Whether or not we'll have six more weeks of winter. But in that, he then began to ask Situ, you know. He says, "You know, do you feel this is relevant to UFOs?" And the teacher himself, he goes, "I sometimes wonder." He goes, "That's a good question." So the ancient myths and the ancient story keepers, this knowledge, they are very, very keenly aware that it has- that there is a holistic linkage between these times extraterrestrials, and that knowledge indeed is becoming more forthcoming.
 
 [02:29:59] Caller 16 (Karen):  
 All right, and Cayce mentioned too that if America does not wake up and become more like what you're talking about to bring forward a golden age, so to speak, that as always, as it's been shown in history, civilization will die out and move westward. So if we want to maintain what we have and improve on it, then we just need to wake up, don't we?
@@ -2093,6 +2126,12 @@ Okay.
 When you speak on all these different philosophies and disciplines, Eastern and biblical, perhaps the best thing that I haven't heard anybody mention is that truth is simply universal. In every one of these disciplines, every one of them talks about having a creator and a plan, a purpose, that sort of thing. Good karma, bad karma. Just like our parents, who say if they taught you about Christianity, talk about God kept His little book with gold marks and black marks and so on. Well, some Eastern religions believe in building up good karma, bad karma, and perhaps maybe I just want to get your take on this. The easiest thing to connect all of those for people to really realize is that truth is simply universal, no matter where you're at.
 
 [02:33:36] Kevin Ryerson:  
+Mm-hmm.
+
+[02:33:38] Caller 17:  
+I-
+
+[02:33:38] Kevin Ryerson:  
 Yeah, I agree with your comment.
 
 [02:33:43] Caller 17:  

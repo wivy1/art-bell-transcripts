@@ -122,13 +122,19 @@ Exactly. I have a couple questions from last night. My trusty VersaCorder was no
 Well, now wait a minute, sir. Let's be careful here. The VersaCorder is trustworthy. Its operator, however, probably forgot to set something on the trusty VersaCorder.
 
 [00:32:31] Caller 3 (Richard):  
-That's you're right. I wasn't on. It is my fault entirely. Okay.
+That's- you're right. I wasn't on. It is my fault entirely.
 
-[00:32:36] Art Bell:  
-Cockpit error.
+[00:32:35] Art Bell:  
+Okay. Cockpit error.
 
 [00:32:37] Caller 3 (Richard):  
-Exactly. My question is, I have two questions. Perhaps you could answer. I don't know if she went over this or not. What was the deepest man-made hole she may have found, and did she retrieve any artifacts from any of the holes that she'd been in?
+Exactly.
+
+[00:32:38] Art Bell:  
+Yeah.
+
+[00:32:39] Caller 3 (Richard):  
+My question is, I have two questions. Perhaps you could answer. I don't know if she went over this or not. What was the deepest man-made hole she may have found, and did she retrieve any artifacts from any of the holes that she'd been in?
 
 [00:32:54] Art Bell:  
 Well, with regard to the deepest she's found, that would have been in Peru. Now, she did mention artifacts. She didn't get specific about what artifacts she had found. She said they leave them intact where they are. With regard to the deepest hole, that's she. She said it. In fact, the Russians are the ones who have drilled the deepest hole, and there is one hell of a story that goes with it. Now, the Russians drilled a hole so deep. This was a- Remember now, we've got the story somewhere, and I. Every time I do this, I bring the story back. It was a Reuters story. That's what it was. Reuters about these Russian these Russians who drilled the deepest hole in the world. Now, Reuters went on to say that after they got down, God knows how far they lowered microphones. This was all allegedly in Siberia. They lowered microphones into this hole, and the scientists did some recording. And as the story goes, after they heard this recording, they stopped drilling the hole. The scientists split. The whole project ended. Now, some years ago, I was sent what purports to be what was recorded in that hole. And now, maybe when you hear it here, you're going to perhaps understand why those scientists split and why the project ended. And when all of that happened. Now, if this is indeed the legit audio from that, I think you'll understand why they freaked out. Here's what they heard. That, ladies and gentlemen, is what we affectionately call the voices from hell. Now, I know it seems ludicrous, but again, Reuters reported the details. This audio followed to me a few years ago, and I hold this pretty close to the vest. This was a really deep hole, and after hearing that, everybody took off. And whatever else you think, if you heard that recording and you were a scientist and you had been part of the drilling team, what would you do? Would you stick around? Would you go over and put your ear to the hole to see if you could personally hear it? Huh? Probably not, right? I don't know. West of the Rockies, you're on the air. Hello.
@@ -1139,7 +1145,13 @@ Holy mackerel! That's our lifetimes. All right, I hope. Tom in Orlando, Florida,
 Which is interesting enough? You asked an earlier question. You know, would the big airplanes still be around? They would, but they would be flying the long distances because 80% of the flights today are less than 900 miles. So we could get rid of 80% of those flights, and then all of a sudden you could get to an airport and actually get on an airplane.
 
 [01:53:33] Art Bell:  
-Well, hey, the way things are going for commercial airlines right now, you'll be lucky if there are any more of them flying in the skies by the time you get the air car off. True too. Do you plan to make, or has anybody even envisioned, Doctor? This is from Alberta, Canada. Something bigger, you know, like a bus version of the Skycar. I mean, if you can have a Skycar, can you have a sky bus?
+Well, hey, the way things are going for commercial airlines right now, you'll be lucky if there are any more of them flying in the skies by the time you get the air car off.
+
+[01:53:40] Paul Moller:  
+That's true too.
+
+[01:53:42] Art Bell:  
+Do you plan to make, or has anybody even envisioned, Doctor? This is from Alberta, Canada. Something bigger, you know, like a bus version of the Skycar. I mean, if you can have a Skycar, can you have a sky bus?
 
 [01:53:55] Paul Moller:  
 No, you can't. It's interesting.
@@ -1148,7 +1160,7 @@ No, you can't. It's interesting.
 Oh, really?
 
 [01:53:58] Paul Moller:  
-Yeah, the laws of physics are interesting. You can't avoid them. This is not magic. This is real physical laws, and it turns out that you can get as big as six passengers, which is really stretching it. The only reason I'm going that direction because there's a real interest in carrying 50 and 100 pound payload. So you can go to six passengers. Then you have to go to like the V-22 Osprey, the one with the rotating large rotating propellers that had some bad publicity from crashes.
+Yeah, the laws of physics are interesting. You can't avoid them. This is not magic. This is real physical laws, and it turns out that you can get as big as six passengers, which is really stretching it. The only reason I'm going that direction because there's a real interest in carrying 1,500-pound payload. So you can go to six passengers. Then you have to go to like the V-22 Osprey, the one with the rotating large rotating propellers that had some bad publicity from crashes.
 
 [01:54:25] Art Bell:  
 Right.
@@ -1418,16 +1430,22 @@ Well, I'm not familiar with that term, but I'm familiar enough with Microsoft th
 Oh, you must have seen that when something goes wrong, you get that blue screen where you got to reboot completely. I mean, it's just like-
 
 [02:17:08] Paul Moller:  
-Well, rebooting is a very common thing with Microsoft.
+Well, rebooting is a very common thing with Microsoft. I did-
 
 [02:17:11] Art Bell:  
 That's what I mean.
 
 [02:17:12] Paul Moller:  
-The terminology I'm not a very
+The terminology, I'm not a very good-
 
 [02:17:14] Art Bell:  
-Oh it's slang. It's not, you know, Microsoft would never say that. Of course, blue screen of death. They don't call it that. They call it the blue screen of instruction.
+Oh it's slang. It's not, you know, Microsoft would never say that. Of course, blue screen of death. They don't call it that. They call it
+
+[02:17:19] Paul Moller:  
+But it-
+
+[02:17:20] Art Bell:  
+The blue screen of instruction.
 
 [02:17:22] Paul Moller:  
 Right.
@@ -1580,7 +1598,13 @@ And Dr. Moller, I'm very excited to get a chance to ask you this question. Proba
 This is that is exactly what is possible with this. Absolutely, you wouldn't be using it as a recreational vehicle because you would be using it as a really good way of getting from point A to point B,
 
 [02:25:12] Art Bell:  
-Which he has a tough time doing now without help. Right. You're telling me somebody a sightless person could hop in, push the right buttons with audio, no doubt assistance, and simply go from point A to point B, Chicago to L.A., whatever.
+Which he has a tough time doing now without help.
+
+[02:25:15] Paul Moller:  
+Right.
+
+[02:25:16] Art Bell:  
+So you're telling me somebody, a sightless person, could hop in, push the right buttons with audio, no doubt assistance, and simply go from point A to point B, Chicago to L.A., whatever.
 
 [02:25:29] Paul Moller:  
 Absolutely. This is a fact, and it's-I mean-a five-year-old theoretically could fly this thing because the only-the only damage you could do is-is get themselves to the wrong point. But you're coding in a number; computers are taking you where you want to go.
@@ -1637,10 +1661,10 @@ Hi, this is Steve from Phoenix.
 Hello, Steve.
 
 [02:28:44] Caller 12 (Steve):  
-Hi, I've been trying to call you since 1994. This is my first time. Give me a hold.
+Hi, I've been trying to call you since 1994. This is my first time getting ahold of you.
 
 [02:28:48] Art Bell:  
-You say that it discourages people. Go ahead.
+Don't say that. It discourages people. Go ahead.
 
 [02:28:51] Caller 12 (Steve):  
 Okay. Well, my question is, anyways, last summer I heard a report that the Army was making a vertical takeoff system for the- I guess it was for Army Rangers or Special Forces, but it looked like it had two fans to the left and to the right side of the shoulder. It would.
@@ -1796,13 +1820,7 @@ How's that, sir?
 Oh, that's very good, and I certainly hope this all this takes off. I used to be a private pilot, and I'd sure like to be back to be able to fly again with a heart condition. Of course, I'd never get a license, but
 
 [02:41:06] Paul Moller:  
-Well, you will get a powered license.
-
-[02:41:08] Caller 14 (Gordon):  
-Powered lifted.
-
-[02:41:09] Paul Moller:  
-Your heart condition is not going to be a problem.
+Well, you will. You will get a powered license, powered lift. They- your heart condition is not going to be a problem.
 
 [02:41:11] Art Bell:  
 All right, yeah, it wouldn't be, would it? In other words, the worst thing that would happen, I suppose, is he would arrive dead.
@@ -1850,7 +1868,7 @@ I am in Omaha, Nebraska.
 Okay.
 
 [02:42:16] Caller 15:  
-And I had a question for you. Well, a couple actually. First of all, are you getting a whole lot of static regarding the oil industry and how fuel efficient this thing would be? And the second question is how or what or how do you define the controlled airspace? Whether or not you're going to have basically you're going to have complete control or control of the vehicle. How is that? Or how do you control?
+And I had a question for you. Well, a couple actually. First of all, are you getting a whole lot of static regarding the oil industry and how fuel efficient this thing would be? And the second question is how or what or how do you define the controlled airspace? Whether or not you're going to have basically you're going to have complete control of the vehicle. How is that? Or how do you control?
 
 [02:42:41] Paul Moller:  
 Well, right-
@@ -1859,7 +1877,13 @@ Well, right-
 That delineate?
 
 [02:42:43] Paul Moller:  
-Well, right now there is no highway in the sky in the way that we would envision it, but that is being worked on. I mean, if you study some of the what they call the various controls networks that they're proposing to put in place, that is going to come about. And again, as I said, it's going to be like highways. Every vehicle is going to be going down this highway at the same speed, following each other in a controlled manner. I don't. Sorry.
+Well, right now there is no highway in the sky in the way that we would envision it, but that is being worked on. I mean, if you study some of the what they call the various controls networks that they're proposing to put in place, that is going to come about. And again, as I said, it's going to be like highways. Every vehicle is going to be going down this highway at the same speed, following each other in a controlled manner. I don't know.
+
+[02:43:11] Caller 15:  
+Well, some-
+
+[02:43:12] Paul Moller:  
+I'm sorry?
 
 [02:43:13] Caller 15:  
 Sorry. Go ahead.

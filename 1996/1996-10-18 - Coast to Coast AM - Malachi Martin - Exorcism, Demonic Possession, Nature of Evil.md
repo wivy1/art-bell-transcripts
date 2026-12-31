@@ -122,7 +122,19 @@ It decides this way. All right. So somebody comes to the church authorities and 
 Certainly.
 
 [00:17:05] Malachi Martin:  
-You see, there are ailments like La Tourette syndrome, or Huntington's chorea, or a simple tumor on the brain which produces phenomena, produces events in a person's life that look very like possession, but are not. So you must first of all satisfy yourself that there is nothing physical, no physical basis. Then one or two expert psychiatrists, usually people who don't believe in God, by the way, because they're skeptical, must must tackle you and find out: Are you just playing loony, or or is there something they don't understand? And if they come back with a report saying, "Well, the pattern is normal, we can't explain it," then the church authorities generally say, "Okay, let's try exorcism." And in the first 20 minutes, believe you me, in the first 20 minutes, everybody at an exorcism knows at an exorcism ceremony knows whether it's genuine or not. It's quite clear.
+You see, there are ailments like La Tourette syndrome, or Huntington's chorea, or a simple tumor on the brain which produces phenomena, produces events in a person's life that look very like possession, but are not. So you must first of all satisfy yourself that there is nothing physical, no physical basis. Then one or two expert psychiatrists, usually people who don't believe in God, by the way-
+
+[00:17:33] Art Bell:  
+Mm-hmm.
+
+[00:17:34] Malachi Martin:  
+Because they're skeptical, must tackle you and find out: Are you just plain loony, or is there something they don't understand?
+
+[00:17:44] Art Bell:  
+Sure.
+
+[00:17:44] Malachi Martin:  
+And if they come back with a report saying, "Well, the pattern is normal, we can't explain it," then the church authorities generally say, "Okay, let's try exorcism." And in the first 20 minutes, believe you me, in the first 20 minutes, everybody at an exorcism knows at an exorcism ceremony knows whether it's genuine or not. It's quite clear.
 
 [00:18:05] Art Bell:  
 In the longest or the hardest exorcisms, how long typically might it go on?
@@ -2265,8 +2277,8 @@ And that's the money and the dimes and the nickels of the faithful.
 [03:20:08] Art Bell:  
 Is it, Doctor, because of the church's attitude about it? In other words, they feel that there's been a breach of faith, and they want to work on that breach of faith instead of letting it become a civil matter. Or is it just a plain old cover-up?
 
-[03:20:25] Malachi Martin:  
-No, Art. It's more. It's more complicated than that. There is a network of homosexual priests. We know that now. Unfortunately, there is a network, and they cover for each other. So that's a complicating factor. It's not a wide network, but it does exist. Number one. Number two, as you know, for any ecclesiastic in the Catholic Church, there are only two evils: bankruptcy or moral scandal.
+[03:20:24] Malachi Martin:  
+Well, unfortunately- No, Art. It's more. It's more complicated than that. There is a network of homosexual priests. We know that now. Unfortunately, there is a network, and they cover for each other. So that's a complicating factor. It's not a wide network, but it does exist. Number one. Number two, as you know, for any ecclesiastic in the Catholic Church, there are only two evils: bankruptcy or moral scandal.
 
 [03:20:52] Art Bell:  
 Yes.
@@ -2440,10 +2452,22 @@ Do you believe that the Ark of the Covenant will be found?
 Personally, I do, but I have no I have no objective scientific grounds for saying so. I think it will be found.
 
 [03:35:12] Art Bell:  
-Well, as you know, this new tunnel, archaeological tunnel that has just been reopened again.
+Well, as you know, this new tunnel, archaeological tunnel-
+
+[03:35:15] Malachi Martin:  
+Yes.
+
+[03:35:15] Art Bell:  
+That has just-
+
+[03:35:16] Malachi Martin:  
+Yes.
+
+[03:35:16] Art Bell:  
+Been reopened again.
 
 [03:35:17] Malachi Martin:  
-Yes, to end all the trouble.
+Yes, caused all the trouble.
 
 [03:35:18] Art Bell:  
 Yes, many believe that the Ark of the Covenant is close.
@@ -2797,10 +2821,22 @@ The middle plateau.
 I mentioned that once. That middle plateau is the plateau on which evil spirits work, and they use every paranormal, a paranormal power that they can, that's latent in human beings and can be evinced, can be used, and is very dangerous and volatile. It's the natural glycerin of the soul; it can blow it up. It's a very dangerous thing because you let loose. You let loose something amongst human beings as a group that's destructive in the extreme and oh completely immoral. There's no ethic. There's no moral. There's no rule at all.
 
 [03:49:42] Art Bell:  
-No, I believe that as well. I believe that as well. But it is real, isn't it?
+No, I believe that as well.
+
+[03:49:43] Malachi Martin:  
+It's very dangerous.
+
+[03:49:44] Art Bell:  
+I believe that as well.
+
+[03:49:45] Malachi Martin:  
+It's very dangerous.
+
+[03:49:45] Art Bell:  
+But it is real, isn't it?
 
 [03:49:47] Malachi Martin:  
-Oh, chief is. It's real. That's the difficulty about it. It is real. And I know people who teach it.
+Oh, gee whiz. It's real. That's the difficulty about it. It is real. And I know people who teach it.
 
 [03:49:56] Art Bell:  
 So do I.

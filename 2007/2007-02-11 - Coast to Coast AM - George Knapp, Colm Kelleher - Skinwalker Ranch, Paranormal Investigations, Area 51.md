@@ -968,7 +968,13 @@ You know, you know now, as a result of the stories and the coverage you've given
 I had quite a number of interviews. I was lucky to have interviewed Colonel Corso a number of times before his death. Now, he maintained that as a result of Roswell, there was a lot of recovery. There was recovery of all kinds of technical stuff that was slowly then, in fact, it was his job to filter this stuff into U.S. industry in a quiet kind of way. Do you buy into that?
 
 [01:51:48] George Knapp:  
-Well, I do. I met Colonel Corso in I think 1992, which was you know five years before the Roswell anniversary, five years before the rest of the world heard about him. We had a deal for him to come out here, and I was going to interview him on camera, and that didn't happen. A couple of years later, I told Bob Bigelow about that story, and he arranged to go back and meet Corso and to hear his story. I have a copy of his original manuscript, which is far different from what eventually was published. And you know we checked him out. We did a lot of legwork to find out that he was who he said he was, that he worked where he claimed to work, and that it was entirely possible and supported by I think the memoirs of his commanding officer, General Trudeau, that this really did happen. Now I know that there are problems that people have with subsequently what happened in the material and how things like the computer chips and fiber optics developed and who should get the credit. I'm not gonna jump into that. I just don't know enough about it. But I find Colonel Corso. I found him to be honorable and believable. And if in fact that stuff happened and if our government had it, the military had it, then it would have ended up at Area 51 eventually. That would be my guess.
+Well, I do. I met Colonel Corso in I think 1992, which was you know five years before the Roswell anniversary, five years before the rest of the world heard about him. We had a deal for him to come out here, and I was going to interview him on camera, and that didn't happen. A couple of years later, I told Bob Bigelow about that story, and he arranged to go back and meet Corso and to hear his story. I have a copy of his original manuscript, which is far different from what eventually was published. And you know we checked him out. We did a lot of legwork to find out that he was who he said he was, that he worked where he claimed to work, and that it was entirely possible and supported by I think the memoirs of his commanding officer, General Trudeau, that this really did happen. Now I know that there are problems that people have with subsequently what happened in the material and how things like the computer chips and fiber optics developed and who should get the credit. I'm not gonna jump into that. I just don't know enough about it. But I find Colonel Corso. I found him to be honorable and believable. And, uh-
+
+[01:52:51] Art Bell:  
+Mm-hmm. Mm-hmm.
+
+[01:52:52] George Knapp:  
+And if in fact that stuff happened and if our government had it, the military had it, then it would have ended up at Area 51 eventually. That would be my guess.
 
 [01:53:01] Art Bell:  
 Okay, you said the manuscript was substantially different. Can you document any ways that are important for us?
@@ -1229,13 +1235,22 @@ Yeah, yeah, and I suppose there might be a vault somewhere, but it's not a vault
 Jason in San Diego, you're on with George Knapp. Hi.
 
 [02:23:58] Caller 18 (Jason):  
-Well, I'd like to say that there are nuclear-powered aircraft. In fact, the U-2 and the SR-71 are both nuclear powered. And I also want to say this: that in 1989,
+Well, I'd like to say that there are nuclear-powered aircraft. In fact, the U-2 and the SR-71 are both nuclear powered.
+
+[02:24:05] Art Bell:  
+They are? No.
+
+[02:24:05] Caller 18 (Jason):  
+And I also want to say this: that in 1989, when the U-
 
 [02:24:08] Art Bell:  
-Wait, wait, wait, stop, stop there. I'm not aware they're nuclear powered. No,
+Wait, wait, wait, wait. Stop, stop there. I'm not aware they're nuclear powered.
+
+[02:24:13] George Knapp:  
+No, they have Pratt and Whitney engines on both.
 
 [02:24:14] Caller 18 (Jason):  
-They have Pratt and Whitney engines. That generation of American scientists online, you can punch in ASPEN, and that stands for Aerospace Plane with Nuclear Engines. In fact, we've been working on one since the Manhattan Project. The you know the United States was interested in making an atomic powered aircraft in order to basically stay up there forever. I mean, basically 20 years.
+Well, you can look this up at Federation of American Scientists online, you can punch in ASPEN, and that stands for Aerospace Plane with Nuclear Engines. In fact, we've been working on one since the Manhattan Project. The you know the United States was interested in making an atomic powered aircraft in order to basically stay up there forever. I mean, basically 20 years.
 
 [02:24:38] Art Bell:  
 No, I don't doubt.

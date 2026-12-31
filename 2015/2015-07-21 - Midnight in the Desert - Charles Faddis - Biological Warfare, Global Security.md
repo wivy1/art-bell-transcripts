@@ -386,7 +386,13 @@ Well, I mean, there are a couple of there are at least two sides to that. I mean
 Right.
 
 [00:40:41] Charles Faddis:  
-So if you're a Sunni Arab in Iraq, you may or may not like ISIS, and you may or may not wish they'd go away, but you certainly are not happy with the Shia-dominated government in Baghdad, and you don't feel like that represents you, and you definitely want to resist them. And if you're pushed to the wall, and your choice is between the Shia or siding with Sunni Arabs, even if they're ISIS, you're probably going to go in the direction of ISIS. In fact, one of the things that just throw this out, then I you know go whichever direction you want to go. One of the things that people don't talk about at all in the news is that actually there are a substantial number of individuals cooperating with ISIS, and not just cooperating like as individuals, but as organizations, in numbers, who were formally associated with the Baathist regime, in other words, with Saddam Hussein. I mean, you have guys that were that have a history of being completely secular individuals with no real radical jihadist background, who are in league with ISIS with radical Islamists because their common enemy is the Shia. Okay. This government.
+So if you're a Sunni Arab in Iraq, you may or may not like ISIS, and you may or may not wish they'd go away, but you certainly are not happy with the Shia-dominated government in Baghdad, and you don't feel like that represents you, and you definitely want to resist them. And if you're pushed to the wall, and your choice is between the Shia or siding with Sunni Arabs, even if they're ISIS, you're probably going to go in the direction of ISIS. In fact, one of the things that just throw this out, then I you know go whichever direction you want to go. One of the things that people don't talk about at all in the news is that actually there are a substantial number of individuals cooperating with ISIS, and not just cooperating like as individuals, but as organizations, in numbers, who were formally associated with the Baathist regime, in other words, with Saddam Hussein. I mean, you have guys that were that have a history of being completely secular individuals with no real radical jihadist background, who are in league with ISIS with radical Islamists because their common enemy is the Shia.
+
+[00:41:56] Art Bell:  
+Okay.
+
+[00:41:56] Charles Faddis:  
+Is this government.
 
 [00:41:58] Art Bell:  
 Let me try this. There's obviously something the average American does not understand about ISIS, the appeal of ISIS. They, I don't know, they chop off people's heads, they kill people, they overrun towns and just slaughter immense numbers of people. You know, it doesn't seem like a really appealing organization. So there is something we're missing about the appeal there of ISIS that they're able to gather so many so quickly, who are so obviously actually dedicated to fighting. There's something we don't understand.
@@ -1109,7 +1115,7 @@ One question and a few thoughts I had going back to Saddam and Gaddafi, both of 
 Okay. Good question.
 
 [02:01:34] Charles Faddis:  
-I guess the shorter answer would be I don't know of any indication at all that I played any role. Now I was directly involved in a lot of preparations for going into Iraq by virtue of the fact that I took the first team in and we were the only guys on the ground for a long time. I really didn't I didn't play any role in Libya. But I don't think either one of those things was driven by those kind of factors.
+I guess the shorter answer would be I don't know of any indication at all that it played any role. Now I was directly involved in a lot of preparations for going into Iraq by virtue of the fact that I took the first team in and we were the only guys on the ground for a long time. I really didn't I didn't play any role in Libya. But I don't think either one of those things was driven by those kind of factors.
 
 [02:02:03] Art Bell:  
 Okay. Off to Hilo, Hawaii, midnight, and you're on. Hi.
@@ -1157,13 +1163,25 @@ Montreal, Canada.
 Montreal. Okay.
 
 [02:05:45] Caller 11:  
-Quick question and a comment from your guest. I'm sure we would both agree the economic conditions in the United States have really deteriorated, despite what the government has said, and people with simple solutions like Donald Trump seem to be more easily looked at, and you look at Germany and the rise of Hitler. I'm not comparing the two, but I'm just saying people with simple solutions and right-wing solutions are looked at. I'd like your guest to comment on that. And the other thing is, I find the news in the United States, especially CNN, is totally slanted to the government viewpoint, especially when they put on specials like the Kennedy assassination with CIA puns like Victor Bugliosi saying the old government, you know, single shooter theory and stuff like that. I'd like your comment. Does CIA really control CNN? Maybe CNN should just be called CIA, and that's my questions. Thank you.
+Quick question and a comment from your guest. I'm sure we would both agree the economic conditions in the United States have really deteriorated, despite what the government has said, and people with simple solutions like Donald Trump seem to be more easily looked at, and you look at Germany and the rise of Hitler. I'm not comparing the two, but I'm just saying people with simple solutions and right-wing solutions are looked at. I'd like your guest to comment on that. And the other thing is, I find the news in the United States, especially CNN, is totally slanted to the government viewpoint, especially when they put on specials like the Kennedy assassination with CIA pawns like Victor Bugliosi saying the old government, you know, single shooter theory and stuff like that. I'd like your comment. Does CIA really control CNN? Maybe CNN should just be called CIA, and that's my questions. Thank you.
 
 [02:06:37] Art Bell:  
 That's some pretty heavy duty. Okay, Charles.
 
 [02:06:41] Charles Faddis:  
-Okay, so I, you know, I'm not gonna go with the comparison of Donald Trump to Adolf Hitler. Okay. Why? But I do, but I, you know, back to what you and I were talking about earlier. I do think that absolutely, people are frustrated, people are angry, people are the tired of politicians who don't seem to be able to even answer a direct question. A guy who will actually say what he thinks, give you a direct answer, whether you agree with it or not, you actually understood what the answer was, is refreshing. And I also think there's a an element of people expressing support for him as a mechanism for saying we're angry with the rest of you, we're tired of the status quo, CIA and CNN. No, the agency doesn't control CNN. And
+Okay, so I, you know, I'm not gonna go with the comparison of Donald Trump to Adolf Hitler.
+
+[02:06:49] Art Bell:  
+Okay.
+
+[02:06:50] Charles Faddis:  
+But-
+
+[02:06:51] Art Bell:  
+Wise.
+
+[02:06:51] Charles Faddis:  
+I do, but I, you know, back to what you and I were talking about earlier. I do think that absolutely, people are frustrated, people are angry, people are the tired of politicians who don't seem to be able to even answer a direct question. A guy who will actually say what he thinks, give you a direct answer, whether you agree with it or not, you actually understood what the answer was, is refreshing. And I also think there's a an element of people expressing support for him as a mechanism for saying we're angry with the rest of you, we're tired of the status quo, CIA and CNN. No, the agency doesn't control CNN. And
 
 [02:07:35] Art Bell:  
 Although you know what, I would like to add that I recently learned that Anderson Cooper has something of a CIA connection background. Were you aware of that?
@@ -1397,7 +1415,7 @@ So you didn't mean you kicked them.
 My rule that we adhered to at all times was we never laid a finger on anybody.
 
 [02:25:26] Art Bell:  
-That that was a joke. Really, was it? You know, the shoe leather. Anyway. Mountain Home, Idaho. Hello, you're on the air with Charles Faddis.
+That was a joke. Really, it was. It- you know, the shoe leather. Anyway. Mountain Home, Idaho. Hello, you're on the air with Charles Faddis.
 
 [02:25:34] Caller 16:  
 Mr. Bell.
@@ -1424,7 +1442,13 @@ Look, I think that if you're looking at the United States of America, that there
 Well, if you're in the market right now, things are great.
 
 [02:27:03] Charles Faddis:  
-Yeah, well, I mean, you know, one of the things I do is I'm already wandering around, sort of in campaign mode, is I spend a lot of time affairs, festivals, public events, and one of the things I always ask people is what's their big concern in their lives, and then I shut up and listen for a while, and the number one answer is always the economy, and it's the same thing. It's the middle class, and it's not just necessarily just unemployment. It's you know you got a job, but it's not the job you used to have. It doesn't pay what you used to.
+Yeah, well, I mean, you know, one of the things I do is I'm already wandering around, sort of in campaign mode, is I spend a lot of time at fairs, festivals, public events, and one of the things I always ask people is what's their big concern in their lives, and then I shut up and listen for a while, and the number one answer is always the economy, and it's the same thing. It's the middle class, and it's not just necessarily just unemployment. It's you know you got a job, but it's not the job you used to have.
+
+[02:27:33] Art Bell:  
+Mm-hmm.
+
+[02:27:34] Charles Faddis:  
+It doesn't pay what you used to.
 
 [02:27:35] Art Bell:  
 I was going to say, Main Street, not so much, but the markets are going nuts.

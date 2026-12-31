@@ -367,7 +367,7 @@ About the Satan issue, I had an experience where I had a dream that that Satan v
 Yep,
 
 [00:19:42] Caller 4 (Jeff):  
-And I saw a figure approaching me, kind of like the intro to the old Twilight Zone, where Rod Serling would walk home.
+And I saw a figure approaching me, kind of like the intro to the old Twilight Zone, where Rod Serling would walk on.
 
 [00:19:49] Art Bell:  
 Oh yes,
@@ -550,8 +550,17 @@ As a rising in vibration.
 [00:31:08] Art Bell:  
 I know, but see, they use all these flowery words. Gordon does it. Other visionaries do it. Doctor Snow did it yesterday. Transition, change, all for the better. But when you look at the maps that these people produce, you will see that probably nigh onto about a half or more of the population will die. Now there are 260 million people in America alone.
 
+[00:31:35] Caller 5:  
+Mm-hmm.
+
 [00:31:35] Art Bell:  
-Do the math. That's a lot of dead people. Now, now you can say, well, yes, but they're going on to a better spiritual existence, and maybe they are. If that should occur, but it's still a lot of dead people, and I think serving it up with these words of, but it'll be a good change, and we should all want it. I don't know if I'm in that place. See,
+Do the math. That's a lot of dead people.
+
+[00:31:39] Caller 5:  
+Yeah, but-
+
+[00:31:39] Art Bell:  
+Now, now you can say, well, yes, but they're going on to a better spiritual existence, and maybe they are. If that should occur, but it's still a lot of dead people, and I think serving it up with these words of, but it'll be a good change, and we should all want it. I don't know if I'm in that place. See,
 
 [00:32:01] Caller 5:  
 Well, that's what surprises me, Art. Are you excited about what happens? I mean, it sounds like you're excited about what's going on, as opposed to scared or doomsday or that kind of thing. And I'm excited too.
@@ -751,7 +760,13 @@ And Robert Strange McNamara called the planes, made the planes go back from the 
 You're still dancing around here. So, really, what you're saying is you're glad Rabin is dead. You think he ordered the hit, in essence?
 
 [00:42:10] Caller 7:  
-No, no. What I'm saying is I'm not glad Rabin is, and I think it's a terrible thing. But I'm just saying that this the scripture says that he had blood on his hands, and that the wicked shall not enjoy the fullness of their years; that they'll be cut off from the land of the living. And I think he had the blood of our servicemen on his hands.
+No, no. What I'm saying is I'm not glad Rabin is, and I think it's a terrible thing. But I'm just saying that this the scripture says that he had blood on his hands, and that the wicked shall not enjoy the fullness of their years; that they'll be cut off from the land of the living.
+
+[00:42:24] Art Bell:  
+Uh-huh.
+
+[00:42:24] Caller 7:  
+And I think he had the blood of our servicemen on his hands.
 
 [00:42:27] Art Bell:  
 Well, you know what I think.
@@ -817,13 +832,13 @@ No.
 You live a quarter mile from the summit?
 
 [00:51:34] Dorian Weisel:  
-Yeah. I live in a very small little village called Volcano. Actually. Volcano, Hawaii.
+Yeah. I live in a very small little village called Volcano, actually.
 
-[00:51:42] Art Bell:  
-What a nice address to have.
+[00:51:41] Art Bell:  
+Volcano, Hawaii?
 
-[00:51:44] Dorian Weisel:  
-What I do, huh?
+[00:51:41] Dorian Weisel:  
+Volcano, Hawaii. What a nice address to have with what I do, huh?
 
 [00:51:45] Art Bell:  
 A quarter mile from it. Holy mackerel!
@@ -937,8 +952,12 @@ Yeah.
 Does that ever give you the heebie-jeebies?
 
 [01:02:34] Dorian Weisel:  
-No, never.
+No.
 
+[01:02:35] Art Bell:  
+Never?
+
+[01:02:35] Dorian Weisel:  
 No.
 
 [01:02:36] Art Bell:  
@@ -954,10 +973,10 @@ Yes.
 If the if if the mountain were to begin to drain, and it has done this repetitively throughout its history, the last time in 1924, but realistically in 1790, it blew its top off. Kilauea blew its top off in as dramatic, if not greater, a bang than Mount St. Helens when it blew.
 
 [01:03:06] Art Bell:  
-Yeah, well, I don't know a lot about volcanoes, but they form domes, right, at times, and then that creates the pressure begins to build and build and build, just like in a bomb, really. Yeah,
+Yeah, well, I don't know a lot about volcanoes, but they form domes, right, at times, and then that creates the pressure begins to build and build and build, just like in a bomb, really.
 
 [01:03:17] Dorian Weisel:  
-You're thinking of what we refer to as stratovolcanoes, or what you would understand as the volcanoes that occupy the entire Ring of Fire.
+Yeah, you're thinking of what we refer to as stratovolcanoes, or what you would understand as the volcanoes that occupy the entire Ring of Fire.
 
 [01:03:25] Art Bell:  
 That's right.
@@ -1125,8 +1144,8 @@ Yes,
 [01:19:36] Art Bell:  
 And a lot of my listeners feel it.
 
-[01:19:38] Dorian Weisel:  
-I apologize for just stumbling out there and continuing to hold it up without.
+[01:19:37] Dorian Weisel:  
+And I applaud you for just stumbling out there and continuing to hold it up without-
 
 [01:19:42] Art Bell:  
 Yeah, my neck's out there a million miles. All I can say is I feel it. I'm just being honest with people.
@@ -2642,13 +2661,25 @@ Yes, sir.
 Hey, listen, I'm trying to figure out why. We got to turn this into a question. Why does everybody think that just because man has learned to build fires that that evolution has stopped? You know. Hey, right on. You know, it's like I'm not surprised that you know part of the Antarctic has fallen into the ocean. I mean, that's just what the Earth does. You know, it's part of God's plan.
 
 [02:52:29] Dorian Weisel:  
-Yeah, all we're actually all I would say I was trying to do by sitting here talking on the phone with all of you is is just to you know help people understand what is happening. It's not a matter of our significance in it. It's just a matter, and we all you know we all have to iron that out ourselves. It really is a matter of the fact that the Earth is an alive thing, and we are living in concert with it. You know, and we can all reconcile whether or not we're participating in its undoing or not. But the fact is, it is an alive thing, and to build a house somewhere, that's a good building it on an alive thing.
+Yeah, all we're actually all I would say I was trying to do by sitting here talking on the phone with all of you is is just to you know help people understand what is happening. It's not a matter of our significance in it. It's just a matter, and we all you know we all have to iron that out ourselves. It really is a matter of the fact that the Earth is an alive thing, and we are living in concert with it. You know, and we can all reconcile whether or not we're participating in its undoing or not. But the fact is, it is an alive thing, and to build a house somewhere-
+
+[02:53:02] Art Bell:  
+Well, that's a good-
+
+[02:53:03] Dorian Weisel:  
+You're building it on an alive thing.
 
 [02:53:05] Art Bell:  
 Right. All right. Well, that's you mean kind of like where you live?
 
 [02:53:08] Dorian Weisel:  
-Well, no, where you live, where everyone lives, whether the timescale of its movement or the catastrophicness of any given part of its movement is a variable, but the Earth is alive. And
+Well, no, where you live.
+
+[02:53:10] Art Bell:  
+Well-
+
+[02:53:10] Dorian Weisel:  
+Where everyone lives, whether the timescale of its movement or the catastrophicness of any given part of its movement is a variable, but the Earth is alive. And
 
 [02:53:23] Art Bell:  
 I will tell you this, Gordon-Michael Scallion, upon the occasion of his last interview, at the end of the interview, like we're at right now, said, "Follow your gut, follow your instinct." Absolutely, and you agree with that?

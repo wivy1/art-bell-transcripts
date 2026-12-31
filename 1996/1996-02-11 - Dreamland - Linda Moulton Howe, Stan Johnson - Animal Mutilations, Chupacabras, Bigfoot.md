@@ -365,7 +365,7 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 [00:13:46] Art Bell:  
 Once again, here I am.
 
-All right, now listen carefully. The name of the book is Bigfoot Memoirs: My Life with the Sasquatch by Stan Johnson. Rumors of UFO appearances have long been reported. Near sightings of Sasquatch, as many as you know, I hope. As elusive as the extraterrestrials, the giant Sasquatch have remained aloof to human contact until they asked Stan Johnson. We'll find out why. To act as goodwill ambassador and tell their story, accompanied with the Sasquatch, Mr. Johnson relates contact with extraterrestrial craft and interdimensional travel. Among the many species that Johnson met in the company of Sasquatch was guess what? A six-fingered humanoid. The six fingers of the extraterrestrial recovered in the 1947 Socorro crash shattered the previously popular concept of the four-fingered gray alien. Bigfoot Memoirs was set to page and at press when the autopsy confirmed Bigfoot Memoirs account of highly sentient-like forms with six fingers associated with the extraterrestrials. So in other words, when the big story on the Socorro crash and the film broke, Mr. Johnson had already gone to press with his account. So it certainly underscores it very well. 
+All right, now listen carefully. The name of the book is Bigfoot Memoirs: My Life with the Sasquatch by Stan Johnson. Rumors of UFO appearances have long been reported. Near sightings of Sasquatch, as many as you know, I hope. As elusive as the extraterrestrials, the giant Sasquatch have remained aloof to human contact until they asked Stan Johnson. We'll find out why. To act as goodwill ambassador and tell their story, accompanied with the Sasquatch, Mr. Johnson relates contact with extraterrestrial craft and interdimensional travel. Among the many species that Johnson met in the company of Sasquatch was guess what? A six-fingered humanoid. The six fingers of the extraterrestrial recovered in the 1947 Socorro crash shattered the previously popular concept of the four-fingered gray alien. Bigfoot Memoirs was set to page and at press when the autopsy confirmed Bigfoot Memoirs account of highly sentient life forms with six fingers associated with the extraterrestrials. So in other words, when the big story on the Socorro crash and the film broke, Mr. Johnson had already gone to press with his account. So it certainly underscores it very well. 
 
 Now, all the way up to somewhere in Oregon, I guess. Stan Johnson, are you there?
 
@@ -1076,7 +1076,7 @@ I'm going home. That's Big Dipper. On they get up in the Big Dipper.
 Is that where they are from? Is Sirius Four?
 
 [00:40:27] Stan Johnson:  
-The who? Big Dipper?
+The who? Bigfoot?
 
 [00:40:28] Art Bell:  
 Yeah.
@@ -1158,7 +1158,7 @@ Art, you got to admit this time, you took a bigger bite than you can chew, huh? 
 Yeah?
 
 [00:43:08] Caller 1 (Fritz):  
-Stan, you're at it again. You're telling the whole nation about Bigfoot Daddy. Don't you know he has to move his family again and something else? Then I think you should get the Nobel Prize for telling us everything.
+Stan, you're at it again. You're telling the whole nation about Bigfoot Daddy. Don't you know he has to move his family again? And something else, Stan, I think you should get the Nobel Prize for telling us everything.
 
 [00:43:20] Stan Johnson:  
 I have to move what?

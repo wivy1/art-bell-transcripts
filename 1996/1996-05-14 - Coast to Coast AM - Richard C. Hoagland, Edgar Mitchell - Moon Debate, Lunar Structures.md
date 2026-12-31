@@ -116,10 +116,7 @@ Totally agree.
 On the moon, if we're looking through very, very, very, very, very ancient, deteriorated, battered, and meteor eroded glass, which is the model here. I say domes, people think salad bowls. It's much more ragged and deteriorated than that. Then the best chance of seeing that kind of structure would be horizontally, where you're looking through a long path length of a lot of stuff accumulating light scattering over many, many, many miles before the ray gets out into space where there is no stuff.
 
 [00:13:58] Edgar Mitchell:  
-Okay, if you say a long distance away, but be very clear. What do you mean by a long distance? Are you talking in several lunar module radii or several hundreds of meters, of meters are what dimension?
-
-[00:14:16] Edgar Mitchell:  
-What relative dimension are you speaking of?
+Okay, if you say a long distance away, but be very clear. What do you mean by a long distance? Are you talking in several lunar module radii or several hundreds of meters, or what dimension? What relative dimension are you speaking of?
 
 [00:14:18] Richard C. Hoagland:  
 Oh, I think we're talking miles here, and tens of miles. Pierre Tech, who is one of our architects, who has coordinated measurements of the surface photography with the orbital photography from other missions, and I restricted our discussion per your request to only Apollo 14 tonight, so I haven't provided you with other correlating data from other missions. Okay, so he was able to do this, and he comes up with tens of miles away from the spacecraft and tens of miles thickness, which gives us a very small optical depth over a very long path length.

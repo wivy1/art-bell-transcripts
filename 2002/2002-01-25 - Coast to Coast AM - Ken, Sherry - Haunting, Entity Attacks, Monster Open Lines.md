@@ -36,10 +36,10 @@ Yes, sir.
 Okay. Well, New Year's Eve of 2000, we moved into this house, and
 
 [00:13:35] Art Bell:  
-Where are you?
+Where are you, Ken?
 
 [00:13:37] Ken:  
-I'm okay. I'm out of Portland, Oregon,
+I'm- okay. I'm out of Portland, Oregon,
 
 [00:13:39] Art Bell:  
 Right?
@@ -117,7 +117,25 @@ Mm-hmm.
 Sure.
 
 [00:15:45] Ken:  
-And, um, so this went on, and it was kind of funny because every now and then, like sometimes I'd fall asleep on the couch, and I'd be woke up to like somebody whispering in your ear, you know, like really weird kind of like saying something that was like, you know, like leave me alone. You know, I'm trying to sleep and look, and there's nobody there. So you know, I just kind of like, oh, I was dreaming. You know, I just passed it off.
+And, um, so this went on, and it was kind of funny because every now and then, like sometimes I'd fall asleep on the couch, and I'd be woke up to like somebody whispering in your ear, you know, like really weird kind of like saying something that was like, you know, like leave me alone. You know, I'm trying to sleep and look, and there's nobody there.
+
+[00:16:11] Art Bell:  
+Uh-huh.
+
+[00:16:12] Ken:  
+So-
+
+[00:16:13] Art Bell:  
+Okay.
+
+[00:16:13] Ken:  
+You know, I just kind of like, oh, I was dreaming. You know, I just-
+
+[00:16:16] Art Bell:  
+Right.
+
+[00:16:16] Ken:  
+Passed it off.
 
 [00:16:16] Art Bell:  
 Right.
@@ -697,6 +715,12 @@ They just left.
 [00:38:15] Art Bell:  
 Strong hint there, Ken.
 
+[00:38:16] Ken:  
+Mm-hmm.
+
+[00:38:17] Art Bell:  
+Strong hint.
+
 [00:38:17] Ken:  
 So we didn't know. We didn't find that out until after we were out.
 
@@ -902,10 +926,10 @@ And because I've seen my buddy, I've never seen him scared, and we've been in a 
 That was enough for you.
 
 [00:48:52] Ken:  
-That was enough for me. So, we went up and we talked for a while. We were going to get together that that Saturday night and go out, get away from the house,
+That was enough for me. So, we went up and we talked for a while. We were going to get together that that Saturday night and go out, get away from the house, you know,
 
 [00:49:05] Art Bell:  
-You know,
+Mm-hmm.
 
 [00:49:05] Ken:  
 Try and calm ourselves down. My kids were at my folks' for the weekend, and so we went. Ended up going out that evening, and when we came back, I ran down to the store because Sherry goes, "Well, run down to the store. We need this real quick." And I got something I got to do, and I come back up. She's in the basement.
@@ -1493,7 +1517,13 @@ And it they just work all summer, like chipping concrete, to get these artifacts
 So you think you dug up this ancient meat to be reproduced?
 
 [01:18:53] Caller 2 (Chuck):  
-Well, I called the lady when I got back. I sent I FedEx this. I put it on dry ice and I sent it to this the guy that's doing the research. I'm not going to mention his name.
+Well, I called the lady.
+
+[01:18:55] Art Bell:  
+Oh my God.
+
+[01:18:56] Caller 2 (Chuck):  
+When I got back, I sent I FedEx this. I put it on dry ice and I sent it to this the guy that's doing the research. I'm not going to mention his name.
 
 [01:19:05] Art Bell:  
 No, please don't.
@@ -3113,13 +3143,13 @@ Laughing?
 They were laughing like they couldn't believe it.
 
 [02:35:51] Art Bell:  
-They both experienced
+And did you-
 
-[02:35:52] Caller 14:  
-This together,
+[02:35:51] Caller 14:  
+They both experienced this together, and they just couldn't believe it.
 
-[02:35:52] Art Bell:  
-And they couldn't believe it. Did you stop?
+[02:35:53] Art Bell:  
+Did you- did you stop?
 
 [02:35:54] Caller 14:  
 No, I know I didn't.

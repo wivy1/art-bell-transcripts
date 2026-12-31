@@ -613,7 +613,7 @@ Yes, they took me down to the sick bay.
 Well, all right, that follows. But I mean, surely you were cured of whatever illed you in at least 24 hours. Why didn't they release you? And what happened during the next two days?
 
 [00:24:33] Caller 4:  
-They keggered me some more.
+They interrogated me some more.
 
 [00:24:36] Art Bell:  
 Uh huh. Now that's amazing. And then finally, what did they do? Put you in a vehicle and drive you out to the perimeter and say, "Get out of here."
@@ -925,7 +925,7 @@ I'm not transmitting anything on this end.
 Well, I'm certainly not on this end. So, anyway, say what you want to say, quick, so you can't get-
 
 [00:33:57] Caller 6:  
-All right, real quick before they shut me up, okay? The Grays' best theory is they originated here on Earth around the end of the Jurassic period. There's a fairly advanced civilization of humans, closer to humans to breed, but the offspring is usually sterile. And they was basically made to go out to planets, explore, and then come back, 'cause nobody wanted to take a thousand, two hundred thousand year trip. And at the end of Jurassic period, they started getting a little bit overpopulated.
+All right, real quick before they shut me up, okay? The Grays' best theory is they originated here on Earth around the end of the Jurassic period. There's a fairly advanced civilization of humans, close enough to humans to breed, but the offspring is usually sterile. And they was basically made to go out to planets, explore, and then come back, 'cause nobody wanted to take a thousand, two hundred thousand year trip. And at the end of Jurassic period, they started getting a little bit overpopulated.
 
 [00:34:28] Art Bell:  
 Yes.
@@ -1177,10 +1177,16 @@ Would I or have I?
 No, no, no. I said, were you to violate it? To finish the sentence, what would be the repercussions?
 
 [00:45:01] Caller 7 (Fred):  
-I think it was a ten-year, 10,000 something like that was the bottom line on it. Yeah, 10 years in jail, $10,000 fine max for divulging things like that. But anyway, things are happening right now, and I've got to go back and do some work here for the.
+I think it was a ten-year, 10,000 something like that was the bottom line on it. Yeah, 10 years in jail, $10,000 fine max for divulging things like that. But anyway, things are happening right now, and I've got to go back and do some work here for these people.
 
 [00:45:20] Art Bell:  
-All right, just one last big thing. You said you're involved in a suit against the government right now, and in fact, there is a group suing the government, claiming they were injured working with materials or by the government burning materials at Area 51, exotic materials.
+All right, just one last quick thing.
+
+[00:45:21] Caller 7 (Fred):  
+Yeah, go ahead.
+
+[00:45:22] Art Bell:  
+You said you're involved in a suit against the government right now, and in fact, there is a group suing the government, claiming they were injured working with materials or by the government burning materials at Area 51, exotic materials.
 
 [00:45:37] Caller 7 (Fred):  
 Yes. Yes. And that's in fact part of our thing. We know we just filed recently to go into the Court, and we got our date. Well, we filed our paperwork. We're waiting for a date now to go to Supreme Court.

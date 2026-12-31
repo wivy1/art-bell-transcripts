@@ -767,7 +767,7 @@ Well, we want we want to be make sure we're successful on this. Well, like I say
 All right, all right, Ed. Hold on, we're at the bottom of the hour. It's very interesting. I mean, Ed could have easily, because of all the talk that's going on in D.C. right now, just said, well, the body was in the Potomac and was moved, or a million other things, because they just really don't know, and it seems so impossible they didn't find the body. But no, he's just saying straight out, it was a miss. Every time I expect something of Ed, it seems like I get the exact opposite. It's really interesting. We're going to ask you, incidentally, about India-Pakistan and the ongoing tensions in a moment. I'm Art Bell. This is Coast.
 
 [00:59:38] Art Bell:  
-Once again, Major Dames, Major Dames, welcome back. All right, listen. I don't know if you can do anything to alleviate fears or enhance them, but of course the world is kind of hanging right now on this Pakistan-India situation. Damn serious. I mean, they're recommending Americans leave the area. Probably at minimum 60,000, they said in India. I mean, that's pretty serious. Now they got to go on their own nickel, take an airliner. So it's not like the military jets are waiting. We're taking Americans away ourselves, yet. But it's pretty worrisome what's going on over there. Do you have any words for all this?
+Once again, Major Dames, Major Dames, welcome back. All right, listen. I don't know if you can do anything to alleviate fears or enhance them, but of course the world is kind of hanging right now on this Pakistan-India situation. It's pretty damn serious. I mean, they're recommending Americans leave the area. Probably at minimum 60,000, they said in India. I mean, that's pretty serious. Now they got to go on their own nickel, take an airliner. So it's not like the military jets are waiting. We're taking Americans away ourselves, yet. But it's pretty worrisome what's going on over there. Do you have any words for all this?
 
 [01:00:27] Edward A. Dames:  
 I do. I do have some words. I think they'd be more comforting than, than Dr. Doom-ish, actually. In 1991, at the I worked at the Office of Secretary Defense level in intelligence. I worked the nuclear nonproliferation problem, and I was watching India very carefully. So I know a lot about India's nuclear program, and I want to provide a scenario to you. And I listened to your guest last night, and to the callers, and yourself. Excellent program, by the way.
@@ -1103,7 +1103,7 @@ No nuclear war. Yeah.
 You don't happen to know, Ed, do you? I've been asking everybody if all of the nuclear weapons, supposing your scenario didn't play out and all the worst happened, and all these nuclear weapons were exchanged, how much dirty radiation would get into the jet stream, and how serious would it be? What would be delivered here in North America? How potentially serious it could be for us? Selfish, selfish question, I know, but a lot of Americans would like to know.
 
 [01:17:05] Edward A. Dames:  
-I don't have the that kind of calculation. I don't know. That's the kind of stuff that Carl Sagan used to do, and others like him and I. I don't have the, but I know it would be. It would be very, it would be extremely damaging to Asia and to East Asia. Extremely damaging because the plume from all that radiation, even if a couple of large weapons were, were detonated, would do a lot of damage. I don't think if we had two weapon, two or three weapons that were detonated that we'd really suffer any real long term, heavy consequences in North America.
+I don't have that kind of calculation, Art. I don't know. That's the kind of stuff that Carl Sagan used to do, and others like him and I. I don't have the, but I know it would be. It would be very, it would be extremely damaging to Asia and to East Asia. Extremely damaging because the plume from all that radiation, even if a couple of large weapons were, were detonated, would do a lot of damage. I don't think if we had two weapon, two or three weapons that were detonated that we'd really suffer any real long term, heavy consequences in North America.
 
 [01:17:44] Art Bell:  
 Right.
@@ -1226,7 +1226,13 @@ That I mean, I'm just hypothesizing again, and thinking that maybe he locked on 
 Do you think, Ed, the Egyptians would have had the technology or any sort of technological level that would have let them pump that kind of water for that purpose?
 
 [01:24:51] Edward A. Dames:  
-Well, they could have used sand too, you know. Sand would have worked. It would have been a lot more, you know, a lot more. It would have been more difficult, but sand could have worked just as easily as water, especially if you're loading it with a bunch of hired help or slaves.
+Well, they could have used sand too, you know. Sand would have worked. It would have been a lot more, you know, a lot more. It would have been more difficult, but sand could have worked just as easily as water, especially if you're-
+
+[01:25:02] Art Bell:  
+Yeah.
+
+[01:25:02] Edward A. Dames:  
+Loading it with a bunch of hired help or slaves.
 
 [01:25:06] Art Bell:  
 Yeah.
@@ -1793,10 +1799,10 @@ Yep, that's correct.
 Okay, good. I've been debating for the longest time myself, Ed. I've been so tempted to give it a try myself, and I can't really explain to you why I haven't. Maybe I maybe I don't want to know. I'm a little like that, Ed. I really most things, you know. I don't want to know. I don't I don't want to know about my future. I don't want to know about the world's future. Isn't that weird? I I mean I I here I sit doing this show, talking to you and people like oh I I want to add to the audience. Somebody just fast blasted me. Gordon-Michael Scallion has written about the same exact high winds many times. That that certainly is true. Gordon-Michael Scallion is coming up June 9th or 10th. I wanted to add to the audience, but he has written Ed about those same very high winds that you're talking about.
 
 [01:58:39] Edward A. Dames:  
-Well, you know, when these
+Well, you know, Art, it- when these events-
 
 [01:58:41] Art Bell:  
-Part of me wants to think you're out of your mind, and you know, this is not going to happen. A big part of me, actually. I mean, I don't know if I would want to put myself in a position, Ed, where I could personally discern and know the information you just told me to be absolutely true because it came to me.
+A part of me wants to think you're out of your mind, and you know, this is not going to happen. A big part of me, actually. I mean, I don't know if I would want to put myself in a position, Ed, where I could personally discern and know the information you just told me to be absolutely true because it came to me.
 
 [01:59:00] Edward A. Dames:  
 Yeah, it's easy to go want to go into denial, even for me, for this. You know, and it's an easy way out. Put my head in the sand. But as I was going to say, as these events of biblical proportions come around the over the horizon. People are going to, especially perceptive people. I teach. I teach all kinds of people remote viewing, and the ones who are on the bell curve, kind of naturally psychic, they're going to start having dreams and precognitive ideas about these things coming.
@@ -2024,10 +2030,10 @@ From the North Pole.
 Exactly, just like a beacon, it was said. Listen, Ed, hold on, we'll pick up on that, just like a beacon. From the North Pole there, Jupiter. Scientists are not saying it's they believe extraterrestrial or anything like that necessarily, but they are suggesting that it's just like a beacon. All right, there is one matter that I absolutely have to clean up. You know, in view of the announcement just made about all the water on Mars, the incredible announcement, the canceling of the news conference by NASA about the water on Mars, saying virtually that the leaks had set it all. I wonder what leaks are talking about. It's just astounding circumstances with regard to Mars. Ed did say a number of things about Mars. One of which was that there were robots on Mars. Ed, are those—somebody asks—our robots?
 
 [02:13:35] Edward A. Dames:  
-No, they're not ours. They belong to someone else. They're actually sentient machines. They're very. First, we thought they were actual life forms, but they're not. They're machines. They were placed there. They're doing something. They were
+No, they're not ours. They belong to someone else. They're actually sentient machines. They're very. First, we thought they were actual life forms, but they're not. They're machines. They were placed there. They're doing something. They're main-
 
 [02:13:49] Art Bell:  
-Placed there by life forms.
+They were placed there by life forms.
 
 [02:13:51] Edward A. Dames:  
 Yes, it's like they're in a maintenance role, and they're really there. They're on the surface and below the surface. We know a lot about the connection with certain UFO events here on Earth. I'd like to also mention one thing and remention it because in shows years ago, on your show years ago I mentioned this before. There, if you look at the cover or the centerpiece of Richard Hoagland's book, the Monuments of Mars.
@@ -2188,10 +2194,10 @@ Go to my website, TRV Institute website, and all that data is there. Let's see.
 [02:22:52] Caller 14 (Peter):  
 Okay, great.
 
-According to Sitchin's work during a previous passage of Planet X, Earth was visited by its inhabitants, who use Earthlings as slave labor to mine gold. As your findings indicated, if X is still inhabited by intelligent life forms, well,
+According to Sitchin's work during a previous passage of Planet X, Earth was visited by its inhabitants, who use Earthlings as slave labor to mine gold. As your findings indicated, if X is still inhabited by intelligent life forms? And if so-
 
 [02:23:08] Edward A. Dames:  
-First of all, yeah, it's different. No, I haven't spent that much time with Nibiru itself. It does appear to be just a barren planet. It's hard for me to believe that people jump ship each time they do that. Ordinarily, I would say this is bunk, except for one thing. Unfortunately, I did not want to say it on any of our Bell shows. You know these instances in the past where whole trainloads of people disappear.
+Well, first of all, I- yeah, it's different. No, I haven't spent that much time with Nibiru itself. It does appear to be just a barren planet. It's hard for me to believe that people jump ship each time they do that. Ordinarily, I would say this is bunk, except for one thing. Unfortunately, I did not want to say it on any of our Bell shows. You know these instances in the past where whole trainloads of people disappear.
 
 [02:23:31] Caller 14 (Peter):  
 Right.

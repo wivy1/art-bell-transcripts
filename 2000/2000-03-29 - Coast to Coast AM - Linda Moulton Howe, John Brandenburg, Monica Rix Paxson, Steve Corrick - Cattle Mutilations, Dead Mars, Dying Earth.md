@@ -1136,7 +1136,13 @@ I interviewed a very nice gentleman down at McMurdo Station for an hour last wee
 The Ross Shelf, yeah.
 
 [01:29:52] Art Bell:  
-The Ross Ice Shelf. Now, reading the-
+The Ross Ice Shelf. Now-
+
+[01:29:53] Monica Rix Paxson:  
+Yeah.
+
+[01:29:54] Art Bell:  
+Reading-
 
 [01:29:55] John Brandenburg:  
 Ross Ice Shelf is not going to be an ice shelf much longer.
@@ -1250,16 +1256,16 @@ One of the things that scientists who are calculating climate change and global 
 Yes.
 
 [01:34:45] Monica Rix Paxson:  
-And they attempt to replicate these extremely complex systems using a computer. The only problem is that no one knows precisely what the formula for creating these catastrophic events is. So they can't really program these accurately in a way. We can't really.
+And they attempt to replicate these extremely complex systems using a computer. The only problem is that no one knows precisely what the formula for creating these catastrophic events is. So they can't really program these accurately in a way. We can't really-
 
 [01:35:07] Art Bell:  
 No, that's right. Of course,
 
 [01:35:08] Monica Rix Paxson:  
-Bad data in,
+You know, predict them.
 
 [01:35:09] Art Bell:  
-Bad data out.
+Bad data in, bad data out.
 
 [01:35:11] John Brandenburg:  
 The best we can really do now in climatological modeling is that they put a lot of carbon dioxide into the air in these models, and it gets warmer. But the details of what's going to happen, and you know that whether we're going to have discontinuous events, you know catastrophes, rearranging of the you know the ocean currents, you know which was what you discussed, or sudden releases of carbon dioxide from the depths, they don't really have any way to predict those things. What we're doing, the human race is playing with fire, no pun intended, by burning all these fossil fuels. We are essentially starting to throw monkey wrenches into a big, complicated machine, and it can react in ways that we cannot even imagine.
@@ -1298,7 +1304,13 @@ I said we only have a very crude ability to model what is going on.
 Well, I said not really, and I'll tell you why. Have the two of you done a quite a bit of travel outside the U.S.?
 
 [01:38:12] John Brandenburg:  
-Yes, I've been to several countries.
+Yes.
+
+[01:38:12] Monica Rix Paxson:  
+Yes.
+
+[01:38:13] John Brandenburg:  
+I've been to several countries.
 
 [01:38:15] Art Bell:  
 You ever been to Bangkok?
@@ -1309,11 +1321,17 @@ No.
 [01:38:17] John Brandenburg:  
 No.
 
-[01:38:19] Art Bell:  
-Tokyo or Hong Kong or no?
+[01:38:17] Art Bell:  
+No. Tokyo or Hong Kong or-
 
 [01:38:22] John Brandenburg:  
-Unfortunately, I haven't been to the Far East.
+No, unfortunately,
+
+[01:38:22] Art Bell:  
+Okay.
+
+[01:38:23] John Brandenburg:  
+I haven't been to the Far East.
 
 [01:38:24] Art Bell:  
 All right. Well, all of those areas are in the middle of their own industrial revolution.
@@ -1382,7 +1400,13 @@ Yes, I think that well, as you know, in the book we proposed a plan. We didn't j
 Sounds good.
 
 [01:40:46] John Brandenburg:  
-And that committed this country to solving, to getting fusion energy and putting it into the grid. You know, to generate electricity. Fusion energy is a much cleaner and safer form of nuclear power.
+And that committed this country to solving, to getting fusion energy and putting it into the grid. You know, to generate electricity. Fusion energy is a much cleaner
+
+[01:40:56] Art Bell:  
+Yeah.
+
+[01:40:56] John Brandenburg:  
+And safer form of nuclear power.
 
 [01:40:58] Art Bell:  
 You bet.
@@ -1394,10 +1418,10 @@ And we could have done it.
 Is this like our commitment to privatization of space?
 
 [01:41:03] Monica Rix Paxson:  
-It has, unfortunately.
+It has been.
 
-[01:41:07] John Brandenburg:  
-Some commitments we make, and then we just forget that we made them.
+[01:41:04] John Brandenburg:  
+Unfortunately. Some commitments we make, and then we just forget that we made them.
 
 [01:41:11] Monica Rix Paxson:  
 Well, actually, what happened was that it looked good at the time, but then oil became readily available again.
@@ -1460,10 +1484,10 @@ Really, we both really learned a great deal in the process of doing research on 
 Well, you know, years ago, you two, I was pretty much an arch conservative. This is a lot of years ago now, and I began to look at the environmental evidence, the science, the signs that began to come all around me, and I finally said, the ideology I'm preaching, I'm full of crap. It's just not the way things are, and I'm not going to preach it anymore. I'm going to start telling the truth as I see it, and that's what I did.
 
 [01:46:25] Monica Rix Paxson:  
-Well, I think-
+Well, I think that you-
 
 [01:46:26] John Brandenburg:  
-Good for you, Art, because I came to the same conclusion. I realized that I was full of it too because I kept arguing with Vince DiPietro and even Monica sometimes about well how much evidence is there and then 800 people died in a heat wave in Chicago and that's that is what crystallized for me the fact that global warming will kill people. It isn't just a matter of having to turn up your air conditioner a notch.
+Well, good for you, Art, because I came to the same conclusion. I realized that I was full of it too because I kept arguing with Vince DiPietro and even Monica sometimes about well how much evidence is there and then 800 people died in a heat wave in Chicago and that's that is what crystallized for me the fact that global warming will kill people. It isn't just a matter of having to turn up your air conditioner a notch.
 
 [01:46:57] Art Bell:  
 Yeah,
@@ -1958,7 +1982,7 @@ It's true.
 You know,
 
 [02:13:00] John Brandenburg:  
-I don't want to dwell on that, Art.
+And I don't want to dwell on that, Art, but-
 
 [02:13:01] Art Bell:  
 That's all right.
@@ -2425,23 +2449,38 @@ Indeed, and we've got two guests right now: Monica Rix Paxson and her counterpar
 [02:43:23] Monica Rix Paxson:  
 Yes, we are.
 
+[02:43:23] Steve Corrick:  
+We are here.
+
 [02:43:24] Art Bell:  
-All right. I want to go to the phones this hour. If that's okay. Great. All right. Turn you over to the audience. I've hogged this long enough. So, hello there, first-time caller line. You're on the air with Steve and Monica.
+All right. I want to go to the phones this hour, if that's okay.
+
+[02:43:27] Steve Corrick:  
+Great.
+
+[02:43:28] Art Bell:  
+All right. Turn you over to the audience. I've hogged this long enough. So, hello there, first-time caller line. You're on the air with Steve and Monica.
 
 [02:43:37] Caller 1 (Mars Revealer):  
-Yes, how you doing? It's me.
+Yes, how you doing? Is this me?
 
 [02:43:39] Art Bell:  
-Yeah, well, only you know that for sure. Definitely sounds like you.
+Yeah, it's y- well, only you know that for sure, but
+
+[02:43:41] Caller 1 (Mars Revealer):  
+First-
+
+[02:43:41] Art Bell:  
+Definitely sounds like you.
 
 [02:43:43] Caller 1 (Mars Revealer):  
-First off, Art, I'd like to say it's a very big show, man. Great job. Keep rocking.
+First off, Art, I'd like to say terrific show, man. Great job. Keep rocking.
 
-[02:43:47] Art Bell:  
+[02:43:47] Monica Rix Paxson:  
 Thank you.
 
 [02:43:48] Caller 1 (Mars Revealer):  
-And second off, hello Monica and hello other guy. I just basically caught on to you, but I really miss John Brandenburg, dude. I really wanted to talk to him. I gotta ask. I got a few questions in mind. If I can bring them up, I know, Art, you promote anything can be said, right?
+And second off, hello Monica and hello other guy. I just basically caught on to you, but I really miss that John Brandenburg dude. I really wanted to talk to him. I gotta ask. I got a few questions in mind. If I can bring them up, I know, Art, you promote anything can be said, right?
 
 [02:44:06] Art Bell:  
 Sure.
@@ -2450,7 +2489,7 @@ Sure.
 Well, all right. Well, I deal with Mars. I'm also an anomaly researcher, and you may have heard of me, Mars Revealer. I've been trying to get through your show for quite some time now, and I really like to touch about this issue with Mars and the situation with the face and what's going on with Mars. Oh, it's so dead. It's all rock. It's all this. I'm looking right now. I've been working on all night for the past week and a half for the final of my large size mama of the city Cydonia swath picture. I'm a little nervous, sorry, but and I'm looking at it right now, and I just see so much intelligence all over this swath. Not only this swath, the Cydonian face swath, the another picture near the Cydonia city swath that was released. I've also been working on the recent MOC two one forty two Cydonian reslap of the city. Well, the little segment they give since it's a closer up view, a little bit, right? And I've been working on global pics. I've been working on Viking pics.
 
 [02:45:10] Steve Corrick:  
-What are you seeing?
+So what are you seeing?
 
 [02:45:12] Caller 1 (Mars Revealer):  
 Excuse me?
@@ -3047,7 +3086,13 @@ I'll see what I can do.
 All right, thanks a lot.
 
 [03:15:00] Art Bell:  
-All right. Thank you. Bye bye. Bye bye. First-time caller line. You're on the air with Steve and Monica. Not a lot of time here. Hello.
+All right. Thank you.
+
+[03:15:01] Caller 6 (Tim):  
+Bye bye.
+
+[03:15:01] Art Bell:  
+Bye bye. First-time caller line. You're on the air with Steve and Monica. Not a lot of time here. Hello.
 
 [03:15:07] Caller 1 (Mars Revealer):  
 Yes. How you doing? This is me again. I forgot to answer her question before I got disconnected.
@@ -3097,20 +3142,26 @@ I think it is.
 [03:17:20] Monica Rix Paxson:  
 That's the same number.
 
-[03:17:21] Art Bell:  
-Yeah. 800-788-
+[03:17:21] Steve Corrick:  
+Yep.
 
-[03:17:24] Steve Corrick:  
-3123\.
+[03:17:21] Art Bell:  
+800-
+
+[03:17:23] Monica Rix Paxson:  
+788-
+
+[03:17:23] Steve Corrick:  
+788-3123.
 
 [03:17:26] Art Bell:  
 Got it. And I want to thank you both for being here, and of course, Dr. Brandenburg earlier. You've been a joy to have on the program. I wish it had been a more joyful topic, but it is what it is.
 
-[03:17:38] Monica Rix Paxson:  
-It was fabulous.
+[03:17:40] Monica Rix Paxson:  
+It was fabulous being here.
 
 [03:17:40] Steve Corrick:  
-Precious opportunity, Art.
+Crisis, opportunity, Art.
 
 [03:17:42] Art Bell:  
 Good night, you two.
@@ -3122,7 +3173,7 @@ Thank you so much.
 Take care.
 
 [03:17:44] Steve Corrick:  
-We really enjoyed it.
+Thank you. We really enjoyed it.
 
 [03:17:45] Art Bell:  
 Take care. And once again, if I misspoke earlier, and I think I said Houston, Texas was hit by the tornadoes. I'm so used to talking about Houston. Of course, it wasn't Houston. It was Fort Worth. Sorry about that, and sorry for everybody in Fort Worth because it is terrible. I've been seeing pictures all day, and we've got, matter of fact, pictures up on the website. Tomorrow night, Ingo Swann will be here. What an honor that will be. That's tomorrow, right here, same station, same time from the High Desert. Good night.

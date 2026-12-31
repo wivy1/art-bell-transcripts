@@ -644,7 +644,13 @@ And our press doesn't report accurately what's going on. Our press does not. Whe
 Yes,
 
 [01:10:32] Howard Bloom:  
-And Paul Bremer, yes. Well, Osama does not make one paragraph soundbite speeches. Osama makes two-hour-long speeches,
+And Paul Bremer.
+
+[01:10:33] Art Bell:  
+Yes.
+
+[01:10:33] Howard Bloom:  
+Well, Osama does not make one paragraph soundbite speeches. Osama makes two-hour-long speeches,
 
 [01:10:40] Art Bell:  
 Right?
@@ -1202,7 +1208,7 @@ You know, I've been in touch with people in at lower levels of our intelligence 
 Any idea why they would be told to keep quiet?
 
 [01:46:42] Howard Bloom:  
-Well, this is something you know. I re it's very. This is a very hard one to say, because first, let's go back to the question of what would I do about it. We claim that we know where these that is the people in the government that I've been in touch with claim. Oh, we know exactly where these things are. We know exactly what to do about them. We've been tracking them for years. Well, if we've been tracking so so if we've been tracking them for years, let's get rid of them.
+Well, this is something, you know, I re- It's very- Art, this is a very hard one to say, because first, let's go back to the question of what would I do about it. We claim that we know where these that is the people in the government that I've been in touch with claim. Oh, we know exactly where these things are. We know exactly what to do about them. We've been tracking them for years. Well, if we've been tracking so so if we've been tracking them for years, let's get rid of them.
 
 [01:47:05] Art Bell:  
 Yes.
@@ -1370,10 +1376,10 @@ Their range is 10,000 nautical miles. In normal human terms, that's nearly 12,00
 That's incredible. You're not telling me underwater.
 
 [02:04:31] Howard Bloom:  
-Yes. No. No. Not as I said, they can go for 60 days
+Yes. No, no. Not un- As I said, they can go for 60 days
 
 [02:04:34] Art Bell:  
-Underwater.
+Underwater?
 
 [02:04:35] Howard Bloom:  
 Underwater without coming up. But again, if you're Osama, and you manage to gain control of these subs, why don't you simply take them out to the middle of the Atlantic or the Pacific Ocean to some nice deep trench, keep them there for 30 days without moving a bit, so that there's no way of detecting them.
@@ -1469,10 +1475,10 @@ You firmly believe there's going to be a nuclear 9/11? Is that right?
 I absolutely believe there's going to be a nuclear 9/11, and my wife wants me to move out of New York like crazy because Osama has been very specific. He has said, "Expect us in Washington and New York." Also, someone came over to the house a few weeks ago who's read my books. He's someone from the neighborhood who's worked out a complex numerology. He's a conspiracy theorist, like the folks who think that 9/11 was caused by the Mossad and the CIA. Inside job. He had worked out a very complicated numerological formula indicating that November 2nd, the night of the elections, is when there will be an attack. Well, frankly, in terms of Osama's, we're speculating now, but I'm going to give you some facts. In terms of Osama's way of thinking, stopping the election is absolutely sensible. Why? Because Osama says our major crime is that we make up our own constitution and we make up our own laws and we call this democracy, and it is Satanism.
 
 [02:15:04] Art Bell:  
-Yes, yeah. So hit us right
+Yes. Yeah, I'm clear on that.
 
-[02:15:06] Howard Bloom:  
-Where the satanic heart is.
+[02:15:05] Howard Bloom:  
+So hit us right where the satanic heart is.
 
 [02:15:08] Art Bell:  
 Yeah, I'm clear on that. Just since we're speculating, let's leave the war part of it for a second.
@@ -1514,7 +1520,13 @@ It broke the back. It broke the spirit of Japanese civilization, just the way yo
 What makes you think that would be the post-nuclear 9/11 America? Why don't you imagine, Howard, an America that retaliates with nuclear weapons, and while wounded, is an angry, responsive tiger? You draw the opposite.
 
 [02:16:53] Howard Bloom:  
-Yes. First of all, if I were again advising you, and you were Osama, I would say do not just hit New York and Washington. They are expecting that. Hit seven. Hit eight. Hit nine cities simultaneously. Hit them with what you tried in Jordan three months ago, which is ten car bombs at once, loaded with the chemical ingredients for chemical weapons, so that instead of killing 200 people, you would kill 20,000.
+Yes. First of all, if I were again advising you, and you were Osama, I would say do not just hit New York and Washington. They are expecting that. Hit seven. Hit eight. Hit nine cities simultaneously. Hit them with what you tried in Jordan three months ago, which is ten car bombs at once,
+
+[02:17:15] Art Bell:  
+Yeah.
+
+[02:17:15] Howard Bloom:  
+Loaded with the chemical ingredients for chemical weapons, so that instead of killing 200 people, you would kill 20,000.
 
 [02:17:23] Art Bell:  
 Pretty big ambitions, right?
@@ -1823,7 +1835,7 @@ Right,
 And I'm an expert in mass emotion, and this is definitely war, and a crusade of this kind is one of the ultimate tests of mass emotion. I'm not an expert in intelligence, but my sense is the same as yours that we need more and more people penetrating Al Qaeda cells so they can come back and tell us what they are discovering.
 
 [02:37:52] Art Bell:  
-Well, I hope we're doing that work. Wildcard line, you're on the air with Howard Bloom. Hi,
+Boy, I hope we're doing that work. Wildcard line, you're on the air with Howard Bloom. Hi,
 
 [02:37:56] Caller 11 (Dave):  
 Hi, hi, Art, hi, Howard. This is Dave in Christopher. As far as how angry would us Americans get? Well, I can tell you, sir, that as one angry American, if these people pulled this shot and started nuking our cities, not only do I believe that Pakistan should be retaliated upon, but when it comes right down to it, people that have been blundering through history for at least the past 300 years and have told us point blank, "We'll sell whatever we want to whomever we want," they should glow in the dark. I suggest we have a large order of French toast on the day that we're hit.
@@ -2024,10 +2036,10 @@ You guys, one thing no one ever talks about is the education of the American peo
 Well, in the long term, I think you put your finger on one of the most important things on the planet, and that's education. Islamic kids, many of them, are being raised to be in favor of violence from the time they're five years old.
 
 [02:47:38] Art Bell:  
-Many of them give us
+Many of them. Give us-
 
 [02:47:39] Howard Bloom:  
-Many of them, not all of them. Remember, there are so many.
+Yes, many of them, not all of them. Remember, there are so many.
 
 [02:47:42] Art Bell:  
 I am remembering, and I'm trying to determine. I'd like a number when you say many of them. How many of them are being inculcated with these values?
@@ -2066,7 +2078,13 @@ All right.
 Okay, if Iran was interested in just shaking some things up, if they would stick a nuclear bomb, say in Baghdad, for instance, and they set it off, what percentage of our troops in the period would be likely to be killed, and at what percentage of our forces?
 
 [02:49:04] Howard Bloom:  
-My God, you're really you're hitting something very interesting. My friends in the intelligence establishment, first of all, one of them who is the former head of one of the most important parts of the CIA, which I can't mention because I'm not even supposed to imply that he has read this nuclear Agosta 90B sub scenario. However, he calls it completely plausible. The folks who are more measured about it say, well, I think they'd only use these things to hit our assets in the Middle East and as far as Australia. Now, our assets in the Middle East, as you're implying, are we've got something like 130 to 150 thousand troops minimum in the Middle East, and as I understand it, and again, this is not my area of expertise, but as I understand it, that's approximately a third to a half of all the deployable forces that we've got. So, a very significant amount of our forces could be wiped out in the Middle East. Now, the reason I'm saying the Middle East and not Baghdad is that Baghdad has a special symbolic significance. Baghdad is the capital of Islam. Baghdad is the capital of the Caliphate, as Osama sees it. So, I do not see Osama ever, ever, ever touching Baghdad with nuclear weapons.
+My God, you're really you're hitting something very interesting. My friends in the intelligence establishment, first of all, one of them who is the former head of one of the most important parts of the CIA, which I can't mention because I'm not even supposed to imply that he has read this nuclear Agosta 90B sub scenario. However, he calls it completely plausible. The folks who are more measured about it say, well, I think they'd only use these things to hit our assets in the Middle East and as far as Australia. Now, our assets in the Middle East, as you're implying, are we've got something like 130 to 150 thousand troops minimum in the Middle East, and as I understand it, and again, this is not my area of expertise, but as I understand it, that's approximately a third to a half of all the deployable forces that we've got.
+
+[02:49:55] Art Bell:  
+Mm.
+
+[02:49:55] Howard Bloom:  
+So, a very significant amount of our forces could be wiped out in the Middle East. Now, the reason I'm saying the Middle East and not Baghdad is that Baghdad has a special symbolic significance. Baghdad is the capital of Islam. Baghdad is the capital of the Caliphate, as Osama sees it. So, I do not see Osama ever, ever, ever touching Baghdad with nuclear weapons.
 
 [02:50:17] Art Bell:  
 Fascinating. So, if he had them, the likelihood is he would use them here. But what the caller asked about was Iran.
@@ -2087,7 +2105,13 @@ Yeah, something downline from the Silkworms or whatever.
 Yes, exactly, exactly. Well, so our entire force projection capability and a very substantial part of our military capability that is our army can be wiped out in the Middle East. I hadn't thought of that, but it's a very good question.
 
 [02:51:36] Art Bell:  
-All right, your book is the Global Brain. That's current book, right? Right. Global Brain: The Evolution of Mass Mind from the Big Bang to the 21st Century. I would recommend it to all. Anybody who's listened tonight has heard Howard. By all means, go grab the book, Howard. It's over.
+All right, your book is the Global Brain. That's current book, right?
+
+[02:51:40] Howard Bloom:  
+Right.
+
+[02:51:40] Art Bell:  
+Global Brain: The Evolution of Mass Mind from the Big Bang to the 21st Century. I would recommend it to all. Anybody who's listened tonight has heard Howard. By all means, go grab the book, Howard. It's over.
 
 [02:51:52] Howard Bloom:  
 Art, you're a pleasure.

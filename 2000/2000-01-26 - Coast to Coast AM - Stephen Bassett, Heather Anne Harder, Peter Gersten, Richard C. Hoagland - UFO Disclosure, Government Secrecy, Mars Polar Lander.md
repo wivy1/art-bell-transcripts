@@ -488,10 +488,10 @@ All right.
 Good morning, Stephen.
 
 [00:55:50] Art Bell:  
-Well, here we are, gentlemen, and it's Disclosure 2000. It was Disclosure 99. That didn't happen, and we're all still waiting. And I guess we want to engender some kind of conversation if we can about what we think and when we think and so forth. Well,
+Well, here we are, gentlemen, and it's Disclosure 2000. It was Disclosure 99. That didn't happen, and we're all still waiting. And I guess we want to engender some kind of conversation if we can about what we think and when we think and so forth.
 
 [00:56:08] Stephen Bassett:  
-There's much to talk about. Just to bring your audience back up to speed again, disclosure is formal acknowledgement of the extraterrestrial presence. I had predicted it would happen about a year before the primaries. It didn't, and I believe the reason was the president, who needed to be involved and could have significantly affected the willingness of any certain committee chairs to act, was taken out of the game by scandal and an impeachment, and then the political aspirations of his wife. These were major, unprecedented events that affected everything going on in this town, and they were unforeseen. However, we're still in the game, and a lot is going to happen this year. I'd like to throw the ball, if I may, right to Peter, who I think has got some things going on right now and is considering a pretty interesting strategy. Can you talk about that?
+Well, there's much to talk about. Just to bring your audience back up to speed again, disclosure is formal acknowledgement of the government of the extraterrestrial presence. I had predicted it would happen about a year before the primaries. It didn't, and I believe the reason was the president, who needed to be involved and could have significantly affected the willingness of any certain committee chairs to act, was taken out of the game by scandal and an impeachment, and then the political aspirations of his wife. These were major, unprecedented events that affected everything going on in this town, and they were unforeseen. However, we're still in the game, and a lot is going to happen this year. I'd like to throw the ball, if I may, right to Peter, who I think has got some things going on right now and is considering a pretty interesting strategy. Can you talk about that?
 
 [00:57:00] Peter Gersten:  
 It depends what the strategy is.
@@ -794,21 +794,21 @@ And that'll be an open court deal.
 Open court.
 
 [01:23:28] Art Bell:  
-Oh, that would be an interesting open court.
+Oh, that would be an interesting-
 
 [01:23:30] Peter Gersten:  
-I will know on February 1st whether we are a go.
+Open court. I will know on February 1st whether we are a go.
 
 [01:23:33] Art Bell:  
 Okay.
 
+[01:23:34] Peter Gersten:  
 And that'll be great.
 
-[01:23:35] Peter Gersten:  
-The other lawsuit, the latest lawsuit against the United States Secretary of Defense, Attorney General, Governor of Arizona, as well as State of Arizona, is also in the United States District Court in front of another judge. The State of Arizona, as well as the United States, represented by the U.S. Attorney's Office, moved to dismiss the lawsuit. Basically, their arguments are: number one, we're sovereign; you can't sue us unless we consent. Number two, you don't have standing to sue us. Even though Article Four, Section Four directs that the federal government protect the states, it doesn't give the authority to the residents of the states to bring a lawsuit. And four, the executive branch of government has the discretion to declare an invasion or not, and it's not for the courts to decide or interpret or intercede. So basically, as Steve said earlier, there's a separation of powers, and it's the executive branch that controls the decision on whether there's an invasion, and we can't go into court to force them to declare
+The other lawsuit, the latest lawsuit against the United States Secretary of Defense, Attorney General, Governor of Arizona, as well as State of Arizona, is also in the United States District Court in front of another judge. The State of Arizona, as well as the United States, represented by the U.S. Attorney's Office, moved to dismiss the lawsuit. Basically, their arguments are: number one, we're sovereign; you can't sue us unless we consent. Number two, you don't have standing to sue us. Even though Article Four, Section Four directs that the federal government protect the states, it doesn't give the authority to the residents of the states to bring a lawsuit. And four, the executive branch of government has the discretion to declare an invasion or not, and it's not for the courts to decide or interpret or intercede. So basically, as Steve said earlier, there's a separation of powers, and it's the executive branch that controls the decision on whether there's an invasion, and we can't go into court to force them to declare anything.
 
-[01:24:37] Art Bell:  
-Anything. What do you expect the result to be? That sounds like some pretty heavy ammunition on there.
+[01:24:38] Art Bell:  
+What do you expect the result to be? That sounds like some pretty heavy ammunition on there.
 
 [01:24:42] Peter Gersten:  
 Well, it is. I think it'll be dismissed definitely against Arizona because the only reason we named Arizona is because we wanted them part of the lawsuit. The Constitution gives, I guess, the power to the states, not to the residents. So since we sent letters to the governor and she didn't even respond to the letters, we decided to name her as well as the state. I think it'll be dismissed and probably be dismissed against the federal government also. Hopefully the judge will ask for oral arguments and we can have our day in court. But it's pretty clear that the cases are pretty clear that it is the executive branch. They call it a political question. It's not for the courts to decide. It's for the executive branch. So basically, unless
@@ -834,14 +834,17 @@ Well, my position on disclosure has been consistent. It's a practical impossibil
 [01:27:14] Art Bell:  
 Okay, then here is my question. Remember earlier, Stephen, you said that Monica Lewinsky came and everything else stopped. Maybe I could phrase that in a better way.
 
-[01:27:23] Peter Gersten:  
-Oh,
-
 [01:27:24] Richard C. Hoagland:  
-That was
+Oh, that was-
 
 [01:27:25] Art Bell:  
-Anyway. The Monica Lewinsky story broke, and everything else came to a screeching halt. And not getting better. Would that? God, wouldn't that have been the ideal time for the president to do something very diversionary, like reveal something that would grab the headlines?
+Anyway. The Monica Lewinsky story broke, and everything else came to a screeching halt.
+
+[01:27:31] Stephen Bassett:  
+And it's not getting better.
+
+[01:27:32] Art Bell:  
+Would that? God, wouldn't that have been the ideal time for the president to do something very diversionary, like reveal something that would grab the headlines?
 
 [01:27:44] Stephen Bassett:  
 Oh, fact is, and I know that I think Peter may not remember this, but Dick certainly does. Sent a whole bunch of faxes that were sent in to the top people in the White House, even even including Hillary and her chief of staff, making that exact suggestion. And the faxes basically stated that there were people, and I think you know who we're talking about, that would come to Washington immediately and meet with the president if he wanted to bring that issue into play to try to stop this endless nonsense that was going on. I mean, it's a certain amount of self-interest there.
@@ -1583,10 +1586,10 @@ The quote was, "He's the man to talk to about this Mars stuff." This individual,
 Wow!
 
 [02:11:48] Richard C. Hoagland:  
-Now the next piece of data that he gave to me was even more bizarre, because he said that it sounded like, and this was a quote from the project, it was from underground. Well,
+Now the next piece of data that he gave to me was even more bizarre, because he said that it sounded like, and this was a quote from the project, it was coming from underground.
 
 [02:12:02] Art Bell:  
-Now, oh no, wait a minute.
+Well, now, oh no, wait a minute.
 
 [02:12:03] Richard C. Hoagland:  
 Now think about this. All right.
@@ -2017,13 +2020,19 @@ Well, my question, you know, dealing with NASA, we've got actually we've got her
 Oh yes,
 
 [02:33:41] Caller 2 (Missing Learjet Tim):  
-And they're going to be up there and they're in for some cold weather, that's for damn sure.
+And they're going to be up there and they're in for some cold weather, that's for damn sure. But-
 
 [02:33:45] Richard C. Hoagland:  
 Any of the guys that went to the moon, or are these shuttle crews?
 
 [02:33:48] Caller 2 (Missing Learjet Tim):  
-No, these are shuttle crew people. Okay, absolutely. My question really deals with the fact that you know NASA is a big organization; it's huge, and no one likes to get.
+No, these are shuttle crew people.
+
+[02:33:49] Richard C. Hoagland:  
+Okay.
+
+[02:33:49] Caller 2 (Missing Learjet Tim):  
+Yeah, absolutely. My question really deals with the fact that you know NASA is a big organization; it's huge, and no one likes to get.
 
 [02:33:58] Richard C. Hoagland:  
 Wait, wait, wait, stop! Stop you there. Why are shuttle crews testing survival in the Arctic?
@@ -2174,7 +2183,7 @@ Why all of the concentration on Mars? Well, the obvious answer is it's closer.
 [02:39:21] Richard C. Hoagland:  
 Well, there's also an even more obvious answer. It's livable. Venus is Earth-sized, but its atmosphere is 1,000 degrees Fahrenheit. It's 100 times the surface pressure of the air that we're breathing tonight, and it's mostly carbon dioxide. Venus is the closest approximation of hell that we're going to find in this dimension.
 
-Mars, although it is, in the words of Elton John, not the kind of place to try to raise your kids, it's a kind of a poor Earth. It's a glaciated Earth. It's got a thin atmosphere, but it's got definitely handleable temperatures with any kind of technology. And in a spacesuit or even a good face mask, you can survive on Mars without much of a pressure suit. And that's what makes this polar field expedition, this northern Alberta field expedition by shuttle astronauts, who may be this crew's picked to go to Mars in a manned mission on the very, very, very fast track. All the more interesting because Mars is the only place that you can send humans without much technology to actually survive. In
+Mars, although it is, in the words of Elton John, not the kind of place to try to raise your kids, it's a kind of a poor Earth. It's a glaciated Earth. It's got a thin atmosphere, but it's got definitely handleable temperatures with any kind of technology. And in a spacesuit or even a good face mask, you can survive on Mars without much of a pressure suit. And that's what makes this polar field expedition, this northern Alberta field expedition by shuttle astronauts, who may be this crew's picked to go to Mars in a manned mission on the very, very, very fast track. All the more interesting because Mars is the only place that you can send humans without much technology to actually survive and return.
 
 [02:40:24] Art Bell:  
 I'm also told in a generation or two, probably Mars, if we wanted could be terraformed.

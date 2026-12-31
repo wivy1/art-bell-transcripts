@@ -2362,7 +2362,7 @@ Yeah.
 He will move wherever he needs to go to win.
 
 [02:29:40] Caller 48 (Charlie):  
-Yeah. The problem is the thing I have with the problem the problem I have with the Republicans in Congress is they want all the compromising from him, and they don't want a budget inch.
+Yeah. The problem is the thing I have with the problem the problem I have with the Republicans in Congress is they want all the compromising from him, and they don't want to budge an inch.
 
 [02:29:49] Art Bell:  
 No, that's exactly right, sir. Thank you very much for the call. And going to my international line, you are on the air. Where are you calling from, please?

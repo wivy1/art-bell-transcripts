@@ -889,7 +889,7 @@ There's got to be very little though that's random in the process because differ
 Absolutely, it's a miraculous system. I don't think that we. Well, I know that we don't understand all the mechanisms because we're still trying to puzzle it out so that we can make stem cells work. But your question was, "What are stem cells?" Well, they're basically fertilized egg and ovum that have been allowed to grow into a blastocyte, which is the very earliest cellular material that forms that goes on to form the fetus.
 
 [01:13:57] Art Bell:  
-Okay. All right. So I guess what our imagination is that we experiment, or the idea is we experiment with stem cells and try and figure out how to order them to do what you want them to do, Doctor. In other words, build a hand. I don't. Whatever. I guess the what they could.
+Okay. All right. So I guess what our imagination is that we experiment, or the idea is we experiment with stem cells and try and figure out how to order them to do what you want them to do, Doctor. In other words, build a hand. I don't- whatever. I guess the- what they could do is-
 
 [01:14:21] Ronald Klatz:  
 Well, for example, let's say what. Let's talk about something that we've already done. Let's order them to. Let's order them to repair heart tissue.
@@ -1255,22 +1255,34 @@ Then where is their argument?
 The blastocyst, the fetal tissue, is destroyed, but it's made in a laboratory. This is not a human. This is not a. This is not a child. This is these are cells that are put together in a laboratory.
 
 [01:35:05] Art Bell:  
-But these are cells that, if continued, well,
+But these are cells that, if continued-
 
 [01:35:10] Ronald Klatz:  
-If you were to go and find a woman somewhere, and you know, like there's a lot of alien abductees, and you know, and spirit her off and somehow, and take these cells out of the test tube and inject them into her, which would be you know completely unethical as well. Then perhaps these cells would have a chance of developing into a human life, but they have zero chance in the laboratory. This is just what's being done in the same thing as being done in fertilization research every day.
+Well, if you were to go and find a woman somewhere, and, you know, like-
+
+[01:35:16] Art Bell:  
+There's a lot of them around.
+
+[01:35:16] Ronald Klatz:  
+Like alien abductees, and you know, and spirit her off and somehow, and take these cells out of the test tube and inject them into her, which would be you know completely unethical as well.
+
+[01:35:29] Art Bell:  
+Yeah.
+
+[01:35:29] Ronald Klatz:  
+Then perhaps these cells would have a chance of developing into a human life, but they have zero chance in the laboratory. This is just what's being done in the same thing as being done in fertilization research every day.
 
 [01:35:43] Art Bell:  
 So the blastocyte in laboratory conditions is destroyed in the removal of these stem cells.
 
 [01:35:51] Ronald Klatz:  
-It is,
+It is.
 
 [01:35:51] Art Bell:  
-But it's never going to become a human being.
+Intentionally grown and then destroyed.
 
-[01:35:53] Ronald Klatz:  
-It never was a human being, nor does it have any potential to become a human being without incredible, extraordinary measures that would not occur in the United States or any place else, as far as I can tell, because it would be completely unethical to do this. Now, to do now to do what you're suggesting is called human cloning, which is a different animal altogether.
+[01:35:51] Ronald Klatz:  
+But it's never going to become a human being. It never was a human being, nor does it have any potential to become a human being without incredible, extraordinary measures that would not occur in the United States or any place else, as far as I can tell, because it would be completely unethical to do this. Now, to do now to do what you're suggesting is called human cloning, which is a different animal altogether.
 
 [01:36:20] Art Bell:  
 Um.
@@ -1519,7 +1531,7 @@ And the imagination, therefore, says, okay, if it's a virus, then maybe there is
 There may be, but certainly there's also if inflammation is part of the equation. If we block the inflammation, we can block the progression of the disease. You may still have, for example, with Alzheimer's, you may still have that protein, that aberrant protein in your brain. But if it doesn't allow inflammation, if we somehow block the inflammation from occurring in response to that protein, you may be able to go on just fine with that aberrant protein being there.
 
 [01:54:44] Art Bell:  
-Very interesting. Yes, I've been hearing.
+Very interesting. Yes, I've been hearing this.
 
 [01:54:45] Ronald Klatz:  
 This is the promise of anti-aging medicine. This is the this is medicine for the next millennium. This is what we're talking about, and this kind of technology can lead to not just a better quality of life, but a longer lifespan as well. And that's what's so exciting because we're on the cusp of these amazing breakthroughs. Because the entire biotech revolution is ready to give birth to dozens, if not hundreds, of innovations, almost all of which will have an anti-aging spin to it. And any one of which, any one great great breakthrough, could lead to 5 year, 10 year, 20 year increase in maximum lifespan.
@@ -1933,13 +1945,13 @@ Because the closer you get to gestation, the more powerful and the more pluripot
 Which necessitates what,
 
 [02:18:03] Ronald Klatz:  
-Which means that
+Which means that-
 
 [02:18:05] Art Bell:  
-You need matching donors?
+You need matching donors, that kind of thing?
 
 [02:18:07] Ronald Klatz:  
-That you need a match. You need matching cells, or you need a cell line that is that doesn't have much in the way of antigenicity on it, so that it's not recognized by the immune system as being non-self.
+You need a match. You need matching cells, or you need a cell line that is that doesn't have much in the way of antigenicity on it, so that it's not recognized by the immune system as being non-self.
 
 [02:18:19] Art Bell:  
 And those more likely come from embryonic?
@@ -2035,10 +2047,10 @@ Yes.
 By a factor of three weeks, which in humans would be slowing down ALS if it translated to humans by three years, that the stem cells actually went to the damaged tissue in the nervous system and actually regrew nervous tissue in these ALS model mice.
 
 [02:21:14] Art Bell:  
-It's amazing. All right, you mentioned earlier that a blind person, perhaps somebody.
+It's amazing. All right, you mentioned earlier that a blind person, perhaps somebody-
 
 [02:21:19] Ronald Klatz:  
-Again, this was just this is just placental. This is just you know blood from the placenta from the afterbirth.
+Well, and again, this was just- this is just placental. This is just you know blood from the placenta from the afterbirth.
 
 [02:21:25] Art Bell:  
 Yes. Yes. You mentioned earlier that a blind person might perhaps even from birth might be made to be able to see. How do you envision? How would that? How could that happen?
@@ -2047,7 +2059,7 @@ Yes. Yes. You mentioned earlier that a blind person might perhaps even from birt
 Well, right now research is underway to regrow corneas from stem cells to regrow retinas and repair retinas with stem cells, and it may be as simple as injecting the appropriate cell line into the eyeball, and these stem cells will find their way to the damaged retina and regenerate it.
 
 [02:22:03] Art Bell:  
-Wow!
+Wow! How-
 
 [02:22:04] Ronald Klatz:  
 In France, right now, they are doing work in animals that have the equivalent of osteoarthritis of the knee.
@@ -2398,7 +2410,7 @@ I have two questions. One, real quick, what was the laws in Canada regarding emb
 Okay. All right. Hold it right there. That's two real good ones. Canada.
 
 [02:41:15] Ronald Klatz:  
-I'm not quite sure what the regulations are in Canada. It hasn't come across my desk as far as the reading, but you know I'm not an attorney, and I don't focus on that particular on those particular issues. I'm more of a I'm more interested in the science
+I'm not quite sure what the regulations are in Canada. It hasn't come across my desk as far as the reading, but you know I'm not an attorney, and I don't focus on that particular on those particular issues. I'm more of a- I'm more interested in the science. Now-
 
 [02:41:32] Art Bell:  
 Applications for HIV.
@@ -2536,10 +2548,4 @@ It is indeed a pleasure. Thanks a million for being here.
 It was. It's my favorite thing, Art, and that's why I want you to be part of the Ageless Society so we can do it for another 100 years.
 
 [02:51:11] Art Bell:  
-Totally, excellent night.
-
-[02:51:12] Ronald Klatz:  
-Thank you.
-
-[02:51:13] Art Bell:  
-Good night, Doctor. Here is Crystal to take us out here with exactly the right words from the High Desert. Night, all.
+Totally excellent night. Thank you. Good night, Doctor. Here is Crystal to take us out here with exactly the right words from the High Desert. Night, all.

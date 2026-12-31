@@ -441,7 +441,10 @@ Yo, Brian.
 I want to answer five questions as concisely as I can.
 
 [00:46:27] Art Bell:  
-Oh, well then -
+Oh, well then let's -
+
+[00:46:29] Caller 6 (Brian):  
+Do I b-
 
 [00:46:29] Art Bell:  
 Let's take them one at a time, then.
@@ -468,19 +471,13 @@ All right, all right, all right, all right. At what pump price would your life n
 I have never owned an automobile, so at this time, it doesn't concern me. Or maybe I don't know in which ways it concerns me. But I don't actually own a vehicle, so I don't worry about that.
 
 [00:47:43] Art Bell:  
-Wow.
-
-[00:47:45] Caller 6 (Brian):  
-Wow.
-
-[00:47:46] Art Bell:  
-Well, I bet you buy stuff at a store, don't you?
+Wow. Wow. Well, I bet you buy stuff at a store, don't you?
 
 [00:47:49] Caller 6 (Brian):  
-Sure do.
+Sure do. Sure do -
 
 [00:47:50] Art Bell:  
-Well, golly, you know what, sir? There's all these truckers. I got a friend of mine, Tim. He's a ham operator, going out. He does it five days a week. He goes from like Kansas City to Utah and other places, and he carries all the stuff that you buy at the store, and he keeps stopping and putting like 190 gallons of diesel in his truck every few hours. You know.
+Well, golly gee, you know what, sir? There's all these truckers. I got a friend of mine, Tim. He's a ham operator, going out. He does it five days a week. He goes from like Kansas City to Utah and other places, and he carries all the stuff that you buy at the store, and he keeps stopping and putting like 190 gallons of diesel in his truck every few hours. You know.
 
 [00:48:10] Caller 6 (Brian):  
 Yeah, I guess I'm catching your drift.
@@ -668,13 +665,25 @@ Yes, Kevin.
 Yeah. You know, I just like to point out something that I think is real obvious and how pathetic we are as a society these days. We've been around in existence as a human society for thousands of years. We've only depended on oil for 100 years. And why there's a crisis and why people would kill or steal or whatever because we can't find we can't be look be more futuristic and look into other opportunities is pathetic. Well, okay. It shows how pathetic we are.
 
 [00:56:15] Art Bell:  
-That's pretty general. Be more specific. We are dependent on oil now, look around you, sir. Your yeah,
+That's pretty general. Be more specific. We are dependent on oil now, look around you, sir. Your teleph-
 
 [00:56:22] Caller 8 (Kevin):  
-We only have been for 100 years. But thousands and thousands of years, mankind has existed without. I agree with you.
+Yeah, we only have been for 100 years.
+
+[00:56:24] Art Bell:  
+But, but -
+
+[00:56:24] Caller 8 (Kevin):  
+Thousands and thousands of years, mankind has existed without.
+
+[00:56:28] Art Bell:  
+I agree with you. I'm with you, boy.
+
+[00:56:29] Caller 8 (Kevin):  
+Now, now, now -
 
 [00:56:29] Art Bell:  
-I'm with you, boy. Except, except, except, what? Even the phone you're holding in your hand is petroleum, sir. We're dependent on it now, so we can say 100 years ago, yeah, you're right. We didn't depend on it or more, but now we do.
+Except, except, except, what? Even the phone you're holding in your hand is petroleum, sir. We're dependent on it now, so we can say 100 years ago, yeah, you're right. We didn't depend on it or more, but now we do.
 
 [00:56:41] Caller 8 (Kevin):  
 So for because we've gotten ourselves brainwashed into a using one energy source will kill each other and destroy all society because we can't have the vision to look into you know other sources of energy such as you know nuclear or solar or whatever. There's all kinds of energies available that you know right now that we could be using to reduce the amount of fuel that we're consuming.
@@ -1385,10 +1394,16 @@ Right, but that's the reason, Art.
 Not my backyard. Build it over there behind.
 
 [01:35:55] Caller 17 (Jim):  
-Yeah, but Art, what the existing refineries that we have in our nation have been allowed to be just go into like a third world condition, Art. That's the reason why we are in this energy crisis. Not because the crude oil is not available. And yes, the peak oil thing and everything you read from that article is true, and it would eventually grab a hold of us. Everything you said was true, but it's premature. It should not have happened to us for twenty or thirty or who knows how long. We should be able to.
+Yeah, but Art, what the existing refineries that we have in our nation have been allowed to be just go into like a third world condition, Art. That's the reason why we are in this energy crisis. Not because the crude oil is not available. And yes, the peak oil thing and everything you read from that article is true, and it would eventually grab a hold of us. Everything you said was true, but it's premature. It should not have happened to us for twenty or thirty or who knows how long. We should be able to -
 
 [01:36:21] Art Bell:  
-And yet the effects of it are beginning now. I mean, look at the gas prices. We go two or three steps forward, one step back, and everybody goes shh. And then we go two steps forward again. Gas prices are very quickly going to be to the point where, you know, it's causing people to go bust.
+And yet the effects of it are beginning now. I mean, look -
+
+[01:36:24] Caller 17 (Jim):  
+Right.
+
+[01:36:24] Art Bell:  
+At the gas prices. We go two or three steps forward, one step back, and everybody goes shh. And then we go two steps forward again. Gas prices are very quickly going to be to the point where, you know, it's causing people to go bust.
 
 [01:36:38] Caller 17 (Jim):  
 But am I ringing through here? It's the number one problem, Art. I hope someone that has, you know, authority in this, and I'm just a layman, but from what I've heard,
@@ -2397,8 +2412,8 @@ And so I'm. It's if they don't, you know, barring some technological miracle tha
 [02:21:43] Art Bell:  
 Like that manual.
 
-[02:21:45] Caller 25 (Sean):  
-15 years, you know. I, it's not looking too good for the future.
+[02:21:44] Caller 25 (Sean):  
+10, 15 years, you know. I, it's not looking too good for the future.
 
 [02:21:50] Art Bell:  
 If it came down to it, the very hard question: whether you'd steal or even kill to feed your family. If it came down to that,

@@ -368,10 +368,10 @@ Yeah, the two most interesting places I could think of that I know of to go woul
 Yes, you want to bet? As my grandmother used to say, when I see that ten takes stand on end, then I'll get excited. I've been saying for a long time, Art, that the six is in. I really, when I saw this news this afternoon, it first came in in an email from one of our vast family out there.
 
 [00:41:44] Art Bell:  
-I didn't believe it,
+Probably didn't believe it.
 
 [00:41:45] Richard C. Hoagland:  
-And of course I didn't. I mean I couldn't believe that they would be so stupid, because you see if they'd played this a little smart, if they'd taken the American people for a few hundred million dollars more, built the spacecraft, given fat contracts to their friends, sent the thing out there, and then lost it. The reaction would have been the same as it was with Mars Observer. Oh well, they try. But by doing it this way, somebody is actually doing us all a favor tonight, because it's now crystal clear that there is a vast gap between what they say they want to find and what they've really found, and how they're treating us as children as opposed to adults vis-à-vis the entire situation.
+And, well, of course I didn't! I mean I couldn't believe that they would be so stupid, because you see if they'd played this a little smart, if they'd taken the American people for a few hundred million dollars more, built the spacecraft, given fat contracts to their friends, sent the thing out there, and then lost it. The reaction would have been the same as it was with Mars Observer. Oh well, they try. But by doing it this way, somebody is actually doing us all a favor tonight, because it's now crystal clear that there is a vast gap between what they say they want to find and what they've really found, and how they're treating us as children as opposed to adults vis-à-vis the entire situation.
 
 [00:42:26] Art Bell:  
 All right. Well, you said going to NASA is of no use.
@@ -1177,7 +1177,13 @@ Let me stop you right there. That's what I want to know. You keep saying her, sh
 There are. Okay, here's where it's at. We can go back to our origins and trace our original teachings, where we are told that we were literally brought here from another place, and that before there was Earth, she was another being. That being is a being who I refer to in my understandings as a planet named Melina, and Melina basically came from the Pleiades. And that planet was destroyed. A small portion of that planet was brought, which is another story, to this quadrant of the universe where life began, and she began to refurbish herself and rejuvenate herself.
 
 [02:10:46] Robert Ghost Wolf:  
-At which point, the beings that were on Melina no longer had a place to be, and they were basically adopted by Mother Earth, where she said that I will take them, I will take them, and take them as my own. Now, in the Indian legends, this goes back to the place that we were taken from after the destruction of Melina, and the place where we basically were not welcomed because the planet there was a male planet, and the place that we came from was the planet Mars. So here again, we have a correlation to Richard Hoagland, Cydonia. Yes, and so what we're looking at now, we do have the head of a Sphinx on Cydonia. We have a Sphinx in Egypt. We also have three Sphinxes, which I believe I talked about on one of the earlier appearances on your show. We have three of them that I know of that are quite large. There's one in Florida called Panther Mound, which you can find on the USGS maps, even called Panther Mound, which is so large that you could take the Sphinx in Egypt and sit it on its paw.
+At which point, the beings that were on Melina no longer had a place to be, and they were basically adopted by Mother Earth, where she said that I will take them, I will take them, and take them as my own. Now, in the Indian legends, this goes back to the place that we were taken from after the destruction of Melina, and the place where we basically were not welcomed because the planet there was a male planet, and the place that we came from was the planet Mars. So here again, we have a correlation to Richard Hoagland.
+
+[02:11:22] Art Bell:  
+Cydonia.
+
+[02:11:23] Robert Ghost Wolf:  
+Yes, and so what we're looking at now, we do have the head of a Sphinx on Cydonia. We have a Sphinx in Egypt. We also have three Sphinxes, which I believe I talked about on one of the earlier appearances on your show. We have three of them that I know of that are quite large. There's one in Florida called Panther Mound, which you can find on the USGS maps, even called Panther Mound, which is so large that you could take the Sphinx in Egypt and sit it on its paw.
 
 [02:11:51] Art Bell:  
 Wow.
@@ -2731,13 +2737,19 @@ Thank you for the show, you guys.
 Take care. First-time caller line, you're on the air with Robert Ghost Wolf. Good morning. Hello. You're on. Too bad they waited and then at the last minute ducked. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
 [04:42:25] Caller 24 (Marcus):  
-Good morning, Art. This is Marcus here, local bacon pig in Portland.
+Good morning, Art. This is Marcus, your pistol-packing pagan in Portland.
 
 [04:42:28] Art Bell:  
 Ah, yes, sir.
 
 [04:42:29] Caller 24 (Marcus):  
-And I wanted to extend my congratulations on an excellent show, and thanks to Robert Ghost Wolf for being there. I have a question concerning Native American spirituality. In my grander prombleations through the AOL chat rooms. I was rather saddened to find that more than one Native American spiritual student and practitioner evidently harbors some mistrust and occasionally even resentment to non-Native Americans who have engaged in what I can only describe I guess as cultural theft or plagiarism. In that there has been a lot of wholesale borrowings of Native American traditions with little or no real understanding and very little attempt to really step into those particular shoes for a while and walk the walk and really understand from the heart what the Native American traditions are all about. I'd like to ask Robert, from his viewpoint, What is the best way for a non-Native American student of spiritual traditions to tender the respect that those traditions are due and worthy of?
+And I wanted to extend my congratulations on an excellent show, and-
+
+[04:42:34] Art Bell:  
+Thank you.
+
+[04:42:34] Caller 24 (Marcus):  
+Thanks to Robert Ghost Wolf for being there. I have a question concerning Native American spirituality. In my grander perambulations through the AOL chat rooms. I was rather saddened to find that more than one Native American spiritual student and practitioner evidently harbors some mistrust and occasionally even resentment to non-Native Americans who have engaged in what I can only describe I guess as cultural theft or plagiarism. In that there has been a lot of wholesale borrowings of Native American traditions with little or no real understanding and very little attempt to really step into those particular shoes for a while and walk the walk and really understand from the heart what the Native American traditions are all about. I'd like to ask Robert, from his viewpoint, What is the best way for a non-Native American student of spiritual traditions to tender the respect that those traditions are due and worthy of?
 
 [04:43:41] Robert Ghost Wolf:  
 I think that we have to realize that we're going through a society, and America is very unique in this manner in that we have an extremely vibrant cross-cultural society here, and there is there there is a lot of pain in the memory of people who have basically been forced to be silent and forced not to speak out. I mean, forced not to be able to speak out their spirituality beliefs with credibility for a long time, and there's a lot of social resentment that goes on because there is an extreme amount of poverty and neglect that goes on on reservations, they're really extremely depressing, and there has been a lot of abuse of Native American spirituality. But the best way to find out the truth about what's going on with the Native Americans is to simply be open hearted and open minded, and to speak with a straight tongue. You may get tested in the beginning. It's a warrior's nature to test, but eventually the true heart holds through. And once you befriend each other, then there's no difference in color. When you go inside the ayahuasca lodge, there's no color.
@@ -2746,16 +2758,13 @@ I think that we have to realize that we're going through a society, and America 
 I'm very glad and heartened to hear that, also that the Native American practitioners and teachers are getting together pool resources, I think you're right. It's time this was happening.
 
 [04:45:02] Robert Ghost Wolf:  
-I agree.
+I agree. It's time to join the hoop.
 
-[04:45:04] Art Bell:  
-Take care.
+[04:45:04] Caller 24 (Marcus):  
+Take care. And-
 
-[04:45:05] Robert Ghost Wolf:  
-Join the hoop.
-
-[04:45:05] Art Bell:  
-And
+[04:45:06] Art Bell:  
+All right.
 
 [04:45:07] Caller 24 (Marcus):  
 Thank you very much for your help.

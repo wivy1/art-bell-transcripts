@@ -1359,7 +1359,13 @@ Well, it's the old problem, the old question back again. The moment you say some
 I we're going to try to work on that in January if it hasn't already occurred because we have some new techniques and as a team we're going to do it together. But I just all I know is like 2006 is about the best that we can do with that.
 
 [01:30:31] Art Bell:  
-2006\. All right, so it's a little bit of time anyway.
+2006\.
+
+[01:30:32] Edward A. Dames:  
+Mm-hmm.
+
+[01:30:33] Art Bell:  
+All right, so it's a little bit of time anyway.
 
 [01:30:35] Edward A. Dames:  
 Well, I don't know when in 2000.
@@ -1962,7 +1968,7 @@ You're going to want to get that phone looked at, Michael. You have hum.
 Oh, it's. I rarely use this phone. I think it's.
 
 [01:56:02] Art Bell:  
-I can tell it's rust. All right, go ahead.
+Yeah, I can tell. It's rust. All right, go ahead.
 
 [01:56:05] Caller 5 (Michael):  
 Anyway, like I said, I'm from Brentwood, Tennessee, a little town outside of Nashville. So anyway, I've been listening to you and Ed Dames for several, several years, going back to, oh gosh, early '90s. My question to Ed was about your mind control. This remote viewing you've touted this for several years. So how can you, as a remote viewer, detonate an object just through the power of the mind?
@@ -1980,7 +1986,13 @@ Remote influencing, technically, right?
 Yeah, it is. But remote viewing is generally a passive act, except for one thing: you become part of the history of the thing that you look at forever. Once you turn your attention to it, somebody can reverse engineer that and go back and look at that object and track that back to somebody looking at it. You become part a page in the history of that object. When you have a lot of people brute force turning their attention at one time towards an object, the same thing happens that happened to Art's clock, especially if there's a magnetic field, a sense of the magnetic field that's associated with the device. There's an influence on the magnetic field. How that works and why that works, we do not understand. But we don't understand remote viewing anyway.
 
 [01:57:38] Art Bell:  
-All right, you know the various experiments, do you not, that involve sitting in front of a computer with a computer program? I happen to have that program. I and you influence the result of a random program.
+All right, you know the various experiments, do you not, that involve sitting in front of a computer with a computer program? I happen to have that program.
+
+[01:57:46] Edward A. Dames:  
+I know the peop-
+
+[01:57:47] Art Bell:  
+And you influence the result of a random program.
 
 [01:57:51] Edward A. Dames:  
 Well, there's. I evaluated that program for the creators.
@@ -1998,13 +2010,13 @@ Okay. I know you told us the name of the substance that was so easily affected w
 Are you trying to trick me into doing that? I did not say that. I told you it was.
 
 [01:58:41] Art Bell:  
-Oh, you didn't. Oh, sorry.
+Oh, you didn't. Oh, I'm sorry.
 
 [01:58:43] Edward A. Dames:  
-No, it's proprietary.
+No, no, it's proprietary.
 
 [01:58:44] Art Bell:  
-You said that was what? Classified proprietary?
+So you said that was what? Classified? Proprietary?
 
 [01:58:47] Edward A. Dames:  
 Proprietary, yes, because we're working on a device.
@@ -2127,7 +2139,7 @@ The best things I can say in terms of good are not necessarily the future, but i
 All right, you had a tremendous success with an Egyptian airliner. So you are good at what is going on in a plane. You actually showed us that. So with regard to what went on in the planes involved in the 9/11 attack,
 
 [02:03:28] Edward A. Dames:  
-We have not looked at that hard.
+We have not looked at that, Art.
 
 [02:03:31] Art Bell:  
 Is that something you could look at?
@@ -2151,10 +2163,10 @@ I have. I mean, I have a pet. The gold. I. Why should I pull my team and I away 
 Well, you know, you need to show up here with the gold.
 
 [02:04:18] Edward A. Dames:  
-Well, that's what I'm saying.
+Well, that's what I'm saying to you.
 
 [02:04:19] Art Bell:  
-That's always true.
+And that's all there is to it. All right.
 
 [02:04:20] Edward A. Dames:  
 I can't do that if I keep pulling my team away and looking at, you know -
@@ -2174,8 +2186,11 @@ Oh, that's your back-to-back, actually.
 [02:04:56] Caller 8 (Ann):  
 Pardon?
 
+[02:04:57] Art Bell:  
+Back to back.
+
 [02:04:57] Edward A. Dames:  
-Back-to-back lottery.
+Back-to-back lotteries, uh-huh.
 
 [02:04:58] Caller 8 (Ann):  
 Back to back.
@@ -2457,7 +2472,7 @@ And yet the sun has been more active than it has been in 160 years of measuremen
 Well, there is one truth, and that is that on the downside of cycles, scientists have discovered that it's more active. You're more likely to get these big bell ringers on the downside. Wildcard line, you're on the air with Major Ed Dames. Good morning.
 
 [02:15:18] Caller 11 (Tim):  
-Good morning, Art. How are you? Tim from LA.
+Good morning, Art. How are you? It's Tim from LA.
 
 [02:15:20] Art Bell:  
 Yes, sir.
@@ -2817,7 +2832,13 @@ So even you wouldn't know.
 No, if I were remote viewing at the time and somebody did it, I might pick it up. But otherwise, no.
 
 [02:27:30] Art Bell:  
-Ah, all right. Perhaps you're so focused, are you? You're so focused. Perhaps one more west of the Rockies. You're on the air with Major Ed.
+Huh. All right. Perhaps -
+
+[02:27:31] Edward A. Dames:  
+But you're so focused, Art. You're so focused.
+
+[02:27:33] Art Bell:  
+Perhaps one more. West of the Rockies, you're on the air with Major Ed.
 
 [02:27:37] Caller 18:  
 Oh yes, things that came up about these diseases and bird diseases and all that.

@@ -44,7 +44,7 @@ Yeah. And I think it's because at a time when that, I don't know whether it was 
 Negative nature.
 
 [00:03:03] Richard C. Hoagland:  
-In this case, I really don't know whether these changes bode ill or good for us. Considering if the status quo has not been good for us, I think changes at least got a fifty-fifty shot of you know boding better for us. So I'm encouraged by the developments, particularly the fact that you're going to get a chance to talk to Dr. Mitchell directly tomorrow night, which I have been unable to achieve. And obviously, I have a couple of questions I would like to pass along for you to ask him.
+Mm-hmm. In this case, I really don't know whether these changes bode ill or good for us. Considering if the status quo has not been good for us, I think changes at least got a fifty-fifty shot of you know boding better for us. So I'm encouraged by the developments, particularly the fact that you're going to get a chance to talk to Dr. Mitchell directly tomorrow night, which I have been unable to achieve. And obviously, I have a couple of questions I would like to pass along for you to ask him.
 
 [00:03:34] Art Bell:  
 I thought you might.
@@ -546,7 +546,7 @@ Well, then why can't we see them?
 Because they weren't done under the Space Act under NASA. They were done under the military, and they really are beyond anybody's right to see, unless there is some kind of executive order from the president declassifying them.
 
 [00:47:30] Art Bell:  
-Wait a minute. Why wait a minute? Why are they classified?
+Wait a minute. Why- oh, wait a minute. Why are they classified?
 
 [00:47:33] Richard C. Hoagland:  
 Exactly. Good question. Ask Bill Clinton. Don't ask me. Why do we send a military mission to the moon? Why do the SDI people, the Strategic Defense Initiative people, the Star Wars people, now called Ballistic Missile Defense Organization (BMDO), why did they suddenly two years ago or three years ago now, at about the same time that we were beginning to look at the moon seriously, why did they suddenly craft onto the Clementine mission, which was an unmanned deep space throw a projectile at at a at an asteroid kind of mission.
@@ -861,10 +861,10 @@ Yeah. Ed Mitchell is the wide angle photo showing him putting up the TV camera u
 Also, I was watching a video the other night of Infinity and Beyond, narrated by Patrick Stewart, which also shows distorted Earth coming up over the Moon. There was a small section in there that you might want to look at.
 
 [01:00:45] Art Bell:  
-All right, let me ask you generally. Since Richard's right here, you don't have to be nice to him because it's his birthday. You know, did were the other people at the talk? Do you think they were equally impressed with the clarity once they understood what they were looking at? Because I really do get a lot of email from people who say, "Gee whiz, I can't see anything. What about Bologna?
+All right, let me ask you generally. Since Richard's right here, you don't have to be nice to him because it's his birthday. You know, did were the other people at the talk? Do you think they were equally impressed with the clarity once they understood what they were looking at? Because I really do get a lot of email from people who say, "Gee whiz, I can't see anything. What a bunch of baloney."
 
 [01:01:10] Caller 2 (Charles):  
-Absolutely, the Clementine. The Clementine pictures was I mean you saw the parallel parallel and vertical lines running cross and forth. And Mister Hoagland talked from seven to twelve thirty, and he still had a full audience, and they stayed another half an hour asking him questions.
+Oh, absolutely. The Clementine- The Clementine pictures was I mean you saw the parallel parallel and vertical lines running cross and forth. And Mister Hoagland talked from seven to twelve thirty, and he still had a full audience, and they stayed another half an hour asking him questions.
 
 [01:01:26] Art Bell:  
 My.
@@ -2736,7 +2736,7 @@ I don't know, but I've always thought if any one entity would take over the worl
 There was a film, a stunning film with James Coburn.
 
 [02:40:54] Art Bell:  
-I need to be nice. They've been very nice to me lately, and so I can't say.
+I need to be nice. They've been very nice to me lately, and so I can't say nasty things.
 
 [02:40:57] Richard C. Hoagland:  
 Called the President's Analyst.
@@ -3162,13 +3162,13 @@ No, because it's a matter of balancing the angular momentum. If you look at the 
 So the speed would have a big part of it.
 
 [02:56:56] Richard C. Hoagland:  
-Absolutely.
+Oh, yeah. Absolutely.
 
 [02:56:57] Caller 10 (Todd):  
-Okay, and another thing I wanted to the gyros themselves? Do they like? Were they just for like? Did they affect the system? Like if one if a gyro if one of the gyros went off balance, did it have a automatic like restabilizing effect? Like with a thruster? I'm not sure.
+Okay, and another thing I wanted to know is, the gyros themselves, do they like- were they just for- like, did they affect the system? Like if one if a gyro if one of the gyros went off balance, did it have a automatic like restabilizing effect? Like with a thruster? I'm not sure, you know, I don't know how-
 
 [02:57:19] Richard C. Hoagland:  
-You know, I don't know. No, no. What what? See, what you have is in an IMU, an inertial measuring unit. Is you have three gyros? Actually, they have six. You know, three and backups, orthogonally oriented, meaning they're on three different axes: X, Y, and Z, length, width, and height. They're at right angles to each other in the three dimensions.
+No, no. What what? See, what you have is in an IMU, an inertial measuring unit. Is you have three gyros? Actually, they have six. You know, three and backups, orthogonally oriented, meaning they're on three different axes: X, Y, and Z, length, width, and height. They're at right angles to each other in the three dimensions.
 
 [02:57:38] Caller 10 (Todd):  
 Are those were those dual rate or like? Were or what I'm thinking of were those like each gyro has two axis, or are they only like single axis?

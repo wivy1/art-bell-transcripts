@@ -53,10 +53,7 @@ You don't want to live near it.
 No.
 
 [00:07:48] Art Bell:  
-No.
-
-[00:07:49] Art Bell:  
-I think it'd be kind of cool. I guess the first few times it is, and then after that it kind of wears on you.
+No. I think it'd be kind of cool. I guess the first few times it is, and then after that it kind of wears on you.
 
 [00:07:55] James Hughes:  
 Yeah. Well, when I say near it, and how much disturbance it is, it's not much disturbance at my distance. But if you were over there, next to it, then you'd probably be breaking your windows.
@@ -280,7 +277,13 @@ But how does that mean it morphs from one kind of metal to another?
 Oh, it morphs. You said?
 
 [00:18:28] Art Bell:  
-Well, I mean, you said you got two reports of it being. Listen, hold on. We're at a break point. I've really got to get this straightened out in my own mind. How are you this morning? James Hughes is here. He wants 9 million bucks. You absolutely know God is smiling on you, and He brings you people like James Hughes, who put an ad in Florida Today for anybody who wants to save America's greatness for $9 million, because he's got a piece. He's got the secret. It may be the secret of anti-gravity, and that that would easily, easily be worth $9 million, probably $9 billion actually. So on the one hand, sounds like a lot of money. Definitely nothing you could do this payday, right? But the other hand, if it really was or is anti-gravity, $9 million would be a great bargain. More in a moment. Oh, the Internal Revenue Service-they'll be interested in James if he gets his 9 million. James, welcome back. You're back on the air again. Hi. Hi. Okay. So, by the way, somebody writes to me. Mark in Phoenix sends me on the computer. Art, pure antimony is very rare on Earth. It must be extracted from an ore. So, antimony would be very rare, huh?
+Well, I mean, you said you got two reports of it being. Listen, hold on. We're at a break point. I've really got to get this straightened out in my own mind. How are you this morning? James Hughes is here. He wants 9 million bucks. You absolutely know God is smiling on you, and He brings you people like James Hughes, who put an ad in Florida Today for anybody who wants to save America's greatness for $9 million, because he's got a piece. He's got the secret. It may be the secret of anti-gravity, and that that would easily, easily be worth $9 million, probably $9 billion actually. So on the one hand, sounds like a lot of money. Definitely nothing you could do this payday, right? But the other hand, if it really was or is anti-gravity, $9 million would be a great bargain. More in a moment. Oh, the Internal Revenue Service-they'll be interested in James if he gets his 9 million. James, welcome back. You're back on the air again.
+
+[00:19:34] James Hughes:  
+Hi.
+
+[00:19:34] Art Bell:  
+Hi. Okay. So, by the way, somebody writes to me. Mark in Phoenix sends me on the computer. Art, pure antimony is very rare on Earth. It must be extracted from an ore. So, antimony would be very rare, huh?
 
 [00:19:52] James Hughes:  
 Well, I really don't know how rare it is. We were studying it, studying some of its properties, but the commonality of it, the percentage of it, I'm not, I don't know.
@@ -574,10 +577,13 @@ You do.
 Could you? What we'll do is take video footage off videotape and then put it onto the computer. Just capture it.
 
 [00:27:53] Art Bell:  
-Well, that's one way to do it. But if you actually have a digital camera, boy, digital camera.
+Well, that's one way to do it. But if you actually have a digital camera, boy, you-
+
+[00:27:57] Paul:  
+Digital camera.
 
 [00:27:58] Art Bell:  
-You could.
+You could-
 
 [00:27:59] Paul:  
 I can. I can find a digital camera. That's not a problem.
@@ -796,7 +802,13 @@ I would say that's true.
 This phone might have a soul.
 
 [00:35:23] James Hughes:  
-But anyway, yes. Yeah. You see, the kinet. Well, the okay, the electron. The electron eats something, and I call it MAS for Metabolic Action Substance.
+But anyway-
+
+[00:35:23] Art Bell:  
+Yes.
+
+[00:35:24] James Hughes:  
+Yeah. You see, the kinets- Well, the okay, the electron. The electron eats something, and I call it MAS for Metabolic Action Substance.
 
 [00:35:35] Art Bell:  
 Okay.
@@ -1132,10 +1144,10 @@ Well, the fact, though, that you don't like the choice doesn't make it go away.
 Well, it just sure does make it go away because I am capable of looking at it and seeing what a stupid choice it is. I'm an American. Excuse me. I was raised to believe that I can not only have my cake, I can eat it, I can watch it grow bigger, and aggressively shove pieces of cake in the face of the poor. That's the American way.
 
 [00:56:14] Art Bell:  
-Well, there was a congressman or a senator the other day. I forget with who said he went. You know, he went to the airport. He had. He was forced to strip and then felt up like a a prized bull. I think he said, or something like that. As quote and you know, there's a lot of that going on now at the airports. Oh,
+Well, there was a congressman or a senator the other day. I forget with who said he went. You know, he went to the airport. He had. He was forced to strip and then felt up like a a prized bull. I think he said, or something like that. As quote and you know, there's a lot of that going on now at the airports.
 
 [00:56:32] David Brin:  
-Sure. These things are happening to some degree, and they will always happen. Then, then there will be excessive overreactions. But take a look at how people feel about it. They don't like that, and we Americans have a tendency to get what we want over the course not of one year or two years, but over the course of 10 years. You betcha. We tend to get what we want.
+Oh, sure. These things are happening to some degree, and they will always happen. Then, then there will be excessive overreactions. But take a look at how people feel about it. They don't like that, and we Americans have a tendency to get what we want over the course not of one year or two years, but over the course of 10 years. You betcha. We tend to get what we want.
 
 [00:56:55] Art Bell:  
 So, what do you think we want in this regard? For example, with air safety, what do you think we want?
@@ -1245,8 +1257,11 @@ Mm-hmm.
 [01:04:13] David Brin:  
 It's just about the only thing teenagers learn.
 
+[01:04:15] Art Bell:  
+Mm-hmm.
+
 [01:04:16] David Brin:  
-Mm-hmm. They take initiative.
+They take initiative.
 
 [01:04:17] Art Bell:  
 They sure do.
@@ -1330,13 +1345,19 @@ Well, it sounds a little weird. It sounds a little kinky. We certainly should go
 You don't see big problems.
 
 [01:09:50] David Brin:  
-I would like to ask people to actually parse out what the harm is. Well,
+I would like to ask people to actually parse out what the harm is.
 
 [01:09:57] Art Bell:  
-Maybe there's none. I don't know. I was just curious how you.
+Well, maybe there's none. I don't know. I was just curious how you felt about it.
 
 [01:10:00] David Brin:  
-Well, I would like to make sure that that child is loved. I'd like to make sure first off that there's not a huge expectation that this is going to be a duplicate of this person because he's not. He's going to be raised differently, and that he deserves to run his own life.
+Well, I would like to make sure that that child is loved. I'd like to make sure
+
+[01:10:03] Art Bell:  
+Mm-hmm.
+
+[01:10:04] David Brin:  
+First off that there's not a huge expectation that this is going to be a duplicate of this person because he's not. He's going to be raised differently, and that he deserves to run his own life.
 
 [01:10:14] Art Bell:  
 All right. What about the prospect then taking another leap, and that is, it would be possible to have designer people. For example, you could certainly in the cloning process ensure that some functions of the brain are essentially disabled, and that this being is and would be a very nice, happy, fulfilled, willing slave.
@@ -1360,10 +1381,10 @@ Well, you're talking about a shmoo.
 And you would be, well, whatever. And you would be surprised how many people, a high percentage, said hell yes.
 
 [01:12:12] David Brin:  
-Well, you might recall Li'l Abner had the shmoos, and these were creatures from Lower Slobbovia. They did not look like people. They were, you know, squat little, little, little lumpy Pillsbury doughboy like creatures. Yeah,
+Well, you might recall Li'l Abner had the shmoos, and these were creatures from Lower Slobbovia. They did not look like people. They were, you know, squat little, little, little lumpy Pillsbury doughboy like creatures.
 
 [01:12:24] Art Bell:  
-Whatever.
+Yeah, whatever.
 
 [01:12:25] David Brin:  
 And they would clean your house and then chop themselves up and jump into the frying pan. And they were they were the Li'l Abner strip was wonderful in that regard, and it was very convenient. And Douglas Adams did something like that in The Hitchhiker's Guide to the Galaxy.
@@ -2271,9 +2292,18 @@ I am open-minded enough to say that your own testimony about this has tweaked my
 Well, surely this kind of secret anti-gravity would fit well within that category-one that shouldn't be kept. You could make a military, a million military good reasons, I suppose, for keeping it secret. But it would be technology that would free us from the environmental nightmare that we're in right now. It would do so many things to change the world that it's hard for me to believe that a majority of scientists would agree to keep such a massive secret.
 
 [02:10:12] David Brin:  
-Don't challenge a science fiction author not to come up with possible ways, reasons why legitimate scientists might believe that it's in our best interest. For instance, what if this anti-gravity technology used micro black holes? and that if people were using them willy-nilly, some would drop into the Earth.
+Don't challenge a science fiction author not to come up with possible ways, reasons why legitimate scientists might believe that it's in our best interest. For instance, what if this anti-gravity technology used micro black holes?
 
-[02:10:34] David Brin:  
+[02:10:30] Art Bell:  
+Mm-hmm.
+
+[02:10:30] David Brin:  
+And that if people were using them willy-nilly, some would drop into the Earth.
+
+[02:10:34] Art Bell:  
+Mm-hmm.
+
+[02:10:35] David Brin:  
 My novel Earth was about such a scenario, being the ultimate pollution. So, if you're going to challenge me, Art, I could take the devil's advocate. I could swing right around.
 
 [02:10:45] Art Bell:  
@@ -2466,10 +2496,10 @@ I hope I at least amused the caller. In a sense, my new novel, Kiln People, and 
 But doesn't Kiln People, fascinating as it is, fall short of the application of the technology at that point?
 
 [02:26:37] David Brin:  
-Oh well, I explore lots of different possibilities of that. Oh,
+Oh well, I explore lots of different possibilities of that tech-
 
 [02:26:41] Art Bell:  
-You do.
+Oh, you do.
 
 [02:26:41] David Brin:  
 All sorts of possibilities.

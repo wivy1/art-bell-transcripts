@@ -568,7 +568,13 @@ Sure. Anytime.
 You take care. There you have it. Jasper, Arkansas, Joyce.
 
 [00:28:26] Joyce Murphy:  
-Yeah, that's really scary, isn't it?
+Yeah, that's-
+
+[00:28:26] Art Bell:  
+Not-
+
+[00:28:27] Joyce Murphy:  
+That's really scary, isn't it?
 
 [00:28:28] Art Bell:  
 Not spring fever.
@@ -1752,7 +1758,10 @@ Well, we- it is a- it's a double thing here. It's- sir, it's civilian control, a
 Oh, I see. So in other words- oh, I think I've got you now. Here is a way to disable civilians if they get a little rebellious. Why we just give them all headaches and have them fall down on the floor, and they get rashes and sick, and who's going to rebel under those circumstances? Do I have that about right?
 
 [01:34:34] Caller 12:  
-Well, well, yes.
+Well-
+
+[01:34:36] Art Bell:  
+Well, yes.
 
 [01:34:37] Caller 12:  
 It's true that I'm not fully, fully comfortable with all the aspects of this.

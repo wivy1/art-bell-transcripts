@@ -281,7 +281,7 @@ Now, because you know, it's like if a tree falls in the forest, and CNN is not t
 Right.
 
 [00:14:25] Richard C. Hoagland:  
-You gotta copy your faxes and a duplicate copy to Ted Koppel. Now, why Ted Koppel? Because Ted Koppel has launched into a very interesting new thing for Nightline. For the next several weeks, they're doing Nightline in prime time on Thursday nights, an hour tackling unusual things that never have been seen in prime time television.
+You gotta copy your faxes. Send a duplicate copy to Ted Koppel. Now, why Ted Koppel? Because Ted Koppel has launched into a very interesting new thing for Nightline. For the next several weeks, they're doing Nightline in prime time on Thursday nights, an hour tackling unusual things that never have been seen in prime time television.
 
 [00:14:46] Art Bell:  
 Okay.
@@ -1577,7 +1577,13 @@ Absolutely not. People don't look. How many times has U.S. Customs ever tossed y
 Never.
 
 [02:01:00] John A. Nolan:  
-Never. No full body cavity searches on the way out.
+Never.
+
+[02:01:00] Art Bell:  
+Never, as far-
+
+[02:01:00] John A. Nolan:  
+No full body cavity searches on the way out.
 
 [02:01:02] Art Bell:  
 Never. Never. Never.

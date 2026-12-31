@@ -358,7 +358,7 @@ All right. Well, he turns on his a quarter million dollar electron scanning elec
 Oh!
 
 [00:32:04] Michael Horn:  
-"I just touched the metal like that and it started to deoxidize." The oxidize.
+"I just touched the metal like that and it started to deoxidize."
 
 [00:32:08] Art Bell:  
 Oh! Where are you getting this quote from?
@@ -1419,7 +1419,13 @@ I'm sure.
 That's a lot of trouble to go to for a hoaxer. How does a man raise a family of three people in a 30-year marriage, which crumbles while he's planting his crops and all the rest of it, taking 1,200 clear daytime photographs, eight films? He's got a video, sound recordings, and metal samples. He publishes prophetically accurate information. He must be a genius, a mad genius of a stellar level with astounding abilities, or he's a real contactee.
 
 [01:58:26] Art Bell:  
-Well, that's why you're on the air, Michael, because this is all very interesting, disturbing. It's disturbing now. Yeah, it really is. Sure, it is. For a lot of people, it's extremely disturbing.
+Well, that's why you're on the air, Michael, because this is all very interesting, disturbing.
+
+[01:58:31] Michael Horn:  
+It's disturbing as hell.
+
+[01:58:31] Art Bell:  
+Interesting. Yeah, it really is. Sure, it is. For a lot of people, it's extremely disturbing.
 
 [01:58:36] Michael Horn:  
 And that's what I'm saying.
@@ -1703,16 +1709,31 @@ Oh, they'll never be happy.
 They'll never be happy. So-
 
 [02:07:11] Art Bell:  
-But it doesn't matter. Why not go after some negatives anyway?
+But it doesn't matter. Why not
+
+[02:07:12] Michael Horn:  
+Here's-
+
+[02:07:12] Art Bell:  
+Go after some negatives anyway?
 
 [02:07:14] Michael Horn:  
-Because here's the real kicker: there still are metal samples available. If you get
+Because here's the real kicker: there still are metal samples available. And it-
 
 [02:07:20] Art Bell:  
-No, no, no, Michael,
+If you get-
+
+[02:07:20] Michael Horn:  
+No, no, no. This is-
+
+[02:07:20] Art Bell:  
+Michael!
 
 [02:07:21] Michael Horn:  
 This is better stuff.
+
+[02:07:21] Art Bell:  
+Michael!
 
 [02:07:22] Art Bell:  
 Michael, I don't care whether it's better or not. As the American spokesperson official, you should be able to go to Switzerland and say, Billy, part with a couple of negatives.
@@ -1811,7 +1832,13 @@ I don't know. It was late.
 I'll get it. All right. I've got. I've got the.
 
 [02:13:57] Michael Horn:  
-And you'll see. I think there's some cute photos there, but you'll notice that none of them are next to. Well, look. Let people decide for themselves.
+And you'll see. I think there's some cute photos there, but you'll notice that none of them are next to. Well, look.
+
+[02:14:04] Art Bell:  
+Yeah.
+
+[02:14:04] Michael Horn:  
+Let people decide for themselves.
 
 [02:14:05] Art Bell:  
 Yeah.
@@ -1970,10 +1997,16 @@ What does that mean? I'm sorry, I'm ignorant.
 Well, that's sort of a. it's something that
 
 [02:21:48] Michael Horn:  
-Fully human.
+Fully humans.
 
 [02:21:49] Caller 3:  
-Well, Type One is supposed to be you're able to utilize the energy of the entire Earth's atmosphere from the sunlight striking it over the course of one year. Type Two is that you're capable of utilizing all the energy out of the sun over the course of one year.
+Well, Type One is supposed to be
+
+[02:21:52] Art Bell:  
+All right.
+
+[02:21:52] Caller 3:  
+You're able to utilize the energy of the entire Earth's atmosphere from the sunlight striking it over the course of one year. Type Two is that you're capable of utilizing all the energy out of the sun over the course of one year.
 
 [02:22:05] Michael Horn:  
 This is a little, pardon me, but it's a small definition. These are people.
@@ -1989,6 +2022,9 @@ They're beyond that. All right, caller, finish it off. Finish it off then. So he
 
 [02:22:22] Caller 3:  
 Okay. Now what I want to know is if they have all this great technical and scientific and medical abilities, why didn't they just try to like regrow Billy's arm?
+
+[02:22:30] Art Bell:  
+Yeah, there you are.
 
 [02:22:30] Michael Horn:  
 They actually offered him a prosthesis that utilized their kind of android technology, and he said, "Well, no, this is an illogical thing to do because should I suddenly have an arm back that functions so well, not only would people be wondering how this happened and where, but they would engender jealousy and more resentment, and it would be an inequality, and I'd be treated as a special person, and it would only create more grief for me than not having the arm." And that's what he told them. And they said, "Well, that's you're very logical. That's good enough for us." He was off-
@@ -2468,10 +2504,16 @@ I wonder if the Pleiadians actually regard us that way.
 All right. I'll comment as best I can. Again, I might be an authorized representative. I don't know every opinion on everything, but what I gather is this: I don't have a direct comment on the balls of ice being thrown. The Pleiadians have said it's going to take several hundred years for the ozone to heal if we stopped polluting now, and that was in '75. As far as being soul containers, whatever. As I stated earlier, my understanding of the material is this: the Pleiadians state that we, like all other of the millions of existing human races at various levels of development in this universe, which is only one of billions, have a part piece, a hologram of the creation. That is what they call the living, conscious, creative energy that created all things, sustains all things, and will live and birth yet new universes. I'm giving it to you in a nutshell. That little piece of that is our human spirit. We are destined over time. Since we are not fallen, we are not inherently guilty of anything. We are not sinful by nature. We have the potential for positive and negative, through countless millions of incarnations. That human spirit form incarnates in different human beings. That's us, and we eventually remerge with the higher spiritual levels, this is information. Contemplate it, refute it, think about it.
 
 [02:51:05] Art Bell:  
-All right, Michael, we're at the end of the program. Listen, I want to thank you for being here. You're very, very, very passionate. You've been a very good guest. You're really stirring it up, but good, buddy. I hope I haven't been too hard on you. But fantastic claims sometimes do require
+All right, Michael, we're at the end of the program. Listen, I want to thank you for being here. You're very, very, very passionate. You've been a very good guest. You're really stirring it up, but good, buddy. I hope I haven't been too hard on you.
+
+[02:51:18] Michael Horn:  
+I don't mind.
+
+[02:51:18] Art Bell:  
+But fantastic claims sometimes do require
 
 [02:51:22] Michael Horn:  
-Fantastic claims.
+Fantastic evidence.
 
 [02:51:23] Art Bell:  
 Yeah, and fantastic interview, and you certainly have provided that. So, I want to thank you for being here. No doubt, we will do it again. There is so much material to cover, so much to do. Thank you, Michael.

@@ -1551,10 +1551,10 @@ Very little. In fact, it's a lot more incredible than that. It goes back to crea
 Well, how much of the brain were Adam and Eve using before the apple?
 
 [02:05:24] Carl Edward Baugh:  
-Now, now, we're getting down to serious discussion. You see, before you're born, you lose half your brain cells. Genetically, Art, you and I produced 200 billion brain cells. What
+Now, now, we're getting down to serious discussion. You see, before you're born, you lose half your brain cells. Genetically, Art, you and I produced 200 billion brain cells.
 
-[02:05:39] Art Bell:  
-If Adam was so damn smart? What? Why did he take the bite?
+[02:05:40] Art Bell:  
+But if Adam was so damn smart, what-why'd he take the bite?
 
 [02:05:42] Carl Edward Baugh:  
 Because he had a choice, and he made the wrong choice.

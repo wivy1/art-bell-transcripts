@@ -106,7 +106,28 @@ Yeah.
 It's been used in interrogation and given in doses high enough that people are in sort of an oblivious, la la land state, and they're much more inclined to answer questions truthfully than they would have been if they had full control of their faculties and were resisting answering truthfully.
 
 [00:10:39] Art Bell:  
-So our government agencies would never use anything like that, would they? That's all you get anymore. That's all you get anymore is laughs when you're especially. All right. Well, look, nobody talks about it. I've talked to many, many, many, many men. Dannion Brinkley was here two days ago, yesterday actually. Thank you. And he's a big NDE type. I've talked to many, many people who have had NDEs. White light relatives. Come on, there goes power again. Oh boy, this could be an interesting night. Anyway, the normal white light folks, but there is another side to it that just doesn't-it simply doesn't get talked about, and I easily understand why.
+So our government agencies would never use anything like that, would they?
+
+[00:10:46] Tricia McGill:  
+I won't go there.
+
+[00:10:46] Art Bell:  
+That's all you get anymore.
+
+[00:10:47] Jeffrey Long:  
+Yeah.
+
+[00:10:47] Art Bell:  
+That's all you get anymore is laughs when you ask questions like that.
+
+[00:10:49] Tricia McGill:  
+I won't go there.
+
+[00:10:50] Jeffrey Long:  
+Yeah.
+
+[00:10:51] Art Bell:  
+All right. Well, look, nobody talks about it. I've talked to many, many, many, many men. Dannion Brinkley was here two days ago, yesterday actually. Thank you. And he's a big NDE type. I've talked to many, many people who have had NDEs. White light relatives. Come on, there goes power again. Oh boy, this could be an interesting night. Anyway, the normal white light folks, but there is another side to it that just doesn't-it simply doesn't get talked about, and I easily understand why.
 
 [00:11:29] Tricia McGill:  
 Yeah.
@@ -1063,7 +1084,16 @@ All right.
 That one I didn't have to go into though. That one I managed to. There was no sucking sensation at that door. I just looked at it.
 
 [00:58:57] Art Bell:  
-You looked at it and said, "Wow. Enough of this place."
+You looked at it and-
+
+[00:58:58] Sarah:  
+And said, "Wow!"
+
+[00:58:59] Art Bell:  
+Enough of this place.
+
+[00:59:00] Sarah:  
+Mm.
 
 [00:59:01] Art Bell:  
 All right, hold on, Sarah, and hold on, Dr. Jeff Long and Tricia McGill. I'm Art Bell, and I don't think I've ever heard as graphic a description of a trip to a place of this kind, ever. This is somebody who flatlined five times, was thrown 60 feet by an automobile.
@@ -1858,7 +1888,7 @@ Yeah, I'm here, Art.
 But for some reason, we're not getting your audio.
 
 [01:56:13] Jeffrey Long:  
-Okay, are we back in audio?
+Okay, are we back in audio now, Art?
 
 [01:56:16] Art Bell:  
 No, I can.
@@ -1915,7 +1945,7 @@ That's another good question. Almost everybody I know right now has the flu. I'v
 Oh, it's horrible, isn't it?
 
 [01:58:28] Art Bell:  
-Yes, it's a doctor. Don't bother talking. We can't hear you.
+Yes, it's- Doctor, don't bother talking. We can't hear you.
 
 [01:58:33] Tricia McGill:  
 He, yeah, he's here, but he.
@@ -2339,16 +2369,28 @@ Okay. Yeah.
 And I was always standing up these steps, and I was like frozen. These two great big giant beings that I can't even describe came out because there was a giant curtain standing before me, and I know that it had to be big. I mean it was thick. I just know it was. And they had these hooks in their hands, and they opened up the center of this curtain like, and they pulled it apart, and everything. Okay. And these other people came out, and they put like these little, they would hold the curtain apart, up where you know, like it would hold it up, like you'd do a curtain. Sometime when you tie it apart or whatever,
 
 [02:30:48] Tricia McGill:  
-Yep.
+Yeah.
 
-[02:30:48] Caller 5:  
-And there was a great big like a void there. And as I'm standing there, I see this little pulse of light. And it started out real small, and as it was getting bigger, you can hear like thumps. You know what I mean? It's like not like a heartbeat, but you know it was coming. It would get bigger and bigger. And the next thing you know, it's filling the screen. I mean, this whole inlet or whatever you want to talk. And when one would speak, the stuff would come out of the screen like okay. And then when it would speak, the center would speak, these other beings around it would speak too. They were called well. It was I was told that they were called the seven thunders, or the seven perfect pearls. Okay.
+[02:30:48] Jeffrey Long:  
+Yeah.
+
+[02:30:49] Caller 5:  
+And there was a great big like a void there.
+
+[02:30:52] Tricia McGill:  
+A void.
+
+[02:30:52] Caller 5:  
+And as I'm standing there, I see this little pulse of light. And it started out real small, and as it was getting bigger, you can hear like thumps. You know what I mean? It's like not like a heartbeat, but you know it was coming. It would get bigger and bigger. And the next thing you know, it's filling the screen. I mean, this whole inlet or whatever you want to talk. And when one would speak, the stuff would come out of the screen like okay. And then when it would speak, the center would speak, these other beings around it would speak too. They were called well. It was I was told that they were called the seven thunders, or the seven perfect pearls. Okay.
 
 [02:31:27] Tricia McGill:  
-The what?
+The what? Seven thunders?
 
-[02:31:27] Caller 5:  
-Seven thunders. They were called the seven thunders and the Seven Thunders were also called and had the name like Seven Perfect Pearls, or they was called the Pearls. Okay.
+[02:31:28] Jeffrey Long:  
+I'm sorry?
+
+[02:31:29] Caller 5:  
+They were called the seven thunders and the Seven Thunders were also called and had the name like Seven Perfect Pearls, or they was called the Pearls. Okay.
 
 [02:31:35] Tricia McGill:  
 Yeah, I know about that.

@@ -1025,7 +1025,7 @@ And there's all kinds of interesting things. I have some dear friends who live i
 They do. Speaking of that, did you see that Issaquah photograph?
 
 [01:16:24] Brad Steiger:  
-Yes, my dear wife heard us talking
+Yes, my dear wife heard us talking and-
 
 [01:16:28] Art Bell:  
 And brought it up for you.
@@ -1034,10 +1034,10 @@ And brought it up for you.
 Yeah, and printed it out.
 
 [01:16:32] Art Bell:  
-Brand brand new photograph. If that
+Brand brand new photograph.
 
 [01:16:33] Brad Steiger:  
-If that is real, amigo, that that is a fantastic photograph.
+If that, if that is real, amigo, that that is a fantastic photograph.
 
 [01:16:38] Art Bell:  
 You know what hit me about it was that it's it. You can see you have perspective because you've got the trees, and so you know the size of the trees.
@@ -2091,7 +2091,13 @@ Sure, sure, sure.
 All right. Thank you very much. Keith, I know you're listening. Hope you're listening. I just sent the photograph to you. I had to send it separate from his email. Please get it up on the site ASAP. Wildcard line, you're on the air with Brad Steiger. Good morning.
 
 [01:53:22] Caller 6:  
-Good morning, sir. Hi. I'm just fascinated by what you're talking about, and I believe in. I have seen certain things since I was young. UFOs, what I call the black people, or certain little things that were mysterious to me. But I'm with you as far as all of this, some sort of way being connected. And I don't understand and know how, but a lot of the principles that I believe that are into that Coral Castle thing you guys are talking about is a some sort of reverse polarity or something using the Earth's polarity to make things magnetism to come against. Same with the small UFO I saw as an 18-year-old that made no sound and was so small that no one could be inside of it that I could figure, you know, three foot high, and but the ability to move from dead zero to blinding zigzaggy speed is just to me it smacks of magnetism.
+Good morning, sir. Hi. I'm just fascinated by what you're talking about, and I believe in. I have seen certain things since I was young. UFOs, what I call the black people, or certain little things that were mysterious to me. But I'm with you as far as all of this, some sort of way being connected. And I don't understand and know how, but a lot of the principles that I believe that are into that Coral Castle thing you guys are talking about is a some sort of reverse polarity or something using the Earth's polarity to make things magnetism to come against.
+
+[01:54:04] Brad Steiger:  
+That could be.
+
+[01:54:04] Caller 6:  
+Same with the small UFO I saw as an 18-year-old that made no sound and was so small that no one could be inside of it that I could figure, you know, three foot high, and but the ability to move from dead zero to blinding zigzaggy speed is just to me it smacks of magnetism.
 
 [01:54:31] Brad Steiger:  
 Where did you see this? Where were you?
@@ -2700,7 +2706,7 @@ That's unimaginable power. That's some fight to have, isn't it?
 Yes, it is. And so, so this is a very good message From the Art Bell show because you know you're always touting the underdog and here is an opportunity for people who are listening to this program tomorrow or the weekday to contact their senators wherever they might be.
 
 [02:40:42] Art Bell:  
-What is the best way these days to contact your senator? Is it sending an actual letter? Is it email? I know letters are a hard thing in Washington.
+What is the best way these days to contact your senator? Is it sending an actual letter? Is it email? I know letters are a hard thing in Washington now.
 
 [02:40:51] Harry Reid:  
 No, letters because the anthrax has really cut down their profitability. They don't work as well as they did, but you still send a letter. You the best way to do it is to call a senator's office and say, would you please deliver this message to Senator Smith of Oregon or Senator Hatch of Utah or Senator Allard of Colorado? Tell them that we do not want them to vote to allow nuclear waste to be transported across this country.

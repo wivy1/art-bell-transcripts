@@ -324,10 +324,10 @@ This is still anyway down here, ma'am. It's America, and you know, that's the ba
 Or even some of us,
 
 [00:15:51] Art Bell:  
-Even some of us. Yeah,
+Even some of us. Yeah.
 
 [00:15:52] Caller 7:  
-They're still going to be around in 40 years. We hope. Anyway, another thing about the current administration, and you know, I don't like to call our sitting president or any president names because that doesn't get you anywhere.
+That are still going to be around in 40 years. We hope. Anyway, another thing about the current administration, and you know, I don't like to call our sitting president or any president names because that doesn't get you anywhere.
 
 [00:16:04] Art Bell:  
 No, it doesn't.
@@ -1754,7 +1754,7 @@ Well, we'd go into a mini ice age. There's a good record of one, and I'm trying 
 That would really screw up global warming.
 
 [01:47:25] James McCanney:  
-Right. Oh yeah, yeah. And the one that went off in the 1800s, it was well documented. The temperatures all around the world were measured by the British Navy in the 1800s, and I'm trying to think of the name. It's out in the Pacific there, in the I think like the Micronesia area.
+Right. Oh yeah, yeah. And the one that went off in the 1800s, it was well documented. The temperatures all around the world were measured by the British Navy in the 1800s, and I'm trying to think of the name. It's out in the Pacific there, in the I think like the Micronesia area. It might-
 
 [01:47:49] Art Bell:  
 Now, do you think that global warming could conceivably get bad enough that somebody would come up with the idea of blowing Yellowstone to cool it off?
@@ -2612,10 +2612,16 @@ Well, I don't care about that.
 Well, I do. I do. So how long?
 
 [02:26:32] James McCanney:  
-The oil, literally, comes from the tail of comets. When we pass through these comet tails, it might take up to a month, where we actually are passing through. The ancients talk about the hail of brimstone and naphtha, the burning naphtha coming in from outer space, and that occurred at the time of the great flood, which also came in from the water came from outside the planet. But to answer your question, the hydrocarbons form relatively quickly in outer space, and this is a whole branch of chemistry. The water in the comet tail forms when hydrogen and oxygen molecules form the water molecule in outer space. And this is a whole branch of chemistry, forming these, for example, hydrocarbon chains up to crude oil. In the chemistry of oil, in general, you just have hydrocarbon chains. So methane and propane and all of these different things we break out of oil are smaller hydrocarbon chains. But the big ones, the crude oil, the black oil, is built up in outer space, and it doesn't
+The oil, literally, comes from the tail of comets. When we pass through these comet tails, it might take up to a month, where we actually are passing through. The ancients talk about the hail of brimstone and naphtha, the burning naphtha coming in from outer space, and that occurred at the time of the great flood, which also came in from the water came from outside the planet. But to answer your question, the hydrocarbons form relatively quickly in outer space, and this is a whole branch of chemistry. The water in the comet tail forms when hydrogen and oxygen molecules form the water molecule in outer space. And this is a whole branch of chemistry, forming these, for example, hydrocarbon chains up to crude oil. In the chemistry of oil, in general, you just have hydrocarbon chains. So methane and propane and all of these different things we break out of oil are smaller hydrocarbon chains. But the big ones, the crude oil, the black oil, is built up in outer space, and it doesn't really take long.
 
 [02:27:42] Art Bell:  
-Really. So then, what you're telling me then that dinosaurs were dust to dust. That's it. They weren't. They're not 10W-30 now. I.
+So then, what- you're telling me then that dinosaurs were dust to dust. That's it?
+
+[02:27:47] James McCanney:  
+That's it.
+
+[02:27:47] Art Bell:  
+They weren't- they're not 10W-30 now. I-
 
 [02:27:51] James McCanney:  
 That's right.

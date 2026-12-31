@@ -368,7 +368,7 @@ Yes, it does.
 George Stephanopoulos obviously believes that this very well may lead to the end of the Clinton presidency.
 
 [00:20:41] David John Oates:  
-Well, I think I would. Yeah, so that's what I'm seeing too, and that's what Clinton is seeing. Quite frankly, let's look at a reversal on Clinton now, first of all. Very interesting. The reversal itself is full of emotion. You can actually hear it. His voice actually cracks in the reversal, but the forward dialogue is actually fairly monotone and int dantle in this one.
+Well, I think I would. Yeah, so that's what I'm seeing too, and that's what Clinton is seeing. Quite frankly, let's look at a reversal on Clinton now, first of all. Very interesting. The reversal itself is full of emotion. You can actually hear it. His voice actually cracks in the reversal, but the forward dialogue is actually fairly monotone and incidental in this one.
 
 [00:21:06] Bill Clinton (recording):  
 There is no improper relationship, and I intend to cooperate with this inquiry. But that is not true.
@@ -506,7 +506,13 @@ Well, computer decided not to play it again.
 I see.
 
 [00:26:35] David John Oates:  
-Let's try this again. Hell with the desert answers. Hell with the desert answers. And once more. Hell with the desert answers. Okay. Now, two ways you can look at this. The explanation I put on the site was that this was metaphoric. Desert is actually a common metaphor in reverse speech for withdrawing into the unconscious or to the land and the land of dreams. You almost suspect someone in a fantasy. And from my therapeutic self, which is where I really applied most of reverse, was very concerned. It's a man who is in a lot of chaos. Hell with the earth. Right. The desert answers. I'm going to or answers. There's my Aussie accent. I'm going to withdraw into my deep unconscious to escape from this. And there was another reversal on him that's on the site. It's not all that clear, but I might play it towards the end. The yes, and I'm so within on Clinton. He's literally withdrawing inside of himself here, divorcing himself from reality.
+Let's try this again. Hell with the desert answers. Hell with the desert answers. And once more. Hell with the desert answers. Okay. Now, two ways you can look at this. The explanation I put on the site was that this was metaphoric. Desert is actually a common metaphor in reverse speech for withdrawing into the unconscious or to the land and the land of dreams. You almost suspect someone in a fantasy. And from my therapeutic self, which is where I really applied most of reverse, was very concerned. It's a man who is in a lot of chaos. Hell with the earth.
+
+[00:27:20] Art Bell:  
+Right.
+
+[00:27:21] David John Oates:  
+See, desert answers. I'm going to or answers. There's my Aussie accent. I'm going to withdraw into my deep unconscious to escape from this. And there was another reversal on him that's on the site. It's not all that clear, but I might play it towards the end. The yes, and I'm so within on Clinton. He's literally withdrawing inside of himself here, divorcing himself from reality.
 
 [00:27:43] Art Bell:  
 Yeah, I sensed some of that when I watched him.

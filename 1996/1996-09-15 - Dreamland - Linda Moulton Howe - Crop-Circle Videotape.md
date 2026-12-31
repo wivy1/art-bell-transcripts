@@ -29,13 +29,13 @@ No, in less than one.
 In less than one second.
 
 [00:01:36] Linda Moulton Howe:  
-This is the stunning thing about this tape. It happens so quickly that the first run through you can barely see. You can't even understand what you're seeing. And when we went back and we played it slowly, where you can see clearly, there's absolutely nothing in that wheat. And then suddenly, frame by frame by frame, as you move it forward, there is a lightening in a pattern that is a circular shape. It's as if something's happening on the very top of the heads of the wheat. And that's the only way I can say it. It lightens. It's like you see a circle, but the wheat has not gone down. You can clearly see the wheat is there, but it is lightened in the form of a circle, and then just it's down, and you can see the shadow on the one side where there was not a shadow, and you can see that there is this circle.
+This is the stunning thing about this tape. It happens so quickly that the first run through you can barely see. You don't even understand what you're seeing. And when we went back and we played it slowly, where you can see clearly, there's absolutely nothing in that wheat. And then suddenly, frame by frame by frame, as you move it forward, there is a lightening in a pattern that is a circular shape. It's as if something's happening on the very top of the heads of the wheat. And that's the only way I can say it. It lightens. It's like you see a circle, but the wheat has not gone down. You can clearly see the wheat is there, but it is lightened in the form of a circle, and then just it's down, and you can see the shadow on the one side where there was not a shadow, and you can see that there is this circle.
 
 [00:02:26] Art Bell:  
 Well,
 
 [00:02:26] Linda Moulton Howe:  
-Happened that fast.
+It happened that fast.
 
 [00:02:27] Art Bell:  
 I take it during that one second you didn't see a fast dance from Doug and Dave. All right. Well, we're going to hold it there. That is...

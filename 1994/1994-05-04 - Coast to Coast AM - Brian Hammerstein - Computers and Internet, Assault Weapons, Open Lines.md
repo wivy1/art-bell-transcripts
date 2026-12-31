@@ -1726,7 +1726,13 @@ All right.
 My daughter's cum laude graduation from college.
 
 [01:38:00] Art Bell:  
-Ooh, all right. Well, you know, I really would like a call. In other words, I stand by my sponsors, and so there you are. That's right. So call me and tell me right on the air.
+Ooh, all right. Well, you know, I really would like a call. In other words, I stand by my sponsors, and so there you are.
+
+[01:38:09] Caller 18 (Barb):  
+That's right. Now-
+
+[01:38:10] Art Bell:  
+So call me and tell me right on the air.
 
 [01:38:11] Caller 18 (Barb):  
 Yeah. Now I had something. Oh, Leonard in South Dakota. Here's another thing that came out with Craig Hewlett today.
@@ -4049,7 +4055,7 @@ Ah, it's unbelievable, Art.
 Did you contemplate the shape of Michael's butt when I just asked you to?
 
 [03:14:16] Caller 54:  
-Oh, it's a tragedy, and a first-
+Oh, it's a tragedy, isn't it? First-
 
 [03:14:17] Art Bell:  
 Yeah.

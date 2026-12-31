@@ -1517,13 +1517,19 @@ It's fair to say that the only thing really fair to say, Art, to be honest with 
 Right, but what I mean is, when you refer then to there having been another individual, foreign individual, who spoke with what you suspect to be John Doe No. 2, that was definitely in a foreign language.
 
 [01:47:54] Mike:  
-And and you must not have caught me also. Then he was also McVeigh was also seen speaking in a foreign language. She just could not pick out the language.
+And you must not have caught me also then. He was also- McVeigh was also seen speaking in a foreign language. She just could not pick out the language.
 
 [01:48:03] Art Bell:  
 That's incredible. All right, first-time caller line. You're on the air with Mike. Hello.
 
 [01:48:07] Caller 11 (Joanne):  
-Hello. This is Joanne from Hillsboro, Oregon, listening on KEX.
+Hello. This is Joanne from Hillsboro, Oregon.
+
+[01:48:10] Art Bell:  
+Hi.
+
+[01:48:10] Caller 11 (Joanne):  
+Listening on KEX.
 
 [01:48:11] Art Bell:  
 Yes, Joanne.
@@ -1889,10 +1895,10 @@ Well, now they've heard a lot more, haven't they?
 [02:07:47] Caller 16:  
 Of course. And the only other thing, Art, I want to say to you, and please take this from my heart because I worry about you because you're so important to us.
 
-One thing that you might think about is this terrorist bill that just passed, and the way that they're claiming people are malicious. Please be careful because we do need you, and I don't really want to ask any questions, but to our audience, please don't get emotional and let the regular course of the law take its way because we need this man. Thank you, Mark.
+One thing that you might think about is this terrorist bill that just passed, and the way that they're claiming people are malicious. Please be careful because we do need you, and I don't really want to ask any questions, but to our audience, please don't get emotional and let the regular course of the law take its way because we need this man. Thank you, Art.
 
 [02:08:16] Art Bell:  
-Well, thank you. There is no other way for it to occur, and what Mike is trying to do is to assist the course of the law taking its proper course, right, Mike?
+Well, thank you. There is no other way for it to occur, and what Mike is trying to do is to assist the course of the law taking its proper course, right, Mike? In other words-
 
 [02:08:26] Mike:  
 That is it. We just want to get to the truth.
@@ -3105,7 +3111,7 @@ From America's high desert, this is Coast to Coast AM. And no matter what I've d
 [03:11:36] Art Bell:  
 Good morning, everybody. Faxes ranging all over the place.
 
-From this: "Art, thanks for wasting the entire night on a government attempt to switch the focus as to the culpability from the Oklahoma City bombing away from the government to a collection of patsies. You'll probably censor this one just like you did my packs of last night. If so, maybe we should call you G-Man, government man." For those not to know, signed Ichabod from KOMO.
+From this: "Art, thanks for wasting the entire night on a government attempt to switch the focus as to the culpability from the Oklahoma City bombing away from the government to a collection of patsies. You'll probably censor this one just like you did my fax of last night. If so, maybe we should call you G-Man, government man." For those not to know, signed Ichabod from KOMO.
 
 You can't get to me, Ichabod. Not this morning. Not even from Seattle. Because I'm determined to feel good. And anyway, so he thinks that I'm- I am, Ichabod. I'm- I'm CIA. Didn't you know that?
 

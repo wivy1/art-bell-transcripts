@@ -227,13 +227,25 @@ That's right.
 I would imagine in your Canada, and elsewhere. How world? How much of a worldwide phenomenon is it now?
 
 [00:38:29] Chad Deetken:  
-Well, we've been averaging about one to two dozen in Canada per season. The same goes for the states. This is just a rough estimate. We've got reports from Holland, from Eastern Europe, from Russia, from Germany, from Japan, from Australia. I've left out a few countries, but there are
+Well, we've been averaging about one to two dozen in Canada per season. The same goes for the states. This is just a rough estimate. We've got reports from Holland, from Eastern Europe, from Russia, from Germany, from Japan, from Australia.
+
+[00:38:48] Art Bell:  
+Hm.
+
+[00:38:49] Chad Deetken:  
+I've left out a few countries, but there are
 
 [00:38:51] Art Bell:  
 Basically worldwide.
 
 [00:38:53] Chad Deetken:  
-Pretty well worldwide. Interestingly enough, mostly in industrial nations. We don't know why that is, but there have been many, many, many thousands.
+Pretty well worldwide.
+
+[00:38:54] Art Bell:  
+Hm.
+
+[00:38:56] Chad Deetken:  
+Interestingly enough, mostly in industrial nations. We don't know why that is, but there have been many, many, many thousands.
 
 And let's face it, Doug and Dave don't fly around the world.
 

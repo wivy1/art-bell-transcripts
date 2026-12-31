@@ -1136,7 +1136,13 @@ Because it's mandated from outside the agency.
 If that is the case, then good.
 
 [01:12:46] Richard C. Hoagland:  
-It's called the executive branch finally regaining control over its space agency.
+It's called the
+
+[01:12:47] Art Bell:  
+Whatever.
+
+[01:12:48] Richard C. Hoagland:  
+Executive branch finally regaining control over its space agency.
 
 [01:12:52] Art Bell:  
 I okay.
@@ -1691,7 +1697,13 @@ I think that was a bit of a stretch, but I guess my real question is, do you rea
 Well, what do you think lies 2,200 feet below the water?
 
 [01:47:33] Caller 4 (Joe):  
-That is a good question. I mean, wait, I don't know why we're not out there now.
+That is a good question.
+
+[01:47:34] Art Bell:  
+I mean-
+
+[01:47:35] Caller 4 (Joe):  
+I cannot wait. I don't know why we're not out there now.
 
 [01:47:37] Art Bell:  
 Well,
@@ -1703,7 +1715,7 @@ Understand that.
 Well, maybe we are. I mean, did you hear the interview that Linda did with National Geographic?
 
 [01:47:43] Caller 4 (Joe):  
-Yes, I did.
+Yes, I did. Yes, I did.
 
 [01:47:45] Art Bell:  
 It's pretty obvious to me there is something down there. They went out. She this Zelitsky character went out of her way to I shouldn't call her a character researcher to detail specifically what she saw, and those are damn specific words.
@@ -1907,7 +1919,7 @@ Uh-huh. And in other words, they would be an outline. If and you couldn't see it
 No, I'm with you. It's the movement that allows you to notice it in the beginning.
 
 [01:53:46] Caller 6 (CW):  
-Yeah. And the short ones appeared to be the skinniest when you when they realize you're seeing.
+Yeah. And the short ones appeared to be the scaredest when they realize you're seeing.
 
 [01:53:53] Art Bell:  
 Well,
@@ -1916,7 +1928,13 @@ Well,
 So the short ones could be kids.
 
 [01:53:56] Art Bell:  
-They could be. You know, it could be. Look, it could be a whole other timeline reality that's beginning to sort of fade in and out. Either that, or there's a change. Equally possible is there is a change taking place in us.
+They could be. You know,
+
+[01:53:58] Caller 6 (CW):  
+And-
+
+[01:53:58] Art Bell:  
+It could be. Look, it could be a whole other timeline reality that's beginning to sort of fade in and out. Either that, or there's a change. Equally possible is there is a change taking place in us.
 
 [01:54:16] Caller 6 (CW):  
 Yeah,
@@ -1967,7 +1985,7 @@ Well, I was there from '66 through '68.
 Okay.
 
 [01:55:43] Caller 7 (GW):  
-I used to sit down at MARS station down in Chu Lai.
+I used to sit down at the MARS station down there in Chu Lai.
 
 [01:55:47] Art Bell:  
 Uh-huh.
@@ -2477,7 +2495,13 @@ NIDS. You know, the Colm Kelleher, Robert Bigelow, NIDS.
 Okay.
 
 [02:21:21] Art Bell:  
-In fact, I'll try and get the number for you. All right. Okay. Okay. Thank you very much for the call and take care. I'll try and dig that number up here in a minute for NIDS. But that, that does sound like a pretty unusual case. What do you think? Transportation of a little 19-month-old into a locked car.
+In fact, I'll try and get the number for you. All right?
+
+[02:21:24] Caller 12 (Avery):  
+Okay.
+
+[02:21:25] Art Bell:  
+Okay. Thank you very much for the call and take care. I'll try and dig that number up here in a minute for NIDS. But that, that does sound like a pretty unusual case. What do you think? Transportation of a little 19-month-old into a locked car.
 
 [02:22:31] Art Bell:  
 And I am not going to be over mourning about the loss of BBC for a long time. It's right now their North American service that's going off. The North American service of the BBC. I can never say it the way they do. I'll even miss their gardening shows. Gosh, they have a lot of gardening shows, but there's something about them. Man, I guess it's the beginning of the end, actually, of the BBC on shortwave. Period. They say as much in the article: "Shortwave radio, the once ubiquitous voice of the colonial empire, international intrigue, and Cold War propaganda, is falling victim to the rise of the internet, a medium that's cheaper to run and often more convenient for listeners. The BBC follows the Voice of America, which has already ended its shortwave broadcast to the once pivotal ideological battleground of Central Europe." So the mighty are falling of shortwave broadcasters. Now there is an upside to this, and that is, should the trend continue, why the hams are going to have some nice quiet frequencies to operate on. That's about the only bright side of this. But I will really miss the BBC. First-time caller line, you're on the air. Hi.

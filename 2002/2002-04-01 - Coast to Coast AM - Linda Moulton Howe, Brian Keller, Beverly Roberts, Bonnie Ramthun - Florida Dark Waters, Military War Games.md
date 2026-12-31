@@ -890,10 +890,22 @@ But you know, when that thing comes up on the radar, the missile defense system 
 We try.
 
 [01:12:10] Bonnie Ramthun:  
-Yes, we try. In the case of a weapon of mass destruction, our response has always been that we reserve the right to use a weapon of mass destruction in response. But that doesn't mean that we have to. And we fought war games where we lost several cities and did not respond in a nuclear fashion, because we didn't need to. We could take those countries on without nuking them. It was not a situation where we needed to use-
+Yes, we try. In the case of a weapon of mass destruction, our response has always been that we reserve the right to use a weapon of mass destruction in response. But that doesn't mean that we have to. And we fought war games where we lost several cities and did not respond in a nuclear fashion, because we didn't need to. We could take those countries on without nuking them. It was not a situation where we needed to use nuke.
 
 [01:12:45] Art Bell:  
-You know, it's interesting, Bonnie. And this will, of course, been way since you're out of the war games business. But gee whiz, Bonnie, the other day, the President of the United States made a statement about sort of a rethinking of the use of nuclear weapons.
+You know, it's interesting, Bonnie. And this will, of course, been way since you're out of the war games business, but-
+
+[01:12:52] Bonnie Ramthun:  
+Mm-hmm.
+
+[01:12:53] Art Bell:  
+Gee whiz, Bonnie, the other day-
+
+[01:12:55] Bonnie Ramthun:  
+Yeah.
+
+[01:12:55] Art Bell:  
+The President of the United States made a statement about sort of a rethinking of the use of nuclear weapons.
 
 [01:13:04] Bonnie Ramthun:  
 Right, the nuclear posture review.
@@ -1517,13 +1529,19 @@ No.
 No, you're obviously not kidding.
 
 [01:43:23] Bonnie Ramthun:  
-Yeah, big heavy doors, contrasting copper plates, and of course, you know, then I read a little bit about remote viewing because I thought, how this is more than trying to intercept electronic surveillance. Obviously, a satellite's not going to be able to see into this building. There's no windows, and there was no way you could park a truck and aim a dish anywhere nearer than half a mile away.
+Yeah, big heavy doors, contrasting copper plates, and of course, you know, then I read a little bit about remote viewing because I thought, how this is more than trying to intercept electronic surveillance. Obviously, a satellite's not going to be able to see into this building. There's no windows.
+
+[01:43:38] Art Bell:  
+Good point.
+
+[01:43:38] Bonnie Ramthun:  
+And there was no way you could park a truck and aim a dish anywhere nearer than half a mile away.
 
 [01:43:44] Art Bell:  
 Good point.
 
 [01:43:45] Bonnie Ramthun:  
-So, what were they?
+So, what were they doing?
 
 [01:43:46] Art Bell:  
 So then, what were they protecting against?
@@ -2000,7 +2018,19 @@ Yeah.
 You know, you don't wait for him to knock more pieces off your side of the board. You have to strike at him, but that doesn't mean that we're going to do so. I hope we do. I think that there's a lot of people who have fears that of what will happen if we do. I'm one of them.
 
 [02:10:42] Art Bell:  
-No. All right. A lot of people want to talk to you, which is not a surprise to me. So let us begin. All right. First-Time Caller line, you're on the air with Bonnie Ramthun. Hi.
+No.
+
+[02:10:43] Bonnie Ramthun:  
+Yeah.
+
+[02:10:43] Art Bell:  
+All right. A lot of people want to talk to you, which is not a surprise to me. So let us begin.
+
+[02:10:48] Bonnie Ramthun:  
+All right.
+
+[02:10:48] Art Bell:  
+First-Time Caller line, you're on the air with Bonnie Ramthun. Hi.
 
 [02:10:52] Caller 1:  
 Hi, Art. Hi, Bonnie. How are you?
@@ -2009,7 +2039,7 @@ Hi, Art. Hi, Bonnie. How are you?
 Hi, I'm fine.
 
 [02:10:56] Caller 1:  
-My question, and actually, I've got a comment first. This nuclear war thing just scares the bejesus out of me. I got a 13-year-old son, and I'm five months pregnant right now, and to think what our kids are growing up in or are going to grow up in just scares me to death. My question is, you had said something about going through the retinal scan.
+My question, and actually, I've got a comment first. This nuclear war thing just scares the bejesus out of me. I got a 13-year-old son, and I'm five months pregnant right now, and to think what our kids are growing up in or are going to grow up in just scares me to death. My question, though, is, you had said something about going through the retinal scan.
 
 [02:11:18] Bonnie Ramthun:  
 Uh-huh.
@@ -2021,13 +2051,13 @@ You had said also that you could carry a lunchbox. Was there any special kind of
 Uh-huh.
 
 [02:11:30] Bonnie Ramthun:  
-No, actually, it was funny because when they would go through our bags, occasionally they would do random checks and go through our bags. At the time, was a nursing mom, and boy, did they have a difficult time with my breast pump.
+No, actually, it was funny because when they would go through our bags, occasionally they would do random checks and go through our bags. At the time, was a nursing mom, and boy, did they have a difficult time with my breast pump. "What is that?" And the poor guards were so, you know, embarrassed. And I said, I'm sorry, guys, but this is just what I have to do.
 
-[02:11:43] Art Bell:  
-Is that?
+[02:11:51] Caller 1:  
+Right.
 
-[02:11:44] Bonnie Ramthun:  
-And the poor guards were so, you know, embarrassed. And I said, I'm sorry, guys, but this is just what I have to do. So yeah, we would get our bags searched, and occasionally they would come up with something interesting like that. I would like to say, though-
+[02:11:51] Bonnie Ramthun:  
+So yeah, we would get our bags searched, and occasionally they would come up with something interesting like that. I would like to say, though-
 
 [02:11:55] Art Bell:  
 Secret Tesla technology, a breast pump.
@@ -2924,10 +2954,10 @@ All right, Wildcard line. You're on the air with Bonnie Ramthun. Hi.
 And I'm on a cell phone. I know you hate that.
 
 [02:44:47] Art Bell:  
-Where are you?
+Oh, where are you?
 
 [02:44:48] Caller 11:  
-I'm calling from. If it's okay, I'll just give a general area, the Omaha area.
+I'm calling from- If it's okay, I'll just give a general area, the Omaha area.
 
 [02:44:53] Art Bell:  
 Okay.

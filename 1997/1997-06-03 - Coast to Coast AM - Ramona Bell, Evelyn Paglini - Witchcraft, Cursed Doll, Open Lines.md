@@ -395,13 +395,13 @@ There is a very interesting story. It's open lines tonight, but here is one. We 
 While we're on the subject of things that would seem to agree with my book, let me hit my book one time here because it's selling out. The second printing is selling out; it's going like crazy. And I just I don't know. Maybe they're going to be ordering the third printing shortly. So here's a deal. And I'm this deal is not going to be going much longer. I can tell you right now. I have authored a book called The Quickening. It apparently has resonated with a lot of people because we have never seen such ordering in all our lives. The Quickening is, I think, 337 pages. Oh, you know, I could, I could get. Hey, honey, if you're listening out there, bring in my book, The Quickening. I just realized that I can hold that up and show people. Television? Can you believe it? Television. The Quickening is a well-documented, careful explanation of everything I have come to believe and now have proven regarding what we are going through. Here she comes. Here comes my book. Hi, thank you. I'm going to hold it up so you can see. Anyway, it is a compilation of things that I have come to believe are absolutely true through the years that I have been doing this program, and I'll try and give you a shot from the front and otherwise as well. Boy, I hope that comes out, and then I'll give you a side shot if I can. It really is a very, very fine book. It's a well-made book. They do nothing but the best quality work. So that's The Quickening, and if you'd like an autographed first edition copy of The Quickening, you really need to act because I'm not going to be doing that for too much longer. So let me give you the phone number, and they are ready for immediate shipment. Now what's going to happen is the same thing that occurred last time. In other words, when I run out of books, I will stop advertising because it is too frustrating to people, and so I will stop the advertising. And I know a lot of people say, Oh, good, we don't want to hear it anyway. But I wouldn't wait because I am told my publisher says the second printing is going about like the first. The number is 1-800-864-7991. You can call it right now, or if you can't get through right now because it's obviously going to get very busy very quickly, write the number down and call tomorrow or something. But in the meantime, pick up the phone right now and see if you can get through. I'm getting rave reviews on the book. As a matter of fact, one night when we have time, hell, maybe even tonight, we'll open the line for people who have read the book and would like to give their own reviews. I'm not afraid to do that at all. Open lines straight ahead. East of the Rockies. You are on the air. Good morning.
 
 [00:56:55] Caller 2 (Vince):  
-Yeah, this is Vince calling from the South Side, Chicago.
+Yeah, Art, this is Vince calling from just outside Chicago.
 
 [00:56:58] Art Bell:  
 Hi, Vince.
 
 [00:56:59] Caller 2 (Vince):  
-You know, you had a little teaser last night on the program. You said that you had spoken to Richard C. Hoagland.
+You know, you had a little teaser last night on the program. You said that you had spoken to Richard Hoagland.
 
 [00:57:05] Art Bell:  
 I talked to him again today.
@@ -3902,10 +3902,16 @@ You're going to have to yell at us almost. Where are you?
 I am in Seattle, and I consider myself sort of a Episcopagan.
 
 [03:14:09] Art Bell:  
-An Episcopagan? Pagan?
+Episcopagan?
 
 [03:14:11] Caller 31 (Jodea):  
-Yeah. A lot of people laugh at that, but I honor the goddess, Mother Maiden and Crone, and I also honor the Father Sun and Holy Ghost, because I know my history, and so to me the two of them go very well together. Because way back when, before the Catholics took a lot of the Wiccan practices and made them Catholic, there was a blending, which is why I think the doctor might refer to the ultimate being God versus Goddess. Many Wiccans like to only acknowledge Goddess.
+Yeah. A lot of people laugh at that, but-
+
+[03:14:16] Art Bell:  
+Yeah.
+
+[03:14:16] Caller 31 (Jodea):  
+I honor the goddess, Mother Maiden and Crone, and I also honor the Father, Son and Holy Ghost, because I know my history, and so to me the two of them go very well together. Because way back when, before the Catholics took a lot of the Wiccan practices and made them Catholic, there was a blending, which is why I think the doctor might refer to the ultimate being God versus Goddess. Many Wiccans like to only acknowledge Goddess.
 
 [03:14:54] Evelyn Paglini:  
 Oh yeah, and some like Woden and Freya.

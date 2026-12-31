@@ -14,7 +14,13 @@ Great.
 Good. We've got you. I, you know what I think, Dr. I think I should allow you to introduce Colonel Corso, if you would, and tell this audience. Now we had the Colonel, of course, on Dreamland, but this audience is larger. Many people will not know who Colonel Corso is. They might know he's got a book called The Day After Roswell, and that might be about all they know. What would you say of Colonel Corso beyond that?
 
 [00:01:51] John B. Alexander:  
-Well, I first met Colonel Corso about a year ago, and he came to us with a very unusual story, and that had to do, of course, with alien technology and the things that he has written about in his book. One of the things that struck us, of course, was his credentials, and of course, sometimes people fake them. So I spent a week in Washington checking out his background, and I went to the Pentagon, the National Archives, the Army, military history. I also went to the Army War College because a key person in all the things that he talks about is a Lieutenant General Art Trudeau. And Trudeau, in the Army and military at all, was a legend. In fact, he was so well known that when the Army started doing their oral histories, he was one of the first eight people to be interviewed. Now, where this gets important is that during this interview, Phil Corso sat in every session with the general. So here it is, 20 years after they both retired, and they still remain very close friends. And one of the stories is he actually got his boss fired at one time, which is not usually career enhancing, but survived that and remained to be very close friends. So what I can say is, when Phil says he was in the National Security Council, he was in this Foreign Technology Division in the Pentagon. This should not be confused with the thing at Wright-Patterson. This was a small Army thing. Basically, it was Phil and a position that he held until he retired, looking at foreign material, and of course he claims that this, some of it at least, was from the crash saucer.
+Well, I first met Colonel Corso about a year ago, and he came to us with a very unusual story, and that had to do, of course, with alien technology and the things that he has written about in his book. One of the things that struck us, of course, was his credentials, and of course, sometimes people fake them. So I spent a week in Washington checking out his background.
+
+[00:02:20] Art Bell:  
+Uh-huh.
+
+[00:02:21] John B. Alexander:  
+And I went to the Pentagon, the National Archives, the Army, military history. I also went to the Army War College because a key person in all the things that he talks about is a Lieutenant General Art Trudeau. And Trudeau, in the Army and military at all, was a legend. In fact, he was so well known that when the Army started doing their oral histories, he was one of the first eight people to be interviewed. Now, where this gets important is that during this interview, Phil Corso sat in every session with the general. So here it is, 20 years after they both retired, and they still remain very close friends. And one of the stories is he actually got his boss fired at one time, which is not usually career enhancing, but survived that and remained to be very close friends. So what I can say is, when Phil says he was in the National Security Council, he was in this Foreign Technology Division in the Pentagon. This should not be confused with the thing at Wright-Patterson. This was a small Army thing. Basically, it was Phil and a position that he held until he retired, looking at foreign material, and of course he claims that this, some of it at least, was from the crash saucer.
 
 [00:03:58] Art Bell:  
 So it would be fair to say the colonel is a former army intelligence officer.
@@ -29,7 +35,13 @@ All right.
 He worked with a heavy background in research and development.
 
 [00:04:08] Art Bell:  
-All right. Let's see if we can bring him on, Colonel. Are you there? Oh, I fear that we have lost the colonel, and I suspect, Doctor, that what they're doing is changing his phone out as we requested they do, and it may be we're trying to get a better connection.
+All right. Let's see if we can bring him on, Colonel. Are you there? Oh, I fear that we have lost the colonel, and I suspect, Doctor, that what they're doing is changing his phone out as we requested they do.
+
+[00:04:23] John B. Alexander:  
+Right.
+
+[00:04:23] Art Bell:  
+And it may be we're trying to get a better connection.
 
 Anyway, I've got a little bit more on the colonel, and I'd like to read it. Former intelligence officer, yes. Part of the Allied occupation forces in Rome from 1944 through '47. At the end of World War II, Operation Paperclip, which brought German rocket scientists to the United States. During the Korean War, he served under General MacArthur, and from 1953 through '57 as a member of the National Security Council under President Eisenhower. All of this, by the way, once again, ladies and gentlemen, has been very, very carefully checked out. It was in 1961 that Colonel Corso was appointed chief of the Army's Foreign Technology Division by Lieutenant General Arthur Trudeau. You just heard about that. There he worked in research and development (R&D), translating classified weapons design plans into defense contracts. It was then on a certain fateful day, as the colonel tells it, that a file cabinet was wheeled into his office, the contents of which he was asked to examine by Trudeau. Corso was advised the contents were not "run-of-the-mill foreign stuff," unquote, and was suggestively told to research the Roswell file before writing up his summary. Among the items in the cabinet, the colonel says he found a mysterious shoebox of tangled wires, a dull grayish silvery foil-like swatch of cloth that he was unable to fold, bend over, tear, or wad up, but that bounded right back into its original shape without any crease. I wonder if any of you recall from the movie that exact description visually. You saw that material in the movie Roswell, and though it was a dramatic reenactment, that was obviously very much like is we have described here. And that is just the beginning. So there are many, many questions. We're going to take an additional break here because we're going to try to get the colonel back on the line again and see if the hotel has his telephone situation worked out. So we'll do that, and with fingers crossed, Colonel Corso when we return.
 
@@ -45,7 +57,13 @@ My background, well, I came in the army 1940 when the war started, right out of 
 So your career to the point that you met the general was a very honorable and fairly normal military career.
 
 [00:08:55] Philip J. Corso:  
-It was in combat at the time, as it was. We were fighting the war in North Africa, Sicily, and Italy, and then I joined a general. I went to Korea after that. I participated in the Korean War, and I joined MacArthur's staff over there. And I came back, and when I came back to the states, I joined President Eisenhower as one of his military aides and National Security Council at the White House. And there, my career sort of changed. I was in the White House for four years, and from there, I took command of a missile battalion, the Army's missile firing range at White Sands. Then I took a combat missile battalion, and I had atomic warheads even to Germany. And I became, I stayed in command 18 months, and then I became Inspector General Seventh Army, and from there I came back to the United States. And General Trudeau had reorganized research and development of the Army, and he sent for me, and I joined him as a special assistant and chief of the Foreign Technology Division.
+It was in combat at the time, as it was. We were fighting the war in North Africa, Sicily, and Italy, and then I joined a general. I went to Korea after that. I participated in the Korean War, and I joined MacArthur's staff over there. And I came back, and when I came back to the states, I joined President Eisenhower as one of his military aides and National Security Council at the White House. And there, my career sort of changed. I was in the White House for four years, and from there, I took command of a missile battalion, the Army's missile firing range at White Sands.
+
+[00:09:34] Art Bell:  
+Mm-hmm.
+
+[00:09:34] Philip J. Corso:  
+Then I took a combat missile battalion, and I had atomic warheads even to Germany. And I became, I stayed in command 18 months, and then I became Inspector General Seventh Army, and from there I came back to the United States. And General Trudeau had reorganized research and development of the Army, and he sent for me, and I joined him as a special assistant and chief of the Foreign Technology Division.
 
 [00:10:00] Art Bell:  
 So you had a very, very long military career before you met General Trudeau.

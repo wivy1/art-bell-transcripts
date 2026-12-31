@@ -569,7 +569,13 @@ Thank you. It's it was your question you asked about what's wrong with society, 
 I know.
 
 [01:05:00] Caller 7:  
-Things as simple as applying for a job. This the job I just took a year ago with this company. You know, until the day I started, I never met a person from the company. It was all online, over the phone, and-
+Things as simple as applying for a job. This the job I just took a year ago with this company. You know, until the day I started, I never met a person from the company.
+
+[01:05:13] Art Bell:  
+There you go.
+
+[01:05:13] Caller 7:  
+It was all online, over the phone, and that's how it is.
 
 [01:05:19] Art Bell:  
 That's exactly that is exactly what I'm saying, sir. I really think you know if you're asking what has changed, what's happened to us, that's what's changed. We've become a technological society, but the social side effect of that is people who are disconnected. They're not meeting people anymore.
@@ -1433,7 +1439,7 @@ First thing, thank you for taking my call. Nice to meet you. I think I'm first t
 Yes, sir.
 
 [02:13:03] Caller 29 (Pete):  
-And my name's Pete.
+And my name's Pete, and I'm from San Diego.
 
 [02:13:04] Art Bell:  
 Okay, Pete. Go right ahead.

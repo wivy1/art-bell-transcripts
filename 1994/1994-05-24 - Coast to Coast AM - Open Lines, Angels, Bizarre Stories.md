@@ -817,16 +817,28 @@ I see.
 I said I don't do that. That's illegal, and for all I know, it's a federal offense. But and then she says, "Well, I got some stuff I want to sell, some movies." Okay, so I said, "Fine, I'll buy you movies." I got to go. okay? So I said, you know, put them. In other words, to make a long story short, she ripped me off, okay? Now I found out that she's the one for sure with proof that she ripped me off.
 
 [00:59:03] Art Bell:  
-Well, let me say this to you: Why would you buy anything from anybody who had first?
+Well, let me say this to you: Why would you buy anything from anybody who had first-
 
 [00:59:10] Caller 9:  
-Oh, she said she was.
+Well, she said she was moving.
 
 [00:59:10] Art Bell:  
-Who had? Yeah, but who had first offered you food stamps and proven that she was willing to commit a crime? I mean, I mean, you kind of walked into that one.
+Who had- Yeah, but who had first offered you food stamps and proven that she was willing to commit a crime?
+
+[00:59:17] Caller 9:  
+Well-
+
+[00:59:17] Art Bell:  
+I mean, you kind of walked into that one.
 
 [00:59:20] Caller 9:  
-Well, maybe I did, but see, I just I feel sorry for people, and I've learned my lesson not to help anyone.
+Well, maybe I did, but see, I just I feel sorry for people, and I-
+
+[00:59:23] Art Bell:  
+I know.
+
+[00:59:23] Caller 9:  
+I've learned my lesson not to help anyone.
 
 [00:59:24] Art Bell:  
 You know what? You know what? Let me tell you. Same thing happened to me. I was at a little Seven Eleven in Las Vegas. This lady came to me with this terrible story with a child. Said she needed to get back to California. Oh, please, please, would you help me? Give me some money. I'll send it back to you. I said okay. I think I gave her $35, and I expected she was with her child on the way to California. Next night, went back to the same place. There she was, hustling somebody with the exact same story.
@@ -2623,7 +2635,7 @@ Pardon?
 No, you're not listening to me on KGO.
 
 [02:24:26] Caller 30:  
-I certainly am. In fact, I'm also listening to you on one of those nice little television portable?
+I most certainly am. In fact, I'm also listening to you on one of those nice little television portable?
 
 [02:24:32] Art Bell:  
 Well, that's great, but we're not on KGO.
@@ -2719,7 +2731,13 @@ All right, we already went over this. I still don't quite understand how it is y
 All right, let me give you a real good one.
 
 [02:29:06] Art Bell:  
-I mean, for example, well, no, before you give me a good one, you've given me a lot here. Let me give you one thing to chew on.
+I mean, for example-
+
+[02:29:07] Caller 30:  
+Well, let me give you-
+
+[02:29:07] Art Bell:  
+Well, no, before you give me a good one, you've given me a lot here. Let me give you one thing to chew on.
 
 [02:29:12] Caller 30:  
 Yes, sir.
@@ -2979,7 +2997,7 @@ And you-
 And the seals-
 
 [02:39:13] Art Bell:  
-And then and then you left them there?
+And then you left them there?
 
 [02:39:16] Caller 33 (Dave):  
 Well, they're yeah, they're there, and you can tell which pages were sealed because the tears will fit together like puzzle pieces.

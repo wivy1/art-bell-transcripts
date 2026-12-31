@@ -1649,7 +1649,13 @@ They're going to get 10% off their first order.
 Okay.
 
 [02:00:32] Evelyn Paglini:  
-And they can send it to Paglini, P-A-G, L-I-N-I, P-A-G-L-I-N-I at P.O. Box 57932.
+And they can send it to Paglini, P-A-G, L-I-N-I.
+
+[02:00:38] Art Bell:  
+P-A-G-L-I-N-I.
+
+[02:00:40] Evelyn Paglini:  
+At P.O. Box 57932.
 
 [02:00:46] Art Bell:  
 57932\.
@@ -1667,10 +1673,16 @@ Or they can call, Art, 818.
 Oh, 818.
 
 [02:01:03] Evelyn Paglini:  
-783-2995. And ask for Missy.
+783.
+
+[02:01:05] Art Bell:  
+Right.
+
+[02:01:05] Evelyn Paglini:  
+2995. And ask for Missy.
 
 [02:01:09] Art Bell:  
-Missy.
+Missy. Missy.
 
 [02:01:10] Evelyn Paglini:  
 Yeah, if you can get through her, you can get to me.
@@ -2333,13 +2345,37 @@ Also an honor, Evelyn.
 Thank you, Art. Thank you, Bill.
 
 [02:35:23] Caller 13 (Bill):  
-I have a question about mirrors that are common in. A lot of people have them as medicine cabinets in their bathroom mirrors, and they're the trifold kind. And I talked to a lot of people who have done the same thing, either as kids or they remember even doing it now. And that's where, if you fold the two outer trifold mirrors in, and you look inside, in between the two, you see something continuing on forever, as far as you can see, and I've talked to different people about what they see when they look at that. In some department stores, some older department stores, I've seen folding tri-fold mirrors like this. And kind of had a fascination with it, just because it's a space that seems to continue forever.
+I have a question about mirrors that are common in. A lot of people have them as medicine cabinets in their bathroom mirrors, and they're the trifold kind. And I talked to a lot of people who have done the same thing, either as kids or they remember even doing it now. And that's where, if you fold the two outer trifold-
+
+[02:35:47] Evelyn Paglini:  
+Mm-hmm.
+
+[02:35:48] Caller 13 (Bill):  
+Mirrors in, and you look inside, in between the two, you see something continuing on forever, as far as you can see, and I've talked to different people about what they see when they look at that.
+
+[02:36:05] Art Bell:  
+Hm.
+
+[02:36:06] Caller 13 (Bill):  
+In some department stores, some older department stores, I've seen folding tri-fold mirrors like this. And kind of had a fascination with it, just because it's a space that seems to continue forever.
 
 [02:36:22] Art Bell:  
 Yeah, it is infinity.
 
 [02:36:23] Evelyn Paglini:  
-Again, that's that doorway, that gateway to other dimensions.
+Again,
+
+[02:36:24] Art Bell:  
+Evelyn-
+
+[02:36:24] Evelyn Paglini:  
+That's that doorway,
+
+[02:36:25] Art Bell:  
+Yeah.
+
+[02:36:26] Evelyn Paglini:  
+That gateway to other dimensions.
 
 [02:36:28] Art Bell:  
 Evelyn, somebody really raised a pretty good point earlier, and that was there would be certain places like department stores, beauty salons, places where, as a natural course of events, they have mirrors and mirrors and mirrors and mirrors. And if all of this is true, you would think that these type places would experience paranormal events at a ratio far above others. Otherwise, I mean, do you think that might be true?

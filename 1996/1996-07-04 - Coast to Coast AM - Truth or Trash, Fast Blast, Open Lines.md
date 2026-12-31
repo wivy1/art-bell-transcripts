@@ -4710,7 +4710,7 @@ Yeah, something to think about, isn't it?
 Yeah, it is. Thank you. First-time caller line, you're on the air.
 
 [02:59:11] Caller 165:  
-You know, we all share with frogs.
+Do you know we all share with frogs?
 
 [02:59:13] Art Bell:  
 What?
@@ -4719,7 +4719,7 @@ What?
 We're all going to croak eventually.
 
 [02:59:16] Art Bell:  
-That's true. We will. We will. We're all headed toward croptum. East of the Rockies, you're on the air.
+That's true. We will. We will. We're all headed toward croakdom. East of the Rockies, you're on the air.
 
 [02:59:23] Caller 166:  
 Can you explain to your listeners why approximately 90% of all American college professors are liberal Democrats?

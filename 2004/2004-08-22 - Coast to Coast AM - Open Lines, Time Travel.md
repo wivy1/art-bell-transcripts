@@ -255,10 +255,10 @@ Now, while I'm not going to open a specific line for it, I am always on the look
 Oh, you there?
 
 [00:49:05] Art Bell:  
-Yes. Well, okay.
+Yes. Well, sure.
 
 [00:49:06] Caller 4 (Alex):  
-So, like I said, he walked in. He kind of looked around, and I saw this big grasshopper on the back of his shirt. I'm like, hey, what's that mean? He goes, oh, my name's Hopper. I used to be in the service. I'm like, oh, cool. And I go, hey. So I asked him a question. I usually ask my buddies that have been in the service, the Navy or the Army. I'm like, hey, so, are those UFOs real? And he looked at me. He gave me this look. He walked up to the counter. This is an old gentleman too.
+Okay. So, like I said, he walked in. He kind of looked around, and I saw this big grasshopper on the back of his shirt. I'm like, hey, what's that mean? He goes, oh, my name's Hopper. I used to be in the service. I'm like, oh, cool. And I go, hey. So I asked him a question. I usually ask my buddies that have been in the service, the Navy or the Army. I'm like, hey, so, are those UFOs real? And he looked at me. He gave me this look. He walked up to the counter. This is an old gentleman too.
 
 [00:49:29] Art Bell:  
 Huh.
@@ -348,7 +348,7 @@ No, no. We did R and D, research and development stuff. They would come in there
 A disc, a disc with a dome on it.
 
 [00:55:47] Caller 5 (Bob):  
-It was basically a traditional flying saucer, and this was about 22,300 miles up near our satellites, our satellite orbit. And I said, "This is a joke, right?" He goes, "No, no, this is a real." I said, "What is that? That looks like a flying saucer." And he just won't say anything after that. And I didn't get any information from SRS or.
+It was basically a traditional flying saucer, and this was about 22,300 miles up near our satellites, our satellite orbit. And I said, "This is a joke, right?" He goes, "No, no, this is a real." I said, "What is that? That looks like a flying saucer." And he just won't say anything after that. And I didn't get any information if that's ours or if-
 
 [00:56:04] Art Bell:  
 All right, all right. Are you claiming that photograph is available on the web?
@@ -455,10 +455,10 @@ You're-
 And it held me there. I mean, probably at the time it was like two seconds, but it seemed like I mean, cats' teeth are sharp.
 
 [01:02:10] Art Bell:  
-Oh yeah, and
+Oh yeah.
 
 [01:02:11] Caller 6 (Dennis):  
-I'd never been so scared in my life, and it held me there for about like I said, two seconds, but it seemed like an eternity, and just let go.
+And I'd never been so scared in my life, and it held me there for about like I said, two seconds, but it seemed like an eternity, and just let go.
 
 [01:02:19] Art Bell:  
 Do you think your cat was possessed?
@@ -584,10 +584,22 @@ And so I tried that, and they came. They are here right now. I'm outside looking
 Wait, wait, wait, wait! You're saying there are UFOs over what?
 
 [01:07:52] Caller 7:  
-Yes, they're trying to circle me. Red. They're circling my head. They're trying to get into my head.
+Yes! They're turning green, red.
 
-[01:07:57] Art Bell:  
-All right. Did you say? Hold on. Excuse me. Did you say Palm Beach or West Palm?
+[01:07:53] Art Bell:  
+Well, hold on.
+
+[01:07:54] Caller 7:  
+They're circling my head. There's a triangle right over my head.
+
+[01:07:55] Art Bell:  
+All right. Did you say- Hold on, did you-
+
+[01:07:57] Caller 7:  
+Down right now.
+
+[01:07:58] Art Bell:  
+Excuse me. Did you say Palm Beach or West Palm?
 
 [01:08:01] Caller 7:  
 West Palm Beach.
@@ -1252,10 +1264,10 @@ Yes, sir.
 Okay. Well, anyway, what I was doing was sitting there, kind of sulking over my loses, my losses. But anyway, this man walked up with a suit on, and he was kind of a movie star looking kind of guy with the dark hair slicked back, Vaseline, almost like the late '30s or '40s. And he just he sat down, and I thought he looked pretty rough. And he said, "Go to the Flamingo," and I said, "What do you say?" And he said, "Go to the Flamingo, and play in the table in front of me."
 
 [01:52:27] Art Bell:  
-Really. And
+Really.
 
 [01:52:28] Caller 18 (Chris):  
-And I said, "Well, I don't
+And, and I said, "Well, I don't-"
 
 [01:52:30] Art Bell:  
 In front of him?
@@ -2266,7 +2278,7 @@ That's correct.
 So discussing any information within the area would have me in jail. So far, that let's see the way they put it would, they'd have to send fruit roll-ups to me in the form of sunshine. You know, so
 
 [02:37:50] Art Bell:  
-Not the way they put it?
+Is that the way they put it?
 
 [02:37:52] Caller 25:  
 That's the way they put it. So basically, there's a lot of stuff going on that a lot of people need to understand what's going on. These experiences in time that people are experiencing with the clocks and that.
@@ -2455,10 +2467,10 @@ Ah, thank you.
 And you have the best voice in radio. Anyway, this is a little slightly different. But when I was nine, I was collecting metal buckets of acorns for my father. Nickel a bucket. I'm 50 years old now, okay? And so I thought that a long time, and I was bringing the buckets to dad, and he dumped them in a big wheelbarrow. And I went up to him one time, and I said, "You know, Papa, all time is going on at the same time, but in different planes." And I walked away, and he never bothered to tell me ever that time was linear. But later, maybe by an hour, I and you know I've been kind of communing with nature and all alone, and kind of probably in a meditative state. I walked to my father and I said, "By the time I'm old enough to be a grandmother, Papa, the United States will no longer be the greatest nation in the world." And I walked away. Now, where did those thoughts come into a nine-year-old's head?
 
 [02:50:36] Art Bell:  
-I don't know.
+I don't know. We adults have-
 
 [02:50:37] Caller 29:  
-Oh, we adults have, and without, right?
+Oh, within and without, right?
 
 [02:50:40] Art Bell:  
 Adults, yes, indeed. Adults have wondered about that for years, out of the mouths of babes. But where does it come from? Since the babes are brand new. East of the Rockies, you're on the air. Hi.

@@ -359,7 +359,7 @@ The El Paso Times.
 That's correct. Only one person, and she printed the truth in the El Paso Times, and that was the only newspaper that I know of. So what we have now is limited information going out.
 
 [00:34:59] Art Bell:  
-All right, then let's try that avenue. Let's say, I mean, you're being heard now in the nation's capital. You're being heard all over this great land. If any media out there, with any cojones of any size at all, want to contact you, how would they do
+All right, then let's try that avenue. Let's say, I mean, you're being heard now in the nation's capital. You're being heard all over this great land. If any media out there, with any cojones of any size at all, want to contact you, how would they do it?
 
 [00:35:17] Joyce Riley:  
 They can contact me and get my information from 1-800-231-7631, 1-800-231-7631. That will tell them how to contact me, and I will be more than happy to open up everything I've got. We're not even talking about the deaths of these troops, the seriousness of what we're of the consequences of the previous war.
@@ -1147,7 +1147,13 @@ All bookstores. Wow. All right. The missing question from last hour was if the v
 Well, often enough, viruses don't do that. They make an accommodation with their host and they survive in the host. It's generally in the best interest of a virus not to kill its host because then the virus dies in that host. However, if a virus can spread rapidly enough from host to host, then in a sense it doesn't care whether the host survives or not.
 
 [02:05:10] Art Bell:  
-It propagates, and the point of all life is to make more copies of itself. All right. Here is a. I'm near Las Vegas, not far from Las Vegas, so this is a touchy question by fax for me, but here it is anyway. Question for Richard: A quarantine may be effective in most towns. What, though, would be the effect of a biological event on a place like Las Vegas, where you'd have potentially thousands, tens of thousands of visitors who have already been exposed, and then promptly carry this biological event to thousands of different places all over the U.S. and the world before being discovered?
+It propagates.
+
+[02:05:11] Richard Preston:  
+It propagates, and the point of all life is to make more copies of itself.
+
+[02:05:18] Art Bell:  
+All right. Here is a. I'm near Las Vegas, not far from Las Vegas, so this is a touchy question by fax for me, but here it is anyway. Question for Richard: A quarantine may be effective in most towns. What, though, would be the effect of a biological event on a place like Las Vegas, where you'd have potentially thousands, tens of thousands of visitors who have already been exposed, and then promptly carry this biological event to thousands of different places all over the U.S. and the world before being discovered?
 
 [02:05:52] Richard Preston:  
 Well, this is a pretty bad scenario here. The problem nowadays is that people travel a lot.
@@ -1558,7 +1564,7 @@ Yeah. They blow in here. Yeah. You know, several years ago, Art. You know, you'v
 Ah,
 
 [02:31:13] Caller 10:  
-Yeah, took long. But I was wondering if you know anything about that.
+Yeah, took long. But I was wondering if, you know, if you knew anything about that.
 
 [02:31:19] Art Bell:  
 Well, we know something about a super secret strain of anthrax, that's for sure.

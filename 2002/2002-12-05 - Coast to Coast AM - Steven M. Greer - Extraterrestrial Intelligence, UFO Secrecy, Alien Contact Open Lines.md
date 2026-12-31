@@ -78,7 +78,13 @@ And he read every one of those books, and we sat at the table, and he asked ques
 So you knew what you were dealing with.
 
 [00:12:20] Caller 1 (Ronald):  
-Yes, I knew who I was dealing with because I figured it out right off the bat. Okay. I walked up to him, and I had my nose about 18 inches from his, and I says, "Mister, what planet are you from?"
+Yes, I knew who I was dealing with because I figured it out right off the bat.
+
+[00:12:27] Art Bell:  
+Okay.
+
+[00:12:27] Caller 1 (Ronald):  
+And I walked up to him, and I had my nose about 18 inches from his, and I says, "Mister, what planet are you from?"
 
 [00:12:37] Art Bell:  
 He answered, the Pleiades.
@@ -636,7 +642,13 @@ Yeah,
 But what?
 
 [00:39:04] Caller 7 (Lorraine):  
-Well, I just I remember looking down, and one of them was holding something in their hand, and it looked like a. That's what scared me. It was this big, long, like metallic, kind of like a cylindrical thing, that I immediately thought they were going to be using on me. Yeah. It scared me terribly, and
+Well, I just I remember looking down, and one of them was holding something in their hand, and it looked like a. That's what scared me. It was this big, long, like metallic, kind of like a cylindrical thing, that I immediately thought they were going to be using on me.
+
+[00:39:22] Art Bell:  
+Yeah.
+
+[00:39:22] Caller 7 (Lorraine):  
+You know, it scared me terribly, and
 
 [00:39:24] Art Bell:  
 Well, you know, see, this is a really common thread that there appears to be something that a lot that has to do with reproduction, with genetics, and we seem to be, with all due respect to my last caller, the guinea pigs. We seem to be the guinea pigs, and you know I think there's a really hard, open question about whether we're facing friends or we're facing something rather sinister that we better not welcome with open arms. It's a damn important question.
@@ -1090,9 +1102,15 @@ Actually, what happened was I was getting ready to play. We were playing outside
 How do you know it was extraterrestrial?
 
 [01:31:52] Caller 8:  
-How do you know? Well, because okay, all right, here it is, and I'll send you a drawing of this thing because it was, and I've studied biology and zoology and everything too. The little thing, about 2 inches long, landed on my hand and looked at me with a porpoise kind of a face, and it looked like a cross between a lizard and an insect, and didn't have any wings, and it had eight legs. Each of its eight legs had a little frog finger, like on the end of its leg, and here's this little thing. At first, I thought it was a dragonfly or a butterfly. I was looking at it out of my peripheral vision. Okay, then I looked at it, and it was sitting on my thumb. This is-I swear to God, this is the truth. Looking at me, and it had a beautiful opalescent color all over its whole body. It was about 15 different colors at the same time. Had a porpoise-like face with a benevolent little eye. Looked at me and smiled. I swear to God, looked at me with one eye and then the other. Because imagine, like a head, like a porpoise. A little.
+How do you know? Well, because okay, all right, here it is, and I'll send you a drawing of this thing because it was, and I've studied biology and zoology and everything too. The little thing, about 2 inches long, landed on my hand and looked at me with a porpoise kind of a face, and it looked like a cross between a lizard and an insect, and didn't have any wings, and it had eight legs. Each of its eight legs had a little frog finger, like on the end of its leg, and here's this little thing. At first, I thought it was a dragonfly or a butterfly. I was looking at it out of my peripheral vision. Okay, then I looked at it, and it was sitting on my thumb. This is-I swear to God, this is the truth. Looking at me, and it had a beautiful opalescent color all over its whole body. It was about 15 different colors at the same time. Had a porpoise-like face with a benevolent little eye. Looked at me and smiled. I swear to God, looked at me with one eye and then the other. Because imagine, like a head, like a porpoise.
 
 [01:32:43] Art Bell:  
+A little ti-
+
+[01:32:43] Caller 8:  
+Kind of.
+
+[01:32:44] Art Bell:  
 This is a little tiny thing, then.
 
 [01:32:46] Caller 8:  
@@ -1650,10 +1668,22 @@ And I've never been sick in my life.
 And you think that's why?
 
 [01:56:46] Caller 13:  
-I don't know. I have never had any major. I have never had anything. And I'm not.
+I don't know. I have never had any major. I have never had anything. And I'm not-
 
 [01:56:52] Art Bell:  
-Oh, you got something. I mean, they didn't take your tonsils. Do you think you were implanted with something?
+Oh, you got something.
+
+[01:56:52] Caller 13:  
+I don't-
+
+[01:56:53] Art Bell:  
+I mean, you-
+
+[01:56:53] Caller 13:  
+Art-
+
+[01:56:53] Art Bell:  
+They didn't take your tonsils. Do you think you were implanted with something?
 
 [01:56:56] Caller 13:  
 Art, I don't exercise.
@@ -1893,7 +1923,7 @@ Hi, my name is Pam, and I had had contact with five of the Greys. I had a partne
 Well, really, really.
 
 [02:09:52] Caller 16 (Pam):  
-One night, I was sleeping, and I woke up, and I couldn't open my eyes. I knew they were there. I was, I could see them telepathically. I communicated to.
+One night, I was sleeping, and I woke up, and I couldn't open my eyes. I knew they were there. I was, I could see them telepathically. I communicated with them.
 
 [02:10:02] Art Bell:  
 How do you know that you were not? I mean, you were in bed. You did have your eyes closed. How do you know you didn't dream this?
@@ -2193,13 +2223,13 @@ When I took the picture,
 Yes,
 
 [02:22:31] Caller 18:  
-All my Polaroid took the picture of was the air conditioner came out. The.
+All my Polaroid took the picture of was the air conditioner came out. The ship-
 
 [02:22:37] Art Bell:  
 You mean the air conditioner on the ship, or you mean your air conditioner?
 
-[02:22:40] Caller 18:  
-My window air conditioner.
+[02:22:39] Caller 18:  
+Yeah, there's the- my window air conditioner.
 
 [02:22:42] Art Bell:  
 Your window air conditioner.

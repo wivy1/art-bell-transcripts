@@ -1315,14 +1315,17 @@ How is this man handling this? I mean, you know, it would be bad enough to think
 [01:20:20] Barbara McBeath:  
 No, we have not played these for him yet.
 
+[01:20:21] Brendan Cook:  
+For him yet.
+
 [01:20:22] Art Bell:  
 Oh, you have not?
 
 [01:20:23] Brendan Cook:  
 No, we'll do that tomorrow night.
 
-[01:20:24] Barbara McBeath:  
-We'll do it tomorrow night when we do our follow-up.
+[01:20:23] Barbara McBeath:  
+No, we will do it tomorrow night when we do our follow-up.
 
 [01:20:27] Art Bell:  
 Has it occurred to you he might be listening?
@@ -2749,11 +2752,17 @@ We have recorded EVP on video and the audio.
 [02:29:01] Art Bell:  
 Well, I think he's actually asking: Have you ever recorded anything visually, as in what Brendan says he saw during this one EVP?
 
-[02:29:08] Brendan Cook:  
-Yes. Yes, we have.
+[02:29:08] Barbara McBeath:  
+Yes.
+
+[02:29:09] Brendan Cook:  
+Yes, we have.
 
 [02:29:09] Art Bell:  
 And have you put those on your website?
+
+[02:29:11] Barbara McBeath:  
+Yeah.
 
 [02:29:11] Brendan Cook:  
 Yeah, we have. I think about 23 examples of video that we've recorded on the website.
@@ -2771,10 +2780,16 @@ Okay.
 The second thing was on number 14 on your recordings.
 
 [02:29:27] Brendan Cook:  
-Yeah.
+Yes.
 
 [02:29:27] Caller 10:  
-I don't know if I could hear it real clear, but that was the one that you couldn't really make out. The child. I thought it. I thought it somewhat sounded like the child saying, "I don't know."
+I don't know if I could hear it real clear, but that was the one that you couldn't really make out.
+
+[02:29:32] Barbara McBeath:  
+The child's voice?
+
+[02:29:33] Caller 10:  
+I thought it- I thought it somewhat sounded like the child saying, "I don't know."
 
 [02:29:38] Art Bell:  
 Really, really, okay. Let's see.
@@ -3119,7 +3134,7 @@ And I don't know, maybe it's time. Give me your address quickly one more time.
 The email address?
 
 [02:44:08] Barbara McBeath:  
-P.O. box?
+The P.O. box?
 
 [02:44:09] Art Bell:  
 The email address.

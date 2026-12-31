@@ -995,10 +995,22 @@ That's still some kind of gigantic burden. And if I were in your position, thank
 Well, I think people know me well enough that I've had people say to me on the phone, "I'm calling you because I know that above all you'll tell me the truth." And that's probably the greatest compliment and the greatest sorrow that I do have because I will tell the truth. And Montel always warms up his audience by saying, "Please, in the name of God, literally, don't ask her if you don't want to know, because she'll tell you. So if you don't want to know, just shut up."
 
 [01:20:42] Art Bell:  
-So as it applies to our world situation right now, I guess it's better. My point of view is it's better to know than to not know. And if it's that close, I really would rather. Yeah,
+So as it applies to our world situation right now, I guess it's better. My point of view is it's better to know than to not know. And if it's that close, I really would rather-
 
 [01:20:54] Sylvia Browne:  
-And then we can hold our families close together. I think out of all of this comes a spiritual awareness, the patriotism, the love of families which we've lost. I remember when I was a child, we all grew up on the same block. We all loved each other. Somebody died, they brought food over. We don't see that anymore.
+Yeah.
+
+[01:20:54] Art Bell:  
+I would rather know.
+
+[01:20:55] Sylvia Browne:  
+And then we can hold our families close together.
+
+[01:20:58] Art Bell:  
+Yes.
+
+[01:20:58] Sylvia Browne:  
+I think out of all of this comes a spiritual awareness, the patriotism, the love of families which we've lost. I remember when I was a child, we all grew up on the same block. We all loved each other. Somebody died, they brought food over. We don't see that anymore.
 
 [01:21:14] Art Bell:  
 Will there be anything, Sylvia, that we'll see immediately prior to the end? I mean, will there be like the snake rattle? Will there be warnings above and beyond even what we see right now with
@@ -1562,7 +1574,7 @@ I think that when I was 18, I was very concerned about the fact because you see,
 You mentioned a while ago ego. The remote viewers really struggle with that word and with their own ego to separate their own ego and their fantasy from what they perceive. That's the hardest they say to do of all is to excise your own ego from what you see. Would you agree with that?
 
 [02:02:07] Sylvia Browne:  
-I say yes. I think that's true in a different way. I don't think it's so much their own ego. I think they're dealing with that awful word imagination. I think that their egos are intact. They just don't want to get imaginary about it and get too fantasy filled. See, I've never been worried about my ego so much. I know who Sylvia is, and I also know who God is. So I, like I said, Sylvia, a good Lord has her own foibles and her own issues. But when it comes to what I'm doing, I truly, truly believe that that is a funnel from God, and it has nothing to do with my ego. Like I told you earlier, sometimes I rail against the fact, like you said to me earlier, why me? But then I guess maybe Pavarotti could say that, or Picasso could say that. We never think of those people as having anything wrong. But you say I can do this with my mind, which I think is part of the limbic brain, and everybody gets all weirded out. But we don't do that with a great pianist, we don't do that with a great artist. We just say it comes from God. But you start working in the field that I'm working in, and oh my God!
+I say yes. I think that's true in a different way. I don't think it's so much their own ego. I think they're dealing with that awful word imagination. I think that their egos are intact. They just don't want to get imaginary about it and get too fantasy filled. See, I've never been worried about my ego so much. I know who Sylvia is, and I also know who God is. So I, like I said, Sylvia, a good Lord has her own foibles and her own issues. But when it comes to what I'm doing, I truly, truly believe that that is a funnel from God, and it has nothing to do with my ego. Like I told you earlier, sometimes I rail against the fact, like you said to me earlier, why me? But then I guess maybe Pavarotti could say that, or Picasso could say that. We never think of those people as having anything wrong. But you say I can do this with my mind, which I think is part of the limbic brain, and everybody gets all weirded out. But we don't do that with a great pianist, we don't do that with a great artist. We just say it comes from God. But you start working in the field that I'm working in, they say, "Oh my God!"
 
 [02:03:16] Art Bell:  
 Sylvia, as we can't even our best scientists can't imagine what there was before the Big Bang. In other words, before there was time. With what you said tonight, can we imagine what there will be when there is no more time? When time ends, can we? Is it just as difficult to imagine the end of time as it is the moment before?
@@ -1571,10 +1583,22 @@ Sylvia, as we can't even our best scientists can't imagine what there was before
 Well, I think the world will still be in place. I think our time here will be over, but as far as we not being annihilated, we'll go on and go back home, and then maybe we'll start another learning schematic for God, because I don't think that ever changes. I the thought of being on a cloud with a harp would just be the most miserable thing I could ever think of.
 
 [02:04:11] Art Bell:  
-Yeah, I've never liked that either, floating around on a cloud playing a harp all day break. I just soon really that everything ended instead of having to play a harp that would just be
+Yeah, I've never liked that either.
+
+[02:04:13] Sylvia Browne:  
+No. I mean, how depressing is that?
+
+[02:04:13] Art Bell:  
+Floating around on a cloud playing a harp all day. Give me a break.
+
+[02:04:16] Sylvia Browne:  
+No.
+
+[02:04:16] Art Bell:  
+I just soon, really, that everything ended instead of having to play a harp. That would just be-
 
 [02:04:21] Sylvia Browne:  
-Right. That's nothing to me, but when you talk to people, they say I'm in orientation. I've been to lecture halls. I've been know, and here's another thing to address.
+Exactly right. That- there's nothing to me, but when you talk to people, they say I'm in orientation. I've been to lecture halls. I've been to- you know, and here's another thing to address.
 
 [02:04:32] Art Bell:  
 I want radios, Sylvia. Listen, hold on. We're at the top of the hour. We'll go to the phones when we get back. Try and close your eyes and go ahead and try and imagine it, if you can. The end of time. The end.
@@ -2024,13 +2048,13 @@ I'm sorry, sir. I'm sorry, Art. I just wanted to let you know I do really like y
 Thank you.
 
 [02:21:31] Caller 5 (Fraser):  
-I've been listening for about three years. Okay. I just wanted to say I really do agree with everything that you've been saying about God and everything. I've always really had an inclination to believe these things that you've said. You know about God being everywhere, omnipresent, omniscient, whatnot, and I had a question. Just about there is something in Genesis. I don't know if you've heard of the Nephilim in Genesis. There's for a few years. I had a newsletter. I got a newsletter from a man named Charles Missler who is
+I've been listening for about three years. Okay. I just wanted to say I really do agree with everything that you've been saying about God and everything. I've always really had an inclination to believe these things that you've said. You know about God being everywhere, omnipresent, omniscient, whatnot, and I had a question. Just about there is something in Genesis. I don't know if you've heard of the Nephilim in Genesis. There's- for a few years I had a news- I got a newsletter from a man named Charles Missler who is-
 
 [02:22:05] Art Bell:  
 Fallen angels. Sir, what is the question?
 
 [02:22:08] Caller 5 (Fraser):  
-I just want to know maybe you know how he what you know you might think about that.
+I just wanted to know maybe, you know, how he- what, you know, you might think about that.
 
 [02:22:13] Art Bell:  
 About fallen angels?

@@ -212,7 +212,7 @@ Appear to be.
 Yeah, and you know we were in denial about so many of these problems back then. But now, you know, they dominate the headlines. You know, global warming and you know nuclear proliferation and stuff like that. People are beginning to get aware of some of these things, and so I think that's going to be good. And you know, democracy is spreading because of the internet. Look at Arab Spring and look at the spread of democracy because of the internet. And democracies do not war with other democracies. You know, think of every war that you've learned since you were in grade school, and they've always been between kings, queens, emperors, and dictators, but never between two democracies. And so, as the internet spreads, democracies don't war with other democracies, and so I think we will have wars in the future, but they're going to be less wars, less ferocious, and less common as the spread of democracy takes hold. The big loser in all this, I think, are dictatorships. Dictatorships thrive on the ignorance of their own people, and I think you know to be a dictator is to be an endangered species.
 
 [00:43:08] Art Bell:  
-I would have to agree. I mean, recent history certainly proves that, right? So
+I would have to agree. I mean, recent history certainly proves that, right? So, yes.
 
 [00:43:13] Michio Kaku:  
 Yeah, that's what the glimmer of hope. I'm not quite as pessimistic as I was before. I see the spread of democracy. People are becoming more aware of these problems, and democracies debate these problems and they confront them and they don't war with each other.
@@ -275,7 +275,13 @@ Yeah. Well, at Chernobyl, many people were sent in just for a few minutes, just 
 Robots have been a giant failure worldwide anyway. I mean, when I was a kid, we all thought, "Oh man, robots will be doing the dishes and cleaning the rugs and everything else." By the time we're grown up,
 
 [00:53:50] Michio Kaku:  
-Yeah, no, robots have the intelligence of an insect, like a cockroach, a retarded lobotomized cockroach. They're very slow. The robots we have at MIT. Okay, and you know you put them inside Chernobyl and all they do is get lost.
+Yeah, no, robots have the intelligence of an insect, like a cockroach,
+
+[00:53:54] Art Bell:  
+Hmm.
+
+[00:53:54] Michio Kaku:  
+A retarded lobotomized cockroach. They're very slow. The robots we have at MIT. Okay, and you know you put them inside Chernobyl and all they do is get lost.
 
 [00:54:07] Art Bell:  
 Can I stop you for one second and ask why? Why have we made not made more strides in robotics?
@@ -638,7 +644,13 @@ How big?
 Well, it's going to be miles long. We have a linear collider outside San Francisco at Stanford. It's 2 miles long, and this is going to be many multiples of that. So it's going to be miles and miles long, a linear collider that slams electrons into anti-electrons, and we hope to find, you know, particles beyond the Higgs. That is,
 
 [01:22:57] Art Bell:  
-So for people who are not collider familiar, most of us, what's the deal? The bigger the collider, miles and miles and miles and miles long, the faster the acceleration, the bigger the collision. What's the deal?
+Okay, so for people who are not collider familiar,
+
+[01:23:02] Michio Kaku:  
+Mm-hmm.
+
+[01:23:02] Art Bell:  
+That'd be most of us, what's the deal? The bigger the collider, miles and miles and miles and miles long, the faster the acceleration, the bigger the collision. What's the deal?
 
 [01:23:14] Michio Kaku:  
 Yeah, exactly right. You got it. The bigger they are, the faster they go, the more energy you get in the collision, and then you're going backwards in time. It's a time machine because you're recreating matter that didn't exist since 13.7 billion years, since the beginning of the universe. That was the Big Bang. So we're recreating on a tiny, tiny microscopic scale matter that didn't exist for 13.7 billion years since the beginning of the universe. So what we want to do is to figure out, you know, why the universe banged. What set off the universe? What was the match that set off the Big Bang?
@@ -650,7 +662,13 @@ That's really meeting up with God, isn't it?
 Ah, well, that's why they call it the God particle. We are talking about the ultimate questions: Why are we here? Why does the universe exist the way it does? That's what the Higgs boson does. The Higgs boson, we think, is part of the fuse, the match, the match that lit the Big Bang, and that's why we call it the God particle. I tell you, man, this is deep stuff.
 
 [01:24:20] Art Bell:  
-It is, and but when you talk about the match, that really makes it sound like, well, you know, when we've got the match and we've got it just right and we strike it, look out, baby, it's creation time, and you know, with that comes at least the probability of something really big.
+It is, but when you talk about the match,
+
+[01:24:24] Michio Kaku:  
+Mm-hmm.
+
+[01:24:25] Art Bell:  
+That really makes it sound like, well, you know, when we've got the match and we've got it just right and we strike it, look out, baby, it's creation time, and you know, with that comes at least the probability of something really big.
 
 [01:24:41] Michio Kaku:  
 Yeah, but you have to realize that when the universe was set off, it was a pretty big lump of matter that that detonated to create the universe. We're talking about itty bitty little teeny weeny large hadron collider compared to the universe.
@@ -989,7 +1007,13 @@ Yes,
 And also, yeah,
 
 [01:53:24] Art Bell:  
-I'm. I was going to say, I'm sorry. I, you know, we're worried now about the NSA reading our emails, listening to our phone calls, blah blah blah. If there was the ability for anybody to monitor our dreams, you know, some facility up in Utah is going to be categorizing dreams and storing them and sending out guys in black to meet with us when it's not to their expectations.
+I'm. I was going to say, I'm sorry. I, you know, we're worried now about the NSA
+
+[01:53:30] Michio Kaku:  
+Mm-hmm.
+
+[01:53:30] Art Bell:  
+Reading our emails, listening to our phone calls, blah blah blah. If there was the ability for anybody to monitor our dreams, you know, some facility up in Utah is going to be categorizing dreams and storing them and sending out guys in black to meet with us when it's not to their expectations.
 
 [01:53:52] Michio Kaku:  
 Well, first of all, privacy is going to have to be one main concern, and I write about this in my book, you know, Future of the Mind. First of all, telepathy, as we know it, requires measuring electrical signals of the brain. But these electrical signals damp very rapidly as you go away from the brain, much faster than ordinary radio. So it means that you're going to have to get up and close to the person in order to make any kinds of measurements. So privacy is a concern, but there are ways to shield the mind, and you know somebody would have to get very close to the brain in order to be able to analyze thoughts. That means you have to have the person's permission, and so I think that privacy will be a problem. However, there are safeguards. You can get you can shield the brain, and also you know make sure that people don't get close to you, or they can put listening devices near your brain, and
@@ -1037,10 +1061,16 @@ North Korea.
 You know, one day someone's going to have a suitcase bomb, and you know, put it in someone's sewer system, and then blackmail you. Right,
 
 [01:58:50] Art Bell:  
-Professor? Were those real?
+Professor? Were those real? Suitcase-
 
 [01:58:53] Michio Kaku:  
-Suitcase bombs are actually real. In that sense, you can get a credible nuclear device that's quite small and compact that will do a considerable amount of damage, and that's what we have to worry about. You know, people worry about missiles, but a suitcase bomb is in some sense worse.
+Suitcase bombs are actually real.
+
+[01:58:55] Art Bell:  
+They are real.
+
+[01:58:55] Michio Kaku:  
+In that sense, you can get a credible nuclear device that's quite small and compact that will do a considerable amount of damage, and that's what we have to worry about. You know, people worry about missiles, but a suitcase bomb is in some sense worse.
 
 [01:59:08] Art Bell:  
 There was always sort of a debate about whether that was science fiction or it was real, and you're saying it's real?
@@ -1568,7 +1598,13 @@ For getting injured, one of the guys, for instance, on the IceCube drill rigs, w
 That must have been some adventure. That's all I can say.
 
 [02:46:14] Caller 6:  
-It was, but he slammed it, his lung collapsed, and then he it was almost a week before he could get medical attention, and even though they had a doctor there, it was a harrowing experience. So safety was a big problem. And then I'll say one other thing is that it's very isolating being-even though it's a-it's an active station. When you're there, you really know that you're very, very remote from civilization. But they do have a ham station there, NPX.
+It was, but he slammed it, his lung collapsed, and then he-
+
+[02:46:19] Art Bell:  
+Oh, brother.
+
+[02:46:19] Caller 6:  
+It was almost a week before he could get medical attention, and even though they had a doctor there, it was a harrowing experience. So safety was a big problem. And then I'll say one other thing is that it's very isolating being-even though it's a-it's an active station. When you're there, you really know that you're very, very remote from civilization. But they do have a ham station there, NPX.
 
 [02:46:45] Art Bell:  
 Oh, they do? I know.
@@ -2075,13 +2111,7 @@ You almost met me.
 You were sitting 8 feet from me, but I was having such a good night. I went on a real run, and I ran out of it with my money. That half an hour later, I was like, "Oh, I was going to talk to him."
 
 [03:17:49] Art Bell:  
-So you were on a bender in Vegas, and I see.
-
-[03:17:54] Caller 17:  
-Well,
-
-[03:17:55] Art Bell:  
-I've always enjoyed meeting people. I don't get out that much, but I've always enjoyed meeting people and meeting listeners. It's quite an experience, let me tell you. And hello there, you're on the air on Dark Matter with Art Bell.
+So you were on a bender in Vegas, and I see. Hmm. Well, I've always enjoyed meeting people. I don't get out that much, but I've always enjoyed meeting people and meeting listeners. It's quite an experience, let me tell you. And hello there, you're on the air on Dark Matter with Art Bell.
 
 [03:18:11] Caller 18:  
 Art, it's such a pleasure to speak to you. I've been a fan since the early '90s.
@@ -2182,14 +2212,14 @@ Well, I hope I adequately explained it to you in the beginning.
 [03:22:32] Caller 19:  
 Well, I honestly have to tell you, I missed the first 12 minutes, so I think I probably missed the explanation. But I'm going to tell you, I'm so happy to have you back on the air. I don't care.
 
-[03:22:45] Art Bell:  
-Thank you.
+[03:22:44] Art Bell:  
+Well, thank you.
 
 [03:22:46] Caller 19:  
-I felt like a prophet. I left at the altar.
+I felt like a bride left at the altar.
 
-[03:22:50] Art Bell:  
-If you listen as we end up the show, coming up shortly, I mean you're right on the tail end of it here. It will repeat in its entirety.
+[03:22:46] Art Bell:  
+And I'm going to tell you- If you'll listen as we end up the show, coming up shortly, I mean you're right on the tail end of it here. It will repeat in its entirety.
 
 [03:23:00] Caller 19:  
 Oh, I'm so grateful. I'm just so happy to have you back, and don't you ever do that to me again.

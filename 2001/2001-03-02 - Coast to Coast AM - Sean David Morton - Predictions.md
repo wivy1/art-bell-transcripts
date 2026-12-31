@@ -1376,10 +1376,16 @@ Yeah, I guess you can't test HAARP underground like nukes.
 No, it grabs onto the jet stream and slams it down the.
 
 [02:16:29] Art Bell:  
-Maybe the only answer is they're testing.
+Maybe the only answer, sir, is they're testing.
 
 [02:16:31] Caller 1:  
-That could be. Hey, Sean, I've got one quick question about the last two popes after John Paul.
+That could be. Hey, Sean, I've got one quick question-
+
+[02:16:34] Sean David Morton:  
+Yeah, sure.
+
+[02:16:34] Caller 1:  
+About the last two popes after John Paul.
 
 [02:16:36] Sean David Morton:  
 Okay.
@@ -1637,10 +1643,16 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Ah, indeed so. Sean David Morton is here, and we're doing predictions. Boy, are we doing predictions! All of them duly recorded on various audio tapes all around the country, and of course our master tape here at the network. So we'll see. His, as he put it, butt is out there big time as of tonight. Back into the breach we jump with Sean David Morton. Sean, you're back on again.
 
 [02:29:39] Sean David Morton:  
-Just wanted to complete my thought about the food supply once again, and this relates directly to probably I think one of the most dastardly things that these companies are up to, which is this Terminator technology in seed reproduction, and it's really the only market that these big corporations don't control. They primarily control. They obviously control most of the power supply and the power grid. They control the oil supply, and the one last thing they really are trying to get their hands on is to drive out most of the family farms. The seeds.
+Just wanted to complete my thought about the food supply once again, and this relates directly to probably I think one of the most dastardly things that these companies are up to, which is this Terminator technology in seed reproduction, and it's really the only market that these big corporations don't control. They primarily control. They obviously control most of the power supply and the power grid. They control the oil supply, and the one last thing they really are trying to get their hands on is to drive out most of the family farms, you know, bankrupt-
 
 [02:30:12] Art Bell:  
-If you destroy the seeds, that's it. The corporations control it all, and then-
+The seeds. If you destroy the seeds, that's it.
+
+[02:30:15] Sean David Morton:  
+Exactly.
+
+[02:30:15] Art Bell:  
+The corporations control it all, and then-
 
 [02:30:17] Sean David Morton:  
 And then you control everything.
@@ -1673,13 +1685,19 @@ You know, we just, since we did our interview with him, I think like 3 years ago
 Oh yes.
 
 [02:33:52] Sean David Morton:  
-We haven't heard anything from him. I've been trying to get him to come back on your show again, to see if there's been any developments on it. But-
+We haven't heard anything from him. I've been trying to get him to come back on your show again, to see if there's been any developments on it. But, you know-
 
 [02:34:02] Art Bell:  
-Keep working on it.
+Well, keep working on it.
 
 [02:34:03] Sean David Morton:  
-He was pretty. He's a pretty irascible guy, as I'm sure you've seen. And his whole attitude is,
+He was pretty. He's a pretty irascible guy, as I'm sure you've seen.
+
+[02:34:06] Art Bell:  
+Oh yes.
+
+[02:34:06] Sean David Morton:  
+And his whole attitude is,
 
 [02:34:07] Art Bell:  
 I know.
@@ -1724,7 +1742,7 @@ Okay.
 I wanted to find out, and this is kind of the question that I'd asked you the last time when you were on with Michael, and we didn't really get a chance to get to it. Have you, through your predictions, been able to see any correlation with the pattern of the Hopi prophecies?
 
 [02:34:52] Sean David Morton:  
-Oh wow. Absolutely. And thank you. What a great question, Ross. I appreciate that a lot. You know, Grandfather Banyacya, of course, you know, died a year or so back. But everything that the Hopi you're talking about is very much coming true. Their whole correlation of the dividing that there would be two great. Just in brief, the you know the Hopi prophecies talk about that Maasaw who's the great white brother brought the races to the earth the red race the black race the yellow race and the white race that it would be only the red race that would stay true to the land and true to the teachings of the great white brother that the yellow white and black races would live the path of Koyaanisqatsi that their heads would they would be the ones of the two hearts that their heads would be separated from their bodies in a way that they would live without being in tune with their hearts and what had happened was is that I mean all these prophecies for the Hopi for America have come true when they've talked about the completion of Route 66 the lodge in the sky that's going to be completed in 2005 saying that the beginning of the earth changes would happen when men lived in a lodge in the sky. Two great shakings of the earth, the first one being World War One, and then World War Two. That uranium would be taken out of the Hopi prophecy and turned into atomic weapons. What they called a gourd of ashes that would be thrown against the land of the Yellow Man. And then if we were to do that, then that those gourds of ashes would be rained back down on the United States. And the biggest thing is that we're approaching what the Hopi call the time of the great decision or the great divide, where we have a choice of either stepping back down and living more in tune and more in harmony with the land, and you know being kinder, being gentler, being more loving and more passionate towards one another to live the love intent, which is really, and it was the point I wanted to make as we were closing too, is that's where psychic ability comes from. Art, for all of those, you know, and we've talked about some very scary and some frightening things here. But the biggest point of all this, that for those of you who want to be psychic or sensitive or improve your psychic abilities, it's all about service. It's all about doing things for others. It's all about being kinder, being gentler. It's all about the love intent that's within you that empowers that spirit. It's all about moving within the blood of God and within the blood of the Creator towards a loving service towards well, not only towards yourself but towards others and towards the world that increases your psychic powers and your psychic abilities and allows you to be more in tune with the cosmos and get more in tune with the light encoded reality matrix that we live in.
+Oh wow. Absolutely. And thank you. What a great question, Ross. I appreciate that a lot. You know, Grandfather Banyacya, of course, you know, died a year or so back. But everything that the Hopi you're talking about is very much coming true. Their whole correlation of the dividing that there would be two great. Just in brief, the you know the Hopi prophecies talk about that Maasaw who's the great white brother brought the races to the earth the red race the black race the yellow race and the white race that it would be only the red race that would stay true to the land and true to the teachings of the great white brother that the yellow white and black races would live the path of Koyaanisqatsi that their heads would they would be the ones of the two hearts that their heads would be separated from their bodies in a way that they would live without being in tune with their hearts and what had happened was is that I mean all these prophecies for the Hopi for America have come true when they've talked about the completion of Route 66 the lodge in the sky that's going to be completed in 2005 saying that the beginning of the earth changes would happen when men lived in a lodge in the sky. Two great shakings of the earth, the first one being World War One, and then World War Two. That uranium would be taken out of the Hopi prophecy and turned into atomic weapons. What they called a gourd of ashes that would be thrown against the land of the Yellow Man. And then if we were to do that, then that those gourds of ashes would be rained back down on the United States. And the biggest thing is that we're approaching what the Hopi call the time of the great decision or the great divide, where we have a choice of either stepping back down and living more in tune and more in harmony with the land, and you know being kinder, being gentler, being more loving and more passionate towards one another to live the love intent, which is really, and it was the point I wanted to make as we were closing too, is that's where psychic ability comes from. Art, for all of those, you know, and we've talked about some very scary and some frightening things here. But the biggest point of all this, that for those of you who want to be psychic or sensitive or improve your psychic abilities, it's all about service. It's all about doing things for others. It's all about being kinder, being gentler. It's all about the love intent that's within you that empowers that spirit. It's all about moving within the blood of God and within the blood of the Creator towards a loving service towards well, not only towards yourself but towards others and towards the world that increases your psychic powers and your psychic abilities and allows you to be more in tune with the cosmos and get more in tune with the light encoded reality matrix that we live in. So-
 
 [02:37:33] Art Bell:  
 You know you are just such an A type personality and you project so hard that you just can't stay away from that phone, can you?
@@ -1772,10 +1790,10 @@ Yes.
 All right.
 
 [02:39:00] Sean David Morton:  
-Well, specifically for Illinois, what we've talked about has just been the, you know, the radical changes in weather for this year. My predictions for this year were, as I said, weather patterns that looked like terrorist actions that were just, you know, one day it would be rather balmy, you know, 60 above, and then you know, 40 and 50 below with wind chill factors, which has happened all across the central part of the Midwest. The biggest thing about the Midwest that they have to worry about would be would have to do with the New Madrid fault. You know, one of the mainstays of the Edgar Cayce predictions has a lot to do with the rupturing of the New Madrid fault. The last time it happened, which was the largest earthquake actually in continental U.S. history, was an 8.3 that occurred, I believe, in 1812. If my history serves me directly, with the Mississippi River running backwards, you know, widening the Mississippi River in certain points, which would then shake up the central part of the U.S. That's not coming for a while. The quake that I see, the big quake in Southern California in 2010, there's a series of things that I see happening before that occurs. The biggest one that I talked about in my predictions was seeing a new structure that was built in Los Angeles that looks like an angel. It's a big tower that's got an angel with a what looks like a glowing sword that's built somewhere in downtown L.A. Because as I project forward towards where this quake comes, I see this big building that looks like kind of a it's just a tower with an angel on the top of it. I keep wanting to say Statue of Liberty, but it's got an angel. It becomes more of a symbol for Los Angeles. You know, as far as Illinois, the best thing about where you live in the central part of the U.S. is that you're, you know, you're away from the coastlines, and the basic trend is that you're going to see the world water levels just over the past ten years or so begin to, or in the next ten years, are going to be rising, you know, all across the world, and you know people are going to have to start slowly moving inwards from the coast, and of course there in Chicago where you're at, you're very close to the food supply, so the United States, for all of the earth changes, no matter what catastrophes occur, the United States is still going to be the safest place in the world because we have roads and we grow a lot of food and we can get food and water and power to people, you know, Russia grows just as much food as we do, but they don't have the roads and they don't have the trucks and they don't have the buses to, you know, to get it to their population. All right,
+Well, specifically for Illinois, what we've talked about has just been the, you know, the radical changes in weather for this year. My predictions for this year were, as I said, weather patterns that looked like terrorist actions that were just, you know, one day it would be rather balmy, you know, 60 above, and then you know, 40 and 50 below with wind chill factors, which has happened all across the central part of the Midwest. The biggest thing about the Midwest that they have to worry about would be would have to do with the New Madrid fault. You know, one of the mainstays of the Edgar Cayce predictions has a lot to do with the rupturing of the New Madrid fault. The last time it happened, which was the largest earthquake actually in continental U.S. history, was an 8.3 that occurred, I believe, in 1812. If my history serves me directly, with the Mississippi River running backwards, you know, widening the Mississippi River in certain points, which would then shake up the central part of the U.S. That's not coming for a while. The quake that I see, the big quake in Southern California in 2010, there's a series of things that I see happening before that occurs. The biggest one that I talked about in my predictions was seeing a new structure that was built in Los Angeles that looks like an angel. It's a big tower that's got an angel with a what looks like a glowing sword that's built somewhere in downtown L.A. Because as I project forward towards where this quake comes, I see this big building that looks like kind of a it's just a tower with an angel on the top of it. I keep wanting to say Statue of Liberty, but it's got an angel. It becomes more of a symbol for Los Angeles. You know, as far as Illinois, the best thing about where you live in the central part of the U.S. is that you're, you know, you're away from the coastlines, and the basic trend is that you're going to see the world water levels just over the past ten years or so begin to, or in the next ten years, are going to be rising, you know, all across the world, and you know people are going to have to start slowly moving inwards from the coast, and of course there in Chicago where you're at, you're very close to the food supply, so the United States, for all of the earth changes, no matter what catastrophes occur, the United States is still going to be the safest place in the world because we have roads and we grow a lot of food and we can get food and water and power to people, you know, Russia grows just as much food as we do, but they don't have the roads and they don't have the trucks and they don't have the buses to, you know, to get it to their population.
 
 [02:41:15] Art Bell:  
-Very quickly, Sean. What about the Hawaiian Islands?
+All right, very quickly, Sean. What about the Hawaiian Islands?
 
 [02:41:18] Sean David Morton:  
 The Hawaiian Islands right now, they seem pretty quiescent. They're, you know, I don't see any major volcano activity occurring. You know, I try not to do global predictions unless I do my meditations directly on it. The hurricane season is actually, I think, for this fall is actually fairly quiet, so they don't really have that much to worry about. You know, the biggest thing I would look for is the west coast of the United States this year, and the trigger points, once again, to reiterate, are going to be the eruption of Mount Fuji in Japan, the eruption of Mount Pelée in Martinique in the Lesser Antilles. We've already had the eruption of Mount Popocatépetl, which has been the trigger for the Cocos Plate shifting and the San Andreas reactivating and all of these quakes along Central America.
@@ -1913,10 +1931,10 @@ Yeah, and you know $3 somewhere across the country and you know rolling blackout
 Well, I'm all for going to get what is there. But look, in 40 years, at present rates of consumption, it's all going to be gone anyway.
 
 [02:46:49] Sean David Morton:  
-Well, that's why I'm hoping that the you know the biggest hope is going to be towards some kind of alternate power.
+Well, that's why I'm hoping that the you know the biggest hope is going to be towards some kind of alternate power. And I'm-
 
-[02:46:52] Art Bell:  
-And I'm yes, but I think what she's asking is if we're kind of moving the oil direction, which we are with GW,
+[02:46:53] Art Bell:  
+Yes, but I think what she's asking is if we're kind of moving the oil direction, which we are with GW,
 
 [02:47:00] Sean David Morton:  
 Right.

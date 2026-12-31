@@ -189,10 +189,16 @@ The After Dark place is where I went, and it said click here to subscribe.
 Well, After Dark is the newsletter.
 
 [00:18:30] Caller 2:  
-I found that out. Okay. Relatively new to your show.
+I found that out.
+
+[00:18:32] Art Bell:  
+Okay.
+
+[00:18:32] Caller 2:  
+I'm relatively new to your show.
 
 [00:18:34] Art Bell:  
-All right. Well, that's right. Anyway, that's the giveaway. Click here to subscribe.
+All right. Well, that's all right. Anyway, that's the giveaway. Click here to subscribe.
 
 [00:18:38] Caller 2:  
 All right.
@@ -279,7 +285,13 @@ A little hair and a little skin, and away we go. You've got your dream lover, ma
 You heard Art Bell talk about technical remote viewing and how the military kept it a secret for 17 years. I'm Dane Spotts, CEO of PSI TECH, the company that ushered this classified technology out of military intel. PSI TECH is looking for qualified people to become skilled remote viewers. Call me at 1-800-600-4001, and I'll send you a free video that shows you how. And for the first 500 callers, I'll enclose a special report on the next terrorist attack. Listen, a skilled remote viewer really can foretell future events. Discover medical cures, missing people, new inventions, business trends, lost treasures, even win at the racetrack. Call 1-800-600-4001 for your free video and special report on the next terrorist attack for just the cost of shipping. The number is 800-600-4001, or online at `remoteviewing.com`.
 
 [00:25:22] Art Bell:  
-Would a clone have normal human rights? You know the civil that would they apply to a clone? I'm not exactly sure. And all of this would get run through the courts to be sure. One night, just for fun, I asked my audience to respond that if they had the ability to have a clone, that would be a human being genetically altered to be not bright at all, to not be smart, not have intelligence, but nevertheless be able to, oh, you know, do dishes, clean the house, change the oil in the car, do all of the things that you'd rather not do. Would you have such a being? I won't say human being because I'm not sure. I suspect human being. Anyway, would you have such a being available to you if you could buy a clone to do all the dirty work for you? Would you do it? And most people, when they answered honestly, said yes. Now, do you for one second believe that the few cells that they claim they have produced is where they're going to stop, or do you think it more likely they will go on and clone a human being? Is there really any question at all? I think not. First-time caller line, you are on the air. Good morning. Good morning. Hi, where are you?
+Would a clone have normal human rights? You know the civil that would they apply to a clone? I'm not exactly sure. And all of this would get run through the courts to be sure. One night, just for fun, I asked my audience to respond that if they had the ability to have a clone, that would be a human being genetically altered to be not bright at all, to not be smart, not have intelligence, but nevertheless be able to, oh, you know, do dishes, clean the house, change the oil in the car, do all of the things that you'd rather not do. Would you have such a being? I won't say human being because I'm not sure. I suspect human being. Anyway, would you have such a being available to you if you could buy a clone to do all the dirty work for you? Would you do it? And most people, when they answered honestly, said yes. Now, do you for one second believe that the few cells that they claim they have produced is where they're going to stop, or do you think it more likely they will go on and clone a human being? Is there really any question at all? I think not. First-time caller line, you are on the air. Good morning.
+
+[00:26:33] Caller 4 (June):  
+Good morning.
+
+[00:26:34] Art Bell:  
+Hi, where are you?
 
 [00:26:35] Caller 4 (June):  
 From Montgomery, Minnesota. My name is June, and I have Parkinson's disease.
@@ -498,7 +510,13 @@ East of the Pacific.
 East of the Pacific. Okay.
 
 [00:36:10] Caller 7:  
-I would like to address the two points. Here, number one, background on the company and on the man that created this, that that heads the clinic, and secondly, exactly what he has done. I have done some serious research into this. And number one, the company you mentioned is Advanced Cell Technologies out of Worcester, Mass, Massachusetts. Right. It's a privately held company. It employs 200 people. And it's headed by Dr. Michael West, who would be the gentleman that you want to get on the show.
+I would like to address the two points. Here, number one, background on the company and on the man that created this, that that heads the clinic, and secondly, exactly what he has done. I have done some serious research into this. And number one, the company you mentioned is Advanced Cell Technologies out of Worcester, Mass, Massachusetts.
+
+[00:36:29] Art Bell:  
+Right.
+
+[00:36:29] Caller 7:  
+It's a privately held company. It employs 200 people. And it's headed by Dr. Michael West, who would be the gentleman that you want to get on the show.
 
 [00:36:39] Art Bell:  
 I'd love to have Dr. West. I doubt that under the current conditions I'll be able to get him, but we'll get somebody good.
@@ -507,7 +525,13 @@ I'd love to have Dr. West. I doubt that under the current conditions I'll be abl
 Right. Or a bioethicist, by the way, is the type of person you would want on your ethics-
 
 [00:36:50] Art Bell:  
-Yeah, I don't really want a scientist. I don't. I don't really want a scientist because I think I, at least to some degree, understand what they have done. Right. I want to understand whether we should do it.
+Yeah, I don't really want a scientist. I don't. I don't really want a scientist because I think I, at least to some degree, understand what they have done.
+
+[00:36:57] Caller 7:  
+Right.
+
+[00:36:57] Art Bell:  
+I want to understand whether we should do it.
 
 [00:36:59] Caller 7:  
 And exactly what they've done there is they've created a first human embryo clone.
@@ -935,7 +959,13 @@ And the owner of the property said, "You mean the gentleman sitting in my living
 Oh, really? Really?
 
 [01:07:34] Glenn Kimball:  
-Yeah, that's quite a story. So it's kind of the gives new meaning to the word whoops, you know. Huh. But in either case, what they did is they drove some equipment across the ground and they got some hits. They found out that this place was a cavernous monster, filled with the limestone caverns.
+Yeah, that's quite a story. So it's kind of the gives new meaning to the word whoops, you know.
+
+[01:07:40] Art Bell:  
+Uh-huh.
+
+[01:07:41] Glenn Kimball:  
+But in either case, what they did is they drug some equipment across the ground and they got some hits. They found out that this place was a cavernous monster, filled with the limestone caverns.
 
 [01:07:51] Art Bell:  
 Were there actually any openings to explore, or was this just all above ground?
@@ -1735,8 +1765,11 @@ All right, then what kind of writings would you expect to find, or do you imagin
 [01:45:14] Glenn Kimball:  
 These people would not have come here in crisis without bringing with them their traditions.
 
-[01:45:20] Glenn Kimball:  
-Mm-hmm. They would have brought these people were not scribal. We notice, for example, from one of the major finds that we have, the very first picture on the second page.
+[01:45:20] Art Bell:  
+Mm-hmm.
+
+[01:45:21] Glenn Kimball:  
+They would have brought- These people were not scribal. We notice, for example, from one of the major finds that we have, the very first picture on the second page.
 
 [01:45:34] Art Bell:  
 Okay, let me take a look. Very first picture, yes.
@@ -2447,7 +2480,13 @@ Pilot hole on camera. That'll take us one day. The equipment that we have on sit
 Less than a wow.
 
 [02:06:03] Glenn Kimball:  
-The equipment we have to dig the actual site is state of the art, and will only take us one day to punch the hole. That's why I'm saying if I call you on the phone, Art, and I say, Art, do you remember the story I told you? Huh. Would you like to take a ride?
+The equipment we have to dig the actual site is state of the art, and will only take us one day to punch the hole. That's why I'm saying if I call you on the phone, Art, and I say, Art, do you remember the story I told you?
+
+[02:06:22] Art Bell:  
+Uh-huh.
+
+[02:06:22] Glenn Kimball:  
+Would you like to take a ride?
 
 [02:06:25] Art Bell:  
 Yes, I'd like to take this ride.
@@ -2711,16 +2750,16 @@ Can I pass on this particular one? I- and I appreciate where you're coming from,
 Well, I'm biased to this, you know.
 
 [02:15:31] Glenn Kimball:  
-I and I appreciate that.
+And I appreciate that.
 
-[02:15:33] Caller 9 (Dustin):  
-I don't go to church. I'm not active. You know, I
+[02:15:32] Caller 9 (Dustin):  
+I mean, I don't go to church. I'm not active. You know, I-
 
 [02:15:35] Glenn Kimball:  
-I appreciate that saying that.
+I appreciate that.
 
-[02:15:38] Caller 9 (Dustin):  
-It's just it's a it's pretty cool that he has found these things. You know that you know other people in the past have found certain similar things, and it just shows that, you know, like with the quick quickening thing, and all that.
+[02:15:36] Caller 9 (Dustin):  
+I'm just saying that it's just it's a it's pretty cool that he has found these things. You know that you know other people in the past have found certain similar things, and it just shows that, you know, like with the quick quickening thing, and all that.
 
 [02:15:52] Glenn Kimball:  
 That one thing I don't want to do is is we mix too many spoons in the bowl, and we're going to change the flavor here. And one of the things that we don't want to do is is to orient this towards a religious discussion or towards some sort of pointing fingers or even extolling virtues. Let's keep it to the cave discovery. And pardon me, Art, if I say that it's just for my. Let's keep our eye on the ball.
