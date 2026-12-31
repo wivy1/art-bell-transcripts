@@ -1307,10 +1307,10 @@ They're vegetarian mostly, and they do lead lead a very clean life. They have a 
 We'll get you to a healthy seventy five, but not a lot past that. I think they're living. I think they're living. You know, seventy five, eighty on average.
 
 [01:41:54] Art Bell:  
-Something like that. What about that group versus the steak eaters and the people who enjoy? I mean, there is a price to be paid, and I'm not sure that being a vegan and really on some sort of strict regimen is really worth it. There is quality of life too. There's
+Something like that. What about that group versus the steak eaters and the people who enjoy? I mean, there is a price to be paid, and I'm not sure that being a vegan and really on some sort of strict regimen is really worth it. There is quality of life too, you know?
 
 [01:42:08] Ronald Klatz:  
-Quality of life, and you have to decide on that.
+There's quality of life, and you have to decide on that.
 
 [01:42:11] Art Bell:  
 Good steak, good woman, good whatever.
@@ -1507,10 +1507,16 @@ Are being used experimentally in cystic fibrosis, experimentally in Alzheimer's 
 So then, where might this lead?
 
 [01:54:50] Ronald Klatz:  
-It could lead to major breakthroughs that would lead to vast expanses in life expectancy. And the really good news is, the government just last week announced the NIH announced it is going to free up $2 billion to allow stem cell research to go forward. You know, there was this moratorium on stem cell research because of religious issues,
+It could lead to major breakthroughs that would lead to vast expanses in life expectancy. And the really good news is, the government just last week announced the NIH announced it is going to free up $2 billion to allow stem cell research to go forward. You know, there was this moratorium on stem cell research because of-
+
+[01:55:10] Art Bell:  
+Indeed.
+
+[01:55:10] Ronald Klatz:  
+The religious issues.
 
 [01:55:12] Art Bell:  
-Abortion. Yes,
+Abortion, yes. Uh-huh. Of course.
 
 [01:55:14] Ronald Klatz:  
 Okay. You don't need to do abortion to get stem cells.
@@ -2628,9 +2634,13 @@ Yes.
 Okay. And some people, you know, used to be, you know, the Hayflick constant used to, you know, stop a lot of researchers from exploring anti-aging because they thought that there was an absolute limit. We now know that there is not. That's been debunked. But let's say that there is some other limit that we come up against. Well, there's other ways of achieving, you know, practical immortality. There is technology afoot right now for being able to collect your thoughts, your feelings, your data, your knowledge of your life, and maybe create an artificial computer-based intelligence of your life experience, which would become its own personality and its own mirror image of you.
 
 [02:47:01] Art Bell:  
-Basically, ghost in the machine, so to speak.
+Basically, you're-
 
-You're saying you would be downloaded into a computer
+[02:47:02] Ronald Klatz:  
+Ghost in the machine, so to speak.
+
+[02:47:03] Art Bell:  
+You're saying you would be downloaded into a computer.
 
 [02:47:08] Ronald Klatz:  
 Or into a biological computer. That's a possibility too. We may, you know, not just cloning, but we may be able to form some kind of artificial artificial life form.

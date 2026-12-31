@@ -700,7 +700,13 @@ If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area cod
 Good morning, everybody. Robert Ghost Wolf is here. He has made an archaeological find in the Rocky Mountains, our Rocky Mountains, that is going to shake a lot of people right to their foundations. We've got the photographs. We've got the proof. We'll tell you more about it. Catch you up in a moment. Here's one that just came in: "Dear Art, Sitchin, Turnage, Hoagland, Ghost Wolf. The pictures, the information, are absolutely awesome. I'm almost hyperventilating with this proof of our origin. It's been here all the time. It must be getting very close to the end and the new beginning, according to the star maps. Could you ask Robert if the polar shift is coming within the next 10 years?" What we, what Robert has found, is nothing short of astonishing. It is a gigantic archaeological find. We have proof. He has found at the 14,000-foot level in a remote portion of the Rocky Mountains a Sphinx. The Sphinx. As far as I can see, from what I can judge, in every sense, the Sphinx. I've been to the Sphinx in Egypt. When you see that, and when you see this, if you don't sit down because you have to sit down, then you just aren't thinking. I'm telling you, what this man has found is incredible. And we're going to kind of recap the story for you. Move on. Get comments from Richard C. Hoagland, of course, who was also blown away earlier today when I was able to show these photographs to Richard before we put them up. If you would like to see them, go to my website at `www.artbell`, A-R-T-B-E-L-L, dot com. That's all lowercase. Scroll down to the guest area and click on the name Robert Ghost Wolf on the links there. And what you will see is going to blow you away. And we have not even finished describing what is there. Back to Robert in a moment.  It was about five weeks ago that Robert Ghost Wolf contacted me and said, "Art, I'm going into the Rockies. There is something I'm looking for. I may and may not make it back." He made it back. He went there with a group of elders to locate what you are now able to see on my website or his website. We'll give you the addresses again. We can also get you photographs, by the way, and we'll tell you all about that in case you don't have a computer. Anyway, he made it back, and what he has found. Well, people are using words in the faxes I'm getting like amazing, incredibly significant. Wow, it obviously is a sphinx. There's no absolutely no question about it. People are going absolutely wild as they should be. As somebody said, he asked his wife to download the images. Had to wake her up out of bed to get the images, and his wife, not a believer in this kind of thing, downloaded the images that we're offering you tonight, and said, "Oh my God! If what I'm seeing is not fake, then I've got an awful lot of thinking to do." Robert, welcome back. Let's roll this over one more time. You're at the 14,000-foot level, and you made about 2,000 feet a day to get up to this. Found first these griffins, these bird-like creatures, rock formations about 75 feet in height each one, guarding in effect what you then found, which you call the Archangel Gabriel, the gatekeeper to the spirit world. And I've been at the Sphinx, Robert. I've been there. I've touched it. I've put my hands on it. I've been around it. In fact, this Sphinx that you have found, dated them. Oh, hell yes.
 
 [01:14:11] Robert Ghost Wolf:  
-So we're dealing again with global unity here, it was like no nothing is no longer secular and privileged only to a specific area. And I'm telling you, there are more of these
+So we're dealing again with a global unity here. It was like nothing is no longer secular and privileged only to a specific area.
+
+[01:14:21] Art Bell:  
+Glo-
+
+[01:14:21] Robert Ghost Wolf:  
+And I'm telling you, there are more of these-
 
 [01:14:24] Art Bell:  
 Global unity 10,000, 20,000, 30,000 years ago, 50,000. Not with us.
@@ -2038,13 +2044,34 @@ Well, there's a couple of things that I'm sure that this is there, and I'm sure 
 I'm aware of that.
 
 [02:46:02] Caller 19:  
-And I just he was in that storm. The rocks and everything just don't look like they're covered with enough snow, especially at the altitude that you're thinking it might be at. Well, there should be a lot more.
+And I just-
+
+[02:46:03] Art Bell:  
+He was in that storm.
+
+[02:46:04] Caller 19:  
+The rocks and everything just don't look like they're covered with enough snow, especially at the altitude that you're thinking it might be at.
+
+[02:46:14] Robert Ghost Wolf:  
+Well-
+
+[02:46:14] Caller 19:  
+There should be a lot more-
 
 [02:46:15] Robert Ghost Wolf:  
-There was a lot of snow on. I
+There was a lot of snow on certain portions-
+
+[02:46:16] Caller 19:  
+Frozen and windblown ice-
 
 [02:46:18] Art Bell:  
-Caller, caller, caller. Pause. Take a deep breath and pause, and let him answer.
+Caller, caller, caller. Pause.
+
+[02:46:19] Caller 19:  
+Sorry.
+
+[02:46:20] Art Bell:  
+Take a deep breath and pause, and let him answer.
 
 [02:46:22] Caller 19:  
 Okay.

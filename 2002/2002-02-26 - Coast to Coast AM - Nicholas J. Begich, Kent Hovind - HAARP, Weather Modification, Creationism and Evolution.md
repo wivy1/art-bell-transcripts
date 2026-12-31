@@ -590,7 +590,7 @@ That is what you believe, correct?
 Oh, yes, absolutely. Yes, I believe that.
 
 [00:45:14] Art Bell:  
-Okay, all right. How do you conclude that?
+Yeah. Okay, all right. How do you conclude that?
 
 [00:45:16] Kent Hovind:  
 In the book of Exodus, chapter 20, in the Ten Commandments, God told Moses, and God wrote this on a rock with His own finger. He said, among the Ten Commandments, in verse 11, He said, "I want you to honor the Sabbath because in six days, the Lord made heaven, the earth, the sea, and all that in them is."

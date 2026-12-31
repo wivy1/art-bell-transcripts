@@ -2321,12 +2321,12 @@ Yes, pick your seminary very carefully. Not all seminaries are good. Not all sem
 Wow. How? How?
 
 [02:52:03] Malachi Martin:  
-You go and talk to them. You go and talk to. Find out with the professors. Talk to the professors and find out. Do you like them? Are they saying what they should say? Are they giving traditional doctrine, or are they inventing things? And then when you when you go for your usually in the seminaries today, Art, but you won't believe this. I know you won't, with your tender soul. But in most seminaries today that I know of, in this area and elsewhere, you have three committees face. First of all, there's the academic committee, wants to find out have you got your exams, you know, are you capable of doing the rest of the studies, philosophy and theology in preparation for priesthood. Number two, then you have the, and they find out about your health, you know, are you capable of sustaining the pressures, normally good health. And thirdly, then there's the spiritual committee, usually headed by a nun, and a
+You go and talk to them. You go and talk to. Find out with the professors. Talk to the professors and find out. Do you like them? Are they saying what they should say? Are they giving traditional doctrine, or are they inventing things? And then when you when you go for your usually in the seminaries today, Art, but you won't believe this. I know you won't, with your tender soul. But in most seminaries today that I know of, in this area and elsewhere, you have three committees face. First of all, there's the academic committee, wants to find out have you got your exams, you know, are you capable of doing the rest of the studies, philosophy and theology in preparation for priesthood. Number two, then you have the, and they find out about your health, you know, are you capable of sustaining the pressures, normally good health. And thirdly, then there's the spiritual committee, usually headed by a nun, and-
 
-[02:52:54] Art Bell:  
-Nun,
+[02:52:55] Art Bell:  
+A nun?
 
-[02:52:55] Malachi Martin:  
+[02:52:56] Malachi Martin:  
 A nun, yeah, and with a degree in something, and they if they start asking you, you you the prospective seminarian, if they want to want to know what you think about homosexuality, and if you want to get into the seminary and they ask you that question, don't say you disapprove of it, because then they'll dismiss you as pastorally insensitive.
 
 [02:53:24] Art Bell:  

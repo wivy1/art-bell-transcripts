@@ -11,7 +11,7 @@ From the High Desert and the Great American Southwest, I bid you all good evenin
 Oh well, I must say that's really very, very odd. I spoke with the gal on 60 who appeared on 60 Minutes earlier in the day, as I mentioned, and we talked on the phone about Project Echelon. Somebody sent me a list of all the Echelon keywords, and so as I always do, and particularly in a conversation with this lady, who was a very nice lady, she had an answering machine, and she got the message, called me right back, said, "Oh yes, like to go on, worried some about you know what she could and couldn't say, but knew how to stay safe. I mean, she referred to articles, you know, things already in print. That sort of thing about echelon. Said that way she can stay out of trouble. And now she's not there. And the phone doesn't answer, and the answering machine doesn't answer. She's just not there. That's odd. Hope she's okay. So maybe we should be thinking more about this echelon thing, not less. So they can listen to telephone conversations, baby monitors, cordless telephones, monitor your email, and any form of communication you do whatsoever-corded phone, even one plugs into the wall. If you're communicating electronically, the government can be listening. Now, could there be such a big deal about this that she would decide it was in her best interest after somebody had spoken with her not to not to have a talk here on the air tonight? She was very anxious to have that talk earlier, very anxious. So, Telling you, weird. And here's another. Well, maybe it's not weird. Not me. Maybe Matt Lauer. It's from CNN News, Daily News. And the person who sent this story to me said, "Hey, Art, they're catching up to you." Headline: Little Ice Age Holds Big Climate Clues. This really is interesting. Chemical signals from two of the largest volcanic eruptions in human history have allowed scientists to refine. Now listen very carefully. Refine the chronology of an ice core taken from a Wyoming glacier. The refined chronology indicates an abrupt end to the Little Ice Age. Now, Paul Schuster, a hydrologist with the U.S. Geological Survey in Boulder, Colorado, said, and he'd be qualified, wouldn't he? " Now that we have documented a quick climate change in the past, there is no reason not to believe that it will not occur in the future." So, obviously, he's saying that if it occurred once, and they have now confirmed that it occurred once, something we talked about in the book that a lot of people got upset about that there can be a very rapid climate change. Now all of a sudden, here we have, let's see, a hydrologist with the U.S. Geological Survey in Boulder, Colorado, saying, "Well, guess what? It now looks like quick climate change can occur." I will continue to try, Margaret, just in case. By the way, you know, here at the bottom of the hour. And then there's this. Hello, Art. I was watching the 12 noon newscast today on our local ABC affiliate in Nashville when the weatherman put up a chart that he had done. You know, it showed the average temperatures for the winter months during the last 10 years and eighteen were above normal. Eighteen years, and so he ended his weather report by saying, "No, it's not your imagination. It really is heating up out there." So there you have it. It's not your imagination. It really is heating up out there. I've got something that I want to try here, just for the fun of it. The number will probably be busy, but I've always wanted to do this, and now they've given me the number. I'll tell you what it is in a second, because I don't want somebody else to get it first. Okay, here we go. This should be interesting. Yeah, it's busy. It's busy. Ah, too bad. You know what this is? I'm not going to give out the number because a million people would call it. But the number I just called is that phone booth you've heard about. It sits out in the middle of the Mojave Desert. It's just a phone booth, by itself, and for some reason, as an urban legend almost, the fact of that lonely phone booth out in the middle of the Mojave Desert has spread worldwide. worldwide, and and there's people that camp out by this phone booth. Why do they camp out there? Just to talk to whoever rings the phone booth, and people from all around the world are ringing the phone booth just to talk to whoever might be there waiting for it to ring. Now, you just heard it was busy. Are we a nation of people with too much time on our hands, or what? When sport, on the one end, is somebody camping by a telephone to talk to people who are calling from all around the world, not knowing who's going to be on the other end? I mean, you consider their side of it from a social point of view, their behavior camping out there, and then you consider people like me who will pick up the phone and call to see who's on the other end, just because you can do it. Kind of twisted on both ends, if you ask me. But I, you know, I was curious, so somebody sent me the number. I don't want to give that out on the air, or I'll never get through. So there you have it. Let's begin taking some calls, shall we? Oh, by the way, this is kind of interesting and may relate to a topic we're going to be talking about here in a few minutes. Headline is computer tycoon to give MIT 350 million dollars. That's a lot of money to study the mind, to really and truly go where no man has gone before inside the human brain. We understand so little about the human brain, and it is such an interesting place inside our own heads that this tycoon has willed his money. What a great purpose, don't you think? $350 million, but in a quarter billion dollars to study the human brain, the mind. Good place, buddy, to leave your money. And that's quite a bit of money, and they'll be able to do a lot of very serious research. I wonder what they'll find out. The human mind is a big secret. East of the Rockies, you're on the air. Hello. Extinguish your radio, please.
 
 [00:18:26] Caller 1:  
-Okay. Hi, all right, Mel. I've been trying to get a hold of you for years.
+Okay. Hi, Art Bell. I've been trying to get a hold of you for years.
 
 [00:18:30] Art Bell:  
 Well, here you are.
@@ -422,7 +422,7 @@ One more question.
 Yes.
 
 [00:34:29] Caller 1:  
-What was your that guy using that trap to his ghost.
+What was your- that guy using that trapped his ghost?
 
 [00:34:32] Art Bell:  
 The the what ghost?
@@ -1303,7 +1303,31 @@ I am thinking about it. So
 Kelly Johnson helped design that aircraft along with a lot of other stealth or Skunk Works vehicles.
 
 [01:13:05] Art Bell:  
-Well, I know they took the SR-71 out of service for a while, the Blackbird they called it, and then they put it back into service, indicating that there was a need and there was a gap. Right, right.
+Well, I know they took the SR-71 out of service for a while,
+
+[01:13:08] Albert Taylor:  
+Right.
+
+[01:13:09] Art Bell:  
+the Blackbird they called it,
+
+[01:13:10] Albert Taylor:  
+Right.
+
+[01:13:10] Art Bell:  
+and then they put it back into service,
+
+[01:13:13] Albert Taylor:  
+Right.
+
+[01:13:14] Art Bell:  
+indicating that there was a need and there was a gap. And-
+
+[01:13:18] Albert Taylor:  
+Right.
+
+[01:13:18] Art Bell:  
+Right?
 
 [01:13:19] Albert Taylor:  
 Yeah, but you know the only thing I think one of the main reasons not because it couldn't provide a service it was an economical reason because the U-2 migrated into a TR one model and it was more economically feasible to use the U the TR one to do the same mission that the SR-71 was doing. The SR-71 had a tremendous amount of support needed a tremendous amount of support just to complete one mission. We're talking not only about tankers available because it couldn't it it couldn't take off with a full load of fuel so you had to have tankers lined up to where it was going to go massive ground support equipment and that type of thing, and a U-2 or a TR one, virtually, could is one of the few spy vehicles or reconnaissance vehicles that we have that gets miles to the gallon. Gets 3 miles to the gallon.
@@ -3683,16 +3707,28 @@ Hi. Hi, Art. This is Steve from Windsor, Ontario, Canada.
 Yes. Hi, Steve.
 
 [03:17:04] Caller 16 (Steve):  
-I've got a couple of very strange things that happened to me here, and a suggestion for music for you. The first thing that happened to me, this is back around 1979, maybe 1980. I was laying down on the floor. I suddenly heard noises coming from my kitchen. I sat up, and I started to call out, "Who's in the kitchen?" I didn't get an answer. I called out again, "Who's in the kitchen?" Then I sort of added an expletive, like "Who is in the kitchen?" All of a sudden, this dark, shadowy figure comes out of the kitchen door towards me, with something in its hand. I probably a kitchen knife.
+I've got a couple of very strange things that happened to me here, and a suggestion for music for you. The first thing that happened to me, this is back around 1979, maybe 1980. I was laying down on the floor. I suddenly heard noises coming from my kitchen. I sat up, and I started to call out, "Who's in the kitchen?" I didn't get an answer. I called out again, "Who's in the kitchen?" Then I sort of added an expletive, like "Who is in the kitchen?" All of a sudden, this dark, shadowy figure comes out of the kitchen door towards me, with something in its hand. I-
 
-[03:17:43] Art Bell:  
-Scream about a thing of pizza, but go on.
+[03:17:42] Art Bell:  
+Probably a kitchen knife.
+
+[03:17:42] Caller 16 (Steve):  
+went to scream.
+
+[03:17:44] Albert Taylor:  
+But I was thinking of pizza, but go on.
 
 [03:17:46] Caller 16 (Steve):  
-Well, I don't know what this, but I went to scream, and as I did, I sat up into myself. The second thing that I had happened. You so wait a minute.
+Well, I don't know what this, but I went to scream, and as I did, I sat up into myself.
 
-[03:17:57] Art Bell:  
-You sat up into yourself.
+[03:17:53] Albert Taylor:  
+Mm-hmm.
+
+[03:17:54] Caller 16 (Steve):  
+The second thing that I had happen-
+
+[03:17:56] Art Bell:  
+You- so wait a minute. You sat up into yourself?
 
 [03:17:59] Caller 16 (Steve):  
 I sat up into myself. I actually saw myself whacking into whatever I was already sitting up as.
@@ -3830,7 +3866,7 @@ Uh-huh.
 Well, how do you know he died peacefully in his sleep? He was alone. Maybe he woke up and went, Oh my God! Raising terrible pain, but you never know it, and they report later he died peacefully in his sleep. What do they know? Okay, so if you're out of your body and you start having an immediate, you know, terminal condition, then then what favor is done by snapping back into that?
 
 [03:23:47] Albert Taylor:  
-I can really answer that question, Art.
+I can barely answer that question, Art.
 
 [03:23:51] Art Bell:  
 All right, then don't. I mean, it's just something to think about.
@@ -3841,14 +3877,20 @@ Yeah, you know, that.
 [03:23:59] Art Bell:  
 Don't answer it. First-time caller line. You're on the air with Dr. Albert Taylor. Hello.
 
+[03:24:03] Albert Taylor:  
+Oh God.
+
 [03:24:04] Caller 18:  
 Hello.
 
+[03:24:05] Art Bell:  
+Hello.
+
 [03:24:05] Albert Taylor:  
-Hello. Funny Art.
+You're so funny, Art. You crack me up.
 
 [03:24:07] Caller 18:  
-You crack me up. I'm calling from the Midwest.
+I'm calling from the Midwest.
 
 [03:24:10] Art Bell:  
 All right.

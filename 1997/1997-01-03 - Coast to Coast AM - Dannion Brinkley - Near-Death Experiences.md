@@ -284,13 +284,16 @@ Well, yeah, but still, it's a deadly sin they say. And so, if anybody's going to
 No question.
 
 [00:30:11] Art Bell:  
-Particularly with a strike of lightning, which you know would seem to be an act of God.
+Particularly with a strike of lightning, which you know would seem to be-
 
 [00:30:18] Dannion Brinkley:  
-Yeah. Yeah. Some people are enlightened. I was enlightened. So I understand that part of it.
+An act of God. I got-
 
-[00:30:25] Dannion Brinkley:  
-The whole key of it, like a lot of times, people always are looking at me as someone separate from them. If they stop and they think, how many of them have ever talked on the telephone when it was thunder and lightning? Okay, almost everybody in this listening audience will put their hand up.
+[00:30:19] Art Bell:  
+Yeah. Yeah.
+
+[00:30:20] Dannion Brinkley:  
+Some people are enlightened. I was en-lightninged. So I understand that part, Art. The whole key of it, like a lot of times, people always are looking at me as someone separate from them. If they stop and they think, how many of them have ever talked on the telephone when it was thunder and lightning? Okay, almost everybody in this listening audience will put their hand up.
 
 [00:30:42] Art Bell:  
 Right.
@@ -814,6 +817,9 @@ Thanks. Listen, a lot of people will say though, Dannion Brinkley, all you got t
 [01:31:57] Dannion Brinkley:  
 I support their right to do that, though, Art. They have that right. I mean, a lot of people are trying to hold on to the old, and there's nothing wrong with that because there's safety and comfort.
 
+[01:32:10] Art Bell:  
+Hmm.
+
 [01:32:11] Dannion Brinkley:  
 But there's so many things that we're holding on to that has passed away already. It's passed away, and I support anyone's way at which they find God within themselves. I mean, I'm not against any religion. I'm against fanaticism. I'm against those kinds of issues. And what a person thinks about what I say, and dealing with what I talk about, that's their right. But if they let those rights that they have flow over into the quality of the lives of their moms and dads and brothers and sisters in their final days, they'll deal with me.
 
@@ -1181,13 +1187,16 @@ And I'm a firm believer in the Bible. It wasn't it was only for the salvation of
 But that's shown for you.
 
 [01:48:45] Caller 3 (Sean):  
-That's see, that's the thing. But the Bible, see, is the Word of God.
+Well, that's- see, that's the thing. But the Bible, see, is the Word of God. See-
 
-[01:48:49] Dannion Brinkley:  
-Well, but listen to what this.
+[01:48:50] Dannion Brinkley:  
+Well, but listen to what this-
 
-[01:48:51] Dannion Brinkley:  
-But wait, wait, wait, John.
+[01:48:51] Caller 3 (Sean):  
+We can't go around making up our own things, you know. That-
+
+[01:48:53] Dannion Brinkley:  
+But wait, wait, wait, Sean.
 
 [01:48:54] Caller 3 (Sean):  
 Right.
@@ -1475,13 +1484,25 @@ All right.
 Okay, well you have a good evening.
 
 [02:06:05] Art Bell:  
-Right. Thank you. Thank you. Glad I could bring you the good-
+Right.
+
+[02:06:05] Caller 5 (Jim):  
+Thank you.
+
+[02:06:06] Art Bell:  
+Thank you. Glad I could bring you the good-
 
 [02:06:07] Dannion Brinkley:  
-Great, Art.
+That's great, Art.
 
 [02:06:09] Art Bell:  
-Well, I tell you, they had a whole room full of people, you know, who answer phones there, and they were dead.
+Well, it-
+
+[02:06:09] Dannion Brinkley:  
+Great.
+
+[02:06:10] Art Bell:  
+I tell you, they had a whole room full of people, you know, who answer phones there, and they were dead.
 
 [02:06:15] Dannion Brinkley:  
 Yeah.
@@ -1695,6 +1716,9 @@ Twice.
 
 [02:17:54] Dannion Brinkley:  
 So, and I come back and I try to help us deal with it. But you know what? If anybody sends me that money, and I will sign. And they write their name. I will sign. I will sign it in my own handwriting. I will autograph that book to them, and I'll send it back.
+
+[02:18:08] Art Bell:  
+Uh-huh.
 
 [02:18:09] Dannion Brinkley:  
 And I would beg them to read it, and then to take what they learn from that book and apply it to their everyday life.
@@ -2104,6 +2128,9 @@ Yes, but for the sake of this question, let's concentrate on the physical change
 [02:50:09] Dannion Brinkley:  
 Well, it is the value that you give to the place that you are as those changes come about, because each of us are where we are supposed to be, or we will find that place. I would, I give it very little value. I mean, I pay attention to my inner spiritual growth and the dynamic of understanding that.
 
+[02:50:30] Art Bell:  
+Uh-huh.
+
 [02:50:31] Dannion Brinkley:  
 So in physical life, I don't pay as much attention to it as a lot of people who are worried about whether they should live in California or whether the earth is going to split or whether it'll be sink or the polar shift will come. Each of us individually knows how much we should focus on that because of being where we should be at that right time. I personally, if I had a choice, I would like to be at ground zero when whatever happens, happens. I mean, whatever goes on. What will probably happen is by some dumb luck or by the fact that they keep sending me back. I'll probably be at the safest place.
 
@@ -2498,13 +2525,10 @@ That's the death part.
 But powerful and mighty beings of light.
 
 [03:15:57] Caller 16 (Phil):  
-That's the dead part, the Santos.
-
-[03:15:58] Caller 16 (Phil):  
-I'm talking about the life part.
+That's the dead part, the Thanatos. I'm talking about the life part.
 
 [03:16:01] Dannion Brinkley:  
-Well, the life part.
+Well, the life part?
 
 [03:16:03] Caller 16 (Phil):  
 Yes, I'm looking at a United States Code, Title Fifty War and National Defense, Chemical and Biological Warfare Program, use of human subjects for testing chemical and biological agents by the Department of Defense. You used to work for the government, right?
@@ -2573,10 +2597,13 @@ Dannion, when I said the majority, I meant the middle class is the majority.
 No, baby boomers is the majority.
 
 [03:21:58] Art Bell:  
-Well, there are a lot of baby boomers.
+Well, there-
 
-[03:22:00] Art Bell:  
-Yeah, but Dannion, they're part of the middle class. When I say middle class, I mean economic middle class. There are many more in this nation that are in the middle economically and socially than are on the fringes. That is to say, steeped in poverty, or on the other end, stinking rich.
+[03:21:59] Dannion Brinkley:  
+But there are a lot of baby boomers that are in poverty.
+
+[03:22:01] Art Bell:  
+Yeah, but they're- yeah, but Dannion, they're part of the middle class. When I say middle class, I mean economic middle class. There are many more in this nation that are in the middle economically and socially than are on the fringes. That is to say, steeped in poverty, or on the other end, stinking rich.
 
 [03:22:20] Dannion Brinkley:  
 Yeah, it was only 1%, the stinking rich, but-

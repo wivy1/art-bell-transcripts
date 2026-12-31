@@ -628,16 +628,28 @@ A boater with a handgun, right? Or some kind of weapon. They said. Well, handgun
 Well, I don't think they wanted to take his gun. That wasn't the idea.
 
 [00:53:15] Caller 11 (Dave):  
-Well, they wanted to come on board, and when they threatened, when he threatened them with the use of weapons, then they said, "Well, you're going to, you know,
+Well, they wanted to come on board, and when they threatened, when he threatened them with the use of weapons, then they said, "Well, you're going-
+
+[00:53:21] Art Bell:  
+Was-
+
+[00:53:21] Caller 11 (Dave):  
+To, you know-
 
 [00:53:22] Art Bell:  
-Give us
+You know, wha-
 
 [00:53:22] Caller 11 (Dave):  
-Your weapons, and we're going to come on
+Give us your weapons-
 
 [00:53:24] Art Bell:  
-Board." Was he inside territorial limits?
+Was he-
+
+[00:53:24] Caller 11 (Dave):  
+And we're going to come on board."
+
+[00:53:24] Art Bell:  
+Was he inside territorial limits?
 
 [00:53:27] Caller 11 (Dave):  
 Yes, he was in our marine sanctuary, and there was some dispute as to whether or not it was a Coast Guard jurisdiction. But the main factor is, is that 50 other fishermen's boats came around and surrounded him to such an extent that they outgunned and outmanned the Coast Guard, and the Coast Guard had to turn tail and flee.
@@ -1639,16 +1651,19 @@ You know, your arguments on this show demonstrate your inferiority right there. 
 Why can't we work together collectively?
 
 [01:32:32] Caller 23 (Douglas):  
-I've already answered that. You mistook the question. Nobody said we couldn't. You didn't
+I've already answered that. You mistook the question. Nobody said we couldn't. We can.
 
 [01:32:36] Caller 24 (Curtis):  
-Answer it.
+You didn't answer it.
 
 [01:32:36] Art Bell:  
 Well, let's try another question. Why is it that you believe the white race is superior?
 
-[01:32:42] Caller 24 (Curtis):  
-That's what I Want to know.
+[01:32:43] Caller 23 (Douglas):  
+Why?
+
+[01:32:43] Caller 24 (Curtis):  
+That's what I want to know.
 
 [01:32:44] Caller 23 (Douglas):  
 Why do I believe that?
@@ -1717,16 +1732,16 @@ I came to the Los Angeles area and saw how basically governments are disproporti
 Yeah, but this poor poor person's theory that you're applying applies to all the races. There are whites that are poor that live in a culturally dense area of Los Angeles. They can buy this insurance or whatever you're talking about and file Chapter Seven or bankruptcy. How do you explain that?
 
 [01:38:38] Caller 23 (Douglas):  
-Well, you missed my point. My I don't think
+Well, you missed my point. My point-
 
 [01:38:41] Caller 24 (Curtis):  
-You ever threw your point.
+I don't think you ever threw your point.
 
-[01:38:42] Caller 23 (Douglas):  
-Well, I'll tell it again because you missed it. No,
+[01:38:43] Caller 23 (Douglas):  
+Well, I'll tell it again because you missed it the first time.
 
 [01:38:44] Art Bell:  
-You need not repeat it. I don't see how it necessarily applies to this, and if it does, and as the caller points out, there are poor white people, Hispanics, and blacks.
+No, you need not repeat it. I don't see how it necessarily applies to this, and if it does, and as the caller points out, there are poor white people, Hispanics, and blacks.
 
 [01:38:52] Caller 23 (Douglas):  
 Well, you missed my point, and I'll tell you what it is because you obviously missed it. The point is that those policies that you have to buy insurance Tend to become matters of law in areas where people don't even know the merit of a free market system. This is the group instinct that I'm talking about.
@@ -2077,10 +2092,10 @@ Go ahead, Dale.
 Okay. Basically, I look at it this way: is our my forefathers, the white man, came over from Europe and they started everything that based this country. And I mean, they started the government and everything else. They got everything rolling in motion. The blacks were brought over here as slaves and to work on the plantations and the farms and such. And so as the Asians or the Spanish or whatever you want to call them. Basically, it comes down to the point that the white kept in control all the way up until the point of where the Emancipation Proclamation was signed and which released the blacks and gave them their freedom. Well, at that point, everybody seemed to start being more relaxed on the idea of blacks being free or Asians being free or Hispanics being more free into the community and into the people, but there was still racism, and it comes all the way up until today. My point, basically, and my whole belief on that is, if it weren't for them, everybody being more relaxed towards every the freedom of all the different races and stuff, this the United States or would be more in control. I believe that they should all be put back. That's what makes Africans from Africa and Asians from Asia, and so on and so forth. It was the white males who got the guts to come over here.
 
 [01:53:47] Art Bell:  
-In other words, everybody black or Asian or whatever ought to be sent home, right? That's
+In other words, everybody black or Asian or whatever ought to be sent home, right?
 
 [01:53:52] Caller 28 (Dale):  
-Right.
+That's right.
 
 [01:53:53] Caller 29 (Shirley):  
 Okay, I hear you. And where would you go home to?
@@ -2149,10 +2164,16 @@ Well, I'm not sorry. I'm just tremendously proud.
 Okay. Well, I mean, more power to you. That's about all I can say.
 
 [01:57:24] Caller 29 (Shirley):  
-Well, that
+Well, that-
 
 [01:57:24] Caller 28 (Dale):  
-You know, as far as the interracial mixing and everything else, you know, if there's any interracial mixing, you know, send them too. As far as I'm concerned, I mean, that's just not right. That's what separates different cultures. That what that's what makes English English. That that's what makes Africans Africans, and Asians, Asians, and so on and so forth.
+You know-
+
+[01:57:25] Caller 29 (Shirley):  
+We just have a basic differ-
+
+[01:57:26] Caller 28 (Dale):  
+As far as the interracial mixing and everything else, you know, if there's any interracial mixing, you know, send them too. As far as I'm concerned, I mean, that's just not right. That's what separates different cultures. That what that's what makes English English. That that's what makes Africans Africans, and Asians, Asians, and so on and so forth.
 
 [01:57:47] Art Bell:  
 So let me get this straight: anybody who is interracially mixed also ought to go.
@@ -2209,10 +2230,10 @@ Good morning, everybody. I'm Art Bell. Have you had an Earful? Anyway, Good Morn
 Yeah, the guy that was bringing up the subject about the Indians and how we pushed them around was a long overdue subject. It was kind of ironic how everything pretty well originated from Europe, but one time Alaska and Russia was connected.
 
 [02:02:24] Caller 30:  
-Being that we are all supposed to be one, we have a- I guess what I want to say is this country is pretty well composed of an example of what the world is like. It's a very warlike species we are. We've come a long ways since the barbaric times when the Vikings and the Danes were plundering and. Well, you
+Being that we are all supposed to be one, we have a- I guess what I want to say is this country is pretty well composed of an example of what the world is like. It's a very warlike species we are. We've come a long ways since the barbaric times when the Vikings and the Danes were plundering and-
 
 [02:02:50] Art Bell:  
-Couldn't tell it by the last two hours.
+Well, you couldn't tell it by the last two hours.
 
 [02:02:52] Caller 30:  
 Well, it typifies the human nature. What I mean by we've become more civilized, We have football games and the like instead of gladiators. If we survive long enough to get a little bit better, we'd better be real nice to the aliens when they land and not ask them for their green card or shoot at them because their technology is going to be so much more superior than ours.
@@ -2431,22 +2452,28 @@ I don't see how he doesn't get the Christ message of unconditional love. Uncondi
 No, I think his conditional love is that he would like, he would love to have people go somewhere else.
 
 [02:10:27] Caller 34 (Mike):  
-Yeah. Well, and and to suggest hanging people, oh
+Yeah. Well, and and to suggest hanging people-
 
 [02:10:32] Art Bell:  
-Yes,
+Oh, yes.
 
 [02:10:32] Caller 34 (Mike):  
-Even his white brethren.
+Even his white brethren-
 
 [02:10:34] Art Bell:  
-The day of
+The day of-
 
 [02:10:35] Caller 34 (Mike):  
-They sympathize.
+Because they sympathize with somebody.
 
 [02:10:36] Art Bell:  
-That's right. The day of the rope, it was called. Yes,
+That's right. The day of the rope, it was called.
+
+[02:10:39] Caller 34 (Mike):  
+Yes.
+
+[02:10:39] Art Bell:  
+And-
 
 [02:10:39] Caller 34 (Mike):  
 And Christ would never align with any kind of thinking like that. And it's an insult to the people who are Christians that this guy comes on and calls himself a true Christian. I think it's just really, really scariest thing out there.

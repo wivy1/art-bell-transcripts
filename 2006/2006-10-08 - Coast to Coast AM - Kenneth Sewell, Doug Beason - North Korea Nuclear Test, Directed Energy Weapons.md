@@ -593,7 +593,13 @@ Right. In fact, that's the scenario right now. Air Combat Command (ACC), they ar
 Dr. Beason, it almost seemed as though SAC's mission, and I spent quite a bit of time on SAC bases. SAC's mission was just about over, and what you're describing sounds an awful lot like a SAC mission.
 
 [01:31:40] Doug Beason:  
-Well, in a way, but it's kind of a high-tech version of that strategic. Yeah, the strategic command now has really evolved over the years from being just relying upon the so-called nuclear triad-that is, the ground, the air, and the sea launched missiles-to one of being more concerned about conventional forces, information flow, global situational awareness, and of course the nuclear part of that. But the arm of the military that actually conducts the delivery of strategic forces now includes the Navy, the submarine forces, as well as the Air Force's Air Combat Command. And this Air Combat Command, yes, in a way, has evolved from being purely just charged with delivering strategic bombing missions, which SAC that was SAC's primary mission, to one of both tactical missions as well as the new strategic mission of the airborne laser when that's finally deployed.
+Well, in a way, but it's kind of a high-tech version of that. Strategic-
+
+[01:31:45] Art Bell:  
+Right.
+
+[01:31:46] Doug Beason:  
+Yeah, the strategic command now has really evolved over the years from being just relying upon the so-called nuclear triad-that is, the ground, the air, and the sea launched missiles-to one of being more concerned about conventional forces, information flow, global situational awareness, and of course the nuclear part of that. But the arm of the military that actually conducts the delivery of strategic forces now includes the Navy, the submarine forces, as well as the Air Force's Air Combat Command. And this Air Combat Command, yes, in a way, has evolved from being purely just charged with delivering strategic bombing missions, which SAC that was SAC's primary mission, to one of both tactical missions as well as the new strategic mission of the airborne laser when that's finally deployed.
 
 [01:32:45] Art Bell:  
 And Doctor, if we were to really move hard toward deployment of what we're talking about right now, these airborne lasers, how long might it be if it had you know the correct amount of funding before we could deploy a blanket of that sort, you know, seven aircraft that were in the air all the time with these lasers, how far away from that are we?
@@ -805,7 +811,13 @@ Yeah, actually, Steve has a great question. That was a one of the very first cri
 That's right.
 
 [02:06:11] Doug Beason:  
-As a result, that's because you would destroy the laser itself. As a result, much effort's been given in producing mirrors that are of extremely high quality that can focus these beams. Now, if you were to try to put the same caliber or same quality of laser on a rocket body, you would weigh the rocket body down so much that it wouldn't be able to launch. And plus, you were absolutely right, Art, is that it would you it would lose its quality as it was going through the atmosphere. But simply polishing a rocket body or trying to put a mirrored surface on it just wouldn't work because even if you were to be able to reflect 99.9% of all laser radiation, you'd still absorb that 0.1%, and that would still be enough to harm you. And so, yeah, and that was a great question, great criticism, and they actually went through a very long. They, the U.S. military, went through a very long testing process to show that that is not a viable defense.
+As a result, that's because you would destroy the laser itself. As a result, much effort's been given in producing mirrors that are of extremely high quality that can focus these beams. Now, if you were to try to put the same caliber or same quality of laser on a rocket body, you would weigh the rocket body down so much that it wouldn't be able to launch. And plus, you were absolutely right, Art, is that it would you it would lose its quality as it was going through the atmosphere. But simply polishing a rocket body or trying to put a mirrored surface on it just wouldn't work because even if you were to be able to reflect 99.9% of all laser radiation, you'd still absorb that 0.1%, and that would still be enough to harm you. And so that's-
+
+[02:07:04] Art Bell:  
+Good answer.
+
+[02:07:05] Doug Beason:  
+Yeah, and that was a great question, great criticism, and they actually went through a very long. They, the U.S. military, went through a very long testing process to show that that is not a viable defense.
 
 [02:07:17] Art Bell:  
 All right, and since you talked about microwaves, a subject that we've talked about a lot here on Coast to Coast, and we've had a number of experts here on it. As you know, we all know we're in an energy shortage situation, peak oil, maybe. Certainly, prices are going up through the roof, and we need energy now. One, perhaps, viable concept has been to have a satellite in space collecting solar energy at a very, very, you know, efficient percentage, and then microwaving it back to Earth. What do you think about that that idea?

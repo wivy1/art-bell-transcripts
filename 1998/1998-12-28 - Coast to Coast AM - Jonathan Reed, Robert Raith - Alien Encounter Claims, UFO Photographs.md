@@ -721,7 +721,13 @@ Having this in our possession. During that process, I pulled him out of the free
 Yes, sir, I do.
 
 [00:42:16] Jonathan Reed:  
-And in that video, I literally open up the thermal blanket in front of everyone's eyes, and you see the entire body, the arms, the legs, the head, the hands, everything. For those people out there who have said, you know, we don't see much of the body.
+And in that video, I literally open up the thermal blanket in front of everyone's eyes, and you see the entire body.
+
+[00:42:25] Art Bell:  
+It's true.
+
+[00:42:25] Jonathan Reed:  
+The arms, the legs, the head, the hands, everything. For those people out there who have said, you know, we don't see much of the body.
 
 [00:42:35] Art Bell:  
 Right.
@@ -3031,13 +3037,13 @@ Was shaking as if- The same visual shaking as a paint can in a paint shaker, whe
 More of a vibration than a shake, almost.
 
 [02:14:45] Caller 27 (Ray):  
-Do you think the shaking was is the cause of? You think it was like in a some type of warp or trance in some type of deal where the it made your dog do
+Do you think the shaking was is the cause of? You think it was like in a some type of warp or trance in some type of deal where the it made your dog do this?
 
 [02:14:59] Jonathan Reed:  
 I actually don't have a clue to that.
 
 [02:15:04] Caller 27 (Ray):  
-Okay.
+Okay. Thank you, Art.
 
 [02:15:04] Jonathan Reed:  
 Because it never did it again.

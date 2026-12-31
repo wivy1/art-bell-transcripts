@@ -172,10 +172,22 @@ Well, wait a minute before you get there. Having described all of that, Jerry, w
 No, you would have had the too-big-to-fails would have failed, and others would have picked up the slack. There would have been a period of decline, and then a normal growth that would have followed.
 
 [00:18:13] Art Bell:  
-Well, yeah, but that period of decline that you're moving over quickly would have been pretty damn steep and painful, and it would have been a lot longer climb back
+Well, yeah, but that period of decline that you're moving over quickly would have been pretty damn steep and painful, and it would have been a lot longer climb back.
 
 [00:18:23] Gerald Celente:  
-For the financial people, but not for the rest of us. Because when you look at- when you look, Art, when you look at the real median household income, when adjusted for inflation,
+For the financial people-
+
+[00:18:25] Art Bell:  
+Yeah.
+
+[00:18:25] Gerald Celente:  
+But not for the rest of us. Because when you look at-
+
+[00:18:27] Art Bell:  
+No.
+
+[00:18:28] Gerald Celente:  
+When you look, Art, when you look at the real median household income, when adjusted for inflation,
 
 [00:18:37] Art Bell:  
 I know.

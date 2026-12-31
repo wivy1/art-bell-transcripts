@@ -836,7 +836,19 @@ Yes, not going to be pretty much pretty.
 Well, maybe it would be. I mean, would we die slowly or would we just blink out?
 
 [01:39:37] Michio Kaku:  
-It would take place over a matter of weeks. First of all, the ozone layer, which surrounds the Earth, is very sensitive to radiation. It protects us. Without the ozone layer, we would get sunburned very rapidly going outside. So if the gamma ray bursts were to hit us, it would knock out maybe 50% of the ozone layer, depending upon which calculation you look at. But you know, if 50% of the ozone layer is knocked out, that's a huge amount of X-rays coming from the sun, just bathing all life forms on the planet Earth.
+It would take place over a matter of weeks. First of all,
+
+[01:39:39] Art Bell:  
+Oh, gee.
+
+[01:39:40] Michio Kaku:  
+The ozone layer, which surrounds the Earth, is very sensitive to radiation. It protects us.
+
+[01:39:45] Art Bell:  
+Mm.
+
+[01:39:46] Michio Kaku:  
+Without the ozone layer, we would get sunburned very rapidly going outside. So if the gamma ray bursts were to hit us, it would knock out maybe 50% of the ozone layer, depending upon which calculation you look at. But you know, if 50% of the ozone layer is knocked out, that's a huge amount of X-rays coming from the sun, just bathing all life forms on the planet Earth.
 
 [01:40:11] Art Bell:  
 Oh my God!
@@ -1544,10 +1556,10 @@ No, I don't get it.
 All right, I have one question for you. What's it like to work at the South Pole?
 
 [02:44:36] Caller 6:  
-Oh, it's a marvelous experience. It's 11,500 feet barometrically, and it's a continuous thing. You it's quite cold and dry, and you never can sleep quite enough. But the experience is absolutely amazing, and the people are hearty, and you have to sink on your feet, and you're never quite comfortable while you're there. And I wouldn't have traded it for anything. But when you come out of the South Pole, you go into Christchurch, New Zealand, which is just paradise. So it's-
+Oh, it's a marvelous experience. It's 11,500 feet barometrically, and it's a continuous thing. You it's quite cold and dry, and you never can sleep quite enough. But the experience is absolutely amazing, and the people are hearty, and you have to think on your feet, and you're never quite comfortable while you're there. And I wouldn't have traded it for anything. But when you come out of the South Pole, you go into Christchurch, New Zealand, which is just paradise. So it's amazing.
 
-[02:45:15] Art Bell:  
-I'm sure compared to the South Pole, most things are. What was the biggest fear down there?
+[02:45:14] Art Bell:  
+Sure. I'm sure compared to the South Pole, most things are. What was the biggest fear down there?
 
 [02:45:22] Caller 6:  
 For getting injured, one of the guys, for instance, on the IceCube drill rigs, we drilled with hot water using car wash heaters at 100 degrees C at 1,000 psi, and one of the guys, a Swedish man, Sven, got hung up in one of the hoses, and the drill rig had gone into free fall, and the you know you have to not grab a hold of things, and his reaction was to grab a hold of it, and he got pulled up onto the rig, and slammed against the top of the rig instead of free fall. Thank God he didn't free fall into this you know meter diameter hole that went down 2.5 kilometers and into the ice.
@@ -1637,13 +1649,13 @@ I love that one. It's XM, baby, and we're really serious. Dark Matter. This is D
 Mister Arthur William Bell III. It is so great to have you back on the air, sir. And I would like to say that W6OBB is coming in loud and clear tonight.
 
 [02:54:00] Art Bell:  
-Oh, good.
+Oh, good. Oh, good. You scared me. You know the way people are coming at me. They're very enthusiastic, and for about three seconds, you almost sound like JC, and I'm going, uh-oh.
 
-[02:54:01] Caller 8:  
-Oh, good.
+[02:54:16] Caller 8:  
+Well, I-
 
-[02:54:02] Art Bell:  
-You scared me. You know the way people are coming at me. They're very enthusiastic, and for about three seconds, you almost sound like JC, and I'm going, oh. Well, anyway, listen. Where are you calling from?
+[02:54:16] Art Bell:  
+Anyway, listen. Where are you calling from?
 
 [02:54:18] Caller 8:  
 High desert of Southern California.

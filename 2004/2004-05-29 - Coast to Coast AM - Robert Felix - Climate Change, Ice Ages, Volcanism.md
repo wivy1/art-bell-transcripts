@@ -332,13 +332,13 @@ Anyway, what I want to quickly say so you can get on to other callers is, thank 
 Oh, you're very welcome.
 
 [00:38:22] Caller 6:  
-It was, I mean, it's not my area of expertise to say the least, but it's so damn important. And I know that what happened in the states when they were doing the 9/11 inquiries with the panel on the second day with Giuliani that they cut once the family started shouting their protest because it had gone on for so long and no questions had been asked of Giuliani, and so they cut and so you didn't find out what happened. And what happened? And I wanted to ask your opinion. They were frustrated and they're saying, "Why aren't you asking questions? Why aren't you bringing the whistleblowers in? Why aren't you asking about Motorola?" And they kept saying, "Why aren't you asking about Motorola?" And they also were saying that they were firemen's wives and families. I mean, they didn't have any other agenda. But then they started chanting. They funded and they trained and they funded Al Qaeda. They trained and they funded Al Qaeda. If you
+It was, I mean, it's not my area of expertise to say the least, but it's so damn important. And I know that what happened in the states when they were doing the 9/11 inquiries with the panel on the second day with Giuliani that they cut once the family started shouting their protest because it had gone on for so long and no questions had been asked of Giuliani, and so they cut and so you didn't find out what happened. And what happened? And I wanted to ask your opinion. They were frustrated and they're saying, "Why aren't you asking questions? Why aren't you bringing the whistleblowers in? Why aren't you asking about Motorola?" And they kept saying, "Why aren't you asking about Motorola?" And they also were saying that they were firemen's wives and families. I mean, they didn't have any other agenda. But then they started chanting. They funded and they trained and they funded Al Qaeda. They trained and they funded Al Qaeda. If you remember nothing else, remember this. And they kept repeating it.
 
 [00:39:26] Art Bell:  
-Who trained, who, ma'am, ma'am, hold on,
+Who trained- who- ma'am, ho- oh, ma'am, ma'am, hold on.
 
 [00:39:30] Caller 6:  
-Sir-
+Mm-hmm, sir?
 
 [00:39:30] Art Bell:  
 Ma'am, who trained and funded Al Qaeda?

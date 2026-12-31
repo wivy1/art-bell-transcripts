@@ -1315,7 +1315,19 @@ And I didn't know who it was at all. And I asked one of the dealers. I said, "We
 Yes.
 
 [01:53:56] Caller 18 (Chris):  
-And he said, "Well, that's Bugsy Siegel." Oh, I said, he's a father of Las Vegas. That's what he told me. He said, "That's Bugsy Siegel."
+And he said, "Well, that's Bugsy Siegel."
+
+[01:53:59] Art Bell:  
+Ho, ho!
+
+[01:53:59] Caller 18 (Chris):  
+And I said, you got-
+
+[01:54:00] Art Bell:  
+My God! He's a father of Las Vegas!
+
+[01:54:01] Caller 18 (Chris):  
+I said, you got- That's what he told me. He said, "That's Bugsy Siegel."
 
 [01:54:06] Art Bell:  
 That's the founding father of the city over the hill.

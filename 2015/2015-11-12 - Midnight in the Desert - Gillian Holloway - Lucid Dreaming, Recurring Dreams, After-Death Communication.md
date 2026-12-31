@@ -1337,7 +1337,7 @@ But it's like this one that really stands out was. I was walking along, looked l
 Right?
 
 [01:28:30] Caller 5:  
-And I asked the question: What exactly am I looking at? I wasn't asking anybody in particular, and it was like there was somebody there that was with me that said, "I can't remember the exact words she said, but it was something about like the souls of the dead."
+And I asked the question: What exactly am I looking at? I wasn't asking anybody in particular, and it was like there was somebody there that was with me that said- I can't remember the exact words she said, but it was something about like the souls of the dead.
 
 [01:28:46] Gillian Holloway:  
 Oh my!
@@ -1550,7 +1550,13 @@ And all you have to say is, "Look, I get that. You know, I got it. I'm listening
 Okay, is this
 
 [01:38:40] Gillian Holloway:  
-You have my full attention. But tone it down.
+You have my full attention.
+
+[01:38:41] Art Bell:  
+Is this-
+
+[01:38:41] Gillian Holloway:  
+But tone it down."
 
 [01:38:42] Art Bell:  
 Is this prior to sleep?
@@ -1619,7 +1625,13 @@ Okay.
 That's an unusual request, but how would he ensure a nightmare?
 
 [01:40:56] Gillian Holloway:  
-Well, you might want to expose yourself to some scary movies right before bed, or scary. You know, read some Stephen King, that kind of thing right before bed. So that does it for some people.
+Well, you might want to expose yourself to some scary movies right before bed, or scary. You know, read some Stephen King, that kind of thing right before bed. So-
+
+[01:41:07] Art Bell:  
+Walking Dead?
+
+[01:41:07] Gillian Holloway:  
+That does it for some people.
 
 [01:41:08] Caller 9:  
 I do listen to this show.
@@ -1628,7 +1640,7 @@ I do listen to this show.
 Well, you're on the right track.
 
 [01:41:12] Art Bell:  
-God. God. Yeah, I think she's right. I mean, we're scary, but we're not that scary. Walking Dead, or you know, as she mentioned, Stephen King, something like that. Immerse yourself in something of that sort, and it just might work. If you really, really want a nightmare, you want a bad one, huh?
+Oh, God. Yeah, I think she's right. I mean, we're scary, but we're not that scary. Walking Dead, or you know, as she mentioned, Stephen King, something like that. Immerse yourself in something of that sort, and it just might work. If you really, really want a nightmare, you want a bad one, huh?
 
 [01:41:35] Caller 9:  
 Well, just something to spice it up every now and then. Also, I've had once in my life I've had a precognition, a dream, or however you would say that, and it was a repeated dream that I had over and over again. It was the in the summer of 2001, and I dreamed that I was walking on street level in a downtown area. I'm in the Twin Cities, so I assumed it was something like Minneapolis or something like that. And as I'm walking, I see a plane fly into a skyscraper.
@@ -1646,13 +1658,19 @@ Very very interesting. All right, let's ask Gillian, or I mean, Doctor Gillian. 
 Yeah, most recurring dreams are actually personal material-something that we haven't solved, or something that we're working out, or some kind of silly thing we keep doing over and over again, or the things like that. And so, but there are precognitive. I mean, a lot of people have a once-in-a-lifetime experience, like he said, with a precognitive scene that keeps playing over and over again. And usually, if it's something really off the wall, like a plane going into a skyscraper that has nothing to do with you. That those are more commonly, I shouldn't say they're common because they're uncommon, but they can be associated with a precognitive.
 
 [01:43:46] Art Bell:  
-I wonder. It's almost like a tear in the future, right? The echo comes back,
+I wonder. I wonder-
 
-[01:43:50] Gillian Holloway:  
-Right?
+[01:43:47] Gillian Holloway:  
+It's almost like a tear in the future.
+
+[01:43:48] Art Bell:  
+Right. I-
+
+[01:43:49] Gillian Holloway:  
+The echo comes back.
 
 [01:43:50] Art Bell:  
-I wonder, doctor, if very large events like that cause a large number of precognitive dreams. Now, I'm sure if we asked, there'd be a landslide of people saying, "Yes, I also dreamt of planes going into buildings." So, if the event is larger, a world scale type event, are there going to be more precognitive dreams of it? It'd be an interesting study.
+Right. I wonder, doctor, if very large events like that cause a large number of precognitive dreams. Now, I'm sure if we asked, there'd be a landslide of people saying, "Yes, I also dreamt of planes going into buildings." So, if the event is larger, a world scale type event, are there going to be more precognitive dreams of it? It'd be an interesting study.
 
 [01:44:19] Gillian Holloway:  
 Oh yeah, yeah. I mean, there-that's the theory that it is almost an echo across time, and the bigger the event, the louder the sound.
@@ -1904,10 +1922,10 @@ Oh, it helps you become. It gets that back and forth communication between your 
 Oh, that's amazing! Really amazing. Okay, let's try going outside the country to Mario. I also think down, maybe perhaps in Australia.
 
 [01:56:13] Caller 13 (Mario):  
-Yeah, you're spot on, huh? And how are you, Gillian?
+Yeah, you're spot on, Art. And how are you, Gillian?
 
-[01:56:15] Gillian Holloway:  
-Hi,
+[01:56:14] Gillian Holloway:  
+Hi! Hi!
 
 [01:56:17] Caller 13 (Mario):  
 Lovely to hear from you both. I would actually love to get your interpretation of probably the most profound experience that I've had in my life with regards to dreaming, and yeah, just see what your thoughts are. The interesting part is it's actually manifested physical, like a phantom sensation in real life every time I even describe or talk about the experience. And it happened roughly about 10 years ago, and I was overseas at the time, and I was in a courtyard, and my back was up against a large concrete pillar, and if I look to my left, my family was all sort of there, roughly about maybe 10 feet away, and they all sort of had this look of horror on their faces. And then, as I start to turn my head to look what's in front of me, I notice the Hat Man. And to make things even more spooky, he was actually holding a revolver and pointing it directly at my head. Before I knew it, everything just went black, and I felt this tremendous pain of like a shattering sense of electricity just going from my head to every single nerve that I have. And then everything was just silent and black. Then I slowly started to hear a whistling of the wind, which started turning into howling. And then these kind of like spotlights were floating around everywhere, but you couldn't tell what they were coming from. Then a giant flash happened. Then I'm in this wormhole-looking thing, travelling up faster and faster. And it sounds just like when you go to the air show and you hear the jets screaming past you, just roaring. And I'm getting-I feel like I'm travelling to the end. And I notice another flash of light. And as I look around me, there's blackness, but below my feet, I can see the world, and it's slowly shrinking. And I can see, from what I later find out, the continent of Hawaii, and I realize at that point that I've died.
@@ -2017,19 +2035,28 @@ And this is a common theme in many of my dreams. You know, to get around instead
 [02:02:50] Art Bell:  
 That's enough. I'd love to do that. That sounds like fun.
 
-[02:02:54] Caller 14 (Joe):  
-Like I know maybe it's dreams are supposed to be symbolic, right?
+[02:02:53] Caller 14 (Joe):  
+I know. It's just like, I know, maybe it's- dreams are supposed to be symbolic, right?
 
 [02:03:00] Gillian Holloway:  
 Well, a lot of them, a lot of them are symbolic, Joe. Yeah, that's a great image.
 
-[02:03:05] Caller 14 (Joe):  
-I could levitate in real life.
+[02:03:04] Caller 14 (Joe):  
+I mean, like, am I wishing I could levitate in real life?
 
 [02:03:07] Gillian Holloway:  
-Yeah. Well, you know, you probably do in a metaphorical sense. You probably are. You know, there's something about your perspective or your way of going through life that is not just the ordinary way, and it probably gives you a little bit of a different perspective. That would be what I would work with with that symbolism.
+Yeah. Well, you know, you probably do in a metaphorical sense. You probably are. You know, there's something about your perspective or your way of going through life that is not just the ordinary way, and it probably gives you a little bit of a different perspective. That would be-
 
-[02:03:29] Art Bell:  
+[02:03:27] Caller 14 (Joe):  
+Right.
+
+[02:03:27] Gillian Holloway:  
+What I would work with with that symbolism.
+
+[02:03:29] Caller 14 (Joe):  
+Yeah, I do like-
+
+[02:03:30] Art Bell:  
 Joe, Joe, I can-
 
 [02:03:31] Caller 14 (Joe):  
@@ -2239,7 +2266,13 @@ Yeah, I will be a little bit less disturbed and put it more in context.
 Not exactly "When Doves Cry".
 
 [02:11:56] Caller 16 (Andrew):  
-No, exactly. So a reoccurring dream that I have about two or three every couple three months, I discover a secret passage in my house that leads to a ladder, which ultimately leads to my attic. The attic space is much larger than actual attic in my house. It's composed of a lot of deteriorating lath and plaster. There's holes in the ceiling. There's holes in the roof where the rain's getting in, and several creatures living in the attic
+No, exactly. So a reoccurring dream that I have about two or three every couple three months, I discover a secret passage in my house that leads to a ladder, which ultimately leads to my attic. The attic space is much larger than actual attic in my house. It's composed of a lot of deteriorating lath and plaster. There's holes in the ceiling. There's holes in the roof where the rain's getting in,
+
+[02:12:33] Art Bell:  
+Hmm.
+
+[02:12:35] Caller 16 (Andrew):  
+And several creatures living in the attic.
 
 [02:12:38] Art Bell:  
 Hide behind the chainsaw.

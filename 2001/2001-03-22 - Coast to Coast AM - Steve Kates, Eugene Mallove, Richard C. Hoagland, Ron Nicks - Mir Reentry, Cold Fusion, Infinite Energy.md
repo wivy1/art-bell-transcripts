@@ -614,7 +614,13 @@ No, no, this one, no,
 This and one and one positive.
 
 [01:11:14] Eugene Mallove:  
-No, no, this was the key experiment that they did, the most important experiment, and there was no other experiment that had any degree of importance at MIT compared to this one, and it was fudged. Period. End of story. I defy anyone to look at what has been. Well, there's Richard. There's got to be a conspiracy here. Well, there is a. It's let Richard talk if he wants, but let me one more comment.
+No, no, this was the key experiment that they did, the most important experiment, and there was no other experiment that had any degree of importance at MIT compared to this one, and it was fudged. Period. End of story. I defy anyone to look at what has been-
+
+[01:11:33] Art Bell:  
+Well, there's- Richard, there's got to be a conspiracy here.
+
+[01:11:37] Eugene Mallove:  
+Well, there is a- It's- Let Richard talk if he wants, but let me one more comment.
 
 [01:11:41] Art Bell:  
 Well, then I'll say it. There's got to be a conspiracy. I mean, obviously, if you fudge results so that this country doesn't proceed with cold fusion when it should have been, if that's not a conspiracy, what the hell is it?
@@ -1349,10 +1355,22 @@ Sure.
 Okay. I don't make a big salary, my friend. My friend. I'm making a salary that is what I made in 1991, and I consider that large. Okay, okay, okay. For some years, while we were trying to get this magazine off, we are in 42 countries, but we only have several thousand readers. So you don't we do not make a profit on this magazine. It has required been required that benefactors and investors help it along.
 
 [01:59:39] Art Bell:  
-Well, no,
+Well, no, they meant in terms of
 
 [01:59:41] Eugene Mallove:  
-They said the point is. Detail. Of course, we want the message out, dear man in Kentucky. Of course, we want the people to read our message. Why the hell would you have a magazine or a radio program for that matter? But we're certainly not on easy street. And frankly, I'd rather have zero salary and have cold fusion and new energy work than to have a large salary and have it not work, so that's what I say to that gentleman. I'd rather depend on greed. I do depend on greed. Problem with cold fusion?
+Okay, so the point is-
+
+[01:59:42] Art Bell:  
+detail.
+
+[01:59:43] Eugene Mallove:  
+Of course, we want the message out, dear man in Kentucky. Of course, we want the people to read our message. Why the hell would you have a magazine or a radio program for that matter? But we're certainly not on easy street. And frankly, I'd rather have zero salary and have cold fusion and new energy work than to have a large salary and have it not work, so that's what I say to that gentleman.
+
+[02:00:04] Art Bell:  
+I'd rather depend on greed.
+
+[02:00:06] Eugene Mallove:  
+I do depend on greed. Problem with cold fusion-
 
 [02:00:09] Art Bell:  
 No, he's complaining about you're not giving any. You did a big buildup, and then you didn't give us any.
@@ -1433,7 +1451,19 @@ It certainly is. Good morning everybody. If you hold on just one moment, details
 All right, back now to Doctor Eugene Mallove and Richard C. Hoagland, gentlemen. Welcome back.
 
 [02:04:55] Richard C. Hoagland:  
-You know, you said at the top of the hour or just before the news, you asked the question, "What is it going to take?" You know, there's angry consumers, there's blackouts. Yes. And conventional, I can use that term, alternative power, is not making the grade.
+You know, you said at the top of the hour or just before the news, you asked the question, "What is it going to take?" You know, there's angry consumers, there's blackouts,
+
+[02:05:02] Art Bell:  
+Yes.
+
+[02:05:02] Richard C. Hoagland:  
+you know, and-
+
+[02:05:03] Art Bell:  
+Yeah.
+
+[02:05:03] Richard C. Hoagland:  
+And conventional, I can use that term, alternative power, is not making the grade.
 
 [02:05:08] Art Bell:  
 It's not even being. We're supposed to have leaders, Richard. Our politicians are supposed to provide leadership. To me, that means the future. Look ahead, be visionary, do something, damn it! Don't just talk about coal and oil. I know that's the short-term solution, but we need something now to begin building toward the future. And if they won't even talk about what we already have developed, and you can go down to Kmart and buy, then how are we going to get to something even more exotic? I'm depressed about it.
@@ -1505,13 +1535,19 @@ Yes. Let me turn the conversation a little because you asked a key question. Wha
 That was the intent of my question, Richard.
 
 [02:08:06] Richard C. Hoagland:  
-And what it is going to take is what you and I and Gene are well versed in doing, which is television. Commercial, broadcast, cable, satellite television. When programs begin to lay out the real options for people and the stunning breakthroughs and knock down the myth that it's impossible because the laws of physics won't permit it, then you will begin to see entrepreneurship to fill these gaps in the public policy discussion. There is no leadership at the political level. It's so obvious. So that puts us back in the area of the gene and person I discussed a lot, which is the private sector. Why does the private sector not move vigorously ahead in these alternative areas,
+And what it is going to take is what you and I and Gene are well versed in doing, which is television. Commercial, broadcast, cable, satellite television. When programs begin to lay out the real options for people and the stunning breakthroughs and knock down the myth that it's impossible because the laws of physics won't permit it, then you will begin to see entrepreneurship to fill these gaps in the public policy discussion. There is no leadership at the political level. It's so obvious. So that puts us back in the area of the gene and person I discussed a lot, which is the private sector. Why does the private sector not move vigorously ahead in these alternative areas?
 
 [02:08:56] Eugene Mallove:  
-Richard? They don't think they can make money, Richard and Art, I'm sorry, I have to disagree on this point. The private sector, right at the moment, is almost the sole supporter of, as an example, cold fusion, and certainly all the other weird energies. Okay, unless someone is claiming that the black projects community has it locked up and saved, which well, it may have to-
+Richard?
 
-[02:09:23] Richard C. Hoagland:  
-Some extent by the lighter R&D over the years that we simply don't know about.
+[02:08:57] Richard C. Hoagland:  
+They don't think they can make money!
+
+[02:08:59] Eugene Mallove:  
+Richard and Art, I'm sorry, I have to disagree on this point. The private sector, right at the moment, is almost the sole supporter of, as an example, cold fusion, and certainly all the other weird energies. Okay, unless someone is claiming that the black projects community has it locked up and saved, which it may have, to some extent-
+
+[02:09:22] Richard C. Hoagland:  
+Well, the black projects community has had a lot of R&D over the years that we simply don't know about.
 
 [02:09:27] Eugene Mallove:  
 Right, we don't really know about. Pretty confident they're brain dead. Okay, we have proof they're brain dead. In fact, okay, because we found one of these characters running around, and we proved he was brain dead. Okay, so the basic bottom line is this: private entrepreneurs need to feel, see, and smell the free energy, and it's not going to come just by technical papers and conferences. Thank you. Those are fine and wonderful. Thank you. It's going to come by demonstration devices and then prototypes, and then the rest will be history. Look at the personal computer revolution. That is the prototype.

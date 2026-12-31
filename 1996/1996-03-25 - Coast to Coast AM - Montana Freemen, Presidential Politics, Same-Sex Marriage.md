@@ -452,10 +452,16 @@ Okay, and the other one's *The Quiet Earth*.
 Where they have a power grid that they hook up, and they these guys kill themselves, and I mean they're in the process of dying, and they end up to be the only people on Earth. And the guy who, one of the persons who's there, is the only. I mean, he's part of the whole project.
 
 [00:52:19] Art Bell:  
-Oh, that's my kind of movie. It
+Oh, that's my kind of movie. I'll have to-
 
 [00:52:21] Caller 7:  
-Reminds me of HAARP. I'll have to look it up. You know.
+It reminds me of HAARP when I hear you talk about-
+
+[00:52:22] Art Bell:  
+I'll have to look it up.
+
+[00:52:23] Caller 7:  
+You know.
 
 [00:52:23] Art Bell:  
 Yeah, I'll have to look it up.
@@ -1054,10 +1060,10 @@ Subject is marriage. Marriage.
 Okay.
 
 [01:24:58] Caller 16 (John):  
-And and I'll go back to what Art
+And I'll go back to what Art asked before, and-
 
 [01:25:00] Caller 15 (Ryan):  
-Asked before. It's still two people. It's still A union.
+It's still two people. It's still a union.
 
 [01:25:05] Art Bell:  
 Why only two?

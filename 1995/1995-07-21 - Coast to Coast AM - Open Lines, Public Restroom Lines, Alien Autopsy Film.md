@@ -854,13 +854,19 @@ Because I'll tell you why.
 That's a very affirmative action.
 
 [01:18:43] Caller 14:  
-No, you turned me on to a you did in Bearcat XLT one of the last Mohicans
+No, you turned me on to a Uniden Bearcat XLT, one of the last Mohicans.
 
 [01:18:50] Art Bell:  
 Scanner, yeah.
 
 [01:18:51] Caller 14:  
-And I find it more entertaining.
+And-
+
+[01:18:52] Art Bell:  
+And-
+
+[01:18:52] Caller 14:  
+I find it more entertaining.
 
 [01:18:54] Art Bell:  
 Well, it is entertaining.

@@ -163,7 +163,13 @@ Well, somebody's got to tell it. Might as well be me. There's lots of people out
 So you're not afraid of them, huh?
 
 [00:27:36] Caller 2:  
-No, not really. I mean, you know, it's what's going to happen is going to happen, and everybody better get ready for it. This New World Order. It's
+No, not really. I mean, you know, it's what's going to happen is going to happen, and everybody better get ready for it.
+
+[00:27:45] Art Bell:  
+Mm.
+
+[00:27:46] Caller 2:  
+This New World Order. It's-
 
 [00:27:49] Art Bell:  
 There'll be foreign troops here, right?
@@ -583,7 +589,7 @@ For a short while. Now Charles is the secret emperor.
 Yes, I understand. We do. Charles?
 
 [00:51:34] Caller 4 (Steve):  
-Is the secret emperor since 1994.
+Is the secret emperor since 1994, but-
 
 [00:51:36] Art Bell:  
 All right, we're digressing a little bit.
@@ -829,13 +835,19 @@ But you really are a federal agent.
 I really am, and not only am I, I think I could probably help you in authenticating and screening some of the callers with two questions, probably per caller, which would open the lines for legitimate-
 
 [01:03:55] Art Bell:  
-Good. Let's have them.
+Okay. Good. Let's have them.
 
 [01:03:56] Caller 7:  
-federal caller. Well, bring the people in, and I'll ask them a couple of questions, and we'll see if they're authentic.
+Federal caller. Well, bring the people in, and I'll ask them a couple of questions, and we'll see if they're authentic.
 
 [01:04:01] Art Bell:  
-Well, you're on that line, so I can't. Okay. So give me the ammo. What do I ask them?
+Well, you're on that line, so I can't.
+
+[01:04:04] Caller 7:  
+Okay.
+
+[01:04:04] Art Bell:  
+But- So give me the ammo. What do I ask them to-
 
 [01:04:07] Caller 7:  
 Well, I mean, there's a few key things that you could ask them, but it's obviously you kind of have to catch them off guard. I would ask them things like when you first came into whatever agency, what pay grade did you start at? And we'd be looking for a certain title or a certain couple of letters and numbers that I would be able to recognize. I would ask them about their computer logins and the rules involved with that. Various questions about some of the facilities and the security procedures that only an insider would know.
@@ -1006,10 +1018,22 @@ Hello, Art. This is Larry in Fort Lauderdale. How are you doing?
 Okay, Larry.
 
 [01:12:26] Caller 8 (Larry):  
-You brought up the 911 system a lot this evening. I just wanted to add a little bit to what the last caller said. As you know, that system is basically just a computer, and it's sort of got a lot of defaults to it, to where if it loses the date, loses the time, and things like that, it will still pass calls. It may not
+You brought up the 911 system a lot this evening. I just wanted to add a little bit to what the last caller said. As you know, that system is basically just a computer, and it's sort of got a lot of defaults to it, to where if it loses the date, loses the time, and things like that, it will still pass calls. It may not pass-
 
 [01:12:45] Art Bell:  
-Pass. I don't listen. There are some things I worked in a nine one one system in Monterey, so I know. Now you think about this. What if you cannot, for example, call a call an appropriate fire station?
+I don't- Listen, there are some things- I worked in a 911 system-
+
+[01:12:49] Caller 8 (Larry):  
+Right, I know you did.
+
+[01:12:50] Art Bell:  
+In Monterey, so-
+
+[01:12:51] Caller 8 (Larry):  
+Right.
+
+[01:12:51] Art Bell:  
+I know. Now you think about this. What if you cannot, for example, call a call an appropriate fire station?
 
 [01:13:02] Caller 8 (Larry):  
 Well, what happens is if it doesn't come in on the nine one one system, it defaults to a regular seven-digit number, and you lose what is known as the ANI information. Probably when you worked at it, you only had the phone number, but
@@ -1489,7 +1513,13 @@ I can—
 Oh, sure.
 
 [01:38:43] George Carlin:  
-Yeah. So that's my reason for being here. But and that's the only reason I can tolerate it because it does something for me. It's tit for tat. I'm not a schmoozer. I'm not a hangout guy. I never hung out with show business people. I don't know many of them. I don't have a lot of industry friends. I have a small circle of friends. Most of them are unrelated to show business. So here I'm a kind of alien. There's a topic for us. I'm a kind of alien, and I-
+Yeah. So that's my reason for being here. But and that's the only reason I can tolerate it because it does something for me. It's tit for tat. I'm not a schmoozer. I'm not a hangout guy. I never hung out with show business people. I don't know many of them. I don't have a lot of industry friends. I have a small circle of friends. Most of them are unrelated to show business. So here I'm a kind of alien. There's a topic for us.
+
+[01:39:08] Art Bell:  
+Yeah.
+
+[01:39:09] George Carlin:  
+I'm a kind of alien, and I-
 
 [01:39:12] Art Bell:  
 Do you find you withdraw more and more and more?
@@ -1672,7 +1702,7 @@ Well, does that explain the iridium level? Because that's the
 It might.
 
 [01:49:28] George Carlin:  
-Yeah. Well, I haven't read that at all. I'd love to read more about that.
+Yeah. Well, that's- I hadn't read that at all. I'd love to read more about that.
 
 [01:49:33] Art Bell:  
 Well, it could happen, and then in the blink of an eye-I mean, literally, instantly-all life would cease.
@@ -2278,7 +2308,13 @@ Have you ever heard of Ed Dames?
 You know-
 
 [02:26:25] Art Bell:  
-He's a remote viewer. But, you know, we spent $20 million on a remote viewing program in the government. He was part of that.
+He's a remote viewer. But, you know, we spent $20 million-
+
+[02:26:29] George Carlin:  
+Well-
+
+[02:26:30] Art Bell:  
+On a remote viewing program in the government. He was part of that.
 
 [02:26:31] George Carlin:  
 You've had him on before, haven't you?

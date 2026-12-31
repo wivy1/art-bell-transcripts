@@ -44,19 +44,13 @@ That's a good question, and I cannot answer that. That is one I do not know. The
 Right? Can we back up a little bit, Joyce? What is our status? Forget Iraq for a second. We'll go back to that. What is the U.S. status regarding biologicals? Are we even supposed to have them now?
 
 [00:07:37] Joyce Riley:  
-We had agreed in the 1972 Geneva Convention regulations not to stockpile, experiment, or sell weapons of mass destruction, and that would be weapons such as biological weapons, anthrax, botulinum. To name just two of them. So we agreed. The problem is now we have done it. Now, just previously, you mentioned the chemical alarms, and I want to address that because that's incredibly important. There were 14,000 chemical alarms that went off during the Gulf War. You would be surprised to know how many of those the United States government said were malfunctions. Would you like to make a guess?
-
-[00:08:16] Art Bell:  
-14,000.
-
-[00:08:17] Joyce Riley:  
-14,000.
+We had agreed in the 1972 Geneva Convention regulations not to stockpile, experiment, or sell weapons of mass destruction, and that would be weapons such as biological weapons, anthrax, botulinum. To name just two of them. So we agreed. The problem is now we have done it. Now, just previously, you mentioned the chemical alarms, and I want to address that because that's incredibly important. There were 14,000 chemical alarms that went off during the Gulf War. You would be surprised to know how many of those the United States government said were malfunctions. Would you like to make a guess? 14,000.
 
 [00:08:19] Art Bell:  
-Yeah, they said they were all falses. That's
+14,000. You know, they said they were all falses.
 
 [00:08:21] Joyce Riley:  
-Correct. Now here is an interesting thought. And now I was trained as a flight nurse to take care of any type of victims of biological or chemical warfare, and we did not know this fact. And I was shocked to find out after the war, and I did not find out until three years later that the United States military did not have one biological detection monitoring system in the entire Persian Gulf. Not one. Our troops were sent into the theater of operations totally unprotected and totally unmonitored with respect to biological weapons.
+That's correct. Now here is an interesting thought. And now I was trained as a flight nurse to take care of any type of victims of biological or chemical warfare, and we did not know this fact. And I was shocked to find out after the war, and I did not find out until three years later that the United States military did not have one biological detection monitoring system in the entire Persian Gulf. Not one. Our troops were sent into the theater of operations totally unprotected and totally unmonitored with respect to biological weapons.
 
 [00:08:57] Art Bell:  
 Joyce, is there an alarm for biological weapons in the field. In other words, I know there is for chemicals. That's fairly easy, but biologicals are kind of different, aren't they?
@@ -98,10 +92,10 @@ That is correct.
 When did you get sick, and what kind of illness did you contract?
 
 [00:11:42] Joyce Riley:  
-From January to July of 1991, I served as a flight nurse in a reserve unit, Kelly Air Force Base, as the 32nd Air Evacuation Squadron at Kelly Air Force Base,
+From January to July of 1991, I served as a flight nurse in a reserve unit, Kelly Air Force Base, as the 32nd Air Evacuation Squadron at Kelly Air Force Base, Texas.
 
 [00:11:52] Art Bell:  
-Texas. I know it. I was Air Force medic, also, Joyce.
+Right. I know it. I was Air Force medic, also, Joyce.
 
 [00:11:55] Joyce Riley:  
 Oh, really?
@@ -494,10 +488,10 @@ Joyce, slow down for a second. There was a Nightline show tonight, and who was o
 Dr. Stephen Joseph, who is the point man for the Pentagon to cover up the Gulf War illness.
 
 [00:51:03] Art Bell:  
-All right, Doctor Stephen Joseph, I didn't get C Nightline. It just went off here a little while ago here on the West Coast. What essentially did
+All right, Doctor Stephen Joseph, I didn't get to see Nightline. It just went off here a little while ago here on the West Coast. What essentially did he say?
 
 [00:51:14] Joyce Riley:  
-He say? Doctor Stephen Joseph came on to tell America that we are treating all the symptoms of the Gulf War veterans. Now, understand what he just said. He told you the truth. They are they are treating symptoms. They are not treating diseases.
+Doctor Stephen Joseph came on to tell America that we are treating all the symptoms of the Gulf War veterans. Now, understand what he just said. He told you the truth. They are they are treating symptoms. They are not treating diseases.
 
 [00:51:29] Art Bell:  
 Prozac, calcium.

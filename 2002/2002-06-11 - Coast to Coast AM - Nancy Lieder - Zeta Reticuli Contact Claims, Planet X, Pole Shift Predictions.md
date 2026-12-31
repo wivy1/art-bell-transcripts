@@ -95,7 +95,7 @@ Maybe it's all moving north. In other words, it's really all moving. The warmer 
 Well, it sounds like it in terms of the Arctic too. I read an article about the Eskimos being totally unfamiliar with the kind of climate they're getting, and
 
 [00:22:58] Art Bell:  
-The Inuit, I believe,
+The Inuit, I believe, yes.
 
 [00:22:59] Caller 1 (Heather):  
 Yes, and they don't recognize the seasons, and the hunting is completely you know off for them.

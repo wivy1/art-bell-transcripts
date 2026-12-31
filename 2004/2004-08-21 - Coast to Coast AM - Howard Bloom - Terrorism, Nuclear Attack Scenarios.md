@@ -755,13 +755,19 @@ Yes,
 The man some say is the real mastermind of the group. And Zawahiri laughed when he was asked about the suitcase weapons. He said, "Of course we've got the suitcase weapons. Are you silly? Of course we've got them."
 
 [01:20:14] Art Bell:  
-Well, I hear a lot of things and rumors about those weapons. For example, I hear that, well, if you hold them too long, they might not be effective. I mean, they may not
+Well, I hear a lot of things and rumors about those weapons. For example, I hear that, well, if you hold them too long, they might not be effective. I mean-
 
-[01:20:28] Howard Bloom:  
-Still work.
+[01:20:27] Howard Bloom:  
+Right. They may not still work.
 
 [01:20:29] Art Bell:  
-That's right. So if they've got them, they've almost got to use them or lose them, right?
+That's right. So-
+
+[01:20:30] Howard Bloom:  
+Right.
+
+[01:20:30] Art Bell:  
+If they've got them, they've almost got to use them or lose them, right?
 
 [01:20:33] Howard Bloom:  
 Well, because I'm not an expert on the suitcase nukes, I can't absolutely tell you this. And something else to be aware of: the Pakistani editor who made this claim is somewhat questionable. He's made a lot of claims that seem a little bit too far off base. So we don't know about the suitcase nukes, but we do know that Islam does have nukes that it is keeping in good repair. That it's cranking out constantly. It's cranking out new ones now.

@@ -515,9 +515,15 @@ Well, I bet she'd be suspicious.
 I don't know. It's- that's outside my area. I do think that there is some evidence that the whole kind of cattle mutilation or these lights that are seen around the farms when- these ranches, when this happens has some relation to this encounter phenomenon. I don't know. They seem to be associated in some way. Mad cow disease. I have no idea.
 
 [01:09:40] Art Bell:  
-That's one scary disease, and it might answer some questions. Well, anyway, first-time caller line, you're on the air with Dr. John Mack. Hello there.
+That's one scary disease, and it might answer some questions. Well, anyway, first-time caller line, you're on the air with Dr. John Mack. Hi.
 
 [01:09:51] Caller 1 (Leanne):  
+Hello?
+
+[01:09:51] Art Bell:  
+Hello there.
+
+[01:09:52] Caller 1 (Leanne):  
 Oh, hi, my name is Leanne, and I'm from Kent, Washington.
 
 [01:09:55] Art Bell:  

@@ -1265,13 +1265,13 @@ Stan,
 Yeah.
 
 [00:47:56] Art Bell:  
-If the CIA gave you sodium pentothal, then
+If the CIA gave you sodium pentothal, then-
 
 [00:47:59] Stan Johnson:  
-The CIA didn't. A doctor did, but he was there,
+Well, the CIA didn't. A doctor did, but he was there.
 
 [00:48:03] Art Bell:  
-Directed by the CIA.
+Directed by the CIA?
 
 [00:48:05] Stan Johnson:  
 Yeah, but he had to ask. He couldn't ask just so many questions, and that was it.

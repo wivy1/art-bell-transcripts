@@ -2843,13 +2843,13 @@ Or used to.
 Right. And...
 
 [02:52:19] Art Bell:  
-If I were you, I'd take a Geiger counter along with me.
+If I were you, I'd take a Geiger counter along with me. You know, before-
 
 [02:52:23] Caller 34:  
-I've done that after you told me the last time to check it
+I've done that after you told me the last time to check it.
 
 [02:52:26] Art Bell:  
-Before filling up your truck with a bunch of extraneous Mercury telluride stuff.
+Before filling up your truck with a bunch of extraneous Mercury test site stuff.
 
 [02:52:33] Caller 34:  
 I bought a complete radar unit out of there.
@@ -3260,13 +3260,7 @@ Now, yeah, now
 That kind of ruins the completely safe.
 
 [03:07:03] Caller 41 (Leonard):  
-Well, that's true.
-
-[03:07:04] Art Bell:  
-That's true.
-
-[03:07:06] Caller 41 (Leonard):  
-But I'd like to talk to you about this on another program. But about a week or so ago, you had a gentleman on there talking about the military of the old Soviet Union being Russian now, and how their military establishment is still going strong. And now the thing that the thing with these huge mirrors that they are using to create daylight
+Well, that's true. That's true. But I'd like to talk to you about this on another program. But about a week or so ago, you had a gentleman on there talking about the military of the old Soviet Union being Russian now, and how their military establishment is still going strong. And now the thing that the thing with these huge mirrors that they are using to create daylight
 
 [03:07:34] Art Bell:  
 Yes.

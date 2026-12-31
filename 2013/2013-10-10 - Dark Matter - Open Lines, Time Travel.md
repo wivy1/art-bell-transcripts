@@ -951,7 +951,7 @@ Well, you get that cold and that-that much snow, they can't move around. They ca
 Where?
 
 [01:02:04] Caller 18:  
-I was in New Mexico, going between Santa Rosa and Las Vegas. I was headed up the hill, and I come up over this hill. I'm a truck driver, and I come up over this hill, and I've got real good bright lights on my truck. But I saw there's a white house on one side and a white barn on the other side, and both of them have these outdoor lights. And I saw a shadow coming across the house there, and I thought, "Man, this headed right for the road," you know. So the hair on the back of my head is standing up right now; it still freaks me out. But I saw this shadow coming across this house, and it got my attention because it was headed for the road. And sure enough, that dude walked right across the road, right in front of me. He's probably 100 yards in front of me when he walked.
+I was in New Mexico, going between Santa Rosa and Las Vegas. I was headed up the hill, and I come up over this hill. I'm a truck driver, and I come up over this hill, and I've got real good bright lights on my truck. But I saw there's a white house on one side and a white barn on the other side, and both of them have these outdoor lights. And I saw a shadow coming across the house there, and I thought, "Man, this headed right for the road," you know. So the hair on the back of my head is standing up right now; it still freaks me out. But I saw this shadow coming across this house, and it got my attention because it was headed for the road. And sure enough, that dude walked right across the road, right in front of me. He's probably 100 yards in front of me when he walked across.
 
 [01:02:53] Art Bell:  
 All right. Describe the dude.
@@ -1557,13 +1557,19 @@ By the sun.
 Yeah, I got 30, about 30 pictures of Planet X, and Hoagland. Remember, he was saying about the ISON, that when you looked at one of the pictures, it looked like honeycomb, and he thinks that there was you know people coming out and flying something.
 
 [01:36:59] Art Bell:  
-No, we're confusing some things. He had a picture of a comet. Right,
+No, we're confusing some things. He had a picture of a comet. Not-
 
-[01:37:04] Caller 28 (Brent):  
-The comet ISON, right?
+[01:37:05] Caller 28 (Brent):  
+Right, of the comet ISON, right?
 
 [01:37:06] Art Bell:  
-No, no, no, sir. That was not a picture of ISON. Oh, I was that was a picture that NASA that they took of a comet, but it was not ISON.
+No, no.
+
+[01:37:07] Caller 28 (Brent):  
+Of the comet.
+
+[01:37:08] Art Bell:  
+No, sir. That was not a picture of ISON. Oh, I was that was a picture that NASA that they took of a comet, but it was not ISON.
 
 [01:37:17] Caller 28 (Brent):  
 Well, anyway, I got about 30 pictures. I've been taking these pictures for the last six months of the sun. You know, you put your sunglasses up to the lens of the camera, and you take the pictures, and you get to see Planet X right there by the sun, which is around seven o'clock, you know, and then
@@ -2752,10 +2758,22 @@ And get this, I walked into her house to help her move and pack and everything. 
 I've heard college football has a strange effect on people, but that's over the top, all right. So, in other words, when you thought you were asleep on that couch, you were actually comforting her. How far away? How far away?
 
 [02:58:52] Caller 54:  
-400 miles. 400. And get this, she even said to me, "She said, 'Don't you remember about 2:30? You had to take Jesse out for her pee.'"
+400 miles.
+
+[02:58:54] Art Bell:  
+400.
+
+[02:58:54] Caller 54:  
+And here-
+
+[02:58:55] Art Bell:  
+Whoo!
+
+[02:58:56] Caller 54:  
+And get this, she even said to me, "She said, 'Don't you remember about 2:30? You had to take Jesse out for her pee.'"
 
 [02:59:05] Art Bell:  
-Yeah, yeah.
+Ay yi yi.
 
 [02:59:06] Caller 54:  
 Now I don't know what I don't know if that's a ghost story or time travel. And Rhonda and I have talked about this ever since, and it's like we can't talk about it because it both sends shivers up our spines.

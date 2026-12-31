@@ -1012,7 +1012,13 @@ No, I'm not saying any death is justified. But I'm saying what they did, it wasn
 That is what you're saying, though.
 
 [00:49:12] Caller 8 (Kurt):  
-It wasn't an act of terrorism to them what they were doing. It was justice and revenge, just like we said. No, it's justice and revenge. It's going to keep going on and on. Which came first, the chicken or the egg? What they did was in a response to what they seen as us. We have military troops all over the Middle East.
+It wasn't an act of terrorism to them what they were doing.
+
+[00:49:15] Art Bell:  
+I understand.
+
+[00:49:15] Caller 8 (Kurt):  
+It was justice and revenge, just like we said. No, it's justice and revenge. It's going to keep going on and on. Which came first, the chicken or the egg? What they did was in a response to what they seen as us. We have military troops all over the Middle East.
 
 [00:49:27] Art Bell:  
 No, I hear your argument. I hear your argument very clearly. Thank you.
@@ -2061,7 +2067,7 @@ It's the function of laws, what I was getting at. Nobody should kill an innocent
 Well, that's too late. It's done. They already did it.
 
 [01:26:28] Caller 17 (John):  
-Yeah, no, I'm saying yeah. So if you stand strong and proud on that principle, justice should be served. Then aren't you suggesting that certain Republicans, some Fandero Serone, would be convictable on accessories to first degree murders repeatedly? Police officers like these, they go after police officers. I mean, that's pretty evil. No, how do you defend that?
+Yeah, no, I'm saying yeah. So if you stand strong and proud on that principle, justice should be served. Then aren't you suggesting that certain Republicans who fund Ariel Sharon would be convictable on accessories to first degree murders repeatedly? Police officers like these, they go after police officers. I mean, that's pretty evil. No, how do you defend that?
 
 [01:26:49] Caller 16 (Bill):  
 Yeah, you know what, you're right. There are some bad things that happened all over the world in the last 20, 30 years. So we shouldn't defend ourselves. We should just we shouldn't stand up for ourselves. We should just let them come. Actually, you know what we should do is we just we should send a shipment of lollipops to all of them and say, hey, we're not that bad. Here's some lollipops. Maybe you won't terrorize us anymore. Well, if you believe, I'm just really surprised that no one wants to do anything.
@@ -2285,7 +2291,13 @@ I am in Northridge, California.
 Northridge, California. All right. You're speaking with Dirk, who's in Truck somewhere, Texas.
 
 [01:40:30] Caller 21 (Lauren):  
-Okay, well, Dirk, my first response to Dirk would be so what? So what about if everything you said is true? So what? The fact of the matter is.
+Okay, well, Dirk, my first-
+
+[01:40:31] Caller 20 (Dirk):  
+Houston.
+
+[01:40:31] Caller 21 (Lauren):  
+My first response to Dirk would be so what? So what about if everything you said is true? So what? The fact of the matter is.
 
 [01:40:39] Caller 20 (Dirk):  
 So what about the babies and the fathers?
@@ -2642,10 +2654,22 @@ Oh, yeah. I'd like to hear him.
 Sure.
 
 [01:52:28] Caller 23 (Scott):  
-And second of all, I think Dirk needs to have his head checked, and third of all, I hope Bush does something soon because I think the window of opportunity just might be closing. Yeah, you said. I'm even getting a little nervous about this. He's doing this big massive buildup, and yet no action yet. I mean, I know he's putting our troops in these surrounding countries around Afghanistan and everything, and you know, but now that from what I hear from the administration today, you know, calm down, we're not going to do a D-Day, we're not going to bomb.
+And second of all, I think Dirk needs to have his head checked, and third of all, I hope Bush does something soon because I think the window of opportunity just might be closing.
+
+[01:52:37] Art Bell:  
+Yeah, you sound-
+
+[01:52:38] Caller 23 (Scott):  
+I'm even getting a little nervous about this. He's doing this big massive buildup, and yet no action yet. I mean, I know he's putting our troops in these surrounding countries around Afghanistan and everything, and you know, but now that from what I hear from the administration today, you know, calm down, we're not going to do a D-Day, we're not going to bomb.
 
 [01:52:57] Art Bell:  
-I know it's like they're sort of beginning to maybe move a little in reverse, and you know, there may be a number of reasons for it. I mean, they may not have all their ducks in a row. They may not know for absolutely certain that it's Osama bin Laden and Al Qaeda. Right. There, there, there may be some evidence they thought they had that they don't quite have. I'm speculating. I really don't know. But listening to my callers and listening to these folks tonight has got to be something of a wake-up call for anybody out there concerned about the window of opportunity to do something.
+I know it's like they're sort of beginning to maybe move a little in reverse, and you know, there may be a number of reasons for it. I mean, they may not have all their ducks in a row. They may not know for absolutely certain that it's Osama bin Laden and Al Qaeda.
+
+[01:53:16] Caller 23 (Scott):  
+Right.
+
+[01:53:16] Art Bell:  
+There, there, there may be some evidence they thought they had that they don't quite have. I'm speculating. I really don't know. But listening to my callers and listening to these folks tonight has got to be something of a wake-up call for anybody out there concerned about the window of opportunity to do something.
 
 [01:53:34] Caller 23 (Scott):  
 Right. Because, you know, and when Bush signed that executive order on freezing assets on Al Qaeda organization,
@@ -2711,7 +2735,16 @@ To even do that, so we're sort of having to do it after the fact.
 And I kind of blame Clinton and Bush and Reagan, and you know, for cutting all the human intelligence stuff off back after the late '70s, you know, it kind of went from the late '70s on, threw up, and after the Clinton years, it really got bad. They just depended on satellite technology, Project Echelon.
 
 [01:56:25] Art Bell:  
-You're exactly right. Listen, I've got to scoot. Top of the hour. All right. Okay. Bye. Thank you very much. This is Coast to Coast AM. Once again, into the night and east of the Rockies, you're on the air. Good morning.
+You're exactly right. Listen, I've got to scoot. Top of the hour. All right?
+
+[01:56:28] Caller 23 (Scott):  
+Okay. Bye, Art.
+
+[01:56:29] Art Bell:  
+Thank you very much. This is Coast to Coast AM.
+
+[01:57:09] Art Bell:  
+Once again, into the night and east of the Rockies, you're on the air. Good morning.
 
 [01:57:14] Caller 24 (Tim):  
 Good morning.
@@ -3407,7 +3440,19 @@ That well, I'm not to make any kind of comparison in terms of what's going on no
 Indeed, sir.
 
 [02:20:32] Caller 27:  
-And I'm not suddenly depressed now. You know, I'm kind of like, well, gee, you know, okay, I told you so. Not surprised. Yeah. I expected it to happen, and you know, it's time to do the things we need to do to protect ourselves, defend ourselves. This-the idea of the concept of a war. These people, if they're going to do this, whether it's Osama bin Laden or any other group, if they're going to terrorize civilian populations, they need to be rooted out.
+And I'm not suddenly depressed now. You know, I'm kind of like, well, gee, you know, okay, I told you so.
+
+[02:20:37] Art Bell:  
+Not surprised.
+
+[02:20:37] Caller 27:  
+I kind of knew it.
+
+[02:20:38] Art Bell:  
+Yeah.
+
+[02:20:39] Caller 27:  
+Expected it to happen, and you know, it's time to do the things we need to do to protect ourselves, defend ourselves. This-the idea of the concept of a war. These people, if they're going to do this, whether it's Osama bin Laden or any other group, if they're going to terrorize civilian populations, they need to be rooted out.
 
 [02:20:57] Art Bell:  
 Yes.
@@ -3473,7 +3518,13 @@ Or if they've ever served in a war, or, I mean, have they even seen the devastat
 Well, taking Tim's part for just a moment, he probably would have said, "Well, did Gandhi serve in a war?" He probably would have said that.
 
 [02:25:00] Caller 29:  
-Gandhi was involved just with his one little country and those who opposed him. Gandhi was not part of a whole world saving our lives. I mean, everything has been affected by this. Our economy, yes. Our lives,
+Gandhi was involved just with his one little country and those who opposed him. Gandhi was not part of a whole world saving our lives. I mean, everything has been affected by this. Our economy,
+
+[02:25:14] Art Bell:  
+Yes.
+
+[02:25:15] Caller 29:  
+Our lives,
 
 [02:25:16] Art Bell:  
 Yes.

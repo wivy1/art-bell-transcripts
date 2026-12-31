@@ -68,10 +68,10 @@ Whitewater. And
 There there there there's a there's some sort of stink about the Whitewater, and some of the heavyweights in the Democratic Party are trying to talk Mr. Clinton into either backing backing out of the nomination or resigning.
 
 [00:28:53] Art Bell:  
-Well, you can't discount anything because anything could be, but I would bet against it right now. What
+Well, you can't discount anything because anything could be, but I would bet against it right now. Uh, looks-
 
 [00:29:01] Caller 1 (Ray):  
-If you don't mind me asking? Whatever happened with Art's Parts?
+What- if you don't mind me asking, whatever happened with Art's Parts?
 
 [00:29:04] Art Bell:  
 Oh well, we report on that every week on Dreamland, including this last week on Dreamland, sir. It's kind of hard to give you a summary of an ongoing investigation that gets reported on every week. If you listen to Dreamland, we have a report in the first hour.
@@ -467,19 +467,31 @@ What he does is tell people what they want to hear, and that works every time. I
 And so how come? It seems to me that we're more as as a society. I think we're more concerned about what's inside of or what's on the outside of a package than what's on the inside. If it looks good, we think it's great, and we don't really care about the substance of what it might be. And I think that that's kind of the thing that that bothers me. That we, if it were a Republican that were doing the same thing or had the same track record, I would think the same thing about him. Doesn't matter if it's a Democrat or Republican. Anyway, I just wanted to run that by you. See what you thought.
 
 [00:58:05] Art Bell:  
-Well, I think you're right, is what I think. Thank you very much for the call. I think you're right. That is Mr. Clinton's talent. That he is a good politician. Look, I would never take that away from him. Now I don't know how much of a compliment that is, a good politician, but that's what he is, a good politician. He has refined it to a new level. He's a mighty morphin' man. He can be and will be what you want him to be. And if it requires that he sign welfare bills that he wouldn't have signed in a trillion years, otherwise he signs them. I mean, we're talking about a man who is president and wants desperately to be president again, and will do whatever it takes to achieve that. And I believe he will be reelected. Under the category of greatest lies to our children, Jackie submits the following: "I'll love you no matter what." Usually said right after you've done something that would blow the love out of the most maternal mother ever seen on the face of the earth-something truly horrible. They wind it up by saying, "I'll love you no matter what." Guess that's true. First-time caller line, you're on the air. Hi. Hello.
+Well, I think you're right, is what I think. Thank you very much for the call. I think you're right. That is Mr. Clinton's talent. That he is a good politician. Look, I would never take that away from him. Now I don't know how much of a compliment that is, a good politician, but that's what he is, a good politician. He has refined it to a new level. He's a mighty morphin' man. He can be and will be what you want him to be. And if it requires that he sign welfare bills that he wouldn't have signed in a trillion years, otherwise he signs them. I mean, we're talking about a man who is president and wants desperately to be president again, and will do whatever it takes to achieve that. And I believe he will be reelected. Under the category of greatest lies to our children, Jackie submits the following: "I'll love you no matter what." Usually said right after you've done something that would blow the love out of the most maternal mother ever seen on the face of the earth-something truly horrible. They wind it up by saying, "I'll love you no matter what." Guess that's true. First-time caller line, you're on the air. Hi.
 
 [00:59:37] Caller 13 (Marion):  
-Hello. This is Marion from
+Hello?
 
-[00:59:40] Art Bell:  
-Maryland. Marion from Maryland.
+[00:59:38] Art Bell:  
+Hello!
 
-[00:59:41] Caller 13 (Marion):  
+[00:59:39] Caller 13 (Marion):  
+This is Marion from Maryland.
+
+[00:59:41] Art Bell:  
+Mary from Maryland.
+
+[00:59:42] Caller 13 (Marion):  
 Marion.
 
-[00:59:42] Art Bell:  
-Marion from Maryland. All right. How you doing?
+[00:59:43] Art Bell:  
+Marion from Maryland.
+
+[00:59:44] Caller 13 (Marion):  
+Mm-hmm.
+
+[00:59:45] Art Bell:  
+All right. How you doing?
 
 [00:59:46] Caller 13 (Marion):  
 Fine.
@@ -734,13 +746,19 @@ What do you think? It looks could be a missile.
 That's what I. That's what I said too. It could be a missile. I mean, we're talking about the right time, the right place, the right angle, the right part of the sky, and that's an awfully big coincidence. I grant you, it is like a UFO, but it also looks kind of like a missile, and so that's important. And apparently, the FBI thought so too.
 
 [01:11:06] Caller 15:  
-Yeah, well, I wish I had at least one original photograph for myself, but
+Yeah, well, I wish I had at least one original photograph for myself so I could scan it in.
 
 [01:11:12] Art Bell:  
-Well, that makes all yeah that makes all of us. I do too.
+Well, that makes all- yeah, that makes all of us. I do too.
 
 [01:11:15] Caller 15:  
-Yeah, and as for this is Clinton there, and her little comment, I only got one thing to say to her, and the last gentleman you were talking to was supporting her so well. Is it's time to get real and face reality? It's a whole whole other world.
+Yeah, and as for Mrs. Clinton there and her little comment-
+
+[01:11:23] Art Bell:  
+Mm-hmm.
+
+[01:11:23] Caller 15:  
+I only got one thing to say to her and the last gentleman you were talking to that was supporting her so well, is time to get real and face reality. It's a whole whole other world.
 
 [01:11:35] Art Bell:  
 All right, I thank you for the call, dear Art. The lights flickered here in East San Diego County for a brief time at 11:55 p.m. Simultaneous with that, the signal from KFMB San Diego, where the transmitters are, they're about 55 miles west of here, dropped to about half strength for five seconds before coming back. About 30 seconds later, the lights flickered again, but KFMB was not affected. So something's going on out there, and I'm getting endless numbers of faxes noting a significant magnetic shift from true north. Weird. Check this out. Police waiting out barricaded man with pet rats, Billings, Montana. Tear gas and a water cannon failed to drive Robert Dorton from his motel home Tuesday, where he had been barricaded for two days, keeping police from confiscating his pet rats. Police evacuated the area around the townhouse motel in downtown Billings because Dorton fired several dozen shots from a room that neighbors said has been his home for eight years. The standoff began Monday after Dorton refused to open his door to an animal control officer who was responding to complaints about the rats? Tenants of the motel said they had seen two rats the size of cats. Ooh! In Doran's room, he was seen kissing one of the rodents and referred to them as my brothers. The neighbors complained. Firefighters tried unsuccessfully to break into the room with a chainsaw. Police fired tear gas into the room when the pepper spray had no apparent effect. Doran, who police suspect has a gas mask, responded with gunshots. Officers also fired water into the apartment with a remote-controlled nozzle elevated on a fire truck ladder. Thornton did not come out. According to Sergeant Ken Dove, we're kind of doing the Freeman thing here, just kind of sitting and waiting. Rats as big as cats, and he's holed up. Ooh, I need to hear from Billings. People in Billings, call me. Is this really going on? Rats as big as cats? Can you imagine a rat as big? I've got a 17-pound cat. You imagine a 17-pound rat? And he's kissing them too. I wonder if a rat really makes a good pet. I mean, they don't look like they make a good pet. They're ugly. That doesn't mean they don't make good pets. Rats, perhaps, are very loving creatures. But I don't know about kissing one of them. I wouldn't do that. First-time caller line, you're on the air. Hello.
@@ -2436,10 +2454,22 @@ I think. Well, if you're talking about the welfare bill,
 Indeed I am.
 
 [02:37:02] Caller 38 (Charlie):  
-The difference between the welfare bill that Bill Clinton signed is that Bill Clinton is interested in actually moving people from welfare to work. You guys don't really give. Yeah, you listen to some of these Republicans. They don't give a damn about a person. Well, then, how come? What's going to happen to these children? They care less about it.
+The difference between the welfare bill that Bill Clinton signed is that Bill Clinton is interested in actually moving people from welfare to work. You guys don't really give. Yeah, you listen to some of these Republicans. They don't give a damn about a person-
 
-[02:37:19] Art Bell:  
-Charlie, Charlie, how come so many Democrats said that the president signing that bill was a black blot on his presidency?
+[02:37:16] Art Bell:  
+Well, then, how come-
+
+[02:37:16] Caller 38 (Charlie):  
+About what's going to happen to these children.
+
+[02:37:17] Art Bell:  
+Charlie.
+
+[02:37:18] Caller 38 (Charlie):  
+They could care less about it.
+
+[02:37:18] Art Bell:  
+Charlie. Charlie, Charlie, how come so many Democrats said that the president signing that bill was a black blot on his presidency?
 
 [02:37:28] Caller 38 (Charlie):  
 Because they want to make sure that the children are not hurt by this. On the other hand, you listen to conservatives who talk about welfare. They could give a damn about the children.
@@ -2625,16 +2655,28 @@ And take care of them.
 I think Charlie needs some loving.
 
 [02:45:07] Caller 39 (Debbie Conservative):  
-Yeah, he is. You know, he and I don't think you should go to that for the government. Go to his own family, and I believe.
+Yeah, he is. You know, he and I don't think you should go to that for the government. Go to his own family, and I believe in family.
 
 [02:45:17] Art Bell:  
-Why? I think that is where Charlie gets his loving from the government.
+Why, I think that is where Charlie gets his loving, from the government.
 
 [02:45:20] Caller 39 (Debbie Conservative):  
-Yeah, well, that's not right.
+Yeah, well-
+
+[02:45:20] Art Bell:  
+That's the problem, see.
+
+[02:45:21] Caller 39 (Debbie Conservative):  
+That's not right. You know-
 
 [02:45:22] Art Bell:  
-No, no, it isn't. It's not even decent. Thank you very much for the call, West of the Rockies. You're on the air. Hello.
+No, no, it isn't. It's-
+
+[02:45:23] Caller 39 (Debbie Conservative):  
+It's not.
+
+[02:45:24] Art Bell:  
+Not even decent. Thank you very much for the call, West of the Rockies. You're on the air. Hello.
 
 [02:45:29] Caller 40 (Jeff):  
 Hello, Art Bell.
@@ -3225,10 +3267,10 @@ Just disappeared. Strange. Hopefully, we're going to get to the bottom of this e
 Well, the longer it goes on, the less likely it is we will ever get an answer. It's like it's just like it's just like homicides. If they don't solve them generally in the first hours or days, they the rate of conclusion successful conclusion to an investigation goes way down.
 
 [03:09:32] Caller 46 (Mike):  
-Mm Mm-hmm.
+Mm-hmm. Mm-hmm.
 
 [03:09:33] Art Bell:  
-Mm-hmm. So,
+So-
 
 [03:09:34] Caller 46 (Mike):  
 Speaking of credibility, I just saw on one of the tabloids this morning. I was in a store, and they had a picture on the front page of the Martian life forms, and it looked like a blown up picture of a some sort of insect, a fly or something.

@@ -2500,16 +2500,16 @@ Yeah,
 But you're looking backwards. You're not looking forward. You're looking behind you.
 
 [02:34:32] James Collier:  
-No, but in the one where you see them taking off, and you see them taking off in several, what I'm telling you is true. When they're landing, what is supposed to be a dust storm, you can see is demonstrably a phony light rays taken like taken underwater, and they're not coming out in the proper striation from the center of the rocket. You can see it, and you can see like a little crater, and they land, and the little crater's still there. Nothing fills up. You can see that's phony. You can see all of that is phony. But that is
+No, but in the one where you see them taking off, and you see them taking off in several, what I'm telling you is true. When they're landing, what is supposed to be a dust storm, you can see is demonstrably a phony light rays taken like taken underwater, and they're not coming out in the proper striation from the center of the rocket. You can see it, and you can see like a little crater, and they land, and the little crater's still there. Nothing fills up. You can see that's phony. You can see all of that is phony. But that isn't even-
 
 [02:35:03] Richard C. Hoagland:  
-Well. Look, this is your opinion.
+Well, look, this is your opinion that it's phony.
 
 [02:35:05] James Collier:  
 No, but you can't miss it. You cannot miss it.
 
-[02:35:08] Richard C. Hoagland:  
-Look, we have a team. The Enterprise Mission has a team of experts in a wide variety of disciplines. We have NASA people. We have geology people, we have imaging people, computer people. There's a there's an imaging guy in Los Angeles named John Stevens. He's a very good friend of mine, who I have had dub off from the original Apollo 10 film, the Apollo 14 film, to video in a very complex telecine, which he has literally reinvented, and drove 3,000 miles by himself in a van to sit at Goddard and look at original film and transfer it for this project. And I have looked at hours and hours of this footage, and I do not see the same things in the same way that you do.
+[02:35:07] Richard C. Hoagland:  
+I have- Look, we have a team. The Enterprise Mission has a team of experts in a wide variety of disciplines. We have NASA people. We have geology people, we have imaging people, computer people. There's a there's an imaging guy in Los Angeles named John Stevens. He's a very good friend of mine, who I have had dub off from the original Apollo 10 film, the Apollo 14 film, to video in a very complex telecine, which he has literally reinvented, and drove 3,000 miles by himself in a van to sit at Goddard and look at original film and transfer it for this project. And I have looked at hours and hours of this footage, and I do not see the same things in the same way that you do.
 
 [02:35:51] Art Bell:  
 All right, hold it, both of you. Richard, one quick question for you. You worked in network TV. You were with Walter Cronkite. You were actually at the network when all of this occurred. Hypothetically, Richard. Richard, could we have faked it?
@@ -2599,7 +2599,7 @@ The drogue is not the. Is not the cone.
 There is no cone, as you see this inside. Enough. Let me finish this. He dives down. There's only 3 feet in reality, and I show you this in the video because I go and I videotape a real LM at 3 feet between the top ceiling and the top of the bell. He dives down 7 feet and he never touches the bell. His entire length of his 6-foot body and another foot of the cone. There's no question it was a fraud, none whatsoever, and no one who has ever seen it. No question.
 
 [02:40:55] Richard C. Hoagland:  
-What? I happen to know that they used anamorphic lenses and that the distortion of those lenses-
+What? I happen to know that they used anamorphic lenses and that the distortion of those lenses, and they-
 
 [02:41:01] James Collier:  
 No, Richard, you couldn't get your way out of this on a bet. I've shown this to enough people and there's no one who doubts it. There's a silver cone. It was not the real LM, and you can see it. And the more you study that film, you'll see it was taken in two different configurations, it was taken at two different times in two different phony simulated LMs, and he has the door opening to the rear. I point that out. When the door opened to the side, the hatch doors came down to the left side in the phony NASA video with Lovell there. It opens to the rear. I showed that to NASA. They don't deny it. It was a fraud. The entire Apollo 13.
@@ -2704,8 +2704,8 @@ Was it Capricorn One? All done in a studio somewhere, or did we really go to the
 [02:49:29] James Collier:  
 In the first 400 miles up-that's all they're doing now. That's all they can do, and that's all they ever will do.
 
-[02:49:35] Art Bell:  
-So, what are you saying? They went up and
+[02:49:34] Art Bell:  
+So, I mean- So, what are you saying? They went up and
 
 [02:49:37] James Collier:  
 Yeah, just orbited and then came back. They did that so many. John Glenn did it.
@@ -3098,7 +3098,7 @@ Well, I mean the public can hear it. They couldn't fit the rover into the side o
 And Jim, you understand there were different LMs for different blocks.
 
 [03:12:42] James Collier:  
-No, they were. I checked that with Grumman. They were all the same LM because they would have had to change the Saturn rocket configuration if they changed the LM, and they never did it because the LM fit so tightly into it, so it wouldn't vibrate to death. And therefore, it had to have fit properly into this corner, and it didn't do it. It was 11 feet long when folded on a 90-degree angle, with a tire sticking out the front and the back. And NASA has not denied it. And you can't get away from that. You couldn't. It's case closed.
+No, they were all- I checked that with Grumman. They were all the same LM because they would have had to change the Saturn rocket configuration if they changed the LM, and they never did it because the LM fit so tightly into it, so it wouldn't vibrate to death. And therefore, it had to have fit properly into this corner, and it didn't do it. It was 11 feet long when folded on a 90-degree angle, with a tire sticking out the front and the back. And NASA has not denied it. And you can't get away from that. You couldn't. It's case closed.
 
 [03:13:12] Richard C. Hoagland:  
 Well, it's not case closed just because you say so.
@@ -3175,29 +3175,47 @@ All right, it's a good question, Richard. Then let's follow up, Mr. Collier. Why
 [03:14:34] James Collier:  
 Because they didn't have the technology to go. Then why did the LEM never flew and couldn't fly? They couldn't get through the Van Allen belt, and they didn't want to lose $30 billion because that's great money.
 
-[03:14:45] Richard C. Hoagland:  
-Why? Why would we commit to doing something that we couldn't do? What was the worst part?
+[03:14:44] Richard C. Hoagland:  
+But wait, wait, wait, wait. Why? Why would we commit to doing something that we couldn't do? What was the forcing function?
 
 [03:14:49] James Collier:  
-There's a lot of money in it, and you can fool the American people like glass domes on the moon.
+Because there's a lot of money in it, and you can fool the American people like glass domes on the moon.
 
 [03:14:54] Richard C. Hoagland:  
-Wait, wait! There is so much more money to be made on black projects where there is no accountability. There is no congressional oversight. There aren't any Jim Colliers asking pesky questions. Nobody asked. We sweep it under the rug, and it amounts to 10 times the Apollo budget.
+Wait, wait! There is so much more money to be made on black projects where there is no accountability. There is no congressional oversight. There aren't any Jim Colliers asking pesky questions.
+
+[03:15:03] James Collier:  
+Nobody asked in those days.
+
+[03:15:04] Richard C. Hoagland:  
+Simply sweep it under the rug, and it amounts to 10 times the Apollo budget.
 
 [03:15:10] James Collier:  
-You were there, Richard C. Hoagland, when they had the LEM in that time, and you never asked once how that LEM fit into the side. And I'm saying that all the science writers from the Washington Post, the New York Times, and everybody else, nobody asked. And I'm telling you, it didn't fit. And if it didn't fit, all of you were derelict, or you knew. And I don't know what your particular thing is here, but I'm telling you right now that the American public has been stolen from and cheated by NASA. Out for money.
+You were there, Richard Hoagland, when they had the LEM in that time, and you never asked once how that LEM fit into the side. And I'm saying that all the science writers from the Washington Post, the New York Times, and everybody else, nobody asked. And I'm telling you, it didn't fit. And if it didn't fit, all of you were derelict, or you knew. And I don't know what your particular thing is here, but I'm telling you right now that the American public has been stolen from and cheated by NASA for money.
 
-[03:15:43] Richard C. Hoagland:  
-You sound a bit like Simon Newcomb. Oh well. Who proved the Wright brothers could not fly?
+[03:15:40] Richard C. Hoagland:  
+Jim, you sound a bit like Simon Newcomb-
+
+[03:15:45] James Collier:  
+Oh, well.
+
+[03:15:45] Richard C. Hoagland:  
+Who proved the Wright brothers could not fly on paper.
 
 [03:15:48] James Collier:  
-Oh, that listen, flat earther and right earther. I'm giving you facts, and people can hear it.
+Oh, that listen, flat earther and right earther. I'm giving you facts, and people can hear it, and you're giving me rhetoric.
 
 [03:15:52] Richard C. Hoagland:  
-No, you're giving me rhetoric. Opinion.
+No, you're giving us opinion.
 
 [03:15:55] James Collier:  
-No, I'm telling you, it did not fit into the side. Just if that's all we ever used is that the rover could not fit into the side. It is not my opinion. It is a fact.
+No, I'm telling you, it didn't fit into the side.
+
+[03:15:55] Richard C. Hoagland:  
+Provide us with the documentation.
+
+[03:15:59] James Collier:  
+Just if that's all we ever used is that the rover could not fit into the side. It is not my opinion. It is a fact.
 
 [03:16:05] Richard C. Hoagland:  
 That does not prove we didn't go to the moon.

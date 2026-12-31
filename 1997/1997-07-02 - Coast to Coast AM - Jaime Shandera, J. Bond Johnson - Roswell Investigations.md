@@ -563,10 +563,10 @@ All right, Doctor, were you, Doctor Johnson, able to see the Air Force press con
 Yes, I did. I heard it first on radio and then saw the excerpts on the news.
 
 [01:08:36] Art Bell:  
-They claimed if I heard correctly, and I'm sure I did, that none of this kind of testing involving balloons or balloon trains was going on in 1947, but rather began in 1953. So in other words, the material you were photographing didn't exist until 1953,
+They claimed if I heard correctly, and I'm sure I did, that none of this kind of testing involving balloons or balloon trains was going on in 1947, but rather began in 1953. So in other words, the material you were photographing didn't exist until 1953, according to the Air Force.
 
-[01:08:59] J. Bond Johnson:  
-According to Air Force. Yes, in 1953 I was on active duty at the Marine Corps Air Station El Toro. That was during the Korean War, so I couldn't have been taking the pictures in Fort Worth while I was on active duty in the Marines.
+[01:09:01] J. Bond Johnson:  
+Yes, in 1953 I was on active duty at the Marine Corps Air Station El Toro. That was during the Korean War, so I couldn't have been taking the pictures in Fort Worth while I was on active duty in the Marines.
 
 [01:09:15] Art Bell:  
 Does it seem somewhat neglectful to you, Doctor, that nobody asks these questions at moments like this news conference that was held? I mean, there's not just a six-year gap; it's an impossible lie that was told, just an absolutely impossible lie. So, how did you react when you heard all of this?

@@ -362,7 +362,13 @@ You know, I had thought of a question to ask you as I read your book, and that w
 I can't think of a single positive thing about managed care.
 
 [00:32:39] Art Bell:  
-Nothing, not one thing.
+Not one-
+
+[00:32:39] Patch Adams:  
+Nothing.
+
+[00:32:40] Art Bell:  
+Not one thing, huh?
 
 [00:32:41] Patch Adams:  
 Oh, it's a negative force. It's not either neutral. There's nothing positive about managed care. First of all, the term care can never be managed. It's inconvenient. People don't have a heart attack between four and five each afternoon.
@@ -572,7 +578,13 @@ Now, the one now?
 Oh, no question about it.
 
 [00:41:23] Art Bell:  
-Bush, and you weren't a big Bush guy, huh?
+Bush?
+
+[00:41:24] Patch Adams:  
+And-
+
+[00:41:24] Art Bell:  
+You weren't a big Bush guy, huh?
 
 [00:41:27] Patch Adams:  
 Oh, I'm really big on the concern for him. I mean, his level of ignorance is colossal. I mean, that alone should make him frightening.
@@ -968,7 +980,7 @@ Oh, I asked you earlier. Did you ever? Did you ever get sued?
 No, no, of course not.
 
 [01:10:54] Art Bell:  
-You never got sued. Now, see that that really backs up what you're saying. You're saying malpractice is all baloney. The whole malpractice system.
+You never got sued. Now, see that that really backs up what you're saying. You're saying malpractice is all baloney. The whole malpractice system is baloney.
 
 [01:11:02] Patch Adams:  
 I made millions of mistakes as a doctor. I was never sued.

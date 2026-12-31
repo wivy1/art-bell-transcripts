@@ -2182,10 +2182,10 @@ Very quick. If I'm at my where I work at, it is a very active place spiritually,
 A lot. Rosemary oil, yarrow grass brew, old oles, sprinkle them around. Protection on. Put it around your cubicle, around your domain. If you have problems on a problematic area, use High John the Conqueror to solve problems, but if it's just to remove negativity, I would use Rose Geranium, Rosemary, Verb, Frankincense. Any one of those will put up a shield of protection and will remove negativity and only bring in balance and that which is of the spirit of good.
 
 [02:22:03] Caller 5 (Tammy):  
-Okay, and from where I work, is that where something could have, like you know, leached
+Okay, and from where I work, is that where something could have, like, atta- you know, leeched on me?
 
 [02:22:09] Evelyn Paglini:  
-Off? Attach itself to you, absolutely, especially while you're blossoming, while you're opening. Yeah.
+Attach itself to you, absolutely, especially while you're blossoming, while you're opening. Yeah.
 
 [02:22:14] Caller 5 (Tammy):  
 So not only what as you're healing yourself, you have to be you have to be more you have to be very careful of what's around.

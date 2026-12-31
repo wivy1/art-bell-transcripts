@@ -1762,11 +1762,11 @@ And the problem with that is that it would occur almost as an instantaneous thin
 [02:42:41] Graham Hancock:  
 Yeah, if it came a if it came as a slide of a massive quantity of ice at once, this would have very catastrophic effects. I mean, if an ice sheet the size of Canada falls into the sea, you can imagine what sort of splash it's going to make.
 
-[02:42:59] Art Bell:  
-And tidal waves.
+[02:42:58] Art Bell:  
+You know, and tidal waves, and-
 
-[02:43:00] Graham Hancock:  
-And the displacement of huge amounts of water. I mean, it would that on its own would be a worldwide cataclysm of horrific extent.
+[02:42:59] Graham Hancock:  
+And then- And the displacement of huge amounts of water. I mean, it would that on its own would be a worldwide cataclysm of horrific extent.
 
 [02:43:09] Art Bell:  
 Indeed. Wildcard line, you're on the air with Graham Hancock. Hello.

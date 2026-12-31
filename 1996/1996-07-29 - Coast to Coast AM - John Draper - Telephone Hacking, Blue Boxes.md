@@ -224,7 +224,7 @@ Plenty of them.
 Oh, there are. So anyway, you found out all of this about this silly little whistle, and then what did you do with that information, John?
 
 [00:28:01] John Draper:  
-Well, soon after I discovered the whistle, or other people called it the whistle, the phone company was slowly switching their equipment to accept what are called multi-frequency tones. The whistle, when I used it to pulse long-distance call, that's called single-frequency tone. It was just a single 2600 hertz. Later on, the phone company decided to use multi-frequency tones, either combinations of tone pairs.
+Well, soon after I discovered the whistle, or other people turned me on to the whistle, the phone company was slowly switching their equipment to accept what are called multi-frequency tones. The whistle, when I used it to pulse long-distance call, that's called single-frequency tone. It was just a single 2600 hertz. Later on, the phone company decided to use multi-frequency tones, either combinations of tone pairs.
 
 [00:28:31] Art Bell:  
 Now, now when you press a button on a modern touch tone phone, correct, you hear a dual tone, right?
@@ -719,19 +719,25 @@ Called “Secrets of the Little Blue Box”,
 Oh.
 
 [00:45:06] John Draper:  
-These blind kids begged me to talk to this guy, because these blind kids had already talked to this guy, given him way too much information already. So I somehow wound up talking to him, God knows why. You did it, I did.
+These blind kids begged me to talk to this guy, because these blind kids had already talked to this guy, given him way too much information already. So I somehow wound up talking to him, God knows why.
 
-[00:45:20] Art Bell:  
-You did an interview about this.
+[00:45:18] Art Bell:  
+You did a-
+
+[00:45:19] John Draper:  
+I did.
+
+[00:45:19] Art Bell:  
+You did an interview about this?
 
 [00:45:22] John Draper:  
 Yeah.
 
 [00:45:23] Art Bell:  
-Oh.
+Oh, Captain.
 
 [00:45:24] John Draper:  
-But you see, the interview was very was done at a place where I called him, and I called him from a very remote phone. I don't believe the interview was tapped. Even if it was, I don't think there would have been any problem with me.
+But you see, the interview was very- was done at a place where I called him, and I called him from a very remote phone. I don't believe the interview was tapped. Even if it was, I don't think there would have been any problem with me.
 
 [00:45:39] Art Bell:  
 Okay, at this point, you were not giving him your real name, right?
@@ -857,7 +863,13 @@ Then you're. In that context, yeah, I guess you're right.
 Yeah.
 
 [00:48:39] John Draper:  
-So, at this point, I was selling these things. I remember him putting a little note inside the little blue box, saying he he has the whole world in his hands. One of the things that was did with the box was he called the Vatican and asked to talk to the Pope.
+So, at this point, I- Woz was selling these things.
+
+[00:48:48] Art Bell:  
+You-
+
+[00:48:48] John Draper:  
+And I remember him putting a little note inside the little blue box, saying he he has the whole world in his hands. One of the things that was did with the box was he called the Vatican and asked to talk to the Pope.
 
 [00:49:09] Art Bell:  
 Really?
@@ -1109,10 +1121,19 @@ Well,
 Or something like that,
 
 [00:56:45] John Draper:  
-Or something like that. As far as I could tell, what happened next, the phone company basically contacted the Justice Department and the FBI. to set up grand jury investigations in about 10 different cities all over the country.
+Or something like that. As far as I could tell, what happened next, the phone company basically contacted the Justice Department-
 
-[00:57:08] John Draper:  
-The purpose of the grand jury investigation was to subpoena these young kids, who they were able to trace back to quite a few people's phone lines that were on the two one one one conference. They then subpoenaed these people to testify before a grand jury.
+[00:56:58] Art Bell:  
+Oops.
+
+[00:56:58] John Draper:  
+And the FBI to set up grand jury investigations in about, like, 10 different cities all over the country.
+
+[00:57:08] Art Bell:  
+Oh boy.
+
+[00:57:09] John Draper:  
+The purpose of the grand jury investigation were to subpoena these young kids, who they were able to trace back to quite a few people's phone lines that were on the two one one one conference. They then subpoenaed these people to testify before a grand jury.
 
 [00:57:23] Art Bell:  
 How old were these? How old were you then?
@@ -2305,7 +2326,13 @@ I've been to a lot of other countries. I'm getting ready to travel again. Compar
 You know what would be really nice?
 
 [01:37:21] Art Bell:  
-Wait! Don't stop me, John. I'm. I'm saying something nice for you. Compared to other countries, the Bell System, MCI, all current of big phone companies make other countries' phone systems look like dog poop.
+Wait! Don't stop me, John. I'm tr-
+
+[01:37:23] John Draper:  
+Oh, I'm sorry.
+
+[01:37:23] Art Bell:  
+I'm saying something nice for you. Compared to other countries, the Bell System, MCI, all current of big phone companies make other countries' phone systems look like dog poop.
 
 [01:37:36] John Draper:  
 Well, the quality of the connections are definitely good. That's something nice to say.
@@ -5311,10 +5338,10 @@ A very good tactic on the part of the phone companies they're going to make a lo
 Go up on my voicemail, check to see if I have any messages. I don't. Hang up. I'm on and off for six seconds. Why should I have to pay for a minute?
 
 [03:01:48] Art Bell:  
-Well, now there is one good thing though about the phone companies breaking up. In other words, there is all this advertising now, and they're all trashing each other, saying so and so bills you for a minute whether you use it or not. We don't. And so it's like this. That is definitely
+Well, now there is one good thing though about the phone companies breaking up. In other words, there is all this advertising now, and they're all trashing each other, saying so and so bills you for a minute whether you use it or not. We don't. And so it's like this com-
 
 [03:02:03] John Draper:  
-A good side of the breakup.
+Right. You're right. That is definitely a good side of the breakup.
 
 [03:02:06] Art Bell:  
 Yeah.
