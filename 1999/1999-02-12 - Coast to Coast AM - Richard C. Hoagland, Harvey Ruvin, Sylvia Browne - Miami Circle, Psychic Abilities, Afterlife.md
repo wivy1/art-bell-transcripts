@@ -667,10 +667,7 @@ Virginia Republican Senator John Warner, after the vote acquitting President Cli
 Average Americans are greeting the end of the Clinton impeachment saga with a resounding raspberry. Majorities in this poll say the case never should have come to trial. It weakened their faith in the system, and the final Senate vote was just more partisan politics. The only silver lining is in public support for the outcome, with six in ten favoring the Senate vote to acquit the president, but no one comes out a hero. Nearly half the public thinks that when Mr. Clinton apologized again after the vote, he was not being sincere.
 
 [00:55:39] Gil Fox:  
-The poll has an error margin of plus or minus four and a half percentage points.
-
-[00:55:43] Gil Fox:  
-The president is moving on, it seems, planning on sending U.S. troops with a NATO force to Yugoslavia to police a peace treaty if one is negotiated. This is ABC's Barbara Starr in Washington.
+The poll has an error margin of plus or minus four and a half percentage points. The president is moving on, it seems, planning on sending U.S. troops with a NATO force to Yugoslavia to police a peace treaty if one is negotiated. This is ABC's Barbara Starr in Washington.
 
 [00:55:51] Barbara Starr:  
 Under the current plan, the U.S. Marine Corps would send about 2,200 troops into Kosovo for an initial 30-day period. Those troops would not act as peacekeepers, but would only pave the way to provide a secure area for the long-term, larger NATO peacekeeping force to come into Kosovo. That long-term force it could be in Kosovo for three years and could total about 25,000 NATO troops. It could also include about 2,000 to 4,000 U.S. Army ground troops.
@@ -870,10 +867,10 @@ Yeah, but then you see, what's so amazing because I'm also a regressionist is
 Hypnotic regressionist?
 
 [01:20:14] Sylvia Browne:  
-I'm a-
+I'm a hypnotherapist.
 
 [01:20:16] Art Bell:  
-Okay.
+Right, okay.
 
 [01:20:16] Sylvia Browne:  
 And taking people back into, let's say, even past lives or death experience or whatever, and then taking them to the other side, whether they're from, whether they're Islamic, whether they're Christian, whether they're Buddhist, it's amazing to me. Different parts of the world, different parts of the country, even doing it in Kenya, everybody sees, think about the same thing. Now that's just almost out of the realm of, you know, even logical science. Because everybody sees the gorgeous color, the Hall of Wisdom where they go, and no God judges them; they judge themselves. You go back and take them, and you see that they have all written their chart, like you wrote yours, I wrote mine.
@@ -1842,13 +1839,13 @@ Thank you, Art, for giving me the opportunity to speak with you.
 You bet. Take care. East of the Rockies, you're on the air with Sylvia Browne and Art Bell. Good morning.
 
 [02:40:11] Caller 12:  
-Good morning, Sylvia.
-
-[02:40:12] Sylvia Browne:  
-Good.
+Good morning, Sylvia. Good mor-
 
 [02:40:12] Art Bell:  
 Oh, you're going to have to yell at us, son. You're not too loud.
+
+[02:40:14] Sylvia Browne:  
+Mm-hmm.
 
 [02:40:15] Caller 12:  
 Oh, I'm sorry. I seem to have this problem quite a bit with you. I heard you talking earlier about how people would, you know, you would say something and they would say, "Oh, she's a crackpot," whatever. Nice girl, but a little scurvy.
@@ -1998,10 +1995,10 @@ Hi, Art. Hi, Sylvia. I just I want to chime in on what Sylvia was just saying ab
 Sure.
 
 [02:47:48] Caller 13:  
-I'm all for leaving the weather and the planet alone, but I think that if all of your millions of listeners would get together and pray for just to eradicate fear on the planet because it's fear that perpetuates the evil and the
+I'm all for leaving the weather and the planet alone, but I think that if all of your millions of listeners would get together and pray for just to eradicate fear on the planet because it's fear that perpetuates all-
 
 [02:48:02] Sylvia Browne:  
-Prejudice and the
+The evil and the prejudice and the-
 
 [02:48:03] Caller 13:  
 Yeah. That's where it comes from. If we weren't afraid, we wouldn't hurt each other.
@@ -3739,7 +3736,13 @@ Really. I want to talk about that angel picture that you have up on the web.
 Yes, sir.
 
 [04:39:55] Caller 33:  
-I really believe in that. Just two days ago, we were going through Idaho, and there was a lady who was driving a car with a U-Haul and lost control of it on some ice, and the trailer came around and the car flipped three times. And my wife, she hopped out of the truck first. We thought for sure this lady was hurt really bad, and got back to the car. The lady was already starting to get out of the car. No scrapes, no bumps, no bruises, no nothing. It was just really unbelievable that that lady walked away from that car, and I know I was like right behind her, and I had to try to keep my rig under control on the ice and stuff. And I know my angel was with me. Said, "Don't worry, I got-"
+I really believe in that. Just two days ago, we were going through Idaho, and there was a lady who was driving a car with a U-Haul and lost control of it on some ice, and the trailer came around and the car flipped three times. And my wife, she hopped out of the truck first. We thought for sure this lady was hurt really bad, and got back to the car. The lady was already starting to get out of the car. No scrapes, no bumps, no bruises, no nothing. It was just really unbelievable that that lady walked away from that car, and I know I was like right behind her, and I had to try to keep my rig under control on the ice and stuff. And I know my angel was with me.
+
+[04:40:41] Sylvia Browne:  
+Absolutely.
+
+[04:40:42] Caller 33:  
+Said, "Don't worry, I got-"
 
 [04:40:44] Art Bell:  
 Okay.
@@ -3748,7 +3751,7 @@ Okay.
 Before I even hit that car.
 
 [04:40:46] Art Bell:  
-All right, I appreciate the call, sir. We're starting to lose you out there as you're in and out of cells. Ah, I guess I have to. I like your answer, your earlier answer. My big concern has always been why would one guardian angel allow something to happen and intervene in another case? And the answer has got to be that our creator, the God that I do believe is there, is virtually- Yeah, yeah, and so that guardian angel is simply acting in behalf.
+All right, I appreciate the call, sir. We're starting to lose you out there as you're in and out of cells. Ah, I guess I have to. I like your answer, your earlier answer. My big concern has always been why would one guardian angel allow something to happen and intervene in another case? And the answer has got to be that our creator, the God that I do believe is there, is virtually- Yeah, yeah, and so that guardian angel is simply acting in behalf of.
 
 [04:41:21] Sylvia Browne:  
 So people always say, "Well, if I have a guardian angel, why has my life been so lousy?" And I always say to them, "Can you imagine what it would be maybe if you didn't have one?"

@@ -1510,7 +1510,7 @@ I don't recognize that to be factual, in as much as those frequency ranges are b
 But again, it could have an effect on biological things. I mean, ELF in certain ways does, right?
 
 [01:40:13] Joseph A. Resnick:  
-Absolutely, I would agree that it perhaps the intercellular fluid, for example. And if the person had eaten, for example, a high sodium content that day, well, it's common knowledge that the different elements found on the periodic table respond and couple in yield in different frequency ranges. Now, theoretically, if a person had eaten a lot of salt or had a pizza and was impacted somewhere between 70 to 150 hertz, of okay, it might cause something, but we don't know what. And I haven't seen anything to lead me to believe that something like that is taking place. I haven't seen it.
+Absolutely, I would agree that it perhaps the intercellular fluid, for example. And if the person had eaten, for example, a high sodium content that day, well, it's common knowledge that the different elements found on the periodic table respond and couple in yield in different frequency ranges. Now, theoretically, if a person had eaten a lot of salt or had a pizza and was impacted somewhere between 70 to 150 hertz, ELF, okay, it might cause something, but we don't know what. And I haven't seen anything to lead me to believe that something like that is taking place. I haven't seen it.
 
 [01:40:53] Art Bell:  
 How large can we describe HAARP's influence? In is there a way to put a size to it? How big its influence is?
@@ -2143,7 +2143,7 @@ So that's a you know that's verboten. Can't do that unless you have a backup sys
 Well, some of us would complain that that communication is being knocked out by HAARP anyway, right now.
 
 [02:08:20] Joseph A. Resnick:  
-I haven't seen any data to that effect, George.
+I haven't seen any data to that effect, Art.
 
 [02:08:22] Art Bell:  
 Probably not.

@@ -1261,7 +1261,7 @@ No, no, no.
 Is it a temporary?
 
 [01:32:38] Uri Geller:  
-Most watches that are fixed, or through the airwaves, or television, or radio, are fixed for good. Yes, you will find those ones that will suddenly just tick for half an hour and then stop. By the way, you know that I stopped the Big Ben twice, and you know the Big Ben is that's a huge clock.
+Most watches, Art, that are fixed, or through the airwaves, or television, or radio, are fixed for good. Yes, you will find those ones that will suddenly just tick for half an hour and then stop. By the way, you know that I stopped the Big Ben twice, and you know the Big Ben is that's a huge clock.
 
 [01:32:58] Art Bell:  
 It's huge, all right.
@@ -1396,10 +1396,10 @@ I see. So dropped and forgotten.
 Yeah, of course.
 
 [01:41:37] Art Bell:  
-All right. First-time caller line. You're on the air with Uri Geller and Art Bell.
+All right. First-time caller line. You're on the air with Uri Geller and Art Bell. Good morning.
 
-[01:41:40] Caller 5 (Silwan):  
-Good morning, Art. Unbelievable.
+[01:41:41] Caller 5 (Silwan):  
+Art, unbelievable.
 
 [01:41:42] Art Bell:  
 Where are you, sir?

@@ -290,16 +290,22 @@ And I tell you, the guy that you really need to have on your show in these days,
 Mm-hmm. No, haven't heard of him.
 
 [00:28:20] Caller 6 (Gary):  
-Well, he's got his own think tank. He wrote a number of books over the years. Maybe 20 years ago, he wrote a book called Soft Energy Paths, trying to convince government to convert to you know, bio-friendly energy systems, and well, the government is a mule. It's an oil mule, and
+Well, he's got his own think tank. He wrote a number of books over the years. Maybe 20 years ago, he wrote a book called Soft Energy Paths, trying to convince government to convert to you know, bio-friendly energy systems, and he-
 
-[00:28:38] Art Bell:  
-Yeah, this is. I mean, we're going to talk about this tonight, so you know, hang in there. I mean,
+[00:28:33] Art Bell:  
+Well, the government is a mule. It's an oil mule.
+
+[00:28:36] Caller 6 (Gary):  
+Yeah.
+
+[00:28:36] Art Bell:  
+And, uh, yeah, this is. I mean, we're going to talk about this tonight, so you know, hang in there. I mean,
 
 [00:28:42] Caller 6 (Gary):  
-If you ever do a hydrogen show, though, you really should get Lovins on. He, I believe, he got a he got one of those genius.
+If you ever do a hydrogen show, though, you really should get Lovins on. He, I believe, he got a he got one of those genius grants.
 
-[00:28:46] Art Bell:  
-All right, all right, fine. But sir, we'll do something on hydrogen, and we'll do it tonight. So maybe I'll investigate this guy. Send me some email with some contact information.
+[00:28:47] Art Bell:  
+Okay, all right, all right, fine. But sir, we'll do something on hydrogen, and we'll do it tonight. So maybe I'll investigate this guy. Send me some email with some contact information.
 
 [00:28:59] Caller 6 (Gary):  
 Okay.
@@ -2630,16 +2636,16 @@ Well, they showed him driving in it.
 Oh sure. I'm sure he was.
 
 [02:20:05] Caller 17 (Vince):  
-They he claimed that on
+They he claimed that on a fill-up-
 
-[02:20:07] Art Bell:  
-Sir, how did he compress the air?
+[02:20:06] Art Bell:  
+How did he- how did- sir, how did he compress the air?
 
 [02:20:10] Caller 17 (Vince):  
-Well, just like you go up to a filling station and like yeah
+Well, just like you go up to a filling station and like-
 
 [02:20:14] Art Bell:  
-I know but I mean, where did the energy come from to compress the air?
+Yeah, I know but I mean, how- where did the energy come from to compress the air?
 
 [02:20:18] Caller 17 (Vince):  
 Well, obviously from whatever power source powered the gas station, I guess.

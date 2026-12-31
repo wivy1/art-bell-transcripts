@@ -35,7 +35,13 @@ Now you see the bigger picture with what's going to occur with Clinton. Do you s
 I mean, here we are tonight with Monica Lewinsky having not made a deal yet with the special prosecutor, and if you were to call it tonight, you'd say, well, he's not going to get forced from office because of this, probably. Even though you know it could obviously go the wrong way very quickly. As of tonight, you would have to say, I doubt he'll be forced from office by Monica Lewinsky.
 
 [00:05:09] Sean David Morton:  
-Well, it's going to be an accumulation. It's what I initially talked about on your program when we were last on December 28th, that it's only it's going to be like watching a man fall off a cliff in a Charlie Chaplin movie. He's literally going to on his way down, literally hit every bump and cliff on the way that you can possibly strike before this before he hits bottom. And the thing is, is that is that when I was talking about his election all the way back in 1992, some interesting things that I saw. I saw and just to give you the whole range of the prediction, you know, to let you judge what's coming true and what isn't. I saw him as being the last elected president of the United States. Whether or not that's going to happen, I don't know. It depends on you know how if the country falls apart by the year 2000 or not, or what's going to happen economically, with some other things that hopefully we'll talk about later. I saw an accident directly after his inauguration that involved him getting out of a cart or a vehicle of some kind that that damaged his knee and his shin, and that was interestingly enough after his second inauguration, not after the first one. That's right. But there's another thing as well: is that Clinton was inaugurated the second time under what astrologically is called, or should I say, astronomically as well, is called a void of course moon. And how this works is that the moon, very much like the sun, moves through the ecliptic in the sky through the zodiac or zoo of animals as it's called, and the moon has a rather erratic orbit. And what happens is, is that when the moon is void of course, it means it's between two astrological signs. In this case, it was at a very specific degree, directly between Gemini and Cancer. This was the worst, worst, worst place. And I would have thought that because Hillary is interested in a lot of this, and of course Clinton is interested in astrology, that he would have found some excuse to be late, even by 15 or 20 minutes or so, and he could avoided this horrible aspect that came in. He was actually that particular degree that he was inaugurated on the second time is almost the exact same degree that Nixon was inaugurated in 1973. And you're seeing a lot of very interesting parallels. I mean,
+Well, it's going to be an accumulation. It's what I initially talked about on your program when we were last on December 28th, that it's only it's going to be like watching a man fall off a cliff in a Charlie Chaplin movie. He's literally going to on his way down, literally hit every bump and cliff on the way that you can possibly strike before this before he hits bottom. And the thing is, is that is that when I was talking about his election all the way back in 1992, some interesting things that I saw. I saw and just to give you the whole range of the prediction, you know, to let you judge what's coming true and what isn't. I saw him as being the last elected president of the United States. Whether or not that's going to happen, I don't know. It depends on you know how if the country falls apart by the year 2000 or not, or what's going to happen economically, with some other things that hopefully we'll talk about later. I saw an accident directly after his inauguration that involved him getting out of a cart or a vehicle of some kind that that damaged his knee and his shin, and that was interestingly enough after his second inauguration, not after the first one.
+
+[00:06:18] Art Bell:  
+That's right.
+
+[00:06:20] Sean David Morton:  
+But there's another thing as well: is that Clinton was inaugurated the second time under what astrologically is called, or should I say, astronomically as well, is called a void of course moon. And how this works is that the moon, very much like the sun, moves through the ecliptic in the sky through the zodiac or zoo of animals as it's called, and the moon has a rather erratic orbit. And what happens is, is that when the moon is void of course, it means it's between two astrological signs. In this case, it was at a very specific degree, directly between Gemini and Cancer. This was the worst, worst, worst place. And I would have thought that because Hillary is interested in a lot of this, and of course Clinton is interested in astrology, that he would have found some excuse to be late, even by 15 or 20 minutes or so, and he could avoided this horrible aspect that came in. He was actually that particular degree that he was inaugurated on the second time is almost the exact same degree that Nixon was inaugurated in 1973. And you're seeing a lot of very interesting parallels. I mean,
 
 [00:07:32] Art Bell:  
 Okay, that is numerology slash astrology, isn't it?
@@ -433,7 +439,13 @@ Sure.
 I've actually was kind of it was kind of a shock for me to see Stanton on there because I didn't.
 
 [00:41:26] Art Bell:  
-Well, I covered that base. I picked up the phone called Stanton. I said, "Then my God, what have you done? What's going on here?" He said, "You know what? I haven't even seen the program." He said, "They brought me down there and they had me comment on abduction, which I did. Right. And then they took that and they interspersed my comments where they seemed relevant throughout the program. So I guess what they did was legit, but not really ethical. And Stanton says he's taken all kinds of hits and heat over this whole thing. They're attacking him like crazy.
+Well, I covered that base. I picked up the phone called Stanton. I said, "Then my God, what have you done? What's going on here?" He said, "You know what? I haven't even seen the program." He said, "They brought me down there and they had me comment on abduction, which I did."
+
+[00:41:40] Sean David Morton:  
+Right.
+
+[00:41:41] Art Bell:  
+"And then they took that and they interspersed my comments where they seemed relevant throughout the program." So I guess what they did was legit, but not really ethical. And Stanton says he's taken all kinds of hits and heat over this whole thing. They're attacking him like crazy.
 
 [00:41:59] Sean David Morton:  
 Well, it's kind of odd because I'd never seen, you know, I understood that Stanton was a you know was a researcher of you know Roswell and Bentwaters case and some other things. I didn't realize that I'd never seen Stanton ever do anything as far as interviewing abductees or contactees. You know, I'd always thought that he'd been more in the research field of coming up with government documents and all that. So it was kind of shock for me to see Stanton commenting on abductees because I wasn't I didn't realize that that was a field of his expertise.
@@ -532,7 +544,13 @@ The military-industrial complex depends on it.
 Yes.
 
 [00:54:39] Art Bell:  
-All right. Moving along, the Millennium Crash. Now, one night I put in the year 2000 into my computer. Yes, I did not reboot the computer, which everybody said would have been a tragic mistake. I just let it sit there and let the time hack go on my photograph. It went up there to show everybody it could be done. But I'm being told now that this is a really serious problem, and that when the clock clicks and it becomes 2000, computers everywhere are going to go bonkers. What's going to happen?
+All right. Moving along, the Millennium Crash. Now, one night I put in the year 2000 into my computer.
+
+[00:54:49] Sean David Morton:  
+Yes.
+
+[00:54:49] Art Bell:  
+I did not reboot the computer, which everybody said would have been a tragic mistake. I just let it sit there and let the time hack go on my photograph. It went up there to show everybody it could be done. But I'm being told now that this is a really serious problem, and that when the clock clicks and it becomes 2000, computers everywhere are going to go bonkers. What's going to happen?
 
 [00:55:10] Sean David Morton:  
 Well, it's not just it's not the year 2000. Actually, it's going to be for 37 states that actually have the older mainframe computers. It's actually going to be July 1 of 1999, which is when their fiscal year begins.
@@ -565,7 +583,25 @@ Yeah, but here's the trick, though. What are they going to use? You know, everyb
 So in other words, those of us who want to continue to exist will take the number.
 
 [00:58:52] Sean David Morton:  
-Yes. Well, this is where it gets even stranger, Art, is the computers that they have out of Area 51. The supercomputers. Right. Are called beast computers, and the reason that they're called beast computers is because it stands for Battle Engagement Area Simulation and Tracking. And the Battle Engagement Area Simulation and Tracking computers are space based, and what they do is that they are designed to track troops on the ground, so that they put the chip in your buttocks, or usually, actually, they put it in the back of your hand or your forehead. And the reason the chip goes there is because the galvanetic responses of the skin, your body changes temperature more frequently in those two areas, the back of the hand and the forehead. Right. It's the body changes in temperature that actually power the chip. So what happens is that the chips are actually called marks, M-A-R-C-C, which is multiple automated readout computer chip. This is what these things are called. They're also called tessera, and the tessera was a slave tag. It's where we get the word boss from, or to emboss someone into service. The tessera systems were used in the Roman Empire. That when you became a slave, you got your hair shaved off. They took away your shoes, and then you had to wear a tessera or a tag showing whose house you belonged to, in order or whose slave you were, in essence, in order to be able to travel within the Roman Empire, run your errands on a day-to-day basis. So the tessera system that goes to the battle engagement area simulation tracking computers that goes to the mark chips specifically were designed initially for the military because they put these things usually behind the carotid artery for black berets or Navy SEALs or airborne rangers. And when you go into like Iraq for a wet operation, let's say you're wounded, they can track you with the chip to get you out. Once, let's say you're unconscious, they put a laser gun up to the side of your head. They hit it. They come up with all of your medical records so that an evac doctor can treat you right away. It can be used as a communications device, or if you're captured and they want plausible deniability, it pops open and there's a corrosive acid in it that burns through the carotid artery, and then your head just floods with blood and poof, you're done. You're instantly disposable military hardware.
+Yes. Well, this is where it gets even stranger, Art, is the computers that they have out of Area 51. The supercomputers
+
+[00:58:59] Art Bell:  
+Right.
+
+[00:58:59] Sean David Morton:  
+Are called beast computers, and the reason that they're called beast computers
+
+[00:59:02] Art Bell:  
+I know.
+
+[00:59:03] Sean David Morton:  
+Is because it stands for Battle Engagement Area Simulation and Tracking. And the Battle Engagement Area Simulation and Tracking computers are space based, and what they do is that they are designed to track troops on the ground, so that they put the chip in your buttocks, or usually, actually, they put it in the back of your hand or your forehead. And the reason the chip goes there is because the galvanetic responses of the skin, your body changes temperature more frequently in those two areas, the back of the hand and the forehead.
+
+[00:59:30] Art Bell:  
+Right.
+
+[00:59:31] Sean David Morton:  
+And it's the body changes in temperature that actually power the chip. So what happens is that the chips are actually called marks, M-A-R-C-C, which is multiple automated readout computer chip. This is what these things are called. They're also called tessera, and the tessera was a slave tag. It's where we get the word boss from, or to emboss someone into service. The tessera systems were used in the Roman Empire. That when you became a slave, you got your hair shaved off. They took away your shoes, and then you had to wear a tessera or a tag showing whose house you belonged to, in order or whose slave you were, in essence, in order to be able to travel within the Roman Empire, run your errands on a day-to-day basis. So the tessera system that goes to the battle engagement area simulation tracking computers that goes to the mark chips specifically were designed initially for the military because they put these things usually behind the carotid artery for black berets or Navy SEALs or airborne rangers. And when you go into like Iraq for a wet operation, let's say you're wounded, they can track you with the chip to get you out. Once, let's say you're unconscious, they put a laser gun up to the side of your head. They hit it. They come up with all of your medical records so that an evac doctor can treat you right away. It can be used as a communications device, or if you're captured and they want plausible deniability, it pops open and there's a corrosive acid in it that burns through the carotid artery, and then your head just floods with blood and poof, you're done. You're instantly disposable military hardware.
 
 [01:01:04] Art Bell:  
 So in other words, this great crisis that people have talked to me about for so long that will cause us all to willingly, in quotes, take the number, is no great mystery at all. As a matter of fact, we know about it right now. We know when it's going to occur, and we know the net effect of the crisis, and we're all going to take that number.
@@ -706,7 +742,13 @@ Okay.
 Here is another fax. Somebody very much enjoying the show. Asking Sean, please discuss your soon to be released book, Area 51 Nightmare in Dreamland. What exactly is covered in the book, and what is the thesis?
 
 [01:16:41] Sean David Morton:  
-Oh well, gosh, I've been working on this book for about a year now. It's being published by M. Evans. I'm about three weeks away from finally completing the book itself. The thesis of the book is was just when I we'd originally interviewed Bob Lazar directly after, who was the scientist who defected from Area 51, right after George Knapp got through with him in well in '89. Right. We spoke to him about three months later. Interviewed Lazar, and it took about a year for me to then go out to Area 51. I took the L.A. Times out there with me. It was February, Wednesday night, February 26th of 1991. I'd never seen a UFO before in my life, and you know we had one of these craft literally swoop over the car, almost hit the car in the middle of the road. And myself and a friend of mine ran after this thing in the desert, and had quite an experience watching this. And of course, over the course of between 1991 and 19 middle of early part of 1993, we began to get so many people that wanted to go out there with us that we would go out on Wednesday nights. We would camp out right near the military border, and from about 6:30 to 9:30, the military would then put on a show in which there were discs that were skipping up and down the valley and doing all kinds of maneuvers.
+Oh well, gosh, I've been working on this book for about a year now. It's being published by M. Evans. I'm about three weeks away from finally completing the book itself. The thesis of the book is was just when I we'd originally interviewed Bob Lazar directly after, who was the scientist who defected from Area 51, right after George Knapp got through with him in well in '89.
+
+[01:17:04] Art Bell:  
+Right.
+
+[01:17:04] Sean David Morton:  
+We spoke to him about three months later. Interviewed Lazar, and it took about a year for me to then go out to Area 51. I took the L.A. Times out there with me. It was February, Wednesday night, February 26th of 1991. I'd never seen a UFO before in my life, and you know we had one of these craft literally swoop over the car, almost hit the car in the middle of the road. And myself and a friend of mine ran after this thing in the desert, and had quite an experience watching this. And of course, over the course of between 1991 and 19 middle of early part of 1993, we began to get so many people that wanted to go out there with us that we would go out on Wednesday nights. We would camp out right near the military border, and from about 6:30 to 9:30, the military would then put on a show in which there were discs that were skipping up and down the valley and doing all kinds of maneuvers.
 
 [01:17:54] Art Bell:  
 That's right.
@@ -1242,10 +1284,10 @@ Sure.
 I was wondering, do you think any of that has to do with what's going on with the quarantine that they've imposed on us here on Earth? This you know with NASA and all that stuff, and what's going on with the
 
 [02:01:52] Art Bell:  
-Well, we really already answered that question. Yeah. The quarantine, if you want to think of it as a quarantine, and I guess you can, is because we really have all the technology that will allow us to move as we will anyway.
+Well, we really already answered that question. Yeah. The quarantine, if you want to think of it as a quarantine, and I guess you can, is because we really have all the technology that will allow us to move as we will anyway. We're on the moon already, you said?
 
-[02:02:06] Sean David Morton:  
-We're on the moon already. You said yes, and I think that's what Area 51 and Pine Gap and all these top-secret bases are all about. That we're freely coming and going from the moon using this technology, and that there are bases on the backside, and you know there's Tycho Brahe, King Crater, you know there's bases all over the moon and structures, and I think we've reactivated ancient structures that have been there for a long time.
+[02:02:09] Sean David Morton:  
+Yes, and I think that's what Area 51 and Pine Gap and all these top-secret bases are all about. That we're freely coming and going from the moon using this technology, and that there are bases on the backside, and you know there's Tycho Brahe, King Crater, you know there's bases all over the moon and structures, and I think we've reactivated ancient structures that have been there for a long time.
 
 [02:02:29] Art Bell:  
 You know, it's interesting. I got a call from John Lear the other day. John-
@@ -1443,7 +1485,13 @@ And, Art, if I could, I wanted to make a quick statement about one of the abduct
 All right.
 
 [02:16:43] Caller 10 (Mel):  
-I did a reversal on that, and you would not believe how many reversal statements I got out of that. You should have some of that reversed for yourself. Depend on it. Okay. Also, Sean, I wanted to ask about. It seemed like a lot of the sightings and abductions that I've seen from my own experience, not that I have been abducted or had any sightings myself, but it seems like a lot of them are coming from near large bodies of water, and wondered if you had any statements on that and the shape of the ships you said were in the shape of alpha and omega.
+I did a reversal on that, and you would not believe how many reversal statements I got out of that. You should have some of that reversed for yourself.
+
+[02:16:52] Art Bell:  
+Depend on it.
+
+[02:16:54] Caller 10 (Mel):  
+Okay. Also, Sean, I wanted to ask about. It seemed like a lot of the sightings and abductions that I've seen from my own experience, not that I have been abducted or had any sightings myself, but it seems like a lot of them are coming from near large bodies of water, and wondered if you had any statements on that and the shape of the ships you said were in the shape of alpha and omega.
 
 [02:17:18] Sean David Morton:  
 Yes,
@@ -1476,10 +1524,28 @@ In some instances, the only thing I can say is that it's- is that the planet its
 So at some point, the future is malleable, but by the time you generally see it and make a prediction, it's a done deal.
 
 [02:21:30] Sean David Morton:  
-Yes, I wouldn't say that. I wouldn't say that is set in stone. I would say that there that we have already managed to change time substantially from 1993 on, from 1989 on. I mean, there was a reality in which we had the a very real aspect of the Edgar Cayce predictions of the entire West Coast falling into the ocean. That is no longer happening anymore, and I believe it's happening because humanity has woken up in spirit. We've woken up in our hearts. We've woken up more and more to our relationships with God and the Creator and each other. And I think that the greatest thing is, is that mankind's destiny is back in his own hands. But that's Sean. The bad news as well.
+Yes, I wouldn't say that. I wouldn't say that is set in stone. I would say that there that we have already managed to change time substantially from 1993 on, from 1989 on. I mean, there was a reality in which we had the a very real aspect of the Edgar Cayce predictions of the entire West Coast falling into the ocean. That is no longer happening anymore, and I believe it's happening because humanity has woken up in spirit. We've woken up in our hearts. We've woken up more and more to our relationships with God and the Creator and each other. And I think that the greatest thing is, is that mankind's destiny is back in his own hands. But that's
+
+[02:22:09] Art Bell:  
+Sean.
+
+[02:22:10] Sean David Morton:  
+Also the bad news as well.
 
 [02:22:11] Art Bell:  
-That's it, my friend. We're out of time. Another incredible program, maybe the best we've ever done. Thank you, and you are. And good night.
+That's it, my friend. We're out of time.
+
+[02:22:12] Sean David Morton:  
+Thank you.
+
+[02:22:12] Art Bell:  
+Another incredible program, maybe the best we've ever done. Thank you.
+
+[02:22:16] Sean David Morton:  
+Thank you, Art.
+
+[02:22:17] Art Bell:  
+And good night.
 
 [02:22:17] Sean David Morton:  
 Good night, America.

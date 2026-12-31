@@ -1067,10 +1067,10 @@ Yeah, well, and you know, it's funny. Let me very quickly. I always hate to be p
 Right.
 
 [01:55:00] Robert Morning Sky:  
-Frankly, I would just as soon right now go back to the old ways, go back to the old traditions. Once again, allow for the duality of the Great Spirit, not just the male essence, but to bring in most definitely the female essence. Return to that old way, and then, frankly, when it's over, I would like to go to the Pleiades. I'd like to go to the stars of Orion. I'd like to go somewhere else. This one here, I hate to sound flip, but been there, done that.
+Frankly, I would just as soon right now go back to the old ways, go back to the old traditions. Once again, allow for the duality of the Great Spirit, not just the male essence, but to bring in most definitely the female essence. Return to that old way, and then, frankly, when it's over, I would like to go to the Pleiades. I'd like to go to the stars of Orion. I'd like to go somewhere else. This one here, I hate to sound flip, but been there, done that. Like to go on somewhere else.
 
 [01:55:31] Art Bell:  
-No, I know, but see, you're talking about graduation, and the way I see it right now, we're flunking. Oh, west of the Rockies, you're on the air with Robert Morning Sky. Hello.
+Yeah, I know, but you're- see, you're talking about graduation, and the way I see it right now, we're flunking. Oh, west of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [01:55:40] Caller 6:  
 Yes, I had a question for him.
@@ -1621,7 +1621,7 @@ All right, let me just take one quick break to say this before we continue.
 I'm not even going to describe the Alaska cruise to you. August 23rd, we're going to Alaska in the best, I think the best Alaskan cruise ever devised by anybody ever. If you would like to come with us, they now have a way for you to finance immediately your trip because it's on the Princess Lines. And so they have this immediate way to finance. If you're interested in coming on the trip, there are two phone numbers. East of the Rockies, call 800-633-2732. That's 1-800-633-2732. West of the Rockies, it's 1-800-848-7120. And I say this because, you know, we're about to run out of space. We're almost booked. West of the Rockies. Quickly call in the morning, 1-800-848-7120.
 
 [02:31:57] Art Bell:  
-Back now to the lines, first-time caller line. You're on the air with Robert Morning Sky.
+Back now to the lines, first-time caller line. You're on the air with Robert Morning Sky. Hello.
 
 [02:32:02] Caller 18:  
 Hi, how are you doing, Art?
@@ -2271,8 +2271,8 @@ Expand on it. I want to.
 [03:01:05] Art Bell:  
 No, I think that the creative force, as you consider it, would contain, if in fact I led him in that direction, compassion, nurturing, a lot of things that people would attribute to a feminine characteristic. No, I have no problem with that at all.
 
-[03:01:30] Caller 27 (Ten):  
-That's all I wanted to say. Was good. I think a lot of people do have trouble, though, viewing God in different, you know, other than a patriarchal, stern policeman type manner.
+[03:01:28] Caller 27 (Ten):  
+Good. That's all I wanted to say was "good." I think a lot of people do have trouble, though, viewing God in different, you know, other than a patriarchal, stern policeman type manner.
 
 [03:01:43] Art Bell:  
 Well, I think it just has to do with the images that we have created. God as an old guy with a white beard, you know.

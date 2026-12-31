@@ -29,7 +29,7 @@ Well, it's great, and you know, last week on Dreamland, as we keep trying to sta
 And the paranormal, too-the whole huge complex UFO phenomena, which now is featuring the possibility that we're actually being introduced to other life forms through autopsies that the government has hidden.
 
 [00:04:00] Art Bell:  
-Before, and I know you're going to head away from this topic quickly because you've got something else. But before we leave the subject of the autopsy, we were talking, and I think we had to share this with the audience. I've had various faxes saying, "Well, you know, this didn't look right" or "That didn't look right." But Linda, so far, and I have a big information base, and so do you. Not one person has shot a big hole into the alien autopsy film as seen thus far. Not one big hole.
+Before, and I know you're going to head away from this topic quickly because you've got something else. But before we leave the subject of the autopsy, we were talking, and I think we ought to share this with the audience. I've had various faxes saying, "Well, you know, this didn't look right" or "That didn't look right." But Linda, so far, and I have a big information base, and so do you. Not one person has shot a big hole into the alien autopsy film as seen thus far. Not one big hole.
 
 [00:04:30] Linda Moulton Howe:  
 Right, and since I interviewed London music video producer Ray Santilli for Dreamland last week about the alleged Socorro, New Mexico UFO crash and retrieval of humanoid bodies, both dead and alive, on a date of June 3rd, 1947, completely different from the July 1947 Roswell crash, I've received off-the-record communications from three people who say the autopsy film is real. One communicator said that in his work for the government, that he had read classified government documents about both Corona, New Mexico, and a completely different flying saucer crash. Flying saucer being the term used in the '40s, located between Socorro and Magdalena, which is where the cameraman associated with the Ray Santilli film says he photographed both three live aliens and a dead one and a silver disc. This contact said that he has actually seen film from the Corona, New Mexico crash site on the Mac Brazel ranch and emphasized that the non-human beings there were quite different than the Socorro humanoids. He said the Corona crash site beings had very large heads with eyes like a cat or reptile, meaning vertical slit pupils, and that the hands had four long fingers, not six fingers as the humanoids have in the Socorro autopsy. So each week, more circumstantial information piles up to support reports that there have been several different UFO crash sites and retrievals since the 1940s.
@@ -560,7 +560,7 @@ Operations per second. What it is actually is using the new Pentium Pro chip, an
 Elton, at some point there or in the future, do you consider it possible that we will, in effect, in effect, create a being, life?
 
 [00:44:14] Elton Elliott:  
-May be. It may be possible. It may be possible to create something like that. The reason why I hesitate is because I listened to Mr. Osmond talking last week.
+May be. It may be possible. It may be possible to create something like that. The reason why I hesitate is because I listened to Mr. Ostman talking last week.
 
 [00:44:31] Art Bell:  
 That's right.
@@ -662,13 +662,19 @@ Curious, you know, do you consider this a devolution or evolution of humanity?
 Mm-hmm. Good question.
 
 [00:48:36] Elton Elliott:  
-Well, that's a very good question. A lot of it's going to depend upon what we do with this technology. Okay. Of I I think I think anything like this, like I said, that's this powerful, has the chance to be used by their ill gain or good gain.
+Well, that's a very good question. A lot of it's going to depend upon what we do with this technology. Okay. Of I I think I think anything like this, like I said, that's this powerful, has the chance to be used for either -
 
-[00:48:53] Caller 4:  
-Okay,
+[00:48:51] Art Bell:  
+Good -
 
-[00:48:54] Elton Elliott:  
-But I would say I would say right now that that change is a very unsettling thing. The older you get in life, the more that that the things you remember as a child are comforting to you, and nanotechnology promises radical change and change that that could happen on the order of not years but days, minutes, hours. That's the thing I'm. That's the thing I'm really the most worried about.
+[00:48:51] Elton Elliott:  
+- ill gain or good gain.
+
+[00:48:53] Art Bell:  
+Mm-hmm.
+
+[00:48:53] Elton Elliott:  
+Okay. But I would say I would say right now that that change is a very unsettling thing. The older you get in life, the more that that the things you remember as a child are comforting to you, and nanotechnology promises radical change and change that that could happen on the order of not years but days, minutes, hours. That's the thing I'm. That's the thing I'm really the most worried about.
 
 [00:49:23] Art Bell:  
 All right, east of the Rockies. We don't have a lot of time. If you have a quick question, where are you calling from, please?

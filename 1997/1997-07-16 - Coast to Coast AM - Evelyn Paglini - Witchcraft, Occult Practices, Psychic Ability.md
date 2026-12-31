@@ -41,7 +41,7 @@ Ah, what, Evelyn, is natural magic? What do you mean by that?
 Well, natural magic is that God has given us many tools to use. Of course, the first and foremost is the power of our own mind, but also you have the psychology of color, because color has a vibration, and if you are able to tap into the vibration of color, and we live in color, we are surrounded by color, we are influenced by color.
 
 [00:11:25] Art Bell:  
-Indeed we are. Yes, it's all around us.
+Indeed. Indeed we are. Yes, it's all around us.
 
 [00:11:29] Evelyn Paglini:  
 And most people don't understand that there is a particular vibration that is attributed to each color of the spectrum, and so therefore, like say, you wanted to empower yourself, say you had a very rough day and you're very tired, and you needed to go out that evening, and yet you said, "Where am I going to find the energy?"
@@ -1274,7 +1274,7 @@ I see. But when he said Wiccan,
 Which is the craft of the wise, because I am a practitioner of natural magic, I would indeed have to say that I am Wiccan.
 
 [01:59:18] Caller 4:  
-I see. My other question is, how do you feel about the new pagan movement and all the different sorts of groups and practices that are defining themselves as?
+I see. My other question is, how do you feel about the new pagan movement and all the different sorts of groups and practices that are defining themselves as Wiccan?
 
 [01:59:30] Evelyn Paglini:  
 I think it's wonderful. As long as people's soul is on an evolutionary positive cycle of growth, getting back to nature and the elements is positive. Yes, and I don't care if it's Dianic or Gardnerian or Saxon or Hecate. I don't care what it is, as long as you get back to nature and the elements, and as long as you have spiritual growth and balance within your soul, then you're fine. There are many paths that lead to God. You know, Some go around the mountain, some go through the mountain, some go over a mountain, and there are those who know there's no mountain there at all.

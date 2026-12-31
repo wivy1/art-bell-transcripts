@@ -648,7 +648,7 @@ It does seem that way, doesn't it?
 I don't know. I feel so lost. I feel the what can we do? You know what can we do? And that's main.
 
 [01:15:30] Art Bell:  
-If I had the answers,
+If I had the answers, Tara, I-
 
 [01:15:32] Caller 13 (Tara):  
 I wish somebody did.
@@ -693,13 +693,19 @@ Well, I'd advise everybody to read it. If it's as true as this guy says it is, t
 Well, Ken, if they don't have them yet, even if that's not yet absolutely true, we all know they're going to have them. They're going to lay their hands on either nuclear devices or some sort of biological weapon that would be a weapon of mass destruction. And does anybody out there, including you, doubt for one second that if they had them, they'd use them?
 
 [01:17:51] Caller 14 (Ken):  
-Well, they're very patient. Like that woman was just saying. Like he's spending billions to set this up, according to his book, and like it took him eight years to hit the towers again. I think he said it took him two years to plan the Cole bombing, and the five years to plan the bombing in Kenya. And with the money he's spending, he wants it to be simultaneous. Like he wants it, so he can take the Western economy right out of the picture.
+Well, they're very patient. Like that woman was just saying. Like he's spending billions to set this up, according to his book, and like it took him eight years to hit the towers again. I think he said it took him two years to plan the Cole bombing, and the five years to plan the bombing in Kenya. And with the money he's spending, he wants it to be simultaneous. Like he wants it, so he can take the Western economy right out of the picture, eh?
 
 [01:18:18] Art Bell:  
 Well, it's going to be hard to top 9/11, but I guess that's what they're working on.
 
 [01:18:22] Caller 14 (Ken):  
-Yeah, like I would like if people want to know about the interconnection, the inner workings of the Al Qaeda. This guy, I listened to him Coast to Coast there, and he said he couldn't sleep nights for what he knew. You know, and so you know, he sounded very sincere.
+Mm-hmm. Yeah, like I would like if people want to know about the interconnection, the inner workings of the Al Qaeda. This guy, I listened to him Coast to Coast there, and he said he couldn't sleep nights for what he knew. You know, and so-
+
+[01:18:40] Art Bell:  
+Mm-hmm.
+
+[01:18:40] Caller 14 (Ken):  
+You know, he sounded very sincere.
 
 [01:18:43] Art Bell:  
 Well, I believe it, Ken, and I think that, as I mentioned, if it's not a nuclear device, and it may well be, if it's not a nuclear device, then it's going to be some sort of biological agent. And do any of you doubt? I mean, people who are willing to strap dynamite on their chest and then blow up a restaurant full of Westerners or whatever else they're blowing up-these kinds of people would not hesitate one second to take a biological agent, nuclear device, set it off, and kill as many of us as they're able to. And I really don't think any of you out there doubt that, do you? It's just how we approach the problem. That's where we differ. From Manila in the Philippines. I'm Art Bell.
@@ -1775,10 +1781,16 @@ Okay.
 So anyway, you were going to comment on what you called the children.
 
 [02:06:22] Caller 20 (Eric):  
-Yes, well, because they didn't fit the psychology of what a Satanist would be. The psychology of a Satanist is power, and the and it is a power with either knowledge or physical strength. And so, if they were true Satanists, they would have been bombarding you with knowledge, and when they didn't,
+Yes, well, because they didn't fit the psychology of what a Satanist would be. The psychology of a Satanist is power, and the and it is a power with either knowledge or physical strength. And so, if they were true Satanists, they would have been bombarding you with knowledge, and when they didn't-
+
+[02:06:46] Art Bell:  
+I don't know.
+
+[02:06:47] Caller 20 (Eric):  
+And-
 
 [02:06:48] Art Bell:  
-And we'll just call them the children of the corn. Well, all right, Eric. I hope that a little bit of hot air that you breathed into the vial did not, in fact, contain your soul. But I wouldn't take any bets on it. $215, just not. I don't think this is a good deal. Souls should be worth more than that. They definitely should be worth more than that. All right. Well, so we're looking for people who have sold their soul to the devil, and I'm shocked that we've found this many of them already. Here, I said I really didn't see any of the lines; just were jam packed full, and are jam packed full. And it's amazing to me that that many people have done it. I mean, even if you're not sure about spirituality, if you're not sure about religion, if you're not sure about a greater power, you've got to have some doubts. That's what being agnostic is all about, right? You're not really sure. So, gosh, I don't know. All right, let's jump to something else here. Let's go to well, let's see. I've got times here. Who's been waiting the longest? It looks like perhaps Mike in New Mexico on Wildcard Number Four. You're on the air. Hello.
+We'll just call them the children of the corn. Well, all right, Eric. I hope that a little bit of hot air that you breathed into the vial did not, in fact, contain your soul. But I wouldn't take any bets on it. $215, just not. I don't think this is a good deal. Souls should be worth more than that. They definitely should be worth more than that. All right. Well, so we're looking for people who have sold their soul to the devil, and I'm shocked that we've found this many of them already. Here, I said I really didn't see any of the lines; just were jam packed full, and are jam packed full. And it's amazing to me that that many people have done it. I mean, even if you're not sure about spirituality, if you're not sure about religion, if you're not sure about a greater power, you've got to have some doubts. That's what being agnostic is all about, right? You're not really sure. So, gosh, I don't know. All right, let's jump to something else here. Let's go to well, let's see. I've got times here. Who's been waiting the longest? It looks like perhaps Mike in New Mexico on Wildcard Number Four. You're on the air. Hello.
 
 [02:08:06] Caller 21 (Mike):  
 Hi. Yeah, I just called about the fiber optics earlier in the show.
@@ -2303,10 +2315,10 @@ We don't need the details. I mean, orgies. Yeah. I suppose all that goes on. I d
 Yeah, just I agree with that one caller, that couple. Well, basically, what it is, it's the Ten Commandments in reverse, and you do have to perform homosexual acts and abuse children. Anton LaVey.
 
 [02:29:14] Art Bell:  
-Oh my
+Oh my God!
 
 [02:29:14] Caller 25 (Tammy):  
-Anton LaVey, the creator of the Satanic Bible and the Church of Satan, castrated his son at the age of 15. Well, his son is now a preacher, and Satan will lie to his followers and you know say that they're going to be his right-hand man when in fact they're going to burn in hell like the rest of them.
+Creator- Oh, Anton LaVey, the creator of the Satanic Bible and the Church of Satan, castrated his son at the age of 15. Well, his son is now a preacher, and Satan will lie to his followers and you know say that they're going to be his right-hand man when in fact they're going to burn in hell like the rest of them.
 
 [02:29:33] Art Bell:  
 Well, you know that's exactly what she said. You know that she was going to be his special assistant, not down in the burning pit of sewage with all the rest of the average sellers.

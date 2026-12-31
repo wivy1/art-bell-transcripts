@@ -429,6 +429,9 @@ I didn't know it was going to be on so quick.
 [00:39:10] Art Bell:  
 Nobody ever does.
 
+[00:39:11] Caller 8:  
+I know.
+
 [00:39:11] Art Bell:  
 I don't screen calls.
 
@@ -931,7 +934,13 @@ And which is all you know, all true and well as far as the training goes. But so
 That's right.
 
 [01:10:32] Caller 13:  
-And those are two two times that you don't know what to expect. And adrenaline does get going, and sometimes you know you get a little carried away, imagination carried away. You know, as far as what to expect. Now, I don't agree totally with what the officers did. However, that can be expected from quite a few police officers. With the job that they got is very stressful and very thankless. On top of that, I know. And comment I'd like to make about this border deal, you know, it can be stopped by putting up a wall. There's no doubt about that.
+And those are two two times that you don't know what to expect. And adrenaline does get going, and sometimes you know you get a little carried away, imagination carried away. You know, as far as what to expect. Now, I don't agree totally with what the officers did. However, that can be expected from quite a few police officers. With the job that they got is very stressful and very thankless on top of that.
+
+[01:11:06] Art Bell:  
+I know.
+
+[01:11:06] Caller 13:  
+And a comment I'd like to make about this border deal, you know, it can be stopped by putting up a wall. There's no doubt about that.
 
 [01:11:15] Art Bell:  
 I know there is. And somebody, I got a fax. While we're on the subject, before you leave that, somebody, faxed me here. Let me get to it. Yeah, here it is, quoting you: "Secure our borders. Federal effort should be used, and why not? Then, when confronted with a remedy of drying up jobs for illegals by jail or fines on employers, you stupidly and hypocritically explain how illegal immigration labor is needed in our economy." No, it is not hypocritical, and yes, we can have both a wall and people who come and do those kinds of jobs. There is there is not a hypocrisy here. We can let those people in. It's just that we have every right to know who they are, where they're going, where they're going to be working, and what they're going to be doing. I'm not saying don't let them in. I'm just saying know who's coming and going.
@@ -994,7 +1003,10 @@ Well, there's all kinds of radio out there, isn't there? And that's what makes t
 Well, I just want to say thank you and let you know that you are well appreciated here in Nashville.
 
 [01:15:38] Art Bell:  
-Thank you, my friend. Take have a good day, sir.
+Thank you, my friend. Take care.
+
+[01:15:39] Caller 14 (Chris):  
+Have a good day, sir.
 
 [01:15:40] Art Bell:  
 WWTN, it's a monster, hundred thousand watts in Nashville, covers several states. As a matter of fact, now this - that's what makes the world go round. This particular brand of radio is a little different, tailored to a night audience, and night audiences are a little different, or even a lot different than the daytime people. It's one of the things they-they wrote about in the- there was a long article in the Detroit News the other day, and they covered us as well. And that was the angle they took, or part of the angle they took. You know, Voices in the Night-I believe it was called in Detroit-and I was one of those described. And it really is true. Nighttime is different. Now I've been doing this so long that I wouldn't know how to do anything else, and I doubt that it would play during the day. It might. I don't know. I don't have any urge to even find out. Kind of like it just the way it is. People have a little more time to think at night about subjects that are a little more esoteric. They can let go a little more, and you know they're not as distracted by what goes on during the day-the constant drumbeat of phone calls and fax machines going off and all the rest of it. On my international line, you are on the air. Hello. Hi.
@@ -1417,7 +1429,13 @@ Basically, the outer wall of it is comprised of magnets.
 Yes.
 
 [01:37:24] Caller 20 (Scott):  
-As well as the central object that creates the propulsion. Now, what happens is a change in pressure causes it to move. Oh, this is excellent. Magnetic pressure.
+As well as the central object that creates the propulsion. Now, what happens is a change in pressure causes it to move.
+
+[01:37:36] Art Bell:  
+Oh, this is excellent.
+
+[01:37:37] Caller 20 (Scott):  
+Magnetic pressure.
 
 [01:37:39] Art Bell:  
 How large is the model?
@@ -1713,13 +1731,13 @@ Well, just a regular old modem will do the trick. Now, it should be capable of s
 I see.
 
 [01:48:55] Art Bell:  
-Okay,
+Okay, for-
 
 [01:48:55] Caller 21:  
-So that probably means a lot to people who have computers. I don't happen to have a. Oh, I see.
+So that probably means a lot to people who have computers. I don't happen to have a computer.
 
-[01:49:00] Art Bell:  
-I see.
+[01:48:59] Art Bell:  
+Oh, I see. I see.
 
 [01:49:00] Caller 21:  
 But I'm sure you know people that do have computers. They probably know whether they have one that fast or not.
@@ -2004,13 +2022,13 @@ Okay. Oh, can I mention that "Dropkick Me, Jesus, Through the Goalpost of Life"?
 Yeah, that was one of them, all right.
 
 [02:16:33] Caller 24:  
-That was by Chris Stapleton.
+That was by Kris Kristofferson.
 
 [02:16:35] Art Bell:  
-There, there really was such a song. Oh,
+There, there really was such a song, huh?
 
 [02:16:37] Caller 24:  
-It was excellent.
+Oh, it was excellent.
 
 [02:16:39] Art Bell:  
 "Dropkick Me, Jesus, Through the Goalposts of Life."
@@ -2067,7 +2085,13 @@ Yes. Well, maybe he figures what he has to say deserves to be paid for by the ta
 His whining and sniveling, oh, that's the most irritating thing I can think of.
 
 [02:18:36] Art Bell:  
-Except for the fact that you pay for part of it. Well, I mean, every time you hear him sniveling and whining and doing his thing, think about your tax dollars paying for that. I'm going to be sick. All right. Well, thank you very much for the call. Yeah, actually, Charles' calls of late have been worrisome. We've been in agreement. This has to come to an end, or I'm going to begin to worry. However, I do not. I really do not condone. You know, even the sheriff of the police department down there has now come out this morning and said it was obviously excessive violence, and I believe it was excessive force. Actually, first-time caller line, you're on the air. Hello.
+Except for the fact that you pay for part of it. Well, I mean, every time you hear him sniveling and whining and doing his thing, think about your tax dollars paying for that.
+
+[02:18:47] Caller 25:  
+I'm going to be sick.
+
+[02:18:49] Art Bell:  
+All right. Well, thank you very much for the call. Yeah, actually, Charles' calls of late have been worrisome. We've been in agreement. This has to come to an end, or I'm going to begin to worry. However, I do not. I really do not condone. You know, even the sheriff of the police department down there has now come out this morning and said it was obviously excessive violence, and I believe it was excessive force. Actually, first-time caller line, you're on the air. Hello.
 
 [02:19:32] Caller 26 (James):  
 Hi, this is James from Great Falls. Listening to you on the missile.
@@ -2367,7 +2391,7 @@ Have a good night.
 Thank you very much for the call. Wildcard line, you're on the air.
 
 [02:36:00] Caller 29 (Rod):  
-Yeah, hello. This is Rod from Cedar Valley.
+Yeah, hello. This is Rod from Simi Valley.
 
 [02:36:03] Art Bell:  
 Yes, sir.
@@ -2421,7 +2445,7 @@ No, I live in a two-story house in Simi Valley.
 Oh, you do?
 
 [02:37:08] Caller 29 (Rod):  
-Yeah.
+Yeah, and I'm up on the side of a hill.
 
 [02:37:08] Art Bell:  
 Oh, then you got, you got - oh, you got it made then.

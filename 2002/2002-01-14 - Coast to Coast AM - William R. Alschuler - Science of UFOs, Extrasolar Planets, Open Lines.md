@@ -142,10 +142,10 @@ Hey, Kathy.
 You played that that sounds of hell.
 
 [00:20:57] Art Bell:  
-The hell tape,
+The hell tape, yes.
 
 [00:20:58] Caller 4 (Kathy):  
-Yes. Yes, and that reminded me I had been listening to a commercial here in Phoenix for a while that teaches people how to work in the stock market. And every time I hear the thing come on, I want to scream, and I couldn't figure out why.
+Yes, and that reminded me I had been listening to a commercial here in Phoenix for a while that teaches people how to work in the stock market. And every time I hear the thing come on, I want to scream, and I couldn't figure out why.
 
 [00:21:15] Art Bell:  
 You know, since you mentioned it, actually, if you've ever heard the market on one of their really, really bad days, CNN covers them. You know, when the market's in sort of a crash situation, they'll always go down to the floor. Oh, it's horrible. And they put some poor little reporter down in the middle of this floor. People are running by, almost knocking the reporter over. Everybody's in a panic. And you're right, it sounds just like that, just like hell.
@@ -196,7 +196,13 @@ Well, if you want to email it to me, that's a good idea.
 Okay. Okay. The other thing I wanted to talk about is the pretzel.
 
 [00:23:21] Art Bell:  
-Oh, the pretzel. The pretzel and the Prez.
+Oh, the pretzel and the Pr-
+
+[00:23:22] Caller 5:  
+Yeah.
+
+[00:23:23] Art Bell:  
+The pretzel and the Prez.
 
 [00:23:24] Caller 5:  
 I think there's one thing we have to remember.
@@ -205,7 +211,13 @@ I think there's one thing we have to remember.
 What?
 
 [00:23:26] Caller 5:  
-Guns don't kill people. Pretzels kill people. Kill people. Unless, of course, you fall on the floor hard enough so that the Secret Service hears you and picks you up and performs the Heimlich on you.
+Guns don't kill people. Pretzels kill people.
+
+[00:23:28] Art Bell:  
+Pretzels kill people.
+
+[00:23:29] Caller 5:  
+Unless, of course, you fall on the floor hard enough so that the Secret Service hears you and picks you up and performs the Heimlich on you.
 
 [00:23:35] Art Bell:  
 Yeah. Okay. Thank you very much. You know, I should have commented on that at the top of the hour because it was probably, in some ways, the biggest piece of news in the last day or so, and it was a shock. Now, let me tell you something. They don't tell us a hell of a lot about presidential medical conditions. I think that's something that, for long before I was born, there's been a tradition about. You know, if the president has a condition, they don't talk about it. Something happens, they rarely talk about it. Now, this they talked about. I guess they had no choice in view of what happened to his face. But it sounded pretty serious, and I guess potentially fatal. You know, it could be fatal, something like that. So I haven't heard who was there, whether someone Heimliched him or what happened. Just that you know his blood pressure went through the floor suddenly, and it would as you were choking on something like that. And of course, they looked him over, and I guess he's okay. But boy, that's pretty scary stuff. And because of the presidential cloak of, you only hear what they want you to hear. We may not know exactly what really did happen. May never know, till someone writes a book. Wildcard line, you're on the air. Hello.
@@ -274,7 +286,7 @@ Yeah, I think they're calling this an accident, aren't they?
 I live in Memphis. They're trying to call it an accident, right? They are saying that he accidentally fell off that bridge.
 
 [00:26:22] Art Bell:  
-Huh.
+Uh-huh.
 
 [00:26:23] Caller 6:  
 Art, I don't know if you've ever seen that bridge, but I just
@@ -1271,7 +1283,7 @@ if such information came to you and you were either a confirming party or the di
 I'd do my very best to see it published as soon as possible with my name attached to it. And as far as I know, everyone else who's professionally involved with it would do the same. I've thought about this one a lot, actually, and I have this feeling since we played through the scenario of alien invasion and all kinds of interactions with aliens in science fiction books and movies, we've sort of gone through this again and again. If we haven't frightened ourselves to death, I just can't see any reason not to say something about the fact that we're here. And I would want to announce this to the world and make sure that they understood what had been found as much as possible, as much as the discoverers understood of it, and get the world's reaction. And I kind of think the world would want to reply. That's my guess.
 
 [01:14:17] Art Bell:  
-How do you do? You think the government would share your view of openness on this subject?
+How do you- do you think the government would share your view of openness on this subject?
 
 [01:14:24] William R. Alschuler:  
 I think so. At this point, I think so. There might have been a time when that wasn't true, but my sense is there just isn't a great interest. I've tried to think of what the political interest would be in keeping something like this classified, and depending, I suppose, on what it was we heard, there might be some justification for it in the minds of some people. But I doubt it. I think that this would be sort of the news of the millennium, and everyone would want to have a piece of it.
@@ -1717,7 +1729,13 @@ Yes, indeed.
 And I knew some people who thought they'd heard sonic booms in circumstances which were rather unusual. But that's sort of the flip side of things, isn't it? I mean, they couldn't see the aircraft, but they could hear the boom. Well, now you saw the aircraft, but there was no boom.
 
 [01:50:43] Art Bell:  
-That's right. Now, in the case of the Aurora, there actually were there was some tracking that went on regarding sonic booms coming in from the Pacific toward this area, and I guess they can sonic boom leaves a sort of a trail that one can somewhat discern, doesn't it?
+That's right. Now, in the case of the Aurora, there actually were there was some tracking that went on regarding sonic booms coming in from the Pacific toward-
+
+[01:50:53] William R. Alschuler:  
+Right.
+
+[01:50:54] Art Bell:  
+Toward this area, and I guess they can- sonic boom leaves a sort of a trail that one can somewhat discern, doesn't it?
 
 [01:51:02] William R. Alschuler:  
 Right. And that, I think, allowed someone to suggest that they were seen an aircraft that was traveling at much higher speeds than the announced aircraft that have entered Jane's catalogs and things like that. But beyond that, I haven't seen any reports of it recently. If you,

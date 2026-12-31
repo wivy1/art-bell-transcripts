@@ -1145,7 +1145,13 @@ If it's that big, if it's 4 feet long, let's say.
 Mm-hmm.
 
 [01:11:45] Art Bell:  
-This is so so convincing. Then how can we not see it? In other words, how can we not see it with normal vision? Now, I can see them in the manner occasionally that I talked about, but that's sort of a out of the corner of your eye. Did I really see that kind of thing? I know that's what I'm seeing, but what if it's that big? How are our eyes not able to see it, but a camera can?
+This is so so convincing. Then how can we not see it? In other words, how can we not see it with normal vision? Now, I can see them in the manner occasionally that I talked about, but that's sort of a out of the corner of your eye. Did I really see that kind of thing?
+
+[01:12:04] Jose Escamilla:  
+Right.
+
+[01:12:04] Art Bell:  
+I know that's what I'm seeing, but what if it's that big? How are our eyes not able to see it, but a camera can?
 
 [01:12:12] Jose Escamilla:  
 Well, our brain cancels out a lot of stuff. You know, we're not looking for this. You know, I've seen them. I've seen big ones, man. I mean, and they're big. You know, I've seen them with a naked eye. It's just that I'm used to seeing them.
@@ -2795,10 +2801,19 @@ Top to bottom, absolutely.
 Is it? Is it now? Did I misrepresent it, or are we presenting incontrovertible evidence?
 
 [02:39:08] Caller 8:  
-Well, I mean, obviously to you and me and 75% of your listeners out there, it's incontrovertible. But mainstream science is always going to say, you know what? We want to look the other way to keep our tenures. That's about all they can do.
+Well, I mean, obviously to you and me and 75% of your listeners out there, it's incontrovertible. But mainstream science is always going to say, you know what?
 
-[02:39:22] James A. Peters:  
-Is you know, I think to a scientist when you say you're going to bring one in a jar full of formaldehyde as being incontrovertible evidence, I mean that ultimately is the description of it.
+[02:39:18] Art Bell:  
+What?
+
+[02:39:18] Caller 8:  
+We want to look the other way to keep our tenures.
+
+[02:39:20] Art Bell:  
+That's about all they can do.
+
+[02:39:21] James A. Peters:  
+I think what we're looking at is, you know, I think to a scientist when you say you're going to bring one in a jar full of formaldehyde as being incontrovertible evidence, I mean that ultimately is the description of it.
 
 [02:39:32] Jose Escamilla:  
 And they're still going to question it.

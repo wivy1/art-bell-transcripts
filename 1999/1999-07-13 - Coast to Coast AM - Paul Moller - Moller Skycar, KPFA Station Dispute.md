@@ -1240,7 +1240,7 @@ It's a Wankel engine, caller. It's -
 Right.
 
 [01:08:02] Caller 7 (Ned):  
-Right.
+Right, so it can com-
 
 [01:08:02] Paul Moller:  
 But we do a lot of things to make it low emissions.
@@ -1396,7 +1396,7 @@ Oh boy, this sure is a treat. Sounds like the Avrocar perfected.
 Ah, yes.
 
 [01:14:29] Caller 9:  
-I've got a couple questions for you.
+Doc, I have a couple questions for you.
 
 [01:14:30] Paul Moller:  
 You do. Not many people know about the Avrocar. That's interesting.
@@ -1978,19 +1978,19 @@ Wow.
 So you could go 900 miles, refuel,
 
 [01:46:45] Paul Moller:  
-And then you could refuel at any automotive gas station.
+And then you could refuel at any automotive gas station, and then -
 
 [01:46:49] Art Bell:  
 All right. Any automotive gas station, really? So it could use - it could burn regular?
 
 [01:46:57] Paul Moller:  
-We've never run any of our aircraft with anything but regular unleaded, the lowest, the cheapest, the lowest octane we can find.
+We've never run our - any of our aircraft with anything but regular unleaded, the lowest, the cheapest, the lowest octane we can find.
 
 [01:47:05] Art Bell:  
 Wow.
 
 [01:47:05] Paul Moller:  
-Works very, very well. In fact, particularly well on the lowest octane. We'd like to see 80 octane, which would be even cheaper, but there's none available.
+It works very, very well. In fact, particularly well on the lowest octane. We'd like to see 80 octane, which would be even cheaper, but there's none available.
 
 [01:47:12] Art Bell:  
 Holy smokes! So, in other words, current gas stations, with perhaps some modification, could service -

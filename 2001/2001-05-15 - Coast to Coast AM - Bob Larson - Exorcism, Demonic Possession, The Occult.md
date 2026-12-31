@@ -1250,7 +1250,7 @@ Almost none of us.
 Yeah, and so I encourage all people of faith to go through, preferably with a friend, a pastor, a priest, a renunciation of generational curses. I've done that for me, my family, and my children. And I pray a prayer that says, "Dear God, I renounce any and all curses that may have come upon me from past generations, and I renounce those sins of my ancestors that may have caused me to be cursed. And I bequeath to my children and future generations a new heritage of faith in Christ and faith in God, and cause that any of those curses by which the devil may have access to my life or my family to be broken in the name of God." And by doing that, I mean it sounds so simple to say that, but the devil. I tell people if you're going to deal with the devil, you have to act like a lawyer and think like a judge because these things operate in a very technical spiritual universe, and a curse is a legal document of sorts, and so you just declare it null and void, and then it's broken. But so many people have never articulated that simple prayer that I said a moment ago, and they are vulnerable. So anyone in this audience who has faith of God in God can say that and break that and be free from it.
 
 [01:37:09] Art Bell:  
-Do you have?
+Do you have these-
 
 [01:37:10] Bob Larson:  
 And then they need to come to our conferences and get an exorcism.
@@ -1367,7 +1367,7 @@ It's a sanitized version.
 All right, here we go.
 
 [01:46:15] Bob Larson (recording):  
-He claimed you, did you?
+Didn't think I'd find you, did you?
 
 [01:46:18] Brent (recording):  
 No.
@@ -1382,27 +1382,27 @@ Yes.
 Well, you've been there a long time.
 
 [01:46:24] Bob Larson (recording):  
-You must not want to give up this body, huh?
+Must not want to give up this body, huh?
 
 [01:46:25] Brent (recording):  
 No.
 
-[01:46:25] Bob Larson (recording):  
-But he's a child of God. You don't have legal right anymore, do you?
+[01:46:27] Bob Larson (recording):  
+But he's a child of God. You don't have legal right anymore, do you? Do you?
 
-[01:46:30] Brent (recording):  
-No. Now, blasphemy!
+[01:46:31] Brent (recording):  
+No.
 
-[01:46:34] Bob Larson (recording):  
-I put an angel on your left, on your right, behind you, and in front of you, stronger than your angels.
+[01:46:33] Bob Larson (recording):  
+Now, Blasphemy, I put an angel on your left, on your right, behind you, and in front of you.
 
-[01:46:46] Brent (recording):  
-Blasphemy!
+[01:46:41] Brent (recording):  
+Stronger than your angels are!
 
-[01:46:47] Bob Larson (recording):  
-What is the key to this curse? Come!
+[01:46:46] Bob Larson (recording):  
+Blasphemy, what is the key to this curse? Tell me!
 
-[01:46:49] Brent (recording):  
+[01:46:52] Brent (recording):  
 He was dedicated to Satan for future generations.
 
 [01:46:57] Bob Larson (recording):  
@@ -1883,13 +1883,19 @@ Yep.
 Hi, this is Kevin in Sedona.
 
 [02:18:39] Art Bell:  
-Hi, Kevin.
+Hi, Kevin. Sedona.
 
-[02:18:40] Caller 9 (Kevin):  
-Sedona. Yeah. I'm sorry, I missed Bob. I had a question for him. I was just
+[02:18:42] Caller 9 (Kevin):  
+Yeah.
+
+[02:18:43] Art Bell:  
+The-
+
+[02:18:43] Caller 9 (Kevin):  
+I'm sorry I missed Bob. I had a question for him. I was just-
 
 [02:18:47] Art Bell:  
-Sorry you missed him too, but he is now gone, so I can't answer it.
+I'm sorry you missed him too, but he is now gone, so I can't answer it.
 
 [02:18:51] Caller 9 (Kevin):  
 I caught the program. He may have already mentioned it. Can did he mention anything? He talks about the demons being removed from people, but did he mention that they can they be destroyed at all?
@@ -1931,7 +1937,13 @@ So I have heard, yes.
 And just wondering what that change and conditioning on us has to do with all these changes taking place and coinciding with all the calendars coming to there,
 
 [02:20:51] Art Bell:  
-Like the Mayan calendar coming to close. Yeah, I don't know. I only know that I observe that we are in the middle of a momentous change that's rapidly headed toward something, and it seems like all people on all sides, whether it's a Reverend Larson or a Matthew Alper or somebody who says they're channeling somebody or various remote viewers who run up against what they call brick walls, or you know all of these people are basically saying the same thing. So while you might dismiss any one of them, collectively I'm not so sure you can. Now what's going to happen? I don't know.
+Like the Mayan calendar coming to a close.
+
+[02:20:53] Caller 9 (Kevin):  
+Yeah.
+
+[02:20:54] Art Bell:  
+Yeah, I don't know. I only know that I observe that we are in the middle of a momentous change that's rapidly headed toward something, and it seems like all people on all sides, whether it's a Reverend Larson or a Matthew Alper or somebody who says they're channeling somebody or various remote viewers who run up against what they call brick walls, or you know all of these people are basically saying the same thing. So while you might dismiss any one of them, collectively I'm not so sure you can. Now what's going to happen? I don't know.
 
 [02:21:37] Caller 9 (Kevin):  
 Is it all? I've often wondered though, is it all part of a long-term evolutionary cycle of our development on this planet as we move through these various stages of our galaxy?
@@ -2312,7 +2324,7 @@ One was sleep paralysis.
 Yes.
 
 [02:41:45] Caller 16 (Ray):  
-I want to lay people's fears to have it not frequently, but too frequently for my blood. It's not pleasant. It's just annoying, but it's not the end of the world. I do have drifting and out of dreams. I see my surroundings.
+I want to lay people's fears. I have it, not frequently, but too frequently for my blood. It's not pleasant. It's just annoying, but it's not the end of the world. I do have- drift in and out of dreams. I see my surroundings.
 
 [02:41:57] Art Bell:  
 Well, now let me slow you up a little bit. We asked him about that specifically, and I've asked a number of OBE type people. Paralysis precedes OBEs most frequently.
@@ -2360,13 +2372,25 @@ I think the soul has, like Larson was saying, the soul is really the mind, body,
 Do you think what Larson said, Reverend Larson said, was accurate with respect to many, many times in multiple personality cases, it is demon possession.
 
 [02:44:48] Caller 16 (Ray):  
-I would say the exact same you told me about my near OBEs when I'm in sleep paralysis is an opening. So you don't believe well, it's another opening. I believe sleep paralysis could be an opening, and but
+I would say the exact same you told me about my near OBEs when I'm in sleep paralysis-
+
+[02:44:53] Art Bell:  
+You-
+
+[02:44:53] Caller 16 (Ray):  
+Is an opening.
+
+[02:44:54] Art Bell:  
+So you don't believe- well-
+
+[02:44:55] Caller 16 (Ray):  
+It's another opening. I believe sleep paralysis could be an opening, and multiple persona-
 
 [02:44:58] Art Bell:  
-Wait a minute, wait a minute. You started off the discussion telling me that it was undigested food, or that it was some bad food you ate.
+But no, no, wait a minute, wait a minute. You started off the discussion telling me that it was undigested food, or that it was some bad food you ate.
 
-[02:45:05] Caller 16 (Ray):  
-I'm saying that that could trigger the sleep paralysis, and the sleep paralysis could, in turn, be a prelude to something else because it's an opening. I'm saying the same thing about multiple personalities. Women who have very strong emotion, extremely strong emotion that they can't express in normal human discourse,
+[02:45:04] Caller 16 (Ray):  
+Yeah. I'm saying that that could trigger the sleep paralysis, and the sleep paralysis could, in turn, be a prelude to something else because it's an opening. I'm saying the same thing about multiple personalities. Women who have very strong emotion, extremely strong emotion that they can't express in normal human discourse,
 
 [02:45:21] Art Bell:  
 Yes,

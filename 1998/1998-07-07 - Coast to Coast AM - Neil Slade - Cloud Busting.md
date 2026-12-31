@@ -1268,10 +1268,16 @@ All right. Now I want to say something about this photograph because a lot of pe
 Yeah.
 
 [01:10:35] Art Bell:  
-Now there have been those who have said, some few actually, that it's smoke. All right, but that's okay. They're wrong.
+Now there have been those who have said, some few actually, that it's smoke. All right, but-
+
+[01:10:41] Neil Slade:  
+That's okay.
+
+[01:10:42] Art Bell:  
+They're wrong.
 
 [01:10:42] Neil Slade:  
-Well,
+Well-
 
 [01:10:43] Art Bell:  
 They're wrong. I sit here and very nearly chain smoke these things that are barely even cigarettes that I smoke.
@@ -2450,7 +2456,7 @@ Okay.
 I mean, when you hold it up and say, "Whose is this?"
 
 [02:37:39] Neil Slade:  
-Who is this? No one claimed it. She was clicked into her frontal lobe, so her perceptions. When you click into more advanced cooperative parts of your brain and out of self-defense counterattack, your peripheral sensitivity is 10 times that of a person who is clicked into their reptile brain. So, you know, that's one way to look at this shifting and seeing.
+Who is this? No one claimed it. She was clicked into her frontal lobe, so her perceptions. When you click into more advanced cooperative parts of your brain and out of self-defense counterattack, your peripheral sensitivity is 10 times that of a person who is clicked into their reptile brain. So, you know, that's one way to look at this shifting and seeing different dimensions.
 
 [02:38:03] Art Bell:  
 Well, I'd like to see. I'd like to see you try that same experiment in Las Vegas, maybe on a crowd in the Strip somewhere. All right, Wildcard Line, you're on the air with Neil Slade. Hello.

@@ -11,7 +11,13 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 I'm sure a lot of you remember Dr. Jonathan Reed and Robert Raith, and Dr. Reed who had this incredible story of an encounter with an alien that was beaten up on his dog, and then he clubbed the thing, and he thought it was dead. Took it home, put it in the freezer, and you'll recall it started screaming and banging on the freezer when he thought it was. Oh, the whole story is incredible, but you see, he supplied photographs of the obelisk, the craft, whatever you want to call it, that was suspended in midair. He supplied photographs of the alien, and told that story, and we put all those photographs on the website. Well, guess what? You're about to get an update. December 9th, they will be back. I've got a letter here from Robert Raith, who tells me in part: Here are are the negatives. In fact, I've got them of the obelisk and the alien being. Not just the photographs, but the negatives. You may have them analyzed to prove once and for all that they are only ordinary 35 millimeter color negatives, and in fact have not been altered in any way, and have not been digitally enhanced or edited, and are not computer generated. Through this analysis, it will conclusively prove the photographs and negatives of the obelisk were not processed, manufactured, or manipulated in any kind of shadow box illusion or trick, as was previously publicly claimed on the Art Bell show. Now proving that the photographic evidence of the obelisk craft is a full-sized three-dimensional object that was, in fact, simply captured on film in the woods by Jonathan Reed and his camera. Thus, again, proving once and for all that they are real and genuine photos of a strange anomalous object that was, in fact, truly there. They've had an analysis done by Eastman Kodak in New York. So I've got the negatives. Also, I've got a new, never-before-seen photograph of what they talked about-the Alien Link artifact. You remember that? Well, I've got photographs of the Alien Link artifact, and we'll have those up for the show. I've seen it, and you have it, aha. And on my show, Dr. Reed, get this, folks, for the doubting Thomases out there, Dr. Reed will introduce to the audience Dr. Harold Chacon, or Chacon. I'm not sure, C-H-A-C-O-N, a degree microbiologist graduating with honors from Catholic University of Puerto Rico with a B.S. Master's Program Certificate in the field of microbiology, biomedical research in cell immunology, biochemistry, and zoology. Currently studying and residing in this country, the doctor, with help from his university, brace yourself, have analyzed and documented in detail, organic tissue and blood samples taken from the alien creature that Jonathan and his friend Gary were able to hide away and preserve. The findings are ready to be released to the public and the entire world. In fact, on this program, he's going to actually come on the air with Dr. Reed, and that's just a little bit of what's going to happen on the ninth. So there you have it. For those of you who have been waiting for a follow-up to this program, now you've got it. Next, by the way, while we're on the subject of what's going to go on next week, we're going to delve into the incredibly fascinating world of little stuff, little things, really little things, things so little you can't see them, little machines that might run around inside your body and fix things. Nanotechnology, organic nanotechnology. Charles Ostman, an expert in that, will be here, and that'll be on. Let me see, Tuesday night, and we're going to talk about something really interesting with Peter Hadfield on the following evening, And I'm going to kind of leave that a little bit of a mystery. And then on the third night next week, we're going to interview Steven Seagal. Steven Seagal, the actor. And I was in a pretty good conversation conversation with Steven prior to deciding to do the program, and it is amazing what he's into. You wouldn't know it by his movies. You just wouldn't know it. But he's a very, very spiritual person. He also is a person who believes in time travel. Now, there's a couple of things I bet you didn't know about Steven Seagal, so he'll be interesting to talk to. Also on the seventh, one of our nation's greatest journalists, Jack Anderson, is going to be here. We're going to talk about his career and what he did, the big fight he had with J. Edgar Hoover, and a whole lot more. Jack Anderson, if you're old enough to remember him, here's kind of an interesting story. You might want to make note of this, folks. It comes to us from the Vancouver, B.C. province newspaper and was deposited upon my fax machine earlier today. Dateline Victoria. Headline: Y2K comes early to two Victoria hospitals. The ghost of Y2K has come to haunt Victoria's two main hospitals. At the time of writing, yesterday morning, when the phones, the telephones, mysteriously went dead for two hours, people couldn't call into Royal Jubilee Hospital, and nobody could call out. At Victoria General, people could call out and call each other internally, but nobody could dial in. The malfunction has been blamed on an unidentified glitch in Telus computer equipment that runs the health region's main switchboard. But when the phones came back online, get this, folks, the date on the hospital's call display screens read January first, two thousand, instead of November twenty-third, the date of the transgression. Can you imagine that? So we're already beginning to see it, and it shouldn't be happening yet. So look out! I mean, there really may be something to this whole Y2K thing. All right, we're going to go to the phone lines and do whatever you want to do for the remainder of the time this hour. West of the Rockies, you are on the air. Good morning.
 
 [00:17:52] Caller 1 (Mike):  
-Good morning, Art Bell. Hi. And happy Thanksgiving to you and Ramona. This is a longtime caller, Mike. I last time I spoke with you, I was residing in the Seattle area.
+Good morning, Art Bell.
+
+[00:17:54] Art Bell:  
+Hi.
+
+[00:17:55] Caller 1 (Mike):  
+And happy Thanksgiving to you and Ramona. This is a longtime caller, Mike. I last time I spoke with you, I was residing in the Seattle area.
 
 [00:18:04] Art Bell:  
 Where are you now, Mike?
@@ -385,10 +391,22 @@ Yeah. So they come along, and this jet's got this, you know, supposedly abandone
 Must have been the damnedest sight anybody ever saw.
 
 [00:34:44] Caller 4 (Eric):  
-It sure must have been, yeah. And actually, what they did was they repaired the aircraft, loaded it up with fuel, and it just flew away and took off. Yep, I know it's an amazing,
+It sure must have been, yeah. And actually, what they did was they repaired the aircraft, loaded it up with fuel, and it just flew away.
 
-[00:34:52] Art Bell:  
-Amazing story. And when I first heard it, like a lot of other things, I went, "Oh, give me a break! Yeah, can't be true."
+[00:34:49] Art Bell:  
+Took- and took off.
+
+[00:34:50] Caller 4 (Eric):  
+Yep.
+
+[00:34:51] Art Bell:  
+I know.
+
+[00:34:51] Caller 4 (Eric):  
+Two blown-out tires.
+
+[00:34:51] Art Bell:  
+It's an amazing, amazing story. And when I first heard it, like a lot of other things, I went, "Oh, give me a break! Yeah, can't be true."
 
 [00:34:59] Caller 4 (Eric):  
 Oh, I remember the day when it happened.
@@ -439,19 +457,37 @@ Thanks.
 Thank you very much, and take care. True story. First-time caller line, you're on the air. Hello.
 
 [00:35:50] Caller 5 (Roger):  
-Yes. This is Roger of Chillicothe, Illinois.
+Yes.
+
+[00:35:51] Art Bell:  
+Turn-
+
+[00:35:51] Caller 5 (Roger):  
+This is Roger of Chillicothe, Illinois.
 
 [00:35:53] Art Bell:  
-Roger, extinguish your radio for us. Oh,
+Roger, extinguish your radio for us.
 
 [00:35:55] Caller 5 (Roger):  
-I'm sorry.
+Oh, I'm sorry.
 
 [00:35:56] Art Bell:  
-Sorry. Well, we're on a 6-second delay. It will confuse you and me.
+Sorry.
+
+[00:35:57] Caller 5 (Roger):  
+Well-
+
+[00:35:57] Art Bell:  
+We're on a 6-second delay. It will confuse you and me.
 
 [00:36:00] Caller 5 (Roger):  
-Okay. Okay. I want to talk about an incident that happened to me at the beginning of this year. I was coming home from work one time, and this was in January. And as I'm coming home north on this pretty busy stretch of highway, I'm passing under this. It's an area where there's a there's like an off ramp, okay, that goes on to a major interstate, major route. And they got these really big, tall those those big street lights, like interstate lights that are kind of a pinkish orange type deal.
+Okay.
+
+[00:36:01] Art Bell:  
+Okay.
+
+[00:36:02] Caller 5 (Roger):  
+I want to talk about an incident that happened to me at the beginning of this year. I was coming home from work one time, and this was in January. And as I'm coming home north on this pretty busy stretch of highway, I'm passing under this. It's an area where there's a there's like an off ramp, okay, that goes on to a major interstate, major route. And they got these really big, tall those those big street lights, like interstate lights that are kind of a pinkish orange type deal.
 
 [00:36:40] Art Bell:  
 Oh yes.
@@ -599,10 +635,10 @@ Well, I don't mean that in a nasty way.
 No, no, no, no. I did. I just plain never said that.
 
 [00:40:42] Caller 6 (Joe):  
-Okay, but I'd like to help you, and maybe you could help me. Do you have a very high phone bill, even with the 7¢ a minute? Oh,
+Okay, but I'd like to help you, and maybe you could help me. Do you have a very high phone bill, even with the 7¢ a minute?
 
 [00:40:51] Art Bell:  
-I don't know. I don't pay it. You know, I. It's like I'm going to be calling a guy next week in Japan, and I'm going to do a five-hour show with him in Japan, all the way from Japan. So. Because I'm. So I have. I don't have high phone bills. I have monstrous.
+Oh, I don't know. I don't pay it. You know, I. It's like I'm going to be calling a guy next week in Japan, and I'm going to do a five-hour show with him in Japan, all the way from Japan. So. Because I'm. So I have. I don't have high phone bills. I have monstrous.
 
 [00:41:07] Caller 6 (Joe):  
 Well, I can get you a phone bill for $49 a month if we can talk privately.
@@ -1060,8 +1096,11 @@ Yeah, desire is what leads us to where we have to go.
 [01:25:40] Art Bell:  
 Ah, isn't that interesting? So, what we attribute to raging hormones when we're young may actually be more attributable to something that we have to do in this lifetime with somebody.
 
-[01:25:54] Art Bell:  
-Right. All right, hold on, doctor. Oh, they are special these women in our lives, aren't they?
+[01:25:54] Walter Semkiw:  
+Right.
+
+[01:25:55] Art Bell:  
+All right, hold on, doctor. Oh, they are special these women in our lives, aren't they?
 
 [01:26:01] Art Bell:  
 I'm Art Bell. Dr. Walter Semkiw is my guest. We're talking about reincarnation. We'll be right back.
@@ -1551,10 +1590,7 @@ Well, they're wrong.
 They're wrong.
 
 [02:06:17] Walter Semkiw:  
-They're dead wrong.
-
-[02:06:18] Walter Semkiw:  
-I mean, anybody who's really-I mean-and James Van Praagh is actually a really good example. Well, let me get like a story that I found especially compelling, and it kind of has to do also with another part of the book, which is the astrologic transits. I mean, the book covers all the reincarnation stuff.
+They're dead wrong. Yeah. I mean, anybody who's really- I mean, and James Van Praagh is actually a really good example. Well, let me get like a story that I found especially compelling, and it kind of has to do also with another part of the book, which is the astrologic transits. I mean, the book covers all the reincarnation stuff.
 
 [02:06:40] Art Bell:  
 People want to know, by the way, where to get your book. `Amazon.com`, that kind of thing?
@@ -2163,7 +2199,13 @@ I'm gonna okay. Let me give you the standard Art Bell on channeling. All right, 
 All right, back we go. West of the Rockies, you are on the air. Good morning.
 
 [02:37:48] Caller 13 (Robert):  
-Good morning, Art. Hi. Also surprised. I'm on Radio CC Radio. We're on a commercial here, and I thought there was that much of a delay.
+Good morning, Art.
+
+[02:37:49] Art Bell:  
+Hi.
+
+[02:37:50] Caller 13 (Robert):  
+Also surprised. I'm on Radio CC Radio. We're on a commercial here, and I thought there was that much of a delay.
 
 [02:37:56] Art Bell:  
 There is.
@@ -2388,13 +2430,10 @@ Okay. Well, you have an awful lot of people on your show that talks about differ
 Well, if you have a way for me to contact him, send it along to me, and I'll do what I can.
 
 [02:45:14] Caller 16:  
-Okay, David Blaine, Magic Man. He was in the national news. He buried himself, and then
-
-[02:45:19] Caller 16:  
-To me.
+Okay, David Blaine, Magic Man. He was in the national news. He buried himself, and then, to me-
 
 [02:45:20] Art Bell:  
-Oh, I. No, no, no. That's suddenly keying something for me. I remember a story about somebody who buried himself.
+Oh, I s- Now, now, now that's suddenly keying something for me. I remember a story about somebody who buried himself.
 
 [02:45:27] Caller 16:  
 Right. To me, it was the death and resurrection. But that. No, that's off on a different. Now I might be on a tangent there. But if you can get a hold of the film that I've seen, he will do things that just completely astound you are! It's not appears to be made up. It appears to be just this guy walking down the street with somebody that's not real good at it with a camera behind him, meeting people that he's never seen before in his life. He'll read their minds. He'll show his compassion, and it's just totally unbelievable. He'll actually levitate things.

@@ -790,10 +790,10 @@ Oh, he absolutely would be. Why? Oh, he's written so many books, and many, in fa
 What is happening now with the Catholic Church? Is it in a resurgence? Are all churches now in a resurgence?
 
 [01:00:30] Caller 12:  
-I think that the Catholic Church is in a resurgence, absolutely. And I think that John Paul II has so much to do with it. He, I think, he will go down as one of the doctors of the Church in the future, the effect that he's had in the last 20 some years is enormous, and Father Groeschel is so cognizant of all these aspects as well as other religions. He's really all right.
+I think that the Catholic Church is in a resurgence, absolutely. And I think that John Paul II has so much to do with it. He, I think, he will go down as one of the doctors of the Church in the future, the effect that he's had in the last 20 some years is enormous, and Father Groeschel is so cognizant of all these aspects as well as other religions. He's really-
 
 [01:01:06] Art Bell:  
-Sold.
+All right. Sold.
 
 [01:01:07] Caller 12:  
 A student of all the world's religions.
@@ -904,7 +904,13 @@ I wonder what that would mean, though, what an explosion would mean. I mean, I k
 Well, flares are kind of explosions. However, I will tell you this. Oh my God, I'm looking at the index, the solar index, right now, and it's two- Holy mackerel! It's 275. That's astounding. Two hundred. Holy mackerel!
 
 [01:09:08] Caller 15 (Stephen):  
-You know, when I was in the Navy in the late '70s, we-I was a Morse code operator, but we also had satellite systems. And whenever there was a solar flare, we had what was called scintillation, and it completely knocked out our satellite systems. And I was wondering how come that doesn't happen anymore. I mean, I don't ever hear anything about satellite systems really being.
+You know, when I was in the Navy in the late '70s, we-I was a Morse code operator, but we also had satellite systems. And whenever there was a solar flare, we had what was called scintillation, and it completely knocked out our satellite systems.
+
+[01:09:23] Art Bell:  
+Right.
+
+[01:09:23] Caller 15 (Stephen):  
+And I was wondering how come that doesn't happen anymore. I mean, I don't ever hear anything about satellite systems really being knocked out.
 
 [01:09:29] Art Bell:  
 Well, the main-it could still happen with a mega flare, and we did have one mega flare. Thank God it didn't hit Earth.
@@ -1840,10 +1846,10 @@ And he's going to be not in a good mood.
 He has justifiable retribution. He doesn't get ticked off or worse.
 
 [01:46:06] Caller 24 (Victor):  
-No, not
+No.
 
 [01:46:07] Art Bell:  
-When we're talking about the Lord. We get ticked off. He has justifiable retribution, and he visits it on us in you know ways of you know locusts and water turning to blood and stuff like that. But he's not ticked off. He's just it's justifiable retribution. From the high desert, this is Coast to Coast AM. I'm Art Bell.
+Not- not when we're talking about the Lord. We get ticked off. He has justifiable retribution, and he visits it on us in you know ways of you know locusts and water turning to blood and stuff like that. But he's not ticked off. He's just it's justifiable retribution. From the high desert, this is Coast to Coast AM. I'm Art Bell.
 
 [01:48:52] Art Bell:  
 I'm playing cheerful songs trying to sort of get you in a mood to make cheerful predictions, but it's just not working. And if it keeps going this way, I'm going to just join you and play Barry McGuire or something. You know, I am not. Let me repeat this. I am not taking predictions by Fast Blast, and I'm getting a million of them, and I'm just not taking them. They're not going to be put down. I'm sorry. Ditto for those that are emailed. Not taking them that way. Only those made so the entire audience can hear them are the ones that I will put down on the official sheet. Now, bearing in mind that those predictions made last year were made prior to the 9/11 events, let us quickly check some more made last year. Number 19: Telepathy will increase this year. Did telepathy increase this year? I'm going to say bonk. No. I'm going to be pretty hard on these predictions. There are those who would say it did increase, but it's an argument. Number. Got these out of order. Here we go. 20. George W. Bush goes on the air and pays 2.0 or offers $2.5 trillion to buy Siberia. Bonk. Anyway, the Russians have learned that they don't make good deals with us. I mean, look what happened with Alaska. Number twenty-one: that babies will be born with higher IQs. And you know, I'm really tempted to give this. I'm going to give this one a qualified ding, ding, ding. I've had a number of guests who have cited studies showing that is indeed occurring. And then I'm not sure about this one. Dennis Rodman gets into politics. I believe that's a bonk. Maybe I'm wrong. Is he into politics somehow? Number twenty-three is another virus will be released, or there'll be a viral release in the U.S. This one is going to have to get a ding, ding, ding, ding. After all, look at what has happened. Number twenty-four that New York will sweep it in sports. Bonk! Look what happened in the Super Bowl. Number twenty-five says that Art Bell will be offered a TV show. Ding, ding, ding, ding. Not only was I offered one, but I was offered actually quite a number of them. Turn them all down. Number twenty-six is that there would be a newsworthy fiasco, something that would be life-threatening. Oh boy, you got to ding that one. 9/11 dings that one for sure. Number twenty-seven, the Antichrist returns. Now, I'm not sure what to do with this. I'm going to be tough and bonk it. The Antichrist is not known to have returned. There are many who say that the Antichrist lives now. That the Antichrist is of age now and is alive in the world, but I don't know it to be a fact. So I'm going to tentatively bonk it. And that was number twenty-seven made last year. We now continue, or in a moment, excuse me, in a moment we will continue with predictions for 2002.
@@ -3139,10 +3145,22 @@ And my prediction is, I've noticed that even now, people are becoming a little m
 It does. I have had several now predictions, just like the one you're making right now. However, most of the people making the predictions think that the spiritual revolution is going to come about because of some very, very tragic event driving people back to churches and spiritual behavior.
 
 [02:48:33] Caller 43 (Judy):  
-Has it not already? I mean, in some forms, it may continue to happen for you know the next number of years.
+Has it not already? I mean, in some forms, it may continue to happen for you know the next-
 
-[02:48:41] Art Bell:  
-But I think the attendance at church right now is up since 9/11, no question about that. But to really have the kind of revolution of the scale you're talking about might take more than this.
+[02:48:40] Art Bell:  
+Well, I think that-
+
+[02:48:41] Caller 43 (Judy):  
+Number of years, but-
+
+[02:48:42] Art Bell:  
+I think the attendance at church right now
+
+[02:48:45] Caller 43 (Judy):  
+Mm-hmm.
+
+[02:48:45] Art Bell:  
+Is up since 9/11, no question about that. But to really have the kind of revolution of the scale you're talking about might take more than this.
 
 [02:48:57] Caller 43 (Judy):  
 I'm talking maybe within the next 10 years. I mean, I know it's not going to be next, you know, next year, but this is like a long-term thing. But I think people are just going to become every year. It's going to be a little bit more and a little bit more.

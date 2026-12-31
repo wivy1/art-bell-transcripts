@@ -299,7 +299,7 @@ So you think they are aware and they are reacting and they are shooting?
 Absolutely.
 
 [00:18:53] James Gilliland:  
-All right, if you don't mind, we actually had-I had a couple physicists here and quite a large group here, and we had a very large golden ship come right over the ranch. And just on the other side of the mountain, there we saw what looked like a plasma weapon and pulse lasers firing on this ship. And it got a little brighter as it went over, and then it just kept going, like it just you know increased its shielding or did something.
+All right, if you don't mind, we actually had-I had a couple physicists here and quite a large group here, and we had a very large golden ship come right over the ranch. And just on the other side of the mountain, there we saw what looked like a plasma weapon and pulse lasers firing on this ship. And it got a little brighter as it went over, and then it just kept going, like it just you know increased its shielding or did something to that effect.
 
 [00:19:22] Art Bell:  
 And any of you have comments on the wisdom of firing on these things? Yeah, that's about my reaction too. You know, I mean, if they come here from other planetary systems, then they come with drive systems that would imply weapons that, well, could turn us to absolute mush. Once again, James Gilliland. James, welcome back.
@@ -1082,13 +1082,13 @@ And it's not innovative, it's not competitive. And Musk, who's trying to make a 
 All right, back once again to Robert Zimmerman. Robert, welcome back.
 
 [01:15:23] Robert Zimmerman:  
-Ah, all right, thank you.
+Ah, Art, glad to be here.
 
 [01:15:25] Art Bell:  
 Yeah, yeah, I really -
 
 [01:15:25] Robert Zimmerman:  
-Sarcastic. I don't mind.
+Even with sarcasm, I don't mind.
 
 [01:15:26] Art Bell:  
 I - yeah, well, I've always been sarcastic.
@@ -1123,16 +1123,34 @@ Well, that'd be the collapse of NASA.
 Well, that would be great. I would be so happy if we could shut NASA down. I used to argue before Bush made his speech. I did this on your show, Art. I said either with you or I did it on Coast to Coast. I said rather than give NASA the job of getting us to the moon, they should have closed down the whole manned program at NASA. That's spending somewhere between $4 and $6 billion a year, and take that money and put it in a kitty and offer it as a prize to whoever can do it instead.
 
 [01:19:33] Art Bell:  
-But Robert, you can't honestly say that, for example, a private company would do the kind of deep space stuff that NASA is doing - the exploration of some of the outer planets and beyond. You're not going to see that from private industry. That's kind of see. It's got to be government. It's got to be government.
+But Robert, you can't honestly say that, for example, a private company would do the kind of deep space stuff that NASA is doing - the exploration of some of the outer planets and beyond. You're not going to see that from private industry. That's kind of- See, it's-
+
+[01:19:50] Robert Zimmerman:  
+You know-
+
+[01:19:51] Art Bell:  
+It's got to be government. It's got to be government.
 
 [01:19:53] Robert Zimmerman:  
-I don't buy that. Well, I don't buy that at all.
+I don't buy that.
+
+[01:19:54] Art Bell:  
+Well-
+
+[01:19:54] Robert Zimmerman:  
+I don't buy that at all.
+
+[01:19:55] Art Bell:  
+I do.
+
+[01:19:56] Robert Zimmerman:  
+I don't buy that at all.
 
 [01:19:56] Art Bell:  
 I do.
 
-[01:19:56] Robert Zimmerman:  
-I don't buy that at all. In fact, the proof of that is Elon Musk, once again. Remember, he came up with PayPal. He sold it to eBay, made billions of dollars. He's got lots of money. His original goal, his original goal was he wanted to get into space, and his original idea was he was going to put together his own Mars probe to bring back a sample. And he did a lot of research, and he found he could build a probe pretty reasonably cheap. But his problem was the cost of getting it into space was so high it made it impractical. So he said, "Wait a minute, I can do that cheaper and make better money." But his original goal was to do exactly the kind of deep space stuff that NASA is doing because he wanted to do it.
+[01:19:57] Robert Zimmerman:  
+In fact, the proof of that is Elon Musk, once again. Remember, he came up with PayPal. He sold it to eBay, made billions of dollars. He's got lots of money. His original goal, his original goal was he wanted to get into space, and his original idea was he was going to put together his own Mars probe to bring back a sample. And he did a lot of research, and he found he could build a probe pretty reasonably cheap. But his problem was the cost of getting it into space was so high it made it impractical. So he said, "Wait a minute, I can do that cheaper and make better money." But his original goal was to do exactly the kind of deep space stuff that NASA is doing because he wanted to do it.
 
 [01:20:33] Art Bell:  
 It's not going to happen in private industry. There's not enough of a return. In fact, there's really no return for that except knowledge, and that's going to have to be government. There's no private organization that is going to go out and collect comet dust and do that kind of work. It's just not going to happen.
@@ -1348,7 +1366,19 @@ Okay.
 You know, you there'll always be criminals. You can't get away from that. You cannot prevent that. You can try to prevent it. You do the best you can, but you have to realize that we are an imperfect species. What makes us noble is that we try for perfection, knowing it can't be achieved.
 
 [01:39:47] Caller 1:  
-And you know, if something's out there, once we get a taste of it, we're going to go for it. Yeah, I mean, you know, if it takes 10 years or it takes 100 years, it's going to happen.
+And you know, if something's out there,
+
+[01:39:48] Robert Zimmerman:  
+But that's the noble thing.
+
+[01:39:50] Caller 1:  
+Once we get a taste of it, we're going to go for it.
+
+[01:39:51] Robert Zimmerman:  
+Yeah, I mean-
+
+[01:39:52] Caller 1:  
+You know, if it takes 10 years or it takes 100 years, it's going to happen.
 
 [01:39:55] Robert Zimmerman:  
 Yes, I totally agree with you.
@@ -1927,7 +1957,13 @@ All I can think is possibly how you could look something right in the face and j
 So you don't want it. You don't want it to get out that maybe this will be a thing of the past.
 
 [02:16:46] Robert Zimmerman:  
-No, I don't have stock in the home heating industry. I make no money, and in fact, I probably would benefit as a writer, a science writer, for global warming to be proven. Well, then I'm never lost because I'd write about it. It would be a major story, and I'd get benefit from it. You know, once again, I'm taking the position. I really am taking the position of the scientists I talk to, who do the research. The National Academy of Science reports are done by people who go to Washington and join committees. They're not the people down there in the trenches doing the research, and that's the people I like to talk to. And what I get from them is not the global warming I'm not getting from them. No global warming. They're not saying that. What they're not denying the reality of their evidence. What they're saying is that they're not yet ready to say for sure what they know what's happening. You also have to make a distinction, Art, between theorists who make models predicting the future and the guys who collect the data. And there is a world of difference between the people that those two camps. And in fact, most of the people you hear from, generally pushing global warming, are the ones who write the models.
+No, I don't have stock in the home heating industry. I make no money, and in fact, I probably would benefit as a writer, a science writer, for global warming to be proven.
+
+[02:16:58] Caller 10:  
+Well, then I'm at a loss.
+
+[02:16:59] Robert Zimmerman:  
+Because I'd write about it. It would be a major story, and I'd get benefit from it. You know, once again, I'm taking the position. I really am taking the position of the scientists I talk to, who do the research. The National Academy of Science reports are done by people who go to Washington and join committees. They're not the people down there in the trenches doing the research, and that's the people I like to talk to. And what I get from them is not the global warming I'm not getting from them. No global warming. They're not saying that. What they're not denying the reality of their evidence. What they're saying is that they're not yet ready to say for sure what they know what's happening. You also have to make a distinction, Art, between theorists who make models predicting the future and the guys who collect the data. And there is a world of difference between the people that those two camps. And in fact, most of the people you hear from, generally pushing global warming, are the ones who write the models.
 
 [02:17:59] Art Bell:  
 But you know there is this. I mean, the people that collect the data sometimes don't have the whole picture, and the whole picture doesn't form until the data is correlated, and then somebody goes, "Wow, look at this."

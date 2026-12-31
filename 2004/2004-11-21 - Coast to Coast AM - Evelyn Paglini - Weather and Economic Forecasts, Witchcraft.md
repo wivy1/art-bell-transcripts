@@ -1422,7 +1422,7 @@ Absolutely.
 What is it about the moon?
 
 [01:43:39] Evelyn Paglini:  
-Well, you know, I'll tell you, babe. The moon exerts an awful lot of influence over us, and the reason why, if you can picture the moon as a great receiver of all of the energies and vibrations of the other planets, and then as a transmitter, it transmits those energies and emotions and vibrations to the planet, and because it can affect all of us on many different levels, it can change our perception at times, especially during the full moon, because it works on the mind. It works on our feelings, on our behaviors. It works on our emotions.
+Well, you know, I'll tell you, babe. The moon asserts an awful lot of influence over us, and the reason why, if you can picture the moon as a great receiver of all of the energies and vibrations of the other planets, and then as a transmitter, it transmits those energies and emotions and vibrations to the planet, and because it can affect all of us on many different levels, it can change our perception at times, especially during the full moon, because it works on the mind. It works on our feelings, on our behaviors. It works on our emotions.
 
 [01:44:28] Art Bell:  
 It's true, Evelyn. It's true. I'm a talk show host. I'm in but one career where, trust me, we know when there's a full moon. Any talk show host knows when there's a full moon. Trust me on this.
@@ -2628,7 +2628,7 @@ Yes, it does. First of all, if you're talking about March 21st, the vernal equin
 I'm sorry, she's gone.
 
 [02:49:05] Evelyn Paglini:  
-If she was born on the vernal equinox, then she has number one firing all 12 signs within her, and that's why she would be a very, very sensitive, very receptive, very psychic, very attuned individual. The black cat that came and placed itself under her or the buggy was there for protection, believe it or not, and it gave up its life for her.
+If she was born on the vernal equinox, then she has number one firing all 12 signs within her, and that's why she would be a very, very sensitive, very receptive, very psychic, very in-tuned individual. The black cat that came and placed itself under her or the buggy was there for protection, believe it or not, and it gave up its life for her.
 
 [02:49:32] Art Bell:  
 Evelyn, the Egyptians worshipped cats.

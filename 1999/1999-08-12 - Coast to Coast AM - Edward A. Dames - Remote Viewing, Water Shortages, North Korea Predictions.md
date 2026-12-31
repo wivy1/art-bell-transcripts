@@ -416,7 +416,7 @@ Mm-hmm.
 So people can order the first tape or the entire group by calling one of two numbers, and they are. Check me if I'm wrong, Ed. I've got them here. 1-888-878-0333. That's 1-888-878-0333, or 1-877-878-1777, and I presume they have because of the program tonight, people standing by.
 
 [00:35:25] Edward A. Dames:  
-That's correct. Or you could hit come to visit our website where via your website the address is there and there's a lot more information about.
+That's correct. Or you could hit come to visit our website where via your website the address is there and there's a lot more information about our-
 
 [00:35:35] Art Bell:  
 Yeah, that's right. Go to my website. Simply scroll down to the name Ed Dames, and you know click on that and go zooming over to his website. But one more time, I do want to get those in for you because they are remarkable tapes. I mean, they're just when you see it, you will know they are professionally produced tapes. Remote viewing now, bear in mind, is not for everybody. That's why I think people interested should grab that first tape, and then decide whether or not to move on. But that's up to you all out there. 1-888-878-0333 or 1-877-878-1777. Now, when we get back, Ed, before the program began, you told me something about Korea. You said we've got something really hot on Korea. So
@@ -1571,7 +1571,7 @@ Yes.
 With the dead. Now there is a pretty interesting question. That is an interesting question, Ed. You certainly have found people to be dead, to be no longer living on Earth. But I don't think I've ever heard anybody ask you about communication with those who have passed on.
 
 [01:49:58] Edward A. Dames:  
-We discussed it once or twice cursorily. We split up into three separate systems just before death. The soul goes one way, the body goes another, and the mind goes another. Mind dissipates like a cloud. Dissipates. It - think of it in terms of an electromagnetic cloud. It just dissipates. It's gone.
+We've discussed it once or twice cursorily. We split up into three separate systems just before death. The soul goes one way, the body goes another, and the mind goes another. Mind dissipates like a cloud. Dissipates. It - think of it in terms of an electromagnetic cloud. It just dissipates. It's gone.
 
 [01:50:19] Art Bell:  
 What we

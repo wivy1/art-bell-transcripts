@@ -296,9 +296,15 @@ I don't study these types of things, but-
 There- okay, that's easy. There's another way to ask about it then. You have seen the effects of this asteroid hit, correct?
 
 [00:26:58] Lori Toye:  
-Yes, and they went on to explain. the master teachers went on to explain that that after the impact of this asteroid on the Earth's surface, that it would throw off tectonic plates, and that that impact itself would be so jarring that it would totally upset the Ring of Fire because Nevada is close to the Ring of Fire, close to California.
+Yes, and they went on to explain. the master teachers went on to explain that that after the impact of this asteroid on the Earth's surface, that it would throw off tectonic plates, and that that impact itself would be so jarring that it would totally upset the Ring of Fire because Nevada is close to the Ring of Fire.
 
 [00:27:24] Art Bell:  
+Oh yes.
+
+[00:27:24] Lori Toye:  
+Close to California.
+
+[00:27:25] Art Bell:  
 Oh yes.
 
 [00:27:25] Lori Toye:  
@@ -683,7 +689,13 @@ But the Sierra Madres remain as a series of islands and create almost a chain of
 Bear in mind, you're being heard in every single one of the cities you just mentioned.
 
 [00:56:19] Lori Toye:  
-Okay. Okay.
+Okay.
+
+[00:56:21] Art Bell:  
+So-
+
+[00:56:21] Lori Toye:  
+Okay.
 
 [00:56:21] Art Bell:  
 So when you say Phoenix is on the coastline,
@@ -2468,16 +2480,22 @@ And what is the time frame on this? We haven't talked about it.
 Everybody, everybody asks about that.
 
 [02:33:37] Lori Toye:  
-And I know everyone asks when, when, and quite honestly, we don't know. But one thing that we do know is that always the masters have said that we are in the times of changes now, and of course, you know, every everything that we do now will determine the outcome. So I guess the best thing that we can say is we are in it now, you know. And when we experience the worst case scenario is when we experience that. I know that that's sort of a blanket answer, but that's really the only one that I.
+And I know everyone asks when, when, and quite honestly, we don't know. But one thing that we do know is that always the masters have said that we are in the times of changes now, and of course, you know, every everything that we do now will determine the outcome. So I guess the best thing that we can say is we are in it now, you know. And when we experience the worst case scenario is when we experience that. I know that that's sort of a blanket answer, but that's really the only one that I can give you.
 
 [02:34:08] Art Bell:  
-Well, I respect. I respect. I don't know. I mean, if you don't know, then you ought not say. And if prophecy does not, if it is not specific, I don't. I don't think you need.
+Well, I respect- I respect "I don't know." I mean, if you don't know, then you ought not say. And if prophecy does not, if it is not specific, I don't. I don't think you need.
 
 [02:34:19] Lori Toye:  
 It's not very specific.
 
 [02:34:20] Art Bell:  
-Yeah, I don't think you need. Really, don't think you need to be a rocket scientist to look at what's going on in every area of human endeavor right now and know that we're coming to a conclusion Of some sort, west of the Rockies. You're on the air with Lori Toye. Hi.
+Yeah, I don't think you need-
+
+[02:34:21] Lori Toye:  
+It really is not.
+
+[02:34:22] Art Bell:  
+I really don't think you need to be a rocket scientist to look at what's going on in every area of human endeavor right now and know that we're coming to a conclusion Of some sort, west of the Rockies. You're on the air with Lori Toye. Hi.
 
 [02:34:36] Caller 23:  
 I have a question for Lori.

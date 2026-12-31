@@ -61,7 +61,7 @@ It was a good question.
 Both of you, Robert Raith and Dr. Jonathan Reed, before we encapsulate the story for the audience that might not have heard it. First of all, did you both see the hoaxes, the hoax show tonight on Fox?
 
 [00:06:01] Robert Raith:  
-Well, I saw it.
+Well, I saw it. And-
 
 [00:06:03] Jonathan Reed:  
 Yes, I saw it, Art.
@@ -115,7 +115,7 @@ And
 Well, just now, yeah.
 
 [00:08:22] Art Bell:  
-For their sake, let us tell the story, and then go to the audience and see what kind of questions they have.
+Yeah, for their sake, let us tell the story, and then go to the audience and see what kind of questions they have.
 
 [00:08:29] Jonathan Reed:  
 Great.
@@ -847,7 +847,19 @@ Right.
 And at those sources, I lost a huge amount of evidence.
 
 [00:47:58] Art Bell:  
-I can understand that. Now, to wrap this story up, gentlemen, the body. People would ask, "Where is the body now? Where is the rest of the evidence now? And what about your friend who participated with you in all of this?" Those things, I think, we have to cover.
+I can understand that.
+
+[00:48:00] Robert Raith:  
+Yeah.
+
+[00:48:00] Art Bell:  
+Now, to wrap this story up, gentlemen,
+
+[00:48:02] Jonathan Reed:  
+Yes.
+
+[00:48:04] Art Bell:  
+The body. People would ask, "Where is the body now? Where is the rest of the evidence now? And what about your friend who participated with you in all of this?" Those things, I think, we have to cover.
 
 [00:48:18] Jonathan Reed:  
 Well, there were several people that helped me during this 10-day event, from start to finish. Gary, one of them. Dolly was another dear, close friend. Dolly is dead. I actually found Dolly dead in her house the day when I had called her to go up and pick up package she was holding for me, with more of this information. That package was never found.
@@ -1384,7 +1396,7 @@ Mm-hmm.
 Um, has anybody been trying to, say, stalk you or trying to find out more information about this?
 
 [01:14:23] Jonathan Reed:  
-Well, from one source or another, we have gotten some people that are non-believers, but that's to be expected. In fact, if I didn't get that, I would be surprised. But as far as people directly running me off the road like they had been in previous months, no. Now, Robert, experience?
+Well, from one source or another, we have gotten some people that are non-believers, but that's to be expected. In fact, if I didn't get that, I would be surprised. But as far as people directly running me off the road like they had been in previous months, no. Now, Robert experienced some things.
 
 [01:14:43] Robert Raith:  
 Yes, I've been followed and I've had some problems, but I'm still alive. I'm not dead or missing. But then again, I've been on Art Bell, so that may account for the fact that I'm still here.

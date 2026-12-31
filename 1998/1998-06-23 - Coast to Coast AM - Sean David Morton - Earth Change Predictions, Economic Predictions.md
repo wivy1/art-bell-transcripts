@@ -524,7 +524,7 @@ Which is Memphis, Tennessee.
 Oh, I know what it is. Sure.
 
 [00:44:27] Sean David Morton:  
-Running all the way up through the Mississippi, through Memphis, Tennessee. Now, the stress point then hits for Pakistan, and we're going to talk about Pakistan because this relates directly into a an absolutely incredible Nostradamus quatrain, and I know Nostradamus gets very it's very spooky and very esoteric, but this is really, really clear, and it's a famous quatrain because there's one of only four quatrains that Nostradamus gives that gives a specific date that people have debated over for hundreds of years, and I think we solved it, and we're going to talk about that on the show, and it relates directly to this. But directly on the other side of this, not only do we have in India, in the West Rajasthan, looking at the New Madrid Fault, but then the Pakistani tests, which are up in the northern part of Pakistan, would relate directly to, primarily the Blue Ridge Mountains and the Appalachians, which I think is going to trigger a series of quakes somewhere in Pennsylvania and New York. Now, looking at the rest of the map here, the Afghan quake is over in Omaha,
+Running all the way up through the Mississippi, through Memphis, Tennessee. Now, the stress point then hits for Pakistan, and we're going to talk about Pakistan because this relates directly into an absolutely incredible Nostradamus quatrain, and I know Nostradamus gets very it's very spooky and very esoteric, but this is really, really clear, and it's a famous quatrain because there's one of only four quatrains that Nostradamus gives that gives a specific date that people have debated over for hundreds of years, and I think we solved it, and we're going to talk about that on the show, and it relates directly to this. But directly on the other side of this, not only do we have in India, in the West Rajasthan, looking at the New Madrid Fault, but then the Pakistani tests, which are up in the northern part of Pakistan, would relate directly to, primarily the Blue Ridge Mountains and the Appalachians, which I think is going to trigger a series of quakes somewhere in Pennsylvania and New York. Now, looking at the rest of the map here, the Afghan quake is over in Omaha,
 
 [00:45:31] Art Bell:  
 Which has been thought to be a fairly geologically stable area.
@@ -941,7 +941,7 @@ All right. September 22nd, '98 begins the collapse of the U.S. government as we 
 93\. And I didn't really know what it was that was going to knock it all down, and so a lot of this information started coming out about the year 2K. Of course, you know, you covered that over and over, much better than I could ever cover it.
 
 [01:32:54] Art Bell:  
-Yeah, but I want to ask you about it. You said a number of things that could be interpreted to tie into Y2K.
+Yeah, but I want to ask you about it. You've said a number of things that could be interpreted to tie into Y2K.
 
 [01:33:02] Sean David Morton:  
 Right.
@@ -995,7 +995,13 @@ Okay. The basic, like I said, my prediction again for the market is that watch t
 I know.
 
 [01:43:59] Sean David Morton:  
-So you know, but once again, watch for the year 2000 as being the beginning, or the spring of the year 2000 as being the really substantial collapse of the market, bringing along the collapse of these various banking systems and structures. And the biggest thing too is that I think that you're going to see silver. Silver, I think, is about $6.57 an ounce. You're going to see silver go to $12, and I think that's going to be probably the best investment to make now. It's going to be silver and silver coins, not quite so much gold. Gold is going to go up, but not as much as silver is going to.
+So you know, but once again, watch for the year 2000 as being the beginning, or the spring of the year 2000 as being the really substantial collapse of the market, bringing along the collapse of these various banking systems and structures. So-
+
+[01:44:16] Art Bell:  
+All right.
+
+[01:44:16] Sean David Morton:  
+And the biggest thing too is that I think that you're going to see silver. Silver, I think, is about $6.57 an ounce. You're going to see silver go to $12, and I think that's going to be probably the best investment to make now. It's going to be silver and silver coins, not quite so much gold. Gold is going to go up, but not as much as silver is going to.
 
 [01:44:36] Art Bell:  
 Interesting.
@@ -1037,7 +1043,7 @@ Okay, what she's talking about the Edgar Cayce prediction is that there will be 
 Yes, sir.
 
 [01:46:29] Sean David Morton:  
-That pumping the water out of now, that might in fact lead to something else. I mean, we're not talking about the tomb of a pharaoh here. We're actually talking about the tomb of Osiris, which is of course you know the head of the Egyptian pantheon. So Zahi and the gang are certainly digging diligently and pumping water out. I certainly believe they're on the verge of finding something. It had been my prediction initially that it was going to be an earthquake in Cairo sometime maybe later on this year at the beginning of 1999. It was going to actually crack something open and that we would find.
+That they're pumping the water out of now. That might in fact lead to something else. I mean, we're not talking about the tomb of a pharaoh here. We're actually talking about the tomb of Osiris, which is of course you know the head of the Egyptian pantheon. So Zahi and the gang are certainly digging diligently and pumping water out. I certainly believe they're on the verge of finding something. It had been my prediction initially that it was going to be an earthquake in Cairo sometime maybe later on this year at the beginning of 1999. It was going to actually crack something open and that we would find.
 
 [01:47:05] Art Bell:  
 Well, it's going to be at least a political earthquake if it occurs. That's for sure.

@@ -124,7 +124,13 @@ Okay, so Iraq splits into three.
 Yeah.
 
 [00:23:07] Art Bell:  
-You know, that's at least it's entirely it's entirely possible.
+You know, that's-
+
+[00:23:08] Caller 4 (Mark):  
+At least-
+
+[00:23:09] Art Bell:  
+It's entirely, it's entirely possible.
 
 [00:23:11] Caller 4 (Mark):  
 And it's already I've heard it's already been spoken of recently. Somebody's already started talking about it. Actually, been brought up now, but I felt this way for you know since the war started.
@@ -1449,7 +1455,7 @@ Okay, Art. And to all your listeners, this is not something I would would never 
 Okay. Well, an economic collapse is.
 
 [01:49:23] Caller 32 (Rosemary):  
-Yeah. Total economic collapse and money being worth nothing. Our money being worth nothing. And 401(k)s it wipes out. It's like the 1929. Whilst this is stock exchange, and my dad grew up shortly after during that period, and it sort of knocks sense back into people, and it would be a huge tragedy. But at the same time, it might be a good place to reconnect with our roots, you know. And I was thinking about Airyn with her baked potatoes, and I thought they're so easy to grow, and you can get them at Wendy's for a buck, and they're delicious.
+Yeah. Total economic collapse and money being worth nothing. Our money being worth nothing. And 401(k)s, it wipes out every- It's like the 1929 Wall St- this is stock exchange, and my dad grew up shortly after during that period, and it sort of knocks sense back into people, and it would be a huge tragedy. But at the same time, it might be a good place to reconnect with our roots, you know. And I was thinking about Airyn with her baked potatoes, and I thought they're so easy to grow, and you can get them at Wendy's for a buck, and they're delicious.
 
 [01:50:04] Art Bell:  
 They don't have baked potatoes in the
@@ -1569,10 +1575,28 @@ Oh my God!
 Yeah, I'm really hoping it doesn't happen. The geological ramifications of something like that would be just well, you know.
 
 [01:55:26] Art Bell:  
-I do, and I Sure do.
+I do.
+
+[01:55:28] Caller 34 (Jim):  
+And-
+
+[01:55:28] Art Bell:  
+I sure do.
 
 [01:55:29] Caller 34 (Jim):  
-I really, really hope it doesn't happen. But there's so much going on geologically in the Caribbean that I just see this happening.
+I really, really hope it doesn't happen.
+
+[01:55:33] Art Bell:  
+I hope it doesn't, sir.
+
+[01:55:33] Caller 34 (Jim):  
+But there's so much going on geologically in the Caribbean that-
+
+[01:55:36] Art Bell:  
+Mm-hmm.
+
+[01:55:36] Caller 34 (Jim):  
+I just see this happening.
 
 [01:55:39] Art Bell:  
 All right. Well, I'm knock on my pressed wood here. I hope it doesn't happen. But your prediction is now officially recorded.
@@ -1635,10 +1659,22 @@ Maybe the Panama will not like the way China's been running it.
 Something like that, but I can't, you know, focus in on that much of it.
 
 [01:59:58] Art Bell:  
-Got it. No, that's a good prediction. That's right along the lines of the kind of prediction I want. Right on. It's a number thirty-five.
+Got it. No, that's a good prediction. That's right along the lines of the kind of prediction I want. Right on.
+
+[02:00:03] Caller 35 (Chris):  
+Yeah. So-
+
+[02:00:03] Art Bell:  
+It's number thirty-five.
 
 [02:00:05] Caller 35 (Chris):  
-Yeah, good. Okay. And happy New Year to you and your wife.
+Yeah, good. Okay.
+
+[02:00:07] Art Bell:  
+All right.
+
+[02:00:07] Caller 35 (Chris):  
+And happy New Year to you and your wife.
 
 [02:00:09] Art Bell:  
 And a very happy New Year to you. I wish now. Of course, I'm going to be here on the air on New Year's Eve. I kind of wish I would have the opportunity to take Airyn into Las Vegas and see the madness, the wildness that goes on in Las Vegas on New Year's Eve. But instead, we will be here with all of you. It should be quite a night indeed. All right. East of the Rockies is Dottie in Missouri.
@@ -1737,13 +1773,13 @@ Yeah, so I've done myself some number of times in my life, sir.
 Yeah. Yeah. I used to put my hands, my face on the TV, the old style TVs, when you turned them off, you know, leave a handprint. But I get in mode, and clocks quit working. I can't wear a watch, or the radio will come on, or just anything electrical around me just starts acting weird. When my room's real dark, when I climb out of my bed, I leave like this low glow blue aura, or sparkles follow.
 
 [02:04:00] Art Bell:  
-Well, I wouldn't let you anywhere near my equipment. That's for sure. All right,
+Well, I wouldn't let you anywhere near my equipment. That's for sure. All right, listen.
 
 [02:04:04] Caller 37 (Harlan):  
-Listen. My old boss lady she forbid me to get next year.
+Oh, my old boss lady she forbid me to get next year.
 
 [02:04:08] Art Bell:  
-Fully understand that. All right, prediction number thirty-seven, sir. It is what?
+I fully understand that. All right, prediction number thirty-seven, sir. It is what?
 
 [02:04:12] Caller 37 (Harlan):  
 Okay, I visualize a midastre plane and and I visualize a corner of your house, and I see 6 feet from the corner, I see a... books on one side, a small table with the lamp on the right side by a window, thick wall, light colored. Anyway, between the first and the third, next time you go to use that lamp, the light bulb's going to blow out.

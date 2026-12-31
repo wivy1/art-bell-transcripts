@@ -62,7 +62,13 @@ You were saying that you're not sure why it works.
 No, I'm not.
 
 [00:31:08] Caller 1 (Sean):  
-And some people call it prayer. Yes. I just thought I might bring it to your attention that in the Bible, in Genesis chapter 11:6, God recognizes this ability of mass concentration.
+And some people call it prayer.
+
+[00:31:10] Art Bell:  
+Yes.
+
+[00:31:11] Caller 1 (Sean):  
+I just thought I might bring it to your attention that in the Bible, in Genesis chapter 11:6, God recognizes this ability of mass concentration.
 
 [00:31:22] Art Bell:  
 He does.
@@ -107,7 +113,7 @@ And take care. Yes. Yeah. What an unusual opportunity. And I don't do this light
 East of the Rockies, you're on the air. Hello.
 
 [00:34:54] Caller 2:  
-Hello, Rush. I'm- Excuse. I got to hear you talking about Rush so much. Sorry about that. All right.
+Hello, Rush. I'm- Excuse. I got to hear you talking about Rush so much. Sorry about that, Art.
 
 [00:34:59] Art Bell:  
 Yes, sir.
@@ -134,7 +140,19 @@ Well, so far as I can see, it's very effective so far. In other words, we've got
 Yes.
 
 [00:35:34] Art Bell:  
-Various forms of contri. No way. Let me finish. Six people, right? And when you consider that, and the country is terrorized, right? I mean, look at the media, the amount of media coverage of this. They're terrorized. That's the intent of the terrorists, whoever they are, to have that done. Now, there are 20,000 people that die every year from the flu. So you've got to keep what's happening at least right now in context. It's awful, but it's only six people. 20,000 die from the flu every year. So instead of running out trying to stock up on doxycycline or whatever it is you're trying to get, people ought to be scrambling for flu shots.
+Various-
+
+[00:35:35] Caller 2:  
+And-
+
+[00:35:35] Art Bell:  
+Forms of contra- No, wait a minute. Let me finish.
+
+[00:35:37] Caller 2:  
+Uh-huh. No problem.
+
+[00:35:38] Art Bell:  
+Six people, right? And when you consider that, and the country is terrorized, right? I mean, look at the media, the amount of media coverage of this. They're terrorized. That's the intent of the terrorists, whoever they are, to have that done. Now, there are 20,000 people that die every year from the flu. So you've got to keep what's happening at least right now in context. It's awful, but it's only six people. 20,000 die from the flu every year. So instead of running out trying to stock up on doxycycline or whatever it is you're trying to get, people ought to be scrambling for flu shots.
 
 [00:36:14] Caller 2:  
 Yes, I'd really like to get your comment on one thing. I respect your opinion on subject matter that you speak of.
@@ -1161,7 +1179,13 @@ Than it is for a negative effect.
 I agree, although evil minds have managed it. Witness Hitler and many others.
 
 [01:51:11] Richard C. Hoagland:  
-Yeah, but they need help. They need these windows. They need brownie points. They need to ace the bet. And you know this probably works in terms of linking consciousness at any old time. It just works a lot more efficiently if you do it in the right window. Going back to how the physics of the universe really works in our local neighborhood, which of course is the only neighborhood we happen to live in at the moment. So let me go back to a couple of things as we were going through this historical dissection of the awful. I mean, you and I talked, and you know, I felt like shit. Can you say that on the air? I mean, it was a horrendous, mind wrenching, numbing, depressing thing, and it took me about a month to really kind of feel semi myself again. As I watched this, and I watched all the ancillary effects and all that.
+Yeah, but they need help. They need these windows. They need brownie points. They need to ace the bet. And you know this probably works in terms of linking consciousness at any old time. It just works a lot more efficiently if you do it in the right window. Going back to how the physics of the universe really works in our local neighborhood, which of course is the only neighborhood we happen to live in at the moment. So let me go back to a couple of things as we were going through this historical dissection of the awful. I mean, you and I talked, and you know, I felt like shit. Can you say that on the air? I mean-
+
+[01:51:48] Art Bell:  
+Yeah.
+
+[01:51:48] Richard C. Hoagland:  
+It was a horrendous, mind wrenching, numbing, depressing thing, and it took me about a month to really kind of feel semi myself again. As I watched this, and I watched all the ancillary effects and all that.
 
 [01:52:05] Art Bell:  
 Oh, I know.
@@ -1602,7 +1626,13 @@ It's been a great experiment night. My guest is Richard C. Hoagland. We're talki
 Once again, to the dark, tall mountains of New Mexico in the middle of the night, and Richard C. Hoagland, Dan Goldin has resigned. Were you surprised when you heard that?
 
 [02:29:16] Richard C. Hoagland:  
-Yes, I did. Well, there was no warning. We have known that he was thinking about it. That there had been, you know, discussions that he'd been there 10 years. He'd served through three presidents. You know, George Senior, Clinton, and then George Junior. Right. In fact, he said the other day, very ironically, at his own farewell press conference, that he'd served what was it, nine months and 20 days under Senior President Bush, and nine months 27 days under the current President Bush, and he thought that was good bookends for a career.
+Yes, I did. Well, there was no warning. We have known that he was thinking about it. That there had been, you know, discussions that he'd been there 10 years. He'd served through three presidents. You know, George Senior, Clinton, and then George Junior.
+
+[02:29:31] Art Bell:  
+Right.
+
+[02:29:32] Richard C. Hoagland:  
+In fact, he said the other day, very ironically, at his own farewell press conference, that he'd served what was it, nine months and 20 days under Senior President Bush, and nine months 27 days under the current President Bush, and he thought that was good bookends for a career.
 
 [02:29:53] Art Bell:  
 I'm not even going to ask you to comment on that. I know exactly what you think of that.
@@ -2352,10 +2382,16 @@ Well, remember the model is that it's more efficient if you do it in a window.
 I understand.
 
 [03:05:59] Richard C. Hoagland:  
-So we're going see what the, in other words, we got numbers now to work with,
+So we're going to see what the nu- In other words, we got numbers now to work with,
 
 [03:06:03] Art Bell:  
-And we have the ability to experiment. Yes, exactly. All right, Wildcard line, you're on the air with Richard C. Hoagland. Hello.
+And we have the ability to experiment. Yes, indeed.
+
+[03:06:05] Richard C. Hoagland:  
+Exactly.
+
+[03:06:06] Art Bell:  
+All right, Wildcard line, you're on the air with Richard C. Hoagland. Hello.
 
 [03:06:09] Caller 9:  
 Yeah, I thought about the Brookings report since the incident happened on September 11th.
@@ -2391,7 +2427,13 @@ I-
 Well, remember we only had half of the envelopes, and only one person has died, and even he didn't have to die if he gotten himself to a doctor in time. I mean, what we're looking at here is a-
 
 [03:08:04] Art Bell:  
-No, I'm with you there, but yes, but nevertheless, Richard,
+No, I'm with you there, but nev-
+
+[03:08:05] Richard C. Hoagland:  
+Media lens.
+
+[03:08:06] Art Bell:  
+Yes, but nevertheless, Richard,
 
 [03:08:07] Richard C. Hoagland:  
 In the wake of September 11th, it was totally different than if it had happened by itself. So the two I see as synchronized, and I see this as a psycho terror plan designed to instill fear and leverage fear. And the antidote has got to be we don't play that game.

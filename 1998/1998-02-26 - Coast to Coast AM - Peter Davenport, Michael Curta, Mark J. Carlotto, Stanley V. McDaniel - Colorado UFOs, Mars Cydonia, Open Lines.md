@@ -5,7 +5,7 @@
 **Topics:** Colorado UFOs, Mars Cydonia, Open Lines
 
 [00:00:32] Art Bell:  
-From the High Desert in the Great American Southwest, I bid you all good evening or good morning, as the case may be, across this great land stretching from the Tahitian and Hawaiian island chains in the west eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and maybe beyond with KENI's soon-to-be 50,000-watt gigantic signal. Enough of an encouragement worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and there is a lot to do tonight. Boy, is there a lot to do tonight! We're going to begin the hour, this hour, with Peter Davenport from the UFO Reporting Center and Michael Curta, who's state director of MUFON Colorado. And the reason we're going to do that is because there is breaking news with regard to more fireballs. I'm telling you right now, folks, there is something going on. There are giant fireballs streaking across the sky in Colorado. Now we are not, to the very best of my knowledge, having a meteor shower. We covered this with Linda Moulton Howe on this last week's Dreamland. There is something going on, and I will let these two gentlemen explain what they know about what's going on, literally as we speak, in a few moments. And then in the next hour, we'll bring on Dr. Mark J. Carlotto and Professor Stanley V. McDaniel, and we will discuss the show the other evening with Richard Hoagland, and the entire Mars business, and get the other side of it. I'll find out what really is going on because these gentlemen were in the meeting that was referenced that night. So a lot to do. We're going to be busy. I want to say something just before we go to these gentlemen. I have come to be in possession of a couple of photographs, the nature of which I consider to maybe be an issue of national security. Photographs that probably should not have been sent to me, but were. With a plea that I not do with anything with them for a while. Now, here's the deal. I'm expecting a communication from this person in a week. If I don't get that, then what I'm going to do is to post these photographs, without posting the person's name, and let you decide what you're seeing. And I will give you what information I have at that time. So it's kind of a dilemma for me. I consider this to be critically important. On the one hand, but I have an obligation to my source. On the other hand, it's not a good place to be in, really. So that's what I guess I've decided to do. And if that person is listening tonight, I would appreciate some help because I think that what you put into my hands needs to be made public. And I think that's all I need to say about that right now. All right. So there's something going on in Colorado. Something serious is going on in the state of Colorado. Peter Davenport is the director of the Seattle UFO Reporting Center. Michael Curta is the state director of Colorado's MUFON. We have them both here for specific reasons this night, gentlemen. Welcome to the program, Peter. Why don't you lead off with what you know?
+From the High Desert in the Great American Southwest, I bid you all good evening or good morning, as the case may be, across this great land stretching from the Tahitian and Hawaiian island chains in the west eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and maybe beyond with KENI's soon-to-be 50,000-watt gigantic signal up in Anchorage. Worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and there is a lot to do tonight. Boy, is there a lot to do tonight! We're going to begin the hour, this hour, with Peter Davenport from the UFO Reporting Center and Michael Curta, who's state director of MUFON Colorado. And the reason we're going to do that is because there is breaking news with regard to more fireballs. I'm telling you right now, folks, there is something going on. There are giant fireballs streaking across the sky in Colorado. Now we are not, to the very best of my knowledge, having a meteor shower. We covered this with Linda Moulton Howe on this last week's Dreamland. There is something going on, and I will let these two gentlemen explain what they know about what's going on, literally as we speak, in a few moments. And then in the next hour, we'll bring on Dr. Mark J. Carlotto and Professor Stanley V. McDaniel, and we will discuss the show the other evening with Richard Hoagland, and the entire Mars business, and get the other side of it. I'll find out what really is going on because these gentlemen were in the meeting that was referenced that night. So a lot to do. We're going to be busy. I want to say something just before we go to these gentlemen. I have come to be in possession of a couple of photographs, the nature of which I consider to maybe be an issue of national security. Photographs that probably should not have been sent to me, but were. With a plea that I not do with anything with them for a while. Now, here's the deal. I'm expecting a communication from this person in a week. If I don't get that, then what I'm going to do is to post these photographs, without posting the person's name, and let you decide what you're seeing. And I will give you what information I have at that time. So it's kind of a dilemma for me. I consider this to be critically important. On the one hand, but I have an obligation to my source. On the other hand, it's not a good place to be in, really. So that's what I guess I've decided to do. And if that person is listening tonight, I would appreciate some help because I think that what you put into my hands needs to be made public. And I think that's all I need to say about that right now. All right. So there's something going on in Colorado. Something serious is going on in the state of Colorado. Peter Davenport is the director of the Seattle UFO Reporting Center. Michael Curta is the state director of Colorado's MUFON. We have them both here for specific reasons this night, gentlemen. Welcome to the program, Peter. Why don't you lead off with what you know?
 
 [00:04:33] Peter Davenport:  
 Thank you, Art, and as always, it's a privilege to be here. I'm delighted to be able to share this news with our listeners tonight because it is a real privilege to be able to bring this stuff to them literally within an hour or so of the event. And tonight apparently was a fairly dramatic event over Colorado. What makes it particularly interesting, and Michael Curta, the MUFON state director for Colorado, will be providing our listeners with the details.
@@ -125,7 +125,19 @@ That's fine. Go ahead.
 Go. What'd you see, please?
 
 [00:12:11] Unknown Speaker 1 (recording):  
-Well, I was just sitting out. Our house is in Colorado Springs, it faces Garden of the Gods, on the west side, and I, and Pikes Peak, and there's kind of like a mesa ridge where there's some condos across from us, and then another open field. Okay. All of a sudden, I saw this huge, bluish turquoise, bluish, most incredible color I've ever seen, light coming, jetting out of the sky. I mean, it was just dropping down at a pretty high speed.
+Well, I was just sitting out. Our house is in Colorado Springs, it faces Garden of the Gods.
+
+[00:12:15] Peter Davenport (recording):  
+Uh-huh.
+
+[00:12:15] Unknown Speaker 1 (recording):  
+On the west side, and I, and Pikes Peak, and there's kind of like a mesa ridge where there's some condos across from us, and then another open field.
+
+[00:12:22] Peter Davenport (recording):  
+Okay.
+
+[00:12:22] Unknown Speaker 1 (recording):  
+And all of a sudden, I saw this huge, bluish turquoise, bluish, most incredible color I've ever seen, light coming, jetting out of the sky. I mean, it was just dropping down at a pretty high speed.
 
 [00:12:34] Peter Davenport (recording):  
 Uh-huh.
@@ -941,7 +953,13 @@ Oh, we most certainly will, Art.
 And I will get you on the air. And should either one of you have the opportunity to speak with Dr. Malin, tell him I'm looking for him.
 
 [01:20:16] Stanley V. McDaniel:  
-I'll mention your name the first thing. Okay. Thank you very much for having us on,
+I'll mention your name the first thing.
+
+[01:20:20] Art Bell:  
+Okay.
+
+[01:20:20] Stanley V. McDaniel:  
+And thank you very much for having us on.
 
 [01:20:22] Art Bell:  
 Gentlemen. Good night.
@@ -1586,13 +1604,25 @@ But I will.
 Stick it on there on your show there. It would be really neat.
 
 [02:12:16] Art Bell:  
-Well, well, artists think it would be neat. I will listen to it, and if I think it's cool, I'll play it. Okay. All right.
+Well, well, artists think it would be neat. I will listen to it, and if I think it's cool, I'll play it.
 
-[02:12:23] Caller 9 (Brian):  
+[02:12:22] Caller 9 (Brian):  
+Okay.
+
+[02:12:23] Art Bell:  
+All right?
+
+[02:12:24] Caller 9 (Brian):  
 Thanks, Art.
 
 [02:12:24] Art Bell:  
-Okay. All right. You take care. Yeah, look quick. East of the Rockies, you're on the air. Hi.
+Okay.
+
+[02:12:25] Caller 9 (Brian):  
+All right, bye.
+
+[02:12:25] Art Bell:  
+You take care. Yeah, The Quickening. East of the Rockies, you're on the air. Hi.
 
 [02:12:31] Caller 10:  
 How you doing, Art?
@@ -2456,13 +2486,31 @@ So great. So we go from posts on UFO Mind to a full-scale play. You really you'r
 I'm not trying to ruin you. I'm, this was an act of admiration.
 
 [02:46:12] Art Bell:  
-Oh right, an act of admiration. I'm in league with the government, feeding the American people disinformation about ufology and God knows what else. In secret league with God knows who out there. I mean that's. I mean, how can you call that an act of admiration? Well, not the post. That's an act of ruination.
+Oh right, an act of admiration. I'm in league with the government, feeding the American people disinformation about ufology and God knows what else. In secret league with God knows who out there. I mean, that's-
 
-[02:46:37] Caller 15 (Michael Hemmingson):  
+[02:46:32] Caller 15 (Michael Hemmingson):  
+Well, you know the-
+
+[02:46:32] Art Bell:  
+I mean, how can you call that an act of admiration?
+
+[02:46:36] Caller 15 (Michael Hemmingson):  
+Well, not the post, but-
+
+[02:46:37] Art Bell:  
+That's an act of ruination.
+
+[02:46:39] Caller 15 (Michael Hemmingson):  
 Oh, it's not ruination. Probably it's probably gonna add you a couple more.
 
 [02:46:46] Art Bell:  
-Yeah right. They really come on board for black ops people. Of course they did. Well, all right. In honor of your coming up here to confess, I have reposted on the front page your indictment. Okay. I'm sure I'm going to get a lot of emails about it. Later, Michael.
+Yeah right. They really come on board for black ops people. Of course they did. Well, all right. In honor of your coming up here to confess, I have reposted on the front page your indictment.
+
+[02:47:04] Caller 15 (Michael Hemmingson):  
+Okay. I'm sure I'm gonna get a lot of email about it.
+
+[02:47:07] Art Bell:  
+Later, Michael.
 
 [02:47:08] Caller 15 (Michael Hemmingson):  
 Thanks, Art.
@@ -3185,9 +3233,15 @@ But yeah, but it's. I think it's like a year and a half to get to Mars.
 Right. Well, actually, it's interesting because one of the things they do is they use a tether, and once they're out of the Earth's atmosphere,
 
 [03:13:35] Art Bell:  
-You mean? You mean we tether? From all the way to Mars, and then whether we pull them back or something?
+You mean, you mean we tether 'em all the way to Mars, and then
 
-[03:13:39] Caller 22 (Chris):  
+[03:13:38] Caller 22 (Chris):  
+No, no, no.
+
+[03:13:38] Art Bell:  
+when they're there, we pull 'em back or something?
+
+[03:13:40] Caller 22 (Chris):  
 No, no, there's a tether on the tank, and once the tank is empty, they use the tether and start use the thrusters and cause like a centrifugal force. So there's equal to Mars's gravity on the on their ship for the trip while it's so it's spinning through space.
 
 [03:13:58] Art Bell:  

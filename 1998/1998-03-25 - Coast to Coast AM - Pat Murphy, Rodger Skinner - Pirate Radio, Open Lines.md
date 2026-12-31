@@ -511,7 +511,13 @@ Yes.
 Do you feel amateur radio? You know, with the loss of Heathkit, is dying, or what do you think about it? It's still somewhat of a viable hobby. I know, it's a kid next door came over and looked at my equipment, and was explaining to him, showing everything, and I said, "You know, you got to learn to send Morse code at 13 words a minute to get a license, or five words minute for a novice."
 
 [00:24:52] Art Bell:  
-Well, yeah, but there's a wait a minute now. There's a no code license. Where have you been?
+Well, yeah, but there's a -
+
+[00:24:53] Caller 2 (Gene):  
+And he gave up on it.
+
+[00:24:54] Art Bell:  
+Wait a minute now. There's a no code license. Where have you been?
 
 [00:24:57] Caller 2 (Gene):  
 Well, but he can't operate the you know the HF band to
@@ -1541,7 +1547,7 @@ Okay, Art. Sorry about that. I was on your web page and was reading your biograp
 Yes.
 
 [01:07:04] Caller 13:  
-And on there, he's talking about pirate radio, and then you found they did this show, and it was really, you know, really cool.
+And on there, he's talking about pirate radio, and then you finally did this show, and it was really, you know, really cool.
 
 Probably one of your younger listeners. Anyway, my grandpa, he said, "Oh, listen to this guy." And nights I started.
 
@@ -2775,7 +2781,7 @@ And you have actually proposed rulemaking to the FCC?
 That's right. I like like the other fellows talking tonight. I'm a former pirate. I have to admit, I think the statute of limitations has run out, like you said.
 
 [02:06:08] Art Bell:  
-On, I hope so.
+God, I hope so.
 
 [02:06:10] Rodger Skinner:  
 I got to tell you a real quick funny story. When I was about 16 years old, a friend and I built a little pirate station, and we were AM and FM, and we ended up on 24 hours a day, automated with an old Roberts reel-to-reel machine with big 10 and a half inch reels.

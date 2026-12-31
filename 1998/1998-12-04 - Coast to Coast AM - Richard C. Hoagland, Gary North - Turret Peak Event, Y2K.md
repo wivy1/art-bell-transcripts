@@ -1664,7 +1664,13 @@ No, that's right. You just see it coming. All right, hold on, Gary. Gary North i
 
 You're hearing right now, mine included, nor Gary's. And everybody can't be saved. When you go to Gary's link, it's going to say Gary North's Y2K links and forums. The year 2000 problem. The year the Earth stands still. A very special welcome to Art Bell listeners. A special report to read it, click here, and it begins. We've got a problem. It may be the biggest problem that the modern world has ever faced. I think it is. At 12 midnight, January 1st, 2000, a Saturday morning, most of the world's mainframe computers will either shut down or begin spewing out bad data. Most of the world's desktop computers will also start spewing out bad data. Tens of millions, possibly hundreds of millions, of pre-programmed computer chips will begin to shut down the systems they automatically control. This will create a nightmare for every area of life in every region of the industrialized world. It's called the Year 2000 problem. It's also called the Millennium Bug, Y2K, and misspelled, the Millenium time bomb. Millennium or millenium, it doesn't matter how we spell it. This bomb is not going away, and that is where your reading and your research must begin. I think what Gary was saying at the end of the last hour is that whether it's the stock market or anything else, not everybody can get out, not everybody can get saved, not everybody can get prepared. But you can. So please take my word for it. If you have a computer, go up there and do the reading, do the research. Don't take my word for it. Don't take Gary's. Don't even take 60 Minutes. Do your own research and do your own preparation, or make a decision not to. That's free will. We'll get back to Gary North in a moment. To your site and other related sites.
 
-We are increasingly dependent. I am particularly dependent, as you are, on the internet. And I wonder what you have to say about the internet. How well? I mean, after all, the internet is computer heavy. There are servers. There are massive connections nationwide. Now we're doubling. I don't know every 18 months or something the number of people on the net, or maybe it's less than that. And people are ordering and buying the things that they want on the net. There, I buy my airplane tickets now on the net. I wouldn't know what to do without the net. Am I going to have the net January 1st, 2000?
+We are increasingly dependent. I am particularly dependent, as you are, on the internet.
+
+[01:48:57] Gary North:  
+Yes.
+
+[01:48:58] Art Bell:  
+And I wonder what you have to say about the internet. How well? I mean, after all, the internet is computer heavy. There are servers. There are massive connections nationwide. Now we're doubling. I don't know every 18 months or something the number of people on the net, or maybe it's less than that. And people are ordering and buying the things that they want on the net. There, I buy my airplane tickets now on the net. I wouldn't know what to do without the net. Am I going to have the net January 1st, 2000?
 
 [01:49:35] Gary North:  
 Well, I sure hope so because I really believe that the internet is going to be extremely important in overcoming the worst effects, or at least the worst economic effects that Y2K is going to produce. Now, if you get, of course, power breaking down, then the game's off.
@@ -2260,7 +2266,13 @@ In Hennepin County.
 That's correct. It was well publicized and well covered that people wanting to dial 911 couldn't get dial tone. This since this happened 10 years ago was a small scale. It went away and nothing else about it. So it was kind of a hearing Gary North mention about that in the previous times that he was on, and keeping up with everything on his website, I thought that was very interesting, and brought that memory back.
 
 [02:28:39] Gary North:  
-There's no doubt in my mind that in a crisis situation, if the phones are still up, there will be so many calls to 911 or to the phone company or to the local power utility that you'll have the same kind of problem developing. And under those circumstances, you've got the added problem that most of the 911 systems are not year 2000 compliant. Very few of them are.
+There's no doubt in my mind that in a crisis situation, if the phones are still up, there will be so many calls to 911 or to the phone company or to the local power utility that you'll have the same kind of problem developing. And under those circumstances, you've got the added problem that most of the 911 systems are not year 2000 compliant.
+
+[02:29:03] Art Bell:  
+Really?
+
+[02:29:03] Gary North:  
+Very few of them are.
 
 [02:29:05] Art Bell:  
 Really?
@@ -2599,7 +2611,7 @@ So you buy and store fuel.
 Sure, and you have it. I've got a tractor, so forth, and I can buy the fuel for the tractor, and it is for the tractor because I, frankly, am not going to be spending a lot of time going out on the highway in the year 2000 if this thing begins to disintegrate. So that is one source of fuel. You can buy kerosene. Put it in a 55-gallon drum. You can light your house with it, or you can cook with it. These kinds of things are available now, and nobody's breaking any law or creating any suspicion for buying them or using them. So go ahead and do it while you can. But by springtime, that may change. Oh, for some items, I'd be surprised in springtime if you can still get solar panels.
 
 [02:54:23] Art Bell:  
-Yes, so am I. Wildcard line, you're on the air with Gary North. Hi.
+Yeah, so would I. Wildcard line, you're on the air with Gary North. Hi.
 
 [02:54:28] Caller 14:  
 Yes, Art.

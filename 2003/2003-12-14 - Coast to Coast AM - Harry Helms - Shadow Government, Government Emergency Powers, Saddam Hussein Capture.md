@@ -134,7 +134,13 @@ Yeah, that's what.
 Anyway, what do you think about Saddam?
 
 [00:10:17] Caller 3 (Wade):  
-Well, in the short run, I'm expecting there'll probably be some type of severe retaliation against our forces in Iraq in the Baghdad area. In fact, I guess the big report that's coming out tonight is that we've already flown Saddam out of the country to Qatar, and because they were actually expecting some type of an escape attempt to try to rescue him by the various resistance. But I'm expecting. I'm glad it happened. It was unusual how it happened. But
+Well, in the short run, I'm expecting there'll probably be some type of severe retaliation against our forces in Iraq in the Baghdad area. In fact, I guess the big report that's coming out tonight is that we've already flown Saddam out of the country to Qatar.
+
+[00:10:32] Art Bell:  
+Mm-hmm.
+
+[00:10:33] Caller 3 (Wade):  
+And because they were actually expecting some type of an escape attempt to try to rescue him by the various resistance. But I'm expecting. I'm glad it happened. It was unusual how it happened. But
 
 [00:10:46] Art Bell:  
 Do you think we would have been better off with Saddam dead or alive?
@@ -386,13 +392,13 @@ Well, yeah, I don't know about that one, Art.
 I don't either.
 
 [00:19:15] Caller 8 (Jake):  
-Well, I think he's in big trouble for things on his own. But as far as I'm not even sure that it's really him. I think it might be a whole staged operation, just you know, just propaganda.
+Well, I think he's in big trouble for things on his own. But as far as I'm not even sure that it's really him. I think it might be a whole staged operation, just you know, just propaganda, and-
 
 [00:19:28] Art Bell:  
 Gotcha. Gotcha.
 
 [00:19:29] Caller 8 (Jake):  
-You know what I'm saying, aren't you?
+You know what I'm saying, Art?
 
 [00:19:30] Art Bell:  
 I do, I do. No, I do. Thank you very much. I know exactly what you're saying. That you don't think it's him. That we, we're lying. We lied. First-time caller line, you're on the air. Hi.
@@ -908,7 +914,7 @@ And then finally, it's what liberating the Iraqi people now.
 It did come down to that, yes.
 
 [00:40:53] Caller 19:  
-I'm just can't believe they're still.
+I'm just- can't believe they're still, like, even bothering-
 
 [00:40:56] Art Bell:  
 Nevertheless, sir. Nevertheless, we do appear to have Saddam. So now what?
@@ -1652,7 +1658,13 @@ Yeah, I remember. I remember the big controversy about all of that. But here I g
 That's the comforting thing.
 
 [01:51:39] Art Bell:  
-It's to be comforting. Yes, and so wouldn't that, on the face of it, just even based on those outrageous numbers, wouldn't that prevent what we're talking about right now from occurring? Because not enough would, in fact, enough might fight back, you know, in that given situation to prevent even the thought of someone implementing something like that.
+And, uh-
+
+[01:51:39] Harry Helms:  
+It's to be comforting.
+
+[01:51:40] Art Bell:  
+Yes, and so wouldn't that, on the face of it, just even based on those outrageous numbers, wouldn't that prevent what we're talking about right now from occurring? Because not enough would, in fact, enough might fight back, you know, in that given situation to prevent even the thought of someone implementing something like that.
 
 [01:52:04] Harry Helms:  
 But we might be in the situation then where that you could perhaps compose special units from those 26% who answered in the affirmative for these sorts of operations.
@@ -2063,7 +2075,13 @@ In fact, on my book, on pages 133 and 134, I reproduce the exact wording of fede
 That's a really justified wow. I didn't know that, Harry. I it's hard to imagine any provision under any conditions that would allow that sort of decision to be made by a military person. That's incredible.
 
 [02:15:47] Harry Helms:  
-It is actually under, as I say in my book, the Code of Federal Regulations, Title 32, Subtitle A, Chapter 5, Subchapter A, Part 501.4, and I reproduced the full text of it. It surprised me when I found it, but it is on the books and it is standing federal law.
+It is actually under, as I say in my book, the Code of Federal Regulations, Title 32, Subtitle A, Chapter 5, Subchapter A, Part 501.4, and I reproduced the full text of it. It surprised me
+
+[02:16:05] Art Bell:  
+Hmm.
+
+[02:16:06] Harry Helms:  
+when I found it, but it is on the books and it is standing federal law.
 
 [02:16:11] Art Bell:  
 Okay, first-time caller line, you're on the air with Harry Helms. Hello.
@@ -2084,13 +2102,22 @@ Well, I was better earlier.
 Yeah, I'm still up and at.
 
 [02:16:22] Art Bell:  
-I mean, when you hear some of this stuff, yeah.
+I mean, when you hear some of this stuff.
+
+[02:16:24] Caller 27 (Michael):  
+Mm-hmm.
+
+[02:16:25] Art Bell:  
+Yeah.
 
 [02:16:26] Caller 27 (Michael):  
 Yeah. Okay. Let me talk to Harry.
 
+[02:16:28] Harry Helms:  
+Yeah.
+
 [02:16:28] Art Bell:  
-You are here.
+You are.
 
 [02:16:29] Caller 27 (Michael):  
 Here you are. Okay. Yeah, my name is Michael from Indio, California.
@@ -2393,7 +2420,13 @@ And this entire takeover of the United States, and I'm just curious as to, you k
 All right, I tell you what, it's a very good question you're asking. I've got a story in my hand. I don't know where this came from, but it says big trouble in Mexico. Residents of New Mexico, it says, just north of the border with Mexico, report that Chinese troops are operating out of northern Mexico and frequently make incursions into the United States. The U.S. Border Patrol agents who've spoken on condition of anonymity, meaning no sources here, right? Fearing they will lose their jobs, said they've seen Chinese troops on the northern side of the border, and that they have duly reported the situation to headquarters. Agents said large numbers of the troops are frequently on U.S. territory, about 32 miles southwest of Las Cruces, New Mexico, near the town of Deming. Now, I have no idea if this is true, but this is circulating big time on the internet. Harry, I'm sure you've heard the rumors, like the man was talking about. What do you have to say?
 
 [02:38:01] Harry Helms:  
-I have heard the rumors likewise, but I've seen nothing reliable or substantive to back them up. However, there is increased military activity along the borders on both sides, and there have been incursions of Mexican troops that have been very well documented. Yes, but surely this is a situation that bears watching.
+I have heard the rumors likewise, but I've seen nothing reliable or substantive to back them up. However, there is increased military activity along the borders on both sides, and there have been incursions of Mexican troops that have been very well documented. So
+
+[02:38:19] Art Bell:  
+Yes, but this-
+
+[02:38:20] Harry Helms:  
+clearly this is a situation that bears watching.
 
 [02:38:22] Art Bell:  
 Yes, but surely if Chinese troops were on our border, I mean that one would be grabbed up by the nightly news like you know what, just like that.
@@ -2528,16 +2561,22 @@ That's new. I mean, there have been several incidents along the border, and
 Yeah, but that would be actually the border to a certain degree is federal territory, actually, right?
 
 [02:42:55] Harry Helms:  
-But here would be things like along the border, not at the border, roads within a few miles of the border, which there have been military roadblocks, searches of cars, and in a couple of cases, the actual shooting of civilians.
+But here would be things like along the border, not at the border, roads within a few miles of the border, which there have been military roadblocks, searches of cars, and in a couple of cases, the actual shooting of civilians by federal troops.
 
 [02:43:09] Art Bell:  
 Well, short, but short of the shooting, Harry, wouldn't you be in favor of this kind of thing?
 
 [02:43:15] Harry Helms:  
-If you're talking about American citizens on public roads,
+If you're talking about American citizens on public roads, and it's
 
 [02:43:19] Art Bell:  
-No, no, not at the border. I'm talking about troops at the border.
+No, no, no, I'm not-
+
+[02:43:19] Harry Helms:  
+not at the border, but-
+
+[02:43:20] Art Bell:  
+I'm talking about troops at the border.
 
 [02:43:23] Harry Helms:  
 Troops at the border are one thing. When they start taking over civilian law enforcement facilities, my first question is why them and not civilian law enforcement authorities?

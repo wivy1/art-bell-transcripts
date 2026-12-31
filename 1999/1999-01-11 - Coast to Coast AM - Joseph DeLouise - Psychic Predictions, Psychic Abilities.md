@@ -86,7 +86,7 @@ Yes.
 The old days, I guess. I don't know what the old days are. Way back when.
 
 [00:20:05] Art Bell:  
-All you got to do is read the Bible; it'll tell you.
+Sure. All you got to do is read the Bible; it'll tell you.
 
 [00:20:08] Caller 1:  
 Yeah. Well, one letter at a time. I mean, there's three letters in the word. And Fox comes up.
@@ -139,8 +139,8 @@ So it's according to you what Wichita gets through the night with.
 [00:27:12] Caller 2 (Thad):  
 Yeah, basically.
 
-[00:27:13] Art Bell:  
-I see. Well, what worries me is that they will come up with this fungal something or another, and they'll go after marijuana and end up getting carrots or something.
+[00:27:12] Art Bell:  
+Oh, I see. I see. Well, what worries me is that they will come up with this fungal something or another, and they'll go after marijuana and end up getting carrots or something.
 
 [00:27:25] Caller 2 (Thad):  
 Yeah.
@@ -878,10 +878,16 @@ Yeah. So you think they've tried?
 Oh, of course they tried. But it makes a person who's tuned in spiritually actually stronger.
 
 [01:01:12] Art Bell:  
-Why would somebody dislike you, Joseph? You sound like a very
+Why would somebody dislike you, Joseph? You sound like a very likable-
 
 [01:01:15] Joseph DeLouise:  
-Oh, because I'm competition, and I got an attitude problem. And that you know, a lot of people, a lot of people would like to see me out of the way. I've outlived a lot of my competition.
+Oh, because I'm competition, and I got an attitude problem.
+
+[01:01:20] Art Bell:  
+Do you?
+
+[01:01:20] Joseph DeLouise:  
+And that, you know, a lot of people, a lot of people would like to see me out of the way. I've outlived a lot of my competition.
 
 [01:01:30] Art Bell:  
 You're how old now?
@@ -2449,12 +2455,12 @@ And one other quick question then is, how come you never hear of like an 8 or a 
 Well, you know what? I'll tell you what I think about that, and Joseph, we can talk about that a little bit. I think that children are naturally psychic, and that we are the ones who literally psychologically beat it out of them.
 
 [02:26:40] Joseph DeLouise:  
-That's true. That's true. They lose it by the time they're 8, 9, 10 years old. But when they're little, you know, 7, 8, 9, they see things, they feel things. In fact, when I was a child, my mother always used to take me on the side and ask me, "What do you see about this? How do you feel about this lady?" That she dragged me to church,
+That's true. That's true. They lose it by the time they're 8, 9, 10 years old. But when they're little, you know, 7, 8, 9, they see things, they feel things. In fact, when I was a child, my mother always used to take me on the side and ask me, "What do you see about this? How do you feel about this lady?" Then she'd drag me to church,
 
-[02:27:01] Art Bell:  
-Really,
+[02:27:00] Art Bell:  
+Really? Really?
 
-[02:27:01] Joseph DeLouise:  
+[02:27:02] Joseph DeLouise:  
 To pray, and you know, my thoughts were, leave me alone. I want to play.
 
 [02:27:09] Art Bell:  
@@ -2611,15 +2617,27 @@ Well, it has to do with Ouija boards, and I think that and tape recorders. I thi
 All right.
 
 [02:30:47] Caller 15 (Bill):  
-I was very active in the metaphysical community in New York City for 25 years, and something became faddish in the '70s. Dealing with tape recorders, I don't want to say what it's because I don't want your listeners to try. It's dangerous, but it's in the same line of Ouija boards, where under certain circumstances voices would appear, and the more people did it, the more demonic.
+I was very active in the metaphysical community in New York City for 25 years, and something became faddish in the '70s. Dealing with tape recorders, I don't want to say what it's because I don't want your listeners to try. It's dangerous, but it's in the same line of Ouija boards, where under certain circumstances voices would appear, and the more people did it, the more demonic it got.
 
 [02:31:08] Art Bell:  
-Oh, I know what you're talking about. You're talking about people who record the voices of the dead.
+Oh, I know what you're talking about. You're talk-
+
+[02:31:09] Caller 15 (Bill):  
+Oh, okay.
+
+[02:31:10] Art Bell:  
+You're talking about people who record the voices of the dead.
 
 [02:31:16] Caller 15 (Bill):  
 No, no, no, no. This is something else.
 
 [02:31:18] Art Bell:  
+No?
+
+[02:31:19] Caller 15 (Bill):  
+But in any-
+
+[02:31:20] Art Bell:  
 Or demonic voices or whatever.
 
 [02:31:23] Caller 15 (Bill):  
@@ -2818,7 +2836,7 @@ Well, you know.
 I thought I really thought, and I'm still on the edge of trying it. But I thought once, why not have millions of people concentrate on a little tiny blood vessel in Saddam Hussein's head? I'm not kidding.
 
 [02:40:30] Joseph DeLouise:  
-I know, I know, you're not kidding. Well, why don't you try it?
+I know, I know, you're not kidding. Well, let's say, why don't you try that?
 
 [02:40:36] Art Bell:  
 Well, one of the reasons I haven't tried it is because probably I'd fall over dead.
@@ -2827,7 +2845,13 @@ Well, one of the reasons I haven't tried it is because probably I'd fall over de
 No, what would happen is you're transmitting this. He would get a little aneurysm. He'd start a war and bomb everything, and you'd be the cause of it.
 
 [02:40:48] Art Bell:  
-Yeah, you're right. See, that's why I don't do these things. Wildcard line, you're on the air with Joseph DeLouise. Hi.
+Yeah, you're right. See, that's why I don't do these things, you know.
+
+[02:40:50] Joseph DeLouise:  
+Right.
+
+[02:40:51] Art Bell:  
+And wildcard line, you're on the air with Joseph DeLouise. Hi.
 
 [02:40:54] Caller 17 (Greg):  
 Hi, Art. It's Greg from El Cajon, California.
@@ -2956,10 +2980,22 @@ Right, and you can't change it. The world will always be the same: good things, 
 That, of course, is true.
 
 [02:46:02] Joseph DeLouise:  
-Remember, I had a lady come to me, and I told her I feel real good with your job. I feel a raise. Well, she called me up three weeks later. She says I got fired. You were absolutely wrong. About a month and a half later, she calls me up. Joseph, you were right. I got a different job. It's better. I'm making more money. And I said, Well, you know, yeah, but
+Remember, I had a lady come to me, and I told her I feel real good with your job. I feel a raise. Well, she called me up three weeks later. She says I got fired. You were absolutely wrong. About a month and a half later, she calls me up. Joseph, you were right. I got a different job. It's better. I'm making more money. And I says, well, you know-
 
 [02:46:24] Art Bell:  
-But that's like generic advice. I mean, that almost happens to everybody who loses a job, they end up with something better. That I mean, the grass is always greener.
+Yeah, but-
+
+[02:46:24] Joseph DeLouise:  
+Things happen.
+
+[02:46:25] Art Bell:  
+But that's like generic advice. I mean, that almost happens to everybody who loses a job, they end up with something-
+
+[02:46:31] Joseph DeLouise:  
+Better.
+
+[02:46:31] Art Bell:  
+That, yeah, I mean, the grass is always greener.
 
 [02:46:34] Joseph DeLouise:  
 I remember about 25 years ago on WLS, I was giving readings, you know, personal readings. Lady called up, and I says, "I see four children around you." She says, "You're absolutely crazy. I don't have any children. I wouldn't have any children." About six years later, she calls me up. She says, "Joseph, you were right." I says, "What?" She says, "Mike's, my son, and my grand, and my daughter-in-law were in a terrible accident. Both of them got killed. I ended up with the kids." What else do you see? I says, "How do I know?"

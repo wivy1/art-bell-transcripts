@@ -439,13 +439,37 @@ Huh. So then, if the poles flipped, migratory birds would migrate the other way.
 I think,
 
 [00:38:50] Art Bell:  
-Or do we not know the answer?
+Or do we not know the answer to this?
 
 [00:38:51] Whitley Strieber:  
-There would be extinctions among those species, probably that have committed themselves to the magnetic field being this particular direction. Oh, I'm not so sure that they would. It would depend if they ended up in being sent to places that were viable. Their migrations might continue, but those migratory animals, migrations all came up in the last ice age or the last two ice ages, when there were animals that flying animals and some creatures like elk and so forth that evolved migratory patterns to get away from the extremely harsh winters. And their bodies made use of the Earth's magnetic field. And if the magnetic field changes, I don't think they're going to work right.
+There would be extinctions among those species, probably that have-
+
+[00:38:54] Art Bell:  
+Extinctions?
+
+[00:38:54] Whitley Strieber:  
+That have committed themselves to the magnetic field being this particular direction.
+
+[00:38:57] Art Bell:  
+Oh. Oh. Oh.
+
+[00:38:59] Whitley Strieber:  
+I'm not so sure that they would. It would depend if they ended up in being sent to places that were viable. Their migrations might continue, but those migratory animals, migrations all came up in the last ice age or the last two ice ages, when there were animals that flying animals and some creatures like elk and so forth that evolved migratory patterns to get away from the extremely harsh winters. And their bodies made use of the Earth's magnetic field. And if the magnetic field changes, I don't think they're going to work right.
 
 [00:39:39] Art Bell:  
-I wonder how much of the world would work right. And is that something somebody is studying somewhere? I mean, you're the best scientists. Know what would happen? What would go wrong with our electronics and maybe our computers and ourselves?
+I wonder how much of the world would work right. And is that something somebody is studying somewhere? I mean,
+
+[00:39:45] Whitley Strieber:  
+Yes.
+
+[00:39:45] Art Bell:  
+Do the best scientists know what would happen? What would go wrong with our electronics and
+
+[00:39:51] Whitley Strieber:  
+Well, it would be-
+
+[00:39:51] Art Bell:  
+Maybe our computers and ourselves?
 
 [00:39:53] Whitley Strieber:  
 We would have a complete electronic failure. We would every exposed electronic device would be overwhelmed, and you would have power grids going down worldwide because there would just be too much electromagnetic energy being poured in into them from above. It would not this would not survive even a few hours without a magnetic field. If there was 24 hours without a magnetic field, the world would be in complete chaos.
@@ -1286,7 +1310,7 @@ Dude, was she driven from the community or something, or what?
 Well, there was just they just. She got off on the wrong foot. Yeah, and I think that she. Yeah, they eventually moved away within about four to six months.
 
 [01:54:27] Art Bell:  
-I, this sounds like a very, very strict culture.
+Ay yi yi. This sounds like a very, very strict culture. Huh.
 
 [01:54:35] Eric Brende:  
 Well, that's you know, and that's one reason why I don't think we would have ever conceived of joining in a formal sense, and you know, being baptized in the community, even
@@ -1319,13 +1343,13 @@ And so we were on the fence. There were several factors that went into the decis
 Who would you say of the two of you, you and your wife, was more in favor of returning to some portion of the new world, the real world?
 
 [01:56:26] Eric Brende:  
-Ironically enough, even though the deal that I finally did strike with my wife before coming-now this is backtracking in time-before leaving Boston,
+Ironically enough, even though the deal that I finally did strike with my wife before coming-now this is backtracking in time-before leaving Boston, the way-
 
 [01:56:36] Art Bell:  
-Yeah, I wish I'd been a fly on the you know wall for that discussion.
+Yeah, I wish I'd been a fly on the, you know, wall for that discussion. Anyway.
 
 [01:56:40] Eric Brende:  
-Anyway, the deal I'd struck with her was that if she agreed to join me for the first 18 months of our marriage, and we did get married just shortly before arriving, if she agreed to join me, then at the end of the stay, she would have a deciding vote in where we would move after that, but ironically enough,
+The deal I'd struck with her was that if she agreed to join me for the first 18 months of our marriage, and we did get married just shortly before arriving, if she agreed to join me, then at the end of the stay, she would have a deciding vote in where we would move after that, but ironically enough,
 
 [01:57:04] Art Bell:  
 Yes.
@@ -1604,7 +1628,13 @@ All right. All right. Look, I've got a lot of people who would like to ask you q
 Yes, my name is Alan Rhodes.
 
 [02:17:30] Art Bell:  
-I've got just give me your first name only.
+I've got- Just give me your first name
+
+[02:17:32] Caller 1 (Alan):  
+Al-
+
+[02:17:32] Art Bell:  
+Only.
 
 [02:17:33] Caller 1 (Alan):  
 Alan.
@@ -1877,7 +1907,13 @@ Oh, not at all.
 Provided me an incentive that the average person wouldn't have had.
 
 [02:30:18] Art Bell:  
-Absolutely not at all. That isn't what I was trying to say. Just that you unleashed your, I guess, anger over what happened with you and your dad by writing about it, by going and living this lifestyle. Anyway, there certainly are parallels. Darkness, quiet, silence. Certainly, the typical Minimite night.
+Absolutely not at all. That isn't what I was trying to say. Just
+
+[02:30:20] Eric Brende:  
+Right.
+
+[02:30:20] Art Bell:  
+That you unleashed your, I guess, anger over what happened with you and your dad by writing about it, by going and living this lifestyle. Anyway, there certainly are parallels. Darkness, quiet, silence. Certainly, the typical Minimite night.
 
 [02:31:10] Ross Mitchell (recording):  
 To find out more about tonight's guest. Log on to `coasttocoastam.com`.
@@ -2174,10 +2210,10 @@ Yes.
 Then that person would be, you know, asked to repent of that. It's a religious thing for them, so it would be something they'd repent of because it was something that implicitly they.
 
 [02:50:44] Art Bell:  
-That would be a sin. Put another way, that would be a sin
+That would be a sin. Put another way, that would be a sin.
 
-[02:50:47] Eric Brende:  
-For them in who are the core members of the group. And that's I mentioned that in my book that perhaps I wouldn't put it that way. That's one of the reasons why we wouldn't have ever joined the group formally because we don't put it in terms of sin to use or not use a certain kind of technology, and that's where we might have differed with them. Our luckily, our landlord who rented us the house that we were in was an affiliate of the community, but he was not a member. And for that very reason, he was a little bit reluctant to tie those two things together.
+[02:50:46] Eric Brende:  
+Yeah. For them in who are the core members of the group. And that's I mentioned that in my book that perhaps I wouldn't put it that way. That's one of the reasons why we wouldn't have ever joined the group formally because we don't put it in terms of sin to use or not use a certain kind of technology, and that's where we might have differed with them. Our luckily, our landlord who rented us the house that we were in was an affiliate of the community, but he was not a member. And for that very reason, he was a little bit reluctant to tie those two things together.
 
 [02:51:30] Art Bell:  
 Well, you know, we're about done here. We're running out of time, but I must say this has been incredible and amazing. I detected the same thing, you know, that the audience did through the interview, and that is that you're absolutely Sincere, both in what you believe now and what you did then, and so that's going to make it a really interesting book for a lot of people. And you just wouldn't believe-I don't believe how many people are fast blasting me on a computer, mind you. That oh, you know, I've been thinking about that, and that kind of lifestyle actually appeals to me, and I'd like to know more. And therefore, I think your book probably will sell.

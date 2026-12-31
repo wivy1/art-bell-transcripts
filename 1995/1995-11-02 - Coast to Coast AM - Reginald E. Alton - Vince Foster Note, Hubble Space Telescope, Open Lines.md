@@ -568,13 +568,19 @@ Hello, Jerry.
 You know, you were just talking about the, the original sin, the... was taken from the people of good and evil. If you read Ezekiel thirty-one,
 
 [00:50:28] Art Bell:  
-Adam, Adam was good, and no,
+Adam, Adam was good, and, uh-
 
 [00:50:31] Caller 7 (Jerry):  
-No, no, it was from the people of good and evil.
+No, no, no, it was from the people of good and evil.
 
 [00:50:34] Art Bell:  
-Uh huh. Well, there were only two supposedly at the beginning, right? There was Adam. No, no, yeah, but, but there was Adam and there was Eve, was there not?
+Uh huh. Well, there were only two supposedly at the beginning, right? There was Adam-
+
+[00:50:38] Caller 7 (Jerry):  
+Uh, no, no, no.
+
+[00:50:39] Art Bell:  
+There- yeah, but, but there was Adam and there was Eve, was there not?
 
 [00:50:41] Caller 7 (Jerry):  
 No, there, there were. If you read the Bible,
@@ -735,10 +741,22 @@ No, no, you wouldn't. No, no. Actually, you're one of the few talk show hosts th
 Well, no, no. I come out with opinions. You know, if you agree with me, then you're probably sitting there saying, "God, that guy's really telling the truth." Otherwise, what a nerd.
 
 [00:55:22] Caller 8:  
-No, No. I mean, you don't have what gotos it takes to come out and say you're an atheist nowadays. My goodness, I'm not an atheist. Well, don't believe in God, but
+No, No. I mean, do you know how- what, um, gazpachos it takes to come out and say you're an atheist nowadays? My goodness.
+
+[00:55:33] Art Bell:  
+I'm not an atheist.
+
+[00:55:34] Caller 8:  
+Well, don't believe in God, but
 
 [00:55:37] Art Bell:  
-Yes, I do. Oh well, sir, are are you listening to my show? You're listening to some other show. Are you listening to Tom Leykis?
+Yes, I do.
+
+[00:55:39] Caller 8:  
+Oh, do- well-
+
+[00:55:40] Art Bell:  
+Sir, are are you listening to my show? You're listening to some other show. Are you listening to Tom Leykis?
 
 [00:55:44] Caller 8:  
 No, I'm not. No, no. Look,
@@ -947,13 +965,13 @@ All right, a couple of faxes. Art, you're right. The president. Somebody called 
 Hi, Art. It's Ron in Memphis.
 
 [01:07:53] Art Bell:  
-Hi, Ron, this to you on WMC.
+Hi, Ron.
 
-[01:07:56] Caller 11 (Ron):  
-WMC,
+[01:07:54] Caller 11 (Ron):  
+Listen to you on WMC.
 
-[01:07:57] Art Bell:  
-Yeah, a lot of calls from Memphis all of a sudden.
+[01:07:56] Art Bell:  
+WMC, yeah, a lot of calls from Memphis all of a sudden.
 
 [01:07:59] Caller 11 (Ron):  
 I'm surprised. First time I tried to call and got in there.
@@ -968,22 +986,40 @@ Right on. I just wanted to leave you a message that I also sent you the picture 
 Now, will it come in in some sort of hex form?
 
 [01:08:20] Caller 11 (Ron):  
-Well, I downloaded it from NASA.
+Well, I downloaded it from NASA into AOL.
 
 [01:08:22] Art Bell:  
-If you attach it to, I think to email, then it comes as a GIF or can be sent as a GIF. Yeah, it'll come to you as a GIF file. Oh, that's hex. Oh man, what that photograph? How did it affect you?
+If you attach it to, I think to email-
+
+[01:08:27] Caller 11 (Ron):  
+Mm-hmm.
+
+[01:08:28] Art Bell:  
+Then it comes as a GIF or can be sent as a GIF.
+
+[01:08:33] Caller 11 (Ron):  
+Yeah, it'll come to you as a GIF file.
+
+[01:08:34] Art Bell:  
+Oh, that's hex. Oh man, what that photograph? How did it affect you?
 
 [01:08:41] Caller 11 (Ron):  
-It was actually kind of, kind of creepy, Titus. I looked at. I don't. This is the first time I've seen it. I heard, heard you talking about it on the air.
+It was actually kind of, kind of creepy, tell you the truth. I, uh-
+
+[01:08:45] Art Bell:  
+I wouldn't-
+
+[01:08:45] Caller 11 (Ron):  
+I looked at- I don't- This is the first time I've seen it. I heard, heard you talking about it on the air.
 
 [01:08:50] Art Bell:  
 Yeah, I wouldn't have said creepy. I, I, to me, it was spiritual, a spiritual thing. I mean, to watch creation, to watch a star being born.
 
 [01:09:01] Caller 11 (Ron):  
-Now, did you actually see it turn to a star? Did it go that far? Well,
+Now, did you actually see it turn to a star? Did it go that far?
 
 [01:09:05] Art Bell:  
-The one they showed on the network, yes.
+Well, the one they showed on the network, yes.
 
 [01:09:08] Caller 11 (Ron):  
 Okay. Well, the picture that, that NASA released is like these dark, almost like tree trunk fingers.
@@ -1555,7 +1591,13 @@ Ah, okay. You were talking earlier about this FBI tapping phones. I didn't catch
 Okay, well it's simple. They are seeking permission, congressionally, to be able to tap in, in major cities across the nation about 1% of the phone lines, or about 1 in 100 phone conversations.
 
 [01:42:05] Caller 16 (Mark):  
-Are you sure this isn't the KGB? We're moving so close to such a socialist society. It's pathetic.
+Are you sure this isn't the KGB?
+
+[01:42:07] Art Bell:  
+Um-
+
+[01:42:08] Caller 16 (Mark):  
+We're moving so close to such a socialist society. It's pathetic.
 
 [01:42:14] Unknown Speaker 2:  
 Huh.
@@ -1831,7 +1873,13 @@ Yes.
 I wonder what they can pick up in our solar system that they're not telling us about.
 
 [01:53:12] Art Bell:  
-Well, those are the pictures they don't release. I mean, you, you would think you're. I mean, you're really right about that. They might pick up little guys walking around on the surface of Mars. You know, popping out of the red stuff every now and then, crawling around for a while, diving back in. I, I got to run. Thanks for the call. Okay, bye bye. Take care. KVEG. Las Vegas.
+Well, those are the pictures they don't release. I mean, you, you would think you're. I mean, you're really right about that. They might pick up little guys walking around on the surface of Mars. You know, popping out of the red stuff every now and then, crawling around for a while, diving back in. I, I got to run. Thanks for the call.
+
+[01:53:28] Caller 18:  
+Okay, bye bye.
+
+[01:53:29] Art Bell:  
+Take care. KVEG. Las Vegas.
 
 [01:53:33] Art Bell:  
 East of the Rockies, you're on the air. Hi,
@@ -2017,10 +2065,22 @@ Hum.
 Hum.
 
 [01:57:07] Caller 20:  
-Hum.
+Hum. Okay.
 
-[01:57:09] Art Bell:  
-Okay. Okay. Yeah. Okay. All right, my friend. Thank you. Yeah, I was on with Mike Murphy yesterday. Occasionally, I do those. It's getting to be a problem, though, because now with 230 affiliates online, there are a lot of requested interviews, and it's getting harder. You know, it really is. I mean, we do five hours here all night long, five hours, and then when you add a sixth or a seventh hour, it does begin to get a little long. But still, I try when I can to do these, because it's kind of fun to go to the individual markets, you know, and talk to the people that otherwise don't get an opportunity to get through. East of the Rockies. You're on the air.
+[01:57:08] Art Bell:  
+Hmm.
+
+[01:57:09] Caller 20:  
+Mmm.
+
+[01:57:11] Art Bell:  
+Okay?
+
+[01:57:12] Caller 20:  
+Yeah, okay.
+
+[01:57:12] Art Bell:  
+All right, my friend. Thank you. Yeah, I was on with Mike Murphy yesterday. Occasionally, I do those. It's getting to be a problem, though, because now with 230 affiliates online, there are a lot of requested interviews, and it's getting harder. You know, it really is. I mean, we do five hours here all night long, five hours, and then when you add a sixth or a seventh hour, it does begin to get a little long. But still, I try when I can to do these, because it's kind of fun to go to the individual markets, you know, and talk to the people that otherwise don't get an opportunity to get through. East of the Rockies. You're on the air.
 
 [01:57:52] Caller 21 (Jeremiah):  
 Hello, Art. This is Jeremiah from Evans.
@@ -2689,7 +2749,13 @@ And they called in the FBI to validate what you know they claim was wrong with t
 Yes.
 
 [02:42:15] Caller 27:  
-Major point. We get down to this. We get down to this forgery thing, and this note was given to the FBI for inspection for forgery, and they only looked at one other document that he had written on. Yes, sir. They came back and said this is obviously a valid document.
+Major point. We get down to this. We get down to this forgery thing, and this note was given to the FBI for inspection for forgery, and they only looked at one other document that he had written on.
+
+[02:42:25] Art Bell:  
+Yes, sir. We're- we're aware of-
+
+[02:42:26] Caller 27:  
+And they came back and said this is obviously a valid document.
 
 [02:42:31] Art Bell:  
 Yes.

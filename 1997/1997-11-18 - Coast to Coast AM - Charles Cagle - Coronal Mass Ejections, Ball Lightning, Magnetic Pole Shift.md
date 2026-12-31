@@ -296,10 +296,16 @@ How so?
 Well, I mean, you get a plasma. It shouldn't pass through, you know. It shouldn't pass through sheet metal. Shouldn't pass through dielectrics, but it does. It passes through.
 
 [00:26:54] Art Bell:  
-Would it pass through sheet metal that is grounded? In other words, would grounding ball lightning discharges as a normal lightning strike would discharge.
+Would it pass through sheet metal that is grounded? In other words, would grounding ball lightning discharge it as a normal lightning strike would discharge?
 
 [00:27:03] Charles Cagle:  
-Not necessarily. Ball lightning, really, in fact, is a giant particle. It's a giant singularity-type structure. It's in fact what it is. It's exactly like a giant neutron. And you know now if you took a look at that, you know, if people would look at your website, there was a particular picture up there which said the archetype form on it or neutral macro particle structure.
+Not necessarily. Ball lightning,
+
+[00:27:05] Art Bell:  
+Really?
+
+[00:27:05] Charles Cagle:  
+In fact, is a giant particle. It's a giant singularity-type structure. It's in fact what it is. It's exactly like a giant neutron. And you know now if you took a look at that, you know, if people would look at your website, there was a particular picture up there which said the archetype form on it or neutral macro particle structure.
 
 [00:27:34] Art Bell:  
 Well, let me see if I can get to it here. Is that one of the first ones?

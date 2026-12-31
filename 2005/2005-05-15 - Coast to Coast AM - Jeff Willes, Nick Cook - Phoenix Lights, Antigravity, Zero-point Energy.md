@@ -724,7 +724,7 @@ Metal plates, very, very close together, separated by an infinitesimally small d
 How much evidence is there, Nick, that what Nikola Tesla was investigating was, in fact, zero-point energy?
 
 [00:50:32] Nick Cook:  
-Well, Tesla, of course, is a very famous case, and you know it's difficult to say definitively that what Tesla was tapping into again was associated with the zero-point field. But the zero-point field does appear to underlie a lot of these manifestations and effects that appear, for example, I know some of your. I'm not so familiar with Tesla. I know lots of people have made very, very in-depth analyses of what Tesla did. I kind of like to quote John Hutchison because I have made a study of John Hutchison, and I think he's familiar to many of your listeners. I mean, John is a Canadian. He's an inventor. He lives up in Vancouver, and his work, which basically involved the, John set up an amazing laboratory in which he used many, many different types of equipment, beaming energy into a localized area, to manifest effects. Now, those effects stemmed from levitation. They stemmed from a molecular kind of disruption of the metals and materials that he put into the zone of influence. There were moments in which those materials appeared to be there and disappear, almost as if for a while they were there, but in some other dimension.
+Well, Tesla, of course, is a very famous case, and you know it's difficult to say definitively that what Tesla was tapping into again was associated with the zero-point field. But the zero-point field does appear to underlie a lot of these manifestations and effects that appear, for example, I know some of your. I'm not so familiar with Tesla. I know lots of people have made very, very in-depth analyses of what Tesla did. I kind of like to quote John Hutchison because I have made a study of John Hutchison, and I think he's familiar to many of your listeners. I mean, John is a Canadian. He's an inventor. He lives up in Vancouver, and his work, which basically involved the, John set up an amazing laboratory in which he used many, many different types of equipment, beaming energy into a localized area, to manifest effects. Now, those effects stemmed from levitation. They stemmed from a molecular kind of disruption of the metals and materials that he put into the zone of influence. There were moments in which those materials appeared to be there and disappear, almost as if for a while they were there, but in some other dimension, perhaps.
 
 [00:52:10] Art Bell:  
 Have you been an observer of his experiments?
@@ -1560,6 +1560,9 @@ Gotcha. First-time caller line. You're on the air with Nick Cook. Hi.
 [02:37:40] Caller 15:  
 Hi. Good morning, Art. Good morning, Nick. Quickly, I would like to get your point of view on something. I work in the aerospace industry, specifically with some helicopter company, and I noticed in the NASA budget just recently they've reduced, almost eliminated the NASA Ames research when it comes to rotorcraft technology, specifically blade design. And since you've been talking about levitation technology this morning, I was wondering what your views are of this cutback in resources for this part of the industry.
 
+[02:38:13] Art Bell:  
+Hmm.
+
 [02:38:15] Nick Cook:  
 Well, I think that, I mean, I know that there is tremendous competition for what is increasingly becoming a scant and not in the days of the Cold War, you had a pretty much limitless R&D budget. Nowadays, of course, there is immense competition for all the many areas of research that the aerospace industry and the Air Force and NASA behind them have to undertake. I don't know the reasons for cutbacks in helicopter blade technology, but I can imagine that it's probably fallen foul to some priority in another area. I mean, for instance, I mentioned earlier that what the U.S. Air Force and NASA and others now are looking at in great depth is investing more money in hypersonics, speed regimes in excess of Mach 5. Now you can't get those kinds of gains, which are incredibly difficult to master technologically, without robbing from another part of the research and development budget. And so I imagine that that is what has happened here. It's not that what is being done at NASA Ames there is not a priority. It's just that something else has surfaced, which is a greater priority, and funds have to be allocated to that.
 
@@ -1734,6 +1737,9 @@ Hi, you're on the air with Nick Cook. Welcome.
 [02:47:25] Caller 21:  
 Oh, good. Yeah, I was curious about some images I've been seeing for some time now, and I've noticed on Nick's website he's actually using one of them. It's these World War II Nazi UFO images, and I was just wondering. I've never been able to find out if they've been debunked or if these are considered valid.
 
+[02:47:46] Art Bell:  
+Hmm.
+
 [02:47:47] Nick Cook:  
 Well, I'm intrigued because I don't think that's my website because my website
 
@@ -1744,7 +1750,7 @@ American Antigravity?
 You-
 
 [02:47:54] Nick Cook:  
-Oh, that's not mine.
+Oh, that's not mine. No, that's-
 
 [02:47:55] Art Bell:  
 That's not yours.

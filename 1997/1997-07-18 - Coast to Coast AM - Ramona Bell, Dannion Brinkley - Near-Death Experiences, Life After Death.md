@@ -233,7 +233,7 @@ It's doing that now.
 Of course.
 
 [00:14:10] Dannion Brinkley:  
-I mean, that's what's going to happen. It's one thing that I really love about the Art Bell is the more informed a person is, regardless of whether it's lunacy to complete sanity, the more informed that we are, the better we're able to make informed decisions, and that's what'll stop the war. I mean, that's what'll keep it contained in a place where we don't commit. We have to keep a spiritual focus in guarding the world, but we have to be very careful about what we waste human life for. And here it comes again. I mean, it's like the '20s have recreated themselves and are molding into a where Bosnian all those issues are that molds itself in a that's Christians killing Muslims.
+I mean, that's what's going to happen. It's one thing that I really love about the Art Bell is the more informed a person is, regardless of whether it's lunacy to complete sanity, the more informed that we are, the better we're able to make informed decisions, and that's what'll stop the war. I mean, that's what'll keep it contained in a place where we don't commit. We have to keep a spiritual focus in guarding the world, but we have to be very careful about what we waste human life for. And here it comes again. I mean, it's like the '20s have recreated themselves and are molding into a where Bosnia and all those issues are that molds itself in a that's Christians killing Muslims.
 
 [00:14:53] Art Bell:  
 Well, I don't like to seem negative, but hard as Vietnam was, in a lot of ways, in this country now, socially, life, human life, is worth less in the coin of the realm than it ever was.
@@ -242,7 +242,7 @@ Well, I don't like to seem negative, but hard as Vietnam was, in a lot of ways, 
 There's more of us, also.
 
 [00:15:10] Art Bell:  
-I mean, people take life without a thought. You know, I got a favorite example. It used to be in America, Jane, that when somebody would rob a Seven Eleven, they'd go in, you know, and I love this example, and they'd pull a guy, pull a gun on a guy, and say, "Give me your cash," and back up the back door and take off. Now the guy goes into the store, says, "Give me your cash." The guy gives the cash, and as a second afterthought, the robber puts a bullet through his head and runs away. It's something's changed.
+I mean, people take life without a thought. You know, I got a favorite example. It used to be in America, Dannion, that when somebody would rob a Seven Eleven, they'd go in, you know, and I love this example, and they'd pull a guy, pull a gun on a guy, and say, "Give me your cash," and back up the back door and take off. Now the guy goes into the store, says, "Give me your cash." The guy gives the cash, and as a second afterthought, the robber puts a bullet through his head and runs away. It's something's changed.
 
 [00:15:40] Dannion Brinkley:  
 Well, you know, a lot of things are changing in the cultural, social sense, but I think you know when you bottom out, we hit a place where we're having to really decide what the value of our spiritual self is. And I think there's a lot of things that are going on. I think a lot of it is inequities too. You know, are like we're both in that age group where we look at life now from a with a little maturity to us, and we realize that a lot of the things we've heard. There's a when I listen to rap music, I've listened to a cultural disparity, and I don't know what the true cause of it is. But you see, where people really don't have a value of themselves, that's what creates so much of that lack of concern, a care for life or the value of life.
@@ -272,7 +272,7 @@ Okay. What were you doing?
 But not very far out of it.
 
 [00:19:07] Art Bell:  
-Were you? I mean, were you in business? Have you gone into the product?
+Were you? I mean, were you in business? Have you gone into the private sector?
 
 [00:19:09] Dannion Brinkley:  
 Oh yeah. I was in business. I mean, I worked, and I was in a family business, and I had an antique car business, and all the things that they would create to create covers for you. And you just tended business, you know. You never knew one month to another month what it would be, but you just did your part, and they paid you your money, and you came on and went on about your business.
@@ -518,7 +518,7 @@ But that's true, Art. You know, people laugh at me, but it was me coming to grip
 Well, look, Dannion, you were having a bad hair day. You couldn't have looked that good. You were on fire. You just got hit by lightning. You were dead. It's not your best moment.
 
 [00:45:54] Dannion Brinkley:  
-Well, I'm telling you, but that's my mind. So I look at him. Oh, boy! I always thought I was a better looking guy because my hair was burned, my eyebrows were burned, my fingernails, all the hair was burned off my arm, you know. And I and people who know about electrical discharges know it follows wherever moisture is. So I have these blue lines all down there, all over my neck.
+Well, I'm telling you, but that's my mind. So I look and I said, "Whoa, boy!" I always thought I was a better looking guy because my hair was burned, my eyebrows were burned, my fingernails, all the hair was burned off my arm, you know. And I and people who know about electrical discharges know it follows wherever moisture is. So I have these blue lines all down there, all over my neck.
 
 [00:46:15] Art Bell:  
 That would be exactly right. Yes.
@@ -1157,7 +1157,7 @@ Bless him.
 And this man lives now. This was just the other day. These things do happen.
 
 [02:14:40] Dannion Brinkley:  
-Oh, there's no question about it. It happens every day. When I began hospice, when I came back, I ended up in my body. They had to rush me in and stabilize me and put oxygen and pump on my chest a little. And then they put me in intensive care. And then I started my recovery. And as I started coming back after six days of paralysis and then months and months of having to think about it every day, I met Raymond. Then I started to do hospice work, and I think, arguably, was because I missed the place so much that I wanted to be close to people who were going back there, so that I could talk to them and I could see what they experienced and people being resuscitated. And now I'm in my 18th year as a hospice volunteer, and I love to be around people who are getting ready to make their transition because there I make a difference. Remember the panoramic life review. You're not only going to see your whole life pass before you. You're going to see yourself from a second person's point of view. Then you're going to become every person that you've ever encountered. Then you will judge yourself. And you get a chance to realize that if I'm going to be every person I've been encounter, then my whole way I treat people, and the whole way I focus on helping, and having gone through two near-death experiences, and having gone through that one, I found that people in crisis and trying to make the right decisions about hospice programs and what to do with Medicaid and Medicare or alternative therapies, that I was like a stabilizing factor because I'm not afraid to die. I've had this experience.
+Oh, there's no question about it. It happens every day. When I began hospice, when I came back, I ended up in my body. They had to rush me in and stabilize me and put oxygen and pump on my chest a little. And then they put me in intensive care. And then I started my recovery. And as I started coming back after six days of paralysis and then months and months of having to think about it every day, I met Raymond. Then I started to do hospice work, and I think, Art, it was because I missed the place so much that I wanted to be close to people who were going back there, so that I could talk to them and I could see what they experienced and people being resuscitated. And now I'm in my 18th year as a hospice volunteer, and I love to be around people who are getting ready to make their transition because there I make a difference. Remember the panoramic life review. You're not only going to see your whole life pass before you. You're going to see yourself from a second person's point of view. Then you're going to become every person that you've ever encountered. Then you will judge yourself. And you get a chance to realize that if I'm going to be every person I've been encounter, then my whole way I treat people, and the whole way I focus on helping, and having gone through two near-death experiences, and having gone through that one, I found that people in crisis and trying to make the right decisions about hospice programs and what to do with Medicaid and Medicare or alternative therapies, that I was like a stabilizing factor because I'm not afraid to die. I've had this experience.
 
 [02:16:13] Art Bell:  
 Not after twice. Well, there was one. So then, how long between experience one and experience two?
@@ -1301,7 +1301,19 @@ All of a sudden, I just went black, and the next thing I know, I was floating in
 Back in the same place.
 
 [02:33:04] Dannion Brinkley:  
-Same place, same system. I mean, it was identical. What was so marvelous about it, Art, was here I was watching it again. I roll over and I see them preparing me for open heart surgery, and then I describe in detail everything I could hear the conversations. I was watching them cleaning my chest. I watch them cut me open to my navel. I watch them. Oh, listen to this one. The cutting open wasn't near as wondrous as when they put the buzz saw. I heard the.
+Same place, same system. I mean, it was identical. What was so marvelous about it, Art, was here I was watching it again. I roll over and I see them preparing me for open heart surgery, and then I describe in detail everything I could hear the conversations. I was watching them cleaning my chest. I watch them cut me open -
+
+[02:33:23] Art Bell:  
+Ugh.
+
+[02:33:23] Dannion Brinkley:  
+- from my neck to my navel.
+
+[02:33:26] Art Bell:  
+Oh.
+
+[02:33:26] Dannion Brinkley:  
+I watch them. Oh, listen to this one. The cutting open wasn't near as wondrous as when they put the buzz saw. I heard the.
 
 [02:33:33] Art Bell:  
 Ah.
@@ -2467,7 +2479,7 @@ And a lot of politics in those kinds of professions. But I've never had any deal
 All right, there are two ways of looking at what is at Giza. One is that it is Egypt. Egypt is a sovereign nation. Egypt has a right to do the exploration. It is their country. As we regard our country sovereign, they regard theirs sovereign, and we have no business demanding, in effect, that all of this be immediately made available in public to everybody. The other view is that the pyramids eclipse anybody's sovereignty, and what is there belongs to the world.
 
 [04:42:39] Dannion Brinkley:  
-I agree with both of those. I agree with both of them because, for me. I go to Egypt because I'm drawn there too, and I go there because it its whole half its history is the afterlife and how you prepare for it, even to the descriptions of the pyramids. And I listen to Egyptologists talk, and what I seem to what appears to me are, is that everybody on the outside are trying to take away the sovereignty of this nation as it struggles to restore, understand, and put into perspective these magnificent monuments that are so true. And when you look at them, there had to be such precision that built them. And then when you look at everybody's description of the chamber, There's like a hundred different descriptions of the king's chamber as well as the queen's chamber, and then there are writings in the pyramids that talk about Khufu. And then there's another intrigue like the schools and the mystical schools and the things that are around and are yet to be discovered are being and the things that are being discovered. It's a multitude of things. We have to take a look at the fact that a lot of the things that I hear and some are pretty remarkable. I've read their books and they're pretty good, well researched books, but they don't take into consideration that these are people who have this and it maybe symbolizes what their entire country is. And they are scientific archaeologists, and they're also defending the sovereignty of their country.
+I agree with both of those. I agree with both of them because, for me. I go to Egypt because I'm drawn there too, and I go there because it its whole half its history is the afterlife and how you prepare for it, even to the descriptions of the pyramids. And I listen to Egyptologists talk, and what I seem to what appears to me, Art, is that everybody on the outside are trying to take away the sovereignty of this nation as it struggles to restore, understand, and put into perspective these magnificent monuments that are so true. And when you look at them, there had to be such precision that built them. And then when you look at everybody's description of the chamber, There's like a hundred different descriptions of the king's chamber as well as the queen's chamber, and then there are writings in the pyramids that talk about Khufu. And then there's another intrigue like the schools and the mystical schools and the things that are around and are yet to be discovered are being and the things that are being discovered. It's a multitude of things. We have to take a look at the fact that a lot of the things that I hear and some are pretty remarkable. I've read their books and they're pretty good, well researched books, but they don't take into consideration that these are people who have this and it maybe symbolizes what their entire country is. And they are scientific archaeologists, and they're also defending the sovereignty of their country.
 
 [04:44:22] Art Bell:  
 Yes.

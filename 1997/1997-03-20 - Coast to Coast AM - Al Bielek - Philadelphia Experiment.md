@@ -353,7 +353,10 @@ Was the power source for all that also on the ship?
 Yes, was on the other ships.
 
 [00:23:39] Art Bell:  
-Oh, on the other ships. Okay, so they two two other ships, one starboard, one port.
+Oh, on the other ships. Okay, so they-
+
+[00:23:40] Al Bielek:  
+There were two other ships, one starboard, one port.
 
 [00:23:43] Art Bell:  
 I've got you. So they began all this by simply turning power on from the other ships.

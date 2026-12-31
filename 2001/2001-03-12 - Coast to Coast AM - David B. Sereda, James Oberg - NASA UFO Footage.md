@@ -693,7 +693,7 @@ You're talking -
 Well, it sounds like a good size, but when you consider the intensity of the radiation of the sun in space, we think because space is cold. But when you consider that we protect our satellites with radiant barrier foil so that they're not damaged by intense rays, you can it gives you an idea of how intense cosmic rays are.
 
 [00:56:36] Art Bell:  
-All right, all right, anyway, whatever.
+All right, all right, anyway, whatever they are.
 
 [00:56:38] David B. Sereda:  
 So getting further because that's still just the beginning. First of all, to understand how we see and how we see objects and how cameras see objects, basically, light is just energy. It's electromagnetic energy.
@@ -1508,7 +1508,7 @@ No, you said knobs are turned, and now that's not even a story.
 I know. Just by the tone of the letters you've sent to me, in comparison to Lou Frank and Joe Nuth and other people at NASA I've talked to who are very open and technical with me, you tend to try to come out and just kind of slam everything, kind of like a boxer. But you don't seem to get into it.
 
 [01:57:31] James Oberg:  
-What have I brought up in the past 10 minutes that's unfair?
+Well, what have I brought up in the past 10 minutes that's unfair?
 
 [01:57:34] David B. Sereda:  
 What's that?
@@ -1777,9 +1777,21 @@ Yeah, that's your. That's a very radical interpretation of what you're saying, I
 Well, because they're because of the visual characteristics of the camera.
 
 [02:11:35] David B. Sereda:  
-That's you're just making you're doing semantics to try to get out of it. I don't. I've heard all the arguments.
+That's- you're just making-
 
-[02:11:41] James Oberg:  
+[02:11:36] James Oberg:  
+These ca-
+
+[02:11:37] David B. Sereda:  
+You're doing semantics to try to get out of it.
+
+[02:11:39] James Oberg:  
+These cameras-
+
+[02:11:39] David B. Sereda:  
+I don't- I've heard all the arguments on this.
+
+[02:11:40] James Oberg:  
 These cameras are regular off-the-shelf cameras designed to watch mechanical things in the payload bay.
 
 [02:11:45] David B. Sereda:  
@@ -2371,10 +2383,10 @@ No, I've talked to Ed Mitchell about the tether. I've had long conversations wit
 Ed Mitchell's already a strikeout because you said there are astronauts who reported seeing strange things in space.
 
 [02:42:29] David B. Sereda:  
-Yeah, I mean,
+Yeah, I mean, there-
 
 [02:42:29] James Oberg:  
-And I asked you for some examples. You gave me-
+And I asked you for some examples. You gave me Mitchell.
 
 [02:42:31] Art Bell:  
 Well, there certainly are examples of astronauts who have said things that are obviously intended to have people thinking about what it might. Neil Armstrong, for example, at the White House. I'm sure you're familiar with what he said, James, and you know they're intended to get people thinking that there might be that they should be reading between the lines.

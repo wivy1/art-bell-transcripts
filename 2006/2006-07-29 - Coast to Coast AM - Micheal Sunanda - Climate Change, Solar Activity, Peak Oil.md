@@ -636,10 +636,16 @@ All right, let's move a little into the metaphysical. What are the natural patte
 Okay, the Gaia theory started in the '70s when ecology went holistic, and ecology went from the farm to the whole world, to the whole atmosphere. But NASA has been tracking that since the '50s. So Gaia was not totally new to NASA, but they won't really talk about it. So when we're talking about the atmosphere, the layers of the atmosphere, and in the '50s they started tracking the stratosphere, the troposphere, the ionosphere, those different layers. So when we're talking about weather and the sky, it isn't just the sky or even here; it's the layers everywhere. And if you look, if you go to the mountains or the sea or the desert or the valleys or the prairies, the atmospheric functions differently because the layers are different in the different terrains, and then the oceans are pumping off a tremendous amount of moisture going into the sky. Like when I used to go traveling, and I'm glad I'm not traveling anymore with the stress of the burning oil and everything. Is that there's a tremendous amount of cloud cover out in the oceans, and you travel a lot, you see thousands of miles of clouds. It's astounding.
 
 [01:19:51] Art Bell:  
-No question about it. There are indeed, Micheal.
+No question about it.
 
-[01:19:55] Micheal Sunanda:  
-You can't imagine.
+[01:19:52] Micheal Sunanda:  
+I mean, you-
+
+[01:19:53] Art Bell:  
+There are indeed, Micheal.
+
+[01:19:54] Micheal Sunanda:  
+It's hard to imagine. You can't imagine.
 
 [01:19:56] Art Bell:  
 A quick question. All of this, when you look at all of this, so much of what you've described already tonight, are we headed for some sort of catastrophic from a human point of view, anyway, a catastrophic change that would make life on planet Earth virtually not possible. I mean, is it that scary?
@@ -1370,7 +1376,25 @@ That'd be great. Good to hear you again. All right.
 Thanks, buddy. We'll look for you on twenty meters. It is indeed possible to talk from the Philippines to the U.S. Not a piece of cake, but indeed possible. I've done it many times. West of the Rockies, you're on the air. Good morning.
 
 [02:26:02] Caller 24 (Axel):  
-Yes, good morning, Art. This is Axel calling from Reno, Nevada, and I listen to you locally on 780 KOH. But right now, I'm listening to you on my XM satellite radio, and I wanted to let you know kind of a weird occurrence. Earlier this year, we had you know how things come in threes, and you were talking about celebrity deaths. There was Don Knotts, Darren McGavin, and Dennis Weaver. They all died within like a week or two week time period. Not only that, but they all died alphabetically. And the third one that died, Dennis Weaver, made an early 1970s movie called Duel. It was directed by Steven Spielberg. And if you watch that movie and listen to the first 10 minutes of it, I would swear that that's your voice that he's listening to on the radio.
+Yes, good morning, Art. This is Axel calling from Reno, Nevada.
+
+[02:26:05] Art Bell:  
+Yes, sir.
+
+[02:26:06] Caller 24 (Axel):  
+And I listen to you locally on 780 KOH. But right now, I'm listening to you on my XM satellite radio.
+
+[02:26:13] Art Bell:  
+Okay.
+
+[02:26:13] Caller 24 (Axel):  
+And I wanted to let you know kind of a weird occurrence. Earlier this year, we had you know how things come in threes, and you were talking about celebrity deaths. There was Don Knotts, Darren McGavin, and Dennis Weaver.
+
+[02:26:25] Art Bell:  
+Mm-hmm.
+
+[02:26:26] Caller 24 (Axel):  
+They all died within like a week or two week time period. Not only that, but they all died alphabetically. And the third one that died, Dennis Weaver, made an early 1970s movie called Duel. It was directed by Steven Spielberg. And if you watch that movie and listen to the first 10 minutes of it, I would swear that that's your voice that he's listening to on the radio.
 
 [02:26:47] Art Bell:  
 It could be.

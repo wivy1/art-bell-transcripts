@@ -38,10 +38,16 @@ Well, it depends. There's many different reasons. I'm actually not an expert on 
 Oh, okay. Well, so genetic.
 
 [00:06:45] David John Oates:  
-Right. In the case of my family, it was a malformed muscle on the base of the tongue, and my father had an operation in his early preaching years. Dad was a country minister, and after his first two years of giving sermons and stuttering quite severely, he finally went in and got the operation done, and it cured him immediately. I haven't gone that route. I've chosen to use my stutter as a gauge for my self-confidence and the way I'm communicating and my own composure.
+Right. In the case of my family, it was a malformed muscle on the base of the tongue, and my father had an operation in his early preaching years. Dad was a country minister, and after his first two years of giving sermons and stuttering quite severely, he finally went in and got the operation done, and it cured him immediately. I haven't gone that route. I've chosen to use my stutter as a gauge for my self-confidence and the way I'm communicating and my own congruity.
 
 [00:07:17] Art Bell:  
-So in other words, you know when you're confident, you know when you feel good, right? Because you're not stuttering.
+So in other words, you know when you're confident, you know when you feel good.
+
+[00:07:20] David John Oates:  
+Right.
+
+[00:07:21] Art Bell:  
+Because you're not stuttering.
 
 [00:07:22] David John Oates:  
 Correct.
@@ -299,7 +305,13 @@ All right, look, let's change our plans a little bit. I want to do the fire reve
 Okay, this is an example where I just moved my daughter from one room to another. And that little sound, me ma mada, reverses to I now come here.
 
 [00:31:25] Art Bell:  
-Oh God, I love that. We're going to have to do that again from the beginning. This, folks, is baby gibberish, goo goo boo boo type thing, and you wouldn't think it would mean anything. But what this suggests, I suppose, is that children are able to express thoughts in reverse, in intelligent speech, before they can speak coherently in the forward direction.
+Oh God, I love that.
+
+[00:31:26] David John Oates:  
+Yeah. Yeah.
+
+[00:31:29] Art Bell:  
+We're going to have to do that again from the beginning. This, folks, is baby gibberish, goo goo boo boo type thing, and you wouldn't think it would mean anything. But what this suggests, I suppose, is that children are able to express thoughts in reverse, in intelligent speech, before they can speak coherently in the forward direction.
 
 [00:31:54] David John Oates:  
 That is exactly what I'm saying.
@@ -3314,7 +3326,28 @@ And actually, this is the first time I've called the program, but it's a pleasur
 Oh sure, I you know, and I think I said it's only one reversal. You know, we don't really know what it means if there. It's the only reversal I could find that would that might even possibly cast doubt on the authenticity of the video. Clearly his experiences are very very real, and other than that, I found no reversal to hint that the video was not real
 
 [03:11:14] Caller 12 (Ken):  
-I think that this experience with Victor has convinced me more than anything else about the cover-up of Area 51 S-4, S-5, Groom Lake, whatever you want to call these places out there. Right. Certainly, we have seen that. Many books have been written about it. Of course, Whitley Strieber has been quite a conversationalist when it comes to this, and so I have become more of a believer. And then to listen to your reports concerning the NASA people, I listened to that program, and I can only say that there is an incredible cover-up. There has to be. There has to be.
+I think that this experience with Victor has convinced me more than anything else about the cover-up of Area 51 S-4, S-5, Groom Lake, whatever you want to call these
+
+[03:11:30] David John Oates:  
+Right.
+
+[03:11:31] Caller 12 (Ken):  
+Places out there.
+
+[03:11:32] David John Oates:  
+Right.
+
+[03:11:33] Caller 12 (Ken):  
+Certainly, we have seen that. Many books have been written about it. Of course, Whitley Strieber has been quite a conversationalist when it comes to this, and so I have become more of a believer. And then to listen to your reports concerning the NASA people, I listened to that program, and I can only say that there is an incredible cover-up.
+
+[03:11:56] David John Oates:  
+Yeah.
+
+[03:11:56] Caller 12 (Ken):  
+There has to be.
+
+[03:11:57] David John Oates:  
+There has to be.
 
 [03:11:57] Art Bell:  
 I've got to agree. I don't see how anybody could come away from listening to those without being marked.

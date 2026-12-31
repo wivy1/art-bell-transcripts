@@ -80,10 +80,10 @@ I was very disappointed.
 Yes. Well, you should be disappointed. It was a really good show.
 
 [00:30:47] Caller 1:  
-Yeah, I heard him a few years ago when he was on the before that.
+Yeah, I heard him a few years ago when he was on before that. But-
 
-[00:30:52] Art Bell:  
-But he happens to be one of the people that makes sense to me in this world. I don't think they're warm and fuzzy, and I lean toward Dr. Jacobs's view myself, sir.
+[00:30:53] Art Bell:  
+He happens to be one of the people that makes sense to me in this world. I don't think they're warm and fuzzy, and I lean toward Dr. Jacobs's view myself, sir.
 
 [00:31:02] Caller 1:  
 Yeah. Now, did he say what planet they're from, or are they here on Earth, or what?
@@ -1502,7 +1502,13 @@ and he does a little cameo. He's very good. He plays an eccentric scientist, and
 Of you.
 
 [02:04:24] John A. Keel:  
-Yeah, sort of. I like the Alan Bates thing very, very much because he talked just like I talk. Yeah, and I've never met Alan Bates.
+Yeah, sort of. I like the Alan Bates thing very, very much because he talked just like I talk.
+
+[02:04:34] Art Bell:  
+Yeah.
+
+[02:04:36] John A. Keel:  
+And I've never met Alan Bates.
 
 [02:04:39] Art Bell:  
 What you know, you did tell me originally that you were you went down there to look for this winged cat, and so were you doing all those kinds of stories then?
@@ -1517,7 +1523,19 @@ Bizarre, paranormal, that kind of thing.
 Well, that and human interest stories. And in those days, there was a big market for human interest stories. And I was sometimes I would stay up all night and sleep all day because I'd be sitting in a graveyard or some dumb thing because they were seeing these lights in graveyards. As you know, that's an old phenomenon, and nobody has an explanation really for that either.
 
 [02:05:26] Art Bell:  
-It's current phenomena too. It's current. Yes, it is. And I have a group that comes on the program, John, and they do electronic voice phenomena. And I'm sure you've heard of that. And you can hear, God, you hear these voices that they seem to harvest well in graveyards, John.
+It's current phenomena too.
+
+[02:05:28] John A. Keel:  
+Hmm?
+
+[02:05:29] Art Bell:  
+It's a current phen-
+
+[02:05:29] John A. Keel:  
+It's current.
+
+[02:05:30] Art Bell:  
+Yes, it is. And I have a group that comes on the program, John, and they do electronic voice phenomena. And I'm sure you've heard of that. And you can hear, God, you hear these voices that they seem to harvest well in graveyards, John.
 
 [02:05:52] John A. Keel:  
 Well, they've been doing that for several years now, recording voices, and they also, you know, that Radio Luxembourg and places in Europe have been able to get pictures of the dead on television.
@@ -2288,7 +2306,13 @@ Yes.
 They have all kinds of facilities in these places. They're huge, and when I was there, there were a couple of trucks unloading cases of whiskey, and it occurred to me that if there was a nuclear war, that's one thing we would need, lots of. But these are huge, and the project must have cost billions of dollars. And now they're probably decaying empty.
 
 [02:44:36] Art Bell:  
-I bet the whiskey's still good. Yeah. Yeah, you'd need whiskey, all right, in case of a big nuclear war. That's eerie stuff, though, underground stuff.
+I bet the whiskey's still good.
+
+[02:44:38] John A. Keel:  
+Yeah.
+
+[02:44:41] Art Bell:  
+Yeah, you'd need whiskey, all right, in case of a big nuclear war. That's eerie stuff, though, underground stuff.
 
 [02:44:49] John A. Keel:  
 Yeah, but in the '60s, they realized, you know, at that time the Cold War was very hot, and we had really no defense. Like, where would you move all the people from New York?
@@ -2357,7 +2381,13 @@ That's right.
 Very often, they see a man in a plaid shirt. You didn't see any sign of what he was wearing, did you?
 
 [02:53:35] Art Bell:  
-No, he just said dark. Yeah. And I have a zillion reports like that, John. Just one after another after another. Some people call them shadow people.
+No, he just said dark.
+
+[02:53:37] John A. Keel:  
+Yeah.
+
+[02:53:37] Art Bell:  
+And I have a zillion reports like that, John. Just one after another after another. Some people call them shadow people.
 
 [02:53:46] John A. Keel:  
 Well, we also know that if you're dreaming and you wake up, the dream overlaps into the real your real consciousness, and temporarily you see these things. I once when I was very ill, I woke up and saw a giant Coca-Cola bottle in my bedroom.
@@ -2633,7 +2663,19 @@ Is your daughter jealous of your girlfriend?
 No, no, she loves her with all her heart. So, but then,
 
 [03:05:58] Art Bell:  
-John is right. That that age, things start to happen. Young girls seem to produce poltergeist activity.
+John is right.
+
+[03:05:59] Caller 11:  
+Yeah.
+
+[03:05:59] Art Bell:  
+That age-
+
+[03:06:01] Caller 11:  
+Things start to happen.
+
+[03:06:02] Art Bell:  
+Young girls seem to produce poltergeist activity.
 
 [03:06:05] Caller 11:  
 Uh-huh. So, but this is where it gets really freaky. So I start calling this thing out, and then it was a Sunday morning, about 10 o'clock. I had just taken a shower, came back. We're standing in the bedroom, had the radio on. My kids were gone. At my folks' is for the weekend, and there was nobody there but us. And we're in there. We got the door open. All the other doors to that hallway are closed to the stairway, so it's dark in there. And we hear this really heavy thump, thump, thump coming up the stairs. And I'm like, Who the hell's in the house? So I look out our window, which I can see the driveway. No cars. So we both turn and we're looking through the doorway, and here it comes. It's solid black matter, not a shadow. This is pure. I mean, it's got dimension to it, and it's solid black. And I'm just froze, petrified. You know, it's like fight, flight, or you know, freak out.
@@ -2678,10 +2720,28 @@ Do you have my email address, sir?
 It's no, I don't have your email.
 
 [03:08:13] Art Bell:  
-It's easy. It's easy. `artbell@mindspring.com`. That's just my name, `artbell@mindspring.com`.
+It's easy. It's easy. `artbell@mindspring.com`. That's just my name, Art Bell.
+
+[03:08:20] Caller 11:  
+Yeah, okay.
+
+[03:08:21] Art Bell:  
+At Mindspring dot com.
 
 [03:08:22] Caller 11:  
-At mindspring dot com.
+At Mind-
+
+[03:08:24] Art Bell:  
+Spring dot com.
+
+[03:08:25] Caller 11:  
+Spring.
+
+[03:08:26] Art Bell:  
+Dot com.
+
+[03:08:27] Caller 11:  
+Dot com.
 
 [03:08:29] Art Bell:  
 Yes. Would you please email me?

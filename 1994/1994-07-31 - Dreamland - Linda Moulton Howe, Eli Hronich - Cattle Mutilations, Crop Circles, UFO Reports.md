@@ -367,7 +367,13 @@ The fact that he would be saying that now may be an indication that what this ot
 Well, I've seen a lot of interviews with the astronauts on television, Linda, and inevitably the interviewer will get around to a question. "Well, did you see any flying disc," with a little chuckle, "or anything strange up there?" And if you watch them carefully, inevitably they're very, very uncomfortable with that kind of a question.
 
 [00:45:51] Linda Moulton Howe:  
-That's right, they are. And the very fact that they, we- I call it the mainstream media. Not that it is more important or less important, but it is that there are the networks and CNN and others.
+That's right.
+
+[00:45:52] Art Bell:  
+And-
+
+[00:45:52] Linda Moulton Howe:  
+They are. And the very fact that they, we- I call it the mainstream media. Not that it is more important or less important, but it is that there are the networks and CNN and others.
 
 And if they take a position of sort of implying with a smile or a smirk that even the discussion of some unidentified object in the sky is worthy of some kind of ridicule, it makes it impossible for legitimate scientists and astronauts and other people to feel comfortable in any discussion, even if they themselves know for a fact that there is some kind of humanoid intelligence out there that sends gray androids here, and that there is something going on of vast proportions, and somebody has a policy decision that we're not supposed to know about it.
 
@@ -638,10 +644,10 @@ Okay.
 I can't hear you here, but someone called and asked me to please call because we found something very bizarre we can't get an answer to, and hopefully one of you do. It was a folded metal container, army green. On it is printed "Ward Container, U.S. Army, M.U.S.T. Project, Office of the Surgeon General." This thing is huge, and it was buried in the grass near a forest preserve. And we're wondering what in the world is this?
 
 [01:08:07] Art Bell:  
-Oh, my God! I-
+Oh, my God!
 
 [01:08:09] Linda Moulton Howe:  
-Yeah, this is a farm area?
+I- Yeah, this is a farm area?
 
 [01:08:12] Caller 5:  
 Yeah, farming and woods, lots of woods near forest preserve. And it's M period, U period, S period, T period, it's a U.S. Army MUST Project, Office of the Surgeon General. What does the Surgeon General have to do with the U.S. Army? And what are these containers for?
@@ -1242,7 +1248,7 @@ So whether you would like one of her publications or videotapes, or you would li
 That's right, and I certainly hope that some of our listeners will try to get some of these books and videos because I've worked so hard trying to synthesize the harder data, and I think it's important for people to know it's there and can be accessed.
 
 [01:51:34] Art Bell:  
-All right, good. On the wildcard line, you're on the air with Linda Moulton Howe. Hello? Well, no, you're not. On the toll-free line, you're on the air with Linda Moulton Howe. Good evening.
+All right, good. On the wildcard line, you're on the air with Linda Howe. Hello? Well, no, you're not. On the toll-free line, you're on the air with Linda Howe. Good evening.
 
 [01:51:45] Caller 16 (Carl):  
 Yes, I'm afraid I'm going to have to shut off my radio. Can you hold on a second?
@@ -1373,7 +1379,7 @@ And my question is, that - what do you wish to accomplish through all your resea
 I'd like to know the truth about what is happening with something or something - some other intelligence interacting with this planet. I think that we all should be trying to find that out.
 
 [01:59:59] Art Bell:  
-That's a good answer. First-time caller line, you're on the air with Linda Moulton Howe.
+That's a good answer. First-time caller line, you're on the air with Linda Howe.
 
 [02:00:03] Caller 20:  
 Yeah, hi, Art. Hi, Linda. First of all, I wanted to ask if you guys had heard anything about a book called The Gods of Eden.

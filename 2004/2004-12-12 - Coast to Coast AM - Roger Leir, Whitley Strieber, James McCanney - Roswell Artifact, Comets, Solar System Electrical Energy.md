@@ -1549,7 +1549,7 @@ I had not.
 Really?
 
 [01:59:18] James McCanney:  
-I had not heard about that one. But I-
+I had not heard about that one. But I don't think it-
 
 [01:59:21] Art Bell:  
 Your impression?

@@ -2678,7 +2678,13 @@ It's 9 3/4 feet.
 9 3/4 feet.
 
 [02:29:02] Art Bell:  
-9 feet 9 in diameter. 9 feet 9 inches in diameter, he said.
+9 feet 9 in-
+
+[02:29:03] Mel Waters:  
+That's the diameter.
+
+[02:29:04] Art Bell:  
+9 feet 9 inches in diameter, he said.
 
 [02:29:06] Caller 17:  
 Okay, Mel. Through the library, why don't you go tomorrow and they can network books all over the United States. And there's one called The Phantom of the Poles by William Reed. And there's one called The Hollow Earth by Dr. Raymond Bernard.

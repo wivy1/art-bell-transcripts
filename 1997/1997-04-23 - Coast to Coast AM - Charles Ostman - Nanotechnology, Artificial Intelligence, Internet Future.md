@@ -934,10 +934,10 @@ I'm in Davis, California.
 Okay.
 
 [01:21:16] Caller 1:  
-Okay. I was just wondering if you could address some class issues, both in terms of this virtual reality and consumers, and in terms of nanotechnology. Who exactly do you envision having access to this, even in the last?
+Okay. I was just wondering if you could address some class issues, both in terms of this virtual reality and consumers, and in terms of nanotechnology. Who exactly do you envision having access to this, even in the U.S.?
 
 [01:21:32] Charles Ostman:  
-This is extraordinary. I know precisely where you're going, and I've been through this loop many times. One of two ways: either homogenize access for everyone, that would be the utopian view, or you would end up with a benign dictatorship with the select few, the techno elite, who are cybernetically enhanced and who have the inner access that sort of dictate policy to the rest of the planetary population.
+This is an extraordinary- I know precisely where you're going, and I've been through this loop many times. One of two ways: either homogenize access for everyone, that would be the utopian view, or you would end up with a benign dictatorship with the select few, the techno elite, who are cybernetically enhanced and who have the inner access that sort of dictate policy to the rest of the planetary population.
 
 [01:21:53] Art Bell:  
 Well, of which of those scenarios do you consider more likely?

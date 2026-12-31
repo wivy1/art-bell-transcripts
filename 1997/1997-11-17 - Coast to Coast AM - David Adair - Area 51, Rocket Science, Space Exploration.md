@@ -974,7 +974,7 @@ Right. Well, see, it was all there, and during the day I'd build the engines bec
 Yeah.
 
 [00:58:18] David Adair:  
-And so I had that. Plus I had all the expertise around me with all the machinists, and I was pretty fair machinist myself by the time I was 12. So I had all the materials there, and I was starting to build rockets, big ones, vast ones.
+And so I had that. Plus I had all the expertise around me with all the machinists, and I was pretty fair machinist myself by the time I was 12. So I had all the materials there, and I was starting to build rockets, big ones, fast ones.
 
 [00:58:33] Art Bell:  
 Didn't your dad and your mom have anything to say about this as you, you know?
@@ -2270,7 +2270,7 @@ Okay, David, I like to ask you two two things. When are we going to have? I was 
 All right, well, that's pretty well. All right, that's an awfully diverse question. Sorry, I'm going to ignore B and go for A. He's right about that. I mean, the kind of engine that you're talking about, if it really was under control, would produce the kind of cars that they have in the Jetsons, right?
 
 [02:12:57] David Adair:  
-Yeah, they would. Now, I don't know whether they're going to fold up into a briefcase like George has got and walk off with it, but it's a different technological problem. But the way they're flying around, there's a machine right now being made by a guy named Moller, and his Moller machine is very similar to a Jetsons-type craft. And he is so far along with it that the FAA is trying to figure out how to terminal license for it because the thing can fly, land, pull into- he did a demonstration, pulled into a driveway at a McDonald's, drove off into a parking lot, took off and flew away. Now, is it a DMV license or is it an FAA license? See, there's all kinds of confusion here. So, but yeah, we're closing in on that type of technology.
+Yeah, they would. Now, I don't know whether they're going to fold up into a briefcase like George has got and walk off with it, but it's a different technological problem. But the way they're flying around, there's a machine right now being made by a guy named Moller, and his Moller machine is very similar to a Jetsons-type craft. And he is so far along with it that the FAA is trying to figure out how to determine a license for it because the thing can fly, land, pull into- he did a demonstration, pulled into a driveway at a McDonald's, drove off into a parking lot, took off and flew away. Now, is it a DMV license or is it an FAA license? See, there's all kinds of confusion here. So, but yeah, we're closing in on that type of technology.
 
 [02:13:43] Art Bell:  
 So the answer is soon, huh?

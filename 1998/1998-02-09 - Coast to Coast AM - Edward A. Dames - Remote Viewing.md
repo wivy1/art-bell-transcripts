@@ -716,7 +716,13 @@ We have not remote viewed that. We haven't looked for another individual. That w
 Is not the kind of work that you like to do anymore, is it? Do you get worn down by that kind of work?
 
 [01:15:52] Ed Dames:  
-Yes, yes, we do. Over the years, we're worn down. The Unabomber, on and on. KAL 007, bombers, eight hundred. Yeah, over and over again. Now we that does get old. And in fact, when people learn this, when members of the public learn this from our tapes, let them do it. It's their turn. So you know, put the monkey on someone else's back.
+Yes, yes, we do. Over the years, we're worn down. The Unabomber, on and on and on. The KAL 007, bombers.
+
+[01:16:03] Art Bell:  
+Flight 800.
+
+[01:16:04] Ed Dames:  
+Yeah, over and over again. Now, that does get old. And in fact, when people learn this, when members of the public learn this from our tapes, let them do it. It's their turn. So you know, put the monkey on someone else's back.
 
 [01:16:18] Art Bell:  
 That's the real drudgery work of remote viewing.
@@ -1115,10 +1121,10 @@ Hi. Where are you?
 I'm in San Diego.
 
 [01:39:17] Art Bell:  
-San Diego.
+San Diego. All right.
 
-[01:39:18] Caller 7:  
-All right. Is this Art Bell?
+[01:39:19] Caller 7:  
+Is this Art Bell?
 
 [01:39:20] Art Bell:  
 It is.
@@ -1502,7 +1508,13 @@ That's right.
 In that case, it was not alien in nature. If you remember, I explained that as a little girl, the subject had fallen down and actually sniffed, inhaled a feather, a bird feather, and it worked its way up into her sinus cavity. And wow! Did I explain that to you?
 
 [02:20:42] Art Bell:  
-I don't think so. I don't think so.
+I don't think so.
+
+[02:20:45] Ed Dames:  
+Yeah.
+
+[02:20:45] Art Bell:  
+I don't think so.
 
 [02:20:47] Ed Dames:  
 It-
@@ -1511,7 +1523,13 @@ It-
 But I'm not surprised you used it as a target.
 
 [02:20:50] Ed Dames:  
-Yeah, it was a very interesting target. All right, these would be good training targets too.
+Yeah, it was a very interesting target. And-
+
+[02:20:52] Art Bell:  
+All right.
+
+[02:20:53] Ed Dames:  
+These would be good training targets too.
 
 [02:20:54] Art Bell:  
 Could you ask Major Dames if he and/or his associates have done any remote viewing on the subject of God?
@@ -1825,11 +1843,17 @@ No reference.
 [02:44:38] Ed Dames:  
 We don't have any common denominator to perceive that that existence. We so we can't translate that to this effectively. At least we can't using technical remote viewing. Okay, that's part of a theoretical lecture that we have in tape four.
 
-[02:44:54] Caller 15:  
-Continuity of consciousness. Very interesting. Caller, what about something like just we were say transferred into our bodies.
+[02:44:54] Art Bell:  
+Continuity of consciousness. Very interesting. Caller?
 
-[02:45:03] Ed Dames:  
-Well, that that that we can sketch certain. We can use our bodies and our minds and sketch ideas, but we can't discern the any other ideas associated with that act and what is happening, where it's happening because there is no where. A technical remote viewing lends itself really to the physical world to solving problems in the physical world. It those kinds of things remain to us mysteries, and it's one of the few areas, the very few I found that we can't effectively tackle using TRV.
+[02:44:58] Caller 15:  
+What about something like just before we were, say, transferred into our bodies?
+
+[02:45:03] Art Bell:  
+Well, that was-
+
+[02:45:04] Ed Dames:  
+We can sketch certain- We can use our bodies and our minds and sketch ideas, but we can't discern the any other ideas associated with that act and what is happening, where it's happening because there is no where. A technical remote viewing lends itself really to the physical world to solving problems in the physical world. It those kinds of things remain to us mysteries, and it's one of the few areas, the very few I found that we can't effectively tackle using TRV.
 
 [02:45:39] Art Bell:  
 I'm not surprised. East of the Rockies, you're on the air with Major Ed Dames. Who wants to know everything anyway? That's right. Hello.
@@ -1859,10 +1883,22 @@ My question is, I've just become kind of well heeled through an inheritance, and
 Well, boy, that's good advice for anybody, Ed. If you were to advise somebody like that who's got money in stocks, based on what you know and what you know is coming. What would you say to him?
 
 [02:46:36] Ed Dames:  
-Put it in physical gold. Gold. Yeah, not stocks, but the physical
+Put it in physical gold.
 
-[02:46:43] Art Bell:  
-Physical gold. Again, based on your prediction of economic collapse coming in what, '98?
+[02:46:39] Art Bell:  
+Gold.
+
+[02:46:40] Ed Dames:  
+Yeah, not stocks.
+
+[02:46:42] Art Bell:  
+But-
+
+[02:46:42] Ed Dames:  
+The physical- physical gold.
+
+[02:46:44] Art Bell:  
+Again, based on your prediction of economic collapse coming in what, '98?
 
 [02:46:52] Ed Dames:  
 This year.
@@ -1952,7 +1988,7 @@ Hi, this is Jim in Virginia.
 Hello, Jim.
 
 [02:51:26] Caller 19 (Jim):  
-Just thanks, Ed, for your show. You got a wonderful show. I've been listening to you for a few months now.
+Just thanks, Art, for your show. You got a wonderful show. I've been listening to you for a few months now.
 
 [02:51:30] Art Bell:  
 Thank you.
@@ -2003,7 +2039,7 @@ I have a question. I'm blind. Does remote viewing involve actual sight?
 No, it doesn't. But the tapes will require some. In the first tape number one, you'll need somebody to hold your hand with your pen in your hand for that first tape, so that they can show you how to produce certain lines on a piece of paper. Once that process is mastered, which should take you about three or four hours, you can go there. You won't need sight, but you will need someone to help you do that.
 
 [02:54:03] Caller 21 (John):  
-So I've only been blind about a year and a half. I don't know how to write.
+So I've only been blind about a year and a half, so I do know how to write and all that stuff.
 
 [02:54:06] Ed Dames:  
 Yeah, you'll have no problem. You just need somebody to because I demonstrate in the tape some marks on the paper that your autonomic nervous system produces in response to certain things. I don't want to get technical here. You'll need someone to help you there. That's all.
@@ -2054,7 +2090,13 @@ Yes. PSI TECH.
 PSI TECH. All right, my friend. It has been a pleasure, and I can say only I hope we will do it again, and enjoy the islands, Ed.
 
 [02:56:20] Ed Dames:  
-I'll be in touch, Art. Take care. Okay, it's been a pleasure.
+I'll be in touch, Art.
+
+[02:56:21] Art Bell:  
+Take care.
+
+[02:56:22] Ed Dames:  
+Okay, it's been a pleasure.
 
 [02:56:23] Art Bell:  
 Take care. That's Ed Dames, folks. That's it from the High Desert, which will answer when we get the question. This has been Coast to Coast AM.

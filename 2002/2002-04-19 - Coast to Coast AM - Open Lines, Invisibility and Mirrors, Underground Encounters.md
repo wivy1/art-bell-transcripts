@@ -347,10 +347,16 @@ Well, I wasn't going to lie and just say it wasn't.
 Well, I appreciate that.
 
 [00:35:20] Caller 5 (Eric):  
-Okay, well, I don't think there was anything in the weed besides that.
+Okay, well, I don't think there was anything in the weed besides that. But-
 
 [00:35:24] Art Bell:  
-Besides weed, yeah. Okay. All right. So you saw like a multitude of your faces.
+Besides weed.
+
+[00:35:25] Caller 5 (Eric):  
+Yeah.
+
+[00:35:26] Art Bell:  
+Okay. All right. So you saw like a multitude of your faces.
 
 [00:35:31] Caller 5 (Eric):  
 No, there were men, women. Most of them were Asian. Some were retarded, really deformed faces, and I just sat there and watched it like a movie.
@@ -653,7 +659,13 @@ Well, that's what. I went through a period of time where I was obsessive about f
 And how do you do it?
 
 [00:48:35] Caller 8 (Kelly):  
-What you do, Well, what they told me, you take a source of light, usually a candle, because it's relaxing, and you put it off to the side, and the rest of the room is dark, and you look into a mirror, and if you want to know something about past lives, you just you you know you say that out loud that you want to learn about past lives, and then you just you concentrate into the mirror, and so that's what I was doing. And
+What you do, Well, what they told me, you take a source of light, usually a candle, because it's relaxing, and you put it off to the side, and the rest of the room is dark, and you look into a mirror, and if you want to know something about past lives, you just you you know you say that out loud that you want to learn about past lives, and then-
+
+[00:48:53] Art Bell:  
+Really?
+
+[00:48:54] Caller 8 (Kelly):  
+You just you concentrate into the mirror, and so that's what I was doing. And
 
 [00:48:59] Art Bell:  
 What what exactly did you see?
@@ -722,7 +734,13 @@ Oh.
 And so, as soon as I was distracted, I lost the image.
 
 [00:50:39] Art Bell:  
-Oh. So it took that level of concentration to allow it to manifest itself, and the moment you, the second you let go of that, boom, it was gone.
+Oh.
+
+[00:50:40] Caller 8 (Kelly):  
+Yeah. And-
+
+[00:50:40] Art Bell:  
+So it took that level of concentration to allow it to manifest itself, and the moment you, the second you let go of that, boom, it was gone.
 
 [00:50:50] Caller 8 (Kelly):  
 Well, I don't know. I think it's more relaxation than concentration.
@@ -2120,7 +2138,13 @@ Because you got the lights on.
 Sure.
 
 [02:11:40] Caller 24 (Laura):  
-Anyway, you know, I was calm. We were playing a game, wasn't freaked out or nothing. Well, all of a sudden, I just happened to have the feeling to look down at that window, and when I did, I saw like a shadow, like footprints, go from one side of the house to the other through that window.
+Anyway, you know, I was calm. We were playing a game, wasn't freaked out or nothing. Well, all of a sudden, I just happened to have the feeling to look down at that window, and when I did, I saw like a shadow, like footprints, go from one side of the house to the other.
+
+[02:11:59] Art Bell:  
+Huh.
+
+[02:12:00] Caller 24 (Laura):  
+Through that window.
 
 [02:12:01] Art Bell:  
 Yes.
@@ -4141,8 +4165,8 @@ First of all, about the mirrors. Garry Shandling once said that he had something
 [03:44:24] Art Bell:  
 Well, you've heard a multitude of stories tonight. Some of them sounded absolutely straight on to me.
 
-[03:44:34] Caller 37 (Tom):  
-Let me read you one quote from Colin Wilson.
+[03:44:33] Caller 37 (Tom):  
+Mm-hmm. Let me read you one quote from Colin Wilson.
 
 [03:44:36] Art Bell:  
 Okay.

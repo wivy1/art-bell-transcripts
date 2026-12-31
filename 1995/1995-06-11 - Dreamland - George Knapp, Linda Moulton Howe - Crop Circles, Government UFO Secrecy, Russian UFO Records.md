@@ -286,13 +286,13 @@ Well, I could trade cartoons with you. I had one done of me that was really awfu
 Yeah, I remember seeing that.
 
 [00:18:58] Art Bell:  
-Oh, I'm glad you got-
+Oh, I'm glad you got to see it.
 
 [00:19:00] George Knapp:  
 And unfair too.
 
 [00:19:01] Art Bell:  
-Yes, I thought so at the time. I was absolutely ballistic, but I'm feeling better about it now.
+Yes, I thought so at the time. I went absolutely ballistic, but I'm feeling better about it now.
 
 [00:19:06] George Knapp:  
 So it's weird that you know the people that really have no knowledge of the field at all automatically decide that anyone who's involved in it is nuts. And although there is a certain nut quotient in UFO research, there's a lot of serious people that take it that that do a good job and do good research.
@@ -770,7 +770,7 @@ That's correct. In other words, they started out some in Area 51.
 Initial testing was conducted at Area 51 and perhaps other locations as well in Nevada, but once it became an operational fighter wing, they were based at Tonopah.
 
 [01:04:29] Caller 4 (Ed):  
-No, no, no, no, no. They weren't a- they weren't operational fighter wing. I know that for fact. They were still being tested. A-6s were, were, were conveying them and everything.
+No, no, no, no, no. They weren't a- they weren't operational fighter wing. I know that for fact. They were still being tested. A-6s were conveying them and everything.
 
 [01:04:38] George Knapp:  
 Well, I have to disagree with you.
@@ -785,10 +785,10 @@ Actually, they were an operational fighter wing. I recall reading that in the ne
 Well, this is before. This was when they still said they didn't even exist at Tonopah.
 
 [01:04:50] George Knapp:  
-Well, that's probably it. Could be it.
+Well, that's probably - it could be. That could be.
 
 [01:04:52] Caller 4 (Ed):  
-Could be. You know, I was observing them when they didn't exist, but I was just wondering where Area 51 was.
+You know, I was observing them when they didn't exist, but I was just wondering where Area 51 was.
 
 [01:04:59] George Knapp:  
 It's on the other side of the test site range. It's east east of Tonopah.

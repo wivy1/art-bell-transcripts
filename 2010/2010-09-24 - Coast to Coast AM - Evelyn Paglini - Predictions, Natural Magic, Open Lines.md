@@ -1471,7 +1471,7 @@ Hi. Yes, I was calling to ask Evelyn about the house I live in. It feels that it
 Honey, when you said you cleansed the house, what did you do?
 
 [02:16:36] Caller 14 (Tara):  
-Well, we said the Lord's Prayer, and we go around and we, you know, in each room, we, as we're saying Lord's Prayer, we'll sprinkle salt in the corners, and that's all that we do.
+Well, we said the Lord's Prayer, and we go around and we, you know, in each room, we, as we're saying Lord's Prayer, we'll sprinkle salt in the corners, and that's all that we've been told.
 
 [02:16:47] Evelyn Paglini:  
 No, no, that's not a cleansing. On my website, under Mystical Blend, go to Magic 101, and I have got the complete free instructions how to cleanse and protect the environment. Please do that first, and you will probably notice within 24 hours a lifting, and an energy release, and you will notice that your vitality will start to come back, and you can also email me after you have completed that cleansing and protection. And if you still are having sounds, then we will use bigger guns. But I believe that's what you need first, honey. You did not do a cleansing on that home.
@@ -1597,7 +1597,13 @@ And I was just wondering, wouldn't that be almost identical to, you know, what's
 I would say yes, but I'm, you know, Evelyn's the expert.
 
 [02:24:25] Evelyn Paglini:  
-Yes, you are doing the same thing. You are putting out a call. The only thing that's different than a Ouija board is it's a concentrated area. Same thing in a séance. When you're going to a haunted place, you're usually going to be traveling, and you're trying to identify where it's at. When you're calling a séance, you're bringing it to a specific place, but you're putting out a call and you're asking for it to use all of the energy in that room, including yourself and even your bodily functions and your vocal cords, in order to make itself known. Hopefully, pleasing of eye and in nonviolence.
+Yes, you are doing the same thing. You are putting out a call. The only thing that's different than a Ouija board is it's a concentrated area. Same thing in a séance. When you're going to a haunted place, you're usually going to be traveling, and you're trying to identify where it's at. When you're-
+
+[02:24:46] Art Bell:  
+I do-
+
+[02:24:46] Evelyn Paglini:  
+Calling a séance, you're bringing it to a specific place, but you're putting out a call and you're asking for it to use all of the energy in that room, including yourself and even your bodily functions and your vocal cords, in order to make itself known. Hopefully, pleasing of eye and in nonviolence.
 
 [02:25:08] Art Bell:  
 Evelyn, I frequently do an EVP show. I'm sure you've heard them.

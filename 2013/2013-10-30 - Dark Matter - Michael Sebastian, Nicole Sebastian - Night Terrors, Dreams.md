@@ -640,10 +640,16 @@ Yeah, you need consent.
 Consent. Oh, and now see, you wouldn't think in the astral plane you'd have to have consent. You would think the consent would be like automatic.
 
 [01:08:35] Nicole Sebastian:  
-Along with the karma. Along with the karma.
+Along with the karma.
 
-[01:08:38] Michael Sebastian:  
-As above, so below. In other words,
+[01:08:36] Art Bell:  
+No?
+
+[01:08:37] Nicole Sebastian:  
+Along with the karma, Art.
+
+[01:08:37] Michael Sebastian:  
+No. As above, so below. In other words,
 
 [01:08:41] Nicole Sebastian:  
 If you don't have consent in the physical, you might go to jail. Well, and that's the karma. Well, same is true.
@@ -757,7 +763,13 @@ Well, then I won't ask. That's all right.
 It was not cool at all, Art. So, and I was frozen the whole nine. So I've had the experience personally, and I wasn't asleep while it happened, but I was in between the two states. So it's real.
 
 [01:20:04] Art Bell:  
-Is you know that's very interesting when you mention in between the two states because a lot of very odd things happen in between those states, I mean, sometimes this is pretty cool. When I'm falling asleep, I enter a state where I'm still conscious, and I'm conscious that I'm thinking of weird things. Does that make any sense to either one of you? And following that, I know that sleep is coming when I get to that state where I'm thinking of these odd fantasy. And I'm not talking necessarily about sex, just-
+Is you know that's very interesting when you mention in between the two states because a lot of very odd things happen in between those states, I mean, sometimes this is pretty cool. When I'm falling asleep, I enter a state where I'm still conscious, and I'm conscious that I'm thinking of weird things. Does that make any sense
+
+[01:20:35] Michael Sebastian:  
+Yes.
+
+[01:20:35] Art Bell:  
+To either one of you? And following that, I know that sleep is coming when I get to that state where I'm thinking of these odd fantasy. And I'm not talking necessarily about sex, just-
 
 [01:20:46] Nicole Sebastian:  
 Right, right.
@@ -1417,11 +1429,14 @@ Yeah, because your consciousness gives it power. In other words, if you believe 
 [02:16:43] Art Bell:  
 So, a dream catcher, by itself, means absolutely nothing unless you believe it means something.
 
-[02:16:53] Michael Sebastian:  
+[02:16:53] Nicole Sebastian:  
 Absolutely.
 
+[02:16:55] Michael Sebastian:  
+Yeah, and-
+
 [02:16:55] Art Bell:  
-Yeah, that's kind of disappointing, actually.
+That's kind of disappointing, actually.
 
 [02:16:59] Michael Sebastian:  
 Think of the power involved, though. We have the power to assign something, and suddenly it has real power to stop negative dreams.
@@ -1448,7 +1463,13 @@ Yes, really, Art. How are you?
 Fine.
 
 [02:19:10] Caller 4 (Tron):  
-I have a question for the Dream Team, and I have a quick question for you as well. If I can get it in real quick, okay. My grandmother passed about three years ago, and she came back to visit me, and she still does in the dreams. And some of the dreams are just so real. I have conversations with her, and I've even asked her what the other side was like before. And we have a conversation to talk. Yeah, I did.
+I have a question for the Dream Team, and I have a quick question for you as well. If I can get it in real quick.
+
+[02:19:17] Art Bell:  
+Okay.
+
+[02:19:19] Caller 4 (Tron):  
+My grandmother passed about three years ago, and she came back to visit me, and she still does in the dreams. And some of the dreams are just so real. I have conversations with her, and I've even asked her what the other side was like before. And we have a conversation to talk. Yeah, I did.
 
 [02:19:40] Art Bell:  
 Wait, wait, wait, wait, wait, wait. What did your grandma say about the nature of the other side?
@@ -1511,7 +1532,19 @@ Oh my god!
 On the bed.
 
 [02:23:56] Art Bell:  
-That's horrible. Horrible. I mean, do you know there actually there's a webcam that watches an underpass which has a million warnings. You know, it's like 12 feet or something like that. And this webcam just watches all the time while these trucks run into this thing and shave off the top of the truck. Just exactly what you're talking about. I've seen it. Yeah, it's hilarious because it's awful. And your dream, you know what, buddy? I'd stay the heck out of the top bunk if I were-
+That's horrible. Horrible. I mean, do you know there actually there's a webcam that watches an underpass which has a million warnings. You know, it's like 12 feet or something like that. And this webcam just watches all the time while these trucks run into this thing and shave off the top of the truck. Just-
+
+[02:24:19] Caller 5 (Dave):  
+Right.
+
+[02:24:19] Art Bell:  
+Exactly what you're talking about.
+
+[02:24:21] Caller 5 (Dave):  
+I've seen it.
+
+[02:24:21] Art Bell:  
+And- Yeah, it's hilarious because it's awful. And your dream, you know what, buddy? I'd stay the heck out of the top bunk if I were you.
 
 [02:24:32] Caller 5 (Dave):  
 And right before I right before they hit the overpass in my dream, I was banging on the cabinet to tell my co-driver that this overpass was too low, and when I woke up, I was at the foot of the bed, halfway off the bed, holding myself up on the floor.
@@ -1879,8 +1912,8 @@ Yeah. Usually, I have dreams. Sometimes that you know, you have a dream, and the
 [02:50:17] Nicole Sebastian:  
 Yeah, that's known as déjà vu, and déjà vu is French, and what it means is having seen before. And often we'll have a dream, a prophetic dream. We will forget the dream, then we will meet that experience out here in the physical, and it looks familiar, it feels familiar, and that is the déjà vu of a prophetic dream that we had forgotten.
 
-[02:50:44] Caller 13 (Jason):  
-That's pretty crazy.
+[02:50:42] Caller 13 (Jason):  
+Mm-hmm. That's pretty crazy.
 
 [02:50:51] Art Bell:  
 Answer your question?
@@ -2248,7 +2281,13 @@ Down on my bed. What would do that? Is that like, was I being attacked by an evi
 Okay, let's see what they say. Sometimes there is a jolting awake that feels as though you're falling out of the air. That's all I can offer up.
 
 [03:19:04] Michael Sebastian:  
-Yeah, and I would agree. I would agree with that, Art. A lot of times it feels like we're falling back to the bed because when we come into our consciousness, we're out in a dream state. Right. We literally feel like we've just dropped from the ceiling sometimes, and it's a perception having to do with coming back to the physical.
+Yeah, and I would agree. I would agree with that, Art. A lot of times it feels like we're falling back to the bed because when we come into our consciousness, we're out in a dream state.
+
+[03:19:14] Art Bell:  
+Right.
+
+[03:19:14] Michael Sebastian:  
+We literally feel like we've just dropped from the ceiling sometimes, and it's a perception having to do with coming back to the physical.
 
 [03:19:24] Art Bell:  
 Okay. All right. We're going to take a break. Our final break right here. Stay right where you are. And gee, I wonder if I wanted to do a show one night on trucking. You think we could get enough calls from truckers to do a show like that? I'll have to give that some thought. From the High Desert, the Great American Southwest. This is Dark Matter, proceeding, raging in the night.

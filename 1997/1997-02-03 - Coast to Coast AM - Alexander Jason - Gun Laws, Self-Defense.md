@@ -1169,7 +1169,13 @@ Well, first of all, let me ask you your question backwards, bro.
 Just assuming it's a good shoot.
 
 [01:31:42] Alexander Jason:  
-Yes. Whether or not the person's killed or not, if you kill them, you're probably going to have more suits because all the relatives get involved. Oh boy, this is our chance to make some big money here. So just from what I've seen, that that's the way it goes. But remember this: you are not you're not trying to kill anybody. You are trying to prevent a crime from occurring. You're trying to protect your life. That's what you're doing. You're not trying to kill people. You're trying to protect a life, your own or someone else's.
+Yes. Whether or not the person's killed or not, if you kill them, you're probably going to have more suits because all the relatives get involved. Oh boy, this is our chance to make some big money here.
+
+[01:31:51] Art Bell:  
+Mm.
+
+[01:31:52] Alexander Jason:  
+So just from what I've seen, that that's the way it goes. But remember this: you are not you're not trying to kill anybody. You are trying to prevent a crime from occurring. You're trying to protect your life. That's what you're doing. You're not trying to kill people. You're trying to protect a life, your own or someone else's.
 
 [01:32:12] Art Bell:  
 Well, yes, but the presumption of that question is that is what you're doing. Now it goes back to what this caller said about the kneecap shot. In other words, if you're a good enough shot that you could disable him by taking out his knee, should you do that or should you shoot to kill?
@@ -1457,10 +1463,16 @@ In your judgment about a specific handgun load and its ability to deliver the wa
 Mm-hmm.
 
 [01:51:27] Caller 7 (Kevin):  
-Stopping power. What do you base your data on, or or what's the data that you base your?
+Stopping power. What do you base your data on, or what's the data that you base your sta-
 
 [01:51:32] Alexander Jason:  
-Oh, I have lots of data. Well, first of all, is common sense, and you know that there are no magic effects with bullets. What a bullet does is destroys tissue; it makes a hole in the body, and this is all explained in my tape, Deadly Effects, Wound Ballistics.
+Oh, I have lots of data.
+
+[01:51:33] Art Bell:  
+All right.
+
+[01:51:34] Alexander Jason:  
+Well, first of all, is common sense, and you know that there are no magic effects with bullets. What a bullet does is destroys tissue; it makes a hole in the body, and this is all explained in my tape, Deadly Effects, Wound Ballistics.
 
 [01:51:48] Alexander Jason:  
 It makes a hole, and where it hits, it destroys that tissue. If the tissue is not vital to the body's operational functioning, it doesn't do much in terms of stopping a person immediately. If it hits them in the spine or the central nervous system, the person will generally go down immediately. That's the important thing. Now there are people who you shoot at, and you hit them in the pinky or skin them like I described, and they'll fly backwards. But that doesn't mean that the bullet had any particular effect. It's the reaction to it, and you can't attribute that to velocity. Velocity, the only velocity needed, bullet is is the minimum amount to penetrate deeply, and beyond that is counterproductive. It gives you more recoil, it does more harm to the gun, and it causes the bullet to over distort and come apart, which doesn't is not a good idea. So

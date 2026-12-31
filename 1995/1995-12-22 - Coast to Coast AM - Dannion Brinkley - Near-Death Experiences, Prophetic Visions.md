@@ -554,16 +554,25 @@ Yeah, you've got it.
 Yeah, our temporal lobe seizures or frontal lobe seizures. I look at all of those. I mean, I look at them. I've looked at them and talked to people who are describing near-death experiences that are having anesthesia reaction and hallucinating. I mean, I mean, I'm watching this. I go through it a lot of times in my hospice work with people who are in their final hours of being alive, and I'm sitting there next to him. I'm watching this happen. There is a stark difference between the two. I believe that we have a biological, neurological shutdown, and a lot of these things that are described occur. But a near-death experience is complete, completely different. Because you can hear people who say they've had these type of experiences, but the transformative nature of the near-death experience and the true event is so awesome and so transforming that these people come back not afraid of dying, not only looking at their lives but growing spiritually, becoming hospice volunteers, changing their whole way as a person who had one of these experiences that are hellish or that was an hallucination or apoplectic shock or any of these types of things. They're just going about their life and just deal with it as nothing occurred. That is the greatest point, and the panoramic life review is as though your life passes before you. Which I know in drowning victims, it's a very common thing to have your life pass before you as you begin to breathe water into your lungs or what appears to be that.
 
 [01:03:18] Art Bell:  
-So in other words, you would just have to say to that doctor, "Sounds good, but listen, lady,
+So in other words, you would just have to say to that doctor, "Sounds good, but listen, lady, you-"
 
-[01:03:24] Dannion Brinkley:  
+[01:03:37] Dannion Brinkley:  
 Control freak doctors who become gods themselves, so to speak, because they live in life and death.
 
 [01:03:45] Art Bell:  
 That's the nature of the profession.
 
+[01:03:46] Dannion Brinkley:  
+Yeah.
+
 [01:03:46] Art Bell:  
-Dannion, bottom of the hour, rest. We'll be right back to you. My guest is Dannion Brinkley, and we'll both be back, I think, in a moment.
+Dannion, bottom of the hour, rest. We'll be right back to you.
+
+[01:03:51] Dannion Brinkley:  
+Thank you.
+
+[01:03:51] Art Bell:  
+My guest is Dannion Brinkley, and we'll both be back, I think, in a moment.
 
 [01:04:07] Ross Mitchell (recording):  
 Talk on the FM? You bet. We're Talk 102, WTAZ.
@@ -794,13 +803,10 @@ Do you?
 Yeah, it's fun. It, but the Bible is is a is a has a lot of true stuff to it. It has a lot of stuff that doesn't really kind of fit. I don't know. I went to look at where the Bible came from, and it came from the Edict of Nicea in 325 A.D. When King Constant and when King when Justinianer and the King Emperor Justinian wanted to make Christian Christianity the religion of the Holy Roman Empire, and he had a meeting, and they had a thousand or so manuscripts, and every day some people would not show up to vote if you voted against what the Bishop of Rome wanted and things like that. So when you look at that, you put it in context. You see that this is a spiritual something that comes through that to a lot of people for the beliefs and ideals, and as they find that religious nature in their spiritual nature.
 
 [01:25:30] Art Bell:  
-All right, caller, thank you. You pose...
-
-[01:25:33] Art Bell:  
-I'm going to follow up on that caller's question. You mentioned Betty Eadie.
+All right, caller, thank you. You pose- I'm going to follow up on that caller's question. You mentioned Betty Eadie.
 
 [01:25:37] Dannion Brinkley:  
-Well,
+Yeah.
 
 [01:25:38] Art Bell:  
 I've you know seen her account and heard it on CNN and elsewhere, Dannion. And your position earlier was that when people die, they will go through the same thing. They will go through what you went through, not once but twice.
@@ -932,10 +938,13 @@ All right. Well, that's-
 There are always what you go from quantum physics to dynamics to atomic physics to now atomic with nuclear physics, which is what's unlocking all the keys. The nuclear physics or and biological physics are what's unlocking the keys. When you look at them, it's talking about a paralleling universe, positive and negative, alternating things because the yin and yang. Well, the fact that there is this side and then there is the spiritual side, and how we deal with both sides as the intellectual side makes it positive. You have a proton, electron, and a neutron, and our middle place is the neutron. A positive is the is the spiritual, our negative is the earth nature. Then when you look at yourself as that, you really get a grip on the dynamics of how very specific and defined that this integrated universe operates.
 
 [01:31:38] Art Bell:  
-All right, here's a really good one for you. Then,
+All right, here's a really good one for you then. Do you think-
 
-[01:31:40] Art Bell:  
-Do you think do you think it possible, Dannion, that science will ever hard science? Now, I'm talking about just might, and wouldn't it be strange breach scientifically that that barrier that can only now be reached by I guess dying and going to another universe or going to wherever we're going? Could science suddenly make that breakthrough?
+[01:31:40] Dannion Brinkley:  
+Lay it on me.
+
+[01:31:41] Art Bell:  
+Do you think it possible, Dannion, that science will ever hard science? Now, I'm talking about just might, and wouldn't it be strange breach scientifically that that barrier that can only now be reached by I guess dying and going to another universe or going to wherever we're going? Could science suddenly make that breakthrough?
 
 [01:32:09] Dannion Brinkley:  
 And well, when you look at sciences in the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that we're going to.
@@ -1115,10 +1124,10 @@ What do you see between now and 2004?
 Who, Barbara?
 
 [01:43:22] Art Bell:  
-No, you. What do you see between now and 2004?
+No, you. What do you see between now and 2004? You said you do see-
 
 [01:43:25] Dannion Brinkley:  
-You said you do see some of the wildest stuff in the world, but I see the potential for us as a group, we the baby boomers, a potential group of spiritual warriors that came here that can really change the course of history towards spirituality. And because we must face our own realities, I uniquely among others have seen how the system works and what the reward system is, and why I write and what I talk about is, listen, guys, we're out here and we're going to deal with these things whether we want to or not. We might as well deal with them as they truly are in the spiritual context, which makes everything else less as painful.
+I see some of the wildest stuff in the world, but I see the potential for us as a group, we the baby boomers, a potential group of spiritual warriors that came here that can really change the course of history towards spirituality. And because we must face our own realities, I uniquely among others have seen how the system works and what the reward system is, and why I write and what I talk about is, listen, guys, we're out here and we're going to deal with these things whether we want to or not. We might as well deal with them as they truly are in the spiritual context, which makes everything else less as painful.
 
 [01:44:06] Art Bell:  
 All right, well-
@@ -1204,12 +1213,16 @@ Hi. Yes. Good evening, both you gentlemen. You know, I, on the other hand, reall
 Yes, the mind aware. But you know people feel this enormous amount of love and that's how they describe it. What they don't really, really realize is they're feeling themselves for the first time, you know, in about 70 or 80 years.
 
 [01:49:15] Caller 4 (Jack):  
-Yes, and another thing that that you are in agreement with this book from the eighth century is is that the mind does not die. And I have one simple question to ask you, basically, and what will help or me.
+Yes, and another thing that that you are in agreement with this book from the eighth century is is that the mind does not die. And I have one simple question to ask you, basically, and what will help us or me when-
 
-[01:49:30] Dannion Brinkley:  
+[01:49:31] Dannion Brinkley:  
 Hospice work.
 
-When we die, what helps a person when they die? Hospice work. Listen to me, Jack. To go today and become a hospice volunteer and to read chapter 9. Just go to the bookstore and just read chapter 9 in in *At Peace in the Light* and try the technique. You will all of a sudden have begun to create the greatest position for you to open up your consciousness when you're dealing with an issue of a person leaving this world. They're having it and they talk about their life and you listen. You both have panoramic life reviews. You assisting them in having one before they go to the other side. They in that same moment are assisting you in reviewing your life compared to theirs-that is one of the greatest, most awesome learning experiences for somebody in our generation to come. Because we're not going to have to deal with our moms and dads, we're going to deal with our brothers and sisters, and then maybe even ourselves.
+[01:49:32] Caller 4 (Jack):  
+When we die? What helps a person when they die?
+
+[01:49:35] Dannion Brinkley:  
+Hospice work. Listen to me, Jack. To go today and become a hospice volunteer and to read chapter 9. Just go to the bookstore and just read chapter 9 in in *At Peace in the Light* and try the technique. You will all of a sudden have begun to create the greatest position for you to open up your consciousness when you're dealing with an issue of a person leaving this world. They're having it and they talk about their life and you listen. You both have panoramic life reviews. You assisting them in having one before they go to the other side. They in that same moment are assisting you in reviewing your life compared to theirs-that is one of the greatest, most awesome learning experiences for somebody in our generation to come. Because we're not going to have to deal with our moms and dads, we're going to deal with our brothers and sisters, and then maybe even ourselves.
 
 [01:50:28] Art Bell:  
 But can another person do the kind of work you're doing without having experienced what?
@@ -1347,7 +1360,13 @@ I do agree with that.
 Okay, go ahead.
 
 [02:00:13] Caller 6 (Peggy):  
-I mean, there's nothing. You know, there's death. It's not the worst thing in the world. Oh, it is not. Some of the poor existence. Some of these people have to suffer through. Now, when you had your near-death experience, when you talked about seeing the people that you had encountered, now, where what about the people that you had joy with? You know, the happy times.
+I mean, there's nothing. You know, there's death. It's not the worst thing in the world.
+
+[02:00:17] Dannion Brinkley:  
+Oh.
+
+[02:00:18] Caller 6 (Peggy):  
+It is not. Some of the poor existence. Some of these people have to suffer through. Now, when you had your near-death experience, when you talked about seeing the people that you had encountered, now, where what about the people that you had joy with? You know, the happy times.
 
 [02:00:37] Dannion Brinkley:  
 I had that too, but I had both of those. I just didn't have a lot of those the first time. You know, I didn't have a lot of being nice to people in the first near-death experience.

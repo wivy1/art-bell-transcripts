@@ -266,9 +266,15 @@ From the High Desert. Good morning, everybody. My guest is Whitley Strieber. We'
 In many ways, the asteroid missing under those circumstances would be the second greatest catastrophe in human history. Yes, certainly it would. There would be a hangover, I think, to end all hangovers at that point.
 
 [00:23:45] Art Bell:  
-Lots of regrets, lots of broken marriages. I can consider all kinds of possibilities, and I'm sure that would all occur. I'm very interested in what human behavior would be like given a week or two, or even a month of warning. Of course, our military would be out there doing the best they could. Yes.
+Lots of regrets, lots of broken marriages. I can consider all kinds of possibilities, and I'm sure that would all occur. I'm very interested in what human behavior would be like given a week or two, or even a month of warning. Of course, our military would be out there doing the best they could.
 
 [00:24:05] Whitley Strieber:  
+Yes.
+
+[00:24:06] Art Bell:  
+Uh, w-
+
+[00:24:06] Whitley Strieber:  
 Well, maybe they wouldn't.
 
 [00:24:07] Art Bell:  
@@ -532,7 +538,13 @@ Yes. Well, it's not known until now, Whitley, but this has been nagging at me fo
 Well, I'm glad you did, Art. I encouraged you to before, you know, and-
 
 [00:49:49] Art Bell:  
-Glad. Well, I did. It's been a very, very, very great deal of work, but it nagged at me. It's something I had to do. I said I wasn't going to write another book, but this nagged at me so hard, it was in there and it had to get out, and so I started work on it. And it's a significant book in 330 or 40 pages. It's going to be a big book, and it documents what I think is going on. I still don't know where it's leading. Maybe it's leading to an asteroid hit. Maybe it's leading to a giant social disruption. Maybe it's leading to a virus that'll get let loose. But I just, I know in my gut, my heart, my head, that something's coming, Whitley.
+Well,
+
+[00:49:49] Whitley Strieber:  
+Glad.
+
+[00:49:50] Art Bell:  
+I did. It's been a very, very, very great deal of work, but it nagged at me. It's something I had to do. I said I wasn't going to write another book, but this nagged at me so hard, it was in there and it had to get out, and so I started work on it. And it's a significant book in 330 or 40 pages. It's going to be a big book, and it documents what I think is going on. I still don't know where it's leading. Maybe it's leading to an asteroid hit. Maybe it's leading to a giant social disruption. Maybe it's leading to a virus that'll get let loose. But I just, I know in my gut, my heart, my head, that something's coming, Whitley.
 
 [00:50:31] Whitley Strieber:  
 It can't go on this way. It's- we are in a society that can't prosper without expanding at a time when expansion is beginning to become impossible, and therefore things have got to change.
@@ -769,15 +781,33 @@ Mucous membranes and things, as Linda has pointed out.
 Right.
 
 [01:17:20] Whitley Strieber:  
-And obviously, somebody is looking for something, and it obviously-I agree with you completely. What a ridiculous thing for the military to go sneaking out in the middle of the night to do this when they could just buy the cattle now easily.
+And obviously, somebody is looking for something, and it obviously-I agree with you completely. What a ridiculous thing for the military to go sneaking out in the middle of the night to do this when they could just buy the cattle
 
 [01:17:37] Art Bell:  
-Now there have-
+Now there-
 
-[01:17:38] Whitley Strieber:  
-Or even have them donated by simply asking the ranchers and saying it was necessary for the national-
+[01:17:37] Whitley Strieber:  
+So easily.
+
+[01:17:38] Art Bell:  
+Now there have been-
+
+[01:17:39] Whitley Strieber:  
+Or even have them donated by simply
+
+[01:17:40] Art Bell:  
+Absolutely.
+
+[01:17:41] Whitley Strieber:  
+Asking the ranchers and saying
 
 [01:17:42] Art Bell:  
+Absolutely.
+
+[01:17:42] Whitley Strieber:  
+It was necessary for the national-
+
+[01:17:43] Art Bell:  
 Now there have been reports, Whitley, of helicopters in these areas either responding to what's happening because there is something in the air, some object in the air, or we know about it and it's being done with our cooperation.
 
 [01:17:59] Whitley Strieber:  
@@ -892,10 +922,10 @@ Hey, Art, I just wanted to say from everybody in Middle Tennessee, we regard you
 I thank you.
 
 [01:30:27] Caller 1:  
-I had one thing to say. A while back, I took a in vitro chemistry course, and on in there, the professor talked about that there's a basic formula in nature itself that nature, whether it's radioactivity or bacteria in a petri dish, there's a basic curve, and it's I think he called it the bell curve, where things grow geometrically to a point and then they stop or they severely diminish and taper off, and this is true throughout the course of any kind of scientific study. I'm sure Whitley,
+I had one thing to say. A while back, I took a in vitro chemistry course, and on in there, the professor talked about that there's a basic formula in nature itself that nature, whether it's radioactivity or bacteria in a petri dish, there's a basic curve, and it's I think he called it the bell curve, where things grow geometrically to a point and then they stop or they severely diminish and taper off, and this is true throughout the course of any kind of scientific study. I'm sure Whitley, um-
 
-[01:31:05] Whitley Strieber:  
-That's right. It is true, and it tells us that there is going to be a mechanism that reduces the human population at some point when we trip that wire, wherever it is.
+[01:31:07] Whitley Strieber:  
+Yeah, that's right. It is true, and it tells us that there is going to be a mechanism that reduces the human population at some point when we trip that wire, wherever it is.
 
 [01:31:15] Caller 1:  
 Yes, and one thing this professor said was that we are right there at that kind of point of no return, kind of diminishing return point where all of a sudden major changes come about. I mean, I'm talking like 15 to 25 years, and that's what the professor said.
@@ -1600,7 +1630,13 @@ Well, I think I have one in my left ear.
 All right, hold that thought, Whitley. We're at the bottom of the hour, and since you mentioned the age of Aquarius, I'll let that take us through the bottom of the hour. Then we'll talk about that implant. From the High Desert, this is the American CBC Radio Network. I'm Art Bell. Stay right where you are. There's more to happen before this night is over.
 
 [02:25:24] Art Bell:  
-Once again, here I am. Good morning, everybody. It's great to be here. My guest is Whitley Strieber, and I'm going to have a couple of really interesting questions for him in a moment. I think we need to reflect on a couple of past shows, or at least get comment on them, so we will be doing that. Stand by for that, and I think you know the show that I am referring to. So that coming up in a moment. More as we continue with discussion of all sorts of interesting things of global interest. How about that? Now, again, reminding you, we're in a chat room. If you would like to join us, it's America Online. All you do is go on AOL, reach up there, click on keyword, enter keyword Art Bell, A-R-T-B-E-L-L. That's my name. It will take you to the appropriate area. Then clicking- click on the Grassy Knoll chat room, and in you will come, and you will find all kinds of people in there saying all kinds of things about what we're talking about and more. And I'm in there watching the comments roll by. All right, now, Whitley, can't let this night go without asking you about that incredible program you did with me. Yes. Shortly- you'll recall during that program, you suggested as a possible compromise that he take the photographs that he claims to have on film and submit them not to the general public, but to perhaps a group of astronomers in Hawaii or elsewhere privately, to verify what he has. Shortly after that show, Professor Brown posted a statement saying he would not allow examination of any of the physical evidence. And you recall during the show he said he would consider it. So I wanted to get your thoughts on that whole thing now that we're down line from it a bit.
+Once again, here I am. Good morning, everybody. It's great to be here. My guest is Whitley Strieber, and I'm going to have a couple of really interesting questions for him in a moment. I think we need to reflect on a couple of past shows, or at least get comment on them, so we will be doing that. Stand by for that, and I think you know the show that I am referring to. So that coming up in a moment. More as we continue with discussion of all sorts of interesting things of global interest. How about that? Now, again, reminding you, we're in a chat room. If you would like to join us, it's America Online. All you do is go on AOL, reach up there, click on keyword, enter keyword Art Bell, A-R-T-B-E-L-L. That's my name. It will take you to the appropriate area. Then clicking- click on the Grassy Knoll chat room, and in you will come, and you will find all kinds of people in there saying all kinds of things about what we're talking about and more. And I'm in there watching the comments roll by. All right, now, Whitley, can't let this night go without asking you about that incredible program you did with me.
+
+[02:26:54] Whitley Strieber:  
+Yes.
+
+[02:26:55] Art Bell:  
+Shortly- you'll recall during that program, you suggested as a possible compromise that he take the photographs that he claims to have on film and submit them not to the general public, but to perhaps a group of astronomers in Hawaii or elsewhere privately, to verify what he has. Shortly after that show, Professor Brown posted a statement saying he would not allow examination of any of the physical evidence. And you recall during the show he said he would consider it. So I wanted to get your thoughts on that whole thing now that we're down line from it a bit.
 
 [02:27:38] Whitley Strieber:  
 Well, I'm still very saddened by the whole event, and I don't really understand what went on. Except I can't see any reason why he wouldn't have given the- why not simply give it to an astronomer of his own choice? The other thing about it that's always kind of bothered me ever since this whole business began was the fact that the pictures were alleged to be on rolls of film.
@@ -1666,10 +1702,13 @@ And will not.
 The fraud is that there is therefore nothing unusual about that comet, and that's not true. I think there is something unusual about the comet. I just don't know what it is, and there's no way to get any information because if you think that the Hubble has not published many pictures of the comet, no one has since its return. We're going to have to wait and see when the amateurs begin to get good photography of it. I must say I was surprised at the small number of amateur astronomers who appear to be willing to get up early in the morning, which is when you have to go out to look at it. Now,
 
 [02:31:17] Art Bell:  
-Well, they all know that it's going to be rising higher. I'm suffering. I've got a wonderful telescope here. Whitley, and I'm suffering because I have this mountain range between me and Las Vegas, and until the comet gets high enough in the sky, I'm dead in the water here.
+Well, they all know that it's going to be rising higher. I'm suffering. I've got a wonderful telescope here. Whitley, and I'm suffering because I have this mountain range
 
 [02:31:27] Whitley Strieber:  
 Yeah.
+
+[02:31:27] Art Bell:  
+Between me and Las Vegas, and until the comet gets high enough in the sky, I'm dead in the water here.
 
 [02:31:33] Whitley Strieber:  
 You're gonna need a—you're gonna need another couple of weeks at least.
@@ -2058,7 +2097,13 @@ I doubt it. I'm being honest with you. I doubt it. Yeah, it is unfortunate, and 
 When you're using the term disinformation as opposed to misinformation,
 
 [02:49:30] Art Bell:  
-I'm saying that something was intentionally done, and I'm not shying away from it. In other words, that photograph was fraudulent. Period. Fraudulent. Okay. Okay. To me, that's intentional. It's a willful piece of disinformation.
+I'm saying that something was intentionally done, and I'm not shying away from it. In other words, that photograph was fraudulent. Period. Fraudulent.
+
+[02:49:40] Caller 18 (Linda):  
+Okay.
+
+[02:49:41] Art Bell:  
+Okay. To me, that's intentional. It's a willful piece of disinformation.
 
 [02:49:48] Caller 18 (Linda):  
 Okay, I follow your distinction.
@@ -2067,13 +2112,7 @@ Okay, I follow your distinction.
 That's as plain as I can put it.
 
 [02:49:52] Caller 18 (Linda):  
-Okay, and that's plain.
-
-[02:49:54] Art Bell:  
-Hey,
-
-[02:49:55] Caller 18 (Linda):  
-another question.
+Okay, and that's plain. Hey, another question.
 
 [02:49:56] Art Bell:  
 Yes.
@@ -2361,9 +2400,9 @@ Good morning, Art. Tim in Denver.
 Hi, Tim.
 
 [03:08:51] Caller 26 (Tim):  
-Ah, I just want to let you know the enthusiasm and anticipation your new book has created for
+Ah, I just want to let you know the enthusiasm and anticipation your new book has created for us.
 
-[03:08:57] Art Bell:  
+[03:08:58] Art Bell:  
 Well, what else could it have been, Tim?
 
 [03:08:59] Caller 26 (Tim):  

@@ -2297,10 +2297,10 @@ Or should I say a stampede?
 It depends on which community receives the information. There's a lot of Islamic communities that I believe would be driven to further insurrection and further violence.
 
 [02:43:20] Art Bell:  
-Well, oh, Jimmy, that's not too big a reach.
+Well, oh, gee, that's not too big a reach.
 
-[02:43:23] William McDonald:  
-Perfectly acceptable in Southern California.
+[02:43:21] William McDonald:  
+By the same information that might be perfectly acceptable in Southern California.
 
 [02:43:25] Art Bell:  
 That's not too big a reach, considering 50 people were just burned to death and killed because somebody suggested that somebody's God might not mind Miss World contest or whatever they are.

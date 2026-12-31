@@ -499,7 +499,7 @@ I want to ask you about asteroids because, of course, there was just this big mo
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:10] Art Bell:  
-It is indeed my affiliate, Los Angeles KABC. Earlier in the day, called up and tried to verify the rumor that Art Bell was dead. They actually called up and said, "Is it true? Is Art dead?" No, I'm not dead. Close, but not dead. I have had an illness which was the birth of which occurred on the airplane that I took, I believe, back from Mexico. If you count the days back, the germination period is absolutely perfect. So I'm going to have quite a bit to say about airliners, and their recirculating air. I have a guest at the moment. His name is Jim Forbes, and he's really a nice guy. He is the senior correspondent for Strange Universe, which covers a lot of topics, very much like the ones I cover here. We travel a lot of the same roads, and in a moment, during my delirium, I did digest Asteroid, the movie, the other night. I have some comments on Asteroid. Some of them a little bit harsh, I suppose. I mean, I really hate it when I'm sick. I have nothing to do around the house, nothing, and I'd really rather be on the air, but I was too sick to be on the air. Maybe I am tonight. I don't know. But I watched, and maybe this affected the way I watched this movie. But I watched Asteroid, and I thought it was really a cool premise. The special effects were superb, absolutely excellent for television, particularly good. But then they got off on this tangent of this little kid. Remember the little kid in the second part of the movie? They spent all the time looking for this little kid who didn't have enough common sense to stay with his grandfather, who had fallen into a pit. By the time it was all over, this this toward the end, this little kid was actually at Ground Zero. He had managed to make his annoying little feet take him to Ground Zero, right in the middle of the crater, and here he was hanging on somehow in the worst possible position, about to fall in the crater. And I was so upset, I was ready to throw him in the crater. I'd been there. Go ahead, step on his hands. Let the little guy go down there and burn to a crisp. He deserves it. See, I was in a foul mood. Otherwise, it was a great movie. Jim, did did you did you see that?
+It is indeed my affiliate, Los Angeles KABC. Earlier in the day, called up and tried to verify the rumor that Art Bell was dead. They actually called up and said, "Is it true? Is Art dead?" No, I'm not dead. Close, but not dead. I have had an illness which was the birth of which occurred on the airplane that I took, I believe, back from Mexico. If you count the days back, the germination period is absolutely perfect. So I'm going to have quite a bit to say about airliners, and their recirculating air. I have a guest at the moment. His name is Jim Forbes, and he's really a nice guy. He is the senior correspondent for Strange Universe, which covers a lot of topics, very much like the ones I cover here. We travel a lot of the same roads, and in a moment, during my delirium, I did digest Asteroid, the movie, the other night. I have some comments on Asteroid. Some of them a little bit harsh, I suppose. I mean, I really hate it when I'm sick. I have nothing to do around the house, nothing, and I'd really rather be on the air, but I was too sick to be on the air. Maybe I am tonight. I don't know. But I watched, and maybe this affected the way I watched this movie. But I watched Asteroid, and I thought it was really a cool premise. The special effects were superb, absolutely excellent for television, particularly good. But then they got off on this tangent of this little kid. Remember the little kid in the second part of the movie? They spent all the time looking for this little kid who didn't have enough common sense to stay with his grandfather, who had fallen into a pit. By the time it was all over, this this toward the end, this little kid was actually at Ground Zero. He had managed to make his annoying little feet take him to Ground Zero, right in the middle of the crater, and here he was hanging on somehow in the worst possible position, about to fall in the crater. And I was so upset, I was ready to throw him in the crater. I'd been there. Go ahead, step on his hands. Let the little guy go down there and burn to a crisp. He deserves it. See, I was in a foul mood. Otherwise, it was a great movie. Jim, did you see that?
 
 [00:44:47] Jim Forbes:  
 I- No, I missed it. But now I'm sorry I did.
@@ -1254,7 +1254,7 @@ In passing, you mentioned the '52 Chevy.
 Oh yes.
 
 [01:25:55] Caller 8 (Rick):  
-Ah, can they get those films from the police? Can-
+Ah, can they get those films from the police? Can Strange Universe?
 
 [01:26:01] Art Bell:  
 Jim? Do you know about? Have you heard about this story, Jim?
@@ -1818,7 +1818,7 @@ And hello, Mr. Forbes.
 Hello.
 
 [01:50:57] Caller 15:  
-I've got some comments and some suggestions for you.
+Say, I've got some comments and some suggestions for you.
 
 [01:51:00] Jim Forbes:  
 Terrific.
@@ -1880,8 +1880,17 @@ I'm from- I'm Pat from Burbank, California.
 [01:54:31] Art Bell:  
 Yes, Pat.
 
-[01:54:31] Jim Forbes:  
-Around the corner from us. I'm sorry. That's around the corner from us.
+[01:54:32] Caller 16 (Pat):  
+And-
+
+[01:54:32] Jim Forbes:  
+Around the corner from us.
+
+[01:54:34] Caller 16 (Pat):  
+I'm sorry?
+
+[01:54:35] Jim Forbes:  
+That's around the corner from us.
 
 [01:54:36] Caller 16 (Pat):  
 Oh, great! I'm in beautiful downtown Burbank here. I have two proposals for you. One, the particle beam that was talked about on your show the other night. That they aimed at a mountain, and when they saw that it made it totally disappear forever, as the words were, they destroyed it and buried the notes. I'd like to see a story done on that. And the other thing I'd like to ask is, I'm kind of tired of all talk and no action radio. I'd like to propose the Art Bell War Room.

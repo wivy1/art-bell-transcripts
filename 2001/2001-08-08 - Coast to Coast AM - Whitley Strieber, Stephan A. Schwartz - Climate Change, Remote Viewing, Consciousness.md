@@ -253,7 +253,13 @@ Well, if that happens, then or anywhere, it's not just in the Midwest. If it
 If that's worldwide, I'm selfishly thinking of the effect on the U.S., of course.
 
 [00:20:04] Whitley Strieber:  
-On the U.S. Well, the first effect would be that we would soon our own grain reserves would get depleted, and if we couldn't buy grain from abroad, would we have to go get it and force them to give it to us?
+On the U.S.
+
+[00:20:05] Art Bell:  
+Yeah, sure.
+
+[00:20:05] Whitley Strieber:  
+Well, the first effect would be that we would soon our own grain reserves would get depleted, and if we couldn't buy grain from abroad, would we have to go get it and force them to give it to us?
 
 [00:20:18] Art Bell:  
 I would presume the possibility of the grain belt moving north toward Canada. Would you think that might occur?
@@ -613,7 +619,13 @@ That's right, exactly. I mean, sure, it's true. We don't have some of the sensit
 Still, fair to say, the average dot-commer would be bear meat.
 
 [00:58:55] Stephan A. Schwartz:  
-Well, he would certainly be bear meat in that context, but he may be the guy who gets who figures out the code that solves the problem or that creates the next word of the code.
+Well, he would certainly be bear meat in that context,
+
+[00:58:57] Art Bell:  
+Yes.
+
+[00:58:57] Stephan A. Schwartz:  
+But he may be the guy who gets- who figures out the code that solves the problem or that creates the next word. I mean, you know.
 
 [00:59:03] Art Bell:  
 Indeed, indeed, sure. Do you think that it's generally in our modern world, just restricting your comments for a modern world?
@@ -804,11 +816,20 @@ The very strength of the idea.
 [01:14:48] Stephan A. Schwartz:  
 Yeah, and the strength of the people, the people who were willing. You know, I interviewed years ago. I interviewed a bunch of people. I was writing a piece, and I interviewed a bunch of people who had been involved in the Salt Riots. And if you remember that the British wouldn't let the Indians make salt without paying a tax on it, right? And so, to stop this, to break this, because the poor people couldn't afford it, he trained Gandhi, trained a whole, essentially, an army of people, and they would they walked forward, and they were struck down by these Indian troops commanded by British officers who had bamboo staffs, and the women would pull them away and bind up their heads, and the next eighteen or whatever it was would walk forward, and they too would be struck to the ground, and this went on for a long while, and all of a sudden, then these people reported the Indians. All of a sudden, the troops turned essentially to the officers and said they looked at what they were doing. There were now enough people that it was clear what they were doing. These people were not resisting.
 
+[01:15:47] Art Bell:  
+We can no longer do it.
+
 [01:15:47] Stephan A. Schwartz:  
-They said, "We're not going to go forward. We're not going to do the same thing."
+And they said, "We're not going to go for-
 
 [01:15:48] Art Bell:  
-We can no longer do it, right?
+Yeah.
+
+[01:15:49] Stephan A. Schwartz:  
+We're just not going to do the same thing."
+
+[01:15:49] Art Bell:  
+Can no longer do it, right.
 
 [01:15:51] Stephan A. Schwartz:  
 And so, I mean, when you think about that, the power of beingness. If you look at how all major social change occurs, you find out it always gets down to one or two people, and who attract a small group, and it's these small groups that cause massive change, either for good or ill.
@@ -1102,16 +1123,10 @@ Sure.
 So just taking that as the wake-up call, and that comment I made earlier about you could build enough wind farms in three states to power all the electrical needs of the United States, I actually believe, and I think that it's beginning to prove out, that doing things that work with large global natural systems actually end up being the most efficient way to do the job, and they end up being the most profitable way to do the job. You just have to have a slightly longer-term view. You know, we don't have any problem spending hundreds of billions of dollars building a weapons system for an attack that is highly improbable. But that same amount of money, if it were put into alternative energy, for instance, would transform not only the energy package that we deal with, but would also transform the climate. We can do things in a good way. We don't have to do bad things. We our technology is sufficient that we can make different choices, and the and it's going to take citizen involvement. That you know, it really gets down to individual choices. If you buy an SUV, I hate to say this, but if you buy an SUV, you are not serious about energy, because it's a ridiculously consuming gas consuming vehicle, and you ought to be pressuring the companies that make those things to produce better mileage. I mean, we know how to do this. We just have not made a political priority out of it, and that's because as individual citizens, we are not willing to get up and stand up and be counted. That's it.
 
 [01:45:47] Art Bell:  
-What's going to take?
+What's it gonna take? Well, I-
 
-[01:45:48] Stephan A. Schwartz:  
-Well, I-
-
-[01:45:49] Art Bell:  
-What's going to take?
-
-[01:45:50] Stephan A. Schwartz:  
-You're going to have to, you, metaphorically, all of us. We're going to have to hurt enough. Look at what happened in California.
+[01:45:49] Stephan A. Schwartz:  
+What's it gonna take? You're going to have to, you, metaphorically, all of us. We're going to have to hurt enough. Look at what happened in California.
 
 [01:45:56] Art Bell:  
 Yeah, but look at human nature. I mean, as long as you can go get the price, gas has fallen again, right? If it got up to the predicted $3 a gallon in Chicago over the summer, which it didn't, the screeching and screaming would be incredible. And I really think that it didn't go to those prices precisely because they knew the level of noise, political pressure would be so great that they would be forced to change.
@@ -1123,10 +1138,10 @@ Yes, that's correct. I think you're correct, and I also think you could see in V
 I guess I'm a compromise. In other words, I'm an energy pig. There's no question about it. I have enough electronics around to sink a ship.
 
 [01:47:36] Stephan A. Schwartz:  
-Yeah,
+Yeah, so do we all.
 
-[01:47:36] Art Bell:  
-I'm just so we all. It's my hobby, but on the other hand, I also went out and spent a whole bunch of money on solar panels and wind generators, which I had in my backyard, and so I generate the lion's share of my own energy.
+[01:47:37] Art Bell:  
+You know, it's- it's my hobby, but on the other hand, I also went out and spent a whole bunch of money on solar panels and wind generators, which I had in my backyard, and so I generate the lion's share of my own energy.
 
 [01:47:48] Stephan A. Schwartz:  
 Then you're doing okay. No one says we have to go back to living in log cabins. Trust me, particularly women, you don't want to go back and live in log cabins. I've been looking at what it was like to live in a log cabin, and, believe me, you don't want to do it. It's very tough.
@@ -1222,13 +1237,31 @@ And it turned out they were just spot on. I mean, this is not we're not talking 
 Well, I have over the years of interviewing so many remote viewers. I have certainly come to the point where I believe it's absolutely true. I just
 
 [01:57:38] Stephan A. Schwartz:  
-Oh, remote viewing me?
+Oh, remote viewing?
 
-[01:57:39] Art Bell:  
-Oh, yes. I simply though cannot understand fully or a grasp, I guess, and I've heard it all. Believe me, that conceptually, how it occurs, yes, and why it can't be measured. I mean, what can be measured? Well, you can put somebody in a Faraday cage; it doesn't matter. I mean,
+[01:57:38] Art Bell:  
+For the life of me. Oh, yes.
 
-[01:58:00] Stephan A. Schwartz:  
-Oh, you mean measured in like you're going to put an electrode on them, like an EKG, and that there'll be a readout?
+[01:57:39] Stephan A. Schwartz:  
+Oh, yeah.
+
+[01:57:40] Art Bell:  
+I simply though cannot understand fully or a grasp, I guess, and I've heard it all. Believe me, that conceptually, how it occurs.
+
+[01:57:52] Stephan A. Schwartz:  
+How what occurs? Remote viewing occurs?
+
+[01:57:52] Art Bell:  
+And why- yes, and why it can't be measured. I mean, you-
+
+[01:57:55] Stephan A. Schwartz:  
+What can be measured?
+
+[01:57:56] Art Bell:  
+Well, you can put somebody in a Faraday cage; it doesn't matter. It-
+
+[01:57:59] Stephan A. Schwartz:  
+Yeah, we- oh, you mean measured in like you're going to put an electrode on them, like an EKG, and that there'll be a readout?
 
 [01:58:05] Art Bell:  
 Absolutely.
@@ -1534,12 +1567,15 @@ And he doesn't talk much about Pat Price, but what he does say about Pat Price i
 Yeah,
 
 [02:25:16] Caller 2 (John):  
-And how that you know might facilitate out-of-body experiences and what information you might have on that.
+And how that you know might facilitate out-of-body experiences and what information you might have on that. And-
 
 [02:25:23] Art Bell:  
-All right,
+All right.
 
 [02:25:23] Caller 2 (John):  
+Okay, I'll get off and listen.
+
+[02:25:23] Stephan A. Schwartz:  
 That's several questions.
 
 [02:25:25] Art Bell:  
@@ -1714,7 +1750,13 @@ That's one part. The other part is there's just been a paper published. These tw
 It's the rain of life.
 
 [02:42:06] Stephan A. Schwartz:  
-That's right. It's a little. And what does life need? It needs water. So what? What this research suggests to us is that the planets are moving. Everything in the universe is moving through this gentle rain of ice crystals and the little simple programs, the little life transmuters that have the capacity to take in inorganic materials and turn them into life. That I think is one of the most enchanting images that we have. And the question you have to ask is, how did that get set in motion? You see, when people think about oh, life came from Mars or whatever, that's really not. I don't believe. I would suggest not asking the right question. The real question is how did the whole thing get started? And what this is now talking about with his research is these little clumps of bacteria come down and set in motion the process, because all life on this planet share an enormous amount of similarities. I mean, you have about 50% of the same genetic material as a flatworm, and the reason that's true is that there are certain things that cells do, and they all do them the same way. And so you only have to do it. It got worked out one way, and everybody pretty much does it at the cellular level.
+That's right. It's a little- and what does life need? It needs water.
+
+[02:42:11] Art Bell:  
+Mm-hmm.
+
+[02:42:11] Stephan A. Schwartz:  
+So what- what this research suggests to us is that the planets are moving. Everything in the universe is moving through this gentle rain of ice crystals and the little simple programs, the little life transmuters that have the capacity to take in inorganic materials and turn them into life. That I think is one of the most enchanting images that we have. And the question you have to ask is, how did that get set in motion? You see, when people think about oh, life came from Mars or whatever, that's really not. I don't believe. I would suggest not asking the right question. The real question is how did the whole thing get started? And what this is now talking about with his research is these little clumps of bacteria come down and set in motion the process, because all life on this planet share an enormous amount of similarities. I mean, you have about 50% of the same genetic material as a flatworm, and the reason that's true is that there are certain things that cells do, and they all do them the same way. And so you only have to do it. It got worked out one way, and everybody pretty much does it at the cellular level.
 
 [02:43:34] Art Bell:  
 Right. Well, then a logical extension of that, Stephan, would suggest then that life would be common, a very common thing throughout the universe, right?
