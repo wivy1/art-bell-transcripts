@@ -613,7 +613,7 @@ So my first job, before even found what this was to determine if it continued. S
 You suggested you might not be worthy of the experience that this imparts. The rabbi that you have been working with, presumably. Speaking for him, he would be. Has he tried it?
 
 [01:06:05] Stan Tenen:  
-No, actually, one is the large number of rabbis I'm working with, and plus people in academia and in the sciences. No, no one that I know of has tried it for a couple of reasons. One, this is still work in progress. We are not certain of all the gestures, and we're not certain of how to use them all. So there's a good deal more needs to be done before anybody goes deeply into this. A number of people have tried it to some extent and have reported extraordinary results that are indicative that what we're doing is correct.
+No, actually, one, there's a large number of rabbis I'm working with, and plus people in academia and in the sciences. No, no one that I know of has tried it for a couple of reasons. One, this is still work in progress. We are not certain of all the gestures, and we're not certain of how to use them all. So there's a good deal more needs to be done before anybody goes deeply into this. A number of people have tried it to some extent and have reported extraordinary results that are indicative that what we're doing is correct.
 
 [01:06:34] Art Bell:  
 Like what?
