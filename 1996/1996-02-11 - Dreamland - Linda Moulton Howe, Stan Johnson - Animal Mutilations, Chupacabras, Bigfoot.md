@@ -991,7 +991,7 @@ Well, then what is it?
 It's a it's observation dome. The big dome. People live inside of Mars. They don't live on Mars.
 
 [00:38:55] Art Bell:  
-People live inside of Mars.
+People live inside of Mars?
 
 [00:38:56] Stan Johnson:  
 Inside of Mars. There's a 475 mile an hour wind goes around there. Acid dust blows acid dust. It twirls around there 24 hours a day. I'm amazed at that.
@@ -1484,7 +1484,7 @@ Oh, I'm.
 It it would not have any relationship that we understand to where we are now in the third.
 
 [00:56:28] Caller 7:  
-Exactly, or really four dimensions, including time. It'd be like a two-dimensional creature trying to comprehend a three-dimensional creature, which is totally impossible. I mean, it's not perceivable to the human mind. I mean, well, the three-dimensional being. And another thing, what he's describing is hyperspace traveling. You know, from like at such far distances, in you know such little amount of time, vortices and such.
+Exactly, or really four dimensions, including time. It'd be like a two-dimensional creature trying to comprehend a three-dimensional creature, which is totally impossible. I mean, it's not perceivable to the human mind. I mean, well, the three-dimensional being. And another thing, what he's describing is hyperspace traveling. You know, from like at such far distances and, you know, such a little amount of time, vortices and such.
 
 [00:56:54] Art Bell:  
 Yes.
