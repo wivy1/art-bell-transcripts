@@ -173,7 +173,19 @@ Blasphemous and sacrilegious.
 Was there basis to these allegations?
 
 [00:15:06] Robert Morning Sky:  
-Well, in fact, there appears to be the pope himself, along with King Philip the Fair of France, trumped up some charges. And one of the things that came out of the trial was that these Templar Knights, the Holy Order, dedicated again to the Virgin Mary, I cannot stress how important that was. They actually were accused of and admitted to having in their possession the very mysterious head. It was known as Baphomet, and they the Templar Knights are a very interesting paradox in that a very holy, religious, very strict and disciplined order of monks who suddenly seemed to, after 200 years, seem to have turned on the entire Christian faith and, in particular, in the church. What has since transpired? And there are several authors who, and I've got to give a lot of credit to Baigent, Leigh, and Lincoln, gentlemen who wrote *Holy Blood, Holy Grail*, *Messianic Legacy*. They researched it and they discovered that apparently the Templar Knights were very well aware and seemed to have some sort of documented evidence that showed that. And well, here we go with your readers or your listeners. I'm sure some will get upset, but there was documentary evidence that Jesus did not, in fact, die on the cross, but that he survived. And apparently, what the Templar Knights were doing were having the truth that Jesus was still alive. And in fact, let's add some more logs to the fire. Jesus was married and had children. The children fled to France with their mother, and that in essence, there was an entire line, a lineage descended from Jesus, living in France. The Knights discovered this, pledged themselves; they had pledged themselves to the Holy Mother Mary, and in fact began to defend this lineage from Jesus. This in turn then prompted them to say, "Okay, wait a minute. If if Jesus is alive and if his excuse me if he lived and he has descendants, who better to sit on the throne and head up the church than a descendant? This then, of course, gives them reason to turn and deny the church, to deny the cross, because in fact Jesus didn't die. There, there, and so
+Well, in fact, there appears to be the pope himself, along with King Philip the Fair of France, trumped up some charges. And one of the things that came out of the trial was that these Templar Knights, the Holy Order, dedicated again to the Virgin Mary, I cannot stress how important that was. They actually were accused of and admitted to having in their possession the very mysterious head. It was known as Baphomet, and they the Templar Knights are a very interesting paradox in that a very holy, religious, very strict and disciplined order of monks who suddenly seemed to, after 200 years, seem to have turned on the entire Christian faith and, in particular, in the church. What has since transpired? And there are several authors who, and I've got to give a lot of credit to Baigent, Leigh, and Lincoln, gentlemen who wrote *Holy Blood, Holy Grail*, *Messianic Legacy*. They researched it and they discovered that apparently the Templar Knights were very well aware and seemed to have some sort of documented evidence that showed that. And well, here we go with your readers or your listeners. I'm sure some will get upset, but there was documentary evidence that Jesus did not, in fact, die on the cross, but that he survived. And apparently, what the Templar Knights were doing were having the truth that Jesus was still alive. And in fact, let's add some more logs to the fire. Jesus was married and had children. The children fled to France with their mother, and that in essence, there was an entire line, a lineage descended from Jesus, living in France. The Knights discovered this, pledged themselves; they had pledged themselves to the Holy Mother Mary, and in fact began to defend this lineage from Jesus. This in turn then prompted them to say, "Okay, wait a minute. If if Jesus is alive and if his excuse me if he lived and he has descendants, who better to sit on the throne and head up the church than a descendant? This then, of course, gives them reason to turn and deny the church,
+
+[00:17:30] Art Bell:  
+Mm.
+
+[00:17:30] Robert Morning Sky:  
+To deny the cross,
+
+[00:17:33] Art Bell:  
+Mm-hmm.
+
+[00:17:33] Robert Morning Sky:  
+Because in fact Jesus didn't die. There, there, and so
 
 [00:17:36] Art Bell:  
 I'm getting the picture,
@@ -182,10 +194,16 @@ I'm getting the picture,
 Right? So the Templar Knights, and again, there is documented evidence, there are historical records that not just I but several other people have been able to dig up that show that there was a line descended from Jesus, alive and well in France, and that the Templar Knights were aware of it. And this is, I mean, anybody who begins to look into this story has to be incredibly intrigued with you know the possibilities, not just in the past, but what happens if you know some of these descendants are still alive today.
 
 [00:18:07] Art Bell:  
-All right, so this script was sent to you to decipher, to translate, to decipher.
+All right, so this script was sent to you to decipher,
 
 [00:18:10] Robert Morning Sky:  
-Exactly. I had already done some research on these individuals and had sent this gentleman some information on them in the past, and he said, "Look, I have some new information. Take a look at it." And I did, and by going through a linguistic analysis and tying it in with some of the pieces that we had here, I I was I was extremely excited. I was beyond myself because one of the things that had always plagued me about these Templar Knights was it very curious, this very mysterious head that they were supposed to possess? It was a bearded head, according to most, and it had always bothered me. You know, it's one of those puzzles that sticks with you and you just won't let go, and it won't let go. And I had known about this for many years, and this new information allowed me to linguistically break down, in French, in Latin, and in the Egyptian, the identity of this mysterious head.
+Well-
+
+[00:18:10] Art Bell:  
+To translate, to decipher.
+
+[00:18:12] Robert Morning Sky:  
+I- Exactly. I had already done some research on these individuals and had sent this gentleman some information on them in the past, and he said, "Look, I have some new information. Take a look at it." And I did, and by going through a linguistic analysis and tying it in with some of the pieces that we had here, I I was I was extremely excited. I was beyond myself because one of the things that had always plagued me about these Templar Knights was it very curious, this very mysterious head that they were supposed to possess? It was a bearded head, according to most, and it had always bothered me. You know, it's one of those puzzles that sticks with you and you just won't let go, and it won't let go. And I had known about this for many years, and this new information allowed me to linguistically break down, in French, in Latin, and in the Egyptian, the identity of this mysterious head.
 
 [00:19:12] Art Bell:  
 All right, hold it, hold it right there, Robert. We're at the top of the hour. Relax. We'll be back to you. My guest is Robert Morning Sky. Back now to Robert Morning Sky. Robert, all right. We are we've been talking about the Templar Knights, which I understand has some connection, loose or otherwise, some say to the Freemasons. Is that correct?
@@ -1757,7 +1775,13 @@ Well, I thank thank you very much. You know, for the opportunity. It's obvious I
 It's massive.
 
 [02:09:11] Robert Morning Sky:  
-I'm astounded. I I'm just absolutely, you know, a surprise. But at the same time, I am so so pleased and heartened when I know that there are people that are out there who can listen to obviously what is controversial material and they can see that some of it makes sense, or at least perhaps I'm optimistic that they can see sense in it. But
+I'm astounded. I I'm just absolutely, you know, surprised. But at the same time, I am so so pleased and heartened
+
+[02:09:19] Art Bell:  
+Mm-hmm.
+
+[02:09:19] Robert Morning Sky:  
+When I know that there are people that are out there who can listen to obviously what is controversial material and they can see that some of it makes sense, or at least perhaps I'm optimistic that they can see sense in it. But
 
 [02:09:32] Art Bell:  
 Or at the very least sit out there and apparently, for the most part, listen with a very open mind.
@@ -2218,16 +2242,22 @@ Ah, what I think is really amazing. I listened to you all night long, and was Gr
 I began to discern the same thing. Graham, of course, more indirectly, but there's certainly a tie, isn't there?
 
 [02:33:33] Caller 38:  
-Yeah, and Graham seems to be going more towards religion now than what I would expect a scientist to do from the way he was talking and the way he was ending up saying we have to find ourselves and look for a true meaning. And I was raised a Catholic. And from what you are saying, Mister, I'll call him Bob at Moynsborough. Moyns, Moyns. I got it mixed up, but anyway, Mister
+Yeah, and Graham seems to be going more towards religion now than what I would expect a scientist to do from the way he was talking and the way he was ending up saying we have to find ourselves
+
+[02:33:47] Art Bell:  
+Mm-hmm.
+
+[02:33:47] Caller 38:  
+And look for a true meaning. And I was raised a Catholic. And from what you are saying, Mister, I'll call you Bob, 'cause that Morning Star, Morning... Morning what? I got it mixed up, but anyway-
 
 [02:34:03] Art Bell:  
-Morning.
-
-[02:34:05] Caller 38:  
 Mister Morning.
 
+[02:34:05] Caller 38:  
+Oh, Mister Morning.
+
 [02:34:05] Art Bell:  
-He's definitely Mister Morning.
+He's definitely Mister Morning right now.
 
 [02:34:07] Caller 38:  
 I didn't call him ghost though.

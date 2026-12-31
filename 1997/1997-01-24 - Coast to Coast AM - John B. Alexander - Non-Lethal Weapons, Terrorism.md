@@ -294,7 +294,13 @@ How do they do that?
 With great difficulty, and I'm very skeptical of the people who say they can do that, and that comes from a lot of years of looking at that sort of problem, and the problem, Art, is this: electrical systems even from one car to another vary tremendously, and it also varies even more so if you start looking at diesel engines, for instance. When we have tested various electronic equipment, we find tremendous variability from one system, from one identical piece in a system to the to a identical piece in another system. In other words, the same pulse to the same type of equipment does not respond the same way every time. The other issue that you have is the one that I mentioned earlier, and that's fratricide. If I have a pulse that will wipe out the car that I'm chasing, it'll probably get mine and all of the other cars that are just coincidentally in the area. I'm very skeptical of that. I keep hearing tremendous claims, and I have yet to see it work where law enforcement agencies would be comfortable using it.
 
 [00:31:08] Art Bell:  
-I understand. I was. I was. It's too bad. There's this fratricide problem. I was imagining its use on a tough and frustrating day on the L.A. freeways. So all of this really is still very much in development and not necessarily practical yet. I mean, you've described a weapon here that really, because of the problem that you would do it to yourself, it's not very practical or very difficult to use. On the other hand, if you could bring it in, bring the weapon in, and leave it like a time bomb, so that it would go off and then get the hell out of the way, then it might have some application.
+I understand. I was. I was. It's too bad. There's this fratricide problem. I was imagining its use on a tough and frustrating day on the L.A. freeways. So all of this really is still very much in development and not necessarily practical yet. I mean, you've described a weapon here that really, because of the problem that you would do it to yourself, it's not very practical-
+
+[00:31:36] John B. Alexander:  
+That's correct.
+
+[00:31:36] Art Bell:  
+Or very difficult to use. On the other hand, if you could bring it in, bring the weapon in, and leave it like a time bomb, so that it would go off and then get the hell out of the way, then it might have some application.
 
 [00:31:48] John B. Alexander:  
 Or, as I was saying before, with precision-guided systems, you can now fly them in. If you get back to the nation-state kind of target, I mean, you can fly within a few meters of the target that you're trying to hit. If I have that kind of precision, then I can control the collateral effects.
@@ -482,7 +488,19 @@ No, I have a guess there, but it's no better than anybody else's. I come down on
 Do you buy the conventional explanation? They're leaning toward the heated air conditioning units causing some sort of-
 
 [00:54:54] John B. Alexander:  
-I'm not sure what specific unit, but my guess is that you talked before about fuel air. That's basically what you're talking about is a fuel-air explosion set off by something. But again, I I like to get into any detail because I do not have any more knowledge than and probably less than many other people listening.
+I'm not sure what specific unit, but my guess is that you talked before about fuel air. That's basically what you're talking about is a fuel-air explosion-
+
+[00:55:05] Art Bell:  
+Mm-hmm.
+
+[00:55:07] John B. Alexander:  
+Set off by something. But again, I'm reluctant to get into any detail because I do not have any more knowledge than-
+
+[00:55:14] Art Bell:  
+All right.
+
+[00:55:15] John B. Alexander:  
+And probably less than many other people listening.
 
 [00:55:18] Art Bell:  
 All right. Lasers again. Lasers. I understand that it would be possible to pulse a laser from space, a satellite, to build up a pulse, and and Would it be possible to use a laser with any effectiveness, or microwave radiation, with any effectiveness from space to Earth?
@@ -667,13 +685,19 @@ Well, it's a very, very effective attention-getting thing to do. That's right. I
 [01:15:24] John B. Alexander:  
 They had several. They were able to stop the sniping just by putting a spot out there. And they had several cases where they spot the person with the rifle. They put the laser on him. And again, these are eye-safe lasers. They do no physical damage to him. But the idea that this person has been, you know, pointed out, and they obviously know there are lethal backups, was sufficient to stop them.
 
-There are many systems that are really quite effective. I think the law enforcement agencies around the country. I've used. I've had the SWAT team here in Las Vegas actually used for a demonstration one of the television programs that you mentioned. And this, these are best in a scenario that is a little bit slow developing, not one where the officer on the street suddenly bumps into somebody. But we have a hostage barricade situation. As you know, we have those periodically. Somebody's irate, sure, threatening their neighbors,
+There are many systems that are really quite effective. I think the law enforcement agencies around the country. I've used. I've had the SWAT team here in Las Vegas actually used for a demonstration one of the television programs that you mentioned. And this, these are best in a scenario that is a little bit slow developing, not one where the officer on the street suddenly bumps into somebody. But we have a hostage barricade situation. As you know, we have those periodically. Somebody's irate and-
+
+[01:16:26] Art Bell:  
+Sure.
+
+[01:16:26] John B. Alexander:  
+Threatening their neighbors.
 
 [01:16:27] Art Bell:  
-Sure, and
+Sure.
 
 [01:16:28] John B. Alexander:  
-Going in and they shoot them with wooden bullets. The alternative, of course, is to shoot them with real bullets, and they said usually the next day after they've calmed down, they come in and thank them for being alive.
+And going in and they shoot them with wooden bullets. The alternative, of course, is to shoot them with real bullets, and they said usually the next day after they've calmed down, they come in and thank them for being alive.
 
 [01:16:43] Art Bell:  
 What does a wooden bullet do to you when it hits you?
@@ -1644,10 +1668,10 @@ Ethan in San Diego.
 Yes, sir.
 
 [02:45:37] Caller 16 (Ethan):  
-Yeah, I was wondering about the doctor would think about the people. What is it? The Nazis basically disappearing over to Latin America right after World War II. As far as the Soviet Union shipping them over there for basically mind control experiments with drugs and the like, they did with the Jews and the rest of that in the concentration camps in 1945 to '62, 300,000 people in Colombia were murdered at the rate of 48 people a day for 17 years and the like. And the counterculture, anti-establishment drug culture, getting started during the Korean War with the beatniks and the hippies with harder drugs like LSD.
+Yeah, I was wondering about the doctor would think about the people. What is it? The Nazis basically disappearing over to Latin America right after World War II. As far as the Soviet Union shipping them over there for basically mind control experiments with drugs and the like, they did with the Jews and the rest of that in the concentration camps in 1945 to '62, 300,000 people in Colombia were murdered at the rate of 48 people a day for 17 years and the like. And the counterculture, anti-establishment drug culture, getting started during the Korean War with the beatniks and the hippies with harder drugs like LSD and-
 
-[02:46:18] Art Bell:  
-All right, what the center of your question is: the Nazis did work, I believe, on mind control. Many of them did go out of South America after the war. Did that technology continue? Are we using it today? Mind control.
+[02:46:19] Art Bell:  
+All right, you're- what you're- the center of your question is: the Nazis did work, I believe, on mind control. Many of them did go to South America after the war. Did that technology continue? Are we using it today? Mind control.
 
 [02:46:36] John B. Alexander:  
 Is that to me?
@@ -1932,13 +1956,13 @@ And she wasn't hurt at all.
 Well, that's something to brag on.
 
 [03:05:39] Caller 20 (Bill):  
-And that's also, you know, you kind of associate it to Roswell, so far as everyone who, to this time, has claimed that the debris was, you know, it looked like metal. You could rumple it up like a tin foil, and it would come
+And that's also, you know, you kind of associate it to Roswell, so far as everyone who, to this time, has claimed that the debris was, you know, it looked like metal. You could rumple it up like a tin foil, and it would come-
 
 [03:05:52] Art Bell:  
-spring back.
+Spring back, yeah.
 
 [03:05:53] Caller 20 (Bill):  
-Needling back to.
+Immediately back to-
 
 [03:05:54] Art Bell:  
 That's right.

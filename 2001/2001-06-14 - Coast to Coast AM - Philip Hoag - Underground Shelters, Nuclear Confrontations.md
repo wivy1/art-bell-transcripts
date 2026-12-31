@@ -581,7 +581,13 @@ A little update on the weather.
 That's good.
 
 [00:38:02] Caller 8:  
-Okay, just a little update on the weather in the states right now. There's nothing really severe going on, according to the local folks.
+Okay, just a little update on the weather in the states right now.
+
+[00:38:06] Art Bell:  
+Yes.
+
+[00:38:06] Caller 8:  
+There's nothing really severe going on, according to the NOAA folks.
 
 [00:38:11] Art Bell:  
 Well, that's just not true.

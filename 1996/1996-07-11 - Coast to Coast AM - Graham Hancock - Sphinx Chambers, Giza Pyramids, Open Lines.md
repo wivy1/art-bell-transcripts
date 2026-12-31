@@ -110,7 +110,7 @@ I know you are. And but they wanted to do something, so they called the Egyptian
 Interesting.
 
 [00:14:22] Art Bell:  
-Yeah, interesting, right? So the question is, people who are disturbed about the manner of the procession of the opening of this, how do they? Who do they respond to? Who do they write to? How do they? How do they become active?
+So- Yeah, interesting, right? So the question is, people who are disturbed about the manner of the procession of the opening of this, how do they? Who do they respond to? Who do they write to? How do they? How do they become active?
 
 [00:14:36] Graham Hancock:  
 Let me tell you that just there's been a further development on this because just today I gave a presentation on this matter after coming in from Japan and before having my nap I gave a presentation on this matter to the Egyptian ambassador in Washington, and provided him with full documentation and asked him to look into this and which he promised to do. Because my impression is that the majority of officials in the Egyptian government are not fully in the picture about what is happening. The control over the monuments of Giza has been delegated to a subcommittee within the Egyptian Antiquities Organization, and that subcommittee is deeply and powerfully influenced by a man called Zahi Hawass, who is the official responsible for the pyramids and the Sphinx. And Zahi Hawass is directly, personally involved in the project that is taking place at the Sphinx at the moment, and indeed plays a starring role in the ghastly commercial promotional videotape produced by the team who are working, who have got the license to do the work at the Sphinx, and I'm not sure how much further knowledge of this goes within the Egyptian government. But I think that the more noise we all make about this, the more likely this horrific project is to be stopped.
@@ -758,7 +758,7 @@ All right, Graham, we've got to hold it there. Hold, hold, Graham. We're at the 
 Reincarnation? Well, if it is so, maybe there'll be more time in your next life, but there's sure ain't much in this one, is there?
 
 [01:26:01] Art Bell:  
-My guest is Graham Hancock, author of *The Sign and the Seal*, *Fingerprints of the Gods*, *The Message of the Sphinx*, and here he is once again. Graham, we have some stations that join at this hour, and you really laid one on us in the first half hour, and I want you to repeat that. You've got new information about the chambers below the Sphinx. If you wouldn't mind, one more time, it's a leak that somebody.
+My guest is Graham Hancock, author of *The Sign and the Seal*, *Fingerprints of the Gods*, *The Message of the Sphinx*, and here he is once again. Graham, we have some stations that join at this hour, and you really laid one on us in the first half hour, and I want you to repeat that. You've got new information about the chambers below the Sphinx. If you wouldn't mind, one more time, it's a leak that somebody gave you.
 
 [01:26:30] Graham Hancock:  
 Yes, we've had leaked information from a member of the team that have been granted a license by the Egyptian government to work at the Sphinx, and they're using $1 million worth of ground-penetrating radar and seismic equipment, and they're looking for chambers under the Sphinx. Now, this team, as I've outlined earlier on, is operating under conditions of total secrecy, and I am deeply disturbed about the nature of this project. And my colleague Robert Bauval is as well, and so are many, many others of us who are working in this field. And we think We ourselves are very anxious to have the research done and to find out in the proper manner what is in these chambers under the Sphinx and in the hidden chamber that we know now exists inside the Great Pyramid. But we also feel that this work is presently not being done properly in the right manner, and that it is obnoxious and wrong and extremely worrying that there is no public oversight of the research that is taking place. And we're therefore calling for these projects to be stopped, for the whole matter to be reviewed very, very, very carefully, and then for projects to be started again, but under proper circumstances with proper public oversight, no secrecy, no hidden agenda, and no commercialisation. And with that said, what I'll tell you is that not everybody working on the project at the Sphinx appear to be happy with the conditions of secrecy surrounding it either, and we have had a leak from one of those individuals leaked information, and what they tell us, what we were informed of is that this remote sensing equipment, the ground penetrating radar equipment that they're using, and other remote sensors have detected nine separate chambers deep in the bedrock beneath the Sphinx, and that all of these chambers appear to contain metallic objects.
@@ -2544,10 +2544,10 @@ Yeah, well, I've got one of my own.
 So you know,
 
 [03:10:27] Caller 35:  
-17 years old.
+About 17 years old.
 
 [03:10:29] Art Bell:  
-Huh. The one of the funniest things I ever saw was a little. Have you ever seen it? It's a diagram of the cat brain, and have you ever seen that?
+Uh-huh. The one of the funniest things I ever saw was a little. Have you ever seen it? It's a diagram of the cat brain, and have you ever seen that?
 
 [03:10:40] Caller 35:  
 No.

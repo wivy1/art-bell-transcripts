@@ -65,7 +65,7 @@ That's right.
 And I remember back in the '70s, early '70s, because I was in the service with the, if I'm allowed to say it, Coast Guard. I was serving on the Great Lakes here, and normally, for the area I was in, or located or station, basically, we shouldn't have had any auroras. And I remember about from '71 to '75, '76, and this was even long after I got out of the service. Down here in Detroit, we'd see Northern Lights probably about maybe once a week or once every other week.
 
 [00:16:28] Art Bell:  
-Sure, you're at a latitude where you would see northern lights very easily. Now, a couple of times in the last several years, northern lights have come to the southern latitudes, even as far as myself here in the desert. But I want to be clear once again, so that you're clear when we get the guests on here. The phenomena that I'm talking about is, as far as I know, completely unprecedented since about September. Frequencies that always, always have been reliable for short-range communication, meaning two, three, four hundred miles, within an hour of sunset, these frequencies, 3 and 4 megahertz area, have been shut down like somebody closed a big steel trap door. It's just not normal. It is abnormal. It's like somebody shuts the door. Boom! It's over. And the highest viable frequency for that kind of communication is 2 megahertz or even lower down, down into the broadcast band. This phenomenon has been dipping, and you, some of you, can certainly testify to that fact. When I say it gets down to the broadcast band, that means at radio stations that you would normally hear, you know, 50, 100, 200, even 300 miles away, big boomers. You listen one night, and they're not there. You can't even hear them. When it gets particularly bad, it goes all the way down to the broadcast band, and that kind of thing begins to happen. Well, we've been getting tons of email here. That guess what? It's been happening a lot. West of the Rockies, you're on the air. Hi.
+Sure, you're at a latitude where you would see northern lights very easily. Now, a couple of times in the last several years, northern lights have come to the southern latitudes, even as far as myself here in the desert. But I want to be clear once again, so that you're clear when we get the guests on here. The phenomena that I'm talking about is, as far as I know, completely unprecedented since about September. Frequencies that always, always have been reliable for short-range communication, meaning two, three, four hundred miles, within an hour of sunset, these frequencies, 3 and 4 megahertz area, have been shut down like somebody closed a big steel trap door. It's just not normal. It is Abby Normal. It's like somebody shuts the door. Boom! It's over. And the highest viable frequency for that kind of communication is 2 megahertz or even lower down, down into the broadcast band. This phenomenon has been dipping, and you, some of you, can certainly testify to that fact. When I say it gets down to the broadcast band, that means at radio stations that you would normally hear, you know, 50, 100, 200, even 300 miles away, big boomers. You listen one night, and they're not there. You can't even hear them. When it gets particularly bad, it goes all the way down to the broadcast band, and that kind of thing begins to happen. Well, we've been getting tons of email here. That guess what? It's been happening a lot. West of the Rockies, you're on the air. Hi.
 
 [00:18:07] Caller 2:  
 Yeah. Hi, Art. How you doing?
@@ -1180,7 +1180,7 @@ Yeah. Thank you. That gives everybody some little idea of the scale of everythin
 It could create a hole. Yeah,
 
 [01:23:40] Joseph A. Resnick:  
-I don't think "burn" is the right term.
+I don't think "burn" is the right term, Guy.
 
 [01:23:42] Art Bell:  
 No,
@@ -1711,7 +1711,13 @@ I would have to defer that to Guy.
 I see. Guy, was Iraq a target of HAARP?
 
 [01:55:35] Guy Cramer:  
-It's possible. We knew that moonbounces were possible after 2001. We had shared information with them on the types of days when troops were surrendering and before the troops moved into Baghdad. HAARP was active for the precise time that the moon was mutually visible between Baghdad and HAARP in Alaska.
+It's possible. We knew that moonbounces were possible after 2001.
+
+[01:55:41] Art Bell:  
+Uh-huh.
+
+[01:55:42] Guy Cramer:  
+We'd shared information with them on the types of days when troops were surrendering and before the troops moved into Baghdad. HAARP was active for the precise time that the moon was mutually visible between Baghdad and HAARP in Alaska.
 
 [01:55:57] Art Bell:  
 Clear implication being they bounced a signal off the moon.
@@ -2908,7 +2914,13 @@ Well, I know with the shuttle accident being taking place in the ionosphere, the
 They call it the dumbosphere.
 
 [02:48:09] Guy Cramer:  
-Yeah, because we really don't understand it. That one knows it, and like Einstein says, we know 1% of 1% of 1% of all there is to know. And definitely, there are things that we do in any science that have unexpected consequences out there.
+Yeah, because we really don't understand it that well.
+
+[02:48:12] Joseph A. Resnick:  
+No one knows it. Yeah.
+
+[02:48:13] Guy Cramer:  
+And like Einstein says, we know 1% of 1% of 1% of all there is to know. And definitely, there are things that we do in any science that have unexpected consequences out there.
 
 [02:48:25] Joseph A. Resnick:  
 And at the moment, HAARP is purely experimental.

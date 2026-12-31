@@ -2233,7 +2233,7 @@ Oh, I see. All right.
 Two people.
 
 [01:41:29] Art Bell:  
-All right, so...
+Huh? All right, so...
 
 [01:41:30] Caller 20 (Jim):  
 Because they're married.
@@ -2242,7 +2242,7 @@ Because they're married.
 Okay, so the bottom line is...
 
 [01:41:32] Caller 20 (Jim):  
-The bottom line was. The people that make the most money paid less taxes than current, and the people that are every single one of them went up. Who was in? Actually, it's an extreme. It's. My dog's barking.
+The bottom line was. The people that make the most money paid less taxes than current, and the people that are every single one of them went up who was in a- Actually, it's an extreme- It's- My dog's barking.
 
 [01:41:52] Art Bell:  
 I don't look, sir. Your dog is probably objecting to your lack of getting to the bottom line here.
@@ -2558,10 +2558,10 @@ One quick question, though, I do have for you, and I'll hang up and get your ans
 Well, I'm against it for Nevada.
 
 [01:49:26] Caller 23 (Matt):  
-I'm sure. That's interesting.
+I'm sh- That's interesting.
 
 [01:49:27] Art Bell:  
-We we don't have a lot of-
+We don't have a lot of-
 
 [01:49:29] Caller 23 (Matt):  
 You don't need it, do you?
@@ -2666,7 +2666,7 @@ And about the border, I says we have our army watching borders all over the worl
 Yes,
 
 [01:58:11] Caller 25 (Rittmeister Gerhard):  
-That is our number one problem. That is our main big deal right now. And Mister Forbes said, "Oh, I think we should have those troops in Korea. After all, they delayed another Korean war." And I just you know.
+That is our number one problem. That is our main big deal right now. And Mister Forbes said, "Oh, I think we should have those troops in Korea. After all, they delayed another Korean war." And I just, you know, sounds like-
 
 [01:58:25] Art Bell:  
 I don't disagree. No, no, wait, wait. I don't disagree with that. We must maintain our presence in Korea. It's one of the...
@@ -2774,7 +2774,7 @@ Bill Clinton's people would be throwing a party, an absolute party.
 You think so?
 
 [02:02:05] Caller 26 (Charlie):  
-I think the thing about Bob Dole, Bob Dole can stay within 10% of Bill Clinton, which means if Bill Clinton makes a major mistake, Bob Dole can win.
+I think the thing about Bob Dole, Bob Dole can stay within 10% of Bill Clinton, which means if Bill Clinton makes a major mistake, Bob Dole can win the presidency.
 
 [02:02:13] Art Bell:  
 But wait a minute now, wait a minute. Bob Dole can hardly stay within 10 points of Steve Forbes.
@@ -2831,10 +2831,10 @@ That's not altogether untrue, but the extreme of your party is just as far out t
 Well, all I can say is that if you run a guy who's a who the first the first thing he's going to do is get get rid of one of the major tax deductions as far as the homes,
 
 [02:04:33] Art Bell:  
-Home mortgages, yeah,
+Home mortgages, yeah.
 
 [02:04:34] Caller 26 (Charlie):  
-You can't run on that.
+The home, the mor- You can't run on that.
 
 [02:04:35] Art Bell:  
 Yes, you can.
@@ -3161,13 +3161,13 @@ Yes. Good morning, Art. This is Kevin from Illinois. And first of all, I apologi
 I'm sorry to hear that. How cold is it?
 
 [02:22:23] Caller 29 (Kevin):  
-Currently, it is 15. I'm sorry, 10 degrees below zero,
+Currently, it is 15. I'm sorry, 10 degrees below zero.
 
 [02:22:27] Art Bell:  
-and that's
+Oh, man.
 
 [02:22:27] Caller 29 (Kevin):  
-without the wind chill.
+And that's without the wind chill.
 
 [02:22:30] Art Bell:  
 That's ridiculous.
@@ -3414,7 +3414,7 @@ That sure seems that way, doesn't it?
 Yes, it does. Now, I heard something on gold. I can't remember where I heard it or read it or wherever that they had chemically figured out a way to make lead into gold, and it acted like it, and all kinds of things. Except when you actually ran an assay on it, it still came up and said lead. I don't know how true that is. I know that's been a dream of chemists and alchemists for a lot of years.
 
 [02:33:16] Art Bell:  
-Yes, yes.
+It's true. Yes, yes.
 
 [02:33:17] Caller 32:  
 So I don't know whether that's true or not. But when you buy gold, be careful. Make sure you got a good assay on it.
@@ -3825,16 +3825,10 @@ But if you take a position politically that's unpopular, they can then say, hey,
 I think that unless there is an aggravated conscious effort to allow the passage of pornography, they're not going to come after you because they dislike you politically.
 
 [02:53:08] Caller 35:  
-Well, see, you can you can take that.
+Well, see, you can take that view until it happens-
 
 [02:53:10] Art Bell:  
-I mean,
-
-[02:53:10] Caller 35:  
-I mean,
-
-[02:53:11] Art Bell:  
-After all, sir. After all, look, if somebody disliked you politically, they could come after you with the IRS, the FBI, the ATF, and a million other agencies.
+I mean, I mean, after all, sir. After all, look, if somebody disliked you politically, they could come after you with the IRS, the FBI, the ATF, and a million other agencies.
 
 [02:53:22] Caller 35:  
 Yeah, but with the IRS, I know that my taxes-I don't cheat on my taxes. I have records. I have an accountant that takes care of the stuff for me. I know that they can audit me, but-

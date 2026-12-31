@@ -2276,13 +2276,19 @@ It's a classic case, Art.
 Really?
 
 [02:25:39] Robert O. Dean:  
-What happened was that an unusual object was picked up on radar near Tehran, and the Iranians, and this was during the Shah's period of time, they got a couple of F-4s up one night to look this thing over and see what the hell was happening. And this was a pretty good-sized object, giving off a lot of light, and it was giving an enormous signal on the radar. And these two F-4s got relatively close to it, and one of them armed his guns and made an approach. And apparently, as he was making the approach with his guns armed, every electrical system in the plane shut down, and of course this is what used to be jokingly referred to as "Sinker City" by the pilots.
+What happened was that an unusual object was picked up on radar near Tehran, and the Iranians, and this was during the Shah's period of time, they got a couple of F-4s up one night to look this thing over and see what the hell was happening. And this was a pretty good-sized object, giving off a lot of light, and it was giving an enormous signal on the radar. And these two F-4s got relatively close to it, and one of them armed his guns and made an approach. And apparently, as he was making the approach with his guns armed, every electrical system in the plane shut down, and of course this is what used to be jokingly referred to as "Sphincter City" by the pilots.
 
 [02:26:24] Art Bell:  
 Oh yeah.
 
 [02:26:25] Robert O. Dean:  
-When you're flying a jet that that has the glide capability of an anvil, and everything shuts down on you, it's pretty hysterical.
+When you're flying a
+
+[02:26:26] Art Bell:  
+Oh yeah.
+
+[02:26:26] Robert O. Dean:  
+Jet that has the glide capability of an anvil, and everything shuts down on you, it's pretty hysterical.
 
 [02:26:34] Art Bell:  
 Yes, you become an anvil. And what they do, I think, is.
@@ -2402,7 +2408,13 @@ Yeah, I understand that, but if you ever do get a chance to see it, you'll see w
 Sure.
 
 [02:31:49] Caller 10 (William):  
-Did not happen. Okay, so I stood there for several minutes, right, until finally somebody got some kind of power up somewhere. The battle lanterns came back on, and then they called General Quarters. Okay, so basically that means the ship's under attack. So I scrambled up to the next level above, which is where CIC is. That's Combat Information Central. Right. Basically, the nerve center of the ship.
+Did not happen. Okay, so I stood there for several minutes, right, until finally somebody got some kind of power up somewhere. The battle lanterns came back on, and then they called General Quarters. Okay, so basically that means the ship's under attack. So I scrambled up to the next level above, which is where CIC is. That's Combat Information Central.
+
+[02:32:09] Art Bell:  
+Right.
+
+[02:32:09] Caller 10 (William):  
+It's basically the nerve center of the ship.
 
 [02:32:11] Art Bell:  
 Right.
@@ -2612,7 +2624,7 @@ This is by our commanding officer. Yes.
 Just as a matter of curiosity, I know it's a hard question, but if you knew that others were coming forward, would you, with your name and with your background, which could be checked, come forward?
 
 [02:39:37] Caller 10 (William):  
-I certainly would. I feel that this needs. This is something that is really needs to be brought out of the open. And I've heard from other people on other ships in other parts of the world have had either similar or the exact same thing happen. And it's really scary when you know the U.S. Navy has a war platform like a Spruance-class destroyer, which is just about the state of the art that we have in the water right now. And something can just sneak up on us without being detected by our most powerful radars, and just swipe one of our most powerful weapons out from underneath us. That is a very scary prospect.
+I certainly would. I feel that this needs. This is something that is really needs to be brought out into the open. And I've heard from other people on other ships in other parts of the world have had either similar or the exact same thing happen. And it's really scary when you know the U.S. Navy has a war platform like a Spruance-class destroyer, which is just about the state of the art that we have in the water right now. And something can just sneak up on us without being detected by our most powerful radars, and just swipe one of our most powerful weapons out from underneath us. That is a very scary prospect.
 
 [02:40:16] Art Bell:  
 Ah, yes, sir, it is. And if it's been going on, then I just don't know what to say to you. I wish I had a naval expert on here, but I my guess is, and I'm just guessing, a layman. I was an Air Force guy. That everything you've said sounds logical to me. Now, I want to thank you, and would you please contact me by fax and send me your phone number, so we can speak.

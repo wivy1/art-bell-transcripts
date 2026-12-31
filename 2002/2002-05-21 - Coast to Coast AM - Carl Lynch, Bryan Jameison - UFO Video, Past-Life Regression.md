@@ -1892,25 +1892,55 @@ So it could mean more than once to be born, more than once to die, and then the 
 You were familiar with that.
 
 [01:52:34] Bryan Jameison:  
-Oh yeah, sure. Because that's what they cite to refute reincarnation, you know. And then you have the story of the blind man, right? Who was blind from birth, and Jesus healed him. You know, made a little spit and mud and put it in his eyes, and he was healed. And one of the apostles, I don't know which one, asked whether this man had sinned or his parents. And Jesus said, neither. It's for the glory of God that he was born this way. But the question itself is important because he was blind from birth, and being blind was considered quite a curse. It was like leprosy. And so why would the apostle ask him where he sinned or who sinned when we're talking about a newborn baby? It doesn't make sense unless there's a preexistent life, that makes sense.
+Oh yeah, sure. Because that's what they cite to refute reincarnation, you know. And then you have the story of the blind man, right? Who was blind from birth, and Jesus healed him. You know, made a little spit and mud and put it in his eyes, and he was healed. And one of the apostles, I don't know which one, asked whether this man had sinned or his parents. And Jesus said, neither. It's for the glory of God that he was born this way. But the question itself is important because he was blind from birth, and being blind was considered quite a curse. It was like leprosy. And so why would the apostle ask him where he sinned or who sinned when we're talking about a newborn baby? It doesn't make sense unless there's a preexistent life. That make sense?
 
 [01:53:18] Art Bell:  
-Yes, that's it.
+Yes.
+
+[01:53:19] Bryan Jameison:  
+That's it.
+
+[01:53:20] Art Bell:  
+Ah.
 
 [01:53:21] Bryan Jameison:  
 Close the book.
 
 [01:53:23] Art Bell:  
-I'm still not altogether sure, though. About you seem not to believe there's in essence a graduation. That, I mean, most reincarnationists that I've heard say that we are striving for perfection, and that when that perfection is achieved, and when the lessons are finished, and all the lessons have been learned, then something else happens.
+I'm still not altogether sure, though. About you seem not to believe there's in essence a graduation. That, I mean, most reincarnationists that I've heard say that we are striving for
+
+[01:53:38] Bryan Jameison:  
+Right.
+
+[01:53:38] Art Bell:  
+Perfection,
+
+[01:53:39] Bryan Jameison:  
+Right.
+
+[01:53:39] Art Bell:  
+And that when that perfection is achieved, and when the lessons are finished, and all the lessons have been learned,
+
+[01:53:45] Bryan Jameison:  
+Right.
+
+[01:53:45] Art Bell:  
+Then something else happens.
 
 [01:53:48] Bryan Jameison:  
 Okay.
 
 [01:53:49] Art Bell:  
-No.
+No?
 
 [01:53:51] Bryan Jameison:  
-Well, see if somebody has reached that point of all knowing of perfection, they're not coming to me for a regression.
+Well, see, if somebody-
+
+[01:53:51] Art Bell:  
+Not as nearly-
+
+[01:53:52] Bryan Jameison:  
+If somebody has reached that point of all knowing of perfection, they're not coming to me for a regression.
 
 [01:53:59] Art Bell:  
 Yeah, probably not.

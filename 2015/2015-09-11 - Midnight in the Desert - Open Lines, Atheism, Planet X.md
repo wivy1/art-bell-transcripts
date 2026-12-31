@@ -612,19 +612,37 @@ If we are a mile underground, then you're going to be safe.
 You're going to be a mile underground.
 
 [00:32:09] Caller 5 (Ronald):  
-Yes, a mile underground.
+Yes, a mile underground in Telos.
 
 [00:32:11] Art Bell:  
 I'm sorry, I'm turning my pot down.
 
+[00:32:15] Art Bell:  
+Can't stand it.
+
 [00:32:15] Caller 5 (Ronald):  
-I do have my permission.
+I do have my prescription, by the way,
+
+[00:32:17] Caller 7 (Michelle):  
+A mile underground.
 
 [00:32:17] Caller 5 (Ronald):  
-By the way, I do not smoke.
+but I do not smoke.
 
 [00:32:18] Caller 7 (Michelle):  
-Oh, I don't even know where to go with that one. Gosh, so I guess my view is, you know, there's all this theory about how the universe changes itself based on our observations, and that it's us observing it that seems to keep it going. The consciousness seems to keep it going in a way. Right. Well, my question is, I mentioned that the beginning was if you killed off all the people, if you killed off all the consciousness, would the universe even keep going. How could the universe even sustain that? How could everything just die?
+Oh, I don't even know where to go with that one. Gosh, so I guess my view is, you know, there's all this theory about how the universe changes itself based on our observations, and that it's us observing it that seems to keep it going. The consciousness seems to keep it going in a way.
+
+[00:32:36] Caller 5 (Ronald):  
+That's the theory of relativity.
+
+[00:32:38] Caller 7 (Michelle):  
+Right. Well, my question then would be,
+
+[00:32:40] Caller 5 (Ronald):  
+That's what I mentioned at the beginning was consciousness.
+
+[00:32:41] Caller 7 (Michelle):  
+if you killed off all the people, if you killed off all the consciousness, would the universe even keep going. How could the universe even sustain that? How could everything just die?
 
 [00:32:52] Caller 5 (Ronald):  
 All of the consciousness will not be killed out because, like I said, there's those deep underground military bunkers that are controlled by the global military-industrial complex, and those bunkers are two and a half miles underneath the earth. They work on a mercury isotope for their nuclear generators, and I know that firsthand from one of the guys who built built the Denver International.
@@ -702,7 +720,13 @@ So you have some skin in the financially in this.
 Yeah.
 
 [00:36:18] Caller 5 (Ronald):  
-Hey, I started out as a government intelligence operative and turned into a filmmaker who's trying to get rid of the global military-industrial complex. So this isn't about anything, any kind of an agenda or well pre thoughts that I've had.
+Hey, I started out as a government intelligence operative and turned into a filmmaker who's trying to get rid of the global military-industrial complex. So this isn't about anything, any kind of an agenda or
+
+[00:36:28] Caller 7 (Michelle):  
+Well-
+
+[00:36:28] Caller 5 (Ronald):  
+pre-thoughts that I've had.
 
 [00:36:29] Caller 7 (Michelle):  
 Well, it seems like I mean, it seems like it couldn't be anything but agenda if there's no actual physical evidence for it. Anything but just prophecy and some movies online that make money. I can't think of anything else.
@@ -1353,16 +1377,19 @@ The Shemitah is a it's a rest year. Every seven years, the land's allowed to res
 Okay. Now, now let's bring this back to the 23rd.
 
 [00:59:02] Caller 16 (Johnny):  
-Yeah, 23rd of this year is Yom Kippur. This whole thing, if you if you, I've watched a lot of these YouTube videos on the woman named Siervana makes some Lee Lindley eyes, and the other woman's name is Renee M. There is a ton of pop culture references to this 923 date, very strange references. One is Back to the Future. If you've seen the 911 relationship, okay.
+Yeah, 23rd of this year is Yom Kippur. This whole thing, if you if you, I've watched a lot of these YouTube videos on the woman named Siervana makes some Lee Lindley eyes, and the other woman's name is Renee M. There is a ton of pop culture references to this 923 date, very strange references. One is Back to the Future.
+
+[00:59:27] Art Bell:  
+Uh-huh.
+
+[00:59:28] Caller 16 (Johnny):  
+If you've seen the 9/11 relationship with Back to the Future.
 
 [00:59:31] Art Bell:  
-So, you believe we're going to get smashed on the 23rd?
-
-[00:59:35] Caller 16 (Johnny):  
-Yes.
+Okay, so, let- You believe we're going to get smashed on the 23rd, yes?
 
 [00:59:36] Caller 16 (Johnny):  
-Well, Jonathan Cahn is talking about a massive global, a massive.
+I- Well, Jonathan Cahn is talking about a massive global, a massive financial collapse.
 
 [00:59:41] Art Bell:  
 I am asking what you believe.
@@ -1918,19 +1945,34 @@ So logic would have it that one should stay away from the coastline.
 So the truth of the matter is, the truth is, you moved this month down to Mexico City to avoid what you think is going to be a global what catastrophe.
 
 [01:26:16] Caller 22 (Stephen):  
-I have a house in Mexico City. I mean, it's not that I moved.
+Yeah, well, I have a house in Mexico City. I mean, it's not that I moved.
+
+[01:26:18] Art Bell:  
+Ah.
 
 [01:26:19] Caller 22 (Stephen):  
-I have a house.
+I have a house
 
 [01:26:21] Art Bell:  
 Okay. Okay.
 
 [01:26:21] Caller 22 (Stephen):  
-In Mexico City for business, and I decided just to spend an extended stay.
+In Mexico City for business, and I decided just to
+
+[01:26:24] Art Bell:  
+Spend this month.
+
+[01:26:24] Caller 22 (Stephen):  
+do an extended stay.
+
+[01:26:26] Art Bell:  
+Mm-hmm.
+
+[01:26:27] Caller 22 (Stephen):  
+Yeah.
 
 [01:26:27] Art Bell:  
-Yeah, I'm shocked. I guess I'm running into more and more people like yourself that are actually have made physical moves, easy or hard, because they you know think something awful is.
+I'm shocked. I guess I'm running into more and more people like yourself that are actually have made physical moves, easy or hard, because they you know think something awful is.
 
 [01:26:40] Caller 22 (Stephen):  
 And this is from the basis of pure rationality. I mean, I'm not a kook.
@@ -2010,8 +2052,17 @@ Hi, Nathan. How you doing tonight?
 [01:29:21] Art Bell:  
 No, Matt. Matt. Matt.
 
+[01:29:21] Caller 15 (Matt):  
+Yeah.
+
 [01:29:23] Caller 23 (His Holy Eminence Junior):  
-Matt. Nathan. It doesn't really matter.
+Matt.
+
+[01:29:23] Caller 15 (Matt):  
+I-
+
+[01:29:23] Caller 23 (His Holy Eminence Junior):  
+Nathan. It doesn't really matter.
 
 [01:29:27] Caller 15 (Matt):  
 Go on. Who do you want to start first? I think, as an atheist, I should be on like the defense side first, right? You should take the offensive kind of argument.
@@ -2041,28 +2092,43 @@ Oh, exactly. Matt.
 Where do you want to take this? Do you want to take it to a level that we can say that the same story of Jesus Christ was told by Horus, Mithra, Krishna, and a lot of other pagan gods, and maybe that's all based on Egyptian, ancient Egyptian allegory, where you can actually talk about constellations in the sky, or what else you want to talk about? What part of actually, what foolish religion are you a part of, Mike?
 
 [01:30:20] Caller 23 (His Holy Eminence Junior):  
-What did you call me,
+What did you call me?
 
-[01:30:21] Art Bell:  
-Matt? Come on, Matt.
+[01:30:20] Art Bell:  
+Matt. Matt. Come on.
 
-[01:30:24] Caller 15 (Matt):  
-Whatever.
+[01:30:23] Caller 15 (Matt):  
+Matt, whatever.
 
 [01:30:24] Art Bell:  
-Right.
+That's right.
 
 [01:30:25] Caller 15 (Matt):  
-Whatever's your name, Vanilla?
+Whatever's your name, Manila Thrilla?
+
+[01:30:26] Caller 23 (His Holy Eminence Junior):  
+I'll be Matt. I'll be-
 
 [01:30:27] Caller 15 (Matt):  
-Vanilla?
+Thrilla in Vanilla?
 
 [01:30:29] Art Bell:  
 Come on now, there is no need for personal stuff here. You know his name is Matt.
 
 [01:30:32] Caller 23 (His Holy Eminence Junior):  
-There is, Art. There is. This is serious. This is serious. This man is taking the concept of our great Lord frivolously, and he's going to pay for it dearly.
+There is, Art. There is. This is serious. This is serious.
+
+[01:30:34] Art Bell:  
+Well, I know it's serious.
+
+[01:30:34] Caller 23 (His Holy Eminence Junior):  
+This man is taking the concept of our great Lord frivolously,
+
+[01:30:39] Art Bell:  
+Okay.
+
+[01:30:39] Caller 23 (His Holy Eminence Junior):  
+and he's going to pay for it dearly.
 
 [01:30:42] Caller 15 (Matt):  
 But go on. I want to know what what what religion are you a part of? Are you one of these wave kind of people?
@@ -2161,10 +2227,10 @@ What religion are you a part of?
 You are asking me to name my God, but you will not take a stance on your God or lack of God.
 
 [01:31:53] Caller 15 (Matt):  
-I don't have a God.
+I don't have a God. That's the whole point of atheism. It's about doubt.
 
 [01:31:53] Caller 23 (His Holy Eminence Junior):  
-I would say, sir, that you have a God in the midst of the devil.
+And I would say, sir, that you have a God in the midst of the devil.
 
 [01:31:56] Art Bell:  
 Yeah, I mean, come on, he doesn't have a God. He's an atheist.
@@ -2515,7 +2581,13 @@ Than a supernatural-
 We haven't asked him that. Atheist?
 
 [01:45:29] Caller 26 (Don):  
-Well, that's the only explanation science has to offer for the creation of the universe at this point in time.
+Well, that's the only explanation science has to offer
+
+[01:45:32] Art Bell:  
+I see.
+
+[01:45:32] Caller 26 (Don):  
+for the creation of the universe at this point in time.
 
 [01:45:35] Art Bell:  
 Well, Matt, how do you feel about the Big Bang?
@@ -2719,7 +2791,13 @@ I don't. I don't. Listen to any of this. I consider myself an agnostic, or maybe
 I mean, what does all this have to do with Reddit? Is it supposedly a hangout for atheists? Is that it?
 
 [01:54:49] Caller 28 (Deku Tree):  
-Yeah, it's an atheist hangout. It really is.
+Yeah, it's an atheist hangout.
+
+[01:54:51] Art Bell:  
+Really?
+
+[01:54:51] Caller 28 (Deku Tree):  
+It really is.
 
 [01:54:52] Caller 15 (Matt):  
 Well, I mean, there are smart people there, and that is kind of a tech junky kind of place. I would assume that intellectuals and tech junkies would hang out there, and if they are atheists, well, hey, more power to them.

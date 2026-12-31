@@ -106,7 +106,13 @@ Definitely, definitely. I mean, I don't want to make it into a religious thing, 
 Uh huh. All right. Well, there we go. You're out of the box, all right. I appreciate your call. You're probably where in New York?
 
 [00:15:00] Caller 1 (Mike):  
-Yes, I'm about 40 miles outside of the city.
+Yes.
+
+[00:15:00] Art Bell:  
+New York, yes.
+
+[00:15:00] Caller 1 (Mike):  
+I'm about 40 miles outside of the city.
 
 [00:15:02] Art Bell:  
 All right, thank you very much. Nuke them all. Well, that would be quite some number of countries. But first, he wants a vote. You know, just the process alone of the voting. You know, something that could probably be done at the UN, right? That would probably so scare the hell out of these countries that they'd throw Bin Laden out on his ear. Here, take him. I don't know. Nuke them all. Serious stuff. Wildcard line, you are on the air. Good morning.
@@ -1447,7 +1453,19 @@ Yes,
 Yes, there's one great person you know, that's really considered the one divine God, and not just little bitty aspects of the divine, you know, and all the different, I don't know, statuary and icons.
 
 [01:11:26] Art Bell:  
-Well, you know, in the long run, honey, we are not going to beat a religion the way we beat communism. Exactly, it's not going to happen. So
+Well, you know, in the long run, honey,
+
+[01:11:28] Caller 20 (Karen):  
+Yeah.
+
+[01:11:28] Art Bell:  
+We are not going to beat a religion the way we beat communism.
+
+[01:11:32] Caller 20 (Karen):  
+Exactly.
+
+[01:11:32] Art Bell:  
+It's not going to happen. So
 
 [01:11:34] Caller 20 (Karen):  
 It's a different war.
@@ -2662,7 +2680,7 @@ Hi, this is Tom listening to you on KEX.
 Hi, Tom in Portland, huh?
 
 [01:59:26] Caller 35 (Tom):  
-Yeah, I started off with five ideas, and now I'm down to two.
+Yeah, I started off with five ideas, and now I'm down to two. Because your people-
 
 [01:59:30] Art Bell:  
 You mean your ideas have been taken?
@@ -2671,7 +2689,7 @@ You mean your ideas have been taken?
 Yeah, well, I got two ideas. One of them.
 
 [01:59:34] Art Bell:  
-Did they just leave you with like the dregs, or do you still?
+Did they just leave you with like the dregs, or do you still have a couple good-
 
 [01:59:37] Caller 35 (Tom):  
 No, these are pretty good.
@@ -3154,7 +3172,13 @@ No, just in the areas that would keep them from leaving, and then troops could l
 There is a psychology to walls. The minute you put a wall up, particularly revolutionary type people want to either cross that wall and/or knock it down. There's something about walls.
 
 [02:21:03] Caller 41 (Glenn):  
-Yeah. Well, I do have one more suggestion.
+Mm-hmm.
+
+[02:21:04] Art Bell:  
+Yeah.
+
+[02:21:04] Caller 41 (Glenn):  
+Well, I do have one more suggestion.
 
 [02:21:07] Art Bell:  
 Sure.
@@ -3379,7 +3403,13 @@ I'm sure it is.
 And just a blitzkrieg for weeks, and it would start to work. I mean,
 
 [02:28:44] Art Bell:  
-You have heard, sir. Maybe with the line you're on, you're going to like this. You maybe perhaps have not heard about this. It's going around on the internet. It is suggested that we find Osama bin Laden, not an easy job. But when we find him, instead of killing him or bringing him back here for international trial in jail, that we snap him up, whisk him out of the country, put him through a fast sex change operation, and drop him back into country.
+You have heard, sir. Maybe with the line you're on, you're going to like this. You maybe perhaps have not heard about this. It's going around on the internet.
+
+[02:28:53] Caller 44:  
+Hmm?
+
+[02:28:54] Art Bell:  
+It is suggested that we find Osama bin Laden, not an easy job. But when we find him, instead of killing him or bringing him back here for international trial in jail, that we snap him up, whisk him out of the country, put him through a fast sex change operation, and drop him back into country.
 
 [02:29:14] Caller 44:  
 Yeah, I've heard that on your show.
@@ -3955,7 +3985,7 @@ Yes.
 And then after we do that, then I suggest we let it be known that any person who's caught here illegally in this country will not be deported to Mexico or wherever they come from, but deported over to Afghanistan.
 
 [02:50:49] Art Bell:  
-Uh-huh. So instead of the round trip to Mexico and then back again in 12 hours.
+Uh-huh. Uh-huh. So instead of the round trip to Mexico and then back again in 12 hours.
 
 [02:50:54] Caller 53 (Carolyn):  
 That's right.

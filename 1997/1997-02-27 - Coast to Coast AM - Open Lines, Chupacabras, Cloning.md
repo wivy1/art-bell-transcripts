@@ -1078,7 +1078,7 @@ I get you.
 These are the things that we are going to be bumping into with this whole cloning thing.
 
 [01:22:31] Caller 13 (Mike):  
-Yeah, you got to put into account that they're going to have feelings too. They're going to be people.
+Yeah, you got to put into account that they're going to have feelings too and stuff. They're going to be people.
 
 [01:22:37] Art Bell:  
 But what I have gathered from my audience, which is an honest audience, more I think a lot more honest than many of them out there, is that people would do exactly as you're suggesting. To hell with what's right and wrong. If I can get me a new body, I'm going for it.
@@ -2260,13 +2260,7 @@ See, somebody else. Nothing better to do. All right. East of the Rockies, you're
 Hi, Art. If I were a dictator, I would make the actor Jason Scott Lee be my undying love slave, and when I died, you would be my successor. And if you were a dictator, you would have anyone who calls and leaves their radio on automatically electrocuted.
 
 [02:06:54] Art Bell:  
-Wow.
-
-[02:06:54] Caller 52:  
-I...
-
-[02:06:55] Art Bell:  
-I've been... All right. Thank you. I've been telling this audience that women make better natural dictators than men. This is a fact that the world is... Most of the dictators in the world, of course, have been men. But I believe in the quickening world in the future, they will be women, and they will make the great dictators of our time look like pussycats. When women really come to power, they will be so brutal. They will redefine the word brutal. West of the Rockies, no, Big Island line, you're on the air. Hello.
+Wow. I've been... All right. Thank you. I've been telling this audience that women make better natural dictators than men. This is a fact that the world is... Most of the dictators in the world, of course, have been men. But I believe in the quickening world in the future, they will be women, and they will make the great dictators of our time look like pussycats. When women really come to power, they will be so brutal. They will redefine the word brutal. West of the Rockies, no, Big Island line, you're on the air. Hello.
 
 [02:07:30] Caller 53:  
 Yes. Hilo.
@@ -2362,7 +2356,13 @@ Well, just going back to the cloning of a person, obviously it was not. It was d
 Well, that's correct.
 
 [02:10:50] Caller 55:  
-And the other thing too is to remember is they've done extensive studies on identical twins, and even though they are the same genetic material, and in most cases it's been a few ways separated, and they've studied both, even the ones that grew up in the same household, they sometimes grow up with slightly different attitudes. You know, they sometimes have slightly different preferences. Yes, they're so much the same, but they still have separate identities. A clone would still be a separate person, a separate soul, a separate identity.
+And the other thing too is to remember is they've done extensive studies on identical twins, and even though they are the same genetic material, and in most cases it's been a few ways separated, and they've studied both, even the ones that grew up in the same household, they sometimes grow up with slightly different attitudes. You know,
+
+[02:11:07] Art Bell:  
+You know-
+
+[02:11:07] Caller 55:  
+They sometimes have slightly different preferences. Yes, they're so much the same, but they still have separate identities. A clone would still be a separate person, a separate soul, a separate identity.
 
 [02:11:20] Art Bell:  
 Well, that remains to be seen when we begin cloning human beings. I'm not. I. I. I wouldn't say that's an absolute, and that's not a religious view that I'm giving you. It's just that I don't know. I don't know that a clone would possess what we think of as a soul. Sure, maybe it would, but it would be an act of man, not an act of God. And if God is the one who sees to it from the great guff that the soul is inculcated into the body at whatever moment it is, and we are the ones doing the creation, then maybe they would be soulless beings. Who knows? 
@@ -3914,10 +3914,7 @@ And considering what you were saying earlier, I wouldn't change anything except 
 What?
 
 [03:07:47] Caller 78 (Nick):  
-There would be a TV station devoted solely to the MCI girl.
-
-[03:07:54] Caller 78 (Nick):  
-24 hours, day and night.
+There would be a TV station devoted solely to the MCI girl, 24 hours, day and night.
 
 [03:07:55] Art Bell:  
 Oh, she is so cute, isn't she?
@@ -4663,13 +4660,13 @@ The life was already created before the scientists ever.
 Yes, but once you're able to do that, then you can manipulate the DNA. It's one little tiny jump to manipulate the DNA.
 
 [03:34:41] Caller 87 (Tim):  
-Sure, you can manipulate the DNA,
+Sure, you can manipulate the DNA, but that still-
 
 [03:34:43] Art Bell:  
-But still,
+And then what?
 
 [03:34:44] Caller 87 (Tim):  
-You have not created life. The DNA is not the life. The DNA is merely.
+You have not created life. The DNA is not the life. The DNA is merely the blueprint.
 
 [03:34:49] Art Bell:  
 Well, I guess you would argue then that until they can create the DNA, they are not creating life. Would that be your argument?

@@ -1785,103 +1785,103 @@ That's true, but sometimes when they're talking, they just sit there. They're ta
 [01:21:18] Art Bell:  
 Okie dokie, thank you. I think the moon presses hard. And on the first-time caller line, you're on the air.
 
-[01:22:20] Caller 24 (Greg):  
+[01:22:20] Caller 24 (Greg Lear):  
 Hi, Art Bell.
 
 [01:22:21] Art Bell:  
 Hello.
 
-[01:22:21] Caller 24 (Greg):  
+[01:22:21] Caller 24 (Greg Lear):  
 My name's Greg Lear. I'm in Oregon here.
 
 [01:22:24] Art Bell:  
 Hello, Greg.
 
-[01:22:25] Caller 24 (Greg):  
+[01:22:25] Caller 24 (Greg Lear):  
 Yeah, I got something to say about the that thing you're saying about the government spending all that money.
 
 [01:22:32] Art Bell:  
 Yes.
 
-[01:22:33] Caller 24 (Greg):  
+[01:22:33] Caller 24 (Greg Lear):  
 Well, I seem it seems to me that they're spending it on some pretty stupid things.
 
 [01:22:39] Art Bell:  
 They are.
 
-[01:22:40] Caller 24 (Greg):  
+[01:22:40] Caller 24 (Greg Lear):  
 Like, is there any proof of the things that they're spending that money on?
 
 [01:22:44] Art Bell:  
 I mean, like, why do we need to know the average length of an airline stewardess's nose?
 
-[01:22:48] Caller 24 (Greg):  
+[01:22:48] Caller 24 (Greg Lear):  
 Well,
 
 [01:22:48] Art Bell:  
 If it was legs they were doing, that'd be a different story. But noses.
 
-[01:22:52] Caller 24 (Greg):  
-Guys on the thing looking at him or something. I don't know. Anyway, I'm only 19 years old, and I've got some problems with getting money for going to college.
+[01:22:50] Caller 24 (Greg Lear):  
+Maybe they're worried about the guys on the thing looking at him or something. I don't know. Anyway, I'm only 19 years old, and I've got some problems with getting money for going to college.
 
 [01:23:02] Art Bell:  
 Right.
 
-[01:23:02] Caller 24 (Greg):  
+[01:23:02] Caller 24 (Greg Lear):  
 And I think some of it has to do with just being a white man.
 
 [01:23:06] Art Bell:  
 Why do you think that?
 
-[01:23:08] Caller 24 (Greg):  
+[01:23:08] Caller 24 (Greg Lear):  
 Well, I tried to go to this college in Santa Fe, New Mexico.
 
 [01:23:13] Art Bell:  
 Yes.
 
-[01:23:13] Caller 24 (Greg):  
+[01:23:13] Caller 24 (Greg Lear):  
 And the guy told me that it's people like me that who screwed up everything for their Indian, you know, culture and stuff.
 
 [01:23:22] Art Bell:  
 What?
 
-[01:23:23] Caller 24 (Greg):  
+[01:23:23] Caller 24 (Greg Lear):  
 Yeah.
 
 [01:23:25] Art Bell:  
 A guy told you that it's people like you that have screwed up everything for the Indian culture.
 
-[01:23:30] Caller 24 (Greg):  
+[01:23:30] Caller 24 (Greg Lear):  
 Yeah, white man.
 
 [01:23:31] Art Bell:  
 Well, I tell you, I'd pick another college quick if I was you.
 
-[01:23:34] Caller 24 (Greg):  
+[01:23:34] Caller 24 (Greg Lear):  
 Well, and he told me we wouldn't want you going here anyway. But I called him-
 
 [01:23:39] Art Bell:  
 Well, then you certainly wouldn't want to go there, would you? Tell him to take his college and shove it.
 
-[01:23:44] Caller 24 (Greg):  
-Stuff like that, and you know, I can't get along because I don't have a job.
+[01:23:44] Caller 24 (Greg Lear):  
+But it's stuff like that, and you know, I can't get a loan because I don't have a job, and-
 
 [01:23:48] Art Bell:  
 Well, see, that's because you don't have a job, not because you're not a black man.
 
-[01:23:52] Caller 24 (Greg):  
+[01:23:52] Caller 24 (Greg Lear):  
 Well, that's right.
 
 [01:23:53] Art Bell:  
 It's because you don't have a job.
 
-[01:23:55] Caller 24 (Greg):  
+[01:23:55] Caller 24 (Greg Lear):  
 Anyway,
 
 [01:23:56] Art Bell:  
 Banks hate people who don't have jobs.
 
-[01:23:59] Caller 24 (Greg):  
+[01:23:59] Caller 24 (Greg Lear):  
 Well, that's another thing.
 
 [01:24:01] Art Bell:  

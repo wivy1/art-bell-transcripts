@@ -391,11 +391,17 @@ The hurricane?
 [00:46:09] Art Bell:  
 Yeah.
 
-[00:46:10] Art Bell:  
-Well, I don't. I don't really expect you to answer that.
+[00:46:10] James McCanney:  
+Well, uh-
 
-[00:46:14] Art Bell:  
-We are going to discuss the weather, aren't we? So why don't we begin by having you give us an overview of your research? In other words, traditional weather theory, and then comparing it to what you believe to be true, so that we can get an idea of where you're coming from, and then ask questions.
+[00:46:11] Art Bell:  
+I don't. I don't really expect you to answer that. We are going to discuss, though, weather, aren't we? So
+
+[00:46:17] James McCanney:  
+Yes.
+
+[00:46:18] Art Bell:  
+Why don't we begin by having you give us an overview of your research? In other words, traditional weather theory, and then comparing it to what you believe to be true, so that we can get an idea of where you're coming from, and then ask questions.
 
 [00:46:32] James McCanney:  
 Well, traditional weather theory for the main controllers of our Earth system, one is that the claim that solar light comes down to the Earth's surface, and then somehow magically comes up and drives the jet streams. And my concept is that the jet streams are actually electrical bands of ions and electrons in the upper atmosphere,
@@ -1271,10 +1277,10 @@ Yes, yes, it has, it has, and the Russians did a very interesting experiment in 
 Very near the end of the disk or the edge of the disk, all the way around.
 
 [01:43:54] James McCanney:  
-Right, and so the solar flaring, the fusion, the solar corona, which is almost relativistic speed electrons whizzing around the sun with no physical means of keeping them there. All of this is related to a very super atom type of state that the sun is and this is very volatile. We've seen comets come in, and like back in the '98, when those two comets came in, and I remember you had it posted on your web page. Even those that tremendous flare, one of them-
+Right, and so the solar flaring, the fusion, the solar corona, which is almost relativistic speed electrons whizzing around the sun with no physical means of keeping them there. All of this is related to a very super atom type of state that the sun is and this is very volatile. We've seen comets come in, and like back in the '98, when those two comets came in, and I remember you had it posted on your web page even. Those- that tremendous flare. One of them went through a-
 
 [01:44:30] Art Bell:  
-Went through. You know what? There's no question about it. Comets, either doing close passes or impacting with the sun, just are spectacular events that cause big events on the sun, don't they?
+There's- you know what? There's no question about it. Comets, either doing close passes or impacting with the sun, just are spectacular events that cause big events on the sun, don't they?
 
 [01:44:43] James McCanney:  
 Yes, and they're not unrelated, like some scientists would have you think. They're very related, and so my belief with the sun is that. By the way, the other thing I look at are the number of comets coming in and where they're coming from in this past year, from about February, and we have just been barraged by comets coming from the south, and that has told me that there's an entourage of things coming in, and it tells me that something big possibly may be coming in from the south, carrying all the stuff with it, and we're just seeing the beginnings of this. So,
@@ -1415,10 +1421,19 @@ Right.
 So I don't just dismiss all of this out of hand. But do you? Is it your view that there is a Planet X coming, or has been here in the past?
 
 [01:58:30] James McCanney:  
-Well, for example, the 3,600-year time frame that people keep quoting is actually related to the Venus event, which was you know what Velikovsky was talking about. And if it became the planet Venus, then it's not out there to come back again. So true that you know a lot of people mix stuff together is what I'm saying, not realizing that they're contradicting themselves in doing so. So, but it does appear from old you know the Sumerian, the Egyptian, obviously when Solon went back and talked to the Egyptians from Greece, they told him, yeah, this has happened to us, and it's a major catastrophe. It comes from outside,
+Well, for example, the 3,600-year time frame that people keep quoting is actually related to the Venus event, which was you know what Velikovsky was talking about. And if it became the planet Venus, then it's not out there to come back again. So true that you know a lot of people mix stuff together is what I'm saying, not realizing that they're contradicting themselves in doing so. So, but it does appear from old you know the Sumerian, the Egyptian, obviously when Solon went back and talked to the Egyptians from Greece, they told him, yeah, this has happened to us, and it's a major catastrophe. It comes from outside.
+
+[01:59:18] Art Bell:  
+Mm-hmm.
 
 [01:59:19] James McCanney:  
-And the Hopi Indians from your area of the world talk about that. In fact, I was listening to Robert Ghost Wolf one night. You were talking with him, and of course, being a comet guy, I was listening, and he's talking about the seven levels of Earth change, and
+And the Hopi Indians from your area
+
+[01:59:22] Art Bell:  
+You bet.
+
+[01:59:22] James McCanney:  
+Of the world talk about that. In fact, I was listening to Robert Ghost Wolf one night. You were talking with him, and of course, being a comet guy, I was listening, and he's talking about the seven levels of Earth change, and
 
 [01:59:37] Art Bell:  
 Yes,
@@ -1643,7 +1658,7 @@ Well, but there's something here I don't get. Why would they lie to us? Why not 
 Well, the motive may be that they don't want to tell us about this monster object coming in from the southern hemisphere that's bringing all these comets in that I've been seeing, and also increasing the energy of the sun.
 
 [02:17:00] Art Bell:  
-Planet X for a better
+Planet X for a better- lack of better-
 
 [02:17:02] James McCanney:  
 Possibly our friend Planet X, and so this is something I've suspected all along. The early NASA studies made it very clear that there was a large object coming in from the southern region of the celestial sphere.
@@ -1661,7 +1676,13 @@ What law is that?
 It's it came into effect probably in the early '90s, possibly even the '80s. And it is an extension of martial law, basically, of the Western Hemisphere. Where and this this has to do also, for example, all of the scientists within NASA have signed non-disclosure agreements. So that's why scientists at NASA, you never see them at a press conference where they just get up and freely talk. All the information comes out of a press release, which is done through centralized offices, JPL or Goddard or whoever; those are the two big ones.
 
 [02:18:47] Art Bell:  
-I did have a couple of NASA guys on the show once. They never came back, though. All right, back to the lines. You're on the air with the Wildcard Line with James McCanney. Hello. Hello, hello, hello.
+I did have a couple of NASA guys on the show once. They never came back, though. All right, back to the lines. You're on the air with the Wildcard Line with James McCanney. Hello. Hello.
+
+[02:18:59] Caller 7:  
+Morning.
+
+[02:18:59] Art Bell:  
+Hel- hello, hello.
 
 [02:19:00] Caller 7:  
 Good morning.
@@ -1910,7 +1931,10 @@ Well, that's an interesting point. We'd be frying people right and left, I suppo
 Oh yes, because it would be directed. It would be used by a certain, you know, source, and we'd have birds falling out of the air and you know other things like that. It's not a good idea, knowing what we know today.
 
 [02:28:55] Art Bell:  
-Ah, there's a lot of people would have fits about birds falling out of the air. Believe me, all right, James. People falling out of the.
+Ah, there's a lot of people would have fits about birds falling out of the air. Believe me. All right, James, hold on.
+
+[02:28:59] James McCanney:  
+People falling out of the-
 
 [02:29:01] Art Bell:  
 That'll be even worse, yeah. James McCanney is my guest. From the High Desert, I'm Art Bell. This is Coast to Coast AM.
@@ -2259,10 +2283,10 @@ Any chance of sending you some mail?
 There's all kinds of chance of that, yes. But send me an email.
 
 [02:46:26] Caller 13 (Jim):  
-Yeah. Okay. I've got. I've been working. I've been listening to you for 12 years. I've solved the chaos problem. Are you familiar with that,
+Yeah. Okay. I've got. I've been working. I've been listening to you for 12 years. I've solved the chaos problem. Are you familiar with that, Mandelbrot?
 
 [02:46:36] Art Bell:  
-Mandelbrot? The what problem?
+The what problem?
 
 [02:46:37] Caller 13 (Jim):  
 The chaos.

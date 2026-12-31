@@ -161,7 +161,7 @@ I guess I don't know. There's these things in the woods out here, and there's no
 Wait, wait, wait! Slow down. Things in the woods.
 
 [00:38:03] Caller 3 (Hannah):  
-Yes, lights, lights.
+Yes, lights. Lights in the woods.
 
 [00:38:05] Art Bell:  
 Just only lights.
@@ -173,7 +173,13 @@ Yes.
 Nothing with teeth.
 
 [00:38:08] Caller 3 (Hannah):  
-No, lights floating through the woods. Well, that's bad. No bodies with them. No lanterns with them.
+No, lights floating through the woods.
+
+[00:38:12] Art Bell:  
+Well, that's bad enough.
+
+[00:38:12] Caller 3 (Hannah):  
+No bodies with them. No lanterns with them.
 
 [00:38:14] Art Bell:  
 Yeah.
@@ -203,13 +209,13 @@ Yes, I have. I've seen them myself. My brother and I both saw them at the same t
 Do you have a? You don't have fireflies up there, right? So it couldn't be a firefly.
 
 [00:39:03] Caller 3 (Hannah):  
-No, not much bigger than a firefly.
+No, no, not-
 
-[00:39:05] Art Bell:  
-More like a lantern.
+[00:39:04] Art Bell:  
+It's much bigger than a firefly, more like a lantern.
 
 [00:39:06] Caller 3 (Hannah):  
-Big. It's like a light bulb would be. You know.
+Yeah, it's big. It's like a light bulb would be. You know.
 
 [00:39:09] Art Bell:  
 Really.
@@ -806,16 +812,16 @@ From the High Desert, that's me. Good morning, everybody. Of course, Peter Daven
 There is absolutely no question in my mind. I know exactly what I saw. It's the only way that I could honestly describe it is having knowledge. I mean, people believe in things. I know what I saw. I don't know what it was, but I know it wasn't from here. It's you know nothing I've ever seen before.
 
 [01:26:58] Denise:  
-Correct. And the thing is that unless you've seen something like this, I didn't ask to see this thing. It sort of just popped into my vision, and the first thing I said was, "What the bleep is that?" to myself because I tend to talk to myself when you're delivering pizzas. You tend to do that, but it's it was it couldn't have been anything else. It was hovering over 75, and that is the thing. And it moved like nothing I had ever seen. And the thing was that I thought maybe I was going nuts until I met Tim, and he says, "And it's still here," and then I got scared.
+Correct. And the thing is that unless you've seen something like this, I didn't ask to see this thing. It sort of just popped into my vision, and the first thing I said was, "What the bleep is that?" to myself because I tend to talk to myself when you're delivering pizzas. You tend to do that, but it's it was it couldn't have been anything else. It was hovering over 75, and that is the thing. And it moved like nothing I had ever seen. And the thing was that I thought maybe I was going nuts until I met Tim, and he says, "And it's still here," and then I got scared. I mean, that was scary because-
 
 [01:27:45] Art Bell:  
-I mean, that was scary because that, and of course, your pizzas were getting cold.
+That, and of course, your pizzas were getting cold.
 
 [01:27:47] Denise:  
-Oh well, that's my half, a third of my livelihood.
+Oh well, that's my half, a third of my livelihood, yes.
 
-[01:27:51] Art Bell:  
-Yes, I understand.
+[01:27:52] Art Bell:  
+I understand.
 
 [01:27:53] Denise:  
 But the thing was that unless you have seen something like that, you can say, "Oh yes, I believe in that." That there are spaceships running around, but until you see one, and then you realize that so many things have happened that cannot be denied that come in a line, then you get scared, and this thing was ominous.
@@ -989,16 +995,28 @@ Yeah, I'm the one that had a job.
 Yeah. All right, I want to thank both of you for coming on. And Tim, I'm sure you know how to get hold of me. There's a million ways. Your story, it sounds like, may not be over.
 
 [01:37:24] Tim:  
-Well, part, you know, I'll tell you what. I have become completely nocturnal since this event. I Peter was saying to me, "Oh, you have no problem staying up till you know till two? I'm usually up till 4:30, five o'clock every day." Gotcha.
+Well, part, you know, I'll tell you what. I have become completely nocturnal since this event. I Peter was saying to me, "Oh, you have no problem staying up till you know till two?" I'm usually up till 4:30, five o'clock every day.
 
 [01:37:38] Art Bell:  
+Gotcha.
+
+[01:37:39] Tim:  
+Anymore.
+
+[01:37:39] Art Bell:  
 All right. Well, look, listen to me. If anything else happens, you get hold of me, and we'll follow up with you. All right?
 
 [01:37:44] Tim:  
 Well, absolutely. Thank you for giving us a forum, Art. We really appreciate it.
 
 [01:37:47] Art Bell:  
-All right, Tim, Denise, thank you both. Thank you. And good night. And Peter, hold on, and we will be right back. Michael Grumps.
+All right, Tim, Denise, thank you both.
+
+[01:37:50] Tim:  
+Thank you.
+
+[01:37:51] Art Bell:  
+And good night. And Peter, hold on, and we will be right back. Michael Grumps.
 
 All right, back we are with Peter Davenport from the UFO Reporting Center, the National UFO Reporting Center in Seattle, Washington. I want to add right here, and this is very important. So please listen to me very closely. The National UFO Reporting Center in Seattle is an incredibly important resource. They operate on donations. Without donations, they don't operate, and so that means that you've got to help us out here. And so I'm making the appeal for Peter, if you would send a $10 or a $20 donation to keep the National UFO Reporting Center going, I would appreciate it, and I know Peter would, and it would keep things going up there and keep these reports coming. So if you could make out a check for $10 or $20 or whatever you can afford, and send it to, are you ready to write? Do you have a pencil? P.O. Box 45623. That's P.O. Box 45623, University Station, Seattle, Washington, zip code is 98145-0623. I don't know if you have to have that on there. 98145. So once again, just make out a check to the National. It's a nonprofit Washington State organization, National UFO Reporting Center. Make the check out to the National UFO Reporting Center, P.O. Box 45623, University Station, Seattle, Washington, zip code 98145. Here's the guy once again who runs that, Peter Davenport. Peter.
 
@@ -1033,9 +1051,15 @@ That was the first authority or facility to call us about this report. They had 
 All right. We're very close to the bottom of the hour, but we have two guests, Chris and Mark. I think they're probably not both on the phone at the same time. Who have I got here?
 
 [01:43:28] Chris:  
-You've got Chris, but we can both hear you at the same time.
+You've got Chris,
 
-[01:43:32] Art Bell:  
+[01:43:29] Art Bell:  
+Hi.
+
+[01:43:29] Chris:  
+But we can both hear you at the same time.
+
+[01:43:31] Art Bell:  
 Hi, Chris. Mark, are you also there?
 
 [01:43:33] Mark:  
@@ -1045,7 +1069,13 @@ Yeah, this is Mark.
 Okay, good. We've got you both in. That's great.
 
 [01:43:36] Peter Davenport:  
-Good evening, gentlemen. Good evening.
+Good evening, gentlemen.
+
+[01:43:37] Mark:  
+Good evening.
+
+[01:43:37] Chris:  
+Good evening, Peter.
 
 [01:43:38] Art Bell:  
 You're going to have to speak up, good and loud, for us now. Okay. All right, everybody, get good and close to the phone and yell at us. So you guys were camping.
@@ -1965,10 +1995,10 @@ That's the answer to that one. They're lazy, and if they can't answer something,
 If it doesn't come over that CRT in their warm office with a nice cup of coffee sitting next to their computer, I guess it's a bit of a threat to them because they might otherwise have to go out and aggressively get the information. Take it risk.
 
 [03:03:47] Art Bell:  
-Actually, go to the field. Oh no,
+Actually, go to the field. Oh no. That's right.
 
-[03:03:50] Peter Davenport:  
-That's right. And the old saw about why don't they land in the White House lawn? You know, I believe, Art, that not only could they land on the White House lawn, but they could steal the White House and the press wouldn't cover it. All we would read about is that the White House had been moved for spring cleaning and renovation. It would be back in time for the next administration. Something like that. Some cover story, and they would actively pursue this. That's my opinion.
+[03:03:51] Peter Davenport:  
+And the old saw about why don't they land in the White House lawn? You know, I believe, Art, that not only could they land on the White House lawn, but they could steal the White House and the press wouldn't cover it. All we would read about is that the White House had been moved for spring cleaning and renovation. It would be back in time for the next administration. Something like that. Some cover story, and they would actively pursue this. That's my opinion.
 
 [03:04:24] Art Bell:  
 They'd probably find little saucer imprints on all the furniture in the White House. Anyway, I don't want to get into that. What's so? You've got another clip for us, no doubt.

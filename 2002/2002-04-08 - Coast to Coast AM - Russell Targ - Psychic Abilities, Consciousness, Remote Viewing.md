@@ -647,7 +647,7 @@ Well, of course, nobody knows the answer to that. What we believe is that it's a
 Right.
 
 [01:04:57] Russell Targ:  
-These things work across the room or across the country. That's what you mean by a non-local phenomena. And we'd say it's non-energetic for the same reason, is that there is energetic healing. There are energy healers. When she puts her hand near you, you can feel the blast of energy in your body, and that's an energy healer. That's the sort of thing that Barbara Brennan teaches, and Bob Rena and Reiki practitioners. On the other hand, there are spiritual healers and other prayer groups who recognize that you don't have to be in the person's neighborhood at all.
+These things work across the room or across the country. That's what you mean by a non-local phenomena. And we'd say it's non-energetic for the same reason, is that there is energetic healing. There are energy healers. When she puts her hand near you, you can feel the blast of energy in your body, and that's an energy healer. That's the sort of thing that Barbara Brennan teaches, and Barbara Brennan and Reiki practitioners. On the other hand, there are spiritual healers and other prayer groups who recognize that you don't have to be in the person's neighborhood at all.
 
 [01:05:36] Art Bell:  
 No.

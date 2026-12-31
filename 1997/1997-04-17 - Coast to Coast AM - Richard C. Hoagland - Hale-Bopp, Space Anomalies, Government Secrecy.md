@@ -71,7 +71,13 @@ All right, all right, all right. Very good. Let's for a second talk about NORAD 
 Good for you.
 
 [00:09:53] Art Bell:  
-And she said, "I'll send you a story." And as a matter of fact, I faxed it to you. It was in raw form at that point. Okay. And nobody is still sure why there was an alert, why there was a lockdown, why ID was suddenly required. I mean, they really got into a serious condition, and they may still be in one there. And I, you know, just just little talk show me. I'm thinking Cheyenne Mountain was supposed to withstand. Correct me if I'm wrong. A direct nuclear hit of some proportion. Pretty close, yeah. Pretty close, yeah. So, an A-10 smashing into it, or a 500-pound bomb going off over it, or even some guy's big old truck bomb exploding in front of it,
+And she said, "I'll send you a story." And as a matter of fact, I faxed it to you. It was in raw form at that point. Okay. And nobody is still sure why there was an alert, why there was a lockdown, why ID was suddenly required. I mean, they really got into a serious condition, and they may still be in one there. And I, you know, just just little talk show me. I'm thinking Cheyenne Mountain was supposed to withstand. Correct me if I'm wrong. A direct nuclear hit of some proportion. And-
+
+[00:10:26] Richard C. Hoagland:  
+Pretty close, yeah.
+
+[00:10:27] Art Bell:  
+Pretty close, yeah. So, an A-10 smashing into it, or a 500-pound bomb going off over it, or even some guy's big old truck bomb exploding in front of it,
 
 [00:10:41] Richard C. Hoagland:  
 Wouldn't even notice.
@@ -176,7 +182,19 @@ All of that.
 All of it.
 
 [00:19:51] Richard C. Hoagland:  
-Yeah. It used to be the Soviet Union. It used to be you know all-out nuclear war, MAD, mutual assured destruction, a response to a Soviet first strike, et cetera, et cetera. Now that we are friends with the Russians, and now that we are not mutually targeting, so we are told, missiles on each other's territory. Do you believe that, by the way? actually, yes, because my strong suspicion is that an awful lot of the Cold War was more hype than real to begin with, having to do with much more interesting agendas. And again, the deeper you get into this morass of who's telling you the truth and when and how much, the more you become very distrustful of anything you are told. Anything. I didn't used to be that way. Yeah, I am now.
+Yeah. It used to be the Soviet Union. It used to be you know all-out nuclear war, MAD, mutual assured destruction, a response to a Soviet first strike, et cetera, et cetera. Now that we are friends with the Russians, and now that we are not mutually targeting, so we are told, missiles on each other's territory.
+
+[00:20:12] Art Bell:  
+Do you believe that, by the way?
+
+[00:20:13] Richard C. Hoagland:  
+Actually, yes, because my strong suspicion is that an awful lot of the Cold War was more hype than real to begin with, having to do with much more interesting agendas. And again, the deeper you get into this morass of who's telling you the truth and when and how much, the more you become very distrustful of anything you are told. Anything. I didn't used to be that way.
+
+[00:20:36] Art Bell:  
+Yeah, me-
+
+[00:20:36] Richard C. Hoagland:  
+I am now.
 
 [00:20:37] Art Bell:  
 That's both of us. I used to be very trustful. Actually, when the FBI, for example, would come to the podium when I was young and say something, it was like gold. I mean, it was just true.
@@ -221,7 +239,19 @@ Yes,
 Including Bill Clinton having problems with his knees, including the Old Navy business, which we'll get to. You keep laughing about that.
 
 [00:27:13] Art Bell:  
-I do because I fielded so many of the responses that came in after that. Yeah, so did we. Hundreds and hundreds of responses, and they ranged, by the way, from split down the middle, about fifty-fifty. I would say people who said, "Yes, you know, I called that number and I got a back door by hitting the asterisks pound sign or whatever, and I got a message," to people who went into the store and were apparently taken seriously, and then I would say there was another half who, when they approached the you know the store owner, got a response like, "Oh no, here comes another one," or something to that effect. And so it was a great mixed response. But I was shocked because frankly, you couldn't see me when you came out with this Old Navy store business. I was sitting here shaking my head, going, "Oh, Richard, what are we doing? What are we doing?" And yet it came back mixed. And so there I was shaking my head at the responses, going, "What the hell? What is going on?"
+I do because I fielded so many of the responses that came in after that, Richard.
+
+[00:27:19] Richard C. Hoagland:  
+Yeah, so did we.
+
+[00:27:20] Art Bell:  
+Hundreds and hundreds
+
+[00:27:21] Richard C. Hoagland:  
+Yep, yep.
+
+[00:27:22] Art Bell:  
+of responses, and they ranged, by the way, from split down the middle, about fifty-fifty. I would say people who said, "Yes, you know, I called that number and I got a back door by hitting the asterisks pound sign or whatever, and I got a message," to people who went into the store and were apparently taken seriously, and then I would say there was another half who, when they approached the you know the store owner, got a response like, "Oh no, here comes another one," or something to that effect. And so it was a great mixed response. But I was shocked because frankly, you couldn't see me when you came out with this Old Navy store business. I was sitting here shaking my head, going, "Oh, Richard, what are we doing? What are we doing?" And yet it came back mixed. And so there I was shaking my head at the responses, going, "What the hell? What is going on?"
 
 [00:28:24] Richard C. Hoagland:  
 Yeah. Well, the way you bury a signal is to mix it in with noise. A signal is only a signal if you recognize it is a signal. If you're communicating in code, that's why codes exist. Art, during World War II, in an effort to foil the Japanese, the U.S. government, the army hired Navajo code talkers.
@@ -950,13 +980,49 @@ It is official footage from the space shuttle mission of Columbia in Earth orbit
 Just prove they could do the work.
 
 [01:26:51] Richard C. Hoagland:  
-Well, you know, you have temperature, you have time and time and what do they call those? Time and motion studies. You know, you have a lot of right building something in orbit. We're not really ready to build a big thing in orbit, and we're trying to get ready.
+Well, you know, you have temperature, you have-
+
+[01:26:52] Art Bell:  
+Yeah.
+
+[01:26:53] Richard C. Hoagland:  
+Time and- time and what do they call those? Time and motion studies. You know, you have a lot of-
+
+[01:26:56] Art Bell:  
+Right.
+
+[01:26:57] Richard C. Hoagland:  
+Building something in orbit. We're not really ready to build a big thing in orbit,
+
+[01:27:01] Art Bell:  
+All right, it was-
+
+[01:27:02] Richard C. Hoagland:  
+And we're trying to get ready.
 
 [01:27:02] Art Bell:  
-STS-1?
+STS what?
+
+[01:27:04] Richard C. Hoagland:  
+STS-80.
+
+[01:27:05] Art Bell:  
+Eighty.
 
 [01:27:06] Richard C. Hoagland:  
-STS-80. STS stands for Space Transportation System. Eighty. That's NASA's technical name for the shuttle. Mission number 80.
+STS stands for Space Transportation System.
+
+[01:27:10] Art Bell:  
+Eighty.
+
+[01:27:10] Richard C. Hoagland:  
+That's NASA's
+
+[01:27:11] Art Bell:  
+Mission number 80.
+
+[01:27:11] Richard C. Hoagland:  
+technical name for the shuttle. Mission number 80.
 
 [01:27:15] Art Bell:  
 All right.
@@ -1361,16 +1427,34 @@ I heard something about it.
 And Richard,
 
 [01:47:59] Richard C. Hoagland:  
-I've authored a book. It's called *The Monuments of Mars*.
+I've authored a book.
+
+[01:48:01] Art Bell:  
+It-
+
+[01:48:01] Richard C. Hoagland:  
+It's called *The Monuments of Mars*.
 
 [01:48:03] Art Bell:  
-Exactly. It
+Exactly. It doc-
 
 [01:48:04] Richard C. Hoagland:  
-It it fourth edition. Okay, we even have an eight hundred number.
+Fourth edition.
+
+[01:48:05] Art Bell:  
+Okay, it-
+
+[01:48:06] Richard C. Hoagland:  
+We even have an eight hundred number.
 
 [01:48:08] Art Bell:  
-We'll get so it's rumored. We'll get it on. Richard, it documents a lot of crap that's going wrong on Earth right now, socially, in the economy, with the weather, with Earth changes, with every single aspect of human endeavor. It documents things going south at a fast rate and an ever increasing rate. And I've got a feeling that what this human race is headed toward, in what I call the quickening, ties in in some way with what's beginning to go on at a faster and faster rate that you've been talking about tonight, it all ties in somehow. Now I'm just a talk show host, and I documented what's going on. I think quite well in that book, but I would like to know if you think it ties in to this headlong race. We're headed toward an event, Richard, of some sort.
+We'll get to it.
+
+[01:48:09] Richard C. Hoagland:  
+So it's rumored.
+
+[01:48:10] Art Bell:  
+We'll get it on. Richard, it documents a lot of crap that's going wrong on Earth right now, socially, in the economy, with the weather, with Earth changes, with every single aspect of human endeavor. It documents things going south at a fast rate and an ever increasing rate. And I've got a feeling that what this human race is headed toward, in what I call the quickening, ties in in some way with what's beginning to go on at a faster and faster rate that you've been talking about tonight, it all ties in somehow. Now I'm just a talk show host, and I documented what's going on. I think quite well in that book, but I would like to know if you think it ties in to this headlong race. We're headed toward an event, Richard, of some sort.
 
 [01:49:07] Richard C. Hoagland:  
 Well, you want the long or the short answer? And for me, that's something.
@@ -1586,19 +1670,31 @@ That is a very familiar number.
 Doesn't that have a familiar ring to it? 1-800-864-7991. Hundreds
 
 [01:58:18] Art Bell:  
-Materials. Probably not. Well, it's a nice idea.
+Materials. Probably not.
 
 [01:58:23] Richard C. Hoagland:  
-Why don't we say to Warner, you know, think about it. All right. Apparently, we're in the catalog, and I haven't seen the catalog yet, but I understand that they've done a neat job. Anyway, if you really want to get a feel for how this all started and why, you know, a former Cronkite science advisor and Angstrom medal winner and all that, got into airy fairy extraterrestrial ruins. This gives you the blow-by-blow. The if you don't have a lot of time to read, and as an author, you'll make me cry if I hear you don't. But if you don't have a lot of time to read, then I would recommend that if you're brand new to this, you get one of the videos. I was invited to NASA five times over the last several years in the front door, briefed thousands of the rank and file of engineers. You'd think they would have gotten wise to us after the first couple of times, but they kept inviting us back. Isn't that interesting?
+Well, it's a nice idea. Why don't we say to Warner, you know, think about it. All right. Apparently, we're in the catalog, and I haven't seen the catalog yet, but I understand that they've done a neat job. Anyway, if you really want to get a feel for how this all started and why, you know, a former Cronkite science advisor and Angstrom medal winner and all that, got into airy fairy extraterrestrial ruins. This gives you the blow-by-blow. The if you don't have a lot of time to read, and as an author, you'll make me cry if I hear you don't. But if you don't have a lot of time to read, then I would recommend that if you're brand new to this, you get one of the videos. I was invited to NASA five times over the last several years in the front door, briefed thousands of the rank and file of engineers. You'd think they would have gotten wise to us after the first couple of times, but they kept inviting us back. Isn't that interesting?
 
 [01:59:17] Art Bell:  
 It is, yes.
 
 [01:59:19] Richard C. Hoagland:  
-So we put one of these on video. The first major briefing where the head of the Lewis Research Center literally told the assembled audience, which was about 1,000 engineers and scientists in the auditorium there in Cleveland, as well as 4,000 around the rest of the center watching on closed circuit television, all of whom were given an official government ID account number so they could charge their time watching my briefing to their official account. Isn't this rather extraordinary? That is, yes. Very, very. Anyway, we we they tape the whole thing.
+So we put one of these on video. The first major briefing where the head of the Lewis Research Center literally told the assembled audience, which was about 1,000 engineers and scientists in the auditorium there in Cleveland, as well as 4,000 around the rest of the center watching on closed circuit television, all of whom were given an official government ID account number so they could charge their time watching my briefing to their official account.
+
+[01:59:50] Art Bell:  
+Wow.
+
+[01:59:50] Richard C. Hoagland:  
+Isn't this rather extraordinary?
+
+[01:59:51] Art Bell:  
+That is, yes. Very, very.
+
+[01:59:53] Richard C. Hoagland:  
+Anyway, they taped the whole thing.
 
 [01:59:55] Art Bell:  
-All right, so they
+All right, so they can get-
 
 [01:59:55] Richard C. Hoagland:  
 And they provided us the tape, and we made that tape now available, and it's called the NASA Cydonia Briefings. That's tape number one. Then we went on to the UN through Susan's efforts back in '92. That is really an overview, not only of the Mars material but also of the physics. You'll hear me mention 19.5 an awful lot on Art Bell's show. That's because it turns out that the ruins at Cydonia on Mars and on the Moon have been encoded with a particular recurring, repeating, redundant geometry. Was that redundant enough? And that geometry is in turn the code key to a new/slash very old physics. It turns out a physics which not only allows us to predict the quickening, the rise in physics, the changes in weather, the geology, the you know bursts coming from the sun, all those interesting things, but also to basically lim out the motive power to allow spaceships like we're seeing in this STS-80 video, which is not yet available, but will be. We'll join the pack pretty soon to be explained. It's getting late.
@@ -1913,13 +2009,22 @@ I don't think. I don't think so. Europa has its own unique.
 Possibly life.
 
 [02:25:25] Richard C. Hoagland:  
-Yeah, obviously, and we're talking about an ocean.
+Yeah, obviously, and we're talking about an ocean. We're talking about
+
+[02:25:27] Art Bell:  
+Yeah, yeah.
 
 [02:25:28] Richard C. Hoagland:  
-We're talking about millions of years.
+millions of years-
 
 [02:25:28] Art Bell:  
-We're going to get sidetracked here. So your point is that
+Well, we're going to get sidetracked here.
+
+[02:25:30] Richard C. Hoagland:  
+All that.
+
+[02:25:30] Art Bell:  
+So your point is that on the Moon-
 
 [02:25:32] Richard C. Hoagland:  
 My point is that given that this solar system has had obviously intelligent activity prior to some incredible line of demarcation.
@@ -2504,7 +2609,13 @@ Yes, sir. My radio sort of faded out when I thought I heard you say, Richard, th
 Yep, we're going to make them both available. We now have the first generation of STS-48, which we didn't have when I did the extension of the UN. So what we're going to do is a composite tape with analysis and computer overlays, and this critical assessment by this team of aerospace professionals who literally worked out all the round of equations and to work with our space hardware for the last 30 years. And when they say this stuff is doing things that can't be done, people will believe them because they're the guys who got us to and from the moon, among other things, with old-fashioned rockets. Whatever we're looking at in this video, it ain't rockets.
 
 [03:04:31] Caller 2 (Steve):  
-Right. Second question. I've done a four-page fax just a little while ago on some NASA JPL pictures of yes, yes, I got it. And they were put in there by the director of publications of Mrs. Anderson, who, incidentally, I'm going to send a fax to to respectfully request that she and your company access your paper. And they had a picture of lobate flows with volcanic vents on the moon. On
+Right. Second question. I sent a four-page fax to you just a little while ago on some NASA JPL pictures of-
+
+[03:04:38] Richard C. Hoagland:  
+Yes, yes, I got it.
+
+[03:04:39] Caller 2 (Steve):  
+And they were put in there by the director of publications, Mrs. Anderson, who, incidentally, I'm going to send a fax to to respectfully request that she and your company access your paper. And they had a picture of lobate flows with volcanic vents on the moon. On
 
 [03:05:04] Richard C. Hoagland:  
 On Europa.
@@ -2543,7 +2654,7 @@ Right, I am from Russia, and I'm freelance
 A freelance photographer.
 
 [03:06:00] Caller 3 (Boris):  
-And I've been here for seven years and I was trying to actually somehow advertise the video I shot a long time ago in Moscow between 1999 and 1990.
+And I've been here for seven years and I was trying to actually somehow advertise the video I shot a long time ago in Moscow between 1989 and 1990.
 
 [03:06:13] Art Bell:  
 What is the video of?
@@ -2651,7 +2762,13 @@ Absolutely.
 Send me the picture.
 
 [03:08:35] Caller 5:  
-Oh yeah, but I wait. I have a. I have. After I have to tell you because it's very very interesting. I walked in there and because I heard what you said about it before. We tried to call that number, you know, and it said that there weren't any stores in our area. So because we were in Bellingham then. Right. We were in Bellingham because we were staying up with some friends. We heard your program. We just called it and instantly said blah blah. You know, there's no stores in this area. But So I went to the mall the other day. I walked in there, and there was a woman with She looked like she had headphones on, and plus she had like a hip pack on, like black stuff. I don't know. Like it looked like maybe there was a battery holder and stuff for her headpiece or something. But she was like decked head, just weird. And she never looked up at me or anything. But I asked her. She was like really rude, you know. And I thought that's really strange that she would be standing right in the doorway because, you know, if you know anything about like selling stuff, you know that that kind of a look
+Oh yeah, but wait. I have a story I have to tell you because it's very very interesting. I walked in there and because I heard what you said about it before. We tried to call that number, you know, and it said that there weren't any stores in our area. So because we were in Bellingham then.
+
+[03:08:52] Richard C. Hoagland:  
+Right.
+
+[03:08:53] Caller 5:  
+We were in Bellingham because we were staying up with some friends. We heard your program. We just called it and instantly said blah blah. You know, there's no stores in this area. But So I went to the mall the other day. I walked in there, and there was a woman with She looked like she had headphones on, and plus she had like a hip pack on, like black stuff. I don't know. Like it looked like maybe there was a battery holder and stuff for her headpiece or something. But she was like decked head, just weird. And she never looked up at me or anything. But I asked her. She was like really rude, you know. And I thought that's really strange that she would be standing right in the doorway because, you know, if you know anything about like selling stuff, you know that that kind of a look
 
 [03:09:34] Richard C. Hoagland:  
 Uh-huh.

@@ -814,7 +814,7 @@ Just a guess.
 Just a guess. I would imagine over 36.
 
 [00:40:22] Art Bell:  
-Over 30?
+Over 36?
 
 [00:40:22] Steven Gibbs:  
 I would say over- I would say anywhere from 36 to 50 people.
@@ -1011,11 +1011,14 @@ Now, now, now, I don't mean dead here because we would have their charred little
 [00:49:19] Steven Gibbs:  
 Well, my- Michael Francis Mazurkiewicz over in Great Falls is able to jump back and then return safely, and so I'm pretty certain that from that report, and from what a few others have told me that they reached their destination point safely. But I can't be certain about all of them. You know, some might have even gotten trapped in other dimensions for all I know.
 
-[00:49:54] Steven Gibbs:  
+[00:49:53] Art Bell:  
 Ah.
 
-[00:49:54] Art Bell:  
-There is a definite possible hitch.
+[00:49:54] Steven Gibbs:  
+Uh, there is-
+
+[00:49:55] Art Bell:  
+A definite possible hitch.
 
 [00:49:57] Steven Gibbs:  
 There is a little bit of a danger there that I haven't ever heard of anybody with a hyper resonator getting trapped in other dimensions yet. But I suspect there might have been a few who may have had bad intentions, and they suffered the consequences because of it.
@@ -1204,7 +1207,10 @@ That way, it doesn't disrupt the spacetime continuum. Because if that were to ha
 So you're saying then there is a natural, ah-
 
 [01:00:18] Steven Gibbs:  
-It's a law. It's a time law that can't be broken. It- because if the- if it were possible to change our own direct past timeline, God, this would be a disaster.
+It's a law. It's a time law that can't be broken. It- because if the- if it were possible to change our own direct past timeline, God, this-
+
+[01:00:31] Art Bell:  
+It'd be a disaster.
 
 [01:00:33] Steven Gibbs:  
 Yeah, it'd be a- just a utter disaster.
@@ -3202,16 +3208,28 @@ He would not be blind.
 Not according to Steven.
 
 [02:39:40] Caller 23 (David):  
-Wow. Now, would I come back? I mean, well, also, when I went back into time, would I be blind? Well, that's- I mean, I- you go as you are.
+Wow. Now, would I come back? I mean, well, also, when I went back into time, would I be blind? Now there-
+
+[02:39:48] Art Bell:  
+Well, that's-
+
+[02:39:49] Caller 23 (David):  
+I mean, I-
+
+[02:39:50] Art Bell:  
+That's-
+
+[02:39:50] Caller 23 (David):  
+You go as you are.
 
 [02:39:52] Art Bell:  
 You know, that's one I can't answer.
 
 [02:39:53] Caller 23 (David):  
-Oh, damn!
+Oh.
 
 [02:39:54] Art Bell:  
-I'm sorry, I don't have Steven here to answer that.
+Damn. I'm sorry, I don't have Steven here to answer that.
 
 [02:39:57] Caller 23 (David):  
 Gosh, is there a way that maybe you could- I could give you my number off there. Could you? And I didn't get-
@@ -3262,7 +3280,7 @@ Okay.
 I did. I looked through so much stuff here, and I know it's here. I'm just not sure where. The other very, very interesting thing was that his device begins with the 7.8 hertz frequency, which is, as a matter of fact, a frequency that is thought to be the frequency in which the brain operates. Substitute word soul, whatever you want. The brain, the soul, the id, the whatever it is that we are, the energy we are, resonates at that frequency. That's where he begins. It was very interesting. Wildcard line, you're on the air. Hello.
 
 [02:41:13] Caller 24 (Dan):  
-Hi. All right. Great interview tonight. This is Dan from New District.
+Hi, Art. Great interview tonight. This is Dan from New District.
 
 [02:41:16] Art Bell:  
 Hi, Dan. I thought it was fun.
@@ -3382,7 +3400,13 @@ What's my personal theory, anyway?
 What did you think of Steven Gibbs?
 
 [02:44:42] Caller 25 (Michael):  
-God, I'd want one of those. All right. I really would.
+God, I'd want one of those.
+
+[02:44:44] Art Bell:  
+All right, sir.
+
+[02:44:45] Caller 25 (Michael):  
+I really would.
 
 [02:44:46] Art Bell:  
 I appreciate the call. Thank you. West of the Rockies, you're on the air.
@@ -3391,9 +3415,12 @@ I appreciate the call. Thank you. West of the Rockies, you're on the air.
 Hey, Art. This is Curtis from San Diego.
 
 [02:44:52] Art Bell:  
-Hello, Curtis. How you doing?
+Hello, Curtis.
 
-[02:44:53] Caller 26 (Curtis):  
+[02:44:52] Caller 26 (Curtis):  
+How you doing?
+
+[02:44:53] Art Bell:  
 Ah, very well.
 
 [02:44:55] Caller 26 (Curtis):  
@@ -3445,7 +3472,19 @@ I was going to ask you about- I have a hunch about something about the Roswell.
 I mean, you said, "I could do that," so I said, "Go ahead." Anyway, what do you want to ask about Roswell?
 
 [02:45:52] Caller 26 (Curtis):  
-Okay, Roswell, the UFO was crashed and the government took it, and that's been like 40, 50 years ago now. And what I believe there's a hunch about new book coming out. Yeah, I heard about that.
+Okay, Roswell, the UFO was crashed and the government took it, and that's been like 40, 50 years ago now. And what I believe-
+
+[02:46:03] Art Bell:  
+There's a new-
+
+[02:46:03] Caller 26 (Curtis):  
+I have a hunch about-
+
+[02:46:04] Art Bell:  
+New book coming out.
+
+[02:46:06] Caller 26 (Curtis):  
+Yeah, I heard about that.
 
 [02:46:07] Art Bell:  
 It's called The Day After Roswell. Supposed to blow the lid off the whole thing.

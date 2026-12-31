@@ -3891,7 +3891,7 @@ Do you really?
 Yeah, but the railroad has kept the population stable here 40 years. Wakes people up at night. Nothing else to do, so it keeps the population stable.
 
 [04:19:23] Art Bell:  
-Well, apparently your town councilors have nothing else to do. They just keep buying traffic lights.
+Well, apparently your town council must have nothing else to do. They just keep buying traffic lights.
 
 [04:19:32] Caller 27:  
 Well, at least we're making improvements. They took two of them out.
@@ -6039,9 +6039,33 @@ Hi, Tom.
 You want to hear my prediction, or do you want to play the game first?
 
 [05:21:19] Art Bell:  
-Well, I'm. I tell you, 2 o'clock is a cutoff, Tom. For the game. Oh, okay. The $100 challenge. Okay. Well, we don't just give you my prediction. All right. Well, no, it's not 2 o'clock here yet. Okay. So I mean, you're still in the ballpark. Let's hear your prediction.
+Well, I'm cu- I tell you, 2 o'clock is a cutoff, Tom.
 
-[05:21:37] Caller 46 (Tom):  
+[05:21:23] Caller 46 (Tom):  
+For?
+
+[05:21:23] Art Bell:  
+For the game.
+
+[05:21:24] Caller 46 (Tom):  
+Oh, okay.
+
+[05:21:25] Art Bell:  
+The $100 challenge.
+
+[05:21:27] Caller 46 (Tom):  
+Okay. Well, then I'll just give you my prediction.
+
+[05:21:29] Art Bell:  
+All right. Well, no, it's not 2 o'clock here yet.
+
+[05:21:31] Caller 46 (Tom):  
+Oh, okay.
+
+[05:21:32] Art Bell:  
+So I mean, you're still in the ballpark. Let's hear your prediction.
+
+[05:21:35] Caller 46 (Tom):  
 My prediction is that the biggest new internet service provider will be Kmart when they offer it for free.
 
 [05:21:42] Art Bell:  

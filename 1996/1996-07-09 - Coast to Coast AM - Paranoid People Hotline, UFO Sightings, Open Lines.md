@@ -1264,10 +1264,10 @@ Doesn't that require at least a judge to sign off on it?
 Yes, but it doesn't require that they notify me of it.
 
 [01:04:18] Caller 16:  
-No, it doesn't. But what do you imagine they were telling the judge to give?
+No, it doesn't. But what do you imagine they were telling the judge to give us-
 
 [01:04:22] Art Bell:  
-No, we have doubled the number of legal wiretaps this year in America that we are doing. I said legal. How many not sanctioned wiretaps. Do you think we're doing?
+Now, we have doubled the number of legal wiretaps this year in America that we are doing. I said legal. How many not sanctioned wiretaps. Do you think we're doing?
 
 [01:04:32] Caller 16:  
 Well, I would hope none.
@@ -1837,13 +1837,13 @@ Right,
 And you had a choice to either tell Clinton or not, would you?
 
 [01:23:43] Caller 24:  
-Well, I mean, no.
+Well, I mean, no. I mean, why-
 
-[01:23:45] Art Bell:  
+[01:23:46] Art Bell:  
 All right. So then we'll presume he doesn't know.
 
 [01:23:49] Caller 24:  
-All right, presuming doesn't know.
+All right, presume he doesn't know.
 
 [01:23:50] Art Bell:  
 Okay.
@@ -2320,7 +2320,13 @@ People have been known. This is a very transient town. They have lots of transie
 It's like you wouldn't even know if somebody disappeared.
 
 [01:38:32] Caller 28 (Joe):  
-Right, exactly. And lots of people living in the woods. Lots of people living in the canyons. Places around here.
+Right, exactly.
+
+[01:38:33] Art Bell:  
+Mm-hmm.
+
+[01:38:34] Caller 28 (Joe):  
+And lots of people living in the woods. Lots of people living in the canyons. Places around here.
 
 [01:38:39] Art Bell:  
 Well, there's something to think about. These subterranean people, they've got to eat too.
@@ -4330,8 +4336,14 @@ And there are others on the left, reasonable, middle, planted people who actuall
 [02:47:38] Caller 51 (Mike):  
 Well, I completely understand you. It's the first presidential election that I have just been disgusted with.
 
-[02:47:44] Art Bell:  
-Yeah, I mean Bob Dole by the day is disappointing me. I haven't even seen a campaign from the guy yet. Not what I call one.
+[02:47:45] Art Bell:  
+Yeah.
+
+[02:47:45] Caller 51 (Mike):  
+And you-
+
+[02:47:46] Art Bell:  
+I mean Bob Dole by the day is disappointing me. He's not- I haven't even seen a campaign from the guy yet. Not what I call one.
 
 [02:47:53] Caller 51 (Mike):  
 No.

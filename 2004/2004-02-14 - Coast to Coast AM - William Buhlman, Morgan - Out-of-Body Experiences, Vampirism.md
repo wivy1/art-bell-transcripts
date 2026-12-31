@@ -783,7 +783,13 @@ You know, I never thought of that. Go to like Google, Google, and Google vampire
 Yes, there are churches in New York City, temples, and there's one in Seattle. We have them; they're growing.
 
 [00:25:43] Art Bell:  
-You know, I actually, I think I believe you. I really do. I think that it may be so, and that's going to concern a lot of people. All right, a few questions from the audience. First-time caller line. You're on the air with Morgan the Vampire.
+You know, I actually, I think I believe you. I really do. I think that it may be so, and that's going to concern a lot of people. All right, a few questions from the audience.
+
+[00:25:55] Morgan:  
+Mm-hmm.
+
+[00:25:55] Art Bell:  
+First-time caller line. You're on the air with Morgan the Vampire.
 
 [00:26:00] Caller 1 (David):  
 Yes. Hi, my name's David. I'm calling from New Jersey.
@@ -803,17 +809,26 @@ I do personally do not like garlic. I don't eat it. I have nothing to do with it
 [00:26:15] Art Bell:  
 Oh, really?
 
+[00:26:15] Caller 1 (David):  
+Okay. And also-
+
 [00:26:16] Morgan:  
-That's my personal preference. It makes me very ill. I'll break out in a rash.
+That's my personal preference.
+
+[00:26:18] Caller 1 (David):  
+Is there a cure for-
+
+[00:26:18] Morgan:  
+It makes me very ill. I'll break out in a rash.
 
 [00:26:21] Art Bell:  
 Oh, do you hear that?
 
 [00:26:22] Caller 1 (David):  
-Break out in a rash.
+Break out in a rash, yeah.
 
 [00:26:23] Art Bell:  
-Yeah. Yeah, yeah, he breaks out in a rash.
+Yeah. Yeah, he breaks out in a rash.
 
 [00:26:25] Caller 1 (David):  
 Also, is there a cure for the bloodlust?
@@ -978,10 +993,16 @@ Yes.
 But see that that's not altogether different than other people believe. They just it sounds like is is vampirism a religion? Is it fair to call it a religion?
 
 [00:28:57] Morgan:  
-Yes, it is.
+Yes.
 
-[00:28:59] Art Bell:  
-Mm-hmm. And in that religion, what is worshipped? Is it a deity or is it?
+[00:28:57] Art Bell:  
+It is?
+
+[00:28:58] Morgan:  
+Mm-hmm.
+
+[00:29:01] Art Bell:  
+And in that religion, what is worshipped? Is it a deity or is it?
 
 [00:29:09] Morgan:  
 We worship one another.
@@ -990,7 +1011,13 @@ We worship one another.
 Really.
 
 [00:29:12] Morgan:  
-Mm-hmm. And we worship our undead gods.
+Mm-hmm.
+
+[00:29:14] Art Bell:  
+Well, it seems like-
+
+[00:29:14] Morgan:  
+And we worship our undead gods.
 
 [00:29:17] Art Bell:  
 Undead gods.
@@ -1035,10 +1062,10 @@ Yes, I was wondering why you would have to have an oxygen tube
 To breathe?
 
 [00:29:52] Caller 3:  
-Yeah. Yeah.
+Yeah.
 
-[00:29:54] Art Bell:  
-Morgan.
+[00:29:53] Art Bell:  
+Yeah. Morgan?
 
 [00:29:55] Morgan:  
 I couldn't hear the question.
@@ -1233,10 +1260,16 @@ Yes.
 Okay. And you live on blood alone?
 
 [00:32:49] Morgan:  
-No. No. No. No. I eat food.
+No. No. No.
+
+[00:32:50] Caller 5 (Kenny):  
+No.
+
+[00:32:50] Morgan:  
+I eat food.
 
 [00:32:51] Art Bell:  
-No. No. Do you? Do you? Do you take blood or drink blood just as a dietary supplement, or is it important?
+Now, now, do you? Do you? Do you take blood or drink blood just as a dietary supplement, or is it important?
 
 [00:33:02] Morgan:  
 Blood is spiritual, and it's necessary. Without it, if I go more than a week, or if any of us go more than a week, we become very irritable.
@@ -1472,8 +1505,8 @@ Blood of animals?
 [00:37:18] Art Bell:  
 That's a really good question. A really maybe a too good a question.
 
-[00:37:25] Morgan:  
-And blood from an animal will suffice with nothing else available, but will not do the trick ultimately. Once you've had the taste of blood in your system, you need human blood,
+[00:37:24] Morgan:  
+Mm-hmm. And blood from an animal will suffice with nothing else available, but it will not do the trick ultimately. Once you've had the taste of blood in your system, you need human blood,
 
 [00:37:37] Art Bell:  
 Brother.
@@ -1816,10 +1849,10 @@ Dr. Raymond Moody.
 Yes, who's a wonderful man, and he did a great service to humanity by breaking the mold and starting to talk about these subjects. And he brought a lot of credibility to the topic because he was a medical he was a physician, and people started to take this stuff seriously. And then from then on, there was quite a few books, including my own, come out in '96, which, thank goodness, now's and it's it did well and's in eight languages.
 
 [00:54:37] Art Bell:  
-Okay, so this is a still though it's a relatively new recognized phenomenon. Is that fair to say?
+Okay, so this is a still though it's a relatively new recognized phenomena. Is that fair to say?
 
 [00:54:45] William Buhlman:  
-Is. It's really about 20 years or 20 to 30 years old that it's in. Really, in the last 10, though, I would say it's really become mainstream, where you see bumper stickers and T-shirts and stuff like that out there. And
+It is. It's really about 20 years or 20 to 30 years old that it's in. Really, in the last 10, though, I would say it's really become mainstream, where you see bumper stickers and T-shirts and stuff like that out there. And
 
 [00:55:00] Art Bell:  
 Do you really?
@@ -2814,13 +2847,13 @@ That's good.
 It's very, it's pleasurable, and it's much more. Let's just say liberating. It's incredibly liberating, and that's the first thing that really attracts. That's the first thing that hooked me. I felt like for the first time I was free.
 
 [01:58:52] Art Bell:  
-That one gets me too. I absolutely love flying dreams. I have a lot of those and floating, a lot of that. But when it gets to the noise, the vibration, the paralysis, I pull back like.
+That one gets me too. I absolutely love flying dreams. I have a lot of those and floating, a lot of that. But when it gets to the noise, the vibration, the paralysis, I pull back like-
 
 [01:59:06] William Buhlman:  
-Right.
+Right. Well, you know-
 
-[01:59:07] Art Bell:  
-Well, you know, I'm a chicken. I swear I can't let go.
+[01:59:09] Art Bell:  
+I'm a chicken. I swear I can't let go.
 
 [01:59:12] William Buhlman:  
 Well, you know all the vibrations and all. You know what that's from? That's from a slow separation. Once you fully separate, all the harshness of the process disappears.
@@ -3317,7 +3350,13 @@ Which of course your mind will equate to being physical. So it's very important 
 Oh, okay.
 
 [02:29:10] William Buhlman:  
-Never think of yourself as humanoid or form, because it will just lock you into that that state.
+Never think of yourself as humanoid
+
+[02:29:13] Caller 12 (Anthony):  
+Okay.
+
+[02:29:13] William Buhlman:  
+Or form, because it will just lock you into that state.
 
 [02:29:19] Art Bell:  
 Interesting.
@@ -3592,17 +3631,20 @@ I tell you the truth, I don't see a lot of research out there right now. I reall
 [02:43:01] Art Bell:  
 But that doesn't make sense. I mean, if this is an increasing revelation to a lot of people, and it certainly is. I mean, look at the response. It's crazy here. Then why wouldn't there be a ton of research in this area?
 
-[02:43:16] Art Bell:  
-I know.
-
-[02:43:17] William Buhlman:  
-It blows my mind, Art. You know what it comes down to?
+[02:43:16] William Buhlman:  
+Well, I know. That's- It blows my mind, Art. You know what it comes down to?
 
 [02:43:19] Art Bell:  
 What?
 
 [02:43:20] William Buhlman:  
-There's no way that these people can make money with it. So there's not a lot of interest. We live in a capitalist society. There has to be motivation for a monetary motivation. Try to-I'll give you an example. I was invited to speak on several occasions in prisons. I get a tremendous amount of mail from prisoners.
+There's no way that these people can make money with it.
+
+[02:43:24] Art Bell:  
+Huh.
+
+[02:43:24] William Buhlman:  
+So there's not a lot of interest. We live in a capitalist society. There has to be motivation for a monetary motivation. Try to-I'll give you an example. I was invited to speak on several occasions in prisons. I get a tremendous amount of mail from prisoners.
 
 [02:43:40] Art Bell:  
 I can imagine.

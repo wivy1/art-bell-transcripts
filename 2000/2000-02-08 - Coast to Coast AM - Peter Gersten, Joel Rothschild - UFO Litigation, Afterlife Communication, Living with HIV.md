@@ -38,7 +38,7 @@ Thank you very much, my friend.
 You're very welcome. Now, now for those who were not standing in there, standing room only courtroom. What was it like? Can you give us, you know, a sense of how it came down, and you know, the expression on people's faces, the tone of their voices, the things that we all can't get from the story?
 
 [00:06:25] Peter Gersten:  
-Well, first of all, the energy was great. I had asked my membership to send me positive energy starting at 10 o'clock Arizona time, and the energy was terrific. It was really positive, and the courtroom was packed, and I had some of my closest friends there as supporters. Ted Loman, the deputy director of CAUS, came all the way up, and you know he's legally blind. Came all the way up from Tucson to sit at the table next to me. We had Jim Dilettoso there. We had some of my other friends who showed up, members, of course. And then we had some people that that came in. It's interesting because after I was on your show the other night, before I even hung up, I got a call from an individual who wanted to know if I wanted him to bring his friends down to federal court in order to be rowdy. So I suggested that this is federal court, and I don't think that's in his best interest.
+Well, first of all, the energy was great. I had asked my membership to send me positive energy starting at 10 o'clock Arizona time, and the energy was terrific. It was really positive, and the courtroom was packed, and I had some of my closest friends there as supporters. Ted Loman, the deputy director of CAUS, came all the way up, and you know he's legally blind. Came all the way up from Tucson to sit at the table next to me. We had Jim Dilettoso there. We had some of my other friends who showed up, members of CAUS. And then we had some people that that came in. It's interesting because after I was on your show the other night, before I even hung up, I got a call from an individual who wanted to know if I wanted him to bring his friends down to federal court in order to be rowdy. So I suggested that this is federal court, and I don't think that's in his best interest.
 
 [00:07:16] Art Bell:  
 Not a good idea.
@@ -287,7 +287,19 @@ Right.
 That was good.
 
 [00:24:31] Peter Gersten:  
-So he didn't stop me, and he was receptive. And I even brought in Roswell. I said, "We're not looking for an object that crashed 52 years ago in a place in New Mexico," and he smiled a little bit at that. I said, "We're looking for an object that's seen almost every month, and as recently as two weeks ago, and that wasn't in my papers either. As recently as two weeks ago in Illinois.
+So he didn't stop me, and he was receptive. And I even brought in Roswell. I said, "We're not looking for an object that crashed 52 years ago in a place in New Mexico," and he smiled a little bit at that. I said, "We're looking for an object that's seen almost every month."
+
+[00:24:47] Art Bell:  
+Sure.
+
+[00:24:48] Peter Gersten:  
+"And as recently as two weeks ago."
+
+[00:24:49] Art Bell:  
+That's right.
+
+[00:24:50] Peter Gersten:  
+And that wasn't in my papers either. As recently as two weeks ago in Illinois.
 
 [00:24:53] Art Bell:  
 Well, you know, Peter, you've got airline pilots, 747 pilots, if you need them. You've got policemen in the state of Illinois, if you need them. You have really significant professional witnesses, and I don't see how they can stand up to that. And it almost sounds like they don't want to stand up to it.
@@ -2072,7 +2084,13 @@ That's you.
 Hey, listen, Joel. Bear with me just a moment, Art. I have some information related to Dannion Brinkley, Ramona, and some UFO pictures that came my way related to crash site and bodies.
 
 [02:38:49] Art Bell:  
-All right, look, that's fine, sir. If you want to hold on, no, I can't. I can't do it while we've got a guest on. If you want to get that kind of thing on, you'll have to wait and during open lines.
+All right, look, that's fine, sir. If you want to hold-
+
+[02:38:51] Caller 15:  
+Is there a way I can contact you-
+
+[02:38:52] Art Bell:  
+If you want to hold on, no, I can't. I can't do it while we've got a guest on. If you want to get that kind of thing on, you'll have to wait until we're in open lines.
 
 [02:38:59] Caller 15:  
 Okay, thank you.

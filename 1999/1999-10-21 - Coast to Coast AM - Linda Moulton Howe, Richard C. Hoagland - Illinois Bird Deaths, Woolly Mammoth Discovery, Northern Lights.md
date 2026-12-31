@@ -128,13 +128,31 @@ An elephant.
 Because that is the closest, you know, related creature that currently exists to the woolly mammoth.
 
 [00:08:03] Art Bell:  
-Now the audience should understand what would be birthed if it was successful would not be a cross between an elephant and a mammoth. It would be a full, a full blooded down mammoth,
+Now the audience should understand what would be birthed if it was successful would not be a cross between an elephant-
+
+[00:08:08] Richard C. Hoagland:  
+Oh, no.
+
+[00:08:09] Art Bell:  
+And a mammoth. It would be a full-
+
+[00:08:11] Richard C. Hoagland:  
+A full-blooded-
+
+[00:08:12] Art Bell:  
+Down mammoth.
 
 [00:08:13] Richard C. Hoagland:  
 100% mammoth.
 
 [00:08:14] Art Bell:  
-Now here's the problem. We'd only have one sex.
+Now-
+
+[00:08:14] Richard C. Hoagland:  
+Now here's the problem.
+
+[00:08:16] Art Bell:  
+We'd only have one sex.
 
 [00:08:18] Richard C. Hoagland:  
 At the moment, until they find another mammoth and do this with another mammoth, then you might be able to breed a herd. But here's the interesting question. You worried before about diseases. Linda last week I believe had a show where she was reporting on a group at Syracuse State University who are looking in deep ice cores for preserved viruses and 30 to 40 million years old.
@@ -233,7 +251,13 @@ Well, the prevailing theory, the mainstream theory, is that Stone Age hunters on
 Well, let me put it this way, Richard. I hope that theory is correct, and that there was not something that killed them all that's still there. I rest my case.
 
 [00:14:06] Richard C. Hoagland:  
-You're talking viral or bacteriological. Yeah, well, that's a very interesting consideration,
+You're talking viral or bacteriological.
+
+[00:14:08] Art Bell:  
+Mm-hmm.
+
+[00:14:09] Richard C. Hoagland:  
+Yeah, well, that's a very interesting consideration,
 
 [00:14:11] Art Bell:  
 And it's not like we've not had viruses that have jumped species, even recently.

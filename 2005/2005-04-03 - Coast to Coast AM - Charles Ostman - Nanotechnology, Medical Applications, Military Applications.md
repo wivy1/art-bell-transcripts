@@ -671,7 +671,7 @@ Yeah, no, sure. I can go into great detail. In fact, I chair twice a year the Na
 All right, then get specific with me. What can be done?
 
 [00:53:52] Charles Ostman:  
-Well, for instance, and I'll skip over the chemistry because it is a little complex. But the basic idea is this: in traditional solar cells-they're made with silicon. You have to grow silicon crystals, what's called microcrystalline silicon, which is kind of expensive and it's a tricky thing to do. It's not ever going to really be used on a mass basis, although it is in some areas. However, using organic materials that again can be used to get it to, in a sense, self-organize, and depending upon how the molecules are arranged in certain layers and so forth, you can now create either a paint or through what's called roll-to-roll manufacturing-it's kind of like printing, if you will-it's printing chemistry on the surface. You can create very inexpensive both solar and thermal photovoltaics. That could be roofing tiles. It could be paint on the surface.
+Well, for instance, and I'll skip over the chemistry because it is a little complex. But the basic idea is this: in traditional solar cells-they're made with silicon. You have to grow silicon crystals, what's called microcrystalline silicon, which is kind of expensive and it's a tricky thing to do. It's not ever going to really be used on a mass basis, although it is in some areas. However, using organic materials that again can be used to get it to, in a sense, self-organize, and depending upon how the molecules are arranged in certain layers and so forth, you can now create either a paint or through what's called roll-to-roll manufacturing-it's kind of like printing, if you will-it's printing chemistry on the surface. You can create very inexpensive both solar and thermal voltaics. That could be roofing tiles. It could be paint on the surface.
 
 [00:54:39] Art Bell:  
 All right, this is what I want to know about. Here's where I get stuck, Charles.
@@ -1808,7 +1808,13 @@ Yes.
 But that's not the real problem. The real problem has what's already happened, and it's very sad. The Ukrainian people are a wonderful people. They're very strong, very tough, and very smart, and yet they've had a horrendous Situation to deal with because this stuff has gone into the water table. It's gone to the farming situation. It's appearing in milk. It's appearing in their fruits and vegetables. You know, hundreds of miles away, they're still getting, you know, readings off the scale, and so the results are cancers and immune deficiencies like AIDS, as it were, caused by the radiation in some context.
 
 [01:58:04] Art Bell:  
-Well, it's been a lot of years now. Do we have any estimates, or has it all been hushed up of the reality of how many deaths it's caused, how many cancers?
+Well, it's-
+
+[01:58:04] Charles Ostman:  
+A lot of-
+
+[01:58:05] Art Bell:  
+It's been a lot of years now. Do we have any estimates, or has it all been hushed up of the reality of how many deaths it's caused, how many cancers?
 
 [01:58:15] Charles Ostman:  
 Yeah, yeah, it's a good question because it's very complicated. The politics was very complicated, and I'm not qualified to go into detail about Ukrainian politics. But there's a lot of concern about panic and about. I mean, the Ukrainian economy has had a really tough time, and so the last thing they want to do is broadcast how serious the circumstance really is because they're trying to attract investment and-
@@ -2641,7 +2647,7 @@ Yeah, this is Ed from St. Louis.
 Hey, Ed,
 
 [02:41:56] Caller 24 (Ed):  
-And I was wondering to ask Charles, is this photovoltaic paint actually available now? And who would we contact? Is there websites?
+And I was wanting to ask Charles, is this photovoltaic paint actually available now? And who would we contact? Is there websites?
 
 [02:42:06] Art Bell:  
 I'll go for that. I'd like to know too.

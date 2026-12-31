@@ -3839,13 +3839,25 @@ Well, it. I think that to some degree, it's the normal human condition after you
 Yeah. Yeah, I know what you mean, but it just-it seems to me like you know there's very many people that are so close-minded to this that you know they're just so set in their ways that they'll only believe you know what they what their government tells them to believe. As far as what I can tell.
 
 [02:32:39] Art Bell:  
-Yeah, there was actually a lot of that. At one point, he again makes a good point. At one point, there was a reference to a weather balloon. Now that's pop culture UFO answer time. Remember that, Kenny?
+Yeah, there was actually a lot of that. At one point, he again makes a good point. At one point, there was a reference to a weather balloon. Now that's pop culture UFO answer time.
+
+[02:32:52] Kenny Young:  
+Right.
+
+[02:32:53] Art Bell:  
+Remember that, Kenny?
 
 [02:32:53] Kenny Young:  
 Yes, sure. I think the news media is largely to blame too.
 
 [02:32:58] Art Bell:  
-Ah, it is because so people with a sort of a chuckle in their voice come up with a standard response answer. No question about it. All right, wildcard line. You're on the air with Kenny Young and Art Bell. Hi.
+Ah, it is because so people with a sort of a chuckle in their voice come up with a standard response answer.
+
+[02:33:06] Kenny Young:  
+Mm-hmm.
+
+[02:33:06] Art Bell:  
+No question about it. All right, wildcard line. You're on the air with Kenny Young and Art Bell. Hi.
 
 [02:33:10] Caller 10 (Bruce):  
 Yes, this is Bruce from The Woodlands, Texas.

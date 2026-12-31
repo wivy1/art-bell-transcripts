@@ -329,7 +329,7 @@ He created boilingpitsofsewage at yahoo.com, and then so people can get in conta
 I, J.C., how do you feel when you close your eyes and you think about Edna zipping along at about 80 miles an hour on a Harley somewhere?
 
 [00:29:27] Caller 5 (J.C.):  
-I feel nothing but pure rage and anger that one so close to me and so close to Jesus could be ripped away and pornographed by your listeners. I feel anger and I feel rage and I feel hatred of the devil. I wanted to step on them and say, "Get behind me, Satan! You are you are a defeated foe."
+I feel nothing but pure rage and anger that one so close to me and so close to Jesus could be ripped away and pornographized by your listeners. I feel anger and I feel rage and I feel hatred of the devil. I wanted to step on them and say, "Get behind me, Satan! You are you are a defeated foe."
 
 [00:29:49] Art Bell:  
 What if it's what? What J.C.? What if God is the one who released Edna from your evil hold?
@@ -1267,7 +1267,7 @@ He was doing it to create a reality, and he has admitted now that he did use the
 That's right.
 
 [02:01:01] Lynne McTaggart:  
-So he was doing that all the time, and he was, you know, unsettling his opponent. But it was kind of a little bit like that. He even used some negative intention with a kind of a voodoo doll when he was at the Thrilla in Manila fight with Joe Frazier. He had a little gorilla in his top pocket, and any time he got near a journalist, he'd pull it out and he'd start punching it, and he'd say, you know, it's really going to be a thriller and a chiller when I get the gorilla in Manila, and this was so unsettling to Joe Frazier that you know he went down, and I think when he got to the ring, he felt like he was something less than human. So it's you know Ali was a master at this in every kind of intention, and so that's really why I was looking at him as almost like a you know this is like a blueprint for using intention in a highly highly specific way.
+So he was doing that all the time, and he was, you know, unsettling his opponent. But it was kind of a little bit like that. He even used some negative intention with a kind of a voodoo doll when he was at the Killer in Manila fight with Joe Frazier. He had a little gorilla in his top pocket, and any time he got near a journalist, he'd pull it out and he'd start punching it, and he'd say, you know, it's really going to be a thriller and a chiller when I get the gorilla in Manila, and this was so unsettling to Joe Frazier that you know he went down, and I think when he got to the ring, he felt like he was something less than human. So it's you know Ali was a master at this in every kind of intention, and so that's really why I was looking at him as almost like a you know this is like a blueprint for using intention in a highly highly specific way.
 
 [02:01:54] Art Bell:  
 Okay, all right. There's a whole bunch of people who want to talk to you, and we've come to that point in the show, so let's rock. James in Kansas, you're on with Lynne McTaggart. Hi.

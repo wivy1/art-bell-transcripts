@@ -946,19 +946,31 @@ You don't see it as being a natural act between two men?
 Oh God! No, you can go back to the Greeks where homosexuality was perfectly-
 
 [01:21:40] Caller 16 (John):  
-I'm talking within once again the Judeo type Christian type-
+I'm talking within once again the Judeo type Christian type frame-
 
 [01:21:44] Caller 15 (Ryan):  
-Judeo-Christian. I believe in Christ and I believe in the Bible.
+Judeo-Christian.
+
+[01:21:45] Caller 16 (John):  
+Frame.
+
+[01:21:45] Caller 15 (Ryan):  
+I believe in Christ and I believe in the Bible. I-
 
 [01:21:49] Art Bell:  
 Call toll free 1-800-618-8255.
 
 [01:21:56] Caller 16 (John):  
-Well, I don't. I don't think. I'll go along with. I will get off this. You'll find that you're on a pretty slippery slope as far as.
+Well, I don't. I don't think. I'll go along with. I will get off this. You'll find that you're on a pretty slippery slope as far as-
 
 [01:22:04] Caller 15 (Ryan):  
-I'd like to go back to your to the beginning of the conversation. To to the beginning, I've listened to this show for the first time tonight.
+I'd like to go back to your-
+
+[01:22:06] Caller 16 (John):  
+As far as freedom-
+
+[01:22:06] Caller 15 (Ryan):  
+to the beginning of the conversation. To to the beginning, I've listened to this show for the first time tonight.
 
 [01:22:11] Caller 16 (John):  
 Sure.
@@ -1405,19 +1417,13 @@ Just a minute, please. I am not trying to tell anybody. I'm calling just to spec
 Because you just disagree with it.
 
 [01:37:13] Caller 18 (Alice):  
-subject.
-
-[01:37:15] Caller 18 (Alice):  
-Okay.
+subject. Okay.
 
 [01:37:15] Caller 17 (Ansyn):  
 You just disagree with it, right?
 
 [01:37:15] Caller 18 (Alice):  
-I do-
-
-[01:37:16] Caller 18 (Alice):  
-No, I do not. I do not think it's right. I think it's against God's will.
+I do- No, I do not. I do not think it's right. I think it's against God's will.
 
 [01:37:23] Caller 17 (Ansyn):  
 And so they shouldn't be able to have marriage?
@@ -1426,7 +1432,13 @@ And so they shouldn't be able to have marriage?
 And it says in- and Ansyn, it does say so in the Bible. So help me. One night, as I was reading it, I found it. I found where he said it, and you know I regret it because I did not write down where I found it.
 
 [01:37:38] Caller 17 (Ansyn):  
-I know it's there too, ma'am. You don't have to worry about. I know it's there too. You don't have to tell me where you found. You don't have to quote to me. What I'm trying to tell you, okay, is that there are that's your belief. You found that in the Bible, so okay, there. That's your belief. And sure, there's a large amount of people in America who believe that way. But you know what? We don't all believe that way. We have the freedom of religion and choice. You can no for you can't force that belief on me, Alice.
+I know it's there too, ma'am. You don't have to worry about. I know it's there too. You don't have to tell me where you found. You don't have to quote to me. What I'm trying to tell you, okay, is that there are that's your belief. You found that in the Bible, so okay, there. That's your belief. And sure, there's a large amount of people in America who believe that way. But you know what? We don't all believe that way. We have the freedom of religion and choice.
+
+[01:37:57] Caller 18 (Alice):  
+I know that.
+
+[01:38:00] Caller 17 (Ansyn):  
+You can no- for- you can't force that belief on me, Alice.
 
 [01:38:04] Caller 18 (Alice):  
 Oh no, I'm not trying to.
@@ -2507,7 +2519,13 @@ Yes, no,
 Because I had something Dealing with this weekend while I was at work.
 
 [02:17:16] Art Bell:  
-I don't know when people are ever going to learn. These are open lines. Okay, talk whatever you want to talk about. I don't, I don't care.
+I don't know when people are ever going to learn. These are open lines.
+
+[02:17:20] Caller 27 (Chuck):  
+Okay, well, I was just-
+
+[02:17:20] Art Bell:  
+Talk whatever you want to talk about. I don't, I don't care.
 
 [02:17:22] Caller 27 (Chuck):  
 Okay, you know the artifacts on the moon and how all the Christians are getting upset and whatnot.

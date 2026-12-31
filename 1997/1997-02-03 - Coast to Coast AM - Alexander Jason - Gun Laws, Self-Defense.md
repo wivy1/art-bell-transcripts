@@ -395,10 +395,10 @@ Well, I don't know the statistics on it, but I'd say most of the time, because y
 Right?
 
 [00:30:30] Alexander Jason:  
-And with the helicopters and this sort of thing, they're going to track you. But now, because of the terrible fatalities that have occurred from these type of police chases, the police are required to break off a chase, not to engage in these high-speed chases sometimes, and they have to break away, and so the criminals know this now, and even people just go through a stop sign. So well, I'll just try to get away. That's causing
+And with the helicopters and this sort of thing, they're going to track you. But now, because of the terrible fatalities that have occurred from these type of police chases, the police are required to break off a chase, not to engage in these high-speed chases sometimes, and they have to break away, and so the criminals know this now, and even people just go through a stop sign say, "Well, I'll just try to get away. If I get away, fine."
 
-[00:30:52] Art Bell:  
-More people are running these days than ever before.
+[00:30:51] Art Bell:  
+So that's causing more people are running these days than ever before.
 
 [00:30:54] Alexander Jason:  
 Yes, sure. Why not? It's like a free chance to get away.
@@ -629,10 +629,16 @@ And they were so those guys kind of ran on their own for quite a while. There wa
 All right. Again, this will bear on my situation, not necessarily everybody's, but I'm in the country. I'm fenced and I'm posted, and the local police department tells us out here, you must post your property with no trespassing signs. What sort of protection does that afford, or legal precedent does that establish when you post?
 
 [00:57:41] Alexander Jason:  
-You need to talk to a lawyer. I can just talk about use of deadly force in terms of what I know, what has happened, how it really works as a policeman and as a
+You need to talk to a lawyer. I can just talk about use of deadly force in terms of what I know, what has happened, how it really works as a policeman and as a, uh, expert witness.
 
 [00:57:50] Art Bell:  
-Right. But what I'm asking is, if somebody, I say, breaches that well posted fence saying no trespassing, is there any legal? You're not going to be able to answer that, right?
+Right. But what I'm asking is, if somebody, I say, breaches that well posted fence saying no trespassing,
+
+[00:57:56] Alexander Jason:  
+Yes.
+
+[00:57:57] Art Bell:  
+Is there any legal- You're not going to be able to answer that, are you?
 
 [00:58:02] Alexander Jason:  
 I don't know. That's a technical issue, and I don't know.
@@ -776,13 +782,13 @@ You're using deadly force, and all that's going to be considered is you shot the
 Well, what if you do hit his engine?
 
 [01:08:58] Alexander Jason:  
-Well, what if you do and it stops? Okay, fine. But now you may be a hero. I mean, the way things may turn out. But what if that? What if you miss that? What if it ricochets off the hood and hits some innocent bystander? You're getting into a real big territory here. Real, you're exposing yourself to great personal liability. For what? To prevent a criminal from getting away if he's a threat, if he's a maniac guy with a machine gun mowing down people, well, okay. But I don't recommend that. And besides, a 357 Magnum is not going to penetrate an engine block, despite of what you hear and see. And that's one of the things I did in my Deadly Weapons tape.
+Well, what if you do and it stops? Okay, fine. But now you may be a hero. I mean, the way things may turn out. But what if that? What if you miss that? What if it ricochets off the hood and hits some innocent bystander? You're getting into a real big territory here. Real, you're exposing yourself to great personal liability. For what? To prevent a criminal from getting away if he's a threat, if he's a maniac guy with a machine gun mowing down people, well, okay. But I don't recommend that. And besides, a 357 Magnum is not going to penetrate an engine block, in spite of what you hear and see. And that's one of the things I did in my Deadly Weapons tape,
 
 [01:09:35] Art Bell:  
-Oh,
+Oh, really?
 
 [01:09:35] Alexander Jason:  
-Really? I take an engine block. I say, here's an engine. Here's a 357 Magnum with armor-piercing bullets, and I fire at the engine block, and then I show a little mark on the side of the cast iron and wipe it away, and it's just absolute nonsense. There's so much misinformation about guns and ballistics and wound ballistics. That's one of the reasons I made this deadly weapons tape to show how what guns will penetrate, how a bullet will penetrate glass or car doors or tires and gas tanks. Does a one of the things we did we took a gas tank half filled with fuel and shot it with all kinds of weapons? Does it explode into flames? No, because it's a Hollywood thing.
+Is I take an engine block. I say, here's an engine. Here's a 357 Magnum with armor-piercing bullets, and I fire at the engine block, and then I show a little mark on the side of the cast iron and wipe it away, and it's just absolute nonsense. There's so much misinformation about guns and ballistics and wound ballistics. That's one of the reasons I made this deadly weapons tape to show how what guns will penetrate, how a bullet will penetrate glass or car doors or tires and gas tanks. Does a one of the things we did we took a gas tank half filled with fuel and shot it with all kinds of weapons? Does it explode into flames? No, because it's a Hollywood thing.
 
 [01:10:12] Art Bell:  
 Why were Black Talon bullets pulled off the market
@@ -1441,8 +1447,17 @@ No, no, no, no. What I'm, excuse me. What I'm asking is, what is the controversy
 [01:50:25] Alexander Jason:  
 Well, the other, the Evan Marshall is. There really isn't a controversy. I don't know. I guess there's still people believe in that stuff. But he says that he went around and wrote down and collected data on shootings and in situations where someone fell over immediately after being shot, and other in times when they didn't, and saying the most effective bullets are the ones that make people fall over. Well, people people fall over for all sorts of reasons. People faint when a gun is pointed at them. They faint when they're shot at and missed. There's a wide reaction, a wide variety of reaction to being shot, and it depends on all sorts of things, and attributing it to the bullet and then the velocity of the bullet is complete nonsense. So not only is it nonsense to begin with, his supposed data is completely fraudulent. It's all made up. I don't have time to really explain it to you, but that's my opinion.
 
+[01:51:16] Art Bell:  
+All right.
+
 [01:51:16] Caller 7 (Kevin):  
-All right. In your judgment about a specific handgun load and its ability to deliver the wanted effect, of course, stopping power. What do you base your data on, or or what's the data that you base your?
+In your judgment about a specific handgun load and its ability to deliver the wanted effect, of course,
+
+[01:51:27] Alexander Jason:  
+Mm-hmm.
+
+[01:51:27] Caller 7 (Kevin):  
+Stopping power. What do you base your data on, or or what's the data that you base your?
 
 [01:51:32] Alexander Jason:  
 Oh, I have lots of data. Well, first of all, is common sense, and you know that there are no magic effects with bullets. What a bullet does is destroys tissue; it makes a hole in the body, and this is all explained in my tape, Deadly Effects, Wound Ballistics.

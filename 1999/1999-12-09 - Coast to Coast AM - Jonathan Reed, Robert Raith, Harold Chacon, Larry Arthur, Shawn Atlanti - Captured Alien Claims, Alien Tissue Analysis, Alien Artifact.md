@@ -583,13 +583,10 @@ Yes.
 The first when I saw the samples, they were really, really small. They were actually like to give you on a close relationship would be one-fifth of a small pencil eraser. They were really, really small.
 
 [01:02:58] Art Bell:  
-Small, yes.
-
-[01:02:59] Art Bell:  
-Right.
+Small, yes, okay.
 
 [01:02:59] Harold Chacon:  
-Enough to test them.
+But enough to test them.
 
 [01:03:01] Art Bell:  
 Okay.
@@ -676,10 +673,13 @@ All right, you also received a blood sample, or what? What we are calling blood?
 What we used to call, yeah, exactly, blood. Besides that one, besides that skin tissue sample, we have another muscle sample too.
 
 [01:08:35] Art Bell:  
-A muscle
+A muscle sample.
 
-[01:08:35] Harold Chacon:  
-Sample was yeah attached to it. The muscle it's connected to this layer of skin, which resembles this muscle resembles what is called the occipitofrontalis muscle in human skull tissue. It resembles, but it was kind of yellowish pink in color. In humans, it's usually red.
+[01:08:36] Harold Chacon:  
+It was, yeah, attached to it. The muscle it's connected to this layer of skin, which resembles this muscle resembles what is called the occipitofrontalis muscle in human skull tissue. It resembles, but it was kind of yellowish pink in color. In humans, it's usually red.
+
+[01:08:58] Art Bell:  
+Hmm.
 
 [01:08:58] Harold Chacon:  
 This one didn't have that red red color. In closer examination, there was another smaller fine muscle that was intersecting this occipital muscle, resembling what is called the temporal fascia muscle in the humans. The two are connected, and it was connected by tendons and fatty fibrous tissue. That that was similar to humans. That is very similar to humans.
@@ -1186,13 +1186,19 @@ Doctor, why would that have been necessary? Can you imagine why?
 Well, the only thing I can think of is they wanted access in there, big time. And I think by that time they knew that I had something in my garage.
 
 [01:40:57] Art Bell:  
-In your freezer.
+Mm-hmm. In your freezer.
 
-[01:40:59] Jonathan Reed:  
-That was because it was a little bit more of a secluded part of the house too.
+[01:40:59] Larry Arthur:  
+That was-
 
-[01:41:05] Jonathan Reed:  
-Once once we went through the house, once I went through the house, of course the freezer was totally gone from the garage.
+[01:41:00] Jonathan Reed:  
+'Cause once-
+
+[01:41:00] Larry Arthur:  
+That was a little bit more of a secluded part of the house too.
+
+[01:41:06] Jonathan Reed:  
+Once we went through the house, once I went through the house, of course the freezer was totally gone from the garage.
 
 [01:41:14] Art Bell:  
 So they took the whole damn freezer.
@@ -1201,7 +1207,13 @@ So they took the whole damn freezer.
 Right, we're talking a coffin-type freezer.
 
 [01:41:18] Art Bell:  
-Yeah, I remember that. You know, yep, one of those big, long.
+Yeah, I remember that.
+
+[01:41:19] Jonathan Reed:  
+You know.
+
+[01:41:20] Art Bell:  
+Yep, one of those big, long-
 
 [01:41:21] Jonathan Reed:  
 Right, and it wouldn't have fit through the door into the yard unless they took that out.
@@ -1331,6 +1343,9 @@ Excuse me. The public has not seen this video yet. They've seen the still photog
 
 [01:45:21] Shawn Atlanti:  
 Yeah.
+
+[01:45:22] Art Bell:  
+What was-
 
 [01:45:22] Shawn Atlanti:  
 And about 110 people saw it in San Diego March 14th, and it is very impressive and very impactful. And I think to really judge this whole story, someone really needs to see that. Okay, and meet Jonathan to really be a true judge.
@@ -2605,38 +2620,41 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255, eas
 [02:54:31] Art Bell:  
 Well, good morning. We're right in the middle of it once again. Doctor Jonathan Reed and Robert Raith are my guests, and we're talking about the alien in the freezer story with a whole lot of supporting evidence. If you want to see it and or hear it, it's all on the web on my website right now at www.artbell.com. It'll be right there at the top of the list of the latest news items. You can't miss it. Examine the photographs, the scans of the negatives, which I don't think anybody has ever done before. I did that on the spur of the moment, and of course the associated sound clips, one of which is the scream of that alien when it sat straight up in the freezer. Anyway, we'll get back to all of this and some of your phone calls this hour. Once again, Doctor Jonathan Reed and Robert Raith, gentlemen, welcome back.
 
-[02:59:36] Robert Raith:  
+[02:59:36] Jonathan Reed:  
 Thank you, Art.
 
-[02:59:37] Jonathan Reed:  
+[02:59:37] Robert Raith:  
 Thank you, Art.
 
 [02:59:38] Art Bell:  
 The name of your book again, please.
 
-[02:59:40] Robert Raith:  
+[02:59:40] Jonathan Reed:  
 Link: An Extraterrestrial Odyssey.
 
 [02:59:43] Art Bell:  
 Self-published?
 
-[02:59:46] Robert Raith:  
+[02:59:46] Jonathan Reed:  
 Yes.
 
 [02:59:47] Art Bell:  
 Did you include photographs and so forth?
 
-[02:59:49] Robert Raith:  
+[02:59:49] Jonathan Reed:  
 Yes, we did.
 
 [02:59:49] Art Bell:  
 You did, so it's all in there.
 
-[02:59:51] Robert Raith:  
-It's all in there. And more. All right.
+[02:59:51] Jonathan Reed:  
+It's all in there and more.
+
+[02:59:53] Art Bell:  
+All right.
 
 [02:59:53] Robert Raith:  
-Let me say something a little bit about the book. The book was written from an emotional standpoint, Jonathan wanted people that read the book to really feel what he experienced. That was very important.
+And let me say something a little bit about the book. The book was written from an emotional standpoint, Jonathan wanted people that read the book to really feel what he experienced. That was very important.
 
 [03:00:09] Art Bell:  
 Oh, I think that's good. The number for the book, and that's the only place you can get it. It's not at `Amazon.com` or anything yet.
@@ -2753,10 +2771,10 @@ Needless to say, this has given Jonathan a new view on the fact that we have a r
 Absolutely.
 
 [03:03:55] Robert Raith:  
-And as a matter of fact, when Jonathan looked into getting a bulletproof vest,
+And as a matter of fact, when Jonathan looked into getting a bulletproof vest, Art, do you know it is illegal for him to own a bulletproof vest?
 
-[03:04:00] Jonathan Reed:  
-Do you know it is illegal for him to own a bulletproof vest in the United States?
+[03:04:07] Jonathan Reed:  
+In the United States.
 
 [03:04:08] Robert Raith:  
 In the United States, it's illegal for us to protect ourselves.
@@ -3159,8 +3177,14 @@ Hey, I would I agree with Mr. Reed and his assessment of society today. That I'm
 [03:19:57] Jonathan Reed:  
 Thank you, but I think I've already taken care of that that situation.
 
-[03:20:03] Robert Raith:  
-Okay, although that's incredibly appreciated. It's very generous.
+[03:20:03] Caller 6 (Jerry):  
+Okay.
+
+[03:20:04] Robert Raith:  
+Although that's incredibly appreciated.
+
+[03:20:05] Jonathan Reed:  
+It's very generous.
 
 [03:20:07] Robert Raith:  
 And again, Art, this is the kind of support we get quite often from your wonderful listeners.
@@ -3182,6 +3206,9 @@ Do you think the people?
 
 [03:20:36] Art Bell:  
 But you can't buy a vest to protect your life.
+
+[03:20:38] Jonathan Reed:  
+That's right.
 
 [03:20:38] Robert Raith:  
 Absolutely. Do you think the people that that are coming after you are going to care about a federal law? I mean, they're coming. They're coming to kill you.

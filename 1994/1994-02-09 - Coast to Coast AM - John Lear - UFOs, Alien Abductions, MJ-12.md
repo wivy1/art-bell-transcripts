@@ -248,10 +248,10 @@ They'll quit the program and they'll say, I don't want anything more to do with 
 And yet you've come back.
 
 [00:26:10] John Lear:  
-Yeah, I come back because I get phone. You know, you're out of it for two or three months or three or four months, and then you kind of wonder what's going on. You make a call, and you hear about some neat new thing that's going on, and it
+Yeah, I come back because I get phone. You know, you're out of it for two or three months or three or four months, and then you kind of wonder what's going on. You make a call, and you hear about some neat new thing that's going on, and-
 
 [00:26:22] Art Bell:  
-Pulls you right back into it,
+And it pulls you right back into it. Yeah.
 
 [00:26:24] John Lear:  
 Back into the deal. You know.
@@ -352,7 +352,7 @@ John, there was a day when I was one of those people, and it wasn't very long ag
 [00:35:07] John Lear:  
 Well, I have a good friend that we all know. I won't mention his name, who's been very skeptical of some of the of my claims, like when the Hubble blew up, this guy said, "Well, you know those accidents do happen." And then when we lost the Titan IVs, well, these things these things do happen, and we lost another KH-11. Well, you know there are accidents.
 
-And I was back in the East Coast doing something, and I called in and I said, "Hey, what's going on?" I said, "Have you listened to CNN?" And I said, "No, why?" He said, "About the Mars Observer blowing up." I said, "Oh yeah, it's just another one of those coincidences." No, it's a conspiracy. And I said, "Now wait a minute, are you actually falling off the fence now?" And he says, "Yes, I've fallen off the fence and I can't get up."
+And I was back in the East Coast doing something, and I called in and I said, "Hey, what's going on?" He says, "Have you listened to CNN?" And I said, "No, why?" He says, "About the Mars Observer blowing up." I said, "Oh yeah, it's just another one of those coincidences." He says, "No, it's a conspiracy." And I said, "Now wait a minute, are you actually falling off the fence now?" And he says, "Yes, I've fallen off the fence and I can't get up."
 
 [00:35:55] Art Bell:  
 Yeah, I can't get up. I guess I feel a little bit the same way, John. I really did trust in our government for the most part, not not very long ago, as a matter of fact. And it's been a long series of disappointments. And I guess I'm a bit off the fence myself.
@@ -982,7 +982,7 @@ Okay. What I'm going to say here has to do with the religion aspect. If that's o
 Sure.
 
 [01:22:40] Caller 7:  
-Okay. Now here's my opinion. This is just my opinion now, so this might not mean anything to you at all. But I am a Christian, and what I have gained from this is that this is just my opinion, but that UFOs have actually been built under the watchful eye of the Illuminati. Does that make any sense to you?
+Okay. Now here's my opinion. This is just my opinion now, so this could not- might not mean anything to you at all. But I am a Christian, and what I have gained from this is that this is just my opinion, but that UFOs have actually been built under the watchful eye of the Illuminati. Does that make any sense to you?
 
 [01:23:00] John Lear:  
 Yes, I've heard that before.
@@ -1579,7 +1579,13 @@ Well, I was driving. I was on the highway driving home, and this was a large ora
 [01:48:12] John Lear:  
 Yeah, well, there's been a lot of reports.
 
-Matter of fact, when I first got into this, Paul Bennewitz had just lived in the Four Hills section there, and he set up in 1980 a videotape which ran 24 hours a day. He changed it every eight hours, and he got some spectacular photos of dome-shaped objects taking off from the Manzano Weapon Storage Area.
+Matter of fact, when I first got into this, Paul Bennewitz had just lived in the Four Hills section there,
+
+[01:48:22] Caller 21:  
+Mm-hmm.
+
+[01:48:23] John Lear:  
+And he set up in 1980 a videotape which ran 24 hours a day. He changed it every eight hours, and he got some spectacular photos of dome-shaped objects taking off from the Manzano Weapon Storage Area.
 
 [01:48:35] Caller 21:  
 Well, I sometimes wonder if you know if they're saying that there's less action going on up in Nevada. Maybe some of it's moved here.

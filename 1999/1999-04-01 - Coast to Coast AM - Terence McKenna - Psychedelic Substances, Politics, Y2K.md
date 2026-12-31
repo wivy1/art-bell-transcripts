@@ -96,7 +96,7 @@ That's right, and I think a lot of people are just running away from that one no
 Who Terence McKenna is?
 
 [00:17:33] Art Bell:  
-Right. If you were to have to answer that, which you do now, what would you say?
+That's right. If you were to have to answer that, which you do now, what would you say?
 
 [00:17:39] Terence McKenna:  
 Well, I guess my bio says writer and explorer. Explorer means explorer of hallucinogenic plants, strange usages of exotic plants by exotic people, and then coming back and talking about these things, advocating them. Alteration of consciousness leads to all the big philosophical issues: what is culture, what is history, where are we going, and how are we going to get there, and what's going to be so great about it when we get there? So I'm an itinerant philosopher at the end of the 20th century.
@@ -894,7 +894,13 @@ Choose your fights carefully.
 Well, I also think that some of the people who make these decisions, these goodwill decisions to go and bomb until there is peace, should be required themselves to do some of the heavy lifting. But they just make the intellectual decisions and spew out the orders to those who must go and do the work.
 
 [01:50:44] Terence McKenna:  
-Well, and it's a strange way of handling the problem, isn't it? I mean, we'll spend probably $500 million. A lot of peasants will be pushed around. Some people will be killed. What do we have covert operations for? What do we have special forces for? The guy to get is Milosevic.
+Well, and it's a strange way of handling the problem, isn't it? I mean, we'll spend probably $500 million. A lot of peasants will be pushed around. Some people will be killed. What do we have covert operations for? What do we have special forces for?
+
+[01:51:02] Art Bell:  
+That's right.
+
+[01:51:03] Terence McKenna:  
+The guy to get is Milosevic.
 
 [01:51:04] Art Bell:  
 That's right. That's right. And I would also note that this horrid flood of refugees really did not seem to begin until our bombing did. Do you notice that?
@@ -2061,7 +2067,13 @@ Now here's an example of a bad portable phone.
 Yep. Some of us don't have a lot of money to buy-
 
 [03:06:23] Art Bell:  
-All right. Yell, yell into your bad phone and ask your question.
+All right. Yell, yell into your bad phone and-
+
+[03:06:25] Caller 22:  
+Some of us-
+
+[03:06:26] Art Bell:  
+Ask your question.
 
 [03:06:26] Caller 22:  
 Some of us don't have a lot of money to buy good-

@@ -434,7 +434,13 @@ Phased in slowly. It did not occur instantly.
 All right. How would you be able to confine the field to precisely to the mass of the ship, Al? Or did you actually take some seawater with you?
 
 [00:42:27] Al Bielek:  
-It took some seawater with you. That became the concern of Captain Harrison, because he saw a large waterline, much larger than the ship, and from his viewpoint on the deck of a carrier, looking with a pair of binoculars, all he could see was a big hole under the ship, and it appeared like the ship was floating in air. That is, there was a big gap there. He couldn't see the ship, but he could see that the into the outline of the ship where it should be, and the waterline was much larger than the ship, and he couldn't see the bottom, so to speak, where the water was. There was a fairly deep section of the harbor.
+It took some seawater with you.
+
+[00:42:29] Art Bell:  
+Ah.
+
+[00:42:30] Al Bielek:  
+That became the concern of Captain Harrison, because he saw a large waterline, much larger than the ship, and from his viewpoint on the deck of a carrier, looking with a pair of binoculars, all he could see was a big hole under the ship, and it appeared like the ship was floating in air. That is, there was a big gap there. He couldn't see the ship, but he could see that the into the outline of the ship where it should be, and the waterline was much larger than the ship, and he couldn't see the bottom, so to speak, where the water was. There was a fairly deep section of the harbor.
 
 [00:43:05] Art Bell:  
 Wow.
@@ -909,7 +915,7 @@ That's a good question, ma'am, and I'm going to wrap. Thank you for the call. I'
 Yes and no. Yes, you can if you know what you're doing. But the point is, they are more concerned with altering the present by looking at the future in order to make the future come out the way the current ruling elite wanted to come out. Changing the past is more difficult. It can be done, but it's very difficult. You get into problems of quantum mechanics and quantum physics.
 
 [01:36:13] Art Bell:  
-I guess what I'm asking really is, these world leaders that are, according to you and others, in concert, heading us toward a one-world government. Is there an inevitability about it, in that it's going to happen whether we like it or not, or can we change it between now and whenever it coalesces?
+I guess what I'm asking really is, these world leaders that are, according to you and others, in concert, headed us- heading us toward a one-world government. Is there an inevitability about it, in that it's going to happen whether we like it or not, or can we change it between now and whenever it coalesces?
 
 [01:36:31] Al Bielek:  
 It can be changed. There's no such thing as it being cast in stone. They would like to see to the fact that it would become inevitable from their point of view. That's why they're trying to change time and events by looking in the future, there is a project called the Project Looking Glass, which is a view into the future. There are other more complex machines today, built from the '70s onward, where they can travel in time as well as look in time. They have some, shall we say, some restrictions on that in terms of the future.
@@ -1387,10 +1393,10 @@ Then the last test, they apparently aimed at. They tried animals too, but they a
 So it was basically virtually, virtually disintegrated an object.
 
 [02:10:38] Art Bell:  
-All right, thank you. In other words, it made things disappear. Actually, more than just disappear, Al. They were
+All right, thank you. In other words, it made things disappear. Actually, more than just disappear, Al. They d-
 
 [02:10:43] Al Bielek:  
-Gone permanently.
+Were gone permanently.
 
 [02:10:45] Art Bell:  
 Gone permanently. With the earlier caller, Mr. Critic, who was on earlier, I am not a physicist, Al. I've got a little basic electronics, or maybe more than a little, and I've worked in microwave, and I know a little bit about magnetism, but I don't know the equations that govern magnetism.

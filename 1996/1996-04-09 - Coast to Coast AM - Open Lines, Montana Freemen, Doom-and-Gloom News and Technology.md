@@ -1104,7 +1104,7 @@ I do too, because they're living in the shadow of Waco and Ruby Ridge. They don'
 I think somebody has referred to that as Weaver fever.
 
 [01:08:36] Art Bell:  
-Weaver fever.
+Weaver fever. Yeah.
 
 [01:08:37] Caller 14:  
 Weaver fever. Yes, and but that's okay if it saved lives, that's fine. You know,
@@ -1850,7 +1850,7 @@ And I want to say that there's at least one view, and it's mine, is that America
 Yes,
 
 [01:53:11] Caller 27:  
-Are more American in my view than many of the people who would close our borders are. I understand that we have to control our borders, but I think that we have to recognize that the American dream has more to do with liberty and justice for all than it does to do with jobs or lower wages or raising wages or your view of the future or anything else. The idea of America, for me, is an idea that's impossible anywhere else in the world. But that is the idea of liberty and justice.
+Are more American in my view than many of the people who would close our borders are. I understand that we have to control our borders, but I think that we have to recognize that the American dream has more to do with liberty and justice for all than it does to do with jobs or lower wages or raising wages or your view of the future or anything else. The idea of America, for me, is an idea that's impossible anywhere else in the world. But that is the idea of liberty and justice for all.
 
 [01:53:41] Art Bell:  
 Well, I really think Ronald Reagan had it right, and they've been showing that recently. A clip of Ronald Reagan about America. He said, "You can go live in France, but you can't be French. You can go live in Japan, but you can't be Japanese. Only in America can you come from another place and come here and be an American."

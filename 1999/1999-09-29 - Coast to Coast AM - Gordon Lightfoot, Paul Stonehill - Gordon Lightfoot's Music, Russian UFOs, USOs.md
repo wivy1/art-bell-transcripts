@@ -368,7 +368,13 @@ I said now I have a contract. Now I must produce and I would just knuckle down a
 What where you can't even really classify yourself, can you? In other words, you're not exactly folk. You're not exactly adult contemporary, or what we call that down here. You're sort of all over the place.
 
 [00:27:51] Gordon Lightfoot:  
-Yeah, singer songwriter. Adult contemporary usually is what the agency would refer to it as. Well, I think Willie Nelson is adult contemporary too. More than he is country.
+Yeah, singer songwriter. Adult contemporary usually is what the agency would refer to it as.
+
+[00:28:03] Art Bell:  
+Well,
+
+[00:28:03] Gordon Lightfoot:  
+I think Willie Nelson is adult contemporary too. More than he is country.
 
 [00:28:09] Art Bell:  
 Yeah, I spent 5 hours interviewing Willie. He's really something else. That guy is something else. Do you know Willie?
@@ -945,10 +951,16 @@ Not safe. Yeah, not safe. I've told this story before, but you might be interest
 So the secret boxes still exist. That's what the Soviet people used to call secret military institutions where research, you know, top-secret research was taking place. I'm sure they still exist, and especially in the area of the Ural Mountains, a lot of strange things are taking place, and the research goes on. Look, Russian airplanes are quite well. They are not worse than American airplanes. Do they? Military aircraft.
 
 [01:11:10] Art Bell:  
-Well, military aircraft, yes. I must tell you, I flew internally inside Russia in Aeroflot.
+Well, military aircraft, yes. I must tell you,
+
+[01:11:13] Paul Stonehill:  
+Yeah.
+
+[01:11:14] Art Bell:  
+I flew internally inside Russia in Aeroflot.
 
 [01:11:18] Paul Stonehill:  
-Brave man, you are.
+Brave man, you are, yeah.
 
 [01:11:18] Art Bell:  
 It scared the hell out of me. I mean, I have never in my. We were the seats in Aeroflot aircraft, for example. My wife was laughing about something, and she pounded the seat in front of her, and the person in front of her collapsed because the seat just went forward. You know, they go either way; they just flop back and forth. And when you went into the bathroom on the aircraft, it was all it was sticky. You know, your shoes were sticking to the floor, and the way the pilot flew the. Oh yeah, and then I got off the aircraft, and I looked at the tires, and they had holes in them. I could see the tread inside. I took pictures of it, as a matter of fact, put it above on my website, I have never taken a scarier flight in my life.
@@ -1338,7 +1350,13 @@ If I can.
 If you were to be become convinced that UFOs are in fact extraterrestrial, and that in fact they may even account for our being here, how would that affect your faith?
 
 [02:01:02] Caller 1 (Paul):  
-Well, to be honest with you. That's what I'd like to guess. Depending on how you were to interpret or state that they were the origin our human origin, assuming let's say that they actually were the cause of our human origin.
+Well, to be honest with you,
+
+[02:01:04] Art Bell:  
+That's what I'd like, yes.
+
+[02:01:05] Caller 1 (Paul):  
+Depending on how you were to interpret or state that they were the origin our human origin, assuming let's say that they actually were the cause of our human origin.
 
 [02:01:16] Art Bell:  
 Yes, that's what I'm asking.
@@ -1866,7 +1884,13 @@ Well, they of course the aggression from the United States towards you know brot
 I understand. Listen, we have one more hour. Can you stay? Or do you want to go to bed? It's your choice.
 
 [02:33:28] Paul Stonehill:  
-I need I have an appointment. I need to leave. Okay. Let's do it. I promise we can do it the next time.
+I need- I have an appointment. I need to leave.
+
+[02:33:31] Art Bell:  
+Okay.
+
+[02:33:31] Paul Stonehill:  
+But let's do it. I promise we can do it the next time.
 
 [02:33:35] Art Bell:  
 Yes.
@@ -1902,10 +1926,16 @@ Then I've got another article here. The looks like front page, Seattle Post-Inte
 A giant radioactive-they call it souffle, S-O-U-F-F-L-E, souffle-is rising toward the top of a million-gallon tank of nuclear waste buried near Richland, Washington. Great. Whipped up by unexpectedly an unexpected action, I guess, by a pump that was supposed to instead dissipate pockets of hydrogen gas, the waste has smothered one tube for vapor sampling, threatens other instruments could eventually they say overflow, according to officials of the Department of Energy, and the contractor in charge of that tank. Now that would be a Lockheed Martin Hanford Corporation. They are rushing to pump some of the waste into another tank, possibly within a month. In May, workers stopped the growth at least temporarily by lancing the crust with high-pressure water jets, but the hole they made is beginning to close. This is a fairly worrisome stuff, from my point of view. Very worrisome stuff. A giant bubble. In other words, they put in a pump to ensure this kind of thing wouldn't happen, and instead of relieving it, it actually caused it. So they've got a blob, a nuclear blob, growing at a million-gallon tank in at Hanford. You wonder why I have storeable food report advertisements and such here. First-time caller line, you're on the air. Hello.
 
 [02:41:52] Caller 9 (Dave):  
-Yes, this is Dave from Orange Cove, California.
+Yes, Art, this is Dave from Orange Cove, California.
 
 [02:41:55] Art Bell:  
-Hi, Dave. You're going to have to yell at us a little. Oh, sorry about that. Get close to the phone.
+Hi, Dave. You're going to have to yell at us a little.
+
+[02:41:57] Caller 9 (Dave):  
+Oh, sorry about that.
+
+[02:41:58] Art Bell:  
+You're not very loud. Get close to the phone.
 
 [02:41:59] Caller 9 (Dave):  
 Yeah. Calling about anything new on the sightings in Mexico City.
@@ -2534,7 +2564,19 @@ There's over four. I think there's 420 nuclear plants in the world right now, an
 Well, of course they have backup systems, right? And battery banks and that kind of thing. And I presume that they are going to look at things enough ahead of time, so that they will begin to turn them off if they think there's going to be a problem.
 
 [03:08:31] Caller 19 (Wayne):  
-Right. Well, I did some research, and I believe it takes probably four months to cool a nuclear reactor. And they don't think that they're going to have enough backup power to actually run the entire plant.
+Right. Well, I did some research, and I believe it takes
+
+[03:08:34] Art Bell:  
+Probably.
+
+[03:08:35] Caller 19 (Wayne):  
+Four months to cool a nuclear reactor.
+
+[03:08:38] Art Bell:  
+Yeah, right.
+
+[03:08:38] Caller 19 (Wayne):  
+And they don't think that they're going to have enough backup power to actually run the entire plant.
 
 [03:08:43] Art Bell:  
 Well, I'm sure there will not be definitely will not be a problem. Probably.
@@ -2651,7 +2693,13 @@ That's right.
 So would you ever consider putting in your or implementing into your program at a specific time every night that everyone put out goodwill towards the planet?
 
 [03:11:45] Art Bell:  
-I'm thinking about the whole thing, hun. Oh, that would. I'm giving it a very great deal of consideration. So bear with me. In the meantime, my show is over. Tell everybody out there, nighty night.
+I'm thinking about the whole thing, hun.
+
+[03:11:47] Caller 20 (Carol):  
+Oh, that would-
+
+[03:11:48] Art Bell:  
+I'm giving it a very great deal of consideration. So bear with me. In the meantime, my show is over. Tell everybody out there, nighty night.
 
 [03:11:57] Caller 20 (Carol):  
 Good night, America. We love you.

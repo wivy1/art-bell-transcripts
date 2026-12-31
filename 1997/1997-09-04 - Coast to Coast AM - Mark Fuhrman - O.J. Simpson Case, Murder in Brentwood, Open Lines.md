@@ -998,10 +998,10 @@ I mean, if you're offering evidence on the other side, and that's allowed into t
 Well, she could have. It's called a rebuttal case. It's rehabilitating a witness, and I had so many people that are civilians and policemen, black, Hispanic, female, doesn't matter what, ex-partners that were willing to testify on my behalf, but yet they did not want to do it because they did not want to take a position of trying to disprove a negative.
 
 [01:50:15] Art Bell:  
-Yeah, but once that had been laid out the way it was, they had an obligation to go after that. They had to go after that. It seems to me. Yeah,
+Yeah, but once that had been laid out the way it was, they had an obligation to go after that. They had to go after that. It seems to me.
 
 [01:50:23] Mark Fuhrman:  
-I think you're right. I think the obligation started with Marcia Clark trying to apologize for having to prosecute O.J. Simpson or opening statements. I think at that point her mindset, whether it was obvious or not, it surely is now.
+Yeah, I think you're right. I think the obligation started with Marcia Clark trying to apologize for having to prosecute O.J. Simpson or opening statements. I think at that point her mindset, whether it was obvious or not, it surely is now.
 
 [01:50:36] Art Bell:  
 All right, east of the Rockies, you're on the air with Mark Fuhrman. Good morning. Hello. I guess you're not. West of the Rockies, you're on the air with Mark Fuhrman. Good morning.
@@ -1235,7 +1235,7 @@ Hi.
 Hi. Where are you?
 
 [02:16:20] Caller 5:  
-I'm in Sacramento on KSTE.
+Art, I'm in Sacramento on KSTE.
 
 [02:16:24] Art Bell:  
 Okay.
@@ -1244,16 +1244,28 @@ Okay.
 But I used to live in Pacific Grove, and Seaside's changed a little. Everybody's moved to Marina.
 
 [02:16:30] Art Bell:  
-See.
+I see.
 
 [02:16:31] Caller 5:  
-So you might want to know.
+Just thought you might want to know.
 
 [02:16:32] Art Bell:  
 It's been a while.
 
 [02:16:33] Caller 5:  
-Yeah. Okay. Mr. Fuhrman. It's nice to speak with you. I'm sorry about all that trial stuff. It certainly didn't make you look very good. But you seem to be a really honest gentleman, very knowledgeable, and I want to ask you something about. I don't know if it was a rumor or if I heard correctly. Did you ever see a UFO?
+Yeah. Okay. Mr. Fuhrman.
+
+[02:16:35] Mark Fuhrman:  
+Yeah.
+
+[02:16:36] Caller 5:  
+It's nice to speak with you.
+
+[02:16:38] Mark Fuhrman:  
+Thank you.
+
+[02:16:38] Caller 5:  
+I'm sorry about all that trial stuff. It certainly didn't make you look very good. But you seem to be a really honest gentleman, very knowledgeable, and I want to ask you something about. I don't know if it was a rumor or if I heard correctly. Did you ever see a UFO?
 
 [02:17:01] Mark Fuhrman:  
 Did I ever see it? No.
@@ -1937,7 +1949,13 @@ This is Dave from the Bay Area.
 Hello, Dave.
 
 [03:23:11] Caller 12 (Dave):  
-And enjoy your show tremendously, and have sent my energies off to Dannion, but I wanted to make a comment or two on your program tonight. Yep, Mr. Fuhrman, you know this narrow focus on the N-word. I can't help but remember those women and a couple other witnesses that spelled out really rabidly racist stuff out of his mouth, and I really don't think that should be forgotten. And I'm kind of sorry that you chose to have him on the show.
+And enjoy your show tremendously, and have sent my energies off to Dannion, but I wanted to make a comment or two on your program tonight.
+
+[03:23:22] Art Bell:  
+Yep.
+
+[03:23:24] Caller 12 (Dave):  
+Mr. Fuhrman, you know this narrow focus on the N-word. I can't help but remember those women and a couple other witnesses that spelled out really rabidly racist stuff out of his mouth, and I really don't think that should be forgotten. And I'm kind of sorry that you chose to have him on the show.
 
 [03:23:52] Art Bell:  
 Well, I don't remember direct testimony other than of his use of that word, other than in that screenplay?
@@ -2249,7 +2267,13 @@ Well, you know, with modern television now, we've lost a lot of that. Now we sti
 Well, no, you have one, but it's entirely understandable.
 
 [03:40:38] Caller 13:  
-Well, I had at this other job that I had, my boss's mother called up there looking for him, and she's was in her 70s, and she had one of these old-fashioned Southern Bell accents, and I didn't realize who it was at first. And when she called asking for my boss, I thought it was somebody pulling my legs. It was one of those true "Hey, darlin'" type of things. I know. I can understand where you're coming from with those old accents, but a lot of that is really fading away because of television.
+Well, I had at this other job that I had, my boss's mother called up there looking for him, and she's was in her 70s, and she had one of these old-fashioned Southern Bell accents, and I didn't realize who it was at first. And when she called asking for my boss, I thought it was somebody pulling my leg. Now it was one of those true "Hey, darlin'" type of things.
+
+[03:41:02] Art Bell:  
+I know.
+
+[03:41:03] Caller 13:  
+I can understand where you're coming from with those old accents, but a lot of that is really fading away because of television.
 
 [03:41:10] Art Bell:  
 Well, it was hard for me. I appreciate the call, sir. Thank you, and I'll follow up on Norman Vaughn, if I can. I mean, there were times when people call up and ask me to play something or another, and I had no clue what they were saying to me, and I used to have to say, "Okay, we'll get it on." After a while, of course, you begin to become accustomed to the accents, and then you start hearing things correctly. But it took a while; it was kind of a shock to my system. West of the Rockies, you're on the air. Good morning.
@@ -2288,7 +2312,13 @@ It's worth a try.
 Sure, and the third thing you keep saying about Scallion. I am positive, Art, that he had said in his last show with you, it was the he had said that that if the three part scenario does not come true. Regardless, by the end of '96, that California is going to be devastated, and that the quakes are going to happen.
 
 [03:42:54] Art Bell:  
-Now, see, I don't remember that. I remember him saying that. No, again and again, he said the cycle has to complete.
+Now, see, I don't remember that.
+
+[03:42:56] Caller 14 (Jay):  
+I'm pretty sure of that, Art.
+
+[03:42:56] Art Bell:  
+I remember him saying that. Now, again and again, he said the cycle has to complete.
 
 [03:43:02] Caller 14 (Jay):  
 No, he did.
@@ -2570,7 +2600,13 @@ All right. Well, let me just say this: in today's atmosphere, in today's world, 
 Good morning, Art. Rich from San Jose, California. How are you?
 
 [03:53:01] Art Bell:  
-Well, it's anyway.
+Well, it's-
+
+[03:53:03] Caller 17 (Rich):  
+My-
+
+[03:53:03] Art Bell:  
+Well, anyway, good-
 
 [03:53:04] Caller 17 (Rich):  
 I know my thoughts and prayers are going out to Dannion, and I enjoy him so much when he's on the show, and just hope he gets well.
@@ -2609,7 +2645,7 @@ Oh, okay.
 You do it.
 
 [03:53:55] Caller 17 (Rich):  
-Well, good night throughout the world and all from coast to coast, and from Rich to San Jose, and Art Bell,
+Well, good night throughout the world and all from coast to coast, and from Rich in San Jose and Art Bell, and-
 
 [03:54:04] Art Bell:  
-And that's it. Good night, all.
+That's it. Good night, all.

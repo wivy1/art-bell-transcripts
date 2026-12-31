@@ -2459,10 +2459,10 @@ No, I agree, but I think the attitude today is a whole lot different than it was
 Absolutely. When you hear about something they did 40 years ago, you go, "So in another 40 years, maybe we'll hear about what occurred in Arkansas."
 
 [02:02:31] Caller 24:  
-Probably true. Yeah, unfortunately, you might be right. So, yeah, I really enjoy your show.
+Probably pretty true. Yeah, unfortunately, you might be right. So, yeah, I really enjoy your show.
 
 [02:02:38] Art Bell:  
-Thank you very much.
+Thank you very much for the call.
 
 [02:02:38] Caller 24:  
 Fantastic.
@@ -2786,7 +2786,7 @@ I'm in Springfield, Oregon.
 Okay. Proceed.
 
 [02:19:34] Caller 30:  
-Okay. Yes, sir. I was just calling to ask about, well, you know, about Major Isart, right?
+Okay. Yes, sir. I was just calling to ask about, well, you know, about Major- Is this Art, right?
 
 [02:19:42] Art Bell:  
 Yes.
@@ -4411,7 +4411,7 @@ Yes.
 I would be more concerned with the weight dispersion. 4,400 square miles of ice is going to weigh something, and if that much weight is taken off of one particular point on the globe, then it would-
 
 [03:22:55] Art Bell:  
-Start us to wobbling, maybe.
+Start us to wobbling, maybe, huh?
 
 [03:22:56] Caller 51:  
 Well, yeah, that was- that would be my fear. I mean, I'm not exactly a physicist or anything, but-

@@ -629,7 +629,7 @@ What a remarkable story! Now, I'm. It's sort of impertinent, but I have to pose 
 Well, I was prepared by the master. You know, this didn't happen in a kind of vacuum. This happened in response to the overshadowing by Maitreya, which had never occurred before, and was prepared in advance for me by the master, with whom I had been working daily for the three months before that time, from the beginning of January till sometime in March. So it wasn't something that just suddenly happened, and I didn't know where it was coming from. I knew very well where it was coming from.
 
 [00:51:57] Art Bell:  
-But even slowly, even in a preparatory manner, how could you be sure that what you were being told what you were seeing and hearing was real, prepared for it or not, how could you?
+But even slowly, even in a preparatory manner, how could you be sure that what you were being told what you were seeing and hearing was real, prepared for it or not, how could you be-
 
 [00:52:13] Benjamin Creme:  
 Well, if I may say, put it this way: when I was first contacted by the Master, I made him prove his reality to me in dozens and dozens of ways, and he did. He made things disappear. He healed animals and birds. He healed people. He did most extraordinary things at my request to prove the validity of his being.
@@ -770,7 +770,13 @@ Oh well, for example,
 Because we have a wasteful society.
 
 [01:06:18] Art Bell:  
-Let's take oil for example, Benjamin. If we continue to use oil that we pull from the ground at current rates, in 40 to 45 years or less, all of the oil is going to be gone. Now, if one third of the world or less is using all of this oil, and the other two-thirds of the world is quickly trying to become what we are, again, I ask, how do we share these resources?
+Let's take oil for example, Benjamin. If we continue to use oil that we pull from the ground at current rates, in 40 to 45 years or less, all of the oil is going to be gone.
+
+[01:06:37] Benjamin Creme:  
+Yes.
+
+[01:06:38] Art Bell:  
+Now, if one third of the world or less is using all of this oil, and the other two-thirds of the world is quickly trying to become what we are, again, I ask, how do we share these resources?
 
 [01:06:50] Benjamin Creme:  
 Well, we don't bother about the oil because we shall have a new technology.
@@ -1097,7 +1103,7 @@ Ah, hi. This is Stephen from Los Angeles. I did an interview with Bob Larson a f
 You mean the so-called abductees by UFOs?
 
 [01:30:00] Caller 6 (Stephen):  
-I don't like to call myself an abductee. I like to call myself experienced something along those lines because it's never been a-
+I don't like to call myself an abductee. I like to call myself experienced something along those lines because it's never been a traumatic-
 
 [01:30:07] Art Bell:  
 Yeah, but a rose by any other name was probably still taken up and probed. So
@@ -1655,16 +1661,16 @@ We still make a great show, though, don't I?
 Oh yeah. It says when will we see him? It says he has not yet declared his true status, and his location is known only to a very few disciples.
 
 [02:05:19] Art Bell:  
-You don't think he'd appear on Howard's show first?
+You don't think he'd appear on Howard's show first, do you?
 
 [02:05:21] Caller 14:  
 I think that'd be great. It says one of these has announced that soon Christ. He calls himself Christ in here.
 
 [02:05:29] Art Bell:  
-The ad
+Ah.
 
 [02:05:30] Caller 14:  
-Starts out the Christ is now.
+The ad starts out, "The Christ is now-"
 
 [02:05:31] Art Bell:  
 That see that immediately that gets on a lot of people's cases.
@@ -2123,7 +2129,7 @@ You forget.
 All right. Well, I'll catch you next time.
 
 [02:17:59] Art Bell:  
-All right. Take care. I mean, you call up and say, "Art, three things. You got to let me on. I got to go. Hold on." And then he forgets number three. International line, you're on the air.
+All right. See you. Take care. I mean, you call up and say, "Art, three things. You got to let me on. I got to go. Hold on." And then he forgets number three. International line, you're on the air.
 
 [02:18:11] Caller 22 (Eric):  
 Hi, Art. This is Eric calling from Amsterdam in the Netherlands.
@@ -3095,7 +3101,13 @@ What do you think of that?
 Well, I don't know. They say that it's mathematically proven, but if you do a search and you look, you sound nervous.
 
 [02:56:47] Caller 29 (Ray):  
-Oh no. I'm excited. I got a hold of you.
+I don't know.
+
+[02:56:50] Art Bell:  
+Are you-
+
+[02:56:50] Caller 29 (Ray):  
+I'm excited. I got a hold of you.
 
 [02:56:51] Art Bell:  
 I see. Well, if you do a search and you're looking for specific phrases in something as lengthy as the Bible, you're going to find them. Now, whether it's provable that you find them with scientific regularity or not, yet I have not determined. But a lot of people are saying it is absolutely so. I just wonder why God would put stuff in a code.
@@ -3422,7 +3434,7 @@ Okay. Is there a defense against it?
 We have discussed that at some length with remote viewers, and the answer is a qualified yes.
 
 [03:10:37] Caller 32:  
-I see. There be ways I could find out if one was concerned espionage by remote viewing or something.
+I see. There be ways I could find out if one was concerned espionage by remote viewing or something like-
 
 [03:10:44] Art Bell:  
 Yeah, if one's able to, I guess master the discipline of remote viewing and get very good at it, then one would or might be aware when one is being remotely viewed.

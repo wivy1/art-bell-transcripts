@@ -389,10 +389,22 @@ Dark Matter News. I'm Leo Ashcraft. An engine on a British Airways jet caught fi
 Anyway, back now to where we were with my guest. I hope, Linda, are you there?
 
 [00:28:06] Debbie Anderson:  
-I think
+I think you mean Debbie.
 
 [00:28:06] Art Bell:  
-Debbie, yes, and Sharon, Sharon, Sharon, Sharon, Sharon.
+Debbie, yes, and Sharon. Sharon?
+
+[00:28:09] Debbie Anderson:  
+Sh-
+
+[00:28:11] Art Bell:  
+Sharon?
+
+[00:28:11] Debbie Anderson:  
+Are you there, Sharon?
+
+[00:28:12] Art Bell:  
+Sharon? Sharon!
 
 [00:28:14] Caller 1 (Sharon):  
 I'm here.
@@ -1249,8 +1261,8 @@ Something.
 [01:17:24] Art Bell:  
 And so then,
 
-[01:17:25] Debbie Anderson:  
-God geometry. I know that the G in Freemasonry, that that wonderful symbol that we in that craft have, can stand for all sorts of things. And there, I believe in some unifying force.
+[01:17:24] Debbie Anderson:  
+Something. God, geometry. I know that the G in Freemasonry, that that wonderful symbol that we in that craft have, can stand for all sorts of things. And there, I believe in some unifying force.
 
 [01:17:41] Art Bell:  
 Okay, Debbie. Then it does make sense in the larger picture. If you believe life is out there, as you just suggested, you don't always get reincarnated on Earth. Makes sense. So it rips that part of my objection away to reincarnation. Let's see what else is there. Oh yes, reincarnation supposedly, according to the masters and the Buddhists, is so that one might, well, I don't know, sort of re up themselves and fix whatever little thing or big thing was wrong in the last life. In other words, make it better, right?
@@ -1370,10 +1382,22 @@ No, I worship Bast. She's the Egyptian goddess of pleasure, and she manifests as
 Okay, I'm having a problem with the duality between your masonry and witchcraft, I don't get how those two go together. Really,
 
 [01:22:37] Debbie Anderson:  
-I apologize. I don't have a problem with them. As a matter of fact, I have quite a few witches who are also Masons.
+I apologize. I don't have a problem with them.
+
+[01:22:41] Art Bell:  
+Why- Caller, why do you have-
+
+[01:22:41] Debbie Anderson:  
+As a matter of fact, I have quite a few witches who are
+
+[01:22:43] Art Bell:  
+Why-
+
+[01:22:43] Debbie Anderson:  
+Also Masons.
 
 [01:22:45] Art Bell:  
-Why do you have a problem with it, caller? Where where?
+Why do you have a problem with it, caller? Where- Where is-
 
 [01:22:48] Caller 6 (Larry):  
 Well, it may be that I just don't know enough about it. But the things that I have heard about it, when I also heard, I didn't think women could get be masons.
@@ -1906,14 +1930,17 @@ Okay, well,
 [01:43:18] Caller 11 (Matthew):  
 I'm so sorry, Mister Bell.
 
-[01:43:20] Debbie Anderson:  
-Please,
+[01:43:19] Debbie Anderson:  
+I'm a happy little wicked idolatrous person and I-
 
-[01:43:21] Caller 11 (Matthew):  
-I will pray for you.
+[01:43:20] Caller 11 (Matthew):  
+Please, I will pray for you.
+
+[01:43:22] Art Bell:  
+We-
 
 [01:43:23] Debbie Anderson:  
-We thank you. I would never turn down prayer.
+Thank you. I would never turn down prayer.
 
 [01:43:26] Art Bell:  
 I'll pray for you too, Matthew. And, Debbie, here's where we break. We'll be right back.
@@ -2468,7 +2495,13 @@ Let me go with number two first. If you're interested in communicating with dead
 Is there a reason for that, or is that just your personal preference, or is it more so a religious purpose?
 
 [02:08:29] Debbie Anderson:  
-It's my preference for why I'm on this planet right now. I am perhaps less spiritually inclined than some people. I'm much more interested in dealing with day to day problems in the outs in the world that I'm living in.
+It's my preference
+
+[02:08:29] Caller 18:  
+That you're not allowed?
+
+[02:08:30] Debbie Anderson:  
+For why I'm on this planet right now. I am perhaps less spiritually inclined than some people. I'm much more interested in dealing with day to day problems in the outs in the world that I'm living in.
 
 [02:08:49] Art Bell:  
 Materially inclined.

@@ -305,22 +305,25 @@ I'm sorry. I was told to call your show. I am living in a decimated area from Ka
 Oh, I'm sorry.
 
 [00:23:36] Caller 4:  
-We're slowly rebuilding, but while I'm working at night, out of the corners of my eyes, never full on, but out of the corners, I see or have been seen
+We're slowly rebuilding, but while I'm working at night, out of the corners of my eyes, never full on, but out of the corners, I see or have been seeing-
 
 [00:23:49] Art Bell:  
-Shadow
+Shadow people.
 
-[00:23:49] Caller 4:  
+[00:23:50] Caller 4:  
 Like shadows.
+
+[00:23:53] Art Bell:  
+Um-
 
 [00:23:54] Caller 4:  
 They can run like cats. I'm usually a very down to earth person. This is
 
 [00:24:00] Art Bell:  
-All right. Fine,
+All right. Fine, fine.
 
-[00:24:01] Caller 4:  
-Something all new to me.
+[00:24:00] Caller 4:  
+Your program is something all new to me.
 
 [00:24:02] Art Bell:  
 Yeah, I'm going to tell you what I think. Last night I had a very heavy-duty physicist on here. She is a qualified believer in the string theory. The string theory basically says that everything is in a vibrational state, and it's very probable that the difference between this dimension and other dimensions are a matter of vibration, a matter of frequency. And it's reasonable to conclude that occasionally, at least it's reasonable for me, not my guest last night, to conclude that occasionally, when a human vibrational state gets to a certain point, you begin to see these things kind of halfway, and I believe these things might be other dimensional. That's my best guess.
@@ -508,8 +511,11 @@ And then it was gone?
 [00:38:03] Caller 8:  
 No, it was coming toward my house.
 
-[00:38:10] Art Bell:  
-Remote viewer trained by Ed Dames, who, by the way, hates him. Well, that's not fair. He doesn't hate him. He says he's crazy. He's an expert within the field of non-historical data. To prepare for this, he spent three years in total seclusion, remote viewing. P. I. In parentheses, T. T. As a consequence thereof, he has developed the ability to accurately remote view numbers, a skill that has allowed him to successfully and consistently win the lottery. His current groundbreaking work is focused upon the study and manipulation of particular numerical trends within specific world markets. Aaron is a certified remote viewing instructor who has recently appeared on TV Asahi in Japan and the Sci-Fi Channel here in Search of, you know, the Search of series. He'll also appear briefly in the new movie Suspect Zero, starring Sir Ben Kingsley, Aaron Eckhart, and Carrie-Anne Moss of The Matrix. So here he is, Aaron Donahue. Aaron, welcome to the program.
+[00:38:06] Art Bell:  
+All right, thank you.
+
+[00:38:09] Art Bell:  
+Aaron Donahue. Aaron is a certified remote viewer trained by Ed Dames, who, by the way, hates him. Well, that's not fair. He doesn't hate him. He says he's crazy. He's an expert within the field of non-historical data. To prepare for this, he spent three years in total seclusion, remote viewing. P. I. In parentheses, T. T. As a consequence thereof, he has developed the ability to accurately remote view numbers, a skill that has allowed him to successfully and consistently win the lottery. His current groundbreaking work is focused upon the study and manipulation of particular numerical trends within specific world markets. Aaron is a certified remote viewing instructor who has recently appeared on TV Asahi in Japan and the Sci-Fi Channel here in Search of, you know, the Search of series. He'll also appear briefly in the new movie Suspect Zero, starring Sir Ben Kingsley, Aaron Eckhart, and Carrie-Anne Moss of The Matrix. So here he is, Aaron Donahue. Aaron, welcome to the program.
 
 [00:39:19] Aaron C. Donahue:  
 So glad to be here. It's honored and a privilege to be with the legendary Art Bell.
@@ -608,10 +614,10 @@ Well, yes, it's always a problem no matter what. And even PAN itself is a very l
 One, somebody's going to kill you.
 
 [00:49:35] Aaron C. Donahue:  
-Well, I know Ed Dames says that. It's because he hates me so much. Well,
+Well, I know Ed Dames says that. It's because he hates me so much. Well, here's the thing-
 
 [00:49:38] Art Bell:  
-Here's the thing: I said that. I never heard Ed say that. I just know that if you start hitting lotteries one after another after another, you're a dead man.
+No, Ed- I said that. I never heard Ed say that. I just know that if you start hitting lotteries one after another after another, you're a dead man.
 
 [00:49:45] Aaron C. Donahue:  
 I know Ed, and I've heard him say that.
@@ -1751,10 +1757,22 @@ My name is Steve. I'm in Northern California.
 All right.
 
 [02:03:10] Caller 12 (Steve):  
-I'm so happy that you've gotten over your animosity towards people called Steve. My question for Aaron. Aaron, I feel that you have a lot better ideas than the people who are involved with any other religion with which I'm familiar I myself have no belief system I simply seek the truth and always have, sir
+I'm so happy that you've gotten over your animosity towards people called Steve. My question for Aaron. Aaron, I feel that you have a lot better ideas than the people who are involved with any other religion with which I'm familiar.
+
+[02:03:34] Aaron C. Donahue:  
+Well, thank you.
+
+[02:03:34] Caller 12 (Steve):  
+I myself have no belief system. I simply seek the truth and always have.
 
 [02:03:39] Aaron C. Donahue:  
-We're on the same page there. I'm also a seeker.
+Well, sir, we're on the same page there.
+
+[02:03:41] Caller 12 (Steve):  
+Okay.
+
+[02:03:41] Aaron C. Donahue:  
+I'm also a seeker.
 
 [02:03:42] Caller 12 (Steve):  
 One question I want to ask you though is, if you can predict predict the darn lottery 11 times in a row, why aren't you a billionaire?
@@ -1832,22 +1850,28 @@ Well, right from here through the internet, he can't touch or experience this th
 You remind me of a few of the old managers I had at call centers. But thanks for the offer, anyways.
 
 [02:08:07] Aaron C. Donahue:  
-All right. If you're mentioning this, I mean, it's almost like you're just poking fun at it, not really making a clear, concise point about it. You should actually come here saying that you're going to do something, instead of say, "Well, yeah, thanks, but no thanks." Why did you Why did you call? Unless you're here to mock me.
+All right. If you're mentioning this, I mean, it's almost like you're just poking fun at it, not really making a clear, concise point about it. You should actually come here saying that you're going to do something, instead of say, "Well, yeah, thanks, but no thanks." Why did you call? Unless you're here to mock me.
 
-[02:08:22] Caller 13:  
-I'm not mocking you, man. And
+[02:08:23] Caller 13:  
+I'm not mocking you, man.
 
 [02:08:24] Aaron C. Donahue:  
-What's your point?
+Then what's your point?
 
 [02:08:25] Caller 13:  
-I, in fact, before I call, I came to this conclusion after I called and as I was listening.
+I, in fact, before I call, I-
+
+[02:08:28] Aaron C. Donahue:  
+You made your decision before you called, correct?
+
+[02:08:28] Caller 13:  
+Came to this conclusion after I called and as I was listening.
 
 [02:08:31] Aaron C. Donahue:  
 Yeah, so you made your decision before you called.
 
-[02:08:33] Caller 13:  
-I came with the question.
+[02:08:32] Caller 13:  
+But I came with the question.
 
 [02:08:33] Aaron C. Donahue:  
 Thank you, caller. Next.
@@ -1883,10 +1907,10 @@ The best way to tap into this is to match resonance, and the number one way to d
 Okay, caller, what was that?
 
 [02:09:50] Caller 14 (William):  
-Yeah. Now you didn't answer the first part though. Is the I'm sorry.
+Yeah. Now you didn't answer the first part though. Is the preterhu-
 
 [02:09:54] Aaron C. Donahue:  
-What was the first part?
+Well, I'm sorry. What was the first part?
 
 [02:09:55] Caller 14 (William):  
 The preterhuman intelligence that you were that you get in contact with aside from Lucifer.
@@ -1931,13 +1955,22 @@ That's what I was curious because I had never actually come through with the pre
 There have been several attempts to get there. I finally got there.
 
 [02:11:45] Art Bell:  
-All right, listen, you guys, I've got to break this happy little meeting up.
+All right, listen, you guys, I've got to break this happy little meeting up. But we've got a break.
 
-[02:11:49] Caller 14 (William):  
-Art, thank you. Thank you again, Aaron.
+[02:11:50] Caller 14 (William):  
+Art, thank you.
 
-[02:11:52] Art Bell:  
-All right, thank you, sir.
+[02:11:51] Aaron C. Donahue:  
+Okay, thank you.
+
+[02:11:52] Caller 14 (William):  
+Thank you again, Aaron.
+
+[02:11:53] Art Bell:  
+All right.
+
+[02:11:53] Aaron C. Donahue:  
+Thank you, sir.
 
 [02:11:53] Art Bell:  
 Thank you both. And hold on. Two things before we return to the calls. One, Aaron, I want to give you a chance to plug anything you want to plug. You've got a website, I know, and anything else.
@@ -2269,14 +2302,26 @@ No, there is nothing to that. To take that literally, it's wrong. I love my pare
 [02:23:24] Art Bell:  
 So it's metaphorical.
 
-[02:23:26] Aaron C. Donahue:  
-Yes, you could say yeah. Yeah. Okay. You can't blame one's parents for that.
+[02:23:27] Aaron C. Donahue:  
+Yes, you could say, yeah.
 
-[02:23:30] Art Bell:  
-All right. Well,
+[02:23:29] Art Bell:  
+Yeah, okay.
 
-[02:23:30] Aaron C. Donahue:  
-Gotta love and respect your parents. All right. Let me
+[02:23:29] Aaron C. Donahue:  
+That- you can't blame one's parents for that.
+
+[02:23:31] Art Bell:  
+All right. Well, let me-
+
+[02:23:31] Aaron C. Donahue:  
+You gotta love and respect your parents.
+
+[02:23:33] Art Bell:  
+All right, let me-
+
+[02:23:33] Aaron C. Donahue:  
+I can't do that.
 
 [02:23:33] Art Bell:  
 Yes, but let me do ask this. How have your parents reacted, if it's not too personal, to the path that you followed?

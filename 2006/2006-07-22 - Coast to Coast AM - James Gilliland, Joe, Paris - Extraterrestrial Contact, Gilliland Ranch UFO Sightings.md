@@ -299,7 +299,13 @@ Yeah, I don't know why his name is slipping my mind right now, but we've had him
 Boy, you sure as hell have done that. I mean, witness after witness after witness. The last time I had you on the program, you totally blew me away. Your introduction, you know, when you're a minister and a visionary and author of a couple of books, it's a little foofooey to me, you know, kind of. Maybe that's the wrong way to put it, foofooey, but you know, it kind of new agey. Let me put it that way. But you're really into the hardware side of this. I mean, the actual sightings, and you put together witnesses who absolutely confirm. I mean, I think we've had what? How many witnesses have you brought forth that have absolutely right down the line confirmed what you have said?
 
 [00:52:14] James Gilliland:  
-We stopped counting at around 3,000 as far as documented witnesses, and these are top physicists on the planet. And I work with these guys. These are very grounded nuts and boltsers, and you know, like the aerospace engineers we brought on the show last time, it totally changed their life. They wanted to see it for themselves. They were very scientific about it, but they could not argue the fact that they took pictures of metallic crafts, you know, hovering in the air, and they also saw enormous light ships power up and fly right over us and then park.
+We stopped counting at around 3,000 as far as documented witnesses, and these are top physicists on the planet. And I work with these guys. These are very grounded nuts and boltsers, and you know, like the aerospace engineers we brought on the show last time, it totally changed their life. They wanted to see it for themselves. They were very scientific about it, but they could not argue the fact that they took pictures of metallic crafts, you know,
+
+[00:52:44] Art Bell:  
+Mm-hmm.
+
+[00:52:44] James Gilliland:  
+Hovering in the air, and they also saw enormous light ships power up and fly right over us and then park.
 
 [00:52:52] Art Bell:  
 Yeah, I can't argue about that either. I mean, I heard the testimony; it's true. So let's back up a little bit. Having established your credibility in this way, let's back up a little bit and find out how this began. You had an NDE. Now that that alone, the fact that the near-death experience began all of this, immediately suggests to me that we might be dealing with something other than, see how to put this, something other than just somebody from somewhere else coming through real time and space to get here. That we might be dealing with dimensional beings. We might be dealing with. I don't have words for this. I, you know, something other than, other than Mars attacks.
@@ -1159,7 +1165,7 @@ Okay.
 All right. I talked to some of the people about this because it absolutely blew me away. I have never, ever in my entire life, and I'm an old man. I've never seen anything this big. And talking with some of the hatos here, they told me about a guy up in the mountains. They've been hiding out from the American government. I've talked to George Noory about this a while back.
 
 [02:11:43] Art Bell:  
-All right, sir. Hold it right there. Hold it right there, and let me ask James a little bit about this, James. This is not atypical at all. I mean, people describe this kind of thing. Mexico is a hot spot for these kinds of reports. Hell, they've had UFOs colliding with aircraft, they've had small collisions and many near collisions in Mexico. It's a hot spot for all of this. So, your comments.
+All right, sir. Hold it right there. Hold it right there, and let me ask James a little bit about this. James, this is not untypical at all. I mean, people describe this kind of thing. Mexico is a hot spot for these kinds of reports. Hell, they've had UFOs colliding with aircraft, they've had small collisions and many near collisions in Mexico. It's a hot spot for all of this. So, your comments.
 
 [02:12:10] James Gilliland:  
 Well, you know, Jaime Maussan has some just phenomenal footage right now of probably hundreds, if not, I don't know how many ships. I couldn't even count how many they had flying across the sky there in Mexico, and you know the footage is impeccable. You know, and these ships are doing everything. They're morphing. They're coming back together as one and going back out. And we have some of the same footage where we have the ships actually landing and morphing from one to three ships and then back to one again on the mountain. You know, and Mexico is an incredible hot spot there, and I think there is so much activity there because they aren't trying to shoot them down.

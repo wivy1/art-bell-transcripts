@@ -361,10 +361,10 @@ They also come down. You know, like about 2 feet above the ground.
 No, no. Wait a minute. The clouds come down to 2 feet above ground.
 
 [00:36:02] Caller 4:  
-Right.
+Right. Uh-huh. And-
 
 [00:36:04] Art Bell:  
-That's troublesome.
+Huh. That's troublesome.
 
 [00:36:06] Caller 4:  
 Yeah, I know. And.
@@ -4549,7 +4549,13 @@ No, there's no estrogen block. They feel you know, and as most people know, wome
 So then, is it just that men can handle it all easier because they're coarser and they care less?
 
 [02:51:43] Caller 30 (Rachel):  
-No, I think the truth of the matter is, is it about evens out as far as women and men who time travel? It does. It has to. It has to balance out. The thing is, just less women are likely to admit to it, and that is the truth because it's useless. Most people, I'm surprised, admit to it. I'm not joking. It's not.
+No, I think the truth of the matter is, is it about evens out as far as women and men who time travel? It does. It has to. It has to balance out. The thing is, just less women are likely to admit to it, and that is the truth because it's useless. Most people, I'm surprised, admit to it.
+
+[02:52:01] Art Bell:  
+I-
+
+[02:52:01] Caller 30 (Rachel):  
+I'm not joking. It's not.
 
 [02:52:03] Art Bell:  
 I know you're not joking. I just don't. Why would women be less likely to admit it? What is it about women?
@@ -5341,10 +5347,10 @@ You know, I hardly even saw it mentioned in any of the history books. It hardly 
 Really?
 
 [03:13:14] Caller 37:  
-Well,
+Um.
 
 [03:13:15] Art Bell:  
-I hope that's true.
+Well, I hope that's true.
 
 [03:13:16] Caller 37:  
 The main problem is there's a new breed of animal. They have, in fact, they have their own, literally, like special police, I guess.

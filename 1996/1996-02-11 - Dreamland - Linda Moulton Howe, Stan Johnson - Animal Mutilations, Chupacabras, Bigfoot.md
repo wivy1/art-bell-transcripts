@@ -524,10 +524,10 @@ Well, we're just trying to get the reward stuck off of them, and so they can hel
 There was a scientist up in Washington, and I had his name.
 
 [00:21:47] Stan Johnson:  
-Grover
+Grover Krantz.
 
 [00:21:47] Art Bell:  
-Krantz. Well, now wait a minute. He wrote an article in a newspaper last week saying that he believes the first Sasquatch should be shot.
+Stan. Well, now wait a minute. He wrote an article in a newspaper last week saying that he believes the first Sasquatch should be shot.
 
 [00:21:56] Stan Johnson:  
 That's the one that he got a lot to do with this award I'm talking about.

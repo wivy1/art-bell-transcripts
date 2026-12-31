@@ -463,10 +463,16 @@ Mm-hmm.
 Is there any possibility that as the core is, it's all melted together, that there could be certainly not any sort of atomic explosion, but could there be a reaction that would release a sudden burst of radiation?
 
 [00:48:32] Andrew Karam:  
-It's not really likely, and the reason for that is because the reactor cores are built with a very specific geometry. You've got long rods of fuel that are arranged in a grid, and there's water between those rods, and the reason that they're like that is that geometry is necessary in order to the neutrons have to slow down in order to cause fission, then they slow down by going through the water. So if you immerse the entire core in the water, it gets a chance for a neutron leaving one control rod to slow down before it enters the other, so it can cause.
+It's not really likely, and the reason for that is because the reactor cores are built with a very specific geometry. You've got long rods of fuel that are arranged in a grid, and there's water between those rods, and the reason that they're like that is that geometry is necessary in order to the neutrons have to slow down in order to cause fission, then they slow down by going through the water. So if you immerse the entire core in the water, it gets a chance for a neutron leaving one control rod to slow down before it enters the other, so it can cause fission.
 
 [00:49:04] Art Bell:  
-Oh, I hear you, but we don't know where the hell they are right now. Oh, so we don't know if the geometry is still what it was. In fact, pretty good chance it's not.
+Oh, I hear you, but we don't know where the hell they are right now.
+
+[00:49:07] Andrew Karam:  
+Oh.
+
+[00:49:07] Art Bell:  
+So we don't know if the geometry is still what it was. In fact, pretty good chance it's not.
 
 [00:49:12] Andrew Karam:  
 Yeah, chances are that it's not, but it's probably congealed in one big lump or mixed in with concrete and steel and other stuff that melted. But it almost certainly does not have that really precisely engineered geometry that lets you sustain a criticality.
@@ -637,7 +643,13 @@ Oh, or do you mean the sarcophagus around Chernobyl?
 Chernobyl, yeah.
 
 [01:03:20] Andrew Karam:  
-Ah, the first one they just kind of slapped together, and that started falling apart fairly quickly. The replacement structure is a lot better. You're never going to have anything that's 100% airtight or 100%, you know. And what a the word
+Ah, the first one they just kind of slapped together, and that started falling apart fairly quickly. The replacement structure is a lot better. You're never going to have anything that's 100% airtight
+
+[01:03:33] Art Bell:  
+I see.
+
+[01:03:33] Andrew Karam:  
+or 100%, you know. And what a the word
 
 [01:03:38] Art Bell:  
 I like the word coffin better actually.
@@ -1066,7 +1078,7 @@ No, I actually would demand that myself. Okay, so there you go. All right, I thi
 Hey Andy, hey, Art, glad to hear you back. It's been something that I've listened to you hit on it a minute ago, Art, when you talked about the water problem of it melting down. But you know, in scripture, it says a star fell from heaven.
 
 [01:37:31] Art Bell:  
-Well, the question is, we're not having a scriptural question here.
+Well, the question is, we're not having scriptural questions here.
 
 [01:37:35] Caller 1 (Billy):  
 No, I'm not. No, I ain't one that's going to get to. I was going. I was going to say.
@@ -2111,10 +2123,38 @@ The second part of it is that it's still, in my opinion, not as bad as what a lo
 So it's worse than TEPCO has said, but not as bad as people think.
 
 [02:38:44] Andrew Karam:  
-Right, and the reason that I feel comfortable saying both of those things is that first, as this goes on, we have been finding out that TEPCO has been minimizing a lot of things and trying to make themselves look better, and it's a natural reaction. It's understandable, but it doesn't mean that it's acceptable or excusable, but it is understandable. But because people have such heightened fears of radiation, it still is not as bad as what a lot of people think. Right. Because a lot of people just really they give it more credit.
+Right, and the reason that I feel comfortable saying both of those things is that first, as this goes on, we have been finding out that TEPCO has been minimizing a lot of things and trying to make themselves look better, and it's a natural reaction. It's understandable, but it doesn't mean that it's acceptable or excusable, but it is understandable. But because people have such heightened fears of radiation, it still is not as bad as what a lot of people think.
 
-Now, let me give one specific example. In the last 100 years, how much has our exposure to medical radiation gone up? You know, 100 years ago, you might get one X-ray in a lifetime, and now every time we turn around, we're getting dental X-rays or CT scans or fluoroscopy or whatever. It's true. Our exposure to medical radiation has skyrocketed in the last century, and so you would expect that if we were really exquisitely sensitive to radiation, that we'd see cancer rates going up. But if you look at the National Cancer Institute and American Cancer Society websites, you find out that a 70-year-old today is less likely to get cancer than a 70-year-old was 100 years ago.
+[02:39:11] Art Bell:  
+Right.
 
+[02:39:12] Andrew Karam:  
+Because a lot of people just really they give it more credit.
+
+Now, let me give one specific example.
+
+[02:39:19] Art Bell:  
+Okay.
+
+[02:39:19] Andrew Karam:  
+In the last 100 years, how much has our exposure to medical radiation gone up? You know, 100 years ago, you might get one X-ray in a lifetime, and now every time we turn around, we're getting dental X-rays or CT scans or fluoroscopy or whatever.
+
+[02:39:33] Art Bell:  
+It's true.
+
+[02:39:33] Andrew Karam:  
+And our exposure to medical radiation has skyrocketed in the last century,
+
+[02:39:35] Art Bell:  
+Mm-hmm.
+
+[02:39:37] Andrew Karam:  
+and so you would expect that if we were really exquisitely sensitive to radiation, that we'd see cancer rates going up. But if you look at the National Cancer Institute and American Cancer Society websites, you find out that a 70-year-old today is less likely to get cancer than a 70-year-old was 100 years ago.
+
+[02:39:53] Art Bell:  
+Hmm.
+
+[02:39:53] Andrew Karam:  
 Another thing that's kind of interesting is if you look at radiation levels from nature in different parts of the U.S. and compare that to cancer rates in different parts of the U.S., you find out that the places with the highest radiation levels have lower cancer rates, and places with lower radiation levels. And so, what I'm trying to get at with this is not to say that radiation is completely safe or that there's no risk, because obviously there is. It's just that the risk is a lot less than what we normally think. It's not it's not as extraordinarily dangerous as it doesn't have the power that a lot of people ascribe to it.
 
 [02:40:28] Art Bell:  
@@ -2180,8 +2220,8 @@ And then is that right?
 [02:42:03] Caller 23 (Dale):  
 And then what they were, what was proven in court was that they faked all the SQ stand and earthquake was all fraudulent.
 
-[02:42:15] Art Bell:  
-Well, let me ask this. You say it went critical. What exactly happened, Andy?
+[02:42:14] Art Bell:  
+Hmm. Well, let me ask this. You say it went critical. What exactly happened, Andy?
 
 [02:42:21] Andrew Karam:  
 Oh well, and actually that's when a nuclear reactor goes critical. It's not the running around waving your arms saying that we're all going to die. Reactors are critical. What that means is it's just operating at constant power. So we did low power physics testing on a reactor or a naval reactor I worked at, and it was making about enough energy to or to heat a cup of water, or we could be critical in making enough energy to drive the entire submarine or anything in between. So the Shoreham plant, what I was told is that they started it up, it went critical just to show that it would operate, but then they shut it down and they never started it up again.
@@ -2308,7 +2348,7 @@ Wow, that's a long way away.
 Yeah, but again, I know I keep coming back to this. Just because we can detect it doesn't mean it's dangerous. And I didn't see anything there that posed a risk to us, but we could sure see it.
 
 [02:52:30] Art Bell:  
-Gotcha. All right, to Jeff, and I don't know where you are, Jeff, but I.
+Gotcha. All right, to Jeff, and I don't know where you are, Jeff, but hi.
 
 [02:52:36] Caller 26 (Jeff):  
 Well, I'm at a truck stop in California.
@@ -2480,9 +2520,15 @@ I wasn't satisfied at all.
 Yeah, because what they did was basically the equivalent of saying, "Okay, do this because I say so." Okay, now do this, and because I say it's best for you, is opposed to assuming that the public could understand some of the reasons for these things and telling them why they were having them take these actions. But another thing too that one of my friends pointed out, who's an expert in communications and emergencies and stuff, he said that when you have a health question, you don't go to your auto mechanic or to a politician. You go to a doctor. And unfortunately, the Japanese they have politicians and engineers who are giving a lot of the answers to health related questions, and it just it wasn't the best way to communicate that. So their actions, I thought they did a pretty good job, but the way that they communicated their actions and the information and everything that left room for improvement.
 
 [03:03:29] Art Bell:  
-Actually, Professor, we're running out of time here. But one last question: In almost every nuclear accident, will governments have lied about it? It doesn't matter whether you're talking about the one in the old Soviet Union or Three Mile Island, I was nearby that one when it happened. Or now Fukushima, the lies have just you know, it's like radiation. Yeah, everywhere.
+Actually, Professor, we're running out of time here. But one last question: In almost every nuclear accident, will governments have lied about it? It doesn't matter whether you're talking about the one in the old Soviet Union or Three Mile Island, I was nearby that one when it happened. Or now Fukushima, the lies have just you know, it's like radiation. I mean,
 
 [03:03:55] Andrew Karam:  
+Yeah.
+
+[03:03:55] Art Bell:  
+everywhere.
+
+[03:03:56] Andrew Karam:  
 There's one excellent counterexample to that, and that was when they had the polonium poisoning incident, which was radioactive in London. The Brits handled that very well, and they're actually used as an example as to a good way to communicate radiation information to the public.
 
 [03:04:12] Art Bell:  

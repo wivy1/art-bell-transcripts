@@ -505,7 +505,7 @@ Okay, I'm just wondering if the same species or alien or whatever that's mutilat
 Well, you saw the same movie I did, didn't you?
 
 [00:36:32] Caller 8:  
-No, I just.
+No, I just saw this-
 
 [00:36:33] Art Bell:  
 Frog, frog DNA. Remember frog DNA? You don't remember that?
@@ -1066,7 +1066,13 @@ Well, Linda Howe interviewed Mr. Hawass, the Egyptian curator official, and he i
 Yeah, another interesting thing, you know that. studied the Bible somewhat in my life, and my father too, and my family, and it's amazing that they are not mentioned in the Bible anywhere. The pyramids, and them being-I guess they're like 5,000 years old or so-so they're even before the Bible was written. But you would think, with Christ and all that around that area, that he would-I mean, they would have to be mentioned at least about-I don't know. But there's also books of the Bible that are missing, or that weren't thoroughly the original Bible that was found. Whatever, there were pieces of different books that were possibly missing that maybe
 
 [00:58:28] Art Bell:  
-May still be recovered. You never know. Maybe they will open some chamber and they will find ancient writings that will absolutely blow all of our minds about everything. You know the way we thought it was, it wasn't.
+May still be recovered. You never know.
+
+[00:58:31] Caller 15 (Curtis):  
+Yeah.
+
+[00:58:31] Art Bell:  
+Maybe they will open some chamber and they will find ancient writings that will absolutely blow all of our minds about everything. You know the way we thought it was, it wasn't.
 
 [00:58:42] Caller 15 (Curtis):  
 Yeah.
@@ -3216,13 +3222,13 @@ Okay.
 I was actually just watching a little up to the minute news on TV, and I saw a little scenario, and it looked pretty bad. I was I saw the cop car. You're asking about how the guy got in front of the car itself.
 
 [02:27:56] Art Bell:  
-Yes. And
+Yes.
 
 [02:27:57] Caller 44 (Nate):  
-It looked as if there was like there were like three cars or a couple cars, you know, surrounding the car. So that's probably how somebody got in front of the car because they had to like pull in front to stop. But I
+And it looked as if there was like there were like three cars or a couple cars, you know, surrounding the car. So that's probably how somebody got in front of the car because they had to like pull in front to stop.
 
 [02:28:07] Art Bell:  
-I still think it is poor form for a human being to stand in front of a stopped vehicle while the driver is still in it.
+But I still think it is poor form for a human being to stand in front of a stopped vehicle while the driver is still in it.
 
 [02:28:14] Caller 44 (Nate):  
 Oh, definitely. I definitely agree with you there, but it's just terrible. I mean, like I like you, I guess I can see both sides. Where you know one side, the police officer is trying to protect himself. Though I mean, shooting and killing somebody is pretty

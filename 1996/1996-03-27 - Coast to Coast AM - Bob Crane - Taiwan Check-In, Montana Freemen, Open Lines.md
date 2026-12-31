@@ -257,10 +257,7 @@ Do you-
 What they have done-
 
 [00:29:43] Art Bell:  
-No, okay, sir.
-
-[00:29:44] Art Bell:  
-I have one quick question for you. Do you-
+No, okay, sir. I have one quick question for you. Do you-
 
 [00:29:45] Caller 1:  
 Sure.
@@ -828,13 +825,13 @@ Oh yeah, that definitely would be trouble. I would encourage them
 Stay home.
 
 [01:09:28] Caller 5 (Tim):  
-Not to get involved in the thing. I mean, after some of the stuff the FBI is involved in, everybody's watching closely. Yeah,
+Not to get involved in the thing. I mean, after some of the stuff the FBI is involved in, everybody's watching closely.
 
 [01:09:34] Art Bell:  
-You want
+Yeah, you want-
 
 [01:09:35] Caller 5 (Tim):  
-Not going to pull anything,
+They're not going to pull anything.
 
 [01:09:36] Art Bell:  
 Right? You want to pick your fights carefully, and this is not one to be picked, in my opinion.
@@ -1197,10 +1194,10 @@ Well, the Freemen specifically, I'm withholding judgment. I don't know that much
 Oh, thank you. That is kind of you.
 
 [01:36:56] Caller 10:  
-The whole attitude that I'm getting the last couple of days is that a "how dare you question the federal government" and light and
+The whole attitude that I'm getting the last couple of days is that a "how dare you question the federal government" and in light- and we have-
 
 [01:37:05] Art Bell:  
-And no, no, no, no, no, no, come on, don't paint a picture that ain't there, sir.
+No, no, no, no, no, no, come on, don't paint a picture that ain't there, sir.
 
 [01:37:09] Caller 10:  
 Oh, come on, you've got -
@@ -1973,7 +1970,13 @@ Well, yeah, it's like they've fallen prey to this like demon of paranoia that's 
 Demon of paranoia snaking its way through the country. You've got that right.
 
 [02:16:42] Caller 16:  
-Oh no, you know, and you want to know what this whole new world order thing smacks of to me? McCarthyism. Only now this time, it's the citizens looking for every little boogeyman in every bush of the federal government. You know, ready to jump out at them and take away their driver's license or whatever.
+I know. You know, and you want to know what this whole new world order thing smacks of to me?
+
+[02:16:47] Art Bell:  
+Mm.
+
+[02:16:48] Caller 16:  
+McCarthyism. Only now this time, it's the citizens looking for every little boogeyman in every bush of the federal government. You know, ready to jump out at them and take away their driver's license or whatever.
 
 [02:16:57] Art Bell:  
 Well, their driver's license or you know their license plates or you know the fact that they couldn't pay their mortgage and their farm got taken away. And so it's the one world order. What a bunch of crap.
@@ -2604,13 +2607,13 @@ And it's
 National. You know what? You are a perfect example. You are a perfect example.
 
 [02:41:52] Caller 19 (David):  
-Tell me where in the Constitution that to deny those people the right, the people that created this country, the people that created this government.
+Tell me where in the Constitution that to deny those people the right, the people that created this country, the people that created this government,
 
 [02:41:59] Caller 18 (Charlie Liberal):  
-This is what you can't
+This is what you can't-
 
 [02:42:00] Caller 19 (David):  
-Court.
+To form courts.
 
 [02:42:01] Caller 18 (Charlie Liberal):  
 This is what you can't get through your thick skull. You cannot.
@@ -3368,13 +3371,25 @@ Gosh. Well, how about how about our national bank account is in a shambles, you 
 And so then, by God, we've got the right to go out and capture public officials and make our own license plates and say to hell with driver's licenses and take network cameras and steal them at gunpoint. And yes, sir, things are frustrating. So let's go out and steal a little, huh?
 
 [03:17:16] Caller 32:  
-No, sir. No, sir. Cool. What what what I'm saying is
+No, sir. No, sir.
+
+[03:17:17] Art Bell:  
+Cool.
+
+[03:17:17] Caller 32:  
+What I'm saying is that- I don't know what the situa-
 
 [03:17:18] Art Bell:  
-Well, what the hell does what you're saying, this general thing you're saying, have to do with the specifics which you started talking about in Montana. Well,
+Well, what the hell does what you're saying, this general thing you're saying, have to do with the specifics which you started talking about in Montana?
 
 [03:17:25] Caller 32:  
-I don't know that that those people are actually doing the things that they're saying because oh now now they're not doing it from past experience. We know that that are are between the federal government and the media that we have in this country, we have the greatest propaganda machine that has ever been that has ever existed.
+Well, I don't know that those people are actually doing the things that they're saying because we-
+
+[03:17:31] Art Bell:  
+Oh, now, now they're not doing it.
+
+[03:17:31] Caller 32:  
+From past experience, we know that that are are between the federal government and the media that we have in this country, we have the greatest propaganda machine that has ever been that has ever existed.
 
 [03:17:43] Art Bell:  
 So you think then the FBI is lying about what's happening there? The local officials are lying.
@@ -3434,7 +3449,7 @@ Oh. And how might I get that?
 Uh, by, you might get that by calling 1-800-917-4278. That's 1-800-917-4278. East of the Rockies, you're on the air. Hello.
 
 [03:19:09] Caller 34:  
-Let me shut my radio off, Bart.
+Let me shut my radio off, Art.
 
 [03:19:10] Art Bell:  
 That's good.

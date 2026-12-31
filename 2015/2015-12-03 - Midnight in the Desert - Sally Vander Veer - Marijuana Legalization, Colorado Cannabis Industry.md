@@ -803,10 +803,16 @@ You know, you talked about that earlier, and it's really scary to see what's hap
 Wow!
 
 [00:48:29] Sally Vander Veer:  
-So I think that's very significant. When you're talking about 16,000 Americans dying yearly, and if you can see a 25% reduction in that in states where marijuana is legal,
+So I think that's very significant. When you're talking about 16,000 Americans dying yearly,
+
+[00:48:37] Art Bell:  
+Right.
+
+[00:48:37] Sally Vander Veer:  
+And if you can see a 25% reduction in that in states where marijuana is legal,
 
 [00:48:42] Art Bell:  
-Gigantic.
+Gigantic. Yep.
 
 [00:48:43] Sally Vander Veer:  
 It's something.
@@ -2181,8 +2187,11 @@ Right.
 [02:12:14] Caller 16:  
 Yeah, but you can go down to Sacramento or Chico or wherever you want, basically, and pay $50 and get a script for absolutely nothing. You don't have to have any kind of preexisting condition or anything like that. You can just get a script for nothing, so it might as well be legal here.
 
+[02:12:34] Art Bell:  
+Well.
+
 [02:12:35] Sally Vander Veer:  
-Well, well, they're working toward that. California has been the true Wild West for a long time, and I think that you'll see tighter regulations and more availability to those who need it, and hopefully, moving on toward recreational use as well, so you can kind of cut out that the doctor mill $50 piece of it that sort of goes against what we in the industry would like to portray ourselves.
+Well, they're working toward that. California has been the true Wild West for a long time, and I think that you'll see tighter regulations and more availability to those who need it, and hopefully, moving on toward recreational use as well, so you can kind of cut out that the doctor mill $50 piece of it that sort of goes against what we in the industry would like to portray ourselves.
 
 [02:13:03] Art Bell:  
 You know, it's funny. You would have thought California, being the recreational kind of place that, well, it's thought to be, if not in reality, they would have legalized it first there before, for example, Colorado.

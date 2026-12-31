@@ -1847,7 +1847,13 @@ If you were, you'd be psychotic. I mean, that's my definition of psychotic behav
 A lot of people actually, maybe in mental institutions, ought not be there.
 
 [01:43:33] Bruce Goldberg:  
-Well, I'm not saying they- Look, They're obviously not competent to deal with life. I mean, some of them are suicidal, and some of them are homicidal. So obviously, you've got to put restraints on them in some way. But what I'm saying is that the reason why they're mentally ill, what we call mentally ill, isn't because of some serotonin deficit or because of some other mentality. It's because of a dimensional mentality, a parallel universe, dark matter, fifth dimensional mentality, which psychiatry is not exactly attuned to these days.
+Well, I'm not saying they- Look, They're obviously not competent to deal with life. I mean, some of them are suicidal,
+
+[01:43:38] Art Bell:  
+Yep. Yep. Yep.
+
+[01:43:38] Bruce Goldberg:  
+and some of them are homicidal. So obviously, you've got to put restraints on them in some way. But what I'm saying is that the reason why they're mentally ill, what we call mentally ill, isn't because of some serotonin deficit or because of some other mentality. It's because of a dimensional mentality, a parallel universe, dark matter, fifth dimensional mentality, which psychiatry is not exactly attuned to these days.
 
 [01:43:59] Art Bell:  
 Gotcha. Very quickly, first-time caller line on the air with Dr. Goldberg. Hi.
@@ -2156,10 +2162,10 @@ Well, it's a lot of questions.
 Okay, so let me answer. First of all, the déjà vu is explained by progression, not a rift in space-time continuum. When I do simple age progressions and people can explain why they feel very familiar, it's not because they were there in the past. It's because they're actually seeing their own future and then living it and then you feel really weird, and that's what people call déjà vu. The second question, in reference to the concept here of the limonite iron ore that Art interviewed Michael, who was one of the co-authors of Forbidden Archeology, shows without documentation that these spheres do not occur as perfectly round spheres with three equator circles or lines on them, and they're 2.8 billion years old. And they weren't 2.8 billion years ago. The most exotic organisms on this planet were slime and lawyers. I mean, you know, there was no humans around to make those marks. You know, so that's the other thing. And the third thing in reference to the concept here about you mentioned about the biblical stuff and this and that. The reason why rivers don't run into each other is like if you took your body and you took a little razor blade and just put a couple of slit marks, small cuts. That's what a fabric rip in space-time is. We're not talking about a whole continent in rifting. It may be a few feet long or it may be a few hundred feet long-
 
 [01:58:30] Caller 8 (Josh):  
-Theoretically-
+But theoretically-
 
 [01:58:31] Bruce Goldberg:  
-25,000 miles in radius.
+It's not 25,000 miles in radius.
 
 [01:58:32] Caller 8 (Josh):  
 Theoretically, something could happen, you know, in a wild sense that, like, you know, a lake could be up higher and into the side of a mountain if some bizarre rip in space.

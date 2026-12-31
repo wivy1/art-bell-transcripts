@@ -125,7 +125,10 @@ But nevertheless, DNA, huh? In other words, recognizable.
 Recognizable DNA chains, but these chains didn't match anything in the database. Not human, not primate, nothing. So we went on, and as we went on, we had to raise some more money. And if you don't mind me mentioning their names, Bob and Zoh Hieronimus were very, very responsible for getting us some further funding.
 
 [00:12:35] Art Bell:  
-I don't mind at all. Nice people.
+No, I don't mind at all. So-
+
+[00:12:37] Roger Leir:  
+Nice people.
 
 [00:12:38] Art Bell:  
 So you raise more money.
@@ -674,7 +677,10 @@ What? Huh?
 Right.
 
 [00:50:36] Richard C. Hoagland:  
-How the heck can you take a picture with this camera at night? They have trouble taking pictures when the sun is fairly low above the horizon. How the heck do they take it at night? So I looked a little closer, and in the data block, there's a whole bunch of angles listed. You know, the sub spacecraft point, where the sun is. You know, the angle that the spacecraft is rolled to the ground, all that stuff,
+How the heck can you take a picture with this camera at night? They have trouble taking pictures when the sun is fairly low above the horizon. How the heck do they take it at night? So I looked a little closer, and in the data block, there's a whole bunch of angles listed. You know, the sub spacecraft point, where the sun is. You know, the angle that the spacecraft is rolled to the ground, all that stuff.
+
+[00:51:01] Art Bell:  
+Mm-hmm.
 
 [00:51:02] Richard C. Hoagland:  
 And there's one little line that says phase angle, which is the angle between the sun, the surface, and the camera, which read ninety point three oh four degrees.
@@ -998,10 +1004,10 @@ Right.
 And they had a open public presentation at Caltech, which some of our guys went to. And Phil Christensen, who was the principal investigator for this camera, the Odyssey camera,
 
 [01:01:05] Art Bell:  
-And
+Mm-hmm.
 
 [01:01:06] Richard C. Hoagland:  
-Mike Malin, who was the PI for the Mars Global Surveyor camera,
+And Mike Malin, who was the PI for the Mars Global Surveyor camera,
 
 [01:01:10] Art Bell:  
 Correct,
@@ -1358,7 +1364,16 @@ Yes,
 They're pretty jazzed, and a lot of people are resisting. You know what I found out over the years? Most people, regardless of their stripe, apart from you and me and thee, don't seem to really want to know. They really don't.
 
 [01:13:36] Art Bell:  
-Well, that'll be the subject for next hour. That's the next hour we get into stuff with Mike and the God ET conference.
+Well, that'll be the subject for next hour.
+
+[01:13:38] Richard C. Hoagland:  
+That's the next hour
+
+[01:13:39] Art Bell:  
+I've got a lot to say about that.
+
+[01:13:39] Richard C. Hoagland:  
+We get into stuff with Mike and the God ET conference. So that's-
 
 [01:13:43] Art Bell:  
 I did think, for example, when you showed me the cities buried just beneath the surface of Mars, that blew my mind, Richard.
@@ -1559,13 +1574,25 @@ Obviously.
 And this is a much more subtle. In other words, just watch Wesley Clark. Of all the candidates on that side, to me, he's the most intriguing.
 
 [01:21:20] Art Bell:  
-Well, if we've been to Mars, or someone has been to Mars, and I would think it would be us, then we would presumably, based on what I've seen tonight, seen in the past, we would have evidence that Mars was at one time inhabited. Yeah, we would have evidence. We would have.
+Well, if we've been to Mars, or someone has been to Mars, and I would think it would be us, then we would presumably, based on what I've seen tonight, seen in the past, we would have evidence that Mars was at one time inhabited. We would-
+
+[01:21:38] Richard C. Hoagland:  
+Yeah, but would it be in NASA's-
+
+[01:21:38] Art Bell:  
+We would have evidence. We would have-
 
 [01:21:40] Richard C. Hoagland:  
-Would it be in NASA's hands? Art.
+Would it be in NASA's hands, Art?
 
 [01:21:41] Art Bell:  
-We would have evidence of aliens. Well, I don't know, Richard. Is answer that question? It could be in some very locked up, compartmentalized,
+We would have evidence of aliens. Well, I don't know, Richard,
+
+[01:21:44] Richard C. Hoagland:  
+Or would it be-
+
+[01:21:44] Art Bell:  
+Is the answer to that question. It could be in some very locked up, compartmentalized,
 
 [01:21:50] Richard C. Hoagland:  
 Super secret,
@@ -1967,13 +1994,16 @@ Well, that's part of the problem.
 So we're talking about a political reality as opposed to a an academic or scholarly reality.
 
 [01:42:21] Art Bell:  
-Yes. Yes. Yes. And
+Yes.
+
+[01:42:21] Michael Heiser:  
+Yeah. Yeah.
+
+[01:42:22] Art Bell:  
+Yes, and-
 
 [01:42:22] Richard C. Hoagland:  
-Who is the guy here on the panel who has done more politics on this than anybody else over the last 20 years?
-
-[01:42:29] Richard C. Hoagland:  
-One of my most interesting and surprising results, data folks, real data, is when I was asked to do a piece on CBN, Christian Broadcasting Network, for Pat Robertson. This was back. Oh, I'm trying to remember. It was right after Monuments was published, which means it would have been in the summer fall of '87, spring of '88, somewhere around there.
+And who is the guy here on the panel who has done more politics on this than anybody else over the last 20 years? One of my most interesting and surprising results, data folks, real data, is when I was asked to do a piece on CBN, Christian Broadcasting Network, for Pat Robertson. This was back. Oh, I'm trying to remember. It was right after Monuments was published, which means it would have been in the summer fall of '87, spring of '88, somewhere around there.
 
 [01:42:53] Art Bell:  
 Yeah.
@@ -2499,8 +2529,11 @@ All right, Richard, you mentioned Buddhists.
 [02:12:32] Richard C. Hoagland:  
 I have got Brookings. I went to my vast library and found my Brookings document. I am sitting here, open to page 225.
 
+[02:12:40] Art Bell:  
+Uh-huh.
+
 [02:12:41] Richard C. Hoagland:  
-Huh. This is a fascinating paragraph, Art.
+This is a fascinating paragraph, Art.
 
 [02:12:43] Art Bell:  
 And it says.
@@ -2806,13 +2839,13 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 A walloping version of it, indeed. The reason, perhaps, we haven't gone to Mars, at least with the mission we can see, the reason we perhaps haven't done a lot of other things, don't know a lot of other things, is what we're talking about right now, the fact that frankly a lot of people don't want to know. Once again, Richard C. Hoagland and Michael Heiser. It looks like you guys get a chance to yet one last time promote because Susan here brings up a good point. Every time you promote this, you have left out the geographic location of the presentation you're going to make. God, man, and E.T. Where is it going to be?
 
 [02:32:11] Richard C. Hoagland:  
-The University of Wisconsin. Where could that be?
+Let's see, University of Wisconsin. Where could that be?
 
 [02:32:14] Art Bell:  
-Well.
+Well-
 
-[02:32:16] Michael Heiser:  
-There are many campuses, so I guess we should clarify that.
+[02:32:15] Michael Heiser:  
+Well, it's- there are many campuses, so I guess we should clarify that.
 
 [02:32:19] Art Bell:  
 Yes, please.
@@ -2821,7 +2854,19 @@ Yes, please.
 Okay, it's on the it's the University of Wisconsin-Parkside campus, which is in Kenosha, Wisconsin, which is just south of Milwaukee.
 
 [02:32:29] Art Bell:  
-Okay. And again, you know, if you can't make it there, then there's going to be a videotape available, and I I suspect because yeah, several seven tapes, seven tapes,
+Okay. And again, you know, if you can't make it there, then there's going to be a videotape available, and I suspect because-
+
+[02:32:35] Richard C. Hoagland:  
+Seven.
+
+[02:32:36] Art Bell:  
+Yeah, several.
+
+[02:32:37] Richard C. Hoagland:  
+Seven tapes.
+
+[02:32:38] Art Bell:  
+Seven tapes.
 
 [02:32:39] Richard C. Hoagland:  
 Hours and hours, and the number for that is 1-800-350-4639. 1-800-350-4639. If you call now, you'll get a nice tape recording. Leave your number. They'll call you back. They'll take down your information, and you will get a discount for pre-ordering up until two weeks from now, which is the 25th, the day of the conference.

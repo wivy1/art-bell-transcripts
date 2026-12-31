@@ -1164,10 +1164,10 @@ No, the popularity of Rush Limbaugh. And I would even have to say, Art, and I do
 Really?
 
 [01:40:19] Caller 16:  
-Yeah. Well,
+Yeah.
 
 [01:40:20] Art Bell:  
-It was it was either that, or George Bush.
+Well, it was either that, or George Bush.
 
 [01:40:24] Caller 16:  
 I know what you mean. Okay. What if? What if Howard Stern had been, voted governor in New York? Would we be better off?
@@ -1700,10 +1700,10 @@ And then as we go into our subconscious mind, this is on a lot higher level, and
 Now, there you can't be sure because it may be a lower state, not a higher state.
 
 [02:02:15] Caller 23:  
-Well, it's faster one way or the other because at least in our frame of time, because they've done studies with dreams where people have had experiences of a large amount of time. All right. Well, I
+Well, it's faster one way or the other because at least in our frame of time, because they've done studies with dreams where people have had experiences of a large amount of time in a very short time.
 
 [02:02:27] Art Bell:  
-I've got the idea.
+All right. Well, I've got the idea.
 
 [02:02:28] Caller 23:  
 Okay. Then beyond that, you have the spiritual consciousness, which is even way faster than that.
@@ -2995,10 +2995,16 @@ Cassidy, Sean Cassidy. Anyway, what the story was about was that a rock star was
 So the rock star represented Earth, yes. And if he didn't defend us well, we would be wiped.
 
 [02:53:40] Caller 40 (Chris):  
-That's correct. And great. Against them was the Lord of Time, Melchizedek.
+That's correct. And-
+
+[02:53:42] Art Bell:  
+Great.
+
+[02:53:44] Caller 40 (Chris):  
+Against them was the Lord of Time, Melchizedek. Okay, and-
 
 [02:53:49] Art Bell:  
-Okay, and listen, I have a break coming up, so the Lord of Time says I've got to stop here. Do you want to hold?
+Listen, I have a break coming up, so the Lord of Time says I've got to stop here. Do you want to hold?
 
 [02:53:55] Caller 40 (Chris):  
 Sure.
@@ -3055,13 +3061,13 @@ I think we'd be fried
 With the quickening.
 
 [02:56:50] Art Bell:  
-Yeah, that's right. I mean, look at the-I can't even repeat the headlines tonight. They're sickening. Teachers choked to death by 17-year-olds. Women chopped up by husbands. I'm getting tired of
+Yeah, that's right. I mean, look at the-I can't even repeat the headlines tonight. They're sickening. Teachers choked to death by 17-year-olds. Women chopped up by husbands. I'm getting tired of it.
 
 [02:57:04] Caller 40 (Chris):  
 Oh, by the way, I thought you should have named your cat Woman.
 
 [02:57:08] Art Bell:  
-No.
+No. If my-
 
 [02:57:09] Caller 40 (Chris):  
 So you could run around the house saying "Come here, Woman," without getting in trouble.

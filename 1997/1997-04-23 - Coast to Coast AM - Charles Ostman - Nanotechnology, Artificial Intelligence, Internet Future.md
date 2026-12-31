@@ -298,7 +298,13 @@ Hold on, hold on.
 We're talking about causing a person's belief system to be surrendered to whatever material you're streaming toward them, right? And where is how how do you find that threshold, or where is that threshold?
 
 [00:28:05] Charles Ostman:  
-What is the invocation of rapture as an engineerable process has certain emotional and cognitive cue points, and that's what's being measured now. And I want to give you Charlotte as an example. In her world called Osmose, you literally drift into a world where there is no up, down, left, and or right. You're almost like scuba diving. She happens to scuba dive, so she's a metaphor. But you put on a suit of sensors, in a sense, it measures Your chest volumetric displacement measures your heart rate, GSR, and other biokinetic data, and so forth. In other words, every essence of your bio-processing activities are sort of fed into this environment that corresponds to your state of mind and physiological state.
+What is the invocation of rapture as an engineerable process has certain emotional and cognitive cue points, and that's what's being measured now. And I want to give you Charlotte as an example. In her world called Osmose, you literally drift into a world where there is no up, down, left, and or right. You're almost like scuba diving. She happens to scuba dive, so she made a metaphor.
+
+[00:28:24] Art Bell:  
+Right.
+
+[00:28:25] Charles Ostman:  
+But you put on a suit of sensors, in a sense, it measures Your chest volumetric displacement measures your heart rate, GSR, and other biokinetic data, and so forth. In other words, every essence of your bio-processing activities are sort of fed into this environment that corresponds to your state of mind and physiological state.
 
 [00:28:47] Art Bell:  
 This is done, Charles. So it understands how it is affecting you, and therefore, if it is not affecting you in a certain way with respiration or heartbeat or whatever, it then will modify its approach to you?
@@ -1672,10 +1678,16 @@ Yes. Good evening. Thanks for taking my call.
 Yes, sir. Where are you?
 
 [01:49:30] Caller 9 (JC):  
-This is JC. I'm calling from inside the Beltway, just across the river from our nation's capital. Okay. And I've been a regular listener for about two months now. I guess I'm an Art Bell junkie, and I've heard you talk about some scary stuff. But this is one of the scariest things I've ever heard for a couple of reasons. Yeah, when it
+This is JC. I'm calling from inside the Beltway, just across the river from our nation's capital.
+
+[01:49:34] Art Bell:  
+Okay.
+
+[01:49:36] Caller 9 (JC):  
+And I've been a regular listener for about two months now. I guess I'm an Art Bell junkie, and I've heard you talk about some scary stuff. But this is one of the scariest things I've ever heard for a couple of reasons.
 
 [01:49:48] Art Bell:  
-Begins dawning on you what you're hearing.
+Yeah, when it begins dawning on you what you're hearing.
 
 [01:49:51] Caller 9 (JC):  
 Yeah, and Dr. Ostman, I I really don't find I'm not a scientist at all, but I don't find the physics and the science of this all that difficult to follow the way you've explained it tonight.
@@ -1750,7 +1762,7 @@ Well, some of which I honestly can't even say at this moment. But there are some
 Understand,
 
 [01:53:38] Charles Ostman:  
-Makes policy, and I think we're seeing some of that now. Some very bad decisions get made, and a whole bunch of nonsense occurs that you can't possibly unravel. On the other hand, if you leave it only to the citadel of technology, and they sort of like a demilitarized kind of the corporate power brokers kind of filter things through this little thin veneer called government, and the rest of us are subject to it, that could be a nightmare as well. That's it's a blind man or a cube. So how do you find this sort of middle ground somewhere? Pretty tricky question. I don't claim to have an exact answer, but I think some kind of a governing board where you have a good representation from both sides, where they can really agree to find policy that makes good technical sense but has a certain level of ethical quality to it. You know, what would that governing body look like? Who would actually create this thing? What kind of a new bureaucratic structure would arise? You know, these are all really tough. I don't have the answer, but I understand the question.
+Makes policy, and I think we're seeing some of that now. Some very bad decisions get made, and a whole bunch of nonsense occurs that you can't possibly unravel. On the other hand, if you leave it only to the citadel of technology, and they sort of like the model I described earlier, the corporate power brokers kind of filter things through this little thin veneer called government, and the rest of us are subject to it, that could be a nightmare as well. That's it's a blind man or a cube. So how do you find this sort of middle ground somewhere? Pretty tricky question. I don't claim to have an exact answer, but I think some kind of a governing board where you have a good representation from both sides, where they can really agree to find policy that makes good technical sense but has a certain level of ethical quality to it. You know, what would that governing body look like? Who would actually create this thing? What kind of a new bureaucratic structure would arise? You know, these are all really tough. I don't have the answer, but I understand the question.
 
 [01:54:32] Art Bell:  
 All right. Hi there, Wildcard Line. You're on the air with Charles Ostman.
@@ -1864,10 +1876,10 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Now here again, Art Bell.
 
 [02:00:02] Art Bell:  
-Good morning, Charles Ostman is my guest. The subject: nanotechnology, the world inside, the world that only a few are exploring right now. Not the one that blasts rockets into space using solid fuel, but a world where you would manipulate molecules, create an artificial event horizon, and defy gravity. A world where, on the internet, organisms will begin to live and function, sentient organisms. Organism? Maybe the wrong word. I don't know. I'm way over my head, but it's fun. A world in which farmers would be out of business because food would simply be ordered to be created from a sort of molecular soup. A very different world indeed. All right. Once again, here is Charles Ostman. Charles, I am going to I'm going to ask you a question that must be asked. Somebody sent Margaret sent it from Riverside, California, and it's almost a threat, but it's one that I understand. She says, "What your guess? I mean, you're talking about the manipulation of molecules, and you're talking about the creation of sentient life, you're talking about God stuff.
+Good morning, Charles Ostman is my guest. The subject: nanotechnology, the world inside, the world that only a few are exploring right now. Not the one that blasts rockets into space using solid fuel, but a world where you would manipulate molecules, create an artificial event horizon, and defy gravity. A world where, on the internet, organisms will begin to live and function, sentient organisms. Organism? Maybe the wrong word. I don't know. I'm way over my head, but it's fun. A world in which farmers would be out of business because food would simply be ordered to be created from a sort of molecular soup. A very different world indeed. All right. Once again, here is Charles Ostman. Charles, I am going to I'm going to ask you a question that must be asked. Somebody sent Margaret sent it from Riverside, California, and it's almost a threat, but it's one that I understand. She says, "What your guest-" I mean, you're talking about the manipulation of molecules, and you're talking about the creation of sentient life, you're talking about God stuff.
 
 [02:01:32] Charles Ostman:  
-I know. I
+I know. I knew the question was out there. I-
 
 [02:01:33] Art Bell:  
 All right. So so so here it is. Okay. So okay. So hold on. Here it comes. Let me get it out.
@@ -2080,7 +2092,13 @@ And so here here here is an answer that I'm going to offer, just me, Charles, th
 Okay.
 
 [02:09:24] Charles Ostman:  
-My thought was, why do we exist? We have to have a purpose. I mean, a bunch of matter came together, you know, this cloud of dust formed a star and some planets with, and these life forms appeared, and great. I mean, there's a reason for this process. I do believe there's a macro-intelligence. I think we are on a solar system level, like a cell within a much larger body, and maybe that's what God is. macro super entity. We are the sensory organs of that God creature. There is joy and sorrow extracted from the multitudinous experiences that we vicariously absorb and pass on to this sort of higher entity. And but the significance of this entire planet and all the hominids and other parts of the ecosystem-it's a blink of the eye, it's a grain of sand in the beach. If the entire planet stops tomorrow, okay, it'd be like a momentary loss. It's lost, but in a very determined way. In other words, I don't place that much importance, frankly, if we fail as an organism, it's like a petri dish where the formula wasn't quite right.
+My thought was, why do we exist? We have to have a purpose. I mean, a bunch of matter came together, you know, this cloud of dust formed a star and some planets with, and these life forms appeared, and great. I mean, there's a reason for this process. I do believe there's a macro-intelligence. I think we are on a solar system level, like a cell within a much larger body, and maybe that's what God is, this sort of-
+
+[02:09:44] Caller 11 (Pat):  
+Right.
+
+[02:09:45] Charles Ostman:  
+macro super entity. Fine. We are the sensory organs of that God creature. There is joy and sorrow extracted from the multitudinous experiences that we vicariously absorb and pass on to this sort of higher entity. And but the significance of this entire planet and all the hominids and other parts of the ecosystem-it's a blink of the eye, it's a grain of sand in the beach. If the entire planet stops tomorrow, okay, it'd be like a momentary loss. It's lost, but in a very determined way. In other words, I don't place that much importance, frankly, if we fail as an organism, it's like a petri dish where the formula wasn't quite right.
 
 [02:10:25] Caller 11 (Pat):  
 That's why this profound question has to be figured out before we do anything. We know that we're on the brink of being able to do anything we want conceptually. We need to be able to, and this is where Art's book comes in, and the UFO question and everything else. We need either guidance or some information to know what is the most important thing this universe has to go toward, and then figure out how we can be part of that in order to maintain our existence and not get ahead of ourselves.
@@ -2680,7 +2698,13 @@ No, I'll- Yeah, I'm- Well, I'm glad to comment. No, my book is the horn. I know 
 Well, I would just comment on that to say that it's a call to reality, no matter what you believe.
 
 [02:43:27] Charles Ostman:  
-My purpose for trying to communicate this stuff at all, because I'll tell you this flat out. Most of the people I work with and/or have become familiar with, they don't talk at all. They just, I mean, they see me as being kind of out there because I'm willing to try. I feel compelled to want to try because I feel it's an obligation to do so. I feel like I'm coming from other worlds, almost like Marco Polo or something, some other domain, and I bring little trinkets back and say, "Well, look at this little thing that I fetch up as a kind of a symbolic reference to this other realm out there that you might want to know about." I don't necessarily have to do this, but I feel if I've been allowed the privilege to have been experienced all these different parallel development streams, and there's a handful of folks that sort of have this kind of broad-based, multi-threaded technical background, but at the same time, feel the desire and perhaps have the I don't know the sense of articulating to bring it out into the outside world. If I've been allowed that gift or whatever you want to call it, then I feel like it's my obligation to try to use it.
+My purpose for trying to communicate this stuff at all, because I'll tell you this flat out. Most of the people I work with and/or have become familiar with, they don't talk at all. They just, I mean, they see me as being kind of out there because I'm willing to try. I feel compelled to want to try because I feel it's an obligation to do so. I feel like I'm coming from other worlds, almost like Marco Polo or something, some other domain, and I bring little trinkets back and say, "Well, look at this little thing that I fetch up as a kind of a symbolic reference to this other realm out there that you might want to know about." I don't necessarily have to do this, but I feel if I've been allowed the privilege to have been experienced all these different parallel development streams, and there's a handful of folks that sort of have this kind of broad-based, multi-threaded technical background, but at the same time, feel the desire and perhaps have the I don't know the sense of articulating to bring it out into the outside world.
+
+[02:44:24] Art Bell:  
+Right.
+
+[02:44:25] Charles Ostman:  
+If I've been allowed that gift or whatever you want to call it, then I feel like it's my obligation to try to use it in some context.
 
 [02:44:30] Art Bell:  
 Well, I'm glad you're here. If that's what it comes down to, east of the Rockies, you're on the air with Charles Ostman. Hi.

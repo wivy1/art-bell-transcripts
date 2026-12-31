@@ -346,10 +346,16 @@ Pardon me?
 Haven't you been listening?
 
 [00:24:27] Caller 6 (Kevin):  
-Well, he usually tells us to turn off the radio just because they turn it off during.
+Well, you usually tell us to turn off the radio.
 
-[00:24:30] Art Bell:  
-All right. Well, if you have any thoughts on mass consciousness, which is what he'll be talking about when he does get here, you're welcome to express them. What do you think?
+[00:24:29] Art Bell:  
+Just- well!
+
+[00:24:29] Caller 6 (Kevin):  
+I guess I turned it off too early.
+
+[00:24:33] Art Bell:  
+Yeah. All right. Well, if you have any thoughts on mass consciousness, which is what he'll be talking about when he does get here, you're welcome to express them. What do you think?
 
 [00:24:44] Caller 6 (Kevin):  
 Well, I guess my interest lies in programming and symbolism. As we grew up, we're
@@ -520,7 +526,13 @@ Sure, would like to hear it though.
 I know, I know.
 
 [00:33:02] Caller 10:  
-Yeah, I hear the weird thing. I talked to a technician from a vet lab yesterday. I had to put my singing Schnauzer Max asleep about a couple weeks ago, and someone ended up with his collar, and the phone number was there, and I ended up hooking up with his technician, and she said that they had their first case of a cat getting heartworm. Heartworm. More interesting than that was, she said that there was a human case of heartworm.
+Yeah, I hear the weird thing. I talked to a technician from a vet lab yesterday. I had to put my singing Schnauzer Max asleep about a couple weeks ago, and someone ended up with his collar, and the phone number was there, and I ended up hooking up with his technician, and she said that they had their first case of a cat getting heartworm.
+
+[00:33:25] Art Bell:  
+Heartworm.
+
+[00:33:25] Caller 10:  
+More interesting than that was, she said that there was a human case of heartworm.
 
 [00:33:29] Art Bell:  
 Heartworm in a human?
@@ -535,13 +547,19 @@ Yeah.
 I thought.
 
 [00:33:37] Art Bell:  
-Yeah, species jumpers.
+Yeah, species jumpers. Right.
 
 [00:33:39] Caller 10:  
-Yeah, apparently that fits the if it's true, but I don't understand why the hell she would make it up. Anyway, I thought maybe for an open line thing might be interesting. George laughed at me, but I was saying I've been seeing insects that are mutated. You know, I mean I've been catching them and so forth. And another guy that was a teacher found some up here in Northern California too, and he saw the same thing I saw: four-legged earwigs and eight-legged insects with head, thorax, and abdomen. Insects with eight legs. Anyway, I'd like to say hi to my old Dutch sailing friend, Big Al, too, and welcome you off the air.
+Yeah, apparently that fits the if it's true, but I don't understand why the hell she would make it up. Anyway, I thought maybe for an open line thing might be interesting. George laughed at me, but I was saying I've been seeing insects that are mutated. You know, I mean I've been catching them and so forth. And another guy that was a teacher found some up here in Northern California too, and he saw the same thing I saw: four-legged earwigs and eight-legged insects with head, thorax, and abdomen. Insects with eight legs. Anyway, I'd like to say hi to my old Dutch sailing friend, Big Al, too, and-
 
 [00:34:15] Art Bell:  
-All right. Old Dutch Big Al, there. Thank you very much. Mutated insects, huh? Well, that would be a very bad sign. Very bad. Mutated insects, worms. Who wants to hear about a worm? You imagine having a worm in your heart? Sitting down in front of your doctor? I'm sorry, son. We just did an MRI, and there's a worm in there. First-time caller line. You're on the air. Hello.
+All right.
+
+[00:34:15] Caller 10:  
+I'll listen to you off the air. Thanks.
+
+[00:34:16] Art Bell:  
+Old Dutch Big Al, there. Thank you very much. Mutated insects, huh? Well, that would be a very bad sign. Very bad. Mutated insects, worms. Who wants to hear about a worm? You imagine having a worm in your heart? Sitting down in front of your doctor? I'm sorry, son. We just did an MRI, and there's a worm in there. First-time caller line. You're on the air. Hello.
 
 [00:34:43] Caller 11:  
 Yes. Hello.
@@ -999,10 +1017,10 @@ You know, that's remarkably like the experiments with the I think it was heads o
 Right.
 
 [00:59:16] Art Bell:  
-That all the monitors went berserk. Now, come on.
+That all the monitors went berserk. Now, come on. Plants?
 
 [00:59:21] Garland Landrith:  
-Plants. Beautiful. I love that study.
+Beautiful. I love that study.
 
 [00:59:23] Art Bell:  
 But it's true.
@@ -1237,7 +1255,13 @@ Well, I've had a lot of experiences when in that let's call it twilight zone bet
 And exactly, now we're talking. This is what I'm talking about, where the boundaries start to disappear, and we start to have what we call pure consciousness.
 
 [01:17:06] Art Bell:  
-I've solved problems that were insoluble. Exactly in that little flash.
+I've solved problems that were insoluble.
+
+[01:17:09] Garland Landrith:  
+Exactly.
+
+[01:17:10] Art Bell:  
+In that little flash.
 
 [01:17:11] Garland Landrith:  
 The aha experience.
@@ -1345,16 +1369,28 @@ How many?
 None. But their bodies told if they could listen to their body, their bodies could tell them exactly what's going on.
 
 [01:22:55] Art Bell:  
-Their bodies were telling them. In other words, remember the old phrase. What were they doing?
+Their bodies were telling them. In other words-
 
-[01:22:59] Garland Landrith:  
-Into my gut.
+[01:22:57] Garland Landrith:  
+Exac- remember the old phrase?
+
+[01:22:58] Art Bell:  
+What were they doing?
+
+[01:22:58] Garland Landrith:  
+Listen to my gut.
 
 [01:22:59] Art Bell:  
-They were measuring like the amount of sweat and the breathing and all the rest of it.
+They were measuring like the amount of sweat and the breathing and all the rest of it, like a lie detector.
 
-[01:23:04] Garland Landrith:  
-Like an MRI experiment too, kind of like a laboratory. They even verified as far out as this stuff goes. But there's another whole group of them.
+[01:23:03] Garland Landrith:  
+Exactly. What they even did, they did an MRI experiment too.
+
+[01:23:06] Art Bell:  
+Kind of like a-
+
+[01:23:06] Garland Landrith:  
+In the laboratory. They even verif- as far out as this stuff goes. But there's another whole group of them.
 
 [01:23:11] Art Bell:  
 What did the MRIs find?
@@ -2250,13 +2286,19 @@ He is sponsoring the David Lynch, the famous movie director. He has organized a 
 There's a lot of people who, if they understood this, for example, in the way you just now explained it, to some ears, it might sound like mind control.
 
 [02:17:18] Garland Landrith:  
-Yeah, I understand completely what you're saying.
+Yeah, I understand-
+
+[02:17:19] Art Bell:  
+Right.
+
+[02:17:19] Garland Landrith:  
+Completely what you're saying.
 
 [02:17:21] Art Bell:  
 Do you?
 
 [02:17:21] Garland Landrith:  
-The here's I'll let me put this another way. I'm going to explain this. I've been thinking about this in the last break, and I want to put it another way. What you're talking about, I agree with your position. We're not really butting heads on this issue. What we're trying to do is understand the different elements that go into this thing. I there if you know we've kind of touched on all these issues now in the last couple hours. If pure consciousness, which is that fundamental mystical experience that all different religions have seem to have to some degree, because I can point out Saint Augustine quotes and he talks about it and all these kind of different people in the Christian religion too. If this is the fundamental substratum and if it is equivalent to the vacuum state or the quantum field level in physics, then if we can somehow stimulate it, then we can stimulate all the laws of nature. Now we have done we have shown in numerous experiments that through consciousness alone we can stimulate things. We can change the behavior of machines.
+The- here's- let me put this another way. I'm going to explain this. I've been thinking about this in the last break, and I want to put it another way. What you're talking about, I agree with your position. We're not really butting heads on this issue. What we're trying to do is understand the different elements that go into this thing. I there if you know we've kind of touched on all these issues now in the last couple hours. If pure consciousness, which is that fundamental mystical experience that all different religions have seem to have to some degree, because I can point out Saint Augustine quotes and he talks about it and all these kind of different people in the Christian religion too. If this is the fundamental substratum and if it is equivalent to the vacuum state or the quantum field level in physics, then if we can somehow stimulate it, then we can stimulate all the laws of nature. Now we have done we have shown in numerous experiments that through consciousness alone we can stimulate things. We can change the behavior of machines.
 
 [02:18:30] Art Bell:  
 Yes.
@@ -2405,11 +2447,14 @@ Well, it may well be that that part of the law, the mind that lit up like a bulb
 [02:28:40] Garland Landrith:  
 That's true. That's a good point.
 
-[02:28:42] Art Bell:  
-Yes, ma'am. Hello,
+[02:28:40] Caller 17 (Vinnie):  
+Hello.
 
-[02:28:43] Caller 17 (Vinnie):  
-This is Vinnie from Avon Lake, Ohio.
+[02:28:42] Art Bell:  
+Yes, hello.
+
+[02:28:42] Caller 17 (Vinnie):  
+Hello, this is Vinnie from Avon Lake, Ohio.
 
 [02:28:45] Art Bell:  
 Yes.
@@ -2547,13 +2592,19 @@ Yeah. Hello. My name is Ed. I'm calling from Roanoke, Virginia. We listen to you
 Yes, sir.
 
 [02:36:46] Caller 19 (Ed):  
-One of the things I wanted to ask, he was talking about listening to this thing. How do you listen to it,
+One of the things I wanted to ask, he was talking about listening to this thing. How do you listen to it, or how-
 
 [02:36:55] Art Bell:  
-Or how do you listen to your the message that's in there in your own mind, right?
+How do you listen to your- the message that's in there in your own mind, right?
 
 [02:36:59] Caller 19 (Ed):  
-Yes. And for years, I've studied martial arts, either karate or kung fu or something like that.
+Yes.
+
+[02:37:00] Art Bell:  
+Mm-hmm.
+
+[02:37:00] Caller 19 (Ed):  
+And for years, I've studied martial arts, either karate or kung fu or something like that.
 
 [02:37:05] Art Bell:  
 Yes.

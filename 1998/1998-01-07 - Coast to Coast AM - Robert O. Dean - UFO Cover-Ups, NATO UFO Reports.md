@@ -811,10 +811,10 @@ I've always thought of myself as a relatively low key kind of person. I was neve
 Sure.
 
 [00:34:55] Robert O. Dean:  
-It became very clear to me that this is earth-shaking, literally, and it's an interpretation that when the truth finally comes out, nothing is going to ever quite be the same. So I've put this program together. We've got this little organization called Stargate, and we're trying to get information and education out there for the people, and we've got a few products. And we ask people to call us and communicate with us and keep in touch with us. And we've got tapes that we're prepared to send. And we've got
+It became very clear to me that this is earth-shaking, literally, and it's an interpretation that when the truth finally comes out, nothing is going to ever quite be the same. So I've put this program together. We've got this little organization called Stargate, and we're trying to get information and education out there for the people, and we've got a few products. And we ask people to call us and communicate with us and keep in touch with us. And we've got tapes that we're prepared to send. And we've got educational material.
 
 [00:35:27] Art Bell:  
-What are the tapes about, Raymond? What are you educating people about? What are you saying to them?
+What are the tapes about? I mean, what are you educating people about? What are you saying to them?
 
 [00:35:33] Robert O. Dean:  
 For the idea that we're not alone, that we've never been alone, and that we are apparently members of an infinite community of intelligent life in the universe. And within a few short years, and I'm afraid time is running out on us, we're going to be confronted with that reality to such a point that it's going to turn the old world upside down. Well, we're not have got to get ready for it.
@@ -883,7 +883,7 @@ Yeah, we're the only guys, but she's a gal all the way.
 She's a gal. She was Miss Idaho, you know.
 
 [00:38:48] Robert O. Dean:  
-Listen, I know her well. She's a beautiful woman. But Dreamland Interactive can provide something, and I'm trying to look at their phone number: 818-431-162.
+Listen, I know her well. She's a beautiful woman. But Dreamland Interactive can provide something, and I'm trying to look at their phone number: 818-843-1162.
 
 [00:39:04] Art Bell:  
 Okay,
@@ -1807,10 +1807,16 @@ Well, when you've got a problem, Art, that's so serious where the chair of the S
 Yes.
 
 [01:36:24] Robert O. Dean:  
-Well, they blew smoke, and this guy comes back. He has got one of the highest access security clearances in the country, and he works for the he works and he's presently working for the chairman of the Senate Appropriations Committee. It's mine.
+Well, they blew smoke, and this guy comes back. He has got one of the highest access security clearances in the country, and he works for the he works and he's presently working for the chairman of the Senate Appropriations Committee.
 
 [01:36:41] Art Bell:  
-We know that we don't know
+Yeah, that's right.
+
+[01:36:41] Robert O. Dean:  
+It's mine.
+
+[01:36:42] Art Bell:  
+We know that. We don't know where it's going.
 
 [01:36:42] Robert O. Dean:  
 Every American taxpayer out there, but who is making the decisions to spend this? When the senator who is chair of that committee wants to know what the hell's going on, sends his man out there, and they gave him the ring around the rosy treatment, and he came back learning nothing.
@@ -2017,10 +2023,19 @@ Well, my own personal opinion is the crop circles are a definite form of communi
 Yep.
 
 [01:47:52] Robert O. Dean:  
-That's been going on for a long time.
+That's been going on for a long time. But the real ones are kind of complicated and very intricate, and there's some aspects to them that no guys with a bunch of boards and string can really pull off. And so, I've concluded many times, many years ago, that the-
 
-[01:47:54] Robert O. Dean:  
-But the real ones are kind of complicated and very intricate, and there's some aspects to them that no guys with a bunch of boards and string can really pull off. And so, I've concluded many times, many years ago, that there is some there communication. They are a form of communication, and I think we need to pay attention. I think an advanced intelligence is trying to get our attention, get us to wake up and start asking some proper questions here.
+[01:48:09] Art Bell:  
+That there is some- they're communication.
+
+[01:48:11] Robert O. Dean:  
+They are a form of communication, and I think we need to pay attention.
+
+[01:48:15] Art Bell:  
+Okay.
+
+[01:48:15] Robert O. Dean:  
+I think an advanced intelligence is trying to get our attention, get us to wake up and start asking some proper questions here.
 
 [01:48:23] Art Bell:  
 All right, Robert, hold it right there, and we'll do a final hour in a moment.
@@ -2432,10 +2447,10 @@ Okay. There was a ball of light when I was found. Found myself all of a sudden s
 Right.
 
 [02:08:26] Caller 10 (Ron):  
-Along with all kinds of different sizes and shapes of UFOs, and there wasn't words being said, but there was just overpowering sense of love and joy, and that these were that that then is
+Along with all kinds of different sizes and shapes of UFOs, and there wasn't words being said, but there was just overpowering sense of love and joy, and that these were-
 
-[02:08:43] Art Bell:  
-I've got to cut you off again. That's contact. That is what the last caller was talking about. And lo and behold, we get another caller who fills in the blanks. Yeah, there's been a lot of contact of that kind. How many stories have we heard? Thousands and thousands. By the way, if you want a copy of this program, it's a four-hour job to do at 1-800-917-4278. That's 1-800-917-4278.
+[02:08:41] Art Bell:  
+Okay, well then, that then is- I've got to cut you off again. That's contact. That is what the last caller was talking about. And lo and behold, we get another caller who fills in the blanks. Yeah, there's been a lot of contact of that kind. How many stories have we heard? Thousands and thousands. By the way, if you want a copy of this program, it's a four-hour job to do at 1-800-917-4278. That's 1-800-917-4278.
 
 But I'm going to keep reading these until I get some action on it. Hi, Art. I am a security officer at a large retirement community in Charlotte, North Carolina. In the past few weeks, every time we've transported one of our residents via 911 for medical reasons, the ambulance has been rerouted because our hospitals are full of flu patients. This is quite a situation that concerns many. Jeff in Charlotte. I'm telling you, I'm being inundated. It's a pandemic of faxes now. Maybe this is something that we ought not worry about, but I'm telling you, the size of the response I'm getting to this tells me that there is a story here that is not being fully told. I really can't say any more about that. I don't know about names and secret documents or any of the rest of it. But sure as hell, there's something going on here, folks, and I don't think we're being told the all of it. Not to mention what Robert O. Dean is telling us.
 
@@ -2748,16 +2763,28 @@ I have no idea whose it was. Well, I'm just telling you, I saw some of that art.
 But these big ones that we see over Belgium and the Hudson Valley and all, I think those are some of our friends from out there.
 
 [02:23:36] Art Bell:  
-Well, I hope there are friends. Yeah. East of the Rockies, you're on the air with Bob.
+Well, I hope they're our friends.
+
+[02:23:37] Robert O. Dean:  
+Yeah.
+
+[02:23:38] Art Bell:  
+East of the Rockies, you're on the air with Bob.
 
 [02:23:40] Caller 16 (Vince):  
 Yeah, Bob. This is Vince in Chicago.
 
-[02:23:43] Art Bell:  
+[02:23:43] Robert O. Dean:  
 Hi, Vince.
 
 [02:23:44] Caller 16 (Vince):  
-I was wondering if you have any information that might link the Phoenix UFO lights incident this past March with the Cheyenne Mountain episode we had.
+I was wondering if you have any information that might link the Phoenix UFO lights incident this past March
+
+[02:23:53] Art Bell:  
+Ah.
+
+[02:23:54] Caller 16 (Vince):  
+With the Cheyenne Mountain episode we had.
 
 [02:23:58] Art Bell:  
 Story of the guys who took off from Cheyenne Mountain with their families and went to South America.

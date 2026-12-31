@@ -605,7 +605,13 @@ Anyway, this progressed. Now, my colleague was interviewing her in the kitchen, 
 Now, your colleague saw this.
 
 [00:58:33] Barry Taff:  
-Yes, I was in another room at the time, taking some control photographs, and he saw this and he yelled. Of course, you know, I ran back in the kitchen, and we checked the make sure there were no wires or springs or people hidden in the lower cabinets, and of course there weren't. And it was rather astonishing, and it progressed on from that point to where we began witnessing little things moving around the house, small objects moving, but it took on a bigger dimension where we began to see pops of light, little what we called corpuscular masses of light that looked like little tiny comets flitting about the house. Really, since fireflies do not occur out here, we were thought, what is this? So we began to subtly attempt to control the environment, sealing off the house from external light sources.
+Yes, I was in another room at the time, taking some control photographs, and he saw this and he yelled. Of course, you know, I ran back in the kitchen.
+
+[00:58:40] Art Bell:  
+Oh yeah.
+
+[00:58:41] Barry Taff:  
+And we checked the make sure there were no wires or springs or people hidden in the lower cabinets, and of course there weren't. And it was rather astonishing, and it progressed on from that point to where we began witnessing little things moving around the house, small objects moving, but it took on a bigger dimension where we began to see pops of light, little what we called corpuscular masses of light that looked like little tiny comets flitting about the house. Really, since fireflies do not occur out here, we were thought, what is this? So we began to subtly attempt to control the environment, sealing off the house from external light sources.
 
 [00:59:18] Art Bell:  
 Right.
@@ -1043,7 +1049,13 @@ Really?
 And the question is why? I mean, you know, what's going on here? Why does one? And you know, this has been discussed by many other people. I mean, Jacques Vallée and Passport to Magonia and Invisible College. He wrote about this, and in his book subsequent to that, he's referenced it. There seems to be some something regarding our consciousness and the paranormal. Is this whatever these vehicles are, these technologies coming here, may use forces we call paranormal the way we use electromagnetism?
 
 [01:41:07] Art Bell:  
-Well, we have so many reports of their appearing, disappearing, of morphing into different shapes, of doing things that. And I had a very, very interesting conversation earlier in the day with somebody that I've had dealings with for some time, Robert Bigelow. He does. He's a gazillionaire, and he does. He puts grant money into science, looking in past years at two areas, and that was life after death, whether there really is such a thing, and UFOs or these objects that traverse our atmosphere that we know are here. Now, in my discussion with him earlier today, he's trying to decide where to put this grant money, basically, and come up with a way to decide where it would be best used. We both began to talk about our collective feeling that poltergeists, ghosts, remote viewers, UFOs, everything that we've just been talking about is, in the end, when we, when and if we ever understand them, there is going to be a common thread through all of them, and it may have to do with dimensional travel. It's hard to say at this point, but what do you think of that idea that everything we just talked about is really connected?
+Well, we have so many reports of their appearing, disappearing, of morphing into different shapes, of doing things that. And I had a very, very interesting conversation earlier in the day with somebody that I've had dealings with for some time, Robert Bigelow.
+
+[01:41:27] Barry Taff:  
+Mm-hmm.
+
+[01:41:27] Art Bell:  
+He does. He's a gazillionaire, and he does. He puts grant money into science, looking in past years at two areas, and that was life after death, whether there really is such a thing, and UFOs or these objects that traverse our atmosphere that we know are here. Now, in my discussion with him earlier today, he's trying to decide where to put this grant money, basically, and come up with a way to decide where it would be best used. We both began to talk about our collective feeling that poltergeists, ghosts, remote viewers, UFOs, everything that we've just been talking about is, in the end, when we, when and if we ever understand them, there is going to be a common thread through all of them, and it may have to do with dimensional travel. It's hard to say at this point, but what do you think of that idea that everything we just talked about is really connected?
 
 [01:42:40] Barry Taff:  
 Oh, I'm convinced beyond reasonable doubt that this phenomenon, this relationships between the paranormal, psi, and UFOs, is definitely there. I mean, it's demonstrable, and it's very clear to anyone that's investigated this for a long enough period of time. The question is, it defined, it may tell us something about our reality, about our the universe we live in. That may we may not want to hear, and we may not do be too comfortable with once we know it.
@@ -1244,7 +1256,7 @@ Unless I mean.
 I'm being honest here, and people, what do you mean you wouldn't? I think that it's so serious that I wouldn't even need a visit from a couple guys in suits. I would intellectualize it in my own mind, and I would come to grips with the fact that this information couldn't be released.
 
 [01:57:49] Barry Taff:  
-Well, there are those academics and scientists and philosophers and you know truth seekers who would obviously benefit, and probably their lives would be a lot better off from knowing the truth. But public in general, I think, would in no way directly or indirectly benefit from this information because it wouldn't make people's lives be better; it would make it worse. So, to what end would you release this information and basically destroy the infrastructure, the socioeconomic infrastructure of our society? I mean, why?
+Well, there are those academicians and scientists and philosophers and you know truth seekers who would obviously benefit, and probably their lives would be a lot better off from knowing the truth. But public in general, I think, would in no way directly or indirectly benefit from this information because it wouldn't make people's lives be better; it would make it worse. So, to what end would you release this information and basically destroy the infrastructure, the socioeconomic infrastructure of our society? I mean, why?
 
 [01:58:21] Art Bell:  
 So, would you then conclude to keep this secret forevermore, or would you begin a slow program of indoctrination?
@@ -1988,7 +2000,7 @@ What I wanted to know is, is it possible that our minds, being as little underst
 Okay, that's really a good question, Doctor. Here we are talking about all of this phenomena being connected in some other realm or dimension, and here's a lady saying, "Look, could it be that none of that is true, and all of this is generated in our own brains?" Something I guess you have to think about.
 
 [02:52:15] Barry Taff:  
-Well, I mean, from my own perspective, I'd say, for example, 98% of my caseload in terms of hauntings and whatever are psychokinetic, or poltergeist. That doesn't diminish their significance. It just tells us that the origin is suggestive of a living human agent. But we still have that other small percentage which strongly, strongly suggests we're dealing with discarnate intelligence of some sort. Whether it's recorded in space time that you know reconstruct itself, or it's some kind of consciousness that's trying to display itself. Who knows?
+Well, I mean, from my own perspective, I'd say, for example, 98% of my case file in terms of hauntings and whatever are psychokinetic, are poltergeist cases. That doesn't diminish their significance. It just tells us that the origin is suggestive of a living human agent. But we still have that other small percentage which strongly, strongly suggests we're dealing with discarnate intelligence of some sort. Whether it's recorded in space time that you know reconstruct itself, or it's some type of consciousness that's trying to display itself. Who knows?
 
 [02:52:48] Art Bell:  
 Yeah.

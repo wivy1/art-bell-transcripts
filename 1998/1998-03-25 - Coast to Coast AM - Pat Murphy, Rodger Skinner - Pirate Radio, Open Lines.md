@@ -413,9 +413,15 @@ Hawaii, yes, sir.
 I'm a micro broadcaster. A pirate, also a broadcast engineer.
 
 [00:21:33] Art Bell:  
-Are are you? Are you well? You say micro. You mean you're a pirate? Well, let's be clear here.
+Are you, are you- Well, you say micro. You mean you're a pirate?
 
 [00:21:37] Caller 2 (Gene):  
+Well, I-
+
+[00:21:38] Art Bell:  
+Let's be clear here.
+
+[00:21:40] Caller 2 (Gene):  
 Well, I am a pirate. I like to call it public radio service, not pirate radio service.
 
 [00:21:45] Art Bell:  
@@ -594,10 +600,16 @@ I'm not really sure on that.
 Well, check it out. Most radios go down there. I mean, that's. I'm not saying do it, mind you. I'm just saying that is.
 
 [00:28:58] Caller 3:  
-And we run a low watt station down here. It's only five watts, but we put out pretty good. I would the F and band.
+And we run a low watt station down here. It's only five watts, but we put out pretty good.
+
+[00:29:04] Art Bell:  
+I wou-
+
+[00:29:04] Caller 3:  
+On the FM band.
 
 [00:29:05] Art Bell:  
-I would think now. I'm. How many watts?
+I would think. Now, I'm- How many watts?
 
 [00:29:08] Caller 3:  
 Five.
@@ -1643,13 +1655,13 @@ That's a good question. Me and my friend were actually going to sign up for it a
 Okay, there's only one part of what you said that doesn't make sense to me. I can understand that they would not, that they might, on moral grounds, not want to capture and certainly not to kill a Bigfoot, but not to take photographs. Oh, come on.
 
 [01:10:53] Caller 14 (Eric):  
-Well,
+Well, and I'm sure-
 
 [01:10:53] Art Bell:  
-I mean, after instead of telling tall stories, you can come back and say here, look at this.
+I mean, after- instead of telling tall stories, you can come back and say, "Here, look at this."
 
-[01:10:57] Caller 14 (Eric):  
-Yeah, I'm sure that that, but from what I've been hearing about the people who actually have had experiences, by the way, I'm set up to actually go out with one of my friends who actually kind of introduced it to me and told me the stories. He's actually going to take me out there and show me where these supposedly are.
+[01:10:58] Caller 14 (Eric):  
+I'm sure I- Yeah, I'm sure that that, but from what I've been hearing about the people who actually have had experiences, by the way, I'm set up to actually go out with one of my friends who actually kind of introduced it to me and told me the stories. He's actually going to take me out there and show me where these supposedly are.
 
 [01:11:15] Art Bell:  
 Well, for God's sake, take a camera.
@@ -1875,10 +1887,16 @@ Nobody in broadcasting does, Pat.
 Right. The Association of Clandestine Radio Enthusiasts is a group of people who many of us have military backgrounds in communications, but we enjoy listening to pirates and people who seize the airwaves. It's not that we promote pirate radio, although the FCC is at times said we promote it. But then again, in my job as political analyst, I talk about politicians, which doesn't mean I necessarily promote crooked politicians either.
 
 [01:21:34] Art Bell:  
-Is that how you answer the FCC when they?
+Is that how you answer the FCC when they say that?
 
-[01:21:35] Pat Murphy:  
-Oh, absolutely, really. I mean, the fact that the phenomena is there and that we have a newsletter that I'd have to tell you, we probably have at least 200 loggings a month of anywhere from shortwave to FM to TV pirates who simply seize the airways. Many of them political in nature, who simply want to have a voice about what's going on.
+[01:21:37] Pat Murphy:  
+Oh, absolutely.
+
+[01:21:39] Art Bell:  
+Really?
+
+[01:21:39] Pat Murphy:  
+I mean, the fact that the phenomena is there and that we have a newsletter that I'd have to tell you, we probably have at least 200 loggings a month of anywhere from shortwave to FM to TV pirates who simply seize the airways. Many of them political in nature, who simply want to have a voice about what's going on.
 
 [01:22:01] Art Bell:  
 I'm doing a chancy thing here because next week is going to be, well, not next week, the following week is going to be the National Association of Broadcasters meeting in Las Vegas, which is just over the hill from me.
@@ -2039,16 +2057,10 @@ Mm-hmm.
 That's not the function of the government to tell us what we can listen to, other than maybe just to control the property rights.
 
 [01:31:06] Art Bell:  
-I don't think he paid the fines.
-
-[01:31:08] Art Bell:  
-Actually, they fined the station.
-
-[01:31:10] Art Bell:  
-Yeah,
+I don't think he paid the fines. Actually, they fined the station. You fine the licensee.
 
 [01:31:10] Pat Murphy:  
-You finally paid the fine.
+Yeah, Infinity paid the fine.
 
 [01:31:12] Art Bell:  
 And have they paid it?
@@ -2298,10 +2310,10 @@ Now, wait a minute, wait a minute. Now you're really stepping on toes because wh
 [01:42:05] Pat Murphy:  
 Oh, absolutely.
 
-I think to tell these people, yes, you can broadcast, but you can't generate the revenue for overhead is nonsense. It truly is nonsense. And to tell them, well, you can do it as a nonprofit. We know all the all the PBS and I call them the pleading broadcasting system stations are all tied into tax dollars, and not to mention the fact that they have to beg every five minutes for money to keep big brother. He's going on.
+I think to tell these people, yes, you can broadcast, but you can't generate the revenue for overhead is nonsense. It truly is nonsense. And to tell them, well, you can do it as a nonprofit. We know all the all the PBS and I call them the pleading broadcasting system stations are all tied into tax dollars, and not to mention the fact that they have to beg every five minutes for money to keep Big Bird on or he's going off the air.
 
-[01:42:32] Art Bell:  
-Yeah, I know.
+[01:42:31] Art Bell:  
+I know, I know.
 
 [01:42:32] Pat Murphy:  
 And I don't think these guys with the low power want to do that. I do think you have to give them the ability to raise revenue, but I don't think they're going to step on the toes of the bigger stations because the mom and pops can't afford to buy those big rates as it is. I just, to me, it seems like it's a win-win situation. I do think, however, that at some point, if they can't make money, that you're going to see them start to either disappear or they'll go back to the pirate ways.
@@ -2422,7 +2434,13 @@ So see, there already the.
 But that was authorized.
 
 [01:50:54] Pat Murphy:  
-But the point is, is that it would be. I just don't see commercial broadcasters going for fifty to three kilowatts. That truly would be a threat.
+But the point is, is that it would be-
+
+[01:50:59] Art Bell:  
+Yeah.
+
+[01:51:00] Pat Murphy:  
+I just don't see commercial broadcasters going for fifty to three kilowatts. That truly would be a threat.
 
 [01:51:04] Art Bell:  
 Next issue. Suppose. Well, look. First of all, I think you've gone too far. If you get something 100 watts at 100 feet, that's going to cover the average city, isn't it?
@@ -2521,10 +2539,7 @@ All right. Well, look, a lot of what went on with that movie and that pirate bro
 Sure.
 
 [01:53:36] Art Bell:  
-Now, what about that kind of stuff? In other words, you've got some guy who puts on something that is totally filthy. How far does the First Amendment go?
-
-[01:53:51] Art Bell:  
-All the way?
+Now, what about that kind of stuff? In other words, you've got some guy who puts on something that is totally filthy. How far does the First Amendment go? All the way?
 
 [01:53:51] Pat Murphy:  
 I'm a firm believer that my right to swing my fist ends where your face begins. If I'm not doing you any harm.
@@ -3038,7 +3053,7 @@ That's right. It would be in your house, maybe within 100 feet of the house.
 All right. Here's somebody who says all of this is ridiculous because we've got the internet, and anybody now can put on, in effect, their own radio station on the internet. How do you address that?
 
 [02:20:43] Pat Murphy:  
-I think that's kind of short-sighted. For one thing, you can't access the internet when you're in your car. You can't, and you know, there's a lot of people who don't have access to the internet. We're talking about a, I guess, what maybe 10% of the population that actually has
+I think that's kind of short-sighted. For one thing, you can't access the internet when you're in your car. You can't, and you know, there's a lot of people who don't have access to the internet. We're talking about a, I guess, what maybe 10% of the population that actually has access.
 
 [02:21:01] Art Bell:  
 Right, and of that number, very few would likely be listening to a clandestine. Well, wouldn't be clandestine. It's perfectly all right. Radio station on the internet,

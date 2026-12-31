@@ -773,7 +773,13 @@ I would agree that a lot of times that's the exact answer. I mean, I would agree
 Right. Right. No, listen, I hear you, and there's another body of evidence. I, for example, interviewed Dr. Bruce Goldberg, and he can document things that people have related about past lives that have been independently checked and verified.
 
 [01:29:19] Dannion Brinkley:  
-Like this lady, she could name all the names of her children, where she lived, the house she lived in,
+Like this lady, she could name all the names of her children,
+
+[01:29:22] Art Bell:  
+Yeah. There you go.
+
+[01:29:22] Dannion Brinkley:  
+Where she lived, the house she lived in,
 
 [01:29:24] Art Bell:  
 There you go.
@@ -2279,10 +2285,10 @@ Yeah, I went to a Lutheran Christian college, and I used to be confronted with t
 Mm-hmm.
 
 [03:00:37] Caller 13 (Will):  
-and I had some great Christian teachers, and I had Howard Hong, who's deceased now, who was the authority on Søren Kierkegaard, and he and others used to say, "To believe is a matter of leap of faith. You can never prove if there's a life hereafter." And anyway, I finally came to the conclusion that there's millions, billions of us souls, and some child. You may wonder why they suffer, but they probably might be born again. Who knows? We really don't know the great answers.
+and I had some great Christian teachers, and I had Howard Hong, who's deceased now, who was the authority on Søren Kierkegaard, and he and others used to say, "To believe is a matter of leap of faith. You can never prove if there's a life hereafter." And anyway, I finally came to the conclusion that there's millions, billions of us souls, and some child. You may wonder why they suffer, but they probably might be born again. Who knows? We really don't know the great answers. But-
 
 [03:01:09] Art Bell:  
-Sir, do you have a question?
+All right, sir, do you have a question?
 
 [03:01:10] Caller 13 (Will):  
 Yeah. Now, my question, my preface is this: Arthur C. Clarke. I'm a world traveler, and I was watching television one time, and he mentioned that the channels, these openings in these pyramids, etc. The word for them is auki. Now, I'm going to get to my question.

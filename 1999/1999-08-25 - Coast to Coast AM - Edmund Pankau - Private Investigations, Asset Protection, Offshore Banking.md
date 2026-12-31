@@ -814,7 +814,13 @@ Has literally doubled the suicide rate, and it's most obvious in Australia and N
 So Australians and what was the other?
 
 [00:57:40] Edmund Pankau:  
-New Zealanders now have the highest suicide rate and the highest incidence of serial killers in the world.
+New Zealanders
+
+[00:57:42] Art Bell:  
+New Zealanders.
+
+[00:57:42] Edmund Pankau:  
+Now have the highest suicide rate and the highest incidence of serial killers in the world.
 
 [00:57:49] Art Bell:  
 What?
@@ -1087,10 +1093,16 @@ Speaking of women, I'm sure he's not wanting in that category.
 With that kind of money, you can look awful handsome, awful quick. Yes.
 
 [01:07:47] Art Bell:  
-Yeah. All right. Well, so much for Marty. What do you think will happen? I mean, do you think they'll get him?
+Yeah. Mm-hmm. All right. Well, so much for Marty. What do you think will happen? I mean, do you think they'll get him?
 
 [01:07:56] Edmund Pankau:  
-Well, one of two things is going to happen. As I say, the bad guys are going to bag him and they'll find his body someday at the bottom of the canal, or he's going to just emotionally run himself to such a point where he just gives up, or they find him making one of the stupid moves that he's making every day, like calling his mother back in the U.S. They'll be able to figure out where he is from calls like that.
+Well, one of two things is going to happen. As I say, the bad guys are going to bag him and they'll find his body someday at the bottom of the canal, or he's going to just emotionally run himself to such a point where he just gives up, or they find him making one of the stupid moves that he's making every day, like calling his mother back in the U.S.
+
+[01:08:21] Art Bell:  
+On a cell phone.
+
+[01:08:21] Edmund Pankau:  
+They'll be able to figure out where he is from calls like that.
 
 [01:08:25] Art Bell:  
 And for that kind of money, I would think that all kinds of things could happen. I mean, you could be on a plane overnight. Whoosh!
@@ -1129,7 +1141,7 @@ Right.
 Do I like the weather hot? Do I like the weather cold?
 
 [01:10:36] Art Bell:  
-Weather. That's important.
+Weather. That's important. Yes.
 
 [01:10:38] Edmund Pankau:  
 The next thing is, does this country have extradition? And have they signed the MLAT, the Mutual Legal Assistance Treaty, which says if you smoke one marijuana cigarette and inhale, then you know the government can reach in and touch you.
@@ -1180,7 +1192,13 @@ The weather's not bad. You know, it's got skiing in the winter. You got nice stu
 So, in other words, if you do have a Mercedes and you've got a watch, you're saying there are-
 
 [01:12:16] Edmund Pankau:  
-Well, in those countries, if you've got money, if you've got the ability to provide a good lifestyle, there are thousands that would just you know jump right in your lap and say, "I'm yours." You know, I don't you know I'll take whatever you got. And you could live there on basically 25 cents on the dollar of what it would cost here.
+Well,
+
+[01:12:17] Art Bell:  
+Thousands?
+
+[01:12:17] Edmund Pankau:  
+You know, in those countries, if you've got money, if you've got the ability to provide a good lifestyle, there are thousands that would just you know jump right in your lap and say, "I'm yours." You know, I don't you know I'll take whatever you got. And you could live there on basically 25 cents on the dollar of what it would cost here.
 
 [01:12:40] Art Bell:  
 Really?
@@ -1789,13 +1807,25 @@ EJ Pankau. P-A-N-K-A-U, and that's all in lowercase at `aol.com`. Now you'll fin
 Oh, listen. Last time we did our show, it was like the Encyclopaedia Britannica was waiting for me every morning.
 
 [01:56:29] Art Bell:  
-Well, AOL has a maximum size mailbox of, I don't know, several hundred. But it, you'll find it. It's going to be real full.
+Well, AOL has a maximum size mailbox of, I don't know, several hundred. But it, you'll find it. Believe me,
 
-[01:56:41] Edmund Pankau:  
-Well, I try to answer every email. I spend at least an hour or two a day doing that every day.
+[01:56:40] Edmund Pankau:  
+It'll be there. Yeah.
+
+[01:56:41] Art Bell:  
+It's going to be real full.
+
+[01:56:44] Edmund Pankau:  
+Well, I try to answer every email. I spend at least
+
+[01:56:47] Art Bell:  
+Do you really?
+
+[01:56:48] Edmund Pankau:  
+An hour or two a day doing that every day.
 
 [01:56:49] Art Bell:  
-Oh, how do you do it? How do you do it? I get now 600, 700 mails, emails every time I open my mailbox, and I'll tell people out there right now it's a triage system, and I look at the subject header, and you better attract my attention in that, or it might not get read because it's just it's not humanly possible.
+Oh, I- How do you do it? How do you do it, Ed? I get now 600, 700 mails, emails every time I open my mailbox, and I'll tell people out there right now it's a triage system, and I look at the subject header, and you better attract my attention in that, or it might not get read because it's just it's not humanly possible.
 
 [01:57:13] Edmund Pankau:  
 Yeah. Well, one thing I did is I created a second website called `hideyourassets.com`
@@ -2161,7 +2191,13 @@ All right, thank you very much for the call. That's incredible. I had not heard 
 Yeah. Well, I after my last show with you, Art, I got thousands of calls from people asking about student loans, and they're all suffering the same thing. It's one of the biggest disgraces and one of the biggest black eyes we have in this country, is that you know people go and they get these student loans, they believe they're going to get an education, they get nailed by a fly-by-night company, they don't get the education, and then they're stuck with the bill anyway.
 
 [02:19:20] Art Bell:  
-Wow. When I purchased the property I have now and the house that I have now, Ed, I determined that I was going to live and rot within its walls for the rest of my life. I love it, and I love where I live. So I homesteaded my home under Nevada law. We have very strong homesteading laws here.
+Wow. When I purchased the property I have now and the house that I have now, Ed,
+
+[02:19:27] Edmund Pankau:  
+Mm-hmm.
+
+[02:19:28] Art Bell:  
+I determined that I was going to live and rot within its walls for the rest of my life. I love it, and I love where I live. So I homesteaded my home under Nevada law. We have very strong homesteading laws here.
 
 [02:19:42] Edmund Pankau:  
 Beautiful downtown Pahrump. Yes.
@@ -2932,7 +2968,13 @@ You must not have heard the first part of the show.
 I didn't. I'm sorry.
 
 [03:10:10] Art Bell:  
-Ed employs a woman who has a voice that will cause a man to tell her anything she wants to know, right, Ed?
+Ed employs a woman
+
+[03:10:12] Caller 20 (Diane):  
+Uh-huh.
+
+[03:10:12] Art Bell:  
+Who has a voice that will cause a man to tell her anything she wants to know, right, Ed?
 
 [03:10:18] Edmund Pankau:  
 Yeah, she has a voice that no man can hang up on, and you know, in my staff, I've had a staff as high as 75 people, and two-thirds of my investigators were women, because women are more detail-oriented and better for doing certain kinds of work, like particularly the court record research and the just digging. Women want to know; they have this insane desire to know, and they do. They make the best investigators.
@@ -2962,10 +3004,13 @@ So, if I mean, if you had a legitimate sort of you know, we've been doing sort o
 Oh yeah, if it's done right.
 
 [03:11:56] Caller 20 (Diane):  
-I mean, if you're doing real, real charity,
+Yeah. I mean, if you're doing real, real charity work.
 
 [03:11:57] Edmund Pankau:  
-They'll never be able to bother it, and they won't bother it.
+You know, they'll never be able to bother it, and they won't bother it.
+
+[03:12:00] Art Bell:  
+Mm-hmm.
 
 [03:12:01] Caller 20 (Diane):  
 Oh, okay.
@@ -2983,7 +3028,7 @@ Or just hire a bunch of females?
 Well, you know, I've got a lot of women that are just real good at that. You know, I don't I work better the way I am.
 
 [03:12:29] Art Bell:  
-I've got you. Wildcard line, you're on the air with Edmund Pankau. Hello.
+I've got you. Wildcard line, you're on the air with Ed Pankau. Hello.
 
 [03:12:32] Caller 21 (Darrell):  
 Good morning, gentlemen. How are you?
@@ -2998,7 +3043,16 @@ This is Darrell from Calgary, Alberta, Canada.
 Calgary, yes, sir.
 
 [03:12:38] Caller 21 (Darrell):  
-I spent some time in Costa Rica about three and a half years ago. That's a beautiful place. If I was going to go move somewhere, that would be it. They also down there have settlers' rights. If some guy owns some land and he doesn't live in the country, he doesn't show up there at least once every six months. You can jump on the land and stake a claim.
+I spent some time in Costa Rica about three and a half years ago. That's a beautiful place. If I was going to go move somewhere, that would be it.
+
+[03:12:48] Edmund Pankau:  
+Mm-hmm.
+
+[03:12:49] Caller 21 (Darrell):  
+They also down there have settlers' rights. If some guy owns some land and he doesn't live in the country, he doesn't show up there at least once every six months. You can jump on the land and stake a claim.
+
+[03:13:02] Art Bell:  
+Hmm.
 
 [03:13:02] Edmund Pankau:  
 Well, it's not quite that easy, but you know, some people have tried that and things like this. You've got to protect your property and your claim, but still, the law and the deeds and the records today are pretty well caught up. The one thing about Costa Rica is that the real estate prices in Costa Rica have gone up 500% in the last five years, and Honduras and Guatemala and Nicaragua are not going to be real far behind.

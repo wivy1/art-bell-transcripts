@@ -2831,7 +2831,7 @@ So do you know the difference between the DNA in mortals and the DNA in immortal
 About the difference between smooth glass and the surface of the moon.
 
 [03:09:36] Caller 27 (Elizabeth):  
-That's pretty good. So, immortals, actually, it's kind of true. Immortals, the DNA chains shorten with aging. The DNA chains in tumors, which are immortal, of course, always remember to correctly finish off their amino acid helices. You know, in other words, they complete their chains with each cell division. While as people, human beings, mortal animals age, they kind of forget to finish off those chains. And I was thinking about that woman in France to tie it back to bad news. You know, the one who's going on 121.
+That's pretty good. So, in mortals, actually, it's kind of true. In mortals, the DNA chains shorten with aging. The DNA chains in tumors, which are immortal, of course, always remember to correctly finish off their amino acid helixes. You know, in other words, they complete their chains with each cell division. While as people, human beings, mortal animals age, they kind of forget to finish off those chains. And I was thinking about that woman in France to tie it back to bad news. You know, the one who's going on 121.
 
 [03:10:09] Art Bell:  
 Ah, yes.

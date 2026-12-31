@@ -2267,11 +2267,20 @@ I think that Whitley will attest to the fact that the abilities that they have, 
 [02:51:18] Art Bell:  
 Oh, they did?
 
+[02:51:18] Whitley Strieber:  
+This is a very-
+
 [02:51:19] Roger Leir:  
 Yes.
 
 [02:51:19] Whitley Strieber:  
-This is very common in the close encounter experiences. Much more common than people realize.
+This is-
+
+[02:51:20] Roger Leir:  
+And-
+
+[02:51:20] Whitley Strieber:  
+Very common in the close encounter experiences. Much more common than people realize.
 
 [02:51:24] Roger Leir:  
 Not only his, but mine.

@@ -41,10 +41,10 @@ Very good.
 You know who came to visit me yesterday?
 
 [00:26:29] Caller 1 (John):  
-Terry Ratcha.
+Terry Bradshaw? I don't know.
 
 [00:26:33] Art Bell:  
-I don't know. No, good guess. Chris Ruddy. You know who Chris Ruddy is?
+No, good guess. Chris Ruddy. You know who Chris Ruddy is?
 
 [00:26:38] Caller 1 (John):  
 I'm sorry, not familiar.
@@ -725,13 +725,16 @@ Okay. He didn't tell me that, but one of the talk shows here that carries your s
 Absolutely, yes. I did a whole show on that, sir.
 
 [00:53:15] Caller 11 (Kenneth):  
-Yeah, that there's somebody, that there are people living on there. Now I got a question, and I want your undivided opinion about this. How could there be people living on Venus if it's true that the temperature, surface temperature, is about 900 degrees? And when I brought this up on the astronomy chat room of a popular bulletin board here in Las Vegas, and I mentioned your name, everybody says, "Well, Art Bell's a nut. Art Bell's a crackpot. Art Bell is this," because everybody thinks, everybody believes that Venus, it's way too hot. Well, number one, Art Bell didn't say people lived on Venus.
+Yeah, that there's somebody, that there are people living on there. Now I got a question, and I want your undivided opinion about this. How could there be people living on Venus if it's true that the temperature, surface temperature, is about 900 degrees? And when I brought this up on the astronomy chat room of a popular bulletin board here in Las Vegas, and I mentioned your name, everybody says, "Well, Art Bell's a nut. Art Bell's a crackpot. Art Bell is this," because everybody thinks, everybody believes that Venus, it's way too hot.
 
-[00:53:54] Art Bell:  
-No,
+[00:53:50] Art Bell:  
+Well, number one, Art Bell didn't say people lived on Venus.
+
+[00:53:54] Caller 11 (Kenneth):  
+No, I didn't say-
 
 [00:53:55] Art Bell:  
-I didn't say that. Came as a reversal.
+That came as a reversal.
 
 [00:53:57] Caller 11 (Kenneth):  
 No.
@@ -1235,7 +1238,13 @@ But I've got one here.
 You do. What? What kind of animal?
 
 [01:12:57] Caller 21 (John):  
-She's a dog, and her name is Laika, which I'm sure you will know the history of that dog's name. But anyway, Laika says "mama," and if I can just get her to cooperate right here, sit down, baby. I'll have her say it for you. All right. Sit down, sweetie. Come here. Say "mama." Say " mama." Say it. Say "mama." Say it. Come on. Say "mama," baby. Say it. Want some? Say "mama." Come on. Say it. Say it. Say Come on, she whispered. It. Come on, say it.
+She's a dog, and her name is Laika, which I'm sure you will know the history of that dog's name. But anyway, Laika says "mama," and if I can just get her to cooperate right here, sit down, baby. I'll have her say it for you. All right. Sit down, sweetie. Come here. Say "mama." Say " mama." Say it. Say "mama." Say it. Come on. Say "mama," baby. Say it. Want some? Say "mama." Come on. Say it. Say it. Say it, baby. Come on.
+
+[01:13:31] Art Bell:  
+She whispered it.
+
+[01:13:32] Caller 21 (John):  
+Come on. Say it.
 
 [01:13:37] Art Bell:  
 Wow.
@@ -2123,7 +2132,13 @@ And I said, "Only on the telephone, but I do." And he said, "Well, are you famil
 Right.
 
 [01:55:20] Jim Dilettoso:  
-And he said, "Okay, have you seen this paper?" And he handed me a paper. And I said, "Yes, I have seen this paper." And he said, I shouldn't say they. He, one gentleman in particular, said, 'Well, what do you think about it?'" And I gave him my comments about it, and he said, "I understand that you have Steve Erskine here, or not Steve Erskine, Steve Ellswick. Steve Ellswick was the founder of the Tesla Society about 10 years ago in Colorado Springs, and has recently moved to Arizona and joined Village Labs. Okay. We talked about that for a couple of minutes. We, they were seeing how deep into the dialogue about that I could go, and they perceived that I could go real far. So immediately another paper was produced. What do you think of this? Handed me a paper that was called Intergalactic Scenario, authored by the same person who had authored the prior paper. And they, I said, well, I can't really read and digest this right now, as I saw the diagrams and the complexity of the mathematics that was in it. And they said, well, he said, we'll wait.
+And he said, "Okay, have you seen this paper?" And he handed me a paper. And I said, "Yes, I have seen this paper." And he said, I shouldn't say they. He, one gentleman in particular, said, 'Well, what do you think about it?'" And I gave him my comments about it, and he said, "I understand that you have Steve Erskine here, or not Steve Erskine, Steve Ellswick. Steve Ellswick was the founder of the Tesla Society about 10 years ago in Colorado Springs, and has recently moved to Arizona and joined Village Labs.
+
+[01:55:56] Art Bell:  
+Okay.
+
+[01:55:58] Jim Dilettoso:  
+We talked about that for a couple of minutes. We, they were seeing how deep into the dialogue about that I could go, and they perceived that I could go real far. So immediately another paper was produced. What do you think of this? Handed me a paper that was called Intergalactic Scenario, authored by the same person who had authored the prior paper. And they, I said, well, I can't really read and digest this right now, as I saw the diagrams and the complexity of the mathematics that was in it. And they said, well, he said, we'll wait.
 
 [01:56:40] Art Bell:  
 We'll wait?
@@ -2480,19 +2495,49 @@ To a whole audience.
 In front of a camera.
 
 [02:18:14] Dick Allgire:  
-Well, I wasn't rolling at that time. He's giving the same presentation tomorrow. I may go take a camera and actually tape that. I'll have to see if I can get away and do that. I wonder if he'll repeat it. I am sure it's part of his standard thing. So I went and interviewed him after the presentation. He was signing autographs for the little kids who were there, and he has a pile of pictures and he signed, you know, here, Story Musgrave. And it's kind of like the Jimmy Carter story. You know, your listener who said that he kind of got Jimmy Carter's attention. Here I have to butt in because I only have a certain amount of time. I have a TV camera and I said, Doctor Musgrave, excuse me, may I get a few comments from you? Sure. I've got to get my camera back. He says, Sure, fine. So he's signing autographs. I knelt down beside him and I first of all asked him about the environment. What's his impression of the environment from looking at it at space? And he told me, Well, some missions is clean, some it's incredible dirty, and on. And then I said, That was very interesting. What you said about aliens, you seem to be out on the leading edge here. I know that NASA is saying there might be microbes on Mars, but what about what you said about the aliens? He said, "Well, I've been saying this for 30 years." He said, "You know, 30 years ago, if you said something like that, people would distance themselves from you. 15 years ago, there were some people who said, 'Well, we need more of you that are willing to go out like this.' And today," and he just kind of let it hang there. So then, while I had him on camera, I wanted to ask him because he seems like a very honest man. I wanted to ask him face to face if he had seen anything alien. You know, he was on STS-80, was he not?
+Well, I wasn't rolling at that time. He's giving the same presentation tomorrow. I may go take a camera and actually tape that. I'll have to see if I can get away and do that.
+
+[02:18:24] Art Bell:  
+I wonder if he'll repeat it.
+
+[02:18:27] Dick Allgire:  
+I am sure it's part of his standard thing. So I went and interviewed him after the presentation. He was signing autographs for the little kids who were there, and he has a pile of pictures and he signed, you know, here, Story Musgrave. And it's kind of like the Jimmy Carter story. You know, your listener who said that he kind of got Jimmy Carter's attention. Here I have to butt in because I only have a certain amount of time. I have a TV camera and I said, Doctor Musgrave, excuse me, may I get a few comments from you? Sure. I've got to get my camera back. He says, Sure, fine. So he's signing autographs. I knelt down beside him and I first of all asked him about the environment. What's his impression of the environment from looking at it at space? And he told me, Well, some missions is clean, some it's incredible dirty, and on. And then I said, That was very interesting. What you said about aliens, you seem to be out on the leading edge here. I know that NASA is saying there might be microbes on Mars, but what about what you said about the aliens? He said, "Well, I've been saying this for 30 years." He said, "You know, 30 years ago, if you said something like that, people would distance themselves from you. 15 years ago, there were some people who said, 'Well, we need more of you that are willing to go out like this.' And today," and he just kind of let it hang there. So then, while I had him on camera, I wanted to ask him because he seems like a very honest man. I wanted to ask him face to face if he had seen anything alien. You know, he was on STS-80, was he not?
 
 [02:20:03] Art Bell:  
 But I think so. Yes, I think that's right.
 
 [02:20:04] Dick Allgire:  
-Yeah, they said in his biography. I said, Doctor Musgrave, I know someone with a top secret clearance who is affiliated with the military who had occasion to ask a general who had been on some space shuttle missions, "General, have you seen anything alien up there?" And the general kind of gave him a wink and a nod and said, "Well, I can't confirm or deny anything." I said, "Doctor Musgrave, have you seen anything alien on the shuttle?" And he kind of changed a little bit. He said, "Well, I've seen a lot of interesting things. You know, ice crystals can behave very radically when they're floating in space, and we fire our thrusters on and on and on." But he said, "No, no, I've never seen anything alien." Did I just got the feeling that he really would have liked to have said something?
+Yeah, they said in his biography. I said, Doctor Musgrave, I know someone with a top secret clearance who is affiliated with the military who had occasion to ask a general who had been on some space shuttle missions, "General, have you seen anything alien up there?" And the general kind of gave him a wink and a nod and said, "Well, I can't confirm or deny anything." I said, "Doctor Musgrave, have you seen anything alien on the shuttle?" And he kind of changed a little bit. He said, "Well, I've seen a lot of interesting things. You know, ice crystals can behave very radically when they're floating in space,"
+
+[02:20:43] Art Bell:  
+Ha.
+
+[02:20:43] Dick Allgire:  
+"And we fire our thrusters,"
+
+[02:20:44] Art Bell:  
+Uh-huh.
+
+[02:20:45] Dick Allgire:  
+On and on and on. But he said, "No, no, I've never seen anything alien."
+
+[02:20:50] Art Bell:  
+Uh-huh. Did-
+
+[02:20:51] Dick Allgire:  
+But I just got the feeling that he really would have liked to have-
 
 [02:20:54] Art Bell:  
-Dick, have you seen the STS-80 yet? Video?
+Said something. Dick, have you seen the STS-80 yet? Video?
 
 [02:20:58] Dick Allgire:  
-No, I haven't. I'd love to see it. I wish I had a copy of it because I would, I'd take it there and play it for him.
+No, I haven't.
+
+[02:20:59] Art Bell:  
+Uh-huh.
+
+[02:20:59] Dick Allgire:  
+I'd love to see it. I wish I had a copy of it because I would, I'd take it there and play it for him.
 
 [02:21:05] Art Bell:  
 I could probably arrange that I have a copy of it.
@@ -2504,7 +2549,13 @@ Well, I don't know how long he's going to be in town.
 Right.
 
 [02:21:11] Dick Allgire:  
-He's been here for a while. I and I didn't know I was interviewing him until an hour before today. That's the way TV news works. But describe for me what that does if I get a chance to go to him. I'll. It's over a South American city, right?
+He's been here for a while. I and I didn't know I was interviewing him until an hour before today. That's the way TV news works. But describe for me what that does if I get a chance to go to him, I'll-
+
+[02:21:27] Art Bell:  
+Well-
+
+[02:21:27] Dick Allgire:  
+It's over a South American city, right?
 
 [02:21:30] Art Bell:  
 That's right. The operators of the outside cameras on the shuttle are. I mean, the city when you start, it's pan back, and it's nothing more than a dot. I mean, a city from space is sort of a little pixel, a dot, and they are able to zoom in, and they zoom in on this city. And at that point, you can see the city lights. It's taking oh, I don't know, maybe a fourth of the total a screen. So it's you know you're seeing the city quite well, the lights of the city, and the camera sits there and waits and waits. And in about a minute, something flares and flies up from Earth into space. And I don't know how to describe it except it was some sort of plasma shot or of something or some sort of craft that really took off. It was obvious that whoever was operating the cameras on the shuttle knew this event was about to occur, where it was going to occur, and when. And it is so startling. And then that's only part of it. The rest of it concern objects seen near the terminator. You know, when they're going either from light to darkness or darkness to light, that simply defy all explanation. And I would love to sit down with somebody like Story Musgrave and have him talk to us about these ice crystals, particularly the one that flew up from Earth from the city.

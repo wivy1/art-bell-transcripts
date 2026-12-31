@@ -410,10 +410,16 @@ That's right. Please begin again, John.
 Okay, dear John, thank you for your thoughtful fax of last week. As far as the title for our Nova program goes, titles like teasers and promo spots are designed here by individuals not associated with the production, in other words, their marketing department, with the goal of bringing viewers to our programs. Listen to the language carefully here. According to them, a more subtle title would not serve the end of igniting interest in our program and bringing the widest possible PBS audience to the subject matter. In other words, you know, the sensational title will bring them more higher ratings. There was also another concern about this title. title. Susan and I. Susan is the assistant producer here. Susan and I proposed alien encounters or abducted by aliens, and our market research department determined that many viewers misread "quote aliens" as "quote illegal immigrants." Ah, I will certainly forward your letter and one from Budd Hopkins to our series producer and to our director of national programming. You've also asked why Nova did not expend the resources to conduct independent scientific tests to marshal evidence for or against the literal interpretation of the abduction story. As far as your willingness to take a polygraph test, let me assure you that nowhere in our program do we suggest that you or any abductees are being deceptive or dishonest. As you know, polygraph tests cannot address external realities, but rather only the belief one has in the truth of a fact event, as far as psychological tests go, our research has convinced us that adequate psychological tests have been undertaken by Budd Hopkins, John Mack, and from another point of view, the late Nick Spanos of Carleton University. Since nowhere in our program do we suggest any psychopathology on the part of the abductees, there was no need to undertake more tests to prove or disprove such pathology. As far as MRI or other scanning tests, now mind you, Art, I volunteered to expose my body to radiation so that these people could determine the presence or the lack of any foreign objects in my body. What's the response I get here? As far as MRI or other scanning tests to confirm the presence of alien tracking devices go, in principle, I would be willing to participate in such a test if a qualified, licensed, and independent physician believed there was a reasonable medical indication for the test. To expose any individuals to medical procedures without medical indication seems to me irresponsible and something NOVA cannot participate in. Should you or other abductees have need of such a test, however, NOVA would be happy. Now listen to the wording. NOVA would be happy to bring in an independent radiologist to observe the test and to analyze the results. In other words, if I went out and got a doctor to say that I needed these tests and then I paid for them, they would be willing to send an expert down to observe and analyze the results. I told Denise DiIanni, hey, listen, I volunteered to take the test, not pay for them. She closes the letter by saying, I hope this addresses some of your concerns, and I thank you again for your participation in our program. Sincerely, Denise DiIanni, who's the producer of this thing.
 
 [00:49:55] Art Bell:  
-And who also apparently wrote what I just read to you,
+And who also apparently wrote what I just read to you-
 
 [00:49:58] John Velez:  
-Yes, which is completely contradictory.
+Yes.
+
+[00:49:59] Art Bell:  
+in direct contradiction.
+
+[00:49:59] John Velez:  
+Yeah, which is completely contradictory.
 
 [00:50:00] Budd Hopkins:  
 Indeed, and just go back to the issue of the physical evidence.
@@ -641,7 +647,7 @@ Yes, I did, and they never. You think that a science program investigating somet
 Um, any history, John, of mental illness?
 
 [01:07:41] John Velez:  
-No, sir. I'm a 47-year-old man. I have I've been married for 27 years. I've raised uh two beautiful children to adulthood. My daughter's 23. She just recently made me a granddad. My son is 21. I've earned a living as a graphic artist most of my adult life. I'm a homeowner. I've lived my life in an almost aggressively normal way. The only unusual thing going on in my life has to do with these alien encounters. Other than that, you couldn't tell me apart from John Q. on the street.
+No, sir. I- to tell you this, I'm a 47-year-old man. I have I've been married for 27 years. I've raised uh two beautiful children to adulthood. My daughter's 23. She just recently made me a granddad. My son is 21. I've earned a living as a graphic artist most of my adult life. I'm a homeowner. I've lived my life in an almost aggressively normal way. The only unusual thing going on in my life has to do with these alien encounters. Other than that, you couldn't tell me apart from John Q. on the street.
 
 [01:08:22] Art Bell:  
 All right, you two, listen. We've only got a few moments left, but I want to let a couple of people ask questions. West of the Rockies, you're on the air with Budd Hopkins and John. Where are you, please?
@@ -980,7 +986,13 @@ Now let's discuss that a little bit.
 Another one that passed by the news media.
 
 [01:27:55] Art Bell:  
-I'll say now there is some dispute about the magnitude of the quake. Some are saying it's the mid sixes. You're reporting, and you reported 7.5. And by the way, I passed on this to Gordon-Michael Scallion.
+I'll say now there is some dispute about the magnitude of the quake. Some are saying it's the mid sixes. You're reporting, and you reported 7.5. And by the way, I pa-
+
+[01:28:07] Charles Watson:  
+Yeah.
+
+[01:28:07] Art Bell:  
+I passed on this to Gordon-Michael Scallion.
 
 [01:28:10] Charles Watson:  
 Right.
@@ -989,10 +1001,10 @@ Right.
 7.5 is a major earthquake.
 
 [01:28:14] Charles Watson:  
-Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. But it was in another remote region. It was centered off the coast. And so the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was actually a mild quake as far as the damage goes. But the amount of energy release was up in the mid seven, 7.5, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their moment magnitudes, and I kind of stick with Harvard.
+Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. But it was in another remote region. It was centered off the coast. And so the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was actually a mild quake as far as the damage goes. But the amount of energy release was up in the, I don't know, mid seven, 7.5, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their moment magnitudes, and I kind of stick with Harvard.
 
 [01:29:03] Art Bell:  
-All right. When Gordon-Michael Scallion says the following, that I'm quite confident that in late April, as late as May 10th, we will see, referring to the West Coast, not earthquakes, not just earthquakes. His words, but tectonic plate movement. What does that mean?
+All right. When Gordon-Michael Scallion says the following, that I'm quite confident that in late April or as late as May 10th, we will see, referring to the West Coast, not earthquakes, not just earthquakes. His words, but tectonic plate movement. What does that mean?
 
 [01:29:23] Charles Watson:  
 Well, I mean all these little. I mean we track even microseisms down to the magnitude 1 level.
@@ -1177,7 +1189,13 @@ Well, no, it's, um-
 The Krakatoa of California.
 
 [01:39:13] Charles Watson:  
-It's called. It was called the- it's the Long Valley Caldera. It's an active volcano. The Long Valley tuff is a, it's a or tuff or ashfall is it's a marker horizon throughout geologic time. What happened 700,000 years ago to New Jersey? It's kind of like Mount St. Helens, but in a much more big way. It just it it blew its top, and if you ever go to Mammoth, you'll see that Long Valley is a circular thing. It's a basin about 11 miles across and it sits on top right on right next to the Sierra Nevada. So it's very spectacular. Devils Postpile there, Yosemite's Mount Spies. We've got a couple ski resorts there. I mean it's a beautiful place and but it's also very tectonically and volcanically active. And so because it's got the hot the magma that's not too far down, it's about seven kilometers, eight kilometers, and it's kind of just sitting there. It's not doing anything. It's you might say that it's moving upwards, but it's going so slow that it's not really doing much. But that's the heat engine, and so you've got all this hot water that's circulating around. And sometimes that hot water will burst through cracks and cause little microfractures. They happen, and sometimes you even get a little bit of diking or magma diking, and that also causes some earthquakes. So what they had was a flurry of oh, 270 something quakes, magnitudes greater than plus one, okay? And there were five three point oh's, and I think just this last week there's been a couple more three point oh's.
+It's called. It was called the- it's the Long Valley Caldera. It's an active volcano. The Long Valley tuff is a, it's a or tuff or ashfall is it's a marker horizon throughout geologic time.
+
+[01:39:29] Art Bell:  
+What happened 700,000 years ago? Ash to New Jersey. That's big.
+
+[01:39:32] Charles Watson:  
+It's kind of like Mount St. Helens, but in a much more big way. It just it it blew its top, and if you ever go to Mammoth, you'll see that Long Valley is a circular thing. It's a basin about 11 miles across and it sits on top right on right next to the Sierra Nevada. So it's very spectacular. Devils Postpile there, Yosemite's Mount Spies. We've got a couple ski resorts there. I mean it's a beautiful place and but it's also very tectonically and volcanically active. And so because it's got the hot the magma that's not too far down, it's about seven kilometers, eight kilometers, and it's kind of just sitting there. It's not doing anything. It's you might say that it's moving upwards, but it's going so slow that it's not really doing much. But that's the heat engine, and so you've got all this hot water that's circulating around. And sometimes that hot water will burst through cracks and cause little microfractures. They happen, and sometimes you even get a little bit of diking or magma diking, and that also causes some earthquakes. So what they had was a flurry of oh, 270 something quakes, magnitudes greater than plus one, okay? And there were five three point oh's, and I think just this last week there's been a couple more three point oh's.
 
 [01:40:56] Art Bell:  
 So what would let me stop you and ask you.
@@ -1695,10 +1713,10 @@ All right, one more minute to the phones because I promised everybody, and they'
 Yeah, well, there isn't a difference. A tectonic movement is an earthquake. That's what I tried to say. Even even a microseismic of magnitude 1 is a tectonic movement.
 
 [02:12:21] Art Bell:  
-So then, what do you think he meant?
+So then, what do you think he meant? Because that was quite a-
 
 [02:12:24] Charles Watson:  
-Because that was I think I think he left off the adjective, which would be a significant tectonic movement. Professor Gordon tries to let people know about or profess to know, so that he probably was relating, you know, that a significant tectonic event would occur. But I don't want to put any words in Gordon's mouth.
+I think he left off the adjective, which would be a significant type of tectonic movement. That's what Gordon tries to let people know about or profess to know, so that he probably was relating, you know, that a significant tectonic event would occur. But I don't want to put any words in Gordon's mouth.
 
 [02:12:45] Art Bell:  
 All right, very good. Well, those were his words, so I would also agree with you. That's probably what he meant. East of the Rockies, you're on the air with Charles Watson in Reno. Hello.

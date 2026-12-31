@@ -845,24 +845,42 @@ That's the usual reaction. I actually have had two sheriff's deputies from a nea
 Wow. Okay. And another thing, I heard it. I don't know if it was related, but I heard a very weird call. It was almost like a two-toned, like a scream, and another call all within one. And I don't know if that had been reported as well, or if you've heard anything about that.
 
 [01:26:38] Linda S. Godfrey:  
-Yeah, I have. Although you hear the same sort of description in regard to what are thought of as Bigfoot calls too. You know, I've heard that applied to the Bigfoot. So it's hard to say when you don't see the animal actually emit it. But if you go to `lindagodfrey.com`, you can find where to email me, and if you want to just send me an email report of this, I'd really appreciate it because it really might make it in a book.
+Yeah, I have. Although you hear the same sort of description in regard to what are thought of as Bigfoot calls too. You know, I've heard that applied to the Bigfoot. So it's hard to say when you don't see the animal actually emit it. But if you go to `lindagodfrey.com`, you can find where to email me, and if you want to just send me an email report of this, I'd really appreciate it because it really-
 
-[01:27:04] Caller 3:  
-Absolutely,
+[01:27:03] Art Bell:  
+Might make it in a book.
 
 [01:27:06] Caller 3:  
-I can probably get you the other two eyewitnesses. They were brothers. They were there as well. I can probably get them to contribute as well.
+Absolutely. I can probably get you the other two eyewitnesses. They were brothers. They were there as well. I can probably get them to contribute as well.
 
 [01:27:13] Art Bell:  
-Oh, that really counts. When you bet, when you get three, then you've really got something. Do that. Get it to her.
+Oh, that really counts. When-
+
+[01:27:14] Linda S. Godfrey:  
+That would be fantastic.
+
+[01:27:15] Art Bell:  
+You bet. When you get three, then you've really got something. Do that.
+
+[01:27:18] Linda S. Godfrey:  
+Mm-hmm.
+
+[01:27:18] Art Bell:  
+Get it to her.
 
 [01:27:19] Caller 3:  
 Great.
 
 [01:27:19] Art Bell:  
-All right. Thanks a million, caller. Right. Take care.
+All right. Thanks a million, caller.
 
-[01:27:21] Caller 3:  
+[01:27:19] Caller 3:  
+All right. Thank you so much.
+
+[01:27:21] Art Bell:  
+Right. Take care.
+
+[01:27:21] Linda S. Godfrey:  
 Thank you.
 
 [01:27:22] Art Bell:  
@@ -1160,10 +1178,58 @@ Hello.
 Yes, hello.
 
 [01:45:23] Linda S. Godfrey:  
-Hello.
+Hello. Hi.
 
 [01:45:24] Caller 7:  
-Hi. Oh, okay. Hi, Linda. Hi, Art. Hi. I just want to tell you guys this story. It happened about 25 years ago with my children. My children would cross the road up and go up in this guy's driveway and play all the time. Well, one evening they came running in the house. They said, "Mom, we heard a werewolf." I thought, "Well, now they've heard this weird dog, you know." And I went back outside, and I could hear it too. And it wasn't like a regular dog; it was very, very odd. Well, I didn't know what to think about it, and you know, I was typical housewife, cook, and then taking care of stuff. So I just went in the house, and it was just when the sun was going down when this happened. And I lived kind of in the woods area, but this guy had, like I say, a big long concrete driveway that my kids would play on. Well, that evening though, I want you to know, God will strike me dead. But it is the truth. We had a big picture window in the house, and that guy was a doctor that lived up on this hill, and he would come home late of the night. Well, I heard a strange sound, and I went to that picture window, and I looked out in my yard, and I could see the car lights of him coming up the road, and right there, I have never, I never, I always thought it was a joke. Werewolves were a joke, but I saw this thing that had a huge back, and when it turned its head around, it had a snout at least a foot and a half long on it. Wow! Its body, body was huge. I never, I have never seen anything like that. And you mentioned about UFOs. There were some weird lights that we'd seen just prior to me seeing this. It scared me so bad. I ran in the back room and locked the door.
+Oh, okay. Hi, Linda. Hi, Art.
+
+[01:45:27] Art Bell:  
+Hi.
+
+[01:45:28] Caller 7:  
+I just want to tell you guys this story. It happened about 25 years ago with my children. My children would cross the road up and go up in this guy's driveway and play all the time. Well, one evening they came running in the house. They said, "Mom, we heard a werewolf."
+
+[01:45:51] Linda S. Godfrey:  
+Mm-hmm.
+
+[01:45:51] Caller 7:  
+I thought, "Well, now they've heard this weird dog, you know." And I went back outside, and I could hear it too. And it wasn't like a regular dog; it was very, very odd.
+
+[01:46:04] Linda S. Godfrey:  
+Hmm.
+
+[01:46:04] Caller 7:  
+Well, I didn't know what to think about it, and you know, I was typical housewife, cook, and then taking care of stuff. So I just went in the house, and it was just when the sun was going down when this happened.
+
+[01:46:18] Linda S. Godfrey:  
+Mm-hmm.
+
+[01:46:18] Caller 7:  
+And I lived kind of in the woods area, but this guy had, like I say, a big long concrete driveway that my kids would play on. Well, that evening though, I want you to know, God will strike me dead. But it is the truth. We had a big picture window in the house,
+
+[01:46:39] Linda S. Godfrey:  
+Mm-hmm.
+
+[01:46:39] Caller 7:  
+and that guy was a doctor that lived up on this hill, and he would come home late of the night. Well, I heard a strange sound, and I went to that picture window, and I looked out in my yard, and I could see the car lights of him coming up the road, and right there, I have never, I never, I always thought it was a joke. Werewolves were a joke.
+
+[01:47:02] Linda S. Godfrey:  
+Mm-hmm.
+
+[01:47:03] Caller 7:  
+But I saw this thing that had a huge back, and when it turned its head around, it had a snout at least a foot and a half long on it.
+
+[01:47:13] Art Bell:  
+Wow!
+
+[01:47:13] Caller 7:  
+Its bod- its body was huge. I never, I have never seen anything like that. And you mentioned about UFOs. There were some weird lights that we'd seen just prior to me seeing this. It scared me so bad.
+
+[01:47:29] Linda S. Godfrey:  
+Mm-hmm.
+
+[01:47:30] Caller 7:  
+I ran in the back room and locked the door.
 
 [01:47:32] Art Bell:  
 You said it made a sound. You said it made a sound. Can you describe that sound?

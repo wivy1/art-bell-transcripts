@@ -230,13 +230,13 @@ I think it's funny, and they shot themselves in the foot, and it's just going to
 Well, it's certainly it's going to cause a big problem with their slogan.
 
 [00:19:58] Caller 5:  
-Oh yeah, oh
+Oh yeah, oh yeah. I think-
 
 [00:19:59] Art Bell:  
-Yeah, big problem.
+Big, big problem.
 
 [00:20:01] Caller 5:  
-Right,
+Right. Thanks.
 
 [00:20:02] Art Bell:  
 Unfair and unbalanced, and all kinds of stuff. How can they keep him out? I honestly, honest God, I think it has something to do with the fact that he's got some revolutionary ideas. Some things that would cause perhaps the other candidates to be a little bit uncomfortable if they had to respond to it, that sort of thing. Don't we need a little bit of that in America from the high desert? I'm Art Bell. I'm warning you. The guest at the top of the hour is going to scare the hell out of you. I let me read you the letter that he wrote me, sent it here to the house along with his book. Dear Mr. Bell, been a fan of your show for years. Was on coast to coast about a year ago. My subject was a coming avian flu pandemic. It'll be here soon, and no one is prepared. I was with a team from the University of Arizona to go to Vietnam with a novel drug to use on the early flu victims. Unfortunately, three days before we were to leave, their government dropped off the radar screen for a month. When they reappeared, they said everything was fine here. There, rather, the virus is now in 90 countries and has mutated human to human in two countries. 300 million people to 1 billion people will die in the first year. The infrastructure will wink on and off for 12 to 18 months. 80% of our medications come from other countries and will not arrive. The virus kills 60% of the people from ages 20 to 40. That's 60%. President Bush has signed agreements with the UN to allow them to militarize the US and run it. I've written my book; it's enclosed. Because of its unique way of approaching what will happen and how to think about survival, I think it needs a little more coverage. Gary C. Ridenour, M.D. picked up the phone right away and called him. He'll be here at the top of the hour. If you can't stand bad news, you'll want to tune out. More open line calls in a moment. Okay, wildcard line four. You're on the air. Good morning.
@@ -356,10 +356,16 @@ That's quite possible. I think he does have a large support. I mean, he's a popu
 Crazy. You know, I would like to know what they're trying to do with chemtrails. Is it an attempt at climate modification? Is it an attempt at mass inoculation of some sort? In other words, what are they really? What do you think they're doing?
 
 [00:28:30] Caller 9 (Dave):  
-Well, I think it probably does have something to do with climate change. With what they think they're doing, probably is combating global warming. But you know, I tend to agree with the people who believe global warming is not caused by what we're doing, but by the sun, by under undersea volcanoes, perhaps, and things like that. I mean, we're definitely undergoing some warming, but I don't think the government should be up there, you know, putting all these chemicals in the air. I mean, what happened yesterday? It turned the entire sky by late afternoon was nothing but a white haze over the entire from one you know end to the other. But it was just constant day all day long. You could just if anybody would look up, they would just see them, you know, crisscrossing X's, giant plus signs, and they were just oh yeah,
+Well, I think it probably does have something to do with climate change. With what they think they're doing, probably is combating global warming. But you know, I tend to agree with the people who believe global warming is not caused by what we're doing, but by the sun, by under undersea volcanoes, perhaps, and things like that. I mean, we're definitely undergoing some warming, but I don't think the government should be up there, you know, putting all these chemicals in the air. I mean, what happened yesterday? It turned the entire sky by late afternoon was nothing but a white haze over the entire from one you know end to the other. But it was just constant day all day long. You could just if anybody would look up, they would just see them, you know, crisscrossing X's, giant plus signs, and-
+
+[00:29:12] Art Bell:  
+Gotcha.
+
+[00:29:12] Caller 9 (Dave):  
+They were just- Oh, yeah.
 
 [00:29:14] Art Bell:  
-Yeah. I know, sir. I've seen it here in the desert. You take a crystal clear day here in the desert. We have low humidity, and so generally, for the most part, you have beautiful dark blue skies. You can see forever, and then some number of years ago, we began to get these lack of a better name, chemtrails, and sure enough, it would slowly take what was a clear day and turn it into a an icky day. Icky is icky a word? Into an icky day, you know, kind of a haze covering what should be a blue sky, and I don't remember, as a child, that contrails ever did that sort of thing. They were there for a while and just sort of disappeared and went away. That's not what we have in our skies now. Remember, east of the Rockies, you're on the air. Good morning.
+Yeah. I know, I know, sir. I've seen it here in the desert. You take a crystal clear day here in the desert. We have low humidity, and so generally, for the most part, you have beautiful dark blue skies. You can see forever, and then some number of years ago, we began to get these lack of a better name, chemtrails, and sure enough, it would slowly take what was a clear day and turn it into a an icky day. Icky is icky a word? Into an icky day, you know, kind of a haze covering what should be a blue sky, and I don't remember, as a child, that contrails ever did that sort of thing. They were there for a while and just sort of disappeared and went away. That's not what we have in our skies now. Remember, east of the Rockies, you're on the air. Good morning.
 
 [00:30:16] Caller 10:  
 Oh, great.
@@ -419,10 +425,10 @@ Did they happen to mention how to decipher them so we could see for ourselves?
 Ah, the challenge of it was is for us to find it ourselves.
 
 [00:32:44] Art Bell:  
-Oh, well, you should have asked the key. The well,
+Oh, well, you should have asked the key. The-
 
 [00:32:50] Caller 11 (Tommy):  
-I only get about a minute and a half with them before they go because they know the government's keeping an eye on things.
+Well, I only get about a minute and a half with them before they go because they know the government's keeping an eye on things.
 
 [00:32:56] Art Bell:  
 Uh huh. All right. So the Grays think that it's religious graffiti from one of the other groups. Wildcard line, you're on the air. Hello.
@@ -842,7 +848,13 @@ But there were a lot of other people that I said that were incapacitated. It end
 Ebola is an interesting virus. It does the same thing we were talking about earlier, right? It's so lethal it just burns out.
 
 [01:07:21] Gary C. Ridenour:  
-Yeah, that's the thing is that the Ebola is the same thing. It gets loose in one area, it just kills the whole village, right? It's over. But our little avian friend. Just
+Yeah, that's the thing is that the Ebola is the same thing. It gets loose in one area, it just kills the whole village.
+
+[01:07:26] Art Bell:  
+Right.
+
+[01:07:26] Gary C. Ridenour:  
+And it's over. But our little avian friend just-
 
 [01:07:33] Art Bell:  
 Why? What I want to ask is why do you feel that the avian flu will mutate in the way you've described, and Ebola has not yet done so, or may not.
@@ -881,7 +893,13 @@ From the time you're exposed to H5N1 to the moment you begin getting sick, it wo
 Well, H5N1 was the 1918, and it came in three waves, and it came out of for some reason we think it came out of Asia, but where it really started cooking was in Kansas and in the military bases in Kansas, and It got over to it went from Fort Lewis and then it rode with the trains with the troops and of course in those days they shipped the chickens live until they were processed because they really didn't have a good way of freezing them and so forth in 1918. So the chicken containers went all over the country and things. Within a day or two of being exposed in 1917, people were starting to get sick. They called the three day flu, and then the second and third wave hit. By spring 1918, you could go down, you could be dead in just a few days.
 
 [01:11:51] Art Bell:  
-Yeah, when you say waves, you're talking about waves. So I don't know. You and I are in Nevada, for example. Right. So if this thing began to move, got going and began to move. You're suggesting it would come through, pass Nevada, get however many people sick it's going to, and then keep going. And what? Go around the world and then back to Nevada, or around the country and back to Nevada, or what?
+Yeah, when you say waves, you're talking about waves. So I don't know. You and I are in Nevada, for example.
+
+[01:11:58] Gary C. Ridenour:  
+Right.
+
+[01:11:58] Art Bell:  
+So if this thing began to move, got going and began to move. You're suggesting it would come through, pass Nevada, get however many people sick it's going to, and then keep going. And what? Go around the world and then back to Nevada, or around the country and back to Nevada, or what?
 
 [01:12:14] Gary C. Ridenour:  
 One of the fears is is that this may become the predominant flu for the next 10 or 15 years. That it may come in a wave and then disappear, and the next year come back in a stronger or less strong version.
@@ -1624,17 +1642,17 @@ Yeah, all the stuff that I've read, the homeopathic sector has been relatively q
 [02:05:58] Art Bell:  
 Are you talking about colloidal silver?
 
-[02:06:00] Caller 18 (Gary):  
-Colloidal
-
-[02:06:01] Gary C. Ridenour:  
-Silver,
+[02:06:00] Gary C. Ridenour:  
+Colloidal silver, yeah.
 
 [02:06:01] Caller 18 (Gary):  
-Yeah. That's what I use as colloidal silver.
+That's what I use is colloidal silver.
+
+[02:06:03] Gary C. Ridenour:  
+Yeah.
 
 [02:06:03] Art Bell:  
-Does that stuff really work? And if so, what does it really do?
+Is that- Does that stuff really work? And if so, what does it really do?
 
 [02:06:07] Gary C. Ridenour:  
 I don't know if it does anything, but I know one thing: you got to make sure you don't have any lead in it, because you can end up with lead poisoning. So you got to know who your manufacturer is. But silver in high concentrations, such as in a burn cream or silver nitrate, will stop bacteria from growing. I mean, Silvadene is a silver solution that some friends of mine invented, and nothing grows in Silvadene. I mean, that silver just prevents anything from growing.
@@ -2014,17 +2032,23 @@ I was wondering. I was thinking my theory on it would be that the fish would be 
 [02:30:39] Gary C. Ridenour:  
 Yeah. Well, the an antibiotic. The thing about an antibiotic is that an antibiotic goes into your system, and what it does is that it causes the bacteria. It kind of screws with the wall of the bacteria and allows the immune system to eat the bacteria. Antibiotics don't kill bacteria; your immune system does. So, if you have no immune system, antibiotics won't work at all. But I think that I try to stay away from the aquarium brand, and you can probably get your doctor to load you up on some pretty cheap.
 
-[02:31:16] Art Bell:  
-Okay, Tom in Dallas, Texas, you're on the air with Doctor Ridenour.
+[02:31:15] Art Bell:  
+Mm-hmm. Okay, Tom in Dallas, Texas, you're on the air with Doctor Ridenour.
 
 [02:31:21] Caller 30 (Tom):  
 Yes, I'd like to ask Doctor if this could be the logical end conclusion of microbial husbandry.
 
 [02:31:29] Gary C. Ridenour:  
-Define that a little bit more about microbial husbandry. I mean,
+Try- Let's define that a little bit more, microbial husbandry.
+
+[02:31:33] Caller 30 (Tom):  
+Well, you know what-
+
+[02:31:34] Gary C. Ridenour:  
+I mean-
 
 [02:31:35] Caller 30 (Tom):  
-What animal husbandry is?
+Know what animal husbandry is?
 
 [02:31:38] Gary C. Ridenour:  
 Oh yeah,

@@ -2516,10 +2516,7 @@ End-to-end.
 Yeah.
 
 [02:25:31] Art Bell:  
-Well, now I know more about rods than I wanted to know.
-
-[02:25:33] James A. Peters:  
-Maybe almost like-
+Well, now I know more about rods than I wanted to know, maybe.
 
 [02:25:34] Jose Escamilla:  
 Almost like a single-celled creature duplicating itself.
@@ -2653,8 +2650,11 @@ Have you seen the rods on the site, sir?
 [02:34:13] Caller 7:  
 No. Oh, actually, on your website, yes. Never seen them in real life. Really interested now. Was wondering if y'all had ever considered maybe I don't know how you would set up a low frequency type of machinery, but-
 
-[02:34:23] Jose Escamilla:  
-I tried it at the cave.
+[02:34:24] Art Bell:  
+Ah.
+
+[02:34:24] Caller 7:  
+tried it at the cave?
 
 [02:34:26] Art Bell:  
 Uh-huh.
@@ -2942,7 +2942,7 @@ I don't know if you're familiar with the name Charles Hickson, Art.
 No.
 
 [02:43:02] Caller 9 (Jerry):  
-Okay, he-
+Okay, he was-
 
 [02:43:02] Jose Escamilla:  
 Charles Hickson.
@@ -3302,10 +3302,7 @@ That's right. There's no denying.
 But have you tried a thermal imaging or possibly you know like an infrared?
 
 [02:52:24] Art Bell:  
-Yeah, night vision.
-
-[02:52:25] Caller 11:  
-How about night?
+Yeah, night vision. How about night vision?
 
 [02:52:25] James A. Peters:  
 I'll take that one.
@@ -4222,8 +4219,11 @@ Yeah, yeah, we should meet up, and I'll show you. I'm here in the Valley too, as
 [03:27:34] Art Bell:  
 All right, well then there you are. So skyfish at `pacbell.net` will get you guys together.
 
-[03:27:39] Caller 19 (Hollywood Bob):  
-Yeah, great to see that. Okay, I'm going to go through that link then.
+[03:27:39] James A. Peters:  
+Yeah, great to see that. And Art, that brings up a good point.
+
+[03:27:40] Caller 19 (Hollywood Bob):  
+Okay, so I have to go through that link then?
 
 [03:27:42] Art Bell:  
 Ah, yeah, just email them at that address, Skyfish at pacbell dot net. Pass a phone number and they'll call you. Obviously, first-time caller line. As time passes quickly, I'm afraid you're on the air with the Rod guys.
