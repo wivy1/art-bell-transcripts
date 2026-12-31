@@ -559,12 +559,18 @@ Try me.
 All right. In 1993, there was a core collapse of our sun. It was caused by a massive amount of sodium-22.
 
 [00:38:22] Art Bell:  
-Wait a minute. In '93, there was a collapse of our sun
+Wait a minute. In '93, there was a collapse of our sun?
 
 [00:38:27] Caller 5 (Dan):  
-Core collapse, reaction zone.
+Core collapse.
 
 [00:38:29] Art Bell:  
+Nobody-
+
+[00:38:29] Caller 5 (Dan):  
+Reaction zone.
+
+[00:38:30] Art Bell:  
 But nobody noticed.
 
 [00:38:31] Caller 5 (Dan):  
@@ -931,7 +937,19 @@ Yeah, but you know something, Philip. Whether it's billions of years or 1,800 ye
 Well, you know that's true, and I mean that's just one view, and that's just Nostradamus's view, and he's not always right on his dates. Maybe it is sooner. He also talks about a huge meteor the size of a mountain, one square mile in circumference, that crashes in the Aegean Sea and sends 900-foot tidal waves up the Arno Valley into Florence, and they splash over Mount Olympus.
 
 [01:16:36] Art Bell:  
-Wow! Wow! That could happen any time. Yeah, we could be hit any time. We know only a small fragment of the number of real killers out there, rocks that are sailing by us, and we're not going to get any warning. I mean, they're always talking about having warning, and they make movies about it and all the rest of it. We're not going to get any warning. Most times, scientists report in the newspaper Earth had a close encounter last Thursday, and that's the first they knew of it.
+Wow! Wow!
+
+[01:16:38] John Hogue:  
+That could happen any time.
+
+[01:16:41] Art Bell:  
+Yeah, we could be hit any time.
+
+[01:16:43] John Hogue:  
+Yeah.
+
+[01:16:44] Art Bell:  
+We know only a small fragment of the number of real killers out there, rocks that are sailing by us, and we're not going to get any warning. I mean, they're always talking about having warning, and they make movies about it and all the rest of it. We're not going to get any warning. Most times, scientists report in the newspaper Earth had a close encounter last Thursday, and that's the first they knew of it.
 
 [01:17:07] John Hogue:  
 Yeah.
@@ -1840,7 +1858,7 @@ First off, let me give one prophecy of Nostradamus that will click with John, I'
 Sure.
 
 [02:28:05] Caller 10:  
-I am Aries. I was born on Thursday, April the 11th, 1940. My mother is born January the 20th, 1918. My father was born July the 18th, 1914. Those are keys for you to understand about my holy day, which is Thursday, and my Aries ram
+I am Aries. I was born on Thursday, April the 11th, 1940. My mother is born January the 20th, 1918. My father was born July the 18th, 1914. Those are keys for you to understand about my holy day, which is Thursday, and my Aries ram sign.
 
 [02:28:36] Art Bell:  
 Does any of this mean anything to you, John?

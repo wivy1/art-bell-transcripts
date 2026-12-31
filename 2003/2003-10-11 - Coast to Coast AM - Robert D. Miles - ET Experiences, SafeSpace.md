@@ -184,7 +184,7 @@ That's right.
 And there's nothing left for you. That's it.
 
 [00:31:31] Caller 2:  
-You know, I really feel that the crime that's been committed here is that he failed to be treated adequately because he's been able to perform his job as a talk radio host exemplarily. There's no way that you can. All those days he's been on the air, he wasn't under the influence. He was adequately medicated. The crime he supposedly committed is he chose to medicate himself more than what was prescribed.
+You know, I really feel that the crime that's been committed here is that he's failed to be treated adequately because he's been able to perform his job as a talk radio host exemplary. There's no way that you can. All those days he's been on the air, he wasn't under the influence. He was adequately medicated. The crime he supposedly committed is he chose to medicate himself more than what was prescribed.
 
 [00:31:56] Art Bell:  
 Well, well, he got hooked. He got hooked. I mean, it does happen. He got hooked.
@@ -196,7 +196,7 @@ It can happen.
 Yeah, it can happen.
 
 [00:32:04] Caller 2:  
-If you're in pain, they say that technically, I mean, while you're physically dependent on it, the psychological addiction isn't there, and that's why I think what's happened is he wasn't adequately medicated by a physician.
+But if you're in pain, they say that technically, I mean, while you're physically dependent on it, the psychological addiction isn't there, and that's why I think what's happened is he wasn't adequately medicated by a physician.
 
 [00:32:18] Art Bell:  
 Yeah, I could not agree more. Thank you. I couldn't agree more. People in pain in America have been woefully undermedicated for real pain, and the reason for that is the DEA, and of course they've got a job, and they've got the drug war, right? They've got the drug war, and as part of the drug war, they watch what physicians do, and physicians who prescribe too much pain medication get in trouble. So you just it's just you can't imagine, really, honestly, you can't imagine how awful it is. Now, for the new listeners at WABC, that's great for you, newbies in New York, to the program since its return about an hour ago. I my back is significantly better. I opted not to have back surgery because, frankly, the doctor sat down and told me, man, man, that was about a fifty-fifty chance of success. You'll notice in the story about Rush, it said unsuccessful back surgery. Well, in my case, they said about a 50% chance that it would not turn out well. And the downside of not well would be being crippled for the rest of your life, not being able to walk. And so when you balance that in your head, like you do Las Vegas odds about various things, right? You think, well, horrid, intractable pain on this side, and maybe crippled for the rest of my life on this side. I think I'll wait for this surgery, and that's what I did. But then you require pain management of some sort because it is pretty horrible. So you know, he's a human. You can understand how that kind of thing would happen, how people would get hooked. That's just how it is. But I mean, it's really an intractable, horrible pain that people have had it. Know what the others don't and just can't. West of the Rockies, you're on the air. Hi.
@@ -352,13 +352,13 @@ But I can tell you one thing.
 There were a large number of things that Ed Dames hit right on the money, and some that are time sensitive. That is not such a good function of remote viewing. They have a very hard time with timelines because he sees something that occurs that has not yet occurred. Doesn't mean that it's not going to occur, sir.
 
 [00:41:59] Caller 6 (Brian):  
-Well, he did say that soon after the Gulf War started, North Korea would set off a nuke somewhere. And he said in his
+Well, he did say that soon after the Gulf War started, North Korea would set off a nuke somewhere. And he said in his book
 
 [00:42:06] Art Bell:  
-No no no no no no no way.
+No, no, no, no, no. No, no, wait, no.
 
 [00:42:07] Caller 6 (Brian):  
-He said this to George Noory about three months, four months ago.
+Yes, he did. He said this to George Noory about three months, four months ago.
 
 [00:42:10] Art Bell:  
 Okay, well that may be, but again, it's timelines. What he has said specifically is that North Korea would be the first power to use a nuclear weapon in anger since the Second World War. That's what Ed Dames said. And the likelihood of his being right, particularly in view of recent news, I would say, is higher than ever. From the High Desert, I'm Art Bell, and this is Coast to Coast AM back on the air in New York City.
@@ -891,7 +891,7 @@ No, she wasn't.
 No, so you're by yourself.
 
 [01:11:38] Robert D. Miles:  
-I'm by myself.
+I'm by myself, Art.
 
 [01:11:38] Art Bell:  
 A typical day at LaGuardia, huh?
@@ -906,7 +906,7 @@ All right, so
 Not hardly.
 
 [01:11:42] Art Bell:  
-Do were you supposed to go to any counter?
+You... Do... were you supposed to go to any counter?
 
 [01:11:48] Robert D. Miles:  
 No, I well, I was. You know, she didn't give me detailed instructions, and honestly, I, you know, I've thought about it a jillion times since that time, and all I can say is that I believe that possibly I was in another dimension, and I believe that because I feel like what I was doing and what was going on on that dimension was overlaid over the existing activity that was going on in what we would call our three or four dimensional universe.
@@ -1916,9 +1916,6 @@ The worst, but they can also prepare for the better. I mean, what- People out th
 [02:07:26] Art Bell:  
 Well, maybe, Maybe you have not yet convinced me that you have the answers. You sort of like a politician, Robert, who I don't know has it's like you know the promises, a chicken in every basket, and it sounds so good. The world will get together and we'll all live together and make you know food that is grown in just the right way and eat right and do all the rest of this sort of stuff. But I don't know. I just don't know. We'll be back.
 
-[02:08:14] Unknown Speaker 1:  
-Find
-
 [02:09:07] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
@@ -2079,10 +2076,28 @@ Right. Well, Laurence Gardner in his book,
 Yeah,
 
 [02:16:36] Robert D. Miles:  
-*Lost Secrets of the Sacred Ark* talks about how you know down through the antiquity, you know, you have to ask yourself why did all these pharaohs surround themselves with gold? What about this arm, the monatomic gold?
+*Lost Secrets of the Ancient Ark*
+
+[02:16:38] Art Bell:  
+Right.
+
+[02:16:38] Robert D. Miles:  
+Talks about how you know down through the antiquity, you know, you have to ask yourself why did all these pharaohs surround themselves with gold? What about this ORME, the
+
+[02:16:50] Art Bell:  
+Oh-
+
+[02:16:50] Robert D. Miles:  
+Monoatomic gold
 
 [02:16:52] Art Bell:  
-All right. Yeah, I'll give you. I'll give you this. I'll give you this, Robert. Listen, gold is, and every human I think can relate to this. I don't consider myself gold crazy, but when you hold a gold coin in your hand, or you hold us a solid gold chunk in your hand. There's something that can't even be explained about the reaction that human beings have to that. It is like there's some ancient, buried something about gold that puts it in a separate category. You can hold gold and it feels ooh so special. So there is that.
+All right. Yeah, I'll give you that. I'll give you this.
+
+[02:16:54] Robert D. Miles:  
+Research that is occurring now?
+
+[02:16:56] Art Bell:  
+I'll give you this, Robert. Listen, gold is, and every human I think can relate to this. I don't consider myself gold crazy, but when you hold a gold coin in your hand, or you hold us a solid gold chunk in your hand. There's something that can't even be explained about the reaction that human beings have to that. It is like there's some ancient, buried something about gold that puts it in a separate category. You can hold gold and it feels ooh so special. So there is that.
 
 [02:17:36] Robert D. Miles:  
 Yeah, and I invite your listeners to you know do some research that's being done you know like by Hal Puthoff and by other individuals on the power of this monoatomic gold and the fact that it's been used in ancient civilizations down since recorded time, and we as individuals you know have a requirement for gold within our system to be able to help make, if you would, the vibrational leap into some of these other dimensions, and a lot of this information I think will be forthcoming in the future because science is working on it now. The quantum physicists are dealing with it, you know, on a day-to-day basis, and they're discovering that it has amazing properties.
@@ -2469,13 +2484,31 @@ All right. One of the things that by selling my book and hopefully the productio
 So clearly, right now, you're saying that all of the capital from the book and from the movie-should there be one-you're saying publicly right now, all of that would go into the building of the ship.
 
 [02:41:13] Robert D. Miles:  
-Well, probably not all of it because you know it takes money for to live on and expenses and operations and all those kind of things. But
+Well, probably not all of it
+
+[02:41:15] Art Bell:  
+Ah.
+
+[02:41:15] Robert D. Miles:  
+Because you know it takes money for
+
+[02:41:16] Art Bell:  
+Expenses.
+
+[02:41:16] Robert D. Miles:  
+To live on and
+
+[02:41:17] Art Bell:  
+Yes.
+
+[02:41:17] Robert D. Miles:  
+Expenses and operations and all those kind of things.
 
 [02:41:21] Art Bell:  
-After the basics,
+But after the basics,
 
 [02:41:22] Robert D. Miles:  
-That's my committed purpose.
+But that's my committed purpose.
 
 [02:41:23] Art Bell:  
 After the basics, the rest of it goes to the ship
@@ -2699,13 +2732,13 @@ Okay,
 You should turn it off. It'll confuse you. You believe you met him, and we don't have a lot of time here, sir. So if you have questions, fire away.
 
 [02:47:51] Caller 13 (Bruce):  
-Okay, I met him 20 years ago, and I want to approach the issue about your cynicism about his oh socialism and well,
+Okay, I met him 20 years ago, and I want to approach the issue about your cynicism about his, oh, socialism and
 
 [02:48:08] Art Bell:  
-The lady called and reflected on the fact that it sounded socialist.
+Well, the lady called and reflected on the fact that it sounded socialist. That's what she said.
 
 [02:48:12] Caller 13 (Bruce):  
-That's right. But anyway, I met him in San Diego, and I was living on a boat. I'm also a sailor, and he was a very warm person. And he actually influenced my life by making me a little less cynical about possibilities. And I can fully appreciate his. I don't know about his experience, his extraterrestrial experience, but I do know that he was a very positive person and gave me a vision of hope.
+Oh, right. But anyway, I met him in San Diego, and I was living on a boat. I'm also a sailor, and he was a very warm person. And he actually influenced my life by making me a little less cynical about possibilities. And I can fully appreciate his. I don't know about his experience, his extraterrestrial experience, but I do know that he was a very positive person and gave me a vision of hope.
 
 [02:48:46] Art Bell:  
 Well, he is. That is what he does. He gives visions of hope, and he's a very positive person. A whole lot more positive than I am.

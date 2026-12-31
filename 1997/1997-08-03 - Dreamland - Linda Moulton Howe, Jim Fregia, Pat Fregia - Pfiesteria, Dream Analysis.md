@@ -50,10 +50,10 @@ People were coming up and saying that they were seeing more dead fish. I'd say o
 Now, when you look at these lesions, can you describe for us what you're seeing?
 
 [00:17:40] Mike Halpern (recording):  
-Well, the lesions are how would you describe it? You know, from the mouth back to the end of the fish, running horizontally throughout the fish. Some of their fins are destroyed, and the lesions are pretty striking. Are
+Well, the lesions are how would you describe it? You know, from the mouth back to the end of the fish, running horizontally throughout the fish. Some of their fins are destroyed, and the lesions are pretty striking, and-
 
 [00:17:58] Linda Moulton Howe (recording):  
-They round sores that are bleeding?
+Are they round sores that are bleeding?
 
 [00:18:01] Mike Halpern (recording):  
 No, they're not ulcerated. They're just lesions, great white lesions throughout the fish, going like I said, you know, going from like the mouth to the tail.
@@ -752,7 +752,13 @@ I just saw it yesterday, and it's still having a rather profound experience on m
 Yes.
 
 [01:19:14] Art Bell:  
-Oh, and it's one of the good answer.
+Oh.
+
+[01:19:14] Pat Fregia:  
+Yes, and it's one of the-
+
+[01:19:15] Art Bell:  
+Good answer.
 
 [01:19:16] Pat Fregia:  
 One of the things that frequently we don't talk about, but yes, and for many, many years. And the interesting thing about this is that I have documented probably close to different cases of people that have had, and I am very reluctant to call these dreams. I refuse almost now to do that, to recall these experiences and to relate them. And they have returned with phenomenal, phenomenal information that I don't think they have just creatively come from their subconscious mind. I think they were given this information. For example, one woman was given information about a new gland that is in the body that is going to help us move into this next millennium and to survive these coming earth changes and events. Another woman was given information about. She's a nurse, by the way, was given information about a change in the DNA, and the importance of the first three weeks of pregnancy for women, to keep this DNA from mutating, so to speak.
@@ -1316,7 +1322,7 @@ Hi.
 I have. I had a question in mind when I first called, and now listening to this conversation after the top of the hour, I have another question.
 
 [02:16:18] Art Bell:  
-Sorry, bye.
+So have I.
 
 [02:16:19] Caller 6:  
 Okay, my first question is. Only up until recently, I've never had so-called recurring dreams. You know the where, people talk about they have the same dream over and over.
@@ -1511,19 +1517,37 @@ That would be a problem for Memphis. All right, you two hold tight. We're at the
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [02:30:43] Art Bell:  
-It is on Art my guests are Jim and Pat Fregia, and they are the dream team, and they interpret dreams. But really, we've been talking about a lot more this evening, and we will continue to do all of that in just a moment. I want to remind everybody there's a bunch of new stuff up on the website, so by all means go take a look. I'm going to be doing that as soon as I'm off the air. I understand there are two quite remarkable new crop circle formations that have just arrived. Let's talk about real levitation. The Levitron is an incredible device that actually levitates, a fiendishly addictive toy for all ages, a game, a puzzle, a scientific marvel all rolled into one, and it comes with a free instructional video that's already turned thousands, ages seven to ninety, into Levitron masters. Get the amazing Levitron for only $35 plus shipping by calling 1-800-275-2877. But that's not all. Now the Super Levitron. It uses rare earth magnets to fly twice as high. And coming soon, the new Levitron Perpetuator that can keep your Levitron going forever. And listen, for one week only as a special introductory offer, you can get a Super Levitron and a Perpetuator together, plus the video and one of the new handheld electric starters, at the $165 total value for just $130, delivered anywhere in the U.S. What a deal! So call now 1-800-275-2877. That's 1-800-275-2877. Levitron. Well, all right, here we go. Once again, back to my guest Pat and Jim Fregia. Are you two there?
+It is. I'm Art Bell. My guests are Jim and Pat Fregia, and they are the dream team, and they interpret dreams. But really, we've been talking about a lot more this evening, and we will continue to do all of that in just a moment. I want to remind everybody there's a bunch of new stuff up on the website, so by all means go take a look. I'm going to be doing that as soon as I'm off the air. I understand there are two quite remarkable new crop circle formations that have just arrived. Let's talk about real levitation. The Levitron is an incredible device that actually levitates, a fiendishly addictive toy for all ages, a game, a puzzle, a scientific marvel all rolled into one, and it comes with a free instructional video that's already turned thousands, ages seven to ninety, into Levitron masters. Get the amazing Levitron for only $35 plus shipping by calling 1-800-275-2877. But that's not all. Now the Super Levitron. It uses rare earth magnets to fly twice as high. And coming soon, the new Levitron Perpetuator that can keep your Levitron going forever. And listen, for one week only as a special introductory offer, you can get a Super Levitron and a Perpetuator together, plus the video and one of the new handheld electric starters, at the $165 total value for just $130, delivered anywhere in the U.S. What a deal! So call now 1-800-275-2877. That's 1-800-275-2877. Levitron. Well, all right, here we go. Once again, back to my guest Pat and Jim Fregia. Are you two there?
 
-[02:32:36] Pat Fregia:  
+[02:32:36] Jim Fregia:  
 Yeah.
 
 [02:32:37] Art Bell:  
-All right, good. Ready to go? All right. We've suddenly got a little bit of hum on the telephone.
+All right, good.
 
-[02:32:44] Pat Fregia:  
-That changed phones. Maybe go back to the other.
+[02:32:38] Jim Fregia:  
+Ready to go.
+
+[02:32:39] Art Bell:  
+All right. We've suddenly got a little bit of hum on the telephone.
+
+[02:32:44] Jim Fregia:  
+Pat changed phones. Maybe we go back to the other.
 
 [02:32:46] Art Bell:  
-Yep. Think we better go back to the other one, whatever the other one is. How is that? Ah, infinitely better. Okay. How about that? Ah, that's quite all right. East of the Rockies, you're on the air with the Dream Team. Where are you calling from, please?
+Yep. Think we better go back to the other one, whatever the other one is.
+
+[02:32:50] Jim Fregia:  
+How's that?
+
+[02:32:51] Art Bell:  
+Ah, infinitely better.
+
+[02:32:53] Jim Fregia:  
+Great. Okay. Sorry about that.
+
+[02:32:56] Art Bell:  
+That's quite all right. East of the Rockies, you're on the air with the Dream Team. Where are you calling from, please?
 
 [02:33:00] Caller 9:  
 Ah, yeah, Charlotte area.
@@ -1910,7 +1934,13 @@ I see.
 Battery ran out. No, I think that the I think the lady is very gifted, frankly, and I think it's extremely important that she develop these gifts. We've had people tell us that, well, I don't want all this bad news. Well, whether you want it or not, if you can get information of this sort, you should continue encouraging it.
 
 [02:49:40] Art Bell:  
-All right, we've got again. And record it. We've got a big old hum on the line, but let's go back to the wild card line and take one more call. You're on the air with the Dream Team. Hello.
+All right, we've got again a-
+
+[02:49:41] Pat Fregia:  
+And record it.
+
+[02:49:42] Art Bell:  
+And record- We've got a big old hum on the line, but let's go back to the wild card line and take one more call. You're on the air with the Dream Team. Hello.
 
 [02:49:49] Caller 13:  
 Hello.
@@ -1934,10 +1964,10 @@ It was.
 I was in it in my house that not that I'm in now. I had a couple come over to visit. And I said, you know, this house doesn't feel right. So she has a real knack for decorating and such, so she starts rearranging furniture and it starts feeling better. She goes down to the basement to find other things to decorate with, and the house is starting to feel cold and windy inside. Windows rattling. We, she's taking too long, and we go down to the basement to find her. My daughter gets to her first and says, "You don't want to come down here." She finds this young friend of ours decapitated in our basement. The husband starts to faint, and we catch him. We all go back upstairs, and the windows are rattling, and demons. I mean, I can see their faces are flying at the windows, and it gets cold and windy, and we're hanging on to each other, and there are a lot more people that come in here, and the only thing that could pull me out of this dream was I woke up saying, the Lord protects this house, the Lord rules this house, and I kept saying it over and over. And when I woke up, I was saying it aloud, and that's the only thing that pulled me out of this horrid dream.
 
 [02:51:21] Pat Fregia:  
-All right, did this take place in the daylight or was it at dark? Could you tell whether this was daylight or odd?
+All right, did this take place in the daylight or was it at dark? Could you tell whether this was daylight or dark?
 
-[02:51:29] Caller 13:  
-I could see the faces, but it as the demons were flying at the windows, it kept getting darker. But yet the basement was like sunlight, daylight.
+[02:51:28] Caller 13:  
+Well, it was odd. I could see the faces, but it as the demons were flying at the windows, it kept getting darker. But yet the basement was like sunlight, daylight.
 
 [02:51:37] Art Bell:  
 All right, folks, we've got to cut it off here. I'm sorry, we're way short on time. Any comment for her?

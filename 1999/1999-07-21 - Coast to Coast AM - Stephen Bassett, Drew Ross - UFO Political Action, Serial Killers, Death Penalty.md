@@ -676,11 +676,11 @@ The only difference between what I'm talking, the main difference between what I
 [01:19:42] Art Bell:  
 Yeah, jail's a rough place.
 
-[01:19:43] Drew Ross:  
-A very difficult job.
+[01:19:42] Drew Ross:  
+Brush them off. They have a very difficult job.
 
-[01:19:44] Art Bell:  
-Jail's a rough place.
+[01:19:43] Art Bell:  
+That's right. Jail's a rough place.
 
 [01:19:46] Drew Ross:  
 Right.
@@ -1373,10 +1373,25 @@ To some of the other people who have commented tonight, I got to comment, Art. T
 Sure.
 
 [02:19:44] Caller 2 (Stephen):  
-The concept of the number of people who have been put to death by the state wrongfully - there are a great number of them, as the doctor is well aware. And yet, I mean, we just can't list the names, but there are certain websites that have that stuff. But I think most telling was that seminar several - was it earlier this year or late last year at Northwestern University, where they had almost two dozen people up there who had been released, having sat on death row and wrongfully convicted, and whose convictions were overturned or their convictions were challenged because of DNA evidence being able to use to prove conclusively that they weren't the guy. I mean, it's regardless of your passion about wanting to just eliminate people who do some of those most heinous things, it has to be tempered with the reality that sometimes is wrong. And I realize that in some of the cases I've handled myself, I was convinced beyond all doubt that my client ultimately was guilty of the offense for which they were charged. And you sit there and you kind of look straight in the face and, how the hell do you do this? But
+The concept of the number of people who have been put to death by the state wrongfully - there are a great number of them, as the doctor is well aware. And yet, I mean, we just can't list the names, but there are certain websites that have that stuff. But I think most telling was that seminar several - was it earlier this year or late last year at Northwestern University, where they had almost two dozen people up there who had been released, having sat on death row and wrongfully convicted, and whose convictions were overturned or their convictions were challenged because of DNA evidence being able to use to prove conclusively that they weren't the guy. I mean, it's regardless of your passion about wanting to just eliminate people who do some of those most heinous things, it has to be tempered with the reality that sometimes is wrong. And I realize that in some of the cases I've handled myself, I was convinced beyond all doubt that my client ultimately was guilty of the offense for which they were charged, and
+
+[02:20:50] Art Bell:  
+Mm.
+
+[02:20:50] Drew Ross:  
+Mm.
+
+[02:20:50] Caller 2 (Stephen):  
+You sit there and you just kind of look straight in the face, saying, "How the hell do you do this?"
+
+[02:20:54] Drew Ross:  
+Mm-hmm.
+
+[02:20:55] Caller 2 (Stephen):  
+But-
 
 [02:20:56] Art Bell:  
-Actually, I would rather look you straight in the face and ask you how the hell do you defend someone like that?
+Yeah, actually, I would rather look you straight in the face and ask you how the hell do you defend someone like that?
 
 [02:21:01] Caller 2 (Stephen):  
 That is the easiest question for a lawyer to answer, Art.
@@ -1397,10 +1412,22 @@ Yeah, go ahead. I'm sorry.
 It's irresistible for me to ask you because let's say that you're halfway through a trial of somebody who's been convicted of a blatant murder, walking into a 7-Eleven, putting a bullet through the guy's head or the gal's head, something like that, and you know they're guilty, and yet somehow you are able to locate some loophole through which this person can jump because of some error the police made, Miranda rights, or who the hell knows what. How can you live with yourself after assisting in the release of that person?
 
 [02:22:24] Caller 2 (Stephen):  
-Well, it's the greatest fallacy known to man. It's the Santa Claus is alive kind of thing. That isn't what happens. It is so seldom that that happens. But the question you must be asking is how do you justify criminal behavior on the part of the government? That's the real question. And then you have to ask the real question: is what is the percentage of times that, in spite of the fact that you can prove conclusively that the police officers violated the law, one has to remember it's not a loophole of the Constitution unless we hold the Constitution to have no value and that the Constitution is not a guideline by which we should run our-
+Well, it's the greatest fallacy known to man. It's the Santa Claus is alive kind of thing. That isn't what happens. It is so seldom that that happens. But the question you must be asking is how do you justify criminal behavior on the part of the government? That's the real question. And then you have to ask the real question: is what is the percentage of times that, in spite of the fact that you can prove conclusively that the police officers violated the law, one has to remember it's not a loophole of the Constitution unless we hold the Constitution to have no value and that the Constitution is not a guideline by which we should run our federal government.
 
 [02:22:59] Art Bell:  
-No, it has great value. I simply - I didn't ask that. What I asked was how you could live with yourself.
+No, it has great value.
+
+[02:23:01] Caller 2 (Stephen):  
+Great value.
+
+[02:23:01] Art Bell:  
+I simply- it was- I didn't ask that. What I asked
+
+[02:23:05] Caller 2 (Stephen):  
+No.
+
+[02:23:05] Art Bell:  
+Was how you could live with yourself.
 
 [02:23:06] Caller 2 (Stephen):  
 Well, but you have to ask the question: is whether or not that really happens. The fact of the matter is, is that if that officer or the government does engage in illegal conduct, and you're able to establish it. The real question, Art, is when - how many times do the judges have the strength of character to say that conduct is wrong, and as a consequence, we're going to engage in some sort of remedial act, which may be to exclude certain evidence? It happens so rarely that it's like plane crashes. It makes the news when it happens, not when it doesn't happen.
@@ -1451,7 +1478,19 @@ My fill in the blanks, is wrongfully convicted. Can you please help?" I mean, yo
 Well, I was asking you about a rare thing as well. It is what you stipulated was rare, and I was asking how you would handle that. How during the course of a case, once you became convinced that you were about to do something, prove something that's going to get somebody who has killed and will probably kill again, put back on the street. That's a tough question. Can you answer?
 
 [02:25:32] Caller 2 (Stephen):  
-It is a darn tough question, Art, and the answer is based once again in your basic faith in that. A, if you don't stand up for the Constitution, if you don't stand up for the system, and it's not the system just to say the system, but a system that actually is checks and balances on what can be an overly oppressive government. How do you protect society? I mean, the what is that old saying? They came for the Jews, I wasn't a Jew, so they - because I didn't stand for line, you know that whole thing. It's the same thing. At some point, a lawyer, whether it be you know a schmuck like me or some big-time guy like F. Lee Bailey, somebody has to say you can't go beyond this line. If you don't draw the line there, then they're at your door in your house, going into your bedroom. And the Constitution, as defined currently by the federal government, by I'm sorry, by the federal Supreme Court-
+It is a darn tough question, Art, and the answer is based once again in your basic faith in that. A, if you don't stand up for the Constitution, if you don't stand up for the system, and it's not the system just to say the system, but a system that actually is checks and balances on what can be an overly oppressive government. How do you protect society? I mean, the what is that old saying? They came for the Jews, I wasn't a Jew, so they-
+
+[02:26:01] Drew Ross:  
+Mm.
+
+[02:26:01] Caller 2 (Stephen):  
+Because I didn't stand for line, you know, that whole-
+
+[02:26:03] Drew Ross:  
+Mm-hmm.
+
+[02:26:05] Caller 2 (Stephen):  
+It's the same thing. At some point, a lawyer, whether it be you know a schmuck like me or some big-time guy like F. Lee Bailey, somebody has to say you can't go beyond this line. If you don't draw the line there, then they're at your door in your house, going into your bedroom. And the Constitution, as defined currently by the federal government, by I'm sorry, by the federal Supreme Court-
 
 [02:26:26] Art Bell:  
 You know, I absolutely have sympathy and completely agree with all of your arguments. But my question was a very personal question for you, and I'd still like an answer. I mean, when you know your guy has killed and you're about to get him released and he's going to kill again, how do you, as a human being, handle that? Do you go home and sort of lay the Constitution on your lap and you're comforted, or do you face the reality that you're cutting somebody loose who is about to take another life?

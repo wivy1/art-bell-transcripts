@@ -1380,7 +1380,7 @@ Yeah, well, I don't know, but there were people up there, and the health authori
 Sure.
 
 [00:46:37] Caller 10 (Mark):  
-Trying to figure out exactly what that was and how come it did jump species from the first infected mass of horses into the human trainers that died from it.
+Trying to figure out exactly what that was and how come it did jump species from the first infected amount of horses into the human trainers that died from it.
 
 [00:46:49] Art Bell:  
 Yeah, you're darn right.

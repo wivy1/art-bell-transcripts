@@ -1187,13 +1187,13 @@ It is, it certainly is. Are you familiar with people like, for example, I've int
 Yes.
 
 [01:52:23] Art Bell:  
-Many times, four or five times, I don't know. He's been on Larry King. He's known nationally,
+Many times, four or five times, I don't know. He's been on Larry King. He's known nationally.
 
 [01:52:28] Gary E. Schwartz:  
-And
+Right.
 
 [01:52:28] Art Bell:  
-He claims to be able to communicate with the dead on a very regular, consistent basis.
+And he claims to be able to communicate with the dead on a very regular, consistent basis.
 
 [01:52:34] Gary E. Schwartz:  
 Right.
@@ -1916,10 +1916,10 @@ Okay. What we find out is when they do the process in the beginning, usually the
 Yes.
 
 [02:44:00] Caller 4:  
-And so to be able to release, you know, the attachment that is there that is actually holding the person down here on earth, you know, they go through the system, you know, this telepathy system that actually gives the energy from this person on earth to the person beyond that sort of puts them in an objective state. In other words, what it is is giving the objectivity. So,
+And so to be able to release, you know, the attachment that is there that is actually holding the person down here on earth, you know, they go through the system, you know, this telepathy system that actually gives the energy from this person on earth to the person beyond that sort of puts them in an objective state. In other words, what it is is giving the objectivity to-
 
 [02:44:24] Art Bell:  
-in trying to still dredge from you an answer, is your answer that most are in hell?
+All right, so in trying to still dredge from you an answer, is your answer that most are in hell?
 
 [02:44:30] Caller 4:  
 No, no, that's not it. You know, many times people actually discover that there is that distance that they are already. In other words, the person who is out there in the universe that we call the macroscopic universe, the open universe, is free. So they really don't have a lot of dependence on this person here on Earth, you see. And then the other thing that I wanted to ask you is the question about consciousness. The thing about consciousness is that consciousness deals with the brain and the senses. Now you are trying to attach consciousness to the spirit, and there is a difference.
@@ -2453,10 +2453,10 @@ Detroit. Okay, welcome.
 Welcome.
 
 [03:15:57] Caller 11:  
-Yeah, I wanted to ask the doctor what he thinks of the Philadelphia Experiment and Madman Marcum experiment
+Yeah, I wanted to ask the doctor what he thinks of the Philadelphia Experiment and Madman Marcum experiment, experiments.
 
-[03:16:05] Art Bell:  
-experiments. He wouldn't. his works are wouldn't lead him to comment on either one, really.
+[03:16:06] Art Bell:  
+He wouldn't- his works are- wouldn't lead him to comment on either one, really.
 
 [03:16:13] Caller 11:  
 Okay, all right. I just caught the last few minutes of your program. I thought you were also talking about time travel along

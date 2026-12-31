@@ -428,7 +428,7 @@ I want you to be able to take some calls, some questions from the audience. Are 
 Yes, I am. But I also wanted to mention that this information is all contained in my book.
 
 [00:18:28] Art Bell:  
-All right, we'll get to your book after the break here and tell people how to get a hold of it. Stand by, Lee Shargel, Doctor is my guest, and he'll be back in a moment. I don't know. What do you make out of all this, folks? How many sources do you have to hear from, bringing roughly the same message? Before you begin to wonder, well, gee, could it possibly be true? I'm Art Bell, and this is C2C.
+All right, we'll get to your book after the break here and tell people how to get a hold of it. Stand by, Lee Shargel, Doctor is my guest, and he'll be back in a moment. I don't know. What do you make out of all this, folks? How many sources do you have to hear from, bringing roughly the same message? Before you begin to wonder, well, gee, could it possibly be true? I'm Art Bell, and this is CBC.
 
 [00:19:28] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -782,10 +782,10 @@ Okay. I'm from Duluth, Minnesota.
 Right.
 
 [00:35:45] Caller 7 (Will):  
-And I do have a doctorate in molecular genetics. I am, and this is a fact, the first person to write in black and white that was my doctoral thesis, the molecular genetic mechanism for production of variability in the light and heavy chains of immune globulins. I did this in the '60s, and that's how we fight viruses and bacteria. But a number of us, a reasonable large number of we, the people, some of us occasional listeners to and participants on various radio and TV talk shows, are beginning to raise a very important question: Is all this mysterious object with Hale-Bopp,
+And I do have a doctorate in molecular genetics. I am, and this is a fact, the first person to write in black and white that was my doctoral thesis, the molecular genetic mechanism for production of variability in the light and heavy chains of immune globulins. I did this in the '60s, and that's how we fight viruses and bacteria. But a number of us, a reasonable large number of we, the people, some of us occasional listeners to and participants on various radio and TV talk shows, are beginning to raise a very important question: Is all this mysterious object with Hale-Bob-
 
 [00:36:35] Art Bell:  
-Hale-Bopp? That's Hale-Bopp, sir. B O P P.
+Hale-Bipe? That's Hale-Bopp, sir. B O P P.
 
 [00:36:39] Caller 7 (Will):  
 Okay, thank you for correcting me. I apologize. All this hype being done sinister, evil purpose,
@@ -854,7 +854,7 @@ Yes. Well, the only thing I can say is that I'm sure that they're going to be co
 All right. Wildcard line, you're on the air with Doctor Shargel. Good morning.
 
 [00:38:48] Caller 9:  
-KQMS, Southern California.
+KQMS, Redding, California.
 
 [00:38:49] Art Bell:  
 Yes. Good morning.
@@ -1028,4 +1028,4 @@ I just told you, WFTL in Fort Lauderdale.
 Well, now I can listen.
 
 [00:42:07] Art Bell:  
-All right, now you can indeed. All right, we're going to break here. For more, we're going to do another hour with Dr. Lee Shargel. Interesting or what? You're listening to the C2C Radio Network.
+All right, now you can indeed. All right, we're going to break here. For more, we're going to do another hour with Dr. Lee Shargel. Interesting or what? You're listening to the CBC Radio Network.

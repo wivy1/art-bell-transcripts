@@ -241,7 +241,13 @@ So it's a very skewed number. It's the it's only the number where it says suspic
 All right. Let's move on then to what makes these disappearances so puzzling.
 
 [00:19:20] David Paulides:  
-So after reading thousands of reports and going over many, many articles and just grabbing anything we can, we started to find that certain things come out at you that are abnormal. And we first set the criteria at rural disappearances: no suspects on the case, the person can't have a history of mental illness, it can't be a voluntary disappearance, there's no evidence of an animal attack or human predation, and one of the biggies is lack of scent, and by the canines or the bloodhounds that came to the scene, they can't find a scent trail of the victim. Many, many of the times, the victim, if they're found alive or deceased, they're missing clothing or shoes. Depending on the geographical area they disappeared, boulder fields and berries are involved, and soon after the victim disappears, bad weather is often associated with the disappearance. If the victim is found, they're often found near creeks, rivers, and bodies of water, and the majority of the incidents occur in a time frame between 4 to 5 p.m. or slightly later. If the missing is located, they are often found unconscious or semi-conscious, and later on when they're questioned, the majority of time these victims can't remember what happened, where they went, or how they disappeared.
+So after reading thousands of reports and going over many, many articles and just grabbing anything we can, we started to find that certain things come out at you that are abnormal. And we first set the criteria at rural disappearances:
+
+[00:19:41] Art Bell:  
+Mm-hmm.
+
+[00:19:42] David Paulides:  
+No suspects on the case, the person can't have a history of mental illness, it can't be a voluntary disappearance, there's no evidence of an animal attack or human predation, and one of the biggies is lack of scent, and by the canines or the bloodhounds that came to the scene, they can't find a scent trail of the victim. Many, many of the times, the victim, if they're found alive or deceased, they're missing clothing or shoes. Depending on the geographical area they disappeared, boulder fields and berries are involved, and soon after the victim disappears, bad weather is often associated with the disappearance. If the victim is found, they're often found near creeks, rivers, and bodies of water, and the majority of the incidents occur in a time frame between 4 to 5 p.m. or slightly later. If the missing is located, they are often found unconscious or semi-conscious, and later on when they're questioned, the majority of time these victims can't remember what happened, where they went, or how they disappeared.
 
 [00:20:57] Art Bell:  
 Wow!

@@ -1112,7 +1112,7 @@ Well, mine is more like a statement. It's very unfortunate that we, the Western 
 Ah, but Fritz, you know I do it all the time.
 
 [01:17:47] Caller 4 (Fritz):  
-Well, but yes, the outdoor show. But I'm talking the major part of our civilization.
+Well, but yes, the Art Bell show. But I'm talking the major part of our civilization.
 
 [01:17:51] Art Bell:  
 It is true.

@@ -47,7 +47,7 @@ Well, I have in front of me a squib from Newsweek. As you know, I was inundated 
 All right.
 
 [00:09:25] Tom Van Flandern:  
-The first realization after looking at the raw images was that something had to be wrong because all you could see, even old ice, consisting of a couple of rocks placed on the lidra that looked like a comic or mock face, and anyone looking at that must wonder, was that what all the fuss was about? But this wasn't what we had seen in the Viking photos from 20 years ago. So the first task was to figure out where were the features in the Viking photo, and how had we been fooled?
+The first realization after looking at the raw images was that something had to be wrong because all you could see, even old ice, consisting of a couple of rocks placed on the lidra underneath that looked like a comic or mock face, and anyone looking at that must wonder, was that what all the fuss was about? But this wasn't what we had seen in the Viking photos from 20 years ago. So the first task was to figure out where were the features in the Viking photo, and how had we been fooled?
 
 [00:10:07] Art Bell:  
 Right.

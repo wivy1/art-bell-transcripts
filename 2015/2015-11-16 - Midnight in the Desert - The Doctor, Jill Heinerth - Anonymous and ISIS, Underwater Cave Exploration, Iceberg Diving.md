@@ -1288,13 +1288,13 @@ Yeah, so you know, we knew better than to ask someone if it was going to be okay
 That's right, and or come up with a bribe upfront.
 
 [01:23:25] Jill Heinerth:  
-Yeah, yeah. So my friend and I very quickly shimmy down this well shaft.
+Yeah, yeah. So my friend and I very quickly shimmied down this well shaft, and-
 
 [01:23:31] Art Bell:  
 Shimmy, shimmied?
 
 [01:23:32] Jill Heinerth:  
-Yeah. Yeah. So you know, climb down.
+Yeah. Yeah. So you know, climb down, and-
 
 [01:23:36] Art Bell:  
 You mean like one foot on one side and one foot on the other, and slowly going down, or what?
@@ -1612,7 +1612,13 @@ Yeah, that's absolutely what we do. You know, 20 years ago, water managers and s
 Right.
 
 [01:41:05] Jill Heinerth:  
-But now, you know, cave divers really are an important part of helping get that very real data. So we swim, you know, through the Earth's sponge, basically, and where we can't go, sometimes we'll use things like fluorescein dye and put that into places where we think we've got a conduit going in a particular direction, and then search for that dye in people's wells and other water supplies to really understand where everything's flowing.
+But now, you know, cave divers really are an important part of helping get that very real data. So we swim, you know, through the Earth's sponge, basically, and where we can't go, sometimes we'll use things like fluorescein dye and put that into places where we think we've got a conduit going in a particular direction, and then-
+
+[01:41:28] Art Bell:  
+Right.
+
+[01:41:29] Jill Heinerth:  
+Search for that dye in people's wells and other water supplies to really understand where everything's flowing.
 
 [01:41:36] Art Bell:  
 Out here, people say just follow the radiation. All right, so here's a question for you: Our oceans, Jill. You know, we're hearing that the health of the oceans is not good. We're hearing that there are what are called dead areas out in the middle of the ocean. There are shockingly cold areas in- on parts of our ocean. All kinds of strange things going on and a change underway, a sort of an earth change underway. How do you feel about that? What do you know?
@@ -1747,7 +1753,7 @@ Got that.
 And you're not seeing anything, and just sitting there on decompression. Suddenly, you know, the log beside me swam away.
 
 [01:50:29] Art Bell:  
-The log beside me.
+The log beside you.
 
 [01:50:30] Jill Heinerth:  
 Yeah, but I've also done quite a bit of work in the Florida Everglades, pretty up close and personal with big gators as well.

@@ -456,7 +456,13 @@ That's correct. You know, classical vampire
 It's not like that, is it?
 
 [01:02:09] David Weatherly:  
-Lore says that a vampire cannot cross the threshold unless it's invited. But the same is true of demons. You know, classical demonology says that a demonic entity or force has to have some type of invitation before it can come inside. These accounts-they are so creepy, Art, and they really-they hit the internet in the late '90s. There was a journalist out of Texas that had an encounter with these kids, and he's the one that sort of really started the modern wave, so to speak, of these accounts.
+Lore says that a vampire cannot cross the threshold
+
+[01:02:13] Art Bell:  
+I hear you.
+
+[01:02:14] David Weatherly:  
+Unless it's invited. But the same is true of demons. You know, classical demonology says that a demonic entity or force has to have some type of invitation before it can come inside. These accounts-they are so creepy, Art, and they really-they hit the internet in the late '90s. There was a journalist out of Texas that had an encounter with these kids, and he's the one that sort of really started the modern wave, so to speak, of these accounts.
 
 [01:02:54] Art Bell:  
 So, do you? Let me stop you. Do you believe you said it hit the internet? Do you believe that this is yet another internet-generated weirdness, or is it real?
@@ -1363,13 +1369,13 @@ And committed suicide. So that relates to kind of what you were saying too with 
 Listen, caller, we're running out of time. The show is ending.
 
 [02:18:49] Caller 15:  
-Of course, I understand, Art. Thanks for having me on.
+Of course, I understand. I understand. I understand, Art. Thanks for having me on.
 
 [02:18:52] Art Bell:  
 You're very welcome.
 
 [02:18:53] Caller 15:  
-Glad to have you back.
+Love it that you're back.
 
 [02:18:54] Art Bell:  
 Thank you. Yeah, I can't control the time. I'm sorry. So, David, the show is ending too soon. Just everything is jammed. Thank you so much for being here and scaring the hell out of me.

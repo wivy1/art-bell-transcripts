@@ -1675,6 +1675,9 @@ Wow!
 [02:22:06] Caller 12 (Diane):  
 And of course they just couldn't cut any off at all.
 
+[02:22:10] Art Bell:  
+Tom?
+
 [02:22:10] Tom Carey:  
 Is he a Roswell preacher?
 
@@ -1691,7 +1694,19 @@ And I'd love to give you my friend's name and number.
 Well, listen, don't do it here. Do you have the email address that we gave out?
 
 [02:22:26] Caller 12 (Diane):  
-Yes, I do, and I'll do that. I'll all right. I'll contact you by email.
+Yes, I do, and I-
+
+[02:22:27] Art Bell:  
+Okay.
+
+[02:22:27] Caller 12 (Diane):  
+I'll do that. I'll-
+
+[02:22:28] Art Bell:  
+All right.
+
+[02:22:28] Caller 12 (Diane):  
+Do th- I'll contact you by email.
 
 [02:22:31] Tom Carey:  
 This is interesting, Art, because I was looking for a preacher. There, we got a story of a Roswell preacher, just like she says, that had been called out to, you know, pray over the last rites, whatever, whatever was required. But I never could locate him, and there was a- I finally gave up when I did. I did locate him. He had passed away, and he's buried in Roswell.

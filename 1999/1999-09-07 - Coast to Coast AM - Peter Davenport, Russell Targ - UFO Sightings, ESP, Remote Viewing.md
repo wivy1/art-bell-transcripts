@@ -355,7 +355,13 @@ Anything in our skies that will hover over a silo and cause it to turn off or tu
 Yeah. And by the way, on the subject of national security, we now have, I think, oh, somewhere between six and eight reports, unconfirmed reports, of power failures or brownouts that occurred concomitant to that dramatic sighting over the northwest last Wednesday night, the 1st of September. One as far- and let me emphasize that I do not know the causes of these blackouts or brownouts. After all, they can occur at any time and often do, I'm sure. But there was a cluster of them in Utah, the one you had in Nevada. We even have an unconfirmed report that a major part of New Orleans experienced a blackout at first and then a brownout later on. We got a report from a newsman down there who called us to report it, and I've gotten a follow-up written report, so I suspect it's true. If anybody experienced that or if anybody knows the cause of it, we'd certainly like a written report. So,
 
 [00:43:52] Art Bell:  
-All right, the National UFO Reporting Center exists on donations, the kindness of the people out there, and if you could send a few bucks, it would be highly appreciated. We're about to give you an address. We also will give you a telephone number, so if you want to grab a piece of paper and pencil, we would both appreciate that. First, let us give you the address. It is- I've got it right here, Peter. Don't draw the breath. I'll do it.
+All right, the National UFO Reporting Center exists on donations, the kindness of the people out there, and if you could send a few bucks, it would be highly appreciated. We're about to give you an address. We also will give you a telephone number, so if you want to grab a piece of paper and pencil, we would both appreciate that. First, let us give you the address. It is- I've got it right here, Peter.
+
+[00:44:18] Peter Davenport:  
+Okay.
+
+[00:44:18] Art Bell:  
+Don't draw the breath. I'll do it.
 
 [00:44:19] Peter Davenport:  
 Go ahead.
@@ -860,7 +866,13 @@ The energy aspect is really so interesting in this. We all want to control energ
 So there's nothing wrong. In other words, you can't do anything precisely negatively with this energy, as we discussed earlier.
 
 [01:46:38] Russell Targ:  
-That's right. But the other side of-
+That's right. But the other-
+
+[01:46:39] Art Bell:  
+But-
+
+[01:46:40] Russell Targ:  
+The other side of-
 
 [01:46:40] Art Bell:  
 But you can read the market and you can make money?
@@ -1112,7 +1124,7 @@ Right.
 I've created so much mental noise for you. You now have a stored picture of those images. So even a great psychic would have a very hard time separating out which one you're going to see.
 
 [02:14:31] Art Bell:  
-All right. So
+All right. So with-
 
 [02:14:32] Russell Targ:  
 It's much easier to describe something of which you have no knowledge than something from a form set.
@@ -2104,7 +2116,13 @@ Well, either that, or you have to imagine, since these techniques have been avai
 Well, my vocabulary comes from Vedanta readings and from Course in Miracles.
 
 [03:26:08] Caller 10 (Mike):  
-Well, Course in Miracles, yeah. I'm also familiar with those teachings,
+Well, Course in Miracles, yeah. I'm also familiar with those teachings.
+
+[03:26:12] Russell Targ:  
+And I-
+
+[03:26:12] Caller 10 (Mike):  
+And I do-
 
 [03:26:12] Russell Targ:  
 But I have not read the AA material. I've never had the AA material in my hands.
@@ -2136,8 +2154,8 @@ Hi. This is Jim in Portland listening to KEX.
 [03:27:01] Art Bell:  
 Hi, Jim.
 
-[03:27:02] Caller 11 (Jim):  
-Sublime intersection of spirituality and science. I, you were talking about Carl Sagan earlier, and something hit me. You know, instead of you know, when people are trying to receive something, or I mean, the message, you know, the remote viewer. It's almost like you're better off with that little passive crystal radio set that doesn't plug into anything, rather than the high powered radio set that plugs into something. I mean, except you're talking about the human brain or the human-
+[03:27:01] Caller 11 (Jim):  
+Real sublime intersection of spirituality and science. I, you were talking about Carl Sagan earlier, and something hit me. You know, instead of you know, when people are trying to receive something, or I mean, the message, you know, the remote viewer. It's almost like you're better off with that little passive crystal radio set that doesn't plug into anything, rather than the high powered radio set that plugs into something. I mean, except you're talking about the human brain or the human-
 
 [03:27:35] Art Bell:  
 All right, this is going to take a little longer than we have. Can you hold through the break?

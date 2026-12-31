@@ -860,7 +860,7 @@ So we had a story recently by a lovely writer Leslie Stackel on "Is Anybody Out 
 Oh, no kidding!
 
 [01:24:05] Peter Gorman:  
-And I believe you were mentioned in that piece as one of a handful of you know people who actually have good syndication who are not to the right of center. And but in the same way, you know, you had a you spoke before about the environment, and that you know that's one of our key issues every couple of months, and then you know so many of the things that that come up for us in everyday life don't seem so countercultural now because they are the environmental movement is part and parcel of our life. We've got to separate our garbage, and you know what I but for us that remains a you know a key topic. So I'm
+And I believe you were mentioned in that piece as one of a handful of you know people who actually have good syndication who are not to the right of center. And but in the same way, you know, you had a you spoke before about the environment, and that you know that's one of our key issues every couple of months, and then you know so many of the things that that come up for us in everyday life don't seem so countercultural now because they are the environmental movement is part and parcel of our life. We've got to separate our garbage, and you know what I mean? But for us that remains a you know a key topic. So-
 
 [01:24:47] Art Bell:  
 I'm probably more of a libertarian than I am anything else, to be honest with you. I used to have fairly conservative leanings in some areas, socially pretty liberal, and then all of that sort of coalesced, and I sort of became more cynical about the government, and that sort of turned me into a libertarian.

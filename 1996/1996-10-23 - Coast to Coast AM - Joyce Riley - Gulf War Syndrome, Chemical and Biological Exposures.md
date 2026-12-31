@@ -731,7 +731,7 @@ I'm in La Grande, Oregon.
 Yes.
 
 [01:05:54] Caller 2:  
-Couple years ago, we had a weird disease that's pretty much like what Joyce Riley Riley is describing, a lot of us got really sick and we weren't exposed in any way to the Gulf War except that my best friend was inoculated with the typhoid vaccine because she was in the National Guard. Our doctors didn't know what to do about it and they treated us with tranquilizers and so forth. Some of us didn't get completely well. I still have MS type symptoms. I'm functional. It was about a year after, a year after receiving amoxicillin and Paxil and clonidine that I stopped being dizzy all the time and falling over and having some other problems. And now I've got the MS symptoms back again. What is going on?
+A couple years ago, we had a weird disease that's pretty much like what Joyce Riley is describing. A lot of us got really sick and we weren't exposed in any way to the Gulf War except that my best friend was inoculated with the typhoid vaccine because she was in the National Guard. Our doctors didn't know what to do about it and they treated us with tranquilizers and so forth. Some of us didn't get completely well. I still have MS type symptoms. I'm functional. It was about a year after, a year after receiving amoxicillin and Paxil and clonidine that I stopped being dizzy all the time and falling over and having some other problems. And now I've got the MS symptoms back again. What is going on?
 
 [01:06:47] Joyce Riley:  
 Well, caller, I have to tell you that what you're experiencing is what we are getting tremendous numbers of reports from both National Guard reservists and active duty individuals. Is that there is some reason, and I cannot say why it is, but these vaccinations and immunizations are creating problems that are very similar to MS. Now, again, I am not giving medical advice, but I am seeing large numbers of these individuals, and I don't know why. But you see, the drug I mentioned earlier, the drug Paxil, and you're being treated with Paxil. They are finding that they are chronic fatigue-like symptoms that go into MS symptoms. Yes, I believe there's a corollary, and I think it is time that the CDC investigate this and find out why, because there are innocent people all over the country that are being affected with this disease. And I applaud you for your stamina to keep after this. And I can only hope that this will help to bring it out as to what is really going on.
@@ -1064,10 +1064,10 @@ It was a nerve agent. And when we couldn't go in and get our guys on the ground 
 Yes, I have. Yes, I have.
 
 [01:26:25] Caller 5 (Fred):  
-Well, we would go in there, dust an area, land, pick up our people, and walk casually walk around and just shoot the bad guys in the head.
+Well, we would go in there, dust an area, land, pick up our people, and walk casually walk around and just shoot the bad guys in the head. And, uh-
 
 [01:26:38] Art Bell:  
-And nerve agent.
+Nerve agent.
 
 [01:26:40] Caller 5 (Fred):  
 It was a nerve agent to put everybody on the ground. I mean, you'd be choking and just totally incapacitated. And what I'd like to know, I've.
@@ -1376,7 +1376,7 @@ Yes, I have invoices that show the mode of transportation is Federal Express. So
 Well, I guess they carry things as UPS and others. I mean, they don't even know what's in it. They just they carry packages from point A to point B. I get FedEx here, Federal Express all the time, just about every day at my house. So west of the Rockies, you're on the air. Hi.
 
 [01:43:57] Caller 11 (Pat):  
-Hi, Art. This is Pat from Southern Oregon. And this is kind of a little bit off the subject in way, but kind of in the same way, same line of what you've been talking about about the government's capable of. I was drafted in 1968, and I became really aware when I was in infantry training in AIT that the people around me were very low on the intelligence scale, and so I kind of checked into it. I found out that these people all had the same prefix, the first two numbers of the prefix, of the U.S. number, and it meant that no way, shape, or form could these guys ever join the service or be in it. And they drafted these guys by hundreds of thousands, trained them like the most cowboys, gave them a rifle, sent them over there to get the heads blown off. And they had a code number on it and a code name. The code name was Operation Clean Sweep, but I can't remember what the code number was. But I've had this confirmed twice by two people that were in intelligence in the service, and they talked to me and they told me that that was really what that really went on. One was-
+Hi, Art. This is Pat from Southern Oregon. And this is kind of a little bit off the subject in way, but kind of in the same way, same line of what you've been talking about about the government's capable of. I was drafted in 1968, and I became really aware when I was in infantry training in AIT that the people around me were very low on the intelligence scale, and so I kind of checked into it. I found out that these people all had the same prefix, the first two numbers of the prefix, of the U.S. number, and it meant that no way, shape, or form could these guys ever join the service or be in it. And they drafted these guys by hundreds of thousands, trained them like it was cowboys and Indians, gave them a rifle, sent them over there to get the heads blown off. And they had a code number on it and a code name. The code name was Operation Clean Sweep, but I can't remember what the code number was. But I've had this confirmed twice by two people that were in intelligence in the service, and they talked to me and they told me that that was really what that really went on. One was-
 
 [01:44:47] Art Bell:  
 Well-
@@ -1403,10 +1403,25 @@ Yes.
 My husband was in Vietnam, and he has all the same problems that this man that called you has. And also, we just had a child that she's 15 months old now, and she only has one lung, and she has pulmonary stenosis in her right lung, and she her one lung that is functioning is not functioning normally. It's got small airways and stuff. And my husband, I was wondering that this disease with the Gulf War veterans sounds to be like a lot like what the Vietnam veterans are experiencing. And if there's anything anywhere that I could get in touch with anyone. If Joyce knows of anyone that I can get in touch with, that could tell me a little more, or my daughter's doctor, a little more about her case, because she is the only child that has been born with this type of deformity in her lungs that they know of. They cannot, and she was in Texas Children's Hospital. She's had the best doctors from Baylor College.
 
 [01:46:05] Joyce Riley:  
-Okay, I would tell you that you can call this one eight hundred number. It's the Gulf War Baby Registry, 1-800-313-2232. That is in Florida.
+Okay, I would tell you that you can call this one eight hundred number. It's the Gulf War Baby Registry, 1-800-313-2232. That's one eight hundred-
+
+[01:46:16] Caller 12 (Lori):  
+Is that the one in Florida?
+
+[01:46:17] Joyce Riley:  
+Uh, yes.
 
 [01:46:18] Caller 12 (Lori):  
-Yes, yes, I already did that. Okay, she's been registered for months, ma'am.
+Yes, I already did that.
+
+[01:46:19] Joyce Riley:  
+Okay.
+
+[01:46:20] Art Bell:  
+Oh, okay.
+
+[01:46:20] Caller 12 (Lori):  
+She's been registered for months, ma'am. Mm-hmm.
 
 [01:46:22] Joyce Riley:  
 Okay, well, we're finding, and if you will look in the special investigation that was done by Life Magazine, it tells about the Gulf War babies that have been born deformed. It's a color picture on the front that shows a child with no arms, no legs, and in there they discuss the babies that were born with some of their organs in the wrong place and something's missing. So, other than that, I really can't say. But you know, this has got to stop. You know, the experimentation that has gone on with our military is costing lives and costing heartache that most Americans know nothing about.

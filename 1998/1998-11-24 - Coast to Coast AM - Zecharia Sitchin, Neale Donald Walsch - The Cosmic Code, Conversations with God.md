@@ -202,10 +202,16 @@ Hard to imagine.
 Will we still be using screwdrivers? Will we still be using computers based on electronics, or will we, as the indication is, and I deal with it in my new book, will we use DNA for computing, for retaining and transmitting information? Will we be using metals that rust, or will we use biodegrading materials? So in order to answer or deal with this question, that we seek the evidence based on what we know. I sometimes say I show an illustration of two astronauts, two Anunnaki saluting a rocket ship. But I myself, if this were shown to me 50 or 100 years ago, I would say, well, they're two beings saluting a very large pencil. And if somebody would say, no, no, no, that's a rocket, I would say, what? A rocket? What's a rocket? So we are all, I myself included, we are captives of our technology. When the texts describe how the Anunnaki had or retained or kept their information on some tiny, tiny bits of something. I say, well, it's something like computer chips. But will we use computer chips half a million years from now? Will we use? I sometimes say it is really funny to me. All this search called SETI, you know, search for extraterrestrial intelligence.
 
 [00:33:02] Art Bell:  
-Yes, I interview people like-
+Yes, I interview people from there.
 
 [00:33:03] Zecharia Sitchin:  
-Not for beings, but for intelligence. Out there, out there, out there, and it's done with the aid of looking for radio waves. And I say how fortunate we are that the search is done today and not 100 or 200 years ago, because then the search would be for evidence of bonfires. Because isn't that how you signal from one mountain, one place to another? Why not telepathy? Why not laser beams? Why not? I don't know. So just to assume that our technology is the dominant in the universe is really well, I don't want to use any harsh language. It is not reasonable.
+Not for beings, but for intelligence.
+
+[00:33:05] Art Bell:  
+Intelligence, yeah.
+
+[00:33:07] Zecharia Sitchin:  
+Out there, out there, out there, and it's done with the aid of looking for radio waves. And I say how fortunate we are that the search is done today and not 100 or 200 years ago, because then the search would be for evidence of bonfires. Because isn't that how you signal from one mountain, one place to another? Why not telepathy? Why not laser beams? Why not? I don't know. So just to assume that our technology is the dominant in the universe is really well, I don't want to use any harsh language. It is not reasonable.
 
 [00:33:51] Art Bell:  
 Zecharia, who was Jesus? Was Jesus the Son of God with the big G?
@@ -547,7 +553,7 @@ Is that right?
 Yeah.
 
 [01:12:23] Neale Donald Walsch:  
-Yes.
+Yes, well-
 
 [01:12:24] Art Bell:  
 Which basically - the basic premise of which is that there is very little difference between anybody, very few degrees of separation between anybody. We consider Art Bell and Neale Walsch and Tom Brokaw, and there's very little difference, frankly, between any of us.
@@ -1024,7 +1030,7 @@ It really is true. Hitler could not have begun to do what he did without the agr
 Millions and millions is right, Art, and the purpose of the Hitler experience was to show humanity exactly that.
 
 [02:11:40] Art Bell:  
-All right, now I understand. East of the Rockies, you're on the air with Neale Donald Walsch.
+All right, now I understand. East of the Rockies, you're on the air with Neale Donald-
 
 [02:11:45] Unknown Speaker 1 (recording):  
 Do the wild thing at 702-727-1295.

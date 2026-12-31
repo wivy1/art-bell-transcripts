@@ -1703,7 +1703,7 @@ Oh, me either. It was awful. I'd rather hang garlic across all the doorways.
 And you might have more luck. Thank you very much for the call. Yeah, I was very disappointing. Now I know they say, "Well, you can't protect against all the flus." Well, it's my understanding, and then some people will tell you, "Well, you know, when you got that shot, you were only protected against last year's flu, not this year's flu." Well, foolish me, I always thought that they went to Hong Kong or wherever the flu develops to know what's coming this year, and then would develop a, you know, a shot in defense of what they knew was coming. Maybe that is not the way it works. International line, you're on the air. Hello. Hello. Going once. Going twice. Speak now. Gone. East of the Rockies, you're on the air. Hi.
 
 [02:42:05] Caller 18:  
-Hi. Good morning, Art.
+Hi. Morning, Art.
 
 [02:42:07] Art Bell:  
 Good morning, sir.

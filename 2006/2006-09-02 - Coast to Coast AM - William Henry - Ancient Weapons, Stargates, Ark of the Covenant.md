@@ -402,8 +402,8 @@ After the towers fall. Well, if the light of the sun increased by seven, there'd
 [00:51:19] William Henry:  
 You got it, and that's why it seems to be more of a metaphor for enlightenment, for a new vibration coming on the planet, and this is what so many are looking for in the 2012 prophecies: is this idea of a new light, a new vibration, a new body of knowledge that's beginning to emerge on the planet. That maybe even coming from the center of our galaxy itself. At least that's what the Maya talk about.
 
-[00:51:47] Art Bell:  
-Okay, well that's certainly edible, but a literal seven times, of course, is not.
+[00:51:46] Art Bell:  
+Mm-hmm. Okay, well that's certainly edible, but a literal seven times, of course, is not.
 
 [00:51:53] William Henry:  
 Oh no, we're scorched. We're fried. Yeah,
@@ -553,10 +553,28 @@ How do you view Jesus as a teacher, as Muhammad was, or I know a touchy question
 Yeah, very touchy question. I certainly subscribe to the Gnostic perspective of Jesus, where we are to absorb this knowledge. I believe that he was part of an esoteric research group that had scoured the ancient world, including Egypt, Iran, Iraq, India, and were focused on bringing these teachings together that transforms an ordinary mortal into an immortal being. And it's a very more scientific based perspective than traditional Christianity, but it's one that leads me into this belief that hey you know when Jesus took a couple of disciples up to the Mount of Transfiguration and transformed his clothing into light that he was demonstrating this ability that we all have within us to effectively transform ourselves into beings of light.
 
 [01:16:39] Art Bell:  
-Do you have any idea of course the scientists talk about eleven dimensions? If one were to be able to move through these stargates, what do you imagine would await on the other side? What would? That's a really hard question. I'm sorry, but I you know these different levels.
+Do you have any idea of course the scientists talk about eleven dimensions? If one were to be able to move through these stargates, what do you imagine would await on the other side? What would? That's a really hard question, and I'm sorry, but I-
+
+[01:17:01] William Henry:  
+No, that's okay.
+
+[01:17:01] Art Bell:  
+You know, I-
+
+[01:17:02] William Henry:  
+It's a-
+
+[01:17:03] Art Bell:  
+These different levels.
 
 [01:17:03] William Henry:  
-It's a great question, actually, and one place that I begin to look at an answer for that is a place. And again, we're in Egypt. We're in the tomb of a pharaoh. Again, Thutmose III, and we have this book written on the walls. It's called the Book of the Amduat, which is the Egyptian term at this time for the underworld, for the field of the blessed, the afterlife of the soul. And as we watch the initiate climb aboard his craft, which again is shaped exactly the way modern science portrays a wormhole, we find that various guides manifest, and that is one of the first things that I would suggest that we would experience is that once we open this gate, if not before, there will be guidance, and whether or not these are beings in a body or incorporeal beings, or if it's actually guidance coming from within our DNA, that guidance is there, and in fact will assist us along the way. In fact, the Egyptians were quite benevolent about this. They show in this book, which portrays again the initiate going through twelve gates to a new dawn, a new beginning. They show souls that literally do get lost in the cosmic ocean, and they have beings that are there to fish these beings out. This is the origin of the whole myth of the Fisher King that rescues or saves the souls who suddenly got lost or drowned in the cosmic ocean.
+It's a great question, actually.
+
+[01:17:04] Art Bell:  
+Okay.
+
+[01:17:05] William Henry:  
+And one place that I begin to look at an answer for that is a place. And again, we're in Egypt. We're in the tomb of a pharaoh. Again, Thutmose III, and we have this book written on the walls. It's called the Book of the Amduat, which is the Egyptian term at this time for the underworld, for the field of the blessed, the afterlife of the soul. And as we watch the initiate climb aboard his craft, which again is shaped exactly the way modern science portrays a wormhole, we find that various guides manifest, and that is one of the first things that I would suggest that we would experience is that once we open this gate, if not before, there will be guidance, and whether or not these are beings in a body or incorporeal beings, or if it's actually guidance coming from within our DNA, that guidance is there, and in fact will assist us along the way. In fact, the Egyptians were quite benevolent about this. They show in this book, which portrays again the initiate going through twelve gates to a new dawn, a new beginning. They show souls that literally do get lost in the cosmic ocean, and they have beings that are there to fish these beings out. This is the origin of the whole myth of the Fisher King that rescues or saves the souls who suddenly got lost or drowned in the cosmic ocean.
 
 [01:18:35] Art Bell:  
 As you know, we've mapped our DNA. In that mapping, the scientists have come up with something called junk DNA. Now they call it junk DNA because they can't figure out what its usefulness is, if any at all. There are people who believe that the so-called junk DNA actually contains critical information. Have you looked into that at all?
@@ -658,10 +676,10 @@ Yes. In 2003, the U.S. Army gave MIT $50 million to begin development of this ne
 I guess we're also going to have to be able to eventually control the weather, and the weather can certainly be used as a weapon. Is there any indication that are there myths saying that the ancients were ever in control of that which we cannot yet control the weather?
 
 [01:36:52] William Henry:  
-I haven't seen anything in that regard, but that is, as you mentioned, one of the key steps here on that the Kardashev or Kaku scale of the type zero to type one civilization where we're trying to step into that phase right now. The interesting corollary to that is we are a type zero civilization right now where our civilization is powered by dead plants and dead dinosaurs. And the corollary that we make is with the five stages of our relationship with God. The first begins with a master to slave relationship, and that's the basically the relationship most people have with their deity. They the deity is the master, and they are the slave or the servant of that deity, be it Jesus, Allah, whomever. When we ascend to a type one civilization, where we're capable of modifying the weather, that corresponds to what is thought of as the mother to child relationship with God. This is the relationship between Jesus and Mary, and that brings about a subtle change in our consciousness because now we no longer seek to rape the resources of our planet. Instead, we seek to live in balance and in harmony with it. The next,
+I haven't seen anything in that regard, but that is, as you mentioned, one of the key steps here on that the Kardashev or Kaku scale of the type zero to type one civilization where we're trying to step into that phase right now. The interesting corollary to that is we are a type zero civilization right now where our civilization is powered by dead plants and dead dinosaurs. And the corollary that we make is with the five stages of our relationship with God. The first begins with a master to slave relationship, and that's the basically the relationship most people have with their deity. They the deity is the master, and they are the slave or the servant of that deity, be it Jesus, Allah, whomever. When we ascend to a type one civilization, where we're capable of modifying the weather, that corresponds to what is thought of as the mother to child relationship with God. This is the relationship between Jesus and Mary, and that brings about a subtle change in our consciousness because now we no longer seek to rape the resources of our planet. Instead, we seek to live in balance and in harmony with it. The next-
 
 [01:38:12] Art Bell:  
-Well, Doctor Kaku gives us not very good odds of going from Type Zero to Type One. When you really press him on the issue, he's really negative on the possibility of our ever making it to Type One, and he's talking constantly about the need to colonize other planets if the human race is to continue. The implication being that, of course, that we're going to destroy our own planet.
+All right. Well, Doctor Kaku gives us not very good odds of going from Type Zero to Type One. When you really press him on the issue, he's really negative on the possibility of our ever making it to Type One, and he's talking constantly about the need to colonize other planets if the human race is to continue. The implication being that, of course, that we're going to destroy our own planet.
 
 [01:38:37] William Henry:  
 Right. Well, and it's because, and this isn't a slight, but I haven't sensed in his writings that Dr. Kaku has is coming from a very spiritual perspective. Not that he's not a spiritual person, but he's coming at it from a straight scientific perspective. And it seems that if we can begin to develop this cosmology that allows crossing between the worlds, then more and more we're going to see people access their own deep bio-spiritual powers that are latent within our DNA, and that's what will begin to really make the shift. I mean, right now in the 3D world, this is the way you get things to happen. You have an inspiration or a thought, you add emotion to it, but then it takes a lot of effort to make something happen. Lots of time.
@@ -769,10 +787,16 @@ Hi, I'm Roz from Minnesota.
 Yes, Roz.
 
 [01:47:48] Caller 8 (Roz):  
-I had an experience in October of 2001. I was reading the Bible, and I had never read it before, and I just had the New Testament, and I read things that are not in the Bible, and my heart broke. You know, I was so involved in the story, and about how they killed Jesus, and my I felt my heart break, and it started talking directly to me. He called me Phoebus. It was very strange. I was
+I had an experience in October of 2001. I was reading the Bible, and I had never read it before, and I just had the New Testament, and I read things that are not in the Bible, and my heart broke. You know, I was so involved in the story, and about how they killed Jesus, and my I felt my heart break, and it started talking directly to me. He called me Phoebus.
+
+[01:48:19] Art Bell:  
+Hmm.
+
+[01:48:20] Caller 8 (Roz):  
+Um, it was very strange. I was-
 
 [01:48:24] Art Bell:  
-Well. I think a lot of people feel that way when they read the Bible, but I'm not sure what you meant by you began reading things that were not in the Bible.
+Well, I think a lot of people feel that way when they read the Bible, but I'm not sure what you meant by you began reading things that were not in the Bible.
 
 [01:48:32] Caller 8 (Roz):  
 I know that the things, some of the things I read, are not in the Bible, and it was like the things I read. I would think an answer in my head. It was like it was speaking directly to me, and Jesus called me Phoebus, introduced me to others. And asked if I would give up everything to help him, and instantly my children flashed through my head, and but I was so heartbroken for him, and I thought yes, and he said welcome. He said he was coming back. They wouldn't allow him into heaven. He was coming back, back, back, almost to the beginning. The vessel they were traveling in was shipwrecked. They ended up getting to shore. Some friendly people there allowed them to sit at their fire. They were looking for firewood. Jesus got bit by a snake in his ankle. And then I felt like I was supposed to stop reading. I stopped reading. I slept for a couple hours. I woke up, and I sent somebody to get me to buy me a whole Bible because all I had was the New Testament. And I started at the Old Testament. And this was a woman's Bible. And after some passages, it would have notes by famous women. And as soon as I started reading, it got to the part where the snake offered Eve the apple, and after that it stopped. And there was a pass or a note by I think it was Mother Teresa.
@@ -1099,7 +1123,13 @@ Frequencies. There you go. And every tradition speaks of this. You get it with c
 Correct.
 
 [02:24:14] Caller 16 (William):  
-Geometrical shapes. Well, this is basically the transcendence or the culmination of an age, and every tradition will speak of it differently. That we're basically on the cusp of right now as we progress scientifically. It's almost like the difference between a whistle and a dog whistle. If our ears were sensitive enough, like the dogs, we'd hear the whistle.
+Geometrical shapes. Well, this is basically the transcendence or the culmination of an age, and every tradition will speak of it differently. That we're basically on the cusp of right now as we progress scientifically. It's almost like the difference between a whistle and a dog whistle. If our ears were sensitive enough, like the dogs-
+
+[02:24:32] Art Bell:  
+Mm-hmm.
+
+[02:24:32] Caller 16 (William):  
+We'd hear the whistle.
 
 [02:24:33] Art Bell:  
 Right.
@@ -1159,7 +1189,7 @@ This is not by coincidence. These are two that I'm not calling FDR a magician, b
 Okay, Wildcard Line, you're on the air with William Henry. Hi.
 
 [02:28:19] Caller 18 (Keith):  
-Hi, this is Keith from Sedona, Arizona, streaming listener.
+Hi, this is Keith from Sedona, Arizona, Streamlink listener.
 
 [02:28:24] Art Bell:  
 Yes, Keith.
@@ -1219,10 +1249,16 @@ I did indeed.
 Okay, sorry. Thanks, Art. Yes, quick comment and question. The comment: I don't have any faith in our world leaders to get past where we're at, and they're going to destroy our planet. I think they're like cavemen playing with sophisticated fire. My question is: this war on terror is put forth as a war between the Christians and the Muslims, but I think there's a third group that's not hardly talked about, and that's a Russian, Chinese coalition, and they're using the Islamic radicals to weaken the West, destroy the United States if they can, Israel, so that the Russian and Chinese coalition can put forth their version of one world government. And I'll listen on the air. Thanks.
 
 [02:33:32] Art Bell:  
-Okay, you're very welcome. And what do you think about that, William? Are the Russians and the Chinese behind some of the
+Okay, you're very welcome. And what do you think about that, William?
 
-[02:33:39] William Henry:  
-Well, It's possible. I mean, China does have a 500-year plan for the future, so they definitely operate on a much faster timescale than we do, and they could just be waiting for us to cancel each other out, and they come in and take what's left.
+[02:33:37] William Henry:  
+Well-
+
+[02:33:37] Art Bell:  
+Are the Russians and the Chinese behind some of the Islamic terrorism?
+
+[02:33:40] William Henry:  
+Well, it's possible. I mean, China does have a 500-year plan for the future, so they definitely operate on a much vaster timescale than we do, and they could just be waiting for us to cancel each other out, and they come in and take what's left.
 
 [02:33:54] Art Bell:  
 Could be. I'm not one who thinks that is necessarily so, but could be. Wildcard line, you're on the air with William Henry.

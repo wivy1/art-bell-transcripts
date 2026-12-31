@@ -1685,10 +1685,16 @@ Well, and I, I-
 Except your ego.
 
 [02:31:41] Art Bell:  
-I sometimes infuriate myself. So,
+I sometimes infuriate myself. So-
 
 [02:31:43] Caller 10 (Jake):  
-one thing. You generally say, "I know, I know," when a person says that. Remember, they're speaking to a vast audience, and it's not really whether you know or not is not the point.
+Art, one thing.
+
+[02:31:45] Art Bell:  
+Hmm.
+
+[02:31:45] Caller 10 (Jake):  
+You generally say, "I know, I know," when a person says that. Remember, they're speaking to a vast audience, and it's not really whether you know or not is not the point.
 
 [02:31:58] Art Bell:  
 All right, sir.
@@ -2069,13 +2075,19 @@ Oh, okay.
 All right.
 
 [02:54:07] Caller 15:  
-So whatever he was making, nobody has somebody came out with that technology.
+So whatever he was making, nobody- has somebody came out with that technology?
 
 [02:54:13] Art Bell:  
-That technology is out. Yes, you bet it is. Those algorithms are out now, and they're used in compression of video and all kinds of things for current technology like the streaming video that you can see. Right,
+That technology is out. Yes, you bet it is. Those algorithms-
+
+[02:54:18] Caller 15:  
+Right.
+
+[02:54:19] Art Bell:  
+Are out now, and they're used in compression of video and all kinds of things for current technology like the streaming video that you can see.
 
 [02:54:27] Caller 15:  
-and his dad said something about it. That technology came out. They might have known where he was.
+Right. And his dad said something about if that technology came out, they might have known where he was.
 
 [02:54:32] Art Bell:  
 That's right. He said that would be a hint. But that's all we know. I'm sorry, we don't have any new information. As I told the caller the other night, and I now tell you. But the inform the technology is now evident in all kinds of things. I think in MPEG, in the streaming video that we've got up, in all kinds of things that are popping up now, those algorithms are used. Wildcard line, you're on the air. Hi.
@@ -2339,10 +2351,10 @@ About that contrail stuff.
 Yes.
 
 [03:09:20] Caller 20 (Harlan):  
-I just wonder, maybe that's kind of a repellent for aliens. You remember War of the Worlds, or what was it with aliens? Oh,
+I just wonder, maybe that's kind of a repellent for aliens. You remember War of the Worlds, or what was it with aliens?
 
 [03:09:29] Art Bell:  
-yes.
+Oh yes.
 
 [03:09:29] Caller 20 (Harlan):  
 Couldn't be destroyed, and what killed them in the end was the germs.

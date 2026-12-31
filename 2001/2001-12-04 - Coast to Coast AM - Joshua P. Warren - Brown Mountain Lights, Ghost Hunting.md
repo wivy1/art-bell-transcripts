@@ -299,13 +299,28 @@ Yeah, Linda knows how to contact me if you ever want to contact me or talk to me
 I'll follow up. Thanks.
 
 [00:25:29] Caller 1:  
-But some suggestions. Somebody you ought to have on your show sometime. I know you've had Hal Lindsey on, but a guy named Hilton Sutton is probably the foremost prophecy teacher in the United States.
+But some suggestions. Somebody you ought to have on your show sometime. I know you've had Hal Lindsey on.
+
+[00:25:37] Art Bell:  
+Oh yeah.
+
+[00:25:37] Caller 1:  
+But a guy named Hilton Sutton is probably the foremost prophecy teacher in the United States.
+
+[00:25:42] Art Bell:  
+Well, that I'm-
 
 [00:25:42] Caller 1:  
-Well, I went to a seminar that he had.
+I went to a seminar that he had.
 
 [00:25:44] Art Bell:  
-That I'm always interested in, sir. I've got to scoot. I appreciate the call, and I'll get hold of you through Linda. Thank you very much. Yeah, the unidentified flying objects, whatever they are out here, whether they're Area 51 or whatever, a glow. There's not intentional lights the way you would imagine seeing lights on a, you know, on an aircraft. These, it's more of a glow that we think is the production of some sort of drive system, glow is the right word. Wildcard line, you're on the air. Hello.
+That I'm always interested in, sir. I've got to scoot.
+
+[00:25:47] Caller 1:  
+Okay.
+
+[00:25:47] Art Bell:  
+I appreciate the call, and I'll get hold of you through Linda. Thank you very much. Yeah, the unidentified flying objects, whatever they are out here, whether they're Area 51 or whatever, a glow. There's not intentional lights the way you would imagine seeing lights on a, you know, on an aircraft. These, it's more of a glow that we think is the production of some sort of drive system, glow is the right word. Wildcard line, you're on the air. Hello.
 
 [00:26:20] Caller 2:  
 Oh, hello, Art. How are you doing tonight?
@@ -584,7 +599,25 @@ Would anybody notice?
 Oh yes, they would. They noticed when 3,000 or 4,000 died in New York. They noticed that real well.
 
 [00:36:37] Caller 5:  
-That's not in part. That's not what I mean. I mean that the people that actually perish thousands at a time Would they notice any type of transference? Would they notice that something happened?
+That's not- Art, that's not what I mean. I mean that the people that actually perish
+
+[00:36:43] Art Bell:  
+Oh.
+
+[00:36:43] Caller 5:  
+Thousands at a time, would they notice any type of transference?
+
+[00:36:48] Art Bell:  
+Oh!
+
+[00:36:48] Caller 5:  
+Would they notice that
+
+[00:36:49] Art Bell:  
+Oh!
+
+[00:36:49] Caller 5:  
+Something happened?
 
 [00:36:50] Art Bell:  
 Oh, oh. I'm sorry. An entirely different question. Well, that depends on your view of the afterlife, I suppose. Would they know what had happened to them?
@@ -937,11 +970,8 @@ Right.
 [01:05:20] Art Bell:  
 You know, like a lady lives in a house for 30 or 40 years, moves out, and then it- even though she is still alive, living in Toledo now or something, there is still something walking around the house or inhabiting the house that is this lady.
 
-[01:05:38] Art Bell:  
-Right.
-
-[01:05:39] Joshua P. Warren:  
-Yeah, that's really not too uncommon. It's usually a case where this apparition is glimpsed, though, instead of, you know, an interactive sort of situation. But if someone lives in a house and really permeates that place with his or her energy, then it's possible they could create an imprint which haunts the house, so to speak, even before they're dead. Or it could be that someone who has a gift, you might say, has eyes which, at certain times, are able to see what took place at a location in the past. And really, you know, it's interesting. There's a quote by Einstein that always comes to mind when I discuss this topic. His quote was, "The distinction between past, present, and future is only an illusion, however persistent." And what that would imply is that, so to speak, all time is taking place at once. We are simply experiencing it little by little. We are moving through. And therefore, time is a flexible thing based upon the observer and how that observer is moving through the universe. And so, of course, you can see the direct correlation there between this idea of ghostly activity via forms of imprints and these concepts about what is time, what is space, and what is our potential to sort of transcend these ideas we have about what is past, present, and future.
+[01:05:38] Joshua P. Warren:  
+Right. Yeah, that's really not too uncommon. It's usually a case where this apparition is glimpsed, though, instead of, you know, an interactive sort of situation. But if someone lives in a house and really permeates that place with his or her energy, then it's possible they could create an imprint which haunts the house, so to speak, even before they're dead. Or it could be that someone who has a gift, you might say, has eyes which, at certain times, are able to see what took place at a location in the past. And really, you know, it's interesting. There's a quote by Einstein that always comes to mind when I discuss this topic. His quote was, "The distinction between past, present, and future is only an illusion, however persistent." And what that would imply is that, so to speak, all time is taking place at once. We are simply experiencing it little by little. We are moving through. And therefore, time is a flexible thing based upon the observer and how that observer is moving through the universe. And so, of course, you can see the direct correlation there between this idea of ghostly activity via forms of imprints and these concepts about what is time, what is space, and what is our potential to sort of transcend these ideas we have about what is past, present, and future.
 
 [01:07:10] Art Bell:  
 Well, the whole subject of time has been an eternal fascination of mine all my life, all my life. All right. I took a call also in the first hour, similar to calls that I have taken recently. A young lady called, and this will go to the at least the second type of ghost, and maybe a little further, but she called and said that she has been attacked by an entity in bed, and attacked so severely, Joshua, that she has black and blue marks in the shape of hands on her arms and on her thighs. And she's going to take photographs for me and send them to me. But attacked that severely? Have you heard of that sort of thing?
@@ -1283,7 +1313,13 @@ Sure. Well, for one thing, I have done a good amount of research at you know gra
 Really?
 
 [01:35:53] Joshua P. Warren:  
-Yeah. Contrary to all the tales that you hear and you know some of the EVP and pictures that do come from them, I found that there is much less activity at a graveyard than you might. Yeah, than you might find at say a shopping mall or something like that, where there are lots of people around, bustling and having a good time. And again, it goes back to the point you were making. You know, if you died, what would you want to spend your time doing? Hanging out by yourself in a graveyard for hundreds of years, or you know, being at the mall, seeing what everybody else is up to. You know.
+Yeah. Contrary to all the tales that you hear and you know some of the EVP and pictures that do come from them, I found that there is much less activity at a graveyard
+
+[01:36:03] Art Bell:  
+Good.
+
+[01:36:04] Joshua P. Warren:  
+Than you might- yeah, than you might find at say a shopping mall or something like that, where there are lots of people around, bustling and having a good time. And again, it goes back to the point you were making. You know, if you died, what would you want to spend your time doing? Hanging out by yourself in a graveyard for hundreds of years, or you know, being at the mall, seeing what everybody else is up to. You know.
 
 [01:36:26] Art Bell:  
 At least the mall.
@@ -1481,7 +1517,13 @@ Well,
 Or is that what we're living out right now?
 
 [01:54:48] Joshua P. Warren:  
-Well, really, yeah. I think it probably is a lot closer to how we view the world right now. I mean, there's sort of this attitude of, you know, if I can get away with this, yep, then it's okay. And you know, that's one of the things about this idea of an afterlife. Sure, you might be able to fool your fellow humans here, but someone or something is observing, and you will pay a price or get what you deserve, whatever the case at some point. And so I think that either way, there would be pros and cons. If we did prove there was life after death, then that would also carry with it some, you know, some facts about how that life proceeds, and that would probably disrupt a lot of religious concepts.
+Well, really, yeah. I think it probably is a lot closer to how we view the world right now. I mean, there's sort of this attitude of, you know, if I can get away with this,
+
+[01:54:57] Art Bell:  
+Yep.
+
+[01:54:58] Joshua P. Warren:  
+Then it's okay. And you know, that's one of the things about this idea of an afterlife. Sure, you might be able to fool your fellow humans here, but someone or something is observing, and you will pay a price or get what you deserve, whatever the case at some point. And so I think that either way, there would be pros and cons. If we did prove there was life after death, then that would also carry with it some, you know, some facts about how that life proceeds, and that would probably disrupt a lot of religious concepts.
 
 [01:55:29] Art Bell:  
 Yes.

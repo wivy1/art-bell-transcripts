@@ -161,7 +161,19 @@ Well, he may be right. Have you ever read a book by Eric Chaisson? It's called T
 No, I have not.
 
 [00:10:11] Barbara Marx Hubbard:  
-It's a very good book. It's called Cosmic Selection and Conscious Evolution, and what he says is that when a species gets technologically competent, that is a very dangerous period because we're learning how matter works, exactly atoms, the brain, but we're still in a self-centered or infantile state of consciousness. Now he says that some scientists believe that the reason we've never actually encountered another high technology species is because none of them made it through this dangerous period. Because when you have your high technology, you can destroy yourself.
+It's a very good book. It's called Cosmic Selection and Conscious Evolution, and what he says is that when a species gets technologically competent, that is a very dangerous period
+
+[00:10:24] Art Bell:  
+Exac-
+
+[00:10:24] Barbara Marx Hubbard:  
+because we're learning how matter works,
+
+[00:10:26] Art Bell:  
+Exactly.
+
+[00:10:26] Barbara Marx Hubbard:  
+genes, atoms, the brain, but we're still in a self-centered or infantile state of consciousness. Now he says that some scientists believe that the reason we've never actually encountered another high technology species is because none of them made it through this dangerous period. Because when you have your high technology, you can destroy yourself.
 
 [00:10:49] Art Bell:  
 Yes.

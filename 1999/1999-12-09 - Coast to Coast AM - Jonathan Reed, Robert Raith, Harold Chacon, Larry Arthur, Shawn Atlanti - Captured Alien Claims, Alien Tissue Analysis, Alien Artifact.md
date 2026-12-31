@@ -1527,8 +1527,8 @@ But we are not going to sell the videos. People say, "Well, this could be about 
 [01:54:18] Jonathan Reed:  
 And I haven't made a dime for three years.
 
-[01:54:20] Robert Raith:  
-Absolutely nothing. And Jonathan refused to whore this out to anyone for any reason. He wants the people to experience this truly and fully, and to understand the dynamic, important level of this information.
+[01:54:19] Robert Raith:  
+But absolutely nothing. And Jonathan refused to whore this out to anyone for any reason. He wants the people to experience this truly and fully, and to understand the dynamic, important level of this information.
 
 [01:54:38] Art Bell:  
 I agree.
@@ -2845,7 +2845,7 @@ When did that occur?
 That occurred about six months ago. Someone took my computer completely out. A hacker.
 
 [03:06:06] Jonathan Reed:  
-We are having.
+We also lost-
 
 [03:06:07] Robert Raith:  
 I had to purchase a new hard drive and everything else.
@@ -3046,10 +3046,10 @@ There were gold needles, three three gold needles protruding from the bottom of 
 Oh.
 
 [03:12:09] Jonathan Reed:  
-So this is not just an electronic device. It's also basically bio, biologically driven as well.
+So this is not just an electronic device. It's also basically bio, biologically driven as well as-
 
 [03:12:19] Art Bell:  
-Yeah, in other words, that was a biological
+Yeah, in other words, that was a biological interface.
 
 [03:12:20] Robert Raith:  
 In the sample in Japan. They found organic material, vein-like things running through the blend of metals.
@@ -3609,25 +3609,25 @@ Indeed.
 Thank you all so much for helping me.
 
 [03:36:50] Art Bell:  
-You too, and everybody else out there. Good night.
+You too, and everybody else out there. Good night. Take care. Good night, y'all.
 
-[03:36:54] Jonathan Reed:  
-Take care.
-
-[03:36:54] Robert Raith:  
-Good night, y'all. Thank you, Art.
+[03:36:55] Jonathan Reed:  
+Thank you, Art.
 
 [03:36:56] Art Bell:  
 And don't forget that autograph book.
 
+[03:36:58] Jonathan Reed:  
+You betcha.
+
 [03:36:58] Robert Raith:  
-You betcha. Oh, we won't forget, Art.
+Oh, we won't forget, Art.
 
 [03:37:00] Art Bell:  
 All right, your materials are on the way back. Take care.
 
 [03:37:03] Robert Raith:  
-Take care.
+You too.
 
 [03:37:03] Art Bell:  
 That's it, folks. We're out of time. It's going to be a very, very interesting week next week, and we're going to begin Tuesday night with Whitley Strieber for a very good reason. We've got a brand new book out. It's going to be a bestseller. From the High Desert, I'm Art Bell. Good night.

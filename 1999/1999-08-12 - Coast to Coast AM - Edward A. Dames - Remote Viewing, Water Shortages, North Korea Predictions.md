@@ -104,7 +104,7 @@ And recruit them.
 All right.
 
 [00:07:42] Edward A. Dames:  
-Send people very brave men like John Nolan out into the field to do that.
+We would send people, very brave men like John Nolan out into the field to do that.
 
 [00:07:47] Art Bell:  
 All right. Before we launch into very much about you know the operational side of either the military program or what you're doing now, we should do I know the painful thing for you because you've done it so many times, but just the very short version of what technical remote viewing is for those who might be tuning in tonight for the first time. They're going, "What the hell's remote viewing?"
@@ -593,7 +593,13 @@ John, you're right. That probably would be our reaction. I-
 It's the best nuclear blackmail on the books.
 
 [00:45:47] Art Bell:  
-You but wouldn't they almost have to announce what they were going to do just before they did it so that?
+You- but wouldn't they almost have to announce what they were going to do just before they did it-
+
+[00:45:52] Edward A. Dames:  
+Yeah.
+
+[00:45:52] Art Bell:  
+So that-
 
 [00:45:53] Edward A. Dames:  
 Yes, I think that they would do that.
@@ -1463,7 +1469,13 @@ Why not?
 What good would it do for anyone?
 
 [01:44:06] Caller 9:  
-I mean, if the Bible's already been proven to be the truth, and if there's going to be, if this world is going to get worse, no rich or poor person is going to survive. Not even if they're close to water.
+I mean-
+
+[01:44:06] Edward A. Dames:  
+How would it help?
+
+[01:44:06] Caller 9:  
+If the Bible's already been proven to be the truth, and if there's going to be, if this world is going to get worse, no rich or poor person is going to survive. Not even if they're close to water.
 
 [01:44:26] Art Bell:  
 Then, ma'am, what he just said makes all the sense. What good would it do? In other words, if that is what is coming, what good does it do to know that? If you read your Bible and you believe your Bible, then you know it's coming anyway. So I think your answer is appropriate, Ed. First-time caller line, you're on the air with Major Ed Dames.
@@ -1508,7 +1520,13 @@ All right. Those are two questions.
 As I see a non sequitur.
 
 [01:46:53] Art Bell:  
-Why? All right. First question was why do you trust remote viewing?
+Why? All right.
+
+[01:46:54] Edward A. Dames:  
+It's two separate-
+
+[01:46:54] Art Bell:  
+First question was why do you trust remote viewing?
 
 [01:46:57] Edward A. Dames:  
 Empirical data. Remember, we had our genesis as a military intelligence collection tool. We had to be right in order to support military operations where life or death was at stake, or that or deadly force was going to be used. It was not used in absentia. Remote viewing was used in conjunction with usually one or two other intelligence collection techniques, photo intelligence, signals intelligence, human intelligence, something like that. So it wasn't used independent of, except in times of desperation, when we had nothing else to go by, and when we had to be able to refine the techniques to make them work every single time consistently. When you do that, then it becomes trustworthy based upon empirical experience.
@@ -2141,10 +2159,10 @@ Yes.
 If you were to be the first human contacted by another race who appeared to be coming to you in peace, wanting contact, would you recall this law that you just spoke about and run away, or would you exceed the speed limit and say hello?
 
 [02:12:00] Caller 16:  
-The only reason I pointed the law out,
+The only reason I pointed the law out, I'd like-
 
 [02:12:02] Art Bell:  
-Well, now that's a question.
+Well, now that's a question. Just- even-
 
 [02:12:05] Caller 16:  
 I'm not sure what I would do. I can't say honestly.
@@ -2464,11 +2482,11 @@ All right, wildcard line. You're on the air with Major Ed Dames. Hi.
 [02:28:33] Caller 21 (Tim):  
 Ah yes, Art Bell, Ed Dames. Ah yes, this is Tim in a big truck crossing America here, and I got a two-part question for you. The first part, I was wanting to know what pertains to the biblical sense as the like the-
 
-[02:28:49] Art Bell:  
+[02:28:50] Art Bell:  
 Okay, you're listening to your radio-
 
-[02:28:52] Caller 21 (Tim):  
-Sorry,
+[02:28:51] Caller 21 (Tim):  
+Oh, okay, I'm sorry. The biblical sense-
 
 [02:28:52] Art Bell:  
 Turn your radio off altogether.

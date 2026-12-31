@@ -1490,7 +1490,13 @@ Oh, what a good question! In other words-
 Great question.
 
 [01:28:08] Art Bell:  
-Yeah, you said the addiction rate was what with marijuana?
+Yeah, you said-
+
+[01:28:09] Sally Vander Veer:  
+Mm-hmm.
+
+[01:28:09] Art Bell:  
+You said the addiction rate was what with marijuana?
 
 [01:28:14] Sally Vander Veer:  
 About 9%.
@@ -1847,13 +1853,13 @@ Yeah.
 Oh yeah, all the time, and he's got problems anyway in the past, but they gave him a license, and we don't- we can't figure out. Nobody wants to go over there, so all the neighbors and I are figuring out why in the world does he, you know, do this fortress thing. And I and the police have said we don't know what's going on because we know he's got a grow over there. It's legal, and so we don't bother him. Nobody bothers him, but he it's like a fortress. And we're like, what in the world does he try to protect over there? Nobody wants to go over there and do anything.
 
 [01:49:13] Art Bell:  
-Okay, Sally.
+Okay, Sally?
 
 [01:49:14] Caller 9:  
-Yeah.
+So-
 
-[01:49:15] Sally Vander Veer:  
-It's really odd to me. If he is in fact a licensed cultivator, I can say that the cameras and the barbed wire are probably his attempt to comply with whatever the state safety regulations are. They sound remedial. I'm concerned that he may not be a licensed grower because typically that wouldn't be allowed in a residential or even semi-populated rural area like that, so there may be a medical enforcement division phone number that you could call to find out what's going on. It just doesn't that wouldn't happen in Colorado. I'll tell you that.
+[01:49:14] Sally Vander Veer:  
+Yeah, it's really odd to me. If he is in fact a licensed cultivator, I can say that the cameras and the barbed wire are probably his attempt to comply with whatever the state safety regulations are. They sound remedial. I'm concerned that he may not be a licensed grower because typically that wouldn't be allowed in a residential or even semi-populated rural area like that, so there may be a medical enforcement division phone number that you could call to find out what's going on. It just doesn't that wouldn't happen in Colorado. I'll tell you that.
 
 [01:49:54] Art Bell:  
 Yeah, Sally. So you and your brothers aren't firing off long rifles on the property a lot, right?
@@ -1997,13 +2003,25 @@ Oh, I'm sorry. I'm in Apple Valley, California.
 Good. Go ahead.
 
 [01:54:27] Caller 12:  
-Okay, so I have a question for you, Sally. I have sickle cell anemia, and which means I'm in pain most of the time, if not every day. And so, but I'm also religious, so I don't smoke, and I've never used an illegal drug, or and I don't drink. But I've been growing more curious about the benefits medicinally of marijuana. So I'm ignorant on the subject. How? What are the ways can you take it other than smoking it or putting it in a brownie that would benefit someone in chronic pain without getting high?
+Okay, so I have a question for you, Sally. I have sickle cell anemia, and which means I'm in pain most of the time, if not every day. And so, but I'm also religious, so I don't smoke, and I've never used an illegal drug, or and I don't drink. But I've been growing more curious about the benefits medicinally of marijuana. So I'm ignorant on the subject. How? What are the ways can you take it other than smoking it or putting it in a brownie that would benefit someone in chronic pain-
+
+[01:55:06] Sally Vander Veer:  
+Mm-hmm.
+
+[01:55:06] Caller 12:  
+Without getting high?
 
 [01:55:08] Art Bell:  
 Okay. Oh, without getting high?
 
 [01:55:09] Sally Vander Veer:  
-Without getting high, that's difficult to avoid that piece of it because the active component most the majority of the active component in cannabis is psychoactive. For pain, the CBD, which is the cannabidiol, is not psychoactive, and that does work with pain. But again, there has to be not has to be, but it's better with a little bit of THC to sort of activate or to make you feel the best that you can, so there are pills you can take, right? So there's oil that you can ingest that would, so you wouldn't have to smoke it or eat it, but you still might feel high. You can function; it would be you can achieve a functional high, but you would still be high.
+Well, that's a good question. Without getting high, that's difficult to avoid that piece of it because-
+
+[01:55:14] Caller 12:  
+Okay.
+
+[01:55:14] Sally Vander Veer:  
+The active component most the majority of the active component in cannabis is psychoactive. For pain, the CBD, which is the cannabidiol, is not psychoactive, and that does work with pain. But again, there has to be not has to be, but it's better with a little bit of THC to sort of activate or to make you feel the best that you can, so there are pills you can take, right? So there's oil that you can ingest that would, so you wouldn't have to smoke it or eat it, but you still might feel high. You can function; it would be you can achieve a functional high, but you would still be high.
 
 [01:56:00] Caller 12:  
 Interesting.

@@ -519,7 +519,13 @@ Oh, that's a problem. So hypocrisy.
 Yeah, if you're going to denounce gays, it's best not to be.
 
 [00:54:27] Art Bell:  
-Yeah, that's definitely true. That's definitely true. But you still maintain, all in all, he built an agency that America was proud of.
+Yeah, that's definitely true. That's definitely true.
+
+[00:54:30] Jack Anderson:  
+Yeah.
+
+[00:54:30] Art Bell:  
+But you still maintain, all in all, he built an agency that America was proud of.
 
 [00:54:37] Jack Anderson:  
 There is no question about it. We owe him our gratitude for that, and we can be doggone glad we stopped him when we did.

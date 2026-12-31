@@ -59,7 +59,13 @@ Right.
 About bismuth.
 
 [00:04:16] Linda Moulton Howe:  
-Yeah. The ion, magnesium ion.
+Yeah. The i-
+
+[00:04:17] Art Bell:  
+And-
+
+[00:04:18] Linda Moulton Howe:  
+The ion, magnesium ion.
 
 [00:04:20] Art Bell:  
 The ion radiation.

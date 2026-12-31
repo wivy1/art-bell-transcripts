@@ -1632,7 +1632,19 @@ Yeah,
 Other than the privacy, the private sector aspect of it.
 
 [01:58:07] Guillermo Gonzalez:  
-Again, it's because I personally am convinced because of my calculations and my study that we're probably alone in the galaxy. I can't say the same for other people because they haven't studied the same degree that I have, and I may sound a little arrogant, but well, that's the way it is, and the resources are limited. Radio telescope time is very limited, and so I think because I do have to compete for telescope time. I mean, I have to submit proposals to. I use optical telescopes, not radio ones. But I have to compete with other scientists. Sometimes I don't get my time on telescopes.
+Again, it's because I personally am convinced because of my calculations and my study that we're probably alone in the galaxy. I can't say the same for other people because they haven't studied the same degree that I have, and I may sound a little arrogant, but well, that's the way it is, and the resources are limited. Radio telescope time is very limited, and so I think because I
+
+[01:58:32] Caller 1 (George):  
+Okay.
+
+[01:58:32] Guillermo Gonzalez:  
+Do have to compete for telescope time. I mean, I have to submit proposals to. I use optical telescopes, not radio ones.
+
+[01:58:38] Art Bell:  
+Mm-hmm.
+
+[01:58:38] Guillermo Gonzalez:  
+But I have to compete with other scientists. Sometimes I don't get my time on telescopes.
 
 [01:58:42] Art Bell:  
 And Jill gets your time.

@@ -1959,7 +1959,7 @@ Hi, Steve.
 I kind of been in and out listening to the show tonight, but earlier you were talking about that thing that you saw in the sky and the guy from Vancouver. I'm just curious, what colors it was changing to?
 
 [02:58:58] Art Bell:  
-To me, it was flashing like an aircraft light, but there it was only it was singular. There was only one. It was red, and I think I detected white. However, it remained stationary for a really protracted period of time in the east, and I could damn near make out form, and I had no idea what it was. It was pointed out to me by my wife, and I kind of blew it off as an aircraft or whatever. And then I had his call, and I went, "We saw that too."
+To me, it was flashing like an aircraft light, but there it was only it was singular. There was only one. It was red, and I think I detected white. However, it remained stationary for a really protracted period of time in the east, and I could damn near make out form, and I had no idea what it was. It was pointed out to me by my wife, and I kind of blew it off as an aircraft or whatever. And then I had his call, and I went, "Hmm. We saw that too."
 
 [02:59:37] Caller 22 (Steve):  
 Well, I didn't see it myself, but I know I saw one something a little bit similar one time, and I called the reporting center in Seattle, and it turned out that they thought it was probably the Mir space station. But also, I know that the International Space Station sometimes visible, and it apparently flickers.

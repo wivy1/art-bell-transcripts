@@ -241,10 +241,16 @@ If the reptile brain is destroyed, then that system does no longer exist.
 Hundreds of thousands or millions of years ago, do you believe there were human beings? I don't know if that's fair statement that there were two-legged creatures that had nothing essentially more than a reptile brain?
 
 [00:19:05] Neil Slade:  
-Not the hominin, because as we evolve, you know, I mean, the evolution-
+Not the hominids, because as we evolve, you know, I mean, the evolution-
 
 [00:19:10] Art Bell:  
-I'm asking you whether these other layers of brain that we're about to talk about are a product of evolution.
+I'm asking you whether these other layers of brain that we're about to talk about are a-
+
+[00:19:14] Neil Slade:  
+Yeah.
+
+[00:19:14] Art Bell:  
+Product of evolution.
 
 [00:19:16] Neil Slade:  
 Yeah.
@@ -391,7 +397,7 @@ Yeah,
 But from the forward portion of the brain. So I guess the bottom line is the forward portions of the brain can be used not only for good but for evil as well.
 
 [00:27:01] Neil Slade:  
-To a certain extent, and Hitler is perfect example of this. He might be someone who was 99% pushed backwards, but yet there was 1% genius that got through. Okay, now that's a dangerous combination, and it was lethal to him as well as tens of millions of people. So the question becomes, who- is 1% frontal lobe enough? And the answer is no. So you know-
+To a certain extent, and Hitler is the perfect example of this. He might be someone who was 99% clicked backwards, but yet there was 1% genius that got through. Okay, now that's a dangerous combination, and it was lethal to him as well as tens of millions of people. So the question becomes, who- is 1% frontal lobe enough? And the answer is no. So you know-
 
 [00:27:38] Art Bell:  
 You know, I- Neil, I've got to say I'm not sure I buy this. In other words, in my mind, such a charismatic, albeit evil person, could have been using a great deal of his forward brain, but simply for the wrong reason. Look, most things we have on Earth, nuclear energy, you name it, brother, we'll talk about it. Most power on Earth of any kind has a positive and negative, a God and a devil, a good and a bad, a yin and a yang.

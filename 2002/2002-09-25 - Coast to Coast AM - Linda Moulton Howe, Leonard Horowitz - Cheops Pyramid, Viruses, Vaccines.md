@@ -323,7 +323,13 @@ Yes.
 And you cannot conceive that there would be people that would not operate on the same level of love and integrity.
 
 [00:46:23] Art Bell:  
-No, that's not true, Doctor. I can't imagine those people. That's why we have police. That's why we have the FBI and so on and so on. But there are those people. But yeah, that's the part that.
+No, that's not true, Doctor. I can imagine those people. That's why we have police. That's why we have the FBI and so on and so on.
+
+[00:46:29] Leonard Horowitz:  
+But operating from the White House?
+
+[00:46:29] Art Bell:  
+There are those people. But yeah, that's the part that-
 
 [00:46:31] Leonard Horowitz:  
 Okay, now let me give you some additional fuel for consideration. This comes from John Loftus. It is part of the release that we have on the `healingcelebrations.com` website on the smallpox and anthrax story that where predates this whole agenda predated 9/11 by years. That's the smallpox, anthrax vaccines, all and West Nile, as we detail in the book Death in the Air. All is an agenda that's been evolving for years. Now this is from John Loftus. He's an attorney. He's a former U.S. Department of Justice Nazi crime war crimes prosecutor for the United States government. He's also the president of the Florida Holocaust Museum. Here is his quote regarding the Bush family. Quote-
@@ -368,10 +374,10 @@ All of this is all fine and well, but it doesn't yet say it says. Well, you know
 That's Loftus's statement, and there's no question that these people are not stupid. They don't sit around playing tiddlywinks. They study. They know. They've got investigators out there with the millions of dollars that they can pay to have sophisticated investigations done, particularly when it comes to economics.
 
 [00:49:53] Art Bell:  
-Well, I mean, but what you're saying is that you believe that pharmaceutical companies, in concert with, I don't know, British hierarchy and American hierarchy, as in the Bush administration, have spread these diseases intentionally in order to sell the cures.
+Well, I mean, but what you're saying is that you believe that pharmaceutical companies, in concert with, I don't know, British hierarchy and American hierarchy, as in the Bush administration, have spread these diseases intentionally in order to sell the cures. Or-
 
 [00:50:13] Leonard Horowitz:  
-Yes. Now, let me know.
+Yes. Now, let me-
 
 [00:50:14] Art Bell:  
 I mean, that's what it comes down to, right?
@@ -461,13 +467,13 @@ God has blessed this great nation. It's time we, the people, bless God by utiliz
 All right, wait a minute. You can give us an example. If you know, there, I have your definition of what the new world order, what you believe it means. If I were to ask President Bush, the present President Bush or the prior one, what they meant by new world order, what do you think their response would be?
 
 [00:58:04] Leonard Horowitz:  
-I certainly here's the distraction. I certainly don't believe that their response would be that the new world order is something that world wrestling champions would use as their slogan to promote the scam of wrestling. That's what it comes. That's what they've done. They've taken that term that the president used, which really is indicative of the multinational corporate virtual fascist evolution into globalistic economy, and not caring about people, putting money first and politics first before people's health and safety, and that ultimately that's what this evolution into a new world order is. And the biggest issue is that they have a full intention.
+I certainly here's the distraction. I certainly don't believe that their response would be that the new world order is something that world wrestling champions would use as their slogan to promote the scam of wrestling. That's what it comes. That's what they've done. They've taken that term that the president used, which really is indicative of the multinational corporate virtual fascist evolution into globalistic economy, and not caring about people, putting money first and politics first before people's health and safety, and that ultimately that's what this evolution into a new world order is. And the biggest issue is that they have a full intention-
 
 [00:58:49] Art Bell:  
-You're telling me again what?
+You're telling me again what-
 
 [00:58:49] Leonard Horowitz:  
-The United States population, along with half of the globe's population, by half.
+Reduce the United States population, along with half of the globe's population, by half.
 
 [00:58:53] Art Bell:  
 You're telling me again what you think it is? I asked you, what do you think they would say it is?
@@ -773,7 +779,7 @@ You don't believe me, and 50%, as you mentioned, of the people emailing you now 
 Yes.
 
 [01:21:04] Leonard Horowitz:  
-You didn't read to match that. The fact is that it's totally experimental. Cowpox is what they're injecting you with. That's precisely what it is.
+You didn't read to match that. The fact is that it's totally experimental. Cow pus is what they're injecting you with. That's precisely what it is.
 
 [01:21:13] Art Bell:  
 Right.
@@ -1043,10 +1049,22 @@ Okay, Frank.
 And I have two points. The first of which is that the Buffalo News on the 23rd of this month published an article in their foreign policy section, which details the specific cultures the U.S. sent to Iraq in the mid 1980s. And the article is called "U.S. Sent Iraq Germs in Mid 80s." The author is Douglas Turner, and he's the News Washington Bureau Chief for that newspaper. And they detailed that we sent basically 72 shipments of clones of germs and specific chemical substances that did have military application. The article is certainly, I think, would suffice as backup material for some of the claims made.
 
 [01:38:34] Art Bell:  
-Okay, and that's what we know about. Imagine what we don't know about yet that might have been sent. I, you know, right.
+Okay, and that's what-
+
+[01:38:34] Caller 2 (Frank):  
+And-
+
+[01:38:35] Art Bell:  
+That's what we know about. Imagine what we don't know about-
+
+[01:38:37] Caller 2 (Frank):  
+Right.
+
+[01:38:37] Art Bell:  
+Yet that might have been sent. I, you know, right.
 
 [01:38:40] Caller 2 (Frank):  
-I have one other.
+Now I have one other-
 
 [01:38:41] Leonard Horowitz:  
 I think, Frank, your point is so beautifully taken. Why is it's only in the Buffalo News? Why don't we see it on ABC, CBS, NBC, CNN, and New York Times, Washington Post, and LA Times? This is incredible. Here we have a president of the United States willing to go solo and take our country into war that may, in fact, create entire war over the Middle East, and if not the entire world,
@@ -1130,13 +1148,25 @@ And his concerns stem from many sources of intelligence. Mine is simply one smal
 Good enough. Just before we dive back into the phones, and I'm ready to do that, I want to ask you this, in behalf of my listeners, what are your politics?
 
 [01:46:33] Leonard Horowitz:  
-I don't have any. I'm not a. I refuse to. I used to be a liberal Democrat, and then I became more of a right-wing conservative, and then I realized that that was a scam too. Basically, the same one I said. You, if I was to declare myself, I would say I'm libertarian.
+I don't have any. I'm not a. I refuse to. I used to be a liberal Democrat, and then I became more of a right-wing conservative, and then I realized that that was a scam too. Basically, the same one, as I said.
+
+[01:46:45] Art Bell:  
+You sw-
+
+[01:46:46] Leonard Horowitz:  
+If I was to declare myself, I would say I'm libertarian.
 
 [01:46:50] Art Bell:  
-So you swung from being a liberal Democrat to a yeah conservative.
+So you swung from being a liberal Democrat to a-
+
+[01:46:52] Leonard Horowitz:  
+Yeah.
+
+[01:46:53] Art Bell:  
+Conservative?
 
 [01:46:53] Leonard Horowitz:  
-I have a political background. My father was a politician in Southern New Jersey. My college roommate is currently Senator Robert Torricelli from New Jersey, and I know politics inside and out. And when I was very young, we had in my neighborhood we had the death, the killing of an FBI agent because this agent was investigating something that was going on of national significance in my own hometown, and I was very privy to the fact that politics go on and people are killed. At a young age, I learned some lessons.
+You know, I have a political background. My father was a politician in Southern New Jersey. My college roommate is currently Senator Robert Torricelli from New Jersey, and I know politics inside and out. And when I was very young, we had in my neighborhood we had the death, the killing of an FBI agent because this agent was investigating something that was going on of national significance in my own hometown, and I was very privy to the fact that politics go on and people are killed. At a young age, I learned some lessons.
 
 [01:47:30] Art Bell:  
 All right, first-time caller line, you're on the air with Doctor Horowitz. Good morning.
@@ -1307,7 +1337,19 @@ And we've got it.
 Yes.
 
 [01:55:40] Art Bell:  
-See what a the definition and the function of HIV/AIDS. Yeah, coincidence. Big coincidence. Wildcard line, you're on the air with Doctor Horowitz. Hello.
+See what a-
+
+[01:55:41] Leonard Horowitz:  
+The definition-
+
+[01:55:42] Art Bell:  
+Coinci-
+
+[01:55:42] Leonard Horowitz:  
+And the function of HIV/AIDS.
+
+[01:55:44] Art Bell:  
+Yeah, coincidence. Big coincidence. Wildcard line, you're on the air with Doctor Horowitz. Hello.
 
 [01:55:49] Caller 4 (Deborah):  
 Hi, this is Deborah in San Antonio, Texas.
@@ -1370,7 +1412,7 @@ There were warnings, yes.
 Yeah, and yet I think it was several months ago. It might have even been Condoleezza Rice who said, "Well, we never thought that they would use airliners, you know, in the manner in which they did." So that seems to me to be a direct contradiction. Also, this FBI agent that was testifying last week under anonymity that you know he had been told not to investigate somebody who turned out to be one of the hijackers. Well, I think you know those people in Congress should be asking who gave that order and why. And also, when you look at the you know the fact that the current president had at one point been had as a business partner one of Bin Laden's brothers. Now I know it's a big family and everything, but you know you add these things up, and to me it starts to it's starting to smell like the Kennedy conspiracy.
 
 [02:02:07] Art Bell:  
-No, you're smelling as Dr. Horowitz is complicity.
+In other words, you're smelling, as Dr. Horowitz is, complicity.
 
 [02:02:11] Caller 5 (Bruce):  
 Yeah, I mean you know if you look at the Kennedy assassination, even if you only believe, you know, say one tenth of what Oliver Stone brought out in JFK, you'd have to realize that.
@@ -1385,7 +1427,7 @@ Yeah. Well, you know, even there, you'd have to realize that the official govern
 Oh well, right. All right. Listen, I've got to go. We're running out of time, and I want to give Doctor Horowitz time to again plug his website and the telephone number for Death in the Air, which you can get. I mean, if you're even mildly curious and think you might be onto something here, you're going to want to get that book, Doctor.
 
 [02:02:48] Leonard Horowitz:  
-Well, thank you, Art. Bruce, I'm you living in Toronto. I'm going to be in Toronto presenting the Healing Celebrations event on October the 5th. That's just a week from Saturday, so I hope you'll attend. People can get information about that event or the books that we've discussed during the program by going, calling 888-508-4787. That's 888-508-4787. Easy way to remember it is 888-50-VIRUS, V-I-R-U-S. And you can also go to `healingcelebrations.com`, `healingcelebrations.com` for a lot of great information on the health aspects that we've been talking about. The book Healing Celebrations is what I urge people to get.
+Well, thank you, Art. Bruce, I'm- are you living in Toronto? I'm going to be in Toronto presenting the Healing Celebrations event on October the 5th. That's just a week from Saturday, so I hope you'll attend. People can get information about that event or the books that we've discussed during the program by going, calling 888-508-4787. That's 888-508-4787. Easy way to remember it is 888-50-VIRUS, V-I-R-U-S. And you can also go to `healingcelebrations.com`, `healingcelebrations.com` for a lot of great information on the health aspects that we've been talking about. The book Healing Celebrations is what I urge people to get.
 
 [02:03:38] Art Bell:  
 All right, Doctor, we're out of time. Thank you.

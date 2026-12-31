@@ -151,7 +151,7 @@ I was wondering what floor you all live on?
 The nineteenth floor, Lucas.
 
 [00:25:34] Caller 3 (Lucas):  
-Goodness gracious, do you?
+Goodness gracious. Do you all-
 
 [00:25:35] Art Bell:  
 So, in other words, I'm about 200 feet, almost 200 feet in the air.
@@ -472,7 +472,13 @@ You think they were?
 I think that they had called something into their home that was causing the havoc that they were experiencing.
 
 [00:51:40] Art Bell:  
-But you said not a ghost. You think some? You think it was what then?
+But you said not a ghost.
+
+[00:51:41] Barbara McBeath:  
+Not a ghost.
+
+[00:51:41] Art Bell:  
+You think some- You think it was what then?
 
 [00:51:44] Barbara McBeath:  
 I think it's the type of thing that causes possession, that type of entities that come to people when they're conducting seances or using a Ouija board, which I have been involved in in my past.
@@ -1632,10 +1638,10 @@ Well, I don't know about the story, but let's have the comment and the question.
 Okay, the question would be: My friend has a Nord Lead 2 keyboard, and it comes up with some algorithms that are amazing, as far as I mean, it's almost as if they're opening a portal to the ghost world. And I'm curious what you guys might have to say on something like that. But I mean, as far as like you know, on the EVPs and all that, like how would they, you know, does that actually connect with the ghosts? And does that actually like connect with the ghosts? You know, as far as any kind of way that they're, you know, that they're clicking in, you know, to pick up signals.
 
 [02:10:19] Art Bell:  
-I'm not sure I understand the nature of the question.
+I'm not sure I understand the nature of the question, actually.
 
 [02:10:21] Barbara McBeath:  
-Actually, I'm not either. I don't understand what he-
+I'm not either. I don't understand what he-
 
 [02:10:25] Art Bell:  
 But there's nothing. These again are recorded on either a digital or a tape device, one of the two, mostly digital in the last year or two, and they come randomly. Although I must say that a lot of the ones we've had tonight appear to be direct responses, or you know, fairly direct responses. So I'm sorry, but I just didn't understand that question. Wildcard line, you're on the air with Barbara McBeath of the GIS.
@@ -1710,7 +1716,19 @@ Remember, I said a little while ago. Imagine trucking across the country and hea
 All right, Wayne in Exeter, California says, "Gee, Art, I hope what we're hearing, those things we're hearing, are latent energy patterns being replayed somehow. I'd really hate to think there is no more justice and compassion in the next life than there is in this one." I agree with that, Barbara.
 
 [02:16:13] Barbara McBeath:  
-I do too. I hope everything about EVP is theory, and it's quite exciting with the technology being developed today. No matter if they do find out and get a definite answer on what these voices are. I hope I'm alive to learn it.
+I do too.
+
+[02:16:15] Art Bell:  
+I hope there's some kind of energy.
+
+[02:16:15] Barbara McBeath:  
+Everything about EVP is theory. And-
+
+[02:16:19] Art Bell:  
+Yeah.
+
+[02:16:21] Barbara McBeath:  
+It's quite exciting with the technology being developed today. No matter if they do find out and get a definite answer on what these voices are. I hope I'm alive to learn it.
 
 [02:16:37] Art Bell:  
 Me too. I know what they aren't. And in the beginning, when we started dealing with EVP, we thought, oh well, maybe it's some radio station, you know, and it's somehow getting into the recorder. And it's obviously not anything of that sort.

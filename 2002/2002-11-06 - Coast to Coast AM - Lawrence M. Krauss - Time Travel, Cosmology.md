@@ -179,9 +179,15 @@ Well, who was in the address line? Millions of people.
 Yeah, as to it was anybody that had simple, it like had simple city, simple name, simple this, simple that.
 
 [00:30:23] Art Bell:  
-I see, I see. It's like they were searching for someone.
+I see, I see. So you-
 
-[00:30:25] Caller 3 (Steve):  
+[00:30:24] Caller 3 (Steve):  
+It's like they were searching for someone.
+
+[00:30:26] Art Bell:  
+Yeah.
+
+[00:30:26] Caller 3 (Steve):  
 Because it started out, it said, "If you're a time traveler, I'm looking for a reliable -"
 
 [00:30:29] Art Bell:  
@@ -227,7 +233,13 @@ The trip?
 The chip.
 
 [00:32:41] Art Bell:  
-Oh, the chip. The chip. The chip.
+Oh, the chip. The chip.
+
+[00:32:43] Caller 4:  
+Yeah.
+
+[00:32:43] Art Bell:  
+The chip.
 
 [00:32:43] Caller 4:  
 Absolutely, I definitely have opinions about this.
@@ -665,7 +677,13 @@ So these particles should decay. I mean, in the world of physics, they should de
 Well, okay. What Einstein told us. Let's take it back to something that's a little more personal. You in a spaceship, okay? Einstein told us that if you travel out in a spaceship and you're going very close to the speed of light, and if I'm watching you, your clocks appear to be slow compared to mine. So when my clock ticks, you know, goes for an hour, your clock may only tick for a second. Okay, that's what it looked like. It looked to me like, oh, your clock is running very slowly. My clock has clicked 3,600 seconds, and yours has only clicked one. There's something wrong with your clock. But what it really means is, in fact, that time is relative. That in your frame. For example, if you went to the center of the galaxy, which is about 40,000 light years away, and very close to the speed of light, if I were watching you, it'd take 40,000 years. Okay, it'd be pretty boring, but it'd take 40,000 years for you to get there. But in your frame, if you're traveling very fast, that whole trip could just take two weeks. And it really would. It's not science fiction. If you were traveling close enough to the speed of light, that trip for you would literally just take two weeks. And whereas obviously for someone on the ground or a civilization on the ground would take 40,000 years. And so and it's absolutely true that that's what would happen. And so for these muons-
 
 [00:59:55] Art Bell:  
-So no, let me get this straight. You could take a two-week trip, and you - now you're back, and 40,000 years have elapsed on Earth.
+So in other words- Let me get this straight.
+
+[00:59:57] Lawrence M. Krauss:  
+Yeah.
+
+[00:59:57] Art Bell:  
+You could take a two-week trip, and you - now you're back, and 40,000 years have elapsed on Earth.
 
 [01:00:04] Lawrence M. Krauss:  
 Yes.

@@ -130,19 +130,25 @@ All right, I got a story for you.
 All right.
 
 [00:34:39] Caller 5:  
-My friend, he said he was in his backyard, and he was the motion light kept going on and off, and he saw something out in the back, and he didn't know what it was. He said it looked kind of like a deer, but kind of like an alien, and all of a sudden, like I thought he was crazy. I didn't know what he was talking about, and then a year later, we were out on his back porch with a bunch of buddies, and the guy that was with us, his grandmother lived across the street, and turn that down, and the guy lived across His grandmother lived across the street, and I'm choking here. I'm sorry.
+My friend, he said he was in his backyard, and he was the motion light kept going on and off, and he saw something out in the back, and he didn't know what it was. He said it looked kind of like a deer, but kind of like an alien, and all of a sudden, like I thought he was crazy. I didn't know what he was talking about, and then a year later, we were out on his back porch with a bunch of buddies, and the guy that was with us, his grandmother lived across the street, and turn that down, and the guy lived across His grandmother lived across the street, and I'm choking here. I'm sorry, Art.
 
 [00:35:21] Art Bell:  
-Yeah, you're choking because someone turned the radio on. I try to warn people. You know, it's going to make you sound like an idiot because you're going to hear your own voice. Yeah,
+Yeah, you're choking because someone turned the radio on. I try to warn people.
+
+[00:35:25] Caller 5:  
+Yeah, yeah.
+
+[00:35:26] Art Bell:  
+You know, it's going to make you sound like an idiot because you're going to hear your own voice.
 
 [00:35:28] Caller 5:  
-That's what they're doing, basically.
+Yeah, that's what they're doing, basically.
 
 [00:35:29] Art Bell:  
 Well, all right,
 
 [00:35:29] Caller 5:  
-Keep that down. All right,
+Keep that down. All right, I'm sorry.
 
 [00:35:31] Art Bell:  
 No, turn it off all the way. Tell them turn it off.
@@ -382,10 +388,10 @@ But Ed, I really need it all to examine it slowly over the years and determine t
 I'm sure that's the case, Art.
 
 [00:53:00] Art Bell:  
-So
+So, when-
 
 [00:53:01] Edward A. Dames:  
-When maybe a doubloon or so.
+Maybe a doubloon or so.
 
 [00:53:03] Art Bell:  
 When Ed, when will the gold show?
@@ -394,7 +400,25 @@ When Ed, when will the gold show?
 It should be no later than June. We just came out of the field on a child search, and we're back in the field next week on a child search.
 
 [00:53:13] Art Bell:  
-We'll add that to my birthday, June. So it's a birthday present then. What day? What day? Think of it that way. June 17th.
+Well, Ed, that's
+
+[00:53:15] Edward A. Dames:  
+So-
+
+[00:53:15] Art Bell:  
+My birthday, June. So it's a birthday present then.
+
+[00:53:18] Edward A. Dames:  
+What day?
+
+[00:53:18] Art Bell:  
+I think of it that way.
+
+[00:53:18] Edward A. Dames:  
+What day, Art?
+
+[00:53:19] Art Bell:  
+June 17th.
 
 [00:53:20] Edward A. Dames:  
 June 17th.
@@ -850,10 +874,16 @@ Yeah, yeah. I'm not going to go into the details about the abortion itself, the 
 Oh God!
 
 [01:17:30] Edward A. Dames:  
-But how in the world? I mean, in terms of eschatology, eschatology deals with it's a branch of theology that deals with death and the afterlife and finality. How do you explain how a fetus through time can ideationally can come up and somehow impart the ideas and the English words? I can't breathe. Help me! I couldn't breathe. Ont electromagnetically onto something. I mean,
+But how in the world? I mean, in terms of eschatology, eschatology deals with it's a branch of theology that deals with death and the afterlife and finality. How do you explain how a fetus through time can ideationally can come up and somehow impart the ideas and the English words? I can't breathe. Help me! I couldn't breathe. Ont- electromagnetically onto something. I mean,
 
 [01:18:03] Art Bell:  
-Do you have any thoughts? Do you have any ideas?
+Do you have any thoughts?
+
+[01:18:04] Edward A. Dames:  
+Think of the implic-
+
+[01:18:04] Art Bell:  
+Do you have any ideas?
 
 [01:18:05] Edward A. Dames:  
 No, I don't.
@@ -958,7 +988,13 @@ The effects are very similar, whether or not we're the quantum theory is explain
 Well, it is, but I mean, two molecules doing the same thing at the same time, no matter how far separated they are.
 
 [01:26:29] Edward A. Dames:  
-Well, what we found out is that in terms of using human DNA, remember, long years ago, I think it was like seven years ago on your show, I talked about CIA experiments trying to develop the psi switch, where an agent, an agent who would get caught with, let's say, a radio transmitter in the heel of their boot or something like that, or in their watch, yes, a pretty damning thing. So why not use your mind to flip a switch somewhere and communicate using your mind?
+Well, what we found out is that in terms of using human DNA, remember, long years ago, I think it was like seven years ago on your show, I talked about CIA experiments trying to develop the psi switch, where an agent, an agent who would get caught with, let's say, a radio transmitter in the heel of their boot or something like that, or in their watch,
+
+[01:26:49] Art Bell:  
+Yes.
+
+[01:26:49] Edward A. Dames:  
+It's a pretty damning thing. So why not use your mind to flip a switch somewhere and communicate using your mind? And wha-
 
 [01:26:55] Art Bell:  
 Oh, absolutely, nothing to find in the boot. All right, hold on, Ed. We're at the top of yet another hour. It's amazing how time flies. Major Ed Dames, otherwise affectionately known as Doc Doom, is my guest. It's already quite a night. So that was an abortion. My God, that makes it all that much worse. From the high desert, I'm Art Bell.
@@ -1362,8 +1398,11 @@ So there should be people out there, or have they already done it, submitting fr
 [02:00:40] Edward A. Dames:  
 Well, they did it because I mentioned it 6 years ago on your show.
 
-[02:00:44] Edward A. Dames:  
-Huh. But there's other names too that are more contemporary that are still classified. But anyway,
+[02:00:43] Art Bell:  
+Uh-huh.
+
+[02:00:45] Edward A. Dames:  
+But there's other names too that are more contemporary that are still classified. But anyway,
 
 [02:00:49] Art Bell:  
 And the these freedom of information requests came back with positive results for fast so-called fast walkers.
@@ -1826,6 +1865,9 @@ And it's a big marker to look at. So I guess Ed, this caller is saying, well, co
 
 [02:29:34] Edward A. Dames:  
 Actually, it's an interesting question because we do have remote viewing sessions to indicate there is something that happens to our atmosphere that is totally unprecedented. And yes, it does deal with some type of, for lack of a better word, poison. But it is not biological.
+
+[02:29:52] Art Bell:  
+Hmm.
 
 [02:29:53] Edward A. Dames:  
 And I don't understand the data, so I don't talk about things I don't understand.

@@ -589,8 +589,14 @@ You know, I was at my the storage space where we keep the old Communion letters 
 [00:49:17] Art Bell:  
 These are letters you received after the publication of Communion?
 
-[00:49:21] Whitley Strieber:  
-Publication of Communion. Yeah, when we were still in paper letters, we still get them every day on email. We have those saved too.
+[00:49:20] Whitley Strieber:  
+After publication of Communion, yeah.
+
+[00:49:22] Art Bell:  
+Yeah.
+
+[00:49:23] Whitley Strieber:  
+When we were still in paper letters, we still get them every day on email. We have those saved too.
 
 [00:49:31] Art Bell:  
 Sure. I have heard through the grapevine that you have had, after a very long period of a drought, if you will, that you've had another contact. Is it true?
@@ -778,16 +784,28 @@ Okay.
 So it went on, and eventually, I found myself living or aware of being alive in a total of five different parallel universes, one of which Anne did not-I had never even met Anne in. She was not in that one, and in the other four, she was. In the fifth one, I had a child, a small boy. I had a little boy. I had my son is now an adult, but I had a much smaller, much younger child, and we were walking down toward a bay on the sea, and you understand, and this was middle of the day, and in this universe, Anne had died in 2004, of the stroke, and I was with my grandson, who was now about three. This child, it was just incredible. Art, the whole experience, if it was just, you know, I have to tell you that either I have the most extraordinary imagination, or there was in some way some kind of reality involved here that is so far beyond the pale. That
 
 [01:10:57] Art Bell:  
-Oh, this doesn't sound like something your mind would make up in the course of a dream or anything else.
+Oh, this doesn't sound like something your mind would make up in-
+
+[01:11:00] Whitley Strieber:  
+No, it doesn't.
+
+[01:11:00] Art Bell:  
+The course of a dream or anything else.
 
 [01:11:02] Whitley Strieber:  
-Not at all.
+Not at all. Not at all. It doesn't.
 
 [01:11:03] Art Bell:  
-It doesn't. No. My goodness, Whitley.
+No.
+
+[01:11:05] Whitley Strieber:  
+Not at all.
+
+[01:11:05] Art Bell:  
+No. My goodness, Whitley.
 
 [01:11:08] Whitley Strieber:  
-I know.
+Yeah, I know.
 
 [01:11:09] Art Bell:  
 So it was. It was. How did you move from one to the next?
@@ -1550,7 +1568,10 @@ Hello, Mr. Strieber.
 Hi.
 
 [02:27:08] Caller 13 (Kevin):  
-Hello, Art. How are you doing?
+Hello. Hello, Art. How are you doing?
+
+[02:27:09] Whitley Strieber:  
+Fine.
 
 [02:27:09] Art Bell:  
 Fine.
@@ -1577,10 +1598,16 @@ Well, there's a very interesting book by Jacques Vallée called Passport to Mago
 Great.
 
 [02:28:06] Whitley Strieber:  
-So, yeah, it's probably been with us for a while.
+So-
+
+[02:28:06] Art Bell:  
+Okay.
+
+[02:28:07] Whitley Strieber:  
+Yeah, it's probably been with us for a while.
 
 [02:28:09] Art Bell:  
-Something about Coast.
+Something about Coast?
 
 [02:28:11] Caller 13 (Kevin):  
 Yes, and Art. Yes, I have to say that Coast to Coast AM has been a- as was mentioned earlier in the program, that Coast to Coast AM has been an inspiration to some people. It was a very big inspiration to me in a certain way. That I had a few problems before I started listening to Coast to Coast AM. I had a bad bout of insomnia, and also I had a point in my life where I didn't know what I wanted to do. And after I started listening to Coast to Coast AM, for some reason, I started sleeping a lot better than it than I did before. And beforehand, I didn't know what I wanted to get into.

@@ -200,8 +200,8 @@ I don't know, but my conclusion is, and we'll, in the next half hour, get into t
 [00:16:16] Art Bell:  
 The people like the NSA.
 
-[00:16:18] Richard C. Hoagland:  
-Because I totally agree, it is against federal law to misuse the official insignia and seals of the United States government.
+[00:16:17] Richard C. Hoagland:  
+N-S- because I totally agree, it is against federal law to misuse the official insignia and seals of the United States government.
 
 [00:16:28] Art Bell:  
 They're not humored by that kind of stuff.
@@ -1428,10 +1428,22 @@ It fits in beautifully. Now it doesn't mean it's true. It simply means there's a
 Okay. Well, unless I misheard what the man said, and he's still here-
 
 [01:18:47] Caller 2 (John):  
-I'm still here.
+I'm still here, Art.
 
 [01:18:48] Art Bell:  
-I don't think I did. He said the same thing that, essentially, exactly what you said.
+I don't think I did. He said the same thing that-
+
+[01:18:51] Richard C. Hoagland:  
+Yeah.
+
+[01:18:52] Art Bell:  
+Essentially-
+
+[01:18:52] Richard C. Hoagland:  
+Exactly.
+
+[01:18:53] Art Bell:  
+Exactly what you said.
 
 [01:18:54] Richard C. Hoagland:  
 Yeah, we're not far apart. And I'm saying that these commercials running are telegraphed from people who are more in the know than we are, and are telling others that are in the know, get ready.
@@ -1661,7 +1673,7 @@ All right, everybody's confirming this, then.
 [01:34:50] Richard C. Hoagland:  
 Yeah, no, this is actually linked on a site. I'm looking at it now. So, what is Project 415? He's right. It was in the May Daily Telegraph reference. There's an April 1998 reference. There is. Let me go down to the bottom of this. The original story appeared in the New Statesman. All right, and there's extensive references. This is a real project.
 
-[01:35:17] Caller 4 (John):  
+[01:35:17] Art Bell:  
 Right.
 
 [01:35:17] Richard C. Hoagland:  
@@ -1671,7 +1683,13 @@ And I believe this was dated 12th of August, 1988. You're right. That was during
 He also mentions where the people are coming from, like the GCHQ, the Government Communications and NSA.
 
 [01:35:30] Richard C. Hoagland:  
-Yep, that's the British headquarters for this project.
+Yep, that's-
+
+[01:35:30] Caller 4 (John):  
+And in there it also states-
+
+[01:35:31] Richard C. Hoagland:  
+That's the British headquarters for this project.
 
 [01:35:33] Caller 4 (John):  
 Yeah, right. That- it states that this monitoring stations are the Government Communications HQ at Cheltenham and the NSA.
@@ -1695,7 +1713,7 @@ Well, obviously, if you're listening, you got to transmit the data down to Earth
 Yes, sir. But you can do that from a geosynchronous point. You don't need to go billions of miles out.
 
 [01:36:43] Richard C. Hoagland:  
-Oh, right. No, no, no. Well, I mean, the inference is that we're looking at geosynchronous satellites, and that they just happen to be in the beam of the telescope. The problem with that is that if they're in geosynchronous orbit, there is no relative motion basically between the ground station, the antenna, and the satellite. So there's no Doppler shift, and you certainly wouldn't get a frequency change of 1 million hertz between one day and the next.
+Oh, right. No, no, no. Well, I mean, the inference here is that we're looking at geosynchronous satellites, and that they just happen to be in the beam of the telescope. The problem with that is that if they're in geosynchronous orbit, there is no relative motion basically between the ground station, the antenna, and the satellite. So there's no Doppler shift, and you certainly wouldn't get a frequency change of 1 million hertz between one day and the next.
 
 [01:37:05] Art Bell:  
 No, that's absolutely correct, and it wouldn't just be a slamming carrier up there either.
@@ -1815,7 +1833,13 @@ It turns out it was killed at a key particular point in terms of where it was lo
 Correct.
 
 [01:47:10] Richard C. Hoagland:  
-The horse symbol in ancient Celtic mythology, stretching back through to Egypt, signifies death. It's the carrying of the soul to transcendence. The very troubling part about this is this persistent image of death on television in these commercials, simultaneous with suddenly a call from the unknown, a cry across the stellar distances of something coming to pay a call, just as we are entering the middle of the Taurid meteor stream which we're in now. And on Friday, there appears to be a possibility- just want to phrase this carefully- that a chunk of something in that damn stream, à la Graham Hancock and his latest book. Remember Graham and his, of course, intense preoccupation with the Taurid meteor showers,
+The horse symbol in ancient Celtic mythology, stretching back through to Egypt, signifies death. It's the carrying of the soul to transcendence. The very troubling part about this is this persistent image of death on television in these commercials, simultaneous with suddenly a call from the unknown, a cry across the stellar distances of something coming to pay a call, just as we are entering the middle of the Taurid meteor stream which we're in now. And on Friday, there appears to be a possibility- just want to phrase this carefully- that a chunk of something in that damn stream, à la Graham Hancock and his latest book. Remember Graham and his-
+
+[01:47:57] Art Bell:  
+Of course.
+
+[01:47:57] Richard C. Hoagland:  
+Intense preoccupation with the Taurid meteor showers?
 
 [01:48:00] Art Bell:  
 Yes.

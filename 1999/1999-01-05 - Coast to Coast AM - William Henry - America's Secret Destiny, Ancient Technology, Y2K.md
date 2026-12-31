@@ -180,7 +180,13 @@ That's right. And we put three together, but then on the other side of the coin,
 Yeah, yeah, really. It's like they need three at a time up there or somewhere down.
 
 [00:26:56] Art Bell:  
-But they are doing research now about men and women who are married, who love each other dearly, and they seem to die within very short periods of time. They're doing s-
+But they are doing research now-
+
+[00:26:58] Caller 2 (John):  
+Uh-huh.
+
+[00:26:58] Art Bell:  
+About men and women who are married, who love each other dearly, and they seem to die within very short periods of time. They're doing s-
 
 [00:27:06] Caller 2 (John):  
 Now that's whether they're old or young?
@@ -525,13 +531,13 @@ And you know what?
 Now, did you -
 
 [00:38:40] Caller 6 (Jessie):  
-I didn't tell them?
+I didn't tell them.
 
 [00:38:41] Art Bell:  
-Well, that was going to be my next question. You didn't tell them.
+Well, that was going to be my next question. You didn't tell them. You-
 
 [00:38:44] Caller 6 (Jessie):  
-Can't. If I can't pay the rent, I can't feed my kid. All my morality will kick in sometime later in the week. But I just couldn't believe it.
+Can't. If I can't pay the rent, I can't feed my kid. My morality will kick in sometime later in the week. But I just couldn't believe it.
 
 [00:38:53] Art Bell:  
 No, no, come on. What will you do later in the week?
@@ -1344,7 +1350,7 @@ So, the arrival of the King of Terror is the beginning of the 1,000 years of pea
 Yes.
 
 [01:38:00] Art Bell:  
-How you know we live? Let's talk about this for a second. We live in a day and age now where there are all kinds of claimed messiahs and figures and cults and on and on and on. It's a really cynical time we live in, and anybody, any person, any being that would claim to be the king of terror returning. How can you imagine that he would be regarded seriously in modern America today? How?
+How you know we live? Let's talk about this for a second. We live in a day and age now where there are all kinds of claimed messiahs and figures and cults and on and on and on. It's a really cynical time we live in, and anybody, any person, any being that would claim to be the king of terror returning. How can you imagine that he would be regarded seriously in modern America today? How? How?
 
 [01:38:42] William Henry:  
 Yeah, I mean it's just unbelievable. I mean it is talk about an against all odds kind of mission, and we'll just have to see. I mean this is where you know the possibility exists of using mass communication and so forth. That's but especially. Look at what just happened with Clinton. I mean, imagine what would happen if you have this figure, the kind of media attention, media frenzy that would be hoisted upon this figure, and so forth. It would be.
@@ -2133,10 +2139,10 @@ Probably, possibly, yeah, July, and they will be constructing another holy city,
 And you believe that all of this will culminate in July of '99, or very likely in July of '99, and this great ascension, this great joining will begin.
 
 [02:27:22] William Henry:  
-It'll begin then. Yeah, it's a process that goes from now until probably sometime around 2012 at least, and then beyond. The Mayans get into this picture where they have their say in terms of the-
+It'll begin then. Yeah, it's a process that goes from now until probably sometime around 2012 at least, and then beyond. The Mayans get into this picture where they have their say in terms of the time involved.
 
 [02:27:35] Art Bell:  
-In other words, one age ends and another begins at the end of the Mayan calendar.
+One- in other words, one age ends and another begins at the end of the Mayan calendar.
 
 [02:27:40] William Henry:  
 Right, and for what it's worth, Nostradamus said that identified the month as Sept. Sept is the French word for seven, but it could also be September. And I'm keeping my eye on 9/9/1999.
@@ -2145,7 +2151,13 @@ Right, and for what it's worth, Nostradamus said that identified the month as Se
 So it could be anywhere between July and September.
 
 [02:27:57] William Henry:  
-Right, because it seems the most auspicious time for opening the Hall of Records doesn't come until August 11, 1999. That's when the Grand Cross, an arrangement of the lion, bull, man, and eagle in the heavens forms above Earth, and then that matches up with the Sphinx below, the lion, bull, man, and eagle on Earth. And the nine nine nine nine is kind of interesting because if you look through Egyptian hieroglyphics, whenever you see the places where these god beings lived, they're identified by flags, and those nines are flags, and very often you'll see those flags grouped in bunches of four or five, similar to the way you see it in the date 9/9/1999.
+Right, because it seems the most auspicious time for opening the Hall of Records doesn't come until August 11, 1999.
+
+[02:28:04] Art Bell:  
+Okay.
+
+[02:28:04] William Henry:  
+That's when the Grand Cross, an arrangement of the lion, bull, man, and eagle in the heavens forms above Earth, and then that matches up with the Sphinx below, the lion, bull, man, and eagle on Earth. And the nine nine nine nine is kind of interesting because if you look through Egyptian hieroglyphics, whenever you see the places where these god beings lived, they're identified by flags, and those nines are flags, and very often you'll see those flags grouped in bunches of four or five, similar to the way you see it in the date 9/9/1999.
 
 [02:28:39] Art Bell:  
 Isn't hasn't there been somebody like you, William, just before each millennium, or a variation of you?
@@ -2328,16 +2340,16 @@ I mean, I have a couple of drawings, and then there's some actual Sumerian cylin
 Now I, you've sent that to me. We should have had that on the website earlier.
 
 [02:37:35] William Henry:  
-Yeah,
+Yeah, I apolo-
 
 [02:37:35] Art Bell:  
-Because there's a big difference between pictures and drawings. And drawings,
+Because there's a big difference between pictures and drawings.
 
 [02:37:39] William Henry:  
-Right?
+And drawings, right.
 
 [02:37:41] Art Bell:  
-Huh. I'm sorry we didn't get that up in time. East of the Rockies, you're on the air with William Henry. Hi.
+Uh-huh. I'm sorry we didn't get that up in time. East of the Rockies, you're on the air with William Henry. Hi.
 
 [02:37:47] Caller 14 (Kevin):  
 Yeah. Hi. This is Kevin calling from Dallas.
@@ -2424,13 +2436,22 @@ Yeah, but it is misleading.
 Yeah, and no, I mean it's-
 
 [02:41:02] Art Bell:  
-Yeah, but more yeah than no. I mean it is misleading. You know, I understand now what you're saying, and you ought not be afraid to come at it directly.
+Yeah, but more yeah than no.
+
+[02:41:03] William Henry:  
+Okay.
+
+[02:41:03] Art Bell:  
+I mean it is misleading. You know, I understand now what you're saying, and you ought not be afraid to come at it directly.
 
 [02:41:10] William Henry:  
 Okay.
 
+[02:41:11] Art Bell:  
+Just-
+
 [02:41:11] Caller 14 (Kevin):  
-I do have a quick follow-up.
+Yeah, I do have a quick follow-up.
 
 [02:41:12] Art Bell:  
 Yeah, caller, you agree with that?

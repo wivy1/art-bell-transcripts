@@ -236,10 +236,19 @@ And it pushed the roof so hard down to the flat part of the seat that you sit in
 I saw the photo of your car, Walt, and I presume they declared it a total loss.
 
 [00:17:16] Walt Umenhofer:  
-Yeah, so fortunately nobody was. I mean, the reason this story is funny is because the car next to mine had some little children in it.
+Yeah, so fortunately nobody was. I mean, the reason this story is funny, Art, is because the car next to mine had some little children in it.
+
+[00:17:28] Art Bell:  
+Uh-huh.
 
 [00:17:28] Walt Umenhofer:  
-Huh. So the story is funny because nobody really got hurt at this point. It could have hit down there. The people were screaming and running, and I don't know. I'm all their clothes were ruined. You know, and there's no way to get this smell out of there.
+So the story is funny because nobody really got hurt at this point.
+
+[00:17:33] Art Bell:  
+It could have hit that other-
+
+[00:17:33] Walt Umenhofer:  
+The people, the people were screaming and running, and I don't know how- I'm sh- All their clothes were ruined. You know, and there's no way to get this smell out of there.
 
 [00:17:45] Art Bell:  
 It even, I guess, you know, the camera crew, which could have stayed in place bravely like those under fire, decided valor was better. Everybody,
@@ -955,10 +964,19 @@ But this is now a panel of three international forensic experts, and they are sa
 Oh, okay. Well, before they even get to the issue of forgery, they're also saying that the FBI and the Park Police totally mishandled it. That nowhere in forensic examination do you ever compare a note like this or any note to one document to make the certification, which is exactly what the Park Police and the FBI did. So the big question mark is why did they suspend the normal procedure? And I quote my article, which you have, the FBI crime lab assistant director and the former head of the questioned document unit at the bureau saying, "You know, he wanted a minimum of ten documents."
 
 [00:54:36] Art Bell:  
-Well, obviously there was funny business.
+Well, the-
+
+[00:54:36] Christopher Ruddy:  
+So obviously there was funny business.
 
 [00:54:38] Art Bell:  
-Yeah, the FBI crime lab, as we all know, is now under close scrutiny. There's going to be an international panel put together to look into the FBI crime lab.
+Yeah, the FB-
+
+[00:54:39] Christopher Ruddy:  
+Now they're all-
+
+[00:54:39] Art Bell:  
+The FBI crime lab, as we all know, is now under close scrutiny. There's going to be an international panel put together to look into the FBI crime lab.
 
 [00:54:48] Christopher Ruddy:  
 Well, who knows? There may be a lot of crime going on there.
@@ -1477,10 +1495,10 @@ Thank you, Art. Have a good one.
 Take care. Serious days in America.
 
 [01:50:05] Art Bell:  
-Well, a lot of faxes coming in, a lot of them on the Ruddy matter, and this is just typical, I suppose, Mr. Bell, Mr. Ruddy's only chance of surviving is to slowly release information, which may involve other officials, and so on and so on. And people are killed for a lot less. He says you would better watch your back as well. Given the reported scenario, be well and take care. Thank you, Milton, Seattle. Typical. Well, yeah, you know, I've thought about it, and so what? It's not exactly a cavalier attitude. I mean, I have thought about it. Believe me, if what seems to be true is true, then obviously powers that would do what they are alleged to have done or now seemingly have done, because where does a forgery lead you to one of two very destructive paths for somebody very powerful? And there's been a lot of pressure, and there's been a lot of manipulation, and I'm no fool. I know what could happen. But if I don't do it, then who is going to? If Chris Ruddy doesn't do it, then who is going to? If the Associated Press doesn't do it as they should, then who is going to? If 60 Minutes doesn't do it as they should, then who is going to? They should, and there are less noble things to die for, if that is what it comes to, than exposing the truth or chasing the truth. So there you are. Lines west of the Rockies. You're on the air. Hello. Hello,
+Well, a lot of faxes coming in, a lot of them on the Ruddy matter, and this is just typical, I suppose, Mr. Bell, Mr. Ruddy's only chance of surviving is to slowly release information, which may involve other officials, and so on and so on. And people are killed for a lot less. He says you would better watch your back as well. Given the reported scenario, be well and take care. Thank you, Milton, Seattle. Typical. Well, yeah, you know, I've thought about it, and so what? It's not exactly a cavalier attitude. I mean, I have thought about it. Believe me, if what seems to be true is true, then obviously powers that would do what they are alleged to have done or now seemingly have done, because where does a forgery lead you to one of two very destructive paths for somebody very powerful? And there's been a lot of pressure, and there's been a lot of manipulation, and I'm no fool. I know what could happen. But if I don't do it, then who is going to? If Chris Ruddy doesn't do it, then who is going to? If the Associated Press doesn't do it as they should, then who is going to? If 60 Minutes doesn't do it as they should, then who is going to? They should, and there are less noble things to die for, if that is what it comes to, than exposing the truth or chasing the truth. So there you are. Lines west of the Rockies. You're on the air. Hello.
 
 [01:52:02] Caller 14:  
-Art. Good morning.
+Hello, Art. Good morning.
 
 [01:52:04] Art Bell:  
 Good morning.
@@ -1564,16 +1582,22 @@ Did you listen to that, Charlie?
 Yeah. Well.
 
 [01:58:04] Art Bell:  
-Yes or no? Huh? Did you listen to the interview?
+Yes or no?
+
+[01:58:05] Caller 15 (Charlie Liberal):  
+Huh?
+
+[01:58:06] Art Bell:  
+Did you listen to the interview?
 
 [01:58:08] Caller 15 (Charlie Liberal):  
-Ah, parts of it. It's a bunch of crap.
+Ah, parts of it. It's a bunch of crap. You know-
 
 [01:58:10] Art Bell:  
-It is a a group of international forensic experts saying it's a forged letter is a bunch of crap.
+Oh, it is? A group of international forensic experts saying it's a forged letter is a bunch of crap?
 
 [01:58:17] Caller 15 (Charlie Liberal):  
-Wait, let me tell you something.
+Wait, let me tell you something. You guys-
 
 [01:58:18] Art Bell:  
 Yeah, do tell me something.
@@ -1615,10 +1639,16 @@ But again, you guys have this big type dream that you're going to get Bill Clint
 You really do think that's what this is, don't you?
 
 [02:00:09] Caller 15 (Charlie Liberal):  
-Well, you guys can't out camp campaign him, and you know the only way that you can win the election. Well, now you got Colin Powell, who's basically a moderate Democrat, if you ask me. But but that's the you guys can't beat Bill Clinton. By
+Well, you guys can't out camp campaign him, and you know the only way that you can win the election. Well, now you got Colin Powell, who's basically a moderate Democrat, if you ask me. But that's the- You guys can't beat Bill Clinton in an election, you know it.
 
 [02:00:23] Art Bell:  
-By the way, by the way, since obviously you and I are going nowhere but against the wall on this one, let me ask you that question. Given the probability of a Dole Clinton Powell race, how would you vote?
+By, by the way, by the way, since-
+
+[02:00:24] Caller 15 (Charlie Liberal):  
+And that's what it's about.
+
+[02:00:25] Art Bell:  
+Since obviously you and I are going nowhere but against the wall on this one, let me ask you that question. Given the probability of a Dole Clinton Powell race, how would you vote?
 
 [02:00:38] Caller 15 (Charlie Liberal):  
 Well, I told you before, I'd have a very difficult. I couldn't vote against Bill Clinton, and I would have, but I would have a very, very difficult time opposing Colin Powell, you know, simply because of his race. I'd have very difficult time opposing him.
@@ -2118,22 +2148,34 @@ According to everything I've read about the Bible, and if and according to what'
 Yes.
 
 [02:28:26] Caller 22 (Kiwi):  
-I just find it very, very difficult to believe that if God were delivering a message, whether Peter, Dan Rather, or Moses, or whoever it may be, that He wouldn't deliver it unto like all the people, because cap or even Catholics or Christians say that you need to be saved.
+I just find it very, very difficult to believe that if God were delivering a message, whether Peter, Dan Rather, or Moses, or whoever it may be, that He wouldn't deliver it unto like all the people, because cap or even Catholics or Christians say that you need to be saved, correct?
 
 [02:28:44] Art Bell:  
-All right. Let's let look. Let's have some fun with this. Let's say you were God.
+All right. Let's- Look. Let's have some fun with this.
+
+[02:28:46] Caller 22 (Kiwi):  
+Okay.
+
+[02:28:46] Art Bell:  
+Let's say you were God.
 
 [02:28:47] Caller 22 (Kiwi):  
-Oh
+Oh, yeah?
 
 [02:28:48] Art Bell:  
-Yeah. Would you go to Tom Brokaw, Dan Rather, Peter Jennings, or Wolf Blitzer? Or wait a minute, I give you one more. That's
+Would you go to Tom Brokaw, Dan Rather, Peter Jennings, or Wolf Blitzer? Or wait a minute, I give you one more.
 
 [02:28:58] Caller 22 (Kiwi):  
-That's all the same five.
+That's, that's all the same side.
 
 [02:28:59] Art Bell:  
-Bobbie Battista. Well, pick one. You're God. You got to make a choice here.
+Bobbie Battista.
+
+[02:29:03] Caller 22 (Kiwi):  
+Well-
+
+[02:29:04] Art Bell:  
+Pick one. You're God. You got to make a choice here.
 
 [02:29:07] Caller 22 (Kiwi):  
 I think I'd go to Lou Dobbs.
@@ -2319,13 +2361,13 @@ Yeah, it is.
 Why is that?
 
 [02:49:37] Art Bell:  
-Well, because it's confusing and it makes the caller sound confused.
+Well, because it's confusing and it makes the caller sound confused. So-
 
 [02:49:41] Caller 24:  
-So I'm not confused. Are you confused?
+I'm not confused. Are you confused?
 
 [02:49:42] Art Bell:  
-Turn your radio off, sir.
+Turn your radio off, sir, or I-
 
 [02:49:44] Caller 24:  
 Okay, I'll reach it.
@@ -2391,10 +2433,10 @@ Yes, Mike.
 I like your radio show. I know it's an everything goes line, but what you've opened up is a universal cosmic radio show for the forces of good and evil out there.
 
 [02:52:44] Art Bell:  
-That's right.
+That's right. It's open forum.
 
 [02:52:45] Caller 26 (Mike):  
-Can you explain myself? The what people are seeing so far in these earth changes, they're seeing actual God's power. Now to get into the new world tomorrow, or
+Let me explain myself. The- What people are seeing so far in these earth changes, they're seeing actual God's power. Now to get into the new world tomorrow, or
 
 [02:52:57] Art Bell:  
 Nature's power, and maybe nature's power and God's power are one.

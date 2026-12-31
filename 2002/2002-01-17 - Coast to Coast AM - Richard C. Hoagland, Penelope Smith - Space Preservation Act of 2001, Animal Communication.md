@@ -405,7 +405,13 @@ And when it unravels, when they are found out,
 Yes,
 
 [00:25:03] Richard C. Hoagland:  
-All right, then what happens? Not only do you have the problem; the problem hasn't gone away, but you now have another problem.
+All right, then what happens? Not only-
+
+[00:25:05] Art Bell:  
+I don't know.
+
+[00:25:06] Richard C. Hoagland:  
+Not only do you have the problem; the problem hasn't gone away, but you now have another problem.
 
 [00:25:10] Art Bell:  
 Well, if they have affected the problem, then they're geniuses. If they have done nothing to affect the problem, and it's really as bad as some of us imagine, then they're political dead meat. I mean,
@@ -525,13 +531,25 @@ A global temperature rise of this magnitude, solar system wide, obviously not co
 How about the government vault where they took Tesla's stuff?
 
 [00:29:02] Richard C. Hoagland:  
-Yeah, exactly. In other words, I'm talking about the military, you know, industrial black projects folks who are not talking to the public policy folks. By definition, the things they've been working on are so top secret that it's you know burned before reading. So if you have, as Cool Hand Luke said, a failure to communicate, government's left hand doesn't know what the right hand is. I mean, the president is sitting there. He is not aware of everything this government has ever done or knows how to do. And I would be betting dollars to navy beans that the cabinet doesn't either. That even people like the head of the EPA or you know the secretary of the Interior is not aware of these deep black military projects that have been using this physics. And how do I know? Because I come back, Art, to what you said to a guest earlier this week. In fact, it was my old friend David Brin who had on the air the night following me last week.
+Yeah, exactly. In other words, I'm talking about the military, you know, industrial black projects folks who are not talking to the public policy folks. By definition, the things they've been working on are so top secret that it's you know burned before reading. So if you have, as Cool Hand Luke said, a failure to communicate, government's left hand doesn't know what the right hand is. I mean, the president is sitting there. He is not aware of everything this government has ever done or knows how to do. And I would be betting dollars to navy beans that the cabinet doesn't either. That even people like the head of the EPA or you know the secretary of the Interior is not aware of these deep black military projects that have been using this physics. And how do I know? Because I come back, Art, to what you said to a guest earlier this week. In fact, it was my old friend David Brin.
+
+[00:29:57] Art Bell:  
+Mm-hmm.
+
+[00:29:57] Richard C. Hoagland:  
+You had on the air the night following me last week.
 
 [00:29:59] Art Bell:  
 Right.
 
 [00:29:59] Richard C. Hoagland:  
-He claimed that oh there'd be nothing ever covered up and scientists would be irascible. By the way, you never asked him the simple question: What happens if they sign a secrecy oath and go to Leavenworth if they talk? You know, I don't care how irascible you are. Spending the rest of your life in a federal pen is not something that somebody is going to do willingly. If they sign an agreement to get in on the good stuff, to be part of the in crowd, so
+He claimed that oh there'd be nothing ever covered up and scientists would be irascible.
+
+[00:30:04] Art Bell:  
+Mm-hmm.
+
+[00:30:04] Richard C. Hoagland:  
+By the way, you never asked him the simple question: What happens if they sign a secrecy oath and go to Leavenworth if they talk? You know, I don't care how irascible you are. Spending the rest of your life in a federal pen is not something that somebody is going to do willingly. If they sign an agreement to get in on the good stuff, to be part of the in crowd, so
 
 [00:30:24] Art Bell:  
 Well, he's like my friend Seth Shostak. You know, everything's a half full glass of water. That's kind of guy he is. That's all right.
@@ -1203,7 +1221,13 @@ They're also empaths. Now,
 Yep.
 
 [01:27:08] Art Bell:  
-Our cats, both with my wife and myself, all four of our cats, they know when we're sick. They know for sure when we're sick, and they come and they sit on your lap, and they comfort you, and they stay very close, and they know you're sick.
+Our cats, both with my wife and myself, all four of our cats, they know when we're sick. They know for sure when we're sick, and they come and they sit on your lap, and they comfort you,
+
+[01:27:24] Penelope Smith:  
+Mm-hmm.
+
+[01:27:25] Art Bell:  
+And they stay very close, and they know you're sick.
 
 [01:27:27] Penelope Smith:  
 Oh yeah.
@@ -1527,10 +1551,16 @@ And we have population control too.
 Well, yes, it's a very good point. But a separate point. In other words, with animals, you would think though that there would be an instinctual urge to reproduce. You know, put there just by nature.
 
 [01:46:55] Penelope Smith:  
-Yes, and they have their choices. They choose, and again, this is where the spirit comes in. These particular animals choose to be with people. They don't choose to live a wild life and just reproduce. When you tell a wild cat who's had five litters in a row that she's you're catching her in order to help her, so she doesn't she can live and doesn't have to die having babies one set after the other and not being fed well. Generally, with that, they will let you spay them. I've worked with any number of wild cats and told them what's going to happen, and of course that they'll be handled well and then they'll be released if that's what they want. They're relieved, and again, it depends on the individual case. You know, I've had people who said, "Oh, I want my dog to have babies. They're a breeding dog. I want them." And the dog is going, "I don't want to have babies. That isn't what I came here for." You know, and so yes, certain cases you can have a dog unneutered or you can have a cat unneutered and still live with them, but a lot of times you can't. Or again, it's the population control, or they can't live as well with you.
+Yes, and they have their choices. They choose, and again, this is where the spirit comes in. These particular animals choose to be with people. They don't choose to live a wild life and just reproduce. When you tell a wild cat who's had five litters in a row that she's you're catching her in order to help her, so she doesn't she can live and doesn't have to die having babies one set after the other and not being fed well. Generally, with that, they will let you spay them. I've worked with any number of wild cats and told them what's going to happen, and of course that they'll be handled well and then they'll be released if that's what they want. They're relieved, and again, it depends on the individual case. You know, I've had people who said, "Oh, I want my dog to have babies. They're a breeding dog. I want them." And the dog is going, "I don't want to have babies. That isn't what I came here for." You know, and so yes, certain cases you can have a dog unneutered or you can have a cat unneutered and still live with them, but a lot of times you can't. Or again, it's the population control, or they can't live as well with you when the cat is spraying all over the house.
 
 [01:48:04] Art Bell:  
-But you're telling me you really are telling me now that there are some cats that essentially say to themselves, and some humans do, Hey, I don't want to change diapers in the case of humans, or I don't want something making all my little breasts saggy, or I don't want to go through this. I choose not to reproduce.
+But you're telling me, you really are telling me now
+
+[01:48:07] Penelope Smith:  
+Mm-hmm.
+
+[01:48:08] Art Bell:  
+That there are some cats that essentially say to themselves, and some humans do, Hey, I don't want to change diapers in the case of humans, or I don't want something making all my little breasts saggy, or I don't want to go through this. I choose not to reproduce.
 
 [01:48:24] Penelope Smith:  
 They're choosing to focus on being with their people. I've had any number of animals say, "No, this isn't part of my purpose." So they're happy to be spayed and neutered. Again, people have a lot of feelings about it, and people project. I find it particularly with men. They go, "Oh my gosh, their malehood," like you mentioned, their manhood. That's right. They're not. They're not men. You know.

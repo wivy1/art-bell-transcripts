@@ -3571,7 +3571,7 @@ No.
 You have not seen them?
 
 [02:43:21] Richard C. Hoagland:  
-I haven't seen that one.
+I've seen that one.
 
 [02:43:23] Art Bell:  
 About either a very dark sun or a very large planet.

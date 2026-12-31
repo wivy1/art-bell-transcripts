@@ -219,8 +219,14 @@ Yes,
 [00:34:36] Caller 3:  
 I think there's too much evidence that it wouldn't have happened then. And I'm thinking on the lines that maybe the flood is what caused the ice age.
 
-[00:34:49] Art Bell:  
-Well, actually, I think a flood would cause exactly the opposite. It would turn everything into kind of a temperate climate because you'd be storing more energy.
+[00:34:50] Art Bell:  
+Well-
+
+[00:34:51] Caller 3:  
+Glacier-
+
+[00:34:51] Art Bell:  
+Actually, I think a flood would cause exactly the opposite. It would turn everything into kind of a temperate climate because you'd be storing more energy.
 
 [00:35:00] Caller 3:  
 I think maybe the flood is what caused the beginning, like another catastrophic thing of the ice age.
@@ -1272,7 +1278,7 @@ And this smog is the single biggest pollutant on this planet. And if it's intera
 With this aluminum being so small, what are the chances of it actually reaching the earth and acting as a as an irritant to lungs, causing the flu-like symptoms? I guess you could call it.
 
 [02:20:32] William Thomas:  
-would think that it would actually be quite small. The Hughes patent says that the aluminum ought to stay in the atmosphere for up to a year because it is so light. But again, my Alcoa engineer says actually it would come down quite quickly. It would probably not affect most of us because it would be dispersed, as you can appreciate, over a wide area. However, people who are immune compromised, people who have multiple chemical sensitivities, people suffering from asthma and allergies, which is a large percentage of the population, might be particularly sensitive to this aluminum. I believe that there's something else going on here, and in fact, we are seeing the primary culprit for the fatigue, the disorientation, the drowsiness, abdominal pain, diarrhea, swelling of the joints and muscles. These are all symptoms, not only of aluminum poisoning, but more particularly of fungal infection. And I believe that there is a fungal component, an inadvertent, unintended fungal component to the chemtrail spraying.
+I would think that it would actually be quite small. The Hughes patent says that the aluminum ought to stay in the atmosphere for up to a year because it is so light. But again, my Alcoa engineer says actually it would come down quite quickly. It would probably not affect most of us because it would be dispersed, as you can appreciate, over a wide area. However, people who are immune compromised, people who have multiple chemical sensitivities, people suffering from asthma and allergies, which is a large percentage of the population, might be particularly sensitive to this aluminum. I believe that there's something else going on here, and in fact, we are seeing the primary culprit for the fatigue, the disorientation, the drowsiness, abdominal pain, diarrhea, swelling of the joints and muscles. These are all symptoms, not only of aluminum poisoning, but more particularly of fungal infection. And I believe that there is a fungal component, an inadvertent, unintended fungal component to the chemtrail spraying.
 
 [02:21:48] Caller 8 (Crazy Lou):  
 Is there any evidence linking like the biohazard material and the aluminum, or are they totally separate? Do you think?
@@ -2028,9 +2034,15 @@ Well, actually, the patent called for a year, but the Alcoa aluminum engineer, t
 As opposed to the reverse of an albedo reflection in the daytime.
 
 [03:09:48] William Thomas:  
-That's right. Hopefully, according to the patent, both would work together. You get a reflectant of sunlight and a bleeding off, if you like, of heat trapped near the surface. And all I can say, folks, is from where I'm sitting and the reports I'm reading, it ain't working. Weather is getting worse, more erratic. Climate change seems to be accelerating. So if this is the reason, or of course, screwing things up,
+That's right. Hopefully, according to the patent, both would work together. You get a reflectant of sunlight and a bleeding off, if you like, of heat trapped near the surface. And all I can say, folks, is from where I'm sitting and the reports I'm reading, it ain't working. Weather is getting worse, more erratic. Climate change seems to be accelerating. So if this is the reason-
 
-[03:10:15] Art Bell:  
+[03:10:14] Art Bell:  
+Or of course they-
+
+[03:10:15] William Thomas:  
+They're screwing things up.
+
+[03:10:16] Art Bell:  
 Of course they might say, well, it'd be a whole lot worse if we weren't doing what we were doing.
 
 [03:10:21] William Thomas:  

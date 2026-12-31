@@ -143,7 +143,13 @@ It's not.
 It's not. And from what I understand, the gentleman who went in it and was scuba diving said it was the coldest water he'd ever been in that didn't have ice in it.
 
 [00:04:08] Art Bell:  
-You also told me this land upon which the hole resides was once owned by the Catholic Diocese of Spokane.
+You also told me this land upon which the hole resides-
+
+[00:04:13] Robert McCallum:  
+Uh-huh.
+
+[00:04:14] Art Bell:  
+was once owned by the Catholic Diocese of Spokane.
 
 [00:04:19] Robert McCallum:  
 Yeah, I haven't been able to confirm that either. I've called the diocese office and they haven't gotten back to me. But apparently, at one point, it was owned by the diocese, and there is a cabin up behind the hole, a ways back, that has bunk beds and things type in it.

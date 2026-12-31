@@ -403,7 +403,7 @@ Yeah.
 Hello.
 
 [00:32:34] Caller 6:  
-Yeah, I had a call in about the evolution.
+Yeah, I had a comment about the evolution.
 
 [00:32:37] Art Bell:  
 Yes, sir. Where are you?
@@ -742,7 +742,7 @@ Oh, you're full of it.
 I know.
 
 [00:41:39] Caller 9:  
-Would look like that.
+Wouldn't look like that.
 
 [00:41:40] Art Bell:  
 I bet you would.

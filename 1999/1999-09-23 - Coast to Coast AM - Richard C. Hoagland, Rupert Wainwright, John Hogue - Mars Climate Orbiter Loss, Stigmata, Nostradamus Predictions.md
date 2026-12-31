@@ -243,7 +243,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 We have lost a spacecraft. Maybe a $125 million spacecraft called the Mars Climate Orbiter that had traveled 416 million miles to Mars has, according to stories out there, vanished, reentered, burned up, been destroyed, or maybe not. Richard C. Hoagland is here, and he'll be right back with more.
 
 [00:24:07] Art Bell:  
-Well, all right. Here we go again. We have an apparently a destroyed spacecraft. Now Richard is saying that he believes that it may in fact be not destroyed, but still up there taking pictures of things that he believes NASA does not want us to see. Now I have something I want to say. I don't necessarily agree with Richard. I- and I know I'll stick my neck out here, and I'm going to let Richard come right back at me, but whatever else NASA is or isn't, I just don't think they are that kind of organization. I mean, $125 million taxpayer spacecraft. Hard as it is to understand how this error could have been made, you know, there's still some of the old Boy Scout in me, and I just can't believe that NASA would do that, that they would conduct a charade, or if you wish, a fraud, of sending a spacecraft that far for that much, just to do it in when it arrives, or do it in as far as the public is concerned. Either way you want to look at it, that there would be a conspiracy that big, I just can't believe it, Richard. That's still in me, and I just can't wrap my mind around that one, partner.
+Well, all right. Here we go again. We have an apparently a destroyed spacecraft. Now Richard is saying that he believes that it may in fact be not destroyed, but still up there taking pictures of things that he believes NASA does not want us to see. Now I have something I want to say. I don't necessarily agree with Richard. I- and I know I'll stick my neck out here, and I'm going to let Richard come right back at me, but whatever else NASA is or isn't, I just don't think they are that kind of organization. I mean, $125 million taxpayer spacecraft. Hard as it is to understand how this error could have been made, you know, there's still some of the old Boy Scout in me, and I just can't believe that NASA would do that, that they would conduct a charade, or if you wish, charade, of sending a spacecraft that far for that much, just to do it in when it arrives, or do it in as far as the public is concerned. Either way you want to look at it, that there would be a conspiracy that big, I just can't believe it, Richard. That's still in me, and I just can't wrap my mind around that one, partner.
 
 [00:25:42] Richard C. Hoagland:  
 Well-
@@ -342,7 +342,19 @@ Because those pictures are coming down through one pipeline that goes through Mi
 Yeah.
 
 [00:28:45] Richard C. Hoagland:  
-He is legally a man unto himself. He is autonomous. He is God. He is the king of the solar system. You know, think of Jim Cameron on the front of the Titanic. Whereas with the Mars Climactic Orbiter, the data stream and the discovery process is contractually different. So it would be much more difficult for them to sequester from the honest guys in NASA. Remember, it's not us that they're doing this for. It's for the honest part of the system, the folks inside the agency who after a year ago, when the Mars Surveyor pictures were taken of Cydonia, we have had reports of all kinds of dissensions in the honest ranks.
+He is legally a man unto himself. He is autonomous. He is God. He is the king of the solar system. You know, think of Jim Cameron on the front of the Titanic?
+
+[00:28:53] Art Bell:  
+Yep.
+
+[00:28:53] Richard C. Hoagland:  
+Whereas with the Mars Climactic Orbiter,
+
+[00:28:57] Art Bell:  
+Mm-hmm.
+
+[00:28:57] Richard C. Hoagland:  
+The data stream and the discovery process is contractually different. So it would be much more difficult for them to sequester from the honest guys in NASA. Remember, it's not us that they're doing this for. It's for the honest part of the system, the folks inside the agency who after a year ago, when the Mars Surveyor pictures were taken of Cydonia, we have had reports of all kinds of dissensions in the honest ranks.
 
 [00:29:24] Art Bell:  
 All right, but- all right, here-

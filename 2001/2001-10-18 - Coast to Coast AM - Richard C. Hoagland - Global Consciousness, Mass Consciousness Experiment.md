@@ -562,10 +562,10 @@ And they were able to via the internet link them together, take the data back to
 Right.
 
 [01:05:04] Richard C. Hoagland:  
-And they came up with about 1 in 100 chance for that experiment that the effect they were seeing was pure chance,
+And they came up with about 1 in 100 chance for that experiment that the effect they were seeing was pure chance, purely random.
 
-[01:05:14] Art Bell:  
-Purely random, or associated with the Diana thing.
+[01:05:15] Art Bell:  
+In other words, or associated with the Diana thing?
 
 [01:05:18] Richard C. Hoagland:  
 That's right, which was in the fall of 1997.
@@ -613,10 +613,16 @@ Wow.
 And where we got into communication, you know, because they have emailed me and I've emailed them. We're actually now in an ongoing dialogue.
 
 [01:07:35] Art Bell:  
-Okay, they're aware of what we're doing.
+Okay, they're aware of what we're doing tonight, right?
 
 [01:07:36] Richard C. Hoagland:  
-They were aware tonight you were going to do the Rush experiment. I asked them specifically to look at the RNGs. There are 39 RNGs, little random number generators, all over the world, every continent. All right, all linked by the internet, sending data back at 200 bits per second to the computer at Princeton. And I asked them to specifically, Dean Radin, to specifically look and see if there were any twitches in those random number generators when you did what you did with Rush.
+They were aware tonight you were going to do the Rush experiment.
+
+[01:07:39] Art Bell:  
+Yes.
+
+[01:07:39] Richard C. Hoagland:  
+I asked them specifically to look at the RNGs. There are 39 RNGs, little random number generators, all over the world, every continent. All right, all linked by the internet, sending data back at 200 bits per second to the computer at Princeton. And I asked them to specifically, Dean Radin, to specifically look and see if there were any twitches in those random number generators when you did what you did with Rush.
 
 [01:08:05] Art Bell:  
 All right, now I'm moving on to another experiment very quickly, Richard. I'm about to ask everybody to concentrate. How would you suggest we concentrate to attract to specifically try and affect the random number generators?
@@ -1413,7 +1419,13 @@ Exactly. That it be put through accelerated FDA trials, like they've done with s
 I suppose, Richard, anything so powerful as this nanobomb is said to be, would be would really be through put through a big regimen of testing because one can imagine possible side effects that you might not anticipate. And of course, you went to work on something you didn't want it to go to work on that could potentially be not so cool.
 
 [02:11:34] Richard C. Hoagland:  
-Well, Baker and his group at Michigan have actually done a lot of trials themselves, and they know pretty much what the side effects are. The Army did trials, but it has to go through the last bureaucratic hurdle, which is the FDA, the Food and Drug Administration. Here is Tommy Thompson's fax number in his office.
+Well, Baker and his group at Michigan have actually done a lot of trials themselves,
+
+[02:11:38] Art Bell:  
+So I've heard, yes.
+
+[02:11:38] Richard C. Hoagland:  
+and they know pretty much what the side effects are. The Army did trials, but it has to go through the last bureaucratic hurdle, which is the FDA, the Food and Drug Administration. Here is Tommy Thompson's fax number in his office.
 
 [02:11:48] Art Bell:  
 Okay,
@@ -1527,7 +1539,7 @@ Well, we cannot let that paralyze us.
 Absolutely not. No, no, no. Even if it was 10 times bigger than it is now, which it might be, that would still be in scale tiny compared to other maladies we suffer.
 
 [02:17:31] Richard C. Hoagland:  
-What I find is extraordinary, and this is going to be a political comment. I'm going to probably piss some people off tonight before we get off the air because I want to have my say on a number of things. And as you know, I'm not a, you know, as what's his name said, a potted plant. I have my ideas.
+What I find is extraordinary, and this is going to be a political comment. I'm going to probably piss some people off tonight before we get off the air because I want to have my say on a number of things. And as you know, I'm not a, you know, as what's his name said, a potted plant. I have my ideas. I'm not politically correct.
 
 [02:17:45] Art Bell:  
 Yeah, you've done it for years. Don't let it stop you now.
@@ -1728,7 +1740,13 @@ Well, in the paper, we listed a bunch of things we were projecting that there is
 Oh yes.
 
 [02:33:19] Richard C. Hoagland:  
-The water has to be in these two bulges. Remember, we went through all of that.
+The water has to be in these two bulges. Remember, we went through
+
+[02:33:22] Art Bell:  
+Right.
+
+[02:33:22] Richard C. Hoagland:  
+all of that.
 
 [02:33:22] Art Bell:  
 Oh, of course.
@@ -2205,7 +2223,13 @@ Well, it's already. If it did nothing else, it's made it already. All right. Tha
 And thank you, guys, very much. I love you guys. Good night.
 
 [02:58:37] Art Bell:  
-Okay. Good night. Yeah, it's already made it as a year. I mean, this one will be forever in the history books, and ever and ever and ever.
+Good-
+
+[02:58:37] Richard C. Hoagland:  
+Okay.
+
+[02:58:37] Art Bell:  
+Good night. Yeah, it's already made it as a year. I mean, this one will be forever in the history books, and ever and ever and ever.
 
 [02:58:44] Richard C. Hoagland:  
 See, the interesting thing is, if you carefully read our piece, and when I come back, I will have you know, worked with the guys at Princeton and Dean and others. We will have some real numbers to put in place of some of the modeling we've been doing.
