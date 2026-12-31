@@ -198,11 +198,14 @@ The next 17 years.
 [00:28:08] Stan Deyo:  
 And this guy, look, he's he was bright fellow. He's apparently at university, and his young compadres were put into a think tank, and the what they came up with for the future of the United States involved we'd be in a major Middle East war by the end of the century. Of course, we're there now, or have been anyway.
 
-[00:28:28] Stan Deyo:  
-It's not over yet,
+[00:28:29] Art Bell:  
+Mm-hmm.
+
+[00:28:29] Stan Deyo:  
+And it's not over yet.
 
 [00:28:30] Art Bell:  
-Right?
+Right.
 
 [00:28:31] Stan Deyo:  
 And then they predicted other things for the United States, including a breakout of anarchy due to a number of factors that are primarily driven by geological factors. And I said, "Well, you're talking like a survivalist, or you know." He said, "Well, we're prepared at our house. We've got the food and water and everything else put away for six months, no less than six months." He said, "FEMA saying two or three days, forget it. They're just trying to soft pedal it. You need at least six months because FEMA's not going to be able to get to you for under six months when this stuff hits. There won't be government help, so you're going to have to help yourself." I said, "Oh well, store it extra for your neighbors so they have something to eat too." And he said, "No, I'm storing extra bullets."
@@ -571,7 +574,16 @@ Oh no, it would. It's you're looking at an entirely different war. The only way 
 Doesn't that give China a completely new place on the world scene if we allow them to do that?
 
 [00:57:22] Edward A. Dames:  
-Not only will we allow them to do that, but while we're fighting over there, you know, they will probably occupy Taiwan after a short blitzkrieg.
+Not only will we allow them to do that, but while we're fighting over there, you know, they will probably occupy Taiwan after
+
+[00:57:31] Art Bell:  
+Mm-hmm.
+
+[00:57:31] Edward A. Dames:  
+A short blitzkrieg.
+
+[00:57:32] Art Bell:  
+Mm-hmm.
 
 [00:57:32] Edward A. Dames:  
 China wins.
@@ -1156,7 +1168,7 @@ Yes.
 Okay. Isolate and quarantine a group. Let the disease run its course. Treat the people, and it's gone. But in the case of avian-borne diseases, birds that have been bitten by a mosquito that's transmitting a virus. It's economically unfeasible, absolutely outside of any the realm of any economic practicality to control that. And birds fly very far, very fast, and they transmit it to other mosquito populations that are all over the place. So, if this spreads, if this happens quickly, and it will, just hold on to your hat.
 
 [01:39:28] Art Bell:  
-I wish that we could have some understanding of scale. I mean, that should be the kind of thing that you could remote view. If not, when? Then at least scale. I mean,
+I wish that we could have some understanding of scale. I mean, that should be the kind of thing that you could remote view. If not, when? Then at least scale. I mean, you see-
 
 [01:39:38] Edward A. Dames:  
 Yes, we can do that. I need my team to do that, and I can't afford to hire them to do that because I'm they're being paid to do other things right now, and I don't have the personal funds to do that. We have other contracts we're running.
@@ -2076,13 +2088,25 @@ Yo, Evan.
 [02:37:02] Caller 2 (Evan):  
 Hey, my question is concerning the anthrax case of a while back.
 
-Last I heard, you all but handed the guy to the FBI. I believe it was a faculty member at Penn State. Is that correct?
+Last I heard-
+
+[02:37:08] Art Bell:  
+Oh, yes.
+
+[02:37:08] Caller 2 (Evan):  
+You all but handed the guy to the FBI. I believe it was a faculty member at Penn State. Is that correct?
 
 [02:37:16] Edward A. Dames:  
 Yeah, College of Agriculture.
 
 [02:37:20] Caller 2 (Evan):  
-Okay, and it seems they've gone another direction or another searching at the bottom of lakes and whatnot. I just wanted to get your take on that, and also wonder if you think that that is the man.
+Okay, and it seems they've gone another direction or another searching at the bottom of lakes and whatnot.
+
+[02:37:27] Art Bell:  
+Mm.
+
+[02:37:27] Caller 2 (Evan):  
+I just wanted to get your take on that, and also wonder if you think that that is the man.
 
 [02:37:35] Art Bell:  
 All right. In other words, the man.

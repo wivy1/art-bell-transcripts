@@ -1606,10 +1606,16 @@ Because I don't want a near-death experience that goes all the way with him. Any
 Boy, I don't know. I have this awful feeling. There was an order that went out from McDonald's to the beef industry in America yesterday, and I just have this terrible feeling that we should all enjoy our burgers and our steaks while we can.
 
 [02:12:51] Caller 6:  
-Well, I'm vegetarian, but I'm more concerned about the whether it's going to mess up the crop circle season.
+Well, I'm vegetarian, but I'm more concerned about the- whether it's going to mess up the crop circle season, you know.
 
 [02:12:59] Art Bell:  
-You know. No, in fact, it would be my bet that we have a bigger crop circle season than ever. Because I think I've always thought that crop circles are somehow there's some kind of message, and in some way it relates to our environment. I've always thought that. And so as the environment deteriorates, I think they're going to become more complex and more common. Now we're getting ice circles in Canada. Have you seen those?
+No, in fact, it would be my bet that we have a bigger crop circle season than ever.
+
+[02:13:06] Caller 6:  
+Aw.
+
+[02:13:06] Art Bell:  
+Because I think I've always thought that crop circles are somehow there's some kind of message, and in some way it relates to our environment. I've always thought that. And so as the environment deteriorates, I think they're going to become more complex and more common. Now we're getting ice circles in Canada. Have you seen those?
 
 [02:13:27] Caller 6:  
 I haven't. I haven't looked. No, but I don't.
@@ -2060,7 +2066,13 @@ Actually, actually, I do. But I mean, they're honorary, so.
 Yeah, well, it's just great, Liz. You've had a great lineup this week, and just great topic. Maybe someday you can get someone on and maybe could explain a little bit more in depth about that theory of the Earth, and basically I believe that a lot of the technology that we can't find here on Earth ground are basically under the ocean at depths that are basically we can't get exploration on it.
 
 [02:32:30] Art Bell:  
-Well, the way it's going right now with Earth women, I figure the flood's coming. So yeah, hang in there. West of the Rockies, you're on the air. Good morning.
+Well, the way it's going right now with Earth women, I figure the flood's coming, so-
+
+[02:32:33] Caller 13:  
+Uh.
+
+[02:32:34] Art Bell:  
+Yeah, hang in there. West of the Rockies, you're on the air. Good morning.
 
 [02:32:38] Caller 14 (Dave):  
 Well, this is Dave the Economist, Las Vegas. I was just calling to say, you know, Mr. Bush with his new plan of not wanting to restrict the emissions from fossil fuels, that could be, you know, really the nail that seals all our coffins with this greenhouse effect.
@@ -2069,10 +2081,10 @@ Well, this is Dave the Economist, Las Vegas. I was just calling to say, you know
 Could be.
 
 [02:32:57] Caller 14 (Dave):  
-I mean, he's going to be spewing a. I mean,
+I mean, he's going to be spewing, uh, ga-
 
 [02:32:58] Art Bell:  
-We know we've got an oil guy there, right?
+I mean, we know we've got an oil guy there, right?
 
 [02:33:01] Caller 14 (Dave):  
 Ah, sure. And we know those ozone holes are getting bigger and bigger, letting in radiation. They say that by 2010 that there's going to be 50,000 people dead in Australia from being burned to death from radiation from these ozone holes. And look at Bush, he's sitting there just ripping them wider.
@@ -2392,10 +2404,16 @@ Yeah. Well, see, even though that happened years and years before, that was sett
 In fact, I just got an email and I haven't had a chance to read through it completely yet from the BlueHoney.org webmaster that is talking about how when you take fluoride into your body that it's attracted by the pineal gland, it soaks it up for some strange reason and causes it to calcify, which is really weird and goes into the you know all the conspiracy theory about-
 
 [02:44:49] Art Bell:  
-They're killing our DMT, polluting our vital bodily fluids.
+They're killing our DMT, polluting our vital-
 
-[02:44:54] Caller 17 (James):  
-The mention of DMT in our pineal glands.
+[02:44:52] Caller 17 (James):  
+Yeah.
+
+[02:44:53] Art Bell:  
+Bodily fluids.
+
+[02:44:53] Caller 17 (James):  
+Stopping the production of DMT in our pineal glands, yeah.
 
 [02:44:56] Art Bell:  
 I know, but our teeth are cool though.

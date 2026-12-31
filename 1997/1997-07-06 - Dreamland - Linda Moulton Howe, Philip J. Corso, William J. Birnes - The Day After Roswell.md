@@ -359,7 +359,7 @@ Hi, it's Linda.
 Hi, Linda. Okay, good.
 
 [01:04:18] Linda Moulton Howe:  
-All right. Before we go to Colonel Corso to describe exactly what these physical artifacts were in these file cabinets in General Trudeau's offices, that Colonel Corso was then assignment by the general to try to get into the military-industrial complex research and development projects. I would like William Birnes to just go into the details of the relationship a little bit more between the Federal Bureau of Investigation, the Army, the Navy, the Air Force, and the Central Intelligence Agency. When John F. Kennedy became president in 1960, and a few months later is when Philip Corso was in the Pentagon talking to General Trudeau about what they had to do in one of the most incredible situations of this internecine warfare within our own government. And here is William Birnes did help explain that.
+All right. Before we go to Colonel Corso to describe exactly what these physical artifacts were in these file cabinets in General Trudeau's offices, that Colonel Corso was then given the assignment by the general to try to get into the military-industrial complex research and development projects. I would like William Birnes to just go into the details of the relationship a little bit more between the Federal Bureau of Investigation, the Army, the Navy, the Air Force, and the Central Intelligence Agency. When John F. Kennedy became president in 1960, and a few months later is when Philip Corso was in the Pentagon talking to General Trudeau about what they had to do in one of the most incredible situations of this internecine warfare within our own government. And here is William Birnes did help explain that.
 
 [01:05:18] William J. Birnes:  
 So the stage is set now that it's 1960, and you've got the split between the civilian intelligence services, basically the CIA, which had been penetrated by the KGB and was really pumping out through false estimates of intelligence, a Communist Party line, a Soviet line. You have the military, which knows about this, and you have some senators and government people in the know and some not in the know. At this point, you've got reports of these strange abductions reaching the FBI. Hoover absolutely does not trust the CIA, and in fact, you may know, many of the listeners may know that as early as the late 1940s there was a shooting war going on between the CIA and the FBI over spying and over the running of drugs right after the end of the war. So there was no blood wars between these agencies at the same time. At the very same time, these strange reports of cattle and animal mutilations begin reaching to local sheriff's departments because they're not doing these things in the middle of New York City. Where are they? They're out in the west. They're on farmland. They're on cattle ranches. Sheriffs get these reports. What do they do? They begin compiling them, turn them over to the state departments of public safety in places like Texas, Colorado, Wyoming. Eventually, they reach the FBI. What is the FBI supposed to do? Well, when they go to the CIA for help, it's like throwing something into a bottomless pit. Nothing comes out, and the agencies aren't talking to each other anyway. That the Army begins compiling these reports because where else can the FBI go? It is now the spring of 19. It is now just after January of 1961. There is a full-scale war going on inside the Beltway between the civilian intelligence, I.e., the CIA, and the military intelligence. The three military services, Army, Navy, Air Force, all have their own separate R&D divisions. Trudeau effectively organizes the Army into the most powerful R&D division that exists, and this, in the midst of this warfare, is where Colonel Corso comes to begin his stint as the Director of foreign technology, the very same division named by Nathan Twining, a decade earlier, to be the repository of the alien artifacts. JFK and RFK have just taken office, a completely new administration. They are not well liked by the intelligence community. They are not well liked because they are obviously very authoritarian. And remember, they come to power. This administration comes to power under a cloud of suspicion to begin with, because of the whole Cook County vote and what happened in the final hours of the electoral count to get into office in the first place. Lyndon Johnson, as you know, also made many political deals to gain favor in the Senate and to reach power, and the Johnson family became very, very powerful in Texas. Strong ties to the FBI. So this is an administration which comes in under a real cloud of suspicion.
@@ -503,10 +503,10 @@ All of this black budget money.
 No, no, this was not black budget. This was R and D money.
 
 [01:16:53] Art Bell:  
-R and D
+R and D money.
 
 [01:16:54] Philip J. Corso:  
-Money plus. This was money. Oh, money appropriated by Congress.
+And plus. This was money. Oh, money appropriated by Congress.
 
 [01:16:58] Art Bell:  
 All right.
@@ -1010,7 +1010,7 @@ Because of the extraordinary nature of the material on this evening's show, we m
 Yes, and during this break, Art, I learned from the Colonel that tomorrow he will be at Kirtland Air Force Base in Albuquerque signing his books on that military base, a huge irony after these 50 years.
 
 [02:06:28] Art Bell:  
-Sure.
+Certainly is.
 
 [02:06:28] Linda Moulton Howe:  
 And the Pentagon in Washington can't keep enough of the books in stock. And as they both said, if that isn't a signal that this book is full of truth, that people that are inside today want this book, that is it.

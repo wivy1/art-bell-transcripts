@@ -389,7 +389,13 @@ This was a case. Any number of people saw a craft close to the ground. It stalle
 Yes. Why do you think related?
 
 [00:38:06] Kevin D. Randle:  
-Because it took place with the object left the Levelland area. Apparently, got to the White Sands area some two hours later. So it seems logical. It's the same object. Or at least possible.
+Because it took place with the object left the Levelland area. Apparently, got to the White Sands area some two hours later. So it seems logical. It's the same object
+
+[00:38:19] Art Bell:  
+Or at least possible.
+
+[00:38:19] Kevin D. Randle:  
+Being seen.
 
 [00:38:20] Art Bell:  
 Yeah, at least possible.
@@ -961,7 +967,13 @@ I saw an extensive interview on television by one of the news channels in which 
 Yes.
 
 [01:39:32] Caller 2:  
-He was considered the finest lie detector expert in the state of Arizona, and actually did the work for the FBI in Arizona. And he was there, and I mean, they interviewed him right there. And out of his own mouth came the words that he had been contacted by the National Enquirer and hired by them. And they said that they did not want him to tell anybody, even in his family, where he was going. And he said he would not do that, and that he was. They told him he was going to this hotel where he would do the polygraph. So he, they said, well, okay, they relented. You can tell your wife, you know, what hotel you're going to be at. He administered the lie detector tests to all of them.
+He was considered the finest lie detector expert in the state of Arizona,
+
+[01:39:38] Art Bell:  
+Yeah, that's right.
+
+[01:39:38] Caller 2:  
+And actually did the work for the FBI in Arizona. And he was there, and I mean, they interviewed him right there. And out of his own mouth came the words that he had been contacted by the National Enquirer and hired by them. And they said that they did not want him to tell anybody, even in his family, where he was going. And he said he would not do that, and that he was. They told him he was going to this hotel where he would do the polygraph. So he, they said, well, okay, they relented. You can tell your wife, you know, what hotel you're going to be at. He administered the lie detector tests to all of them.
 
 [01:40:21] Art Bell:  
 Yes.

@@ -816,16 +816,34 @@ Yeah. Well, it's a couple of. I mean, you know, I hate to talk about them in thi
 Well, the accusations. I mean,
 
 [00:50:28] Sean David Morton:  
-Well, I can tell you. I can tell you that the majority of them are by a lot of the same people that were attacking you. All right. Majority of it.
+Well, I can tell you. I can tell you that the majority of them are by a lot of the same people that were attacking you.
 
 [00:50:36] Art Bell:  
-I.
+All right.
 
 [00:50:36] Sean David Morton:  
-I.
+Majority of it.
 
 [00:50:36] Art Bell:  
-You know what? I'd rather not deal in names. Okay. If you don't mind, let's not do that. Okay. But the accusations. I would like to deal with those. I mean, they say your hit rate is nowhere near as good as I've touted it to be. That sort of thing. I mean, they're just really rough on you.
+I- you know what? I'd rather not deal in names.
+
+[00:50:40] Sean David Morton:  
+Okay. Well-
+
+[00:50:40] Art Bell:  
+If you don't mind, let-
+
+[00:50:41] Sean David Morton:  
+I-
+
+[00:50:41] Art Bell:  
+Let's not do that.
+
+[00:50:43] Sean David Morton:  
+Okay.
+
+[00:50:43] Art Bell:  
+But the accusations. I would like to deal with those. I mean, they say your hit rate is nowhere near as good as I've touted it to be. That sort of thing. I mean, they're just really rough on you.
 
 [00:50:58] Sean David Morton:  
 Well, over and over and over again. It's mostly people that, number one, don't pay attention. Number two, haven't read my newsletter. Number three, make general sweeping accusations about this sort of thing. You know, when you're a standup guy in sort of a put-down world, you make a lot of enemies, as I'm sure you know.
@@ -1135,25 +1153,46 @@ Well, we're sure going to talk about that, okay? Because I know that's another a
 Well, this was exactly you know again, and I remember you and I speaking about this you know well before this started, almost a year before this began. I talked about the first thing that Bush when I predicted back in here's a prediction made on your show back in 1997 I think it was late '97 when I said George W. Bush was going to be the next president of the United States that you know he'd run against Al Gore that Lieberman would be his vice presidential candidate you know three years before it happened. Then we talked about you know I kept saying you know Bush is going to be president months before this happened and you know I got all the mocking phone calls when you know they announced that Gore was the winner and everybody oh you're wrong you're a big fraud you're a big fake and then of course they turned it around and you know Bush won the election after all and then about a year
 
 [01:22:27] Art Bell:  
-How many of those people wrote back to you and said, "Oh, sorry, Sean. Actually, you hit that right on the money. I'm sorry about that email"?
+How many of those people wrote back to you and said, "Oh, sorry, Sean. Actually, you hit that right on the money."
+
+[01:22:34] Sean David Morton:  
+Absolutely.
+
+[01:22:34] Art Bell:  
+"I'm sorry about that email"?
 
 [01:22:35] Sean David Morton:  
 None.
 
 [01:22:36] Art Bell:  
-Well, oh, none. None.
+Well, oh, none?
+
+[01:22:37] Sean David Morton:  
+None.
 
 [01:22:37] Art Bell:  
-Oh.
+Oh, gee.
 
 [01:22:38] Sean David Morton:  
-And by the way, see how people are on this program when I predicted the Northridge quake months in advance, right?
+And the same- and by the way, the same people on-
+
+[01:22:39] Art Bell:  
+See how people are?
+
+[01:22:40] Sean David Morton:  
+On this program when I predicted the Northridge quake months in advance, right?
 
 [01:22:43] Art Bell:  
-Right?
+Right.
+
+[01:22:43] Sean David Morton:  
+And I-
+
+[01:22:44] Art Bell:  
+Right.
 
 [01:22:44] Sean David Morton:  
-And I gave exact epicenters and magnitudes of the Northridge, you know, over and or the stock market or when it was going to go up and down, and you know, over and over and over again. And it's just, you know, the detractors are people that aren't paying attention. I'm the first one to admit in my newsletter or on this program when I've been wrong, always.
+I gave exact epicenters and magnitudes of the Northridge, you know, over and or the stock market or when it was going to go up and down, and you know, over and over and over again. And it's just, you know, the detractors are people that aren't paying attention. I'm the first one to admit in my newsletter or on this program when I've been wrong, always.
 
 [01:22:59] Art Bell:  
 You also have a lot of people who love you, so it's not just detractors. No, a lot of people dearly love you, but just acknowledging there are, you know, really active detractors out there.
@@ -2084,10 +2123,7 @@ And now you've got 70 years, which puts us up to about 2018, which is actually i
 All right, a lot of people want to talk to you. First-time caller line on the air with Sean David Morton. Hello.
 
 [02:45:59] Caller 19:  
-Hi, Art.
-
-[02:46:00] Caller 19:  
-I just got a quick question. I haven't heard Sean here talk too much about the Midwest here. You see, I'm up in Michigan here, and I was just wondering about if you know anything about the Madrid Fault Line or any kind of prediction on it.
+Hi, Art. Hi- I just got a quick question. I haven't heard Sean here talk too much about the Midwest here. You see, I'm up in Michigan here, and I was just wondering about if you know anything about the Madrid Fault Line or any kind of prediction on it.
 
 [02:46:15] Art Bell:  
 All right, well, it's true. We haven't heard much about that. It's known to be one of the biggest fault lines, producing one of the biggest quakes in history.

@@ -2948,7 +2948,7 @@ Common, average, everyday people with those kind of abilities-
 They certainly would.
 
 [02:50:59] Caller 16:  
-So he would play down that to keep the knowledge out of their hands.
+So you would play down that to keep the knowledge out of their hands.
 
 [02:51:04] Art Bell:  
 All right, I'll buy that as a motive. Okay, if that were true, yes, that would be a sufficient motive, I would think. We'll be right back. The After Dark newsletter has been reporting subjects that we talk about right here on the show, and just like the show, After Dark has been evolving and changing and keeping folks guessing. You never know what you're going to get next, but it's always a lot of fun. Give yourself a treat and subscribe. Just log on to my website `artbell.com`. Go to the library link on the left. You'll find the After Dark link in the menu there. Click and you can subscribe on the secure server, or call any time of the day or night toll free 1-888-727-5505. That's 1-888-727-5505 for only $39.95. You'll receive this four-color magazine every month for a year. Subscribe right now, and you'll get two free issues. 14 for the price of 12. Subscribe online at `artbell.com`, or call right now: 1-888-727-5505. That's 1-888-727-5505.

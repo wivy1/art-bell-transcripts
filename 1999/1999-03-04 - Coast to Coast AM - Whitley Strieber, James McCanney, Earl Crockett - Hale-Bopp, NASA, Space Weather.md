@@ -1670,10 +1670,10 @@ And yet it's very solid. It has a solidity to it. I mean, you're you've got thin
 There's an incredible amount of corroborating evidence.
 
 [01:12:39] Art Bell:  
-All right, we've got a link to your site, so anybody who wants to read about all this and come to their own conclusions, which I always urge my audience to do. For God's sake, folks, go up to my website, go down to the Millennium Group name down there, my guest tonight, and click on it, and go do some reading, and come back to me with your opinion on whether we have handled that thing all wrong.
+All right, we've got a link to your site, so anybody who wants to read about all this and come to their own conclusions, which I always urge my audience to do. For God's sake, folks, go up to my website, go down to the Millennium Group name down there, my guest tonight, and click on it, and go do some reading, and come back to me with your opinion on whether we have the Hale-Bopp thing all wrong.
 
 [01:13:01] Earl Crockett:  
-And we'll get this other paper up from the JPL people.
+And we'll get this other paper up that's from the JPL people.
 
 [01:13:05] Whitley Strieber:  
 And you know what, you guys need to do? You need to sit down and think out the issue. Why all the hiding and the secrecy is really going on? Because I don't think you've got that right yet. But I do think. I do think.

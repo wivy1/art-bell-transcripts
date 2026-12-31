@@ -608,6 +608,9 @@ We're also going to see the best of people. We're going to see people do extraor
 
 Cities themselves are going to be the most difficult place to be. Rural areas are going to fare better. There's lower numbers. If you take a place like Los Angeles, for example, you know everything is connected by bridges. All water comes in from a long distance through aqueducts.
 
+[00:58:54] Art Bell:  
+Yes.
+
 [00:58:54] Gordon-Michael Scallion:  
 If you look at Manhattan themselves, And Manhattan is going to be devastated before the end of this decade. Everything comes over a bridge or an aqueduct.
 
@@ -781,7 +784,13 @@ And I would recommend when you send us email, say you heard about it on the Art 
 Good.
 
 [01:17:43] Michael Lindemann:  
-In addition, if you would like to call us on our toll-free number, you can dial 1-800-41-ISCNI. That's 1-800-41-ISCNI. All right. You will get an answering system. If it is busy, it's because it's clogged up. Please try again. It runs 24 hours a day. But if it's clogged up, you'll have to call again. We would be happy to send information. We can send free software for anyone who wants to try it out on America Online, and we can send any kind of information. And I'm sure that people, you know, some of your listeners will want to try this.
+In addition, if you would like to call us on our toll-free number, you can dial 1-800-41-ISCNI. That's 1-800-41-ISCNI.
+
+[01:17:56] Art Bell:  
+All right.
+
+[01:17:56] Michael Lindemann:  
+You will get an answering system. If it is busy, it's because it's clogged up. Please try again. It runs 24 hours a day. But if it's clogged up, you'll have to call again. We would be happy to send information. We can send free software for anyone who wants to try it out on America Online, and we can send any kind of information. And I'm sure that people, you know, some of your listeners will want to try this.
 
 [01:18:19] Art Bell:  
 All right, Michael. Good. Tell us now about 20/20. What, what is 20/20 besides a great name and the name of a TV show and the name of an organization? What, what is 20/20?
@@ -965,7 +974,13 @@ Now, if there were if there was an 80% or a 90% chance that the earthquake would
 So, in other words, you might actually get more people killed by trying to evacuate in the short term than you would by just saying nothing. And I think that makes sense, Michael. And I'll bet you if they had such a prediction, they would keep their mouths shut.
 
 [01:34:57] Michael Lindemann:  
-I think that they would. I think the window of six hours or so is too short. If it starts to turn into 24 hours, it's it it becomes a possible evacuation. But you know, we have found that these very sudden high-level movements of people are just horrendously difficult. Right. We don't have any way of coordinating it. All of the civil defense training and everything that we've been through when we were kids, we find out in the aftermath. Right. It was all baloney.
+I think that they would. I think the window of six hours or so is too short. If it starts to turn into 24 hours, it's it it becomes a possible evacuation. But you know, we have found that these very sudden high-level movements of people are just horrendously difficult.
+
+[01:35:16] Art Bell:  
+Right.
+
+[01:35:17] Michael Lindemann:  
+We don't have any way of coordinating it. All of the civil defense training and everything that we've been through when we were kids, we find out in the aftermath, Art, it was all baloney.
 
 [01:35:27] Art Bell:  
 So, in other words, you would be faced with a horrid decision. In other words, you would think, well, I could warn them and get people off, terrible locations, get people off the side of cliffs, at least that sort of thing. But you wouldn't be able to do that because there'd be no way to avoid starting the panic that we're talking about here, and the balance would be in more lives lost there. So you would make the decision not to say a word. What a godforsaken decision that would be!
@@ -1230,7 +1245,7 @@ Phoenix, yes, sir.
 [01:50:37] Caller 6:  
 Yes, sir. I'm calling regarding underground base theory and such. Is there - are there under about ground bases located in Phoenix? If you know, like maybe Glendale area.
 
-[01:50:44] Michael Lindemann:  
+[01:50:52] Michael Lindemann:  
 Let me say I really cannot pinpoint the location of very many underground bases. What I do know for a fact is that the former director of the sort of leading underground base in America, a base called Mount Weather, which is the presidential underground bunker in times of nuclear war. That base exists a little bit outside of Washington, D.C. A man by the name of J. Leo Bourassa, who was the director of that base for many years, went on the Larry King show about a year and a half ago and said that he knew for a personal fact that there was at least one gigantic underground base in every state of the Union, and that was a very, very conservative estimate. But what are we talking about here? We're talking about an underground base, Mount Weather being an example, with a 200,000-square-foot floor plan built out of solid granite and capable of withstanding a direct nuclear hit at ground level.
 
 [01:51:44] Caller 6:  

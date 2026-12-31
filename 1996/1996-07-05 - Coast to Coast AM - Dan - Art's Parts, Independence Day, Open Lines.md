@@ -427,10 +427,10 @@ I heard that. I've also heard, and I'm asking people to listen. I got a fax from
 Really?
 
 [00:37:27] Art Bell:  
-Yeah. And so I'm asking that people would go to ID4 listen for that so we can see if it is true.
+Yeah. And so I'm asking that people would go to see ID4 listen for that so we can see if it is true.
 
 [00:37:33] Caller 6:  
-Well, I'm going back to see it Sunday, and I'll make a special.
+Well, I'm going back to see it Sunday, and I'll make a special effort.
 
 [00:37:35] Art Bell:  
 Ah, you're going back. You must really have liked it.
@@ -1332,7 +1332,7 @@ You're really one of the few and the disgusted. I haven't heard too many like th
 I'll be honest with you. It goes from exciting, scientific, to love scenes, and back and forth.
 
 [01:36:44] Art Bell:  
-You got have love scenes. I mean, if the end of the world is coming-not that I know that it is-but if it's coming, I mean, there's gonna be a lot of love scenes.
+Well, you gotta have love scenes. I mean, if the end of the world is coming-not that I know that it is-but if it's coming, I mean, there's gonna be a lot of love scenes.
 
 [01:36:51] Caller 12 (Dave):  
 Well, it's hard to get a fix on what the movie's about.

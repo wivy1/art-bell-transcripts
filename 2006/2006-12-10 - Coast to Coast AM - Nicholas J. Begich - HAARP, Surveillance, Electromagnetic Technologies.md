@@ -460,7 +460,7 @@ That's it's an ID. It's a unique ID. I mean, you can pull the strip out if you s
 Really?
 
 [01:30:05] Nicholas J. Begich:  
-And it's a Mylar film. Some have suggested that it's already got some capability of being read. I don't know whether that's accurate or not. You know, I've heard that, but I have not seen. And you know how I am about documents. If I don't,
+And it's a Mylar film. Some have suggested that it's already got some capability of being read. I don't know whether that's accurate or not. You know, I've heard that, but I have not seen. And you know how I am about documents. If I don't see that-
 
 [01:30:20] Art Bell:  
 So they don't tell us what that is then.
@@ -700,13 +700,13 @@ You know, we we we've we almost had that at one point, and he was willing to go 
 Let's give it a try. On the first-time caller line, Michael in Indiana, you're on the air with Doctor Begich.
 
 [02:17:05] Caller 12 (Michael):  
-Art, this yes, hi, Art. How are you doing tonight?
+Hey, Art, this- Yes, hi, Art. How are you doing tonight?
 
 [02:17:08] Art Bell:  
-Okay.
+Okay, sir.
 
 [02:17:09] Caller 12 (Michael):  
-And I know that the new study just came out on the cell phone usage, and they're trying to say that they're not giving anybody cancer right now. I find that kind of hard to believe, since we're being bombarded with all these waves like this. That they're not having some effect. And is that are those reports accurate?
+Listen, I got- And I know that the new study just came out on the cell phone usage, and they're trying to say that they're not giving anybody cancer right now. I find that kind of hard to believe, since we're being bombarded with all these waves like this. That they're not having some effect. And is that are those reports accurate?
 
 [02:17:28] Art Bell:  
 Well, you're on a cell phone right now, aren't you?

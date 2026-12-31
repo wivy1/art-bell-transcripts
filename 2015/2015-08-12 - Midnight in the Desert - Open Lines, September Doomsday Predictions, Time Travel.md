@@ -2259,10 +2259,22 @@ Oh yes.
 Literally, like I'm telling you, for the past two or three years, you know that feeling like your vacation is about to come to an end.
 
 [01:38:17] Art Bell:  
-Oh yes, like the last three days.
+Oh yes.
+
+[01:38:17] Caller 18 (Janice):  
+It's like the last three days.
+
+[01:38:19] Art Bell:  
+Total bummer.
 
 [01:38:19] Caller 18 (Janice):  
-Total. And everything's moving slow but fast at the same time.
+And everything's moving slow
+
+[01:38:20] Art Bell:  
+Yeah.
+
+[01:38:21] Caller 18 (Janice):  
+But fast at the same time.
 
 [01:38:22] Art Bell:  
 Of course, yes.

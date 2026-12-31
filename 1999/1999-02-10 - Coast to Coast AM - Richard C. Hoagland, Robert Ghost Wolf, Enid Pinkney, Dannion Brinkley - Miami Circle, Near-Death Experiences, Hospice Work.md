@@ -1147,7 +1147,13 @@ I know several died.
 And when you live in it, and you talk to people, and the comfort zone that they have with you because you're there with them, and they've been resuscitated, and a lot of people don't even-I don't tell my story unless I can help someone with it. And
 
 [01:16:41] Art Bell:  
-When you're with someone who's dying, Dan, I asked you this earlier privately on the phone, and I'll ask you again publicly. I know the comfort you give the dying. You spend time with dying vets sometimes several a day. People don't know that. It's it must be intensely difficult, draining work to do to be with several people who are dying every day, and you tell them what lies on the other side as you know it. Are there ever ever times, Dan, when you're not sure you're telling them the truth, or where you even have the slightest that where in your mind you might imagine you're telling them something good and comforting, but it might not be the truth that where you wonder about it yourself?
+When you're with someone who's dying, Dan, I asked you this earlier privately on the phone, and I'll ask you again publicly. I know the comfort you give the dying. You spend time with dying vets sometimes several a day. People don't know that. It's it must be intensely difficult, draining work to do to be with several people who are dying every day, and you tell them what lies on the other side as you know it.
+
+[01:17:11] Dannion Brinkley:  
+I certainly do.
+
+[01:17:11] Art Bell:  
+Are there ever ever times, Dan, when you're not sure you're telling them the truth, or where you even have the slightest that where in your mind you might imagine you're telling them something good and comforting, but it might not be the truth that where you wonder about it yourself?
 
 [01:17:30] Dannion Brinkley:  
 See, Art. Remember, there's that Doctor Jekyll, Mister Dannion side of me too.

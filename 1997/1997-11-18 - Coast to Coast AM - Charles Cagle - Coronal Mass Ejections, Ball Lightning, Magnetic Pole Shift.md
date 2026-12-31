@@ -419,7 +419,7 @@ Yes, actually, I did. I saw one come out from underneath my refrigerator one day
 Oh, underneath your refrigerator.
 
 [00:31:04] Charles Cagle:  
-Yeah, I had a short, and apparently it produced, and this little ball came out and didn't last but a second or two, and was gone. And that's interesting. You know, one of the first guys that I was up in the mountains of Boulder, you know, above Boulder, Colorado, years ago, and I was interviewing whoever I could who I thought might have seen ball lightning, and I ran across this old miner, and he was running it, you know, he's putting a shaft down, and I thought, now this guy's surely seen ball lightning up in the mountains here. And so I said, "have you ever seen ball lightning?" He says, "no." He says, "but a matter of fact, I own a restaurant down in Pueblo." I was thinking, what's that got to do with it? And he had one of these great big five horsepower Hobart mixers, and he said you'd dump in a whole bunch of boiled potatoes in this and turn it on, it would lug down, and a ball about the size of a ping pong ball would come out of the socket where it was plugged in and shoot across the room, and then explode, go off like a little .22 shot. And you know, so you know, it can come from a variety of sources, but typically wherever there's a very super dense current element that reaches that that Alfvén-Lawson limit and produces a little ring current. This thing immediately begins to oscillate and produces a you know typically a ball lightning incident.
+Yeah, I had a short, and apparently it produced, and this little ball came out and didn't last but a second or two, and was gone. And that's interesting. You know, one of the first guys that I was up in the mountains of Boulder, you know, above Boulder, Colorado, years ago, and I was interviewing whoever I could who I thought might have seen ball lightning, and I ran across this old miner, and he was running it, you know, he's putting a shaft down, and I thought, now this guy's surely seen ball lightning up in the mountains here. And so I said, "have you ever seen ball lightning?" He says, "no." He says, "but a matter of fact, I own a restaurant down in Pueblo." I was thinking, what's that got to do with it? And he had one of these great big five horsepower Hobart mixers, and he said you'd dump in a whole bunch of boiled potatoes in this and turn it on, it would lug down, and a ball about the size of a ping pong ball would come out of the socket where it was plugged in and shoot across the room, and then explode, and go off like a little .22 shot. And you know, so you know, it can come from a variety of sources, but typically wherever there's a very super dense current element that reaches that that Alfvén-Lawson limit and produces a little ring current. This thing immediately begins to oscillate and produces a you know typically a ball lightning incident.
 
 [00:32:25] Art Bell:  
 Okay, ball lightning, when it does dissipate, I don't know if there are even any real studies, but what percentage of the time does it just simply sort of dissipate as a tornado might dissipate versus the explosion? I mean we have all these descriptions of a ball lightning exploding.
@@ -737,7 +737,13 @@ But typically, when we get hit by a coronal mass ejection, you know that it real
 Okay, but again, my question was, what is the difference between what
 
 [00:54:50] Charles Cagle:  
-The difference between a coronal mass ejection and a flare is that that one is more or less confined. A coronal mass ejection tends to hang together. It acts like it is a very large magnetotoroid that's been ejected from the sun. In fact, there's pictures that show exactly that.
+Oh, the difference between a coronal mass ejection and a flare
+
+[00:54:53] Art Bell:  
+Yeah.
+
+[00:54:53] Charles Cagle:  
+Is that that one is more or less confined. A coronal mass ejection tends to hang together. It acts like it is a very large magnetotoroid that's been ejected from the sun. In fact, there's pictures that show exactly that.
 
 [00:55:10] Art Bell:  
 Is there a parallel to ball lightning? In other words, is it like a piece of ball lightning from the sun?

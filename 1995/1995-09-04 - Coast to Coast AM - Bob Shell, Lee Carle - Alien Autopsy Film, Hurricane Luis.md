@@ -508,7 +508,7 @@ I'm calling from Memphis.
 Memphis. All right.
 
 [00:28:40] Caller 1:  
-Yes, there is quite a delay. It's kind of weird.
+Yes, there is quite a delay. It's kind of weird. But-
 
 [00:28:42] Art Bell:  
 Just turn, turn your radio off.
@@ -517,7 +517,7 @@ Just turn, turn your radio off.
 Oh, it's just been on.
 
 [00:28:44] Art Bell:  
-Right.
+All right.
 
 [00:28:45] Caller 1:  
 Okay. Got a few questions about the film that we saw on Fox and saw tonight, and one is about the danger sign. I've read on the internet about how there's something written under the danger sign, and that might give a clue to what's it about.
@@ -1078,7 +1078,19 @@ There's no out-of-focus sections because the cameraman wasn't wearing protective
 The blood, the blood. You said obviously it's not color film, but with some care, you can look at a grayscale, can you not, and determine something by the relative color of the blood. You know, I'm not a photo expert. You are.
 
 [01:00:41] Bob Shell:  
-There's a team of French researchers right at the moment who are attempting to use a very sophisticated computer program to colorize the film. The way this computer program works is you take things in the scene that you know the colors of, and you plug that information into the computer, and it extrapolates the colors of the other things from that.
+There's a team of French researchers right at the moment who are attempting to use a very sophisticated computer program to colorize the film.
+
+[01:00:49] Art Bell:  
+Uh-huh.
+
+[01:00:49] Bob Shell:  
+The way this computer program works is you take things in the scene that you know the colors of, and you plug that information into the computer, and it extrapolates-
+
+[01:00:58] Art Bell:  
+Oh.
+
+[01:00:58] Bob Shell:  
+The colors of the other things from that.
 
 [01:01:01] Art Bell:  
 Oh, that's fascinating.
@@ -1126,7 +1138,7 @@ What is your relationship now with Mr. Santilli? You've said your relationship w
 I have had complete and full cooperation from Ray Santilli and the other people at his company, Merlin.
 
 [01:05:42] Art Bell:  
-Ah.
+Aha.
 
 [01:05:43] Bob Shell:  
 I've had no problems with them whatsoever. They've been very forthcoming with any information I asked for. Not able to always supply it as quickly as I would like because they've been so busy themselves because of dealing with people from all over the world calling every two seconds asking for stuff. But they have gone out of their way to try to be as cooperative as possible.
@@ -1679,7 +1691,7 @@ What- can you describe what you saw?
 What, what they are is they look like they're about two and a half feet long, about a foot and a half in depth, and maybe two and a half inches in thickness.
 
 [01:36:52] Art Bell:  
-Huh.
+Uh-huh.
 
 [01:36:53] Bob Shell:  
 And they have on the top surface- I'm assuming the top surface- They have the impression of two hands, two six-fingered hands.

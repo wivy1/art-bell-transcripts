@@ -517,7 +517,13 @@ The present state of CB is kind of a hodgepodge of various different kinds of co
 A lot of people out there listening right now are using 19. Believe me.
 
 [00:45:34] Bonnie Crystal:  
-And they're probably listening to me in their truck and riding down the road, listening to channel 19 at the same time.
+And they're probably listening to me in their truck-
+
+[00:45:37] Art Bell:  
+Precisely.
+
+[00:45:37] Bonnie Crystal:  
+And riding down the road, listening to channel 19 at the same time.
 
 [00:45:40] Art Bell:  
 Exactly correct. Yes.
@@ -2239,13 +2245,25 @@ Well, the area below Florida is indeed limestone, and the water table is down th
 One more question. Five Mile Island, is that the- comparable to the meltdown that was going to China?
 
 [02:31:57] Bonnie Crystal:  
-Three Mile Island. Three Mile. On the island in the Susquehanna River, right?
+Three Mile Island. There-
+
+[02:31:58] Caller 8 (Ed):  
+Three Mile Island.
+
+[02:31:59] Bonnie Crystal:  
+On the island in the Susquehanna River, right?
 
 [02:32:02] Caller 8 (Ed):  
-Okay.
+Okay, what-
 
 [02:32:03] Bonnie Crystal:  
-The China Syndrome you're talking about, right? If a nuclear reactor melts down, then they say that it will burn a hole all the way to China, right?
+The China Syndrome you're talking about, right?
+
+[02:32:05] Caller 8 (Ed):  
+Right. The China Syn-
+
+[02:32:05] Bonnie Crystal:  
+If a nuclear reactor melts down, then they say that it will burn a hole all the way to China, right?
 
 [02:32:11] Caller 8 (Ed):  
 Well, what are the connecting points of the caves that are below the earth? If they are caves, how could there be a possibility of a meltdown all the way to China?

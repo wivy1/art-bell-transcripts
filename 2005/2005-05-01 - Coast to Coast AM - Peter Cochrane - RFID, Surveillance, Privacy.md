@@ -1035,7 +1035,13 @@ No, what I mean, Art, is for them.
 Yes.
 
 [01:39:09] Peter Cochrane:  
-Is what the big. You and I know what the big deal is, but the question never actually prompts in their mind, I don't think. That's what I'm trying to point out. Because it's-
+Is what the big. You and I know what the big deal is, but the question never actually prompts in their mind, I don't think.
+
+[01:39:15] Art Bell:  
+Mm-hmm.
+
+[01:39:15] Peter Cochrane:  
+That's what I'm trying to point out. Because it's been-
 
 [01:39:17] Art Bell:  
 No, it's a good point. It's a good point.

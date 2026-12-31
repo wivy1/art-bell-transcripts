@@ -41,7 +41,7 @@ Yeah. Oh my. Well, you know what, Art? Merry Christmas belated. Happy New Year. 
 Thanks, buddy.
 
 [00:19:31] Caller 1 (Rick):  
-You got it, man. Have a great new year, buddy. Glad to see you.
+You got it, man. Have a great new year, buddy. Glad to have you home.
 
 [00:19:33] Art Bell:  
 All right, you too. Take care. That's pretty cool. That was right over the hill, of course, in Las Vegas, east of the Rockies. You are on the air.
@@ -194,7 +194,13 @@ How you doing, Art?
 I well, I'm I sort of just described that.
 
 [00:29:56] Caller 5:  
-Yeah, yeah. Well, I'm sure you'll be better really soon. It's great to hear you on a Thursday night. I grew up listening to you. My dad had you on every night. I just wanted to say welcome back to the U.S. And I never thought I'd be calling you while you were in the Kingdom of Nye.
+Yeah, yeah. Well, I'm sure you'll be better really soon.
+
+[00:30:01] Art Bell:  
+Oh, yes.
+
+[00:30:01] Caller 5:  
+It's great to hear you on a Thursday night. I grew up listening to you. My dad had you on every night. I just wanted to say welcome back to the U.S. And I never thought I'd be calling you while you were in the Kingdom of Nye.
 
 [00:30:09] Art Bell:  
 It worries me when people call me and say things like "I grew up listening to you."

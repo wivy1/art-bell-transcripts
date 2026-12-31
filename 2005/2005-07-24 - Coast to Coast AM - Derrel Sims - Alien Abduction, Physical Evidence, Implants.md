@@ -182,10 +182,16 @@ Well, I tell you, I heard what you were feeding him, and really quickly, they ar
 Oh yeah?
 
 [00:29:18] Caller 3:  
-And one of the biggest problems.
+And one of the biggest problems people-
 
 [00:29:20] Art Bell:  
-Also, they're really hungry. We're talking like five or six times a day, and we're talking nine, eight, nine worms at a time.
+Also, they're really hungry. We're talking like-
+
+[00:29:23] Caller 3:  
+Voracious.
+
+[00:29:23] Art Bell:  
+Five or six times a day, and we're talking nine, eight, nine worms at a time.
 
 [00:29:28] Caller 3:  
 Okay, couple things. Yeah, honestly, at this age, you probably want to be feeding them no later than every hour. Probably starting at well, likely not all day, probably like in a 12-hour stretch, maybe from 9 in the morning till 9 at night.
@@ -869,7 +875,13 @@ And what-
 And I honestly don't know.
 
 [01:01:40] Art Bell:  
-That's fine. An expert. What does he conclude? What's he seen, or what does he conclude?
+That's fine. An expert.
+
+[01:01:41] Derrel Sims:  
+What that stuff is.
+
+[01:01:41] Art Bell:  
+What does he conclude? What's he seen, or what does he conclude?
 
 [01:01:44] Derrel Sims:  
 What he found in an object in a man's hand in Italy was that the individual he started checking meridians in the individual and seeing there was any possible connection to that, and he felt like that the individual was actually getting better from some enormous anger problems that they had, and it was his view that because the individual was getting better, that perhaps the implant was doing something-
@@ -2105,10 +2117,10 @@ I've heard this. I've heard this.
 So I'm looking at every bit of this when I talk to these.
 
 [02:06:05] Art Bell:  
-I look. I've held you here with a battery of questions. When really I have an audience that wants to ask some. Wild card line. You're on the air with Derrel Sims.
+I look. I've held you here with a battery of questions. When really I have an audience that wants to ask some. Wild card line. You're on the air with Derrel Sims. Hi.
 
 [02:06:14] Caller 7:  
-Hi. Yes. Hi. Thanks for this opportunity to ask a-
+Yes. Hi. Thanks for this opportunity to ask a-
 
 [02:06:17] Art Bell:  
 You're going to have to yell at us, hon. You're not, uh-
@@ -2129,10 +2141,16 @@ Are you saying it's real, Derrel? I've always wondered about that. You can hypno
 In one of our films, I'm actually doing full hypnotic anesthesia with a lady in California.
 
 [02:07:29] Art Bell:  
-That could have been a simple yes or no. You can-
+That could have been a simple yes or no. You can achieve that?
 
 [02:07:32] Derrel Sims:  
-Yes. The answer is yes, and the doctor was sitting there freaking out. He said, "I can't believe I'm cutting on this woman with no anesthesia. This has got to be killing me, killing her." And she told me later. She said, "Tell that doctor keep his big mouth shut. I'm not asleep. I heard every word he said."
+Yes. The answer is yes, and the doctor was sitting there freaking out. He said, "I can't believe I'm cutting on this woman-"
+
+[02:07:39] Art Bell:  
+Huh.
+
+[02:07:39] Derrel Sims:  
+"With no anesthesia. This has got to be killing me, killing her." And she told me later. She said, "Tell that doctor keep his big mouth shut. I'm not asleep. I heard every word he said."
 
 [02:07:51] Art Bell:  
 That's incredible. I'm-
@@ -2228,10 +2246,10 @@ First of all, I met Dr. Jacobs in Brasilia when he stood in a line of about 50 p
 Yeah, well, that said, it's irrelevant with regard to what I asked about. His main tenet is that these, whatever they are, don't have our best interests in mind, Derrel.
 
 [02:13:04] Derrel Sims:  
-I don't.
+I don't think that they-
 
 [02:13:05] Art Bell:  
-Do you agree? Disagree with that?
+Do you agree? Disagree with that? How do-
 
 [02:13:07] Derrel Sims:  
 I don't think they have our interests in mind, and I don't even think they have the first group that come to us, the ones that we see 99% of the time. They're not in charge anyway. They're just doing what they're instructed. The question we need to be asking is who sent them and why. Who's the boss?

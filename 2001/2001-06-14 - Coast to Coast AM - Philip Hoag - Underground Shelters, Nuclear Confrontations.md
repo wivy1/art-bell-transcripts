@@ -50,7 +50,13 @@ Well, I don't know is the answer. I have no idea. I have not done a follow-up to
 Oh no!
 
 [00:25:36] Art Bell:  
-So we don't know if Everett left. Well, I, you know, I'm thinking back, and that was a long time ago. But you know what? I think, if I remember correctly, we did a follow-up broadcast. And I think Everett did get released.
+Oh yes.
+
+[00:25:36] Caller 1 (Laura):  
+So we don't know if Everett left.
+
+[00:25:38] Art Bell:  
+Well, I, you know, I'm thinking back, and that was a long time ago. But you know what? I think, if I remember correctly, we did a follow-up broadcast. And I think Everett did get released.
 
 [00:25:53] Caller 1 (Laura):  
 Ah, well, that's good. Yeah,
@@ -827,7 +833,7 @@ Not yet. We had a theater in front, but it closed. All right. I'm sorry, that's 
 It sounds like it's about the size of Emigrant, Montana.
 
 [00:49:09] Art Bell:  
-You know what? We have one traffic light. Pearl Harbor. No, I haven't seen it. The critics sure took after it, though.
+Yeah, well, we have one traffic light. Pearl Harbor. No, I haven't seen it. The critics sure took after it, though.
 
 [00:49:18] Philip Hoag:  
 Well, you know, I don't read the critical reviews, but I was fairly impressed. There was some definite, pertinent parallels to today's situation. It was interesting that at one point Roosevelt said that they're making weapons and we're making refrigerators, and I think it kind of typified today's American mentality.
@@ -2051,7 +2057,13 @@ Hi, Don.
 Hey, did you get any response on that the vortex cloud?
 
 [02:20:18] Art Bell:  
-Actually, yes, quite a bit. Oh, Don, and a number of people said that it was pretty weird.
+Actually, yes, quite a bit.
+
+[02:20:21] Caller 14 (Don):  
+Oh.
+
+[02:20:22] Art Bell:  
+Don, and a number of people said that it was pretty weird.
 
 [02:20:26] Caller 14 (Don):  
 Yeah, the Florida Today last November had an article, and they called them hole punch clouds.
@@ -2459,7 +2471,13 @@ Okay, I brought up the environment, how bad the environment's messed up, and I w
 That would be really worrisome. Oh no, there's a new one now. If he talks about that, you get great respect from me. Black areas of the sky, as though you're looking through, yeah. The atmosphere is depleted in some way, and you're able to look through and not get the diffraction, and so you have no blue sky. You have a black sky.
 
 [02:45:27] Caller 19:  
-Right. The thing is, our atmosphere reflects all the light. That's why we see blue. On other planets that don't have atmospheres, you see directly into space. As we lose our atmosphere, parts of the Earth, you'll see black spots where you could see right through to space. And the main thing is that the first thing, the thing that created life on this planet was a long time ago. There are things called microbes in space. Space is full of microbial life forms, and that started life. It's very small, and it started life on this planet. Now, what's happening is we're losing our atmosphere, and the same microbes that started life on this planet is now taking life from us, and it's mutating things on a very small level in bacteriums. That's why bacterias. We have bacteriums in all our food. The government has radiated all our food, as you know. They've been doing it for 10 years to keep these bacterias off our food so we don't die. But we're not doing it to our animals. That's why we have mad cow. They're eating food that's outside that's covered with this new bacteria that's being mutated from bacterias from space coming in, causing thinning of the ozone. And basically, there's a lot of other things, diseases that will be mutated. Our water needs to be controlled, which hasn't been done yet. And
+Right. The thing is, our atmosphere reflects all the light. That's why we see blue. On other planets that don't have atmospheres, you see directly into space. As we lose our atmosphere, parts of the Earth, you'll see black spots where you could see right through to space. And the main thing is that the first thing, the thing that created life on this planet was a long time ago. There are things called microbes in space. Space is full of microbial life forms.
+
+[02:45:51] Art Bell:  
+Right.
+
+[02:45:51] Caller 19:  
+And that started life. It's very small, and it started life on this planet. Now, what's happening is we're losing our atmosphere, and the same microbes that started life on this planet is now taking life from us, and it's mutating things on a very small level in bacteriums. That's why bacterias. We have bacteriums in all our food. The government has radiated all our food, as you know. They've been doing it for 10 years to keep these bacterias off our food so we don't die. But we're not doing it to our animals. That's why we have mad cow. They're eating food that's outside that's covered with this new bacteria that's being mutated from bacterias from space coming in, causing thinning of the ozone. And basically, there's a lot of other things, diseases that will be mutated. Our water needs to be controlled, which hasn't been done yet. And
 
 [02:46:31] Art Bell:  
 Well, this definitely sounds like Ed Dames' material.

@@ -788,7 +788,13 @@ Absolutely answer. What they were were actual ascension vehicles for shooting th
 You bet I am. Listen, Doctor. I got to lie on the sarcophagus in the Great Pyramid just a couple of months ago. It was the most incredible experience of my whole life, and I have yet to find all the words to be able to even just try and describe to my audience what I felt. There are not yet words for it. I'm going to keep trying to come up with them, but that's an amazing, amazing place.
 
 [01:36:25] Bruce Goldberg:  
-Well, not only that, but you know there are no hieroglyphics in the Great Pyramid either, and all the burial tombs. If you look at the Saqqara and all the others, that all the other Egyptian pharaohs prior to Chephren, by the way, didn't build the pyramids. At least not those, anyway. They all have hieroglyphics. By the way, do you know when the three pyramids were built? At least they were initially started.
+Well, not only that, but you know there are no hieroglyphics in the Great Pyramid either.
+
+[01:36:28] Art Bell:  
+Right.
+
+[01:36:28] Bruce Goldberg:  
+And all the burial tombs. If you look at the Saqqara and all the others, that all the other Egyptian pharaohs prior to Chephren, by the way, didn't build the pyramids. At least not those, anyway. They all have hieroglyphics. By the way, do you know when the three pyramids were built? At least they were initially started.
 
 [01:36:43] Art Bell:  
 Great argument about that, but

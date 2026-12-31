@@ -357,7 +357,19 @@ Here we go again, boy. We've done a lot on angels lately, and so we'll talk abou
 Okay,
 
 [00:22:45] Art Bell:  
-But so you've done you you began with sort of hard, tough stuff, encyclopedia type work, and even I noticed that even well it says Encyclopedia of Afterlife Beliefs and Phenomena, and it reads about like that. It just kind of moves through about everything.
+But so you've done you you began with sort of hard, tough stuff, encyclopedia type work, and even I noticed that even well it says Encyclopedia of Afterlife Beliefs and Phenomena.
+
+[00:22:59] James R. Lewis:  
+Yeah.
+
+[00:23:00] Art Bell:  
+And it reads about like that.
+
+[00:23:02] James R. Lewis:  
+Right, right.
+
+[00:23:02] Art Bell:  
+It just kind of moves through about everything.
 
 [00:23:05] James R. Lewis:  
 Right, right, yeah, and I took my background in religious studies, and a lot of the what's central to a lot of religions is afterlife beliefs, so I brought that together with a lot of the contemporary interest in the afterlife, with the kind of near-death experiences that Raymond investigates, and just tried to bring together everything.
@@ -859,7 +871,7 @@ Well, you thought this was going to be an easy night.
 Yes, yes, yes. Well, well, again, again, I rarely talk with personality, although I don't mind talking about this. I just thought more. I'd be talking more about the beliefs and promoting the book. But I'm happy.
 
 [00:57:26] Art Bell:  
-Oh, you're you look. We promote the heck out of your book because your book really it does. After all, I'm picking a lot of these subjects directly from your book.
+Oh, you're- Look, we can promote the heck out of your book because your book really it does. After all, I'm picking a lot of these subjects directly from your book.
 
 [00:57:36] James R. Lewis:  
 Yes.

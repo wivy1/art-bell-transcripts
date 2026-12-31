@@ -72,7 +72,7 @@ Well, I'll tell you what I tell everyone. I will give you my findings. I will te
 
 In a situation where I am being questioned, as you have, to give a an opinion publicly of what I believe and what the relationship may be with UFOs and cattle death and mutilation and so on,
 
-I can tell you is that there are a number of findings that are very unusual. There are coincidental other situations that occur found in these deaths, which also are gifted anomalies. And one can come to a logical conclusion in your own mind as to whether the relationship is a real one or not. I'm not about to tell you whether it is. That's up to you.
+I can tell you is that there are a number of findings that are very unusual. There are coincidental other situations that occur surrounding these deaths, which also are interesting, to say the least. And one can come to a logical conclusion in your own mind as to whether the relationship is a real one or not. I'm not about to tell you whether it is. That's up to you.
 
 [00:09:22] Art Bell:  
 No, I don't blame you.
@@ -273,10 +273,10 @@ Well, that's true.
 And you know, I.
 
 [00:29:45] Art Bell:  
-But I'm talking now in terms of a doctor who might be encountering this for the first time. I would imagine his fears even today are going to be very, very much the same. So
+But I'm talking now in terms of a doctor who might be encountering this for the first time. I would imagine his fears even today are going to be very, very much the same. So I suppose-
 
 [00:30:00] John Altshuler:  
-I suppose they are, and I will tell you that the fear is unfocused. The fear is not aired in public, and the fear, in fact, is sequestered in the deep recesses of their own minds and their own capabilities of hiding. And they do it very effectively.
+And they are, and I will tell you that the fear is unspoken, and the fear is not aired in public, and the fear, in fact, is sequestered in the deep recesses of their own minds and their own capabilities of hiding. And they do it very effectively.
 
 And I will tell you, I'm not going to give you names, which I will not do, but I will tell you this: that several years ago, I was invited as a guest speaker in a major city outside of the state of Colorado to give a talk discussing this very matter. And I presented. They were all physicians. I presented the data. I was admittedly frightened, but I said, "Hey, you know, I've been invited to do this, and I'll do it." And I went, and I gave a paper, an hour paper, showing slides, showing photographs, discussing the medical and technical findings, and allowing people to come to their own conclusions, but yet giving them the option of what their conclusions might be based on the information that I gave them.
 

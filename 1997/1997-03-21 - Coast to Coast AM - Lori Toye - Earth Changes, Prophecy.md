@@ -1592,10 +1592,16 @@ Hi, Roger.
 I'm under the impression through scientific research that the only difference between present day and an ice age is 4 degrees overall average Earth's temperature. Is that correct?
 
 [01:46:36] Lori Toye:  
-Boy, I don't know. I wouldn't know how to answer that.
+Boy, I don't know. I wouldn't know how to answer that, but-
 
 [01:46:39] Art Bell:  
-But I will try. I think that is about right. It's a very minor change. We live ecologically on a very narrow precipice. I believe. So I believe you're right, caller.
+I will try. I think that is about right. It's a very minor change. We live ecologically on a very narrow precipice. I believe.
+
+[01:46:49] Caller 6 (Roger):  
+Yeah.
+
+[01:46:50] Art Bell:  
+So I believe you're right, caller.
 
 [01:46:51] Caller 6 (Roger):  
 Okay. So with all of the rising water levels that she's speaking of, does she foresee in a prophecy a ice age because of the cooling of the Earth effect, more or less?

@@ -760,7 +760,7 @@ I am in Oregon, Elmira.
 All right, good. Oh, first-
 
 [00:35:19] Caller 8 (Anisha):  
-Anisha.
+My name is Anisha.
 
 [00:35:19] Art Bell:  
 And your first name is?
@@ -898,7 +898,13 @@ Yes, they were. But I don't think that's what they were doing. I just think that
 Yes.
 
 [00:43:12] Caller 9 (Melanie):  
-Okay. So I was alerted. My consciousness was alerted, but I was still in a sound sleep, and I wanted to wake up. I was frightened because I really thought there was a human being in my apartment. Okay, a being that I live on my own. I could not wake up, and they kept on running. And you know, they were having a party in my apartment. And eventually, like I said, I went to bed between four thirty and five that morning. I eventually woke up. It was very hard for me to wake up. They did not want me to wake up. But eventually, I woke up. I went and got a kitchen knife out of my kitchen, and I put it on my nightstand. Went back to bed. Woke up the following afternoon between twelve and twelve thirty.
+Okay. So I was alerted. My consciousness was alerted, but I was still in a sound sleep, and I wanted to wake up. I was frightened because I really thought there was a human being in my apartment.
+
+[00:43:25] Art Bell:  
+Mm-hmm.
+
+[00:43:26] Caller 9 (Melanie):  
+Okay, being that I live on my own. I could not wake up, and they kept on running. And you know, they were having a party in my apartment. And eventually, like I said, I went to bed between four thirty and five that morning. I eventually woke up. It was very hard for me to wake up. They did not want me to wake up. But eventually, I woke up. I went and got a kitchen knife out of my kitchen, and I put it on my nightstand. Went back to bed. Woke up the following afternoon between twelve and twelve thirty.
 
 [00:43:57] Art Bell:  
 So you mean you would have sliced up one of these little bundles of joy?
@@ -1543,7 +1549,19 @@ Sometimes the drums were right on the other side of our number ten canvas wall.
 And so you lived through the night.
 
 [01:07:19] Caller 13 (Ann):  
-Yes. About 5 o'clock, I suddenly got really tired. 5 o'clock in the morning, I fell asleep with a roaring fire in the candle lantern lit. 30 minutes later, I woke up, Art, to a cold, dark tepee, and the canvas door was gone. I shook my husband, said, "My God, wake up!" He got up and looked outside the lodge, and the tepee door was twisted and leaning up against the wall of the tepee. Now that doesn't make any sense. There was no wind, and I had a heavy dowel on the bottom of that tepee door. There was no way that that thing lifted up, twisted, and was leaning against there. But the really spooky part, Art, was the fire was out. The fire was out and completely cold.
+Yes. About 5 o'clock, I suddenly got really tired. 5 o'clock in the morning, I fell asleep with a roaring fire in the candle lantern lit. 30 minutes later, I woke up, Art, to a cold, dark tepee, and the canvas door was gone. I shook my husband, said, "My God, wake up!" He got up and looked outside the lodge, and the tepee door was twisted and leaning up against the wall of the tepee. Now that doesn't make any sense. There was no wind, and I had a heavy dowel on the bottom of that tepee door. There was no way that that thing lifted up, twisted, and was leaning against there. But the really spooky part, Art,
+
+[01:07:57] Art Bell:  
+No human way.
+
+[01:07:57] Caller 13 (Ann):  
+Was the fire was out.
+
+[01:07:59] Art Bell:  
+The fire was out. Yeah, it was cold.
+
+[01:08:00] Caller 13 (Ann):  
+And completely cold.
 
 [01:08:00] Art Bell:  
 No, I've got you. Bad night. Thank you.
@@ -1681,7 +1699,13 @@ Yes, well, we all dare each other, and I went all the way in, and I was scared s
 Oh, I can imagine this thing.
 
 [01:15:59] Caller 15 (Heather):  
-I mean, I was like, "What the heck was that?" You know? And I didn't know what was going on because you never expect anything to really happen. And so I was like, "Ah!" I screamed for my boyfriend. He had to carry me out because I was so scared I couldn't even walk.
+I mean, I was like, "What the heck was that?" You know?
+
+[01:16:02] Art Bell:  
+Yeah.
+
+[01:16:02] Caller 15 (Heather):  
+And I didn't know what was going on because you never expect anything to really happen. And so I was like, "Ah!" I screamed for my boyfriend. He had to carry me out because I was so scared I couldn't even walk.
 
 [01:16:11] Art Bell:  
 What do you think you saw? What do you think that was?
@@ -2944,7 +2968,13 @@ That was once and a half, and you made it. Where are you, and who are you?
 My name is Arlene, and I'm from Washington.
 
 [02:16:34] Art Bell:  
-Arlene, yeah. You're gonna have to speak up good and loud for me, Arlene. You're not too strong.
+Arlene.
+
+[02:16:36] Caller 30 (Arlene):  
+Yeah.
+
+[02:16:36] Art Bell:  
+Yeah, you're gonna have to speak up good and loud for me, Arlene. You're not too strong.
 
 [02:16:39] Caller 30 (Arlene):  
 I know.

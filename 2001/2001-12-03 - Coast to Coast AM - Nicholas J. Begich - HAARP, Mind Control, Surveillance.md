@@ -416,7 +416,7 @@ Yeah, that's. I mean, yeah, but it's really interesting. For instance, like if y
 It has happened many times to me, and I'm sure everybody.
 
 [00:31:49] Caller 8:  
-Same thing, except for obviously with.
+Same thing, except for obviously with voices.
 
 [00:31:53] Art Bell:  
 Well, that occurs at that same time. In other words, yeah, I think we're talking about the same period. Now, I experience a lot of that sort of stuff, and I believe the reason for that is because instead of one sleep cycle, I have two. I sleep shortly after the program in the morning for you know a short period, very short period, and then again in the afternoon for a second short period, probably not a really good idea. But you go through twice the cycles, and your sleep is probably less deep. And so as a result, you have more of this twilight zone time. I guess I'll call it twilight zone time, and you are vulnerable to all kinds of things. Wildcard line, you're on the air. Hi. Hello. Hello. Hello. Turn your radio off, please.
@@ -975,7 +975,7 @@ Okay.
 Persuas- the ultimate hypnosis, if you will.
 
 [01:13:01] Art Bell:  
-But in terms of reading minds, we'll get to affecting minds here in a second. That's really what you're talking about, right? In terms, even reading minds. How would you, for example, delineate between? Let's say I was in a state where I was really pissed at my boss or my wife or you know somebody close to me, you know, raging angry. How would they delineate between that and somebody who had intent to do you know had a bomb or you know whatever?
+But in terms of reading minds, we'll get to affecting minds here in a second. That's really what you're talking about, right? In terms, even reading minds. How would you, for example, delineate between? Let's say I was in a state where I was really pissed at my boss or my wife or you know somebody close to me, you know, raging angry. How would they delineate between that and somebody who had intent to do you know had a bomb or you know whatever all?
 
 [01:13:29] Nicholas J. Begich:  
 Well, kind of the way they see, at least the first generations of this, is they're really trying to eliminate what they consider to be the highest risk potentials. And this is again where these technologies are sloppy in their infancy.

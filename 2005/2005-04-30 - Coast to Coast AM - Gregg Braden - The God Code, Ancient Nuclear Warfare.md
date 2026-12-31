@@ -473,10 +473,10 @@ And I had a weird incident happen when I was a senior in high school. I had a dr
 This was the very day, same day.
 
 [00:38:53] Caller 9 (Keith):  
-Yes.
+Yes. Yep.
 
 [00:38:53] Art Bell:  
-How do you?
+How do you? Uh-huh.
 
 [00:38:54] Caller 9 (Keith):  
 Yep, it happened about. I remember my dad kept telling me, "Grandpa's dead," and I kept saying no. And I go up to my dad and try to give him a hug. He pushes away. Keith, your grandfather's dead. I said no. And I woke up from the dream, it was like twenty after four in the morning. And I got to go to school in the morning and tell my mom about it. And probably just 10 minutes later, phone rang. And my mom took it and went to the bathroom, and came out and said, Keith, your dad wants to talk to you. My parents were divorced.
@@ -506,7 +506,13 @@ Yes, sir.
 Yeah, I was wondering if I heard your demonstration of your ham radio, and I could definitely hear the difference there.
 
 [00:40:30] Art Bell:  
-Good, you good. Enhanced single sideband is a gigantic leap forward, and I mean, if you had to listen to one of those two, kind of duh, huh?
+Could you? Good.
+
+[00:40:32] Caller 10 (Danny):  
+Do you remem-
+
+[00:40:33] Art Bell:  
+Enhanced single sideband is a gigantic leap forward, and I mean, if you had to listen to one of those two, kind of duh, huh?
 
 [00:40:40] Caller 10 (Danny):  
 Yeah, no, no doubt. Second was much, much clearer, even on my AM radio here.
@@ -794,7 +800,7 @@ Is what we find. We can talk about this as we go through the program this evenin
 Okay, wait. Was this done in the same manner as the Bible code? In other words, every fifth something or sixth something?
 
 [01:04:18] Gregg Braden:  
-No.
+No, no, no, no.
 
 [01:04:19] Art Bell:  
 This was written straight out across numerical cross to exactly this?
@@ -1181,7 +1187,7 @@ Okay, I am no, and I'll be the first to say this right off. I said earlier in th
 So you had to show it to others, and
 
 [01:39:17] Gregg Braden:  
-Sure, I had to show it to others to validate or confirm what was happening. And what's so interesting is once the book went out for review and it went out to academic institutions and went out to theologians, you know, throughout the world, there was no argument over whether or not the message is there following the methodology that
+Sure, I had to show it to others to validate or confirm what was happening. And what's so interesting is once the book went out for review and it went out to academic institutions and went out to theologians, you know, throughout the world, there was no argument over whether or not the message is there following the methodology that was presented. They said-
 
 [01:39:40] Art Bell:  
 All right. I guess what I'm asking is, was the methodology affirmed as solid?
@@ -1388,7 +1394,13 @@ Marrying them into a greater wisdom than each of them contains individually.
 All right. Art in Brooklyn, New York, says the God Code is fascinating, but it's not going to change or inform the minds of those who simply refuse to see it. After all, many people are blinded by their religion, so blinded that they're they just block it right off.
 
 [01:55:01] Gregg Braden:  
-Well, and that's certainly true. My role is not to persuade or convince anyone of anything. What I'm doing is I'm saying this is what we found so far. My experience, Art, as I've traveled the world these last few years, is the world is ready to change. People would like to change, and before they put the effort into making a change, they need a good reason to think of themselves differently. A message in the cells of all life
+Well, and that's certainly true. My role is not to persuade or convince anyone of anything. What I'm doing is I'm saying this is what we found so far. My experience, Art, as I've traveled the world these last few years, is the world is ready to change. People would like to change, and before they put the effort into making a change, they need a good reason to think of themselves differently.
+
+[01:55:25] Art Bell:  
+Mm-hmm.
+
+[01:55:25] Gregg Braden:  
+A message in the cells of all life
 
 [01:55:27] Art Bell:  
 Would be that
@@ -1588,8 +1600,11 @@ Could a message in our cells have that effect?
 [02:17:18] Art Bell:  
 Right. First-time caller-
 
-[02:17:21] Caller 12:  
-Morning, Gregg. Calling from Alaska. Hi, Gregg. Yeah, boy, you're after my heart here. I've been studying this for 35 years, and I came upon it upon a life death experience 35 years ago, and I laid there for three hours in a cardiac arrest just seeing the parable of the Bible and what it means. And now is the time that it's meant to be released. I believe that intensely, but I see the simplistic side. You see the more of a complex side. I look at the Bible as no more than an owner's manual to the temple of God, which is you and we are the greatest riddle upon this face of the planet, and we're just beginning to. Oh, I can go on and on and on here, and I'd really like to get your number and talk to you in depth more after-
+[02:17:22] Gregg Braden:  
+Morning, Gregg.
+
+[02:17:22] Caller 12:  
+Calling from Alaska. Hi, Gregg. Yeah, boy, you're after my heart here. I've been studying this for 35 years, and I came upon it upon a life death experience 35 years ago, and I laid there for three hours in a cardiac arrest just seeing the parable of the Bible and what it means. And now is the time that it's meant to be released. I believe that intensely, but I see the simplistic side. You see the more of a complex side. I look at the Bible as no more than an owner's manual to the temple of God, which is you and we are the greatest riddle upon this face of the planet, and we're just beginning to. Oh, I can go on and on and on here, and I'd really like to get your number and talk to you in depth more after-
 
 [02:18:18] Art Bell:  
 Well, I don't know that we can arrange that for you, but we can arrange perhaps a way to contact Gregg Braden now. Gregg, you've got a website. Obviously, there's going to be some way to contact you. Do you want to give out your email?
@@ -1622,7 +1637,7 @@ Oh, either one.
 Either one goes. We got them all going to the same place.
 
 [02:19:02] Art Bell:  
-All right. `www.greggbraden.net`. Or-
+All right. `www.greggbraden.net`. Or dot com.
 
 [02:19:08] Gregg Braden:  
 My sense is, Art, as we get into deeper layers of the code, we're going to see that owner's manual in a way that that may be even clearer than we've ever seen it before, encoded right into the creation itself.

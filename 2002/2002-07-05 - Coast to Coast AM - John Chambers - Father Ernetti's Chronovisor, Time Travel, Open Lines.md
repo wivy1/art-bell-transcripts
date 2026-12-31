@@ -435,7 +435,13 @@ Wow. Wow. You know, I don't know what to say. Look, your book, I presume, is ava
 Yes, it's available on `amazon.com`. It's available directly from us. We make an awful lot of sales off of our online secure site order form. Our website is `newpara.com`, `n-e-w-p-a-r-a.com`.
 
 [00:53:49] Art Bell:  
-I think we've got. Let me check real quick. I hope, and I think we've got a probably got a link to that. Let me see. Da da da. Yep, we sure do. We've got a link to your website.
+I think we've got. Let me check real quick. I hope, and I think we've got a probably got a link to that. Let me see. Da da da. Yep, we sure do.
+
+[00:53:58] John Chambers:  
+Sure.
+
+[00:53:58] Art Bell:  
+We've got a link to your website.
 
 [00:54:00] John Chambers:  
 Great, certainly it's available from `amazon.com`,

@@ -2333,7 +2333,7 @@ Okay. Anyway,
 Don't move. Just stay right where you are.
 
 [03:19:19] Caller 14:  
-I didn't move the last time. Anyways, I'm driving. I see something. I'm following my eye. Next thing I know, I'm on an off ramp, and I'm sitting in my sleeper. I felt like I just woke up, and three hours had just elapsed.
+I didn't move the last time. Anyways, I'm driving. I see something out of the corner of my eye. Next thing I know, I'm on an off ramp, and I'm sitting in my sleeper. I felt like I just woke up, and three hours had just elapsed.
 
 [03:19:31] Art Bell:  
 Oh Lordy!

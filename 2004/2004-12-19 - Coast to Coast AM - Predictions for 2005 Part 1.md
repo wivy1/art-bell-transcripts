@@ -173,7 +173,13 @@ Yes, it is that I too believe that there'll be a free energy source released to 
 Oh, you do.
 
 [00:15:31] Caller 3 (Charles):  
-Yeah, my - except I think that energy has to come from somewhere. There's no such thing as something for nothing. Well, my free energy source makes refrigeration at the same time it makes electricity.
+Yeah, my - except I think that energy has to come from somewhere. There's no such thing as something for nothing.
+
+[00:15:39] Art Bell:  
+Well -
+
+[00:15:39] Caller 3 (Charles):  
+Well, my free energy source makes refrigeration at the same time it makes electricity.
 
 [00:15:48] Art Bell:  
 So you have a free energy source?
@@ -2487,7 +2493,7 @@ Yeah.
 That's quite a prediction to make.
 
 [02:04:08] Caller 44 (Greg):  
-I had heard on - watched a lot of television, and I had heard earlier, since a few months back, that he had was something that he had when before he had died, he had originally bought the plot where he's going to be buried, and he had paid for it to be up in 20 years, which would be this coming 2005.
+I had heard on - watched a lot of television, and I had heard earlier, since a few months back, that they - that he had - something that he had when - before he had died, he had originally bought the plot where he's going to be buried, and he had paid for it to be up in 20 years, which would be this coming 2005.
 
 [02:04:35] Art Bell:  
 You're talking about the burial place in Paris.

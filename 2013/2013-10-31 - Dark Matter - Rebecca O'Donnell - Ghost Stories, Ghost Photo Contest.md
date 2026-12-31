@@ -1086,7 +1086,13 @@ So I've got a story happened last year. My uncle was staying with us here my hou
 Right.
 
 [01:21:23] Caller 12 (Zach):  
-So I mentioned this to my uncle after I talked to him, and he was down for it. So the next day, my friend comes over, and what he did is he set up four candles in the north, east, west, and south corners of the house, and he went outside. We've got a walkout basement, so he was under my deck doing whatever he had to do for the ritual. Meanwhile, my uncle and I are sitting in a living room, and we were just told by my friend to just sit there in silence and just sort of, I guess, ponder life.
+So I mentioned this to my uncle after I talked to him, and he was down for it. So the next day, my friend comes over, and what he did is he set up four candles in the north, east, west, and south corners of the house.
+
+[01:21:37] Art Bell:  
+Mm-hmm.
+
+[01:21:38] Caller 12 (Zach):  
+And he went outside. We've got a walkout basement, so he was under my deck doing whatever he had to do for the ritual. Meanwhile, my uncle and I are sitting in a living room, and we were just told by my friend to just sit there in silence and just sort of, I guess, ponder life.
 
 [01:21:58] Art Bell:  
 Right.
@@ -1299,7 +1305,13 @@ Thank you. So our ghost story. We live in a house in historic Stillwater, Minnes
 Mm-hmm.
 
 [01:35:03] Caller 15 (Stella):  
-And we have pretty much had some occurrences since moved in here 2 years ago in April. It started with whistling, like kind of muffled whistling, not wind or pipes or anything. Believe me, I know what those sound like. It was somebody whistling a tune, and then I would start to hear like old record music playing. And I went outside to see if some kid was sitting outside out front blasting their car stereo, and nobody in sight. It was only from the house. And then things started to escalate more and more. There would be the sounds of like a glass setting down on a table, and there'd be no one home. And I was out front of our home, and there was no one inside. And I heard a knock coming from the inside the front door.
+And we have pretty much had some occurrences since moved in here 2 years ago in April. It started with whistling, like kind of muffled whistling, not wind or pipes or anything. Believe me, I know what those sound like. It was somebody whistling a tune, and then I would start to hear like old record music playing. And I went outside to see if some kid was sitting outside out front blasting their car stereo, and nobody in sight. It was only from the house. And then things started to escalate more and more. There would be the sounds of like a glass setting down on a table, and there'd be no one home.
+
+[01:35:51] Art Bell:  
+Hmm.
+
+[01:35:53] Caller 15 (Stella):  
+And I was out front of our home, and there was no one inside. And I heard a knock coming from the inside the front door.
 
 [01:36:01] Art Bell:  
 Yeah.
@@ -1557,7 +1569,13 @@ Opened up the closet door, nothing. And-
 Not good.
 
 [01:49:52] Caller 17 (Michael):  
-I mean, it was the cat ran out of the room. I mean, that was kind of strange. But probably the oddest thing that happened, my wife was working on her doctorate, and she had gotten up early one morning to go do some research on the computer, and the computer room was just like maybe five paces from the bedroom. Well, so as not to disturb me, she closed the bedroom door, and I could hear typing away on the computer. And it was, you know, and then I'd be sleeping in, and all of a sudden you heard, bam, bam, bam, three loud knocks on the bedroom door. I thought, well, that's odd. She must have locked herself out. I get out of bed, I reach for the door, and open it, and my wife is reaching to open it from her side, and she said, "Why are you knocking on the door?"
+I mean, it was the cat ran out of the room. I mean, that was kind of strange. But probably the oddest thing that happened, my wife was working on her doctorate, and she had gotten up early one morning to go do some research on the computer, and the computer room was just like maybe five paces from the bedroom. Well, so as not to disturb me, she closed the bedroom door, and I could hear typing away on the computer. And it was, you know, and then I'd be sleeping in.
+
+[01:50:26] Art Bell:  
+Mm-hmm.
+
+[01:50:26] Caller 17 (Michael):  
+And all of a sudden you heard, bam, bam, bam, three loud knocks on the bedroom door. I thought, well, that's odd. She must have locked herself out. I get out of bed, I reach for the door, and open it, and my wife is reaching to open it from her side, and she said, "Why are you knocking on the door?"
 
 [01:50:53] Caller 17 (Michael):  
 And, and, and, I mean, it was just, you know, you talk about, gee, why don't you move out of this place?

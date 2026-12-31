@@ -1252,7 +1252,7 @@ Yes.
 Let's say we have a group that says, okay, if you don't cave in to Arafat or whatever demand is made, the demand du jour from that part of the world, we'll do it again. And, you know, that's the biggest nightmare I can think of for a president of the United States.
 
 [02:14:22] Art Bell:  
-Well, of course, and would it be made public? The answer is clearly no.
+Sure. Well, of course, and would it be made public? The answer is clearly no.
 
 [02:14:26] William S. Donaldson:  
 Right.
@@ -1276,7 +1276,13 @@ That's right.
 Based on the death of one American soldier in a cafe in Germany. He had, uh, a communique- well, he actually had intelligence that Libya was involved in a cafe bombing where one of our soldiers died. And he unleashed, I know because I was in Sixth Fleet at the time, we had two carriers on full alpha strikes into what used to be Wheelus Air Force Base. We left that place in a total rubble. You know, a lot of the effectiveness of what we did on that one raid was never reported because, you know, the access for the media in there was very limited. But it was, believe me, from the point of view of a terrorist or a rogue state, when Ronald Reagan said something, they listened. And I think we all need to learn that lesson every once in a while. We need strong presidents that will make, you know, you prevent these things by being strong and ready.
 
 [02:17:31] Art Bell:  
-And, of course, we have the even most recent fracas with Iraq with regard to inspections. Our inspectors were not allowed to inspect for the longest period of time while they were no doubt moving around whatever they wanted. Then we began to move a lot of military hardware, and Iraq said, okay, we give in. We give in completely. Come on back. They came back, and now they're not allowed to inspect, and we look like a great big paper tiger.
+And, of course, we have the even most recent fracas with Iraq with regard to inspections. Our inspectors were not allowed to inspect for the longest period of time while they were no doubt moving around whatever they wanted.
+
+[02:17:45] William S. Donaldson:  
+Sure.
+
+[02:17:46] Art Bell:  
+Then we began to move a lot of military hardware, and Iraq said, okay, we give in. We give in completely. Come on back. They came back, and now they're not allowed to inspect, and we look like a great big paper tiger.
 
 [02:17:58] William S. Donaldson:  
 Right.
@@ -1381,7 +1387,7 @@ And then a crackling sound as the missile goes supersonic and goes outbound. And
 I'm curious, Mr. Donaldson, why would the CIA, just out of curiosity, be the one charged with coming up with an animation for an investigation that was conducted by the FBI?
 
 [02:26:17] William S. Donaldson:  
-Because it's an impressive name. This whole thing is a public relations stunt that cost the American taxpayer $70 million. That's the bottom line. And that when you can draw in, you know, I mean, what more prestige? Let me tell you, I hate to be in a position to be running down employees of any of these agencies, because 99% of them are great Americans, and I honestly believe and feel that. I mean, I'm a federal guy myself, okay, but what's happened is that the political leadership has got a priority mission, and that mission is to take Flight 800 and snap the book shut on history on that baby and put it on the shelf.
+Because it's an impressive name. This whole thing is a public relations stunt that cost the American taxpayer 70 million bucks. That's the bottom line. And that when you can draw in, you know, I mean, what more prestige? Let me tell you, I hate to be in a position to be running down employees of any of these agencies, because 99% of them are great Americans, and I honestly believe and feel that. I mean, I'm a federal guy myself, okay, but what's happened is that the political leadership has got a priority mission, and that mission is to take Flight 800 and snap the book shut on history on that baby and put it on the shelf.
 
 [02:27:03] Art Bell:  
 That's what's happened. How do we keep the book from closing?

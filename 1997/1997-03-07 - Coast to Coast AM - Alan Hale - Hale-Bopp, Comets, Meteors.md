@@ -766,7 +766,13 @@ Are we likely to get? I, you know, it's impossible to say. I suppose, but are we
 It's possible. Great comets tend to come about once every 10 years or so, on the average. We had Comet West in 1976, which was a beautiful object in the morning sky, and then we didn't really have anything for 20 years, and then Comet Hyakutake came by a year ago. Although that was really more of an ordinary comet, which just happened to come very close to the Earth, and we were able to view the tail in such a way as to have a phenomenally long tail across the sky. But by my definition, that was certainly a great comet.
 
 [00:52:56] Art Bell:  
-Okay. Well, one of the things that I remember about that comet, and I do, I try to follow these things from a layman's point of view. I found it very interesting. They said, "Ooh, surprise, surprise! Hyakutake is emitting X rays." Why would a comet emit X rays?
+Okay. Well, one of the things that I remember about that comet, and I do, I try to follow these things from a layman's point of view. I found it very interesting. They said, "Ooh, surprise, surprise! Hyakutake is emitting X rays."
+
+[00:53:09] Alan Hale:  
+Mm-hmm.
+
+[00:53:10] Art Bell:  
+Um, why would a comet emit X rays?
 
 [00:53:13] Alan Hale:  
 That is a good question. We really don't know for sure. That was kind of a that was a definite surprise, and we still, although now let me make a disclaimer here. I'm not exactly an expert on all the different emissions and everything which come from comets, although I do know a fair amount about it. My understanding is we still don't really have a mechanism yet for what is causing the X-rays to be emitted, and for a while it's thought we might just be seeing reflections of the sun's X-ray emission, which the sun does give off X-rays.

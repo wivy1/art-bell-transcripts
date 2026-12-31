@@ -1777,13 +1777,13 @@ And it was unbelievable.
 Yes.
 
 [01:34:47] Caller 15 (Eric):  
-I mean, you could see the path where it went down the mountain and right through these neighborhoods and you could see the houses that were demolished. I mean, we went through one of the neighborhoods that got hit really bad and I mean houses just
+I mean, you could see the path where it went down the mountain and right through these neighborhoods and you could see the houses that were demolished. I mean, we went through one of the neighborhoods that got hit really bad and I mean houses just-
 
 [01:34:59] Art Bell:  
-Matchstick.
+Matchsticked.
 
 [01:35:00] Caller 15 (Eric):  
-Yeah, yeah, matchstick. I mean,
+Yeah, yeah, matchsticks. I mean,
 
 [01:35:02] Art Bell:  
 I Know
@@ -2470,7 +2470,13 @@ I'm still okay.
 You should first of all, you should turn it off, or you'll be all confused.
 
 [02:11:10] Caller 23 (Carol):  
-Yeah, I I can't hear it. I did turn it. oh, I got in. Okay. I have a request, like for a guest.
+Yeah, I I can't hear it.
+
+[02:11:12] Art Bell:  
+Mm-hmm.
+
+[02:11:12] Caller 23 (Carol):  
+I did turn it. Oh, I got in. Okay. I have a request, like for a guest.
 
 [02:11:21] Art Bell:  
 Who would that be?

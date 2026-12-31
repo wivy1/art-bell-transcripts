@@ -452,7 +452,7 @@ Okay, for me, this story starts on August the 27th, 1986. I'm in my house in ups
 When you say knocks, do you mean like knocks on the door, or do you mean bangs, or what do you mean?
 
 [00:52:26] Whitley Strieber:  
-Loud bangs, incredibly precise, as fist was hitting the logs on the side of the house with absolute precision. I think if I had had a tape recorder on, the time between those knocks probably would have been exactly the same to the millionth of a second. It was startlingly machine-like in its perfection. All right. The animals, the two cats in the room, reacted very strangely with a whole series of bizarre movements that I didn't even know that they were capable of. I wrote about this all in Transformation. Incredibly enough, exactly 18 months to the day later, February the 27th, 1988, the same thing happened to Glenrock, me read to you from the Glenrock Independent, Thursday, March the 3rd, 1988. We, our knockings, disturb Glenrock snoozers Saturday. Strange, unexplained noises interrupted the slumber of many Glenrock residents early Saturday morning. The three-part series of three dull thuds at 2:45 a.m. was reported by many residents who believed it was made by direct physical contact on the outside of their dwellings. Now, one of those residents, Jamie, has actually heard these sounds. Will be here with is here with us now. Darren Young, who is grew up in Glenrock and can tell us a lot of this extraordinary town's amazing Stories, is with us, and we have someone else with us, Marla, and Marla is done. I think one of the most unique things that anyone has ever done, quite by accident. She and Jamie and some other women were traveling in on a road near Glenrock. At one point, they noticed a very unusual cloud. They took a video of that cloud without having any memory of taking the video.
+Loud bangs, incredibly precise, as fist was hitting the logs on the side of the house with absolute precision. I think if I had had a tape recorder on, the time between those knocks probably would have been exactly the same to the millionth of a second. It was startlingly machine-like in its perfection. All right. The animals, the two cats in the room, reacted very strangely with a whole series of bizarre movements that I didn't even know that they were capable of. I wrote about this all in Transformation. Incredibly enough, exactly 18 months to the day later, February the 27th, 1988, the same thing happened to Glenrock, Wyoming. Let me read to you from the Glenrock Independent, Thursday, March the 3rd, 1988. Wee-hour knockings disturb Glenrock snoozers Saturday. Strange, unexplained noises interrupted the slumber of many Glenrock residents early Saturday morning. The three-part series of three dull thuds at 2:45 a.m. was reported by many residents who believed it was made by direct physical contact on the outside of their dwellings. Now, one of those residents, Jamie, has actually heard these sounds. Will be here with is here with us now. Darren Young, who is grew up in Glenrock and can tell us a lot of this extraordinary town's amazing Stories, is with us, and we have someone else with us, Marla, and Marla is done. I think one of the most unique things that anyone has ever done, quite by accident. She and Jamie and some other women were traveling in on a road near Glenrock. At one point, they noticed a very unusual cloud. They took a video of that cloud without having any memory of taking the video.
 
 [00:54:27] Art Bell:  
 Well, that's weird.
@@ -1685,7 +1685,7 @@ So you can say, well, one individual. Let's take one individual with some a pecu
 Both with abduction backgrounds.
 
 [02:24:26] Dr. Roger Leir:  
-Both with abduction backgrounds, and both with objects in them which are almost identical. In fact, they were so identical that when placed on a surgical sponge, you could literally not tell one from the other. Now we put them in solution, and they go back to Texas with Derrel. He, in the presence of a chemist and another analyst, takes the objects out and subjects them to black ultraviolet light. And there's a reason for this. But he found that they, all three objects, fluoresce a brilliant green. Some of this brilliant green fluorescence has been found on certain areas of the bodies of abductees. So why were they on these objects? We do not know, and we believe that there's certainly more than a coincidence here. Too many what else they found was if they were objects were dried, if they were left out, dried out of solution, the membrane became brittle, and they were able to scrape, literally scrape the membrane off of the metallic object that was within. He sent that back to me, and I sent that out for analysis.
+Both with abduction backgrounds, and both with objects in them which are almost identical. In fact, they were so identical that when placed on a surgical sponge, you could literally not tell one from the other. Now we put them in solution, and they go back to Texas with Derrel. He, in the presence of a chemist and another analyst, takes the objects out and subjects them to black ultraviolet light. And there's a reason for this. But he found that they, all three objects, fluoresce a brilliant green. Some of this brilliant green fluorescence has been found on certain areas of the bodies of abductees. So why were they on these objects? We do not know, and we believe that there's certainly more than a coincidence here. Too many coincidences. So what else they found was if they were- objects were dry, if they were left out, dried out of solution, the membrane became brittle, and they were able to scrape, literally scrape the membrane off of the metallic object that was within. He sent that back to me, and I sent that out for analysis.
 
 [02:25:57] Art Bell:  
 Doctor, how could something that, when wet, resist a surgical knife, and then dry become so brittle you could just scrape it away? Are you aware of any sort of chemical substance that could exhibit that?
@@ -2273,16 +2273,40 @@ Yes. What I mean, I.
 There are ways to find out, Whitley.
 
 [03:25:07] Whitley Strieber:  
-Well, there are a number of ways you can. One of the things you can do, you can use meditation. You can try hypnosis. We're working on the possibility of using the biology of the brain to tell us whether or not memories that is stored real or dreams or false memories, but that's still a little bit in the future. It's a struggle. Personally, it's a great struggle for me, for everyone in the who are having close encounters to tell the difference between dreams and encounters, and then to remember the encounters. It's really hard, especially if you try hypnosis. Try it with somebody who's very objective, who doesn't have any set beliefs about this. And remember that the first time or two will be the best, and then after that, maybe it'll trail off in terms of its freshness and immediacy. But you'll be able to tell the difference imagination starts to take over. Okay. Tough business to find out what's going on with this. As far as the disappearing body parts or non-existent body parts, that's a very unusual one. It's not one that I've heard of before. It may not be related to this experience at all. It could just be a natural phenomenon.
+Well, there are a number of ways you can. One of the things you can do, you can use meditation. You can try hypnosis. We're working on the possibility of using the biology of the brain to tell us whether or not memories that is stored real or dreams or false memories, but that's still a little bit in the future. It's a struggle. Personally, it's a great struggle for me, for everyone in the who are having close encounters to tell the difference between dreams and encounters, and then to remember the encounters. It's really hard, especially if you try hypnosis. Try it with somebody who's very objective, who doesn't have any set beliefs about this. And remember that the first time or two will be the best, and then after that, maybe it'll trail off in terms of its freshness and immediacy. But you'll be able to tell the difference when your imagination starts to take over.
+
+[03:26:16] Caller 3:  
+Okay.
+
+[03:26:17] Whitley Strieber:  
+Tough business to find out what's going on with this. As far as the disappearing body parts or non-existent body parts, that's a very unusual one. It's not one that I've heard of before. It may not be related to this experience at all. It could just be a-
+
+[03:26:32] Caller 3:  
+Right.
+
+[03:26:33] Whitley Strieber:  
+A natural phenomenon.
 
 [03:26:34] Art Bell:  
 But it's awfully interesting. So if you do take the trouble to go to regressive hypnosis, I would be most interested in knowing the results.
 
 [03:26:43] Caller 3:  
-Okay. All right. Thank you.
+Okay.
+
+[03:26:43] Art Bell:  
+All right?
+
+[03:26:44] Caller 3:  
+Thank you.
 
 [03:26:44] Art Bell:  
-Thank you very much for the call. That's a boy. That's a strange one.
+Thank you very much for the call.
+
+[03:26:45] Caller 3:  
+Bye-bye.
+
+[03:26:46] Art Bell:  
+That's a- boy, that's a strange one.
 
 [03:26:47] Whitley Strieber:  
 Really is.

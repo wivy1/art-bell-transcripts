@@ -1219,10 +1219,7 @@ Right.
 You. What do you know about this?
 
 [01:11:08] Jan Newcombe Hodges:  
-Okay.
-
-[01:11:09] Jan Newcombe Hodges:  
-We're not. Teleportation is possible, but you're not actually transporting the material. What you're doing is you're like scanning it, like on a television.
+Okay. We're not- Teleportation is possible, but you're not actually transporting the material. What you're doing is you're like scanning it, like on a television.
 
 [01:11:23] Art Bell:  
 Yes.
@@ -1884,10 +1881,10 @@ Yeah. Oh yes. Yes.
 Okay. And every now and then you can catch it. Now because at that frequency range up in the hectohertz, there's no light. A photon has not completed a complete cycle of emission or absorption and emission within a femtosecond.
 
 [01:42:17] Art Bell:  
-Can you give me an?
+Can you give me an-
 
 [01:42:18] Jan Newcombe Hodges:  
-It's black.
+So it's black.
 
 [01:42:19] Art Bell:  
 You're tossing terms around hectohertz. What in the world is that? I know most.
@@ -2604,8 +2601,17 @@ I do. I do. I think I. I think I get the essence of what they're doing there. Th
 [02:17:58] Jan Newcombe Hodges:  
 Right. Let's say I have a reader, a emitter of some kind, and I was to emit at about 299 terahertz, or about one micrometer, and I struck hydrogen particle at point 302. Now I'd have two outputs. I have a superposition sum, and I have the beat frequency. We cannot read the superposition. We know it's there, but we can read the beat, and that's what we're working with.
 
+[02:18:25] Art Bell:  
+Huh.
+
 [02:18:26] Caller 12 (Steve):  
-Okay, yeah, and that that relates to like what is it? The Schrödinger's cat.
+Okay, yeah.
+
+[02:18:27] Art Bell:  
+All right.
+
+[02:18:27] Caller 12 (Steve):  
+And that relates to like what is it? The Schrödinger's cat.
 
 [02:18:33] Jan Newcombe Hodges:  
 Yep.
@@ -2779,7 +2785,13 @@ Yes.
 Uh huh.
 
 [02:24:59] Caller 15:  
-And the other is wow. The book A Primer for Tomorrow will be on sale March first on this website, your website. So it's March first where you are. I want to buy it.
+And the other is-
+
+[02:25:00] Art Bell:  
+Wow.
+
+[02:25:01] Caller 15:  
+The book A Primer for Tomorrow will be on sale March first on this website, your website. So it's March first where you are. I want to buy it.
 
 [02:25:11] Art Bell:  
 All right.
@@ -3322,6 +3334,9 @@ Thank you.
 
 [02:46:54] Art Bell:  
 In fact, I'm really with her in a way. I mean, if you consider the negative possibilities of this technology, should this all be true, it's horrifying, absolutely horrifying. Maybe even hell on earth.
+
+[02:47:11] Jan Newcombe Hodges:  
+Hmm.
 
 [02:47:12] Art Bell:  
 Hmm?

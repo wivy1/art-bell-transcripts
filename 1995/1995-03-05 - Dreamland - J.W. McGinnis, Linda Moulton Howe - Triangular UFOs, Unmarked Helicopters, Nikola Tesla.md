@@ -524,7 +524,7 @@ Well, said that before anything is done, it should go through the Edison Foundat
 You're saying that competition is still today going to block the development of practical technology?
 
 [00:40:54] J.W. McGinnis:  
-Well, again, if you're going to be Tesla and you give it over to General Electric for them to appraise, for them to make the decision, in spite of the fact that you have a certification from the American Society of Mechanical Engineers, which, you know, vouches for its reliability and so on and so forth, why would we need to go through General Electric? It wasn't called for, but it is just one of the methods that are used from time to time.
+Well, again, if you're going to be Tesla and you give it over to General Electric for them to apprise, for them to make the decision, in spite of the fact that you have a certification from the American Society of Mechanical Engineers, which, you know, vouches for its reliability and so on and so forth, why would we need to go through General Electric? It wasn't called for, but it is just one of the methods that are used from time to time.
 
 They're different stories, but they basically get down to putting the person on a treadmill that they can't get off and they can't ever win. Instead of saying, "Okay, here's the facility. Put your machinery in here. Go to work," that is what they needed, and of course they wanted to see a prototype model. And of course, those were constructed and tested, which proved, you know, the reliability and function of the device. But why, why, why is one of the things that has me continually in, you know, a quandary?
 
@@ -1214,10 +1214,22 @@ They- they- they will be exciting it. Following that that Project Argus, we had 
 But I am going to tell you that at our conference that will be held in July, we will have a staff of experts here that will be making a presentation about HAARP, as well as we are on the forefront of publishing anything about it in our Extraordinary Science magazine, which I said will be out later this month.
 
 [01:21:49] Art Bell:  
-Okay, does that magazine come to you when you become a member of the Tesla Society, or can you get it without becoming a member?
+Okay, does that magazine come to you when you become a member of the Tesla
+
+[01:21:52] J.W. McGinnis:  
+Yes.
+
+[01:21:53] Art Bell:  
+Society, or can you get it without becoming a member?
 
 [01:21:55] J.W. McGinnis:  
-You can get it at Barnes & Noble bookstores and they're at B. Dalton bookstores and Tower bookstores. But the best thing is to become a member. That way, it doesn't cost nearly as much. Our magazine sells for $8.95 on the rack, and this way here, you get four of them for 25 bucks, along with our newsletter, which is the hottest newsletter in science anywhere.
+You can get it at Barnes & Noble bookstores and they're at B. Dalton bookstores and
+
+[01:22:02] Art Bell:  
+Okay, good.
+
+[01:22:03] J.W. McGinnis:  
+Tower bookstores. But the best thing is to become a member. That way, it doesn't cost nearly as much. Our magazine sells for $8.95 on the rack, and this way here, you get four of them for 25 bucks, along with our newsletter, which is the hottest newsletter in science anywhere.
 
 [01:22:19] Art Bell:  
 Well, you've certainly given given me so far a better explanation of HAARP than I've had from any other source. A couple of questions, and we've got to get back to the phones. "Hi, Art, ask your guest about the man-made earthquake that took place on Long Island, New York." Does that have something to do?
@@ -1669,7 +1681,13 @@ I'm very suspicious of paranoid schizophrenias. I've had a feeling for a long ti
 Yes, all right. Well, that's- in other words, people who are diagnosed as paranoid schizophrenic. Is it possible, Mr. McGinnis, that some of them are simply being affected by some of what we've been talking about this morning?
 
 [01:46:12] J.W. McGinnis:  
-They could very well be a victim of somebody who, you know, through some benign reason would do that. But also, they could be affected by the electrical fields that they're living in on a day-to-day basis could be exacerbating a poor situation. You know, we are electric from stem to toe, and you know we are going to respond to these electrical and magnetic charges.
+They could very well be a victim of somebody who, you know, through some benign reason would do that. But also, they could be affected by the electrical fields that they're living in on a day-to-day basis could be exasperating a poor situation. You know, we are electric from stem to toe, and
+
+[01:46:34] Art Bell:  
+Yes, sir.
+
+[01:46:35] J.W. McGinnis:  
+You know we are going to respond to these electrical and magnetic charges.
 
 And I think the first place that ought to be examined is first of all the environment. Are they living in an area where there is an unusual amount of electrical activity? Because that could be affecting them as well as anything else.
 

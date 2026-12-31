@@ -1771,7 +1771,13 @@ That's another possibility. But just consider. I mean, look, all you writers of 
 Right.
 
 [02:27:16] Fred Alan Wolf:  
-And in that universe, there are criminals galore doing the same dumb things you just did. And it's so bad that you know people are shooting to kill each other, and you're miserable, even though you've got all the money in the world. You're the most miserable slob you can imagine. Poetic justice.
+And in that universe, there are criminals galore doing the same dumb things you just did. And it's so bad that you know people are shooting to kill each other, and you're miserable, even though you've got all the money in the world. You're the most miserable SOB you can imagine.
+
+[02:27:36] Art Bell:  
+Oh, yeah. I-
+
+[02:27:37] Fred Alan Wolf:  
+Poetic justice.
 
 [02:27:39] Art Bell:  
 Well, do you think there is poetic justice?
@@ -2026,7 +2032,13 @@ This is Paul from Salt Lake. You know the one thing with time travel. What got m
 Yes.
 
 [02:44:01] Caller 17 (Paul):  
-Other universes. You know my aspect in looking at the whole subject is you know light that proton. Let's say a galaxy 12 billion light years away, it's traveling that far to reach our telescopes today, so you know apparently the proton, the photon of light, you know is packing a lot of energy to travel that far distance in time. Not only that, it's racing against the universe that is expanding. You know, it's a pretty powerful thing. Now, if you want to look at it in the aspect of the slats, you could be dealing with you know they say most of the energy in the universe we can't see like dark energy or dark matter. Well, it's possible. It's all around us, and light is using that energy that we can't see or detect to keep that proton traveling through space. So when it burrows its way, say to the right channel in your test, it's used up that energy for that proton of light to travel effectively through the first hole that it gets to, and the second proton following right on its heels is all of a sudden with a choice of sort of that dead zone where that first photon of light is burled through the energy field. It decides to choose the other side, so hence you start getting this pattern, you know, of the shades like he was talking about. So-
+Other universes. You know my aspect in looking at the whole subject is you know light that proton. Let's say a galaxy 12 billion light years away, it's traveling that far to reach our telescopes today, so you know apparently the proton, the photon of light, you know is packing a lot of energy to travel that far distance in time. Not only that, it's racing against the universe that is expanding.
+
+[02:44:28] Art Bell:  
+Mm-hmm.
+
+[02:44:29] Caller 17 (Paul):  
+You know, it's a pretty powerful thing. Now, if you want to look at it in the aspect of the slots, you could be dealing with you know they say most of the energy in the universe we can't see like dark energy or dark matter. Well, it's possible. It's all around us, and light is using that energy that we can't see or detect to keep that proton traveling through space. So when it burrows its way, say to the right channel in your test, it's used up that energy for that proton of light to travel effectively through the first hole that it gets to, and the second proton following right on its heels is all of a sudden with a choice of sort of that dead zone where that first photon of light is burled through the energy field. It decides to choose the other side, so hence you start getting this pattern, you know, of the shades like he was talking about. So-
 
 [02:45:26] Fred Alan Wolf:  
 Well-

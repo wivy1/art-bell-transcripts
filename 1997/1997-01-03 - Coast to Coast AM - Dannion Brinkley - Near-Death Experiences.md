@@ -17,10 +17,10 @@ I'm just fine. Where actually are you?
 I am in Conyers, Georgia, which is where everyone is seeing the Mother Mary appear in the skies.
 
 [00:06:07] Art Bell:  
-Oh.
+Oh, yes.
 
 [00:06:07] Dannion Brinkley:  
-Yes.
+In Georgia.
 
 [00:06:09] Art Bell:  
 Yes, yes, yes.
@@ -572,7 +572,7 @@ That's right.
 I dispute Richard's sources because I was there. I find that every one of these people have a bona fide contention. Everyone has a very valid place, Art. That they, as I have talked to them, and I don't know and really understand how I can call every one of them on the phone and ask them the questions and say, "Hey, look, the spiritual world must world must take the high ground. If these sacred chambers and sacred places are there, which Cayce says, Nostradamus says, I mean everybody on any street corner with some hippie beads on says, you know, everyone is saying, then I think that we must take the high ground because if your job is to unfold it, and your position is whether it's Egyptology, whether it's astronomy or astrology, or whether it's UFOs, or whether it's extraterrestrial or whatever it is, there must be a conscious level of this perspective.
 
 [01:08:52] Art Bell:  
-All right, I we're at the bottom of the hour, so we've got a break here. I know you got to actually walk into some of the chambers.
+All right, I kn- I- we're- we're at the bottom of the hour, so we've got a break here. I know you got to actually walk into some of the chambers.
 
 [01:09:00] Dannion Brinkley:  
 Every one of them.
@@ -584,7 +584,7 @@ All of them.
 Yeah.
 
 [01:09:03] Art Bell:  
-I want to-
+I want to- I-
 
 [01:09:03] Dannion Brinkley:  
 And I came home from there.
@@ -931,8 +931,11 @@ I'd like to ask him a question.
 [01:40:19] Art Bell:  
 All right.
 
-[01:40:19] Caller 1:  
-Okay. You said that there will be great changes in the next few years.
+[01:40:19] Dannion Brinkley:  
+Okay.
+
+[01:40:22] Caller 1:  
+You said that there will be great changes in the next few years.
 
 [01:40:24] Dannion Brinkley:  
 Right.
@@ -967,7 +970,7 @@ Yep.
 [01:42:48] Dannion Brinkley:  
 I sat and watched this, and I watched it, and then I went and bought a copy of it, and I probably watched it 20 times.
 
-[01:42:55] Caller 1:  
+[01:42:55] Art Bell:  
 Huh.
 
 [01:42:56] Dannion Brinkley:  
@@ -1097,7 +1100,7 @@ Hi. How you doing?
 I'm glad that you got through when it was me.
 
 [01:46:00] Caller 3 (Sean):  
-Yes, yes, sir. I'd like to ask you a question. How long were your the total? How long was the total time you were dead? How long? How long did that last?
+Yeah, yes, sir. I'd like to ask you a question. How long were your to- the total- How long was the total time you were dead? How long? How long did that last?
 
 [01:46:14] Dannion Brinkley:  
 28 minutes. The first time.
@@ -1319,13 +1322,13 @@ Hi. Very briefly, if you'll permit me, there's kind of a basic issue confronting
 Yes.
 
 [01:53:16] Caller 4 (Adam):  
-And today I talked to some people at KABC, and if you'll permit me, I have the name and the business address of the program director. If anybody, they say they respond to input. What they're talking about doing right now is time shifting your program, so we'll hear it from the beginning, but we won't be able to call in. Can I give the name and address?
+And today I talked to some people at KABC, and if you'll permit me, I have the name and the business address of the program director. If anybody, they say they respond to input. What they're talking about doing right now is time shifting your program, so we'll hear it from the beginning, but we won't be able to call in. Can I give the name and address, the busi-
 
 [01:53:40] Dannion Brinkley:  
 Yeah, I'll call them right now.
 
 [01:53:42] Caller 4 (Adam):  
-Okay. Is that okay with you?
+Okay. Is that okay with you, Art?
 
 [01:53:43] Art Bell:  
 Go ahead, sir.
@@ -1334,13 +1337,19 @@ Go ahead, sir.
 Okay. It's either at KABC. Program director is either Dave Cooke or Andrew Ludlum. The business number is 310-840-4900, and the P.O. box is 790, Los Angeles 90016. And on your last call, I don't want to get into quoting scripture, but I found Isaiah 45:7 real interesting, where he basically says, "I am the Lord of the light and of the darkness. I create the whole show." And I found the Gospel according to Thomas in the Coptic work very, very illuminating.
 
 [01:54:24] Dannion Brinkley:  
-Yeah,
+Yeah, and- yeah, very, very-
 
 [01:54:25] Caller 4 (Adam):  
 And the work of George Lawson. But I want to thank you again so much for what you're doing. God bless you.
 
 [01:54:30] Art Bell:  
-All right, thank you. Thank you very much.
+All right, thank you.
+
+[01:54:31] Dannion Brinkley:  
+Thank you.
+
+[01:54:31] Art Bell:  
+Thank you very much.
 
 [01:54:32] Dannion Brinkley:  
 You have such wonderful people who listen to your show, Art.
@@ -1637,7 +1646,7 @@ I know, but when they finally are opened, Dannion, I question whether the inform
 Well, I'll ensure the fact that Art Bell will be there.
 
 [02:11:17] Art Bell:  
-Well, maybe that'll help, but you know-
+Well, maybe that'll help, but you know, I-
 
 [02:11:20] Dannion Brinkley:  
 Wait a second. I'm working on that. I just got you know. I will call and put that in a position. Because look, Art, I have those same kinds of thoughts, but mine are not against Zahi Hawass and the Egyptian government and the plateau. Mine are against the fundamentalists or the radicals or the terrorists or whatever in any religion. This happens to be Islamic. We have fundamentalist radical Christians. I think that that is the greatest threat to the issue, more than any of these other people or these other events, because I just came from there. I look at the intelligence. I read the opposition newspapers, and I see what they say about John and what they say about Graham and what they say about Dr. Hawass. I mean, I've just only begun to meet know these people. We, as a conscious everyday group of people, better worry more about that because if we create situations with the interaction between all parties that feeds this fundamentalist desire, then whatever happens with they seize the government or they overthrow the government, like it's happening in all over the Middle East, none of us will ever get a right to know. It'll be stopped. So what we have to do, we have to start thinking and focusing in a way that we, as spiritually minded people, in an everyday life, figure out how we can negotiate a place where all those decisions are left open and everyone can decide who's right and who's wrong or how best to handle it. Because if we don't, that part of the world will be closed off from us, and we will never get to see it. Just like China and Tibet, we'll never get to see it.
@@ -1742,10 +1751,10 @@ Autograph copies, huh?
 Absolutely.
 
 [02:18:30] Art Bell:  
-Now that's-
+Now that's hot stuff.
 
 [02:18:30] Dannion Brinkley:  
-I mean, I want to be able to, you know, there's-
+I mean, I want to be able to, Art. You know, there's- it's a paperback.
 
 [02:18:32] Art Bell:  
 Sixteen. All right, wait a minute. We're short on time. $16.24. And what is the address?
@@ -2465,10 +2474,10 @@ Oh, that'll be awesome!
 I know I'm in Seattle next month.
 
 [03:14:20] Art Bell:  
-Oh, you're in Seattle.
+Oh, you're in Sea- All right.
 
 [03:14:20] Dannion Brinkley:  
-Right. February 22nd. I'm in Seattle and then Vancouver, and I know that's near Portland.
+February the 22nd. I'm in Seattle and then Vancouver, and I know that's near Portland.
 
 [03:14:26] Art Bell:  
 Right. So we'll make. I've of course been to Portland once. I did book signing up there for my book.

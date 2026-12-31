@@ -302,7 +302,13 @@ And where are they? I mean, you know, I can see a lot of them. You know, a lot o
 Well, it seems to me, Butch, that if you're an alien, let's just project here. If you're an alien, you want to abduct a human being. The last thing you'd want to do is return the human being in a mutilated form or any other form for that matter, so that they could tell their story or so that there could be a forensic examination of the body, and we could all begin wondering. So you would think if they're going to take human beings, why not keep them and deposit them either in space or on the moon or wherever in the world? But you wouldn't put them back, would you?
 
 [00:38:02] Butch Witkowski:  
-No, I think our little gray brethren from outer space are a little bit more malevolent than they are benevolent. Well, there's only one really
+No, I think our little gray brethren from outer space are a little bit more malevolent than they are benevolent.
+
+[00:38:12] Art Bell:  
+Well.
+
+[00:38:13] Butch Witkowski:  
+There's only one really-
 
 [00:38:14] Art Bell:  
 Where I was going. Remember, I told you I had a thing about disinformation.
@@ -311,10 +317,16 @@ Where I was going. Remember, I told you I had a thing about disinformation.
 Yeah.
 
 [00:38:18] Art Bell:  
-Okay. This one is from Vince. Vince says, "I strongly suspect your guest to be disinformation. Please don't let CIA assets make their way onto your show to make the public afraid of aliens. Abductions and mutilations are intelligence operations using electromagnetic technologies." All right. So, what he's afraid of is that what you have to say, Butch, is going to scare people as well it should, and that that is disinformation. He wants aliens thought of as warm, fuzzy little. I don't know. Well,
+Okay. This one is from Vince. Vince says, "I strongly suspect your guest to be disinformation. Please don't let CIA assets make their way onto your show to make the public afraid of aliens. Abductions and mutilations are intelligence operations using electromagnetic technologies." All right. So, what he's afraid of is that what you have to say, Butch, is going to scare people as well it should, and that that is disinformation. He wants aliens thought of as warm, fuzzy little. I don't know.
+
+[00:38:56] Butch Witkowski:  
+Well-
+
+[00:38:56] Art Bell:  
+I know, warm-
 
 [00:38:58] Butch Witkowski:  
-If that's the disinformation that I'm supposed to be shelling out for the CIA, then I'll stand by that. But there are there is one case out of all these cases that we found that is so well documented that I had a family physician look at it. I've had other investigators look at it, and it's probably the best investigated case of mutilation that has ever come across. And it happened in Brazil.
+If, if, if that's the differ- disinformation that I'm supposed to be shelling out for the CIA, then I'll stand by that. But there are there is one case out of all these cases that we found that is so well documented that I had a family physician look at it. I've had other investigators look at it, and it's probably the best investigated case of mutilation that has ever come across. And it happened in Brazil.
 
 [00:39:31] Art Bell:  
 All right, we're going to get to that. We're at another break point here. I'll say it again. It seems to me that if there are abductions, and I think clearly there are abductions and mutilations, last thing you'd want to do is return the body. So in the cases where bodies are returned or found, I would think that would be a mistake because if you're an alien, you have a craft, you can go anywhere you want. There's no need to return the body and cause a lot of suspicion and angst. No reason at all. You simply keep it, and as the police say, find a dump site not on Earth.
@@ -340,10 +352,10 @@ Yeah, there have been photographs- and taken by the New Mexico State Police, whi
 Right?
 
 [00:45:08] Butch Witkowski:  
-They're just passing up a free lunch, but they will not go anywhere near it. A lot of people.
+They're just passing up a free lunch, but they will not go anywhere near it. A lot of people say-
 
 [00:45:13] Art Bell:  
-Butch, I'm sorry. Is there any reason that anybody's been able to discern for that? In other words, is there some scent or some something that would cause an animal to not be interested in such a free lunch?
+Is it- Butch, I'm sorry. Is there any- is there any reason that anybody's been able to discern for that? In other words, is there some scent or some something that would cause an animal to not be interested in such a free lunch?
 
 [00:45:30] Butch Witkowski:  
 No, I've never read anything that gave any information to that. But they, in one case, they actually took a carcass that was hit by a car, and they put it 150 yards away from a carcass that they were investigating, and within minutes, vultures were on that carcass.
@@ -703,10 +715,16 @@ I'm aware of that, Butch. If you go back to the beginning of ufology, the modern
 Oh yeah, yeah. I don't remember where I either read it or heard it at a conference or something like that, and where somebody says you know they can just imagine the somebody up in space looking down when that was first detonated, going, "Oh, my God, the kids have found the matches,", and that's probably very good reason. You know how many times did we think during the Cold War that any day would be you know a nuclear holocaust?
 
 [01:30:38] Art Bell:  
-The last day, Butch. I've got to take another break, but when I come back, you know I'm wondering if statistically, with regard to abduction, you found any commonality in sex, age, race, religion. As you put the stats together, do we come up with anything that makes any sense at all? We'll be right back. I can get so wrapped up in a topic that I just let a break go right by a commercial break, and that's you know that's something the network really hates. So anyway, Butch, sex, age, race, religion, anything else? Any common factors that about
+The last day, Butch. I've got to take another break, but when I come back, you know I'm wondering if statistically, with regard to abduction, you found any commonality in sex, age, race, religion. As you put the stats together, do we come up with anything that makes any sense at all? We'll be right back. I can get so wrapped up in a topic that I just let a break go right by a commercial break, and that's you know that's something the network really hates. So anyway, Butch, sex, age, race, religion-
+
+[01:31:12] Butch Witkowski:  
+Most-
+
+[01:31:12] Art Bell:  
+Any- anything else? Any common factors that-
 
 [01:31:15] Butch Witkowski:  
-The most common factor was young adults aged 13 to 19 was the most of the people that were missing. But again, like I said before, as they cleaned out and started to get down to the whereabouts and the findings, that same group was the group that was most likely to be found.
+Most- about the most common factor was young adults aged 13 to 19 was the most of the people that were missing. But again, like I said before, as they cleaned out and started to get down to the whereabouts and the findings, that same group was the group that was most likely to be found.
 
 [01:31:43] Art Bell:  
 The runaways,
@@ -808,7 +826,7 @@ Right?
 But in this case,
 
 [01:39:30] Butch Witkowski:  
-Yeah, what do you call it? In this case, is the remorse is and why would the body be just dumped out in the open like that? I mean, do they have that much disregard for us, or you know, are we like you know, like so many gnats that they can just swat and get rid of, or frogs? I don't know.
+Yeah, what do you call it in this case? Is it remorse? Is- and why would the body be just dumped out in the open like that? I mean, do they have that much disregard for us, or you know, are we like you know, like so many gnats that they can just swat and get rid of, or frogs? I don't know.
 
 [01:39:46] Art Bell:  
 Yeah. All right, hold it right there, Butch. We're coming up on a break, and what I want to do is I want to go to the phones here shortly, and we'll get the numbers up for you as we come back from break. But if you have a question about abduction, about mutilation, or even better, if you have some sort of personal experience, we would particularly like to hear from you. I know this audience is centered on topics of this sort. Many of you have knowledge of things that have occurred like this. So if you're one of those, we'd particularly appreciate a phone call. As I mentioned, as we come back, we'll lay the numbers out for you from Manila, Philippines. I'm Art Bell. Lot of people are asking, "Where is the photographic evidence?" Well, fortunately or unfortunately, because it's tough to look at. There's a lot of it. If you go to Google and just put in "human mutilations," it'll take you to Brazil, among other places, where you can actually see the photographs. But warning, you know, this is tough stuff. And you know, as a general rule, an absolute rule, really, you wouldn't see this sort of thing displayed on U.S. news anywhere. But of course, the evidence is on the web, and you can see it and decide for yourself. So, for those who ask about evidence, it's there. Just a little bit of caution when you're looking. We're going to open the phone lines. That's occurring right now. So if you've got something relevant, as in some sort of experience, or perhaps you have a story, love to hear from you. Those are the numbers. We'll be right back with all of you.
@@ -1094,10 +1112,10 @@ Two ovaries, two testes, and all the accoutrements thereof.
 Got it. And for that reason, you think they're particularly interested in you, and you say you've been abducted again and again.
 
 [02:08:45] Caller 7 (Jason):  
-Oh my yes, yeah, all the time. And what happens sometimes is that they forget to tell the little guys that picked you up to erase my memory because they get excited when they get a new person in out at the base. They see me and show me off and they get excited and because they've never seen anything like this before and they forget to tell them to cut it off. As a result, I have a lot of memory of the abductions and what they're doing. And this may sound crazy, but I can show you where the underground bases are. There are fallen angels, and there are coexist with the military. They are allowed to because they're giving them gated. It makes them big, strong armies, and the whole thing is known to the government. And okay,
+Oh my yes, yeah, all the time. And what happens sometimes is that they forget to tell the little guys that picked you up to erase my memory because they get excited when they get a new person in out at the base. They see me and show me off and they get excited and because they've never seen anything like this before and they forget to tell them to cut it off. As a result, I have a lot of memory of the abductions and what they're doing. And this may sound crazy, but I can show you where the underground bases are. There are fallen angels, and there are coexist with the military. They are allowed to because they're giving them gated. It makes them big, strong armies, and the whole thing is known to the government. And-
 
 [02:09:55] Art Bell:  
-Well, you've set us off in a good direction. I'm going to leave it at that, Butch. It is interesting. He said, "Fallen angels." Well, there are theories from fallen angels to aliens to time travelers. That's a big one, and interdimensional beings. So, I guess you pretty much think it's aliens that are doing this, or is it a combination of all of the above?
+Okay, well, you've set us off in a good- in a good direction. I'm going to leave it at that, Butch. It is interesting. He said, "Fallen angels." Well, there are theories from fallen angels to aliens to time travelers. That's a big one, and interdimensional beings. So, I guess you pretty much think it's aliens that are doing this, or is it a combination of all of the above?
 
 [02:10:21] Butch Witkowski:  
 Nah, pretty much aliens.

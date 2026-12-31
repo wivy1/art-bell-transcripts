@@ -98,7 +98,13 @@ Well, this is page 4-76. Let me just read it because otherwise people wouldn't b
 Right?
 
 [00:15:14] Karl Grossman:  
-Approximately five billion-that's with a B-of the estimated seven to eight billion world population at the time could receive 99% or more of the radiation exposure. Now, let me say that NASA then goes on to say that this is going to mean only 2,300 fatal cancers. I don't know, only, but they say 2,300 fatal cancers. But I've had this NASA data looked over by a variety of independent scientists, and they project fatalities far above 2,000. They go anywhere from Dr. John Gofman, University of California, Professor Emeritus, who was with the Manhattan Project, isolated some of the first usable portions of pieces of plutonium during the war. A giant in the field of MDPHD, he says you're looking more at perhaps 1 million deaths, 900,000 to 1 million. Dr. Ernest Sternglass, Professor Emeritus, Radiological Physics, University of Pittsburgh School of Medicine. He speaks about 10 to 40 million deaths if this plutonium all gets out. And again, that goes back to my concern. You know, is going to Saturn is is wonderful. It would be like the Mars mission. We learn a lot, but do we want this kind of catastrophe to occur, particularly if it's not necessary?
+Approximately five billion-that's with a B-of the estimated seven to eight billion world population at the time could receive 99% or more of the radiation exposure. Now, let me hasten to-
+
+[00:15:28] Art Bell:  
+God.
+
+[00:15:29] Karl Grossman:  
+Say that NASA then goes on to say that this is going to mean only 2,300 fatal cancers. I don't know, only, but they say 2,300 fatal cancers. But I've had this NASA data looked over by a variety of independent scientists, and they project fatalities far above 2,000. They go anywhere from Dr. John Gofman, University of California, Professor Emeritus, who was with the Manhattan Project, isolated some of the first usable portions of pieces of plutonium during the war. A giant in the field, an M.D., Ph.D., he says you're looking more at perhaps 1 million deaths, 900,000 to 1 million. Dr. Ernest Sternglass, Professor Emeritus, Radiological Physics, University of Pittsburgh School of Medicine. He speaks about 10 to 40 million deaths if this plutonium all gets out. And again, that goes back to my concern. You know, is going to Saturn is is wonderful. It would be like the Mars mission. We learn a lot, but do we want this kind of catastrophe to occur, particularly if it's not necessary?
 
 [00:16:42] Art Bell:  
 All right. Well, here's what I've heard, and this is the next point that we should talk about. As you mentioned, they say that they're in bank vault like conditions. Frankly, I live out here in the desert, adjacent to the area where they're going to be putting all this really nasty stuff that's supposed to be taken care of will be custodial appearance for it for tens of thousands of years. So I have a lot of concern about this sort of thing. But you know, they run advertisements here in Nevada, showing these casks that they're going to be keeping this high-level waste in, and they show them dropped from helicopters. They show them dropped out of the back of trucks. They show them in collisions with trucks, and they've done everything but have a woman with high heels kick them, and you know, trying to convince us that these things are safe. Now, I would imagine, with 72.3 pounds of plutonium oxide, which might do what you just described, they would indeed have this in a very, very safe container that would withstand any kind of re-entry. Right?
@@ -2138,7 +2144,13 @@ You know, tabloid journalists and assorted-I can't even put words to them-underg
 Lowlifes.
 
 [02:12:52] Caller 20:  
-Yes, arrived at the plaza, and no one would take it seriously. And it's basically because vampirism is a lot larger than people think.
+Yes, arrived at the plaza, and no one would take it seriously. And it's basically because-
+
+[02:12:59] Art Bell:  
+Well, I'll take it seriously.
+
+[02:13:00] Caller 20:  
+Vampirism is a lot larger than people think.
 
 [02:13:02] Art Bell:  
 Well, okay, I will take it seriously. Let us discuss what vampirism really is and isn't.

@@ -169,7 +169,13 @@ This is very cool. Do they work?
 Yes, they do.
 
 [00:08:50] Art Bell:  
-All right, wait. I guess before we get to that, look, I'm a ham operator, so I'm somewhat, at least, technically competent. I've been a microwave engineer, and I'm sort of curious. What is this? Or as much, let's put it this way: as much as you're willing or can talk about, are there aspects of this that you don't let out? Proprietary, in other words, secret.
+All right, wait. I guess before we get to that, look, I'm a ham operator, so I'm somewhat, at least, technically competent. I've been a microwave engineer, and I'm sort of curious. What is this? Or as much, let's put it this way: as much as you're willing or can talk about, are there aspects of this that you don't let out? Proprietary, in other words.
+
+[00:09:21] Steven Gibbs:  
+What do you call-
+
+[00:09:22] Art Bell:  
+Secret.
 
 [00:09:26] Steven Gibbs:  
 No, I don't. I don't keep any secrets from anybody. I just tell them flat out what it can do and what it can't do.
@@ -1778,7 +1784,13 @@ Good morning, Art and Steve. It's John in Dublin.
 Dublin, where?
 
 [01:24:50] Caller 2 (John):  
-California. All right. Knowing your timeline, Art, that if you've got the old Kingston Trio thing, you should put it on for the next round. Did he ever return? Ha.
+California.
+
+[01:24:51] Art Bell:  
+All right.
+
+[01:24:52] Caller 2 (John):  
+Knowing your timeline, Art, that if you've got the old Kingston Trio thing, you should put it on for the next round. Did he ever return? Ha.
 
 [01:24:59] Art Bell:  
 Ha ha ha. And the guy stuck on the train, right?
@@ -2463,7 +2475,13 @@ I mean, the airwaves are full. You know, people complain. They say, "Why do you 
 Exactly, and I guess that's why we're here because we're tired of the same old same old.
 
 [02:03:09] Art Bell:  
-Yeah. Eventually, the world of radio is going to wake up to that. But if they don't, then tell them.
+Yeah.
+
+[02:03:10] Caller 11 (Mister Wee):  
+A couple of-
+
+[02:03:10] Art Bell:  
+Eventually, the world of radio is going to wake up to that. But if they don't, then to hell with them.
 
 [02:03:15] Caller 11 (Mister Wee):  
 Oh, this is Mister Wee in Seattle.
@@ -3157,7 +3175,13 @@ What kind of airplanes?
 The stealth fighters.
 
 [02:37:51] Art Bell:  
-Stealth fighters. And what exactly did you do for the stealth?
+Stealth fighter?
+
+[02:37:52] Caller 22:  
+Mm-hmm.
+
+[02:37:52] Art Bell:  
+And what exactly did you do for the stealth?
 
 [02:37:54] Caller 22:  
 Well, I can't tell you that.
@@ -3370,7 +3394,13 @@ Sure.
 You betcha. He is a riveting guest as well. 7.8 hertz. By the way, I want to thank all the hams out there. There are a number of shortwave frequencies right now that have signals on them that are completely wrong, and when I say wrong, I mean there are signals at strengths with types of modulation that I've never heard, and that includes a lot of other hams. And I'm going to try to get those frequencies for you. There's some odd things going on out there right now, and I'm not necessarily saying- I want to be very careful what I'm saying here. I'm not saying that these are ET signals or anything. I'm just saying there are a lot of medium wave 5 to 9 megahertz signals that are not easily explained. Okay, east of the Rockies. You're on the air. Hi.
 
 [02:43:37] Caller 25 (Michael):  
-Morning, Art. This is Michael from Kansas City.
+Morning, Art.
+
+[02:43:38] Art Bell:  
+Hello.
+
+[02:43:38] Caller 25 (Michael):  
+This is Michael from Kansas City.
 
 [02:43:40] Art Bell:  
 Yes.
@@ -4117,10 +4147,10 @@ All right, my friend.
 Take care.
 
 [03:03:25] Art Bell:  
-Thank you. Thank you very much. KXNT, Las Vegas, used to be KVEG. New radio station, new call letters, new owners. They acquired Rush Limbaugh. That tells you where they're going. A lot of changes going on. KXNT. Well, I guess I don't need to tell you. In this timeslot, of course, we're number one in Las Vegas, way out number one. But in the rest of the timeslots, they're beginning to make changes now. KXNT, and they are going to eat Las Vegas alive. Absolutely going to eat Las Vegas alive. There are people there who understand talk radio at KXNT. East of the Rockies, you're on the air.
+Thank you. Thank you very much. KXNT, Las Vegas, used to be KVEG. New radio station, new call letters, new owners. They acquired Rush Limbaugh. That tells you where they're going. A lot of changes going on. KXNT. Well, I guess I don't need to tell you. In this timeslot, of course, we're number one in Las Vegas, way out number one. But in the rest of the timeslots, they're beginning to make changes now. KXNT, and they are going to eat Las Vegas alive. Absolutely going to eat Las Vegas alive. There are people there who understand talk radio at KXNT. East of the Rockies, you're on the air. Hi.
 
 [03:04:13] Caller 36 (Mark):  
-Hi, Art, Mark in Metairie, how you doing?
+Art, Mark in Metairie, how you doing?
 
 [03:04:15] Art Bell:  
 Metairie, Louisiana.
@@ -4174,7 +4204,13 @@ Because if that was so, then the present would- I mean, the future would have to
 That's true.
 
 [03:05:38] Caller 36 (Mark):  
-And since it's not, then what would be the difference if a life is shortened by somebody in the timeline that they're in, well, because any other timeline.
+And since it's not, then what would be the difference if a life is shortened by somebody in the timeline that they're in,
+
+[03:05:46] Art Bell:  
+Well, because-
+
+[03:05:46] Caller 36 (Mark):  
+Or from any other timeline?
 
 [03:05:47] Art Bell:  
 All right, I think it's because it's just random chance. If it's in the current timeline, the only paradox problem occurs when you would be- when you change something from the future, and I've never had a good answer to that until Mr. Gibbs came along. Accept it or not, it was an answer to the paradox. East of the Rockies, you're on the air.

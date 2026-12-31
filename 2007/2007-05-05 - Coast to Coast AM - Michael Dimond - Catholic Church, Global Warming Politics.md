@@ -1246,7 +1246,13 @@ In heaven. Yes.
 So, and the early church fathers point out what teachings you have to hold to be a Christian, namely the dogma of the papacy, the Eucharist, the Mass, the necessity of baptism, and these things are rejected, unfortunately, by all non-Catholic churches.
 
 [02:11:28] Caller 19 (Warren):  
-Well, don't tell me why do you think that they're rejecting these doctrines of the Catholic Church? I mean, you know, you look around what's going on today. You're having a mass exodus of followers who are leaving the Catholic faith because they have finally picked up their Bibles and read them on their own. They did not sit back and let a man lead them and mislead them. They stepped back now and they're reading their Bibles now. In the same nail, all the doctrines of Catholic Church.
+Well, don't tell me why do you think that they're rejecting these doctrines of the Catholic Church? I mean, you know, you look around what's going on today. You're having a mass exodus of followers who are leaving the Catholic faith because they have finally picked up their Bibles and read them on their own.
+
+[02:11:47] Michael Dimond:  
+But-
+
+[02:11:47] Caller 19 (Warren):  
+They did not sit back and let a man lead them and mislead them. They stepped back now and they're reading their Bibles now. And they're seeing that a lot of the doctrine of the Catholic Church-
 
 [02:11:55] Michael Dimond:  
 What did they believe when they didn't have the Bible?
@@ -1264,10 +1270,16 @@ What did they follow?
 Yeah,
 
 [02:12:03] Caller 19 (Warren):  
-They followed the disciples. The disciples when Jesus Christ
+They followed the disciples. The disciples when Jesus Christ preached the doctrine-
 
 [02:12:07] Michael Dimond:  
-They followed the church. They followed the teachings of the Catholic Church.
+They followed the church.
+
+[02:12:09] Caller 19 (Warren):  
+Excuse me?
+
+[02:12:09] Michael Dimond:  
+They followed the teachings of the Catholic Church.
 
 [02:12:12] Caller 19 (Warren):  
 Okay, before the Catholic Church came about,

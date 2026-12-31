@@ -655,7 +655,7 @@ Hello there. Ah, this is Fritz calling.
 Ah, Fritz, the unmistakable voice of Fritz. How are you doing?
 
 [00:36:33] Caller 9 (Fritz):  
-Fine. First of all, I must make a correction. Last week, when I said we had 2,066 nuclear explosion, that was 2,056. That's the exact count. Last one Saturday, so that stands 2,057.
+Fine. First of all, I must make a correction. Last week, when I said we had 2,066 nuclear explosion, that was 2,056. That's the exact count. Plus one Saturday, so that stands 2,057.
 
 [00:36:50] Art Bell:  
 That's a bunch.
@@ -2149,7 +2149,19 @@ In other words, under no conditions will you accept that job.
 Yes.
 
 [01:37:02] Art Bell:  
-Well, all right then. Then you cannot. Then if asked, you would refuse.
+Well, all right then.
+
+[01:37:03] Caller 25:  
+If I were- if they would ask.
+
+[01:37:03] Art Bell:  
+Then you cannot. Then-
+
+[01:37:06] Caller 25:  
+If they would say-
+
+[01:37:06] Art Bell:  
+If asked, you would refuse.
 
 [01:37:10] Caller 25:  
 I apologize. I did not hear your last thing.
@@ -2164,13 +2176,37 @@ No, I would run.
 You would run?
 
 [01:37:17] Caller 25:  
-If asked, but they will not ask. If Jesus came back, they would not believe him today. People today are so skeptical. They're so self. Of course they are. I mean, but say something to people. Think Bill Gates and Bill Clinton are the Antichrist right now. That's how silly they are. Bill and Bill. The first man who had a wreck of his car with a six six six on his forehead thinks he's the Antichrist.
+If asked, but they will not ask. If Jesus came back, they would not believe him today. People today are so skeptical. They're so self-centered.
+
+[01:37:25] Art Bell:  
+Of course they are. I mean, but say something to-
+
+[01:37:29] Caller 25:  
+People think Bill Gates and Bill Clinton are the Antichrist right now. That's how silly they are.
+
+[01:37:33] Art Bell:  
+Bill and Bill?
+
+[01:37:34] Caller 25:  
+The first man who had a wreck of his car with a six six six on his forehead thinks he's the Antichrist.
 
 [01:37:39] Art Bell:  
-Well, what about the guy last hour who had the six six six on his bone?
+Well, what about the-
+
+[01:37:40] Caller 25:  
+Real Antichrist, which is me-
+
+[01:37:40] Art Bell:  
+What about the guy last hour who had the six six six on his bone?
 
 [01:37:44] Caller 25:  
-If he was a real antichrist, he would have had it. He would have been born with it.
+If he was a real antichrist,
+
+[01:37:44] Art Bell:  
+How about-
+
+[01:37:46] Caller 25:  
+He would have had it. He would have been born with it.
 
 [01:37:48] Art Bell:  
 And were you?

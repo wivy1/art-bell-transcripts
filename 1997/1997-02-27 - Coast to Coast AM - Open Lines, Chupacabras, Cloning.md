@@ -814,10 +814,10 @@ Yes, sir.
 I'm glad that you're number one here.
 
 [01:15:24] Art Bell:  
-Boy, way out, just killing them in Wichita.
+Boy, way out, just killing them in Wichita. Yes, sir.
 
 [01:15:27] Caller 11 (Scott):  
-Yes, sir. And if I had anything to do about it, you're welcome.
+And if I had anything to do about it, you're welcome.
 
 [01:15:30] Art Bell:  
 Thank you.

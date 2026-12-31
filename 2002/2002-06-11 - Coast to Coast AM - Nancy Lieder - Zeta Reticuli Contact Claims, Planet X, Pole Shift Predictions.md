@@ -1700,7 +1700,19 @@ Of course.
 I got a friend up in Montana who is an just one of those amateur astronomers who believes he claims he has found Planet X. But some people are also claiming that it could be a black comet. One of those kind of comets that doesn't even that you can't see the trail or anything like that. But is it possible that this Planet X might be actually heading our way, since it is getting bigger?
 
 [02:08:26] Nancy Lieder:  
-Yes, it definitely is. And in early 2001, it was visible at an observatory. They have they magnify what you're looking at, and they also are usually located and have scopes that try to avoid light pollution and the like. And so, therefore, before that, if you went to an observatory, you couldn't see it, which is why in 1983 they had to loft an infrared balloon above the atmosphere. And this year, we're able to image it in infrared, and you can also go and look at it. But you still needed an observatory in January. By August, September, etc., you should be able to see it in an amateur scope. If he's looking at it now, whatever he's looking at, he's not seeing what the Zetas are pointing to as Planet X because it's in the sun. Meaning, you have to look at it during the day, past the sun, not in the night sky. So that's a clue. I always say to people, "What is the RA/Dec? I mean, where are you looking?" And if it doesn't compare to the X and Y in the sky that the Zetas are pointing to, then that's not what they're building an episode.
+Yes, it definitely is. And in early 2001, it was visible at an observatory. They have they magnify what you're looking at, and they also are usually located and have scopes that try to avoid light pollution and the like. And so, therefore, before that, if you went to an observatory, you couldn't see it, which is why in 1983 they had to loft an infrared balloon above the atmosphere. And this year, we're able to image it in infrared, and you can also go and look at it. But you still needed an observatory in January. By August, September, etc., you should be able to see it in an amateur scope. If he's looking at it now, whatever he's looking at, he's not seeing what the Zetas are pointing to as Planet X because it's in the sun. Meaning, you have to look at it during the day, past the sun-
+
+[02:09:21] Art Bell:  
+Mm-hmm.
+
+[02:09:22] Nancy Lieder:  
+Not in the night sky.
+
+[02:09:24] Art Bell:  
+Mm.
+
+[02:09:24] Nancy Lieder:  
+So that's a clue. I always say to people, "What is the RA/Dec? I mean, where are you looking?" And if it doesn't compare to the X and Y in the sky that the Zetas are pointing to, then that's not what they're- they're looking at something else.
 
 [02:09:36] Art Bell:  
 Which is on your website, right?

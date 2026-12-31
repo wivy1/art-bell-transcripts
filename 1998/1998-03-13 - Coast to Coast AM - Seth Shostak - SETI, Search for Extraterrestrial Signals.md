@@ -1043,7 +1043,7 @@ He paints this picture. Look, we're going to do this. We can't do it next year b
 All right, you're an astronomer, much like Jodie was depicted of being, and the other astronomers, even at Arecibo and elsewhere, had a rather low view of Jodie. Oh, she's the one looking for the little green guys. Do you, Doctor, suffer the same sort of? I suppose it's polite ridicule from your colleagues.
 
 [01:10:19] Seth Shostak:  
-No, actually not. You know, SETI in the past, particularly when it was a NASA program, was kind of reviewed by these panels of professional astronomers that decide, you know, what should the government be sponsoring in terms of astronomical research? Because the government does sponsor a certain amount of research, and it's always scored well. If we talk about scores, you know, a lot of them say, "Well, I don't know if they'll succeed or not." I mean, but it's well grounded. I mean, the basic ideas are good.
+No, actually not. You know, SETI in the past, particularly when it was a NASA program, was kind of reviewed by these panels of professional astronomers that decide, you know, what should the government be sponsoring in terms of astronomical research? Because the government does sponsor a certain amount of research, and it's always scored well. If you talk about scores, you know, a lot of them say, "Well, I don't know if they'll succeed or not." I mean, but it's well grounded. I mean, the basic ideas are good, and-
 
 [01:10:51] Art Bell:  
 So then there is peer support, and the real problem then is political, not scientific.

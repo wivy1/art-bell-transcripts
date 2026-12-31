@@ -83,7 +83,7 @@ Thank you.
 I wanted to ask you a question. Have you watched a program on A&E? You've got a guy, Criss Angel, Mindfreak. He's a magician down in Vegas. This guy's very compelling. I'm very skeptical usually about stuff like that, but he is so compelling. I mean, I have, I don't know what to make of it. Are you familiar with him?
 
 [00:25:12] Art Bell:  
-No, I'm not. But you just said it. I mean, you said he is a magician. Now,
+No, I'm not. But you just said it. I mean, you said he is a magician. Now, does-
 
 [00:25:17] Caller 2:  
 Well, well,
@@ -734,13 +734,25 @@ Yes, it's even if Iran doesn't counterattack in our attack by Israel or if or by
 For what you say, excuse me, John. For what you say to be true, a very great deal more of Islam has got to be radicalized than the Western world and the Western press has reported. Is that true?
 
 [01:38:41] John Hogue:  
-In the poor streets of Islam, yes, it is. It is a powder keg. It is a powder keg that's much bigger than that has been. Especially if the perception is that we are going after Islamic nations. If Israel attacks
+In the poor streets of Islam, yes, it is. It is a powder keg. It is a powder keg that's much bigger than that has been. Especially if the perception is that we are going after Islamic nations.
+
+[01:38:58] Art Bell:  
+All right.
+
+[01:38:59] John Hogue:  
+If Israel attacks Iran-
 
 [01:39:00] Art Bell:  
-Iran, you got to hold it right there. What a break point! John Hogue is my guest. I'm Art Bell. We'll be right back. Certainly is true that time after time, history really does have a way of repeating itself, doesn't it? Timothy in Las Vegas, Nevada, says he just heard on a news break that the U.S. has authorized military force against Iran along the border of Iraq. Now, I'm not privy to the news breaks on this side of the mic, but he finishes off by saying the prophecy, starting perhaps, I don't know. John Hogue will be right back. In a way, Iraq martyred itself. I mean, if you think about the run up to the war, the bluster, the things that were said, our defective intelligence aside for a moment, the bluster that they did-they virtually martyred themselves. I mean, when it really came right down to it, when we decided to attack, we rolled over them, like there was no tomorrow. There was no, there was no chemical retaliation. There was no nuclear retaliation. There was no biological attack to speak of. There was really nothing. I mean, we rolled in, and that was that. Of course, it's not like that. We're now facing daily martyrdom and suicide attacks, and all the rest of that sort of thing. So it's turned into a quagmire. There's no question about that. But in a sense, if you think about it, Iraq did martyr itself, and you think that Iran is about to do same thing, John.
+All right. You got to hold it right there. What a break point! John Hogue is my guest. I'm Art Bell. We'll be right back. Certainly is true that time after time, history really does have a way of repeating itself, doesn't it? Timothy in Las Vegas, Nevada, says he just heard on a news break that the U.S. has authorized military force against Iran along the border of Iraq. Now, I'm not privy to the news breaks on this side of the mic, but he finishes off by saying the prophecy, starting perhaps, I don't know. John Hogue will be right back. In a way, Iraq martyred itself. I mean, if you think about the run up to the war, the bluster, the things that were said, our defective intelligence aside for a moment, the bluster that they did-they virtually martyred themselves. I mean, when it really came right down to it, when we decided to attack, we rolled over them, like there was no tomorrow. There was no, there was no chemical retaliation. There was no nuclear retaliation. There was no biological attack to speak of. There was really nothing. I mean, we rolled in, and that was that. Of course, it's not like that. We're now facing daily martyrdom and suicide attacks, and all the rest of that sort of thing. So it's turned into a quagmire. There's no question about that. But in a sense, if you think about it, Iraq did martyr itself, and you think that Iran is about to do same thing, John.
 
 [01:40:37] John Hogue:  
-It comes from an issue of which I, in the book, go back into the whole history of the great schism that took place in Islam in its early stages, when the majority followed what is called the Sunnah, the way, and became the Sunnis, and another minority group followed the fourth Caliph. It's kind of the Pope of Islam. It's the closest comparison to a Christian metaphor. Who was named Ali? Who was the grandson of Muhammad? He was a blood relative of Muhammad, and one of the key differences between the Shia and the Sunni. And the Shia is kind of an Arabic abbreviation for those who are with Ali, and they believe that the direct bloodline, almost like the holy blood of the Grail in an Islamic context, that the direct bloodline of the Caliph who was Imam Ali is more important, more true to the religion. Whereas there's a little more liberal look at who can be the Caliph or the clerics who are advisory in the Sunni religion sect of Islam. More than it's more theocratic in the Shia. Now, the Shia sect was born out of the martyrdom of its founding leaders Ali, when he had to move the caliphate from Arabia, put it in Iraq, and at prayers during Ramadan he was hit with a blow of a poisoned sword, and became a martyr. His son, both his sons, were also martyred, Hassan, and Hassan, and they are worshipped and venerated in Iraq and Iran, where the majority of Shias live. I'm having to make quick assessments on radio, where I take thousands of words to express this in history, but a view that is out there, one could say that Shia are viewed by the majority like untouchables are viewed in Hindu religion as a second-class people. So you have a culture within the larger culture of Islam that sees itself as downtrodden, viewed and persecuted as second-class and martyred. So you're dealing with a culture that is wrestling with its martyr complex. Conversely, you are also dealing in Israel with a people who have also been martyred in the Holocaust and traumatized as a culture, as a race, as a nation, into a feeling of trying to anticipate through that repetition of trauma. And it's very possible that they are anticipating a threat that's really not there yet. It could be there in a few years, but it's not now. And so, what often happens is that a person who has been abused can, in fear of a post traumatic incident, as a that's right, be an abuser.
+It comes from an issue of which I, in the book, go back into the whole history of the great schism that took place in Islam in its early stages, when the majority followed what is called the Sunnah, the way, and became the Sunnis, and another minority group followed the fourth Caliph. It's kind of the Pope of Islam. It's the closest comparison to a Christian metaphor. Who was named Ali? Who was the grandson of Muhammad? He was a blood relative of Muhammad, and one of the key differences between the Shia and the Sunni. And the Shia is kind of an Arabic abbreviation for those who are with Ali, and they believe that the direct bloodline, almost like the holy blood of the Grail in an Islamic context, that the direct bloodline of the Caliph who was Imam Ali is more important, more true to the religion. Whereas there's a little more liberal look at who can be the Caliph or the clerics who are advisory in the Sunni religion sect of Islam. More than it's more theocratic in the Shia. Now, the Shia sect was born out of the martyrdom of its founding leaders Ali, when he had to move the caliphate from Arabia, put it in Iraq, and at prayers during Ramadan he was hit with a blow of a poisoned sword, and became a martyr. His son, both his sons, were also martyred, Hassan, and Hassan, and they are worshipped and venerated in Iraq and Iran, where the majority of Shias live. I'm having to make quick assessments on radio, where I take thousands of words to express this in history, but a view that is out there, one could say that Shia are viewed by the majority like untouchables are viewed in Hindu religion as a second-class people. So you have a culture within the larger culture of Islam that sees itself as downtrodden, viewed and persecuted as second-class and martyred. So you're dealing with a culture that is wrestling with its martyr complex. Conversely, you are also dealing in Israel with a people who have also been martyred in the Holocaust and traumatized as a culture, as a race, as a nation, into a feeling of trying to anticipate through that repetition of trauma. And it's very possible that they are anticipating a threat that's really not there yet. It could be there in a few years, but it's not now. And so, what often happens is that a person who has been abused can, in fear of a post traumatic incident, as a-
+
+[01:44:02] Art Bell:  
+That's right.
+
+[01:44:03] John Hogue:  
+Be an abuser.
 
 [01:44:05] Art Bell:  
 Well, it could be, it could happen, and they preempted once, and I wouldn't be surprised to see them preempted again. And is that what Iran wants? They want to become a martyr nation. Now think back to the Cold War, John. What, as imbalanced as it was, you describe that. What stopped the world from being destroyed at the end of the Cold War? What stopped it from turning hot? The answer: neither side was suicidal.
@@ -776,7 +788,7 @@ Yeah, and Abbas, taken aback, recovered and said, "But these are our brothers. T
 See that, yeah.
 
 [01:48:09] John Hogue:  
-And basically, after some wrangling back and forth, Bush got Abbas to say, "Well, okay, I'll only talk to them." Is the first step for them disarming, which is understandable. And then he suddenly leaned in at the end of the meeting and started saying, "I can find the exact quote for you."
+And basically, after some wrangling back and forth, Bush got Abbas to say, "Well, okay, I'll only talk to them." Is the first step for them disarming, which is understandable. And then he suddenly leaned in at the end of the meeting and started saying- I can find the exact quote for you.
 
 [01:48:31] Art Bell:  
 Please do.
@@ -1238,16 +1250,22 @@ Yes, John. With respect to your point about President Bush telling Palestinian l
 In a way they would understand.
 
 [02:34:23] Caller 18 (Keith):  
-Well, I don't think that it just seems. I don't think that they're what you're saying about the U.S. going in this religious direction-you know-that our leaders are using religious justifications for war. I don't think that's really happening, and I don't think you could say the same. That's happening in places like Iran, where they do use this religious. Well,
+Well, I don't think that it just seems. I don't think that they're what you're saying about the U.S. going in this religious direction-you know-that our leaders are using religious justifications for war. I don't think that's really happening, and I don't think you could say the same. That's happening in places like Iran, where they do use this religious-
 
 [02:34:40] John Hogue:  
-That's a good point. That's a good challenge. Let me respond to that. Back in my book *Messiahs*, which I published in 1999, which I quoted in this new book, I have the following passage concerning Pat Robertson and his plan, rather the closest thing to a theocratic intention that I've ever seen from an American context. And I said, Robertson urged the American Christians to elect anybody, quote, in office at any level, to fill the school boards, dominate the 50 state legislators, to take control of city councilships, mayoral and state government offices, and pick upstanding and eschat and fundamentalist candidates for right up to the capital, right up to the legislator legislation and the presidency. It is a fact that the Bush administration sought graduates from Regent University, which is Pat Robertson's University, which has said that it wants to create a Christian "quote unquote" leadership to change the world. This is the motto of the Regent University of Pat Robertson. There are 150 graduates from that college that are in the Oval Office serving the Bush administration.
+Well, that's a good point. That's a good challenge. Let me respond to that. Back in my book *Messiahs*, which I published in 1999, which I quoted in this new book, I have the following passage concerning Pat Robertson and his plan, rather the closest thing to a theocratic intention that I've ever seen from an American context. And I said, Robertson urged the American Christians to elect anybody, quote, in office at any level, to fill the school boards, dominate the 50 state legislators, to take control of city councilships, mayoral and state government offices, and pick upstanding and eschat and fundamentalist candidates for right up to the capital, right up to the legislator legislation and the presidency. It is a fact that the Bush administration sought graduates from Regent University, which is Pat Robertson's University, which has said that it wants to create a Christian "quote unquote" leadership to change the world. This is the motto of the Regent University of Pat Robertson. There are 150 graduates from that college that are in the Oval Office serving the Bush administration.
 
 [02:36:02] Art Bell:  
-Yeah, but I don't think George Bush is one of them. And I would tend to agree with the caller that he might say that for that reason. I honestly don't think that President Bush would certainly say that for U.S. consumption. I can imagine he might say that to a Palestinian leader, so that it is better understood.
+Yeah, but I don't think George Bush is one of them. And I would tend to agree with the caller that he might say that for that reason. I honestly don't think that President Bush would certainly say that for U.S. consumption. I can imagine he might say that to a Palestinian leader-
+
+[02:36:20] John Hogue:  
+Well-
+
+[02:36:20] Art Bell:  
+So that it is better understood. But-
 
 [02:36:22] John Hogue:  
-Well, here's another thing. Here's another way you can look at it. He felt more at ease to say his heart to a more to a Palestinian, knowing full well because you know, Mr.
+Well, here's another thing you could- Here's another way you can look at it. He felt more at ease to say his heart to a more to a Palestinian, knowing full well because you know, Mr. Bush has-
 
 [02:36:32] Art Bell:  
 Yeah, you can look at it that way. Listen, we're out of time, John. Your book, which I'm sure many will be interested in, now is an ebook on your website, right?

@@ -252,7 +252,7 @@ Oh, yeah, I can shine a lot of light on that. It's not a tomb, actually. It's a 
 Now our next big move is, I mean, this is part of our video. The whole world wants to know what's in that chamber, including us. But so far we haven't been able to get permission to go look into it. And I mean, really, we wouldn't do that. I mean, we're not archaeologists; we're geologists, renegades basically. But you know, we a team of archaeologists, either theirs or ours, could look into that. And prior to looking, all you have to do is drill a hole through the bedrock and stick in a fiber optic camera and see if there's something there.
 
 [00:33:39] Art Bell:  
-Is somebody going to get an opportunity? Do you think?
+Is somebody going to get an opportunity, do you think, to do that?
 
 [00:33:43] John Anthony West:  
 Well, we hope so. You can imagine that, I mean, we're basically we're upsetting the whole apple cart of ancient history, and so the people who make a living selling apples aren't too happy to have us around.
@@ -675,10 +675,22 @@ Good question. Actually, yes and no. I would say the technology in and of itself
 So, in other words, if technology is understood as not a means, an end in itself, but a means toward an end, I mean, I'm from being sort of a really a neo-Luddite myself 30 years ago, I've now become pretty technophiliac in the sense that, I mean, I really think that the stuff is there to be used, and if it's used intelligently, it does open means of doing things. It doesn't. Still, anything that's of any value is something that you have to do yourself. No, no machine will teach you to play the violin or do a martial art.
 
 [01:11:38] Art Bell:  
-So you're not saying here. You're not saying good or evil. You're saying both.
+So you're not saying here.
+
+[01:11:39] John Anthony West:  
+Anything that's of value.
+
+[01:11:40] Art Bell:  
+You're not saying good or evil. You're saying both.
 
 [01:11:43] John Anthony West:  
-I'm not. I'm saying actually neither. In other words, if it's a means toward an end. If it's used intelligently, it facilitates things. But if it simply something if it if it I mean obviously what's communicated is what counts. If it's rubbish is communicated, well, then that's what you're going to get. I mean, what does it say? What is it? Garbage in, garbage out.
+I'm not. I'm saying actually neither. In other words,
+
+[01:11:46] Art Bell:  
+Yeah.
+
+[01:11:46] John Anthony West:  
+If it's a means toward an end. If it's used intelligently, it facilitates things. But if it simply something if it if it I mean obviously what's communicated is what counts. If it's rubbish is communicated, well, then that's what you're going to get. I mean, what does it say? What is it? Garbage in, garbage out.
 
 [01:12:06] Art Bell:  
 That's what they say.

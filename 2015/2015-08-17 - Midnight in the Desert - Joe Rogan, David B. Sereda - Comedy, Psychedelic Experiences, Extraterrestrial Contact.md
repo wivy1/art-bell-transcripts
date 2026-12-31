@@ -1168,7 +1168,13 @@ This is an experiment I just did recently. I take the wavelength of Pluto becaus
 Okay, so you remote viewed it. You weren't actually at Pluto.
 
 [01:24:26] David B. Sereda:  
-Well, no, it looked like I was there. Like I didn't see it in my mind. It's like suddenly I was jolted out of my body. There was this jolt, and I couldn't see my body. There was no astral body. Okay, I was looking at Pluto in all perfect clarity, like a perfect movie.
+Well, no.
+
+[01:24:26] Art Bell:  
+You were remote viewing Pluto.
+
+[01:24:27] David B. Sereda:  
+It looked like I was there. Like I didn't see it in my mind. It's like suddenly I was jolted out of my body. There was this jolt, and I couldn't see my body. There was no astral body. Okay, I was looking at Pluto in all perfect clarity, like a perfect movie.
 
 [01:24:41] Art Bell:  
 All right, now tell me about these frequencies that I'm staring at in front of me?
@@ -1352,7 +1358,7 @@ All right, I'm going to do Vega again. I liked it. I kind of liked it. Vega one 
 Yeah, that's probably just a little bit of. I don't hear that when I'm playing it here, but it's going through a huge network. What's amazing is you're sending out the frequency of Vega through a huge network, and that frequency is hitting our whole planet right now, which is pretty amazing.
 
 [01:37:57] Art Bell:  
-I'm not sure.
+And that's fine. All right.
 
 [01:37:57] David B. Sereda:  
 And does that open a line of communication between us and Vega? And that's what I found.
@@ -1459,7 +1465,13 @@ A transistor that's connected to DNA, which is then connected to. See, you can c
 Yes.
 
 [01:46:50] David B. Sereda:  
-and do an EEG, but that's just going to measure the frequency of the brain. Remember, like radio works at different frequencies, right? You have
+and do an EEG, but that's just
+
+[01:46:52] Art Bell:  
+Yes.
+
+[01:46:52] David B. Sereda:  
+Going to measure the frequency of the brain. Remember, like radio works at different frequencies, right? You have different fre-
 
 [01:46:57] Art Bell:  
 Okay, you've got me there, and you're about to lose me, because what do you mean by a DNA transistor?
@@ -1491,7 +1503,7 @@ Exactly. Yeah.
 Okay. How do these two communicate with each other? How at the, you know, greatly exceeding the speed of light? How does that happen?
 
 [01:49:37] David B. Sereda:  
-See the speed of light, the electromagnetic part of it is not what's doing it. What is actually the DNA? In fact, I just found this article: DNA transistors. New Scientist, April 2, 2013. I just
+See the speed of light, the electromagnetic part of it is not what's doing it. What is actually the DNA? In fact, I just found this article: DNA transistors. New Scientist, April 2, 2013. I just linked it to you.
 
 [01:49:51] Art Bell:  
 I know they're talking about it. I am aware of that.

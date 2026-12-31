@@ -1858,7 +1858,7 @@ You know, sir, it's very interesting because a lot of people, from time to time,
 Thank you.
 
 [02:13:29] Richard C. Hoagland:  
-Tend you know stick it to me every once in a while about how much time I take to get to the point. I do that for a very specific reason. I do not believe the truth is handed to any of us on a silver platter. If you want the soundbite, this is not the place to hang around for five hours when I'm up all night trying to lay out how we arrive at our conclusions. Because I don't want you to take my bottom line. I want you to see how I got to where I have arrived. And if you agree with the process, if you agree with the journey, then you'll go the next step. Hopefully,
+Tend to kind of, you know, stick it to me every once in a while about how much time I take to get to the point. I do that for a very specific reason. I do not believe the truth is handed to any of us on a silver platter. If you want the soundbite, this is not the place to hang around for five hours when I'm up all night trying to lay out how we arrive at our conclusions. Because I don't want you to take my bottom line. I want you to see how I got to where I have arrived. And if you agree with the process, if you agree with the journey, then you'll go the next step. Hopefully,
 
 [02:14:06] Caller 7 (Dan):  
 Exactly.
@@ -2170,10 +2170,10 @@ By somebody.
 Took place in a totally different era, when when authority said, when the FBI said, when the Warren Commission said, this is the way it is. Most Americans simply accepted it. There were a few, you know, the guys who wrote the books and the and the I I know a couple of the researchers and have had long discussions. I remember because he's dead now. I can tell the story. I stayed one weekend with Carl Sagan when he and Linda were together. I was it was an extraordinarily interesting weekend. I remember that our weekend parted on a severe note of dissension. This is back in the early '70s because I believe the Warren Commission. Look how far we've come.
 
 [02:31:32] Art Bell:  
-And
+Hmm.
 
 [02:31:33] Richard C. Hoagland:  
-Carl Sagan did not. Carl Sagan believed that Kennedy was assassinated as part of a conspiracy in the early '70s. And I've never told the story to anybody. Tonight I'm telling America.
+And Carl Sagan did not. Carl Sagan believed that Kennedy was assassinated as part of a conspiracy in the early '70s. And I've never told the story to anybody. Tonight I'm telling America.
 
 [02:31:46] Art Bell:  
 What happened to the extraordinary evidence thing? I mean, why would he leap to that conclusion?
@@ -2215,10 +2215,16 @@ Well, because at the moment the evidence has not been forthcoming.
 Well, there's been an awful lot of time that's gone.
 
 [02:33:46] Richard C. Hoagland:  
-No, there hasn't.
+No, there hasn't. It's been a few months.
 
 [02:33:46] Art Bell:  
-Well, a few months. A few months. If Pierre had the goods, they should have been all over the mainstream press. Pierre-
+Well, a few months.
+
+[02:33:48] Richard C. Hoagland:  
+Come on.
+
+[02:33:49] Art Bell:  
+If Pierre had the goods, they should have been all over the mainstream press. Pierre-
 
 [02:33:53] Richard C. Hoagland:  
 As a matter of fact, yesterday he and the journalist who wrote this book that that was on Tom Snyder the other night,

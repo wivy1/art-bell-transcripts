@@ -728,7 +728,19 @@ And it's over. That's right.
 So that's the difference. Remember, a computer is a Turing machine based on zeros and ones, transistors. One component missing, and the whole thing crashes, as we all know. A brain can exist with half a brain. You lop off half a brain, it still functions. That's a neural network. It's a learning machine, and it means that large portions of our brains are pretty much randomly put together. Okay, which means that the internet is also randomly put together, and just like a cloud condensing out of chaos, right, emergent phenomenon. Some people have projected that far in the future. You know, we're talking decades and decades in the future when the internet is many times bigger than it is now, that some kind of collective phenomenon may occur. I mean, consciousness, who knows? But some kind of emergent phenomenon may happen in the same way that our brain is constructed, more or less randomly.
 
 [00:43:39] Art Bell:  
-Okay, but here's the problem that I see. If the internet is to one day attain some sort of consciousness, if that might be possible, because it becomes essentially a gigantic neural network. Neural network. Okay, fine. Learning. Okay, fine. The whole concept, as I understood it, of the creation of the internet, which was originally done by scientists like yourself and the government for passing information back and forth, is that you could knock out this part of it, or you could knock out that part of it, like slicing a brain in half, and it would keep on going. You know, it would just, it would be the Energizer Bunny of the world. It would keep on. You couldn't kill it. And so, when you're talking about introducing this Asimov chip or whatever it is, that there would never be harm to humans, how could you turn off something that cannot be turned off?
+Okay, but here's the problem that I see. If the internet is to one day attain some sort of consciousness, if that might be possible, because it becomes essentially a gigantic neural network.
+
+[00:43:51] Michio Kaku:  
+Neural network, right.
+
+[00:43:52] Art Bell:  
+Okay, fine.
+
+[00:43:52] Michio Kaku:  
+Learning machine.
+
+[00:43:53] Art Bell:  
+Okay, fine. The whole concept, as I understood it, of the creation of the internet, which was originally done by scientists like yourself and the government for passing information back and forth, is that you could knock out this part of it, or you could knock out that part of it, like slicing a brain in half, and it would keep on going. You know, it would just, it would be the Energizer Bunny of the world. It would keep on. You couldn't kill it. And so, when you're talking about introducing this Asimov chip or whatever it is, that there would never be harm to humans, how could you turn off something that cannot be turned off?
 
 [00:44:33] Michio Kaku:  
 Well, that's a very good question. First of all, the internet was created to fight a nuclear war. Okay. Right. Many of my friends helped to build the internet. I've been on the internet ever since it was first started. And the reason why your email is divided up into so many pieces and then reassembled at the other end, in part, is because if Los Angeles or New York are atomized by the Russians in a nuclear war, your email would still go through.
@@ -1297,10 +1309,25 @@ And I actually have two questions. Is that all right?
 Sure.
 
 [01:18:33] Caller 1:  
-Yeah, my first question was about quantum computers. Would there possibly be, say, you know, quantum computer that could use millions or billions of atoms that could actually use extreme abstract calculations, something normal computers can't do. Solve, say, like the unified field theory or something in a couple of microseconds.
+Yeah, my first question was about quantum computers. Would there possibly be, say, you know, quantum computer that could use millions or billions of atoms that could actually use extreme abstract calculations, something normal computers can't do.
+
+[01:18:49] Michio Kaku:  
+Mm-hmm. Right.
+
+[01:18:50] Caller 1:  
+Solve, say, like the unified field theory or something in
+
+[01:18:52] Art Bell:  
+There you are.
+
+[01:18:52] Caller 1:  
+A couple of microseconds.
 
 [01:18:53] Art Bell:  
-Right.
+Uh-huh.
+
+[01:18:53] Michio Kaku:  
+Right. Uh-huh.
 
 [01:18:55] Caller 1:  
 Now, is that is abstract calculation possible with that?

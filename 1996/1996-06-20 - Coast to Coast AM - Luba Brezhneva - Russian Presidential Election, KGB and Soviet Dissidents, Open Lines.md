@@ -705,7 +705,7 @@ It appears that under Yeltsin there has been considerable religious freedom. Do 
 Yes. If Zyuganov is elected, what would you think would happen to religious freedom?
 
 [01:03:15] Luba Brezhneva:  
-Nothing special, because it seems to me that Zyuganov doesn't care, especially about religious. This terrible time, time has gone; it's never be back. I'm sure that the this this so-called communist, I don't know, like Zyuganov, they, you know, they are different. It's I'm sure that the religion, the churches, won't have any problems. Not because I'm trying to defend them. It's all at all, but it seems to me that they will be more concerned about economic situation and how to make in order all this mess.
+Nothing special, because it seems to me that Zyuganov doesn't care, especially about religious. This terrible time, time has gone; it's never be back. I'm sure that the this this so-called communist, I don't know, like Zyuganov, they, you know, they are different. It's I'm sure that the religion, the churches, won't have any problems. Not because I'm trying to defend them. It's all at all, but it seems to me that they will be more concerned about economic situation and how to make in order all this mess. That's all.
 
 [01:03:53] Art Bell:  
 Luba, Americans tend to look at what used to be the Soviet Union or Russia in a black or white way. There is no middle area, and what you're saying is there is a middle area. And even if the communists came back, they would not be the same communists that were there before.

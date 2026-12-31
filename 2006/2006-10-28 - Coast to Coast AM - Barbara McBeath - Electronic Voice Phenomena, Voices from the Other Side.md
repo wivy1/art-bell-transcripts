@@ -1817,6 +1817,9 @@ Oh, there you go. You just got a spontaneous EVP in a way that you could hear it
 [02:20:47] Caller 12 (Valerie):  
 Yes, Art. I've had a question I wanted to ask Barbara for a long time. I think that if I were going to go and record EVPs, I would go to local cemetery and probably end up with you know my relatives' graves. Have they ever recorded an EVP that they recognized the voice on?
 
+[02:21:09] Art Bell:  
+Hmm. Barbara?
+
 [02:21:10] Barbara McBeath:  
 We did on one occasion. The voice really wasn't the sound of our friend. He had committed suicide in his family's garage. But we did record a voice in the house. The family had called us to come and investigate because there was ghost activity taking place, and they thought it might have been our friend.
 
@@ -1950,16 +1953,22 @@ Okay, well, listen. Good luck, and please let us know.
 Thank you so much.
 
 [02:27:26] Art Bell:  
-Right, right. Please let us know how you do. Wildcard line, you're on the air with Barbara. Charlie in Crystal River, Florida, or California.
+Right, right. Please let us know how you do. Wildcard line, you're on the air with Barbara. Charlie in Crystal River, Florida, or California. Florida!
 
-[02:27:35] Caller 17 (Charlie):  
-Florida. Hello, Art. Hello, Barbara.
+[02:27:37] Caller 17 (Charlie):  
+Hello, Art. Hello, Barbara.
 
 [02:27:38] Barbara McBeath:  
 Hello.
 
 [02:27:40] Caller 17 (Charlie):  
-Congratulations, Art, on your new one on the way.
+Congratulations, Art, on your new one on-
+
+[02:27:44] Art Bell:  
+Thank you.
+
+[02:27:45] Caller 17 (Charlie):  
+Your new one on the way.
 
 [02:27:46] Art Bell:  
 Thank you.

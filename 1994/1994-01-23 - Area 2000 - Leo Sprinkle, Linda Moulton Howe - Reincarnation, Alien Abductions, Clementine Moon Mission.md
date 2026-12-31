@@ -185,7 +185,13 @@ Well, for example, a young man asked me if I could help him figure out why he wa
 Sure.
 
 [00:18:21] Leo Sprinkle:  
-And when I gave a suggestion to go back to various events earlier, and nothing was found, and so I became somewhat impatient, and I gave him the suggestion go back to the earliest time having to do with your fear of dogs, and he went back to what seemed to be a experience as a medieval woodman in Europe who was being chased by wolves, pulled down and eaten alive, and he was groaning and moaning. He was obviously in great discomfort, and I suggested he come back to the normal state. He said, "No, no, leave me alone."
+And when I gave a suggestion to go back to various events earlier, and nothing was found, and so I became somewhat impatient, and I gave him the suggestion go back to the earliest time having to do with your fear of dogs, and he went back to what seemed to be a experience as a medieval woodsman in Europe who was being chased by wolves, pulled down and eaten alive, and he was-
+
+[00:18:45] Art Bell:  
+Mm-hmm.
+
+[00:18:46] Leo Sprinkle:  
+Groaning and moaning. He was obviously in great discomfort, and I suggested he come back to the normal state. He said, "No, no, leave me alone."
 
 And he worked it through, and afterwards said, "Thank you very much." Shook my hands, walked out of the office, saying he now understood why he was afraid of dogs.
 
@@ -232,7 +238,13 @@ It would be, especially between two and five, six, those years where children ar
 A nice little book by Peterson called "The Secret Life of Kids" describes the paranormal psychic experiences of youngsters and how parents and teachers can help them deal with these experiences.
 
 [00:24:13] Art Bell:  
-All right, Doctor, hold for just one second while we ID the station here. You're listening to Doctor Leo Sprinkle. This, of course, is Area 2000, 8:30 Pacific Time.
+All right, Doctor, hold for just one second.
+
+[00:24:15] Leo Sprinkle:  
+All right.
+
+[00:24:15] Art Bell:  
+While we ID the station here. You're listening to Doctor Leo Sprinkle. This, of course, is Area 2000, 8:30 Pacific Time.
 
 [00:24:29] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
