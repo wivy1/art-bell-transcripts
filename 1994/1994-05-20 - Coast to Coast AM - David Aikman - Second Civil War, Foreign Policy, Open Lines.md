@@ -1061,7 +1061,13 @@ I don't think there's any sort of line in the sand beyond which gun control advo
 Well, there is going to be a line in the sand somewhere around Missouri, I suspect.
 
 [01:14:27] David Aikman:  
-No, I didn't mean it from the point of view of.
+No, I didn't mean it from-
+
+[01:14:29] Art Bell:  
+I understand.
+
+[01:14:29] David Aikman:  
+From the point of view of-
 
 [01:14:31] Art Bell:  
 I understand.
@@ -1678,7 +1684,7 @@ As you know, there's a column called "Eye on the Media," which frequently reflec
 All right.
 
 [01:45:51] David Aikman:  
-As I said earlier in the program, call it is definitely a strong liberal tendency in most mainstream American news organizations. This is hardly a secret, and it's been carefully documented by independent sociology organizations. As far as the coverage of the Middle East, I don't think there's quite such a pronounced slant for one very important reason. There is a very strong pro-Israeli sentiment in much of the media, particularly on the east coast, and so there is a limit to which the sort of standard liberal interpretation of global issues, which is, you know, the UN should take control and people who spout the right kind of slogans.
+Well, as I said earlier in the program, caller, there's definitely a strong liberal tendency in most mainstream American news organizations. This is hardly a secret, and it's been carefully documented by independent sociology organizations. As far as the coverage of the Middle East, I don't think there's quite such a pronounced slant for one very important reason. There is a very strong pro-Israeli sentiment in much of the media, particularly on the east coast, and so there is a limit to which the sort of standard liberal interpretation of global issues, which is, you know, the UN should take control and people who spout the right kind of slogans.
 
 [01:46:48] Art Bell:  
 David, we've got a pause.
@@ -1778,7 +1784,7 @@ He said his scheduler hasn't told him.
 Yeah, right. Yeah, right.
 
 [01:51:26] Caller 25:  
-And he was going to.
+And he was going to tell-
 
 [01:51:27] Art Bell:  
 Yeah, right. Well, I've talked to his. I've talked to his attorney. I've talked to his producer people several times. That's silly.
@@ -2720,10 +2726,16 @@ Sure, in effect, opening a war on many fronts at once. Yeah, that could be done.
 Yeah,
 
 [02:43:12] Art Bell:  
-They could get together in a cartel and simply publicly announce they are reneging on what they owe us, and that would have the possibility of destabilizing the United States almost immediately economically. Oh, sure, sure,
+They could get together in a cartel and simply publicly announce they are reneging on what they owe us, and that would have the possibility of destabilizing the United States almost immediately economically.
+
+[02:43:28] Caller 36 (Leonard):  
+Really?
+
+[02:43:29] Art Bell:  
+Oh, sure. Sure.
 
 [02:43:30] Caller 36 (Leonard):  
-Really,
+Really?
 
 [02:43:31] Art Bell:  
 Sure.

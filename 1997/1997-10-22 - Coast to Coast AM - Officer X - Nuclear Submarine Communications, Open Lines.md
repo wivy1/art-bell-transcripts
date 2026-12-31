@@ -231,7 +231,19 @@ During this time, of course, there was a stringent Russian objection to that pol
 Sure.
 
 [00:24:31] Officer X:  
-And cut it. Sure, that's exactly what happened. So momentarily, we lost communication. That was not unusual; it happened a lot. We attempted to launch a secondary antenna, which is actually a buoy type thing, which floats just below the surface, and in attempting to raise the buoy malfunctioned. Again, not uncommon, but for both of them to happen that quickly was kind of strange. So we didn't have communications, but we really didn't have any reason to worry about it. That was, you know, we could explain both of those incidents. We replaced the wire antenna, which can be done inside the submarine, and we deployed a new trailing wire and slowed down so that it could float to the surface. When this happened, we could not reacquire our signal locks. We couldn't, you know, hear anybody. Essentially, that was very unusual. Now we did some tests to ensure that the equipment was working properly, that the antenna was working properly, etc., and we everything checked normal, but we had no reception. We couldn't hear anybody, and that was very unusual. And you have to understand, if a submarine is out of communication for even a moment, that has to be reported to the captain, or excuse me, to the officer of the deck. If you are out of contact for any extended period, that has to be reported to the captain. Extended period being about 10 minutes. At DEFCON 3, which is the high state of readiness we were at, it had to be reported immediately to the captain. So this became kind of a big deal. When 20 minutes had went by and we had been unable to re-establish communication, there was a lot of anxiety. This was unusual. It had not happened, you know, in my experience.
+And cut it.
+
+[00:24:32] Art Bell:  
+Sure.
+
+[00:24:32] Officer X:  
+And that's exactly what happened. So momentarily, we lost communication. That was not unusual; it happened a lot. We attempted to launch a secondary antenna, which is actually a buoy type thing, which floats just below the surface.
+
+[00:24:47] Art Bell:  
+Mm-hmm.
+
+[00:24:47] Officer X:  
+And in attempting to raise the buoy, the buoy malfunctioned. Again, not uncommon, but for both of them to happen that quickly was kind of strange. So we didn't have communications, but we really didn't have any reason to worry about it. That was, you know, we could explain both of those incidents. We replaced the wire antenna, which can be done inside the submarine, and we deployed a new trailing wire and slowed down so that it could float to the surface. When this happened, we could not reacquire our signal locks. We couldn't, you know, hear anybody. Essentially, that was very unusual. Now we did some tests to ensure that the equipment was working properly, that the antenna was working properly, etc., and we everything checked normal, but we had no reception. We couldn't hear anybody, and that was very unusual. And you have to understand, if a submarine is out of communication for even a moment, that has to be reported to the captain, or excuse me, to the officer of the deck. If you are out of contact for any extended period, that has to be reported to the captain. Extended period being about 10 minutes. At DEFCON 3, which is the high state of readiness we were at, it had to be reported immediately to the captain. So this became kind of a big deal. When 20 minutes had went by and we had been unable to re-establish communication, there was a lot of anxiety. This was unusual. It had not happened, you know, in my experience.
 
 [00:26:17] Art Bell:  
 Everybody's imagining the worst.
@@ -267,7 +279,13 @@ Yes. So we attempted that. It's a dangerous maneuver because the antenna can bre
 What part of the world? What part of the world were you in?
 
 [00:27:56] Officer X:  
-We were somewhere in the North Atlantic, and you know, I say somewhere because quite literally, I have no idea. I mean, you know, I didn't bother checking very often to see exactly where we were. Okay, it just was not relevant.
+We were somewhere in the North Atlantic, and you know, I say somewhere because quite literally, I have no idea. I mean, you know, I didn't bother checking very often to see exactly where we were.
+
+[00:28:06] Art Bell:  
+Okay.
+
+[00:28:06] Officer X:  
+And it just was not relevant.
 
 [00:28:08] Art Bell:  
 But you were in an area where the European shortwave should have been pounding.
@@ -421,8 +439,20 @@ Well, that's a valid point, Art, and to be quite frank with you, that's somethin
 [00:44:14] Art Bell:  
 Sure.
 
-[00:44:15] Officer X:  
-Reality, when I sent you the email, it was after a particularly long day of having some kind of philosophical discussions along these lines with people I used to serve with, and quite frankly, I didn't really think you'd ever respond to the email. Surprise! When you did, after a considerable delay of time, I was kind of taken aback, and you know, really kind of debated whether or not I wanted to talk to you at all about it. For just those reasons, I don't have any desire to, you know, have my life made difficult by the United States government or anybody else.
+[00:44:14] Officer X:  
+I guess in reality, when I sent you the email, it was after a particularly long day of having some kind of philosophical discussions along these lines with people I used to serve with.
+
+[00:44:28] Art Bell:  
+Mm-hmm.
+
+[00:44:28] Officer X:  
+And quite frankly, I didn't really think you'd ever respond to the email.
+
+[00:44:34] Art Bell:  
+Surprise, surprise.
+
+[00:44:34] Officer X:  
+When you did, after a considerable delay of time, I was kind of taken aback, and you know, really kind of debated whether or not I wanted to talk to you at all about it. For just those reasons, I don't have any desire to, you know, have my life made difficult by the United States government or anybody else.
 
 [00:44:53] Art Bell:  
 All right, you signed papers, right?
@@ -437,13 +467,19 @@ You signed papers.
 Yes, of course.
 
 [00:44:59] Art Bell:  
-You a top secret SCI crypto clearances, that kind of thing. In what way are you bound? For example, the really horrendously scary incident that you just described to us. In what way were you bound or are bound not to talk about that?
+You say top secret SCI crypto
+
+[00:45:02] Officer X:  
+Yep.
+
+[00:45:02] Art Bell:  
+Clearances, that kind of thing. In what way are you bound? For example, the really horrendously scary incident that you just described to us. In what way were you bound or are bound not to talk about that?
 
 [00:45:17] Officer X:  
 In all honesty, I don't know. That incident or incidents like that, I would imagine, would fall into some sort of a you know a gray area. It happened. It occurred. You know, it had some impact. Whether or not it was actually classified, I have no idea.
 
 [00:45:37] Art Bell:  
-Well, let's try it. This attack. Okay. Do you think that other submarines in our service in the Navy learned exactly what went on the Ulysses S. Grant?
+Well, let's try it. This attack. Okay. Do you think that other submarines in our service in the Navy learned exactly what went on on the Ulysses S. Grant?
 
 [00:45:52] Officer X:  
 I have no doubt that there was some. You know, that's a very common thing in the military. If there's an accident or a brief or a breach of operational procedure or whatever, any kind of an incident, really, it's written up and widely reported so that you know everyone can learn from others' mistakes. So I have no doubt that was reported widely, at least within the submarine community. You know, for just that reason.
@@ -1145,7 +1181,13 @@ One gentleman is Martin Cannon, who wrote a monograph entitled "The Controllers:
 What is the alternative hypothesis?
 
 [01:47:37] Caller 6 (Patrick):  
-If I understand it correctly, it's essentially that he does believe in the abductions. However, he feels that rather than being extraterrestrials or extra-dimensional beings, as the one caller, I guess, with the from the payphone when the station when you're showing off the air, yes, would suggest he feels that it's more likely an extension of the military and the CIA's MKUltra experimentations and mind control.
+If I understand it correctly, it's essentially that he does believe in the abductions. However, he feels that rather than being extraterrestrials or extra-dimensional beings, as the one caller, I guess, with the- from the payphone when the station- when your show went off the air,
+
+[01:47:58] Art Bell:  
+Yes.
+
+[01:47:58] Caller 6 (Patrick):  
+Would suggest, he feels that it's more likely an extension of the military and the CIA's MKUltra experimentations and mind control.
 
 [01:48:07] Art Bell:  
 Mind control.
@@ -1154,10 +1196,10 @@ Mind control.
 And I think one of he quotes from.
 
 [01:48:14] Art Bell:  
-Oh, I- Look, let me stop you right here. Absolutely,
+Oh, I- Look, let me stop you right here. Let me stop you right here. I'm absolutely-
 
 [01:48:18] Caller 6 (Patrick):  
-I just wanted to say one.
+And I just wanted to say one more thing.
 
 [01:48:19] Art Bell:  
 No, I'm absolutely open to it.

@@ -202,10 +202,10 @@ Until he finally choked on a kernel of corn that he was being fed down his headl
 Sausage or whatever.
 
 [00:17:28] Art Bell:  
-Yeah, it got stuck in him before Mike died. But fact is, Mike lived on headless as a chicken for-
+Yeah, it got stuck in him and poor Mike died. But fact is, Mike lived on headless as a chicken for-
 
 [00:17:34] Neil Slade:  
-He had enough of his reptile brain left. That part, you know, the very inner core of the brain that the guy missed with the axe, so that was able to keep all the body mechanism going.
+'Cause he had enough of his reptile brain left. That part of- he still had that, the very inner core of the brain that the guy missed with the axe, so that was able to keep all the body mechanism going.
 
 [00:17:45] Art Bell:  
 We've got a photograph of Mike the Headless Chicken on my website. It's a hell of a story, and it really does prove what Neil is saying right now about the reptile brain. Our very basic brain. Is it the stem, Neil?
@@ -280,7 +280,7 @@ Well, believe me, I could light up the phones, and we could have a fight about t
 Right? So the energy flows through the reptile brain first, then it goes to the next layer up and out, called the mammal brain, and this adds on emotion, right? And dogs and cats have this mammal brain also.
 
 [00:20:10] Art Bell:  
-You can see them get angry. You can see them get happy.
+You can see them get angry. You can see them get happy or sad.
 
 [00:20:13] Neil Slade:  
 Yeah, and they also add on some basic social behaviors, okay?

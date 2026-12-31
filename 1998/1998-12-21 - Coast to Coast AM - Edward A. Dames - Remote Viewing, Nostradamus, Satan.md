@@ -1051,7 +1051,13 @@ Well, okay, okay. Again, then my question also. You see, in the last 13 years, t
 Well, caller, you know Ed made a pretty good point. He referred to Father Malachi Martin. Father Martin has encountered Satan in possession cases directly.
 
 [01:12:01] Edward A. Dames:  
-Now, Art, we think that those cases are by invitation, not necessarily. You understand what I mean? The Ouija board or something like that. Invitation. But what I'm particularly interested in are what are the facilitators of Satan's stratagems, both the unwitting ones as well as the witting ones. Who are individuals, for instance, who are unwittingly participating in furthering the designs? The ones that we may not recognize. Or the groups.
+Now, Art, we think that those cases are by invitation, not necessarily. You understand what I mean? The Oui- a la the Ouija board or something like that.
+
+[01:12:12] Art Bell:  
+Yep.
+
+[01:12:12] Edward A. Dames:  
+Invitation. But what I'm particularly interested in are what are the facilitators of Satan's stratagems, both the unwitting ones as well as the witting ones. Who are individuals, for instance, who are unwittingly participating in furthering the designs? The ones that we may not recognize. Or the groups.
 
 [01:12:33] Caller 1 (Tony):  
 Part of mankind.
@@ -1246,7 +1252,7 @@ Well, there's a lot of people that work in the sheriff's department, but if thin
 Of course I do.
 
 [01:24:00] Edward A. Dames:  
-That is really sticking your neck out on a line. So that's what we do in terms of intelligence.
+That is really sticking your neck out on a line. So that's what we do in terms of intelligence collection.
 
 [01:24:06] Art Bell:  
 Yeah, but there are so many things that you should be listing here. Ed, the frogs, for example. My God, it was what? How many years ago now?
@@ -1264,16 +1270,34 @@ But more than that, what this as an intelligence collection tool- What we said o
 Right, which is exactly what the scientists are saying right now.
 
 [01:24:51] Edward A. Dames:  
-But it took them a while. But that's why this-
+But it took them a while.
+
+[01:24:51] Art Bell:  
+But I-
+
+[01:24:51] Edward A. Dames:  
+See, that's why this-
 
 [01:24:52] Art Bell:  
 I'm just trying to get you to-
 
+[01:24:53] Edward A. Dames:  
+Why- Remote viewing can save-
+
+[01:24:54] Art Bell:  
+Yeah, I know.
+
 [01:24:54] Edward A. Dames:  
-Remote viewing can save so much money.
+So much money.
 
 [01:24:55] Art Bell:  
-I'm just trying to get you to list some. I mean, I've been with you through a lot of your successes, and you really need to list them. If you go back into the military program, you had success finding gas cylinders in Iraq, didn't you?
+I'm just trying to get you-
+
+[01:24:57] Edward A. Dames:  
+Unbelievable.
+
+[01:24:57] Art Bell:  
+To list some. I mean, I've been with you through a lot of your successes, and you really need to list them. If you go back into the military program, you had success finding gas cylinders in Iraq, didn't you?
 
 [01:25:10] Edward A. Dames:  
 Beginning- Actually, and that was PSI TECH in 1991. The United Nations approached us. These examples are up on our web page if somebody's internet capable.

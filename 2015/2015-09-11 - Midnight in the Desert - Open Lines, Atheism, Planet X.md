@@ -1038,10 +1038,10 @@ The town that I bought the property in, they have a sewage, a brand new sewage t
 But again, flooding.
 
 [00:44:45] Caller 10 (Cody):  
-I think I'm. I think I'm better set up than somebody who doesn't think that this is going to happen because there's much more.
+I think I'm. I think I'm better set up than somebody who doesn't think that this is going to happen because there's much more evidence.
 
 [00:44:51] Caller 8:  
-What's this person's name?
+Art, what's this person's name?
 
 [00:44:52] Art Bell:  
 Yeah, good question. Your name?
@@ -1101,10 +1101,10 @@ Named Lucifer,
 They had to fight very hard, named Lucifer, to build that they've had for over ten twenty years now. It's the biggest infrared telescope in the world. What are they looking for? Why they they're telling us that's our fault and it's global warming. They know something bigger is going on.
 
 [00:47:03] Art Bell:  
-Do you honestly think it's good advice to tell people to go into a manhole when there could be tsunamis coming over and you know the manhole would what fill up real quick?
+Do you honestly think it's good advice to tell people to go into a manhole when there could be tsunamis coming over and you know the manhole would what, fill up real quick, right?
 
 [00:47:17] Caller 10 (Cody):  
-Right. Personally, it is good advice from evidence that I've heard from.
+I think personally it is good advice from evidence that I've heard from people back in the 1950s.
 
 [00:47:21] Caller 8:  
 Well, let's have you do that. Let's have you test that out, and then I'll fill it full of water and to see how long you last. We could do that right now.
@@ -3226,7 +3226,19 @@ No, it could very well be true that something like dinosaurs once existed, but y
 Huh. But the big bunch of bones that would be a Tyrannosaurus rex, for example, they're frequently put on display. You just don't believe that. You think it's concocted?
 
 [02:14:42] Caller 32:  
-Well, we know actually. If you look back at the records of archaeologists and paleontologists, that many of the dinosaur species that are still popularly portrayed in you know like the Jurassic Park movies, they actually never existed. They were just concocted.
+Well, we know actually. If you look back at the records of archaeologists and paleontologists, that many of the dinosaur species that are still popularly portrayed in you know like the Jurassic Park movies-
+
+[02:14:54] Art Bell:  
+Yeah.
+
+[02:14:54] Caller 32:  
+They actually never existed. They were just concocted.
+
+[02:14:57] Art Bell:  
+Mm-hmm.
+
+[02:15:00] Caller 32:  
+Well-
 
 [02:15:01] Art Bell:  
 Okay. I guess you can believe that, and that supports your belief in God. In what way?

@@ -2256,22 +2256,34 @@ Yeah.
 I really surprised this didn't come up when you had a guest on a year ago. Talked about biochemical warfare. How dangerously realistic it is. I'm an avid watcher of The Walking Dead, and if it really happens, The Walking Dead, I think, is the kind of zombies I want. They are so slow. I do not want World War Z zombies.
 
 [02:09:47] Art Bell:  
-No, you don't want World War Z zombies. But and you're right, the zombies on Walking Dead are slow, but they still get a lot of people, and it's because of the numbers thing. You know, I mean, right?
+No, you don't want World War Z zombies. But and you're right, the zombies on Walking Dead are slow, but they still get a lot of people, and it's because of the numbers thing. You know, I mean-
 
 [02:09:57] Caller 19 (Bill):  
-Yeah, I don't want zombies at all. Let me make that clear.
+Right. Yeah, I don't want zombies at all. Let me make that clear.
 
-[02:10:01] Art Bell:  
-Good for you. Good.
+[02:10:00] Art Bell:  
+Good for you. Good for you.
 
 [02:10:01] Caller 19 (Bill):  
 I mean, it's interesting, and it's the survival kick in us that once makes us like want to see a tornado, but not really be in one. I mean, who doesn't want to go out with?
 
 [02:10:09] Art Bell:  
-So you feel the you mean you feel the same way about a zombie? You don't really want it, but you're interested in it, and you'll watch it, and if it happened, oh well.
+So you feel the you mean you feel the same way about a zombie? You don't really want it, but you're interested in it, and you'll watch it, and-
+
+[02:10:18] Caller 19 (Bill):  
+Yeah.
+
+[02:10:18] Art Bell:  
+If it happened, oh well.
 
 [02:10:19] Caller 19 (Bill):  
-Yeah, I think it's survival thing. But before I hang up, I do have a question, and I know you're prepared, and all your tips are great. You had a survivalist guy on, like a week ago.
+Yeah.
+
+[02:10:20] Art Bell:  
+Yeah.
+
+[02:10:20] Caller 19 (Bill):  
+I think it's survival thing. But before I hang up, I do have a question, and I know you're prepared, and all your tips are great. You had a survivalist guy on, like a week ago.
 
 [02:10:32] Art Bell:  
 I did.

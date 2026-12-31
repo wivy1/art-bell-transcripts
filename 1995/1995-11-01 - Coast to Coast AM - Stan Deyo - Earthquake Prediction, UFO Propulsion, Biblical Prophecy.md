@@ -3064,7 +3064,13 @@ Yes.
 Closing businesses and stuff like this, right? But you know, you have Scallion now saying what he's saying, and tonight he's also saying that you know it was just not being reported to us for whatever reason, and I would appreciate if he would just be instead of just dancing around it, just be a little bit more specific, as specific as he can be.
 
 [02:48:49] Art Bell:  
-Well, it didn't sound like a dance to me. I thought it was very clear. But go ahead, Stan.
+Gee-
+
+[02:48:49] Stan Deyo:  
+Well-
+
+[02:48:50] Art Bell:  
+It didn't sound like a dance to me. I thought it was very clear. But go ahead, Stan.
 
 [02:48:53] Stan Deyo:  
 I had a number of folks email me with that same kind of comment, and certainly my first program was a little bit cautious, mainly because I wasn't too certain of the technology or the equations I was using to derive the earthquake occurrences and when and where. I still am a bit cautious of them because they're running on statistical figures. Gordon-Michael Scallion is he's got access to things I certainly don't in the way he gets it, and if he says that he sees the quakes hitting in various places. Well, I can't compete with that. I can only generally say, look, these areas are prone. They are about to go. It would appear statistically they're going to happen. And so mine is, in the end, run not as efficient as someone who can see into the future, if indeed he can do that. I know that from my biblical studies that there are prophecies for the times we live in that do say that there will be tremendous earthquakes in diverse places, and famines, and plagues of disease all over the planet when we kind of enter into the beginning of the millennial period that people speak of. So I speak in generalities in that sense. As specific as I can get, I put onto my web page, which is the actual maps that I'm working with, and I try to do that every day, so that you can see where the heat patterns are building up. And if I see something there that that catches my attention, I put it on the picture or write about it on the web page and say, "Look at this. This could mean something." And certainly, I've done that in the last couple of weeks that I've been on the web. Two days, three days ago, I put on the temperature changes for the planet and showing where I thought there was trouble. And in the last what 48 hours, a new typhoon threatens to wipe the Philippines. Mexico has a quake. Nicaragua has a quake. Puerto Rico has a quake, and two earthquake, two volcanoes are firing up over the Soviets, and they had an earthquake over in the Balkans. Again, all this was stuff that you could derive from looking at our thermal charts. So I'm pleasantly surprised by this, but I don't know how how more specific I could be.
@@ -3249,7 +3255,19 @@ Sure, go ahead.
 Why is the world, and particularly our own U.S. government so bent upon its self-preservation as to not allow this information to be disseminated throughout the public to thwart an oncoming takeover of this planet? It doesn't make any sense to me why they would keep this under wraps and have all these people down as these aliens come down as far as abduction experiences concerned and have them shove all their little mister microphones up our-
 
 [03:11:03] Art Bell:  
-Okay, we've got the idea. In other words, why keep it secret?
+Okay, I-
+
+[03:11:04] Caller 31 (Lane):  
+yahoo.
+
+[03:11:04] Art Bell:  
+We've got the idea.
+
+[03:11:06] Caller 31 (Lane):  
+All right.
+
+[03:11:06] Art Bell:  
+In other words, why keep it secret?
 
 [03:11:08] Stan Deyo:  
 Well, look, good question. The things you've got to realize is that for a long time we were doing our own research up until you know the late '50s. If my suspicions are correct, we were taken over by some other group at that time. And after that point in time, I don't know that we've ever had control of our governments at a high high level. Now, if that is the case, then we were taken over a long time ago. It's just a matter of how this information is released to the public and let the public adapt to the new controllers of the planet. They may have been here since you know 1958.

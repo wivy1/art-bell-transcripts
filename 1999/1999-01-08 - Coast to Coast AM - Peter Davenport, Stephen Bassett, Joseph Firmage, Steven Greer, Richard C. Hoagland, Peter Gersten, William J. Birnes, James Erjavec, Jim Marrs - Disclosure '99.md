@@ -98,7 +98,7 @@ Go.
 Okay.
 
 [00:10:59] Unknown Speaker 1 (recording):  
-And the skies, the field, was bright stars. And I looked to the west, and heading was huge craft. Certainly not an airplane of any kind, because I'm a pilot and I would recognize this immediately. It was diamond-shaped, elongated diamond. It was black, but it had lights all around. But in the center, it had a circular, like a starburst, and it was continuous. And it had a deep, humming, roaring noise. It wasn't silent. It was heading directly west toward the Pacific. It was spectacular.
+And the skies filled with bright stars. And I looked to the west, and heading was huge craft. Certainly not an airplane of any kind, because I'm a pilot and I would recognize this immediately. It was diamond-shaped, elongated diamond. It was black, but it had lights all around. But in the center, it had a circular, like a starburst, and it was continuous. And it had a deep, humming, roaring noise. It wasn't silent. It was heading directly west toward the Pacific. It was spectacular.
 
 I called my son out, and he saw it too.
 
@@ -1020,16 +1020,19 @@ Peter, Bill just made an incredible allegation. That is of the general staff bei
 Well, if it isn't classified, you probably and it exists and it isn't and you know what to ask for. I guess specifically what to ask for and what agency to request it from, if you meet all those conditions, then I'm sure you can get the document.
 
 [02:08:47] Art Bell:  
-Bill, can you supply those?
+Bill, can you supply those specifics?
 
 [02:08:49] William J. Birnes:  
-I certainly can. It's in black and white in the book memoirs.
+I certainly can. It's in black and white in the Trudeau memoirs.
 
-[02:08:52] Art Bell:  
-Are you going to print it? You are going to print it soon.
+[02:08:51] Art Bell:  
+Really?
+
+[02:08:52] Stephen Bassett:  
+Are you going to print- you are going to print it soon in the UFO Magazine?
 
 [02:08:54] William J. Birnes:  
-And the other thing, yeah, this we're going to print it. We're parts of this we're going to print through the auspices of the magazine. So you'll see some material in the magazine. We're looking for a way. We don't have a way yet, but we're looking for a way to do another edition called Day After Roswell II with the raw material that didn't get into the book, printed as raw material in Day After Roswell II, the Corso files. This is what we want to do, and we're looking for a way to do it. In some cases where we have Phil Corso's own handwritten documents, we want to do these on facing pages so you can read in typescript in regular book format what Phil wrote in his reports, and on the facing page is a photograph of the actual document. So we're trying to find a way to do this.
+This is going to be- yeah, this- we're going to print it. We're parts of this we're going to print through the auspices of the magazine. So you'll see some material in the magazine. We're looking for a way. We don't have a way yet, but we're looking for a way to do another edition called Day After Roswell II with the raw material that didn't get into the book, printed as raw material in Day After Roswell II, the Corso files. This is what we want to do, and we're looking for a way to do it. In some cases where we have Phil Corso's own handwritten documents, we want to do these on facing pages so you can read in typescript in regular book format what Phil wrote in his reports, and on the facing page is a photograph of the actual document. So we're trying to find a way to do this.
 
 [02:09:48] Art Bell:  
 All I can say is I probably had more air hours with Philip Corso before he passed away than anybody in any broadcast medium, and I found him to be to a fault believable, honest, and just totally legit.

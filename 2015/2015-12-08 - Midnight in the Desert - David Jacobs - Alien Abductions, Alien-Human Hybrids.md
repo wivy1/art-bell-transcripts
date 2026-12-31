@@ -836,13 +836,7 @@ Right at the average. Caller, anything else?
 All right, thank you, Art.
 
 [01:39:57] Art Bell:  
-You're very welcome. Take care. Skype, you're on the air with Doctor Jacobs. Hi.
-
-[01:40:05] Caller 4 (Share Ellen):  
-Hello?
-
-[01:40:08] Art Bell:  
-Share Ellen, is that right?
+You're very welcome. Take care. Skype, you're on the air with Doctor Jacobs. Hi. Hello? Share Ellen, is that right?
 
 [01:40:10] Caller 4 (Share Ellen):  
 Yes, it is. Hi, Art.
@@ -1154,10 +1148,10 @@ Right.
 By the way, my wife tells me there's no such thing as an ugly baby. I know better than that. Logan,
 
 [01:59:17] David Jacobs:  
-There is. If you see a baby that's half alien, half not, you'll know right away.
+No, there is. There is. If you see a baby that's half alien, half not, you'll know right away.
 
 [01:59:23] Art Bell:  
-I understand, Logan. You're on the air.
+Yeah, I understand. Logan, you're on the air.
 
 [01:59:26] Caller 8 (Logan):  
 How's it going? Can you hear me okay?

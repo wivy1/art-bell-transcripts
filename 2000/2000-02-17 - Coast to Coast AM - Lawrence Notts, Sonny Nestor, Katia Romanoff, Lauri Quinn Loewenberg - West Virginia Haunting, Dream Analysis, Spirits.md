@@ -832,8 +832,17 @@ So in other words, it's not just Indian land. There's Indian. It's Indian burial
 [00:46:33] Lawrence Notts:  
 Yeah.
 
-[00:46:35] Lawrence Notts:  
-Oh, my. My family showed me where the my uncle did it. I heard off of where the grave Indian graveyard was, and his back in his recollection, they was the people that owned the land. He bought it off of some other people that owned the land a couple generations down. But them guys, there was some boys in that family, and they went and dug them Indian graves up, and there was about four out of six of them died in a mental institution.
+[00:46:35] Art Bell:  
+Oh, Lawrence.
+
+[00:46:36] Lawrence Notts:  
+They showed- my family showed me where the- my uncle did, that I heired off of, where the grave- Indian graveyard was. And his- back in his recollection, they was the people that owned the land. He bought it off of some other people that owned the land,
+
+[00:46:54] Art Bell:  
+Yeah.
+
+[00:46:54] Lawrence Notts:  
+A couple generations down. But them guys, there was some boys in that family, and they went and dug them Indian graves up, and there was about four out of six of them died in a mental institution.
 
 [00:47:09] Art Bell:  
 Four of the six who dug these graves up on that land.
@@ -1387,7 +1396,7 @@ Right, right. That I think the angrier they are, and the more unfinished busines
 [01:18:11] Art Bell:  
 If he's got photographs, videotape even better, and he does of the bed coming up off the floor.
 
-[01:18:19] Unknown Speaker 1:  
+[01:18:19] Katia Romanoff:  
 Yeah.
 
 [01:18:19] Art Bell:  
@@ -1870,8 +1879,11 @@ Right.
 [01:50:15] Art Bell:  
 Usually, it seems like. Well, no, not all the time. But generally, more times than not, the one you had just before you woke up.
 
-[01:50:27] Katia Romanoff:  
-Mhm. Oh, right. Definitely.
+[01:50:27] Lauri Quinn Loewenberg:  
+Mhm.
+
+[01:50:28] Katia Romanoff:  
+Oh, right. Definitely.
 
 [01:50:29] Art Bell:  
 Or at least it sure seems that way.
@@ -2008,8 +2020,14 @@ I get off the air what three o'clock in the morning local time here on the West 
 [01:55:45] Katia Romanoff:  
 Right.
 
-[01:55:46] Katia Romanoff:  
+[01:55:47] Art Bell:  
+And wake-
+
+[01:55:47] Katia Romanoff:  
 You have an entirely bizarre sleeping pattern.
+
+[01:55:49] Art Bell:  
+Wake up-
 
 [01:55:49] Katia Romanoff:  
 It's like the sleeping pattern of a soldier.
@@ -2116,8 +2134,17 @@ Gotcha. All right. Well, anyway, the heck with me. That's enough. I wanted to ge
 [02:02:38] Art Bell:  
 Writes the following about the first hour and a half: The man from West Virginia, this is Darrell, sounds absolutely genuine. I thought he was remarkably calm given the circumstances. There is no projection here; projection does not move beds and distort video images. My advice to him: If he can't get the hell out, I'd get the hell out, liquidate the property, and get a nice little condo in Wheeling. No demons or devils in this one; just good old-fashioned spirits of Indian origin, and they are not happy. And there may be a more complicated way around it. These are my words, but otherwise I agree with Darrell. Oh, here's a neat little capper from Dale in Vancouver, who reminds me of something that I had almost forgotten, but not quite. Dale writes, "Hey, Art, I recall a few months ago, one of your callers was going to conduct an experiment wherein he was going to send you some type of sign in your dreams. Could this be it?" And you know, Dale's right. I remember that call. It was short and sweet, and the guy said, "I'm going to conduct an experiment. You're going to find out in your dreams." I remember that. I do remember that. So, he says, "Forgive me for being vague on details. Perhaps one of your other listeners can provide more detail." You know what? I can do better than that. I can go back in the archives of my programs. Maybe one of you will do it and send me the sound file of that particular call. We don't have the archives up right now. Bad idea. We can go in the network if we can figure out when it was and get a tape of it. So, there you are. And then just one more item as we go back to the ladies. This from Doug in Phoenix. And the ladies are going to just love this. Ladies, have you been seeing the coverage of the tornadoes that have been hitting Georgia and ravaging the southeast in general?
 
-[02:05:08] Unknown Speaker 2:  
-Yeah, yeah.
+[02:05:08] Katia Romanoff:  
+Yeah.
+
+[02:05:08] Art Bell:  
+I'm-
+
+[02:05:08] Lauri Quinn Loewenberg:  
+Yeah.
+
+[02:05:08] Katia Romanoff:  
+Yeah.
 
 [02:05:09] Art Bell:  
 Tornadoes don't generally occur in January and February; they don't happen. They happen in the spring, and they happen to a slightly lesser degree in the fall. But they're happening now because there's too damn much hot air coming up from the south, too much hot air, and so we're having this horrid, horrendous, violent weather. I guess more on the way now. We're having thunderstorms here in Nevada in February, something we never have. We had a light show that would rival the best, and winds and thunder and lightning and oh man, it just came roaring across here. And Doug in Phoenix sent me the following facts. I'll read all of it to you. It says, "Hi, Art, thanks for having the guy on from West Virginia. Now, I'm going to have to try to sleep with all the lights on. Thanks a bunch." He goes on though, could you do me a favor and ask your guests about a dream of mine that's becoming more and more frequent? I'm dreaming of tornadoes. I see these things coming, and I'm yelling at people to take cover. It always hits, and I can feel the winds and see the debris flying around me. What does it mean? And why are the dreams becoming more frequent? Thanks so much, and I've still got the lights on. Doug in Phoenix.
@@ -2290,17 +2317,23 @@ Wasn't that you that mentioned the shaman?
 [02:12:25] Katia Romanoff:  
 Yes, yes. Shaman would help make a cultural bridge.
 
+[02:12:31] Caller 1 (Denise):  
+Definitely.
+
 [02:12:31] Art Bell:  
 Okay. Well, listen. Thank you, dear.
 
 [02:12:33] Caller 1 (Denise):  
 Thank you very much, and enjoy your dreams.
 
-[02:12:36] Art Bell:  
-You too. All right. You too, indeed. East of the Rockies. You're on the air with Doctor Katia and Lauri. Hi. Hello.
+[02:12:38] Katia Romanoff:  
+You too!
+
+[02:12:38] Art Bell:  
+All right. You too, indeed. East of the Rockies. You're on the air with Doctor Katia and Lauri. Hi. Hello.
 
 [02:12:44] Caller 2:  
-East of the Rockies.
+Say east of the Rockies?
 
 [02:12:45] Art Bell:  
 That's you. Yes. Yell at us, sir. You're not too loud either.

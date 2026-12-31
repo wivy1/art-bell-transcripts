@@ -1315,10 +1315,10 @@ Okay, and they're going to come in and take out your cooling gate. A sapper char
 Yes,
 
 [01:40:58] Edward A. Dames:  
-We'll shut it down. Okay, that in that indeed resulted in them looking toward at toward the sea, and possibly frustrating attack. Well, who knows? And who? And I don't really care. All I think I you know I did my job. Now, what's next? While these folks are still on the loose. Well,
+We'll shut it down. Okay, that in that indeed resulted in them looking toward at toward the sea, and possibly frustrating attack. Well, who knows? And who? And I don't really care. All I think I you know I did my job. Now, what's next? And while these folks are still on the loose, and-
 
 [01:41:20] Art Bell:  
-I thought you just said assassination.
+Well, I thought you just said assassination.
 
 [01:41:23] Edward A. Dames:  
 No, the. Excuse me.
@@ -1327,13 +1327,31 @@ No, the. Excuse me.
 I thought you just said assassination is next.
 
 [01:41:29] Edward A. Dames:  
-Yeah, an assassination and one other target I don't want to talk about. But the point is, if I tell, if my team goes to the individual after we establish who that individual is, yes. It'll take a few more days.
+Yeah, an assassination and one other target I don't want to talk about. But the point is, if I tell, if my team goes to the individual after we establish who that individual is,
+
+[01:41:40] Art Bell:  
+Yes.
+
+[01:41:40] Edward A. Dames:  
+And that'll take a few more days.
 
 [01:41:42] Art Bell:  
 Yes.
 
 [01:41:42] Edward A. Dames:  
-Go to the individual directly, indirectly, and say your life is threatened by an Al Qaeda cell. That may or may not result in anything. Okay. But of course, the responsibility is there, because there isn't any other method or technique that can see what they're doing outside of what we're doing here. Otherwise, the FBI and other federal agencies would have rolled these people up, and they can't find them.
+Go to the individual directly, indirectly, and say your life is threatened by an Al Qaeda cell. That may or may not result in anything. Okay?
+
+[01:41:53] Art Bell:  
+You-
+
+[01:41:54] Edward A. Dames:  
+But
+
+[01:41:54] Art Bell:  
+Of course, yeah.
+
+[01:41:54] Edward A. Dames:  
+The responsibility is there, because there isn't any other method or technique that can see what they're doing outside of what we're doing here. Otherwise, the FBI and other federal agencies would have rolled these people up, and they can't find them.
 
 [01:42:10] Art Bell:  
 Well, I suppose it would depend on what the individual who received the message would do about it, if anything. And if nothing, then probably it would come off as planned. And if something, then and of course we never know because that person wouldn't be around to tell us that. Gee, they should have listened to that group that called them, you know, about the assassination attempt.

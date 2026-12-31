@@ -19,6 +19,12 @@ First-time caller. I'm calling from Edmonton, Alberta.
 [00:08:58] Art Bell:  
 Oh yes.
 
+[00:08:58] Caller 1:  
+Canada.
+
+[00:08:59] Art Bell:  
+Oh yes.
+
 [00:08:59] Caller 1:  
 Unfortunately, is this open line right now, I hope?
 
@@ -86,10 +92,16 @@ on the top of the valley there's a oil refinery.
 Right.
 
 [00:10:48] Caller 1:  
-So I thought maybe something was going at the oil refinery, but there was no noise. It was just bright as day, and I'm looking around, I can see it, like it was like time stopped.
+So I thought maybe something was going at the oil refinery, but there was no noise. It was just bright as day, bright as day, and I'm looking around, I can see it, like it was like time stopped.
 
 [00:10:56] Art Bell:  
-Sounds like the brightness of Close Encounters of the Third Kind. Remember when the guy was in the truck? You remember that?
+Sounds like the brightness of Close Encounters of the Third Kind.
+
+[00:11:00] Caller 1:  
+Well, see, that's what-
+
+[00:11:00] Art Bell:  
+Remember when the guy was in the truck? You remember that?
 
 [00:11:02] Caller 1:  
 Yeah. Well, see, that's what I'm wondering. It was just the weirdest thing, right?

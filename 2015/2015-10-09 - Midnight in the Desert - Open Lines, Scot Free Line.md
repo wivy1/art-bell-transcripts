@@ -2186,7 +2186,7 @@ All right. All right. Well, thank you so much for taking my call and best of luc
 You're very welcome. No, I won't talk about that. I will advise all of you to stay the hell away from it. I'm actually I'm quite serious about that. Stay away from a Ouija board. They're just not good for you. They're not good for anybody. It could well be that you would bring something that your family would have to deal with. It's just it's bad news. On our very special line, you are on the air. What did you get away with scot-free? Hello.
 
 [01:53:04] Caller 25:  
-Am I now?
+Am I on now?
 
 [01:53:04] Art Bell:  
 Yes, you are.
@@ -2196,6 +2196,12 @@ So yeah, actually, scot-free, this is going into the president thing, and I'm ac
 
 [01:53:21] Art Bell:  
 I heard that.
+
+[01:53:21] Caller 25:  
+And-
+
+[01:53:22] Art Bell:  
+Yes.
 
 [01:53:22] Caller 25:  
 I was actually surprised that he didn't go into his gun issues.
@@ -2639,7 +2645,7 @@ I bet they were. That is scary. And you're right.
 Scary to think about.
 
 [02:09:44] Art Bell:  
-You got away scot-free. Well, there's a lot of bad stories going around about that kind of thing happening. I'm sure you've seen them in modern day. Boy,
+You got away scot-free. Well, there's a lot of bad stories going around about that kind of thing happening. I'm sure you've seen them in modern day. Boy. Scary.
 
 [02:09:54] Caller 30:  
 Right. And this was on a car. This was a 1987 car too, and it had just recently been serviced. And when the guys at the shop heard about that, they took action very quickly. And now looking back, I think they figured out what they did wrong, and they were just hoping that I didn't realize that they knew it. They were very apologetic. But that-

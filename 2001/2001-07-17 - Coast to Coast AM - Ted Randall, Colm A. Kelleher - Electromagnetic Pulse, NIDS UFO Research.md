@@ -356,7 +356,7 @@ Of course.
 And when I took over as the general manager of the radio station, I was doing a little morning talk thing, and I was getting phone calls, and I would get people would call up, and they would say weird things like, the start was it was an elderly fellow that called me up. He's very rural, sound like a farmer, up in years, and he you know he started his conversation out with something like, "Well, they're just up to no good out there."
 
 [00:25:19] Art Bell:  
-Up.
+Up to no good.
 
 [00:25:20] Ted Randall:  
 And I said, "What are you talking about?"
@@ -485,10 +485,10 @@ And about how far were you located from the nuclear power site?
 We're approximately about 2 miles from there.
 
 [00:33:20] Ted Randall (recording):  
-Okay. Now, what was it you had happen? You discovered this by accident, but well,
+Okay. Now, what was it you had happen? You discovered this by accident, but tell-
 
 [00:33:25] Dave (recording):  
-Actually, by see, we were in the process of moving from California to out here in Hartsville, Tennessee, right by the nuclear plant, and we were doing a lot of you know construction work on the house and the trailers and things of that nature. And I had a fluorescent bulb in my hand, and we were kind of just walking around, and it was at night. It was probably about eight or nine o'clock at night, and noticed that the fluorescent bulb lit up. And I says, "What in the world is causing this thing to light up?" You know, I didn't have any transmitters or anything going. You know, which I'm into transmitting apparatuses and things, and this thing just lit up. Couldn't understand what the heck was going on, and it did it two nights in a row. As far as heliacs or helical coils go, we had a an interesting look at the nuclear Harshaw nuclear plant down here within the last year, and there's thousands and thousands and thousands of turns of piping that goes around in a helical, you know, dimension. It's kind of very similar to a coil. Now, I was thinking that if lightning was to strike in close proximity to that tower, it could be enough voltage in the air to excite that coil and could cause all kinds of strange things.
+Well, actually, by- see, we were in the process of moving from California to out here in Hartsville, Tennessee, right by the nuclear plant, and we were doing a lot of you know construction work on the house and the trailers and things of that nature. And I had a fluorescent bulb in my hand, and we were kind of just walking around, and it was at night. It was probably about eight or nine o'clock at night, and noticed that the fluorescent bulb lit up. And I says, "What in the world is causing this thing to light up?" You know, I didn't have any transmitters or anything going. You know, which I'm into transmitting apparatuses and things, and this thing just lit up. Couldn't understand what the heck was going on, and it did it two nights in a row. As far as heliacs or helical coils go, we had a an interesting look at the nuclear Harshaw nuclear plant down here within the last year, and there's thousands and thousands and thousands of turns of piping that goes around in a helical, you know, dimension. It's kind of very similar to a coil. Now, I was thinking that if lightning was to strike in close proximity to that tower, it could be enough voltage in the air to excite that coil and could cause all kinds of strange things.
 
 [00:34:32] Ted Randall (recording):  
 What if that coil were excited at the bottom, though, much like a Tesla coil?
@@ -942,10 +942,7 @@ Yes, the two foci, focuses in the United States are Scott Air Force Base, which 
 Yes, and internment location for aliens, it is said by some, and aliens that have passed on, it is said by others, and lots of stories.
 
 [01:12:11] Colm A. Kelleher:  
-That's the rumor.
-
-[01:12:12] Colm A. Kelleher:  
-So, the two centers in the United States where a lot of these sightings cluster around are Wright-Patterson Air Force Base and Scott Air Force Base. And you may remember the famous Illinois sighting by four police officers.
+That's the rumor. So, the two centers in the United States where a lot of these sightings cluster around are Wright-Patterson Air Force Base and Scott Air Force Base. And you may remember the famous Illinois sighting by four police officers.
 
 [01:12:30] Art Bell:  
 Oh yes,
@@ -1100,10 +1097,16 @@ Oh yeah.
 Oh, God, that was an incredible story. With surveillance cameras on each one of the towers, and the lines were cut, and they reviewed the videotape, and it was nothing. It was the most amazing story.
 
 [01:25:16] Colm A. Kelleher:  
-That was one of the stranger ones because most of the phenomena traditionally that have happened have happened outside the range of the video cameras, and this, the one that Bob Bigelow talked to you about, I'm pretty sure was one that was actually caught dead on the video camera. So, very briefly for the audience, what happened was the we had a string of video cameras on these telephone poles, about 300 feet apart on this area, and one video camera was looking at a second video camera, and then there was other video cameras looking 120-degree intervals. So there was a total of 360. But what happened was that the power was cut on three video cameras simultaneously because we saw the timestamp showed at 8:36 p.m. that the power was cut, but exactly at the time that the power was cut, we had another video camera looking at that telephone pole, so we knew what was going on, and the resolution was good enough for us to go back and video enhance what was seen on the camera, and we could actually get good enough enhancement to see a very small red light underneath the video cameras that lost power. The video camera resolution was that good. In other words, we could easily see somebody interfering with that camera,
+That was one of the stranger ones because most of the phenomena traditionally that have happened have happened outside the range of the video cameras, and this, the one that Bob Bigelow talked to you about, I'm pretty sure was one that was actually caught dead on the video camera. So, very briefly for the audience, what happened was the we had a string of video cameras on these telephone poles, about 300 feet apart on this area, and one video camera was looking at a second video camera, and then there was other video cameras looking 120-degree intervals. So there was a total of 360. But what happened was that the power was cut on three video cameras simultaneously because we saw the timestamp showed at 8:36 p.m. that the power was cut, but exactly at the time that the power was cut, we had another video camera looking at that telephone pole, so we knew what was going on, and the resolution was good enough for us to go back and video enhance what was seen on the camera, and we could actually get good enough enhancement to see a very small red light underneath the video cameras that lost power. The video camera resolution was that good. In other words, we could easily see somebody interfering with that camera.
 
 [01:26:49] Art Bell:  
-And something.
+Uh-
+
+[01:26:49] Colm A. Kelleher:  
+And-
+
+[01:26:50] Art Bell:  
+Something.
 
 [01:26:50] Colm A. Kelleher:  
 All we saw was nothing. We saw absolutely nothing on the camera except we saw them losing power. So we knew that the time stamps were correct, and at the same time, there was a on the telephone pole that contained the video camera that I've just described. There was a cord that was cut, and there was about a foot to a foot and a half of wiring removed from that cord.
@@ -1321,7 +1324,13 @@ All right, and again, that was area code 702-798-1700. Seeing you back here on t
 Oh, you're very welcome, Art.
 
 [01:53:27] Art Bell:  
-Good night, my friend. Pleasure. Good night.
+Good night, my friend.
+
+[01:53:28] Colm A. Kelleher:  
+Pleasure.
+
+[01:53:29] Art Bell:  
+Good night.
 
 [01:53:29] Colm A. Kelleher:  
 Good night.
@@ -2398,10 +2407,10 @@ That's good. I hope your back's feeling well.
 Thank you. Well, it's not, but I will survive.
 
 [02:52:49] Caller 12 (Montana John):  
-This is Montana John in Spokane, Washington.
+This is Montana John in Spokane, Washington. I hope-
 
 [02:52:53] Art Bell:  
-I hope displaced. I take it to Spokane.
+Displaced, I take it, to Spokane.
 
 [02:52:57] Caller 12 (Montana John):  
 Okay. I hope you've gotten my email.
@@ -2443,10 +2452,16 @@ Okay.
 And I have half the team that I need, and what we're doing is we're not going out there, and we're not going to sit out in the woods looking for Sasquatch. We're going to investigate past sightings and any reports. Now I believe and understand, and I won't be able to go this weekend because of my surgery. But the rest of my people will be going to Montana, where northwest or northern central Montana, there was a sighting this past weekend by a couple.
 
 [02:54:25] Art Bell:  
-What do you think you'd do if you ran into a Sasquatch? Well, if you're going to go and investigate recent sightings, there's always a possibility you're going to run face to face with one.
+What do you think you'd do if you ran into a Sasquatch? I mean-
+
+[02:54:30] Caller 12 (Montana John):  
+Well, that's-
+
+[02:54:30] Art Bell:  
+If you're going to go and investigate recent sightings, there's always a possibility you're going to run face to face with one.
 
 [02:54:34] Caller 12 (Montana John):  
-Exactly, exactly. You know, we're not out to kill it. Of course not.
+Exactly, exactly. You know, we're not out to kill it. Of course not. We're-
 
 [02:54:39] Art Bell:  
 So you wouldn't shoot at it?
@@ -2737,7 +2752,19 @@ Well, if the Russians have nothing better to do than to read my mind from satell
 Well, if the Russians do it, the United States government might be next. You never know.
 
 [03:04:05] Art Bell:  
-Oh, listen, you cannot have a mind reading from satellite gap. Right. So, so if they're doing it, you know we're doing it, or maybe we were even doing it first. Now they're doing it.
+Oh, listen, you cannot have a mind reading from satellite gap. So-
+
+[03:04:12] Caller 15:  
+Right.
+
+[03:04:12] Art Bell:  
+So if they're doing it, you know we're doing it, or maybe-
+
+[03:04:14] Caller 15:  
+Yeah.
+
+[03:04:14] Art Bell:  
+We were even doing it first. Now they're doing it.
 
 [03:04:15] Caller 15:  
 Of course.
@@ -2857,7 +2884,7 @@ Yes.
 In Russia, they have a home potato network. No joke. It's all potatoes and potato accessories, 24/7.
 
 [03:07:01] Art Bell:  
-You.
+You're kidding.
 
 [03:07:01] Caller 16:  
 I mean, come on, the country that's got that mentality, you know.
@@ -3043,4 +3070,7 @@ Tell everybody good night.
 Okay.
 
 [03:11:01] Art Bell:  
-Say good night. Good night, bud.
+Say good night.
+
+[03:11:03] Caller 17 (Chris):  
+Good night, bud.

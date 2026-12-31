@@ -163,16 +163,16 @@ Yeah, they were talking about his website.
 Oh yeah.
 
 [00:16:30] Caller 1 (Kathy):  
-And of course, they were dissing him like nobody's business.
+And of course, they were dissing him like nobody's business, calling him-
 
 [00:16:33] Art Bell:  
-Oh, of course.
+Oh, of course. Yeah, as a matter of fact-
 
-[00:16:34] Caller 1 (Kathy):  
-Yeah, as a matter of fact, you know
+[00:16:35] Caller 1 (Kathy):  
+You know, what a shame, really.
 
-[00:16:36] Art Bell:  
-What a shame. As a matter of fact, I'm going to have him back on the show.
+[00:16:37] Art Bell:  
+As a matter of fact, I'm going to have him back on the show.
 
 [00:16:40] Caller 1 (Kathy):  
 I hope so.
@@ -248,8 +248,8 @@ Sure. Yeah, it's a fine word. Commonly used. The main reason I called was that s
 [00:21:41] Art Bell:  
 Oh yeah, our countries are connected.
 
-[00:21:45] Caller 2 (Eric):  
-They said that they had them discuss about the what would happen in the event that one of them should try to actually cause all of them to come down.
+[00:21:44] Caller 2 (Eric):  
+Oh yes, but they said that they had them discuss about the what would happen in the event that one of them should try to actually cause all of them to come down.
 
 [00:21:53] Art Bell:  
 Yes,
@@ -986,7 +986,13 @@ I would say it's the automated. To borrow a term from the Cold War, maybe the au
 What are these? What are these black boxes? Give me an idea or a typical function where one might be used.
 
 [00:53:02] Stuart H. Rodman:  
-Okay, let's start with the concept of voltage regulation in your car. In our automobiles, as far as I know, almost all of them have some kind of voltage regulation. In the power grid they have similar kinds of devices. They are they're not something you buy off the shelf. You wouldn't go to a RadioShack,
+Okay, let's start with the concept of voltage regulation in your car. In our automobiles, as far as I know, almost all of them have some kind of voltage regulation.
+
+[00:53:14] Art Bell:  
+Absolutely.
+
+[00:53:15] Stuart H. Rodman:  
+Right. In the power grid they have similar kinds of devices. They are they're not something you buy off the shelf. You wouldn't go to a RadioShack,
 
 [00:53:25] Art Bell:  
 Right?
@@ -1196,7 +1202,7 @@ That's what you would think. Now there are two reasons, though, that I want to b
 Yeah.
 
 [00:59:49] Stuart H. Rodman:  
-Specifically, it breaks down in the Y2K scenario, and I'm going to explain that. But first, before I explain why in Y2K, let me just give you one other about how these parts that are interwork relate to each other, which may explain some of the phenomenon that you've been talking about.
+Specifically, it breaks down in the Y2K scenario, and I'm going to explain that. But first, before I explain why in Y2K, let me just give you one other general idea about how these parts interrelate to each other, which may explain some of the phenomenon that you've been talking about.
 
 [01:00:07] Art Bell:  
 All right.
@@ -1759,8 +1765,8 @@ It doesn't say that we can eliminate from our consciousness the possibility of c
 [01:28:37] Art Bell:  
 All right, part of the common mode failure is really scary, but part of also what people are curious about, and I am, and it may be out of your area of expertise, but some percentage of our electric power in the U.S. comes from nuclear power plants.
 
-[01:28:53] Stuart H. Rodman:  
-Correct.
+[01:28:52] Stuart H. Rodman:  
+Right. Correct.
 
 [01:28:53] Art Bell:  
 They would be more, I would think, computer reliant than the power companies, the more traditional ones you've discussed.
@@ -2999,7 +3005,13 @@ Well, we have some sponsors that sell that kind of equipment, and product. You k
 Yeah, I've heard about a sort of thing.
 
 [02:39:48] Art Bell:  
-Flashlights that work 20 times longer than others-that sort of thing. But no official list. We'll be getting one, I'm sure, and we're going to just keep. I'm going to continue to explore these areas until I figure out how real, and it's going to kind of unfold as the year goes on. I frankly don't know.
+Flashlights that work 20 times longer than others-that sort of thing.
+
+[02:39:53] Caller 20 (Troy):  
+Wow.
+
+[02:39:53] Art Bell:  
+But no official list. We'll be getting one, I'm sure, and we're going to just keep. I'm going to continue to explore these areas until I figure out how real, and it's going to kind of unfold as the year goes on. I frankly don't know.
 
 [02:40:11] Caller 20 (Troy):  
 Right.

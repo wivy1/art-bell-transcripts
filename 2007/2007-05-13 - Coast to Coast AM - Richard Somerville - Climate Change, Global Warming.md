@@ -187,7 +187,7 @@ Really?
 Yeah. So what's going on here?
 
 [00:27:34] Art Bell:  
-Somewhat un-American.
+Seems somewhat un-American.
 
 [00:27:36] Caller 6:  
 Well, you know, think about it. The oil companies and the pharmaceutical companies pretty much run our country.

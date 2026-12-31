@@ -2171,7 +2171,7 @@ I love studying God.
 Maybe, maybe. Are we really supposed to study God and the afterlife in this way? In other words, some people remember they used to say, well, if man had been meant to fly, he'd have wings. Well, if man had been meant to know what happens when he dies, he'd know. God would have us know.
 
 [01:51:38] Jeffrey Long:  
-Oh, Art, we're spiritual beings. We have connections with God. I think even before we came here, we will have connections with God when we're gone from here, I think it's our very predestiny. It's, I think it's very much our postdestiny. I think it's a part of studying who we really are. I mean, it's in the greatest sense of all. It's a scientific study of reality, and that's what's intriguing to me. I mean, we are all connected.
+Oh, Art, we're spiritual beings. We have connections with God. I think even before we came here, we will have connections with God when we're gone from here, I think it's our very predestiny. It's, I think it's very much our postdestiny. I think it's a part of studying who we really are. I mean, it's in the greatest sense of all. It's a scientific study of reality, and that's what's intriguing to me. I mean, we are all connected to God.
 
 [01:51:59] Art Bell:  
 So both of you, then never really have reservations about your field of study?

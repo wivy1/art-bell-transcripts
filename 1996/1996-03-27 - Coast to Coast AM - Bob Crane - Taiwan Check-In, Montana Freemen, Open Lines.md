@@ -1595,13 +1595,19 @@ Criminal what?
 Cynicism.
 
 [01:59:14] Art Bell:  
-There's no such charge, sir.
+There's no such charge.
 
 [01:59:17] Caller 12 (Mark):  
-They had to drag out of law book.
+Sir, they had to drag it out of a 1945 law book.
 
 [01:59:23] Art Bell:  
-There's criminal conspiracy, not cynicism. Cynicism, sir. You can't be charged for an attitude.
+There's criminal conspiracy, not cynicism.
+
+[01:59:26] Caller 12 (Mark):  
+I'm telling you.
+
+[01:59:26] Art Bell:  
+Cynicism, sir. You can't be charged for an attitude.
 
 [01:59:29] Caller 12 (Mark):  
 On the news on the radio, because I listen to talk radio, KSFO. Then they came out with this charge, and the reason I knew about it is because I just watched Leroy and his tape of his people up there talking about the financial instruments that they use to try and take back this country. And for the last two hours, I've been listening to you bash these guys, but you don't even know you don't even know about what law merchant is, and I'm sure you don't know the UCC code, and I'm sure you don't know that this country is based on not only commercial law, which is civil law, it's also based on common law, the right of the citizen to govern himself.
@@ -2430,13 +2436,31 @@ This is a group that does not represent the thinking of [unclear].
 All right, all right, all right, all right. Hold it, guys. One at a time.
 
 [02:36:11] Caller 18 (Charlie Liberal):  
-This is a group that, in no way, and I dare you, I dare you, get on the radio and say that the majority of the people in the state of Montana are in favor of this type of violent activity. That is a bunch of crap.
+This is a group that, in no way, and I dare you, I dare you, get on the radio and say that the majority of the people in the state of Montana are in favor of this type of violent activity. That is a bunch of crap. This is a-
 
 [02:36:24] Caller 19 (David):  
-The majority of people in Nazi Germany were in favor of the Nazi Party. They voted them in. Does that make the Nazi Party right?
+The majority of people in Nazi Germany was in favor of the Nazi Party. They voted them into office.
+
+[02:36:27] Caller 18 (Charlie Liberal):  
+This is a minority.
+
+[02:36:29] Caller 19 (David):  
+Does that make the Nazi Party right?
 
 [02:36:31] Caller 18 (Charlie Liberal):  
-It makes any group. Hold it. Any group. Does that make the Nazi Party right? The Nazi. Let me tell you something. The Nazi Party in this country, as long as they don't, as long as they don't, we're talking Nazi Germany, Adolf Hitler. As long as the Nazi Party in this country does not talk about violently overthrowing our system of government, the Nazi Party is welcome in this country, just like any other party. But when you start to talk about violently overthrowing our system and actually start making steps to do that, yes, your butt is going to get arrested and taken in, and you should get arrested.
+It makes any group. Hold it. Any group-
+
+[02:36:33] Caller 19 (David):  
+Does that make the Nazi Party right?
+
+[02:36:35] Caller 18 (Charlie Liberal):  
+The Nazi-let me tell you something. The Nazi Party in this country, as long as they don't, as long as they don't talk about violently over-
+
+[02:36:40] Caller 19 (David):  
+We're talking Nazi Germany, Adolf Hitler.
+
+[02:36:43] Caller 18 (Charlie Liberal):  
+As long as the Nazi Party in this country does not talk about violently overthrowing our system of government, the Nazi Party is welcome in this country, just like any other party. But when you start to talk about violently overthrowing our system and actually start making steps to do that, yes, your butt is going to get arrested and taken in, and you should get arrested.
 
 [02:37:05] Caller 19 (David):  
 They are talking about trying people under the Constitution for treason in common law courts, which the Constitution itself gives them a right to do. Show me in the Constitution where it says you can't.

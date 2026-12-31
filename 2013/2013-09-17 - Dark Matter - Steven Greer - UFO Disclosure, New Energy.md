@@ -215,7 +215,7 @@ Oh yeah,
 And actually began a countdown, started a countdown here in the U.S. and then I believe shut one down in the USSR at that time. And if that's not a threat-
 
 [00:52:18] Steven Greer:  
-Well, no. Actually, what happened is that they took 16, at least 16 intercontinental ballistic missiles at Minot, North Dakota, offline and rendered them non-launchable. Now the same thing was happening in the old Soviet Union, and the men we have several of these men who were at the facility in Minot, North Dakota, when this happened.
+Well, no. Actually, what happened is that they took 16, at least 16 intercontinental ballistic missiles at Minot, North Dakota, offline and rendered them non-launchable. Now the same thing was happening in the old Soviet Union, and the men we have several of these men who were at the facility in Minot, North Dakota, when this happened. We also ha-
 
 [00:52:42] Art Bell:  
 Do you know? Do you know where I heard that, Doctor? It was on years ago, 20/20.
@@ -568,16 +568,22 @@ Well, no, because they said no, it's real, but at the same time they said of cou
 And I've heard that, but I but who knows what to believe? I mean, both areas are, well, let's put it that way.
 
 [01:44:27] Steven Greer:  
-Well, I have folks who've been in.
+Well, I have folks who've been in these places.
 
 [01:44:28] Art Bell:  
 You can't go visit.
 
 [01:44:29] Steven Greer:  
-Well, no, you can. In fact, the air there are no roads into this particular area at Dugway, and the airspace over it's restricted and classified. So there you have it.
+Well, no, you can. In fact, the-
+
+[01:44:30] Art Bell:  
+No.
+
+[01:44:31] Steven Greer:  
+The air- there are no roads into this particular area at Dugway, and the airspace over it's restricted and classified. So there you have it.
 
 [01:44:39] Art Bell:  
-Haven't seen the signs that say lethal force authorized? You don't go past that.
+Have you seen the signs that say lethal force authorized? You don't go past that.
 
 [01:44:45] Steven Greer:  
 Oh, I know. Yeah, I've been out there, and you don't. And so obviously, you get the same thing in the outback of in you know at Pine Gap in Australia. In fact, I'm looking at a fantastic photograph of Pine Gap right now that a guy who worked there just sent to me last week, and you know what? What you find is that there are all these sort of facilities that don't get talked about a lot. And then, of course, you know, 40 years after the heyday of Area 51, which was back in the '60s, by the way, the government says, "Oh, well, it does exist." Well, yeah, okay. So by the time they acknowledge it, it's probably everything's been moved of any critical criticality.
@@ -654,7 +660,13 @@ And so, you know, I think if we look at this and get out of our own sort of narc
 Wait a minute. That's a synonym for exceptionalism, isn't it?
 
 [01:52:08] Steven Greer:  
-Well, no. I think we can be exceptional in a way that doesn't have to be stupid and narcissistic. And I think this is gets into, you know, what does real leadership consist of? By the way, this meeting I was at in the middle of the Pacific Ocean was a leadership conference for all these folks, and I said, here is the leadership that we need: people with the courage to disclose this information, lead the way to bring this out and figure out how to transition into a new economy. And I said, will it be easy? No. But you know, rebuilding after World War II wasn't easy. And so I think that it's a question of not only does it have to happen because the alternative is cataclysmic, in my view, but it needs to happen the sooner the better because the longer we put off this transition, the more difficult the landing is going to be. It's going to be harder and harder and harder, not easier. So I think that gets into the problem is that you know instead of you know you look in the 1920s there were about 2 billion people on the planet.
+Well, no. I think we can be exceptional in a way that doesn't have to be stupid and narcissistic.
+
+[01:52:13] Art Bell:  
+Okay.
+
+[01:52:13] Steven Greer:  
+And I think this is- gets into, you know, what does real leadership consist of? By the way, this meeting I was at in the middle of the Pacific Ocean was a leadership conference for all these folks, and I said, here is the leadership that we need: people with the courage to disclose this information, lead the way to bring this out and figure out how to transition into a new economy. And I said, will it be easy? No. But you know, rebuilding after World War II wasn't easy. And so I think that it's a question of not only does it have to happen because the alternative is cataclysmic, in my view, but it needs to happen the sooner the better because the longer we put off this transition, the more difficult the landing is going to be. It's going to be harder and harder and harder, not easier. So I think that gets into the problem is that you know instead of you know you look in the 1920s there were about 2 billion people on the planet.
 
 [01:53:09] Art Bell:  
 Right.
@@ -850,10 +862,10 @@ All right, let me ask you what everybody asks about this, and that is that okay,
 Well, you know, it was funny. That's what Larry King asked me, and I said, look, first of all, whose White House? You know, the one in Bogota, Colombia, or the one in Washington D.C.
 
 [02:19:34] Art Bell:  
-All right,
+What- Yeah, whatever.
 
 [02:19:35] Steven Greer:  
-Number one, number two, they'd be blown out of the sky. Number three, I think.
+All right. Number one, number two, they'd be blown out of the sky. Number three, I think that-
 
 [02:19:42] Art Bell:  
 No, hold on. How do we blow them out of the sky? They cross dimensions to get here. Surely, you know, one of our hellfires or whatever we're going to use probably isn't going to work.

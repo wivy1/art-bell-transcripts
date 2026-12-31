@@ -488,7 +488,7 @@ I I didn't I didn't want to make it through it. See, what I kept hoping, I refus
 So you wanted to go?
 
 [00:52:17] Dannion Brinkley:  
-Absolutely. You know, people don't understand. This is a job. We come and we do it. Our responsibility now is to help change the world. Remember that in Saved by the Light, which I detailed the prophecies, the future, just with the banking. This commercial that you, the two commercial that you just did, it's a wonderment about you, Art Bell. You have some of the best commercials because. Do you realize that the United States government has a bill before Congress that literally, it's called the Kessenbaum Kennedy Bill.
+Absolutely. You know, people don't understand. This is a job. We come and we do it. Our responsibility now is to help change the world. Remember that in Saved by the Light, which I detailed the prophecies, the future, just with the banking. This commercial that you, the two commercial that you just did, it's a wonderment about you, Art Bell. You have some of the best commercials because. Do you realize that the United States government has a bill before Congress that literally, it's called the Kassenbaum-Kennedy bill.
 
 [00:52:52] Art Bell:  
 Yes,
@@ -791,7 +791,13 @@ Oh yeah.
 Yes. Well, the Brookings Report suggested that it would be horrible that if
 
 [01:15:47] Dannion Brinkley:  
-Religion would collapse, governments would collapse.
+Religion would collapse.
+
+[01:15:49] Art Bell:  
+Yes, if-
+
+[01:15:49] Dannion Brinkley:  
+Governments would collapse.
 
 [01:15:50] Art Bell:  
 That's right.
@@ -803,7 +809,7 @@ Institutions would collapse.
 That's right.
 
 [01:15:52] Dannion Brinkley:  
-Well, I think that's a thrilling idea, Art. I'm sick of tired of the lying dogs myself. I can't wait. I'm so excited because what happens if the government collapses, Art? You know what you'll do? You'll go next door. Well, maybe not you, Art, because you hide out in the desert.
+Well, I think that's a thrilling idea, Art. I'm sick and tired of the lying dogs myself. I can't wait. I'm so excited because what happens if the government collapses, Art? You know what you'll do? You'll go next door. Well, maybe not you, Art, because you hide out in the desert.
 
 [01:16:09] Art Bell:  
 Yes, I do.
@@ -1229,7 +1235,7 @@ I have one completely built, and I you know I had till ninety two in the book. Y
 Yes.
 
 [01:44:46] Dannion Brinkley:  
-I have one completely built. I'm still working on the chamber, but I can't figure out what it does. And you know, even when it came from the other side here, I still want to make sure it's just right. Now I've taken people through it that are terminal, and I usually take them and the primary caregiver. I'm waiting for the research paradigm protocol before I really jump out and start running.
+I have one completely built. I'm still working on the chamber, but I can't figure out what it does. And you know, even when it came from the other side here, I still want to make sure it's just right. Now I've taken people through it that are terminal, and I usually take them and the primary caregiver. I'm waiting for the research paradigm protocol before I really jump out and start ranting and raving about-
 
 [01:45:09] Art Bell:  
 So, in other words, it's going to be a while before you can put out a sign saying over two billion served.
@@ -1319,16 +1325,16 @@ Thank you for taking my call, and thank you for bringing this to the air.
 You bet.
 
 [01:51:54] Caller 4:  
-And my question is: first of all, we didn't get on with any visions that he might have had, any prophecy, anything that's going to come about. And I wanted to cover that if we get time. And second of all, I'd like to ask you, Mr. Brinkley. I'm involved right now in a group in our area. In we live up here in the forest, and we're very concerned about the direction that this has taken. And I've lived here in the area for many years, and have seen the forest practically disappear. And it was the new sessions act that was just recently passed. You know, Mister Clinton gave sold the land for a dollar to destroy the entire virgin timber.
+And my question is: first of all, we didn't get on with any visions that he might have had, any prophecy, anything that's going to come about. And I wanted to cover that if we get time. And second of all, I'd like to ask you, Mr. Brinkley. I'm involved right now in a group in our area. In we live up here in the forest, and we're very concerned about the direction that this has taken. And I've lived here in the area for many years, and have seen the forest practically disappear. And it-
+
+[01:52:25] Dannion Brinkley:  
+Yeah, with the new sessions act that was just recently passed. You know, Mister Clinton gave-sold the land for a dollar to destroy the entire virgin timber.
 
 [01:52:35] Caller 4:  
-That's right, and we're seeing that because we live here in it, and I've lived here in it for a long time, and I'm very concerned in it, and it wrenches me deep in my heart.
+That's right, and we're seeing that because we live here in it, and I've lived here in it for a long time, and I'm very concerned in it, and it wrenches me deep in my heart to see this happen.
 
 [01:52:46] Dannion Brinkley:  
-Well, I can tell you something.
-
-[01:52:47] Dannion Brinkley:  
-That is just another part about what is happening to everybody. James Redfield, I've been, because see, I get involved in it. I don't hide from these things. There is a group that is in Washington D.C. I'm working with James Redfield and Steven Seagal of the Action Heroes.
+Well, I can tell you something. That is just another part about what is happening to everybody. James Redfield, I've been, because see, I get involved in it. I don't hide from these things. There is a group that is in Washington D.C. I'm working with James Redfield and Steven Seagal of the Action Heroes.
 
 [01:53:05] Art Bell:  
 Oh yes,

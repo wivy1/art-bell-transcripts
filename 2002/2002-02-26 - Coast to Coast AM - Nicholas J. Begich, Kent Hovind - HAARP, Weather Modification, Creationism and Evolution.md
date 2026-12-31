@@ -14,7 +14,13 @@ Hello, how are you doing?
 I'm okay, boy. Thanks for coming on. You know, last minute here. Doctor, I happened upon some information today. We've been discussing HAARP quite a bit lately because of the weather changes that are going on. There's some pretty severe, weird weather changes going on all over the globe, actually, right now. And so there's been a lot of discussion about HAARP and what it's, what kind of status is it in, Doctor? Is it true? There's word on the internet that HAARP has gone to full power. What do you know?
 
 [00:06:05] Nicholas J. Begich:  
-That is not entirely correct. Okay. Because I know that the contracts for doing that actually were in negotiations in the fall, and it was reported in a MSNBC story that ran the very end of November in connection with the war in Afghanistan. Because they were talking about using earth penetrating tomography, one of the uses of HAARP in that instance. Probably you could say it's probably been tested at full power for how it's currently configured.
+That is not entirely correct.
+
+[00:06:08] Art Bell:  
+Okay.
+
+[00:06:08] Nicholas J. Begich:  
+Because I know that the contracts for doing that actually were in negotiations in the fall, and it was reported in a MSNBC story that ran the very end of November in connection with the war in Afghanistan. Because they were talking about using earth penetrating tomography, one of the uses of HAARP in that instance. Probably you could say it's probably been tested at full power for how it's currently configured.
 
 [00:06:32] Art Bell:  
 Ah.
@@ -416,10 +422,28 @@ Do you think it's related to the weather?
 Not necessarily. You asked Father Malachi Martin on, you know, what, what, what? How are you to know it's the end times? And this is out there. It's probably wrong, but he said you'd see it up in the sky. And ever since then, I've been looking up in the sky. I also connected it to right after the Phoenix sighting and that first experiment. Then we had these things, and then I started thinking, well, if he wanted to use some kind of a plasma space weapon and then get close to a spaceship and not be able to hit it like those videos from the space shuttle where they missed it. If you shot something right next to one, and there was metallic particles, you could screw up the whole magnetic theory of how those things, you know, how spaceships float around. So it could be part of Star Wars. It's probably part of weather. It's probably not anything more significant than that. I'm not sure.
 
 [00:34:04] Art Bell:  
-I mean, I don't know. It's anybody's guess these days what it is. Anybody's guess. It could be, as he points out, it could be something to do with Star Wars technology. It could be chemical for reasons of vaccination. It could be weather related. Could it be our imaginations? You know there are people who believe that. There are people who believe that the whole chemtrail issue is nothing but our imagination. So that's worth some examination. Whether you believe all of this could be a mass hallucinatory type of thing, where we all become convinced that what we're seeing in our skies today is not like what we used to see. Now that allegation is being made. I mean that it's some sort of mass hysterical, paranoid delusion that some people are having that chemtrails are not any different than contrails. That it's all product of an overactive imagination. I want to think about that. West of the Rockies, you are on the air. Good morning. Hello, hello. Turn your radio off, please. Hold on. I will hold on. Have it close so you can turn it off right away, folks, when you're on the air, because we have a delay and it's very confusing.
+I mean, I don't know. It's anybody's guess these days what it is. Anybody's guess. It could be, as he points out, it could be something to do with Star Wars technology. It could be chemical for reasons of vaccination. It could be weather related. Could it be our imaginations? You know there are people who believe that. There are people who believe that the whole chemtrail issue is nothing but our imagination. So that's worth some examination. Whether you believe all of this could be a mass hallucinatory type of thing, where we all become convinced that what we're seeing in our skies today is not like what we used to see. Now that allegation is being made. I mean that it's some sort of mass hysterical, paranoid delusion that some people are having that chemtrails are not any different than contrails. That it's all product of an overactive imagination. I want to think about that. West of the Rockies, you are on the air. Good morning.
 
-[00:35:35] Caller 3:  
-Okay. Oh, good. I'll listen to you and Dr. Begich, and I'm an old hand anyway. Anyway, he was talking about something about Loctite not being used on lock nuts, probably bolts. Okay. And he was talking about arcing. Well, you being an old transmitter man, you know that arcing usually occurs because you don't have a match between your
+[00:35:24] Caller 3:  
+Hello.
+
+[00:35:25] Art Bell:  
+Hello. Turn your radio off, please.
+
+[00:35:27] Caller 3:  
+Yeah, hold on.
+
+[00:35:28] Art Bell:  
+I will hold on. Have it close so you can turn it off right away, folks, when you're on the air, because we have a delay and it's very confusing. Okay.
+
+[00:35:36] Caller 3:  
+Off.
+
+[00:35:37] Art Bell:  
+Good.
+
+[00:35:37] Caller 3:  
+I was listening to you and Dr. Begich, and I'm an old ham anyway. Anyway, he was talking about something about Loctite not being used on lock nuts, probably bolts. Okay. And he was talking about arcing. Well, you being an old transmitter man, you know that arcing usually occurs because you don't have a match between your
 
 [00:36:03] Art Bell:  
 That's correct.
@@ -611,7 +635,13 @@ Well, it does say there was no death until Adam sinned. The reason we have death
 Adam was then no different than any of the rest of us.
 
 [00:45:55] Kent Hovind:  
-Oh yeah, I'd have blown it too. But then the Bible says Adam was the first man. First Corinthians 15:45 tells us that, and it says Adam was 130 when his son was born. Right. That's in Genesis 5.
+Oh yeah, I'd have blown it too. But then the Bible says Adam was the first man. First Corinthians 15:45 tells us that, and it says Adam was 130 when his son was born.
+
+[00:46:06] Art Bell:  
+Right.
+
+[00:46:06] Kent Hovind:  
+That's in Genesis 5.
 
 [00:46:07] Art Bell:  
 Right.
@@ -1049,7 +1079,13 @@ Right.
 Well, there's no evidence for that whatsoever. There, nothing that could be tested scientifically. After that, if the Big Bang theory is true, the chemicals would have to evolve because, according to their theory, you know, the Big Bang produced hydrogen.
 
 [01:08:03] Art Bell:  
-But they say they can still hear the echoes of the Big Bang. No, that's what the scientists say.
+But they say they can still hear the echoes of the Big Bang.
+
+[01:08:07] Kent Hovind:  
+No, they-
+
+[01:08:07] Art Bell:  
+That's what the scientists say.
 
 [01:08:08] Kent Hovind:  
 No, well, not all scientists, for one thing. Okay, they can see a background radiation of a three degrees Kelvin that they are assuming is evidence for the Big Bang.
@@ -1610,7 +1646,13 @@ And the insects are made on day five, and they pollinate plants.
 Okay. One more. This is Kevin in Boise, Idaho, asked kind of an interesting question. If Earth is so young, Doctor, then how come we can see stars a million light years away?
 
 [01:33:19] Kent Hovind:  
-Sure, good question. In that little book we give out, there's an answer to that, or on my website under Frequently Asked Questions about the Starlight. I'll give you the shortened version here now. Okay. The you cannot measure the distance to a star beyond about 100 light years with parallax trigonometry, and I taught trig and science for years. The stars probably are billions of light years away. There's no question. Okay, but we just can't measure it. And I love you out there where you live in the desert, especially looking up at the stars in the dark night.
+Sure, good question. In that little book we give out, there's an answer to that, or on my website under Frequently Asked Questions about the Starlight. I'll give you the shortened version here now.
+
+[01:33:28] Art Bell:  
+Okay.
+
+[01:33:29] Kent Hovind:  
+The- you cannot measure the distance to a star beyond about 100 light years with parallax trigonometry, and I taught trig and science for years. The stars probably are billions of light years away. There's no question. Okay, but we just can't measure it. And I love you out there where you live in the desert, especially looking up at the stars in the dark night.
 
 [01:33:46] Art Bell:  
 Oh, you bet!
@@ -2300,7 +2342,7 @@ Okay, let me just put it like this. There are about 8,000 different kinds of ani
 No, there's more than that.
 
 [02:09:07] Kent Hovind:  
-Well, about your thinking.
+Well, by your thinking. But-
 
 [02:09:09] Caller 12:  
 Well, no, I'm saying creatures that move along the ground, birds in the air. There are 9,000 species of birds.
@@ -2312,7 +2354,19 @@ There you go with your species again. Here's your whole problem.
 Birds are mentioned specifically. There's 9,000.
 
 [02:09:20] Art Bell:  
-Even if we confined it to what the doctor is talking about, 8,000 species. We could do a quick calculation on the ark size and it's 450 feet. Yeah, I just... long boat. Yeah, I just...
+Even if we confined it to what the doctor is talking about, 8,000 species. We could do a quick calculation on the ark size and-
+
+[02:09:28] Caller 12:  
+It's 450 feet.
+
+[02:09:30] Art Bell:  
+Yeah, I just-
+
+[02:09:30] Caller 12:  
+Long boat.
+
+[02:09:31] Art Bell:  
+Yeah, I just-
 
 [02:09:32] Kent Hovind:  
 450 feet is based on the Israeli or the Jewish cubit.
@@ -2543,7 +2597,13 @@ Okay,
 Is that something the Bible says?
 
 [02:18:20] Kent Hovind:  
-I think that would be true. There's some- God is good, but our understanding of what may be good, what may be bad, you know, may be different. A lot of times, God gets blamed for things that He didn't do. You know, if you get drunk and come and beat your wife, that's not God's fault. Right. There's a lot of suffering in the world. You know, God gets blamed for, or Satan gets blamed for, and neither one did it. The people did it. You know.
+I think that would be true. There's some- God is good, but our understanding of what may be good, what may be bad, you know, may be different. A lot of times, God gets blamed for things that He didn't do. You know, if you get drunk and come home and beat your wife, that's not God's fault.
+
+[02:18:36] Caller 13 (Matt):  
+Right.
+
+[02:18:37] Kent Hovind:  
+There's a lot of suffering in the world that, you know, God gets blamed for, or Satan gets blamed for, and neither one did it. The people did it. You know.
 
 [02:18:42] Caller 13 (Matt):  
 Yeah, I'm not too schooled in the Bible, but I somehow that saying stuck in my head. Those three things: all good, all knowing, and all powerful.
@@ -2828,7 +2888,13 @@ Well, I mean, but there is a theory that the salinity and the other factors, alo
 Well, that's a theory that ought to be taught in a private school at Texas. Okay, not a taxpayer expense.
 
 [02:28:20] Caller 16:  
-You may very well be correct. We have we may be created, but we you let's go back to that you spoke about that gentleman about the soybean. You know, he said he had two different types of soybeans, but yet you know he spoke even the soybean. Right. That in my opinion is evolution. You know, evolving from one
+You may very well be correct. We have we may be created, but we you let's go back to that you spoke about that gentleman about the soybean. You know, he said he had two different types of soybeans, but yet you know he spoke even the soybean.
+
+[02:28:39] Kent Hovind:  
+Right.
+
+[02:28:39] Caller 16:  
+That in my opinion is evolution. You know, evolving from one
 
 [02:28:43] Art Bell:  
 Being to another.

@@ -23,10 +23,10 @@ Since we talked last,
 Well, there have been a few more cases, but there's really been a very large resurgence of cases since about June of 2001. Before that, our institute was getting them at maybe one or two per year, and since June of 2001, we've had over 20 reports, which is a dramatic increase.
 
 [00:05:32] Art Bell:  
-All right. Well, as people listen to what you're about to say, I want them to bear in mind this possible explanation of you know satanic doings causing this, because some of the evidence that you're about to present seems to contradict that possibility. But you go right ahead and tell us about yeah.
+All right. Well, as people listen to what you're about to say, I want them to bear in mind this possible explanation of you know satanic doings causing this, because some of the evidence that you're about to present seems to contradict that possibility. But you go right ahead and tell us about-
 
 [00:05:51] Colm A. Kelleher:  
-Well, the element of ritual that I was talking about, I think, is very much present in some of these cases, but in terms of satanic ritual, we're very skeptical about whether or not satanic
+Yeah, well, the element of ritual that I was talking about, I think, is very much present in some of these cases, but in terms of satanic ritual, we're very skeptical about whether or not satanic
 
 [00:06:08] Art Bell:  
 Oh?
@@ -98,10 +98,10 @@ They never saw the dog again. Now this was not just a kind of a wild dog that hu
 I've heard. It seems like I've heard the story before, but I had never heard that.
 
 [00:09:39] Colm A. Kelleher:  
-You may have, but because it was one of the more bizarre cases, because the ranchers looked around at the direction, you know, that the heeler was focused on. So they noticed that the one of the cows was running in a very kind of frantic manner, back and forth from one spot in the middle of the field towards the fence line and then back again. So they started coming back to investigate, and to cut a long story short, they walked back and they found that the calf that they had just tagged. Now remember, they have they had very good memory in terms of the kinds of coloring on the calf. Well,
+You may have, but because it was one of the more bizarre cases, because the ranchers looked around at the direction, you know, that the heeler was focused on. So they noticed that the one of the cows was running in a very kind of frantic manner, back and forth from one spot in the middle of the field towards the fence line and then back again. So they started coming back to investigate, and to cut a long story short, they walked back and they found that the calf that they had just tagged. Now remember, they have they had very good memory in terms of the kinds of coloring on the calf.
 
 [00:10:19] Art Bell:  
-They had just done the tag.
+Well, they had just done the tag, so-
 
 [00:10:20] Colm A. Kelleher:  
 They had just done it 45 minutes previously.
@@ -644,10 +644,10 @@ Nano nanotubes.
 Yeah.
 
 [00:55:43] Art Bell:  
-Synapse. Are these the? These are inside?
+Synapse? Are these the-
 
-[00:55:46] Joyce Hawkes:  
-They're inside the nerve cell.
+[00:55:45] Joyce Hawkes:  
+These are inside. They're inside the nerve cell.
 
 [00:55:48] Art Bell:  
 Inside the nerve cell.
@@ -1028,16 +1028,22 @@ No, not for me.
 So. Here you are, back in your body, and the pain of the real world suddenly crashes in. I'm sure.
 
 [01:14:50] Joyce Hawkes:  
-Yep, I have a big gash on my head, but the blood all over the top of my head is dry. This was not like a 2-second flash.
+Yep, I have a big gash on my head,
+
+[01:14:52] Art Bell:  
+Yeah.
+
+[01:14:52] Joyce Hawkes:  
+But the blood all over the top of my head is dry. This was not like a 2-second flash.
 
 [01:14:58] Art Bell:  
-Oh, so how long dry, huh?
+Oh, so how long- Dry, huh?
 
 [01:15:01] Joyce Hawkes:  
 Yeah.
 
 [01:15:01] Art Bell:  
-Oh my.
+Oh my, my. So-
 
 [01:15:02] Joyce Hawkes:  
 All matted and yucky and.
@@ -1607,10 +1613,22 @@ It's a lot of cells.
 All starting from one, and they all work together pretty well, which is just astonishing. So, if you're affecting something in the body to heal, you must ultimately affect the cells. And since the cells have the flux of both quantum and macro effects, it just- I mean, that to me just fits for energies that human beings can generate or can transmit to be able to affect cells for healing.
 
 [01:54:33] Art Bell:  
-It just seems that, given the power, you would be particularly adept at this with the understanding of cellular biology that you had going into this. You would be a particularly interesting candidate to acquire this. I guess we'll call it a power. What do you call it?
+It just seems that, given the power, you would be particularly adept at this with the understanding of cellular biology that you had going into this. You would be a particularly interesting candidate to acquire this. I guess we'll call it a power.
+
+[01:54:51] Joyce Hawkes:  
+Mm-hmm.
+
+[01:54:52] Art Bell:  
+What do you call it?
 
 [01:54:55] Joyce Hawkes:  
-A gift. Yeah, it is a power. I think, and it's a gift.
+A gift.
+
+[01:54:56] Art Bell:  
+A gift.
+
+[01:54:56] Joyce Hawkes:  
+Yeah, it is a power, I think, and it's a gift.
 
 [01:54:59] Art Bell:  
 It's yeah.
@@ -2039,7 +2057,7 @@ All right, fine.
 I've got a question. I've been doing this, you know, almost all my life, and I'm close to 60. And in the last couple of years, what's been happening with me is that I've actually, like, in my mind's eye, been seeing the internals of people's problems in their particular organ. Doesn't matter what it is, you know, and actually seeing it down on a cellular level. And some information that kind of intuitively came to me was that basically the energy is like light, but that light is like binary information on a cellular level. And what it's attempting to do is to bring harmony and balance back into that individual at all levels, but specifically at a cellular level. So my question is, as you've been going on, have you been has have things been changing in you where you've been seeing more detail or knowing more about it?
 
 [02:23:17] Art Bell:  
-Okay, that's a really good question. I'm going to go ahead and disconnect you and not hold you over since you're in Australia, and we will ask the question about detail and whether the resolution has been improving, as this gift has been exercised. Very, very good question. We'll do that after the bottom of the hour break. I'm Art Bell. This is Coast to Coast AM from the High Desert, a little town called
+Okay, that's a really good question. I'm going to go ahead and disconnect you and not hold you over since you're in Australia, and we will ask the question about detail and whether the resolution has been improving, as this gift has been exercised. Very, very good question. We'll do that after the bottom of the hour break. I'm Art Bell. This is Coast to Coast AM from the High Desert, a little town called Pahrump.
 
 [02:24:50] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -2347,8 +2365,11 @@ Hello, Joan.
 [02:41:21] Caller 10 (Joan):  
 Yay for the women! Right on, International Women's Day. Doctor Hawkes, first of all, I wanted to thank you for who you are. I'm a little nervous, so please excuse me. I have epilepsy, and other than the obvious negative effects of having grand mal seizures, the disorder has brought some gifts of a higher consciousness, a sensitivity to things that are somewhat unseen, and an ability to help people connect with their spirits. I don't want to lose those gifts, but at the same time, the drugs they give me to control my grand mal seizures are really heavy, and I know they're harming my body, especially my brain and my liver. I'm not sure how to deal with the epilepsy and still do what I know I'm supposed to be doing.
 
+[02:42:17] Art Bell:  
+Mm-hmm.
+
 [02:42:17] Joyce Hawkes:  
-Keep the gift.
+Oh, keep the gift. Mm-hmm.
 
 [02:42:18] Caller 10 (Joan):  
 Any ideas?

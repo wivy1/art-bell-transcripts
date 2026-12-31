@@ -1054,7 +1054,13 @@ And he's also a rocket scientist. That's absolutely correct. But we also know yo
 Very true.
 
 [00:51:52] Caller 1:  
-And when you have antimatter meet real matter, you have 100% conversion of energy.
+And when you have antimatter meet real matter, you have
+
+[00:51:55] Preston Nichols:  
+Boom!
+
+[00:51:55] Caller 1:  
+100% conversion of energy.
 
 [00:51:58] Art Bell:  
 Right. That's not good.
@@ -1063,13 +1069,13 @@ Right. That's not good.
 Well, it may not be good.
 
 [00:52:01] Preston Nichols:  
-That can be quite useful.
+If you can tap it, that can be quite useful.
 
 [00:52:03] Caller 1:  
 But it can be quite useful. And the fact of the matter is that you have an unlimited power source.
 
 [00:52:10] Preston Nichols:  
-Very true.
+Mm-hmm. Very true.
 
 [00:52:10] Caller 1:  
 When you consider the basic equation of E is equal to mc squared.
@@ -2438,7 +2444,13 @@ Well, I don't know. Is it worth pointing out? Is it really worth you know, ad na
 Probably machetes.
 
 [01:54:45] Art Bell:  
-Machete wounds. Yeah, that's right. So if you want to kill, you're going to find a way to kill, even if it's by the tens or hundreds of thousands, gun or no gun. It's human behavior, and I get so tired of preaching that.
+Machete wounds.
+
+[01:54:46] Caller 22 (Gary):  
+Yeah.
+
+[01:54:47] Art Bell:  
+That's right. So if you want to kill, you're going to find a way to kill, even if it's by the tens or hundreds of thousands, gun or no gun. It's human behavior, and I get so tired of preaching that. But-
 
 [01:55:00] Caller 22 (Gary):  
 Yeah, you know, and it would just create a black market in the United States if they eradicated guns.
@@ -3000,13 +3012,13 @@ That's classic. I mean, that poor Marine is the epitome of grace under pressure.
 Oh man, you've got that right.
 
 [02:23:41] Caller 32 (Rob):  
-You know, it's hard to salute somebody in golf shoes.
+I mean, you know, it's hard to salute somebody in golf shoes.
 
 [02:23:44] Art Bell:  
-Yeah, but
+Yeah.
 
 [02:23:45] Caller 32 (Rob):  
-Just will and take them serious.
+But you just- let alone take them serious.
 
 [02:23:47] Art Bell:  
 I mean, doing the Marine thing. God bless the Marines. But he was standing there stiff boy in that salute, and it was like the president himself was right there.
@@ -3241,7 +3253,7 @@ With Dian Parkinson.
 Yeah, allegedly, and she is going to sue him. Is that right?
 
 [02:34:01] Caller 35 (Doctor Democrat):  
-No, allegedly, what she said was that he's guilty of sexual harassment, and he says he didn't do it. And Bob Barker understands that if he doesn't tell the truth.
+No, allegedly, what she said was that he's guilty of sexual harassment, and he says he didn't do it. And Bob Barker understands that if he doesn't tell the truth, he's going to have-
 
 [02:34:11] Art Bell:  
 Well, now wait a minute, wait a minute, wait a minute. I heard the word affair, right?
@@ -3249,8 +3261,8 @@ Well, now wait a minute, wait a minute, wait a minute. I heard the word affair, 
 [02:34:15] Caller 35 (Doctor Democrat):  
 Right. That's what Barker said.
 
-[02:34:17] Art Bell:  
-Affair. Well, okay, an affair is not sexual harassment.
+[02:34:16] Art Bell:  
+Affair. Affair. Well, okay, an affair is not sexual harassment.
 
 [02:34:21] Caller 35 (Doctor Democrat):  
 No, she accused him of sexual harassment.
@@ -3738,10 +3750,10 @@ You guys.
 You're the one who is. You're the one who is calling on government time and government expense, not myself.
 
 [02:49:49] Caller 38 (Charlie, Big C):  
-Well, I mean, paid vacation
+Well, I mean, paid vacation and government expense.
 
-[02:49:51] Caller 41:  
-And government expense. When I work for private enterprise,
+[02:49:50] Caller 41:  
+I'm doing this in the middle of the night on my own dime. When I work for private enterprise,
 
 [02:49:55] Caller 38 (Charlie, Big C):  
 I'm still doing my job. But let's not make me the issue. The issue.
@@ -3750,7 +3762,13 @@ I'm still doing my job. But let's not make me the issue. The issue.
 Hold it. My tax dollars are being spent to go ahead and let you call.
 
 [02:50:04] Caller 38 (Charlie, Big C):  
-Yeah. Talk show. That's the way life goes, buddy. But let me just let me just let me just say let me just say something. You will wind up on the ash heap of history. And you want to know something? You guys deserve it because what you guys are doing, you guys are responsible for the blood on the street.
+Yeah.
+
+[02:50:04] Caller 41:  
+A talk show?
+
+[02:50:05] Caller 38 (Charlie, Big C):  
+That's the way life goes, buddy. But let me just let me just let me just say let me just say something. You will wind up on the ash heap of history. And you want to know something? You guys deserve it because what you guys are doing, you guys are responsible for the blood on the street.
 
 You guys are responsible for the disorder. We're trying to do something about it. We're going to succeed in that. You guys will eventually-
 

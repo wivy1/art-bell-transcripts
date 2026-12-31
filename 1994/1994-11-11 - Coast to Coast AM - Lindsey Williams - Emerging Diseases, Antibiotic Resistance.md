@@ -113,7 +113,13 @@ Do you hold with that theory, or do you think it is HIV, positive agent?
 It's so new, his theory. Until I'm not quite sure. I have read some articles on it, but I'm not quite sure which way to believe. I do know that there is, according to the International AIDS Conference in Berlin, Germany, which was held on June the 9th, 1993, and I took it right from their minutes. There is a cure for AIDS, and they know it, but you can't make money off of the cure that they give.
 
 [00:11:00] Art Bell:  
-Well, what is it? Don't hold us in suspense. What cure is AIDS?
+Well, what is it? Don't hold us in suspense. What-
+
+[00:11:02] Lindsey Williams:  
+Okay.
+
+[00:11:02] Art Bell:  
+What cures AIDS?
 
 [00:11:03] Lindsey Williams:  
 Here it is. I'll read it verbatim, right out of the minutes of the International AIDS Conference, Berlin, Germany, June 9th, 1993.
@@ -947,7 +953,13 @@ Okay, I'm calling about my mother. She has been doctoring with Guillain-Barré a
 There again, I am going to have to beg out, mainly because I deal strictly with the new mutated microbial mutations, and to since I'm not an MD, to say that I know about a certain particular product.
 
 [01:21:36] Art Bell:  
-All right, all right. My line. Caller, listen on the air, though. Your point suggests a question. What is the function of steroids? Steroids, I know, build things up, possibly at the expense of something or another. What does steroids do, Lindsey?
+Uh-huh. Right. All right.
+
+[01:21:38] Lindsey Williams:  
+That's not my line.
+
+[01:21:39] Art Bell:  
+Caller, listen on the air, though. Your point suggests a question. What is the function of steroids? Steroids, I know, build things up, possibly at the expense of something or another. What does steroids do, Lindsey?
 
 [01:21:59] Lindsey Williams:  
 There again, I'm going to have to beg off because we're dealing with a particular product.
@@ -1150,7 +1162,7 @@ Congratulations, Ron.
 Yeah, thank you. One thing in regards to that for the audience,
 
 [01:35:23] Art Bell:  
-Colin, I want to ask a question.
+Caller, I want to ask a question.
 
 [01:35:25] Caller 8 (Ron):  
 Sure.
@@ -1219,7 +1231,7 @@ Hello, Mr. Williams. I'm familiar with your works out of Seattle, Washington Pre
 Yes.
 
 [01:37:40] Caller 9:  
-And I did was on the last cell phone. I also had my melatonin taken out in the last year through the Helen Husband's Institute, notified me a doctor in Seattle. But the one thing that I would like to ask you is if you could comment on oxygen-ozone therapy and some of the works by Ed McCabe.
+And I did was on the last cell phone. I also had my amalgam fillings taken out in the last year through the Hal Huggins Institute, notified me a doctor in Seattle. But the one thing that I would like to ask you is if you could comment on oxygen-ozone therapy and some of the works by Ed McCabe.
 
 [01:37:59] Art Bell:  
 All right, there it is. That oxygen-ozone therapy that 60 Minutes tried to expose not long ago. What do you think of that, Lindsey?
@@ -1323,7 +1335,7 @@ I have a question because I've often- I have chronic fatigue syndrome, and then 
 That is a really good question, ma'am. Lindsey, there are a lot of blankety blank syndromes appearing these days. A lot of people tend to say, "Well, these people are faking it, or it's a bunch of baloney." Chronic fatigue-we'll call it chronic laziness-and there is no real disease. Is there a real disease? Do you think, Lindsey?
 
 [01:43:52] Lindsey Williams:  
-Oh, they definitely are faking it. There's no question about it, but that it's real. And when you break down the immune system to the point that we have in the world today, then eat the foods that we're eating that don't have the nutrient, then breathe in the pollutants that you would have in downtown Seattle, and I was just recently there, by the way. What do we expect?
+Oh, they definitely aren't faking it. There's no question about it but that it's real. And when you break down the immune system to the point that we have in the world today, then eat the foods that we're eating that don't have the nutrient, then breathe in the pollutants that you would have in downtown Seattle, and I was just recently there, by the way. What do we expect?
 
 So, our environment today has created a catastrophe, but of course there are many supplements that you can help to relieve that, and your local health food store can probably help you.
 
@@ -1334,10 +1346,10 @@ We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art
 Here again I am. Back to Lindsey in just a moment. We're trying to take care of our commercial obligations here, so we can sort of proceed uninterrupted. We're talking about new diseases. It is pretty scary stuff, and basically, Lindsey contends that antibiotics, population, the use of toxins, and all the rest of it is breaking down our immune systems, and that soon something is liable to come along, and frankly, will take us out. And we'll get back to Lindsey in just just moment. All right, here's where we'll plug your book and your tape. Now, you've written a book called "You Can Live," and you have a videotape that presumably goes into all the things you're talking about. Correct?
 
 [01:45:42] Lindsey Williams:  
-That is correct,
+That is correct, Art.
 
 [01:45:44] Art Bell:  
-Doc. All right, how do they get your book and/or slash videotape?
+All right, how do they get your book and/or slash videotape?
 
 [01:45:48] Lindsey Williams:  
 Well, I would like to give the book away tonight.
@@ -1352,7 +1364,13 @@ That's correct.
 I said, give it, Lindsey. Lindsey, Lindsey. Well, we need to talk about this for a second. There are more people out there than you know of that you know, Lindsey. And you better be very careful about what you offer here. Are you sure you want to do that?
 
 [01:46:07] Lindsey Williams:  
-When a person buys the videotape, okay. I would like to make a gift. Now, this is not a pocket-sized book. This is a library shelf-size, full-length book of two hundred something pages. It's quite interesting. A moment ago, my wife walked in and she said, "Boy," she said, "this is really getting heavy tonight." She said, "Can't you tell something jovial?" Well, I know we don't usually tell jokes on the air, but this is not a joke. I would like to give you a copy of my book, "You Can Live," because I feel such. Okay, let me go a step further.
+When a person buys the videotape,
+
+[01:46:10] Art Bell:  
+Okay.
+
+[01:46:10] Lindsey Williams:  
+I would like to make a gift. Now, this is not a pocket-sized book. This is a library shelf-size, full-length book of two hundred something pages. It's quite interesting. A moment ago, my wife walked in and she said, "Boy," she said, "this is really getting heavy tonight." She said, "Can't you tell something jovial?" Well, I know we don't usually tell jokes on the air, but this is not a joke. I would like to give you a copy of my book, "You Can Live," because I feel such. Okay, let me go a step further.
 
 My videotape is not copywritten. Now, this may also startle you, and I'm begging those in the listening audience when you get the videotape to copy it, send it to as many friends as you can, send it all over the country. I don't have time for greed because we're living too close to the danger zone, and it is a full one-hour documentary on deadly new diseases.
 
@@ -1484,7 +1502,13 @@ Yes, and I would always say agree with your- listen to your doctor. I would neve
 All right, but but Lindsey, yeah, let me lay it out on the table here. You say always listen to your dentist, always listen to your doctor, and it sounds to me like that's one of those things that you feel like you've got to say, and that if I really caught you in private and you and I were sitting around having a beer or something, you'd tell me doctors are full of absolute crap and you shouldn't listen to anything they say at all. Now, am I right or wrong?
 
 [01:56:11] Lindsey Williams:  
-You're right. Right, really, I- that of statement would could be construed a lot of ways negatively. I would say this: listen to your doctor; he knows your system. But at the same time, go find an alternative method of doing it. And they are out there.
+You're right.
+
+[01:56:12] Art Bell:  
+All right.
+
+[01:56:12] Lindsey Williams:  
+Well, really, I- that- that kind of statement would- could be construed a lot of ways negatively. I would say this: listen to your doctor; he knows your system. But at the same time, go find an alternative method of doing it. And they are out there.
 
 [01:56:29] Art Bell:  
 All right. All right. I just wanted to drag that from you on the toll-free line. You're on the air with Lindsey Williams. Hello. Well, no, you're not. Wild card line. You're on the air with Lindsey Williams. Good morning.
@@ -1537,11 +1561,17 @@ It was three out of seven.
 [01:58:28] Art Bell:  
 Well.
 
-[01:58:28] Lindsey Williams:  
-That is a new form of TB?
+[01:58:29] Lindsey Williams:  
+That is steep.
+
+[01:58:30] Caller 15 (Doc Conservative):  
+And, uh-
+
+[01:58:31] Lindsey Williams:  
+Was it the new form of TB?
 
 [01:58:33] Caller 15 (Doc Conservative):  
-It. They said no, and probably not, but it was pretty scary. It was inner city on the East Coast.
+I- it- they said no, and probably not, but it was pretty scary. It was inner city on the East Coast.
 
 [01:58:41] Art Bell:  
 Well, I don't see how it could not be the new form if it was that contagious. That's airborne contagion, right?

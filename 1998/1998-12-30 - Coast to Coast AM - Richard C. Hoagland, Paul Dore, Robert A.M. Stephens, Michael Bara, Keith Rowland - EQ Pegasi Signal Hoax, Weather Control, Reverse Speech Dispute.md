@@ -647,7 +647,7 @@ Well, yeah, of course I do.
 You acknowledge that now?
 
 [00:27:28] Paul Dore:  
-Yeah, but I
+Yeah, but I- Yes.
 
 [00:27:29] Art Bell:  
 And Richard, Richard, do you acknowledge that Paul Dore may not be the hoaxer as well? That it may that he may be could be a victim of this hoax.
@@ -692,7 +692,7 @@ Terry T. Who is Terry T. Rogers?
 Well, you know who he is because you said you visited his website.
 
 [00:28:55] Richard C. Hoagland:  
-But 20 million people don't.
+Yeah, but 20 million people don't. Who is Terry T. Rogers?
 
 [00:28:56] Art Bell:  
 All right. Actually, there's a Terry T. Rogers that you've mentioned, and then there's also a Kent Steadman who you named as a hoaxer on another radio program. So you've named three people, Richard C. Hoagland.
@@ -2847,7 +2847,7 @@ Well, it's part of the historical record. You can't undo the record.
 Understand that.
 
 [02:02:29] Michael Bara:  
-Right, and I think that you know that's important. And also, Richard, I'd like to tell you that I think I could help you set up a separate email account where you could email back and forth with Paul and not have to give up your personal.
+Right, and I think that you know that's important. And also, Richard, I'd like to tell you that I think I could help you set up a separate email account where you could email back and forth with Paul and not have to give up your personal address.
 
 [02:02:42] Richard C. Hoagland:  
 Well, I've had some cautions from the technical people now that Art has divulged to the country that I'm an internet techno non or whatever.
@@ -3393,10 +3393,10 @@ Well, threatened to the point where this man says, if I want to live for even 48
 That's a hard data point. The other thing, which is interesting, is the pattern of deception around this. We have been treated from the Dore and the shows and Mr. Stephens tonight and before to an extraordinary pattern of noise. You know, accusations, finger pointing, mudslinging-you name it. It's worse than any campaign. The only thing I can comparably compare it to is what's going on in Washington.
 
 [02:41:42] Art Bell:  
-Richard, I've been doing talk radio in this incarnation for 14, 15, going on 15 years, and I have never, ever, heard an hour like the hour we did with Stephens tonight. I have never heard anything like that in my whole life, and
+Richard, I've been doing talk radio in this incarnation for 14, 15, going on 15 years, and I have never, ever, heard an hour like the hour we did with Stephens tonight. I have never heard anything like that in my whole life.
 
 [02:42:01] Richard C. Hoagland:  
-We didn't get to the good stuff.
+And we didn't get to the good stuff.
 
 [02:42:02] Michael Bara:  
 You know, that's the bizarre thing too. Is that these guys are so easy to knock over, and

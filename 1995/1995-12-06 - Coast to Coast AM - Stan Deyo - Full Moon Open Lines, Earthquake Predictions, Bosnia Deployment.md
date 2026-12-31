@@ -80,11 +80,11 @@ Wayne Green.
 [00:23:27] Art Bell:  
 Wayne Green, yes. And we are going to repeat the Wayne Green show. I can't recall which night, either at Christmas or New Year's,
 
-[00:23:37] Caller 1:  
-And
+[00:23:36] Caller 1:  
+Mm-hmm.
 
 [00:23:37] Art Bell:  
-I'll let you know. But we're going to repeat the show down line somewhere.
+And I'll let you know. But we're going to repeat the show down line somewhere.
 
 [00:23:40] Caller 1:  
 Oh well, then then I'll let someone else call and talk with you. Then I appreciate it, and I'll be listening for it.
@@ -1297,7 +1297,13 @@ What?
 If you check the latitude of those earthquakes, and you check the latitude of the earthquakes in north of Tokyo, you will find similar, exactly similar latitudes.
 
 [01:40:48] Caller 22:  
-That is very interesting. I hadn't thought of that. I thought maybe it was just a couple of old mine shafts caved in.
+That is very interesting. I hadn't thought of that. I thought maybe it was just a couple of old mine shafts
+
+[01:40:53] Art Bell:  
+Yeah.
+
+[01:40:53] Caller 22:  
+Caved in, but-
 
 [01:40:54] Art Bell:  
 I'll tell you. You get a globe and you plot those earthquakes, and then you look across at the latitude, about 850 miles north of Tokyo. Take a look, see. You're in for a major surprise. We're here at the bottom of the hour. We're going to break. I'm Art Bell, and this is Coast to Coast AM.
@@ -1402,7 +1408,25 @@ Yes, they did. The committee. They found him
 Three charges. No, no, no, no. No, the ethics committee is investigating Doc.
 
 [01:46:31] Caller 24 (Doctor Democrat):  
-No, Art. I beg to pardon with you. Or you found him guilty. No, no. They found him guilty for soliciting on the floor for self-interest, self-gain. Read, read the papers tomorrow. I'm right.
+No, Art. I beg to pardon with you.
+
+[01:46:33] Art Bell:  
+Well, you beg all you want.
+
+[01:46:33] Caller 24 (Doctor Democrat):  
+They found him guilty.
+
+[01:46:34] Art Bell:  
+No.
+
+[01:46:35] Caller 24 (Doctor Democrat):  
+On-
+
+[01:46:35] Art Bell:  
+No.
+
+[01:46:36] Caller 24 (Doctor Democrat):  
+They found him guilty for soliciting on the floor for self-interest, self-gain. Read, read the papers tomorrow. I'm right.
 
 [01:46:43] Art Bell:  
 Okay.
@@ -1665,7 +1689,13 @@ Ah, good morning, Art. KEX. Great to get through. Got a comment on Bosnia.
 Sure.
 
 [01:53:49] Caller 27:  
-But before that, I got a quick one-liner I just heard on CB radio-a lawyer line, a lawyer jab. What do you get when you cross a crooked lawyer with a crooked politician? Chelsea. I'm sorry. Anyway,
+But before that, I got a quick one-liner I just heard on CB radio-a lawyer line, a lawyer jab. What do you get when you cross a crooked lawyer with a crooked politician? Chelsea. I'm sorry.
+
+[01:54:05] Art Bell:  
+Gee-
+
+[01:54:05] Caller 27:  
+Anyway,
 
 [01:54:06] Art Bell:  
 That's terrible.
@@ -2271,13 +2301,13 @@ Oh, okay. Well, I haven't heard no more. And the thing about the quickening, pre
 Well, I think that's because we are instinctual. We're animals, Steve. Some of us more than others, and we feel things. Thank you. Just like a dog or a cat, and they're domesticated. Probably have fewer instincts than animals live outside. We're animals. We're biological, electromagnetic beings, and we're made up mostly of water. And so if we pay attention, there are signals all around us. All we have to do is listen. Wildcard line, you're on the air.
 
 [02:22:39] Caller 32:  
-Hello, Art. This is 790
+Hello, Art. This is 790 Los Angeles.
 
 [02:22:42] Art Bell:  
-Los Angeles. Yes, of course, KABC.
+Yes, of course, KABC.
 
 [02:22:44] Caller 32:  
-They got a good article in Scientific American this month on Pacific Northwest and the tectonics and earthquakes. They also have an article on hill bopping there too for your.
+They got a good article in Scientific American this month on Pacific Northwest and the tectonics and earthquakes. They also have an article on Hale-Bopp in there too, for your-
 
 [02:22:55] Art Bell:  
 It is true that a lot of regular science is beginning to talk about earth movement.

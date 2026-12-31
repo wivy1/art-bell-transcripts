@@ -608,10 +608,10 @@ Well, soon within 25 years. Well, within 25 years.
 Okay, well that's still a while.
 
 [01:18:03] Red Elk:  
-Yeah, but I go from different times, so yeah, it'd be it would be quite a while, I guess, to read two leggers of this.
+Yeah, but I go from different times, so yeah, it would be quite a while, I guess, to we two-leggers of this Earth.
 
 [01:18:12] Art Bell:  
-Or you understand, of course, that the average, you know, person when they think about what you're talking about, that is the beginning of interaction with lizard people here on the surface. Or I don't know, maybe we'd go to them. Either way, that kind of interaction would be really frightening.
+You understand, of course, that the average, you know, person when they think about what you're talking about, that is the beginning of interaction with lizard people here on the surface. Or I don't know, maybe we'd go to them. Either way, that kind of interaction would be really frightening.
 
 [01:18:36] Red Elk:  
 Well, again, the frightening part is the fact that we are interacting every day through shapeshifters and half breeds, and you're not aware of it. And so far, the only way that I can nail one down, really nail one down, is having a photograph of that person. And especially in the shapeshifting end of it, a half breed.
@@ -1205,7 +1205,7 @@ That is correct.
 So then, what did you do?
 
 [02:08:00] Red Elk:  
-I said, "Equity, I got a job to do, and by God, we let go."
+I said, "The heck with you, I got a job to do, and by golly, let go."
 
 [02:08:03] Art Bell:  
 So you're coming out of there, or I'll blow you to bits.
@@ -1559,10 +1559,16 @@ The new Super BayGen radio will give you.
 I can't afford it. Once a year, my wife and I, when income tax comes in, we make agreement on what we can buy and can't buy. And I got one of those a few years back, and then I got this one.
 
 [02:40:43] Art Bell:  
-Oh, a few years back. Well, there you are. You've got one of the very old models then. Yeah, the newer models.
+Oh, a few years back. Well, there you are. You've got one of the very old models then.
+
+[02:40:46] Red Elk:  
+Yeah.
+
+[02:40:47] Art Bell:  
+The newer models-
 
 [02:40:48] Red Elk:  
-I love one with that flashlight.
+I'd love one with that flashlight.
 
 [02:40:49] Art Bell:  
 Now listen to me. Now the newer models, yeah, with the LED light will last. In fact, 35 minutes for 30 seconds of cranking. That's how far the technology has come since you bought yours.
@@ -1805,7 +1811,13 @@ Well, there are some things that I would like to put out to you. At first, sir, 
 Well, you're saying, in other words, that a million people wrote to you.
 
 [03:07:40] Red Elk:  
-Not a million, no. But I have shaved my fingers, the thing, six times now.
+Not a million, no, but-
+
+[03:07:41] Art Bell:  
+I understa-
+
+[03:07:42] Red Elk:  
+I have shaved my fingers, the thing, six times now.
 
 [03:07:47] Art Bell:  
 Well, so do you want more mail, or do you-
@@ -2020,11 +2032,14 @@ And the same to you, Red Elk. I'm Kathleen from Kona. A little aside, I did get 
 [03:13:42] Art Bell:  
 Oh, there you go, Red Elk. See, there's somebody you communicated with.
 
-[03:13:45] Caller 1 (Kathleen):  
+[03:13:45] Red Elk:  
 Well, believe me, I communicated with a lot.
 
-[03:13:47] Art Bell:  
-You did. Okay.
+[03:13:47] Caller 1 (Kathleen):  
+He did.
+
+[03:13:48] Art Bell:  
+Okay.
 
 [03:13:48] Caller 1 (Kathleen):  
 Now, here was my question, though, Red Elk. I have a friend, and most recently she, in passing comment, told me about the lizard person that she had begun seeing, and that this lizard person was in the back of her car, but has become more prominent, and as she said, a part of her family. Now, I didn't know what to make of it, so I made nothing of it to her, but if there is an upside or a downside, and if there's anything that I can advise her, how would I go about that?
@@ -2522,10 +2537,19 @@ Some helpful information for me, please.
 See nothing as accidents. There are no accidents. It's all planned. See nothing, nothing as bad. Even your baby getting raped and ripped, and that's bad. But in the long run, it brings people. It gets rid of the chaff in the wheat, and it brings some of that real, real weak, weak wheat upstanding tall. In the long run, there's a reason for everything.
 
 [03:48:12] Art Bell:  
-Yep, that's a very hard concept for a lot of people. I
+Yep, that's a very hard concept for a lot of people to understand.
+
+[03:48:14] Caller 6 (Marcus):  
+I-
 
 [03:48:14] Red Elk:  
-Oh, and it would be for me too. I believe that. I live by it. I've learned by it.
+Oh, and it would be for me too.
+
+[03:48:16] Caller 6 (Marcus):  
+I believe that sincerely.
+
+[03:48:17] Red Elk:  
+But I live by it. I've learned by it.
 
 [03:48:19] Caller 6 (Marcus):  
 Well, thank you very much.
@@ -2554,8 +2578,11 @@ Yeah, I was studying guitar in the mirror about 10 years ago, and I was looking 
 [03:49:04] Art Bell:  
 Well, I'll tell you, we're headed for one whale of a show on this subject.
 
-[03:49:07] Red Elk:  
-But anyway, the ribbon does twist and turn, creating rips and thinness in the veils that are really all around us.
+[03:49:07] Caller 7 (Walter):  
+But anyway-
+
+[03:49:08] Red Elk:  
+The ribbon does twist and turn, creating rips and thinness in the veils that are really all around us.
 
 [03:49:18] Caller 7 (Walter):  
 But I asked God to come in, the Spirit of God to come in, because I couldn't get rid of the evil looking things in the mirror, and everything changed. And believe me, Art. You've been wondering about the mirror.

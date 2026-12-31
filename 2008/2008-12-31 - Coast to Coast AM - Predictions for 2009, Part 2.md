@@ -135,8 +135,14 @@ No, tell me where you are and your first name.
 [00:11:29] Caller 3 (Avi):  
 Yeah, Avi. This is Arizona, down in the Great Southwest Desert.
 
-[00:11:34] Art Bell:  
-Okay, we're also going to spend nights together. We need to, you know, at least be on a first name basis here.
+[00:11:35] Art Bell:  
+Okay.
+
+[00:11:35] Caller 3 (Avi):  
+And-
+
+[00:11:35] Art Bell:  
+Well, if we're going to spend nights together. We need to, you know, at least be on a first name basis here.
 
 [00:11:38] Caller 3 (Avi):  
 Oh, absolutely, Art, absolutely. You know, you definitely keep us awake out here when we have to go around in circles and do everything else that we're doing. But I've got a an idea that Obama is going to play a major part in bringing peace to the Middle East, and it's going to be through his unique association with the Islamic Mahdi, or Mahdi, guy with the blue turban.
@@ -955,10 +961,10 @@ Yeah, we're talking biblical stuff here.
 Yeah, right. That's what I was thinking. Wasn't there something in the Bible or something?
 
 [00:46:16] Art Bell:  
-Yes,
+Yes, yes, yes.
 
 [00:46:17] Caller 16:  
-Yes, yes. About the devil.
+About the devil.
 
 [00:46:18] Art Bell:  
 It was. But do you have a prediction of your own?
@@ -1510,10 +1516,10 @@ No, genetic engineering. There's going to be outbreak of food poisoning due to g
 Big one. I mean, a lot of people involved.
 
 [01:09:26] Caller 24 (Jan):  
-Ah, like parts of the country. Part, you know. Well, it'll be on the radio. That'll be parts of some places in the United States. People will get sick.
+Ah, like parts of the country. Part, you know. Well, it'll be on the radio. That'll be parts of some place in the United States. People will get sick.
 
-[01:09:40] Art Bell:  
-You know, it's funny. I had a bad orange the other day too.
+[01:09:39] Art Bell:  
+Mm-hmm. You know, it's funny. I had a bad orange the other day too.
 
 [01:09:43] Caller 24 (Jan):  
 And this was the normal. I was like, really, it was a well-known brand and everything. You know, I never. I buy most of my stuff now from health stores because I just it just doesn't. In fact, like a grapefruit, it looks so gorgeous and gorgeous in the vegetable store.
@@ -1584,8 +1590,8 @@ The Titans are going to win the Super Bowl.
 [01:12:08] Caller 25 (Donald):  
 They are.
 
-[01:12:11] Art Bell:  
-Well, that sounds like a.
+[01:12:10] Art Bell:  
+Mm-hmm. Well, that sounds like a-
 
 [01:12:12] Caller 25 (Donald):  
 I just went to a game, the Pittsburgh game.
@@ -1786,7 +1792,7 @@ Yeah. How is Dolly?
 She's just fine.
 
 [01:17:19] Caller 28 (Michelle):  
-Good. I'm cuddled up here with all three of my little chihuahuas in my bed, listening to the radio.
+Good. I'm cuddled up here with all three of my little chihuahuas in my bed, listening to the radio, just like I do every night.
 
 [01:17:24] Art Bell:  
 Yes, all the furred ones are well indeed, and in fact, we're all well. So that's an interesting prediction, and you never know; it's certainly possible. Yes.
@@ -1798,7 +1804,7 @@ Well, I hope it's a happy new year for all of you.
 Gosh, I hope so too.
 
 [01:17:40] Caller 28 (Michelle):  
-It's a blessing to hear that.
+It would be a blessing to hear that.
 
 [01:17:42] Art Bell:  
 2008 wasn't so hot, so I'm hoping that 2009, in some way, is better. I'm worried it may not be; it could actually be worse, you know, financially. But I have hopes.
@@ -3217,7 +3223,7 @@ And I have a prediction.
 Yes, ma'am.
 
 [02:20:07] Caller 51:  
-I believe that in the next year there will be more revelations about how we've come to where we are and why we've come to where we are, and the people behind it, and there'll be more and more of an awakening, and a turning around, a return to the golden rule, brotherly love, and people aren't going to be labeling it as communism, but just as you know the morally upright way to be. And I think we're going to.
+I believe that in the next year there will be more revelations about how we've come to where we are and why we've come to where we are, and the people behind it, and there'll be more and more of an awakening, and a turning around, a return to the golden rule, brotherly love, and people aren't going to be labeling it as communism, but just as you know the morally upright way to be. And I think we're going to become more-
 
 [02:20:37] Art Bell:  
 I'm trying to figure out what to write down from all this.

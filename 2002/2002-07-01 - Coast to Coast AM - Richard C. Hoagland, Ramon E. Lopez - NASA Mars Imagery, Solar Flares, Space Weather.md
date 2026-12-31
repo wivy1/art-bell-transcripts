@@ -203,7 +203,7 @@ Right?
 Is dumb. They are taking every precaution to ensure that the Global Surveyor is in orbit, alive and well and healthy, so it can record and relay the telemetry from the landing rovers in January of 2004.
 
 [00:17:26] Art Bell:  
-I take it the reason we've not had telemetry previously is that there was no orbiting mothership, let's say, to relay that data, so that as it entered the atmosphere, well, of course we lose at that point the telemetry. But if you've got something in orbit directly above Mars, you get the telemetry.
+All right. I take it the reason we've not had telemetry previously is that there was no orbiting mothership, let's say, to relay that data, so that as it entered the atmosphere, well, of course we lose at that point the telemetry. But if you've got something in orbit directly above Mars, you get the telemetry.
 
 [00:17:44] Richard C. Hoagland:  
 Well, it's even worse.
@@ -851,13 +851,25 @@ The faster they burn, and the bigger the bang when they go out.
 And the bigger the bang. In other words, supernova.
 
 [00:58:47] Ramon E. Lopez:  
-That's right, and that's how we got here, because all of the heavy elements, like all of the carbon, the gold in my wedding ring, that was formed in a supernova explosion. That gold, at one point, was sitting in the center of a star somewhere. It was blown into space into a huge cloud of dust, which then eventually collapsed into our own solar system. And some of that dust collapsed into the Earth. That's where the gold came from.
+That's right, and that's how we got here, because all of the heavy elements, like all of the carbon, the gold in my wedding ring, that was formed in a supernova explosion. That gold, at one point, was sitting in the center of a star somewhere. It was blown into space into a huge cloud of dust, which then eventually collapsed into our own solar system. And some of that dust collapsed into the Earth.
 
-[00:59:15] Art Bell:  
-Ah, so all the minerals then,
+[00:59:12] Art Bell:  
+Huh.
+
+[00:59:12] Ramon E. Lopez:  
+That's where the gold came from.
+
+[00:59:14] Art Bell:  
+Huh. Ah, so all the minerals then?
 
 [00:59:18] Ramon E. Lopez:  
-Everything. Yeah, well, everything except the hydrogen, and the helium, basically, a little bit of lithium, beryllium, but basically everything else was formed in the center of a star, blown out into space, and then came back together again to form our solar system. We're all stardust.
+Everything. Yeah, well, everything except the hydrogen, and the helium, basically, a little bit of lithium, beryllium, but basically everything else was formed in the center of a star, blown out into space, and then came back together again to form our solar system.
+
+[00:59:36] Art Bell:  
+Well-
+
+[00:59:36] Ramon E. Lopez:  
+We're all stardust.
 
 [00:59:37] Art Bell:  
 Dr. Lopez, our scientists, and you're one of them, have always thought that our sun was sort of a middle or small, relatively smaller sun that was extremely stable. In other words, that we didn't have to worry about it going one day berserk, in one form or another. But then a couple, few years ago, I began to hear That scientists were finding other suns that they thought were stable, just like ours, that suddenly would go kind of berserk and belch at belch out into space, and obviously, if there were planets, they would be consumed, destroyed. Well, suns just like ours.
@@ -1799,7 +1811,13 @@ The idea was to keep the power densities in the center of the beam to be about t
 Oh, okay.
 
 [02:15:44] Ramon E. Lopez:  
-So that the bird flying through would not get roasted, stuff like that. So.
+So that-
+
+[02:15:45] Art Bell:  
+So you wouldn't do that.
+
+[02:15:46] Ramon E. Lopez:  
+The bird flying through would not get roasted, stuff like that. So that-
 
 [02:15:49] Art Bell:  
 Or people,

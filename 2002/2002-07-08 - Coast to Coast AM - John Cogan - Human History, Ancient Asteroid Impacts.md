@@ -176,13 +176,19 @@ I know, and there's something going on where they're not publicizing it in Londo
 Well, that's it comes from the Observer.
 
 [00:33:11] Caller 3:  
-Are they doing something where America is broadcasting things toward them about these things
+Are they doing something where America is broadcasting things toward them about these things, and then-
 
 [00:33:18] Art Bell:  
-In order to come back? You mean
+In order to come back, you mean?
 
 [00:33:20] Caller 3:  
-And Britain is broadcasting something toward us about that?
+And Britain is broadcasting something toward us?
+
+[00:33:23] Art Bell:  
+I don't know.
+
+[00:33:24] Caller 3:  
+About that?
 
 [00:33:25] Art Bell:  
 I don't know. The title, if you want to look it up, is "Earth will expire by 2050." Pretty wild stuff. Earth will expire by 2050, and it comes from the Observer. And I suppose we ought to get a copy of it up on the website for you. It'll be released today, and so probably later today there'll be a whole lot of talk about it. You're going to hear a lot of talk about it. I would imagine. I'll bet it'll be on CNN. A lot of the facts they have here and so forth will be on CNN. Interesting stuff, anyway. First-time caller line. You're on the air. Hello.
@@ -203,13 +209,25 @@ Huh. So they sent you out to send some word, huh?
 Well, they didn't send me out to send some word, but I thought I'd do it. And I have some thoughts about what you were just talking about. You said that it, you know, might be some communistic.
 
 [00:34:19] Art Bell:  
-No, no, no. What I didn't say. I said that somebody blasted me on the computer that this WWF report is nothing but communism. Yeah.
+No, no, no. What I didn't say. I said that somebody-
+
+[00:34:23] Caller 4 (Jacob):  
+Could interpret-
+
+[00:34:24] Art Bell:  
+Fast blasted me on the computer that this WWF report is nothing but communism. Yeah.
 
 [00:34:29] Caller 4 (Jacob):  
 Well, my thing is this: is what's capitalism done for us lately? I mean, if you really think about it,
 
 [00:34:34] Art Bell:  
-Oh, it's done a lot. Well, but no, no, no, it has. It really has. I think most of us live in fairly comfortable circumstances. Now, that's not all, but that's most in this country. We're pretty comfortable, and we're comfortable because we've got damn good living conditions.
+Oh, it's done a lot.
+
+[00:34:35] Caller 4 (Jacob):  
+Well, but-
+
+[00:34:36] Art Bell:  
+No, no, no, it has. It really has. I think most of us live in fairly comfortable circumstances. Now, that's not all, but that's most in this country. We're pretty comfortable, and we're comfortable because we've got damn good living conditions.
 
 [00:34:51] Caller 4 (Jacob):  
 Right, but you see, I'm bringing a specific point of view about this. Is I came from a private prison that was ran by capitalistic intentions wholly.
@@ -278,13 +296,19 @@ Ah, yes, I did. I graduated top of my class.
 Uh huh.
 
 [00:36:21] Caller 4 (Jacob):  
-Yeah, I graduated with a college degree. But no, I guess I guess
+Yeah, I graduated with a college degree. But no, I guess, I guess-
 
-[00:36:25] Art Bell:  
-We're all happy to have done that for you, sir.
+[00:36:24] Art Bell:  
+Well, we're all happy to have done that for you, sir.
 
 [00:36:27] Caller 4 (Jacob):  
-Oh, thank you. I guess here's my thing. I think there has to be some modification to our lifestyles and to this sort of this idea that this sort of laissez-faire capitalism with this idea we have, because you know, suicide is stupid. You know, and I can't agree. If we don't change, we're going to die, and you know I don't think that's good for anybody. Dying's bad. I want my great great grandkids to live at least as good of a life as I'm living, and that means that maybe I'm going to have to give some things up.
+Oh, thank you. I guess here's my thing.
+
+[00:36:30] Art Bell:  
+Yes.
+
+[00:36:30] Caller 4 (Jacob):  
+I think there has to be some modification to our lifestyles and to this sort of this idea that this sort of laissez-faire capitalism with this idea we have, because you know, suicide is stupid. You know, and I can't agree. If we don't change, we're going to die, and you know I don't think that's good for anybody. Dying's bad. I want my great great grandkids to live at least as good of a life as I'm living, and that means that maybe I'm going to have to give some things up.
 
 [00:36:59] Art Bell:  
 If you read, if you read the facts, it doesn't look like that's going to happen. Where we're headed presently, I mean, clearly it's not going to happen. It's going to be a very different world. It always is, but I mean, when you look at what's happened in the three decades, last three, if you believe this report,
@@ -1898,7 +1922,7 @@ It is kind of like that.
 A major meteor impact would show in the ridge height, wouldn't it?
 
 [02:24:23] John Cogan:  
-Yes, it does, and it does seem like there is a gradient from the up by the North Pole down toward where this impact occurred, and the ocean gets deeper as you come down, indicating that there was more volcanism down there that took more of the magma up into the air, and that that is why that there is a sinking of the ocean floor in that direction. And you're right. And yes, there's all sorts of evidence that the Mid-Atlantic Ridge sunk in this area of North Africa, up by Europe, and so on and so forth, up to the amount of about 10,000 feet or 2 miles. And there is thought that the Azores Island is Atlantis. That the Azores area of the Mid-Atlantic Ridge...
+Yes, it does, and it does seem like there is a gradient from the up by the North Pole down toward where this impact occurred, and the ocean gets deeper as you come down, indicating that there was more volcanism down there that took more of the magma up into the air, and that that is why that there is a sinking of the ocean floor in that direction. And you're right. And yes, there's all sorts of evidence that the Mid-Atlantic Ridge sunk in this area of North Africa, up by Europe, and so on and so forth, up to the amount of about 10,000 feet or 2 miles. And there is thought that the Azores Island is Atlantis. That the Azores area of the Mid-Atlantic Ridge is-
 
 [02:25:15] Art Bell:  
 Is what's left sticking up?
@@ -2177,13 +2201,13 @@ Well, a friend of mine told me today. I just heard it today, and I thought I'd b
 That came from a friend of yours.
 
 [02:43:46] Caller 19:  
-Yeah, a real, a real, a real physical friend
+Yeah. Yeah.
 
-[02:43:49] Art Bell:  
-Or a shadow person?
+[02:43:47] Art Bell:  
+A real, a real, a real physical friend or a shadow person?
 
 [02:43:50] Caller 19:  
-No, no, this is a friend of mine. He was a pagan, but.
+No, no, this is a friend of mine. He is a pagan, but-
 
 [02:43:54] Art Bell:  
 All right.

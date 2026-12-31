@@ -1533,7 +1533,7 @@ So I'm going to bear that in mind.
 Space is so large, fortunately, that the probability of any one of them suffering an impact is not great, but collectively the probability of one of them suffering an impact at the time of a storm is much greater than it would be at any other time.
 
 [02:40:01] Art Bell:  
-And if it did occur, like in space, nobody would be able to hear me scream.
+And if it did occur, like in space, nobody would be able to hear me scream. East of the Rockies, you're on the air with Doctor Tom Van Flandern. Hello.
 
 [02:40:08] Caller 7 (Steve):  
 Hi, Art. Steve from South Dakota.

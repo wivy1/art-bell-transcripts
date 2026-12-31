@@ -400,7 +400,13 @@ I agree. I agree. Okay, but it's not going to be that simple.
 No, I didn't say simple.
 
 [00:29:37] Caller 5 (Marie):  
-All right. Okay. And okay. All right. All right. So in the meantime, we're confronted with these images that, of course, harken back to the horrors of all repressive regimes. Okay. So it's not helpful.
+All right. Okay. And okay. All right. All right. So in the meantime, we're confronted with these images that, of course, harken back to the horrors of all repressive regimes.
+
+[00:29:49] Art Bell:  
+Mm.
+
+[00:29:50] Caller 5 (Marie):  
+Okay. So it's not helpful.
 
 [00:29:52] Art Bell:  
 No, I agree with you. It's certainly not helpful. No question about that. Not helpful. That's understating it. It's horrible. It's incompetent. How could it have happened? Behind the scenes, that's what they better be finding out. How the hell these were taken, allowed to be taken, and how they were allowed to be released? Sheesh. Wildcard line, you're on the air. Hello. Hello, hello.
@@ -472,10 +478,10 @@ First, I want to thank you for the last 10 years of keeping me company overnight
 We are creatures of the night.
 
 [00:34:11] Caller 7:  
-We're. I just think we're really shooting ourselves in the foot with the whole Iraqi situation. I just can't believe that this is not all part of just a bigger underlying situation. You know, there's so much talk about of this global government and this one-world government that supposedly the Bushes are supposed to be part of and Cheney and Rumsfeld. Yeah,
+We're. I just think we're really shooting ourselves in the foot with the whole Iraqi situation. I just can't believe that this is not all part of just a bigger underlying situation. You know, there's so much talk about of this global government and this one-world government that supposedly the Bushes are supposed to be part of and Cheney and Rumsfeld and on down the line.
 
 [00:34:41] Art Bell:  
-Well, if there is some grand thing behind the scenes, you know, pulling strings, and they're doing a damn poor job of it.
+Yeah, well, if there is some grand thing behind the scenes, you know, pulling strings, and they're doing a damn poor job of it.
 
 [00:34:49] Caller 7:  
 Yeah, and I mean, you know, I mean, you go all the way back to the election, you know, with Gore winning the popular vote, and I've been a lifelong Republican. I'm 42, and you know, I cannot see myself voting Republican this year with Bush on the ticket. I just don't see the leadership, the vision, and the direction that we need to be taking coming from that faction,
@@ -733,10 +739,10 @@ And so I don't know what position he had at the end. It was very interesting to 
 Yes.
 
 [00:53:00] Budd Hopkins:  
-Well,
+Uh-
 
 [00:53:01] Art Bell:  
-You know, perhaps, but he met up with some. You know, I mean, he was a quickly a very quick rising star, and he may have met up with some rather impressive mainstream influence that during the middle of his life, the successful part of it, prohibited him from going out on that limb.
+Well, you know, perhaps, but he met up with some. You know, I mean, he was a quickly a very quick rising star, and he may have met up with some rather impressive mainstream influence that during the middle of his life, the successful part of it, prohibited him from going out on that limb.
 
 [00:53:24] Budd Hopkins:  
 I think you're absolutely right with that, Art, and when you realize that, of course, any scientist in his position really is extremely dependent upon the government's handout, so to speak, in terms of having your scientific projects accepted and funded by the government.
@@ -1387,10 +1393,7 @@ I know.
 Just right at a critical moment.
 
 [02:12:58] Budd Hopkins:  
-The CIA is everywhere.
-
-[02:12:59] Art Bell:  
-What can I say?
+The CIA is everywhere. What can I say?
 
 [02:13:02] Art Bell:  
 Never rule it out. Anyway, so where were we? What I did is I took a couple of calls. As you might imagine, they were from abductees until the top of the hour, and decided to let your phone rest. But they were abductees, and you know all their stories. And people have varying abilities to tell stories in either believable or unbelievable ways. But they were abductees, and so. Any idea how widespread the real phenomena might be?
@@ -1552,7 +1555,13 @@ Hi.
 You're kind of an interim little caller here while we wait for Budd at the bottom of the hour. What's up, sir?
 
 [02:27:22] Caller 15:  
-Well, he kind of touched on this. I had a question about. I said that it was not bloodline, but it was. You know, he's got all this information, and so do some other people have written on this subject.
+Well, he kind of touched on this. I had a question about. I said that it was not bloodline, but it was. You know, he's got all this information,
+
+[02:27:35] Art Bell:  
+Mm-hmm.
+
+[02:27:35] Caller 15:  
+And so do some other people have written on this subject.
 
 [02:27:39] Art Bell:  
 Yes.
@@ -1684,16 +1693,16 @@ I knew that was coming. You can almost tell the battery life. You know what we'l
 We're sorry, you have reached a number that has been disconnected or is no longer in service.
 
 [02:42:27] Art Bell:  
-Oh, now that's.
+Oh, now that's odd.
 
 [02:42:28] Unknown Speaker 1 (recording):  
-You feel you have reached this recording in error?
+If you feel you have reached this recording in error,
 
 [02:42:30] Art Bell:  
 I'm very upset.
 
 [02:42:31] Unknown Speaker 1 (recording):  
-Please check the number or try your.
+Please check the number or try your call again.
 
 [02:42:32] Art Bell:  
 Do you hear me, sir? I'm upset. Try my number again. We're sorry. You're very sorry. That is
@@ -1792,7 +1801,7 @@ Well, shadow people are another example of invisibility, or something that's rig
 Well, to me, they look like TV snow.
 
 [02:49:11] Art Bell:  
-Huh? TV snow?
+Huh? TV snow, huh?
 
 [02:49:13] Caller 16 (Kelly):  
 You know what? Like fuzzy.
@@ -1801,7 +1810,13 @@ You know what? Like fuzzy.
 Yes, I know exactly what you're talking about.
 
 [02:49:18] Caller 16 (Kelly):  
-Yeah, they didn't have eyes or faces or anything, but there were two. They were grimace looking figures, and I saw them all the time growing up. They'd be in my bedroom.
+Yeah, they didn't have eyes or faces or anything, but there were two. They were grimace looking figures,
+
+[02:49:25] Art Bell:  
+Mm.
+
+[02:49:25] Caller 16 (Kelly):  
+And I saw them all the time growing up. They'd be in my bedroom.
 
 [02:49:29] Art Bell:  
 Well, your story is like many, many others. And as you grew up, did it begin to fade? Did it begin to go away?

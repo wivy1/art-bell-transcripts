@@ -1337,10 +1337,10 @@ Remote viewing cannot nail down time. That's why we were so interested in this q
 Okay, but I, but you stated the belief that after all the, you know, the work that you've done with your remote viewing team, that you took this to mean that I mean, you made a very specific prediction. You said it would be probably July.
 
 [01:38:01] Art Bell:  
-It was - again, sir-
+It was - again, sir, it-
 
 [01:38:02] Edward A. Dames:  
-He said what- Well, specifically, what he was looking at was a terrorist attack on what appeared to be a continental U.S. stadium using a biological weapon. The date. We wondered about the date. That's what attracted our attention because it was one of the few quatrains where he specified a date, and that's something that we can't do.
+No, no, he said what- Well, specifically, what he was looking at was a terrorist attack on what appeared to be a continental U.S. stadium using a biological weapon. The date. We wondered about the date. That's what attracted our attention because it was one of the few quatrains where he specified a date, and that's something that we can't do.
 
 [01:38:23] Art Bell:  
 All right,
@@ -1563,6 +1563,9 @@ My question is, through the means of acquiring patterns of information by remote
 
 [01:49:37] Edward A. Dames:  
 With the dead?
+
+[01:49:37] Caller 11 (Damien):  
+Yes.
 
 [01:49:37] Art Bell:  
 With the dead. Now there is a pretty interesting question. That is an interesting question, Ed. You certainly have found people to be dead, to be no longer living on Earth. But I don't think I've ever heard anybody ask you about communication with those who have passed on.
@@ -2450,7 +2453,7 @@ Right.
 My question to Mr. Dames is, how far into the future has he remote viewed anything?
 
 [02:27:37] Art Bell:  
-All right. How far into the future have you observed an event? I know that is rough. Timelines are hard. But what do you think?
+All right. How far into the future have you observed an event? I know that is rough to- Timelines are hard. But what do you think?
 
 [02:27:48] Edward A. Dames:  
 I would say about my guess is from 20 to 40 years from now, when we have this entirely parched Earth scenario, just bleak to barren Earth for most parts of the planet. And who wants to go past that? But there is something that happens in this timeline where there it does appear to be where these things that are flying around in the sky I use flying loosely, of course do appear to approach Earth and finally make contact. And but it appears that we have to wait for these very serious catastrophes to occur prior to having real contact with an extraterrestrial race.
@@ -2597,7 +2600,7 @@ That's enough. Boy, it's almost-it's hard to imagine, Ed, a world without secret
 Scary thought?
 
 [02:33:11] Art Bell:  
-It-
+It is a-
 
 [02:33:12] Edward A. Dames:  
 You come from paradigms like we did.
@@ -2648,7 +2651,13 @@ I think we'll be we're going to be overcome by events. I don't think we have to 
 That's good, I guess, or not. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:34:17] Caller 24:  
-Hi, Art. Hi, Ed. How are you? Hello.
+Hi, Art. Hi, Ed. How are you?
+
+[02:34:20] Edward A. Dames:  
+Good.
+
+[02:34:20] Caller 24:  
+Hello?
 
 [02:34:20] Art Bell:  
 Yes.

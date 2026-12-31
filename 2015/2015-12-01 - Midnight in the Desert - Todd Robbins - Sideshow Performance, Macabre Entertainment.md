@@ -1770,10 +1770,28 @@ Yeah, you have to be very careful when doing that kind of thing. That you know t
 Yes,
 
 [02:06:41] Todd Robbins:  
-It's amazing. But you know there are cons that go on, small cons that people don't even realize crime has happened. There's a thing called the bottle drop, which happens. I guarantee it was happening tonight in New York City, in which you're walking along and someone bumps into you and they drop a plastic bag and you hear glass break and you kind of go on your way and they grab you and go, you know, you did that on purpose. You knocked that out of my hand. That was a $35 bottle of scotch that I was taking to a friend's party, birthday party, and you knocked it out of my hand. I'm going to call the cop and you go, oh, I'm sorry, here, and you hand them money and you go on your way and you don't even realize you've been conned.
+It's amazing. But you know there are cons that go on, small cons that people don't even realize crime has happened. There's a thing called the bottle drop, which happens. I guarantee it was happening tonight in New York City, in which you're walking along and someone bumps into you and they drop a plastic bag and you hear glass break and you kind of go on your way and they grab you and go, you know, you did that on purpose. You knocked that out of my hand. That was a $35 bottle of scotch that I was taking to a friend's party, birthday party, and you knocked it out of my hand. I'm going to call the cop and you go, oh, I'm sorry, here, and you hand them money and you go
+
+[02:07:18] Art Bell:  
+Right.
+
+[02:07:18] Todd Robbins:  
+On your way and you
+
+[02:07:19] Art Bell:  
+Right.
+
+[02:07:19] Todd Robbins:  
+Don't even realize you've been conned.
 
 [02:07:22] Art Bell:  
-Right. Well, today they're updating it to things like, hi, I'm from Microsoft and you know the last time your computer booted up, we noticed that you had a terrible virus. And then this comes from India, by the way, Todd.
+Right. Well, today they're updating it to things like, hi, I'm from Microsoft and
+
+[02:07:30] Todd Robbins:  
+Mm-hmm.
+
+[02:07:30] Art Bell:  
+You know the last time your computer booted up, we noticed that you had a terrible virus. And then this comes from India, by the way, Todd.
 
 [02:07:39] Todd Robbins:  
 Yeah,

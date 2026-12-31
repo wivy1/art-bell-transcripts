@@ -106,13 +106,25 @@ You saw them, or you heard them, or what?
 I see a flashlight coming up over the ridge, so I think it must be someone I know. So I'm getting up from where I'm sitting, and something in me told me flatten. So I sat back down on the ground as fast as I could, and I looked across the ridge.
 
 [00:29:10] Art Bell:  
-That's a really ancient sense that we have. Something tells you you're being stalked. The word is stalked, and you know it, and the hair on the back of your neck stands up, and you know it's time to hit the dirt right on.
+That's a really ancient sense that we have. Something tells you you're being stalked. The word is stalked, and you know it, and the hair on the back of your neck stands up,
+
+[00:29:21] Caller 2:  
+Yeah.
+
+[00:29:22] Art Bell:  
+And you know it's time to hit the dirt. Right on.
 
 [00:29:24] Caller 2:  
-Yeah, all my instincts are going.
+Yeah.
+
+[00:29:24] Art Bell:  
+Yep.
+
+[00:29:25] Caller 2:  
+All my instincts are going, "Uh-oh!"
 
 [00:29:26] Art Bell:  
-Yeah.
+Yep.
 
 [00:29:27] Caller 2:  
 So I'm looking across the ridge. Now this is past the person who's walking up over the ridge. This is on the opposite side of the horseshoe. I look over into the trees, and it's a bunch of California scrub oak, and those are really reflective on the moonlight. I'm sitting kind of above them, and I see this shadow, darkness, come up out of the trees, and it's such a soft movement that I'm not even thinking anything, right? I'm just watching this, and I can. What I'm seeing is wings, and this thing must have been easily 10 feet tall. It was huge. The wings were almost as long as his body was on this thing.
@@ -403,10 +415,16 @@ Because of my experiences.
 What experience? Hold it. Slow down. Slow down. What experiences?
 
 [00:46:26] Caller 5 (Terry):  
-The video footage that I have and the memories that I have.
+The video footage that I have and the memories that I have of what I've seen.
 
 [00:46:29] Art Bell:  
-What do you think? Hold it. Hold it. Slow down. What? What? What video footage?
+What do you- Hold it. Hold it. Slow down.
+
+[00:46:31] Caller 5 (Terry):  
+Okay.
+
+[00:46:32] Art Bell:  
+What? What? What video footage?
 
 [00:46:34] Caller 5 (Terry):  
 I have video footage of someone being brought back through a closed window, and they were not in solid form. And I need to get this to you. I need an address as well before we hang up. I need an address.
@@ -1570,16 +1588,16 @@ Oh, yeah.
 And one night, you know, I was I had two roommates that had the bedroom, and I was sleeping in the living area on a one of the beds, you know, provided by college dorm. Anyway, I felt something on me during my sleep, and I could not wake up, and it was groping me and heading for the area that.
 
 [01:36:08] Art Bell:  
-Okay. Well, before you go on, you say in your sleep. In other words, you were asleep. You knew.
+Okay. Well, before you go on, you say in your sleep. In other words, you were asleep. You knew you-
 
 [01:36:15] Caller 14:  
 Well, I could not wake up.
 
 [01:36:17] Art Bell:  
-Okay,
+Okay, so you knew-
 
 [01:36:18] Caller 14:  
-And I finally let out a little.
+And I finally let out a little-
 
 [01:36:19] Art Bell:  
 You knew you were asleep, though.
@@ -1813,10 +1831,10 @@ Oh yes.
 And I had my first lucid attack in Idaho Falls, Idaho. I was camping in my motorhome, and I went to sleep that night, very peaceful, and woke up with this pressure on my chest. And a split perception. I felt I could describe the outline of what was on me. It looked like a man in a thigh-length leather coat. And then my perception split again, and I was being pulled up out of my bed. And I woke up then, and my arm was reached. My body was up, and my arm was reaching. And I just had the feeling that if I hadn't woken, I would have been dragged along with him. So that freaked me out for that. That image stayed in my mind a long time,
 
 [01:48:49] Art Bell:  
-And now you're ready to go and return the favor, huh? Have you studied OBEs at all now that I know you're laughing?
+And now you're ready to go and return the favor, huh? Have you studied OBEs at all now that- I know you're laughing, but-
 
 [01:48:57] Caller 16 (Diane):  
-But no, no, no. I studied. I started studying Carlos Castaneda 20 years ago, and was inspired by Don Juan and the whole Castaneda thing about perception.
+No, no, no. I studied. I started studying Carlos Castaneda 20 years ago, and was inspired by Don Juan and the whole Castaneda thing about perception.
 
 [01:49:08] Art Bell:  
 So you're serious. You're really going to try this?
@@ -2263,13 +2281,13 @@ Well, I'm still afraid that I from hearing some of your other stories tonight, I
 Quite obviously, you're not. What happened to you?
 
 [02:15:25] Caller 20:  
-Vacation cabin in the hills in the hollers. Way back in the holler is where my cabin was, and there's certain parts of the United States that the CB radio is used more or less like the old-time party lines. You know, people, neighbors keep in touch, and so I couldn't sleep. It was evening, late at night, and so I thought, well, you know, I'll turn the radio on. And I didn't have a phone at the time. Friends had come over and hooked up a decent base unit so that I could, you know, call out and say, "Hey, you know, could I get a ride to the store? You know, whatever." So I got on the radio, and I was just kind of surfing through channels. And I was having a conversation with some people, and all of a sudden, a different voice came in, and it was very low, very masculine. I would say almost an ancient type of a voice, very powerful, and everybody else got quieted down real fast. And this voice told me, he says, I've been waiting for you for a long time. And I just thought, well, you know, it's just somebody else that can't sleep, you know. And so I says, you know, I had I talked to him, you know, a few minutes, and then he says, switch channels to. He says, this channel's too crowded. Switch to I don't know whatever channel it was, and so I did. And he was there, and he says, well, he says before I talk to you anymore, you have to do something for me. And I said, well, what? And he says, well, close your eyes. And I thought, whatever. So I left my eyes open, and I says, "Okay." He says, "No." I said, "Close your eyes," and that you know that that did kind of scare me. But I thought, "Whoa!" So I said, "Well, yeah," I closed my eyes, and then he said, basically, he mesmerized me, sort of a hypnotic thing. I think I've seen hypnotism done at fair county fairs, and also years and years ago, Pat Collins in a nightclub show. I saw her, so I've seen you know that sort of thing. But at the time, that was the farthest thing from my mind. I was safe. I was in my own living room, and I was just talking on the radio. Well, he says you're in a boat, a small boat, and you're rocking, and you're rocking, and you're going slowly downstream. And he's going like it. And all of a sudden, my eyes flew open, and I said, "That's the same words my granny used to say to me when she wanted me to take a nap." And he says, "That's right." And see, I didn't grow up in this area. I have ties back there, but I grew up on the west coast, and so by then it was like too late, and I realized that somehow the radio had opened up some sort of pathway. The next thing I knew, I had this creature in my living room, over me. You know, just sort of like over me and looking in my eyes. And ah, I yeah.
+Vacation cabin in the hills in the hollers. Way back in the holler is where my cabin was, and there's certain parts of the United States that the CB radio is used more or less like the old-time party lines. You know, people, neighbors keep in touch, and so I couldn't sleep. It was evening, late at night, and so I thought, well, you know, I'll turn the radio on. And I didn't have a phone at the time. Friends had come over and hooked up a decent base unit so that I could, you know, call out and say, "Hey, you know, could I get a ride to the store? You know, whatever." So I got on the radio, and I was just kind of surfing through channels. And I was having a conversation with some people, and all of a sudden, a different voice came in, and it was very low, very masculine. I would say almost an ancient type of a voice, very powerful, and everybody else got quieted down real fast. And this voice told me, he says, I've been waiting for you for a long time. And I just thought, well, you know, it's just somebody else that can't sleep, you know. And so I says, you know, I had I talked to him, you know, a few minutes, and then he says, switch channels to. He says, this channel's too crowded. Switch to I don't know whatever channel it was, and so I did. And he was there, and he says, well, he says before I talk to you anymore, you have to do something for me. And I said, well, what? And he says, well, close your eyes. And I thought, whatever. So I left my eyes open, and I says, "Okay." He says, "No." I said, "Close your eyes," and that you know that that did kind of scare me. But I thought, "Whoa!" So I said, "Well, yeah," I closed my eyes, and then he said, basically, he mesmerized me, sort of a hypnotic thing. I think I've seen hypnotism done at fair county fairs, and also years and years ago, Pat Collins in a nightclub show. I saw her, so I've seen you know that sort of thing. But at the time, that was the farthest thing from my mind. I was safe. I was in my own living room, and I was just talking on the radio. Well, he says you're in a boat, a small boat, and you're rocking, and you're rocking, and you're going slowly downstream. And he's going like it. And all of a sudden, my eyes flew open, and I said, "That's the same words my granny used to say to me when she wanted me to take a nap." And he says, "That's right." And see, I didn't grow up in this area. I have ties back there, but I grew up on the west coast, and so by then it was like too late, and I realized that somehow the radio had opened up some sort of pathway. The next thing I knew, I had this creature in my living room, over me. You know, just sort of like over me and looking in my eyes. And I- it-
 
 [02:18:59] Art Bell:  
-I guess you didn't have a heart attack, huh?
+Yeah, I guess you didn't have a heart attack, huh?
 
 [02:19:01] Caller 20:  
-Well, I tell you what, Art, it left a lasting impression. I pretty much lost my mind for about three days after that.
+Well, it came- I tell you what, Art, it left a lasting impression. I pretty much lost my mind for about three days after that.
 
 [02:19:11] Art Bell:  
 He, you were assaulted.
@@ -2299,10 +2317,10 @@ Really?
 Well, who knows? Maybe.
 
 [02:20:50] Caller 20:  
-My God! You know, I didn't think of that. I was thinking.
+Oh my God! You know, I didn't think of that. I was thinking alien.
 
 [02:20:52] Art Bell:  
-Well, maybe it'll alien. Maybe it's going to come back to cow's blood. Who the hell knows? But you know, this was a man stabbed to death, and he was in his own pool of blood, which was non-human.
+Well, maybe it'll come back- Maybe it's going to come back to cow's blood. Who the hell knows? But you know, this was a man stabbed to death, and he was in his own pool of blood, which was non-human.
 
 [02:21:03] Caller 20:  
 I have goosebumps all over me, Art. I hadn't thought of that as it pertained to what happened to me. I was thinking, "Oh, this was an alien." But you know what? What there is that possibility. The real kicker, Art. This is the really embarrassing part. For hours, this creature had sex with me. I mean, I verbally I fought back. I was physically powerless to, but even though I was mesmerized, I was still, I was, I wasn't a willing participant. In ways, I was saying no, you know. And he was saying, you know, gross things like "lick my fur." I mean, he was having sex with me in my living room, and
@@ -2350,13 +2368,13 @@ Well,
 He left me with some kind of a hypnotic of some kind of a post hypnotic suggestion. So then, after daylight, that's when I lost my mind, and I got on the radio. I surfed every channel looking for that creature again.
 
 [02:23:32] Art Bell:  
-You wanted to find that. I
+You wanted to find that creature ag-
 
 [02:23:34] Caller 20:  
-I want. He had done something to my brain. I wanted to be with him again.
+I want- He had done something to my brain. I wanted to be with him again.
 
 [02:23:39] Art Bell:  
-All right, all right.
+All right, all right. Lis-
 
 [02:23:41] Caller 20:  
 Three days.

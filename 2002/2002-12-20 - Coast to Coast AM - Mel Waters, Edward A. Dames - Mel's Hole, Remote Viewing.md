@@ -281,10 +281,10 @@ It was being drawn-
 Would be coming back down and then absorbed by the stove.
 
 [00:09:44] Mel Waters:  
-Yeah, it would. It was like dispersing and then coming around and just like, linger. I guess the word to describe it is lingering around. But it looked like it was being absorbed by the stove. That's the. I think that's the best picture I can. That
+Yeah, it would. It was like dispersing and then coming around and just like, linger. I guess the word to describe it is lingering around. But it looked like it was being absorbed by the stove. That's the- I think that's the best picture I can give.
 
 [00:09:58] Art Bell:  
-Now that's weird.
+That- now that's weird.
 
 [00:09:59] Mel Waters:  
 That is strange.
@@ -587,13 +587,25 @@ Actually, I would be aware of those you refer to. Let's not talk any more about 
 Okay. That's
 
 [00:24:45] Art Bell:  
-Listen. The hole in Nevada. Eventually, Mel, we've got to give scientists or somebody access to one of these things.
+Listen. The hole in Nevada. Eventually, Mel, we've got to give scientists
+
+[00:24:54] Mel Waters:  
+Yes.
+
+[00:24:54] Art Bell:  
+Or somebody access to one of these things.
 
 [00:24:57] Mel Waters:  
-I have a feeling
+I have a feeling-
 
 [00:24:59] Art Bell:  
-Before the bulldozers come in with the suits and the military uniforms.
+Before the bulldozers come in with the suits and the
+
+[00:25:01] Mel Waters:  
+I-
+
+[00:25:02] Art Bell:  
+Military uniforms.
 
 [00:25:04] Mel Waters:  
 This has been my discussion with the Basque over there. Is that at this point here, it's time to basically come clean on all of this stuff here? Let someone from a university out there. They don't want. I mean, they're just there, you know. I mean, I can't see them profiting by it or anything. It's on public land. I mean, it doesn't belong to them.
@@ -620,7 +632,7 @@ This is good, and maybe I can lead into some more of this because there has been
 Good.
 
 [00:26:00] Mel Waters:  
-Okay. What we did is some of the Basque were really like crazy, and they one of the you know some of them wanted to be actually lowered into the hole, and that's after we brought that burning ice up to the ground.
+That. Okay. What we did is some of the Basque were really like crazy, and they one of the you know some of them wanted to be actually lowered into the hole, and that's after we brought that burning ice up to the ground.
 
 [00:26:10] Art Bell:  
 Yeah.
@@ -2224,16 +2236,22 @@ We yeah, we thought about it. Maybe it's yeah. Maybe you just don't want to know
 Yeah, I mean the world is broken down that way. There are a lot of people who would rather be surprised about life. And but however, I understand the value of knowing as well. In fact, it could be invaluable. I suppose.
 
 [02:05:00] Edward A. Dames:  
-Well, sometimes I mean I don't want to know certain things. For instance, if one of my loved ones was going to hurt, become hurt, or die, or you know that I wouldn't want to know that. But on the other hand, if they had a debilitating disease or something like that that would that
+Well, sometimes I mean I don't want to know certain things. For instance, if one of my loved ones was going to hurt, become hurt, or die, or you know that I wouldn't want to know that. But on the other hand, if they had a debilitating disease or something like that that would-
 
 [02:05:16] Art Bell:  
-You could do well. See,
+That you could do- well, see-
 
 [02:05:18] Edward A. Dames:  
 I just we just had a world. I'm not going to mention his name, but we just had the world's foremost orthopedic surgeon come to me and ask for help on a disease that was that could not be diagnosed. And we helped them out. I'm very happy about that.
 
 [02:05:31] Art Bell:  
-And hold on, we're at the top of the hour. From my desert, I'm Art Bell, moving through the night like a freight train. This is Coast to Coast AM. Stay right where you are. We will go to the phones.
+Ed, hold on.
+
+[02:05:32] Edward A. Dames:  
+Okay.
+
+[02:05:33] Art Bell:  
+We're at the top of the hour. From my desert, I'm Art Bell, moving through the night like a freight train. This is Coast to Coast AM. Stay right where you are. We will go to the phones.
 
 [02:07:04] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -2305,7 +2323,19 @@ He's right about that.
 Does this have any bearing on the fact that we are moving into the Middle East, and you see things in the year 2003, where maybe what we're doing in Iraq isn't just coincidence? Maybe it's designed. And one other question: since Art's retiring,
 
 [02:13:28] Art Bell:  
-Well, that's an awful lot to- All right, pause for a moment. I will pause. Yeah, all right. Ed,
+Boy, that's an awful lot to tackle.
+
+[02:13:30] Caller 2 (Dave):  
+Okay, I'm sorry.
+
+[02:13:30] Art Bell:  
+Just- all right, pause for a moment.
+
+[02:13:32] Caller 2 (Dave):  
+I will pause.
+
+[02:13:32] Art Bell:  
+Yeah, all right. Ed?
 
 [02:13:34] Edward A. Dames:  
 I don't know. Maybe it's destiny. I'm beginning to think that destiny is real. I mean, fate. There's a destiny and there's fate. You may not be able to achieve your destiny, but you know, some fate may take you aside. But I don't know. I just don't know.
@@ -2362,7 +2392,13 @@ Anyway, Mr. Dames, a great pleasure to talk to you. Listen, I'm sorry about your
 Which show was that?
 
 [02:16:42] Caller 3:  
-I thought, well, not your show. I'm sorry, your clinic or your
+I thought, well, not your show. I'm sorry, your clinic
+
+[02:16:45] Edward A. Dames:  
+Um-
+
+[02:16:46] Caller 3:  
+Or your-
 
 [02:16:47] Edward A. Dames:  
 Oh, the workshops.
@@ -2371,7 +2407,7 @@ Oh, the workshops.
 The workshop, yes.
 
 [02:16:48] Edward A. Dames:  
-Cut back on a number of them, yeah.
+We've cut back on a number of them, yeah.
 
 [02:16:50] Caller 3:  
 Right. What I wanted to suggest, Ingo Swann had talked on Art's show one time about how Sanskrit was an incredibly more inherently descriptive language than English, and that there were certain states of consciousness and you know certain states of materiality and even pre-materiality that could be described utilizing the Sanskrit language. And what I was going to suggest to you is that when you go out to that CE3 site, that you perhaps take somebody who knows the language, so that whatever is imparted to you can be described to the utmost ability. And then my question to you.
@@ -2827,7 +2863,7 @@ Let's look at it another way. How does the consciousness perceive that particula
 Maybe not. Oh well, maybe not.
 
 [02:43:26] Edward A. Dames:  
-Right. That's what my point is here. Yeah, there's you know there's an entire continent out there right now, and the people there are dying like flies. How does that compare with a couple of buildings going down and a few thousand people dying and their children being, you know?
+Right. That's what my point is here. Yeah, there's you know there's an entire continent out there right now, and the people there are dying like flies. How does that compare with a couple of buildings going down and a few thousand people dying and their children being, you know, orphaned?
 
 [02:43:41] Art Bell:  
 Yeah, it's true. In the in this larger picture,
@@ -2884,4 +2920,10 @@ Take care.
 Okay, Art.
 
 [02:45:47] Art Bell:  
-Good night. Good night. That's Major Ed Dames. I'm Art Bell. On the flip side. Good night.
+Good night.
+
+[02:45:48] Edward A. Dames:  
+Night.
+
+[02:45:49] Art Bell:  
+That's Major Ed Dames. I'm Art Bell. On the flip side. Good night.

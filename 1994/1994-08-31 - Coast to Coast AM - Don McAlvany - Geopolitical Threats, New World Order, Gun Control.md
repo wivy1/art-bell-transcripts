@@ -147,7 +147,7 @@ The whole chessboard includes now they're neutralizing Western Europe through th
 They understand America will be largely disarmed. We are being disarmed. The Clintonistas are rapidly dismantling our military, but didn't start in the Clintonistas. It started under George Bush and maybe even in the latter part of the Reagan administration. So project that trend, and it's, it's no secret how-
 
 [00:19:12] Art Bell:  
-Much, how much is the process accelerating with Clinton?
+How much, how much is the process accelerating with Clinton?
 
 [00:19:15] Don McAlvany:  
 Oh, incredibly, incredibly, it was accelerating incredibly with George Bush. But you understand there's not as much difference between a George Bush and a Bill Clinton as people would suppose. They both were socialists. They both were liberals. They both were members of Trilateral Commission, the Council on Foreign Relations, the Bilderbergers, and the Club of Rome, they're both globalists. They, like Gorbachev and Yeltsin and whoever follows, take orders from people that are far above them, and so this thing really begins to accelerate under George Bush, who believed, of course, in his New World Order, which he talked about hundreds of times.
@@ -516,7 +516,7 @@ Yes.
 [00:58:08] Don McAlvany:  
 I go into a lot of details about urban self-sufficiency. If you got to live in the city, what you do, you know, number one, if you could live in the country, if you could live in a small rural town, you're going to be much better off in the coming convulsions.
 
-If you think about the Russian Revolution, the people who lived way out in the hinterland and the countryside were the ones who much better chance of surviving, so I talk about country living versus urban self-sufficiency, and there's some things you can do if you live in the city. Homeschooling - they're trying to destroy kids' minds in the public schools. They're trying to mold them for the New World Order. Homeschooling is a great new movement. You got a million kids that have punched a major loophole in the educational monopoly that the political left has had.
+If you think about the Russian Revolution, the people who lived way out in the hinterland and the countryside were the ones who had a much better chance of surviving, so I talk about country living versus urban self-sufficiency, and there's some things you can do if you live in the city. Homeschooling - they're trying to destroy kids' minds in the public schools. They're trying to mold them for the New World Order. Homeschooling is a great new movement. You got a million kids that have punched a major loophole in the educational monopoly that the political left has had.
 
 [00:58:53] Art Bell:  
 Are they going to be able to stop it?
@@ -600,7 +600,7 @@ Okay, one of the areas of self-sufficiency that ties in with what you were sayin
 You bet. And -
 
 [01:07:02] Don McAlvany:  
-I have already gotten a number of things. I wrote about him and a lot of the different shortwave-type receivers he's got in my July newsletter, which I'm going to send out to the people who call in. You need to get some world receiver, world-band-type receiver radios. These are not expensive; you can get them for a few hundred bucks. I'm frankly going to get my ham radio license and get the ability to communicate two-way around the world, and I'm working on that one right -
+I have already gotten a number of things. I wrote about him and a lot of the different shortwave-type receivers he's got in my July newsletter, which I'm going to send out to the people who call in. You need to get some world receiver, world-band-type receiver radios. These are not expensive; you can get them for a few hundred bucks. I'm frankly going to get my ham radio license and get the ability to communicate two-way around the world, and I'm working on that one right now.
 
 [01:07:30] Art Bell:  
 Good for you, Don. I'm a ham. Have been all my life. I'm sitting in a room right now with the studio on one side, my full ham set on the other side, and the third side is a 486 computer printer. The whole ball of wax, and I'm up to my neck in all of this kind of communication.
@@ -716,12 +716,24 @@ Many of them are of the so-called hated Christian right that the Clintonistas ar
 
 Okay, and so our side has 5 or 10%. Now, unfortunately, in the middle are the 80 to 90% of the sheeple, the sheep, the people who don't think. The masses. Every civilization which is in decline has the great majority who don't think, and so the balance of power either goes between our 5 or 10% or their 5 or 10%. The difference is they control all the levers of power right now, and we don't. We do we do not control power in the United States. Our side, but we have made major inroads in the communications area and the homeschooling area.
 
-They don't know how to disarm the American people. They're going to try, and they're going to run run flat into a brick wall when they try. I believe, and so there are major obstacles, and as you and I both have agreed, major confrontation is coming over the next three or four years. How it will turn out, I don't know. As George Washington said, the event is in the hand of God. I don't know how it's going to turn out, but I do believe that if more Americans don't wake up, we could very well lose all of our freedom and be served in the New World Order.
+They don't know how to disarm the American people. They're going to try, and they're going to run run flat into a brick wall when they try. I believe, and so there are major obstacles, and as you and I both have agreed, major confrontation is coming over the next three or four years. How it will turn out, I don't know. As George Washington said, the event is in the hand of God. I don't know how it's going to turn out, but I do believe that if more Americans don't wake up, we could very well lose all of our freedom and be serfs in the New World Order
 
 [01:21:15] Art Bell:  
-Well, on the negative, on the negative side of things, what worries me is I'm going to drag you back to Waco for a second. Waco occurred. These people were literally burned out. I've felt that if they had a cross on top of that building, they never could have stood the pictures of the tanks crushing a building with a cross. But nevertheless, they did. The burning occurred. It was awful. In my opinion, it was murder.
+Well, on the neg-
 
-We just had a big congressional investigation over Whitewater that went, in essence, absolutely nowhere. Couple sacrificial lambs. That's all. Major coverup. And so why no congressional investigation of Waco? Why aren't we seeing Janet Reno being grilled? Why aren't we getting the computer memos trying to decide how the decisions were made and where everything went wrong? It's just died, and the American people sat back and have let it die.
+[01:21:16] Don McAlvany:  
+Before the end of the decade.
+
+[01:21:16] Art Bell:  
+Yeah, on the negative side of things, what worries me is I'm going to drag you back to Waco for a second. Waco occurred. These people were literally burned out. I've felt that if they had a cross on top of that building, they never could have stood the pictures of the tanks crushing a building with a cross. But nevertheless, they did. The burning occurred. It was awful. In my opinion, it was murder.
+
+We just had a big congressional investigation over Whitewater that went, in essence, absolutely nowhere. Couple sacrificial lambs. That's all.
+
+[01:21:45] Don McAlvany:  
+Major coverup.
+
+[01:21:46] Art Bell:  
+And so why no congressional investigation of Waco? Why aren't we seeing Janet Reno being grilled? Why aren't we getting the computer memos trying to decide how the decisions were made and where everything went wrong? It's just died, and the American people sat back and have let it die.
 
 [01:22:04] Don McAlvany:  
 Yeah, the American people slept through that one, but that's the bad news. And of course, the government murdered those people: men, women, and children. They gassed them, they burned them. The morning they went in, they knew they were going to gas them and burn them. That was the intention. They never intended to let any of that alive.
@@ -812,7 +824,13 @@ I don't know. I would say that there probably are some of those. I remember when
 
 Part of the agenda of the establishment has been to normalize relations with Cuba. Now it doesn't look on the surface like that's the direction it's going, but has been to normalize relations with Cuba so that we could drop this long embargo and start giving aid to Cuba, et cetera, et cetera, and I think that that is one of the goals of the political left. And you've had people on our side have certainly, I think, pushed for just the opposite, pushed to do anything impossible to overthrow Castro, which we should have done 25 years ago.
 
-I think that out of this whole thing could come negotiations between the Clinton State Department and the Castro government, and that before it's all over, I think that this thing could go the opposite direction, and you could see a relaxing of tensions between Cuba and America, and indeed an opening up of relations between the two. That is one of their goals. I know that that is one of the goals of the Clinton administration.
+I think that out of this whole thing could come negotiations between the Clinton State Department and the Castro government, and that before it's all over, I think that this thing could go the opposite direction, and you could see a relaxing of tensions between Cuba and America,
+
+[01:31:19] Art Bell:  
+Interesting.
+
+[01:31:20] Don McAlvany:  
+And indeed an opening up of relations between the two. That is one of their goals. I know that that is one of the goals of the Clinton administration.
 
 [01:31:28] Art Bell:  
 Well, isn't it a little strange that we're going to go to New York and negotiate with Castro one subject only, supposedly, and that is getting Castro to, in effect, clamp down and and stop what's going on?

@@ -1070,7 +1070,13 @@ Right. Well, why don't I tell you what the target experiments were and what we f
 Please.
 
 [00:54:47] William A. Tiller:  
-Okay, we took there were four target experiments, and one target experiment means one of these devices. Okay, because you only have one imprint.
+Okay, we took there were four target experiments, and one target experiment means one of these devices. Okay, because you
+
+[00:54:55] Art Bell:  
+Right.
+
+[00:54:55] William A. Tiller:  
+only have one imprint.
 
 [00:54:56] Art Bell:  
 Right.
@@ -1259,7 +1265,13 @@ That's quantum, though. It sounds quantum to me.
 Well, that's because people talk about information entanglement, and the only one they know is the quantum one. But the quantum one is dealing with nucleons, very small particles, near absolute zero. Okay, of temperature.
 
 [01:08:24] Art Bell:  
-Do you claim, Professor, to have some understanding of how the information gets from- You do?
+Do you claim, Professor, to have some understanding of how the information gets from-
+
+[01:08:29] William A. Tiller:  
+Yes.
+
+[01:08:30] Art Bell:  
+You do?
 
 [01:08:30] William A. Tiller:  
 Yes, I do. We may get into that, but that may be a little more complex than your audience would like. But we can let's just move the next step. The next step is let me go back to this business of DC magnetic field polarity effect.
@@ -1384,8 +1396,14 @@ This zero point place.
 [01:17:28] William A. Tiller:  
 Well, zero point is a little different, but it's-
 
-[01:17:32] Art Bell:  
-Talking about a power that conceivably would be the same source you're speaking of.
+[01:17:31] Art Bell:  
+Well, it's talking about a power that
+
+[01:17:35] William A. Tiller:  
+Yes.
+
+[01:17:35] Art Bell:  
+conceivably would be the same source you're speaking of.
 
 [01:17:37] William A. Tiller:  
 Right. Well, there are two issues on zero point energy. The zero point energy issue is the energy. It's due to the vibrational states of atoms at absolute zero, and that energy is huge, okay, from matter, but it is trivial compared to what is stored in the latent vacuum itself. Now, many people use zero-point energy loosely, meaning that they include the vacuum energies. And I'm just trying to be more clear and more careful, so that we can distinguish them. They're both useful, but ultimately useful. But the one where our entire evolutionary future is is in probing the vacuum.
@@ -1502,10 +1520,10 @@ Professor, I take it that you are monitoring parallel work being done, for examp
 Yes, I know Bob Jahn and Roger Nelson.
 
 [01:28:09] Art Bell:  
-Okay, good. So you well know about human consciousness. Yes.
+Okay, good. So you well know about the human consciousness.
 
 [01:28:12] William A. Tiller:  
-And their device and such.
+Yes. And their device and such.
 
 [01:28:15] Art Bell:  
 Yes.
@@ -1739,7 +1757,7 @@ The results were that we found that the pH went up exponentially with time, and 
 All right, and again, so the audience understands one pH. The likelihood of that is what?
 
 [01:44:42] William A. Tiller:  
-I mean, it's a huge. I mean, the issue our measurement accuracy is 0.01. To have that possibility occur in nature, I probably couldn't even calculate how improbable it is. Determined by the local CO2 concentration and the temperature at the site, and let's just say it's very improbable that it would happen by any kind of random process. And then anyway, so the thing is, we saw information entanglement between the IIED sites and the non-IIED sites.
+I mean, it's a huge. I mean, the issue our measurement accuracy is 0.01. To have that possibility occur in nature, I probably couldn't even calculate how improbable it is. It's determined by the local CO2 concentration and the temperature at the site, and let's just say it's very improbable that it would happen by any kind of random process. And then anyway, so the thing is, we saw information entanglement between the IIED sites and the non-IIED sites.
 
 [01:45:23] Art Bell:  
 You've measured it, yes.
@@ -2092,10 +2110,16 @@ Yep.
 And second of all, there when you talk about magic, I mean science and magic are two different. There is no magic. It's all science.
 
 [02:06:48] William A. Tiller:  
-Oh, it's all science,
+Oh, it's all-
 
-[02:06:49] Caller 13:  
-But it's-
+[02:06:48] Art Bell:  
+It's all-
+
+[02:06:48] William A. Tiller:  
+It's all science, but it's-
+
+[02:06:49] Art Bell:  
+Yes.
 
 [02:06:50] William A. Tiller:  
 But it is. The dilemma is if it's well beyond the prevailing paradigm.

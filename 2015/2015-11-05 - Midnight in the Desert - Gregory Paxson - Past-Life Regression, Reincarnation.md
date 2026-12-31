@@ -732,7 +732,13 @@ And there might be some specific event that is hooked to their current problem t
 All right, good. If you'd said otherwise, we'd probably terminated the interview now.
 
 [00:49:02] Gregory Paxson:  
-Well, fair enough, and you should have.
+Well, fair enough.
+
+[00:49:04] Art Bell:  
+Uh-huh.
+
+[00:49:04] Gregory Paxson:  
+And you should have.
 
 [00:49:06] Art Bell:  
 Yeah,
@@ -1125,16 +1131,16 @@ Right. Right.
 If the answer is yes, tell me the words you are saying, and then I want to make the least change in it I can that will get the effect I want because I don't want to manipulate it, but I do want the person to be free from a declaration they claimed in another life that will pop up in the current life.
 
 [01:08:16] Art Bell:  
-All right. Here's a question for you. Let's take your example. The man says, "I'll never love another woman," and in fact, that's very powerful, very emotional, and it is now carried forward to the current life, and this is what we're trying to cure. So, at this point, when you're asking, "Do you want this to continue to be true?" Who are you asking, Gregory? Are you asking?
+All right. Here's a question for you. Let's take your example. The man says, "I'll never love another woman," and in fact, that's very powerful, very emotional, and it is now carried forward to the current life, and this is what we're trying to cure. So, at this point, when you're asking, "Do you want this to continue to be true?" Who are you asking, Gregory? Are you asking the p-
 
 [01:08:47] Gregory Paxson:  
 Yeah,
 
 [01:08:47] Art Bell:  
-Right. Who are you asking?
+Right? Who are you asking?
 
-[01:08:52] Gregory Paxson:  
-You know, it's there's a split consciousness. I know this from being regressed a lot of times myself. Part of me knows I'm in the room, but a bigger part of me is really engaged in that experience of that past personality.
+[01:08:49] Gregory Paxson:  
+Yeah. Um, you know, it's there's a split consciousness. I know this from being regressed a lot of times myself. Part of me knows I'm in the room, but a bigger part of me is really engaged in that experience of that past personality.
 
 [01:09:05] Art Bell:  
 Right.
@@ -1598,13 +1604,13 @@ In a standing position, and then I might ask, "Are you moving your feet?" And mo
 Right? I totally get it. They float, and the next question would be, you know, then what do they need the legs and the feet for anyway? If they can float everywhere they go. If they're in some sort of dimension where that where physics are different and they can do that, then I guess it's their own brain projecting the legs and feet.
 
 [01:34:20] Gregory Paxson:  
-It. I don't know that,
+It. I don't know that. I-
 
 [01:34:22] Art Bell:  
-Or maybe not.
+Or maybe not. I-
 
 [01:34:23] Gregory Paxson:  
-I don't know. I don't know that's true or not true.
+And I don't know. I don't know that that's true or not true. Okay?
 
 [01:34:25] Art Bell:  
 Yeah, there's a lot of things I fully expect you to say "I don't know" to because you can't know it all.
@@ -1657,7 +1663,7 @@ When they move into it, though, they don't describe it as a tunnel. They describ
 Tractor beam.
 
 [01:38:23] Gregory Paxson:  
-And if I ask them to focus intently on the very center of the light,
+And if I ask them to focus intently on the very center of the light, they move faster.
 
 [01:38:26] Art Bell:  
 Okay, you're popping your P's again. So you must have moved your mic.
@@ -1942,7 +1948,13 @@ All right. How many people like you, Gregory, are there? I mean, that's actually
 I don't know. I would refer someone to the website for it's called IARRT, which stands for the International Association for Regression Research and Therapy.
 
 [01:51:55] Art Bell:  
-Okay, all right. Here's what I'm going to do. I'm turning you off for just a second to give my audience to talk. The lines are already full. Our national line is area code 952-225-5278, 952-225-5278. There's another way to get to us, and I can see that's filling too, and that is by Skype in North America and Canada. Simply call us at MITD51, M-I-T-D-51. In the rest of the world, outside the country, it would be MITD55. That's MITD55. Okay, that's it. If you're ready, I would like to allow some questions. I could have done the whole three hours with you without ever opening a phone line, Gregory. But you know, it's a talk show, and it feels selfish. It's just that you're so interesting, and there's so much more we could do. That there's another show in you. I can feel it. So let's begin. I've got to let these people ask questions.
+Okay, all right. Here's-
+
+[01:51:56] Gregory Paxson:  
+Dot org.
+
+[01:51:57] Art Bell:  
+Here's what I'm going to do. I'm turning you off for just a second to give my audience to talk. The lines are already full. Our national line is area code 952-225-5278, 952-225-5278. There's another way to get to us, and I can see that's filling too, and that is by Skype in North America and Canada. Simply call us at MITD51, M-I-T-D-51. In the rest of the world, outside the country, it would be MITD55. That's MITD55. Okay, that's it. If you're ready, I would like to allow some questions. I could have done the whole three hours with you without ever opening a phone line, Gregory. But you know, it's a talk show, and it feels selfish. It's just that you're so interesting, and there's so much more we could do. That there's another show in you. I can feel it. So let's begin. I've got to let these people ask questions.
 
 [01:53:03] Gregory Paxson:  
 Okay, fine.
@@ -2155,10 +2167,16 @@ I could do so many hours with you. This poor person. Hello there, caller. Are yo
 That one ran for it.
 
 [02:01:13] Art Bell:  
-No, they're there. I know they are. Hello, caller. Caller.
+No, they're there. I know they are. Hello, caller.
+
+[02:01:16] Gregory Paxson:  
+Oh, okay.
+
+[02:01:17] Art Bell:  
+Caller.
 
 [02:01:17] Caller 2:  
-Hello. Can you hear me?
+Hello. Can you hear me? Can you hear me?
 
 [02:01:18] Art Bell:  
 I do. I hear you. Hallelujah.
@@ -2211,7 +2229,7 @@ Dark Matter Network News. This is Amy Martin. Mysterious UFOs appearing in cloud
 [02:06:13] Art Bell:  
 A lot of people asking on computer and otherwise, Gregory, if people can learn to do regressions themselves,
 
-[02:06:25] Gregory Paxson:  
+[02:06:29] Gregory Paxson:  
 They can, and I can. But I can't like maintain the focus for more than 5 or 10 minutes, which is not long enough.
 
 [02:06:42] Art Bell:  
@@ -2319,11 +2337,17 @@ Michelle. I'm going to have to ask you. Hold on, just a moment, Michelle. I'm go
 [02:10:35] Caller 4 (Michelle):  
 Yeah, I can listen, and no problem.
 
-[02:10:37] Art Bell:  
-Okay, thank you. Michelle is transgender, and she lives in Tokyo and teaches. That's the reason for the question. Okay, well,
+[02:10:38] Art Bell:  
+Okay, thank you.
 
-[02:10:46] Gregory Paxson:  
-I've worked with a couple of transgender people who at least confess to it. I don't know if I've worked with others. They're human beings like everybody else.
+[02:10:38] Caller 4 (Michelle):  
+Thank you.
+
+[02:10:39] Art Bell:  
+Michelle is transgender, and she lives in Tokyo and teaches. That's the reason for the question.
+
+[02:10:45] Gregory Paxson:  
+Okay, well, I've worked with a couple of transgender people who at least confess to it. I don't know if I've worked with others. They're human beings like everybody else.
 
 [02:10:56] Art Bell:  
 Sure.

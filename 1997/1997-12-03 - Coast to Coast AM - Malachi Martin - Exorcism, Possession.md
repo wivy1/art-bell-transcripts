@@ -436,7 +436,7 @@ That's exactly it. You've got it. That's exactly it. You can be outwitted by a c
 That's really quite remarkable to consider, because I suppose the purist would suggest that an absolute rock solid faith would be sufficient, or should be sufficient, with God's power behind you. But actually, there's an there are other aspects, including wit. In other words, that you not be fooled by somebody brighter than yourself.
 
 [00:24:26] Malachi Martin:  
-That's right, intelligence, intelligence. There's nothing can beat intelligence when it comes down to brass tacks. A fight like this, because it's a real struggle. And you see, we humans as such, we are inclined to not try exactly, but we inclined to be very fascinated by some intellectual problem, and we can be lured into accepting a situation where we become we fall under the influence of a superior intellect because usually, not always, but usually, the demon has a superior mind compared to ours. Usually, usually.
+That's right, intelligence, intelligence. There's nothing can beat intelligence when it comes down to brass tacks. A fight like this, because it's a real struggle. And you see, we humans as such, we are inclined to not try exactly, but we inclined to be very fascinated by some intellectual problem, and we can be lulled into accepting a situation where we become- we fall under the influence of a superior intellect because usually, not always, but usually, the demon has a superior mind compared to ours. Usually, usually.
 
 [00:25:18] Art Bell:  
 Well, that really must make you think several times as you go into an exorcism.
@@ -1330,7 +1330,13 @@ There was a specific one which they explained by saying aurora borealis. It wasn
 And he said. And he said what?
 
 [01:19:43] Malachi Martin:  
-Well, he was in Berchtesgaden at the Wolf's Lair. That was his famous place when he for weekends with his cabinet. And Speer, Albert Speer, who was a member of his cabinet, his architect, tells us in his second book that night they all stood on the esplanade of his villa in the Bavarian mountains, looking out to the east and seeing these extraordinary sights of light. And Hitler said, "Yeah, now we have to shed blood. We didn't shed blood in taking the Saar. We didn't shed blood in taking Czechoslovakia, but now we're going to shed blood."
+Well, he was in Berchtesgaden at the Wolf's Lair. That was his famous place when he for weekends with his cabinet. And Speer, Albert Speer, who was a member of his cabinet, his architect, tells us in his second book that that night they all stood on the esplanade of his villa,
+
+[01:20:03] Art Bell:  
+Mm-hmm.
+
+[01:20:04] Malachi Martin:  
+In the Bavarian mountains, looking out to the east and seeing these extraordinary sights of light. And Hitler said, "Ja. Nun. Now we have to shed blood. We didn't shed blood in taking the Saar. We didn't shed blood in taking Czechoslovakia, but now we're going to shed blood."
 
 [01:20:25] Art Bell:  
 So he took that as a sign.
@@ -1459,7 +1465,19 @@ But apparently, behind that facade, why's anyway? Ah, the little people.
 The little people. Well, the little people. It's the ancient Celtic myth that the fairies, the little people, the wee people, dwell in the ruined forts and castles, of which Ireland is full, by the way, ruins of chapels and churches and towers and castles and old houses, etc. But it is purely and simply a Celtic myth. But around it, they have woven an entire literature.
 
 [01:24:25] Art Bell:  
-I wonder, Father, if today's little people in America and the world that are called greys, aliens, are the same sort of mythological creatures that were in Ireland.
+I wonder, Father, if today's little people in America and the world
+
+[01:24:30] Malachi Martin:  
+Yes.
+
+[01:24:30] Art Bell:  
+That are called greys, aliens,
+
+[01:24:33] Malachi Martin:  
+Yes.
+
+[01:24:34] Art Bell:  
+Are the same sort of mythological creatures that were in Ireland.
 
 [01:24:39] Malachi Martin:  
 I have always wondered the same thing, Art. I have no answer to it at all. I have no answer to it at all. There is a great myth, or not myth, but mystery in Ireland, the banshee. Did you ever hear the banshee?
@@ -2797,7 +2815,13 @@ Extremely.
 How do you reconcile his writings about past lives and that sort of thing?
 
 [02:08:20] Malachi Martin:  
-Well, I'll tell you, Tom. There's no doubt about it. Two things are clear about Edgar Cayce. First of all, he had extraordinary middle plateau powers. That is, psychic gift, extraordinary, quite extraordinary. There's at least one doctor in New Jersey today that still uses his formula, his formulae, to raise afflictions and diseases. And he did this without any medical instruction. As such, extraordinary perceptions in that sense, an extraordinary perception. He just had it, and it came to him. It was a psychic gift. On the other hand, he did make egregious errors, intellectualizing his condition. He fell into various sort of illusions about God and about life and death and the hereafter. And that part, if you were wise, if you take my advice, you'd drop any teachings he has about that. But there's no doubt about it. I know a person, a lady, who a woman who whose sight was saved because she went to a doctor in New Jersey who used Cayce's formula.
+Well, I'll tell you, Tom. There's no doubt about it. Two things are clear about Edgar Cayce. First of all, he had extraordinary middle plateau powers. That is, psychic gift, extraordinary.
+
+[02:08:36] Caller 11 (Tom):  
+Yes.
+
+[02:08:36] Malachi Martin:  
+Quite extraordinary. There's at least one doctor in New Jersey today that still uses his formula, his formulae, to raise afflictions and diseases. And he did this without any medical instruction. As such, extraordinary perceptions in that sense, an extraordinary perception. He just had it, and it came to him. It was a psychic gift. On the other hand, he did make egregious errors, intellectualizing his condition. He fell into various sort of illusions about God and about life and death and the hereafter. And that part, if you were wise, if you take my advice, you'd drop any teachings he has about that. But there's no doubt about it. I know a person, a lady, who a woman who whose sight was saved because she went to a doctor in New Jersey who used Cayce's formula.
 
 [02:09:41] Caller 11 (Tom):  
 He did have some amazing formulas that those that he came up with

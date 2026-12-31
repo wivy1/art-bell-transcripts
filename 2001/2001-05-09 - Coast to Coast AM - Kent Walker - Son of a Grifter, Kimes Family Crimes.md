@@ -1439,7 +1439,7 @@ Well, because I was with my stepfather, and he was also a defendant in the case.
 Right.
 
 [01:41:08] Kent Walker:  
-But anyway, we got cuffed. We got yanked out of the car and cuffed, and we had no idea what was going on. They said that Sante Thompson escaped, and what had happened is that she had she's done her homework and exhibited every type of ailment she possibly could to get her put into the hospital.
+But anyway, we got cuffed. We got yanked out of the car and cuffed, and we had no idea what was going on. They said that Sante Kimes had escaped, and what had happened is that she had she's done her homework and exhibited every type of ailment she possibly could to get her put into the hospital.
 
 [01:41:23] Art Bell:  
 Right.

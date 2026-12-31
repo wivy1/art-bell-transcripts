@@ -447,7 +447,13 @@ Yeah, I can see that people have that reaction to the Satanic Bible. You know, A
 All right. So then, why not call yourself a humanist and avoid all of this? You know, everything-
 
 [00:55:20] Blanche Barton:  
-Because that wouldn't be that the it wouldn't be addressing the essential problem that Satanism, calling it Satanism, represents. You know, it's Satanism isn't just atheistic; it's anti-theistic, and it's not just a matter of oh well, okay, so that works for them. Okay, that's fine. It's not fine. People who are running our country, that are running our world, all around the world, they most of them are basing their lives on irrationality and muddled thinking and scapegoating, and these people are leading us in certain directions economically, socially, ecologically, and it's going to affect you one way or another. It's going to affect you, and so Satanists, by nature, choose active opposition. You need something constructive for your life, not just a denial of something like atheism.
+Because that wouldn't be- it wouldn't be
+
+[00:55:22] Art Bell:  
+Uh-huh.
+
+[00:55:23] Blanche Barton:  
+addressing the essential problem that Satanism, calling it Satanism, represents. You know, it's Satanism isn't just atheistic; it's anti-theistic, and it's not just a matter of oh well, okay, so that works for them. Okay, that's fine. It's not fine. People who are running our country, that are running our world, all around the world, they most of them are basing their lives on irrationality and muddled thinking and scapegoating, and these people are leading us in certain directions economically, socially, ecologically, and it's going to affect you one way or another. It's going to affect you, and so Satanists, by nature, choose active opposition. You need something constructive for your life, not just a denial of something like atheism.
 
 [00:56:18] Art Bell:  
 Choose active opposition. So, is it called Satanism only to choose having that opposition?
@@ -739,7 +745,7 @@ All right.
 We're sort of the cleanup team.
 
 [01:21:45] Art Bell:  
-You also asked about reincarnation.
+He also asked about reincarnation.
 
 [01:21:48] Blanche Barton:  
 I have again. I my mind is open to reincarnation, quite frankly.
@@ -800,6 +806,9 @@ We do. We do have prisoners who contact us who say they're having trouble gettin
 
 [01:25:35] Caller 3 (Lewis):  
 Well, thank you for answering my questions. Thank you, Mister Bell.
+
+[01:25:37] Blanche Barton:  
+Sure. Thank you, Lewis.
 
 [01:25:38] Art Bell:  
 Right, sure. Thank you very much for the call. I appreciate it. We have so many. Let's go to way back to West Virginia.
@@ -1087,10 +1096,10 @@ I'm actually interested in that, and that I do have a question, though. Why do y
 Well, if they're practicing magic and they're and it's working for them, my only beef with Wiccans, well, two beefs really, is one they worship a horned god, and if you're worshiping a horned god, I don't see why you don't just call it Satan. You know, I mean, you can call it Pan, you can call it Lucifer, because it's more comfortable for you. But you know, just grow a pair and call it Satan. You know,
 
 [01:44:42] Caller 8 (Paula):  
-Yeah. I'm just asking this because, like, I was talking to my one of them at the moment, and it was like, just say that. But yeah, thank you, thank you.
+Yeah. I'm just asking this because, like, I was talking to my one of them at the moment, and it was like, "She just say that?" But yeah, thank you, thank you.
 
 [01:44:54] Blanche Barton:  
-The other point is that during the Satanic Panic, a lot of Wiccans were asked, you know, well, what about Satanists? You know, what do they do? They do bad things, or they were attacked. They were thrown into the same boiling pot of water with Satanists in these accusations. And instead of coming forward and saying, "Yes, I'm a Wiccan. I've read about Satanism. I know Satanists, and they don't do bad things." Instead, a lot of them actually crawled on the bandwagon to protect themselves and said, "Oh, we're good witches, but those people over there-I don't know what they're doing." So I was front and center to that.
+The other point is that during the Satanic Panic, a lot of Wiccans were asked, you know, well, what about Satanists? You know, what do they- do they do bad things? Or they were attacked. They were thrown into the same boiling pot of water with Satanists in these accusations. And instead of coming forward and saying, "Yes, I'm a Wiccan. I've read about Satanism. I know Satanists, and they don't do bad things." Instead, a lot of them actually crawled on the bandwagon to protect themselves and said, "Oh, we're good witches, but those people over there-I don't know what they're doing." So I was front and center to that.
 
 [01:45:33] Caller 8 (Paula):  
 There is no good and evil. There is no good and evil.
@@ -1388,13 +1397,25 @@ Yeah, it sounds like they're more having fun with it than anything.
 Yeah, exactly. Yes, I see your point. Yes, we do have a 666 box, and I have a 666 box for my newsletter as well, and it was available, and you know why not take it just because other people seem to think it's so important. It's kind of a wink, just a wink.
 
 [02:10:45] Caller 13 (Jeremy):  
-Towards the Book of Daniel's, or it's a link towards Babylonian astrology.
+Towards the Book of Daniel's, or it's a link towards
+
+[02:10:49] Blanche Barton:  
+It's-
+
+[02:10:49] Caller 13 (Jeremy):  
+Babylonian astrology.
 
 [02:10:51] Blanche Barton:  
-It's a wink.
+It's a wink toward-
 
 [02:10:51] Art Bell:  
-If you wanted to link to that, sir, then it links to that. I guess people, you know, make up their own links. I don't know. Indio, California, on the phone. You're on with Blanche. Hello.
+Well, if you wanted to link to that, sir, then it links to that. I guess people,
+
+[02:10:56] Blanche Barton:  
+Right.
+
+[02:10:56] Art Bell:  
+you know, make up their own links. I don't know. Indio, California, on the phone. You're on with Blanche. Hello.
 
 [02:11:05] Caller 14:  
 Hello, Art. Thank you very much.
@@ -1439,10 +1460,13 @@ Oh my God! I'll never forget it. I mean, it was.
 Well, I think he accomplished his goal then.
 
 [02:13:02] Art Bell:  
-Apparently. All right. Well, listen. Thank you very much. That was interesting. She did obviously remember it very clearly. Somewhere in California.
+Apparently. All right. Well, listen. Thank you very much. That was interesting. She did obviously remember it very clearly.
 
-[02:13:11] Art Bell:  
-Hello, you're on the air. Not a lot of time.
+[02:13:09] Blanche Barton:  
+And-
+
+[02:13:10] Art Bell:  
+Somewhere in California. Hello, you're on the air. Not a lot of time.
 
 [02:13:13] Caller 15 (Larry):  
 Ah, yeah, I'm calling from Hawaii.
@@ -1451,7 +1475,13 @@ Ah, yeah, I'm calling from Hawaii.
 Hawaii!
 
 [02:13:16] Caller 15 (Larry):  
-And actually, yeah. You know, Art, I'm so glad you're back. You make my night so good.
+And actually, yeah. You know, Art, I'm so glad you're back.
+
+[02:13:20] Art Bell:  
+Thank you.
+
+[02:13:20] Caller 15 (Larry):  
+You make my night so good.
 
 [02:13:22] Art Bell:  
 Thank you.

@@ -409,7 +409,13 @@ Well, now see, that's conjecture, not that it will come out, but how much it wil
 It's a prediction, though.
 
 [00:33:50] Art Bell:  
-All right, well, fair enough. Private Parts when I haven't even seen Mars Attacks?
+All right, well,
+
+[00:33:50] Caller 7:  
+Are you gonna go see it, Art?
+
+[00:33:51] Art Bell:  
+Fair enough. Private Parts when I haven't even seen Mars Attacks?
 
 [00:33:57] Caller 7:  
 Wow, we're talking Howard Stern here. I mean, you do like Howard, right?
@@ -1639,7 +1645,7 @@ Oh, geez. I'm sorry. I just assumed that.
 Well,
 
 [01:25:28] Caller 24:  
-That's just the way it-
+That's just the way it appears to me.
 
 [01:25:29] Art Bell:  
 You've seen people delineate out "assumed" on the blackboard, right?
@@ -3652,7 +3658,19 @@ And well, yeah, he's a great guy. He was a professor at Harvard. Now, this might
 That's cool.
 
 [02:16:57] Caller 44:  
-I was outside of his room a couple nights before he passed on.
+I was outside
+
+[02:16:58] Art Bell:  
+Yes.
+
+[02:16:58] Caller 44:  
+of his room
+
+[02:16:59] Art Bell:  
+Yes.
+
+[02:16:59] Caller 44:  
+a couple nights before he passed on.
 
 [02:17:01] Art Bell:  
 Right.

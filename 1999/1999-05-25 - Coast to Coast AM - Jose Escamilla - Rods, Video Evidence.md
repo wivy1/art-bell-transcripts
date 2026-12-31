@@ -304,7 +304,7 @@ Right, and you know, under the cover of the sun, they've managed to pick up shot
 But some of them could be rods, couldn't they?
 
 [00:21:13] Jose Escamilla:  
-Oh yeah, they've got - they captured an incredible amount of rod stuff that is just totally. I mean, they have brought out a way to film the undulations of the rods as we would like to look at them scientifically with high-speed film, and they've done this shooting into the sun and a lot of the stuff they've captured. They've captured a lot of rods, and they've also captured an incredible amount of unusual looking craft. And this is why I'm doing a thing with them called Sky Monsters, which is going to deliver a look at things that are in the skies that have to be addressed. I mean, there's things flying around us and among us that are of extra-
+Oh yeah, they've got - they captured an incredible amount of rod stuff that is just totally. I mean, they have brought out a way to film the undulations of the rods as we would like to look at them scientifically with high-speed film, and they've done this shooting into the sun and a lot of the stuff they've captured. They've captured a lot of rods, and they've also captured an incredible amount of unusual looking craft. And this is why I'm doing a thing with them called Sky Monsters, which is going to deliver a look at things that are in the skies that have to be addressed. I mean, there's things flying around us and among us that are of extraordinary origin.
 
 [00:21:49] Art Bell:  
 There's no doubt about it. I mean, I'm sitting here watching it now. These videotapes. Is there anything they can get now? I like to let a guest plug whatever he's got. So okay.
@@ -484,7 +484,7 @@ They said, "We only fund expeditions with accredited, you know, professors of un
 Oh.
 
 [00:31:16] Jose Escamilla:  
-I'm not accredited. I am not accredited.
+I'm not accredited. I am not an accredited scientist.
 
 [00:31:19] Art Bell:  
 Well, I know, but yes, yes, maybe so, Jose. But once you have presented them with undeniable evidence of the existence of a whole new life form, which is what this is. How can they not go out and find an accredited scientist to go with you on this expedition? Isn't it that important?
@@ -727,7 +727,7 @@ Well, you should. I mean, people. How many times have you looked for a bumblebee
 Yep.
 
 [00:48:26] Jose Escamilla:  
-These things, maybe you know, one of the titles that I had for a video was called "Invisible Invasion." I mean, here we are doing our normal day routines. Okay, I was sitting in Burbank here one time at a friend's patio, and I see rods all over the place. I'm looking in the sky. People walking in the street, looking at me, looking up. They look up. They see nothing. They keep on going about their business, and I'm over here. I'm going, man. Nobody sees what I'm seeing. I mean, it's like an invisible invasion. I mean, if you really look at it, these things, maybe they don't want to be seen, or maybe they don't care. You know, it's just that we -
+These things, maybe you know, one of the titles that I had for a video was called "Invisible Invasion." I mean, here we are doing our normal day routines. Okay, I was sitting in Burbank here one time at a friend's patio, and I see rods all over the place. I'm looking in the sky. People walking in the street, looking at me, looking up. They look up. They see nothing. They keep on going about their business, and I'm over here. I'm going, man. Nobody sees what I'm seeing. I mean, it's like an invisible invasion. I mean, if you really look at it, these things, maybe they don't want to be seen, or maybe they don't care. You know, it's just that we've never paid attention.
 
 [00:49:02] Art Bell:  
 Or maybe the very nature of their existence doesn't lend itself to our particular spectrum of vision.
@@ -832,7 +832,13 @@ That's true. And you know, one of the major things that I did in order to disavo
 Or film artifacts, or you know, who knows, whatever.
 
 [00:57:37] Jose Escamilla:  
-Well, that's the way I looked at it too, and believe me, I can tell you what a video artifact is. I can tell you what a glitch is. I can tell you what film emulsion stains are. These things are doing flight patterns within videos that are taken that are from all different angles and viewpoints. I mean, there's no way anyone could fake this. Number one, I'm going to tell you, I am not faking it. It is definitely something that's there. I've had other people that are professionals in the video industry that have looked at the footage and they said, "Look, this is not a video artifact." We have even done tests using the VX1000 Sony cameras to try to disprove the camera artifact theory that okay, if a fast-moving object travels at such a high velocity, it will cause a blur even at 1/10,000 shutter setting, which is our coup de grâce in filming rods, that I've got it on the website. The CCD test with the Sony VX1000, where even using digital zoom, we shot an arrow into the air, basically using a crossbow, 150-pound crossbow, that shot an arrow that's 16 and a half inches in length. And what you see is what you get, no matter whether you film 10 feet away, 100 feet away, using digital zoom. What you see is what you get with these camcorders. I mean, they do not lie.
+Well, that's the way I looked at it too, and believe me, I can tell you what a video artifact is. I can tell you what a glitch is. I can tell you what film emulsion stains are. These things are doing flight patterns within videos that are taken that are from all different angles and viewpoints. I mean, there's no way anyone could fake this. Number one, I'm going to tell you, I am not faking it. It is definitely something that's there. I've had other people that are professionals in the video industry that have looked at the footage and they said, "Look, this is not a video artifact." We have even done tests using the VX1000 Sony cameras to try to disprove the camera artifact theory that okay, if a fast-moving object travels at such a high velocity, it will cause a blur even at 1/10,000 shutter setting, which is our coup de grâce in filming rods.
+
+[00:58:29] Art Bell:  
+Uh-huh.
+
+[00:58:30] Jose Escamilla:  
+And we've proven that - I've got it on the website. The CCD test with the Sony VX1000, where even using digital zoom, we shot an arrow into the air, basically using a crossbow, 150-pound crossbow, that shot an arrow that's 16 and a half inches in length. And what you see is what you get, no matter whether you film 10 feet away, 100 feet away, using digital zoom. What you see is what you get with these camcorders. I mean, they do not lie.
 
 [00:58:55] Art Bell:  
 Hear, hear. All right, here's one, and then we'll go to the phones. "Art, have we ever found any remains of a dead rod?"
@@ -1459,6 +1465,12 @@ I mean, they're playing around. I mean, that little - the little boy dressed as 
 Almost like a bat would get out of the way with a radar.
 
 [01:28:05] Jose Escamilla:  
+Yeah.
+
+[01:28:05] Art Bell:  
+You know.
+
+[01:28:05] Jose Escamilla:  
 I mean, for this thing to be able to travel such a high velocity and miss hitting his hand.
 
 [01:28:11] Art Bell:  
@@ -1744,7 +1756,7 @@ Yes, I've seen the video, and you know, I'd noticed the two different types of r
 Right?
 
 [01:39:32] Caller 11 (Bobby):  
-And so I was looking for this, and so I saw this thing, and it looks very - Mine looks more like a six-inch white firefly just streaking across, you know, during this loop-the-loop.
+And so I was looking for this, and so I saw this thing, and it looks very - Mine looks more like a six-inch white firefly just streaking across, you know, and doing this loop-the-loop.
 
 [01:39:46] Art Bell:  
 All right, well, let's stop here and ask. Let's talk about fireflies and bugs for a second. Do you have video of fireflies and bugs and stuff like that that you're able to present as a control to what you're showing us in this video? In other words, it would be interesting to see what a bug looks like traveling across the path of a video camera or a - something with very fast, very fast speed.

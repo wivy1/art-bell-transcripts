@@ -433,7 +433,13 @@ Yeah.
 I think. At least I feel that way. I mean, it doesn't look that bad, but I really need to do something about it one of these days.
 
 [00:35:55] Caller 6 (Kevin):  
-Yeah. Maybe. Oh gosh, this is the first time I've tried to call you. Like I said, in a few years, and I just got right through. So I don't really have much else to say. I just
+Yeah.
+
+[00:35:56] Art Bell:  
+Maybe.
+
+[00:35:59] Caller 6 (Kevin):  
+Well, gosh, this is the first time I've tried to call you. Like I said, in a few years, and I just got right through. So I don't really have much else to say. I just
 
 [00:36:06] Art Bell:  
 Well, that's all right. I appreciate you saying that much. When I was a kid, I was skinny. Boy, was I skinny! I mean, I looked definitely skinny. I was always skinny. And then somehow, when I got older, that changed. I think that what happened is that you know I've got a very sedentary job. I sit here and I talk. That's what I do. Or I sit and play on ham radio. Or I sit and work on electronics. Or I sit and read. But whatever I do has "sit" in front of it, and that's the main problem. West of the Rockies, you're on the air. Hello.
@@ -1179,8 +1185,14 @@ Well,
 [01:34:39] Alan Vaughan:  
 At any rate, the people who were screaming in the media in January that obviously Clinton was going to be impeached or resign aren't so sure of that anymore.
 
-[01:34:49] Art Bell:  
-Last election did that. Last election was a real shocker. You know, I said my one comment on the election was on this last election. I said Monica Lewinsky won the election.
+[01:34:48] Art Bell:  
+Mm-hmm. Last election did that. Last election was a real shocker.
+
+[01:34:52] Alan Vaughan:  
+Exactly. Exactly.
+
+[01:34:54] Art Bell:  
+You know, I said my one comment on the election was on this last election. I said Monica Lewinsky won the election.
 
 [01:35:02] Alan Vaughan:  
 She got more money out of it than anybody. Probably the wages of sin aren't they wonderful?
@@ -2341,13 +2353,25 @@ Basically, this was back in the old hippie days. Back in the end of the '60s, ea
 Oh, I see.
 
 [02:51:09] Caller 11 (Vince):  
-And it just kind of gradually went from one thing to another. I still go out and disappear clouds just.
+And it just kind of gradually went from one thing to another. I still go out and disappear clouds just f-
 
 [02:51:16] Alan Vaughan:  
-Okay, so it was essentially a mental training then that you went through,
+Okay.
+
+[02:51:16] Caller 11 (Vince):  
+Right.
+
+[02:51:16] Alan Vaughan:  
+So it was essentially a mental training then-
+
+[02:51:19] Caller 11 (Vince):  
+Right.
+
+[02:51:19] Alan Vaughan:  
+That you went through?
 
 [02:51:21] Caller 11 (Vince):  
-Right? And we have tried one experiment that we have tried for a long time to do was an out of body thing where it was like, okay, whichever one of us gets an out of body experience, we're going to go visit the other one and then call them later and tell them what we saw. You know, whatever.
+Right. And we have tried one experiment that we have tried for a long time to do was an out of body thing where it was like, okay, whichever one of us gets an out of body experience, we're going to go visit the other one and then call them later and tell them what we saw. You know, whatever.
 
 [02:51:42] Alan Vaughan:  
 Well, again, that's you know, you're doing little experiments there, so you can get immediate feedback,

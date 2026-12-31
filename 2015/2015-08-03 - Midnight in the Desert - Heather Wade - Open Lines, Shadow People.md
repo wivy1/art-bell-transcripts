@@ -442,10 +442,16 @@ What I did was the first time I saw the thing, it scared me to death. I mean, an
 And so you did.
 
 [00:44:38] Caller 4:  
-I did, and you can do this too if you get rid of the fear. And the trick is to not look away.
+I did, and you can do this too if you get rid of the fear. And the trick is to not look away, 'cause your first rea-
 
 [00:44:43] Art Bell:  
-Okay, okay, okay. What happened? You relaxed, and then what?
+Okay, okay, okay. What happened?
+
+[00:44:46] Caller 4:  
+Okay.
+
+[00:44:46] Art Bell:  
+You relaxed, and then what?
 
 [00:44:48] Caller 4:  
 I relaxed the second time I saw it. It was a praying mantis.
@@ -937,6 +943,12 @@ Sydney, Australia. Excellent. Welcome to the program.
 I'm going to make this real quick because I'm I do child care and I just had to give you a call. I had an incident back in 2006, where I woke up in the middle of the night. I think it was around 2 a.m., and there was a very tall, dark creature standing between myself and the television. I was in bed.
 
 [01:10:01] Art Bell:  
+Did-
+
+[01:10:02] Caller 10 (Michelle):  
+I had a very small TV.
+
+[01:10:02] Art Bell:  
 Michelle. Michelle. Did it have form, or what kind of form did you see?
 
 [01:10:07] Caller 10 (Michelle):  
@@ -2039,7 +2051,13 @@ And I said, "That's fine, no problem. Go see her. She misses you." So he leaves 
 Oh.
 
 [02:02:30] Caller 24 (Sylvia):  
-And I'm thinking, okay, that's weird. What's going on? A year later, I find him on Facebook, and it turns out that he was already a married man with kids, and that everything about him was a lie. And I felt so deceived by this. And not only was I felt deceived for what he did to me, but I thought about my parents and how he had deceived them as well. And I wanted to tell my parents at the time, but unfortunately, my father was dying from brain cancer, and I figured he can't be burdened by this, so I never said a word.
+And I'm thinking, okay, that's weird. What's going on? A year later, I find him on Facebook, and it turns out that he was already a married man with kids, and that everything about him was a lie. And I felt so deceived by this. And not only was I felt deceived for what he did to me, but I thought about my parents and how he had deceived them as well. And I wanted to tell my parents at the time, but unfortunately, my father was dying from brain cancer, and I figured he can't be burdened by this,
+
+[02:03:04] Art Bell:  
+Right.
+
+[02:03:04] Caller 24 (Sylvia):  
+so I never said a word.
 
 [02:03:05] Art Bell:  
 Right.
@@ -2258,7 +2276,13 @@ I said you're talking about Okinawa. A lot of people don't know that.
 Yeah, yeah. Where the you know the GIs weren't allowed to go there, but I did. We did. My me and my buddies.
 
 [02:11:56] Art Bell:  
-Well, it was pretty cool. I was at first military there, of course, but I turned around and went back to Okinawa as a civilian, and I lived in Naha, so I was all over the place there. You can bet on it.
+Well, it was pretty cool. I was at first military there, of course, but I turned around and went back to Okinawa as a civilian,
+
+[02:12:05] Caller 27 (Larry):  
+Right.
+
+[02:12:05] Art Bell:  
+and I lived in Naha, so I was all over the place there. You can bet on it.
 
 [02:12:10] Caller 27 (Larry):  
 Right, I was stationed at Naha.

@@ -635,7 +635,7 @@ That when this year's- here comes the anti-American part.
 Yeah, I'm sure.
 
 [00:57:08] Caller 6:  
-Okay. So we figure you guys are a little bit wimpy when you weather or not, right? And then the second part of the problem, or the- I don't know how to put this.
+Okay. So we figure you guys are a little bit wimpy when your weather and that, right? And then the second part of the problem, or the- I don't know how to put this.
 
 [00:57:18] Art Bell:  
 Come on, sir. Lay it out.
@@ -1182,6 +1182,12 @@ There's lots of cross-country skiing here.
 
 [01:17:35] Art Bell:  
 Yeah, I'll bet there is. I'll bet there is.
+
+[01:17:37] Caller 9:  
+And-
+
+[01:17:38] Art Bell:  
+How-
 
 [01:17:39] Caller 9:  
 Tons of snow.
@@ -2261,9 +2267,9 @@ An alien.
 An alien. From what star system do you emanate?
 
 [02:11:42] Caller 16:  
-Well, I'm from two galaxies away from this.
+Well, I'm from two galaxies away from this system.
 
-[02:11:44] Art Bell:  
+[02:11:45] Art Bell:  
 Two galaxies away.
 
 [02:11:47] Caller 16:  
@@ -3790,7 +3796,7 @@ Kind of like this radio program.
 Oh, my! Good to be here. The weird middle of the night. I'm Art Bell. Here we go. Okay, now you're back on the air again.
 
 [02:59:41] Caller 32 (Gabriella):  
-Okay.
+Oh, okay.
 
 [02:59:41] Art Bell:  
 And it sounds like a very, very interesting story.

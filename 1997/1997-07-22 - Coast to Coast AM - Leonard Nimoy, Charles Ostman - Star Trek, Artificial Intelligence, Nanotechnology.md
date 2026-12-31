@@ -428,7 +428,19 @@ You believe you believe this person will be the Antichrist, don't you?
 Yes, sir, I do.
 
 [00:33:44] Art Bell:  
-Uh huh. I knew it. And Kennedy, because he is attractive, was at that age attractive, charismatic, world leader.
+Uh huh. I knew it. And Kennedy, because he is attractive, was at that age attractive,
+
+[00:33:50] Caller 2:  
+Yes, he is very charismatic.
+
+[00:33:51] Art Bell:  
+Charismatic.
+
+[00:33:52] Caller 2:  
+World leader.
+
+[00:33:53] Art Bell:  
+World leader.
 
 [00:33:54] Caller 2:  
 Yes.
@@ -1277,10 +1289,10 @@ Right.
 They're flying around our airport, all kinds of stuff. But yeah, we're seeing them like all over the place. They're like menacing. These things are like scaring people. Dogs are hiding under cars and stuff.
 
 [01:16:55] Art Bell:  
-Yeah, but, yeah, but now wait a minute. Now I've been hearing about this now for years. Black helicopters, and I always ask people, has one yet injured anybody? Has one yet killed anybody? Has one yet strafed or hurt in any way any of the civilian population, have they? No.
+Yeah, but, yeah, but now wait a minute. Now I've been hearing about this now for years. Black helicopters, and I always ask people, has one yet injured anybody? Has one yet killed anybody? Has one yet strafed or hurt in any way any of the civilian population, have they?
 
 [01:17:17] Caller 12:  
-Well, I had a friend who said that one night one came over his car, but I mean, you know, this guy, he's a little wild. But he said it came over his car, yeah, and it like his car just like stuck, like there's a huge solenoid put over it or something, and then all of a sudden there was like a spray came down on his car. It was like it got wet, like it was raining.
+No. Well, I had a friend who said that one night one came over his car, but I mean, you know, this guy, he's a little wild. But he said it came over his car, yeah, and it like his car just like stuck, like there's a huge solenoid put over it or something, and then all of a sudden there was like a spray came down on his car. It was like it got wet, like it was raining.
 
 [01:17:40] Art Bell:  
 Well, yeah, they probably were spraying malathion. That would be my guess, and you know this whole black helicopter thing is really out of control. If you want to fly a helicopter at night and be stealthy, the obvious color to paint it is black, so that if there's not a great big moon out, it blends in with the general blackness of the sky. So I have yet to have anybody really call me and tell me that any black helicopter has done anything nasty. You know what I think? I think that a lot of the military guys who fly these things are having fun with us, and I really mean that. You know, they get up there and they, you know, they got an extra minute or two, and they're doing some maneuvers, and they think, hey, let's do a black helicopter thing here. And then we get reports, but they in all the years that we've been getting the reports, we have yet to find one that has actually injured anybody or mowed down Americans, or whatever. West of the Rockies, you're on the air.

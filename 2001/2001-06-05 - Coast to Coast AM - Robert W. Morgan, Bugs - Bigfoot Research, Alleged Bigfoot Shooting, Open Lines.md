@@ -622,7 +622,7 @@ Were you making your living that way then?
 Ah, yes, I was. I was farming at that time. I got out of the Marines and came back home, and I was farming. And in that part of the year, this was cotton country up here, so we didn't have much to do in January and February, except kind of sit around.
 
 [00:48:43] Art Bell:  
-Okay.
+Mm-hmm. Okay.
 
 [00:48:44] Bugs:  
 And we hunted a lot in that period of time because you had to wait until the freeze come for those pelts to cure. For some reason, I don't know. Maybe somebody explained it to me. But an animal like a coon or coyote or whatever, if you kill them before it comes a hard freeze, when you skin them, their pelts are blue on the inside. After they dry out, if you kill them after a hard freeze, they're white.
@@ -1258,7 +1258,7 @@ Red blood, just like ours.
 A lot of it?
 
 [01:22:52] Bugs:  
-Quite a bit, especially hers. I mean, his. He had a big pool where he was hit, and near the heart area, I would assume. I imagine his the pool of blood. I'm trying to remember now, but I would say it was probably where he was laying, and he bled probably a foot and a half circle diameter.
+Quite a bit, quite a bit, especially hers. I mean, his. He had a big pool where he was hit, and near the heart area, I would assume. I imagine his the pool of blood. I'm trying to remember now, but I would say it was probably where he was laying, and he bled probably a foot and a half circle diameter.
 
 [01:23:23] Art Bell:  
 So everybody swore everybody else to secrecy. Forever, right on this matter. Robert, if it happened that long ago, and assuming that the remains have not been washed away, what might we expect to find, if anything?
@@ -3406,13 +3406,19 @@ Well, they claim with rubber bullets, you know.
 Yeah, right.
 
 [03:06:14] Art Bell:  
-Rocks and rubber bullets. Look, we'll really get off. We start down the road.
+Rocks and rubber bullets. Look, we'll really get off. We start down that road.
 
 [03:06:18] Robert W. Morgan:  
-I get you in all kinds of trouble.
+I get you in all kinds of trouble, don't I?
 
 [03:06:20] Art Bell:  
-Yes, absolutely, you do. I'll go to the next line, is what I'll do. Wildcard line, you're on the air with Robert W. Morgan. Hello.
+Yes, absolutely, you do. I'll go to the next line, is what I'll do.
+
+[03:06:25] Robert W. Morgan:  
+Yeah.
+
+[03:06:25] Art Bell:  
+Wildcard line, you're on the air with Robert W. Morgan. Hello.
 
 [03:06:27] Caller 16 (Emily):  
 Hello.

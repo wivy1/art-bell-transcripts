@@ -451,7 +451,13 @@ That is in turn attracting ions from the ionosphere, from the F layer of the ion
 Right.
 
 [00:37:20] Richard C. Hoagland:  
-So there is an atmosphere, a higher density atmosphere, collecting in a cylindrical column around this very thin shoelace-sized wire, covered with plastic, 13 miles long. All right, that atmosphere, that ion atmosphere, is got a certain electrical charge. In the night sky, in the dark, you can't see it because what's going on is basically invisible. But when it reaches sunlight, either at dawn or at sunset, all right, the interaction with the sun causes it to fluoresce, causes energy transitions to occur in those ions, primarily oxygen. All right, and it gives off light.
+So there is an atmosphere, a higher density atmosphere, collecting in a cylindrical column around this very thin shoelace-sized wire, covered with plastic, 13 miles long. All right, that atmosphere, that ion atmosphere, is got a certain electrical charge. In the night sky, in the dark, you can't see it because what's going on is basically invisible. But when it reaches sunlight, either at dawn or at sunset, all right, the interaction with the sun causes it to fluoresce, causes energy transitions to occur in those ions, primarily oxygen. All right?
+
+[00:38:06] Art Bell:  
+Mm-hmm.
+
+[00:38:07] Richard C. Hoagland:  
+And it gives off light.
 
 Now, because it's so big, it's probably a mile or so in diameter. Think of a cylinder, a mile across with this little tiny wire going down through the center of it.
 
@@ -498,9 +504,10 @@ Sure.
 That airglow is glowing by means of the same physical process I have just described. What's different is that the airglow has so is so massive. There's so much air around the Earth that it can store from 12 hours on the day side enough energy to radiate all night long and still be visible. Whereas the atmosphere gathered around is tether, I'm assuming it's about a mile wide or a mile, you know, in thickness, like a cylinder, and 13 miles long, or maybe half a mile. I haven't actually done the numbers. There's so little mass in it that it can't store enough energy. So it quickly, when it moves into darkness, you don't see it anymore. All right. But it's being energized. It's being primed. It's almost like a laser in one sense, in that you have to pump up the energy level to the right level in order for it to be triggered by sunlight.
 
 [00:41:42] Art Bell:  
-All right. I've got you. Thank you. Kind of like those kids' things that you hold to the light and then carry in the dark.
+All right. I've got you. Thank you. Kind of like those kids' things that you hold to the light and then carry in the darkness and they glow.
 
-As you know, I don't do public appearances. At least I haven't, and I'm going to today. Hours from now, about 12, actually, I'll be in Portland, Oregon, at the Oregon Convention Center, big old book signing, and I hope you decide to come on down, as it were, and say hello to everybody who's going to be there. And it's going to be kind of neat. There'll be a little jazz ensemble there. Actually, the same jazz ensemble did a little work for my audio book. There will be hardcover editions available to those who I think get there early, along with the photograph that appeared on the front page of the calendar section of the LA Times, which I will sign for you, along with books or whatever. I'm looking forward to it, and it's the only book signing I'm ever going to do. So, 'tis now or never, folks. Portland, Oregon, high noon, Oregon Convention Center, today, Saturday.
+[00:41:46] Art Bell:  
+Well, as you know, I don't do public appearances. At least I haven't, and I'm going to today. Hours from now, about 12, actually, I'll be in Portland, Oregon, at the Oregon Convention Center, big old book signing, and I hope you decide to come on down, as it were, and say hello to everybody who's going to be there. And it's going to be kind of neat. There'll be a little jazz ensemble there. Actually, the same jazz ensemble did a little work for my audio book. There will be hardcover editions available to those who I think get there early, along with the photograph that appeared on the front page of the calendar section of the LA Times, which I will sign for you, along with books or whatever. I'm looking forward to it, and it's the only book signing I'm ever going to do. So, 'tis now or never, folks. Portland, Oregon, high noon, Oregon Convention Center, today, Saturday.
 
 Don't miss it at 9:00 a.m. March 21st at the National Press Club in Washington, D.C. Richard C. Hoagland and a group of experts, unnamed tonight for their own benefit, will testify about 30 years of cover-up. I guess the headlines are the headlines, so I'll read them to you from this press release, a Mars mission press release, and you can get a copy of this and the New York Times article that I guess kicked a lot of it off on the internet right now, as well as a new photograph, Richard C. Hoagland is just releasing for those of you with computers. For heaven's sakes, get up to my web page right now. It is `www.artbell.com`, and we'll run down what's available for you there again in a moment. Headlines: Former NASA scientists and engineers to announce in Washington analysis of 30-year-old suppressed evidence revealing ancient artificial structures on the moon. Photos show astronauts walking amid apparent lunar ruins on leaked NASA and Soviet space photographs. Researchers to challenge White House to open NASA files, suggest deliberate 30-year-old superpower cover-up based on that's not just us. By the way, superpower based on official government report which warned civilization could collapse if this news got out. And I've got that article in front of me right now, and you can have it in front of you. New York Times, Thursday, December 15th, 1960. Mankind is warned to prepare for discovery of life in space. Brookings Institution report says Earth's civilization might topple if faced by a race of superior beings. And then finally, evidence throws new light on nagging question: What really happened to Apollo 13? Richard, is that about? Sum it up. Richard, where are you? Well, I think we're still connected. I can hear a light background sound. Is anybody there? Not again. Can you all hear that light background sound? Sounds to me like we are still connected, but maybe we're not. Unbelievable! I absolutely guarantee you all, I did nothing, pushed no wrong button, and it would appear as though we've had a disconnect with Richard C. Hoagland. Unbelievable! Absolutely unbelievable! So I'm going to try. I'm telling you, I'm telling you, I think that they're messing with us, folks. I don't know that we can re-establish communications. One more time, Richard. No, that's a dead line, folks. We have been disconnected. I am normally not a suspicious person, but every time we've had this kind of material on. This is what's happened. I I don't like this at all. We'll be right back.
 
@@ -1458,8 +1465,12 @@ Of course.
 So I had to put it on the computer and basically take out some noise. But what you see is basically what came from Washington, up on your board from the Senate Library Archive Microfiche Files of the New York Times for December 15, 1960.
 
 [01:46:18] Art Bell:  
-But if I pick up the telephone, as some people will no doubt do, and call the New York Times, they will claim they don't have this.
+But if I pick up the telephone, as some people will no doubt do, and call the New York Times,
 
+[01:46:23] Richard C. Hoagland:  
+They will claim they don't have this.
+
+[01:46:24] Art Bell:  
 They will claim they don't have it.
 
 [01:46:26] Richard C. Hoagland:  
@@ -1502,10 +1513,10 @@ Of course.
 And the publisher, New York Times, doesn't think there's a story here.
 
 [01:48:30] Art Bell:  
-And
+Hmm.
 
 [01:48:32] Richard C. Hoagland:  
-He's published the headline 30 years ago. Actually, it was his father who published it, claiming that civilization would be destroyed if this came out. Does one begin to suspect maybe that Mr. Sulzberger might believe the headline and is trying to do whatever he can to keep people from being interested in this thing.
+And he's published the headline 30 years ago. Actually, it was his father who published it, claiming that civilization would be destroyed if this came out. Does one begin to suspect maybe that Mr. Sulzberger might believe the headline and is trying to do whatever he can to keep people from being interested in this thing.
 
 [01:48:49] Art Bell:  
 That's wonderful.
@@ -1555,6 +1566,10 @@ You won't know until the 21st.
 [01:49:51] Richard C. Hoagland:  
 Well, we won't know until Monday morning.
 
+[01:49:52] Art Bell:  
+Mm.
+
+[01:49:53] Richard C. Hoagland:  
 By Monday, remember, we're going to drop the second shoe on this. Monday, we're going to release the next press release, which will list who the participants are, their backgrounds, which is pretty damn impressive, and a couple of other surprises.
 
 [01:50:09] Art Bell:  
@@ -1887,7 +1902,13 @@ Then you say things like he did.
 You try to communicate between the lines, and you're hoping the cavalry will come over the hill and rescue you because you're as much a victim as the 50 hostages in Iran.
 
 [02:11:29] Art Bell:  
-You're a prisoner in the so. So we have Captain Hoagland.
+And so we-
+
+[02:11:29] Richard C. Hoagland:  
+You're a prisoner of the system.
+
+[02:11:30] Art Bell:  
+And so we have Captain Hoagland.
 
 [02:11:38] Caller 3:  
 I'd like to ask Richard. So what he's saying is somebody went up to the moon and found the Rosetta Stone.
@@ -2382,18 +2403,22 @@ Sure.
 Well, Carl Sagan's latest book looks like someone who has figured out that maybe that model is not accurate. That we won't all go and jump off a cliff if we find out we're not alone. And what he's trying to do in the most political, weasel-worded way, and I'm being very, very direct here.
 
 [02:33:31] Art Bell:  
-I know. All right.
+I know.
 
 [02:33:33] Richard C. Hoagland:  
-Read what he says. In fact, I should probably read it to you.
+All right? Read what he says. In fact, I should probably read it to you. It is-
 
 [02:33:36] Art Bell:  
-Listen, we are utterly out of time again.
+Listen, we are utterly out of time.
 
-Yes, we are. Oh,
+[02:33:39] Richard C. Hoagland:  
+Again?
+
+[02:33:39] Art Bell:  
+Yes, we are.
 
 [02:33:40] Richard C. Hoagland:  
-What a shame.
+Oh, what a shame.
 
 [02:33:41] Art Bell:  
 Yes. So March 21st, National Press Club, everybody, please try and get coverage of this event as best you can. Call C-SPAN.

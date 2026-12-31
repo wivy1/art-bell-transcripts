@@ -393,7 +393,13 @@ Please, I you know it's eerie enough for me right now. Don't lay that on me.
 Well, this is a good thing.
 
 [00:39:58] Art Bell:  
-Well, I don't know if I think of it that way.
+Well-
+
+[00:39:59] Caller 4 (Michael):  
+Good thing.
+
+[00:39:59] Art Bell:  
+I don't know if I think of it that way.
 
 [00:40:00] Caller 4 (Michael):  
 I'll tell you why I think it's a good thing. Because as in the case with Gary North, where you saved America and the whole world from a tremendous Y2K collapse.
@@ -669,7 +675,7 @@ Listening on WTAM.
 Way to go.
 
 [00:57:00] Caller 8 (David):  
-You had a call out for non-human entity contact stories.
+You had a call out for non-human entity contact stories, and-
 
 [00:57:04] Art Bell:  
 That's absolutely correct. Yes,
@@ -1056,10 +1062,10 @@ What is the work?
 It's called "In the Light of Truth."
 
 [01:13:36] Art Bell:  
-That's some kind of book or pamphlet, or something. Yeah,
+That's some kind of book or pamphlet, or something.
 
 [01:13:38] Caller 13 (Junia):  
-It's a three-volume work that has been given to mankind by higher sources, and it really
+Yeah, it's a three-volume work that has been given to mankind by higher sources, and it really
 
 [01:13:46] Art Bell:  
 What higher sources?
@@ -1323,13 +1329,25 @@ All right, thank you very much, Art.
 You're very welcome. I appreciate your call. Thank you. Wildcard line, you're on the air. Hello.
 
 [01:23:07] Caller 17 (Steve):  
-Hi, Art. Hi, Steve here in New Jersey.
+Hi, Art.
+
+[01:23:07] Art Bell:  
+Hi.
+
+[01:23:08] Caller 17 (Steve):  
+Steve here in New Jersey.
 
 [01:23:11] Art Bell:  
 Hey, Steve.
 
 [01:23:11] Caller 17 (Steve):  
-Just wanted to talk to you about your music bumpers that you use.
+Just wanted to talk to you about your music bumpers-
+
+[01:23:15] Art Bell:  
+Ah, yes.
+
+[01:23:16] Caller 17 (Steve):  
+That you use.
 
 [01:23:17] Art Bell:  
 Yes,
@@ -1508,10 +1526,10 @@ And the energy issues during all of this disruption. Holy mackerel!
 Well, it might bring back the coal industry here in Illinois, huh?
 
 [01:32:43] Art Bell:  
-Every last bit of it, I'm sure. Yeah. Oh,
+Every last bit of it, I'm sure. Yeah.
 
 [01:32:47] Caller 19:  
-I was just wondering, you know, because I didn't read anything specific about what the effects would be on the North American continent, other than what you mentioned.
+Oh, I was just wondering, you know, because I didn't read anything specific about what the effects would be on the North American continent, other than what you mentioned.
 
 [01:32:54] Art Bell:  
 Yes, that's right. No, otherwise it doesn't mention anything. But I mean, it would be the whole world.
@@ -2297,16 +2315,28 @@ Well, yeah. You see, ah, bingo, my dear.
 You know what I mean? Like,
 
 [02:05:05] Art Bell:  
-Yes, I do. Be careful what you wish for. Well, yes, yes, yes, yes. One might wish for the healing of the earth, but that very process, for example, might mean wiping half of it out first.
+Yes, I do. You see-
+
+[02:05:06] Caller 28 (Sheila):  
+Be careful what you wish for.
+
+[02:05:07] Art Bell:  
+Well, yes, yes, yes, yes. One might wish for the healing of the earth, but that very process, for example, might mean wiping half of it out first.
 
 [02:05:17] Caller 28 (Sheila):  
-Exactly, exactly. We are so unkind.
+Exactly, exactly. We are so unkind to this planet.
 
 [02:05:24] Art Bell:  
 That's what I mean about this power. And I was telling my guest last night, not fully comprehending the quote laws of nature.
 
 [02:05:32] Caller 28 (Sheila):  
-Oh, exactly. I was right with you when you were saying that you were afraid to use it.
+Oh, exactly.
+
+[02:05:32] Art Bell:  
+And- we don't-
+
+[02:05:33] Caller 28 (Sheila):  
+I was right with you when you were saying that you were afraid to use it.
 
 [02:05:36] Art Bell:  
 Well, yeah, because we don't understand the laws of nature, whatever they may be.
@@ -3107,10 +3137,16 @@ Exactly. Yeah. Well, I'm just thinking that yes, if this were known to the gover
 Yes, I have no way of knowing, for example, how long they've known these new figures. And I just have no way of knowing. You're right about that. I mean, there could have been consideration going on for some time now. How do you think? I'll ask you too because it's really a cool question. Now, now that this is out, how do you think the mass media will or won't deal with it?
 
 [02:46:59] Caller 40:  
-I come up short there. I apologize. I used to think I understood that the media was there to make sure that the public were informed, and I'm beginning to wonder if that's... or informed with the truth. I mean, we can make intelligent decisions about ourselves and our lives in the world.
+I come up short there. I apologize. I used to think I understood that the media was there to make sure that the public were informed, and I'm beginning to wonder if that's... or informed with the truth.
+
+[02:47:17] Art Bell:  
+I mean, the- there-
+
+[02:47:17] Caller 40:  
+That we can make intelligent decisions about ourselves and our lives in the world.
 
 [02:47:22] Art Bell:  
-Yes, ma'am. Well, yes, ma'am. Right. So, I mean, this is a really serious worldwide impact, wowzer kind of story. And so, will they do this, or will we see more Jennifer and whatever all the media is doing right now?
+Yes, ma'am. Yes, ma'am. Well, yes, ma'am. Right. So, I mean, this is a really serious worldwide impact, wowzer kind of story. And so, will they do this, or will we see more Jennifer and whatever all the media is doing right now?
 
 [02:47:42] Caller 40:  
 Depending on the seriousness of the paper of the media itself, I think they will address the issue. Maybe it'll be on page 13, but I think that it may well surface. There might be enough concern, interest, debate on the topic, so that people who are in the scientific and engineering, and people who are concerned about agribusiness in one way or another, and
