@@ -614,7 +614,7 @@ Mm-hmm.
 I'm just saying that in an honest response to what you asked, with the exception of my medical records, and that's really nobody's business, and it's not relevant to terrorism as far as I know. With that exception, I don't care about the rest of it.
 
 [01:06:24] Roger Tolces:  
-Yeah. Well, you know, that's what they're counting on. I think that every they're counting on everybody saying, well, let's just have an open book, and we can go into these records without warrants, and everybody's life is fully investigatable under a microscope, and we'll just take the Fourth and Fifth Amendment, will just cancel. We don't need it anymore.
+Yeah. Well, you know, that's what they're counting on. I think that every they're counting on everybody saying, "Well, let's just have an open book, and we can go into these records without warrants, and everybody's life is fully investigatable under a microscope, and we'll just take the Fourth and Fifth Amendment, we'll just cancel it. We don't need it anymore."
 
 [01:06:47] Art Bell:  
 I didn't say there shouldn't be oversight with regard to what's done with the information.
@@ -755,7 +755,7 @@ Yes, I'm aware of that. I certainly would not be in favor of having a camera, fo
 Well, then we better not cancel the Fourth Amendment because that's particular for that kind of that the shield around our homes is a Fourth Amendment shield, and if we start abrogating the Fourth Amendment and saying, oh well, you know, we'll fudge it out here, and no warrant for this or that, you know, it is mission creep against these Founding Fathers' intent, and we, I'm just, you know, we're on a slippery slope. That's all I can say.
 
 [01:18:36] Art Bell:  
-Well, we are on a slippery slope in more ways than one, Roger. And again, if I were to, you know, put you into the position of being president, and I told you we were under this kind of threat. Which, by the way, I believe we are. I just can't imagine you would say sorry. You're going to have to have a warrant for any tap of any sort that you do. Otherwise, you cannot do them. Now, doesn't that cripple law enforcement under present circumstances, Roger, to the point where they're not going to be able to find the people that want to kill us, and therefore, something truly awful is going to happen?
+Well, we are on a slippery slope in more ways than one, Roger. And again, if I were to, you know, put you into the position of being president, and I told you we were under this kind of threat. Which, by the way, I believe we are. I just can't imagine you would say, "Sorry. You're going to have to have a warrant for any tap of any sort that you do. Otherwise, you cannot do them." Now, doesn't that cripple law enforcement under present circumstances, Roger, to the point where they're not going to be able to find the people that want to kill us, and therefore, something truly awful is going to happen?
 
 [01:19:10] Roger Tolces:  
 Yeah, of course, I'm not saying that, but I'm in agreement with the FISA with the original question of why hadn't the Bush administration gone to the FISA court? Because the FISA court said, "Hey, you got 72 hours. Go ahead and tap away. But at the end of 72 hours, please come back to us for an authorization." I think that was not unreasonable.

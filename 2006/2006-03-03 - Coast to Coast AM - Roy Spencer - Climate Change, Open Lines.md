@@ -1009,7 +1009,7 @@ Well, there, there. I'm not convinced that it's profound because a lot of the pe
 Yes.
 
 [01:22:55] Caller 1:  
-So I can't I can't really say. Well, I know that things are going one way or the other in a absolute sort of way. I can say and will say that climate change is real. It does occur, and there were points in the Earth's past that showed that there were extremes that occurred even worse than we have now, and but but the main question is that all of us I think haven't answered is what really causes all of this, and I don't think we have the answer to that. Back if you go back several thousand years in the Earth's climate to the medieval period, for example, Greenland was completely free of ice at that time, and the Vikings migrated from Europe and were able to habitat on the on that part of the Earth for many years before the climate changed and they all froze to death.
+So I can't I can't really say, "Well, I know that things are going one way or the other," in a absolute sort of way. I can say and will say that climate change is real. It does occur, and there were points in the Earth's past that showed that there were extremes that occurred even worse than we have now, and but but the main question is that all of us I think haven't answered is what really causes all of this, and I don't think we have the answer to that. Back if you go back several thousand years in the Earth's climate to the medieval period, for example, Greenland was completely free of ice at that time, and the Vikings migrated from Europe and were able to habitat on the on that part of the Earth for many years before the climate changed and they all froze to death.
 
 [01:23:46] Art Bell:  
 Right,

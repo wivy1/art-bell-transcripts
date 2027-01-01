@@ -1051,7 +1051,7 @@ Okay. Next thing we know, about 10 minutes later, he comes back and says, "Pack 
 Oh, sure.
 
 [00:40:32] Vance Davis:  
-Okay, was very upset because he wanted to throw us against the wall. Said why? And he says, when orders come from the top, we do it. And he goes, what orders from top? My boss didn't tell me anything. When the president says we're going to release him, we release him.
+Okay, was very upset because he wanted to throw us against the wall. Said, "Why?" And he says, "When orders come from the top, we do it." And he goes, "What orders from top? My boss didn't tell me anything." "When the president says we're going to release 'em, we release 'em."
 
 [00:40:47] Art Bell:  
 The president?
@@ -1060,7 +1060,7 @@ The president?
 Yes.
 
 [00:40:48] Art Bell:  
-Ordered your release.
+Ordered your release?
 
 [00:40:49] Vance Davis:  
 President Bush was involved. So was Dole.
