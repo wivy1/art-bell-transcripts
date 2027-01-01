@@ -896,7 +896,7 @@ Yeah.
 Would make it very tough. Even if the perfect was person with a perfect remote viewer, because there's no landmarks.
 
 [01:21:49] Art Bell:  
-Well, I would imagine at this point, our government certainly has come to the point of frustration with regard to locating bin Laden. That they have contacted some remote viewers. Obviously, we're never going to hear about it, but I wouldn't be surprised. You haven't heard any rumblings, have you?
+Well, I would imagine at this point, our government certainly has come to the point of frustration with regard to locating bin Laden that they have contacted some remote viewers. Obviously, we're never going to hear about it, but I wouldn't be surprised. You haven't heard any rumblings, have you?
 
 [01:22:04] Russell Targ:  
 I think remote viewers have been contacted.

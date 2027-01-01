@@ -395,7 +395,7 @@ Fast.
 So that, that part of it I accept implicitly. There's no doubt in my mind. But what the business of big government is, big lies.
 
 [00:57:53] Art Bell:  
-Yes, really big ones. And I mean, if you just took a portion of that, any part of that, we just get governments overturned. We killed our own president. We killed our own president. Yeah, like I'm sure that one's going to be made public.
+Yes, really big ones. And I mean, if you just took a portion of that, any part of that, would just get governments overturned. We killed our own president? We killed our own president? Yeah, like I'm sure that one's going to be made public.
 
 [00:58:09] Peter Davenport:  
 Secretary of Defense, probably in 1949.
