@@ -453,7 +453,28 @@ Just minor clicks.
 Minor clicks.
 
 [00:22:15] Rendlesham patrol recording:  
-You want me to go the left way after this? No. Reading impressions. There's one. Is that all the bigger they are? Well, there's one more well-defined. Security control. We're still getting clicks. Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three. Can we read that on the scale? Yes, sir, we're now on the .5 scale and we're reading about third, fourth increment. Over here we're still covered but it's safe here. Can you tell them to have a right-of-fall stance, ready? Getting security. Can you hear me? Sorry, just a little minor emergency. Have a right-of-fall? With care? Did he have station? Getting security. Nope. This one's dead. Let's go to the third one over here. Got it. I can hear them.
+You want me to go the left way after this? No. Reading impressions. There's one. Is that all the bigger they are? Well, there's one more well-defined. Security control. We're still getting clicks. Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three.
+
+[00:22:35] Charles Halt (recording):  
+Can we read that on the scale?
+
+[00:22:36] Monroe Nevels (recording):  
+Yes, sir, we're now on the five-tenths scale and we're reading about third, fourth increment.
+
+[00:22:46] Rendlesham patrol recording:  
+Okay, we're still comfortably safe here. Can you tell them to have a Light-all full of gas ready? Getting security. Can you hear me?
+
+[00:22:57] Monroe Nevels (recording):  
+Sorry, just still minor readings on the second indentation.
+
+[00:22:59] Rendlesham patrol recording:  
+Light-all with gas? Getting security. Nope.
+
+[00:23:06] Charles Halt (recording):  
+This one's dead. Let's go to the third one over here.
+
+[00:23:08] Rendlesham patrol recording:  
+Got it. I can hear them.
 
 [00:23:13] Monroe Nevels (recording):  
 Yes, now I'm getting some residual.
@@ -558,7 +579,28 @@ Each one of these trees is facing in a blast, what we assume is a landing site. 
 See anything? Let's go around the circle here. Turn it back down here.
 
 [00:27:30] Rendlesham patrol recording:  
-Pick it up. Let me see that. That's kind of funny. That's you're right about the abrasion. And I've never seen a tree that's never seen a pine tree as the damage reacts that way. I've got a bottle to put that in. You've got a sample bottle? Yes, for the soil. Yeah, here.
+Pick it up.
+
+[00:27:32] Charles Halt (recording):  
+Let me see that. That's kind of funny. That's- you're right about the abrasion. I've never seen a tree that's- never seen a pine tree that's been damaged react that fast.
+
+[00:27:42] Rendlesham patrol recording:  
+Here, I've got a bottle to put that in.
+
+[00:27:44] Charles Halt (recording):  
+Yeah. You got a sample bottle?
+
+[00:27:45] Rendlesham patrol recording:  
+Yes, sir.
+
+[00:27:45] Charles Halt (recording):  
+Go ahead.
+
+[00:27:46] Rendlesham patrol recording:  
+For the soil.
+
+[00:27:48] Rendlesham patrol recording:  
+Yeah, here.
 
 [00:27:53] Charles Halt (recording):  
 Okay, from now on, let's identify that as point number one. That stake there. So you all know where it is, we have to sketch it. You got that, Sergeant Nevels?
@@ -709,8 +751,11 @@ Yellow.
 [00:36:12] Charles Halt (recording):  
 It's coming this way. It is definitely coming this way.
 
-[00:36:15] Rendlesham patrol recording:  
-Pieces of it are shooting off. There is no doubt about it. This is weird. To the left.
+[00:36:15] Charles Halt (recording):  
+Pieces of it are shooting off. There is no doubt about it. This is weird.
+
+[00:36:21] Rendlesham patrol recording:  
+To the left.
 
 [00:36:21] Rendlesham patrol recording:  
 There are definitely two lights.
@@ -724,8 +769,11 @@ Keep flashlights off. There's something very, very strange. Get the headset on, 
 [00:36:32] Monroe Nevels (recording):  
 I have.
 
-[00:36:32] Rendlesham patrol recording:  
-Okay. Give us a. We've got a notation that this is on a beta reading too.
+[00:36:32] Charles Halt (recording):  
+Okay. Give us a.
+
+[00:36:33] Monroe Nevels (recording):  
+Make a notation that this is on a beta reading too.
 
 [00:36:36] Charles Halt (recording):  
 It's on a beta reading? Okay.
