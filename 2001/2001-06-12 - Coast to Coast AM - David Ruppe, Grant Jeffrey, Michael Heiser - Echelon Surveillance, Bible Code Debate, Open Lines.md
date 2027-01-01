@@ -32,7 +32,7 @@ Yeah, yeah, I, yeah, you know, the question of whether it's still called Echelon
 It does.
 
 [00:13:43] David Ruppe:  
-Oh, well, certainly. I mean, you just have to look at the U.S. government's own documents that have been released through the Freedom of Information Act, which doesn't specifically describe the system, but it explains in pretty good detail the limitations of the U.S.'s ability to gather not commercial communications intelligence. You can't gather. Against U.S. citizens under certain circumstances, but can gather them against foreign persons. So we have a lot of very loose rules.
+Oh, well, certainly. I mean, you just have to look at the U.S. government's own documents that have been released through the Freedom of Information Act, which doesn't specifically describe the system, but it explains in pretty good detail the limitations of the U.S.'s ability to gather not commercial communications intelligence. Can't gather communications against U.S. citizens under certain circumstances, but it can gather them against foreign persons under very loose rules.
 
 [00:14:26] Art Bell:  
 Right, but what if I call a colleague at the BBC? Let's say, just as an example, I call somebody at the BBC.

@@ -1577,7 +1577,7 @@ And the more data you gather from unlikely suspects, the wider the net you cast,
 So you wouldn't allow any electronic eavesdropping.
 
 [01:38:26] Harry Helms:  
-I allow it in the same circumstances that we traditionally have allowed it, namely upon a warrant to conduct such surveillance issued by a court of competent authority. We don't have to protect ourselves by trashing the Constitution. We don't have to destroy democracy in order to save it.
+I'd allow it in the same circumstances that we traditionally have allowed it, namely upon a warrant to conduct such surveillance issued by a court of competent authority. We don't have to protect ourselves by trashing the Constitution. We don't have to destroy democracy in order to save it.
 
 [01:38:45] Art Bell:  
 That's the conundrum, all right, and it really does come down to that, to potentially destroying that which we are trying to protect. So, I, you know, when I first heard about the shadow government, and there are indeed some people who feel this. Harry, I always thought what was meant by that was a government behind everything we see, a power behind every congressman, every senator, even the president of the United States. A power that's really pulling the strings and orchestrating everything that's happening. And you don't exactly believe that, do you?

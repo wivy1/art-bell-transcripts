@@ -623,10 +623,16 @@ Oh, he might make a reference every Wednesday, as you know, when he's at all in 
 Are we to know? Will we know, Father Martin, when the Antichrist is with us?
 
 [00:50:32] Malachi Martin:  
-Yes, we will. We have been given three signs by the Scripture, and confirmed by all doctrine and teaching for almost 1,900 years, it's very simple, Art. There's first of all the first sign. The major sign is this. In his day, I mean, when he's active, because he's he is here already, but he's not active. But when he is active, there will be problems, human problems, confronting us as a race, as a society of nations, problems we can't solve. Our best, the best and the brightest of our technocrats and scientists and theorists and leaders will not be able to solve them. He will. That's the first thing. He will produce the solutions for them, and people will be so overwhelmed with gratitude and with relief that somebody has the solution which works, they will say to him. And the second sign is this: you must be divine. And the third sign is he will say, kneel down and adore me. I am indeed your God. Then we have Antichrist.
+Yes, we will. We have been given three signs by the Scripture, and confirmed by all doctrine and teaching for almost 1,900 years, it's very simple, Art. There's first of all the first sign. The major sign is this. In his day, I mean, when he's active, because he's he is here already, but he's not active. But when he is active, there will be problems, human problems, confronting us as a race, as a society of nations, problems we can't solve. Our best, the best and the brightest of our technocrats and scientists and theorists and leaders will not be able to solve them. He will. That's the first thing. He will produce the solutions for them, and people will be so overwhelmed with gratitude and with relief that somebody has the solution which works, they will say to him - and the second sign is this - "You must be divine." And the third sign is he will say, "Kneel down and adore me. I am indeed your God." Then we have Antichrist.
 
 [00:51:48] Art Bell:  
-You said he is here now. He is not yet active. I have heard this that he is alive. The Antichrist is now alive,
+You said he is here now. He is not yet active. I have heard this, that-
+
+[00:51:53] Malachi Martin:  
+He's alive.
+
+[00:51:54] Art Bell:  
+The Antichrist is now alive?
 
 [00:51:56] Malachi Martin:  
 And he cannot die until Christ kills him. He has this pseudo immortality. And don't ask me where, how, who, what.
@@ -1610,7 +1616,7 @@ Yes,
 It's coming on us. Apparently, according to authorities just published, the two departments of government in the United States who will not be ready for Y2K are the Department of Defense and the Department of Transport. But it does mean, and then some big authority, not Greenspan, but somebody of that stature, has suggested that we should declare three months recess worldwide recession because we won't be ready for it, we simply will not have converted the chip to cope with anything beyond 2000.
 
 [01:42:35] Art Bell:  
-This is what I am told by every single person in the United States.
+This is what I am told by every single person who understands.
 
 [01:42:38] Malachi Martin:  
 Yeah, there's no doubt about it, but they don't want to frighten people. Therefore, I'm sure there's going to be something resembling martial law in some form or other. If there's that disruption of supplies of fuel, electricity, water, food,

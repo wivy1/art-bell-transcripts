@@ -1250,7 +1250,7 @@ That is, yeah, that's part of it. Absolutely, it's really about attaining person
 Why do you think this particular religion that you practice, which I'm familiar with, is any more powerful than other altered states of consciousness, or prayer, or intense concentration on attaining a goal?
 
 [01:24:30] Unknown Speaker 2:  
-I'm not sure. I believe it is more powerful.
+I'm not sure I believe it is more powerful.
 
 [01:24:33] Art Bell:  
 Ah.
@@ -1679,7 +1679,7 @@ I was wondering if the twins had any ideas on the cause of the plane crash.
 Oh, yeah. We sure do.
 
 [01:41:31] Jamison twin 2:  
-Yeah. It is a terrorist act.
+Yeah. We believe it is a terrorist act.
 
 [01:41:33] Jamison twin 1:  
 Yeah, we saw a bomb in a suitcase, and the owner of the suitcase did not board, and it was...

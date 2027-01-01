@@ -1679,7 +1679,13 @@ Okay, well, I can actually see how that might develop, and why NASA would have a
 Sure.
 
 [01:17:03] Art Bell:  
-Aside from the private sector energy sources here on Earth, they would have a unusual, peculiar interest in this. Absolutely, but you're saying they got shut down just as quickly as you did because if it would be developed for NASA, there would then be an immediate private sector. You know, everything rolls from NASA downhill to industry. It seems like, and so that's what would happen. It would get out, so they couldn't let that happen. Is what you're saying?
+Aside from the private sector energy sources here on Earth, they would have a unusual, peculiar interest in this. Absolutely, but you're saying they got shut down just as quickly as you did because-
+
+[01:17:19] David B. Sereda:  
+They got shut down.
+
+[01:17:20] Art Bell:  
+If it would be developed for NASA, there would then be an immediate private sector. You know, everything rolls from NASA downhill to industry. It seems like, and so that's what would happen. It would get out, so they couldn't let that happen. Is what you're saying?
 
 [01:17:35] David B. Sereda:  
 Well, there's another angle, and it's a completely different angle on the possible conspiracy against it. Is that Maglich told me in Russia there was an actual moratorium against all research into true non-radioactive nuclear energy, and the very first energy nuclear energy producing experiment ever done was done by John Cockcroft and Ernest T. S. Walton, British scientists. They won the Nobel Prize for bombarding lithium with protons, I believe it was, and they produced a non-radioactive nuclear reaction. That was before Einstein wrote the famous letter to President Roosevelt in 1938, urging the fission of uranium. And then what happened after '38 is, of course, the Manhattan Project started to mature. A young, 26-year-old physicist named Alfred O. C. Nier discovers the explosive uranium isotope, and somehow Seaborg, Glenn Seaborg, and McMillan win the Nobel Prize for discovering plutonium, when really it was probably Alfred O. C. Nier, another German scientist. And then the Manhattan Project starts, and we all know what happened. But that's where it all went. There was actually prior to the bomb, the first nuclear reactions were non-radioactive. But why didn't we put any funding into it? The reason this is where I'm going to get to the answer here.

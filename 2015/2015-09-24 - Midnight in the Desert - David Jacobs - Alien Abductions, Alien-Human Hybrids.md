@@ -126,7 +126,7 @@ Having 400 abductions a year means nothing to me. It's standard stuff. Same thin
 Professor, I've got to say, if I was being abducted 400 times a year, I'm not-
 
 [00:20:11] David Jacobs:  
-A lifetime.
+No, a lifetime, you mean.
 
 [00:20:13] Art Bell:  
 In a lifetime 400 times. I'm not sure I could maintain my sanity, which probably is in doubt when you claim abduction. Anyway, I'm actually not sure I could hang on to it. I mean that would be such a disruption of a person's life that how do they live?

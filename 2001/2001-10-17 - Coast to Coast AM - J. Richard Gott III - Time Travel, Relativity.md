@@ -263,7 +263,7 @@ Well, and he's got a compatriot down there, you know, in that area of the world,
 I'm leaning towards terrorism. I just don't think that the local nuts would have access to anthrax that easily.
 
 [00:27:38] Art Bell:  
-Well, well, it's not just that. I think they probably have access to anthrax. But if I'm hearing the experts, I quote correctly. It's too finely ground. It's too pure for a domestic group to have concocted. They generally seem to agree on that. Plus the fact that there's a connection between Florida and New York, same strain, that kind of thing. It's beginning to shape up more like a bigger thing than a smaller thing.
+Well, well, it's not just that. I think they probably have access to anthrax. But if I'm hearing the experts, in quotes, correctly, it's too finely ground. It's too pure for a domestic group to have concocted. They generally seem to agree on that. Plus the fact that there's a connection between Florida and New York, same strain, that kind of thing. It's beginning to shape up more like a bigger thing than a smaller thing.
 
 [00:28:05] Caller 5 (Rich):  
 Exactly. I totally agree. And one more thing is, I have an idea. I'm a private pilot, and I'd love to see the federal government mobilize us through the Civil Air Patrol to guard our borders and water reservoirs. Because I live on the West Coast, we have a lot of unfenced water reservoirs. And what more? I think a lot of the panic is happening is because they're not giving the citizens anything to do to help. You know, to help. And a lot of people want to do things, and if they can start doing things like that, they really keep their minds off the fear factor.

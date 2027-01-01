@@ -530,7 +530,7 @@ I'm off grid now, sir.
 You are.
 
 [00:34:21] Art Bell:  
-No. In other words, I have the capability to be hooked up to the grid that's here. But no, I'm off grid. I've got solar and wind power.
+In other words, I have the capability to be hooked up to the grid that's here. But no, I'm off grid. I've got solar and wind power.
 
 [00:34:32] Caller 9 (Thomas):  
 Yeah, that's what I thought. I thought you had mentioned that years ago when I was listening to the show one night. I'm about ready to move a hop, skip and a jump away from you over to Flagstaff, and I was just wondering if you have any good leads on how to get started into solar and wind power.

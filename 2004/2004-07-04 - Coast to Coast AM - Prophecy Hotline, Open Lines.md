@@ -1726,10 +1726,16 @@ Chemtrails, long time ago.
 Yeah, it's been a while. My prediction is that there's going to be some things that will occur fairly soon. One of the very first things would be that they would find out that there's a 9/11 that actually a Global Hawk surveillance plane flew into the Pentagon.
 
 [01:39:49] Art Bell:  
-One of our own. One of our own planes.
+One of our own-One of our own planes?
 
 [01:39:51] Caller 21 (William):  
-Yeah, and there was no. They'll find that there was no evidence of a 737. That will start unraveling events, which will occur, which we will have an incident with Iran, and whether we stage it or what, we will attack Iran, and we will destroy Iran, and then we will stomp them to the ground, just like we did Iraq. After that's over, we will have some problems with some of the countries around the world, with Russia, China, and I would imagine so. I mean, that European nations.
+Yeah, and there was no-they'll find that there was no evidence of a 737. That will start unraveling events, which will occur, which we will have an incident with Iran, and whether we stage it or what, we will attack Iran, and we will destroy Iran, and then we will stomp them to the ground, just like we did Iraq. After that's over, we will have some problems with some of the countries around the world, with Russia, China, and-
+
+[01:40:35] Art Bell:  
+I would imagine so. I mean, that-
+
+[01:40:36] Caller 21 (William):  
+Also European nations.
 
 [01:40:38] Art Bell:  
 All right, I've got it. We'd be the enemy of the world if we attacked Iran. Then, and I'm not ruling out that possibility. We have troops and assets in the area. I'm presently reading a book, in part written by General Franks, with regard to the war and what how he prosecuted our troops in the first Iraq war. And it is indeed a fascinating account of from a general's perspective exactly how that war went, and I think I didn't I ask John last night John Hogue if Iran was next, and he said yes. Do you recall? Certainly. Again, we have the troops there. We have perhaps even the motivation, or they may give us the motivation, and we would go after Iran. If we did, then we would have a much wider war on our hands, wouldn't we? International line, you are on the air. Good morning.

@@ -213,7 +213,7 @@ Right, I've got you, and I take it that after you returned from this trip, your 
 Absolutely, 100%. After about 20 minutes, I actually remember one of the Grays actually touching my arm where it was hurt on the underside of the forearm. I recall his hand going through my hand. After about 20 minutes, I had a bunch of people in my house, some friends and family. I got up, went into the other room, and my hand worked 100%. Saw a doctor the next day, and just it couldn't be explained.
 
 [00:26:48] Art Bell:  
-Okay, Jason, I appreciate the story, and that's exactly, exactly what I was after. Now, who is to say? And we'll get to talk to Whitley Strieber at the top of the hour. But who's to say? In quotes, the Grays are not from another dimension. Who is to say that the Grays are from some far off star, light many, many hundreds of light years away, or whatever? Who's to say they're simply not from another dimension? And who is to say that DMT was not the transportation device that got him where he needed to go? East of the Rockies, You're on the air.
+Okay, Jason, I appreciate the story, and that's exactly, exactly what I was after. Now, who is to say? And we'll get to talk to Whitley Strieber at the top of the hour. But who's to say, in quotes, the Grays are not from another dimension? Who is to say that the Grays are from some far off star, light many, many hundreds of light years away, or whatever? Who's to say they're simply not from another dimension? And who is to say that DMT was not the transportation device that got him where he needed to go? East of the Rockies, You're on the air.
 
 [00:27:26] Caller 4 (Mark):  
 Hi, my name is Mark from Cleveland, Ohio.

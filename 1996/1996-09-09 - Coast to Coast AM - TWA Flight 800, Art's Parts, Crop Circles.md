@@ -1944,10 +1944,10 @@ Well, there's Bill Clinton. I mean, he still carries some weight there, right?
 Well, you know, he may be a chupacabra. I don't know. But but anyway, she he doesn't carry any weight here. Arkansas. We don't even have. Well, this is lucky that we have a telephone. Anyway, I wish you would tell her that it's safe to walk outside the house because she doesn't listen to her husband or her son or anybody else. Amanda only listens to Art Bell.
 
 [01:47:51] Art Bell:  
-Amanda, it's safe to leave the house. Now, having said that, if she gets stupid, it's not going to be my fault. But I mean,
+Amanda, it's safe to leave the house. Now, having said that, if she gets chupid, it's not going to be my fault. But I mean,
 
 [01:48:00] Caller 22 (Cletus):  
-She gets chupped, I don't think she'll complain about it.
+If she gets chupid, I don't think she'll complain about it.
 
 [01:48:03] Art Bell:  
 Well, you've got a good point there, Amanda. It's safe to leave the house. All right, sir, I've got to run. Thank you. Good luck to you and your chupified wife. That's horrible. I mean, be afraid of leaving the house because of. I mean, there is more of a chance of being struck by lightning than there is of being eaten by a chupacabra. Wildcard line, you're on the air. Hello.
@@ -3030,10 +3030,10 @@ Really, and why is that?
 Because the right wing is very sophisticated in their use of words. They use it as magic. They manipulate the unaware, the populace in this country that can't can't can't follow their shenanigans day in and day out, floored. Can't even remember, you know, from day to day.
 
 [02:30:07] Caller 33 (Ben):  
-Well, the first problem is you're running on an assumption that all the right wing is rich. That's a baseless assumption. I mean, how do I know it's a baseless assumption?
+Well, the first problem is you're running on an assumption that all the right wing is rich. That's a baseless assumption. I mean, how can you say that?
 
-[02:30:18] Caller 32 (Socialist from Kansas City):  
-I didn't say that. I said that anybody votes anybody votes for the right is either rich or dumb.
+[02:30:17] Caller 32 (Socialist from Kansas City):  
+I know it's a baseless assumption. I didn't say that. I said that anybody votes anybody votes for the right is either rich or dumb.
 
 [02:30:24] Caller 33 (Ben):  
 The problem with you is is that you believe that the government, big daddy, will take care of everybody, which it can't possibly do. The millions of people that you have in these United States, big government cannot individually take a single person and work out all their problems. It's just impossible.
@@ -3081,7 +3081,7 @@ They had the power. That's the reason they got the money.
 What's that?
 
 [02:31:45] Caller 32 (Socialist from Kansas City):  
-They had the power. That's the reason they got the money. And I got news for you, buddy. The Democratic Party was not not a party of the left. They never have been. Thanks to these Southern Democrats, these bow weevils, we've always had had a cadre of conservatives all throughout the Democratic Party. That's a plot too, you know.
+They had the power. That's the reason they got the money. And I got news for you, buddy. The Democratic Party was not- not a party of the left. They never have been. Thanks to these Southern Democrats, these Boll Weevils, we've always had had a cadre of conservatives all throughout the Democratic Party. That's a plot too, you know.
 
 [02:32:04] Caller 33 (Ben):  
 Really?

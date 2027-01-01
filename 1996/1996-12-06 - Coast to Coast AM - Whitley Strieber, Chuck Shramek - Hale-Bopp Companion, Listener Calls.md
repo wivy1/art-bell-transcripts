@@ -47,7 +47,7 @@ Yeah, and like you, Whitley, I have a son, 18 years old now, and
 Yeah,
 
 [00:01:08] Chuck Shramek:  
-And I realized, well, Jesus, the whole truth come up comes out, it's going to be strange, because I knew at first that I was looking at something very, very odd here, and if the whole truth did come out, I'd have to say, well, it's really really odd. It's something I've never seen before.
+And I realized, well, Jeez, if the whole truth come out, comes out, it's going to be strange, because I knew at first that I was looking at something very, very odd here, and if the whole truth did come out, I'd have to say, well, it's really really odd. It's something I've never seen before.
 
 [00:01:29] Art Bell:  
 Chuck, how many photographs did you take?
@@ -1256,7 +1256,7 @@ Hi.
 Hi. I was wondering for Whitley more about visitations. So we're actually off the comet. I've had them ever since I was little kid, ever since I can remember. Fortunately, I don't remember anything bad about them. But I was wondering more with you, do these things, do these visitations come more on your doing or their doing, because I don't seem to have any control over it.
 
 [01:10:37] Whitley Strieber:  
-Well, it has always been absolutely out of my control until the past about two years and three years, and it's become much more in my control now. And it now they show up in the context of responding to specific needs and questions that are articulated in one way or another by me, and they don't show up at other times in my life, at least very rarely. Like for example, in 1994, I probably had 50 or 60 encounters. in 1996. So far, I've had four, and each one of them has been extremely conscious and has started when I was awake. It's been very, very different from the way it was in the past. It's much less automatic and arbitrary. It's gradually focusing into a relationship, slowly but surely, and it's beginning to be functional as a relationship.
+Well, it has always been absolutely out of my control until the past about two years and three years, and it's become much more in my control now. And it now they show up in the context of responding to specific needs and questions that are articulated in one way or another by me, and they don't show up at other times in my life, at least very rarely. Like for example, in 1994, I probably had 50 or 60 encounters. In 1996 so far, I've had four, and each one of them has been extremely conscious and has started when I was awake. It's been very, very different from the way it was in the past. It's much less automatic and arbitrary. It's gradually focusing into a relationship, slowly but surely, and it's beginning to be functional as a relationship.
 
 [01:11:45] Caller 14 (Jessica):  
 The last one that I had, it seemed to come. It was strange. There were these beings that like the leader or something. I was kind of confused at the time, but seemed to be the leader, and they had me sort of levitated, and they took this metal, like pyramid type, shaped thing, and they took it from like the third eye and went down my body, and then I don't really remember anything after that. But I know that like a week and a half after that, I was like totally high.

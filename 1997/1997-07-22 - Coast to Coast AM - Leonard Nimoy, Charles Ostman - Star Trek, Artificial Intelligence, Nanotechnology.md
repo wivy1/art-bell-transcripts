@@ -1895,10 +1895,10 @@ Now, you could imagine that it might ultimately allow for the survival of the hu
 Well, in the ultimate extension of, and forgive me for paraphrasing, what I think you're trying to get is if it's in a situation of control where virtually all the major trading nations' economic systems, and therefore the dispensation of value, of wealth, of the control of even the political processes, etc., were embedded in this fabric of functionality. Yes, there could come a magic in the Forbin Project, for instance.
 
 [02:00:45] Art Bell:  
-Well, you'd have to wonder who would decide: are the useless eaters?
+Well, you'd have to wonder, who would it decide are the useless eaters?
 
 [02:00:49] Charles Ostman:  
-I shudder to offer an opinion. I'm not. I'm not sure. I'm in a frame of mind this moment to suggest a thing. But could there be, in a sense, a kind of a Sim Earth on a very large and complex scale as being its model, by which it determines how to allocate resources and/or how to manipulate resource distribution?
+I shudder to offer an opinion. I'm not sure I'm in a frame of mind this moment to suggest a thing. But could there be, in a sense, a kind of a Sim Earth on a very large and complex scale as being its model, by which it determines how to allocate resources and/or how to manipulate resource distribution?
 
 [02:01:10] Art Bell:  
 Hmm.

@@ -1052,7 +1052,7 @@ Supposedly, yes.
 Yes. So this kind of development wasn't needed anymore because the American effort was a response to the Soviet effort, and when the Soviet effort collapsed and went away, then there was no need for it anymore in America. So now a public a publicity program had to get going, saying yes, we looked at it, but it didn't work, and hoping that the 20-year period wasn't noticed.
 
 [01:13:31] Art Bell:  
-Well, I ask every remote viewer the same question, and that is, if remote viewing really works, and they had to say it didn't work, then wouldn't it be logical to conclude that it's still going on, and probably even at a higher level? And almost every remote viewer says no. Politics killed it, and I just refuse to believe that. If it really works, then we're still doing it.
+Well, I ask every remote viewer the same question, and that is, if remote viewing really works, and they had to say it didn't work, then wouldn't it be logical to conclude that it's still going on, and probably even at a higher level? And almost every remote viewer says, "No. Politics killed it," and I just refuse to believe that. If it really works, then we're still doing it.
 
 [01:14:03] Ingo Swann:  
 Well, if so, it's even when we were working on it, it was a black program.
@@ -2426,7 +2426,7 @@ Why not somebody who wants to finally get something off their chest?
 Or new information.
 
 [02:43:17] Art Bell:  
-Uh huh. Well, I'll tell you what I tell everybody about the JFK thing, and that is, I don't talk about it, because there is no way, absolutely no way, to know the truth, even if you heard it. There are so many assassination theories and thoughts and imaginations and supposed facts that, frankly, if I open a line, somebody came out and said, "Well, I was the guy or the gal in the grassy knoll," or you know, Oswald did it by himself. I know that to be true. There would simply be agreement and disagreement out there. We would get absolutely nowhere. There is so much on that situation that you would never know the truth if you heard it. That's why I don't do it. Wildcard line, you're on the air. Hi.
+Uh huh. Well, I'll tell you what I tell everybody about the JFK thing, and that is, I don't talk about it, because there is no way, absolutely no way, to know the truth, even if you heard it. There are so many assassination theories and thoughts and imaginations and supposed facts that, frankly, if I open a line, somebody came out and said, "Well, I was the guy or the gal in the grassy knoll," or, you know, "Oswald did it by himself. I know that to be true." There would simply be agreement and disagreement out there. We would get absolutely nowhere. There is so much on that situation that you would never know the truth if you heard it. That's why I don't do it. Wildcard line, you're on the air. Hi.
 
 [02:44:17] Caller 2 (Tim):  
 Hey, good morning, Art.

@@ -3113,7 +3113,7 @@ Yes, and something like over 50% of the prisoners brought into Cook County Jail 
 No change in our drug laws at all. Tougher if anything.
 
 [02:46:48] Candice DeLong:  
-Well, I don't know about that. You know, I have a problem sending a ghetto mom who's trying to feed two kids to prison for 10 years because she was running drugs so she could buy groceries for her kids. We need to do something with her, but we definitely need to get her. We need to get her bosses in jail. Very tough to do. I do. I'll tell you straight up, I don't have an answer to the drug problem, but I do not want to see drugs legalized in this country. I do. I think it's a huge mistake.
+Well, I don't know about that. You know, I have a problem sending a ghetto mom who's trying to feed two kids to prison for 10 years because she was running drugs so she could buy groceries for her kids. We need to do something with her, but we definitely need to get her- we need to get her bosses in jail. Very tough to do. I do. I'll tell you straight up, I don't have an answer to the drug problem, but I do not want to see drugs legalized in this country. I do. I think it's a huge mistake.
 
 [02:47:19] Art Bell:  
 If it were up to you, would you mobilize the military domestically to attack the problem harder?

@@ -1498,7 +1498,16 @@ Yes, I did.
 Why?
 
 [01:52:53] Jonathan Reed:  
-Well, the proposition that was presented to us was to basically let this tape be put into another program similar to the one that Bob Kiviat had produced, and I did not want the sanctity and the quality of this to be cut up compromised, and if that was going to be the case, then I wouldn't sell it. I would produce it myself and let the public see it and decide for themselves in its true form.
+Well, the proposition that was presented to us was to basically let this tape be put into another program similar to the one that Bob Kiviat had produced, and I did not want the sanctity and the quality of this to be cut up.
+
+[01:53:15] Art Bell:  
+Compromised.
+
+[01:53:17] Jonathan Reed:  
+And if that was going to be the case, then I wouldn't sell it. I would produce it myself and let the public see it.
+
+[01:53:25] Art Bell:  
+And decide for themselves in its true form.
 
 [01:53:28] Robert Raith:  
 There was an offer from a gentleman in Japan.
@@ -2935,7 +2944,10 @@ This has definitely been an ongoing situation. Jonathan has been abducted. He's 
 Shot.
 
 [03:08:16] Robert Raith:  
-He's been shot. All all manner of terroristic activities. And people say, "Well, why didn't you just run down to the police department and turn in a report?"
+He's been shot. All all manner of terroristic activities turned towards this man.
+
+[03:08:21] Jonathan Reed:  
+And people say, "Well, gee, why didn't you just run down to the police department and turn in a report?"
 
 [03:08:28] Art Bell:  
 Yeah, right.

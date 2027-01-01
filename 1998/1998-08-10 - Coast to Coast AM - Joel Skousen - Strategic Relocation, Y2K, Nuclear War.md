@@ -218,7 +218,7 @@ That's another way of saying what you said.
 Yeah.
 
 [00:22:38] Art Bell:  
-So, you began to study, I guess, based on. By the way, and you said war. Do you actually anticipate a war? And so, where do you think the next war might be?
+So, you began to study, I guess, based on. By the way, and you said war. Do you actually anticipate a war? And if so, where do you think the next war might be?
 
 [00:22:56] Joel Skousen:  
 It's very interesting. The next war is coming from the sector that the entire establishment media is in total denial. You know, they'll talk about China and the threat. They talk about North Korea. They talk about Iraq. They talk about Bosnia.

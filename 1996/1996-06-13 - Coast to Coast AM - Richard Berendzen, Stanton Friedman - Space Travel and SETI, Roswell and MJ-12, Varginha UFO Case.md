@@ -1348,7 +1348,7 @@ And there are a lot of armchair theorists out there who think they don't need to
 Yes.
 
 [02:03:15] Stanton Friedman:  
-And I have to say this: one of the highlights of the past year, besides finishing the book and a CD-ROM UFOs: The Real Story, and frankly, as I'm incredulous as to how much information you can put on a CD-ROM. But I actually was involved in a debate at the historic Oxford University Debating Society last October, the very same place where O.J. Simpson appeared. Months later, the only thing is I won.
+And I have to say this: one of the highlights of the past year, besides finishing the book and a CD-ROM UFOs: The Real Story, and frankly, as I'm incredulous as to how much information you can put on a CD-ROM. But I actually was involved in a debate at the historic Oxford University Debating Society last October, the very same place where O.J. Simpson appeared months later. The only thing is I won.
 
 [02:03:49] Art Bell:  
 What a podium to share!
@@ -2401,7 +2401,7 @@ Oh, I wish I would have had a camera at the time. There were two pieces to this 
 Ah, that's interesting. All right, Stan, what do you know about what's going on here near Area 51 now? Is this still an area where things are hot or not?
 
 [03:13:17] Stanton Friedman:  
-Well, you know that area has received so much attention this past couple of years, partly because of Bob Lazar and all the other noise that's been made. That I've heard rumors. What else can I say? That much of the fancy activity has been moved from there to other locations. There are now much more remote places up in Utah, Nevada, for example, and up in Idaho. And people need to remember that was a perfectly legitimate reason for being that using building that secret area that was to test advanced propulsion systems.
+Well, you know that area has received so much attention this past couple of years, partly because of Bob Lazar and all the other noise that's been made that I've heard rumors (what else can I say?) that much of the fancy activity has been moved from there to other locations. There are now much more remote places up in Utah, Nevada, for example, and up in Idaho. And people need to remember that was a perfectly legitimate reason for being that using building that secret area that was to test advanced propulsion systems.
 
 [03:13:56] Art Bell:  
 Sure.

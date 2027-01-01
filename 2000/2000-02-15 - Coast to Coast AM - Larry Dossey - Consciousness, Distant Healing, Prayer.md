@@ -1735,7 +1735,7 @@ But the I would probably irritate the average Christian because, in my belief, t
 Or maybe you should rephrase that and just say, man is the problem with religion in the first place.
 
 [02:16:28] Caller 15:  
-Well, yeah, it's a failure to follow what the book says. I mean, just the fact that they go by the name Jesus, which is not not the accurate name either, is Yeshua, which I've heard a few of your guests refer to. It's actually Yahshua.
+Well, yeah, it's a failure to follow what the book says. I mean, just the fact that they go by the name Jesus, which is not the accurate name. Either is Yeshua, which I've heard a few of your guests refer to. It's actually Yahshua.
 
 [02:16:42] Art Bell:  
 Yeah, but why would the name matter?

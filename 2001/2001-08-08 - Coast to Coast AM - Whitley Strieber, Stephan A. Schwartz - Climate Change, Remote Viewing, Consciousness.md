@@ -442,10 +442,10 @@ Or would we? Would we destroy the project by screeching and yelling about it?
 We would work miracles. We would work miracles because we want to live, and we're responsible and competent. We have a highly organized, extremely effectively put together society. We could do that. We could fix it if we knew we needed to fix it for certain. We could fix it. I have no doubt in my mind about that whatsoever.
 
 [00:38:28] Art Bell:  
-But someone knows it needs fixing and they're hiding that information.
+But-
 
-[00:38:32] Whitley Strieber:  
-It's awful.
+[00:38:28] Whitley Strieber:  
+Someone knows it needs fixing and they're hiding that information. It's awful.
 
 [00:38:33] Art Bell:  
 Maybe it's awful unless they have concluded, in one way or another, that to make it public would be virtually to kill it. And I'm not sure, but that we don't live in times when there would be big efforts to kill it.
