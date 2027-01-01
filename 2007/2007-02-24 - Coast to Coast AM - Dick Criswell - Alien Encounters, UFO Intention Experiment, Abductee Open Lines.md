@@ -719,7 +719,7 @@ So both your parents had something happen, and obviously you did. And from the a
 Art, I've tried to think about that, and I can't really give you a concrete answer on that. But it's been it was several times.
 
 [00:56:49] Art Bell:  
-Okay, so only several times. In other words, once a year, perhaps every couple of years, that kind of thing.
+Okay, so only several times. In other words, once a year, perhaps every couple of years, that kind of thing?
 
 [00:56:56] Dick Criswell:  
 It could have been like twice a year, three times a year, something like that, and then when I became about in my teens, it was more frequent. It was probably like oh maybe four or five times a year.

@@ -89,7 +89,7 @@ What is it that you think you understood? Backing up again for a second about th
 Well, what I saw was a growing heterogeneity in American society, a breakdown of the homogeneity that we had had up to that time, an increasing cosmopolitanism, and accompanying that a growing alienation, a breakdown of the bonds of community, a loss of the feeling of identity that we had felt as a people up until that time. And again, I think that that was on target. That's what we're seeing today.
 
 [00:14:12] Art Bell:  
-Okay, code words, a few code words, but drawing from the 60 Minutes conclusion, which you seem to sort of grudgingly, you know, confirm, that to get America back, or to solve this growing problem, as you perceived it, the blacks, Jews, even Hispanics, basically must go.
+Okay, code words, a few code words, but drawing from the 60 Minutes conclusion, which you seem to sort of grudgingly, you know, confirm, that to get America back, or to solve this growing problem, as you perceived it, the blacks, Jews, even Hispanics, basically must go?
 
 [00:14:34] William Pierce:  
 Well, any society which is to remain healthy has to maintain a reasonable degree of homogeneity. You have to have a consensus among the people. You have to have a shared sense of history, a sense of family, if the society is to hold together, remain healthy, and continue to move forward in a progressive sort of way. We've lost that one way or another. Have to get it back.
