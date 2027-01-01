@@ -122,7 +122,7 @@ Well, I've served from January to July, and from July to December, I deteriorate
 What kind of symptoms?
 
 [00:12:26] Joyce Riley:  
-A very strange paresthesia, numbness, in which you lose feeling and use of a portion of your body. This would come on at intervals. It would go away. It was very difficult to explain, and when you did explain it, people said, "Oh, gee, that sounds pretty crazy." Well, it wasn't crazy, and would not accept the fact that oh, it must be stress; it must be this or that. I knew this was a very bizarre symptom. I would lose use of one extremity or the other, paresthesia, numbness, incredible pain, muscle pain. Now let me say here briefly that when I talk about muscle pain, we're not talking about a charley horse. We're not talking about some simple problem that we might experience and it goes away. And we're just wanting to complain or get some type of compensation. We're talking about something that is incredibly severe. It is a bizarre type of pain. It gets worse and worse and worse. And that was what happened to me till I was in the hospital. Had practically lost the use of my legs. Had incredible excruciating pain, and at the time, they finally did some MRIs and found found that I had demyelination over seven spots in my brain and spinal cord. Demyelination being that of which the myelin sheath comes off of the nerve endings, and it's similar to multiple sclerosis. I found out that I was no different than what Gulf War veterans are being affected with right now.
+A very strange paresthesia, numbness, in which you lose feeling and use of a portion of your body. This would come on at intervals. It would go away. It was very difficult to explain, and when you did explain it, people said, "Oh, gee, that sounds pretty crazy." Well, it wasn't crazy, and I would not accept the fact that oh, it must be stress; it must be this or that. I knew this was a very bizarre symptom. I would lose use of one extremity or the other, paresthesia, numbness, incredible pain, muscle pain. Now let me say here briefly that when I talk about muscle pain, we're not talking about a charley horse. We're not talking about some simple problem that we might experience and it goes away. And we're just wanting to complain or get some type of compensation. We're talking about something that is incredibly severe. It is a bizarre type of pain. It gets worse and worse and worse. And that was what happened to me till I was in the hospital. Had practically lost the use of my legs. Had incredible excruciating pain, and at the time, they finally did some MRIs and found found that I had demyelination over seven spots in my brain and spinal cord. Demyelination being that of which the myelin sheath comes off of the nerve endings, and it's similar to multiple sclerosis. I found out that I was no different than what Gulf War veterans are being affected with right now.
 
 [00:13:53] Art Bell:  
 Were they able to identify a causative agent?
@@ -1091,7 +1091,7 @@ Well, we would go in there, dust an area, land, pick up our people, and walk cas
 Nerve agent.
 
 [01:26:40] Caller 5 (Fred):  
-It was a nerve agent to put everybody on the ground. I mean, you'd be choking and just totally incapacitated. And what I'd like to know, I've.
+It was a nerve agent to put everybody on the ground. I mean, you'd be puking and just totally incapacitated. And what I'd like to know, I've.
 
 [01:26:50] Art Bell:  
 That's a that's that's a direct violation of the Geneva Convention.

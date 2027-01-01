@@ -176,7 +176,7 @@ There was a war going on in northern Iraq between the Iraqi government and the K
 Yes.
 
 [00:22:47] Andrew Killgore:  
-And somebody, the Iranians I knew, and I believe the Israelis, and we-I don't know-somehow we were all working together to slip in aid to the Kurds. Then Saddam to to stop this because it was draining draining the resources. Don't forget, this is a rough mountain country up in the north.
+And somebody, the Iranians I knew, and I believe the Israelis, and we-I don't know-somehow we were all working together to slip in aid to the Kurds. Then Saddam to to stop this because it was draining draining the Iraqi resources. Don't forget, this is a rough mountain country up in the north.
 
 [00:23:18] Art Bell:  
 Yes.
@@ -185,7 +185,7 @@ Yes.
 Good, good for guerrilla warfare.
 
 [00:23:20] Art Bell:  
-Yeah, they're mountain people in the north.
+Yeah, they're mountain people and know-
 
 [00:23:22] Andrew Killgore:  
 And they're tough.
@@ -272,7 +272,7 @@ And we have the Iraqi army. We've damaged them very severely. I don't know how m
 Well, we know that now, and we know he will continue and worse, and so that's why I can't quite calculate what we're doing this time. We're either trying to make him very angry, or we are preparing the skies above Iraq for a more general invasion. And it seems to me that we should have done that first time because now we've got a gaping hole. No, make that holes in what used to be the coalition. In other words, politically, we can. I'm not so sure we could get away with going in and virtually taking Iraq and dividing it up as you suggested. We could have done that once, but not now.
 
 [00:32:57] Andrew Killgore:  
-No, the manpower involved with the president and the Defense Department, our whole government, would have to think long and hard before we did anything like that? I I don't I think we would endanger. You know, our reputation in the Middle East is not as good as we it might be, and we are saddled as I observed when I was an active diplomat out in the Arab world. We are constantly criticized for being too too pro-Israeli and working against the Arabs. That's part of it. Part of it is that in Saudi Arabia and other rather conservative Muslim countries, they are uneasy about sort of the secular drive and thrust of U.S. society-we're worried about that. Makes people uneasy about us. Fear that American, sort of the forces emanating from America, slowly undermine and endanger their way of life.
+No, the manpower involved would- the president and the Defense Department, our whole government, would have to think long and hard before we did anything like that. I I don't I think we would endanger. You know, our reputation in the Middle East is not as good as we it might be, and we are saddled as I observed when I was an active diplomat out in the Arab world. We are constantly criticized for being too too pro-Israeli and working against the Arabs. That's part of it. Part of it is that in Saudi Arabia and other rather conservative Muslim countries, they are uneasy about sort of the secular drive and thrust of U.S. society-we're worried about that. Makes people uneasy about us. Fear that American, sort of the forces emanating from America, slowly undermine and endanger their way of life.
 
 [00:34:02] Art Bell:  
 Mm-hmm.
