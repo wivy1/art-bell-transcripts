@@ -1972,8 +1972,8 @@ Call it what you like; it's fine.
 [02:18:57] Art Bell:  
 You know, well, he's not a prophet. These are not insights according to your story.
 
-[02:19:02] Michael Horn:  
-Oh, yeah, yeah. The one.
+[02:19:01] Michael Horn:  
+Well, some of them are his. Yeah, yeah. The one.
 
 [02:19:04] Art Bell:  
 Okay, now let's delineate between what came from the Plejaren and what. What?

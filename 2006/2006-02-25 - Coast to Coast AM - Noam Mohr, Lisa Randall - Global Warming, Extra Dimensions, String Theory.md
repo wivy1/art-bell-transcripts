@@ -1691,10 +1691,10 @@ I'm afraid not.
 Okay. He what started his work was he witnessed two UFOs. He was a pilot, and he started trying to figure out the grid lines and the ley lines of the Earth, and how you could use the electromagnetic field and the gravitational. Basically, with his calculations, he kind of came up with the proof that you can generate a wormhole or a gateway or a portal, because with Einstein's equations, it the speed of light [inaudible] constant.
 
 [02:07:12] Lisa Randall:  
-Einstein's equations are not adequate to do that.
+Einstein's equations are not adequate to do that. You can find solutions, but you can't tell.
 
 [02:07:15] Caller 6:  
-Well, right, because they're from point A to point B in a straight line with the speed of light. But with Cathie, he used the grid, the curving of the light. And so instead of measuring it, you know, in seconds, he measured it in arc, you know, to match the grid lines of the Earth, in a circular function, he converted Einstein's figures into a circular function, and calculated the distance by, you know, curvature like angles, three.
+Well, right, because they're from point A to point B in a straight line with the speed of light. But with Cathie, he used the grid, the curving of the light. And so instead of measuring it, you know, in seconds, he measured it in arc, you know, to match the grid lines of the Earth, in a circular function, he converted Einstein's figures into a circular function, and calculated the distance by, you know, covered by light [inaudible] degrees.
 
 [02:07:39] Lisa Randall:  
 It's still the same equations, though, and we know the consequences. And you can find wormhole solutions. The question is whether we really would create those, whether, and we need to understand scales that Einstein's theory is not adequate for to really know whether that's right. So you can find wormhole solutions. That's why people start talking about them in physics. But we can't tell whether or not they're really existing, and whether we've made them or can make them in the future.

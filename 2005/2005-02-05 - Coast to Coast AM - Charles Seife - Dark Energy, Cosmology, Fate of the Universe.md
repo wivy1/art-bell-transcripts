@@ -588,7 +588,7 @@ Not in California. It's you know the law. They just put the new laws in last yea
 All right. So all right. So is this going to be a medical bong hit?
 
 [00:42:33] Caller 7 (Jim):  
-Yeah, it is. I have a doctor's note. Yeah.
+Yeah, it is. I have a doctor's note. Yeah, I'm totally legal.
 
 [00:42:34] Art Bell:  
 Oh, all right then. All right. If you're going to, all right, go ahead.
