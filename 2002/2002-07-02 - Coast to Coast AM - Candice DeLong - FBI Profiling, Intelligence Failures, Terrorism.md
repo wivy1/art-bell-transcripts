@@ -1770,7 +1770,7 @@ I would say not, but let me tell you why. Not that I don't want to get them. Whe
 Let's go with what you've just said, because I'll give you another hard question. Let's say that we get the guy, and so now we've got him in the box, we've got him in a room somewhere. How heroic would you imagine the efforts in that room might get to be to extract the information that he's probably not going to want to give up?
 
 [02:29:01] Candice DeLong:  
-Pretty darn heroic. I don't know if you're aware of it, but the French intelligence service was following suspected terrorists around the summer before 9/11, last summer, and they watched him go back and forth to Afghanistan. They knew that he met with Bin Laden, and they apprehended him. I think two weeks before 9/11, they admit they tortured him. One of the things they found out as a result of the torture is what exactly he was up to, and what he was up to was he had been given the directives from Osama Bin Laden to blow up the American embassy in Paris. That's a pretty serious event.
+Pretty darn heroic. I don't know if you're aware of it, but the French intelligence service was following a suspected terrorist around the summer before 9/11, last summer, and they watched him go back and forth to Afghanistan. They know that he met with Bin Laden, and they apprehended him, I think two weeks before 9/11. They admit they tortured him. One of the things they found out as a result of the torture is what exactly he was up to, and what he was up to was he had been given the directives from Osama Bin Laden to blow up the American embassy in Paris. That's a pretty serious event.
 
 [02:29:47] Art Bell:  
 And they tortured him.

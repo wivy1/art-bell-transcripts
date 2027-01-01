@@ -383,7 +383,19 @@ Well, okay, my guests, Bill Birnes, Jim Sanders. Subject TWA 800, 747 jumbo jet 
 Absolutely correct. Yeah, one thing you have to remember: that is not a little tiny contrail of a shoulder-fired missile that so manpads is what they're called. That's out as soon as the FBI saw that they knew beyond any doubt this was a big stomping missile, and it ends up this is the backstop missile, the second missile that was fired to take out the first missile that was going awry, and we don't know exactly what went wrong. But the test in the test that missile had was supposed to intercept something when there was civilian traffic around, and was supposed to the drone was supposed to come out of a landmass, which it did. We got photos of it over the landmass, and for some reason it locked on to the wrong target, and so this big missile that you see in the video is the backstop missile, the second missile that did all the damage on the front and left front side of the 747.
 
 [00:30:50] Art Bell:  
-Okay, question. It is my understanding that if the military is going to do something like this, they send out a notice to airmen. I thought. Now maybe they did send out a notice to airmen, so it was sent out.
+Okay, question. It is my understanding that if the military is going to do something like this, they send out a notice to airmen. I thought. Now maybe-
+
+[00:31:05] William Birnes:  
+They did!
+
+[00:31:06] Art Bell:  
+They did send out a notice to airmen.
+
+[00:31:06] Jim Sanders:  
+They did.
+
+[00:31:08] Art Bell:  
+So it was sent out.
 
 [00:31:09] William Birnes:  
 Yeah, yeah, it was sent out, and for some reason, the folks at JFK, the air traffic controllers, didn't alert the plane that W 105 had gone hot. There was an exercise going on. The plane never knew.

@@ -140,7 +140,7 @@ Well, you know, Europe is not with us on this. The whole Christian, the whole ex
 Well, can you, Whitley? Can you give us some idea of how pervasive you think these kind of views are in U.S. government now and in the population in general now? How percentage wise? How many?
 
 [00:15:17] Whitley Strieber:  
-Well, it's hard to put a number on it. It's something lower than the media would have you believe. It's you know like 25% of the population. It's probably in the 3 to 4 million range for people who are actively willing to say yes. I would like to see the world destroyed in order to have the rapture. A lot more people will say, "Well, oh, I don't care about that global warming and stuff. If that all happens, then I'll be raptured."
+Well, it's hard to put a number on it. It's something lower than - the media would have you believe it's, you know, like 25% of the population. It's probably in the 3 to 4 million range for people who are actively willing to say, "Yes, I would like to see the world destroyed in order to have the rapture." A lot more people will say, "Well, oh, I don't care about that global warming and stuff. If that all happens, then I'll be raptured."
 
 [00:15:45] Art Bell:  
 Yes, I know. I've heard it on this program, Whitley. People call me and they tell me on the air. They tell me that that all of this, well, yes, is happening, but it's headed towards something that's going to be wonderful.

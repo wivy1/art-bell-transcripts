@@ -225,7 +225,7 @@ And I had no idea when I wrote the book that he would do as well as he did in th
 The word is that his popularity, to some degree, has faded. I don't know whether that's accurate or not. Do you?
 
 [00:17:10] David Aikman:  
-Yes, I think he probably has definitely gone down somewhat, but the point of the matter is that the strength of the ultra nationalists overall in opinion polls still remains very high, and just as Hitler managed to move from an 18% position in 1930 to winning the elections, or at least assuming power in 1933, I don't think we should pay too much attention to slight zigs and zags in an overall trend.
+Yes, I think he probably has definitely gone down somewhat, but the point of the matter is that the strength of the ultra nationalists overall in opinion polls still remains very high, and just as Hitler managed to move from an 18% position in 1930 to winning the election, or at least assuming power in 1933, I don't think we should pay too much attention to slight zigs and zags in an overall trend.
 
 [00:17:44] Art Bell:  
 Well, that's kind of ominous. How he will do to some degree depends on how Mr. Yeltsin does,

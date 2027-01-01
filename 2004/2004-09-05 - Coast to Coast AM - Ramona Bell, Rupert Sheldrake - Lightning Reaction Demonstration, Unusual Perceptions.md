@@ -316,10 +316,7 @@ Hey, wouldn't it be g- I'm sorry. This is Paul from Bakersfield, California.
 Yes, Paul.
 
 [00:38:59] Caller 7 (Paul):  
-Wouldn't it be great if you, you know, all the talk shows and everything, and you actually discovered this thing that the SETI people, you know, are hearing? Here, you discovered it, and then you told them about it.
-
-[00:39:11] Art Bell:  
-No, we hadn't.
+Wouldn't it be great if you, you know, all the talk shows and everything, and you actually discovered this thing that the SETI people, you know, are hearing? Here, you discovered it, and then you told them about it. "No, we hadn't heard anything-"
 
 [00:39:12] Art Bell:  
 I guess there has been some denial now about it being, you know, an alien signal. But I don't know that it's a lock deal that it's not. So yeah, I mean, we did hear it, and I don't know. You're a long enough listener. Do you remember when I played? I actually played it on the air.

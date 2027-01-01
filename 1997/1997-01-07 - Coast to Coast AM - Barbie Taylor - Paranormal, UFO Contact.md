@@ -299,13 +299,13 @@ Well, what I did with him is I wrote a report at the end of each week, so I woul
 Did you find fraud?
 
 [00:32:43] Barbie Taylor:  
-No, I didn't. In what I was doing, now I know from my reading that there were times that there were frauds, especially back in some of the camps that people went to at the turn of the century when spiritualism was so actively pursued by so many people, both in this country and in Europe. Sometimes there was fraud involved, but that does not mean that just because there was some fraud, that everything is fraudulent.
+No, I didn't in what I was doing. Now I know from my reading that there were times that there were frauds, especially back in some of the camps that people went to at the turn of the century when spiritualism was so actively pursued by so many people, both in this country and in Europe. Sometimes there was fraud involved, but that does not mean that just because there was some fraud, that everything is fraudulent.
 
 [00:33:10] Art Bell:  
 Correct. Well, it was obviously your job to separate as you could and to verify. Did you conclude that the mediums were the real thing? Is that the essence of your report?
 
 [00:33:24] Barbie Taylor:  
-I felt very positive about.
+The ones that I met with, I felt very positive about.
 
 [00:33:25] Art Bell:  
 Okay. Interesting. And again, what you said seems to indicate that whatever is on the other side, do you think it is a dimensional? In other words, what are we dealing with over there? Is it a different dimension? Can we think of it like that, or-

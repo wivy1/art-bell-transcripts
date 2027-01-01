@@ -367,7 +367,7 @@ All right, doctor. We'll pick up with the astral plane when we get back. My gues
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:21:14] Art Bell:  
-It is, and my guest is Doctor Fred Bell, and he'll be back in a moment. We've got on the website now a very interesting photograph. It is an artist conception and a very good one. I think it's an artist conception of the Aurora aircraft. Now, if you look at the X series of aircraft, recently declassified photographs that we've got up there, and compare it to what the artist believes, I think that's an artist photograph. The Aurora looks like you will see remarkable similarities, as if one came from the other, which I firmly believe it did. Back now to Doctor Fred Bell. Doctor,
+It is, and my guest is Doctor Fred Bell, and he'll be back in a moment. We've got on the website now a very interesting photograph. It is an artist conception and a very good one. I think it's an artist conception of the Aurora aircraft. Now, if you look at the X series of aircraft, recently declassified photographs that we've got up there, and compare it to what the artist believes (I think that's an artist photograph) the Aurora looks like, you will see remarkable similarities, as if one came from the other, which I firmly believe it did. Back now to Doctor Fred Bell. Doctor,
 
 [00:22:05] Fred Bell:  
 Hi.

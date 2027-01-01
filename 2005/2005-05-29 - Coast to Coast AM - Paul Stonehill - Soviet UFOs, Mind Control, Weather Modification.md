@@ -1412,7 +1412,13 @@ That's right.
 And she saw a group of jeeps, a rather small contingent of jeeps. She estimated about 100 people altogether, including the troops, and they were out in the middle of the desert, heading for some spot, and apparently realized that dead ahead of them was a large army of enemy troops. And they got on the radio and they radioed back to their base for help. And just a few minutes later, these huge Huey-type helicopters flew right over. I mean, they filmed it. They flew right over, headed over the hills where these troops were waiting for them. And within, she said it was about 10 to 15 minutes, all these troops came up over the hills with their arms raised in the air. And she said there were several thousands and surrendered to about 100 people.
 
 [02:30:40] Art Bell:  
-Yeah, I'm with you. There was some things like that that occurred during Desert Storm, that were almost just too much to believe about some of the surrenders. You know, you're just so right about that, ma'am. Paul,
+Yeah, I'm with you. There was some things like that-
+
+[02:30:43] Caller 14 (Celinda):  
+She saw that.
+
+[02:30:44] Art Bell:  
+that occurred during Desert Storm, that were almost just too much to believe about some of the surrenders. You know, you're just so right about that, ma'am. Paul,
 
 [02:30:55] Paul Stonehill:  
 I don't know if I can help much in this situation. Like I said, experiments were done; soldiers died as a result, but at the same time, they were able to change minds of soldiers who went back cheerfully to the fields of Afghanistan. To fight.

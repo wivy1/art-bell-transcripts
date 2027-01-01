@@ -1114,7 +1114,7 @@ In his moments of weakness, Hitler was occasionally nice to children and animals
 No, no, but I can assure you, boy, watching him, no question about it.
 
 [01:07:56] Gregory Little:  
-Well, there's a diagnosis of those people, and it's antisocial personality disorder. It's also known as a psychopath and a sociopath. All those terms mean the same thing. And there's a it's on a scale from the most extreme are these serial murderers. They're the worst of the worst, and the worst ones would not Manson. You can tell is evil. The worst ones are the ones that you can't tell they're evil. They pretend to be your friend, and when they get you in a position where they can take advantage of you, it's too late. You'll never see it coming.
+Well, there's a diagnosis of those people, and it's antisocial personality disorder. It's also known as a psychopath and a sociopath. All those terms mean the same thing. And there's a it's on a scale from the most extreme are these serial murderers. They're the worst of the worst, and the worst ones would not - Manson you can tell is evil. The worst ones are the ones that you can't tell they're evil. They pretend to be your friend, and when they get you in a position where they can take advantage of you, it's too late. You'll never see it coming.
 
 [01:08:28] Art Bell:  
 Let me tell you, there are a lot of people out there who believe that people of that sort are, and you will not agree with this, possessed by demons.
