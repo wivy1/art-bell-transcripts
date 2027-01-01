@@ -3469,10 +3469,10 @@ I had a friend that saw it, and basically, what one of the doctors was saying is
 Wait a minute, Charlie. Wait a minute. Wait a minute. They are called near-death experiences. Now, how do you? No, wait a minute. How do you decipher that sentence, Charlie?
 
 [02:13:20] Caller 25 (Charlie Liberal):  
-Oh, you're not dead. It's a whole fallacy. People who said I died and came back, that's not true.
+Oh, you're not dead. It's a whole fallacy. People who said I died and came back, that's not true. Nobody's ever...
 
 [02:13:27] Art Bell:  
-Nobody's ever near-death experiences.
+Charlie, Charlie. Near-death experiences.
 
 [02:13:30] Caller 25 (Charlie Liberal):  
 Yeah, but that's not the point. What I'm saying is these people who say they died and come back and had some experience. It's not the point. It's not the point. The only it can scientifically, I believe, be done. I believe there will come a time when we will be able to bring people back from the dead.
