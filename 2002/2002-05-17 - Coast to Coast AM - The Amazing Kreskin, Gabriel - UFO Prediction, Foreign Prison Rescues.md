@@ -3605,7 +3605,7 @@ All right. Well, let me look. Let me modify.
 You know, I know what you mean by that.
 
 [02:42:23] Art Bell:  
-Let me, but sure, but let me take his question, change it a little bit. There are many, many Americans who believe, even though we've got the best government, and I'm, boy, I'm totally behind that. We do, but there are many Americans, Gabriel, who believe that there's a power structure beneath and aside from and separate from the elected officials, we know that operate outside, totally outside the bounds, even within this country, of every civil right you think you have. A total underground government that exercises its own justice for its own goals, whatever you know people believe those to be. Do you think there is such an operational reality in this country?
+Let me, but sure, but let me take his question, change it a little bit. There are many, many Americans who believe, even though we've got the best government, and I'm, boy, I'm totally behind that. We do, but there are many Americans, Gabriel, who believe that there's a power structure beneath and aside from and separate from the elected officials we know, that operate outside, totally outside the bounds, even within this country, of every civil right you think you have. A total underground government that exercises its own justice for its own goals, whatever you know people believe those to be. Do you think there is such an operational reality in this country?
 
 [02:43:15] Gabriel:  
 Yes.
