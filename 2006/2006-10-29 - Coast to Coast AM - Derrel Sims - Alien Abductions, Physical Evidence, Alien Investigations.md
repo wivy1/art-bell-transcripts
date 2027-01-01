@@ -1089,7 +1089,13 @@ Well, that is why I would I place the codicil there of being able to be at his s
 Yeah, but you wouldn't write the check until you knew, right?
 
 [02:15:22] Caller 12 (Stephen):  
-Oh no, I would absolutely write the check and then accompany him on his investigation. I just would. Derrel would answer so many questions for me. And what was it? One man said many years ago, "One man's nickel is another man's treasure."
+Oh no, I would absolutely write the check and then accompany him on his investigation. I just would.
+
+[02:15:30] Art Bell:  
+Derrel?
+
+[02:15:30] Caller 12 (Stephen):  
+It would answer so many questions for me. And what was it? One man said many years ago, "One man's nickel is another man's treasure."
 
 [02:15:38] Art Bell:  
 Yeah, that's right. Okay, Derrel.

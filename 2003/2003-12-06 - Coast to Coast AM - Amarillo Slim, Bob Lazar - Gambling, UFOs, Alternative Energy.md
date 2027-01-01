@@ -1556,7 +1556,7 @@ No, I don't.
 How do you figure?
 
 [01:41:38] Bob Lazar:  
-The system that I came up with first of all converts a conventional car to burn hydrogen conventionally, no fuel.
+The system that I came up with first of all converts a conventional car to burn hydrogen conventionally, no fuel cell.
 
 [01:41:44] Art Bell:  
 With how much cost?

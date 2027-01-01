@@ -729,7 +729,13 @@ I'm sure you're not.
 Derrel Sims did an interview, and I don't remember if it was with you or George, but it was his last, most recent interview, and he stated at that time that he is directly researching the correlation between autism and alien abduction. Now he did not go into a whole lot of detail on the show about that, and when I called him up, he shared information with me which he would prefer that I not speak, you know, in regards to because it's his research. And what I want to do is give him credit for actually going public with that first. I've been believing in this connection for a long time, and then it became shockingly, shockingly apparent to me when I suddenly discovered that I was the parent of an autistic child. But Derrel, you know, he was the first one to go public on that. So we have to acknowledge that Derrel has been doing research in this area.
 
 [01:50:05] Art Bell:  
-Well, that's fine, but whether it's you or it's Derrel, it's not the New York Times front page. It's not the CBS Evening News lead story.
+Well, that's fine, but whether it's you or it's Derrel, it's not the New York Times front page. It's not the CBS Evening News-
+
+[01:50:13] William Louis McDonald:  
+And shame on them.
+
+[01:50:14] Art Bell:  
+lead story.
 
 [01:50:15] William Louis McDonald:  
 Why isn't Katie Couric doing something with this? She has a free speech segment. I'll be happy to, you know, sit there and talk about this for, you know, 40 seconds. I would love to do the free speech segment, you know, on Katie Couric's broadcast. Well, why won't they do it?

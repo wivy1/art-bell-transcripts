@@ -2540,7 +2540,13 @@ Ruby Ridge was going to be the next one. I was going to ask you.
 Yeah, when actually most people don't realize this, but Ruby Ridge was before Waco happened.
 
 [02:17:15] Art Bell:  
-Some pretty rough stuff at Ruby Ridge. Once again, the FBI called in absolutely. I know, but you correct me if I'm wrong here. Didn't this begin over a gun barrel that was maybe a quarter or half an inch or something too much sawed off, but a tiny amount, relatively. Isn't that what-
+Some pretty rough stuff at Ruby Ridge.
+
+[02:17:19] Candice DeLong:  
+Once again, the FBI called in after-
+
+[02:17:21] Art Bell:  
+I know, but you correct me if I'm wrong here. Didn't this begin over a gun barrel that was maybe a quarter or half an inch or something too much sawed off, but a tiny amount, relatively. Isn't that what-
 
 [02:17:33] Candice DeLong:  
 Well, I don't know the exact details. All I know is that it was another federal agency had him on a some kind of weapons charge, and sent up the U.S. marshals to get him, and things went from bad to worse. I can tell you that when I was in Montana on the Kaczynski situation, we had many, many long hours and many discussions about how to arrest Kaczynski, and we felt that as very strongly as a result of what happened at Ruby Ridge and Waco, that the best way to get Kaczynski and to not and to avoid another Ruby Ridge or Waco, lure him out and mug him when he comes to town, you know, scoop him, lure him out, grab him. There's no reason for a Cecil B. DeMille production here. The guy's going to come out of his cabin. If he doesn't come out, we'll lure him out. We grab him, put him in cuffs.

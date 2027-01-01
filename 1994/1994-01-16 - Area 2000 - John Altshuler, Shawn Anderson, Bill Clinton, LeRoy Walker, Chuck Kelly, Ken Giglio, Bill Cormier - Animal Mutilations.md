@@ -186,7 +186,7 @@ These particular areas, I don't know. I one of the things that has been publishe
 
 Why specific organs are taken around the anogenital area, tongue, and the eye and so on? Why these? I don't really know. The question can come up over and over and over again. Why is this going on?
 
-There really are a number of factors that we have to consider. Number one is that, in terms of what we know as people and investigators, could this in fact be predicted? Secondly, could it be cult behavior?
+There really are a number of factors that we have to consider. Number one is that, in terms of what we know as people and investigators, could this in fact be predator? Secondly, could it be cult behavior?
 
 [00:21:05] Art Bell:  
 Mm-hmm.
@@ -198,7 +198,7 @@ Thirdly, could it be some form of investigation or research being carried on by 
 Well, I think you dismissed the predator theory pretty well. But
 
 [00:21:18] John Altshuler:  
-Not many cases. There are plenty of them that are in fact considered to be due to unknown causes, and therefore people conclude alien intervention that are in fact there. There are a lot of them that are in fact petrified. I went down to a few in Los Alamos. Clearly, there was there was odd.
+Not many cases. There are plenty of them that are in fact considered to be due to unknown causes, and therefore people conclude alien intervention that are in fact predator. There are a lot of them that are in fact predator. I went down to a few in Los Alamos. Clearly, there was there was odd.
 
 Then the one for cult behavior. I am continually in the process of trying to learn more about cults because I know precious little about them, and there isn't that much known about them except the fact that when cult sacrifices take place, they generally go for two areas. From what I've been able to learn, one of them is the heart, and the second are the sex organs, because it gives courage and special powers for the cultist to be able to be involved in eating or raising the blood of the animal that is being sacrificed.
 
@@ -853,7 +853,7 @@ Yeah. Oh boy. Well, that brings on another question, Doctor. Before I let it sli
 [01:19:00] John Altshuler:  
 You mentioned earlier there seems to be a cyclical phenomenon regarding these events. There also happens to be a geographic frequency that occurs at different times.
 
-For example, Colorado was very heavily hit 20 years ago. Idaho, New Mexico, state of Oregon, Texas, Florida, Oklahoma, California. Certainly every state in the Union has been involved. But it hasn't been only in this country-
+For example, Colorado was very heavily hit 20 years ago. Idaho, state of Washington, state of Oregon, Texas, Florida, Oklahoma, California. Certainly every state in the Union has been involved. But it hasn't been only in this country-
 
 [01:19:39] Art Bell:  
 Well, that was going to be next.

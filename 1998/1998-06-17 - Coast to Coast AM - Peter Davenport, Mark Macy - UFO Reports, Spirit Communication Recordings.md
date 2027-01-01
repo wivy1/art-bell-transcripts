@@ -2084,7 +2084,13 @@ Yeah, I'd like to play one now that I'm not the only person in this country who'
 Sure.
 
 [02:56:14] Mark Macy:  
-So anyway, she got this phone call from Constantine, and he said, "Hello, Sarah. This is Constantine Raudive." And she immediately reached over to turn the tape recorder as she said, "Well, Constantine, how are you?" And to prove that the spirits, that sense of humor survives death of the physical body, this is Constantine's reply to Sarah. I'll play that now. All right. Kind of humorous. So basically, she asked, "How are you, Constantine?" And he said, "I'm as fine as a dead one can be."
+So anyway, she got this phone call from Constantine, and he said, "Hello, Sarah. This is Constantine Raudive." And she immediately reached over to turn the tape recorder as she said, "Well, Constantine, how are you?" And to prove that the spirits, that sense of humor survives death of the physical body, this is Constantine's reply to Sarah. I'll play that now. All right. Kind of humorous.
+
+[02:56:43] Konstantin Raudive (recording):  
+I'm as fine as a dead one can be. Dear Sarah, thank you very much for all you did for the propagation of the voices.
+
+[02:56:55] Mark Macy:  
+So basically, she asked, "How are you, Constantine?" And he said, "I'm as fine as a dead one can be."
 
 [02:57:05] Art Bell:  
 Then of course the question would be, how fine can a dead person be?

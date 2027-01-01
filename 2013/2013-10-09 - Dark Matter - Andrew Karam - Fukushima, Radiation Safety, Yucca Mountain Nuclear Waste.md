@@ -1716,10 +1716,10 @@ Thanks, buddy.
 As technology moves forward, maybe we could recycle this, and it's all in one spot.
 
 [02:10:24] Andrew Karam:  
-That's one of those where I'm going to have to kind of dodge it a little bit by saying, technologically, it makes an awful lot of sense, but I'm not quite sure how it would fly politically. Or
+That's one of those where I'm going to have to kind of dodge it a little bit by saying, technologically, it makes an awful lot of sense, but I'm not quite sure how it would fly politically. Or in the community.
 
 [02:10:35] Art Bell:  
-Well, no, no, no. Give me a minute, Andy.
+Well, no, no, no. Wait a minute, Andy.
 
 [02:10:36] Andrew Karam:  
 Oh, okay. So maybe I'm wrong.

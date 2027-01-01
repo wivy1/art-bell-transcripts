@@ -161,7 +161,7 @@ Well, they done well supposedly until the U.S. Navy caught up with them in 1834.
 I see, and obviously sunk them. No, but the question was really, was the ship filled with booty?
 
 [00:30:58] Caller 4 (Bob):  
-Yes.
+Yes. It's got treasures on board.
 
 [00:31:00] Art Bell:  
 And so the stuff you refer to is gold and jewels and that sort of thing?
