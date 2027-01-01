@@ -878,7 +878,7 @@ So it's simply easier for the mainstream message to be well, there's nothing to 
 Do you have any thoughts on what might be up with it? Any of that? By the way.
 
 [00:59:58] Dean Radin:  
-Well, my own sense is that we're not dealing with ET in the sense of hardware, you know, or even with extraterrestrial intelligence. Instead, my own bias here is because I tend to take a psychological view of these things. Is that the distinction between the subjective and the objective is nowhere near as clean as we usually think? That there is something like an imaginal world. It's the world that's living in between the subjective side or you know the world inside your head.
+Well, my own sense is that we're not dealing with ET in the sense of hardware, you know, or even with extraterrestrial intelligence. Instead, my own bias here is, because I tend to take a psychological view of these things, is that the distinction between the subjective and the objective is nowhere near as clean as we usually think. That there is something like an imaginal world. It's the world that's living in between the subjective side or you know the world inside your head.
 
 [01:00:36] Art Bell:  
 Yes.

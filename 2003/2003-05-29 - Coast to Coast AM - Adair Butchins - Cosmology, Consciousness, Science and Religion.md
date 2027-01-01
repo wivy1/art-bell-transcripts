@@ -952,7 +952,7 @@ Yeah. The consensus of astronomers measures time from the Big Bang, but the diss
 Unless there's a constant oscillation of some sort going on. I mean, after all, our observations are very macro indeed in terms of the totality of time. They're very macro indeed. So, what if we're observing some simple oscillation that's part of a bigger oscillation that's never ending?
 
 [01:29:49] Adair Butchins:  
-But that isn't the theory of the steady state theorem. Is that everything should what is called the perfect cosmological principle, in which everything should be the same all the time? As far as their theory goes, this continuous creation of matter would carry on at exactly the same rate all the time. It seems that the universe was much more congested in the past.
+But that isn't the theory of - the steady state theorem is that everything should - what is called the perfect cosmological principle, in which everything should be the same all the time. As far as their theory goes, this continuous creation of matter would carry on at exactly the same rate all the time. It seems that the universe was much more congested in the past.
 
 [01:30:15] Art Bell:  
 Yes, indeed, things are changing. But as I explained, it doesn't totally rule out the steady state theory. I mean, there could be oscillations within oscillations, and so forth.

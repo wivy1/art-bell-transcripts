@@ -556,10 +556,10 @@ Yes.
 And this guy was gone.
 
 [00:46:03] T. Lee Baumann:  
-Well, you know, in retrospect, looking back on my research over the last 30 years, I think this type of thing is not that extraordinary. There are cases of near-death experiences, you know, throughout the ancient literature, and certainly you can find them on `Amazon.com` in great quantity today. And I think that's exactly what happened. Was this patient probably? Probably was dead for some unknown period of time, and for reasons that we just cannot explain, they came back.
+Well, you know, in retrospect, looking back on my research over the last 30 years, I think this type of thing is not that extraordinary. There are cases of near-death experiences, you know, throughout the ancient literature, and certainly you can find them on `Amazon.com` in great quantity today. And I think that's exactly what happened, was this patient probably was dead for some unknown period of time, and for reasons that we just cannot explain, they came back.
 
 [00:46:42] Art Bell:  
-Did this patient have anything to say? I mean, the nurse said he was alive and alert. Now, did he say, "I've been somewhere," or "I just woke up"? I have no memory of what happened, or was it a heart attack? Or, I mean, what?
+Did this patient have anything to say? I mean, the nurse said he was alive and alert. Now, did he say, "I've been somewhere," or "I just woke up. I have no memory of what happened," or was it a heart attack? Or, I mean, what?
 
 [00:46:58] T. Lee Baumann:  
 Well, actually, this patient had had senile dementia, so they were not that coherent. You could not communicate well with them.

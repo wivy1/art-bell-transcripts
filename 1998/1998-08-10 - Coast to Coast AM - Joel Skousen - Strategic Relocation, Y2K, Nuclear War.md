@@ -1154,7 +1154,7 @@ They think that they're manipulating the suicidal West, but the West, in fact, I
 Yeah.
 
 [01:26:46] Joel Skousen:  
-More than that, but I really think when you look at the evidence, and you have studied the Soviet Union, will realize one of the most compelling pieces of evidence that the demise of communism in the Soviet Union was a fraud. Was Gorbachev coup, whereby they took all of those so-called heads of state, where the heads of the KGB and the defense and the top generals all of a sudden ran away from who? If they in fact had all the power that they're supposed to have, in fact they were put into power two years prior from relatively unknown positions in middle-level bureaucracies.
+More than that, but I really think when you look at the evidence, and you have studied the Soviet Union, will realize one of the most compelling pieces of evidence that the demise of communism in the Soviet Union was a fraud was the Gorbachev coup, whereby they took all of those so-called heads of state, where the heads of the KGB and the defense and the top generals all of a sudden ran away from who? If they in fact had all the power that they're supposed to have, in fact they were put into power two years prior from relatively unknown positions in middle-level bureaucracies.
 
 [01:27:20] Caller 6 (Chad):  
 Yeah, that's a good point.
