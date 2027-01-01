@@ -2066,7 +2066,7 @@ Not what we have on tape. That was a different incident. A V formation of nine p
 You betcha.
 
 [01:44:36] Jim Dilettoso:  
-An astronomical telescope. Mitch may be very adept and capable, and he seems like an astute and honest man. And I believe, even though he shrugged and has hands in his pocket a lot, body language notwithstanding, that I believe that he will stand by what he says he saw. Now, tens or other airplanes said they had straight wings. Would not fly in a formation of nine with lights on. They would fly three by three.
+An astronomical telescope. Mitch may be very adept and capable, and he seems like an astute and honest man. And I believe, even though he shrugged and has hands in his pocket a lot, body language notwithstanding, that I believe that he will stand by what he says he saw. Now, A-10s or other airplanes said they had straight wings. Would not fly in a formation of nine with lights on. They would fly three by three.
 
 [01:45:12] Art Bell:  
 Not only that, but they would make nine of those would make a whole lot of noise.

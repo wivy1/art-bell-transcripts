@@ -532,7 +532,7 @@ All right.
 What do you see coming?
 
 [00:39:23] Caller 7 (Professor):  
-There are targets here in America. They would be the Sears Tower, the St. Louis Arch. I have said it on other radio shows, including the Transamerica Tower. Just landmarks, good old American landmarks. Things that. But here's the thing, Art. They're along waterways and coastal areas, and the reason is is because those areas are not covered by the effectual, fervent prayer of righteous people. I'm not kidding you. That is what is saving America right now. In the Bible, America is totally destroyed. Satan hates America because of the light that we represented for years. I kid you not. And this is known by many people in government. You know, FBI agents and Sandia, people along that line, people that have been working for years to bring this to the attention of the American people. It is that effectual, fervent prayer of righteous people that is holding back the gun confiscation, the all-out attacks at sporting events and religious events. You were going to see all sorts of people, as the Canadian man was, go on the rampage because they've been programmed at various military bases and mind controlled, you know, we have the new
+There are targets here in America. They would be the Sears Tower, the St. Louis Arch. I have said it on other radio shows, including the Transamerica Tower. Just landmarks, good old American landmarks. Things that. But here's the thing, Art. They're along waterways and coastal areas, and the reason is is because those areas are not covered by the effectual, fervent prayer of righteous people. I'm not kidding you. That is what is saving America right now. In the Bible, America is totally destroyed. Satan hates America because of the light that we represented for years. I kid you not. And this is known by many people in government. You know, FBI agents and Stan Deyo, people along that line, people that have been working for years to bring this to the attention of the American people. It is that effectual, fervent prayer of righteous people that is holding back the gun confiscation, the all-out attacks at sporting events and religious events. You were going to see all sorts of people, as the Canadian man was, go on the rampage because they've been programmed at various military bases and mind controlled, you know, we have the new
 
 [00:40:33] Art Bell:  
 Now. See, it sounds like you're starting to reach a little bit to my mind.
@@ -1387,7 +1387,7 @@ Oh, I've known him for about seven years. Seven years. I don't know him too well
 And I understand. And he's been just telling you these things.
 
 [01:23:19] Caller 17 (John):  
-Yep. He told me when Dahmer died. He told me when Reagan would die. He told me when that Russian sub would sink in the North Sea there a couple years back.
+Yep. He told me when Dahmer would die. He told me when Reagan would die. He told me when that Russian sub would sink in the North Sea there a couple years back.
 
 [01:23:30] Art Bell:  
 Wow.
@@ -2380,7 +2380,13 @@ Boy, do I hope you're right.
 Well,
 
 [02:05:45] Art Bell:  
-Because the alternative is to try and bury it in the ground over the hill and dale from me here, and then depend on the fact that we can be good custodians of it for what tens of thousands, hundreds, 20,000 years. I think 20,000 years.
+Because the alternative is to try and bury it in the ground over the hill and dale from me here, and then depend on the fact that we can be good custodians of it for what? Tens of thousands, hundreds of thousands?
+
+[02:05:56] Caller 31 (John):  
+20,000 years, I think.
+
+[02:05:57] Art Bell:  
+20,000 years.
 
 [02:05:58] Caller 31 (John):  
 Yeah.

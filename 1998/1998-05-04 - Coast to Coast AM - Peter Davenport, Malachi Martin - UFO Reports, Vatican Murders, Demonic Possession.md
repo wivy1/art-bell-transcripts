@@ -761,7 +761,7 @@ That's it, and over the whole question of the Palestinian state because no quest
 Does the Pope intend, in that visit, if it is going to occur around the millennium, to try to bring together the three religions?
 
 [01:00:29] Malachi Martin:  
-Art, his dream, and it's the only dream John Paul II has had. He never dreamt of controlling his bishops. He never dreamt of improving the condition of the religious orders. He never even dreamt of spreading Catholicism as a belief. His dream has always been to create a dynamic, at the centre of which would be Roman Catholicism. Grouped around them would be the other Christian religions or sects or churches, Greeks and Russians, and Western Protestantism. And grouped around them would be the Jewish people, and grouped around them would be the Muslims. His dream was to make out of that a dynamic the world would have to respect. It's his dream.
+Art, his dream, and it's the only dream John Paul II has had. He never dreamt of controlling his bishops. He never dreamt of improving the condition of the religious orders. He never even dreamt of spreading Catholicism as a belief. His dream has always been to create a dynamic, at the centre of which would be Roman Catholics. Grouped around them would be the other Christian religions or sects or churches, Greeks and Russians, and Western Protestantism. And grouped around them would be the Jewish people, and grouped around them would be the Muslims. His dream was to make out of that a dynamic the world would have to respect. It's his dream.
 
 [01:01:25] Art Bell:  
 Is it your dream?
@@ -980,7 +980,7 @@ Yes. Look, Art, put it like this: If, perchance, I say now it's an if, it's a hy
 I have always presumed that myself, Father.
 
 [01:16:26] Malachi Martin:  
-It would be a crisis of gigantic proportion. Look, let me give you a shadowy parallel to it. When Columbus did get to the Indies, namely get to the New World, and he brought back the news and things had to go slowly in those days. Carrier pigeons couldn't do it, and they had no telegraph. But when they came back to Europe, that there had been millions, but millions of human beings who never heard of the gospel. Who never heard of Calvary, or of Jesus, or of the Church. Theologians were stumped in the beginning, and they started a discussion which is still going on, by the way, which in Latin was always called the Salutagensium about the salvation of the peoples outside the Church, outside of Europe, which was considered to be totally Christianized. As St. Thomas himself, for instance, says that it's possible that Homo Silvestris, a man living in a forest in Dalmatia, possibly hadn't heard of the Church, but all human beings had heard of the Church, and suddenly they find out there have been millions, perhaps billions, of human beings that never heard. Never heard about the church, were never baptized.
+It would be a crisis of gigantic proportion. Look, let me give you a shadowy parallel to it. When Columbus did get to the Indies, namely get to the New World, and he brought back the news and things had to go slowly in those days. Carrier pigeons couldn't do it, and they had no telegraph. But when they came back to Europe, that there had been millions, but millions of human beings who never heard of the gospel. Who never heard of Calvary, or of Jesus, or of the Church. Theologians were stumped in the beginning, and they started a discussion which is still going on, by the way, which in Latin was always called de salute gentium, about the salvation of the peoples outside the Church, outside of Europe, which was considered to be totally Christianized. As St. Thomas himself, for instance, says that it's possible that Homo Silvestris, a man living in a forest in Dalmatia, possibly hadn't heard of the Church, but all human beings had heard of the Church, and suddenly they find out there have been millions, perhaps billions, of human beings that never heard. Never heard about the church, were never baptized.
 
 [01:17:45] Art Bell:  
 Yes,
@@ -1076,10 +1076,10 @@ Okay, now you're saying if you get to know the mother, then you'll get to know h
 Oh yes, they can. Of course they can. That's why.
 
 [01:23:54] Caller 1 (Michael):  
-In my Bible, I'm sorry, sir, but in my Bible it says that there's only one mediator between God and man, and that's Christ.
+In my Bible, I'm sorry, sir, but in my Bible it says that there's only one mediator between God and man, and that is-
 
 [01:23:59] Malachi Martin:  
-That's Christ, and he's the mediator. He mediates between Mary and God, and got all the grace she got. She wouldn't have a thing except for him. Okay, but once she's been installed, she's a powerful lady.
+That's Christ, and he's the mediator. He mediated between Mary and God, and got all the grace she got. She wouldn't have a thing except for him. Okay, but once she's been installed, she's a powerful lady.
 
 [01:24:11] Caller 1 (Michael):  
 Okay, now is that what the Catholic Bible says?

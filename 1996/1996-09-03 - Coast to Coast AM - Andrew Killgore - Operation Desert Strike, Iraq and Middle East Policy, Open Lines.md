@@ -629,7 +629,7 @@ I think I agree with you, Art. As the caller said, they are a sort of a uniquely
 Well, I would say that the Syrians will have had the Golan Heights back for years and years, if not generations, before the Kurds get their homeland.
 
 [00:58:19] Andrew Killgore:  
-Yes, I think that's right too. I think sort of a political settlement to the Arab-Israel issue is certainly forced. I think coming in the foreseeable future and and the Kurdish thing. No, I don't know. I just- the caller hit it exactly as it is. It's a sad show.
+Yes, I think that's right too. I think sort of a political settlement to the Arab-Israel issue is certainly fores- I think, coming in the foreseeable future and and the Kurdish thing. No, I don't know. I just- the caller hit it exactly as it is. It's a sad show.
 
 [00:58:40] Art Bell:  
 All right. Listen, I we're coming to the end of the half hour, and you've done a yeoman's job of being up very late back there. You tell us about my audience. You know, they're like everybody else, Mister Ambassador. Do they like free offers? Your publication.

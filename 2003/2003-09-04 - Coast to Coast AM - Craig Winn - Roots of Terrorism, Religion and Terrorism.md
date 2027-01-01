@@ -998,7 +998,19 @@ All right,
 And then I think the American people would have been patient enough if the President United States had said, "I'm going to read to you from these books, and I'm going to tell you why these guys are killing us." Now that does not mean that we need to go out and hate Muslims. Absolutely the opposite. In fact, we need to love Muslims. We've got to love Muslims enough to free them from this.
 
 [01:30:39] Art Bell:  
-Well, you've already qualified what you've said sufficiently. I think. I mean, if 95% understanding it in very fundamentalist way would walk away from it. Then, then you're not casting them all. No, but that's fine. Then I love it. Okay, so then, still, understand with the understanding you now have, Craig, how would you have us, should you be president, deal with this threat? What should we be doing versus what we have done?
+Well, you've already qualified what you've said sufficiently. I think. I mean, if 95% understanding it in very fundamentalist way would walk away from it. Then, then you're not casting them all-
+
+[01:30:51] Craig Winn:  
+No.
+
+[01:30:51] Art Bell:  
+But that's fine then.
+
+[01:30:51] Craig Winn:  
+No. I love Muslims.
+
+[01:30:53] Art Bell:  
+Okay, so then, still, understand with the understanding you now have, Craig, how would you have us, should you be president, deal with this threat? What should we be doing versus what we have done?
 
 [01:31:09] Craig Winn:  
 Well, the first thing that you would do is to understand the nature of the doctrine that causes men to behave such so madly.

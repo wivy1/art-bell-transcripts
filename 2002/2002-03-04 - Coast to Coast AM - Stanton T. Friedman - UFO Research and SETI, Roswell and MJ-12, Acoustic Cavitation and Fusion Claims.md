@@ -89,7 +89,7 @@ Well, look. I would certainly want to follow up on this to find out. The neutron
 No, no, it isn't.
 
 [00:14:28] Stanton T. Friedman:  
-And the ocean, one part in six thousand six five hundred, is deuterium instead of hydrogen. So it's around. And when I worked on fusion propulsion systems for deep space travel, one of the components that we would want to react was deuterium. The other one was helium-3, and you don't find much of that around. But Jupiter's got a lot of it, and the surface of the moon has some, and so forth. But yeah, deuterium is the keystone to a lot of things in the nuclear world. United States uses normal water as the coolant, the moderator, the thing for slowing down the neutrons.
+And the ocean, one part in six thousand, sixty-five hundred, is deuterium instead of hydrogen. So it's around. And when I worked on fusion propulsion systems for deep space travel, one of the components that we would want to react was deuterium. The other one was helium-3, and you don't find much of that around. But Jupiter's got a lot of it, and the surface of the moon has some, and so forth. But yeah, deuterium is the keystone to a lot of things in the nuclear world. United States uses normal water as the coolant, the moderator, the thing for slowing down the neutrons.
 
 [00:15:10] Art Bell:  
 Right.

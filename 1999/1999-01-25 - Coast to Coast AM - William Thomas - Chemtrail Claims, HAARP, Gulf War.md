@@ -1024,7 +1024,7 @@ That's my name is Tulsa. I'm coming to you from Tennessee. I get you out of Nash
 Yes, sir.
 
 [01:22:56] Caller 8 (Tulsa):  
-Contrails here in Tennessee run well over the Tennessee Valley, Sequatchie Valley, and the Cumberland Plateau for the last year and a half that I know of, almost two years. That I've been back here. I lived in Oregon prior to here, and they were there when I lived there. This is in '96. In this three county area here, in the last six months, literally hundreds of people have begun to have seizures. Bronchial asthma and bronchitis has been-it's just totally rampant in the schools. Children are almost dysfunctional. It's really amazing to hear the parents talk about what's happening in their family and their health. Mr. Thomas.
+Contrails here in Tennessee run well over the Tennessee Valley, Sequatchie Valley, and the Cumberland Plateau for the last year and a half that I know of, almost two years. That I've been back here. I lived in Oregon prior to here, and they were there when I lived there. This is in '95 and '96. In this three county area here, in the last six months, literally hundreds of people have begun to have seizures. Bronchial asthma and bronchitis has been-it's just totally rampant in the schools. Children are almost dysfunctional. It's really amazing to hear the parents talk about what's happening in their family and their health. Mr. Thomas.
 
 [01:23:48] William Thomas:  
 Yes.

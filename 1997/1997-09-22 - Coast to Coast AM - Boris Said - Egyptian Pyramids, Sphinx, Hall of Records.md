@@ -119,7 +119,7 @@ Exactly, and that was the example, precise example that I planned to use in my f
 Oh, sorry.
 
 [00:28:01] Boris Said:  
-No, that's it. The great thing about it, Art, is this: four months later, I was in Oregon, in the Columbia River Valley, with my friend Ward Stroud, who is a Yaki Indian. He's a maker of ceremonial flutes, and lo and behold, his flutes are sacred to Mother Earth, and they're sacred instruments, and they're tuned to, you guessed it, F sharp, as are many of the American sacred flutes. They're tuned to F sharp because the shamans felt that this was a harmonic of Mother Earth, a sound sacred to Mother Earth.
+No, that's it. The great thing about it, Art, is this: four months later, I was in Oregon, in the Columbia River Valley, with my friend Ward Stroud, who is a Yaqui Indian. He's a maker of ceremonial flutes, and lo and behold, his flutes are sacred to Mother Earth, and they're sacred instruments, and they're tuned to, you guessed it, F sharp, as are many of the American sacred flutes. They're tuned to F sharp because the shamans felt that this was a harmonic of Mother Earth, a sound sacred to Mother Earth.
 
 [00:28:36] Art Bell:  
 So, in other words, the Great Pyramid itself could be something, Boris, connected to Earth itself for some reason.

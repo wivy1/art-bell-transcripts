@@ -1771,7 +1771,7 @@ Okay, we've got to close something out here because the at this point, of course
 Yes.
 
 [02:07:23] Art Bell:  
-What befell? What happened to the?
+What befell? What happened to the alien?
 
 [02:07:26] Jonathan Reed:  
 Well, during the rest of the days before I left town, left the country. I would go back into the garage, and I would open the freezer, and it became familiar with me. I think more than I was with it. It at least no longer screamed at me. But it would now make little chirpy, squeaky sounds, and I would talk to it like I was talking to my dog, like I was talking to a member of my family, just to try to get it to calm down, to try to reassure that I wasn't going to attack it, because now it was a living thing. It was much different, and it was injured to me, and it was moving slowly, and it wasn't being aggressive toward me. It was liking its environment, if you can imagine that.

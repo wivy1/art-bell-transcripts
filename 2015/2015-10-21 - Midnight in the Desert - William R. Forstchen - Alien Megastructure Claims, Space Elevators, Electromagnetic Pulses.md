@@ -1001,10 +1001,10 @@ Yeah, yeah, oh yeah. Okay, we were talking about Iran. We were talking about Nor
 The you don't even need an ICBM. You can get a container ship into the Gulf of Mexico. You have a Scud missile, which is really not much more than an upgraded V-2 from World War II.
 
 [01:21:30] Art Bell:  
-A Scud can go high enough.
+A Scud can go high enough?
 
 [01:21:32] William R. Forstchen:  
-Yeah. If you're doing a vertical launch, you're not achieving orbital velocity by any means. Iran, for years, has been fooling around with launching rockets straight up. Get them up a couple hundred miles, blow them up, and then say, "Oh, well, we tested a rocket and it failed. Well, it fits perfectly the profile of practicing for an EMP launch." An upgraded Scud, packed aboard, a cargo ship could do the same job.
+Yeah. If you're doing a vertical launch, you're not achieving orbital velocity by any means. Iran, for years, has been fooling around with launching rockets straight up. Get them up a couple hundred miles, blow them up, and then say, "Oh, well, we tested a rocket and it failed." Well, it fits perfectly the profile of practicing for an EMP launch. An upgraded Scud, packed aboard, a cargo ship could do the same job.
 
 [01:22:01] Art Bell:  
 All right, I'm getting messages here. Very dangerous person out there, I guess. So they could go off our coast. They could be in a sub. They could launch something that would get high enough to detonate. You mentioned a fusion bomb. One second after that thing went off, what would the effect be on the ground?

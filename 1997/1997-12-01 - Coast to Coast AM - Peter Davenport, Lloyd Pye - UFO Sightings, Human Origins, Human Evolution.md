@@ -710,7 +710,7 @@ Actually, I didn't find him until about 1990, unfortunately. I was, you know, li
 Different names, same creature?
 
 [00:52:47] Lloyd Pye:  
-No, different creatures. There are four fundamentally different hominoid creatures out there. The Bigfoot, Sasquatch, is a giant, 7 to 10 feet tall, weighing 700 to 1,000 pounds. The abominable snowman is called man size, but they're basically 6 to 7 feet tall. They weigh 300 to 600 pounds, but they're very primitive as these creatures go. They're by far the most primitive, and their range is restricted to the Himalayas, which is as big as the United States, so they have plenty room to roam in. But the others, the other three, are able to move about a lot better, and they do. The third kind is called almas because they dominate in the mountains of southern Russia, the Pamirs and the Caucasus, and that's what they're called in that area. But they exist in other parts of the world as well. The almas and the they put Sasquatch type, the giant kind, both live in very heavy montane forests, the deepest, densest forests that we have on the planet. That's where they tend to live.
+No, different creatures. There are four fundamentally different hominoid creatures out there. The Bigfoot, Sasquatch, is a giant, 7 to 10 feet tall, weighing 700 to 1,000 pounds. The abominable snowman is called man size, but they're basically 6 to 7 feet tall. They weigh 300 to 600 pounds, but they're very primitive as these creatures go. They're by far the most primitive, and their range is restricted to the Himalayas, which is as big as the United States, so they have plenty room to roam in. But the others, the other three, are able to move about a lot better, and they do. The third kind is called almas because they dominate in the mountains of southern Russia, the Pamirs and the Caucasus, and that's what they're called in that area. But they exist in other parts of the world as well. The almas and the Bigfoot Sasquatch type, the giant kind, both live in very heavy montane forests, the deepest, densest forests that we have on the planet. That's where they tend to live.
 
 [00:53:48] Art Bell:  
 Do you consider there to be enough evidence of the existence of these creatures to be talking of them as you are, as though they are a proven fact?
@@ -1424,10 +1424,10 @@ Certainly a good one, and good choice.
 Einstein did a little bit of work with mathematics, but as far as other observations, it's mostly anyway. I'm very concerned because this evolutionary philosophy that's been going on since well for quite a while, not only since Darwin, but didn't get very far with Darwin until and actually until the end of World War II, when Darwin's bulldog Thomas Huxley's grandsons Aldous and Julian Huxley got in the UN and became the director of UNESCO. Do you remember that?
 
 [02:20:18] Lloyd Pye:  
-No, that I knew about Darwin's bulldog being Thomas Huxley.
+No, that I knew about Darwin's bulldog being Thomas Huxley. I did not know that.
 
 [02:20:21] Caller 8 (Dean):  
-Yeah, Huxley's grandson was the director of UNESCO here for about 35 years, from '45 on.
+Yeah, Huxley's grandson was the director of UNESCO here for about 30, 35 years, from '45 on.
 
 [02:20:28] Art Bell:  
 All right, so we've got to get to a question here.

@@ -1124,7 +1124,13 @@ Oh, that's been going on with Zecharia Sitchin and many others for a very long t
 They're going to try through this deception to debunk the creation theory and to debunk God. And I think that when you look at the Bible code, yes, the software is expensive, and it's really too bad because I wish it were public domain. Because what is in that Bible code is just-it's not like a Ouija board that you can predict the future, but it certainly has the overwhelming evidence of a God that's so great and so beyond our imagining that you know there's just no doubt that He exists.
 
 [00:59:23] Art Bell:  
-Have you ever wondered, Kathleen? What if you're wrong? What if the Zecharia Sitchins are right? What if so many others who can prove ancient civilization at a time when there should have been no humans on the planet? I want to bring some of those people on. They have very compelling arguments.
+Have you ever wondered, Kathleen? What if you're wrong?
+
+[00:59:27] Kathleen A. Keating:  
+I have.
+
+[00:59:27] Art Bell:  
+What if the Zecharia Sitchins are right? What if so many others who can prove ancient civilization at a time when there should have been no humans on the planet? I want to bring some of those people on. They have very compelling arguments.
 
 [00:59:41] Kathleen A. Keating:  
 They do, don't they?
@@ -3665,7 +3671,7 @@ Good morning, Art. Good morning, Kathleen. Listening to you on the new 97.1 in S
 Yes, we are now on FM in St. Louis.
 
 [02:55:37] Caller 18 (David):  
-Kathleen, I certainly think you have a valid warning about the Antichrist, as I refer to him, and certainly the one-world, one-world government deception, which I think is upon us. And we're certainly talking about the ultimate questions, it seems tonight. I believe in the inspired Hebrew Bible, including the New Testament. However, I don't call myself a Christian. I do believe in the Creator Yahweh and the Messiah Yeshua, which means Yahweh is salvation. I certainly, and I'm sure you already realize that. I don't believe, though, personally, in the such thing as the rapture that it will occur, but the Bible says that the entire world will be deceived, even Christianity as a whole, I think will be deceived by what we've already talked about the great miracles, these devious miracles, which are going to be done by this man. I mean, how certainly could he even ended up in your backyard in Nebraska? I mean, I believe that happened, and that's just amazing. But of course, they said the truth shall set you free. Do you think, Kathleen, as I do, that the great tribulation will begin in the spring of the year, and this is we're coming up on the spring, and go 3.5 years until the true Messiah comes in the fall in the Feast of Trumpets? Do you believe along those lines?
+Kathleen, I certainly think you have a valid warning about the anti-Messiah, as I refer to him, and certainly the one-world, one-world government deception, which I think is upon us. And we're certainly talking about the ultimate questions, it seems tonight. I believe in the inspired Hebrew Bible, including the New Testament. However, I don't call myself a Christian. I do believe in the Creator Yahweh and the Messiah Yeshua, which means Yahweh is salvation. I certainly, and I'm sure you already realize that. I don't believe, though, personally, in the such thing as the rapture that it will occur, but the Bible says that the entire world will be deceived, even Christianity as a whole, I think will be deceived by what we've already talked about the great miracles, these devious miracles, which are going to be done by this man. I mean, how certainly could he even ended up in your backyard in Nebraska? I mean, I believe that happened, and that's just amazing. But of course, they said the truth shall set you free. Do you think, Kathleen, as I do, that the great tribulation will begin in the spring of the year, and this is we're coming up on the spring, and go 3.5 years until the true Messiah comes in the fall in the Feast of Trumpets? Do you believe along those lines?
 
 [02:56:58] Kathleen A. Keating:  
 I somewhat agree with your timeline. I think it could begin in the spring, as a lot of things begin in the spring. I think it's symbolic, but I think that we might see Jesus return on Good Friday, three years after we start the tribulation.

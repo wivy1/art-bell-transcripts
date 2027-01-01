@@ -1187,7 +1187,7 @@ Was that a sign of the beginning of the final solution?
 Yeah, it was.
 
 [01:34:18] Art Bell:  
-All right. Before we leave the topic, Art, if you can get on the subject of the mass suicide in California, please ask Malachi about the green bomb experiments. He mentioned them briefly the last time he was on your program, and there might be some similarities that would be interesting to the listeners.
+All right. Before we leave the topic, Art, if you can get on the subject of the mass suicide in California, please ask Malachi about the Greenbaum experiments. He mentioned them briefly the last time he was on your program, and there might be some similarities that would be interesting to the listeners.
 
 [01:34:37] Malachi Martin:  
 Ha! Whoever wrote that, it's not the first time they talked about this subject, and they know, I think, much more than they're putting into those simple lines. There is a programming system, ah, to put it very briefly, developed since the Second World War, based on the experiments Nazi doctors carried out at Hitler's command to achieve total mind control. There is now in vogue a system of programming. It it is I would go and say devilish in its efficiency. It is almost unbreakable. It is so unbreakable that when you slow program one of your programs, because you have a whole list of programs corresponding to the letters of the Greek alphabet, alpha, beta, gamma, delta, down to omega. One of the programs is a program to prevent you being to be deprogrammed. Do you understand what I'm saying?
@@ -1205,7 +1205,7 @@ Clearly,
 Because it's based on fact. It's not a myth. In other words, I mean, I've had somebody sit in my consulting room and say to me, Father, if that phone rings now and the voice mentions two words, and they wrote the words down for me, then I will go and do what I'm told to do according to my programming that I've been programmed. And they were programmed at the age of two. They were reinforced and programmed at the age of 7 and 14, and finally, the entire programming was achieved at 21 age 21, and there are literally hundreds, probably thousands, who have been programmed.
 
 [01:36:57] Art Bell:  
-And that's the reference to the Green Bomb experiments.
+And that's the reference to the Greenbaum experiments.
 
 [01:36:59] Malachi Martin:  
 That's right.
@@ -2231,7 +2231,13 @@ Of course.
 The world is not going to be the same when it's time for me to retire. I have hard time. I want to prepare spiritually, but when I think about preparing financially in the way that most people do, it's hard for me. Do you think it's really that close?
 
 [02:44:18] Malachi Martin:  
-No, I'll tell you what I do think, sir. Honestly, and you're asking for my personal opinion, but I'll also give you what normal church doctrine would be. For instance, you will know if it's the second coming because the antichrist will have come, and you will know the antichrist has come by two things, chief things. First of all, he will be a human figure, and secondly, he can solve all our problems. He will have human wisdom, and thirdly, the last note, which is the most important, he we will adore him as God, or at least a lot of people will, and he will accept to be adored as God. Once that happens, you know the antichrist has come, and he's in power, and he's solving our problems, not in a godly way, but solving them. And after that, then comes the second coming. Well, that's one thing that will blow him away at the breath of his mouth. So, sorry.
+No, I'll tell you what I do think, sir. Honestly, and you're asking for my personal opinion, but I'll also give you what normal church doctrine would be. For instance, you will know if it's the second coming because the antichrist will have come, and you will know the antichrist has come by two things, chief things. First of all, he will be a human figure, and secondly, he can solve all our problems. He will have human wisdom, and thirdly, the last note, which is the most important, he we will adore him as God, or at least a lot of people will, and he will accept to be adored as God. Once that happens, you know the antichrist has come, and he's in power, and he's solving our problems, not in a godly way, but solving them. And after that, then comes the second coming.
+
+[02:45:07] Caller 7 (Jack):  
+Well, that's one thing that-
+
+[02:45:07] Malachi Martin:  
+Christ will come, blow him away with the breath of his mouth. So, sorry.
 
 [02:45:10] Caller 7 (Jack):  
 That's one thing that that also makes me wonder. Then, could it possibly be Lucifer that makes me think that I don't want to be prepared for?

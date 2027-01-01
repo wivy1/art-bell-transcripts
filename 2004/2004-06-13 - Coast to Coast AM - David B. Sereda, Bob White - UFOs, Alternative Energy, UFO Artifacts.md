@@ -1868,7 +1868,7 @@ So here's the deal. Now remember, we have okay a temperature. They're flying it 
 Sure. Sure.
 
 [01:37:07] David B. Sereda:  
-You can look at one of them with they actually they square in on. You'll see a long cylinder like thing with a round you know bulb or light shining from it. So you can see this thing has structure, but everyone is duped in this case because you have mass gone invisible. Now I go back to my UFO sighting in Berkeley, '67, '68, and after 20 minutes of watching this shiny metallic disc. We saw it blink out. It just disappeared. So the question is, where did it go? And let's go even further back. Let's go back to, in fact, this gentleman came to my attention after Evidence: The Case for NASA UFOs came out, and he saw it. Trevor James Constable is the author of The Cosmic Pulse of Life. Have you ever heard of him?
+You can look at one of them with they actually they square in on. You'll see a long cylinder like thing with a round you know bulb or light shining from it. So you can see this thing has structure, but everyone is duped in this case because you have mass gone invisible. Now I go back to my UFO sighting in Berkeley, '67, '68, and after 20 minutes of watching this shiny metallic disc. We saw it blink out. It just disappeared. So the question is, where did it go? And let's go even further back. Let's go back to, in fact, this gentleman came to my attention after Evidence One: The Case for NASA UFOs came out, and he saw it. Trevor James Constable is the author of The Cosmic Pulse of Life. Have you ever heard of him?
 
 [01:37:53] Art Bell:  
 No.

@@ -161,10 +161,16 @@ Let's see. Here's the story.
 The math is there. The thing about it is-
 
 [00:16:21] Art Bell:  
-Here's the story. Just one second. From Reuters, Whitley. The story is: global warming may spur fiercer hurricanes: experts. Now you know what they're saying here-that what you just said. However, the Republican-led panel heard testimony from several scientists who said that emissions known as greenhouse gases were gradually raising the Earth's temperature, would contribute. Blah blah. However, ten climatologists and scientists sent a letter to Senator McCain, the Arizona Republican who heads the committee, saying there is no scientific evidence, none, of any link between severe weather like hurricanes, blizzards, heat waves, and global warming. Ten, ten.
+Here's the story. Just one second. From Reuters, Whitley. The story is: global warming may spur fiercer hurricanes: experts. Now you know what they're saying here-that what you just said. However, the Republican-led panel heard testimony from several scientists who said that emissions known as greenhouse gases were gradually raising the Earth's temperature, would contribute. Blah blah. However, ten climatologists and scientists sent a letter to Senator McCain, the Arizona Republican who heads the committee, saying there is no scientific evidence, none, of any link between severe weather like hurricanes, blizzards, heat waves, and global warming.
 
-[00:17:01] Whitley Strieber:  
-Well, it's just in a quite straightforward and simple way. It's not true. In nature, in nature, two and two is always four. No matter how much your ideology or person's ideology wants it to be three point six or one point nine. It's always going to be four.
+[00:17:00] Whitley Strieber:  
+It's not true.
+
+[00:17:00] Art Bell:  
+Ten, ten. Well,
+
+[00:17:03] Whitley Strieber:  
+It's just in a quite straightforward and simple way. It's not true. In nature, in nature, two and two is always four. No matter how much your ideology or person's ideology wants it to be three point six or one point nine. It's always going to be four.
 
 [00:17:20] Art Bell:  
 Well, the administration is pretty schizophrenic on this because, on the other hand, the other day somebody within the administration, high up, issued a paper which essentially reversed the Bush administration position on global warming. So it's kind of schizophrenic.

@@ -1560,13 +1560,13 @@ Well, that's all right. I probably understand it without you doing so. What are 
 I think very clearly, UFOs are alien. They are definitely there, but as been what's been demonstrated by a number of the scientists that have studied the UFO phenomenon is they are actually not physical objects. They've defied the laws of physics in terms of the things that have been observed by radar and by other official agencies. I think they are a projection from another dimension, and I think they're part of the deception of this final hour.
 
 [01:33:39] Art Bell:  
-And Benjamin, what do you, Benjamin Baruch, think of the people that say, "Yes, they're aliens." You're certainly right about that.
+And Benjamin, what do you, Benjamin Baruch, think of the people that say, "Yes, they're aliens. You're certainly right about that."
 
 [01:33:49] Benjamin Baruch:  
 They're certainly not from my neighborhood.
 
 [01:33:51] Art Bell:  
-That's right. They're from another star system or whatever. But they were, in fact, our genetic architects. They designed us, not that which we call God.
+That's right. "They're from another star system or whatever. But they were, in fact, our genetic architects. They designed us, not that which we call God"?
 
 [01:34:03] Benjamin Baruch:  
 Well, that's certainly the claim. I find that to be absurd.

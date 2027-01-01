@@ -707,7 +707,13 @@ No, no, no, no.
 Anyway, I may get my hands on them. She actually has those files, and you know they-you know-it's pretty much believed to be a fact that that was just another front for something the government was trying to do without us knowing about it. In other words, they had the, what they call the Project 12 or something like that.
 
 [01:02:30] Art Bell:  
-Twelve. The what? Majestic.
+Majestic Twelve.
+
+[01:02:31] Merle Haggard:  
+The what?
+
+[01:02:32] Art Bell:  
+Majestic Twelve.
 
 [01:02:33] Merle Haggard:  
 That's right. The Majestic Twelve, and it was actually supposed to be the ones that was pursuing the UFO sightings, and the Blue Book thing was just for the public.
@@ -1142,7 +1148,7 @@ Willie and I are. We've been friends for 35 years. We've played a lot of five ca
 Well, he had a real serious run-in with the IRS, as you well know. Have you had any similar problems with the federal people?
 
 [01:41:51] Merle Haggard:  
-Well, I'm in the process of, as we speak, of after working my tail off for years in this fine America of being somewhere near paying the IRS off. You know there was a lot of cattle buys that didn't really exist that were only on paper during the '70s. Willie Nelson, people like me and Tennessee Ernie, a lot of people were taken in on big scams that turned out to be scams, and they came back on us for a lot of IRS money.
+Well, I'm in the process of, as we speak, of after working my tail off for 38 years in this fine America of being somewhere near paying the IRS off. You know there was a lot of cattle buys that didn't really exist that were only on paper during the '70s. Willie Nelson, people like me and Tennessee Ernie, a lot of people were taken in on big scams that turned out to be scams, and they came back on us for a lot of IRS money.
 
 [01:42:37] Art Bell:  
 Mm.

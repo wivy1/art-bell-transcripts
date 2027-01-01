@@ -2045,13 +2045,13 @@ Right.
 And that is exactly how this operated. Another interesting thing was, I know I'm jumping ahead of myself here, but the other craft that were there all had the same power and propulsion system in it, which I found
 
 [01:39:47] Art Bell:  
-All three emitters.
+All three emitters?
 
 [01:39:48] Bob Lazar:  
-Yeah, which I found really interesting in itself. Which means that whatever civilization made these, it's almost as if there's, you know, it sounds crazy, but a factory that's producing these and subbing out the propulsion systems for different models of crafts. I mean, it almost sounds like a car.
+Yeah, which I found really interesting in itself. Which means that whatever civilization made these, it's almost as if there's, you know, it sounds crazy, but a factory that's producing these and subbing out the propulsion systems for different models of crafts. I mean, it almost sounds like a car- a car manufacturer.
 
 [01:40:07] Art Bell:  
-Well, that's how we do it.
+Well, that's how we'd do it.
 
 [01:40:10] Bob Lazar:  
 But it was the identical system in all crafts.
@@ -2162,7 +2162,13 @@ A hiss, like a high voltage hiss. If you ever been around, you know, high voltag
 Of course.
 
 [01:44:38] Bob Lazar:  
-And you know, you have that familiar high voltage hiss. And you had a corona discharge. A corona discharge, which is kind of not a St. Elmo's fire, but a blue glow that you typically see again around high voltage systems. And what's happening in the air is breaking down and emitting photons, and you know it glows. It's the same reason why lightning bolts are visible. So, but that it was obvious there was high voltage on the skin of the craft, and obviously it was leaking off because that sound is unmistakable. As the craft lifted off higher, you know, and approached 20 or 30 feet, the sound disappeared. So it was obviously interacting with the ground.
+And you know, you have that familiar high voltage hiss.
+
+[01:44:42] Art Bell:  
+And you said a corona discharge.
+
+[01:44:44] Bob Lazar:  
+A corona discharge, which is kind of not a St. Elmo's fire, but a blue glow that you typically see again around high voltage systems. And what's happening in the air is breaking down and emitting photons, and you know it glows. It's the same reason why lightning bolts are visible. So, but that it was obvious there was high voltage on the skin of the craft, and obviously it was leaking off because that sound is unmistakable. As the craft lifted off higher, you know, and approached 20 or 30 feet, the sound disappeared. So it was obviously interacting with the ground.
 
 [01:45:24] Art Bell:  
 Fascinating.
@@ -2702,7 +2708,7 @@ Not on the craft that I worked on at all. And you know, everybody's wanted to kn
 Sure.
 
 [02:15:19] Bob Lazar:  
-And you know, that's information I wasn't privy to. I would love to know too. Was this, you know, you hear so many stories in UFO lore about an alleged exchange of technology? You know, did this actually occur? And I've heard people say, well, you know, we know there are crash retrievals. We have inside information, and you can't tell me that somebody came from 30 light years in nine different advanced craft, and they all crashed. It just-it's not possible. So, you know, I could certainly see the Roswell crash occurring, but I just don't believe that flying saucers come here from a tremendous difference, and they just miscalculate the weather conditions, and they wind up crashing all over the place.
+And you know, that's information I wasn't privy to. I would love to know too. Was this, you know, you hear so many stories in UFO lore about an alleged exchange of technology? You know, did this actually occur? And I've heard people say, "Well, you know, we know there are crash retrievals. We have inside information," and you can't tell me that somebody came from 30 light years in nine different advanced craft, and they all crashed. It just-it's not possible. So, you know, I could certainly see the Roswell crash occurring, but I just don't believe that flying saucers come here from a tremendous difference, and they just miscalculate the weather conditions, and they wind up crashing all over the place.
 
 [02:16:03] Art Bell:  
 Yeah, I hear you.
@@ -2816,10 +2822,16 @@ Oh yes.
 You know, a lot of people have been saying this to me just in the past couple weeks. There's a good friend of mine, John Ferrat, who's kind of a bigwig in Hollywood, and you know, he absolutely-and this is a real knowledgeable guy-and apparently there was some show on Fox where they aired all the old Apollo films and analyzed them. And I never saw this, but it seems to have convinced him that we never went to the moon. And I don't know. I've spoken to Edgar Mitchell, who was the sixth man on the moon, and it sure seems like he went there, but I don't know I really don't know.
 
 [02:25:34] Art Bell:  
-You know Ed Mitchell made an interesting comment to me. I did I've done many interviews with Ed and one question that seemed to really stump him was Ed, do you remember what was it like walking around on the moon? And he said, you know, it's really strange. I just don't remember that many details of the whole thing. He said I obviously remember it, but there are some details that strangely are missing. And he did make that comment.
+You know Ed Mitchell made an interesting comment to me. I did I've done many interviews with Ed and one question that seemed to really stump him was Ed, do you remember what was it like walking around on the moon? And he said, you know, it's really strange. I just don't remember that many details of the whole thing. He said I obviously remember it, but there are some details that strangely are missing. And he did make that comment. So-
 
-[02:26:03] Bob Lazar:  
-So I mean, it's possible to have faked the whole thing, but who knows? We know that the shuttle goes up there because you can look up in the sky and see it go by.
+[02:26:04] Bob Lazar:  
+I mean, it's possible to have faked the whole thing, but-
+
+[02:26:07] Art Bell:  
+Who knows?
+
+[02:26:08] Bob Lazar:  
+We know that the shuttle goes up there because you can look up in the sky and see it go by.
 
 [02:26:12] Art Bell:  
 You certainly can.

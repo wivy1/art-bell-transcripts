@@ -1342,7 +1342,7 @@ Top secret slash magic M A J I C about the infamous Majestic Twelve documents. I
 Yes.
 
 [02:02:45] Stanton Friedman:  
-And there are a lot of armchair theorists out there who think they don't need to go to an archive; they can write letters, and those documents are obviously fraud. They say. I think I make the case in the book that they're not obvious frauds, and that some are genuine. And it's been an exciting time with regard to MJ12 and Roswell, and that crazy big fuss about the autopsy footage, supposed autopsy footage.
+And there are a lot of armchair theorists out there who think they don't need to go to an archive; they can write letters, and "those documents are obviously fraud," they say. I think I make the case in the book that they're not obvious frauds, and that some are genuine. And it's been an exciting time with regard to MJ12 and Roswell, and that crazy big fuss about the autopsy footage, supposed autopsy footage.
 
 [02:03:14] Art Bell:  
 Yes.

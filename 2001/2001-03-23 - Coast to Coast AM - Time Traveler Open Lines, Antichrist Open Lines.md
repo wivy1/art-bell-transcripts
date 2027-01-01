@@ -3514,7 +3514,7 @@ Hello, Mr. Bell.
 Yes.
 
 [02:19:11] Caller 22:  
-As far as you're talking about the Antichrist and stuff, according to prophecy, there are supposed to be three Antichrists that come along in history. The first one was believed to be Napoleon. The second one was believed to be Hitler, and the third one, which is supposed to be coming in our lifetime is the one that's supposed to go up against Jesus Christ and the supposed.
+As far as you're talking about the Antichrist and stuff, according to prophecy, there are supposed to be three Antichrists that come along in history. The first one was believed to be Napoleon. The second one was believed to be Hitler, and the third one, which is supposed to be coming in our lifetime is the one that's supposed to go up against Jesus Christ in the supposed Armageddon.
 
 [02:19:35] Art Bell:  
 Well, have you been listening? Have you been listening to some of these guys?

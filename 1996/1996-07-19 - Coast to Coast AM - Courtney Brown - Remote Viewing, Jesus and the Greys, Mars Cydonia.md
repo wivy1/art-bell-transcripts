@@ -1068,7 +1068,7 @@ No, quite literally, it's very much like that. We've seen that happen.
 All right.
 
 [01:43:52] Courtney Brown:  
-You look at a lot of deaths when we do remote viewing because a lot of interesting events have deaths in it.
+We look at a lot of deaths when we do remote viewing because a lot of interesting events have deaths in it.
 
 [01:43:57] Art Bell:  
 Indeed, dramatic, traumatic moments. All right, you,

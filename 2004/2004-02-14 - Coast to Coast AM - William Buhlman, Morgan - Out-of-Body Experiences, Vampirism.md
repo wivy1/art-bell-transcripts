@@ -2614,7 +2614,13 @@ Can I tell you a little story? Maybe maybe you can make some sense out of this. 
 But I can't recall. It was the third day or maybe into the fourth day. William, I was for a long period of time. I went from the world that I was in to some other world that was every bit as real with drawers and walls, and I was in a house in a situation, and it was as real as the reality in front of me right now. And finally, somebody shook me hard enough that I came out of this apparent dissociative state. But I must tell you, William, that for the time I was in it, and it was like a long period of time. God, I was in an alternate world, William, with alternate people in an alternate situation that was every bit as real to touch and smell and be part of as what I'm doing right now. Now, that that was.
 
 [01:41:43] William Buhlman:  
-Do you feel that that was a dissociative state, or do you feel that that was another reality you had tapped into?
+Do you feel that that was a dissociative state?
+
+[01:41:46] Art Bell:  
+It- well, sure as hell was.
+
+[01:41:47] William Buhlman:  
+Or do you feel that that was another reality you had tapped into?
 
 [01:41:50] Art Bell:  
 Well, see, I guess that's what our big argument about here is about here, right? In other words, we've got the doctor here saying one thing, and you saying something else about the very same experience, he's saying dismiss it because you know we know what it is. It's part of what happens to human beings, and then we've got you saying no, no, no. This is this is like a ticket to ride to what's really out there. And how do we figure out which is?
