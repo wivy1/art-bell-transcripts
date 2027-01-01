@@ -2201,7 +2201,13 @@ You know, believe it or not, I didn't feel anything.
 Okay.
 
 [01:46:49] Caller 17 (John):  
-I know that there's been quite a few locally in Los Angeles the last couple days. My dad actually told me about one that hit. I think it was over the weekend. The reason I'm calling Art, and first of all, yes, you are a very special person, believe it or not, because you are being used in a mighty powerful way. And I believe that'll be maybe known to you before too long, I'm calling about the end time prophets that are written about in the Bible. There's two. I just so happen to know one, and he has prophesied about the other one being Dr. Stephen Hawking, whom will be healed before the world, and that'll be the testimony. This very powerful knowledge you guys are talking about tonight, and I know that this gentleman, whom his name is Joseph, can talk on this stuff, and I'd just like to be able to have him call in and talk to you sometime, if possible.
+I know that there's been quite a few locally in Los Angeles the last couple days. My dad actually told me about one that hit. I think it was over the weekend. The reason I'm calling Art, and first of all, yes, you are a very special person, believe it or not, because you are being used in a mighty powerful way. And I believe that'll be-
+
+[01:47:12] Art Bell:  
+Maybe.
+
+[01:47:13] Caller 17 (John):  
+-known to you before too long. I'm calling about the end time prophets that are written about in the Bible. There's two. I just so happen to know one, and he has prophesied about the other one being Dr. Stephen Hawking, whom will be healed before the world, and that'll be the testimony. This very powerful knowledge you guys are talking about tonight, and I know that this gentleman, whom his name is Joseph, can talk on this stuff, and I'd just like to be able to have him call in and talk to you sometime, if possible.
 
 [01:47:50] Art Bell:  
 Well, have him call in, or you have me get some way, you know, get it to me an email, how to contact him privately, and I will do so. Wildcard line, you're on the air with Kathleen Keating and Art Bell. Good morning.

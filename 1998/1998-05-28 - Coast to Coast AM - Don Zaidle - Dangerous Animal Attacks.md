@@ -1850,7 +1850,13 @@ All right, well, yeah, but all right, thank you very much, caller. What I unders
 They're becoming more common. Number one. Number two. You know, to say that. Oh well, yeah, you're not. You're more likely to get struck by lightning. Yada yada yada. That's not an accurate comparison, and I'll tell you why. Everybody in the United States will hit sometime in his life exposed to potential lightning strike. Okay, all that's 250 million chances every time you know it out of every year. However, the at risk group for animal attack is or wild animal attack is much, much smaller because it's only the people who are exposed to it. It's sort of like comparing the difference between the chances of an NFL quarterback and a CPA getting their neck broken on Super Bowl Sunday. You see, and so and as I said to Joe earlier. One of the reasons that many of these attacks occur is just because of ignorance on the victim's part. You know, do away with the ignorance, and you will certainly curtail. I don't know that you'd ever eliminate, because there are some of these things that happen that there's absolutely nothing you could have done about it. But you will certainly curtail the number of instances of this type by simple education.
 
 [01:48:24] Art Bell:  
-By the way, did you know in Las Vegas you can make bets on stuff like that that the quarterback will get his neck broken on Super Bowl Sunday of a certain team? Or you can make bets on anything in Las Vegas in a certain quarter, in fact. Any given quarter, first-time caller line. You're on the air with Don Zaidle. Hi.
+By the way, did you know in Las Vegas you can make bets on stuff like that that the quarterback will get his neck broken on Super Bowl Sunday of a certain team?
+
+[01:48:32] Don Zaidle:  
+Art, you can make bets on anything in Las Vegas.
+
+[01:48:33] Art Bell:  
+In a certain quarter, in fact. Any given quarter, first-time caller line. You're on the air with Don Zaidle. Hi.
 
 [01:48:41] Caller 7:  
 Hi, gentlemen. How you doing tonight?

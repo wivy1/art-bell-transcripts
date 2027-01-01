@@ -2396,7 +2396,13 @@ If we knew, as an incontrovertible fact, that death, that physical death, was no
 It would affect our thoughts about war,
 
 [02:20:41] Gary E. Schwartz:  
-And we affect our thoughts about war, about global peace, and so on. Give you another example. Take the legal system.
+And we affect our-
+
+[02:20:42] Art Bell:  
+Killing.
+
+[02:20:42] Gary E. Schwartz:  
+thoughts about war, about global peace, and so on. Give you another example. Take the legal system.
 
 [02:20:51] Art Bell:  
 Yes, please.

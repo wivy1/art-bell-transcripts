@@ -1523,7 +1523,7 @@ I don't know. I mean, I have a lot of questions about it. I mean, I've been unde
 Did it work?
 
 [02:16:16] Caller 18 (Stephen):  
-It did. It sure did. And it just you know, I just I find cigarettes. You know, I still think of them in a positive way, but I also think of them in a very negative way for some reason, and you know I still had to fight it. I still get cravings, but but but it did work. And but anyway, you know I don't know. I think hypnosis causes people to imagine and and fantasize rather than.
+It did. It sure did. And it just you know, I just I find cigarettes. You know, I still think of them in a positive way, but I also think of them in a very negative way for some reason, and you know I still had to fight it. I still get cravings, but but but it did work. And but anyway, you know I don't know. I think hypnosis causes people to imagine and and fantasize rather than to recall.
 
 [02:16:50] Art Bell:  
 No, there is a great there's a great debate about that. That you know the line and the way the line of questioning by the hypnotist is laid out can lead a person down a road of fantasy.
