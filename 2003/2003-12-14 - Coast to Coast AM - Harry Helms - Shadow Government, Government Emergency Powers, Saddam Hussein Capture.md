@@ -1889,7 +1889,7 @@ Well, that's rather interesting.
 Yes, that's why I asked it.
 
 [02:00:34] Caller 23:  
-In a kind of a dilemma too, I want to be a good citizen, but I no, I don't think I would. I think I would. I think I'd refuse the traffic, or at least make some sort of an excuse about my equipment went down on me or something.
+In a kind of a dilemma too, I want to be a good citizen, but I- no, I don't think I would. I think I would- I think I'd refuse the traffic, or at least make some sort of an excuse about my equipment went down on me or something.
 
 [02:00:48] Art Bell:  
 All right. So there you go, Harry. That's exactly, I guess, again the kind of thing that I was talking about a few moments ago when you gave me the percentage, horrid and horrific as it is, of the military that would fire on civilians if they were ordered to do so. There's an example of a guy who's in a you know at least a fairly important position who would not pass such traffic, who would make a decision on his own, making such nightmare impossible.

@@ -837,7 +837,7 @@ I would think they have strong psychic aspects. Yes, they seem to come from some
 Right.
 
 [01:00:14] Ann Druffel:  
-It's not the same as hypnosis, but it is. It does start with some kind of light trance or sleeping. While sleeping, the person is unaware of what is going on around them, and that is why the creatures break through the sleeping state because they can catch the person unawares. But sometimes the abductions start when the person is watching television and in this light hypnotic trance that television induces.
+It's not the same as hypnosis, but it is- it does start with some kind of light trance or sleeping. While sleeping, the person is unaware of what is going on around them, and that is why the creatures break through the sleeping state because they can catch the person unawares. But sometimes the abductions start when the person is watching television and in this light hypnotic trance that television induces.
 
 [01:00:46] Art Bell:  
 Gives- puts you in, that's right.
