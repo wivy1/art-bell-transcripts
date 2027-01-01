@@ -1961,7 +1961,7 @@ Okay, well that's right, Richard. Do you want to comment on that?
 Yeah, I can't. I have no knowledge of that specific situation.
 
 [02:27:42] Art Bell:  
-Well, they do subsidize farmers to just leave.
+Well, they do subsidize farmers to just leave land.
 
 [02:27:44] Richard Heinberg:  
 Yeah, oh, definitely with agriculture. But the question about the oil well in West Virginia, I yeah, I don't know about that.

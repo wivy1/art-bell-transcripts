@@ -227,7 +227,7 @@ And I had another question: How would I find out where I can get you guys when t
 It is. It is part of the-
 
 [00:30:36] Caller 4 (Rick):  
-And actually, the station here replays the first couple of hours of the show after the show ends, so I can usually get the start of the game.
+And actually, the station here replays the first couple of hours of the show after the show ends, so I can usually get the part I missed [inaudible] beginning.
 
 [00:30:43] Art Bell:  
 You're perhaps answering your own question, that may be the. And then of course, you can also go and get a CC Radio, and you can attempt to pluck a station from thousands of miles away, which you'll find you can easily do. So those are the ways you can go. Now I know the Dodgers, boy. I can remember when I used to work at KDWN in Las Vegas, now our affiliate in Las Vegas. The Dodgers would occasionally have a game from hell. That's what I would call it, anyway, because I would always be depending on coming on, and you know when the Dodgers would push, why I would push. And they played a 22-inning game. 22 innings. Now they would do this, seemed to me, about twice a year. They'd get into some really incredible game, 22 innings, and I forget when I finally got on the air, but it was probably around two o'clock in the morning, something like that, Pacific time. Oh, they can play. East of the Rockies, you're on the air. Hello.

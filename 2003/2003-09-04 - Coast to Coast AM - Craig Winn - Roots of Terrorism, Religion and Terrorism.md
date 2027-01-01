@@ -2009,7 +2009,7 @@ Right.
 And act as though we were still holding on to the lease and had a right to be there, right?
 
 [02:23:51] Craig Winn:  
-Right. Well, the first, I recognize that it would take tremendous courage on George Bush's part to expose the truth about the fundamentalists and the direct link between fundamentalism and terrorism. But if you're going to commit hundreds of billion dollars of taxpayers' money and you're going to commit the lives of the best men and women in your country, you owe it to them to tell them the truth. And if you don't, if you're not willing, you don't have the courage to tell them the truth, then don't go.
+Right. Well, the first, I recognize that it would take tremendous courage on George Bush's part to expose the truth about the fundamentalists and the direct link between fundamental Islam and terrorism. But if you're going to commit hundreds of billion dollars of taxpayers' money and you're going to commit the lives of the best men and women in your country, you owe it to them to tell them the truth. And if you don't, if you're not willing, you don't have the courage to tell them the truth, then don't go.
 
 [02:24:19] Art Bell:  
 Then what a lot of people say, Craig, that it's all about oil.

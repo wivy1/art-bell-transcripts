@@ -316,7 +316,13 @@ I think that's the idea. I don't think a lot of us think that someday you will s
 Of course, I recently rewatched AI, the movie, which I thought was really a good movie. God, it was good. Do you ever imagine, Doctor Kosko, that we will arrive at a point where the kind of being that they depicted in AI, you know, with the imprinting and all of that stuff, could actually exist? Are we headed there?
 
 [00:44:05] Bart Kosko:  
-I think we are headed for robots that are very human-like. I have to tell you, Art, I think we disagree on this. I'm on the record. You can see it on my web page, op-ed run around the world, and printed in the L.A. Times specifically criticizing A.I. I didn't like it, and with all due respect to Mr. Spielberg, who sits on the board of trustees of USC, my problem with it was, it was still based on the idea of an animated doll, which is what a lot of robotics is. It's very much like the movie Metropolis from Fritz Lang, which is an excellent movie from the 1920s, but it misses the idea that, in effect, we're going to be more like computer chips and trying to make brains more like, or rather, chips more like brains. Computer chips operate so much more quickly, are so much more powerful at the tasks they do, and that little robot kid in that movie would, in effect, see the world around him as frozen for maybe hundreds or thousands of years until somebody moved a micron, and it just didn't come across that way. It was more like a almost a voodoo doll that was animated.
+I think we are headed for robots that are very human-like. I have to tell you, Art, I think we disagree on this. I'm on the record. You can see it on my web page, op-ed run around the world, and printed in the L.A. Times specifically criticizing A.I.
+
+[00:44:18] Art Bell:  
+You didn't like the movie?
+
+[00:44:20] Bart Kosko:  
+I didn't like it, and with all due respect to Mr. Spielberg, who sits on the board of trustees of USC, my problem with it was, it was still based on the idea of an animated doll, which is what a lot of robotics is. It's very much like the movie Metropolis from Fritz Lang, which is an excellent movie from the 1920s, but it misses the idea that, in effect, we're going to be more like computer chips and trying to make brains more like, or rather, chips more like brains. Computer chips operate so much more quickly, are so much more powerful at the tasks they do, and that little robot kid in that movie would, in effect, see the world around him as frozen for maybe hundreds or thousands of years until somebody moved a micron, and it just didn't come across that way. It was more like a almost a voodoo doll that was animated.
 
 [00:45:08] Art Bell:  
 Well, he was designed to love, right, unconditionally.

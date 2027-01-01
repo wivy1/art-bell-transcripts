@@ -1307,7 +1307,7 @@ I know, I know. But I, but and it's really tragic, Jon, because you're missing o
 So, Doctor Grindlay,
 
 [01:04:55] Josh Grindlay:  
-Anybody could have possibly photoshopped. That's the amazing part of it. What's real
+It's much better [inaudible] anybody could have possibly photoshopped. That's the amazing part of it. What's real
 
 [01:05:03] Jon the Morgile:  
 Do you agree that if-
@@ -1556,10 +1556,10 @@ At the opposite time that the sun is in the southern hemisphere. These are all b
 The sun is traveling in an oscillating flat circle around the magnetic center, which is fixed on.
 
 [01:13:12] Josh Grindlay:  
-See, you, what you've done is you have this hopelessly contrived, complicated wheels within wheels picture, which is what Ptolemy and the ancients thought was going on because there was no understanding of physical reality. We now have something that we understand perfectly, and we teach it to our sixth graders. And you should have learned this way back when. And it doesn't.
+See, you, what you've done is you have this hopelessly contrived, complicated wheels within wheels picture, which is what Ptolemy and the ancients thought was going on because there was no understanding of physical reality. We now have something that we understand perfectly, and we teach it to our sixth graders. And you should have learned this way back when. And it doesn't require magnetic anomalies and all [inaudible] complicated machines.
 
 [01:13:35] Jon the Morgile:  
-I've learned all of that. I know all of the complicated machines.
+I've learned all [inaudible] lies, Doctor. I know, trust me, I know [inaudible] of the lies, all of them.
 
 [01:13:40] Josh Grindlay:  
 So, what I'm trying to convince you of is that the beauty of science, and that we have a really complete understanding of this, is a remarkable intellectual achievement. There's no fakery. NASA's not

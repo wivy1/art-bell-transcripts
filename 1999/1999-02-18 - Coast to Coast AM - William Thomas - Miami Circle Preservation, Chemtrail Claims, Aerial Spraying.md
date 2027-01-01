@@ -1799,7 +1799,7 @@ Yes, sir. That was his name. Correct. So you recall?
 Yes.
 
 [02:32:43] Caller 13:  
-What that was about? It was about a virus that would travel and travel through the air and first start in Africa and then cross-
+What that was about? It was about a virus that would travel and travel through the air and first start in Africa and then cross the country.
 
 [02:32:50] Art Bell:  
 Yes, I recall. Yes.

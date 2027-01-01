@@ -863,7 +863,7 @@ That have already happened.
 That already happened, right?
 
 [01:17:15] Grant Jeffrey:  
-So, and God forbids fortune telling. And so this is consistent with that. And Michael draws.
+So, and God forbids fortune telling. And so this is consistent with that. And Michael Drosnin was one-
 
 [01:17:20] Art Bell:  
 Has anybody gone through and looked for Antichrist?

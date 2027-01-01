@@ -2420,7 +2420,10 @@ No, that's- that's a fact.
 A dog and a wolf can breed, and they are a different species. Look it up. I'm telling you, the fact that modern science has listed x number zillion species.
 
 [02:08:48] Art Bell:  
-Well, he is right. A dog and a wolf can breed, which does not mean they're the same.
+Well, he is right. A dog and a wolf can breed.
+
+[02:08:50] Kent Hovind:  
+Which does not mean they're the different kind.
 
 [02:08:51] Caller 12:  
 That's one example.

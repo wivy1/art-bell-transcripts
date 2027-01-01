@@ -791,7 +791,7 @@ Well, what do I know? Right. Anybody who's been to a gem and mineral shop has fo
 That's right.
 
 [01:01:40] William H. Doleman:  
-And so, but they have some pretty characteristic features on them too. On the other hand, they like to slice them and show the internal crystals.
+And so, but they have some pretty characteristic features on them too. On the other hand, they like to slice them and show the internal crystal structure.
 
 [01:01:48] Art Bell:  
 I mean, they were able to determine we had a meteorite from Mars. Although there's big controversy about that. Listen, we're coming up to the break point. Hold on, Doctor. Doctor William Doleman is my guest. He was the archaeologist featured on the Sci Fi special tonight. That though it took a while to get there, I thought had some incredible, just incredible revelations during it.

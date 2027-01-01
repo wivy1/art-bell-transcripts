@@ -805,7 +805,7 @@ Mm-hmm.
 [01:21:33] Lindsey Williams:  
 actually overcame it.
 
-Now, you probably remember the report that came from the International AIDS Conference in Berlin, Germany, where they gave a cure for AIDS right in the minutes of the International-
+Now, you probably remember the report that came from the International AIDS Conference in Berlin, Germany, where they gave a cure for AIDS right in the minutes of the International AIDS Conference.
 
 [01:21:47] Art Bell:  
 I, I really don't actually.

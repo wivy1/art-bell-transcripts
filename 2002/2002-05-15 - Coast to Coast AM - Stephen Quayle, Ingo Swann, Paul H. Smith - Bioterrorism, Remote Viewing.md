@@ -1046,7 +1046,7 @@ Oh, I was coming down with the flu. I was staying with the Puthoffs down in Cali
 21 minutes.
 
 [01:56:53] Ingo Swann:  
-And floating up on the ceiling of the room, and going out and being on the roof, and coming back, I said, you know, I'm not ready to die yet. So and was screaming and Puthoff said to what to do and try and things like that and everything. And eventually he did it and which was turn me over and stick his finger down my throat.
+And floating up on the ceiling of the room, and going out and being on the roof, and coming back, I said, you know, I'm not ready to die yet. So and was screaming in Puthoff's head to what to do and try and things like that and everything. And eventually he did it and which was turn me over and stick his finger down my throat.
 
 [01:57:17] Art Bell:  
 You- you're telling me you had not only the ex- the classic experience of floating on the ceiling or even out of the building, but-
