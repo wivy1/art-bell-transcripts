@@ -938,13 +938,19 @@ taking a lot of observations of it for a year. So we're going to learn a great d
 All right, if I might, let me quickly turn to Ray. Ray, this one comes from Tom Van Flandern for you, Doctor Van Flandern. Comet Hale-Bopp has the largest nucleus of any comet seen in recent years. The Hubble Space Telescope provided a rare opportunity to study a large comet nucleus from space. Several amazing discoveries have already been made made with ground-based telescopes, including spiral banded structure in the outer coma, a sodium tail, magnesium iron rock signatures in its spectrum. The comet is so bright that a just a very few minutes of Hubble observations near the time of closest approach might have found whether the spiral bands originate from the nucleus, as in the dirty snowball model, or from material orbiting the nucleus, as in the satellite model. A chlorine, which together with the sodium already found, might have indicated origin from an ancient planetary ocean, consistent with the exploded planet hypothesis for the origin of comets, and proxein, pyroxene, which together with the olivine might have provided the nucleus, proved rather the nucleus was an asteroid, not a dirty snowball. And can you explain NASA's priorities in foregoing these rare and important opportunities, which could have been observed safely with Hubble, for example, from within the Earth's shadow?
 
 [01:52:09] Ray Villard:  
-Oh boy. Okay, Art. Let's see. The conclusion that this could be done safely again is at odds with the people who control Hubble. This was taken under consideration. The investigator, Hal Weaver, had requested time to do this, and all I can say, on balance, balance, it was not the reward was not deemed to be worth the risks for the telescope. The telescope has a large plate of research it has to do. Many of the questions it addresses are cosmological. Many people are looking, and we're looking at the comet, and that science balanced with the risks simply was not deemed to be worth that that that important to face the risks. And when you know going within 50 degrees of the sun violates a fundamental constraint. And frankly, I think if we did that and damaged the telescope, the taxpayers would have a lot to be angry about.
+Oh boy. Okay, Art. Let's see. The conclusion that this could be done safely again is at odds with the people who control Hubble. This was taken under consideration. The investigator, Hal Weaver, had requested time to do this, and all I can say, on balance, balance, it was not the reward was not deemed to be worth the risks for the telescope. The telescope has a large plate of research it has to do. Many of the questions it addresses are cosmological. Many people are looking, and we're looking at the comet, and that science balanced with the risks simply was not deemed to be-
+
+[01:52:55] Art Bell:  
+Worth the risk.
+
+[01:52:56] Ray Villard:  
+that that that important to face the risks. And when you know going within 50 degrees of the sun violates a fundamental constraint. And frankly, I think if we did that and damaged the telescope, the taxpayers would have a lot to be angry about.
 
 [01:53:12] Art Bell:  
-Yeah, a lot of people would be in front of congressional committees trying explain it. Why did you do that?
+Yeah, a lot of people would be in front of congressional committees trying to explain it, I'm sure.
 
 [01:53:16] Ray Villard:  
-Now, this other, I, without getting into a lot of detail with the other science, we had released a picture, I believe in '95 that showed spiral shape of plumes coming off the nucleus.
+Why did you do that? Now, this other, I, without getting into a lot of detail with the other science, we had released a picture, I believe in '95 that showed spiral shape of plumes coming off the nucleus.
 
 [01:53:26] Art Bell:  
 Yes.

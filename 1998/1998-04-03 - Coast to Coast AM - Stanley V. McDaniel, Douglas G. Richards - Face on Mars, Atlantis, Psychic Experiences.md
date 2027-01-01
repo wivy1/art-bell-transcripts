@@ -416,13 +416,19 @@ Are you sufficiently satisfied now that the process laid down is so straightforw
 I think now we have the review board in the public and the scientists are going to get that data because NASA is going to give us the raw data first, and then the processed data a little bit later, and we've got people standing by, Mark Carlotto and others, and then of course there's scientists all over the world who might want to look at it. So I think that's our review board now.
 
 [00:39:52] Art Bell:  
-All right, Professor. It has been an extremely instructive hour, and it's going to be a big day.
+All right, Professor. It has been an extremely instructive hour, and it's going to be a big day Monday.
 
 [00:39:58] Stanley V. McDaniel:  
 You didn't mention the case for the face, Art.
 
 [00:40:03] Art Bell:  
-No, I didn't mention the case for the face. You didn't get a chance to go to that. Listen, next week, if all hell breaks loose, I'll be fighting with ABC and NBC and CBS to get to you, and hopefully you can spend a few minutes at night with me.
+No, I didn't mention the case for the face.
+
+[00:40:05] Stanley V. McDaniel:  
+You didn't get a chance to go to that.
+
+[00:40:06] Art Bell:  
+Listen, next week, if all hell breaks loose, I'll be fighting with ABC and NBC and CBS to get to you, and hopefully you can spend a few minutes at night with me.
 
 [00:40:16] Stanley V. McDaniel:  
 Oh sure.
