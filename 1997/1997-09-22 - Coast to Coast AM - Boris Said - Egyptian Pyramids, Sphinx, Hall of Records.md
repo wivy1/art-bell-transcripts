@@ -620,7 +620,7 @@ There were clearly some signs of disturbed stones down there in the bottom of th
 Right?
 
 [01:04:10] Boris Said:  
-And when it turned out we weren't going to be able to dig down into the tunnel at the back of the Sphinx, I said to Tom Dobecki, our radar guy, listen, I know what happens if we can get this radar of yours down 100 feet below the surface. Will it operate? He said, of course. And I said, well, let me go show you this well. So we went in the well, and I'm sorry, Dobecki was not with us in November when I did this. What I did was I took Danley down there in November, and we went down into that into the bottom of that well, and lo and behold, the water had receded about 15 feet.
+And when it turned out we weren't going to be able to dig down into the tunnel at the back of the Sphinx, I said to Tom Dobecki, our radar guy, listen, I know- What happens if we can get this radar of yours down 100 feet below the surface? Will it operate? He said, of course. And I said, well, let me go show you this well. So we went in the well, and I'm sorry, Dobecki was not with us in November when I did this. What I did was I took Danley down there in November, and we went down into that into the bottom of that well, and lo and behold, the water had receded about 15 feet.
 
 [01:04:45] Art Bell:  
 Ah,

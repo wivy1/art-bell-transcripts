@@ -1643,10 +1643,10 @@ Oh, I know because it's not approved. But we are seeing a lot of vaccines being 
 You believe West Nile and Ebola are both manufactured?
 
 [01:23:15] Kathleen Keating:  
-Well, the Bible code says it is, and I, after doing a lot of research and verifying it, I don't use just the code to check it out. But the code said the West Nile mosquito virus, science made this disease to instill fear.
+Well, the Bible code says it is, and I, after doing a lot of research and verifying it, I don't use just the code to check it out. But the code said the West Nile mosquito virus, science made this disease to instill fear. That's pretty specific when you think about it.
 
-[01:23:30] Art Bell:  
-That's pretty specific when you think about it. Incredibly specific. Do you know how your Bible code program works? I mean, do you know any of the skipping that it does, or how it does what it does? Do you know much about it?
+[01:23:34] Art Bell:  
+It's incredibly specific. Do you know how your Bible code program works? I mean, do you know any of the skipping that it does, or how it does what it does? Do you know much about it?
 
 [01:23:51] Kathleen Keating:  
 Well, you can set the skip code to how many letters you want. You can arrange it that way. You can have it search just the Torah. You can use the Hebrew keyboard to type in, for instance, Art Bell. To be accurate, yeah, I mean you can adjust it. You can have it check horizontally, vertically, all directions. Now your name is found, and it's and anybody else's or any other fact that you're trying to find is found vertically, and the codes around it, the words that are found around it are usually in different, you know, either they go across the name, they surround the name, and ultimately, if you work the code out, you get a lot of pictures. If you pull back and you can zoom out and take a look, it's really fascinating to see it develop.
@@ -1862,7 +1862,7 @@ Yeah.
 Well, for tomorrow, I would keep your children home if you're in a major city. Don't let them go out trick or treating. That's the first thing I would do.
 
 [01:32:31] Art Bell:  
-Yeah, I don't think I'd let my children out either. I heard some government somebody. Oh, it was Tommy Thompson as usual. Say, you know, don't let this stop spoil your Halloween. You know, as a parent, no way.
+Yeah, I don't think I'd let my children out either. I heard some government somebody (oh, it was Tommy Thompson as usual) say, you know, "Don't let this stop- spoil your Halloween." You know, as a parent, no way.
 
 [01:32:43] Kathleen Keating:  
 No.

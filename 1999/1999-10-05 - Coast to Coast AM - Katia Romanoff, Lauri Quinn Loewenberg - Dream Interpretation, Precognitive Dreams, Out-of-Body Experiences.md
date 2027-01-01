@@ -1184,7 +1184,7 @@ Yeah, that's similar to the half of one that I had.
 You went half just halfway there.
 
 [01:38:02] Katia Romanoff:  
-I call it half of one because it was like that. It was just a flash, and I was above a city, not so much my own self lying in a bed, no silver cords that I had to worry about.
+I call it half of one because it was like that. It was just a flash, and I was above a city, not so much my own self lying in a bed, no silver cords that I had to worry about severing.
 
 [01:38:11] Art Bell:  
 I didn't have a silver cord either.

@@ -3116,7 +3116,7 @@ You're listening to unscreened, spontaneous, anything-can-happen talk radio. Bel
 
 Hi, Art, from Kevin in Phoenix, what a three hours! What a loon! You're right about one thing, Art. This is going to get a lot worse before it gets better. The American people are running around like squirrels before an earthquake, but I guess that's not too far off, though. I still think the quickening is the result of some idiot pushing our self-destruct button.
 
-And then this, dear Art. I have one thing. It's from a law student, Tony. Dear Art, I have one thing to say about all those people who advocate violence and call themselves patriots. The Constitution they claim to be defending has a provision for calling a constitutional convention, and that allows us to do by conventions in three fourths of the state, so we don't even need the government to do it. We are the government. We can call a convention as long as we do it according to democratic principles of self-government. That's what makes us free. Let us not destroy ourselves with our own paranoia. That's a good thought, Tony.
+And then this. "Dear Art, I have one thing-" It's from a law student, Tony. "Dear Art, I have one thing to say about all those people who advocate violence and call themselves patriots. The Constitution they claim to be defending has a provision for calling a constitutional convention, and that allows us to do by conventions in three fourths of the states, so we don't even need the government to do it. We are the government. We can call a convention as long as we do it according to democratic principles of self-government. That's what makes us free. Let us not destroy ourselves with our own paranoia." That's a good thought, Tony.
 
 West of the Rockies, you're on the air. Hi.
 

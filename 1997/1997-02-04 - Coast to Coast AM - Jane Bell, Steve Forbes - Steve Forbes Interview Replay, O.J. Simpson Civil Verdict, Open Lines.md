@@ -280,7 +280,7 @@ No, I think a couple of things have happened. One is in the early years of his p
 Well, that is true. That's absolutely true.
 
 [00:27:15] Steve Forbes (recording):  
-And so you couple that, as a matter of fact, that Clinton had not increased taxes in '93, not to mention what the Republicans did in 1990. This economy would be much larger today, and the deficit would be much smaller.
+And so you couple that, as a matter of fact, if Clinton had not increased taxes in '93, not to mention what the Republicans did in 1990, this economy would be much larger today, and the deficit would be much smaller.
 
 [00:27:31] Art Bell (recording):  
 The president will give his State of the Union address tonight. I am told that one of the things he will propose is a $98 billion tax cut for American families. And the Republicans initially seemed to say, hey, right on, but now they're sort of beginning to hedge a little bit on it. How do you react to such a proposal?
@@ -412,7 +412,7 @@ Well, one way or the other, it's much too early to tell even who the players are
 All right. As a final question. Looking at the market this year, you gave me some generally good advice. It sounded like my financial advisor. But what do you believe will occur to the market this year?
 
 [00:42:57] Steve Forbes (recording):  
-I don't think much is going to. I don't think the market is going to be much higher at the end of the year than it was at the beginning of the year. There are going to be some ups and downs. The key to keep your eye on is what this Congress does. If they do something good on the tax front, if they keep the administration from going crazy on new regulations, then I think we have some hope. But if they give up on a real tax bill, if they don't, if they retreat, if they started to do last year on some of these regulations, then this economy is going to really slow.
+I don't think much is going to. I don't think the market is going to be much higher at the end of the year than it was at the beginning of the year. There are going to be some ups and downs. The key to keep your eye on is what this Congress does. If they do something good on the tax front, if they keep the administration from going crazy on new regulations, then I think we have some hope. But if they give up on a real tax bill, if they don't, if they retreat, as they started to do last year on some of these regulations, then this economy is going to really slow.
 
 [00:43:30] Art Bell (recording):  
 Well, I'll cross my fingers, and I'm sure you will, Mr. Forbes. It has been a distinct pleasure and honor to have you on the program, short as it has been. Let us do it again sometime.

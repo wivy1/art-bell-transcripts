@@ -2786,10 +2786,10 @@ Right, and it was a local affiliate because I see that here on local television,
 Well, okay, then if that's true, you're even imagining a bigger, a conspiracy because think how many local affiliates would have to decide that. My goodness, we can't let the president be exposed to this Morris story. Quick, let's break in and talk about the second attack on Iraq. That would require lots of local affiliates doing it, right?
 
 [02:56:12] Caller 30 (Charlie):  
-Yeah, but he was in a large market area, where perhaps they could they would have a little bit more influence upon, you know, people in that area. I mean, there's a larger population there, you know, so it would it would it would be more. I don't know what the words I'm looking for. It would it would. All right, sir.
+Yeah, but he was in a large market area, where perhaps they could they would have a little bit more influence upon, you know, people in that area. I mean, there's a larger population there, you know, so it would it would it would be more. I don't know what the words I'm looking for. It would it would have more impact.
 
-[02:56:34] Art Bell:  
-Listen, I get the picture. I've got to run. We're at the bottom of the hour.
+[02:56:33] Art Bell:  
+All right, sir. Listen, I get the picture. I've got to run. We're at the bottom of the hour.
 
 [02:56:37] Caller 30 (Charlie):  
 Okay, no problem.

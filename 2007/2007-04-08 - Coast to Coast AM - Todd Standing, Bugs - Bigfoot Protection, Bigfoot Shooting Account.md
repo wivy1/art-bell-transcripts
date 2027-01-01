@@ -1437,13 +1437,13 @@ And it's sad. So, but that I had to call. I'm a first-time caller, Art, and I li
 All right, Mike. Thank you very much for the call. And Todd, I guess he did make some points, didn't he?
 
 [01:54:57] Todd Standing:  
-Yeah, and those things. I it just I feel it in my stomach when people start talking about that, and I know about this responsibility that I have. But to be honest, I mean both points were very strong points, but they were more to the nay of it, and I understand those things. But I really do believe that this is a possibility, and we have a working plan, and we revamp it all the time, and we're always reconsidering our options. But I believe that this is this can be a success. It's honestly, is it likely to happen? Am I likely to get this done? Probably not, but I have to at least try. I have to at least know that I did the best I could to make this happen, and that's what I'm working for. Because I, you call me a bad guy for believing this is a possibility.
+Yeah, and those things. I it just I feel it in my stomach when people start talking about that, and I know about this responsibility that I have. But to be honest, I mean both points were very strong points, but they were more to the nay of it, and I understand those things. But I really do believe that this is a possibility, and we have a working plan, and we revamp it all the time, and we're always reconsidering our options. But I believe that this is this can be a success. It's honestly, is it likely to happen? Am I likely to get this done? Probably not, but I have to at least try. I have to at least know that I did the best I could to make this happen, and that's what I'm working for. Because I, you call me a bad guy for believing this is a possibility for humanity, but-
 
 [01:55:40] Art Bell:  
 No, I don't. I don't.
 
 [01:55:41] Todd Standing:  
-I really.
+I really, I really do believe-
 
 [01:55:42] Art Bell:  
 Todd, look at the state of the world right now that we're in. Todd, it's just, it's tenuous. It's frightening. I'm reading stories every week now about the climate deterioration, the bees disappearing, the fish disappearing from the ocean. It just couldn't get any worse. And so maybe these creatures have something that we need to know. Maybe they know something that the world really needs. Who knows?

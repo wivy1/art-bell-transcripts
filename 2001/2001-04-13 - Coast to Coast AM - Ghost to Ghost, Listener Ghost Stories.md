@@ -58,7 +58,13 @@ Uh-huh.
 He said not only that. He said Apollo 13 didn't happen the way it said. There was no accident in space. I asked him why this would happen. They said- he said the country's morale was down. Vietnam War. He said if you look at when they came back to the planet, the whole world stopped, sat on their seat… on the edge of their seat, and held their breath. He said they'd done it for financing, and they'd done it for the morale of the country. Anyways, he went on and on. I asked him what he'd done. He told me he was a history teacher, and he kind of grinned and gave a belly laugh. He started telling me all these tales, and sometime I got up, went to use the outhouse. That was about 200 feet from my tent. I came back; he was gone. I never heard the bike. I asked my neighbor beside me. He never seen the guy all night. Nobody in the campground seen this guy.
 
 [00:11:13] Art Bell:  
-So you think that he was the ghost of America, really? I mean, you know, teaching you, teaching you history the way it really was versus the present matrix that we all live in, right?
+So you think that he was the ghost of America, really?
+
+[00:11:17] Caller 1:  
+I don't know if he was a ghost.
+
+[00:11:18] Art Bell:  
+I mean, you know, teaching you, teaching you history the way it really was versus the present matrix that we all live in, right?
 
 [00:11:26] Caller 1:  
 I don't know if he was a ghost or a time traveler or what he was. I wonder.

@@ -1765,7 +1765,7 @@ Huh.
 And I think that probably explains a lot of these anomalies. I mean, the line about national security secrets, which we know goes on all the time, that can account for why information has big blocks of blacked out type on it, that kind of thing.
 
 [01:46:13] Art Bell:  
-Well, then I mean, how then? What do you think the government would just say? Hey, you know, guess what? An alien did land, and we've got visitors. And well, here's one of them. Let's bring them out with the president here.
+Well, then I mean, how then? What do you think, the government would just say, "Hey, you know, guess what? An alien did land, and we've got visitors. And well, here's one of them. Let's bring them out with the president here"?
 
 [01:46:25] Michael Shermer:  
 Yeah, I think somebody would. It's hard to keep people quiet. This is the problem. There's two problems with conspiracy theories, and I heard this from G. Gordon Liddy when I was on his talk show, and I figured, well, this guy knows more about conspiracies than I do, because he was in on one. And so I'll ask him. And he explained to me that the problem with conspiracy theories are twofold: one, competence, and two, the leakage problem. One, competence. Government officials are generally fairly incompetent. Bureaucrats are generally unable to pull off their jobs, let alone elaborate conspiracies. And two is the leakage problem. You can't keep people to keep the you can't get people to keep their mouths shut. People just like to talk, and the idea, and the bigger the conspiracy, the more people would have to be involved, and the chances of keeping them from going on Larry King Live, the next on Oprah and so on, book contracts, television shows and so on that would be so appealing.

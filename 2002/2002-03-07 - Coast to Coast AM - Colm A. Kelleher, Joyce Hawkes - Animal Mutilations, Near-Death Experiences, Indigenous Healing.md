@@ -2048,7 +2048,7 @@ Right. The titers. Yes.
 Now, what kind of actual effects could you produce?
 
 [02:20:38] Joyce Hawkes:  
-I don't have any hard data on that. I do. I did work with people who felt better, got better, sustained their health for a longer period of time, but no one that was cured was not able to help anybody get a complete cure.
+I don't have any hard data on that. I do. I did work with people who felt better, got better, sustained their health for a longer period of time, but no one that was cured. I was not able to help anybody get a complete cure.
 
 [02:21:00] Art Bell:  
 Any ideas why that was particularly problematic, as opposed to you know going after cancer cells or you know yeah what else whatever.

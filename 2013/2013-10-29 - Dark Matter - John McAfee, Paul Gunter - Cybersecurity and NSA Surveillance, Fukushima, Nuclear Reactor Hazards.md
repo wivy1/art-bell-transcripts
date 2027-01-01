@@ -1753,7 +1753,7 @@ Absolutely. And you know, you can buy a Geiger counter starting at around $250 t
 Okay, here's a question for you, Paul. I've got a Geiger counter, by the way. Here's a question: If the worst happens at Fukushima, and we get these burning rods in the air, and we know where that air eventually is going to come, what kind of effect could we expect here on the West Coast?
 
 [03:19:29] Paul Gunter:  
-I again, you know, I'm not a seer, but you know, it's very possible that radioactive fallout. We've seen radioactive fallout already from the Fukushima event. It was.
+I again, you know, I'm not a soothsayer, but you know, it's very possible that radioactive fallout. We've seen radioactive fallout already from the Fukushima event. It was early on, early on.
 
 [03:19:43] Art Bell:  
 I'm talking about if number four falls, if the rods,

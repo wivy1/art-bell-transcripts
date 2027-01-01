@@ -605,7 +605,7 @@ Well, they have a very hurried lifestyle.
 Well, but I think it was more than that, Art. I have to tell you, and then I found out that there's actually a scientific reason for this, and what it is is that we all have these sex hormones or signals that we're sending out called pheromones, and as a woman gets older, these start to diminish. And so what happens is you are literally off the male radar; they literally cannot see you.
 
 [00:41:29] Art Bell:  
-Oh. Oh, that makes it sound so terrible, Anne.
+Oh. Oh, that makes us sound so terrible, Anne.
 
 [00:41:35] Anne Strieber:  
 No, no, I don't really. I really don't mean that. I really don't mean that. But it was an interesting realization because I mean it just kept happening to me. And I remember my we finally had to get our lawyer after that man called the police and I kicked him right in the shin. And the lawyer said to me, Anne, please don't kick people in the deli. You know. But it really happened to me. Here's another example that happened to me. We were going out to dinner with some movie people, and Whitley was saying, "I wish I knew what they really thought about my project." And I said to him, "Well, why don't you just excuse yourself to go to the men's room, and I'll just sit there, and they'll all talk about it right in front of me, and I'll report back to you later."

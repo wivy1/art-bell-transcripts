@@ -441,7 +441,7 @@ Negative. I'm over residential areas. Over.
 Okay, you're looking over Palos Verdes. What directions are you heading right now?
 
 [00:28:22] Larry Walters (recording):  
-Let's see. I'm east of Palos Verdes. I'm more west - I'm more or less just kind of, right now, I'm just immobile. I'm kind of stabilized right here.
+Let's see. I'm east of Palos Verdes. I'm more or less just kind of, right now, I'm just immobile. I'm kind of stabilized right here.
 
 [00:28:36] Carol Van Deusen (recording):  
 You're moving? You're just in one spot. You're right. You're over us. We can see you. So you got to be. You have to be kind of north. You're a little north of our house right here. Over. You're over Palos Verdes, north of our house. Can you see anything besides just houses? Only the north.

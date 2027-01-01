@@ -2046,7 +2046,7 @@ You can't buy something like that for 30 bucks.
 You could? No, I agree with you. You can't. That was just sort of rude, actually. Again, this Bigfoot is only out at night. That was at the very beginning of the interview. I'm not sure whether you heard that or not, and Elaine is not exactly the Donald Trump of East Texas. In other words, she can't afford to move from where she is. I imagine, Elaine, you mostly live paycheck to paycheck, or whatever it is you get for income. Doesn't sound like a lot, right?
 
 [02:15:18] Elaine:  
-Right. Well, Social Security.
+Right. We're on Social Security.
 
 [02:15:20] Art Bell:  
 Well, right. That's kind of what I thought. All right. Let's go to somebody named Cortana. Is that right? Hi.

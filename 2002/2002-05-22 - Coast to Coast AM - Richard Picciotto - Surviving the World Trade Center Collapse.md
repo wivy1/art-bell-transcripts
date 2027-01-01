@@ -767,7 +767,7 @@ Yeah, it was taken. We. I had a few responsibilities on the way up. I when I got
 Right.
 
 [01:02:13] Richard Picciotto:  
-When I got there, the there were a few people who needed help. They were, you know, they needed help, but they were already getting it by other firemen there. So once I saw that they were being taken care of, I continued up further up. Every couple floors, I would step out of the stairwell into the hallway just to check conditions. And we're carrying as a chief. I'm not carrying hoses, chief. I'm not carrying tools. I'm carrying flashlight and a bullhorn. But I have my bunker gear, and I'm also carrying the mask with my with the cylinders. So as a chief, I'm carrying approximately 60 pounds of equipment.
+When I got there, the there were a few people who needed help. They were, you know, they needed help, but they were already getting it by other firemen there. So once I saw that they were being taken care of, I continued up further up. Every couple floors, I would step out of the stairwell into the hallway just to check conditions. And we're carrying - as a chief, I'm not carrying hose. As a chief, I'm not carrying tools. I'm carrying flashlight and a bullhorn. But I have my bunker gear, and I'm also carrying the mask with my with the cylinders. So as a chief, I'm carrying approximately 60 pounds of equipment.
 
 [01:02:53] Art Bell:  
 And you're making decisions about how to fight this, right?

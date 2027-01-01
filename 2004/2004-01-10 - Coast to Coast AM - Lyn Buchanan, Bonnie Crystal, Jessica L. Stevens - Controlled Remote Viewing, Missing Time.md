@@ -1487,7 +1487,7 @@ Why were you that angry?
 I had written a computer program, and this other guy had trashed it on the day that I was to show it to the generals of all of the 12 nations who had equipment and operations there where we worked.
 
 [01:30:48] Art Bell:  
-He destroyed the program.
+He destroyed the program?
 
 [01:30:50] Lyn Buchanan:  
 He gimmicked the program so that the minute I started working it, it would bomb. It would bomb out.
@@ -1856,7 +1856,7 @@ Oh yeah,
 That's some raid. Well, what? How did it come out?
 
 [01:54:04] Lyn Buchanan:  
-I wasn't there at the time, but you know, they quickly called downtown and got the people to vouch for the fact that it had been passed to us and that there was no other way the information had come, and that it was, you know, it was witnessed.
+I wasn't there at the time, but you know, they quickly called downtown and got the people to vouch for the fact that it had been tasked to us and that there was no other way the information had come, and that it was, you know, it was witnessed.
 
 [01:54:27] Art Bell:  
 And so, gee, you would think that the filing of a report of that magnitude alone would reinvigorate the program.

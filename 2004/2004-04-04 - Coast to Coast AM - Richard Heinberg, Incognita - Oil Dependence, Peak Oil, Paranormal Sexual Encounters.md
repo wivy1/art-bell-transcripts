@@ -2216,7 +2216,7 @@ Well, that's not outside the range of possibility. What's actually happening rig
 Richard, wouldn't it scare the neighboring nations to a degree? I mean, it would do a lot of things. Our invasion of Iraq probably has scared the hell out of quite a few countries. There, Syria and Iran come to mind immediately. Shouldn't they? Should they be worried?
 
 [02:44:51] Richard Heinberg:  
-Yes. Although, on the other hand, I think they've seen how the invasion was handled and the incredible ineptitude of many aspects of the invasion and how the U.S. is in a sense mired in place now and really not in any position to invade any more countries. We're having a tough time just handling this one country that we've.
+Yes. Although, on the other hand, I think they've seen how the invasion was handled and the incredible ineptitude of many aspects of the invasion and how the U.S. is in a sense mired in place now and really not in any position to invade any more countries. We're having a tough time just handling this one country that we've taken over.
 
 [02:45:20] Art Bell:  
 Well, we are. Yes, we are. Although I have a sort of a theory about that, and it's maybe just grasping at straws, Richard. But my theory is that now that America is in Iraq, literally every terrorist organization from the entire world is probably pouring their assets into Iraq. So in a way, it puts them all in one place where we can do what we're doing. So it's you know a two-edged sword is what I'm saying, and in a sense, perhaps we can have the battleground there, right?

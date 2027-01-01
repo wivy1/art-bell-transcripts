@@ -1985,10 +1985,7 @@ I am a victim of a robbery. I am bound and gagged and tied up with extension cor
 Sir, I can't understand you.
 
 [01:16:58] Unknown Speaker 10 (recording):  
-Okay, he said that he's a victim of a robbery. He's been tied up and gagged.
-
-[01:17:02] Unknown Speaker 8 (recording):  
-Can you give us your address?
+Okay, he said that he's a victim of a robbery. He's been tied up and gagged. Can you give us your address?
 
 [01:17:03] Unknown Speaker 9 (recording):  
 600 Almond.

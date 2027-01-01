@@ -215,7 +215,7 @@ All right. Well, what about keyword Airbus?
 I mean, you know, raises that's a very good question. You know, the former CIA director James Woolsey said, you know, look, we collected this intelligence and we used it. You know, the U.S. government used it because we found that a European government was trying to bribe its way into a contract. And he said, you know, but we don't pass the intelligence on to our companies. That's forbidden. But we did use it because we, you know, thought the whole situation was unfair. They're breaking the law or whatever. But the question goes, well, why did you even get it in the first place? You know, what were you going after that you got Airbus?
 
 [00:21:39] Art Bell:  
-Well, is that the allegation that there was over on the other side of the pond? There was bribery going on. That's the allegation.
+Well, is that the allegation that there was, over on the other side of the pond, there was bribery going on? That's the allegation?
 
 [00:21:48] David Ruppe:  
 That's what-
@@ -509,7 +509,7 @@ Well, you know, I haven't seen any evidence to the contrary.
 Right.
 
 [00:45:26] David Ruppe:  
-The tricky thing is that it's really darn hard to get evidence to the contrary. So you're left, you know, basically trusting them. You know, the one thing that might concern people is that there are, you know, serious people in Congress like Senator Porter, who was chair of the Senate Intelligence Committee, you know who was trying to get all of this guidance supposedly that the NSA had put out on you know where to draw the line about collecting intelligence on U.S. citizens and everything, and the NSA said that you know we'll look. You can't ask us for everything because you know I think they claimed executive privilege, but they didn't want to turn it over. So you know that may lead some people to conclude that well maybe they've got something to hide, maybe they've made some controversial calls in the past or you know whatever.
+The tricky thing is that it's really darn hard to get evidence to the contrary. So you're left, you know, basically trusting them. You know, the one thing that might concern people is that there are, you know, serious people in Congress like Senator Porter, who was chair of the Senate Intelligence Committee, you know who was trying to get all of this guidance supposedly that the NSA had put out on you know where to draw the line about collecting intelligence on U.S. citizens and everything, and the NSA said that, you know, "Well, look. You can't ask us for everything because-" You know, I think they claimed executive privilege, but they didn't want to turn it over. So you know that may lead some people to conclude that well maybe they've got something to hide, maybe they've made some controversial calls in the past or you know whatever.
 
 [00:46:20] Art Bell:  
 You may not know anything about this, but
@@ -2566,7 +2566,7 @@ Oh, I thought the answer to that was elegant. I really thought it was an elegant
 Oh, I must have missed it.
 
 [03:43:40] Art Bell:  
-Oh, you must have. I'll give it to you, Grant Jeffrey, who was the Bible code champion, finally answered that with the first good answer I've ever had to the question. Everybody asks, "Well, why would God put a code in there?" Ridiculous. God would want us to just read the words. Well, answer is that by the time 2,000 plus years had gone by, man would begin to doubt. Man would get cynical. God would know that man would begin to develop computers and other high-tech things that would be godlike. And the only way for modern man to be certain that the Bible was real would be for modern man, with his computers, to discover something that verified the Bible absolutely.
+Oh, you must have. I'll give it to you, Grant Jeffrey, who was the Bible code champion, finally answered that with the first good answer I've ever had to the question. Everybody asks, "Well, why would God put a code in there? Ridiculous. God would want us to just read the words." Well, answer is that by the time 2,000 plus years had gone by, man would begin to doubt. Man would get cynical. God would know that man would begin to develop computers and other high-tech things that would be godlike. And the only way for modern man to be certain that the Bible was real would be for modern man, with his computers, to discover something that verified the Bible absolutely.
 
 [03:44:28] Caller 8:  
 Interesting.

@@ -1086,7 +1086,13 @@ And I go into details, names and dates. But I need just to let you know that the
 Uh huh.
 
 [01:28:28] Paul Stonehill:  
-And you know, whatever the aim of the UFOs might have been, they had proven themselves to be peaceful, and that, you know, this is one. Russians were quite afraid of, you know, military acting berserk and shooting at UFOs. It happened on some occasions, with very sad results for you know Soviet aircraft. But there was something else that's interesting that very few people know. Back in 1973, over the Institute for Nuclear Research in Dubna, this is one of the most secret Soviet locations. There was a UFO. It came from nowhere, right above one of the most secret installation in Dubna, and stood, you know, hovered above for a number of hours, hours. So there was a general in charge, military general, and he panicked and he called Moscow and he says, you know, there's this metallic apparatus of unknown origin and it's immovable in the air. And what the hell do we do? He demanded instructions. And Moscow, of course, Moscow, you know, replied that we control the situation. Don't worry, those who are authorized control it. They controlled nothing. The UFOs, you know, took whatever I guess observations they had to, and took whatever information they had to, and just went away. And you know, scientists came out and they jeered and they looked at it and just one example.
+And you know, whatever the aim of the UFOs might have been, they had proven themselves to be peaceful, and that, you know, this is one. Russians were quite afraid of, you know, military acting berserk and shooting at UFOs. It happened on some occasions, with very sad results for you know Soviet aircraft. But there was something else that's interesting that very few people know. Back in 1973, over the Institute for Nuclear Research in Dubna, this is one of the most secret Soviet locations. There was a UFO. It came from nowhere, right above one of the most secret installation in Dubna, and stood, you know, hovered above for a number of hours.
+
+[01:29:15] Art Bell:  
+Hours?
+
+[01:29:16] Paul Stonehill:  
+Hours. So there was a general in charge, military general, and he panicked and he called Moscow and he says, you know, there's this metallic apparatus of unknown origin and it's immovable in the air. And what the hell do we do? He demanded instructions. And Moscow, of course, Moscow, you know, replied that we control the situation. Don't worry, those who are authorized control it. They controlled nothing. The UFOs, you know, took whatever I guess observations they had to, and took whatever information they had to, and just went away. And you know, scientists came out and they jeered and they looked at it and just one example.
 
 [01:29:56] Art Bell:  
 Well, then, my God, then perhaps you can help me out with the definition of national security there or here.
