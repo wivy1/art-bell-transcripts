@@ -134,7 +134,7 @@ I think it was a mystery to him and to everybody else. Of course, he had. He was
 Right.
 
 [00:11:53] Edgar Evans Cayce:  
-Well, the stars didn't have as much effect on anybody's life as his previous lifetimes. And he proceeded to describe this person's previous lifetimes and the effect it had on his present life. Now, and when he woke up and heard what he'd said, he was as astounded as anyone else because he didn't know anything about reincarnation or karma. He didn't realize that many people in the world believed in it, and that he always said if he ever gave a reading that hurt anyone, he'd never give another. But he never did, and some of the life readings seemed a vocational guidance reading seemed as helpful as some of his physical readings.
+Well, the stars didn't have as much effect on anybody's life as his previous lifetimes. And he proceeded to describe this person's previous lifetimes and the effect it had on his present life. Now, and when he woke up and heard what he'd said, he was as astounded as anyone else because he didn't know anything about reincarnation or karma. He didn't realize that many people in the world believed in it, and that he always said if he ever gave a reading that hurt anyone, he'd never give another. But he never did, and some of the life readings seemed a vocational guidance reading seemed as helpful as some of his physical readings. So [inaudible] continued to give them.
 
 [00:12:31] Art Bell:  
 Did he get any information on who he had been in a previous life? How much?

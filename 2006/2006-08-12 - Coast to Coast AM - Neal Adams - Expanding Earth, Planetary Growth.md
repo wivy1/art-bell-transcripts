@@ -697,10 +697,16 @@ I could buy that, but -
 And I can understand that.
 
 [01:25:36] Art Bell:  
-All right, theoretically.
+All right, theoretically. Theoretically -
 
 [01:25:37] Neal Adams:  
-Theoretically, you find something wrong. Theoretically, you know, you're going to adjust it. You're not going to do it. Theoretically, though, you have no plan. It's just, you know, we're going to adjust it. We're going to adjust it. Turns out -
+You find something wrong. Theoretically, you know, you're going to adjust it. You're not going to do it [inaudible].
+
+[01:25:41] Art Bell:  
+Theoretically, though -
+
+[01:25:42] Neal Adams:  
+You're not going to - you have no plan. It's just, you know, we're going to adjust it. We're going to adjust it. Turns out -
 
 [01:25:45] Art Bell:  
 Okay, Neal, Neal, hold on, hold on a second. Theoretically, what do you believe is the engine, the cause, the physics behind the growth that you're talking about?
