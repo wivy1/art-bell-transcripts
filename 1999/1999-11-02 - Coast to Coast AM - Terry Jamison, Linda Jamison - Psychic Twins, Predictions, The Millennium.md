@@ -746,7 +746,13 @@ Why?
 I don't know why. It's just been it's been channeled that that is the best way, and we didn't know that at the time when we began to do automatic writing.
 
 [00:55:43] Art Bell:  
-Okay, again, I'm troubled by the word channelling because it implies that you're bringing forth some specific character from the past, but you're not really. No, this is sort of a collective. Is is the akashic? Are the akashic records the same thing as a sort of a collective consciousness?
+Okay, again, I'm troubled by the word channelling because it implies that you're bringing forth some specific character from the past, but you're not really.
+
+[00:55:52] Unknown Speaker 2:  
+No.
+
+[00:55:52] Art Bell:  
+This is sort of a collective. Is is the akashic? Are the akashic records the same thing as a sort of a collective consciousness?
 
 [00:56:01] Unknown Speaker 2:  
 I suppose. See, I don't believe that's what it is. The akashic records is actually a band of energy around the earth where all thoughts exist.
