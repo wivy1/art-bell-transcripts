@@ -1783,7 +1783,7 @@ Well, do you have one specific dream or vision that you are prepared to turn int
 Well, yeah. I'm not going to predict the exact day or time because the Bible says I can't. But I believe we're going to see the return of the king.
 
 [01:45:01] Art Bell:  
-The Lord comes back.
+The Lord comes back?
 
 [01:45:04] Caller 24 (Victor):  
 Yes.
@@ -1795,7 +1795,7 @@ And that you believe will occur in now now
 Next year.
 
 [01:45:10] Art Bell:  
-Next year.
+Next year?
 
 [01:45:10] Caller 24 (Victor):  
 Yes.

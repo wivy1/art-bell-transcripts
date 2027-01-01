@@ -848,7 +848,7 @@ Which is `maps.org`, and did a search for iboga or ibogaine. You know, stuff wou
 And you think that this is entirely psychological? In other words,
 
 [01:14:49] Daniel Pinchbeck:  
-It seems to have two aspects. There's the psychoanalytic aspect.
+No. It seems to have two aspects. There's the psychoanalytic aspect.
 
 [01:14:52] Art Bell:  
 Yes,

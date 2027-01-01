@@ -666,7 +666,19 @@ Okay, so so so, are you a religious person?
 You know, I was raised Catholic, and I would say I have become more of a person who believes this: photons emitted by the sun carry the intelligence of our consciousness that interacts with our subconscious mind and our subconscious mind interacting with photons creates an apparent physical reality that is not really physical. I believe that, and we can move, we can do anything we want with our subconscious as long as we can control it. But our subconscious is being controlled by the psychological operations program of the global military-industrial complex.
 
 [00:33:50] Caller 7 (Michelle):  
-Right, that says a lot. Okay, well, it is a lot. I was raised in a Baptist school for 13 years, and I heard nothing but doomsday prophecies ever since I was a kid, and none of the ones that I heard ever came true. I guess my thought is that even biblically, if you want to go by the Bible on this one, even biblically, this doesn't fall in line with the prophecies of the end times. There's so many other things that would have had to have happened first and would happen after. It doesn't seem to even fit that. Well, you know what would be the also completed document. I mean, biblically, what would be the point? Why
+Right, that says a lot. Okay, well-
+
+[00:33:54] Caller 5 (Ronald):  
+It is a lot. Most people don't get it.
+
+[00:33:56] Caller 7 (Michelle):  
+I was raised in a Baptist school for 13 years, and I heard nothing but doomsday prophecies ever since I was a kid, and none of the ones that I heard ever came true. I guess my thought is that even biblically, if you want to go by the Bible on this one, even biblically, this doesn't fall in line with the prophecies of the end times. There's so many other things that would have had to have happened first and would happen after. It doesn't seem to even fit that.
+
+[00:34:22] Caller 5 (Ronald):  
+Well, you know, the Bible was actually a completed document.
+
+[00:34:23] Caller 7 (Michelle):  
+But also, what would be the point? I mean, biblically, what would be the point? Why would God need an asteroid?
 
 [00:34:27] Art Bell:  
 It's a prophecy of YouTube.

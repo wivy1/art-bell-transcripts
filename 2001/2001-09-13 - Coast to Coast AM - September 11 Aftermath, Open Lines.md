@@ -842,7 +842,19 @@ Do me a favor, will you? I've had that. I heard that tune yesterday. Sing me a n
 Well, okay, I'll try to mention something. Can I mention the fact that the Taliban and Bin Laden were considered by our American government and the American media as great noble freedom fighters when we were sending billions of dollars to them to perpetrate exactly the same kinds of terrorism in Afghanistan back in the '80s during the Reagan Bush administration when they were blowing up civilian and Afghan and Soviet airliners and Afghan markets. So the I think the fact that at that time when they were serving the purpose of doing this kind of dirty work and the media was depicting them as noble heroes, ought to give us a little pause right now.
 
 [00:52:55] Art Bell:  
-Yeah, I won't argue with you, but Bin Laden and company were not the only ones that were part of that struggle. Part of them, and we were not just solely arming Bin Laden. We were arming the entire resistance movement at that time. That's composed of a lot more than Bin Laden and company.
+Yeah, I won't argue with you, but Bin Laden and company were not the only ones that were part of that struggle.
+
+[00:53:01] Caller 16:  
+Well, part of them-
+
+[00:53:01] Art Bell:  
+And we were not just solely arming Bin Laden. We were arming-
+
+[00:53:07] Caller 16:  
+All of the Mujahideen.
+
+[00:53:07] Art Bell:  
+The entire resistance movement at that time. That's composed of a lot more than Bin Laden and company.
 
 [00:53:12] Caller 16:  
 They were clones of Bin Laden. They were the Mujahideen of which he was a part, and were fighting against a government that was trying to pull the country out of the dark ages. But I really think that this is going to be used by some very sinister people within the military industrial elite to push back and repress our right to dissent against these kinds of policies, and then go on a rampage of framing up any country that's on the list, the hit list of the CIA or the Pentagon.
@@ -2233,7 +2245,7 @@ It just depends on this, you know, how circumstances progress. One more point I'
 You do.
 
 [02:35:45] Caller 42 (Marcus):  
-I do believe it is, and I didn't want to believe it until I realized in chapter 17 of Revelations, in verse 9, it says the seven the mystery here's the mind of his wisdom, the seven heads are the seven mountains on which the woman sits. Then I realized just a little while ago, and I decided to try to call in. Was there were seven buildings there?
+I do believe it is, and I didn't want to believe it until I realized in chapter 17 of Revelations, in verse 9, it says the seven the mystery here's the mind of his wisdom, the seven heads are the seven mountains on which the woman sits. Then I realized just a little while ago, and I decided to try to call in, was there were seven buildings there.
 
 [02:36:07] Art Bell:  
 In fact, that's accurate, I believe. So, biblical prophecy, God punishing America, huh? I don't think that I buy into that. How come you might wonder? Well, again, as I told a caller earlier, I've traveled around the world now several times. I've been in good countries and really bad countries. From our point of view, freedom-loving point of view, really bad countries, and we're the best. I mean, by a country mile, we're the best. We're not perfect. Everybody knows that. How moral are we compared to other countries? Better than most. Would God punish America? I don't know. I don't know. I'm not God. I don't talk to God. West of the Rockies, you're on the air. Hello.
