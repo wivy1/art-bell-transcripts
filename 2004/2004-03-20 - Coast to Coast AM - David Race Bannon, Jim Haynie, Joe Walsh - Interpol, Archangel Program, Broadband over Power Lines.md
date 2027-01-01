@@ -662,7 +662,7 @@ To encourage me to sign an affidavit that essentially denied the validity of the
 Well, now that must have been that must be in some moment when they put that down in front of you. How did that go?
 
 [01:10:53] David Race Bannon:  
-It did not go well, Art. Actually, at the time, my Interpol supervisor of some 20 years, Jacques Defere, and other colleagues came to my aid. Over the course of two months, we ultimately ended up in Marseille, France, where we had acquired enough documentation from my Interpol supervisor, Jacques Defere, to ensure and guarantee my safety and the safety of my family. However, during the resulting struggle, Jacques Defere was killed on May 10 of last year.
+It did not go well, Art. Actually, at the time, my Interpol supervisor of some 20 years, Jacques Defferre, and other colleagues came to my aid. Over the course of two months, we ultimately ended up in Marseille, France, where we had acquired enough documentation from my Interpol supervisor, Jacques Defferre, to ensure and guarantee my safety and the safety of my family. However, during the resulting struggle, Jacques Defferre was killed on May 10 of last year.
 
 [01:11:27] Art Bell:  
 And the manner of his death?
@@ -788,7 +788,7 @@ Well, Art, it's interesting that you use the term "cleaning a problem" because w
 Cleaners.
 
 [01:20:00] David Race Bannon:  
-Assassins were known as cleaners, and there was other work that we did as well. But that was primarily our team's function. Interpol itself has such a long and nefarious history-a shadowy history. Even the United States, where they were granted complete immunity from prosecution for any of their actions, from President Reagan, because of this history, they tend to organize subdirectorates that do not communicate with other subdirectorates about their functions. So, although I do know that Commissioner Jacques Defere began working against child sex slavery in 1979 when he founded the Archangel Subdirectorate,
+Assassins were known as cleaners, and there was other work that we did as well. But that was primarily our team's function. Interpol itself has such a long and nefarious history-a shadowy history. Even the United States, where they were granted complete immunity from prosecution for any of their actions, from President Reagan, because of this history, they tend to organize subdirectorates that do not communicate with other subdirectorates about their functions. So, although I do know that Commissioner Jacques Defferre began working against child sex slavery in 1979 when he founded the Archangel Subdirectorate,
 
 [01:20:45] Art Bell:  
 Mm-hmm.
@@ -806,7 +806,7 @@ Well, in my particular case, I had been recruited as nothing more than a snitch,
 Oh.
 
 [01:22:05] David Race Bannon:  
-As I watched Sid die, literally in my arms on the streets of Marseille, after that, Jacques Defere with Interpol, who had been using me previously as an undercover operative, approached me with something much more dramatic. I had a number of skills that appealed to them, and he felt that I had been properly groomed for a different type of work within Interpol's organization. And that's when I was made aware of the existence of Archangel.
+As I watched Sid die, literally in my arms on the streets of Marseille, after that, Jacques Defferre with Interpol, who had been using me previously as an undercover operative, approached me with something much more dramatic. I had a number of skills that appealed to them, and he felt that I had been properly groomed for a different type of work within Interpol's organization. And that's when I was made aware of the existence of Archangel.
 
 [01:22:32] Art Bell:  
 Watching someone die like that, they calculated, put the right kind of motivation in you.
@@ -893,7 +893,7 @@ Yes, to my shame, I did. There is certainly an addictive quality to bloodlust an
 Yes,
 
 [01:33:11] David Race Bannon:  
-In performing these activities. Although sometimes we performed alone or in teams, and if we were entirely alone in a country, were known in the parlance of the trade as naked, and many assassins would work in that type of situation. Even so, you always know that there is safety as soon as you leave that country, and as I said, a whole bunch of people are going to pat you on the back. However, over the years, I saw so many of my colleagues killed. As a matter of fact, I was told by Jacques Defere shortly before he was killed that of the some 250 operatives for Archangel, all except myself and he, were dead or missing.
+In performing these activities. Although sometimes we performed alone or in teams, and if we were entirely alone in a country, were known in the parlance of the trade as naked, and many assassins would work in that type of situation. Even so, you always know that there is safety as soon as you leave that country, and as I said, a whole bunch of people are going to pat you on the back. However, over the years, I saw so many of my colleagues killed. As a matter of fact, I was told by Jacques Defferre shortly before he was killed that of the some 250 operatives for Archangel, all except myself and he, were dead or missing.
 
 [01:33:57] Art Bell:  
 Oh my God!
@@ -947,7 +947,7 @@ Yeah.
 So when I- there must have been a point, yet another point, when this caught up with you and you decided to talk to somebody at Interpol about what you were doing. How did that one go?
 
 [01:36:05] David Race Bannon:  
-Well, my primary contact was always my friend, colleague, father figure, and enemy-all in one. My supervisor, Jacques Defere, and over the years, we spoke frequently about the work I was doing. And in 1989, the European Council became aware of the Archangel's existence. And in their meeting in 1989, they said that this organization, quote, was above the laws of any land and not legally accountable for its acts. And they insisted that Archangel be disbanded, or they would curtail funding from Interpol, and nothing is more powerful than pulling the purse strings. And so, over the course of two years, from 1989 to 1991, Archangel was slowly disbanded. However, after that, the assignments I had were either with truly legitimate law enforcement cooperation, or they continued to work in this rather shadowy type of assignment, although not under the auspices of Archangel.
+Well, my primary contact was always my friend, colleague, father figure, and enemy-all in one. My supervisor, Jacques Defferre, and over the years, we spoke frequently about the work I was doing. And in 1989, the European Council became aware of the Archangel's existence. And in their meeting in 1989, they said that this organization, quote, was above the laws of any land and not legally accountable for its acts. And they insisted that Archangel be disbanded, or they would curtail funding from Interpol, and nothing is more powerful than pulling the purse strings. And so, over the course of two years, from 1989 to 1991, Archangel was slowly disbanded. However, after that, the assignments I had were either with truly legitimate law enforcement cooperation, or they continued to work in this rather shadowy type of assignment, although not under the auspices of Archangel.
 
 [01:37:15] Art Bell:  
 Yeah, it may not be called Archangel now in Interpol and other agencies of our government. But is there any question in your mind whatsoever that we continue the same sort of work today?
@@ -1148,7 +1148,7 @@ Absolutely.
 But I understand the urge to tell all, or if not all, at least as much as you were able to. But, Doctor, then you know this sort of thing is still going on, and surely your book did that cause that particular cause some at least temporary harm, and I'm sure you thought that over, didn't you?
 
 [01:58:00] David Race Bannon:  
-I did, and at first, my Interpol supervisor of many years, Jacques Defere, was furious that I was writing this book and even tried to stop it himself. However, over time and prior to his death, he shared with me that he felt it was probably the right thing to do.
+I did, and at first, my Interpol supervisor of many years, Jacques Defferre, was furious that I was writing this book and even tried to stop it himself. However, over time and prior to his death, he shared with me that he felt it was probably the right thing to do.
 
 [01:58:20] Art Bell:  
 Do you ever worry that you yourself might be eliminated or cleaned away before you could get the book published?
@@ -1214,7 +1214,7 @@ Well, the two other North Korean agents had intended on escaping to North Korea.
 What got you out alive?
 
 [02:03:01] David Race Bannon:  
-In South Korea. I had worked for many years with a very close friend, who in the book is identified as E Hyung Jin, which is not his real name. He, working with Jacques Defere and Interpol and other international agencies, arranged what's called a spy swap. There was a known North Korean mole within the South Korean secret service.
+In South Korea. I had worked for many years with a very close friend, who in the book is identified as E Hyung Jin, which is not his real name. He, working with Jacques Defferre and Interpol and other international agencies, arranged what's called a spy swap. There was a known North Korean mole within the South Korean secret service.
 
 [02:03:24] Art Bell:  
 Yes.
@@ -1232,7 +1232,7 @@ It is, and I don't think I had any juice at all, Art. I think that it was that m
 Gotcha.
 
 [02:04:00] David Race Bannon:  
-and Jacques Defere with Interpol had the juice, and-
+and Jacques Defferre with Interpol had the juice, and-
 
 [02:04:02] Art Bell:  
 Well, it's still who you know.
@@ -1384,13 +1384,13 @@ No, not at all. I have found that there's been enough requests for another book 
 Meaning, race against time. In this case, meaning what?
 
 [02:21:05] David Race Bannon:  
-In this time, in this case, we're going to zoom forward in time to just last year and use the framework of everything that happened last year, leading to the death of my supervisor Jacques Defere, as he and I literally raced to acquire documentation to protect and guarantee the safety of myself and my family.
+In this time, in this case, we're going to zoom forward in time to just last year and use the framework of everything that happened last year, leading to the death of my supervisor Jacques Defferre, as he and I literally raced to acquire documentation to protect and guarantee the safety of myself and my family.
 
 [02:21:28] Art Bell:  
 Short of that documentation that you've got ready to go in the case of your untimely demise, no doubt, would you be dead now?
 
 [02:21:36] David Race Bannon:  
-I believe so. Yes. If it were not for the sacrifice of Jacques Defere and others who came to my aid, we wouldn't be having this conversation.
+I believe so. Yes. If it were not for the sacrifice of Jacques Defferre and others who came to my aid, we wouldn't be having this conversation.
 
 [02:21:46] Art Bell:  
 Is it at all dangerous that we are having this conversation?
