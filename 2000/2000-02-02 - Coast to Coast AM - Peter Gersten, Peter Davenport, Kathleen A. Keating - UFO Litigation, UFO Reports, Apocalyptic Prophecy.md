@@ -1875,7 +1875,7 @@ Father Martin and I talked extensively about possession, real serious possession
 Yes.
 
 [01:48:42] Art Bell:  
-The exorcist, I would say, and he talked to me about priests that had been killed during exorcisms. He talked to me about people who had been possessed by the devil or his agents. I don't know the devil, I guess, and battles that he had gone through. It was riveting stuff. Did he share any of that with you?
+The exorcist, I would say, and he talked to me about priests that had been killed during exorcisms. He talked to me about people who had been possessed by the devil or his agents. I don't know. The devil, I guess, and battles that he had gone through. It was riveting stuff. Did he share any of that with you?
 
 [01:49:07] Kathleen A. Keating:  
 He did. It's a scary thing because he you know he was in a tenuous situation.
