@@ -150,7 +150,13 @@ Well, we've been moving targets for the targets for years. That was stated back 
 Well, you're still talking to me about history, though. We're there now.
 
 [00:19:19] Caller 2 (Chris):  
-We're there now. Yeah, we need to. We need to just keep doing what we're doing. We're. I think we're doing mighty fine. The fact is that the numbers would compare. We have lost far less. You know, we're nowhere. It's not a Vietnam. It's not going to turn into a Vietnam. We just our guys are doing a great job, and I just I'm proud as punch. I'm tickled. Well, they are being from the military. Being from the military, that is that's my brotherhood, my family. That's my brotherhood.
+We're there now. Yeah, we need to. We need to just keep doing what we're doing. We're. I think we're doing mighty fine. The fact is that the numbers would compare. We have lost far less. You know, we're nowhere. It's not a Vietnam. It's not going to turn into a Vietnam. We just our guys are doing a great job, and I just I'm proud as punch. I'm tickled.
+
+[00:19:41] Art Bell:  
+Well, they are doing a great job.
+
+[00:19:42] Caller 2 (Chris):  
+Being from the military. Being from the military, that is that's my brotherhood, my family. That's my brothers and sisters.
 
 [00:19:47] Art Bell:  
 We have the best military in the world. Period. There's no even argument about that. But there can be legitimate argument about the orders that they are given. And I don't know that Iraq was a wise war for the United States. I tend to think not. But again, I would much rather focus on the fact that we are there now, and how we change the dynamic. I don't agree with this caller that it is at all satisfactory to. We're just doing great and just keep doing what we're doing. Well, what we're doing right now is getting picked off a lot, right? Daily accounts, maybe not the numbers of Nam right now, but daily accounts of death, and it's all meaningful. So we need to change the dynamic, turn the tables somehow on the people who hide behind women, children, and buildings, and get them before they get us. That's war.
@@ -2037,7 +2043,7 @@ B I-
 Do the wild thing at 775-727-1295.
 
 [02:16:02] Art Bell:  
-I don't think we are. We're going to omit that. Thank you. But I would like Roger to ask you whether you think that this is an irreversible road that we're now going down, that our freedoms will end up being totally eroded at some point because of the perceived or real threat. I don't know. I mean, I do. There is a threat to this country, Roger. There's no question about that. There is. But is there some? Do you think there's some grand conspiracy to make that threat into more than it is, or to use it to actually turn America into a totalitarian type state?
+I don't think we are. We're going to omit that. Thank you. But I would like, Roger, to ask you whether you think that this is an irreversible road that we're now going down, that our freedoms will end up being totally eroded at some point because of the perceived or real threat. I don't know. I mean, I do. There is a threat to this country, Roger. There's no question about that. There is. But is there some? Do you think there's some grand conspiracy to make that threat into more than it is, or to use it to actually turn America into a totalitarian type state?
 
 [02:16:53] Roger Tolces:  
 Well, I think there is a general new world order plan where the international corporations will get rid of individual governments and constitutions and try to regulate everything from a corporate status. But in this country, the power for the government is derived from the people, and the people need to wake up and remember that that's the case, and that these people are their public servants, and they just better they better get with making sure that these freedoms aren't crushed.

@@ -318,7 +318,7 @@ Exactly, exactly. And we also talked to experts at Boeing and at. We talked to a
 Yes.
 
 [01:03:03] Ben Chertoff:  
-Right there, and the consensus was: Why would you want to do that? And B, it would be a real pain to do that, and you'd have to re-engineer the plane. I mean, I think one of our experts had said, you know, it's not just like you know throwing a suitcase in the trunk. You have to; these planes are very light. They're very highly engineered, and to hang something heavy off the bottom of the plane would take an enormous amount of restructuring of the actual wing.
+Right there, and the consensus was: Why would you want to do that? And B, it would be a real pain to do that, and you'd have to re-engineer the plane. I mean, I think one of our experts had said, you know, it's not just like you know throwing a suitcase in the trunk. You have to; these planes are very light. They're very highly engineered, and to hang something heavy off the bottom of the plane would take an enormous amount of restructuring of the actual wing and the undercarriage.
 
 [01:03:28] Art Bell:  
 Even so, all of that said, your experts said, "Uh-uh." Here's the evidence. Here's the photograph. It wasn't. There's no pod there. There's no missile there. There's nothing. It's just a plane.

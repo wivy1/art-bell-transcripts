@@ -914,7 +914,7 @@ Well, I think, from what I can understand myself, what would happen was most it 
 It is. Yes.
 
 [01:41:34] Steven Starr:  
-And that's why I think that's why I resent when we get feedback from the White House saying, you know, we went, I didn't, but some of the people in a group I work with, PSR, went and talked to John Holdren, Obama's advisor, shortly after Obama was first elected, and they were told that well, we think that if the prompt effects of nuclear war don't prevent war from happening, then the long long-term effects aren't really that important. Well, they certainly are important. For example, if you live in a country that's not involved in the war, it's not even in the target area, but all your people are going to starve to death as a result.
+And that's why I think that's why I resent when we get feedback from the White House saying, you know, we went, I didn't, but some of the people in a group I work with, PSR, went and talked to John Holdren, Obama's advisor, shortly after Obama was first elected, and they were told that, "Well, we think that if the prompt effects of nuclear war don't prevent war from happening, then the long-term effects aren't really that important." Well, they certainly are important. For example, if you live in a country that's not involved in the war, it's not even in the target area, but all your people are going to starve to death as a result.
 
 [01:42:12] Art Bell:  
 Yeah, was going to actually be my next question. You recall the movie on the beach, right? Of course.

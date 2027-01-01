@@ -9,7 +9,7 @@ From the high desert and the great American Southwest, I bid you all a gracious 
 
 I've got a bit of a bulletin for you this morning. Those of you who follow these things, this came by fax. Reliable sources indicate that Red Beckman, one of the founders of FIJA, was jumped this morning by local sheriff SWAT teams, removed from his 15-acre ranch, personal effects taken from the dwelling to ostensibly be stored at Red's expense. As a matter of fact, I talked to one of the people earlier who's going to be guarding some of his belongings, and the house was bulldozed. No shots fired. Red and his wife apparently taken by the sheriff, then released. They're at a motel at the moment and not incarcerated. So there you have it. Red, they've made their move on Red Beckman. In Montana, and also, of course, with Linda Thompson's recent call for a call to arms, I guess it is. And it may be that David Aikman is or is not familiar with what she's doing. Linda Thompson, who produced the videotape "Waco: The Big Lie," has incredibly, in fact, on this program, called for men, women, everybody, I suppose, with guns to form up September 19th to go to Washington. She's issued a second Declaration of Independence. She has made demands. There is an ultimatum she's issued to our lawmakers, and she has said that she will go to Washington and arrest the Congress people who have not conformed to this ultimatum, and those found guilty will be hung.
 
-And so, in view of that, the IRS moves the Red Beckman news this morning. I think that a discussion of this fictional account of America's next civil war might have just a little bit more basis in reality than it otherwise would.
+And so, in view of that, the IRS moves, the Red Beckman news this morning, I think that a discussion of this fictional account of America's next civil war might have just a little bit more basis in reality than it otherwise would.
 
 And here is David Aikman. Let's talk with him, David Aikman. Do you hear me? Well, that's not a good beginning. Let's try this again. David Aikman, now do you hear me? Hello, David. Hello, Dave. Not a good beginning. David, are you there? Well, I wonder what happened. David, where have you gone? David Aikman was supposed to be right there. Of course, supposed to be is not always the way that it works out. So I'll tell you what we'll do. We'll hang this up and redial.
 
@@ -1229,7 +1229,7 @@ I don't think he's going to be to get a presidential pardon. I think there'll be
 Even that's going to smell pretty bad.
 
 [01:21:46] David Aikman:  
-Well, it will. But the curious thing is, nobody wants Rostenkowski, however heinous his alleged activities may have been. Nobody wants him out of commission because he's absolutely central to getting a whole bunch of business done in the Congress this year,
+Well, it will. But the curious thing is, nobody wants Rostenkowski-however heinous his alleged activities may have been-nobody wants him out of commission because he's absolutely central to getting a whole bunch of business done in the Congress this year,
 
 [01:22:04] Art Bell:  
 Like the health care program.

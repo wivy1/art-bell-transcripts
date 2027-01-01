@@ -354,7 +354,7 @@ Well, they're not. They're finding things that are a little more ambiguous than 
 Right.
 
 [00:43:50] Stan Tenen:  
-The trouble is that the Hebrew is ambiguous. It may not say assassin will assassinate. It may say Yitzhak Rabin will assassinate someone else. I've seen rabbinic forums where this is being discussed. So even though I don't have great expertise in the Hebrew language, I know that unless there's no vowels present when they take these patterns, unless you vowelize them, you can't read them unambiguously. So in many cases, such the one with regarding Rabin, they really aren't finding anything at all, and you certainly couldn't find it before it happened.
+The trouble is that the Hebrew is ambiguous. It may not say assassin will assassinate. It may say Yitzhak Rabin will assassinate someone else. I've seen rabbinic forums where this is being discussed. So even though I don't have great expertise in the Hebrew language, I know that unless - there's no vowels present when they take these patterns - unless you vowelize them, you can't read them unambiguously. So in many cases, such the one with regarding Rabin, they really aren't finding anything at all, and you certainly couldn't find it before it happened.
 
 [00:44:21] Art Bell:  
 So you're saying, in order-

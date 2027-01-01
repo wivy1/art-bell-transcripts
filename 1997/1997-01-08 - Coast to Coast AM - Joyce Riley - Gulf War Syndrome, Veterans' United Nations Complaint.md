@@ -12,7 +12,7 @@ And again, this morning, we're going to take a look, along with a couple of othe
 I want to remind you that Friday night, Dr. Barry Taff, principal investigator on the case that became The Entity is going to be here. He does a very powerful presentation on that and other cases, and we've got photographs from that case, the real one, on the website. I suggest you take a look between now and then. That would be of course www.artbell.com, www.artbell.com. So in a moment, Joyce Riley.
 
 [00:02:27] Art Bell:  
-All right, from Houston, Texas, here comes Joyce Riley. Joyce Riley treated Gulf War veterans. She disagrees mightily with the federal government, which just Tuesday said there is no any or there is no such specific cause of whatever it is that is being called the Gulf War illness, but stress was a major factor. They think stress, stress that then came home and infected family members. At any rate, from Houston here is Joyce Riley, a nurse, a captain, and now in civilian life and probably in a lot of trouble. How are you doing, Joyce?
+All right, from Houston, Texas, here comes Joyce Riley. Joyce Riley treated Gulf War veterans. She disagrees mightily with the federal government, which just Tuesday said there is no any or there is no such specific cause of whatever it is that is being called the Gulf War illness, but stress was a major factor, they think. Stress. Stress that then came home and infected family members. At any rate, from Houston here is Joyce Riley, a nurse, a captain, and now in civilian life and probably in a lot of trouble. How are you doing, Joyce?
 
 [00:03:16] Joyce Riley:  
 I'm doing fine, thank you, sir.

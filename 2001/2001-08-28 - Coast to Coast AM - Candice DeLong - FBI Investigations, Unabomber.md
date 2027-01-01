@@ -1241,7 +1241,7 @@ Yeah, and so in this letter, he said, he wrote the letter in 1992, and he said, 
 Right.
 
 [01:09:18] Candice DeLong:  
-And he said in that letter, "I've been under extreme stress since 19." Turn off. I've been under extreme stress since 19. I've been under extreme stress the last five years. Five years prior to 1992 was when he was seen placing a bomb down behind a computer store in Utah, and was seen by someone, and the composite sketch of the Unabomber became famous to America.
+And he said in that letter, "I've been under extreme stress since 19-" Turn off. "I've been under extreme stress since 19- I've been under extreme stress the last five years." Five years prior to 1992 was when he was seen placing a bomb down behind a computer store in Utah, and was seen by someone, and the composite sketch of the Unabomber became famous to America.
 
 [01:09:46] Art Bell:  
 Did you read his manifesto?
@@ -2675,7 +2675,7 @@ You know, this was all over the news. There was no hiding this from kids.
 And you couldn't make that case.
 
 [02:23:38] Candice DeLong:  
-We made, we identified, apprehended, and convicted the extortionist. And for very compelling reasons, which you're going to have to read my book to find out. We definitely were can absolutely convince that man was also responsible for the Tylenol murders, and not just because we had a hunch. Very compelling reasons, which I list in the book, and at his sentencing hearing for the extortion, the United States Attorney for the Northern District of Chicago, testified, explained to the jury and the judge why we also believed he was responsible for the seven Tylenol murders, and he did take a very hit. But you know, all we could get him on was the extortion, and he was sentenced to 20 years, which was the maximum. He got out in seventeen, and he was paroled.
+We made, we identified, apprehended, and convicted the extortionist. And for very compelling reasons, which you're going to have to read my book to find out. We definitely were con- absolutely convinced that man was also responsible for the Tylenol murders, and not just because we had a hunch. Very compelling reasons, which I list in the book, and at his sentencing hearing for the extortion, the United States Attorney for the Northern District of Chicago, testified, explained to the jury and the judge why we also believed he was responsible for the seven Tylenol murders, and he did take a very hit. But you know, all we could get him on was the extortion, and he was sentenced to 20 years, which was the maximum. He got out in seventeen, and he was paroled.
 
 [02:24:27] Art Bell:  
 Wow.

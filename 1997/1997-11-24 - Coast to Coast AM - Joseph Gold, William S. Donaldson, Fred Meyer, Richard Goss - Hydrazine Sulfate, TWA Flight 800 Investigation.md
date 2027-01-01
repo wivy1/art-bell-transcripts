@@ -1318,7 +1318,7 @@ Second, you mentioned that you thought the missile was an Iranian AIM-XXX Phoeni
 No, no, no, no. He said he used that as an example of one that would have worked.
 
 [02:19:14] William S. Donaldson:  
-Right. It is a real possibility of a threat. In other words, they- we sold the- when the Shah of Iran was still in power, he bought many F-14s from production, and we sold them the missile. That missile is an air-to-air missile, but it can be relatively easily converted to a surface-firing missile. It was considered by the Navy back in the '70s to do that as a point defense weapon.
+Right. It is a real possibility of a threat. In other words, they- we sold the- when the Shah of Iran was still in power, he bought many F-14s from production, and we sold them the missile. That missile is an air-to-air missile, but it can be relatively easily converted to a surface-firing missile and, in fact, was considered by the Navy back in '70 to do that as a point defense weapon.
 
 [02:19:42] Caller 3 (Ralph):  
 But it would have to be modified because, as you said, it's an over-the-horizon air-to-air missile. Is there any evidence that they have converted a Phoenix to ground-to-air?

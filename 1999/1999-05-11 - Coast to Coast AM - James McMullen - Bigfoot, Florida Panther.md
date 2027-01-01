@@ -61,7 +61,7 @@ Excuse me, sir. But if that was true, just out of curiosity, why would Nostradam
 Good question. I don't know. You'd have to ask him in the later life.
 
 [00:07:05] Art Bell:  
-I mean, I'm not knocking your prophecy. You understand, but I'm you know.
+I mean, I'm not knocking your prophecy group, you understand, but I'm you know.
 
 [00:07:08] Caller 2:  
 I don't know. I can only tell you what we've been told to spread the message of. It's going to happen in Fort Worth and Trinity Park. We've been having it for the last two years.

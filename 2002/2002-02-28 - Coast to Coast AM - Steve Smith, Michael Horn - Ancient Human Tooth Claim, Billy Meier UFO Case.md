@@ -1097,7 +1097,19 @@ I heard on NPR radio a scientific report announcing that there was a discovery t
 I've seen the article.
 
 [01:25:45] Michael Horn:  
-Yep. And I mean, this is the kind of thing that people who just want to debunk-they have got to understand. They better do this. They better do this research before they debunk. Please, there's 400 and some pages in And Yet They Fly. They will find stuff in here that will curl their hair, and we've got plenty here to go. Let me give you. Can I give you one other one?
+Yep. And I mean, this is the kind of thing that people who just want to debunk-they have got to understand.
+
+[01:25:52] Art Bell:  
+They better do this.
+
+[01:25:52] Michael Horn:  
+It's deep.
+
+[01:25:53] Art Bell:  
+They better do this research before they debunk.
+
+[01:25:56] Michael Horn:  
+Please, there's 400 and some pages in And Yet They Fly. They will find stuff in here that will curl their hair, and we've got plenty here to go. Let me give you. Can I give you one other one?
 
 [01:26:09] Art Bell:  
 Yes.
