@@ -321,7 +321,7 @@ Right now, I can hear you.
 Okay, evidently I lost my glasses.
 
 [00:20:10] Carol Van Deusen (recording):  
-Ron, cut him down. You gotta cut him down if you can't see. Cut him down.
+Ron, cut 'em- Larry, cut 'em down! You gotta come down if you can't see! Cut 'em down!
 
 [00:20:14] Larry Walters (recording):  
 I've got my other glasses. I can see perfectly. Don't worry.
@@ -437,13 +437,13 @@ Yes, I can read you, over.
 [00:23:13] Carol Van Deusen (recording):  
 You have to, you have to keep talking. I mean, just constantly talk for me when we stop, okay?
 
-[00:23:21] Ground crew member (recording):  
+[00:23:21] Unknown Speaker 1 (recording):  
 Larry, what's under you right now?
 
 [00:23:24] Larry Walters (recording):  
 Okay, I can. I'm moving away from Marineland, from Palos Verdes or whatever. I'm moving away from the tower, and what's directly under me is fog. And I can see the ocean, but I am moving slightly away from it. So I'm picking up an easterly wind current, over.
 
-[00:23:42] Ground crew member (recording):  
+[00:23:42] Unknown Speaker 1 (recording):  
 Okay. As soon as you get over some level terrain, come on and start descending.
 
 [00:23:51] Carol Van Deusen (recording):  
