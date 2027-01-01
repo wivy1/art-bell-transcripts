@@ -573,7 +573,7 @@ Yeah.
 You're staying steady up around two to three to four units now. Yeah.
 
 [00:27:14] Bruce Englund (recording):  
-Each one of these trees is facing in a blast, what we assume is a landing site. All have an abrasion facing in the same direction towards the center.
+Each one of these trees that face into the blast, what we assume is a landing site, all have an abrasion facing in the same direction towards the center.
 
 [00:27:24] Charles Halt (recording):  
 See anything? Let's go around the circle here. Turn it back down here.

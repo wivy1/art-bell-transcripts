@@ -250,7 +250,7 @@ Yeah.
 What do you think happened to this airplane?
 
 [00:31:19] Caller 3 (Doug):  
-Well, the way I see it, I believe Hoagland's correct. I believe it was a modern, at the worst, a new. And if it were fired from a boat, as the airplane began to accelerate, it's doing about 450 miles an hour. The missile has the capability of about Mach 2,
+Well, the way I see it, I believe Hoagland's correct. I believe it was a modern, at the worst, a new Stinger. And if it were fired from a boat, as the airplane began to accelerate, it's doing about 450 miles an hour. The missile has the capability of about Mach 2,
 
 [00:31:42] Art Bell:  
 Right?

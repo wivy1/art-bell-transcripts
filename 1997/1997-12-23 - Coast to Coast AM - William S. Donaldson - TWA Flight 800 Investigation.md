@@ -416,13 +416,19 @@ Right.
 Which was lined out for some unknown reason.
 
 [00:35:32] William S. Donaldson:  
-Well, they were handing out the media flight data recorder. Right, they were handing the-
+Well, they were handing [unclear: it] to the media.
+
+[00:35:33] Art Bell:  
+Of the flight data- flight data recorder.
+
+[00:35:35] William S. Donaldson:  
+Right, they were handing the-
 
 [00:35:36] Art Bell:  
-Was it lined out in such a way that they intended for you not to be able to read it, or was it lined out in such a way? Do you believe it's legible if you look at it closely?
+Was it lined out in such a way that they intended for you not to be able to read it, or was it lined out in such a way? Do you believe that-
 
-[00:35:48] William S. Donaldson:  
-But remember, they're handing this out to reporters, and reporters would go down and say, "What? How come this last line's so screwed up?" I don't think they wanted reporters to ask the questions. Okay. In fact, I'm led to believe that last line is not lined out on the internet. When they posted the stuff on the internet,
+[00:35:45] William S. Donaldson:  
+It's legible if you look at it closely, but remember, they're handing this out to reporters, and reporters would go down and say, "What? How come this last line's so screwed up?" I don't think they wanted reporters to ask the questions. Okay. In fact, I'm led to believe that last line is not lined out on the internet. When they posted the stuff on the internet,
 
 [00:36:07] Art Bell:  
 Right.

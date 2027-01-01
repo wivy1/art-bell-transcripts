@@ -878,7 +878,7 @@ Okay.
 Is it a fusion reaction?
 
 [00:56:22] David Adair:  
-Right, it's a fusion reaction. You collide with the particles accelerators. You can collide deuterium and tritium together,
+Right, it's a fusion reaction. You collide- with the particles accelerators, you can collide deuterium and trianium together,
 
 [00:56:31] Art Bell:  
 And so you get a fusion reaction. And you hold it all in a containment with electromagnetics.
@@ -1820,7 +1820,7 @@ And I worked with a professor, with a doctor, was a research at Standard Oil of 
 Oh, gotcha.
 
 [02:06:29] Caller 1:  
-The research lab was in Whiting, Indiana, at the time. Doctor R. E. Proops. He was working only as a front for Standard Oil to exchange business exchange industrial secrets. He was German. He worked on the atomic bomb in Germany.
+The research lab was in Whiting, Indiana, at the time. Doctor R. E. Proops. He was working only as a front for Standard Oil to exchange business- to exchange industrial secrets. He was German. He worked on the atomic bomb in Germany.
 
 [02:06:51] David Adair:  
 Sounds familiar.
