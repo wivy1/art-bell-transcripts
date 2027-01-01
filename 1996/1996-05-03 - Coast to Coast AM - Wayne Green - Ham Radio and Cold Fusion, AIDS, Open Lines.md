@@ -2864,7 +2864,7 @@ On that water thing, there's a book that everybody ought to read. You included.
 All right.
 
 [02:03:29] Wayne Green:  
-Have you read Your Body's Many Cries for Water by Bat Mangaldi?
+Have you read Your Body's Many Cries for Water by Batmanghelidj?
 
 [02:03:33] Art Bell:  
 I have not.

@@ -2288,13 +2288,13 @@ A lot of bunk.
 Especially saying that your name is in there. If it's in there, someone else put it in there besides God. And I also think thinking out of the box, which I've always been out of the box, that this attack on the World Trade Center was an inside job, and this scare tactic about the anthrax.
 
 [01:51:35] Art Bell:  
-Well, what do you mean? Let's one thing at a time. Inside job by who? What do you mean?
+Well, what do you mean? Let's one thing at a time. Inside job by who? What do you mean? The government, the airlines?
 
 [01:51:41] Caller 19:  
-By the government, the airlines. Our good government.
+By our government. Our good government.
 
 [01:51:43] Art Bell:  
-Our own government did this to us.
+Our own government did this to us?
 
 [01:51:44] Caller 19:  
 Yes, and the anthrax is just another scare, controlled chaos, so that they can use the atomic bomb or whatever kind of bomb give them that excuse. And these 25,000 people that Kathleen is talking about that escaped the World Trade Center bombing, they had some inside knowledge. It wasn't from God; it was from another source.

@@ -2021,7 +2021,7 @@ Well, without getting into gruesome and horrible details about how she was murde
 An investigative tool.
 
 [01:50:46] Candice DeLong:  
-Right. 95% of the time, approximately 95% of the time, a child under 10 years old dies of blunt force trauma to the head in their own home. The killer was an adult primary caretaker. Who are the primary caretakers of adult? Usually, mom, dad, and or adult babysitter. What we know about children? Wait, okay. First of all, what you are looking at when you have a child under 10 years old killed in their own home and they died of a skull fracture,
+Right. 95% of the time, approximately 95% of the time a child under 10 years old dies of blunt force trauma to the head in their own home, the killer was an adult primary caretaker. Who are the primary caretakers of adult? Usually, mom, dad, and or adult babysitter. What we know about children? Wait, okay. First of all, what you are looking at when you have a child under 10 years old killed in their own home and they died of a skull fracture,
 
 [01:51:21] Art Bell:  
 Right?

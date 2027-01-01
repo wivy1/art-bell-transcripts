@@ -2699,7 +2699,7 @@ Yeah, the getting into that is an altered state. It's known as merging.
 It's absolutely an altered state, and you know you already mentioned you use music in feedback portion of what you do.
 
 [02:15:48] James V. Hardt:  
-Music helps you stop thinking. It stops discursive thinking. There are five hallmarks of the mystical experience. They are intense realness, unusual sensation, three transcendent phenomena, things that come to you from beyond the realm of the senses, the experience of unity or oneness, this merging you were talking about, and the fifth one is ineffability or unable to be adequately described in words. And all of those occur with regularity in this training.
+Music helps you stop thinking. It stops discursive thinking. There are five hallmarks of the mystical experience. They are intense realness, unusual sensation, three: trans-sensate phenomena, things that come to you from beyond the realm of the senses, the experience of unity or oneness, this merging you were talking about, and the fifth one is ineffability or unable to be adequately described in words. And all of those occur with regularity in this training.
 
 [02:16:20] Art Bell:  
 Is there anything about what you do, doctor, that might eventually offer us real proof about whether what we're experiencing when we're having a mystical experience is a product of our mysterious, wonderful brains, or whether there is actually an exterior force either being sensed, communicated with, or existent?

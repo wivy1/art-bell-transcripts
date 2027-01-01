@@ -5,7 +5,7 @@
 **Topics:** UFOs, Nuclear Missile Shutdowns  
 
 [00:00:00] Art Bell:  
-From the high desert in the great American Southwest, I bid you all good evening or good morning, as the case may be, and welcome to the best in live overnight talk radio. From the Tahitian Hawaiian island chains in the West, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north well to the pole, and worldwide on the internet, this is Coast to Coast AM. Hello, everybody. Lots of stuff going on. I'm going to interview a man that was on Dreamland and was interviewed by Linda Moulton Howe yesterday, and it is a most remarkable hair-raising story. This man was a military officer down about 40 feet in a launch cubicle. We'll find out what they're really called here. At any rate, he's got a story to tell that is absolutely amazing. You know, the armed services have always said the U.S. government has set back after Project Blue Book, and after just about, well, I don't know how many years of investigation of UFOs, the official statement has always been that UFOs represent no threat to United States national security. I'm not so sure that is a true statement, and we will explore it shortly. Now, to Robert Salas. Robert, are you there?
+From the high desert in the great American Southwest, I bid you all good evening or good morning, as the case may be, and welcome to the best in live overnight talk radio. From the Tahitian Hawaiian island chains in the West, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north well to the pole, and worldwide on the internet, this is Coast to Coast AM. Hello, everybody. Lots of stuff going on. I'm going to interview a man that was on Dreamland and was interviewed by Linda Moulton Howe yesterday, and it is a most remarkable hair-raising story. This man was a military officer down about 40 feet in a launch cubicle. We'll find out what they're really called here. At any rate, he's got a story to tell that is absolutely amazing. You know, the armed services have always said, the U.S. government has said, in fact, after Project Blue Book, and after just about, well, I don't know how many years of investigation of UFOs, the official statement has always been that UFOs represent no threat to United States national security. I'm not so sure that is a true statement, and we will explore it shortly. Now, to Robert Salas. Robert, are you there?
 
 [00:01:29] Robert Salas:  
 Yes, I am.
@@ -248,7 +248,7 @@ Right.
 All right. What exactly happened? Were you in the middle of a shift, or where were you?
 
 [00:08:50] Robert Salas:  
-Right. This was toward the end of our shift in the morning, and I got one one call first from my topside guards that he'd seen UFOs or or lights, very strange lights up above the launch control facility there, and others had seen them and they'd been watching them for a while.
+Right. This was toward the end of our shift in the morning, and I got one one call first from my topside guard, said he'd seen UFOs or or lights, very strange lights up above the launch control facility there, and others had seen them and they'd been watching them for a while.
 
 [00:09:12] Art Bell:  
 In other words, that was when they say above launch control, there would have been a perimeter to the base itself, and so this would have been within the perimeter of the base.

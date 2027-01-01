@@ -251,7 +251,7 @@ pressure is-
 I said you're liable to get yourself killed.
 
 [00:27:30] Caller 3 (Jimmy Joe) (recording):  
-Well, we'll get up there in a few minutes, John. We're just going to see what's going to happen because this is a... I've got red crosses painted on this baby, and I got "Hospital" on it. See, and maybe they're going to think that I'm on some kind of a mercy flight, and I'm just off course, and I've got the radios cut off. So you can have radio failure, don't you know? And so I'm going to hold this thing steady here, about around six, five, sixty-eight hundred feet.
+Well, we'll get up there in a few minutes, and we're just going to see what's going to happen because this is a... I've got red crosses painted on this baby, and I got "Hospital" on it. See, and maybe they're going to think that I'm on some kind of a mercy flight, and I'm just off course, and I've got the radios cut off. So you can have radio failure, don't you know? And so I'm going to hold this thing steady here, about around six, five, sixty-eight hundred feet.
 
 [00:27:58] Art Bell (recording):  
 Why are you doing this? Why are you doing this?

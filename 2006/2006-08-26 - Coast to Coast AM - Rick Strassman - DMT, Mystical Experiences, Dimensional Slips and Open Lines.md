@@ -684,7 +684,7 @@ She's talking to her sister in Biñan right now.
 I see.
 
 [01:06:27] Caller 9 (William):  
-But what I wanted to talk to you about a couple weeks ago, you had someone on that was talking about the CEDA program, and I finished in engineering years and years ago. And lately, in the last couple of years, I've been trying to do a lot of research on anti-gravity and free energy, and gotten more or less involved in the same types of things that you're involved in.
+But what I wanted to talk to you about a couple weeks ago, you had someone on that was talking about the SETA program, and I finished in engineering years and years ago. And lately, in the last couple of years, I've been trying to do a lot of research on anti-gravity and free energy, and gotten more or less involved in the same types of things that you're involved in.
 
 [01:06:52] Art Bell:  
 Well, all right. If you've done that much research, have you actually found anybody with a sustainable claim to free energy? Have you actually found anybody able to demonstrate either free energy or even an even - nice even return?

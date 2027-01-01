@@ -1076,10 +1076,10 @@ But wait a minute, you're saying this means we don't own the moon?
 Certainly not. And the Soviet Union, by the way, had gone there before we had. Something that most Americans have now forgotten. There was no Soviet cosmonaut aboard, but they did have a craft that got there before we did.
 
 [01:42:55] Art Bell:  
-Probably planted a little flag. They might have.
+Probably planted a little flag.
 
-[01:42:58] Richard Berendzen:  
-Who knows? And of course, they were the first to Venus, and we were the first to Mars. But we don't own any of those things with respect to terraforming, I suspect a modified general form of that definitely will occur. I was asked by NASA headquarters a few years ago to come in and work on the space plans for the United States off into the twenty first century, and I can tell you we have in the files detailed plans of how to build space colonies on the on Mars, on asteroids, on the Moon, and elsewhere, and how to use indigenous material. You know, the main cost is getting the material there, just the weight of lifting it and transporting it. And one of the things that you desperately need, of course, is water.
+[01:42:57] Richard Berendzen:  
+They might have. Who knows? And of course, they were the first to Venus, and we were the first to Mars. But we don't own any of those things with respect to terraforming, I suspect a modified general form of that definitely will occur. I was asked by NASA headquarters a few years ago to come in and work on the space plans for the United States off into the twenty first century, and I can tell you we have in the files detailed plans of how to build space colonies on the on Mars, on asteroids, on the Moon, and elsewhere, and how to use indigenous material. You know, the main cost is getting the material there, just the weight of lifting it and transporting it. And one of the things that you desperately need, of course, is water.
 
 [01:43:42] Art Bell:  
 Yes.

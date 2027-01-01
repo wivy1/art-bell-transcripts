@@ -2862,7 +2862,7 @@ Hello, Owen. How are you?
 Not too bad. Now I just called two minutes from the end because I want to say that thing. But you know, you talked about the parents that that choose not to have children, and I like that argument. But there's always, you know, if you're infertile, you know, does that mean you're not allowed to get married?
 
 [02:31:32] Art Bell:  
-Well, I know there was a day I believe where infertile women had their heads chopped off.
+Well, I don't know. There was a day I believe where infertile women had their heads chopped off.
 
 [02:31:38] Caller 30 (Owen):  
 Well, go to China,

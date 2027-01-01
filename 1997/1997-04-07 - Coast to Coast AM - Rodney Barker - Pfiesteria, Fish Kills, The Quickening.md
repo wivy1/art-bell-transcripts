@@ -716,7 +716,7 @@ No.
 Well, of course, it's salt water. You would drink.
 
 [00:51:16] Rodney Barker:  
-No, but you know, they're talking about because of the population expansion of a thing called the global transport. There of using waters from the noose that is heavily polluted and treating it and coming and turning into drinking water.
+No, but you know, they're talking about because of the population expansion of a thing called the Global TransPark there, of using waters from the Neuse that is heavily polluted and treating it and coming and turning into drinking water.
 
 [00:51:29] Art Bell:  
 How does it get? How does? How do we know it's airborne?

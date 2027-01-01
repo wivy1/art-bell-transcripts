@@ -3329,7 +3329,7 @@ I it looked like I don't know, it was like a cross of a of hieroglyphics and an 
 Yes.
 
 [03:23:47] David Adair:  
-There was emblems like that, but boy, I tell you what, that those markings saved my bacon in Washington. I forgot to tell you that they were testifying the other witnesses, and I thought, boys, nobody's had hardware contact, and I thought, man, I know what a turkey feels like at Thanksgiving, because I was the only one that had hardware contact at that time. And what happened was a lawyer got up to testify, and he was an encryption officer in 1960, and they gave him three pieces of metal as commanding officers, and said that this is from a down UFO. And so this guy's attorney under oath. Now you think about this.
+There was emblems like that, but boy, I tell you what, that those markings saved my bacon in Washington. I forgot to tell you that they were testifying the other witnesses, and I thought, boys, nobody's had hardware contact, and I thought, man, I know what a turkey feels like at Thanksgiving, because I was the only one that had hardware contact at that time. And what happened was a lawyer got up to testify, and he was an encryption officer in 1960, and they gave him three pieces of metal-his commanding officers-and said that this is from a down UFO. And so this guy's an attorney under oath. Now you think about this. This lawyer-
 
 [03:24:25] Art Bell:  
 Real quick, we're running out of time.
