@@ -503,7 +503,7 @@ That's the music.
 And when you call tonight, you might remember I had it on too.
 
 [00:26:44] Art Bell:  
-Oh well, fine. Then I'm going to answer your question. But you're. Let me say this. There was not very long ago. There was an article done about me that was passed about all over the internet that said that I'm black ops. I am Black Ops, and that what happens with me and my show is no accident. That a lot of my guests do not or do come to public harm or harm, but I never do. And suggested that I am Black Ops myself. Now I can imagine with the way you feel about my theme song, that you might imagine the same thing. Do you?
+Oh well, fine. Then I'm going to answer your question. But you're. Let me say this. There was not very long ago. There was an article done about me that was passed about all over the internet that said that I'm black ops - I am Black Ops - and that what happens with me and my show is no accident, that a lot of my guests do not - or do come to public harm or harm, but I never do, and suggested that I am Black Ops myself. Now I can imagine with the way you feel about my theme song, that you might imagine the same thing. Do you?
 
 [00:27:29] Bruce Wallace:  
 No, not really. It's something that you have to flash on for a second. But there's, but then at the same time you can be manipulated and wind up with that theme song somehow without knowing why you chose it.
