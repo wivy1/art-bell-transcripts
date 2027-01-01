@@ -800,7 +800,7 @@ That's true.
 Therefore, is science a blessing as well as a great danger for us? Is there a danger in the path we're on right now, scientifically?
 
 [01:13:51] Elizabeth Clare Prophet:  
-Well, for one thing, we don't know. But what scientists of Atlantis were already cloning before Atlantis sank.
+Well, for one thing, we don't know but what scientists of Atlantis were already cloning before Atlantis sank.
 
 [01:13:59] Art Bell:  
 That's true.

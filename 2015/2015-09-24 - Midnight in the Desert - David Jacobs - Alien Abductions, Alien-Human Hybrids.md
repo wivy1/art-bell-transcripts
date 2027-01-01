@@ -1137,10 +1137,16 @@ Wow.
 Having said that, there are what I call independent hubrids who move in alone into apartments. They have to learn about what a family is. You got to remember, they have no mother or father that they know of. They have no siblings that they know of. They don't know how old they are. They don't know about aunts and uncles and cousins. And they don't know if and if they do know, they don't know what part they have in a family. They don't know any of. They learn all that from abductees. And if they say they could probably eventually learn to say something, well, I'm an orphan and I was raised in an orphan asylum until I, you know, until I was older or something. I'm sure that they'll figure out something to say that the abductees will tell them what to say if that ever comes up, but it's an interesting question and I don't know the absolute answer to it but it seems to me that it's going to be easy to overcome.
 
 [02:01:10] Art Bell:  
-I'm not sure any of this is going to be easy to overcome. I mean that for them maybe, but I almost don't see a way out of this. If what you say is true, then maybe the lady who said we're cooked has it right. We're cooked.
+I'm not sure any of this is going to be easy to overcome.
+
+[02:01:15] David Jacobs:  
+I mean for them. For them.
+
+[02:01:15] Art Bell:  
+I mean that for them maybe, but I almost don't see a way out of this. If what you say is true, then maybe the lady who said we're cooked has it right. We're cooked.
 
 [02:01:27] David Jacobs:  
-Yeah, that's a pretty good phrase. I tend to think that there's a chapter at the end of the book which is a speculative chapter, and one of the questions that I ask is: Are we the first planet ever to have this happen to you know? Are we numero uno, number one?
+Yeah, that's a pretty good phrase. I tend to think that. There's a chapter at the end of the book which is a speculative chapter, and one of the questions that I ask is: Are we the first planet ever to have this happen to you know? Are we numero uno, number one?
 
 [02:01:47] Art Bell:  
 Do you have an answer to that?

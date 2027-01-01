@@ -1343,7 +1343,7 @@ Well-
 I'm sure you'd be able to see it with the naked eye.
 
 [01:15:53] Whitley Strieber:  
-It's not clear that the Hale-Bopp comet is going to be that big. Remember, it's going to be very far away. We'll know by about January the 15th if you can see the comet with a tail with the naked eye on the eastern horizon, about 12 degrees above the eastern horizon, about an hour before dawn by January the 15th, then you will be able to see it with the naked eye through April.
+It's not clear that the Hale-Bopp comet is going to be that big. Remember, it's going to be very far away. We'll know by about January the 15th. If you can see the comet with a tail with the naked eye on the eastern horizon, about 12 degrees above the eastern horizon, about an hour before dawn by January the 15th, then you will be able to see it with the naked eye through April.
 
 [01:16:17] Caller 16:  
 Yeah, because we're not sure how far behind or away this.
