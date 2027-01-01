@@ -2670,7 +2670,7 @@ I was stationed there from '94 to '97.
 Really?
 
 [02:36:47] Caller 19 (Deb):  
-Yes. And during that time, my neighbor was a pilot.
+Yes. And during that time, my neighbor was a pilot of a jet.
 
 [02:36:52] Art Bell:  
 Okay, listen. I just realized I'm close to a break. Can you hold on?

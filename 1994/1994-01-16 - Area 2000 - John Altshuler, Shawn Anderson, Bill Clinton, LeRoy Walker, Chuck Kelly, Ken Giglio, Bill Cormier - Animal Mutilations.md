@@ -216,7 +216,7 @@ No, I wasn't.
 It would be interesting to know if the same charged incident was by each or each. Well,
 
 [00:23:30] John Altshuler:  
-No, but there's a piece of a cloud, and he said that each cloud that he was caught in because he was interested in seeing how the mutilation would be the shortest of this part of it, outside of the ocean, had any relationship to what he had seen in England, and these were clear-cut mutilations that flood all over the place, and you personally went to a human dissection or something without having a lot of blood, just cannot be done. Then I know it, because it is. I'd sure like to know how to do it.
+No, but there's a piece of a cloud, and he said that each cloud that he was caught in because he was interested in seeing how the mutilation would be the shortest of this part of it, outside of the ocean, had any relationship to what he had seen in England, and these were clear-cut mutilations with blood all over the place, and you virtually can't do a human dissection or something without having a lot of blood, just cannot be done that I know of. If it is, I'd sure like to know how to do it.
 
 [00:24:04] Art Bell:  
 So, probably not the cults then.
@@ -437,7 +437,7 @@ Now, you've obviously been doing some reading. The answer is again very difficul
 
 Now, whether it's due to heat created by microwaves, lasers, unknown cutting apparatuses, electrocautery, doesn't really matter. The changes are the same, and for anyone to come and say this is definitely due to this particular instrument or technique is virtually impossible.
 
-You can, however, make some relatively good conclusions regarding burned areas. They're widespread and superficial. You know that the heat has been applied by a rather widespread form of heating. For example, the boiling of boiling oil, or the flames from a burning house that burned down, that kind of thing.
+You can, however, make some relatively good conclusions regarding burned areas. They're widespread and superficial. You know that the heat has been applied by a rather widespread form of heating. For example, spilling of boiling oil, or the flames from a burning house that burned down, that kind of thing.
 
 If you find a very precise line that is cut and sharp and demarcated, and have the changes of high temperature, you would have to conclude that somehow it has been applied by either an apparatus or a pinpoint, dedicated blade or needle or beam that could, in fact, apply heat in a very precise fashion. And that seems to be what I've been finding.
 
@@ -998,7 +998,7 @@ Let me give it. If I'm wrong, Doctor, correct me. It's John H. Middle initial H.
 Correct.
 
 [01:26:28] Art Bell:  
-All right, Doctor. Now, with regard to your question,
+All right, Doctor. Now, with regard to her question,
 
 [01:26:30] John Altshuler:  
 Yes,

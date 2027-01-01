@@ -473,7 +473,7 @@ Nothing's going to happen to me.
 How do you know that?
 
 [00:27:58] Caller 6 (Kelly):  
-Well, I hope it does.
+Well, I hope it doesn't.
 
 [00:27:58] Art Bell:  
 Well, why do you think they would name the highway what they did if nothing happened on it?
@@ -1573,25 +1573,43 @@ You cannot decline this appointment.
 All right.
 
 [01:10:53] Caller 23 (Dana):  
-Ah, you getting things straightened out, doing this, doing that, and knock on your door, "Mr. President." I'm trying to give you drama here.
+Ah, you getting things straightened out, doing this, doing that, and knock on your door, "Mr. President."
+
+[01:11:02] Art Bell:  
+I'm trying to give you drama here.
+
+[01:11:02] Caller 23 (Dana):  
+We have a bit of a problem.
 
 [01:11:03] Art Bell:  
-Go ahead.
+Go ahead. Yes, what's the problem?
 
-[01:11:04] Caller 23 (Dana):  
-Yes, what's the problem? We have four missing nuclear missiles.
+[01:11:06] Caller 23 (Dana):  
+We have four missing nuclear missiles.
 
 [01:11:10] Art Bell:  
 Nuclear missiles.
 
 [01:11:11] Caller 23 (Dana):  
-Nuclear missiles armed, loaded, and ready to go. What do we do, sir?
+Nuclear missiles.
+
+[01:11:12] Art Bell:  
+Armed?
+
+[01:11:12] Caller 23 (Dana):  
+Loaded and ready to go.
+
+[01:11:13] Art Bell:  
+Ready to go.
+
+[01:11:15] Caller 23 (Dana):  
+What do we do, sir?
 
 [01:11:17] Art Bell:  
-Take a poll.
+Take a poll?
 
 [01:11:19] Caller 23 (Dana):  
-I mean, you get on the air.
+I mean, do you get on the air and say, "Hey, guys"?
 
 [01:11:21] Art Bell:  
 We take a poll. We take - have a fireside chat, and we take a poll.

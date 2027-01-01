@@ -422,7 +422,7 @@ Yeah, I mean, so a lot of native people, if you travel all over the world, like 
 All right, well, let me stop you right there and say, for the average tenderfoot person like myself, if I decided I wanted to toughen up, make my feet tough, and at my age I don't, but if I did, if I did, I could go tromping around the desert, and we have lots of stuff out here that will turn your feet into shredded stumps of what they were. How long would it take to get tough?
 
 [00:37:22] Cody Lundin:  
-Well, you to get tough now. I'm like your trainer. I'm Art Bell's trainer. Well, you hit the nail on the head. You know, hanging out in Nevada in the desert is different than walking in the lawn in Connecticut. So you don't go to get the PhD until you've gone to grad school. So I'm not advocating people go barefoot. I could care less whether people wear shoes or not. I don't care. This is just what I do, and I don't even think about it anymore. Just like you don't think about wearing pants. I'm assuming you're wearing pants now.
+Well, you to get tough now. I'm like your trainer. I'm Art Bell's trainer. Well, you hit the nail on the head. You know, hanging out in Nevada in the desert is different than walking in the lawn in Connecticut. So you don't go to get the PhD until you've gone to grade school. So I'm not advocating people go barefoot. I could care less whether people wear shoes or not. I don't care. This is just what I do, and I don't even think about it anymore. Just like you don't think about wearing pants. I'm assuming you're wearing pants now.
 
 [00:37:53] Art Bell:  
 I am.

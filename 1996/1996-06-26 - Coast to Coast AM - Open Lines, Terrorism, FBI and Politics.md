@@ -1060,10 +1060,10 @@ And then they interviewed Orrin Hatch.
 Yes.
 
 [01:13:56] Caller 16 (Don):  
-He says, "Well, our hearings are starting Friday in the Senate Judiciary Committee." And he says, "Incidentally, we have found 200 more files,
+He says, "Well, our hearings are starting Friday in the Senate Judiciary Committee." And he says, "Incidentally, we have found 200 more files."
 
 [01:14:09] Art Bell:  
-Making what the total about 900 now."
+Making what, the total about 900 now?
 
 [01:14:11] Caller 16 (Don):  
 Right. And Livingstone did answer the question. They showed where he did answer the question. They kept pressing him, and he tried to filibuster. He said, "All I want's a yes or no. All I want's a yes or no." And I said, "He said, 'Who hired you? Do you know who hired you?'" He said, "Yes." He says, "Who?" He says, "I believe it was Mr. Kennedy."

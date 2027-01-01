@@ -1513,7 +1513,7 @@ Yes, I was wondering if these hubrids are intelligent enough to hold positions o
 That is a good question.
 
 [02:23:37] David Jacobs:  
-Yeah, and they certainly would be intelligent enough to hold positions within the government if they had a tremendous amount of knowledge about the society. And what that means is the question then is: Is how long have they been doing this? How long have they been integrating into the society? I don't think all that long, and the reason is because people didn't start telling me about this until around 2003 or so, and that I wasn't getting these kinds of accounts, and now, as Karen Morgan, the one who's in all three of my books, told me, it's with her. It's all hybrids all the time. You know that they've gone past the gray aliens and all that.
+Yeah, and they certainly would be intelligent enough to hold positions within the government if they had a tremendous amount of knowledge about the society. And what that means is the question then is: Is how long have they been doing this? How long have they been integrating into the society? I don't think all that long, and the reason is because people didn't start telling me about this until around 2003 or so, and before that I wasn't getting these kinds of accounts, and now, as Karen Morgan, the one who's in all three of my books, told me, it's with her. It's all hybrids all the time. You know that they've gone past the gray aliens and all that.
 
 [02:24:24] Art Bell:  
 Doctor, are you really going to stop doing this?

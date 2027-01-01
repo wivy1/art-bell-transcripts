@@ -971,10 +971,16 @@ Well, you know you bring up a very good point, and it's something we should have
 Gave up?
 
 [01:18:38] Craig O. Thompson:  
-They gave up. They ran into so many problems in carrying it out, and it started with the fact that they forgot the number one issue that that particularly in the medical plant, let's say, in the medical centers and those involved in that particular part of recovery and assistance, they actually spent a lot of their time in the beginning comforting and helping those who in this exercise had been infected
+They gave up.
+
+[01:18:39] Art Bell:  
+Why?
+
+[01:18:39] Craig O. Thompson:  
+They ran into so many problems in carrying it out, and it started with the fact that they forgot the number one issue that that particularly in the medical plant, let's say, in the medical centers and those involved in that particular part of recovery and assistance, they actually spent a lot of their time in the beginning comforting and helping those who in this exercise had been infected
 
 [01:19:08] Art Bell:  
-Already dead.
+Already dead?
 
 [01:19:09] Craig O. Thompson:  
 Well, they would be very shortly or within a period of time. The point is that-

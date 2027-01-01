@@ -2384,7 +2384,19 @@ The EPA made its decision essentially back in 1990 that they were going to find 
 Oh, that's not true.
 
 [02:46:31] Michael Fumento:  
-They put out a draft report, a very fat draft report that they thought nobody would read. I read it. Not true. I wrote about it, and I showed that the very studies that they cited as showing that it was carcinogenic showed quite the opposite. For example, one study would show it causes leukemia, but none of the others did. One study says it causes lymphoma, but none of the others did. Some of the studies found no cancers in any place. Well, the EPA says, "Aha! You see, it caused a lymphoma in one place, and it caused a leukemia in another. Therefore, it's a carcinogen." No, science-based analysis says if you're not finding the same types of cancers in different studies, that these are things. These are called statistical artifacts.
+They put out a draft report, a very fat draft report-
+
+[02:46:35] Caller 9 (Chris):  
+That's not true.
+
+[02:46:35] Michael Fumento:  
+that they thought nobody would read. I read it.
+
+[02:46:37] Caller 9 (Chris):  
+That's not true.
+
+[02:46:38] Michael Fumento:  
+I wrote about it, and I showed that the very studies that they cited as showing that it was carcinogenic showed quite the opposite. For example, one study would show it causes leukemia, but none of the others did. One study says it causes lymphoma, but none of the others did. Some of the studies found no cancers in any place. Well, the EPA says, "Aha! You see, it caused a lymphoma in one place, and it caused a leukemia in another. Therefore, it's a carcinogen." No, science-based analysis says if you're not finding the same types of cancers in different studies, that these are things. These are called statistical artifacts.
 
 [02:47:22] Art Bell:  
 Huh?
@@ -2402,7 +2414,13 @@ I'm sorry. I learned as a chemist with almost a PhD degree that dioxin was the m
 Because you are wrong on two grounds. One, it was in guinea pigs. In guinea pigs, they found it was the most toxic, and in guinea pigs, it did not cause cancer. It killed them outright using something called an LD50. Which, if you were a chemist, you would know what an LD50 is, and you would know that it has nothing to do with carcinogenesis.
 
 [02:48:29] Caller 9 (Chris):  
-I knew what an LD50 is, and I disagree with you totally.
+I knew what an LD50 is-
+
+[02:48:30] Michael Fumento:  
+It has to do with acute death.
+
+[02:48:31] Caller 9 (Chris):  
+and I disagree with you totally.
 
 [02:48:32] Michael Fumento:  
 Do you think a human is a guinea pig? If so, what if I told you that it took 10 times as much to kill half of the hamsters as it did the guinea pigs? What if I told you that bullfrogs are impervious to dioxin?

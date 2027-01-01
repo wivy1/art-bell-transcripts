@@ -1059,7 +1059,7 @@ No, I think some ghosts do, but there have been documented cases of someone had 
 Barbara, even in real-time life here, prisoners become so accustomed to prison that some of them, when they get out, go out and commit a crime just so they can get thrown back in prison, which is the only place they know.
 
 [01:32:23] Barbara McBeath:  
-That's right. You know, to go out if somebody's been confined for any length of time for illness or imprisonment or whatever, it's very scary when you go out there in the world. And in fact, at the Rawlins Penitentiary that we investigated, there was a prisoner when he was released. He had been in prison for 40 years. He was released. He ate lunch out there. They'd given him a lunch to take with him when he left, and he sat out on the lawn of the prison and ate his lunch, and went back in and asked if he could stay and live outside.
+That's right. You know, to go out if somebody's been confined for any length of time for illness or imprisonment or whatever, it's very scary when you go out there in the world. And in fact, at the Rawlins Penitentiary that we investigated, there was a prisoner when he was released. He had been in prison for 40 years. He was released. He ate lunch out there. They'd given him a lunch to take with him when he left, and he sat out on the lawn of the prison and ate his lunch, and went back in and asked if he could stay and live out his life.
 
 [01:33:02] Art Bell:  
 And they let they allowed him to stay?
@@ -1377,7 +1377,7 @@ Brendan, you'll hear him. He dropped his recorder as he's walking in, and he say
 Oh, here we go.
 
 [01:53:15] Brendan Cook (recording):  
-Oh, I can't do this.
+Oh, that can't be good.
 
 [01:53:20] Art Bell:  
 Oh boy. That is chillingly clear.

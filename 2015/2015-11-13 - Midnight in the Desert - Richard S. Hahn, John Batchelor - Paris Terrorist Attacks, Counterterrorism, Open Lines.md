@@ -47,7 +47,7 @@ People are actually comparing this to Mumbai, and I suppose in the method of att
 Absolutely, and it's a demonstration of the fact that it doesn't take a lot-a few weapons and a small amount of explosives can cause a great deal of havoc. And because these are terrorists, these are not military personnel that wear uniforms that are distinguishable from the rest of the crowd. It makes it almost impossible for security services, be it police or military, to identify, locate, and neutralize these people.
 
 [00:07:30] Art Bell:  
-All right. I don't know how you're going to take this, but take it the way you will. It seems to me that this is blowback, and when I say blowback, I don't mean just for Jihadist John. I mean blowback that goes back all the way to the U.S. deciding that it was going to nation build in Iraq, and all it did was nation destroy, and then of course it became a giant civil war and complete chaos, and that spread into Syria even more. And the end result was the caliphate that we're going to have to end up eliminating before this is all over. What do you think?
+All right. I don't know how you're going to take this, but take it the way you will. It seems to me that this is blowback, and when I say blowback, I don't mean just for Jihadi John. I mean blowback that goes back all the way to the U.S. deciding that it was going to nation build in Iraq, and all it did was nation destroy, and then of course it became a giant civil war and complete chaos, and that spread into Syria even more. And the end result was the caliphate that we're going to have to end up eliminating before this is all over. What do you think?
 
 [00:08:11] Richard S. Hahn:  
 Well, I think you're certainly in part right that we opened the door, we opened Pandora's box by going into Iraq. There's no question about that. What we failed to recognize, I think, back at the time in 2001, 2002, was the conflict that goes on within Islam between the Shia and the Sunni organization. And at this point, we're kind of caught in the middle. We're ending up more or less supporting Shia organizations against terrorists like ISIS in Syria and in Iraq at this point, which is you know not exactly where anyone would have thought we have been 10 years ago.
@@ -101,7 +101,7 @@ Mm-hmm.
 Yeah, and unfortunately, this is the sort of thing that you just can't stop. Not certainly not by wiping them off the face of the earth, because they'll go into hiding, and they'll reemerge somewhere else.
 
 [00:14:22] Art Bell:  
-Well, if their sole drive in life is to kill and or bring upon Armageddon, I think we had to deliver it to them as best we can. And I don't know what other path would you see us follow?
+Well, if their sole drive in life is to kill and or bring upon Armageddon, I think we ought to deliver it to them as best we can. And I don't know what other path would you see us follow?
 
 [00:14:40] Richard S. Hahn:  
 Well, I think it has to be a two pronged sort of thing. I think you're absolutely right that we have to go to complete war. But this is again, this is a terror organization that is amorphous, trying to identify and recognize specific individuals that may be movers and shakers in this organization gets to be pretty difficult when you get outside of their own publication networks, and so you don't know who's out there that that may be fomenting this sort of thing.
@@ -1366,7 +1366,19 @@ Okay. Another thing, real quick. I started listening to you on the TuneIn app, w
 Yeah, Xbox too. It's really cool.
 
 [01:44:02] Caller 14 (William):  
-What I was calling about was the, of course, like everybody else, the French attacks tonight, and I just wanted your opinion on the concealed carry. You know, I know Europe, you know, in general, is pretty anti-gun, and do you think it would have made much of a difference if concealed carry was, you know, a legal idea? At least somebody on the inside may have had a chance to, you know, maybe save at least one life because you saw how long it took for any officers to show up and do anything.
+What I was calling about was the, of course, like everybody else, the French attacks tonight, and I just wanted your opinion on the concealed carry. You know, I know Europe, you know, in general, is pretty anti-gun, and do you think it would have made much of a difference if concealed carry was, you know,
+
+[01:44:21] Art Bell:  
+I do.
+
+[01:44:22] Caller 14 (William):  
+a legal idea?
+
+[01:44:23] Art Bell:  
+I do.
+
+[01:44:23] Caller 14 (William):  
+At least somebody on the inside may have had a chance to, you know, maybe save at least one life because you saw how long it took for any officers to show up and do anything.
 
 [01:44:32] Art Bell:  
 Yes, sir. I think what you've brought up is really important. I imagine in France they're going to have a lot of discussion about this now. Don't you?

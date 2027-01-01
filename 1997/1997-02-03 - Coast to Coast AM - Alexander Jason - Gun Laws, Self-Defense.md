@@ -473,7 +473,7 @@ So let's say you got by that hurdle. Then then they're going to say, well, what 
 Right?
 
 [00:36:31] Alexander Jason:  
-And I followed him off here and he flipped me the bird and then when we pulled up at the light, he essentially did this or that, which made me so mad that he this guy deserved to be taught a lesson. And you say something like that, or you're going downtown. You're in trouble. If what you did was out of anger or revenge, that there is no legal justification for anger. Using anger as a defense or revenge, it has to be that I whatever happened on the freeway, and I tried to take the next exit. He came, he followed me off, and at the red light, he came out of his car, and I couldn't get through because there's a car ahead of me. I rolled my window up. He came over and he had the crowbar and he started smashing my window, and then I pulled a gun out and I warned him, and then I shot him. Now that would be a much easier case to defend. But on the street, it's a whole different world.
+And I followed him off here and he flipped me the bird and then when we pulled up at the light, he essentially did this or that, which made me so mad that he this guy deserved to be taught a lesson. And you say something like that, boy, you're going downtown. You're in trouble. If what you did was out of anger or revenge, that there is no legal justification for anger. Using anger as a defense or revenge, it has to be that I whatever happened on the freeway, and I tried to take the next exit. He came, he followed me off, and at the red light, he came out of his car, and I couldn't get through because there's a car ahead of me. I rolled my window up. He came over and he had the crowbar and he started smashing my window, and then I pulled a gun out and I warned him, and then I shot him. Now that would be a much easier case to defend. But on the street, it's a whole different world.
 
 [00:37:22] Art Bell:  
 Suppose somebody tries to carjack you. You stop at a light. A lot of that going on these days. You know, somebody sticks a gun or a knife towards you and tells you to get out of the car.
@@ -521,7 +521,7 @@ Let me give you an example of a case that some listeners might be interested in.
 Sure.
 
 [00:41:07] Alexander Jason:  
-And he finds him. So he gets out of his car and pulls the guy out and says, "Get in my car." Now he's going to take him back to the store. Call the police.
+And he finds him. So he gets out of his car and pulls the gun on him and says, "Get in my car." Now he's going to take him back to the store. Call the police.
 
 [00:41:14] Art Bell:  
 All right, I'll tell you what. We're going to have to finish this after the top of the hour. So, sit tight. We'll be right back to you. My guest is Alex Jason. Interesting stuff, huh? More of it coming up next hour. I'm Art Bell.
@@ -1046,7 +1046,7 @@ Oh yes, if you had another alternative method, that's what I mean. The central p
 Well, yeah, you get down to the point where, you know, that that fellow was seemed to be saying, if somebody's coming at you with a knife, use a knife. You can't use a gun. That's silly. In a knife fight, I'd much rather have a gun. And I, you know, I think that's reasonable. I mean, the old thing about
 
 [01:19:04] Alexander Jason:  
-No one requires you to go on yourself with a knife to be equal first, and then defeat him there, and then he picks up something else, and you have to match him with that. That's
+No one requires you to go arm yourself with a knife to be equal first, and then defeat him there, and then he picks up something else, and you have to match him with that. That's
 
 [01:19:11] Art Bell:  
 Yeah. Horrible as a potential court case or civil case may be, it sure beats being under the ground.
@@ -1133,7 +1133,7 @@ And once again, on your videotapes, you interview criminals who break into homes
 That's right. That's they describe what happens when, how they felt, and what happens when they encounter people like that, and they don't forget that. Even one guy said went to this house and it had a little sticker on the door said this house protected by Smith & Wesson. He said so. I thought first there might be guns in there, but I thought nah, better not because if there's a guy in there, he'll probably shoot me. So he went on to the house next door.
 
 [01:24:02] Art Bell:  
-So, what do you tell people about stickers like that? I've seen those. This house protected by Smith & Wesson. Good idea.
+So, what do you tell people about stickers like that? I've seen those. This house protected by Smith & Wesson. Good idea?
 
 [01:24:10] Alexander Jason:  
 I don't know. I don't know. I don't put them on my door. I just, I don't know. I really sort of keep a low profile. Have a good, good steel door with a good lock on it and a good door frame. Instead of putting stuff up like that. But I've also suggested other people who don't like guns and don't think anybody else should have guns to put a sign on their door. Said there are no guns in this house.
@@ -2476,7 +2476,7 @@ Just a couple of quick points to make, and then I'll let you take over. The firs
 Yeah, oh, that is that that is a very good point.
 
 [02:40:00] Alexander Jason:  
-If if you let's say someone is armed, has a gun, and you shoot him, and now he's down on the ground, you have to consider him still a threat. You don't know if he's dead or if he just ducked down, if he's laying on the ground or he's actually shot. Not like in the movies where you see someone shot in the movies and the blood flies out in front where the entry wound is. It's not like that at all. Most wounds are not visible when you shoot somebody. The skin will heal and not heal. Excuse me, will contract around the wound, and it's much smaller than the diameter of the bullet, and if you have clothing on, especially dark clothing, you don't even know if you shot the guy. And they're not going to fall over backwards. That's all a myth. I mean, they might, but that's a reaction to the to being shot out of fear, but not. Now the bullet doesn't do that. So you generally don't know if you shot someone. If they fall down, look at what they're doing with their hands. If the gun is now disconnected and the gun's fallen away from the body, keep keep keep your gun on him. And if he starts to move towards the gun, you can shoot him again, probably.
+If if you let's say someone is armed, has a gun, and you shoot him, and now he's down on the ground, you have to consider him still a threat. You don't know if he's dead or if he just ducked down, if he's laying on the ground or he's actually shot. Not like in the movies where you see someone shot in the movies and the blood flies out in front where the entry wound is. It's not like that at all. Most wounds are not visible when you shoot somebody. The skin will heal - not heal, excuse me - will contract around the wound, and it's much smaller than the diameter of the bullet, and if you have clothing on, especially dark clothing, you don't even know if you shot the guy. And they're not going to fall over backwards. That's all a myth. I mean, they might, but that's a reaction to the to being shot out of fear, but not. Now the bullet doesn't do that. So you generally don't know if you shot someone. If they fall down, look at what they're doing with their hands. If the gun is now disconnected and the gun's fallen away from the body, keep keep keep your gun on him. And if he starts to move towards the gun, you can shoot him again, probably.
 
 [02:40:58] Art Bell:  
 So when we in a movie in a movie when we see somebody shot and they literally fly across the room-

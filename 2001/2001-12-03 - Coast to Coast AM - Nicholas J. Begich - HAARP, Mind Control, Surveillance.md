@@ -1406,7 +1406,7 @@ Right, right. In fact, again, you know, sort of the area that's I think probably
 Wow, that and LSD. You know, they said, "Well, yes, we did it. It was wrong." They compensated some people who were victims of all of that, and basically said, "And we don't do that kind of thing anymore."
 
 [01:55:47] Nicholas J. Begich:  
-Well, you know, the reality is, and it's come out periodically. And again, this probably of all the things that I've written over the years, this section of Earth Rising was the most disturbing because the reality is, is periodically another report gets leaked, whether it's prisoners or whether it's minority populations. I mean, here last year in the budget, the federal budget, they settled with Indigenous Alaskan natives for radioactive iodine experiments a few years ago. It was black men in the South East that were experimented on with syphilis to see how they would decay over a period of decades. I mean, there were
+Well, you know, the reality is, and it's come out periodically. And again, this probably of all the things that I've written over the years, this section of Earth Rising was the most disturbing because the reality is, is periodically another report gets leaked, whether it's prisoners or whether it's minority populations. I mean, here last year in the budget, the federal budget, they settled with Indigenous Alaskan natives for radioactive iodine experiments. A few years ago it was black men in the South East that were experimented on with syphilis to see how they would decay over a period of decades. I mean, there were
 
 [01:56:25] Art Bell:  
 Biological experiments in the San Francisco Bay Area.
@@ -1700,7 +1700,7 @@ Oh man, I have been listening to your show for years, and I have been looking fo
 Right.
 
 [02:19:07] Caller 19:  
-And we were we seen Dall sheep in the Nana, which is flat.
+And we were we seen Dall sheep in Nenana, which is flat.
 
 [02:19:14] Nicholas J. Begich:  
 Yeah, the thing-

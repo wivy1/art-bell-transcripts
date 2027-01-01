@@ -3771,8 +3771,8 @@ Filled with light.
 [02:26:05] Art Bell:  
 Filled with light. It all has a rather poetic sound to it.
 
-[02:26:09] Caller 24:  
-Sound to you as the wings of angels.
+[02:26:07] Caller 24:  
+And those solar sails are known to you as the wings of angels.
 
 [02:26:11] Art Bell:  
 When are you going to do this? How soon?
@@ -4000,7 +4000,7 @@ I called the other night and asked you about the Robert Raith, Jonathan. I can n
 Jonathan Reed, Doctor Jonathan Reed.
 
 [02:36:05] Caller 26:  
-Yeah, and how? Ed Dames, remote viewed it as negative, and you never commented on that.
+Yeah, and how Ed Dames remote viewed it as negative, and you never commented on that. You have a comment on that?
 
 [02:36:11] Art Bell:  
 No, I did comment on it.

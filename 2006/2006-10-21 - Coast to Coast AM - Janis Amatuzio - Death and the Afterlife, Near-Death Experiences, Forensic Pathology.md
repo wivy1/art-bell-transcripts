@@ -162,7 +162,13 @@ Art, this is a - it's a miracle getting through to you. I have about 19 miracles
 I would say -
 
 [00:16:54] Caller 3:  
-Since then I've been kind of pathetic. You know, I like I have a like I see things. I have dreams that come true, and I know when things are going to happen and stuff like that. And I don't know if you know of a man by the name of J.P. Pickens. He was a famous banjo picker in the '60s, and well, anyway, I was living out in a like gazillion miles from everything, kind of like what you were like in Pahrump, and like it was just a very small subdivision. There was only a handful of houses, you know, totally stone quiet. And in the middle of the night, I heard and felt him as - die as he - There was a knock on the door, and he jumped out a window, and I heard and felt him, you know, go out. And he and it's like he came to me in the middle of the night. And since then, I've had even more, you know, powers.
+Since then I've been kind of pathetic. You know, I like I have a like I see things. I have dreams that come true, and I know when things are going to happen and stuff like that. And I don't know if you know of a man by the name of J.P. Pickens. He was a famous banjo picker in the '60s.
+
+[00:17:11] Art Bell:  
+No.
+
+[00:17:11] Caller 3:  
+And, well, anyway, I was living out in a like gazillion miles from everything, kind of like what you were like in Pahrump, and like it was just a very small subdivision. There was only a handful of houses, you know, totally stone quiet. And in the middle of the night, I heard and felt him as - die as he - There was a knock on the door, and he jumped out a window, and I heard and felt him, you know, go out. And he and it's like he came to me in the middle of the night. And since then, I've had even more, you know, powers of ESP.
 
 [00:17:48] Art Bell:  
 All right. Well, we'll hold it at those two, and email me the 17 others, or for that matter, the total list of 19. 19 miracles is a lot. I was not a gazillion miles from anywhere. I was exactly 65 miles from Las Vegas, which is definitely, definitely somewhere. Going to Wildcard Line Four in Ann Arbor, Michigan. You're on the air.
@@ -363,7 +369,7 @@ Yeah.
 Now it is imperative, Bob, that you tell us what station you're listening to.
 
 [00:30:19] Caller 8 (Bob):  
-Well, I am still got 840 on because I haven't gone over the hump yet. As soon as I go over the hump, I switch over to KNYE 95.
+Well, I am still got 840 on because I haven't gone over the hump yet. As soon as I go over the hump, I switch over to KNYE 95.1.
 
 [00:30:25] Art Bell:  
 Well, then you're not in Pahrump. You're in Las Vegas.

@@ -2211,13 +2211,13 @@ Oh well, you're in for a treat.
 Does he have kind of a French accent?
 
 [01:36:23] Art Bell:  
-You know the accent?
+He has an accent, of course.
 
 [01:36:23] Caller 17 (Michelle):  
-An accent.
+Or something? He has an accent.
 
 [01:36:25] Art Bell:  
-Yes,
+Yes, he does.
 
 [01:36:26] Caller 17 (Michelle):  
 I think maybe I've heard him once.

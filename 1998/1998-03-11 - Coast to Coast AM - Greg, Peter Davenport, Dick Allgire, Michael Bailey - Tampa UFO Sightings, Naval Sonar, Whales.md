@@ -878,7 +878,7 @@ Testing will continue for the next three weeks until the end of March. Then the 
 All right, and again, Dick, you found it rather unusual to see a civilian ship with Navy personnel mixed in.
 
 [01:12:23] Dick Allgire:  
-Well, I don't know. I was never in the Navy. I've never seen, to me, a Navy ship is a gray ship with Navy personnel in Navy uniforms, and there were both on board. There were civilians and Navy. Now I should say that they pointed out that the sounds were 155 decibels the boat, and that sound does not propagate well in water. And that eight tenths of a mile away, it drops off to a very.
+Well, I don't know. I was never in the Navy. I've never seen, to me, a Navy ship is a gray ship with Navy personnel in Navy uniforms, and there were both on board. There were civilians and Navy. Now I should say that they pointed out that the sounds were 155 decibels under the boat, and that sound does not propagate well in water. And that eight tenths of a mile away, it drops off to a very.
 
 [01:12:54] Art Bell:  
 Now you said 155. Did you mean 195?
@@ -1307,7 +1307,7 @@ Yeah. Yeah. So they're operating. That's no doubt.
 All right, caller. We sure appreciate it, and Michael, you might want to make note of that. I guess it's hard for you folks to get out at night.
 
 [01:53:21] Michael Bailey:  
-Well, Art, at this point in time, it's also it's a matter of logistics and funding and personnel and that sort of thing. Our organization, Greenpeace Hawaii, is largely virtually 100 volunteer organization. We get very little funding from our mainland compadres, so whatever we do, we mostly muster from our own volunteer resources here in the state. And the people that have been involved in this program that are from the Big Island have also been doing it largely voluntarily. The Animal Welfare Institute in Washington D.C. has helped us out quite a bit. They had a fellow named Ben White here, who is a renowned conservationist and activist, has been on site organizing people. It's been just a public citizens' outcry to what's happening here, and it's a movement that's growing, and it makes us feel really good.
+Well, Art, at this point in time, it's also it's a matter of logistics and funding and personnel and that sort of thing. Our organization, Greenpeace Hawaii, is largely virtually 100 percent volunteer organization. We get very little funding from our mainland compadres, so whatever we do, we mostly muster from our own volunteer resources here in the state. And the people that have been involved in this program that are from the Big Island have also been doing it largely voluntarily. The Animal Welfare Institute in Washington D.C. has helped us out quite a bit. They had a fellow named Ben White here, who is a renowned conservationist and activist, has been on site organizing people. It's been just a public citizens' outcry to what's happening here, and it's a movement that's growing, and it makes us feel really good.
 
 [01:54:04] Art Bell:  
 Well, you've got to really have some brave people to go and stay in the water for hours with the possibility the Navy will say the hell with it and throw the switch. Anyway,

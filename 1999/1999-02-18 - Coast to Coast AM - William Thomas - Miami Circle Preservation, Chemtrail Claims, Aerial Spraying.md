@@ -746,7 +746,7 @@ Absolutely. I wrote an article a few years ago on regular contrails and how they
 Yeah, absolutely. Now, going a little further with what I think I know, there is mainstream research going on now that would seem to indicate that it is even possible that contrails under certain conditions begin to form into cloud banks that eventually turn into precipitation. In other words, if weather conditions are on the edge of producing something like that but have not yet done so, it is possible that a series of jets at altitude could produce what eventually becomes a weather system.
 
 [01:13:38] William Thomas:  
-Absolutely, MSNBC has just run a story talking about an 800-mile cloud bank forming from contrails, and the people researching this were quite excited. Of course, it was that wasn't an anomaly, but there is no question that it happened.
+Absolutely, MSNBC has just run a story talking about an 800-mile cloud bank forming from contrails, and the people researching this were quite excited. Of course, it was- that was an anomaly, but there is no question that it happened.
 
 [01:13:56] Art Bell:  
 On the other hand, if you wanted to spray the American people or the British people or any other people, what better way? I think, a logical person would agree, to do it, than to simply dispense it in what otherwise would be seen and accepted as normal everyday occurrence, a contrail across the sky, big deal. We see them all the time. Now, if there was obvious spraying, you know, a lot of people would get upset. But what the hell, contrails? You know, they're just contrails. Jets, yeah, right, jets. So, you said something before the top of the hour about pathogens. Unload that one on me, please.
