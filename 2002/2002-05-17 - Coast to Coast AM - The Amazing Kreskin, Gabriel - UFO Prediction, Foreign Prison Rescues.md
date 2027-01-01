@@ -719,13 +719,13 @@ And oh, they beat the living hell out of me. They did a good job. And
 Who were they? Do you know?
 
 [00:50:11] Gabriel:  
-I wish I could. I wish I could give you an accurate description. When you're dealing on the county level, you don't get that sort of response. There were literally two dozen men, at least, and I mean, just little old me.
+I wish I could. I wish I could give you an accurate description. Normally, when you're dealing on the county level, you don't get that sort of response. There were literally two dozen men, at least, and I mean, just little old me.
 
 [00:50:28] Art Bell:  
 What did they want?
 
 [00:50:31] Gabriel:  
-They basically me on the ground with my head in a hundred pieces. They wanted to keep me detained. I can't give you a more intelligent explanation than that. I know they planted a couple of guns there.
+They basically me on the ground with my head in a hundred pieces. They wanted to keep me detained. I can't give you a more intelligent explanation than that. I know they planted a couple of guns on me.
 
 [00:50:47] Art Bell:  
 Yeah, but they planted guns?

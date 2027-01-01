@@ -2030,7 +2030,7 @@ Okay.
 So anyway, you're suggesting there is video of this, and what's to be seen in the video? Describe.
 
 [01:53:07] David B. Sereda:  
-Well, the la the Venice UFO has again the evidence of the strobing formations that you will see consistent in this UFO phenomena. And again, I think all throughout the UFO phenomena, you will see evidence of the zero mass concept. The zero, what I call a zero mass spaceship, doesn't mean it doesn't. The craft does not have protons, neutrons, and electrons in its atomic structure. I believe the frequency of the wave state of mass transformed to a state that resembles that of photons. And once spaceships are made into pure light energy and the pilots, they can suddenly turn on a dime, which you'll see in the Evidence UFO tapes.
+Well, the la the Venice UFO has again the evidence of the strobing wave formations that you will see consistent in this UFO phenomena. And again, I think all throughout the UFO phenomena, you will see evidence of the zero mass concept. The zero, what I call a zero mass spaceship, doesn't mean it doesn't- the craft does not have protons, neutrons, and electrons in its atomic structure. I believe the frequency of the wave state of mass transformed to a state that resembles that of photons. And once spaceships are made into pure light energy and the pilots, they can suddenly turn on a dime, which you'll see in the Evidence UFO tapes.
 
 [01:53:51] Art Bell:  
 And whatever they're whatever they are, and whatever their composition and propulsion and all the rest of it, we all want to know what's going on, and you've investigated for years. When we finally do find out what's going on, what kind of revelation do you expect possible, David?
