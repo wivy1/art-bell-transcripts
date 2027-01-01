@@ -681,7 +681,7 @@ That's the second distinction we make. We have the oceans, and we have look. We 
 Yes.
 
 [01:00:51] Bart Kosko:  
-And that's very different than terrorists who have Lenin-like cells and there's lots of terrorists on the planet. They're probably going to be a lot more in the future, but I don't think it's fair to say that the people who are necessarily blowing themselves up are anything more than local resisters may be brainwashed. Maybe you know a lot of things could account for that, but I don't think there's a handful, Zarqawi, that most of the people engaged in combat right now on the other side are terrorists.
+And that's very different than terrorists who have Lenin-like cells and there's lots of terrorists on the planet. They're probably going to be a lot more in the future, but I don't think it's fair to say that the people who are necessarily blowing themselves up are anything more than local resisters may be brainwashed. Maybe you know a lot of things could account for that, but I don't think (there's a handful, Zarqawi) that most of the people engaged in combat right now on the other side are terrorists.
 
 [01:01:17] Art Bell:  
 All right, let me trail back to the question I asked. Mathematically, let's say in the next 10 years, what are the odds within the next decade of a major 9/11 or greater incident?
