@@ -614,7 +614,13 @@ Sure.
 About the same thing, huh?
 
 [01:12:37] Ray Villard:  
-Well, they well, it's funny because pyramids are kind of shaped like mountains, and they cast the same sort of pointed shadow. I've noted with the Mars face, it casts a pointed shadow too. Yes, frankly tells me it's a mountain. And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars. So, personally, I've never been convinced with this particular feature.
+Well, they well, it's funny because pyramids are kind of shaped like mountains, and they cast the same sort of pointed shadow. I've noted with the Mars face, it casts a pointed shadow too. Yes, frankly tells me it's a mountain. And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars.
+
+[01:13:02] Art Bell:  
+Rorschach test.
+
+[01:13:02] Ray Villard:  
+So, personally, I've never been convinced with this particular feature.
 
 [01:13:06] Art Bell:  
 All right, gentlemen, because we have such limited time, I've got to keep moving on here. The STS-48 mission. I know you both are well aware of the controversy surrounding the footage that came from the STS-48 mission. NASA characterizes what we see as ice crystals. Other people absolutely argue that ice crystals could not do the kind of gyrations that we see in that footage. Moreover, it was at about that point that NASA quit allowing live coverage and went to delayed coverage of what comes from the shuttle. Anybody have comments on that?

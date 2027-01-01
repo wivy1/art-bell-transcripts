@@ -1466,7 +1466,13 @@ For the chance to go where no one has ever gone before, I think many Americans w
 You really think so?
 
 [01:15:35] Robert Zimmerman:  
-Oh, without question. I when I you know you ask that question of audiences and routinely a large percentage of the audience, if not everyone, raises their hand and says, "Yeah, I'd go." People are willing to take one. That that this is a it's incredible. I don't about that. Obviously, when we're going, finally, we're going to have the knowledge on how to do it, and that's you know that's getting back to Bush's proposal: how to learn how to do that. Once we go, we'll have the skills to make it possible to do it with some reasonable comfort and practicality.
+Oh, without question. I when I you know you ask that question of audiences and routinely a large percentage of the audience, if not everyone, raises their hand and says, "Yeah, I'd go." People are willing to take one. That that this is a it's incredible.
+
+[01:15:46] Art Bell:  
+I don't know about that.
+
+[01:15:47] Robert Zimmerman:  
+Obviously, when we're going, finally, we're going to have the knowledge on how to do it, and that's you know that's getting back to Bush's proposal: how to learn how to do that. Once we go, we'll have the skills to make it possible to do it with some reasonable comfort and practicality.
 
 [01:16:03] Art Bell:  
 Maybe some people-
@@ -1483,8 +1489,8 @@ No, no. You know, this is one of those great fallacies. I've been upset about Hu
 [01:16:53] Art Bell:  
 Well, my question was: Have we taken enough pictures?
 
-[01:16:55] Robert Zimmerman:  
-Cancel one maintenance mission wasn't that significant a difference to Hubble's fate? It's going to now be in orbit until it fails.
+[01:16:53] Robert Zimmerman:  
+So Bush's decision to cancel one maintenance mission wasn't that significant a difference to Hubble's fate. It's going to now be in orbit until it fails.
 
 [01:17:03] Art Bell:  
 Well, all right. My initial question remains: Have we taken all the good pictures there are to take?
@@ -1514,7 +1520,13 @@ Yes, my first book was called Genesis: The Story of Apollo 8, and I was taught t
 Can you give us a highlighted capsule version of Apollo 8?
 
 [01:19:19] Robert Zimmerman:  
-I wrote that book because I felt that that mission, which had become forgotten in the ensuing decades with the landing, I thought that mission was actually the most important Apollo mission, and if you talk to a lot of astronauts, they say the same thing. They think that's the most important mission, both historically, culturally, and in terms of winning the space race. What was the mission that actually did win the race to the moon? Because the Soviets were trying to get to the moon up until that mission, and as soon as that mission happened, they canceled all plans. So we won the race with that mission. It happened at the end of 1968, which in many ways was one of the more significant historical years in the United States for the last half of the 20th century. That was the year of Martin Luther King's death, Kennedy's death, riots. You had the Democratic Convention riots. It was a very significant year. The entire world, the whole world,
+I wrote that book because I felt that that mission, which had become forgotten in the ensuing decades with the landing, I thought that mission was actually the most important Apollo mission, and if you talk to a lot of astronauts, they say the same thing. They think that's the most important mission, both historically, culturally, and in terms of winning the space race.
+
+[01:19:38] Art Bell:  
+Why?
+
+[01:19:38] Robert Zimmerman:  
+It was the mission that actually did win the race to the moon because the Soviets were trying to get to the moon up until that mission, and as soon as that mission happened, they canceled all plans. So we won the race with that mission. It happened at the end of 1968, which in many ways was one of the more significant historical years in the United States for the last half of the 20th century. That was the year of Martin Luther King's death, Kennedy's death, riots. You had the Democratic Convention riots. It was a very significant year. The entire world, the whole world,
 
 [01:20:10] Art Bell:  
 A whole world changed in that year.
