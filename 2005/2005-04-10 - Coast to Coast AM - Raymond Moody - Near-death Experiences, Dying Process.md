@@ -344,10 +344,10 @@ Good morning, Art.
 Morning.
 
 [00:39:03] Caller 10:  
-I think the concealed weapon carry laws in each various state should be integrated into a more uniform concealed carry
+I think the concealed weapon carry laws in each various state should be integrated into a more uniform concealed carry permit.
 
 [00:39:12] Art Bell:  
-Permit. They're working on it.
+They're working on it.
 
 [00:39:14] Caller 10:  
 I sure hope they'd work on it soon because if you go to New Jersey or New York, you sure can get in trouble if you're from Alabama or Georgia.
@@ -365,10 +365,10 @@ That's excellent.
 But I had a dinner with a politician here about three years ago, and he said they'll never outlaw guns; they'll just outlaw the bullets.
 
 [00:39:52] Art Bell:  
-Yeah, I've heard that, and I don't know if I buy that either. Plenty of ammunition available. I don't. I don't think any of that's going to happen in our lifetimes. Now, that's not to say that in another 100, 200 years, they'll be outlawing phasers or something. What do I know? East of the Rockies, you're on the air.
+Yeah, I've heard that, and I don't know if I buy that either. Plenty of ammunition available. I don't. I don't think any of that's going to happen in our lifetimes. Now, that's not to say that in another 100, 200 years, they'll be outlawing phasers or something. What do I know? East of the Rockies, you're on the air. Hi.
 
 [00:40:13] Caller 11 (Barry):  
-Hi, Art. It's Barry from Pennsylvania.
+Art! It's Barry from Pennsylvania.
 
 [00:40:16] Art Bell:  
 Yes, Barry.
@@ -443,10 +443,10 @@ Welcome to the program, Doctor Raymond Moody.
 Well, thank you, sir. I am so happy to be back on your program, too.
 
 [00:48:00] Art Bell:  
-Great to have you, Doctor. Just before I got on the air tonight, I was on my hobby is ham radio, and a friend of mine is a retired physician, sort of retired. I guess he still does some surgery. I believe is a surgeon, and we were discussing the fact that you were coming on shortwave, and he said... well, you know, he didn't scoff at the whole thing because he's encountered it several times in his career as a surgeon. He's encountered it, so he knows about it. But you know what he said? He said, "You know, I can think of a number of explanations that was would satisfy both the doctors who scoff at this and the people that have the experiences and both of them could be telling the truth." Is that an attitude you find among many physicians now, or?
+Great to have you, Doctor. Just before I got on the air tonight, I was on my hobby is ham radio, and a friend of mine is a retired physician, sort of retired. I guess he still does some surgery. I believe is a surgeon, and we were discussing the fact that you were coming on, on shortwave, and he said... well, you know, he didn't scoff at the whole thing because he's encountered it several times in his career as a surgeon. He's encountered it, so he knows about it. But you know what he said? He said, "You know, I can think of a number of explanations that was would satisfy both the doctors who scoff at this and the people that have the experiences and both of them could be telling the truth." Is that an attitude you find among many physicians now, or- How d-
 
 [00:48:55] Raymond Moody:  
-I really think it depends very much on, you know, not all. There is physicians don't speak with one voice on this, but you know, a lot of the people who think that this can be readily explained tell us that they think that what this is is the terminal events of the brain that as the oxygen is being deprived, the mind constructs these hallucinations, which really are just the biochemical and electrical events taking place under those stressful circumstances in the brain. The real difficulty that I find with that are two things. Number one, we know now very well that these same experiences of getting out of the body and seeing this light and meeting up with the relatives of the deceased take place not just to the patients who are dying, but also to the bystanders. That is, people standing around the bedside as grandma dies will tell us that as the person in the bed passes away, they themselves leave their physical bodies, say goodbye to their grandmother that they now see there in spirit form, see grandma recede into this light, and see relatives and friends of the deceased person seem to come to meet them and to have a reunion. And then, as this experience closes off, they feel themselves drawn back into their bodies and standing there beside the now deceased body of the person in the bed. There's not any question of the bystanders having any physiological distress. They're not even sick.
+Art, I really think it depends very much on, you know, not all. There is physicians don't speak with one voice on this, but you know, a lot of the people who think that this can be readily explained tell us that they think that what this is is the terminal events of the brain that as the oxygen is being deprived, the mind constructs these hallucinations, which really are just the biochemical and electrical events taking place under those stressful circumstances in the brain. The real difficulty that I find with that are two things. Number one, we know now very well that these same experiences of getting out of the body and seeing this light and meeting up with the relatives of the deceased take place not just to the patients who are dying, but also to the bystanders. That is, people standing around the bedside as grandma dies will tell us that as the person in the bed passes away, they themselves leave their physical bodies, say goodbye to their grandmother that they now see there in spirit form, see grandma recede into this light, and see relatives and friends of the deceased person seem to come to meet them and to have a reunion. And then, as this experience closes off, they feel themselves drawn back into their bodies and standing there beside the now deceased body of the person in the bed. There's not any question of the bystanders having any physiological distress. They're not even sick.
 
 [00:51:01] Art Bell:  
 No, but again, let's go back to the person having the experience. There are physiological facts that are occurring. There are things that are occurring. The oxygen deprivation is real, and there are changes going on in the brain. So,
@@ -800,7 +800,13 @@ Well, yeah.
 For 40 minutes.
 
 [01:32:11] Raymond Moody:  
-Yeah. You know, I talked with her husband about this in Winston-Salem, and he was marveling about it, and I said, "Well, you know, that means that by the criteria you and I learned, she was dead." And he said, "Yep, dead as a doornail." And so, then they sewed the top of her head back on, put her body back horizontally, began to reinfuse the blood into her body, gradually warming her up. When her body got to a certain temperature, they restarted her heart, and she came back to life and is vibrantly alive. With this incredible story of passing out of her body, relating conversations that went on during the surgery. She told Michael Sabom, my friend in Atlanta, who interviewed her about this, that she was describing how certain tools they used in the surgery looked, and she described one as looking like a an electric toothbrush. And you know, cardiologists are not heart surgeons, so Mike Michael, being a cardiologist, listened to this, and to him, it didn't ring true. He just didn't believe the part about the electric toothbrush. But anyway, he got in touch with the cardi with the heart surgeon in Phoenix who sent him a photograph back of the instrumentation used, and there was that instrument that looked like the electric toothbrush. And so Pam describes this voyage out of her body, went into this other realm, was escorted back down through this tunnel or passageway by an uncle, as I recall, and then came back into her body and is fully alive. I saw an interview with the surgeon who did this procedure, and he, you know, he obviously was just quite incomprehending and startled by what she said, and it as it as the interview made it appear certainly just couldn't comprehend how this could be, as I myself can't comprehend how it could be.
+Yeah. You know, I talked with her husband about this in Winston-Salem, and he was marveling about it, and I said, "Well, you know, that means that by the criteria you and I learned, she was dead." And he said, "Yep, dead as a doornail." And so, then they sewed the top of her head back on, put her body back horizontally, began to reinfuse the blood into her body, gradually warming her up.
+
+[01:32:48] Art Bell:  
+Uh-huh.
+
+[01:32:48] Raymond Moody:  
+When her body got to a certain temperature, they restarted her heart, and she came back to life and is vibrantly alive. With this incredible story of passing out of her body, relating conversations that went on during the surgery. She told Michael Sabom, my friend in Atlanta, who interviewed her about this, that she was describing how certain tools they used in the surgery looked, and she described one as looking like a an electric toothbrush. And you know, cardiologists are not heart surgeons, so Mike Michael, being a cardiologist, listened to this, and to him, it didn't ring true. He just didn't believe the part about the electric toothbrush. But anyway, he got in touch with the cardi with the heart surgeon in Phoenix who sent him a photograph back of the instrumentation used, and there was that instrument that looked like the electric toothbrush. And so Pam describes this voyage out of her body, went into this other realm, was escorted back down through this tunnel or passageway by an uncle, as I recall, and then came back into her body and is fully alive. I saw an interview with the surgeon who did this procedure, and he, you know, he obviously was just quite incomprehending and startled by what she said, and it as it as the interview made it appear certainly just couldn't comprehend how this could be, as I myself can't comprehend how it could be.
 
 [01:34:36] Art Bell:  
 I can't comprehend of it any of it. I can't grasp any of it. Where was she for 40 minutes? Where was Pam?
@@ -910,10 +916,22 @@ So we follow the news and we see what's going on, and so we naturally assume tha
 Well, perhaps so. But in the still in this modern day, as people approach death, surely the thoughts of whether it's really all over or whether something else...
 
 [01:46:30] Raymond Moody:  
-Oh, that part, yes. I mean, and that goes back to antiquity. You know, I remember in the very first few pages of Plato's Republic, there's this same story that certainly, as people age, when they get into their 60s and so on, and they can, they begin to think, oh, you know, my dad. That it really does. Then they really start thinking about this in a very deep way.
+Oh, that part, yes. I mean, and that goes back to antiquity. You know, I remember in the very first few page or so of Plato's Republic, there's this, this same story that certainly, as people age, when they get into their 60s and so on, and they can, they begin to think, uh-oh, you know, my dad.
+
+[01:46:52] Art Bell:  
+Well, yeah.
+
+[01:46:53] Raymond Moody:  
+That, they- it really does. Then they really start thinking about this in a very deep way.
 
 [01:47:01] Art Bell:  
-Of course, more is gone than is to go. I mean, that's clear. So, do you have any advice for those of us who are now getting on in age and have to begin thinking about things like this?
+Well, of course, more is gone than is to go. I mean, that's-
+
+[01:47:04] Raymond Moody:  
+That's right.
+
+[01:47:05] Art Bell:  
+That's clear. So, do you have any advice for those of us who are now getting on in age and have to begin thinking about things like this?
 
 [01:47:13] Raymond Moody:  
 Well, one thing I want to say is a sad thing is that it's kind of like when it's the eleventh hour and it's a race against time. Well, that's not the ideal circumstance for logical thinking. Plus, and especially as we both know, in that sort of circumstance, people get very vulnerable to charlatans. I mean, you and I both know that there are plenty of people around who will give people the answers, right? I mean -
@@ -1180,16 +1198,22 @@ This is intrinsically fascinating.
 Of course it is.
 
 [02:20:25] Raymond Moody:  
-And inspiring too. I mean, it does give hope because just as we can't say for sure that this does show that there's a life after death, we can't say that it's not either. We just don't know. And certainly, it really does change the lives of the people to whom it happens.
+And inspiring too. I mean, it does give hope because just as we can't say for sure that this does show that there's a life after death, we can't say that it's not either. We just don't know. And certainly, it really does change the lives of the people to whom it happens very dramatically.
 
 [02:20:48] Art Bell:  
-All right, doctor. Here comes one of them. First-time caller line. You're on the air with Doctor Raymond Moody. Hello.
+All right, doctor. Here's - here comes one of them. First-time caller line. You're on the air with Doctor Raymond Moody. Hello.
 
 [02:20:55] Caller 12:  
-Hi. Hello. I'm very honored to meet you. I've had three near-death experiences, and they've been different times. Each one, one was at three, and I had German measles, and I don't remember a whole lot about it except I came back and scared my mother to death by saying that they sent me back. You know, the next one I had was about 10, and I had an overdose of a medication, an injection, and just went whamming out of my body so fast I didn't even know what happened to me. And we were in the car. My mother had taken me to the doctor, and we were on our way home, and she was driving crazy, screaming and yelling, and looking straight through me. And I kept telling her I was all right, you know, and well, I turned around and looked where she was looking, and I was on a seat laid out. You know, that kind of popped me back into my body. And the third one happened when I was around 30. I had hyperthyroidism, and my heart was going at about 160 at rest. And it decided to take a little vacation, and I went into the big one where you go to the light and the tunnel and the whole bit. And I thought it was crazy. I never talked about it for years because this was before Elisabeth Kübler-Ross and everybody. You know, it was really different.
+Hi. Hello. I'm very honored to meet you.
+
+[02:20:59] Raymond Moody:  
+Oh, thank you.
+
+[02:20:59] Caller 12:  
+I've had three near-death experiences, and they've been different times. Each one, one was at three, and I had German measles, and I don't remember a whole lot about it except I came back and scared my mother to death by saying that they sent me back. You know, the next one I had was about 10, and I had an overdose of a medication, an injection, and just went whamming out of my body so fast I didn't even know what happened to me. And we were in the car. My mother had taken me to the doctor, and we were on our way home, and she was driving crazy, screaming and yelling, and looking straight through me. And I kept telling her I was all right, you know, and well, I turned around and looked where she was looking, and I was on a seat laid out. You know, that kind of popped me back into my body. And the third one happened when I was around 30. I had hyperthyroidism, and my heart was going at about 160 at rest. And it decided to take a little vacation, and I went into the big one where you go to the light and the tunnel and the whole bit. And I thought it was crazy. I never talked about it for years because this was before Elisabeth Kübler-Ross and everybody. You know, it was really different. But -
 
 [02:22:25] Art Bell:  
-But what about the coming back process? I mean, do you remember why or how, instead of going forward, like I presume most do, you came back?
+What about the coming back process? I mean, do you remember why or how, instead of going forward, like I presume most do, you came back?
 
 [02:22:34] Caller 12:  
 With the light, it was just the light. It was absolutely phenomenal. It was just amazing. Word, you just don't have words.
@@ -1276,7 +1300,13 @@ Back in your body, doctor. Everybody so far has said that like the first thing t
 They're out of their body. That's right. That's right.
 
 [02:27:17] Art Bell:  
-But conscious and able to see things. Now, I also remember another 60 Minutes piece where they it was really cute in the operating room. They had having heard all these stories, they put some numbers up where only somebody on the ceiling could see them, and tried to get people to come back and recite those numbers. You know, as proof that they really had been up and out of their body and on the ceiling of the operating room. If they would have been, they would have seen those numbers. The other argument, the counter argument, that people had not reported those numbers back was it was not very important to them. It isn't what they were concentrating on. They were concentrating on their own bodies and their situation and whatever they were feeling, but not looking for evidence to repeat later.
+But conscious and able to see things. Now, I also remember another 60 Minutes piece where they it was really cute in the operating room. They had having heard all these stories, they put some numbers up where only somebody on the ceiling could see them,
+
+[02:27:37] Raymond Moody:  
+Mm-hmm.
+
+[02:27:38] Art Bell:  
+and tried to get people to come back and recite those numbers. You know, as proof that they really had been up and out of their body and on the ceiling of the operating room. If they would have been, they would have seen those numbers. The other argument, the counter argument, that people had not reported those numbers back was it was not very important to them. It isn't what they were concentrating on. They were concentrating on their own bodies and their situation and whatever they were feeling, but not looking for evidence to repeat later.
 
 [02:28:11] Raymond Moody:  
 That's right, and not only that, but let's say that someone did the accurate, accurately report something seen under that circumstance. What would we make of it? I mean, there wouldn't really be even any context to interpret it, you know, Art, one of the most interesting things I know is that the whole notion of truth that we have, the very idea that certain things are the case independently of what anybody thinks about it, is not a notion that goes back to prehistory as we might imagine, but it actually was formulated in about 500 BCE by an identifiable historical figure. His name was Parmenides. He was one of the first of the ancient Greek philosophers, and the way that Parmenides came up with this notion is, and you can verify this for yourself just by going down to Borders and getting a standard history of ancient Greek philosophy, and read about this. But he went over to the other side, and this notion of truth was divulged to him. And because of that long sequence of events, it went from Parmenides, then ultimately to Plato, who formulated a counterbalancing notion of falsehood, and then on into Aristotle, who formulated logic as you and I use it. I mean, logic is a technical word, but it's incorporated now into the common thought of everybody, and that because of that historical, those historical events, logic and as you and I know it, was is predicated on literal language, and so the because when we talk about life after death, we're not using a literal mode of language. It precludes really having certain scientific knowledge about this. In 2005, I'm not talking about 2050 or 2100. I mean for now. But to me, it's just a fascinating little piece of information.
@@ -1420,13 +1450,31 @@ Yes, sir.
 Share my experience. I was walking up the road, facing the traffic out near Houston, and the next thing I knew, I was in a room and I was looking at myself, and I was up in a corner, and there were three shadows, and two were moving, one was sitting behind a desk.
 
 [02:41:59] Art Bell:  
-Well, was there a reason why you had this? I mean, did something?
+Well, was there a reason why you had this? I mean, did something happen to you?
 
 [02:42:01] Caller 16 (James):  
-I had been hit by a car and I didn't know it. A drunk, a drunk station wagon.
+I, I had been hit by a car and I didn't know it. A drunk-
+
+[02:42:03] Art Bell:  
+Oh.
+
+[02:42:04] Caller 16 (James):  
+A drunk station wagon.
 
 [02:42:04] Art Bell:  
-Oh, oh, oh! Yeah, I wonder how many people are unaware of even what happened to them. That's a good thought. So, so first thing, you didn't even know about the accident. You just saw it when you were out of your body. Got it.
+Oh, oh, oh, oh! Yeah, I wonder how many people are unaware of even what happened to them. That's a good thought. So, so first thing, you, you didn't even know about the accident.
+
+[02:42:15] Caller 16 (James):  
+No.
+
+[02:42:15] Art Bell:  
+You just saw it when you were out of your body.
+
+[02:42:17] Caller 16 (James):  
+Mm-hmm.
+
+[02:42:18] Art Bell:  
+Got it.
 
 [02:42:18] Caller 16 (James):  
 And it seemed like they were having a court. One had a real rough voice, and one had a kind voice, and both of them wanted me to go with them. And I, you know, I was getting tireder and tireder as the thing was going on. Finally, I said, "I don't care who I go with. Quit this arguing." And next thing I knew, I was waking up about six weeks later in a hospital.

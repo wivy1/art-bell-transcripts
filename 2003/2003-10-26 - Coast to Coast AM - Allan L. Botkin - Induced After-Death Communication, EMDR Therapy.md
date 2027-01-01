@@ -122,7 +122,7 @@ I saw her in class.
 In class.
 
 [00:15:44] Antoinette (recording):  
-Yes. She was like she was moving. Well, she moved my notebook. And no, I didn't tell my teacher nothing because then I would have to like I would have to go home. I see the social worker one day when I was in her office. I see mommy spirit in mommy's office. I was like, oh my god, mommy spirit could come in her office too.
+Yes. She was like she was moving. Well, she moved my notebook. And no, I didn't tell my teacher nothing because then I would have to like I would have to go home. I see the social worker one day when I was in her office. I saw mommy spirit in mommy's office. I was like, oh my god, mommy spirit could come in her office too.
 
 [00:16:14] Russ (recording):  
 Social worker's office, you mean?
@@ -149,10 +149,10 @@ Does mommy move around Daddy's apartment?
 She only moves into where you do your writing, your lazy face. She only moves into there into my room and then goes out the door into the living room.
 
 [00:17:12] Russ (recording):  
-Actually, does mommy see? Does mommy see like those mascots that he put up in that room?
+Actually, does mommy see? Does mommy see like those, those Mass cards Daddy put up in that room, and-
 
 [00:17:19] Antoinette (recording):  
-And yes, she sees it. I was sleeping, on I was like sleeping, on my bunk bed, and mommy just flew over there. I just saw I saw her, and she was going like this, trying to think. She was trying to think if I could see her or not. And she was and I was she went. I don't know why she couldn't talk, and but after she stopped going like this, my voice started get lower and lower, like very low, and I couldn't like talk even talk and talk because it was I don't know if mommy had magic, magic spells or nothing. Because I didn't even know. Because it's so hard for me to know about my mother. Because it's very hard.
+Yes, she sees it. I was sleeping, on I was like sleeping, on my bunk bed, and mommy just flew over there. I just saw I saw her, and she was going like this, trying to think. She was trying to think if I could see her or not. And she was and I was she went. I don't know why she couldn't talk, and but after she stopped going like this, my voice started get lower and lower, like very low, and I couldn't like talk even talk and talk because it was I don't know if mommy had magic, magic spells or nothing. Because I didn't even know. Because it's so hard for me to know about my mother. Because it's very hard.
 
 [00:18:13] Russ (recording):  
 Did mommy? Does mommy tell you why she wanted nobody to see her? But you?
@@ -527,10 +527,10 @@ Where most of these fires started, and I noticed that most of them started at ma
 Yes, I've heard some people voice theories that there could be terrorist elements at work here. It could just be, as you point out, near freeways, so that's easy access to start it. You just, I guess, throw something flammable and go. And but so surely the hand of man is involved in an awful lot of this. Maybe not all, but quite a bit of it. Too many fires at the same time like this.
 
 [00:39:42] Caller 7 (Moody):  
-I'm at the point now of making an assessment that all except one were man-made.
+I'm at the point now of making an assessment that all except one were man-made. The only thing that-
 
 [00:39:49] Art Bell:  
-All except one.
+All, all except one.
 
 [00:39:51] Caller 7 (Moody):  
 The only thing I can look at that really wasn't man-made was the fire down at Pendleton from live fire rounds down there. Everything else seems to be man-made.
@@ -1277,10 +1277,22 @@ Oh,
 It's just that clear.
 
 [01:33:14] Art Bell:  
-But so you went to Doctor Botkin, and obviously something happened you didn't expect.
+But so you went to Doctor Botkin, and-
+
+[01:33:17] Caller 9 (Jimmy):  
+Yes.
+
+[01:33:18] Art Bell:  
+Obviously something happened you didn't expect.
 
 [01:33:21] Caller 9 (Jimmy):  
-Yes, it did. The incident that happened when I was in Vietnam in My Lai, I was standing on a berm, and there were some choppers flew in. Now outside the berm and outside our wire and claymores was a place called Booby Trap City. We knew booby traps was everywhere, just everywhere, and evidently there was wrong coordinates given to these Marines. They got helicoptered in. Four of them jumped out of the helicopter and hit mines. Okay, I stood there. I was waving. Everybody was waving to them. Don't jump! Don't jump! Don't jump! But there was nothing we could do. That lives in my mind every night. Every night, I could see it. I could see the explosion. You could see the body parts fly everywhere. Okay, and Doctor Botkin gave me eye movement.
+Yes, it did. The incident that happened when I was in Vietnam in My Lai, I was standing on a berm, and there were some choppers flew in. Now outside the berm and outside our wire and claymores was a place called Booby Trap City. We knew booby traps was everywhere, just everywhere, and evidently there was wrong coordinates given to these Marines. They got helicoptered in. Four of them jumped out of the helicopter and hit mines. Okay, I stood there. I was waving. Everybody was waving to them. Don't jump! Don't jump! Don't jump! But there was nothing we could do. That lives in my mind every night. Every night, I could see it. I could see the explosion. You could see the body parts fly everywhere.
+
+[01:34:16] Art Bell:  
+Mm.
+
+[01:34:16] Caller 9 (Jimmy):  
+Okay, and Doctor Botkin gave me eye movement.
 
 [01:34:20] Art Bell:  
 Yes,
@@ -1709,10 +1721,10 @@ Back in the, I believe it was the '50s. The Kirlians developed a special photogr
 Yes.
 
 [02:00:19] Allan L. Botkin:  
-By their special, you know, development of their pictures, and you know that that never really caught on. It was difficult to replicate, and scientists at the time didn't really have any models that would help them understand what you know what this could possibly be. Of course, people at the time thought, well, maybe this aura, this energy that we're seeing in these pictures, you know, maybe has something to a soul or spirit. You know, a few people, few of the hippies picked up on it back then, but then it kind of died. Recent biophysicists across the planet, and it's primarily in Europe and Asia, and there's not too much going on in the United States, but there they have been finding that all living systems do indeed emit light and emit information. Light or photons carry information in a very efficient manner, right? And it's certainly possible that this may eventually explain the concept of soul or spirit, and that's another kind of thing I'd like to work on in Dr. Schwartz's energy lab. Is sort of you know measuring some of these biofields, these energy fields, to see if we're getting changes in those during an ADC. But once light is emitted, once and which carries this information, once we die, all the information that we emitted for a lifetime is still there. It's no long it's once emitted, it doesn't depend on its source anymore. It's the same thing when you turn on a flashlight. Once the flashlight doesn't work and you throw it away, well, all the light that that flashlight emitted for its lifetime continues on, and is no longer dependent on the source. It's the same things when we look at stars at night. You know, we see we think we quote see stars, but
+By their special, you know, development of their pictures, and you know that that never really caught on. It was difficult to replicate, and scientists at the time didn't really have any models that would help them understand what you know what this could possibly be. Of course, people at the time thought, well, maybe this aura, this energy that we're seeing in these pictures, you know, maybe has something to a soul or spirit. You know, a few people, few of the hippies picked up on it back then, but then it kind of died. Recent biophysicists across the planet, and it's primarily in Europe and Asia, and there's not too much going on in the United States, but there they have been finding that all living systems do indeed emit light and emit information. Light or photons carry information in a very efficient manner, right? And it's certainly possible that this may eventually explain the concept of soul or spirit, and that's another kind of thing I'd like to work on in Dr. Schwartz's energy lab. Is sort of you know measuring some of these biofields, these energy fields, to see if we're getting changes in those during an ADC. But once light is emitted, once and which carries this information, once we die, all the information that we emitted for a lifetime is still there. It's no long it's once emitted, it doesn't depend on its source anymore. It's the same thing when you turn on a flashlight. Once the flashlight doesn't work and you throw it away, well, all the light that that flashlight emitted for its lifetime continues on, and is no longer dependent on the source. It's the same things when we look at stars at night. You know, we see we think we quote see stars, but really-
 
 [02:02:16] Art Bell:  
-Of course, yes. But the big question is: Is it a sentient continuance? In other words, yes, the light continues, the information continues. Nothing dies in that sense, but is it? Does it continue to be sentient?
+Yes, but of course, yes. But the big question is: Is it a sentient continuance? In other words, yes, the light continues, the information continues. Nothing dies in that sense, but is it? Does it continue to be sentient?
 
 [02:02:29] Allan L. Botkin:  
 Well, people,
@@ -2150,7 +2162,19 @@ Yeah, as a matter of fact, I'll even take it one step farther. Some of these med
 Yes,
 
 [02:26:01] Allan L. Botkin:  
-Or at least most popular, Van Praagh, George Anderson, John Edward. It you know this is just a guess, but they may be doing a form of EMDR. If you ever notice John Edward's work, there's times that he seems to look away and move his eyes. Both Van Praagh and Anderson do this kind of scribbling on a pad in front of them with a pen. It's kind of a back and forth, side to side motion they go through.
+Or at least most popular, Van Praagh, George Anderson, Jonathan Edwards.
+
+[02:26:09] Art Bell:  
+Mm-hmm.
+
+[02:26:10] Allan L. Botkin:  
+It, you know, this is, this is just a guess, but they may be doing a form of, of EMDR. If you, if you ever notice Jonathan Edwards' works, work, there's times that he seems to look away and move his eyes. Both Van Praagh and Anderson do this kind of scribbling on a pad in front of them with a pen.
+
+[02:26:32] Art Bell:  
+Mm-hmm.
+
+[02:26:33] Allan L. Botkin:  
+It's kind of a back and forth, side to side motion they go through.
 
 [02:26:36] Art Bell:  
 Yes.

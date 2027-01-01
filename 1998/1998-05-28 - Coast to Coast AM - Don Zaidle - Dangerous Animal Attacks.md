@@ -434,13 +434,25 @@ What?
 Who will most happily eat you?
 
 [00:30:17] Art Bell:  
-I wasn't going there, but you are. Would your own pet would eat you?
+I-I wasn't going there.
+
+[00:30:18] Don Zaidle:  
+Okay.
+
+[00:30:18] Art Bell:  
+Um, but you are? Would your own pet would eat you?
 
 [00:30:22] Don Zaidle:  
 Absolutely, in a heartbeat.
 
 [00:30:28] Art Bell:  
-Now I've never heard. Well, now wait a minute. I take it back. I heard of a lady who died who owned a bunch of cats, and now they took after her a day or so after she passed on.
+Now I've never heard. Well, now wait a minute. I take it back. I heard of a lady who died who owned a bunch of cats.
+
+[00:30:35] Don Zaidle:  
+Mm-hmm.
+
+[00:30:36] Art Bell:  
+And now they took after her a day or so after she passed on.
 
 [00:30:39] Don Zaidle:  
 Mm-hmm.
@@ -1158,7 +1170,7 @@ Okay.
 So you are content to follow vegetarianism as a personal conviction and not try to force it on the rest of us. Then, right?
 
 [01:09:04] Caller 1:  
-No, in fact, I don't even bring it up unless I'm really in an awkward situation. You know, someone's taking me to the steak restaurant and they're wondering why I'm ordering a salad.
+Right. No, in fact, I don't even bring it up unless I'm really in an awkward situation. You know, someone's taking me to the steak restaurant and they're wondering why I'm ordering a salad.
 
 [01:09:14] Don Zaidle:  
 Okay, well, in that case, partner, you're a fine fellow in that respect.
@@ -1589,13 +1601,13 @@ Anything more than instinctual?
 Anything beyond pure instinctual reaction?
 
 [01:37:05] Caller 5 (Joe):  
-See, I have become such a behaviorist in 22 years of animal training that when I see an animal react to a given whatever it is, I see it as a summation of the entire history of that animal. This includes history of exposure to what it's reacting to, whether it be a signal or a human being or another animal, it doesn't matter. It's going to react according to its history. It's going to react according to its perception of the event, and it's going to react according to its amount of fear of that event. In other words, I just don't think a lot of animals are picking on people. A human is a six-foot-tall animal, and no other animal
+See, I have become such a behaviorist in 22 years of animal training that when I see an animal react to a given whatever it is, I see it as a summation of the entire history of that animal. This includes history of exposure to what it's reacting to, whether it be a signal or a human being or another animal, it doesn't matter. It's going to react according to its history. It's going to react according to its perception of the event, and it's going to react according to its amount of fear of that event. In other words, I just don't think a lot of animals are picking on people. A human is a six-foot-tall animal, and no-no other animal
 
 [01:37:57] Art Bell:  
-Not a three-year-old child
+Not a three-year-old child.
 
-[01:37:58] Caller 5 (Joe):  
-For survival is going to take on a bigger beast that's going to kick its butt in battle. I mean, no one, no animal, and I say no one, and I'm sorry, and I mean living creatures, no animal with this survival instinct is going to go into a suicidal fight, and that's why, you know, 99.9% of the time, that coyote that's no bigger than a cocker spaniel is going to trot off into the distance. He might whoop and holler and put on a good display, but you know, I even find it hard to believe that he that a coyote has picked up a 25 or a 30 pound child and shook it like a doll. I mean, I have a hard time with that story. I think somebody's exaggerating something there.
+[01:37:57] Caller 5 (Joe):  
+With the instinct for survival is going to take on a bigger beast that's going to kick its butt in battle. I mean, no one, no animal, and I say no one, and I'm sorry, and I mean living creatures, no animal with this survival instinct is going to go into a suicidal fight, and that's why, you know, 99.9% of the time, that coyote that's no bigger than a cocker spaniel is going to trot off into the distance. He might whoop and holler and put on a good display, but you know, I even find it hard to believe that he that a coyote has picked up a 25 or a 30 pound child and shook it like a doll. I mean, I have a hard time with that story. I think somebody's exaggerating something there.
 
 [01:38:47] Don Zaidle:  
 You know, nobody's exaggerating anything. I have talked with the father of the child. I've talked with the people who investigated it. I've talked to other witnesses. I've also talked to the witnesses and read the reports from dozens and dozens of other incidents, and as someone who has observed coyotes firsthand all of my life, I can tell you they are quite capable of doing that.
@@ -1607,7 +1619,13 @@ Of shaking something that's almost the same size as itself?
 Yes.
 
 [01:39:15] Caller 5 (Joe):  
-I just-I find that strictly hard to believe. Well, I have here-I, not within reach, but fairly close-was one of the tabloids had a big two-page spread of an eagle that carried off a child, and it made the headlines, and it was on the front page, and then it was in the middle spread.
+I just-I find that strictly hard to believe.
+
+[01:39:17] Don Zaidle:  
+Well-
+
+[01:39:17] Caller 5 (Joe):  
+I-I have here-I, not within reach, but fairly close-was one of the tabloids had a big two-page spread of an eagle that carried off a child, and it made the headlines, and it was on the front page, and then it was in the middle spread.
 
 [01:39:34] Don Zaidle:  
 That must have been in the World Weekly Globe or something.
@@ -1850,10 +1868,16 @@ And yeah, but something that I from that experience, I needed to ask Don. Hypoth
 And going after people.
 
 [01:52:44] Caller 7:  
-Yes, sir. I got to say, news for that's happening right now.
+Yes, sir.
 
-[01:52:47] Don Zaidle:  
-Wow, that is happening right now. I have no record, nor have I observed an incident of the magnitude that you have described. But in the book, I described one particular case of a boy who was it seemed like he was about 11, 12 years old, something like that, and he was fishing in the in a creek at after some relatives' farm that they were visiting, and a pack of I think consisting of five feral dogs, attacked him, and he, in a maneuver that he had learned in a hunter safety course that he had taken the year prior, knew he couldn't fight. He knew he couldn't run, so he just rolled up in a fetal position, wrapped his arms around his head and neck, and pulled his knees up to protect his stomach and chest, and just kind of toughed it out, and started screaming for help. Fortunately, someone from the house heard it, come running down with a gun, shot a couple of the dogs, ran the others off, and he survived with medical treatment. But that scenario has played out time and time again, not only in rural settings as this one was, but even in so sub in urban settings.
+[01:52:44] Don Zaidle:  
+Oh, no, I got sad news for- That's happening right now.
+
+[01:52:47] Art Bell:  
+Wow. That-
+
+[01:52:48] Don Zaidle:  
+That is happening right now. I've-I have no record, nor have I observed an incident of the magnitude that you have described. But in the book, I described one particular case of a boy who was it seemed like he was about 11, 12 years old, something like that, and he was fishing in the in a creek at after some relatives' farm that they were visiting, and a pack of I think consisting of five feral dogs, attacked him, and he, in a maneuver that he had learned in a hunter safety course that he had taken the year prior, knew he couldn't fight. He knew he couldn't run, so he just rolled up in a fetal position, wrapped his arms around his head and neck, and pulled his knees up to protect his stomach and chest, and just kind of toughed it out, and started screaming for help. Fortunately, someone from the house heard it, come running down with a gun, shot a couple of the dogs, ran the others off, and he survived with medical treatment. But that scenario has played out time and time again, not only in rural settings as this one was, but even in so sub in urban settings.
 
 [01:54:02] Art Bell:  
 All right. Well, that brings me back to his question, and really, it was a good one. Can you imagine conditions? I mean, frequently we talk of scenarios, Mad Max like scenarios, where society deteriorates, something goes tragically wrong. There's a Mad Max kind of thing going on. Animals are left on their own. Animals that were fed by humans suddenly aren't. They get together. Would there be any conditions under which you would imagine that a mass attack like that could occur?
@@ -1964,10 +1988,10 @@ Well, it depends. It depends on who you is. Let's put it this way: animals are n
 All right, east of the Rockies, you're on the air with Don Zaidle. Hi.
 
 [02:03:50] Caller 9 (Dorn):  
-Hi, Don. This is Dorn calling from Hyattsville, Maryland. Maryland.
+Hi, Don. This is Dorn calling from Hyattsville, Maryland. Now-
 
 [02:03:55] Don Zaidle:  
-How you doing, partner?
+Maryland. How you doing, partner?
 
 [02:03:57] Caller 9 (Dorn):  
 All right. Question: A pack of dogs. It does not constitute, you know, more than five. Actually, I was attacked by two, and I was able to send them off.
@@ -2330,10 +2354,16 @@ Well, hi. Were you on before the break?
 That was me.
 
 [02:22:43] Art Bell:  
-That was you. Okay,
+That was you.
+
+[02:22:43] Don Zaidle:  
+Okay.
+
+[02:22:44] Art Bell:  
+Okay, good.
 
 [02:22:44] Don Zaidle:  
-Good. Would you say that the that mothering and nurturing behavior in animals is evidence of a value system?
+Would you say-would you say that the-that-that mothering and nurturing behavior in animals is-is evidence of a value system?
 
 [02:22:51] Caller 13 (Anna):  
 Not particularly. I've seen human beings who don't take very good care of their young.

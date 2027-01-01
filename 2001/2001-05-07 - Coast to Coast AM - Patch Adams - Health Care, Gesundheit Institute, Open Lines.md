@@ -1211,10 +1211,28 @@ Okay, and well, also I'll be telling my friends about Patch Adams' address and t
 Bless your heart.
 
 [01:22:04] Caller 2:  
-Hello. Yes, it's been happening for a long time that psychiatric incarceration has been used as a political tool, and I came across another website tonight. I haven't had the chance to look at it, but I saw.
+Hello. Yes, it's been happening for a long time that psychiatric incarceration has been used as a political tool, and I came across another website tonight. I haven't had the chance to look at it, but I saw-
 
 [01:22:19] Art Bell:  
-All right. Well, please don't. If you haven't, don't give it out because we get misled sometimes on websites to bad things. If we don't know the URL.
+All right. Well, please don't. If you d-
+
+[01:22:21] Caller 2:  
+Oh, okay.
+
+[01:22:21] Art Bell:  
+If you haven't, don't give it out because we get misled sometimes on websites to
+
+[01:22:25] Caller 2:  
+Oh.
+
+[01:22:26] Art Bell:  
+Bad things.
+
+[01:22:27] Caller 2:  
+Oh.
+
+[01:22:27] Art Bell:  
+If we don't know the URL.
 
 [01:22:29] Caller 2:  
 Oh, I see. Okay, well, that's all I wanted to say was that that psychiatry has been used a lot for political dissension.
@@ -1889,7 +1907,7 @@ Oh.
 So-
 
 [02:13:28] Caller 11:  
-Oh, because of-
+Oh, because of, uh, not-
 
 [02:13:29] Art Bell:  
 Yeah, don't, don't, don't, don't repeat it.

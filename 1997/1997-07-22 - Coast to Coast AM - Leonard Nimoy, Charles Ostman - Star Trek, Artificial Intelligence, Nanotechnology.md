@@ -392,7 +392,7 @@ All right.
 I've tried to fax you for a week, but
 
 [00:33:02] Art Bell:  
-All right, it is premonition number five that really counts because it's.
+All right, it is premonition number five that really counts because it's the one that-
 
 [00:33:05] Caller 2:  
 Okay, that's correct.
@@ -947,7 +947,7 @@ Honest to God. Last night you had a gentleman on that was talking about six six 
 Yes, you may.
 
 [01:05:33] Caller 9:  
-Okay. You know, in Latin there, each letter there's a number that you're like X is ten and B is five, et cetera.
+Okay. You know, in Latin there, each letter there's a number that, you know, like X is ten and B is five, et cetera, et cetera.
 
 [01:05:40] Art Bell:  
 Yes, yes.
@@ -1367,7 +1367,7 @@ Yes, but since-
 And would force the world to take another look.
 
 [01:21:06] Art Bell:  
-Yeah, but, sir, since when? You're right. It could, but since when do we listen to such proclamations, no matter who they come from?
+Yeah, but, sir, since, since when? You're right. It could, but since when do we listen to such proclamations, no matter who they come from?
 
 [01:21:14] Caller 13 (Cyrus):  
 We're going to have to start, truly, and you're really helping to do that. You're bringing things to the forefront of consciousness that have never before been able to be aired. And
@@ -1442,10 +1442,22 @@ You're going to get ahead of people.
 I know. I'm trying my best. I'm forgive me, but I just have to set up the background so we can evolve, quote unquote, to the current state of affairs. The impetus or the inspiration to and desire to spend money on this kind of technology really stem from the financial forecasting world, where the thought was, and I believe this is quite valid by today's standards, that the way to see something that could not ordinarily be seen or detected would be to use an evolvable entity whose response to the characteristics or dynamics embedded in a synthetic ecosystem would serve as a kind of a vicarious viewing tool.
 
 [01:29:55] Art Bell:  
-Let me, if I may, let me try and break that down. You're suggesting a developed intellect that would be able to forecast economic trends, so you could make money and predict the stock market. Is that about right?
+Let me, if I may, let me try and break that down. You're suggesting a developed intellect that would be able to forecast economic trends, so you could make money and predict-
 
-[01:30:06] Charles Ostman:  
-Yeah, that's about right. Okay. And it's not so much an intellect per se, but rather modeling the physiology of how an organism would reconstruct itself, xenomorphically, over X number of iterations. And by looking at what that organism does, this is a way to examine the dynamic contents of an otherwise extremely difficult, if not impossible, to measure ecosystem as a whole.
+[01:30:04] Charles Ostman:  
+Yeah.
+
+[01:30:04] Art Bell:  
+The stock market. Is that about right?
+
+[01:30:05] Charles Ostman:  
+Very much so. Yeah, that's about right.
+
+[01:30:07] Art Bell:  
+Okay.
+
+[01:30:07] Charles Ostman:  
+And it's not so much an intellect per se, but rather modeling the physiology of how an organism would reconstruct itself, xenomorphically, over X number of iterations. And by looking at what that organism does, this is a way to examine the dynamic contents of an otherwise extremely difficult, if not impossible, to measure ecosystem as a whole.
 
 [01:30:26] Art Bell:  
 All right. When they use the word this machine they have created, awoke. They said awoke. That's a pretty startling word.
@@ -2021,13 +2033,13 @@ Yeah, yeah, I'll send it to you if you like it. Second thing, yeah, I don't know
 Yes.
 
 [02:12:28] Caller 14 (Brian):  
-Thing and I was the guy that was the infantry soldier in Panama who basically smelt one at one time. I remember that.
+Thing and I was the guy that was the infantry soldier in Panama who basically smelt one at one time.
 
 [02:12:35] Art Bell:  
-Yes.
+I remember that. Yes.
 
 [02:12:36] Caller 14 (Brian):  
-Yeah. Well, I never got to really finish the story on that. It toward the end of that deal, once we once I my me and my entire squad had the-
+Yeah. Well, I never got to really finish the, the story on that. It toward the end of that deal, once we once I my me and my entire squad had the-
 
 [02:12:47] Art Bell:  
 What does a chupacabra smell like, by the way?
@@ -2069,7 +2081,7 @@ And-
 GS-12.
 
 [02:14:15] Caller 14 (Brian):  
-Basically, these were plainclothes people.
+Basically, these, these were plainclothes people.
 
 [02:14:18] Art Bell:  
 Yeah,
@@ -2123,10 +2135,10 @@ Well, no human being can move that fast through that stuff.
 I understand. Thank you very much for the call. I have been down through Panama through the Panama Canal Zone, and the rainforest is so thick that it is so easy to imagine that all kinds of forms of life could exist in there that we have not yet begun to encounter, and that we don't have the slightest hint about. And could the chupacabra be one of those? Of course, it could. West of the Rockies, you are on the air. Good morning.
 
 [02:15:47] Caller 15 (Marcus):  
-Good morning. All right, this is Marcus, your Episcopal Pagan in Portland.
+Good morning, Art. This is Marcus, your Episcopal Pagan in Portland.
 
 [02:15:51] Art Bell:  
-Welcome.
+Hey, welcome.
 
 [02:15:52] Caller 15 (Marcus):  
 Hi. Let me throw my two cents' worth in here. As somebody who's got over 17 years in computer operations as an end user, I have a rather jaundiced view about the omnipotence of computers to begin with. And take it from personal experience, if a computer or computer-like device ever achieved sentience, ever had the what I think it's been referred to as the order of connectivity duplicating that in the human brain of such a complexity that sentience were possible,
@@ -2150,7 +2162,13 @@ Well, that's we covered that with Charles. You see, there wouldn't be a plug. Ri
 Right,
 
 [02:17:26] Art Bell:  
-And you wanted to stop it, you couldn't. There is no plug to pull. There are too many cross neural connections already in the internet.
+And you wanted to stop it, you couldn't.
+
+[02:17:29] Caller 15 (Marcus):  
+Well-
+
+[02:17:29] Art Bell:  
+There is no plug to pull. There are too many cross neural connections already in the internet.
 
 [02:17:35] Caller 15 (Marcus):  
 Exactly, and for that reason, the internet exact behavior is more like a collection of schizophrenics or multiple personalities than it is one unified cohesive entity.
@@ -2450,10 +2468,10 @@ Oh yes.
 I predict that you will win, and I hope that you will make a statement on that platform that will rock the world.
 
 [02:32:07] Art Bell:  
-Well, first of all, I would I thank you for your prediction. I would say it's anything but a sure thing. There's some pretty hefty competition in there. Howard Stern's in there. Doctor Laura Schlessinger is in there, and there's a couple others. Yeah,
+Well, first of all, I would I thank you for your prediction. I would say it's anything but a sure thing. There's some pretty hefty competition in there. Howard Stern's in there. Doctor Laura Schlessinger is in there, and there's a couple others.
 
 [02:32:21] Caller 18 (Carl):  
-The sports babe.
+Yeah, the, the, the sports babe?
 
 [02:32:23] Art Bell:  
 Yeah, the sports babe, and then one other.

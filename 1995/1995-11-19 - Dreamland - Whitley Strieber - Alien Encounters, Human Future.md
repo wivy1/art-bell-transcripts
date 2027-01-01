@@ -851,7 +851,7 @@ Let me tell you the reason I'm asking this
 All right.
 
 [01:03:36] Caller 2:  
-is because I've done a lot of work with psychedelics, you know, for my own spiritual development and to improve my intelligence and so on, and I've noticed, especially with the tryptamine psychedelics such as psilocybin mushrooms, DMT, and so on. This is a motif that comes up very frequently: is the motif of the little man with big eyes. Often there's some high-tech -
+is because I've done a lot of work with psychedelics, you know, for my own spiritual development and to improve my intelligence and so on, and I've noticed, especially with the tryptamine psychedelics such as psilocybin mushrooms, DMT, and so on. This is a motif that comes up very frequently: is the motif of the little man with big eyes. Often there's some high- there's some high-tech -
 
 [01:03:59] Art Bell:  
 All right, all right, sir.

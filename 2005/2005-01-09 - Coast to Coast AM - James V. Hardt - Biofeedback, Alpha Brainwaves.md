@@ -338,16 +338,22 @@ Yes.
 You may find that it's underground, not detectable by the normal means.
 
 [00:26:44] Art Bell:  
-There's something down there.
+There's something-
 
 [00:26:44] Caller 6:  
 Uh, uh, this was four-
 
 [00:26:45] Art Bell:  
-There's something down there.
+Something down there. There's something down there.
 
 [00:26:47] Caller 6:  
-Yes, and indeed, and what's interesting about this area is that Gordon-Michael Scallion, whom you know, been on your show a lot.
+Yes, and indeed, and what's interesting about this area is that Gordon-Michael Scallion, whom you know,
+
+[00:26:54] Art Bell:  
+Oh, yeah.
+
+[00:26:54] Caller 6:  
+Who's done your show a lot.
 
 [00:26:55] Art Bell:  
 Indeed.
@@ -1472,25 +1478,31 @@ And we can unsimulate it or we can reverse it by teaching people how to increase
 How does that get more blood to the brain?
 
 [01:15:19] James V. Hardt:  
-Well, do you know about hand temperature biofeedback? Where people learn to warm their hands?
+Well, do you know about hand temperature biofeedback?
+
+[01:15:23] Art Bell:  
+Ah.
+
+[01:15:23] James V. Hardt:  
+Where people learn to warm their hands?
 
 [01:15:25] Art Bell:  
 Tell me about it.
 
 [01:15:25] James V. Hardt:  
-Well -
+Well, the-
 
 [01:15:26] Art Bell:  
-I have cold hands.
+I- I have cold hands.
 
 [01:15:27] James V. Hardt:  
-Okay.
+Okay, well-
 
 [01:15:27] Art Bell:  
 Very cold hands.
 
 [01:15:28] James V. Hardt:  
-If someone were to place a temperature probe on your finger and turn it into a beep or you know a number flashing on the screen,
+If- if someone were to place a temperature probe on your finger and turn it into a beep or you know a number flashing on the screen,
 
 [01:15:35] Art Bell:  
 Right?
@@ -3254,16 +3266,28 @@ Oh, okay, I'm in San Antonio.
 Yes.
 
 [02:44:07] Caller 25:  
-And I work for a really big health insurance company that actually sent all of us a few months ago some training, on our day off, like a program that helps you with your coherence.
+And I work for a really big health insurance company that actually sent all of us a few months ago to some training on our day off.
+
+[02:44:19] Art Bell:  
+Some- some-
+
+[02:44:19] Caller 25:  
+For a- like a program that helps you with your coherence.
 
 [02:44:23] James V. Hardt:  
 Yes.
 
 [02:44:23] Caller 25:  
-And I was wondering if that was good because most of the people were very mad at having to go on their day off.
+And I was wondering if that was good because most of the people didn't- were, were very mad at having to go on their day off.
 
 [02:44:31] Art Bell:  
-Yeah, yeah. Well, they shouldn't send them on their day off. Do you remember the nature of the training, ma'am?
+Yeah, yeah. Well, they shouldn't send them on their day off.
+
+[02:44:32] Caller 25:  
+And, uh-
+
+[02:44:33] Art Bell:  
+Do you remember the nature of the training, ma'am?
 
 [02:44:36] Caller 25:  
 Yes, it was something. It was a program called HeartMath. And basically, what you were doing, you put your finger in a little finger thing to measure your pulse rate, and you had to try to like think good thoughts and breathe out the bad and breathe in through your heart.

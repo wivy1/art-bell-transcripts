@@ -1167,7 +1167,13 @@ Okay. And by the way, that this is a nice segue because in the Global Consciousn
 By the way, are you still using computers, Dean, or are computers still being used?
 
 [01:18:41] Dean Radin:  
-Oh yeah, yeah, yeah. The- we now have 70 sites, basically every country around the world.
+Oh yeah, yeah, yeah. The- we now have 70 sites.
+
+[01:18:46] Art Bell:  
+70 sites.
+
+[01:18:46] Dean Radin:  
+And basically every country around the world.
 
 [01:18:48] Art Bell:  
 Oh,
@@ -1755,7 +1761,13 @@ So, if this hypothesis were true, then you would say, well, if we really do have
 Since you mentioned it, I have to ask about this. You mentioned perhaps even a drug-induced state. Is there any ongoing experimentation that you're aware of, Dean, involving induced drug states of one sort or another?
 
 [01:53:21] Dean Radin:  
-Yes, they're not happening in the United States because it's not legal here, but they are happening elsewhere.
+Yes, they're not happening in the United States because it's not legal here,
+
+[01:53:27] Art Bell:  
+Uh-huh.
+
+[01:53:27] Dean Radin:  
+but they are happening elsewhere.
 
 [01:53:29] Art Bell:  
 They are, huh?
@@ -1764,10 +1776,22 @@ They are, huh?
 In Brazil, in Amsterdam, where the laws are different.
 
 [01:53:34] Art Bell:  
-Huh.
+Uh-huh.
 
 [01:53:34] Dean Radin:  
-Drugs like ayahuasca are being used, and drugs like psilocybin.
+Drugs like ayahuasca
+
+[01:53:36] Art Bell:  
+Yes.
+
+[01:53:36] Dean Radin:  
+are being used,
+
+[01:53:37] Art Bell:  
+Yes.
+
+[01:53:37] Dean Radin:  
+and drugs like psilocybin.
 
 [01:53:38] Art Bell:  
 Yes.
@@ -2374,10 +2398,10 @@ Dean, welcome back. You said better a lead room, and that started me thinking. W
 No, and well, first of all, the room would not be properly lead.
 
 [02:34:54] Art Bell:  
-Well, okay.
+Well, okay. What-
 
 [02:34:55] Dean Radin:  
-It would be what's called mu-metal-shielded.
+It- it would be what's called mu-metal-shielded.
 
 [02:34:58] Art Bell:  
 Okay.

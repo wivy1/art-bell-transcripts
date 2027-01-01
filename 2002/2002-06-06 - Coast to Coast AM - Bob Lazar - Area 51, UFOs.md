@@ -2228,13 +2228,13 @@ You know, we all saw what was going on.
 I'm, I am curious about this. Let me ask. You obviously had been treated to plenty of security warnings. Probably had to sign a bunch of crap, and so you made some kind of decision at some point to begin leaking stuff. Describe to me how you went through that metamorphosis. You know, how do you get there?
 
 [01:49:57] Bob Lazar:  
-Well, I was perfectly content with the way things were going. You know, once you're on the inside, it's a different state of mind. And you know, if you're on the outside of something, you know, hey, it's not fair. We all should have this information, so on and so forth. But you know, you get kind of a change of attitude once you become privy to the information. You go, you know, those guys don't deserve to know anyway. But that does change after a while, and the impetus really had nothing to do with me initially. Remember, they were still going through all my security, whatnot, whatever they do to.
+Well, I was perfectly content with the way things were going. You know, once you're on the inside, it's a different state of mind. And you know, if you're on the outside of something, you know, hey, it's not fair. We all should have this information, so on and so forth. But you know, you get kind of a change of attitude once you become privy to the information. You go, you know, those guys don't deserve to know anyway. But that does change after a while, and the impetus really had nothing to do with me initially. Remember, they were still going through all my security, the whatnot, whatever they do to-
 
 [01:50:40] Art Bell:  
-It goes on.
+It, it goes on.
 
 [01:50:42] Bob Lazar:  
-Yeah, I mean, they do everything, and they're very concerned about your mental state because that you know, if a person is very depressed or despondent or something like that, it's going to affect their work performance, and especially if they're trusting them with very important secrets, there's going to be a problem.
+Yeah, I mean, they, they do everything, and they're, they're very concerned about your, your mental state because that you know, if a person is very depressed or despondent or something like that, it's going to affect their work performance, and especially if they're trusting them with very important secrets, there's going to be a problem.
 
 [01:50:57] Art Bell:  
 National security.
@@ -2654,13 +2654,25 @@ You know, go on. And when it runs out of gas, it'll never work again. It'll sit 
 Yeah.
 
 [02:12:54] Bob Lazar:  
-And however, when it comes to duplicating it, if they wanted to make one, they couldn't even make the plastic fender on the thing because that material is just amazing to them. Right? I mean, you know, that's a polypropylene or something like that. They just look at it and go, "Wow, it's solid, but it bends and it melts." And you know, they couldn't even make a fender or a turn signal on the thing,
+And however, when it comes to duplicating it, if they wanted to make one, they couldn't even make the plastic fender on the thing because that material is just amazing to them. Right? I mean, you know,
+
+[02:13:05] Art Bell:  
+That's a-
+
+[02:13:06] Bob Lazar:  
+polypropylene or something like that. They, they just look at it and go, "Wow, it's solid, but it bends and it melts." And you know, they couldn't even make a fender or a turn signal on the thing,
 
 [02:13:14] Art Bell:  
-Much less the engine or the-
+Much less
+
+[02:13:14] Bob Lazar:  
+This is the-
+
+[02:13:15] Art Bell:  
+the engine or the-
 
 [02:13:15] Bob Lazar:  
-Oh, forget about the working parts. But this is exactly where we're at. We got a really cool toy, and we've played around with it enough to where we know how it works, and we can make it move around. But when the fuel runs out, or something else happens to the craft, that's it.
+Oh, forget about the working part. But this is exactly where we're at. We got a really cool toy, and we've played around with it enough to where we know how it works, and we can make it move around. But when the fuel runs out, or something else happens to the craft, that's it.
 
 [02:13:33] Art Bell:  
 Then you've just got an inert piece of stuff that you never figured out.

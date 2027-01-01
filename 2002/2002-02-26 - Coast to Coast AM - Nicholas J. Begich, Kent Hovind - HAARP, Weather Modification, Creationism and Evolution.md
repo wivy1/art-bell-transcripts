@@ -1454,10 +1454,28 @@ You mean to win the $250,000?
 That's-
 
 [01:26:02] Art Bell:  
-Hello, hello. You know, that guy bailed out on us.
+Hello?
+
+[01:26:03] Kent Hovind:  
+Hello?
+
+[01:26:04] Art Bell:  
+You know,
+
+[01:26:04] Kent Hovind:  
+Go ahead.
+
+[01:26:04] Art Bell:  
+That guy bailed out on us.
 
 [01:26:07] Kent Hovind:  
-Huh? What you tell him? You need some evidence for evolution. I want to see it.
+Huh?
+
+[01:26:07] Art Bell:  
+He-
+
+[01:26:07] Kent Hovind:  
+Well, just tell him he- he needs some evidence for evolution. I want to see it.
 
 [01:26:10] Art Bell:  
 Well, yeah, but he claimed it. He just claimed that he had. Actually, he forgot the question. Now see, he's gone entirely. He forgot the question, I think, and so he hung up.
@@ -1829,7 +1847,13 @@ But I mean, even getting just past the immediate environments of our little area
 Very interesting. I'd love to read about that.
 
 [01:43:58] Art Bell:  
-I thought you might want to get on to that. It's a true statement. First-time caller line. You're on the air with Doctor Kent Hovind. Hello.
+I- I thought you might want to get on to that. It's a true statement.
+
+[01:44:00] Kent Hovind:  
+Okay.
+
+[01:44:01] Art Bell:  
+First-time caller line. You're on the air with Doctor Kent Hovind. Hello.
 
 [01:44:04] Caller 9:  
 Hello. Coming from Peg City, Winnipeg.
@@ -1847,7 +1871,13 @@ Yes.
 I've been to Winnipeg. Beautiful place.
 
 [01:44:12] Caller 9:  
-Thank you. At any rate, I got a point for the doctor. It can pretty much prove his point, like we're talking about. And I also want to mention about last night's program as well.
+Thank you. At any rate, I got- I got a point for the doctor. It can pretty much prove his point, like we're talking about.
+
+[01:44:17] Art Bell:  
+Okay. Go ahead.
+
+[01:44:18] Caller 9:  
+And I also want to mention about last night's program as well.
 
 [01:44:20] Art Bell:  
 Well, not last night's. One, one. We'll just deal with this show, so if you don't mind, please.

@@ -2117,7 +2117,13 @@ Well, there are the five different countries, and one of them happens to be Saud
 I, well, I understand, but I guess I don't believe it is what I'm saying. I've flown internationally so many times. Everybody fills out the forms. That's all there is to it, and so they know who you are, and you go through customs and immigration, and they know. Well, hopefully they know. West of the Rockies, you're on the air with Kathleen Keating. Hello.
 
 [01:44:23] Caller 16 (Dan):  
-Hi, Art. Hi, this is Dan.
+Hi, Art.
+
+[01:44:24] Art Bell:  
+Hi.
+
+[01:44:24] Caller 16 (Dan):  
+This is Dan.
 
 [01:44:25] Art Bell:  
 Yes, Dan.
@@ -2993,13 +2999,13 @@ Thank you.
 And I have a question for Kathleen. Let me just say this right quick. You're in the Bible here. You've been discovered in the code. You were Traxo in the land of Atlantis. There, you're just all over the place, aren't you?
 
 [02:17:34] Kathleen Keating:  
-Gosh, I don't know.
+Gosh, I- I don't know.
 
 [02:17:35] Caller 32 (Simpson):  
 Art. Art Bell.
 
 [02:17:36] Art Bell:  
-You're talking about me?
+You- you're- you're talking about me?
 
 [02:17:38] Caller 32 (Simpson):  
 Yeah, you know.
@@ -3008,10 +3014,10 @@ Yeah, you know.
 Oh.
 
 [02:17:40] Caller 32 (Simpson):  
-Ask Art backwards as Traxo. Goldberg gave you that baby.
+Ask Art backwards is Traxo. Goldberg gave you that name. You-
 
 [02:17:44] Art Bell:  
-Yeah, I'm not ready to deal with this, sir. Do you have a question?
+All right, yeah, I'm not- I'm not ready to deal with this, sir. Do you have a question?
 
 [02:17:47] Caller 32 (Simpson):  
 Yeah. Looking at the website, your site, Kathleen.

@@ -1628,7 +1628,7 @@ You leave a depression, but you don't leave footprints.
 Not a-
 
 [01:32:53] Wayne Green:  
-And these pictures show clear footprints. Now they showed pictures of the limb when it landed. They were using the retro rockets, and yet when you look at the pictures, there's no hole under them. There's dirt and so forth all under them, showing that there's never been any
+And these pictures show clear footprints. Now they showed pictures of the LEM when it landed. They were using the retro rockets, and yet when you look at the pictures, there's no hole under them. There's dirt and so forth all under them, showing that there's never been any
 
 [01:33:12] Art Bell:  
 Disturbance.
@@ -1670,7 +1670,13 @@ And the amount of radiation that you get.
 Yes.
 
 [01:34:15] Wayne Green:  
-Now the scientific information that's available says that it would take about 6 feet of lead to protect one from those solar flares. Once you get outside the Van Allen belt, and they didn't have anything like that. That limb was flimsy.
+Now the scientific information that's available says that it would take about 6 feet of lead to protect one from those solar flares. Once you get outside the Van Allen belt.
+
+[01:34:27] Art Bell:  
+Mm-hmm.
+
+[01:34:28] Wayne Green:  
+And they didn't have anything like that. That LEM was flimsy.
 
 [01:34:32] Art Bell:  
 So they should be dead.
@@ -1919,7 +1925,13 @@ There's been a number of those. They went there in one island and looked for it 
 Well, I'll buy it. What happened to her?
 
 [01:40:31] Wayne Green:  
-Oh, she was on a spy mission to take photographs of Truck Island for the Navy, and our President Roosevelt had been previously the Secretary of the Navy and knew that they wanted to know what was going on on Truck Island. This is back in 1936, just before World War II.
+Oh, she was- she was on a spy mission to take photographs of Truk Island for the Navy, and
+
+[01:40:40] Art Bell:  
+Mm-hmm.
+
+[01:40:41] Wayne Green:  
+Our President Roosevelt had been previously the Secretary of the Navy and knew that they ha- they wanted to know what was going on on Truk Island. This is back in 1936, just before World War II.
 
 [01:40:54] Art Bell:  
 So they commissioned her,
@@ -2884,8 +2896,8 @@ All right. I know it's painful, Wayne, but I've got a whole stack of faxes here 
 [02:04:12] Wayne Green:  
 Okay. Let's see now. You use potassium carbonate in water, and it doesn't make an awful lot of difference what your concentration is, and you have a couple of nickels which you hang into it, put some either solder on or clip leads onto them, but don't have anything but the nickel in the water, and you pass a current through it. And if you have a couple of batteries there, 24 to 30 volts or something like that, will generate enough current so that you can heat that water. You put a thermometer in the water and then a thermometer outside so that you can measure the difference in heat. And you will find after a few hours and maybe a couple of days, it depends on how fast the hydrogen from the liquid goes into the nickel, that heat will start being generated and the temperature of the liquid will go way up. And then you want to have a little stir in there to stir it, and that's a simple experiment that you can do on your kitchen table.
 
-[02:05:19] Art Bell:  
-All right. Well, we didn't quite cover all the details. Now you can solder on to the two nickels,
+[02:05:18] Art Bell:  
+All right. Well, we- we didn't quite cover all the details. Now you can solder on to the two nickels,
 
 [02:05:23] Wayne Green:  
 Right?
@@ -4006,16 +4018,16 @@ All right, Wayne, it has been wonderful having you here. I want to give you a ch
 Okay, I'd love to. My address is Wayne Green, Peterborough, New Hampshire, zero three four five eight. And if they want to fax me, the number is 603-588-3205. And don't wear my paper out too much.
 
 [02:38:56] Art Bell:  
-I
+I- I-
 
 [02:38:57] Wayne Green:  
-I do try to answer everybody. The last time I was on, Art, I got over 2,500 letters and faxes.
+But I do try to answer everybody. The last time I was on, Art, I got over 2,500 letters and faxes.
 
 [02:39:03] Art Bell:  
-My goodness! And
+My goodness!
 
 [02:39:04] Wayne Green:  
-I got them all answered.
+And I got them all answered.
 
 [02:39:05] Art Bell:  
 You got them all answered.
@@ -4459,13 +4471,13 @@ They went from big toe to little toe. They looked like a human print, but it was
 Holy mackerel!
 
 [02:55:41] Caller 30:  
-And
+And, uh, I just-
 
 [02:55:41] Art Bell:  
-Can you imagine? Can you imagine what would be attached to that?
+Can you imag- can you imagine what would be attached to that?
 
 [02:55:45] Caller 30:  
-Yeah, I could just imagine. But I was so scared that I was out. Actually, we got. I was driving a lowrider pickup, so I stopped just before the snow.
+Yeah, I could just imagine. But I was- I was so scared that I- I was out- actually, we got- I was driving a lowrider pickup, so I stopped just before the snow.
 
 [02:55:58] Art Bell:  
 Yeah.

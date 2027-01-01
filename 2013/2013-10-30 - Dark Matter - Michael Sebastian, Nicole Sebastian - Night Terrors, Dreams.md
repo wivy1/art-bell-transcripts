@@ -111,8 +111,8 @@ Okay, you know, this is none of those terrible things. This is just work. Feveri
 [00:20:13] Michael Sebastian:  
 You want to tune out, right?
 
-[00:20:17] Art Bell:  
-Well, I had to bring that. I had to know. HU. I'm going to try it. I'm absolutely going to try it. All right, all right. Now down to biz. Some of this is going to be really scary stuff. And look, I know that what we're going to talk about affects a lot of people. Thank God, not me, but a lot of people. So, what is a night terror specifically, and where do they come from?
+[00:20:15] Art Bell:  
+All right. Well, I-I had to bring that. I had to know. HU. I'm going to try it. I'm absolutely going to try it. All right, all right. Now down to biz. Some of this is going to be really scary stuff. And look, I know that what we're going to talk about affects a lot of people. Thank God, not me, but a lot of people. So, what is a night terror specifically, and where do they come from?
 
 [00:20:45] Michael Sebastian:  
 Night terror could probably best be described as a nightmare on steroids, and it involves actually physiologically, you have an increased heart rate, increased adrenaline flow, you're experiencing inwardly some extremely negative impressions and visualizations and things that we call a night terror, and you wake up in a cold sweat. Most people, when they experience a night terror, are afraid to go back to sleep. They're common in certain populations, veterans or veterans with PTSD, post-traumatic stress disorder. They'll have a flashback of being shot, being in combat, all the fear and anxiety that goes along with that. Children also, believe it or not, children under five and under the age of five, experienced night terrors quite a bit.
@@ -1123,13 +1123,16 @@ So if somebody had evil intentions and knew you had a weak heart, they would pro
 Yeah, and there we go back to practitioners of the craft. I mean, there are people who are very, very well versed in how to do harm inwardly to other people without even being in their presence. So
 
 [01:47:32] Art Bell:  
-It should be said that most practitioners of the craft are really good people who don't practice black magic. The great majority of them are good people. I don't want the wrong idea to go out tonight that the craft is all evil because it's mostly all good. There are very few people who practice in the darker arts. I understand these people, but really, most practitioners of the craft are very good spiritual people.
+It should be said that most practitioners of the craft are really good people who don't practice black magic. The great majority of them are good people. I don't want the wrong idea to go out tonight that the craft is all evil because it's mostly all good. There are very few people who practice in the darker arts. I understand these people, but really, most practitioners of the craft are very good spiritual people. Yes?
 
-[01:48:02] Nicole Sebastian:  
-Yes, I concur with you.
+[01:48:03] Nicole Sebastian:  
+I concur with you.
 
 [01:48:04] Michael Sebastian:  
-Yes, yes, yes, absolutely.
+Yes, yes, yes.
+
+[01:48:05] Nicole Sebastian:  
+Absolutely.
 
 [01:48:06] Art Bell:  
 Okay. All right. Let's move on. I'm sorry. Go ahead.
@@ -1240,7 +1243,7 @@ And they reincarnate with their owners, even go back and forth from cat to dog, 
 Well, it's a nice thought, but you know, I mean, cats to some degree and dogs act the same way. So I'm not sure that that's easily-
 
 [01:54:37] Nicole Sebastian:  
-Well-
+Well, let me be more-
 
 [01:54:37] Art Bell:  
 Absorbed by me. I mean, they do act in similar ways. Of course, it's true, but I don't know that it means that it's the soul of the departed.
@@ -1653,6 +1656,9 @@ Yep. Soul travel.
 
 [02:28:16] Caller 6 (Sam):  
 All right. Well, thank you.
+
+[02:28:18] Michael Sebastian:  
+You bet.
 
 [02:28:18] Art Bell:  
 Actually, it's my experience that the beginning of soul travel is kind of disturbing. In other words, frequently associated with soul travel or the beginning of possibly leaving your body? There's a kind of a vibration and a humming, and it's not really comfortable.
@@ -2260,10 +2266,10 @@ And one night, I had a dream that she called me, and told me she felt the life b
 You-that was a dream or reality?
 
 [03:12:09] Caller 18 (Buddy):  
-Yeah, dream, dream, dream.
+Yeah. Yeah, dream, dream, dream, dream.
 
 [03:12:11] Art Bell:  
-Dream. Well, you were-I, you know-I'm not a dream expert, but I guess you were concerned about her.
+A dream. Dream. Well, you were-I, you know-I'm not a dream expert, but I guess you were concerned about her.
 
 [03:12:17] Caller 18 (Buddy):  
 Yeah. Well, what about the dreams about having dreams about snakes and wild stuff like that? And I mean, I've had some dreams that so scared I even wake myself up. I know I can wake myself up. You know.
@@ -2404,16 +2410,22 @@ You are absolutely correct, sir.
 Boy, that was really a shot in the dark. But I made it anyway. What's up?
 
 [03:22:56] Caller 20 (Rob):  
-Well, speaking of shots in the dark, Art, I think I know what your announcement is tomorrow. If you want to hear about it, if you want to let me take a shot at it, I will after I talk to these your guests here. But-
+Well, speaking of shots in the dark, Art, I think I know what your announcement is tomorrow.
+
+[03:23:01] Art Bell:  
+Okay.
+
+[03:23:01] Caller 20 (Rob):  
+If you want to hear about it, if you want to let me take a shot at it, I will after I talk to these your guests here. But-
 
 [03:23:07] Art Bell:  
 Okay.
 
 [03:23:07] Caller 20 (Rob):  
-If not, I'll send you an email.
+If not, I'll send you an email. But anyway-
 
 [03:23:09] Art Bell:  
-But anyway, send me an email.
+Okay. Send me an email.
 
 [03:23:11] Caller 20 (Rob):  
 Okay, I'll do it, and I will title it that, Art. I don't know, Rob to Art, something like that. But anyway,
@@ -2435,6 +2447,9 @@ Okay.
 
 [03:24:47] Caller 20 (Rob):  
 I have no idea.
+
+[03:24:50] Art Bell:  
+What it means?
 
 [03:24:50] Nicole Sebastian:  
 How long have you had that dream?

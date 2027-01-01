@@ -2176,7 +2176,19 @@ Praise God! I finally got through to you, Art Bell, after trying for months.
 Yes, sir.
 
 [01:48:14] Caller 6 (Ken):  
-First of all, I'd like to confirm two things and then ask a question, Father Martin. A, yes. Once you've been demonized or bothered, getting rid of it is the greatest thing in the world. Yes, they do try to come back and bother you. I know. I had death delivered off of me. Second of all, I have a question for Father Martin about: Is it possible that a person could be born and have a curse put on them for the rest of their life, where like a cloud of doom is always over them?
+First of all, I'd like to confirm two things and then ask a question, Father Martin.
+
+[01:48:20] Malachi Martin:  
+Mm-hmm.
+
+[01:48:20] Caller 6 (Ken):  
+A, yes. Once you've been demonized or bothered, getting rid of it is the greatest thing in the world. Yes, they do try to come back and bother you. I know. I had death delivered off of me.
+
+[01:48:33] Malachi Martin:  
+Mm-hmm.
+
+[01:48:33] Caller 6 (Ken):  
+Second of all, I have a question for Father Martin about: Is it possible that a person could be born and have a curse put on them for the rest of their life, where like a cloud of doom is always over them?
 
 [01:48:50] Art Bell:  
 Interesting question.
@@ -3187,7 +3199,7 @@ Mm.
 Because of this, the friendship broke off.
 
 [02:18:37] Malachi Martin:  
-Yeah. Did you deal in this?
+Yeah. Did- did you deal in this?
 
 [02:18:40] Caller 16:  
 No, no, I didn't.

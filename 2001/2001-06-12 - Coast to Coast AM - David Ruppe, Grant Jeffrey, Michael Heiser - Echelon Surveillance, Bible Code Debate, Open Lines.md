@@ -245,7 +245,7 @@ Commercial application?
 The purpose of the NSA, what it does, and this is the, you know, this is our biggest spy agency, and this is the one that runs Echelon, basically-
 
 [00:22:16] Art Bell:  
-Well then, David-
+Well- well then, David-
 
 [00:22:16] David Ruppe:  
 At least from the U.S.
@@ -1063,7 +1063,13 @@ Sure,
 Michael, In the Dead Sea Scrolls, there are at least two, and probably more, copies of Isaiah, right?
 
 [01:39:02] Michael Heiser:  
-Yeah, there's the Great Isaiah Scroll, Isaiah A, and then B.
+Yeah, there's the Great Isaiah Scroll, Isaiah A,
+
+[01:39:04] Grant Jeffrey:  
+Yes, that's complete.
+
+[01:39:05] Michael Heiser:  
+and then B.
 
 [01:39:06] Grant Jeffrey:  
 And are there variants between those?
@@ -1817,25 +1823,25 @@ Wouldn't that help settle your argument?
 I think it would be interesting to have it done.
 
 [02:40:07] Michael Heiser:  
-Yeah, if there was a scientific let me just be clear here. I'm not opposed inherently. You know, I try not to put the words God and can't in too many sentences. All right, juxtapose. I'm not opposed inherently to the idea that God could have done something like this, like Grant is describing. Okay, but the Dead Sea Scrolls are just one aspect. I mean, the scribes themselves. Let me use the example. One of the examples in the book. There are 33 letters in the Torah. This is just in the first five books. But the scribes themselves, who produced the Masoretic text, who took out the consonants I'm arguing about, and they put dots over the letters. Okay, those dots signified that that letter was suspect and should be erased. Okay, there's another place where there's there are thousands. You know, some scholars say you know 1,800. Others say a little bit lower, of letters that are confused because they look similar. The scribes noted this. They're aware of it. They're constantly aware of it. They produce notes. They produced reams of material telling this. The people who do Bible code research don't incorporate any of this? I mean, nothing, nada. Okay, they just use the modern Masoretic text, which was developed during the Middle Ages, 1,000 or more years removed from the event of inspiration. And my argument is, if the code is from God, you use the text that the prophets produced.
+Yeah, if there was a scientific let me just be clear here. I'm not opposed inherently. You know, I try not to put the words God and can't in too many sentences. All right, juxtapose. I'm not opposed inherently to the idea that God could have done something like this, like Grant is describing. Okay, but the Dead Sea Scrolls are just one aspect. I mean, the scribes themselves. Let me use the example. One of the examples in the book. There are 33 letters in the Torah. This is just in the first five books. But the scribes themselves, who produced the Masoretic text, who took out the consonants I'm arguing about, and they put dots over the letters. Okay, those dots signified that that letter was suspect and should be erased. Okay, there's another place where there's there are thousands. You know, some scholars say you know 1,800. Others say a little bit lower, of letters that are confused because they look similar. The scribes noted this. They're aware of it. They're constantly aware of it. They produce notes. They produced reams of material telling this. The people who do Bible code research don't incorporate any of this? I mean, nothing, nada. Okay, they just use the modern Masoretic text, which was developed during the Middle Ages, 1,000 or more years removed from the event of inspiration. And my argument is, if the code is from God, you use the text that the prophets produced. Period.
 
 [02:41:30] Grant Jeffrey:  
-I do believe that there are Bible code researchers that use the BHS. And what is interesting-
+I do believe that there are Bible code researchers that use the BHS. And what is interesting is-
 
 [02:41:37] Michael Heiser:  
 That's a modern text built on the medieval work of the Masoretes.
 
 [02:41:40] Grant Jeffrey:  
-But it's a variant from the Masoretic text used by the Jews and their Bible. And what is interesting is that they find that there are codes, but there are less codes per section. Where, let's say, they find 12 codes about Hitler and the Holocaust in the Masoretic text, they find maybe eight in the BHS. We talked a lot about Isaiah 53, but just so our listeners get an example of some other types of codes that are fascinating. One of the most interesting ones, statistically, and by the way, anyone's interested on the internet, go to Bible Code Critic and take a look at the Holocaust codes in Deuteronomy chapter 8 to 12. I talked about them in my book, and here's what they found initially. They found the name Hitler every 22 letters, Auschwitz, Belsen, another death camp, Berlin, King of the Nazis, Levi, an evil house rose up, Eichmann, and a people crying murder and slaughter. And there's a whole lot more. They found that that particular internet site goes into it, and also a statistical analysis. I think you'd find it fascinating.
+Mm-hmm. But it's a variant from the Masoretic text used by the Jews and their Bible. And what is interesting is that they find that there are codes, but there are less codes per section. Where, let's say, they find 12 codes about Hitler and the Holocaust in the Masoretic text, they find maybe eight in the BHS. We talked a lot about Isaiah 53, but just so our listeners get an example of some other types of codes that are fascinating. One of the most interesting ones, statistically, and by the way, anyone's interested on the internet, go to Bible Code Critic and take a look at the Holocaust codes in Deuteronomy chapter 8 to 12. I talked about them in my book, and here's what they found initially. They found the name Hitler every 22 letters, Auschwitz, Belsen, another death camp, Berlin, King of the Nazis, Levi, an evil house rose up, Eichmann, and a people crying murder and slaughter. And there's a whole lot more. They found that that particular internet site goes into it, and also a statistical analysis. I think you'd find it fascinating.
 
 [02:42:53] Michael Heiser:  
-And I would say the same criticism applies. You take those passages, look at the Septuagint, look at the Dead Sea Scrolls, and look at the scribal notations there. Put you know work on the text. Put the letters.
+And I would say the same criticism applies. You take those passages, look at the Septuagint, look at the Dead Sea Scrolls, and look at the scribal notations there. Put you know work on the text. Put the letters-
 
 [02:43:04] Grant Jeffrey:  
-Much less variance, though, in your Isaiah passage.
+Much less variance, though, than in- than in your Isaiah passage.
 
 [02:43:07] Michael Heiser:  
-Well, you haven't you haven't looked. I mean, you were guessing, and you know to be fair, you know, I didn't get this anywhere. I just did this and you know in preparation for the show. So I'm not saying it's out there anywhere to find. But since the spelling practices are the same, the material comes from Qumran. No, they're going to spell consistently. I mean, that we've had 50 years to study the Dead Sea Scrolls, and Malachi Martin's dissertation was on scribal practices, Art.
+Well, you- you haven't, you haven't looked. I mean, you were- you were- you were guessing, and you know to be fair, you know, I didn't get this anywhere. I just did this and you know in preparation for the show. So I'm not saying it's out there anywhere to find. But since the spelling practices are the same, the material comes from Qumran. No, they're going to spell consistently. I mean, that we've had 50 years to study the Dead Sea Scrolls, and Malachi Martin's dissertation was on scribal practices, Art.
 
 [02:43:34] Art Bell:  
 Mm-hmm.
@@ -1979,7 +1985,7 @@ Right.
 Forty. All right. Yeah. I- you know, I get letters in the mail all the time, and email that purports to be the inspired word of God. Laugh as you will.
 
 [02:49:36] Michael Heiser:  
-None of them have my name on it, Artie.
+None of them have my name on it, Art.
 
 [02:49:38] Art Bell:  
 Indeed, but why? Why shouldn't we wonder about the original inspiration? Why? Why should we even have faith that it's other than something that's very, very old and has been passed down? How do we know it's inspired by anything?
@@ -1999,14 +2005,20 @@ Then we are going to end, then gentlemen, on a note of agreement. I want to than
 [02:50:37] Michael Heiser:  
 Thank you.
 
-[02:50:38] Art Bell:  
-Thank you, Grant, too. Thank you, Mike.
+[02:50:37] Grant Jeffrey:  
+Thank you.
 
-[02:50:40] Grant Jeffrey:  
-Enjoyed it.
+[02:50:38] Michael Heiser:  
+Thank you, Grant, too.
+
+[02:50:39] Art Bell:  
+Now I don't-
+
+[02:50:39] Grant Jeffrey:  
+Thank you, Mike. Enjoyed it.
 
 [02:50:40] Art Bell:  
-Okay, we'll have you both back, actually, individually. I'm Art Bell. This is Coast to Coast AM.
+Okay, we'll- we'll have you both back, actually, individually. I'm Art Bell. This is Coast to Coast AM.
 
 [02:53:36] Jim Chenevey:  
 CBS News. I'm Jim Chenevey. A U.S. brokered ceasefire agreement is gaining momentum in the Middle East. CBS News correspondent Robert Berger reports live from Jerusalem.
@@ -2440,7 +2452,7 @@ Take care. Yes, we had a incredible trip to the Orient: Japan, Hong Kong, up int
 I'm not exactly a first-time caller.
 
 [03:40:08] Art Bell:  
-Well, then you can't exactly use this line, sir. Sorry. That's the absolute rule. Why would we have a first-time caller line? It's for first-time callers so they can get through. Let me try again. First-time caller line, you're on the air.
+Well, then you can't exactly use this line, sir. Sorry. That's- that's the absolute rule. Why would we have a first-time caller line? It's for first-time callers so they can get through. Let me try again. First-time caller line, you're on the air.
 
 [03:40:27] Caller 7 (Lane):  
 Hello, my name is Lane. I'm calling from Falls Church, Virginia.
@@ -2697,8 +2709,8 @@ A decoder of crop circles. So when you approached NASA and said, "Hey NASA, I've
 [03:49:50] Caller 10 (Dan):  
 I didn't get a response.
 
-[03:49:56] Art Bell:  
-Are you surprised you didn't get a response?
+[03:49:53] Art Bell:  
+Mm-hmm. Are you surprised you didn't get a response?
 
 [03:49:59] Caller 10 (Dan):  
 No, but they're talking about it now. You read a news story about it?
@@ -3142,16 +3154,22 @@ Well, all right, but you know, here's what I say to all the New World Orderlies 
 But it won't.
 
 [04:17:23] Art Bell:  
-Well, yeah. Well, okay.
+Well, yeah. Well, okay, but-
 
 [04:17:24] Caller 15:  
-But if it did, I'd be all for it.
+If it did, I'd be all for it.
 
 [04:17:26] Art Bell:  
 You would.
 
 [04:17:27] Caller 15:  
-I would. All right. But it won't. There are all kinds of signs now. And bring guests on and talk about that.
+I would.
+
+[04:17:27] Art Bell:  
+All right.
+
+[04:17:28] Caller 15:  
+But it won't. There are all kinds of signs now. And bring guests on and talk about that.
 
 [04:17:33] Art Bell:  
 And the question is, what would we do with the people who didn't agree with our new constitution?

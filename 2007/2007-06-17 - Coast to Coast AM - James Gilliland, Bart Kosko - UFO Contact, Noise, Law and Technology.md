@@ -641,7 +641,13 @@ Very good. That's just and then the idea of putting something rubber under the a
 It cuts it down, and I think it helps clean things ultimately and move things.
 
 [01:03:30] Art Bell:  
-Yeah, washers, dryers, refrigerators, that sort of thing. I'm going to do that. Thank you very much. What a wonderful idea.
+Yeah, washers, dryers, refrigerators, that sort of thing.
+
+[01:03:33] Bart Kosko:  
+Yes.
+
+[01:03:34] Art Bell:  
+I'm going to do that. Thank you very much. What a wonderful idea.
 
 [01:03:38] Bart Kosko:  
 You're welcome.
@@ -1493,7 +1499,13 @@ I'd like to meet an alien and ask him or her it that.
 Let's go to a source of white noise, Niagara Falls, New York. John, you're on with Dr. Kosko.
 
 [02:31:44] Caller 10 (John):  
-Hi, it's an absolute thrill to be on with you guys. An amazing show, that's for sure. I was going to talk to Bart about I'm studying right now some neuroscience stuff, looking to do a mind machine connection, sort of end game. And was wondering what for two things about that subject in connecting minds to computers and reading what's in like the neural, you know, what's in your mind. As you said, the nanotubes could be a way to do that. Could you also use magnetism as in like pinpoint, like a laser, like of a field of many many pinpoint like where where it shoots something to sense what the electrons are doing, firstly and secondly as far as canceling out waves as you were talking with noise and noise canceling, could you also do that if the to something in your mind as far as like I'm not sure how much your thoughts would act like a wave, but could you in effect cancel out someone's thoughts by shooting some kind of a sound wave or something like that?
+Hi, it's an absolute thrill to be on with you guys. An amazing show, that's for sure. I was going to talk to Bart about I'm studying right now some neuroscience stuff, looking to do a mind machine connection, sort of end game. And was wondering what for two things about that subject in connecting minds to computers and reading what's in like the neural, you know, what's in your mind. As you said, the nanotubes could be a way to do that. Could you also use magnetism as in like pinpoint, like a laser, like of a field of many many pinpoint like where where it shoots something to sense what the electrons are doing, firstly and secondly as far as canceling out waves as you were talking with noise and noise canceling, could you also do that if the to something in your mind as far as like I'm not sure how much your thoughts would act like a wave, but could you in effect cancel out someone's thoughts by
+
+[02:32:42] Art Bell:  
+Hmm.
+
+[02:32:42] Caller 10 (John):  
+shooting some kind of a sound wave or something like that?
 
 [02:32:44] Bart Kosko:  
 Would be great if we could. The first question goes to I think NMR or nuclear magnetic resonance. You know we do have very faint magnetic traces in the brain, and you can manipulate those and measure those. It's an ongoing thing. The thing to remember about neurons, you got about 100 billion of them, roughly the number of stars in the Milky Way galaxy, and they take spike trains coming in, like one zero trains pouring in from about 10,000 different neurons at any given time, and they emit their own spike trains, so it spikes to spikes, and we just can't figure out what that is. And if not the greatest question of neuroscience is how to decode the language of spikes, and if you could do that, then maybe you could at the wave level, because they very well have wave structure. Maybe you could affect that, enhance that, cancel that. We just don't know.
@@ -1514,10 +1526,22 @@ I have three quick points, observations on noise, and I don't know why this is, 
 They juice it up.
 
 [02:33:54] Caller 11 (Dan):  
-Yeah, exactly. They do juice it up, and I think another paradox.
+Yeah, exactly.
+
+[02:33:54] Bart Kosko:  
+They do juice it up.
+
+[02:33:55] Caller 11 (Dan):  
+And I think another paradox is-
 
 [02:33:57] Bart Kosko:  
-You should change your channel, and if enough people do that, they'll stop doing that.
+You should change your channel, and if enough people do that,
+
+[02:33:59] Caller 11 (Dan):  
+Absolutely.
+
+[02:33:59] Bart Kosko:  
+they'll stop doing that.
 
 [02:34:00] Art Bell:  
 You know what? Let me interject here. Actually, the noise doesn't reach a higher measured decibel level. What it reaches is the same decibel level, but it's so compressed that it's up at that decibel level the whole time. So it sounds louder.

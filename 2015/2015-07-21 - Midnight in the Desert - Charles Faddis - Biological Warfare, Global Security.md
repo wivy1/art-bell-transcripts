@@ -695,7 +695,7 @@ Well, I think there's a huge prospect. I mean, a huge element of this, which is 
 Exactly,
 
 [01:15:18] Charles Faddis:  
-You know, he's clearly focused on we got to renew relations with Cuba. He really thinks we need to have a new era with Iran, and he kind of, I think, just basically wants to ignore the reality of the situation in pursuit of these things. There's even actually a notch further than that. When you listen to some of the administration officials and you read the things that they're saying, read that the things that they're writing. What you here is actually this idea that somehow they believe that Iran can be a force for good, for stability, a positive force in the region, which is so misguided. I mean, the first time I heard that, as a guy who's worked Iranian stuff for a long time, the first time I heard a whiff of that, I almost went into anaphylactic shock. I found it so mind boggling that anybody could have that conception of the this current Iranian government, but they apparently do believe that in the White House, at least some people that that the Iranians can be a positive force in the Middle East, and of course, all of our traditional allies in the Middle East are horrified by all of this.
+You know, he's clearly focused on we got to renew relations with Cuba. He really thinks we need to have a new era with Iran, and he kind of, I think, just basically wants to ignore the reality of the situation in pursuit of these things. There's even actually a notch further than that. When you listen to some of the administration officials and you read the things that they're saying, read that the things that they're writing. What you hear is actually this idea that somehow they believe that Iran can be a force for good, for stability, a positive force in the region, which is so misguided. I mean, the first time I heard that, as a guy who's worked Iranian stuff for a long time, the first time I heard a whiff of that, I almost went into anaphylactic shock. I found it so mind boggling that anybody could have that conception of the this current Iranian government, but they apparently do believe that in the White House, at least some people that that the Iranians can be a positive force in the Middle East, and of course, all of our traditional allies in the Middle East are horrified by all of this.
 
 [01:16:38] Art Bell:  
 Sure,
@@ -725,13 +725,19 @@ Military installations in Iran are not covered by the inspection regime under th
 Sure.
 
 [01:18:34] Charles Faddis:  
-So saying that we're just kind of not going to address that issue, that's a huge deal. Let's see, they enriched uranium. They have the something like 98% of it has to be sent out of the country. Not specified exactly where it's going to be sent, but the smart money says Russia is going to take it. That means that we're going to take all this Iranian enriched uranium and give it to Vladimir Putin, and then Vladimir Putin's good faith is the only thing that will stop it from being handed back to the Iranians. So if that makes you sleep well at night, it doesn't make me sleep well at night.
+So saying that we're just kind of not going to address that issue, that's a huge deal. Let's see, they enriched uranium. They have the something like 98% of it has to be sent out of the country. Not specified exactly where it's going to be sent, but the smart money says Russia is going to take it. That means that we're going to take all this Iranian enriched uranium and give it to Vladimir Putin, and then Vladimir Putin's good faith is the only thing that will stop it from being handed back to the Iranians. So if that makes you sleep well at night-
+
+[01:19:13] Art Bell:  
+Not at all!
+
+[01:19:13] Charles Faddis:  
+It doesn't make me sleep well at night.
 
 [01:19:15] Art Bell:  
 No.
 
 [01:19:15] Charles Faddis:  
-What assurance is that? That's none. Last thing I'll hit: they have spent years and ungodly amounts of money on developing ballistic missiles that are of use militarily only for one thing-to carry a nuclear weapon. There's no other payload that you can put on them, for a lot of reasons that I won't go into here. That makes any sense militarily. It is a nuclear weapon delivery vehicle.
+What assurance is that? That's none. Last thing I'll hit: they have spent years and ungodliest amounts of money on developing ballistic missiles that are of use militarily only for one thing-to carry a nuclear weapon. There's no other payload that you can put on them, for a lot of reasons that I won't go into here. That makes any sense militarily. It is a nuclear weapon delivery vehicle.
 
 [01:19:44] Art Bell:  
 Oh, clearly you're trying to cheer me up.
@@ -743,7 +749,7 @@ From the beginning of the negotiations, they stated as a precondition that they 
 Well, to carry the weapon that you and I are talking about-that we're probably going to keep building anyway, despite the agreement. Hold tight, right where you are. From the high desert, the great American Southwest. This is Midnight in the Desert, and I'm Art Bell.
 
 [01:20:56] Leo Ashcraft:  
-For Dark Matter News, I'm Leo Ashcraft. Scientists have proven a robot can show a glimmer of consciousness. In an experiment, NAO robots were programmed to think two of them took dumbing pills to prevent them from speaking, while one had been given a placebo. They all tried to respond to a question about which robots took the pills, with one able to recognize its own voice and reason it could speak. While all of them tried to answer, only one was able to respond aloud by saying, "I don't know." It seemed to take a while to consider the question before standing up and answering. The robot that spoke recognized its own voice and said, "Sorry, I know now. I was able to prove that I was not given a dumbing pill." Its response demonstrates a basic level of self-awareness as well as good manners. The test also shows that the robot could understand a question as well as demonstrate reasoning and recognize its own voice. The last visible feature of a suburban Pittsburgh mall that appeared in George Romero's 1978 zombie classic Dawn of the Dead is being given a new life. A small footbridge from the Monroeville Mall will be removed and taken to the Senator John Heinz History Center in Pittsburgh. Romero has said he chose a mall for much of the film's undead action to serve as social commentary on mindless commercialism. The bridge will be packed up and moved on Wednesday. This is Dark Matter News.
+For Dark Matter News, I'm Leo Ashcraft. Scientists have proven a robot can show a glimmer of consciousness. In an experiment, NAO robots were programmed to think two of them took dumbing pills to prevent them from speaking, while one had been given a placebo. They all tried to respond to a question about which robots took the pills, with one able to recognize its own voice and reason it could speak. While all of them tried to answer, only one was able to respond aloud by saying, "I don't know." It seemed to take a while to consider the question before standing up and answering. The robot that spoke recognized its own voice and said, "Sorry, I know now. I was able to prove that I was not given a dumbing pill." Its response demonstrates a basic level of self-awareness as well as good manners. The test also shows that the robot could understand a question as well as demonstrate reasoning and recognize its own voice. The last visible feature of a suburban Pittsburgh mall that appeared in George Romero's 1978 zombie classic Dawn of the Dead is being given a new life. A small footbridge from the Monroe Mall will be removed and taken to the Senator John Heinz History Center in Pittsburgh. Romero has said he chose a mall for much of the film's undead action to serve as social commentary on mindless commercialism. The bridge will be packed up and moved on Wednesday. This is Dark Matter News.
 
 [01:22:18] Unknown Speaker 2:  
 One of the hardest things I had to live through was knowing when Jared disappeared. I was part of that circle that he counted on, and I wasn't there for him.
@@ -851,7 +857,13 @@ No. Well, you'd have to call CNN and ask.
 Or Fox. I don't hear Fox yelling either.
 
 [01:37:43] Charles Faddis:  
-I don't. You're right. Nobody's talking. Nobody's talking about it. In fact, here are just a couple other points to make it even worse. U.S. Army is in the midst of a drawdown. They're talking about another 45,000 troops. They're going to cut. Right. On the chopping block for this next round of cuts are the Army brigades that are in Alaska, which are actually the only forces of any size that we have anywhere close to the Arctic. We're getting ready to cut them as the Russians are moving in. In Norway, the Norwegians have a base built in northern Norway, it's built at the height of the Cold War, built into the side of a mountain, like something out of a James Bond film. You can drive submarines into this thing, everything.
+I don't. You're right. Nobody's talking. Nobody's talking about it. In fact, here are just a couple other points to make it even worse. U.S. Army is in the midst of a drawdown. They're talking about another 45,000 troops they're going to cut.
+
+[01:37:56] Art Bell:  
+Right.
+
+[01:37:56] Charles Faddis:  
+On the chopping block for this next round of cuts are the Army brigades that are in Alaska, which are actually the only forces of any size that we have anywhere close to the Arctic. We're getting ready to cut them as the Russians are moving in. In Norway, the Norwegians have a base built in northern Norway, it's built at the height of the Cold War, built into the side of a mountain, like something out of a James Bond film. You can drive submarines into this thing, everything.
 
 [01:38:22] Art Bell:  
 Wow!

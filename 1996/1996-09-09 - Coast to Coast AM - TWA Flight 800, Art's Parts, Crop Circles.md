@@ -100,10 +100,22 @@ Yeah, it's just sitting here giving us a lot of rain, but I don't believe it. Th
 Right.
 
 [00:24:27] Caller 1:  
-It's just it's just lots and lots.
+It's just it's just lots and lots of rain.
 
 [00:24:29] Art Bell:  
-Lots of water. Yeah. All right. Well, listen. Thank you. Thank you very, very much for the report. Take care. And now I will open the east of the Rockies for everybody. I just wanted to get a report. Lots of rain. Those poor people. Well, it's south of them and sort of beating them to death with the circulation, just bringing rain bands over them and sitting there. Nobody knows exactly what's going to happen. Hopefully, it will not come to the mainland, but I have this awful feeling that it will. It'll build, it'll intensify, it will take aim, and it will hit the U.S. mainland. Probably. Total bummer. West of the Rockies, you're on the air. Hello.
+Lots of water. Yeah. All right. Well, listen.
+
+[00:24:31] Caller 1:  
+Okay.
+
+[00:24:31] Art Bell:  
+Thank you. Thank you very, very much for the report.
+
+[00:24:33] Caller 1:  
+Okay. Bye-bye.
+
+[00:24:34] Art Bell:  
+Take care. And now I will open the east of the Rockies for everybody. I just wanted to get a report. Lots of rain. Those poor people. Well, it's south of them and sort of beating them to death with the circulation, just bringing rain bands over them and sitting there. Nobody knows exactly what's going to happen. Hopefully, it will not come to the mainland, but I have this awful feeling that it will. It'll build, it'll intensify, it will take aim, and it will hit the U.S. mainland. Probably. Total bummer. West of the Rockies, you're on the air. Hello.
 
 [00:25:10] Caller 2:  
 Hello.
@@ -340,7 +352,7 @@ I've got a sort of an ultimate conspiracy theory here about the crop circles.
 You know what somebody did? Somebody sent me a fax a little earlier tonight and said they think crop circles are HAARP. They also think that Saddam Hussein is going to be found with a with red burn marks all over him in the middle of a crop circle in Iraq.
 
 [00:33:58] Caller 5 (James):  
-This has nothing to do with people on Earth. I'm talking about, I guess, interplanetary conspiracy.
+Well, this has nothing to do with people on Earth. I'm talking about, I guess, interplanetary conspiracy.
 
 [00:34:03] Art Bell:  
 Really?
@@ -2412,22 +2424,34 @@ Yeah. As a matter of fact, I had to bend down to touch it to make sure it was re
 I think I'd do some inquiry about that. Go tell the bricklayers that you know the reports of your death have been greatly exaggerated in Brictum,
 
 [02:09:46] Caller 27 (Cindy):  
-I came home and told my husband about it. He said, "He said he didn't know that I had had that in there."
+I came home and told my husband about it. He said,
+
+[02:09:49] Art Bell:  
+He said, "See, see-"
+
+[02:09:49] Caller 27 (Cindy):  
+"You didn't know that I had had that put in there, did you?"
 
 [02:09:53] Art Bell:  
 That's right. No more fights as of now.
 
 [02:09:56] Caller 27 (Cindy):  
-Well,
+Well, thank you, Art.
 
 [02:09:56] Art Bell:  
-Thank you, Lord. If you're good for a year, the brick comes out.
+If you're- if you're good for a year, the brick comes out.
 
 [02:10:01] Caller 27 (Cindy):  
-Huh. I guess.
+Uh-huh. I guess.
 
 [02:10:02] Art Bell:  
-All right. Thanks for the call. Thanks a lot. That's really weird. That's really weird. I wouldn't like that at all. In memory of, in your name, in the brick. Very bad. Very bad. West of the Rockies, you're on the air. Good morning.
+All right. Thanks for the call.
+
+[02:10:03] Caller 27 (Cindy):  
+Thanks a lot.
+
+[02:10:04] Art Bell:  
+That's really weird. That's really weird. I wouldn't like that at all. In memory of, in your name, in the brick. Very bad. Very bad. West of the Rockies, you're on the air. Good morning.
 
 [02:10:29] Caller 28 (David):  
 Hello, David, Santa Clarita.
@@ -3012,7 +3036,13 @@ It was- had nothing to do with the socialist programs that pulled us. That that 
 I got news for you, buddy. There was soil erosion all through this nation. The banking systems, the financial systems, couldn't hold up. They still wouldn't hold up if it wasn't government standing behind them. Then
 
 [02:31:17] Caller 33 (Ben):  
-Tell me this: Why is it the big business sucks up to the Democratic Party? Why is it the big business sucks up to the Democratic Party? Can you tell me that? Why do they?
+Tell me this: Why is it the big business sucks up to the Democratic Party?
+
+[02:31:26] Caller 32 (Socialist from Kansas City):  
+I'm sorry, I couldn't hear you.
+
+[02:31:27] Caller 33 (Ben):  
+Why is it the big business sucks up to the Democratic Party? Can you tell me that? Why do they?
 
 [02:31:33] Caller 32 (Socialist from Kansas City):  
 They're in power.

@@ -2304,7 +2304,13 @@ I don't care.
 Well, I'll allow him to go first.
 
 [02:00:05] Caller 29:  
-Okay. Well, I'll just state it pretty simply: that weapons like this aren't needed for normal citizens to defend themselves against anything but a large-scale attack, which is what the actual militia, the National Guard, the armed forces, which are made up of normal citizens, are there to do. And if it comes down to the entire government collapsing on its citizens, I don't think one person with an assault rifle out of a thousand, which is probably what the true numbers of it are going to be, is going to do any good. Okay. It's just going to protract it. That's all it will serve to do.
+Okay. Well, I'll just state it pretty simply: that weapons like this aren't needed for normal citizens to defend themselves against anything but a large-scale attack, which is what the actual militia, the National Guard, the armed forces, which are made up of normal citizens, are there to do. And if it comes down to the entire government collapsing on its citizens, I don't think one person with an assault rifle out of a thousand, which is probably what the true numbers of it are going to be, is going to do any good.
+
+[02:00:38] Caller 30:  
+Okay.
+
+[02:00:39] Caller 29:  
+It's just going to protract it. That's all it will serve to do.
 
 [02:00:41] Caller 30:  
 Okay. Again, to call any kind of weapon that's not fully automatic an assault weapon is ridiculous. I mean, my .22 hanging in the closet holds 16 shots and can fire just as fast as any AR-15. My hunting rifle will do the same thing. My shotgun will do the same thing.
@@ -2654,7 +2660,7 @@ Right. I've got you, sir. Thank you, and I'm familiar with the argument. Once ag
 Green River, Wyoming.
 
 [02:15:37] Art Bell:  
-Green River, Wyoming. Where is Green River, Wyoming, sir?
+Green River, Wy- Where is Green River, Wyoming, sir?
 
 [02:15:41] Caller 33:  
 It's in the southwest corner of Wyoming.
@@ -3392,10 +3398,10 @@ How are they doing that?
 You know, like to selling them.
 
 [02:42:10] Art Bell:  
-Well, I'm angry then because I missed mine. I had to go out and buy mine. I paid good money for it.
+Well, I'm angry then because I missed mine. I had to go out and buy mine. I paid good money for it. And I-
 
 [02:42:16] Caller 43:  
-Well, I, you know, what I'm saying is they're making them available to the people. Okay.
+Well, I, I, you know, what I'm saying is they're making them available to the people. Okay.
 
 [02:42:20] Art Bell:  
 Well, they didn't make it available to me till I coughed up hundreds of dollars, and that's what made it available.

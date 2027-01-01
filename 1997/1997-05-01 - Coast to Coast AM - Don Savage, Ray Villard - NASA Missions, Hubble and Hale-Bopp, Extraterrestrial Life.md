@@ -176,10 +176,10 @@ To anarchy, right? Who knows?
 And they said it requires further study.
 
 [00:18:27] Art Bell:  
-Ah,
+Uh, does-
 
 [00:18:27] Don Savage:  
-Those are things they suggested were you know that that we do other studies and follow up. I don't know if that any studies like that were done, but that was an interesting discussion.
+Some of the things they suggested were you know that that we do other studies and follow up. I don't know if that any studies like that were done, but that was an interesting discussion.
 
 [00:18:39] Art Bell:  
 It was and is. Do you know of any other? You just said you don't really know of any other studies done since Brookings that would tend to confirm or refute those findings.
@@ -245,7 +245,7 @@ I think that if I can interject one thing that I think came to light after the a
 That's quite a statement to make. Is it? Just taking a side course, based on what you just said, almost 100% that there is life out there. Do you consider it unusual that we have no evidence of that yet? In other words, our society, for example, right now radiates all kinds of RF energy all across the spectrum known to us, and you would think that other societies would at least pass through a period of evolution in their evolution, where they would do the very same thing. So is that a very short time? Are you not surprised that we have not received signals that would indicate intelligent life yet?
 
 [00:25:46] Don Savage:  
-Yeah, that's a really interesting thing that's being researched now. A number of eminent scientists and people for many years have postulated that that at least at some point in some advanced civilization they go through a phase of using radio as we are now. We've been doing it for you know roughly eighty ninety years. We've been radiating stuff into space. So there's a bubble of this kind of radio going from Earth out to about 90 or so light years away. So stars that are within that, and if they have the capability, could possibly pick up some signals from back early in our radio days. Signals would be extremely weak, but it's possible. And in fact, we have been listening on and off through the last 30 years or so for these kinds of signals, both in NASA with the so-called SETI program, Search for Extraterrestrial Intelligence. And when that program was disestablished in 1993, it was picked up by a private institution out in California using most of the same equipment and getting new equipment and private funding, and they're continuing with that research. Yeah, and it is disappointing, I guess, but the search goes on. They haven't detected any, I guess, clear signals or indications that they found some kind of intelligent signals coming from outer space.
+Yeah, that's a really interesting thing that's being researched now. A number of eminent scientists and people for many years have postulated that that at least at some point in some advanced civilization they go through a phase of using radio as we are now. We've been doing it for you know roughly eighty ninety years. We've been radiating stuff into space. So there's a bubble of this kind of radio waves going from Earth out to about 90 or so light years away. So stars that are within that, and if they have the capability, could possibly pick up some signals from back early in our radio days. Signals would be extremely weak, but it's possible. And in fact, we have been listening on and off through the last 30 years or so for these kinds of signals, both in NASA with the so-called SETI program, Search for Extraterrestrial Intelligence. And when that program was disestablished in 1993, it was picked up by a private institution out in California using most of the same equipment and getting new equipment and private funding, and they're continuing with that research. Yeah, and it is disappointing, I guess, but the search goes on. They haven't detected any, I guess, clear signals or indications that they found some kind of intelligent signals coming from outer space.
 
 [00:27:20] Art Bell:  
 I have heard rumors. Maybe you can confirm or deny them that there are a number of signals that they have considered to be significant, not not ones that they declared, not the "oh my god, here it is" signal, but signals that were very very interesting in terms of possibly Indicating something of irregularity that would indicate life. Have you heard that?
@@ -392,7 +392,7 @@ So we all agree.
 A very intriguing place to go. So everybody was very shocked when we heard the first report. Of course, said NASA rejects a mission to Europa. Now I understand that it was not quite like that, and that there were presentations by scientists for projects to take up what budget there is to apportion money for missions, and that Europa, I think I can quote accurately here, didn't make the cut, or the two proposals to go to Europa did not make the cut. Is that correct?
 
 [00:47:10] Don Savage:  
-Yeah. Let me tell you what this was all about. year, in the middle of last year, there was a proposal or request for proposals that NASA sent out, which we do periodically for various spacecraft programs. And this particular one was for the Discovery program of small, what we call small, in the neighborhood of $150 million to $180 million missions, which historically, let's see, that's a relatively inexpensive planetary spacecraft. And we requested the scientific community and spacecraft designers and builders and scientists to propose missions for this. We were going to select five missions at this point, and for further study, they would be funded at a certain level to then look at in more detail these five missions. Each team would come back later on this year, and out of that five, then one would be selected that would have the greatest chance of making it to its goal. So right now we have some very exciting things going on in the Discovery program, but you know I'll get into that later. But to address the specific question, there were 34 proposals that came in. Two of them had to do with missions to Europa, and these were made you know as I said again last year. These missions were put together. This was before the recent, you know, big excitement about Europa, and when you looked at these particular missions that were proposed against and evaluated against the other 32 (34 total) by a panel of 50 scientists and engineers, both in and out of NASA, I think the majority were actually outside of NASA that reviewed these proposals. They selected the top five that had the greatest chance of succeeding in their mission and answering some very key questions. And these two Europa missions were just not deemed to among the best proposals for doing that. Let me tell you the ones that did make it. We're going to send a we're not going to send a spacecraft. One one of these five would eventually be a mission. One of them proposes to send a spacecraft to study Mercury. Another one the atmosphere of Venus. One mission wants to go to the Martian moons and gather some surface material from there and return them to Earth for study. And one of them wants to one mission wants to collect solar wind and return it to Earth. And one very interesting one it relates to a previous discussion wants to go to a comet nucleus, take images and spectral maps and of at least three comet nuclei, and analyze the dust flowing from them. And-
+Yeah. Let me tell you what, what this was all about. Sometime last year, in the middle of last year, there was a proposal or request for proposals that NASA sent out, which we do periodically for various spacecraft programs. And this particular one was for the Discovery program of small, what we call small, in the neighborhood of $150 million to $180 million missions, which historically, let's see, that's a relatively inexpensive planetary spacecraft. And we requested the scientific community and spacecraft designers and builders and scientists to propose missions for this. We were going to select five missions at this point, and for further study, they would be funded at a certain level to then look at in more detail these five missions. Each team would come back later on this year, and out of that five, then one would be selected that would have the greatest chance of making it to its goal. So right now we have some very exciting things going on in the Discovery program, but you know I'll get into that later. But to address the specific question, there were 34 proposals that came in. Two of them had to do with missions to Europa, and these were made you know as I said again last year. These missions were put together. This was before the recent, you know, big excitement about Europa, and when you looked at these particular missions that were proposed against and evaluated against the other 32 (34 total) by a panel of 50 scientists and engineers, both in and out of NASA, I think the majority were actually outside of NASA that reviewed these proposals. They selected the top five that had the greatest chance of succeeding in their mission and answering some very key questions. And these two Europa missions were just not deemed to among the best proposals for doing that. Let me tell you the ones that did make it. We're going to send a we're not going to send a spacecraft. One one of these five would eventually be a mission. One of them proposes to send a spacecraft to study Mercury. Another one the atmosphere of Venus. One mission wants to go to the Martian moons and gather some surface material from there and return them to Earth for study. And one of them wants to one mission wants to collect solar wind and return it to Earth. And one very interesting one it relates to a previous discussion wants to go to a comet nucleus, take images and spectral maps and of at least three comet nuclei, and analyze the dust flowing from them. And-
 
 [00:50:21] Art Bell:  
 Well, of all those you just mentioned, Don, do any of them have the possibility of detecting life that a mission to Europa would have?
@@ -683,19 +683,40 @@ I think number one, they would really want to work on that data very hard and re
 So, so you might not even know.
 
 [01:22:38] Ray Villard:  
-I think when they reach the point that they really thought they had something, they would go ahead and publish. And I can tell you, dealing with the scientific community is very hard to keep secrets. Once you have something really exciting, that spreads through the community like wildfire. Gentleman, I don't think I'd immediately know, but I think anything of that nature would be very hard to keep under wraps.
+I think when they reach the point that they really thought they had something, they would go ahead and publish. And I can tell you, dealing with the scientific community is very hard to keep secrets. Once you have something really exciting, that, that, that spreads through the community like wildfire.
+
+[01:22:55] Art Bell:  
+Gentlemen-
+
+[01:22:56] Ray Villard:  
+I don't think I'd immediately know, but I think anything of that nature would be very hard to keep under wraps for-
 
 [01:23:02] Art Bell:  
 All right, gentlemen. Gentlemen, we're at the end of the second hour. It's not enough. Would either one or both of you like to volunteer to do one more hour?
 
-[01:23:10] Don Savage:  
-Sure, I'm happy to stay with you.
+[01:23:10] Ray Villard:  
+Sure, I'm having a ball.
+
+[01:23:11] Don Savage:  
+I'll, I'll stay with you.
 
 [01:23:13] Art Bell:  
-Is that both?
+Is that, is that both?
 
 [01:23:14] Don Savage:  
-That's both of us. of us. Yeah, and in fact I'd like to comment on that question if you come back.
+That's both of us.
+
+[01:23:14] Ray Villard:  
+Yeah.
+
+[01:23:15] Don Savage:  
+Yeah, and in fact I'd like to comment on that question if you come back.
+
+[01:23:15] Art Bell:  
+Good, good.
+
+[01:23:17] Ray Villard:  
+Yeah.
 
 [01:23:18] Art Bell:  
 All right, good. It is an important one. My guests are Don Savage and Ray Villard, both from NASA. A very unusual opportunity to ask the people of NASA questions. Now I am going to try and open the phone lines. As you know, I've got a new phone system here, and so I trust that it will work properly. But when we come back, we will deal with the question of who would be told and when, and we'll try and get the phone lines open. Okay, that's the deal. I'm Art Bell, and from the High Desert, this is CBC.

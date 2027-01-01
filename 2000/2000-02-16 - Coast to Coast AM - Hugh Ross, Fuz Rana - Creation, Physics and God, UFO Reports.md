@@ -787,10 +787,7 @@ Well, given the laws of physics, if you take away the predators, is life better 
 
 The other point I was going to make is that God does not declare this creation perfect. He says it is good, but that it's not perfect. The perfect creation will come in the future. In other words, this whole system of predators and parasites and the death over 3.86 billion years is all preparatory to the perfect creation that will come. These laws of physics and this system of predation and parasites enables us to set up the means by which God can work through us human beings to rapidly conquer the problem of evil.
 
-Once evil is conquered, as you'll see in the pages of the Bible, we have the promise of different laws of physics, different dimensionality, and a perfect creation.
-
-[01:30:50] Hugh Ross:  
-They'll replace the good creation.
+Once evil is conquered, as you'll see in the pages of the Bible, we have the promise of different laws of physics, different dimensionality, and a perfect creation. They'll replace the good creation.
 
 [01:30:51] Art Bell:  
 I have noticed, as many others have, doctors, that during just about every war, every side holds up their work and their God as being on their side in that war to kill others who believe in another God.
