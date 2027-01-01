@@ -2099,13 +2099,13 @@ Okay.
 Not the kind, sweet memory that they were sitting here smiling about the moment.
 
 [02:04:42] Art Bell:  
-So it may be non hypnosis, but it's still a suggestion technique. Yes.
+So it may be non hypnosis, but it's still a suggestion technique. Yes?
 
 [02:04:48] Derrel Sims:  
-Not really. This particular technique is very - the reason the PhD psychologists love it. The reason I've taught it to them is because it's not suggestive and it involves all kinds.
+Not really. This particular technique is very - the reason the PhD psychologists love it. The reason I've taught it to them is because it's not suggestive and it can pull up all kinds of-
 
 [02:05:00] Art Bell:  
-It involved linguistics, right? In other words, putting -
+You said it was- it involved linguistics, right? In other words, putting -
 
 [02:05:04] Derrel Sims:  
 No, it's not. It's difficult. It's - that's why I wish you would have been there because when you see this, it's just stunning to see the difference between hypnosis and something very conscious, non-suggested. But the fact is that you also have memory markers that occur in your memory.

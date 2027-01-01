@@ -1640,7 +1640,7 @@ All right. Well, earlier in the program, you took the opportunity to lay one on 
 Right.
 
 [01:42:11] Art Bell:  
-I would take it that your view on why Brazil has lots of flex vehicles and we have very few leads right up to the top. Yes.
+I would take it that your view on why Brazil has lots of flex vehicles and we have very few leads right up to the top, yes?
 
 [01:42:21] Howard Bloom:  
 Well, not necessarily. I don't think there's necessarily a conspiratorial thing going on here. But I-
