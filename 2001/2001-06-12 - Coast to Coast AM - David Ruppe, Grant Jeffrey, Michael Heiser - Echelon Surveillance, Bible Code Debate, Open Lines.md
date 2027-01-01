@@ -1399,7 +1399,7 @@ Good morning, Grant Jeffrey is here, one of the world's leading authorities on t
 Well, you've certainly heard me talk about Lear Financial on my show, haven't you? That's because I believe in what they're offering. And if you haven't received their free information, then listen to me carefully. Last year, Lear was telling their clients to buy platinum. Well, guess what? Platinum is now up 70%. Lear is now seeing the same opportunity with gold. In today's market, everybody's got to be diversified. Or, well, there's lots of stories out there, right? I personally own gold, and that's why I can say with confidence that you need to call my friends at Lear Financial and request their newly updated gold profit guide. And you'll learn things in this guide that you may need immediately. And you certainly won't hear anyplace else. Don't be fooled by more hype of a healthy economy, you've got eyes. You can see, and it may get worse, much worse. But know that you can protect and increase your savings and retirement. It can be done. They'll tell you how. Call Lear Financial now. 1-800-474-4259. Best call during the day, but if you want, call now and leave your number. Free Gold Profit Guide at 1-800-474-4259. Mention my name, and Lear will indeed also send you a free subscription to their highly acclaimed investment newsletter. A $59 value, free of charge. That's really a good deal. Free is a good word. 1-800-474-4259. All right. Let us issue the sound of the return to debate. That's not really the sound, but that's the sound. Thank you. All right, here we go, gentlemen. This is a very-it's a pedestrian question, but I think I'll ask it. Randy in Pittsburg, California, asks, "Who exactly wrote the Bible anyway?"
 
 [02:04:28] Grant Jeffrey:  
-Well, we have about forty-some individuals over a period of 1,600 years were inspired by God. Christians and Jews believed to record these 66 different books, and so over a 1,600-year period, we have people from kings to shepherds to tax collectors, all of them individually claiming that they were inspired by God. Wrote the individual books that have now been brought together as both the Old and New Testament.
+Well, we have about forty-some individuals over a period of 1,600 years were inspired by God, Christians and Jews believe, to record these 66 different books, and so over a 1,600-year period, we have people from kings to shepherds to tax collectors, all of them individually claiming that they were inspired by God. Wrote the individual books that have now been brought together as both the Old and New Testament.
 
 [02:05:02] Art Bell:  
 But it was all individual inspiration.
@@ -1590,7 +1590,13 @@ Right, but I know who the disciples were. Okay, I know who the disciples were. H
 But Mike, even you, having said all that, looking at a sequence as relevant as the one that Grant read,
 
 [02:16:26] Michael Heiser:  
-Well, I would say it's not relevant because twenty two I'm going to dump 63 letters in there and throw the whole thing up on.
+Well, I would say it's not relevant because-
+
+[02:16:29] Art Bell:  
+Twenty-two letters.
+
+[02:16:29] Michael Heiser:  
+I'm going to dump 63 letters in there and throw the whole thing apart.
 
 [02:16:32] Art Bell:  
 Nevertheless, when you first saw it, it must have taken you aback a bit.
@@ -3067,7 +3073,13 @@ I attest. You are very fair-minded with your guests, very.
 So, I mean, his answer is just not a proper answer that we tell lies about him, and then he's not going to play our game. Well, we haven't told lies about him.
 
 [04:13:18] Caller 14:  
-On the Bible Code issue, I studied the Bible. In fact, I had three years, my first three years of school, Our Savior Lutheran Parochial School. I study the Bible daily, and I also have a heavy training in probability and statistics. So I would tend to support the myth side. The Bible code myth. Yeah, but as a Lutheran, we were taught that, unlike other faiths, only the individual has the right to determine what the Bible really means.
+On the Bible Code issue, I studied the Bible. In fact, I had three years, my first three years of school, Our Savior Lutheran Parochial School. I study the Bible daily, and I also have a heavy training in probability and statistics. So I would tend to support the myth side.
+
+[04:13:41] Art Bell:  
+The Bible code myth.
+
+[04:13:42] Caller 14:  
+Yeah, but as a Lutheran, we were taught that, unlike other faiths, only the individual has the right to determine what the Bible really means.
 
 [04:13:58] Art Bell:  
 Now, I'm a Lutheran too. A whole clan of cherry pickers, I guess. I appreciate the call, sir. A clan. East of the Rockies, You're on the air. Hello.

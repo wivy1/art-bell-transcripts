@@ -590,7 +590,7 @@ And on your guest tonight.
 Oh yes.
 
 [00:29:36] Caller 12 (David):  
-I believe one of the biggest conspiracies, besides what's been going on in the press, calling this country a democracy instead of a constitutional republic, and banning hemp. I mean, it was William Randolph Hearst who started the conspiracy against so-called marijuana, which was a Mexican slang term. No one knew stood for the marijuana for the cannabis hemp.
+I believe one of the biggest conspiracies, besides what's been going on in the press, calling this country a democracy instead of a constitutional republic, and banning hemp. I mean, it was William Randolph Hearst who started the conspiracy against so-called marijuana, which was a Mexican slang term no one knew stood for the marijua- for the cannabis hemp plant that everybody was growing.
 
 [00:29:56] Art Bell:  
 Well, I wonder if that'll really play a part in this. I'll ask Harry about that.
@@ -683,7 +683,7 @@ Or translated, how could he get a fair trial in Iraq?
 Yeah, I mean, how can you have a trial over there? I mean, their government is torn to pieces over there, and the only way you're going to be able to prosecute this guy right and to make sure that he gets what he deserves is having international law involved, having the U.S. involved, having the British involved to make sure that he pays for his crimes. I don't think he ought to be killed. I'm afraid if the Iraq government prosecutes him, they'll kill him right away. I think the guy ought to be stripped of everything he has, and he ought to sit and simmer for a while in a cell.
 
 [00:34:26] Art Bell:  
-All right, let's for a second though talk about the victims. There are Kurds, thousands of Kurds, family members of those who died in gas attacks, where he killed them. I'm just in Moss, right? Genocide, virtually genocide, with chemicals. Don't those people have a right to have a word with regard to what should happen to this man?
+All right, let's for a second though talk about the victims. There are Kurds, thousands of Kurds, family members of those who died in gas attacks, where he killed them, just en masse, right? Genocide, virtually genocide, with chemicals. Don't those people have a right to have a word with regard to what should happen to this man?
 
 [00:34:51] Caller 14:  
 Oh, for sure, for sure. And I think he should die. I just don't think he should die right away. I think he ought to sit and simmer for a while and should be tortured for a while and feel what it's like to have everything stripped from you and to live in poverty.

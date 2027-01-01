@@ -897,7 +897,13 @@ I didn't investigate it deeply. I mean, I wasn't someone who went out and took c
 And you found nothing within to cause you to be sufficiently curious to go further.
 
 [01:11:19] Guillermo Gonzalez:  
-Well, I was curious at the time, and I certainly paid attention to reports and Roswell, and I paid attention to. But you know, I was also an amateur astronomer, and I am, and I still spend much time, you know, looking outside, and I've seen lots of rare atmospheric phenomena and other things. But I never saw anything that I could say is unidentifiable. I've seen a lot of weird things, but I can never say I saw anything that was definitely a UFO. So that was one another reason I grew more skeptical. I personally haven't seen something.
+Well, I was curious at the time, and I certainly paid attention to reports and Roswell, and I paid attention to. But you know, I was also an amateur astronomer, and I am, and I still spend much time, you know, looking outside, and I've seen lots of rare atmospheric phenomena and other things. But I never saw anything that I could say is unidentifiable. I've seen a lot of weird things, but I can never say I saw anything that was definitely a UFO. So that was one another reason I grew more skeptical. I personally-
+
+[01:11:51] Art Bell:  
+Haven't seen something.
+
+[01:11:51] Guillermo Gonzalez:  
+Anything.
 
 [01:11:52] Art Bell:  
 So there could be a number of shocks to your system. You know, the Brookings Institute did a very now very famous study on who would be affected and in what way should there be extraterrestrial contact, and one of the conclusions they made was that one of the groups most deeply and profoundly affected would be people like yourself, and I assume that's from what I've heard this morning would probably be right, wouldn't it? In other words, if we were suddenly contacted by an extraterrestrial race, that would be quite a shock to your system, and your hypothesis.

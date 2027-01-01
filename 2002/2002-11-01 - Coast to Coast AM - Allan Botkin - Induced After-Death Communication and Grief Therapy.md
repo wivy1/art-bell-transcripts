@@ -308,7 +308,7 @@ Now, in the case of Mark, who became an alcoholic, who became suicidal, what kin
 Well, I've kept in touch with Mark over the years. This case, this IADC, occurred about four or five years ago, and I keep in touch with him. He still feels as though his grief has resolved over the death of these three people, he's fine with that, and that's perhaps the most important thing about these IADC experiences is that they seem, in every case, to hold up over time. It's not just a you know make you feel good today and then it comes back on you tomorrow or a year later. They really do seem to hold up.
 
 [00:34:09] George Noory:  
-Once this occurs, do you find that their lives change so dramatically, and that the belief is in their minds that they actually talk to the deceased? But I know that you really don't make a decision one way or you tried this yourselves?
+Once this occurs, do you find that their lives change so dramatically, and that the belief is in their minds that they actually talk to the deceased? But I know that you really don't make a decision one way or another. Have you tried this yourself?
 
 [00:34:33] Allan Botkin:  
 Yes, I have. I've only done it on two occasions. I'd rather not get into the specifics of it with your ten billion listeners. This is somewhat personal, but yes, I have done it myself. In fact, I did it on myself once, and then I had a colleague do it for me on a different occasion. Yes, there is something very convincing about the experience. In my, I did an original study. It's actually my first 84 clients that I offered this technique to, and I took some statistics, recorded a number of things. But of these first 84 patients, only 8% believed beforehand that this kind of communication was possible. After the IADC, however, 94% of those 84 were absolutely convinced that they had made an authentic spiritual connection with the deceased.
@@ -849,14 +849,14 @@ Hi, Beth.
 [01:32:13] Caller 2 (Beth):  
 Yes, I do believe in life after. In April of '89, two days before major head surgery that was going to take 9 to 10 hours, I kept calling the doctor. No, I don't want it. And yes, I wanted it. No, I didn't want it. I ended up with no. Then that night, my godfather, my favorite uncle, who died the year before, sat on my bedside, held my hands, and my husband could see it. And he was in a snowy white uniform. He died of leukemia. He looked healthy. He told me to say yes, and everything would be fine.
 
-[01:33:07] Allan Botkin:  
+[01:33:07] George Noory:  
 And did you?
 
 [01:33:08] Caller 2 (Beth):  
 Yes, I did.
 
 [01:33:09] Allan Botkin:  
-And everything's fine.
+And everything's fine?
 
 [01:33:10] Caller 2 (Beth):  
 It saved my life. So there's no doubt in my mind that there is life after.
@@ -895,7 +895,7 @@ Well, first, I'll do fast as I can. My
 That's all right. Takes your time. Don't worry about it.
 
 [01:35:15] Caller 3:  
-My dad was killed in Korea. My mom was killed during childbirth. I mean, died during childbirth. I was raised by another family, kind of adopted. I wanted to know who my grandpa people were. I knew they were Lakota Sioux on one side and Comanche on the other side. And all these years, I've been like something's been pulling me, just pulling me toward the Pine Ridge Reservation. And I knew nobody there. And I ran into a guy that was probably my great uncle, and he took me into a sweat lodge. And the next thing I know, I was talking Lakota, and I can still talk it. I've never taught it or anything. And he told me my grandfather was after the Little Bighorn took off. He took off as an Englishman to somewhere in Africa. That's all he knew. And in 1964, when I was in high school and I got drafted, a letter came from the Ivory Coast. My grandpa took off as this Englishman, and I looked up the map where the letter came from. He had died, and he had left some stuff toward me. And my last name is Harper. The town he lived in is Harper. My maiden name is Wolf. That's a river. On the other side of the river is the town called Lakota.
+My dad was killed in Korea. My mom was killed during childbirth. I mean, died during childbirth. I was raised by another family, kind of adopted. I wanted to know who my grandpa people were. I knew they were Lakota Sioux on one side and Comanche on the other side. And all these years, I've been like something's been pulling me, just pulling me toward the Pine Ridge Reservation. And I knew nobody there. And I ran into a guy that was probably my great uncle, and he took me into a sweat lodge. And the next thing I know, I was talking Lakota, and I can still talk it. I've never taught it or anything. And he told me my grandfather was after the Little Bighorn took off. He took off as an Englishman to somewhere in Africa. That's all he knew. And in 1964, when I was in high school and I got drafted, a letter came from the Ivory Coast. My grandpa took off as this Englishman, and I looked up the map where the letter came from. He had died, and he had left some stuff toward me. And my last name is Harper. The town he lived in is Harper. My medicine name is Wolf. That's a river. On the other side of the river is the town called Lakota.
 
 [01:36:32] George Noory:  
 What do you think led you to this area?

@@ -41,7 +41,7 @@ Yes, we had been in communication.
 Do you know offhand if he was doing anything at the time? I'm sure the police are probably asking about this, but it's an obvious question.
 
 [00:03:09] Malachi Martin:  
-They are, and they are refusing to give any of the more lurid details of the motive of his death, for the simple reason that they don't want to. They suspect it's somebody within his vicinity, not a stranger. Only, I think, a couple of hundred people. Well, no, about 700, 800 people involved. They're certain it's not a random act of violence. Somebody who wanted to steal, or was caught in the act of stealing, and simply flailed out. They're convinced it wasn't a random act like that. That was a deliberately set up thing, and that at least one person was involved in it. Perhaps more. Kunz himself had just been doing radio shows with a priest friend, whom we all know very much, Father Fiore, and they returned home late at night. Late being about ten o'clock in the evening, and we know that he was alive at 10:30 because he made a telephone call or received a telephone call. I forget which. But then the following morning at seven o'clock, a young man who came to assist him at mass, etc., found him lying, as I said, in his own blood, with this very, very sinister mode of death etched on his body. There's no doubt about it that it is related. Whether it's related to his very confidential activity as a priest in regard to covens of warlocks in neighbouring areas, we may never know. We may never know. We may never know because, number one, the police have a habit in this country that whenever there's-and it's a good habit on the whole-whenever there is any real satanist activity of a shocking kind, they don't publish the details that indicate the satanist connection. They just they publish the bare details of a murder.
+They are, and they are refusing to give any of the more lurid details of the mode of his death, for the simple reason that they don't want to. They suspect it's somebody within his vicinity, not a stranger. Only, I think, a couple of hundred people. Well, no, about 700, 800 people involved. They're certain it's not a random act of violence. Somebody who wanted to steal, or was caught in the act of stealing, and simply flailed out. They're convinced it wasn't a random act like that. That was a deliberately set up thing, and that at least one person was involved in it. Perhaps more. Kunz himself had just been doing radio shows with a priest friend, whom we all know very much, Father Fiore, and they returned home late at night. Late being about ten o'clock in the evening, and we know that he was alive at 10:30 because he made a telephone call or received a telephone call. I forget which. But then the following morning at seven o'clock, a young man who came to assist him at mass, etc., found him lying, as I said, in his own blood, with this very, very sinister mode of death etched on his body. There's no doubt about it that it is related. Whether it's related to his very confidential activity as a priest in regard to covens of warlocks in neighbouring areas, we may never know. We may never know. We may never know because, number one, the police have a habit in this country that whenever there's-and it's a good habit on the whole-whenever there is any real satanist activity of a shocking kind, they don't publish the details that indicate the satanist connection. They just they publish the bare details of a murder.
 
 [00:05:23] Art Bell:  
 Why do you think that, Father?
@@ -368,7 +368,7 @@ And the wife of one. You can't hide that very well.
 Well, it's not being hidden. Believe me, it's a lead news item. I've got the Reuters.
 
 [00:29:11] Malachi Martin:  
-They can't do anything about it. But as to the details, the devil is in the details, as they say. And we don't. The details have not been published. We do not know really what happened, except that three people are dead, and one apparently, according to the official account, by his own hand. A moment of insanity, moment of insania. Yes, that's one way of covering the issue, it was a general blanket.
+They can't do anything about it. But as to the details, the devil is in the details, as they say. And we don't. The details have not been published. We do not know really what happened, except that three people are dead, and one apparently, according to the official account, by his own hand. A moment of insanity, momento d'insania. Yes, that's one way of covering the issue, it was a general blanket.
 
 [00:29:45] Art Bell:  
 A very careful statement. A moment of madness.
@@ -719,7 +719,13 @@ Yes.
 Please, if you can, tell us who are the advisers that's in quotes that recommended the Pope was safe to mingle with the darkness that is voodoo. I know it sounds like I'm being suspicious, but I just don't think these actions would be entered into without counsel. This could easily be the result of being too trusting with those nearest to him.
 
 [00:57:12] Malachi Martin:  
-That's right. That's right. He, you see, the Pope has a theological commission of his own. 30 men usually. Some of them are not Catholic. Some of them don't even believe in God. What? Some of them certainly, you know, leave much to be desired because the practice of Catholicism, as such, and then there's that that factor number one. Number two, in the immediate entourage of the Pope, if you look at the people he frequents with daily, there is no shining light that you say, "Gosh, that's a holy man. That's an observant man. That's somebody you can look to for principles, Catholic principles." There is nobody like that. Anybody like that who had power has had his wings shorn. Well shorn off him, and I remember talking to one of them recently, face to face. And he said, "Look, as a cardinal, what can I do? I have been stripped of all power." I said, "Eminence, you can die. You can give testimony with your blood." At which he was mute.
+That's right. That's right. He, you see, the Pope has a theological commission of his own. 30 men usually. Some of them are not Catholic. Some of them don't even believe in God.
+
+[00:57:25] Art Bell:  
+What?
+
+[00:57:27] Malachi Martin:  
+Some of them certainly, you know, leave much to be desired as regards the practice of Catholicism, as such, and then there's that that factor number one. Number two, in the immediate entourage of the Pope, if you look at the people he frequents with daily, there is no shining light that you say, "Gosh, that's a holy man. That's an observant man. That's somebody you can look to for principles, Catholic principles." There is nobody like that. Anybody like that who had power has had his wings shorn. Well shorn off him, and I remember talking to one of them recently, face to face. And he said, "Look, as a cardinal, what can I do? I have been stripped of all power." I said, "Eminence, you can die. You can give testimony with your blood." At which he was mute.
 
 [00:58:32] Art Bell:  
 I'm certain he was. What do you see for the future of the papacy? This man is frail. I don't know how long he will be with us. If there are hands manipulating what's occurring behind the scenes, what do you think comes next?
@@ -731,7 +737,7 @@ Well, I can have lurid thoughts, or I can have sort of passive pacifist thoughts
 As a matter of fact, Father, he plans to go to Jerusalem, doesn't he?
 
 [00:59:16] Malachi Martin:  
-I know he plans that, and he goes to Sinai. He wants even to retrace the steps of Abraham, who came from a town called Ur of the Chaldees, now in Iraq. Impossible. He may be restrained in that, because did you see that the reason why the papal visit to Israel and the Middle East was put off?
+I know he plans that, and he goes to Sinai. He wants even to retrace the steps of Abraham, who came from a town called Ur of the Chaldees, now in Iraq. If possible. He may be restrained in that, because did you see that the reason why the papal visit to Israel and the Middle East was put off?
 
 [00:59:40] Art Bell:  
 Ah, because of the problem, of course, with Jerusalem is what they're suggesting.
@@ -986,7 +992,7 @@ The crisis was huge in theology and started a whole new thought in Christian the
 And they don't come down already knowing of the word of God,
 
 [01:18:11] Malachi Martin:  
-They don't know anything about it. Supposing they don't, suppose have they got souls? You know, were they saved by Christ? Must we convert them? Must we preach the gospel? Must we explain the Bible to them? We don't know, and the churches' churchmen are totally unprepared for it. They're too busy fooling around with enigmas and a lot of garbage of that kind. But serious theology and remark, Art, it is I who say it, and I'm paid to know it. In the church today, in the Roman Catholic Church, there is no dominant school of philosophy or theology worthy of the name. There is no theological development, no philosophical development, just a potpourri of modernism and of phenomenology.
+They don't know anything about it. Supposing they don't, suppose have they got souls? You know, were they saved by Christ? Must we convert them? Must we preach the gospel? Must we explain the Bible to them? We don't know, and the churches' churchmen are totally unprepared for it. They're too busy fooling around with enneagrams and a lot of garbage of that kind. But serious theology and remark, Art, it is I who say it, and I'm paid to know it. In the church today, in the Roman Catholic Church, there is no dominant school of philosophy or theology worthy of the name. There is no theological development, no philosophical development, just a potpourri of modernism and of phenomenology.
 
 [01:19:02] Art Bell:  
 Well, let me give you something that might fit right into that category. I interviewed a brilliant man.
@@ -2270,7 +2276,7 @@ It's too general. If you read a sober journal like the Wall Street Journal, for 
 Very stark. Yes.
 
 [02:16:57] Malachi Martin:  
-Very stark. Or take the normal big newspapers and the magazines. There are some Pollyannish people, you know. Everything's the best for, and we have them in the Catholic Church too. We have a man called Paul Keating, who writes rapturously about the new evangelization. And there's nothing going on at all in the Catholic Church except decadence. Well, we have those people like Paul Keating, and we've got to put up with them because they feel happy that way. They do attack the rest of us, but no, I take that criticism very, very well. We do incline to project things, but in this case, it's co-confirmed by millions of others that I do not feel it's subjective on my part.
+Very stark. Or take the normal big newspapers and the magazines. There are some Pollyannish people, you know. Everything's the best for, and we have them in the Catholic Church too. We have a man called Karl Keating, who writes rapturously about the new evangelization. And there's nothing going on at all in the Catholic Church except decadence. Well, we have those people like Karl Keating, and we've got to put up with them because they feel happy that way. They do attack the rest of us, but no, I take that criticism very, very well. We do incline to project things, but in this case, it's co-confirmed by millions of others that I do not feel it's subjective on my part.
 
 [02:17:48] Art Bell:  
 The last time, this is sort of a totally off the track question, but the last time the Pope was traveling,

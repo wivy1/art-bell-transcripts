@@ -94,14 +94,14 @@ Well, what kind of ride? Describe it.
 [00:05:43] Peter Davenport:  
 Well, several things. There was an initial shock, and within a second or two, I looked at my watch. It occurred about 10:54:40, 54 minutes and 40 seconds after 10 o'clock.
 
-[00:05:57] Art Bell:  
+[00:05:55] Jim Berkland:  
 Great presence of mind.
 
 [00:05:57] Peter Davenport:  
 Pardon?
 
-[00:05:57] Art Bell:  
-Great presence of mind to be able to look at the watches.
+[00:05:57] Jim Berkland:  
+Great presence of mind to be able to look at your watch as that-
 
 [00:05:59] Peter Davenport:  
 Well, I was running from the windows when that hit. I hit the power button on my protector, the power transformer up here for my computer, and headed for the center of the building. One thing I noticed, Art: I had a tall stack of newspapers stacked against a southern wall, and they were quickly propelled to the north. But interestingly, I had a pair of snow skis perched against a northern wall, quite precariously. It turns out they weren't disturbed at all. It quickly led me to conjecture that the shock may have come from the south of Seattle, and apparently that was the case.
@@ -116,12 +116,12 @@ Very, very good. And that's how the original seismograph by the Chinese a couple
 There we go, Peter. Dead on.
 
 [00:06:57] Peter Davenport:  
-We had a cheap one. I've actually seen those devices in Peking. They're very interesting, and I'm not sure we've improved all that much in the last 2,000 years. Certainly not earthquake prediction. Yeah. Interestingly, there was a stirring sensation to this, and that's reinforced by the fact that some of the drawers in my desks, which run east and west, were also slightly ajar. And I've spent all day trying to figure out how to come up with an equivalent or an analogy to what happened. But the closest I can get is being a grain of sand in the bottom of a gold panner's gold pan, as he swirls it with water, the pan going one direction, the water going another, and the grain of sand still in a third direction. It was really a very, very interesting experience. I'm sure people who have been through these know perfectly well what I'm talking about, and of course scientists understand it.
+We had a cheap one. I've actually seen those devices in Peking. They're very interesting, and I'm not sure we've improved all that much in the last 2,000 years. Certainly not earthquake prediction. Yeah. Interestingly, there was a stirring sensation to this, and that's reinforced by the fact that some of the drawers in my desks, which run east and west, were also slightly ajar. And I've spent all day trying to figure out how to come up with an equivalent or an analogy to what happened. But the closest I can get is being a grain of sand in the bottom of a gold panner's gold pan, as he swirls it with water, the pan going one direction, the water going another, and the grain of sand still in a third direction. It was really a very, very interesting experience. I'm sure people who have been through these know perfectly well what I'm talking about, and of course scientists understand it, I'm sure, too.
 
 [00:07:52] Jim Berkland:  
-I'm sure. It's a feeling of helplessness.
+Complete feeling of helplessness.
 
-[00:07:56] Peter Davenport:  
+[00:07:54] Peter Davenport:  
 Exactly. I found there were both physical sensations and shortly thereafter psychological or emotional reactions, like being propelled into a different part of space or time in a matter of a few seconds.
 
 [00:08:11] Jim Berkland:  
@@ -2328,12 +2328,15 @@ They didn't believe you.
 Oh no.
 
 [02:21:46] Art Bell:  
-They didn't hear. We need to. We need to.
+But they didn't hear, "We need you. We need you."
 
 [02:21:49] Caller 15:  
 No, they didn't.
 
 [02:21:50] Art Bell:  
+"We need you."
+
+[02:21:50] Caller 15:  
 No, they didn't.
 
 [02:21:51] Caller 15:  

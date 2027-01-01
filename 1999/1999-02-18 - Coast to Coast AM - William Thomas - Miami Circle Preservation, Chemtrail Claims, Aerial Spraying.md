@@ -788,7 +788,7 @@ Pathogens. By the way, it's quite legal to spray pathogens over the American pop
 All right. Pathogens.
 
 [01:19:45] William Thomas:  
-Pathogens. Two of them are front and center in my investigation. These are not proven. I am suggesting tonight that anyone who is extremely ill with something they recognize is not the flu, and they would like to know what's going on, tested for something called Pseudomonas aeruginosa.
+Pathogens. Two of them are front and center in my investigation. These are not proven. I am suggesting tonight that anyone who is extremely ill with something they recognize is not the flu, and they would like to know what's going on, be tested for something called Pseudomonas aeruginosa.
 
 [01:20:12] Art Bell:  
 What the hell is that?

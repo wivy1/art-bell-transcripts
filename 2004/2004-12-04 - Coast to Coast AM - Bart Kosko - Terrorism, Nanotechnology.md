@@ -1242,7 +1242,7 @@ I'm not sure about that, Art. Besides the fact that we might not want to do that
 Well, yeah.
 
 [01:43:20] Bart Kosko:  
-Our hands, and it may be difficult to reach those people. But just to have the kind of there's great efforts. MIT has a dedicated institute on smart soldier type stuff, and all the armed forces have poured millions. They're going to pour a lot more into this. So what we'll have first, one of the first things we get out of the nano world are things like protective armor. It's like right now we've got nanotube-based tennis balls and bowling balls and nano pants. Very simple things where you can weave some nano stuff into the current fibers.
+Our hands, and it may be difficult to reach those people. But just to have the kind of armor-there's great efforts. MIT has a dedicated institute on smart soldier type stuff, and all the armed forces have poured millions. They're going to pour a lot more into this. So what we'll have first, one of the first things we get out of the nano world are things like protective armor. It's like right now we've got nanotube-based tennis balls and bowling balls and nano pants. Very simple things where you can weave some nano stuff into the current fibers.
 
 [01:43:52] Art Bell:  
 Huh.

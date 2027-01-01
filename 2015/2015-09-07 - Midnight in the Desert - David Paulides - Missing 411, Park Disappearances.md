@@ -532,7 +532,7 @@ Yeah,
 That kid did not get there on his own.
 
 [00:52:48] Art Bell:  
-Of course not. Not that far. There's no way. And marks on his body.
+Of course not. Not that far. There's no way. And marks on his body?
 
 [00:52:55] David Paulides:  
 Well, that's what they asked the Marine that found him, and he said, "You know, I'm not an expert on that, and I'm not. I don't want to comment." And I did a huge archive search on this. The sheriff's department doesn't have the report anymore, and in the archives, there was never anything on the cause of death or anything about David and the disappearance, other than the facts I just gave you.

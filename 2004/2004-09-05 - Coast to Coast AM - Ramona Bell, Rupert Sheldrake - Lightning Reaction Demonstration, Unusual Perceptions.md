@@ -196,7 +196,7 @@ Okay, I'm sorry about that.
 That's all right.
 
 [00:32:07] Caller 4:  
-I got a buddy of mine who lives down there in Punta Gorda, and he lived in one of the mobile home courts down there, and his a lady there told him, "Well, Pat, you can come stay with us during the storm because they had a block house and everything else." And in her house, she had a shrine to Blessed Virgin. And while Pat was while they were there during the storm, she went over and up below the or by the shrine, did some praying, came back, and she said to my buddy Pat, "She says, Pat, don't worry, your place is going to be okay."
+I got a buddy of mine who lives down there in Punta Gorda, and he lived in one of the mobile home courts down there, and his a lady there told him, "Well, Pat, you can come stay with us during the storm," because they had a block house and everything else. And in her house, she had a shrine to Blessed Virgin. And while Pat was while they were there during the storm, she went over and knelt below the- or by the shrine, did some praying, came back, and she said to my buddy Pat, she says, "Pat, don't worry, your place is going to be okay."
 
 [00:32:46] Art Bell:  
 All right, we've got to keep this very short because the connection is just terrible.

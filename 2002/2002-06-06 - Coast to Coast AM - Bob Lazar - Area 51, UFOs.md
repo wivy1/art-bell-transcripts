@@ -707,13 +707,19 @@ Okay, I heard all that. So, so listen. I've taken a whole bunch of calls, and so
 Yeah, that's all I saw.
 
 [00:38:23] Art Bell:  
-Yeah, that's all you saw.
+Yeah, that's all you saw is airplanes.
 
 [00:38:24] Caller 9 (Kate):  
-Airplanes. But we did have somebody who was in our group, and she does claim to see it. And we're going to have her talk about it on Out There tomorrow or Sunday night. But we none of us saw it, and there were like 30 of us together.
+That's all I saw. But we did have somebody who was in our group, and she does claim to see it. And we're going to have her talk about it on Out There tomorrow or Sunday night. But we none of us saw it, and there were like 30 of us together.
 
 [00:38:36] Art Bell:  
-So and there's nobody left there now? Would you say the general consensus was that it was a bust?
+So, would you-
+
+[00:38:37] Caller 9 (Kate):  
+And there's nobody left there now.
+
+[00:38:39] Art Bell:  
+Would you say the general consensus was that it was a bust?
 
 [00:38:43] Caller 9 (Kate):  
 It was a bust. It was a hoax. It was a cheap trick.

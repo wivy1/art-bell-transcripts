@@ -24,9 +24,9 @@ Yes, Art, because when we finally do get home, sometimes we like some privacy.
 I do understand. Believe me, Lindsey. Why are you- why were- what got you interested in all of this?
 
 [00:02:36] Lindsey Williams:  
-Well, 14 years ago, I published my first book, and since then, I've been lecturing literally around the world. Every place I went, I heard the same story: cancer, leukemia, heart problems, arthritis. But yet, I would travel outside of the United States of America, and I would hear the exact opposite. Send us your sick, and we'll send them home.
+Well, 14 years ago, I published my first book, and since then, I've been lecturing literally around the world. Every place I went, I heard the same story: cancer, leukemia, heart problems, arthritis. But yet, I would travel outside of the United States of America, and I would hear the exact opposite. Send us your sick, and we'll send them home well.
 
-Well, she'll never forget. Doctor Ernesto Contreras said to me one day in a beautiful hospital outside of America, he said, "Lindsey, send me anyone who's been diagnosed as having leukemia, but yet has never been given chemotherapy." And he said, "I promise you that within six weeks' time, I'll send them home to live a normal life to a ripe old age without any recurrence." Then I met a doctor in Scottsdale, Arizona, who has had some amazing histories of doing away with prostate cancer, and on and on we go with things like that.
+I shall never forget. Doctor Ernesto Contreras said to me one day in a beautiful hospital outside of America, he said, "Lindsey, send me anyone who's been diagnosed as having leukemia, but yet has never been given chemotherapy." And he said, "I promise you that within six weeks' time, I'll send them home to live a normal life to a ripe old age without any recurrence." Then I met a doctor in Scottsdale, Arizona, who has had some amazing histories of doing away with prostate cancer, and on and on we go with things like that.
 
 So I finally said, with the listening ears that I have because of five different books, I must tell the American people what I've found out. So I wrote a book on alternative health care, where to go for help, and then just recently produced a very extensive one-hour documentary on deadly new diseases.
 
@@ -603,7 +603,7 @@ Well, who cares? Let them knock. It's your opinion. I mean, in your opinion, are
 [00:53:51] Lindsey Williams:  
 In my opinion, I personally, Lindsey Williams, would not use an antibiotic or a vaccination or a shot of any kind under any circumstances. I know enough alternative medicine sources, either in or outside of America, that I could feel perfectly safe in my own body of healing any illness that I have using those, including cancer.
 
-You know, I wouldn't dare sail with the air that you could cure cancer.
+You know, I wouldn't dare say over the air that you could cure cancer.
 
 [00:54:22] Art Bell:  
 Thank you, but you do, in fact, believe it, don't you?

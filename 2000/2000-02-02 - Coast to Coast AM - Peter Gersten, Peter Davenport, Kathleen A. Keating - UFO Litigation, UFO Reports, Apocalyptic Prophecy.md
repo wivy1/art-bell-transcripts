@@ -219,7 +219,7 @@ Yes,
 Was a very pronounced ring, ring that surrounded the hole in the ice at a distance of about 30 or 35 feet in radius, and it was perfectly circular. What had happened apparently is not only had the ice melted during the preceding night or early in the morning, but it had actually melted the snow that was covering the ice, leaving a very pronounced ring, just like a racetrack in the ice, and in the snow, they, to their great credit, they kept people away from the ice. Nobody was allowed to walk out on it to preserve the data. One of the people that I was hoping to have on tonight with us to describe the scene was the fire chief of that town. He was not able to do it in the final analysis, but we will get photographs up to your website in the.
 
 [00:13:56] Art Bell:  
-No photographs. Who got photographs?
+Now, photographs. Who got photographs?
 
 [00:13:58] Peter Davenport:  
 A number of people got photographs. Of course, the property owner, very astute gentleman, quickly grabbed his camera, and as soon as there was enough daylight, he got very good photos of it. I'm told. I haven't seen them yet.

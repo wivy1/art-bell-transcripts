@@ -14,7 +14,7 @@ How are you doing, Mr. Bell?
 I'm doing well, Chris.
 
 [00:20:53] Caller 1 (Chris):  
-It's 26 below zero here, and I have not the wind chill.
+It's 26 below zero here, and I- that's not the wind chill.
 
 [00:20:58] Art Bell:  
 Oh my god, 26 below zero,

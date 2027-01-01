@@ -160,10 +160,10 @@ Okay, maybe that was it. And the other thing, just quick, is I still think the K
 You don't think that's been supplanted by the 9/11 thing?
 
 [00:24:10] Caller 5 (Phil):  
-I don't think so. When it gets down to the nitty gritty, I don't think that many people believe that our government. And let me tell you something. I hate the Bush administration, but I don't think that he. I do think he's a good American. I just don't believe in him. I don't think he's doing, his administration.
+I don't think so. When it gets down to the nitty gritty, I don't think that many people believe that our government. And let me tell you something. I hate the Bush administration, but I don't think that he. I do think he's a good American. I just don't believe in him. I don't think he's doing, his administration doing anything like that.
 
 [00:24:30] Art Bell:  
-Actually, I'm with you like that. Yeah, I'm. I'm really with you. Thank you very much. I'm not particularly fond of President Bush, but I do not, for one second, and basically, I do think he's a good American, and I don't for one second think that our government did this to itself, as many do, as some sort of conspiracy, I suppose, among the those who run the great war machine, so we could turn out more bullets and bombs and make more people money to go after enemies that really don't exist. I think that that's kind of what supports that theory. Wildcard line, you're on the air.
+Actually, I'm with you. Yeah, I'm. I'm really with you. Thank you very much. I'm not particularly fond of President Bush, but I do not, for one second, and basically, I do think he's a good American, and I don't for one second think that our government did this to itself, as many do, as some sort of conspiracy, I suppose, among the those who run the great war machine, so we could turn out more bullets and bombs and make more people money to go after enemies that really don't exist. I think that that's kind of what supports that theory. Wildcard line, you're on the air.
 
 [00:25:10] Caller 6 (Harry):  
 Yes, my name's Harry. I'm calling from Texas, and
@@ -484,7 +484,7 @@ Well, there's two ways to take that question. It's an important question. There 
 Right?
 
 [00:49:38] Janna Levin:  
-So it's actually the space between them that's stretching. It's really a deep concept. You know, it was really a huge success when Hubble first observed this in the-
+So it's actually the space between them that's stretching. It's really a deep concept. You know, it was really a huge success when Hubble first observed this in the twenties.
 
 [00:49:47] Art Bell:  
 Is there a way to actually, as you just put it, run it all backwards and know the point at which it began?
@@ -1193,7 +1193,7 @@ I'm just saying that I'm 42 years old, and I remember in school everybody talkin
 Well, let me just say that I appreciate skepticism, and I think all scientists have to be skeptical. I think that, especially at the time when people were discovering the Big Bang and the radiation, even the discoverers, just to put it in perspective, were very skeptical about what they had observed. They didn't believe that this was the radiation left over from the Big Bang. It was too much for them, and they weren't even sure they believed in the Big Bang. And so it's really what I love about this kind of discovery is that it's not about belief, and that they were forced to change their minds, and they were forced to accept the evidence. And so I think that is why it's so important to make clear that there is evidence for this. And as for believing that science is compatible with religion or not, you know, people can frame that in different ways. And you know, I certainly don't disrespect other people's belief systems, but I think it's very important not to claim that the Big Bang is simply some belief system I have that doesn't have evidence. That's all that I think is important to make clear.
 
 [02:30:11] Art Bell:  
-How do you interpret what he quoted Einstein is saying about science?
+How do you interpret what he quoted Einstein as saying about science and religion?
 
 [02:30:15] Janna Levin:  
 Oh, yeah. Well, yes. I mean, there are. I mean, again, you could probably turn to historian of science, but there are many direct quotes where he very clearly stated, in no uncertain terms, that he did not believe in a supernatural entity. And so, you know, whether people want to argue that he went in and out of his convictions, I think is unlikely. But I don't think it really matters. You know, Einstein, that was belief. We have. It's not a matter of just accepting Einstein's beliefs because he was a great mind. That's not what we do. We look at Einstein's theories and we scrutinize them with great skepticism and we test them against observations. And that's what's made it survive, not because he was a great mind who believed something and therefore we believe it too. So I don't think it should really matter one way or another if Einstein believed in God. That's not really relevant. And what's relevant is what's testable and what's reproducible and what we can all share in common. What we can all share in common and verify for ourselves.

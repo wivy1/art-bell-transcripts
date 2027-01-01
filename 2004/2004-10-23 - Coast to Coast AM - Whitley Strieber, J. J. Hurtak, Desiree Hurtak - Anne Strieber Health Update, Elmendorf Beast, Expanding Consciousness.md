@@ -469,7 +469,13 @@ Yeah.
 And had you heard about that? I, you know-
 
 [00:37:04] Whitley Strieber:  
-Yeah, I had heard about that, and I, you know, with my experience with this stuff, is you have to be really patient and you have to be really careful. But it's unfortunate that they're closing down just when something sure as heck did happen that they could put their fingers on.
+Yeah, I had heard about that, and I, you know, with my experience with this stuff, is you have to be really patient and you have to be really careful. But it's unfortunate that they're closing down just when something sure as heck did happen-
+
+[00:37:20] Art Bell:  
+Well, it did.
+
+[00:37:20] Whitley Strieber:  
+-that they could put their fingers on.
 
 [00:37:21] Art Bell:  
 Yeah, they could be all over this DNA thing,

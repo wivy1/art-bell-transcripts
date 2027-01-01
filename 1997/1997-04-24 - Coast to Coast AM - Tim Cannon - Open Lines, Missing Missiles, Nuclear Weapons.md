@@ -2014,7 +2014,7 @@ Or unplug it.
 Or unplug it. Yes.
 
 [01:25:14] Caller 28:  
-The antenna. Our satellite communication systems are set up to. They have two antennas. One is a global positioning receiver, GPS receiver. The other one is just a strictly a communications transponder. My computer downloads GPS data and transmits it.
+The antenna. Our satellite communication systems are set up to. They have two antennas. One is a global positioning receiver, GPS receiver. The other one is just a strictly a communications transponder. Every 20 minutes my computer downloads GPS data and transmits it.
 
 [01:25:35] Art Bell:  
 How do you feel about that being tracked?

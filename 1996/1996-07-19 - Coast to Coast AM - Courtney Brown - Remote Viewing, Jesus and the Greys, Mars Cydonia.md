@@ -161,7 +161,7 @@ You're shifting your awareness away from the physical ocular image, away from th
 I understand.
 
 [00:20:31] Courtney Brown:  
-On to this remote viewing-
+On to this remote viewing dimmer, foggier, fuzzier image.
 
 [00:20:33] Art Bell:  
 I understand, Doctor. We've got to pause right here. We're at the bottom of the hour.

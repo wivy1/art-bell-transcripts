@@ -838,7 +838,7 @@ Right. So, so part of the focus really centers now on why are they interested in
 Yes.
 
 [01:08:11] George Zeiler:  
-You know why this recurring in September wasn't the only time he was shown on Fox TV in December 2000 when he had another close encounter in a place called Red Rocks Park. That was just you know like eight or nine months before that a major sighting. So to me, as an investigator, the witnesses and the craft and the electrical effects of when it goes into the cloud and the burst of lightning. I mean, those are all really central to this case. This case, the September 30th sighting, but when you look at the whole case beyond that, you have to say why are they looking at Stan? So one of the things that we did, and he had after his September 20th sighting, and I had talked to Stan today, and he's allowed me to discuss a little bit of some of the things that he's done. But we aren't done with medical examinations.
+You know, why this recurring? And September wasn't the only time. He was shown on Fox TV in December 2000 when he had another close encounter in a place called Red Rocks Park. That was just you know like eight or nine months before that a major sighting. So to me, as an investigator, the witnesses and the craft and the electrical effects of when it goes into the cloud and the burst of lightning. I mean, those are all really central to this case. This case, the September 30th sighting, but when you look at the whole case beyond that, you have to say why are they looking at Stan? So one of the things that we did, and he had after his September 20th sighting, and I had talked to Stan today, and he's allowed me to discuss a little bit of some of the things that he's done. But we aren't done with medical examinations.
 
 [01:09:16] Art Bell:  
 Oh,
@@ -1083,7 +1083,7 @@ How do you feel about people like Dr. Greer and others who are trying to force t
 Having looked at that, and you know, that's a major question that we at MUFON face. And as you know, Dr. Greer was one of our featured speakers at our last symposium. Right. The reason for that is, it's the only way that we have an opportunity for the American public to get the information. The only thing that we have a right to is a right to be heard, and so by it's the only legal way that he can bring those witnesses forward is with immunity.
 
 [01:28:08] Art Bell:  
-Well, we saw the First Amendment, or I wouldn't be here.
+Well, we still have the First Amendment, or I wouldn't be here.
 
 [01:28:12] George Zeiler:  
 Well, the First Amendment is one thing. It's another thing when you work in classified projects and you're forced to sign secrecy and oath agreements that commit you to long prison terms-
@@ -1298,22 +1298,19 @@ I have a question. What was the station that you heard it on?
 He said he heard it on USA Radio Network News. So we're going to have to find out about it. I can guarantee within about a half hour here we'll have a story on it from somebody out there. But birds have been involved in a number of UFO cases, haven't they?
 
 [01:43:51] George Zeiler:  
-Many, many.
-
-[01:43:54] Caller 9 (Brooke):  
-Nothing like that though, where they would electrocute themselves.
+Many, many. Nothing like that though, where they would electrocute themselves.
 
 [01:43:58] Art Bell:  
 Well, a lot of people believe scientists, biologists believe that birds migrate along and navigate by magnetic lines that are on the Earth, right?
 
-[01:44:13] Caller 9 (Brooke):  
+[01:44:13] George Zeiler:  
 There's no question about that.
 
 [01:44:15] Art Bell:  
-And UFOs have been long reputed to disrupt electromagnetic fields, and as you pointed out earlier, stop cars and do all kinds of weird things that might involve certainly electromagnetism of some sort. So birds acting strangely and out of character around UFOs might not be a big surprise, George. Not to me.
+And UFOs have been long reputed to disrupt electromagnetic fields, and as you pointed out earlier, stop cars and do all kinds of weird things that might involve certainly electromagnetism of some sort. So birds acting strangely and out of character around UFOs might not be a big surprise, George?
 
 [01:44:39] George Zeiler:  
-I mean, I've read, I've never seen it, nor have I investigated it. But I've read a lot of cases where it's happened. But this is pretty unusual. The case that Brooke brought up, where they would actually electrocute themselves. You know, you see them being disoriented, I'd be real interested in the science.
+Not to me. I mean, I've read, I've never seen it, nor have I investigated it. But I've read a lot of cases where it's happened. But this is pretty unusual. The case that Brooke brought up, where they would actually electrocute themselves. You know, you see them being disoriented, I'd be real interested in the science.
 
 [01:45:03] Art Bell:  
 Well, in the case he mentioned of the radio station in Tennessee, I interviewed the manager of that station, and they had to end up, by the way, moving the radio station. Some really odd things happened, and there were electromagnetic pulses that destroyed the phone equipment, all almost all the electronic equipment of the station and some adjacent businesses. Birds were actually brought out of midair, George, which were burned to a crisp. I mean, we had pictures of birds with their wings mostly burned off that just virtually fell out of the clear sky when this pulse hit, and that's what he was talking about. So, so birds, very interesting. West of the Rockies, you're on the air with George Zeiler. Hi.
@@ -2185,10 +2182,10 @@ Sure is.
 But what we have to realize is there's all kinds of interactions. But we may be missing the subtle interactions. So it's the combination of those things that someday is going to give us a key.
 
 [02:34:39] Art Bell:  
-Well, there's been it's like the assassination of President Kennedy. If somebody were to tomorrow get in front of hold a news conference and say I killed President Kennedy, nobody would even notice. There have been so many theories about who killed Kennedy and the whole cover-up and all the rest of it that if the truth were to suddenly come out in a news conference tomorrow, nobody would even know it. It would just be piled on with the rest of the I don't know ten tons of information about that assassination and all the theories behind it. Now, if we were to suddenly hear the absolute truth about UFOs, how would we know it, George? I've had hundreds, if not thousands, of pictures on my website over the years of UFOs, and I found, and no doubt, you know, a high percentage of them may be fake, but a lot of them I think are not. And I find that when I have a picture that's slightly blurry, people say, ha ha ha, a blurry picture, another blurry picture of a UFO. If I have a very clear photograph, they complain it's too clear, got to be fake, too clear. So will there ever be the kind of evidence that's irrefutable that just nobody can deny? I don't think so.
+Well, there's been it's like the assassination of President Kennedy. If somebody were to tomorrow get in front of hold a news conference and say I killed President Kennedy, nobody would even notice. There have been so many theories about who killed Kennedy and the whole cover-up and all the rest of it that if the truth were to suddenly come out in a news conference tomorrow, nobody would even know it. It would just be piled on with the rest of the I don't know ten tons of information about that assassination and all the theories behind it. Now, if we were to suddenly hear the absolute truth about UFOs, how would we know it, George? I've had hundreds, if not thousands, of pictures on my website over the years of UFOs, and I found, and no doubt, you know, a high percentage of them may be fake, but a lot of them I think are not. And I find that when I have a picture that's slightly blurry, people say, ha ha ha, a blurry picture, another blurry picture of a UFO. If I have a very clear photograph, they complain it's too clear, got to be fake, too clear. So will there ever be the kind of evidence that's irrefutable that just nobody can deny? I don't think so. Short of a landing.
 
-[02:36:05] George Zeiler:  
-Short, short, irrefutable. When is the Stan Romanek film begins to reach that level? But how do you get it out to the people?
+[02:36:06] George Zeiler:  
+The truth is, the Stan Romanek film begins to reach that level. But how do you get it out to the people?
 
 [02:36:17] Art Bell:  
 Well, it's on my website. They can go watch right now.

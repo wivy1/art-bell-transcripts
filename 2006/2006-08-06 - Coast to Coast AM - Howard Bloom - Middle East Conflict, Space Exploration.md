@@ -537,8 +537,8 @@ And now I can't go to the tack store without worrying about someone looking at m
 [00:36:39] Art Bell:  
 Yeah, I saw that movie. I wasn't particularly impressed.
 
-[00:36:42] Caller 8 (J.C. Webster III):  
-Have you watched it? That was a direct attack by a Taiwanese communist with Canadian actors, where they filmed it in Canada, it makes sense. Where the queers run wild.
+[00:36:41] Caller 8 (J.C. Webster III):  
+It was disgusting! How could you watch that? That was a direct attack by a Taiwanese communist with Canadian actors, where they filmed it in Canada, it makes sense. Where the queers run wild.
 
 [00:36:52] Art Bell:  
 Oh, J.C., how can you be so full of hate?
@@ -613,7 +613,13 @@ Were you actually married, J.C., or were you living in a state of sin?
 No, not sin. How dare you? You know I am so sinless. You know I am the most pure and righteous man on the entire planet. I am not in the state of sin. And my original wife, who left me, who tried to get a divorce, I don't know why.
 
 [00:38:18] Art Bell:  
-Wait, wait, your - wait, wait, wait, your original wife, J.C.? Your original wife?
+Wait, wait, your -
+
+[00:38:20] Caller 8 (J.C. Webster III):  
+Do you know that my own family's burning in hell?
+
+[00:38:20] Art Bell:  
+Wait, wait, wait, your original wife, J.C.? Your original wife?
 
 [00:38:24] Caller 8 (J.C. Webster III):  
 My listen, Grandma Webster is burning in the boiling pits of sewage because she used to watch that Liberace, and so I have a vested stake in keeping homosexuals off our TV and pornographers off of our TV and Canadians off of our TV.

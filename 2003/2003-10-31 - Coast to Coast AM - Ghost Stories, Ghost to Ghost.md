@@ -3313,10 +3313,16 @@ What do you think you met up with?
 I really honestly, you know, I'd love to say it was a ghost, it was a poltergeist, but I just don't know.
 
 [02:49:37] Art Bell:  
-You just don't know. Obviously, it wasn't particularly nice.
+You just don't know.
 
-[02:49:39] Caller 29 (Robin):  
-No, wasn't very. It wasn't very friendly. I mean, we've had, you know, where my father and I have heard something, you know, heard a mumbling voice at the same time in different areas of the house.
+[02:49:38] Caller 29 (Robin):  
+Obviously, it wasn't particularly nice.
+
+[02:49:39] Art Bell:  
+No.
+
+[02:49:40] Caller 29 (Robin):  
+Wasn't very. It wasn't very friendly. I mean, we've had, you know, where my father and I have heard something, you know, heard a mumbling voice at the same time in different areas of the house.
 
 [02:49:48] Art Bell:  
 Gotcha. Listen, we've got to go. All right, we're out of time. But thank you very, very much for the story. All right, we are going to go into hour five. I'm just going to go right on ahead and extend the program. Why not? You're listening to Halloween 2003. This is Ghost to Ghost AM, and I'm Art Bell.
@@ -4000,7 +4006,7 @@ And it's known for as a basically like a suicide spot throughout the whole entir
 There we go again. Yes,
 
 [03:23:23] Caller 35:  
-People basically wander in and they never come out. They're because of the I guess the volcanic rock or whatever. Even with a compass, you can't find your way in or out. So it's like highly recommended by the government. They even have signs like posted within the
+People basically wander in and they never come out. They're because of the I guess the volcanic rock or whatever. Even with a compass, you can't find your way in or out. So it's like highly recommended by the government. They even have signs like posted within the trees.
 
 [03:23:37] Art Bell:  
 Well, suicide- suicide has been developed to a fine art by the Japanese.

@@ -1293,7 +1293,7 @@ Well, put simply, sir, it's pretty much because up until fairly recently, our so
 Exactly.
 
 [01:56:00] Art Bell:  
-New age.
+New age bunk.
 
 [01:56:01] Caller 8:  
 My family, even though they tried to, I went to a Catholic school and the nuns the whole bit, and I rejected you know the whole concept of Jesus and you know I was Matthew Alper, you know I, and pretty much when I was exposed to this, I was confronted in such a manner that I could not deny it. My father-I mean, he thought I lost my mind. I mean, my father went to the seminary and he couldn't even accept this. And you know, being an attorney, you know, he's pretty hardline. But you know, they read about it here and there, and they start coming around a little bit. But more importantly, I wanted to mention briefly the contrails here are like daily, very heavy, every day for God knows how long. And I treat people all the time for upper respiratory things and you know all types of like fibromyalgia symptoms, and they don't know where it's coming from, and they're you know usually healthy people, and I can't go telling them, oh yeah, by the way, it's the contrails, you know.

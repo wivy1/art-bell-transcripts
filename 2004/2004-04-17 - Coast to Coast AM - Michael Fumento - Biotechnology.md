@@ -1694,7 +1694,13 @@ No, you're basically right, but you also have to put it in context that the rich
 Sure.
 
 [02:15:59] Michael Fumento:  
-Speaking for me, I cannot. So you know, so that's my answer. The richer have always the masses always going to have advantages, but they're going to pay for us to get them.
+Speaking for me, I cannot. So you know, so that's my answer. The rich are, have always-
+
+[02:16:06] Art Bell:  
+Well, my answer-
+
+[02:16:06] Michael Fumento:  
+Going to, always going to have advantages, but they're going to pay for us to get them.
 
 [02:16:10] Art Bell:  
 My answer is a little mixed. I have a plasma TV, Michael. Being honest with you, but on the-

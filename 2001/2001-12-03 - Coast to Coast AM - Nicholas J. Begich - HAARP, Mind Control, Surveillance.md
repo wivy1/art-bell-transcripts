@@ -212,10 +212,16 @@ And I've been running thoughts of that through my head.
 You would do that if necessary.
 
 [00:22:07] Caller 5:  
-Yes. The one thing that does bother me is after that, after I've finished myself, my next clone. I'm not sure which would be my first choice. Possibly Bo Derek or Crystal Gayle.
+Yes. The one thing that does bother me is after that, after I've finished myself, my next clone. I'm not sure which would be my first choice. Possibly Bo Derek or Crystal Gayle. Which makes a real dilemma for me.
 
 [00:22:24] Art Bell:  
-All right, well, not necessarily me. Actually, sir, it doesn't sound like you have any dilemma at all. It sounds to me as though you're squarely in favor of cloning, for personal organs and for those of others as well. Yeah, cloning. There's another one. There's a lot of news going on right now. So many big stories that it's really not possible to properly and appropriately follow them all. I mean, these are all big stories that, on their own, deserve almost full-time attention. Our war. What's going on in the Middle East? What's going on with the environment? What's going on with cloning? There are so many things that deserve almost full-time individual attention, and yet they're all happening at once. Surprised? East of the Rockies, you are on the air. Good morning.
+All right, well, it doesn't sound like-
+
+[00:22:27] Caller 5:  
+Not necessarily me.
+
+[00:22:28] Art Bell:  
+Actually, sir, it doesn't sound like you have any dilemma at all. It sounds to me as though you're squarely in favor of cloning, for personal organs and for those of others as well. Yeah, cloning. There's another one. There's a lot of news going on right now. So many big stories that it's really not possible to properly and appropriately follow them all. I mean, these are all big stories that, on their own, deserve almost full-time attention. Our war. What's going on in the Middle East? What's going on with the environment? What's going on with cloning? There are so many things that deserve almost full-time individual attention, and yet they're all happening at once. Surprised? East of the Rockies, you are on the air. Good morning.
 
 [00:23:20] Caller 6 (Eric):  
 Good morning, Art.
@@ -876,10 +882,10 @@ Absolutely. In fact, this again was a major area of interest to us because it tu
 Causing a s- It could cause like a seizure or a grand mal seizure, something like that, right?
 
 [01:01:38] Nicholas J. Begich:  
-Absolutely, absolutely. Yeah, if you hit the right window frequencies, this is where these effects can occur. In the case of the flickering light, it affected that same portion of the brain that would be responsible for the visual system. But at the same time, what they have found is any number of carriers can create the same effect. The idea of using even a signal embedded, say, on a radio broadcast or a television broadcast. This is something that was reported to have been used in the Gulf War. Something the Scottish media reported after the events. But the idea of using a system like HAARP, where you're trying to create an earth-penetrating, say, tomography application where you're looking into the earth to see what's under the surface of the ground. That that same signal could actually have a tremendous impact on the people above ground.
+Absolutely, absolutely. Yeah, if you hit the right window frequencies, this is where these effects can occur. In the case of the flickering light, it affected that same portion of the brain that would be responsible for the visual system. But at the same time, what they have found is any number of carriers can create the same effect. The idea of using even a signal embedded, say, on a radio broadcast or a television broadcast. This is something that was reported to have been used in the Gulf War. Something the Scottish media reported after the events. But the idea of using a system like HAARP, where you're trying to create an earth-penetrating, say, tomography application where you're looking into the earth to see what's under the surface of the ground. That that same signal could actually have a tremendous impact on the people living there.
 
-[01:02:27] Art Bell:  
-As a matter of curiosity, what do we know about the coverage area? In other words, as it comes back down to earth after bouncing off the ionosphere, what would the coverage area be like? Do you have any idea, doctor?
+[01:02:26] Art Bell:  
+Above ground. As a matter of curiosity, what do we know about the coverage area? In other words, as it comes back down to earth after bouncing off the ionosphere, what would the coverage area be like? Do you have any idea, doctor?
 
 [01:02:44] Nicholas J. Begich:  
 Well, you know, the thing about HAARP is you've got to be able to reflect the signal over the horizon to a certain level. But what they've done is they've essentially built a number of transmitters of a similar nature. We've now know of at least two additional transmitters in Alaska. A number have been built across Canada. In fact, one researcher, Rosalie Bertell, who done quite a bit of work, she's a physicist and an MD, published a book in Europe on the Canadian system. And then there's also the EISCAT system in Europe. So, you know, it's not just HAARP anymore.

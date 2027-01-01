@@ -836,7 +836,7 @@ Well, I mean he's got lots of stuff. He doesn't want to be the man to put people
 Oh yes.
 
 [00:53:02] Robert Zimmerman:  
-Yes indeed. He's going to do it. He's going to do it. I mean I've talked to his company and the people that work for him. They've got the habitat, the module is actually built. They've got a prototype. They've got a small scale model ready to launch. Almost all they need is a cheap launch facility.
+Yes indeed. He's going to do it. He's going to do it. I mean I've talked to his company and the people that work for him. They've got the habitat, the module is actually built. They've got a prototype. They've got a small scale model ready to launch, almost. All they need is a cheap launch facility.
 
 [00:53:15] Art Bell:  
 I know they've come a very long way, more than the American people know. I'm friends with Robert, and so I know quite a bit about it.
@@ -1669,8 +1669,8 @@ That's right.
 [02:03:51] Art Bell:  
 How much? How much more?
 
-[02:03:53] Robert Zimmerman:  
-This is established bases there to learn the technology to go to Mars, and I think that's the right attitude. And because of the other international pressure that's building on it, you have a situation that we won't just go back and step on because everyone else doesn't want to just go and step on it. They want to go and stay. So you got an international competition. It's very similar to the 19th century and 18th century competition between the European powers to try to colonize the rest of the world. They each had there was a vacuum and they had to fill it. And here there's no other there's no native population for conflict. It's whoever gets there first and possesses the territory, and so you got a competition going. It's to go and to stay, without question.
+[02:03:52] Robert Zimmerman:  
+Bush has said it- this is establish bases there to learn the technology to go to Mars, and I think that's the right attitude. And because of the other international pressure that's building on it, you have a situation that we won't just go back and step on because everyone else doesn't want to just go and step on it. They want to go and stay. So you got an international competition. It's very similar to the 19th century and 18th century competition between the European powers to try to colonize the rest of the world. They each had there was a vacuum and they had to fill it. And here there's no other there's no native population for conflict. It's whoever gets there first and possesses the territory, and so you got a competition going. It's to go and to stay, without question.
 
 [02:04:36] Art Bell:  
 The moon will never belong to any one nation, will it? Will it?

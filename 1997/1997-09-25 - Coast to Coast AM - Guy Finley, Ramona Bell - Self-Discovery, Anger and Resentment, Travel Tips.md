@@ -1748,7 +1748,13 @@ Yep. And I didn't do anything. In fact, two days after I got fired, I got a job 
 Okay, well, I that circumvents a little bit the discussion we were having, and what I said was my reaction to a situation of that sort would be to go across the street and go to work for a competitor and competitively beat that guy's brains in, and that's according to Guy, wrong reaction. In other words, a negative.
 
 [01:46:13] Guy Finley:  
-Part if you went across the street in order to become a better man, in order to improve yourself, in order to learn more about yourself, and because you did that, your business succeeded. Your competitor.
+Art, if you went across the street in order to become a better man, in order to improve yourself, in order to learn more about yourself, and because you did that, your business-
+
+[01:46:25] Art Bell:  
+Succeeded.
+
+[01:46:25] Guy Finley:  
+surpassed your competitor.
 
 [01:46:27] Art Bell:  
 That's right.

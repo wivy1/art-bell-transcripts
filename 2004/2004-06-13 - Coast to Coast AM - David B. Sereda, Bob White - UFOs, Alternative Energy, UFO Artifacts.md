@@ -1772,7 +1772,7 @@ And that was the moment, right down to the second, that the internet and the sat
 Yes.
 
 [01:29:46] David B. Sereda:  
-Now, before we go to Mexico again, let's go to. Okay, Dan Aykroyd was producing a show called Out There in 2000 on the Sci-Fi Channel. He told me this was days before I was to be flown to New York for my show. He was interviewing Steven Greer, and lo and behold, during the taping, they were taping as if live. James Oberg calls in, good old James Oberg at NASA, and Oberg calls in and was really upset. Dan said, "I mean, I just interviewed Aykroyd for an hour and twenty minutes for my next film, Evidence, too."
+Now, before we go to Mexico again, let's go to. Okay, Dan Aykroyd was producing a show called Out There in 2000 on the Sci-Fi Channel. He told me this was days before I was to be flown to New York for my show. He was interviewing Steven Greer, and lo and behold, during the taping, they were taping as if live. James Oberg calls in, good old James Oberg at NASA, and Oberg calls in and was really upset, Dan said. I mean, I just interviewed Aykroyd for an hour and twenty minutes for my next film, Evidence 2.
 
 [01:30:19] Art Bell:  
 Yeah, and everybody will recall I had Dan Aykroyd on the show with you as well.
@@ -1832,7 +1832,7 @@ It's absolutely smoking gun because you have no visual confirmation, and that is
 Right, but again, with respect to the Mexican case, where has this gone? Because so many of these things just get dropped, like they went off a cliff, and you don't hear anything else.
 
 [01:34:22] David B. Sereda:  
-I was interviewing again for Evidence to a man named Ken Stork up in Denver, who was U.S. Air Force retired, and he said, "Stork used to work in drug enforcement." He said, "Space Command had picked up these UFOs all the way down in, I believe it was Venezuela, and we notified the Mexican Air Force." Let me just clarify for people what Space Command is. Space Command has also satellite cameras that observe the Earth 24 hours a day in the visible wavelengths from the color red to violet. They also look in ultraviolet, near and far, and they look in infrared. We didn't know whether they were visible or not, but we got a signal. We notified their Air Force, so that means they flew all the way from South America through Central America into Mexico. They launch their drug enforcement jets that have U.S. forward-looking infrared cameras, which, really, I have to clarify here because forward-looking infrared are not ordinary infrared cameras. They incorporate two wavelengths of infrared: low frequency and high frequency infrared. They fuse them together, so you get a two-dimensional infrared image with tremendous resolution.
+I was interviewing again for Evidence 2 a man named Ken Stork up in Denver, who was U.S. Air Force retired, and he said - Stork used to work in drug enforcement - he said, "Space Command had picked up these UFOs all the way down in, I believe it was Venezuela, and we notified the Mexican Air Force." Let me just clarify for people what Space Command is. Space Command has also satellite cameras that observe the Earth 24 hours a day in the visible wavelengths from the color red to violet. They also look in ultraviolet, near and far, and they look in infrared. We didn't know whether they were visible or not, but we got a signal. We notified their Air Force, so that means they flew all the way from South America through Central America into Mexico. They launch their drug enforcement jets that have U.S. forward-looking infrared cameras, which, really, I have to clarify here because forward-looking infrared are not ordinary infrared cameras. They incorporate two wavelengths of infrared: low frequency and high frequency infrared. They fuse them together, so you get a two-dimensional infrared image with tremendous resolution.
 
 [01:35:36] Art Bell:  
 David, I've been sitting in a Black Hawk, and I've played with that radar.
@@ -2096,7 +2096,7 @@ Well, I mean, it'd be very easy for them to tune into our radio and television b
 Yes.
 
 [01:59:03] David B. Sereda:  
-So for one, they could see that we're not, you know, we're destroying our planet. We're not a very evolved species technologically yet. We do a lot of beautiful things down here. I mean, just imagine. I was talking to Aykroyd about this in the interview I was just doing with him for evidence too about the music. I mean, if they tuned into, and by the way, I love the music you play. Those little clips of music they come on between the breaks, just in that half in, half out, you know, half a sleep state. I just, it's just dreamland for me. It just puts me in the most incredible state of mind. I-
+So for one, they could see that we're not, you know, we're destroying our planet. We're not a very evolved species technologically yet. We do a lot of beautiful things down here. I mean, just imagine. I was talking to Aykroyd about this in the interview I was just doing with him for Evidence 2 about the music. I mean, if they tuned into, and by the way, I love the music you play. Those little clips of music they come on between the breaks, just in that half in, half out, you know, half a sleep state. I just, it's just dreamland for me. It just puts me in the most incredible state of mind. I-
 
 [01:59:36] Art Bell:  
 Yes.
@@ -2984,7 +2984,7 @@ Oh, absolutely. I mean, I even got a call from an individual who works in Space 
 I think that was yes, caller. And I'm afraid we're out of time, David. I want to give you a chance to plug your book, The Case for NASA UFOs. And I know that you have tapes, I believe, as well, right?
 
 [02:50:07] David B. Sereda:  
-Well, people can you know tomorrow morning you can either order through `ufonasa.com` or go UFO-NASA, toll free from within the United States. But the other thing is, evidence too is coming out September, October, which is a packed film. It's got a bonus DVD with an hour and 20 minutes unplugged with Dan Aykroyd, which is an incredible, mind blowing interview. And also the Venice UFO film I'm going to put out in the next couple of months with Patrick Uskert and all of the California sightings up in Sonora will be in a full documentary as well. So I've got two new films coming out this year.
+Well, people can you know tomorrow morning you can either order through `ufonasa.com` or go 1-877-UFO-NASA, toll free from within the United States. But the other thing is, Evidence 2 is coming out September, October, which is a packed film. It's got a bonus DVD with an hour and 20 minutes unplugged with Dan Aykroyd, which is an incredible, mind blowing interview. And also the Venice UFO film I'm going to put out in the next couple of months with Patrick Uskert and all of the California sightings up in Sonora will be in a full documentary as well. So I've got two new films coming out this year.
 
 [02:50:46] Art Bell:  
 And when can people begin ordering those?

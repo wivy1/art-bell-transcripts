@@ -2180,10 +2180,10 @@ Gotcha.
 And someone. I just want to point out to the to your listeners, the other 24% are not serial killers. In fact, the number of women killed by serial killers. I can't. I would imagine it's less than 1%. It's highly rare, but they get all the publicity.
 
 [01:55:36] Art Bell:  
-So look to the ones you love. Is the ones you love the ones you know?
+So look to the ones you love is the answer there.
 
-[01:55:40] Candice DeLong:  
-I was assigned to the San Francisco division in 1995. I transferred there from Chicago, having spent 25 years in Chicago, 15 of which with the FBI. And in the first few months I was there, there were three major news stories of women that were killed, raped, and murdered in their own homes by men who had been there before. Carpet cleaners, some a delivery man, and one woman in her case, her front door was open, and some kids were walking by, and they were high on dope, and they just decided to go in and kill somebody.
+[01:55:39] Candice DeLong:  
+The ones you love, the ones you know. I was assigned to the San Francisco division in 1995. I transferred there from Chicago, having spent 25 years in Chicago, 15 of which with the FBI. And in the first few months I was there, there were three major news stories of women that were killed, raped, and murdered in their own homes by men who had been there before. Carpet cleaners, some a delivery man, and one woman in her case, her front door was open, and some kids were walking by, and they were high on dope, and they just decided to go in and kill somebody.
 
 [01:56:15] Art Bell:  
 You know what, Candice? These are all killings that, even horrible as they are, we understand them because there's motive. For some reason, the American public is and always has been fascinated with people who kill without apparent motive. Now, obviously, there's always motive, sick personal motive, perhaps, but serial killers. For some reason, we have a special fascination for serial killers. Why?
@@ -2285,7 +2285,7 @@ Well, in Bundy's particular case, there wasn't a great deal to be learned. I mea
 That is why I asked. Yes.
 
 [02:00:32] Candice DeLong:  
-Yeah, you know what? What the absolute worst thing that whatever happened regarding you know after Ted Bundy was apprehended, some woman married him while he was on death row. Okay, that's not my problem. That's my problem. But he was allowed to have a conjugal visit, and he procreated a child with this woman.
+Yeah, you know what? What the absolute worst thing that whatever happened regarding you know after Ted Bundy was apprehended, some woman married him while he was on death row. Okay, that's not my problem. That's her problem. But he was allowed to have a conjugal visit, and he procreated a child with this woman.
 
 [02:00:49] Art Bell:  
 You're kidding.

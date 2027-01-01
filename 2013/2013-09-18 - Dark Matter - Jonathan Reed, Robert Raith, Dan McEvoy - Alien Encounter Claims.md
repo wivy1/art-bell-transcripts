@@ -271,7 +271,13 @@ Of course.
 And you know, but it even became more insane to me because the second I hit this thing, trying to kill it, and I wanted to kill it, it screamed. I screamed. I think in triumph of trying to stop what I was witnessing, but I almost missed it. I mean, I'm not an athlete. I'm 190 pounds, and you know, but I almost didn't hit it. But as I struck its head, it started to fall down. It the branch had breached its skull. It had broken its skull.
 
 [00:30:19] Art Bell:  
-So and it fell to the ground. Definitely solid, right?
+So, this thing was-
+
+[00:30:20] Jonathan Reed:  
+And it fell to the ground.
+
+[00:30:21] Art Bell:  
+Definitely solid, right?
 
 [00:30:23] Jonathan Reed:  
 Oh, absolutely.
@@ -280,7 +286,7 @@ Oh, absolutely.
 If you were able, and so you smashed it, huh?
 
 [00:30:27] Jonathan Reed:  
-Oh well, and you've seen the pictures, and there's pictures now on.
+Oh well, and you've seen the pictures, and there's pictures now on Dark Matter.
 
 [00:30:32] Art Bell:  
 Okay, let's stop here. Let-yeah, let's stop here and send people to `artbell.com`. That's the actual website `artbell.com`, and we've got. You want to describe what's up there, where we should look, and what we should be looking at for this part of the story, anyway?
@@ -1396,10 +1402,16 @@ Right. No, no. Exactly. Gary named him Freddie. I didn't want to give it a name.
 That was a killer of your dog.
 
 [01:47:29] Jonathan Reed:  
-Exactly. So, I'm putting away the table, the folding table, and the light in the garage. And I hear this sound that sounds kind of like a scratching or a rubbing sound. And I thought, well, maybe it's the compressor on the freezer because it was an older freezer that somebody had gave to me. And I thought, well, if the compressor is going out, you know the body will decompose. We're going to be in serious trouble.
+Exactly. So, I'm putting away the table, the folding table, and the light in the garage. And I hear this sound that sounds kind of like a scratching or a rubbing sound. And I thought, well, maybe it's the compressor on the freezer because it was an older freezer that somebody had gave to me. And I thought, well, if the compressor is going out, you know the body will decompose.
 
-[01:48:05] Art Bell:  
-Yep.
+[01:48:03] Art Bell:  
+We're in trouble.
+
+[01:48:04] Jonathan Reed:  
+We're going to be in trouble.
+
+[01:48:04] Art Bell:  
+Yeah, we're in serious trouble. Yep.
 
 [01:48:07] Jonathan Reed:  
 And then I thought, well, maybe it's rats, or maybe there's a rat, you know, or something in some paper or something behind the freezer or whatever. But anyway, I thought, okay, well, I'll look in the freezer because there's a thermometer inside the freezer door.

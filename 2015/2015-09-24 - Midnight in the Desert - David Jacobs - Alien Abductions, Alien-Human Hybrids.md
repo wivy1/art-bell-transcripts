@@ -712,7 +712,7 @@ Well, like I said, I started hearing about it in 2003. It's almost impossible fo
 Right.
 
 [01:22:01] David Jacobs:  
-And the hubrids don't know that they don't have a need to know that. What difference does it make to them? You know.
+And the hubrids don't know that. They don't have a need to know that. What difference does it make to them? You know.
 
 [01:22:06] Art Bell:  
 Okay, professor, is there any way, let us say, for yourself most familiar with them to recognize a hubrid if you saw one, and if so, how?
@@ -1270,7 +1270,7 @@ Johnny?
 Well, in your book, The Threat, I remember you talking about whilst being under a hypnosis hypnotic regression that there was another entity in the room and they were conscious of you being in that spirit at time. You know, do you know what I mean?
 
 [02:14:46] David Jacobs:  
-There was another person in the room and they were conscious of me.
+There was another person in the room and they were conscious of me?
 
 [02:14:49] Caller 7 (Johnny Webb):  
 Yeah. So whether it was you know one of the abductees, but there was an entity in the room and they were conscious of you being in this present time hypnotising your patient, but the patient was letting you know that there's someone in the room with them who knows you're doing what you're doing.
@@ -1279,7 +1279,7 @@ Yeah. So whether it was you know one of the abductees, but there was an entity i
 Ah.
 
 [02:15:07] David Jacobs:  
-Yes, that does happen, and the answer to that is don't do that. Stop doing that. You are not to do that. You are hurting us. You are you know that this gets them very very upset, very excited because it is in fact a breach of their secrecy program. I was saying earlier that this one woman had violence directed towards her of a very strange way. Ultimately, they couldn't stop her from seeing me. So what they tried to do was to find out where I was and maybe get me to stop seeing her. That's going to be the subject of a book of mine sometime when I'm about 109 years old, but and needless to say, they never did get to me. I don't think they never got to me. But there's a story involved in why they didn't get to me, also. So it'll-
+Yes, that does happen, and the answer to that is don't do that. Stop doing that. You are not to do that. You are hurting us. You are you know that this gets them very very upset, very excited because it is in fact a breach of their secrecy program. I was saying earlier that this one woman had violence directed towards her of a very strange way. Ultimately, they couldn't stop her from seeing me. So what they tried to do was to find out where I was and maybe get me to stop seeing her. That's going to be the subject of a book of mine sometime when I'm about 109 years old, but and needless to say, they never did get to me, I don't think. They never got to me. But there's a story involved in why they didn't get to me, also. So it'll-
 
 [02:16:09] Art Bell:  
 All right. It sounds like we have several shows to do, Professor. Marion, hello there, you're on the air. Where are you, please?

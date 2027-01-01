@@ -59,7 +59,7 @@ But that was... I graduated in 1978. There's so much that has been done since th
 All right, well-
 
 [00:09:53] Barbie Taylor:  
-We are more interested in the psychic aspect of the brain. And one of the things that did happen towards the end of graduate school that was very interesting and ties into the remote viewing is when I was going back to the University of Washington. By this time, I was doing my internship down at the VA hospital in Long Beach, and I was going back up to the University of Washington because I needed to do my doctoral defense. This is the kind of the final procedure before you get your PhD. I stopped at Stanford Research Institute and met with Hal Puthoff and Russell Targ. Their book *Mind-Reach* had just come out, where they had done their pioneering work in remote viewing and all of that work that they did with Ingo Swann, and I met with them for several hours. They took me to lunch, and we talked, and we went through the labs. And so, right from the very beginning, I was interested in remote viewing, and that was, of course, at a time before it began to. Well, it probably was already moving in that direction, but at least in *Mind-Reach*, they weren't talking as much about the military applications. But that's certainly the direction that it went into after that.
+I'm more interested in the psychic aspect of the brain. And one of the things that did happen towards the end of graduate school that was very interesting and ties into the remote viewing is when I was going back to the University of Washington. By this time, I was doing my internship down at the VA hospital in Long Beach, and I was going back up to the University of Washington because I needed to do my doctoral defense. This is the kind of the final procedure before you get your PhD. I stopped at Stanford Research Institute and met with Hal Puthoff and Russell Targ. Their book *Mind-Reach* had just come out, where they had done their pioneering work in remote viewing and all of that work that they did with Ingo Swann, and I met with them for several hours. They took me to lunch, and we talked, and we went through the labs. And so, right from the very beginning, I was interested in remote viewing, and that was, of course, at a time before it began to. Well, it probably was already moving in that direction, but at least in *Mind-Reach*, they weren't talking as much about the military applications. But that's certainly the direction that it went into after that.
 
 [00:10:58] Art Bell:  
 All right. I take it then you looked pretty carefully into remote viewing, and I've had a number of them on the air, as I'm sure you're aware. My question is, do you consider remote viewing to be a valid discipline or science?
@@ -872,7 +872,7 @@ Reality is just more than what we perceive through our five senses.
 All right. I know that you've also worked with Dr. Steven Greer of CSETI.
 
 [01:09:42] Barbie Taylor:  
-Yes, I was actually working very closely with Dr. Greer at the time that I became involved with the Bigelow Foundation, but what I was doing with Dr. Greer is I was the working group coordinator for Las Vegas, which meant that two Saturdays a month there was a team of people who were trained, and we went out into the field, out into the desert, to different sites where we did the CSETI research using certain consciousness protocols to hopefully create some kind of an interaction with extraterrestrials or with ships. And I did this for about a year and a half as the working group coordinator, and then I also was on the executive council. So I worked very closely with the small group of people that were the kind of guiding thoughts behind what he said he was doing at the time, and we would frequently go back to Asheville, North Carolina, to Dr. Greer's home, and we were gathering the most credible, the best available evidence at the time, so that there could be briefings with world leaders about the fact that extraterrestrials are here and have been visiting the planet for a long period of time. It was an organization totally based upon diplomacy and on consciousness, which is the reason I became involved with it because it was very positive.
+Yes, I was actually working very closely with Dr. Greer at the time that I became involved with the Bigelow Foundation, but what I was doing with Dr. Greer is I was the working group coordinator for Las Vegas, which meant that two Saturdays a month there was a team of people who were trained, and we went out into the field, out into the desert, to different sites where we did the CSETI research using certain consciousness protocols to hopefully create some kind of an interaction with extraterrestrials or with ships. And I did this for about a year and a half as the working group coordinator, and then I also was on the executive council. So I worked very closely with the small group of people that were the kind of guiding thoughts behind what he said he was doing at the time, and we would frequently go back to Asheville, North Carolina, to Dr. Greer's home, and we were gathering the most credible, the best available evidence at the time, so that there could be debriefings with world leaders about the fact that extraterrestrials are here and have been visiting the planet for a long period of time. It was an organization totally based upon diplomacy and on consciousness, which is the reason I became involved with it because it was very positive.
 
 [01:11:09] Art Bell:  
 What were the results?
@@ -974,7 +974,7 @@ Well, see, I believe it can be all of the above. I don't think that those things
 Mm.
 
 [01:21:35] Barbie Taylor:  
-That there are very real craft, nuts-and-bolts kind of craft, but that they may have the technology of understanding the dimension of time and be able to go in and out of dimensions so that we would perceive them at one point and then maybe not perceive them at another point. So I think they can travel interdimensionally. And also, I believe that there. Doctor, it's not certain that there are bases here too where these crafts are located, whether it's underground or in remote areas, or-
+That there are very real craft, nuts-and-bolts kind of craft, but that they may have the technology of understanding the dimension of time and be able to go in and out of dimensions so that we would perceive them at one point and then maybe not perceive them at another point. So I think they can travel interdimensionally. And also, I believe that there are- that I'm just about certain that there are bases here too where these crafts are located, whether it's underground or in remote areas, or-
 
 [01:22:10] Art Bell:  
 Well, I have a feeling you're right, and I don't know. Stand by, Doctor. We'll be back to you. Which of the above is true? But one of them is, because clearly, very clearly, something really is going on. We'll be right back.
@@ -1457,7 +1457,7 @@ How you doing, Art?
 All right, sir.
 
 [02:00:50] Caller 14:  
-I got two things for you. Today, I was with the Michael Reagan, and he gave you a compliment.
+I got two things for you. Today, I was listening to Michael Reagan, and he gave you a compliment.
 
 [02:00:56] Art Bell:  
 He did.
@@ -3325,7 +3325,7 @@ I tried to get through yesterday, couldn't get through.
 All right.
 
 [03:18:10] Caller 45 (Andy):  
-But actually, religiously, people who gave potions to people who acted like they were devil possessed would qualify for some use on drugs, going through bad trips, basically with burn at stake and the like. In fact, that's probably had a bit to do with it, like. But more recent times, of course, scientifically, what the person is doing is they're mimicking the natural opiates the body produces, and they're basically, well, the immune system as the cells are dying, as they attach to the nerve cells and here on the brain cells, these cells send out the lymphocytes, microphages to engulf the brain cells that are dead and dying, and you're digesting your brain out of your skull, basically. Through the circulatory system, the lymphatic system, and you're basically flushing your brains down the into the sewer.
+But actually, religiously, people who gave potions to people who acted like they were devil possessed, which would qualify for somebody who's on drugs, going through a bad trip, basically was burned at the stake and the like. I suspect that's probably had a bit to do with it and the like. But more recent times, of course, scientifically, what the person is doing is they're mimicking the natural opiates the body produces, and they're basically, well, the immune system as the cells are dying, as they attach to the receptor sites, the neurons, the brain cells, T cells send out the lymphocytes, microphages to engulf the brain cells that are dead and dying, and you're digesting your brain out of your skull, basically. Through the circulatory system, the lymphatic system, and you're basically flushing your brains down the into the sewer.
 
 [03:19:03] Art Bell:  
 Your brains on drugs.
@@ -3421,7 +3421,7 @@ Thou shalt deny the new world order. Oh, right. And these are going to be laid d
 No, wait a minute, wait a minute. No rock and roll? Did you say no rock and roll?
 
 [03:22:36] Caller 46 (J.C.):  
-That the evil rock and roll music that you play with and the music that you play this pounds the pounding rhythm which pounds the will of the listener into submission every time you go to break and don't it's hypnotic and it's demonic and it talks about getting suicided and I I won't go on I hide it I want nothing to repeat it but it's horrible because that's about fornication.
+That the evil rock and roll music that you play with and the music that you play this pounds the pounding rhythm which pounds the will of the listener into submission every time you go to break and don't it's hypnotic and it's demonic and it talks about getting too excited and I I won't go on I hide it I want nothing to repeat it but it's horrible because that's about fornication.
 
 [03:22:56] Art Bell:  
 There's gonna- actually, there's actually gonna be a commandment about rock and roll?
@@ -3442,7 +3442,19 @@ You mean Dannion Brinkley?
 He's an evil man hovering above people's deathbeds, filling their ideas for a new age nonsense and tearing them away. God, those who rise before they're going to die. I know what your plan is, and that is, you've made a vow with Satan that you can be on his right hand and tear away as many Christians as you can before the end of those end times. And the fact that you're using talk radio, which is among the most people who listen are conservative, and you're trying to tear us down.
 
 [03:23:50] Art Bell:  
-So you're a torn down conservative, talking to God, getting new commandments. Is that right?
+So you're a torn down conservative-
+
+[03:23:52] Caller 46 (J.C.):  
+I am not!
+
+[03:23:52] Art Bell:  
+Talking to God, getting new commandments.
+
+[03:23:53] Caller 46 (J.C.):  
+I am here to keep you in check.
+
+[03:23:56] Art Bell:  
+Is that right?
 
 [03:23:56] Caller 46 (J.C.):  
 No, I am here to keep you in check, scoring the lives of conservative Christians and destroying America, and the fact that you mocked the Canadian invasion. Don't you know that they'll be coming across in swarms any time now? They've already assimilated.

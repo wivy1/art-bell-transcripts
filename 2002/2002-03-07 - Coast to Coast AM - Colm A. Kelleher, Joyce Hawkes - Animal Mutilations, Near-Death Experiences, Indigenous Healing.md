@@ -233,7 +233,13 @@ Yeah, absolutely. So, what does that leave you with?
 Well, we decided to follow it up by employing a tracker, a professional tracker who makes his living, you know, tracking game, just to make sure that there might have been no tracks left. And he quartered that area extremely thoroughly for several days, and not a single track. Now, I should also mention there was a ring of unmelted snow around the perimeter of the field, so if anybody or thing had entered the field via the perimeter, they would have left tracks in the snow. There were no tracks.
 
 [00:19:21] Art Bell:  
-So, no tracks of any kind. Well, okay then. Again, Colm, what does that leave us with?
+So, no tracks of any kind.
+
+[00:19:23] Colm A. Kelleher:  
+No tracks.
+
+[00:19:24] Art Bell:  
+Well, okay then. Again, Colm, what does that leave us with?
 
 [00:19:27] Colm A. Kelleher:  
 Okay, well, one of the scenarios that we went through was the possibility that maybe this was a an assassination training exercise, for want of a better word, that, for example, an extremely well trained unit could have been training in assassinations in daylight. And we went through multiple different scenarios like that, but each one had almost insurmountable problems in terms of logistics.
