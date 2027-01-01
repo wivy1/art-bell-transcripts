@@ -1737,7 +1737,7 @@ When Bush first went in there, when we first went over there, Bush said we're no
 Right.
 
 [01:41:19] Caller 21:  
-Okay, if we had taken out Saddam Hussein and destroyed his army and him along with it, the Saudis and the Kuwaitis would have came up to us and said, "Thank you very much, United States of America." Now, Yankee, go home. We wouldn't have a military presence in there anymore, or a political presence.
+Okay, if we had taken out Saddam Hussein and destroyed his army and him along with it, the Saudis and the Kuwaitis would have came up to us and said, "Thank you very much, United States of America. Now, Yankee, go home." We wouldn't have a military presence in there anymore, or a political presence.
 
 [01:41:37] Caller 21:  
 Another way. Think about that.
