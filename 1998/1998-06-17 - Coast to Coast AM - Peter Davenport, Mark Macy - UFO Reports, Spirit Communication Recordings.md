@@ -748,19 +748,19 @@ Goodb- Viagra at work. Viagra at- My God, you people do have a sense of humor, d
 [00:48:16] Unknown Speaker 3 (recording):  
 The top stories now from KOMO, News Talk 1000. KOMO, Seattle's news, traffic and weather station.
 
-[00:48:26] Joe Born:  
-I'm Joe Born. Tobacco control legislation appears to be dead for this session of Congress. Senate Republicans scuttled the tough measure proposed by Arizona's John McCain Wednesday, and Democrats lost no time in lashing out at the Republicans for killing the measure.
+[00:48:26] Joe Vaughn:  
+I'm Joe Vaughn. Tobacco control legislation appears to be dead for this session of Congress. Senate Republicans scuttled the tough measure proposed by Arizona's John McCain Wednesday, and Democrats lost no time in lashing out at the Republicans for killing the measure.
 
 [00:48:40] Vic Ratner:  
 Joe Camel wins. That's the way an angry Democrat, Tom Harkin, put it. Just as annoyed, Republican leader Trent Lott told his colleagues the original noble cause, in his words, of reducing teen smoking, had gotten lost as all sorts of other provisions were tacked on to the bill.
 
-[00:48:57] Joe Born:  
+[00:48:57] Joe Vaughn:  
 ABC's Vic Ratner. Reacting at the White House, President Clinton said the senators should have voted as parents, not as politicians. Heavy smoke still hangs over wide areas of Florida, where tinder dry conditions continue to feed more than a dozen wildfires. One of the worst of the fires has forced the evacuation of many of the 1,100 residents of the farming town of Waldo near Gainesville. Alachua County Fire spokesman Alan Harris says the heat of the day is making conditions even worse.
 
 [00:49:22] Alan Harris:  
 Being out in this hot blaze makes it very hard for the firefighters. Fatigue is evident. Heat exhaustion is a possibility, so that's all things that we have to be prepared to treat and hopefully to prevent.
 
-[00:49:35] Joe Born:  
+[00:49:35] Joe Vaughn:  
 Firefighters have been able to keep the fire from reaching any homes in Waldo. They now say they have the upper hand. In contrast, floodwaters are plaguing areas of Iowa.
 
 [00:49:43] Jim Sciutto:  
@@ -772,7 +772,7 @@ This is very awesome. Scares me, and I'm not afraid anything.
 [00:49:57] Jim Sciutto:  
 Flooding in Hamburg engulfed roads and forced hundreds of people to flee their homes. 120 miles northeast in the state capital of Des Moines, it was the Raccoon River causing trouble. After heavy rains pushed it 8 feet above flood stage, swamping many downtown streets and buildings. Meteorologists expect Iowa to see even more rain in the coming days. Jim Sciutto, ABC News.
 
-[00:50:18] Joe Born:  
+[00:50:18] Joe Vaughn:  
 You're listening to ABC News.
 
 [00:50:20] Unknown Speaker 3 (recording):  
@@ -2675,7 +2675,7 @@ Joe, a rainy homecoming for Louise Woodward here in Elton. The van carrying Loui
 ABC's Linda Albin from Elton, England. Louise Woodward has returned home. Earlier at a news conference arranged for at Manchester Airport, she said the lawsuit that had been filed in Boston and by the parents of the young boy she was convicted for killing really had no point.
 
 [03:40:45] Louise Woodward (recording):  
-Contrary to any rumors and any speculation that I've heard in America, I've not told my story.
+Contrary to any rumors and any speculation that I've heard in America, I've not sold my story.
 
 [03:40:53] Joe Vaughn:  
 She also hinted that she hopes life will be back to normal now that she's back home. Democrats pledged to make yesterday's action in the Senate killing tobacco legislation an issue in the fall campaign. Republican leaders said the measure they scuttled was overloaded with unrelated amendments. But White House policy adviser Bruce Reed said there was really nothing wrong with the bill.
@@ -2696,13 +2696,13 @@ Some adult members in the house took the clip out of the gun, unloaded the clip,
 The girl has been upgraded to serious condition at Mary Bridge Children's Hospital in Tacoma. Supporters of homosexuality here in our state are telling the Senate's most powerful member to get with the 90s.
 
 [03:42:51] George Lynn:  
-Senate Majority Leader Trent Lott says he believes homosexuality is a sin and that gays should get help in dealing with it, just like alcoholism or sex addiction. Lori Jenkins is a volunteer with Equality Washington.
+Senate Majority Leader Trent Lott says he believes homosexuality is a sin and that gays should get help in dealing with it, just like alcoholism or sex addiction. Laurie Jinkins is a volunteer with Equality Washington.
 
-[03:43:02] Lori Jenkins:  
+[03:43:02] Laurie Jinkins:  
 It is not an illness. It's just a sexual orientation, and it's as normal as heterosexuality. So, in the best of all possible worlds, it'd be great if Senator Lott would just come into the 1990s.
 
 [03:43:14] George Lynn:  
-Jenkins says she believes Lott's comments won't have much of an effect in the long run, but will cause damage in the short term. The controversy has scientific experts as well as leaders from gay and conservative organizations buzzing again about whether homosexuality is a chosen way of life or whether it's biological. George Lynn, Seattle.
+Jinkins says she believes Lott's comments won't have much of an effect in the long run, but will cause damage in the short term. The controversy has scientific experts as well as leaders from gay and conservative organizations buzzing again about whether homosexuality is a chosen way of life or whether it's biological. George Lynn, Seattle.
 
 [03:43:32] Eric Kirschner:  
 Search and rescue crews were busy once again on Mount Rainier yesterday and located a man who broke his ankle while making a climb Tuesday. Authorities say the 60-year-old Calgary man was injured at the 10,000-foot level and spent the night before with rangers searching for him. Seattle lawyer Lem Howell says he's fed up with airlines that don't provide refunds on non-refundable tickets.

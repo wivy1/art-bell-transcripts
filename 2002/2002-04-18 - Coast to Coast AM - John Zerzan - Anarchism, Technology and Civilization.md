@@ -476,7 +476,7 @@ The way to do it, sir, is to get hold of a friend of yours that has a computer a
 To reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505
 
 [00:54:00] Jason Walker:  
-News. I'm Jason Walker. At least six people are dead, dozens injured in the derailment of an Amtrak train in Florida.
+USA Radio Network News. I'm Jason Walker. At least six people are dead, dozens injured in the derailment of an Amtrak train in Florida.
 
 [00:54:10] Rory O'Neill:  
 The train is just a few yards in front of me, or parts of it anyway, twisted from side to side, end to end. It's tough to tell which way is up, except for the fact it says "Auto Train" written on the side. It's the only way you can tell that this car is well, at least on its side. It will take days, weeks, perhaps to finally clean up this mess. There are lots of cars on board the train. They are still surveying exactly what has been damaged and what is here. They do know, however, there are plenty of casualties. Local hospitals are filled to the brim. Rory O'Neill, Crescent City, Florida.
@@ -1148,7 +1148,7 @@ It's wonderful, Art. We love your show. I live here in an old farmhouse, and at 
 Well, you're going for a ride. Thank you very much, hon. Here she is. This is Crystal Gayle, and yes, she sang this one for me, and I guess all of you. All about the program.
 
 [01:54:00] Jason Walker:  
-News. I'm Jason Walker. Veteran actor Robert Blake arrested in connection with the murder of his wife. Bonny Lee Bakley was gunned down nearly a year ago. LA Police Chief Bernard Parks.
+USA Radio Network News. I'm Jason Walker. Veteran actor Robert Blake arrested in connection with the murder of his wife. Bonny Lee Bakley was gunned down nearly a year ago. LA Police Chief Bernard Parks.
 
 [01:54:14] Bernard Parks (recording):  
 This is a case that has taken nearly a year to complete. More than 900 items of evidence linked to both Blake and Bakley, and they all have been carefully examined. Some of the evidence includes letters, records, photographs, and other physical evidence.
@@ -1916,7 +1916,7 @@ Okay, this should be interesting. John Zerzan is an anarchist. I'm Art Bell.
 Right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [02:54:00] Jason Walker:  
-I'm Jason Walker. LA authorities contend Robert Blake shot and killed his wife last year outside a restaurant. Veteran actor and his bodyguard have been arrested. Police say Blake was the triggerman. Police Chief Bernard Parks says this was a sweeping investigation.
+USA Radio Network News. I'm Jason Walker. LA authorities contend Robert Blake shot and killed his wife last year outside a restaurant. Veteran actor and his bodyguard have been arrested. Police say Blake was the triggerman. Police Chief Bernard Parks says this was a sweeping investigation.
 
 [02:54:20] Bernard Parks (recording):  
 Detectives also interviewed over 150 witnesses, and the investigation has taken us all over the United States. In fact, detectives spent time in over 20 states since this investigation started. No other case in the department's history has required such an extensive travel.

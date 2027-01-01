@@ -381,7 +381,7 @@ You can see perfectly. Everything's clear. Okay,
 Everything's clear, over.
 
 [00:21:37] Carol Van Deusen (recording):  
-Are you heading towards the ocean still, or I have a guy you having any better wind?
+Are you heading towards the ocean still, or have you got a better wind?
 
 [00:21:42] Larry Walters (recording):  
 I'm headed towards, uh, I can see Marineland right now.
@@ -414,16 +414,16 @@ Altitude, right now, what's your altitude?
 We can see your clusters. We can't see you, but we see your clusters.
 
 [00:22:24] Larry Walters (recording):  
-Okay. Notify. Is someone notify LAX? Notify LAX.
+Okay. Notify. Is someone notify LAX?
 
 [00:22:27] Carol Van Deusen (recording):  
-I asked them. Larry, talk again.
+They're notifying LAX. Larry, talk again.
 
 [00:22:34] Larry Walters (recording):  
 Elevation 2,500. Everything's A-OK.
 
 [00:22:42] Carol Van Deusen (recording):  
-Hey, everybody down here says to cut it and get down now. Cut your doors and come down now. Everyone wants you down now. Can you please?
+Hey, everybody down here says to cut it and get down now. Cut your balloons and come down now. Everyone wants you down now. Can you please?
 
 [00:22:49] Larry Walters (recording):  
 It would be unsafe. There's houses. It's not safe. If I get to a safe terrain, yes.
