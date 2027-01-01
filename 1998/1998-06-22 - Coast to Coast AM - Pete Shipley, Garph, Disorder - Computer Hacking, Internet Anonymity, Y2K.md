@@ -2108,7 +2108,7 @@ That's true. Or maybe
 Now, what they're saying is like, you cannot. They had this machine on the CON network, challenging people to break into this machine, which everything, in other words, all the little facets and services were turned off, and nobody even bothered trying. They look at the machine, this thing wouldn't even respond to its own name if you asked for it in the network. They never bother trying to hack into it, and this company walked away proclaiming victory because nobody broke into it.
 
 [02:11:38] Art Bell:  
-Not true. All right. Here's another one. Same road we're on. Somebody asking something. I think it's important to get your hacker guest to acknowledge is that a properly configured computer is safe from intrusion. These hackers exploit known and newly discovered vulnerabilities in software.
+Not true. All right. Here's another one. Same road we're on. Somebody asking: "Something I think it's important to get your hacker guest to acknowledge is that a properly configured computer is safe from intrusion. These hackers exploit known and newly discovered vulnerabilities in software."
 
 [02:11:55] Disorder:  
 Stop. Contradiction.

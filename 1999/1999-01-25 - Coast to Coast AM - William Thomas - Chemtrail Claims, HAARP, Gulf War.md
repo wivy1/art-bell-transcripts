@@ -766,7 +766,7 @@ Oh, Western Colorado.
 Yeah. So it's very interesting, and one wonders why they are thinking there's going to be a bunch of sick animals.
 
 [01:02:05] Art Bell:  
-All right. Thank you very much for your contribution. Check this one out, William. Shalom. What your guest has stated is in fact correct. It began about two weeks ago. The ER departments at all local area hospitals were swamped with people coming in with respiratory and/or flu-like ailments. It became so bad that several of the hospitals had to report to ambulances that they were unable to accommodate any emergency patients at all. Additionally, ER personnel were being offered upwards of $1,000 to work extra shifts at their ER wards. This, in fact, was widely reported on local TV and radio stations as well as newsprint. Hmm, he says.
+All right. Thank you very much for your contribution. Check this one out, William. "Shalom. What your guest has stated is in fact correct. It began about two weeks ago. The ER departments at all local area hospitals were swamped with people coming in with respiratory and/or flu-like ailments. It became so bad that several of the hospitals had to report to ambulances that they were unable to accommodate any emergency patients at all. Additionally, ER personnel were being offered upwards of $1,000 to work extra shifts at their ER wards. This, in fact, was widely reported on local TV and radio stations as well as newsprint." Hmm, he says.
 
 [01:02:52] William Thomas:  
 Where was this, Art?
@@ -820,7 +820,13 @@ I remember the call, sir.
 We're right back to your earlier supposition, aren't we?
 
 [01:04:08] Art Bell:  
-Yeah, we are. Here's another one. Here in Scottsdale, Arizona, where you reside part of the year, Scottsdale Healthcare South has been closed, delays longer than five hours, or forwarding to Desert Sam for several times these past two weeks due to lack of space. So they're literally closing hospitals. I suspect everywhere. Well, West of the Rockies, you're on the air with William Thomas. Hello.
+Yeah, we are. Here's another one. "Here in Scottsdale, Arizona, where you reside part of the year, Scottsdale Healthcare South has been closed, delays longer than five hours, or forwarding to Desert Sam for several times these past two weeks due to lack of space." So they're literally closing hospitals.
+
+[01:04:32] William Thomas:  
+I suspect everywhere.
+
+[01:04:36] Art Bell:  
+Well, West of the Rockies, you're on the air with William Thomas. Hello.
 
 [01:04:39] Caller 4 (Rob):  
 Yeah, this is Rob from Olympia, Washington.

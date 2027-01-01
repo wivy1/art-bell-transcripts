@@ -1730,7 +1730,7 @@ So, not a bad guess, huh?
 Not a bad guess, no.
 
 [01:05:12] Art Bell:  
-All right, here's another one from KFYI-land, Phoenix. Heard you talking about events to occur on June 9th. You might poll your audience, especially those from California, about some quote angelic beings and quote appearing to people in their vehicles, warning them that the last trumpet has sounded. This is your final warning. There'll be a great earthquake, which will occur here between the 9th and the 16th. Then the entity would disappear. Apparently, this has occurred several times within the last couple of days to a number of people. Thought it might make for an interesting talk subject.
+All right, here's another one from KFYI-land, Phoenix. "Heard you talking about events to occur on June 9th. You might poll your audience, especially those from California, about some quote angelic beings and quote appearing to people in their vehicles, warning them that the last trumpet has sounded. 'This is your final warning. There'll be a great earthquake, which will occur here between the 9th and the 16th.' Then the entity would disappear. Apparently, this has occurred several times within the last couple of days to a number of people. Thought it might make for an interesting talk subject."
 
 [01:05:43] Vance Davis:  
 I did get a call on that, Art.

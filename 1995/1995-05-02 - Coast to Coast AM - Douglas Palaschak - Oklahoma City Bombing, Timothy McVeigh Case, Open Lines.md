@@ -1670,9 +1670,9 @@ All right. Here are a couple of faxes that have come in. Then we'll go back to t
 Yes, I do. My comment at the very beginning was nobody's proved McVeigh did anything. As far as legally, he is innocent until somebody brings in some evidence. So that of course is the first defense.
 
 [01:24:47] Art Bell:  
-I'll give you that. I'll give you that. All right. Art, I heard the attorney state that, quote, each side got one in, end quote. He seems to be supporting the wacky right urban legend that the U.S. government killed people in Waco. I submit the paranoid people who believe this need to face the fact that the fire that killed everyone in Waco was as a result of David Koresh's death wish and the firebomb booby traps that he had built. Jim Jones had his followers killed with Kool-Aid. Koresh used gasoline and kerosene.
+I'll give you that. I'll give you that. All right. "Art, I heard the attorney state that, quote, each side got one in, end quote. He seems to be supporting the wacky right urban legend that the U.S. government killed people in Waco. I submit the paranoid people who believe this need to face the fact that the fire that killed everyone in Waco was as a result of David Koresh's death wish and the firebomb booby traps that he had built. Jim Jones had his followers killed with Kool-Aid. Koresh used gasoline and kerosene."
 
-For your attorney, your statements make me believe you are not looking at the defense, but rather an appeal. Do you think an appeal based on an incompetent defense will really work? I hadn't pre-read that. That's quite a shot. You want to respond to that?
+"For your attorney, your statements make me believe you are not looking at the defense, but rather an appeal. Do you think an appeal based on an incompetent defense will really work?" I hadn't pre-read that. That's quite a shot. You want to respond to that?
 
 [01:25:37] Douglas Palaschak:  
 That's interesting. I'm just wiping the pie off my face now. Thank you.

@@ -2226,7 +2226,7 @@ Thank you.
 Bye-bye.
 
 [01:30:13] Art Bell:  
-Bye bye. Here's somebody who writes Wayne, ham radio's not dying. The spirit is not dying. It's the old parts that are dying, becoming silent keys. As Wayne knows, you've got to get new, mostly younger members into clubs and make them into new 73 subscribers. How about a better integration of electric fun magazine articles into 73 Magazine? More simple projects that can be done without a complete machine shop and laboratory. Even some of us older hams would like some simple projects to build. You already have part suppliers advertising in 73,
+Bye bye. Here's somebody who writes, Wayne: "Ham radio's not dying. The spirit is not dying. It's the old farts that are dying, becoming silent keys. As Wayne knows, you've got to get new, mostly younger members into clubs and make them into new 73 subscribers. How about a better integration of electric fun magazine articles into 73 Magazine? More simple projects that can be done without a complete machine shop and laboratory. Even some of us older hams would like some simple projects to build. You already have parts suppliers advertising in 73."
 
 [01:30:51] Wayne Green:  
 And we have more simple construction projects than any of the other magazines. That, as a matter of fact, is why I started 73 in the first place, because I felt there was a real need for simple home construction projects, and we're publishing a lot of them. Heck, and we're going a far afield too, not just ham radio projects. We've had two articles on the bioelectrifier so far, and we've got a couple more coming up.

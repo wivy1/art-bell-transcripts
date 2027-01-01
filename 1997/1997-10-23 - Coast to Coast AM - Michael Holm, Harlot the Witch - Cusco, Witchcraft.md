@@ -2012,7 +2012,7 @@ All right. I want to do a couple of things. One, read you this first fax.
 Okay.
 
 [02:42:22] Art Bell:  
-If Harlot is a true Satanist, she will publicly repudiate Jesus Christ and all his works, stating that he is not her savior. If she will not do this, then she still believes in Christ and is not a complete Satanist.
+"If Harlot is a true Satanist, she will publicly repudiate Jesus Christ and all his works, stating that he is not her savior. If she will not do this, then she still believes in Christ and is not a complete Satanist."
 
 [02:42:37] Harlot the Witch:  
 May I begin?
