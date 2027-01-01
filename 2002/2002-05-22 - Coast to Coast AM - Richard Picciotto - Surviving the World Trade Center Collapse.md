@@ -860,7 +860,19 @@ So you mean you weren't getting information about what just happened?
 Right, nothing at all.
 
 [01:09:25] Art Bell:  
-Oh God! So did you think, Chief, that that was the other building going down? Did that flash nose? You thought it was something in your own building?
+Oh God! So did you think, Chief, that that was the other building going down?
+
+[01:09:31] Richard Picciotto:  
+No.
+
+[01:09:31] Art Bell:  
+Did that flash- No.
+
+[01:09:32] Richard Picciotto:  
+No.
+
+[01:09:32] Art Bell:  
+So you thought it was something in your own building?
 
 [01:09:33] Richard Picciotto:  
 I thought it was something in my own building. I thought something was cascading through the floors. What I actually thought was maybe some elevator cars broke loose and they were tumbling down the elevator shaft.

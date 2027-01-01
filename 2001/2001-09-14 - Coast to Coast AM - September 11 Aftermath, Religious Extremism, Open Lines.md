@@ -1919,7 +1919,7 @@ You don't care about what the other side has to say?
 They destroyed our buildings. They destroyed our buildings, and they killed our people. So to hell with them.
 
 [01:53:30] Caller 28 (Raider):  
-Well, that's the whole entire religion of the entire half of the world. Don't you? You have to care.
+Well, that's the whole entire religion of the entire half of the world. Don't you? You have to care about what they think.
 
 [01:53:34] Art Bell:  
 I don't care what their religion is. I don't care if they're purple people eaters. If they come over here and they kill our people, we're going to go over there and kill them. End of story.
@@ -2027,7 +2027,13 @@ Well, the reason is it's still a rescue site. When it comes to rescues, a lot so
 Okay. But again, I said to a caller not that long ago that gosh, they've got stockbrokers in there, you know, volunteering and down there working.
 
 [01:59:38] Caller 30:  
-At this time. Well, they did a couple days or so ago.
+Not at this time.
+
+[01:59:39] Art Bell:  
+Well, they did a coup- a day or so ago.
+
+[01:59:41] Caller 30:  
+They did.
 
 [01:59:41] Art Bell:  
 Okay, so that you're saying that's changed.
