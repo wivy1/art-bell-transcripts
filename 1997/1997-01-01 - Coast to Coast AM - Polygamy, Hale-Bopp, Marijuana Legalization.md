@@ -3568,7 +3568,7 @@ Okay, this is Dennis from Hemet, California.
 Yes, sir.
 
 [02:14:13] Caller 27 (Dennis):  
-And I remember last year you had, or you said you built your own transmitter. Had an army base visit in Texas.
+And I remember last year you had, or you said you built your own transmitter at an army base, was it, in Texas?
 
 [02:14:24] Art Bell:  
 That I what, sir?

@@ -619,7 +619,7 @@ No, you know they usually never do. It's funny because we get right to the edge 
 Right,
 
 [01:03:51] James Gilliland:  
-You know, somebody steps on it and says, "This is too real." You know, we can't have this out there.
+You know, somebody steps on it and says, "This is too real. You know, we can't have this out there."
 
 [01:03:56] Art Bell:  
 Yeah, I know. This is too real, and that comes under the category of that's a clear shot, and so it's got to be fake. Unfortunately, we live in a day and age where if you're talented with Photoshop, for example,
