@@ -851,13 +851,13 @@ Okay, well, if all that's true, then double the amount of lead I said the little
 Well, yeah, exactly. People think that you know we make it public and everybody's going to be happy and we're going to you know be able to drive big cars again. It's not what's going to happen. There's a lot of things that going to that aren't going to go well if this does get released. I mean, Trump hates the Mexicans. I mean, can you imagine how he's going to hate the aliens when they come over?
 
 [01:19:10] Art Bell:  
-That's not fair.
+No, that's not fair. Wait, wait, wait, wait. Not fair. I'm not on Trump's side, but he's never said he hates Mexicans.
 
-[01:19:11] Grant Cameron:  
-Oh, yeah.
+[01:19:17] Grant Cameron:  
+No, no.
 
-[01:19:11] Art Bell:  
-Wait, wait, wait, wait. Not fair. I'm not on Trump's side, but he's never said he hates Mexicans. No, no, he hates our immigration policy.
+[01:19:18] Art Bell:  
+He hates, he hates our immigration policy.
 
 [01:19:22] Grant Cameron:  
 Yeah, and it's this us versus them that we are that it's the outsiders that are causing sort of the trouble.

@@ -1892,10 +1892,10 @@ What, 5:24?
 Yep. My idea, it comes under the heading of a unifying theory for the supreme entity. The idea that you can sell your soul is false.
 
 [02:13:32] Art Bell:  
-To the devil?
+I don't know.
 
-[02:13:33] Caller 22 (Jim):  
-It can't. It just can't happen.
+[02:13:32] Caller 22 (Jim):  
+To the devil. It can't. It just can't happen.
 
 [02:13:34] Art Bell:  
 Well, why do you say that?

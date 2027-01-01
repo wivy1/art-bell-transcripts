@@ -2076,7 +2076,7 @@ Kind of used for weapons too, right?
 I mean,
 
 [02:32:07] Andrew Karam:  
-Yeah, it- They use it for armor on the tanks because it provides great protection, and they also use it for penetrators to blast through tank armor, because it's what they call self-sharpening. As it goes through, and the outer layers just fluff off, and it basically burns and punches its way through the tank.
+Yeah, it- They use it for armor on the tanks because it provides great protection, and they also use it for penetrators to blast through tank armor, because it's what they call self-sharpening. As it goes through it, the outer layers just slough off, and it basically burns and punches its way through the tank.
 
 [02:32:26] Art Bell:  
 Well, here's a question for you: If you're, say, an artillery guy, and you're firing depleted uranium shells again and again and again, I mean, you do this because that's your job. Are you at risk?

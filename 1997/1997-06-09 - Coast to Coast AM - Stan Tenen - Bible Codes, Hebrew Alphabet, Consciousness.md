@@ -234,7 +234,7 @@ The hand has many other qualities. The human hand projects our personal, subject
 All right, so that's why JPL used a form of it.
 
 [00:33:57] Stan Tenen:  
-Well, we've gone way far from JPL. JPL didn't use anything. We got in the hand. JPL didn't code it in base two,
+Well, we've gone way far from JPL. JPL didn't use anything regarding the hand. JPL didn't code it in base two,
 
 [00:34:03] Art Bell:  
 But using base two, it was still, nevertheless, a universal attempt.
@@ -1199,7 +1199,7 @@ All right, east of the Rockies, you're on the air with Stan Tenen. Hi.
 Hi. I successfully use lucid dreams to remember past lives and to do yoga, and because well, lucid dreams are dreams in which I know I'm dreaming when I'm dreaming, and because feelings and sensations are exaggerated in dreams, I think your techniques can be amplified in lucid dreams. So I want to give two suggestions on how people can have lucid dreams. The first suggestion is, I fall asleep listening to the radio and hear the radio in my sleep. And I pick a commercial that I hear sometimes and practice thinking. Every time I hear that commercial, I will wonder if I'm dreaming. And to test that, I put my thumbs in my ears. If I still hear the commercial, I know I'm dreaming. And the second technique is, I pick a the word "and," which is a commonly used word. And I meditated repeatedly, thinking, "And I might be dreaming now." So that I connected the words "I might be dreaming now" to that word in my mind, so that when I'm dreaming and usually would "and," I start thinking I might be dreaming now.
 
 [01:55:25] Art Bell:  
-All right. Well, these are subconscious.
+All right. Well, these are subconscious keys.
 
 [01:55:27] Stan Tenen:  
 Can I comment on that?

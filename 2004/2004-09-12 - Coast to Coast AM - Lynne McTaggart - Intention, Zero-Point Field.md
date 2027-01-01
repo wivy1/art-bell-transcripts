@@ -499,7 +499,7 @@ I just had a theory concerning those black triangles.
 Ah, and that would be?
 
 [00:30:36] Caller 8 (Ed):  
-Well, I just thought maybe they could be government-operated craft, and they're always cruising up and down near the cities and along the highways, you know, looking for terrorists who might be no moving, doing dirty nukes around.
+Well, I just thought maybe they could be government-operated craft, and they're always cruising up and down near the cities and along the highways, you know, looking for terrorists who might be moving dirty nukes around.
 
 [00:30:49] Art Bell:  
 Well, they certainly don't need triangles to do that. And if they were secret government craft, you would think the last place they would fly them would be directly over the interstates of our country, wouldn't you? I mean, secret and flying over the major interstates of the country-it just doesn't make sense. You might fly over the deserted areas of Nevada and some of the western states, but you certainly wouldn't fly over the major interstates, or would you? First-time caller line, you're on the air. Hi.

@@ -119,7 +119,7 @@ Right. Well, when I first began this research, of course, everything that I was 
 All right, before we move to actual physical documented evidence, which I would love. How did you discover the phenomena yourself?
 
 [00:28:04] Starfire Tor:  
-I-
+I experienced it myself.
 
 [00:28:04] Art Bell:  
 In other words, something happened to you, right?

@@ -4174,10 +4174,10 @@ What was the longest trip you've ever taken?
 Cross country.
 
 [02:48:26] Caller 26:  
-Cross country. Yeah. Aren't you kind of a big guy?
+Cross country. Yeah. Aren't you kind of a big guy, about six foot one?
 
-[02:48:29] Art Bell:  
-About six foot one. Six feet.
+[02:48:30] Art Bell:  
+Six feet.
 
 [02:48:31] Art Bell:  
 Mm-hmm.

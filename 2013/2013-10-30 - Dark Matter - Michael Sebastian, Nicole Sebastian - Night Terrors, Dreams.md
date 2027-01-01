@@ -733,7 +733,13 @@ South Central LA, there you go.
 Yeah, all right. So, your South Central. So, there really are these criminals, and there really, but astral police, folks, come on.
 
 [01:14:48] Michael Sebastian:  
-Sure, and there are astral police, just like there, and they're a replica, if you will, of the police that are here. As above, so below. Some people call them, and I have seen them before, and I call them the men in black. You know, almost like the man in black. And yeah, they come to track. Sometimes on a physical plane, they will show up to track down the astral criminals that are here, terrorizing people that have come into our plane by one method or another, and to do so to cross the veil without having a body here is a violation of a spiritual law. And they're trying to track them down, and when they do, they take them back and put them in astral prison.
+Sure, and there are astral police, just like there, and they're a replica, if you will, of the police that are here.
+
+[01:14:56] Nicole Sebastian:  
+As above, so below.
+
+[01:14:56] Michael Sebastian:  
+And some people call them, and I have seen them before, and I call them the men in black. You know, almost like the man in black. And yeah, they come to track. Sometimes on a physical plane, they will show up to track down the astral criminals that are here, terrorizing people that have come into our plane by one method or another, and to do so to cross the veil without having a body here is a violation of a spiritual law. And they're trying to track them down, and when they do, they take them back and put them in astral prison.
 
 [01:15:37] Art Bell:  
 Jail. So you're really out of my element now. I had no idea there were MIBs on the other side. I've never seen such things, so I wouldn't know. So you could actually be saved by one of these astral police, or if they don't arrive in time, God knows what could happen to you. Probably only God.

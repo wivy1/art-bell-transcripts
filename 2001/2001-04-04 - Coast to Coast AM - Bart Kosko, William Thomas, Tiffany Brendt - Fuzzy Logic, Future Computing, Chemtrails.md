@@ -1559,10 +1559,10 @@ A prophetic song, I imagine so. We'll ask in a moment. My guest is Professor Bar
 Yes, it does, Art, and bless you for playing it. I have to tell you this: when I was a young boy in a farm in Kansas, I and my friends would sit around listening to that, smoking pot, talking about the future, and that had a lot to do with my choice of career in science. That very song by Zager and Evans, In the Year 2525, is extremely thoughtful.
 
 [01:26:50] Art Bell:  
-Well, wait a minute, Professor. Smoking pot? Why? How come you don't have too many brain cells fried and cooked to be transferred anywhere, or even to function well enough to get during the doctorate and all the rest of that? I mean, I don't know.
+Well, wait a minute, Professor. Smoking pot? Why? How come you don't have too many brain cells fried and cooked to be transferred anywhere, or even to function well enough to get- to earn a doctorate and all the rest of that? I mean-
 
 [01:27:05] Bart Kosko:  
-It worked wonders for me. I don't smoke anymore and haven't for quite a while, but it helped open doors. I read the books by Aldous Huxley and others and experimented with those kinds of things in the early '70s.
+I don't know. Worked wonders for me. I don't smoke anymore and haven't for quite a while, but it helped open doors. I read the books by Aldous Huxley and others and experimented with those kinds of things in the early '70s.
 
 [01:27:16] Art Bell:  
 So I take it you're not in favor of the government's war on plants.
@@ -1889,7 +1889,7 @@ And that's ultimately behind the idea.
 All right, let me try a couple of questions. Mike in Las Vegas wants to know if a large number of people are ported into computers, who's going to pay to keep the electricity on for them? Will they be imprisoned in computers as slaves, working for juice forever, imprisoned?
 
 [01:49:13] Bart Kosko:  
-That was the theme of the movie Matrix. Which did broach the question, though. Can you be sure you're?
+That was the theme of the movie Matrix. Which did broach the question, though. How can you be sure you're living in a dream?
 
 [01:49:17] Art Bell:  
 Well, it's not such a crazy question.
@@ -2612,7 +2612,7 @@ Well, I don't know because that's not true. But what we do know is that a study 
 Well, one would imagine that Mr. Alper's scenario's good pretty much across the board, and that would include scientists as well. They all have families, they all have loved ones, they all have hopes for some sort of conscious continuation. And you think the best bet for that is in a chip?
 
 [02:40:06] Bart Kosko:  
-Chip and as a backup. Let me say one other thing. Looking at the data on this, if you look at the scientists polled about of those who are most skeptical and those who are most believers, the most skeptical are biologists who kind of work with flesh and Darwin, and the least skeptical, the most fanciful in terms of religion, are mathematicians.
+Chip and as a backup, cryonics. Let me say one other thing. Looking at the data on this, if you look at the scientists polled about of those who are most skeptical and those who are most believers, the most skeptical are biologists who kind of work with flesh and Darwin, and the least skeptical, the most fanciful in terms of religion, are mathematicians.
 
 [02:40:24] Art Bell:  
 All right, first-time caller line, you are on the air with Professor Kosko. Good morning.

@@ -1306,10 +1306,10 @@ Oh yeah, well actually, a friend of mine, Matthew Kitchens, is going to be writi
 Oh, you're going to write you're going to write a book.
 
 [01:08:31] Caller 11:  
-Yeah, I've decided to. Actually, I was pretty ashamed of it, and I never really wanted to share it. But now that I found Jesus and I'm a born again Christian, I'm realizing that I don't have anything to be ashamed of. It's not my phone.
+Yeah, I've decided to. Actually, I was pretty ashamed of it, and I never really wanted to share it. But now that I found Jesus and I'm a born again Christian, I'm realizing that I don't have anything to be ashamed of. It's not my fault.
 
 [01:08:41] Art Bell:  
-Well, Maddie, did you hear about the person that called a little while ago? And they said they tried to cast this thing out with the name of Jesus and so forth, and it didn't work.
+Well, now, did you hear about the person that called a little while ago? And they said they tried to cast this thing out with the name of Jesus and so forth, and it didn't work.
 
 [01:08:49] Caller 11:  
 Well, when I tried that, it got violent. But see, I was also un-I didn't know anything about Jesus. Really, I didn't know what I was doing, and I didn't have any faith.

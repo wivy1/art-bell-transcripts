@@ -44,7 +44,7 @@ Well, my previous book was called "Dancing with the Devil," and what I did was r
 Oh yes.
 
 [00:09:10] Rodney Barker:  
-And yet, after all the pronouncements by Cap Weinberger of this being this great breach in security, there was only one prosecution, and it was a fellow named Clayton Lounsbury. There were some interesting sort of irregularities about that whole court martial, and with the end of the Cold War, I thought here's a tremendous research opportunity. So, I went over to the old Soviet Union and actually almost put together my own operation. I hired some disgruntled ex-KGB people and to learn what happened over there on the Soviet side, how many secrets were compromised, and the whole sort of seduction of Westerners was part of the sexual recruitment. I learned about that strategy, and to meet the women who were involved in that too.
+And yet, after all the pronouncements by Cap Weinberger of this being this great breach in security, there was only one prosecution, and it was a fellow named Clayton Lonetree. There were some interesting sort of irregularities about that whole court martial, and with the end of the Cold War, I thought here's a tremendous research opportunity. So, I went over to the old Soviet Union and actually almost put together my own operation. I hired some disgruntled ex-KGB people and to learn what happened over there on the Soviet side, how many secrets were compromised, and the whole sort of seduction of Westerners was part of the sexual recruitment. I learned about that strategy, and to meet the women who were involved in that too.
 
 [00:09:54] Art Bell:  
 You actually interviewed the women.
@@ -686,7 +686,7 @@ Well, I'm looking at it right now.
 Well, let's hear it.
 
 [00:50:16] Rodney Barker:  
-Okay, physicians are usually notoriously uninvolved in political or environmental issues. An environmental issue is now, however, threatening the people of our community in Newburn, North Carolina. As doctors, we feel the need to speak out as advocates of our patients to protect them from possible health risk, which in this case involves exposure to our coastal rivers. The pollution in our rivers has caused an overgrowth of several organisms, one known as Pisciria, which has been implicated not only in fish kills, fish kills, but in mammalian neurological dysfunction. And it goes on to call upon Dr. Al Gore to get involved and show a concern about this problem,
+Okay, physicians are usually notoriously uninvolved in political or environmental issues. An environmental issue is now, however, threatening the people of our community in New Bern, North Carolina. As doctors, we feel the need to speak out as advocates of our patients to protect them from possible health risk, which in this case involves exposure to our coastal rivers. The pollution in our rivers has caused an overgrowth of several organisms, one known as Pfiesteria, which has been implicated not only in fish kills, fish kills, but in mammalian neurological dysfunction. And it goes on to call upon Dr. Al Gore to get involved and show a concern about this problem,
 
 [00:51:00] Art Bell:  
 And that's 100 physicians in North Carolina?

@@ -175,7 +175,7 @@ Well, actually, I'm the only one that's been put- uh, placing the posse into dif
 I understand that you're using- are you using some sort of armored vehicles and helicopters and so forth?
 
 [00:11:41] Joe Arpaio:  
-Yes, we have two of our own helicopters. The National Guard loaned us a couple. I have a donated armored truck from a security company. I have donated vehicles from private automobile businessmen. So we're getting some donations since I'm in a big budget crunch. The county is almost bankrupt, and I'm not going to give up. I ran for sheriff to fight crime, and I'm still going to do it. I have to lose- use 5,000 posse people.
+Yes, we have two of our own helicopters. The National Guard loaned us a couple. I have a donated armored truck from a security company. I have donated vehicles from private automobile businessmen. So we're getting some donations since I'm in a big budget crunch. The county is almost bankrupt, and I'm not going to give up. I ran for sheriff to fight crime, and I'm still going to do if I have to lose- use 5,000 posse people.
 
 [00:12:08] Art Bell:  
 Sheriff, I've heard that you said you will not run again. Is that true, or might you change your mind and run again?
@@ -388,7 +388,7 @@ Yakima, Washington. All right.
 My question was, these posse, are they- Is it like a- They have commission cards and they go through like a state certification for this?
 
 [00:20:28] Joe Arpaio:  
-No, they don't go through the typical certification, permanent law enforcement. But they go through my training, 56 hours of weapons training, the same that any police officer goes through, and then other training. They're right here now. We're in the same uniforms that we do with the guns, the badges, except they pay for their own. They pay for their own jeeps, their airplanes. I have airplanes. I just picked up two Learjets.
+No, they don't go through the typical certification, permanent law enforcement. But they go through my training, 56 hours of weapons training, the same that any police officer goes through, and then other training. They're right here now. We're in the same uniforms that we do with the guns, the badges, except they pay for their own. They pay for their own jeeps, their airplanes. I have air posses. I just picked up two Learjets.
 
 [00:20:53] Art Bell:  
 Wow.
@@ -501,7 +501,7 @@ I believe that jail should be punishment. I believe, you know, it's nice to have
 Have they got- Well, describe the conditions in the tents to me. For example, do they- No television? I take-
 
 [00:28:30] Joe Arpaio:  
-No, we have twenty in the tents. Same thing as a military. They are military tents, double bunking, and it's like the army. I have an American flag right smack in the center of the tents, and I'm going to start a boot camp if I can get some money in two months, and I'll have 100 people in the tents in the boot camp.
+No, we have twenty in the tent. Same thing as a military. They are military tents, double bunking, and it's like the army. I have an American flag right smack in the center of the tents, and I'm going to start a boot camp if I can get some money in two months, and I'll have 100 people in the tents in the boot camp.
 
 [00:28:52] Art Bell:  
 Wow. Um, is- fairly austere conditions. I heard there were some swamp coolers, but no air conditioning. Is that right?

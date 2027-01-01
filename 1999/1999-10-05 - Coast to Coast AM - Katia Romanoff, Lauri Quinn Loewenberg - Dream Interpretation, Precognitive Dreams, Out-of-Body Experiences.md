@@ -91,7 +91,7 @@ Well, let me finish this real quick.
 Yeah, go ahead.
 
 [00:28:55] Caller 1:  
-So I won't annoy you. You know, when I belonged to NRA, they in their magazines would have instances, newspaper reports that show the homeowner did this or woman defended herself, etc. And I thought maybe if you got one of those instances and just read it or reported it, you know, after it was confirmed in the newspapers or somewhere from your listeners that would help even out, you know, the sloppily edited liberal media always pointing out the bad uses of it, but never the good uses of it.
+So I won't annoy you. You know, when I belonged to NRA, they in their magazines would have instances, newspaper reports that show the homeowner did this or woman defended herself, etc. And I thought maybe if you got one of those instances and just read it or reported it, you know, after it was confirmed in the newspapers or somewhere from your listeners that would help even out, you know, the lopsided liberal media always pointing out the bad uses of it, but never the good uses of it.
 
 [00:29:25] Art Bell:  
 All right. Well, clearly, I'd be happy to do that. I'd be more than happy to do that. And whenever I get stories of anybody who has successfully defied, and there are many, many, many, many, many. It's just that the tragedies, you know, the kids who kill other kids, people going into schools with guns and beginning to wildly shoot in offices and day trading and all that crap. All of that is what garners the headlines, to be immediately followed by the latest anti-gun effort. I don't know if I had to make a call. I am afraid I would say that I think that the days of gun ownership in America are numbered. Now everybody's going to fight as hard as they can, but I think the days are numbered. They're going to manage to get so many restrictions of the Second Amendment. I don't think they can get rid of it entirely. That would be a political impossibility. The American people would not go for that. But they can tie it up so far that gun ownership damn near becomes impossible, and I think that's what their goal is. They are pursuing gun manufacturers with regard to liability when somebody is shot. That ought to do it. That's going to put a lot of them out of business. But guns are always going to be available if they are essentially legal. They're just going to make it tighter and harder and harder and harder for a legitimate citizen to own a gun. It's crazy.
@@ -1825,20 +1825,23 @@ Thank you.
 [02:00:22] Caller 8 (Jessie):  
 I wanted to ask the doctors about a dream I had some years ago. And there's not much to it really, but it really stood out in my mind, and I can still see the image I saw very clearly if I think about it, but I've never understood it. All the dream consisted of was I could see black space, and then I saw this globe, rather like the moon, except it didn't have any imperfections or craters or anything, a glowing white globe. And as I looked at it, a circle of light began to form around it, starting at the bottom, and it went up around the globe to about three quarters of the way around it, and my dream ended. And it just struck me as is supposed to be really significant to me, but I don't know, have any idea what it means.
 
-[02:01:18] Katia Romanoff:  
-You said that the light went three quarters of the way around it.
+[02:01:18] Lauri Quinn Loewenberg:  
+You said that the light went three quarters of the way around it?
 
 [02:01:21] Caller 8 (Jessie):  
 Right.
 
-[02:01:22] Katia Romanoff:  
-It didn't complete.
+[02:01:22] Lauri Quinn Loewenberg:  
+It didn't complete?
 
 [02:01:23] Caller 8 (Jessie):  
 No.
 
 [02:01:24] Katia Romanoff:  
-Huh. That's a classic Jungian dream that we would call that a mandala dream, a mandala dream, because you're seeing a spherical object, something round, and it's not complete. A mandala symbolizes the wholeness of self. Now this is kind of psychoanalytical talk here, but it means completing your wholeness of nature, your personality, all the way integrated. Yeah, I'm trying not to use to. So we would analyze that in psychotherapy. I would have you draw that. We would talk about that endlessly because you had one of those classic symbols. The circle means eternity. It means your soul, your higher self, all that makes you. But yet you're not completely finished. You haven't reached that wholeness. That is our goal. Our dreams help us reach that completion. So you were three quarters of the way there. That's neat that you put a percentage to it, a fraction. You're still a work in progress.
+Huh. That's a classic Jungian dream that we would call that a mandala dream, a mandala dream, because you're seeing a spherical object, something round, and it's not complete. A mandala symbolizes the wholeness of self. Now this is kind of psychoanalytical talk here, but it means completing your wholeness of nature, your personality, all the way integrated. Yeah, I'm trying not to use to. So we would analyze that in psychotherapy. I would have you draw that. We would talk about that endlessly because you had one of those classic symbols. The circle means eternity. It means your soul, your higher self, all that makes you. But yet you're not completely finished. You haven't reached that wholeness. That is our goal. Our dreams help us reach that completion. So you were three quarters of the way there. That's neat that you put a percentage to it, a fraction.
+
+[02:02:27] Lauri Quinn Loewenberg:  
+You're still a work in progress.
 
 [02:02:29] Caller 8 (Jessie):  
 Yeah, that was quite a long time ago I had that dream. I sort of thought of that a little bit, that that might be it. It just struck me how the image kept coming back to me, and it was like something was trying to tell me this is very significant, something that you need to think about, but-

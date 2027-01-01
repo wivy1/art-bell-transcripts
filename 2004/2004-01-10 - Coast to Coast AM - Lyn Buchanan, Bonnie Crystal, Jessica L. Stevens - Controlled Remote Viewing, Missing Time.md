@@ -515,7 +515,7 @@ Well, what happened to Mojave?
 Yeah, what happened to Mojave? But I was going over, taking a friend home, going back towards Palmdale there, but I've had a few strange things happen. I remember on your past shows you talked about Mandela.
 
 [00:32:04] Art Bell:  
-Oh well, yes, that a lot of people have the memory that Nelson Mandela.
+Oh well, yes, that a lot of people have the memory that Nelson Mandela died.
 
 [00:32:10] Caller 6 (Karen):  
 Well, that I don't remember, but during that time period in the '70s, when I graduated from high school, we had a teacher that I swear up and down had died, and I went to her funeral.
@@ -797,10 +797,10 @@ Ingo Swann.
 Ingo Swann is the developer of this method.
 
 [00:51:58] Art Bell:  
-Exactly. But he had. I'm told that he had enormous psychic ability.
+Exactly. But he had. I'm told that he had enormous psychic ability. Natural-
 
 [00:52:05] Lyn Buchanan:  
-Natural is good.
+Oh, he's good. Yeah, he's really good.
 
 [00:52:07] Art Bell:  
 Yeah. Natural psychic ability. So, do you think then that really? I guess the delineation between the two is the control.
@@ -875,7 +875,13 @@ And how do you do that? I mean, how do you generally search the ether like you'd
 Yeah, it's sort of like calling up Google and typing in "surprise me" and see what happens. Actually, there have been all kinds of theories about this, and the final answer is that all of the theories sound good, but none of them have really held up in practice. And the bottom line is that no matter how expert you get, nobody really knows where this comes from. The one that has held up most is the fact. Well, is the theory that your subconscious mind sort of sits right on top of the collective mind and can gain information from it that is not normally accessible to your conscious mind.
 
 [00:56:16] Art Bell:  
-Have you been watching the research, Lyn, on consciousness, mass consciousness, the Princeton stuff, and all the rest of it? Have you been monitoring all that with Dr. Jahn and Dean Radin's work?
+Have you been watching the research, Lyn, on consciousness, mass consciousness, the Princeton stuff, and all the rest of it? Have you been monitoring all that?
+
+[00:56:27] Lyn Buchanan:  
+With Dr. Jahn and-
+
+[00:56:30] Art Bell:  
+Dean Radin's work?
 
 [00:56:31] Lyn Buchanan:  
 Radin's work.
@@ -1595,7 +1601,7 @@ So, well, that could have almost stunted your growth as a remote influencer slas
 Oh, absolutely, it did.
 
 [01:36:11] Art Bell:  
-Have been like that?
+An event like that?
 
 [01:36:12] Lyn Buchanan:  
 Yeah, I fought it for the rest of my life until that incident, and then one day here comes this general and gets right up in my face, and I, because I told the truth of what happened, I wound up in D.C. as a remote viewer.
@@ -1727,7 +1733,7 @@ Oh really?
 And you know, it never seems to dawn on me that we have a remote viewer in the house, and maybe I could find out why. And sure enough, I didn't. So the morning of the tenth, I started off for New York. I was supposed to get there at 2 in the afternoon. Because planes kept breaking down, I finally wound up on five planes that broke down in the process of getting there.
 
 [01:46:33] Art Bell:  
-Five planes?
+Five planes? There's a message.
 
 [01:46:34] Lyn Buchanan:  
 And finally got there about one in the morning, and still had this, you know, foreboding feeling of don't go. But I figured, well, the plane's breaking down is why I shouldn't have gone, and so that's probably what the feeling was about. And sure enough, the next morning I found out what the feeling was.
@@ -2039,7 +2045,7 @@ Oh yeah, and in fact, there's a lot of absolute truth. That's you know, much of 
 I've you know I've had some reason to speculate on where I'd go in the past if I ever got a chance to travel in time, and my answer has always been the same. To the life of Christ, I would want to go to the time of the life of Christ and verify it for myself. Have you ever ventured forth into such a question?
 
 [02:09:17] Lyn Buchanan:  
-I was given a task one time. I had been doing bad guys in access into mentally doing plans and intentions, and as well as personality assessments, which is a deeper access. And I had gone in to complain because I mean it was really tearing me up doing all these bad guys because you mentally associate with them when you do. I went into my boss and I said, you know, I can't take this anymore. Give me Mother Teresa or Bozo the Clown or something, but you know, I can't take this anymore. And his answer was, you know, you're a soldier. Suck it up and do your job, and you know, get out of my office. And I guess about a week later, I got a target which was a just a personality profile type thing. And I went into it to do my job. And the minute I started the session, I got this sudden awareness, and I said to my monitor, whatever evil you think this guy did, he didn't do it. You know, you've targeted me with the wrong guy. And we went on through the session, and finally, at the end of the session, by the end of the session, I was just glowing inside. I'd never met any person like this, and I actually accessed this person's mind, and just came. The experience was a life-changing experience. And of course, when the session was over, he said, "Okay, well, let's see if there are any further questions." He opened the envelope and pulled the thing out, and our director had taken a sheet of paper, and right in the middle, he had written the word Jesus, and that had been my target that day, and that one session was a large turning point in my life. I think it was Courtney Brown one time said, "You know, you met Christ at that level. What did He tell you? What did you know?" And the only answer I could give was, "Courtney, when you've met Christ at that level, He doesn't have to say it. You know, He doesn't have to tell you anything. You know." And I mean, it was a real life changing experience.
+I was given a task one time. I had been doing bad guys and accessing them mentally, doing plans and intentions, and as well as personality assessments, which is a deeper access. And I had gone in to complain because I mean it was really tearing me up doing all these bad guys because you mentally associate with them when you do. I went into my boss and I said, you know, I can't take this anymore. Give me Mother Teresa or Bozo the Clown or something, but you know, I can't take this anymore. And his answer was, you know, you're a soldier. Suck it up and do your job, and you know, get out of my office. And I guess about a week later, I got a target which was a just a personality profile type thing. And I went into it to do my job. And the minute I started the session, I got this sudden awareness, and I said to my monitor, whatever evil you think this guy did, he didn't do it. You know, you've targeted me with the wrong guy. And we went on through the session, and finally, at the end of the session, by the end of the session, I was just glowing inside. I'd never met any person like this, and I actually accessed this person's mind, and just came. The experience was a life-changing experience. And of course, when the session was over, he said, "Okay, well, let's see if there are any further questions." He opened the envelope and pulled the thing out, and our director had taken a sheet of paper, and right in the middle, he had written the word Jesus, and that had been my target that day, and that one session was a large turning point in my life. I think it was Courtney Brown one time said, "You know, you met Christ at that level. What did He tell you? What did you know?" And the only answer I could give was, "Courtney, when you've met Christ at that level, He doesn't have to say it. You know, He doesn't have to tell you anything. You know." And I mean, it was a real life changing experience.
 
 [02:11:44] Art Bell:  
 All right. You remember you told me Saddam Hussein featured himself as someone who would be running the world.

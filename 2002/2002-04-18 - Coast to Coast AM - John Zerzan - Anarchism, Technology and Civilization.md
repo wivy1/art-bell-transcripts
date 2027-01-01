@@ -233,7 +233,7 @@ And I know he keeps up with these things. And what you said earlier about this h
 Yes, I mean that's scary. And all of this, if you're a regular listener to this program, all of this is fitting in just like a thousand piece puzzle going together. Boom, boom, boom, boom.
 
 [00:40:03] Caller 3 (John):  
-If I'm not mistaken, he said that in the last 10 years, I believe there's been a 600% increase in volcanic and earthquake activity. I mean, are we trying to those who believe that man's hand is causing this global warming? Are we trying to say that you know this is connected to you know increase in volcanic and you know
+If I'm not mistaken, he said that in the last 10 years, I believe there's been a 600% increase in volcanic and earthquake activity. I mean, are we trying to those who believe that man's hand is causing this global warming? Are we trying to say that you know this is connected to you know increase in volcanic and earthquake activity?
 
 [00:40:27] Art Bell:  
 You know what I've come to the point where I don't. I just to me, I don't care anymore. We're not going to be able to stop what man is doing. There are countries all over the world, sir, that want what we have. Basically, you know, a couple cars in every garage. Now, this excepts my guest coming up in the next hour. But a couple cars in every garage and washers and dryers and all the wonderful conveniences of life. The rest of the world wants all of this, and when they get it, I don't think that the world can sustain that kind of demand. Period.
@@ -632,7 +632,7 @@ Well, I don't endorse sending bombs to people. I think there is a distinction be
 Okay.
 
 [01:12:28] John Zerzan:  
-But I would also say that I don't think, when you examine it, that certain people are so innocent as it was just widely claimed, as if they were sort of random victims that have no role in a very awful and I think that's another point. It doesn't mean that I'm endorsing sending a bomb to them. But what is their role, and what is what's going on? What is the point?
+But I would also say that I don't think, when you examine it, that certain people are so innocent as it was just widely claimed, as if they were sort of random victims that have no role in a very awful project. And I think that's another point. It doesn't mean that I'm endorsing sending a bomb to them. But what is their role, and what is what's going on? What is the point?
 
 [01:12:56] Art Bell:  
 Kaczynski is probably listening to you right now.
@@ -728,7 +728,7 @@ Oh, in the movie.
 Yeah, yeah.
 
 [01:18:59] John Zerzan:  
-Well, I think that they're according to the literature, people had the same intelligence. Speaking of intelligence, that we do about 1 million years ago, or probably a lot further back than that. Because, for example, people were cooking with fire. They were cooking fibrous vegetables almost 2 million years ago. The data goes back to 1.9 million, and people were sailing or somehow navigating way outside of the sight of land, 100,000 years ago. So you know, if you want to look at the actual record, Homo or whatever we call humans back then, had a lot of intelligence. They didn't. They didn't put it to building, you know, bombs and other things like that, or monuments and so forth for a long time. Really, only until about 10,000 years ago. It's just really yesterday.
+Well, I think that they're according to the literature, people had the same intelligence. Speaking of intelligence, that we do about 1 million years ago, or probably a lot further back than that. Because, for example, people were cooking with fire. They were cooking fibrous vegetables almost 2 million years ago. The data goes back to 1.9 million, and people were sailing or somehow navigating way outside of the sight of land, 800,000 years ago. So you know, if you want to look at the actual record, Homo or whatever we call humans back then, had a lot of intelligence. They didn't. They didn't put it to building, you know, bombs and other things like that, or monuments and so forth for a long time. Really, only until about 10,000 years ago. It's just really yesterday.
 
 [01:19:56] Art Bell:  
 But the history of the human race is one of conflict and war, like it or not.

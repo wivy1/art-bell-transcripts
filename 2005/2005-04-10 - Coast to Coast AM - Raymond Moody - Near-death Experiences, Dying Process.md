@@ -1285,7 +1285,7 @@ Yes, sir.
 Hello, sir.
 
 [02:26:06] Caller 14 (J.R.):  
-I got ran over when I was six years old by a truck. My boy was chasing me across the street. Truck backed up and he caught me and he drugged me. And the first thing that I remember in the hospital was leaving my body. And I don't know if it was near-death or an out-of-body experience because I was looking down at my body and there was like a bench and I was sitting on this bench in the in my room looking down on my body and it looked like a woman in a habit, you know, like a nun.
+I got ran over when I was six years old by a truck. My boy was chasing me across the street. A truck backed up and he caught me and he drug me. And the first thing that I remember in the hospital was leaving my body. And I don't know if it was near-death or an out-of-body experience because I was looking down at my body and there was like a bench and I was sitting on this bench in the in my room looking down on my body and it looked like a woman in a habit, you know, like a nun.
 
 [02:26:50] Art Bell:  
 Yes.
@@ -1677,10 +1677,10 @@ That after five minutes, the brain is hopelessly damaged.
 Right.
 
 [02:49:31] Raymond Moody:  
-The trouble is that's an excellent clinical rule of thumb, but there's all sorts of circumstances in which it doesn't apply. For example, drowning
+The trouble is that's an excellent clinical rule of thumb, but there's all sorts of circumstances in which it doesn't apply. For example, if the person -
 
-[02:49:41] Art Bell:  
-In cold water.
+[02:49:40] Art Bell:  
+Drowning in cold water.
 
 [02:49:42] Raymond Moody:  
 Drowning in cold water, or if the person is frozen in a snowbank, then these apparent arrest can go on for incredible lengths of time. And then there's another class of people where it just doesn't make sense under any circumstances, and yet they lived. I mean, I just you know there's all kinds of things that happen to you in medicine that just don't go by the books.

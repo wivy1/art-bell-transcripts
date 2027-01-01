@@ -1352,7 +1352,7 @@ There may be some effect to that. I don't know because there's also a genetic di
 Well, but that's a kind of evolution, though.
 
 [01:22:36] Kent Hovind:  
-Well, it's backwards. That's losing information.
+Well, it's backwards. That's losing information, not gaining.
 
 [01:22:38] Art Bell:  
 No, it's still a kind of evolution, right? In other words, it's change because of environmental conditions.
@@ -2321,13 +2321,13 @@ I'm looking at Genesis 6:20. It says take every kind of creature that moves alon
 Keep reading, Genesis chapter 7. He says, "All those in whose nostrils is the breath of life." Insects don't have nostrils. Insects breathe through their skin, and insects can survive a flood just fine, floating on log mats or dead carcasses.
 
 [02:06:57] Art Bell:  
-Your quarter millions are now in danger, sir.
+Your quarter million's now in danger, sir.
 
 [02:06:59] Kent Hovind:  
-Well, I mean, not really.
+Well, I mean-
 
-[02:07:01] Caller 12:  
-Okay, well, what about birds? There's 10,000 species of birds which have nostrils.
+[02:07:00] Caller 12:  
+Not really. Okay, well, what about birds? There's 10,000 species of birds which have nostrils.
 
 [02:07:07] Art Bell:  
 But they can fly, though.
