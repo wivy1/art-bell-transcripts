@@ -1622,7 +1622,7 @@ And you're at a cemetery.
 That's correct. Yeah, so basically me, my girlfriend, and a couple of other friends too. We went out to the cemetery called Ross Cemetery in McKinney, Texas. So the crazy thing about it is, usually I am a skeptic, but at the same time I can be a believer at the same time, but only if proof is right there presented in front of me, something that's undisputable and definitely I can definitely tell you tonight that I actually have definitive proof of an EVP that actually that one of my friends actually captured, and I wasn't really too far away from that.
 
 [02:17:22] Art Bell:  
-Wait, wait, wait, wait, wait, wait! Stop, stop, stop! Hold on, hold on. You have definite, hold on, you have definitive proof of an ET that you captured.
+Wait, wait, wait, wait, wait, wait! Stop, stop, stop! Hold on, hold on. You have definite, hold on, you have definitive proof of an ET that you captured?
 
 [02:17:32] Caller 7 (Tony):  
 Of a EVP.

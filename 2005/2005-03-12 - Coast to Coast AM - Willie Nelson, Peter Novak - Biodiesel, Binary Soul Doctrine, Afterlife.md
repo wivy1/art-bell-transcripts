@@ -1438,7 +1438,7 @@ They were able to maintain their memory from one life to the next. Now, what we 
 That's right.
 
 [01:59:47] Peter Novak:  
-And I believe my research into the binary soul doctrine has convinced me that what those traditions are actually saying is not that their physical bodies lived for that long?
+And I believe my research into the binary soul doctrine has convinced me that what those traditions are actually saying is not that their physical bodies lived for that long-
 
 [02:00:00] Art Bell:  
 No, but they remain-

@@ -837,7 +837,7 @@ And to you. Welcome.
 Listen, I have a request. Your earlier guest was talking about certain issues that I really like listening to: drug use and these drugs that he was talking about, DMT and ayahuasca. I was wondering if you could maybe have a call in and have people calling in that have experienced these drugs and would like to talk about their experiences.
 
 [01:18:27] Art Bell:  
-Well, let's begin with you. You obviously, apparently - well, I shouldn't say obviously. But apparently, you've tried one of these or several.
+Well, let's begin with you. You obviously, apparently - well, I shouldn't say obviously. But apparently, you've tried one of these? Or several?
 
 [01:18:37] Caller 12 (Rod):  
 No, I've never tried either of those. But I'd be very - I'm curious to know what it does to you. You know, I'm a -

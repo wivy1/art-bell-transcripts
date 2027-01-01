@@ -437,7 +437,7 @@ No.
 It's just one of those things. It's I just don't think it could be said, you know.
 
 [00:35:08] Art Bell:  
-No, I agree, but I mean, you know, the damage to her body was consistent with something like that.
+No, I agree, but I mean, you know, the damage to her body was consistent with something like that?
 
 [00:35:17] Elaine:  
 Well, yeah, as far as I could get out of it, because her husband said she had cuts and scratches all over and she was naked. Now he worked nights, and she wasn't crazy. She wouldn't go into the woods by herself at night and naked.
