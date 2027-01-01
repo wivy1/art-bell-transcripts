@@ -1784,7 +1784,13 @@ The Admiral Byrd's expedition to the South Pole, where they had the UFO bases or
 Well, I'm not sure about a secret war, but certainly New Mexico was the hub of military activity in 1947. We had the White Sands Proving Grounds west of Roswell, where the captured German V-2 rockets were being tested. We had the development of the atomic bomb in New Mexico, with the first detonation in 1945 at Trinity Site. Had Los Alamos there, number of air bases, and the only atomic bomb strike force in the world was stationed at Roswell. So we don't like to speculate, but if I'm flying through the universe and would want to pick a place to visit on Earth in 1947, it might be New Mexico, but and certainly Operation Paperclip, the captured German scientists were housed at Fort Bliss in El Paso, Texas, at the time, headed up by Wernher von Braun. And we did get a lead from a woman in Georgia a few years ago. She had a college roommate in 1964 whose father was one of the Paperclip Germans, and she told the story that her father told her that he saw the Roswell aliens, and this is in 1964 or earlier from the Roswell crash. Unfortunately, we've never been able to find the roommate of our source.
 
 [02:26:20] Art Bell:  
-Okay, you know it's always made sense to me, Tom, that if there are others out there, and I am convinced there are, our detonation of a nuclear weapon above ground would beyond anything else.
+Okay, you know it's always made sense to me, Tom, that if there are others out there, and I am convinced there are, our detonation of a nuclear weapon above ground would-
+
+[02:26:37] Tom Carey:  
+Be like a beacon.
+
+[02:26:37] Art Bell:  
+Beyond anything else.
 
 [02:26:39] Tom Carey:  
 Yep.

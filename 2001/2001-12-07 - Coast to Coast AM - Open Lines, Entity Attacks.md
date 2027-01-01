@@ -2674,7 +2674,7 @@ Yeah, I, it was more than one. But I can't tell you whether it was three or four
 Was the pressure on you, sort of an even overall pressure, or could you feel extremities pushing you down?
 
 [02:03:06] Caller 23:  
-It was extremities. It was like around my chest or throat area and around my hands, holding my hands down, and they and like I said, they were kind of like faceless dark figures, and I almost I saw a picture of your shadow people where it was like a on your website where it shows like hooded faceless figures with no legs, and kind of like that.
+It was extremities. It was like around my chest or throat area and around my hands, holding my hands down, and they and like I said, they were kind of like faceless dark figures, and I almost I saw a picture of your shadow people where it was like a on your website where it shows like hooded faceless figures with no legs, and kind of like a cloak.
 
 [02:03:31] Art Bell:  
 And that's roughly what you saw.

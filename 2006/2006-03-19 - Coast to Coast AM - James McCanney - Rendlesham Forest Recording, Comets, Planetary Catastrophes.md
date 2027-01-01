@@ -411,7 +411,7 @@ Yeah, and you told me I should be in front of Congress answering questions once 
 I'm going to do UFOs here in a minute, but
 
 [00:18:05] Caller 8 (Ricardo):  
-Yes, on this issue, it is extremely important to go back to stories that were out initially around February 9th on this George Deutsch, the man Deutsch, who is a NASA official, and the other official, Dean Acosta, who was the press secretary, when they were finally talking about James Hansen and how many other scientists have been mothballed at this point. After I see stories on this issue from February, I've seen them from March 19th and going back to -
+Yes, on this issue, it is extremely important to go back to stories that were out initially around February 9th on this George Deutsch, the man Deutsch, who is a NASA official, and the other official, Dean Acosta, who was the press secretary, when they were finally talking about James Hansen and how many other scientists have been mothballed at this point. After I see stories on this issue from February, I've seen them from March 19th and going back to March 3rd.
 
 [00:18:38] Art Bell:  
 But doesn't this stuff make you angry?

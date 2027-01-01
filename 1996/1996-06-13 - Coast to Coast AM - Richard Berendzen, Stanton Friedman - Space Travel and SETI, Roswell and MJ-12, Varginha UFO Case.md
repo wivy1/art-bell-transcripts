@@ -1444,7 +1444,7 @@ Yeah, I mean, you know, there are outstanding people involved, and even Major Je
 That's right.
 
 [02:09:58] Stanton Friedman:  
-That's hogwash. I got to him in the simplest way possible. I was at a television station in Baton Rouge, Louisiana, 1978, early in the year. The same day, I was speaking at Louisiana State University. Flying saucers are real, and the station manager is embarrassed because the third reporter to whom I was supposed to speak was late, not there. And the guy knew I had a busy day schedule. Out of the blue, we're having coffee, chit chat, idle, and he's embarrassed, looking at his watch. Where the heck is the reporter? He finally says, "You know, the guy you ought to talk to is Jesse Marcel, a brilliant investigator that I am." I said, "Who's he?" Oh, well, he handled pieces of one of those saucers you're interested in when he was in the military. Well, needless to say, that woke me up.
+That's hogwash. I got to him in the simplest way possible. I was at a television station in Baton Rouge, Louisiana, 1978, early in the year. The same day, I was speaking at Louisiana State University. Flying saucers are real, and the station manager is embarrassed because the third reporter to whom I was supposed to speak was late, not there. And the guy knew I had a busy day schedule. Out of the blue, we're having coffee, chit chat, idle, and he's embarrassed, looking at his watch. Where the heck is the reporter? He finally says, "You know, the guy you ought to talk to is Jesse Marcel." And, brilliant investigator that I am, I said, "Who's he?" "Oh, well, he handled pieces of one of those saucers you're interested in when he was in the military." Well, needless to say, that woke me up.
 
 [02:10:49] Art Bell:  
 I'm sure it did.

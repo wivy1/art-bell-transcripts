@@ -152,7 +152,7 @@ Yeah.
 Really, with hypothermia.
 
 [00:14:00] Whitley Strieber:  
-Oh. In other words, she's been outside, but when she doesn't, she has no memory of it at all. It's as seamless as the abduction itself was.
+Oh. In other words, she's been outside. But when? She doesn't - she has no memory of it at all. It's as seamless as the abduction itself was.
 
 [00:14:09] Art Bell:  
 Isn't that interesting?

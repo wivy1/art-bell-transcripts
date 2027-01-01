@@ -650,7 +650,7 @@ And then I reached back, you know, and back at me, and acted like I was scratchi
 Sure.
 
 [00:41:03] Kevin Mitnick:  
-And as I was walking, I acted like I was in conversation, and because you know, because the operator was going to call, come on, and say who's the call from. So I'd say, well, you know, tell you know, tell Uncle Mitchell that that the Kevin said hi, and when I said the word Kevin, that's when the operator is asking who the call calls from, and I was able to do this right to call anybody that I wanted for like you know three to four weeks, and then one morning about six in the morning, my cell door opens, and it's the executives of the prison, the associate warden, like two of them, the captain. You know, I thought that you know maybe a family member had died, something really serious was going on.
+And as I was walking, I acted like I was in conversation, and because you know, because the operator was going to call, come on, and say "Who's the collect call from?" So I'd say, well, you know, tell you know, tell Uncle Mitchell that that the Kevin said hi, and when I said the word Kevin, that's when the operator is asking who the collect call's from, and I was able to do this right to call anybody that I wanted for like you know three to four weeks, and then one morning about six in the morning, my cell door opens, and it's the executives of the prison, the associate warden, like two of them, the captain. You know, I thought that you know maybe a family member had died, something really serious was going on.
 
 [00:41:40] Art Bell:  
 Right.

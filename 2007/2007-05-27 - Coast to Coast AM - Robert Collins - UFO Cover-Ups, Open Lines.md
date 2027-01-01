@@ -609,14 +609,20 @@ Well, that's another story in itself. He is retired Air Force Lieutenant Colonel
 [00:49:35] Art Bell:  
 Okay, in these two, though, in 1959 and I believe 1964,
 
-[00:49:40] Robert Collins:  
-Right.
+[00:49:39] Robert Collins:  
+Sixty-four. Right.
 
 [00:49:40] Art Bell:  
-He has direct.
+He has direct-
 
 [00:49:41] Robert Collins:  
-Were the two that he said he was directly involved in, but he said he doesn't know anything above that beyond what he was told. However, there was a Paul McGovern who knows Ernie, who's a good friend of Ernie's, who said Ernie was out at Area 51.
+Were the two that he said he was directly involved in,
+
+[00:49:44] Art Bell:  
+Direct knowledge.
+
+[00:49:44] Robert Collins:  
+But he said he doesn't know anything above that beyond what he was told. However, there was a Paul McGovern who knows Ernie, who's a good friend of Ernie's, who said Ernie was out at Area 51.
 
 [00:49:58] Art Bell:  
 Is Ernie still with us?

@@ -738,7 +738,7 @@ Oh my God, really?
 Well, it's interesting. In fact, there was a report on NPR while back. Well, let's start out. When the CIA declassified the existence of the program, they said, "Oh, within six months we'll have declassified all the archives and they'll be available to the public." Six months, actually, probably a year later, still wasn't there. So they said, "Well, by 1998 we'll have declassified it and made it available to the public." Well, it's still not available.
 
 [01:04:50] Art Bell:  
-See, now that's why I'm suspicious. There's still something going on.
+See, now that's why I'm suspicious that there's still something going on.
 
 [01:04:54] Paul H. Smith:  
 Well, there is. There is. There are two things to think about. One thing is that many of the operations that we ran involve what they call other sources and methods. We're dealing in projects that, if what the project was or the content of the project was known, it would reveal something about other collection, intelligence collection capabilities we have, and so those still have to be protected. So they have to be careful.

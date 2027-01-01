@@ -1994,7 +1994,7 @@ However, to be a pessimist.
 Sure, go right ahead.
 
 [02:15:32] William R. Forstchen:  
-Soviet Test One Eight Four can be found on Wikipedia. Soviet Test One Eight Four, where the Soviets, of course, well, they did it over their own country, watching Kazakhstan at that time. Now, in a power station 500 miles away, was blown offline because it penetrates into the earth's surface heading towards our iron core, and it was picked up by underground wires in Kazakhstan, fed into the power station, and blew it out.
+Soviet Test One Eight Four can be found on Wikipedia. Soviet Test One Eight Four, where the Soviets, of course, well, they did it over their own country - well, actually, Kazakhstan at that time. Now, in a power station 500 miles away, was blown offline because it penetrates into the earth's surface heading towards our iron core, and it was picked up by underground wires in Kazakhstan, fed into the power station, and blew it out.
 
 [02:16:04] Art Bell:  
 Really?

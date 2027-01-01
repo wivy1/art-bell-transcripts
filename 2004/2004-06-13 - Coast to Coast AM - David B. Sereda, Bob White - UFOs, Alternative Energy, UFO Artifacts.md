@@ -1949,7 +1949,13 @@ Quite true.
 And so that would mean that NASA could not detect the signal. See, either this is the fundamental point of why mainstream physicists do not take the UFO phenomenon seriously, because they don't see the energy signal tagged on to the incoming objects. They see no energy signal. But if you have a zero energy signal and your craft is pure waveform energy, and I demonstrate this in my work very clearly, we'll get into the Venice UFO in a minute too.
 
 [01:44:29] Art Bell:  
-Yeah, the problem is they are here. They are here. Mexico happened.
+Yeah, the problem is they are here.
+
+[01:44:32] David B. Sereda:  
+They are here.
+
+[01:44:33] Art Bell:  
+Mexico happened.
 
 [01:44:33] David B. Sereda:  
 Mexico happened. And if their craft are pure ultraviolet wavelengths are very they're higher in temperature than visible light. Now imagine minus 26 degrees in at 26,000 feet, and this high temperature signal imprints that that humidity. Actually, according to Jaime Maussan's report, it was quite humid. That humidity in the atmosphere gets hot, and an infrared camera sees it like an infrared beacon, so you get an image print like a fingerprint against the atmosphere in the infrared. But the real UFO is way up higher. It's up in the X-ray, gamma ray, ultraviolet. It's way up there. That's what I believe happened. And that when we look at the radar report now, radar is microwaves. We bounce microwaves out. We saw three of the Mexican UFOs on radar. The remaining eight were not. Now that is perfect, showing you how they have. Some of them are in translucent mass states, where the microwave photons just pass right through them like butter, and you get no signal. And some of the others are in very low mass states, but still invisible. And some of the photons, the radar photons, bounce off of them, and you get a signal. So they're basically telling you. I mean, if you read the signs, you can see exactly what they're doing. You have to become ultimately so frustrated with the idea of increasing energy on mass propulsion to come to the conclusion that they're doing it a different way. And the different way is they're not. I don't believe they're doing what Bob Lazar says. Bob Lazar's theory says is they are building their own gravity generators using element 115, which element 115, plutonium is like 97. So 115 has more visible energy than plutonium. So he's increasing energy on mass, and in fact, if you increase an object's or spacecraft's gravity, you have to increase its mass because that's how you increase gravity.

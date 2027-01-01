@@ -1829,7 +1829,7 @@ If you have any information on that, I'd appreciate it.
 All right, indeed, off the coast of Japan, actually near Okinawa, the Ryukyu Islands, they have discovered underground pyramids.
 
 [02:25:59] Boris Said:  
-I've heard about that. I can tell you that I'm planning to be in Japan this winter in connection with the Winter Olympic Games, and I'm going to go to a place called Motoise, where there is supposed to be a pyramid that's been camouflaged by trees and dirt. But apparently, it is a pyramid, and I'm going to go and investigate that. And I just heard the story. I've heard it third hand, and I'm trying to get information. If you have anything on that, I'd love the evidence.
+I've heard about that. I can tell you that I'm planning to be in Japan this winter in connection with the Winter Olympic Games, and I'm going to go to a place called Motoise, where there is supposed to be a pyramid that's been camouflaged by trees and dirt. But apparently, it is a pyramid, and I'm going to go and investigate that. And I just heard the story. I've heard it third hand, and I'm trying to get information. If you have anything on that, I'd love to have it.
 
 [02:26:28] Art Bell:  
 I do. I do. You're going to want to contact Linda Moulton Howe, and I can supply you with a number off air, Boris.

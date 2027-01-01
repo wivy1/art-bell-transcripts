@@ -481,7 +481,13 @@ Yes, and you made reference to the top 10 university astronomer.
 Yes.
 
 [00:47:57] Art Bell:  
-The photograph. What happened? The photograph was not described until the second program.
+The photograph-
+
+[00:47:57] Courtney Brown:  
+What happened- what happened then-
+
+[00:47:58] Art Bell:  
+The photograph was not described until the second program.
 
 [00:48:00] Courtney Brown:  
 That's right. We didn't have the photograph then. In fact, we had the only thing we had had at that time during that first show. Remember, the Shramek photo had just come out a few hours earlier. So we had immediately assigned some remote viewers under blind conditions to go look at the anomalous object following Hale-Bopp. We got three sessions. One literally was coming in as the show, your show, was that I was on, began, and we went through those sessions. Those sessions were completely independent of this photograph we're talking about.
