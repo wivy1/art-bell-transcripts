@@ -92,7 +92,7 @@ Yes.
 In- okay.
 
 [00:07:54] Bob White:  
-And I said, "I'll stay awake and watch this thing." Well, as we got closer, we rounded a curve in the highway, and the lights turned out to be on the left-hand side. And as we got closer, he got huge.
+And I said, "I'll stay awake and watch this thing." Well, as we got closer, we rounded a curve in the highway, and the light turned out to be on the left-hand side. And as we got closer, he got huge.
 
 [00:08:04] Art Bell:  
 Uh huh.

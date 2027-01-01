@@ -91,7 +91,7 @@ Well, it's not something we go out and try to do. It's something they come in an
 Ah.
 
 [00:15:12] Ron Morehead:  
-They came in just close to it, and that's how you got those real clear recordings.
+They came in just close to it, and that's how he got those real clear recordings.
 
 [00:15:17] Art Bell:  
 Okay, that makes all sense in the world. And for many years, you suffered in having these sounds, but not having a clue what they meant, right?
