@@ -61,7 +61,7 @@ The devil.
 Well, why do you say that?
 
 [00:19:08] Art Bell:  
-Oh well, it just might have been. I mean, generally when people talk about visitations by gods or angels that are going to take them, you know, from this life into the next, they are light creatures or they're wearing white clothing. Now, if your guy had on black clothing, kind of a man in black, an MIB from below, you know.
+Oh well, it just might have been. I mean, generally when people talk about visitations by guides or angels that are going to take them, you know, from this life into the next, they are light creatures or they're wearing white clothing. Now, if your guy had on black clothing, kind of a man in black, an MIB from below, you know.
 
 [00:19:31] Caller 2 (Samuel):  
 Yeah.

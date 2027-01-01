@@ -194,7 +194,13 @@ That's correct.
 Yes. They don't think that's going to happen, but already the ocean level has increased. Global warming is causing danger with the methane that's on the ocean floor. And you know, I care about the Pacific Ocean. I'm the guy who discovered the face on the Pacific Ocean floor. You know that face tracing.
 
 [00:15:15] Art Bell:  
-And you're right about the methane. They're all volcanoes. The methane is incredibly dangerous.
+And you're right about the methane.
+
+[00:15:16] Lloyd Stewart Carpenter:  
+That's the Ring of Fire. They're all volcanoes.
+
+[00:15:18] Art Bell:  
+The methane is incredibly dangerous.
 
 [00:15:20] Lloyd Stewart Carpenter:  
 Very dangerous. And you know what I'm worried about? A new technique of oil drilling, and they are pounding sound waves, 24 guns at a time at the ocean's floor. They did it off the coast of Australia one month before the tsunami, and it was decried in the Australian Assembly by the government. The danger is there. They felt it on land, and one month later we have that tsunami, and so one part of my lecture is was the tsunami caused by man, and there is a very strong evidence that this pounding, these super big guns they have, bashing at the ocean floor, is creating crevices down there, and the last time methane gas they want the methane because

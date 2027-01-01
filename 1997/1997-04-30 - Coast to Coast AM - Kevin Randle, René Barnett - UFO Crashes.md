@@ -521,7 +521,7 @@ It started off with the UFO Casebook in 1989, and then UFO Crash at Roswell, whi
 All right, I've got a copy of Roswell, the movie. How accurate was it?
 
 [00:40:19] Kevin Randle:  
-What the director said to me was, "Hey, it's a movie. They weren't making a documentary. They were making a film. If they could remain faithful to the truth, they did so, but they invented a interesting framework for the film. Jesse Marcel, the air intelligence officer, trying to piece together this story, which of course didn't happen in real life, but it was a way of bringing that information to the forefront. So they they attempted to remain faithful to the film. And if you look quickly, you can actually see me in that film.
+What the director said to me was, "Hey, it's a movie." They weren't making a documentary. They were making a film. If they could remain faithful to the truth, they did so, but they invented a interesting framework for the film. Jesse Marcel, the air intelligence officer, trying to piece together this story, which of course didn't happen in real life, but it was a way of bringing that information to the forefront. So they they attempted to remain faithful to the film. And if you look quickly, you can actually see me in that film.
 
 [00:40:54] Art Bell:  
 Oh, you're in there.

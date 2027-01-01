@@ -2006,7 +2006,13 @@ Ah, not as much as I would like. You know, and this is really important because 
 I think a lot of people that we're liable to hear from this morning are mid level people or even line people.
 
 [01:46:29] Stuart H. Rodman:  
-I much want to hear from them. I believe that what we're really looking at here is a situation where, over the period of several decades, we have moved rapidly in the electric power industry into automation, and we, as the public, encourage this for obvious reasons. Of course, by having automated black boxes instead of human technicians, were the cost of producing that power.
+I much want to hear from them. I believe that what we're really looking at here is a situation where, over the period of several decades, we have moved rapidly in the electric power industry into automation, and we, as the public, encourage this for obvious reasons. Of course, by having automated black boxes instead of human technicians, were-
+
+[01:46:56] Art Bell:  
+Save money.
+
+[01:46:56] Stuart H. Rodman:  
+The cost of producing that power, much less.
 
 [01:46:58] Art Bell:  
 Of course, of course, profits are bigger. Wildcard Line, you're on the air with Stuart H. Rodman and Art Bell. Hi, are you a power company employee?

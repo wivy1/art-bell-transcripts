@@ -329,7 +329,7 @@ Well, well, it's working very well right now. The United States. I'll give you a
 So you're suggesting this comes from the very top?
 
 [00:28:50] Whitley Strieber:  
-Oh, this comes from the very top. I don't know. I have to be honest with you. I don't know what where the president stands on the rapture. Right? I know he's a he's supposedly a now a fundamentalist Christian, but my knowledge of his family goes back a long time. My dad, well, it just goes back a long time. Let me put it that way. And he certainly was no he was a hell raisin' young man. That I do know. I guess he found religion, which is fine. I respect that; it's a wonderful thing. Whether he found God so has gone so far as to believe in the rapture to the extent that he might try to derail efforts on this part of this planet of us to save ourselves. I don't know. I don't have any personal belief that he's like that.
+Oh, this comes from the very top. I don't know. I have to be honest with you. I don't know what where the president stands on the rapture. Right? I know he's a he's supposedly a now a fundamentalist Christian, but my knowledge of his family goes back a long time. My dad, well, it just goes back a long time. Let me put it that way. And he certainly was no he was a hell raisin' young man. That I do know. I guess he found religion, which is fine. I respect that; it's a wonderful thing. Whether he found- got so- has gone so far as to believe in the rapture to the extent that he might try to derail efforts on this part of this planet of us to save ourselves, I don't know. I don't have any personal belief that he's like that.
 
 [00:29:33] Art Bell:  
 Such a president, if he really believed that, would probably be sabotaging the Middle East peace initiative.

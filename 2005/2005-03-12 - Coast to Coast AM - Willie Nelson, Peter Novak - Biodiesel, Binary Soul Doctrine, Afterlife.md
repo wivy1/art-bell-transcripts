@@ -1809,8 +1809,8 @@ Now, see, that goes way back to the whole question of in the beginning when we f
 [02:20:09] Art Bell:  
 Then you deserve it.
 
-[02:20:11] Peter Novak:  
-Generations later, we would still be justified in confronting the consequences of our behavior.
+[02:20:10] Peter Novak:  
+Five thousand generations later, we would still be justified in confronting the consequences of our behavior.
 
 [02:20:18] Art Bell:  
 Got it. Got it. All right. Wildcard line. You're on the air with Peter Novak. Hi.

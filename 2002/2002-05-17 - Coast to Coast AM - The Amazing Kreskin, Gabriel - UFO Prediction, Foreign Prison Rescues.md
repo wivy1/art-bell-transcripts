@@ -500,10 +500,10 @@ Nevada is always either blown up with a nuclear weapon or the place where the al
 But you know, Nevada and Las Vegas and the state has survived. I happen to have. I say to people, as and you know, 3 million miles is a lot of flying. By the way, and you will sympathize with this. My secretary, some months ago, the phone rang. I'm only home four days a month, and she's laughing. And I said, "What are you laughing at, Diane?" She says, "What's the airlines?" I say, "What's so funny?" She's and I won't mention which airline. They've all been good to me. She says they called and they said, "You've got enough frequent flyers to go around the world, you know, twenty thirty times. It wouldn't cost you anything." I said, "Diane, for a vacation, I don't want to go on a plane around the world. I live in airplanes."
 
 [00:37:20] Art Bell:  
-So what do you do for a vacation?
+So what do you do for a vacation? Just go home and sit?
 
 [00:37:21] The Amazing Kreskin:  
-Go home and sit. I backpack. I've canoed. I've gone down the Grand Canyon. I camped in Machu Picchu in Peru. But one of my- I say to people, as much as I've in the past year and a half performed in Spain, Italy, New Zealand, Australia, Japan, Saudi Arabia, Wales, Norway, and on and on I could go. Why do you go out of this country before you see places like Lake Tahoe, like Jackson Hole, Wyoming? This country has so much extraordinary beauty.
+Well, I backpack. I've canoed. I've gone down the Grand Canyon. I camped in Machu Picchu in Peru. But one of my- I say to people, as much as I've in the past year and a half performed in Spain, Italy, New Zealand, Australia, Japan, Saudi Arabia, Wales, Norway, and on and on I could go. Why do you go out of this country before you see places like Lake Tahoe, like Jackson Hole, Wyoming? This country has so much extraordinary beauty.
 
 [00:37:54] Art Bell:  
 I agree with that.

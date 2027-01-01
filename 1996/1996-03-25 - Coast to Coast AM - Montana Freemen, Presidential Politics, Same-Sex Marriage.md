@@ -735,7 +735,7 @@ My cell phone, I could use my own phone, so I shut off for the moment.
 Oh, I see.
 
 [01:13:15] Caller 13:  
-But I'm trying to block some of it out here. Anyway, the thing is, though. Okay, I'm the one that runs that web page. `www.advweb` is in advancedweb dot com slash kw, and on that page, I make the point that I think that this extraterrestrial life actually supports creationism. And here's my logic. Um, on the one hand, uh, the Bible doesn't say God did not make life out for it. If you assume a creator, then you can assume he's going to be doing some other stuff unless he says he didn't. And he doesn't say he didn't. So the possibility is there. Deuteronomy, I think it's 30, verse 4.
+But I'm trying to block some of it out here. Anyway, the thing is, though. Okay, I'm the one that runs that web page. `www.advweb` is in advancedweb dot com slash kw, and on that page, I make the point that I think that this extraterrestrial life actually supports creationism. And here's my logic. Um, on the one hand, uh, the Bible doesn't say God did not make life elsewhere. If you assume a creator, then you can assume he's going to be doing some other stuff unless he says he didn't. And he doesn't say he didn't. So the possibility is there. Deuteronomy, I think it's 30, verse 4.
 
 [01:13:59] Art Bell:  
 All right. Well, I-

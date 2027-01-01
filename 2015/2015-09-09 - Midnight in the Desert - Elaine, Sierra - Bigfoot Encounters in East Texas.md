@@ -1998,7 +1998,13 @@ Yeah, it was in the beginning. I knew that he liked to look in my windows, and h
 Elaine, what kind of songs did he sing to you?
 
 [02:12:11] Elaine:  
-It was like a bird. It was like, you know, but a whistle thing. And sometimes there'd be. Well, I don't know if it what you can call it. It was just a little bird whistle, and it started high and went low. Usually, humans they go low and go high, like. But this went down. I can't do it. But anyway, I. It had feeling in it, and uh-huh,
+It was like a bird. It was like, you know, but a whistle thing. And sometimes there'd be-
+
+[02:12:17] Caller 17:  
+Like a mating call?
+
+[02:12:22] Elaine:  
+Well, I don't know if it what you can call it. It was just a little bird whistle, and it started high and went low. Usually, humans they go low and go high, like. But this went down. I can't do it. But anyway, I. It had feeling in it, and uh-huh,
 
 [02:12:45] Art Bell:  
 That was me. The sound of the drop, actually. So there you go, caller. That, that, you know, right on the money, actually. Wow.

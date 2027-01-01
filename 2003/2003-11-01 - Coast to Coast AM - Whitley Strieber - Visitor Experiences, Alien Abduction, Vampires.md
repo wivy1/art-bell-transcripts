@@ -2108,7 +2108,13 @@ That they've attempted even remove surgically with bizarre, really bizarre resul
 Yes.
 
 [02:17:44] Art Bell:  
-And you said, I think you're reacting to the last time you were on the program. You say in here, I don't want to talk about it. Except there's nothing new. Except, you say if I was controlled by an implant, I would never in a million years be showing up on the air to do this. Well, yeah, maybe, and maybe there's another way to look at that too, Whitley.
+And you said - I think you're reacting to the last time you were on the program. You say in here, "I don't want to talk about it." Except -
+
+[02:17:55] Whitley Strieber:  
+I don't because it's -
+
+[02:17:55] Art Bell:  
+There's nothing new. Except, you say, "If I was controlled by an implant, I would never in a million years be showing up on the air to do this." Well, yeah, maybe, and maybe there's another way to look at that too, Whitley.
 
 [02:18:09] Whitley Strieber:  
 The door opened, Art, and I'll tell you, I was saying earlier that this, the way it happened. First, there was this, the letter shows up about electroejaculation.

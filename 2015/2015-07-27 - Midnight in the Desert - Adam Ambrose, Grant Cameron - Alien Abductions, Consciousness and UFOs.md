@@ -1954,7 +1954,7 @@ Okay. Okay. Great. Great. Well, great. Glad to have you back, Art, we love you v
 Thank you.
 
 [02:30:28] Caller 17 (Jim):  
-And Grant, just wondering. This is kind of a cross genre question, but people involved on the planet Earth seem to be capable of communicating with souls that have passed away, physically passed away. Is it possible aliens are not intervening and are evolved past us, and maybe because of a sense of spirituality? And is it not possible some of our ghost contacts are actually? I mean, do they have spirits? Do they have souls? And is it possible they are some of the ghosts that we encounter?
+And Grant, just wondering. This is kind of a cross genre question, but people evolved on the planet Earth seem to be capable of communicating with souls that have passed away, physically passed away. Is it possible aliens are not intervening and are evolved past us, and maybe because of a sense of spirituality? And is it not possible some of our ghost contacts are actually? I mean, do they have spirits? Do they have souls? And is it possible they are some of the ghosts that we encounter?
 
 [02:31:00] Art Bell:  
 Okay.

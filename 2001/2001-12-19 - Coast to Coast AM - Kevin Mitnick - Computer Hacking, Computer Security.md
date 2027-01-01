@@ -1094,7 +1094,7 @@ Yeah, it is a problem, you know, because it is you have to demonstrate probable 
 I'll bet they were. Listen, Donald in Fort Worth, Texas, asks the following good question too. The guy there are some guys that went before Congress who said directly to the congressional folks listening that they could bring they had the ability they could if they wanted to bring down the internet in 30 minutes. Do you believe that could be done?
 
 [01:29:48] Kevin Mitnick:  
-I know the people that claim that it was a group called @stake. I don't you know I think it would be difficult because what the internet has been designed do is if a portion of the internet is made unavailable, what how it communicates through the Internet Protocol, what it does is it routes the packet or routes the information through another means, through another path, if you will.
+I know the people that claim that. That was a group called @stake. I don't you know I think it would be difficult because what the internet has been designed do is if a portion of the internet is made unavailable, what how it communicates through the Internet Protocol, what it does is it routes the packet or routes the information through another means, through another path, if you will.
 
 [01:30:17] Art Bell:  
 Right.

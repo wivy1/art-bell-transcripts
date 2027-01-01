@@ -353,7 +353,7 @@ You command it, and everything must be in the form of a command. The demon says,
 Is it possible that an exorcist can lose?
 
 [00:32:31] Malachi Martin:  
-Yes, and that's a dreadful sight, because then they have to, by severe methods, penance and fasting, and prayer. They've got to shake loose the demonic influence. Remember, in the Gospels, there's this Christ picture of the man who, who from whom devils were expelled, and they say, "Well, where are we going to go?" And they say, "Well, let's get seven more devils and go back and invest this man all over again."
+Yes, and that's a dreadful sight, because then they have to, by severe methods, penance and fasting, and prayer. They've got to shake loose the demonic influence. Remember, in the Gospels, there's this- Christ pictures the man who, who from whom devils were expelled, and they say, "Well, where are we going to go?" And they say, "Well, let's get seven more devils and go back and invest this man all over again."
 
 [00:33:06] Art Bell:  
 So then, an exorcist who would lose might himself be -
@@ -1142,7 +1142,7 @@ Yes.
 And everybody would like words from you on this. There have, as you know, been signs. We've got a incredible comet crossing.
 
 [01:30:25] Malachi Martin:  
-I know. I know. With accompanying human events that are tearing our souls, really, in one sense. Yes, because the whole heavens thing is something that it steals itself into our modern minds, whether we like it or not.
+I know. I know. With accompanying human events that are tearing our souls, really, in one sense. Yes, because the whole Heaven's Gate thing is something that it steals itself into our modern minds, whether we like it or not.
 
 [01:30:40] Art Bell:  
 Yes,
@@ -1916,7 +1916,7 @@ The chief- I'll tell you something, Arthur. I'm sure you can echo this. I had a 
 Sure.
 
 [02:30:39] Malachi Martin:  
-I learned what anger was, what patience was, what compassion was, what sorrow was, what What purity was? What good behavior was? What politeness was? What humanness was? From I imitated everything I saw, and that's where I really learned it. So first thing is example, the example you give your children, and number two, there is formal instruction. I was shocked a few weeks ago when I went up to say mass in Long Island, and before mass, as I was vesting, putting on my vestments, several people came up and said, "Will I hear that confession?" Which I did, and some of them were young, eighteen teenagers, 18-year-olds, and the old people. There was no difficulty. You give them a penance, they could say the prayers, make an act of contrition. The young people didn't know the act of contrition, didn't know how to say "I'm sorry" to God, and didn't know that they couldn't recite the Hail Mary or the Our Father. Now tell me, come on, you know if you don't instruct people in prayer, how are they going to pray? So it's instruction with primarily example, and then there's one more thing out which we have lost completely: the consciousness of what we can do as parents. A father or a mother has, according to Christian tradition and Catholic tradition, has the power of giving a blessing to their children. Literally a blessing. It's not quite the blessing a priest gives, but it's a more powerful because it's the blessing of a father or a mother.
+I learned what anger was, what patience was, what compassion was, what sorrow was, what What purity was? What good behavior was? What politeness was? What humanness was? From I imitated everything I saw, and that's where I really learned it. So first thing is example, the example you give your children, and number two, there is formal instruction. I was shocked a few weeks ago when I went up to say mass in Long Island, and before mass, as I was vesting, putting on my vestments, several people came up and said, will I hear their confession, which I did, and some of them were young, eighteen teenagers, 18-year-olds, and the old people. There was no difficulty. You give them a penance, they could say the prayers, make an act of contrition. The young people didn't know the act of contrition, didn't know how to say "I'm sorry" to God, and didn't know what they... they couldn't recite the Hail Mary or the Our Father. Now tell me, come on, you know if you don't instruct people in prayer, how are they going to pray? So it's instruction with primarily example, and then there's one more thing out which we have lost completely: the consciousness of what we can do as parents. A father or a mother has, according to Christian tradition and Catholic tradition, has the power of giving a blessing to their children. Literally a blessing. It's not quite the blessing a priest gives, but it's a more powerful because it's the blessing of a father or a mother.
 
 [02:32:12] Art Bell:  
 Hmm.

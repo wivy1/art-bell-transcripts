@@ -1514,7 +1514,7 @@ Sure.
 Is it- would that be a good guess?
 
 [01:29:35] Bryan Jameison:  
-Very good guess. A lot of times you'll find souls that are just attached. You know, they just are attached to things, place where they live, their rose bushes, whatever. They don't want to leave them, so they'll just stay there. Then you've got other souls that will stick around, waiting until the kids are grown, you know, or that their husband or somebody finds a replacement. A lot of times, disincarnated souls will arrange a replacement of themselves in their widow or widows widow's life. They'll do a little finagling, if you will, to get these people together and to replace themselves. So you find that also.
+Very good guess. A lot of times you'll find souls that are just attached. You know, they just are attached to things, place where they live, their rose bushes, whatever. They don't want to leave them, so they'll just stay there. Then you've got other souls that will stick around, waiting until the kids are grown, you know, or that their husband or somebody finds a replacement. A lot of times, disincarnated souls will arrange for a replacement of themselves in their widow or widower's life. They'll do a little finagling, if you will, to get these people together and to replace themselves. So you find that also.
 
 [01:30:17] Art Bell:  
 That's interesting.

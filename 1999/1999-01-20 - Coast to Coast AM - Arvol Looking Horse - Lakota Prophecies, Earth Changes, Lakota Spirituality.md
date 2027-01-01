@@ -1405,7 +1405,7 @@ Oh, thanks a lot.
 And I wish you luck with your day of prayer, and I sure wish you luck with your concert as well.
 
 [02:02:16] Arvol Looking Horse:  
-Yeah, that's all right. Thank you. Thanks for letting us be on the air with you. And we'll pray some prayer because that's the responsibility for all people of many nations.
+Yeah, that's all right. Thank you. Thanks for letting us be on the air with you. And that World Peace and Prayer Day, because that's the responsibility for all people of many nations.
 
 [02:02:27] Art Bell:  
 Good night, sir.
