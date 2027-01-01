@@ -1946,7 +1946,13 @@ the same - I'm trying to explain it where it's not complex.
 Okay.
 
 [02:09:49] Kevin Mitnick:  
-But in any event, it the you know there's two algorithms involved here: the RSA algorithm and the actual the real session key that's being used. There's another algorithm. Kevin and I don't know of any weaknesses in any of it.
+But in any event, it the you know there's two algorithms involved here: the RSA algorithm and the actual the real session key that's being used. There's another algorithm.
+
+[02:10:02] Art Bell:  
+Kevin -
+
+[02:10:02] Kevin Mitnick:  
+And I don't know of any weaknesses in any of them.
 
 [02:10:04] Art Bell:  
 Yeah, don't you think though that if they if our government could not break PGP, it would there'd be a law against its use?
