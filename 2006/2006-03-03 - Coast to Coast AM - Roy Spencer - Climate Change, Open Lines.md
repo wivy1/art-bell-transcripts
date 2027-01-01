@@ -1873,10 +1873,16 @@ Yeah, you know, I I think it's probably, you know I I know I mean you believe in
 I do.
 
 [02:05:22] Caller 15 (Tom):  
-Okay, and I'm sure that you've read the Bible and you read Revelation, and it tells you you know how things are going to come to pass and everything. Maybe we have a small part in that, but also I think that this is the natural path of things.
+Okay, and I'm sure that you've read the Bible and you read Revelation, and it -
+
+[02:05:27] Art Bell:  
+I have.
+
+[02:05:27] Caller 15 (Tom):  
+It tells you you know how things are going to come to pass and everything. Maybe we have a small part in that, but also I think that this is the natural path of things.
 
 [02:05:43] Art Bell:  
-According to the Bible, okay. Well, I've got it. End times. Well, maybe I believe an awful lot in this silly free will thing. You know that man man does have free will, and collectively we can begin to change our minds about something if we're presented with enough evidence, and that we might avert what otherwise might be our last days. How about that? International line, you're on the air.
+According to the Bible, okay. Well, I've got it. End times. Well, maybe. I believe an awful lot in this silly free will thing. You know that man man does have free will, and collectively we can begin to change our minds about something if we're presented with enough evidence, and that we might avert what otherwise might be our last days. How about that? International line, you're on the air.
 
 [02:06:13] Caller 16:  
 Hello.

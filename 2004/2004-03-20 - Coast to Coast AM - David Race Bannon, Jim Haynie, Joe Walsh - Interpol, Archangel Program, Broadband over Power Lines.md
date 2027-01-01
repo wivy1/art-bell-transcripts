@@ -1121,7 +1121,7 @@ So it's politically really easy to be against torture just because it's torture.
 Yes.
 
 [01:55:53] Art Bell:  
-But when you're balancing it against many lives, then I don't know it is a balance then, isn't it?
+But when you're balancing it against many lives, then I don't know. It is a balance then, isn't it?
 
 [01:56:03] David Race Bannon:  
 And then you enter this gray area where the world is not filled with absolutes, and you see that perhaps on occasion, the end may indeed justify the means.
