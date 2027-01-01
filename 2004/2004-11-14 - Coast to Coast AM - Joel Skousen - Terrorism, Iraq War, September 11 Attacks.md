@@ -1474,7 +1474,7 @@ Now, wait a minute. Traditionally, Iran and Iraq, before we were there, were ene
 That's correct.
 
 [02:00:01] Art Bell:  
-Why would we send from the Iraqis' point of view? Why would they send their most dangerous weapons to their enemy?
+So why would we send- From the Iraqis' point of view, why would they send their most dangerous weapons to their enemy?
 
 [02:00:08] Caller 14 (Jim):  
 Well, they weren't enemies at that point because, as Joel was pointing out, one of the biggest strictures that you run into in that part of the world is the enemy of my enemy is my friend.

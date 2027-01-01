@@ -646,9 +646,9 @@ I think that could happen. Of course, it's certainly the response to that will b
 Is that process underway?
 
 [00:52:41] David Aikman:  
-I think it is. I think it's going to happen, and the evidence of this is that finally some of the commentators on the liberal side of the spectrum, who kept saying there is no such thing as ultimate values, society is to blame for every individual's aberrant behavior.
+I think it is. I think it's going to happen, and the evidence of this is that finally some of the commentators on the liberal side of the spectrum, who kept saying, "There is no such thing as ultimate values. Society is to blame for every individual's aberrant behavior."
 
-These people are now saying, crying out loud, people have to start taking responsibility for what they do. The problem has to start with one by one, as well at least as other social efforts.
+These people are now saying, "For crying out loud, people have to start taking responsibility for what they do." The problem has to start with one by one, as well at least as other social efforts.
 
 [00:53:15] Art Bell:  
 Well, there's a lot of rebellion going on in Colorado. They have passed their 10th Amendment measure. Several other states have now followed, and it's sweeping across the West. I believe, including Hawaii, David, and states are beginning to assert their sovereignty with regard to federal government mandates. Now, where in the world is that one going? At some point, it seems to me, there's going to be a showdown.
@@ -3623,7 +3623,7 @@ It's okay. But Oliver North and Nixon and every other Republican, you tell me wh
 I'm on the side of the people.
 
 [03:12:16] Caller 48:  
-You sit there and say it's okay. It wasn't a bad crime, but it wasn't that bad of a crime. It was wrong.
+You sit there and say, "It's okay. It wasn't a bad crime. But it wasn't that bad of a crime." It was wrong.
 
 [03:12:23] Caller 47 (Nick the Radical):  
 I thought you said anything wrong, they should be kicked out.

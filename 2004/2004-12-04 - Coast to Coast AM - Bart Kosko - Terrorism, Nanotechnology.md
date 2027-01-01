@@ -843,10 +843,10 @@ You're never going to catch the culprits here.
 Yeah, that's right.
 
 [01:13:20] Bart Kosko:  
-Some members of the cell that blow themselves up. But obviously, you want to catch the people who did it too. But what we can do quickly with virtual certainty is say, okay, it's your turn. Something happened to us, and we're scratching you off.
+Some members of the cell that blow themselves up. But obviously, you want to catch the people who did it too. But what we can do quickly with virtual certainty is say, "Okay, it's your turn. Something happened to us, and we're scratching you off."
 
 [01:13:32] Art Bell:  
-Now something's going to happen to you. Well, you know that's what the Russians do, and it's rather effective, actually. But somehow I just don't see an American president or any administration publicly saying what you're just talking about. I just don't see it happening.
+"Now something's going to happen to you." Well, you know that's what the Russians do, and it's rather effective, actually. But somehow I just don't see an American president or any administration publicly saying what you're just talking about. I just don't see it happening.
 
 [01:13:50] Bart Kosko:  
 I don't either at this point. But should we get the kind of hits that so many fear? I don't think it's likely. But should there be a lot of bombings going off, if we suffered anything, Art, like the Israelis suffer from the suicide bombers, unfortunately, you would see that. I think.

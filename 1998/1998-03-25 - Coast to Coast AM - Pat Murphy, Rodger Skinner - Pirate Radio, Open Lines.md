@@ -1578,7 +1578,7 @@ Well, look, sir, you go right ahead. I don't share the same belief that you do. 
 You've got a national government, Art, not a federal government.
 
 [01:06:06] Art Bell:  
-Okay, I appreciate your call. It's like people call up and say Sixteenth was never ratified. You know, so whole income tax thing is not illegal.
+Okay, I appreciate your call. It's like people call up and say, "Sixteenth was never ratified. You know, so whole income tax thing is not legal."
 
 I don't want to fight that fight either. I want revision of our tax system. I'd love to see a flat tax.
 

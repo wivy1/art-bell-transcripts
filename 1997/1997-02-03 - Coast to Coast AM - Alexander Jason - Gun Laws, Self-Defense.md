@@ -608,7 +608,7 @@ Right.
 Is that a reasonable attitude? Is it a reasonable conclusion? I, the police do all they can, but you know, 20, 25 minutes, a half hour to respond, whatever. They're going to do the best they can, but as I said, they're going to get there in time to draw the chalk line around my body, and it mattered me,
 
 [00:54:45] Alexander Jason:  
-Right. Your protection, your defense of your family and yourself is up to you. The police are not required to defend you. They you can call them like people did in the L.A. riots and say there's people out here trying to beat down my door, and they say, well, do the best you can. Sorry, and you can't even sue them for that. That they've had court cases where they've been held that they're not individually responsible to anyone.
+Right. Your protection, your defense of your family and yourself is up to you. The police are not required to defend you. They you can call them like people did in the L.A. riots and say, "There's people out here trying to beat down my door," and they say, "Well, do the best you can. Sorry." And you can't even sue them for that. That they've had court cases where they've been held that they're not individually responsible to anyone.
 
 [00:55:06] Art Bell:  
 Do the best you can. In other words, in a riot or in civil unrest, they're liable to tell you that they're busy. Do the best you can. See you later.

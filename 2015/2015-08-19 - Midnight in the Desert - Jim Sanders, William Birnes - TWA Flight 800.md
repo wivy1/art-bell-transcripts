@@ -959,13 +959,13 @@ And what the government did was they used Jim's wife, Liz, as the bargaining chi
 Right.
 
 [01:07:30] William Birnes:  
-Yeah, they said we're going to arrest her. We're going to detain her unless you give up the source. So it was like they were holding her hostage. But it was TWA. Now this took place over a period of months. So Jim is writing the first. So the way we're doing this is Jim is writing the chapters, the raw chapters on the road because he can't go home. The FBI is there, so he's the fugitive, the enemy of the state on the run. Liz is also an enemy of the state on the run, both in different directions. While TWA is protecting Liz when FBI shows up at an airport where one of her flights is departing. Instead of letting her off at the gate, they let her off at another hangar at another part of the airport. She deplanes, goes on her way, and she doesn't get off the plane. And so that's the kind of stuff that's going on.
+Yeah, they said, "We're going to arrest her. We're going to detain her unless you give up the source." So it was like they were holding her hostage. But it was TWA. Now this took place over a period of months. So Jim is writing the first. So the way we're doing this is Jim is writing the chapters, the raw chapters on the road because he can't go home. The FBI is there, so he's the fugitive, the enemy of the state on the run. Liz is also an enemy of the state on the run, both in different directions. While TWA is protecting Liz when FBI shows up at an airport where one of her flights is departing. Instead of letting her off at the gate, they let her off at another hangar at another part of the airport. She deplanes, goes on her way, and she doesn't get off the plane. And so that's the kind of stuff that's going on.
 
 [01:08:19] Jim Sanders:  
 Yeah, the FBI was there at the airport trying to seize her. Yeah.
 
 [01:08:22] Art Bell:  
-Okay. Well, now that we have done this, now that we've blown this guy high, as it were, what do you think will happen?
+Okay. Well, now that we have done this, now that we've blown this sky high, as it were, what do you think will happen?
 
 [01:08:35] Jim Sanders:  
 I'm not optimistic tonight. I unless the public gets behind this thing, and it would literally have to be by the millions.

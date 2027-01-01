@@ -846,7 +846,7 @@ Now there is a there is an organization in the United States that's been telling
 Sure.
 
 [01:27:28] Gary North:  
-And nobody goes around saying, well, Mormons are in favor of the collapse of civilization. Nobody goes around saying that this is bad advice. It's going to scare people. It's a bunch of hype to get people to join the Mormon church. No, that's not what it is. It's to it's because they don't want to become liabilities in a time of crisis, they want to take care of their own. They think that individual responsibility in this matter is important, and this is not some new thing. The Mormons have been saying this for years.
+And nobody goes around saying, well, Mormons are in favor of the collapse of civilization. Nobody goes around saying that, "This is bad advice. It's going to scare people. It's a bunch of hype to get people to join the Mormon church." No, that's not what it is. It's to it's because they don't want to become liabilities in a time of crisis, they want to take care of their own. They think that individual responsibility in this matter is important, and this is not some new thing. The Mormons have been saying this for years.
 
 [01:27:58] Art Bell:  
 Well, what I would like to do is to challenge Time Magazine, and I know they're listening. To instead of coming out with another ad hominem attack against you or anybody else speaking out on this issue, to actually go to your website, collect some important facts, research them, and then dispute them in Time, and I mean Time Magazine. That's what I would like to see happen. Will I? Will it happen? I rather, I really rather doubt it. But if Time Magazine is the mainstream, responsible publication that I'm sure it wants to think it is, that's what they'll do.

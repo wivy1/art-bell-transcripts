@@ -1268,7 +1268,7 @@ You know, I've been in touch with people in at lower levels of our intelligence 
 Any idea why they would be told to keep quiet?
 
 [01:46:42] Howard Bloom:  
-Well, this is something, you know, I re- It's very- Art, this is a very hard one to say, because first, let's go back to the question of what would I do about it. We claim that we know where these that is the people in the government that I've been in touch with claim. Oh, we know exactly where these things are. We know exactly what to do about them. We've been tracking them for years. Well, if we've been tracking so so if we've been tracking them for years, let's get rid of them.
+Well, this is something, you know, I re- It's very- Art, this is a very hard one to say, because first, let's go back to the question of what would I do about it. We claim that we know where these - that is, the people in the government that I've been in touch with claim, "Oh, we know exactly where these things are. We know exactly what to do about them. We've been tracking them for years." Well, if we've been tracking so so if we've been tracking them for years, let's get rid of them.
 
 [01:47:05] Art Bell:  
 Yes.
@@ -1580,7 +1580,7 @@ And I were advising him on what to do next.
 Yes.
 
 [02:15:49] Howard Bloom:  
-I would be saying, "Look, you're on Euro Summit now, okay? I would be telling you, 'Look, you have done something spectacular with 9/11. Now use all that brilliance of timing that you have. Stay absolutely quiet in North America until you can make a decisive blow. Now, here's what I mean by a decisive blow. The United States made a decisive blow against Japan with Hiroshima and Nagasaki.
+I would be saying, "Look, you're on- you're Osama now, okay?" I would be telling you, "Look, you have done something spectacular with 9/11. Now use all that brilliance of timing that you have. Stay absolutely quiet in North America until you can make a decisive blow." Now, here's what I mean by a decisive blow. The United States made a decisive blow against Japan with Hiroshima and Nagasaki.
 
 [02:16:16] Art Bell:  
 No question.

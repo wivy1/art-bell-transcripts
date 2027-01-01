@@ -1085,7 +1085,7 @@ It hasn't deteriorated at all.
 Okay.
 
 [01:08:09] Caller 1 (Richard Motzer):  
-You've been, you've been, you with your other people have presented a one line or one biased view of this, and we're trying to present. We're not saying that everything is. We're calling the ten o'clock event what it is, but we know you need that footage to go with the other.
+You've been, you've been, you with your other people have presented a one line or one biased view of this, and we're trying to present. We're not saying that everything is. We're calling the ten o'clock event what it is, but we know you need that footage to go with the other project.
 
 [01:08:22] Art Bell:  
 Richard, Richard, you yeah. Let's center on the ten o'clock event. All right, Richard, you're saying it's flares.
@@ -1127,7 +1127,7 @@ Well, they've been doing it for three months.
 Right now, you're basing that allegation, Richard, on a newspaper report.
 
 [01:09:07] Caller 1 (Richard Motzer):  
-No, no, no, no, no. We have video over a period of three months, in of the same event happening on and off, at actually the same time for each light. And this is over a three-month period, not from just one person. I have it from three people. So now we will forward and go forward and do what you want, Art. And we'll either end up with Jim supplying a paper from the National Guard that is notarized to you that no, they did not do anything, or I'll end up getting a paper to you that says yes, we did. Then we said no comment. Then we said yes, we did again.
+No, no, no, no, no. We have video over a period of three months, in of the same event happening on and off, at actually the same time for each light. And this is over a three-month period, not from just one person. I have it from three people. So now we will forward and go forward and do what you want, Art. And we'll either end up with Jim supplying a paper from the National Guard that is notarized to you that no, they did not do anything, or I'll end up getting a paper to you that says, "Yes, we did. Then we said 'no comment.' Then we said 'yes, we did' again."
 
 [01:09:42] Art Bell:  
 Well, the major media, ABC, NBC, CNN, all of them have been going to the various military organizations, probably to the point where they're getting annoyed.

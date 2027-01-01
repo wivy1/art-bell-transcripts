@@ -452,7 +452,7 @@ Now the official Navy-
 I'm not the ultimate power level expected from HAARP.
 
 [00:32:37] William Thomas:  
-Well, yeah, but the U.S. Navy say no, no, no, no, no. We're going to do 3.6 million when this thing's up and really, really trucking. That's not quite true, because I happen to have a classified document in my hands called Technical Memorandum 195, issued October 1991. This is something that the HAARP-
+Well, yeah, but the U.S. Navy say, "No, no, no, no, no. We're going to do 3.6 million when this thing's up and really, really trucking." That's not quite true, because I happen to have a classified document in my hands called Technical Memorandum 195, issued October 1991. This is something that the HAARP-
 
 [00:33:03] Art Bell:  
 No, wait, let me stop you. Is this now a declassified document, or is it still classified?

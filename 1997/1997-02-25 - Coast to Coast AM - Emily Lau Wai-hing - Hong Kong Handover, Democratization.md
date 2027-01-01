@@ -257,7 +257,7 @@ Oh no, many of them go. They have relatives and friends. Oh, any holiday or any 
 Just make money. Do you think that a political crackdown, and there must be one in all of these areas, will stifle the ability to make money? I mean, there will be an effect if they really begin to crack down in all of these areas. The money will be squeezed, won't it?
 
 [00:31:37] Emily Lau Wai-hing:  
-Well, if you hear what some business people say, you may not, you know, think like that 100%. Because some of the business people seem to be prepared for some kind of crackdown, and then they say they also operate in some very repressive countries, including, you know, Burma and other places. So they say, big deal. I mean, if there is money to be made, I'll go there and forget about human rights. But what they do not want, of course, is uncertainty or where the society is very chaotic. That's what they don't want. But crackdown, so long as it is contained, they think they can still make money.
+Well, if you hear what some business people say, you may not, you know, think like that 100%. Because some of the business people seem to be prepared for some kind of crackdown, and then they say they also operate in some very repressive countries, including, you know, Burma and other places. So they say, "Big deal. I mean, if there is money to be made, I'll go there and forget about human rights." But what they do not want, of course, is uncertainty or where the society is very chaotic. That's what they don't want. But crackdown, so long as it is contained, they think they can still make money.
 
 [00:32:18] Art Bell:  
 What will happen to the free market now? Americans have heard it is very expensive to rent an apartment, for example, in Hong Kong. Very, very expensive.
@@ -1682,7 +1682,7 @@ Thank you. By the way, would you accept a clone to be your slave? Tell the tell 
 I think we go the way of ancient Greece.
 
 [02:27:40] Art Bell:  
-Yeah, so do I. Thank you very much. See, the audience is generally agreeing on this. They're all-all of you are being honest, and I appreciate that. I've yet to hear my first person say I wouldn't take a clone. I wouldn't be part of that. A slave? For me? No. I'm an individual. I'm an American. I'm me. I don't-I don't need a slave. I don't need anybody doing work for things for me. Not me. No, we're getting more honesty around here. I bet on the other shows, they're all decrying it. Right? I saw a survey that said eighty-I think it was 78 or 87% of the people think there ought to be a law against cloning. Wildcard line, you're on the air. Hello.
+Yeah, so do I. Thank you very much. See, the audience is generally agreeing on this. They're all-all of you are being honest, and I appreciate that. I've yet to hear my first person say, "I wouldn't take a clone. I wouldn't be part of that. A slave? For me? No. I'm an individual. I'm an American. I'm me. I don't-I don't need a slave. I don't need anybody doing work for things for me. Not me." No, we're getting more honesty around here. I bet on the other shows, they're all decrying it. Right? I saw a survey that said eighty-I think it was 78 or 87% of the people think there ought to be a law against cloning. Wildcard line, you're on the air. Hello.
 
 [02:28:26] Caller 20:  
 KQMS, Redding, California.
