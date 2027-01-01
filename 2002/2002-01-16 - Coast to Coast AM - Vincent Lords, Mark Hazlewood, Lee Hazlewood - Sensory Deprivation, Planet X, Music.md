@@ -980,7 +980,7 @@ Well, the distance that it's going to travel by this time would perhaps fall in 
 Why?
 
 [00:51:39] Mark Hazlewood:  
-Well, it's the magnetism that it that result in the greatest earth changes, and our liquid iron molten core of Earth will align to it as it passes. Pause the rotation of the Earth, and if it was passing closer, the crust, which is also magnetic but not near as magnetic, you know, layered in different directions
+Well, it's the magnetism that it- that will result in the greatest earth changes, and our liquid iron molten core of Earth will align to it as it passes. Pause the rotation of the Earth, and if it was passing closer, the crust, which is also magnetic but not near as magnetic, you know, layered in different directions
 
 [00:52:04] Art Bell:  
 Yes.

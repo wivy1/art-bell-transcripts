@@ -395,7 +395,7 @@ Good.
 So you had a lot of physicians come up to you after your presentation, or in the second portion of it, and talk with you. Did did any of them, or I guess a number of them, you said, admitted similar findings?
 
 [00:39:59] John Altshuler:  
-No. They were not involved in the animal death situation. They were simply involved in having expressed their own experiences, interpreting what I had told them about the possibility of UFO involvement, and they just simply talking about their own UFO experience, unrelated to the animal situation completely.
+No. They were not involved in the animal death situation. They were simply involved in having expressed their own experiences, interpreting what I had told them about the possibility of UFO involvement, and they just simply told me about their own UFO experience, unrelated to the animal situation completely.
 
 [00:40:22] Art Bell:  
 Well, let me jump forward a little bit and just ask you this: Have you had any experience with or looked into the human abduction aspect of this?

@@ -1325,7 +1325,7 @@ Yeah, David, you were saying it should be invisible. I don't understand why you 
 Well, when you had written me one of your letters, you had actually made the comment to me that it was so thin, and I later found on a report on NASA's website that the reason it was so thick looking was because it was there was a charged ionized gas that formed around the tether.
 
 [01:49:50] James Oberg:  
-You never saw that on NASA's website, did you?
+You never saw that on a NASA website, David. I think-
 
 [01:49:51] David B. Sereda:  
 Yeah, I know exactly where that is, and I have the report, so that's there.

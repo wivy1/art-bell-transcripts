@@ -219,7 +219,7 @@ Well, well, of course it does have something to do with it. But for the explosio
 Oh, what, what sort of rationale is it that accepts 200 men, women, and children dying so we can rush along an investigation by a matter of a couple of months? That, that's very twisted.
 
 [00:17:44] Douglas Palaschak:  
-Well, what sort of rationale is it that says kill these people because they're embarrassing my administration? And by the way, they have automatic weapons, like about 10% of the, of the people in the United- well, a percentage, a substantial portion of the people in the United States have the same sort of automatic weapons that were at Waco. So this was killing these people for no good reason. It's not like they killed somebody; they were holding somebody hostage. They were there minding their own business.
+Well, what sort of rationale is it that says kill these people because they're embarrassing my administration? And by the way, they have automatic weapons, like about 10% of the, of the people in the United- well, a percentage, a substantial portion of the people in the United States have the same sort of automatic weapons that were at Waco. So this was killing these people for no good reason. It's not like they killed somebody; they were holding somebody hostage. They were there minding their own business and exercising their Second Amendment rights.
 
 [00:18:10] Art Bell:  
 Well, Douglas, first of all, first of all, Douglas, I don't know they had automatic weapons at all. And, well-
@@ -1637,7 +1637,7 @@ Oh.
 And that is what you're saying you would do, right? Defend.
 
 [01:23:53] Douglas Palaschak:  
-That's what American soldiers do. You believe you were in the military, Art?
+That's what American soldiers do. I believe you were in the military, Art?
 
 [01:23:56] Art Bell:  
 Yes, I was.

@@ -1360,7 +1360,7 @@ Yeah, they didn't see anything,
 And the military saw nothing.
 
 [02:11:09] Mark:  
-Yeah, but they could tell by the way we were talking, by the way I was talking, that this was a serious deal. You know, and so I didn't know where to go. So that's where I started. They put us in touch with Peter, the military. They were real up front. They passed us through several people. They said, "Hey, we're not going to you know confirm or deny anything."
+Yeah, but they could tell by the way we were talking, by the way I was talking, that this was a serious deal. You know, and so I didn't know where to go. So that's where I started. They put us in touch with Peter. The military, they were real up front. They passed us through several people. They said, "Hey, we're not going to you know confirm or deny anything."
 
 [02:11:28] Art Bell:  
 Oh, did they really?

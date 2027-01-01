@@ -1251,7 +1251,7 @@ Because I don't do what was done to me.
 Oh, my.
 
 [01:16:16] Courtney Brown:  
-I'm sorry, Art. You just disagree with me, and you're making it so cynical. But the point is, do that if you want. Let your listeners make their own judge. They can hear my voice. They can know my art. I am not that way. If I get slapped, or they don't slap-
+I'm sorry, Art. You just disagree with me, and you're making it so cynical. But the point is, do that if you want. Let your listeners make their own judge. They can hear my voice. They can know my art. I am not that way. If I get slapped, I don't slap back.
 
 [01:16:28] Whitley Strieber:  
 Courtney, there is nothing cynical about what Art and I are doing at all.
@@ -1434,10 +1434,10 @@ It's a no-brainer, Courtney. It saves you.
 Look, first of all, nothing's gonna take away from the damage that is done with regard to this.
 
 [01:23:52] Art Bell:  
-Oh yes, there is. If you were to give us the name of the professor, no, I would open up.
+Oh yes, there is. If you were to give us the name of the professor-
 
-[01:23:58] Courtney Brown:  
-I disagree with you, Art.
+[01:23:57] Courtney Brown:  
+No, that would open up a- I disagree with you, Art.
 
 [01:23:58] Art Bell:  
 Not accusing him. Not accusing him, Courtney. Not accusing him. Simply giving us his name so we can go to him and find out where he got the photograph, so we can get to the little worm that perpetrated this hoax.

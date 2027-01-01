@@ -1956,7 +1956,13 @@ Oh sure.
 And so what I've done is I've backed off and I've talked about, for instance, the execrably stupid behavior that these UFOs suppose. If any of these sightings are true, the behavior described is stupid. And the whole business of Roswell, three generations of our very best people. These, if you've ever known the very best engineers and scientists, they're the most libertarian people you've ever met. They might keep something secret if there's a good reason. But like those people on United Airlines 93, they were they're Americans who believe, show me a reason.
 
 [01:46:52] Art Bell:  
-Well, this thing that flew over myself and my wife sound sound soundlessly. Soundlessly, I might add. I mean, what do you believe about that? You don't believe that we have anti-gravitic technology.
+Well, this thing that flew over myself and my wife sound sound soundlessly.
+
+[01:46:56] David Brin:  
+Now that, that I believe.
+
+[01:46:58] Art Bell:  
+Soundlessly, I might add. I mean, what do you believe about that? You don't believe that we have anti-gravitic technology.
 
 [01:47:04] David Brin:  
 I believe that there may possibly, you know, if we had anti-gravitic technology, and it was in a very early prototype phase, I believe that these engineers and scientists would be willing to keep that secret. So, if they're at a different level, my doubt about that is at a different level. It doesn't totally defy human nature, or especially American nature, to believe that the Air Force might have a fancy new technology, and that nobody's blown the whistle on it yet because they're afraid, because they're because they're a little concerned about other people getting it.

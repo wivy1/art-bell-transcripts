@@ -311,7 +311,7 @@ Yeah,
 God help us if the serial killer ever graduates.
 
 [00:28:11] Art Bell:  
-And I'm a cat lover, so I grab the proverbial shotgun. Believe me, if I latched on, I'd be doing that.
+And I'm a cat lover, so I'd grab the proverbial shotgun, believe me, if I latched on to somebody doing that kind of stuff.
 
 [00:28:17] Whitley Strieber:  
 If only you could. But I we talked. Linda talked to those cops in Austin when this after this happened. She's talked to many policemen after it's happened, and they are at their wits end. They can't find out who does nor can they really understand exactly what is done and what kind of instrument is used on these animals.

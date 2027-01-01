@@ -168,7 +168,13 @@ Of course.
 You know, and we take it for granted. The kids don't understand when I tell them, "Hey, I wasn't allowed to touch a computer when I was working in industry." What do you mean? Well, you filled out an input data sheet. Somebody key punched cards, and a girl went with a big reel of tape and the deck of cards up to the computer facility that you weren't allowed anywhere near, which used a tremendous amount of air conditioning equipment because it was vacuum tubes and stuff like that. And the next day or two, you got back output, but you didn't touch the computer. Come on, that's specialists. So what I'm saying is that whole world has changed enormously. Call it Moore's law, whatever you want to call it, but the capability of straight photography, if you will, funny way to put it, has changed drastically. And remember, the last Apollo flight was what, 1972? Can you imagine how much things have changed since then?
 
 [00:24:16] Art Bell:  
-So I can, but there's a basic thing that we're working with here. One of you is saying these pictures are all fake, and Stanton, you seem to be saying, well, maybe they're touched up a little bit, but they're the real thing taken on the moon. And there's a well, even a lot. It's a pretty damn big deal, in my opinion. Either those are real photographs of what we did that changed the world, or they're not.
+So I can, but there's a basic thing that we're working with here. One of you is saying these pictures are all fake, and Stanton, you seem to be saying, well, maybe they're touched up a little bit, but they're the real thing taken on the moon. And there's a-
+
+[00:24:31] Stanton Friedman:  
+Maybe they're touched up a lot!
+
+[00:24:33] Art Bell:  
+Well, even a lot. It's a pretty damn big deal, in my opinion. Either those are real photographs of what we did that changed the world, or they're not.
 
 [00:24:43] Jay Weidner:  
 They're not.
@@ -406,10 +412,10 @@ Yeah, we're not giving enough substance to whether or not you know the film on t
 Yep.
 
 [00:45:15] Art Bell:  
-I don't know what I'm going to say. It just would be. It would blow everything else away if it suddenly came out that all that was faked. Now, I've got a question for you, Jay. Remember, they would leave stuff.
+I don't know what I'm going to say. It just would be. It would blow everything else away if it suddenly came out that all that was faked. Now, I've got a question for you, Jay.
 
-[00:45:29] Stanton Friedman:  
-There is stuff on the moon that was left by astronauts. Seismographs. There were rocks that were brought back, which are certainly moon rocks and not Earth rocks.
+[00:45:27] Stanton Friedman:  
+Well, remember, we did leave stuff. There is stuff on the moon that was left by astronauts. Seismographs. There were rocks that were brought back, which are certainly moon rocks and not Earth rocks.
 
 [00:45:41] Jay Weidner:  
 Are you sure? I mean, the president of Denmark, he was given a moon rock, and now he's told that it wasn't even real. I mean, this over and over this is happening. How do we know they're really moon rocks? But by the way, I think they went to the moon, so that is really not indicative of what we're talking about. But

@@ -2720,7 +2720,7 @@ You are. Fusion has occurred. First of all, there is some fusion going on even i
 Okay, let me restate the statement. Would be that the only controlled fusion is in a star.
 
 [03:45:57] Eugene Mallove:  
-No, that's not true either.
+No, that's not true anymore.
 
 [03:45:59] George Noory:  
 I bet he shoots that one down too.

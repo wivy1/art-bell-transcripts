@@ -554,7 +554,7 @@ That's accurate.
 How did he- how did he die, Art?
 
 [00:45:52] Art Bell:  
-Massive heart attack, they say. When he was. Let me tell you a little personal story. All right? I think it's all right. A very good friend of mine, his name is John Pye. Probably one of my closer friends here in Pahrump. Was in Vietnam. He was in, and they have documented this already. Just about every area where Agent Orange was sprayed, he died of we now know the coroner's report says a cerebral hemorrhage. A few days ago, it took me pretty low. His doctor, well, let me backtrack a little bit. He had been having big time trouble with rashes on him, which would then turn black, and the skin would literally fall off. His doctor, following his demise, said to his wife that she should pursue this with every available option she has. And by pursuing it, the doctor obviously meant that he felt that this death was related to some toxin acquired in Vietnam. He also he had been at my house. That's how close we were. He was at my house the day before he died. The picture of health, you know, the usual story. Vibrant, probably hadn't looked better in a long time. Found dead on his couch the following day, a few days ago.
+Massive heart attack, they say. When he was. Let me tell you a little personal story. All right? I think it's all right. A very good friend of mine, his name is John Pye. Probably one of my closer friends here in Pahrump, Nevada, was in Vietnam. He was in - and they have documented this already - just about every area where Agent Orange was sprayed. He died of, we now know, the coroner's report says, a cerebral hemorrhage a few days ago. It took me pretty low. His doctor, well, let me backtrack a little bit. He had been having big time trouble with rashes on him, which would then turn black, and the skin would literally fall off. His doctor, following his demise, said to his wife that she should pursue this with every available option she has. And by pursuing it, the doctor obviously meant that he felt that this death was related to some toxin acquired in Vietnam. He also he had been at my house. That's how close we were. He was at my house the day before he died. The picture of health, you know, the usual story. Vibrant, probably hadn't looked better in a long time. Found dead on his couch the following day, a few days ago.
 
 [00:48:03] William Thomas:  
 Makes me glad I'm a Canadian citizen living remotely. Of course, we always like to say, Art, that if we're truly effective, they're going to come after us someday. If they don't, I guess we're not that effective.
@@ -593,7 +593,7 @@ Yes.
 That's known worldwide. Have you said these kinds of things in the Toronto Star?
 
 [00:49:38] William Thomas:  
-I haven't in the Toronto Star, but I've said some foul things about the Gulf Eco War and biological war and Gulf War illness in the Globe and Mail. That's our national paper. That's Canada's New York Times.
+I haven't in the Toronto Star, but I've said some far-out things about the Gulf Eco War and biological war and Gulf War illness in the Globe and Mail. That's our national paper. That's Canada's New York Times.
 
 [00:49:51] Art Bell:  
 Sure.

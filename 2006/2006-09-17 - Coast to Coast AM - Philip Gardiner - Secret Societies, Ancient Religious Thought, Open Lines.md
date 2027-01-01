@@ -1540,7 +1540,7 @@ Oh, sir, that's rubbish. Capitalism doesn't mean aggression and conflict. It mea
 Well, okay. From your perspective, there is a difference. From my perspective, capitalism means aggression and conflict, especially if you live on the top. We call the top, you know, people with a lot of money, or corporations with a lot of money, or we call it the government.
 
 [02:18:24] Art Bell:  
-Okay, I've got it. Listen, I'm at a break point. Hold tight. I'll bring you back. This is Coast to Coast AM from Manila, the Philippines. Indeed, capitalism, aggression, conflict, inherently evil. No, it's competition. It has elements, I suppose, of aggression and perhaps conflict, though it doesn't have to be there. Certainly, aggression is part of it, but capitalism is not inherently evil. Remember, there's that free will is a bitch thing. All right, we'll be right back.
+Okay, I've got it. Listen, I'm at a break point. Hold tight. I'll bring you back. This is Coast to Coast AM from Manila, the Philippines. Indeed, capitalism, aggression, conflict, inherently evil? No, it's competition. It has elements, I suppose, of aggression and perhaps conflict, though it doesn't have to be there. Certainly, aggression is part of it, but capitalism is not inherently evil. Remember, there's that free will is a bitch thing. All right, we'll be right back.
 
 [02:19:18] Art Bell:  
 So Kenny, it's not the economic system that's at fault here or producing all that behavior. It's just the capitalism is just simply a big playground where free will has its way.
