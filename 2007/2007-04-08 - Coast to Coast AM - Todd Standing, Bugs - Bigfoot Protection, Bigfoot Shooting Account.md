@@ -1643,13 +1643,19 @@ Yeah.
 We weren't out there joy killing anything. We thought this was a bear. A bear will bring money. That's why we shot it. The second one I shot, the female, I shot out of self-defense because I promise you, had I not shot her, she would have killed me.
 
 [02:11:51] Todd Standing:  
-Yeah, and I believe that absolutely. I think-
+Yeah, and I believe that absolutely. I think, you know, at that point-
 
 [02:11:53] Art Bell:  
-Was she making moves? You say she would have killed you. She was?
+Was she making- Was she making moves? You say she would have killed you.
 
-[02:12:02] Bugs:  
-This one was laying, and she was up close to its head. He was laying toward the north under these plum thickets, and when I got within about 15 feet, she seen me. I seen her. She got up and was fixing to come toward me when I fired my first round. Art.
+[02:12:00] Bugs:  
+Yes.
+
+[02:12:01] Art Bell:  
+What brought tha-
+
+[02:12:01] Bugs:  
+She was- This one was laying, and she was up close to its head. He was laying toward the north under these plum thickets, and when I got within about 15 feet, she seen me. I seen her. She got up and was fixing to come toward me when I fired my first round. Art.
 
 [02:12:17] Art Bell:  
 Yeah.

@@ -428,13 +428,22 @@ That is correct. Those people that killed-what about the people that killed Weav
 There is, sir, a district attorney in Idaho presently investigating and considering pressing charges.
 
 [00:28:17] Caller 4:  
-They will have to-they will have to change a law to make it able to prosecute those people. Those people cannot be prosecuted by the state government because they were working for the federal government and they killed a woman and they killed a baby. The people in Waco killed innocent women and children.
+They will have to-they will have to change a law to make it able to prosecute those people.
+
+[00:28:21] Art Bell:  
+Yes.
+
+[00:28:21] Caller 4:  
+Those people cannot be prosecuted by the state government because they were working for the federal government and they killed a woman and they killed a baby. The people in Waco killed innocent women and children.
 
 [00:28:32] Art Bell:  
 All right,
 
 [00:28:33] Caller 4:  
 And they cannot be prosecuted for what they've done.
+
+[00:28:35] Art Bell:  
+Caller-
 
 [00:28:35] Douglas Palaschak:  
 There's a question whether the Federal Tort Claims Act permits prosecution. I'm not really sure about that. But even if the prosecution is permitted under law, for example, under 42 United States Code § 1983, you can prosecute in federal court for violation of your constitutional rights under color of state law. That's not, of course, what happened here.
@@ -808,6 +817,12 @@ Then you've got to walk into that courtroom knowing that you're defending a murd
 [00:48:40] Douglas Palaschak:  
 Here's how I deal with that, Art. I have never been in that situation. First of all, I never ask my clients if they did it or not, unless I really need to know for some reason. The question isn't whether they did it or not. The question is, what can they prove in court? And furthermore-
 
+[00:48:56] Art Bell:  
+God.
+
+[00:48:56] Douglas Palaschak:  
+Um, you may be-
+
 [00:48:58] Art Bell:  
 But no, that isn't the only question, Douglas.
 
@@ -815,7 +830,13 @@ But no, that isn't the only question, Douglas.
 I don't-
 
 [00:49:00] Art Bell:  
-Look. I set up the scenario. Live with what I set up. I said he sits in your office, attorney-client privilege, and says, "Hey, bud, I did do it."
+Look. I set up the scenario. Live with what I set up. I s-
+
+[00:49:03] Douglas Palaschak:  
+Okay.
+
+[00:49:04] Art Bell:  
+I said he sits in your office, attorney-client privilege, and says, "Hey, bud, I did do it."
 
 [00:49:10] Douglas Palaschak:  
 Well, I would want to know what is it that he did. I have rejected cases before for just mundane things that I just don't feel right with.

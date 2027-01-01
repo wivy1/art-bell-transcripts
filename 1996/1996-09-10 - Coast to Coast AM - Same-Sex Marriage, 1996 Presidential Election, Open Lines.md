@@ -673,7 +673,7 @@ I didn't, I didn't, I didn't say that. I said I don't think he's going to win.
 Right, that's what I'm saying. But if you keep saying, "Well, I think he's going to win," I think he's going to win. Maybe it'll subliminally get the people out there.
 
 [00:56:22] Art Bell:  
-Yeah, but, but that's bull because that isn't what I think.
+But that- yeah, but, but that's bull because that isn't what I think.
 
 [00:56:25] Caller 10 (Stewart):  
 Well,
@@ -2659,7 +2659,7 @@ Thank you, Sandy. No, if homosexuality was sanctioned in the sense that marriage
 This is for all the people and all the flooding. Be careful out there.
 
 [03:01:14] Art Bell:  
-Like a new moon, but I can use my imagination. Leave me. The stars out there are bright, and the merciful end to this soon. My God, this is hard.
+Actually, it's more like a new moon, but I can use my imagination, and believe me, the stars out there are bright, and the merciful end to this soon. My God, this is hard.
 
 [03:01:29] Art Bell:  
 However, interesting.

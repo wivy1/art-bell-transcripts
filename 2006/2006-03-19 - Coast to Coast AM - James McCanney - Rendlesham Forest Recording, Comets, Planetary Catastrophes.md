@@ -111,7 +111,13 @@ And that show on 60 Minutes tonight was just phenomenal.
 Are you beginning? Are you beginning now, sir, to see what I've been trying to say?
 
 [00:09:38] Caller 3 (Rick):  
-Well, Art, I've been listening to your program for many, many years, and the alarm bells are starting to go off. I listen to the BBC World News all the time on public radio, and they're talking about it in Europe like nothing else.
+Well, Art, I've been listening to your program for many, many years, and the alarm bells are starting to go off. I listen to the BBC World News all the time on public radio.
+
+[00:09:49] Art Bell:  
+Right.
+
+[00:09:49] Caller 3 (Rick):  
+And they're talking about it in Europe like nothing else.
 
 [00:09:52] Art Bell:  
 I know.
@@ -186,10 +192,10 @@ Yes.
 But I don't think this is really new. You know that the story is being rewritten. What we're getting is
 
 [00:12:08] Art Bell:  
-Well, what's new is the fact that it's being rewritten on that scale, on the kind of scale that makes you know take something that they're saying, the scientists are saying is, and they're saying, well, not really. No, it isn't. It could be, or it might be, or insufficient data, or whatever it is they added to change the meaning of the science reports. That's
+Well, what's new is the fact that it's being rewritten on that scale, on the kind of scale that makes you know take something that they're saying, the scientists are saying is, and they're saying, well, not really. No, it isn't. It could be, or it might be, or insufficient data, or whatever it is they added to change the meaning of the science reports.
 
 [00:12:32] Caller 4 (David):  
-Right.
+That's right.
 
 [00:12:33] Art Bell:  
 What kind of idiots are we? I mean, we're just idiots.
@@ -1136,7 +1142,7 @@ Once again, it comes down from all the nations of the world. In fact, just looki
 There had to be, James. Otherwise, how would you have these pyramids all over the globe?
 
 [01:02:51] James McCanney:  
-Oh yeah, and you find pyramids in Tikal or whatever that are just like the ones in -
+Oh yeah, and you find pyramids in Tikal or whatever that are just like the ones in- in Southeast Asia.
 
 [01:02:56] Art Bell:  
 Oh yeah, all over the place, all over the place, and so the world was that you can't just get by that. The world was in communication.
@@ -1982,10 +1988,16 @@ And that's the best way to get to my site. So you get to the correct location, a
 Yeah, but there- see, there's people like out on the road and stuff like that, and they might go there after the link. So, that said, if they wanted to get to you and they went to Google and wanted to have you come up, what would they put in?
 
 [01:53:28] James McCanney:  
-Put J M McCanney, M C C A N N E Y, and I'm the top one that comes up, and all those misinformation sites of bad mouthing me come up right underneath me. So pick the top one.
+Put J M McCanney, M C C A N N E Y, and I'm the top one that comes up, and all those misinformation sites of bad mouthing me come up right underneath me. So -
+
+[01:53:45] Art Bell:  
+Okay.
+
+[01:53:45] James McCanney:  
+Pick the top one. That'll be my web-
 
 [01:53:46] Art Bell:  
-All right. So you mean there's actually sites that bad mouth you?
+All right. So you mean there's, there's actually sites that bad mouth you?
 
 [01:53:49] James McCanney:  
 Oh yes.
@@ -2333,10 +2345,10 @@ And they never went up that far again.
 Fluorescing eyebrows is very concerning.
 
 [02:07:38] James McCanney:  
-Yeah, and the shuttle itself was fluorescing. They call it the term is shuttle glow. So in the very early trips up there, they experienced what they call shuttle glow, which actually is an electrical discharge.
+Yeah, and the shuttle itself was fluorescing. They call it the term is shuttle glow. So in the very early trips up there, they experienced what they call shuttle glow, which actually is an electrical discharge of the shuttle itself.
 
 [02:07:52] Art Bell:  
-Oh, I, as an astronaut, I'd probably be willing to put up with the shuttle glowing, but I would draw the line at my eyebrows.
+Well, I, I'd pr- as an astronaut, I'd probably be willing to put up with the shuttle glowing, but I would draw the line at my eyebrows.
 
 [02:07:58] James McCanney:  
 Eyebrows glowing, and you can read the guy's book next to you with your eyebrows glowing.

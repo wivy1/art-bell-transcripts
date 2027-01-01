@@ -1537,10 +1537,10 @@ Yeah, you made the point earlier. All we've seen is stock footage, no new footag
 Yeah, well,
 
 [02:30:09] Art Bell:  
-Gotta have pictures.
+Gotta have pictures. Right?
 
 [02:30:11] Caller 8:  
-Right. The U.S. government's just nuts for sending these people down there.
+The U.S. government's just nuts for sending these people down there.
 
 [02:30:15] Art Bell:  
 Well, yeah, but the CDC is going in with spacesuits now. I doubt that NBC, CBS, and so forth and so on are going in with spacesuits. They're going in with cameras.

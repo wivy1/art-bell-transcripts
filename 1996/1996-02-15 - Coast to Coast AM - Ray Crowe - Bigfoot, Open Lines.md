@@ -192,7 +192,7 @@ All right. Well, what about this? What you alluded to the fact that Bigfoot migh
 Okay, now my personal opinion, and there's lots and lots of people that disagree with this. Doctor Krantz, in particular, I think it's an early man, and I'm going for a relic Homo erectus, and I have a lot of reasons for that.
 
 [00:17:58] Art Bell:  
-A relic. Wait, wait. A Homo erectus.
+A relic. Wait, wait. A relic Homo erectus.
 
 [00:18:01] Ray Crowe:  
 Yes, it's something that they were disappeared from our scene half a million years ago, and scientists believe they're extinct. And but there's a lot of us that believe. Well, there's always a few of them hanging around still in the Caucasus Mountains in Asia, even in Europe.
@@ -249,10 +249,10 @@ We're going back to Ray Crowe, who is the director of the Western Bigfoot Societ
 Well, I think he can put a suit on him probably, and he would probably get by as long as nobody spoke to him. I don't think they have an oral language like we do. Their throats, I don't think, are built for it. But yes, I think he can put a hat on and a suit and a tie, and he can walk down the street if he was all shaved, clean shaved. But that just gets a wet bit away from.
 
 [00:25:25] Art Bell:  
-Well, it does.
+Well, it does, but I was just trying to find out how-
 
 [00:25:26] Ray Crowe:  
-But I was just trying to find out. Yeah, like for instance, you know, I say they're a man, but that's like a deer and elk are in the same family of animals, right? But they're completely different. They have different habits, and they do different things, and they have different languages between them, whatever. The same is like with early humans and ourselves. You know, we're not. We couldn't. I don't think we could breed. That's not for sure yet. But and what I'm trying to make you see is there is a big distinction. And the thing I'd mentioned to you before about what I was talking about was in Skamania County in the state of Washington, it's against the law to kill a Bigfoot. And the reason they enacted that law was to keep people from running up all around in the woods with guns and so forth, but it's sort of been picked up as something that should be applied everywhere in the country. But to put this to a test once, we thought it'd be fun. We went to Carson, Washington, to the Bigfoot Campground, and we had a meeting. This is last August, and our meeting was a mock trial. And actual brunt of the whole thing was that the law reads that if the thing is an ape, and you convince the coroner that it's an ape, then it's only a gross misdemeanor to kill one. But if it is indeed proved to be human, then you're going to be bound over for murder. And so we had one of our members, Mr. Larry Lund, who's probably listening in, volunteered to be the killer, and we got a stuffed gorilla costume and put it in the costume, and a bagpiper piped it in, and the police brought him in in handcuffs. We had a local sheriff was in on it, and we had, as a matter of fact, we had three judges show up.
+Yeah, like for instance, you know, I say they're a man, but that's like a deer and elk are in the same family of animals, right? But they're completely different. They have different habits, and they do different things, and they have different languages between them, whatever. The same is like with early humans and ourselves. You know, we're not. We couldn't. I don't think we could breed. That's not for sure yet. But and what I'm trying to make you see is there is a big distinction. And the thing I'd mentioned to you before about what I was talking about was in Skamania County in the state of Washington, it's against the law to kill a Bigfoot. And the reason they enacted that law was to keep people from running up all around in the woods with guns and so forth, but it's sort of been picked up as something that should be applied everywhere in the country. But to put this to a test once, we thought it'd be fun. We went to Carson, Washington, to the Bigfoot Campground, and we had a meeting. This is last August, and our meeting was a mock trial. And actual brunt of the whole thing was that the law reads that if the thing is an ape, and you convince the coroner that it's an ape, then it's only a gross misdemeanor to kill one. But if it is indeed proved to be human, then you're going to be bound over for murder. And so we had one of our members, Mr. Larry Lund, who's probably listening in, volunteered to be the killer, and we got a stuffed gorilla costume and put it in the costume, and a bagpiper piped it in, and the police brought him in in handcuffs. We had a local sheriff was in on it, and we had, as a matter of fact, we had three judges show up.
 
 [00:27:20] Art Bell:  
 Wow, that's kind of like a- it's kind of like the modern version of the Scopes trial, almost, isn't it?
@@ -709,10 +709,10 @@ There are some people that have died of AIDS-like things, but the massive number
 But many people that have the virus never get sick.
 
 [01:20:25] Art Bell:  
-My my attitude: there are some that have not. My attitude is that drugs, as Duesberg has suggested, other lifestyle things. If you have this virus, probably come and get you much easier. In other words, if your immune system is already depressed, and you do things that depress your immune system even further, then you're probably going to die a lot faster. Whereas if you suddenly resurrect everything and stop the drugs and begin a good lifestyle and eat properly and get nutrition and exercise, blah blah blah blah. Then you can forestall the slow slide inevitable of the immune system. Makes sense.
+My my attitude: there are some that have not. My attitude is that drugs, as Duesberg has suggested, other lifestyle things. If you have this virus, probably come and get you much easier. In other words, if your immune system is already depressed, and you do things that depress your immune system even further, then you're probably going to die a lot faster. Whereas if you suddenly resurrect everything and stop the drugs and begin a good lifestyle and eat properly and get nutrition and exercise, blah blah blah blah. Then you can forestall the slow slide inevitable of the immune system. Make sense?
 
 [01:21:10] Caller 3:  
-I think it very well could be a variety of factors, but I want to, you know, I want to keep people from being too fearful of, you know, about having a normal relationships and a normal sex life, because at least so far, I don't know about this type E, but when you look at the statistical evidence of people don't don't get AIDS from casual sex, and I think you you do a lot that you do a lot better by being as you said, not not doing drugs, staying away from mainstream medicine. It's I think a lot of times people are getting sick not from AIDS but from the AIDS drugs like AZT and so on and, you know-
+I, I think it very well could be a variety of factors, but I want to, you know, I want to keep people from being too fearful of, you know, about having a normal relationships and a normal sex life, because at least so far, I don't know about this type E, but when you look at the statistical evidence of people don't don't get AIDS from casual sex, and I think you you do a lot that you do a lot better by being as you said, not not doing drugs, staying away from mainstream medicine. It's I think a lot of times people are getting sick not from AIDS but from the AIDS drugs like AZT and so on and, you know-
 
 [01:21:55] Art Bell:  
 All right. Well, that's also, thank you, Dr. Duesberg's argument, and I buy into that one too. I'm not a big fan of AZT. AZT, according to Dr. Duesberg, is as much killer as AIDS, and he feels that AZT, when taken by somebody with a weakened immune system, shows a quick spike in T cell count and then a very very quick downturn, and that AZT itself murders the immune system. Very controversial position, but it may well be the case. The immune system is something that tries to muster its defenses against whatever assault is underway, and so AZT itself, according to the doctor, assaults the immune system, producing a temporary spike or fight, which is then quickly overcome by both AZT and whatever effect there may be of AIDS. Doctor Duesberg probably wouldn't even include that, and the patient is killed. Now I have no way of knowing if that is true. It's a great debate in the scientific community. However, I think you're well to make note of this apparent new strain of AIDS that is predominantly heterosexual, AIDS continues to change constantly, and we better keep after it, or one of these changes is going to be a change we're not going to like one bit. That's my attitude about it.
@@ -1007,7 +1007,13 @@ Oh, I'm always open for that.
 First thing I want to say is that boy, you can really tell that that Pat has him scared. He's got all the liberals scared, and I was actually informed probably about a week ago that this news was going to come out this week by on a local talk show by one of our representatives down there in Washington.
 
 [01:43:24] Art Bell:  
-Look, I'm telling you, it's only the beginning. Oh, sure. Everybody knew it. Pat has a long paper, or more likely, audio clip trail behind him, and they're going to dredge it all up and beat him to death.
+Look, I'm telling you, it's only the beginning.
+
+[01:43:26] Caller 8 (Duke):  
+Oh, sure.
+
+[01:43:26] Art Bell:  
+Everybody knew it. Pat has a long paper, or more likely, audio clip trail behind him, and they're going to dredge it all up and beat him to death.
 
 [01:43:36] Caller 8 (Duke):  
 The thing to remember, though, is that Pat also knew it was going to come, and I think that this is what I have to say about it. I think it's great that it's coming out now, and I only pray and hope that Pat can still win the nomination with all this out. Because if he does, well, that's only going to hurt the White House because the liberal Trump card has already been laid.
@@ -1248,7 +1254,7 @@ Yeah, they will kill them on sight if you're.
 What? What?
 
 [01:59:10] Caller 11 (Tony):  
-They will shoot them on sight if a police officer were to pull you over and you have a pit bull.
+They will- they will shoot them on sight if a police officer were to pull you over and you have a pit bull.
 
 [01:59:15] Art Bell:  
 They shoot it.
@@ -1425,10 +1431,16 @@ Well, the some of the stuff that they put on Nightline tonight, and I was very d
 Well, all right. Was the substance of the program in the end? Did it show that Pratt had interest connections with Aryan Nations or Ku Klux Klan or whoever?
 
 [02:07:28] Caller 13 (Mark):  
-Okay, not not that he was actually, not that he was forwardly and openly supporting endorsing their position. But let me tell you something. This they showed this guy at some of these conventions and different things. Right. Right. Hey, when when you go to these, especially when you're in like the spike training and some of these things that are going on around here, these yeah,
+Okay, not not that he was actually, not that he was forwardly and openly supporting endorsing their position. But let me tell you something. This they showed this guy at some of these conventions and different things, and-
+
+[02:07:43] Art Bell:  
+Right. Right.
+
+[02:07:44] Caller 13 (Mark):  
+Hey, when when you go to these, especially when you're in like the spike training and some of these things that are going on around here, these-
 
 [02:07:51] Art Bell:  
-I know
+Yeah, I know.
 
 [02:07:51] Caller 13 (Mark):  
 Seminars.
@@ -1583,10 +1595,16 @@ I'm fine.
 Yeah, I was calling about the.
 
 [02:17:30] Art Bell:  
-Actually, I'm not. I'm coming down with a terrible cold now. Are you?
+Actually, I'm not. I'm coming down with a terrible cold, now that you mention it.
 
 [02:17:32] Caller 16:  
-Yeah, I'm a first-time caller. I'm kind of nervous, and I like your show a lot. I, you know, got your book and your newsletter. I was calling about the the Republicans. Is if ever there were a vulnerable president, Clinton would be the one. I just I don't know. It's not that there aren't. I'm kind of nervous here.
+Are you?
+
+[02:17:33] Art Bell:  
+Want an honest answer?
+
+[02:17:33] Caller 16:  
+Yeah, I'm, I'm a first-time caller. I'm kind of nervous, and I like your show a lot. I, you know, got your book and your newsletter. I was calling about the the Republicans. Is if ever there were a vulnerable president, Clinton would be the one. I just I don't know. It's not that there aren't. I'm kind of nervous here.
 
 [02:17:59] Art Bell:  
 Well, just say what you want to say.
@@ -2051,13 +2069,28 @@ I know.
 Believe that. Anyway, what does the word "consummate" mean to you just off the top of your head, in terms of an English meaning, not necessarily regarding marriage?
 
 [02:36:04] Art Bell:  
-To to seal to. That's the best I can come up with for the moment. To seal to to seal a bargain, to seal a relationship.
+To to seal to. That's the best I can come up with for the moment.
+
+[02:36:16] Caller 22 (Mike):  
+Okay.
+
+[02:36:16] Art Bell:  
+To seal to to seal a bargain, to seal a relationship.
 
 [02:36:20] Caller 22 (Mike):  
-Cement, you know, make make solid something like that.
+Cement, you know,
+
+[02:36:21] Art Bell:  
+Cement.
 
 [02:36:21] Caller 22 (Mike):  
-Yeah. Okay. Okay. I was going to suggest a domestic partnership change in the law, such that responsibility for children, responsibility for other family members, would somewhat be separated from two people who just wanted to live together, and it would solve, I think, a whole lot of controversy over the tax code and over, let's say, special privileges, special classes, special categories of. Well,
+Make, make solid, something like that.
+
+[02:36:22] Art Bell:  
+Okay. Yeah, okay.
+
+[02:36:23] Caller 22 (Mike):  
+Okay. I was going to suggest a domestic partnership change in the law, such that responsibility for children, responsibility for other family members, would somewhat be separated from two people who just wanted to live together, and it would solve, I think, a whole lot of controversy over the tax code and over, let's say, special privileges, special classes, special categories of. Well,
 
 [02:36:55] Art Bell:  
 Right now, right now, with our present tax code the way it is, there's actually a penalty to the partnership that we have that we call marriage, heterosexual marriage.
@@ -2357,7 +2390,13 @@ And had an after-death experience.
 That's right.
 
 [02:48:23] Caller 25 (Vern):  
-He mentioned that he had had CIA connections, worked with some agency. Yeah. You asked him the question: had he killed anyone?
+He mentioned that he had had CIA connection, worked with some agency.
+
+[02:48:28] Art Bell:  
+Yeah.
+
+[02:48:28] Caller 25 (Vern):  
+You asked him the question: had he killed anyone?
 
 [02:48:31] Art Bell:  
 Yes.
@@ -2366,7 +2405,7 @@ Yes.
 He said yes.
 
 [02:48:32] Art Bell:  
-I recall, yes.
+That I recall, yes.
 
 [02:48:33] Caller 25 (Vern):  
 Yes. And sometimes when these actions are taken, they misdirect so that it's never known who really did the killing. They try and cause these agencies do us to assume it's other than their involvement.

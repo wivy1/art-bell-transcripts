@@ -558,7 +558,13 @@ Ah, satanic sins. The first one you will not be surprised to know. The first one
 A lot of those sinners out there.
 
 [01:03:12] Blanche Barton:  
-Yeah, and the second one is pretentiousness, empty posturing. It's very irritating, and we, you know, Anton LaVey always had the idea that if you're a satanic priest, you should be able to take the garbage out. You know, you have to be able to come up with the goods ultimately, and he, you know, that's what made his philosophy so strong. What makes his philosophy so strong? Because he was a very genuine person. Whenever he would start, when he'd have someone come over, a lot of times they'd want to talk about Satanism. He didn't want to talk about Satanism all the time. He'd want to talk about old movies or cars or guns or music or characters, and you know, people were not disappointed because he was a wonderful raconteur and a fabulous musician. So if you were treated to an evening of music with him, you'd walk away very happily. But he would say these things, and when he sounded a little bit pompous or pontifical or as he perceived himself to be taking himself too seriously, he'd undercut it with a joke. He had a whole repertoire of jokes, and that was one of the books that I wish he had been able to put together before he passed away was a book of satanic parables, which would have been all of his favorite jokes.
+Yeah, and the second one is pretentiousness.
+
+[01:03:15] Art Bell:  
+Okay.
+
+[01:03:15] Blanche Barton:  
+Empty posturing. It's very irritating, and we, you know, Anton LaVey always had the idea that if you're a satanic priest, you should be able to take the garbage out. You know, you have to be able to come up with the goods ultimately, and he, you know, that's what made his philosophy so strong. What makes his philosophy so strong? Because he was a very genuine person. Whenever he would start, when he'd have someone come over, a lot of times they'd want to talk about Satanism. He didn't want to talk about Satanism all the time. He'd want to talk about old movies or cars or guns or music or characters, and you know, people were not disappointed because he was a wonderful raconteur and a fabulous musician. So if you were treated to an evening of music with him, you'd walk away very happily. But he would say these things, and when he sounded a little bit pompous or pontifical or as he perceived himself to be taking himself too seriously, he'd undercut it with a joke. He had a whole repertoire of jokes, and that was one of the books that I wish he had been able to put together before he passed away was a book of satanic parables, which would have been all of his favorite jokes.
 
 [01:04:26] Art Bell:  
 Okay, while we're on that subject, and I want more sins, but while we're on the subject, it now has been 50 years since the Church of Satan began, and 20 years since Anton died in '97. So, an obvious question is, how's the Church doing without Anton?
@@ -1195,7 +1201,7 @@ Thank you.
 I was curious. I had just watched Devil's Rain that Anton had been in.
 
 [01:53:27] Blanche Barton:  
-Yes.
+Yes. Classic.
 
 [01:53:27] Caller 10 (Trey):  
 And I was wondering if you could tell us about his experiences with Ken Anger and Hollywood.

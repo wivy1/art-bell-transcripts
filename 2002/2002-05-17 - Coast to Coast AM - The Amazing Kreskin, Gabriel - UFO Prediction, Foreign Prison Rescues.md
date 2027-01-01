@@ -17,16 +17,22 @@ Well, good to talk to you, Art. You know, everywhere I go, and I mean this quite
 So, in other words, wait a minute. Let me interrupt for just one second. So, in other words, Kreskin, you're going to be here through the majority of the prediction period.
 
 [00:04:49] The Amazing Kreskin:  
-Yeah. And the irony of it is that as a matter of fact, what I was saying, by the way, is that after the show tonight at the Silverton, people I was doing autographs, saying, "We're leaving. We're hurrying to get to a radio at ten o'clock." Actually, when I made this prediction in March, I wasn't scheduled to be here. I didn't even know I was going to be. It wasn't part of any itinerary. I was touring Canada, and I was in Ontario, and I, it's a beautiful country if you've been there, and different concert each night, and these were two-and-a-half-hour performances, and a story broke which you may have discussed, but it was a very fascinating news piece. Some researchers had come to the conclusion that in the past year in Canada, this is as of last March, that there were 42% increase in sightings of UFOs in the country.
+Yeah. And the irony of it is that as a matter of fact, what I was saying, by the way, is that after the show tonight at the Silverton, people I was doing autographs, saying, "We're leaving. We're hurrying to get to a radio at ten o'clock." Actually, when I made this prediction in March, I wasn't scheduled to be here. I didn't even know I was going to be. It wasn't part of any itinerary. I was touring Canada, and I was in Ontario, and I, it's a beautiful country if you've been there, and different concert each night, and these were two-and-a-half-hour performances, and a story broke which you may have discussed, but it was a very fascinating news piece. Some researchers had come to the conclusion that in the past year in Canada, this is as of last March, that there were 42% increase in sightings of UFOs in the country. I- I guess-
 
 [00:05:44] Art Bell:  
-I guess that was in Canada. Yeah, I was all over that story.
+I- that was in Canada. Yeah, I was all over that story.
 
 [00:05:47] The Amazing Kreskin:  
-Yeah, of course, it was interesting, and then and the press came to me. The reason they had come is that two years a year and a half ago, the Learning Channel, you know, the cable channel here in the States,
+Yeah, and-
 
-[00:05:59] Art Bell:  
-Yes,
+[00:05:48] Art Bell:  
+Of course.
+
+[00:05:48] The Amazing Kreskin:  
+And then it was interesting, and then and the press came to me. The reason they had come is that two years a year and a half ago, the Learning Channel, you know, the cable channel here in the States,
+
+[00:05:58] Art Bell:  
+Yes, all right. Yes.
 
 [00:05:59] The Amazing Kreskin:  
 Did one week of documentary, one hour each week night on UFOs, and they had me as one of the consultants for the first and second night to kind of comment on the what my thoughts were regarding the abduction stories, and they just wanted a different viewpoint.
@@ -2210,13 +2216,13 @@ So they weren't trying to steal. They didn't want the assets.
 No, they just wanted to kill. They just wanted to take care of it. Maybe they wanted his land. Maybe if he doesn't have any more cattle, he doesn't have any more land.
 
 [01:43:51] Art Bell:  
-That's true. That's absolutely true.
+That's true. That's absolutely true. So-
 
 [01:43:53] Gabriel:  
-You'd be surprised how quickly those people turn tail when their guys start dropping like flies for no reason.
+You'd be surprised how quickly those people turn tail when their guys start dropping like flies for no reason. Boom.
 
 [01:44:02] Art Bell:  
-Boom. No, I wouldn't be surprised. So you take a team of what? Snipers with you?
+No, I wouldn't be surprised. So you take a team of what? Snipers with you?
 
 [01:44:07] Gabriel:  
 I take a team of individuals on every team. You have certain people that perform certain operations,
@@ -2324,16 +2330,16 @@ A bolt cutter, yeah, that would do it,
 Or something to that effect.
 
 [01:53:16] Art Bell:  
-So get creative. Most people, probably 99% of everybody in the situation with a bolt cutter over a part of their body,
+So get creative. Most people, probably 99% of everybody in the situation with a bolt cutter over a part of their body, they're going to-
 
 [01:53:27] Gabriel:  
 Particular anatomy.
 
 [01:53:28] Art Bell:  
-They're going to.
+They're going to- Oh.
 
 [01:53:32] Gabriel:  
-Oh. You always got to go for the gusto.
+You always got to go for the gusto.
 
 [01:53:34] Art Bell:  
 So yeah, that would be so. A very high percentage of the people presented with that situation talk big time.
@@ -3846,6 +3852,9 @@ Well, I'm from San Francisco, California.
 
 [02:50:12] Art Bell:  
 San. All right.
+
+[02:50:13] Caller 10:  
+Yeah.
 
 [02:50:13] Gabriel:  
 Dangerous area right now with the earthquakes.

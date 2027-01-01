@@ -2903,7 +2903,7 @@ Listening to this same station.
 Yes.
 
 [02:21:23] Caller 21:  
-Anyway, my first of all, I want to say I really appreciate your program for the same reason that I enjoy Gene Roddenberry and Rod Serling because you don't insult my intelligence. Give me something to think about.
+Anyway, my first of all, I want to say I really appreciate your program for the same reason that I enjoy Gene Roddenberry and Rod Serling because you don't- you don't insult my intelligence. You give me something to think about.
 
 [02:21:35] Art Bell:  
 Thank you.
@@ -2933,13 +2933,19 @@ Right, and you can start a whole identity from someone approximately the same ag
 Preferably the same sex too.
 
 [02:22:28] Caller 21:  
-Yeah, well, that yeah, that would help. Unless you really want to change yours.
+Yeah, well, that yeah, that would help.
+
+[02:22:30] Edmund Pankau:  
+Yeah.
+
+[02:22:31] Caller 21:  
+Unless you really want to change yours. But-
 
 [02:22:32] Edmund Pankau:  
-Right, if you really want to try something.
+Right, if you really want to try something different, yeah.
 
-[02:22:33] Caller 21:  
-But anyway, I just you know wonder if I know that this is another way of doing it rather than everybody moving to Belize.
+[02:22:35] Caller 21:  
+But anyway, I just you know wonder if, if- I know that this is another way of doing it rather than everybody moving to Belize.
 
 [02:22:44] Edmund Pankau:  
 Mm-hmm. Well, there's a lot of people that do just that. There's a lot of books you can buy from Paladin Press and others that teach you you know how to get a new ID and one of the time and true methods is to basically go to a graveyard at night. People are dying to get in there, and you find somebody that died, preferably someone that died before they were 16 because they never got a birth certificate or a social security card.

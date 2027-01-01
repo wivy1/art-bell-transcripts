@@ -770,7 +770,7 @@ Do you know what he's talking about?
 Yeah, he's correct. The Yucca Mountain is not ready. The nuclear industry is the only industry that was allowed to build the house before they could design the outhouse. In other words, they couldn't come up with an explanation for what to do with the waste. And the spent fuel is very dirty and much more highly radioactive than brand new fuel units. There's been crashes of trucks carrying new fuel, and just last week there was a crash in Minnesota carrying a radioactive turbine diaphragm. And or no, that that was actually the blade from the turbine crashed right into a bridge. The crash that happened with the new fuel, the driver didn't even have a driver, a valid driver's license. So, I followed a just the last year I followed a truck hauling nuclear waste down Route 81 through Harrisburg in a 55 mile an hour zone, doing 72 miles per hour. Got all the license number on the cab, the trailer, everything I could get. Stopped a sheriff, reported it to the sheriff that he needs to catch up with this trucker and bring it in, reported it to the NRC and Department of Transportation. Never did find anybody who followed up on it.
 
 [01:12:47] Art Bell:  
-Great. East of the Rockies, you're on the air with Scott Portzline. Hi.
+Mm-hmm. Great. East of the Rockies, you're on the air with Scott Portzline. Hi.
 
 [01:12:51] Caller 5 (John):  
 Yes, sir. How you doing? I'm John in Houston.
