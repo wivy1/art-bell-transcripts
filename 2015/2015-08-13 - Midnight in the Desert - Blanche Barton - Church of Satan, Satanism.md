@@ -319,13 +319,19 @@ Okay, well that's good. When a lot of people that talk that kind of talk and the
 I think that it does exist. I think magic actually does exist. I think that many things that we discuss in the paranormal world do exist, and what I don't understand is if you feel the same way, and I know you do, how can that not lead you to a curiosity about a maker, a creator, and Satan? All of those things being possible.
 
 [00:33:01] Blanche Barton:  
-Well, that is not that does not necessarily follow for me.
+Well, that is not that does not necessarily follow for me. Because the way I see the way-
 
 [00:33:07] Art Bell:  
 Why? I mean you're going down that road. How can you not continue down that road to the ultimate possible conclusion?
 
 [00:33:14] Blanche Barton:  
-Well, I don't need a maker. I don't need. I have evolution. You know, I have reason. I have rationality. I don't need a God that created me. If he did, he's an absentee landlord. And I've talked to people about this before too. I can't force myself to believe in a God that I don't believe exists. I can't force myself to believe that some guy 2,000 years ago in the Middle East, dying, if he did live, if he was an individual and he wasn't just a compilation of a bunch of supposed fulfillment of Jewish prophecy, I can't believe that he has any bearing on my life as I live and breathe today. I'm the one who controls what I'm doing now. And if I had to believe, if I really tried to believe in a God that was omnipotent and omniscient, and I could pray to, and he would pay attention to me. Each little sparrow and each little butterfly and each little, you know, grain of sand in the cosmos, he cares about. Okay, so there's such a being. How does he let happen what he lets happen? How can the fighting continue? How can all of these bad things? And of course, they say Satan. Okay.
+Well, I don't need a maker. I don't need. I have evolution. You know, I have reason. I have rationality. I don't need a God that created me. If he did, he's an absentee landlord. And I've talked to people
+
+[00:33:28] Art Bell:  
+Yeah, well-
+
+[00:33:28] Blanche Barton:  
+about this before too. I can't force myself to believe in a God that I don't believe exists. I can't force myself to believe that some guy 2,000 years ago in the Middle East, dying, if he did live, if he was an individual and he wasn't just a compilation of a bunch of supposed fulfillment of Jewish prophecy, I can't believe that he has any bearing on my life as I live and breathe today. I'm the one who controls what I'm doing now. And if I had to believe, if I really tried to believe in a God that was omnipotent and omniscient, and I could pray to, and he would pay attention to me. Each little sparrow and each little butterfly and each little, you know, grain of sand in the cosmos, he cares about. Okay, so there's such a being. How does he let happen what he lets happen? How can the fighting continue? How can all of these bad things? And of course, they say Satan. Okay.
 
 [00:34:26] Art Bell:  
 Well, no, no, no. But they or me just might say free will.
@@ -379,7 +385,7 @@ Many, many years from now, and what he was saying needed to be written down. So 
 Were they coming after him legally because of what he said he was?
 
 [00:41:04] Blanche Barton:  
-No, because of personal reasons. But of course, you remember the Satanic Panic of the mid-'80s to the '90s. A lot of early '90s. A lot of people don't may not remember, but it was an insane period of time. I mean, we had Geraldo and Sally Jessy Raphael and Oprah Winfrey with these people who were claiming to have been molested as children in satanic sacrifices and baby breeders, and they tore up a whole. Well, you know what happened in Manhattan Beach with the preschool, and yeah, the FBI finally did a thorough, thorough search of everything and said there is no international satanic conspiracy. But this was only after at least two documents were introduced into state legislation to ban the practice of Satanism as a religion. They, you know, not Judaism, not Church of Christ, Satanism, which is a recognized religion in this country, recognized by in the Chaplains Guide to the Military Services, and they wanted to ban it as a practice. And that's
+No, because of personal reasons. But of course, you remember the Satanic Panic of the mid-'80s to the '90s. A lot of early '90s. A lot of people don't may not remember, but it was an insane period of time. I mean, we had Geraldo and Sally Jessy Raphael and Oprah Winfrey with these people who were claiming to have been molested as children in satanic sacrifices and baby breeders, and they tore up a whole. Well, you know what happened in Manhattan Beach with the preschool, and yeah, the FBI finally did a thorough, thorough search of everything and said there is no international satanic conspiracy. But this was only after at least two documents were introduced into state legislation to ban the practice of Satanism as a religion. They, you know, not Judaism, not Church of Christ, Satanism, which is a recognized religion in this country, recognized by in the Chaplains Guide to the Military Services, and they wanted to ban it as a practice. And that's scary.
 
 [00:42:14] Art Bell:  
 Well, it never, of course, would have held up. Never.
@@ -1391,13 +1397,25 @@ Oh yes, that's true.
 No.
 
 [02:10:21] Blanche Barton:  
-Yes, that's fun.
+Yes, that's fun. Yes.
 
 [02:10:23] Caller 13 (Jeremy):  
-That's what I was asking. I mean, there's a few references to that number, so
+That's what I was asking. I mean, there's a few references
+
+[02:10:25] Blanche Barton:  
+That's-
+
+[02:10:25] Caller 13 (Jeremy):  
+to that number, so
 
 [02:10:26] Art Bell:  
-Yeah, it sounds like they're more having fun with it than anything.
+Yeah, it sounds like they're
+
+[02:10:27] Blanche Barton:  
+Yes.
+
+[02:10:27] Art Bell:  
+more having fun with it than anything.
 
 [02:10:28] Blanche Barton:  
 Yeah, exactly. Yes, I see your point. Yes, we do have a 666 box, and I have a 666 box for my newsletter as well, and it was available, and you know why not take it just because other people seem to think it's so important. It's kind of a wink, just a wink.

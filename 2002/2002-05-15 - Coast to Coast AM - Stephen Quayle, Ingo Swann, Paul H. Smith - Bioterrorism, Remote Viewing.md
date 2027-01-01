@@ -275,16 +275,19 @@ Great to have you both on the program once again.
 It's good to be here.
 
 [00:46:38] Art Bell:  
-Hard to know where to begin with the two of you, but let's actually begin with the ending of the whole government remote viewing program. I'm so extremely interested. I've heard many stories about how and why it ended. Most involve politics and embarrassment to the military and that sort of thing. But you were in it. You must have seen the end coming. What can you two tell me about it?
+Hard to know where to begin with the two of you, but let's actually begin with the ending of the whole government remote viewing program. I'm so extremely interested. I've heard many stories about how and why it ended. Most involve politics and embarrassment to the military and that sort of thing. But you were in it. You must have seen the end coming. What can you- you two tell me about it?
 
 [00:47:12] Ingo Swann:  
 It's your ball, Paul.
 
 [00:47:14] Art Bell:  
-Paul, you were there.
+Paul?
+
+[00:47:15] Ingo Swann:  
+You were there.
 
 [00:47:16] Paul H. Smith:  
-Well, I was on the periphery anyway. I had by that time, of course, been transferred on to other jobs in the government, but I kept in touch with the people in the unit and I dropped in quite frequently. I really didn't know so much what was going on then. It's what I found out afterwards about it.
+Yeah. Well, I was- I was on the periphery anyway. I had by that time, of course, been transferred on to other jobs in the government, but I kept in touch with the people in the unit and I dropped in quite frequently. I really didn't know so much what was going on then. It's what I found out afterwards about it.
 
 [00:47:36] Art Bell:  
 Okay.
@@ -662,7 +665,7 @@ I have not.
 I have not either.
 
 [01:18:07] Art Bell:  
-Intentionally, or have you considered doing it, and decided not to? And if so, for what reason?
+Intentionally, or have- have you considered doing it, and- and decided not to? And if so, for what reason?
 
 [01:18:15] Ingo Swann:  
 Well, nobody's asked me to do it, and then I'm retired, Mister Bell.
@@ -1040,7 +1043,13 @@ Oh, I was coming down with the flu. I was staying with the Puthoffs down in Cali
 And floating up on the ceiling of the room, and going out and being on the roof, and coming back, I said, you know, I'm not ready to die yet. So and was screaming and Puthoff said to what to do and try and things like that and everything. And eventually he did it and which was turn me over and stick his finger down my throat.
 
 [01:57:17] Art Bell:  
-You're telling me you had not only the classic experience of floating on the ceiling or even out of the building, but right. But you were able. You were screaming telepathically to Hal Puthoff.
+You- you're telling me you had not only the ex- the classic experience of floating on the ceiling or even out of the building, but-
+
+[01:57:25] Ingo Swann:  
+Right.
+
+[01:57:26] Art Bell:  
+But you were able- you were screaming telepathically to Hal Puthoff.
 
 [01:57:29] Ingo Swann:  
 Well, I was trying.
@@ -1049,13 +1058,13 @@ Well, I was trying.
 Well-
 
 [01:57:32] Ingo Swann:  
-And apparently he succeeded.
+And, uh-
 
-[01:57:33] Art Bell:  
-Well-
+[01:57:32] Art Bell:  
+Apparently you succeeded. He-
 
 [01:57:34] Ingo Swann:  
-I don't know. He just was. They were. They called the ambulance, of course, and so when he stuck his finger down my throat, it caused an autonomic response in my body, choking, in which I got a breath of air, and then they dragged me to the toilet because I started throwing up and everything. You know, dying is a messy experience. I can tell you that, and that's how they found me when the ambulance guys got there and dragged me off to the Stanford University Hospital where I was doing EEGs for the next four hours to see if I had any brain damage or anything like that. So I was out there. It wasn't. I did not see the white light, and I did not see anybody waiting for me. So it was not really a typical type of thing, but-
+Well, I don't know. He just was. They were. They called the ambulance, of course, and so when he stuck his finger down my throat, it caused an autonomic response in my body, choking, in which I got a breath of air, and then they dragged me to the toilet because I started throwing up and everything. You know, dying is a messy experience. I can tell you that, and that's how they found me when the ambulance guys got there and dragged me off to the Stanford University Hospital where I was doing EEGs for the next four hours to see if I had any brain damage or anything like that. So I was out there. It wasn't. I did not see the white light, and I did not see anybody waiting for me. So it was not really a typical type of thing, but-
 
 [01:58:29] Art Bell:  
 And yet you do recall being above your body.

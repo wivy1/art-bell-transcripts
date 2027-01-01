@@ -216,7 +216,13 @@ What is your first name?
 My name is Mike.
 
 [00:13:23] Art Bell:  
-Mike. Okay, someone's breathing into the mics, so stop that. I think it's my. Sorry about that. We're going to die on the 23rd, guy. And what is your first name, please?
+Mike. Okay, someone's breathing into the mics, so stop that. I think it's my-
+
+[00:13:28] Caller 6 (Mike):  
+Sorry about that.
+
+[00:13:29] Art Bell:  
+"We're going to die on the 23rd" guy. And what is your first name, please?
 
 [00:13:33] Caller 5 (Ronald):  
 Ronald.
@@ -1158,7 +1164,7 @@ What's that?
 Well, because he thinks it's going to hit Italy.
 
 [00:49:24] Caller 11 (Kevin):  
-Oh, that that sounds about as good as Ronald's reasoning, and the manhole cover.
+Oh, that that sounds about as good as Ronald's reasoning, and the manhole cover guy.
 
 [00:49:30] Art Bell:  
 Well, you know, I watch YouTube.
@@ -1179,7 +1185,13 @@ This is true. I saw Mayor ex Mayor Giuliani was interviewed a number of times on
 Well, that may be true, but we've seen what happens when the lights go out in New York, and it's not pretty. I'm here in Colorado Springs where NORAD is, and I would much rather be here in Colorado Springs.
 
 [00:50:23] Art Bell:  
-Well, you're like at ground. Yeah, you're at like ground zero. Then, right?
+Well, you're like at ground-
+
+[00:50:24] Caller 11 (Kevin):  
+When the lights go out.
+
+[00:50:25] Art Bell:  
+Yeah, you're at like ground zero then, right?
 
 [00:50:28] Caller 11 (Kevin):  
 Yeah. So when the lights do go out,
@@ -1473,7 +1485,13 @@ Well, I mean, if you want to really believe that it ends on that date,
 Yeah. I mean, Jade Helm is preparation for martial law somewhere. Doesn't necessarily mean it's going to be in the United States. They're right now. We've been occupying Iraq and Afghanistan. Well, not Iraq so much anymore, but Afghanistan for what, ten years now? No, fourteen years now.
 
 [01:03:04] Art Bell:  
-Well, we've been fighting. Yeah, better said, we have been fighting there. I don't think we're occupying just yet because we don't have control.
+Well, we've been fighting-
+
+[01:03:05] Caller 16 (Johnny):  
+Fourteen years we've-
+
+[01:03:06] Art Bell:  
+We- yeah, better said, we have been fighting there. I don't think we're occupying just yet because we don't have control.
 
 [01:03:11] Caller 16 (Johnny):  
 I don't know if we. I just I think we do a lot of house to house stuff. We do a lot of interacting with the population, and I think that's what Jade Helm is. It's training for that kind of. That's what our armed forces has been doing.
@@ -1840,7 +1858,7 @@ Great. I am a religious studies teacher, and I, you know, I've dabbled in philos
 Well, come on, he's an atheist. You don't have to ask where he's coming from. He doesn't believe in God.
 
 [01:20:10] Caller 20:  
-I just mean it. What What has he studied, or what has he What has he delved into?
+No, I just mean it. What What has he studied, or what has he What has he delved into?
 
 [01:20:14] Art Bell:  
 You don't have to study anything to not believe in God.
@@ -1864,16 +1882,28 @@ No, I have no problem talk. No, I have no problem talking to him. I'd love to ta
 I don't know. I'm waiting for JC Junior to call in or something.
 
 [01:20:53] Caller 20:  
-Yeah, JC. No, he's actually he's my son. No, you know
+Yeah, JC. No, I- he's actually he's my son. No. No, but I-
 
 [01:21:00] Art Bell:  
-I hate to say this, but I think JC may have passed on. Yeah, they're making all kinds of excuses for him, I'm connected to him actually on Facebook, and I keep hearing from Petunia or whatever her name is that he's off and they're searching for him. But I think he's
+I- I- you know, I hate to say this, but I think JC may have passed on. You know, they're-
+
+[01:21:05] Caller 20:  
+Yeah.
+
+[01:21:05] Art Bell:  
+They're, they're making all kinds of excuses for him, I'm connected to him actually on Facebook, and I keep hearing from Petunia or whatever her name is that he's off and they're searching for him. But I think he's
 
 [01:21:19] Caller 20:  
-Well. We've got the Sunday school teacher, and that's not me. So I understand,
+Well. We've got the Sunday school teacher, and that's not me.
+
+[01:21:23] Art Bell:  
+I-
+
+[01:21:23] Caller 20:  
+So-
 
 [01:21:24] Art Bell:  
-And he may make it in. He's he's actually he kind of sounds like JC, doesn't he? You can hear it when he grows up. He could be a JC. All right, thank you. I'm going to keep looking. I want somebody you know really ready to go at an atheist. I mean, this guy sounds like good stuff. All right, let's go. Goodness, we have such a choice. Let's go overseas, Michael. Hello.
+I understand. And he may make it in. He's he's actually he kind of sounds like JC, doesn't he? You can hear it when he grows up. He could be a JC. All right, thank you. I'm going to keep looking. I want somebody you know really ready to go at an atheist. I mean, this guy sounds like good stuff. All right, let's go. Goodness, we have such a choice. Let's go overseas, Michael. Hello.
 
 [01:21:52] Caller 21 (Michael):  
 Hello, Art.
@@ -1900,13 +1930,19 @@ Well, yes and no.
 Well, now, what is your confusion?
 
 [01:22:12] Caller 21 (Michael):  
-Well, I watch these born again Christians getting more and more analytically retentive as the world gets more and more confused.
+Well, I watch these born again Christians getting more and more anally retentive as the world gets more and more confused.
 
 [01:22:23] Art Bell:  
-Actually, that's what I need as a born again Christian. Where are you?
+Actually, that's what I need is a born- born again Christian. Where are you?
 
 [01:22:26] Caller 21 (Michael):  
-Well, I'm in England, in North Tyneside.
+Well, I'm in England.
+
+[01:22:27] Art Bell:  
+England.
+
+[01:22:28] Caller 21 (Michael):  
+In North Tyneside.
 
 [01:22:31] Art Bell:  
 You're not born again, huh?
@@ -1918,7 +1954,13 @@ Well, no, but having said that. There is obvious evidence of these satanists get
 Yes, it was Father Malachi Martin who said that he believed that the influence of Satan is up 800% in Europe.
 
 [01:22:58] Caller 21 (Michael):  
-And then there is these born-again, no, sorry, these New Age people that are getting weird the more exposure they get. Now I'm confused because I don't know where to stand. I was brought up as a Catholic and left it at 15 years old when I discovered I was being conditioned, not educated. But over the years, I've learned that there is a spiritual dimension behind us all. Now, what I'd like to say to your guy is a is a is a rabid atheist, and none of us, any anybody over 20 years old, can't turn around and say, "Excuse me, but it isn't something bigger than all of us out there." I I'm an atheist because they can't hang me.
+And then there is these born-again, no, sorry, these New Age people that are getting weird the more exposure they get. Now I'm confused because I don't know where to stand. I was brought up as a Catholic-
+
+[01:23:18] Art Bell:  
+Yes.
+
+[01:23:18] Caller 21 (Michael):  
+And left it at 15 years old when I discovered I was being conditioned, not educated. But over the years, I've learned that there is a spiritual dimension behind us all. Now, what I'd like to say to your guy is a is a is a rabid atheist, and none of us, any anybody over 20 years old, can't turn around and say, "Excuse me, but it isn't something bigger than all of us out there." I I'm an atheist because they can't hang me.
 
 [01:23:56] Art Bell:  
 No, wait a minute. Earlier, you said you were confused.

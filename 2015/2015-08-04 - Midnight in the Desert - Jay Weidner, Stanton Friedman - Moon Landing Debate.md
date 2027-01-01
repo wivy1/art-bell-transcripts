@@ -78,8 +78,8 @@ Well, I can't say, but I mean, I have sources who've told me that we've been to 
 [00:15:05] Art Bell:  
 Okay, many times.
 
-[00:15:09] Jay Weidner:  
-Yeah, my premise is that the space program is much further advanced than they were letting us in on.
+[00:15:08] Jay Weidner:  
+So- yeah, my, my premise is that the space program is much further advanced than they were letting us in on.
 
 [00:15:22] Art Bell:  
 Okay.
@@ -1134,7 +1134,13 @@ I'm glad to hear you say that last thing. I get people telling me we live in a d
 No.
 
 [01:52:26] Stanton Friedman:  
-I used to use slides. They got better resolution than my PowerPoint does.
+I used to use slides. They got better resolution than-
+
+[01:52:31] Jay Weidner:  
+Absolutely.
+
+[01:52:32] Stanton Friedman:  
+My PowerPoint does, you know.
 
 [01:52:33] Jay Weidner:  
 Film is so much better than digital. There's no way you can compare the two ever.
@@ -1298,14 +1304,20 @@ I sent you an email about a film called Room 237, which explores that, and it's 
 [01:57:45] Art Bell:  
 Jay, you know about that?
 
-[01:57:47] Jay Weidner:  
-I'm the star of the film, so yeah, I know all of that.
+[01:57:46] Jay Weidner:  
+Yeah. I'm- I'm the star of the film, so yeah, I know all of that.
 
 [01:57:49] Art Bell:  
 Yeah, I guess you do.
 
 [01:57:50] Caller 4:  
-Okay, well, check that out, Art. I think you'll be kind of fascinated by the questions that it raises and also the explanations that it offers.
+Okay, well, check that out, Art. I think you'll be kind of-
+
+[01:57:54] Jay Weidner:  
+Yes.
+
+[01:57:54] Caller 4:  
+Fascinated by the questions that it raises and also the explanations that it offers.
 
 [01:57:59] Art Bell:  
 All right.
@@ -1341,7 +1353,7 @@ I haven't talked to her either.
 Johnny, on the international Skype, you're on. Hello, Johnny. Johnny Webb. It says, "Are you there? Yes or no?" Hello.
 
 [01:59:15] Caller 5 (Johnny Webb):  
-Yes, Can you hear me?
+Yes, I'm- can you hear me?
 
 [01:59:16] Art Bell:  
 Yes, I've got you now. Go ahead.
@@ -1620,7 +1632,7 @@ Awesome, good to talk to you.
 [02:22:42] Art Bell:  
 All right. Unless you're at NASA, they're probably ticked.
 
-[02:22:46] Caller 10 (Tim):  
+[02:22:49] Caller 10 (Tim):  
 An asset, yeah. I am an asset. Yes.
 
 [02:22:52] Art Bell:  

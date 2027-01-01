@@ -1323,7 +1323,7 @@ And a lot of things that really, if we didn't have them, I wouldn't be talking t
 Mm-hmm.
 
 [02:16:09] Caller 20 (Michael):  
-And march us back to the eighth century, you know.
+And- and march us back to the eighth century, you know.
 
 [02:16:13] Art Bell:  
 Mm-hmm.
@@ -1332,7 +1332,7 @@ Mm-hmm.
 And -
 
 [02:16:14] Art Bell:  
-Well, Michael, I'm not one of those people.
+Well, Michael, I'm- I'm not one of those people.
 
 [02:16:16] Caller 20 (Michael):  
 Oh, I know that, Art, and that's why I felt comfortable talking to you about it because we get a lot of them on and a lot of people. You know, it sounds good, but you know, let's not drive cars anymore. Let's not burn energy. You know, turn off your air conditioner, you know, and it sounds so good, but a lot of people don't realize that some of these people really just want to march us back into the dark ages. And it's troubling.

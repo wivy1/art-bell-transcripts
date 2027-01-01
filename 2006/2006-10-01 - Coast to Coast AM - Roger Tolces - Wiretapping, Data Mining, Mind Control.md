@@ -381,7 +381,19 @@ There's, you know, the universe I believe is infinite, and since we're such a sm
 Well, that may well be true. Interesting take on it all, and really, yes, you wouldn't have to apologize if we just blinked out of existence. Why there'd be nobody shoving microphones and cameras in your face trying to get an apology because they'd all be gone. Wildcard line, you're on the air. Hello.
 
 [00:39:22] Caller 9 (Pete):  
-Hi. Yeah, I just heard a caller call in about the whole wiretap thing, and just to go along with that, a couple months ago, the military passed a bill to be putting, you know, like how the pit you can put chips in pets. They're going to be putting them in soldiers, so they can keep track of soldiers. Which I think is the government's lame attempt at starting to put biochips in everyone, so they can keep track of people.
+Hi. Yeah, I just heard a caller call in about the whole wiretap thing, and just to go along with that, a couple months ago, the military passed a bill to be putting, you know, like how the pit you can put chips in pets?
+
+[00:39:37] Art Bell:  
+Yes.
+
+[00:39:37] Caller 9 (Pete):  
+They're going to be putting them in soldiers, so they can keep track of soldiers.
+
+[00:39:42] Art Bell:  
+Mm-hmm.
+
+[00:39:42] Caller 9 (Pete):  
+Which I think is the government's lame attempt at starting to put biochips in everyone, so they can keep track of people.
 
 [00:39:50] Art Bell:  
 And so, Pete, if they came to you and said, "Pete, it's your time. We've got your chip right here. Lay down for a moment. We'll get it in there. It'll be painless." What would you say?
@@ -390,7 +402,7 @@ And so, Pete, if they came to you and said, "Pete, it's your time. We've got you
 I'd say.
 
 [00:40:03] Art Bell:  
-Remember, you're on the radio here now.
+Remember, you're on the radio here now, Pete.
 
 [00:40:05] Caller 9 (Pete):  
 You know, I decline and would rather take my own life than be monitored in that respect. I mean, it's-
@@ -1412,7 +1424,19 @@ Yeah. Hi, Art. This is Jim calling from Fort Lauderdale, listening to you on WIO
 Yes, sir.
 
 [02:14:28] Caller 16 (Jim):  
-I usually agree with you pretty much, Art, on most things. But I don't like the idea. Before 9/11, the NSA said there was so much chatter that they knew something was up, but they couldn't interpret it all. So now, if they listen to everybody, they listen to me ordering a cheese pizza that I want extra nuclear palmettos. I mean jalapenos on it. How can they interpret all this information when they couldn't interpret it from a few people beforehand?
+I usually agree with you pretty much, Art, on most things. But I don't like the idea. Before 9/11, the NSA said there was so much chatter that they knew something was up, but they couldn't interpret it all.
+
+[02:14:44] Art Bell:  
+Mm-hmm.
+
+[02:14:44] Caller 16 (Jim):  
+So now, if they listen to everybody, they listen to me ordering a cheese pizza that I want extra nuclear palmettos. I mean jalapenos on it.
+
+[02:14:54] Art Bell:  
+Yeah.
+
+[02:14:54] Caller 16 (Jim):  
+How can they interpret all this information when they couldn't interpret it from a few people beforehand?
 
 [02:15:00] Art Bell:  
 I have no idea.

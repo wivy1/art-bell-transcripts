@@ -635,7 +635,13 @@ Wonderful. I've got a couple of questions before we open the phone lines.
 Yes, indeed.
 
 [00:54:14] Art Bell:  
-All right. In your latest book, Ultimate Journey, you discuss the Park, a place where people are sometimes taken after they die to acclimate to their new state, decide their next move. How could one go about reaching the Park on their own, either out of body or after death?
+All right. In your latest book, Ultimate Journey, you-
+
+[00:54:18] Robert Monroe:  
+Yeah.
+
+[00:54:18] Art Bell:  
+You discuss the Park, a place where people are sometimes taken after they die to acclimate to their new state, decide their next move. How could one go about reaching the Park on their own, either out of body or after death?
 
 [00:54:32] Robert Monroe:  
 Well, let me give you. I'll make it short as much as I can.
@@ -741,7 +747,7 @@ Yes, sir. Where are you calling from?
 Seattle, Washington.
 
 [01:02:53] Art Bell:  
-Okay. Do you have a question? We don't have a lot of time here.
+Okay. Do you have a question? We don't have a lot of time here for the topic.
 
 [01:02:56] Caller 1:  
 Yes, I do. I would like to know where Mr. Monroe first learned about this technology.

@@ -629,16 +629,28 @@ It's wonderful that you can be on the show tonight, reporting to us, because oth
 Yeah.
 
 [00:48:50] Peter Gersten:  
-And but with that said, the bottom line is CAUS is against secrecy of any kind by anybody, and there's secrecy surrounding this meeting that Peter had. Now,
+And but with that said, the bottom line is CAUS is against secrecy of any kind by anybody, and there's secrecy surrounding this meeting that- that Peter had. Now, what-
 
-[00:49:03] Art Bell:  
-Peter, what promises did you make?
+[00:49:02] Art Bell:  
+All right, all right. Peter, did- what promises did you make?
 
 [00:49:05] Peter Davenport:  
 Are you talking to me now?
 
 [00:49:07] Art Bell:  
-Yes, I'm sorry, Peter Davenport. I better say that.
+Yeah, yes, I'm sorry,
+
+[00:49:08] Peter Davenport:  
+Yeah.
+
+[00:49:08] Art Bell:  
+Peter Davenport. I better-
+
+[00:49:09] Peter Davenport:  
+Yeah.
+
+[00:49:09] Art Bell:  
+say that.
 
 [00:49:10] Peter Davenport:  
 When we were approached by these people and they requested the meeting, one proviso they requested was that they did not want members of the press knocking on their door, and they said, "Peter, we would like to meet, but can we do it in such a fashion that you do not reveal who we are?" Well, I consented to that, Art. I explained to them that we do handle privileged information, probably on a daily basis, with regard to not revealing personal information about the people who contact us without their express permission. If we get their permission, of course, we give out name, telephone number, and so on. For example, for purposes of investigation, at Peter's request, I went back to these people and I explained to them that Peter Gersten had a case in federal court. He was very interested in talking to them or knowing who they were, and I did consent to Peter's request to try to get them to go public or to contact Peter. I've exchanged probably three or four emails with them, and they have declined to do that. They do not want publicity, and it's that simple.

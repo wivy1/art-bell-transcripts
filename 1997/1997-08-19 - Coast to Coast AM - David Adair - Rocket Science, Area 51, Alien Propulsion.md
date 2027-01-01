@@ -2372,16 +2372,16 @@ Hello.
 Hello.
 
 [02:36:28] Caller 7:  
-Is this David?
+Is this m- is this Da- uh-
 
 [02:36:29] Art Bell:  
 It's you.
 
 [02:36:30] Caller 7:  
-Okay, I thought you. I didn't hear East of the Rockies.
+Oh, okay, I thought you- I didn't hear East of the Rockies.
 
 [02:36:32] Art Bell:  
-Where are you?
+Uh, uh, where are you?
 
 [02:36:33] Caller 7:  
 This is Atlanta.

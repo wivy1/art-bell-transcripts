@@ -55,7 +55,7 @@ Yeah, well, maybe not release it, but as far as I can see.
 No, he's not going to send it to anybody.
 
 [00:22:11] Caller 1 (Jim):  
-Yeah, well, maybe not even send it to anybody, but you know, somebody that you know that you could trust, could come over to his house and look at it just-
+Yeah, well, maybe not even send it to anybody, but you know, somebody that you know that you could trust, could come over to his house and look at it just to verify that it's there.
 
 [00:22:20] Art Bell:  
 No, no, no, no, no! You're not hearing me. He's not going to allow that.
@@ -983,7 +983,13 @@ Oh, I see where you're going. All right, I've got it. In other words, that's con
 Art?
 
 [01:07:04] Art Bell:  
-Yes. Turn your radio off, please. That's good.
+Yes. Turn your radio off, please.
+
+[01:07:09] Caller 13:  
+It's off.
+
+[01:07:09] Art Bell:  
+That's good.
 
 [01:07:11] Caller 13:  
 I'd like to- I missed your broadcast. I watch it faithfully.
@@ -1435,7 +1441,13 @@ Yes.
 And there's a newspaper, the Journal Gazette here, that ran an ad or reported something like that a couple years back about some new equipment that we got. We got a tank.
 
 [01:31:59] Art Bell:  
-You got a tank. A tank. A tank. Why? Why would you? Why would they need a tank?
+You got a tank.
+
+[01:32:00] Caller 18:  
+A tank.
+
+[01:32:01] Art Bell:  
+A tank. Why? Why would you? Why would they need a tank?
 
 [01:32:05] Caller 18:  
 That's what I'm wondering.
@@ -2295,7 +2307,7 @@ Well, I'm not sure. It's in a old Indian site, like a prehistoric area.
 Yeah.
 
 [01:58:44] Caller 29:  
-And after we a little bit different. After we found that area, I found out that this was found in Missouri in some pretty deep woods. And you know, after this occurred, a number of various strange things started to happen. I started hearing about excavation sites in the northern part of Missouri around Kahoka.
+And after we- I'm a little bit nervous. After we found that area, I found out that this was found in Missouri in some pretty deep woods. And you know, after this occurred, a number of various strange things started to happen. I started hearing about excavation sites in the northern part of Missouri around Kahoka.
 
 [01:59:15] Art Bell:  
 So, what do you want to do about all this?

@@ -1382,13 +1382,13 @@ You know, let me tell you something. It depends. For example, to some degree, on
 Right.
 
 [01:00:20] Art Bell:  
-And so
+And so it-
 
 [01:00:20] Caller 11 (Super Dave):  
 We do have a lot of aircraft up here. We have to really watch their band.
 
 [01:00:23] Art Bell:  
-Yep. Yep. So that you're you just answered your own question.
+Yep. Yep. Yep. So that you're you just answered your own question.
 
 [01:00:28] Caller 11 (Super Dave):  
 Right. Well, I wanted to ask you real fast. Isn't 25 watts on AM the legal limit to broadcast without a license?
@@ -1500,7 +1500,13 @@ Look, you live in America where if you really want to argue these fine legal poi
 How about a little support from the talk radio hosts, Art?
 
 [01:04:44] Art Bell:  
-I give you all the support. I mean, argue all you want. That's what America's all about.
+I give you all the support. I mean, argue all you want.
+
+[01:04:46] Caller 12 (Ken):  
+Okay, well then let's-
+
+[01:04:47] Art Bell:  
+That's what America's all about.
 
 [01:04:48] Caller 12 (Ken):  
 Then let's tell the FCC to shove it back into the district of criminals when it doesn't go beyond state borders.
@@ -2488,10 +2494,10 @@ Sure.
 It's going to cover Wichita.
 
 [01:51:32] Pat Murphy:  
-Well, I'm talking about 1 to 50 watts, not a hun-
+Well, I'm talking about 1 to 50 watts, not a hundred.
 
 [01:51:34] Art Bell:  
-Oh. 1 to 50.
+Oh, 1, 1 to 50.
 
 [01:51:35] Pat Murphy:  
 50 watts.
@@ -3020,13 +3026,19 @@ They're basically saying there are three areas here that need to be addressed, a
 I've got 35 years in the business. I don't want to have to move to Podunk, Idaho, where I might be able to afford a station. I live in South Florida. The FM stations here - if you could find one that you could buy that hasn't been bought up already - the going price is $50 million, which is a little more than I carry on me. You know, my air unit - it's just out of question. Even AM stations. Somebody said, "Why don't you buy an AM station, Rodger?" Well, even the lowest stations in the market with signal problems and so forth are going for $1.5 million, $2 million, $3 million.
 
 [02:17:54] Art Bell:  
-All right, Rodger. I might consider continuing with you because Pat has got to go and do his own morning show on a virtual station in about a minute, so I'm going to put you back on hold if you want to stick around.
+All right, Rodger. I might consider continuing with you because Pat has got to go and do his own morning show on a commercial station in about a minute, so I'm going to put you back on hold if you want to stick around.
 
 [02:18:06] Rodger Skinner:  
 Sure.
 
 [02:18:07] Art Bell:  
-All right. All right. All night guy. All right. Pat.
+All right. All right.
+
+[02:18:08] Rodger Skinner:  
+All night guy.
+
+[02:18:09] Art Bell:  
+All right. Pat.
 
 [02:18:10] Pat Murphy:  
 Yes.

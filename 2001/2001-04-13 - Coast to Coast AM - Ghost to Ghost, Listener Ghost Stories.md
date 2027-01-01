@@ -88,7 +88,13 @@ Yeah.
 And-
 
 [00:12:21] Art Bell:  
-Generally, yes. And they were up against the wall usually.
+Generally, yes.
+
+[00:12:22] Caller 2:  
+Anyw-
+
+[00:12:22] Art Bell:  
+Up against the wall usually.
 
 [00:12:24] Caller 2:  
 Well, anyway, these two people looked kind of. They were dressed in white clothes. And they were just a few feet in front of me. And all of a sudden, I heard this voice out of nowhere. It says, "Only fools pay." And I was just looking around, and there was nobody there that said that.
@@ -868,7 +874,7 @@ You know, so then I just went outside and I continued to play. That was the firs
 So something was going on around you.
 
 [00:51:55] Caller 10 (Russ):  
-He said he heard walking around. He says, "You're walking around up there." I says, "I'm not walking around." I says, "You just woke me up." So now years go by, and I'm in the kitchen, and he's in bed sleeping, and my brother is upstairs sleeping now in that room, and I heard walking around, and I went by the stairs and I says, "Jimmy, what are you doing? What are you doing?" You know, so I went upstairs, and my brother was sound asleep, so I got a chill went up my back, and I says, "Geez, this is what my father's been hearing all these years, you know."
+He said he heard walking around. He says, "You're walking around up there." I says, "I'm not walking around." I says, "You just woke me up." So now years go by, and I'm in the kitchen, and he's in bed sleeping, and my brother is upstairs sleeping now in that room, and I heard walking around, and I went by the stairs and I says, "Jimmy, what are you doing walking- what are you doing?" You know, so I went upstairs, and my brother was sound asleep, so I got a chill went up my back, and I says, "Geez, this is what my father's been hearing all these years, you know."
 
 [00:52:31] Art Bell:  
 There you are.
@@ -886,10 +892,10 @@ Yes, I did. Yes, I did. Scared the hell out of me too. I was around 15, I would 
 This and sometimes could be a really bad thing to go tell mom.
 
 [00:53:38] Caller 10 (Russ):  
-Well, well, she- anyway, yeah, yeah. Well, she said, "I know what you're saying, the bride and all that stuff." But no, yeah. She says, "No, there's nobody here, and there's no one in the house with a long white gown on." So I says, "I'm telling you, there's someone in your bedroom. There, she's standing there at the edge of the bed, and she's looking out towards the hallway." And so we went in there, and of course there was nobody in there. And I, and from that point, whenever I went past her door, I would never look in. Thank you. But you know, because I did not want to see that woman again. Then there was one time where I came home from work pretty late, and I walked in the house, and I- it was dark, and I said, "Ma," I said, "you home?" Because I heard the TV on in the den, and she always kept the lights out. She just kept the den lights on, and sure, you know, with the TV on. So she goes, "I'm home." So I thought, "Okay," I walked inside, and I walked in the den, and there was no damn TV on, and there was nobody home. So I flew out the door. I mean, I got these chills that went crazy. I just like shot out that door. Then I was sleeping.
+Well, well, she- anyway, yeah, yeah. Well, she said, "I know what you're saying, the bride and all that stuff." But no, yeah. She says, "No, there's nobody here, and there's no one in the house with a long white gown on." So I says, "I'm telling you, there's someone in your bedroom. There, she's standing there at the edge of the bed, and she's looking out towards the hallway." And so we went in there, and of course there was nobody in there. And I, and from that point, whenever I went past her door, I would never look in. Thank you. But you know, because I did not want to see that woman again. Then there was one time where I came home from work pretty late, and I walked in the house, and I- it was dark, and I said, "Ma," I said, "you home?" Because I heard the TV on in the den, and she always kept the lights out. She just kept the den lights on, and sure, you know, with the TV on. So she goes, "I'm home." So I thought, "Okay," I walked inside, and I walked in the den, and there was no damn TV on, and there was nobody home. So I flew out the door. I mean, I got these chills that went crazy. I just like shot out that door. Then, then I was sleeping, and I woke up-
 
 [00:54:54] Art Bell:  
-And we don't have a lot of time now, so.
+And we don't have a lot- we don't have a lot of time now, so.
 
 [00:54:57] Caller 10 (Russ):  
 Okay. All right. I was sleeping in my room and the whole light was on. This was when I was just a kid and, I looked over towards the doorway, and there were two dark figures standing out in my doorway. I don't know what they were, but they had these- like they were shadows, and they were- they had hats on, and they were about, I would say, about 3 feet tall.
@@ -1495,10 +1501,10 @@ Back at home with my wife, we were in bed messing around, and we're both kind of
 That'll take away the moment.
 
 [01:29:07] Caller 19:  
-Well, it did take away the moment, and suddenly I got a vision in my head that I've never had before, and it was frightening. What I saw was, imagine seeing a pit of hell with brimstone and fire and people in agony, and that flashed through my head. You know, I don't know how long it took, but it flashed in my head. And I stood up, or, you know, I stood up in bed, kind of bolt upright, and I got really cold all of a sudden. This was in the summer.
+Well, it did take away the moment, and suddenly I got a vision in my head that I've never had before, and it was frightening. What I saw was, imagine seeing a pit of hell with brimstone and fire and people in agony, and that flashed through my head. You know, I don't know how long it took, but it flashed in my head. And I stood up, or, you know, I stood up in bed, kind of bolt upright, and I got really cold all of a sudden. This was in the summer, or in the spring.
 
 [01:29:36] Art Bell:  
-People in the- people in agony?
+People in ag- people in agony?
 
 [01:29:39] Caller 19:  
 Yes, people in agony, screaming, writhing in pain.
@@ -2302,10 +2308,10 @@ And being young teenage bravado, right? We're thinking somebody's trying to pull
 No, wait a minute. You know, I could take the "somebody's fooling around with us" part of this, except for the fact that you just said he disappeared before your eyes.
 
 [02:07:57] Caller 28:  
-That's what we thought.
+That's what we thought, but then, you know, we're sitting there-
 
-[02:07:58] Art Bell:  
-But then you know, three of you, three of you now.
+[02:07:57] Art Bell:  
+Not one- not just you, but three of you, three of you now.
 
 [02:08:01] Caller 28:  
 Yeah.

@@ -993,10 +993,10 @@ Well, now I don't know. He told you quite a bit about the future of America, did
 Well, he actually showed me the end of the matter. He answered me literally.
 
 [01:04:06] Art Bell:  
-Huh.
+Uh-huh.
 
 [01:04:06] Benjamin Baruch:  
-I saw.
+I saw the end of the matter.
 
 [01:04:07] Art Bell:  
 Well, you know, I mean, we're talking about attacks with nuclear weapons and you know Judgment Day and all kinds of incredible stuff that you have seen, aren't we?
@@ -1053,7 +1053,13 @@ I mean, I totally understand, and that's reasonable. And so I could tell the cro
 Now was this coming from your mouth?
 
 [01:09:35] Benjamin Baruch:  
-No, I heard that in my ears. I'll take the conversation from here, and then I changed. Coming out of me, the subject changed, and I said, "The Lord is ready to bring forth the first four judgments. They are ready to break forth upon you even now." And I walked into the crowd, got right in the face of one of the young men, and I grabbed him by the arm. My right hand, I grabbed him by the shoulder, and I started hitting him on the shoulder, saying, "And it's going to be just like your arm, brother. The four judgments are coming forth just like on your arm."
+No, I heard that in my ears. I'll take the conversation from here.
+
+[01:09:39] Art Bell:  
+Okay.
+
+[01:09:39] Benjamin Baruch:  
+And then I changed. Coming out of me, the subject changed, and I said, "The Lord is ready to bring forth the first four judgments. They are ready to break forth upon you even now." And I walked into the crowd, got right in the face of one of the young men, and I grabbed him by the arm. My right hand, I grabbed him by the shoulder, and I started hitting him on the shoulder, saying, "And it's going to be just like your arm, brother. The four judgments are coming forth just like on your arm."
 
 [01:10:05] Art Bell:  
 At this point, wasn't the teacher getting worried?
@@ -1245,10 +1251,10 @@ Okay.
 All right.
 
 [01:18:35] Benjamin Baruch:  
-But based on my insight,
+But based on my insight, what is going to happen-
 
 [01:18:36] Art Bell:  
-Standard disclaimer for a conversation with God. There.
+Standard- standard disclaimer for a conversation with God. There.
 
 [01:18:39] Benjamin Baruch:  
 Yeah, that's right.
@@ -1545,10 +1551,10 @@ Absolutely. We're part of end-time Babylon.
 Yeah, great.
 
 [01:33:03] Benjamin Baruch:  
-And I can explain that to you.
+And I can explain that to you in detail.
 
 [01:33:04] Art Bell:  
-Well, that's I probably understand it without you doing so. What are UFOs? What do you think UFOs are?
+Well, that's all right. I probably understand it without you doing so. What are UFOs? What do you think UFOs are?
 
 [01:33:09] Benjamin Baruch:  
 I think very clearly, UFOs are alien. They are definitely there, but as been what's been demonstrated by a number of the scientists that have studied the UFO phenomenon is they are actually not physical objects. They've defied the laws of physics in terms of the things that have been observed by radar and by other official agencies. I think they are a projection from another dimension, and I think they're part of the deception of this final hour.
@@ -2028,7 +2034,7 @@ Publishing this garbage economic data.
 Fire away.
 
 [01:58:48] Benjamin Baruch:  
-In the mid-1990s, we began to change the way we calculated our economic data for what was called quality adjustments. They use a fancy term; it's called hedonic deflation. It means essentially quality adjustments. And here's an example of this sleight of hand impact on the economic data that's released in this country. Take computer production as an example.
+In the mid-1990s, we began to change the way we calculated our economic data for what was called quality adjustments. They use a fancy term; it's called hedonic deflation. It means essentially quality adjustments. And here's an example of this sleight of hand in p- im- its impact on the economic data that's released in this country. Take computer production as an example.
 
 From 2002, the first quarter, until third quarter of 2003, the official data for computer production in this country showed an increase of $128 billion, or roughly 49.50% increase. This number went into our GDP and our national productivity and our national income data. The vast majority of that $128 billion, the true increase in real dollars was only $16 billion. The imaginary increase was $112 billion, and that's because, Art, the computers were faster. Therefore, even though we only sold $12 billion more in computers, because the computers are faster, we're going to count it as $128 billion. Well, that so-called gimmickry is going into all of our economic data.
 
@@ -2399,16 +2405,16 @@ Yeah, the point is, is that my- I'll finish here.
 Please.
 
 [02:16:55] Caller 12:  
-The most important point is that nobody's talking about nine eleven. Nobody's talking about Buzzy Krongard and the put options, and that is, I mean, there are so many facts out there that I mean, why do we believe this theory? I mean, they were going into Afghanistan in the summer time.
+The most important point is that nobody's talking about nine eleven. Nobody's talking about Buzzy Krongard and the put options, and that is, I mean, there are so many facts out there that I mean, why do we believe this, this theory? I mean, they were going into Afghanistan in the summer time.
 
 [02:17:13] Art Bell:  
 What theory?
 
 [02:17:15] Caller 12:  
-I'm sorry.
+I'm sorry?
 
 [02:17:15] Art Bell:  
-You said why do we believe this theory?
+Uh, you said why d- why do we believe this theory?
 
 [02:17:18] Caller 12:  
 This theory that the reason we all thought you know charged together in unity to Afghanistan to bomb poor old Afghanistan yet again was to get the evil Osama bin Laden, who's a very close family friend of the Bushes, and-

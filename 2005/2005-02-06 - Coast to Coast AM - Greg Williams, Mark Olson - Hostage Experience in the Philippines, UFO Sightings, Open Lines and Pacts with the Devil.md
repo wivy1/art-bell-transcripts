@@ -261,7 +261,7 @@ Exactly, they certainly weren't godly people. And but during the height of that,
 They beheaded your friend?
 
 [00:31:10] Greg Williams:  
-Yeah. Well, after that, yeah. After that, when they couldn't get anything out of me, then they brought my friend up, who I hadn't seen in 11 days, and they brought him in front of me and just immediately lopped his head off right in front of me. And you know, obviously, it did have an effect on me. It scared the crap out of me. And
+Yeah. Well, after that, yeah. After that, when they couldn't get anything out of me, then they brought my friend up, who I hadn't seen in 11 days, and they brought him in front of me and just immediately lopped his head off right in front of me. And you know, obviously, it did have an effect on me. It scared the crap out of me. And I-
 
 [00:31:27] Art Bell:  
 I'm sure. They chopped his head off?

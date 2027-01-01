@@ -1953,15 +1953,15 @@ Right. Well, my question is, like, as far as it knocked out all dinosaurs, and w
 Knock out all of us?
 
 [02:01:55] Caller 12 (Mike):  
-What would happen? Right. And what would happen if one hit and it wasn't that big? But what kind of effects would it have?
+What would happen? Right. And what would happen if one hit and it wasn't that big? But what- what kind of effects would it have?
 
 [02:02:02] Art Bell:  
 All right.
 
 [02:02:02] William R. Alschuler:  
-Well, the best guess about the size of the thing that is thought to have impacted 65 million years ago and perhaps wiped the dinosaurs out is something like 10 miles across, which, it turns out, is about the size of the nucleus of Halley's comet, as we measured it the last time around.
+Well, the- the best guess about the size of the thing that is thought to have impacted 65 million years ago and perhaps wiped the dinosaurs out is something like 10 miles across, which, it turns out, is about the size of the nucleus of Halley's comet, as we measured it the last time around.
 
-[02:02:19] Caller 12 (Mike):  
+[02:02:19] Art Bell:  
 Really?
 
 [02:02:20] William R. Alschuler:  

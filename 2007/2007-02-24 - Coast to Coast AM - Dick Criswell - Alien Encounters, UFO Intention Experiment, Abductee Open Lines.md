@@ -300,10 +300,16 @@ Why do you have a script?
 Well, it's going to take five minutes, and I want to have the thing.
 
 [00:30:56] Art Bell:  
-No, I don't. I don't actually. I don't have five minutes. Well, anyway, put your script away and just kind of tell me what.
+No, I don't. I don't actually. I don't have five minutes.
+
+[00:31:00] Caller 8:  
+Well, anyway-
+
+[00:31:01] Art Bell:  
+So put your script away and just kind of tell me what-
 
 [00:31:02] Caller 8:  
-I'll shorten it as much as I can.
+Okay, I'll shorten it as much as I can.
 
 [00:31:04] Art Bell:  
 Yeah, don't read from the script.
@@ -800,10 +806,10 @@ Oh yeah.
 You know how many are here?
 
 [01:03:27] Dick Criswell:  
-When I was in the Alpha Com team, I seen documents, and I can talk about that.
+When I was in the Alpha Com team, I seen documents, and I can talk about that. That-
 
 [01:03:34] Art Bell:  
-That you say you cannot talk about?
+You say you cannot talk about it?
 
 [01:03:36] Dick Criswell:  
 No, I say I can talk about that.
@@ -929,10 +935,10 @@ But at the critical moment, whenever that should happen to be, you're convinced 
 I'm almost positive that something will happen there, derived by them.
 
 [01:11:44] Art Bell:  
-You've met Richard Hoagland, I guess, right?
+Mm-hmm. You've met Richard Hoagland, I guess, right?
 
 [01:11:48] Dick Criswell:  
-Oh yes. Well, I met him over the phone. I've never immediate met him in person.
+Oh yes. Well, I met him over the phone. I've never met him in person.
 
 [01:11:53] Art Bell:  
 I see.
@@ -1571,7 +1577,7 @@ No, I do not.
 But you remember that you were abducted.
 
 [01:50:06] Caller 22 (Fred):  
-Well, I remember seeing all these people around me. Grays, or-
+Well, I remember seeing all these people around me. Grays, or, you might say-
 
 [01:50:15] Art Bell:  
 Sounds like an abduction to me.
@@ -1709,7 +1715,7 @@ And I sat there and explained it to her. And I might add that I sat there on the
 Right.
 
 [01:58:14] Caller 23:  
-There was an intense glow underneath the water, and I have to finish by saying this thing shot out and away underneath the water with an intense glow towards Michigan because I live on the west side of the lake.
+There was an intense glow underneath the water, and I have to finish by saying this thing shot out and away underneath the water with an intense glow towards Michigan because I live on the west side of the lake. Michigan.
 
 [01:58:31] Art Bell:  
 All right, listen. I'm going to have to hold it. I'm going to have to hold it right there. We're out of time. We're coming up at a break point, but this is exactly the kind of thing I was talking about. Thousands of Americans have experienced something like this man did. That was particularly interesting. Water stories are particularly interesting. We'll be right back.
@@ -1891,10 +1897,10 @@ I'm not given, sir. I'm not given messages. I've never communicated with an ET.
 [02:07:58] Caller 28:  
 Really?
 
-[02:08:04] Art Bell:  
+[02:08:01] Art Bell:  
 Really.
 
-[02:08:04] Caller 28:  
+[02:08:02] Caller 28:  
 I'm amazed.
 
 [02:08:04] Art Bell:  

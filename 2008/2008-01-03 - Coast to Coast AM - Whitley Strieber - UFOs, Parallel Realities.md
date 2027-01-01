@@ -629,10 +629,34 @@ Really?
 Yes. And there'll be a reason. And then what led up to it is the encounter part of it. But the way it ended was this: after an extraordinary night of unusual experiences, I woke up lying in bed with my head lying on my side, and to in my bed lying on my on that particular side, on my left side, I would be looking across my wife, past her clock, and up out some windows, which the blinds of which were partly opened. The clock said 4:53. Perfectly clear. It's very clear. You can see it easily. It's a lit clock. And out the windows, and it was a stormy night. The wind was racing, and the clouds were racing, and coming through those clouds with absolutely no regard whatsoever for the wind and the weather was an enormous object, and it could not have been high at all. I would guess it was under 500 feet and coming gracefully toward the building, and I was, and it was just in the, just at the in the ceiling, just of the cloud ceiling. I mean, just at the point where, just the bottom part of it was visible below the clouds, and it was often not visible. And I immediately woke Anne up and jumped out of bed, and I said, "There's a drone out there," because that's exactly what it looked like. It looked like one of the pictures of the drones that Linda gathered from people over the course of the summer, and I was shocked, I absolutely stunned. But then, when we looked out the window, standing up, we couldn't see it. So I had my cell phone in my hand because it has a camera in it, and there was nothing to do. So we decided, well, it must have been a nightmare. God knows, I have a few of those. And I had had such a that what had happened in the past in the previous hours, couple of hours, was brain bending, and I thought, yeah, maybe it is a nightmare.
 
 [00:52:58] Art Bell:  
-Okay, we'll get to that. But all right, so it's 4:53 in the morning. You see this object, right? You stand up after waking your wife, and then you don't see it. Isn't it possible, Whitley, that just standing up removed it from your field of view?
+Okay, we'll get to that. But all right, so it's 4:53 in the morning.
+
+[00:53:02] Whitley Strieber:  
+Yeah.
+
+[00:53:02] Art Bell:  
+You see this object.
+
+[00:53:04] Whitley Strieber:  
+Right.
+
+[00:53:05] Art Bell:  
+Um, you stand up after waking your wife, and then you don't see it.
+
+[00:53:09] Whitley Strieber:  
+Can't see it.
+
+[00:53:09] Art Bell:  
+Isn't it possible, Whitley, that just standing up removed it from your field of view?
 
 [00:53:13] Whitley Strieber:  
-This is exactly what happened. But so I we went back to bed. I turned over and there it is again, quite close to the house this time. I mean, I don't think it was even just a few hundred feet away, and it was really looming. I mean, it was very big, and I thought it was shocking that it was so close. And I jumped up again, grabbed the cell phone, ran to the window, and I couldn't see it. Then I realized it's the angle. I'm. It's the angle. So I bent down, and I still couldn't see it. So I rushed back to the bed, lay down on the bed, and I could see it again.
+This is exactly what happened. But-
+
+[00:53:15] Art Bell:  
+Uh-huh.
+
+[00:53:16] Whitley Strieber:  
+So I, I, we went back to bed. I turn over and there it is again, quite close to the house this time. I mean, I don't think it was even just a few hundred feet away, and it was really looming. I mean, it was very big, and I thought it was shocking that it was so close. And I jumped up again, grabbed the cell phone, ran to the window, and I couldn't see it. Then I realized it's the angle. I'm. It's the angle. So I bent down, and I still couldn't see it. So I rushed back to the bed, lay down on the bed, and I could see it again.
 
 [00:53:51] Art Bell:  
 Right.

@@ -188,7 +188,13 @@ Yes,
 Then they will make you a copy,
 
 [00:12:12] Art Bell:  
-And then that is public domain. And then it's yours, and you can put it into a CD or whatever.
+And then that is public domain.
+
+[00:12:14] Leland Gregory:  
+Then it's-
+
+[00:12:14] Art Bell:  
+And then it's yours, and you can put it into a CD or whatever.
 
 [00:12:17] Leland Gregory:  
 Correct.
@@ -3935,7 +3941,13 @@ Yes.
 If you didn't just say, "Okay, it's 12:15. It's Tuesday, the 23rd."
 
 [01:53:21] Art Bell:  
-It's okay, but it's a good point. But there's another reason I couldn't keep doing. I've got too much of a temper. I'd have hung up.
+It's a g-
+
+[01:53:21] Leland Gregory:  
+"Oh, okay, bye."
+
+[01:53:22] Art Bell:  
+It's a good point. But I- and there's another reason I couldn't keep doing- I've got too much of a temper. I'd have hung up.
 
 [01:53:26] Leland Gregory:  
 Exactly.
@@ -4697,7 +4709,7 @@ Well, the individual that made the call may have made it on more than one person
 Okay. Now it's becoming more and more clear.
 
 [02:08:43] Art Bell:  
-You know that could be. But you actually- you did take that call?
+You know that could be. That could be, but you actually- you did take that call?
 
 [02:08:49] Caller 1 (Don):  
 Yes, sir. I sure did. It's a real interesting story that's behind that call.
@@ -5636,13 +5648,31 @@ Hi, this is Dale calling from Galveston, Art.
 Yes, Dale.
 
 [02:32:12] Caller 3 (Dale):  
-And hello to you, Leland. I did purchase the CD a couple of weeks ago. I heard it from my local station, KGBC, and they were playing it. One of your tracks, dealing with a nine-one, with the call well. Somebody tuned in late and took it for granted and got the police onto them. They should.
+And hello to you, Leland.
+
+[02:32:13] Leland Gregory:  
+Hey.
+
+[02:32:13] Caller 3 (Dale):  
+I did purchase the CD a couple of weeks ago. I heard it from my local station, KGBC.
+
+[02:32:19] Leland Gregory:  
+Mm-hmm.
+
+[02:32:20] Caller 3 (Dale):  
+And they were playing it. One of your tracks, dealing with a nine-one, with the call well. Somebody tuned in late and took it for granted and got the police onto them. They should.
 
 [02:32:30] Art Bell:  
 Oh, you're kidding.
 
 [02:32:31] Caller 3 (Dale):  
-No, I'm not. It really happened. They thought it was a real. Yeah, it's over the air.
+No, I'm not. It really happened.
+
+[02:32:32] Art Bell:  
+They thought it was a real, uh-
+
+[02:32:34] Caller 3 (Dale):  
+Yeah, it's over the air.
 
 [02:32:35] Art Bell:  
 It figures.
