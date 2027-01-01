@@ -2426,7 +2426,7 @@ I'm not surprised. I'm simply not surprised.
 I just want to give you that update. Thanks for the program, Art.
 
 [02:30:00] Art Bell:  
-I appreciate the call. Thank you. Sure, that figures to be breaking news tonight, huh? Goo. Wonder how they'll contain it in a personal home computer. You'll have a little goo module. Really, will be that a little organic module that will establish neural connections and do storage at rates that will stagger you. And I believe this is the beginning. We are on the threshold of a sentient being, an entity. I don't know if you'd say being an entity, something that is, and I think that defines it. Self-awareness, the ability to learn, to adapt. No, getting close to it, folks. East of the Rockies, you're on the air. Hi.
+I appreciate the call. Thank you. Sure, that figures to be breaking news tonight, huh? Goo. Wonder how they'll contain it in a personal home computer. You'll have a little goo module. Really, will be that a little organic module that will establish neural connections and do storage at rates that will stagger you. And I believe this is the beginning. We are on the threshold of a sentient being, an entity. I don't know if you'd say being an entity, something that is, and I think that defines it. Self-awareness, the ability to learn, to adapt. I don't know. Getting close to it, folks. East of the Rockies, you're on the air. Hi.
 
 [02:30:59] Caller 18 (Carl):  
 Good morning, sir. It's an honor to speak to you again.
