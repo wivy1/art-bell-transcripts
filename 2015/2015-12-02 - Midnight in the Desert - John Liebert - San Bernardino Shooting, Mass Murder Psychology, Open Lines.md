@@ -470,7 +470,7 @@ I want to tell you a little story that I had. I a couple of years ago, I was com
 Man, I- every single call I've had so far has been, we need guns. I agree, we need guns.
 
 [00:49:37] Caller 6 (Joe):  
-That happened in Croatia too. Russia didn't attack them because everybody had a gun underneath their bed. And Tito said, "Okay, you want to come?" He said, "I've got 8 million men. They'll hit the streets, and they didn't attack and take Yugoslavia, Croatia at that time."
+That happened in Croatia too. Russia didn't attack them because everybody had a gun underneath their bed. And Tito said, "Okay, you want to come?" He said, "I've got 8 million men. They'll hit the streets." And they didn't attack and take Yugoslavia, Croatia at that time.
 
 [00:49:53] Art Bell:  
 Well, so you know where you live, you know where you live. You can't have a gun.

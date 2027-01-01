@@ -522,7 +522,7 @@ And as far as typhoons are concerned, they definitely come along. So that's fair
 Yeah, and I guess see, this is where my inner geek comes out, and I can say that it's plausible, but I wouldn't want to quote you odds.
 
 [00:52:26] Art Bell:  
-Well, that's okay. You don't have to quote me on it. I just thinking, and I, you know, I'm kind of with you in one way. I understand where you're coming from. You're a proponent, and you said, "Well, we wouldn't produce 100% of our energy with nuclear power. If it were up to you, how much of our energy would we produce with nuclear power?"
+Well, that's okay. You don't have to quote me on it. I just thinking, and I, you know, I'm kind of with you in one way. I understand where you're coming from. You're a proponent, and you said, "Well, we wouldn't produce 100% of our energy with nuclear power." If it were up to you, how much of our energy would we produce with nuclear power?
 
 [00:52:54] Andrew Karam:  
 That's where, and I'm kind of thinking out loud here because, to be honest with you, I've never really thought about that in those terms. So, with nuclear power, we all know the risks of that, and I think the benefits are fairly well known too. One of the biggest ones being no greenhouse gases. So, with coal, believe it or not, you get radiation exposure from that because the way the coal forms, you end up with a lot of uranium in coal deposits. So there's radiation dose from that, and then you've got the problems with coal mining and all of that. And then we all know about the oil field accidents and spills and greenhouse gases from petroleum and natural gas.
