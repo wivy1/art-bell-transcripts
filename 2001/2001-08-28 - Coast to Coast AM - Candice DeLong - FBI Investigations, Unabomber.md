@@ -1697,7 +1697,7 @@ And then one of the one of my girls and I went to meet him at a place of his cho
 I don't suppose you have any tapes that they let you keep of that radio time. No, that'd make great radio. That I'm telling you, make great radio.
 
 [01:32:07] Candice DeLong:  
-I tell you, the next day in one of the papers in Chicago, I went in the office and somebody held it up and they said, "Hey, DeLong, check this out." And they held up this newspaper and front page headline: "FBI uses hooker scams to bust Asian burglary ring." It was a lot of fun.
+I tell you, the next day in one of the papers in Chicago, I went in the office and somebody held it up and they said, "Hey, DeLong, check this out." And they held up this newspaper and front page headline: "FBI uses hooker scam to bust Asian burglary ring." It was a lot of fun.
 
 [01:32:25] Art Bell:  
 Yeah, was your picture there?
@@ -1727,7 +1727,13 @@ Yeah, absolutely. But I don't think that's so unlike most retired agents and cop
 Sure.
 
 [01:32:53] Candice DeLong:  
-I'm not aware of any FBI agent that's ever been injured or killed by someone, they put in jail after. I mean, many years later. Certainly, FBI agents and family members have been threatened and have had to be relocated. But it's pretty hard to find me. I'm very cautious. You know, it's it just would be difficult. And you know, I just use a lot of common sense. Did you really irritable?
+I'm not aware of any FBI agent that's ever been injured or killed by someone, they put in jail after. I mean, many years later. Certainly, FBI agents and family members have been threatened and have had to be relocated. But it's pretty hard to find me. I'm very cautious. You know, it's it just would be difficult. And you know, I just use a lot of common sense.
+
+[01:33:21] Art Bell:  
+Did you-
+
+[01:33:21] Candice DeLong:  
+And I'm really irritable, so.
 
 [01:33:22] Art Bell:  
 Really irritable. Did you ever run into a bad FBI agent? And when I say bad, I mean bad cop.

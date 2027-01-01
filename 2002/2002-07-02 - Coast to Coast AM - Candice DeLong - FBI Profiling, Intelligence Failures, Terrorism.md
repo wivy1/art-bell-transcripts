@@ -413,13 +413,7 @@ Nothing specific, but I heard one report that there was almost as much communica
 I've heard that too.
 
 [00:53:14] Art Bell:  
-Oh, you have?
-
-[00:53:14] Candice DeLong:  
-Yes.
-
-[00:53:15] Art Bell:  
-You've heard that officially.
+Oh, you have? Yes. You've heard that officially?
 
 [00:53:18] Candice DeLong:  
 No, I've heard it over the radio.
@@ -452,7 +446,7 @@ Right, right, and then I'd have a close friend in trouble. Can't have that.
 Uh huh. Since nine eleven, America has really changed, Candice. I mean, we're we're living, we're living in a different place. Here's a here's an interesting article in the San Francisco Chronicle, long article, but its headline is "FBI checking out Americans' reading habits for the first time since Cold War." The FBI is visiting public libraries, keep tabs on the reading habits of people the government considers dangerous. The searches of some records kept by libraries and bookstores were authorized in an obscure provision of the USA Patriot Act, quietly approved by Congress six weeks after September 11th. So you know they're monitoring what people are even reading. They're monitoring the internet. They're monitoring telephones. You know, it's like we're living in a different place here.
 
 [00:54:44] Candice DeLong:  
-I can tell you that when I was working on the Unabomber case, after Kaczynski had been identified as probably the prime suspect, and I was doing library checks because he listed four books in his manifesto, and I was trying to get information. Actually, what I was I was in the going from one library to another in Montana,
+I can tell you that when I was working on the Unabom case, after Kaczynski had been identified as probably the prime suspect, and I was doing library checks because he listed four books in his manifesto, and I was trying to get information. Actually, what I was I was in the going from one library to another in Montana,
 
 [00:55:06] Art Bell:  
 Gotcha.
