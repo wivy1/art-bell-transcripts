@@ -2573,10 +2573,10 @@ Anyway, I have to agree with you on these huge changes in our consciousness, and
 Yes, I do.
 
 [02:21:47] Caller 38 (Elizabeth):  
-And I think that Hoagland's new physics is going to be even more influential than the history issue. You know, the moon ruins issue.
+And I think that Hoagland's new physics is going to be even more influential than the history issue. You know, the moon ruins issue. More potent.
 
 [02:21:57] Art Bell:  
-Well, that's entirely more potent. Yes, although they really tie together.
+Well, that's entire- More potent. Yes, although they really tie together.
 
 [02:22:02] Caller 38 (Elizabeth):  
 I think they do too. But you know, the physics. This is post-Biblical physics, post-Newtonian, post-Einsteinian, post-quantum. I mean, this is really going to be a huge change in the way that we look at reality.

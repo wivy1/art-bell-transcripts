@@ -867,7 +867,7 @@ Yes.
 I thought that would be your answer.
 
 [00:26:39] Art Bell:  
-You did. Well, you. So, what do you think? Is this the real McCoy we've got here, Colin?
+You did. Well, you. So, what do you think? Is this the real McCoy we've got here, caller?
 
 [00:26:44] Caller 1 (David):  
 Yeah, he sounds genuine.
@@ -2183,13 +2183,13 @@ And you know that you just described what has happened to millions of people aro
 I you know guess people would have different reactions, right? But that I didn't. I don't think I came away with some great new understanding of God.
 
 [01:12:12] William Buhlman:  
-But don't you think you continue now after your body's gone? If you can float up into the sky and leave your body,
+But don't you think you continue now after your body's gone? If you can float up into the sky in Paris-
 
 [01:12:19] Art Bell:  
-I leave your body. But well,
+And leave your body. Yeah, and leave your body. But well,
 
 [01:12:21] William Buhlman:  
-Doesn't that do you provide evidence that you continue beyond the body?
+Doesn't that, to you, provide evidence that you continue beyond the body?
 
 [01:12:26] Art Bell:  
 It provides anecdotal evidence for me. If you're asking me, and I'll tell you why, because to me, this sure it's something that happens, but it's something that happens so far to a living, albeit perhaps sleeping, human body. Living is the key word there. Living, so yeah, I mean we may have powers of the mind that we just don't even begin to guess about yet. You said it yourself. We don't know anything about sleep. We don't know anything about our brains. Not a damn thing. Really, just very surface stuff. We know so little. So a living human brain could it do that? Well, yes, maybe. Does but then could it? Does that mean? Does that mean the same thing about death? I of course then there's all the OBE things out there. So I don't know.

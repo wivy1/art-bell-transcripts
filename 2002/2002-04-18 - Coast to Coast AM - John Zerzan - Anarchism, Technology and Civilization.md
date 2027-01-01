@@ -2123,13 +2123,13 @@ Oh yeah, because I was going to ask you, John. You said you're 58.
 Yeah,
 
 [03:19:28] Art Bell:  
-You and I are both at risk, as we all are, at any moment of say, I don't know. Let's say we get some disabling heart disease. All right. And without radical technological measures, even perhaps the possibility of a transplanted new heart, you're going to die. Now, if the doctor were to come to you and say, John, your heart's giving out. There's nothing we can do for you. In a month, you're going to be dead if you don't take this heart transplant. Unfortunately, we've got John on list, and we've got a heart for you. Do you want this heart, John, or not?
+You and I are both at risk, as we all are, at any moment of say, I don't know. Let's say we get some disabling heart disease. All right. And without radical technological measures, even perhaps the possibility of a transplanted new heart, you're going to die. Now, if the doctor were to come to you and say, John, your heart's giving out. There's nothing we can do for you. In a month, you're going to be dead if you don't take this heart transplant. Unfortunately, we've got you on a list, and we've got a heart for you. Do you want this heart, John, or not?
 
 [03:20:09] John Zerzan:  
-I'd take it in heartbeat. I would even.
+I'd take it in a heartbeat. I wouldn't even-
 
 [03:20:12] Art Bell:  
-Huge, John. Huge.
+Cute, John. Cute.
 
 [03:20:13] John Zerzan:  
 I doubt if I'd think twice about that one. Yeah.
@@ -2150,7 +2150,7 @@ Do you have a refrigerator or something? Yes, I do. And-
 John, to get that heart to you, my God Almighty, we've got to do the most heroic kinds of things to get that heart to you and into you and beating and keeping you alive. The technology is astounding that would do that, and you take it. You said in a heartbeat.
 
 [03:20:36] John Zerzan:  
-Well, I know I have a friend who went through the same thing. It had much the same ideas as me. Who died in the '80s under the knife on the operating table. He chose to try to you know get some success through surgery, and
+Well, I know I have a friend who went through the same thing and had much the same ideas as me, who died in the '80s under the knife on the operating table. He chose to try to you know get some success through surgery, and
 
 [03:20:51] Art Bell:  
 Yeah,
