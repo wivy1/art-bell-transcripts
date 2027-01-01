@@ -707,7 +707,7 @@ Right.
 Yeah.
 
 [00:58:30] Richard Picciotto:  
-And plus, what happened? It was the change of shift, so we had guys getting off duty too. And when they saw it, they jumped on the fire trucks and went down too. So we had a lot of off duty guys that were just getting off, go down there. Like one of my companies lost one of the guys that was just getting off duty, and he went down anyway. So the whole fire department that day, we lost 343 guys, I believe, approximately 70 of them were off duty.
+And plus, what happened? It was the change of shift, so we had guys getting off duty too. And when they saw it, they jumped on the fire trucks and went down too. So we had a lot of off duty guys that were just getting off, go down there. Like one of my companies lost one of the guys that was just getting off duty, and he went down anyway. So the whole fire department that day, we lost 343 guys. I believe approximately 70 of them were off duty.
 
 [00:59:00] Art Bell:  
 My God,

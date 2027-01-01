@@ -347,7 +347,7 @@ Who do believe it, and who do act on it, and who do live by it, and whose belief
 And not just use it till it's used up.
 
 [00:30:44] Whitley Strieber:  
-Right. Administration representatives prevailed upon the conference not to really promulgate that. I don't think I haven't seen the final conference papers yet, so I can't be sure. But I know they were there trying to. Now, were those people doing that because secretly in their hearts they fear that improving the environment will delay the rapture, or were they doing it for political reasons or what? But why would anyone, seeing the way this world is changing, and any idiot can see it, it doesn't take a genius,
+Right. Administration representatives prevailed upon the conference not to really promulgate that, I don't think. I haven't seen the final conference papers yet, so I can't be sure. But I know they were there trying to. Now, were those people doing that because secretly in their hearts they fear that improving the environment will delay the rapture, or were they doing it for political reasons or what? But why would anyone, seeing the way this world is changing, and any idiot can see it, it doesn't take a genius,
 
 [00:31:14] Art Bell:  
 No.

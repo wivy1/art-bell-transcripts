@@ -314,7 +314,7 @@ Yeah. I went into this very thoroughly, not only with my guide because I never l
 I'm more solid?
 
 [00:29:11] Sylvia Browne:  
-Uh-huh. She said because your structure is hung together very loosely. Your molecular structure, she said. Ours, on the other side, is much more solid than you are.
+Uh-huh. She said, "Because your structure is hung together very loosely. Your molecular structure." She said, "Ours, on the other side, is much more solid than you are."
 
 [00:29:24] Art Bell:  
 I see.

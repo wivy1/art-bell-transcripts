@@ -584,7 +584,7 @@ I think that would be.
 Huh. Are the cell phone manufacturers? I don't know why I'm asking a lawyer this. Are the cell phone manufacturers doing honest to God studies about the possible danger to people's brains by holding the cell phone close?
 
 [00:58:55] Bart Kosko:  
-They really have done studies, Art, and as have a lot of other people in industry and the government. This is a worldwide phenomenon. I think Europe has probably done more. But there was an article not too long ago on IEEE Spectrum looking at the overall data, and it's that finding that so far we really can't say there's no immediate cause for alarm, but it's that difficulty of trying to prove a negative. And if you see, you know, any experience with the legal products liability, the potential downside is enormous.
+They really have done studies, Art, and as have a lot of other people in industry and the government. This is a worldwide phenomenon. I think Europe has probably done more. But there was an article not too long ago on IEEE Spectrum looking at the overall data, and it's that finding that so far we really can't say. There's no immediate cause for alarm, but it's that difficulty of trying to prove a negative. And if you see, you know, any experience with the legal products liability, the potential downside is enormous.
 
 [00:59:22] Art Bell:  
 Listen, if 20 years from now they find that
