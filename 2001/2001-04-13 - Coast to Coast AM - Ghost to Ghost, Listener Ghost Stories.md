@@ -1996,7 +1996,7 @@ Right now, actually, I'm on. I'm in holidays in Western Canada.
 Okay.
 
 [01:52:11] Caller 25:  
-I'm in skiing events, but I'm a twin. My parents died when my brother and I were very young. We were raised by our grandfather. We both were in Vietnam, and my brother was killed, or we- that was our understanding. When I was- I came home, and about two years later, my grandfather dies. He and I were living alone in his house. The night that he dies, I'm sitting on the end of my bed, sort of contemplating, and I'm feeling a little bit sorry for myself. And I feel someone sit down next to me.
+I'm in- skiing at Banff, but I'm a twin. My parents died when my brother and I were very young. We were raised by our grandfather. We both were in Vietnam, and my brother was killed, or we- that was our understanding. When I was- I came home, and about two years later, my grandfather dies. He and I were living alone in his house. The night that he dies, I'm sitting on the end of my bed, sort of contemplating, and I'm feeling a little bit sorry for myself. And I feel someone sit down next to me.
 
 [01:53:03] Art Bell:  
 Oh.

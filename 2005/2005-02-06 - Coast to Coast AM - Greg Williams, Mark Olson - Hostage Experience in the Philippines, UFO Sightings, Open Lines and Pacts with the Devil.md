@@ -2082,7 +2082,7 @@ I do some, yeah. It's not my primary work, but -
 At least some of it. And if somebody comes to you for something like that, I guess you know.
 
 [02:15:16] Caller 11 (Bill):  
-Yeah, if it's not real complex with a lot of testamentary wills and I mean testamentary trusts and things like that, then yeah, I used to do quite a bit. But anyway, this lady came in. She had an appointment. That she'd never written a will before, and that she was going on a trip, and that she had she'd never flown, and she thought it'd be a good idea to write a will, and which is pretty common.
+Yeah, if it's not real complex with a lot of testamentary wills and I mean testamentary trusts and things like that, then yeah, I used to do quite a bit. But anyway, this lady came in. She had an appointment. Said that she'd never written a will before, and that she was going on a trip, and that she had she'd never flown, and she thought it'd be a good idea to write a will, and which is pretty common.
 
 [02:15:40] Art Bell:  
 Sure.

@@ -1877,7 +1877,7 @@ Okay, Ed in Allentown, Pennsylvania. You're on with Tom Carey.
 Good morning, Art. Good morning, Tom. My name's Ed. Hey, fantastic show tonight. Thank you for the show. A comment, a brief comment, and a question, please. I don't know if any either of you had watched during the 50th anniversary of Roswell on Good Morning America. Joan Lunden was interviewing the general who had the press conference for the case closed book. He was a many decorate.
 
 [02:32:36] Tom Carey:  
-Oh, Richard Weaver or
+Oh, Richard Weaver or McAndrew?
 
 [02:32:40] Caller 15 (Ed):  
 I don't know. Yeah, bunch of decorations on his lapel. A lot of fruit salad, and she was interviewing him, and he was telling her about how the dummies were found on Roswell, and that they the people the locals mistook the dummies for being aliens, and you know Joan Lunden even looked at him and said, "But excuse me, General, Rosw- the dummies were part of the alleged Project Mogul, which took place in 1954, and Roswell was in 1947." And with a straight face, this general looked at her and he said, "Well, you know those old people-they get 1947 and 1954 confused." He said this on national television, and I taped it at the time. A lot of the media was like belittling the people that were celebrating the 50th anniversary.

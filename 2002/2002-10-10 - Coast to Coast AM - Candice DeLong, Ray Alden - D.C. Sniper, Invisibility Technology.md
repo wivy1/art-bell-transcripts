@@ -461,7 +461,7 @@ Probabilities. The probability I think is that he is not going to stop for a whi
 In other words, you begin to satiate yourself.
 
 [00:30:41] Candice DeLong:  
-Yes. You know, you start to calm down. There's an expenditure of energy and anger, and you're it's gone. You're spent. Is not to say his issues are resolved. The reason that he's killing in the first place has not gone away, and he's proven that by the shootings Friday afternoon, Monday morning, the 13-year-old boy, and then last night. But he has slowed down. This is not to say he might not pick up over the weekend. The Unabomber maimed and killed for nine years, and then went dormant for five. Now he went dormant because he was seen placing a bomb, and that's when the composite came out. So there was a reason why he went underground.
+Yes. You know, you start to calm down. There's an expenditure of energy and anger, and you're it's gone. You're spent. Is not to say his issues are resolved. The reason that he's killing in the first place has not gone away, and he's proven that by the shootings Friday afternoon, Monday morning, the 13-year-old boy, and then last night. But he has slowed down. This is not to say he might not pick up over the weekend. The Unabomber maimed and killed for nine years, and then went dormant for five. Now he went dormant because he was seen placing a bomb, and that's when the composite came out. So there was a reason why he went underground and became dormant.
 
 [00:31:26] Art Bell:  
 But we knew more. We knew more about him than we know about this killer. We knew that the Unabomber was killing technological types, right?
