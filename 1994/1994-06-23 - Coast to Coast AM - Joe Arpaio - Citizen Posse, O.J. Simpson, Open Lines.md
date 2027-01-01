@@ -3214,7 +3214,7 @@ All right. I don't- I think O.J. is guilty myself.
 You do, huh?
 
 [02:44:37] Caller 42 (E.G.):  
-Yep. I think he's flat guilty, and I think they're gonna- I don't think they'll- I agree with you. I don't think they're gonna execute him, but I think he's going to do a lot of time, long time. When this is all said and done, I don't buy any of that stuff about those conspiracies about there's someone else involved or someone was out to kill that- kill that-
+Yep. I think he's flat guilty, and I think they're gonna- I don't think they'll- I agree with you. I don't think they're gonna execute him, but I think he's going to do a lot of time, long time. When this is all said and done, I don't buy any of that stuff about those conspiracies about there's someone else involved or someone was out to kill that guy.
 
 [02:45:01] Art Bell:  
 Okay, well, if there was no- if there is no great passionate motive established, and in fact, if he is convicted of premeditated double murder, I kind of think you're wrong. I think he's going to get sentenced to the death penalty.

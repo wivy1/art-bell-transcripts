@@ -1388,7 +1388,7 @@ If it got down to it, if it was to save my family, I would be forced. Yes, I wou
 That brings up an interesting question: this virus would it spread more readily in warm areas than in cold areas? For example, you're up north in Nevada; it's kind of cold up there. Would that slow the spread of it?
 
 [01:48:36] Gary C. Ridenour:  
-Well, it's kind of a toss-up question because in the winter time when it's cold, people tend to congregate, you know, more in the house, and so they spread the bug between each other. So it might be to the disadvantage if you're staying indoors a lot, and the family is all going out different places than that, and then bringing the virus back to the house and passing it around. So as summertime, you'd be better just to kind of just hang outside around the house. Either way, it's the same problem. Is that social isolation is going to be the answer, whether it's summer or winter? Staying isolated is going to be the big thing.
+Well, it's kind of a toss-up question because in the winter time when it's cold, people tend to congregate, you know, more in the house, and so they spread the bug between each other. So it might be to the disadvantage if you're staying indoors a lot, and the family is all going out different places than that, and then bringing the virus back to the house and passing it around. So as summertime, you'd be better just to kind of just hang outside around the house. Either way, it's the same problem, is that social isolation is going to be the answer, whether it's summer or winter. Staying isolated is going to be the big thing.
 
 [01:49:20] Art Bell:  
 And you might have to be prepared to stay isolated for not just one wave, but up to three or more.

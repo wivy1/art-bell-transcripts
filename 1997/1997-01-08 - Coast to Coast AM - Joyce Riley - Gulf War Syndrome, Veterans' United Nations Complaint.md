@@ -355,7 +355,7 @@ Well, it's questionable as to whether it can be transferred in Scud missile. The
 Yeah, 14,000 alarms. That's a lot of alarms. What about the company that made these alarms? Do they admit why we understand now why we had false alarms, or do they stand by their product or what?
 
 [00:54:35] Joyce Riley:  
-I've never read anything with regard to that, but we used different types of alarms. We had M8 ones and M256 alarms. There were not just one type of alarm over there, and our alarms were supposed to have been very effective. They did not malfunction or misfire to the tune of 14,000. In fact, that was addressed by Senator Riegle in his committee hearings. He said that is absolutely ridiculous to think that anyone would even consider that that would happen.
+I've never read anything with regard to that, but we used different types of alarms. We had MA8 ones and M256 alarms. There were not just one type of alarm over there, and our alarms were supposed to have been very effective. They did not malfunction or misfire to the tune of 14,000. In fact, that was addressed by Senator Riegle in his committee hearings. He said that is absolutely ridiculous to think that anyone would even consider that that would happen.
 
 [00:54:59] Art Bell:  
 I did notice, Joyce, the other day. CNN ran a story about a new mobile biological field testing unit that within a minute or two can determine if biologicals have been used. You know, it's this vehicle, and I'm wondering why would they be designing this so quickly if they did not suspect that was the case in the Gulf?

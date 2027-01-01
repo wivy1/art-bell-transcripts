@@ -47,7 +47,7 @@ Now, are you sure of that?
 Yes, I am.
 
 [00:05:42] Art Bell:  
-They have aerosolized Ebola.
+They have aerosolized Ebola?
 
 [00:05:46] Stephen Quayle:  
 Yep. And my source for that is Dr. Ken Alibek. He was testing the other day on testifying before the Congress on C-SPAN, and basically went into specific detail on it. And unfortunately, Art, most of the guys there just didn't even get the full effect of that. What I'm saying, quite candidly, is that I believe that part of the hush-hush in the back rooms, if you will, of Congress and intelligence community is they know what Al Qaeda has access to, and I believe this release that you and I first talked about five to six weeks ago, and now is making Jane's news as of a week ago.

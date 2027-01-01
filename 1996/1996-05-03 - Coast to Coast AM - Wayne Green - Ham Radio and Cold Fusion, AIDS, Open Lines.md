@@ -1403,7 +1403,7 @@ Wow. That's impressive.
 So I believe we're going to see, and I've talked to representatives of Dr. Patterson, and I believe that there will be a commercial unit on the market within a year, which will generate heat for a greenhouse or a small home.
 
 [01:25:27] Art Bell:  
-All right. Hi, Art Wayne. Many years ago, I sat in Wayne's Brooklyn, New York office, and talked about special calls. He said if vanity calls ever came to be, this is ham radio folks, he would change from W2NSD to simply W. Well, well, the FCC has now announced the opening of the vanity call sign program May 31st. Wayne, will you now file for W?
+All right. "Hi, Art, Wayne. Many years ago, I sat in Wayne's Brooklyn, New York office, and talked about special calls. He said if vanity calls ever came to be," this is ham radio, folks, "he would change from W2NSD to simply W. Well, well, the FCC has now announced the opening of the vanity call sign program May 31st. Wayne, will you now file for W?"
 
 [01:25:55] Wayne Green:  
 Unfortunately, that is not one of the calls that they will permit. So the heck with them.

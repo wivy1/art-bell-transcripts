@@ -3422,10 +3422,10 @@ Brady is still the law of the land, sir.
 Well, but but Mack over here won a-
 
 [03:12:13] Art Bell:  
-I know. I know. I know he did. But but the way they got around that was they said, well, then fine, it does not apply in that particular county. That did not change the national fact of Brady.
+I know. I know. I know he did. But but the way they got around that was they said, well, then fine, it does not apply in that particular county. That did not change the national fact of Brady, did it?
 
 [03:12:27] Caller 53 (Greg):  
-Did I'd rather have the courts deciding these issues rather than people with guns? That's, that's-
+I'd rather have the courts deciding these issues rather than people with guns. That's, that's-
 
 [03:12:31] Art Bell:  
 You're damn right. Oh, you're damn right.
