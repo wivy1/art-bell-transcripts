@@ -167,7 +167,7 @@ Right.
 Forget it. So something fired at it, and what have you done with this footage? I take it you still have the footage, right?
 
 [00:09:53] Amy Hebert:  
-Right. Well, I tried to get some researchers interested in it, and I kept calling around and asking various people, and no one, you know, they just said, oh, that's mildly interesting, and to me it seemed significant that this was coming down and something was firing it. And then recently, I'm just cleaning out my files, and I thought, well, let's put this out on the internet and see if anybody might need it for something, some other research.
+Right. Well, I tried to get some researchers interested in it, and I kept calling around and asking various people, and no one, you know, they just said, oh, that's mildly interesting, and to me it seemed significant that this was coming down and something was firing at it. And then recently, I'm just cleaning out my files, and I thought, well, let's put this out on the internet and see if anybody might need it for something, some other research.
 
 [00:10:15] Art Bell:  
 Good for you.

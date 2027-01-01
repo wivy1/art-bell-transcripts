@@ -2034,10 +2034,10 @@ Of course. And John Lundberg is one of-
 John Lundberg stated specifically that the large Milk Hill formation was not made by people and could not be made by people.
 
 [02:26:50] Simeon Hein:  
-And you? Do you believe him? You just said all. You just said all the cases. You said all the circle makers are deceivers. You said the circle makers are deceivers, Michael, and now you're saying they come up to you and tell you who's the author, and you believe them. I would tell you that the first thing a circle maker would say is no human could make those. You know why? Most of them do not want it to come forward that they make them because they know that people like you and other researchers will pay more attention to them if you think they are not being made by people. And most of them are not like that.
+And you? Do you believe him? You just said all. You just said all the cases. You said all the circle makers are deceivers. You said the circle makers are deceivers, Michael, and now you're saying they come up to you and tell you who's the author, and you believe them. I would tell you that the first thing a circle maker would say is no human could make those. You know why? Most of them do not want it to come forward that they make them because they know that people like you and other researchers will pay more attention to them if you think they are not being made by people. And most of them are not like Matt Willi-
 
 [02:27:19] Michael Glickman:  
-Where did you go into Milk Hill?
+Did you ever go into Milk Hill?
 
 [02:27:21] Simeon Hein:  
 Excuse me.
@@ -2121,7 +2121,7 @@ Oh, very good. And I trust that you, Doctor Hein, remain.
 Yes, I'm here.
 
 [02:32:34] Art Bell:  
-All right. I have a question for both of you. For you, Doctor Hein, Michael Glickman made, I think, an interesting charge when he asked or even stated that you had been seduced. That was word used by the circle makers in Great Britain. Now, examine that possibility. Could he be right? Could you have been seduced?
+All right. I have a question for both of you. For you, Doctor Hein, Michael Glickman made, I think, an interesting charge when he asked or even stated that you had been seduced (that was word he used) by the circle makers in Great Britain. Now, examine that possibility. Could he be right? Could you have been seduced?
 
 [02:32:59] Simeon Hein:  
 I don't think so. Look, I'm a scientist, and I'm interested in data and information, and anyone who comes to me and says, "Look, I can offer you more information about the subject matter than you currently know," I'm willing to be open-minded and take a look. There was a time when Galileo went to the Pope and said, "Will you look through my telescope?" And the Pope said, "No. Why should I look through your telescope? I know that the universe is finite and that we're the center of the universe." You see? So how do we know when we should look through the telescope and when we shouldn't? Let's take the other point of view. Michael's point of view. Should I? If someone when back in the year 2000, when a group came to me and said, "Would you like to see us make a circle at night?" For me, that was the litmus test of whether all of Michael's claims, all the years that I've heard him make, and I believed for a long time that humans could not make them. The only way to find out, Art, was to go out with my own eyes and see for myself. If I hadn't gone, I never would have known, and it really did change my point of view. But that's okay. We're all adults, and we can handle the truth. Both Michael and I believe that crop circles are the bones of God. I don't believe that God cares who makes his crop circles.
@@ -2130,7 +2130,7 @@ I don't think so. Look, I'm a scientist, and I'm interested in data and informat
 And for you, Michael, before we actually got you on the telephone, Dr. Hein referred to you as a fundamentalist when it comes to crop circles, and in fact, you did say that you wouldn't even be willing to watch an invitation to come out and see an intricate, very large crop circle being made, and that that would seem to put you in that fundamentalist category.
 
 [02:34:35] Michael Glickman:  
-It doesn't put me in that position. I have been sitting here during the break, and I've been terribly depressed by the fact that an important, a program as important as the Art Bell show, is still sifting through the trivializations and patent falsehoods of this hoax business. I mean, it's been laid to rest. The research community now believes that the hoax thing is an interesting but trivial sideline, which serves basically to reassure the frightened population, but there's been no solid evidence. And once again, I would counsel everybody to read my pieces, two of them, 80 proof on Swirled News website, which shows the level of integrity and discernment and scholarship which backs up these hoax claimants and hoax supporters.
+It doesn't put me in that position. I have been sitting here during the break, and I've been terribly depressed by the fact that an important, a program as important as the Art Bell show, is still sifting through the trivializations and patent falsehoods of this hoax business. I mean, it's been laid to rest. The research community now believes that the hoax thing is an interesting but trivial sideline, which serves basically to reassure the frightened population, but there's been no solid evidence. And once again, I would counsel everybody to read my pieces, two of them, 80 percent proof on Swirled News website, which shows the level of integrity and discernment and scholarship which backs up these hoax claimants and hoax supporters.
 
 [02:35:51] Art Bell:  
 But still, Michael,
@@ -2355,7 +2355,7 @@ Well, actually, Michael Glickman engineered the arrest of one of the circle make
 What? Why? Now, wait a minute. Why would Michael have somebody arrested who's doing something for him?
 
 [02:48:52] Simeon Hein:  
-No, he wasn't doing it for Michael, but this researcher wanted to show Michael at one point, and he sent us plans ahead of time, and he sent them to Whitley Strieber, and these plans were later used as evidence against him in a trial, and he had to pay a 150-pound fine. The judge slapped him on the wrist and said, you know, we don't mind if you make crop circles mad, but can you pay the farmer ahead of time, you know? And that that was the end of it. But you know, people have been arrested, and they don't want to get caught. And let me go back to one quick thing you said before.
+No, he wasn't doing it for Michael, but this researcher wanted to show Michael at one point, and he sent us plans ahead of time, and he sent them to Whitley Strieber, and these plans were later used as evidence against him in a trial, and he had to pay a 150-pound fine. The judge slapped him on the wrist and said, you know, we don't mind if you make crop circles, Matt, but can you pay the farmer ahead of time, you know? And that that was the end of it. But you know, people have been arrested, and they don't want to get caught. And let me go back to one quick thing you said before.
 
 [02:49:19] Art Bell:  
 It's going to have to be fast.

@@ -1156,7 +1156,7 @@ But although it's a good story, it's not particularly accurate. It's one of thos
 But there was a nugget of truth to it.
 
 [02:03:31] Rupert Sheldrake:  
-There's a nugget of truth in it, but the thing is that the usual versions of the story are so far away from what happened that it's easy prey for sceptics to debunk. They say this never happened. It's not true. It's just a myth.
+There's a nugget of truth in it, but the thing is that the usual versions of the story are so far away from what happened that it's easy prey for sceptics to debunk. They say, "This never happened. It's not true. It's just a myth."
 
 [02:03:42] Art Bell:  
 Yes.

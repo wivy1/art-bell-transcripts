@@ -182,7 +182,7 @@ Did you happen to hear the psychiatric worker who called?
 I did not.
 
 [00:15:07] Art Bell:  
-You didn't. One day I had this person call and say, "You know, Art, I've been seeing these what he called shadow people in my peripheral vision. You know how you sometimes see a little movement in your peripheral vision, something moving, and you don't-you look over and there's nothing there. And then I-I had-I tell you, Reverend, I had five, maybe six thousand emails from people who said not only do I see these so-called shadow people-that's what they call them-but I'm beginning to see them with full-on sight. And so I did a program on it, and I had a Native American guest, and we had people begin to send in drawings, images of what they were seeing, and they were remarkably similar. These shadow creatures or beings that people are beginning to see in increasing numbers-something's going on.
+You didn't. One day I had this person call and say, "You know, Art, I've been seeing these"-what he called-"shadow people in my peripheral vision." You know how you sometimes see a little movement in your peripheral vision, something moving, and you don't-you look over and there's nothing there. And then I-I had-I tell you, Reverend, I had five, maybe six thousand emails from people who said, "Not only do I see these so-called shadow people"-that's what they call them-"but I'm beginning to see them with full-on sight." And so I did a program on it, and I had a Native American guest, and we had people begin to send in drawings, images of what they were seeing, and they were remarkably similar. These shadow creatures or beings that people are beginning to see in increasing numbers-something's going on.
 
 [00:16:03] Bob Larson:  
 Well, I have, of course, dealt with many such cases in which these were the manifestations of the presence of a demon. It's always possible some of this could be a psychological phenomenon for whatever reason.
@@ -677,7 +677,7 @@ Yes. Well, Christ established the principle. He said, "Whatsoever you bind on ea
 Are you in the movie The Exorcist? That one of these things, one of these is is there ever an occasion, Reverend, where possession is by not necessarily a demon, but by the devil himself?
 
 [00:55:10] Bob Larson:  
-I do not believe that the Bible I believe teaches there are two cases where the devil himself actually enters in. One was Judas Iscariot. The Bible says Satan entered into him, the devil, and the other is the Antichrist, who will be the one, as we talked about a moment ago, who will lead this fight against God at the end of the age, and will be incarnated by the devil himself? It certainly doesn't serve the devil's purposes. Remember that the devil is not omnipotent as God is; he is not omniscient and omnipresent as God is. So, while God's power can be everywhere at all times, the devil has spatial limitations to who he is, in the sense that he can't be everywhere at once. So, he would not want to come into someone because then he can't be directing his troops on a worldwide basis of evil.
+I do not believe that. The Bible, I believe, teaches there are two cases where the devil himself actually enters in. One was Judas Iscariot. The Bible says Satan entered into him, the devil, and the other is the Antichrist, who will be the one, as we talked about a moment ago, who will lead this fight against God at the end of the age, and will be incarnated by the devil himself? It certainly doesn't serve the devil's purposes. Remember that the devil is not omnipotent as God is; he is not omniscient and omnipresent as God is. So, while God's power can be everywhere at all times, the devil has spatial limitations to who he is, in the sense that he can't be everywhere at once. So, he would not want to come into someone because then he can't be directing his troops on a worldwide basis of evil.
 
 [00:56:12] Art Bell:  
 There are those who say the Antichrist is alive on Earth now. Do you believe that may be so?
@@ -1997,7 +1997,13 @@ Morning, Art.
 Good morning.
 
 [02:23:33] Caller 10:  
-That was a great show tonight. You know, in the Bible, it says there was a race on earth before man, and I'm just wondering what that city. I mean, you know, you never know. I've got an idea for a guest that I think will put chills down your back. He, this guy just won the Associated Press Broadcast Award for investigative journalism, and story went on to win the Edward R. Murrow Award, which I guess, is a pretty big deal. But a few years ago, who is he? His name's John Stevens.
+That was a great show tonight. You know, in the Bible, it says there was a race on earth before man, and I'm just wondering what that city. I mean, you know, you never know. I've got an idea for a guest that I think will put chills down your back. He, this guy just won the Associated Press Broadcast Award for investigative journalism, and story went on to win the Edward R. Murrow Award, which I guess, is a pretty big deal. But a few years ago-
+
+[02:24:07] Art Bell:  
+Who is he?
+
+[02:24:08] Caller 10:  
+His name's John Stevens.
 
 [02:24:10] Art Bell:  
 John Stevens, and what does John Stevens do?

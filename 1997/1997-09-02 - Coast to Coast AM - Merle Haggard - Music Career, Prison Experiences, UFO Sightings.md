@@ -2423,7 +2423,13 @@ Well, I think you misread it.
 What was your Merle? What was your attitude about Vietnam War?
 
 [02:56:27] Merle Haggard:  
-Well, you see, the song he's referring to is called "I'm Proud to Be an Okie from Muskogee", and it was written about my father, who was from Muskogee, Oklahoma, and about people who lived there who felt the way that I would imagine they felt about the time that he's talking about when there was a period of disrespect for you know for anything, and I was. As dumb about it as anybody. And that's the result, the song is the result of my ignorance, if it's not written correctly. My attitude about the Vietnam War-I didn't know anything about it. Be very just be honest with the caller, and I don't think a lot of people, the people that were protesting, knew enough about it or had enough answers to be making the noise that they made in rebuttal to what he said.
+Well, you see, the song he's referring to is called "I'm Proud to Be an Okie from Muskogee", and it was written about my father, who was from Muskogee, Oklahoma, and about people who lived there who felt the way that I would imagine they felt about the time that he's talking about when there was a period of disrespect for you know for anything, and I was. As dumb about it as anybody. And that's the result, the song is the result of my ignorance, if it's not written correctly.
+
+[02:57:14] Art Bell:  
+My attitude about the Vietnam War-
+
+[02:57:18] Merle Haggard:  
+I didn't know anything about it. Be very just be honest with the caller, and I don't think a lot of people, the people that were protesting, knew enough about it or had enough answers to be making the noise that they made in rebuttal to what he said.
 
 [02:57:40] Art Bell:  
 I was there, and so I guess I had a kind of a different attitude about it. My attitude about war is that if you're going to fight it to win, or don't fight a half-assed war. And I'll tell you something, Merle. Lyndon Johnson, President Johnson. If I could have gotten to that president, I would have throttled him until all the air was gone. That man sat in the White House and plotted out the deaths of more people than I could possibly count or remember. And I patched a lot of them up, Merle. He fought that war in minutia. He featured himself to be a general, told us what we could and could not attack. Got an awful lot of people killed, in my opinion.

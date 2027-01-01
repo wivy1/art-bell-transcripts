@@ -89,7 +89,7 @@ And pardon?
 I said hello.
 
 [00:21:21] Caller 3 (Gary):  
-All right, I have a prediction. When Diane Sawyer was talking to the man in Iran, and when she was asking about war and stuff like that, he directed his talk to her about springtime. So I think in springtime, this spring, something's going to happen over in Iran Iraq, because George Bush ordered 20,000 soldiers over there, and when that happens, there's going to be a lot of soldiers that's going to be in harm's way, and with that many soldiers over there overseas, other countries will take advantage of that.
+All right, I have a prediction. When Diane Sawyer was talking to the man in Iran, and when she was asking about war and stuff like that, he directed his talk to her about springtime. So I think in springtime, this spring, something's going to happen over in Iran or Iraq, because George Bush ordered 20,000 soldiers over there, and when that happens, there's going to be a lot of soldiers that's going to be in harm's way, and with that many soldiers over there overseas, other countries will take advantage of that.
 
 [00:22:02] Art Bell:  
 I don't disagree with you. I think we're about to do something in Iran. All the signs point to imminent action with respect to Iran. Now, I think it would be a terrible mistake for us. On the other hand, we, the world, really cannot let them get the bomb, can we? It's damned if you do, and probably close to extinction if you don't. So I'm not sure what I would do if I was president. And are you really sure what you would do if you saw Iran on the verge of getting the bomb, or perhaps making a deal with Korea and obtaining one right away? What would you do if you were president? And before criticizing what any president does, I think it's well worthwhile to sit for a moment and try and imagine yourself being responsible for the safety and welfare of the American people. What would you do under those circumstances, or some others you could name? East of the Rockies, you're on the air.
@@ -469,7 +469,7 @@ Oh yeah, and you know it. In those days, there's the Cold War going on, and ther
 That's what governments do.
 
 [00:51:28] James Gilliland:  
-Exactly, but nowadays, you know, in the interest of national security, we really need to choose peace and align with these benevolent ones and get rid of these weapons of mass destruction. You know, the real
+Exactly, but nowadays, you know, in the interest of national security, we really need to choose peace and align with these benevolent ones and get rid of these weapons of mass destruction. You know, the real ones.
 
 [00:51:39] Art Bell:  
 James, I'm with you all the way, but buddy, I just don't see it happening, and I don't see it. Certainly, it's not happening now. If you look around the world, and as far as the future is concerned, I would love to see it happen, but and I hate to be cynical, but we don't seem to be moving that way.

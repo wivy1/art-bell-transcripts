@@ -834,7 +834,7 @@ You first, sir.
 Well, there's wild speculation. You know, this is basically all wild speculation, but you know, we would have to know how genetically close humans and Sasquatches are. Now, if they are Neanderthals, which some people have theorized, or Denisovans, or some of these, you know, fairly recent sub branches of Homo, the genus Homo, then yes, I guess theoretically it's possible. But if you're talking about something that comes from a lineage, say, hundreds of thousands of years ago, like Gigantopithecus or Homo erectus or something like that, then the chances are that there has been so much time has passed since we genetically split at that point that we would not be able to successfully hybridize.
 
 [01:43:47] Caller 6 (Jason):  
-But don't you think that given the time that people have been claiming they see Sasquatch and stuff, they've basically been on the same speed of biological evolution that we have? So we can assume that we're at least close enough. I mean, I'm not saying that like with other species. Like if we were to try to mate with Otter Man, that would work. But with us being so close to,
+But don't you think that given the time that people have been claiming they see Sasquatch and stuff, they've basically been on the same speed of biological evolution that we have? So we can assume that we're at least close enough. I mean, I'm not saying that like with other species. Like if we were to try to mate with Otter Man, that would work. But with us being so close to their primate structure.
 
 [01:44:11] Ken Gerhard:  
 I get your point. You have the story of Stalin's ape men, you know. Of course, you know there were these diabolical experiments that some of Stalin's scientists were trying to crossbreed humans and different great apes. Again, it's a question of, and I don't pretend to be an expert in genetics, but it's a question of the time period that we split. Case in point, dogs and wolves, or dogs and coyotes, can crossbreed fairly successfully because they only split about 15,000 years ago. That's just a drop of water in the bucket. But dogs and other caniforms, like bears, for example, split about 15 million years ago, and so that divergence was so long ago, and they're so have become so genetically diverse and different that there's no way that those types of animals can interbreed.
@@ -936,7 +936,7 @@ I get it. I heard what you said, but I've never heard of a bat hovering. We have
 Well, I'm curious. How big did the bat ultimately appear to be once it was right in front of your face?
 
 [01:50:08] Art Bell:  
-Right, he's not that big, but you know, by perception, when it's that close, obviously, it seems big, so he sort of debunked his own story by saying, "No, look, it was virtually right in front of my face." But I've never seen a bat hover.
+Right, he said, "Not that big," but you know, by perception, when it's that close, obviously, it seems big, so he sort of debunked his own story by saying, "No, look, it was virtually right in front of my face." But I've never seen a bat hover.
 
 [01:50:21] Ken Gerhard:  
 No, I don't think so. Bats typically they have a very fast, rapid movement of their wings. That's kind of the design that. But you know, going back to the bat theory or suggestion, now you do have some pretty darn big bats over in the old.

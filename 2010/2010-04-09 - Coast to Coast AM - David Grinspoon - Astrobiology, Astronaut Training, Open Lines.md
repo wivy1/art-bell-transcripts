@@ -547,7 +547,7 @@ A drone contraption. Okay.
 So you know, I've seen things that if somebody that somebody who was prone to interpret things as evidence of you know some other intelligent presence would probably find to be pretty good ammunition.
 
 [01:35:54] Art Bell:  
-Then it surprises you that so many people believe in UFOs, believe that they're extraterrestrial life of some sort, right?
+Then it shouldn't surprise you that so many people believe in UFOs, believe that they're extraterrestrial life of some sort, right?
 
 [01:36:04] David Grinspoon:  
 Well, I mean, it fuels that belief. There are many things that we don't understand. That if you watch the sky long enough and carefully enough over enough years, you'll probably see things you don't understand. And you know, if you're the kind of person who has a rational bent and doesn't want things to be mysterious and wants to say, well, we can understand everything, you'll find some way to explain that, you know, and maybe you'll be right, or maybe you'll just be comforting yourself by thinking you have an explanation. And if you're the kind of person that feels, you know, that sees evidence for intelligent visitors, then that will sort of fuel that belief, you know. So we tend to, I think, we tend to interpret things we see in terms of our already existing belief systems and kind of reinforce those beliefs, you know.

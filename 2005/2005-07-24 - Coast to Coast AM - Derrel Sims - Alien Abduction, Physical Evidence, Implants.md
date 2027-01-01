@@ -974,7 +974,7 @@ That's just one of many cases. But the findings were rather remarkable, from my 
 Yeah, hold on. Now, when you say meteoric in origin, that means that they found exactly what that doesn't belong on Earth?
 
 [01:06:58] Derrel Sims:  
-They found a first. It's important for your audience to understand this: that the objects were sent to scientists dispassionate who had no knowledge of any alien or any surgery, anything. All they got was metal that they were to analyze. They were paid $22,000 to analyze metal. That's it.
+They found a- First, it's important for your audience to understand this: that the objects were sent to scientists dispassionate who had no knowledge of any alien or any surgery, anything. All they got was metal that they were to analyze. They were paid $22,000 to analyze metal. That's it.
 
 [01:07:17] Art Bell:  
 Got it.
@@ -1964,7 +1964,7 @@ I said, "Well, my in my last experience, I said I've never described the entitie
 Okay, if they're not here to save the planet, then what are they here for?
 
 [01:57:58] Derrel Sims:  
-These entities are here. The second tier and higher are the ones that make those decisions about what is to be done. And I think that based on what we're seeing, that the generational effects, how they seem to followed us for who knows for how many generations, but-
+These entities are here. The second tier and higher are the ones that make those decisions about what is to be done. And I think that based on what we're seeing, that the generational effects, how they seem to followed us for who knows for how many generations, but that's just guesswork.
 
 [01:58:18] Art Bell:  
 The answer to the question- The answer to the question is-
@@ -2540,7 +2540,7 @@ Do not do that.
 Right. So I'm glad you trust me, sir. And maybe if you're ever there, or I'm, he, I'm with you, or close by, I would be glad to make arrangements. But otherwise, ah, don't ship. Any suggestions or ideas, Derrel?
 
 [02:28:45] Derrel Sims:  
-I sure do. The one of the predictions I made in the 250 surgeons. A fourth prediction I made was that, and eventually we will find objects inside people that have technology.
+I sure do. The one of the predictions I made in the- to the 250 surgeons. A fourth prediction I made was that, and eventually we will find objects inside people that have technology.
 
 [02:28:56] Art Bell:  
 Right.

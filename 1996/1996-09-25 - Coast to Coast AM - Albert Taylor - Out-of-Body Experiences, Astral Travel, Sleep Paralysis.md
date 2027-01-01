@@ -310,7 +310,7 @@ Al, it shall be then. All right, Al. So many people have shared this experience 
 Exactly.
 
 [00:32:02] Art Bell:  
-Now I got some other calls. Then the other calls started coming, and people said, "Hey, look, I put my hand down, or my hand felt like it was falling through the bed, and others have said I felt myself rise out of my body, and these these are people who let it go.
+Now I got some other calls. Then the other calls started coming, and people said, "Hey, look, I put my hand down, or my hand felt like it was falling through the bed." And others have said, "I felt myself rise out of my body." And these these are people who let it go.
 
 [00:32:22] Albert Taylor:  
 Right.

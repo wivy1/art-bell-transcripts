@@ -482,7 +482,7 @@ Yeah, short of an invasion, but a blockade, for example, which would be a genera
 The let me play devil's advocate with you a little bit. The United States has a long reach. We control outside of Cuba, and that's by prior agreement. We pretty much control all within our sphere of influence. I mean, wouldn't you agree? Outside of Cuba,
 
 [00:55:33] Charles R. Smith:  
-Well, vis-a-vis Cuba, we could easily shut it off if we wish. But
+Well, vis-a-vis Cuba, we could easily shut it off if we wish. But we don't want to.
 
 [00:55:37] Art Bell:  
 Oh, we could change it any time we wanted. But there's an agreement there. I think everybody knows that. But aside from Cuba, we pretty much control everything within our realm. And there are some people who would say that China, being a world power, and it is a world power, may indeed, in effect, have a right to control their sphere of influence. And I don't know if there's a hell of a lot we can or should do about that. Now, what do you say to that kind of thinking?

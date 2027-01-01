@@ -854,10 +854,10 @@ Well. They originally were pouring water and pouring water over these reactors, 
 Yeah.
 
 [01:34:14] Art Bell:  
-In trying to keep it cool, trying to keep the bigger disaster.
+In trying to keep it cool, trying to keep the bigger disaster from occurring.
 
-[01:34:17] Paul Gunter:  
-They're still doing that.
+[01:34:16] Paul Gunter:  
+And that's an everyday- They're still doing that.
 
 [01:34:18] Art Bell:  
 Yeah, that's right. And so, where is all that water going? Well, they're storing some of it. They started storing some of it, but in the beginning, that water was just washing right into the Pacific. Was it not?

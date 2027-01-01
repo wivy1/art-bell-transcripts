@@ -1451,13 +1451,13 @@ Personal violence, right, or other forms of life. It's very different.
 Yeah, but a lot of times, what's intended to be property damage, you know, when people go out and blow up abortion clinics or whatever their cause is, they end up killing people. You would consider those to be what innocent victims, collateral damage.
 
 [02:14:50] John Zerzan:  
-That's going to be a problem if and when it happens. But if you're, I mean, I'm, I,
+That's going to be a problem if and when it happens. But if you're, I mean, I'm, I-
 
 [02:14:54] Art Bell:  
-It's already happening.
+It's already happened.
 
 [02:14:55] John Zerzan:  
-It's nothing to do with blowing up abortion clinics.
+have nothing to do with blowing up abortion clinics, so-
 
 [02:14:57] Art Bell:  
 I understand, John, but I'm just saying that property damage is property damage, and sometimes attendant with property damage is human damage.
@@ -1874,10 +1874,10 @@ And so
 In this situation, this context, there certainly are.
 
 [02:48:52] Art Bell:  
-So whether or not there used to be,
+So-
 
-[02:48:54] John Zerzan:  
-I don't think so. But you know, maybe we'll never know that for sure.
+[02:48:52] John Zerzan:  
+Whether or not there used to be, I don't think so. But you know, maybe we'll never know that for sure.
 
 [02:48:57] Art Bell:  
 Well, my guess would be in that idyllic time that you're talking about that I'm not sure existed. That people probably chewed on stuff and partied. You know, that's why I'm saying I think the whole thing is is human nature, and in some ways, your fight is against human nature. I know you don't view it that way, but

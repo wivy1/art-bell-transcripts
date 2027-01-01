@@ -1010,7 +1010,7 @@ No, at that point, you see, that's the problem with that whole thing. Is I don't
 Well, here's the counter doctrine. All right, you attempt, you go ahead and you throw your missiles. They detect them, and they throw the remaining missiles on their side. Okay, and you know what the result is of that.
 
 [01:16:11] Art Bell:  
-Well, remember the use them or lose them doctrine too. Everybody's going to be thinking about that after this deadline.
+Well, remember the use them or lose them doctrine too. Everybody's going to be thinking about that after they start flying.
 
 [01:16:16] Charles R. Smith:  
 Well, you got to remember their new missiles that they've deployed. The DF-31s are mobile ballistic missiles.

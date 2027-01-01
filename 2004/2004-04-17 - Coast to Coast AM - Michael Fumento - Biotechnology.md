@@ -2366,7 +2366,7 @@ So this is Chris in Albuquerque again, and I still can't believe what I'm hearin
 Okay, well, just hit us one at a time here.
 
 [02:45:37] Caller 9 (Chris):  
-Okay, one at a time, but don't disconnect me. Okay, everybody knows that essentially 2,4-D, the Agent Orange, is not carcinogenic, even though it produces dioxin. So this author, who's medical, who's a scientific background, I'm starting to doubt about, is claiming that dioxin is not carcinogenic.
+Okay, one at a time, but don't disconnect me. Okay, everybody knows that essentially 2,4-D, the Agent Orange, is not carcinogenic, even though it produces dioxin. So is this author, whose medical- whose scientific background I'm starting to doubt about, is claiming that dioxin is not carcinogenic?
 
 [02:45:56] Michael Fumento:  
 That's right, not to a human.

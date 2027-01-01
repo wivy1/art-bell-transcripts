@@ -1751,7 +1751,7 @@ What?
 Yeah, yeah, it's a nightmare, and I think as we see more possessions, are we're going to have a terrible time because perhaps these exorcisms may not be as effective.
 
 [01:33:20] Art Bell:  
-Well, obviously not. If they're fooling around with the wording, it sounds like some sort of PC exorcism, right?
+Well, obviously not. If they're fooling around with the wording, it sounds like some sort of PC exorcist, right?
 
 [01:33:28] Kathleen A. Keating:  
 Seriously, you know, you can take it, you know, a course online or something and learn how to do it.

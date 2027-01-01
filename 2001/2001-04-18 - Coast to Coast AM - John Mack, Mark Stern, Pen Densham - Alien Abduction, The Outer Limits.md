@@ -314,7 +314,13 @@ But I can tell you the type of people you'd want to- You'd want an astrophysicis
 I- going back to what you said about the Earth being in trouble, I couldn't agree more. But our economy and the Third World nations that are following in our footsteps, well, Doctor, they all want what we have. They want, you know, a car. Maybe someday a dream of two cars. They want a house, and they want to be warm in the winter and cool in the summer. And, you know, basically, they want everything we have. And if they get it, then we're not all going to get there, are we?
 
 [00:54:46] John Mack:  
-Well, I mean, the whole question of standards of living, does it depend on fossil fuel consumption and SUVs that get 12 miles to the gallon? I mean, I- my little Honda can get 30 miles to the gallon, which is a third of that, you know. And is it possible to develop fuel economies or methods of transportation and heating our houses that don't destroy the environment at the rate that we're doing? In other words, could conservation, from an energy point of view, that we would- I agree with you. We should take the lead in this since we're the- we consume- what are we, 3% or 4% of the world's, 5% of the world's population and consume 25% of the energy. Something like that.
+Well, I mean, the whole question of standards of living, does it depend on-
+
+[00:54:52] Art Bell:  
+Energy?
+
+[00:54:52] John Mack:  
+Fossil fuel consumption and SUVs that get 12 miles to the gallon? I mean, I- my little Honda can get 30 miles to the gallon, which is a third of that, you know. And is it possible to develop fuel economies or methods of transportation and heating our houses that don't destroy the environment at the rate that we're doing? In other words, could conservation, from an energy point of view, that we would- I agree with you. We should take the lead in this since we're the- we consume- what are we, 3% or 4% of the world's, 5% of the world's population and consume 25% of the energy. Something like that.
 
 [00:55:35] Art Bell:  
 That's about right.

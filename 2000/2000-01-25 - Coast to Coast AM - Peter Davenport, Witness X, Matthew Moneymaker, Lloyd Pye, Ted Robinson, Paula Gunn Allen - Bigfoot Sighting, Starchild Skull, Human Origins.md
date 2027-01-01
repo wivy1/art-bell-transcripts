@@ -812,10 +812,10 @@ So anyway, she peels the dirt. She gathers her courage and she peels the dirt of
 So she got all, not just the skull, but all-
 
 [00:56:21] Lloyd Pye:  
-Not just the skull, but all the bones, put them in the basket. But she knew she had done something terribly wrong. But she felt compelled to keep them. So she hid them behind a tree near the home where she was staying, in the hopes that she'd figure out a way of what to do after she could get up the nerve to talk to somebody about it. A couple days later, a torrential rainstorm came and just drowned everything. And a couple days later, she went back to see if anything was left, and nothing was. Everything had been washed away. She went down where the rain, the gully would have gone, and everything washed away.
+Not just the skull, but all the bones, put them in the basket. But she knew she had done something terribly wrong. But she felt compelled to keep them. So she hid them behind a tree near the home where she was staying, in the hopes that she'd figure out a way of what to do after she could get up the nerve to talk to somebody about it. A couple days later, a torrential rainstorm came and just drowned everything. And a couple days later, she went back to see if anything was left, and nothing was. Everything had been washed away. She went down where the rain, the gully would have gone, and she found the two skulls.
 
-[00:56:56] Art Bell:  
-You mean all the bones were washed away?
+[00:56:55] Art Bell:  
+Everything washed away? You mean all the bones were washed away?
 
 [00:56:58] Lloyd Pye:  
 All the bones were gone. But she went looking and she found the two skulls minus the lower jaws. Your lower jaw is not attached to your skull. Your mandible is not attached by anything. So the mandibles were gone, but she did find the two skulls. She took those back, snuck them into her baggage, told no one, and snuck them back into the states. And then didn't tell anybody, but just kept them her whole life.

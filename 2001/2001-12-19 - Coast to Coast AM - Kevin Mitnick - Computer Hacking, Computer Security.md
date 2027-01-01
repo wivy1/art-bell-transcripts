@@ -2444,7 +2444,7 @@ Antitrust suit, yes, but I, I've always thought you know what? They're like bein
 You know, I thought about that too. That people are jealous of Bill Gates. A lot of this has to do with they always have to take down the king of the mountain.
 
 [02:39:11] Art Bell:  
-That's right. That's exactly right. I mean, they were on the wrong side of the federal government, not as wrong as you were, but wrong, and they ran into a lot of the same stuff in a lot of ways. They knew. And then
+That's right. That's exactly right. I mean, they were on the wrong side of the federal government, not as wrong as you were, but wrong, and they ran into a lot of the same stuff in a lot of ways. They knew too much.
 
 [02:39:24] Kevin Mitnick:  
 Yeah, then you think about these companies like Oracle that do competitive intelligence, and they actually hire PIs to go dig around in Microsoft's garbage cans to you know for you know to do to be competitive. And you have-
