@@ -2971,7 +2971,7 @@ Love your show. Listen, I've been a listener to your show since about November.
 Yes, sir.
 
 [02:39:35] Caller 36:  
-And today I just got in tune with what you were doing today. I forgot about you, Freddie Collins. I just had a couple of points. I'll listen to it after on the air.
+And today I just got in tune with what you were doing today. I forgot about your Friday call-ins. I just had a couple of points. I'll listen to it after on the air.
 
 [02:39:42] Art Bell:  
 Sure.

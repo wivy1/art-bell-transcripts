@@ -4477,13 +4477,25 @@ Okay, so you guys think of yourselves as originals?
 [03:44:33] Pete Shipley:  
 I have done a lot of original work. I know Disorder has done quite original work. In fact, everybody on the phone here has done a lot of original work.
 
-[03:44:42] Disorder:  
-Carolyn Meinel, on the other hand, is sort of like a thorn in our butter. A thorn in your. I'm going to tie her into the script kiddies. She's pretty much. She's the patron saint of script kiddies.
+[03:44:42] Garph:  
+Carolyn Meinel, on the other hand, is sort of like-
+
+[03:44:46] Pete Shipley:  
+A thorn in our buttocks.
+
+[03:44:48] Art Bell:  
+A thorn in your butts.
+
+[03:44:49] Garph:  
+I was going to tie her into the script kiddies. She's pretty much-
+
+[03:44:52] Disorder:  
+She's the patron saint of script kiddies.
 
 [03:44:54] Art Bell:  
 The patron saint of script kiddies.
 
-[03:44:56] Disorder:  
+[03:44:56] Garph:  
 Good one there.
 
 [03:44:58] Art Bell:  

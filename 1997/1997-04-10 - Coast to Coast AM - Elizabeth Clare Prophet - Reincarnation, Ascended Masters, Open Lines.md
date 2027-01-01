@@ -1559,7 +1559,7 @@ Oh, hi, Art. This is Sherman in Watsonville.
 Yes, sir.
 
 [02:00:05] Caller 14 (Sherman):  
-And I, Ron Taylor, love your show.
+And I want to tell- love your show.
 
 [02:00:07] Art Bell:  
 Thank you.

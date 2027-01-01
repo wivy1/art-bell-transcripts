@@ -74,7 +74,7 @@ Well, yeah, because he was a- Man, he was stronger than Nellie's breath. That so
 Uh-huh.
 
 [00:08:07] Amarillo Slim:  
-Very few people knew his name. His name was Rudolf Wanderone, and he was a showman and a good one. In fact, he told me one time I played him in an exhibition in Reno, and sculled out on him. I couldn't beat him at that time. And he says to me, "Say, you skinny cowboy, if you want some notoriety, go set yourself on fire." So I thought that was all right. That suited me just fine.
+Very few people knew his name. His name was Rudolf Wanderone, and he was a showman and a good one. In fact, he told me one time I played him in an exhibition in Reno, and sculled out on him. I couldn't beat him at that time. And he says to me, "Say, you skinny cowboy, if you want some notoriety, go set yourself on fire." So I thought Fats was all right. That suited me just fine.
 
 [00:08:32] Art Bell:  
 He was as good as his reputation says.

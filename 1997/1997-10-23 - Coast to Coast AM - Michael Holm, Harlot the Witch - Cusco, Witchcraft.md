@@ -2027,7 +2027,7 @@ To the entire world, I rebuke Christ as my savior. I rebuke him. I stand against
 All right.
 
 [02:43:25] Harlot the Witch:  
-I did what I did in that church, Mr. Bell. I did out of virtue. To know, what must, what I must have known at that time. Donnie, I
+I did what I did in that church, Mr. Bell. I did out of virtue. To know, what must, what I must have known at that time. I found out.
 
 [02:43:38] Art Bell:  
 I buy what you're saying,

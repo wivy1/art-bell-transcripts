@@ -1456,7 +1456,7 @@ I'm very well. Merry Christmas to both of you. I know we're short on time, so a 
 Energy is key to everything. Yeah.
 
 [02:35:49] Caller 19 (Richard):  
-Right. Fine. 10 years ago, in round numbers, David, you wrote an article for a now defunct Perceptions magazine. You may recall about Bogan Magzic and cold fusion. I was very fortunate to be able to edit that article for you and was in touch with you at that time.
+Right. Fine. 10 years ago, in round numbers, David, you wrote an article for a now defunct Perceptions magazine. You may recall about Bogdan Maglich and cold fusion. I was very fortunate to be able to edit that article for you and was in touch with you at that time.
 
 [02:36:09] David B. Sereda:  
 Oh wow!

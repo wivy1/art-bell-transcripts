@@ -2899,7 +2899,7 @@ Art, we also lost pictures off of the website. Now something to note here: this 
 Right.
 
 [03:06:23] Jonathan Reed:  
-It is done by another gentleman who is just a fabulous computer guy. We call him the web author. Call the web author. Without him, we would not be worldwide, just like yourself, Art. But this website has told people this story. The whole story is up there of what happened in chronological order, but we had pictures. Similar pictures to what you have, but different pictures, more pictures. People took them and stole them off the web, reproduced them, and somebody called me who was visiting Italy and said, "Did you know these pictures are being distributed in a in a booklet?"
+It is done by another gentleman who is just a fabulous computer guy. We call him web author. Cole, the web author. Without him, we would not be worldwide, just like yourself, Art. But this website has told people this story. The whole story is up there of what happened in chronological order, but we had pictures. Similar pictures to what you have, but different pictures, more pictures. People took them and stole them off the web, reproduced them, and somebody called me who was visiting Italy and said, "Did you know these pictures are being distributed in a in a booklet?"
 
 [03:07:07] Art Bell:  
 Oh my!

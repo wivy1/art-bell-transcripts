@@ -867,7 +867,7 @@ It actually sent signals back to the Earth control. It came back alive, but nobo
 All right, Paul.
 
 [01:35:28] Paul Stonehill:  
-Peter Puzakov, because they could not explain why such a well-prepared mission would disappear in a very strange place next to Moonlet Phobos, that some people believe is of artificial character.
+Professor Burdakov, because they could not explain why such a well-prepared mission would disappear in a very strange place next to Moonlet Phobos, that some people believe is of artificial character.
 
 [01:35:42] Art Bell:  
 You're telling me so much here, Paul. I mean, first of all,

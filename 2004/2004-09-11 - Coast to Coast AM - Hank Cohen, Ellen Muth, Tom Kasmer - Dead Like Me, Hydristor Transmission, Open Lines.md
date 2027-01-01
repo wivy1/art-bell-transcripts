@@ -2845,10 +2845,10 @@ Well, you were going to, nevertheless, somehow help the process along.
 Well, sure. I mean, they're absolutely, Art. There are Satanists inside the Roman Catholic Church.
 
 [02:33:13] Art Bell:  
-So far, I mean,
+So Father Martin did-
 
 [02:33:14] Caller 9:  
-Father Malachi would have told you that
+I mean, Father Malachi would have told you that.
 
 [02:33:15] Art Bell:  
 He did. He did tell me that.

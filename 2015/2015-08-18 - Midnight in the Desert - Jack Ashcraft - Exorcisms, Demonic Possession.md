@@ -107,7 +107,7 @@ Yeah, that was Cardinal Bea.
 Wow.
 
 [00:14:01] Jack Ashcraft:  
-Of course, like I said, some of the fans of Father Martin get upset when you mention that fact, but it is nonetheless a fact. Father Martin wrote under various pen names, books and articles in support of the subversion, the subversive element that was present at the Second Vatican Council, and he was on that payroll, and at some point in his life, he clearly came to the realization that "Whoa, I'm on the wrong side here," and he switched sides pretty quickly. So his information wasn't just because he was a Jesuit and worked with Pope. It was because he actively worked with the very subversive forces that he later in his life worked to combat, realizing the mistake he had made. I think.
+Of course, like I said, some of the fans of Father Martin get upset when you mention that fact, but it is nonetheless a fact. Father Martin wrote under various pen names, books and articles in support of the subversion, the subversive element that was present at the Second Vatican Council, and he was on that payroll, and at some point in his life, he clearly came to the realization that "Whoa, I'm on the wrong side here," and he switched sides pretty quickly. So his information wasn't just because he was a Jesuit and worked with popes. It was because he actively worked with the very subversive forces that he later in his life worked to combat, realizing the mistake he had made. I think.
 
 [00:14:58] Art Bell:  
 Have you heard anything about how his life ended?

@@ -1037,7 +1037,7 @@ All right, Tim, Denise, thank you both.
 Thank you.
 
 [01:37:51] Art Bell:  
-And good night. And Peter, hold on, and we will be right back. Michael Grumps.
+And good night. And Peter, hold on, and we will be right back. Like the drums.
 
 All right, back we are with Peter Davenport from the UFO Reporting Center, the National UFO Reporting Center in Seattle, Washington. I want to add right here, and this is very important. So please listen to me very closely. The National UFO Reporting Center in Seattle is an incredibly important resource. They operate on donations. Without donations, they don't operate, and so that means that you've got to help us out here. And so I'm making the appeal for Peter, if you would send a $10 or a $20 donation to keep the National UFO Reporting Center going, I would appreciate it, and I know Peter would, and it would keep things going up there and keep these reports coming. So if you could make out a check for $10 or $20 or whatever you can afford, and send it to, are you ready to write? Do you have a pencil? P.O. Box 45623. That's P.O. Box 45623, University Station, Seattle, Washington, zip code is 98145-0623. I don't know if you have to have that on there. 98145. So once again, just make out a check to the National. It's a nonprofit Washington State organization, National UFO Reporting Center. Make the check out to the National UFO Reporting Center, P.O. Box 45623, University Station, Seattle, Washington, zip code 98145. Here's the guy once again who runs that, Peter Davenport. Peter.
 

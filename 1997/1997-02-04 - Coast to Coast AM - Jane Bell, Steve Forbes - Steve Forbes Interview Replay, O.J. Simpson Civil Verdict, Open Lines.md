@@ -2823,7 +2823,7 @@ I have been scanning the news ever since, and I haven't heard anything.
 Trust me, it's true.
 
 [01:56:44] Caller 41 (Donna):  
-I've been getting these letters from various workers.
+I've been getting these letters from Mary's workers.
 
 [01:56:48] Art Bell:  
 Y'all?
