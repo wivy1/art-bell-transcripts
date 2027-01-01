@@ -2936,10 +2936,10 @@ No, somebody called the show the other night and asked why, what constitutional 
 Does everything have to be governed by the Constitution?
 
 [02:55:22] Art Bell:  
-Well, when it relates to laws, I don't think so.
+Well, when it relates to laws, I think-
 
-[02:55:26] Caller 38:  
-There's nothing in the Constitution that says I have to drive 55 miles an hour on the highway. However, the law says a person has to drive 55 miles an hour on the highway.
+[02:55:25] Caller 38:  
+I don't think so. There's nothing in the Constitution that says I have to drive 55 miles an hour on the highway. However, the law says a person has to drive 55 miles an hour on the highway.
 
 [02:55:38] Art Bell:  
 Well, the Constitution, though, allows that the government make laws for your welfare and safety.

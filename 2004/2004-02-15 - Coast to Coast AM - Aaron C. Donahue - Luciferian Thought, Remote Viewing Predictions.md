@@ -2415,10 +2415,10 @@ I'm wondering if Aaron has looked at the possibility that sometime in the far di
 All right, it's an interesting question. Certainly, you were headed that way, or you thought technology was, Aaron.
 
 [02:45:09] Aaron C. Donahue:  
-Yes, because our Earth is dying. People are frantic, and so they transfer their consciousness. They give up their bodies at a certain point in the future, and they transfer their consciousness into a computer matrix because it becomes uncomfortable to survive and live on a dying planet. And so they willingly give up their bodies and they transfer their consciousness into this matrix. But the matrix is-it's got a flaw. I don't know what that flaw is, and I think it's because we had to put together the program so quickly, and some of the hardware is flawed as well, and it's a nightmare for anyone who's caught in it. And when you make contact with any of the humans in it that were once human, they're begging to die. They want to warn you right now: don't go into the machine. Don't become a ghost in that matrix. Stay out of it.
+Yes, because our Earth is dying. People are frantic, and so they transfer their consciousness. They give up their bodies at a certain point in the future, and they transfer their consciousness into a computer matrix because it becomes uncomfortable to survive and live on a dying planet. And so they willingly give up their bodies and they transfer their consciousness into this matrix. But the matrix is-it's got a flaw. I don't know what that flaw is, and I think it's because we had to put together the program so quickly, and some of the hardware is flawed as well, and it's a nightmare for anyone who's caught in it. And when you make contact with any of the humans in it that were once human, they're begging to die. They want to warn you right now: don't go into the machine. Don't become a ghost in that matrix. Stay out of it. I agree.
 
 [02:46:04] Art Bell:  
-I agree. This is not cheery stuff, Aaron.
+This is not cheery stuff, Aaron.
 
 [02:46:07] Aaron C. Donahue:  
 No,

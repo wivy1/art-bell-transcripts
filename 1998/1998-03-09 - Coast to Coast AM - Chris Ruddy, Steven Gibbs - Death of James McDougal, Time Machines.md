@@ -53,7 +53,7 @@ It was some sort of strange drug that they slipped him. We all know they can do 
 Well, I don't know if McDougal was murdered or not. Well, I'm going to assume the story that we've been told by the government. However, I believe there should be a full investigation, just as there would be in any case. Art, if you took any case where there was a major criminal prosecution, and one of the key witnesses suddenly dies of a heart attack, even though he might have had some illnesses, two weeks after a major witness turned that was corroborating apparently parts of his story, that's Governor Tucker just turned apparently two weeks ago and agreed to cooperate with Starr. And he dies on the anniversary, six years to the day, March 8, 1992, when the scandal first breaks in the New York Times, when Jeff Gerth, a reporter for the Times, reports that the Whitewater scandal could hurt the Clintons and has all sorts of allegations from a person named James McDougal.
 
 [00:02:51] Art Bell:  
-All right, the skeptic in me for a second. Let's say, for example, that you are going to have McDougal off in jail. Okay. The last time you would do it would be on the anniversary of when it all began.
+All right, the skeptic in me for a second. Let's say, for example, that you are going to have McDougal offed in jail. Okay. The last time you would do it would be on the anniversary of when it all began.
 
 [00:03:06] Chris Ruddy:  
 Well, I wouldn't jump to that conclusion. I think that
@@ -71,7 +71,13 @@ Like the IRS auditing high-profile folks, that kind of thing.
 Yeah.
 
 [00:03:48] Art Bell:  
-Same theory. Same theory. Screw with us and you know, see what can happen.
+Same theory.
+
+[00:03:49] Chris Ruddy:  
+Same theory, I guess.
+
+[00:03:50] Art Bell:  
+Screw with us and you know, see what can happen.
 
 [00:03:53] Chris Ruddy:  
 Well, this was part of the problem in the Foster case, and again, as you know, I've never said Vince Foster was murdered, but a number of people obviously have. There are people like Webb Hubbell, who was telling people on the night of Foster's death he was murdered.

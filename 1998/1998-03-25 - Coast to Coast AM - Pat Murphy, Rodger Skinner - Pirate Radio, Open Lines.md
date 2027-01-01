@@ -3012,10 +3012,10 @@ Okay,
 the graphs, charts as they call them. Of course, the signal will go a little bit further than that, and I think a lot of a mistake a lot of pirates make is saying, well, you know, if I've got fifty watts, it'll go more than three point six miles, and it certainly will. But it lots of times won't be a good, strong, listenable signal, and we know from experience that a lot of people, if they start hearing a lot of static, fading, picket fencing, as it's called on FM, they're going to flip to another channel.
 
 [02:15:04] Art Bell:  
-On the other hand, if you make your programming bizarre enough, they'll listen through the static, to some degree.
+On the other hand, if you make your programming bizarre enough, they'll listen through the static.
 
-[02:15:10] Rodger Skinner:  
-Yeah, yeah. But there's an old sage that somebody told me once when I first got in broadcasting: the three essential items: programming, engineering, and sales.
+[02:15:09] Rodger Skinner:  
+To some degree, yeah. Yeah. But there's an old sage that somebody told me once when I first got in broadcasting: the three essential items: programming, engineering, and sales.
 
 [02:15:22] Art Bell:  
 Yep.

@@ -1580,7 +1580,7 @@ Right, come right in with it.
 And you just acquired yours late life, and as a scientist, how did you personally begin to reconcile this? I guess the NDE helped you a lot, but still, as a scientist, you must know that there's no rational explanation for what you're able to do.
 
 [01:51:14] Joyce Hawkes:  
-That's right, and it's been a real struggle. I mean, there were times early on when I thought, "What am I doing this for? Why I should still be doing science?" And I have always looked for what is the evidence? Is this real? What is what's happening? And I still struggle with what could be happening at a cell level to explain this. And that's kind of fun. I mean, there's new material. Just last year, Scientific American did a whole issue on nanotechnology, and one of the articles included something about the nanosphere and biology. That the cell is the right size and has the right speed of reactions.
+That's right, and it's been a real struggle. I mean, there were times early on when I thought, "What am I doing this for? Why? I should still be doing science." And I have always looked for what is the evidence? Is this real? What is what's happening? And I still struggle with what could be happening at a cell level to explain this. And that's kind of fun. I mean, there's new material. Just last year, Scientific American did a whole issue on nanotechnology, and one of the articles included something about the nanosphere and biology. That the cell is the right size and has the right speed of reactions.
 
 [01:52:10] Art Bell:  
 Yes.

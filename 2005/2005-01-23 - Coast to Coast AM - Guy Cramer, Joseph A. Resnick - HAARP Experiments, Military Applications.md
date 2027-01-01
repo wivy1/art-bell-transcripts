@@ -2368,7 +2368,13 @@ Americans are not a, we're not an aggressive lot. We're friendly lot.
 Oh.
 
 [02:18:17] Joseph A. Resnick:  
-But if you put us in a corner, and if we had to use something like this, if something like HAARP existed or one of the other systems existed, then you'd use it. End of story. That's not to say it exists, but if we had to use something like this, and if it didn't exist, we would bring it into existence, and it would exist, and we'd use it, probably. That's pretty philosophical, Art, and it's all it's theoretical.
+But if you put us in a corner, and if we had to use something like this, if something like HAARP existed or one of the other systems existed, then you'd use it. End of story. That's not to say it exists, but if we had to use something like this, and if it didn't exist, we would bring it into existence, and it would exist, and we'd use it, probably.
+
+[02:18:42] Art Bell:  
+That's pretty philosophical, all right.
+
+[02:18:43] Joseph A. Resnick:  
+I'll qualify that. And it's all - it's theoretical.
 
 [02:18:46] Guy Cramer:  
 What was your comment about the sledgehammer there, Joe?
@@ -2440,7 +2446,7 @@ Huh.
 And getting a laser through the ionosphere. I mean, there was that shuttle experiment years ago where they beam the laser onto the cockpit window of the shuttle.
 
 [02:21:14] Joseph A. Resnick:  
-Let me digress just for a second, Art, with regard to the caller's inquiry and that laser system. In last month's issue of National Defense Magazine, that's put out by the NDIA, which I'm a life member, by the way. There's a nice article in there that talks about the defense system over DC that uses that exact same system. So, go to NDIA's website, `ndia.org`, and you know do a little homework, and you can find out more about that. It's nothing. It's not an offensive weapon. It says it's a defense mechanism.
+Let me digress just for a second, Art, with regard to the caller's inquiry and that laser system. In last month's issue of National Defense Magazine, that's put out by the NDIA, which I'm a life member, by the way. There's a nice article in there that talks about the defense system over DC that uses that exact same system. So, go to NDIA's website, `ndia.org`, and you know do a little homework, and you can find out more about that. It's nothing. It's not an offensive weapon. It's a defense mechanism.
 
 [02:21:44] Art Bell:  
 A defensive weapon?
@@ -3154,7 +3160,7 @@ What happened is that the Department of National Defence in Canada was requested
 It's a fair, straight-on question, gentlemen. As we try and get past this stupid phone thing, okay, there we go. I've too heard the rumors that man just spoke about that there may have been something HAARP-related that caused that great blackout? Any comments? Anybody dare comment?
 
 [02:51:04] Guy Cramer:  
-I think the reasons were actually quite simple, and other urban legends you might have heard is probably part of the disinformation process around.
+I think the reasons were actually quite simple, and other urban legends you might have heard is probably part of the disinformation process surrounding HAARP.
 
 [02:51:15] Joseph A. Resnick:  
 Yeah, I think somebody knocked the Coke over on a control panel.

@@ -399,7 +399,13 @@ You do so.
 Was I not correct about global warming? Now the methane bubbles are bubbling up from the boiling pits of sewage. They're bubbling up, and now
 
 [00:33:01] Art Bell:  
-You never called that global warming. You were talking about the pits of sewage in hell. You never connected that to global warming. Don't be twisting words, J.C. Come on, don't be twisting words, J.C. Come on.
+You never called that global warming. You were talking about the pits of sewage in hell. You never connected that to global warming.
+
+[00:33:08] Caller 8 (J.C. Webster III):  
+Hell is in the center of the Earth!
+
+[00:33:08] Art Bell:  
+Don't be twisting words, J.C. Come on, don't be twisting words, J.C. Come on.
 
 [00:33:14] Caller 8 (J.C. Webster III):  
 Sir. We know that these methane bubblers are coming from the center of hell, directly from hell, where all the dirty pornographers are. I want to talk about Mel Gibson who has the courage to make Christian movies about Jesus. He won't make the filth that Hollywood wants. They want these movies with gay cowboys that give them Academy Awards. And now I that movie has forever. It was a direct attack on the American icon, a direct attack on America itself, because the image of the cowboy is America.

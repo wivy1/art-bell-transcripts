@@ -923,10 +923,10 @@ Are you ready for this one? Oh boy.
 Probably not, but go ahead.
 
 [01:15:12] Ronnie Rennae Foster:  
-Yeah. So the ghosts are all gone, and now we had to deal with our demon and the egg. And Laura Lee woke him back up, and he was ticked off.
+Yeah. So the ghosts are all gone, and now we had to deal with our demon and the egg. And Laura Lee woke him back up.
 
-[01:15:25] Laura Lee Mistycah:  
-He was not a happy camper, and he's smelling again and raising all kinds of heck.
+[01:15:22] Laura Lee Mistycah:  
+And he was ticked off. He was not a happy camper, and he's smelling again and raising all kinds of heck.
 
 [01:15:31] Ronnie Rennae Foster:  
 And everybody smelled this rotten egg smell, and he's cursing, and he's spitting, and he's fuming, and it was horrible.
@@ -2003,7 +2003,7 @@ But that doesn't mean that there aren't alien shove-ins that somebody would perc
 Oh, that's such a good. That's a very good point.
 
 [02:19:09] Laura Lee Mistycah:  
-Very strange, bizarre alien being that shoves in. People would perceive that as a demon if it didn't look like a human being.
+Very strange, bizarre alien being that shoves in. People would perceive that as a demon if it didn't look like a humanoid.
 
 [02:19:18] Art Bell:  
 Oh, look in real life. Forget the other side. This side, you see an alien, and it's probably going to be so different that you're going to perceive it if it's

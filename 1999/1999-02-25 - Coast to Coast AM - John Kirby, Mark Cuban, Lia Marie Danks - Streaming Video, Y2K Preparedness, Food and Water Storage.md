@@ -3279,13 +3279,13 @@ Yes,
 Said something in his third book that I remember a lot. He said people create in three ways: they create as part of a group, like mass consciousness; they create unconsciously, usually through fear or prior programming; and they create intentionally and deliberately, and very consciously. And it seems to me that mass consciousness or the society that we live in created this problem 50 years ago. And at this point, it's not a matter of whether I believe it's going to happen or not. It is a situation that exists. What is facing us now is how we respond to this problem. Do we respond from unconscious fear programs? Do we just go along with the group, or do we deliberately, and consciously, and intentionally chart a course for ourselves so that we can respond wisely to what is coming?
 
 [02:36:20] Art Bell:  
-What do you suspect about how people will respond?
+What do you suspect?
 
-[02:36:24] Lia Marie Danks:  
-About which way it's going to go?
+[02:36:23] Lia Marie Danks:  
+About how people will respond?
 
-[02:36:25] Art Bell:  
-Yes.
+[02:36:24] Art Bell:  
+About which way it's going to go, yes.
 
 [02:36:26] Lia Marie Danks:  
 Well, I just think it's up to anybody that has any intimation of a problem to get the word out and not to worry about what people think about them because if I'm wrong, I'm more than willing to be wrong. I'm not attached to that at all, like you said, but I certainly don't want to look back and say I could have, should have done something

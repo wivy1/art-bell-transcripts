@@ -190,7 +190,7 @@ Oh no, in terms of geologic time, I mean, these things go on for thousands of ye
 Yeah, well, it did in this case, and that's what we are: absolutely weather-dependent. And wherever you live in the world, when the climate changes, everything else is going to change too. Everything.
 
 [00:15:38] Art Bell:  
-All right. So many people, when you talk about global warming, rapid climate change, they go. Oh, it's such baloney! We've only been keeping records as a human race for a little while, anyway, and it's just a politically inspired baloney.
+All right. So many people, when you talk about global warming, rapid climate change, they go, "Oh, it's such baloney! We've only been keeping records as a human race for a little while, anyway, and it's just a politically inspired baloney."
 
 [00:15:56] Whitley Strieber:  
 Yes. Well, it's been politicized, but you know the truth of the matter is, like for example, the Kyoto Agreement. The president is not wrong about the Kyoto Agreement at all. He claims that there's got to be a better way, and he's right. Interestingly enough, just a couple of weeks ago, there was a big study published about one of the big one of the features of the Kyoto Agreement is that countries can grow trees in order to offset their carbon dioxide emissions. However, it turns out that trees are not necessarily going to do that, and may even add to global warming.

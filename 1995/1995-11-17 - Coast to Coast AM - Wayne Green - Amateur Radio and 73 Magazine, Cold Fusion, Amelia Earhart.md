@@ -1084,13 +1084,13 @@ And here is something that costs maybe 25¢ per person to cure it, and that is j
 So then, what you're telling is, is this will be given a good test, AMA or not, it is going to get a test.
 
 [01:06:55] Wayne Green:  
-I believe so. Every time I mention this to any of the people involved with AIDS in this country, they get absolutely furious. They say it's impossible. It can't be. AIDS is incurable.
+I believe so. Every time I mention this to any of the people involved with AIDS in this country, they get absolutely furious. They say, "It's impossible. It can't be. AIDS is incurable!"
 
 [01:07:08] Art Bell:  
-Well, you know, we are biological, electrical, biological beings, and I don't think it's impossible. So I say, give it.
+Well, you know, we are biological, electrical, biological beings, and I don't think it's impossible. So I don't...
 
-[01:07:19] Wayne Green:  
-You know, let's give it a real try. But as I say, there are clinics now in Mexico and in Jamaica and several other countries that are using this with great success, and they're having enormous success with a number of other illnesses also, and even with cancer.
+[01:07:18] Wayne Green:  
+Well, I say give it a... you know, let's give it a real try. But as I say, there are clinics now in Mexico and in Jamaica and several other countries that are using this with great success, and they're having enormous success with a number of other illnesses also, and even with cancer.
 
 [01:07:37] Art Bell:  
 It's incredible.

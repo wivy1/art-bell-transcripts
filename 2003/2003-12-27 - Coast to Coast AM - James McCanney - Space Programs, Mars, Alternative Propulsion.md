@@ -2294,7 +2294,7 @@ I have a quick question for you. You talked about 100,000 Chinese people being i
 The possibility of war, you mean?
 
 [02:40:48] Caller 17:  
-Yeah, with mutually assured destruction doesn't exist anymore. If there's 100,000 Chinese people,
+Yeah, with mutually assured destruction doesn't exist anymore if there's 100,000 Chinese people on the moon.
 
 [02:40:54] Art Bell:  
 You know, I never thought about that. All right, actually, that's a fairly interesting question. If, particularly with perhaps the way the Chinese think about things, if there are 100,000 Chinese in space or on the moon or in Mars, wherever, then there is no longer the absolute mutual assured destruction any longer is there because the Chinese would continue.

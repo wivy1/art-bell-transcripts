@@ -20,7 +20,7 @@ That's correct, Art.
 And where is that from?
 
 [00:03:30] Fred Bell:  
-Verdun University in Pasadena.
+Bernadean University in Pasadena.
 
 [00:03:32] Art Bell:  
 Okay, and your master's in physics?

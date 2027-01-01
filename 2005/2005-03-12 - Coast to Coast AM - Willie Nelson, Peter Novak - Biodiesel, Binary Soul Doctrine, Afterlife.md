@@ -505,7 +505,7 @@ Oh, I didn't say I didn't have questions. I said there are questions. Did you he
 Well, actually, I just got part of it. I was in my vehicle, but
 
 [00:37:35] Art Bell:  
-I see. So you didn't hear. Well, there are questions, but what I'm saying is that none of them point to we did it to ourselves. President Bush authorized the attacks that knocked down and killed thousands of Americans. I'm fed up with this kind of stuff, and that's the article that I was referring to, sir.
+I see. So you didn't hear. Well, there are questions, but what I'm saying is that none of them point to "we did it to ourselves. President Bush authorized the attacks that knocked down and killed thousands of Americans." I'm fed up with this kind of stuff, and that's the article that I was referring to, sir.
 
 [00:37:54] Caller 9:  
 Well, what about the evidence the other way? What evidence have you?

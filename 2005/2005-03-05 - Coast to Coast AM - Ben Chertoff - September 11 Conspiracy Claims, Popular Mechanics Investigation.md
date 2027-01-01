@@ -729,7 +729,7 @@ So you could I suppose you could cite it as evidence of explosives, but in fact 
 Exactly, exactly. It's really the simple answer that answers this question.
 
 [01:37:52] Art Bell:  
-No plane debris at the Pentagon. Let's jump over there very quickly. This one I've heard on my I've had people challenge me. There's no plane. They say that hit the Pentagon. This is ridiculous. There were no plane parts there. And then I usually ask the person. Well, then okay, what happened to that airplane and all those people? And they say, "Well, we don't know. Maybe it flew by, and something else-a missile hit it, or whatever." So, deal with the Pentagon thing.
+No plane debris at the Pentagon. Let's jump over there very quickly. This one I've heard on my I've had people challenge me. "There's no plane," they say, "that hit the Pentagon. This is ridiculous. There were no plane parts there." And then I usually ask the person, "Well, then okay, what happened to that airplane and all those people?" And they say, "Well, we don't know. Maybe it flew by, and something else-a missile hit it, or whatever." So, deal with the Pentagon thing.
 
 [01:38:22] Ben Chertoff:  
 That's one of the most widespread.

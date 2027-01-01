@@ -60,7 +60,7 @@ I'd like to talk about the East Coast blackout and the Phoenix pipeline break an
 Yeah. In other words, you think you feel you can tie the break in the gas line in Phoenix to the outage in on the East. Okay. Yeah, that'd be interesting. Go ahead. Let's hear it.
 
 [00:26:03] Caller 1 (Steve):  
-Okay. Dr. Sky was down here in Phoenix talking on the radio, and he pointed out that not only did the East Coast blackout, Canada blacked out, but simultaneously Along the 40 our 45th Northern latitude line, Spain blacked out, France blacked out, and the nation of Georgia also blacked out simultaneously.
+Okay. Dr. Sky was down here in Phoenix talking on the radio, and he pointed out that not only did the East Coast blackout, Canada blacked out, but simultaneously along our 45th Northern latitude line, Spain blacked out, France blacked out, and the nation of Georgia also blacked out simultaneously.
 
 [00:26:25] Art Bell:  
 All right, now how do you tie that to the?

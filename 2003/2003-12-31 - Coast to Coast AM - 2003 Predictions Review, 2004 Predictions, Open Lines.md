@@ -109,7 +109,19 @@ Well, uh-
 I never heard that.
 
 [00:09:53] Caller 2:  
-Oh no! Wow! I can't believe that he mentioned about a shadow government, behind the scenes, a shadow government in the United States. It blew me away hearing him say shadow government.
+Oh no! Wow! I can't believe that he mentioned about a shadow government-
+
+[00:09:59] Art Bell:  
+Did he?
+
+[00:09:59] Caller 2:  
+Behind the scenes, a shadow government.
+
+[00:10:01] Art Bell:  
+In the United States?
+
+[00:10:02] Caller 2:  
+It blew me away hearing him say shadow government.
 
 [00:10:06] Art Bell:  
 I really, I just, I don't think he said that.
@@ -121,7 +133,7 @@ Okay. Well, you know, maybe somebody out there might.
 Well, I'm sure they will.
 
 [00:10:13] Caller 2:  
-I mean, prove me wrong or prove me right. In what I do remember.
+I mean, prove me wrong or prove me right. But I do remember him saying that.
 
 [00:10:17] Art Bell:  
 In what circumstance, sir? In what circumstance? What speech? What appearance did he talk about?

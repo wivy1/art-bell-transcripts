@@ -4080,7 +4080,7 @@ Well, what you say may be absolutely true. Maybe, and he at this point could act
 Yes, I understand that, and I understand your frustration and the listener's frustration as well. I'm sure that what he said to you - that there was reasons why he couldn't come forth - is true, because I believe him to be a very honest individual, and I'm sure that it's very difficult for him, whatever the position he is in right now. He didn't intend for it to happen this way. I'm almost willing to bet on that.
 
 [03:05:04] Art Bell:  
-Well, he talks about believing that, as a matter of fact, he said it - that why we were told that we would be slammed with disinformation. He said that. Now, if he is aware that this is disinformation designed to discredit him, I cannot imagine a scenario where either publicly or privately he would not pursue clearing his name. Can you?
+Well, he talks about believing that, as a matter of fact, he said it - that "Why, we were told that we would be slammed with disinformation." He said that. Now, if he is aware that this is disinformation designed to discredit him, I cannot imagine a scenario where either publicly or privately he would not pursue clearing his name. Can you?
 
 [03:05:39] Caller 52 (Diana):  
 Well, like I say, I don't know. I'm not walking in his shoes. All I know is that I've met the man and talked with him, and I believe that he is a very high principled man. And if he is protecting somebody or not coming forth for a reason, he has his reasons, and I'm sure that they are good reasons, and I can't imagine what they could be either. And I understand why people are coming forth and saying this and that about him that's nega-

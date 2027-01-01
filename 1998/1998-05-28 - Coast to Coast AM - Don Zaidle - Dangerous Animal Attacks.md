@@ -777,7 +777,7 @@ Not small children.
 Okay. All right. Well, then you're probably okay. That's textbook stuff. You know, wild animals attempting to tame on like pets or whatever. I mean, especially after their adult stage or even sub adult stage, it's an exercise in futility for the most part.
 
 [00:49:50] Art Bell:  
-Well, so it really is as you say then, and as this story that I read at the beginning of the hour. I mean, they're saying too, animal attacks all over the place are increasing. Is it bucking? Are we violating their world? Is that why?
+Well, so it really is as you say then, and as this story that I read at the beginning of the hour. I mean, they're saying too, animal attacks all over the place are increasing. Is it be- Are we violating their world? Is that why?
 
 [00:50:03] Don Zaidle:  
 No, no. Once see that's the politically correct explanation. There are three basic reasons for these increases in animal attacks. The first reason is there are more animals. Period. Of all kinds, all across this country, there are dozens upon dozens upon dozens of urban and suburban communities having problems with white-tailed deer. You know, decimating yards, wandering around in playgrounds, yada yada yada. They're overpopulated in the extreme. There is also a reciprocal increase in predatory species. Everything from raccoons to coyotes to bears to you name it. And I'm going to tell you a coyote story or two here in just a moment.
