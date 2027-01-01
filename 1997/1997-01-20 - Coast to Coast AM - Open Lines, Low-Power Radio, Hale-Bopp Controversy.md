@@ -3401,7 +3401,7 @@ See, I guess that's the difference between paranormal and real science. Real sci
 It absolutely is. I'm not claiming. In a lot of cases, for example, I put up pictures of chupacabras. I put people on the air who claim they have made time machines.
 
 [02:41:35] Caller 46:  
-But what about money invested? Were there people gaining financially from this fraud?
+But what about money invested? Aren't people gaining financially from this fraud?
 
 [02:41:41] Art Bell:  
 Ah, who?

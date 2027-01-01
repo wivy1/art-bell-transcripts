@@ -257,7 +257,13 @@ Sure.
 as well as whatever you know fear they might have had from being in that house. I wouldn't have lived in that house right after six people were murdered. Call me superstitious, call me childish, whatever. I don't think I would do it.
 
 [00:29:21] Art Bell:  
-I'm with you. I wouldn't either. So you know, so George was exhibiting emotional, I don't know, trauma of some sort.
+I'm with you.
+
+[00:29:22] Joel Martin:  
+They did.
+
+[00:29:23] Art Bell:  
+I wouldn't either. So you know, so George was exhibiting emotional, I don't know, trauma of some sort.
 
 [00:29:37] Joel Martin:  
 Well, sure, he was worried about money. Some people said he was worried about the house. He was probably worried about Kathy because Kathy was afraid of being there. Several people told me there are so many different versions. You see, but they all come down to one thing: there was a need for them to do something about their economic situation. That was not an expensive house by today's standards,

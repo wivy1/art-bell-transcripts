@@ -284,7 +284,7 @@ And we were so moved by it, and we're so in love that we're making the trip to t
 So I'm so envious. You know, I was intending to go this year, and I had all the plans ready to go. And then, of course, at the last minute, I had to do a CBS movie, and of course they didn't want to wait till that Somewhere in Time weekend is over. They wanted it now.
 
 [00:29:14] Art Bell (recording):  
-Of course not.
+Of course they do.
 
 [00:29:14] Jane Seymour (recording):  
 So I didn't have any you know any choice really because I have to work when I get the work.
