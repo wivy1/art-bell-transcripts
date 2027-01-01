@@ -1063,7 +1063,13 @@ Well, that's quite a tall order. I mean, how do you do that, keeping the world s
 Well, in our case, I think we're. I think that the people in the Bush administration are probably doing a very good job of their diplomacy. The fact that they have some sort of an agreement on the table and they seem to have gotten unanimity for it, although it's hard to tell, is a positive sign. Even though the Lebanese won't go along with it at all, and we really need to give the Israelis at least another six weeks to wipe out this rat's nest.
 
 [01:19:16] Art Bell:  
-And that's how long you think it might go on. It does show signs of continuing in this peace initiative. I just don't think anybody is paying any attention to it until they're ready.
+And that's how long you think it might go on. It does show signs of continuing, and this peace initiative, I just don't think anybody's going to pay any attention to it-
+
+[01:19:24] Howard Bloom:  
+Art, it has to, because every time Israel-
+
+[01:19:25] Art Bell:  
+until they're ready.
 
 [01:19:27] Howard Bloom:  
 Remember the phrase "peace for land"?

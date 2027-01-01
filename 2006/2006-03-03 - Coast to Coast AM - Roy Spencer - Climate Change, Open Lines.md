@@ -539,7 +539,7 @@ Yeah.
 Cooling process?
 
 [00:49:24] Roy Spencer:  
-It's basically one of the modes by which the excess heat that builds up at the surface of the Earth is transported away from the surface and up into the atmosphere, where that excess energy can then be lost to outer space in the form of heat radiation. So, yeah, it's like part of the air conditioning process, like you said. If you want to put it in those terms, it's one of the modes by which the atmosphere moves heat away from the surface and keeps the surface of the Earth at a habitable temperature for us. If it weren't for weather, the effects of weather and water, especially water vapor evaporating from the surface, the average surface temperature over the whole Earth, averaged over the whole Earth, poles and to the tropics, the average would be about 135 to 140 degrees Fahrenheit.
+It's basically one of the modes by which the excess heat that builds up at the surface of the Earth is transported away from the surface and up into the atmosphere, where that excess energy can then be lost to outer space in the form of heat radiation. So, yeah, it's like part of the air conditioning process, like you said. If you want to put it in those terms, it's one of the modes by which the atmosphere moves heat away from the surface and keeps the surface of the Earth at a habitable temperature for us. If it weren't for weather, the effects of weather and water vapor, especially water vapor evaporating from the surface, the average surface temperature over the whole Earth, averaged over the whole Earth, poles and to the tropics, the average would be about 135 to 140 degrees Fahrenheit.
 
 [00:50:16] Art Bell:  
 Wow!

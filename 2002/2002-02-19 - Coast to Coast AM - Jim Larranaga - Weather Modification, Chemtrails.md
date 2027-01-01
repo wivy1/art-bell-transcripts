@@ -1465,7 +1465,7 @@ I'm here in Portland, listening on 1190 KEX.
 Yes, sir.
 
 [02:01:02] Caller 11:  
-Okay, I got some stuff that I think it all ties it in together with military and weather control, and nuclear bombs in space. But okay, my grandfather was at a project back in 1958 called Project Argus, which was a scientific experiment to discover the Van Allen belts, which the development developing technology for Project HAARP, and you know I think that the big thing here is that it's not about weather control; it's just about preventing us from getting off this ice age plateau that we're on right now. That
+Okay, I got some stuff that I think it all ties it in together with military and weather control, and nuclear bombs in space. But okay, my grandfather was at a project back in 1958 called Project Argus, which was a scientific experiment to discover the Van Allen belts, which later led to the development - developing technology for Project HAARP, and you know I think that the big thing here is that it's not about weather control; it's just about preventing us from getting off this ice age plateau that we're on right now. That
 
 [02:01:55] Art Bell:  
 Well, that's as good a theory as the other. That's trouble.

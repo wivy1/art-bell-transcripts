@@ -1076,7 +1076,7 @@ You got it.
 Because let me tell you something, Michael. I've lived in Las Vegas many, many years. I worked for KDWN in Las Vegas and used to- I used to announce on the radio, "Stand by," because at 10:47 this morning, there's going to be a nuclear test, and if you're on a high building or something, get off. You know, precarious position. Get off because it's going to rock. And baby, it rocked. I went through those tests.
 
 [01:45:57] Michael Drosnin:  
-What happened to Howard? Try to imagine this situation. He was the richest man in the world. He has chosen as his hideout the penthouse suite of the Desert Inn Hotel on the Las Vegas Strip. And then he buys the hotel. He buys every surrounding hotel, and in order to feel safe, he buys the hotels surrounding the surrounding hotels until he owns all of Las Vegas, in effect.
+That is what happened to Howard. Try to imagine this situation. He was the richest man in the world. He has chosen as his hideout the penthouse suite of the Desert Inn Hotel on the Las Vegas Strip. And then he buys the hotel. He buys every surrounding hotel, and in order to feel safe, he buys the hotels surrounding the surrounding hotels until he owns all of Las Vegas, in effect.
 
 [01:46:22] Art Bell:  
 Yeah.

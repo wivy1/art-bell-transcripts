@@ -738,11 +738,17 @@ Yeah, I think there's a lot of problems with the federal government- the things 
 [00:44:58] Caller 9:  
 And did he not say in court the other day that he considered himself a prisoner of war?
 
-[00:45:03] Art Bell:  
-No, he
+[00:45:03] Douglas Palaschak:  
+I don't think he said anything.
 
-[00:45:03] Caller 9:  
-Said anything. Yes, he did.
+[00:45:03] Art Bell:  
+No.
+
+[00:45:04] Caller 9:  
+Yes, he did.
+
+[00:45:05] Douglas Palaschak:  
+Oh, he did?
 
 [00:45:05] Art Bell:  
 No, he said he considered himself a political prisoner.
