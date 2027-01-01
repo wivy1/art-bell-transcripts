@@ -1635,7 +1635,7 @@ No, look, it is not.
 I've never heard you.
 
 [01:20:52] Art Bell:  
-No, no, it isn't. Well, nobody ever asked me that way. The fact of the matter is, there is probably more documentation for the God of the Bible than there is for the concept that a alien craft.
+No, no, it isn't. Well, nobody ever asked me that way. The fact of the matter is, there is probably more documentation for the God of the Bible than there is for the concept that a alien craft crashed [inaudible] Roswell.
 
 [01:21:05] Caller 24 (Italian Stallion):  
 Yeah, that guy was real ignorant, but I really respect you for that. But the biggest problem, you know, what the biggest disease in America is?
