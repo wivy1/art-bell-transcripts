@@ -85,7 +85,7 @@ Well, we recorded with cassette recorders. That's all we had in the '70s, and I 
 And may I ask one more? How do you get close enough to a Bigfoot to record the sounds? And you know, I've heard some of them, and they're very clear. I suppose you have to amplify them and so forth. But I would think you'd need to be here pretty close to get something this good.
 
 [00:15:00] Ron Morehead:  
-Well, it's not something we go out and try to do. It's something they come in and just allowed it. We had the mic. Al Berry had his mic remoted up behind our shelter, about 40 feet.
+Well, it's not something we go out and try to do. It's something they come in and just allowed it. We had the mic, or Al Berry had his mic remoted up behind our shelter, about 40 feet.
 
 [00:15:12] Art Bell:  
 Ah.

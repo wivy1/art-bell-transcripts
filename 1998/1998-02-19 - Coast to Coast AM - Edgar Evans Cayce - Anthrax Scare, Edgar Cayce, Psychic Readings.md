@@ -80,7 +80,7 @@ Hypnotism was a sort of new fad then, and somebody suggested that why don't you 
 About what year would all that have been?
 
 [00:08:53] Edgar Evans Cayce:  
-Well, this was way before my time. Is when he's about 20 years old. It was back in the early or the late 1800s in Kentucky.
+Well, this was way before my time. Is when he's about 20 years old. It was back in the ear- the late 1800s in Kentucky.
 
 [00:09:00] Art Bell:  
 The power of healing is one that I believe in very strongly, and that's a remarkable story. Coughed up blood, and he regained his power of speech. In other words, he cured himself.

@@ -818,7 +818,7 @@ Well, there are many factors, and one of the things that I'm starting to say is 
 Well, James Hansen seems to think there's at least a chance. I don't think there's a chance that we'll actually stop. And whether it would make any difference or not is probably academic. I mean, the change is upon us, in my opinion. That's just my opinion.
 
 [00:42:43] James McCanney:  
-Oh, that's exactly right. I'm real familiar with Hansen and his work in the NASA silencing him. So if that's what I'm saying.
+Oh, that's exactly right. I'm real familiar with Hansen and his work in the NASA silencing him. So if that's what it was about -
 
 [00:42:51] Art Bell:  
 Well, that's - it was all about that. Actually, what they showed on the program, James, was the stuff that was actually redacted, and it was not trivial. I mean, it changed the entire report, the power and the importance of the report, which is going to affect every single person on the planet. It literally changed the meaning of it, James. And in America, oh, that's not right.

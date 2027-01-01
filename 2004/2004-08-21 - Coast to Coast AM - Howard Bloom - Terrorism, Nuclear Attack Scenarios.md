@@ -1166,10 +1166,22 @@ Well, actually, the Atlantic Monthly has been doing a superb job within the limi
 No, no, that's all right. I'm accepting your assessment of those words, and it does ring true. I mean, what you've said that is believed, and I'm trying to sort of trying to absorb that. And once you do, it's a pretty frightening absorption because you realize what it means. They will do,
 
 [01:41:05] Howard Bloom:  
-And it also means there is only one Umma. There is only one body of Islam. There are no boundaries. Iran, Iraq, Pakistan; those do not exist. There is just one Islamic people, and God has given Islam a goal, and that goal is to take the world that He has created and take all the humans He has created and bring them to the clear and obvious truth. One of Osama's followers said to CNN just this last week. Now, this is a very educated Brit in his 30s. This is a kid who was born and raised in Britain of Islamic parents, and he says that this idea of freedom is sick. The whole of Western philosophy and Western civilization-freedom, democracy, human rights, international law-it's all sick, sick, sick, sick, and evil.
+And it also means there is only one Umma. There is only one body of Islam. There are no boundaries. Iran, Iraq, Pakistan; those do not exist. There is just one Islamic people, and God has given Islam a goal, and that goal is to take the world that He has created and take all the humans He has created and bring them to the clear and obvious truth. One of Osama's followers said to CNN just this last week. Now, this is a very educated Brit in his 30s. This is a kid who was born and raised in Britain of Islamic parents, and he says that this idea of freedom is sick. The whole of Western philosophy and Western civilization-freedom, democracy, human rights, international law-
 
-[01:41:58] Art Bell:  
-And I guess. I guess. If you really believe that, then all right. So they're going to take. They would then take those actions. They would get hold of a sub if they could. They would fire nuclear weapons at us. They would allow the destruction of Pakistan, maybe other countries. But you know, for this, the kind of thing that you're describing, and I guess I'm not willing to believe that most Pakistanis. I'm not talking of the radicalized now, but most, for example, Pakistanis would be unwilling to risk the prospect of annihilation. I and while I understand that the radicalized would, I don't think I yet believe that the masses would.
+[01:41:53] Art Bell:  
+It's all sick.
+
+[01:41:54] Howard Bloom:  
+Is sick.
+
+[01:41:55] Art Bell:  
+Sick. Sick and evil. And I guess, I guess-
+
+[01:42:02] Howard Bloom:  
+And he's paraphrasing Osama.
+
+[01:42:03] Art Bell:  
+If you really believe that, then all right. So they're going to take- they would then take those actions. They would get hold of a sub if they could. They would fire nuclear weapons at us. They would allow the destruction of Pakistan, maybe other countries. But you know, for this, the kind of thing that you're describing, and I guess I'm not willing to believe that most Pakistanis. I'm not talking of the radicalized now, but most, for example, Pakistanis would be unwilling to risk the prospect of annihilation. I and while I understand that the radicalized would, I don't think I yet believe that the masses would.
 
 [01:42:41] Howard Bloom:  
 Well, it depends on the masses. About half the masses are radicalized. About half the masses aren't, and you're dead right about the half the masses that aren't. The half the masses that aren't say, well, one of them said to me a month ago, look, I want affiliation with America.

@@ -1726,13 +1726,13 @@ I have no idea what I do in that position. I mean, we have to look tough, or els
 Weakness only invites one thing, you know. History proves that again and again. Weakness invites invasion.
 
 [01:10:29] Caller 12 (Melody):  
-So, are we going to have detainment camps, and it's just the thought of where this could go is very scary.
+So, are we going to have detainment camps? And it's just the thought of where this could go is very scary.
 
 [01:10:36] Art Bell:  
 Okay,
 
 [01:10:36] Caller 12 (Melody):  
-Is it an American?
+As an American.
 
 [01:10:37] Art Bell:  
 Okay, Melody, got the message. Thank you. Are you surprised by hearing all of this tonight? I guess I am. I thought there was almost universal backing of what we obviously, in my mind, anyway, have got to go do. We have got to remove these people from life with prejudice, so they cannot do this to us again. To me, that seems so basic and so clear. And what was done is so clearly an act of war. And if you do not go to war over something like this, or at the very least, remove and extract from life those who have done this to us. Then we will face much more of it. To say that if we go and rattle their cages now, understatement, there will be more of it, and they will kill a hundred for every one we kill of them, and so forth and so on, is a position of, I don't know, it's giving up. In my opinion, it's saying, we've got it good, we've got it cozy. I don't want that to change. I don't want to contemplate the possibility of World War III. Nobody does. You'd have to be insane to want to contemplate the possibility of another world war, and that is not probable, but possible. It could spread. It could become something that would get out of control. But to not do anything, how can you possibly count? It's not doing anything. So many of you out there, wildcard line, you're on the air. Hello.

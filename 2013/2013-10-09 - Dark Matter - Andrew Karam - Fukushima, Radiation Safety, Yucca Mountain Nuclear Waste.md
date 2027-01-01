@@ -2103,7 +2103,7 @@ I got a question about Fukushima. The TEPCO has admitted that the boron wafers b
 We were kind of on that earlier, and Andy was suggesting that the geometry might continue to prevent that. But I think there actually have been some-not so much a chain, but you know, release of radiation, sudden release. Andy.
 
 [02:34:07] Andrew Karam:  
-Yeah, like I said earlier, I don't think that there's much of a risk of having a nuclear chain reaction-you know, starting the fission up again. But it certainly is possible that as the water gets in there. Water will dissolve anything given enough time, and it's always looking for new flow paths and everything. And I think it certainly is possible that the water can be going in there and washing away stuff that they just hadn't seen before, that it hadn't been exposed to before.
+Yeah, like I said earlier, I don't think that there's much of a risk of having a nuclear chain reaction-you know, starting the fission up again. But it certainly is possible that as the water gets in there. Water will dissolve anything given enough time, and it's always looking for new flow paths and everything. And I think it certainly is possible that the water can be going in there and washing away stuff that they just hadn't seen before, or that it hadn't been exposed to before.
 
 [02:34:34] Caller 20 (Dan):  
 Do you think thorium molten salt would be able to eat up the spent fuel?

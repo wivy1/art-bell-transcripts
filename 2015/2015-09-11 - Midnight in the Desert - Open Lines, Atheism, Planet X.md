@@ -462,7 +462,7 @@ There are people-
 Other than on YouTube.
 
 [00:24:19] Caller 5 (Ronald):  
-You can get- exactly. Where else are we supposed to find them? The news media isn't going to report them because they don't want to assure anything, and the news is controlled by the government corporations. There's 600 billionaires that control all the news. They're not going to let these amateur astronomers come on and start running those kinds of stories, even if we know, and I know, and whoever else knows is is out there in the streets, even picketing and holding up.
+You can get- exactly. Where else are we supposed to find them? The news media isn't going to report them because they don't want to assure anything, and the news is controlled by the government corporations. There's six major billionaires that control all the news. They're not going to let these amateur astronomers come on and start running those kinds of stories, even if we know, and I know, and whoever else knows is is out there in the streets, even picketing and holding up.
 
 [00:24:42] Art Bell:  
 Okay, look, you two are great. Can you both hold on through the break here?
