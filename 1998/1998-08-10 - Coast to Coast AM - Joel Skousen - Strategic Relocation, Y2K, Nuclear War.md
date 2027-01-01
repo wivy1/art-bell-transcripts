@@ -788,7 +788,7 @@ So you said you're a police officer.
 Yes, sir.
 
 [01:03:45] Art Bell:  
-You saw fistfights over loaves of bread.
+You saw fistfights over loaves of bread?
 
 [01:03:47] Caller 1:  
 I didn't actually see it. That came secondhand from a guy I know and pretty much trust.

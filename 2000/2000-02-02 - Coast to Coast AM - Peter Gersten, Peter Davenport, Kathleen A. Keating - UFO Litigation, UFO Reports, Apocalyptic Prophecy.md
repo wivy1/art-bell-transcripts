@@ -813,7 +813,7 @@ Oh yes.
 But I had no idea that Russia was and has been targeting the Vatican.
 
 [00:53:30] Art Bell:  
-Russia also targets the Vatican.
+Russia also targets the Vatican?
 
 [00:53:32] Kathleen A. Keating:  
 Yes, they intend to wipe the Vatican off the map. But first, they're going into the infrastructure of the church, which will in turn end up being a universal church, as Gorbachev has talked about, and as one world religion, which is really an oxymoron. Can you ever imagine an atheist professing to have religion?

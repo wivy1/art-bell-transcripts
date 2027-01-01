@@ -751,13 +751,13 @@ Okay.
 This is very human. We have 46 chromosomes too. But what is really, really, really astonishing is that nine of those 46 chromosomes are not human.
 
 [01:12:29] Art Bell:  
-Nine are not human.
+Nine are not human?
 
 [01:12:31] Harold Chacon:  
 Nine are not human, but they're only found in dolphins and some aquatic sea tortoises.
 
 [01:12:38] Art Bell:  
-Dolphin. But these nine chromosomes are found in dolphins and some aquatic sea tortoises.
+Dolphin. But these nine chromosomes are found in dolphins and some aquatic sea tortoises?
 
 [01:12:46] Harold Chacon:  
 Yes, yes, yes. This is the only data that we have resemble this type of chromosome that we found in this blood.

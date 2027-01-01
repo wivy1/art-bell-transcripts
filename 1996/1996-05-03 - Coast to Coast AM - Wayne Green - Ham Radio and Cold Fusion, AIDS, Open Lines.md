@@ -1247,7 +1247,7 @@ And so you're just you've got the materials. You provide schematics, that kind o
 That's right. Well, there you have to buy the magazine. And oh, my AIDS booklet was free of charge, but I'm charging $10 now. And the reason for that is to have some money to help pay for these laboratory tests to prove these things work. And we want to build up a little fund for laboratory research on that.
 
 [01:17:18] Art Bell:  
-So you've got something of a track record now of people that have tried it, who are dying of AIDS and have cleared of AIDS.
+So you've got something of a track record now of people that have tried it, who are dying of AIDS and have cleared of AIDS?
 
 [01:17:26] Wayne Green:  
 That's right, hundreds of them.

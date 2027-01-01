@@ -797,7 +797,7 @@ Well, you know, the good news for me as a scientist, Art, is that actually just 
 Yes.
 
 [00:57:47] Paul Pearsall:  
-and recipient families, as we'll discuss this evening, this is a source of relief, not fear or ethical dilemma, because we are we to say that by taking that sacred gift, it's nothing but a piece of tissue. It is not. It is a sacred gift, and the research we'll present tonight actually documents how important that is and how gracious a gift that is, rather than alarming people away from it.
+and recipient families, as we'll discuss this evening, this is a source of relief, not fear or ethical dilemma, because we- are we to say that by taking that sacred gift, it's nothing but a piece of tissue? It is not. It is a sacred gift, and the research we'll present tonight actually documents how important that is and how gracious a gift that is, rather than alarming people away from it.
 
 [00:58:10] Art Bell:  
 Okay, I guess I get that a piece of the donor more than just a you know a pump a physical pump then goes to the recipient.
