@@ -86,7 +86,7 @@ Do you think it's something we built or one that we captured? And he goes, "I do
 You're- so this is something he told you, or something you personally observed?
 
 [00:26:47] Caller 1:  
-No, it's something he told me. He was in charge of the crew. He's not into that stuff. He's never talked about it. He just told me that it was a very weird experience because they saw lots of things flying there that you know the people the MPs I guess would come up and you know tell them to lay down or put your head in a trash can or whatever.
+No, it's something he told me. He was in charge of the crew. He's not into that stuff. He's never talked about it. He just told me that it was a very weird experience because they saw lots of things flying there that you know the people the MPs I guess would come up and you know tell them to lay down or put your head in a trash can or whatever, and they'd hear something fly away.
 
 [00:27:06] Art Bell:  
 That really is interesting. So you couldn't work during the day because of the heat and because of the cracking of the concrete. And that I surely do understand. And so they made you work at night. And so they-
