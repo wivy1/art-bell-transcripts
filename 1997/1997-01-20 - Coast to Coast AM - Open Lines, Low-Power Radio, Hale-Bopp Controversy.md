@@ -4547,7 +4547,7 @@ The comets and stuff.
 Right.
 
 [03:20:48] Caller 61:  
-So when we, being good people, have to go back and say, hey, you know, they came out. It was a hoax. We were defrauded. Everybody's all upset. You should have heard them going last night. Real embarrassing. The ones who were the holdouts, meaning the ones who didn't hear us being right and become Art Bell listeners, they said they told you you're right, weirdos, and they stopped listening to what we're talking about. And a lot of us believe that what we're talking about is kind of doing a public service in helping people out for what's coming. So the cost also is to the-
+So when we, being good people, have to go back and say, hey, you know, it came out. It was a hoax. We were defrauded. Everybody's all upset. You should have heard them going last night. Real embarrassing. The ones who were the holdouts, meaning the ones who didn't hear us being right and become Art Bell listeners, they said they told you you're right, weirdos, and they stopped listening to what we're talking about. And a lot of us believe that what we're talking about is kind of doing a public service in helping people out for what's coming. So the cost also is to the-
 
 [03:21:17] Art Bell:  
 The co- there is a cost, but on the other hand, consider the cost if at some- if this had been sort of all washed under the carpet and or swept under the carpet. I guess not washed under, sweeped under, and the truth had never come out or had come out in some other way. Then there would have been real damage. At least we are now seen as having followed the path as far as we can.
