@@ -1701,7 +1701,13 @@ Yes.
 And it's kind of weird that it just happens right afterwards.
 
 [02:43:17] Art Bell:  
-No, it isn't. They can't get anything. It's like when somebody shoots up a schoolyard. We have gun legislation.
+No, it isn't.
+
+[02:43:18] Caller 15 (Renee):  
+They can't get anything -
+
+[02:43:18] Art Bell:  
+It's like when somebody shoots up a schoolyard. We have gun legislation.
 
 [02:43:22] Caller 15 (Renee):  
 Exactly, and it's funny if you read the Second Amendment, you know, the last part of it says that you can't infringe upon that amendment, but yet every single law then would have to be illegal.
