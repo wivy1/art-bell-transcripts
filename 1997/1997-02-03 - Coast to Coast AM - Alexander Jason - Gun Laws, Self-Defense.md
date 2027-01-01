@@ -197,7 +197,7 @@ That's right, and perhaps that's your feeling. And perhaps I would agree with yo
 Well, the classic case: somebody's breaking into your house. All right, you've got a gun. It's dark. You don't know what they've got. You're not a trained person with a firearm, but they're breaking into your house. You shoot them. They fall down on your rug. You call the police. Then what?
 
 [00:15:42] Alexander Jason:  
-Well, the police are going to arrive. They're going to take a quick look. They're going to do a real, a quick summation here of a year. They're going to look at you in your bathrobe, look at your wife and your crying kids, and your nice house. And then this guy, hopefully some real scummy looking guy who's when they get his ID, he's got a record mile long. You're in pretty good shape there. Now the guys they're going to say what happened. Now some people will tell you you're the lawyer that you know at the Kiwanis Club there who does wills and things. He's going to say, oh don't make any statement. You don't have to talk. Well no you don't have to. He's right. But then you're probably going to get arrested because they're going to figure you're hiding something. There's something going on here because an honest homeowner is probably is going to tell what happened.
+Well, the police are going to arrive. They're going to take a quick look. They're going to do a real, a quick summation here of a year. They're going to look at you in your bathrobe, look at your wife and your crying kids, and your nice house. And then this guy, hopefully some real scummy looking guy who's when they get his ID, he's got a record mile long. You're in pretty good shape there. Now the guys they're going to say what happened. Now some people will tell you - your - the lawyer that you know at the Kiwanis Club there who does wills and things, he's going to say, "Oh, don't make any statement. You don't have to talk." Well no you don't have to. He's right. But then you're probably going to get arrested because they're going to figure you're hiding something. There's something going on here because an honest homeowner is probably is going to tell what happened.
 
 [00:16:22] Art Bell:  
 So are you better off appearing to be conversational, willing to explain what occurred, or shutting your mouth and saying I want my lawyer here.
@@ -215,10 +215,10 @@ The real life situation is if it was justified, then you can explain what happen
 Oh, he said I'm going to kill you. Well, that's very clear.
 
 [00:16:58] Alexander Jason:  
-Well, okay. I'm just giving you a now clear example.
+Well, okay. I'm just giving you a clear example.
 
 [00:17:02] Art Bell:  
-If he's Alex, if he's dead,
+Now, if he's - Alex, if he's dead,
 
 [00:17:04] Alexander Jason:  
 Yes.

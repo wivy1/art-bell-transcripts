@@ -49,7 +49,13 @@ That's correct. I did that because the mainstream press had such fun, and you kn
 Actually, John, that that worked. People used to call me up and say I was in the CIA. I finally gave up denying it, so I started admitting it.
 
 [00:09:57] John McAfee:  
-Why not? Why not? It's easier, you know. If you wear the labels proudly, they change character. So that's what I did, and it seems to have done fine by me.
+Why not? Why not?
+
+[00:09:59] Art Bell:  
+It's easier.
+
+[00:09:59] John McAfee:  
+You know, if you wear the labels proudly, they change character. So that's what I did, and it seems to have done fine by me.
 
 [00:10:08] Art Bell:  
 Well, it leaves them speechless, which will do. All right. So I do want to ask you about everything that happened. I really did follow your case carefully down in with what was going on in Belize, John. As much as you can tell me about the Belize part of it, tell me.

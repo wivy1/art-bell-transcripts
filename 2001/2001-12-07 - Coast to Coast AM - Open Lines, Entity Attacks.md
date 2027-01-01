@@ -613,7 +613,7 @@ Bill, I hate to say this, and I know you're an atheist.
 Yeah.
 
 [00:38:41] Art Bell:  
-But you sound frantic, Bill. You sound frantic, and you sound so frantic that it makes me think that last night's program was exceptionally profound. Moreover, you simply I don't know you just danced. You frantically danced, Bill. And if you really and apparently you did hear last night's program in your particular position as an atheist, I don't blame you. I'd be dancing too. If I heard that show last night, I was an atheist. I'd be going, oh, oh. Maybe I haven't, maybe I haven't thought this through really thoroughly. East of the Rockies, you're on the air. Hello.
+But you sound frantic, Bill. You sound frantic, and you sound so frantic that it makes me think that last night's program was exceptionally profound. Moreover, you simply I don't know you just danced. You frantically danced, Bill. And if you really and apparently you did hear last night's program in your particular position as an atheist, I don't blame you. I'd be dancing too. If I heard that show last night and I was an atheist, I'd be going, oh, oh. Maybe I haven't, maybe I haven't thought this through really thoroughly. East of the Rockies, you're on the air. Hello.
 
 [00:39:28] Caller 7 (Kim):  
 Hi.

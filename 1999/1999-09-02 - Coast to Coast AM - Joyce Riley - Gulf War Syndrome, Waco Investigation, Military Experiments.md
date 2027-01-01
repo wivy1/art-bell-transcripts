@@ -684,7 +684,7 @@ Unbelievable! My goodness. Well, two famous people, my husband and you, then. We
 Well, there's a little more, Joyce, and I don't know whether you can comment on this or not. You told me very descriptively what the Apaches were armed with. What did they come back with?
 
 [01:27:54] Joyce Riley:  
-And that is the critical issue. I ask him how. I ask him what happened at Mount Carmel the day of the fire, and he said the Apaches fired. They fired upon something, and I ask him if they had fired upon and missed Mount Carmel or fired out into a field. Would there have been a hole? And he said there would have been a huge, huge hole, and everyone would have known about it. I ask him how they knew that they fired upon Mount Carmel, and of course he talked with the pilots, and he has named all the individuals. Then he said, "We know they fired because half of the weaponry was missing."
+And that is the critical issue. I ask him how. I ask him what happened at Mount Carmel the day of the fire, and he said the Apaches fired. They fired upon something, and I ask him, "If they had fired upon and missed Mount Carmel or fired out into a field, would there have been a hole?" And he said there would have been a huge, huge hole, and everyone would have known about it. I ask him how they knew that they fired upon Mount Carmel, and of course he talked with the pilots, and he has named all the individuals. Then he said, "We know they fired because half of the weaponry was missing."
 
 [01:28:37] Art Bell:  
 Half of the ordnance was missing?

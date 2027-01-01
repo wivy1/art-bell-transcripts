@@ -576,7 +576,13 @@ All right, again, Richard, the CIA and others have said that witnesses like your
 One hell of an optical illusion. I can't see that possible at all. I mean, it was.
 
 [01:10:52] Art Bell:  
-All right, all right. Let me try this out. You saw this thing rising, this light, which you thought was a flare, and it rose to a great altitude, and then you said took a turn. Now a flare might go up and then in a trajectory might begin down again. That's not what you're talking about. You're talking about a horizontal turn that you saw. Is that correct?
+All right, all right. Let me try this out. You saw this thing rising, this light, which you thought was a flare, and it rose to a great altitude, and then you said took a turn. Now a flare might go up and then in a trajectory might begin down again. That's not what you're talking about.
+
+[01:11:14] Richard Goss:  
+No.
+
+[01:11:15] Art Bell:  
+You're talking about a horizontal turn that you saw. Is that correct?
 
 [01:11:18] Richard Goss:  
 Definitely.

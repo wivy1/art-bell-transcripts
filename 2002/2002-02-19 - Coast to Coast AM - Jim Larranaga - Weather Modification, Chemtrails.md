@@ -297,7 +297,13 @@ Yes, ma'am.
 Yes, and, Art, this is just too much. Our government-sanctioned lying.
 
 [00:38:43] Art Bell:  
-Oh, you mean our new what? What do they call it? Wait a minute. Let me get you the name of this office here. The Pentagon's Office of Strategic Influence.
+Oh, you mean our new what? What do they call it? Wait a minute. Let me get you the name of this office here.
+
+[00:38:50] Caller 4 (Bea):  
+Pentagon.
+
+[00:38:51] Art Bell:  
+The Pentagon's Office of Strategic Influence.
 
 [00:38:56] Caller 4 (Bea):  
 Too much, but that's not why I'm wanting to call. I wanted to let your audience know that tomorrow is a day of prayer and for world peace, and this could really make a difference. Your audience is so strong, and we really need this now. We don't need any more violence. We don't need any more hate. We need love in our world. And

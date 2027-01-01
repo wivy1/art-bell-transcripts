@@ -2198,7 +2198,7 @@ But in any case, anyway, the point is this: that that now it has been winnowed d
 You don't think so?
 
 [02:21:03] Whitley Strieber:  
-No, I don't think so. And it's like it's almost like there's somebody somewhere who has to justify what they're doing. They have to go before some council or something and say, "Well, we told them, we explained it, we did this, and we told them everything." Only what they don't say is they told us in such a way that nobody will listen. You know, so there's something that we have got we've got a monkey on our back here. There's no question about that. There is a monkey on the back of mankind, and it's invisible. And we have a government that is desperately pretending that that monkey's not there. And they say, "What is the reason for the secrecy? It could not be more obvious."
+No, I don't think so. And it's like it's almost like there's somebody somewhere who has to justify what they're doing. They have to go before some council or something and say, "Well, we told them, we explained it, we did this, and we told them everything." Only what they don't say is they told us in such a way that nobody will listen. You know, so there's something that we have got we've got a monkey on our back here. There's no question about that. There is a monkey on the back of mankind, and it's invisible. And we have a government that is desperately pretending that that monkey's not there. And they say, "What is the reason for the secrecy?" It could not be more obvious.
 
 [02:21:54] Art Bell:  
 Well, Whitley, circling back to the beginning of the show, maybe with respect to this situation as well, we're like that gazelle, huh?

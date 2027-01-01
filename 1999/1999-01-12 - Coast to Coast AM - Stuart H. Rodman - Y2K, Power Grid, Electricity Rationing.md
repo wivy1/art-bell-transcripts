@@ -1709,7 +1709,7 @@ Well, I can do that.
 That would be great.
 
 [01:22:06] Art Bell:  
-Now, I've seen a couple of reports. One released nationally. I wish I had it in front of me right now. I don't. Which seems to be sort of a soft-pedaling. We've got it under control. Power companies across America have it under control. Type report. Others are somewhat skeptical. Similar reports saying that well they think they have it under control, but they don't really know,
+Now, I've seen a couple of reports. One released nationally- I wish I had it in front of me right now. I don't- which seems to be sort of a soft-pedaling "we've got it under contr- the power companies across America have it under control" type report. Others are somewhat skeptical. Similar reports saying that well they think they have it under control, but they don't really know,
 
 [01:22:30] Stuart H. Rodman:  
 Right? If I might ask, when this report that you're referring to, though, that says it's under control, is that something that you saw in the last 24 hours?
