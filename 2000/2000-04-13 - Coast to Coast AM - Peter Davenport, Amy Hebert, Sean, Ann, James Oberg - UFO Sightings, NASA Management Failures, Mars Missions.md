@@ -488,7 +488,13 @@ Coming down a mountain pass, and suddenly, just the valley was lit up by a very 
 So the object was stationary over southern Pennsylvania. Art, this is an astonishing event, and of course part of the reason I wanted to play this and describe this tonight and have Amy on, who is by the way publishing a book. She's sending it to the printers later this summer. The Pretender, she calls it, is not only to share it with our listeners tonight. It's a fascinating story, but if we have anybody in the press listening tonight, to alert them to the fact, as you have said many, many times, these fast bright objects in the night sky, not all of them are meteors.
 
 [00:25:51] Art Bell:  
-That's right, not all of them stop. All right, Peter, hold on. We're going to do the next segment. I'm glad you got that in. It ties it all together. Stay right there. From Seattle, Washington, the National UFO Reporting Center. Here is Peter Davenport. Peter, welcome back.
+That's right. Not all of them-
+
+[00:25:53] Peter Davenport:  
+Some of them stop.
+
+[00:25:54] Art Bell:  
+All right, Peter, hold on. We're going to do the next segment. I'm glad you got that in. It ties it all together. Stay right there. From Seattle, Washington, the National UFO Reporting Center. Here is Peter Davenport. Peter, welcome back.
 
 [00:26:13] Peter Davenport:  
 Thank you, Art. I know we're running short of time. We have a couple university students from the University of Oregon who saw something very, very interesting two nights ago, over Springfield, Oregon. And since we're short of time, why don't we just go to our guests?

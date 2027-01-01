@@ -1257,7 +1257,7 @@ I'm sorry, Art. You just disagree with me, and you're making it so cynical. But 
 Courtney, there is nothing cynical about what Art and I are doing at all.
 
 [01:16:33] Courtney Brown:  
-But-
+But we disagree, Whitley. We simply disagree.
 
 [01:16:33] Whitley Strieber:  
 Nothing cynical. It's very far from cynical.

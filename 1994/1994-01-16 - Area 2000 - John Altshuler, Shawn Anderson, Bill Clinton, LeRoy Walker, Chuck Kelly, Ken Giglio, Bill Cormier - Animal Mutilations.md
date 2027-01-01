@@ -401,7 +401,7 @@ No. They were not involved in the animal death situation. They were simply invol
 Well, let me jump forward a little bit and just ask you this: Have you had any experience with or looked into the human abduction aspect of this?
 
 [00:40:35] John Altshuler:  
-Well, I have to consider. Yes.
+Well, I have, to some degree, yes.
 
 [00:40:44] Art Bell:  
 Is this or both of these areas, in your view, the animal mutilations and the human abductions? Are they both continuing valid areas of inquiry with regard to the possibility of connection to UFOs? Or, in other words, have there been obviously you reached no firm conclusions or none you're willing to talk about? Will you continue this research?
