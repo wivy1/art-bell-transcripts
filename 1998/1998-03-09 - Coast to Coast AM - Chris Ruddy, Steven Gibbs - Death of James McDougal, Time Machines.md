@@ -386,7 +386,7 @@ Well, no, because she, they were going to take a deposition of her in the Paula 
 Right?
 
 [00:20:24] Chris Ruddy:  
-And that Clinton apparently had asked her. This is the allegation to lie in that deposition. Vernon Jordan had instructed her to lie. This is alleged in those tapes.
+And that Clinton apparently had asked her - this is the allegation - to lie in that deposition. Vernon Jordan had instructed her to lie. This is alleged in those tapes.
 
 [00:20:39] Art Bell:  
 Okay, but everybody that you just named is denying it flatly.

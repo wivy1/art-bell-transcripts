@@ -436,7 +436,7 @@ Something's going up and down.
 Hold on. Excuse me. Okay. What do you have there, sir?
 
 [00:29:09] Troy Prince (recording):  
-There were at least four lights, and they were all flashing like. Okay. There was a sequence. It was kind of like a V, and there was four lights, and they were blinking back and forth. And there's no way-I mean, the place is not that wide. And then it started, and then it went down to three lights, and it started spinning around. Like, I mean, like it was a circular motion. Then it started going up and down. Then it went to two lights. It did the same thing, and now it's one and just spinning in a circle.
+There were at least four lights, and they were all flashing like. Okay. There was a sequence. It was kind of like a V, and there was four lights, and they were blinking back and forth. And there's no way-I mean, a plane's not that wide. And then it started, and then it went down to three lights, and it started spinning around. Like, I mean, like it was a circular motion. Then it started going up and down. Then it went to two lights. It did the same thing, and now it's one and just spinning in a circle.
 
 [00:29:41] Unknown Speaker 4 (recording):  
 Yeah. Okay, what you mean?
