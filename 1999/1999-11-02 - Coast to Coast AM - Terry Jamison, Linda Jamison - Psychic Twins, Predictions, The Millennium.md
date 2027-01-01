@@ -3571,16 +3571,16 @@ Well, when they tried to accuse me having to do with a robbery, I told the one o
 Who? Who did?
 
 [02:54:19] Caller 43:  
-My cow. You walked in front of the motorcade.
+My cow. Walked in front of the motorcade.
 
 [02:54:22] Art Bell:  
 Are you saying cow?
 
 [02:54:23] Caller 43:  
-Cow.
+Cow. C-O-W.
 
 [02:54:24] Art Bell:  
-C-O-W. Cow. You took a cow into a courtroom as a character witness for yourself.
+Cow. You took a cow into a courtroom as a character witness for yourself.
 
 [02:54:29] Caller 43:  
 Yes.

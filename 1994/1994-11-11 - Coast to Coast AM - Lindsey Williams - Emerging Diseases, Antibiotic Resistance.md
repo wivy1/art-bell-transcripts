@@ -1306,7 +1306,7 @@ Okay, now to change the subject quickly. I've got a young child who's being hara
 All right, we'll have to hold it there, Lindsey.
 
 [01:40:29] Lindsey Williams:  
-Well, many years ago, they said the vaccinations were safe. They, of course, gave the polio vaccination later on. They admitted it was contaminated with SV40. How much can we depend on them? Anything being perfectly safe for the next 40 years of what might appear another AIDS? Are we going to take the chance? But why not use what the body has naturally, the immune system, and let it take care of itself?
+Well, many years ago, they said the vaccinations were safe. They, of course, gave the polio vaccination. Later on they admitted it was contaminated with SV40. How much can we depend on them? Anything being perfectly safe for the next 40 years of what might appear another AIDS? Are we going to take the chance? But why not use what the body has naturally, the immune system, and let it take care of itself?
 
 [01:40:55] Art Bell:  
 All right, Lindsey. On that note, hold on. We're at the bottom of the hour. Lindsey Williams, who has authored a book called "You Can Live" and is talking about new diseases, we'll be right back.

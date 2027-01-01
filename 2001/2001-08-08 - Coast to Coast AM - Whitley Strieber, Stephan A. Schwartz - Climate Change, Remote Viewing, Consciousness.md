@@ -1336,7 +1336,13 @@ Really?
 Yes, because they know that when they make these sounds, they have these consistent. And they've done brain studies and all sorts of stuff. So, I'll tell you what I do know, based on what I have seen of all of the research, and that is that all kind that all beings have some measure of consciousness, and that they are, as a general proposition, animals, birds are much smarter, in terms of understanding what's going on in their reality, than we have previously believed. It is an act of species hubris that we do not accord consciousness to beings other than human beings.
 
 [02:02:21] Art Bell:  
-Well, I think it has a lot, yeah, pigheaded snobbery. I think it has a lot to do with our religious tenets, doesn't it? In other words, if we don't assign the mysterious soul to a dog or a cat, well, then we don't have to assign, you know, constitutional rights.
+Well, I think it has a lot-
+
+[02:02:22] Stephan A. Schwartz:  
+It's sheer pigheaded snobbery.
+
+[02:02:24] Art Bell:  
+Yeah, pigheaded snobbery. I think it has a lot to do with our religious tenets, doesn't it? In other words, if we don't assign the mysterious soul to a dog or a cat, well, then we don't have to assign, you know, constitutional rights.
 
 [02:02:41] Stephan A. Schwartz:  
 Yeah, absolutely, I do know, of course, but it's wrong.

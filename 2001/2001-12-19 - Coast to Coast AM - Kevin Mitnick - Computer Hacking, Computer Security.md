@@ -1628,10 +1628,10 @@ Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8
 A universe within a universe. That's an interesting way to think about the internet, and that's an accurate way to think about the internet. Kevin Mitnick, one of the most infamous, or the most infamous hacker in all of history, or famous, depending on your point of view, and it really is point of view too. Remember, one man's terrorist and all that sort of thing; it's another man's patriot. Of course, the government didn't look at that. Anyway, we'll be right back. Back now to Kevin Mitnick. Kevin, welcome back. One quickie. One quickie from a fellow ham. Now, I don't know whether this is myth or legend, but it is said among hams, Kevin, that early in your career you were known to go a freakin' with the autopatch down in Glendale, the 147.12 repeater, back in say about 1981 or thereabouts. You didn't do that, did you?
 
 [02:08:17] Kevin Mitnick:  
-Well, I used the autopatch. I didn't phreak the autopatch. I used to be a heavy autopatch user on that repeater, but that was years ago.
+Well, I used the autopatch. I didn't phreak the autopatch. I used to be a heavy autopatch user on that repeater, but that was years ago. My God!
 
 [02:08:25] Art Bell:  
-My God! But I know. Well, you know, I have people's long memories. So you didn't call Pakistan and stuff.
+But I know. Well, you know, I have people with long memories. So you didn't call Pakistan and stuff?
 
 [02:08:31] Kevin Mitnick:  
 No, not at all.

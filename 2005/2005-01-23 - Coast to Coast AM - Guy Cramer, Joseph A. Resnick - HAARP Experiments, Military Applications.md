@@ -757,7 +757,7 @@ It's their way of saying they think this is an isolated incident-one bird flying
 Well, I think I agree with you. It may be an isolated incident, but I think we learned a lesson, valuable one, from a similar isolated incident where a young fellow came in on an airplane in the Middle East or in the Midwest, and AIDS got into the country. So it's a consideration. It's a lot of concern, and a lot of people looking at it right now. And the appropriate powers that be are taking steps to see that the United States is protected.
 
 [00:58:07] Art Bell:  
-Do you happen to know any estimates of how deadly they think this particular flu would be if it became contagious human to human? What percentage would I think the 1918 flu was about 30% or something like that?
+Do you happen to know any estimates of how deadly they think this particular flu would be if it became contagious human to human? What percentage would- I think the 1918 flu was about 30% or something like that.
 
 [00:58:23] Joseph A. Resnick:  
 I don't have that information in front of me, but the NIH probably has that data.
@@ -1258,7 +1258,7 @@ In the case of going through the ionosphere, I think you're you've already answe
 Yes.
 
 [01:24:33] Joseph A. Resnick:  
-You know, depends. Now, you know, let's. We need to define. You know, atmosphere. You know, are we talking? You know, troposphere. We talking thermosphere. We talk in altitudes of you know 85 meters or kilometers, or we talk in 600 kilometers.
+You know, depends. Now, you know, let's. We need to define. You know, atmosphere. You know, are we talking, you know, troposphere? We talking thermosphere? We talking altitudes of, you know, 85 meters or kilometers, or we talking 600 kilometers?
 
 [01:24:53] Art Bell:  
 Yes, fine. Give me the altitudes. The ionosphere being what altitude roughly? To what altitude roughly?
@@ -1579,7 +1579,13 @@ And HAARP itself likely has some things it can do that we're not fully aware of 
 God.
 
 [01:42:35] Guy Cramer:  
-So the patent itself actually alludes to putting a source such as methane in a region, and then triggering it. And one of the last diagrams actually talks about floating a blimp of some sort in the atmosphere, and then triggering it with two arrays. And this triggering effect would actually create a nuclear-sized explosion without radiation, and with the moon bounce,
+So the patent itself actually alludes to putting a source such as methane in a region, and then triggering it. And one of the last diagrams actually talks about floating a blimp of some sort in the atmosphere, and then triggering it with two arrays. And this triggering effect would actually create a nuclear-sized explosion without radiation.
+
+[01:43:04] Joseph A. Resnick:  
+And undetectable.
+
+[01:43:04] Guy Cramer:  
+And with the moon bounce,
 
 [01:43:05] Art Bell:  
 Methane. Now you said methane, right?
@@ -1783,7 +1789,7 @@ No, but I was sharing information on our natural ion ratio algorithm with the U.
 Dr. Resnick, do you think that this particular ion fortuitous combination was an accident?
 
 [01:55:26] Joseph A. Resnick:  
-I would have to defer that to Guy.
+I would have to defer that to Guy. I can only speculate.
 
 [01:55:28] Art Bell:  
 I see. Guy, was Iraq a target of HAARP?

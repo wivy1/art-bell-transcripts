@@ -3062,7 +3062,7 @@ I don't know. I could be mistaken, but I think last November was supposed to be 
 Yes.
 
 [03:06:51] Caller 8:  
-And I understand that the family that moved into that house after those murders happened, they lived there for months before they moved out.
+And I understand that the family that moved into that house after those murders happened, they lived there for a month before they moved out.
 
 [03:06:59] Art Bell:  
 That's right.

@@ -2103,7 +2103,7 @@ Okay, good, good, good. All right, with the two of you on the air now, this is J
 Well, justice is what I'm interested in-just pure justice. If you advocate going to war, collateral damage-you're showing a disrespect for the lives that were lost to this tragedy.
 
 [01:24:56] Art Bell:  
-Hold on, wait a minute. There is collateral damage that occurs during war. We don't target civilians, but some inevitably will.
+Hold on, wait a minute. There is collateral damage that occurs during war. We don't target civilians, but some inevitably will be killed.
 
 [01:25:04] Caller 17 (John):  
 Right. So, what would you say to the argument that you would go against the perpetrator who's committing a crime against innocent civilians and the nation which harbors them, and that would be corporate America, afraid of easily obtainable knowledge that's freely available to anybody on the internet? You can get the information.

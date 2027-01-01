@@ -536,7 +536,7 @@ Right. It actually makes you hallucinate. I would like hear voices, and if I too
 Hmm.
 
 [00:35:01] Caller 10:  
-And what the guy was explaining completely mimicked the voices and all that stuff. If he's taking a painkiller that has codeine in it will make him hear voices, and no doubt about it. Well, it, well, I definitely had the doctor taking off that bizarre stuff.
+And what the guy was explaining completely mimicked the voices and all that stuff. If he's taking a painkiller that has codeine in it will make him hear voices, and no doubt about it. I definitely had the doctor take me off that bizarre stuff.
 
 [00:35:20] Art Bell:  
 Well, of course, of course, different pharmacology will affect different people in a different way. Some people may react as you did. Some may react as I did. I'm allergic to codeine, and it's kind of interesting what happened. This was a lot of years ago, and I went to the dentist, and the dentist did some pretty substantial work on me. And at the end of it all, gave me some codeine, you know, to go away with to feel better for the day. I think actually it was after two or three root canals and some bridge work. And this was many, many years ago, and I'll tell you how many years ago. You'll know in a second.

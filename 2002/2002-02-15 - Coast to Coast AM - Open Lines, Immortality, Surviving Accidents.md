@@ -391,7 +391,7 @@ And he lived through that. Guy's really strange, man. I'm telling you, you know,
 He was now. Now wait a minute. All the rest of it possible, but when you get hit by a train, you're done.
 
 [00:39:38] Caller 5:  
-Well, that's what you'd think. He was trying to, you know, like the barriers to come down. When he tried to run through it, and actually tried to like beat the train, and he got carried down the track like some 300 feet or so.
+Well, that's what you'd think. He was trying to, you know, like the barriers to come down. When he tried to run through it, and actually tried to like beat the train, and he got carried down the track like some 300 feet or so before the train could stop.
 
 [00:39:49] Art Bell:  
 Oh my God!

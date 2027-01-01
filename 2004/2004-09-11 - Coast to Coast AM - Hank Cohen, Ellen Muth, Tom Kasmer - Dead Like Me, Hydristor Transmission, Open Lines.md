@@ -3331,7 +3331,7 @@ Only other thing I want to say is that people do have a third choice in this ele
 Well, there is, but is he realistically electable?
 
 [02:50:36] Caller 30:  
-Well, that's. I mean, that's a good question. But you're talking about.
+Well, that's. I mean, that's a good question. But you're talking about the Kerry campaign.
 
 [02:50:38] Art Bell:  
 Well, that's a really important question. That's a really important question.

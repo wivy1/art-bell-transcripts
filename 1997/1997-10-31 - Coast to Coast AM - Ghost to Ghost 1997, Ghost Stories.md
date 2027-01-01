@@ -1192,7 +1192,7 @@ You've got a ghost with a foot fetish.
 I think that's what it is.
 
 [01:49:34] Art Bell:  
-Well, I've got a toe. That's great. I just can't imagine. I just, I don't know if I believe that. I don't know if I believe that. I realize people react differently to different things. I've got a water bed. It's not free flow. This guy is baffled. But I'll tell you right now that if something jumped on, sat on, laid next to me on the water bed, there is no way in hell that I'm going to sleep. No way I'm going to sleep. And then it grabs his ankle, and he's still going to sleep. I can't buy that, even for Bubba. I can't buy that. There's just no way. There's no way an unseen force grabs your ankle on a bed and you're gonna go back to sleep. I don't think so. West of the Rockies, you're on the air. Hello.
+Well, I've got a toe. That's great. I just can't imagine. I just, I don't know if I believe that. I don't know if I believe that. I realize people react differently to different things. I've got a water bed. It's not free flow. It's baffled. But I'll tell you right now that if something jumped on, sat on, laid next to me on the water bed, there is no way in hell that I'm going to sleep. No way I'm going to sleep. And then it grabs his ankle, and he's still going to sleep. I can't buy that, even for Bubba. I can't buy that. There's just no way. There's no way an unseen force grabs your ankle on a bed and you're gonna go back to sleep. I don't think so. West of the Rockies, you're on the air. Hello.
 
 [01:50:33] Caller 13:  
 How you doing, Art?

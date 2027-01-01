@@ -662,7 +662,7 @@ Never believed it, and I guess maybe that's because of you know if you grow up a
 When you resigned from the Navy, what did you say to them?
 
 [00:56:04] Officer X:  
-Nothing basically that I had decided to pursue you know opportunities in the civilian world, and you know that that was that, and you know I didn't really feel the need to go into it. There was nothing to be accomplished. You know, that's not a system you could change very easily, or that one man could change at all. And there was no point to it.
+Nothing. Basically that I had decided to pursue you know opportunities in the civilian world, and you know that that was that, and you know I didn't really feel the need to go into it. There was nothing to be accomplished. You know, that's not a system you could change very easily, or that one man could change at all. And there was no point to it.
 
 [00:56:27] Art Bell:  
 And do you think the American people, and you must have a right to know that we got that close?

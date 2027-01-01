@@ -1216,7 +1216,7 @@ So, at what level do you think they know? Do you think that our current elected 
 Absolutely. I think every president since Truman, for sure, maybe even including FDR,
 
 [01:34:22] Art Bell:  
-Including Jimmy Carter.
+Including Jimmy Carter?
 
 [01:34:24] Peter Davenport:  
 Absolutely. In fact, I'm sitting here looking at my bookcase, Art, looking at the Encyclopedia of UFOs by Ron Story, that has a copy of Jimmy Carter's written eyewitness account of the UFO he saw when he was a governor of Georgia in 1969.

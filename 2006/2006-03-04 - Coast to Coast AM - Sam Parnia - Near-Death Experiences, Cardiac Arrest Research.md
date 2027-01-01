@@ -1874,7 +1874,7 @@ Hi. This is Susan.
 Okay, Susan, you're going to have to yell at us. You're not too loud.
 
 [02:26:16] Caller 13 (Susan):  
-Hi, this is Susan. I'm from Los Angeles. In 2000, I had two NDEs from, one from open heart surgery and one from cardiac arrest. five months later, I've also been a person who's studied consciousness most of my life, and I would like to ask the doctor, the question between measuring consciousness through, you know, activity in the brain and perhaps measuring consciousness through the seat of the soul electromagnetically, like Dr. Moss measured with Kirlian photography. And if perhaps there he could comment on whether the possibility exists that the brain is nothing more than a gathering place of information that definitely experiences.
+Hi, this is Susan. I'm from Los Angeles. In 2000, I had two NDEs from, one from open heart surgery and one from cardiac arrest five months later. I've also been a person who's studied consciousness most of my life, and I would like to ask the doctor, the question between measuring consciousness through, you know, activity in the brain and perhaps measuring consciousness through the seat of the soul electromagnetically, like Dr. Moss measured with Kirlian photography. And if perhaps there he could comment on whether the possibility exists that the brain is nothing more than a gathering place of information that definitely experiences.
 
 [02:27:09] Art Bell:  
 You're laying an awful lot on the table. Let's stick with the Kirlian photography for a moment. Is it possible, doctor, that some other method of measurement may find activity and energy that conventional methods so far have been unable to detect, as in Kirlian photography?

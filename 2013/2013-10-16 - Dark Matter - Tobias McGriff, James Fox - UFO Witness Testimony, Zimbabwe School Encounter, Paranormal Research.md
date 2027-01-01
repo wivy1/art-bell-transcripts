@@ -945,10 +945,13 @@ Yeah, and there's some pretty credible evidence that he was asked to back off on
 Actually he had restarted is what happened. He went on the air and explained that during 9/11 he restarted.
 
 [02:18:56] Tobias McGriff:  
-Yeah, so I mean, but there's, but I do find it, I do find it odd, especially when James talks about the preponderance of evidence. When you put that against so many other people that have all of a sudden developed cancer, when they start digging into these kinds of things, you have to wonder. Well, I do anyway.
+Yeah, so I mean, but there's, but I do find it, I do find it odd, especially when James talks about the preponderance of evidence. When you put that against so many other people that have all of a sudden developed cancer, when they start digging into these kinds of things, you have to wonder.
+
+[02:19:17] Art Bell:  
+And I do.
 
 [02:19:18] James Fox:  
-I just remember the timing of it all when you know Congressman Steven Schiff was really getting to the bottom of it, and he was publicly bashing the Air Force and saying, you know, this is just not making it's not making any sense. Why would they fly debris from a common everyday weather balloon under armed guard in a B twenty nine to Wright-Patt? This just doesn't add up. And they're giving me the runaround. And when I finally get access to the so called files, they're all missing. The entire files from you know. And he's really calling them out. And then he gets cancer and dies. To me, I just remember thinking, you know, there must be foul play. And one of the things I'd love to do is get in touch with his family and find out, or his doctor and find out if Steven Schiff felt that way too. And I remember talking to Don Schmitt recently about this, and he said that he had done a little research and that he suspected foul play.
+Well, anyway, I just remember the timing of it all when you know Congressman Steven Schiff was really getting to the bottom of it, and he was publicly bashing the Air Force and saying, you know, this is just not making it's not making any sense. Why would they fly debris from a common everyday weather balloon under armed guard in a B twenty nine to Wright-Patt? This just doesn't add up. And they're giving me the runaround. And when I finally get access to the so called files, they're all missing. The entire files from you know. And he's really calling them out. And then he gets cancer and dies. To me, I just remember thinking, you know, there must be foul play. And one of the things I'd love to do is get in touch with his family and find out, or his doctor and find out if Steven Schiff felt that way too. And I remember talking to Don Schmitt recently about this, and he said that he had done a little research and that he suspected foul play.
 
 [02:20:08] Art Bell:  
 Wow. I'm not surprised. I'm honestly not surprised. And I remember how hard he was pushing, and I remember the night of the announcement that oh, all these files have been destroyed. Were destroyed. We didn't know that. We just found out they're all destroyed. And my goodness, you're telling me that you've got an eyewitness? A general was it?

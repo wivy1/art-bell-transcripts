@@ -371,7 +371,7 @@ Sure. Are they gonna? The first question would be: Are they going to happen?
 No. 28th and the 29th, around there, it's going to come up that they're not going to be, you know, having a draft. I mean, not having the elections, and then he's going to come on and say that he's going to need to have a draft.
 
 [00:29:11] Art Bell:  
-Oh, President Bush will call for the draft.
+Oh, President Bush will call for the draft?
 
 [00:29:14] Caller 5:  
 Yes.

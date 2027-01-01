@@ -244,7 +244,7 @@ Hi, Art. This is Blair in Sedona.
 Hey, Blair.
 
 [00:38:41] Caller 5 (Blair):  
-Hey, I remember when I talked with you two years ago. You played that stop prying into government matters, or dire consequences will result. Just before Steven Greer came on, I hope he's doing okay.
+Hey, I remember when I talked with you two years ago. You played that "Stop prying into government matters, or dire consequences will result" just before Steven Greer came on. I hope he's doing okay.
 
 [00:38:53] Art Bell:  
 I hope he's doing okay too, and I would sure like to get him on the air to explain this press release. That is really truly exciting stuff.
@@ -904,7 +904,7 @@ Huh. You mentioned in your book, I think one chapter it says here a link between
 [01:46:51] Dean Radin:  
 All right. Let's see. There's this guy named Sir J.J. Thomson at Cambridge University, who, among other things, was the one who measured the electron for the first time and got the Nobel Prize for it. He hired a man named Francis Aston as an assistant, and Aston, who was also a physicist, had read a book in 1908 called *Occult Chemistry*, and that book was written by the Theosophists Annie Besant and Charles Leadbeater. 
 
-So these are two clairvoyants who, in their clairvoyant vision, described the structure of the atom by shrinking themselves down in their mind to be able to literally look at an atom and draw it. And one of the things that they drew was what they called a new form of the element neon, which they called meta neon because it wasn't quite like what they imagined neon was supposed to be. And they said that this meta neon had an atomic weight of 22.33. So Aston read this some years later, four years later. Aston actually discovered a substance at that atomic weight while analyzing neon gas.
+So these are two clairvoyants who, in their clairvoyant vision, described the structure of the atom by shrinking themselves down in their mind to be able to literally look at an atom and draw it. And one of the things that they drew was what they called a new form of the element neon, which they called meta neon because it wasn't quite like what they imagined neon was supposed to be. And they said that this meta neon had an atomic weight of 22.33. So Aston read this. Some years later, four years later, Aston actually discovered a substance at that atomic weight while analyzing neon gas.
 
 [01:48:10] Art Bell:  
 Wow!

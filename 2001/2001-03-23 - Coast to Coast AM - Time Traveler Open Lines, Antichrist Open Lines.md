@@ -4957,10 +4957,16 @@ Yeah, they pull out the adrenal gland and they squeeze it into their eyes, and t
 I could pass out just listening to it.
 
 [03:00:55] Caller 33:  
-But this is true, though, and you-you-you come, does something to your brain, and you-all you do is crave it over and over again. You eventually work your way up from animals to humans, and it's-it sounds-
+But this is true, though, and you-you-you come, does something to your brain, and you-all you do is crave it over and over again. You eventually work your way up from animals to humans, and it's-
 
 [03:01:05] Art Bell:  
-Like something that sounds almost like something from Dracula.
+Sounds like something-
+
+[03:01:05] Caller 33:  
+It's the best high.
+
+[03:01:06] Art Bell:  
+That sounds almost like something from Dracula.
 
 [03:01:08] Caller 33:  
 Yeah, it's worse because it's-it's all you crave after that is that experience over and over again.

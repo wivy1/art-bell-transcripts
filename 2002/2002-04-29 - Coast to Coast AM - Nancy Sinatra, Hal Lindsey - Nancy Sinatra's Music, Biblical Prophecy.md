@@ -449,7 +449,7 @@ So how was it being Frank Sinatra's daughter? Was that rough?
 No, God, no, not at all. No, great.
 
 [00:37:16] Art Bell:  
-You wrote two books about your dad, Frank Sinatra: An American-
+You wrote two books about your dad, Frank Sinatra: An American Legend.
 
 [00:37:19] Nancy Sinatra:  
 Yeah, I got sick of reading all the garbage.

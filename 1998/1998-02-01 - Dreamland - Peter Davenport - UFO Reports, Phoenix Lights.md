@@ -182,10 +182,10 @@ That is a possibility.
 Good heavens!
 
 [00:13:11] Peter Davenport:  
-That is what we think may have happened, and if there is anybody out there listening to us who could either confirm that fact or prove to us that it was not the case, we would welcome the information in either case. And I encourage people: please do not break the law to get that information to us. In other words, if there are people out there who have made secrecy pledges, we do not ask them to come forward. Don't break them.
+That is what we think may have happened, and if there is anybody out there listening to us who could either confirm that fact or prove to us that it was not the case, we would welcome the information in either case. And I encourage people: please do not break the law to get that information to us. In other words, if there are people out there who have made secrecy pledges, we do not ask them to come forward with the information.
 
-[00:13:38] Art Bell:  
-We have no way to protect you.
+[00:13:37] Art Bell:  
+Don't break them. We have no way to protect you.
 
 [00:13:39] Peter Davenport:  
 That's right, but if they can direct us to publicly available information that would give us evidence or hopefully proof that would help us confirm some of these things, we would be more than grateful. And one thing I feel compelled to add to that, Art, is that please, if you call the UFO hotline in Seattle, and I'll give that number out before the program's over, please recognize that this number may be monitored. We have no way of knowing whether that's the case or not, but do not risk your own reputation or job or safety or any of that to get that information to us.

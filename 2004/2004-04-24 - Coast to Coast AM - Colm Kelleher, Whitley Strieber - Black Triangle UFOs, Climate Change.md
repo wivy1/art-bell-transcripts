@@ -982,7 +982,7 @@ Yeah, there was a great deal.
 And a lot of it was documented with cameras, either in the absence of what could be seen, the impossibility of it, or whatever. In other words, actual documentation existed of quite for quite a bit of it, and that demands explanation.
 
 [02:00:40] Colm Kelleher:  
-Well, we one example, one good example of what you're talking about, it was in 1998. We had a set of six cameras, surveillance cameras that were running, and there were two telephone poles separated by about 300, well, probably like 200 yards, and three of the cameras instantaneously lost power at about 8:31 summer night in 1998, and one camera was look and one camera on the second pole was looking at the three cameras that lost power. So to make a long story short, it turned out that the wiring had been forcibly ripped out of all three cameras and it would take a lot of strength to do that.
+Well, we one example, one good example of what you're talking about, it was in 1998. We had a set of six cameras, surveillance cameras that were running, and there were two telephone poles separated by about 300, well, probably like 200 yards, and three of the cameras instantaneously lost power at about 8:30 one summer night in 1998, and one camera was look and one camera on the second pole was looking at the three cameras that lost power. So to make a long story short, it turned out that the wiring had been forcibly ripped out of all three cameras and it would take a lot of strength to do that.
 
 [02:01:34] Art Bell:  
 But these cameras were connected to video recorders, right?
