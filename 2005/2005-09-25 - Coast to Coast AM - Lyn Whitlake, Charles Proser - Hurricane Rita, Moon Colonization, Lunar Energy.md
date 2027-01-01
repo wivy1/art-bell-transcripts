@@ -617,7 +617,13 @@ I'm a very bad case, Chip, and the answer is clearly no. Everything I have aroun
 Right, and you're not alone. I mean, the only thing if you had a mirror, you would see yourself. That's the only thing made with total muscle power. However, since we are what we eat, everything we eat has to be grown, transported, distributed, cooked, refrigerated. All that takes power. That's what I mean when I say here in the West, here in the developed countries, we use up 25% of the world's power.
 
 [00:52:24] Art Bell:  
-You know, Chip, I - yeah, I really think, Chip, that we come from a generation that still has the mentality that it'll just keep coming. I mean, it's always been that way, and it's pretty tough to adjust to the concept that there really could be an end to all of this. It's very hard to adjust to that concept.
+You know, Chip, I -
+
+[00:52:25] Charles Proser:  
+30%.
+
+[00:52:26] Art Bell:  
+Yeah, I really think, Chip, that we come from a generation that still has the mentality that it'll just keep coming. I mean, it's always been that way, and it's pretty tough to adjust to the concept that there really could be an end to all of this. It's very hard to adjust to that concept.
 
 [00:52:44] Charles Proser:  
 Yeah, you know, nobody wants to adjust to the concept. You know, somebody said the other night that people won't do anything unless there's a crisis. You know, if we look at a long-term development, nobody gets that excited about it until it's you know sneaks up on us. When I started shooting this, which was a year or so ago, a little more than a year, oil was at $28 a barrel, and now it's at you know what it is. So you know, this is how fast things are changing. Now we're used, we're getting used to oil at $70 a barrel, or around there. Now, if you told somebody five years ago that would happen, they'd look at you like you're crazy. But this is the trend, and as if you look at the slope of how many, you know, another 4 billion people on the planet. Most people on the planet go to sleep hungry. There's 2 billion people or more on the planet that aren't on any kind of electricity grid. In other words, they don't have power, so they don't have an infrastructure. When you look at energy, energy is wealth. With energy, you can do anything. Without energy, you can do very little, except go to sleep at night when the sun goes down.

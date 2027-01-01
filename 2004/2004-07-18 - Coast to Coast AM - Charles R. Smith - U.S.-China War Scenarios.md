@@ -572,13 +572,13 @@ I would take the whole thing from a spiritual point of view. I don't know what y
 So you think what's happening right now is biblical?
 
 [00:37:56] Caller 10:  
-Yes, I do, but it's not like something immediately is going to happen because shortly before his death, Jesus warned his disciples that one way that you could tell that the end was drawing near would be specifically plagues, famine,
+Yes, I do, but it's not like something immediately is going to happen because shortly before his death, Jesus warned his disciples that one way that you could tell that the end was drawing near would be specifically plagues, famines,
 
 [00:38:14] Art Bell:  
 Yes.
 
 [00:38:15] Caller 10:  
-The sort of things that are going on right now.
+Earthquakes, the sort of things that are going on right now.
 
 [00:38:18] Art Bell:  
 Well, you can almost hear the seals popping, my dear.
@@ -1271,7 +1271,7 @@ Again, if you're a totalitarian regime faced with that kind of internal threat, 
 So maybe you can explain to me if you take a second. Since Tiananmen Square, the United States actually gets very little news of the internal dynamic situation in China between the people and the government. Since Tiananmen, we haven't heard much, and that causes most people in the world to conclude, well, the government in Tiananmen is pretty firmly in control of what's happening. Are you saying that's not so?
 
 [01:40:38] Charles R. Smith:  
-Oh, absolutely. When we go down to some of the local levels, what we've seen happening is individuals outing corruption in local communist officials. Those individuals themselves are imprisoned for doing so. That has caused quite a bit of friction between the local governments and the central government itself. We're not necessarily talking about the capitalist society. Again, you have to keep in mind that you know when we start talking about money and flows of money here, there is a very limited class of extremely wealthy, and then there's everyone else, and therein lies one of the biggest problems that the Chinese and their distribution of wealth and reduction of technology. Again, when this information flows, when we're talking about specific freedoms such as the religious or economic freedoms, when they come into conflict with local party control centralized in Beijing, Beijing has a tendency to send in the troops, the People's Armed Police, which essentially is their state police system, an arm of the Chinese Army, better known as the- You know, like for the 2008 Olympics, they're in the process of rounding up tens of thousands of individuals in and around Beijing, whom they feel may cause a problem, and they're taking them out of their homes forcibly and resettling them somewhere else in the country in order so they can show to the world that they are a peaceful communist society.
+Oh, absolutely. When we go down to some of the local levels, what we've seen happening is individuals outing corruption in local communist officials. Those individuals themselves are imprisoned for doing so. That has caused quite a bit of friction between the local governments and the central government itself. We're not necessarily talking about the capitalist society. Again, you have to keep in mind that you know when we start talking about money and flows of money here, there is a very limited class of extremely wealthy, and then there's everyone else, and therein lies one of the biggest problems that the Chinese and their distribution of wealth and reduction of technology. Again, when this information flows, when we're talking about specific freedoms such as the religious or economic freedoms, when they come into conflict with local party control centralized in Beijing, Beijing has a tendency to send in the troops, the People's Armed Police, which essentially is their state police system, an arm of the Chinese Army, better known as the PAP. You know, like for the 2008 Olympics, they're in the process of rounding up tens of thousands of individuals in and around Beijing, whom they feel may cause a problem, and they're taking them out of their homes forcibly and resettling them somewhere else in the country in order so they can show to the world that they are a peaceful communist society.
 
 [01:42:25] Art Bell:  
 Why do they want to show us that?

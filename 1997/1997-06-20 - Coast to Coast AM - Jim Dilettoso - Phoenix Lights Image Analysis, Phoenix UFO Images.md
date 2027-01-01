@@ -914,7 +914,7 @@ Yes, we did that with a digital still camera and went to actually more locations
 Sure.
 
 [01:01:56] Jim Dilettoso:  
-Inevitably, the topographical map from U.S. Geological Survey in 3D was the key to be able to get exacting lines of sight, match up the videos and match up the daytime shots, and the whole idea about it being always ran into the background here of if someone shot up flares, where did they shoot them from to get them up there? Why did they shoot them up? What was their motivation and their purpose? And when coordinating all of this, we're saying, well, gee, what a coincidence with this major thing going on for the previous hour and a half. Wouldn't everyone from the sheriff's and police departments to the air traffic controllers be on radio? And anyone like the DEA would know this is not the time to shoot up flares.
+Inevitably, the topographical map from U.S. Geological Survey in 3D was the key to be able to get exacting lines of sight, match up the videos and match up the daytime shots, and the whole idea about it being flares always ran into the background here of if someone shot up flares, where did they shoot them from to get them up there? Why did they shoot them up? What was their motivation and their purpose? And when coordinating all of this, we're saying, well, gee, what a coincidence with this major thing going on for the previous hour and a half. Wouldn't everyone from the sheriff's and police departments to the air traffic controllers be on radio? And anyone like the DEA would know this is not the time to shoot up flares.
 
 [01:02:52] Caller 1 (Richard Motzer):  
 Okay, let me respond to that. There was flares done Monday night, Tuesday night, Wednesday night.

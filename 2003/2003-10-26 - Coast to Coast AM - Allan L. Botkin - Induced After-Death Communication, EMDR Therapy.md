@@ -455,7 +455,7 @@ Well, you know, I happen to think that some of these, in fact, probably quite a 
 Miles, miles, literally miles of fires.
 
 [00:35:44] Caller 6 (Rick):  
-They're linking up. Otay Mesa blazed up today for no good reason. You know, it's just way too mysterious.
+Some of them are linking up. Otay Mesa blazed up today for no good reason. You know, it's just way too mysterious.
 
 [00:35:53] Art Bell:  
 Well, I wish you well for you and your home. I hope your night at the beach is a peaceful one.
@@ -1664,7 +1664,13 @@ Oh, really?
 In the procedure, and maybe more deep brain structures would become activated.
 
 [01:56:17] Art Bell:  
-Well, you need this. You need this research as a next step, don't you?
+Well, you need this.
+
+[01:56:18] Allan L. Botkin:  
+I'm not sure.
+
+[01:56:18] Art Bell:  
+You need this research as a next step, don't you?
 
 [01:56:21] Allan L. Botkin:  
 Yeah. You know, my findings are very preliminary. This is not yet accepted by mainstream.

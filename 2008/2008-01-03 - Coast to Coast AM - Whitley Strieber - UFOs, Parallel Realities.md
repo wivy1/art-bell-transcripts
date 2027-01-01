@@ -1302,7 +1302,7 @@ Maybe, maybe, Whitley, they're concerned about that door opening as well, and ma
 Maybe it's true. Maybe that maybe they realize that if the door did open, it would ruin us in a particular sense.
 
 [01:56:18] Art Bell:  
-You know, so maybe the only kind of conduct that is permissible is that which allows plausible deniability.
+You know, so maybe the only kind of contact that is permissible is that which allows plausible deniability.
 
 [01:56:28] Whitley Strieber:  
 Well, look at me. Here's a guy.

@@ -1553,7 +1553,7 @@ I'm wondering, though, how much of this is germane to the task. You are probably
 Yes.
 
 [01:35:36] Harry Helms:  
-A brainchild of Admiral John Poindexter, also a Iran-Contra fiend. It would have gathered such information as your prescription drug records. It would have gathered such information as which movies you rent from major movie rental outlets.
+A brainchild of Admiral John Poindexter, also of Iran-Contra fame. It would have gathered such information as your prescription drug records. It would have gathered such information as which movies you rent from major movie rental outlets.
 
 [01:35:56] Art Bell:  
 Books you read at the library, maybe.

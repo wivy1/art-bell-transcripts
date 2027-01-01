@@ -128,10 +128,10 @@ And was it a form of breaking? It was a form of getting you to abdicate your own
 Or even mind control. It's a strong phrase, but that's really what it is.
 
 [00:11:58] Malachi Martin:  
-Yes, it is, and it was really they were training your will, because the mind they left the mind almost go fellow. You never studied for two years, having studied intensively. And I was 18. They had all my exams and matriculation, and studying Hebrew and Greek and Latin and geography and math and physics and logic and history and geography. The whole gamut of things we used to learn in school those days. They let everything go fellow. You read spiritual books, yes, but no, you learned nothing intellectual.
+Yes, it is, and it was really they were training your will, because the mind they left the mind almost go fallow. You never studied for two years, having studied intensively until I was 18. They had all my exams and matriculation, and studying Hebrew and Greek and Latin and geography and math and physics and logic and history and geography. The whole gamut of things we used to learn in school those days. They let everything go fallow. You read spiritual books, yes, but no, you learned nothing intellectual.
 
 [00:12:29] Art Bell:  
-So they let the mind go fellow.
+So they let the mind go fallow.
 
 [00:12:31] Malachi Martin:  
 Yes, but the mind was working all the time. The mind was working all the time. You were appraising and appreciating and accepting the ideology, the outlook. And the result was, when after two years they gave you your first vows, poverty, celibacy, and obedience. You were rearing to go, rearing to go. I remember the first night, the night before we took those final, those first vows. I couldn't sleep with excitement. I heard the clock in the hall downstairs tolling quarter of an hours and half hours and hours.

@@ -2081,7 +2081,7 @@ When they found the coelacanths, the big fish in the Indian Ocean, you know, tha
 Right.
 
 [01:55:25] Kent Hovind:  
-Okay. Now these are just called out of place artifacts, and there's lots of these are being found. This is the emerging science that your former caller called in about.
+Okay. Now this is called OOPART, out of place artifacts, and there's lots of these are being found. This is the emerging science that your former caller called in about.
 
 [01:55:33] Art Bell:  
 Yeah, more and more of these things are being found.
@@ -2093,7 +2093,7 @@ But you're still missing the fact that you have an assumption that because they 
 Well, but see, a lot of people are arguing that their as of yet anecdotal evidence is probably as good as your or what they would consider anecdotal evidence. That the two arguments are both compelling.
 
 [01:56:01] Kent Hovind:  
-Well, let me give you more logical scenario. The gold chain is in the coal because coal formed during the flood in the days of Noah, 4,400 years ago. Coal can be made in a couple days, actually a couple hours. There's lots of examples where coal has been made very quickly. Same thing with oil. You know, there's a 1996. They opened up a plant in Australia where they take sewage sludge and convert it to oil and make gasoline out of it in about 30 minutes. So I think the oil and coal we find in the ground today and natural gas is from the flood of the days of Noah. And both you and your previous caller are, at least he was for certain, locked in this envelope that the geologic column is a fact, and now we have to make everything fit. So if there is HAARP found that doesn't prove that man's been here for millions of years, it might prove our millions of years theory is crazy, and all this the stuff formed from the flood of the days of Noah, and there was a civilization that was extremely intelligent, like the Coso artifact found down there in Southern California.
+Well, let me give you more logical scenario. The gold chain is in the coal because coal formed during the flood in the days of Noah, 4,400 years ago. Coal can be made in a couple days, actually a couple hours. There's lots of examples where coal has been made very quickly. Same thing with oil. You know, there's a 1996. They opened up a plant in Australia where they take sewage sludge and convert it to oil and make gasoline out of it in about 30 minutes. So I think the oil and coal we find in the ground today and natural gas is from the flood of the days of Noah. And both you and your previous caller are, at least he was for certain, locked in this envelope that the geologic column is a fact, and now we have to make everything fit. So if there is OOPART found, that doesn't prove that man's been here for millions of years, it might prove our millions of years theory is crazy, and all this the stuff formed from the flood of the days of Noah, and there was a civilization that was extremely intelligent, like the Coso artifact found down there in Southern California.
 
 [01:56:59] Art Bell:  
 All right. Let us continue. West of the Rockies, you're on the air with Doctor Kent Hovind. Hi.

@@ -1997,10 +1997,10 @@ And I suppose -
 They were perfect combination.
 
 [02:37:52] Art Bell:  
-I suppose you'd only kill someone that you couldn't buy. And he never found anybody.
+I suppose you'd only kill someone that you couldn't buy. And he never found anybody he couldn't buy.
 
 [02:37:58] Michael Drosnin:  
-He never found anyone he couldn't buy. But it was if you're going to take the difference between Hughes and Nixon. Nixon hated. Hughes feared. Nixon, you would have to say killed. After all, look at the war in Vietnam. 50,000 Americans killed. God knows how many Vietnamese. That's not Howard. Howard produced the weapons that our government used to kill. But that was just business.
+No, he never found anyone he couldn't buy. But it was if you're going to take the difference between Hughes and Nixon. Nixon hated. Hughes feared. Nixon, you would have to say killed. After all, look at the war in Vietnam. 50,000 Americans killed. God knows how many Vietnamese. That's not Howard. Howard produced the weapons that our government used to kill. But that was just business.
 
 [02:38:37] Art Bell:  
 When Howard's notes were all stolen, how did he react?

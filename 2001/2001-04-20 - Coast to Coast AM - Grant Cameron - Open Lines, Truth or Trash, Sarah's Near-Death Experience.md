@@ -215,7 +215,7 @@ The first part, I think, he actually told the truth on this part about it being 
 Oh, I agree with you completely. I agree with you completely. I mean, it is an astounding, astounding response.
 
 [00:10:41] Grant Cameron:  
-Because I don't think he, for one second, thought there was a UFO question coming. In fact, when he was on, it was the day when they released the people out of China, and that's I think why he was on the show was to sort of promote this whole incident that was occurring later on in the day. And none of the questions applied to that. My question was the UFO question up front, and all the rest dealt with his oil income and you know his Middle East connections. So he basically didn't take any questions on China at all.
+Because I don't think he, for one second, thought there was a UFO question coming. In fact, when he was on, it was the day when they released the people out of China, and that's I think why he was on the show was to sort of promote this whole incident that was occurring later on in the day. And none of the questions applied to that. My question was the UFO question up front, and all the rest dealt with his oil income and you know his Middle East connections. So he basically didn't take any questions on China at all, and that's why he was on the show.
 
 [00:11:14] Art Bell:  
 And you would think, though, with the past record of Diane Rehm's show, questions like these to officials, somebody would have briefed Mr. Cheney ahead of time, saying, "If you're going on the Rehm show, you're going to get a UFO question, or you may well get a UFO question."

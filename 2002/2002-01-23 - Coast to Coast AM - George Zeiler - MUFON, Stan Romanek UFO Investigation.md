@@ -629,10 +629,10 @@ Yeah, I knew it was ongoing, and I didn't want to get in the way of that by givi
 This may go on for a couple of years.
 
 [00:55:12] Art Bell:  
-But your physical...
+But you're far enough-
 
 [00:55:14] George Zeiler:  
-The physical part of it is pretty much closed.
+The people part of it is pretty much closed.
 
 [00:55:16] Art Bell:  
 Pretty much closed. All right then, maybe you can talk about that without giving out people's names.

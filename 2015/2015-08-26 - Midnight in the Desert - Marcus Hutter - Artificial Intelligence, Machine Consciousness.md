@@ -1075,13 +1075,10 @@ No, depending on the mentality of the programmer. See, he's talking about all th
 Well, he's talking about artificial intelligence, not so much robots, but yeah.
 
 [01:48:35] Caller 5 (Zoe):  
-Right.
+Right. But it's always the programmer.
 
-[01:48:35] Art Bell:  
-Yeah, but it's related enough.
-
-[01:48:37] Marcus Hutter:  
-So I think that's a valid question. Okay. So, but I can always, you know, it's always interesting to transfer these questions back to humans. You know, somebody has a child and trains it to be a serial killer, right? What do we do about it? And that is definitely a possibility, and that happens. So, and others raise their children in a benign way, and they become useful citizens. And depending again on the approach we have for AI, that can happen for these robots too. So, you will buy a household robot, and you train this robot to do your dishes and cleaning and so on, and it becomes a friendly helper. You give the same robot to the military and train it to fight in a war, and it will become a fighter. And this is of course a severe risk if these machines are very powerful, and there is where the government then has to step in and come up with regulations and with laws and so on.
+[01:48:35] Marcus Hutter:  
+Yeah, but it's related enough. So I think that's a valid question. Okay. So, but I can always, you know, it's always interesting to transfer these questions back to humans. You know, somebody has a child and trains it to be a serial killer, right? What do we do about it? And that is definitely a possibility, and that happens. So, and others raise their children in a benign way, and they become useful citizens. And depending again on the approach we have for AI, that can happen for these robots too. So, you will buy a household robot, and you train this robot to do your dishes and cleaning and so on, and it becomes a friendly helper. You give the same robot to the military and train it to fight in a war, and it will become a fighter. And this is of course a severe risk if these machines are very powerful, and there is where the government then has to step in and come up with regulations and with laws and so on.
 
 [01:49:43] Caller 5 (Zoe):  
 You know, my personal opinion, like the robot would have no soul, and for me, a soul helps govern our decisions and usually for the good of all. And without the soul, it seems robot is then again left up just to the programmer.

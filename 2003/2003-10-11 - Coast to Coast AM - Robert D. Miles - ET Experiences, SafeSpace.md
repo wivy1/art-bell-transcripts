@@ -1014,7 +1014,10 @@ And it was shaped as a saucer?
 It was circular on the inside. I had not seen the craft at that time.
 
 [01:14:21] Art Bell:  
-In other words, you went from the exterior.
+In other words, you went-
+
+[01:14:21] Robert D. Miles:  
+From the exterior.
 
 [01:14:22] Art Bell:  
 You went from the building to the interior of the craft.
