@@ -1211,7 +1211,7 @@ So so far it's been strictly conventional. In order for us to come forward, we'r
 Yeah.
 
 [01:34:28] Charles R. Smith:  
-Meanwhile, we have massing from the mainland 900,000 troops, amphibious vehicles, and an aircraft, pointing themselves and landing in major force on the shores of Taiwan. Now, you and I don't foresee that as a potential scenario, as a likelihood. The Chinese, on the other hand, the Chinese military may have no alternative but to do this. And the reasoning behind that is: Do they want to be in power tomorrow? Think of the Falklands. The reason why the Argentinians went to war over the Falklands was not because of the Falklands, but it was because they were so unpopular at home. They had no alternative but to start a foreign war.
+Meanwhile, we have massing from the mainland 900,000 troops on amphibious vehicles and in aircraft, pointing themselves and landing in major force on the shores of Taiwan. Now, you and I don't foresee that as a potential scenario, as a likelihood. The Chinese, on the other hand, the Chinese military may have no alternative but to do this. And the reasoning behind that is: Do they want to be in power tomorrow? Think of the Falklands. The reason why the Argentinians went to war over the Falklands was not because of the Falklands, but it was because they were so unpopular at home. They had no alternative but to start a foreign war.
 
 [01:35:14] Art Bell:  
 Yes.
@@ -1454,7 +1454,7 @@ Oh yeah.
 You know, duck and cover. I'm sure you're familiar with those words.
 
 [02:02:01] Art Bell:  
-Yes, I do. That's well.
+Yes, I did, as well as everybody else.
 
 [02:02:02] Charles R. Smith:  
 And we laughed and giggled at them too because we knew that you know, forget it. It was a joke. The other half of that though is having sat down with the Pentagon in the 1980s and fought World War III over and over and over again, I had this tremendous respect for what we were looking at: 5 million men from pole to pole, 4,000 combat aircraft, 2,000 ballistic missiles, 25,000 to 30,000 nuclear weapons. We fought the battle in the Fulda Gap and lost repeatedly. The situation in Europe was dire during the early 1980s. It was a dicey thing. Sure, the bipolar world was much simpler in a political terms, but you know, when you're looking at 10 to 15,000 nuclear weapons in the first roll, that was frightening, and that was backed up by what we saw in their exercise using live nerve gas to exercise their troops. The Soviets frequently took extensive casualties among their own troops because they wanted to weed out the people that could not operate the equipment.

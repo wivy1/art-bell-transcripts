@@ -932,7 +932,7 @@ Are those facts about him correct?
 They are.
 
 [01:12:58] Art Bell:  
-He goes on. If so, then this guy, your guest, you, Joel, according to Stan, would have the best publicly available data on global conspiracies and the current battle for supremacy between them. I met Skousen's son down here in Perth 21 years ago, and have promoted his father's research on the emerging new world order for decades. Signed, Stan, down in the land of Oz. So that is very, very interesting. We sort of peel this all back, layer by layer. It's helpful to know all of this about you, Joel. Who your dad? Is your dad still alive?
+He goes on. "If so, then this guy, your guest" - you, Joel, according to Stan - "would have the best publicly available data on global conspiracies and the current battle for supremacy between them. I met Skousen's son down here in Perth 21 years ago, and have promoted his father's research on the emerging new world order for decades." Signed, Stan, down in the land of Oz. So that is very, very interesting. We sort of peel this all back, layer by layer. It's helpful to know all of this about you, Joel. Who your dad? Is your dad still alive?
 
 [01:13:46] Joel Skousen:  
 This is my was my uncle.

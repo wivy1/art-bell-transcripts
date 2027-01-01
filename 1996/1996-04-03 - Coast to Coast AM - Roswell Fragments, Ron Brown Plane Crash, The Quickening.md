@@ -2388,10 +2388,10 @@ That's because we don't have the kind of economic difference that exists between
 Yeah, I can appreciate that, but it seems like there's, you know, there's just anybody waiting for an opportunity to jump up and make more money and make it a race thing and all that kind of stuff out of, you know, what happened recently.
 
 [02:35:15] Art Bell:  
-Well, I did get one interesting fact earlier, and they said, "Try this, Art: get an old pickup truck, load it with 21 white guys, go crashing through the Mexican border checkpoint, throw things at the Mexican cops when they chase you, and what do you think will happen?"
+Well, I did get one interesting fax earlier, and they said, "Try this, Art: get an old pickup truck, load it with 21 white guys, go crashing through the Mexican border checkpoint, throw things at the Mexican cops when they chase you, and what do you think will happen?"
 
 [02:35:30] Caller 28 (Mark):  
-Oh, definitely, absolutely. You're not going to mess around with the federals.
+Oh, definitely, absolutely. You're not going to mess around with the federales.
 
 [02:35:34] Art Bell:  
 No, you'll end up spending so much time in a Mexican jail, you'll forget what America looks like.

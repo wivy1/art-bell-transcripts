@@ -3122,7 +3122,7 @@ Not for three kilowatts, there isn't. I'd lay a substantial amount of money.
 I would say that would be the sticking point.
 
 [02:19:26] Art Bell:  
-Yeah. So it's sort of a shame that he hasn't broken that up into separate rulemaking possibilities. Anyway, I'll ask him about that. I've got several questions for you that are very relevant. Number one, please ask your guest Art how much radiated power can you generate now without a license?
+Yeah. So it's sort of a shame that he hasn't broken that up into separate rulemaking possibilities. Anyway, I'll ask him about that. I've got several questions for you that are very relevant. Number one: "Please ask your guest, Art, how much radiated power can you generate now without a license?"
 
 [02:19:45] Pat Murphy:  
 100 milliwatts.

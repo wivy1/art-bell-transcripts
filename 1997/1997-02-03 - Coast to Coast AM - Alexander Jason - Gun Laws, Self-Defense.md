@@ -683,7 +683,7 @@ Right?
 And to put another unknown factor in there is people are just really afraid of doing that. Now, eventually, we'll have some sort of biosensing system where it'll know you by your smell or by some other by a embedded chip in your hand or whatever, and I suppose it'll work flawlessly. But until you get something that's really reliable, you're gonna have a hard time selling that. But I think it's a good idea if it would work.
 
 [01:00:31] Art Bell:  
-All right, Mr. Bell, I am a police officer, very much interested in shooting recreation and ballistics. Could you ask Alex what courses or materials for research he would recommend for me to study? also is your guest familiar with Dr. Martin Fackler's studies?
+All right. "Mr. Bell, I am a police officer, very much interested in shooting recreation and ballistics. Could you ask Alex what courses or materials for research he would recommend for me to study? Also is your guest familiar with Dr. Martin Fackler's studies?"
 
 [01:00:50] Alexander Jason:  
 Yeah, Martin Fackler, Dr. Fackler, and I founded, were co-founders of the International Wound Ballistics Association. I worked with him for several years in the Army Research Lab at Letterman Institute, doing wound ballistics research. And he's really the modern day. He's changed wound ballistics; he brought wound ballistics into the modern age. And what he, if any of your listeners are familiar with his works, you should regard them highly because he does know what he's talking about. And yeah, I'm familiar with him, of course. And if the officer was asking about shooting reconstruction, I didn't know if he was asking about learning about shooting reconstruction in general.

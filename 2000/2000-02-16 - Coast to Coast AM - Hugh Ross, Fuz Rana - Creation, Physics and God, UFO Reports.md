@@ -1137,9 +1137,9 @@ And the are they generally available in bookstores? `Amazon.com`, I'm sure.
 At `reasons.org`. All right, doctors, hold on. We will be back shortly. What a program, Doctor Hugh Ross and Doctor Fuz Rana from Reasons to Believe, internationally recognized. You're going to want to check out their website. There's a lot of wisdom there. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [02:02:40] Art Bell:  
-And with us this night, we're honored to have a very prestigious group, couple, Dr. Hugh Ross and Dr. Fuz Rana from Reasons to Believe. And if you want to read more about it and read more about their approach, it's all on their website, which is available from mine, of course. A link is there. You can just hop right over at `www.artbell.com`. In a moment, I've got a kind of an interesting fax that I want to read. Actually, there are two facts here, and then we'll get back to the calls.
+And with us this night, we're honored to have a very prestigious group, couple, Dr. Hugh Ross and Dr. Fuz Rana from Reasons to Believe. And if you want to read more about it and read more about their approach, it's all on their website, which is available from mine, of course. A link is there. You can just hop right over at `www.artbell.com`. In a moment, I've got a kind of an interesting fax that I want to read. Actually, there are two faxes here, and then we'll get back to the calls.
 
-One from Bud in Rainy San Diego. He says, "Sounds like your guests, that would be you two, are saying that God isn't smart enough to create an ecosystem that is self-sustaining without predation."
+One from Bud in Rainy San Diego. He says, "Sounds like your guests" - that would be you two - "are saying that God isn't smart enough to create an ecosystem that is self-sustaining without predation."
 
 [02:03:37] Hugh Ross:  
 Well, that's a good point, but the predation is there. Realizing this is God's good creation and preparation for His perfect creation. Hey, if you read the Bible, you discover the next creation doesn't have this predation that we see in this creation. So the best is yet to come.
@@ -1360,7 +1360,7 @@ So that soul is not going to face damnation?
 Well, it's like this: the Gospel of John points out that God sends His light, which is defined as His truth, His life, and His love, into the heart, the spirit of every human being that's ever lived, man, woman, and child, and that those who receive that light, accept that light, will be saved and will be rewarded accordingly. Those who rejects that light will be condemned. So everyone is held responsible on what he or she does with the light that God has given him, the other promise that we see in the Bible is if you accept the light that God gives you, He will give you more light. And so it's a promise that if you receive, more will be given to you. But there's a flip side to that too. If you reject what God has revealed to you, then there will be less revelation coming into your life.
 
 [02:28:10] Art Bell:  
-All right, one more and then back to the phones. A simple sentence. Somebody writes anonymously. If someone brings peace to the Middle East, religious leaders will claim he is the Antichrist. It is a no-win situation.
+All right, one more and then back to the phones. A simple sentence. Somebody writes anonymously, "If someone brings peace to the Middle East, religious leaders will claim he is the Antichrist. It is a no-win situation."
 
 [02:28:30] Hugh Ross:  
 Yes. What kind of point you're trying to draw from that?
