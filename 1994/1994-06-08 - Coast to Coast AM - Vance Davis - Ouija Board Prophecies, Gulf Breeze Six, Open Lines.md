@@ -574,7 +574,7 @@ Anyway, just before getting back to Vance, I do have this, and it seems related,
 
 This is from Julian Beaverton, Oregon, but it is only representative of a lot of letters that I've received lately, and I don't know what to make of it, and so I'm not going to make anything of it. I'm just going to pass it on to you.
 
-"What will happen on June 9th? It will change the world as we know it. The veil of evil will be lifted from the earth. Last night, Pat Robertson reported on the 700 Television Club religious program. You know that some people have come forward with a quote word of knowledge end quote from God on June 9th. That on June 9th quote the veil of evil will be lifted from the earth end quote.
+"What will happen on June 9th? It will change the world as we know it. The veil of evil will be lifted from the earth. Last night, Pat Robertson reported on the 700 Television Club religious program, you know, that some people have come forward with a quote word of knowledge end quote from God on June 9th - that on June 9th quote the veil of evil will be lifted from the earth end quote.
 
 "His co-host Ben Kinchlow reported that he had heard during a Christian conference in New Orleans that something would happen on June 9th, but no one seemed to know what it would be. Both Pat Robertson and Ben Kinchlow treated this somewhat lightly because they too hear these crazy dates. They come and go.
 

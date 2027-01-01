@@ -1412,10 +1412,10 @@ Okay, but the thing is, here's what got me. Here's what I had a hard time graspi
 I don't know if they winced what their requirements were. They, you know, as long as you spell your name right, there's no such thing as bad publicity. And in a case like this, the movie had a lot of very interesting features about spaceflight that were very well portrayed. A lot of other stuff was kind of flaky. That was that where they just had to make some things up. But I thought it was again a charming film. In fact. Saw that other one, Rocket Man, a couple years ago, with the crazy guy who gets to go on the Mars flight. That was, and also had a great charm. It just shows you my judgment when it comes to movies. But I don't know what they would wince at. I guess you have to talk to them. They wince, I guess, when they keep providing information and they keep seeing what they misinterpreted. And I can understand that because a lot of stuff that they do hand out isn't gone to people as enthusiastic and as sincere. I think as Richard is, I think it goes to other people who know they can use this material for movies and it's got great footage and they're going to show it in a show. And they never had any intention of trying to explain it. They just want to portray it as a mystery, even when there's information about some of this footage and these pictures that would tend to give a more prosaic explanation.
 
 [01:33:51] Art Bell:  
-What about a real science though? If you were going to pick the location for the first mission to Mars, would it be Cydonia or no?
+What about a real science though? If you were going to pick the location for the first mission to Mars, would it be Cydonia or -
 
-[01:34:02] James Oberg:  
-The first location. Well, you see.
+[01:34:01] James Oberg:  
+Oh, no. The first loca- Well, you see -
 
 [01:34:04] Art Bell:  
 Manned mission.

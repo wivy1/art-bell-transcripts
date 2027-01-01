@@ -1244,7 +1244,7 @@ You know, in some ways, atheists may be in a good position.
 Why?
 
 [01:29:29] Bruce Moen:  
-If if it's an if it's someone who essentially says, I really don't know what happens, and I'm choosing not to believe.
+If if it's an if it's someone who essentially says, I really don't know what happens, and I'm choosing not to believe in anything.
 
 [01:29:40] Art Bell:  
 No, that's an agnostic.

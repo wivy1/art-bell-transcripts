@@ -1390,7 +1390,19 @@ So that which came before me is, in essence, dead. If the consciousnesses that c
 Mm-hmm.
 
 [01:37:52] Art Bell:  
-Are not able to manifest themselves and think consciously or be aware, I don't know how we define what that is. I'm aware. Then those prior lives are no use. Well, no, no, no. I wouldn't say of no use because you know I understand karma. But. But they are not conscious in the sense that we experience consciousness now. Certainly, I have no conscious recollection of memories from a prior life,
+Are not able to manifest themselves and think consciously or be aware, I don't know how we define what that is. I'm aware. Then those prior lives are-
+
+[01:38:07] Albert Taylor:  
+Of no use?
+
+[01:38:08] Art Bell:  
+Well, no, I-
+
+[01:38:09] Albert Taylor:  
+No comfort?
+
+[01:38:10] Art Bell:  
+No, no, I wouldn't say of no use because you know I understand karma. But. But they are not conscious in the sense that we experience consciousness now. Certainly, I have no conscious recollection of memories from a prior life,
 
 [01:38:24] Albert Taylor:  
 And that's without doing anything. But there are past life regressions and hypnotherapy that you can draw up these memories. I know, and these things are there. And this is what I tell people: How many times have you had a dream where you didn't remember until days after the after you actually had the dream because something happened that day, and then all of a sudden it came, and you said, "I dreamt about this." Well, first of all, that memory of that dream was somewhere. You didn't have conscious recall of it, but it was there. So something triggered it, just like if you really seek and you do hypnosis or meditation or things like that, you can trigger these memories. And to me, I like I said, I didn't believe any of this until it actually happened, and then I was astounded at the actual capability to recall memories that Albert Taylor has never experienced.

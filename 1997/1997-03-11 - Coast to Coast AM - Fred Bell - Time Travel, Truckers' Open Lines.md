@@ -3817,7 +3817,7 @@ We, you know, I came from all the way from Seattle with this load, and I'm here 
 Yes.
 
 [02:42:28] Caller 41:  
-You know, I just heard a caller call and say that born they are born, and they've got them. They got them for a reason. They're trying to get you know news out and stuff, but it's not necessary. And all this money, the millions of dollars you're saying they're giving to these radio stations, they ought to put it towards a lobby group. That's what they're wanting to do is try to get things done for the trucking industry.
+You know, I just heard a caller call and say they're boring. They are boring, and they've got them. They got them for a reason. They're trying to get you know news out and stuff, but it's not necessary. And all this money, the millions of dollars you're saying they're giving to these radio stations, they ought to put it towards a lobby group. That's what they're wanting to do is try to get things done for the trucking industry.
 
 [02:42:50] Art Bell:  
 Right.

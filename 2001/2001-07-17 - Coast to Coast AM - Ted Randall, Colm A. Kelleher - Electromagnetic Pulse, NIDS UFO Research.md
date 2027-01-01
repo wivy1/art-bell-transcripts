@@ -1294,10 +1294,10 @@ But this phenomena has been going on long before stem cell research got underway
 Not really. Stem cells were really focused on, especially the blood stem cells in the '60s, late '60s. So it's contemporaneous.
 
 [01:48:24] Art Bell:  
-And that's about when it began, or when did this animal mutilations really caught the public eye?
+And that's about when it began, or when did this animal mutilation-
 
-[01:48:31] Colm A. Kelleher:  
-Late 1969 and 1970, and then it began to peak in 1973 to '75. There was really the entire decade of the 1970s was the major peak, where pretty well every state west of the Mississippi was reporting animal mutilation.
+[01:48:27] Colm A. Kelleher:  
+Animal mutilations really caught the public eye late 1969 and 1970, and then it began to peak in 1973 to '75. There was really the entire decade of the 1970s was the major peak, where pretty well every state west of the Mississippi was reporting animal mutilation.
 
 [01:48:52] Art Bell:  
 Well, with that many going on, Colm, shouldn't there be at least 10 or 20% of the cases solved with people in jail?

@@ -774,7 +774,7 @@ Yes.
 I've interviewed them all, and when you ask them about something like psychokinesis, that's one area where they get real quiet.
 
 [00:58:39] Simeon Hein:  
-Well, they shouldn't be because I know for a fact that there were people that were hired alongside the military remote viewers that could do this. They could pick up objects off your desk and melt them with their fingers. I had heard about this and I hadn't seen it, and when I saw this person doing this, I said that's exactly what I was describing what this person saw over at DIA.
+Well, they shouldn't be because I know for a fact that there were people that were hired alongside the military remote viewers that could do this. They could pick up objects off your desk and melt them with their fingers. I had heard about this and I hadn't seen it, and when I saw this person doing this, I said that's exactly what was described to me, what this person saw over at DIA.
 
 [00:58:59] Art Bell:  
 How do you know you weren't looking at a parlor trick?

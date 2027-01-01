@@ -2243,7 +2243,13 @@ My grandmother. She's kind of a prophetess lady. She throws her hands up and spe
 Yeah, that's right.
 
 [03:42:59] Caller 7 (Gary):  
-I forget all this. She told me, but she said that the United States is Ephraim. Are you familiar? Hal, are you familiar with Ephraim and Manasseh? How the younger brother got the greater blessing. Well, it only makes sense that the United States is that. But anyways, can you say anything on that matter of Ephraim and Manasseh? How we fit into that picture?
+I forget all this. She told me, but she said that the United States is Ephraim. Are you familiar? Hal, are you familiar with Ephraim and Manasseh?
+
+[03:43:07] Hal Lindsey:  
+I'm familiar with that, yeah.
+
+[03:43:10] Caller 7 (Gary):  
+How the younger brother got the greater blessing. Well, it only makes sense that the United States is that. But anyways, can you say anything on that matter of Ephraim and Manasseh? How we fit into that picture?
 
 [03:43:22] Art Bell:  
 All right. Well, you said you studied very carefully, Hal, how we might fit in, and you haven't been able to find anything.

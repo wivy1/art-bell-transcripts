@@ -1908,10 +1908,16 @@ Yes,
 They are begging for Americans with technical skills. Everybody here can turn on a computer and operate Windows 98, but down there, it's a miracle.
 
 [01:34:24] Caller 12:  
-Oh, I would. I would be a star on the field.
+Oh, I would. I would be a star down there.
 
-[01:34:28] Edmund Pankau:  
-If you can work or program computers, then you've got a job. You have, you know, the skills that we take for granted. Down there, you become a self-employed person with a built-in, you know.
+[01:34:26] Edmund Pankau:  
+So if you can repair automobiles, if you can work or program computers,
+
+[01:34:31] Art Bell:  
+Then you've got a job.
+
+[01:34:32] Edmund Pankau:  
+If you have, you know, the skills that we take for granted, down there, you become a self-employed person with a built-in, you know, job.
 
 [01:34:41] Art Bell:  
 That's fascinating. Ed, hold on a moment. We'll be right back.

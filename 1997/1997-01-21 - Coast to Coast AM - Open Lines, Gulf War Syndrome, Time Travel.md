@@ -957,7 +957,7 @@ What was that all about?
 And he said they beat him up and I've not been able to get hold of him since. He gave me a number to reach him and I tried that for about a week running with no luck. So I can't get hold of them, so I don't know.
 
 [00:36:01] Caller 14:  
-They beat up the guy that you were talking to on the radio.
+They beat up the guy that you were talking to on the radio?
 
 [00:36:03] Art Bell:  
 Yeah, that's what he said.

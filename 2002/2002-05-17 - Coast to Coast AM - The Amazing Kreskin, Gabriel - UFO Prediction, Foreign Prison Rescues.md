@@ -386,13 +386,19 @@ Do you think this will be perceived as a very fearful event?
 No, no.
 
 [00:28:07] Art Bell:  
-Well, you use the word. But I, you use the word panic.
+Well, you use the word-
+
+[00:28:07] The Amazing Kreskin:  
+But I- No.
+
+[00:28:07] Art Bell:  
+But you use the word panic.
 
 [00:28:09] The Amazing Kreskin:  
-Well, that's another thing.
+Well, that's another thing. Anything-
 
-[00:28:11] Art Bell:  
-Anything. They're pretty closely tied to fear, panic, and
+[00:28:13] Art Bell:  
+They're pretty closely connected, fear, panic.
 
 [00:28:17] The Amazing Kreskin:  
 You and I both know that we tend to either attack or fear something we don't understand. This is an interesting trait.

@@ -1027,10 +1027,10 @@ I understand.
 The physical facts tell me almost without a shadow of a doubt that, and I'm not even talking about all these eyewitnesses that I've interviewed here yet, but without a shadow of a doubt, there was a major event that was caused by a missile on that aircraft, and there may have been two. That there are eyewitnesses that saw two launches, and I think that one was launched vertically. That's you know, Goss saw that one, and so did Major Meyer. But when you go further to the east. I had an eyewitness that I wanted to get on with you, but he's working early in the morning. He couldn't do it. But he was out at Quogue, Dockers restaurant, way way up the beach, and he saw a missile going out at about a 45-degree angle. Which we haven't talked about it yet. But the other pilot in with Meyer in that helo thought he saw a missile coming from the left. Meyer saw one coming from the right.
 
 [01:56:34] Art Bell:  
-That would have been his co-pilot, right?
+That would have been his co-pilot?
 
-[01:56:36] William S. Donaldson:  
-I haven't talked to him. He's he works I guess for one of the government agencies, and they basically told him to stay out of this. So,
+[01:56:35] William S. Donaldson:  
+Right. I haven't talked to him. He's he works I guess for one of the government agencies, and they basically told him to stay out of this. So,
 
 [01:56:45] Art Bell:  
 Mr. Donaldson, you believe it was a terrorist missile or missiles that took this plane down?
