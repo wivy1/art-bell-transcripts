@@ -434,7 +434,7 @@ Exactly.
 Amazing stuff, and this is right in that class.
 
 [00:22:02] Amy Hebert:  
-Right. There's also a witness who claims he saw something launched, a missile launch or missile test. He thought it was at the same time in an area near Detroit.
+Right. There's also a witness who claims he saw something launched (a missile launch or missile test he thought it was) at the same time in an area near Detroit.
 
 [00:22:12] Art Bell:  
 Wow, what a coincidence!

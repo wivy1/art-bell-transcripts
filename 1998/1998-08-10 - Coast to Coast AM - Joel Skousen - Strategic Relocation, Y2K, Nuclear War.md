@@ -533,7 +533,7 @@ And Russia isn't part of the European Union. So what's the sentiment?
 Yes.
 
 [00:48:05] Joel Skousen:  
-He immediately clammed up. He wouldn't answer any more questions. But you see, what it told me, someone who understood this overall arching dialectic strategy that the new world order has, Kohl knows. He's part of the system. He knows that war is coming down the pike. If this stuff doesn't go down, you know, with voluntary loss of sovereignty, and it isn't going down with voluntary loss of sovereignty.
+He immediately clammed up. He wouldn't answer any more questions. But you see, what it told me, someone who understood this overall arching dialectic strategy that the new world order has, Kohl knows. He's part of the system. He knows that war's coming down the pike if this stuff doesn't go down, you know, with voluntary loss of sovereignty. And it isn't going down with voluntary loss of sovereignty.
 
 [00:48:32] Art Bell:  
 No, it's not going.
