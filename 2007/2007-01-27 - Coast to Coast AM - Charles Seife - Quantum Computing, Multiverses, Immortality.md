@@ -299,10 +299,10 @@ Well, Reverend, what do you think you were seeing?
 Well, I have no idea. Either some type of secret craft or technology they were testing in the area, away from a lot of people to see.
 
 [00:35:40] Art Bell:  
-You don't think it could have been the other?
+You don't think it could have been extrater-
 
-[00:35:43] Caller 6 (Dane):  
-Sir?
+[00:35:41] Caller 6 (Dane):  
+Or it could have been the other. Sir?
 
 [00:35:43] Art Bell:  
 Could have been extraterrestrial.

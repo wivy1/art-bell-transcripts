@@ -3308,7 +3308,7 @@ Well, they've already done that.
 But to beef up security and not to go after them to slow them down-that's that's crazy.
 
 [02:07:34] Caller 24 (Tim):  
-Well, it's not going to slow them down. It's going to speed them up. There's not bombing them is the only thing that's going to aggravate them. If we don't bomb them, they're going to sit back and wonder what the hell's going on.
+Well, it's not going to slow them down. It's going to speed them up. There's not- Bombing them is the only thing that's going to aggravate them. If we don't bomb them, they're going to sit back and wonder what the hell's going on.
 
 [02:07:44] Caller 25 (Brad):  
 They are aggravated already.

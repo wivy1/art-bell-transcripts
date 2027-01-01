@@ -77,7 +77,7 @@ Well, that's only part of the newspaper. The other part is a one-page photo of s
 Yes,
 
 [00:13:48] Peter Gersten:  
-And they took my complaint down, and I called on behalf of Cause, and I told them that I wanted to speak to the advertising department.
+And they took my complaint down, and I called on behalf of CAUS, and I told them that I wanted to speak to the advertising department.
 
 [00:13:57] Art Bell:  
 Right.

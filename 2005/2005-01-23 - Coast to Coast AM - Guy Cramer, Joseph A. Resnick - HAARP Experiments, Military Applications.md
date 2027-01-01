@@ -988,7 +988,7 @@ The one has to do with miniature heat exchangers. For example, on a surface that
 In other words, you could take a stealth aircraft and hit it with something and peel off the stealthiness, and suddenly it could be seen by radar. Did I translate that correctly?
 
 [01:10:58] Joseph A. Resnick:  
-Yeah, well, you're on the right page, but the significance of 504 patent 5,163,504 solved that problem. And in actuality, there was such a problem in 1989 when the Israeli radar picked up the signature of an 117, and I actually came in and did a special initiative under the auspices of NASA to solve that problem. That resulted in the issuance of the stealth technology patent.
+Yeah, well, you're on the right page, but the significance of 504 patent 5,163,504 solved that problem. And in actuality, there was such a problem in 1989 when the Israeli radar picked up a signature of an F-117, and I actually came in and did a special initiative under the auspices of NASA to solve that problem. That resulted in the issuance of the stealth technology patent.
 
 [01:11:29] Art Bell:  
 What was Israeli radar doing that allowed them to see a 117?
@@ -1804,7 +1804,7 @@ Clear implication being they bounced a signal off the moon.
 Yes.
 
 [01:56:04] Art Bell:  
-And so that would be with respect to Iraq. The answer to that would be a yes. It was used.
+And so that would be with respect to Iraq. The answer to that would be a yes? It was used?
 
 [01:56:10] Guy Cramer:  
 I mean, we can only guess that's what they might be doing.

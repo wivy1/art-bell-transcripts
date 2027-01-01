@@ -1346,7 +1346,7 @@ We went through Cleveland and Detroit. You couldn't see anything. We were in the
 Uh huh.
 
 [01:10:35] Unknown Speaker 28 (recording):  
-And you know, I was concerned that it was going to hit us. You know, I just figured it was another airplane, and we just all of a sudden turned its lights, and there it was. It was airborne because we asked for lower because I mean, this was at the same altitude as we were, so I wanted to get lower. So we started to go lower.
+And you know, I was concerned that it was going to hit us. You know, I just figured it was another airplane, and we just- all of a sudden it turned its lights, and there it was. It was airborne because we asked for lower because I mean, this was at the same altitude as we were, so I wanted to get lower. So we started to go lower.
 
 [01:10:56] Peter Davenport (recording):  
 Uh huh.

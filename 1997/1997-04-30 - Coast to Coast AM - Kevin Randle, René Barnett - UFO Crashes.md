@@ -1600,7 +1600,7 @@ Met him in person once and spoke to him on the telephone one time 20 years ago, 
 Who would you pick to interview, since Major Keyhoe seems more or less unavailable?
 
 [01:51:16] Kevin Randle:  
-If you're looking for someone from that era, we've lost an awful lot of those people. I mean, the Lorenzons would have been good, although I I they they hid some information that they should have shared with the public. I Dick Hall might be an interesting guest, although he and and he was from that era and worked with those people at NICAP, so he might be a very interesting guest.
+If you're looking for someone from that era, we've lost an awful lot of those people. I mean, the Lorenzens would have been good, although I I they they hid some information that they should have shared with the public. I Dick Hall might be an interesting guest, although he and and he was from that era and worked with those people at NICAP, so he might be a very interesting guest.
 
 [01:51:42] Art Bell:  
 Mm-hmm. All right.
@@ -1837,7 +1837,7 @@ Well, it was, it was-
 We know.
 
 [02:05:34] Kevin Randle:  
-Actually, actually, the balloon itself was not top secret. The project that it was assigned to was top secret. What the government and the Air Force has done very carefully is suggest there was something special about these balloons when in fact there weren't. They were regular weather balloons and Raywind targets, easily identifiable. In fact, they were of such little intelligence value that two days after the Roswell event was announced in the newspaper in Roswell, newspapers around the country carried pictures of one of those balloon trains and a ladder. In one of the pictures, Charles Moore, who was one of the project members, told me that they bought that ladder from Petty Cash, so it was of such little intelligence value. We got photographs published in the newspapers two days after the event.
+Actually, actually, the balloon itself was not top secret. The project that it was assigned to was top secret. What the government and the Air Force has done very carefully is suggest there was something special about these balloons when in fact there weren't. They were regular weather balloons and RAWIN targets, easily identifiable. In fact, they were of such little intelligence value that two days after the Roswell event was announced in the newspaper in Roswell, newspapers around the country carried pictures of one of those balloon trains and a ladder. In one of the pictures, Charles Moore, who was one of the project members, told me that they bought that ladder from Petty Cash, so it was of such little intelligence value. We got photographs published in the newspapers two days after the event.
 
 [02:06:15] Caller 15:  
 I've got one other thing, and I'll let you go.

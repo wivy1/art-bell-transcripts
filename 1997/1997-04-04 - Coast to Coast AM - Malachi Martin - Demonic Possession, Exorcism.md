@@ -1439,13 +1439,13 @@ I hate them, but we know we all have our choices.
 Sure.
 
 [02:03:33] Malachi Martin:  
-And we have this choice, and God has that choice too, and therefore He makes His choices. For instance, in the Gospels, Christ, His favorite was John. Peter wasn't His favorite; He was His choice to be head of the apostles, but not his favorite. John was, and but but so God is peculiar in this sense. And number two, he has this insistence that I choose him freely. I can reject him forever for eternity, but he wants me to say no. I will willingly adopt what you say. I find it difficult. I don't like the hand you've dealt me.
+And we have this choice, and God has that choice too, and therefore He makes His choices. For instance, in the Gospels, Christ, His favorite was John. Peter wasn't His favorite; He was His choice to be head of the apostles, but not his favorite. John was, and but but so God is peculiar in this sense. And number two, he has this insistence that I choose him freely. I can reject him forever for eternity, but he wants me to say, "No, I will willingly adopt what you say. I find it difficult. I don't like the hand you've dealt me."
 
 [02:04:11] Art Bell:  
 Yes.
 
 [02:04:11] Malachi Martin:  
-I don't like this polio. I don't like this fallen womb. I don't like this cancer. I don't like my bankruptcy. I don't like the infidelity of my husband or the infidelity of my wife. I don't like what my children have become. I don't like what people have done to me personally, justly and unjustly, but I accept it as from your hand, and I will do my best to observe your will. He wants that submission, and that, by the way, Art, is the most difficult thing to do. And by the way, I think you know, and I know, I know in my own way, and you know in your way because you're fully, you've lived life fully. There's nothing so beautiful, there's nothing so attractive, there's nothing so sweet as somebody who says to you, "Look, sure, you know, I like you. You're beautiful. You're good in your own way and attractive. But I choose you merely because I choose you. I want to be with you and not with somebody else."
+"I don't like this polio. I don't like this fallen womb. I don't like this cancer. I don't like my bankruptcy. I don't like the infidelity of my husband or the infidelity of my wife. I don't like what my children have become. I don't like what people have done to me personally, justly and unjustly, but I accept it as from your hand, and I will do my best to observe your will." He wants that submission, and that, by the way, Art, is the most difficult thing to do. And by the way, I think you know, and I know, I know in my own way, and you know in your way because you're fully, you've lived life fully. There's nothing so beautiful, there's nothing so attractive, there's nothing so sweet as somebody who says to you, "Look, sure, you know, I like you. You're beautiful. You're good in your own way and attractive. But I choose you merely because I choose you. I want to be with you and not with somebody else."
 
 [02:05:11] Art Bell:  
 That's right.

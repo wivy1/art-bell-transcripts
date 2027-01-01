@@ -893,7 +893,7 @@ Well, I got a nice girlfriend.
 Well then, you've got the best of all worlds.
 
 [01:12:35] Caller 5 (Mark):  
-The other thing I received last week from QSL Luffier. I'm also a ham. I got the very nice card from JY1 and JY2.
+The other thing I received last week from QSL bureau. I'm also a ham. I got the very nice card from JY1 and JY2.
 
 [01:12:44] Art Bell:  
 King Hussein.

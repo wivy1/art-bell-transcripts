@@ -964,7 +964,7 @@ Okay, there's something called the magnetic vector potential, and there's someth
 All right.
 
 [02:09:10] Robert Koontz:  
-Now again, again, let me say this: I'm not saying the energy isn't conserved. I'm saying the electromagnetic energy isn't conserved. The total energy, if you include gauge waves energy, is conserved. So that would be a very important point. I'm not saying that again, again, and again, and again. I'm saying that electrom energy is conserved, but electromagnetic energy is not necessarily conserved if there are gauge waves generated.
+Now again, again, let me say this: I'm not saying the energy isn't conserved. I'm saying the electromagnetic energy isn't conserved. The total energy, if you include gauge waves energy, is conserved. So that would be a very important point. I'm not saying that again, again, and again, and again. I'm saying that electrom- energy is conserved, but electromagnetic energy is not necessarily conserved if there are gauge waves generated.
 
 [02:09:39] Art Bell:  
 Roger in Los Angeles, you're on with Doctor Koontz.

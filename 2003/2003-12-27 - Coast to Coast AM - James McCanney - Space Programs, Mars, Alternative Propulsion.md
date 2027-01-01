@@ -2072,7 +2072,13 @@ And he's saying there's no way to dissipate the heat in a vacuum.
 Well, actually there is. It's just very slow. It's radiant heat as opposed to conductive heat into say the atmosphere.
 
 [02:26:47] Caller 15:  
-Well, photon emissions are not going to displace the thermal build up inside the spacesuit. See, the heat has nowhere to go, and NASA told us they had air conditioning packs on their back with cooling tubes. Now, if the cooling tubes filled with liquid absorb the body heat, brought it up to their backpacks, where is that heat going to vent? There's no medium to absorb that heat.
+Well, photon emissions are not going to displace the thermal-
+
+[02:26:51] James McCanney:  
+Well, it's radiant heat.
+
+[02:26:52] Caller 15:  
+build up inside the spacesuit. See, the heat has nowhere to go, and NASA told us they had air conditioning packs on their back with cooling tubes. Now, if the cooling tubes filled with liquid absorb the body heat, brought it up to their backpacks, where is that heat going to vent? There's no medium to absorb that heat.
 
 [02:27:08] Art Bell:  
 And the answer to that, professor, is what?

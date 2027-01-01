@@ -56,13 +56,13 @@ Yep. And my source for that is Dr. Ken Alibek. He was testing the other day on t
 I mean that's incredible. 128 quarantine camps.
 
 [00:06:26] Stephen Quayle:  
-Yes, 140. 140.
+Yes, 140.
 
-[00:06:29] Art Bell:  
-Right,
+[00:06:28] Art Bell:  
+140 quarantine camps.
 
 [00:06:29] Stephen Quayle:  
-And then in addition to that, they've set up 39 field hospitals. So they're expecting this thing to become massive. There's no way, Art, it could have gotten from Baluchistan, which Quetta is the capital of a Pakistani-like province, to where it is showing up now in Iran without being aerosolized, just physically, no way. And so we're talking about. By the way, when you and I talked about it previously, there were 75 to 100 deaths. Now, just in the Iranian part of this, there's 100 deaths. This is a big story, and it's really big when you take into consideration what Walker is, the U.S. guy that was fighting with Bin Laden. You know, they're trying to really downplay him. But remember this: the CIA sent two of their field operatives to debrief him, and that's when that whole situation got out of hand in the prison, and one of the CIA guys ended up getting killed. So when everybody's downplaying this gentleman as being just a, how could such a low-level guy know anything? I think it's important to recognize that he must have known something, or they wouldn't have committed. The CIA wouldn't have committed their assets to going and debriefing him.
+Right. And then in addition to that, they've set up 39 field hospitals. So they're expecting this thing to become massive. There's no way, Art, it could have gotten from Baluchistan, which Quetta is the capital of a Pakistani-like province, to where it is showing up now in Iran without being aerosolized, just physically, no way. And so we're talking about. By the way, when you and I talked about it previously, there were 75 to 100 deaths. Now, just in the Iranian part of this, there's 100 deaths. This is a big story, and it's really big when you take into consideration what Walker is, the U.S. guy that was fighting with Bin Laden. You know, they're trying to really downplay him. But remember this: the CIA sent two of their field operatives to debrief him, and that's when that whole situation got out of hand in the prison, and one of the CIA guys ended up getting killed. So when everybody's downplaying this gentleman as being just a, how could such a low-level guy know anything? I think it's important to recognize that he must have known something, or they wouldn't have committed. The CIA wouldn't have committed their assets to going and debriefing him.
 
 [00:07:36] Art Bell:  
 Right.
@@ -776,7 +776,7 @@ I'm not sure if they feed on it, but they certainly do get a kick out of it.
 Well, some motive like that. Either they're humored by our fear, or they actually feed on it and become stronger.
 
 [00:54:52] Red Elk:  
-Yeah, I'm not sure. I'm getting stronger from these. There are other beings that do, in a sense, suck your energy and suck your fears, and literally, it's like steak sauce on a steak to them.
+Yeah, I'm not sure on getting stronger from these. There are other beings that do, in a sense, suck your energy and suck your fears, and literally, it's like steak sauce on a steak to them.
 
 [00:55:12] Art Bell:  
 Red Elk, I interviewed a long time ago on this program some Hopi elders. And-

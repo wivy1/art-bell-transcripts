@@ -983,7 +983,7 @@ Right,
 They won't be able to get around because there won't be any power, so that goes down the shoots. The so there's no medication. The outside of the hospitals will have lines of people trying to get in who are sick. Only the ones that are coughing up blood or will actually be brought in. They will be given morphine to make them comfortable until they pass away. And like England has already picked out buildings to use as temporary mortuaries. And then once the buildings are full, they're going to set them on fire and burn them.
 
 [01:16:17] Art Bell:  
-My God. And this is actually a written plan.
+My God. This is actually a written plan?
 
 [01:16:21] Gary C. Ridenour:  
 Yeah, it's actually goes back to the 1962 plan in England of what to do after an atomic attack, what to do with the bodies?
