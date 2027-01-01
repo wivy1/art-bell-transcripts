@@ -1526,7 +1526,7 @@ And it's a piece of software that's been highly regarded as being able to detect
 John in Denver wishes me to ask you the following: How do you feel about John Markoff? Is it who wrote the newspaper article about you and something about a movie? He's asking about that was somehow successfully blocked from even being distributed. A movie about you? Is that it? Was
 
 [01:59:39] Kevin Mitnick:  
-Yeah, it was called Takedown. It was a movie that was based on this a book, Takedown, that John Markoff wrote. Now, with my respect to my feelings on John Markoff, I think he's largely responsible for creating the myth of Kevin Mitnick. That's the gentleman that wrote the NORAD story. You know that I broke into NORAD that I wiretapped the FBI. That I planted false news. A false news story about.
+Yeah, it was called Takedown. It was a movie that was based on this a book, Takedown, that John Markoff wrote. Now, with my respect to my feelings on John Markoff, I think he's largely responsible for creating the myth of Kevin Mitnick. That's the gentleman that wrote the NORAD story: you know, that I broke into NORAD, that I wiretapped the FBI, that I planted false news - a false news story about -
 
 [02:00:04] Art Bell:  
 Well, what about this movie, Takedown? What happened?

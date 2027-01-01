@@ -948,7 +948,7 @@ It's wild, and there's this point at which they sort of back each other up, and 
 I bet you got an awful lot of email saying you had sold out. You were part of the government official line, and that's all you are is government mouthpiece, right?
 
 [01:58:57] Ben Chertoff:  
-We have been claimed. We are on the Pentagon payroll. We're apparently they say that we're on the CIA payroll. That we are just a mouthpiece for the administration. And the thing was, our story was very apolitical. I mean, we didn't look at this from a political standpoint. We just went into the actual physical claim,
+We have been claimed: we are on the Pentagon payroll. We're apparently - they say that we're on the CIA payroll, that we are just a mouthpiece for the administration. And the thing was, our story was very apolitical. I mean, we didn't look at this from a political standpoint. We just went into the actual physical claim,
 
 [01:59:16] Art Bell:  
 The hardware part of it.
