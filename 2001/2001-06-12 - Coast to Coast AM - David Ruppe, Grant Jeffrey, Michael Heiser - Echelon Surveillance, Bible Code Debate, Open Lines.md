@@ -26,7 +26,7 @@ Well, actually, I've written three or four stories on it, sort of focusing on th
 So, so number one question is: Is it real? Is an obvious yes, I guess.
 
 [00:13:19] David Ruppe:  
-Yeah, yeah, I, yeah, you know, the question of whether it's still called Echelon remains open. I mean, if I were the U.S. government and everyone was calling it national, and I changed the code word. But yeah, I mean, there seems to be you know skepticism out there still that you know the system may not exist, but
+Yeah, yeah, I, yeah, you know, the question of whether it's still called Echelon remains open. I mean, if I were the U.S. government and everyone was calling it Echelon, I'd change the code word. But yeah, I mean, there seems to be you know skepticism out there still that you know the system may not exist, but
 
 [00:13:43] Art Bell:  
 It does.

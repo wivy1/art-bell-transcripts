@@ -1341,7 +1341,7 @@ All right, West of the Rockies, you're on the air with Ben Chertoff. Hi.
 Yeah. Hi, guys. A great show. I'm just wondering how do you get a plane, a full-size airliner, to go through a 16-foot hole in a Pentagon, without clipping a wing or dragging an engine into the surrounding lawns or knocking over lamp standards on the highway? It seems that the plane evaporated, and there were no wing damage or tail segments, or luggage or seating or anything visible, including on that website, `letsroll911.org`. It's very, very informative. I'm just wondering what you had to say about that.
 
 [02:28:17] Ben Chertoff:  
-That the well, first of all, the 16-foot hole that's quoted all over, and it was also quoted in here in this.
+That the well, first of all, the 16-foot hole that's quoted all over, and it was also quoted in Thierry Meyssan's -
 
 [02:28:22] Caller 7:  
 Yeah, before the roof collapsed.
