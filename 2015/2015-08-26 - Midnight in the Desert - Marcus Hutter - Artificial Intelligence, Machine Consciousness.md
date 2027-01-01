@@ -970,7 +970,7 @@ That's right. It would think it had free will.
 Yeah.
 
 [01:40:14] Art Bell:  
-And just for my audience, we did touch on this earlier, but you don't think that ETs exist, or at least you are suggesting that if they did, and if they had greater intelligence than ours, they would have been in contact already.
+And just for my audience, we did touch on this earlier, but you don't think that ETs exist, or at least you are suggesting that if they did, and if they had greater intelligence than ours, they would have been in contact already?
 
 [01:40:35] Marcus Hutter:  
 I'm not aware of that I ever expressed this belief. So when I was young, I was pretty convinced that there must be ETs outside. So the typical argument: I mean, the universe is big, and we have Drake's equation, and why just on Earth? Why not elsewhere, and so on? So now I'm less optimistic, but it seems to be that it's very difficult to evolve life. So lots of conditions need to be right, and I mean, the Drake equation is really, really very crude. So I'm open also to the possibility (that doesn't mean that I strongly believe in it) that there is no other life out there. So maybe the universe had just accidentally the right size for one life to emerge, and also one planet where life emerges. I don't know. I really don't know. And if you don't know anything, you should use Laplace's law of uniformity or indifference. You should assign a fifty-fifty chance to it. Yeah, and maybe ET searchers they have much more knowledge and they can give other chances. But I would say it's a fifty-fifty chance that there are ETs out there.

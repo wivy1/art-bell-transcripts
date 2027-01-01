@@ -2969,7 +2969,7 @@ Sure.
 If I knew about this last spring, and other people knew about this, don't you think the government knew about it? I mean, it's disconcert-
 
 [02:16:31] Art Bell:  
-I think the government gets warnings about stuff all the time. Now, does that translate to they absolutely believed it really, for 100% certain, would happen? Could have stopped it and just let it happen for some reason, like the one that man just outlined.
+I think the government gets warnings about stuff all the time. Now, does that translate to they absolutely believed it really, for 100% certain, would happen, could have stopped it and just let it happen for some reason, like the one that man just outlined?
 
 [02:16:50] Kathleen Keating:  
 Well, I don't know. I mean, they've had some specific information from Rockman, who was in jail. A guy next to him was hearing what was going on, and he reported it to the FBI.

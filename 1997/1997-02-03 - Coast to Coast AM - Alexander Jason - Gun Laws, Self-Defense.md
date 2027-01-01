@@ -812,10 +812,10 @@ Oh, really?
 Is I take an engine block. I say, here's an engine. Here's a 357 Magnum with armor-piercing bullets, and I fire at the engine block, and then I show a little mark on the side of the cast iron and wipe it away, and it's just absolute nonsense. There's so much misinformation about guns and ballistics and wound ballistics. That's one of the reasons I made this deadly weapons tape to show how what guns will penetrate, how a bullet will penetrate glass or car doors or tires and gas tanks. Does a one of the things we did we took a gas tank half filled with fuel and shot it with all kinds of weapons? Does it explode into flames? No, because it's a Hollywood thing.
 
 [01:10:12] Art Bell:  
-Why were Black Talon bullets pulled off the market
+Why were Black Talon bullets pulled off the market?
 
 [01:10:16] Alexander Jason:  
-For political reasons?
+For political reasons.
 
 [01:10:18] Art Bell:  
 What is a Black Talon?
