@@ -1835,7 +1835,7 @@ In the last two weeks.
 Yeah.
 
 [02:25:23] Caller 19 (Dave):  
-Right. And this it has been confirmed that they're just trying to figure out the reasons why. Now they're trying to track it down to maybe someone that worked with the railroad, or maybe someone that had a vengeance against one of the employees, or someone in higher up in the management. That's what they're trying to lean towards right now. That's what they're trying to ask everybody. And of course, everybody doesn't have a whole lot of whole lot to say, but it hit hit hit everybody's devices. That's a surprise.
+Right. And this it has been confirmed that they're just trying to figure out the reasons why. Now they're trying to track it down to maybe someone that worked with the railroad, or maybe someone that had a vengeance against one of the employees, or someone in higher up in the management. That's what they're trying to lean towards right now. That's what they're trying to ask everybody. And of course, everybody doesn't have a whole lot of whole lot to say, but it hit hit hit everybody by such surprise.
 
 [02:25:59] Art Bell:  
 Sure.

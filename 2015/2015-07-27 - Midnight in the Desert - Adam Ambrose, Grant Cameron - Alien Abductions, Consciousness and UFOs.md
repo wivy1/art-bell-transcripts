@@ -156,7 +156,7 @@ No, I meant I think. Well, what I was saying was that just before it landed is t
 Actually, in shock. I've had a big close sighting, and it puts you in shock.
 
 [00:15:08] Adam Ambrose:  
-At this point, yeah, definitely. I was stunned. I was not particularly feeling like a pitched fear, although, like I said, I was aware of the other. Some of the other children were, because some were yelling, and so we're just standing there looking at this thing. Now, at this point, I think I had already slipped into the Oz factor, what they call, where they had altered my awareness, but I was still very awake. It's not like being in a trance. I was very lucid and aware of what was going on.
+At this point, yeah, definitely. I was stunned. I was not particularly feeling like a pitched fear, although, like I said, I was aware the other- some of the other children were, because some were yelling, and so we're just standing there looking at this thing. Now, at this point, I think I had already slipped into the Oz factor, what they call, where they had altered my awareness, but I was still very awake. It's not like being in a trance. I was very lucid and aware of what was going on.
 
 [00:15:38] Art Bell:  
 So you were conscious.

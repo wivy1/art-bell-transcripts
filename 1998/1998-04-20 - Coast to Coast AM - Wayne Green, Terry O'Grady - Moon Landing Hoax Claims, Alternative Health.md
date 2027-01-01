@@ -2565,7 +2565,7 @@ Yes.
 Okay, now, the Saturn V rocket could not carry a payload large enough that could propel a craft that could sustain life of three people out of the Moon's gravitational pull. It could get you there, but it couldn't get you back. And NASA's own data shows it. And I don't have it here in front of me. I apologize for that. It's buried away in some boxes, but I can get it to you.
 
 [01:45:48] Wayne Green:  
-Bill Kaysing covers this nicely in his book. We never went to the moon, and he's backed up by William Brian in Moongate, who gives those the data on the distances that you have to blast. What Bill Kaysing points out is that the rockets they used could not possibly launch the weight that was required to go to the moon and back.
+Bill Kaysing covers this nicely in his book We Never Went to the Moon, and he's backed up by William Brian in Moongate, who gives those the data on the distances that you have to blast. What Bill Kaysing points out is that the rockets they used could not possibly launch the weight that was required to go to the moon and back.
 
 [01:46:15] Caller 4 (Russ):  
 So you agree?
@@ -3102,10 +3102,10 @@ Well,
 If you use logic, why would they promote that?
 
 [02:04:42] Wayne Green:  
-Some Greeks did.
+Some Greeks did, but not all Greeks.
 
 [02:04:44] Caller 7:  
-That's not all Greeks. Doesn't make any logical sense why the Greeks would want to promote that, though.
+Doesn't make any logical sense why the Greeks would want to promote that, though.
 
 [02:04:49] Wayne Green:  
 Well, I don't think there was a democracy to the effect that it would change what some, what a group of Greeks thought.

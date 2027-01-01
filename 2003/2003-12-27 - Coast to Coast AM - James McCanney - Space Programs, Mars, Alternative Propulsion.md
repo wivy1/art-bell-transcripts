@@ -803,7 +803,7 @@ It's a crashingly good point.
 I mean, these are all just logical conclusions.
 
 [00:59:03] Art Bell:  
-Do you? Do by the way, we spent some time on this last night. Do you have any thoughts on the probably now beginning to exceed two thirds, considering the fate of the vehicle, probably going past two thirds of the missions failing, some in very suspicious ways? What are your thoughts?
+Do you? Do by the way, we spent some time on this last night. Do you have any thoughts on the probably now beginning to exceed two thirds, considering the fate of the Beagle, probably going past two thirds of the missions failing, some in very suspicious ways? What are your thoughts?
 
 [00:59:23] James McCanney:  
 Oh, there's no question in my mind, and there never has been a question that there is sabotage going on in outer space.

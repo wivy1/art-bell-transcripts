@@ -3235,13 +3235,13 @@ Yes, sir.
 And do you generally listen here?
 
 [02:29:36] Caller 24:  
-I sleep my daytime hours, but not just to do that.
+I sleep in the daytime so I can stay up at night just to do this.
 
 [02:29:39] Art Bell:  
-So you don't gravitate automatically to the so-called truckers' network? I I don't want to.
+So you don't gravitate automatically to the so-called truckers' network?
 
 [02:29:44] Caller 24:  
-No, I believe that. I don't listen to it now.
+I don't want to - no, I avoid that. I don't listen to it much.
 
 [02:29:47] Art Bell:  
 All right, I appreciate the call. Thank you. Wildcard line, you're on the air. Good morning.

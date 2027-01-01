@@ -2033,10 +2033,16 @@ Mr. Fuhrman, you know this narrow focus on the N-word. I can't help but remember
 Well, I don't remember direct testimony other than of his use of that word, other than in that screenplay?
 
 [03:24:02] Caller 12 (Dave):  
-Oh, the those two women, both pestered. A blonde and a red haired, and then there were also two blacks. Ito limited only four. I'm a little nervous. No, that's all right. And I'm sorry you didn't. I'll interview. Look,
+Oh, the those two women both testified. A blonde and a red haired, and then there were also two blacks. Ito limited only four. I'm a little nervous.
 
-[03:24:21] Art Bell:  
-Look. I will interview anybody if I haven't proven that over the years. Then.
+[03:24:15] Art Bell:  
+No, that's all right.
+
+[03:24:18] Caller 12 (Dave):  
+And I'm sorry you didn't take calls-
+
+[03:24:20] Art Bell:  
+I'll interview- Look, look. I will interview anybody if I haven't proven that over the years. Then.
 
 [03:24:26] Caller 12 (Dave):  
 Yeah, that's okay. I understand, and I really like your show.

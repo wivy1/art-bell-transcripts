@@ -1657,7 +1657,13 @@ That's true. Remember that. I have it close by because I just come to you blindl
 Okay, I called to ask you if you have ever heard of a song by the Alan Parsons Project?
 
 [01:18:49] Art Bell:  
-Well, I know the Allens. It's a song. What is it?
+Well, I know the Alans- Alan Parsons Project.
+
+[01:18:51] Caller 11:  
+It's a song.
+
+[01:18:52] Art Bell:  
+What is it?
 
 [01:18:53] Caller 11:  
 It's a- it's like is something. The title is something like "Some Other Place, Some Other Time."
@@ -1666,13 +1672,7 @@ It's a- it's like is something. The title is something like "Some Other Place, S
 Oh, see, you're going to try.
 
 [01:18:59] Caller 11:  
-No. And it talks about could it be that somebody else is looking into my mind? Some other place, somewhere,
-
-[01:19:06] Art Bell:  
-Some other time.
-
-[01:19:06] Caller 11:  
-It's a really cool song.
+No. And it talks about could it be that somebody else is looking into my mind? Some other place, somewhere, some other time. It's a really cool song.
 
 [01:19:07] Art Bell:  
 So you're saying it would really fit with some of the calls we're getting?

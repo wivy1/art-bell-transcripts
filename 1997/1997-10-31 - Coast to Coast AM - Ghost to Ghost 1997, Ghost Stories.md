@@ -1417,7 +1417,7 @@ Up and down.
 Oh no!
 
 [02:14:02] Caller 14 (Connie):  
-I thought what, and I got up. Everything was the same. Not nobody had been home, and there the chair sat just fine. But I still, honestly, you know, I knew that's what I heard. I mean, wasn't dreaming. I was right awake, but I didn't fear to have scary feelings at the thought of Grandpa.
+I thought what, and I got up. Everything was the same. Not nobody had been home, and there the chair sat just fine. But I still, honestly, you know, I knew that's what I heard. I mean, wasn't dreaming. I was right awake, but I didn't fear to have scary feelings. I just thought, "That's Grandpa."
 
 [02:14:22] Art Bell:  
 All right, here's the question for you that I asked another young lady a little while ago. I thought a good one tonight. If you were to wake up tomorrow, dead, you wouldn't realize it right away, but soon, quickly, you would realize nobody sees you. Your body's lying dead on the bed. You died in your sleep. You're walking around. You're still on Earth. You can see everybody else. They can't see you. You can't touch them. You can't affect them, except perhaps in some minor haunting way. Right. You know, just the way we've been.

@@ -1979,10 +1979,10 @@ Well, I have looked into it, and you know, I just you know, over I was I actuall
 Mm-hmm.
 
 [02:39:09] Caller 14 (Soror S.D.):  
-They don't have a correspondence course. You have to like live near the temple.
+They don't have a correspondence course. You have to like live near the temple for them to teach you.
 
 [02:39:13] Harlot the Witch:  
-And I will say this: the air goes off the air. Bible Belt, get ready. The most unholy book ever written is the Holy Bible. Search it out.
+Hon, I will say this before Art goes off the air. Bible Belt, get ready. The most unholy book ever written is the Holy Bible. Search it out.
 
 [02:39:20] Caller 14 (Soror S.D.):  
 Well, I believe it. I was raised Catholic.

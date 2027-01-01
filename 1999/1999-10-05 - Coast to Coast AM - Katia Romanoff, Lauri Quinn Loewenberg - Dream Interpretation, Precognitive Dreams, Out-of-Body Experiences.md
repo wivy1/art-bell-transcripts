@@ -554,7 +554,7 @@ Yes.
 In other words, they were the doctor was reaming it out.
 
 [00:59:54] Katia Romanoff:  
-Yeah. Using a cutting tool, the scissors, so they're still symbolic, archetypally of things that need to be cut out of your life, but yet using it to bore a hole. But you see, you were not feeling it wasn't unpleasant, right? You were like, yeah, this is helping. You weren't.
+Yeah. Using a cutting tool, the scissors, so they're still symbolic, archetypally of things that need to be cut out of your life, but yet using it to bore a hole. But you see, you were not feeling it wasn't unpleasant, right? You were like, yeah, this is helping. You weren't in pain.
 
 [01:00:13] Art Bell:  
 No, no, you're correct. I mean, I was. I had the normal trepidation in my dream. I mean, when the doctor had me put my head down, said he was going to screw some scissors into my ear, I wasn't happy about that. But then once he began, the results were promising, good. I was happy about it, right? But I was also terrified before he began.

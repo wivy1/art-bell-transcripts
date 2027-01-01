@@ -1050,7 +1050,7 @@ Well, there's an article that was released on the internet about the whole conve
 Oh yeah.
 
 [00:53:47] Caller 14 (Tim):  
-Well, I want to clear. I want. What I want to do, Art, is I want to clear up some points for those that seem to think that you fall for these things by making points that are simple enough. You know, in the article, the author goes on to say that while I talked to the Canadian liaison officer to NORAD, and he says there was no DEFCON 4, and that the American liaison officer to NORAD couldn't be reached for comment. So, but I want to say is, don't- doesn't anybody really understand out there in La La Land that when you ask a government official about something with that kind of security clearance, you know, gee, is there a high security alert at your base? Do you think you're honestly going to tell the public, the average Joe in the public, that
+Well, I want to clear. I want. What I want to do, Art, is I want to clear up some points for those that seem to think that you fall for these things by making points that are simple enough. You know, in the article, the author goes on to say that, "Well, I talked to the Canadian liaison officer to NORAD, and he says there was no DEFCON 4," and that the American liaison officer to NORAD couldn't be reached for comment. So, but I want to say is, don't- doesn't anybody really understand out there in La La Land that when you ask a government official about something with that kind of security clearance, you know, gee, is there a high security alert at your base? Do you think you're honestly going to tell the public, the average Joe in the public, that
 
 [00:54:35] Art Bell:  
 No,

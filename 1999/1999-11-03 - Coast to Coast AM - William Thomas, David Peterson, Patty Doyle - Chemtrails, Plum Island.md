@@ -243,7 +243,7 @@ I did hear it, Art. Yes.
 This is, you know, it's from the UK news, and here they are, really admitting they're spraying stuff that makes people sick.
 
 [00:30:40] William Thomas:  
-Art, 1 million, 1 million British people were hit by those sprays from the aircraft and a ship also used off the coast, exactly mirroring similar tests of San Francisco, New York, and other cities. Again, using ships and aircraft, E. coli and Serratia marcescens were used in some of the British tests. They were used on Americans as well, and we have found both in the chemtrail substance.
+Art, 1 million, 1 million British people were hit by those sprays from the aircraft and a ship also used off the coast, exactly mirroring similar tests off San Francisco, New York, and other cities. Again, using ships and aircraft, E. coli and Serratia marcescens were used in some of the British tests. They were used on Americans as well, and we have found both in the chemtrail substance.
 
 [00:31:11] Art Bell:  
 God, you know, I think a lot of people think you're cracked, and you. But you read something like this, and if they are openly admitting they're spraying things from the air that are making people sick in England, you said 1 million people,

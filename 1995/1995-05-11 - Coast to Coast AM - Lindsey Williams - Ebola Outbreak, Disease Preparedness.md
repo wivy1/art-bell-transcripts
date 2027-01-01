@@ -688,7 +688,7 @@ Well, we must go back to the proper definition of what airborne means, as the nu
 [01:09:57] Art Bell:  
 I've got another fax, in fact, confirming what you're saying. It's an opinion from somebody who seems to know what they're talking about. "Also, as for Ebola being airborne, it, it is more likely that it is and has been airborne all along, just as the flu or a cold. It can be carried from person to person via the transmission of bodily fluids."
 
-And you know, here's another one to think about. As more people get Ebola, surely if it cannot be transferred just by coughing or hacking - would you believe that it can? - then what about mosquitoes? I do. They've got mosquitoes over there in Africa, don't they?
+And you know, here's another one to think about. As more people get Ebola, surely if it cannot be transferred just by coughing or hacking - which you believe that it can - then what about mosquitoes? I do - they've got mosquitoes over there in Africa, don't they?
 
 [01:10:35] Lindsey Williams:  
 Oh, and how? Here we're talking about an area of the world that doesn't have all the money and the modern day methods of killing these things that we have here in America.

@@ -2336,7 +2336,7 @@ And said there ought to be some kind of crucifixion or something. Mark, hold on.
 KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
 
 [03:09:13] Eric Kirschner:  
-KOMO News Time 1:29. Good morning. I'm Eric Kirschner. A 29-year-old Sultan man accused of abducting and repeatedly raping a woman over a week's time has been slapped with drug charges. Russell Sturman is accused of possessing methamphetamine and growing marijuana in his home after he surrendered to police following a 21-hour standoff last week. The Seattle Supersonics have named Paul Westphal as their new head coach. Westphal, who signed a 4-year deal, replaces George Karl, who was fired after the Sonics were ousted by the Los Angeles Lakers in the Western Conference semifinals.
+KOMO News Time 1:29. Good morning. I'm Eric Kirschner. A 29-year-old Sultan man accused of abducting and repeatedly raping a woman over a week's time has been slapped with drug charges. Russell Sturm is accused of possessing methamphetamine and growing marijuana in his home after he surrendered to police following a 21-hour standoff last week. The Seattle Supersonics have named Paul Westphal as their new head coach. Westphal, who signed a 4-year deal, replaces George Karl, who was fired after the Sonics were ousted by the Los Angeles Lakers in the Western Conference semifinals.
 
 [03:09:42] Paul Westphal (recording):  
 I hope that my time as the coach is not going to be spent talking about how George did, because it's like I wasn't here.

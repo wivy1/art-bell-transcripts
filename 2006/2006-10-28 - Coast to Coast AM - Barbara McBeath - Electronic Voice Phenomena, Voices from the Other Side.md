@@ -1245,7 +1245,13 @@ You know, that's clearly Oliver. I think.
 Yes, that's what it sounds like to us, also, and it's okay that people hear other things. The whole point of EVP is that there is a voice there that should not be there.
 
 [01:45:47] Art Bell:  
-Okay, now with something like this, you've got a name, you've got a name, and you've got a mortician who. I mean, he could go back in his records and look for an Oliver, right?
+Okay, now-
+
+[01:45:48] Barbara McBeath:  
+And it's very subjective.
+
+[01:45:48] Art Bell:  
+With something like this, you've got a name, you've got a name, and you've got a mortician who. I mean, he could go back in his records and look for an Oliver, right?
 
 [01:45:58] Barbara McBeath:  
 That's correct. And there are Oliver, the name Oliver, on headstones out in the cemetery and in the mausoleum.

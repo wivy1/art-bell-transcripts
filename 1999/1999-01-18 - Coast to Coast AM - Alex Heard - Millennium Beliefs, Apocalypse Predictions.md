@@ -959,7 +959,7 @@ It's basically a blacked out little chamber built into a wall.
 That's like a sensory deprivation chamber.
 
 [00:48:42] Alex Heard:  
-Right. You're on a bed, and you have headphones on, and then the tapes are playing. It's completely dark, and they're as close as you can get. And you know, it's it was definitely a shift from reality. And there were times during trying those tapes where I felt like I in college I went to a couple of parties where medical students had swiped some nitrous oxide.
+Right. You're on a bed, and you have headphones on, and then the tapes are playing. It's completely dark in there, or as close as you can get. And you know, it's it was definitely a shift from reality. And there were times during trying those tapes where I felt like I in college I went to a couple of parties where medical students had swiped some nitrous oxide.
 
 [00:49:10] Art Bell:  
 Oh yes.

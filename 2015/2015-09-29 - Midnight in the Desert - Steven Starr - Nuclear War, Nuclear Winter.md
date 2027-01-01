@@ -266,7 +266,7 @@ If you, if you know about World War One, they're still digging up artillery shel
 Yes. All right. So we have hydrogen bombs now, and these are the ones. Well, for example, like the B-83, right? That would be a hydrogen bomb with yields up to what 1.3 million tons.
 
 [00:34:12] Steven Starr:  
-Yes. You know the design of nuclear weapons. So the first, the difference between the atomic bomb, then they came up with a hydrogen bomb, and that and the first hydrogen bombs were enormous, and they stayed that way for a long time. And the 1980s and '90s, they actually started making them smaller and explosive power, but this was primarily because they were able to put them on the top of ballistic missiles, and they came up with multiple independently targeted reentry vehicles. So you can put say 10 warheads on one missile.
+Yes. You know the design of nuclear weapons. So the first, the difference between the atomic bomb, then they came up with a hydrogen bomb, and that and the first hydrogen bombs were enormous, and they stayed that way for a long time. And the 1980s and '90s, they actually started making them smaller in explosive power, but this was primarily because they were able to put them on the top of ballistic missiles, and they came up with multiple independently targeted reentry vehicles. So you can put say 10 warheads on one missile.
 
 [00:34:44] Art Bell:  
 Great,
@@ -566,7 +566,7 @@ There's a lot of scenarios there. Some I've read some different scenarios where 
 Good point.
 
 [01:04:52] Steven Starr:  
-You know, There's a lot of, but I you know I don't the thing that differs about when you talk about North Korea, there would be it would be a nightmare. There might be as many people killed in that as you know, there might be 10 or 20 or 50 million people killed in a nuclear war with that. But it's still I don't think you have to have the like 100, say the 100 detonations that we talked about in India and Pakistan, but before you create this global smoke layer, you know, so there is sort of a threshold for the whole nuclear winter process, but it hasn't really been defined as such.
+You know, There's a lot of, but I you know I don't the thing that differs about when you talk about North Korea, there would be it would be a nightmare. There might be as many people killed in that as you know, there might be 10 or 20 or 50 million people killed in a nuclear war with that. But it's still- I don't think it- you have to have the like 100, say the 100 detonations that we talked about in India and Pakistan, but before you create this global smoke layer, you know, so there is sort of a threshold for the whole nuclear winter process, but it hasn't really been defined as such.
 
 [01:05:30] Art Bell:  
 Professor, what do we know about North Korea's bombs? We have monitored any number of, and I've heard mixed things, you know, like it was a partial dud or, in other words, what do we think we know about where they are?

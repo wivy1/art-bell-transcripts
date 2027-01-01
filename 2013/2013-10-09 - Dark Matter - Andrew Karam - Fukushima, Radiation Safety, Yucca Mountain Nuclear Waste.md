@@ -1308,7 +1308,7 @@ Hi. First of all, I wanted to say that I really thought that email you got-I thi
 Yes.
 
 [01:45:46] Caller 5 (Scott):  
-Second, my question is, I don't know if your guest has any knowledge to it, but this is energy, is this field? Maybe he heard something about it. You never hear anybody talk about zero point energy, and I was wondering if there was any research being done into zero point energy. And I'll actually take my answer off the air.
+Second, my question is, I don't know if your guest has any knowledge to it, but this is his - energy is his field. Maybe he'd heard something about it. You never hear anybody talk about zero point energy, and I was wondering if there was any research being done into zero point energy. And I'll actually take my answer off the air.
 
 [01:46:11] Art Bell:  
 All right, and we've lost our phone system here once again. So if you would disconnect that caller, boy, I'll tell you what, zero point energy-that really is something that people have been talking about and talking about and talking about. And as far as I know, it's not real. On the other hand, you never know, Professor. You may have heard something that I've not heard.

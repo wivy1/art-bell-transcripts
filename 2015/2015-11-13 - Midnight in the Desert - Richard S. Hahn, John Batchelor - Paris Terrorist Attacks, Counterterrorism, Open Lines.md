@@ -68,7 +68,7 @@ Certainly, the Russians have some reason to suspect that this is probably ISIS s
 All right, now let's just move on and back to Paris. Frankly, I'm going to move us to New York now, or any other U.S. city. And yeah, we're on our toes this morning, wondering if this is about to happen in an American city. If it doesn't happen now, how long will it be till something this awful occurs here? Do you think?
 
 [00:11:47] Richard S. Hahn:  
-There's just no telling. There's no answer to that, Art. The fact of the matter is, is that we all believe that there are sleeper cells here in the United States. There are access to weapons. There's access to explosives here is probably pretty much unlimited. So, terms of having the logistics to do this, having personnel on the ground that are trained to do this, I think there's no question that those cells exist in the United States.
+There's just no telling. There's no answer to that, Art. The fact of the matter is, is that we all believe that there are sleeper cells here in the United States. Their access to weapons, their access to explosives here is probably pretty much unlimited. So, terms of having the logistics to do this, having personnel on the ground that are trained to do this, I think there's no question that those cells exist in the United States.
 
 [00:12:14] Art Bell:  
 Okay, it seems to me that the ideology central to ISIS right now is to initiate basically Armageddon. Is that far off?

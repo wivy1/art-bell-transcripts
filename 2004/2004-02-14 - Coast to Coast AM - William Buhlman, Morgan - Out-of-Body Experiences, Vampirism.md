@@ -2540,7 +2540,13 @@ It has a whole different function. Now I don't know that I don't know much about
 All right, let's talk about the safe side of this for a second because while I certainly know you can leave your body, it doesn't. Well, it you know there are questions. I mean, reasonable people who have never done this but might be willing to give it a try would have serious questions, and serious questions would include: Is it safe?
 
 [01:35:21] William Buhlman:  
-Oh, absolutely. It's that's one of the big questions, and I think my very presence here today is evidence that it is. My first out-of-body experience was in 1972.
+Oh, absolutely. It's that's one of the big questions, and I think my very presence here today is evidence that it is.
+
+[01:35:29] Art Bell:  
+Maybe.
+
+[01:35:30] William Buhlman:  
+My first out-of-body experience was in 1972.
 
 [01:35:33] Art Bell:  
 Really?
