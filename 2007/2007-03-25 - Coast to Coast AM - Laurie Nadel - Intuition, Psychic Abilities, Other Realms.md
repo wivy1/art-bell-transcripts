@@ -565,16 +565,16 @@ Right. Started off as a secretary in the newsroom at the London Daily Mirror, an
 Even UPI and Newswork, Newsweek, rather.
 
 [00:55:58] Laurie Nadel:  
-That's right. I went to South America for a year, and I worked for United Press International and Newsweek, and I worked in Chile during the state of siege after President Allende was overthrown.
+That's right. I went to South America for a year, and I worked for United Press International and Newsweek, and I worked in Chile during the state of siege after President Allende was overthrown. And-
 
 [00:56:12] Art Bell:  
 Boy, that's a long way away from remote viewing and PSI work, isn't it?
 
 [00:56:17] Laurie Nadel:  
-That's right. Yes, it is.
+That's right. Yes, it is. Yes, it is. It-
 
-[00:56:18] Art Bell:  
-Yes, it is. So, how did you make that transition?
+[00:56:20] Art Bell:  
+So, how did you make that transition?
 
 [00:56:23] Laurie Nadel:  
 When I came back from Chile, and there's been some very interesting research that I discovered a number of years ago between trauma and the opening up of psychic abilities or PSI abilities. And when I came back from living in a city that was literally under siege and where there was curfew and people were being taken away for interrogation by the secret police after curfew, and you saw some pretty horrific things and heard things and spoke to people who had undergone torture and been very badly beaten, or spent time even in concentration camps. I came back, and I had a kind of classic post-traumatic stress for a number of years. Where if a garbage truck, you know, went past the building in the middle of the night, I would end up diving under the bed, you know, without realizing that that's what I had done.

@@ -1264,22 +1264,40 @@ Because you don't know what they're going to do if they're going to attack next.
 Well, just think if it had been earlier in your life, you'd have really had a bird's eye view of all this. I got to run, but thank you very, very much for the call. And yes, you can listen to our shows, folks, through the internet when you want them. You get actually two benefits by joining the Time Travelers Group. I rarely do an ad for this, but here it is. Benefit number one: you can download the show on our RSS feed. They're really cool, and just listen when you want to on your phone, tablet, whatever, computer, all of that. So every single show is about an hour after it's done is up there on the RSS feed for you. That's one thing. Second thing is you get the benefit of the wormhole, so you can send messages to me, either positive or negative. I tend to read more of the negative ones than the positive ones, just because I don't know why, but they catch my eye, and for some reason, I want to address them in Hollywood, Florida. I guess you're on the air.
 
 [01:40:37] Caller 13 (Brian):  
-Hello, hello. Good evening. My name is Brian. I started listening to your show.
+Hello?
+
+[01:40:38] Art Bell:  
+Hello.
+
+[01:40:39] Caller 13 (Brian):  
+Good evening. My name is Brian. I started listening to your show-
 
 [01:40:43] Art Bell:  
-Okay, wait, wait, wait, wait. Joe never, never, never used your last name on the air, so I had to bleep that out.
+Okay, wait, wait, wait, wait.
+
+[01:40:44] Caller 13 (Brian):  
+After your Joe-
+
+[01:40:45] Art Bell:  
+Never, never, never use your last name on the air, so I had to bleep that out.
 
 [01:40:50] Caller 13 (Brian):  
-Oh, okay. I apologize.
+Oh, okay. I apologize, sir.
 
 [01:40:52] Art Bell:  
 First names only.
 
 [01:40:54] Caller 13 (Brian):  
-Okay. Okay.
+Okay.
 
 [01:40:55] Art Bell:  
-Understood. So your name is
+Okay.
+
+[01:40:55] Caller 13 (Brian):  
+Understood.
+
+[01:40:55] Art Bell:  
+So your name is
 
 [01:40:58] Caller 13 (Brian):  
 Brian.
@@ -1456,7 +1474,7 @@ No.
 You know, fish.
 
 [01:48:09] Caller 15 (Spike):  
-We take and-
+We take and- We- we-
 
 [01:48:11] Art Bell:  
 Piranha.

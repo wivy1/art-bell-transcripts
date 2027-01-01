@@ -4991,7 +4991,7 @@ Well, there's only one story that's in both the book and the CD.
 And that's-
 
 [02:15:43] Leland Gregory:  
-And that's Joe versus the Deer.
+And then- and that's Joe versus the Deer.
 
 [02:15:45] Art Bell:  
 Joe versus the Deer.
@@ -4999,8 +4999,8 @@ Joe versus the Deer.
 [02:15:46] Leland Gregory:  
 Then because it's so funny, and even though it was, now that we all know it was put together by a systems analyst, which is a unique experience, it's still very, very funny.
 
-[02:15:58] Art Bell:  
-That is, if you believe it.
+[02:15:56] Art Bell:  
+If you- that is, that is if you believe it.
 
 [02:16:00] Leland Gregory:  
 Right. Which I tend to. He sounded like an honest guy.

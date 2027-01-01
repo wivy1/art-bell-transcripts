@@ -162,13 +162,13 @@ Oh, you have. Great. Okay. Yeah.
 Oh yeah. Oh yeah.
 
 [00:27:43] Tobias McGriff:  
-And you get to see two. You get to see three people interviewed. The first one is an ex police officer. The second one is a fireman, and the last guy, who's kind of the centerpiece of this whole thing, is Fred Hart. And for anyone that is intimately familiar with Carter's sighting, and the main explanation being that he mistook Venus looking to the west, when you listen to Fred Hart's statements, just the few that we give you, and when you watch his hands, when you, I mean, he went from being completely calm when we were doing that scene to when he started talking about the event. The cameraman, our DP, Bo Kester, he's got an eye for it. He saw it happening. Fred started fidgeting with his hands. He started getting nervous, and then he said he says the thing that he's never wanted to say because
+And you get to see two. You get to see three people interviewed. The first one is an ex police officer. The second one is a fireman, and the last guy, who's kind of the centerpiece of this whole thing, is Fred Hart. And for anyone that is intimately familiar with Carter's sighting, and the main explanation being that he mistook Venus looking to the west, when you listen to Fred Hart's statements, just the few that we give you, and when you watch his hands, when you, I mean, he went from being completely calm when we were doing that scene to when he started talking about the event. The cameraman, our DP, Bo Kester, he's got an eye for it. He saw it happening. Fred started fidgeting with his hands. He started getting nervous, and then he said he says the thing that he's never wanted to say because he ne-
 
-[00:28:30] Art Bell:  
-I'm sorry. Go ahead.
+[00:28:29] Art Bell:  
+All right, le- I'm sorry. Go ahead.
 
 [00:28:31] Tobias McGriff:  
-Well, I was just going to say, Fred says the thing he never wanted to say, and that is, the object was in the east because he's a fan of Jimmy Carter. He's got respect for him, but he had to tell it like it is. And in the sizzle reel, you hear him say the object came from the east, not the west. And he's the last guy on the sizzle reel that you'll see.
+No, go ahead. Well, I was just going to say, Fred says the thing he never wanted to say, and that is, the object was in the east because he's a fan of Jimmy Carter. He's got respect for him, but he had to tell it like it is. And in the sizzle reel, you hear him say the object came from the east, not the west. And he's the last guy on the sizzle reel that you'll see.
 
 [00:28:52] Art Bell:  
 Okay. All right. So when you take credible people like this, and I might add, quite a bit older people, who are saying these things and had a sighting with President Carter, it's got to have a pretty deep meaning. I mean, you know, by the time you get to that age, you're not out to wow anybody. You just want to tell it like it is while you can still tell it, and so it's very meaningful.
@@ -1064,10 +1064,10 @@ Where are you? Where are you in Georgia?
 I'm actually in Texas right now, but it was in Northwest Georgia. I've seen it in the National Military Park there in a little town called Chickamauga, Georgia.
 
 [02:36:23] Art Bell:  
-Okay. How far is that from Rome?
+Okay. Northwest Georgia.
 
-[02:36:25] Tobias McGriff:  
-How far is that from Rome, Georgia?
+[02:36:23] Tobias McGriff:  
+How far is that from Rome? How far is that from Rome, Georgia?
 
 [02:36:28] Caller 1 (Bev):  
 Probably about 30 miles or less.

@@ -864,7 +864,7 @@ You mean ours?
 Oh yes.
 
 [01:08:22] Art Bell:  
-Jeffrey?
+Mm-hmm. Jeffrey?
 
 [01:08:23] Jeffrey Nyquist:  
 The death of a nation. Well, I don't think we're dead yet. We're in a serious crisis of leadership. We've got a president who does not understand foreign policy. I mean, let me quote Eugene McCarthy, my favorite liberal. He said that these people don't know anything about other countries, and they never learn. And he said this administration is born yesterday, every day of the week.

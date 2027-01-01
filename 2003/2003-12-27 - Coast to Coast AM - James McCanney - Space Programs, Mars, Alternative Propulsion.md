@@ -218,7 +218,7 @@ Yes. Yes. It's kind of strange. When my grandmother dies, she is very religious.
 No, I haven't, and certainly you are now eliminated as the origin of the phrase "wake up and smell the roses."
 
 [00:27:31] Caller 4:  
-Yeah, it was to the point. My present wife, I had told her about this, and we was you know we was very newlyweds, and we was going across a an Ohio road in the middle of winter, and I smelled roses, and I told her. When I told her this, I knew she thought I was lonely, you know. But she smells roses too.
+Yeah, it was to the point. My present wife, I had told her about this, and we was you know we was very newlyweds, and we was going across a an Ohio road in the middle of winter, and I smelled roses, and I told her. When I told her this, I knew she thought I was loony, you know. But she smells roses too.
 
 [00:27:53] Art Bell:  
 You didn't tell her you smelled roses all over her, did you?
@@ -524,7 +524,7 @@ Okay. Well, I got a quick prediction.
 No, no, no, no, no, no, no, no, no, no, no, no. Not till tomorrow night.
 
 [00:41:27] Caller 11:  
-Oh, okay. Okay, I'm sorry.
+Oh, okay. Okay, I'm sorry. I'm sorry.
 
 [00:41:29] Art Bell:  
 I know people get prediction anxiety and they want to spit them out, but no, not till tomorrow night.
@@ -1409,10 +1409,28 @@ And it is your contention the shuttle begins to glow in a higher orbit, say 500 
 Now I've seen all the NASA explanations.
 
 [01:42:37] Art Bell:  
-No, no, no. I ask you what yours is.
+No, no, no. I ask you what-
+
+[01:42:39] James McCanney:  
+Right.
+
+[01:42:39] Art Bell:  
+What yours is.
 
 [01:42:40] James McCanney:  
-My explanation is that it is discharging the local capacitor there in outer space, and basically it's like the bug in the backyard bug killer. It's discharging a capacitor, and causing the electrical current coming from that is very similar to the Tesla tower. In that, when you have a capacitor and it starts to discharge through a single point, that's where it's going to unload. And the same thing happens when you send a spacecraft into a non-uniform electric field, like you have in the Van Allen belt region. You are then going to cause an electrical discharge in that region, vastly increasing, like I say, thousandfold, a hundred thousandfold the amount of electrical current hitting that spacecraft, and all of that is going to turn into X-rays. Now these are relativistic particles, so the X-ray level is going to be extremely high, and so that article does not take that into account. Now the other thing is the radiation badges that the Apollo astronauts wore.
+My, my explanation-
+
+[01:42:41] Art Bell:  
+Yes.
+
+[01:42:41] James McCanney:  
+Is that it is discharging the local capacitor there-
+
+[01:42:46] Art Bell:  
+Mm-hmm.
+
+[01:42:46] James McCanney:  
+In outer space, and basically it's like the bug in the backyard bug killer. It's discharging a capacitor, and causing the electrical current coming from that is very similar to the Tesla tower. In that, when you have a capacitor and it starts to discharge through a single point, that's where it's going to unload. And the same thing happens when you send a spacecraft into a non-uniform electric field, like you have in the Van Allen belt region. You are then going to cause an electrical discharge in that region, thusly increasing, like I say, thousandfold, a hundred thousandfold the amount of electrical current hitting that spacecraft, and all of that is going to turn into X-rays. Now these are relativistic particles, so the X-ray level is going to be extremely high, and so that article does not take that into account. Now the other thing is the radiation badges that the Apollo astronauts wore.
 
 [01:43:49] Art Bell:  
 Yes,

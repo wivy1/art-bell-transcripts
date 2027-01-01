@@ -598,13 +598,19 @@ The first one, what we considered the skin tissue that was viewed under the micr
 Same elasticity.
 
 [01:03:33] Harold Chacon:  
-Same elasticity.
+Same elasticity of human-
 
 [01:03:34] Art Bell:  
-Was it in fact human skin?
+Was- was it in fact human skin?
 
 [01:03:37] Harold Chacon:  
-No. No. No. There's got it's got some differences.
+No.
+
+[01:03:39] Art Bell:  
+No.
+
+[01:03:39] Harold Chacon:  
+No. There's got it's got some differences.
 
 [01:03:42] Art Bell:  
 All right. When we get back, we will explore those differences. Everybody, hold on. You're going to have to be listening very carefully tonight because we're going to be presenting a great deal of information that you're going to want to assimilate and check out. Remember, this is something you can either believe and embrace as the facts unfold before you, or dismiss. That's up to you. It all comes from the same place, Coast to Coast AM. Stay right where you are.
@@ -1000,7 +1006,7 @@ Were off.
 What?
 
 [01:34:25] Larry Arthur:  
-Yeah, all of the telephone outlet covers were off. The electrical panel was off. The toilet had been lifted off of the wax ring and was sitting alongside the toilet. It was weird.
+Yeah, all of the telephone outlet covers were off. The face to the electrical panel was off. The toilet had been lifted off of the wax ring and was sitting alongside the toilet. It was weird.
 
 [01:34:42] Art Bell:  
 Oh my!
@@ -1846,7 +1852,13 @@ You took.
 Actually, I took the video first.
 
 [02:22:44] Art Bell:  
-Video first, all right. That's important. The video first, very dramatic video. Eventually, the public will get to see this.
+Video first, all right.
+
+[02:22:45] Jonathan Reed:  
+Yes.
+
+[02:22:45] Art Bell:  
+That's important. The video first, very dramatic video. Eventually, the public will get to see this.
 
 [02:22:50] Jonathan Reed:  
 Yes.
@@ -2371,10 +2383,10 @@ And people say, "how could you do that? How could you come to do that?" I didn't
 All right. So gather evidence, obviously.
 
 [02:44:13] Jonathan Reed:  
-So, unconsciously, I just did it. It was what I had in hand.
+So, unconsciously, I just did it. It was what I had in hand. So-
 
 [02:44:20] Robert Raith:  
-So Jonathan's brain went into overdrive.
+Jonathan's brain went into overdrive.
 
 [02:44:23] Art Bell:  
 I hear you, and so
@@ -2752,11 +2764,17 @@ Nine millimeter. That's not that small.
 [03:02:30] Jonathan Reed:  
 And it went right through basically my trapezius muscle and out the back.
 
+[03:02:35] Art Bell:  
+Mm-hmm.
+
+[03:02:36] Jonathan Reed:  
+About-
+
 [03:02:36] Art Bell:  
-So then, so then, what did you do? I mean, well,
+So then, so then, what did you do? I mean, did you-
 
 [03:02:40] Jonathan Reed:  
-The guy helped me up and he says, "Well, I'll go call an ambulance." I said, "No, no. I mean, I'm back in shock. I'm in fear of my life at this moment, and I just was panicking. And I got in my car and I drove back to where I was staying. I was staying with some people who were basically putting me up. Now these were people who were the alliance.
+Well, the guy helped me up and he says, "Well, I'll go call an ambulance." I said, "No, no. I mean, I'm back in shock. I'm in fear of my life at this moment, and I just was panicking. And I got in my car and I drove back to where I was staying. I was staying with some people who were basically putting me up. Now these were people who were the alliance.
 
 [03:03:03] Art Bell:  
 Right.

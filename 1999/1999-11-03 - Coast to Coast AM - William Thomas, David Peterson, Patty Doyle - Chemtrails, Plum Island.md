@@ -471,7 +471,13 @@ They were doing CIA stuff, and it's my contention tonight that we are looking at
 Oh, it gets worse and worse. Are you worried about your safety?
 
 [00:51:40] William Thomas:  
-No, not in the least. I have had zero negative feedback of any kind, official or otherwise, for these stories. Again, I have just quoted from a newspaper article written last March. All of my information comes from news sources, except for the pilot, and that's about to be published by the Aspen Daily News. So, as a working journalist, I'm simply doing my job, and I know I don't fear for my safety reporting this kind of.
+No, not in the least. I have had zero negative feedback of any kind, official or otherwise, for these stories. Again, I have just quoted from a newspaper article written last March. All of my information comes from news sources, except for the pilot, and that's about to be published by the Aspen Daily News. So, as a working journalist, I'm simply doing my job, and I- no, I don't fear for my safety-
+
+[00:52:13] Art Bell:  
+Mm-hmm.
+
+[00:52:14] William Thomas:  
+Reporting this kind of information.
 
 [00:52:15] Art Bell:  
 My advice is: my advice is take care.
@@ -719,7 +725,13 @@ Yeah, yeah, indeed. All right. Well, again, back to Plum Island, and Patty. Why 
 Patty, could you talk about some of the safety violations and citations this lab has come under fire for in the recent years?
 
 [01:09:39] Patty Doyle:  
-Okay. Well, we'll do recent years. 1993. They were cited for leaving 10 infected, dead lab birds outside of the exotic animal lab in the corridor in the open air, and it's interesting to note because during my interview with the Plum Island representatives, they said they do not have any lab birds. They don't work on birds. There's no bird lab, and yet here we have 10 dead lab birds. Okay, in 1994 they were cited for dumping waste into the sound. They were also cited for storing hazardous chemicals. 19 and Dennis Backo sued the federal government for Plum Island for illegal dumping into the sound. And-
+Okay. Well, we'll do recent years.
+
+[01:09:42] William Thomas:  
+Yes.
+
+[01:09:42] Patty Doyle:  
+1993. They were cited for leaving 10 infected, dead lab birds outside of the exotic animal lab in the corridor in the open air, and it's interesting to note because during my interview with the Plum Island representatives, they said they do not have any lab birds. They don't work on birds. There's no bird lab, and yet here we have 10 dead lab birds. Okay, in 1994 they were cited for dumping waste into the sound. They were also cited for storing hazardous chemicals. 19 and Dennis Backo sued the federal government for Plum Island for illegal dumping into the sound. And-
 
 [01:10:41] Art Bell:  
 Where, where, where is this information coming from, Patty?
@@ -812,7 +824,13 @@ Just?
 Yeah, that's all. Was nothing big. They said it was after they finally admitted it, and they toxic sprayed the island. So what I'm tracing is trying to find out if similar fishing conditions existed back in the '70s as what we're witnessing now.
 
 [01:15:28] William Thomas:  
-Hold on here. Hold on here. Red flag. We have another red flag here. We have one resident in Queens dying of a mysterious outbreak in September. Almost immediately on September 2nd, for the first time in New York City's history, massive spraying of a potent pesticide. This is an organophosphate pesticide, similar to sarin and other nerve agents, began in that city. And it appears to me a similar panic reaction set in, and I can easily visualize, and I can come up with no other explanation. But picture a frantic phone call from Plum Island or from a federal health authority to the mayor of New York City, saying, "We have an outbreak. We have an escaped pathogen." What else would account for such massive spraying one month, one month before the proper federal permits were obtained. This was an illegal spraying, and it appears to me a panic reaction, similar to the reaction Patty mentioned of evacuating and spraying the island.
+Hold on here. Hold on here. Red flag. We have another red flag here. We have one resident in Queens dying of a mysterious outbreak in September. Almost immediately on September 2nd, for the first time in New York City's history, massive spraying of a potent pesticide. This is an organophosphate pesticide, similar to sarin and other nerve agents, began in that city. And it appears to me a similar panic reaction set in, and I can easily visualize, and I can come up with no other explanation. But picture a frantic phone call from Plum Island or from a federal health authority to the mayor of New York City, saying, "We have an outbreak. We have an escaped pathogen." What else would account for such massive spraying one month, one month before the proper federal permits were obtained. This was an illegal spraying, and it appears to me a panic reaction, similar to-
+
+[01:16:38] Art Bell:  
+So-
+
+[01:16:38] William Thomas:  
+The reaction Patty mentioned of evacuating and spraying the island itself.
 
 [01:16:41] Art Bell:  
 So, in other words, you're really saying the whole thing is a giant cover-up, and you think this has come from Plum Island and not out of thin air, as they seem to more or less suggest.
@@ -1024,7 +1042,13 @@ Correct. And that the in order for this to happen, we have to have the old commo
 Well, I'm beginning to wonder if the enemy is not us. I appreciate your call. It doesn't precisely relate to what we are discussing right now, but I appreciate your call. And we'll see all kinds of dire forecasts and occurrences for the millennium. So, any questions for William Thomas? Wildcard line, you're on the air with William Thomas and Art Bell. Hi.
 
 [01:31:05] Caller 2 (Tom):  
-Good morning, Art. This is Tom in Philadelphia. Mr. Thomas. Yeah, your reports are great. I really appreciate it. Listen, I was wondering here in Philadelphia in the western suburbs, occasionally we see a lot of chemtrails, and they're clearly identifiable. And on days when, many times when we don't see chemtrails, I just see a lot of fly over here, and they come by, and I wanted to ask you if other people have seen these various types of aircraft that have variously colored blinking lights that seem to be specifically blinking particular ways, and if there's any electromagnetic effect involved with the chemtrails, because that's the way it seems to me. And
+Good morning, Art. This is Tom in Philadelphia. Mr. Thomas?
+
+[01:31:10] William Thomas:  
+Yes.
+
+[01:31:10] Caller 2 (Tom):  
+Your reports are great. I really appreciate it. Listen, I was wondering here in Philadelphia in the western suburbs, occasionally we see a lot of chemtrails, and they're clearly identifiable. And on days when, many times when we don't see chemtrails, I just see a lot of planes fly over here, and they come by, and I wanted to ask you if other people have seen these various types of aircraft that have variously colored blinking lights that seem to be specifically blinking particular ways, and if there's any electromagnetic effect involved with the chemtrails, because that's the way it seems to me. And
 
 [01:31:57] Art Bell:  
 All right, sir. Well, to follow up on that, there's been some speculation that things emitted from airplanes, chemicals or whatever, might be used in conjunction with something like HAARP to try and affect the weather, William.
@@ -1228,7 +1252,13 @@ Do you have any of those clippings or articles left, ma'am?
 No, I don't. No, unfortunately, I threw them away. But you could probably look them up on microfilm.
 
 [01:47:40] Art Bell:  
-All right. Well, listen. I thank you for what you have told us, and I thank you for your call. And you're scaring me. Okay. You have a good night. Usually, I scare people. She scared me. Wildcard line, you're on the air with William Thomas and Art Bell. Hi.
+All right. Well, listen. I thank you for what you have told us, and I thank you for your call. And you're scaring me. You have a good-
+
+[01:47:52] Caller 4 (Diane):  
+Okay.
+
+[01:47:52] Art Bell:  
+You have a good night. Usually, I scare people. She scared me. Wildcard line, you're on the air with William Thomas and Art Bell. Hi.
 
 [01:47:58] Caller 5 (Joy):  
 Hi. This is Joy from Santa Cruz.

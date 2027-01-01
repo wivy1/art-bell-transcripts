@@ -758,13 +758,13 @@ Listen, I've been trying to get a hold of you for weeks. You, as far as the soul
 Are you on some kind of radio?
 
 [01:16:13] Caller 4 (Bill):  
-No, no. This phone is a little wacky.
+No, no, it's- this phone is a little, little wacky.
 
 [01:16:16] Art Bell:  
 Uh huh.
 
 [01:16:16] Caller 4 (Bill):  
-Can you hear me okay?
+Can you hear me okay, or-
 
 [01:16:17] Art Bell:  
 Well, I hear you. It sounds like you're at the bottom of a barrel.
@@ -1103,10 +1103,10 @@ No, I was not.
 It happened last week, and they say it's because of mad cow disease, which has been found in the vaccines. And Horowitz says that mad cow disease is a link in the manufacture of AIDS.
 
 [01:36:30] Art Bell:  
-Yes, I know. I interviewed. Did you hear the interview with Mr. Horowitz?
+Yes, I know. I interviewed- did you hear the interview with Mr. Horowitz on- on my show?
 
 [01:36:36] Caller 8 (Lonnie):  
-Yeah, yeah, but it's really getting too scary now.
+Yeah, yeah, but it's- it's- it's really- it's really getting too scary now.
 
 [01:36:42] Art Bell:  
 Well, I appreciate your input, sir. Thank you. The whole thing, of course, is scary. By the way, I told you I would keep you up to date on this, and I will do the best I can. The ratings are in all over the country, and just to give you a little bit of a sense of how well the program is doing in general, I'll go through a few of these. Here is Phoenix, where our program is number one in all categories. I've got 12 plus here, and here we are, number one again in Phoenix. That's 25 to 54. And I'm going to be kind of skipping through these. Here's men, 25 to 54 in Milwaukee, our affiliate there, WTMJ, number one, an increase in that category of 200 and—225%. Can you imagine that? So you might listen for your area. That's WTMJ in Milwaukee. And let's see some new ones. A WFTL in Miami, Fort Lauderdale, a 19% increase in that market again. Here's Phoenix again, number one. Let's see, I'm just going through these as I can here. In San Antonio, the mighty WOAI. I've got the 12 plus figures here, and let's see WOAI, WOAI. Here we go, from ranking number 11 to ranking number three in San Antonio with a 58% increase. KEX in Portland, Oregon, across the board number one, where we have been for many many surveys. Portland number one, a 71% increase in adults 25 to 54, number one 12 plus as well. Portland across the board number one. New Orleans, Louisiana. Let me see. WSMB, our affiliate there.
@@ -1576,7 +1576,7 @@ And it's by Daniel Blair Stewart.
 Yeah.
 
 [01:59:44] Caller 13 (Sam):  
-And it's so fascinating. I finished the whole book, and oh, it. I don't know if you read it or-
+And it's so fascinating. I finished the whole book, and oh, it. I don't know if you read it or do you-
 
 [01:59:51] Art Bell:  
 No, no, I have not read it, but I will tell you this: I'm going to Egypt. As a matter of fact, with a lot of you. I think there are, so you might know, presently about 560 people booked to go to Egypt with us. When I say "us," I mean there's going to be a lot of interesting people going along. My wife, of course, will be there. The Cranes will be there, Bob and Sue Crane. The president of my network will be there. There will be a whole bunch of interesting people there. And we're going to Egypt, and many other places, but we're going to Giza. The pyramid, the Sphinx. All my life, I have wanted to do that. I am really looking forward to it. And by the way, there is a waiting list. If you- we're going October 1st. If you want to get on the waiting list, you're welcome to. But we're full. Those getting on the waiting list early have a pretty good chance of getting in. But it is a waiting list. The number is 1-800-848-7120. That's 1-800-848-7120. And I recommend you get on the waiting list very early. And then inevitably, you know, some people will not be able to go. Something will happen, and there will be a slot available. They will fill those as they can. West of the Rockies, you're on the air. Hi.
@@ -1726,10 +1726,16 @@ Well, I heard it through the Catholic Church.
 Where did- where is it written? You know?
 
 [02:13:54] Caller 16 (Susan):  
-No, it's been so long ago that.
+No, it's been so long ago that-
 
 [02:13:57] Art Bell:  
-So, in other words, somebody told you about it. huh. Okay. Well, you see, that's the way I always had it. Well, I've heard that there was some experiment, or I've heard a rumor that there was a weight loss at death, but nobody ever really knew like this lady. I mean, come on. You say, "Well, I'd heard that the Catholic Church did this or that," but I've never seen an actual medical study until now. And if any of you have, pass it on, and you know we'll get it up there for everybody to see. But this is the first one I've ever laid my hands on. West of the Rockies, you're on the air. Hi.
+So, in other words, somebody told you about it.
+
+[02:13:58] Caller 16 (Susan):  
+I've known it for years.
+
+[02:14:00] Art Bell:  
+Uh-huh. Okay. Well, you see, that's the way I always had it. Well, I've heard that there was some experiment, or I've heard a rumor that there was a weight loss at death, but nobody ever really knew like this lady. I mean, come on. You say, "Well, I'd heard that the Catholic Church did this or that," but I've never seen an actual medical study until now. And if any of you have, pass it on, and you know we'll get it up there for everybody to see. But this is the first one I've ever laid my hands on. West of the Rockies, you're on the air. Hi.
 
 [02:14:42] Caller 17 (Alan):  
 Hello.
@@ -1774,10 +1780,10 @@ So I would encourage everyone in the audience to boycott products made there, be
 Sir, yes, it's not going to work. If it is a good product at a cheap price, no matter what you say that sounds morally upright, trust me, people will pay no attention whatsoever. They will buy a good product at a good price when they find it, and I don't blame them. It's just like when the Japanese began building better cars than we were, people appealed, buy American, buy American, no matter what. Nobody ever does that, and no matter how you appeal morally, it doesn't matter. People are going to go out and buy the best they can find, and if we want to be number one, either we produce the best you can find at the best price, or people are not going to salute the flag and buy American. Trust me.
 
 [02:17:32] Caller 17 (Alan):  
-Well, it's not just a case of buying American, but not-
+Well, it's not just a case of buying American, but-
 
 [02:17:37] Art Bell:  
-Buying China.
+Not buying China.
 
 [02:17:38] Caller 17 (Alan):  
 Well, unless we kind of isolate them economically, that would be the thing that will have the impact. And unfortunately, our current government has no moxie to do so.

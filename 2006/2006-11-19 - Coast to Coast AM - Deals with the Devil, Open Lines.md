@@ -1814,10 +1814,10 @@ We'll just call them the children of the corn. Well, all right, Eric. I hope tha
 Hi. Yeah, I just called about the fiber optics earlier in the show.
 
 [02:08:11] Art Bell:  
-Oh yes.
+Oh yes. Yes.
 
 [02:08:11] Caller 21 (Mike):  
-Yes. Yeah. Yeah. Actually, I didn't want to talk about the fiber optics. I just mentioned that as a point and kind of got off on a tangent. But what I wanted to talk about actually was as far as your views on the medical marijuana issue.
+Yeah. Yeah. Actually, I didn't want to talk about the fiber optics. I just mentioned that as a point and kind of got off on a tangent. But what I wanted to talk about actually was as far as your views on the medical marijuana issue.
 
 [02:08:26] Art Bell:  
 My views on medical marijuana. Really?

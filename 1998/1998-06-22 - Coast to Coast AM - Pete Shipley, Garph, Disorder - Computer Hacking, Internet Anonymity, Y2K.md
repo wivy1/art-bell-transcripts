@@ -638,19 +638,19 @@ The engine wouldn't run. And you couldn't push it. I couldn't push it. I couldn'
 Wow. I'd listen.
 
 [00:47:46] Caller 8 (Randy):  
-Some of the
+Some of the reports ... about-
 
 [00:47:47] Art Bell:  
-Now now listen. I admit that sounds very weird, but it doesn't sound anything like HAARP.
+Now, now, now listen. I, I, I admit that sounds very weird, but it doesn't sound anything like HAARP.
 
 [00:47:54] Caller 8 (Randy):  
 What about electromagnetic force fields?
 
 [00:47:56] Art Bell:  
-Yeah, it's possible derived
+Yeah, it's possible.
 
-[00:47:58] Caller 8 (Randy):  
-From Setting off the nuclear device?
+[00:47:57] Caller 8 (Randy):  
+Derived from setting off the nuclear device?
 
 [00:48:01] Art Bell:  
 No, no, no. Electromagnetic field, possibly EMP field, possibly. The police are experimenting with EMP pulses that will disable a car completely. Just your entire electrical system will go; it'll die. They have that technology, but I don't think that it would cause your doors to not open. On the international line, you're on the air. Hello.
@@ -1723,17 +1723,26 @@ No, I mean they actually stole something with the agency logo on it, just becaus
 [01:48:32] Art Bell:  
 This is.
 
-[01:48:33] Disorder:  
-Oh come on!
-
 [01:48:33] Pete Shipley:  
-Tell them what it was.
+Oh come on! Tell them what it was.
 
 [01:48:35] Disorder:  
 It was a cafeteria tray with their entire logo on it.
 
 [01:48:40] Art Bell:  
-You're kidding? Of this agency and that that doesn't exist.
+You're kidding?
+
+[01:48:40] Disorder:  
+And-
+
+[01:48:40] Art Bell:  
+Of this agency-
+
+[01:48:41] Disorder:  
+And-
+
+[01:48:42] Art Bell:  
+That, that, that doesn't exist.
 
 [01:48:43] Disorder:  
 Right, and for those agents listening in, I loved being out there. Please drag my ass back out there. It was a blast.
@@ -1763,7 +1772,13 @@ Is this a bunch of baloney or is it real?
 Yes and no.
 
 [01:49:07] Disorder:  
-Yeah, depends on who you talk to and what agency or what organization or what company and which.
+Yeah, depends on who you talk to
+
+[01:49:09] Pete Shipley:  
+Okay.
+
+[01:49:09] Disorder:  
+And what agency or what organization or what company and which.
 
 [01:49:12] Art Bell:  
 Well, all these old mainframes, you know, that have the old FORTRAN and COBOL and stuff.

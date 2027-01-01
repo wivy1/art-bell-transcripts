@@ -842,22 +842,16 @@ Right?
 You know there'd be a lot of people who would want to ask you questions, at least in this country.
 
 [00:57:51] Lloyd Pye:  
-Well, we're 100 miles southwest of Chihuahua, Mexico, 60 to 70 years ago, in a small rural village where there's nobody seeing her, nobody knows what she's doing, and she brought
+Well, we're 100 miles southwest of Chihuahua, Mexico, 60 to 70 years ago, in a small rural village where there's nobody seeing her, nobody knows what she's doing. She's out in the-
 
 [00:58:01] Art Bell:  
-These bones back through customs.
+And she brought these bones back through customs.
 
 [00:58:03] Lloyd Pye:  
-No, no, no, no. Two skulls,
-
-[00:58:05] Art Bell:  
-Two skulls.
-
-[00:58:06] Lloyd Pye:  
-Right,
+No, no, no, no. Two skulls. Two skulls.
 
 [00:58:06] Art Bell:  
-Even two skulls. She brought through customs.
+All right, even two skulls. She brought through customs.
 
 [00:58:08] Lloyd Pye:  
 Right. Well, apparently customs was not as thorough then as they are today, and apparently she just put them in with the laundry and got them through somehow. They certainly didn't have scanners like they have now. It would have had to been done by hand. The family comes through. The little girl's got her bag. Yeah. You know, you can assume they just waved everybody through. I don't know what to tell you, Art. This is the story we have.
@@ -2153,6 +2147,9 @@ My name is Calvin. I'm calling from Los Angeles.
 
 [02:28:35] Art Bell:  
 Right.
+
+[02:28:36] Lloyd Pye:  
+All right.
 
 [02:28:37] Caller 1 (Calvin):  
 All right. And I've been following this avidly with some interest. Although I'm a doctoral student in chemistry.

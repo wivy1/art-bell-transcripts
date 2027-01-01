@@ -110,7 +110,7 @@ Hi, Art. Is this you?
 It is me.
 
 [00:07:57] Caller 2:  
-No. How is you?
+Well, how- How is ya?
 
 [00:08:00] Art Bell:  
 See, you prove our point.
@@ -497,10 +497,16 @@ We would go to war to preserve the flow of the oil. Do you doubt? Do you doubt t
 No, actually, that's what has gotten me worried is that this could become something really, really huge, really fast.
 
 [00:27:44] Art Bell:  
-Oh, no kidding! It could look. Anytime you go to war, it can happen. It can get out of control, and it can go in places where you never, in a million years, would have thought it would.
+Oh, no kidding! It could look. Anytime you go to war, it can happen. It can get out of control, and it can go in places where you never, in a million years, would have thought it would. You know, it's, it's a gamble.
 
-[00:27:58] Caller 8:  
-You know, it's a gamble. Yeah, I mean, I. But even what I know, we have to do this.
+[00:28:00] Caller 8:  
+Yeah, I mean, I, I-
+
+[00:28:02] Art Bell:  
+But, but even, even-
+
+[00:28:02] Caller 8:  
+Don't get me wrong, I know we have to do this.
 
 [00:28:04] Art Bell:  
 Thank you. I mean, even saying all of that, this is something we have to do.
@@ -1077,22 +1083,28 @@ Well, I don't really consider myself conservative, but I mean, I just make these
 Then what? Then you consider yourself a communist?
 
 [01:07:34] Caller 16 (Bill):  
-Oh no! No, please, not that.
+Oh no!
+
+[01:07:35] Art Bell:  
+No, okay.
+
+[01:07:36] Caller 16 (Bill):  
+Please, not that.
 
 [01:07:38] Art Bell:  
 Then that's the dividing line, right? Either you're a conservative right winger, or
 
 [01:07:46] Caller 16 (Bill):  
-Well, I try to think that I'm a free thinker,
+Well, I try to, try to think that I'm a free thinker, but-
 
 [01:07:48] Art Bell:  
-But you know, there are some people in the middle. You know, there are some of us in the middle. That's where I am. There is a middle.
+You know, there are some people in the middle. You know, there are some of us in the middle. That's where I am. There is a middle.
 
 [01:07:54] Caller 16 (Bill):  
-In the middle again.
+Stuck in the middle again. I'm not-
 
 [01:07:55] Art Bell:  
-I'm worried about people like you that say when you say liberal, you really mean socialist. When you say socialist, you really mean communist. So when you say liberal, you really mean communist.
+The, the people that- I'm worried about people like you that say when you say liberal, you really mean socialist. When you say socialist, you really mean communist. So when you say liberal, you really mean communist.
 
 [01:08:04] Caller 16 (Bill):  
 Well, not a McCarthy though. It's scary.
@@ -1877,10 +1889,16 @@ I understand,
 And they're going to get their butts kicked. They're going to get. We're going to go in and kill them, and that's going to be that. So I don't see that what you're saying bears very much on reality.
 
 [01:53:20] Caller 28 (Raider):  
-Well, the three temple sites that the Muslims have, I-
+Well, the three temple sites that the Muslims have is-
 
 [01:53:22] Art Bell:  
-I don't care, I don't care. They destroyed our buildings. They destroyed our buildings, and they killed our people. So to hell with them.
+I, I don't care. I don't care.
+
+[01:53:25] Caller 28 (Raider):  
+You don't care about what the other side has to say?
+
+[01:53:25] Art Bell:  
+They destroyed our buildings. They destroyed our buildings, and they killed our people. So to hell with them.
 
 [01:53:30] Caller 28 (Raider):  
 Well, that's the whole entire religion of the entire half of the world. Don't you? You have to care.
@@ -2099,25 +2117,25 @@ Yeah, you know, we don't have the death penalty for these people, you know, whic
 But sir, sir, sir, sir, do you believe Bhopal, for example, was a conscious act to kill people?
 
 [02:04:38] Caller 31 (Mike):  
-Well, I.
+Well, I, I-
 
 [02:04:38] Art Bell:  
 Do you really believe that?
 
 [02:04:40] Caller 31 (Mike):  
-I.
+I, I, I, well-
 
 [02:04:40] Art Bell:  
-Well, you don't really believe that, do you?
+No, you don't really believe that, do you?
 
-[02:04:42] Caller 31 (Mike):  
-Not a conscious act. Well, basically.
+[02:04:41] Caller 31 (Mike):  
+No, well, not a conscious act. Well, basically-
 
-[02:04:44] Art Bell:  
-Okay, then there's a difference.
+[02:04:43] Art Bell:  
+Okay, not- Okay, then there's a difference, isn't there?
 
 [02:04:46] Caller 31 (Mike):  
-Well, if they don't spend the money to put safeguards in place to fix things,
+Well, well, if they don't spend the money to put safeguards in place to fix things,
 
 [02:04:51] Art Bell:  
 No, no, no, no. There's a big difference. Just like there's a big difference between murder and manslaughter.
@@ -2423,10 +2441,10 @@ And one thing that came to my attention that was sort of right up your alley, I 
 So, you think they did it? Whoever the Coptic Church is.
 
 [02:22:37] Caller 36:  
-The Coptic Church is based in Egypt, and is also in Ethiopia.
+The Coptic Church is based in Egypt, and is also in Ethiopia. You're probably familiar-
 
 [02:22:43] Art Bell:  
-You probably from here. I'm just asking. What's the connection? Are you suggesting the Coptic Church has done this?
+Well, I'm, I'm just asking. What's the connection? Are you suggesting the Coptic Church has done this?
 
 [02:22:50] Caller 36:  
 Ethiopia. I'm sure you're aware. There's a church in Ethiopia where they say they have the Ark of the Covenant.
@@ -2453,10 +2471,10 @@ Well, I'm not.
 I mean, a lot other stuff is happening on September 11th throughout history.
 
 [02:23:29] Caller 36:  
-Well, I'm sure.
+Well, I'm sure, yeah.
 
 [02:23:30] Art Bell:  
-Yeah. So I appreciate the call, but you could connect a lot of stuff. September the 11th. Yes, indeed, September the 11th. I don't think that there is any firm connection yet to the date as and any significance for the event. West of the Rockies, you're on the air. Hello.
+So I appreciate the call, but you could connect a lot of stuff. September the 11th. Yes, indeed, September the 11th. I don't think that there is any firm connection yet to the date as and any significance for the event. West of the Rockies, you're on the air. Hello.
 
 [02:23:52] Caller 37 (Ryan):  
 Hi.

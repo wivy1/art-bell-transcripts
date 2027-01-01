@@ -2059,7 +2059,13 @@ Well, it's worked-
 Misunderstanding that-
 
 [02:29:18] Art Bell:  
-It's worked so far. Dale, listen, we're at the end of the program. It's amazing. It just-it absolutely flew by.
+It's worked so far, Dale. Listen,
+
+[02:29:19] Dale Brown:  
+Sure has.
+
+[02:29:19] Art Bell:  
+We're at the end of the program. It's amazing. It just-it absolutely flew by.
 
 [02:29:23] Dale Brown:  
 Really does.

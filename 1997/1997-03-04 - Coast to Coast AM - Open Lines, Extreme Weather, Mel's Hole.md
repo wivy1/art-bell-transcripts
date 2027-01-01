@@ -555,7 +555,13 @@ Well, email or snail mail, as you wish.
 And listen, I myself have discovered a place in Georgia where there will be human sacrifice carried out.
 
 [00:27:49] Art Bell:  
-No kidding. Hey, listen, there's one thing and all this that you didn't mention, and I don't know how you could have possibly omitted it.
+No kidding. Hey, listen, there's one thing to add to all this-
+
+[00:27:52] Caller 6 (Michael):  
+Yeah.
+
+[00:27:52] Art Bell:  
+that you didn't mention, and I don't know how you could have possibly omitted it.
 
 [00:27:57] Caller 6 (Michael):  
 Yeah, what's that?
@@ -1363,7 +1369,7 @@ Yes.
 He is void of completely, completely of all understanding. And that would be like with Mel’s Hole. Yeah, anything is possible nowadays.
 
 [00:58:33] Art Bell:  
-Oh, I'm a great believer in that. A great believer in that. You bet. Thank you. I've learned, over the years, I have learned from people who call in and say things that seem absolutely incredible and unbelievable, and over the edge and all the rest of it. And I have learned to listen and not to scoff because whenever I do, I get in trouble. And inevitably, people call and say, "Guess what? That caller was dead right, and you laughed at him." Wildcard Line, you're on the air, huh?
+Oh, I'm a great believer in that. A great believer in that. You bet. Thank you. I've learned, over the years, I have learned from people who call in and say things that seem absolutely incredible and unbelievable, and over the edge and all the rest of it. And I have learned to listen and not to scoff because whenever I do, I get in trouble. And inevitably, people call and say, "Guess what? That caller was dead right, and you laughed at him." Wildcard Line, you're on the air. Hi.
 
 [00:59:07] Caller 19 (Michael):  
 Hi, it's Michael in Lake Elsinore.
@@ -1599,7 +1605,7 @@ Yes, I did about 20 years ago.
 Yeah.
 
 [01:20:03] Art Bell:  
-All right. Well, we'll ask the audience. 20 years ago. That's a long time. I generally don't take UFO reports unless they're current. Now, obviously, if you're seeing something currently in the sky, we want to get the news on the air and get as many people as possible outside trying to confirm what's going on. But as a general rule, we don't take UFO reports from the far distant past. West of the Rockies, you're on the air, huh?
+All right. Well, we'll ask the audience. 20 years ago. That's a long time. I generally don't take UFO reports unless they're current. Now, obviously, if you're seeing something currently in the sky, we want to get the news on the air and get as many people as possible outside trying to confirm what's going on. But as a general rule, we don't take UFO reports from the far distant past. West of the Rockies, you're on the air. Hi.
 
 [01:20:36] Caller 24 (Italian Stallion):  
 Art Bell, the Italian Stallion.
@@ -1914,7 +1920,7 @@ Right.
 Or he's in trouble.
 
 [01:36:33] Caller 28 (Ken):  
-When we coming out with another film then?
+When we coming out with an Art Bell movie?
 
 [01:36:35] Art Bell:  
 Never.
@@ -4709,10 +4715,16 @@ Right.
 Okay. This isn't on the air.
 
 [02:57:19] Art Bell:  
-Yes, it is on the air. Okay. You asked me if I understood cyborgs having human brains, human brains having cyborgs.
+Yes, it is on the air.
+
+[02:57:22] Caller 63 (Bill):  
+Okay.
+
+[02:57:23] Art Bell:  
+You asked me if I understood cyborgs having human brains, human brains having cyborgs.
 
 [02:57:27] Caller 63 (Bill):  
-No, they were talking about that on the show.
+No, they were- they were talking about that on the show.
 
 [02:57:29] Art Bell:  
 Well, I didn't see the show, so.

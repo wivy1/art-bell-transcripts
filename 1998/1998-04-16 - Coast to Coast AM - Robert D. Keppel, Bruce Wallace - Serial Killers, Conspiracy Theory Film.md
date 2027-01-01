@@ -440,7 +440,19 @@ Go ahead.
 Nevertheless, it doesn't matter. A colonel. A colonel, what?
 
 [00:23:21] Bruce Wallace:  
-A colonel was at a party at a friend's house of mine down in Newport Beach, with his sisters, and they were talking about how these drug flights were coming into the airbase here, and he said he was going to go public with it, and he was telling a friend of mine that's an insider on this whole Phoenix thing, this, and other people there, and then he, shortly after that, he was dead. And so the way they clean it up, the CIA cleans it up by saying that he was, you know, making an unauthorized use of aircraft, and they say so he went out killed himself because he got caught using airplanes he shouldn't have been. Ridiculous.
+A colonel was at a party at a friend's house of mine down in Newport Beach, with his sisters, and they were talking about how these drug flights were coming into the airbase here.
+
+[00:23:42] Art Bell:  
+Mm-hmm.
+
+[00:23:42] Bruce Wallace:  
+And he said he was going to go public with it.
+
+[00:23:46] Art Bell:  
+Mm-hmm.
+
+[00:23:47] Bruce Wallace:  
+And he- he was telling a friend of mine that's an insider on this whole Phoenix thing, this, and other people there, and then he, shortly after that, he was dead. And so the way they clean it up, the CIA cleans it up by saying that he was, you know, making an unauthorized use of aircraft, and they say so he went out killed himself because he got caught using airplanes he shouldn't have been. Ridiculous.
 
 [00:24:27] Art Bell:  
 Does it get to the point for you where just about everything you think of everything as a conspiracy, or would you suggest that everything virtually is?

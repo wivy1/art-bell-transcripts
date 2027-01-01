@@ -152,7 +152,7 @@ Uh-huh.
 [00:13:44] Art Bell:  
 Okay. All right. All right. Thank you so much, Mrs. Price.
 
-[00:13:49] Janice Price:  
+[00:13:47] Janice Price:  
 Thank you.
 
 [00:13:49] Brixon Price:  

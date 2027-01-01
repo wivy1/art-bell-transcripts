@@ -223,10 +223,10 @@ Hello.
 Yes. Hi.
 
 [00:15:21] Caller 4 (Melissa):  
-Oh hi. My prediction is.
+Oh hi. My prediction is that-
 
 [00:15:24] Art Bell:  
-What first? What is your name?
+What- First, what is your name?
 
 [00:15:26] Caller 4 (Melissa):  
 Melissa.
@@ -1336,13 +1336,13 @@ Yeah, absolutely. And I, you know, I think his days are numbered.
 He would probably have to feel about the same way after what's just happened, and yeah, I agree with you.
 
 [00:54:04] Caller 20 (Jeff):  
-Yeah, and I think for Al Qaeda to do that would be their logical next step. I mean, they're right in the backyard of.
+Yeah, and I think for Al Qaeda to do that would be their logical next step. I mean, they're, they're right in, they're right in the backyard of-
 
 [00:54:11] Art Bell:  
-Yep, yep, they're much more integral of the Pakistani government.
+Yep, yep, they're much more in control of that.
 
-[00:54:14] Caller 20 (Jeff):  
-They're right there.
+[00:54:13] Caller 20 (Jeff):  
+the Pakistani government. They're right there.
 
 [00:54:14] Art Bell:  
 I don't, I sure don't want to think of Al Qaeda as getting stronger, though. I appreciate your call very much. I hope you're wrong, and worry that you may be right. The United States, and certainly, you cannot blame President Bush for this. He acted exactly as he should have. I said very clearly that the United States was not at war with Islam; that we were at war with Al Qaeda and with terrorists, and we were very careful to draw that distinction. And there is a very real danger that Al Qaeda's war will be thought of as the war of Islam, and then of course it would be a very different situation. So it's a very thin little line that we're walking politically in this whole thing. I mean, a very thin little line. And so I hope he's wrong. But if Al Qaeda should get stronger because of a general acceptance in Islam, then we really will have a fight on our hands, won't we? East of the Rockies, you're on the air. Hello,
@@ -2182,7 +2182,7 @@ Oh, oh, definitely. I think we're. Yeah, I think we are in a depression. I think
 Well, listen. Technically, from an economic point of view, actually, I don't think we're even technically in a recession anymore. The market is 10,400 and something or another. You know, the Nasdaq appears to be recovering up over 2,000 and holding and.
 
 [01:28:31] Caller 29 (Jude):  
-I know all that sounds good, but you know what? You know what, Art? You gotta be around. I think that you know, like where you're at and you're doing real good. I mean, I'm saying real, real good, but you're doing good. You know that. And there are people to do that, but you got see. You know, like I'm a social worker, so I see a whole lot of stuff.
+I know all that sounds good, but you know what? You know what, Art? You gotta be, you gotta be around. I think that you know, like where you're at and you're doing real good. I mean, I'm saying real, real good, but you're doing good. You know that. And there are people to do that, but you got see. You know, like I'm a social worker, so I see a whole lot of stuff.
 
 [01:28:52] Art Bell:  
 Yeah.
@@ -2287,10 +2287,10 @@ Yeah.
 But I think this one's going to be good for the people of Boston. I think the curse of the Bambino will finally be lifted.
 
 [01:32:30] Art Bell:  
-Of the.
+Of the cur-
 
 [01:32:31] Caller 31:  
-They'll win the World Series.
+And they'll win the World Series.
 
 [01:32:32] Art Bell:  
 Oh, really?
@@ -2629,7 +2629,13 @@ I'm calling from 960 WELI, out of New Haven, Connecticut.
 Very good, sir.
 
 [01:48:23] Caller 36:  
-Okay. Now this was a premonition I had two nights ago. It was a dream. Okay. I woke up and I usually get the Daily News newspaper, and it was dated April 13th, 2004, and the full-page cover story read, "Legendary Radio."
+Okay. Now this was a premonition I had two nights ago. It was a dream. Okay. I woke up and I usually get the Daily News newspaper, and it was dated April 13th, 2004.
+
+[01:48:37] Art Bell:  
+Huh.
+
+[01:48:37] Caller 36:  
+And the full-page cover story read, "Legendary Radio."
 
 [01:48:42] Unknown Speaker 1 (recording):  
 First-time callers, area code 775-727-1222.
@@ -2677,10 +2683,10 @@ Heat to electricity.
 Just background heat from the air. Well, like in Hawaii, we are seventy eighty degrees. It would make its surroundings colder and make the equivalent amount of electricity.
 
 [01:50:31] Art Bell:  
-So, a perpetual motion machine or toy,
+So, a perpetual motion machine or toy, or-
 
 [01:50:37] Caller 37 (Charlie):  
-Yeah, the second kind where you don't gain from nowhere; you just don't lose.
+Yeah, of the second kind where you don't gain from nowhere; you just don't lose.
 
 [01:50:42] Art Bell:  
 You know, free energy, in other words.
@@ -2923,7 +2929,7 @@ Okay, got it.
 Thank you.
 
 [01:59:42] Art Bell:  
-Why are you predicting this?
+Why, why are you predicting this?
 
 [01:59:45] Caller 41 (Matt):  
 Well, it's been getting lower and lower every year, and it's just it's gonna happen this year. I just know it.
@@ -3304,7 +3310,13 @@ This is wonderful as in I'm a small person in a big world, and I kind of wrote s
 Do the wild thing at 775-727-1295.
 
 [02:18:44] Caller 47 (Britta):  
-And so I just wanted to do something a little different in not predicting earthquakes and things like that, but predicting that.
+And so I just wanted to do something a little different in not predicting earthquakes and things like that,
+
+[02:18:52] Art Bell:  
+All right.
+
+[02:18:52] Caller 47 (Britta):  
+but predicting that-
 
 [02:18:54] Art Bell:  
 Yes.

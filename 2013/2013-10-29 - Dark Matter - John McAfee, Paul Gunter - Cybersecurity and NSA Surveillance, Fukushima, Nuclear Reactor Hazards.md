@@ -127,7 +127,25 @@ The Guatemalans want a seaport. They don't have one. Belize would like to give t
 All right. So now you're back home. I do want to ask this. You, I know you had a home down there. You probably had a lot of money in the bank. You probably had. Well, I don't know what you had down there, but a lot, I'm sure, had. When you went to Belize, did you think that you were going to Belize to live, you know, forevermore, or at least,
 
 [00:16:56] John McAfee:  
-You know, actually, I did. You know, I was at the age I thought retiring, settling down, and enjoying life, and a, in a warm, sunny place would be fantastic. So I had all of my assets there. I had houses and condos, and it was foolish. Again, old men sometimes turned foolish, no matter how intelligent they appear to be.
+You know, actually, I did. You know, I was at the age I thought retiring, settling down, and enjoying life,
+
+[00:17:01] Art Bell:  
+Sure.
+
+[00:17:02] John McAfee:  
+In a, in a-
+
+[00:17:02] Art Bell:  
+Sure.
+
+[00:17:03] John McAfee:  
+In a warm, sunny place would be, would be fantastic. So I had all of my assets there. I had houses and condos, and-
+
+[00:17:11] Art Bell:  
+Oh, my.
+
+[00:17:11] John McAfee:  
+It was, it was foolish. Again, old men sometimes turn foolish, no matter how intelligent they appear to be.
 
 [00:17:18] Art Bell:  
 Is all that lost?
@@ -169,7 +187,7 @@ You know, I really don't. You know, by the way, the assaults on rich foreigners 
 Okay. Let's. But I guess your attitude at that point was: look, they want me. They've already come after me. Any excuse at all to get me is what they will use. And so when you found out they wanted to question you, it was: hey, I'm out of here, or I'm toast. Kind of, right?
 
 [00:19:24] John McAfee:  
-That was it, and I truly believe that. I believe that to this day that I would definitely have been toast. I'm not toast. They would have put me in a prison and renewed the questioning order, you know, indefinitely,
+That was it, and I truly believe that. I believe that to this day that I would definitely have been toast. I'm not toast. They would have put me in a prison and renewed, renewed the questioning order, you know, indefinitely,
 
 [00:19:37] Art Bell:  
 Again and again. All right,
@@ -241,7 +259,7 @@ Right?
 It'll get out there,
 
 [00:24:06] John McAfee:  
-Right? I think it's needed. I mean, it annoys me to think that everything that I do, everywhere that I go, even in the privacy of my home, perhaps, that someone could be watching me. I mean, that simply is not a pleasant situation for the American citizen to be in, and we're all in that situation.
+Right. But I think, I think it's needed. I mean, it annoys me to think that everything that I do, everywhere that I go, even in the privacy of my home, perhaps, that someone could be watching me. I mean, that simply is not a pleasant situation for the American citizen to be in, and we're all in that situation.
 
 [00:24:28] Art Bell:  
 Well, we are, and in fact, is it not possible, John, to remotely turn on cameras, perhaps in computers, perhaps in telephones, or whatever? In other words, are our gadgets possibly our enemies?
@@ -379,13 +397,19 @@ Well, you know, possibly it's not. It's not a job I would take, though. It's. It
 You mentioned the architecture. It's my understanding the site downloads a very great deal of information to you, which is a bulky, difficult thing to do, particularly with a lot of people's Wi-Fi connections or whatever. It just doesn't work very well.
 
 [00:35:15] John McAfee:  
-No, it's absurd. It's like trying to force the ocean to empty itself through a one-inch drain pipe. It just simply can't happen. And it didn't have to be that way. They did that so that the processing, in other words, the you needed fewer computers on the government server side to do the work because they're using your computer to do work. But-
+No, it's absurd. It's like trying to force the ocean to empty itself through a one-inch drain pipe. It just simply can't happen. And it didn't have to be that way. They did that so that the processing, in other words, the you needed fewer computers on the government server side to do the work because they're using
+
+[00:35:35] Art Bell:  
+Right.
+
+[00:35:35] John McAfee:  
+Your computer to do work. But-
 
 [00:35:37] Art Bell:  
 Right.
 
 [00:35:37] John McAfee:  
-But that's a tiny savings compared to the tremendous loss that you get by having all the data transfer. It's actually called a denial of service attack when a system is flooded with so many requests that it cannot respond, and it's doing it to itself. It's very bizarre.
+But that's a, that's a tiny savings compared to the tremendous loss that you get by having all the data transfer. It's actually called a denial of service attack when a system is flooded with so many requests that it cannot respond, and it's doing it to itself. It's very bizarre.
 
 [00:35:57] Art Bell:  
 Is it? By the way, is it being helped? Do you know offhand? In other words, is there an external denial of service attack going on, in concert with the poor coding that has happened that's causing this?
@@ -743,16 +767,40 @@ And it's leaning. And they've been and Tokyo Electric Power Company's gone in th
 Yes, if that hits the ground and these rods are exposed and they're burning, what does that mean for Japan? And what does that mean for the world?
 
 [01:27:45] Paul Gunter:  
-It you know it's all going to be a matter of which way the wind is blowing at that point. Well,
+It you know it's all going to be a matter of which way the wind is blowing at that point. And, and, and also again-
 
 [01:27:51] Art Bell:  
-Well, this would be ongoing for a long time, right? Be ongoing for a long time. So the winds would blow one way, and then they'd blow another, and then another.
+Well, well, this would be ongoing for a long time, right?
+
+[01:27:54] Paul Gunter:  
+It- and, and, and this entire- this-
+
+[01:27:54] Art Bell:  
+Be ongoing for a long time. So the-
+
+[01:27:57] Paul Gunter:  
+Yeah.
+
+[01:27:57] Art Bell:  
+The winds would blow one way, and then they'd blow another,
+
+[01:27:59] Paul Gunter:  
+That's correct.
+
+[01:28:00] Art Bell:  
+And then another.
 
 [01:28:01] Paul Gunter:  
-That's correct. That's correct. And so, it and something like this could burn for a very long time.
+That's correct.
+
+[01:28:01] Art Bell:  
+Yes.
+
+[01:28:03] Paul Gunter:  
+And so, it- and, and something like this could burn for a very long time.
 
 [01:28:09] Art Bell:  
-My point.
+My point. Yes.
 
 [01:28:10] Paul Gunter:  
 I mean, it could be permanent.
@@ -761,7 +809,7 @@ I mean, it could be permanent.
 Yes.
 
 [01:28:13] Paul Gunter:  
-And-
+And s- something-
 
 [01:28:14] Art Bell:  
 Permanent, as in hundreds or thousands of years.
@@ -991,7 +1039,13 @@ And then the water begins to build up behind the dam,
 Sure.
 
 [02:07:56] Paul Gunter:  
-Which happens to be the Fukushima site, and the ground becomes more and more saturated,
+Which happens to be the Fukushima site,
+
+[02:08:00] Art Bell:  
+Mm-hmm.
+
+[02:08:00] Paul Gunter:  
+And the ground becomes more and more saturated,
 
 [02:08:04] Art Bell:  
 Right?

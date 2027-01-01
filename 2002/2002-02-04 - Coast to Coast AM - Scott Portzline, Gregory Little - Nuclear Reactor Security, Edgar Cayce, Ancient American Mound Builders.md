@@ -610,7 +610,13 @@ According to Cayce, they were built to align with the stars and to point to spec
 I do.
 
 [00:37:44] Gregory Little:  
-Yes, you watch. I see you watch very, very carefully.
+Yes.
+
+[00:37:44] Art Bell:  
+You wa- I see you watch very, very carefully.
+
+[00:37:47] Gregory Little:  
+Mm-hmm.
 
 [00:37:47] Art Bell:  
 Yes, Graham is going to be on.
@@ -817,7 +823,13 @@ That's right. Actually, if radio and television waves were visible, it would be 
 Yeah, we'd be actually we'd be in we'd be blind.
 
 [00:53:27] Art Bell:  
-Yeah, we'd be blind. Lights all around us. That's exactly right.
+Yeah, we'd be blind.
+
+[00:53:27] Gregory Little:  
+'Cause all we'd see are lights all around us.
+
+[00:53:29] Art Bell:  
+That- that's exactly right. Yes.
 
 [00:53:30] Gregory Little:  
 But anyway, I believe that the electromagnetic energy spectrum is the reality spectrum, and I believe I know that we are close to in the middle of it. And about 5% of the physical world and the light within the physical world rests in the visible light range, and the 95% outside of it, I think, represents the two spiritual realms, higher and lower, on the far end of one end going up to cosmic rays and what I like to call stellar nurseries, where stars are born and actually energy appears to be created. I think that is heaven, and the other end where energy comes to a complete standstill, I believe that is hell. And energy would come to a complete standstill when actually in a black hole. Theoretically.
@@ -1030,7 +1042,13 @@ It is, isn't it? It's quite paradoxical. It's like I can I have been in situatio
 How long did you work in prisons?
 
 [01:05:30] Gregory Little:  
-Well, I still do. I have programs within prisons in 42 different states, and I've been in the prison system.
+Well, I still do. I have programs within prisons in 42 different states,
+
+[01:05:35] Art Bell:  
+Yeah.
+
+[01:05:35] Gregory Little:  
+And I've been in the prison system-
 
 [01:05:36] Art Bell:  
 Is that how you began doing work in prisons, or
@@ -1290,19 +1308,34 @@ All right.
 [01:17:12] Caller 2 (J.C.):  
 Tell me honestly, can you match the new revelation?
 
-[01:17:14] Art Bell:  
-Hey, J.C. Take a breath.
+[01:17:14] Gregory Little:  
+Hey, J.C.
+
+[01:17:15] Caller 2 (J.C.):  
+No!
+
+[01:17:15] Art Bell:  
+J.C.?
+
+[01:17:16] Gregory Little:  
+J.C.?
+
+[01:17:17] Art Bell:  
+Take a breath.
 
 [01:17:18] Caller 2 (J.C.):  
 I don't want to talk to this man.
 
 [01:17:19] Art Bell:  
-Take a breath, J.C. You don't sound very happy.
+Take a breath, J.C.
+
+[01:17:19] Gregory Little:  
+You don't sound very happy.
 
 [01:17:23] Caller 2 (J.C.):  
 I am happy. I walk in the rhythm of victory.
 
-[01:17:25] Art Bell:  
+[01:17:25] Gregory Little:  
 But you don't sound very happy.
 
 [01:17:27] Caller 2 (J.C.):  
@@ -1948,9 +1981,15 @@ It's like a glow.
 Right.
 
 [01:42:01] Caller 8 (Pat):  
-I guess I call it a light bulb because it just goes poof poof. But the other interesting thing, remember when Cayce talked about the grooves?
+I guess I called it a light bulb because it just goes poof poof.
 
-[01:42:09] Art Bell:  
+[01:42:04] Gregory Little:  
+Okay.
+
+[01:42:05] Caller 8 (Pat):  
+But the other interesting thing, remember when Cayce talked about the grooves?
+
+[01:42:09] Gregory Little:  
 Yes.
 
 [01:42:10] Caller 8 (Pat):  
@@ -2002,19 +2041,43 @@ I think it's somewhere in Jeremiah. So that would basically back up everything y
 Well, if it if it's if it is in Jeremiah, I can't recall, but there's not much.
 
 [01:43:18] Caller 9:  
-No, it's only like three or four verses. It basically says there were great cities and the cities were destroyed.
+No, it's only like three or four verses.
+
+[01:43:20] Gregory Little:  
+Yeah.
+
+[01:43:20] Caller 9:  
+It basically says there were great cities
+
+[01:43:22] Gregory Little:  
+Oh yeah, okay.
+
+[01:43:23] Caller 9:  
+And the cities were destroyed. And-
 
 [01:43:24] Gregory Little:  
 You're talking about Adam and Eve being at roughly 4,000 BC, right?
 
 [01:43:28] Caller 9:  
-Right. Yes. And it says that the earth was filled with violence and everybody was destroyed. Not one single person survived. And then first chapter of Genesis opens up with the planet covered with water.
+Right. Yes.
+
+[01:43:29] Gregory Little:  
+Okay.
+
+[01:43:29] Caller 9:  
+And it says that the earth was filled with violence and everybody was destroyed. Not one single person survived.
+
+[01:43:36] Gregory Little:  
+Mm-hmm.
+
+[01:43:36] Caller 9:  
+And then first chapter of Genesis opens up with the planet covered with water.
 
 [01:43:41] Gregory Little:  
-Yeah,
+Yeah. And s-
 
 [01:43:41] Caller 9:  
-And so I mean, you know, the Bible's not going to brag about an evil civilization. You're not going to brag about a perverted uncle in your family tree.
+So I mean, you know, the Bible's not going to brag about an evil civilization. You're not going to brag about a perverted uncle in your family tree.
 
 [01:43:49] Art Bell:  
 Well, I might, depending on what the perversion was.

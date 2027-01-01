@@ -721,10 +721,16 @@ So you're sure-
 He, on his own code, on his own website, says none of the things that I have here from Moby Dick or War and Peace have any mathematical meaning whatsoever. That's in very small print, and people don't recognize that what they're seeing is, in fact, the real hoax.
 
 [01:15:04] Art Bell:  
-So you're-
+So, so you're-
 
 [01:15:05] Michael Drosnin:  
-Someone pretending that the code is not real when it actually is.
+Someone pretending that the code is not real
+
+[01:15:09] Art Bell:  
+Right.
+
+[01:15:09] Michael Drosnin:  
+When it actually is.
 
 [01:15:10] Art Bell:  
 So you're intellectually totally satisfied the code only appears in the Bible?
@@ -829,16 +835,16 @@ Right.
 And now this computer code in the Bible forces even people like me, who are completely secular, to face the same paradox, ask the same question: If the future is known, how can it be changed? And the answer is in both cases the same. Every possible future is known, but what we do using our free will determines what actually happens. It's up to us, and the answer, I think, does not lie in prayer, but in rolling up our sleeves and doing the hard job necessary: save our world because we're not puppets, and I think whether you're religious or secular, you can easily come to the conclusion that even if you believe there is some higher being who created us, he did not intend for us to be puppets. He intended for us to save ourselves, or not.
 
 [01:20:50] Art Bell:  
-Or not. You know, I'm kind of like you.
+Or not, or not. You know, I'm kind of like you, Michael. I'm, I'm -
 
 [01:20:53] Michael Drosnin:  
-It is our choice.
+This is our choice.
 
 [01:20:54] Art Bell:  
 I'm not very -
 
 [01:20:55] Michael Drosnin:  
-We decide. Now, some people ask me when I tell them the dangers ahead. When I, they say, ask the question: Where is the good news? And I said, the good news is that some intelligence reached across time, cared enough about us to leave us the information that we would need in order to survive. But the Bible code is not like the Bible itself. It doesn't contain any threat of divine punishment or any promise of divine salvation. It is simply information, and it's up to us how we use it. And if we use it intelligently, then yes, of course we will survive. And I believe we will use it intelligently. I have, as I said, if not faith in God, that remains a mystery to me. Great faith in mankind, and I do believe we will survive.
+We, we decide. Now, some people ask me when I tell them the dangers ahead. When I, they say, ask the question: Where is the good news? And I said, the good news is that some intelligence reached across time, cared enough about us to leave us the information that we would need in order to survive. But the Bible code is not like the Bible itself. It doesn't contain any threat of divine punishment or any promise of divine salvation. It is simply information, and it's up to us how we use it. And if we use it intelligently, then yes, of course we will survive. And I believe we will use it intelligently. I have, as I said, if not faith in God, that remains a mystery to me. Great faith in mankind, and I do believe we will survive.
 
 [01:22:13] Art Bell:  
 Michael, I'm like you. I'm not very religious, particularly not at all. And I don't know about God. I hope there's a God, but I'm sort of there, you know. I hope there's a God. I have to be able to lay my hands on things to believe them, and I guess that's kind of like a reporter in a way. Anyway, you mentioned prayer, and there are these studies going on at Princeton about human consciousness. There are these studies going on, these scientific studies, double-blind studies about prayer, where people, you know, prayed for seem to do better than the people who aren't prayed for. And so, I wonder if you've looked into that at all.
@@ -2036,16 +2042,19 @@ Michael Drosnin, I heard you last week on NPR. You were great. I really want to 
 Thank you.
 
 [02:39:26] Caller 8 (Richard):  
-Sure. My two questions are: the hair clippings that were taken from Howard every time he had a haircut every five years or so. Is it possible that he could be cloned?
+Sure. My two questions are: the hair clippings that were taken from Howard every time he had a haircut every five years or so. Is it possible that he could be cloned? Okay, and, and the other question is -
 
-[02:39:37] Michael Drosnin:  
-Okay.
-
-[02:39:37] Caller 8 (Richard):  
-And the other point is -
+[02:39:38] Art Bell:  
+Okay, that's one.
 
 [02:39:40] Michael Drosnin:  
-What? What? What a horrifying idea this is. You know, you are overestimating the number of times Howard Hughes had a haircut.
+What? What? What a horrifying idea this is.
+
+[02:39:42] Caller 8 (Richard):  
+Oh, well, you know, he had, he, he -
+
+[02:39:44] Michael Drosnin:  
+In fact, you are overestimating the number of times Howard Hughes had a haircut.
 
 [02:39:50] Caller 8 (Richard):  
 Yeah.

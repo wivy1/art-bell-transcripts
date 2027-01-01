@@ -305,10 +305,10 @@ Well, no. If I had, then I would have heard of him.
 Well, that's true. But this guy, and you're right, Art. But this guy, if you've ever seen him or ever heard of him, this guy is the real thing. He's had specials on ABC and the Learning Channel.
 
 [00:20:35] Art Bell:  
-Hold on. The real thing. You mean a really good magician, or you mean really performing real magic? What do you mean?
+Hold on. The real thing. You mean a really good magician, or you mean really performing real magic? What do you mean? Really perform-
 
-[00:20:45] Caller 4:  
-Really performing. Really performing real spontaneous.
+[00:20:46] Caller 4:  
+Really performing real spontaneous-
 
 [00:20:50] Art Bell:  
 Okay, but he calls himself a magician, right?
@@ -1403,7 +1403,25 @@ Yeah.
 You know. But there to be funny about.
 
 [00:58:52] Art Bell:  
-But well, yeah, but you know, life does go on, and humor is an incredibly important part of living life. It really is, and it can't disappear forever. And if it does, then they really have won. Right. If we have lost our sense of humor forever, then yeah, they've won, and we've really lost something very important because life without humor, boy, I don't know.
+But well, yeah, but you know, life does go on,
+
+[00:58:55] Leland Gregory:  
+Right.
+
+[00:58:55] Art Bell:  
+And humor is an incredibly important part of living life.
+
+[00:59:01] Leland Gregory:  
+Mm-hmm.
+
+[00:59:01] Art Bell:  
+It really is, and- and it can't disappear forever. And if it does, then they really have won.
+
+[00:59:08] Leland Gregory:  
+Right.
+
+[00:59:08] Art Bell:  
+If we have lost our sense of humor forever, then yeah, they've won, and we've really lost something very important because life without humor, boy, I don't know.
 
 [00:59:20] Leland Gregory:  
 Yeah, and America, you know, just think about it. We our whole society is based on humor. When we beat the English, we made up songs. I know it was just when Kennedy got assassinated. It was a while, but people start. You know, you, you gotta...
@@ -1628,13 +1646,25 @@ She just wanted to make sure it was not against the law. She wouldn't want her s
 Yeah, then there's problems. Oh, brother!
 
 [01:06:26] Leland Gregory:  
-But yeah, I've had calls like that from other people saying, "Is it okay for a man to dress like a woman at work?" You know, they'll call 911. They'll say something's wrong with my penis. Do you know suggestions?
+But yeah, I've had calls like that from other people saying, "Is it okay for a man to dress like a woman at work?" You know, they'll call 911. They'll say something's wrong with my penis. Do you- do you have any
+
+[01:06:37] Art Bell:  
+No.
+
+[01:06:38] Leland Gregory:  
+Suggestions?
 
 [01:06:38] Art Bell:  
 No.
 
 [01:06:39] Leland Gregory:  
-Oh yeah, really bizarre stuff. I had one of my favorite calls from the new book, which is What's the Number for 911 Again? Is a guy calls, and the operator says 911. What's your emergency? He said, "You got to help me. I've been shot." And she said, "I'm sorry. You said you were shot." He said, "Yeah, I've been shot. I've been shot." She said, "Now calm down. Tell me how many times were you shot?" He said, "Oh, this is the first time."
+Oh yeah.
+
+[01:06:40] Art Bell:  
+Really?
+
+[01:06:41] Leland Gregory:  
+Bizarre stuff. I had one of my favorite calls from the new book, which is What's the Number for 911 Again? Is a guy calls, and the operator says 911. What's your emergency? He said, "You got to help me. I've been shot." And she said, "I'm sorry. You said you were shot." He said, "Yeah, I've been shot. I've been shot." She said, "Now calm down. Tell me how many times were you shot?" He said, "Oh, this is the first time."
 
 [01:07:06] Art Bell:  
 All right, this is going to be. I'm going back here for a second.
@@ -1775,13 +1805,19 @@ So when you order, please order with caution. We don't want anyone saying, "Here
 All right. Well, let's get it out. How do they order this uncensored? A lot of people are going to want the uncensored one. How do they get that?
 
 [01:10:56] Leland Gregory:  
-They can get it two ways. They can get it through our website at `wacky911.com`, or they can order it through our toll-free number at 1-800-617-7792. Okay. And just wanted to mention that since I was in New York on September 11th, that 10% of all the profits from both the website and any orders taken over the toll-free are going to the 911 Disaster Relief Fund, which goes immediately to the families of the firefighters and police. So you don't have to make a donation. You know, we're not asking people to do anything. But as soon as you buy any CD, any book, and that's not just the 911. It's any of my books that I've written that are included on the website. Anything you order over the toll-free number, we automatically donate 10% to the 911 Disaster Relief Fund.
+They can get it two ways. They can get it through our website at `wacky911.com`, or they can order it through our toll-free number at 1-800-617-7792.
+
+[01:11:13] Art Bell:  
+Okay.
+
+[01:11:13] Leland Gregory:  
+And just wanted to mention that since I was in New York on September 11th, that 10% of all the profits from both the website and any orders taken over the toll-free are going to the 911 Disaster Relief Fund, which goes immediately to the families of the firefighters and police. So you don't have to make a donation. You know, we're not asking people to do anything. But as soon as you buy any CD, any book, and that's not just the 911. It's any of my books that I've written that are included on the website. Anything you order over the toll-free number, we automatically donate 10% to the 911 Disaster Relief Fund.
 
 [01:11:55] Art Bell:  
-That's really nice. And there was a big brouhaha about it, and then they finally came out and announced, yes, it's all-all the money is going to go directly where you wanted it to go. Right. You know,
+That's really nice. And there was a big brouhaha about it, and then they finally came out and announced, yes, it's all-all the money is going to go directly where you wanted it to go, and that's a good thing.
 
 [01:12:05] Leland Gregory:  
-I don't want any fat cat siphoning off. You know, thinking, oh, this is a great way of making money.
+Right. You know, I don't want any fat cat siphoning off. You know, thinking, oh, this is a great way of making money.
 
 [01:12:11] Art Bell:  
 Yeah.
@@ -2123,16 +2159,16 @@ Ah,
 And they're all available through the Freedom of Information Act. But unfortunately, in order to obtain them, you have to say you have to submit a form and say I want the this call that came in on this date through this communication center at this time from this time to this time.
 
 [01:20:47] Art Bell:  
-So then that must mean that you how do you get that information? Most people wouldn't have it unless you're dealing directly with a dispatcher, right?
+So then that must mean that you how do you get that information? Most people wouldn't have it unless you're dealing directly with a dispatcher.
 
 [01:20:56] Leland Gregory:  
-You have to have someone on the inside.
+Right. You have to have someone on the inside.
 
 [01:20:58] Art Bell:  
 So you've got a lot of inside contacts.
 
 [01:21:00] Leland Gregory:  
-Contacts. Yes, I do. My own personal 911 Deep Throat.
+Yes, I do. My own personal 911 Deep Throat.
 
 [01:21:04] Art Bell:  
 All right. Here comes Here Kitty Kitty, whatever that is.
@@ -3856,13 +3892,19 @@ Right.
 So, it's a weird, strange world out there today.
 
 [02:01:28] Leland Gregory:  
-Very very odd. And hopefully we're tapping into it, you and I.
+Very very odd.
+
+[02:01:29] Art Bell:  
+It- it really is.
+
+[02:01:29] Leland Gregory:  
+And hopefully we're tapping into it, you and I.
 
 [02:01:31] Art Bell:  
-I guess, or they're tapping into us.
+I guess, or they're tapping into us. I don't know.
 
 [02:01:34] Leland Gregory:  
-I don't know. Well, there you go.
+Exac- well, there you go.
 
 [02:01:36] Art Bell:  
 Yeah. All right. Gee, I've got Black Magic. I've got Locked In Assault. What's Assault with batteries?

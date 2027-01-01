@@ -623,10 +623,28 @@ Um, how did you find this psychic ability in yourself, Jeffrey?
 It actually started. It was kind of comical. I was probably about six years old at the time, and my I had gotten in trouble, and I was looking at my mom. And I remember sitting in the room, and I was in the living room. My mother was like going into this whole thing about what I did and what I shouldn't have done. And I looked at my mother very candidly and said to my mother, "By the way, your grandmother is standing in the room, and she's telling me you did this, this, and this when you were my age. Why are you punishing me? You didn't get punished." And she just looked at me like with a real profound, more, you know, profound look, and kind of looked at me and just ignored it. And of course, I ended up getting in trouble. It didn't do me any good, but that was like the instance where it started. And all through childhood, I had all these different instances where you know you talk about imaginary friends. Well, I didn't really have imaginary friends. I had
 
 [00:54:38] Art Bell:  
-All right. I'm going to ask a couple of stupid questions, Jeffrey. For one, when you saw your grandmother, was she as much in the flesh and blood as everybody else in the room? Was she somewhat translucent? Was she just something that occurred in your mind? In other words, what form? How do you see these people? These dead people?
+All right. I- I'm going to ask a couple of stupid questions, Jeffrey.
+
+[00:54:41] Jeffrey Wands:  
+Yeah.
+
+[00:54:41] Art Bell:  
+For one, when you saw your grandmother, was she as much in the flesh and blood as everybody else in the room? Was she somewhat translucent? Was she just something that occurred in your mind? In other words,
+
+[00:54:54] Jeffrey Wands:  
+What form?
+
+[00:54:54] Art Bell:  
+How do- how do you see these people? These dead people?
 
 [00:54:57] Jeffrey Wands:  
-When I saw her, she was coming through where she was translucent, where I could see her in the room, and I could look through her. I've had other instances where we've had full where I'll see a full apparition, where I will actually see a person in full form.
+When I saw her, she was coming through where she was translucent, where I could see her in the room, and I could look through her.
+
+[00:55:05] Art Bell:  
+So-
+
+[00:55:05] Jeffrey Wands:  
+I've had other instances where we've had full where I'll see a full apparition, where I will actually see a person in full form.
 
 [00:55:11] Art Bell:  
 I would think - you said you were six?
@@ -1747,7 +1765,7 @@ Oh, I think there's plenty. I mean, I did part of my degree was in hospital admi
 Right. Exactly right. All right. West of the Rockies, you're on the air with Jeffrey Wands. Hello.
 
 [02:31:09] Caller 22:  
-Hi. Good morning. I was just wondering if our grief for our loved ones that have died can keep them enmeshed here.
+Hi. Hi, good morning. I was just wondering if our grief for our loved ones that have died can keep them enmeshed here.
 
 [02:31:19] Jeffrey Wands:  
 Oh, absolutely. I mean, I tell people it's so so important. Before you even get to anyone like myself, you have to go through a grief process, and until you've gone through that loss, I mean, the one great thing that I think that's really happened in the last, you know, 20 years or so, you have so many opportunities to go to groups. There are, you know, forever family. There are groups from hospitals and local organizations that help you deal with the grief process. And I tell people you have to go through an element of either talking to your priest, or your rabbi, or a counselor before you even get to that point because that will hold the, you know, the departed ones up.
@@ -1810,10 +1828,10 @@ I've never heard that before. So that's new one on me.
 Well, see, a lot of people will point out the teaching, but the thing is, they don't study it more. And for people, I suppose, on the one hand, if this encourages somebody to commit suicide, it's a bad thing for me to mention it. But a lot of people out there experience a lot of grief and fear after a loved one dies. That does not necessarily apply. And so that's why I thought I should mention it, especially since it sounds like that's very much what you found when you've been communicating with people who have died.
 
 [02:36:57] Jeffrey Wands:  
-Very much so.
+Very much, very much so.
 
 [02:36:58] Caller 23 (John):  
-The one who did it out of spite.
+That it's the one who did it out of spite, where there's a problem.
 
 [02:37:00] Art Bell:  
 Yeah, that's a good point. It does sound like that's exactly what Jeffrey's found.

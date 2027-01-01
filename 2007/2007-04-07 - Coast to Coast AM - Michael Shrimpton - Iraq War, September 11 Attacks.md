@@ -215,10 +215,16 @@ Okay.
 Okay. I'm in Florida. It's supposed to be like 44 degrees tomorrow. We've got freeze warnings a little bit north of here. I just talked to my mom in Central Texas. She's got an inch and a half of snow on the ground. Let's hear it for global warming.
 
 [00:36:05] Art Bell:  
-Well, listen, the weather is berserk, and I'm sure you well understand that global warming doesn't necessarily mean that it's going to be hot. I know it does mean that from a global perspective, but what it really means between now and when it gets a damn hot that the ocean levels begin to rise is that we're going to have weird, unpredictable weather, and we're certainly getting it.
+Well, listen, the weather is berserk, and I'm sure you well understand that global warming doesn't necessarily mean that it's going to be hot. I know it does mean that from a global perspective, but what it really means between now and when it gets a damn hot that the ocean levels begin to rise is that we're going to have weird, unpredictable weather, and-
+
+[00:36:31] Caller 6 (Matt):  
+Yeah.
+
+[00:36:31] Art Bell:  
+And we're certainly getting it.
 
 [00:36:33] Caller 6 (Matt):  
-Yeah, Art, you have a good one.
+Yep. Art, you have a good one.
 
 [00:36:35] Art Bell:  
 You too, sir, and take care. The other thing is those agencies which do exist to report the weather are being hobbled. They're being hobbled. Let's see. There's a new. There's a new. The Commerce Department posted a new administrative order giving public communications, governing public communications. This new order covers the National Oceanic and Atmospheric Administration (NOAA), which includes the National Weather Service and the National Marine Fisheries Service. Commerce's new order will become effective in 45 days and would repeal a more liberal open science policy adopted by NOAA February 14, 2006. Although couched in rhetoric about the need for broad and open dissemination of research results and open exchange of scientific data and ideas, the new order forbids agency scientists from communicating any relevant information, even if prepared and delivered on their own time as private citizens, which has not been approved by the official chain of command, any fundamental research communication must, before the communication occurs, be submitted to and approved by the designated head of the operating unit. While the directive states that approval may not be withheld based on policy, budget, or management implications of the research, it does not define these terms and limits any appeal to within Commerce. National Weather Service employees are only allowed, as part of their routine responsibilities, to communicate information about the weather to the public, and scientists must give the Commerce Department at least two weeks advance notice of any written, oral, or audiovisual presentation prepared on their own time, if it is a matter of official interest to the department because it relates to department programs, policies, or operations. Now, basically, this means we want to have a look at anything you say before you say it, and of course, if it is anything that might alarm the public about changes in weather or climate, we want the opportunity to modify it before it goes out. West of the Rockies, you are on the air.
@@ -395,10 +401,10 @@ Of course.
 Now, to what extent President Bush was briefed in on these shipments, that is an open question. I very much doubt that he was shown satellite footage of this material going out of Iraq. Tony Blair, well, did he or did he not know that most of the WMDs had gone? My guess is he may well have done. The MI6 was certainly well aware. And if you talk to these guys, I say off the record, and I do, then yeah, of course they're so. Of course, we knew the stuff was going out, Michael. But there was no way politically either the Bush administration or the British government could tell the truth about Iraq's involvement in 9/11, and they were unable to make the case for political and intelligence reasons linking Iraq to 9/11.
 
 [01:16:58] Art Bell:  
-You have not yet explained to me, Michael, why we couldn't tell the truth about Iraq's involvement in 9/11. You go all the way back to World War Two and the Germans, but I give me a reason that I can understand why we couldn't say aloud that the country we're going to war with was responsible for an attack on America, which would make perfect
+You have not yet explained to me, Michael, why we couldn't tell the truth about Iraq's involvement in 9/11. You go all the way back to World War Two and the Germans, but I give me a reason that I can understand why we couldn't say aloud that the country we're going to war with was responsible for an attack on America, which would make perfect-
 
-[01:17:20] Michael Shrimpton:  
-Exactly.
+[01:17:19] Michael Shrimpton:  
+Yeah. Exactly, yes.
 
 [01:17:20] Art Bell:  
 Sense.

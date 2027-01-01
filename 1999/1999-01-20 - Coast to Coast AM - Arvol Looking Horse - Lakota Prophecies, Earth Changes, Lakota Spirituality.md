@@ -190,7 +190,13 @@ What, what is going to happen?
 My first statement, 1996, the World Peace and Prayer Day, I stated that "we are at the crossroads. Either we're faced with chaos, disasters, sickness, and tears from our relatives' eyes, or on the other hand, we're going to see people uniting spiritually and respecting each other's ways and cultures." So bring, give that responsibility back to the people, because as people of prayer, we are the key to the next millennium. We are who we are as caretakers of Mother Earth. That's what the that's what I believe in, and that's what this World Peace and Prayer Day is all about.
 
 [00:29:56] Art Bell:  
-There are many things happening on the earth now that I see that I am very, very worried about, and many people are worried about. Many changes going on. Our weather seems to be changing. Our environment seems to be changing. In Alaska, where the ground should be frozen, it is melting. In the Antarctic, where the ground should be frozen, big pieces of ice are falling off into the ocean. Our oceans are being poisoned by pollution, which we are dumping into them. Fish are getting sick. Humans are getting sick. There is great trouble going on with Mother Earth right now. So, are we already now in these changes? Is that what we're seeing now?
+There are many things happening on the earth now that I see that I am very, very worried about, and many people are worried about. Many changes going on. Our weather seems to be changing. Our environment seems to be changing. In Alaska, where the ground should be frozen, it is melting. In the Antarctic, where the ground should be frozen, big pieces of ice are falling off into the ocean. Our oceans are being poisoned by pollution, which we are dumping into them. Fish are getting sick. Humans are getting sick. There is great trouble going on with Mother Earth right now.
+
+[00:30:45] Arvol Looking Horse:  
+Mm-hmm.
+
+[00:30:46] Art Bell:  
+So, are we already now in these changes? Is that what we're seeing now?
 
 [00:30:51] Arvol Looking Horse:  
 Yes, we are. Yeah, we are in these changes, and that's what. We I just came back from a meeting with NASA in Albuquerque, New Mexico.
@@ -1317,11 +1323,17 @@ Yeah, because Crazy Horse never had any kids, and
 [01:59:28] Caller 13:  
 That would be a little hard to do, then, wouldn't it?
 
+[01:59:30] Arvol Looking Horse:  
+Yeah.
+
 [01:59:30] Art Bell:  
 It certainly would.
 
 [01:59:32] Caller 13:  
 Well, that part of the article we know is wrong.
+
+[01:59:34] Arvol Looking Horse:  
+Yeah-
 
 [01:59:34] Art Bell:  
 So much for that.

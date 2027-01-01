@@ -725,10 +725,10 @@ In other words, disregard every aspect of your old life.
 That's right.
 
 [00:45:58] Art Bell:  
-It's just like
+That- that's-
 
 [00:45:58] Edmund Pankau:  
-Hit the delete button, and that's it.
+It's just like hit the delete button, and that's it.
 
 [00:46:00] Art Bell:  
 That's really hard, isn't it? Government agencies specialize in doing that for people who testify in particularly nasty criminal cases against the mob and stuff like that. And they put them through a whole program, and I suppose they teach them all of these things, don't they?
@@ -2873,7 +2873,7 @@ Okay.
 All right.
 
 [02:20:56] Caller 20 (David):  
-Thanks, bud.
+Thanks a lot.
 
 [02:20:56] Art Bell:  
 Right. Take care. East of the Rockies, you're on the air with Ed Pankau. Hi.
@@ -2990,10 +2990,16 @@ Okay.
 But as far as having a new identity, there's nothing wrong with that.
 
 [02:25:41] Caller 22:  
-Okay. One final question: That are there any discreet ways to monitor if your phone is being tapped? I know that sounds a little.
+Okay. One final question, Ed. Are there any discreet ways to monitor if your phone is being tapped? I know that sounds a little paranoid.
 
 [02:25:48] Art Bell:  
-Good. Very good question. Okay.
+Good. Very good question, actually.
+
+[02:25:50] Edmund Pankau:  
+Okay.
+
+[02:25:50] Art Bell:  
+Yes.
 
 [02:25:50] Edmund Pankau:  
 Not really. A private citizen really doesn't have the technology to determine, particularly if a government agency is doing it. All these devices that supposedly light up your phone when the FBI is bugging you.
@@ -3114,6 +3120,9 @@ Yes, sir.
 
 [02:29:27] Edmund Pankau:  
 I'll be there doing a seminar next month, Greg.
+
+[02:29:28] Caller 24 (Greg):  
+Yeah, good morning, Ed.
 
 [02:29:30] Art Bell:  
 All right, you can plug your seminar. When?
@@ -3788,6 +3797,9 @@ Hi. I've got a question about. I'm a. I was adopted when I was seven years old. 
 [02:55:35] Art Bell:  
 Oh, a lot of people with that problem.
 
+[02:55:35] Edmund Pankau:  
+Yeah.
+
 [02:55:37] Edmund Pankau:  
 Well, what you need to do is to go back to the original county where you were born and get your original birth certificate. Either it's going to be in the probate or assumed name files of the county court, and if it is, it may be open, which then you can get it. Or if it's sealed, you have to go back to the judge that sealed it and said, "I'm an adult now, and I need to know my real birth parents and my real birth identity so I can check my medical history."
 
@@ -4251,7 +4263,19 @@ San Diego. Well, you're definitely west of the Rockies.
 Yes, Ed. When you go to apply at the California Department of Motor Vehicles for a driver's license, they take a thumbprint. Now, if I went in there to get another driver's license under another name, would the same thumbprint be automatically cross-referenced? Are they just passively hanging around in a database for future reference?
 
 [03:11:07] Edmund Pankau:  
-Well, if I understand you right, first off, they don't run you. They don't run that print through the FBI, it's just they get the print so they can have some identity on you. And number two, one fingerprint does not a fingerprint analysis make. They need 10 prints to do a good to do it right.
+Well, if I understand you right, first off, they don't run you. They don't run that print through the FBI, it's just they get the print so they can have some identity on you. And number two, one fingerprint does not a fingerprint analysis make.
+
+[03:11:26] Caller 36:  
+Right.
+
+[03:11:26] Edmund Pankau:  
+They need 10 prints
+
+[03:11:27] Caller 36:  
+Oh.
+
+[03:11:27] Edmund Pankau:  
+To do a good- to do it right.
 
 [03:11:29] Caller 36:  
 Right.

@@ -823,7 +823,7 @@ Who is this, Art Bell?
 I'm the only one here, sir.
 
 [00:55:56] Caller 14:  
-Okay, I'm-
+Okay, I'm call-
 
 [00:55:56] Art Bell:  
 It's got to be me.
@@ -835,7 +835,7 @@ I'm calling in regards to the-
 Turn your radio off, please. That's number one.
 
 [00:56:03] Caller 14:  
-Calling in regards to so many people having more than one wife.
+I'm calling in regards to so many people- so many people having more than one wife.
 
 [00:56:08] Art Bell:  
 Yes.

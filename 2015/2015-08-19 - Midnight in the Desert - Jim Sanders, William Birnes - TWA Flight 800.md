@@ -464,9 +464,9 @@ All right. So, how solid is your proof that their mechanical failure story just 
 It's 100% solid. You have a missile going up, and unless you have a hundred geese, fat geese coming down, you've got a plane coming down. That video is in the FBI files. It was hidden there. It took me 19 years after I was told that such a thing existed to slowly gather the paperwork trail. As the FBI, when they put out thousands of pages, you know, just massive document dumps to different people, I would go through there and I slowly built my little inventory of paperwork until I finally came up with a file number where it was and exactly what they had done. They had sent it down to Quantico, Virginia, for an analysis, and it came back. You know, and have all the paperwork for that, and came back, and then it was stuck in this file. And when I filed my mandatory, got it. So now you start the story with that video out of their files, and they declare that there is no other paperwork attached to it. So we've got them cold. That's in their files. It's not if in fact they thought, well, gee, maybe somebody manufactured this, or maybe you know, was some other missile going up and some other plane coming down. That paperwork would be there.
 
 [00:40:08] Art Bell:  
-Right. No, no, no, no. That's real McCoy, and there's no mistaking what it is. I hope everybody goes to `artbell.com`, click on these two gentlemen, and then what's below it includes this video that we're talking about right now, showing a missile going up. I mean, that's all there is. It's going up.
+Right. No, no, no, no. That's real McCoy, and there's no mistaking what it is. I hope everybody goes to `artbell.com`, click on these two gentlemen, and then what's below it includes this video that we're talking about right now, showing a missile going up. I mean, that's all there is. It's going up. And-
 
-[00:40:30] Jim Sanders:  
+[00:40:30] William Birnes:  
 And then Jim interviewed the witnesses.
 
 [00:40:32] Art Bell:  
@@ -785,7 +785,19 @@ Okay. Have you had this? Has this film been privately analyzed?
 We a retired Air Force intelligence colonel viewed it, and we just did that. Bill and I, we just we did it just so that if somebody asks us, we can say that perhaps we're too stand. We're not accusing you of anything here, but this is what we expect from the government. You two are too stupid to analyze this thing, but we have a real expert who analyzed it for us.
 
 [00:57:33] William Birnes:  
-And Bill Scott looked at the film too because I sent it off to Bill Scott, and we all know Bill Scott from Aviation Week, a very famous guy.
+And Bill Scott looked at the film too because I sent it off to Bill Scott,
+
+[00:57:36] Jim Sanders:  
+Right.
+
+[00:57:36] William Birnes:  
+And we all know Bill Scott from Aviation Week, from Aviation Week,
+
+[00:57:40] Art Bell:  
+Mm-hmm.
+
+[00:57:40] William Birnes:  
+A very famous guy.
 
 [00:57:41] Art Bell:  
 Right,
@@ -794,7 +806,7 @@ Right,
 And he said, "Boy, you know this thing looks like a missile. There's a missile contrail." Now, that's as far as he would go because we weren't close up to the plane. But yeah, he took a look at it.
 
 [00:57:57] Jim Sanders:  
-And it, you know, send the TWA files.
+And it, you know, it's in the TWA files.
 
 [00:58:02] Art Bell:  
 Has the government said anything yet about this, or have they? Are they seeing it tonight along with me?
@@ -1898,7 +1910,19 @@ Okay, let me start with Bill Clinton signs Executive Order one two nine five eig
 So what do you do now? You wait for a knock on the door from one of the networks or somebody? What?
 
 [02:04:29] Jim Sanders:  
-No, we're busy doing stuff. We're so busy doing stuff, trying to get prepared for the battle next year. Bill, you take it from there.
+No, we're-
+
+[02:04:30] William Birnes:  
+Well, here's wh-
+
+[02:04:30] Jim Sanders:  
+We're so busy doing stuff.
+
+[02:04:31] William Birnes:  
+Go ahead.
+
+[02:04:32] Jim Sanders:  
+We're so busy doing stuff, trying to get prepared for the battle next year. Bill, you take it from there.
 
 [02:04:39] William Birnes:  
 Well, yeah. Well, the book is going to come out next year, so there's going to be that that fallout. But one of the things that I'm going to do is I'm friends. Donald Trump helped us with the Mickey Rooney book that we have coming out in October, and he's been very friendly and forthcoming about this book. And so I'm simply going to get him this material. We know his assistant, and I'm hoping that he'll take a look at it and talk about it because I think this is the kind of thing less politically, but more. This is what happens when a political imperative actually sets aside the United States Constitution, which is the other, which is the whole other part of this story, that the government literally, that this secret was so big, so deep, so phenomenal that the government literally sets aside the Constitution and prosecutes a journalist, and then in the process taints the jury pool, so that the outcome is determined even before the trial takes place, simply to keep a secret.
@@ -2033,7 +2057,13 @@ Hello. How are you doing, Art?
 Fine.
 
 [02:13:45] Caller 20 (Woodrow):  
-Great to have you back, and gentlemen, I appreciate the interview tonight. I'm a 25-year airline pilot. I flew Boeings for years. At the time of TWA 800, I was flying the Boeing 727. And you know, Boeings all have the same setup. They all have the center fuel tank with fuel pumps in there. And when TWA went up, and the explanation was given that the center fuel tank had exploded, I immediately knew that was garbage. Because all Boeings have the same fuel tank setup, and other airplanes too, Airbus's too. And it's really only just now that we're getting to the point where they're starting to put fuel tank inerting systems, where they pump an inert gas into the fuel tank to mitigate the fuel fumes from supposedly detonating. But you know, it's silly, really. If it was that big of a problem, why is it taking this long to have these systems installed? And why we're not 737s, 727s, 707s all blowing up with the same fuel tank setup? It's just it was ridiculous to me then, and the more I've heard from all you folks doing the research, the more concrete it becomes.
+Great to have you back, and gentlemen, I appreciate the interview tonight. I'm a 25-year airline pilot. I flew Boeings for years. At the time of TWA 800, I was flying the Boeing 727. And you know, Boeings all have the same setup. They all have the center fuel tank with fuel pumps in there. And when TWA went up, and the explanation was given that the center fuel tank had exploded, I immediately knew that was garbage. Because all Boeings have the same fuel tank setup, and other airplanes too, Airbus's too. And it's really only just now that we're getting to the point where they're starting to put fuel tank inerting systems, where they pump an inert gas into the fuel tank to mitigate the fuel fumes from supposedly detonating. But you know, it's silly, really. If it was that big of a problem, why is it taking this long to have these systems installed? And why we're not 737s, 727s, 707s
+
+[02:14:53] Art Bell:  
+Yes.
+
+[02:14:53] Caller 20 (Woodrow):  
+All blowing up with the same fuel tank setup? It's just it was ridiculous to me then, and the more I've heard from all you folks doing the research, the more concrete it becomes.
 
 [02:15:05] Art Bell:  
 And as a pilot, isn't it true that if something awful like that happens to a 747, that they ground everything for a little while until they actually figure out what really happened?
@@ -2045,7 +2075,13 @@ Absolutely, we saw it with the DC-10s. That the DC-10 fleet was grounded when th
 Well, some of my sources on the inside lay that off on Dr. Birky, Dr. Merritt Birky, who did in fact do that. But that he wasn't the originator of it; he's one of the underlings that did it. But apparently, he was a little louder than the rest. But yes, they the NTSB was this was their thing, and their top people would go right into the middle of the room and stand there and loudly pontificate on what the latest mechanical center fuel tank thing was going to be.
 
 [02:16:40] Art Bell:  
-All right, gentlemen, we are officially out of time. So if you have anything final to say that you want to get across, say it quickly.
+All right, gentlemen, we are officially out of time.
+
+[02:16:44] Jim Sanders:  
+Okay.
+
+[02:16:44] Art Bell:  
+So if you have anything final to say that you want to get across, say it quickly.
 
 [02:16:49] William Birnes:  
 Go ahead, Jim.

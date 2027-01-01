@@ -1597,7 +1597,19 @@ And these mediums, like John Edward and Laurie Campbell and so on, they're not j
 Mm-hmm.
 
 [01:32:40] Gary E. Schwartz:  
-And we actually had documented cases of verified precognitive information, where even they didn't know that it was precognitive. All they were doing was reporting the experience that they didn't know whether it was present or future. They were just experiencing it. So I was already seeing data in the laboratory that things about what's going to happen in the future can be known before they happen. Okay. Then I began doing research with a man called the Dream Detective from England, who for the past 13 years, after a near-death experience, and by the way, he's an undercover policeman who had a near-death experience. He began recognizing that when he would be going to sleep at night, he'd be having dreams not only about bombings and other terrorist activities that had taken place, but more remarkably about terrorist activity that was going to happen in the future. In fact, in his dreams, the way he reports it is that very often he will get information from deceased policemen in his dreams, telling him about events that are going to happen in the future.
+And we actually had documented cases of verified precognitive information, where even they didn't know that it was precognitive. All they were doing was reporting the experience that they didn't know whether it was present or future. They were just experiencing it. So I was already seeing data in the laboratory that things about what's going to happen in the future can be known before they happen. Okay. Then I began doing research with a man called the Dream Detective from England, who for the past 13 years, after a near-death experience, and by the way, he's an undercover policeman who had a near-death experience.
+
+[01:33:26] Art Bell:  
+Mm-hmm.
+
+[01:33:27] Gary E. Schwartz:  
+He began recognizing that when he would be going to sleep at night, he'd be having dreams not only about bombings and other terrorist activities that had taken place, but more remarkably about terrorist activity that was going to happen in the future. In fact, in his dreams, the way he reports it is that very often he will get information from deceased policemen in his dreams,
+
+[01:33:53] Art Bell:  
+Hmm.
+
+[01:33:53] Gary E. Schwartz:  
+telling him about events that are going to happen in the future.
 
 [01:33:56] Art Bell:  
 Still on the job.
@@ -1771,10 +1783,10 @@ I flew them into Los Angeles. I showed them all the videotapes of these differen
 Oh.
 
 [01:40:52] Gary E. Schwartz:  
-And none of them could do it. They all said, every one last one of them, that if they were put under the conditions of these experiments, their tricks wouldn't work. Now, some of them said that maybe if you, if I gave them a year or two, they might be able to figure something out and practice something, but at the present
+And none of them could do it. They all said, every one last one of them, that if they were put under the conditions of these experiments, their tricks wouldn't work. Now, some of them said that maybe if you, if I gave them a year or two, they might be able to figure something out and practice something, but at the present time-
 
 [01:41:17] Art Bell:  
-Under those conditions, I cannot imagine what that would be.
+I- under those conditions, I cannot imagine what that would be.
 
 [01:41:21] Gary E. Schwartz:  
 And they couldn't imagine it either. And you know what I told them? I said, "Listen, I said when the mediums tell me that they can do something, I don't take their word for it. I say you come into the laboratory and show me." I said, "If a subset of you think that in a year or two you might be able to figure out something to do, you think it's possible? I'm not going to take your word for it. You're going to have to come in and show me that you can do this." Okay, the truth is, nobody knows how they could fake under these conditions, and that's why the experiments described in the Afterlife Experiments book force us to really entertain the idea that something real is going on, at least with this select group of mediums.
@@ -2040,7 +2052,13 @@ Or consciousness,
 Yes.
 
 [01:57:14] Art Bell:  
-Is like on the other side. And I, you know, once you believe them at one level, then I would like to at least know what you've heard so far. I understand these are not controlled experiments yielding results, but what have you heard, Doctor?
+Is like on the other side. And I, you know, once you believe them at one level, then I would like to at least know what you've heard so far. I understand these are not controlled experiments
+
+[01:57:25] Gary E. Schwartz:  
+Gotcha.
+
+[01:57:25] Art Bell:  
+yielding results, but what have you heard, Doctor?
 
 [01:57:28] Gary E. Schwartz:  
 Well, let me tell you the most interesting detailed information that we've received.

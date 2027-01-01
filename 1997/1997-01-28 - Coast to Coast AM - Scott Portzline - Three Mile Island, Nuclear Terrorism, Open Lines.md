@@ -131,7 +131,7 @@ They threw it away.
 There was a lot of paperwork missing on this accident, and I think that's what happened to that paperwork also.
 
 [00:17:06] Art Bell:  
-Indeed. So, meanwhile, the reactor is what begins to happen. You know, I saw. I'm not an expert in this area. I saw China Syndrome with Jane Fonda, I think it was. Well, wasn't Jane Fonda in there?
+Mm-hmm. So, meanwhile, the reactor is- what begins to happen? You know, I saw. I'm not an expert in this area. I saw China Syndrome with Jane Fonda, I think it was. Well, wasn't Jane Fonda in there?
 
 [00:17:23] Scott Portzline:  
 Yeah.
@@ -743,7 +743,7 @@ Exactly.
 All right.
 
 [01:09:33] Scott Portzline:  
-We need to contact our legislators, state and federal legislators. We, our inspector, he is my senator, and he's quite a bit involved with terrorism and the abuse of power with the FBI. Yet I sat in his office and had to basically threaten to expose their lack of concern in handling the documents I was giving them with exposure to national news media, and that was the only way they were even willing to listen to what I had to say. But it still went in one ear and out the other. So it's very difficult. That's why I'm going to the public. The public needs to do the work now and contact their legislators and let people know that this is a vital matter of national security.
+We need to contact our legislators, state and federal legislators. We- uh, Arlen Specter, he is my senator, and he's quite a bit involved with terrorism and the abuse of power with the FBI. Yet I sat in his office and had to basically threaten to expose their lack of concern in handling the documents I was giving them with exposure to national news media, and that was the only way they were even willing to listen to what I had to say. But it still went in one ear and out the other. So it's very difficult. That's why I'm going to the public. The public needs to do the work now and contact their legislators and let people know that this is a vital matter of national security.
 
 [01:10:18] Art Bell:  
 Well, it absolutely is, and I want to remind everybody in the audience right now: If you go to my website, we've got a link to Scott's, and he's got some very chilling photographs up there of nuclear power plants and of a gate that's open about half the day. Just wait till you see some of those photographs. And back to the lines, I guess. West of the Rockies, you're on the air with Scott Portzline. Hi.
@@ -827,13 +827,13 @@ Simple fact is most of them are underground. Most of the plant is underground. T
 I think that's what he said.
 
 [01:14:53] Caller 6 (Lenny):  
-Yeah, I agree with him about that. And some things I agree with him on.
+Yeah, I agree with him about that. And some things I agree with him on. But, uh, the-
 
 [01:14:57] Art Bell:  
-But what do you disagree on?
+What do you disagree on? What about-
 
 [01:14:59] Caller 6 (Lenny):  
-What about the reactor is not stainless steel. It's carbon steel. I've I personally did X-ray work on Calvert Cliffs nuclear power plant and Peach Bottom, which is just down the river from Three Mile Island.
+The reactor is not stainless steel. It's carbon steel. I've I personally did X-ray work on Calvert Cliffs nuclear power plant and Peach Bottom, which is just down the river from Three Mile Island.
 
 [01:15:13] Art Bell:  
 Right.
@@ -869,10 +869,7 @@ Oh, I'm sorry.
 Do you disagree with the chronology of the way he described that accident or whatever it was occurred?
 
 [01:16:17] Caller 6 (Lenny):  
-Well, it was an accident. There was no plot. That's been proven over and over. And I disagree. What happened actually is they got a false reading. They had an overpressure.
-
-[01:16:33] Caller 6 (Lenny):  
-The safety valve released. It did not close back. It's supposed to close back. And so the operator and I've met him and talked to him. I met him at Wolf Creek Nuclear Power Plant in Kansas, where I was interviewing to be an instructor. What he said is they couldn't make up their mind to believe which instrument. So what was happening? They didn't. They believed that the safety valve, the release valve, not the safety valve, was closed. So they didn't realize that they were giving all this, venting all this moisture out. This is basically reactor coolant.
+Well, it was an accident. There was no plot. That's been proven over and over. And I disagree. What happened actually is they got a false reading. They had an overpressure. The safety valve released. It did not close back. It's supposed to close back. And so the operator and I've met him and talked to him. I met him at Wolf Creek Nuclear Power Plant in Kansas, where I was interviewing to be an instructor. What he said is they couldn't make up their mind to believe which instrument. So what was happening? They didn't. They believed that the safety valve, the release valve, not the safety valve, was closed. So they didn't realize that they were giving all this, venting all this moisture out. This is basically reactor coolant.
 
 [01:17:10] Scott Portzline:  
 So let me prove to your caller that I do know what I'm talking about.
@@ -1196,10 +1193,10 @@ They wouldn't have known sabotage or criminal evidence if it hit them between th
 Right. Somebody could argue. Look, Three Mile Island is ancient history, and to some degree, I would agree with that. And I understand that you've had reason to investigate it for many years. I'm concerned with now, with all of these millions of people who live close to plants. And if there's not sufficient security at those plants, if somebody with a truck bomb or a handheld rocket of some kind could create an accident, accident hell, create an act of sabotage, terrorism that would kill 100,000 people, then we need to do something about it.
 
 [01:34:14] Scott Portzline:  
-Oh, we absolutely do. Let's talk about now, though, by the insiders. Currently at Three Mile Island, there's a man working there who's a convicted sex crime. He calls himself a bad boy. He was there at the time of the accident, and in his deposition, he calls himself a bad boy, and what he admitted to doing was breaking into a woman's home on three separate occasions, stealing her lingerie, masturbating on the lingerie. The court prosecuted him and ordered him into psychiatric therapy, an electronic ankle bracelet to monitor his whereabouts. And
+Oh, we absolutely do. Let's talk about now, though, by the insiders. Currently at Three Mile Island, there's a man working there who's a convicted sex crime. He calls himself a bad boy. He was there at the time of the accident, and in his deposition, he calls himself a bad boy, and what he admitted to doing was breaking into a woman's home on three separate occasions, stealing her lingerie, masturbating on the lingerie. The court prosecuted him and ordered him into psychiatric therapy, an electronic ankle bracelet to monitor his whereabouts.
 
 [01:34:50] Art Bell:  
-You're saying this person, without naming him, please,
+And you're saying this person, without naming him, please,
 
 [01:34:53] Scott Portzline:  
 No,

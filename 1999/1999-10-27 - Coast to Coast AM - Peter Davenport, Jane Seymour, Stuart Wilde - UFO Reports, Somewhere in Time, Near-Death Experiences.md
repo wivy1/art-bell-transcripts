@@ -104,7 +104,13 @@ So that object was between two aircraft that were an estimated 100 miles apart, 
 Okay, and again, these are commercial heavy aircraft we're talking about. Without identifying what they were,
 
 [00:12:05] Peter Davenport:  
-Yeah, both headed eastbound towards the east coast, different destinations, 100 miles apart. They're talking to one another on the radio. They see this object with three lights on it, and the lights were extraordinarily bright. This gentleman reported to us, streaking from their ten o'clock position. The aircraft on the southernmost aircraft saw it coming, and apparently, according to one gentleman, it made a turn, and then it streaked by this aircraft going from this aircraft's ten o'clock position to eleven thirty position in about a minute, and then the lights just faded out like turning the lights down with a rheostat.
+Yeah.
+
+[00:12:05] Art Bell:  
+Mhm.
+
+[00:12:05] Peter Davenport:  
+Both headed eastbound towards the east coast, different destinations, 100 miles apart. They're talking to one another on the radio. They see this object with three lights on it, and the lights were extraordinarily bright. This gentleman reported to us, streaking from their ten o'clock position. The aircraft on the southernmost aircraft saw it coming, and apparently, according to one gentleman, it made a turn, and then it streaked by this aircraft going from this aircraft's ten o'clock position to eleven thirty position in about a minute, and then the lights just faded out like turning the lights down with a rheostat.
 
 [00:12:48] Art Bell:  
 So that thing was really moving.
@@ -175,8 +181,29 @@ Rows of small lights on it, and you had one large blinking light,
 [00:16:32] Unknown Speaker 3 (recording):  
 And had one tremendous. It was just tremendous. Large white blinking strobe light.
 
+[00:16:41] Peter Davenport (recording):  
+Okay.
+
 [00:16:43] Peter Davenport:  
-Okay. One large white strobing light right in the center of it, while it hovered in the night sky over the state of Mississippi. This was last night. This was just about 24 hours ago.
+One large white strobing light
+
+[00:16:46] Art Bell:  
+Yep.
+
+[00:16:46] Peter Davenport:  
+right in the center of it,
+
+[00:16:48] Art Bell:  
+All right.
+
+[00:16:48] Peter Davenport:  
+while it hovered in the night sky over the state of Mississippi. This was last night. This was
+
+[00:16:52] Art Bell:  
+Mm.
+
+[00:16:52] Peter Davenport:  
+just about 24 hours ago.
 
 [00:16:54] Art Bell:  
 Ah, Peter.
@@ -1721,7 +1748,13 @@ Art, Art, just want to say, if it wasn't for your show, people like us wouldn't 
 Okay, sir. Thank you. Is there some way we can force the Egyptian government to cough these secrets up? I think you wanted to know.
 
 [02:25:02] Stuart Wilde:  
-Yeah, I mean, I would say dream on. You know, I mean, it's very real. It's very treasure. It's very heritage, and it's very religion, or it was. And they will uncover it when and if, and let it out when and if, and so forth.
+Yeah, I mean, I would say dream on. You know, I mean, it's their real estate, it's their treasure, it's their heritage, and it's their religion, or it was.
+
+[02:25:10] Art Bell:  
+Mhm.
+
+[02:25:10] Stuart Wilde:  
+And they will uncover it when and if, and let it out when and if, and so forth.
 
 [02:25:14] Art Bell:  
 Actually, that's exactly the way they feel, and they say so unabashedly. And I understand. West of the Rockies, you're on the air with Stuart Wilde. Hello.
@@ -2033,10 +2066,16 @@ Yep, definitely.
 And they actually recognize people who have done things. I mean, that's pretty far out, but it's well documented.
 
 [02:42:39] Stuart Wilde:  
-Yeah, I mean, nature is alive and it's interacting with us, and we're interacting with it. You know, we are the custodians of it, so it's a bit of a shame that we're kind of messing it up.
+Yeah, I mean, nature is alive and it's interacting with us, and we're interacting with it. You know,
+
+[02:42:44] Art Bell:  
+That's right.
+
+[02:42:44] Stuart Wilde:  
+we are the custodians of it, so it's a bit of a shame that we're kind of messing it up, but-
 
 [02:42:48] Art Bell:  
-But yes, isn't it? Wildcard line, you're on the air with Stuart Wilde.
+Yes, isn't it? Wildcard line, you're on the air with Stuart Wilde.
 
 [02:42:52] Caller 7 (Mike):  
 Is that me?

@@ -613,7 +613,7 @@ Oh, I'm sorry. I'm in Michigan.
 Oh, that's quite all right. Go ahead.
 
 [01:04:30] Caller 1:  
-Yes, Art, actually, your guest, Art, last night, you asked the interesting question of whether time travel would be more efficient in a non-Big Bang universe or...
+Yes, Art, actually had- your guest, Art, last night, you asked the interesting question of whether time travel would be more efficient in a non-Big Bang universe or...
 
 [01:04:45] Art Bell:  
 Yes.

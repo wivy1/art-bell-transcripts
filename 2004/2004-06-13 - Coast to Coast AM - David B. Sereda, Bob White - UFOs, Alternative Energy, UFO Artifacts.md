@@ -341,7 +341,13 @@ I am.
 You get a clear sky at night like that, and you can see very well.
 
 [00:14:53] Art Bell:  
-Absolutely, we have a line of sight out here that people from New York just couldn't grasp.
+Absolutely, we have a line of sight out here that-
+
+[00:14:57] Bob White:  
+Right!
+
+[00:14:57] Art Bell:  
+People from New York just couldn't grasp.
 
 [00:14:59] Bob White:  
 Yeah, you're right. Because that's what happened to me. But believe me, that was the furthest thing from my mind, even at the time that I saw it.
@@ -398,7 +404,7 @@ I'm in the middle of nowhere.
 Right. She sounded like she was ready to head for New York City.
 
 [00:16:28] Bob White:  
-She really was.
+She was. She really was.
 
 [00:16:29] Art Bell:  
 Yeah.
@@ -1682,16 +1688,16 @@ Right.
 From other types of materials. And I recall he spent quite a bit of time talking to me about that. So that work that would have been about, well, let's see, '45, '48, '58. About 1958 is when that would have been. And we obviously were working very hard and looking at other things at that point. And of course, that was you know long after we exploded the bomb. What do you think happened to that research? I mean,
 
 [01:22:31] David B. Sereda:  
-Well, that's exactly the point. I mean, they were-you can bombard lithium. There's a number of different fuels that are very low in radioactivity, although helium-3 is undoubtedly, you know, the holy grail. But so,
+Well, that's exactly the point. I mean, they were-you can bombard lithium. There's a number of different fuels that are very low in radioactivity, although helium-3 is undoubtedly, you know, the holy grail. But it was a lot-
 
 [01:22:44] Art Bell:  
-What do you think is going to happen, David? Do you think this holy grail is going to be unveiled as we get to the last of the oil? And by the way, was that a correct statement that Royal Dutch Shell?
+So what is it you think is going to happen, David? Do you think this holy grail is going to be unveiled as we get to the last of the oil? And by the way, was that a correct statement that Royal Dutch Shell?
 
 [01:22:54] David B. Sereda:  
-Yeah, I was there with CNN on a couple of weeks ago, including the BBC followed up on this and confirmed the same report that the you know Royal Dutch Shell and all the other oil companies have underestimated the global oil reserves. And with China and all of the new, the extra consumption of oil on a global level, we are basically finished cheap oil in 2026, and then we have to rely on extracting it from tar sands and all these other much more expensive ways to get oil. And
+Yeah, I was talk- There was CNN on a couple of weeks ago, including the BBC followed up on this and confirmed the same report that the you know Royal Dutch Shell and all the other oil companies have underestimated the global oil reserves. And with China and all of the new, the extra consumption of oil on a global level, we are basically finished cheap oil in 2026, and then we have to rely on extracting it from tar sands and all these other much more expensive ways to get oil. And
 
 [01:23:24] Art Bell:  
-Well, it says here, Royal Dutch claims global oil reserves will be dry.
+Well, it says here, Royal Dutch claims global oil reserves will be dry by 2026.
 
 [01:23:28] David B. Sereda:  
 Yeah, they did say that.
@@ -1937,7 +1943,7 @@ I'm informed your website is down. Do you have video of this on your website?
 Ah, which website? La UFO or?
 
 [01:52:33] Art Bell:  
-Ah, well, let's see which one.
+Ah, well, let's see, which one is it?
 
 [01:52:35] David B. Sereda:  
 You can see this on `laufo.com`, I think.
@@ -2378,16 +2384,22 @@ All right, I refer to email.
 I know I don't.
 
 [02:21:33] Art Bell:  
-You're not able to email.
+You're not able to email? Or you are?
 
 [02:21:35] Caller 1 (John Doe):  
 I can, but I'm kind of afraid to.
 
 [02:21:39] Art Bell:  
-Afraid to.
+Afraid to. Um, hmm.
 
-[02:21:40] Caller 1 (John Doe):  
-I was more or less told that if I wanted to call in, I'd call in. Who's going to believe me? Nobody else. My CO said, "I'll let you make the call." And I have the means to email at my home, but I'm kind of afraid to.
+[02:21:42] Caller 1 (John Doe):  
+I was more or less told that if I wanted to call in, I'd call in. Who's going to believe me? Nobody else. My CO said, "I'll let you make the call."
+
+[02:21:54] Art Bell:  
+So I-
+
+[02:21:54] Caller 1 (John Doe):  
+And I have the means to email at my home, but I'm kind of afraid to.
 
 [02:22:02] Art Bell:  
 Email a way that you would feel safe in communicating. Just do that much. I go to a library. Go to a library to a computer where you know a public library or something like that, and fire me an email with a suggestion on how we can exchange information. How about that?

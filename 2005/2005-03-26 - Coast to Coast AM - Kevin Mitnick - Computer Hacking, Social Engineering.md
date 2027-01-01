@@ -272,10 +272,16 @@ Yeah, yeah, yeah, yeah. But I mean, why don't they do a test? You know, this whe
 Yes.
 
 [00:37:40] Caller 4 (Dina):  
-Is so so so important to him, and yet his marital vows are obviously of little or no -
+Is so so so important to him, and yet his marital vows are obviously of little or no, no significance.
 
 [00:37:49] Art Bell:  
-In that he's living with another woman and - all right, you know, I - God, I know. I don't know what to say about all this except that it's been just incredibly traumatic. I don't think since the fiery days of Roe versus Wade that we've had it this rough. And this is precedent-setting. It is precedent-setting. I mean, in a way, that caller was right. Right, right. If some disease came along that essentially mentally disabled people, to some certain degree, would this case then have precedent, and would we start start starving people to death? And then there's one last thing. Again, with all of these internet things that are floating around, and I certainly don't know what to give credence to, but there is a lot. Shouldn't the courts be reviewing some of these statements and stuff if they really are true from the nurses and all that? And what's the rush? Yeah, I know, all these years, but now all of this because of the national brouhaha. All of this stuff ought to be examined by somebody, shouldn't it? Shouldn't some judge actually look at it? I mean, they're to the stage where they're rejecting even looking at the evidence. You don't want to see it. Don't show us. We've made our rulings. That's it. But if she's really brain dead, like they say, then waiting a little while longer to investigate this stuff-who's it going to hurt? Who's it going to hurt? To examine some of the allegations that have been made might take-I don't know how much of a court's time-but in terms of the significance to America and the precedent setting that's going on here, why would it hurt to wait a little bit? If she's really brain dead, it's not going to hurt her at all, right? But I mean, what if there is something to some of this stuff? Wouldn't hurt to wait. First-time caller line, you're on the air with a lot of noise there. Hello.
+In that he's living with another woman and all that -
+
+[00:37:52] Caller 4 (Dina):  
+Right.
+
+[00:37:53] Art Bell:  
+I - you know, I - God, I know. I don't know what to say about all this except that it's been just incredibly traumatic. I don't think since the fiery days of Roe versus Wade that we've had it this rough. And this is precedent-setting. It is precedent-setting. I mean, in a way, that caller was right. Right, right. If some disease came along that essentially mentally disabled people, to some certain degree, would this case then have precedent, and would we start start starving people to death? And then there's one last thing. Again, with all of these internet things that are floating around, and I certainly don't know what to give credence to, but there is a lot. Shouldn't the courts be reviewing some of these statements and stuff if they really are true from the nurses and all that? And what's the rush? Yeah, I know, all these years, but now all of this because of the national brouhaha. All of this stuff ought to be examined by somebody, shouldn't it? Shouldn't some judge actually look at it? I mean, they're to the stage where they're rejecting even looking at the evidence. You don't want to see it. Don't show us. We've made our rulings. That's it. But if she's really brain dead, like they say, then waiting a little while longer to investigate this stuff-who's it going to hurt? Who's it going to hurt? To examine some of the allegations that have been made might take-I don't know how much of a court's time-but in terms of the significance to America and the precedent setting that's going on here, why would it hurt to wait a little bit? If she's really brain dead, it's not going to hurt her at all, right? But I mean, what if there is something to some of this stuff? Wouldn't hurt to wait. First-time caller line, you're on the air with a lot of noise there. Hello.
 
 [00:39:56] Caller 5 (Terry):  
 Hello, Art. How are you tonight?
@@ -2009,10 +2015,10 @@ Coming up in the next hour, so relax, get a cup of coffee or whatever keeps you 
 Yeah, they're kind of nocturnal.
 
 [02:10:24] Art Bell:  
-And
+I -
 
 [02:10:25] Kevin Mitnick:  
-Art, if you have a time, I should tell you one great story out of the the Art of Intrusion book. I think you'll love it if you have time.
+And, Art, if you have a time, I should tell you one great story out of the the Art of Intrusion book. I think you'll love it if you have time.
 
 [02:10:31] Art Bell:  
 No, I don't. Right after the break.

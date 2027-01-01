@@ -839,7 +839,13 @@ But fortunately, we don't work like that because we're automatic writers. We wri
 So, when you sit down in front of a pad of paper and you start writing, do you do it together or separately? By the way,
 
 [01:00:11] Unknown Speaker 2:  
-We almost always do it together because we're joined by seven chords of energy. But if we're in two different rooms, we'll get the exact same information. Doesn't matter where we are; it's just further amplified by working side by side.
+We almost always do it together.
+
+[01:00:13] Art Bell:  
+Together.
+
+[01:00:13] Unknown Speaker 2:  
+Because we're joined by seven chords of energy. But if we're in two different rooms, we'll get the exact same information. Doesn't matter where we are; it's just further amplified by working side by side.
 
 [01:00:25] Art Bell:  
 Well, that's really interesting. Yeah, very, very interesting. Have you gone through any studies? Has any university come to you and sort of put you through a bunch of testing?
@@ -1583,7 +1589,7 @@ Yeah, my second question relates to the third secret of Fatima. I've been hearin
 I've heard something to that effect.
 
 [01:39:57] Caller 13 (Freddie):  
-Basically, it's supposed to be some sort of secret that was presented to a nun in the early part of the century, and she was supposed to take down this secret, give it to the Pope, and he was supposed to open it in 1960 and explain to the world what it was. It was some sort of dire warning or admonishment.
+Basically, it's supposed to be some sort of secret that was presented to a nun in the early part of the century, and she was supposed to take down this secret, give it to the Pope, and he was supposed to open it in 1960 and explain to the world what it was. It was some sort of dire warning or admonishment, and, uh-
 
 [01:40:17] Art Bell:  
 That's right. So very serious that the Pope would not relate it.
@@ -2866,13 +2872,19 @@ I just wanted to suggest a potential show topic.
 Okay.
 
 [02:24:03] Caller 33 (Joe):  
-Well, I have a couple of friends. I've actually three old friends who just recently got really heavily involved in this group. It's basically I don't know if you know what it is. It's an offshoot of what was the Human Potential Movement in the '70s. It was big in the '70s, '80s. Mmm. Groups like I don't know if I should name anything.
+Well, I have a couple of friends. I've actually three old friends who just recently got really heavily involved in this group. It's basically I don't know if you know what it is. It's an offshoot of what was the Human Potential Movement in the '70s. It was big in the '70s, '80s.
+
+[02:24:16] Art Bell:  
+Mmm.
+
+[02:24:17] Caller 33 (Joe):  
+Groups like I don't know if I should name anything.
 
 [02:24:20] Art Bell:  
-Well. Probably not. Probably not.
+Well. Probably not.
 
 [02:24:24] Caller 33 (Joe):  
-No.
+Probably not, no.
 
 [02:24:25] Art Bell:  
 To be safe. But they're Human Potential Movement, huh?
@@ -3082,10 +3094,10 @@ Exactly.
 Oh, it did.
 
 [02:31:51] Caller 36 (Craig):  
-And here, what's happened is we've gotten rid of some of those legislators now that that turned against the popular vote. So that's the only way to work within the system, on it, I guess.
+And here, what's happened is we've gotten rid of some of those legislators now that that turned against the popular vote. So that's the only way to work within the system, on it, I guess, but-
 
 [02:32:02] Art Bell:  
-Okay, I appreciate your call.
+Okay, I appreciate your call, sir.
 
 [02:32:03] Caller 36 (Craig):  
 And one other thing, Art.

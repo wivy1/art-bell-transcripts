@@ -1930,14 +1930,17 @@ Yes.
 [02:19:37] Caller 20 (Richard):  
 And they're like, "What are you doing here? You shouldn't be seeing this, you know." And then so we started to run away, and they chased after us. And they said, "Well, it's too bad you saw this. Now, I mean, now we have to. You're going to have to go with them now." So I went in the house. I told my mother. I said, "They're taking us away." But I was scared. But I was like, I had to go, but I wasn't like afraid to go. And I said, "But make sure you tell Art Bell. He'll tell everybody about this."
 
+[02:20:05] Art Bell:  
+Hmm. I-
+
 [02:20:05] Caller 20 (Richard):  
 And that was the end of it.
 
 [02:20:07] Art Bell:  
-Interesting.
+Interesting. Um, well-
 
 [02:20:09] Caller 20 (Richard):  
-Well, that was weird.
+That was weird.
 
 [02:20:10] Art Bell:  
 I was there. I remember that.

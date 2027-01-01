@@ -2359,8 +2359,14 @@ You know what, sir? I do have, and Kathleen, I do have a feeling that we're goin
 [02:10:49] Kathleen Keating:  
 I agree with you, Art. I think it's all coming together to one point.
 
-[02:10:52] Caller 8:  
-Yeah, very quickly. Yeah, I think, Art, that you've been on this for a very long time, and I think that some of your deductions, like the global superstorm, and basically everything that you've brought forth over these last few years, is very accurate. And I want to just thank you for allowing as much science and technology that the average guy on the street has not understood about a lot of these, a lot of this technology, whether it be alien technology or alien derived technology, is very accurate. I myself am a researcher and a student of first the Bible, and then after I got to the point in the Bible where I didn't find the aliens, and I'm thinking, hey, this Bible says it tells us everything we need to know. As Kathleen said, he tells us the end before the beginning before the end, and or he tells us everything at the beginning that will happen in the end. I couldn't find it, and eventually it required reading the Bible ten separate times. And I do it with a software program called BibleSoft, and I'm able to click on a word and look it up in the Hebrew and the Greek, depending on New or Old Testament, or the Chaldean. There's some of that, the Aramaic and the Old Testament, and Daniel, that basically will get you much closer to the truth than what the 1611 translators of the 1611 King James did. Because keep in mind that communications and so on and so forth at that time, given all the information that we have today, was non-existent. These guys did the best they could, and they even said there's a preface in the original King James 1611 says, "Let the buyer beware." We think we did a good job here, but we're not sure, and you better check every single sentence here because this is between you and the big guy, and that's it. This is not between us and you; it is between you and the Lord.
+[02:10:52] Art Bell:  
+Yeah.
+
+[02:10:53] Kathleen Keating:  
+Very quickly.
+
+[02:10:54] Caller 8:  
+Yeah, I think, Art, that you've been on this for a very long time, and I think that some of your deductions, like the global superstorm, and basically everything that you've brought forth over these last few years, is very accurate. And I want to just thank you for allowing as much science and technology that the average guy on the street has not understood about a lot of these, a lot of this technology, whether it be alien technology or alien derived technology, is very accurate. I myself am a researcher and a student of first the Bible, and then after I got to the point in the Bible where I didn't find the aliens, and I'm thinking, hey, this Bible says it tells us everything we need to know. As Kathleen said, he tells us the end before the beginning before the end, and or he tells us everything at the beginning that will happen in the end. I couldn't find it, and eventually it required reading the Bible ten separate times. And I do it with a software program called BibleSoft, and I'm able to click on a word and look it up in the Hebrew and the Greek, depending on New or Old Testament, or the Chaldean. There's some of that, the Aramaic and the Old Testament, and Daniel, that basically will get you much closer to the truth than what the 1611 translators of the 1611 King James did. Because keep in mind that communications and so on and so forth at that time, given all the information that we have today, was non-existent. These guys did the best they could, and they even said there's a preface in the original King James 1611 says, "Let the buyer beware." We think we did a good job here, but we're not sure, and you better check every single sentence here because this is between you and the big guy, and that's it. This is not between us and you; it is between you and the Lord.
 
 [02:12:39] Art Bell:  
 Caveat emptor. All right, thank you very much. Yeah, Kathleen, I have this feeling that we're going to solve both at the same time, which says something.
@@ -2447,7 +2453,7 @@ Hello, Nancy.
 Hi, Nancy.
 
 [02:17:26] Caller 11 (Nancy):  
-Hi. I have two questions. You had mentioned earlier that your previous show that you were on with Art it shook up heaven, and I was wondering if you're an intuitive, or how did you know that it shook up heaven?
+Hi. Hi. I have two questions. You had mentioned earlier that your previous show that you were on with Art it shook up heaven, and I was wondering if you're an intuitive, or how did you know that it shook up heaven?
 
 [02:17:41] Kathleen Keating:  
 I don't know what particular thing you're talking about. Heaven is upset by a lot of things.

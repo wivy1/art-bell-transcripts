@@ -1442,13 +1442,19 @@ Freeze you,
 Deanimate. And there's a reason for that. We don't have backup. And unfortunately, most of us alive today simply were born a little too early. We're not going to live to the good times when it's relatively cheap and expensive to upload. At least for those in developed countries at first. There's only one way with any chance of scientific plausibility whatsoever, however slight that may be, of backing yourself up. It's not a good way. It's not a cheap way. But it is the only way. And that is upon your death or deanimation, recognizing that you are your synapses. You are your brain. That's the hardware, but it's been conditioned like software through your experiences. To freeze that, now it's not going to spontaneously come back when you thaw it out. In fact, it looked like a if you ever seen a frozen strawberry when you thaw that out. But with the proposed nanotechnology of the future, with molecular engineering, with a bit of patience, you in theory, without violating laws of physics, without any great cost, can reconstruct it a cell at a time and boost it. And that's a good way. I say the only way at the present to back up. So the real question is, would you bet your life on this? No, but I am more than happy to bet my death on it.
 
 [01:18:35] Art Bell:  
-Professor, are you going to have your entire body frozen or just?
+Professor, are you going to have your entire body frozen or just your-
 
 [01:18:38] Bart Kosko:  
 I happen to be one of those, Art. I'm an all body kind of guy.
 
 [01:18:41] Art Bell:  
-I know there's a choice. Either the head or the body-
+I know there's a choice. Either the head
+
+[01:18:42] Bart Kosko:  
+There's a choice.
+
+[01:18:43] Art Bell:  
+or the body-
 
 [01:18:43] Bart Kosko:  
 And the neural suspension of the head is much better, and I recommend it to the interested listener. For a relatively small sum, Art, each month, you can set that money aside that you would otherwise spend on the movies, and it goes to an insurance policy that upon your death pays Alcor, the cryonics outfit, to suspend you. It's not a big deal. The liquid nitrogen is cheap, and you do time in a bottle at minus 320 degrees Fahrenheit, where there's no change. If you have to wait 50 years or 500, it really makes no difference.

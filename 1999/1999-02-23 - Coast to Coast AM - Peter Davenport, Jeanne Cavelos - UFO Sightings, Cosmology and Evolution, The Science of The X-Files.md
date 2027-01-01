@@ -1441,7 +1441,13 @@ It sure is. A lot of this, as you said earlier, is very hard to wrap your mind a
 It is. It's not compatible with what we see every day. You know, what we see every day is fairly straightforward. We see a cause; it has an effect. You know, that sort of thing. When we get to these extreme conditions of the very, very tiny, or the very cosmic, or traveling near the speed of light, things don't happen at all like we think they do. They just don't make sense to us because our common sense is developed in these conditions.
 
 [03:13:35] Art Bell:  
-Okay, stay good and close to the phone for me now. Right on up there. All right, wildcard line, you're on the air with Jeanne Cavelos. Hi.
+Okay, stay good and close to the phone for me now.
+
+[03:13:37] Jeanne Cavelos:  
+Mm-hmm.
+
+[03:13:38] Art Bell:  
+Right on up there. All right, wildcard line, you're on the air with Jeanne Cavelos. Hi.
 
 [03:13:41] Caller 7:  
 Hi. Good morning. You were speaking with Jeanne about the Galileo probe,
@@ -1528,10 +1534,16 @@ The question I had for Jeanne was if she had considered or had heard of anybody 
 Most scientists think of our universe as a four-dimensional sphere, which is one of those things that's impossible for us to imagine. So it's easier for us to think of it actually in a kind of a two-dimensional sense, like the surface of a balloon. And if we think of drawing little galaxies on this balloon and then blowing up the balloon so that it's expanding, you see the galaxies moving apart from each other like two points on a balloon. And that thing in four dimensions is what scientists believe the universe is.
 
 [03:18:42] Caller 9:  
-Right.
+Right. But-
 
 [03:18:43] Jeanne Cavelos:  
-Now, superstring theory. What you're talking about that Dr. Kaku has worked on very extensively is now theorizing that there may be 10 or more dimensions in the universe, and that we only experience three of space and one of time because the others have collapsed in some way or have split off from ours. How the universe might appear in those 10 dimensions is what they're trying to figure out now, and it's very, very difficult to try to understand it. I think the universe would still be expanding, no matter how many dimensions you put it in, but we might view it differently. If you think about, say you're out on the desert and you're lost and you're walking along and it's all flat and you can't figure out which direction civilization or water might be in. You're limited to two dimensions there, this flat surface. But if you come to a little mountain outcropping and you climb up onto that outcropping, you can then see quite easily for a great distance, and you can see, oh, there's water over there, and it puts everything into perspective. That's because you now have a new dimension, the third dimension. So looking at the universe with 10 dimensions changes the way we see it, but it's very hard to figure out exactly how it changes it, and what those extra dimensions mean to us. So I'm not sure, is I guess the answer to your question.
+Now, superstring theory. What you're talking about that Dr. Kaku has worked on very extensively is now theorizing that there may be 10 or more dimensions in the universe, and that we only experience three of space and one of time because the others have collapsed in some way or have split off from ours. How the universe might appear in those 10 dimensions is what they're trying to figure out now, and it's very, very difficult to try to understand it. I think the universe would still be expanding, no matter how many dimensions you put it in, but we might view it differently. If you think about, say you're out on the desert and you're lost and you're walking along and it's all flat and you can't figure out which direction civilization or water might be in. You're limited to two dimensions there, this flat surface. But if you come to a little mountain outcropping and you climb up onto that outcropping, you can then see quite easily for a great distance, and you can see, oh, there's water over there, and it puts everything into perspective. That's because you now have a new dimension, the third dimension. So looking at the universe with 10 dimensions changes the way we see it, but it's very hard to figure out exactly how it changes it, and what those extra dimensions mean to us.
+
+[03:20:23] Caller 9:  
+Sure.
+
+[03:20:23] Jeanne Cavelos:  
+So I'm not sure, is I guess the answer to your question.
 
 [03:20:25] Caller 9:  
 Okay, I guess what I was considering is that if I got what Dr. Kaku had in his book right, he was saying that it's hard to conceptualize, but mathematically things become simpler in higher dimensions in terms of describing the physical universe. And if we took that a step farther, instead of just describing the physical universe as observed, but applying equations of motion to it, things might become more simple instead of more difficult.

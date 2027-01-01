@@ -1478,7 +1478,13 @@ Good morning. I'm calling from Lake Tahoe, California.
 Well, hi!
 
 [01:48:36] Caller 9:  
-Hi, Sylvia. I know that you're coming to Sacramento in September. Do you know the date and the venue that you're going to be at?
+Hi, Sylvia. I know that you're coming to Sacramento in September.
+
+[01:48:41] Sylvia Browne:  
+Yeah.
+
+[01:48:41] Caller 9:  
+Do you know the date and the venue that you're going to be at?
 
 [01:48:45] Sylvia Browne:  
 No, dear, I don't know. I'm going to hit about, I don't know, something like some horrible thing like 40 cities. So, but it's on my website.
@@ -1819,6 +1825,9 @@ Okay. Now, what if meditating and you don't see anything but you feel something?
 [02:05:30] Sylvia Browne:  
 Yeah, I've always felt because even when I've done regressive therapy or doing hypnosis for habit control or whatever, I've always said, you know, again, take your first impression. And a lot of it is sentient. You know, you don't always have to see things in 3D, living color. In fact, I've always been suspicious of that. I don't have a little camera in the front of my forehead, but to feel, to sense, to know, sometimes that's even- that's really what it should be called a sixth sense.
 
+[02:05:59] Caller 14 (Debbie):  
+Okay.
+
 [02:06:00] Art Bell:  
 So that's a good movie title, huh?
 
@@ -1967,7 +1976,13 @@ And they're going to say, well, I'm going to get my butt ready. I don't know abo
 It's sort of like saying, don't think of a pink elephant, and then we do.
 
 [02:12:31] Art Bell:  
-Yeah, exactly right, exactly right. Don't think of that pink elephant. What comes to mind? A pink elephant. First-time caller line. You're on the air with Sylvia Browne.
+Yeah, exactly right, exactly right. Don't think of that pink elephant. What comes to mind? A pink elephant.
+
+[02:12:37] Sylvia Browne:  
+Right.
+
+[02:12:37] Art Bell:  
+First-time caller line. You're on the air with Sylvia Browne.
 
 [02:12:40] Caller 18 (Michelle):  
 Oh my gosh, I can't believe I got through, Art.

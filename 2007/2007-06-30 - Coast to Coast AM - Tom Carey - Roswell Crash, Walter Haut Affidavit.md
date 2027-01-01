@@ -119,10 +119,10 @@ You are yes.
 Oh, okay. When I was 13 years old, approximately, me and two of my buddies, we were going down 28. There's a highway out in the country, and there was an old road.
 
 [00:27:19] Art Bell:  
-Where? What state? I mean, where?
+Where? What state? I mean, where, where, where?
 
 [00:27:20] Caller 3:  
-In Ohio, Milford, Ohio.
+I was in- in Ohio, Milford, Ohio.
 
 [00:27:23] Art Bell:  
 Okay.
@@ -1421,10 +1421,16 @@ Yes, we, you know, we talk to Bob as often as we can. I understand he's in a ass
 That's correct. Yes, he's had some health problems and he's not going to make it to Roswell this year. And he's sad about that. And we're all hoping he gets better. But he's... He was...
 
 [02:04:42] Tom Carey:  
-Great guy. Great guy. We've talked to him often, and his story is...
+Great guy. Great guy. We've talked to him often, and-
+
+[02:04:46] Caller 8 (John):  
+Yeah.
+
+[02:04:47] Tom Carey:  
+His story is compelling.
 
 [02:04:49] Art Bell:  
-I'll tell you what. Why don't we ask since we got his son on the line? Why don't we ask what your dad told you?
+I- I'm- I'll tell you what. Why don't we ask, since- since we got his son on the line? Why don't we ask what your dad told you?
 
 [02:04:57] Caller 8 (John):  
 Well, he didn't talk about it. He was like all those other fellows. Nobody talked until 1989, and all of a sudden it broke. I was watching television one night and saw my dad on TV, and I went, "My God!" And I called him and I said, "What in the world is this?" And he laid it out to me and told me he had stood with Colonel Blanchard and watched them load the wreckage and told me what it looked like and said it was nothing none of them had ever seen before. And my dad was a pilot; he just happened to be the operations officer that night. They all traded jobs so everybody would know each other's job, you know. And he was a pilot. And
@@ -1496,10 +1502,10 @@ Oh, New Mexico or
 Oh, in Nevada.
 
 [02:08:38] Tom Carey:  
-Okay, because I tried to find him when I heard that he was in assisted living. That I called all around and well,
+Okay, because I tried to find him when I heard that he- that he was in assisted- that I called all around and-
 
 [02:08:45] Caller 8 (John):  
-If you'll take me off the air, I'll be glad to give you his number.
+Well, if you'll take me off the air, I'll be glad to give you his number.
 
 [02:08:48] Art Bell:  
 All right. Why don't we do this, Tom? You want to provide? Do you have an email address, Tom?
@@ -1700,10 +1706,10 @@ I thank you.
 Okay. Do you have a question for Tom?
 
 [02:20:20] Caller 12 (Diane):  
-Well, I do. I missed a little bit of the show earlier, and whenever you started talking about the preacher, my my I wanted to ask you if you've been able to get contact with his son, who is living in Richardson, Texas, and I wanted to ask you if this is the same preacher because I'm
+Well, I do. I missed a little bit of the show earlier, and whenever you started talking about the preacher, my my I wanted to ask you if you've been able to get contact with his son, who is living in Richardson, Texas, and I wanted to ask you if this is the same preacher because I have a friend-
 
 [02:20:46] Art Bell:  
-I'm not sure who you're talking. Tom, do you know who she's talking about?
+I'm- I'm not sure who you're talking- Tom, do you know who she's talking about?
 
 [02:20:49] Tom Carey:  
 I do not know who she's talking about.

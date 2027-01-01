@@ -578,7 +578,13 @@ That's it, and I always find that the ducks as it were have to be lined up just 
 They wanted you there. Why? They wanted this figured out. They wanted you to exorcise it, get rid of it, whatever
 
 [01:05:15] Paul F. Eno:  
-They wanted us to come in and fix it. Fix it, okay?
+They wanted us to come in and fix it.
+
+[01:05:17] Art Bell:  
+Fix it.
+
+[01:05:17] Paul F. Eno:  
+Okay?
 
 [01:05:18] Art Bell:  
 Yeah.
@@ -1172,6 +1178,9 @@ Beg pardon?
 
 [02:08:44] Art Bell:  
 It's Eno, E-N-O.
+
+[02:08:46] Caller 1 (Karen):  
+Oh, Eno.
 
 [02:08:46] Paul F. Eno:  
 One spelled backwards.

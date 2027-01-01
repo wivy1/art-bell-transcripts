@@ -671,10 +671,10 @@ Billy Meier himself recorded this.
 Yes.
 
 [00:56:50] Art Bell:  
-And then it's been examined by
+And then it's been examined
 
 [00:56:53] Michael Horn:  
-Sound experts, at least three separate parties. You've got the people I mentioned, Steve Ambrose and Nils Rognerud, and also at the Naval Undersea Labs in Connecticut. Now that's the sound. Perhaps this would be even more interesting to you, and that is that he turned over to the investigative team a couple of metal alloy samples, and those metal alloy samples were turned over to Marcel Vogel. I think you know who he is.
+By sound experts, at least three separate parties. You've got the people I mentioned, Steve Ambrose and Nils Rognerud, and also at the Naval Undersea Labs in Connecticut. Now that's the sound. Perhaps this would be even more interesting to you, and that is that he turned over to the investigative team a couple of metal alloy samples, and those metal alloy samples were turned over to Marcel Vogel. I think you know who he is.
 
 [00:57:24] Art Bell:  
 I do, and I know about samples a little bit.
@@ -914,7 +914,25 @@ Well, you know, I know that we'll keep the site up, obviously, for people, and i
 Okay, the Pleiadians. There's the Pleiadians, and then the Plejarens.
 
 [01:13:16] Michael Horn:  
-Plejaren is what they actually call themselves. Let me explain what the story is on that. When Meier came out publicly in '75, he talked about Pleiadians, Pleiadians, Pleiadians, and you notice then there were a lot of people who appeared who were talking about Pleiadians and channeling Pleiadians?
+Plejaren is what they
+
+[01:13:18] Art Bell:  
+Plejarens.
+
+[01:13:18] Michael Horn:  
+actually call themselves. Let me
+
+[01:13:19] Art Bell:  
+Go on.
+
+[01:13:19] Michael Horn:  
+explain what the story is on that.
+
+[01:13:21] Art Bell:  
+Right.
+
+[01:13:22] Michael Horn:  
+When Meier came out publicly in '75, he talked about Pleiadians, Pleiadians, Pleiadians, and you notice then there were a lot of people who appeared who were talking about Pleiadians and channeling Pleiadians?
 
 [01:13:32] Art Bell:  
 Yes, absolutely.
@@ -1772,7 +1790,7 @@ I have spoken with two people who have witnessed a total of seven of them. Wende
 Now there's one other thing, if I may, and I mentioned before that a document was discovered in 1963 and was translated by 1970 into German, then subsequently into English. It's been published, and there is one passage that I do want to read to you, and it says this. This is 2,000 years old. The structure of the Earth, sky, and air will be disturbed, and the land will burn because of the black oil of the earth, ignited by people's craving for power. And the sky will darken because of smoke and fire, which will rage for a thousand days. Prior to that, that same author said they will build machines made from metal for use in the air, on the water, and on land to kill off one another. They will throw heavy projectiles out of these machines made of metal across the land and the cities, and fire will come out of these and burn the world so that not much will be spared. They will put the cornerstones of life and deadly air into the projectiles to kindle the deadly fire and destroy land and life. If at that end it goes on, so that's 2,000 years old. It was written by one of the contactees of the Pleiadian Plejarens 2,000 years ago. It's all in the for what it's worth department, and that's some of it. If people want to do the research, if they want to look into this, contemplate, dismiss, what have you.
 
 [02:16:09] Art Bell:  
-Well, you know, these are very dire predictions. Now, having laid the kind of foundation you did, you must be personally very concerned with the rather immediate future, right?
+Well, you know, these are very dire predictions. Now, having laid the kind of foundation you did, you must be personally very concerned with the rather immediate future, eh?
 
 [02:16:22] Michael Horn:  
 Yeah, it's sure because I, you know, a person feels at times helpless when you see the world going the way it does. You want to make your contribution, and you want to alert people. You want to gather people together. You want to think things through, and it's just a difficult thing for all of us because we are so used to media, we are so used to movies and make believe. We're not in make believe anymore. I don't think we've gotten it. And this is very blunt stuff. This is I've just touched the tip of the iceberg about what they're saying to us now, and they're saying we're paving the way. Here's the last quote I'll give you. All of this can happen just because one single insane person, a human being without reason, mind, and responsibility, craves to satisfy his power or operates with confused political or erroneous religious thoughts, feelings, and desires, etc.

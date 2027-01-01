@@ -385,7 +385,13 @@ Yes. There's rational anger and there's irrational anger.
 All right. I would say, is it not possible? And will you not think this through with me, Art, for the benefit of ourselves and everyone that's listening? Could it be that there is something higher that a man can do at a given moment, beyond that which is that flood of thoughts and feelings that come up in him? And I'm going to say to you again, Art, I empathize. I know what that would feel like. I've had similar situations happen. People do the stupidest things. It's almost unbelievable that they could do that, but does it make any sense for me to then hurt myself because they did something?
 
 [00:35:23] Art Bell:  
-No, I don't feel that way. I don't feel as though I hurt myself at all. If there have been a number of instances, some which I really can't go on to here in the air, in which people have wronged me in some severe way, and believe me, I went back and I got them, and when it was over, I felt real good about it, Guy.
+No, I don't feel that way. I don't feel as though I hurt myself at all. If there have been a number of instances, some which I really can't go on to here in the air-
+
+[00:35:33] Guy Finley:  
+Yes.
+
+[00:35:33] Art Bell:  
+In which people have wronged me in some severe way, and believe me, I went back and I got them, and when it was over, I felt real good about it, Guy.
 
 [00:35:40] Guy Finley:  
 All right, let's look at it at a slightly different angle, and I want you to, Art. I am. I promise you, I'm not trying to change your thinking. I'm asking you to think this through with me.
@@ -547,7 +553,13 @@ Mm-hmm.
 My experience of this moment as your experience of the moment is made up of what I am in relationship with in this given moment. Do you follow me? I am in these certain thoughts and feelings that are going through me. It's about 70 degrees outside here in Oregon right now. The lights are on in my office. All of these things I am in relationship with in this given moment, and my experience of my life is itself connected to what I'm in relationship with in any given moment. Do you see what I'm saying?
 
 [00:45:26] Art Bell:  
-Yes, but I don't. I guess I don't know what it means. You're, in other words, you are experiencing your environment, is what I get.
+Yes, but I don't. I guess I don't know what it means. You're- you-
+
+[00:45:30] Guy Finley:  
+What I'm saying is that I-
+
+[00:45:30] Art Bell:  
+In other words, you are experiencing your environment, is what I get out of it.
 
 [00:45:33] Guy Finley:  
 No, no, no, not just my external environment. I'm saying that my experience of myself, of Guy, right now. In fact, the listeners can join in and do this too. If we kind of wake up for a little minute here, and we take a little inventory of ourselves, what kind of thoughts and what kind of feelings we're having, we can see that the overall experience we're having is born out of the relationship that we have with the kind of thoughts and feelings that are going through us. Isn't that true?
@@ -877,10 +889,22 @@ But when they saw him go out against the impossible odds, his very action elicit
 Yeah, but the guy. Sure, I do. But the Guy Finley that I heard last hour is the guy who would have somehow dealt with his anger and left town.
 
 [01:06:24] Guy Finley:  
-No, the Guy Finley you talked to last hour and the Guy Finley of this hour is the same Guy Finley. All I'm saying now is that I'm trying to show you that we can call on something within ourselves that doesn't defeat the enemy the way we're used to thinking in terms of trouncing them. It defeats the enemy by revealing to us something within ourselves that doesn't know itself at that level, that doesn't look for itself in what other people do or don't do to us, this is what it means, Art, to awaken in this life to become a whole human being. That's all I'm talking about. And so I say that these negative states are useless, and that popular psychology today has found all kinds of ways to rationalize the existence of them because we don't know that the only authority they have over us is our fear of them or our wish to help them.
+No, the Guy Finley you talked to last hour and the Guy Finley of this hour is the same Guy Finley. All I'm saying now is that I'm trying to show you that we can call on something within ourselves that doesn't defeat the enemy the way we're used to thinking in terms of trouncing them. It defeats the enemy by revealing to us something within ourselves that doesn't know itself at that level, that doesn't look for itself in what other people do or don't do to us, this is what it means, Art, to awaken in this life to become a whole human being. That's all I'm talking about. And so I say that these negative states are useless, and that popular psychology today has found all kinds of ways to rationalize the existence of them because we don't know that the only authority they have over us is our fear of them-
 
-[01:07:23] Art Bell:  
-You're talking in such generalities. Give me an example of what you mean by a negative state. Describe a negative state.
+[01:07:21] Art Bell:  
+All right, but you're-
+
+[01:07:21] Guy Finley:  
+Or our wish to let them.
+
+[01:07:22] Art Bell:  
+Guy, you're- you're- you're talking in such generalities.
+
+[01:07:25] Guy Finley:  
+Well-
+
+[01:07:25] Art Bell:  
+Give me an example of what you mean by a negative state. Describe a negative state.
 
 [01:07:30] Guy Finley:  
 Okay. A negative state is any emotional or mental condition that gets you to do things that are against yourself. That's what a negative state is. I'll say it to you in yet one other way. And I don't see this. I don't think is general. A negative state, Art, is something that is useless. Something that when we do it, it really doesn't do anything except get us over the momentary hump, leaving us still in the hands of that self that will go through that exact same state again. See, that's not freeing ourselves. That's not succeeding. That's in a way kind of buying an unfortunate piece of time that's doomed to repeat itself. That's what I'm saying.
@@ -1910,10 +1934,10 @@ Right, which had a very hard time following him because he jumped around a lot. 
 I think it basically, I interpreted it as a turn the other cheek policy.
 
 [01:58:10] Caller 6 (Don):  
-I didn't. I took it as if you're doing it out of revenge, or if you're doing it out of fear, or anything you do out of an emotion is wrong, which I would have to say.
+I didn't. I took it as if you're doing it out of revenge, or if you're doing it out of fear, or anything you do out of an emotion is wrong, which I would ha- I would absolutely agree with.
 
 [01:58:22] Art Bell:  
-Absolutely. The answer is this. The answer is this, and I think the person who sent the fax by W. C. Fields... with a quote by W. C. Fields had it down right: "I never hold a grudge. As soon as I get even with a son of a bitch, I forget all about it." That's the quote. You know, if you hold a grudge, if it eats you alive inside, then it is very destructive indeed. Very destructive.
+Well, look, it- the an- the answer is this. The answer is this, and I think the person who sent the fax by W. C. Fields... with a quote by W. C. Fields had it down right: "I never hold a grudge. As soon as I get even with a son of a bitch, I forget all about it." That's the quote. You know, if you hold a grudge, if it eats you alive inside, then it is very destructive indeed. Very destructive.
 
 [01:58:51] Caller 6 (Don):  
 Anything that would take you away from your goal would be destructive.

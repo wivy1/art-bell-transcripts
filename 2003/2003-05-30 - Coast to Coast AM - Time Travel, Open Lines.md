@@ -265,13 +265,7 @@ I got it.
 and do the things I want to do and enjoy the world that the people call him God. I call him an envelope entity.
 
 [00:29:11] Art Bell:  
-Okay. Well, listen. I've got to go, but good luck with the SEC. There was a story, which purported to be a real story recently, about a man who was being investigated by the SEC. I don't have the story in front of me, but the Securities and Exchange Commission. And when they popped him for insider trading, he told them that he was a time traveler. I mean, that's you know, can you imagine laying that on the Securities and Exchange Commission? "Well, yeah, hey, I'm a time traveler, and that's how I did this." Now, he, according to the story, made some incredible trades, incredibly impossible trades. He put money on things that just went through the roof. You know, kind of like this guy was just saying. And it was an intriguing story to be sure, because if true, it would indeed, wouldn't it, verify the possibility of time travel? Gonna go and make a million bucks, right? And why not?
-
-[00:30:24] Art Bell:  
-"Well, Art, because it's wrong."
-
-[00:30:26] Art Bell:  
-Well, yeah, but people would do it. It's human nature. If they knew, then, like Steve, they're on the yacht. They'd get themselves comfortable. So you never know. Wildcard line, you're on the air. Hello.
+Okay. Well, listen. I've got to go, but good luck with the SEC. There was a story, which purported to be a real story recently, about a man who was being investigated by the SEC. I don't have the story in front of me, but the Securities and Exchange Commission. And when they popped him for insider trading, he told them that he was a time traveler. I mean, that's you know, can you imagine laying that on the Securities and Exchange Commission? "Well, yeah, hey, I'm a time traveler, and that's how I did this." Now, he, according to the story, made some incredible trades, incredibly impossible trades. He put money on things that just went through the roof. You know, kind of like this guy was just saying. And it was an intriguing story to be sure, because if true, it would indeed, wouldn't it, verify the possibility of time travel? Gonna go and make a million bucks, right? And why not? "Well, Art, because it's wrong." Well, yeah, but people would do it. It's human nature. If they knew, then, like Steve, they're on the yacht. They'd get themselves comfortable. So you never know. Wildcard line, you're on the air. Hello.
 
 [00:30:41] Caller 2 (Mike):  
 Hello.
@@ -756,7 +750,13 @@ Because the Great Spirit, his name is Jesus. He told me.
 Jesus.
 
 [00:47:13] Caller 6 (Nunnehi):  
-Somehow he spoke to my innermost being, to my heart, and I knew.
+Somehow he spoke to my innermost being, to my heart-
+
+[00:47:16] Art Bell:  
+So Je-
+
+[00:47:16] Caller 6 (Nunnehi):  
+and I knew.
 
 [00:47:17] Art Bell:  
 Jesus told you you were about to meet dead people.
@@ -1507,8 +1507,17 @@ Well, the future's brighter already. So you're saying that human beings begin to
 [01:29:18] Caller 14 (Cross):  
 That is correct.
 
+[01:29:20] Art Bell:  
+Hmm.
+
 [01:29:20] Caller 14 (Cross):  
-And I believe, from my understanding of the experience and visually seeing what was going on, it's all brought about by, in a sense, a higher being from somewhere. I don't know if it's a religious entity or if it's a spiritual entity or if it's an outer space type entity or whatnot. But something comes to Earth and has touched these individuals in the future, and it has taught them the old age capabilities, I guess, in the sense that all humans have, and how to reuse them that they haven't used in a long time. And at the point in 2045, it's almost already has been for good five six years, so it's almost evolved to a point where it's a natural occurrence, and that's why the technology is washed away and the lack of need for the modern day need of communication.
+And I believe, from my understanding of the experience and visually seeing what was going on, it's all brought about by, in a sense, a higher being from somewhere. I don't know if it's a religious entity or if it's a spiritual entity or if it's an outer space type entity or whatnot. But something comes to Earth and has touched these individuals in the future, and it has taught them the old age capabilities, I guess, in the sense that all humans-
+
+[01:29:52] Art Bell:  
+Hmm.
+
+[01:29:52] Caller 14 (Cross):  
+have, and how to reuse them that they haven't used in a long time. And at the point in 2045, it's almost already has been for good five six years, so it's almost evolved to a point where it's a natural occurrence, and that's why the technology is washed away and the lack of need for the modern day need of communication.
 
 [01:30:13] Art Bell:  
 There goes the Nasdaq again. Ah, well, interesting. And so then you saw people walking around serenely in a state of contemplative communication with each other, and it was a totally different world than we have today. But you're not quite sure what got us there, whether it was alien intervention, God's hand coming down and changing everything, or evolution, or just what, huh?

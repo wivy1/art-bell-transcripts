@@ -541,7 +541,7 @@ By now the 911 fellow wants to know what's going on. He's about to make a call.
 Central Dispatch.
 
 [00:31:22] Unknown Speaker 7 (recording):  
-Yeah, this is a non-emergency, so feel free to cut me off if something comes in. And I feel kind of silly calling, but my son insisted that I call. Any Air Force airplanes or helicopters flying around in Allegan or Ottawa County tonight?
+Yeah, this is a non-emergency, so feel free to cut me off if something comes in. And I feel kind of silly calling, but my son insisted that I call. Is, is there any Air Force airplanes or helicopters flying around in Allegan or Ottawa County tonight?
 
 [00:31:35] Unknown Speaker 4 (recording):  
 There was that report South Stratford Way in that area of lights, and they're checking it out.
@@ -694,13 +694,13 @@ Yeah.
 I mean, standing on one side of your house, you go to the other, yeah, they're gonna be in a different direction. So I was just kind of curious if you noticed anything or anything on there at all.
 
 [00:35:20] Jack Bushong (recording):  
-I'm looking at it in a vertical now, and I'm not really. Let's see, wait a minute, something right there. Okay, let's see what that is. Looks like there's a larger return down there. Let's see, that looks like it's up about maybe. Oh no, disappeared. But it was up about 6,000 feet in about.
+I'm looking at it in a vertical now, and I'm not really. Let's see, wait a minute, something right there. Okay, let's see what that is. Looks like there's a large return down there. Let's see, that looks like it's up about maybe. Oh no, disappeared. But it was up about 6,000 feet in about.
 
 [00:35:47] Unknown Speaker 10 (recording):  
 Could have been a plane.
 
 [00:35:49] Jack Bushong (recording):  
-I don't know. But it was pretty big. Wait a minute. What that was. Yeah, a bunch of weird ones down there. And like I see now, it's starting to appears to be moving a little bit south. Yeah. Okay. I'll move, let's see, yeah, there's something big down there, wait a minute, that's really strange. I get it down in there. I'm getting it down around top bend. No, wait a minute. I'm sorry. We're in the wrong grass. See.
+I don't know. But it was pretty big. Wait a minute. What that was. Yeah, a bunch of weird ones down there. And like I see now, it's starting to appears to be moving a little bit south. Yeah. Okay. I'll move, let's see, yeah, there's something big down there, wait a minute, that's really strange. I get it down in there. I'm getting it down around South Bend. No, wait a minute. I'm sorry. Looking at the wrong graph. Let's see.
 
 [00:36:23] Unknown Speaker 4 (recording):  
 Really strange.
@@ -844,7 +844,7 @@ I wonder if that's our southwest from 16th and Ashokan area.
 Yeah. Yeah, he says they're southwest of Holland City, so that could be. It could be that one by Benton Harbor, if it's up that high. This is really weird.
 
 [00:47:59] Jack Bushong (recording):  
-Yeah, I'm getting, I was getting four. Okay, now they've moved position again. And I'm sweeping it back and forth, kind of like a triangle, just back and forth from where the beam is spotted towards Chicago. Then I sweep it back toward maybe Fort Wayne. And each sweep, they, they'll be in the same position, and then all of a sudden they'll pop up somewhere else. So it's instantaneously moving, and I'm getting about between three and four returns. And they look like sweeping in the vertical. They look like very strong spikes. I'm getting, um, it's really weird. So I don't know if I'm, these are bigger than planes. Usually a plane will pick up as a little pinpoint, but these are about on my radar. Both these are about the size of maybe looks like a half centimeter across.
+Yeah, I'm getting, I was getting four. Okay, now they've moved position again. And I'm sweeping it back and forth, kind of like a triangle, just back and forth from where the beam is spotted towards Chicago. Then I sweep it back toward maybe Fort Wayne. And each sweep, they, they'll be in the same position, and then all of a sudden they'll pop up somewhere else. So it's instantaneously moving, and I'm getting about between three and four returns. And they look like sweeping in the vertical. They look like very strong spikes. I'm getting, um, it's really weird. So I don't know if I'm, these are bigger than planes. Usually a plane will pick up as a, um, as a little pinpoint, but these are about- On my radar scope, these are about the size of maybe looks like a half centimeter across.
 
 [00:49:23] Unknown Speaker 4 (recording):  
 Alrighty, I'm going to try Grand Rapids ones here too, and see if they can, see if they've got anything that they're aware of too.
@@ -940,7 +940,13 @@ Hi.
 Yeah. Okay. So, what were these things look? What do they look like?
 
 [00:51:13] Jim (recording):  
-I don't know. We've got a report of something going through the air with lights on it horizontally, three to four lights going at a high rate of speed up and down and all over the sky. Now that we've had five or six calls, and they've all been in the South Holland area.
+I don't know. We've got a report of something going through the air with lights on it horizontally, three to four lights going at a high rate of speed up and down and all over the sky. And I bet we've had five or six calls.
+
+[00:51:29] Jack Bushong (recording):  
+Right.
+
+[00:51:30] Jim (recording):  
+And they've all been in the South Holland area.
 
 [00:51:33] Jack Bushong (recording):  
 South Holland?
@@ -964,13 +970,7 @@ Oh, really?
 Yeah.
 
 [00:53:05] Jim (recording):  
-Okay.
-
-[00:53:06] Jack Bushong (recording):  
-Well, they're stating, I think.
-
-[00:53:07] Jim (recording):  
-It seems to me like the last one's sort of moving like to the southeast from Holland towards Allegan County.
+Okay. Well, they- they're stating, I think, it seems to me like the last one's sort of moving like to the southeast from Holland towards Allegan County.
 
 [00:53:13] Jack Bushong (recording):  
 To the southeast?
@@ -1039,7 +1039,7 @@ Right.
 They blinking red?
 
 [00:55:04] Unknown Speaker 17 (recording):  
-I have another red light and green light combination in sight, moving very rapidly over the. I see it this time. I'm going to check with my radar to see if they have any movement there.
+I have another red light and green light combination in sight, moving very rapidly over the- I see 'em this time. I'm going to check with my RAPCON to see if they have any movement in that area.
 
 [00:55:20] Unknown Speaker 18 (recording):  
 Phoenix, sir.
@@ -1279,10 +1279,10 @@ They saw an object as they were driving north on I-5. They saw an object approac
 Really.
 
 [01:03:34] Peter Davenport:  
-We are now or Elk Grove, California. I'm sorry, Elk Grove, California. The object. I'm not going to share with our listeners quite yet what the reported shape of the object was because if there are any other reports out there, we'd like to get them from those people, from the observers, witnesses.
+We are now or Elk Grove, California. I'm sorry, Elk Grove, California. The object. I'm not going to share with our listeners quite yet what the reported shape of the object was because if there are any other reports out there, we'd like to get them from those people, from the observers, witnesses, uh, independent-
 
 [01:03:51] Art Bell:  
-Without seeding what they might report.
+Without, without seeding what they might report.
 
 [01:03:54] Peter Davenport:  
 Yeah, we try not to contaminate incoming data, of course, but it underscores the fact that this is taking place all the time. The Michigan tape, of course, pops one theory, one myth that these sightings don't occur on radar. One number two, they don't occur around populated areas. Many of our listeners may not know where Holland, Michigan, is, but it's right, as you pointed out, perhaps right on the eastern shore of Lake Michigan, directly northeast of Chicago, sort of directly east of Milwaukee, and that's right in an area where aircraft coming from the east to land at O'Hare, are beginning their descent into the Chicago area, and I think they sighted altitudes of between 6,000 and 11,000 feet. That's intermixed with, no doubt, many aircraft, the crews of which may have seen those objects four years ago.
@@ -1303,10 +1303,10 @@ They could cover tens of miles apparently in a very, very short period of time. 
 So they called the right people.
 
 [01:05:50] Peter Davenport:  
-Yeah, and that's part of the reason that people were alerted to this. Also, one thing I can add to that Michigan report four years ago is at about the same time that that was all occurring over Michigan, we had a dramatic sighting reported to me personally. The University District of Seattle. One of my very good friends from a coffee house where I am a frequent denizen called me over when I walked into the coffee house that Tuesday night, the 8th of March, 1994, and he said, Peter, have I got a story to tell for you? Tell to you. And he said, sit down here and listen to this. Just a few minutes prior, he and a girlfriend had been walking north on the University Avenue, in the University District of Seattle. They had had an object come from behind them, at altitude, directly overhead. He said it looked like burning magnesium, brighter than a flash bulb, that came from the south southeast, went right over their heads, headed north, and then it did a couple sudden, instant turns, left and right, left and right. Then it did a 180-degree turn, off to the southeast, and was streaking and disappeared behind buildings.
+Yeah, and that's part of the reason that people were alerted to this. Also, one thing I can add to that Michigan report four years ago is at about the same time that that was all occurring over Michigan, we had a dramatic sighting reported to me personally. The University District of Seattle. One of my very good friends from a coffee house where I am a frequent denizen called me over when I walked into the coffee house that Tuesday night, the 8th of March, 1994, and he said, Peter, have I got a story to tell for you? Tell to you. And he said, sit down here and listen to this. Just a few minutes prior, he and a girlfriend had been walking north on the University Avenue, in the University District of Seattle. They had had an object come from behind them, at altitude, directly overhead. He said it looked like burning magnesium, brighter than a flash bulb, that came from the south southeast, went right over their heads, headed north, and then it did a couple sudden, instant turns, left and right, left and right. Then it did a 180-degree turn, off to the southeast, and was streaking and disappeared behind buildings. And then-
 
-[01:07:01] Art Bell:  
-And then we cut right off here. It's the top of the hour. We'll be back with Peter Davenport. More audio for you and your calls. This is Dreamland.
+[01:06:59] Art Bell:  
+Peter, uh, we've got to break off here. It's the top of the hour. We'll be back with Peter Davenport. More audio for you and your calls. This is Dreamland.
 
 On Friday morning, my wife and I were on our way home to Bakersfield from Las Vegas. We went through your town of Pahrump, a bigger than I thought it would be. As we were going out of the city limits on 372 and crossed into California. Just happened to look up and see an F-117 flying about 200 feet off the ground. It was coming from the southwest, crossed the road above us, moved off to the northeast, just to the north of Pahrump. It was flying so slow, perhaps 200 miles an hour at best, and so quiet I couldn't hear it from our van running. Well, better get great show tonight, Bob. Listening to KERN in Bakersfield.
 

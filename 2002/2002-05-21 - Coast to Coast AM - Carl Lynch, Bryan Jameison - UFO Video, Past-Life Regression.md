@@ -2192,13 +2192,22 @@ They find you.
 Yeah, no question about that.
 
 [02:04:10] Art Bell:  
-East of the Rockies, you're on the air with Bryan Jameison. Hello, hello, hello,
+East of the Rockies, you're on the air with Bryan Jameison. Hello.
+
+[02:04:13] Caller 5:  
+Hello?
+
+[02:04:14] Art Bell:  
+Hello.
 
 [02:04:15] Caller 5:  
 Hello, Art. How are you doing?
 
 [02:04:16] Art Bell:  
 Okay, sir.
+
+[02:04:16] Bryan Jameison:  
+Just fine.
 
 [02:04:17] Caller 5:  
 Bryan?

@@ -902,7 +902,13 @@ All right. Well,
 I mean, I could tell you, but it would be kind of.
 
 [00:41:24] Art Bell:  
-Well, no, you should never tell the end of movies. Right. I have a rule against that too. But if you really mean it, then somehow I will force myself to return and get a copy of Phantasm and skip out to the end.
+Well, no, you should never tell the end of movies.
+
+[00:41:26] Caller 12:  
+Right.
+
+[00:41:26] Art Bell:  
+I have a rule against that too. But if, if you really mean it, then somehow I will force myself to return and get a copy of Phantasm and skip out to the end.
 
 [00:41:37] Caller 12:  
 Absolutely. Yeah. Just say the last half an hour.
@@ -1142,7 +1148,13 @@ Well, actually, you know, I spent for writing my most recent book, Leaving Earth
 Yes,
 
 [00:58:17] Robert Zimmerman:  
-And talking to a lot of engineers, a lot of cosmonauts, a lot of scientists involved with the program, both in the Soviet days and today. And actually, it's not hard times. That's a boomtown right now. They're really things are really straightening out. It's taking them time, but they are really getting their act together. Part of it is-
+And talking to a lot of engineers, a lot of cosmonauts, a lot of scientists involved with the program, both in the Soviet days and today. And actually, it's not hard times. That's a boomtown right now. They're really things are really straightening out. It's taking them time, but they are really getting their act together.
+
+[00:58:36] Art Bell:  
+Oh, I think-
+
+[00:58:36] Robert Zimmerman:  
+Part of it is-
 
 [00:58:36] Art Bell:  
 Ultimately they'll be fine.
@@ -1850,16 +1862,46 @@ Well, actually, it sounds like that. What's likely to happen is that the astrona
 Do they learn to hate their masters?
 
 [01:45:48] Robert Zimmerman:  
-Well, it depends on who the masters are. The Russians have on this because of their long-term program of many missions. Mission control. They've learned you got to let the astronauts in space dictate how to do things. Let's say. You let them run the show.
+Well, it depends on who the masters are. The Russians have on this because of their long-term program of many missions.
 
-[01:46:01] Art Bell:  
-Let's just say. We don't know that. Mission control in Russia. Mission control in Houston. Do they learn to hate these people? Is there a tension between them?
+[01:45:55] Art Bell:  
+Mission control?
+
+[01:45:56] Robert Zimmerman:  
+They've learned you got to let the astronauts in space dictate how to do things.
+
+[01:46:00] Art Bell:  
+Let's just say-
+
+[01:46:01] Robert Zimmerman:  
+You let them run the show.
+
+[01:46:02] Art Bell:  
+Let's just say-
+
+[01:46:02] Robert Zimmerman:  
+We don't know that.
+
+[01:46:03] Art Bell:  
+Mission control in Russia. Mission control in Houston. Do they learn to hate these people? Is there a tension between them?
 
 [01:46:10] Robert Zimmerman:  
-No, no, no. What ends up happening is that American mission control tends to try to tell the astronauts in space how to do everything, when to do it, the schedule every minute of their time. They keep trying to do that, and the astronauts up there want to tell them, no, go away. I'll decide when to do things. The Russians have learned this. You let the guys in space figure out when to do things at their own pace, and Americans have learned it at Skylab. This is the same lesson that was learned at Skylab. We forgot it. We're trying to relearn it again, and the Russians have been training us again. That you leave the guys in space alone, and it's not a matter of haste.
+No, no, no. What ends up happening is that American mission control tends to try to tell the astronauts in space how to do everything, when to do it, the schedule every minute of their time. They keep trying to do that, and the astronauts up there want to tell them, no, go away. I'll decide when to do things. The Russians have learned this. You let the guys in space figure out when to do things at their own pace, and Americans have learned it at Skylab. This is the same lesson that was learned at Skylab. We forgot it. We're trying to relearn it again, and the Russians have been training us again. That you leave the guys in space alone.
+
+[01:46:45] Art Bell:  
+So we're-
+
+[01:46:46] Robert Zimmerman:  
+And it's not a matter of hate. It's a matter of lack of communication.
 
 [01:46:47] Art Bell:  
-All right, all right. We've got a break here. We've got a break here. Hold on a moment. Sheesh. But it's absolutely fascinating, isn't it? Did you have any idea that this was going on on board the space station? I certainly didn't. Matter of fact, it's a first. It sounds like more than just a friendly rivalry, comradeship perhaps lacking a little bit as they circled. From the high desert in the middle of the night. I'm Art Bell. Good morning.
+All right, all right. We've got a break here. We've got a break here.
+
+[01:46:49] Robert Zimmerman:  
+Okay.
+
+[01:46:50] Art Bell:  
+Hold on a moment. Sheesh. But it's absolutely fascinating, isn't it? Did you have any idea that this was going on on board the space station? I certainly didn't. Matter of fact, it's a first. It sounds like more than just a friendly rivalry, comradeship perhaps lacking a little bit as they circled. From the high desert in the middle of the night. I'm Art Bell. Good morning.
 
 [01:48:01] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
@@ -2603,10 +2645,22 @@ Yes, sir.
 I'm a proponent of these unmanned missions. I think like going back to the moon, where we, where you guys have already been, or going to Mars will be just a colossal, huge investment of money. It would be like building the Saturn V all over again. I don't think you'd be able to afford it. But why did they? I'd like to go actually to Europa and go salmon fishing through that ice. But speaking of the ice, the Mars. Why didn't they land the rovers closer to the North Pole where the ice is and they could actually take a look? Because the ice, as you know, maybe that was the last ice where the water flowed when the whatever event happened to create it, and the water flowed to the North Pole and ice was formed.
 
 [02:36:56] Robert Zimmerman:  
-Let me answer the last one first. All right, go ahead. They did try to you know the previous lander that failed that disappeared was supposed to land on the polar cap, near the polar, at the edge of the polar ice cap for that exact reason. And why they didn't go back there is because they I think they decided to study some of the geology in the middle regions of the planet where there is evidence that water once flowed and get a better idea of the geology at that point. The poles are more risky because the geology there is more unstable; it changes all the time, and it's very likely the reason Polar Lander was lost is because it landed in rough terrain and was not able to unfold and make contact with us. And so I think they made a cost-benefit decision to try to be a little safer, but go places that could answer major geological questions. And later rovers will have much greater range, and so you maybe put them down once again, maybe put them down much closer to the pole, but not at the pole, and actually travel to the pole. That would be interesting. Now, in terms of manned versus unmanned, I think this is always a straw man debate. You need unmanned missions to do the scouting. That's necessary. You need them. They're cheaper. They're simpler. They can get you the basic knowledge you need for when you want to go with men. And we did this with Apollo. We had landers. We had orbiters to figure out what we, where we wanted to land, and to find out what the surface was like. But it is a mistake to think you can ever, for the same amount of money, for less money, learn as much with unmanned probes. It actually costs a lot more and takes a lot longer to try to equal what humans can do, for this at the same time.
+Let me answer the last one first.
+
+[02:36:58] Art Bell:  
+All right, go ahead.
+
+[02:36:59] Robert Zimmerman:  
+They did try to you know the previous lander that failed that disappeared was supposed to land on the polar cap, near the polar, at the edge of the polar ice cap for that exact reason. And why they didn't go back there is because they I think they decided to study some of the geology in the middle regions of the planet where there is evidence that water once flowed and get a better idea of the geology at that point. The poles are more risky because the geology there is more unstable; it changes all the time, and it's very likely the reason Polar Lander was lost is because it landed in rough terrain and was not able to unfold and make contact with us. And so I think they made a cost-benefit decision to try to be a little safer, but go places that could answer major geological questions. And later rovers will have much greater range, and so you maybe put them down once again, maybe put them down much closer to the pole, but not at the pole, and actually travel to the pole. That would be interesting. Now, in terms of manned versus unmanned, I think this is always a straw man debate. You need unmanned missions to do the scouting. That's necessary. You need them. They're cheaper. They're simpler. They can get you the basic knowledge you need for when you want to go with men. And we did this with Apollo. We had landers. We had orbiters to figure out what we, where we wanted to land, and to find out what the surface was like. But it is a mistake to think you can ever, for the same amount of money, for less money, learn as much with unmanned probes. It actually costs a lot more and takes a lot longer to try to equal what humans can do, for this at the same time.
 
 [02:38:37] Art Bell:  
-Robert, let me ask you a science fictiony kind of question. Okay. But it's not really so outrageous. I mean, Mars is, oh, I guess by comparison to other planets, almost hospitable.
+Robert, let me ask you a science fictiony kind of question.
+
+[02:38:41] Robert Zimmerman:  
+Okay.
+
+[02:38:42] Art Bell:  
+But it's not really so outrageous. I mean, Mars is, oh, I guess by comparison to other planets, almost hospitable.
 
 [02:38:51] Robert Zimmerman:  
 Yes.
@@ -2927,10 +2981,16 @@ Well, there are some aerospace efforts underway privately in the U.S. You know a
 Oh yeah, there's the X Prize. This is my that's my inspiration for this idea. The X Prize is doing the same kind of thing, but it's a low orbit. It's a suborbital, hundred kilometers, bring people up to a hundred kilometers, bring them back, and then repeat the thing with the same vessel three weeks later. If you do that, you win. I think it's $8 million, and it's privately raised. And Burt Rutan's company, the guy is the first guy to fly a plane around the world nonstop. He's very close. He's done to winning that prize. He's done drop tests with crews on it, piloted, and he's very close to winning. And my idea is that the government could. We need, unfortunately, some government subsidy to get this business started. But the government should get out of it as quick as possible. So if we just reserve $12 billion to award the company that can succeed at doing it, then the government's out of the business because at that point you'd have competition. You'd have many private companies with vessels selling tourism to the.
 
 [02:51:01] Art Bell:  
-All right, buddy, you've made your point. Well, we gotta go. It's been a pleasure. Thank you.
+All right, buddy, you've made your point. Well, we gotta go.
+
+[02:51:05] Robert Zimmerman:  
+Oh.
+
+[02:51:05] Art Bell:  
+It's been a pleasure. Thank you.
 
 [02:51:06] Robert Zimmerman:  
-Thank you,
+Thank you, Art.
 
 [02:51:07] Art Bell:  
 And good night, Robert Zimmerman. And you might want to check out his book, Leaving Earth: Space Stations, Rival Superpowers, and the Quest for Interplanetary Travel. God, that's a weekend, folks. So fast. From the high desert, it has been an honor. Good night.

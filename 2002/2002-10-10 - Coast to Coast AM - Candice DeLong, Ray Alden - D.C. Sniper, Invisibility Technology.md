@@ -1174,7 +1174,13 @@ Constructive reduction to practice. Can you define that legal term?
 It means that we've provided enough information for one skilled in the art of the technologies involved, to be able to construct one.
 
 [01:18:56] Art Bell:  
-So you really can't. You can't. For what reason can you not go beyond that with me here on the radio? In other words, you could tell me, Art. Hey, I've got. I built this. I've got a machine. I've made so and so invisible to the eye, and you could have that hidden away somewhere. And what would be the harm?
+So you really can't. You can't. For what reason can you not go beyond that with me here on the radio?
+
+[01:19:07] Ray Alden:  
+Uh-
+
+[01:19:07] Art Bell:  
+In other words, you could, you could tell me, "Yeah, Art. Hey, I've got- I've built this. I've got a machine. I've made so and so invisible to the eye," and you could have that hidden away somewhere. And what would be the harm?
 
 [01:19:21] Ray Alden:  
 Well, it's just not an area that I'm prepared to go into.
@@ -2383,13 +2389,13 @@ Gotcha.
 And then we have two illustrations that are illustrating the three-dimensional nature of the cloaking process, and then we have an invitation for investors, angel investors, or venture capital, or defense contract people, or even DOD, to contact us to receive a white paper that describes the technology in greater detail.
 
 [02:40:37] Art Bell:  
-My guess is you'll hear from somebody, and
+My guess is you'll hear from somebody.
 
 [02:40:39] Ray Alden:  
-Also business plan is out there.
+And also business plan is out there.
 
 [02:40:41] Art Bell:  
-All right, first-time caller line. You're on the air with Ray Alden. Hello.
+Mm-hmm. All right, first-time caller line. You're on the air with Ray Alden. Hello.
 
 [02:40:46] Caller 10:  
 Hello, Art.
@@ -2406,8 +2412,8 @@ Hi.
 [02:40:49] Caller 10:  
 Art, you might think this is in line with something you said before, like with Area 51, and when they developed the stealth bombers, that technology is said to be 25 years old. And I was wondering if Ray thought that it's possible that the government already has this technology.
 
-[02:41:08] Art Bell:  
-Yeah, I mean that really is valid question. I'm sure it's one Ray has thought about a lot.
+[02:41:07] Art Bell:  
+Mm-hmm. Yeah, I mean, that's- that really is valid question. I'm sure it's one Ray has thought about a lot.
 
 [02:41:12] Ray Alden:  
 Yeah, it's and it's a question that's impossible for me to answer. I mean, I have my hunch that they may not have certain architectures that we designed. They may or may not, and I don't think there's a person within the government that can definitively answer what is available right now because, or that is currently in the development stage, because everything is compartmentalized. And the only thing I can say is that our applications, our patent applications, did go through the DoD screening process and came back out into the public domain through the patent office. So I'm not sure what that tells us about

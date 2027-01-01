@@ -845,10 +845,22 @@ Not necessarily. If they knew them and applied them,
 Yes.
 
 [01:18:56] Craig Winn:  
-One hundred. It would be. It is impossible by Allah's definition in the Quran to be a good Muslim and not be a terrorist. It is impossible by Allah's definition in the Quran to be a good Muslim and not be a terrorist.
+One hundred. It would be. It is impossible by Allah's definition in the Quran
+
+[01:19:01] Art Bell:  
+Yes.
+
+[01:19:02] Craig Winn:  
+to be a good Muslim and not be a terrorist. It is impossible by Allah's definition in the Quran to be a good Muslim and not be a terrorist.
 
 [01:19:10] Art Bell:  
-Perhaps you should give me a couple of quotes that you feel justify that position.
+Perhaps you should give me a couple of quotes that you feel
+
+[01:19:13] Craig Winn:  
+Sure.
+
+[01:19:13] Art Bell:  
+just- justify that position.
 
 [01:19:14] Craig Winn:  
 I will. I will do so
@@ -1190,10 +1202,10 @@ And the same thing is true with all these jihadists that have gone into Iraq to 
 All right, but I guarantee you, we're not going to go marching into Saudi Arabia and surround the oil fields and take them without a fight, or Syria, or I don't know Iran or any anywhere you want to talk about.
 
 [01:41:09] Craig Winn:  
-Right now, unfortunately, we actually abandoned Saudi Arabia when the Fahd family would not allow us to use our bases and the largest. Yes,
+Right now, unfortunately, we actually abandoned Saudi Arabia when the Fahd family would not allow us to use our bases and the largest-
 
 [01:41:19] Art Bell:  
-Well, yes. If the truth were known, though, about where a lot of the money came from for the attack on 9/11, that nine, you know, on those buildings and on the Pentagon, the truth is a lot came out of Saudi Arabia, but nobody wants to talk about that. And
+Yes. Well, yes. If the truth were known, though, about where a lot of the money came from for the attack on 9/11, that nine, you know, on those buildings and on the Pentagon, the truth is a lot came out of Saudi Arabia, but nobody wants to talk about that. And
 
 [01:41:30] Craig Winn:  
 It's directly from the Fahd family.
@@ -1769,13 +1781,19 @@ More or less, he said that. What would you have recommended as a remedy? Is what
 To- to admit the reason for the reason it happened. Now to get back to what your guest was saying, Osama bin Laden was a member of the CIA. He's also very close to the Bush family. Salam.
 
 [02:15:20] Art Bell:  
-All right, all right. I'm going to hold it right there. All right, let me instead of listening to her go down the path, I could hear her going down. There are a lot of people who think that our government, in some conspiratorial manner, is tied up with actual with these actual operations, and somehow, in some way, secretly ordering these things to happen rather than trying to prevent them, they're actually behind them. I guess
+All right, all right. I'm going to hold it right there. All right, let me instead of listening to her go down the path, I could hear her going down.
+
+[02:15:26] Craig Winn:  
+Yes.
+
+[02:15:27] Art Bell:  
+There are a lot of people who think that our government, in some conspiratorial manner, is tied up with actual with these actual operations, and somehow, in some way, secretly ordering these things to happen rather than trying to prevent them, they're actually behind them. I guess-
 
 [02:15:47] Craig Winn:  
-That's utter nonsense. I mean, the fact of the matter is that if there was such a secret, it could not be held. Now, I you are right. You brought this up, and the fact is that America has routinely manufactured its own enemies. Our State Department runs on Sun Tzu's philosophy of the enemy of my enemy is my friend.
+Yeah, that's- that's utter nonsense. I mean, the fact of the matter is that if there was such a secret, it could not be held. Now, I you are right. You brought this up, and the fact is that America has routinely manufactured its own enemies. Our State Department runs on Sun Tzu's philosophy of the enemy of my enemy is my friend.
 
 [02:16:05] Art Bell:  
-Yes,
+Yes, yes.
 
 [02:16:05] Craig Winn:  
 Which when you do that, you always lose the high moral ground, and you manufacture your next enemy. And so, yes, we have done some terrible things as it relates to the Mujahideen that became Al Qaeda in Afghanistan when we thought they were fighting the Russians, and we didn't like the Russians at that time. But to suggest that the United States is somehow involved in fundamentalist Islamic terror, so that we train people to scream "Allahu akbar" and fly planes into our buildings is utter nonsense.
@@ -2216,7 +2234,19 @@ Yeah, well, all that Christianity really is.
 Yeah, that's fine.
 
 [02:39:17] Craig Winn:  
-In *Tea with Terrorists* and again in *Prophet of Doom*, I don't ever say this is my opinion because I think this. All I do is I read and report what their scriptures say, what the terrorists themselves say, and so you can make up your own mind. So I'm not sharing with you my interpretation. I'm not sharing with you my view. I'm sharing with you what they specifically what their scriptures say.
+In *Tea with Terrorists* and again in *Prophet of Doom*, I don't ever say this is my opinion because I think this. All I do is I read and report what their scriptures say, what the terrorists themselves say, and so you can make up your own mind. So I'm not sharing with you my interpretation.
+
+[02:39:39] Art Bell:  
+Mm-hmm.
+
+[02:39:39] Craig Winn:  
+I'm not sharing with you my view. I'm sharing with you
+
+[02:39:42] Art Bell:  
+What they said.
+
+[02:39:43] Craig Winn:  
+specifically what their scriptures say.
 
 [02:39:44] Art Bell:  
 Yeah, good enough. And what they said, all right. Wildcard line, you're on the air with Craig Winn. Good morning.
