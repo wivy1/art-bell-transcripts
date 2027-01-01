@@ -3146,7 +3146,7 @@ All right, hold on. Maybe this is what happens when you call into the nighttime.
 That's me, all right, right here on the night shift. I'm Art Bell. This is Coast to Coast AM.
 
 [02:34:11] Art Bell:  
-Back now into the night. Here's an interesting fast blast from Daniel in Reedley, California, who says, referring to the lady on the line here, he says, "You know that happened to me when I was 71. I was walking along a canal." I'm sorry, he was seven, not seventy-one. "When I was seven, I was walking along a canal, and as I threw a rock in, I fell in. I was drowning, but then I was lifted out, and nobody was there." That sounds familiar, ma'am.
+Back now into the night. Here's an interesting fast blast from Daniel in Reedley, California, who says, referring to the lady on the line here, he says, "You know that happened to me when I was 71. I was walking along a canal." I'm sorry, he was seven, not seventy-one. "When I was seven, I was walking along a canal, and as I threw a rock in, I fell in. I was drowning, but then I was lifted out, and nobody was there." That sound familiar? Ma'am?
 
 [02:34:49] Caller 14:  
 Oh, that sounds that sounds exactly right.

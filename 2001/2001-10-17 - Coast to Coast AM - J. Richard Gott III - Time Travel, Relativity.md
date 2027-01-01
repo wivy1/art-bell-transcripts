@@ -2187,7 +2187,7 @@ So yeah, I think I finally follow that now.
 Yeah,
 
 [02:27:35] Art Bell:  
-That's the only explanation I've ever heard that makes any sense. Most people just get stuck. Most scientists have talked to. Yeah, that's very interesting. All right, Wildcard line, you're on the air with Professor Gott. Hello.
+That's the only explanation I've ever heard that makes any sense. Most people just get stuck. Most scientists I've talked to. Yeah, that's very interesting. All right, Wildcard line, you're on the air with Professor Gott. Hello.
 
 [02:27:47] Caller 15 (Jeff):  
 Hi, Art.

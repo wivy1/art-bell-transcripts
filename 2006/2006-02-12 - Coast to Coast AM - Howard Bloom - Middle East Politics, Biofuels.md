@@ -2176,7 +2176,7 @@ And there are companies called Bechtel and Brown and Root and Halliburton, and t
 Right.
 
 [02:07:46] Howard Bloom:  
-And guess what fuels you can use in turbines? Ethane, methane. In other words, you can use ethanol or methanol. You can use biofuels. Now, take the possibilities of again using sugar cane stalks, tree bark, cheese whey-the stuff left over when you make cheese and butter waste.
+And guess what fuels you can use in turbines? Ethane, methane. In other words, you can use- or ethanol or methanol. You can use biofuels. Now, take the possibilities of again using sugar cane stalks, tree bark, cheese whey-the stuff left over when you make cheese and butter waste.
 
 [02:08:06] Art Bell:  
 Yeah.

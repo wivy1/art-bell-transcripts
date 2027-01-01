@@ -550,10 +550,10 @@ Really.
 What it's all about and why they stopped at 2004.
 
 [00:26:36] Art Bell:  
-You seem to know an awful lot. They stopped at 2012, actually. 2012.
+You seem to know an awful lot. They stopped at 2012, actually.
 
 [00:26:40] Caller 7 (Dave):  
-I'm sorry. I got the new year mixed up.
+2012. I'm sorry. I got the new year mixed up.
 
 [00:26:42] Art Bell:  
 But you know, since you know this much, you probably know what the deal is, right?

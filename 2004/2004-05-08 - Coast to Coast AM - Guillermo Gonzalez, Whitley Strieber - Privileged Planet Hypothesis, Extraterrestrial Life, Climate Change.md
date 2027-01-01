@@ -677,7 +677,7 @@ Now that's a possibility because life may only be possible in one way, and so DN
 So then, I guess from your point of view, bringing back samples from Mars, if they contained microscopic life, wouldn't conceivably be a danger to Earth because it would be a similar a DNA structure. There are scientists who worry that bringing back a sample from Mars might not be a brilliant thing to do.
 
 [00:54:39] Guillermo Gonzalez:  
-Now that's been separated from Earth life for a long time, because most of the transfer from Earth occurred over 3 billion years ago. In the more recent history, there have been far fewer impacts on the Earth, and so far fewer fragments have been blasted off the Earth in recent history. And so there's been a quarantine, so to speak.
+Now that's been separated from Earth life for a long time, because most of the transfer from Earth occurred over 3 billion years ago. In the more recent history, there have been far fewer impacts on the Earth, and so far fewer fragments have been blasted off the Earth in recent history. And so there's been a quarantine, so to speak, between the two planets.
 
 [00:55:00] Art Bell:  
 So there could be. You're agreeing there could be a danger.

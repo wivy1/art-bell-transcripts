@@ -1856,7 +1856,7 @@ Uh-huh.
 Could scratch their backside.
 
 [01:50:54] Art Bell:  
-No, no. I think the answer to that is no. If I recall correctly, their spinal cords, of course, were not attached. However, the head appeared to be functioning normally. Otherwise, is that correct?
+No, no. I think the answer to that is no. If I recall correctly, their spinal cords, of course, were not attached. However, the head appeared to be functioning normally otherwise. Is that correct?
 
 [01:51:05] Caller 15 (Michael):  
 Yeah, that is correct. The longest he got, the best results he got with the transfer of heads was about eight days.

@@ -1427,7 +1427,7 @@ Feel good. Listen. A while back, I read an article in Newsweek.
 Yes.
 
 [02:04:49] Caller 10 (Mad Max):  
-Where there were some scientists at some midwestern university, midwestern United States, where they had hooked up some electrodes to some experimentees, and they were running the brain waves that they had recorded from some swamis, from some adepts from India.
+Where there were some scientists at some mid-eastern university, mid-eastern United States, where they had hooked up some electrodes to some experimentees, and they were running the brain waves that they had recorded from some swamis, from some adepts from India.
 
 [02:05:13] Art Bell:  
 Yes.

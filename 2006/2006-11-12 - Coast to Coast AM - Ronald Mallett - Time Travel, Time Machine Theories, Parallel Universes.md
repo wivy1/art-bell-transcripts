@@ -726,7 +726,7 @@ Exactly, and the thing that you have to realize is that see, one of the aspects 
 Professor, how much money would you need to construct what you have pictured for us here? How much money would that take?
 
 [01:37:19] Ronald Mallett:  
-I'm not sure. The thing is that what we're doing is in stages. I'm a theoretical physicist, by the way, and I developed the basic equations. And I'm working with a collaborator who's an experimental physicist. He's an expert in lasers and in physics. There is this very, very important difference between theoretical and experimental physics.
+I'm not sure. The thing is that what we're doing is in stages. I'm a theoretical physicist, by the way, and I developed the basic equations. And I'm working with a collaborator who's an experimental physicist. He's an expert in lasers. And in physics, there is this very, very important difference between theoretical and experimental physics.
 
 [01:37:39] Art Bell:  
 Yes, of course.
@@ -1215,7 +1215,7 @@ No, no. You have to realize that when we're talking about creating this new univ
 But if you have two universes, don't you have double the mass, or is that-
 
 [02:30:18] Ronald Mallett:  
-You have double, but not in the same universe. You see what I'm getting at? In other words, what you're saying is so. If you were creating this universe in the other universe, but you're not. These are two separate universes, and they have their own energy conservation associated with each other, and they're not overlapping with each other. If they were in the same universe, then when you created the new universe, you would in fact be creating additional energy, but you're not.
+You have double, but not in the same universe. You see what I'm getting at? In other words, what you're saying is so if you were creating this universe in the other universe, but you're not. These are two separate universes, and they have their own energy conservation associated with each other, and they're not overlapping with each other. If they were in the same universe, then when you created the new universe, you would in fact be creating additional energy, but you're not.
 
 [02:30:47] Caller 16 (Vic):  
 Now, in - in theory, could you go back to the age of dinosaurs, or is it all? You know, how far back in time could you go?

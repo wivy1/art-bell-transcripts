@@ -114,7 +114,13 @@ In the tape that was released by Al Qaeda number two a few days ago, he asked al
 It's a good question, isn't it? He could be, and they would never tell us. If I was them, if I were them, I would. If he had died or been killed by one of our bombs, I would bury him quietly somewhere in the desert, and forevermore, nothing would be known. We would always imagine and fear he was still alive. Wouldn't you do that?
 
 [00:22:17] Caller 1:  
-Ah, yeah. I was actually thinking that if he did die, that would be when they would set it off, the American Hiroshima or some other plan that they have in the operational stage.
+Ah, yeah. I was actually thinking that if he did die, that would be when they would set it off.
+
+[00:22:26] Art Bell:  
+Set it off?
+
+[00:22:26] Caller 1:  
+The American Hiroshima or some other plan that they have in the operational stage.
 
 [00:22:34] Art Bell:  
 Oh, maybe I don't know that his death would bring that on. I don't even know if they really have a weapon, so we can speculate about that. But in terms of what to do if he died or was killed by one of our bombs, yeah, bury him and don't say a word. And I suppose years would go by before serious speculation began. West of the Rockies, you're on the air. Hello, going once, going twice. I hear the radio in the background. Going three times, east of the Rockies, you're on the air. Good morning.

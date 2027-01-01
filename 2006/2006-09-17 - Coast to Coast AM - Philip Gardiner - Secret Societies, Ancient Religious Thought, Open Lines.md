@@ -676,7 +676,7 @@ Oh, right. Well, the Serpent Grail. Basically, what there's a few things to it, 
 Okay.
 
 [01:03:10] Philip Gardiner:  
-one night, I was in bed with my wife one night, and one o'clock in the morning, reading a book, and she turned to me and she says, "Do you know that snake venom has been found to boost the immune system?" And because I had been so deeply entrenched in alchemy and all those kind of things for a couple of years, something sparked in my brain, and I had to run downstairs, and for just days and days afterwards, I went through everything. And two years later, wrote the Serpent Grail with Gary Osborne, and what we discovered was that snake venom and blood, when mixed together, actually forms an incredible immune boosting system for the body, and that basically stops you from, you know, catching diseases and all kinds of different things, and it's been scientifically proven.
+one night, I was in bed with my wife one night, and one o'clock in the morning, reading a book, and she turned to me and she says, "Do you know that snake venom has been found to boost the immune system?" And because I had been so deeply entrenched in alchemy and all those kind of things for a couple of years, something sparked in my brain, and I had to run downstairs, and for just days and days afterwards, I went through everything. And two years later, wrote The Serpent Grail with Gary Osborn, and what we discovered was that snake venom and blood, when mixed together, actually forms an incredible immune boosting system for the body, and that basically stops you from, you know, catching diseases and all kinds of different things, and it's been scientifically proven.
 
 [01:04:04] Art Bell:  
 What kind of snake? Any kind of snake?

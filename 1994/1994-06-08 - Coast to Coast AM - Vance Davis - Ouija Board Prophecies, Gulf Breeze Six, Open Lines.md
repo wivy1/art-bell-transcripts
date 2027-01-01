@@ -3774,9 +3774,9 @@ Sure.
 All right. Feeling the mood to hold somebody? There you are. And then of course they'll be injecting it directly into our ear. We'll be back.
 
 [02:26:21] Art Bell:  
-Good morning. Well, this has been a lot of fun this morning. Here's a fax from Jim, KIDO in Boise, Idaho. Art, Charlie is full of crap. My father, while having a heart attack in the hospital, had a near-death experience. The nurse even asked him if he felt light floating and as if he saw lights. He said yes.
+Good morning. Well, this has been a lot of fun this morning. Here's a fax from Jim, KIDO in Boise, Idaho. "Art, Charlie is full of crap. My father, while having a heart attack in the hospital, had a near-death experience. The nurse even asked him if he felt light floating and as if he saw lights. He said yes."
 
-So from me to Charlie, drop dead, pal, or put another way, I suppose, have an NDE on us.
+"So from me to Charlie, drop dead, pal." Or put another way, I suppose, have an NDE on us.
 
 Back to Denver. Thank you for holding. Hello there.
 
