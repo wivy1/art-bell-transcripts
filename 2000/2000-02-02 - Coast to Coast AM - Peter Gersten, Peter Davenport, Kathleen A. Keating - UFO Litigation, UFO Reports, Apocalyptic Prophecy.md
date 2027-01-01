@@ -1244,7 +1244,7 @@ Right.
 Called The Threat by Dr. Jacobs, and last night the professor took him on and felt that that was just a matter of perception-that they in fact are interested. Most of them are interested in our welfare, but you think they're demonic.
 
 [01:11:54] Kathleen A. Keating:  
-I'm not the only one. There are a lot of theologians that believe that the Bible seems to support that, in the fact that the first few layers of the heavens above us are filled with demons that we cannot see as of yet, but that's going to change. That's due to change very soon.
+I'm not the only one. There are a lot of theologians that believe that. The Bible seems to support that, in the fact that the first few layers of the heavens above us are filled with demons that we cannot see as of yet, but that's going to change. That's due to change very soon.
 
 [01:12:15] Art Bell:  
 You mean that which is not visible to us now will suddenly be visible?
