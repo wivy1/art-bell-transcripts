@@ -245,7 +245,13 @@ Things like that.
 But I didn't at the beginning. I thought, boy, everybody will be glad to hear about this.
 
 [00:12:25] Art Bell:  
-Did he tell you on what basis when he originally said it? He made that statement. I mean, there must have been something that would make him say that.
+Did he tell you on what basis when he originally said it?
+
+[00:12:30] Bob White:  
+No, I wish he-
+
+[00:12:31] Art Bell:  
+He made that statement. I mean, there must have been something that would make him say that.
 
 [00:12:35] Bob White:  
 Really, and that's what I've been trying to find out, and that's what the scientist from NASA has told me. We've contacted him, and he's going to do an analysis on it. There's only four laboratories in the world that can do isotope tests on chromium.
@@ -2642,7 +2648,7 @@ Cooper, Gordon Cooper. I read his book, Leap of Faith. Him and I. He was on a Fo
 Have you been told anything in private by any of them that goes beyond what we know?
 
 [02:35:02] David B. Sereda:  
-The only not by the astronauts, but John Schuessler, who was an engineer on Gemini and also retired at NASA in 1998. The last thing he did is built the Advanced Propulsion Web for NASA. He is now the head of MUFON. I'm speaking at Roswell, incidentally, and MUFON this summer, this month, in July 3rd in Roswell and July 16th at MUFON Denver. And Schuessler is now the head of MUFON. So I asked him, "What are you doing in the UFO movement? I mean, you're NASA, basically. Your- Oberg used to work for Schuessler.
+The on- not by the astronauts, but John Schuessler, who was an engineer on Gemini and also retired at NASA in 1998. The last thing he did is built the Advanced Propulsion Web for NASA. He is now the head of MUFON. I'm speaking at Roswell, incidentally, and MUFON this summer, this month, in July 3rd in Roswell and July 16th at MUFON Denver. And Schuessler is now the head of MUFON. So I asked him, "What are you doing in the UFO movement? I mean, you're NASA, basically. Your- Oberg used to work for Schuessler.
 
 [02:35:38] Art Bell:  
 Yes.

@@ -2064,7 +2064,7 @@ Like 400.
 That may be. But you know, we've continued to increase the amount of carbon in the atmosphere, but the temperature hasn't risen. Not in the last 20 years.
 
 [01:30:25] Art Bell:  
-Say what? We're hitting record after record after record. Now that doesn't mean everywhere. That doesn't mean that if you're sitting up in Green Bay soon, you may not say, "My God, it's cold." And they talk about global warming. That one doesn't work. You know that.
+Say what? We're hitting record after record after record. Now that doesn't mean everywhere. That doesn't mean that if you're sitting up in Green Bay soon, you may not say, "My God, it's cold and they talk about global warming." That one doesn't work. You know that. You're a scientist.
 
 [01:30:41] Caller 16 (Scott):  
 No, but the data. The data being there's more than one data set, and there's the data put forth by NOAA, which is adjusting the raw data. And when you look at the actual raw data, the regression line through it shows a very real cooling trend for the last 18 years.

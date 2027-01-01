@@ -924,7 +924,7 @@ Oh, I most certainly did.
 What were the results?
 
 [00:51:52] Art Bell:  
-The results were very specific. In other words, well, the actual results were not specific, and that it is not yet found. However, Ed Dames told me where the cane was. It was in a Footlocker, and actually, it's entirely possible we're looking for an aunt of mine who may have received a Footlocker after my father's passing, in which it is said that cane is contained. Now, we're searching for her now to have her look for exactly that. So there's no end result yet. In other words, we haven't reached her, and we don't know. But it's very much pointing in that direction. And when I told my mother about the remote viewing, she said, "Oh, contact Aunt." I won't give her name. And so that's the stage we're at now. We haven't found it yet because we haven't found her. But we're looking.
+The results were very specific. In other words, well, the actual results were not specific in that it is not yet found. However, Ed Dames told me where the cane was. It was in a Footlocker, and actually, it's entirely possible we're looking for an aunt of mine who may have received a Footlocker after my father's passing, in which it is said that cane is contained. Now, we're searching for her now to have her look for exactly that. So there's no end result yet. In other words, we haven't reached her, and we don't know. But it's very much pointing in that direction. And when I told my mother about the remote viewing, she said, "Oh, contact Aunt." I won't give her name. And so that's the stage we're at now. We haven't found it yet because we haven't found her. But we're looking.
 
 [00:52:47] Caller 7 (Joe):  
 Well, it sounds like it may work.

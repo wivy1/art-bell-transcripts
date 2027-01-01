@@ -1417,7 +1417,7 @@ Yes.
 Cool.
 
 [01:36:50] Caller 20 (Scott):  
-It does not take gasoline, either. Any sort of.
+It does not take gasoline, either. Any sort of propellant.
 
 [01:36:53] Art Bell:  
 I wouldn't think it would. I mean, you don't. I don't think you defy a gravity at least sustainably with gasoline and piston engine.

@@ -2560,7 +2560,7 @@ Yeah, you are. Something about a triangle.
 Yeah, you said that the Dresden sphere was shaped as a triangle.
 
 [02:12:17] Art Bell:  
-Okay, no. I'm. Please listen on the air. We can't continue with that. What I said was, there are some scientists. This was a legit story the other day. Not what I did earlier today. There were some are some scientists who believe that if it turns out to be a triangular shape, you know. There's in essence a perfect triangle. That that would be the sign that it's an alien civilization and they wish to communicate. You would not find perfect triangles in nature. That was the sort of the angle of the discussion. So, if it does turn out to be essentially a perfect triangle, that's an alien civilization trying to say hello, trying to say, "Hey, we're out here," and so forth. We'll see. The big dishes are pointed that way.
+Okay, no. I'm. Please listen on the air. We can't continue with that. What I said was, there are some scientists. This was a legit story the other day. Not what I did earlier today. There were some are some scientists who believe that if it turns out to be a triangular shape - you know, there's in essence a perfect triangle - that that would be the sign that it's an alien civilization and they wish to communicate. You would not find perfect triangles in nature. That was the sort of the angle of the discussion. So, if it does turn out to be essentially a perfect triangle, that's an alien civilization trying to say hello, trying to say, "Hey, we're out here," and so forth. We'll see. The big dishes are pointed that way.
 
 [02:13:11] Art Bell:  
 Let's go to Royal Oaks, Michigan. Royal Oak, Michigan, I guess. Hello.

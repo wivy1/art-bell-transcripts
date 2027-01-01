@@ -925,7 +925,7 @@ It kind of comes to me, but it's so aware that you know. In the letter he wrote 
 Now this, Allan, is obviously not what you do, but again, in his mind, it shows you that he believes there's something else out there.
 
 [01:37:23] Allan Botkin:  
-Right. Right, and that's an interesting story. It's difficult for me to comment on all the aspects of it. It is true that in IADCs, people often get very good advice. What they perceive as very good advice from the deceased, and if they follow it, they're in all cases glad they did. Like the woman caller before, who experienced what she say was her father,
+Right. Right, and that's an interesting story. It's difficult for me to comment on all the aspects of it. It is true that in IADCs, people often get very good advice. What they perceive as very good advice from the deceased, and if they follow it, they're in all cases glad they did. Like the woman caller before, who experienced - what'd she say it was, her father?
 
 [01:37:53] George Noory:  
 Yes,

@@ -1052,7 +1052,7 @@ I think you could. Cancer cells reproduce as if they are embryonic cells.
 Precisely,
 
 [02:15:26] Jeanne Cavelos:  
-They're just you know in a tiny little embryo, and they need to help the embryo grow as fast as possible. So they are reproducing like crazy, much more than adult cells in our bodies would. So when our cells get to be adult and in their you know middle age, they tend to divide much more slowly. Some of them don't divide at all.
+As if they're just you know in a tiny little embryo, and they need to help the embryo grow as fast as possible. So they are reproducing like crazy, much more than adult cells in our bodies would. So when our cells get to be adult and in their you know middle age, they tend to divide much more slowly. Some of them don't divide at all.
 
 [02:15:52] Art Bell:  
 And we die eventually. In other words-

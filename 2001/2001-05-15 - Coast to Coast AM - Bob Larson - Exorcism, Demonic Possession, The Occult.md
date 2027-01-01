@@ -413,7 +413,7 @@ And I'm starting to, if they're about to explode, I'm going to look at you, grab
 I hear you.
 
 [00:33:55] Bob Larson:  
-You know, and people will say, well, if it's God's power, well, now wait a minute. There is also, you know, the human will involved here too, and so when you first begin to deal with someone in an exorcism, you're dealing not just with the evil, but the will of the person, which may have been acting in concert with that demon. In other words, they may have been until now allowing that demon to use them for violent purposes, and so you've got to, when you first encounter them, talk that person into a moral state where they will resist that evil because they may not have been doing it, and so you've got the cooperativeness of the will and the human strength versus the supernatural.
+You know, and people will say, "Well, if it's God's power-" Well, now wait a minute. There is also, you know, the human will involved here too, and so when you first begin to deal with someone in an exorcism, you're dealing not just with the evil, but the will of the person, which may have been acting in concert with that demon. In other words, they may have been until now allowing that demon to use them for violent purposes, and so you've got to, when you first encounter them, talk that person into a moral state where they will resist that evil because they may not have been doing it, and so you've got the cooperativeness of the will and the human strength versus the supernatural.
 
 [00:34:37] Art Bell:  
 Well, you must have a lot of work because I'm sorry to keep referring to Father Malachi, the late Father Malachi Martin, but he taught me so much. And one of the things he told me was he took care of the Manhattan area in New York.

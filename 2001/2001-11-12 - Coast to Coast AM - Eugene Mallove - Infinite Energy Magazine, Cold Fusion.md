@@ -485,7 +485,7 @@ How you doing, George?
 I'm doing okay, thanks.
 
 [00:45:59] Caller 13 (Jack):  
-Good. It appears to me that what happened in New York this morning is possible. This plane had been hijacked on its way down the runway.
+Good. It appears to me that what happened in New York this morning is possible this plane had been hijacked on its way down the runway.
 
 [00:46:10] George Noory:  
 Why do you say that?

@@ -1507,7 +1507,7 @@ Well, you have to Google this. A DNA transistor means you would take the transis
 Yeah, but we're millions of miles from being able to do that.
 
 [01:47:58] David B. Sereda:  
-We're not. That's what I'm saying. Look up DNA transistors. There are.
+We're not. That's what I'm saying. Look up DNA transistors. They are so close to doing this.
 
 [01:48:02] Art Bell:  
 Well, I mean, I think they are theoretical physicists are thinking about this stuff, but I don't know of anybody who's actually done it.
