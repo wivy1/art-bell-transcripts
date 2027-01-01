@@ -266,7 +266,7 @@ They did.
 I wouldn't either. So you know, so George was exhibiting emotional, I don't know, trauma of some sort.
 
 [00:29:37] Joel Martin:  
-Well, sure, he was worried about money. Some people said he was worried about the house. He was probably worried about Kathy because Kathy was afraid of being there. Several people told me there are so many different versions. You see, but they all come down to one thing: there was a need for them to do something about their economic situation. That was not an expensive house by today's standards,
+Well, sure, he was worried about money, some people said. He was worried about the house. He was probably worried about Kathy because Kathy was afraid of being there, several people told me. There are so many different versions. You see, but they all come down to one thing: there was a need for them to do something about their economic situation. That was not an expensive house by today's standards,
 
 [00:30:01] Art Bell:  
 Right,

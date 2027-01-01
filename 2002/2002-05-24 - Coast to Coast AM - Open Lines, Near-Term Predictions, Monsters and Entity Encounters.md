@@ -2665,7 +2665,7 @@ I'm fine, thank you. I'm Steve from Salt Lake City.
 All right, Steve.
 
 [02:38:15] Caller 24 (Steve):  
-I just thought I'd share with you guys the story I heard the lady say earlier that she hadn't had too many gentlemen call in.
+I just thought I'd share with you guys the story. I heard the lady say earlier that she hadn't had too many gentlemen call in.
 
 [02:38:22] Art Bell:  
 That's true.
