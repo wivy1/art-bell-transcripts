@@ -4801,7 +4801,7 @@ Yes. If that happens in the second half of his presidency, to say we don't have 
 Oh, I do.
 
 [03:08:05] Caller 35 (Charlie):  
-Oh, come on. He didn't. He shrugged the deficit. Ronald Reagan increased it. He had no major, you know, foreign policy problems. The man is a great president.
+Oh, come on. He didn't. He shrunk the deficit. Ronald Reagan increased it. He had no major, you know, foreign policy problems. The man is a great president.
 
 [03:08:18] Art Bell:  
 Well, I'll give you this, Charlie. He has not yet had any serious problems. What he has endeavored to do in the foreign policy arena has pretty much worked. The economy right now is going pretty well. Unemployment's down. Gas taxes are going to be repealed. That one will go for the Republicans. And minimum wage may go up. All of that's good. And generally, when the economy is good, presidents get reelected.
