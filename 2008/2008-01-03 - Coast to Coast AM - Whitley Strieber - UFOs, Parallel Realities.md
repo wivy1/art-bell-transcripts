@@ -1395,7 +1395,7 @@ Well, obviously that could be the case. It could easily be a dream from listenin
 The light and sound part?
 
 [02:05:00] Whitley Strieber:  
-Oh yeah, absolutely. The light part, especially, not necessarily the sound part, but the light part. The sound part, I'm sure I could find cases where that had happened, because it doesn't. It rings a vague bell with me, but they're not frequent. The light part is just endemic to the experiences. I've experienced that myself,
+Oh yeah, absolutely. The light part, especially, not necessarily the sound part, but the light part. The sound part, I'm sure I could find cases where that had happened, because it doesn't- it rings a vague bell with me, but they're not frequent. The light part is just endemic to the experiences. I've experienced that myself,
 
 [02:05:22] Caller 8:  
 Like the whole room lit up.
