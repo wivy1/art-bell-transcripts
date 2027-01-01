@@ -1259,7 +1259,7 @@ Yeah, we
 You had light, so you're saying you must have stood there, or sat there. I don't know what position you were in.
 
 [01:34:38] Richard Picciotto:  
-The lady, we were tossed around. I was thrown. I-
+Lay there. We were tossed around. I was thrown. I-
 
 [01:34:40] Art Bell:  
 Thrown.
