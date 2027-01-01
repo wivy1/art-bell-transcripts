@@ -1255,7 +1255,7 @@ I'm sorry. Go ahead.
 I say, long enough for you to call a friend and say, "Go look at that."
 
 [02:24:56] Caller 1 (Randall Tomes):  
-Oh yeah, yeah. I had a friend come over to my house. He drove about 15 minutes, and we sat here and watched him for another 15. And I didn't even actually see it from the start. I came out and had seen them. I don't know how long they've been flying out there.
+Oh yeah, yeah. I had a friend come over to my house. He drove about 15 minutes, and we sat here and watched 'em for another 15. And I didn't even actually see it from the start. I came out and had seen them. I don't know how long they've been flying out there.
 
 [02:25:10] Art Bell:  
 All right. It was- Listen, sorry to awaken you, but I responded to your fax to me, and I wanted to get that on the air.

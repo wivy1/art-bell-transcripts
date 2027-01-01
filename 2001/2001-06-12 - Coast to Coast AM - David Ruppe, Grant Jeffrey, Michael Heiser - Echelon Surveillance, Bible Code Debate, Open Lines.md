@@ -2875,22 +2875,28 @@ Yeah. Hey, Art. I got an idea for you for like a segment on your show.
 Yes.
 
 [04:06:47] Caller 12 (Tom):  
-Maybe you could set up like once a week, like a world government watch. One world government watch. You know where people could report in. What do you think?
+Maybe you could set up like once a week, like a world government watch. One world government watch. You know where people could report in things.
 
 [04:06:55] Art Bell:  
-What do you think about the one world government?
+What do you think? What do you think about the one world government?
 
 [04:06:57] Caller 12 (Tom):  
-Oh, I believe it.
+Oh, I believe it. I believe it's coming.
 
 [04:07:00] Art Bell:  
-I believe it's coming. Maybe it's a good thing.
+Maybe it's a good thing.
 
 [04:07:01] Caller 12 (Tom):  
-Yeah, biblically no. Otherwise, biblical probably. All right, but probably yes. But well,
+Yeah, biblically no. Otherwise, biblical probably-
+
+[04:07:07] Art Bell:  
+Well, all right, but-
+
+[04:07:08] Caller 12 (Tom):  
+Probably yes.
 
 [04:07:09] Art Bell:  
-Yes. In other words, one world means no more wars, right?
+But, well, yes. In other words, one world means no more wars, right?
 
 [04:07:15] Caller 12 (Tom):  
 Mm-hmm.

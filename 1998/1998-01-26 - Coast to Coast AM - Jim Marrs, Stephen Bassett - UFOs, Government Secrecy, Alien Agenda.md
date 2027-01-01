@@ -272,7 +272,7 @@ There has, yeah, there has. But as far as the abduction phenomena goes, you've a
 Why are they taking people?
 
 [00:27:42] Jim Marrs:  
-That's a good question. The thing is, though, I don't think that it's anything to get overly fearful about because there is absolutely no hard documentation to show that people are being swapped and not brought back. There's a lot of claims to that, but most all the abductees they come back. Okay, they may have a little pinprick here, a little mark there, but they all come back now. And let me add this: in researching my book Alien Agenda, I was stupefied to find, and I'm still running into them more and more people who, once they know that you're taking this subject seriously and are not making any judgments towards anybody, they start telling you, "Well, look." And I'm running into more and more people who say, "Look, I have had a similar type experience, but I did not feel like that it was fearful or a negative experience. I thought it was kind of neat. I agreed to work with them, and I came back. I didn't say anything because I don't want the ridicule. I didn't go to see a psychologist because I didn't think it was any big thing." So what I'm learning is is that all of these abduction tales that we've been hearing about are people who have had a negative experience, and they want to know what's happened to them, and they seek professional help or they go on the talk shows. And yet, past them, there's apparently a significant number, maybe even an equal number of people who have had the same experience, but don't have that. Don't put that negative connotation on it, and they just say, "Hey, that's kind of neat," and they go on. Isn't that amazing?
+That's a good question. The thing is, though, I don't think that it's anything to get overly fearful about because there is absolutely no hard documentation to show that people are being swiped and not brought back. There's a lot of claims to that, but most all the abductees they come back. Okay, they may have a little pinprick here, a little mark there, but they all come back now. And let me add this: in researching my book Alien Agenda, I was stupefied to find, and I'm still running into them more and more people who, once they know that you're taking this subject seriously and are not making any judgments towards anybody, they start telling you, "Well, look." And I'm running into more and more people who say, "Look, I have had a similar type experience, but I did not feel like that it was fearful or a negative experience. I thought it was kind of neat. I agreed to work with them, and I came back. I didn't say anything because I don't want the ridicule. I didn't go to see a psychologist because I didn't think it was any big thing." So what I'm learning is is that all of these abduction tales that we've been hearing about are people who have had a negative experience, and they want to know what's happened to them, and they seek professional help or they go on the talk shows. And yet, past them, there's apparently a significant number, maybe even an equal number of people who have had the same experience, but don't have that. Don't put that negative connotation on it, and they just say, "Hey, that's kind of neat," and they go on. Isn't that amazing?
 
 [00:29:22] Art Bell:  
 Do you believe that there has been a deal between those that are visiting and our government with respect to abductions and human experimentation?
@@ -353,10 +353,10 @@ Wouldn't the face on Mars do the trick? If the face on Mars is
 No, it's going to have to be something more immediate than that.
 
 [00:35:12] Art Bell:  
-Well, but if it's not natural, if the new spacecraft we've got up there takes a look and everything that Richard C. Hoagland has ever said and others turns out to be true, and this was a product of some prior civilization, and is put there kind of like the pyramids and the Sphinx on Earth have been put here, but to be seen by space from us here on Earth, that's going to isn't going to change everything.
+Well, but if it's not natural, if the new spacecraft we've got up there takes a look and everything that Richard C. Hoagland has ever said and others turns out to be true, and this was a product of some prior civilization, and is put there kind of like the pyramids and the Sphinx on Earth have been put here, but to be seen by space from us here on Earth, that's going to - isn't it going to change everything?
 
 [00:35:43] Jim Marrs:  
-Absolutely, the teeter totter of our worldview, our paradigm, is going to just you know drop from one side to the other. But what I'm getting at is this: this is the thing I see. I think that if it's something that appears, say, above a major U.S. city, okay,
+Absolutely, the teeter totter of our worldview, our paradigm, is going to just you know drop from one side to the other. But what I'm getting at is this: this is the thing I fear. I think that if it's something that appears, say, above a major U.S. city, okay,
 
 [00:35:58] Art Bell:  
 Yes.
@@ -623,7 +623,7 @@ Oh, the reverse speech interpretation.
 Yes.
 
 [00:57:24] Jim Marrs:  
-Yeah. Okay. Let me finish that real quick, then. Thank you for bringing that back up. That just kind of got set over to the side. The statement that apparently they got in analyzing with reverse speech was he said to hell with the this and keep in mind this was when they were asking him about this sex scandal thing, and he says to hell with the earth, the desert will answer. Which you know that doesn't sound like he's got anything at all to do that. Apparently his mind's on other things. Okay, and as I pointed out first, to hell with the earth. There is the interpretation that what he means by that is that the way that people, including presidents, have been muzzled over the years about this issue is to tell them that if they speak out, if it causes widespread social disruption and perhaps launch an invasion against the earth and destroy the earth. Well, that's pretty serious stuff. A lot of people think twice before they bring that up. But I think that's just about played out its last because it to me anyway. It's obvious that there is nobody out there with an immediate goal of conquering the Earth, because if that was what they wanted to do, and if they had technology to the point to where they could go interstellar travel or go through walls or some of the stuff that's been reported that UFOs can do-knock out, you know, computers and all electromagnetic equipment-hey, they would have invaded us this long before now, right?
+Yeah. Okay. Let me finish that real quick, then. Thank you for bringing that back up. That just kind of got set over to the side. The statement that apparently they got in analyzing with reverse speech was he said to hell with the this and keep in mind this was when they were asking him about this sex scandal thing, and he says to hell with the earth, the desert will answer. Which you know that doesn't sound like he's got anything at all to do that. Apparently his mind's on other things. Okay, and as I pointed out first, to hell with the earth. There is the interpretation that what he means by that is that the way that people, including presidents, have been muzzled over the years about this issue is to tell them that if they speak out, it could cause widespread social disruption and perhaps launch an invasion against the earth and destroy the earth. Well, that's pretty serious stuff. A lot of people think twice before they bring that up. But I think that's just about played out its last because it to me anyway. It's obvious that there is nobody out there with an immediate goal of conquering the Earth, because if that was what they wanted to do, and if they had technology to the point to where they could go interstellar travel or go through walls or some of the stuff that's been reported that UFOs can do-knock out, you know, computers and all electromagnetic equipment-hey, they would have invaded us this long before now, right?
 
 [00:58:53] Art Bell:  
 And the reference to the desert.
@@ -758,7 +758,7 @@ Right? In fact, let me make this statement right now. I think we, the American p
 That's right.
 
 [01:22:56] Jim Marrs:  
-Who is our leader? Who's running the show? It's the president and the head of the CIA. And the Joint Chiefs can't get to the information. Then who's in charge? This is what we need to start focusing on.
+Who is our leader? Who's running the show? If the president and the head of the CIA and the Joint Chiefs can't get to the information, then who's in charge? This is what we need to start focusing on.
 
 [01:23:06] Art Bell:  
 All right, and so we shall. It is the top of the hour again. We're going to break. What a good question! What's your answer? Who is running the show? Yanking the strings? Making and breaking presidents? This is Coast to Coast AM.
@@ -986,7 +986,13 @@ Well, surely if they were pulled out, the fighting would resume in Bosnia.
 Probably so, but you know, you've got the same situation in Ireland. You know, if the British pulled out, the Catholics and Protestants would be at each other's throats again.
 
 [01:43:57] Art Bell:  
-Absolutely true. So the people who make the arms are pulling the strings. And that nation's isn't going in there. No, they're ready to go into Iraq. So again, though, the people who make the arms, Jim, are the ones pulling the strings. Is that right?
+Absolutely true. So the people who make the arms are pulling the strings.
+
+[01:44:01] Jim Marrs:  
+The United Nations isn't going in there.
+
+[01:44:03] Art Bell:  
+No, they're ready to go into Iraq. So again, though, the people who make the arms, Jim, are the ones pulling the strings. Is that right?
 
 [01:44:12] Jim Marrs:  
 Probably so. You're talking about you're about the people with the heavy bucks and the people, you know. I could name names, and but it wouldn't mean anything to most people. You wouldn't know these names. The people who are really in charge, you rarely even hear about.

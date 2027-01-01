@@ -1001,7 +1001,7 @@ Well, you know what? First, the caller's memory was very well. The name of that 
 Well, that's what I was about to say. All right, so
 
 [01:49:37] Mark Fuhrman:  
-Ms. Clark would not present this.
+Marcia Clark would not present this.
 
 [01:49:38] Art Bell:  
 Why not?
@@ -1322,7 +1322,7 @@ Oh, it'd be great. I'd love it.
 To go after it as a detective, a trained detective.
 
 [02:19:35] Mark Fuhrman:  
-Oh, absolutely. Whichever the way the chips fall, too. You report not what you want, but you report what really occurred. And I think the one thing that people don't understand in this is there's people that have nothing to gain and actually are very afraid at even talking. And tell Lieutenant Marcellus, Dot was getting ready to die. Is the only he was the intelligence officer that was first assigned to go out and look at this wreck.
+Oh, absolutely. Whichever the way the chips fall, too. You report not what you want, but you report what really occurred. And I think the one thing that people don't understand in this is there's people that have nothing to gain and actually are very afraid at even talking. Until Lieutenant Marcellus was getting ready to die, is the only- he was the intelligence officer that was first assigned to go out and look at this wreckage.
 
 [02:20:02] Art Bell:  
 Do you mean Major Marcel?

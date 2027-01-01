@@ -1652,7 +1652,7 @@ I'm not sure.
 Right. Well, this is the kind of you're not sure because it doesn't fit into your belief system, and bringing the conscious like 40 years ago, if he asked somebody if they believed in a UFO, they'd probably say no. But today, 40 years later, if he asks someone if they believe in UFOs, they're crazy if they don't. The consciousness of our world is raising up to understand and comprehend the Creator, and we along the way are trying to figure out with our minds. But when we go a little too far, things like that happened with Courtney Brown. I don't know if -
 
 [00:56:48] Art Bell:  
-No, you see, that's where I differ, and I don't understand what occurred with Courtney Brown. The remote viewing aspect of it totally aside, there's a great deal of physical evidence. There's a fraudulent picture, and there's a refusal on his part to examine or to allow any physical evidence that he now still claims to have to be examined. Well, that there's nothing hard to understand about that for me. Not any of it. I'm Art Bell, and this is CBC.
+No, you see, that's where I differ, and I don't understand. What occurred with Courtney Brown, the remote viewing aspect of it totally aside, there's a great deal of physical evidence. There's a fraudulent picture, and there's a refusal on his part to examine or to allow any physical evidence that he now still claims to have to be examined. Well, that there's nothing hard to understand about that for me. Not any of it. I'm Art Bell, and this is CBC.
 
 [00:57:27] Unknown Speaker 1 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.

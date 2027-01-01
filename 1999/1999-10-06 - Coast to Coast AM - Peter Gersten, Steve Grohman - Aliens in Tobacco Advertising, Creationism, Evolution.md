@@ -2198,7 +2198,7 @@ And I sent you like a printout of some website I found that had like they were s
 No, I didn't. Because I'd like to buy one. Were they really expensive? Or
 
 [02:05:24] Caller 8 (Dean):  
-I think it was like $1,200. It was a small remote controlled device.
+I think it was like $1,200. It was a small remote controlled device, about three feet.
 
 [02:05:29] Art Bell:  
 Oh, mine mine was 150 feet from one point of the triangle to the other, minimum.

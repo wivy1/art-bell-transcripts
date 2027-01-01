@@ -296,10 +296,10 @@ Yeah, that's what I hear. Yeah,
 I think he's going to go for a woman.
 
 [00:22:11] Caller 3 (Laser Cat):  
-No, no, no! He's going to join forces with the Body and the Donald's going to go all the way. You mark my words.
+No, no, no! He's going to join forces with the Body and the Donald's going to go all the way.
 
 [00:22:19] Art Bell:  
-Okay, fine. You and I will have a bet. I say he will.
+You mark my words. Okay, fine. You and I will have a bet. I say he will.
 
 [00:22:23] Caller 3 (Laser Cat):  
 Laser Cat, and you have a bet.
@@ -2037,7 +2037,7 @@ Not according to satellite data.
 Oh, please!
 
 [01:29:31] Caller 16 (Scott):  
-Last 18 years,
+Not for the past 18 years.
 
 [01:29:32] Art Bell:  
 Get under some of these Cat 5 hurricanes and cyclones and typhoons that are occurring, and I mean, what you're saying is just doesn't hold water. Sorry.
@@ -2996,7 +2996,13 @@ Okay.
 Yeah, when they each presented themselves, and the one there was only one that didn't talk when I was there, and he was ET-looking, and he came forward towards me, and that's when a jinn popped out from his head, and came up and touched me in my forehead and said, "Accept Christ," and
 
 [02:13:50] Art Bell:  
-And where you went, you refused.
+And away you went.
+
+[02:13:51] Caller 24:  
+I refused.
+
+[02:13:52] Art Bell:  
+You refused?
 
 [02:13:53] Caller 24:  
 I refused.

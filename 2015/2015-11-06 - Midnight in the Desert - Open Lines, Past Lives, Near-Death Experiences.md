@@ -2710,7 +2710,7 @@ Even if you could just- yeah, even if you could just magically make it appear, i
 Well, I don't know. Listen, we're talking about the possibility of an alien race that would be able to control the power of a star, as described by Doctor Kaku, right? So one would imagine they might have ways around these things.
 
 [02:20:50] Caller 40:  
-If they could manipulate the basic principles of the universe, I don't think they'd bother making megastructures. But you know, I'd say the likelihood is that what you have is a very dense cloud structure around the star that you know, imagine like the rings of a planet, like Saturn. Same kind of thing, just you know, they never formed.
+If they could manipulate the basic principles of the universe, I don't think they'd bother making megastructures. But you know, I'd say the likelihood is that what you have is a very dense cloud structure around the star that you know, imagine like the rings of a planet, like Saturn. Same kind of thing, just you know, they never formed into planetoids yet.
 
 [02:21:11] Art Bell:  
 The problem with that theory. The problem with that theory, sir, is that these light dimming and then brightening is very sharp, indicating that it's a very sharp structure of some sort where a cloud of some kind, as you're talking about, would lead to a much slower dimming and a much slower brightening as you came in and out of something that was of various density.

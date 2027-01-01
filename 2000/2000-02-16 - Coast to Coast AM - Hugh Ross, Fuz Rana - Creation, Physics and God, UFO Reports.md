@@ -565,7 +565,7 @@ I mean, I had that same experience as an astronomer up in Canada, and we were ob
 Doctors, when you look into God's firmament and all the stars, and now we are finding out planets are more likely than not revolving around these stars. Despite the recent announcement by some scientists that they believe there may be no life out there, that is very recent. Is it not logical, as was suggested again in contact by Jodie Foster, I think that if there are not others out there, what a giant waste of space! I think she said, and that seemed logical. How do you come down on this subject of extraterrestrial life?
 
 [01:08:24] Hugh Ross:  
-Well, Carl had the different actors and actresses. I'm talking about Carl Sagan in that movie, Contact. Repeat that line. It's all such a waste of words. The only ones.
+Well, Carl had the different actors and actresses - I'm talking about Carl Sagan in that movie, Contact - repeat that line, "It's all such a waste if we're the only ones."
 
 [01:08:35] Art Bell:  
 Yes.

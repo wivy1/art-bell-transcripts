@@ -1501,7 +1501,13 @@ Yes,
 Then it preys on fear, and that which is of fear becomes and manifests into physical. See what I mean?
 
 [01:16:41] Art Bell:  
-Yeah, I see exactly what you mean, and I think that's entirely possible that the amount of fear is actually able, an emotion is able to generate that which is feared. It builds on itself and it feeds on itself, and you create it.
+Yeah, I see exactly what you mean, and I think that's entirely possible that the amount of fear is actually able-
+
+[01:16:49] Caller 13:  
+Or emotion.
+
+[01:16:50] Art Bell:  
+Or an emotion is able to generate that which is feared. It builds on itself and it feeds on itself, and you create it.
 
 [01:17:00] Caller 13:  
 Yes, exactly.

@@ -3752,13 +3752,13 @@ No.
 Oh no, it's not Larry Nichols. No, I wouldn't have any reason to believe that, Larry. And since I've got you on the phone, where's the proof?
 
 [03:14:43] Caller 49:  
-Where's the proof?
+Where's the proof of what?
 
 [03:14:44] Art Bell:  
-Yes, you have proof that it was some sort of drug deal that you're talking about there.
+Yes, you have proof that it was some sort of drug deal that you're talking about there?
 
 [03:14:48] Caller 49:  
-Oh, I was just suggesting.
+Oh, I was just suggesting that you-
 
 [03:14:50] Art Bell:  
 Suggesting. Well, see. All right. Thank you, Larry Nichols.

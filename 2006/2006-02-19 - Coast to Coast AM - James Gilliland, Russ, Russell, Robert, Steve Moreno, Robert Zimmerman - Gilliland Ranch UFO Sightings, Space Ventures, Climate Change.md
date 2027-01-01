@@ -836,10 +836,10 @@ Well, yes, you get.
 No, not.
 
 [00:52:20] Robert Zimmerman:  
-Yes, you do. They're always talking about how it's very bad. We're all going to be a foot under water. We're going to get flooding. It's going to major hurricanes. It's always dressed in those things.
+Yes, you do. They're always talking about how it's very bad. We're all going to be a foot under water. We're going to get flooding. It's going to major hurricanes. It's always dressed in the gloom and doom -
 
 [00:52:29] Art Bell:  
-Yes, but that's not everybody dies.
+Well, those things, yes, but that's not everybody dies.
 
 [00:52:32] Robert Zimmerman:  
 Well, I'm using a cliche of the attitude. It's doom and gloom, and it's a disaster. We have to deal with it. You yourself just said we're in deep trouble.
@@ -1132,7 +1132,13 @@ I have this feeling, Robert, that there are a lot of areas in which you and I wo
 [01:15:49] Robert Zimmerman:  
 Well, you know, the situation about the science is that in looking at the data, there is very little data. There is no data, in fact, to indicate that Earth is getting colder. None. If any data that we find is either inconclusive or it leans in the direction of warming, so you know, if you want to look closely, you can say, well, that implies that it's happening, and that's a reasonable conclusion. It's not an unreasonable position to take on by any means. I'm trying to give you a sense of what I see when I look closely, talk to the scientists themselves at conferences, and see the heavy report. You know, I like to tell a story, but I'm at an AGU, and they have sessions, and in those sessions, like they had a session on sea rise, the sea rise, and so the first guy gives a very bombastic report about how Chesapeake Bay is going to be flooded in like I don't know in six months. I'm exaggerating, but he was very aggressively saying that the ocean is rising because of global warming. We've got to do something immediately, or it's going to flood. And most of the reporters they come for that first very bombastic session and they leave. And I like to sit through the whole sessions because I'm not on a deadline. I'm a freelancer. I write when I think there's a story instead of for a deadline. So I sat through the whole session, and all the other reports that followed were much more inconclusive and tentative. The scientists were they once again, if you have to, if you, it's from either zero to global warming. It's not zero to global cooling. It's always in one direction. But it's there's still a lot of doubts.
 
-A few years ago, satellite data from certain elevations of the altitudes was showing the atmosphere was getting colder. Now that data has gotten more conclusive, more less contradictory in the last few years. So it's beginning to indicate yes, this is where I'm saying yes, the evidence is beginning to lean more towards global warming. Yes, I can see it tipping. But it's tipping. I don't dispute that. But I see enough inconclusive information and talking to enough scientists to hold back to want to be some skeptical still. That's where I come from.
+A few years ago, satellite data from certain elevations of the altitudes was showing the atmosphere was getting colder. Now that data has gotten more conclusive, more less contradictory in the last few years. So it's beginning to indicate yes, this is where I'm saying yes, the evidence is beginning to lean more towards global warming.
+
+[01:17:47] Art Bell:  
+Yes, I can see you tipping.
+
+[01:17:48] Robert Zimmerman:  
+But it's tipping. I don't dispute that. But I see enough inconclusive information and talking to enough scientists to hold back to want to be some skeptical still. That's where I come from.
 
 [01:17:58] Art Bell:  
 Let's turn our attention to the shuttle. It is an interesting position America finds itself in right now. We're kind of at the end of the life of the shuttle. I guess one's getting ready to be retired, right?
@@ -2110,7 +2116,7 @@ Turn it off.
 That's an absolute thing you have to do, folks. Off, off, off, off. Okay.
 
 [02:19:52] Caller 12:  
-All right. Yeah, starting back in 1978, I started reading papers on it to - no, talking to or reading materials on global warming back then, and it's just continued onward. And now I believe that there's members of the Reagan administration that were dead set against the idea of global warming have turned over to becoming advocates of human activity and global warming, and I know that there's a clever political play now to call it climate change, which really doesn't do it justice because it is our direct impact on it. And you know, in every study I've ever seen, says that it's a human impact that's directly causing it. And years ago, I got an argument with well, didn't get an argument because I got cut off. But I was on, I was in, was listening to Rush Limbaugh years ago, and he had the thing where he's saying that you couldn't, there was no way for chlorocarbons or any other heavy chlorine atoms be lofted up to the stratosphere, but the proof had been made a long time ago when the during the Mariner missions to Mars, when they saw the heavy soils being lofted up into the upper atmosphere of Mars, you know, screening out the sun, and that was proof positive right there that there was a that you know human or that activity at the surface of the planet can be lofted up into higher altitudes. So I have no doubt that we've added to the heat burden of the atmosphere.
+All right. Yeah, starting back in 1978, I started reading papers on it to - no, talking to or reading materials on global warming back then, and it's just continued onward. And now I believe that there's members of the Reagan administration that were dead set against the idea of global warming have turned over to becoming advocates of human activity and global warming, and I know that there's a clever political play now to call it climate change, which really doesn't do it justice because it is our direct impact on it. And you know, in every study I've ever seen, says that it's a human impact that's directly causing it. And years ago, I got an argument with well, didn't get an argument because I got cut off. But I was on, I was in, was listening to Rush Limbaugh years ago, and he had the thing where he's saying that you couldn't, there was no way for chlorofluorocarbons or any other heavy chlorine atoms be lofted up to the stratosphere, but the proof had been made a long time ago when the during the Mariner missions to Mars, when they saw the heavy soils being lofted up into the upper atmosphere of Mars, you know, screening out the sun, and that was proof positive right there that there was a that you know human or that activity at the surface of the planet can be lofted up into higher altitudes. So I have no doubt that we've added to the heat burden of the atmosphere.
 
 [02:21:17] Art Bell:  
 Well, I think there's no question about it. For example, one day here in the desert, the air turned yellow, and it stayed yellow for about three days. And you know, the news organizations were inquired of, and nobody gave us an answer for about two days, and then suddenly they found out that it came from, I believe, it was Mongolia, some incredible dust storm or something in Mongolia, and our air turned yellow, so it's not that big a world, Robert.

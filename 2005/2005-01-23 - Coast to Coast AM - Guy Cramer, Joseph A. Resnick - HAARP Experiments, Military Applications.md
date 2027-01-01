@@ -128,7 +128,7 @@ That's right, number eleven.
 Yeah.
 
 [00:25:45] Art Bell:  
-Number eleven. So sadly, that was a correct prediction and very shook him awfully quick.
+Number eleven. So sadly, that was a correct prediction and very - sure came awfully quick.
 
 [00:25:53] Caller 3:  
 Yeah, you almost wonder because of the time factor if it might have been a healthcare worker somehow attached to the case.
@@ -1012,13 +1012,13 @@ Standard radar, yeah.
 And well, but they must have done some things somewhat different because normally a 117 isn't seen. So, were they modulating in some different way?
 
 [01:12:26] Joseph A. Resnick:  
-What was happening is the binder material on the F-117s was peeling and flaking as a result of the impact and the impart of the 16.25.
+No. What was happening is the binder material on the F-117s was peeling and flaking as a result of the impact and the impart of the sixteen two point five.
 
 [01:12:36] Art Bell:  
 Oh no kidding!
 
 [01:12:38] Joseph A. Resnick:  
-Yeah. Well, we solved the problem. The problem was solved. Problem, and that's public domain. You can go and look at those patents, and that's public domain. So that's essentially how to get back to your question. How I first became affiliated with HAARP, and I didn't see the technology again. That was after the U.S. Patent Office and I fought for about six years. As a matter of fact, 5,523,757 was in the 902 section for about seven years. That had 153 claims. I think there are 23 permitted to issue, and that includes the license plates that we sell that defeat radar and X band, K band, that kind of stuff. But that's how I first became aware. First time I heard the term was in I want to say 1980 Mister Reagan, Mister Rayguns, was in charge, and we used to laugh about that because we knew where certain initiatives we were working at that time were headed, and they had to do with the new DARPA situation. So that's how I became involved in this whole thing, and I didn't see the results of my work till many years later after it was declassified.
+Yeah. Well, we solved the problem. The problem was solved. Problem, and that's public domain. You can go and look at those patents, and that's public domain. So that's essentially how to get back to your question. How I first became affiliated with HAARP, and I didn't see the technology again. That was after the U.S. Patent Office and I fought for about six years. As a matter of fact, 5,523,757 was in the 902 section for about seven years. That had 153 claims. I think there are 23 permitted to issue, and that includes the license plates that we sell that defeat radar and X band, K band, that kind of stuff. But that's how I first became aware. First time I heard the term was in I want to say 1983. Mister Reagan, Mister Rayguns, was in charge, and we used to laugh about that because we knew where certain initiatives we were working at that time were headed, and they had to do with the new DARPA situation. So that's how I became involved in this whole thing, and I didn't see the results of my work till many years later after it was declassified.
 
 [01:13:54] Art Bell:  
 How does your work, as you just described it, apply to HAARP?

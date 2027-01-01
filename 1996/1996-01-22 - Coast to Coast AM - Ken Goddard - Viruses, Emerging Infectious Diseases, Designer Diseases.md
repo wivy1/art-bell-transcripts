@@ -10,7 +10,7 @@ All right, now a quick fax. Art, we've lived in the Phoenix area, known as the V
  People are moving here from every corner of the country. They have a tendency to bring with them habits, lifestyles of wherever they came from. Some of them tend to bring things like plants not indigenous to the desert Southwest. In the earlier days, if you have sinus problems or asthma or allergy-related conditions, you're advised to move to Arizona. Now, even if you've never had sinus problems, allergies, asthma, people develop them when they move here. I think that it's greatly due to the fact that we have far too many people in this area, which ecologically was never designed to support the mass population. We've got polluted air, auto exhaust, new types of pollens never known before here. We've covered much of the desert with concrete, so it's hotter, more humid. We've altered our weather here. The desert is a delicate balance of nature; can't survive this kind of abuse. People don't seem to get the fact that we're killing this once beautiful area. That's from Carol in Phoenix. Do you agree with that, Ken?
 
 [00:01:22] Ken Goddard:  
-Yeah, I love the desert. That was my first duty assignment of the Riverside, San Bernardino County Sheriff's Department. I spent a lot of time out in the desert doing crime scene work, and early in the morning, there I don't think there's anything more beautiful than the desert. But it's so fragile, so easily destroyed.
+Yeah, I love the desert. That was my first duty assignment of the Riverside and San Bernardino County Sheriff's Departments. I spent a lot of time out in the desert doing crime scene work, and early in the morning, there I don't think there's anything more beautiful than the desert. But it's so fragile, so easily destroyed.
 
 [00:01:40] Art Bell:  
 You know, you know where I am. I'm in a little place called Pahrump, Nevada, about 65 miles west of Las Vegas. Ah,
@@ -58,7 +58,7 @@ I would be skeptical, and then I'm skeptical predominantly because I'm so used t
 Of course.
 
 [00:03:55] Ken Goddard:  
-I'm really sure it's possible that there's been a manipulation. I suspect the answer is no. I would love to be disproven because I'd love to see, you know, what that genetic switch is.
+In theory, sure, it's possible that there's been a manipulation. I suspect the answer is no. I would love to be disproven because I'd love to see, you know, what that genetic switch is.
 
 [00:04:08] Art Bell:  
 Indeed, wouldn't we all?
@@ -864,15 +864,15 @@ Hi, I'm a little nervous. I've never called into a show.
 Oh, don't. I'm very easy to talk to. You can ask anything you wish.
 
 [00:26:56] Caller 8 (Lynn):  
-Okay. I got to give you a little background first. The early '80s, I was a street person in Phoenix, and since then I've kind of changed my life around. I'm doing very well, living here in Omaha. And during the time that I was in Phoenix, I did plasma donation. And at one point during this time, the people around the place asked us if anyone was willing to take an injection for $40, and they said it was sponsored by the United States government.
+Okay. I got to give you a little background first. The early '80s, I was a street person in Phoenix, and since then I've kind of changed my life around. I'm doing very well, living here in Omaha. And during the time that I was in Phoenix, I did plasma donation. And at one point during this time, the people who ran the place asked us if anyone was willing to take an injection for $40, and they said it was sponsored by the United States government.
 
-[00:27:34] Art Bell:  
+[00:27:34] Ken Goddard:  
 Of what?
 
 [00:27:35] Caller 8 (Lynn):  
 I'm sorry?
 
-[00:27:35] Art Bell:  
+[00:27:35] Ken Goddard:  
 I'm sorry. What was the injection of?
 
 [00:27:37] Caller 8 (Lynn):  
