@@ -901,7 +901,7 @@ True again.
 And I think that in the back of people's minds, that they're afraid that if Bob Dole gets in, it'll be a rubber stamp of the Newt Gingrich revolution.
 
 [01:06:05] Art Bell:  
-That may be. That may be. They might be wrong about that, by the way. They certainly. Well, in fact, I'm not altogether certain. I know what Bob Dole would do if he became president. He hasn't really told us, and I don't really know.
+That may be. That may be. They might be wrong about that, by the way. They certainly. Well, in fact, I'm not altogether certain I know what Bob Dole would do if he became president. He hasn't really told us, and I don't really know.
 
 [01:06:20] Caller 14 (Ron):  
 Well, it's interesting. Last year, he stood shoulder to shoulder with Newt on most of the news conferences, and when it became apparent that it wasn't working toward the end of the year, he kind of distanced himself from Newt.

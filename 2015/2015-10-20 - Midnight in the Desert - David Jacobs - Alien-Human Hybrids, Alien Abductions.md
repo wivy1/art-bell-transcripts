@@ -1003,7 +1003,7 @@ Well, I guess that there's a possibility of that, except that they the phenomeno
 You mean like on other planets?
 
 [01:53:15] David Jacobs:  
-Yeah. Are we the very first planet ever to be taken over? Let's just say through hybridization, and I give reasons why that is not possible. That we are the first, not just not possible. So there's more to it in the background that we don't know. But you know, trying to put concepts in their minds that I haven't heard, it may be true. But-
+Yeah. Are we the very first planet ever to be taken over, let's just say, through hybridization? And I give reasons why that is not possible, that we are the first. Not- just not possible. So there's more to it in the background that we don't know. But you know, trying to put concepts in their minds that I haven't heard, it may be true. But-
 
 [01:53:45] Art Bell:  
 I mean, if you really stop and think about it, Professor, if you wanted to create an empire in system and planet after planet after planet, this is exactly how you would do it.
