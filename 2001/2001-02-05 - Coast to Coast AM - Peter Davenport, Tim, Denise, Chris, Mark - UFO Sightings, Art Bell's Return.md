@@ -1492,7 +1492,7 @@ Well, like I told the military when I talked to them, if we don't have one of th
 When I saw what I saw, which was a triangle floating, not flying, it was obvious to me that either we have anti-gravitic technology, or if we don't, then it wasn't from here. It's about that simple. Right?
 
 [02:15:45] Mark:  
-I mean, I can't imagine it. I like I said, I have no idea what it is. But it was there. We did see it. It made no noise. It didn't disturb the animals. I mean, it was very, very stealthy. Any I didn't understand is how they could sneak up on us like that. Why? Why did those lights go on? I mean, they could have backed out of there. I would have never even known the thing was there if Chris wouldn't have been outside.
+I mean, I can't imagine it. I like I said, I have no idea what it is. But it was there. We did see it. It made no noise. It didn't disturb the animals. I mean, it was very, very stealthy. Only thing I didn't understand is how they could sneak up on us like that. Why? Why did those lights go on? I mean, they could have backed out of there. I would have never even known the thing was there if Chris wouldn't have been outside.
 
 [02:16:09] Art Bell:  
 Any after effects for either one of you, other than emotional?

@@ -3661,7 +3661,7 @@ No, no, don't do that. I think I get all of our illegal immigrants there.
 Put them in there. Declare Afghanistan a open country, and this way we destroy their culture, and they don't destroy ours.
 
 [02:37:39] Art Bell:  
-There is some merit in that as a means to destroy a culture. There's no two ways about it, sir. Thank you very much. He's right about that. Now I'm not sure that America destroys cultures, but you could do it. You really could do it. Theirs is an extremely strict culture, very, very, very strict. And if they were sufficiently overwhelmed with cultural misfits, it would have a very derogatory effect on their ongoing situation there. Might be a slaughter though slaughter. A wild card line. You're on the air.
+There is some merit in that as a means to destroy a culture. There's no two ways about it, sir. Thank you very much. He's right about that. Now I'm not sure that America destroys cultures, but you could do it. You really could do it. Theirs is an extremely strict culture, very, very, very strict. And if they were sufficiently overwhelmed with cultural misfits, it would have a very derogatory effect on their ongoing situation there. Probably be a slaughter, though. Slaughter. A wild card line. You're on the air.
 
 [02:38:25] Caller 48 (Austin):  
 Hi, Art, Austin here in Flagstaff.
