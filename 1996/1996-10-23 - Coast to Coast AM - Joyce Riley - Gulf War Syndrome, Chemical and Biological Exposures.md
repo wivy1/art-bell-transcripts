@@ -461,7 +461,7 @@ And said that they would transplant him with pig skin.
 What?
 
 [00:47:53] Joyce Riley:  
-They did, yes, sir. They did. It did not work, and he died about three weeks later. Two weeks later, his child was born. Now, here is the insult of all insults: the family applied for compensation for this young child that was born, who is now three years of age. And I don't mind telling you, it's the Riley and Arlie Siepkin family of Plainfield, Iowa. They have given me permission to use his name. Their young son Scott was 27 at the time of the war. Yes, he died a horrible, incredibly torturous death. But this is the insult of all insults. When he returned, the VA told the family that he was a healthy young 27-year-old man. When he went to the Persian Gulf, he must have wanted to think himself into an illness.
+They did, yes, sir. They did. It did not work, and he died about three weeks later. Two weeks later, his child was born. Now, here is the insult of all insults: the family applied for compensation for this young child that was born, who is now three years of age. And I don't mind telling you, it's the Riley and Arlie Siefken family of Plainfield, Iowa. They have given me permission to use his name. Their young son Scott was 27 at the time of the war. Yes, he died a horrible, incredibly torturous death. But this is the insult of all insults. When he returned, the VA told the family that he was a healthy young 27-year-old man. When he went to the Persian Gulf, he must have wanted to think himself into an illness.
 
 [00:48:43] Art Bell:  
 Oh my God!

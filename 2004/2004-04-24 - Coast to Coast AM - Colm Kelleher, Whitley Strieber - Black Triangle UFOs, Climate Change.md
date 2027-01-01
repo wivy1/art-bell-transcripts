@@ -54,7 +54,13 @@ It's just scientific. The thing is, it has nothing to do with ideology. In natur
 Unless you're a politician, then you can make it five if you have to.
 
 [00:08:44] Whitley Strieber:  
-Yeah, until people look up and notice that the clouds are getting kind of dark. But anyway, sure enough, Woods Hole said that the changes, the slowing of the North Atlantic current, was astounding, and now NASA has just announced a couple of days ago the satellites confirm it. A critical part of the system called the subpolar gyre has been slowing for a long time. We're seeing the consequences of it now in the weather pattern in the United- in America. In my opinion, that is to say, we basically are still in a- We've had a very long, very harsh winter. We're still in a winter weather pattern in this country. Meanwhile, in the tropics, all that warm air is literally becoming it's becoming warmer and warmer, and it's being forced to the south because the jet stream still has not changed to a summer pattern, even though late. Now, when it does change over the next few weeks, it can't be more than a few more weeks. You're going to see, I think, quite violent weather. I don't know how violent or how complex the storms, but we just saw a couple of big supercells pop up in Oklahoma yesterday.
+Yeah, until people look up and notice that the clouds are getting kind of dark. But anyway, sure enough, Woods Hole said that the changes, the slowing of the North Atlantic current, was astounding, and now NASA has just announced a couple of days ago-
+
+[00:09:04] Art Bell:  
+The satellites confirm it.
+
+[00:09:05] Whitley Strieber:  
+A critical part of the system called the subpolar gyre has been slowing for a long time. We're seeing the consequences of it now in the weather pattern in the United- in America, in my opinion. That is to say, we basically are still in a- We've had a very long, very harsh winter. We're still in a winter weather pattern in this country. Meanwhile, in the tropics, all that warm air is literally becoming it's becoming warmer and warmer, and it's being forced to the south because the jet stream still has not changed to a summer pattern, even though late. Now, when it does change over the next few weeks, it can't be more than a few more weeks. You're going to see, I think, quite violent weather. I don't know how violent or how complex the storms, but we just saw a couple of big supercells pop up in Oklahoma yesterday.
 
 [00:10:06] Art Bell:  
 A couple. I'll tell you something, Whitley. As you know, I'm a ham operator. The static was absolutely unmanageable. We took a look at the lightning map and some of the forecasts, and you're right about supercells. They were actually across most of Texas and Oklahoma, and oh my God, Whitley, it was a terror. What was going on there? Just a terror.
