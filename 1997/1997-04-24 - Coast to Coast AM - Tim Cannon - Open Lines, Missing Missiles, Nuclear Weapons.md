@@ -1062,7 +1062,7 @@ this is what's going on?
 Crystal,
 
 [00:54:37] Caller 14 (Tim):  
-Well, exactly. So these are some of the things that I think people should understand before they go out and start writing things and insinuating that
+Well, exactly. So these are some of the things that I think people should understand before they go out and start writing things and insinuating that, "Well, Art Bell fell for it."
 
 [00:54:45] Art Bell:  
 Oh, look, don't worry about it. I'm telling you right now, they will write endless things about me on the internet, and they do, and I don't care. It just absolutely fails to bother me. I have a particular kind of forum that I present here, and I allow people to say what they want to say. And if it turns out to be accurate, that's one thing. If it turns out to be inaccurate, that's another thing. I mean, when ABC, NBC, CBS and CNN all fell for the story of the orgasm pill two weeks ago, did anybody write, "Networks fall for obvious fraud - fraudulent orgasm pill story"? No. I mean, it just happens. We're in the open, free-flowing information business. Some of it's right, some of it's wrong. A lot of it you will hear nowhere else. That's what it is. What people need to understand is that this program is just a little different than others. That's all.

@@ -2461,10 +2461,10 @@ Oh, that there would be two nuclear detonations and that we would absorb both of
 If you remember, some years ago, I think if I have attributed right, Stan Deyo said that there was a presidential decision directive to just that very effect, that President Clinton signed.
 
 [02:20:51] Art Bell:  
-Well, I don't believe it. I mean, I don't. I don't. I don't believe
+Well, I don't believe it. I mean, I don't. I'm not-
 
-[02:20:55] Caller 32:  
-That we would necessarily do it.
+[02:20:54] Caller 32:  
+I don't, I don't believe that we would necessarily do it.
 
 [02:20:57] Art Bell:  
 That's what I'm saying. I don't believe we would do that. That may be correct. Yeah, that we would. I understand.
