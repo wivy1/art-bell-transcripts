@@ -962,16 +962,16 @@ Yeah, of course.
 And the decision fell to me because I'm a chief, and I was there, and I had to make the call.
 
 [01:15:30] Art Bell:  
-You were the highest in command there, right?
+You were the highest in command there.
 
 [01:15:32] Richard Picciotto:  
-I thought about it for a second, and then this is what I tell chiefs and officers: you know, you have to go with your gut feeling, especially with life and death situations. You don't have the luxury of time. Time is, you know, time is what it is. You know, in life or death situations, every second counts. So I gave the order to evacuate. Told the firemen drop their masks, drop their tools, drop their equipment, and get out. When we're doing an evacuation, we want to get out of the building as fast as possible. If you know, if we can go back later and retrieve our equipment, we'll do that.
+Right. I thought about it for a second, and then this is what I tell chiefs and officers: you know, you have to go with your gut feeling, especially with life and death situations. You don't have the luxury of time. Time is, you know, time is what it is. You know, in life or death situations, every second counts. So I gave the order to evacuate. Told the firemen drop their masks, drop their tools, drop their equipment, and get out. When we're doing an evacuation, we want to get out of the building as fast as possible. If you know, if we can go back later and retrieve our equipment, we'll do that.
 
 [01:16:07] Art Bell:  
 Of course, once you make that decision, then there's nothing else. It's just go.
 
 [01:16:11] Richard Picciotto:  
-Right. And that's it. And that's why it's a big decision because we had literally hundreds of people working their way up. And when I make that call, you know, they stop and now they're working their way down. That's what happens for the people who hurt. Like you know, because I gave it over to radio, and I also had a bullhorn. I went to all three stairwells and yelled up the stairwells to try to get people, you know, that were further up, make sure they heard it, or hope that they heard it.
+Right. And that's it. And that's why it's a big decision because we had literally hundreds of people working their way up. And when I make that call, you know, they stop and now they're working their way down. That's what happened for the people who heard. Like you know, because I gave it over to radio, and I also had a bullhorn. I went to all three stairwells and yelled up the stairwells to try to get people, you know, that were further up, make sure they heard it, or hope that they heard it.
 
 [01:16:41] Art Bell:  
 Do you have any idea how many did hear it?
@@ -1109,7 +1109,7 @@ Yeah, well, you know, and that's exactly what happened. Some people were coming 
 Ay yi yi.
 
 [01:24:02] Richard Picciotto:  
-You know, some horrendous stories that I, you know, that I could go into. How a company split because, you know, some of them tried to go down. You know, same company was on the 15th floor, almost to the 15th floor. So they didn't want to go back up to the 16th to go down. So they're going to, you know, they're waiting for the 15th for that to clear out. But if they would have went to the 16th, which a company split, one of the companies I know split, and some guys, you know, ran up to 16 and ran across on 16 to get to B, and then went down B. And you know, when I'm talking about company, I'm talking about a company of firemen,
+You know, some horrendous stories that I, you know, that I could go into. How a company split because, you know, some of them tried to go down. You know, say a company was on the 15th floor, almost to the 15th floor. So they didn't want to go back up to the 16th to go down. So they're going to, you know, they're waiting for the 15th for that to clear out. But if they would have went to the 16th, which a company split, one of the companies I know split, and some guys, you know, ran up to 16 and ran across on 16 to get to B, and then went down B. And you know, when I'm talking about company, I'm talking about a company of firemen,
 
 [01:24:41] Art Bell:  
 Right?
@@ -1427,7 +1427,7 @@ Eventually, I we made contact. I'd say approximately two hours after we were lay
 Two hours in there.
 
 [01:43:48] Richard Picciotto:  
-Yeah, we made contact with someone on the outside. Actually, another chief who I know, guy named Mark Ferrand. And I'm telling him, Mark, you know, at the time I didn't even know how many people there were of us because we were stretched out, and I didn't want to, you know, we counted, but we did some double counting. You know, counted the same person twice, sure, sort of different. So I thought there was approximately 20 of us.
+Yeah, we made contact with someone on the outside. Actually, another chief who I know, guy named Mark Ferran. And I'm telling him, Mark, you know, at the time I didn't even know how many people there were of us because we were stretched out, and I didn't want to, you know, we counted, but we did some double counting. You know, counted the same person twice, sure, sort of different. So I thought there was approximately 20 of us.
 
 [01:44:16] Art Bell:  
 Okay.
@@ -1637,10 +1637,10 @@ And also, outside the surrounding buildings were on fire. We had a we had buildi
 Right.
 
 [01:57:09] Richard Picciotto:  
-So all that smoke obscured that whole area. If you remember, you know anything there. Day turned to night.
+So all that smoke obscured that whole area. If you remember, you know anything down there-
 
-[01:57:15] Art Bell:  
-Day turned to night is what happened.
+[01:57:14] Art Bell:  
+Day turned to night. Day turned to night is what happened.
 
 [01:57:17] Richard Picciotto:  
 So that was going on for hours while we were there. And then once that's what starts when that started settling, some light started filtering through. So after a while, this light is getting brighter and brighter. I called up to the guys above me. I said, "Could we reach that?" And initially, they said no because they thought it was too unstable. So after again a little while longer, I'm just staring at it, and then I said, "I got to get further up. I got to see where you know where it goes." So I told everyone to stay where they are. I climbed up to where the other guys were a little bit higher than me.
@@ -1769,7 +1769,7 @@ We did have a rope with us, a lifesaving rope that we carried,
 Uh-huh.
 
 [02:02:21] Richard Picciotto:  
-and basically, I tied the rope around myself, and I used the rope to climb down, you know, from point A to B to C, and tied the rope off at various spots, and then the other guys behind me could use that rope as a hand guide to help them climb down, and then the guys at the bottom used the same rope to climb up, and they were able to relieve us to take care of Josephine and the injured guys and dig for the other two guys. Then you know, a couple other things were going on. The area where we were was outside was Secret Service bunker, oh, and so they had small arms ammunition, and I don't know, grenades or whatever the hell were going off during this. And the guys that came in, Mark Ferrand directed another company, Forty-Three Truck to come into us. They came in through Five World Trade Center. That's eventually how they came in, and that building was on fire when they came through it. When we tried to extract ourselves, the way they came was cut off by fire, so we couldn't go out that way. Some of the previous ways that they tried to get to, we couldn't go that way, so we kind of just had to, you know, hunt and peck on the way out, like try this way, try that way, try a different way until we eventually just climbed over the rubble up and down these tremendous mountains of rubble, and that was almost an hour just to get out of the rubble field.
+and basically, I tied the rope around myself, and I used the rope to climb down, you know, from point A to B to C, and tied the rope off at various spots, and then the other guys behind me could use that rope as a hand guide to help them climb down, and then the guys at the bottom used the same rope to climb up, and they were able to relieve us to take care of Josephine and the injured guys and dig for the other two guys. Then you know, a couple other things were going on. The area where we were was outside was Secret Service bunker, oh, and so they had small arms ammunition, and I don't know, grenades or whatever the hell were going off during this. And the guys that came in, Mark Ferran directed another company, Forty-Three Truck to come into us. They came in through Five World Trade Center. That's eventually how they came in, and that building was on fire when they came through it. When we tried to extract ourselves, the way they came was cut off by fire, so we couldn't go out that way. Some of the previous ways that they tried to get to, we couldn't go that way, so we kind of just had to, you know, hunt and peck on the way out, like try this way, try that way, try a different way until we eventually just climbed over the rubble up and down these tremendous mountains of rubble, and that was almost an hour just to get out of the rubble field.
 
 [02:03:55] Art Bell:  
 Ah, yeah, an hour going over a rubble field to get to just the edge of, I guess, the damage.
