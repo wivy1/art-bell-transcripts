@@ -960,7 +960,7 @@ It is. There are people at the observatories. I don't have this one particular p
 There are.
 
 [01:00:40] Kathleen A. Keating:  
-I'm not saying that. Art to be to be clear about this, that it's today or tomorrow, that it's going to be here, but we're told by prophecy it's on the way.
+I'm not saying that, Art, to be to be clear about this, that it's today or tomorrow, that it's going to be here, but we're told by prophecy it's on the way.
 
 [01:00:53] Art Bell:  
 Ah, we're told about an antichrist.

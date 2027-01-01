@@ -5272,19 +5272,19 @@ Really?
 In fact, though, you wouldn't believe how many medical centers are everywhere. They're like bars; they're just everywhere. There's a period of time where children are, for some reason, only born with one hand.
 
 [03:07:27] Art Bell:  
-One hand.
+One hand?
 
 [03:07:28] Caller 37:  
 Yeah. And then after a while, no hands.
 
 [03:07:30] Art Bell:  
-No hands.
+No hands?
 
 [03:07:31] Caller 37:  
-Yeah, and they, I think I'm not sure, but I believe they're probably killed off.
+Yeah, and they- I think- I'm not sure, but I believe they're probably killed off.
 
 [03:07:38] Art Bell:  
-The children.
+The children?
 
 [03:07:39] Caller 37:  
 Yes. There's just from things I was reading, it doesn't.

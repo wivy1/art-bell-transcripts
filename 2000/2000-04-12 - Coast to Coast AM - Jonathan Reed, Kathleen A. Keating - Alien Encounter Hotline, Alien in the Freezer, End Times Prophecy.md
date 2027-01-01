@@ -1205,7 +1205,7 @@ And I mean a lot of trouble. Do you believe what he said is the truth? That ther
 I believe it. I believe that Father Martin was totally honest when he was talking about it. Pope Paul VI mentioned the smoke of Satan had entered the Vatican, and that just sends chills down your back. But then again, Fatima had predicted that that was what was going to happen, and Father Martin wrote about it, trying to get the truth out because that's so important in these final days.
 
 [00:58:31] Art Bell:  
-Fatima had predicted that.
+Fatima had predicted that?
 
 [00:58:33] Kathleen Keating:  
 Yes. That if we did not change our ways, if we did not stop communism, that communism would ultimately take over, and that they would take over the Vatican in the form of Satan.

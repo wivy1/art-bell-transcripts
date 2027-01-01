@@ -1648,7 +1648,7 @@ You know, I don't dispute what you say at all. I mean, one of the arguments for 
 Do you remember how many? Do you remember how many years, Robert, it took to form a stated direct connection between smoking and I don't know, heart disease, lung cancer, and so forth?
 
 [01:55:23] Robert Zimmerman:  
-I'm not sure they actually, even to this day, have been able to pinpoint the exact connection. I'm not disputing the connection when I say that, but I'm not even sure. Even to this day, they understand the process of how the nicotines in cigarettes causes the problems. That's. I'm not disputing the connection. I'm just saying I'm not sure they understand the connection even now. So this applies just as well to global warming and carbon dioxide. Well, now down the road, if we start to see clear evidence of the of global warming, yes, you know, and I say to you, you know, given another 10 more years, I said 15 years, five years ago, I think the evidence - and, you know, I'm beginning, you know, five years have passed. I'm beginning to see, you know, we're not getting anything to say otherwise, but it's still unclear. Causes, you know, there's once again those cycles. The Earth goes. The Sun. The Sun is a variable star.
+I'm not sure they actually, even to this day, have been able to pinpoint the exact connection. I'm not disputing the connection when I say that, but I'm not even sure, even to this day, they understand the process of how the nicotines in cigarettes causes the problems. That's. I'm not disputing the connection. I'm just saying I'm not sure they understand the connection even now. So this applies just as well to global warming and carbon dioxide. Well, now down the road, if we start to see clear evidence of the of global warming, yes, you know, and I say to you, you know, given another 10 more years, I said 15 years, five years ago, I think the evidence - and, you know, I'm beginning, you know, five years have passed. I'm beginning to see, you know, we're not getting anything to say otherwise, but it's still unclear. Causes, you know, there's once again those cycles. The Earth goes. The Sun. The Sun is a variable star.
 
 [01:56:21] Art Bell:  
 Yes.
@@ -1852,7 +1852,7 @@ In fact, the period in which the Vikings were crossing over to settle in America
 All right.
 
 [02:08:25] Robert Zimmerman:  
-You know, the key to this is that we are not helpless. We can deal with the issue and learn what's going on. I'm just not convinced yet. We have all the data to know.
+You know, the key to this is that we are not helpless. We can deal with the issue and learn what's going on. I'm just not convinced yet we have all the data to know.
 
 [02:08:40] Art Bell:  
 West of the Rockies. You're on the air with Robert Zimmerman.
@@ -2062,7 +2062,7 @@ No, I don't have stock in the home heating industry. I make no money, and in fac
 Well, then I'm at a loss.
 
 [02:16:59] Robert Zimmerman:  
-Because I'd write about it. It would be a major story, and I'd get benefit from it. You know, once again, I'm taking the position. I really am taking the position of the scientists I talk to, who do the research. The National Academy of Science reports are done by people who go to Washington and join committees. They're not the people down there in the trenches doing the research, and that's the people I like to talk to. And what I get from them is not the global warming I'm not getting from them. No global warming. They're not saying that. What they're not denying the reality of their evidence. What they're saying is that they're not yet ready to say for sure what they know what's happening. You also have to make a distinction, Art, between theorists who make models predicting the future and the guys who collect the data. And there is a world of difference between the people that those two camps. And in fact, most of the people you hear from, generally pushing global warming, are the ones who write the models.
+Because I'd write about it. It would be a major story, and I'd get benefit from it. You know, once again, I'm taking the position. I really am taking the position of the scientists I talk to, who do the research. The National Academy of Science reports are done by people who go to Washington and join committees. They're not the people down there in the trenches doing the research, and that's the people I like to talk to. And what I get from them is not the global warm- I'm not getting from them "No global warming." They're not saying that. What- they're not denying the reality of their evidence. What they're saying is that they're not yet ready to say for sure what they know what's happening. You also have to make a distinction, Art, between theorists who make models predicting the future and the guys who collect the data. And there is a world of difference between the people that those two camps. And in fact, most of the people you hear from, generally pushing global warming, are the ones who write the models.
 
 [02:17:59] Art Bell:  
 But you know there is this. I mean, the people that collect the data sometimes don't have the whole picture, and the whole picture doesn't form until the data is correlated, and then somebody goes, "Wow, look at this."

@@ -551,7 +551,13 @@ Hey, I've always wondered. I haven't heard much about like Victor or I think it 
 Of course, Area 51 will always come up. As for the others, I can't tell you. I don't know.
 
 [00:30:04] Caller 7:  
-All the UFO sightings, Officer X, likewise, the past couple of months.
+All the UFO sightings-
+
+[00:30:06] Art Bell:  
+Officer X.
+
+[00:30:07] Caller 7:  
+Kind of quiet past couple months.
 
 [00:30:09] Art Bell:  
 Well, you know what? It actually has not been. The fact of the matter is that since September 11th, all news-I don't care what you watch and where you go-everything has been consumed with news of the war and the events of September 11th, and so it's not just UFOs that have been washed away in terms of publicity, but everything else also.
@@ -4599,7 +4605,7 @@ And it's a shame. It was funny, you know. I just read two or three days ago on t
 That's right. Actually, he was getting a kind of a last-ditch treatment.
 
 [02:21:00] Caller 12 (Wade):  
-Yeah, and that they brought in Paul and Ringo. I came in to see him just last week. They knew that things were not looking good. So, and but you know they've told that before, and I was like, ah, it's just rumour round the.
+Yeah, and that they brought in Paul and Ringo that came in to see him just last week. They knew that things were not looking good. So, and but you know they've told that before, and I was like, ah, it's just rumour-rama, rumour-rama.
 
 [02:21:12] Art Bell:  
 Yeah.

@@ -1437,10 +1437,10 @@ That's very similar to what that community is like. They have a lot of co-op far
 So this so-called currency was an effort to sort of localize the economy.
 
 [02:23:18] Caller 10 (Jim):  
-Exactly.
+Exactly. It's called the "Ithaca Hour."
 
 [02:23:20] Art Bell:  
-It's called the "Ithaca Hour." All right, I've got it. Thank you. So you don't think of that, James, as a possible successful experiment?
+All right, I've got it. Thank you. So you don't think of that, James, as a possible successful model?
 
 [02:23:26] James Howard Kunstler:  
 Well, I see it as a noble, small-scale, local experiment, but not necessarily something that has widespread implications for what's really going to happen in the states. And you know, it's also among a fractional population of the people who live there.

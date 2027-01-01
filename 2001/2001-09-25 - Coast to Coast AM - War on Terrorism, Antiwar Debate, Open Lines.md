@@ -2295,7 +2295,7 @@ Exactly. People have to wake up. A man has walked into your home, walked through
 Some of it, sir, is fear. I think just outright fear.
 
 [01:34:45] Caller 19 (Dave):  
-Well, and I have to ask myself if I'm handicapped, but if I was able to, would I go and die for my country right now? And I, you know, everybody. I think there's a lot of people asking themselves, you know, how much I can understand the anti-sentimism. Is you know, you look back at the fact that we kept a president in office who just cheated on his vows before God, cheated on his wife and his daughter, and we kept him in office. I never-that was a shock to me back then. And I don't know if anyone's aware of it, but as of a little past ten o'clock Sunday night, the big name in the news before we this happened, the September 11th, was Gary Condit.
+Well, and I have to ask myself if I- I'm handicapped, but if I was able to, would I go and die for my country right now? And I, you know, everybody. I think there's a lot of people asking themselves, you know, how much I can understand the anti-sentimism. Is you know, you look back at the fact that we kept a president in office who just cheated on his vows before God, cheated on his wife and his daughter, and we kept him in office. I never-that was a shock to me back then. And I don't know if anyone's aware of it, but as of a little past ten o'clock Sunday night, the big name in the news before we this happened, the September 11th, was Gary Condit.
 
 [01:35:35] Art Bell:  
 Now, boy, that one's got lost, hasn't it? I'm sure Gary Condit's going, "Thank you very much."

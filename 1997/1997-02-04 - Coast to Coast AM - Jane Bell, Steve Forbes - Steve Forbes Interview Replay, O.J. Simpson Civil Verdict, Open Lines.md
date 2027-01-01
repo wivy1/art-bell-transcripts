@@ -451,7 +451,13 @@ Yeah, in Hollywood, and they evacuated an area of Hollywood.
 When did that?
 
 [00:49:51] Caller 5:  
-That just happened tonight. I was listening to your show, and I heard it. KABC announced it like it was shortly after, like at the top of the hour. Yeah, I think it's after shortly after midnight.
+That just happened tonight. I was listening to your show, and I heard it. KABC announced it like it was shortly after-
+
+[00:49:57] Art Bell:  
+Like at the top of the hour?
+
+[00:49:58] Caller 5:  
+Yeah, I think it was after- shortly after midnight.
 
 [00:50:01] Art Bell:  
 So there's already an evacuation underway.

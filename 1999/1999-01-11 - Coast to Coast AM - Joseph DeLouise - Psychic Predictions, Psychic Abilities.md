@@ -281,7 +281,13 @@ Oh yes, I think it's much better now than it was before. Actually, I've learned 
 Yes, I was.
 
 [00:32:44] Caller 5 (Lonnie):  
-I heard the other day on another show that AIDS may have been created for population control.
+I heard the other day on another show that AIDS may have been created-
+
+[00:32:50] Art Bell:  
+Might have been.
+
+[00:32:50] Caller 5 (Lonnie):  
+-for population control.
 
 [00:32:52] Art Bell:  
 Well, there was there is in fact testimony that was given either in the House or the Senate. I can't recall now, in which a scientist, a genetic scientist, was asked if something that would destroy the human immune system could be created and vectored like a virus, and the answer was yes. Now that was a long, long time ago, and you've got to wonder why they were asking questions like that. West of the Rockies, you're on the air. Hello.

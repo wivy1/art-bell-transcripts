@@ -1523,7 +1523,7 @@ That's right.
 With nuclear technology in general, you can see what's going on, even with Iran and so forth. Now we can tell what they're doing. We can measure. We can see it. We sort of know what's going on. With this nano stuff, you can't really see anything. I mean, it could be easily hidden away inside of an office building or in an ordinary looking, even a domestic house of some sort. I mean, it doesn't take a big giant facility with lots of infrastructure.
 
 [01:40:14] Art Bell:  
-I'm not so convinced, Charles. We know what's going on.
+I'm not so convinced, Charles, we know what's going on.
 
 [01:40:17] Charles Ostman:  
 I agree with you, Art. I think there's a lot. I mean, we can only guess that.

@@ -1704,7 +1704,7 @@ Yes, back in this is a railroad town.
 Uh huh.
 
 [01:40:46] Barbara McBeath:  
-And so Barry recorded this voice. He was upstairs, what they called the cribs where the girls would work, little small rooms. And he was winding up and getting. We were getting ready to leave, and we have the impression that this female ghost kind of liked him. She hears this voice. She says, "Gonna miss you, and I mean it."
+And so Barry recorded this voice. He was upstairs, what they called the cribs where the girls would work, little small rooms. And he was winding up and getting. We were getting ready to leave, and we have the impression that this female ghost kind of liked him. He hears this voice. She says, "Gonna miss you, and I mean it."
 
 [01:41:15] Art Bell:  
 So I guess let me just play it. I guess there's humor on the other side.

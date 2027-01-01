@@ -520,10 +520,10 @@ So recreational drug use really was the beginning of anesthesia.
 Yeah, yeah, exactly.
 
 [01:04:57] Art Bell:  
-Is that so? Just as a matter of I don't know interest. Prior to that time, what was done? I mean, did somebody just take a big drink of whiskey and suffer through it, or the bullet?
+Is that so? Just as a matter of I don't know interest. Prior to that time, what was done? I mean, did somebody just take a big drink of whiskey and suffer through it, or-
 
 [01:05:09] Stuart Hameroff:  
-Well, I mean, alcohol, various drugs that we use, but not the inhalational gases, and so none of the other drugs are as selective. The cool thing about the anesthetic gases is that they affect pretty much only consciousness, and that's it. And the point we're raising before is that they act. The fact they act by these quantum forces suggests that consciousness in the brain is due to quantum activities, quantum processes, rather than neurochemical, which are essential and important, but kind of a system within the system, accounting for consciousness.
+Bite the bullet. Well, I mean, alcohol, various drugs that we use, but not the inhalational gases, and so none of the other drugs are as selective. The cool thing about the anesthetic gases is that they affect pretty much only consciousness, and that's it. And the point we're raising before is that they act. The fact they act by these quantum forces suggests that consciousness in the brain is due to quantum activities, quantum processes, rather than neurochemical, which are essential and important, but kind of a system within the system, accounting for consciousness.
 
 [01:05:46] Art Bell:  
 Oh, what a very, very good point! So the process that's going on in your brain that we call consciousness is in fact quantum.
