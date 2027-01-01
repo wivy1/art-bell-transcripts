@@ -323,7 +323,7 @@ Yes, March 7th through 14th is the next really good window, and I'm going to cal
 In Seattle. Geez.
 
 [00:18:25] Jim Berkland:  
-Yeah. But after this, I mean, I wrote this up before the main shock, and so you're bound to have aftershocks, even though they're quite correct in saying with these deeper earthquakes you get fewer aftershocks. That's because down there there's less, a lot less water, and the pressure's so great it usually doesn't give you smaller quakes. Until it gets enough energy to give you a big quake.
+Yeah. But after this, I mean, I wrote this up before the main shock, and so you're bound to have aftershocks, even though they're quite correct in saying with these deeper earthquakes you get fewer aftershocks. That's because down there there's less, a lot less water, and the pressure's so great it usually doesn't give you smaller quakes. It waits until it gets enough energy to give you a big quake.
 
 [00:18:47] Art Bell:  
 Asking you why we're having so many quakes? In fact, they're all around me. I don't know if you've been watching the maps, but

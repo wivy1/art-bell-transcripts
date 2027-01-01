@@ -1087,7 +1087,13 @@ They've rebuilt it.
 They've rebuilt it. So that's the original one that was there?
 
 [02:10:46] Paul Gunter:  
-It's not the- it's, or part of the original. It replaces the one that was wrecked in the explosion.
+It's not the- it's-
+
+[02:10:49] Art Bell:  
+Or part of the original?
+
+[02:10:49] Paul Gunter:  
+It replaces the one that was wrecked in the explosion.
 
 [02:10:54] Art Bell:  
 Okay, and then they're going to have to remove fuel rods one at a time, very carefully. How do they keep them from catching fire as they're moving them?
