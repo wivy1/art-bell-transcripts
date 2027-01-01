@@ -1097,7 +1097,7 @@ Mhm. And then moved quite a bit so we.
 Oh, hopscotched all over the country.
 
 [01:10:00] Art Bell:  
-That's right. So I had a fax from somebody here a little while ago and said, "How could you possibly allow Arthur to go into the Air Force after you and my dad were in the Marines?"
+That's right. So I had a fax from somebody here a little while ago and said, "How could you possibly allow Arthur to go into the Air Force after you and Art's dad were in the Marines?"
 
 [01:10:13] Jane Bell:  
 We didn't really have anything to say about it.
@@ -2302,7 +2302,7 @@ Oh well, he's a PhD.
 No, he isn't.
 
 [01:41:56] Caller 33 (Dave):  
-Oh, I thought he did. Well, at any rate, he had him on and I personally wrote to him, and he gave me some suggestions. And you know, Art, I'm really interested in ham radio.
+Oh, I thought he said. Well, at any rate, he had him on and I personally wrote to him, and he gave me some suggestions. And you know, Art, I'm really interested in ham radio.
 
 [01:42:09] Art Bell:  
 Yes.

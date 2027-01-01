@@ -94,7 +94,7 @@ Until we left the book signing at 8:30, that's what we saw was the inside of the
 The reports are we signed over 2,000 books.
 
 [00:05:23] Ramona Bell:  
-Over 2,000. It was more than 2,100.
+Over 2,000. It was more like 2,100.
 
 [00:05:24] Art Bell:  
 Yeah, there were well 2,100. So yeah, actually signed. And then I'm once again apologize to anybody's out there after 4 o'clock because the convention authority said at 4 o'clock. Look, we're sorry. We've never had anything like this. We can't believe what's going on.

@@ -68,7 +68,7 @@ Well, it didn't the first time around, but the second time around, we did it aga
 Right.
 
 [00:05:01] Joe Rogan:  
-And then I was worried because there were some episodes that we did where they really kept upping the ante further and further, and there was a few accidents where nobody got hurt, not nothing serious, but it was like, wow, this is more risky than we ever did before, and I always felt like we got lucky the first time around. Especially, there was a few stunts like they had to ride bulls, and I'm like, that is just a risk. You're just rolling the dice.
+And then I was worried because there were some episodes that we did where they really kept upping the ante further and further, and there was a few accidents where nobody got hurt, nothing serious, but it was like, wow, this is more risky than we ever did before, and I always felt like we got lucky the first time around. Especially, there was a few stunts like they had to ride bulls, and I'm like, that is just a risk. You're just rolling the dice.
 
 [00:05:27] Art Bell:  
 Oh yeah,
