@@ -1141,7 +1141,7 @@ Yeah, okay. It appears, I looked at it through the glasses, and at first appeara
 Yeah.
 
 [00:57:16] Unknown Speaker 23 (recording):  
-And then it started, it was white, white and green. It's flashing white and green. And on what appears might be the bottom, it's flashing red. I mean, it's not intermittent flashing.
+And then it started, it was white, white and green. It's flashing white and green. And on what appears might be the bottom, it's flashing red. I mean, it's not intermittent flashing. It's- appears to be fading.
 
 [00:57:32] Unknown Speaker 22 (recording):  
 I see. In other words, the light fades in and out, huh, rather than an abrupt flash?

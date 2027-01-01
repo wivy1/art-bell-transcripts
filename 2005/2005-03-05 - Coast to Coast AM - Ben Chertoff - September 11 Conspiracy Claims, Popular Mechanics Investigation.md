@@ -1290,7 +1290,7 @@ Yes, absolutely. And we, when I think what you're talking about specifically, an
 Right.
 
 [02:25:26] Ben Chertoff:  
-Was a man named Van Romero who works out in at the New Mexico Institute of Mining and Technology. He was interviewed by the Albuquerque Journal. I believe it was on 9/11 itself. He was interviewed, and he had. It was printed that he said, "quote There were some explosive devices inside the buildings that caused its collapse, and that he said that essentially that the collapse of the structures resembled those of controlled implosions."
+Was a man named Van Romero who works out in at the New Mexico Institute of Mining and Technology. He was interviewed by the Albuquerque Journal. I believe it was on 9/11 itself. He was interviewed, and he had. It was printed that he said, quote, "There were some explosive devices inside the buildings that caused its collapse," and that he said that essentially that the collapse of the structures resembled those of controlled implosions.
 
 [02:25:57] Art Bell:  
 Resembled those of controlled -

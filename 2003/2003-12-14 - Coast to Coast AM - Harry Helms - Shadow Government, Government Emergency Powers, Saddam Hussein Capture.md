@@ -2216,7 +2216,13 @@ Such as arresting all members of Congress so they can't vote?
 Yes, yes. I mean, whatever. We're just speculating out on the edge of forever here. The president decided he wanted to take over as dictator. Had I don't know, Congress disbanded or shot or you know something awful. If a president just went berserk, does he have enough power without any checks in place for six months to get the job done?
 
 [02:21:48] Harry Helms:  
-Quite conceivably. One of the points I make in my book is Lincoln's actions during the Civil War. Lincoln did such things as shut down newspapers that in the North that opposed the war in the South. He did such things as ordered the spending of money absent a congressional authorization, which explicitly violated the Constitution. He had even one United States congressman from Ohio who opposed the Civil War arrested just for the basis of making a public speech opposing the war. Now that was Lincoln. Since then, the emergency powers available to the president has increased greatly, so the president has far more tools and powers to choose from than Lincoln did.
+Quite conceivably. One of the points I make in my book is Lincoln's actions during the Civil War. Lincoln did such things as shut down newspapers that in the North that opposed the war in the South. He did such things as ordered the spending of money absent a congressional authorization, which explicitly violated the Constitution. He had even one United States congressman from Ohio who opposed the Civil War arrested just for the basis of making a public speech opposing the war. Now that was Lincoln. Since then, the emergency powers available to the president-
+
+[02:22:31] Art Bell:  
+Has expanded.
+
+[02:22:31] Harry Helms:  
+Have increased greatly, so the president has far more tools and powers to choose from than Lincoln did.
 
 [02:22:37] Art Bell:  
 How we depend on the goodwill of others. Wildcard line, you're on the air with Harry Helms. Hello.
