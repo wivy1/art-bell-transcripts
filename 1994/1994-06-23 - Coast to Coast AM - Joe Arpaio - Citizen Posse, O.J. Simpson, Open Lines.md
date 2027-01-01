@@ -1316,10 +1316,10 @@ Well, I don't know, Doc. Maybe it does. Maybe the fungi grew right off the meteo
 
 By the way, while we're near the subject, tomorrow morning, I'm going to have a guest who has just co-authored a book called "The Truth About the UFO Crash at Roswell." That's one you're not going to miss. Roswell is probably the best documented, most interesting, most challenging of all the crashes or all the contacts that we've ever allegedly had. I think Roswell is the most powerful case. And there's been a new book written, and we're going to have a guest. Let me see. His name is Kevin Randle, who co-wrote this book. He's going to be up in Portland, I believe, tomorrow night. So at 11 o'clock, you're going to want to listen for Kevin Randle, co-author of The Truth About the UFO Crash at Roswell.
 
-[01:22:59] Interviewer (promo recording):  
+[01:22:59] Unknown Speaker 3 (recording):  
 In terms of paranormal activity, do you think it's increasing?
 
-[01:23:02] Interviewee (promo recording):  
+[01:23:02] Unknown Speaker 4 (recording):  
 Yes. More and more people are aware of it, so therefore they're even noticing it because times are scary. But some people, they just want to know there's something out there other than what they see on their TV screen every day, so they're getting into the paranormal. They want to go on a ghost investigation. Let's look into Bigfoot, all extraterrestrials. It's to know that there's something more.
 
 [01:23:43] Art Bell:  
