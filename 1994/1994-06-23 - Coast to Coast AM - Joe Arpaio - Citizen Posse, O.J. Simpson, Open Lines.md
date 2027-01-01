@@ -235,7 +235,7 @@ The largest in the history of the United States.
 What about the rest of the city officialdom in Phoenix? You must have your detractors, and how are you faring against them? How does the mayor feel about what you do?
 
 [00:14:46] Joe Arpaio:  
-Well, I don't know. I talk to the mayor once in a while. He's the former mayor, is running for governor. He's the one to ask me to come down into Van Buren and clean up the prostitutes with the posse. However, if they would like me to go into Phoenix to work on the gangs and violence, I'll be glad to do that.
+Well, I don't know. I talk to the mayor once in a while. He's- the former mayor that's running for governor is the one that asked me to come down onto Van Buren and clean up the prostitutes with the posse. However, if they would like me to go into Phoenix to work on the gangs and violence, I'll be glad to do that.
 
 [00:15:02] Art Bell:  
 How much of a problem is there now in Phoenix with gangs?
