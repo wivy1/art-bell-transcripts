@@ -83,6 +83,9 @@ Please!
 [00:40:40] Zahi Hawass (recording):  
 I'm the director of this. I need everyone to take a side, a line, and go!
 
+[00:40:59] Zahi Hawass (recording):  
+Let me go! Let go!
+
 [00:41:08] Zahi Hawass (recording):  
 I'm the director of this place.
 
