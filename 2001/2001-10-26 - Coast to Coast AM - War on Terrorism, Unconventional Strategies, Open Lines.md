@@ -1498,16 +1498,16 @@ And I think we should go ahead and diplomatically recognize Afghanistan as a new
 In some ways, what you are suggesting is not so outrageous. After all, the Palestinians need a state. That's a state that, some ways, away, which the Israelis would like. The Taliban's probably their days are just about numbered anyway. Plus, on top of all that, they claim they want a homeland for the Palestinians. So why not there?
 
 [01:13:03] Caller 21 (Eric):  
-And if you want still want retribution, I mean, let Arafat round up all the Taliban's and play Yoko Ono's greatest hits and
+And if you want still want retribution, I mean, let Arafat round up all the Taliban's and-
 
-[01:13:13] Art Bell:  
-Just sending Arafat alone is retribution.
+[01:13:10] Art Bell:  
+Just sen- no, just-
 
-[01:13:17] Caller 21 (Eric):  
-Not
+[01:13:10] Caller 21 (Eric):  
+Play Yoko Ono's greatest hits until they capitulate.
 
-[01:13:18] Art Bell:  
-Not quite sufficient in my eyes, but they'd take a beating. I appreciate the call. Actually, his idea is not bad at all. Not bad at all. You know what they say about two birds with one stone, right? That would certainly do that. Say, not only is the Taliban out, but the Palestinians are in, and they could immigrate from all over the world, including those that surround Israel right now. Much in the way Israel, you know, had a created nation and had, and still has, for that matter, immigration from all over the world. Pretty good idea. West of the Rockies, you are on the air. Hello.
+[01:13:12] Art Bell:  
+Just- sir, just sending Arafat alone is retribution. Not quite sufficient in my eyes, but they'd take a beating. I appreciate the call. Actually, his idea is not bad at all. Not bad at all. You know what they say about two birds with one stone, right? That would certainly do that. Say, not only is the Taliban out, but the Palestinians are in, and they could immigrate from all over the world, including those that surround Israel right now. Much in the way Israel, you know, had a created nation and had, and still has, for that matter, immigration from all over the world. Pretty good idea. West of the Rockies, you are on the air. Hello.
 
 [01:14:07] Caller 22 (Willow):  
 West of the Rockies.
@@ -3865,13 +3865,31 @@ So the NFL could do it all by itself.
 Oh yeah. Don't you think?
 
 [02:47:27] Art Bell:  
-Well, I think the cheerleaders would be probably poorly received by the element, but they'd be well. They'd be they'd go into shock.
+Well, I think the cheerleaders would be probably poorly received by the Taliban.
+
+[02:47:34] Caller 51 (Brandi):  
+You think? You don't think they would-
+
+[02:47:34] Art Bell:  
+But they'd be- well, they'd be- they'd go into shock.
 
 [02:47:37] Caller 51 (Brandi):  
-Yeah, exactly. They'd be standing there totally frozen, and then we could just hit them all and
+Yeah, exactly. They'd be standing there-
+
+[02:47:37] Art Bell:  
+So, I mean, it would have that effect.
+
+[02:47:39] Caller 51 (Brandi):  
+Totally frozen, and then we could just hit them all and-
 
 [02:47:42] Art Bell:  
-Yeah, and then they send down the guys with no necks.
+Yeah, and then-
+
+[02:47:43] Caller 51 (Brandi):  
+Take them out.
+
+[02:47:43] Art Bell:  
+And then they send down the guys with no necks.
 
 [02:47:45] Caller 51 (Brandi):  
 Right.
