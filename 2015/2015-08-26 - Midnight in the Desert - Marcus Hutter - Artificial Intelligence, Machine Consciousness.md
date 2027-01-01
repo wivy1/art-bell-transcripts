@@ -25,7 +25,7 @@ Hello, Art. It's a pleasure to e-meet you and to be on your show.
 Well, it sure is good to have you. I have wanted to do a show on artificial intelligence now for a very, very long time, and obviously you're qualified. I could barely get through your bio.
 
 [00:03:18] Marcus Hutter:  
-I extra sent you a short one.
+I extra sent you a short one. Not the 30-page version.
 
 [00:03:22] Art Bell:  
 It is. It is good. You're right. It's good and short, but some of it would require explanation, I think. Actually not, I guess. Reinforcement learning, inductive reasoning, and reinforcement learning. Interesting. All right, so I'm not sure where we begin, but at the beginning of what you've said here is where I'm going to start, and that is how is you know you were promised years ago, Professor, robots, and they would be doing our dishes and housework by now. They're not around. Kind of likewise with AI. We've been talking about it for so long now. How is it evolving?
@@ -637,10 +637,10 @@ Yeah.
 It's like with an exoskeleton. So if you have ever used an exoskeleton, after a while it feels like this is your own body.
 
 [01:04:04] Art Bell:  
-Okay.
+Mm-hmm.
 
 [01:04:04] Marcus Hutter:  
-Especially if it has sensors, so you will have the feeling that this external knowledge and the external processing capacity and maybe decision making capacity, which you then have in your artificial part of the brain, that feels like you. And the computers get better, the algorithms get better, and more and more of knowledge and decision-making you will delegate to your artificial brain, and it will come very natural, right? Like looking up in a book, and you know we slowly evolve in this direction. We can become all cyborgs, and you know eventually, and as long as it's sort of slowly, you know, people adapt and get used to it, it feel natural. And you know, maybe there is there a point in time when you realize, oh my god, I haven't used my own biological brain in the last two years. I delegated everything to my artificial part. Maybe I can switch that off. Yeah, this biological piece - it's not really necessary anymore.
+Okay. Especially if it has sensors, so you will have the feeling that this external knowledge and the external processing capacity and maybe decision making capacity, which you then have in your artificial part of the brain, that feels like you. And the computers get better, the algorithms get better, and more and more of knowledge and decision-making you will delegate to your artificial brain, and it will come very natural, right? Like looking up in a book, and you know we slowly evolve in this direction. We can become all cyborgs, and you know eventually, and as long as it's sort of slowly, you know, people adapt and get used to it, it feel natural. And you know, maybe there is there a point in time when you realize, oh my god, I haven't used my own biological brain in the last two years. I delegated everything to my artificial part. Maybe I can switch that off. Yeah, this biological piece - it's not really necessary anymore.
 
 [01:05:06] Art Bell:  
 It atrophied anyway.

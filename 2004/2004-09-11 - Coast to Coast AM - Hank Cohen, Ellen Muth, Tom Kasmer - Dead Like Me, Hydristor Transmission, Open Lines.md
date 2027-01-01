@@ -590,13 +590,19 @@ Wow.
 In fact, this year we have a guest star who's a musician, and I've been seeing him all over the place now because at the time that I had met him, I didn't really know who he was, and it seemed like a week later he's on MTV and Carson Daly and all these big time shows and
 
 [00:33:00] Hank Cohen:  
-Yeah, that's right. Art. His name is Gavin DeGraw, and we
+Yeah, that's right. Art. His name is Gavin DeGraw, and we did a-
 
 [00:33:02] Ellen Muth:  
 Yeah. I didn't know if I could say that or not.
 
 [00:33:04] Art Bell:  
-Oh, sure you can say it. Sure you can.
+Oh, sure you can say it.
+
+[00:33:05] Hank Cohen:  
+Yeah.
+
+[00:33:05] Art Bell:  
+Sure you can.
 
 [00:33:06] Hank Cohen:  
 Yeah, sorry if we weren't supposed to, but we did a- we're doing a big tie-in. It starts- I think it starts next month, or next week, on- with MTV and Gavin, because music has become such an important part of this show, and-
@@ -815,8 +821,18 @@ As long as it's not going to kill me. And George is already dead, so there's no 
 You know, Art. It's funny you should say that. I, the only time we would say no, we can't do this, is if we think it's too predictable or too thought, you know, too corny.
 
 [00:42:01] Art Bell:  
-Way to go! You never get anywhere by copying, and you two are big originals. So Hank Cohen, Ellen Muth, thank you both so very much for being here. And if you ever want to reap a talk show host, we know where to look.
+Way to go!
 
+[00:42:02] Hank Cohen:  
+Yeah.
+
+[00:42:02] Art Bell:  
+You never get anywhere by copying, and you two are big originals. So Hank Cohen, Ellen Muth, thank you both so very much for being here. And if you ever want to reap a talk show host-
+
+[00:42:14] Hank Cohen:  
+We know where to look.
+
+[00:42:15] Art Bell:  
 And here I am. You two take care.
 
 [00:42:17] Hank Cohen:  
@@ -2412,7 +2428,7 @@ Yes.
 And so then, what is it you think we're doing in Iraq?
 
 [02:12:00] Caller 16:  
-Out a hornet's nest.
+Cleaning out a hornet's nest.
 
 [02:12:03] Art Bell:  
 Think so?

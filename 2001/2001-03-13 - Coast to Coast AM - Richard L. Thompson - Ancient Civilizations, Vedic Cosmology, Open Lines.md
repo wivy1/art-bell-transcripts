@@ -1778,7 +1778,7 @@ I don't believe so. That's not mentioned in this-
 Separate technology. All right.
 
 [02:18:41] Caller 8 (Nick):  
-blurb, but it's been going on since 1995. Rice University did the initial research, but now they're getting delivery systems like at Harvard and Stanford, to where they can actually embed this in conventional circuitry. And probably in time, even a lot of that's going to fall by the wayside. You're going to see the quantum computer come out of this, I think.
+blurb, but it's been going on since 1995. Rice University did the initial research, but now they're getting delivery systems like at Harvard and Stanford, to where they can actually embed this in conventional circuitry. And probably in time, even a lot of that's going to fall by the wayside. It's going to- you're going to see the quantum computer come out of this, I think.
 
 [02:19:01] Art Bell:  
 May well be. I appreciate the call, sir. You may also see, I suppose, the chip they're now talking about. The some call it the soul catcher chip. Others call it something else. But it would be implanted in you. And it would have enough computing power and storage capability, so that at the beginning of your life, it would be implanted. It would register like a video recorder, only better with sight, sounds, feelings, emotions, it would record your entire life, so that somebody could sit down, and play your life back and feel what you felt, experience what you experienced, feel the emotion that you felt, the joy, the sorrow, the passion, everything that you felt, and see everything that you saw. Your life could virtually be sold, a commodity.
@@ -2036,13 +2036,25 @@ All right, sir. Thank you very much. Yes, Omaha, big radio station in Omaha, rea
 Hi. Good morning. I wonder if you've been, if you've ever heard of the theory.
 
 [02:31:12] Art Bell:  
-Turn your radio off, please.
+Turn, turn, turn your radio off, please.
 
 [02:31:13] Caller 13:  
-Okay. I just wonder if you've ever heard of the theory that's been going around about the Earth at some point in time prehistory was covered through covered with a layer of water that basically a reflection of the sun's rays.
+Okay. I just wonder if you've ever heard of the theory that's been going around about the Earth at some point in time prehistory was covered through covered with a layer of water that basically a reflection of the sun's rays gave-
 
 [02:31:28] Art Bell:  
-Well, yeah, of course. I mean, there was a great flood. If that's what you're talking about, it was covered with water.
+Well, yeah, of course. I mean, there was a great flood. If that's what you're-
+
+[02:31:31] Caller 13:  
+Yeah.
+
+[02:31:31] Art Bell:  
+talking about, it was covered-
+
+[02:31:32] Caller 13:  
+Yeah.
+
+[02:31:32] Art Bell:  
+with water.
 
 [02:31:33] Caller 13:  
 And basically, what that did was, through the refraction of the sunlight, gave a temperate climate throughout the entirety of the Earth.

@@ -974,16 +974,28 @@ Oh my goodness!
 That's an interesting question. Actually, there's a paper that was it's a paper that was contracted by a number of Ukrainian and Russian scientists, and it was published in 2001 by the Cellular Phone Task Force, and it's called "The Influence of High Frequency Electromagnetic Radiation at Non-Thermal Intensities on the Human Body." And that's a mouthful, but the nut of it is, they really looked at low levels of in terms of intensity of energy at the high frequency ranges and the effect on the human body. And what was what's revealed in this is the idea that the body remembers certain electromagnetic fields in a way that when they come back again, the second time or the third time, it reinforces and takes a weaker and weaker signal to create the same effect.
 
 [02:00:48] Art Bell:  
-So easier to do each time. So, so her question was, what percentage of current attacks might be? Of course, there's no way to really answer.
+So easier to do each time. So-
+
+[02:00:50] Nick Begich:  
+Right.
+
+[02:00:51] Art Bell:  
+So her question was, what percentage of current attacks might be? Of course, there's no way to really answer.
 
 [02:00:56] Nick Begich:  
-No way to tell the answer to that.
+No way to tell the answer to that. But-
 
 [02:00:57] Art Bell:  
-But her second question was, could it be a permanent effect eventually?
+But, but, but, but her second question was, could it be a permanent effect eventually?
 
 [02:01:01] Nick Begich:  
-In the answer to that is yes. In fact, you know, the idea that you permanently invade someone's psyche, for instance, with these kinds of technologies, could you drive them crazy? And the answer is absolutely yes. All right. You had mentioned the idea of chemicals. What we found, and that was from the MKUltra and the project surrounding the CIA's work.
+In the answer to that is yes. In fact, you know, the idea that you permanently invade someone's psyche, for instance, with these kinds of technologies, could you drive them crazy? And the answer is absolutely yes.
+
+[02:01:13] Art Bell:  
+All right.
+
+[02:01:13] Nick Begich:  
+Fact, you'd mentioned the idea of chemicals. What we found, and that was from the MKUltra and the project surrounding the CIA's work.
 
 [02:01:20] Art Bell:  
 Right. Well, if they would do that, the physical, we're going to take you and either not tell you what we're giving you, or we're going to force you to take this and see what happens. If they do that, then would they push a button at a distance? Heck yeah,

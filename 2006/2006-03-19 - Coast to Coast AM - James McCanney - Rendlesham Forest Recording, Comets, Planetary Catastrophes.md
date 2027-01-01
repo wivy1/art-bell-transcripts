@@ -156,10 +156,10 @@ Actually, I believe they said that at the end of his tenure, didn't he go to wor
 I think he did.
 
 [00:11:24] Art Bell:  
-I think that's what they said.
+I think that's what they said, yes.
 
 [00:11:26] Caller 4 (David):  
-Yes. Yes, I believe they said that.
+Yes, I believe they said that.
 
 [00:11:28] Art Bell:  
 Yeah.
@@ -1193,7 +1193,7 @@ And here we have this red planet beginning to yield signs of underground water. 
 It was gone.
 
 [01:06:14] Art Bell:  
-If that happened here,
+Now, if that happened here,
 
 [01:06:16] James McCanney:  
 Well, it actually probably has happened on Earth in the past.
@@ -1202,10 +1202,16 @@ Well, it actually probably has happened on Earth in the past.
 But I mean, if it happened now,
 
 [01:06:22] James McCanney:  
-Could it happen now? Or
+Could it happen now?
 
 [01:06:23] Art Bell:  
-Just if it did happen now, would we all have time to say, "Damn," or you know, how if it happened, how much time would we have?
+Or - just if it did happen now, would -
+
+[01:06:26] James McCanney:  
+It -
+
+[01:06:26] Art Bell:  
+Would we all have time to say, "Damn," or you know, how if it happened, how much time would we have?
 
 [01:06:35] James McCanney:  
 Well, these things happen very quickly because the exchange, the encounter lasts, the direct encounter lasts probably less than a month as these things move in proximity in outer space, and it turns out that we did have two encounters with that same comet, according to the legends, the Quetzalcoatl or Venus comet, what Velikovsky calls the Venus comet, and we were bigger. Our gravitational, our surface gravity of Earth is larger than that of Venus, and oddly enough, the surface gravity of Venus is greater than that of Mars. So in the tug of war over Mars's atmosphere, Venus won, and in the tug of war over atmospheres when Venus came by Earth, Earth won, and we had a large pollution event. They talk about the rain of naphtha, the black blood that came from the sky. Some of it burning as the brimstone and hail,
@@ -1376,7 +1382,19 @@ No, these are not -
 And we would have several years of notice. There would be a party unlike anybody has ever seen that would go on for that many years.
 
 [01:14:31] James McCanney:  
-But the other possibility is this thing would be coming in at some kind of a super speed, and we might not detect it until maybe weeks before. Short party. Short party. Short short spring break there.
+But the other possibility is this thing would be coming in at some kind of a super speed.
+
+[01:14:37] Art Bell:  
+Oh.
+
+[01:14:37] James McCanney:  
+And we might not detect it until maybe weeks before.
+
+[01:14:45] Art Bell:  
+Short party.
+
+[01:14:46] James McCanney:  
+Short party. Short short spring break there.
 
 [01:14:50] Art Bell:  
 What do you think? How do you think the Earth's population would react to a inevitable, absolute extinction, unavoidable event?
@@ -1526,10 +1544,16 @@ Well, if we started today, or unfortunately, if we would have started 30 years a
 Yeah, you got a point.
 
 [01:26:30] James McCanney:  
-And I've always said that our space program has been a way for corporations to make money, not to go into space. And I think that's very close to accurate. But we have to change this whole concept of going into space. And I kind of liken it to the surfboard industry, where these guys go out there and get on a surfboard and learn how to ride the waves, and nobody taught them. Nobody, there was no surfboard school. They just went and did it, and that's the way I see outer space. Also, and you kind of see this in the entrepreneurial spirit with Branson and the -
+And I've always said that our space program has been a way for corporations to make money, not to go into space. And I think that's very close to accurate. But we have to change this whole concept of going into space. And I kind of liken it to the surfboard industry, where these guys go out there and get on a surfboard and learn how to ride the waves, and nobody taught them. Nobody, there was no surfboard school. They just went and did it, and that's the way I see outer space. Also, and you kind of see this in the entrepreneurial spirit with Branson and, and the SpaceShipOne guys.
 
 [01:27:10] Art Bell:  
-You see a, you know, a little bit of it. I you know it's not at a scale that I'm happy with. Right, we should all be doing it through government. This is one. See, you know, it's I don't like government in much of anything, but in terms of the space program, really only a government has the capacity and the means to do it.
+You see a, you know, a little bit of it. I you know it's not at a scale that I'm happy with. I -
+
+[01:27:15] James McCanney:  
+Right.
+
+[01:27:15] Art Bell:  
+I, I, we should all be doing it through government. This is one. See, you know, it's I don't like government in much of anything, but in terms of the space program, really only a government has the capacity and the means to do it.
 
 [01:27:31] James McCanney:  
 It's really true. So if it becomes misdirected, then everybody loses.
@@ -1865,13 +1889,19 @@ To deal with global warming, and then at the end of that time, they were going t
 The only problem with that that I see is probably what would happen. It wouldn't go out into a farther circular orbit. We would go into an elliptical orbit, so we'd go farther and then closer.
 
 [01:49:01] Art Bell:  
-Oh, it's a lunatic-like idea. Yeah,
+Oh, it's a lunatic-like idea, in my -
 
 [01:49:03] James McCanney:  
-I wouldn't like to see somebody doing that.
+Yeah, I, I wouldn't like to see somebody doing that.
 
 [01:49:06] Art Bell:  
-But it was real. I read the story. They really thought about it.
+But it was real. I -
+
+[01:49:08] James McCanney:  
+Oh.
+
+[01:49:08] Art Bell:  
+I read the story. They, they really thought about it.
 
 [01:49:10] James McCanney:  
 The one I saw, they were going to cast material up in outer space. I think fine aluminum particles or something, and it would block the sun, and then cause cooling.
@@ -2416,17 +2446,29 @@ Yes. Hello.
 [02:11:14] Caller 14 (Roy):  
 Hi. This is Roy. Currently in San Antonio. Thank you, Art. And the first time I've had my radio shut off to Art Bell is now because you requested me to. And James, what I was hoping to ask was, there's rumors that are saying that NASA has been going to the Hopi Indians, asking them what the heck is going on with the weather changes. Are you able to verify or confirm that?
 
+[02:11:41] James McCanney:  
+No.
+
 [02:11:41] Art Bell:  
-That's true. That's true.
+That's true. That's true. That -
 
 [02:11:43] James McCanney:  
-Is that really true, Art?
+Is, is, is that true, Art?
+
+[02:11:43] Caller 14 (Roy):  
+It is true, Art?
 
 [02:11:44] Art Bell:  
 Well, no, no. I'm not saying it is true that it's done. It's true that the rumors are out there big time.
 
 [02:11:50] James McCanney:  
-Huh. Okay. I cannot confirm it myself, but if here's the thing with this kind of information, in public they would never admit that, but that's the real source of information. Those people lived through it; they have handed this information down, and they're the best source of information on what's really going on.
+Uh-huh.
+
+[02:11:50] Caller 14 (Roy):  
+Okay.
+
+[02:11:50] James McCanney:  
+I, I cannot confirm it myself, but, uh, here, here's the thing with this kind of information, in public they would never admit that, but that's the real source of information. Those people lived through it; they have handed this information down, and they're the best source of information on what's really going on.
 
 [02:12:13] Caller 14 (Roy):  
 One more question, if I may.
@@ -2708,10 +2750,19 @@ Hi.
 Hi.
 
 [02:23:26] Caller 20 (Perry):  
-This is Perry from Sedalia, Missouri, and I've heard you reference a lot of times the legends and myths and old texts and stuff, and I'm kind of interested in Zecharia Sitchin and I just never heard of this. It interested me, intrigued me whenever you mentioned about Venus taking the atmosphere from Mars. I'd never heard it heard that Venus did it and got trapped, and it also makes me think of Major Ed Dames. Something that he remote viewed one time was something to the effect of something some object bouncing off the atmosphere of Mars and stripping away its atmosphere.
+This is Perry from Sedalia, Missouri, and I've heard you reference a lot of times the legends and myths and old texts and stuff, and I'm kind of interested in Zecharia Sitchin and I just never heard of this. It interested me, intrigued me whenever you mentioned about Venus taking the atmosphere from Mars. I'd never heard it heard that Venus did it and got trapped, and it also makes me think of Major Ed Dames. Something that he remote viewed one time was something to the effect of something some object bouncing off the atmosphere of Mars and
+
+[02:24:00] Art Bell:  
+Yes.
+
+[02:24:01] Caller 20 (Perry):  
+Stripping away its atmosphere.
 
 [02:24:02] Art Bell:  
-Oh yes, you said that. Yes.
+Oh yes, he said that. Yes.
+
+[02:24:03] James McCanney:  
+So -
 
 [02:24:03] Caller 20 (Perry):  
 I just was wondering if you could elaborate a little on that.
@@ -2720,7 +2771,7 @@ I just was wondering if you could elaborate a little on that.
 Okay.
 
 [02:24:06] James McCanney:  
-The reference specifically to Mars, the best reference comes from the Velikovsky books: "Worlds in Collision," "Earth in Upheaval," and "Ages in Chaos." And I don't know; that's probably in "Worlds in Collision," but don't quote me on that. But he talks specifically about the Mars event, and that Mars was a blue planet. It had a different orbit. It was its orbit brought it closer to Earth prior to the event, and it had its orbit changed to out to where it is now, according to the legends. But anyway, that's where you would find that information. That would be the best source.
+So the reference specifically to Mars, the best reference comes from the Velikovsky books: "Worlds in Collision," "Earth in Upheaval," and "Ages in Chaos." And I don't know; that's probably in "Worlds in Collision," but don't quote me on that. But he talks specifically about the Mars event, and that Mars was a blue planet. It had a different orbit. It was its orbit brought it closer to Earth prior to the event, and it had its orbit changed to out to where it is now, according to the legends. But anyway, that's where you would find that information. That would be the best source.
 
 [02:24:44] Art Bell:  
 All right, West of the Rockies, you're on the air with James McCanney. Good morning.
@@ -2762,7 +2813,7 @@ My question is this: What? How long did it take nature to create oil?
 Huh? And is it from old dinosaur carcasses?
 
 [02:26:28] Caller 22 (Hal):  
-Well, I don't care about that.
+Well, I don't care about that, but how long did it take?
 
 [02:26:29] Art Bell:  
 Well, I do. I do. So how long?

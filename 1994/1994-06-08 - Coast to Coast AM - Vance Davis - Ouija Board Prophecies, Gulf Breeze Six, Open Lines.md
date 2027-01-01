@@ -1604,8 +1604,17 @@ Right? You can ring a specific telephone. It does not; the board doesn't do a th
 [01:00:18] Caller 4 (Carrie):  
 And also, because I believe that you asked for Jesus Christ's protection, you got that. So therefore, all that came through were good entities.
 
+[01:00:27] Art Bell:  
+Yeah.
+
 [01:00:27] Vance Davis:  
-Yeah, we felt it. Maybe so. Most people complain, Art, that when they do this,
+We felt it.
+
+[01:00:28] Art Bell:  
+Maybe so.
+
+[01:00:28] Vance Davis:  
+In fact, most people complain, Art, that when they do this,
 
 [01:00:31] Art Bell:  
 Yes,
@@ -1618,6 +1627,9 @@ You had some good entities coming through.
 
 [01:00:38] Vance Davis:  
 Yeah, we weren't tired at all.
+
+[01:00:40] Caller 4 (Carrie):  
+Mm-hmm.
 
 [01:00:41] Art Bell:  
 All right, ma'am. Thank you. Yeah, it's just that I think a lot of people who are Christians would say, "You being a Christian-"
@@ -2057,6 +2069,9 @@ I believe that's what they say. On the toll-free line. You're on the air. Hello.
 Yes. Hi, Art and Vance. It's a great show.
 
 [01:18:05] Art Bell:  
+Thank you.
+
+[01:18:06] Vance Davis:  
 Thank you.
 
 [01:18:06] Caller 10:  

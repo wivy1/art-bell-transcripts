@@ -20,7 +20,13 @@ Good morning. This is Gina.
 Hello there. Yes, Gina. Extinguish your radio for me, please.
 
 [00:13:36] Caller 1 (Gina):  
-Okay. First-time caller, too.
+Okay.
+
+[00:13:37] Art Bell:  
+That's a good girl.
+
+[00:13:38] Caller 1 (Gina):  
+First-time caller, too.
 
 [00:13:39] Art Bell:  
 Yes, ma'am.
@@ -41,7 +47,13 @@ Let's have the question on reincarnation.
 Okay. Well, I have a feeling that maybe reincarnation isn't real, and that when we have a lot of reoccurring dreams, we're picking up on DNA in our relatives' memories from our past relatives' lives.
 
 [00:14:11] Art Bell:  
-Okay. Well, that may be so. Because, but you know, Gina, I would say this to you: do a little research, and you'll find the Council at Nicaea actually eliminated reincarnation. Used to be in the Bible,
+Okay. Well, that may be so.
+
+[00:14:13] Caller 1 (Gina):  
+Because I-
+
+[00:14:13] Art Bell:  
+But you know, Gina, I would say this to you: do a little research, and you'll find the Council at Nicaea actually eliminated reincarnation. Used to be in the Bible,
 
 [00:14:24] Caller 1 (Gina):  
 Yeah.
@@ -486,8 +498,8 @@ You're trying to bring love forth? Love forth?
 [00:35:54] Caller 8 (J.C. Webster III):  
 Love, yes. Because I'm trying to save America.
 
-[00:35:58] Art Bell:  
-You are, huh?
+[00:35:56] Art Bell:  
+J.C. You are, huh?
 
 [00:35:59] Caller 8 (J.C. Webster III):  
 Yes.
@@ -526,13 +538,19 @@ Have you watched it? That was a direct attack by a Taiwanese communist with Cana
 Oh, J.C., how can you be so full of hate?
 
 [00:36:56] Caller 8 (J.C. Webster III):  
-I am not full of hate. I am full of love because I'm watching you.
+I am not full of hate. I am full of love because I'm watching America get devoured by rampaging lesbians, homosexuals-
 
 [00:36:58] Art Bell:  
-You are full of hate, J.C. It comes spewing forth from your lips like the methane out of the ocean bottom. I said it comes.
+You are full of hate, J.C. It comes spewing forth from your lips like the methane out of the ocean bottom.
+
+[00:37:04] Caller 8 (J.C. Webster III):  
+Excuse me?
+
+[00:37:06] Art Bell:  
+I said it comes-
 
 [00:37:06] Caller 8 (J.C. Webster III):  
-I just want to give love and purity to come back to America. I'm saying your listeners were so disgusting they turned Edna against me. She's on the run with a biker.
+I just want love and purity to come back to America. I'm saying your listeners were so disgusting they turned Edna against me. She's on the run with a biker.
 
 [00:37:15] Art Bell:  
 Oh, wait, wait, wait, wait, wait, wait, wait, wait, wait! Edna has left you for a biker?
@@ -607,7 +625,13 @@ I said your calls are just absolutely packed full of this. You know, you protest
 Let me tell you something, Mister Bell. I am trying to save America here. Listen, the boiling pits of sewage. Pretty soon, those volcanoes-the boiling sewage-is going to come up out of volcanoes. Didn't I predict floods and fires and fantastic famines and everything? I called it, didn't I? My predictions always come true, Mister Bell. And you know that that God is talking directly to me, and I'm bringing the new revelation. And when I told God, I said, God, listen, I know you said you aren't going to write another book. This is what people try to attack me with every time.
 
 [00:39:26] Art Bell:  
-Hey, wait a minute, Edna. I'm getting a vision that is to say, J.C., of Edna right now. I think she's in a little red. She's in it. No, a little red sports car, J.C., purchased with 10,000 bucks of the Lord's money, and I see a young man right next to her.
+Hey, wait a minute, Edna. I'm getting a vision that is to say, J.C., of Edna right now. I think she's in a little red-
+
+[00:39:32] Caller 8 (J.C. Webster III):  
+On a motorcycle!
+
+[00:39:33] Art Bell:  
+She's in a- No, a little red sports car, J.C., purchased with 10,000 bucks of the Lord's money, and I see a young man right next to her.
 
 [00:39:41] Caller 8 (J.C. Webster III):  
 Oh no, she took off with a dirty biker.
@@ -1791,13 +1815,13 @@ Yes. I was just wondering. He was. He was. I think overlooked about the Christia
 And it's a good point. It's a very, very good point. And we both know. I'm sure this is part of your question that there are many points in history at which the Jews have been far more welcome in Muslim lands than they have been in Christian lands. It's been tough going for the Jews. How the Jews became the universal scapegoat, so universal that even in Japan, anti-Semitic books sell in the millions, and they don't even have any Jews in Japan. They don't most of the people don't even know what one looks like. Is really a phenomenon we'd have to discuss some other time, but it is very peculiar that one people has accumulated. I mean, humans need someone to hate. It's an unfortunate fact of human existence. Humans need someone to blame, and for approximately 2,100 years since anti-Semitism was born in Egypt, even before the expulsion of the Jews from Israel, the Jews have been the chosen people to take out your problems on. They control the press, they control banking, they're behind all of the major. They behind. They created all of the world wars, and according to a lot of the propaganda literature from the United, the Islamic groups that united all of the major Islamic countries back in the 1940s and 1950s, the Jews even created Hitler.
 
 [02:31:47] Art Bell:  
-Yeah, maybe we do need another planet. First-time caller line, you're on the air with Howard Bloom.
+Yeah, maybe we do need another planet. First-time caller line, you're on the air with Howard Bloom. Hello.
 
 [02:31:52] Howard Bloom:  
 An extra planet or two would come in handy.
 
-[02:31:55] Art Bell:  
-Hello.
+[02:31:54] Art Bell:  
+That's right. Hello.
 
 [02:31:56] Caller 15 (Todd):  
 Hello.
@@ -1808,11 +1832,14 @@ Yes, hello.
 [02:31:58] Caller 15 (Todd):  
 Oh, hi. This is Todd from Pennsylvania.
 
-[02:32:01] Art Bell:  
+[02:32:01] Howard Bloom:  
 Hi, Todd.
 
-[02:32:02] Caller 15 (Todd):  
-Hi, I just had a question about the fuel, the vehicles that we can use ethanol fuel in. How can we find out which vehicles that is?
+[02:32:01] Art Bell:  
+Yes.
+
+[02:32:01] Caller 15 (Todd):  
+I just have a- Hi, I just had a question about the fuel, the vehicles that we can use ethanol fuel in. How can we find out which vehicles that is?
 
 [02:32:14] Howard Bloom:  
 And you can go on my website for one thing, and go down the - That's `howardbloom.net`, and on the left-hand side is a table of contents of the stuff that's on the site. Go down toward the bottom, and it'll give you a chart that was accurate up to about four months ago. You can go outside, lift the lid over your gas cap, and look underneath to see if there is a decal underneath. The decal will tell you if you have a flex-fuel vehicle already, and when you go to a dealership, you can ask whether it's a flex-fuel vehicle.
@@ -1965,16 +1992,34 @@ Yes, Charles.
 I just called to say that I believe every shuttle, every NASA mission that goes up brings back some benefit to humanity.
 
 [02:38:28] Art Bell:  
-Okay. Well, I think we both agree with you.
+Okay. Well,
+
+[02:38:28] Howard Bloom:  
+I agree with you.
+
+[02:38:28] Art Bell:  
+I think we both agree with you.
 
 [02:38:30] Howard Bloom:  
-Yes, indeed. Wholeheartedly.
+Right.
+
+[02:38:30] Art Bell:  
+Yes, indeed.
+
+[02:38:31] Howard Bloom:  
+Wholeheartedly.
 
 [02:38:33] Art Bell:  
-It's just that there's not enough of them going up. That's the problem. First-time caller line. You're on the air with Howard Bloom. Hello.
+It's just that there's not enough of them going up. That's the problem.
+
+[02:38:38] Howard Bloom:  
+Well, one of the things that you-
+
+[02:38:38] Art Bell:  
+First-time caller line. You're on the air with Howard Bloom. Hello.
 
 [02:38:41] Caller 20 (Miles):  
-Hello. This is Miles from Wisconsin.
+Hello, Art. This is Miles from Wisconsin.
 
 [02:38:44] Art Bell:  
 Yes, sir.
@@ -1983,10 +2028,10 @@ Yes, sir.
 I heard you all talking earlier about the lack of interest that common people have in outer space, and I was just kind of wondering a couple things. One, if there is a conspiracy to hide the existence of extraterrestrials, why wouldn't those people trying to hide it want NASA to be some unimaginative vision of old Apollo reruns? And it also makes me wonder about friends of yours who are trying to take regular old civilians with enough money into space. If there is a conspiracy, why would people be allowed to do that? I'll listen to your answer off air, and I think you guys are doing a great job.
 
 [02:39:24] Art Bell:  
-Okay.
+Okay, thank you.
 
 [02:39:24] Howard Bloom:  
-Thank you. A little confusing the question, but I don't think there's a conspiracy. I don't think we're trying to do a cover-up on alien abductions. I think that the reason that no one has opposed Dennis Tito spending $20 million to go up on a Soyuz rocket via a company called Space Adventures here in the United States is precisely because there is no conspiracy. We simply have dunder. Sometimes humans are dunderheaded, and right now NASA is being uncreative.
+Thanks. A little confusing the question, but I don't think there's a conspiracy. I don't think we're trying to do a cover-up on alien abductions. I think that the reason that no one has opposed Dennis Tito spending $20 million to go up on a Soyuz rocket via a company called Space Adventures here in the United States is precisely because there is no conspiracy. We simply have dunder. Sometimes humans are dunderheaded, and right now NASA is being uncreative.
 
 [02:39:57] Art Bell:  
 Okay, Howard, quickly, very quickly, because we're about out of time. Plug your book.

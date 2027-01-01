@@ -535,22 +535,22 @@ Can I ask you another thing?
 Sure.
 
 [00:51:52] Caller 6 (John):  
-Do you cut let's cut out of the bag about the KABC thing as far as how you guys are going to work that out?
+Do you cut- let the cat out of the bag about the KABC thing as far as how you guys are going to work that out?
 
 [00:51:58] Art Bell:  
 No, the cat has to remain in the bag until KABC calls me and tells me. I mean, I know what's going on, but I can't talk about it.
 
 [00:52:05] Caller 6 (John):  
-The one thing I think would be a good compromise is if that you guys could preempt Mr. KABC's show if you guys have a guest, and otherwise if it's open line, then you know let him have his show until midnight.
-
-[00:52:17] Art Bell:  
-Right.
-
-[00:52:17] Caller 6 (John):  
-Good compromise.
+The one thing I think would be a good compromise is if that you guys could preempt Mr. KABC's show if you guys have a guest, and otherwise if it's open line, then you know let him have his show until midnight. Right? Good compromise?
 
 [00:52:18] Art Bell:  
-No, no, you can't do programming that way. You know, half the time, do you know how I get guests? Sometimes I get them 10 minutes before airtime. Do you know that 10 minutes before airtime tonight, I talked to a guy. This is the truth. This one, you'll love this one.
+No, no, you can't do programming that way.
+
+[00:52:22] Caller 6 (John):  
+Uh-huh.
+
+[00:52:22] Art Bell:  
+You know, half the time, do you know how I get guests? Sometimes I get them 10 minutes before airtime. Do you know that 10 minutes before airtime tonight, I talked to a guy. This is the truth. This one, you'll love this one.
 
 [00:52:33] Caller 6 (John):  
 Okay.
@@ -4641,7 +4641,7 @@ It's like a generator constantly going.
 Mm-hmm. Well, I don't know what to say about that. That is intriguing. I will try and follow up. Was there anything written in the local newspaper about it?
 
 [02:57:01] Caller 68 (Bill):  
-Not in the *Rocky Mountain News*. I don't read the *Denver Post*, but not in the news. But I'm listening to it right now. It's just a hum. Just mmm mmm. But it's like a-
+Not in the *Rocky Mountain News*. I don't read the *Denver Post*, but not in the news. But I'm listening to it right now. It's just a hum. Just mmm mmm mmm. But it's like a-
 
 [02:57:12] Art Bell:  
 Can you tell the direction that it appears coming from?

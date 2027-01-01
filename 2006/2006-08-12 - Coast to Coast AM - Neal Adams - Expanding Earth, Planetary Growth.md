@@ -1042,14 +1042,29 @@ No question about that. Wildcard line, you're on the air with Neal Adams and Art
 [02:07:53] Caller 9:  
 Yes, good, good. Well, I'll say good afternoon to you, Art, in Manila. This is my first time actually calling to you, so you know you're very loved, even when I disagree with you. But in terms of the previous caller, the national, what I want to say is that I think this is a very intriguing and fascinating program. And I forget your name again?
 
-[02:08:25] Art Bell:  
-Neal.
-
-[02:08:26] Neal Adams:  
-Neal.
+[02:08:25] Neal Adams:  
+Neal. Neal.
 
 [02:08:26] Caller 9:  
-Neal. And I wish you a lot. I wish you a lot of luck. I hope that you're working on a book. I think Bucky Fuller, in his work, he made us understand. You know, he considers himself a comprehensivist, and there's so many things that aren't discovered in scientists because of these specialization, which you talked at the beginning, and they're always changing their theories. I in the most recent National Geographic, there's an article where you know Leakey they had when Leakey was in, where was he in Africa? Yeah, the Rift Valley. That was the Homo sapiens that they had said was 130,000 years old, turned out to be almost 200,000 years old. So you know, you're doing great work. But I have a brief three-part question. First of all, I want you to tell us about how you, you know, particularly with your background, how you got involved in this, the genesis of this, and you know, a thumbnail sketch of the story that got you going in this direction. I also want to know. I recently picked up my very battered copy of Worlds in Collision by Immanuel Velikovsky.
+Neal. And I wish you a lot-
+
+[02:08:28] Neal Adams:  
+Neal and Art.
+
+[02:08:29] Caller 9:  
+I wish you a lot of luck.
+
+[02:08:31] Neal Adams:  
+Thank you, dear.
+
+[02:08:31] Caller 9:  
+I hope that you're working on a book. I think Bucky Fuller, in his work, he made us understand. You know, he considers himself a comprehensivist, and there's so many things that aren't discovered in scientists because of these specialization, which you talked at the beginning, and they're always changing their theories. I in the most recent National Geographic, there's an article where you know Leakey they had when Leakey was in, where was he? In the-
+
+[02:09:03] Neal Adams:  
+Africa.
+
+[02:09:04] Caller 9:  
+Yeah, the Rift Valley. That was the Homo sapiens that they had said was 130,000 years old, turned out to be almost 200,000 years old. So you know, you're doing great work. But I have a brief three-part question. First of all, I want you to tell us about how you, you know, particularly with your background, how you got involved in this, the genesis of this, and you know, a thumbnail sketch of the story that got you going in this direction. I also want to know. I recently picked up my very battered copy of Worlds in Collision by Immanuel Velikovsky.
 
 [02:09:43] Neal Adams:  
 Right.

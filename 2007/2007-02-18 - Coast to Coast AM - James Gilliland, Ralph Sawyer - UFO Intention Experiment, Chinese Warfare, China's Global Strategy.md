@@ -1179,13 +1179,13 @@ Yeah.
 Well, maybe, maybe you're a victim of our experiment. I hope not. But good luck to you, whatever the case is. Wildcard line, you're on the air. Hello,
 
 [02:06:01] Caller 20 (Joe):  
-Hello, Art. This is Joe in LA. Spoke with you last weekend. I have a question about this China talk. I believe several decades ago, America's got such a hand in this that when you see everything on the shelf virtually made in China, I don't understand. I guess the cause for concern. If it wasn't for us, I don't think that everything would be made in Japan or in China. And by that, I mean that if American companies hadn't invested so much in all of this being done over in China, I think that obviously could have been done here. And for economics and whatever, it's done over there. So, at any time, can we not pull the plug? Or are we seriously concerned about them taking over economically, I mean, do they own these companies or the not American?
+Hello, Art. This is Joe in LA. Spoke with you last weekend. I have a question about this China talk. I believe several decades ago, America's got such a hand in this that when you see everything on the shelf virtually made in China, I don't understand. I guess the cause for concern. If it wasn't for us, I don't think that everything would be made in Japan or in China. And by that, I mean that if American companies hadn't invested so much in all of this being done over in China, I think that obviously could have been done here. And for economics and whatever, it's done over there. So, at any time, can we not pull the plug? Or are we seriously concerned about them taking over economically, I mean, do they own these companies or the not American-made companies?
 
 [02:06:49] Art Bell:  
-A lot of it, yeah. A lot of it, a lot of it's various partnerships. Americans partnering with Chinese, as Ralph mentioned. And listen, a decade ago, everything said "made in China." Remember that, or I'm sorry, Japan. Remember?
+A lot of it's- yeah. A lot of it is- a lot of it, sir, is partnerships. Americans partnering with Chinese, as Ralph mentioned. And listen, a decade ago, everything said "made in China." Remember that, or I'm sorry, Japan. Remember?
 
 [02:07:05] Caller 20 (Joe):  
-Correct.
+Mm-hmm. Correct.
 
 [02:07:06] Art Bell:  
 So, I'm not sure I'd worry about it. I think that as somebody fast blasted me, you know the pendulum will swing, and for a while it's going to be made in China, and then eventually it's going to be made in Africa.

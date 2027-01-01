@@ -299,10 +299,22 @@ It's so undeniable that anybody who looks at a comparison chart between the two 
 Okay, having monitored how many cycles?
 
 [00:20:11] David Wilcock:  
-Oh, this goes back to like 1700s. I mean, this, you know, this goes back to the early 1700s, and every time there's a sunspot cycle peak, people just get out of the markets, and that has to do with overall fear in the populace.
+Oh, this goes back to like 1700s. I mean, this, you know, this goes back to the early 1700s, and every time there's a sunspot cycle peak, people just get out of the markets, and that has to do with overall fear in the populace. So it-
 
 [00:20:26] Art Bell:  
-Well, why is this one any different? Because right now we're certainly at a peak. In fact, we could argue whether we've even reached the peak yet. In fact, we'll do that. But why is this one any different? Because the market's tanking right now, so it should be right- centered right on your model. Yeah. All right, all right. A lot of good reasons. We'll get to those. I'm Art Bell. This is Coast to Coast AM. The sun spit another big one yesterday, and those spots are going to get bigger or smaller and come around again soon.
+Well, why is this one any different? Because right now we're certainly at a peak. In fact, we could argue whether we've even reached the peak yet. In fact, we'll do that. But why is this one any different? Because the market's tanking right now, so it should be right-
+
+[00:20:41] David Wilcock:  
+Well, there's a lot of-
+
+[00:20:43] Art Bell:  
+Centered right on your model.
+
+[00:20:43] David Wilcock:  
+A lot of good reasons for that, yeah.
+
+[00:20:44] Art Bell:  
+All right, all right. A lot of good reasons. We'll get to those. I'm Art Bell. This is Coast to Coast AM. The sun spit another big one yesterday, and those spots are going to get bigger or smaller and come around again soon.
 
 [00:22:30] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -2486,13 +2498,13 @@ I'm fine.
 I see you have been traumatized by the tax man. Before I get into one of, I-
 
 [02:16:25] Art Bell:  
-I have been traumatized.
+I- I have been traumatized.
 
 [02:16:26] Caller 1 (Joe):  
 Yes.
 
 [02:16:26] Art Bell:  
-Writing.
+Yes, writing-
 
 [02:16:26] Caller 1 (Joe):  
 You answered me and put me on hold, and you normally don't do that.
@@ -3224,13 +3236,19 @@ Yeah, that's when I decided to tune back in and give you my report. Now I can't 
 Yes.
 
 [02:41:42] Caller 9:  
-Streetlight, I can do it with those. And it's gotten to the point I'm so good, I can turn, I can go down and turn a whole row of these streetlights off, and the other side of the highway. Just with pure-
+Streetlight, I can do it with those. And it's gotten to the point I'm so good, I can turn, I can go down and turn a whole row of these streetlights off, and the other side of the highway-
+
+[02:41:56] Art Bell:  
+Just with pure-
+
+[02:41:56] Caller 9:  
+They'll come back on.
 
 [02:41:57] Art Bell:  
 Pure mental concentration.
 
 [02:41:59] Caller 9:  
-I have no idea what it is. I have no idea what it is.
+I have no idea what it is. I have no idea what it is, but-
 
 [02:42:03] Art Bell:  
 Do you realize what a danger you represent to society, my friend?

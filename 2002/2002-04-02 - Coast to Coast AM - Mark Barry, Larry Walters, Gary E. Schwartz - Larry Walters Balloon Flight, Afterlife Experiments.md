@@ -2591,7 +2591,13 @@ I was in Germany on my honeymoon. My wife and I were traveling all over, and we 
 Wow!
 
 [02:38:06] Caller 3:  
-It wasn't a white light. It was sort of a yellowy white light. You know, it was. It was. And I knew it was a man. I knew it was a man. I couldn't speak. I was so scared. I looked at that thing, and I couldn't even get words to come out of my mouth. I couldn't move my left arm to wake my wife up.
+It wasn't a white light. It was sort of a yellowy white light. You know?
+
+[02:38:11] Gary E. Schwartz:  
+Mm-hmm.
+
+[02:38:11] Caller 3:  
+It was. It was. And I knew it was a man. I knew it was a man. I couldn't speak. I was so scared. I looked at that thing, and I couldn't even get words to come out of my mouth. I couldn't move my left arm to wake my wife up.
 
 [02:38:28] Gary E. Schwartz:  
 Oh.

@@ -734,16 +734,22 @@ How?
 You know, you have just literally hundreds and hundreds and hundreds of prophecies that were certainly fulfilled. And in fact, take Jesus Christ Himself. I mean, there were over 300 prophecies that were fulfilled. Well, that cannot be a coincidence. And when you take all of the total of the Bible from beginning to end, and you read it and study it and compare it and whatnot, it just it cannot have been a coincidence.
 
 [00:47:43] Art Bell:  
-And you don't think people, humans have messed with the Bible between then and now?
+And you don't think people, people, humans have messed with the Bible between then and now?
 
 [00:47:51] Steve Grohman:  
-Oh, there's been a lot of messing with it. Sure, absolutely. But the Bible also declares, you know, God also
+Oh, there's been a lot of messing with it. Sure, absolutely. But, uh, but the Bible also declares, you know, God also declares that-
 
-[00:47:56] Art Bell:  
-Declares that be the hand and the word of man as well as that of God. God. Well, but not the pure Word of God.
+[00:47:57] Art Bell:  
+Well, that'd be- that'd be the hand and the word of man as well as that of God.
 
 [00:48:01] Steve Grohman:  
-Well, but God Himself says that He's going to preserve His Word, and so I certainly believe that He did, and the evidence seems to be there that in fact He did.
+Well, but, uh-
+
+[00:48:02] Art Bell:  
+Not the pure Word of God.
+
+[00:48:03] Steve Grohman:  
+Well, but, but God Himself says that He's going to preserve His Word, and so I certainly believe that He did, and the evidence seems to be there that in fact He did.
 
 [00:48:12] Art Bell:  
 Well, God knows some trick we don't, because if you line up 13 people and they whisper a secret from one end to the other, it's completely changed by the time it reaches person 13.
@@ -2063,13 +2069,13 @@ Is Jesse unhappy with Jesse?
 I don't know. You have to ask. We'd have to ask Jesse that. But I found that I more or less agree with him, and I bet that really rubbed you the wrong way.
 
 [01:57:28] Caller 7:  
-Well, I'm talking about Steve, the guest that you had on.
+Well, I'm talking about Steve, the- the guest that you had on.
 
 [01:57:32] Art Bell:  
-Oh,
+Oh, I see.
 
 [01:57:32] Caller 7:  
-The weakness of organized religion. What was Steve his prime example? Because I only agreed with one tenth of what that man had to say.
+The- the weakness of organized religion. What was Steve his prime example? Because I only agreed with one tenth of what that man had to say.
 
 [01:57:46] Art Bell:  
 Not a chance, huh?
@@ -2645,25 +2651,31 @@ Yeah.
 Anyhow, I'm calling you. I don't know why. I'm just my fiance that I've moved around the northwest with and now here is on graveyard shift and I can't sleep at night. And you've helped me go to sleep every night for years and years and years. And I can't go to sleep without him. So.
 
 [02:17:10] Art Bell:  
-Me or your fiance.
+Me or- me or your fiance?
 
 [02:17:12] Caller 12:  
 Both of you.
 
 [02:17:13] Art Bell:  
-Both of us. So in other words, sometimes neither of you are here. Without your fiance being there, you turn on the radio.
+Both of us. So in other words, without your-
+
+[02:17:15] Caller 12:  
+Sometimes neither of you are here.
+
+[02:17:17] Art Bell:  
+Without your fiance being there, you turn on the radio.
 
 [02:17:20] Caller 12:  
-I turn on the radio, and here you are. That's a good picture.
+I turn on the radio, and here you are.
 
 [02:17:22] Art Bell:  
-Yes.
+That's a good picture, yes.
 
 [02:17:24] Caller 12:  
-So I have some questions for you.
+So I have some questions for you, and-
 
 [02:17:26] Art Bell:  
-Have you told him about us?
+Have you told- have you told him about us?
 
 [02:17:28] Caller 12:  
 He knows about me and you.
@@ -2834,10 +2846,16 @@ Your tone emitter.
 Uh huh. For the telephone.
 
 [02:22:35] Art Bell:  
-What do you mean your tone emitter? You mean like? Well, you mean like the touch tone? You mean that?
+What do you mean your tone emitter? You mean like-
+
+[02:22:38] Caller 13:  
+Well, you know that, uh-
+
+[02:22:38] Art Bell:  
+You mean like the touch tone? You mean that?
 
 [02:22:41] Caller 13:  
-Well, like a key pulse tone emitter.
+Well, like a- like a key pulse tone emitter.
 
 [02:22:44] Art Bell:  
 You mean like when you hit a number on the dial tone, right?
@@ -3683,7 +3701,13 @@ Well, that explains a recent occurrence.
 Last week, Tuesday, I think.
 
 [02:49:49] Art Bell:  
-Yeah. Yeah. You know something? I found out when I've got a Ku band uplink here. In other words, I transmit up to satellite from right here at the house.
+Yeah.
+
+[02:49:49] Caller 19:  
+Yep.
+
+[02:49:50] Art Bell:  
+You know, you know something I found out? When- well, I've got a Ku band uplink here. In other words, I transmit up to satellite from right here at the house.
 
 [02:49:58] Caller 19:  
 Huh.

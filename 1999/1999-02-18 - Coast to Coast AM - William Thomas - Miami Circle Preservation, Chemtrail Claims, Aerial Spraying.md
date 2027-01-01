@@ -1067,10 +1067,10 @@ Yeah, yeah, I'm sure that's right.
 It's lonely out here.
 
 [01:41:14] Art Bell:  
-Well,
+Well, maybe not.
 
 [01:41:15] William Thomas:  
-Maybe not. And I'm aware, Art. I've gotten emails this week, and I'm acutely aware that this story is going to break or make my reputation as a journalist that I've spent 30 years working hard at. So I'm not on the radio tonight to deliberately frighten people or be sensationalist. I'm reporting the facts as I know them, the patterns as I see them, because I must. That's my profession.
+And I'm aware, Art. I've gotten emails this week, and I'm acutely aware that this story is going to break or make my reputation as a journalist that I've spent 30 years working hard at. So I'm not on the radio tonight to deliberately frighten people or be sensationalist. I'm reporting the facts as I know them, the patterns as I see them, because I must. That's my profession.
 
 [01:41:42] Art Bell:  
 All right, very good. We're about to go back to the phones. I understand exactly what you're saying, and in a lot of ways, it must have taken guts to come forward with this in the first place, no doubt about it. Let's do that. First-time caller line, you're on the air with William Thomas.

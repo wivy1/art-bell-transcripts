@@ -238,7 +238,7 @@ And there are many people who believe that comets are to some degree responsible
 No, no, wouldn't do anything. Comets do hit the sun, and in fact, if your viewers go to the SOHO website to see images of the sun, they can get pictures. You know, they've got some movies of comets going and crashing. Maybe not actually hitting the sun, but coming close enough that they vaporize. So they go around the sun. They don't come back the other side.
 
 [00:26:34] Art Bell:  
-Okay, but they wouldn't be the causative agent of these monstrous sunspots and these explosions.
+Okay, but they wouldn't be the causative agent of these monstrous sunspots and then these explosions, yeah.
 
 [00:26:40] Ramon E. Lopez:  
 Oh no, this is something deep inside the sun. This is something that sun dynamics and nothing in the solar system is going to affect that.
@@ -256,7 +256,7 @@ Yes.
 And knowing something about what space weather is doing and being able to warn satellite operators and power grid operators, I think that's why we didn't see more bad effects in this last round of activity because people knew it was coming.
 
 [00:27:07] Art Bell:  
-They got warned. Yeah.
+They got warned. They got warned. Yeah.
 
 [00:27:09] Ramon E. Lopez:  
 But you know what's very interesting is the right at the time when all of this activity was going on, there was a hearing in the House of Representatives to review funding for the Space Environment Center, the place in Boulder, Colorado that does space weather prediction, because in the budget they're zeroed out, they're wiped out of the budget.
@@ -1938,13 +1938,19 @@ It's a nonsense.
 Okay, thank you.
 
 [02:18:57] Michael Glickman:  
-I've known Simeon for many years, and in fact, Simeon has approached me and thanked me for being the person whose lecture brought him into the study of crop circles. And I have to say that I am deeply ashamed of it because he's trivialized, traduced, perverted the subject, the study of the subject. I mean, there is absolutely not an ounce of support for his nonsensical hypothesis,
+I've known Simeon for many years, and in fact, Simeon has approached me and thanked me for being the person whose lecture brought him into the study of crop circles. And I have to say that I am deeply ashamed of it because he's trivialized, traduced, perverted the subject, the study of the subject.
+
+[02:19:27] Art Bell:  
+Wha-
+
+[02:19:27] Michael Glickman:  
+I mean, there is, there is absolutely not an ounce of support for his nonsensical hypothesis,
 
 [02:19:35] Art Bell:  
 Doctor Hein.
 
 [02:19:37] Simeon Hein:  
-Well, I mean, how many demonstration man-made circles do you have to see to be convinced that people actually can make these circles? Now, I want to say that Michael is correct. He did bring me in. He was one of the people that brought me into the study of this subject, and I respect him. But even people that respect each other can disagree.
+Well, I mean, how many demonstration man-made circles do you have to see to be convinced that people actually can make these circles? Now, I want to say that Michael is correct. He did bring me in. He was one of the people that brought me into the study of this subject, and I respect him. But even people that respect each other can, can disagree.
 
 [02:19:59] Michael Glickman:  
 So, are we saying that the demonstration man-made circle includes all circles that ever arrived?

@@ -1565,10 +1565,10 @@ Absolutely, and you know why they go for ego. And when you start seeing our lead
 Well, I'm not sure everything they do is right, but most of what they do is successful.
 
 [01:19:08] Kathleen A. Keating:  
-Well, it will be on Earth for them-
+Well, it, it will be on Earth.
 
-[01:19:09] Art Bell:  
-Personally.
+[01:19:08] Art Bell:  
+For- for them, for them personally.
 
 [01:19:10] Kathleen A. Keating:  
 It will be on Earth. They will thrive, and usually these record deals are amazing, aren't they? I mean, some of the money with ballplayers and so forth, and you really wonder, you know, not that all the ballplayers are bad that are getting 100 million bucks, but sometimes somebody just does one thing and they're almost a billionaire overnight, and they seem to be living a charmed life,
@@ -2018,10 +2018,16 @@ From what I saw, it looked like he may have been killed. Certainly, that backs u
 Where did you get the information about his being pushed?
 
 [01:49:05] Kathleen A. Keating:  
-There was a person talking about it that knew him and knew of the doctor, and that he had said something before he slipped into unconsciousness before surgery. He was in and out of consciousness, and-
+There was a person talking about it that knew him and knew of the doctor, and that he had said something before he slipped into unconsciousness before surgery. He was in and out of consciousness, and he-
 
 [01:49:18] Art Bell:  
-I had heard that, yes, but I had not heard that he had said something as incriminating as terrible as that.
+I- I, I had heard that, yes.
+
+[01:49:19] Kathleen A. Keating:  
+Mm-hmm.
+
+[01:49:20] Art Bell:  
+But I had not heard that he had said something as incriminating as terrible as that.
 
 [01:49:27] Kathleen A. Keating:  
 Definitely, and it made a lot of people really sad about that because here he was, you know, fighting the good fight, coming back from a stroke, and doing rather well, and working on his book. And to say that he'd been pushed, and when he turned around, he couldn't see who it was. That just a lot of people I know, his bodyguards were very upset that that happened.
@@ -2342,13 +2348,19 @@ Well, that's true. There are many things that now threaten our food supply, and 
 More or less, that's how it's going to work. Although it probably won't be a burger. But-
 
 [02:02:54] Art Bell:  
-Well, yeah, I know I'm being silly, but you. Well,
+Well, yeah, I know I'm being
+
+[02:02:55] Kathleen A. Keating:  
+Yeah.
+
+[02:02:55] Art Bell:  
+silly, but, uh, you get-
 
 [02:02:56] Kathleen A. Keating:  
-No, I mean, I with the mad cow stuff being a problem, but-
+Well, no, I mean, I- with, with the mad cow stuff being a problem, but-
 
 [02:03:00] Art Bell:  
-Oh, oh, that's right. Wouldn't be a soy burger,
+Oh, oh, that's right. Wouldn't be a bur- a soy burger.
 
 [02:03:02] Kathleen A. Keating:  
 Soy burger, or whatever, or just basic nutrition and rice.

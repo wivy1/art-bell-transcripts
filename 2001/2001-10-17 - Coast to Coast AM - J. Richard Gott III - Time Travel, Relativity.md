@@ -988,10 +988,22 @@ Well, well, oh, and not come back?
 Yes, that's right. Because you know, it's the astronauts on it's having the astronauts on Mars starting up a new civilization over there, really having children on Mars and developing a whole colony on Mars that would give us some safety margin, life insurance policy for any kind of catastrophe that occurred on Earth, and so it's important, I think, to do this while we have the space technology that we have, because
 
 [01:07:52] Art Bell:  
-Or abandon it before we destroy ourselves, right?
+Or put another way,
+
+[01:07:52] J. Richard Gott III:  
+We could abandon it-
+
+[01:07:54] Art Bell:  
+Before we destroy ourselves, right?
 
 [01:07:55] J. Richard Gott III:  
-Yes, or we could absolutely, or we could abandon the space program. I think instead of, I mean, instead of just destroying ourselves, I mean, I think one of the possibilities that people don't often consider, but which I think is a very real possibility, if I came back at a time, you know, say 200,000 years from now, you might well find the population to be smaller than it is today, because just like you and I come from a large country, because most people will, we also come from a century that now the 21st century, where the population is larger than it is in the median century of the 200,000 years people have been here. So we're likely to live at a population peak because most people do. So the population could well go down.
+Yes, or we could-
+
+[01:07:56] Art Bell:  
+Let's say.
+
+[01:07:57] J. Richard Gott III:  
+Absolutely, or we could abandon the space program. I think instead of, I mean, instead of just destroying ourselves, I mean, I think one of the possibilities that people don't often consider, but which I think is a very real possibility, if I came back at a time, you know, say 200,000 years from now, you might well find the population to be smaller than it is today, because just like you and I come from a large country, because most people will, we also come from a century that now the 21st century, where the population is larger than it is in the median century of the 200,000 years people have been here. So we're likely to live at a population peak because most people do. So the population could well go down.
 
 [01:08:42] Art Bell:  
 Oh, in fact, the current trends in industrialized countries are that it is going down. Certainly, here in America, we're reducing our reproduction rate.
@@ -1555,12 +1567,18 @@ Well, some people have talked about. I mean, one of the things that's been discu
 Aren't they working on the possibility of mini big bangs?
 
 [01:44:56] J. Richard Gott III:  
-Well, to some of these experiments, what they're doing is they're sort of simulating what would happen, and with you can use the slow velocity of light to sort of simulate what could happen. One of the things that people have mentioned that's an interesting thing. I don't know if this is not Brookhaven necessarily, but one of the things that's certainly been talked about is that if we build a bigger and bigger particle accelerator, the worry was expressed by let's say Martin Rees and Piet Hut that if you had an energetic enough reaction with two particles hitting each other, kaboom! You might
+Well, to some of these experiments, what they're doing is they're sort of simulating what would happen, and with you can use the slow velocity of light to sort of simulate what could happen. One of the things that people have mentioned that's an interesting thing. I don't know if this is not Brookhaven necessarily, but one of the things that's certainly been talked about is that if we build a bigger and bigger particle accelerator, the worry was expressed by let's say Martin Rees and Piet Hut that if you had an energetic enough reaction with two particles hitting each other,
 
 [01:45:42] Art Bell:  
-What? Kaboom!
+Kaboom!
 
-[01:45:43] J. Richard Gott III:  
+[01:45:42] J. Richard Gott III:  
+You might- What?
+
+[01:45:43] Art Bell:  
+Kaboom!
+
+[01:45:44] J. Richard Gott III:  
 Kaboom! You might change the vacuum state in the universe,
 
 [01:45:48] Art Bell:  

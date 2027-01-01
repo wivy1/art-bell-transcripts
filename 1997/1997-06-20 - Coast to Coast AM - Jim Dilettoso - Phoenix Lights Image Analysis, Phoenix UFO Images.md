@@ -1199,10 +1199,10 @@ You've got, look, a good eight or nine minutes.
 All right, I will try my best, buddy.
 
 [01:13:23] Art Bell:  
-All right, and so let's be straight right now before the top of the hour about what you both think was or wasn't said in that message, Richard? You think he said what now? That he says
+All right, and so let's be straight right now before the top of the hour about what you both think was or wasn't said in that message, Richard? You think he said what now? That, that-
 
 [01:13:34] Caller 1 (Richard Motzer):  
-I stand corrected. On the wait, first of all, he said good work on this. I stand corrected. And he says, Captain Blankly Blank. That's not a foul word or anything. It's just the person's name.
+He, he says, "I stand corrected." On the- Wait, first of all, he said good work on this. I stand corrected. And he says, Captain Blankly Blank. That's not a foul word or anything. It's just the person's name.
 
 [01:13:50] Art Bell:  
 Right, right, right.
@@ -1214,7 +1214,7 @@ Lied to us.
 Absolutely not. I never-
 
 [01:13:52] Caller 1 (Richard Motzer):  
-Right. I've got to go.
+All right, I've got to go and do this, Art. I'll try my best.
 
 [01:13:53] Jim Dilettoso:  
 I never said any such thing. Nor would I.

@@ -83,10 +83,10 @@ Well, there's you.
 Yeah. It makes me wonder about that, but I don't think I want to go there.
 
 [00:25:03] Art Bell:  
-Well, keep your eyes on the sky, and what I said about people not looking up is correct. If people did look up, we'd have many, many, many more. I was joking and say you know said miss the mothership, but it's entirely possible. People really are intent on what they're doing, and they could easily miss something very important in the sky directly above them. Wildcard line, you're on the air.
+Well, keep your eyes on the sky, and what I said about people not looking up is correct. If people did look up, we'd have many, many, many more. I was joking and say you know said miss the mothership, but it's entirely possible. People really are intent on what they're doing, and they could easily miss something very important in the sky directly above them. Wildcard line, you're on the air. Hi.
 
-[00:25:27] Caller 2 (John):  
-Hi, Art.
+[00:25:29] Caller 2 (John):  
+Art.
 
 [00:25:29] Art Bell:  
 Yes.
@@ -1016,10 +1016,16 @@ He's a regular listener to Coast. This gentleman who had called from the East Co
 Do you think he was probing, trying to find out how far down this trail you had come, or sort of just trying to tell you you're on an interesting road, or you know the purpose of the call?
 
 [01:57:14] Peter Davenport:  
-I think the latter, Art, principally because his son, who appears to be following in the father's footsteps in technology, apparently has already built one of these systems, at least a primitive version of it, of a passive radar, and this young lad is still a high school student. So I think he may have been calling because he knew what his son was doing, and suddenly he's confronted with this abstract from my paper, proposing that we do exactly the same, and he's given me a great deal of information. He's directed me. We've had a number of correspondences since that first conversation on the 6th of July, and he's pointed me in the direction of a number of people who have been working in passive radar for many, many decades. Interestingly, this individual also pointed out that the first patent for a passive radar system was applied for in England in, this is shocking to me, the year 1927 A.D. So people have been thinking about this for a long time.
+I think the latter, Art, principally because his son, who appears to be following in the father's footsteps in technology, apparently has already built one of these systems, at least a primitive version of it, of a passive radar, and this young lad is still a high school student. So I think he may have been calling because he knew what his son was doing, and suddenly he's confronted with this abstract from my paper, proposing that we do exactly the same, and he's given me a great deal of information. He's directed me. We've had a number of correspondences since that first conversation on the 6th of July, and he's pointed me in the direction of a number of people who have been working in passive radar for many, many decades. Interestingly, this individual also pointed out that the first patent for a passive radar system was applied for in England in, this is shocking to me, the year 1927 A.D. So people have been thinking about this idea-
 
-[01:58:27] Art Bell:  
-For a long time, but they haven't escalated to the point where they, for example, as you were doing, suggest that we actually put our own system together based on the transmissions conveniently made for us by the fence. What would you need? What do you need, Peter, to make this idea happen? You need volunteers. Do you need people who write software? Do you need people who might already have the software to put it in your hand? What do you need?
+[01:58:26] Art Bell:  
+For a long time. For a long time, but, but-
+
+[01:58:27] Peter Davenport:  
+For a long time. Exac-
+
+[01:58:28] Art Bell:  
+But they haven't escalated to the point where they, for example, as you were doing, suggest that we actually, actually put our own system together based on the transmissions conveniently made for us by the fence. What would you need? What do you need, Peter, to make this idea happen? You need volunteers. Do you need people who write software? Do you need people who might already have the software to put it in your hand? What do you need?
 
 [01:58:56] Peter Davenport:  
 Well, if anybody has been working on this type of technology, please get in touch with me because I would like to know where you are with your technology, with your project, and how what they have done might be of assistance to us. Now we have to build a relatively specialized system, although it is my understanding that the passive radar system that works at the University of Washington, with relatively little adaptation, then that is principally writing of code, as you correctly suggest.
@@ -1166,7 +1172,19 @@ Are we going east of the Rockies?
 Yes.
 
 [02:17:11] Caller 12 (Jay):  
-Well, hello, Art. Good to hear your voice again. This is Jay in Lake Charles coming to you on KAOK tonight.
+Well, hello, Art.
+
+[02:17:12] Art Bell:  
+Hi.
+
+[02:17:12] Caller 12 (Jay):  
+Good to hear your voice again.
+
+[02:17:13] Art Bell:  
+Thank you.
+
+[02:17:13] Caller 12 (Jay):  
+This is Jay in Lake Charles coming to you on KAOK tonight.
 
 [02:17:17] Art Bell:  
 Yes, sir.
@@ -1559,10 +1577,10 @@ So anybody who is interested in knowing what is going on over our heads will hav
 Gotcha.
 
 [02:45:32] Peter Davenport:  
-Can track things.
+And they can track things that way.
 
-[02:45:32] Art Bell:  
-And I take it, by the way, information is available on what you've talked about tonight on your website, right?
+[02:45:33] Art Bell:  
+And, and I take it, by the way, information is available on what you've talked about tonight on your website, right?
 
 [02:45:39] Peter Davenport:  
 It is. It may be on your website too. I don't know if they've posted it, but-

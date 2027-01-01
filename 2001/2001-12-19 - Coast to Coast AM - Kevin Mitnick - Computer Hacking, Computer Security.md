@@ -707,13 +707,19 @@ They let you have a cell phone.
 Yeah. And what's interesting is my case. My fascination for radios and computers really evolved around cellular technology, and I really wanted to know how do these devices work. I wanted to be able to pull them apart. I wanted to look at the soft- or the firmware, and you know, which is computer instructions on a chip. And I and rather than reverse engineering it to learn the inner workings, I hacked into these companies, if you will, and I looked at the I accessed the source code so I can you know understand how everything worked. And my whole case, in a sense, you know, centered around cellular phone technology.
 
 [00:59:13] Art Bell:  
-No kidding. So now they let you have a cell phone. Maybe you shouldn't be explaining this right now.
+No kidding.
+
+[00:59:15] Kevin Mitnick:  
+Yeah.
+
+[00:59:15] Art Bell:  
+And so now they let you have a cell phone. Maybe, uh, maybe you shouldn't be explaining this right now.
 
 [00:59:20] Kevin Mitnick:  
-Well, maybe
+Well, I mean, there's no danger. I mean, uh-
 
 [00:59:20] Art Bell:  
-Maybe they'll reconsider. They'll come in and take your cell phone away.
+Maybe they'll reconsider. I mean, they'll come in and take your cell phone away.
 
 [00:59:24] Kevin Mitnick:  
 Well, it's. I don't think so because if somebody, you know, for instance, a bank robber robs a bank, do you put a condition of release that they can't use money, or a forger cannot use a pen? I mean, that's a. It gets to be a little bit absurd. But I mean, I think the real reason, you know, I did stuff that was wrong and I deserved to be punished. But in my case, you know, it's been my sincere belief that the punishment didn't fit the crime because in my exploration of you know computer systems, you know, I learned some things. You know that the government, I think, would rather that I didn't learn, and I think based on this knowledge that I obtained that they treated me in a very harsh fashion.
@@ -782,7 +788,13 @@ Yeah, and I'm looking at my wallet now for I'm trying to see if I can pay it off
 Yeah, but don't you have to prove damages to some degree? In other words, yes, maybe the information, but unless you had used it or given it to a competitor or something like that, then where are the damages?
 
 [01:05:03] Kevin Mitnick:  
-Exactly, that was my defense team's position, and the government's position was, well, we just add up the value of the property, and it took Sun Microsystems they put $80 million into developing Solaris and Motorola put you know 200 billion into developing the MicroTAC Ultra Lite. So what they just simply did was add up those figures. And but that's not uncommon in hacker cases. I don't know if you're familiar with the Craig Neidorf case. This was a I think a kid at the time. He was in a he was involved with a group called the Atlanta Three. And what they did is they got access to a Southwest Bell computer that essentially had no password. They just found the dialing number and they dialed up and they were logged in with no password. And what they found on there was a document describing the E911 system.
+Exactly, that was my defense team's position.
+
+[01:05:06] Art Bell:  
+I see.
+
+[01:05:06] Kevin Mitnick:  
+And the government's position was, well, we just add up the value of the property, and it took Sun Microsystems they put $80 million into developing Solaris and Motorola put you know 200 billion into developing the MicroTAC Ultra Lite. So what they just simply did was add up those figures. And but that's not uncommon in hacker cases. I don't know if you're familiar with the Craig Neidorf case. This was a I think a kid at the time. He was in a he was involved with a group called the Atlanta Three. And what they did is they got access to a Southwest Bell computer that essentially had no password. They just found the dialing number and they dialed up and they were logged in with no password. And what they found on there was a document describing the E911 system.
 
 [01:05:58] Art Bell:  
 Wow.
@@ -2315,7 +2327,7 @@ Probably IBM. IBM. Well, actually, to be honest with you, I'd go Unix-based, Lin
 However, I imagine in your present condition, with the conditions, you'd take either one.
 
 [02:33:32] Kevin Mitnick:  
-I take CP/M. Where's my Commodore 64?
+I take CP/M, Art. Where's my Commodore 64?
 
 [02:33:36] Art Bell:  
 Yeah, I hear you. First-time caller line. You're on the air with Kevin Mitnick. Hello.
@@ -2408,7 +2420,13 @@ Sure, but on the other hand-
 It's important. And then, but don't forget, security is all about a balance. The more security you have, the less functionality you have. And I think operating system vendors could really help themselves and help their customers by building in some you know like a firewall product into the OS that's turned on by default. So the unsuspecting user, you know, the person that goes into Best Buy or CompUSA and doesn't really know much about you know is just a novice plugs in their computer. They're not instantly vulnerable. Nowadays, you go ahead and plug in a computer and everything's turned off. All the security's turned off, and you have to know enough to turn it back on. I think it should be the opposite.
 
 [02:38:44] Art Bell:  
-I do agree with you, and I'm sure that you're going to find employment in these areas. But you've got to admire what Microsoft has done. I mean, Microsoft a little while ago was in big big trouble with the government. They were going to- an antitrust suit and an antitrust suit. Yes, but I've always thought you know what? They're like being punished for being so successful.
+I do agree with you, and I'm sure that you're going to find employment in these areas. But you've got to admire what Microsoft has done. I mean, Microsoft a little while ago was in big big trouble with the government. They were going to split them up.
+
+[02:38:55] Kevin Mitnick:  
+Antitrust suit.
+
+[02:38:57] Art Bell:  
+Antitrust suit, yes, but I, I've always thought you know what? They're like being punished for being so successful.
 
 [02:39:03] Kevin Mitnick:  
 You know, I thought about that too. That people are jealous of Bill Gates. A lot of this has to do with they always have to take down the king of the mountain.

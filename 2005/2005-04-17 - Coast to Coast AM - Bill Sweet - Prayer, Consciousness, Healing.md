@@ -1547,7 +1547,13 @@ Hi. I have a question, and I also kind of have a theory on what happened with th
 All right, go ahead.
 
 [02:21:26] Caller 11:  
-I'm a Reiki master, so I'm very familiar with energy healing and even long-distance healing. Okay. In the concept of Reiki, there's a concept that you don't you step out of the way with your ego, and then you let your the higher power, God, your Oversoul, whatever you choose to call it, the greater consciousness of the universe, direct the healing where it is, where it will do the most good for the most number of people. In other words, if like given the cancer analogy, if someone has died in a cancer, there might be lessons, spiritual lessons, that the family members would have to learn. And so, the death may happen anyway, but there may be healing that takes place in that family because of the healing energy that is sent by a Reiki master. Now, my question is, how much research has that did Spindrift do into like non-goal-oriented prayer, and did they what kind of findings that they have on how it ultimately comes out for the higher good for all this all the people concerned?
+I'm a Reiki master, so I'm very familiar with energy healing and even long-distance healing.
+
+[02:21:33] Art Bell:  
+Okay.
+
+[02:21:34] Caller 11:  
+In the concept of Reiki, there's a concept that you don't you step out of the way with your ego, and then you let your the higher power, God, your Oversoul, whatever you choose to call it, the greater consciousness of the universe, direct the healing where it is, where it will do the most good for the most number of people. In other words, if like given the cancer analogy, if someone has died in a cancer, there might be lessons, spiritual lessons, that the family members would have to learn. And so, the death may happen anyway, but there may be healing that takes place in that family because of the healing energy that is sent by a Reiki master. Now, my question is, how much research has that did Spindrift do into like non-goal-oriented prayer, and did they what kind of findings that they have on how it ultimately comes out for the higher good for all this all the people concerned?
 
 [02:22:44] Bill Sweet:  
 One of the two major contributions the Spindrift we feel has been this distinction scientifically that it's made between goal-directed prayer and non-goal-directed prayer. Goal-directed prayers is asking prayer, like Jesus says, "Ask and you shall receive." The trouble is, most of the time, human beings ask for the wrong thing. We were able to show this: people ask for what they want. What they want isn't necessarily what they need.
@@ -1848,13 +1854,13 @@ Oh, sure.
 That-that particular issue aside, it seemed impossible, and yet they did it. And I wonder if that can be applied to equally amazing things that just seemed the odds were so far against it, and yet a small but relatively determined group had their way.
 
 [02:39:27] Bill Sweet:  
-It seems like you can't replicate these things perfectly every time. Now you say you did this six times. This is really remarkable to me. That
+It seems like you can't replicate these things perfectly every time. Now you say you did this six times. This is really remarkable to me that you were able-
 
 [02:39:34] Art Bell:  
-Maybe as many as eleven actually. Well,
+Maybe as many as eleven actually, Bill.
 
 [02:39:37] Bill Sweet:  
-You know that is highly unusual. I think when you talk to other researchers and things, that they would find that quite remarkable. Maybe you need something like a radio broadcast that goes around the world to get something like that to work a lot.
+Well, you know that is highly unusual. I think when you talk to other researchers and things, that they would find that quite remarkable. Maybe you need something like a radio broadcast that goes around the world to get something like that to work a lot.
 
 [02:39:49] Art Bell:  
 Maybe you do
@@ -2176,7 +2182,13 @@ Oh, really?
 Yeah, she's a PhD, and she dropped me a note here, and she says I got the wrong Shakespeare thing here. It was Lysistrata, not Othello, that I referred to earlier.
 
 [02:53:30] Art Bell:  
-I see. All right. Well, but anyway, small stuff.
+I see. All right. Well,
+
+[02:53:31] Bill Sweet:  
+But anyway,
+
+[02:53:32] Art Bell:  
+Small stuff.
 
 [02:53:32] Bill Sweet:  
 So the thing is, small stuff. By the way, my mom and sister are ham operators too. I forgot to tell you that.

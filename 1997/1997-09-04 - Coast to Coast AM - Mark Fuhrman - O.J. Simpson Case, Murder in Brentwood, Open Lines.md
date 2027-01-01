@@ -434,7 +434,13 @@ You know what's funny about it is, there is no such thing, and I'll tell you why
 That's true.
 
 [00:45:26] Mark Fuhrman:  
-You have a code of silence in corporations. They look at sexual harassment, right? Bemusement. They watch employees stealing out of the till. Is this not the code of silence?
+You have a code of silence in corporations. They look at sexual harassment,
+
+[00:45:30] Art Bell:  
+That's right.
+
+[00:45:30] Mark Fuhrman:  
+Embezzlement. They watch employees stealing out of the till. Is this not the code of silence?
 
 [00:45:36] Art Bell:  
 It is.
@@ -515,10 +521,10 @@ An old expression, I think, "whiplash equals quick cash." And there you go.
 But you know, no matter what it was, I think it shows the pathetic nature, sometimes, of the media to get an unstory. And if they have an unstory, they're going to get a story regardless. They're not going to waste their time.
 
 [00:55:49] Art Bell:  
-I found the same thing, exactly the same thing. When there was a suicide at Rancho Santa Fe, the media blamed me, and it was hell on wheels for a long time around here. And it's because
+I found the same thing, exactly the same thing. When there was a suicide at Rancho Santa Fe, the media blamed me, and it was hell on wheels for a long time around here. And it's as-
 
 [00:56:04] Mark Fuhrman:  
-Did it have a story with the suicide?
+'Cause they didn't have a story with the suicide.
 
 [00:56:05] Art Bell:  
 Well, they wanted to connect me to it, and once they found out, for a long time, it was we're going to tell our story this way. Is the way we've decided to tell it. And no matter how many facts I would give them otherwise, they wouldn't print the facts. They would print what was cool. You know, here was here were 39 people who probably committed suicide because Art Bell had a show about some companion object way back when in November about with regard to Comet Hale-Bopp. And so I had the press everywhere. I mean, they were just relentless. And now, of course, we've had this Princess Di thing. Now I guess you can relate a little bit to being chased by the press. It's pretty awful, isn't it?
@@ -1031,7 +1037,7 @@ And yeah, good evening, Mark Fuhrman.
 Good evening.
 
 [01:50:56] Caller 3 (Jack):  
-I didn't ever talk to you for any reason, but since I'm able to, yeah. I thought that the Brentwood slasher's trial was pretty pathetic because I saw probably I'm no less so more than the jury did, but I looked at in fact I saw all of your testimony and I didn't see anything really wrong in your testimony at all. The one thing that that did bug me, the reason I did call, was the fact that they asked you a question having to do with your position. This is again racist to do with the fact that you felt that that blacks were well they implied low life anyway, and that did you ever at any time ever refer to them as niggers? Okay, and I think they came up with some kind of recording in court.
+I didn't think I'd ever talk to you for any reason, but since I'm able to, yeah. I thought that the Brentwood slasher's trial was pretty pathetic because I saw probably- I know I saw more than the jury did, but I looked at in fact I saw all of your testimony and I didn't see anything really wrong in your testimony at all. The one thing that that did bug me, the reason I did call, was the fact that they asked you a question having to do with your position. This is again racist to do with the fact that you felt that that blacks were well they implied low life anyway, and that did you ever at any time ever refer to them as niggers? Okay, and I think they came up with some kind of recording in court.
 
 [01:51:47] Art Bell:  
 They came up with recordings of a screenplay.

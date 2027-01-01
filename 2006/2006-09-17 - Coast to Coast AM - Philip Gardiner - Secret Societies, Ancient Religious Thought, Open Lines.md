@@ -1417,13 +1417,19 @@ Hello. My name is Colin, and yes, I'm a first-time caller on the wildcard line. 
 Sure.
 
 [02:08:30] Caller 14 (Colin):  
-About one of your callers that you had on before, you mentioned something about Medjugorje, and I happen to know a little bit about it because my mom's a fanatic about it, and it just so happens that one of the Catholic bishop in that area has recently said that he believes it's all false, and you know, as it's none of it's approved by the Pope as it is, and so it's just I just wanted to mention that. Now, about my question, it's actually kind of a comment, but I wanted to supplement it with your opinion. I'm a 22-year-old, and you know, I used to be very religious. I was at one point, I was in a Catholic seminary, and in you know, now I'm having trouble, and I find myself, you know, I'm not doubting God, but I'm very much sharing the sentiments of your guest you had on tonight about religion, and just kind of feeling that you know these human religions are not they're not for me. And I when he said it, I was just you know I felt a lot there, and then I see you know what these Muslims are doing with suicide bombings, and that's very -
+About one of your callers that you had on before, you mentioned something about Medjugorje, and I happen to know a little bit about it because my mom's a fanatic about it, and it just so happens that one of the Catholic bishop in that area has recently said that he believes it's all false, and you know, as it's none of it's approved by the Pope as it is, and so it's just I just wanted to mention that. Now, about my question, it's actually kind of a comment, but I wanted to supplement it with your opinion. I'm a 22-year-old, and you know, I used to be very religious. I was at one point, I was in a Catholic seminary, and in you know, now I'm having trouble, and I find myself, you know, I'm not doubting God, but I'm very much sharing the sentiments of your guest you had on tonight about religion, and just kind of feeling that you know these human religions are not they're not for me. And I when he said it, I was just you know I felt a lot there, and then I see you know what these Muslims are doing with suicide bombings, and that's very- all very-
 
 [02:09:29] Art Bell:  
-How many religions have you actually investigated?
+How many, how many, how many religions have you actually investigated?
 
 [02:09:32] Caller 14 (Colin):  
-Well, I've studied the five major world religions that I you know in high school, but I've just been I and I see the ones like Buddhism, it was so peaceful, you know, and a little bit of Taoism, you know, I want to know more about them, but it's kind of difficult in America, and so it's all just really discouraging to me. And I guess you know I feel like the internet's helping. You know, I do a lot of research on there. It's like it's connecting all this human thought that's you know never been connected before, and it's so revolutionary. And I think that's helping with you know us learning. But it's like humanity is maturing, and we're realizing so much about what these things that we've thought are not necessarily right. And -
+Well, I've studied the five major world religions that I, you know, um-
+
+[02:09:35] Art Bell:  
+Okay. All right.
+
+[02:09:36] Caller 14 (Colin):  
+In high school, but I've just been I and I see the ones like Buddhism, it was so peaceful, you know, and a little bit of Taoism, you know, I want to know more about them, but it's kind of difficult in America, and so it's all just really discouraging to me. And I guess you know I feel like the internet's helping. You know, I do a lot of research on there. It's like it's connecting all this human thought that's you know never been connected before, and it's so revolutionary. And I think that's helping with you know us learning. But it's like humanity is maturing, and we're realizing so much about what these things that we've thought are not necessarily right. And -
 
 [02:10:18] Art Bell:  
 You said you were having a lot of trouble. What kind of trouble?

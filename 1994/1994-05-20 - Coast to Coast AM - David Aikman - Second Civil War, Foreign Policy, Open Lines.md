@@ -1372,14 +1372,14 @@ A little nervous, first time. A new world order. Who really profits from this? F
 [01:29:29] David Aikman:  
 Well, it depends what kind of new world order it is. Yes, if it were a new world order in which you had a sort of tightly controlled multinational economic system with some major corporations, transnationals, basically with a monopoly, they would indeed gain by it. I was never much of a fan of the original concept, which I think wasn't really thought through at all. And of course, we all saw it collapse very quickly after the Soviet Union passed away.
 
-[01:30:05] Art Bell:  
+[01:30:05] Caller 17:  
 Yeah.
 
 [01:30:05] David Aikman:  
 So I don't think it's a very valid, very viable notion, whichever way you look at it.
 
 [01:30:10] Caller 17:  
-Yeah. Isn't it that the these multinationals are one of the guys in the $4 trillion debt in the first place?
+Yeah. Isn't it that the- these multinationals are one that th- got us in the $4 trillion debt in the first place?
 
 [01:30:16] Art Bell:  
 All right. Thank you. Is that true, David? Did the multinationals get us into debt, or did we do it all by ourselves?
@@ -2103,7 +2103,7 @@ That's correct. Yeah, absolutely right.
 How much is your book?
 
 [02:05:56] David Aikman:  
-Let me see. What's it retailing for? It
+Let me see. What's it retailing for? It's-
 
 [02:06:00] Art Bell:  
 Hardcover, by the way.
@@ -3777,7 +3777,13 @@ Hi, Walter. How's Hawaii this morning?
 Okay. I talked to you for the first time Monday, and I told you our group was instrumental in getting the Tenth Amendment.
 
 [03:16:29] Art Bell:  
-Oh, I recall. Yes, yes, yes.
+Oh, I recall.
+
+[03:16:30] Caller 50 (Walter):  
+Resolut-
+
+[03:16:30] Art Bell:  
+Yes, yes, yes.
 
 [03:16:31] Caller 50 (Walter):  
 Yeah. One a person in our group sent that off to you. That document, the resolution. There.

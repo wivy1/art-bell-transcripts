@@ -235,7 +235,13 @@ Yeah, I just made it up.
 So you-
 
 [00:16:16] Caller 3:  
-I didn't have a book that told me to do that. I just did it.
+I didn't have a book that told me to do that.
+
+[00:16:17] Art Bell:  
+So- okay, yeah, but-
+
+[00:16:18] Caller 3:  
+I just did it.
 
 [00:16:19] Art Bell:  
 You got the money. You got the girl.
@@ -382,7 +388,13 @@ Yes, sir. I wanted to tell you about an experience that happened years ago. We s
 Well, not a lot. I mean, you've got to get to it. So, okay, a disc, as in flying saucer.
 
 [00:20:28] Caller 4 (Mike):  
-Seemingly, yes. Okay, seeming to be floating and hovering, going up and down a little bit. It's got a green light, and it's foggy. It's a foggy night, and the green is illuminating the ground. And occasionally, it has a red flash of light on it. So we watched it for quite some time. My parents got up; they watched, tried to take pictures. We looked at it. My grandfather, who lived about 15 minutes away, my dad called him and said, "You've got to come see this." We drove over, and then it we turned into. What do you do now? We see we're seeing this. What do we do with this? My grandfather had some friends that worked at the sheriff's department, and he decided that we needed to call the law. So they came out and got out there with a bullhorn and talked to it.
+Seemingly.
+
+[00:20:29] Art Bell:  
+Yes, okay.
+
+[00:20:29] Caller 4 (Mike):  
+And it's seeming to be floating and hovering, going up and down a little bit. It's got a green light, and it's foggy. It's a foggy night, and the green is illuminating the ground. And occasionally, it has a red flash of light on it. So we watched it for quite some time. My parents got up; they watched, tried to take pictures. We looked at it. My grandfather, who lived about 15 minutes away, my dad called him and said, "You've got to come see this." We drove over, and then it we turned into. What do you do now? We see we're seeing this. What do we do with this? My grandfather had some friends that worked at the sheriff's department, and he decided that we needed to call the law. So they came out and got out there with a bullhorn and talked to it.
 
 [00:21:15] Art Bell:  
 So they're yelling up at a flying saucer with a bullhorn.
@@ -1414,7 +1426,13 @@ And are you still with her to this very day?
 No, sir. And this is where it gets technical.
 
 [00:58:00] Art Bell:  
-Okay. Well, there's no technicality about it. You got her back. It. There was nothing. Apparently, in the deal, it said you would keep her forever.
+Okay. Well, there's no technicality about it. You got her back. It- there was nothing, apparently, in the deal-
+
+[00:58:07] Caller 15 (Jared):  
+There was a-
+
+[00:58:07] Art Bell:  
+it said you would keep her forever.
 
 [00:58:09] Caller 15 (Jared):  
 I don't mean interrupt you, but there was technicality.
@@ -1756,7 +1774,7 @@ Huh.
 It's a- it's really good. Came out like maybe three years ago or so.
 
 [01:06:44] Art Bell:  
-Right. Don't. I really don't think I've seen it, and I thought I've seen every time travel movie that was ever out there. Apparently, not.
+Right. I don't- I really don't think I've seen it, and I thought I've seen every time travel movie that was ever out there. Apparently, not.
 
 [01:06:55] Caller 17 (Jason):  
 It's a. It's really good. It's not you know super sci-fi. It's more like a. It's romantic movie and tells a good story and everything too. So real, real, real good movie.
@@ -2021,7 +2039,25 @@ Yes, I made a deal with the devil, and things just did not go good.
 No.
 
 [01:17:51] Caller 20:  
-Yes, I. My three biggest things I wanted was money, power, fame, winning. Actually, four, and I got nothing. Actually, the only two things I got was a life supply of chaga and a Berkey water filter.
+Yes, I. My three biggest things I wanted was money.
+
+[01:17:56] Art Bell:  
+Money.
+
+[01:17:56] Caller 20:  
+Power.
+
+[01:17:56] Art Bell:  
+Power.
+
+[01:17:56] Caller 20:  
+Fame.
+
+[01:17:57] Art Bell:  
+Fame.
+
+[01:17:57] Caller 20:  
+Women. Actually, four, and I got nothing. Actually, the only two things I got was a life supply of chaga and a Berkey water filter.
 
 [01:18:09] Art Bell:  
 Seriously, I mean, you know, like
@@ -2339,7 +2375,7 @@ Yes.
 Would you like to let me say something on this line?
 
 [01:30:16] Art Bell:  
-No. I mean, I'd like to. Don't believe me. I'd like to, but this is for people who made a deal with the devil. So, if you want to cop to a deal with the devil, sure, go ahead.
+No. I mean, I'd like to. Don't- believe me, I'd like to, but this is for people who made a deal with the devil. So, if you want to cop to a deal with the devil, sure, go ahead.
 
 [01:30:28] Caller 25:  
 Okay, I'll call on the other line.
@@ -2930,13 +2966,25 @@ Sure.
 Do you have any plans to have or know anything about David Paulides?
 
 [01:48:59] Art Bell:  
-Yes, he's coming.
+Yes, he's- he's coming.
 
 [01:49:01] Caller 30 (Michelle):  
-He is.
+He is?
 
 [01:49:01] Art Bell:  
-You know, I really don't I don't want to give away about guests, but people ask me, and I can't resist. So yes, he's coming. He's coming.
+You know, I-
+
+[01:49:01] Caller 30 (Michelle):  
+Okay.
+
+[01:49:02] Art Bell:  
+I really don't- I don't want to give away about guests, but people ask me, and I can't resist. So yes, he's coming.
+
+[01:49:06] Caller 30 (Michelle):  
+Sure.
+
+[01:49:07] Art Bell:  
+He's coming.
 
 [01:49:07] Caller 30 (Michelle):  
 Well, he's one of the ones that, of all the things that I've heard in all the years I've been listening.
@@ -3145,10 +3193,16 @@ Hi. Hi. How are you?
 So many of you that have sold your soul to the devil sound so cheerful.
 
 [02:00:33] Caller 33:  
-Well, you know, I would be more cheerful, Art. You know, if I actually had been able to successfully sell my soul to the devil. You know, I have tried and tried and tried, but nothing works. And you know honestly.
+Well, you know, I would be more cheerful, Art. You know, if I actually had been able to successfully sell my soul to the devil. You know, I have tried and tried and tried, but nothing works. And you know, honestly-
 
 [02:00:45] Art Bell:  
-Oh no! No! No! No! No! No! No! No! No! If you have tried to sell your soul to the devil, you're just buying it. You're selling again and again because it gets sold first time around.
+Oh no!
+
+[02:00:46] Caller 33:  
+I, I believe- I believe-
+
+[02:00:46] Art Bell:  
+No, no, no, no, sir, no, no, no, no! If you have tried to sell your soul to the devil, you're just buying it. You're selling again and again because it gets sold first time around.
 
 [02:00:59] Caller 33:  
 I see. I don't know if that's really how it works because I have not gained anything other than just like a bigger desire to sell more of my soul.
@@ -3556,10 +3610,16 @@ Oh yes, they will.
 No, not in Amargosa, I mean.
 
 [02:12:49] Art Bell:  
-Oh, oh, not out there, but Area 51, guaranteed.
+Oh, oh, not out there, but Area 51-
 
-[02:12:52] Caller 36:  
+[02:12:51] Caller 36:  
 Yeah.
+
+[02:12:52] Art Bell:  
+guaranteed.
+
+[02:12:53] Caller 36:  
+Yes.
 
 [02:12:53] Art Bell:  
 All right. Thank you. Thank you very much. That's Yes, I've I'm well aware of the Opera House. Hello there, wherever you are. You're on the air. I hope.

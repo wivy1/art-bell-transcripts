@@ -1403,9 +1403,24 @@ And you're saying little when they pass?
 Well, they were cute to me. Okay, Art.
 
 [01:48:36] Art Bell:  
-Nobody ever described Sasquatch as cute to me. Well, but okay.
+Nobody ever described
+
+[01:48:37] Laura Lee Mistycah:  
+They were big.
+
+[01:48:38] Art Bell:  
+Sas- Sasquatch as cute to me.
 
 [01:48:40] Laura Lee Mistycah:  
+Well,
+
+[01:48:40] Ronnie Rennae Foster:  
+They were cute.
+
+[01:48:40] Art Bell:  
+But okay.
+
+[01:48:41] Laura Lee Mistycah:  
 They were cute.
 
 [01:48:43] Art Bell:  
@@ -1414,8 +1429,11 @@ All right, cute.
 [01:48:45] Laura Lee Mistycah:  
 Cute sasquatches, cute big sasquatches.
 
-[01:48:48] Ronnie Rennae Foster:  
-So we found a lot of stuff at that lake, and our client that had a cabin there, it was their son who was a crystal child. See, crystals are even different than the indigos. They're born telepathic, while indigos are very, very sensitive. The crystals are telepathic and they're magnets for ghosts and other w s weird stuff. So he actually had an alien ghost attached to him, and I called Laura Lee for that.
+[01:48:49] Art Bell:  
+Guys are all right.
+
+[01:48:49] Ronnie Rennae Foster:  
+So we found a lot of, we found a lot of stuff at that lake, and our client that had a cabin there, it was their son who was a crystal child. See, crystals are even different than the indigos. They're born telepathic, while indigos are very, very sensitive. The crystals are telepathic and they're magnets for ghosts and other w s weird stuff. So he actually had an alien ghost attached to him, and I called Laura Lee for that.
 
 [01:49:29] Art Bell:  
 Right.
@@ -1723,11 +1741,20 @@ Yeah, that's the title of a book too. I know what I saw. I know what I saw. I'm 
 [02:07:40] Ronnie Rennae Foster:  
 Yeah.
 
+[02:07:41] Art Bell:  
+Chemical in your brain.
+
 [02:07:41] Laura Lee Mistycah:  
-Well, no doubt, no doubt there could be chemicals released at that time, but that's not why that happens, and it's not why you have a vivid recall of everything that was going on when you were supposed to be out cold. So, yeah, I agree.
+Well, no doubt, no doubt there could be chemicals released at that time,
+
+[02:07:45] Art Bell:  
+Oh, sh- yeah, sure.
+
+[02:07:46] Laura Lee Mistycah:  
+but that's not why that happens, and it's not why you have a vivid recall of everything that was going on when you were supposed to be out cold. So, yeah, I agree.
 
 [02:08:01] Ronnie Rennae Foster:  
-Yeah, we know.
+Yeah, we know that that ha-
 
 [02:08:01] Art Bell:  
 There have been stories. There have been stories, ladies, of people clinically dead for an hour who have come back to life. Now, I'm sorry, but even for me, clinically dead for an hour, that's dead.
@@ -2104,8 +2131,8 @@ How are you doing?
 [02:28:19] Art Bell:  
 Very well.
 
-[02:28:21] Caller 8 (John):  
-I have a question, and it's more like a statement. My wife's Wiccan. I'm native. I notice a lot of the beliefs and practices are the same? Are they related or intertwined in one way or the other?
+[02:28:19] Caller 8 (John):  
+I have a ques- I have a question, and a co- it's more like a statement. My wife's Wiccan. I'm native. I notice a lot of the beliefs and practices are the same? Are they related or intertwined in one way or the other?
 
 [02:28:37] Art Bell:  
 I'm not sure what you're asking. Intertwined with what?

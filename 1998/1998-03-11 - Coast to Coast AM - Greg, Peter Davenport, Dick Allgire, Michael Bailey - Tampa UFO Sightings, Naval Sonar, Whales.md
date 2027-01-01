@@ -1430,7 +1430,13 @@ All right, and again, folks, if you'll go to my website and just go down to Mich
 Question, Art, what is your website? We've had a few calls ourselves. What's your website?
 
 [01:59:13] Art Bell:  
-`www.artbell.com`. Easy, and you will notice the number of hits you're about to get will test your system. All right, east of the Rockies, you're on the air with Michael Bailey. Where are you, please?
+`www.artbell.com`.
+
+[01:59:20] Michael Bailey:  
+Easy.
+
+[01:59:21] Art Bell:  
+And you will notice the number of hits you're about to get will test your system. All right, east of the Rockies, you're on the air with Michael Bailey. Where are you, please?
 
 [01:59:34] Caller 7 (Tim):  
 Ah, this Tim in Orlando is still hanging in here.

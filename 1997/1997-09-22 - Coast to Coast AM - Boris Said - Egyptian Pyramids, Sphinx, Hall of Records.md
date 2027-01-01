@@ -1466,7 +1466,7 @@ Yes.
 The majority of the information is controlled by the order of the Essenes and the Knights Templar. Certain information is not supposed to be given out to the public.
 
 [02:09:51] Art Bell:  
-I don't think that's the kind of secrecy agreement he had to sign.
+I don't think that's the kind of secrecy agreement he had to sign. I-
 
 [02:09:54] Boris Said:  
 So I signed a secrecy agreement with Doctor Schor,
@@ -1478,7 +1478,7 @@ Right,
 So that he could keep the information proprietary,
 
 [02:10:00] Caller 4 (T.L.):  
-Right? Because he's bound. If you go across the now to the Dogon tribe, they give you more information on the pyramid.
+Right? Because he's bound. If you go across the now to the Dogon tribe, they give you more information on the pyramids.
 
 [02:10:07] Art Bell:  
 All right. What do you think about that, Boris? There is this old, this is the road that Richard travels down.
@@ -2984,7 +2984,13 @@ Yeah, well, he's interesting. I just thought, you know, I just wanted to make th
 Oh yeah, I've been there.
 
 [03:12:09] Caller 25:  
-It is awesome. Yes, it is. Secret how he did it, but that's all I wanted to say. You might want to.
+And- it is awesome. I-
+
+[03:12:11] Boris Said:  
+Yes, it is.
+
+[03:12:11] Caller 25:  
+It's secret how he did it, but that's all I wanted to say. You might want to have Doc-
 
 [03:12:15] Art Bell:  
 All right, that's good. No, that's a very good point. I'd love to have him on sometime. In the meantime, Coral Castle is an interesting question, Boris. Any idea how he might have built Coral Castle?

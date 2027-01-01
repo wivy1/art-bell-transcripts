@@ -39,16 +39,22 @@ Okay, I have a problem. Glad to have you back. Hope your back is better.
 Thank you. Thank you very much. Let me try and reset this. Okay, let's try it again, boy. For some reason, I've got a lot of echo with you, but go ahead.
 
 [00:16:16] Caller 1:  
-Okay, I have a problem with pilots and guns. I don't mind being armed, but people with guns go berserk. Your guest a few weeks ago with Ann Blake Tracy talks about Prozac. Some of these men take medications. What do you do if somebody goes?
+Okay, I have a problem with pilots and guns. I don't mind being armed, but people with guns go berserk. Your guest a few weeks ago with Ann Tracy Blake talks about Prozac. Some of these men take medications. What do you do if somebody goes berserk?
 
-[00:16:28] Art Bell:  
-Are you talking about pilots? Pilots don't take Prozac.
+[00:16:29] Art Bell:  
+Who are you talking about? Pilots? Pilots don't take Prozac.
 
 [00:16:31] Caller 1:  
-No, no. Oh yes, I know some of them. They.
+No, no. Oh yes, I know some of them. They d-
 
 [00:16:33] Art Bell:  
-Nah, I don't believe it for a second. Commercial pilots who are taking Prozac are off of flight duty. Believe me.
+Nah, I don't believe it for a second.
+
+[00:16:34] Caller 1:  
+Well, that's okay.
+
+[00:16:35] Art Bell:  
+Commercial pilots who are taking Prozac are off of flight duty. Believe me.
 
 [00:16:39] Caller 1:  
 And well, unless it's done very carefully, but sleeping gas is dangerous. I would prefer stun guns, or you know, but I'm worried about bullets on a plane, you know.
@@ -1079,13 +1085,31 @@ All communication systems would be severely affected, if not cut back or control
 Well, before the dawn of the millennium, just before it, people were stocking up on food and various emergency things so they could stick it out if they had to, depending on what they thought might occur when the new year was rung in. Well, the FBI in this case did a wonderful job, stopped some terrorists, stopped some problems we might have had at the new year, had control, it seems like, of everything, and we didn't have a problem. And then everybody scoffed and said, "Well, it was a big nothing." Seems to me those people who prepared for Y2K might now be more comfortable than others. Would you say?
 
 [01:34:39] Craig O. Thompson:  
-Well, and you know, for more reasons than just terrorism. I mean, we have natural disasters in this country. We've witnessed numerous natural disasters over the last few years that have taken their toll. And any preparation that you do is certainly going to be good. In fact, I have. If anybody wants to email me at `brightomar@aol.com`,
+Well, and you know, for more reasons than just terrorism. I mean, we have natural disasters in this country. We've witnessed numerous natural disasters over the last few years that have taken their toll. And any preparation that you do-
+
+[01:34:53] Art Bell:  
+Is good.
+
+[01:34:53] Craig O. Thompson:  
+Is, is certainly going to be good.
+
+[01:34:55] Art Bell:  
+Mm.
+
+[01:34:55] Craig O. Thompson:  
+In fact, I have- If anybody wants to email me at `brightomar@aol.com`, I'll be happy to send-
 
 [01:35:00] Art Bell:  
-Wait a minute, wait a minute, that was way too fast. Sorry. What was the address, please?
+Wait, wait a minute, wait a minute. That was way too fast.
+
+[01:35:03] Craig O. Thompson:  
+I'm sorry.
+
+[01:35:03] Art Bell:  
+What was the address, please?
 
 [01:35:04] Craig O. Thompson:  
-Bright, B-R-I-G-H-T, as in bright light. But brightomar, O-M-A-R, at `aol.com`, and I'll be happy to email some wonderful websites that tell you exactly how to put together disaster supplies kits and a disaster plan for your family, which again can be used for tornadoes, hurricanes, floods, anything. It doesn't have to be a terrorist attack. It's a question of being prepared. And the American Red Cross has stated quite emphatically that those who are prepared will survive much more readily than those who are not. It's an obvious solution.
+It's Bright, B-R-I-G-H-T, as in bright light. But brightomar, O-M-A-R, at `aol.com`, and I'll be happy to email some wonderful websites that tell you exactly how to put together disaster supplies kits and a disaster plan for your family, which again can be used for tornadoes, hurricanes, floods, anything. It doesn't have to be a terrorist attack. It's a question of being prepared. And the American Red Cross has stated quite emphatically that those who are prepared will survive much more readily than those who are not. It's an obvious solution.
 
 [01:35:39] Art Bell:  
 And there might be, particularly with biologicals, a situation in which your only defense would be to be isolated and to stay isolated, to not let anybody in or out or have anything to do with anybody. And the only way you can do that is if you're prepared.

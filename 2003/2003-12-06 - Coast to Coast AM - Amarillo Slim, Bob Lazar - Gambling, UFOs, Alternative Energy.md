@@ -896,10 +896,10 @@ So nobody can walk away with, you know, the whole project or knowledge of everyt
 And propulsion, this element, what is it? 116.
 
 [00:56:05] Bob Lazar:  
-115.
+115. Yeah.
 
 [00:56:06] Art Bell:  
-Yeah. Yeah. 115. Element 115. Do you have any concept of how the propulsion system did what it did? I know how a you know a jet plane moves from A to B and so forth and so on. I mean, how was this element 115 used to move the craft? What kind of propulsion system is it?
+One- yeah, 115. Element 115. Do you have any concept of how the propulsion system did what it did? I know how a you know a jet plane moves from A to B and so forth and so on. I mean, how was this element 115 used to move the craft? What kind of propulsion system is it?
 
 [00:56:31] Bob Lazar:  
 It's a gravity propulsion system, something that's completely alien to us, if you don't mind me saying.
@@ -1334,7 +1334,7 @@ I guess, and in a respect.
 I mean, but did you? There had to be more. Well, maybe there didn't. I, you know, I was going to actually put a rocket on my front lawn to impress my neighbors. I thought it'd be cool. I mean, if you're a neighbor and you see a rocket go up in a guy's lawn, huh? So, do you own a silo for the same reason, just for just what you said? It's cool. It is.
 
 [01:28:40] Bob Lazar:  
-Well, no, we actually have some serious plans for it.
+Well now, we- we actually have some serious plans for it.
 
 [01:28:43] Art Bell:  
 I thought you might.
@@ -1352,7 +1352,7 @@ And they sounded kind of embarrassed and said, you know, we're going to have to 
 They actually did that.
 
 [01:29:53] Bob Lazar:  
-Yeah, yeah, they did that while I was there, and.
+Yeah, yeah, they did that while I was there, and, um, they had to-
 
 [01:29:56] Art Bell:  
 Now that's a story in itself. That got reported. I missed that one.
@@ -1772,7 +1772,13 @@ Yeah.
 Yeah, I heard he's supposed to make some sort of announcement.
 
 [01:56:06] Art Bell:  
-And we would do it presumably with a shuttle, which is really yeah, really interesting.
+And we would do it presumably with a shuttle, which is r-
+
+[01:56:11] Bob Lazar:  
+Really?
+
+[01:56:12] Art Bell:  
+Yeah, really interesting.
 
 [01:56:12] Bob Lazar:  
 How are you going to get the shuttle?
@@ -1829,7 +1835,13 @@ On the moon.
 Right.
 
 [01:58:52] Bob Lazar:  
-However, they just went over that data again and had another orbit, and now are refuting some of that.
+However, they just went over that data again
+
+[01:58:55] Art Bell:  
+And-
+
+[01:58:55] Bob Lazar:  
+And had another orbit, and now are- are refuting some of that, so-
 
 [01:58:58] Art Bell:  
 Yeah. Yeah.
@@ -1844,7 +1856,13 @@ So we're back to a foggy area. There may not be enough water there to manufactur
 Right.
 
 [01:59:11] Art Bell:  
-So right. That would make it uninhabitable if they're completely reversing themselves now, it's kind of strange to me. A lot of people believe, Bob, that there are things on the moon-large glass structures, incredible things-that were hidden from the world when we went to the moon and have been hidden ever since. And that's the reason they say we haven't gone back. I believe John is one of the people who believes that.
+So-
+
+[01:59:12] Bob Lazar:  
+Right.
+
+[01:59:12] Art Bell:  
+That would make it uninhabitable if, if, if they're completely reversing themselves now, it's kind of strange to me. A lot of people believe, Bob, that there are things on the moon-large glass structures, incredible things-that were hidden from the world when we went to the moon and have been hidden ever since. And that's the reason they say we haven't gone back. I believe John is one of the people who believes that.
 
 [01:59:40] Bob Lazar:  
 Yeah, he is. I'm not one of the people that believes that.
@@ -2168,7 +2186,7 @@ Right, the crate on the moon.
 John who? Lear?
 
 [02:14:46] Caller 1:  
-John Lear, yes, that's correct.
+John- John Lear, yes, that's correct.
 
 [02:14:48] Bob Lazar:  
 Oh, okay, I know what you're talking about. He showed me a picture one time, and there was a perfectly square object on a moon picture, and said, "Well, what's this orange crate doing there?" And we were arguing about. You know some of the images from the moon and these grainy little things with a couple dots and John was claiming well that's just the reflection from a giant you know glass dome over so-and-so, and, but anyway he did have some pictures that you know I couldn't explain but
@@ -2258,13 +2276,19 @@ Yes, she imagines quite a relationship with you.
 Oh, really?
 
 [02:20:09] Art Bell:  
-Oh yes, yes, yes. Huh. Not true though.
+Oh yes, yes, yes.
+
+[02:20:10] Bob Lazar:  
+Ah.
+
+[02:20:11] Art Bell:  
+Not, not true though.
 
 [02:20:13] Bob Lazar:  
 No.
 
 [02:20:13] Art Bell:  
-First-time caller line. You're on the air with Bob Lazar. Yo ho.
+Okay. First-time caller line. You're on the air with Bob Lazar. Yo ho.
 
 [02:20:19] Caller 2:  
 Okay. I'm calling because I'm a physics student.

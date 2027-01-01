@@ -329,7 +329,19 @@ That's right.
 Sure,
 
 [00:26:18] Sheila Ostrander:  
-That's right. That was part of this experimentation, and they were able to develop it to the point where you could beam specific frequencies at people. It would cause them to be very fearful or anxious, or have insomnia and depression, or suicidal thoughts, and even lead to cerebral thrombosis. They said that he could actually kill somebody doing this.
+That's right. That was part of this experimentation, and they were able to develop it to the point where you could beam specific frequencies at people. It would cause them to be very fearful or anxious,
+
+[00:26:32] Art Bell:  
+Mm-hmm.
+
+[00:26:32] Sheila Ostrander:  
+Or have insomnia and depression, or
+
+[00:26:35] Art Bell:  
+I'm sure of it.
+
+[00:26:35] Sheila Ostrander:  
+Suicidal thoughts, and even lead to cerebral thrombosis. They said that he could actually kill somebody doing this.
 
 [00:26:43] Art Bell:  
 Really?
@@ -539,7 +551,7 @@ Yes, this is not now. Lozanov, the man who did this, was a very well-known hypno
 Whoa, artificial reincarnation.
 
 [00:40:28] Lynn Schroeder:  
-And that is the deep hypnosis, the somnambulism, and if you had walked into one of his classes, he would have introduced you to Rembrandt or Raphael. What he did is he put people in very deep hypnosis and said, "You are Rembrandt. You are Rembrandt. Okay, draw, paint." Now they didn't become Rembrandts, but they certainly drew a lot better than they'd ever drawn before. And gradually he would wean this back them back into conscious understanding of their talents. In other words, the talents after about three or four months would start to float up into consciousness. It was a quick course in art. Instead of sitting in the museum and copying the old masters, you became an old master to the point where it was kind of funny where they'd have two people thought they were Raphael or Rembrandt and would get in a fight, kind of thing. But Raikov also worked in one of the more
+And that is the deep hypnosis, the somnambulism, and if you had walked into one of his classes, he would have introduced you to Rembrandt or Raphael. What he did is he put people in very deep hypnosis and said, "You are Rembrandt. You are Rembrandt. Okay, draw, paint." Now they didn't become Rembrandts, but they certainly drew a lot better than they'd ever drawn before. And gradually he would wean this back them back into conscious understanding of their talents. In other words, the talents after about three or four months would start to float up into consciousness. It was a quick course in art. Instead of sitting in the museum and copying the old masters, you became an old master to the point where it was kind of funny where they'd have two people thought they were Raphael or Rembrandt and would get in a fight, kind of thing. But that- Raikov also worked in one of the more-
 
 [00:41:13] Art Bell:  
 Funny, but interesting. Hold on a sec. Now, do you believe that they really are tapping some sort of ability from the spirit of Rembrandt, or do you believe that they are simply suggesting to the person that they have a Rembrandt-like talent and then developing that? In other words, a thing you can do with hypnosis. Which is it you are suggesting?

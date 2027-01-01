@@ -590,7 +590,7 @@ Right, and that that is the problem. So you know, we can get cleaner cars. We ca
 Yes.
 
 [00:48:53] Charles Proser:  
-The coal is putting mercury into the atmosphere. We can't eat tuna fish. We can't eat any of the large predators of the sea.
+The coal is putting mercury into the atmosphere. We can't eat tuna fish. We can't eat any of the large predators of the sea. Women-
 
 [00:49:03] Art Bell:  
 I'll tell you a story, Chip. I was in Bangkok, and when I was in Bangkok, the air was so bad that it actually hurt to breathe it into your lungs. And that impression was backed up by the fact that about 40% of the traffic police in Bangkok had lung disease.
@@ -842,10 +842,16 @@ Right.
 And when do we? How far are we from that? What nobody's going to go to the moon and spend a whole bunch of money digging up helium-3 until we have the absolute need for it. That's for sure.
 
 [01:09:34] Charles Proser:  
-Right, and that requires funding for the research. I mean, I can't give you a specific timetable because the funding is so low for this area that it's nothing like what we spent on fission.
+Right, and that requires funding for the research. I mean, I can't give you a specific timetable because the funding is so low for this area that it's nothing like what we spent on fission. So-
 
 [01:09:49] Art Bell:  
-Well, I hate to move toward politics. I really do, but it's sort of inevitable because our leaders make these decisions for us. They either foresee a great danger, a fuel crunch, the world in trouble, and they do something about it, or they don't. And one would think, at today's juncture, with these giant storms and all the other things that are going wrong, we would be thinking along these lines, Chip. But we don't seem to be. Any comments on that? Without getting in political trouble,
+Well, I, I hate to move toward politics. I really do,
+
+[01:09:54] Charles Proser:  
+Okay.
+
+[01:09:54] Art Bell:  
+but it's sort of inevitable because our leaders make these decisions for us. They either foresee a great danger, a fuel crunch, the world in trouble, and they do something about it, or they don't. And one would think, at today's juncture, with these giant storms and all the other things that are going wrong, we would be thinking along these lines, Chip. But we don't seem to be. Any comments on that? Without getting in political trouble,
 
 [01:10:26] Charles Proser:  
 I remain in political trouble. As I said, this is self-admittedly not a rational-based administration, but a faith-based administration. We do know, however, that one of the big companies, Bechtel, has plans for a lunar harvester, a helium-3 harvester. In fact, I have the animation in my show.
@@ -1679,7 +1685,7 @@ Okay. Well, the next thing that we're going to though is if say we're getting co
 Okay, all right, right there, you've made a wonderful point, Chip. He has. No matter how we get the energy, even if it came from the moon, there's going to be some sort of effect on the environment with all of these billions of people doing these billions of things that people love to do, like barbecuing and driving around and going on vacations and flying in jet aircraft and all the things human beings do. His that's his point.
 
 [02:00:01] Charles Proser:  
-Yeah, I think two things. One, we've seen as countries develop and as people get richer that their birth rate goes down. So, in all the developed countries, the birth rate is essentially flat. It's the developing countries, the ones that haven't yet started to develop, where there's still that great slope. So, hopefully, as people get more rich in terms of energy and everything else, there won't we can stop this massive growth. And I've heard that the carrying capacity of Earth has been exceeded in many times already. It may be that we just can't have 10 billion people on Earth and survive.
+Yeah, I think two things. One, we've seen as countries develop and as people get richer that their birth rate goes down. So, in all the developed countries, the birth rate is essentially flat. It's the developing countries, the ones that haven't yet started to develop, where there's still that great slope. So, hopefully, as people get more rich in terms of energy and everything else, there won't- we, we can stop this massive growth. And I've heard that the carrying capacity of Earth has been exceeded in many times already. It may be that we just can't have 10 billion people on Earth and survive.
 
 [02:00:47] Art Bell:  
 Has anybody done a good study on the actual carrying capacity, as you put it, of Earth? How many people reasonably can be here, living it up, whooping it up, comfortably?
@@ -1769,10 +1775,10 @@ Right. There's, you know, the moon is as big as North and South America combined
 All right, and your comment.
 
 [02:08:49] Caller 11:  
-And my comment being, I'm just a mechanic's daughter. I'm not a scientist or anything, but I did learn that that combustion engines, they, when you burn a car for one hour, the combust the air that you consume in one hour burns up the air that a man breathes in a lifetime. In other words, the combustion engine pulls that oxygen out of the air and it burns oxygen as well as burning the oil. So we're doing two things.
+And my comment being, I'm just a mechanic's daughter. I'm not a scientist or anything, but I did learn that that combustion engines, they, when you burn a car for one hour, the combust the air that you consume in one hour burns up the air that a man breathes in a lifetime. In other words, the combustion engine pulls that oxygen out of the air and it burns oxygen as well as burning the oil. So we're doing two things wrong.
 
 [02:09:23] Art Bell:  
-All right, all right, I've got it. That in one hour, an automobile consumes or destroys as much oxygen as I would breathe in my whole life. That sounds wrong, Chip.
+It pull- All right, all right, I'm- I've got it. That in one hour, an automobile consumes or destroys as much oxygen as I would breathe in my whole life. That sounds wrong, Chip.
 
 [02:09:35] Charles Proser:  
 I don't know whether it's right or wrong, but it's you know, reciprocating engines are very inefficient, very dirty. Obviously, we would be better off with either fuel cells or a hydrogen economy, if we had a cheap way and good way to make hydrogen. So, in a hydrogen engine, same reciprocal engine, and with hydrogen, you're making water vapor.

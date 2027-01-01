@@ -2231,16 +2231,28 @@ Yeah, injected. What does that mean?
 Well, like when it got infected.
 
 [02:13:46] Kevin Mitnick:  
-Oh,
+Oh, infec-
 
 [02:13:46] Art Bell:  
-Infected. Infected. Very different than injected.
+Infected. Very different than injected.
 
-[02:13:49] Caller 7 (Root User):  
-Yeah, sort of. Well, it could have been SQL injected somehow, or you know what I mean. But like infected, we'll say. I'm like trying to find the root of.
+[02:13:49] Kevin Mitnick:  
+Yeah, yeah, sounds a little bit different.
+
+[02:13:49] Art Bell:  
+Sort of.
+
+[02:13:50] Caller 7 (Root User):  
+Well, I- it could have been SQL injected somehow, or you know what I mean. But like infected, we'll say. I'm-
+
+[02:13:56] Kevin Mitnick:  
+Uh-huh.
+
+[02:13:57] Caller 7 (Root User):  
+Like trying to find the root of-
 
 [02:13:59] Kevin Mitnick:  
-And what makes you think that somebody used a SQL injection to compromise your Windows 7 laptop? I think you said you had. Well,
+So what- and what makes you think that somebody used a SQL injection to compromise your Windows 7 laptop? I think you said you had. Well,
 
 [02:14:08] Caller 7 (Root User):  
 I don't. But I just thought it was a like because when you take it off of like power and put in the put it in on battery.

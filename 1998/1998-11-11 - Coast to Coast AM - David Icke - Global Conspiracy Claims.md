@@ -1575,7 +1575,7 @@ He believes, I think, to mine gold.
 Yeah.
 
 [02:27:45] Art Bell:  
-And then-
+And then, and then-
 
 [02:27:45] David Icke:  
 I mean, you know I have many questions about that area, I must say, but I take your point, and it's not a bad summary. What I feel is, however, is this, and this is the positive side that we've really got to get our heads round across this millennium. The human race is not ordinary, and it's not powerless, but if you are a relative handful of people, and you want to control a mass of the people-

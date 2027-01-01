@@ -1412,10 +1412,16 @@ These are off-the-shelf cameras?
 Sure, they're old.
 
 [01:54:06] David B. Sereda:  
-No, no, this isn't. I've got all the data on this from NASA. I've got Joe Nuth even helped me with it. He confirmed with me. So whatever you're saying, I'm just going to have to send you emails of all this data that I got directly from NASA and.
+No, no, this isn't. I've got all the data on this from NASA. I've got Joe Nuth even helped me with it. He confirmed with me. So whatever you're saying, I'm just going to have to send you emails of all this data that I got directly from NASA and Department of Defense.
 
 [01:54:19] James Oberg:  
-Well, put it on your website because that's where people are going to look for it. Yeah, next to the pictures there.
+Well, put it, put it on your, put it on your website because that's where people are going to look for it.
+
+[01:54:22] David B. Sereda:  
+Yeah.
+
+[01:54:23] James Oberg:  
+Next to the pictures there.
 
 [01:54:23] David B. Sereda:  
 I mean, it's all in my book. I mean, the details, the finest details from. I've talked to a number of people at NASA. You're one, and I've gotten different answers.
@@ -1909,10 +1915,16 @@ Against-
 The 12-mile length of the tether.
 
 [02:18:47] James Oberg:  
-And they're 200 miles up. So do the math. How big? How wide in the sky would that be? How big of a?
+And they're 200 miles up. So do the math. How big? How wide in the sky would that be? How big of a, of a-
 
 [02:18:53] David B. Sereda:  
-No, you're talking about something 300 miles away from the Earth, James. It's a long ways away.
+No, you're talking about something 300 miles away from the Earth, James. It's a-
+
+[02:18:57] James Oberg:  
+That's right.
+
+[02:18:57] David B. Sereda:  
+long ways away.
 
 [02:18:58] James Oberg:  
 And something 2 or 3 miles wide.

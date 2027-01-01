@@ -811,13 +811,25 @@ Now plutonium, uranium, and
 Cesium,
 
 [01:15:36] Andrew Karam:  
-Cesium, some of the other fission products.
+Cesium, some of the other
+
+[01:15:37] Art Bell:  
+All that.
+
+[01:15:37] Andrew Karam:  
+fission products.
 
 [01:15:38] Art Bell:  
 Right.
 
 [01:15:39] Andrew Karam:  
-Yeah, it would be scattered. The negative side is that it would be scattered.
+Yeah, it would be scattered.
+
+[01:15:41] Art Bell:  
+Hmm.
+
+[01:15:41] Andrew Karam:  
+The negative side is that it would be scattered.
 
 [01:15:44] Art Bell:  
 Oh, that'd be negative. Now, let's actually talk about Yucca Mountain itself. Are you a proponent of storing this in Yucca Mountain or not?
@@ -1222,7 +1234,13 @@ Yeah, that's yellowcake. All it is is uranium oxide, and it just happens to have
 I see.
 
 [01:43:42] Andrew Karam:  
-Yeah, what?
+Yeah,
+
+[01:43:42] Art Bell:  
+Um,
+
+[01:43:43] Andrew Karam:  
+what, what they do-
 
 [01:43:43] Art Bell:  
 So that is what they call yellowcake.
@@ -1413,7 +1431,13 @@ Okay, then I would say Florida would be good.
 Oh really?
 
 [01:53:03] Andrew Karam:  
-Well, actually, it's not quite that dire. I used to live less than 5 miles away from a nuclear power plant when I lived in upstate New York, and the biggest impact was that we got free calendars with really good photography every year, and plus when they tested the sirens, it was kind of annoying.
+Well, actually, it's not quite that dire. I-
+
+[01:53:07] Art Bell:  
+Okay.
+
+[01:53:08] Andrew Karam:  
+I used to live less than 5 miles away from a nuclear power plant when I lived in upstate New York, and the biggest impact was that we got free calendars with really good photography every year, and plus when they tested the sirens, it was kind of annoying.
 
 But to be a little bit more serious or less flippant, is that up to several miles away, you can have dangerously high levels of radiation for a short period of time, and by short I mean maybe for days to weeks. But that depends on first of all how much of the radioactivity is released, and second how steady the winds are, and well and also how much it gets out into the environment. So under the worst case, you can have dangerously high levels of radiation up to several miles away, and like I said, that can last for days or weeks, and it would be a longer period of time. You know, as we're seeing with Fukushima and as we've seen with Chernobyl, before the dose rates and the radioactivity would naturally decay to the point where you'd be allowed to go back into the area.
 
@@ -1914,19 +1938,19 @@ Hey, Art Bell. I've heard so much about you over the years, and how you doing, A
 Doing well, and yourself?
 
 [02:25:11] Caller 17 (Jim):  
-Well, I'm already driving the tractor trailer across the fruited plain, bringing everything from Aspen to Zenith to the capitalistic society.
+Well, I'm already driving the tractor trailer across the fruited plain, bringing everything from aspirin to Xanax to the capitalistic society.
 
-[02:25:19] Art Bell:  
-No good deal.
+[02:25:19] Andrew Karam:  
+Well, good deal.
 
 [02:25:21] Caller 17 (Jim):  
-Yeah, you listen. I just wanted to ask you. You know, when I was a kid, I used to watch the Jetsons, and Ego George would be going along in his little guy they're you know flying around. How about is it feasible to have cars with little, small nuclear power cells that would be you know because we're going to run out of these fossil fuels eventually. I'm just wondering if that would be something that we could do in the future.
+Yeah, you listen. I just wanted to ask you. You know, when I was a kid, I used to watch the Jetsons, and he'd go, George would be going along in his little car there, you know, flying around. How about is it feasible to have cars with little, small nuclear power cells that would be you know because we're going to run out of these fossil fuels eventually. I'm just wondering if that would be something that we could do in the future.
 
 [02:25:47] Andrew Karam:  
-Now, believe it or not, they built a nuclear airplane back in the '60s.
+Now, believe it or not, they built a nuclear airplane back in the '60s. And-
 
 [02:25:51] Art Bell:  
-Is it car?
+He said car.
 
 [02:25:53] Andrew Karam:  
 Oh, yeah, but well, okay. So I guess I'm generalizing again, figuring if it's up in the air and flying that it counts. But they did have a flying nuclear-powered aircraft in the '60s, and the problem was it had just put out too much radiation. And the reason for that is because you got the weight constraints. If you are going to make something that puts out enough power, but is light enough to get up into the air. You got to do away with a lot of the shielding and the other support systems that keep the outside or the rest of the world safe. And they couldn't figure out how to do that. But don't-
@@ -2010,7 +2034,7 @@ Well, and that's a good point. I hadn't really thought about that part of it, bu
 Rather not, yes. To Louisiana and Charles. Hi.
 
 [02:30:03] Caller 19 (Charles):  
-Yes, Mega Half Life Roswell, sir.
+Yes, Mega Half Life Roswells, Art.
 
 [02:30:07] Art Bell:  
 Half Life for Roswell. I love that. Okay.
@@ -2480,13 +2504,31 @@ That's right.
 [02:56:28] Andrew Karam:  
 So yeah, so in one case, say that all stays nearby, you know, just settles into the mud there, it sticks to the clay particles, which is possible, and it stays all in that bay. Then the radiation dose rate in that bay would be high and probably high enough to cause environmental damage in that area. But if it's all locked up in that one place, then it's not going to spread into the wider ocean. So the environmental effects to the rest of the planet would be fairly low.
 
-The other extreme is if none of it gets locked into the sediments, if it all flushes out into the wider ocean and just circulates through the world, and without wanting to sound trite about it, it's a really big ocean. And my best guess on this, and I've got to say guess because I have not done the calculations, but my best guess on this is that we would have measurable levels of radioactivity in the water, but they would probably not be significantly higher than the natural radioactivity that we already see there. Yeah, and again, I-
+The other extreme is if none of it gets locked into the sediments, if it all flushes out into the wider ocean and just circulates through the world, and without wanting to sound trite about it, it's a really big ocean. And my best guess on this, and I've got to say guess because I have not done the calculations, but my best guess on this is that we would have measurable levels of radioactivity in the water, but they would probably not be significantly higher than the natural radioactivity that we already see there.
+
+[02:57:25] Art Bell:  
+Wow.
+
+[02:57:25] Andrew Karam:  
+Yeah, and again, I-
 
 [02:57:27] Art Bell:  
 I was thinking it would redefine the whole term dead zones, but maybe not.
 
 [02:57:31] Andrew Karam:  
-No, I don't think that it would. You know, and again, the reason why is that it's a really, really big ocean, and the amount of radioactivity is huge. If you're standing right in the middle of it, or even if you dump it all into, you know, say a couple square miles.
+No, I don't think-
+
+[02:57:32] Art Bell:  
+No, huh?
+
+[02:57:33] Andrew Karam:  
+I don't think that it would.
+
+[02:57:34] Art Bell:  
+Hmm.
+
+[02:57:35] Andrew Karam:  
+You know, and again, the reason why is that it's a really, really big ocean, and the amount of radioactivity is huge. If you're standing right in the middle of it, or even if you dump it all into, you know, say a couple square miles.
 
 [02:57:48] Art Bell:  
 Well, then, professor, how about that as a solution? Just wash the whole damn thing out to the ocean.
