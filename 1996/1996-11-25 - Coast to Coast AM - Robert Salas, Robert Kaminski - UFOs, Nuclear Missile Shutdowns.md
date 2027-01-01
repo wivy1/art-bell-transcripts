@@ -466,7 +466,7 @@ Yes.
 What what did they what did they tell you? In other words, did they say, "Look here, keep your mouth shut," or the equivalent thereof, or what did they say?
 
 [00:22:28] Robert Salas:  
-Yes, it was classified. The, the by the way, the when we debriefed to our commander, he was just as shocked as we are. We were at the incident. So I know it was not a an exercise of any kind. We lost to alert at least 15 weapons. And that would not have and that would not have been an exercise. I mean, we would not have deliberately been unable to launch ten of our nuclear missiles just for some exercise. So, and we were never we never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.
+Yes, it was classified. The, the by the way, the when we debriefed to our commander, he was just as shocked as we are at - we were at the incident. So I know it was not a an exercise of any kind. We lost to alert at least 15 weapons. And that would not have and that would not have been an exercise. I mean, we would not have deliberately been unable to launch ten of our nuclear missiles just for some exercise. So, and we were never - we never - we were never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.
 
 [00:23:24] Art Bell:  
 So the great cone of silence descended after your debriefing.

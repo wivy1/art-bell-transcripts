@@ -1330,13 +1330,13 @@ With the FDA having a lot of trouble, even you know, just checking our food supp
 Okay.
 
 [02:30:58] Paul Gunter:  
-Well, you know there. Let me say that there is a concern for consumption of radioactivity that you can't measure with a Geiger counter. That you know, particularly if you're taking in regular, you know, if you're regularly consuming, you don't, you wouldn't necessarily pick up that radioactivity with a Geiger counter. If you do, it's pretty hot stuff already, but you know, concern you know goes to the level of where you would take a fish, reduce it to ash, and then measure the radioactivity in that ash as a more accurate measure of what's represented in the biological hazard. So, so-
+Well, you know there. Let me say that there is a concern for consumption of radioactivity that you can't measure with a Geiger counter. That you know, particularly if you're taking in regular, you know, if you're regularly consuming, you don't, you wouldn't necessarily pick up that radioactivity with a Geiger counter. If you do, it's pretty hot stuff already, but you know, concern you know goes to the level of where you would take a fish, reduce it to ash, and then measure the radioactivity in that ash as a more accurate measure of what's represented in the biological hazard. So-
 
 [02:31:54] Art Bell:  
-The answer is no.
+So the answer's no. There's nothing that you can buy right now.
 
-[02:31:55] Paul Gunter:  
-There's nothing that you can buy right now. You know, certainly if it gets hot enough that you're picking up, you know, there I can say that there are fish off the coast of Japan that they monitored with a Geiger counter and they're getting readings. So, a you know, I don't necessarily see that right now in for California, and we've got no evidence of that. I, frankly, we've not even seen any evidence of tsunami debris coming up on the west coast that would actually register on a Geiger counter. So I haven't. I don't. I don't know. There may be some out there, but I've not seen that reported at this point. But we are vigilant for this kind of stuff, and part of that vigilance we think should be from the U.S. government, and we don't see that level of responsibility right now.
+[02:31:56] Paul Gunter:  
+You know, certainly if it gets hot enough that you're picking up, you know, there I can say that there are fish off the coast of Japan that they monitored with a Geiger counter and they're getting readings. So, a you know, I don't necessarily see that right now in for California, and we've got no evidence of that. I, frankly, we've not even seen any evidence of tsunami debris coming up on the west coast that would actually register on a Geiger counter. So I haven't. I don't. I don't know. There may be some out there, but I've not seen that reported at this point. But we are vigilant for this kind of stuff, and part of that vigilance we think should be from the U.S. government, and we don't see that level of responsibility right now.
 
 [02:32:50] Art Bell:  
 Okay, Washington brings Brian. Hi, Brian.

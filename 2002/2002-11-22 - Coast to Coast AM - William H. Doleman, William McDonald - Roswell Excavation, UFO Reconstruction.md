@@ -1421,10 +1421,10 @@ I know there are many more suffering cancers. Doctor Greer, Doctor Greer's assis
 Scares the bejeebers out of me.
 
 [01:41:47] Art Bell:  
-I know. I understand. So he gave you a long form tour of it. What do we know about these creatures? I mean, the story is that two of them were alive at least.
+I know. I understand. So he gave you a long form tour of it. What do we know about these creatures? I mean, the story is that two of them were alive, at least for-
 
 [01:41:59] William McDonald:  
-Well, have no proof of that. Actually, I believe that five of them were dead. There were seven seats in the ship, but only five bodies recovered, which is why I don't lambaste Don Schmitt if he says that the Brazels found two more bodies out on the range. There were two bodies missing, and the ship was so tiny that, like I told Hal Puthoff today, there's no way you can trim that craft unless all the seats were filled.
+Well, I have no proof of that. Actually, I believe that five of them were dead. There were seven seats in the ship, but only five bodies recovered, which is why I don't lambaste Don Schmitt if he says that the Brazels found two more bodies out on the range. There were two bodies missing, and the ship was so tiny that, like I told Hal Puthoff today, there's no way you can trim that craft unless all the seats were filled.
 
 [01:42:25] Art Bell:  
 Yeah. In other words, it would require a very precise balance.

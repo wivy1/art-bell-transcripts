@@ -986,7 +986,7 @@ Right, and the spectrometer data was finally released just about a month ago fro
 Yes.
 
 [00:50:30] James McCanney:  
-And we're all with our jaws on the ground when NASA said, "Well, we're not going to release the spectrometer data, which is the most important data because that tells you the composition, the temperature."
+And we're all with our jaws on the ground when NASA said, "Well, we're not going to release the spectrometer data," which is the most important data because that tells you the composition, the temperature.
 
 [00:50:42] Art Bell:  
 Well, no, wait, wait, wait. Why did they not release that?

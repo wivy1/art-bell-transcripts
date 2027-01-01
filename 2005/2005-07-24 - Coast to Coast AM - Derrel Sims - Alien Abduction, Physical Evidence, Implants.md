@@ -476,7 +476,7 @@ I was rather. I've been puzzled in every sense of the word because for two reaso
 Yeah.
 
 [00:43:06] Derrel Sims:  
-There weren't any alien movies. What you know that you sit around and watch. And my parents would have never allowed me to watch something like that anyway. So-
+There weren't any alien movies. What you know that you sit around and watch. And my parents would have never allowed me to watch something like that anyway. So the entity was just there.
 
 [00:43:14] Art Bell:  
 Can I ask you a rude question?

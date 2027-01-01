@@ -2243,7 +2243,7 @@ Had a tremendous northern lights display this morning.
 Really?
 
 [02:45:37] Caller 26:  
-Right about 1:32 o'clock our time. I mean, Art, it looked like a Hollywood opening out there with fire-breathing dragons.
+Right about one thirty two o'clock our time. I mean, Art, it looked like a Hollywood opening out there with fire-breathing dragons.
 
 [02:45:46] Art Bell:  
 Well, in today's society, you might suggest it was, and people would believe it. Hollywood did it.

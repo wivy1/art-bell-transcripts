@@ -247,7 +247,7 @@ He died on a Wednesday night.
 Yes.
 
 [00:13:27] Caller 1 (Virginia):  
-At midnight, I found him actually at 1 a.m. on a Thursday, he had been in the water for a couple hours. I left that Friday, and he was not identified until that Friday when the local paper had a huge article on the front page with his physical description and all that kind of you know.
+At midnight. I found him actually at 1 a.m. on a Thursday. He had been in the water for a couple hours. I left that Friday, and he was not identified until that Friday when the local paper had a huge article on the front page with his physical description and all that kind of, you know, clothing.
 
 [00:13:55] Art Bell:  
 And his name was indeed Michael.
@@ -2179,7 +2179,7 @@ When I mean, how? What was it like seeing something like that? I mean, that woul
 Well, the most surprising thing I wasn't afraid. I think the most thing that shocked me, not seeing it, didn't really shock me. What really surprised me is the size of it, of how small it was. It was just very small.
 
 [01:53:06] Art Bell:  
-This may surprise you, or maybe it won't surprise you, but you know, I've talked to people who have actually felt a soul move through them. You know, a lot of as you were, a lot of people are close to dying. People many times are even over them hugging them, and I've talked to people who have actually felt a soul move through them as that other person died. In your case, you saw that soul.
+This may surprise you, or maybe it won't surprise you, but you know, I've talked to people who have actually felt a soul move through them. You know, a lot of as you were, a lot of people are close to dying people. Many times they're even over them hugging them, and I've talked to people who have actually felt a soul move through them as that other person died. In your case, you saw that soul.
 
 [01:53:37] Caller 19 (Bob):  
 Yes, I did.
@@ -3802,7 +3802,7 @@ And he got to move into this house, and I was with him, and we're setting up an 
 Ah.
 
 [03:15:28] Caller 33 (Michael):  
-We're like, oh, what was that? You know, and I jumped on the couch. I was like, and he said, "well, I heard it too." You know, we took it as a coyote or something. So the next day, we were talking to his brother about it, and his brother started going on about when they first moved there, he saw a ghost outside of the house walking with a limp, or not a ghost, a person actually. It wasn't transparent or anything. So he grabbed his father's .22 and went out front, and he had a dog named King, and always barked at anything. And it was just sitting there, you know, nothing going on at all. So he went back in while he was telling us this. He got up and he described the limp. And about at that same time, we heard a an intense like. Well, it started out small from the back rooms of the house.
+We're like, oh, what was that? You know, and I jumped on the couch. I was like, and he said, "well, I heard it too." You know, we took it as a coyote or something. So the next day, we were talking to his brother about it, and his brother started going on about when they first moved there, he saw a ghost outside of the house walking with a limp, or not a ghost, a person actually. It wasn't transparent or anything. So he grabbed his father's .22 and went out front, and he had a dog named King, and always barked at anything. And it was just sitting there, you know, nothing going on at all. So he went back in. While he was telling us this, he got up and he described the limp. And about at that same time, we heard a an intense like. Well, it started out small from the back rooms of the house.
 
 [03:16:16] Art Bell:  
 Yes.

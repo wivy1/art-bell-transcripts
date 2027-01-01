@@ -1217,7 +1217,13 @@ Oh yeah, I still got the tape. I can't believe it.
 And then the Ohio River Bridge killed, uh, collapsed, killed 57.
 
 [01:19:58] Joseph DeLouise:  
-Three weeks later, when he asked me when is it going to happen, I says, "God, the license plates are all 1967, so it's happening this year." He says, "Oh my God!" He says, "You're going to be famous if this happens. You're going to be famous." Well, three weeks later, it happened after Thanksgiving. The bridge went down. Newspapers picked up the article.
+Three weeks later. When he asked me, "When is it going to happen?" I says, "God, the license plates are all 1967, so it's happening this year." He says, "Oh my God!" He says, "You're going to be famous if this happens. You're going to be famous." Well, three weeks later-
+
+[01:20:11] Art Bell:  
+It happened.
+
+[01:20:12] Joseph DeLouise:  
+After Thanksgiving, the bridge went down. Newspapers picked up the article.
 
 [01:20:17] Art Bell:  
 Sure,

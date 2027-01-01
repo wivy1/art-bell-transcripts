@@ -482,7 +482,7 @@ Yeah, I had some paranormal experiences. I wanted to talk to you about them.
 Okay.
 
 [00:36:08] Caller 10 (Phil):  
-I hear voices every day, and I talk to them. And what they did, they told me that there was going to be a bombing in Saudi Arabia and in Riyadh, and it happened two months prior, two months after. They told me this, and they told me that Osama bin Laden. They tell me this all the time. He's in South Africa, and they told me that Syria was going to enter a war, and America warned them, so they didn't go into war, and that's where weapons of mass destruction are in Syria.
+I hear voices every day, and I talk to them. And what they did, they told me that there was going to be a bombing in Saudi Arabia and in Riyadh, and it happened two months prior- two months after they told me this, and they told me that Osama bin Laden. They tell me this all the time. He's in South Africa, and they told me that Syria was going to enter a war, and America warned them, so they didn't go into war, and that's where weapons of mass destruction are in Syria.
 
 [00:36:32] Art Bell:  
 I'm curious, Phil. Who do you think these voices you hear are?

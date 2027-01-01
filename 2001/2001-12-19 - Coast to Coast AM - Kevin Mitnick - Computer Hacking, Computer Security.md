@@ -1184,13 +1184,13 @@ So we were going back and forth for years because the government didn't want to 
 Sure.
 
 [01:37:24] Kevin Mitnick:  
-And you know because they just take everything, and you know it could be MP3 files, you know, just part of the evidence, and they refused to print it. And they said, you know, when my attorney said, "Well, listen, you know, what I'll do is we'll take a laptop into the Metropolitan Detention Center in Los Angeles, and we'll go into the visiting room and let my client go, you know, let us go through the evidence, and that way he could explain what it is because my attorney wasn't, you know, computer knowledgeable."
+And you know because they just take everything, and you know it could be MP3 files, you know, just part of the evidence, and they refused to print it. And they said, you know, when my attorney said, "Well, listen, you know, what I'll do is we'll take a laptop into the Metropolitan Detention Center in Los Angeles, and we'll go into the visiting room and let my client go, you know, let us go through the evidence, and that way he could explain what it is" because my attorney wasn't, you know, computer knowledgeable.
 
 [01:37:53] Art Bell:  
 Uh-huh.
 
 [01:37:53] Kevin Mitnick:  
-And the government said, you know, Your Honor, we let Mr. Mitnick have access to a computer in jail. He'll engineer a he'll engineer an escape, and you know, and at least you're giving him the ability to hack into other computers from jail. We can't do this. And when my attorney advised the judge that there's no network, there's no modem. The government still claimed that I can still do such things, and of course, the judge believed the government. And so, eventually, after years of going back and forth, I was finally able to get access to a laptop while in custody to go through this information.
+And the government said, you know, "Your Honor, we let Mr. Mitnick have access to a computer in jail, he'll engineer a he'll engineer an escape, and you know, and at least you're giving him the ability to hack into other computers from jail. We can't do this." And when my attorney advised the judge that there's no network, there's no modem. The government still claimed that I can still do such things, and of course, the judge believed the government. And so, eventually, after years of going back and forth, I was finally able to get access to a laptop while in custody to go through this information.
 
 [01:38:34] Art Bell:  
 Well, it must have been a very difficult defense because you do have the right to face your accuser. You're supposed to in a court of law when you've been charged with something. You're supposed to be able to directly face your accuser. In this case, that would have to include the material that you were accused of stealing. So, how do they press the case against you without?

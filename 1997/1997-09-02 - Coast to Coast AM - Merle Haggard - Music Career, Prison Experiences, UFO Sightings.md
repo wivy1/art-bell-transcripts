@@ -992,7 +992,7 @@ We were getting the same sort of a situation. I'm sure they're in East Las Vegas
 Do you remember when the above ground tests went off?
 
 [01:29:48] Merle Haggard:  
-Well, yeah, I was around there. I was like, I grew. I was born in Bakersfield, and then and the I started coming to Vegas as early as about 1953 and worked there and lived there one for one year, sixty one to sixty two, and that was during you know all of that stuff going on, and you know and who's to know I may have lived to die from results of some something that they did over there then even yet.
+Well, yeah, I was around there. I was like, I grew. I was born in Bakersfield, and then and the I started coming to Vegas as early as about 1953 and worked there and lived there one for one year, sixty one to sixty two, and that was during you know all of that stuff going on, and you know and who's to know I may live to die from results of some something that they did over there then even yet.
 
 [01:30:20] Art Bell:  
 Can you remember the sky lighting up?

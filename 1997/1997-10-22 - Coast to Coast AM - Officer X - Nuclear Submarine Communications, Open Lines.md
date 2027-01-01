@@ -207,7 +207,7 @@ All right, I want to explore that. We're at the bottom of the hour. Take it easy
 It is, and here I am again. Officer X is my guest, communications officer on the Ulysses S. Grant at one point, and then the Dallas, a Los Angeles class submarine. A man who held top secret SCI crypto clearances, but he's got something he wants to tell us, and we're about to get to that. Back now to Officer X, and let's pick up where we left off. You said Tomahawk nuclear-tipped missiles, or that they could be. And they asked you if you were in concert with the mission, which could be retaliation. In other words, the U.S. or one of our allies would be hit, and then your job would be to launch your nuclear weapons in retaliation, killing millions, no doubt, of people. But it would be in retaliation because the attack would have already occurred. And you were presented with that question. How'd you answer it?
 
 [00:22:27] Officer X:  
-Well, to be honest with you, at the time, I think I replied, "Hey, Kurt. Oh, yes, sir. Of course, I believe in the mission of the nuclear navy." When in reality, I didn't, and you know, I had had some time to examine that belief based on the incident. The incident actually occurred while I was on board the Ulysses S. Grant, and I think probably I should just tell that story.
+Well, to be honest with you, at the time, I think I replied a curt "Oh, yes, sir. Of course, I believe in the mission of the nuclear navy." When in reality, I didn't, and you know, I had had some time to examine that belief based on the incident. The incident actually occurred while I was on board the Ulysses S. Grant, and I think probably I should just tell that story.
 
 [00:22:54] Art Bell:  
 Please.

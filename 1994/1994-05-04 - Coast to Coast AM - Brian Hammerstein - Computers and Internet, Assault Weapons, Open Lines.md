@@ -914,7 +914,7 @@ They told me that wasn't breaking entering since our door was not fully closed a
 Oh, gee. Oh, I'm sorry, sir.
 
 [01:08:32] Caller 10:  
-I called it. I go to the attendant. I've had four calls to the chief of police here, who will not return my calls, and everything else. And now we're I'm sure we're flagged in the computer as troublemakers.
+I call the- I go to their lieutenant. I've had four calls to the chief of police here, who will not return my calls, and everything else. And now we're I'm sure we're flagged in the computer as troublemakers.
 
 [01:08:42] Art Bell:  
 Yeah.

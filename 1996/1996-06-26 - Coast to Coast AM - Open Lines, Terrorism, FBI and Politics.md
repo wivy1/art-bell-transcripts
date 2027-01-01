@@ -767,7 +767,13 @@ Well, that is a question.
 See, nobody. As long as I was watching, I couldn't discern that anybody admitted hiring him. The president's former attorney took responsibility for it, but he just sort of said, "Well, he was here when I got there."
 
 [00:57:58] Caller 11 (Jack):  
-Well, like I said, he did. He was accepted as a volunteer, and of course, you're going to say, "Mr. Foster's dead," but Vince Foster he recommended his hiring, the hiring of Mr. Livingstone, while FBI check was being done on him was when William Kennedy was hired, and at first, Mr. Kennedy said that he had hired him.
+Well, like I said, he did. He was accepted as a volunteer, and of course, you're going to say, "Mr. Foster's dead," but Vince Foster he recommended his hiring, the hiring of Mr. Livingstone.
+
+[00:58:11] Art Bell:  
+Recommended.
+
+[00:58:11] Caller 11 (Jack):  
+While FBI check was being done on him was when William Kennedy was hired, and at first, Mr. Kennedy said that he had hired him.
 
 So, to me, it's more or less he was recommended for it. Check was done, and then he was in the job. As far as those Secret Service, the their list, according to the woman, Lisa. Oh, what was her name?
 

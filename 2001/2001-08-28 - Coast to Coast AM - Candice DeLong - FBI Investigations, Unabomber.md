@@ -1226,7 +1226,13 @@ Sure.
 It did put Ted Kaczynski in the 3% category. Only 3% of the population of the world could have been the same person that licked that stamp.
 
 [01:07:20] Art Bell:  
-Boy, when you go in, yeah, but when you go in front of a judge, that's still pretty thin.
+Boy, when you go in-
+
+[01:07:20] Candice DeLong:  
+But that's not good enough.
+
+[01:07:21] Art Bell:  
+Yeah, but when you go in front of a judge, that's still pretty thin.
 
 [01:07:25] Candice DeLong:  
 That's good. It's good, but it's not great. It's but and but then we had that was just one part of one paragraph of a 100-page affidavit. One of the other things we had, and a really good piece of circumstantial. The rest of it was circumstantial, and a really good piece of circumstantial evidence that I got was from a local doctor, a cardiologist, a female cardiologist that he had visited in 1991 or two. Now, at this point, of course, it's the winter of '96, and I'm up there, and I found this cardiologist that he had seen, and you know, subpoenaed her to give us the record. She didn't know we were considering him to be the Unabomber. We told her that we thought he was someone that had threatened a congressman, and so we, you know, were able to get his medical records. And in those medical records, I found a letter that Kaczynski wrote to her prior to seeing her. She, her practice was in Missoula, which was about 50 miles from Lincoln, and he wrote this letter prior to seeing her, explaining to her that it was transportation was difficult for him. He was going to have to, you know, hitchhike, and he wanted to explain to her before he saw her all about his symptoms, so that when he saw her on such and such a date, she would be ready to order all the tests that he would need, and he would she would be able to do everything in one day, and he would not have to stay overnight. And of course, he was always counting his pennies, and I mean literally, this man lived on about $300 a year.

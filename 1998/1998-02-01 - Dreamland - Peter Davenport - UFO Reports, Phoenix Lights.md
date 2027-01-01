@@ -1195,7 +1195,7 @@ I've got some objects painting over Edwards at 11-5. Edwards is observing them f
 50 west.
 
 [00:59:30] Unknown Speaker 24 (recording):  
-Yeah. Now, talk to the sergeant. The UFO people at Edwards. First place, I should tell you that Norton's UFO research back at Edwards is being very. The lieutenant is the UFO responsible officer in bed, three miles away. The sergeant doesn't have any authority except just to report to us. They haven't requested a scramble or anything. My question would be then: Do you want us to shake this lieutenant out of the pad and see if he wants to request- Edwards said they had no capability. Base ops going up and looking. We're painting lots there, and everybody's seeing. So, do you think we ought to shake this lieutenant out of the pad and see if he wants to request we go up, take a look?
+Yeah. Now, talk to the sergeant. The UFO people at Edwards. First place, I should tell you that Norton's UFO referred this back to Edwards as being in their area. The lieutenant is the UFO responsible officer in bed, three miles away. The sergeant doesn't have any authority except just to report to us. They haven't requested a scramble or anything. My question would be then: Do you want us to shake this lieutenant out of the pad and see if he wants to request- Edwards said they had no capability. Base ops going up and looking. We're painting lots there, and everybody's seeing. So, do you think we ought to shake this lieutenant out of the pad and see if he wants to request we go up, take a look?
 
 [01:00:27] Unknown Speaker 25 (recording):  
 It might be. Well, they haven't raised him yet, huh? They haven't called him?
@@ -1382,7 +1382,7 @@ Anybody, anybody who can sit out in the audience tonight and listen to all of th
 That is my impression too, Art. And again, my only raison d'être, the only reason I do this, is to bring to the American public, to those individuals who might like to know what is really going on, bring to them the evidence and the information. Thanks to Dreamland and Art Bell, what is really going on on this planet. It is clear that the U.S. government is going to be the last ones to inform the citizens of our country what is really going on, and that they know is going on. After my meeting with representatives of the federal government just about seven months ago, I know that they are aware of that.
 
 [01:14:12] Art Bell:  
-Actually, you didn't tell the Dreamland audience about that. You had two representatives of the government who came to see you and identified themselves and said essentially,
+Actually, you didn't tell the Dreamland audience about that. You had two representatives of the government who came to see you and identified themselves and said essentially what to you?
 
 [01:14:28] Peter Davenport:  
 Well, if I said two, I erred. I'm not sure I've ever identified the number of people with whom I met back in May of 1997.

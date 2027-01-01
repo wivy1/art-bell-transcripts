@@ -1537,7 +1537,7 @@ Yeah. Well, I was running up and down the streets. I had Mormons trying to pray 
 So this Jesuit priest removed whatever it was.
 
 [02:21:49] Caller 27 (Robert):  
-Absolutely, Father Chuck.
+Absolutely. Father Ch-
 
 [02:21:52] Art Bell:  
 No, no, no, no! Don't give me a name. That's you were just about to give me a name, so I stopped you. I appreciate the call, however, and exorcisms are very interesting, and they're still going on across America now. The fact that we don't have current Father Malachi Martin or anybody like him doesn't mean that it's not going on, and it is going on all across America. In fact, all across the world, it's not just America. I've seen it all over the world. It's just kind of kept quiet. Father Martin was such an exception. We need to find another Father Martin, we need to know what's going on in the world with evil, and there's a lot going on. Father Martin certainly laid it out for us. What was he talking about? An 800% increase in evil in just his jurisdiction, his area in New York? Wow! Hello there, you're on the air.

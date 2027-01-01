@@ -1530,7 +1530,7 @@ Yes.
 Right,
 
 [02:16:19] Candice DeLong:  
-Especially anniversaries. I'm told in the Muslim world and in the world of terrorism, anniversaries are very important. April 19th, the day that Oklahoma City Federal Building was bombed. I believe is Hitler's birthday, and then in 1998, April 19th was the Columbine massacre, and they picked it for those two kids, Klebold and Harris. Picked that for a very specific reason.
+Especially anniversaries. I'm told in the Muslim world and in the world of terrorism, anniversaries are very important. April 19th, the day that Oklahoma City Federal Building was bombed. I believe is Hitler's birthday, and then in 1998, April 19th was the Columbine massacre, and they picked it for- those two kids, Klebold and Harris, picked that for a very specific reason.
 
 [02:16:45] Art Bell:  
 So we do it in our own society.

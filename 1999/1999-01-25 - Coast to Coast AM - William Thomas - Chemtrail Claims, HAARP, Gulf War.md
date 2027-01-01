@@ -1111,7 +1111,7 @@ That's correct.
 Yeah, I was just thinking, you know, if these are if they're just if the victims who are dying are displaying flu-like symptoms, I wonder if it could be something like that.
 
 [01:31:28] Art Bell:  
-I don't know, sir. Thank you very much for the call. Just a quick email here, Art. Surely you are aware, aren't you, of the capability developed by either MI5, CIA, or KGB about 30 years ago, that was eventually made available to all three, which allowed them to inject a very small amount of a substance in a target and cause death by, in quotes, a massive heart attack. In a normal autopsy of such a victim, massive heart attack would be listed as the cause of death. If the person performing the autopsy was aware of the existence of the substance and was looking for it, it would be found. You need more than friends who will ask a lot of questions if something should happen to you or more of your friends. You need to find a pathologist who is knowledgeable about the substance and can be dispatched to participate in the autopsy. Well, there's a cheery little thought for you. Stay right where you are. We'll be right back. I think. Late at night with all of this, I really never know. Muddy waters or was it the contrail?
+I don't know, sir. Thank you very much for the call. Just a quick email here. "Art, surely you are aware, aren't you, of the capability developed by either MI5, CIA, or KGB about 30 years ago, that was eventually made available to all three, which allowed them to inject a very small amount of a substance in a target and cause death by, in quotes, 'a massive heart attack.' In a normal autopsy of such a victim, massive heart attack would be listed as the cause of death. If the person performing the autopsy was aware of the existence of the substance and was looking for it, it would be found. You need more than friends who will ask a lot of questions if something should happen to you or more of your friends. You need to find a pathologist who is knowledgeable about the substance and can be dispatched to participate in the autopsy." Well, there's a cheery little thought for you. Stay right where you are. We'll be right back. I think. Late at night with all of this, I really never know. Muddy waters or was it the contrail?
 
 [01:35:29] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
@@ -1329,7 +1329,13 @@ Yes, I sure will.
 [01:54:31] Art Bell:  
 All right, all right, good. All right, my guest is William Thomas. Again, his email address is wilco. That's W-I-L-C-O at islandnet, one word, dot com, `wilco@islandnet.com`. Please communicate directly with him. If you would like a copy of this program, I would appreciate that. Please hold on to it. The number is 1-800-917-4278 to get a copy. That's 1-800-917-4278. By the time we're done, it's obviously going to be a four-hour program. One more time, that number is 1-800-917-4278. In many markets, we'll be right back with one more hour.
 
-Journalist is here tonight with an absolute blockbuster. William, I want to read this to you. Art, William, I'm very interested in the show tonight. I'm a therapist, working on this. Should hit home, Vancouver Island, Canada. Oops. And I have many patients now coming down with mysterious lung diseases that are inexplicable and resistant to antibiotics. Many of the people being struck down with these strange lung problems are young people as well as old, and the only thing the doctors can do with them is put them on oxygen. You've given us something to think about this night. Thanks for the show, Heather. That's up near you.
+Journalist is here tonight with an absolute blockbuster. William, I want to read this to you. "Art, William, I'm very interested in the show tonight. I'm a therapist, working on" - this should hit home - "Vancouver Island, Canada."
+
+[01:55:35] William Thomas:  
+Oops.
+
+[01:55:36] Art Bell:  
+"And I have many patients now coming down with mysterious lung diseases that are inexplicable and resistant to antibiotics. Many of the people being struck down with these strange lung problems are young people as well as old, and the only thing the doctors can do with them is put them on oxygen. You've given us something to think about this night. Thanks for the show. Heather." That's up near you.
 
 [01:56:00] William Thomas:  
 Please email me, Heather.

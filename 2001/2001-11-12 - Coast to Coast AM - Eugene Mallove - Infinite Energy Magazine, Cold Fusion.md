@@ -1518,7 +1518,7 @@ Right, but you have to do it properly. So we've made a reactor based on his syst
 Not a lot, right?
 
 [02:31:16] Eugene Mallove:  
-Not a lot. All right, but 28 watts was coming out, so we had almost 9 watts of free energy, and it would have continued for a long time. We just were very interested in testing it in other modes, so we kind of stop that particular experiment. The interesting thing about that experiment is it's measured very, very carefully. The error on the signal, okay, that 9 watts of free energy, the error on that signal was only about two-tenths of a watt. So, in other words, we could take it to the bank, so to speak. We fully believe that we have that excess energy, and we believe that it will be possible to make that or a similar level emerge on demand.
+Not a lot. All right, but 28 watts was coming out, so we had almost 9 watts of free energy, and it would have continued for a long time. We just were very interested in testing it in other modes, so we kind of stop that particular experiment. The interesting thing about that experiment is it's measured very, very carefully. The error on the signal, okay, that 9 watts of free energy, the error on that signal was only about two-tenths of a watt. So, in other words, we could take it to the bank, so to speak. We fully believe that we had that excess energy, and we believe that it will be possible to make that or a similar level emerge on demand.
 
 We've had about three very successful runs in a row, and it's looking like we could take this and put it into a device that would be good for a laboratory use. In other words,
 

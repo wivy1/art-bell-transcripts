@@ -966,7 +966,13 @@ Absolutely. And this is the probably the most startling technology that we're go
 Holy moly! So they're mapping the human brain, the way it works when it thinks certain things, and they're building a mind reading machine.
 
 [01:11:14] Nicholas J. Begich:  
-More or less. In fact, in Air and Space for the 21st Century, which was put together by the Air Force Science Advisory Board a number of years ago, one of their predictions for the next well, now it would be about 15 years, is the idea that you'd be able to actually delete complete memory sets and create synthetic ones and replace them with. Why? In other words, the ultimate training tool for military trainers would be this type of technology.
+More or less. In fact, in Air and Space for the 21st Century, which was put together by the Air Force Science Advisory Board a number of years ago, one of their predictions for the next well, now it would be about 15 years, is the idea that you'd be able to actually delete complete memory sets and create synthetic ones and replace them with...
+
+[01:11:33] Art Bell:  
+What?
+
+[01:11:33] Nicholas J. Begich:  
+In other words, the ultimate training tool for military trainers would be this type of technology.
 
 [01:11:38] Art Bell:  
 What do you mean, delete memory sets?
