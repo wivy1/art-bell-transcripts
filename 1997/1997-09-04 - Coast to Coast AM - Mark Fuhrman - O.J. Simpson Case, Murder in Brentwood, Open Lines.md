@@ -2237,7 +2237,7 @@ Okay, well, I'm glad to be here. I wanted to just talk to you about that lady yo
 Oh yes.
 
 [03:37:04] Caller 13:  
-I have a gentleman that I work with. He's in his seventies. His son lives in Alaska, and he knows a man by the name of Colonel Norman Vaughn, who's ninety-one, and he lives in Alaska. Now he happens to be the only surviving member left over from Byrd's party, both of his expeditions to Antarctica.
+I have a gentleman that I work with. He's in his seventies. His son lives in Alaska, and he knows a man by the name of Colonel Norman Vaughan, who's ninety-one, and he lives in Alaska. Now he happens to be the only surviving member left over from Byrd's party, both of his expeditions to Antarctica.
 
 [03:37:27] Art Bell:  
 Boy, he'd be an interesting interview.
@@ -2249,13 +2249,13 @@ Well, he would not be hard for you to get a hold of if you got some of your cont
 I have contacts in Alaska.
 
 [03:37:38] Caller 13:  
-Well, his name is Norman Vaughn.
+Well, his name is Norman Vaughan.
 
 [03:37:39] Art Bell:  
-Norman Vaughn, huh?
+Norman Vaughan, huh?
 
 [03:37:41] Caller 13:  
-And the Vaughn Mountain in Antarctica is named after him. But anyway, to make a long story short, Bill, who I work with, is in his seventies now. Both these two characters are like your friend up there who climbs the towers still at seventy-six. Vaughn is planning on going on a 900-mile dog sled trip through the Arctic here pretty soon, and he wanted Bill to come up there and go with him. But anyway, to make a long story short, Bill and I were listening to this lady on the radio, and she talked about how Byrd flew his plane into the inner Earth down in Antarctica.
+And the Vaughan Mountain in Antarctica is named after him. But anyway, to make a long story short, Bill, who I work with, is in his seventies now. Both these two characters are like your friend up there who climbs the towers still at seventy-six. Vaughan is planning on going on a 900-mile dog sled trip through the Arctic here pretty soon, and he wanted Bill to come up there and go with him. But anyway, to make a long story short, Bill and I were listening to this lady on the radio, and she talked about how Byrd flew his plane into the inner Earth down in Antarctica.
 
 [03:38:17] Art Bell:  
 Yes.
@@ -2366,7 +2366,7 @@ I know.
 I can understand where you're coming from with those old accents, but a lot of that is really fading away because of television.
 
 [03:41:10] Art Bell:  
-Well, it was hard for me. I appreciate the call, sir. Thank you, and I'll follow up on Norman Vaughn, if I can. I mean, there were times when people call up and ask me to play something or another, and I had no clue what they were saying to me, and I used to have to say, "Okay, we'll get it on." After a while, of course, you begin to become accustomed to the accents, and then you start hearing things correctly. But it took a while; it was kind of a shock to my system. West of the Rockies, you're on the air. Good morning.
+Well, it was hard for me. I appreciate the call, sir. Thank you, and I'll follow up on Norman Vaughan, if I can. I mean, there were times when people call up and ask me to play something or another, and I had no clue what they were saying to me, and I used to have to say, "Okay, we'll get it on." After a while, of course, you begin to become accustomed to the accents, and then you start hearing things correctly. But it took a while; it was kind of a shock to my system. West of the Rockies, you're on the air. Good morning.
 
 [03:41:41] Caller 14 (Jay):  
 Hi, Art. It's Jay from Portland.

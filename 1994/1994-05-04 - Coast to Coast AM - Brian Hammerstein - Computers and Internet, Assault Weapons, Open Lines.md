@@ -1729,7 +1729,7 @@ Ah, okay.
 I hear they really went after her.
 
 [01:36:44] Caller 18 (Barb):  
-Not exactly. They gave some credibility, but Craig Hewlett talked about the facts that aren't quite facts. Now they had some time for her to go down to Phoenix, and she demanded a lot of things. They produced them for her, and she failed to show up. They also indicated that if somebody takes a different position from hers, that she labels them unsatisfactorily.
+Not exactly. They gave some credibility, but Craig Hulet talked about the facts that aren't quite facts. Now they had some time for her to go down to Phoenix, and she demanded a lot of things. They produced them for her, and she failed to show up. They also indicated that if somebody takes a different position from hers, that she labels them unsatisfactorily.
 
 [01:37:12] Art Bell:  
 Well, that's what I said. The most polite way I put it. See, then they did go after her. That's called going after somebody, ma'am.
@@ -1738,7 +1738,7 @@ Well, that's what I said. The most polite way I put it. See, then they did go af
 Yeah,
 
 [01:37:18] Art Bell:  
-It was. It was Craig Hewlett and Bo Gritz. Is that right?
+It was. It was Craig Hulet and Bo Gritz. Is that right?
 
 [01:37:22] Caller 18 (Barb):  
 Yeah, both of them. And they gave her credit where she spoke the truth, but they also felt, as most of most reasonable people do. Let's try through our elected representatives before we assault Washington D.C.
@@ -1777,7 +1777,7 @@ That's right. Now-
 So call me and tell me right on the air.
 
 [01:38:11] Caller 18 (Barb):  
-Yeah. Now I had something. Oh, Leonard in South Dakota. Here's another thing that came out with Craig Hewlett today.
+Yeah. Now I had something. Oh, Leonard in South Dakota. Here's another thing that came out with Craig Hulet today.
 
 [01:38:17] Art Bell:  
 Yes.
