@@ -1291,7 +1291,13 @@ Yes, it is.
 Usually, it's about zero degrees over there. Now, caves are a natural heat vent. Caves have a temperature around 70 degrees.
 
 [01:01:51] Art Bell:  
-Well, not quite that high. I think caves will get you in the high fifties, but it'll do that winter or summer, which is why I suppose they're favored there.
+Well, not quite that high.
+
+[01:01:53] Caller 18 (Ron):  
+Well, 68.
+
+[01:01:53] Art Bell:  
+I think caves will get you in the high fifties, but it'll do that winter or summer, which is why I suppose they're favored there.
 
 [01:02:00] Caller 18 (Ron):  
 If all these Taliban are in the caves,
@@ -2122,7 +2128,7 @@ But he did say that they would miss.
 But did he predict they would hit the World Trade Centers or the Pentagon?
 
 [01:38:56] Caller 28:  
-Don't do that. He mean he's not God, but that was pretty good, actually. I think.
+He didn't do that. He mean he's not God, but that was pretty good, actually. I think.
 
 [01:39:01] Art Bell:  
 Well, not bad.
@@ -4126,7 +4132,7 @@ Well, then he would be innocent. He wouldn't have a problem.
 Perhaps not innocent of having a bad operating system at times, but otherwise basically innocent. So.
 
 [02:54:06] Caller 55:  
-No, I mean, no, Pratoo, she's innocent too. But I mean, who do you think is behind all the wars that we've been having over the last 50 years? The money interests, the you know, we are just pawns.
+No, I mean, and Oprah too, she's innocent too. But I mean, who do you think is behind all the wars that we've been having over the last 50 years? The moneyed interests, the you know, we are just pawns.
 
 [02:54:18] Art Bell:  
 But you're going after the money. I don't think that's where the guilt is.

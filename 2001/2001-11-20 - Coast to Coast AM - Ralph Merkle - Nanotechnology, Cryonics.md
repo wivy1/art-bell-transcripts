@@ -2224,7 +2224,7 @@ Well, has anybody made one of these nanoscale machines and explored that?
 I don't know if someone's built that particular structure. I do know there are a lot of people who are interested in molecular electronics. There's a lot of talk about using these nanotubes for transistors in a computer. For using them, because some nanotubes are semiconducting and some are conducting, and you can build little, tiny, teeny molecular transistors and switches. So there are people doing that kind of research all over the place.
 
 [02:14:13] Caller 11:  
-Yeah, that's the we have: is the properties of the individual nanotubes vary. But if that can be overcome, then you can make an array of them, and they're all in parallelly, and they independently sort out the random direction of electron flow.
+Yeah, that's the difficulty we have, is the properties of the individual nanotubes vary. But if that can be overcome, then you can make an array of them, and they're all in parallelly, and they independently sort out the random direction of electron flow in Johnson noise.
 
 [02:14:28] Art Bell:  
 I don't think you're going to turn physics on its ear, but certainly you can get incredibly increased efficiencies, Doctor.

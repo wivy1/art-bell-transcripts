@@ -656,10 +656,10 @@ That's right.
 And they don't want to be bothered with these things. But these are issues which we really do need to be educated in, right down to the grassroots level. But the, in my opinion, which doesn't mean anything really. These threats are probably not as big are not going to turn out to be as big as the threat appears because you know if you release nuclear radiation or bio bombs and all of that stuff it's going to just go around the planet like mad and everybody's going to suffer including the propagators.
 
 [01:17:34] Art Bell:  
-Well, that hasn't stopped those who blow themselves up in Israel, you know,
+Well, that hasn't stopped those who blow themselves up in Israel, you know, willingly.
 
 [01:17:38] Ingo Swann:  
-You know there is such a thing as social conditioning. You can condition people to do that, but that's you know as horrendous as it is using kids as living bombs and things like that. It still is not a nuclear threat or a biological threat.
+No. You know there is such a thing as social conditioning. You can condition people to do that, but that's you know as horrendous as it is using kids as living bombs and things like that. It still is not a nuclear threat or a biological threat.
 
 [01:17:58] Art Bell:  
 Have either one of you done specific remote viewing with regard to the danger we face now?
@@ -929,7 +929,7 @@ Well, you can certainly condition people to think in negative thoughts.
 Yes.
 
 [01:39:38] Ingo Swann:  
-And you know this whole situation. I mean, we're so inundated with negativity that people could get a good thought going, more power to them. By the way, the author that I was a little confused about a little while ago was Rupert Sheldrake.
+And you know this whole situation. I mean, we're so inundated with negativity that if people could get a good thought going, more power to them. By the way, the author that I was a little confused about a little while ago was Rupert Sheldrake.
 
 [01:39:55] Paul H. Smith:  
 Oh, yeah.

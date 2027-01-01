@@ -107,10 +107,16 @@ But all right, speaking of absolute precision, then in order to do that or affec
 Yeah, it's all what it is. Is they have to fire them in a certain sequence to create what's called cyclotron resonance, and this is can be visually viewed as like a corkscrewing of energy up into the ionosphere this very far distance, and that sort of pushing the energy together or keeping it compact is really the one of the unique tricks of all of this because that's something that wasn't thought to be possible with radio frequency, you know, not too many decades ago. But the same was thought about lasers before them. You know, that-
 
 [00:15:29] Art Bell:  
-Can you go to the people at HAARP, doctor? If I give you some information,
+Can you go to the people at HAARP, doctor? If I give you some information, and ask?
 
 [00:15:35] Nicholas J. Begich:  
-Oh, I can try. They don't talk to me very much. They don't talk to you. We made their lives a little uncomfortable, I think, over the years.
+Oh, I can try. They don't talk to me very much these days.
+
+[00:15:37] Art Bell:  
+They don't talk to you?
+
+[00:15:38] Nicholas J. Begich:  
+We made their lives a little uncomfortable, I think, over the years.
 
 [00:15:40] Art Bell:  
 Did we?
@@ -494,10 +500,10 @@ I heard this from a couple of people, and I found it really hard to believe.
 Well, but, Art, the thing is, I haven't gotten to the answer yet, but somebody damn well knows the answer. Now, the site that I'm going on now, trying to look through, is called NOAA. Okay.
 
 [00:37:40] Art Bell:  
-Yeah. National Oceanic.
+Yeah. National Oceanic and Atmospheric Administration.
 
 [00:37:42] Caller 3:  
-Yeah, NOAA God's job, and I'm trying to find out because it was like a wind shear. In other words, it's like one storm to gage together with another storm that happened right where I live.
+Yeah, `noaa.gov`, and I'm trying to find out because it was like a wind shear. In other words, it's like one storm to gage together with another storm that happened right where I live.
 
 [00:37:52] Art Bell:  
 Actually, what I heard was it was a jet stream touching down.
@@ -509,7 +515,13 @@ Really? Oh, really?
 Yes. I don't want to get a little. That's what I heard. Now, I've had many reports like yours, so I believe you. 125 mile an hour winds. I heard that from a whole bunch of people. So
 
 [00:38:08] Caller 3:  
-Never heard this around here. And I'll tell you what. The thing is, it laid a five-foot tree across the high voltage lines, and I sat here. Thank God I have a generator because you know I got a lot of refrigeration stuff. And for that to so you lost power. Well, I lost power for three days. It took them three days before they could get to it. There was that much. There was areas up in the hills.
+Never heard this around here. And I'll tell you what. The thing is, it laid a five-foot tree across the high voltage lines, and I sat here. Thank God I have a generator because you know I got a lot of refrigeration stuff. And for that to-
+
+[00:38:21] Art Bell:  
+So you lost power?
+
+[00:38:22] Caller 3:  
+Well, I lost power for three days. It took them three days before they could get to it. There was that much. There was areas up in the hills.
 
 [00:38:27] Art Bell:  
 All right, listen, I got no choice. I've got to go, sir. I appreciate it. We'll be hot on the tail of this story. You can depend on it. Thought you all just might want to know out there. We'll see. Ah, you bet. You bet. Good morning, everybody. Coming up should be interesting and educational and wild. I'm sure. Doctor Kent Hovind is coming up. He's considered by many to be one of the leading authorities on science and the Bible. You know, we're going to be talking about creation versus evolution. He's a 15-year veteran high school science teacher. His love for science sparked his interest in creation versus evolution. He saw the tremendous need for exposing evolution as a listen to this dangerous religious world view, and for arming Christians with scientific evidence that there are no contradictions between true science and the Bible. In response to those needs, shortly after finishing his Ph.D. in education, he began the full-time ministry of creation science evangelism. Since its beginning in 1989, his ministry continues to grow as Dr. Hovind speaks to over 700 groups each year. Ay-yi-yi, in public and private schools, churches, university debates, and on radio and television broadcasts. 700 times a year, huh? His seminars, so he does it very well. His seminars provide documented evidence against the scientific theory of evolution. The information presented concerning dinosaurs in the Bible and the few that are still alive today reflects his extensive study in the field of cryptozoology. Doctor Hovind offers two. This is your night, folks. You say you didn't hit your state lottery. Well, tonight's your night. Doctor Hovind offers a cool quarter million dollars, $250,000, to anyone out there with real scientific evidence for evolution. That's a lot of money. That is a lot of money. All you need is real scientific evidence for evolution. That that's the way it happened, and he will give you $250,000. That's really some offer. Anyway, that's all. That's all coming up next. Dr. Kent Hovind, welcome back to the program.

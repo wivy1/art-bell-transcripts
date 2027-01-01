@@ -1801,7 +1801,7 @@ I'm coming home on this next weekend.
 This next weekend. Well,
 
 [02:41:22] Caller 18 (Bill):  
-Tonight.
+On the ninth.
 
 [02:41:23] Art Bell:  
 It's quite a flight, and from somebody who just took a 15-hour plane flight-that's me from Europe-I warn you: take every precaution on the aircraft you can, not to come home and get sick.
@@ -1855,7 +1855,7 @@ Okay, thank you.
 Thank you and take care. We'll be right back. First-time caller line, you're on the air. Hi.
 
 [02:47:33] Caller 20 (Tom):  
-Hi, Art. This is Tom from St. Louis.
+Hi, Art. This is Tom from Sault Ste. Marie.
 
 [02:47:35] Art Bell:  
 Yes, sir.

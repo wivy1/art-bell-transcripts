@@ -728,10 +728,10 @@ So, because it was one of the few objective statements, I should say it was one 
 No ways about that.
 
 [01:21:47] George Noory:  
-When did you finally stop writing during that day, that episode? You went to 9 o'clock.
+When did you finally stop writing during that day, that episode? You went four hours?
 
-[01:21:54] Neale Donald Walsch:  
-Around 9 o'clock in the morning, people were starting to get up. It was a Saturday morning, fortunately for me, so it was a late arousal, arising for most people in my house, the children, and the lady that I was with, and so they started to get up around eight thirty, and I continued writing a little bit, and then I became very distracted, and I had to stop. So I put things carefully down on the coffee table in front of me, and actually went to bed because I had been up all night, and fortunately it was a Saturday, I did not have to go to work, and so I was able to sleep in.
+[01:21:53] Neale Donald Walsch:  
+Around 9 o'clock. Around 9 o'clock in the morning, people were starting to get up. It was a Saturday morning, fortunately for me, so it was a late arousal, arising for most people in my house, the children, and the lady that I was with, and so they started to get up around eight thirty, and I continued writing a little bit, and then I became very distracted, and I had to stop. So I put things carefully down on the coffee table in front of me, and actually went to bed because I had been up all night, and fortunately it was a Saturday, I did not have to go to work, and so I was able to sleep in.
 
 I went back to bed, and I got up around 12 o'clock, and typical of how things are in most casual households, the pad of paper and the pencil were right there where I left them. Nobody even bothered to disturb them or move them, and or for that matter, read them. They were just you know there, and so I just kind of carefully moved them back into my den, into my little office that I had in the house where they were.
 
@@ -1114,7 +1114,7 @@ They're not too pleased.
 I didn't think so.
 
 [02:46:06] Neale Donald Walsch:  
-They call me what they call most people who speak these ideas, an apostate, a blasphemer, a heretic, a poor man. In if you read your internet news, it was on the news yesterday, and all over the internet, and in the past three days, a poor man in Iran, a professor at a university in Iran, was just sentenced to death for saying in Iran with regard to the Koran and the teachings of Muhammad, the same thing I'm saying right here on this program.
+They call me what they call most people who speak these ideas, an apostate, a blasphemer, a heretic. A poor man in- if you read your internet news, it was on the news yesterday, and all over the internet, and in the past three days, a poor man in Iran, a professor at a university in Iran, was just sentenced to death for saying in Iran with regard to the Koran and the teachings of Muhammad, the same thing I'm saying right here on this program.
 
 He asked the question: Is it possible that maybe some of the things that people believe about Muhammad and about the Koran, or at least a few of the statements in there, might have been misunderstood, or misinterpreted, or mistakenly put down, or might not be wholly and totally accurate? And for such suggestions, for proposing that we at least explore the possibility, the man was sentenced to death.
 

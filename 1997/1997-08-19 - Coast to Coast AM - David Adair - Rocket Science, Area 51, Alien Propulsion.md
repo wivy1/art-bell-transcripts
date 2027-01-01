@@ -320,7 +320,7 @@ Yeah, so it's kind of a little different memory for me, I guess. I guess most pe
 I thought that was all arranged for.
 
 [00:25:27] David Adair:  
-No, that's my size of a room closet. So no bathrooms on Apollo capsules, so they use diapers. Diapers. That's all they have.
+No, it's about the size of a broom closet. So there's no bathrooms on Apollo capsules, so they use diapers. Diapers. That's all they have.
 
 [00:25:37] Art Bell:  
 Oh, now there's an uncomfortable truth.
@@ -668,7 +668,7 @@ Oh, it's something to endure. It's a fabulous thing to see.
 And I'll tell you something else. Now, I'm only a layman, of course, but I watch the launches, and I could swear, David, that I have seen the same kind of flame in the same kind of place where the Challenger blew up.
 
 [00:48:31] David Adair:  
-You probably did because I told you earlier. Nine months earlier, I took photos of the dead SRBs coming into Cape Canaveral, Port Canaveral, being pulled in by the tugs, and they've got splits on their sides, and I mean right then we're in serious trouble. Well, on the morning of the launch, which was January 28, 1986, it was outrageous. It was 28 degrees ambient temp, windchill 7 on the pad. You got ice hanging on this thing, 15 stories high. It looked like Dr. Zhivago's ice palace. I'm going, in God's name, you're not going to launch this thing. And so I walked over and talked to some of the tech people. I'm going, you guys can't be launching this thing. Look at that thing out there. I said, it says in the manuals, Morton Thiokol, you can't launch a solid rocket booster below 53 degrees Fahrenheit. The O-rings will harden up. If you ever jump, if you ever jump on an old car seat in the early '50s, and the vinyl would break.
+You probably did because I told you earlier. Nine months earlier, I took photos of the daggone SRBs coming into Cape Canaveral, Port Canaveral, being pulled in by the tugs, and they've got splits on their sides, and I knew right then we're in serious trouble. Well, on the morning of the launch, which was January 28, 1986, it was outrageous. It was 28 degrees ambient temp, windchill 7 on the pad. You got ice hanging on this thing, 15 stories high. It looked like Dr. Zhivago's ice palace. I'm going, in God's name, you're not going to launch this thing. And so I walked over and talked to some of the tech people. I'm going, you guys can't be launching this thing. Look at that thing out there. I said, it says in the manuals, Morton Thiokol, you can't launch a solid rocket booster below 53 degrees Fahrenheit. The O-rings will harden up. If you ever jump, if you ever jump on an old car seat in the early '50s, and the vinyl would break.
 
 [00:49:28] Art Bell:  
 Sure.
@@ -2630,7 +2630,7 @@ Close. Yeah.
 And how did you start the reaction?
 
 [02:54:46] David Adair:  
-With a small particle accelerator. I didn't get a chance to explain. Another caller called and was asking something like that, and we really didn't get to answering. I was describing what the engine looked like. This is not scientific explanation, but it's pretty graphic. Think of two octopuses intertwined having sex. Okay, it's pretty graphic, but it's pretty accurate. The round parts would be on each end. Are the particle accelerators and the mass of the tentacles all interwound? Would be the mass flow for the fusion process. If you look at those two, you can draw a figure eight in between them, but the two round things meet in, and that's how I channel the flow of the reaction process. So, like anything in an infinity loop, the faster it runs, the more power it provides from the reaction, which feeds self feeding its own field. So, what's happening is no matter how powerful it's getting inside, if the field is one step above it, so the field could never the energy source could never overtake the field for containment, and it's a it's in a perpetual loop.
+With a small particle accelerator. I didn't get a chance to explain. Another caller called and was asking something like that, and we really didn't get to answering. I was describing what the engine looked like. This is not scientific explanation, but it's pretty graphic. Think of two octopuses intertwined having sex. Okay, it's pretty graphic, but it's pretty accurate. The round parts would be on each end, are the particle accelerators, and the mass of the tentacles all interwound would be the mass flow for the fusion process. If you look at those two, you can draw a figure eight in between them, but the two round things on each end, and that's how I channel the flow of the reaction process. So, like anything in an infinity loop, the faster it runs, the more power it provides from the reaction, which feeds self feeding its own field. So, what's happening is no matter how powerful it's getting inside, if the field is one step above it, so the field could never the energy source could never overtake the field for containment, and it's a it's in a perpetual loop.
 
 [02:56:09] Art Bell:  
 You got to stay close to the phone for me, David.

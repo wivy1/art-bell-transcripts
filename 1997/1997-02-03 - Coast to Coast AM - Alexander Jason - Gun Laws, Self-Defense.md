@@ -1985,13 +1985,7 @@ Yes, sir.
 Two quick comments and a question. In Texas, I understand that if you kill a man in it's committing adultery with your wife, you're allowed to kill him, and that's a law.
 
 [02:15:06] Alexander Jason:  
-Well, I don't know.
-
-[02:15:08] Caller 12 (Pat):  
-That's a Texas law.
-
-[02:15:09] Alexander Jason:  
-You know, I doubt if it is. If it is now, maybe it was, but I don't know.
+Well, I don't know that's a Texas law, you know, but I doubt if it is, if it is now. Maybe it was, but I don't know.
 
 [02:15:12] Caller 12 (Pat):  
 I've heard of people actually getting off within recent years on that. That's just my comment. Another comment, Kennedy assassination. I saw a film that showed the driver with his left hand, have a gun over his right shoulder.

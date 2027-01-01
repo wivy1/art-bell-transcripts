@@ -486,7 +486,7 @@ And how many people walked out? Because we must understand that we are dealing w
 It's a good point.
 
 [00:45:26] Lindsey Williams:  
-Keep in mind the culture we're dealing with, and to say that news people aren't going to go in there and then come out with their cameras after they've been touched by people that possibly have already not yet been diagnosed, but yet have already had already have contracted this virus.
+Keep in mind the culture we're dealing with, and to say that news people aren't going to go in there and then come out with their cameras after they've been touched by people that possibly have already not yet been diagnosed, but yet have already had already have contracted this Ebola Zaire virus.
 
 [00:45:46] Art Bell:  
 Well, let me stop you there and remind the audience, or inform this new audience, that Lindsey noted that the only film we've seen on television thus far, and somebody may want to correct this if you've seen something else, but the only film we've seen of Zaire is stock footage. We have not seen film yet taken live, but I'm sure that the correspondents are on their way.

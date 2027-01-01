@@ -69,7 +69,13 @@ Well, you know, it's fair to say. I mean, in spring there are always storms and 
 And you don't see blizzards in Denver, not to that extent this late in the season. Normally, I mean, it's not unknown. None of it, because you know, there's nothing going on right now that is totally unknown. That may not remain true, and I'll tell you why not. The one of the things that, as you recall, when we were doing research on Superstorm, that we found was a certain kind of iffy amount of evidence that there had been an event in the past where I think, as I recall, we found a study of about a was it an apple tree or something that had been frozen in full bloom north of the Arctic Circle and never thawed out for thousands of years. And this when we were writing our book, this was generally kind of discounted as being scientifically impossible. No longer, last year in Peru, a plant was found, buried in a glacier, that had been inundated with snow so quickly that it had not rotted. It had literally frozen where it stood, meaning that the snows that had caused this glacier had dropped within a matter of hours. The plant did not reappear for 5,000 years. Now, caught in the same disaster, apparently across the world, in Europe, was the famous Ice Man, who was inundated with snow and didn't thaw out again for 5,000 years. So something happens during these climactic events. At that time, there was a brief period of sudden climate change that didn't really evolve into anything. It may have been caused by dust from a comet. We're not really sure what caused it, but it was just a- It lasted about a century then, and but what we know is that during the course of it, there were these extraordinary events where there was fundamental change that lasted for until the current period. We have no idea at all what that weather process is. We have never seen it before.
 
 [00:13:28] Art Bell:  
-Okay. Well, I guess I would like to make it clear. And the Drudge story it says depicts the film depicts how accumulating smokestack and tailpipe gases sets off an instant ice age. I am not really comfortable saying that, or- and it's certainly not what our book says. No, it isn't, and I don't necessarily believe that at all.
+Okay. Well, I guess I would like to make it clear. And the Drudge story it says depicts the film depicts how accumulating smokestack and tailpipe gases sets off an instant ice age. I am not really comfortable saying that, or-
+
+[00:13:44] Whitley Strieber:  
+It's certainly not what our book says.
+
+[00:13:45] Art Bell:  
+No, it isn't, and I don't necessarily believe that at all.
 
 [00:13:48] Whitley Strieber:  
 It's not what the movie says either. I've read the script, as you know, in writing The Day After Tomorrow book.
@@ -556,7 +562,13 @@ Well, we had a discussion actually a couple of weekends ago. We had a lot of the
 Let's take that for a moment. Do you think such a program of slow leak could work so that eventually, maybe not today or tomorrow, but in 5 or 10 years or whatever the plan would call for, when contact actually was made, the American people would be perhaps mildly surprised, but would go, well, oh, finally, or you know, some lesser reaction than panic in what Brookings imagined might occur with contact?
 
 [01:14:56] Colm Kelleher:  
-Well, I think there's really two parts to that, and you know the American people in opinion polls have really voiced their opinion time and time again that they would not feel particularly threatened by this kind of thing. We have run several nationwide polls run by the Roper organization, and the kind of feedback that we've got is that yeah most people would not panic. They would not sort of head for the hills and sort of buy lots of guns. They would carry on and be very cautious. However, the other part of that whole thing is how would the scientific community react, and how would the political and other community react religious to an extent too
+Well, I think there's really two parts to that, and you know the American people in opinion polls have really voiced their opinion time and time again that they would not feel particularly threatened by this kind of thing. We have run several nationwide polls run by the Roper organization, and the kind of feedback that we've got is that yeah most people would not panic. They would not sort of head for the hills and sort of buy lots of guns. They would carry on and be very cautious. However, the other part of that whole thing is how would the scientific community react, and how would the political and-
+
+[01:15:46] Art Bell:  
+Religious.
+
+[01:15:47] Colm Kelleher:  
+And other community react? Religious to an extent too.
 
 [01:15:50] Art Bell:  
 Sure.

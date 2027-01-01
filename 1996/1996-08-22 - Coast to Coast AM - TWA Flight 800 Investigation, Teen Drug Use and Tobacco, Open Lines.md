@@ -1276,7 +1276,7 @@ Right, and the non-drugers ran with the non-drugers. Yeah.
 Has that changed?
 
 [01:38:09] Caller 17 (Debbie):  
-Well, now the non-drugers are like, "Well, I have a brand on drug, and I'm trying to help them, and I think they're getting drugged down. They're getting dragged down with them, and you know, with peer pressure or whatever, or or you know, having drug friends there and having none at all, or you know, oh, besides they smoke a joint, and I sit there and don't smoke it or drugs or whatever kind of they do. They sit there and do it, and I don't do it. I still think that they would have more more time and more fun or whatever with friends who didn't do that, and they're sitting there trying to think, well, maybe I can help them. Maybe I can help them. You know, I've seen my other friends go through this. I don't have to do it, but I can help them.
+Well, now the non-drugers are like, "Well, I have a friend on drug, and I'm trying to help them," and I think they're getting drugged down. They're getting dragged down with them, and you know, with peer pressure or whatever, or or you know, having drug friends there and having none at all, or you know, oh, besides they smoke a joint, and I sit there and don't smoke it or drugs or whatever kind of they do. They sit there and do it, and I don't do it. I still think that they would have more more time and more fun or whatever with friends who didn't do that, and they're sitting there trying to think, well, maybe I can help them. Maybe I can help them. You know, I've seen my other friends go through this. I don't have to do it, but I can help them.
 
 [01:38:45] Art Bell:  
 Yep. All right. Well, I
@@ -1858,7 +1858,13 @@ All right. Well, I appreciate your call, and I will reflect on what you said. It
 Art, all I can say is if you can't put down those cigarettes, you gotta face yourself because that's the biggest case of denial I've ever heard in my life. When they make those illegal,
 
 [02:17:38] Art Bell:  
-I don't deny, sir. Sir, I don't deny it. I'm utterly, utterly, utterly, absolutely hooked on cigarettes. And
+I don't deny, sir. Sir, I don't deny it. I'm utterly,
+
+[02:17:41] Caller 25:  
+Well, then how can you sit there and spout that hypocrisy?
+
+[02:17:42] Art Bell:  
+Utterly, utterly, absolutely hooked on cigarettes. And
 
 [02:17:46] Caller 25:  
 Yeah, why aren't they being made illegal then?

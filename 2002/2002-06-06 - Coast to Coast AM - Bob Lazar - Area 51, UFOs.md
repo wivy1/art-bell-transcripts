@@ -689,10 +689,10 @@ Does it make you feel bad at all that a lady just spent $600 to come down here f
 I didn't tell her to do that.
 
 [00:38:00] Caller 9 (Kate) (recording):  
-No, no. But you made the people believe that it would be able to be seen anywhere.
+No, no. But you made the people believe that it would be able to be seen anywhere in southern Nevada.
 
 [00:38:04] Kreskin (recording):  
-No, I did not.
+No, I did not. No, I did not.
 
 [00:38:05] Caller 9 (Kate) (recording):  
 Yes, you did. I heard you say that, sir. I was there Monday night.
@@ -2225,7 +2225,7 @@ No.
 In fact, as it goes higher, because the area of the base increases, it becomes more stable. It's only when it's very close to the ground that it's wobbly and kind of goofy looking for such an advanced machine.
 
 [01:48:40] Art Bell:  
-No, I've got it. And look, people should understand that not just your word tonight, but thousands and thousands of people have gone to, you know, as close as they can get to Area 51, and they have seen. There's a million eyewitnesses that have seen craft being tested over the years, over those years, so that a lot of witnesses to what you're saying right now about how they.
+No, I've got it. And look, people should understand that not just your word tonight, but thousands and thousands of people have gone to, you know, as close as they can get to Area 51, and they have seen. There's a million eyewitnesses that have seen craft being tested over the years, over those years, so that a lot of witnesses to what you're saying right now about how they flew.
 
 [01:49:07] Bob Lazar:  
 Oh, I had, you know, if you remember at the time, I had the test flight schedule, and I brought, you know, when I started to leak some information, I brought my friends out there at night. John Lear was one of the first people out there, and you know, we brought a big 10-inch Celestron telescope, and you know, at that time, you could get a hell of a lot closer to Area 51 than you can now.
@@ -2342,7 +2342,7 @@ Right, and they had no idea what was going on. So we're sitting there talking, a
 Would these have been the Wackenhut security people?
 
 [01:54:15] Bob Lazar:  
-As far as I know, I had taken off into the desert because we had all assumed if I was caught there was a problem.
+As far as I know. I had taken off into the desert because we had all assumed if I was caught there was a problem.
 
 [01:54:22] Art Bell:  
 Well, that's good assumption.

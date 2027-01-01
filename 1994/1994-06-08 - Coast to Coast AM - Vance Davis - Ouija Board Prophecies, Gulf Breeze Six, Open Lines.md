@@ -1763,7 +1763,7 @@ That's from a newspaper or TV station there that did a show on me in October 199
 Six people. I find it. I was in the Air Force, Vance, and I find it very strange that six people in the military over something like this would all decide to do something as drastic as going AWOL when you knew full well you'd end up in the pokey. All the rest of I mean, very strange.
 
 [01:07:25] Vance Davis:  
-Yeah, I look at it this way. We felt strong enough, I guess, in the heart or whatever you want to call it, that this was important stuff that the public should know about it, or that we should make an impact to let people know things are getting to happen. I've heard in four years, our story hasn't died. In fact, it's gotten bigger, and we have to deal with it now. And we do that in different ways.
+Yeah, I look at it this way. We felt strong enough, I guess, in the heart or whatever you want to call it, that this was important stuff that the public should know about it, or that we should make an impact to let people know things were getting ready to happen. I've heard in four years, our story hasn't died. In fact, it's gotten bigger, and we have to deal with it now. And we do that in different ways.
 
 And things keep happening, as I said. You know, we were told this, told this, and I put you know dates on it as close as I can get. I don't put exact dates on it because nobody can do that. But some people try. But things are still occurring, and every time it happens, I sit here and just kind of shake a little bit. You know,
 
@@ -2502,7 +2502,13 @@ Why certainly.
 It's considered to be so liberal that it doesn't stand any chance, along with Gibbons' bill and everybody else's bill who wants employer mandates and all the rest of it. They're dead, Doc.
 
 [01:37:08] Caller 14 (Doctor Democrat):  
-Dead. What I'd like to say is Senator Kennedy was the first chairman of the first committee to pass health care reform, and that's quite an achievement. I knew he could do it.
+Well, Senator Kenne-
+
+[01:37:08] Art Bell:  
+Dead.
+
+[01:37:09] Caller 14 (Doctor Democrat):  
+What I'd like to say is Senator Kennedy was the first chairman of the first committee to pass health care reform, and that's quite an achievement. I knew he could do it.
 
 [01:37:17] Art Bell:  
 Well, it is not passed. It's only passed a committee vote. It's not. It doesn't stand a ghost of a chance.
@@ -2734,7 +2740,7 @@ Yeah. On the earlier topic on what's coming for the future, I had a prediction a
 All right, you've got to make it quick. We're almost out of time.
 
 [01:43:08] Caller 16 (Eric):  
-Okay. Well, my prediction is by the year 1997. I believe, first of all, that 1996 will be our last president. By 1997, I'm predicting that there may be a civil war. I'm thinking that if Powell runs in '96, he'll win, and some idiot's going to take a shot at him in '97, creating a civil war.
+Okay. Well, my prediction is by the year 1997. I believe, first of all, that 1996 will be our last president. By 1997, I'm predicting that there may be a civil war. I'm thinking that if Colin Powell runs in '96, he'll win, and some idiot's going to take a shot at him in '97, creating a civil war.
 
 [01:43:29] Art Bell:  
 All right, sir. Thank you. Well, God, that'd be an awful thing to have happen. Elect your first black president. Some fool takes a shot at him. We'll be back.

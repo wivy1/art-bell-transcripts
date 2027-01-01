@@ -1450,7 +1450,13 @@ That's fascinating. It doesn't exactly make sense to me. I would have thought wi
 He claimed that because the temperature was one degree higher than the average temperature over the last two decades on those same two days of the year, that that was absolute proof that the emissions from airplanes were causing global warming.
 
 [01:43:56] Art Bell:  
-Okay, well, well, thank you very much. Science, yeah, I've got it. All right, well, you know, they're causing something. They have to be causing something, even if they're not chemtrails, if they're contrails, even as contrails. If you looked at this photograph from above the southeast U.S., there's no way you could not conclude that a lot of sunlight that otherwise would have reached Earth was not reaching that part of the Earth. Now, does that have consequences? I don't know, but I would think so. Wildcard line, you're on the air. Hi.
+Okay, well, well, thank you very much.
+
+[01:43:57] Caller 8 (John):  
+So that's not science.
+
+[01:43:59] Art Bell:  
+Yeah, I've got it. All right, well, you know, they're causing something. They have to be causing something, even if they're not chemtrails, if they're contrails, even as contrails. If you looked at this photograph from above the southeast U.S., there's no way you could not conclude that a lot of sunlight that otherwise would have reached Earth was not reaching that part of the Earth. Now, does that have consequences? I don't know, but I would think so. Wildcard line, you're on the air. Hi.
 
 [01:44:27] Caller 9 (Kalum):  
 Hi, Art. My name is Kalum. I'm calling from Manitoba on CJOB.

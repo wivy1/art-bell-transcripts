@@ -196,7 +196,7 @@ All right.
 You know, it's been interesting, but-
 
 [00:31:57] Art Bell:  
-All right, all right. Well, thank you very much. Yes, I had a feeling that there were people out there like this. They, for the most part, of course, under normal circumstances, would not admit it. And I would advise you. By the way, if somebody came to me and said, "Art, you know," and they have, this is my condition, and I am virtually unbreakable, and/or immortal. Whatever, however you want to look at it. And I've received some very serious private inquiries about this sort of thing, as you can imagine. That's another reason I'm talking about it tonight. And I have advised these people not to seek publicity, not to make themselves public for a lot of what I consider very obvious reasons. West of the Rockies, you're on the air. Good morning.
+All right, all right. Well, thank you very much. Yes, I had a feeling that there were people out there like this. They, for the most part, of course, under normal circumstances, would not admit it. And I would advise you. By the way, if somebody came to me and said, "Art, you know," and they have, "this is my condition, and I am virtually unbreakable, and/or immortal." Whatever, however you want to look at it. And I've received some very serious private inquiries about this sort of thing, as you can imagine. That's another reason I'm talking about it tonight. And I have advised these people not to seek publicity, not to make themselves public for a lot of what I consider very obvious reasons. West of the Rockies, you're on the air. Good morning.
 
 [00:32:43] Caller 3 (Alan):  
 Good morning.

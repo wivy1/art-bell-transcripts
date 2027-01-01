@@ -2156,7 +2156,7 @@ Dramatically.
 However, attendance at some of the more radical belief churches has gone up.
 
 [02:41:11] Malachi Martin:  
-Yes, it has. It has. There's an in-gathering of people collecting together when they find themselves believing the same thing against the current secularism, the current hedonism, the current corruption, and listening. My own churchyard, in the Roman Catholic organization, we now have the spectacle in this country of the underground church.
+Yes, it has. It has. There's an in-gathering of people collecting together when they find themselves believing the same thing against the current secularism, the current hedonism, the current corruption, and listen, in my own church, Art, in the Roman Catholic organization, we now have the spectacle in this country of the underground church.
 
 [02:41:35] Art Bell:  
 The underground church.
@@ -3422,13 +3422,13 @@ Yes, I think he did. I think he did. I've scoured the magazines, on the papers, 
 Yes, I do.
 
 [03:19:57] Malachi Martin:  
-So I don't find the middle plateau gifts. Perhaps he had them. He had a great gift of persuasion. Everybody says that he could talk you into anything, you know. But he seems to have been a very troubled individual, passing from heterosexuality to castration,
+So I don't find the middle plateau gifts. Perhaps he had them. He had a great gift of persuasion. Everybody says that he could talk you into anything, you know. But he seems to have been a very troubled individual, passing from heterosexuality to homosexuality to castration,
 
 [03:20:17] Art Bell:  
 Yes,
 
 [03:20:18] Malachi Martin:  
-A very tortured individual, and he does deserve our prayers, no matter how he ends his life, and only God can judge a man like that and judge the whole 39 of them, and anybody else. But I have the impression that it's a Christian heresy, really, a deviation from Christianity of a very violent kind.
+A very tortured individual, and he does deserve our prayers, no matter how he ended his life, and only God can judge a man like that and judge the whole 39 of them, and anybody else. But I have the impression that it's a Christian heresy, really, a deviation from Christianity of a very violent kind.
 
 [03:20:43] Art Bell:  
 Yes, west of the Rockies, you're on the air with Father Malachi Martin. Hi.
