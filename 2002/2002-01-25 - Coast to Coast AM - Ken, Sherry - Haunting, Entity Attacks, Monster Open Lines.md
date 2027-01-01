@@ -2595,7 +2595,7 @@ Okay. Well, he goes to put the flashlight down to tie his shoe. He something I s
 Uh huh.
 
 [02:06:52] Caller 11:  
-And he's like, "I'm like, you know, get up, get up." What was that? He's like, "I've seen that before, you know. That's why I don't want to come out here. Let's go back."
+And he's like- I'm like, you know, "Get up, get up. What was that?" He's like, "I've seen that before, you know. That's why I don't want to come out here. Let's go back."
 
 [02:06:58] Art Bell:  
 What exactly did you see?

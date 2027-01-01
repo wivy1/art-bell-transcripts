@@ -371,13 +371,13 @@ I'm not sure there are a lot of people- Or would you offer up a double in a hole
 Or would you say it's Saddam, just to give yourself some more clout? You know, just to say like, hey, look, we got Saddam.
 
 [00:18:35] Art Bell:  
-Wait a minute. You know, you're not suggesting that we intentionally have.
+Wait a minute. You know, you're not suggesting that we intentionally have-
 
 [00:18:40] Caller 8 (Jake):  
-Look at how close
+Look at how close it is-
 
 [00:18:41] Art Bell:  
-The media and said we have Saddam when we don't. Are you suggesting that?
+misled the media and said we have Saddam when we don't. You are suggesting that, aren't you?
 
 [00:18:46] Caller 8 (Jake):  
 I am suggesting it. Look at how close it is to Bush's re-election campaign. This is only going to help Bush's poll results.

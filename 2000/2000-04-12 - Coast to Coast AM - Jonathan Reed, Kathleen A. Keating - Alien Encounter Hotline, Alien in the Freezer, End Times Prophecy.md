@@ -734,7 +734,7 @@ Probably about we guessed anywhere from like an hour to 45 minutes to an hour.
 Right,
 
 [00:33:51] Art Bell:  
-A lot of things going to happen,
+A lot of things can happen.
 
 [00:33:53] Caller 3:  
 And we weren't tired either. We were you know ready to get wood. So, but we watched. I was even saying to them, "Wow, you guys are great! You're so good!" Because they were doing this thing where they would just stop and the you know they would tilt sideways all the way.

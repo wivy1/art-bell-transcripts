@@ -1193,7 +1193,7 @@ Okay, is that science speaking, or
 Yeah, that's science speaking. And again, this is not my field of study, but people have shown that if we you know do various things, you know.
 
 [01:32:44] Art Bell:  
-Actually, I had a guest in the first hour, professor, who said that if we stop eating meat, the amount of methane is a much more dangerous and short-term problem than what we get from automobiles and methane from the giant farms we have is a much more severe atmospheric problem.
+Actually, I had a guest in the first hour, professor, who said that if we stop eating meat, the amount- Methane is a much more dangerous and short-term problem than what we get from automobiles and methane from the giant farms we have is a much more severe atmospheric problem.
 
 [01:33:05] Lisa Randall:  
 Well, you know, we shouldn't even be asking which one is worse. We should be worrying about both of them. I mean, this is a serious problem. If there are ways to reduce emissions into the atmosphere, we should be looking into all the possibilities. It's not a question of fighting it out. It's a question of everyone cooperating.

@@ -1288,7 +1288,13 @@ I see,
 And it's an all-white group, and they he recommended to them apparently. It's an article about the group and details in the article. You recommended to them that they get a black member for ratings, and they asked him why, and he said, "Well, it's important to the late night demographic because there's three reasons why why black people is important to late night demographic. The first would be that black people have nowhere to go in the in the morning, so they can stay up late watching something like this. The second would be that, that CBS - that CBS is, it's free."
 
 [01:34:33] Art Bell:  
-Why isn't that just? Why isn't that just as true of white people?
+Why isn't that just-
+
+[01:34:33] Caller 19 (Charles):  
+Not cable.
+
+[01:34:34] Art Bell:  
+Why isn't that just as true of white people?
 
 [01:34:36] Caller 19 (Charles):  
 Yeah, that's-

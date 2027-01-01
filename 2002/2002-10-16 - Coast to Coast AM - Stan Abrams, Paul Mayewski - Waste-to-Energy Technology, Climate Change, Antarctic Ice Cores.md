@@ -851,7 +851,7 @@ In other words, affected the onset or the speed of the cycle?
 Exactly.
 
 [01:02:47] Art Bell:  
-And oh man,
+Hand o' man.
 
 [01:02:49] Paul Mayewski:  
 Yes.
