@@ -1121,13 +1121,19 @@ Well, you know, on one hand, first, it's probably the most uncomfortable positio
 You bet.
 
 [02:01:36] Mark Fuhrman:  
-But we have to look. We're not talking about a citizen. We're talking about one of the first detectives on the scene. That's the first thing. The second thing, one of the detectives that found most of the crucial evidence. That's the second thing. And the mere question is an indictment. The answer is almost totally irrelevant. So just forget my answer. Let's just say my tongue was cut out just seconds before the question was completed. The jury is looking at LAPD detective first that has asked the question. Now, if you answer it one way, you're a liar. And if you answer it the other way, you're a liar
+But we have to look. We're not talking about a citizen. We're talking about one of the first detectives on the scene. That's the first thing. The second thing, one of the detectives that found most of the crucial evidence. That's the second thing. And the mere question is an indictment. The answer is almost totally irrelevant. So just forget my answer. Let's just say my tongue was cut out just seconds before the question was completed. The jury is looking at an LAPD detective first that is asked the question. Now, if you answer it one way, you're a liar. And if you answer it the other way, you're a liar
 
 [02:02:20] Art Bell:  
 Or a racist.
 
 [02:02:21] Mark Fuhrman:  
-Well, either way, you're a liar. They don't believe you if you say no. If you say yes, they only think it's worse. You knew a predominantly, almost an entirely black jury. To put that question before that jury in a total, totally irrelevant issue in this case, probably the most irrelevant issue of any case involving a black defendant in the history of this country. To put that there, and Ito allowing that to be put there, he completely routed that case. It was totally unnecessary. It had nothing to do with the case. I tried to litigate Bailey's question. I never have called anybody that to their face. Have I used it? Yes. Would I wished that I could? I would have go back there and answer that differently. I can say sure, but it's only for my personal reasons. It has nothing to do with the case. That jury, we know now, was predisposed. No matter what questions were asked in that courtroom.
+Well, either way, you're a liar. They don't believe you if you say no. If you say yes, they only think it's worse.
+
+[02:02:32] Art Bell:  
+You knew-
+
+[02:02:32] Mark Fuhrman:  
+Had a predominantly, almost an entirely black jury. To put that question before that jury in a total, totally irrelevant issue in this case, probably the most irrelevant issue of any case involving a black defendant in the history of this country. To put that there, and Ito allowing that to be put there, he completely routed that case. It was totally unnecessary. It had nothing to do with the case. I tried to litigate Bailey's question. I never have called anybody that to their face. Have I used it? Yes. Would I wished that I could? I would have go back there and answer that differently. I can say sure, but it's only for my personal reasons. It has nothing to do with the case. That jury, we know now, was predisposed. No matter what questions were asked in that courtroom.
 
 [02:03:38] Art Bell:  
 Yeah, I guess they were. East of the Rockies, you're on the air with Mark Fuhrman. Hi.

@@ -699,7 +699,7 @@ An anti-communist group.
 Yeah.
 
 [00:42:30] Art Bell:  
-Let's see. Okay, so North Korea becomes democratic.
+Let's see. Okay, so North Korea becomes democratic?
 
 [00:42:36] Caller 9 (Dan):  
 Not necessarily democratic. Just I'm not really sure. Just something.

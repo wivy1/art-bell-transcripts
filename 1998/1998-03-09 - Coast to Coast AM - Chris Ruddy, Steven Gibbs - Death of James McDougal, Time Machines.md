@@ -317,7 +317,7 @@ Suicide cases should be open and shut in a week.
 Yep.
 
 [00:17:00] Art Bell:  
-All right, you think all of this is connected, and I'm even going to bring it on up to the Monica Lewinsky business now. You told me something earlier today that I think is relevant when you consider McDougal's untimely passing, and that would be that Linda Tripp, who has the tapes allegedly of Monica Lewinsky, is under guard. Linda Tripp's under guard.
+All right, you think all of this is connected, and I'm even going to bring it on up to the Monica Lewinsky business now. You told me something earlier today that I think is relevant when you consider McDougal's untimely passing, and that would be that Linda Tripp, who has the tapes allegedly of Monica Lewinsky, is under guard. Linda Tripp's under guard?
 
 [00:17:30] Chris Ruddy:  
 Well, absolutely. I had a meeting this week with someone that knows her very well. That's listened to the 20 hours of tapes.

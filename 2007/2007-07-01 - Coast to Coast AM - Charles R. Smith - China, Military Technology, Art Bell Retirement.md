@@ -641,7 +641,7 @@ I remember that.
 Now,
 
 [01:09:28] Art Bell:  
-But they'd lose a lot more than L.A. They'd lose a lot more than L.A. They'd lose virtually their entire country. And you know, that's what I say. They wouldn't play an end game with us. The Chinese like the Russians, the Soviet bloc. They're not suicidal. The Chinese are are not suicidal. I'm much more concerned about those who are suicidal, and I'm talking about the terrorists now. And if they're funding the terrorists, that's one thing, but they're not going to take us on head on, Charles. I don't believe that for a second.
+But they'd lose a lot more than L.A. They'd lose a lot more than L.A. They'd lose virtually their entire country. And you know, that's what I say. They wouldn't play an end game with us. The Chinese, like the Russians, the Soviet bloc, they're not suicidal. The Chinese are are not suicidal. I'm much more concerned about those who are suicidal, and I'm talking about the terrorists now. And if they're funding the terrorists, that's one thing, but they're not going to take us on head on, Charles. I don't believe that for a second.
 
 [01:09:59] Charles R. Smith:  
 Well, that's why when we're looking at the kind of weapon systems that they're buying and building, with the kind of money that we've been giving them, that we've had so much concern inside the Pentagon.

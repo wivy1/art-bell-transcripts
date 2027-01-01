@@ -311,16 +311,10 @@ Because apparently they didn't have any fore notice.
 Well, it's probably flare story number seven. They automatically issue flare story number seven.
 
 [00:31:11] Peter Davenport:  
-They pull it off the shelf and there it is.
+They pull it off the shelf and there it is. They use it. But that was one of the first reports we received, and he had these things going all over the sky, and we had no-I had no idea at that time that within about 72 hours, another theory was going to start surfacing with regard to the alleged, and at this stage, Art, it is only alleged. I say only because it appears, if it's true, that we are dealing with the U.S. Navy and specifically a submarine, the Silent Service. And you never learn anything from those guys and gals, of course, for good reason, I guess.
 
-[00:31:12] Art Bell:  
-They use it.
-
-[00:31:13] Peter Davenport:  
-But that was one of the first reports we received, and he had these things going all over the sky, and we had no-I had no idea at that time that within about 72 hours, another theory was going to start surfacing with regard to the alleged, and at this stage, Art, it is only alleged. I say only because it appears, if it's true, that we are dealing with the U.S. Navy and specifically a submarine, the Silent Service. And you never learn anything from those guys and gals,
-
-[00:31:48] Art Bell:  
-Of course, for good reason, I guess. However, I did have a sonar operator on here, and you're about to say they fired a couple of ICBMs, right?
+[00:31:50] Art Bell:  
+However, I did have a sonar operator on here, and you're about to say they fired a couple of ICBMs, right?
 
 [00:31:57] Peter Davenport:  
 Perhaps.

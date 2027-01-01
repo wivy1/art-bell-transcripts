@@ -1972,8 +1972,11 @@ Yeah, it can be very dangerous actually, and that's why Diana's actually taught 
 [01:48:38] Art Bell:  
 And you've been doing this now for 10 years.
 
+[01:48:41] Ginny Porter:  
+About, yeah.
+
 [01:48:41] Diana Burney:  
-About, yeah, 1992.
+Since 1992.
 
 [01:48:44] Art Bell:  
 What got you into it in the first place?

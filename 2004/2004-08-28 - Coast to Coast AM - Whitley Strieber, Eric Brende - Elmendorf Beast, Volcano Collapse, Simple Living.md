@@ -940,10 +940,10 @@ And you would like that.
 Well, no, I have to say, I mean, I might fantasize about it, but I don't think that realistically I would want it because, as I said, it would be cataclysmic.
 
 [01:23:13] Art Bell:  
-Cataclysmic. But if a few people do it, that'd be all right. What is it in the Mennonites' religion that mandates to them, apparently, that they live in this manner?
+Cataclysmic. But if a few people do it, that'd be all right. What is it in the Minimites' religion that mandates to them, apparently, that they live in this manner?
 
 [01:23:26] Eric Brende:  
-Very good question. Well, as I mentioned, the Mennonites are part of the larger Anabaptist movement that dates back to the early 1500s, and there is a couple of things that go together to make them predisposed to less technology. One is that, unlike other Protestant religions, they place a real premium on community interaction, and they always have in their theology, the salvation of an individual is partly dependent on the salvation on the efforts of the group. I mean, you're partly accountable for your neighbor's salvation. So they became very sensitive, especially in modern times, to technologies that undermined the cohesion of their community, such as the automobile, which spreads people out and dilutes the quality of your interaction with your next door neighbor.
+Very good question. Well, as I mentioned, the Minimites are part of the larger Anabaptist movement that dates back to the early 1500s, and there is a couple of things that go together to make them predisposed to less technology. One is that, unlike other Protestant religions, they place a real premium on community interaction, and they always have in their theology, the salvation of an individual is partly dependent on the salvation on the efforts of the group. I mean, you're partly accountable for your neighbor's salvation. So they became very sensitive, especially in modern times, to technologies that undermined the cohesion of their community, such as the automobile, which spreads people out and dilutes the quality of your interaction with your next door neighbor.
 
 [01:24:30] Art Bell:  
 Why couldn't you argue that the automobile allows more interaction among individuals that otherwise geographically would be prevented from interacting?

@@ -109,7 +109,7 @@ Well, let's cut to the chase here. If the facts are as you have stated that they
 Well, I do believe he's made one public statement that he is a political prisoner.
 
 [00:11:49] Douglas Palaschak:  
-Yes, and I think Caddy thought that out more clearly. He may have said prisoner of war, because when I wrote that fax to you, that's exactly the term I put on there, “political prisoner.” Then I thought, no, “prisoner of war” is more accurate. He perceived he was in a de facto war, and you say lots of lunatics think they're in a war. Well, I don't think you can lump him with mentally disabled people because you said yourself some of his writings were quite literate, and in fact-
+Yes, and I think had he thought that out more clearly, he may have said prisoner of war, because when I wrote that fax to you, that's exactly the term I put on there, “political prisoner.” Then I thought, no, “prisoner of war” is more accurate. He perceived he was in a de facto war, and you say lots of lunatics think they're in a war. Well, I don't think you can lump him with mentally disabled people because you said yourself some of his writings were quite literate, and in fact-
 
 [00:12:16] Art Bell:  
 I read a couple of his letters. That, that, though, arguably was a couple of years ago. I nevertheless have heard, I believe, his attorney, who doesn't want to be his attorney, also state that he is very articulate, very literate, very calm, very complex.
@@ -1055,10 +1055,10 @@ Okay.
 California. Doug, I realize everybody has a right to a trial, and you say that you cannot do this pro bono because you can't afford to. So, could you possibly tell me about the book deals and whatever you see in the future that would help you financially?
 
 [00:57:30] Art Bell:  
-All right, that's a good question. What about profit after the fact, Douglas? Have you thought about that? How did she find out about the book?
+All right, that's a good question. What about profit after the fact, Douglas? Had you thought about that?
 
-[00:57:37] Douglas Palaschak:  
-I don't know. I haven't even given that a thought. That's sort of an afterthought. But-
+[00:57:35] Douglas Palaschak:  
+How did she find out about the book? I don't know. I haven't even given that a thought. That's sort of an afterthought. But-
 
 [00:57:42] Art Bell:  
 Oh, I just lost Douglas. Well, all right, we'll get him back. Sorry about that, Douglas. That was my fault. So, Douglas, just hang up your telephone. We'll get back to you here in just a moment. My guest is Douglas Palaschak. That's his name. He's a practicing attorney at law in California.

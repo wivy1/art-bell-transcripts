@@ -1297,10 +1297,10 @@ Yeah, if we get the very worst case scenario, or even just a really bad one, whi
 Those are good questions, and I think the way you know I can't tell you definitively I you know I problem, Art, is that we, the government of the United States, is not doing any radiological monitoring of the fish.
 
 [02:27:58] Art Bell:  
-Wonderful! Oh, that's just wonderful. So we're doing no monitoring. Excuse me.
+Wonderful! Oh, that's just wonderful. We're doing no monitoring? Excuse me.
 
 [02:28:03] Paul Gunter:  
-You know, it's there is no orchestrated monitoring focused on the Fukushima accident in the United States.
+No. You know, it's there is no orchestrated monitoring focused on the Fukushima accident in the United States.
 
 [02:28:13] Art Bell:  
 Oh my God!

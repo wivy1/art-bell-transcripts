@@ -530,7 +530,7 @@ The—it was a turning point for me. It was that it was isolation. It was actual
 What do you think of jails? I mean, you said you're among the 2%, but you also said that you know you learned a lot about how to commit crimes in jail. So you must have some views on jail in general. Are these just training places for, in other words, should the young be separated from the hard criminals? Should there not be jail the way we know it? How would you change?
 
 [00:48:55] Merle Haggard:  
-I tell you, it's become a business now, and we're putting each other in jail for things that we wouldn't have gone to jail for a few years ago. This it's not a dope war that we got going on. We're a drug war. It's a war against the people and the people's privacy. The security at the airports is ridiculous. They haven't found one bomb, and they've cost the public an enormous amount of money. The airline's a lot of money. They scare the hell out of people.
+I tell you, it's become a business now, and we're putting each other in jail for things that we wouldn't have gone to jail for a few years ago. This it's not a dope war we got going on over here, a drug war. It's a war against the people and the people's privacy. The security at the airports is ridiculous. They haven't found one bomb, and they've cost the public an enormous amount of money. The airline's a lot of money. They scare the hell out of people.
 
 [00:49:37] Art Bell:  
 Yeah.
