@@ -1542,7 +1542,7 @@ Hi, Art. I'm just don't have the heart to try to debate an atheist. That's just 
 Man. What a show that was, huh?
 
 [01:04:38] Caller 17:  
-Oh, it was great, and I love the idea of making some kind of warp drive. But just on a very simple standpoint of a way to do a trip to Mars in a few days to a week, if we went and froze a perfect ice log in Antarctica and airlifted it to the Cape or to Wallops Island, which may be the preferred place to launch to Mars, and had a rocket that just had this frozen icicle in the center of the core, and around that a low energy nuclear reaction which wouldn't involve any radiation, which would use plasma and plariton physics, the new physics of generating energy not over unity but within the confines of the laws of thermodynamics, and suddenly flash heated that icicle to an infrared very high temperature, and just use instead of hydrogen and oxygen, which could explode, it's ice. It's the same thing as the exhaust product, but it's pretty much perfectly safe. Now that could get you to Mars in a matter of in a throttle mode. You can restart it and make orbit corrections, do orbital insertions in Mars with the ice still staying frozen in space. So it's a very practical idea. Now, once you get to Mars, you could have the extra ice that's left over in orbit in low Mars orbit, use that to power shuttle vehicles to take you down to Mars. When you got to Mars,
+Oh, it was great, and I love the idea of making some kind of warp drive. But just on a very simple standpoint of a way to do a trip to Mars in a few days to a week, if we went and froze a perfect ice log in Antarctica and airlifted it to the Cape or to Wallops Island, which may be the preferred place to launch to Mars, and had a rocket that just had this frozen icicle in the center of the core, and around that a low energy nuclear reaction which wouldn't involve any radiation, which would use plasma and plariton physics, the new physics of generating energy not over unity but within the confines of the laws of thermodynamics, and suddenly flash heated that icicle to an infrared very high temperature, and just use instead of hydrogen and oxygen, which could explode, it's ice. It's the same thing as the exhaust product, but it's pretty much perfectly safe. Now that could get you to Mars in a matter of- and it's throttleable. You can restart it and make mid-orbit corrections, do orbital insertions in Mars with the ice still staying frozen in space. So it's a very practical idea. Now, once you get to Mars, you could have the extra ice that's left over in orbit in low Mars orbit, use that to power shuttle vehicles to take you down to Mars. When you got to Mars,
 
 [01:06:05] Art Bell:  
 So it's like an ice mobile
@@ -1644,7 +1644,7 @@ We're talking, you know. I'm sure it was our stuff. Plan, you know, tactics. The
 Was it at high speed?
 
 [01:09:08] Caller 18 (Lawrence):  
-Oh my God! I mean, I couldn't make out the vehicles. It was twilight, and so my theory there is that they're so far up, is that the sun was still shining on them, illuminating them to me, so I could see them, and they're just zigzagging. Airplanes don't fly in zigzags. My question again. My question doesn't do that.
+Oh my God! I mean, I couldn't make out the vehicles. It was twilight, and so my theory there is that they're so far up, is that the sun was still shining on them, illuminating them to me, so I could see them, and they're just zigzagging. Airplanes don't fly in zigzags and triangles. It just doesn't do that.
 
 [01:09:31] Art Bell:  
 My question again is: Was it at high speed?
@@ -2102,7 +2102,7 @@ Yeah, yeah, yeah. So you know, I think if something does slam, the probability t
 They are.
 
 [01:26:00] Caller 22 (Stephen):  
-So logic would have it that one should stay away from the coastline.
+So logic would have it that one should stay away from the coastline, where I live in New York City.
 
 [01:26:04] Art Bell:  
 So the truth of the matter is, the truth is, you moved this month down to Mexico City to avoid what you think is going to be a global what catastrophe.

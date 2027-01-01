@@ -420,7 +420,7 @@ But okay. But you asked a question, and no, you're not going to put them out of 
 Well, there's a lot of people, you know, are going to fight it. There's a lot of people that want it. Chairman Kennard wants it. Some of the other commissioners, I understand, want it.
 
 [00:20:12] Art Bell:  
-Well, there may be hope, and I really, really wish you luck with your petition, Liz. And I've got to go. But I it's it's a pleasure having you on, and I hope everybody goes up to my website, clicks on yours, and gets the petition and fills it out.
+Well, there may be hope, and I really, really wish you luck with your petition. Listen, I've got to go. But I it's it's a pleasure having you on, and I hope everybody goes up to my website, clicks on yours, and gets the petition and fills it out.
 
 [00:20:29] Rodger Skinner:  
 Well, I sure appreciate you having me on, the chance to talk about it. And low power FM is coming. It's an idea whose time has come.
@@ -1736,7 +1736,13 @@ Well, for God's sake, take a camera.
 Well, you know, from what they, from what I understand, is, it sounds really awkward. And you know, for me, in an open mind person, I, I kind of hard, kind of find it hard to believe. But they say that they actually can sense your intentions. It's, I know it's hard to believe.
 
 [01:11:36] Art Bell:  
-No, no, no, no, I don't reject that as a possibility. But maybe one of them would allow a photograph to be taken. I mean, look, possible. Look at Patterson films. So
+No, no, no, no, I don't reject that as a possibility. But maybe one of them would allow a photograph to be taken. I mean, look at-
+
+[01:11:43] Caller 14 (Eric):  
+Possible.
+
+[01:11:43] Art Bell:  
+Look at Patterson film. So-
 
 [01:11:44] Caller 14 (Eric):  
 It's possible. But you know, when they've gone out there like fishing and whatnot, they've had actually like experiences with them, and they say they say you can smell them from a mile away.

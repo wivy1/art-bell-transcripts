@@ -563,7 +563,7 @@ He doesn't do it.
 Right. Jim, so they wanted the name of the person. Somebody did give you that, or gave it to your wife. Is that right?
 
 [00:46:17] Jim Sanders:  
-No. Well, my wife knew who it was because she introduced me to him. He was a 747 pilot, and she was a instructor for TWA and a flight attendant as well. And because of that thin line right there, when I went face to face with the government, along with my attorney at that time, Jeff Schranger, and told them we're not giving you anything, and they go, okay, tough guy, we're gonna indict- we're gonna target your wife.
+No. Well, my wife knew who it was because she introduced me to him. He was a 747 pilot, and she was a instructor for TWA and a flight attendant as well. And because of that thin line right there, when I went face to face with the government, along with my attorney at that time, Jeff Schlanger, and told them we're not giving you anything, and they go, okay, tough guy, we're gonna indict- we're gonna target your wife.
 
 [00:46:44] Art Bell:  
 Okay, I got they came after you. I got that they well, okay, even threatened your family. But you did in fact receive this red residue. It came to be in your possession.
@@ -2009,7 +2009,13 @@ Right, that's an easy one. Part of SEAL Team Six was at was in the area that nig
 And the other thing that was going on was during the reconstruction. To answer your question, the reconstruction at the Calverton hangar, the FBI was going into the reconstruction room and removing parts of the plane that basically were telltale signs of an external event causing the explosion of the plane. They were removing those parts and they were manipulating the actual record wreckage, turning floorboards upside down to recreate, to reverse engineer basically a mechanical causation for the crash.
 
 [02:11:13] Jim Sanders:  
-Yeah, I have the photos. I'm the only guy that could get the photos because when I was indicted, the judge gave me three hours there, and so my little 35-millimeter camera, I recorded the areas where major pieces of upward bending metal from the floor of the center wing tank had been cut away, and then the rest of it was put in there to make it look like it was internal to external instead of external to internal. So. And the other thing you and NTS and an NTSB investigator finally came forward last year, I believe it was, signed a notarized affidavit confirming that the alteration of the debris field happened.
+Yeah, I have the photos. I'm the only guy that could get the photos because when I was indicted, the judge gave me three hours there, and so my little 35-millimeter camera, I recorded the areas where major pieces of upward bending metal from the floor of the center wing tank had been cut away, and then the rest of it was put in there to make it look like it was internal to external instead of external to internal. So.
+
+[02:11:43] William Birnes:  
+And the other telltale report-
+
+[02:11:43] Jim Sanders:  
+Oh, and Hank Hughes, an NTS- an NTSB investigator finally came forward last year, I believe it was, signed a notarized affidavit confirming that the alteration of the debris field happened.
 
 [02:11:56] Art Bell:  
 All right. Anything else, caller?

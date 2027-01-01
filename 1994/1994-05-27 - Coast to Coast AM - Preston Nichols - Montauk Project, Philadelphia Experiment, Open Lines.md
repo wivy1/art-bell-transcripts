@@ -1860,7 +1860,7 @@ That's a valid question.
 Well, I mean, some of this you've got to admit, Preston, it's wild stuff.
 
 [01:17:46] Preston Nichols:  
-I know it's wild stuff. This is why I doubted my own sanity at times myself. On the cruise, and that's not me. That I was seeing this crud real. Also, a lot of the other people among talked for the same thing and described exactly the same.
+I know it's wild stuff. This is why I doubted my own sanity at times myself. I come to the conclusion that's not me, that I was seeing this crud real. Also, a lot of the other people at Montauk saw the same thing and described exactly the same.
 
 [01:18:03] Art Bell:  
 How many other people have corroborated what you're saying, or even parts, substantial parts of what you're saying?

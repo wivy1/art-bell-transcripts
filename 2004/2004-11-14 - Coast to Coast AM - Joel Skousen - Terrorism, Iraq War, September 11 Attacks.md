@@ -883,7 +883,7 @@ Well, what road does it lead you down, Joel?
 Well, it leads me down the road that there seems to be at best. As I talked to George Noory on Coast to Coast last year, I said it seems to be at best that they, there was some facilitation, some looking the other way. For example, one of the biggest anomalies.
 
 [01:13:43] Art Bell:  
-You mean just like Roosevelt? They saw it coming, and they said, meaning they, our government, said, okay, we need this scare the hell out of everybody, so we're going to let it happen. Is that what you're saying?
+You mean just like Roosevelt, they saw it coming, and they said, meaning they, our government, said, "Okay, we need this - scare the hell out of everybody, so we're going to let it happen"? Is that what you're saying?
 
 [01:13:57] Joel Skousen:  
 That's a possibility. Now let me tell you. I mean, one of the biggest pieces of evidence that simply cannot be explained by the events is the large pools of molten metal in the bottom of the ruins of the World Trade Center.
@@ -967,7 +967,7 @@ I'm just speculating. Don't you think the American people would understand that 
 Yes.
 
 [01:19:06] Art Bell:  
-And so, therefore, the American people would understand if the American government said we shot down Flight 93.
+And so, therefore, the American people would understand if the American government said, "We shot down Flight 93"?
 
 [01:19:12] Joel Skousen:  
 Sure, I agree with that. But look at TWA 800. The evidence points to a missile shoot gone awry, and yet the government covered it up, denied that the Navy was even there, and spent $2 million manufacturing a phony video about a fuel tank explosion. But I'm a Navy pilot. I know what a trail of a drone looks like. And two witnesses saw a drone go horizontally over Long Island that had the telltale white smoke trail. And it's very easy for a drone that's passing underneath an airliner. If you got a missile going up, tracking the drone, that it can switch lock on to the airliner.

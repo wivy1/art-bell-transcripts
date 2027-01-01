@@ -2342,7 +2342,13 @@ Beautiful letter, and we- I talked to him a little bit about it, but I didn't dw
 It was Mars.
 
 [02:35:09] Caller 37:  
-Oh, it was Mars. Okay, we were outside looking for it with the telescope, and I couldn't see it. We didn't have very good telescope, and I came and I said, "Come on, let's go look it up on the internet." And I brought it up on the internet, and as soon as he saw it, he got real excited, and he says, "Grandma, Grandma, that's where they took me that night." And I said, I just talked to him, and I said, "What do you mean?" He said, "I saw that," and what he implied, without really saying the words, that that's where the mothership sits right near that. Now he might have been talking about Venus, but it was Mars that I had on the internet, and he was so excited. He said, "That's where they took me that night," and he said he got off one vehicle into another, and it was real big. And he implies different breeds like insect type and reptilian type, and but that
+Oh, it was Mars. Okay, we were outside looking for it with the telescope, and I couldn't see it. We didn't have very good telescope, and I came and I said, "Come on, let's go look it up on the internet." And I brought it up on the internet, and as soon as he saw it, he got real excited, and he says, "Grandma, Grandma, that's where they took me that night." And I said, I just talked to him, and I said, "What do you mean?" He said, "I saw that," and what he implied, without really saying the words, that that's where the mothership sits right near that.
+
+[02:35:42] Art Bell:  
+Near Mars.
+
+[02:35:42] Caller 37:  
+Now he might have been talking about Venus, but it was Mars that I had on the internet, and he was so excited. He said, "That's where they took me that night," and he said he got off one vehicle into another, and it was real big. And he implies different breeds like insect type and reptilian type, and but that
 
 [02:36:05] Art Bell:  
 Boy-that's an awful lot for a two-year-old to remember.

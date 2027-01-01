@@ -866,7 +866,7 @@ And he was told, "Jim, we don't care about the submarine. It's what's near it th
 What
 
 [00:53:07] Bill Miller:  
-It's really quite an interesting story, and we don't he wouldn't really say what he thinks is sunk out there near that sub, or what is near that sub, so that's open to question. But there's been a huge cover-up, which I meticulously researched and documented in my book, of where our local congressman, Congressman Young, inquired with the Navy Department about that sub, and the Navy Department came back and told him it wasn't out there, that it was off Louisiana. So I spoke to the congressman.
+It's really quite an interesting story, and we don't he wouldn't really say what he thinks is sunk out there near that sub, or what is near that sub, so that's open to question. But there's been a huge cover-up, which I meticulously researched and documented in my book, of where our local congressman, Congressman Young, inquired with the Navy Department about that sub, and the Navy Department came back and told him it wasn't out there, that it was off Louisiana. They lied to the congressman.
 
 [00:53:37] Art Bell:  
 So maybe somebody should go look again. Not me, not you, but somebody.

@@ -2264,7 +2264,7 @@ Yeah. Yeah. Unless you start screwing around with your own space-time continuum,
 Okay. Okay. But if you follow the instructions, you'll be all right.
 
 [01:57:26] Steven Gibbs:  
-Yeah, you should. Yeah. So a lot of you don't run into your other self.
+Yeah, you should. Yeah. So long as you don't run into your other self.
 
 [01:57:30] Caller 6 (Matt):  
 Sure. Sure. Okay. And then the other just question was, can I buy you lunch sometime? I'm here in Omaha, so.

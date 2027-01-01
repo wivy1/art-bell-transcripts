@@ -2553,7 +2553,7 @@ Thank.
 We are. There's no point even calling now. We don't have books for sale. The entire print run went away in two weeks. A whoosh, and so it'll be mid-May, and we'll have more books, maybe a little sooner. I'll let you know. Until then, sorry, we're out. That's just the way it is. We're going to break here at the bottom of the hour. This is a sort of anything goes night. Anything you want to talk about is fair game. Tomorrow night, Robert Ghost Wolf, right here.
 
 [01:38:12] Art Bell:  
-Good morning. Ah, me too. ABC is charging that NBC pirated its news footage of the explosive hostage situation in Lima, Peru, and is planning to send an official complaint to the Peacock brass. So, as a matter of fact, they claim that an ABC logo popped up on NBC at the end of its telecast, shocking. A copyright violation, an ABC spokeswoman said. We have a long-standing agreement with NHK, and they do claim that the ABC logo actually aired on NBC. Gee, how embarrassing for them.
+Good morning. Ah, me too. ABC is charging that NBC pirated its news footage of the explosive hostage situation in Lima, Peru, and is planning to send an official complaint to the Peacock brass. So, as a matter of fact, they claim that an ABC logo popped up on NBC at the end of its telecast, shocking. "A copyright violation," an ABC spokeswoman said. "We have a long-standing agreement with NHK." And they do claim that the ABC logo actually aired on NBC. Gee, how embarrassing for them.
 
 And this: "Art, Tell that trucker, your station list on the website can be obtained at most college libraries. Ask the librarian to show you a computer access." Mike, that's not a bad idea. It's true. 
 

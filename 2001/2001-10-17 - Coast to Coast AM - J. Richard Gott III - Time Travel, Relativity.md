@@ -1465,7 +1465,7 @@ Well, I mean, I'm interested in actually doing the physical time travel.
 I'm with you,
 
 [01:33:12] J. Richard Gott III:  
-And so this is-I mean-in that movie, he sort of did it in, you know, like hypnosis or something, which again I found to be not a physical mechanism. So the-I mean-I think the interesting thing is that again, if you'd come back and you'd say, well, you know, in Isaac Newton's view of the universe, time travel really was impossible, and so here in Einstein's universe, where we have the concept of curved spacetime, and we have these time is flexible, different clocks tick at different rates. You can really physically go back in time or toward the future. You know, in quantum effects.
+And so this is-I mean-in that movie, he sort of did it in, you know, like hypnosis or something, which again I found to be not a physical mechanism. So the-I mean-I think the interesting thing is that again, if you'd come back and you'd say, well, you know, in Isaac Newton's view of the universe, time travel really was impossible, and so here in Einstein's universe, where we have the concept of curved spacetime, and we have these time is flexible, different clocks tick at different rates. You can really physically go back in time or toward the future, you know, barring any quantum effects.
 
 [01:34:01] Art Bell:  
 Listen, I'm with you all the way, Professor. I'm just asking.

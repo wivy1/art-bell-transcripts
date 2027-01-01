@@ -2074,7 +2074,7 @@ I'm sorry.
 Now, now go ahead.
 
 [02:43:22] Caller 8:  
-Hi. I have a question. Could religion be a part of the Archon alien agenda to control humanity, and my other question is, could Jesus be the result of who, by the way, Elaine Pagels that he, in another Harvard scholar, said that he worshipped Sophia. But could Jesus himself be a result of interbreeding, like Noah was supposed to have been? So there's like two questions really. Religion being used by the arch-
+Hi. I have a question. Could religion be a part of the Archon alien agenda to control humanity, and my other question is, could Jesus be the result of- who, by the way, Elaine Pagels insists that he- and another Harvard scholar said that he worshipped Pistis Sophia. But could Jesus himself be a result of interbreeding, like Noah was supposed to have been? So there's like two questions really. Religion being used by the arch-
 
 [02:43:53] John Lash:  
 Okay, I got them.

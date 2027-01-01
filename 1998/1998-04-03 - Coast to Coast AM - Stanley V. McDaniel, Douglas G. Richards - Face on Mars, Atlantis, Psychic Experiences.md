@@ -1133,7 +1133,7 @@ Yeah, I remember that one.
 Have there ever been, to your knowledge, and you need not name names or places or anything, but have there ever been experiments like that? People who intentionally tried to provoke through flatlining themselves an NDE-is there any experimentation of that sort going on that you know of in the private sector?
 
 [02:18:05] Douglas G. Richards:  
-I've never heard of any experiments like that. It's certainly possible. It's one of those problems that inducing near-death experiences can result in inducing a death experience. So you recruit volunteers.
+I've never heard of any experiments like that. It's certainly possible. It's one of those problems that inducing near-death experiences can result in inducing a death experience. So you get very few volunteers.
 
 [02:18:15] Art Bell:  
 I was about to say, I don't think I'd volunteer for it, but there probably are people who would.

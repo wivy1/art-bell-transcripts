@@ -1070,7 +1070,7 @@ So there- so, okay, so there is a facility, and the technical expertise was pour
 Wow.
 
 [01:10:01] David Adair:  
-We get there, and oh, another person that was a significant player in all this was one Wernher von Braun, and he was helpful because he would send us technical data. I got a lot with the funding I got; I could buy off-the-shelf stuff, which was really nice. State of the art at the time, I could get the altimeters, I could get the jet vectors, thrust vanes. I could go on and on, just all the stuff that goes inside a rocket. But the difference in this thing was the cyclotron detonator area, which was basically the heart of this engine.
+We get there, and oh, another person that was a significant player in all this was one Wernher von Braun, and he was helpful because he would send us technical data. I got a lot with the funding I got; I could buy off-the-shelf stuff, which was really nice. State of the art at the time, I could get the altimeters, I could get the jetavators, thrust vanes. I could go on and on, just all the stuff that goes inside a rocket. But the difference in this thing was the cyclotron detonator area, which was basically the heart of this engine.
 
 [01:10:36] Art Bell:  
 David, how was all this funding managed? Did it just dump into a bank account for you?
@@ -1958,13 +1958,13 @@ Steven Greer had a lot to do with it. He
 How did he find you?
 
 [02:13:16] David Adair:  
-People heard I was real quiet about it, but about nine months ago, I talked to a few friends after the first mistake about something that that happened with me, and I really didn't give a lot of particulars on but it's definitely UFO technology, and it's really rare because I've really very rarely talked about it. I've mostly talked about space industrial applications and how we can do that type of manufacturing in space. But it came up, and I answered some questions about it. People got a feeling, says a lot more than he's saying. So they called Greer, then Greer called me.
+People heard I was real quiet about it, but about nine months ago, I talked to a few friends - that was the first mistake - about something that that happened with me, and I really didn't give a lot of particulars on but it's definitely UFO technology, and it's really rare because I've really very rarely talked about it. I've mostly talked about space industrial applications and how we can do that type of manufacturing in space. But it came up, and I answered some questions about it. People got a feeling, says a lot more than he's saying. So they called Greer, then Greer called me.
 
 [02:13:55] Art Bell:  
 How did Greer vet you? In other words, how did he dig into your story?
 
 [02:14:00] David Adair:  
-Oh man, he I felt like I went through a sieve with the guy. He had hundreds of questions. We talked for about two solid months before the testimony, and the more he would ask, and he'd ask things, and come back and ask more things, and I'd send him paperwork. Then he'd ask this, not send paper trails, and finally he must have a file about 9 feet thick only by now.
+Oh man, he I felt like I went through a sieve with the guy. He had hundreds of questions. We talked for about two solid months before the testimony, and the more he would ask, and he'd ask things, and come back and ask more things, and I'd send him paperwork. Then he'd ask this, and I'd send paper trails, and finally he must have a file about 9 feet thick only by now.
 
 [02:14:27] Art Bell:  
 But I'll bet he did because to take this story to Congress, Greer had his butt on the line big time.

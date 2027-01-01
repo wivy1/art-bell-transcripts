@@ -221,7 +221,7 @@ Sure.
 And people just went berserk. They said, "No, it can't be."
 
 [00:17:37] Malachi Martin:  
-I'm sorry, it is. You see, sometimes we moderns think with a very peculiar and artificial frame of reference as regards the human role and the human mind. We're not talking. If we really are realistic, we're talking about the basic inclination of the human soul, the human spirit, and not about some informed concept.
+I'm sorry, it is. You see, sometimes we moderns think with a very peculiar and artificial frame of reference as regards the human soul and the human mind. We're not talking. If we really are realistic, we're talking about the basic inclination of the human soul, the human spirit, and not about some informed concept.
 
 [00:18:06] Art Bell:  
 So we are making these statements based on what our own frame of reference is-

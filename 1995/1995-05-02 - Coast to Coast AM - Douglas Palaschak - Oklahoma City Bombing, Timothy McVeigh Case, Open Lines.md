@@ -604,7 +604,7 @@ One does not justify the other, nor does one. I mean, it's just unconscionable t
 All right, Douglas. Question for you. Let's say that you represented Mister McVeigh. Let's say the trial ensued, and you either got him off or got him off on some sort of technicality. Would you celebrate that?
 
 [00:36:45] Douglas Palaschak:  
-Art, this is not the sort of thing to be celebrated. This is a sad day in America. This whole situation. I think if there's any celebration, it would be if we put this all behind us and it relieved the tension that is in this country.
+Art, this is not the sort of thing to be celebrated. This is a sad day in America. This whole situation. I think if there's any celebration, it would be if we put this all behind us and it relieved the tension that is in this country since Waco.
 
 [00:37:01] Art Bell:  
 All right. Well, that's okay. That's a good approach.
@@ -2184,10 +2184,10 @@ Yeah, you know, it really baffles me because I'm listening to a lawyer who's pla
 Because, you know, we are in so much conflict nowadays between the evil who just do for evil and the folks that are trying to get by, and those who are working for a cause, and get so frustrated and angry at the system, and everything that's going on in Western society that they want to vent out, and you know, where are those of us that that are trying to be so much more humble and loving? We're kind of caught in the middle here, and so I'm still trying to understand where you're standing on this. Maybe it sounds moral. I don't know, but
 
 [01:51:36] Art Bell:  
-Yeah, he made in the beginning maybe he'll want to go back on that one too, an argument that there was a morality to what was done.
+Yeah, he made in the beginning maybe he'll want to go back on that one too, an argument that there was a morality to what was done, yes?
 
 [01:51:44] Douglas Palaschak:  
-Yes, there is a moral issue here, and I don't think you can say this. Caller Leilani talked about evil, and I don't see a whole lot of evil people in the world. I see people who made mistakes. I see Timothy McVeigh, who apparently had very strong moral convictions and was just really upset by Waco, and he's trying to do something for justice, I believe, and I think as a society, maybe we ought to try and deal with this.
+There is a moral issue here, and I don't think you can say- This caller Leilani talked about evil, and I don't see a whole lot of evil people in the world. I see people who made mistakes. I see Timothy McVeigh, who apparently had very strong moral convictions and was just really upset by Waco, and he's trying to do something for justice, I believe, and I think as a society, maybe we ought to try and deal with this.
 
 And I see we are where we are now. Let's try and make the future better, and let's try and make something good come out of this. And if we can have something good out of this and not execute Tim McVeigh, all the better.
 

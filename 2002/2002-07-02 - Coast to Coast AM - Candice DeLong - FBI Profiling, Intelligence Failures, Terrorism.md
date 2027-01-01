@@ -1512,7 +1512,7 @@ Art, the first time that I missed it was around 8:30 a.m. Pacific time on 9/11.
 Yeah, I bet.
 
 [02:14:54] Candice DeLong:  
-I just at that point I had been retired 14 months, and when I saw those two towers come down, I just thought, "I just that man. I wish I was back in, and I'd be signing up to go to New York right now." My brother's with the bureau, and he was at Ground Zero doing evidence recovery work, and he can hardly even speak of it. It was so devastating.
+I just at that point I had been retired 14 months, and when I saw those two towers come down, I just thought, "Man, I wish I was back in, and I'd be signing up to go to New York right now." My brother's with the bureau, and he was at Ground Zero doing evidence recovery work, and he can hardly even speak of it. It was so devastating.
 
 [02:15:19] Art Bell:  
 And and and now, I mean, I mean, are you satisfied with what you're doing? You're in the media now, talking about all of this, as opposed to being in the middle of it. How do you feel about it now?

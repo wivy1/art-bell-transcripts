@@ -389,7 +389,7 @@ You know, in '52, they did fly over the White House lawn quite a bit.
 They did actually, yes.
 
 [00:22:04] James Gilliland:  
-And that was very well documented. And you know they were hovering right over the Olympics too, as well. And that's going out over you know all the news agencies there. In Mexico, it's all over the front page. In Mexico, there are hundreds of aircraft flying over Mexico.
+And that was very well documented. And you know they were hovering right over the Olympics too, as well. And that's going out over you know all the news agencies there. In Mexico, it's all over the front page. In Mexico, there are hundreds of craft flying over Mexico.
 
 [00:22:22] Art Bell:  
 I know there are near collisions, even some collisions, I believe, have been reported in Mexico.

@@ -2750,10 +2750,10 @@ Yeah, they're murderers. They're criminals. They're not terrorists.
 Actually, they're mass murderers.
 
 [01:50:46] Caller 22 (Abby):  
-Yes, and insofar as that, I think we should go ahead and prosecute it as you know, hunting down criminals, hunting down organized crime, and then the big solution after that, I think, is commerce. You know, anybody knows. Anybody knows. You know, studying of history that the people who control the money and the real estate control the political system.
+Yes, and insofar as that, I think we should go ahead and prosecute it as you know, hunting down criminals, hunting down organized crime, and then the big solution after that, I think, is commerce. You know, anybody knows. Anybody knows. You know, studying of history that the people who control the money and the real estate control the political system, control the culture.
 
 [01:51:13] Art Bell:  
-Well, look at World War II Germany. Yeah, we rebuilt that after the war. In fact, we have rebuilt most countries we've gone to war with, and then there has been commerce. You're right.
+Well, look at World War II Germany. We rebuilt that after the war. In fact, we have rebuilt most countries we've gone to war with, and then there has been commerce. You're right.
 
 [01:51:25] Caller 22 (Abby):  
 And I really believe that we can buy their private property, and the more private property that we own in the Middle East, the more power we have, the more leverage we have against terrorism. And you know, I'm sure that you know if you have any of those terrorists out there listening to you right now, I just like tell them
@@ -3011,10 +3011,10 @@ Okay, so you're in a fairly big city, probably one of the top 20 in the country.
 Oh yeah, I'm sure that I could be a prime target.
 
 [01:59:53] Caller 25 (Brad):  
-So when a crop duster comes flying over Kansas City and they take out, oh, let's say 100,000 people, you're going to be still waving the peace flag, saying, "Well, we'll just sit back and love these guys, and they'll eventually leave us alone."
+So when a crop duster comes flying over Kansas City and they take out, oh, let's say 100,000 people, you're going to be still waving the peace flag, saying, "Well, we'll just sit back and love these guys, and they'll eventually leave us alone." You have to stop them.
 
-[02:00:05] Caller 24 (Tim):  
-You have this problem. And so, when we go over there and find out whoever we're going to attack, whoever that could be, and attack them, you think that's going to stop these people who are already here in the country?
+[02:00:06] Caller 24 (Tim):  
+And so, when we go over there and find out whoever we're going to attack, whoever that could be, and attack them, you think that's going to stop these people who are already here in the country?
 
 [02:00:14] Caller 25 (Brad):  
 Look, it probably won't stop them.

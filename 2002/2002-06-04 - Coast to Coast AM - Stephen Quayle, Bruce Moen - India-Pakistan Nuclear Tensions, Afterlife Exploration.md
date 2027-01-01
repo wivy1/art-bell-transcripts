@@ -1181,7 +1181,7 @@ And since he'd been a minister, he was given a church, and he explained that thi
 Especially in heaven.
 
 [01:23:23] Bruce Moen:  
-Oh, especially in heaven, no, especially in this heaven, because the rules said that if you weren't married, you had to live in separate homes, and if you lived in the same home, you had to get married. He said, I went to these people, this couple's house, many times to counsel them, to try to get them to change their ways, because I knew if I didn't, I was going to have to perform the casting out ritual. If they continued to break the rules and wouldn't abide by the rules, I was going to have to, as I had taught as a minister, cast them into outer darkness. Um, and he said-
+Oh, especially in heaven, no, especially in this heaven, because the rules said that if you weren't married, you had to live in separate homes, and if you lived in the same home, you had to get married. He said, "I went to these people, this couple's house, many times to counsel them, to try to get them to change their ways, because I knew if I didn't, I was going to have to perform the casting out ritual. If they continued to break the rules and wouldn't abide by the rules, I was going to have to, as I had taught as a minister, cast them into outer darkness." Um, and he said-
 
 [01:23:57] Art Bell:  
 Wow! So you can be thrown out of heaven, then?

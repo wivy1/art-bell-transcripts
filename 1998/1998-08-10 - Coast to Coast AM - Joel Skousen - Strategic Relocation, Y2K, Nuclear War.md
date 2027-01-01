@@ -434,7 +434,7 @@ I did. Associated Press says one more thing. A test simulating trading on Wall S
 And they also did not test random interaction with other security firms. They tested a predictable reaction. So it was it's far from clear that the stock market is compliant. In fact, I'm sure Gary is right that it is not going to be compliant. So there will, I'm sure, be some you know shutdown of the markets.
 
 [00:38:10] Art Bell:  
-Okay, this I buy the social problems that will follow, I buy. But and you know what, I even probably buy what you've been saying about Russia. But what you have said in essence is that President Clinton is a puppet whose strings are being yanked by the one world order crowd, which wants a war between Russia and the U.S. You're saying President Clinton has signed a document saying that the U.S. would absorb a first strike in the interest of peace. I find that not believable. I mean, a president would sign something that would say we would absorb the whole idea of a nuclear deterrent is that if we detect you launching, we're going to launch, and everybody's going to die. Mutual assured destruction, I believe it was called. And you're saying that's all out the window. The president has signed a document saying we would absorb a first strike.
+Okay, this I buy the social problems that will follow, I buy. But and you know what, I even probably buy what you've been saying about Russia. But what you have said in essence is that President Clinton is a puppet whose strings are being yanked by the one world order crowd, which wants a war between Russia and the U.S. You're saying President Clinton has signed a document saying that the U.S. would absorb a first strike in the interest of peace. I find that not believable. I mean, a president would sign something that would say we would absorb- The whole idea of a nuclear deterrent is that if we detect you launching, we're going to launch, and everybody's going to die. Mutual assured destruction, I believe it was called. And you're saying that's all out the window: the president has signed a document saying we would absorb a first strike.
 
 [00:39:18] Joel Skousen:  
 That's right. It occurred on December 10th when it was publicly announced, and the document was signed a few days before, and announced on National Public Radio. It's in their transcripts.
@@ -1469,7 +1469,13 @@ That is correct.
 All that he's done. I'm no fan of President Clinton. I mean, by a long shot. But all he's really done is make things safer because those submarines that won't be destroyed are a very credible and effective second strike capability.
 
 [01:43:39] Art Bell:  
-No, but okay. But wait a minute now. If we actually allow a first strike to hit us, Joel, I understand that we can't stop it. But if we were a lot to allow a first strike to hit before we retaliated, there's every possibility that the communication centers that are able to talk to our submarines would be destroyed. And you and in fact, our submarines no longer are autonomous. They don't have the authority to launch, short of a direct communication from the president.
+No, but okay. But wait a minute now. If we actually allow a first strike to hit us, Joel-
+
+[01:43:47] Caller 8:  
+We can't stop it from hitting us.
+
+[01:43:48] Art Bell:  
+I understand that. We can't stop it. But if we were a lot to allow a first strike to hit before we retaliated, there's every possibility that the communication centers that are able to talk to our submarines would be destroyed. And you and in fact, our submarines no longer are autonomous. They don't have the authority to launch, short of a direct communication from the president.
 
 [01:44:17] Caller 8:  
 Or from whoever is next on down the chain of command.

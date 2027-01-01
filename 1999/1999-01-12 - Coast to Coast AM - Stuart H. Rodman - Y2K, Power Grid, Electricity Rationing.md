@@ -3101,7 +3101,7 @@ Right?
 You either have to drain it and flush it, or put in stabilizer. They sell it at almost any NAPA store. But for long-term store, you know, like you want to get a 55-gallon drum, you're going to have to dump in a couple gallons of this stuff.
 
 [02:45:14] Art Bell:  
-And that makes it non-malleable.
+And that makes it non-volatile, or less volatile?
 
 [02:45:16] Caller 22:  
 It stabilizes. You know, leave gasoline around, laying around, it turns gooey. I mean, you could, you couldn't, you can't force it through a carburetor. There's no way.

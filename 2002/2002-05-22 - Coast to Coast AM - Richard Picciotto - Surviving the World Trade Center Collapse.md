@@ -251,7 +251,7 @@ And I have one the same. She's my sweetheart. Anyway, I wanted to tell you or ta
 Yeah.
 
 [00:32:34] Caller 5:  
-I said, "Well, I don't know." Well, anyway, as time went by, my mother, and there was my mother, brother, and father, and things. My brother died, and my mother was adamant that I not go overseas, being sole surviving son. Well, after she died, my father signed the papers. I went over with the 5th of 46, hooked up with the Americal Division in '68, '69, and I was on a place up by Kwangnam, Kwangtung Province, and we got overrun. No war stories, but there were only 14 of us. But during the height of everything, I heard my mother's voice as clear as a bell, and that's why I wanted to mention this. About if there are spirits, I heard her voice clear as a bell, saying, "You're going to be all right. Go this way." Wow! And I did. And out of 14, well, I was wounded, but out of 14, I was one of four of them that actually was able to walk off the hill.
+I said, "Well, I don't know." Well, anyway, as time went by, my mother, and there was my mother, brother, and father, and things. My brother died, and my mother was adamant that I not go overseas, being sole surviving son. Well, after she died, my father signed the papers. I went over with the 5th of 46, hooked up with the Americal Division in '68, '69, and I was on a place up by Quang Nam, Quang Tin Province, and we got overran. No war stories, but there were only 14 of us. But during the height of everything, I heard my mother's voice as clear as a bell, and that's why I wanted to mention this. About if there are spirits, I heard her voice clear as a bell, saying, "You're going to be all right. Go this way." Wow! And I did. And out of 14, well, I was wounded, but out of 14, I was one of four of them that actually was able to walk off the hill.
 
 [00:33:42] Art Bell:  
 Yeah, well, that's a war story. All right. Yeah,
@@ -1247,7 +1247,7 @@ In the interior of one of the piles of debris, the stairwell was, you know, rema
 And how much was on top of you?
 
 [01:33:38] Richard Picciotto:  
-There was a lot on top of us, but what happened? Most of the debris spread out, and you know, I don't know if you saw pictures recently of that big excavation. The towers were sitting in the middle of the this big big hall that you know they had a sub plaza and a mall. And when the towers fell, they spread out so the debris, even though you had 100 floors of towers, the debris filled in this big area that they called the bathtub. And you know, I don't know how because it didn't happen in the South Tower, but in the North Tower, just one little area remained standing with debris all over us.
+There was a lot on top of us, but what happened? Most of the debris spread out, and you know, I don't know if you saw pictures recently of that big excavation. The towers were sitting in the middle of the this big big hole that you know they had a sub plaza and a mall. And when the towers fell, they spread out so the debris, even though you had 100 floors of towers, the debris filled in this big area that they called the bathtub. And you know, I don't know how because it didn't happen in the South Tower, but in the North Tower, just one little area remained standing with debris all over us.
 
 [01:34:24] Art Bell:  
 Well, after the eight seconds, I mean, lights out. Sure, it's black, but I'm sure you firemen had light.

@@ -337,7 +337,7 @@ Well, there's always that possibility.
 I mean, and then what? What repercussions could it have on the world? I mean, the world itself wasn't made to have a black hole in the middle of a cave somewhere.
 
 [00:33:56] Art Bell:  
-I'm surprised, frankly, that nobody has yet made a science fiction movie. It's CERN. That's you know the accelerator at CERN. That's where they're going to try and very soon now create a black hole. They think it will be relatively small, and that it will last for some fraction of a second at best, and then sort of disappear. But the possibilities that he talked about, well, we'll know when it happens. You know, CERN suddenly disappears, or some area around it disappears, or everything goes. Then, of course, there won't be questions and inquiries. East of the Rockies, you're on the air.
+I'm surprised, frankly, that nobody has yet made a science fiction movie. It's CERN. That's you know the accelerator at CERN. That's where they're going to try and very soon now create a black hole. They think it will be relatively small, and that it will last for some fraction of a second at best, and then sort of disappear. But the possibilities that he talked about, well, we'll know when it happens. You know, if CERN suddenly disappears, or some area around it disappears, or everything goes, then, of course, there won't be questions and inquiries. East of the Rockies, you're on the air.
 
 [00:34:38] Caller 10:  
 Yes, Art. Yeah, I'm calling from Lincoln, Nebraska, listening on KFAB.

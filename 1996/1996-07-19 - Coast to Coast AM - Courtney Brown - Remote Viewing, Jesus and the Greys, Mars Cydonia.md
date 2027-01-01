@@ -591,7 +591,13 @@ Harvard, it's a little like that.
 What about Emory? Have you run into any?
 
 [01:09:13] Courtney Brown:  
-I've run into no problems with Emory. I don't know how much of it is because of Emory's long-standing commitment to academic freedom, which really is there, or and and how much of it is due to the fact that my book came out after right after John Mack forced Harvard to make that decision. Plow, Plow, Brown. So it was helped by a variety of different.
+I've run into no problems with Emory. I don't know how much of it is because of Emory's long-standing commitment to academic freedom, which really is there, or and and how much of it is due to the fact that my book came out after right after John Mack forced Harvard to make that decision.
+
+[01:09:31] Art Bell:  
+Plowed the ground for you.
+
+[01:09:32] Courtney Brown:  
+So it was helped by a variety of different.
 
 [01:09:33] Art Bell:  
 All right. Let us return now to remote viewing. You were telling us that in order to ensure that there's not a lot of false information flying about in the brains of these viewers, they are assigned targets by numbers. Now, I can't understand that. Okay. How how would a series so make me understand?
@@ -666,10 +672,10 @@ Sure, of course.
 So when you first start it, but I should say this: to start with, we have not had a single person in our institute of 32 that have come through that have not been able to learn it and not been able to do it. Every single one has been able to do it. Can do it. We know how to work this now. We've got all the bugs worked out of this. Secondly, information at the end of training is as good as the military people ever were. But the requirement is that the people at the end of training have a professional monitor, someone to remind them of which procedure comes next, to make sure that no mistakes are made. After the initial week intensive training that we give, we have another course called Farsight Seer, which is the professionalization course, where even that limitation is removed because they become monitors themselves. They become they become experts. They become professionals, and then we even have a teacher training course, and we're actively teaching. We're actively developing a large group of teachers. So the point is that a professional, someone who's gone through the introductory course as well as the professionalization course, those people, and if they do everything that we suggest, especially you know don't do anything and don't do any anything wrong, we do not have a single unexplained missing of a target in the sense that as long as nothing was physically done wrong, like a blunder as might be done in say the introductory parts of training. As long as there's no physical blunder, no gross mistake in the execution of the procedures, which is very rare among professionals. We don't have a single case of anyone completely missing a target. We know how this thing works.
 
 [01:16:04] Art Bell:  
-So you're saying repeatedly,
+So you're saying repeatably, nearly 100% of the time?
 
 [01:16:06] Courtney Brown:  
-Absolutely, 100% of the time. Bottom line,
+Absolutely. Replicability is the bottom line.
 
 [01:16:08] Art Bell:  
 100% of the time.
@@ -1167,7 +1173,7 @@ Having a conversation with somebody else. Now, this woman was a natural psychic,
 Right.
 
 [01:50:23] Courtney Brown:  
-So she had sort of natural abilities, and one of the first instances of its type happened during the session. The woman turned and looked directly at the spot where the American remote viewer was located inside the Kremlin, or inside, you know, in Moscow, and wherever the actual location of the remote viewing person was, the Soviet one. The remote viewer, the U.S. remote viewer in the Pentagon, then reported to the monitor that, with considerable surprise, that he was discovered. That the female actually looked at him after he described who she was, then the monitor said, "Oh, this is a national security breach. We have to retract this immediately." So they ended the session and brought the American remote viewer immediately back into the Pentagon. And then the Soviet woman extended her consciousness out because she was a natural mind. You she didn't need all the elaborate preparatory stages that the American team needed.
+So she had sort of natural abilities, and one of the first instances of its type happened during the session. The woman turned and looked directly at the spot where the American remote viewer was located inside the Kremlin, or inside, you know, in Moscow, and wherever the actual location of the remote viewing person was, the Soviet one. The remote viewer, the U.S. remote viewer in the Pentagon, then reported to the monitor that, with considerable surprise, that he was discovered. That the female actually looked at him after he described who she was, then the monitor said, "Oh, this is a national security breach. We have to retract this immediately." So they ended the session and brought the American remote viewer immediately back into the Pentagon. And then the Soviet woman extended her consciousness out because she was a natural, mind you. She didn't need all the elaborate preparatory stages that the American team needed.
 
 [01:51:22] Art Bell:  
 Came right back at us.

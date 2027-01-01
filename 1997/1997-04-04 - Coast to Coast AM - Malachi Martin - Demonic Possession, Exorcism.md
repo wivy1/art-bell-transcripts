@@ -287,7 +287,7 @@ Since 1970.
 800%.
 
 [00:25:22] Malachi Martin:  
-And then we have new phenomena that we never met that time. For instance, we now have a series of twenty-somethings and thirty-somethings, mainly men, but some women, but mainly young men, successful men in brokerage, in medicine, in science, in architecture, in politics, who come and say, "Look, Father, I wanted such and such a thing. I wanted a job. I wanted a salary. I wanted a position in this university. I wanted that lady, that woman." And I, finally, in my desperation, I made a pact with the devil, and I got what I wanted. But now he won't let me go. Please help me. We never had that before. That's a very new phenomenon, and they're all twenty-somethings and thirty-somethings.
+And then we have new phenomena that we never met that time. For instance, we now have a series of twenty-somethings and thirty-somethings, mainly men, but some women, but mainly young men, successful men in brokerage, in medicine, in science, in architecture, in politics, who come and say, "Look, Father, I wanted such and such a thing. I wanted a job. I wanted a salary. I wanted a position in this university. I wanted that lady, that woman. And I, finally, in my desperation, I made a pact with the devil, and I got what I wanted. But now he won't let me go. Please help me." We never had that before. That's a very new phenomenon, and they're all twenty-somethings and thirty-somethings.
 
 [00:26:07] Art Bell:  
 Well, maybe we've so. In other words, put simply, we've got a lot more people making bad deals.
@@ -467,19 +467,19 @@ They brought in psychologists who analysed and pointed out to them that they wer
 That's absolutely incredible.
 
 [00:40:11] Malachi Martin:  
-It is, and the psychologists who brought that around have written it up recently in a report and said we are to blame for that. We-
+It is, and the psychologists who brought that around have written it up recently in a report and said, "We are to blame for that. We-"
 
 [00:40:20] Art Bell:  
 To blame?
 
 [00:40:21] Malachi Martin:  
-Yeah, we are to blame because we we we we went in, we treated them in such a way that they were too weak, too uneducated. They fell for what we said as a solution, and they walked away from all religious life.
+Yeah, "We are to blame because we we we we went in, we treated them in such a way that they were too weak, too uninstructed. They fell for what we said as a solution, and they walked away from all religious life."
 
 [00:40:37] Art Bell:  
 That implies that their motivation was not pure; that they were just doing this as a test to see if they could destroy their faith.
 
 [00:40:48] Malachi Martin:  
-That's right. That's right. It does. It does say that these psychologists are very repentant now. They say we destroyed an entire school system. We destroyed an entire way of life, religious way of life, which produced saints and zealous people that did an awful lot of good. So many families, Catholic and non-Catholic, and we didn't know what we were doing. We were experimenting with the human, what they call the human potential. Their arguments was none was you must you must fulfill your total potential, and fulfilling that total potential meant that they laid aside their religious habit and they got married or had dates,
+That's right. That's right. It does. It does say that. These psychologists are very repentant now. They say, "We destroyed an entire school system. We destroyed an entire way of life, religious way of life, which produced saints and zealous people that did an awful lot of good to so many families, Catholic and non-Catholic, and we didn't know what we were doing. We were experimenting with the human-" what they call the human potential. Their arguments with the nuns was, "You must, you must fulfill your total potential," and fulfilling that total potential meant that they laid aside their religious habit and they got married or had dates,
 
 [00:41:27] Art Bell:  
 Sure,

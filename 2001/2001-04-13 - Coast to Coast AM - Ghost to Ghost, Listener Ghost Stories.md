@@ -2170,7 +2170,7 @@ Coming out of the closet.
 Coming out of the closet?
 
 [02:01:07] Caller 26:  
-No, no silhouette.
+Yes. No, no silhouette. Just the darn eyes.
 
 [02:01:08] Art Bell:  
 Ha ha ha! Red eyes coming out of the closet.

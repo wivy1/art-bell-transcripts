@@ -1181,13 +1181,13 @@ Well, I haven't been caught.
 Caught in what way, Richard?
 
 [01:12:10] Caller 1 (Richard Motzer):  
-Well, let's go back to the little press release. I still have the recording off of my answering machine that Jim had called and says I stand corrected on this matter of the flares and that this woman has lied to us at the Air National Guard.
+Well, let's go back to the little press release. I still have the recording off of my message machine that Jim had called and says, "I stand corrected on this matter of the flares," and that this woman has lied to us at the Air National Guard.
 
 [01:12:25] Jim Dilettoso:  
-Oh, didn't say that.
+Oh, didn't say that. Absolutely not.
 
 [01:12:27] Caller 1 (Richard Motzer):  
-Absolutely, I have it on tape.
+I have it on tape.
 
 [01:12:28] Jim Dilettoso:  
 Then play it for us now.
@@ -1208,10 +1208,13 @@ I can't, Jim.
 Listen, go get it.
 
 [01:12:42] Caller 1 (Richard Motzer):  
-Everything is art. Let's do a redo. Now that's not fair, Art. I have to play with this issue.
+Everything is art. Let's do a redo. Now that's not fair, Art. I have hundreds of tapes.
 
-[01:12:47] Jim Dilettoso:  
-Yes, it is there.
+[01:12:45] Jim Dilettoso:  
+Well, let's stay with this issue.
+
+[01:12:47] Art Bell:  
+Yes, it is fair.
 
 [01:12:48] Art Bell:  
 Richard, hold it, hold it, hold it, hold it, hold it, hold it, everybody. Richard, Richard, are you there?

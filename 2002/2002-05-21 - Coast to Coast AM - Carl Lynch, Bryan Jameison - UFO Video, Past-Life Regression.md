@@ -884,7 +884,7 @@ That's right.
 You know, I've talked to them, and it's just like as I am heterosexual and just love women, they have the exact same opposite feeling for the same sex. And so, is that? Do you think it's that big a factor?
 
 [01:00:43] Bryan Jameison:  
-I think it's tremendous factor. I was going to say before, you know, where the, you know, the question is why would somebody choose to be homosexual before they incarnate? Now these decisions are made before they incarnate, not after. All right. So that's made in soul choice before they ever draw their first breath.
+I think it's tremendous factor. I was going to say before, you know, where the, you know, the question is why would somebody choose to be homosexual before they incarnate? Now these decisions are made before they incarnate, not after. All right. So that's made in soul choice before they ever draw their first breath. What I've found, anyway.
 
 [01:01:00] Art Bell:  
 In soul choice. What do you mean in soul choice?
@@ -1697,7 +1697,13 @@ And that they don't have any conscious memory.
 They don't. It just goes right into subconscious.
 
 [01:41:35] Art Bell:  
-But it must be in a more upfront place because you're suggesting there's. You told them bury it. You told them bury it, but you said, even though you told them to bury it, they might not, or it might be.
+But it must be in a more upfront place because you're suggesting there's-
+
+[01:41:41] Bryan Jameison:  
+No, you told them, "Bury it."
+
+[01:41:43] Art Bell:  
+You told them, "Bury it," but you said, even though you told them to bury it, they might not, or it might be.
 
 [01:41:50] Bryan Jameison:  
 And it can affect them.

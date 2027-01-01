@@ -755,7 +755,13 @@ On the other hand, if you wanted to spray the American people or the British peo
 I will. Let's just, if we can stay with this contrail for just a second, some of the critics, I do appreciate hard questions in particular. Again, I must remind your listeners that the chemtrails we are referring to, or the odd contrails, are formed in X patterns, which are quite unusual. Commercial aircraft do not cross each other's flight paths. It is illegal and very dangerous. They are formed in grid patterns over hours. Commercial aircraft do not do this. Military refueling aircraft do not refuel fighters in this manner.
 
 [01:15:16] Art Bell:  
-No, wait a minute. Wait a minute. Hold it. Hold it. Let me interrupt you.
+No, wait a minute.
+
+[01:15:16] William Thomas:  
+We're seeing very odd flight patterns.
+
+[01:15:17] Art Bell:  
+Wait a minute. Hold it. Hold it. Let me interrupt you.
 
 [01:15:20] William Thomas:  
 Please.

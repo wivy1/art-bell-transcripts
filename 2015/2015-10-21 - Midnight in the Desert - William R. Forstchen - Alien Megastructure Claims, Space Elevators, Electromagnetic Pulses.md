@@ -791,7 +791,7 @@ Yes. That for me, researching it, figuring it out, talking to people at NASA, an
 Have you had any discussions with anybody from NASA about this whole idea?
 
 [01:06:59] William R. Forstchen:  
-That was the beauty of the project. My publisher, W. Tor. Forge, I think one of the greatest publishers out there, Tom Doherty, had been talking with NASA for years, and his premise was brilliant. In that, back in the '50s and the '60s, NASA had a whole legion of cheerleaders,
+That was the beauty of the project. My publisher, Tor/Forge, I think one of the greatest publishers out there, Tom Doherty, had been talking with NASA for years, and his premise was brilliant. In that, back in the '50s and the '60s, NASA had a whole legion of cheerleaders,
 
 [01:07:20] Art Bell:  
 Mm-hmm.

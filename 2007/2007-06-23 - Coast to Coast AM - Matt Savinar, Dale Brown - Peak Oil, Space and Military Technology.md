@@ -560,7 +560,7 @@ Well, it's you have to deal with the guy organizing the coup, and he's a he's an
 Oh yes,
 
 [00:47:07] Dale Brown:  
-General Bushehzi, who's who was who actually tried to close off the Persian Gulf and actually tried to take on a American aircraft carrier battle group. He's a well-known nemesis to the United States Air Force and to Patrick McLanahan. They've tangled several times before.
+General Buzhazi, who's who was who actually tried to close off the Persian Gulf and actually tried to take on a American aircraft carrier battle group. He's a well-known nemesis to the United States Air Force and to Patrick McLanahan. They've tangled several times before.
 
 [00:47:29] Art Bell:  
 Yes.

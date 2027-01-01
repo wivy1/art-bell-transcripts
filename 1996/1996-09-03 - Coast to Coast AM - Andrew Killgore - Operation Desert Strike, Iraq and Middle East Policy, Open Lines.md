@@ -593,7 +593,7 @@ What what way he's leaning, and that's the way they're going to say they lean. P
 It's true.
 
 [00:54:30] Andrew Killgore:  
-He's he's a he's a he is a very serious killer. I've talked to Iraqis. He's a an Iraqi fellow down in Qatar when I was ambassador there. Said I've got a video which I'll show you if you want to see it, of a meeting of the bot of the ruling group in Baghdad. This is when the war was going on between Iraq and Iran, and the Iranians were saying, "Well, if Saddam Hussein would step aside, maybe we could come to we could make peace." And Saddam Hussein said to this group, "You know, maybe there's something to that." And the minister of health and maybe another couple ministers said, "Well, you know, that's an idea worth considering." Well, pun, Saddam Hussein, according to this man, I didn't see the video myself, pulled out a gun and shot them both dead.
+He's he's a he's a he is a very serious killer. I've talked to Iraqis. He's a- an Iraqi fellow down in Qatar, when I was ambassador there, said, "I've got a video which I'll show you if you want to see it, of a meeting of the Ba'ath- of the ruling group in Baghdad." This is when the war was going on between Iraq and Iran, and the Iranians were saying, "Well, if Saddam Hussein would step aside, maybe we could come to we could make peace." And Saddam Hussein said to this group, "You know, maybe there's something to that." And the minister of health and maybe another couple ministers said, "Well, you know, that's an idea worth considering." Well, pun, Saddam Hussein, according to this man, I didn't see the video myself, pulled out a gun and shot them both dead.
 
 [00:55:24] Art Bell:  
 Yes.
