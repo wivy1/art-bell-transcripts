@@ -1629,7 +1629,7 @@ Hello.
 Hey, I wanted to explain what's the big problem in our country, and I want to commend you on how you defended the Bible. That was your Holy Spirit really coming out of you.
 
 [01:20:50] Art Bell:  
-No, look, it is.
+No, look, it is not.
 
 [01:20:50] Caller 24 (Italian Stallion):  
 I've never heard you.

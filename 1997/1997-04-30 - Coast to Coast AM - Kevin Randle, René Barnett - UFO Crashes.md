@@ -1288,10 +1288,10 @@ Everywhere, huh?
 With any luck at all.
 
 [01:39:08] Art Bell:  
-All right. Here's a question for you. When talking with someone who has worked at a place like Area 51 or other highly sensitive sites, there seems to be one common thread. The first thing the person says is, "Look, I signed a National Security Act, and I could go to prison for even talking about what I did or saw." Is Kevin aware of anybody, anybody who has ever been put in prison or claims to have been put in prison because they violated that act in relation to UFOs?
+All right. Here's a question for you. When talking with someone who has worked at a place like Area 51 or other highly sensitive sites, there seems to be one common thread. The first thing the person says is, "Look, I signed a National Security Act, and I could go to prison for even talking about what I did or saw." Is Kevin aware of anybody, anybody who has ever been put in prison or claims to have been put in prison because they violated that act?
 
-[01:39:42] Kevin Randle:  
-No. And I think most of the time there's a limit on how long you have to remain silent, and the longest I've heard is is 15 years that after they've been released from whatever service they were in, whatever they were doing, 15 years is longest, and it's for people that dealt with extremely sensitive materials. Which is not to say that there aren't people who, in special circumstances, aren't obligated to keep the secret for a much longer period of time. But standard, it's 7 years or 10 years or 12 years-
+[01:39:40] Kevin Randle:  
+In relation to UFOs, no. And I think most of the time there's a limit on how long you have to remain silent, and the longest I've heard is is 15 years that after they've been released from whatever service they were in, whatever they were doing, 15 years is longest, and it's for people that dealt with extremely sensitive materials. Which is not to say that there aren't people who, in special circumstances, aren't obligated to keep the secret for a much longer period of time. But standard, it's 7 years or 10 years or 12 years-
 
 [01:40:18] Art Bell:  
 Mm-hmm.
