@@ -1126,7 +1126,7 @@ Yeah. Okay, but in your conversations with some of the aliens, have you actually
 Yes, I have. I, you know, I've asked them. You know, which group is doing that, and that has a lot to do with the low level.
 
 [02:06:18] Art Bell:  
-And they tell you our own government is doing the mutilations.
+And they tell you our own government is doing the mutilations?
 
 [02:06:22] James Gilliland:  
 It's kind of a combination thing going on.
@@ -1150,7 +1150,7 @@ Hello. First, I - you started the show with saying that SETI had had contacts th
 I sure did.
 
 [02:06:47] Caller 7:  
-That had been denied, and that nobody in and I know the program's gotten so good that and you've not. I would love to hear more about that. I would love to hear really a descriptive about that and upon the of your guest five times I've seen for Mr. Gilliland what I would describe as - as you said if you want to see it go out and look up most people in bedroom communities they sleep all night they don't they say I would give my right arm as the guest, or as the fast blast caller said, I would give my right arm to see it. But they don't do it. They don't go out five times in my life. What I've seen is the same thing. I've seen what appears to be not a star, but a dim planet that is almost in geosynchronous orbit that at one point decides it's going to take off.
+That had been denied, and that nobody in and I know the program's gotten so good that and you've not. I would love to hear more about that. I would love to hear really a descriptive about that and upon the of your guest five times I've seen for Mr. Gilliland what I would describe as - as you said if you want to see it go out and look up most people in bedroom communities they sleep all night they don't they say I would give my right arm as the guest, or as the fast blast caller said, I would give my right arm to see it. But they don't do it. They don't go out. Five times in my life, what I've seen is the same thing. I've seen what appears to be not a star, but a dim planet that is almost in geosynchronous orbit that at one point decides it's going to take off.
 
 [02:08:01] Art Bell:  
 Okay. Well, as the now famous or is it infamous show said, "Seeing is believing," and I have also seen. And once you have seen, it changes your life. And obviously, James, your life has been truly changed. Yeah, going back for a second to this CSETI announcement, Steven Greer is saying that SETI has received signals. Now, that's a - it's a very significant announcement. There's no question about it. Do you want to have any further reaction to it? I'll read this again tomorrow night for those who didn't catch it. But it certainly is a significant announcement. First of all, have you talked to Steven Greer about this at all? I haven't. If I could get Steve Greer tomorrow night early, please, the gods of guests or whoever, get me Steven Greer, and we'll see what we can find out. In the meantime, do you know any more?

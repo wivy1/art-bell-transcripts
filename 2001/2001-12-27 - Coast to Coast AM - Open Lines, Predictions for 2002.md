@@ -2992,7 +2992,7 @@ I'm northbound in California.
 Okay.
 
 [02:42:30] Caller 40 (Northbound Bob):  
-California, Ventura, California.
+Coming up to Madera, California.
 
 [02:42:32] Art Bell:  
 Yes.

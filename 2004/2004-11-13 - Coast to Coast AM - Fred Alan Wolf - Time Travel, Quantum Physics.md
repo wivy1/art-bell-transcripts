@@ -385,7 +385,7 @@ Yeah, either you know there's a comet going by, or you know the planets are in a
 When what?
 
 [00:41:22] Caller 8 (Scotty):  
-When events in say like 9/11, when 9/11 happened, or comets ever happened to be just before it.
+When events in say like 9/11, when 9/11 happened, there were comets that were happening to be just before it.
 
 [00:41:30] Art Bell:  
 Oh, oh, well, listen, American natives thought, and a lot of people continue to think to this day and age that comets foretell something about to occur. It's absolutely true. Certainly is true that the passage of a comet, a comet, rather, even a close passage, foretells an event that's about to happen. On the other hand, I don't know if I you know if I really believe that that's true or not. There are a lot of comets up there that take a passage, a swing. Some of them between the sun and the earth, some very close. And whether actually there has been one at every major event as you track back through history or not, I suppose you can try and sort of prove it all in reverse and go back through events and find. Say, well, look, that was there, and so the following must be true. I don't know. One thing I do know: this is not the age of Aquarius, nor even close. It would have been nice, huh? That age had come, and there really had been peace and no more war.

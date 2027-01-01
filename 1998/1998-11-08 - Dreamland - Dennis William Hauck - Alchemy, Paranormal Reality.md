@@ -336,7 +336,7 @@ Mm-hmm.
 Have you run into anybody that you consider to be the real McCoy, a genuine psychic, somebody you would cite as the real McCoy?
 
 [00:27:35] Dennis William Hauck:  
-The people I've worked with on those cases, I think that Peter James is genuine. He's the Los Angeles psychic. Echo Bodine from Minneapolis, James Van Praagh, Sylvia Browne. I think that there's many genuine psychics, and when we go into a place with them, the information that they get (the ghosts and the spirits that they're seeing, however they're interpreting this energy) seems to be genuine because I can use my instruments and go to where they're pointing and pick up things.
+The people I've worked with on ghost cases, I think that Peter James is genuine. He's the Los Angeles psychic. Echo Bodine from Minneapolis, James Van Praagh, Sylvia Browne. I think that there's many genuine psychics, and when we go into a place with them, the information that they get (the ghosts and the spirits that they're seeing, however they're interpreting this energy) seems to be genuine because I can use my instruments and go to where they're pointing and pick up things.
 
 [00:28:07] Art Bell:  
 Mm-hmm.

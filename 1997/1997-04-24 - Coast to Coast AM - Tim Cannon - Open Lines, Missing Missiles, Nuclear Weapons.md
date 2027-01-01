@@ -4299,7 +4299,7 @@ But no,
 I bet he wouldn't mean it though.
 
 [02:32:00] Art Bell:  
-Well, you always never knew about George Bush.
+Well, you always never knew about George Bush. That was the problem with the guy.
 
 [02:32:03] Caller 52 (Tootie):  
 Oh, I did. I did. Always knew about him.

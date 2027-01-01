@@ -1166,7 +1166,13 @@ Fine.
 Yes. Who do you go to?
 
 [01:12:22] Lloyd Pye:  
-I took it to a number of anthropologists in different aspects of cranial physiology, asking them what what kind of deformity would look like this, and what at first they would tell me, "Oh, well, it's hydrocephaly with cradle boarding, or it's trisomy eighteen with cradle boarding, or it's Apert's with cradle boarding."
+I took it to a number of-
+
+[01:12:23] Art Bell:  
+Anthropologists?
+
+[01:12:23] Lloyd Pye:  
+Experts in different aspects of cranial physiology, asking them what what kind of deformity would look like this, and what at first they would tell me, "Oh, well, it's hydrocephaly with cradle boarding, or it's trisomy eighteen with cradle boarding, or it's Apert's with cradle boarding."
 
 [01:12:43] Art Bell:  
 I don't know what all-

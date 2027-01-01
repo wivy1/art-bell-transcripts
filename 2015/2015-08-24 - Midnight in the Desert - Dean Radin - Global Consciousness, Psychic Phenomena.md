@@ -1524,7 +1524,13 @@ Because there's a lot of liquid. They have cerebrospinal fluid that has pushed t
 Right.
 
 [01:54:47] Dean Radin:  
-And yet they still have a normal IQ, and other than a headache, they function. So, normal.
+And yet they still have a normal IQ, and other than a headache,
+
+[01:54:51] Art Bell:  
+They function. So…
+
+[01:54:51] Dean Radin:  
+they’re… seem perfectly normal.
 
 [01:54:52] Art Bell:  
 That's right. Actually, people have had half their brains removed and continue to function.

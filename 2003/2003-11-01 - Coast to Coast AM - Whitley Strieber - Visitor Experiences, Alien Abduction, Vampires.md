@@ -1364,7 +1364,19 @@ No, you couldn't have dreamed that one up. You couldn't have.
 So it had to have physically happened. They took semen, and they take eggs, and they take semen. They do this routinely. I have got thousands of letters about this from people all over the world. Budd Hopkins and David Jacobs have been studying this for years. John Mack, this is what happens. It happened to me. This is real. It is not in our heads. It is not some kind of temporal lobe epilepsy. It is not an imaginal experience or imaginary. It is certainly no lie. It is real. Now that's where I am right now.
 
 [01:23:37] Art Bell:  
-Were you when you heard this? Were you surprised? I mean, obviously, when I put this all together, at some point in the past, you had heard these tapes previously, years ago,
+Were you when you heard this? Were you surprised? I mean, obviously-
+
+[01:23:42] Whitley Strieber:  
+When I put this all together?
+
+[01:23:43] Art Bell:  
+Yeah, at some point in the past-
+
+[01:23:44] Whitley Strieber:  
+I was appalled.
+
+[01:23:45] Art Bell:  
+You had heard these tapes previously, years ago,
 
 [01:23:47] Whitley Strieber:  
 Years ago. But I never, I didn't know anything about this thing, this device, at all. I didn't know any. I didn't know if such a thing could exist, and yet it does exist, and it's a device that is used. It's actually it's used in animal husbandry and in cases where people have, you know, in fertility clinics.
@@ -2006,7 +2018,13 @@ Oh,
 And it's complicated because it has to do with my early life, and there is a connection of some kind, and no question in my mind whatsoever about that. But I don't think that it was them that night. No, I don't think so.
 
 [02:07:46] Art Bell:  
-That's what I meant. That anything you saw or experienced reminded you of anything at all earthly.
+That's what I meant. That anything-
+
+[02:07:48] Whitley Strieber:  
+Not that night.
+
+[02:07:49] Art Bell:  
+You saw or experienced reminded you of anything at all earthly.
 
 [02:07:53] Whitley Strieber:  
 Well, I mean, I just said it seemed like it was in a tent.

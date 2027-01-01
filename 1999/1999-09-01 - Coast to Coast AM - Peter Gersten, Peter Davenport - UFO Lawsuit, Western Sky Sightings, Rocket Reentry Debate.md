@@ -1040,7 +1040,7 @@ Now, in addition to that, we just took a report not 10 minutes ago from a gentle
 Uh-huh.
 
 [01:15:59] Peter Davenport:  
-And he said that as late as midnight tonight, they were launching aircraft out of that area, and they were trying to get aircraft. He reported to me launched out of Kingsley Field.
+And he said that as late as midnight tonight, they were launching aircraft out of that area, and they were trying to get aircraft, he reported to me, launched out of Kingsley Field.
 
 [01:16:11] Art Bell:  
 Really?

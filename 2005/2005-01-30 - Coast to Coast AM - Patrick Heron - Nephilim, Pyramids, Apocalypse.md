@@ -293,7 +293,7 @@ Well, it's a small fan club we have here in the community, and we were we have s
 Mini dome, yes.
 
 [00:33:39] Caller 6:  
-It's like a protective covering. I haven't had an ad run until now on the radio, but it's a thing that we have. We make our own, and we also make suits. They protect you from any kind of frequency. They're spectrum suits. They protect you from any kind of energy. And we have one for you and Ramona, and even a mini kennel for your cat.
+It's like a protective covering. I haven't heard an ad run on it until now on the radio, but it's a thing that we have. We make our own, and we also make suits. They protect you from any kind of frequency. They're spectrum suits. They protect you from any kind of energy. And we have one for you and Ramona, and even a mini kennel for your cat.
 
 [00:33:58] Art Bell:  
 Nah.
@@ -1328,7 +1328,7 @@ Yes, Patrick, it's refreshing to hear another fellow believer on the radio. And 
 It didn't sound like it, but maybe it is. The rapture is a modern myth, or is it, Patrick? Is there going to be a rapture? Is there going to be the great sucking sound that takes all the true believers up before all of this begins to happen, thus avoiding all of it?
 
 [02:18:09] Patrick Heron:  
-Yes, that is to take it out of here. And I know some Christians teach that we have to go through the tribulation and that we have to suffer terrible persecution and all that. But that contradicts what's written in Romans and in Thessalonians and also in John 14, where it says specifically that we who believe are saved from the wrath to come. End of story. Now, people who say that we are go through it, they must know more than Paul knows, and what the Word of God says. We're saved from the wrath to come. You will remember, by the way, Art. You remember that great expression, "In my father's house are many mansions."
+Yes, that is the ticket out of here. And I know some Christians teach that we have to go through the tribulation and that we have to suffer terrible persecution and all that. But that contradicts what's written in Romans and in Thessalonians and also in John 14, where it says specifically that we who believe are saved from the wrath to come. End of story. Now, people who say that we are go through it, they must know more than Paul knows, and what the Word of God says. We're saved from the wrath to come. You will remember, by the way, Art. You remember that great expression, "In my father's house are many mansions."
 
 [02:18:42] Art Bell:  
 Yes.
@@ -1898,7 +1898,7 @@ Well, I'm saying that the one with the power and the authority of this world, an
 I see people. People do evil, but I don't believe-
 
 [02:50:36] Patrick Heron:  
-Hold on, and the one that we're told in Hebrews with the power of death is Satan, the devil. He's the one who causes tsunamis, the earthquakes, the famines, the disease. Jesus Christ went around healing people and feeding them, not killing them.
+Hold on, and the one that we're told in Hebrews with the power of death is Satan, the devil. He's the one who caused the tsunamis, the earthquakes, the famines, the disease. Jesus Christ went around healing people and feeding them, not killing them.
 
 [02:50:50] Caller 18 (Leah):  
 Oh well, then why does he let a devil? If that is true, then why is he letting this devil or whoever you think it is do these horrible things?

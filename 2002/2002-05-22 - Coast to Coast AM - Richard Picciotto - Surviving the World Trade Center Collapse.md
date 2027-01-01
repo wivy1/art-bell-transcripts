@@ -647,7 +647,7 @@ No, probably not. Probably not. They, you know, they're in their office. All of 
 And then, people on other floors would they have thought you suppose earthquake or bomb? You know, since one went off before, maybe they would have thought bomb.
 
 [00:55:01] Richard Picciotto:  
-Yeah, I think people in the World Trade Center were too into a bomb being there because of '93. And then that's what happened too. When the plane hit the North Tower, people immediately in the South Tower started evacuating. At one point, they say, you know, it's before I was out there. Some building personnel told the people in the South Tower that it was okay, that it was okay, you know, to stay because the emergency was in the North Tower.
+Yeah, I think people in the World Trade Center were attuned to a bomb being there because of '93. And then that's what happened too. When the plane hit the North Tower, people immediately in the South Tower started evacuating. At one point, they say, you know, it's before I was out there. Some building personnel told the people in the South Tower that it was okay, that it was okay, you know, to stay because the emergency was in the North Tower.
 
 [00:55:32] Art Bell:  
 Do you know that to be a true story?

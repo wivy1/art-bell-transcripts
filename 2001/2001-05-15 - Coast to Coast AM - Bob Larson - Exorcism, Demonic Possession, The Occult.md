@@ -2213,7 +2213,7 @@ Yeah. I call. I sent you. Basically, we investigated. I was in for about what at
 What kind of program was that? Can you tell me?
 
 [02:36:37] Caller 15:  
-Government related. That's about as far as I can get into it. No exact name per se. We were all under classifications. I was under an administrative. Force-wise. I was under a 702 classification, but we were branched off into these departments.
+Government related. That's about as far as I can get into it. No exact name per se. We were all under classifications. I was under an administrative- Air Force-wise, I was under a 702 classification, but we were branched off into these departments.
 
 [02:36:51] Art Bell:  
 Really?

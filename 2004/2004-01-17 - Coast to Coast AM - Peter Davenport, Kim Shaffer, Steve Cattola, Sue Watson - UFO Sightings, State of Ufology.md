@@ -2065,7 +2065,13 @@ Yeah.
 But NORAD out there. You know they track all of the space junk. And if anything come in here from outside the atmosphere and everything, I'm sure it would be picked up on that.
 
 [02:42:40] Art Bell:  
-Well, maybe we'd never hear about it. Maybe it would, and maybe it wouldn't. We have aircraft ourselves, capable of evading most radar, and so you have to imagine that you know a civilization that could get here from there. And that reminds me of something that I meant to come back to after a break, and that was the law of physics, the laws of physics. The gentleman was basically suggesting they can't be here because the laws of physics say that. You know, we have light speed, and you can't go faster than light speed. And if you can't do that, you can't be here from there. That's what he was saying, Peter.
+Well, maybe-
+
+[02:42:41] Caller 8:  
+Possibly we'd never hear about it.
+
+[02:42:42] Art Bell:  
+Maybe it would, and maybe it wouldn't. We have aircraft ourselves, capable of evading most radar, and so you have to imagine that you know a civilization that could get here from there. And that reminds me of something that I meant to come back to after a break, and that was the law of physics, the laws of physics. The gentleman was basically suggesting they can't be here because the laws of physics say that. You know, we have light speed, and you can't go faster than light speed. And if you can't do that, you can't be here from there. That's what he was saying, Peter.
 
 [02:43:20] Peter Davenport:  
 Yeah.

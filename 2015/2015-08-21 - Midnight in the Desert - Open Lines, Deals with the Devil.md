@@ -1952,10 +1952,16 @@ You haven't made a deal with the devil, have you?
 No, I've no made any deals with the devil. I wouldn't do that.
 
 [01:15:22] Art Bell:  
-I've talked to so many people today. Have you? Have you heard them? These people that made the deal?
+I've talked to so many people today.
+
+[01:15:23] Caller 19 (Raymond):  
+I think people that do deals with the devil are stupid.
+
+[01:15:24] Art Bell:  
+Have you? Have you heard them? These people that made the deal?
 
 [01:15:30] Caller 19 (Raymond):  
-Nah, they don't really know any people that have said to me again. I want to make a deal with the devil. Like
+Nah, I dinnae really know any people that have said to me, like, ken, "I want to make a deal with the devil," like.
 
 [01:15:35] Art Bell:  
 Yes, well, many, many, many. I mean, this phone line hasn't stopped. I've only got one phone line for people who have made deals with the devil, and it's ringing off the hook.

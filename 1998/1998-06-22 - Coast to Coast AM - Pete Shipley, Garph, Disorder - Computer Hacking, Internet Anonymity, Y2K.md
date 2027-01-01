@@ -4639,8 +4639,8 @@ Yes. Okay. BSD. Any Unix. But the hardware in the Mac. I mean, like the previous
 [03:49:10] Art Bell:  
 All right, but we're going to
 
-[03:49:11] Caller 32 (Kevin):  
-PCs are rather is rather bad hardware.
+[03:49:11] Garph:  
+I agree. PCs are rather- is rather bad hardware.
 
 [03:49:15] Art Bell:  
 Really. This will descend though into a Ford Chevy argument that will never end. First-time caller line. You're on the air with the group. Hello.

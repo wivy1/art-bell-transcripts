@@ -1956,7 +1956,7 @@ I think private enterprise has a huge stake in educating the workforce because y
 But Howard
 
 [02:31:52] Howard Rheingold:  
-Henry-
+Henry Ford-
 
 [02:31:52] Art Bell:  
 Private enterprise for the most part doesn't look past the next quarter in America. They don't look past the next quarter. In fact, people's jobs are coming and going about the next quarter.

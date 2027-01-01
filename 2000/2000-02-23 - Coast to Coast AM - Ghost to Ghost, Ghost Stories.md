@@ -1380,7 +1380,7 @@ I come to that same graveyard, and I'm sitting around. I drive up there, and thi
 For sure.
 
 [01:16:52] Caller 1 (Dean):  
-And I'm looking around, and I finally go up to the gas station of the Texaco on the corner, and I said, sir, they're just out of here. I said, yes. I said I'm dying, but you know, I said, is there any? I met a girl here. I said, in fact, I left for this graveyard and disappeared. Yes. This is really kind of getting me, you know, strange. Is there somewhere like a Chamber of Commerce or somewhere I can leave a note or something like that? I said, hey, you know, clarity if you ever happen to that kind of thing, you know, yes, just a shot in the dark.
+And I'm looking around, and I finally go up to the gas station of the Texaco on the corner, and I said, sir, they're just out of here. I said, yes. I said I'm dying, but you know, I said, is there any? I met a girl here. I said, in fact, I left her at this graveyard and disappeared. Yes. This is really kind of getting me, you know, strange. Is there somewhere like a Chamber of Commerce or somewhere I can leave a note or something like that? I said, hey, you know, clarity if you ever happen to that kind of thing, you know, yes, just a shot in the dark.
 
 [01:17:14] Art Bell:  
 Yep.
@@ -1637,7 +1637,7 @@ And I know this girl didn't know a word of Portuguese. She's, you know. Anyway,
 Yes.
 
 [01:27:56] Caller 12:  
-As soon as he came through the door, this pattern that had repeated itself five or six times changed to a different pattern of another five, six, seven, eight letters, whatever it was, and kept doing that over and over again until he happened to just wander over during the course of his conversation towards the person who was writing down the letters as we called them out. What it had been writing before he came in the room was, "Can you read me in Portuguese?"
+As soon as he came through the door, this pattern that had repeated itself five or six times changed to a different pattern of another five, six, seven, eight letters, whatever it was, and kept doing that over and over again until he happened to just wander over during the course of his conversation towards the person who was writing down the letters as we called them out. What it had been writing before he came in the room was, "Can you read me?" in Portuguese.
 
 [01:28:26] Art Bell:  
 Oh God, really?
@@ -1645,7 +1645,13 @@ Oh God, really?
 You swear this is true.
 
 [01:28:30] Caller 12:  
-This is absolutely true. This is the last time I ever touched a Ouija board.
+This is absolutely true.
+
+[01:28:32] Art Bell:  
+"Can you read me?"
+
+[01:28:32] Caller 12:  
+And this is the last time I ever touched a Ouija board.
 
 [01:28:34] Art Bell:  
 Okay, and then, what about the text?
@@ -1978,7 +1984,7 @@ Yes.
 And he would have helped me view the body too if I'd have wanted to.
 
 [01:41:41] Art Bell:  
-I don't even know if we want to go there because if you'd have said you'd wanted to view the bodies, I wonder if you suddenly would have been cited. Now.
+I don't even know if we want to go there because if you'd have said you'd wanted to view the bodies, I wonder if you suddenly would have been sighted. Now.
 
 [01:41:50] Caller 14:  
 Oh, I don't know. If it ever happens again, I'm going to try it.
@@ -2350,7 +2356,7 @@ Finally, he just had it up and stepped back, and him and his girlfriend got in a
 Uh huh.
 
 [01:54:39] Caller 18:  
-So Henry got mad at him. Chubs is making fun of him and sitting back, and he looks into living room. I've never seen a native person turn as white as I am, and I'm almost next to albino. We're like Chubbs, this room. The living room. What? In the chair. That this boy about maybe 17 years old.
+So Henry got mad at him. Chubs is making fun of him and sitting back, and he looks into living room. I've never seen a native person turn as white as I am, and I'm almost next to albino. We're like, "Chubs, what's wrong?" He goes, "Living room." "What?" In the chair sat this boy about maybe 17 years old.
 
 [01:54:59] Art Bell:  
 Yes.

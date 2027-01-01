@@ -290,7 +290,7 @@ Hi, and it seems like we have so much in common. I'm a technician, ham radio ope
 Congratulations!
 
 [00:33:07] Caller 7 (Michelle):  
-Thank you so much. It's been really fun. I also was in the Air Force as an aerial medical flight tech, and I landed in Clark Air Force Base, which is no longer there. And I loved the Philippines. It's just such a beautiful country, and the people are so nice. But I wanted to know that, ask a question: Is that as a single person, if I were to move to the Philippines as you did, as a single woman? Would it? Well, what I really want to know: Why are you living in a condo as opposed to a home, a house?
+Thank you so much. It's been really fun. I also was in the Air Force as an aeromedical flight tech, and I landed in Clark Air Force Base, which is no longer there. And I loved the Philippines. It's just such a beautiful country, and the people are so nice. But I wanted to know that, ask a question: Is that as a single person, if I were to move to the Philippines as you did, as a single woman? Would it? Well, what I really want to know: Why are you living in a condo as opposed to a home, a house?
 
 [00:33:55] Art Bell:  
 Okay, there are a number of very good answers to that question. One is security, of course. Living in a condominium up on the 19th floor is a very secure place to be. We have guards downstairs. It's a very nice area.

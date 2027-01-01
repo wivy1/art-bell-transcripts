@@ -1050,7 +1050,13 @@ Incredible. I'll have to twist your arm to get you to give us a copy for our mus
 Yes, yes, I have audio tape of that, and incredible. That is a true story, and also, I've heard several others. I mean, I had a caller who said he went to a book signing for Jimmy Carter, and you know how it is. I do anyway. At a book signing, your head is down, and boy, you're just signing one after another after another. And this gentleman said he went up to Jimmy Carter and somehow managed to capture his attention, and said, "Mr. President, you promised you would tell us what you would find out about UFOs when you got into office." And Jimmy Carter just stopped cold, and began. Actually, a tear appeared in his eye, and he looked at this fellow, and without comment, it went on. But in other words, he was extremely emotional at even being asked that question, and so you know, obviously the average person like myself is going to think, "Well, my God, if presidents of the U.S. don't know about this, or it's so secret they if they do know, they cannot talk, then it must be a secret so sovereign, so well kept, hard as that is to believe, that there's almost a government operating outside a government to keep it."
 
 [01:25:18] George Zeiler:  
-You know, I don't know how to respond to that because I don't know that that's a fact. But you know, as a I've been in politics for a long time, and I'm a constitutionalist. I certainly am disturbed that the infringement upon we the people, because the government is supposed to be us, when our own representatives are denied information by the intelligence community, it almost lends itself to questioning what's going on.
+You know, I don't know how to respond to that because I don't know that that's a fact. But you know, as a-
+
+[01:25:27] Art Bell:  
+I don't either.
+
+[01:25:27] George Zeiler:  
+I've been involved in politics for a long time, and I'm a constitutionalist. I certainly am disturbed that the infringement upon we the people, because the government is supposed to be us, when our own representatives are denied information by the intelligence community, it almost lends itself to questioning what's going on.
 
 [01:25:59] Art Bell:  
 Well, I mean that steps easily around what I just said. It's a government operating outside the constitutional guidelines that we all think we have to operate by, even the government, right?
@@ -1268,7 +1274,7 @@ And I tried calling you last night and could not get through. It was yesterday a
 Yes, electrocuted themselves in what fashion?
 
 [01:42:34] Caller 9 (Brooke):  
-Ah, the reporter seemed to say. I was so startled by it that it just blew me away. The reporter seemed to say that they had so much electricity with themselves somehow from being frantic or misguided or disorientated that they electrocuted themselves.
+Ah, the reporter seemed to say. I was so startled by it that it just blew me away. The reporter seemed to say that they had caused so much electricity with themselves somehow from being frantic or misguided or disorientated that they electrocuted themselves.
 
 [01:42:59] Art Bell:  
 Well, well, well. I'm going to have to follow up on that. I don't have a story on it. Somebody, no doubt, will send me one, and I'll get it on the air, sir. We carry.

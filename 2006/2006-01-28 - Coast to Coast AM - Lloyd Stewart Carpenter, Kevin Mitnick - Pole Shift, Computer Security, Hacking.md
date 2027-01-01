@@ -29,7 +29,7 @@ Right.
 Okay. How much do we know scientifically, Lloyd, about how many there may have been in the past?
 
 [00:06:24] Lloyd Stewart Carpenter:  
-There is evidence that the Earth has tipped over on its axis several times. There's two schools of thought. Some people believe that the original, the first time that the poles shifted was like 600,000 years ago. There are other people like Peter Warlow who wrote his book in the 1980s, "The Reversing Earth," and he points out that it has happened every few thousand years. He points out that in the Bible, where it talks about the sun standing still in the sky, that what was really occurring was that the Earth was flipping over on its axis in a very slow method.
+There is evidence that the Earth has tipped over on its axis several times. There's two schools of thought. Some people believe that the original, the first time that the poles shifted was like 600,000 years ago. There are other people like Peter Warlow who wrote his book in the 1980s, "The Reversing Earth," and he points out that it has happened every few thousand years. He points out that in the Bible, where it talks about the sun standing still in the sky, that what was really occurring was that the Earth was flipping over on its axis in a very slow method, a 24-hour period.
 
 [00:07:01] Art Bell:  
 And the people on the Earth would observe the sun virtually standing still.

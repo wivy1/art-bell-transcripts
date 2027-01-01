@@ -132,10 +132,10 @@ Yeah, that's where I'm coming from. I mean,
 Well, you're coming from the right place. You're right.
 
 [00:14:08] Caller 1 (Richard):  
-I mean, the body bags came back like- this is nothing, what's going on, man?
+I mean, the body bags came back like- this is nothing, what's going on in Iraq.
 
 [00:14:12] Art Bell:  
-I hear you. Oh, I know.
+Man, I hear you. Oh, I know.
 
 [00:14:14] Caller 1 (Richard):  
 You know.

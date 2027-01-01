@@ -154,8 +154,8 @@ I mean, there was no feeling of movement. There was nothing unusual about it. An
 [00:31:28] Art Bell:  
 And here's what I guess I want to ask you.
 
-[00:31:32] Whitley Strieber:  
-There was nothing else we could do.
+[00:31:28] Whitley Strieber:  
+And we just sort of looked at each other and went inside. There was nothing else we could do.
 
 [00:31:32] Art Bell:  
 Right. Here's what I want to ask you. Is it possible that you and Anne were involved in a significant, deep conversation about something or another?

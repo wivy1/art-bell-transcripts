@@ -691,7 +691,7 @@ Yeah, I just saw him in the strangest place today on a Canadian talk show.
 Really?
 
 [00:57:42] Caller 9 (Jessie):  
-Yeah.
+Yeah, on *Dini Petty Show* from Toronto.
 
 [00:57:42] Art Bell:  
 You mean the conservative Canadians are beginning to interview remote viewers. What is the world coming to?

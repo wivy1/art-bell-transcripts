@@ -1355,10 +1355,10 @@ That's so hard to swallow. Even when Father Martin used to talk to me about the 
 Oh, I know. And the Bible code on Father Martin said the priest that knew the third secret, Rome, the underworld, had him murdered to stop him talking. That's very specific. And if they're dirty enough to do that, they're dirty enough to lie about what's coming.
 
 [01:12:42] Art Bell:  
-Yeah. Yeah. Sure, they are. I don't know. I almost don't know what to say to all this. It's appalling
+Yeah. Yeah. Sure, they are. I don't know. I almost don't know what to say to all this.
 
 [01:12:50] Kathleen Keating:  
-And it's disgusting that it's taking place. But unfortunately, that is reality, and I think we're going to have to accept reality for what it is, like it or not, ready or not.
+It's appalling, and it's disgusting that it's taking place. But unfortunately, that is reality, and I think we're going to have to accept reality for what it is, like it or not, ready or not.
 
 [01:13:00] Art Bell:  
 And the only thing that any individual can do is pray. That's it.

@@ -1124,10 +1124,10 @@ Yeah, you should. He's a senior design chief architect of the Saturn V engines o
 Yeah, right.
 
 [01:14:12] David Adair:  
-Right. So we get a Blackie
+Right. So we get over to-
 
 [01:14:14] Art Bell:  
-Z nine. We just buzz in.
+Black DC-9. We just buzz in.
 
 [01:14:16] David Adair:  
 Yeah,
@@ -1136,7 +1136,7 @@ Yeah,
 Sure.
 
 [01:14:18] David Adair:  
-Well, I'm 17. They think, yeah, you know, just naive kid here, and I'm just going along with it. I may be 17, but I'm about 45 years old inside. So I'm picking up all these adult innuendos that they're just passing right by me in front of me to one another, and I thought, okay, I'll just be dumb. So anyhow, when he asks, can I see you inside your rocket? I said sure. So he's on one side of the rocket, I'm on the other. I slide open the panels, and he looks down at the engine. When he's looking down, I lean over right in his ear, and I go, "In proportional size, it has 10,000 times the power your F1 Saturn V engines, Doctor Rudolph." Man, he straightens up real fast, and he looks white, and then he gets real angry, and Yeah, who am I? I said I'm just a kid to build rockets in Ohio and I launch him in a cow field, you know. So I never really talked to him. The Air Force people went ahead and we started prepping the thing for launch. So the rocket takes its place on the pad about 12 miles away.
+Well, I'm 17. They think, yeah, you know, just naive kid here, and I'm just going along with it. I may be 17, but I'm about 45 years old inside. So I'm picking up all these adult innuendos that they're just passing right by me in front of me to one another, and I thought, okay, I'll just be dumb. So anyhow, when he asks, can I see you inside your rocket? I said sure. So he's on one side of the rocket, I'm on the other. I slide open the panels, and he looks down at the engine. When he's looking down, I lean over right in his ear, and I go, "In proportional size, it has 10,000 times the power your F1 Saturn V engines, Doctor Rudolph." Man, he straightens up real fast, and he looks white, and then he gets real angry, and he asks, who am I? I said, "I'm just a kid that builds rockets in Ohio and I launch 'em in a cow field," you know. So I never really talked to him. The Air Force people went ahead and we started prepping the thing for launch. So the rocket takes its place on the pad about 12 miles away.
 
 [01:15:18] Art Bell:  
 Yes.
@@ -1406,7 +1406,7 @@ That's almost like a baby twin of it.
 A baby twin, and so they, I now understand why you were at Area 51.
 
 [01:35:33] David Adair:  
-Now you know why they routed my rocket there. Because now they have my rocket and me on that base, and it's not good for the camper right now, because I'm crawled up on top of the thing, and I see what the problem is. Once I get up on top, the engines start walking down it. Which I mean, it's a rush. I mean, you build something that's almost like it, but it's only size of a football. Now you're walking on this, on the same design. Yeah, yes, I mean you just had to be there to appreciate this. But right in the center, see our power flows run like an infinity circle. We build the power flows in an infinity design. That's how I can get a graviton field to stabilize and then hold the containment field. Right where the figure eight crosses each other in the center. A good description somebody once said it's like the eye of the hurricane, and it is. That's where the main core drives are, and this thing had a core breach. It dropped its field, and the alloy of this engine is now exposed to 100 million degrees centigrade. It vaporizes everything. The blast is going outward, but the fail-safe system of this design is when that thing field goes down, it shuts its own power off in a nanosecond in a billionth of a second. So imagine an explosion starting, but it implodes on itself to snuff itself out.
+Now you know why they routed my rocket there. Because now they have my rocket and me on that base, and it's not good for the camper right now, because I'm crawled up on top of the thing, and I see what the problem is. Once I get up on top of the engine, start walking down it, which I mean, it's a rush. I mean, you build something that's almost like it, but it's only size of a football. Now you're walking on this, on the same design. Yeah, yes, I mean you just had to be there to appreciate this. But right in the center, see our power flows run like an infinity circle. We build the power flows in an infinity design. That's how I can get a graviton field to stabilize and then hold the containment field. Right where the figure eight crosses each other in the center. A good description somebody once said it's like the eye of the hurricane, and it is. That's where the main core drives are, and this thing had a core breach. It dropped its field, and the alloy of this engine is now exposed to 100 million degrees centigrade. It vaporizes everything. The blast is going outward, but the fail-safe system of this design is when that thing field goes down, it shuts its own power off in a nanosecond in a billionth of a second. So imagine an explosion starting, but it implodes on itself to snuff itself out.
 
 [01:36:56] Art Bell:  
 So it's like a pulse.
