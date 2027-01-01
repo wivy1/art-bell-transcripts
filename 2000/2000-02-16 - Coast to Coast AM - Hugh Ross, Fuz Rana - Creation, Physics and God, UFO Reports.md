@@ -1172,7 +1172,7 @@ It's really a blessing to speak to everybody tonight. It's really I have to echo
 Yes,
 
 [02:05:13] Caller 6 (Mark):  
-I believe he's a staunch atheist. And I know in the Bible we really can't know God. It says we can't know God without Him revealing Himself to us. But one of His key questions is, "Prove to me God exists." And I'm just wondering how y'all would approach that scientifically, you know, with intelligent design of the universe. But I would think that you would really have to cry out or ask God to reveal Himself to you to get the truth.
+I believe he's a staunch atheist. And I know in the Bible we really can't know God. It says we can't know God without Him revealing Himself to us. But one of his key questions is, "Prove to me God exists." And I'm just wondering how y'all would approach that scientifically, you know, with intelligent design of the universe. But I would think that you would really have to cry out or ask God to reveal Himself to you to get the truth.
 
 [02:05:46] Art Bell:  
 All right, let's ask. I mean, Matthew Alper, the gentleman I referred to, that wrote the book, "The God Part of the Brain," would indeed is indeed a devout atheist and would say, "Prove to me that God exists." To which you would reply?
