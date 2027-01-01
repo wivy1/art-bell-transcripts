@@ -610,7 +610,7 @@ What really strikes me and struck other people is the day we watched television 
 [00:35:32] Caller 7 (Alex):  
 Right, but the thing is that, like Art has said, one does not justify the other. So because he sat home in his television and was watching what was going on in Waco, then he thought, "Aha! I know what will what will redeem the lives of those people. I'll just go to Oklahoma City and blow up this building." And I mean, it just doesn't make sense.
 
-One does not justify the other, nor does one. I mean, it's just unconscionable that we're trying to rationalize these actions this-I mean-I understand that there are other people who think like him out there. I do understand that, but that we're trying to almost condone it, saying, "Well, okay," but by locating these people elsewhere, we can avoid the murders of of innocent people and children. That way, only the culpable parties will be killed.
+One does not justify the other, nor does one. I mean, it's just unconscionable that we're trying to rationalize these actions this-I mean-I understand that there are other people who think like him out there. I do understand that, but that we're trying to almost condone it, saying, "Well, okay, but by locating these people elsewhere, we can avoid the murders of of innocent people and children. That way, only the culpable parties will be killed."
 
 [00:36:21] Art Bell:  
 All right, Douglas. Question for you. Let's say that you represented Mister McVeigh. Let's say the trial ensued, and you either got him off or got him off on some sort of technicality. Would you celebrate that?
@@ -1555,7 +1555,7 @@ Well, he's been a terrorist.
 The government was a terrorist at Waco.
 
 [01:18:15] Caller 22 (Nick):  
-So what he's doing is offsetting that. Why can't we make an example of him that we ain't going to tolerate what he did? If he can do that this action to show that he's not going to tolerate what the government does, why can't we do this action with him to show him that we're not going to tolerate his terrorism in this country?
+So what he's doing is offsetting that. Why can't we make an example of him that we ain't going to tolerate what he did? If he can do that this action to show that he's not going to tolerate what the government did, why can't we do this action with him to show him that we're not going to tolerate his terrorism in this country?
 
 [01:18:32] Douglas Palaschak:  
 I think it's time to stop the killing and do something rational for a change.

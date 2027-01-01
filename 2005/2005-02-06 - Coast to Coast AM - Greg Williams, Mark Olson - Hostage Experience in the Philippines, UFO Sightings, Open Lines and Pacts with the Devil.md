@@ -96,7 +96,7 @@ Oh no.
 Okay.
 
 [00:17:51] Greg Williams:  
-Actually, I wasn't supposed to be anyway. I was. They gave me the address, and he faxed me a bunch of information about where the Holiday Inn was and the church he's at is just like a couple blocks away.
+Actually, I wasn't supposed to be anyway. I was - they gave me the address, and he faxed me a bunch of information about where the Holiday Inn was and the church he's at is just like a couple blocks away.
 
 [00:18:03] Art Bell:  
 So, would you decided to just walk?
