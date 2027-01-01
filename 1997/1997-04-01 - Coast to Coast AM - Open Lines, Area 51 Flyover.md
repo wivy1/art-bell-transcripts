@@ -67,7 +67,7 @@ Well, you know, I've been in a lot of Air Force bases, and I'm in the Air Force 
 How long, how long do you estimate it's going to be before you, um, en-
 
 [00:02:12] Caller 1 (Jimmy Joe):  
-I think about 14, 12, 14 minutes. Let's crank this baby up a little bit here. Let's do that. Let's crank this thing on up. We've got some pretty good mountains here off to my west, don't you know? I'm turning up north right now, and I can see, I can see the Air Force Base out there in the distance. It's got three runways. It looks like they're all lit up, and A-shaped. Looks like north-south. Got a lot of desert up here, don't you boys?
+I figure about 14, 12, 14 minutes if I can crank this baby up a little bit here. Let's do that. Let's crank this thing on up. We've got some pretty good mountains here off to my west, don't you know? I'm turning up north right now, and I can see, I can see the Air Force Base out there in the distance. It's got three runways. It looks like they're all lit up, and A-shaped. Looks like north-south. Got a lot of desert up here, don't you boys?
 
 [00:02:42] Art Bell:  
 A lot of desert, yes.

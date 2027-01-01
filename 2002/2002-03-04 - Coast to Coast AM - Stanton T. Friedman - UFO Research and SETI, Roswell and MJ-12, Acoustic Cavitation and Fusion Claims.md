@@ -1682,7 +1682,7 @@ They sent me this beautiful Snuffed Candle Award, signed by the late Steve Allen
 Yes.
 
 [01:57:45] Art Bell:  
-Yeah, I'm right here.
+Yeah, I have mine right here.
 
 [01:57:47] Stanton T. Friedman:  
 Yeah, there's. You want a conspiracy? They've got lots of money, incidentally, and Prometheus is basically their publishing arm.

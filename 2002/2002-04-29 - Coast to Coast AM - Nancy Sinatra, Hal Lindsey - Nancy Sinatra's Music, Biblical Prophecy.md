@@ -1391,10 +1391,10 @@ No. I believe that there'll be a jockeying around, but ultimately this is going 
 You have to wonder how it could unwind. Could you ultimately be wrong about, for example, a U.S. invasion of Iraq, a full-on invasion to topple the government in Saddam Hussein? That could bring easily bring other countries into it. In addition to maybe a real hot kind of war with Israel, it could bring other nations in.
 
 [02:22:49] Hal Lindsey:  
-Well, I think what that will, I think it will do that, but I think what will happen is that it will produce such a horrific effect that the world will be terrified and say, at all costs, we've got to solve this Muslim-Israeli problem. And that's when the Antichrist will step in and seemingly produce a solution to it.
+Well, I think what that will, I think it will do that, but I think what will happen is that it will produce such a horrific effect that the world will be terrified and say, at all costs, we've got to solve this Muslim-Israeli problem. And that's when the Antichrist will step in and seemingly produce a solution to it. And that won't last.
 
-[02:23:13] Art Bell:  
-And that's when people like you will say, who he is, right? And then I guess you have to fear for your life at that point.
+[02:23:15] Art Bell:  
+That's when people like you will say, who he is, right? And then I guess you have to fear for your life at that point.
 
 [02:23:26] Hal Lindsey:  
 Well...

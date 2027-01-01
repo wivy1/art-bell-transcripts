@@ -1825,10 +1825,10 @@ Still, when you're dealing with this-
 Do you know what chance would be?
 
 [01:42:58] Art Bell:  
-Yeah, when you're dealing with the things of the names and initials and everything.
+Yeah, when you're dealing with specific things of a-
 
-[01:43:02] Gary E. Schwartz:  
-It's going to be less than 5%.
+[01:42:59] Gary E. Schwartz:  
+Know what guessing would be for names and initials and everything? It's going to be less than 5%.
 
 [01:43:03] Art Bell:  
 The numbers would be off the chart.

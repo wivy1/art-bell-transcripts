@@ -299,7 +299,13 @@ I know Ed Dames. Yes.
 Yeah, good. Yeah, I just, you know, I think my view on that is like when he's talking about the Earth ending and all that, and how he's going to blow up and all that bad stuff.
 
 [00:21:27] Art Bell:  
-He didn't say the Earth. Oh no, but now you've got to pay close attention to what the man said. Now, what did he say? He said there would be a blast from the sun that would have the potential to end a lot of the life above ground.
+He didn't say the Earth would end.
+
+[00:21:29] Caller 4 (Nathaniel):  
+Oh no, but -
+
+[00:21:30] Art Bell:  
+Now you've got to pay close attention to what the man said. Now, what did he say? He said there would be a blast from the sun that would have the potential to end a lot of the life above ground.
 
 [00:21:42] Caller 4 (Nathaniel):  
 Okay, but you know what I think.

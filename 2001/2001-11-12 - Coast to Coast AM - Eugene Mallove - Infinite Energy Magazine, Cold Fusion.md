@@ -572,7 +572,7 @@ They wanted to hit us big time over the head with this.
 [00:58:19] Eugene Mallove:  
 Well, the university felt University of Utah felt its patent position would be jeopardized if they didn't make an announcement. Since Jones was going to blab anyway at the upcoming American Physical Society meeting, but Pons and Fleischmann made the claim that there was much more heat coming out than could be explained by a chemical reaction. And the bottom line is, they were correct. No matter, no matter what has happened since then to convince members of the public or anyone else that this is malarkey. The overwhelming scientific evidence that built up over the course of a few years and then now is 100% certain.
 
-In my view, just by looking at the evidence, you can tell that, and by observing certain cells, even some we have in our own laboratory here at this moment, in a different way than Pons and Fleischmann had.
+In my view, just by looking at the evidence, you can tell that, and by observing certain cells, even some we have in our own laboratory here at this moment, in a different way than Pons and Fleischmann had. Excess heat.
 
 [00:59:07] George Noory:  
 Well, are you saying that you can actually? And of course, you got to have the apparatuses for it, but you can actually take water and get energy out of it.

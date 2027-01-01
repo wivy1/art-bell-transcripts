@@ -323,7 +323,7 @@ And a lot of your favorite psychic spies will be there to talk to you.
 That's right. Gentlemen. Do you imagine, or guess, or know whether the Russians and/or the Chinese have an ongoing program?
 
 [00:34:40] Russell Targ:  
-Well, I went to the Soviet Union twice during that period, and they certainly had an ongoing program. It appeared to me that they were not as successful as we were, for the interesting reason that it's harder to be psychic in a totalitarian country than it is to be in sunny California or Maryland.
+Well, I went to the Soviet Union twice during that period, and they certainly had an ongoing program. It appeared to me that they were not as successful as we were, for the interesting reason that it's harder to be psychic in a totalitarian country than it is to be in sunny California or Maryland or Virginia.
 
 [00:35:01] Art Bell:  
 Well, I don't. I don't recall the equivalent, the Ted Koppelinski, announcing the end of the Russian program.

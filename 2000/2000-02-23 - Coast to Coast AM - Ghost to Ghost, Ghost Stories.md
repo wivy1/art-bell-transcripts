@@ -813,7 +813,19 @@ No.
 You walked into the living room?
 
 [00:57:42] Caller 6 (Tony):  
-And there was the voice, as clear as a bell. Nobody. Nobody. Just a voice. Just a voice. Nothing else there.
+And there was the voice, as clear as a bell.
+
+[00:57:47] Art Bell:  
+Nobody?
+
+[00:57:48] Caller 6 (Tony):  
+Nobody.
+
+[00:57:49] Art Bell:  
+Just a voice.
+
+[00:57:50] Caller 6 (Tony):  
+Just a voice. Nothing else there.
 
 [00:57:52] Art Bell:  
 Oh man.

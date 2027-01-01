@@ -2053,7 +2053,7 @@ Red eyes.
 I hate red eyes.
 
 [01:39:04] Caller 18 (Mary):  
-I don't like them either. It scared me, and if that happened more than once, I couldn't breathe, I couldn't scream, I couldn't move. It was like a battle of wills.
+I don't like them either. It scared me, and it- that happened more than once. I couldn't breathe, I couldn't scream, I couldn't move. It was like a battle of wills.
 
 [01:39:14] Art Bell:  
 Yeah.

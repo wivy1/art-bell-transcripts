@@ -1493,7 +1493,13 @@ Sure.
 My fill in the blanks, is wrongfully convicted. Can you please help?" I mean, you know, there's that emotional appeal, and you know, when you review the evidence, you're wrong. My, I doubt it. I mean, the evidence is just overwhelming. But the number of people for whom they really are wrongfully, A, accused and then, B, convicted, it's not a great number. But look at the statistics from the Supreme Court.
 
 [02:25:10] Art Bell:  
-Well, I was asking you about a rare thing as well. It is what you stipulated was rare, and I was asking how you would handle that. How during the course of a case, once you became convinced that you were about to do something, prove something that's going to get somebody who has killed and will probably kill again, put back on the street. That's a tough question. Can you answer?
+Well, I was asking you about a rare thing as well.
+
+[02:25:13] Caller 2 (Stephen):  
+It is rare.
+
+[02:25:14] Art Bell:  
+What you stipulated was rare, and I was asking how you would handle that. How during the course of a case, once you became convinced that you were about to do something, prove something that's going to get somebody who has killed and will probably kill again, put back on the street. That's a tough question. Can you answer?
 
 [02:25:32] Caller 2 (Stephen):  
 It is a darn tough question, Art, and the answer is based once again in your basic faith in that. A, if you don't stand up for the Constitution, if you don't stand up for the system, and it's not the system just to say the system, but a system that actually is checks and balances on what can be an overly oppressive government. How do you protect society? I mean, the what is that old saying? They came for the Jews, I wasn't a Jew, so they-

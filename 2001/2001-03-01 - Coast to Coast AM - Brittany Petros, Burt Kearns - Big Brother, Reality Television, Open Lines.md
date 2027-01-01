@@ -49,7 +49,7 @@ Well, it happened a little bit different for me than it did for the other houseg
 You didn't do that.
 
 [00:06:21] Brittany Petros:  
-No, I didn't. There. One day, I just, I kind of just started work early, and I was going to go to a movie. And in the newspaper next to where the movies were, there was like a little ad, and it said, "Do you think you could live with nine strangers on camera? Is it worth $500,000?" It was a really small little ad.
+No, I didn't. There. One day, I just, I kind of ditched out of work early, and I was going to go to a movie. And in the newspaper next to where the movies were, there was like a little ad, and it said, "Do you think you could live with nine strangers on camera? Is it worth $500,000?" It was a really small little ad.
 
 [00:06:39] Art Bell:  
 Well, that was a prize, 500 grand.

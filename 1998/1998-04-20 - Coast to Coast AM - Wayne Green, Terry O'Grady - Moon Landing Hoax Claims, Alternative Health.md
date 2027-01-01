@@ -224,10 +224,10 @@ Yes,
 And then they discovered, hey, we can't do this. We don't have the technology to do this.
 
 [00:13:19] Art Bell:  
-So then the Russians also went to the moon. Do they?
+So then the Russians also went to the moon. Did they?
 
 [00:13:22] Wayne Green:  
-Oh, they sent probes.
+No. Oh, they sent probes.
 
 [00:13:24] Art Bell:  
 No. Well,
@@ -239,13 +239,19 @@ Yes.
 Let's see. Did they? That's right. They never sent a man.
 
 [00:13:28] Wayne Green:  
-No, they never sent a man. And they wanted to be there first, and they discovered that you couldn't do it. So why can't you put NASA in that position? And now they allow pictures of Mars to show artifacts. The pressure is going to be on. We've got to send somebody to Mars. How are they going to explain the people?
+No, they never sent a man. And they wanted to be there first, and they discovered that you couldn't do it. So-
+
+[00:13:38] Art Bell:  
+Why can't you-
+
+[00:13:38] Wayne Green:  
+If you put NASA in that position, and now they allow pictures of Mars to show artifacts. The pressure is going to be on. We've got to send somebody to Mars. How are they going to explain to people that-
 
 [00:13:52] Art Bell:  
 Convince me, convince me, Wayne.
 
 [00:13:54] Wayne Green:  
-We can't do it.
+That we can't do it?
 
 [00:13:54] Art Bell:  
 How did we not? How did we fake the moon thing? Most of all, I guess. Tell me why it's impossible.

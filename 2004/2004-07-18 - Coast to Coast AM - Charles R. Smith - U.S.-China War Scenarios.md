@@ -830,16 +830,10 @@ Bad, bad, bad.
 Well, here's the twist. You know, in comparison to our arsenal, obviously that's small. But the Chinese military has made it very clear that okay, all we have to do is use half of them, say 15, and target, oh, 20 of your major cities. You're talking about anywhere between 80 and 120 million American casualties.
 
 [00:59:02] Art Bell:  
-Absolutely.
+Absolutely. It's a horror. The continued nuclear horror.
 
-[00:59:03] Charles R. Smith:  
-It's a horror.
-
-[00:59:05] Art Bell:  
-Well, true.
-
-[00:59:06] Charles R. Smith:  
-But again, out of their own documents, they made it clear they will use them.
+[00:59:05] Charles R. Smith:  
+Well, true, but again, out of their own documents, they made it clear they will use them.
 
 [00:59:12] Art Bell:  
 Well, now there is a different question entirely. The North Koreans might, in my opinion, be crazy enough to do it. Perhaps in South Korea. Perhaps a demonstration. Perhaps even an effort at us. They might be crazy enough to do that. But I think we're banking on the fact that Chinese, like the Russians, aren't suicidal. They're not crazy. And do you think that that premise is going to continue to be sound, or do you not think it sound?

@@ -365,7 +365,13 @@ Which clearly shows the alien blinking. And-
 Yeah, this is something that people don't know about. It actually shows early evidence that this creature was alive, though it's evidence that even Doctor Reed himself didn't notice until later.
 
 [00:24:06] Jonathan Reed:  
-Right. The original video that I shot in my house of unwrapping the creature and basically documenting it, I felt was a dead piece of meat at that time. Somebody brought it to our attention a few days before the Laughlin International UFO conference and brought me a tape showing me that in fact the creature not only blinked but his head moves, his whole facial muscles move and change shape.
+Right. The original video that I shot in my house of unwrapping the creature and basically documenting it, I felt was a dead piece of meat at that time. Somebody brought it to our attention a few days before the Laughlin International UFO conference and brought me a tape showing me that in fact-
+
+[00:24:28] Art Bell:  
+The creature blinked.
+
+[00:24:30] Jonathan Reed:  
+That the creature not only blinked but his head moves, his whole facial muscles move and change shape.
 
 [00:24:37] Art Bell:  
 But I can understand, A, you would not have noticed that, and B, that that should be true since the creature was still alive. I mean, it's that simple, right?

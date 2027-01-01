@@ -4084,7 +4084,7 @@ To start, I was loaded with so many ideas, but first,
 Just give us the cream of the crop.
 
 [02:51:43] Caller 54 (Keith):  
-How's about this one? Sounds funny, but how about a sleep bomb? Have it spread quicker than anthrax and put them all out with a light.
+How's about this one? Sounds funny, but how about a sleep bomb? Have it spread quicker than anthrax and put them all out like a light.
 
 [02:51:53] Art Bell:  
 Now that is an awfully good idea. In areas where we are required to put in ground troops, I'm telling you, and I and I'll say it again, I said it earlier, we know that the top Taliban people and the Al Qaeda people and so forth and so on are mixing, we believe, with civilians. So it's a damn good idea. Instead of going into an area where you know they're prepared for urban warfare, you put people to sleep ahead of time. You don't kill them; you just put them to sleep and then sort them out.

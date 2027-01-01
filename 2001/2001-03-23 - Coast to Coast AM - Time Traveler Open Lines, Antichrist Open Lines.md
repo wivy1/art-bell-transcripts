@@ -2938,7 +2938,13 @@ Wow!
 On that deal, but the thing of it is, when he was the FBI came in and just busted his door in. You know what? There's it was on the news and it went blank. The news report came up in Kansas City that day, and it was unreal. There was quite a few reporters that brought it up. Next live coverage at a warehouse, a man has invented the time machine, and it never showed.
 
 [02:02:20] Art Bell:  
-Oh, be damned! That should have been the big hit. You just don't know how pleased I am to hear that that madman is all right. That he made it. God, it's just the best news I've had.
+Oh, be damned!
+
+[02:02:20] Caller 18:  
+It never showed. And that should have been the big hit.
+
+[02:02:22] Art Bell:  
+You just don't know how pleased I am to hear that that madman is all right. That he made it. God, it's just the best news I've had.
 
 [02:02:31] Caller 18:  
 He made it, and he's done a well deserved pat on the back for the government. The government has coincided with him. He's well known. He's the Edison of the world up here in fifty.

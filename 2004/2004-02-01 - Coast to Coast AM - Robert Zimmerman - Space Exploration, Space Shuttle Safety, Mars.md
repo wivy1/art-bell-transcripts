@@ -2633,10 +2633,10 @@ A very strong advocate for the space program. That's what we have with Robert Zi
 Well, I mean the first point. The details are very frustrating because it's just the Van Allen belts. They know the radiation levels there. When they went through the Van Allen belts on Apollo 8, they were checking them very carefully with about a half a dozen unmanned space probes in solar orbit as well as Earth orbit.
 
 [02:33:47] Art Bell:  
-So how much radiation?
+So how much radiation? How much was there?
 
 [02:33:48] Robert Zimmerman:  
-How much was it? And it was not dangerous. That's all there is to it. It's a higher level. They know what the rads are, but it wasn't unreasonable, and it was definitely survivable. It was not a you know it's just not a non- non-issue. It's a non-starter. It's non-issue.
+See the radiation, what radiation would be. And it was not dangerous. That's all there is to it. It's a higher level. They know what the rads are, but it wasn't unreasonable, and it was definitely survivable. It was not a you know it's just not a non- non-issue. It's a non-starter. It's non-issue.
 
 [02:34:01] Art Bell:  
 It wouldn't be something you could pass through frequently.

@@ -2990,7 +2990,7 @@ Yeah, that was my second theory. I was assuming that all those witnesses that sa
 Uh huh.
 
 [01:53:11] Caller 37 (Tom):  
-And maybe now someone has pushed their way into the military to take an inventory of what's missing and what's not missing, and maybe this is their way of backpedaling and saying, "Okay, we're missing four missiles. They're inert. They won't."
+And maybe now someone has pushed their way into the military to take an inventory of what's missing and what's not missing, and maybe this is their way of backpedaling and saying, "Okay, we're missing four missiles. They're inert. They won't hurt."
 
 [01:53:33] Art Bell:  
 Well, now, now you know that's changing. One of the newscasts said "unarmed," which would be apparently different than inert. Either way, I don't think we're getting the whole truth here, and it's beginning to get a little worrisome. Four days and counting now for that one truck. So bad news.

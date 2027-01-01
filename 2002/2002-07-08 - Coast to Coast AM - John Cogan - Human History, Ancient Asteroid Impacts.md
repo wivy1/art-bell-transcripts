@@ -1598,7 +1598,7 @@ Oh yeah, isn't that something?
 Huh.
 
 [02:05:29] John Cogan:  
-You know, I mentioned that, and that comes from Graham Hancock and Bauval and others that noticed that, and John Anthony West and so on. I think they've really got something there. That Sphinx must be pretty old. It probably predates ten five. It's probably into the first civilization. But even then, you got a question because remember how the Sahara was drying up during that time?
+You know, I mentioned that, and that comes from Graham Hancock and Bauval and others that noticed that, and John Henry West, so on. I think they've really got something there. That Sphinx must be pretty old. It probably predates ten five. It's probably into the first civilization. But even then, you got a question because remember how the Sahara was drying up during that time?
 
 [02:05:52] Art Bell:  
 Right.

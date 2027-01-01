@@ -1772,10 +1772,10 @@ Robert? I wonder if you think that characterization I just made of you as a very
 Yes, it is fair. The other thing about my approach is I like to take as an objective and clear-minded, thoughtful look at the situation, rather than just be an advocate for this agency or this agenda or this company. So you know, if NASA can get it to happen, great. But I look at them very with a cold eye, and I especially look at them with a cold eye because as bureaucrats, they do the agency does tend to play games with the truth.
 
 [02:14:25] Art Bell:  
-Some people do that.
+All right. Miguel...
 
 [02:14:26] Robert Zimmerman:  
-I hate to say it.
+Government people do that. I hate to say it.
 
 [02:14:28] Art Bell:  
 I know. Miguel of Nuevo Laredo, Mexico, says, "I'm disappointed with Robert. Why does the moon have to become U.S. territory? Isn't space future supposed to be detached of political movements? Moon colonizers should be just that-moon citizens, not Earthlings, but the free people of the moon."

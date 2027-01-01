@@ -32,7 +32,13 @@ No, this is not this. You know,
 I wanted you
 
 [00:00:47] J. C.:  
-Set that up with the Canadians just so that you could just spread at me and spread a new revelation against me.
+Set that up with the Canadians just so that you could discredit me and-
+
+[00:00:51] Art Bell:  
+Canadians?
+
+[00:00:51] J. C.:  
+Discredit the new revelation against me.
 
 [00:00:53] Art Bell:  
 What? Why do you? What about the Canadians? What? What does it have to do with the Canadians?

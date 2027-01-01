@@ -1436,7 +1436,13 @@ Well, Barry, the guy that I worked with there, was supposed to additionally come
 Twisting in the breeze.
 
 [01:33:39] Bob Lazar:  
-So Barry, I don't know what happened.
+So-
+
+[01:33:40] Art Bell:  
+Barry-
+
+[01:33:40] Bob Lazar:  
+I don't know what happened.
 
 [01:33:42] Art Bell:  
 So this Barry had promised you he would step forward with you.

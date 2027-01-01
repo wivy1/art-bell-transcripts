@@ -113,7 +113,7 @@ You can teach. Now I'm not saying everybody, but you know the light. You know th
 You're talking about something the magnitude of the Phoenix Lights.
 
 [00:10:30] The Amazing Kreskin:  
-Yeah, and yes, and I don't, and I think it will take place. Now, they've asked me just three hours ago, I've been interviewed by people, reporters in Ireland and England, are saying, well, we got the map in front of us. Can you point to them, Jesus? I'm not. Forgive me, I didn't mean to put it that way, but I'm not. I don't have contact with any-
+Yeah, and yes, and I don't, and I think it will take place. Now, they've asked me just three hours ago, I've been interviewed by people, reporters in Ireland and England, are saying, “Well, we got the map in front of us. Can you pinpoint?” Jesus, I'm not. Forgive me, I didn't mean to put it that way, but I'm not. I don't have contact with any-
 
 [00:10:48] Art Bell:  
 Okay, just to get it straight-
