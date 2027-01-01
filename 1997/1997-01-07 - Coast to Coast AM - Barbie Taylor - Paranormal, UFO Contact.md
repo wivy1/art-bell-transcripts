@@ -878,7 +878,7 @@ Yes, I was actually working very closely with Dr. Greer at the time that I becam
 What were the results?
 
 [01:11:12] Barbie Taylor:  
-I left CSETI about a year and a half ago because I was very actively involved in working on my book at the time and I just couldn't continue to do both. But I understand they have continued this project in doing the debriefings. I know that Dr. Greer, who is just a magnificent, articulate leader, he has debriefed people at a very high level within the government. I know that that has continued even beyond, you know, what he had done then.
+I left CSETI about a year and a half ago because I was very actively involved in working on my book at the time and I just couldn't continue to do both. But I understand they have continued this project in doing the debriefings. I know that Dr. Greer, who is just a magnificent, articulate leader, he had debriefed people at a very high level within the government. I know that that has continued even beyond, you know, what he had done then.
 
 [01:11:44] Art Bell:  
 Yes.

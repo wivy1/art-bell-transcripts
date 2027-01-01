@@ -3771,7 +3771,7 @@ Yeah.
 The only time I ever saw one.
 
 [02:28:01] Caller 55:  
-Three hundred still in Great Britain though.
+See hundreds, though, in Great Britain, though.
 
 [02:28:03] Art Bell:  
 Do you?
