@@ -473,7 +473,7 @@ Oh, yeah, of course.
 It's and if you step back and look at that, you can see why that is.
 
 [01:00:30] Art Bell:  
-Oh, but very quickly and easily, sure. But I mean, how did that begin to enter into the reports? You began to what give reports of specific people and what they were thinking.
+Oh, but very quickly and easily, sure. But I mean, how did that begin to enter into the reports? You began to what, give reports of specific people and what they were thinking?
 
 [01:00:42] Ingo Swann:  
 Well, it wasn't that clear-cut at the time. Puthoff was the designer, the major designer of what we were going to do, and he transferred the whole research aspect away from parapsychology and psychic phenomena over to information theory. And in 1976, I believe it was, or '75, Puthoff and Targ published read a paper before the IEEE about the discovery of a channel that people have that can input information into their consciousness.

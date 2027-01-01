@@ -930,7 +930,7 @@ I guess there is a lot we don't know. And somebody else here is asking, you know
 That's an interesting question. You know, with the exception of injury or tumor or a disease process that we can look at and track microscopically, I don't see any difference. I don't see any difference in anyone who is kind, or if anyone, or in anyone who is violent, like you say, a serial killer. What we can see and measure, and it may just be the limitation of our examination is really looking at the tissue under the microscope, examining the chemical levels, and looking at the anatomy of it as well. And I'm very good at you know, as most forensic pathologists are, you know, documenting injuries and diagnosing disease. And whenever we're at all at a loss, we will send them off to another specialist, a forensic neuropathologist, to help us as well.
 
 [01:23:02] Art Bell:  
-Mm-hmm. But nothing specifically that you or anybody else in your field has really noted about I don't know somebody totally antisocial, you know, a multiple killer, serial killer, something like that. No real physical differences noted.
+Mm-hmm. But nothing specifically that you or anybody else in your field has really noted about I don't know somebody totally antisocial, you know, a multiple killer, serial killer, something like that? No real physical differences noted?
 
 [01:23:21] Janis Amatuzio:  
 You know, that may maybe there will be somebody else that can answer that question. But from my standpoint, and I've performed, you know, a lot of autopsies, I have not seen any difference.
