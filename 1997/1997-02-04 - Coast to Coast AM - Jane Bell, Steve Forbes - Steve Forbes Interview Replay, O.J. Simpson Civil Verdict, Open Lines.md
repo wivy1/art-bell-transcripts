@@ -1132,11 +1132,8 @@ Organs.
 [01:10:50] Jane Bell:  
 And I couldn't be happier.
 
-[01:10:53] Jane Bell:  
-Transplanted organs.
-
-[01:10:53] Art Bell:  
-It also now has Windows 95, folks.
+[01:10:52] Art Bell:  
+Transplanted organs. It also now has Windows 95, folks.
 
 [01:10:56] Jane Bell:  
 96\.
