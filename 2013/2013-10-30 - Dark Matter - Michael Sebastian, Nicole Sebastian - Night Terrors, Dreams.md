@@ -1138,7 +1138,13 @@ Yes, yes, yes.
 Absolutely.
 
 [01:48:06] Art Bell:  
-Okay. All right. Let's move on. I'm sorry. Go ahead.
+Okay. All right. Let's move on.
+
+[01:48:11] Nicole Sebastian:  
+You know, there's a-
+
+[01:48:12] Art Bell:  
+I'm sorry. Go ahead.
 
 [01:48:14] Nicole Sebastian:  
 I definitely want to cover at some point connecting with deceased loved ones in the dream state, and I also want to make sure we cover prophecy and signs before we before the call is over.

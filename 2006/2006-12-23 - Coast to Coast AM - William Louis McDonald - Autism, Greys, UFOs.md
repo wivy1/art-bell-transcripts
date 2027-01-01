@@ -1266,7 +1266,7 @@ Oh, okay, that-
 Chemtrails, they call them. Yes.
 
 [02:38:27] William Louis McDonald:  
-And other people think that the chemical spraying that goes on in forests and fields to kill the bark beetles that you know are infesting the western trees and that are wiping out whole forests here might also, you know, the pesticides may have an effect on this, and perhaps they do. Listen, Art, I have to thank a couple of people before I say goodnight. May I?
+And other people think that the chemical spraying that goes on in forests and fields to kill the bark beetles that you know are infesting the western trees and that are wiping out whole forests here might also, you know, the pesticides may have an effect on this, and perhaps they do. Listen, Art, I have to thank a couple of people before I say goodnight. May I do that?
 
 [02:38:48] Art Bell:  
 Very quickly.

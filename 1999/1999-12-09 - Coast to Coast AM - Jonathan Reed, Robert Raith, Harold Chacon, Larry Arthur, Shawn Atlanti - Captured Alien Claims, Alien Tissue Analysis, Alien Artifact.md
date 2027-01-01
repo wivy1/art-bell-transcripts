@@ -2392,7 +2392,7 @@ Jonathan's brain went into overdrive.
 I hear you, and so
 
 [02:44:24] Robert Raith:  
-Both of it took over.
+Or parts of it that took over.
 
 [02:44:25] Art Bell:  
 You did that. Is that when you took the samples? By the way.

@@ -1299,7 +1299,19 @@ Well, earlier I think it was Jay who mentioned something about Kubrick supposedl
 That's right.
 
 [01:57:35] Caller 4:  
-I sent you an email about a film called Room 237, which explores that, and it's on Netflix and Amazon if you want to check it out,
+I sent you an email about a film called Room 237,
+
+[01:57:40] Jay Weidner:  
+I'm in the film.
+
+[01:57:40] Caller 4:  
+which explores that,
+
+[01:57:42] Jay Weidner:  
+I'm in the film.
+
+[01:57:42] Caller 4:  
+and it's on Netflix and Amazon if you want to check it out,
 
 [01:57:45] Art Bell:  
 Jay, you know about that?
@@ -1325,8 +1337,8 @@ All right.
 [01:58:00] Caller 4:  
 So that's my three cents' worth for tonight.
 
-[01:58:03] Jay Weidner:  
-Yeah.
+[01:58:00] Jay Weidner:  
+You know, well, it's a great point, Art. Yeah.
 
 [01:58:03] Art Bell:  
 All right. Thank you.

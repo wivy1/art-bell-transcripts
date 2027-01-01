@@ -2510,10 +2510,16 @@ Yes, writing-
 You answered me and put me on hold, and you normally don't do that.
 
 [02:16:29] Art Bell:  
-Well, I didn't ask you what you wanted to talk about, though, did I?
+Well, I didn't ask you what you wanted to talk about,
+
+[02:16:31] Caller 1 (Joe):  
+No, no.
+
+[02:16:31] Art Bell:  
+though, did I?
 
 [02:16:32] Caller 1 (Joe):  
-No, three things I want to get into. One, I want to get your address. I promised you months ago. It's, by the way, Joe from Boston. I want to send you my cat picture. I want to see if you like her. She's 10 years old, and put her up on the web.
+But no. Three things I want to get into. One, I want to get your address. I promised you months ago. It's, by the way, Joe from Boston. I want to send you my cat picture. I want to see if you like her. She's 10 years old, and put her up on the web.
 
 [02:16:43] Art Bell:  
 All right, Joe. Listen on the air. It's P.O. Box 4755. P.O. Box 4755, in Pahrump. That's P-A-H-R-U-M-P. P-A-H-R-U-M-P, Nevada. ZIP code 89041. Again, Art Bell, P.O. Box 4755, Pahrump, Nevada, 89041. And we'll see. We've got a cat box area where we put cat box pictures. East of the Rockies, you're on the air. Hello?
@@ -3254,10 +3260,10 @@ I have no idea what it is. I have no idea what it is, but-
 Do you realize what a danger you represent to society, my friend?
 
 [02:42:06] Caller 9:  
-Well, I'm one of those pirates.
+Well, I'm one of those pirates on 11 meters, too.
 
-[02:42:09] Art Bell:  
-I mean, suppose you're a pirate on 11 meters on top of everything else.
+[02:42:08] Art Bell:  
+I mean, suppose you're- you're a pirate on 11 meters on top of everything else.
 
 [02:42:12] Caller 9:  
 On top of that, to boot.

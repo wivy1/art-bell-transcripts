@@ -2432,7 +2432,13 @@ So I-
 And I have the means to email at my home, but I'm kind of afraid to.
 
 [02:22:02] Art Bell:  
-Email a way that you would feel safe in communicating. Just do that much. I go to a library. Go to a library to a computer where you know a public library or something like that, and fire me an email with a suggestion on how we can exchange information. How about that?
+Email a way that you would feel safe in communicating. Just do that much.
+
+[02:22:10] Caller 1 (John Doe):  
+I ac-
+
+[02:22:10] Art Bell:  
+Go to a library. Go to a library to a computer where you know a public library or something like that, and fire me an email with a suggestion on how we can exchange information. How about that?
 
 [02:22:21] Caller 1 (John Doe):  
 All right, that'll work.

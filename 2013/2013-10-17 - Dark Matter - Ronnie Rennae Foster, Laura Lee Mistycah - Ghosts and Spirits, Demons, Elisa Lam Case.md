@@ -2138,7 +2138,13 @@ I have a ques- I have a question, and a co- it's more like a statement. My wife'
 I'm not sure what you're asking. Intertwined with what?
 
 [02:28:40] Caller 8 (John):  
-Are they the same? Are they the same beliefs, practices, and like that?
+Are they the same?
+
+[02:28:41] Ronnie Rennae Foster:  
+Wiccan and Native.
+
+[02:28:43] Caller 8 (John):  
+Are they the same beliefs, practices, and like that?
 
 [02:28:49] Ronnie Rennae Foster:  
 Yes, absolutely. I do a lot of Native work myself, and of course, Laura Lee's Wiccan.

@@ -2635,10 +2635,7 @@ With 50, 50 other inmates
 So some of them-
 
 [02:18:38] Caller 33:  
-With me.
-
-[02:18:39] Caller 33:  
-The operators of this particular dormitory,
+With me. The operators of this particular dormitory,
 
 [02:18:44] Art Bell:  
 Ah.

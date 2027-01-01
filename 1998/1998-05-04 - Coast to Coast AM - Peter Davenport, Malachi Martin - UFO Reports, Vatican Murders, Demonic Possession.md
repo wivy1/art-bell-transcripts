@@ -203,7 +203,7 @@ Oh yeah.
 Of the presence of God as well, and they nevertheless make a conscious, stupid, short-term, blind choice to take what they can get in this lifetime. And I just to embrace one, you must embrace the other. It's not like it's some wishy-washy person.
 
 [00:15:11] Malachi Martin:  
-I know, I know. You do. It is very not easy to understand, except when you talk with them, when they let their hair down and peel grapes, as we say, and when they're on their way to being cured of what they, or healed is the proper word. You find that there's an exhilaration and a satisfaction, which is both sensual and sexual and mental, when they really indulge in Luciferian worship. There is a peculiar exhilaration.
+I know, I know, I know, I know you do. It is very not easy to understand, except when you talk with them, when they let their hair down and peel grapes, as we say, and when they're on their way to being cured of what they, or healed is the proper word. You find that there's an exhilaration and a satisfaction, which is both sensual and sexual and mental, when they really indulge in Luciferian worship. There is a peculiar exhilaration.
 
 [00:15:54] Art Bell:  
 Like a drug, then.

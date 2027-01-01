@@ -809,7 +809,13 @@ And he said, "Boy, you know this thing looks like a missile. There's a missile c
 And it, you know, it's in the TWA files.
 
 [00:58:02] Art Bell:  
-Has the government said anything yet about this, or have they? Are they seeing it tonight along with me?
+Has the government said anything yet about this, or have they?
+
+[00:58:07] Jim Sanders:  
+No.
+
+[00:58:08] Art Bell:  
+Are they seeing it tonight along with me?
 
 [00:58:10] Jim Sanders:  
 Yeah, they're seeing it tonight along with you. I don't expect them to say anything unless it gets into a major news cycle or the internet goes nuts over it somewhere.

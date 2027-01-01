@@ -2342,7 +2342,13 @@ A bolt cutter, yeah, that would do it,
 Or something to that effect.
 
 [01:53:16] Art Bell:  
-So get creative. Most people, probably 99% of everybody in the situation with a bolt cutter over a part of their body, they're going to-
+So-
+
+[01:53:17] Gabriel:  
+Get creative.
+
+[01:53:17] Art Bell:  
+Oh, most people, probably 99% of everybody in the situation with a bolt cutter over a part of their body, they're going to-
 
 [01:53:27] Gabriel:  
 Particular anatomy.

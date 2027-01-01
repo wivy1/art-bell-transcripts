@@ -586,7 +586,13 @@ Is this happening now, or is this happening in-
 This happens now. This happens now.
 
 [00:37:36] Art Bell:  
-Well, you're well. Then you're giving me current news. No, I hadn't heard it. It's cool, but I thought you were giving me news from 2036.
+Well, you're gi-
+
+[00:37:36] Caller 5:  
+Lexus has released-
+
+[00:37:37] Art Bell:  
+Well, then you're giving me current news. No, I hadn't heard it. It's cool, but I thought you were giving me news from 2036.
 
 [00:37:43] Caller 5:  
 A hoverboard that actually works without a sheet of copper underneath it to keep it levitating, like Back to the Future, a real hoverboard that we would think of as a hoverboard, but we don't have hover cars. Where's our cars? Well, the oil companies won't let that happen.

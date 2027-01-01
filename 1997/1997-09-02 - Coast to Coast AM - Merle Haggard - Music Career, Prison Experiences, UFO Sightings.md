@@ -662,7 +662,13 @@ But my wife saw during the Arizona skirmish down there with all the sightings. W
 Yep. Is it what they act like?
 
 [00:58:44] Merle Haggard:  
-Act like they're doing a survey, and she described it that way to me. And she said that she watched them for a long time, and went to the camper. Finally, just quit watching them. They were still there, and she went to the camper. She opened up this little square camper lid on top. The air opened it all the way up, and one of them was right directly over the center of the of our camper. And we tried to call you on the line to let you know about that story. And I have a real estate lady that lives in Phoenix, and was one of the people that, I think, got a VCR of that thing that hung over the city there for a while whatever it was.
+Act like they're doing a survey, and she described it that way to me. And she said that she watched them for a long time, and went to the camper. Finally, just quit watching them. They were still there, and she went to the camper. She opened up this little square camper lid on top. The air opened it all the way up, and one of them was right directly over the center of the of our camper. And we tried to call you on the line to let you know about that story. And I have a real estate lady that lives in Phoenix, and was one of the people that, I think, got a VCR of that-
+
+[00:59:27] Art Bell:  
+Phoenix lights?
+
+[00:59:28] Merle Haggard:  
+The thing that hung over the city there for a while whatever it was.
 
 [00:59:32] Art Bell:  
 I got a call earlier today from Unsolved Mysteries about the Phoenix lights. They're going to do a big story on that. Hold on, Merle. We'll be right back, and we'll talk UFOs a little bit. I'm Art Bell. This is Coast to Coast AM.

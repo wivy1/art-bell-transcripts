@@ -2423,10 +2423,10 @@ Huh?
 I said you sound like Richard Hoagland.
 
 [02:08:48] Caller 29 (Mike):  
-Oh, for goodness' sake! With all those connections, everybody's saying, "Well, what's the big thing? What's the big event?" I go, "Hey, just putting all those connections together is a big event to me." You know, that's a phenomenal combination of things that he put together there,
+Oh, for goodness' sake! With all those connections, everybody's saying, "Well, what's the big thing? What's the big event?" I go, "Hey, just putting all those connections together is a big event to me." You know, that's a phenomenal combination of things that he put together there, and-
 
-[02:09:03] Art Bell:  
-And you have a radio on, don't you?
+[02:09:06] Art Bell:  
+You have a radio on, don't you?
 
 [02:09:07] Caller 29 (Mike):  
 I sure do.

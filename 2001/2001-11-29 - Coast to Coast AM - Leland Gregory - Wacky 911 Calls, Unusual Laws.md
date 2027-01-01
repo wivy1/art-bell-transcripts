@@ -305,7 +305,13 @@ Well, no. If I had, then I would have heard of him.
 Well, that's true. But this guy, and you're right, Art. But this guy, if you've ever seen him or ever heard of him, this guy is the real thing. He's had specials on ABC and the Learning Channel.
 
 [00:20:35] Art Bell:  
-Hold on. The real thing. You mean a really good magician, or you mean really performing real magic? What do you mean? Really perform-
+Hold on. The real thing. You mean a really good magician, or you mean really performing real magic? What do you mean?
+
+[00:20:44] Caller 4:  
+That one.
+
+[00:20:45] Art Bell:  
+Really perform-
 
 [00:20:46] Caller 4:  
 Really performing real spontaneous-
@@ -1391,7 +1397,7 @@ Yeah.
 So and it's just now starting to come back because, like you said, the title's 911. It's about emergency phone calls, although they're all funny and no one dies. The people are saying, you know, gee, this is too soon. We're not ready for this. People aren't ready to laugh about anything related to, you know, emergency phone calls or.
 
 [00:58:41] Art Bell:  
-That's right. I wasn't ready for a long.
+That's right. I wasn't ready for a long time.
 
 [00:58:43] Leland Gregory:  
 Oh no, I know, and I had no bad feelings when people canceled because I wasn't in the mood to be funny.
@@ -1400,7 +1406,13 @@ Oh no, I know, and I had no bad feelings when people canceled because I wasn't i
 Yeah.
 
 [00:58:49] Leland Gregory:  
-You know. But there to be funny about.
+You know.
+
+[00:58:50] Art Bell:  
+But-
+
+[00:58:50] Leland Gregory:  
+What's there to be funny about?
 
 [00:58:52] Art Bell:  
 But well, yeah, but you know, life does go on,

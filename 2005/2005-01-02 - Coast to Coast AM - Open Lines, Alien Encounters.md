@@ -53,13 +53,19 @@ All right, this is going to seem like a rude question, Mary, but I'm going to as
 Because you know what it felt like? It felt like my body was just overstuffed, and plus I had all this energy just flowing through my body.
 
 [00:13:35] Art Bell:  
-I know I've got all that. But I mean, how do you know that it was sourced out? How do you know that it really was aliens? Now you say you saw Greys, and so again-
+I know I've got all that. But I mean, how do you know that it was sourced out? How do you know that it really was aliens? Now you say you saw Greys, and so again I'm asking-
 
 [00:13:45] Caller 1 (Mary):  
 If I had not saw them, yeah, had I not seen them, I would have thought maybe it was just some bizarre episode. But I don't know how else to explain it.
 
 [00:13:56] Art Bell:  
-Could it have been a bizarre episode accompanied by something in your imagination? Could that be, or what? You know, was there any way for you to discern that you were fully conscious? You know, reach down, pinch yourself, whatever.
+Could it have been a bizarre episode
+
+[00:13:57] Caller 1 (Mary):  
+I could feel them.
+
+[00:13:58] Art Bell:  
+accompanied by something in your imagination? Could that be, or what? You know, was there any way for you to discern that you were fully conscious? You know, reach down, pinch yourself, whatever.
 
 [00:14:11] Caller 1 (Mary):  
 I was. I was walking around. I was- I actually went outside and I was walking around. I was- I could- I was talking to my husband, but I was also experiencing this. How else do you explain something else being in your body? It's hard to tell you.

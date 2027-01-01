@@ -2896,7 +2896,7 @@ Probably not, no.
 To be safe. But they're Human Potential Movement, huh?
 
 [02:24:29] Caller 33 (Joe):  
-Like the Eastland Institute, things like that.
+Like the Esalen Institute, things like that.
 
 [02:24:32] Art Bell:  
 Mm-hmm.

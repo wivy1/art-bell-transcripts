@@ -2876,7 +2876,7 @@ All right.
 Thanks a lot.
 
 [02:20:56] Art Bell:  
-Right. Take care. East of the Rockies, you're on the air with Ed Pankau. Hi.
+Right. Take care. Comprehensive Annual Financial... East of the Rockies, you're on the air with Ed Pankau. Hi.
 
 [02:21:02] Caller 21:  
 Yes, sir. Good morning, and how are you doing?

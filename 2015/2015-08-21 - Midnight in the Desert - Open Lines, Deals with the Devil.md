@@ -223,7 +223,7 @@ No, not in any real way. I was a professional magician for a while, so I don't k
 Well, it sounds to me like you. Yeah, it sounds to me like you kind of signed the deal when you did the candle stuff and the rituals and the money and the girl. That probably sealed the deal anyway.
 
 [00:15:45] Caller 3:  
-Well, what we, you know, what was very strange for me was I had purchased a prop skull made of plastic from a, you know, from a Halloween store or whatever, and I had a large black candle that I placed in the top of it, and I went through this process. I used a communion wafer, but it wasn't a communion wafer that had been blessed or anything. It was just something I purchased at a Christian bookstore, and I had prepared that and written requests on a piece of paper and burned it over that candle, whatever. Very just.
+Well, what we, you know, what was very strange for me was I had purchased a prop skull made of plastic from a, you know, from a Halloween store or whatever, and I had a large black candle that I placed in the top of it, and I went through this process. I used a communion wafer, but it wasn't a communion wafer that had been blessed or anything. It was just something I purchased at a Christian bookstore, and I had prepared that and written requests on a piece of paper and burned it over that candle, whatever. Very- just- I don't know, I just made it up.
 
 [00:16:12] Art Bell:  
 Oh yeah, we're talking serious ritual here.

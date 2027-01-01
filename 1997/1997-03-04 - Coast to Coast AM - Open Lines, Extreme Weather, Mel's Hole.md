@@ -4373,7 +4373,7 @@ Well, yeah. There's pop cans and things floating around in there, and I decided 
 That's disgusting.
 
 [02:46:28] Caller 59 (Peerless):  
-Well, you know, I mean, the water's clean.
+Well, you know, I mean, the water's clean. Or less.
 
 [02:46:31] Art Bell:  
 Well, there's pop cans floating around in there. What else? You know, who knows what could be down in there?
@@ -4709,13 +4709,7 @@ That's right. Yes. And so the chicken makes sounds like the quail.
 Right. Well, these guys were talking about Cyborgs being humans having computer brains and cyborgs having human brains crossed on there. Do you understand that?
 
 [02:57:13] Art Bell:  
-No.
-
-[02:57:14] Caller 63 (Bill):  
-But that's all
-
-[02:57:15] Art Bell:  
-Right.
+No. But that's all- but that's all right.
 
 [02:57:16] Caller 63 (Bill):  
 Okay. This isn't on the air.

@@ -1388,7 +1388,13 @@ Finally got through, and Whitley, for sure. I got a couple of questions and a li
 You know that that's an interesting question because there is a lot of change in the radiant atmosphere around our planet taking place right now, and there is also change taking place within the core of the planet, and we just don't understand this at all. But it may very well relate, and it may explain, for example, why it is like off the coast of the Pacific Northwest, and this could be a reason why we were talking earlier about this El Niño ended up going backwards there, and it is that that there is a large area of the of the of of a land area beneath the ocean that is warm that is heating for some unknown reason. There's a hot spot near Santa Barbara in the mountains near Santa Barbara, California, too, where it's just there's a lot of heat coming up out of the ground, and we don't understand why.
 
 [02:36:27] Art Bell:  
-There's a volcano. That's right, Whitley. There's so much we don't understand. One thing is clear, though: we're out of time. I mean, we're just flat out of time. The latest book-
+There's a- awful-
+
+[02:36:27] Whitley Strieber:  
+It's not volcanic.
+
+[02:36:28] Art Bell:  
+That's right, Whitley. There's so much we don't understand. One thing is clear, though: we're out of time. I mean, we're just flat out of time. The latest book-
 
 [02:36:36] Whitley Strieber:  
 It's an exciting time to be alive, whether we're out of time or not.

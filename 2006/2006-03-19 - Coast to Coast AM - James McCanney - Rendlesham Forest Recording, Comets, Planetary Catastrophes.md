@@ -1196,7 +1196,7 @@ It was gone.
 Now, if that happened here,
 
 [01:06:16] James McCanney:  
-Well, it actually probably has happened on Earth in the past.
+Well, it actually probably has happened on Earth in the past. We find-
 
 [01:06:20] Art Bell:  
 But I mean, if it happened now,
@@ -2795,10 +2795,10 @@ Yeah. Okay. What about the idea that the bird flu is a way to thin out the popul
 Ah, all right. Well, we'll have to hold it there. And so, what about that?
 
 [02:25:49] James McCanney:  
-I don't know. There are many beliefs regarding the bird flu. A lot of people believe that the bird flu term is actually a cover for a man-made virus that might be released amongst the public. So, well,
+I don't know. There are many beliefs regarding the bird flu. A lot of people believe that the bird flu term is actually a cover for a man-made virus that might be released amongst the public. So, there are-
 
 [02:26:06] Art Bell:  
-Here we are, conspiratorial, son of a guns, aren't we? We really are. First time, first-time caller line. You're on with James McCanney. Hi.
+Boy, we are conspiratorial, son of a guns, aren't we? We really are. First time, first-time caller line. You're on with James McCanney. Hi.
 
 [02:26:16] Caller 22 (Hal):  
 Hi, this is Hal.

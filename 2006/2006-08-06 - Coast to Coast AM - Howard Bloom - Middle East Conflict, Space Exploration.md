@@ -553,7 +553,13 @@ I said it comes-
 I just want love and purity to come back to America. I'm saying your listeners were so disgusting they turned Edna against me. She's on the run with a biker.
 
 [00:37:15] Art Bell:  
-Oh, wait, wait, wait, wait, wait, wait, wait, wait, wait! Edna has left you for a biker?
+Oh, wait, wait, wait, wait, wait, wait!
+
+[00:37:15] Caller 8 (J.C. Webster III):  
+Because she was pornographized by-
+
+[00:37:17] Art Bell:  
+Wait, wait, wait! Edna has left you for a biker?
 
 [00:37:20] Caller 8 (J.C. Webster III):  
 You didn't know that she fled the compound with $10,000 of the Lord's money? Yes.

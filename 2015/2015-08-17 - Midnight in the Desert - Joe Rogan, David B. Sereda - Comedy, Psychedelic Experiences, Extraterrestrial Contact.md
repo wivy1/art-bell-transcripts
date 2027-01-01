@@ -1397,7 +1397,7 @@ Spica is in Virgo.
 Okay, let's do that one and then we'll talk about it. Here it is, I think. That one's a little annoying. Anyway,
 
 [01:38:36] David B. Sereda:  
-Well, you know, if- when you- those radio astronomers when they're listening to some of the pulsars and different sounds coming out of the stars, I mean, it's definitely enough to rattle your brain. When I do this, I don't listen to the sounds. I induct my nervous system with a coil, so I don't hear anything because I magnetically transfer the frequency.
+Well, you know, if- when you- those radio astronomers when they're listening to some of the pulsars and different sounds coming out of the stars, I mean, it's definitely enough to rattle your brain. When I do this, I don't listen to the sounds. I induct my nervous system with a coil, so I don't hear anything because I magnetically transfer the frequency at a very close dis-
 
 [01:38:57] Art Bell:  
 All right, but here's what I don't get, David. Here's what I don't get.

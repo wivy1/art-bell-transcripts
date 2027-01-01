@@ -1282,7 +1282,13 @@ Well, I don't know exactly who. I don't want to, you know, go on record as sayin
 In other words, you would want. I'm just going to say what I feel, you know, and I may be out of line, but it seems to me that a broad spectrum antibiotic would be, you know, as valuable as gold if you needed it.
 
 [01:08:01] Lia Marie Danks:  
-Yeah. Yeah, I would think so. But the problem with antibiotics, Art, is they're perishable, and they don't last that long. And so, you know, you can't just stock up today for the next two years. That's a problem.
+Yeah. Yeah, I would think so.
+
+[01:08:05] Art Bell:  
+But it's- it's gonna-
+
+[01:08:05] Lia Marie Danks:  
+But the problem with antibiotics, Art, is they're perishable, and they don't last that long. And so, you know, you can't just stock up today for the next two years. That's a problem.
 
 [01:08:16] Art Bell:  
 Well, if you were to get a broad-spectrum antibiotic, you know, in a capsule form, for example,

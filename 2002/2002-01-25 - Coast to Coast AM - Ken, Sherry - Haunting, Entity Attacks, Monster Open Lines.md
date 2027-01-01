@@ -1933,10 +1933,13 @@ In in Mesa, and we had gone camping that weekend, and the weekend before we went
 Oh yes,
 
 [01:37:13] Caller 5 (Jason):  
-Really cool,
+Really cool.
 
-[01:37:14] Caller 5 (Jason):  
-Beautiful. Yes. But as they were above us, our minds were enlisted to where we could understand what they were saying, and I could read my friends' minds, and they gave us assignments to complete on Earth. In-
+[01:37:14] Art Bell:  
+Beautiful. Yes.
+
+[01:37:15] Caller 5 (Jason):  
+But as they were above us, our minds were enlisted to where we could understand what they were saying, and I could read my friends' minds, and they gave us assignments to complete on Earth. In-
 
 [01:37:28] Art Bell:  
 Like what?
@@ -2721,7 +2724,13 @@ No, don't do that.
 Okay, just give me one second, and I'll be right back.
 
 [02:15:08] Art Bell:  
-You sound like you're an elf, so just go turn it off. Okay, I got you right now. I'll wait. That's not good. No, you want to have your radio nearby so you can turn it off when you actually get on the air. That's the trick. Otherwise,
+You sound like you're an elf, so just go turn it off, and-
+
+[02:15:11] Caller 12 (Dave):  
+Okay, I got you right now.
+
+[02:15:12] Art Bell:  
+Yeah, I'll wait. That's not good. No, you want to have your radio nearby so you can turn it off when you actually get on the air. That's the trick. Otherwise,
 
 [02:15:23] Caller 12 (Dave):  
 Still there, sir?

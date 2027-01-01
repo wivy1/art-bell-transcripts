@@ -2645,10 +2645,16 @@ Now, I have no explanation for that.
 You mean just being so close to it? The fact that you just went in, boom, there it is.
 
 [03:16:14] Caller 22:  
-Well, when I walked in, I barely knew how to get to the cemetery, so I got there, walked down that little path, and then stopped.
+Well, when I walked in, I barely knew how to get to the cemetery, so I got there, walked down that little path,
 
 [03:16:23] Art Bell:  
-Guided, yeah, maybe you were guided.
+Perhaps you were
+
+[03:16:23] Caller 22:  
+and then stopped.
+
+[03:16:24] Art Bell:  
+guided, yeah, maybe you were guided.
 
 [03:16:27] Caller 22:  
 Well, and see, that's not the only experience of a psychic, I guess, nature that I've had in the mid '80s. I studied with a psychic, and the very first day of class, there were about a dozen people in the class, none of whom I met, I had ever known before. And the first exercise that we did was to hold an object owned by somebody else.

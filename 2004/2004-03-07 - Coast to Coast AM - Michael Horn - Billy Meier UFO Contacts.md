@@ -1673,7 +1673,7 @@ We expect him to provide those negatives to us too.
 Vaughn. Did the bomb go off at Hiroshima, even though you weren't there to verify it? You know, you don't have credentials that that come anywhere near all of the experts who've done this. But if you want to focus on the physical evidence, step up to the plate, have the report that matches the kind of examination, duplicate the sounds, and produce the film with the two lights going
 
 [02:05:35] Caller 1 (Vaughn):  
-You keep changing the goalposts. Now, at first, first it was just photos.
+You keep changing the goalposts. Now, at first, first it was just photos. Then it was having them scientifically-
 
 [02:05:37] Michael Horn:  
 It's not a changing of goalposts. You guys change the goalposts.

@@ -447,7 +447,13 @@ I, I just-
 But we harm no one. Now, a young-
 
 [00:14:23] Art Bell:  
-Well, now how can you say that? You're putting big old, you know, puncture marks somewhere.
+Well, now how can you say that?
+
+[00:14:25] Morgan:  
+No, I-
+
+[00:14:25] Art Bell:  
+You're putting big old, you know, puncture marks somewhere.
 
 [00:14:29] Morgan:  
 No, no, no.

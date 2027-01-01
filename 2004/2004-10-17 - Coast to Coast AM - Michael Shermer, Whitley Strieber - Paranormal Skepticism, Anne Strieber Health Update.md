@@ -2272,6 +2272,12 @@ Hmm.
 I think they have. It's a long shot that they'll succeed, a real long shot. However, it's so cheap to do compared to where else we spend our money. I think it's well worth the cost. In any case, it's not a government-funded thing anymore. It's all privately funded, so people can do whatever they want with their money. And you know, Paul Allen wants to, you know, fund that like he did the SpaceShipOne. I think it's terrific.
 
 [02:17:14] Art Bell:  
+Would you-
+
+[02:17:14] Michael Shermer:  
+Why not?
+
+[02:17:14] Art Bell:  
 Would you be against government money being used as any part of that effort?
 
 [02:17:19] Michael Shermer:  
