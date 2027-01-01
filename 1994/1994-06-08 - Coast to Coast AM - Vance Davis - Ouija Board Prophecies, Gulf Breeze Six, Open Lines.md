@@ -4173,7 +4173,7 @@ I just wanted to give you just a real brief rundown of where the June the 9th th
 Where?
 
 [02:42:18] Caller 33:  
-It was Pastor John Hinkle in May 13 of '93. About two o'clock in the morning, was awakened with a vision from God, and in his vision, he was give the scripture Isaiah 25:6, in which it said that the veil of evil would be ripped from the earth. And along with that, he gave him a couple of little tidbits. And sometime after that, he was on TBN, where they announced this big bang, and it just kind of took off from there.
+It was Pastor John Hinkle in May 13 of '93. About two o'clock in the morning, was awakened with a vision from God, and in his vision, he was give the scripture Isaiah 25:6, in which it said that the veil of evil would be ripped from the earth. And along with that, he gave him a couple of little tidbits. And sometime after that, he was on TBN, where they announced this big thing, and it just kind of took off from there.
 
 [02:42:51] Art Bell:  
 Well, taken off it has because I've had a lot of I finally came on with it this morning. I've had so many letters, so many faxes that it finally added up to a story just because of its wide distribution, if nothing else.

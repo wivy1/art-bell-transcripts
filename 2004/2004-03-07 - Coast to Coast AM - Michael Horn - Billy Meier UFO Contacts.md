@@ -1562,10 +1562,10 @@ No, the way you distinguish, Vaughn, is to subject them to the same critical pho
 Absolutely.
 
 [02:01:17] Caller 1 (Vaughn):  
-Okay, let me make something clear about a photograph. Photographs are essentially a work of fiction. In order to prove what's in a photograph, you have to be able to have the item at hand. You know, when forensics, you have your item at hand.
+Okay, let me make something clear about a photograph. Photographs are essentially a work of fiction. In order to prove what's in a photograph, you have to be able to have the item at hand. You know, when forensics-
 
-[02:01:31] Michael Horn:  
-The fiction here is that you will not subject those photos to microdensitometry or laser density.
+[02:01:30] Michael Horn:  
+You have your item at hand. The fiction here is that you will not subject those photos to microdensitometer, laser examination.
 
 [02:01:36] Caller 1 (Vaughn):  
 What's the densitometer going to prove? Nothing.

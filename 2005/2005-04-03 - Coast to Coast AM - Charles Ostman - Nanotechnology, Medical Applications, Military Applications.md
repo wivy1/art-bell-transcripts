@@ -1514,7 +1514,7 @@ If you look at, for instance, the nuclear threat, which is all when I was engage
 Yes.
 
 [01:39:43] Charles Ostman:  
-So we were designing particle beams and lasers and that kind of stuff to deal with it. Okay, fine. At least there was a kind of a simpler world. We knew what the enemy was. We knew what they were going to do. We had some ways to kind of wrap it.
+So we were designing particle beams and lasers and that kind of stuff to deal with it. Okay, fine. At least there was a kind of a simpler world. We knew what the enemy was. We knew what they were going to do, and we had some ways to counteract that.
 
 [01:39:52] Art Bell:  
 That's right.
@@ -2102,7 +2102,7 @@ It's like, it's that difference between biology and machine that you guys are tr
 Yeah, it's getting fuzzy, is right.
 
 [02:07:42] Charles Ostman:  
-It's getting fuzzy because you know, define life. Well, this is not such an easy thing to do. People like Craig Venter, for instance, can invent life on the fly, just as a program, as a software routine. So I mean, we are at the. Let me try a different approach. This may be a little bit far out, but forgive me. If one looks at what you know, insurance companies, for instance, talk about acts of God, you know, whether natural cause of death, that kind of thing. Well, the acts of God are becoming ever further and further away from what we used to define as something belonging to out there, because now we can synthetically contrive these things at will,
+It's getting fuzzy because you know, define life. Well, this is not such an easy thing to do. People like Craig Venter, for instance, can invent life on the fly, just as a program, as a software routine. So I mean, we are at the. Let me try a different approach. This may be a little bit far out, but forgive me. If one looks at what you know, insurance companies, for instance, talk about acts of God, you know, weather, natural cause of death, that kind of thing. Well, the acts of God are becoming ever further and further away from what we used to define as something belonging to out there, because now we can synthetically contrive these things at will,
 
 [02:08:16] Art Bell:  
 Uh-huh.

@@ -576,7 +576,7 @@ Yeah. Well, it also has to do with farming too. I'd much rather go into the farm
 Well, yeah, but when you make a statement like that, I want to try to understand. So, in what way is weather? In what way does it have an effect on war? Other than battlefield planning.
 
 [01:09:25] Micheal Sunanda:  
-Well, I think that okay. There's battlefield planning, which is has all to do with resources and where you get your water. You always have to have water. The wind, the temperature, the day, the night. When they do battles, they're always tracking wind and where the timing. They prefer the full moons for blatant attacks, and they prefer the dark of the moon for secret stuff. And these are all these have all been used for centuries with the great warriors.
+Well, I think that okay. There's battlefield planning, which is has all to do with resources and where you get your water. You always have to have water. The wind, the temperature, the day, the night. When they do battles, they're always tracking when and where, the timing. They prefer the full moons for blatant attacks, and they prefer the dark of the moon for secret stuff. And these are all these have all been used for centuries with the great warriors.
 
 [01:09:57] Art Bell:  
 Oh, there's no question about it, Micheal. But I thought you were suggesting that.

@@ -1634,7 +1634,7 @@ Yeah, well, even in Christianity, there is the principle of self-defense,
 Uh-huh.
 
 [02:50:41] Hal Lindsey:  
-and there's like in Romans chapter 13, it even says that duly appointed government is an instrument of God for keeping peace, and it says it doesn't bear the sword in vain. Well, you don't fight people with swords.
+and there's like in Romans chapter 13, it even says that duly appointed government is an instrument of God for keeping peace, and it says it doesn't bear the sword in vain. Well, you don't spank people with swords.
 
 [02:50:56] Art Bell:  
 True, but what is seen as self-defense.
