@@ -245,7 +245,7 @@ All right, sir. What else?
 All right. Also, let me see. Oh, did you hear Phil Hendrie's impression of you on April Fool's? That was like the most horrible impression of anybody. I mean, I'm sure everybody got it right off the bat. Which one was you?
 
 [00:25:16] Art Bell:  
-He's done like 30 or 40 of them now. You know, the funny thing is, you know, General Jamison-he's real.
+He's done like 30 or 40 of them now. You know, the funny thing is, you know, General Jameson-he's real.
 
 [00:25:24] Caller 5 (Alan):  
 Right. Oh, and one more quick thing with George last week towards the end of the week, everybody's making a big deal about this weird guy that called in named Oscar, with this silly little voice, you know. And I don't understand why they're giving that guy attention. You know, he's obviously just got some problems. He's calling and trying to get attention.
