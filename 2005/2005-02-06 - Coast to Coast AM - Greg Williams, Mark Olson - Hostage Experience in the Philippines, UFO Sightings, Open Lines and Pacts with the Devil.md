@@ -312,10 +312,10 @@ And he did.
 Yeah.
 
 [00:34:48] Art Bell:  
-Well, that's some story, Greg. Do you think that do you think the West and I use that as an all inclusive phrase? You know, the West is going to be at war with Islam. Is that where this is eventually going? Is it inevitable? Is even a question?
+Well, that's some story, Greg. Do you think that do you think the West and I use that as an all inclusive phrase? You know, the West is going to be at war with Islam. Is that where this is eventually going? "Is it inevitable?" is even a better question.
 
 [00:35:02] Greg Williams:  
-No, I don't. I don't think it is. I think there's a lot of there are a lot of extremists out there who are blaming the religion. And one of the great things about my book is it really I hope it clarifies, and I know a lot of people said it to have that. Even though this guy, well, this guy was a Muslim, he felt a kinship with me because I was a man of faith, also, even though I was a Christian. And it really showed me, really opened my eyes, that there's still so many good people, much more than the bad people, and that what's happened is the small percentage of 4 or 5% of the Muslims have tried to hijack their religion, and there are other Muslims like this guy who saved me, who are going to start cleaning up their own backyard.
+No, I don't. I don't think it is. I think there's a lot of there are a lot of extremists out there who are blaming the religion. And one of the great things about my book is it really I hope it clarifies, and I know a lot of people said it has, that even though this guy, well, this guy was a Muslim, he felt a kinship with me because I was a man of faith, also, even though I was a Christian. And it really showed me, really opened my eyes, that there's still so many good people, much more than the bad people, and that what's happened is the small percentage of 4 or 5% of the Muslims have tried to hijack their religion, and there are other Muslims like this guy who saved me, who are going to start cleaning up their own backyard.
 
 [00:35:48] Art Bell:  
 I wonder how he made out.
@@ -1083,7 +1083,7 @@ Okay, but the film you got, the video you got, was examined by Bruce Maccabee, y
 That's correct. Yes, Bruce Maccabee.
 
 [01:21:42] Art Bell:  
-And he verified the authenticity of what you did?
+And he verified the authenticity of what you did get?
 
 [01:21:45] Caller 3 (Bill):  
 Yes, he said it was not a hoax; that it was an aerial phenomenon. He, you know, he can't identify it as extraterrestrial in origin.
@@ -2897,8 +2897,14 @@ Corrupt souls.
 [02:49:19] Caller 18 (Kathy):  
 Capture souls.
 
-[02:49:20] Art Bell:  
-Yes, and well, here was an opportunity to put one foot on the ladder. So -
+[02:49:19] Art Bell:  
+Capture souls. Yes, and -
+
+[02:49:20] Caller 18 (Kathy):  
+For him, yes.
+
+[02:49:21] Art Bell:  
+Well, here was an opportunity to put one foot on the ladder. So -
 
 [02:49:25] Caller 18 (Kathy):  
 And I have to say, since I had no, I was not prepared for this at all. I had not been asking for any pact with the devil at all. I had no preparation, and in the moment it was so alluring that was so it was so quite seductive -

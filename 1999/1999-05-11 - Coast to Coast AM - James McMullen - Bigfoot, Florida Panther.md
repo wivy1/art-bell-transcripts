@@ -1942,10 +1942,10 @@ I'm Eric from Iowa, and I was wondering. Now you said the climates and whatnot. 
 That would have been my move too.
 
 [02:12:23] Caller 17 (Eric):  
-The question I have for James is, what do you think of having like the Bigfoot or Yeti or whatnot, you know, in this area here, you know, in Iowa?
+The question I have for James is, what do you think of having like the Bigfoot or Yeti or whatnot, you know, in this area here, you know, it's-
 
-[02:12:31] James McMullen:  
-Yeah, you have sightings in - I'd say several sightings. I believe it's in the southeastern. Is there a wilderness tract down in the southeastern Iowa? There, I remember that.
+[02:12:30] James McMullen:  
+In Iowa? Yeah, you have sightings in - I'd say several sightings. I believe it's in the southeastern. Is there a wilderness tract down in the southeastern Iowa? There, I remember that.
 
 [02:12:44] Caller 17 (Eric):  
 I'm living on the Mississippi side along the bluffs.

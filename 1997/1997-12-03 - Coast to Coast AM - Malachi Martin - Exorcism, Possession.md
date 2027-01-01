@@ -523,7 +523,7 @@ I interviewed her over a period of I don't know about four hours or so, and trus
 And it really scared the out of you.
 
 [00:29:00] Art Bell:  
-Full of Hail Satans and all that kind of thing, extremely serious. At first, I thought she wasn't serious, but trust me, she was. She was married to a man who killed her daughter. Now he knew or she knew that this was coming, and at toward the end of this interview, this four-hour interview, I was mind blown, and I said, you know, has it occurred to you that you obviously willingly are going to go to hell? And she said, yes, I know, I accept that, I look forward to that. I said, but your daughter, your innocent young daughter, who was murdered by your ex husband, what about her? She won't be with you. And you know what she said? She said, no, you're wrong, because I knew it was coming, and before she was killed, I took to ensure she would be in hell with me, and that stopped me cold.
+Full of Hail Satans and all that kind of thing, extremely serious. At first, I thought she wasn't serious, but trust me, she was. She was married to a man who killed her daughter. Now he knew or she knew that this was coming, and at toward the end of this interview, this four-hour interview, I was mind blown, and I said, you know, has it occurred to you that you obviously willingly are going to go to hell? And she said, yes, I know, I accept that, I look forward to that. I said, but your daughter, your innocent young daughter, who was murdered by your ex husband, what about her? She won't be with you. And you know what she said? She said, no, you're wrong, because I knew it was coming, and before she was killed, I took steps to ensure she would be in hell with me, and that stopped me cold.
 
 [00:30:07] Malachi Martin:  
 What age was the daughter when she was killed?
@@ -1156,7 +1156,7 @@ Of course,
 Perversion,
 
 [01:10:24] Malachi Martin:  
-Of course, and there's always a basis for it in reality. And any weakness that they exist has that now is brought out, like an old scar opened up with a whip lash.
+Of course, and there's always a basis for it in reality. And any weakness that the exorcist has that now is brought out, like an old scar opened up with a whip lash.
 
 [01:10:38] Art Bell:  
 Well, celibacy cannot be an easy thing.

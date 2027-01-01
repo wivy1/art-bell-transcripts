@@ -1178,7 +1178,7 @@ Oh, I was wondering if you had heard of Patterson beads.
 I think I have. I think these are the beads. These are the glass beads that I think we would - it's been proposed that we would that we put our radioactive waste into glass beads in the form of glass beads and the glass beads are inert and therefore would prevent the radioactivity from escaping.
 
 [02:09:12] Caller 13 (Trent):  
-I don't believe that quite yet. These are little beads that were made with a gentleman that was working with Fleischmann and Pons when they did cold fusion, and that was in the news. And shortly after, came out a TV rundown of that, and they showed a Geiger counter and a qualified amount of radioactive material.
+I don't believe that's quite it. These are little beads that were made with a gentleman that was working with Fleischmann and Pons when they did cold fusion, and that was in the news. And shortly after, came out a TV rundown of that, and they showed a Geiger counter and a qualified amount of radioactive material.
 
 [02:09:44] Art Bell:  
 Yeah, caller, I know what you're talking about. It was on Good Morning America, actually.

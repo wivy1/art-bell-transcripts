@@ -287,7 +287,7 @@ All right, but the thing about a doomsday weapon when you release it is, it migh
 Remember, they who originate these weapons also usually only make them known or available when they have the antidotes themselves. Part of the thing about biological weapons development is you're always working on the antidote at the same time you're working on the weapon itself. Do you follow me?
 
 [00:25:28] Art Bell:  
-I do, but our best scientists at the CDC and elsewhere have been working on, you know, something, some for Ebola and things like it for a long time, and they haven't found one. So while I might understand that our enemies could have something like this, it seems unlikely to me that they have developed what the people at the CDC could not. Now there is always the scenario which says they don't care. You know, they're going to paradise, and so releasing a doomsday weapon, even if it's suicidal, is something they'd be willing to do.
+I do, but our best scientists at the CDC and elsewhere have been working on, you know, something, some antidote for Ebola and things like it for a long time, and they haven't found one. So while I might understand that our enemies could have something like this, it seems unlikely to me that they have developed what the people at the CDC could not. Now there is always the scenario which says they don't care. You know, they're going to paradise, and so releasing a doomsday weapon, even if it's suicidal, is something they'd be willing to do.
 
 [00:26:06] Stephen Quayle:  
 Sure, and the point is that you can't argue with the statement that someone's bound to destroy themselves and others. It's pretty tough to stop them. But what you need to understand, I think, it's really a critical issue when you're talking about the biological weapons development. You usually are always coming up with antidotes. You know, the Russians offered us an antidote for anthrax, and we don't have one. We have inoculations and a quote questionable vaccine, but the Russians were quick to offer us an antidote for anthrax. You hear what I'm saying?
@@ -962,7 +962,7 @@ All right. Try to visualize a see-through tube, a plastic tube. All right, and t
 All right.
 
 [01:04:18] Red Elk:  
-All right, and when you pass over, you in this tube make floors, see-through floors, drill holes in it so the air goes all through the tube, right, up to bottom.
+All right, and when you pass over, you in this tube make floors, see-through floors, drill holes in it so the air goes all through the tube, top to bottom.
 
 [01:04:30] Art Bell:  
 Gotcha.
@@ -1652,10 +1652,10 @@ That is absolutely correct, sir. That's why you have people left on this planet 
 You can do that.
 
 [01:56:42] Red Elk:  
-I can't, no. But I know of others.
+I can't, no. But I know of others that can.
 
 [01:56:44] Art Bell:  
-Can you have seen this with your own eyes?
+You have seen this with your own eyes?
 
 [01:56:47] Red Elk:  
 I have, sir. This is one reason that I thought, okay, all right, there's no accidents. I will go on, Mr. Bell, and I tell the people, I tell your listeners, and my brother, I tell my friends, I tell you too. You are so capable. You have every ability, and even the good book, the black book, the Bible, it says so in both Old and New Testament. It says ye are as gods, little g, not big. You can do anything you want. It talks about moving mountains. Look at what the pale one did, the pale teacher Christ. You know he rose people from the dead. He did many, many miracles. We can do the same thing. He said follow me, not just sit there and talk about it. Do it, and it's all taught right there in that same Bible. How he did it, he taught how to do it. In my 41 years of training, sir, I had to go to Bible college, a non-denominational Bible college. I had to spend eight and a half years in the black side to learn the enemy. This was all part of my training. And even at Bible college, non-denominational, many, many different denomination teachers, from preachers who were teachers there, they didn't even get that training. The actual how to do this, how to walk through a wall, how to know that somebody's under a tree many, many miles away when you're standing in one spot. This is all our ability, and instead we're too dang lazy, and we go and we work our rear ends off to pay the electric bill, the gas bill, get a new car, keep up to the Joneses, keep our family fed. My gosh, I have walked in rain for ten and a half hours, freezing rain where you could see your breath, and I was walking around in a white shirt. I was working in the hot fields.

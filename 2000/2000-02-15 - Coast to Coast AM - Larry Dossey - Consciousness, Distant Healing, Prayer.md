@@ -1864,7 +1864,7 @@ All right, thank you, and thanks, Mike.
 Yep.
 
 [02:22:59] Art Bell:  
-See you. See you later. That's very nice. Thinking is good for you. Sometimes thinking will make you angry, and I know that a lot of topics we cover here from various angles do a really good job of that, making you angry. But it's good for you. It's actually good for you in the end. What is it? They say no pain, no gain. I heard some variation of that not long ago called no pain, no pain. Somebody who obviously doesn't like exercise. Lester the Rockies, you're on the air. Hello.
+See you. See you later. That's very nice. Thinking is good for you. Sometimes thinking will make you angry, and I know that a lot of topics we cover here from various angles do a really good job of that, making you angry. But it's good for you. It's actually good for you in the end. What is it? They say no pain, no gain. I heard some variation of that not long ago called no pain, no pain. Somebody who obviously doesn't like exercise. West of the Rockies, you're on the air. Hello.
 
 [02:23:36] Caller 18 (Richard):  
 Yeah.

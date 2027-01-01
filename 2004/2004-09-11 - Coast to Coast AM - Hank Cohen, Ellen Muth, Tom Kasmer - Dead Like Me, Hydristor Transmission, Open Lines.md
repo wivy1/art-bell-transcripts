@@ -407,7 +407,13 @@ They just pass on over.
 Yeah.
 
 [00:26:47] Art Bell:  
-Ellen, as your role develops, I mean, you were taken really early in your life, just as you were developing. Yeah, I think. And so I wonder if you will develop physical relationships, perhaps even at some point losing your astral virginity.
+Ellen, as your role develops, I mean, you were taken really early in your life, just as you were developing.
+
+[00:26:56] Ellen Muth:  
+You think?
+
+[00:26:57] Art Bell:  
+Yeah, I think. And so I wonder if you will develop physical relationships, perhaps even at some point losing your astral virginity.
 
 [00:27:06] Ellen Muth:  
 You know what's really interesting about that is I was thinking I'm the youngest one of the Reapers, and we're not supposed to age at all. And I was thinking, you know, right now I'm 23 years old. What's gonna, you know, if the show keeps going, what's gonna happen once I reach like 25? I'm not gonna look like I look anymore. And
@@ -416,10 +422,10 @@ You know what's really interesting about that is I was thinking I'm the youngest
 Oh, you'll hang in for a while.
 
 [00:27:27] Ellen Muth:  
-I hope so.
+I hope so. I hope so.
 
-[00:27:29] Art Bell:  
-I hope so. Well, that's another thing. It is a huge hit, huge hit. And I guess how did it go, Hank? Did it start off with a roar, or was it more likely certain people began discovering it as it went along?
+[00:27:31] Art Bell:  
+Well, that's another thing. It is a huge hit, huge hit. And I guess how did it go, Hank? Did it start off with a roar, or was it more likely certain people began discovering it as it went along?
 
 [00:27:46] Hank Cohen:  
 I think a little of both. I mean, we came out of the box very strongly, and you know we've continued to grow. We're doing you know very, very good and strong numbers right now, and you know it is a show that you can't say is across the board for everybody because there are certain people, a very, very small percentage, hopefully, that would just make them too uncomfortable to watch it. But I will tell you, when you go on the website, and as I said before, I am proud of all our shows. But you see what people write about this. This is a deep deep emotional connection to this show. Yeah, I was actually pretty blown away, Art, when we were down at Comic-Con, the big comic book convention, a couple months ago in San Diego, and Ellen and a couple of the cast members were on the panel, and I was moderating it. People were standing up, and it was almost like a revival. I mean, they were talking about life's experiences. One woman, and I was really moved by this. She said after she watched the pilot, she went right to the phone and called her mother, and she hadn't talked to her in 15 years. And told her mother, "You know what? We have to stop this fight."
@@ -1883,7 +1889,7 @@ Someone, Art, that is wonderful and majestic.
 Wonderful and majestic.
 
 [01:43:57] Caller 9:  
-That is telling.
+That is how I see Lucifer.
 
 [01:43:58] Art Bell:  
 Do you believe? Do you believe that the traditional view of Satan is wrong? I mean, you obviously must feel that way. You know that Satan is negative. Satan is evil. Satan is everything dark.
@@ -2941,10 +2947,10 @@ And what would you have said in his place that would have been real impressive?
 Well, he's an atheist.
 
 [02:34:47] Art Bell:  
-What would have been real impressive if you'd been? Oh,
+What would have been real impressive? If you'd been there?
 
 [02:34:50] Caller 9:  
-Harlot was impressive.
+Oh, Harlot was impressive.
 
 [02:34:52] Art Bell:  
 Well, I know that, but I'm asking, what would have impressed you if you'd or how would you have impressed me or the audience if you'd been a guest as a Satan worshipper?

@@ -608,7 +608,7 @@ Of course, I live in California. Where all these things. He also was talking abo
 Yes, several of them.
 
 [01:15:13] Caller 8:  
-And that, and of course, nobody would tell us. They wouldn't tell us because of panic. But he did say that, you know, if one even three miles wide went into the well, the scientists say he didn't say that went into the Gulf of Mexico. I don't know whether he means the waves or what it was, but it would extend up to Missouri. Does that sound logical to you? So I'm thinking about Hale-Bopp. You know, and it's what was it, 100 miles across or 133 miles across?
+And that, and of course, nobody would tell us. They wouldn't tell us because of panic. But he did say that, you know, if one even three miles wide went into the- well, the scientists say, he didn't say that- went into the Gulf of Mexico. I don't know whether he means the waves or what it was, but it would extend up to Missouri. Does that sound logical to you? So I'm thinking about Hale-Bopp. You know, and it's what was it, 100 miles across or 133 miles across?
 
 [01:15:43] Art Bell:  
 100, 100, a minimum they're saying now of 100 miles across.
@@ -1229,7 +1229,13 @@ I know, and there's of course a lot of girls and women, females that are kind of
 Well, you know, it's a very good point that you make when you talk about the Wonderbra. Now, I've never said a word about that, but I did see it on CNN. It can apparently it claims it can make women into incredible looking beings, and if women don't want to be regarded as sexual objects, then why would the Wonderbra be selling like crazy?
 
 [01:35:05] Caller 14:  
-I know, I know. I like I say, I big conflict. Asking for some attention or something, but flirting is what I call it rather than harassment. And I think a lot of these cases that that they're being men are being sued and such and are not really harassed.
+I know, I know. I- like I say, I think they're just
+
+[01:35:07] Art Bell:  
+It's a big conflict.
+
+[01:35:08] Caller 14:  
+asking for some attention or something, but flirting is what I call it rather than harassment. And I think a lot of these cases that they're being- men are being sued and such and are not really harassment.
 
 [01:35:28] Art Bell:  
 I appreciate your call. Yeah, there was a day when you could flirt. It didn't mean you pawed. It didn't mean that you French kissed. It just meant that you flirted. But you know that, of course, today has become a subject for arbitration and courts and attorneys and just unbelievable. Sad, actually, sad. So so there you are. It's the present state of the world, and I don't care. I think she's cute as a button. The minute you say something like that, somebody calls you up and accuses you of being sexist or something. She is, she is cute as a button. I'm talking about the little girl who peeks out from behind the computer in the MCI commercial and says, "AT&T, are you there? Are you listening?" You know, and then at the very end, she gives him this sort of in your ear smile that must drive AT&T execs absolutely bananas. Wildcard line, you're on the air. Hello.
@@ -1322,7 +1328,7 @@ Yes.
 In regards to Gordon Scallion, obviously he's not the first person in the world, history of the world, that had the ability to do this.
 
 [01:39:36] Art Bell:  
-No, there's Edgar Cayce, another very famous.
+No, there's Edgar Cayce, another very famous seer.
 
 [01:39:39] Caller 16:  
 Okay, if you can imagine Genghis Scallion from Upper Mongolia in prehistory, explaining the geophysical problems in geography that he had no knowledge of, and what they were saying to him.

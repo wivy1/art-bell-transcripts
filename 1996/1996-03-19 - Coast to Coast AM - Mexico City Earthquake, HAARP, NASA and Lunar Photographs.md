@@ -1403,9 +1403,13 @@ Okay, this is Matt, Nashville.
 Yes, sir.
 
 [01:31:10] Caller 22 (Matt):  
-Well, first thing I wanted to say is I don't believe that we could repay the cleaning bill that we've amounted so far, and get our deposit back.
+Well, first thing I wanted to say is I don't believe that we could repay the cleaning bill that we've amounted so far.
 
-No, heavens, not.
+[01:31:18] Art Bell:  
+And get our deposit back?
+
+[01:31:20] Caller 22 (Matt):  
+Oh, heavens not.
 
 [01:31:21] Art Bell:  
 No,
@@ -1681,7 +1685,7 @@ Art. I'm calling. I'd like to say two things. I and I love your show.
 Thank you.
 
 [01:43:50] Caller 26:  
-You got a great show. Second, I've where I am now. I'm in Portland, Idaho, just outside of Spokane. I can hardly pick up your show.
+You got a great show. Second, I've where I am now. I'm in Coeur d'Alene, Idaho, just outside of Spokane. I can hardly pick up your show.
 
 [01:43:59] Art Bell:  
 Ah.

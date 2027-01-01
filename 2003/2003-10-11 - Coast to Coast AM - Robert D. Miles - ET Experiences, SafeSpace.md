@@ -1137,7 +1137,13 @@ Really?
 Yeah.
 
 [01:18:11] Art Bell:  
-No, little pouch with an in-flight high. You're on a gray 54 saucer. Please note the exit location. No, no, no, it wasn't. And still, you're calm. So you look, looking back on this, Robert, you had to be, in some way, artificially calm. There's no way that any normal person could go through this experience without dread, some dread.
+No little pouch with an in-flight "Hi, you're on a gray 54 saucer. Please note the exit location"?
+
+[01:18:18] Robert D. Miles:  
+No, there sure wasn't.
+
+[01:18:19] Art Bell:  
+No, no. And still, you're calm. So you look, looking back on this, Robert, you had to be, in some way, artificially calm. There's no way that any normal person could go through this experience without dread, some dread.
 
 [01:18:37] Robert D. Miles:  
 Well, the only thing I can say is that if you experienced that energy, that would be the only kind of.
@@ -2244,7 +2250,7 @@ Well, I think that all around us are miracles, and I think.
 Well, point one out.
 
 [02:27:31] Robert D. Miles:  
-Well, to me, just the miracle of being able to communicate to your listening audience that that a fifty years ago wouldn't even be possible. The miracle of the computer, and you know, they may seem you know they seem miraculous.
+Well, to me, just the miracle of being able to communicate to your listening audience that that a fifty years ago wouldn't even be possible. The miracle of the computer, and you know, they may seem you know they seem miraculous to somebody.
 
 [02:27:53] Art Bell:  
 That was a pretty good answer, actually. That was but not a bad answer.
@@ -2660,7 +2666,7 @@ In fact, there is an argument, Robert, that you're going to have to deal with, a
 I agree with you, and there's definitely a threat. Threat is the Federation, and the threat is the catastrophe that faces planet Earth.
 
 [02:45:19] Art Bell:  
-But you couldn't convince the people with the script of that, right? Or modifying the script.
+But you couldn't convince the people with the script of that, right? Who were modifying the script.
 
 [02:45:23] Robert D. Miles:  
 That's correct.

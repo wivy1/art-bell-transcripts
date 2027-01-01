@@ -835,7 +835,7 @@ No, he's gone. He's gone. He's gone. But he said what he said was he said he had
 Well, I know exactly what he was talking about because many people when they are in a close encounter situation. If their fear, they overcome their fear, as he did. He reports having done. Then it changes. The whole experience changes, including the way the Grays act. It all changes. I've had that to an extent. I've had that experience.
 
 [02:03:20] Art Bell:  
-The very same thing, Whitley, is reported with people who have had out-of-body experiences. The ones who have close to out-of-body experiences have a tremendous amount of fear. They're frozen. They're scared to death. If they somehow can get past that initial frozen fear, they seem to have a good experience. I've never managed to make it past. Well, except when I'm here.
+The very same thing, Whitley, is reported with people who have had out-of-body experiences. The ones who have close to out-of-body experiences have a tremendous amount of fear. They're frozen. They're scared to death. If they somehow can get past that initial frozen fear, they seem to have a good experience. I've never managed to make it past. Well, except once.
 
 [02:03:42] Whitley Strieber:  
 Well, I've had a - I had a - one really cool out-of-the-body experience that got me to go to - I went to one of Bob Monroe's Gateway weekends at his foundation at that time, right after this experience, because it was a perfect split. And I moved out into the room. I was still in this level of reality. I was completely separate from my body. I could see myself and my wife there in the bed, and I moved out through the wall and the window into the front yard. It was - oh, it was magnificent, just marvelous. It was -

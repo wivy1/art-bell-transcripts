@@ -1522,10 +1522,10 @@ Hi.
 Hi. I am blind woman, but I had a so far I have a lot of experience. I was visiting my kids, and my daughter she set alarm like a 6:30, and I woke up and suddenly lady standing right in front of me in the white dress and all that stuff, and I said, "Are you an angel?" I said yes. I mean no, she didn't say nothing, but she smiles like a peaceful smile, but her face is kind of having a lot of pain or something, so I used angel and she smiled at me, and she trying to say something, and my daughter she got up and closed the door and suddenly she just disappeared. So I told my daughter, I said, I just saw an angel. I'm blind. So anyway, when my mother died, and I had a dream. It was like an open field. It's like some open valley, and my mother was standing there. She had a white jacket and a blue skirt, and she's saying, "You gotta take care of yourself," and say, "Mom, where you going?" And I wanna give you a hug. And she said she backed off, and she said, "Now I gotta go." And I said, "Where are you going, Mom? Please come back and - come back!" And say, "I gotta go. You be take care of now." And I woke up; it was a dream.
 
 [02:34:08] Art Bell:  
-No, maybe -
+No, maybe it was a dream.
 
 [02:34:08] Caller 20:  
-My mother passed away.
+And my mother passed away.
 
 [02:34:10] Art Bell:  
 Maybe it was a dream, and maybe not. But these stories come to us across all lines, and the you know we could sit here, doctor, and we could take calls and take calls and take calls, and never run out of them. There are so many of these stories that it seems to me, nobody who does a serious investigation into this area can come away saying there is not something else. There is not something more.

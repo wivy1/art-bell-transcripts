@@ -482,7 +482,7 @@ Well, I called her.
 Yeah.
 
 [00:33:00] Amarillo Slim:  
-And I called her with the weakest ten. I called her with two fives. I'm talking about something that a couple of years good salary, you know. And it got awful quiet in that room. But I knew her hand, so word got out. Some stupid interstellar thing went and told her what had happened to her. So the next time she played me, she played me again. Next time she played me, she played me down at the Golden Nugget. Yeah, I know it was. And they had told her that she couldn't talk to me, so she showed up with one of them little old discs that plays music and headphones over both ears.
+And I called her with the weakest ten. I called her with two fives. I'm talking about something that a couple of years good salary, you know. And it got awful quiet in that room. But I knew her hand, so word got out. Some stool pigeon or tattletale went and told her what had happened to her. So the next time she played me, she played me again. Next time she played me, she played me down at the Golden Nugget. Yeah, I know it was. And they had told her that she couldn't talk to me, so she showed up with one of them little old discs that plays music and headphones over both ears.
 
 [00:33:41] Art Bell:  
 Yeah.

@@ -669,10 +669,10 @@ An easy cop-out answer though is virtual certainty. There'll be some bad, at lea
 Well, one little brief note here: in Iraq, right now, they certainly are managing on a daily basis to blow up, have people give their lives, and that's a kind of a scary thing to think about. I mean, so many people willing to give their own life to push the button to kill others. In this case, many times Iraqi police and American soldiers. So there's no shortage of people willing to kill themselves to do these deeds in Iraq. What makes you think that couldn't be transported here?
 
 [01:00:12] Bart Kosko:  
-Well, two distinctions. Art. First-
+Well, two distinctions, Art. First, these are-
 
 [01:00:14] Art Bell:  
-Certainly, I mean, our ironclad borders we have, right, where nobody-
+You mean our ironclad borders we have, right, where nobody-
 
 [01:00:18] Bart Kosko:  
 That's the second distinction we make. We have the oceans, and we have look. We paid a high price with the Patriot Act and the billions we've spent on security, but we got something for it. We have much more secure borders than we did before. Not secure enough, maybe. We don't search containers like we ought to, and things like that. But it's not like it used to be before 2001. So coming into this country, sneaking in weapons or other things, is substantially more difficult than it was a few years ago. And we have the oceans. The second point is, we have to be careful here with their terms. I think these are insurgents fighting what has become an occupier.

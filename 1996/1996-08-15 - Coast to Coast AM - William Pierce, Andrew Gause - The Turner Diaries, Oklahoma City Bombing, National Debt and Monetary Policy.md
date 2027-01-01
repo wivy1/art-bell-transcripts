@@ -299,10 +299,13 @@ Now, again, asking you, would you, in other words, your personal preference? Wou
 Want to happen? Well, I've always been a peaceful man. I've been sort of a scholar, a tinkerer, a nature lover. I've never really been a warrior, except you know I went to military school when I was a teenager. But aside from that, I've not been a warlike person. I've never been a violent person. I would like to see a peaceful resolution to our problems. I just don't happen to believe that we will have a peaceful resolution.
 
 [00:37:12] Art Bell:  
-But while you suggest that about yourself, you're saying you will not practice what you in essence preach-that we must become.
+But while you suggest that about yourself, you're saying you will not practice what you in essence preach-that we must become-
 
-[00:37:21] Art Bell:  
-Hold on a second. That we must become participants in change.
+[00:37:20] William Pierce:  
+Well, no, hold on a second. The Turner-
+
+[00:37:22] Art Bell:  
+That we must become participants in change.
 
 [00:37:25] William Pierce:  
 The Turner Diaries is not a book of advocacy. It's not a book which says this is the way the future should be. It's a book which says this is the way the future will be.
@@ -386,10 +389,10 @@ Mm-hmm.
 And for outlawing firearms. I don't believe that. I don't believe the government blew up the building themselves. But I always wondered what happened to these unexploded bombs that they were talking about early in the newsreel coverage of this thing.
 
 [00:46:30] Art Bell:  
-Don't know. Any large event like that gets conspiracy theories wound into conspiracy theories, right? I've heard them all. You know,
+Don't know. Any large event like that gets conspiracy theories wound into conspiracy theories. I've heard them all, you know.
 
-[00:46:38] William Pierce:  
-Theories. I'm talking about the news reports.
+[00:46:36] William Pierce:  
+Right. I'm not talking so much about the theories. I'm talking about the news reports.
 
 [00:46:40] Art Bell:  
 Yes, I recall the news reports, and I think there was an explanation that they were there for training, or they were there. I can't exactly recall, but it did sort of drop off. Then there were people who said that well, there were two explosions, not one, and they attempted to produce seismic records that indicated that was so, and you know, and on and on. And then, of course, John Doe number two. We could go on and on about the sort of urban myths, maybe some of them not myths that have grown out of this.

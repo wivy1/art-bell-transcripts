@@ -137,7 +137,7 @@ And it's connected, Art. It's connected with mathematics. Carl Munck has done so
 You don't think it's a tomb?
 
 [00:29:13] Boris Said:  
-No, I don't think it's a tomb for very simple reason. I've never found a body there. There are no decorations. It is unlike any other tomb in Egypt. If it's a tomb,
+No, I don't think it's a tomb for very simple reason. They've never found a body there. There are no decorations. It is unlike any other tomb in Egypt. If it's a tomb,
 
 [00:29:22] Art Bell:  
 Therefore, if it is not a tomb, what do you believe it to be?

@@ -317,7 +317,7 @@ Well, I mean the figures are there. People debate five or more percent one way o
 All right. Let's talk about malpractice for a second. Let's say we want to get rid of the concept of malpractice. How do you get rid of then, or how do you address incompetence?
 
 [00:29:48] Patch Adams:  
-Well, you think slapping a lawsuit on somebody's going to get them to stop being incompetent? Well, it's such an absurdist thing. Most lawsuits have nothing to do with competence.
+Well, you think slapping a lawsuit on somebody's going to get them to stop being incompetent? Well, it's such an absurdist thing. Most lawsuits have nothing to do with competence. It has to do with greed.
 
 [00:29:58] Art Bell:  
 No, but I mean, how do you root out truly incompetent doctors? What method do you use?
@@ -1487,7 +1487,7 @@ Well, I mean, as a gesture of goodwill and hope for humanity. I mean, but let's 
 Yeah. I don't foresee that occurring. I mean, you listen to the man for two hours. Do you think that it's likely?
 
 [01:48:50] Caller 5 (Jeff):  
-No, but if people own a piece of something, if they could sit there and say, "Hey, you know what? I am helping somebody in West Virginia."
+No, but if people own a piece of something, if they could sit there and say, "Hey, you know what? I am helping somebody in West Virginia. I own a piece of it."
 
 [01:48:57] Art Bell:  
 Well, I I've read look, I read his book, and I can tell you what he would say right now. He would say that that stock, that money that you're talking about, would be control. And with the minute there was control, he wouldn't have his vision.
@@ -1625,10 +1625,16 @@ Right. Exactly. And so, like, I think that you know, there's a lot of, as John L
 I hope so. You know, there's that old thing about throwing enough against the wall eventually something will stick.
 
 [01:56:17] Caller 8 (Aben):  
-Exactly. Well, we're doing on experiments and in research and development of workaround economics in community development here in Oregon, and we're musical activists. And in my younger days, I spent 14 years as a hitchhiker. And I sent you an email about it. Is that like a needle in a haystack trying to get an email to you?
+Exactly. Well, we're doing on experiments and in research and development of worker-owned economics in community development here in Oregon, and we're musical activists. And in my younger days, I spent 14 years as a hitchhiker. And I sent you an email about it. Is that like a needle in a haystack trying to get an email to you?
 
 [01:56:39] Art Bell:  
-Kind of. People at a time. Kind of. You've got to put something in the subject line that will grab my attention because when you get that, you know, I know, and I apologize to people for it, but there's no other way. When you get 1,000 to 2,000 emails a day, right? If you've got to use triage because nobody could sit down. There's not enough hours in the day to do it, and I insist on reading my own mail. So all I can do is look at the subject line, and if that grabs me, I read the email.
+Kind of.
+
+[01:56:39] Caller 8 (Aben):  
+Thousand people at a time?
+
+[01:56:40] Art Bell:  
+Kind of. You've got to put something in the subject line that will grab my attention because when you get that, you know, I know, and I apologize to people for it, but there's no other way. When you get 1,000 to 2,000 emails a day, right? If you've got to use triage because nobody could sit down. There's not enough hours in the day to do it, and I insist on reading my own mail. So all I can do is look at the subject line, and if that grabs me, I read the email.
 
 [01:57:10] Caller 8 (Aben):  
 Well, I'm gonna send you a subject line having to do with worker ownership. We have a nonprofit organization. I have quite a story myself, and I would love to be on your show.
@@ -2408,13 +2414,25 @@ Did you really?
 Yes, sir.
 
 [02:34:05] Art Bell:  
-And that just scares the hell out of me. I mean, 850 miles and you don't even know how you did it. Well, the thing is, is that. And what? What? What? What? What do those big rigs weigh? Roughly?
+And that just scares the hell out of me. I mean, 850 miles and you don't even know how you did it.
+
+[02:34:12] Caller 18:  
+Well, the thing is, is that I did the 800-
+
+[02:34:13] Art Bell:  
+And what? What? What? What? What do those big rigs weigh? Roughly?
 
 [02:34:17] Caller 18:  
 Ah, I was grossed out at 80,000.
 
 [02:34:19] Art Bell:  
-Did you say 80,000? 80,000 grossed out weight. 80,000 pounds. Barreling down the interstate, 850 miles. You don't even know how you did it.
+Did you say 80,000?
+
+[02:34:21] Caller 18:  
+80,000 grossed out weight.
+
+[02:34:22] Art Bell:  
+80,000 pounds. Barreling down the interstate, 850 miles. You don't even know how you did it.
 
 [02:34:29] Caller 18:  
 But the thing is, is that 850 miles was in a six-hour period, and that's-I mean-I can document and prove this. And the thing is, is after this incident happened a month later, I went and got my haircut. I always had long hair,

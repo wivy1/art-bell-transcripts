@@ -276,13 +276,13 @@ So I think it's pretty much incoming debris as part of a larger two and a half m
 Mike.
 
 [00:15:52] Caller 6 (Mike):  
-Okay. What a what official information sources do you have that can actually corroborate this? Besides the YouTube, because anything YouTube, I normally write off because YouTube has probably told us since.
+Okay. What a what official information sources do you have that can actually corroborate this? Besides the YouTube, because anything YouTube, I normally write off because YouTube has probably told us since 2005-
 
 [00:16:05] Caller 5 (Ronald):  
-I called the Jet Propulsion
+I called the Jet Propulsion-
 
-[00:16:08] Caller 6 (Mike):  
-Every other year.
+[00:16:07] Caller 6 (Mike):  
+the world's gonna end every other year.
 
 [00:16:10] Caller 5 (Ronald):  
 I called the Jet Propulsion Laboratory at NASA to ask them about it, and they would not discuss any incoming asteroid. any asteroid theories? So I went to the only source that I know of that might be that someone would take seriously, and called them. And I even have a recording of that video.
