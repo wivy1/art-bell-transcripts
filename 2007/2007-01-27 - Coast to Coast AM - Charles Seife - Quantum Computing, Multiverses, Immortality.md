@@ -1307,10 +1307,10 @@ Yes.
 because you can't accept things that other people accept without a certain level of proof. But at the same time, it gives you more confidence in what you know is absolutely true.
 
 [02:10:28] Art Bell:  
-Can you understand the frustration, though, Charles, that these people, millions of them, have had these experiences that they know are true, and they may not be repeatable? They may not come on demand, but by God, they happened, and so they feel a frustration with scientists who say, "Well, they don't say anything; they laugh."
+Can you understand the frustration, though, Charles, that these people, millions of them, have had these experiences that they know are true, and they may not be repeatable? They may not come on demand, but by God, they happened, and so they feel a frustration with scientists who say- well, they don't say anything; they laugh.
 
 [02:10:50] Charles Seife:  
-Well, I absolutely understand that, and there's certainly things that are going on that physicists and scientists don't accept that are true. I mean, there's no question about that. But it science advances slowly, and I'll say it just things that are true will have their time, and science will come around. It just may not be.
+Well, I absolutely understand that, and there's certainly things that are going on that physicists and scientists don't accept that are true. I mean, there's no question about that. But it science advances slowly, and I'll say it just things that are true will have their time, and science will come around. It just may not be fas-
 
 [02:11:16] Art Bell:  
 That'll be our hope. Joe in Toronto, Canada. You're on with Charles Seife. Hi.
