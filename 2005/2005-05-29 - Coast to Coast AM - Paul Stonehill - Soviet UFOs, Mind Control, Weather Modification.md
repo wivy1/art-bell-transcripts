@@ -558,7 +558,7 @@ Mm-hmm.
 There was a similar story which I saw and I'll never forget about Russia, in which discs hovered above Russian ICBM sites and actually initiated launch sequences. Is that a true story?
 
 [01:01:08] Paul Stonehill:  
-The story is true. 1982, Ukraine, and I basically, you know, come down to it, a nuclear war, you know, could have been able to a nuclear war could have started any moment, and that's one of the most sinister cases, but by no means the only case of an-
+The story is true. 1982, Ukraine, and I basically, you know, come down to it, a nuclear war, you know, could have been able to a nuclear war could have started any moment, and that's one of the most sinister cases, but by no means the only case of an interaction.
 
 [01:01:25] Art Bell:  
 I'm sure that's not all, but I'm I want to be straight on what actually did happen. The story I got was that these ICBMs actually went into launch sequence. The countdown began. They couldn't stop it. They ended up ripping out consoles and checking everything out, and never did find anything wrong. I mean, is that basically how it-

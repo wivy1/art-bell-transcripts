@@ -2776,13 +2776,13 @@ Would turn poisonous.
 And red.
 
 [02:00:37] Caller 35 (Tom):  
-And red. Well, that's one idea. The bottom line is, you're the guy
+And red. Well, that's one idea. The bottom line is, you're the guy that's saying [inaudible]-
 
 [02:00:42] Art Bell:  
-That's saying turning water red, sir, has applications.
+I think turning water red, sir, has biblical-
 
-[02:00:48] Caller 35 (Tom):  
-Yes. Yes. Well, but the idea is that if your well goes bad, you're done. I mean, you can have all the food in the world, but I mean, you've got to have your 2 gallons of water a day.
+[02:00:47] Caller 35 (Tom):  
+Applications. Yes. Yes. Well, but the idea is that if your well goes bad, you're done. I mean, you can have all the food in the world, but I mean, you've got to have your 2 gallons of water a day.
 
 [02:01:01] Art Bell:  
 Water is absolutely critical.

@@ -1135,7 +1135,7 @@ Thank you.
 You mentioned that we're going to hear some whoops, as it were. Again, recorded what? Same place?
 
 [01:27:10] Ron Morehead:  
-Same place. All these were recorded in the same.
+Same place. All these were recorded in the same camp.
 
 [01:27:12] Art Bell:  
 Same place. Okay.

@@ -1688,7 +1688,7 @@ I'm sorry. You guys played right into my comment about asking her, your guest, i
 I'm afraid not.
 
 [02:06:42] Caller 6:  
-Okay. He what started his work was he witnessed two UFOs. He was a pilot, and he started trying to figure out the grid lines and the ley lines of the Earth, and how you could use the electromagnetic field and the gravitational. Basically, with his calculations, he kind of came up with the proof that you can generate a wormhole or a gateway or a portal, because with Einstein's equations, it the speed of light.
+Okay. He what started his work was he witnessed two UFOs. He was a pilot, and he started trying to figure out the grid lines and the ley lines of the Earth, and how you could use the electromagnetic field and the gravitational. Basically, with his calculations, he kind of came up with the proof that you can generate a wormhole or a gateway or a portal, because with Einstein's equations, it the speed of light [inaudible] constant.
 
 [02:07:12] Lisa Randall:  
 Einstein's equations are not adequate to do that.

@@ -1070,10 +1070,10 @@ That's for darn sure.
 And I went out and found old abandoned two-track roads in that area, and sure enough, they were like that. They were grown over, but the ruts were there, and the bump in the middle was there.
 
 [01:16:53] Art Bell:  
-You could see that old road
+You could see they're old roads.
 
-[01:16:55] William H. Doleman:  
-Flat-bottomed, and it was the uneroded part was kind of round-bottomed, just slightly depressed. The eroded part was flat-bottomed. It wasn't a road. There wasn't a road. There wasn't any uneroded two-track past it in either direction.
+[01:16:54] William H. Doleman:  
+This thing was flat-bottomed, and it was the uneroded part was kind of round-bottomed, just slightly depressed. The eroded part was flat-bottomed. It wasn't a road. There wasn't a road. There wasn't any uneroded two-track past it in either direction.
 
 [01:17:09] Art Bell:  
 Did you bring back any soil samples or thing samples from that area?
