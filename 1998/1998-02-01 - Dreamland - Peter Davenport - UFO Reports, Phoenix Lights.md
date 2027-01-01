@@ -630,6 +630,9 @@ Bye.
 [00:32:47] Art Bell:  
 All right. By now, the 911 dispatcher is getting very, very curious about what's going on. And again, he's about to start to try to make calls to figure out what is going on, and now that's what you're going to hear. He's now dialing up what he thinks is the weather service. All right, so he decides that that is not a good number, and so he's going to call a number where he can reach a human being. That's what you're listening to. 911 dispatcher. Here we go.
 
+[00:33:39] Jack Bushong (recording):  
+Weather Service, Muskegon.
+
 [00:33:41] Unknown Speaker 4 (recording):  
 Hi, Muskegon. This is Ottawa County 911 calling.
 

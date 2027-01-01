@@ -2240,7 +2240,7 @@ And he said a really unusual thing. It was "Under yours." And I said, "Well, und
 Logical questions.
 
 [01:58:01] Jim Dilettoso:  
-Yes. And he said, "You'll be contacted." And I said, "Well, you've got to be joking. I mean, this is very powerful. What you're wanting me to read here, and your contention is that the person who wrote this earlier paper is the person who wrote this." And he said - then another one of the three said, "Yes, he asked us to bring it to you." And I said, okay. Well, I'll just have to look into this and study it. I'm not sure what I'm supposed to do next. And I said, am I a candidate for something? And then there was some other dialogue that we shouldn't discuss here. That made note of the fact I made note of the fact that they already knew things that I was surprised that they knew. And I said there were some other things that were said, and my final comment was, well, where should I discuss this? And the third gentleman who hadn't spoken at all said, you'll know. I said that's very ambiguous. I'll know. He said, "Well, you've handled things very well up to now." So, and I didn't know in what context that was UFO research. But you know the degrees that these have happened because I've been involved with this for a long time. And in certain circles where my work is regarded, I later assumed that they knew of that. And then subsequent phone calls that I've had to indicate a very high level of interest in the fact that I have access to and have the original tapes.
+Yes. And he said, "You'll be contacted." And I said, "Well, you've got to be joking. I mean, this is very powerful. What you're wanting me to read here, and your contention is that the person who wrote this earlier paper is the person who wrote this." And he said - then another one of the three said, "Yes, he asked us to bring it to you." And I said, okay. Well, I'll just have to look into this and study it. I'm not sure what I'm supposed to do next. And I said, am I a candidate for something? And then there was some other dialogue that we shouldn't discuss here. That made note of the fact I made note of the fact that they already knew things that I was surprised that they knew. And I said there were some other things that were said, and my final comment was, well, where should I discuss this? And the third gentleman who hadn't spoken at all said, you'll know. I said that's very ambiguous. I'll know. He said, "Well, you've handled things very well up to now." So, and I didn't know in what context that was. UFO research? But you know the degrees that these have happened because I've been involved with this for a long time. And in certain circles where my work is regarded, I later assumed that they knew of that. And then subsequent phone calls that I've had to indicate a very high level of interest in the fact that I have access to and have the original tapes.
 
 [01:59:58] Art Bell:  
 So you think you're dealing with the government?
@@ -2570,7 +2570,7 @@ To a whole audience.
 To a whole audience.
 
 [02:18:13] Art Bell:  
-In front of a camera.
+In front of a camera?
 
 [02:18:14] Dick Allgire:  
 Well, I wasn't rolling at that time. He's giving the same presentation tomorrow. I may go take a camera and actually tape that. I'll have to see if I can get away and do that.

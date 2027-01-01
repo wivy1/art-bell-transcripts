@@ -908,13 +908,13 @@ Yes, I did that. We were only denied doing that with Dr. L, and so we knew the l
 All right, so you say you've already done.
 
 [01:01:01] Caller 1 (Richard Motzer):  
-I've already done that
+I've already done that - was the first thing we did.
 
 [01:01:02] Art Bell:  
 With the same camera, and you can't see it. You claim.
 
 [01:01:07] Caller 1 (Richard Motzer):  
-On that one location. Now on the others, of course, you can. Mr. Christian's patio looks directly southwest, and that's how he shot it. And I shot also 35 millimeter as well as 30 camcorder footage again, so we can make that reference. That had to be done.
+On that one location. Now on the others, of course, you can. Mr. Christian's patio looks directly southwest, and that's how he shot it. And I shot also 35 millimeter as well as camcorder footage again, so we can make that reference. That had to be done.
 
 [01:01:23] Art Bell:  
 All right, Jim, have you done the same thing?

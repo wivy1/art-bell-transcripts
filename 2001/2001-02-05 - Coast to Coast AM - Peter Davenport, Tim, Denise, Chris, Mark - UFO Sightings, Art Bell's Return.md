@@ -1219,7 +1219,7 @@ How well? How much more visible was it through the binoculars?
 Well, we're looking through Zeiss binoculars, good optics, and it's extremely visible. I mean, I can see everything about it, and it's just it's like it's barely even moving. It's climbing and it's going away, so I couldn't really accurately judge the speed.
 
 [01:59:08] Art Bell:  
-Well, let me ask you this: our previous two guests, I asked because one commented, "Did you see?" Do you both think you saw a spacecraft?
+Well, let me ask you this: our previous two guests, I asked because one commented. Did you see- do you both think you saw a spacecraft?
 
 [01:59:20] Mark:  
 You know, I don't know what I saw. I've never seen anything like it before, and I could tell you what it wasn't. I kind of agreed with what I think her name was, Denise.
@@ -1504,7 +1504,13 @@ I'll let Chris take that.
 Really? Okay.
 
 [02:16:15] Chris:  
-There, there really wasn't anything. There was when I got home several days later. I was in the shower and I noticed some stinging on my ankle and I looked down. And I still attribute it to a spider in the bed or something. But I had pretty much a perfect inch by three inch L shaped dots, kind of a perfect alignment on the side of my ankle. But they went away, and there's been nothing there, so that was probably pure coincidence. But at the time, you know, it seemed a little strange. But this thing was just as real as it can get. I mean, there's no light anomaly. This was a perfectly clear night, no wind, probably 45 degrees. It was a real deal. Yeah, I mean, there was no mistaking a light anomaly, a cloud anomaly. You know, things that you hear people, and this was right there.
+There, there really wasn't anything. There was when I got home several days later. I was in the shower and I noticed some stinging on my ankle and I looked down. And I still attribute it to a spider in the bed or something. But I had pretty much a perfect inch by three inch L shaped dots, kind of a perfect alignment on the side of my ankle. But they went away, and there's been nothing there, so that was probably pure coincidence. But at the time, you know, it seemed a little strange. But this thing was just as real as it can get. I mean, there's no light anomaly. This was a perfectly clear night, no wind, probably 45 degrees.
+
+[02:17:12] Mark:  
+It was a real deal.
+
+[02:17:13] Chris:  
+Yeah, I mean, there was no mistaking a light anomaly, a cloud anomaly. You know, things that you hear people, and this was right there.
 
 [02:17:23] Art Bell:  
 Not a lot of swamp gas in Idaho.
