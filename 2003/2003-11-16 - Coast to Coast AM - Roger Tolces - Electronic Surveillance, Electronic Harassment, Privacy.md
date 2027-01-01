@@ -1620,10 +1620,10 @@ Oh, indeed!
 And he's the first guy to pull it off. Say, well, yeah, just give it to Hughes. Hughes Corporation, give the license to the corporation. Of course, he had enough money to juice everybody up, and everybody, you know, he was coming in. He just got, he just sold TWA for $500 million, and he went down on the strip and bought everything-five hotels-and and just they saw the money flow and the legitest legitimacy, and that was it. They just put them, they put the corporation name on it, and that started the flow.
 
 [01:50:35] Art Bell:  
-Absolutely, a fascinating history. So I would love, indeed, to interview the person you were talking about, Jack.
+Absolutely, a fascinating history. So I would love, indeed, to interview the person you were talking about.
 
 [01:50:39] Roger Tolces:  
-Well, yeah, well, and you know, it's just great to get these people where they're still here, and he was there. He was here there the night that Howard died down in Bermuda as well.
+Oh, Jack Real, yeah. Well, and you know, it's just great to get these people while they're still here, and he was there. He was here there the night that Howard died down in Bermuda as well.
 
 [01:50:49] Art Bell:  
 Oh, I'd love to interview him. So yes, let's arrange that. In the meantime, let's talk for a second about, and I know people want to know about this. How do they recognize if they are a victim of harassment or something even less? I mean, even your phone's tapped. There's, is there any real way to know, Roger? Are you the guy? I mean, you got to call Roger to know or what?

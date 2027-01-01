@@ -1585,7 +1585,7 @@ Right.
 Will the contaminated runoff from Fukushima will it further imperil phytoplankton?
 
 [03:04:44] Paul Gunter:  
-We've seen studies that show that phyto that the plankton being you know the single cell and fundamental building block of the biology the marine biology they concentrate radioactive isotopes like cesium-137. The study I saw was a thousand times the phytoplankton itself can become a thousand times more radioactive gram than per gram of water that surrounds it. So this is just an illustration of how you begin to reverse the dilution of pollution, which then begins this concentration then back up through the food chain.
+We've seen studies that show that phyto that the plankton being you know the single cell and fundamental building block of the biology the marine biology they concentrate radioactive isotopes like cesium-137. The study I saw was a thousand times the phytoplankton itself can become a thousand times more radioactive per gram than per gram of water that surrounds it. So this is just an illustration of how you begin to reverse the dilution of pollution, which then begins this concentration then back up through the food chain.
 
 [03:05:37] Art Bell:  
 Okay, Alabama, Rob.
@@ -1834,7 +1834,7 @@ That's the goal.
 Okay, my question is this: these rods that are contained and properly done. So, why couldn't we do what you're talking about with the container inside a container inside a container? Blah blah blah, and put these things on a space shuttle to Pluto.
 
 [03:25:33] Paul Gunter:  
-Well, I was in Concord, New Hampshire, in January of 1986 when the Challenger blasted off and blew up with the Concord High School teacher, Christa McAuliffe. So we were, you know, I was I watched the shuttle operation. If that had been loaded with nuclear waste, you could kiss these coasts off.
+Well, I was in Concord, New Hampshire, in January of 1986 when the Challenger blasted off and blew up with the Concord High School teacher, Christa McAuliffe. So we were, you know, I was I watched the shuttle operation. If that had been loaded with nuclear waste, you could kiss the East Coast off.
 
 [03:26:03] Art Bell:  
 Yeah, it would have been at altitude. Oh my God, would have been horrible. That's you know, as you roll through all of these options and suggestions by people, there's nothing really good about any of them, is there?

@@ -371,7 +371,7 @@ Until well there was a big I mean we're not talking here Chicken Little if the s
 Mm
 
 [00:38:41] Karl Grossman:  
-It disintegrated the 2.1 pounds of plutonium spread all over the planet. Dr. John Gofman, I mentioned him before, University of California at Berkeley, has long connected the SNAP 9A accident with an increased level of lung cancer.
+It disintegrated. The 2.1 pounds of plutonium spread all over the planet. Dr. John Gofman, I mentioned him before, University of California at Berkeley, has long connected the SNAP 9A accident with an increased level of lung cancer.
 
 [00:38:59] Art Bell:  
 Oh, let me tell you, I saw some very, very interesting cancer stats, indicating that the amount of cancer for American men since World War II is up 300%. Now, I just cannot imagine why that would be. That's non-smoking related cancer, by the way. I'll tell you what. Hold tight. We'll come back after the top of the hour and continue with this. 72.3 pounds of plutonium oxide. We'll be back.
@@ -1184,7 +1184,7 @@ Ah, they may be. I don't know what else the Air Force will be doing. If they're 
 Yeah, they can definitely
 
 [01:34:40] Caller 8:  
-Imaging or something like that.
+3D imaging or something like that.
 
 [01:34:42] Art Bell:  
 They can definitely yeah. You could be exactly right. And you know, spy satellites are designed to be able to be moved around in orbit so they can look at what they want.

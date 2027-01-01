@@ -104,7 +104,13 @@ Yeah, Graham Hancock's
 Right.
 
 [00:15:08] Steve Smith:  
-Fingerprints of the Gods, and Randy happened to mention this tooth, and I said, "What are you talking about?" And he, "Hey, Steve, remember the tooth?" Yeah, he remembered it, you know. And well, my dad had given him the shoebox, and it was in it, and he started telling me all this, and as he did it, I started to remember playing with it as a kid, and then it just kind of hit me like a ton of bricks, you know, the implications of this.
+Fingerprints of the Gods, and Randy happened to mention this tooth, and I said, "What are you talking about?" And he started-
+
+[00:15:15] Art Bell:  
+"Hey, Steve, remember the tooth?"
+
+[00:15:17] Steve Smith:  
+Yeah, he remembered it, you know. And well, my dad had given him the shoebox, and it was in it, and he started telling me all this, and as he did it, I started to remember playing with it as a kid, and then it just kind of hit me like a ton of bricks, you know, the implications of this.
 
 [00:15:35] Art Bell:  
 What you really had?
@@ -1743,7 +1749,7 @@ That would be us. And I think you know, if we, I'm not, I don't want to sensatio
 No, that's fine. You just tell me what's in there.
 
 [02:07:10] Michael Horn:  
-Here's the rest of it. It will be another 11 years of poverty, starvation, nuclear radiation, crippling mutations. People who would even survive this would be contaminated and burned. There would be skin diseases, and you know what? From biological warfare, it would be human freaks would be coming out of this. It would be a horror, and we can stop that. Now they are. I'll move it right to a couple points. There is another warning sign, and if this occurs, it is virtually irrevocable. Then we have gone too far.
+Here's the rest of it. It will be another 11 years of poverty, starvation, nuclear radiation, crippling mutations. People who would even survive this would be contaminated and burned. There would be skin diseases, and you know what? From biological warfare, it would be vicious human freaks would be coming out of this. It would be a horror, and we can stop that. Now they are. I'll move it right to a couple points. There is another warning sign, and if this occurs, it is virtually irrevocable. Then we have gone too far.
 
 [02:07:47] Art Bell:  
 And we've gone too far.

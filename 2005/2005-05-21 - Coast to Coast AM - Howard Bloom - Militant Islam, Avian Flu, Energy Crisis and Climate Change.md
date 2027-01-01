@@ -934,7 +934,7 @@ And Tony Blair went in front of the Parliament, and you probably saw it.
 Of course.
 
 [01:18:50] Howard Bloom:  
-Said I have information that demonstrates within 24 to 48 hours, weapons of mass destruction could be mobilized in Iraq against us.
+And he said, "I have information that demonstrates within 24 to 48 hours, weapons of mass destruction could be mobilized in Iraq against us."
 
 [01:18:58] Art Bell:  
 That's right.

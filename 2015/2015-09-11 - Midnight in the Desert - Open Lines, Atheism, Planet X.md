@@ -1470,7 +1470,7 @@ Well, where he goes with that is that when you take something holy and you desec
 Okay, but why would people of the same sex who get married be desecrating anything because they're actually in love? They want to be married.
 
 [01:01:56] Caller 16 (Johnny):  
-Well, well, I have kind of mixed feelings about it because constitutionally I don't see a problem with it, but from a biblical perspective, it's just it's totally not what God taught. I mean, it's not marriage supposed to be between man and woman, and
+Well, well, I have kind of mixed feelings about it because constitutionally I don't see a problem with it, but from a biblical perspective, it's just it's totally not what God taught. I mean, it's not- Marriage supposed to be between man and woman, and
 
 [01:02:12] Art Bell:  
 Okay, so you think we've turned away from all of that, and that is sin, and we are about to be judged somewhere between now and what the twenty eighth,
@@ -2861,7 +2861,7 @@ Okay.
 I just wanted to get your thoughts. So, if you don't believe in God at all, then you believe there's no moral plane that we live on, meaning that there's no consequences for anything we do at all in life.
 
 [01:49:07] Caller 15 (Matt):  
-Well, okay. Number one, I never stated that. You don't have to have morals to be anything. Like I have morals, but it's it doesn't come from religion. I have morals from being a decent human being. Like I don't know how this works, where some people, and I'm not saying you in particular, but some people make the comment, "Well, if you're an atheist, what stops you just from raping, killing, and all that stuff?" Because I don't do that because I'm, you know, Christian or whatever. Like that, I don't have those thoughts. I'm a very calm individual. I have empathy for other individuals, and there is consequences in what we do. We have laws to justify those things, and I think that inherently, from what we see and how we get treated, we realize if you believe in some sort of, I guess, you know, what everyone call golden rule, or just from life experience, you'll go ahead and realize you shouldn't do some things. You wouldn't want them done to you, would you?
+Well, okay. Number one, I never stated that. You don't have to have morals to be anything. Like I have morals, but it's it doesn't come from religion. I have morals from being a decent human being. Like I don't know how this works, where some people, and I'm not saying you in particular, but some people make the comment, "Well, if you're an atheist, what stops you just from raping, killing, and all that stuff? Because I don't do that because I'm, you know, Christian or whatever like that." I don't have those thoughts. I'm a very calm individual. I have empathy for other individuals, and there is consequences in what we do. We have laws to justify those things, and I think that inherently, from what we see and how we get treated, we realize if you believe in some sort of, I guess, you know, what everyone call golden rule, or just from life experience, you'll go ahead and realize you shouldn't do some things. You wouldn't want them done to you, would you?
 
 [01:50:10] Caller 27 (Timothy, Candlelight LM):  
 No,

@@ -2524,7 +2524,7 @@ That the same call, the former caller had queried. That's the same incident. You
 Once again, though, what I had heard is that they're using combinations of very low frequencies, and then of course you're left with-we all know-the sum and the difference of those frequencies when they beat against each other, to achieve a frequency that otherwise would never be prolific at that point in the ionosphere.
 
 [02:24:09] Joseph A. Resnick:  
-Art, one of my areas of expertise has to do with EMF, electromagnetic force weaponry, and emitter systems.
+Art, one of my areas of expertise has to do with EMF, electromotive force weaponry, and emitter systems.
 
 [02:24:16] Art Bell:  
 Yes, sir.

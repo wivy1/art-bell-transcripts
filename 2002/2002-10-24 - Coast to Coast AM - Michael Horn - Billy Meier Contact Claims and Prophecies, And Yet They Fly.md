@@ -350,7 +350,7 @@ No, but the bullet actually has. One bullet did hit him, but he had a dream the 
 Sure.
 
 [00:23:07] Michael Horn:  
-But he did that bullet did hit his person another time in the early part of the investigation when Wendelle Stevens was over. Lieutenant Colonel Wendelle Stevens, Air Force retired Lieutenant Colonel, was sitting with Billy on the front porch when Billy inexplicable- inexplicable- It's a little late at night for me, but I'll get my mouth working.
+But he did- that bullet did hit his person. Another time in the early part of the investigation when Wendelle Stevens was over, Lieutenant Colonel Wendelle Stevens, Air Force retired Lieutenant Colonel, was sitting with Billy on the front porch when Billy inexplicable- inexplicable- It's a little late at night for me, but I'll get my mouth working.
 
 [00:23:26] George Noory:  
 Hey, I'm just waking up.
@@ -464,10 +464,10 @@ Should have something for me now. Why don't we do this? Why don't you use a comp
 Yes.
 
 [00:33:33] Michael Horn:  
-UFOs. So that's something that caught my attention, because it was- it's kind of a neat sound, but, you know, maybe neat sounds could be hoaxed as well. And I even received an email earlier from an engineer who said, "Well, you know, anybody can, you know, fake sounds and this, that, and the other thing." And I thought, "Well, what about those sound recordings?" And then I did a little more research in the stuff that exists, and I found out to refresh myself that they found that there were something like 32 separate frequencies that were interfacing on cassette recordings that Meier had done along with his wife. They had something like four cassette machines in 1980. They were outside; you could even hear other ambient sounds and crickets and you know cars drive by and what have you. But they got for over 40 minutes. They recorded the sounds of these ships, and then they took them to different sound studios. There was a guy named Steve Ambrose. There was Mills Ragnarud. This was Excalibur Studios in-
+UFOs. So that's something that caught my attention, because it was- it's kind of a neat sound, but, you know, maybe neat sounds could be hoaxed as well. And I even received an email earlier from an engineer who said, "Well, you know, anybody can, you know, fake sounds and this, that, and the other thing." And I thought, "Well, what about those sound recordings?" And then I did a little more research in the stuff that exists, and I found out to refresh myself that they found that there were something like 32 separate frequencies that were interfacing on cassette recordings that Meier had done along with his wife. They had something like four cassette machines in 1980. They were outside; you could even hear other ambient sounds and crickets and you know cars drive by and what have you. But they got for over 40 minutes. They recorded the sounds of these ships, and then they took them to different sound studios. There was a guy named Steve Ambrose. There was Nils Rognerud. This was Excalibur Studios in-
 
 [00:34:35] George Noory:  
-Professional sound.
+Professional sound people.
 
 [00:34:37] Michael Horn:  
 Oh yeah, and several. There was even to a naval undersea studio, and they found that there were at least 30 or more discrete frequencies. They said that they ranged from 4 to 2,170 hertz, but they were varying on an average between 470 and 1,452 hertz. Now they noticed a whole bunch of really unique qualities about them. The amplitude of the frequencies were all you know, like they were always constantly changing. So the dominance was alternated. The wave shape was also constantly changing in a random periodic rhythm, and it caused a characteristic beat. I mean, I can go on about the unique things they found, and on and on. And they said, you know, even with synthesizers, they could not have duplicated, and probably still could not, because of the complexity, because of the way the sounds were weaving and peaking, and they were made from no known sound source.

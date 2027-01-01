@@ -350,7 +350,7 @@ Well, Lindsey, let me stop you right there. Let's take up the subject of vaccina
 [00:30:45] Lindsey Williams:  
 I am so glad that you ask about vaccinations, and I'm going to read it right from a reputable MD who is practicing today in Indiana. His doctor's name is Doctor W. B. Clark. He is a practicing MD. Now, this is not a homeopath. This is not a chiropractor. I have nothing against those. But this is a man who is a graduate of a medical school. I'm going to quote from his recent article.
 
-Cancer was practically unknown until compulsory vaccination with cowpox vaccine began to be introduced. I have had to deal with at least 200 cases of cancer, and I never saw a case of cancer in an unvaccinated person. And it continues during the 1950s and '60s. Billions of people were injected with the polio vaccine that was contaminated with SV40 virus, admitted to it by the way. 20 years later, SV40 is considered a powerful trigger of HIV, the name given to AIDS. And isn't it quite interesting that 25 years later, AIDS appeared on the scene? Now the statistics that you asked for.
+Cancer was practically unknown until compulsory vaccination with cowpox vaccine began to be introduced. I have had to deal with at least 200 cases of cancer, and I never saw a case of cancer in an unvaccinated person. And it continues during the 1950s and '60s. Billions of people were injected with the polio vaccine that was contaminated with SV40 virus, admitted to it, by the way, 20 years later. SV40 is considered a powerful trigger of HIV, the name given to AIDS. And isn't it quite interesting that 25 years later, AIDS appeared on the scene? Now the statistics that you asked for.
 
 [00:31:51] Art Bell:  
 Yes.
@@ -361,12 +361,12 @@ Polio in 1958. I'll give you three states. These come out of the state records. 
 And mothers, please learn what DPT and MMR are doing to your children, and make up your own mind, and don't let the doctor harass you.
 
 [00:32:38] Art Bell:  
-Ah, all right. Well, that's that's. You know, Lindsey, it gets to the point where what is a mother to do? In other words, who do you believe? There are responsible health officials who are saying, "Look, we've basically eliminated polio in our time, and some of these other diseases, and you vaccinate your children. We have drives to do vaccinations. We have national collection centers for vaccines and all the rest of it." And then we have people like Lindsey and other doctors telling us no vaccinations cause problems. What's a mother to do, Lindsey?
+Ah, all right. Well, that's that's. You know, Lindsey, it gets to the point where what is a mother to do? In other words, who do you believe? There are responsible health officials who are saying, "Look, we've basically eliminated polio in our time, and some of these other diseases, and you vaccinate your children. We have drives to do vaccinations. We have national collection centers for vaccines and all the rest of it." And then we have people like Lindsey and other doctors telling us, "No, vaccinations cause problems." What's a mother to do, Lindsey?
 
 [00:33:16] Lindsey Williams:  
 Well, Art, a mother could do what a doctor just begged me to do the other day when he contacted me from Minneapolis, Minnesota, and said, "Lindsey, I am sending you in the mail the little slip of paper that comes in the bottle of vaccine for DPT and MMR." And he said, "We never post these in our waiting rooms," but he said, "Please give this out to the American people everywhere you can."
 
-And I have in front of me the contents of DPT and MMR, and over on the side of the little slip of paper that the drug companies send in the bottle of vaccine to the doctor, the most startling part yet that I think I've ever written, ever read, is what reactions the people are to expect, possibly in their children after these things are given. Here it is: DPT contains, number one, formaldehyde, better known as embalming fluid. Number two, thiomersal, a mercury derivative. Number three, sodium chloride and sodium hydroxide. Number four, nitric acid and hydrochloric acid. Number five, charcoal, aluminum phosphate, and number six, sheep's blood as a culture. And then over on the side, it says that you can expect about a dozen different things. I'll only read two. Number one, convulsions. Books have been written on this subject now.
+And I have in front of me the contents of DPT and MMR, and over on the side of the little slip of paper that the drug companies send in the bottle of vaccine to the doctor, the most startling part yet that I think I've ever written, ever read, is what reactions the people are to expect, possibly in their children after these things are given. Here it is: DPT contains, number one, formaldehyde, better known as embalming fluid. Number two, thiomersal, a mercury derivative. Number three, sodium chloride and sodium hydroxide. Number four, nitric acid and hydrochloric acid. Number five, charcoal, aluminum phosphate, and number six, sheep's blood as a culture. And then over on the side, it says that you can expect about a dozen different things. I'll only read two. Number one, convulsions. Paralysis. Books have been written on this subject now.
 
 [00:34:33] Art Bell:  
 Now, to be fair, these are possible side effects, not predicted outcomes, right?
@@ -1150,7 +1150,7 @@ Well, okay, that's a fair question, Lindsey. Why hasn't it happened already? Why
 [01:33:49] Lindsey Williams:  
 Well, as let's see, as Newsweek magazine said it in their article, "The End of Antibiotics?" It said that it's only a matter of time until that particular virus of bacteria does appear at the point that the people's immune systems become so weak that it will do the very thing that the individual has just talked about. Time magazine basically said the same thing, and the latest article in some of the medical periodicals, and even this course being taught at the University of Wisconsin, is saying that get ready, it's only a matter of time.
 
-Now, why hasn't happened yet? Well, antibiotics and vaccinations and wonder drugs have only been on the market for 40 to 50 years, but we have finally arrived at the point now that every major periodical, including the Journal of the American Medical Association, Times, 60 Minutes, 48 Hours, all of the others, are saying we have arrived at that point. It's just a matter of time.
+Now, why hasn't happened yet? Well, antibiotics and vaccinations and wonder drugs have only been on the market for 40 to 50 years, but we have finally arrived at the point now that every major periodical, including the Journal of the American Medical Association, Time, 60 Minutes, 48 Hours, all of the others, are saying we have arrived at that point. It's just a matter of time.
 
 [01:34:52] Art Bell:  
 All right, Lindsey, that's a good answer. On the wildcard line, you are on the air with Lindsey Williams. Hi.
@@ -1252,7 +1252,7 @@ And I did was on the last cell phone. I also had my amalgam fillings taken out i
 All right, there it is. That oxygen-ozone therapy that 60 Minutes tried to expose not long ago. What do you think of that, Lindsey?
 
 [01:38:07] Lindsey Williams:  
-I have seen some excellent results from it. I have never tried it myself. I do know Ed McCabe. I have been on the same with him in speaking engagements at the Preparedness Expo, but I would say that the reports and the case histories that he has are very outstanding. That not only he, but many others, have of ozone therapy, and I think it's only a matter of time until it proves to be what they say it is.
+I have seen some excellent results from it. I have never tried it myself. I do know Ed McCabe. I have been on the same platform with him in speaking engagements at the Preparedness Expos, but I would say that the reports and the case histories that he has are very outstanding. That not only he, but many others, have of ozone therapy, and I think it's only a matter of time until it proves to be what they say it is.
 
 [01:38:38] Art Bell:  
 All right, very good. I want- We're going to pause here for a second. Hold on a second, Lindsey. We'll be right back to you. Yes, I too have heard a lot about that, but it's of course very controversial. Going to the bottom of the hour, but we've got time for a quick call. Wild card line, you're on with Lindsey Williams.
@@ -1673,7 +1673,7 @@ I believe it when I read it in the Journal of the American Medical Association a
 Yeah, why don't you give us, caller, give us a specific that you take issue with? Go right ahead.
 
 [02:01:24] Caller 16 (Craig):  
-Well, actually, I'm not picking a specific because if you pick up U.S. -
+Well, actually, I'm not picking a specific because if you pick up USA Today-
 
 [02:01:27] Art Bell:  
 Well, then your, your criticism is diminished if you can't give us a specific instance.

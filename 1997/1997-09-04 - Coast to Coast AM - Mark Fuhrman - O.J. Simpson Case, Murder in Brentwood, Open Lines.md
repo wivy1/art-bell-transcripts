@@ -797,7 +797,7 @@ Oh, absolutely.
 In what way? I was told by my instructor that there really wasn't a lot of difference.
 
 [01:30:04] Mark Fuhrman:  
-Be a cop.
+Is he a cop?
 
 [01:30:06] Art Bell:  
 Had been a cop. He said.
@@ -1405,7 +1405,7 @@ I have some questions for you, Mr. Fuhrman. First of all, there are a couple of 
 [02:28:35] Mark Fuhrman:  
 They're what?
 
-[02:28:37] Caller 6 (Michael):  
+[02:28:37] Art Bell:  
 White supremacist organizations.
 
 [02:28:39] Mark Fuhrman:  
@@ -1886,7 +1886,13 @@ Well, I don't necessarily disagree with you. I too thought that was a definite t
 Well, I didn't hear the whole program, but I heard that part, and I was more or less shocked when he answered the way he did.
 
 [03:04:38] Art Bell:  
-Well, you know, all right. Having said, sir, having said that technically you're correct, you can also make another argument, and that is that the spirit of the question was: Have you ever used that word in a serious vein in out here in real life, not in something that you're writing-
+Well, you know, all right.
+
+[03:04:41] Caller 10:  
+I'm a retired police officer myself.
+
+[03:04:41] Art Bell:  
+Having said, sir, having said that technically you're correct, you can also make another argument, and that is that the spirit of the question was: Have you ever used that word in a serious vein in out here in real life, not in something that you're writing-
 
 [03:04:59] Caller 10:  
 No, that wasn't the way it was asked, though.

@@ -203,7 +203,7 @@ Sure.
 Then, well, you've got the ready-made setting for the myth of the feral human.
 
 [00:18:12] Art Bell:  
-It's true. What you're saying, Jeffrey, is true. Now, every now and then, here in Nevada, my little town, we have nothing but desert outside, and in the summer, the temperatures rise typically to 110, 112 degrees. And every year, Jeffrey, we have somebody who snaps and just goes walking off into the desert, and of course, they die of the heat. But that's it. They're gone and they're dead. It's simple as that. They snapped in some way and just wandered off into the desert. It's a phenomenon. Is that the kind of thing you're talking about?
+It's true. What you're saying, Jeffrey, is true. Now, every now and then, here in Pahrump, Nevada, my little town, we have nothing but desert outside, and in the summer, the temperatures rise typically to 110, 112 degrees. And every year, Jeffrey, we have somebody who snaps and just goes walking off into the desert, and of course, they die of the heat. But that's it. They're gone and they're dead. It's simple as that. They snapped in some way and just wandered off into the desert. It's a phenomenon. Is that the kind of thing you're talking about?
 
 [00:18:56] Jeffrey Scott Holland:  
 That approaches it. And if it happened to somebody who was, say, a more of a woodsy type, outdoorsy, in a forest setting, they might not die so quickly as in the desert. They might actually

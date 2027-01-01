@@ -254,7 +254,7 @@ So, what kind of assets, if that's the right word, would we have had in this are
 We had destroyers and cruisers that were called Aegis destroyers and cruisers that were connected. That that CEC was part of that. All of these radars, they you know, they could be massive interference. They could steam in. This was supposed to be the final sign-off, so that CEC could go into combat, and it had to be signed off by September 1st per Congress. Otherwise, they were going to defund it. So they had that every ship that the Navy had that had the Aegis on it was out in those waters that night,
 
 [00:18:45] William Birnes:  
-And then you had a submarine, and you had the Seawolf, and the Sea Wolf was doing inshore exercises on anti-aircraft exercises, and it was literal, which meant that's what the Navy thought it would be fighting inshore types of engagements, supporting Marines, supporting the establishment of airfields, and the Sea Wolf, which was not yet commissioned, so when the Navy said we had no sub there that night, they were right; it was not yet commissioned. But the Sea Wolf is there undergoing testing in the CEC program,
+And then you had a submarine, and you had the Seawolf, and the Sea Wolf was doing inshore exercises on anti-aircraft exercises, and it was littoral, which meant that's what the Navy thought it would be fighting inshore types of engagements, supporting Marines, supporting the establishment of airfields, and the Sea Wolf, which was not yet commissioned, so when the Navy said we had no sub there that night, they were right; it was not yet commissioned. But the Sea Wolf is there undergoing testing in the CEC program,
 
 [00:19:21] Art Bell:  
 Okay.
@@ -473,13 +473,19 @@ And then Jim interviewed the witnesses.
 Well, I remember the night it happened, guys. I remember the night it happened, and I remember the media going around interviewing all kinds of people. And I remember then that these people, some of them, got interviewed by the FBI. FBI never even bothered to talk to some of them, and discounted so much of the eyewitness testimony. And there was a lot of it. Boy, in the early days of the coverage of this, my God, there was a lot of eyewitness testimony, and it just all got squished.
 
 [00:41:05] Jim Sanders:  
-That's right. The FBI and the CIA collaborated with each other to alter the key witness statements. The Mike Wire, which we have a transcript of a meeting between the Defense Intelligence Agency and the CIA and the FBI, and why they have a transcript of it, I don't have a clue, but they did, and they said, "Well, Mike Wire, witness five seventy one, standing on Beach Lane Bridge, boy, if what his first statement, if it's accurate, that was a missile." But we went back and re-interviewed him. We didn't want to leave a stone unturned. Honest to God, this crap's actually in these things. And Mike goes, "Oh man, I should have had a V eight. No, I didn't see that missile like my statement said. I didn't see anything until it was 20 degrees up in the sky." Well, I got to know Mike Wire, and Mike Wire is the most straight arrow guy in the entire world, and Mike Wire says that never happened. I never changed my story, and I never talked to him again. It was all made up, and they made up another story for Witness 73, and they hid Witness 740 who backs up Mike Wire, and it just goes on and on. They altered not just witnesses' statements. That reconstruction where you were talking about the guy standing in the center wing tank massively altered, and I can prove that with photos. I have pre-altered photos and post-altered photos. They altered that so that the missile that Witness 73 saw come up the right side, it was a thermite warhead. Intense heat damage was on the right side, and there is in fact intense heat damage before they covered it all up.
+That's right. The FBI and the CIA collaborated with each other to alter the key witness statements. The Mike Wire, which we have a transcript of a meeting between the Defense Intelligence Agency and the CIA and the FBI, and why they have a transcript of it, I don't have a clue, but they did, and they said, "Well, Mike Wire, witness five seventy one, standing on Beach Lane Bridge, boy, if what his first statement, if it's accurate, that was a missile. But we went back and re-interviewed him. We didn't want to leave a stone unturned." Honest to God, this crap's actually in these things. And Mike goes, "Oh man, I should have had a V eight. No, I didn't see that missile like my statement said. I didn't see anything until it was 20 degrees up in the sky." Well, I got to know Mike Wire, and Mike Wire is the most straight arrow guy in the entire world, and Mike Wire says, "That never happened. I never changed my story, and I never talked to him again." It was all made up, and they made up another story for Witness 73, and they hid Witness 740 who backs up Mike Wire, and it just goes on and on. They altered not just witnesses' statements. That reconstruction where you were talking about the guy standing in the center wing tank massively altered, and I can prove that with photos. I have pre-altered photos and post-altered photos. They altered that so that the missile that Witness 73 saw come up the right side, it was a thermite warhead. Intense heat damage was on the right side, and there is in fact intense heat damage before they covered it all up.
 
 [00:42:48] William Birnes:  
-And there's physical trace evidence from the seat backs in business class.
+And there's physical trace evidence from the seat backs in business class
 
 [00:42:53] Art Bell:  
-Yeah, that I want to ask about. What did there was some kind of residue there, apparently, right?
+Yeah, that I want to ask about.
+
+[00:42:54] William Birnes:  
+Which Jim had analyzed.
+
+[00:42:56] Art Bell:  
+What did there was some kind of residue there, apparently, right?
 
 [00:43:00] Jim Sanders:  
 There was.

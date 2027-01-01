@@ -2642,10 +2642,10 @@ Oh, I'm sorry, and it's a perpetual loop in the figure eight infinity pattern, a
 How do you start the particle accelerator?
 
 [02:56:27] David Adair:  
-Standard accelerating particles where I had an outside external flow, where I had a chain reaction of a detonation. The pre-detonation that started the reaction. I don't know if you're familiar with how the Manhattan Project device was built. Have you ever seen a picture of the original H bomb?
+Standard accelerating particles where I had an outside external flow, where I had a chain reaction of a detonation. The pre-detonation that started the reaction. I don't know if you're familiar with how the Manhattan Project device was built. Have you ever seen a picture of the original H bo- or the- yeah, H bomb?
 
-[02:56:48] Caller 10 (Sean):  
-Yeah, H bomb. Jumbo.
+[02:56:49] Caller 10 (Sean):  
+Jumbo?
 
 [02:56:50] David Adair:  
 Right. It looked like a soccer ball.

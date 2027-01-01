@@ -92,7 +92,7 @@ Mm-hmm.
 And for it to move from our 10 to 11:30 at the short time, had to be either a fighter moving at that speed or something else. The thing that got me was the size of it. The lights were so bright and the size of whatever it was so large.
 
 [00:11:37] Peter Davenport (recording):  
-Think it was as big as your clenched fist at arm's length.
+Think, was it as big as your clenched fist at arm's length?
 
 [00:11:40] Unknown Speaker 2 (recording):  
 Yes, and not being on TCAS and thinking, well, that's got to be over 40 miles away or closer. I don't know. It's so large, it would you would think it would be fairly close to you.
@@ -143,7 +143,7 @@ Yeah, go ahead. Go ahead.
 This is a very good one, and I would like to play this. This guy, he has had a UFO report in the past, but he elected not to report it. He's sort of a humble guy, despite his credentials. Let me just go to this. Oh, it's about a two-minute report of what was seen over the state of Mississippi last night. I'll let this guy speak for himself. Here we go. So you had a whole bunch of landing lights on it.
 
 [00:15:05] Unknown Speaker 3 (recording):  
-So I just stood there and watched, and it looked to be about 1,500 feet northbound, and it stopped and hovered momentarily. This thing was huge, and I mean huge. Look looked to be about the size of a probably a DC ten. What was so strange about it? It didn't make any noise whatsoever. Me and my boys went out. We were outside. We're kind of out in the country, and it just everything's real quiet. Start to a good oh, I'd say a good three minutes. But at the angle that I was looking at it, I know for a fact that it stopped hovering.
+So I just stood there and watched, and it looked to be about 1,500 feet northbound, and it stopped and hovered momentarily. This thing was huge, and I mean huge. Look looked to be about the size of a probably a DC ten. What was so strange about it? It didn't make any noise whatsoever. Me and my boys went out. We were outside. We're kind of out in the country, and it just everything's real quiet. Start to finish, a good, oh, I'd say a good three minutes. But at the angle that I was looking at it, I know for a fact that it stopped and hovered.
 
 [00:15:55] Peter Davenport (recording):  
 Okay.
@@ -968,7 +968,7 @@ Definitely.
 I know we're grappling in the dark here, but is it possible that what we think of as life after death and the place we go is the place where some of these beings also go?
 
 [01:25:18] Stuart Wilde:  
-Definitely. I mean, it's definitely there's a transdimensional reality out there, and perhaps after the top of the hour, I could talk to the listeners about how to have a near-death experience without having to have a road accident and go to surgery, because there's a way of actually doing it naturally. It takes time. I mean, it took me many years, but if you can entrance yourself and simulate that and stay awake, you can actually see the near-death tube.
+Definitely. I mean, it's definitely there's a transdimensional reality out there, and perhaps after the top of the hour, I could talk to the listeners about how to have a near-death experience without having to have a road accident and go to surgery, because there's a way of actually doing it naturally. It takes time. I mean, it took me many years, but if you can entrance yourself and simulate death and stay awake, you can actually see the near-death tube.
 
 [01:25:44] Art Bell:  
 Are you aware, Stuart? There are people out there experimenting with drugs, which I will not name, that actually induce near death. Well, did you know about that?
@@ -1400,7 +1400,7 @@ No, there's no way of working out how those stones got lifted.
 None at all.
 
 [02:00:26] Stuart Wilde:  
-And you know, and be slotted into like you know one sixty-fourth of an inch. You know, weighing thirty-two-
+And you know, and be slotted into like you know one sixty-fourth of an inch. You know, weighing thirty-two tons.
 
 [02:00:33] Art Bell:  
 Right. That's right. There's no way. There's just simply no way for science to explain it, which means that there was some sort of technology.
@@ -1853,7 +1853,7 @@ Well, I think you'd have a massive following, you know, because there's a starva
 Really?
 
 [02:29:36] Stuart Wilde:  
-Yeah, they don't really. They have to put it down because maybe they're instructed to, or because they feel too uncomfortable. So they're not as open. But I have a feeling that you know it's ready. In fact, I went to the biggest talk station in England and suggested that I did a late night sort of UFO type show, and they actually said to be great ideas. You got the job. And then they said, well, who would you interview? And I said, well, I don't know. I just interviewed some of the experts. And they say, "Well, would you interview David Icke?" And I said, "Yeah, of course." You know, and the guy started screaming up and down. He got really, really angry, the president of the radio show, and he said, "You would interview David Icke?" And I said, "Yeah, because he's controversial and he's interesting, and some people agree with him, some people don't, but that's the sort of people you want to interview." And I got fired, so I got the job for about two minutes.
+Yeah, they don't really. They have to put it down because maybe they're instructed to, or because they feel too uncomfortable. So they're not as open. But I have a feeling that you know it's ready. In fact, I went to the biggest talk station in England and suggested that I did a late night sort of UFO type show, and they actually said to me, "Great idea, Stu. You got the job." And then they said, "Well, who would you interview?" And I'd say, "Well, I don't know. I'd just interview some of the experts." And they say, "Well, would you interview David Icke?" And I said, "Yeah, of course." You know, and the guy started screaming up and down. He got really, really angry, the president of the radio show, and he said, "You would interview David Icke?" And I said, "Yeah, because he's controversial and he's interesting, and some people agree with him, some people don't, but that's the sort of people you want to interview." And I got fired, so I got the job for about two minutes.
 
 [02:30:19] Art Bell:  
 That was it, huh?

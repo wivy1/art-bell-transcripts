@@ -463,7 +463,13 @@ No, that's quite a claim to make, Maria. You should be very careful because-
 Doctor Charles Brusch.
 
 [01:02:41] Art Bell:  
-Okay, well, listen, Maria. I don't want you to get anybody in trouble. There really are no cures we're aware of for cancer yet. You're saying that this herbal something or another is a cure for cancer. That's a claim you should be very careful about making. I'm not saying it's not, and who knows, it might be. But what evidence do you have?
+Okay, well, listen, Maria. I don't want you to get anybody in trouble. There really are no cures we're aware of for cancer yet. You're saying that this herbal something or another is a cure for cancer. That's a claim you should be very careful about making. I'm not saying it's not, and who knows, it might be. But-
+
+[01:02:58] Caller 10 (Maria):  
+It's not my word.
+
+[01:02:58] Art Bell:  
+What evidence do you have?
 
 [01:02:59] Caller 10 (Maria):  
 It's already been published. There's been tons of studies done. I won't go through that. It's marketed as Flor Essence by Flora Company, F L O R A. And Dr. Charles Brusch said not only is it a cure for cancer, it is the best one he ever found. And when he got sick, he that was the only thing that he used to cure himself. So that's pretty strong evidence, along with all the other, you know, it's been massively tested. And you know, your hesitance and what you're saying just shows you know how strong the cancer industry is, in you know trying to suppress these things. But it's just something. Why don't you do a show about it? Can you look into it?

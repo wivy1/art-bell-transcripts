@@ -2283,7 +2283,13 @@ Very much. In fact, they appointed him. Congress has a special committee that th
 You know, I don't think I've heard the name Condit since this happened, and until you just now mentioned it,
 
 [01:36:02] Caller 19 (Dave):  
-No, and I just heard it on another talk show tonight that he was appointed to the special committee of home protection and you know town safety defense of the homeland. So, yeah, you know, it's hard to understand. And like you say, I would never trust the government, but I mean,
+No, and I just heard it on another talk show tonight that he was appointed to the special committee of home protection and you know town safety.
+
+[01:36:14] Art Bell:  
+Defense of the homeland.
+
+[01:36:16] Caller 19 (Dave):  
+So, yeah, you know, it's hard to understand. And like you say, I would never trust the government, but I mean,
 
 [01:36:24] Art Bell:  
 No, nobody should ever implicitly trust their government any more than they should trust their enemy.

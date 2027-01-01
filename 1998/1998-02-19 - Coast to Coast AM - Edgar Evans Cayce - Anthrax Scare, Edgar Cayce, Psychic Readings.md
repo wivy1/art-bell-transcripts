@@ -598,7 +598,7 @@ There is an eight hundred number. If anybody's interested in knowing more about 
 Will the Cayce Foundation continue?
 
 [00:51:01] Edgar Evans Cayce:  
-I'd like to think so. There is an organization that probably has 25,000, 30,000 members in the United States and many members overseas and other countries. And the purpose is to preserve the records that Edgar Cayce gave and make them available for study. And one thing that, as you pointed out, and lots pointed out, one thing that can be done is people can come there and look at it and see if there are any suggested treatments for ailments similar to what they have that might be useful in their case. Of course, most of these readings were for individuals, and what might apply to one person might not apply to another.
+I'd like to think so. There is an organization that probably has 25,000, 30,000 members in the United States and many members overseas and other countries. And the purpose is to preserve the records that Edgar Cayce gave and make them available for study. And one thing that, as you pointed out, as Martha pointed out, one thing that can be done is people can come there and look at it and see if there are any suggested treatments for ailments similar to what they have that might be useful in their case. Of course, most of these readings were for individuals, and what might apply to one person might not apply to another.
 
 [00:51:40] Art Bell:  
 Did your father tackle diseases that were in fatal, final stages, cancers, heart problems, that sort of thing?

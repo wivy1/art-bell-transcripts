@@ -1772,7 +1772,7 @@ I would like to ask your guest.
 Yes.
 
 [02:07:22] Caller 14:  
-About what does he think about extraterrestrials heading this nuclear?
+About what does he think about extraterrestrials heading this nuclear holocaust?
 
 [02:07:32] Art Bell:  
 All right. Well, actually, there's a good question there. I'm going to bend it around a little bit. There are a lot of people we talk about that kind of thing a lot of times here. President Reagan, on quite a number of occasions, made a comment about what if the world had to gather all of its forces together to battle a common enemy from elsewhere, from space, in other words. And I wonder if you, Joel, have considered and did consider when he made those comments that as another avenue to the same world order that you're imagining will occur following a nuclear holocaust.

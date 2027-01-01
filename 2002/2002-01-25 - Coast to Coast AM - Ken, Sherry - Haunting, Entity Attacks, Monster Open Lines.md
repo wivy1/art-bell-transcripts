@@ -1427,10 +1427,10 @@ Well, I think one other time I did sleep with my drapes closed, and I saw a ghos
 Any idea where these drapes came from?
 
 [01:13:24] Caller 1 (Doug):  
-From the apartment. They were left here, and they are freaky looking. They. don't think it's the drapes, but I mean, it just it freaks me out to this day what it meant.
+From the apartment. They were left here, and they are freaky looking. I don't think it's the drapes, but I mean, it just it freaks me out to this day what it meant.
 
 [01:13:37] Art Bell:  
-I do. You have any thoughts on what it all meant?
+But do you have any thoughts on what it all meant?
 
 [01:13:41] Caller 1 (Doug):  
 Well, after it happened, I'm thinking, well, maybe my soul could go either way. You know.
@@ -1706,7 +1706,7 @@ All right, sir. Appreciate the call from Fairbanks. Fresh meat, huh? Yikes!
 Can you imagine barreling down the highway in the middle of a dark Nevada night in an eighteen-wheeler, hearing all this stuff, man. I'd stop the rig. I'd get on the CB. I'd call for company, and I don't think I'd move until I'd heard the last of it, either that, or I'd switch to music.
 
 [01:29:08] Art Bell:  
-All right, once again into the night and the unknown we go. We're in open lines. We're kind of talking about monsters of all kinds. Randy in Keefville, Louisiana writes: These ancient animals-the ones we were talking about a moment ago-these ancient animals are dead for a reason. And what kind of diseases are these scientists going to release upon us that lived 20,000 years ago and killed these animals off? Has anybody thought about any of this? It's wrong, it's bad, and it's dangerous. And I do know they're doing it too. They all died, and hasn't it occurred to anybody out there that there must be a good reason why they died? And I'm not sure if we really want to find out, but I guess we're going to, aren't we?
+All right, once again into the night and the unknown we go. We're in open lines. We're kind of talking about monsters of all kinds. Randy in Keithville, Louisiana writes: These ancient animals-the ones we were talking about a moment ago-these ancient animals are dead for a reason. And what kind of diseases are these scientists going to release upon us that lived 20,000 years ago and killed these animals off? Has anybody thought about any of this? It's wrong, it's bad, and it's dangerous. And I do know they're doing it too. They all died, and hasn't it occurred to anybody out there that there must be a good reason why they died? And I'm not sure if we really want to find out, but I guess we're going to, aren't we?
 
 East of the Rockies, you're on the air. Good morning. Hello.
 
@@ -2557,7 +2557,7 @@ Yes, exactly.
 Yeah, yeah.
 
 [02:02:29] Caller 10 (David):  
-And and I, it was again. Now I was thinking, so I just stopped and I looked, and I could see this little black shadow flitting around, and I realized a bat in my mother's old bedroom.
+And and I, it was again not in sync, so I just stopped and I looked, and I could see this little black shadow flitting around, and I realized a bat in my mother's old bedroom.
 
 [02:02:42] Art Bell:  
 Oh.
