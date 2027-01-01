@@ -229,7 +229,13 @@ Microlaunchers. Run over that one more time.
 Sure. With today's technology, it is now possible to develop and launch one pound or less spacecraft by the hundreds to near-Earth objects and so on.
 
 [00:34:10] Art Bell:  
-Okay. Using what method? There was we had a guest from NASA yesterday who said that you could use the program. Are you talking? Are you talking about the laser system?
+Okay. Using what method? There was we had a guest from NASA yesterday who said that you could use-
+
+[00:34:14] Caller 5 (Charles Pooley):  
+Yes, I did. I listened to the program.
+
+[00:34:16] Art Bell:  
+Are you talking? Are you talking about the laser system?
 
 [00:34:19] Caller 5 (Charles Pooley):  
 No, no, no, no. Conventional rockets built very small.

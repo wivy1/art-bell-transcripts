@@ -1506,7 +1506,7 @@ Well, good. Art, I love your show. I've listened for a long time, and I'm glad y
 Ah, that's what I was a machinist's mate, and the ELT is engineering lab tech.
 
 [01:58:31] Caller 9 (Kenny):  
-Yeah, yeah, they're both topside, though, and heading to subsurface.
+Yeah, yeah, they're both topside, though. They didn't go subsurface.
 
 [01:58:35] Andrew Karam:  
 Okay, well, that's too bad, but still good for them.
