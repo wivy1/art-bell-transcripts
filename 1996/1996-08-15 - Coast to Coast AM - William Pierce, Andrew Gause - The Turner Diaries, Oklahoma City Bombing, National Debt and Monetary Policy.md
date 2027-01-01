@@ -317,7 +317,13 @@ Okay, but you seem to embrace the concepts and ideas personally that would drive
 No, I don't say that. I mean, the specific plot in the book, which involved nuclear weapons and a lot of other you know unpleasant and violent things, that's not something that that I look forward to with eagerness. That's not the sort of thing that I relish. Those are not the ideas in the book. That is simply the plot of the book, and I tried to make the plot interesting. I tried to make a gripping adventure story so that people wouldn't put the book down after the first few pages and say, "Oh, hum, I've got better things to do." I wanted them to read the whole thing through, so I tried to make a believable adventure scenario. I tried to put myself in the skin of the protagonist, Earl Turner, as I was writing, and to make it exciting. You know, this was one chapter a month, and so something exciting had to happen in every chapter to keep up the interest.
 
 [00:39:01] Art Bell:  
-All right, are you pleased by or not pleased by the fact that apparently Timothy McVeigh, the man accused of blowing up the Murrah building in Oklahoma City, now apparently embraced your book and your story almost as specific instructions?
+All right, are you pleased by or not pleased by the fact that apparently Timothy McVeigh, the man accused of blowing up the Murrah building in Oklahoma City,
+
+[00:39:17] William Pierce:  
+No, I think-
+
+[00:39:17] Art Bell:  
+apparently embraced your book and your story almost as specific instructions?
 
 [00:39:25] William Pierce:  
 No, no, you're sort of implying that my book was the inspiration for the bombing in Oklahoma City, and I don't believe that's true at all. I think the inspiration for the bombing in Oklahoma City was the massacre in Waco, Texas, that took place two years earlier. And you might ask Bill Clinton and Janet Reno whether they're pleased that what they did in Waco and killing all those women and children has inspired Timothy McVeigh and others to blow up the federal building in Oklahoma City.

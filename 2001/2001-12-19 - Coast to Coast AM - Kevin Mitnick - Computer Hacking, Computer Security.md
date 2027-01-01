@@ -2150,10 +2150,10 @@ And what we ended up, what I ended up having to do was hire an attorney, and we 
 And you won.
 
 [02:25:50] Kevin Mitnick:  
-The funny thing is the judge never rules one way or the other. What ended up basically happening is she said she doesn't want to see me here in her courtroom again, and it worked it out.
+The funny thing is the judge never rules one way or the other. What ended up basically happening is she said she doesn't want to see me here in her courtroom again, and to work it out. And that's exactly what we did.
 
 [02:26:00] Art Bell:  
-And you know, maybe you ought to just give up, throw up your hands, and get a GS rating, and you know, go to work for the government.
+You know, maybe you ought to just give up, throw up your hands, and get a GS rating, and you know, go to work for the government.
 
 [02:26:07] Kevin Mitnick:  
 Well, that's always a possibility.

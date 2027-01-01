@@ -1415,7 +1415,13 @@ Good morning, Art. I'm calling in regards to your guest this evening. I'm an old
 Okay.
 
 [01:37:42] Caller 20:  
-One visit was right after I graduated college. I my parents sent me to my homeland, Italy. My parents are from Italy. I went to go visit relatives there, and while I was touring, as it was, I believe, like I say, I've never revealed this other than to my priest, and he kind of blew it away. But at any rate, these figures, three of them, were similar to what your guest this evening described as a gray object, three and a half feet, four feet tall. It appeared to be tangent. However, you know, I'm not sure. I know what I felt. I saw, but there was no mouth. There was the wraparound eyes. It was the larger than body cranium, and so forth. Any rate,
+One visit was right after I graduated college. I my parents sent me to my homeland, Italy. My parents are from Italy. I went to go visit relatives there, and while I was touring, as it was, I believe, like I say, I've never revealed this other than to my priest, and he kind of blew it away. But at any rate, these figures, three of them, were similar to what your guest this evening described as a-
+
+[01:38:28] Art Bell:  
+Gray.
+
+[01:38:28] Caller 20:  
+Object, three and a half feet, four feet tall. It appeared to be tangent. However, you know, I'm not sure. I know what I felt. I saw, but there was no mouth. There was the wraparound eyes. It was the larger than body cranium, and so forth. Any rate,
 
 [01:38:54] Art Bell:  
 A typical gray, really.

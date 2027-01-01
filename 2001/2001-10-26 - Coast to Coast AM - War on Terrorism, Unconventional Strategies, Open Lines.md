@@ -1636,7 +1636,7 @@ Like if you did a wag the dog thing and put an artificial Bin Laden and a video,
 Well, maybe we could put Al Jazeera's transmitters back together and broadcast a message from our fake Bin Laden. That's not a half bad idea.
 
 [01:18:11] Caller 23 (Jeff):  
-Yeah, we just have to flush him out somehow, get him too far up.
+Yeah, we just have to flush him out somehow, get him to fire up his satellite link.
 
 [01:18:15] Art Bell:  
 What would you? What would you have the message be? Just out of curiosity.

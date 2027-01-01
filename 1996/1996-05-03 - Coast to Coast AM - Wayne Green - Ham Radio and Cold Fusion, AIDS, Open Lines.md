@@ -3374,10 +3374,13 @@ In Oklahoma City.
 Oklahoma City. Yeah. All right.
 
 [02:18:13] Caller 13:  
-And I'm gonna, I have tons of questions. I mean, I could talk to this guy forever. More his, his show.
+And I'm gonna, I have tons of questions. I mean, I could talk to this guy forevermore. His, his shows are the best.
 
-[02:18:19] Art Bell:  
-All right, I answer everything. All right, we'll go ahead and launch a question.
+[02:18:19] Wayne Green:  
+Well, write. I answer everything.
+
+[02:18:21] Art Bell:  
+All right, well, go ahead and launch a question.
 
 [02:18:23] Caller 13:  
 Well, I'm gonna send off for his things and everything. I've got his address, but I just wanted to tell you that this is just the greatest program you've ever had. I'm just laughing. I love it.

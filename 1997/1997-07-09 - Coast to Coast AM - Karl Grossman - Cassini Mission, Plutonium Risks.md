@@ -167,7 +167,7 @@ It wouldn't withstand much. It wouldn't withstand a serious flyby accident where
 Oh, they do admit that.
 
 [00:24:25] Karl Grossman:  
-Oh yeah, yeah. It says you know for all reentry cases studied, says the environmental impact statement, 32 to 34% of the fuel is expected to be released at high altitude, and it goes on that a substantial amount of that could end up as vapor or respirable particles. Also, if this stuff hits a rock, I mean, if it falls down on the cement of the Cape Canaveral Air Station where the launch is supposed to occur on October 6th, in an accident, the cement will bust open. This stuff. If it falls down, in fact, the routing of Cassini is: the first, the launch from Florida, then what they do is fly it over Africa. I mean, first the ocean, of course, then Africa.
+Oh yeah, yeah. It says you know for all reentry cases studied, says the environmental impact statement, 32 to 34% of the fuel is expected to be released at high altitude, and it goes on that a substantial amount of that could end up as vapor or respirable particles. Also, if this stuff hits a rock, I mean, if it falls down on the cement of the Cape Canaveral Air Station where the launch is supposed to occur on October 6th, in an accident, the cement will bust open this stuff. If it falls down, in fact, the routing of Cassini is: the first, the launch from Florida, then what they do is fly it over Africa. I mean, first the ocean, of course, then Africa.
 
 [00:25:08] Art Bell:  
 Right.

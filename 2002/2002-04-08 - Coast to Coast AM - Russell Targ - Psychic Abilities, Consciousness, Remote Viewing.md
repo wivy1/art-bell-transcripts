@@ -1625,7 +1625,7 @@ Hi, Dr. Targ. In your remote viewing experiences, both inside and outside SRI, h
 Or, we might ask: Have you remote viewed even the existence of non-human entities?
 
 [02:32:41] Russell Targ:  
-Well, I will not be vague, and I will tell you: In my extensive remote viewing, I have had no contact with aliens. Ingo Swann, on the other hand, wrote a whole book about his remote viewing of alien creatures and bases on the moon. Ingo wrote a book called "Penetration," which he describes all sorts of alien activities. That's his experience, and he's a prodigious remote viewer.
+Well, I will not be vague, and I will tell you: In my extensive remote viewing, I have had no contact with aliens. Ingo Swann, on the other hand, wrote a whole book about his remote viewing of alien creatures and bases on the moon. Ingo wrote a book called "Penetrations," which he describes all sorts of alien activities. That's his experience, and he's a prodigious remote viewer.
 
 [02:33:10] Art Bell:  
 He certainly is.

@@ -680,7 +680,7 @@ Yeah, that's my impression from our vantage point up here in Seattle too. Art, w
 Yeah, I remember that. I believe the astronomer said space junk.
 
 [01:01:41] Peter Davenport:  
-Yeah, that's exactly what they said. And the fact of the matter is that if a person is in mainstream science with a career to worry about, a job to worry about, and so on, they cannot say if there's something in the atmosphere that's fast and bright. They cannot say that it's anything but a meteor. It's that simple. But we're getting calls that suggest to me, anyway, that there's something very unusual about some of these lights that are being seen.
+Yeah, that's exactly what they said. And the fact of the matter is that if a person is in mainstream science with a career to worry about, a job to worry about, and so on, they cannot say- if there's something in the atmosphere that's fast and bright, they cannot say that it's anything but a meteor. It's that simple. But we're getting calls that suggest to me, anyway, that there's something very unusual about some of these lights that are being seen.
 
 [01:02:13] Art Bell:  
 I guess they haven't tried the fast flare story yet, huh?

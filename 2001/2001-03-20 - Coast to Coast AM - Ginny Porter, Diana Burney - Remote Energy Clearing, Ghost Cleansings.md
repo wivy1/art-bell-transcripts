@@ -1184,16 +1184,22 @@ Well- But who are we to play God with anyone?
 Well, if we have the power.
 
 [01:05:23] Ginny Porter:  
-Oh no! I'm saying, who are we though to play God? You know, with anyone, and what because what happens is, Art. This, in all seriousness, this is something that's sort of very near and dear to my heart because I see so many people that come to us, and I feel tremendous compassion for them because when you realize what type of energies and entities and abuse that they've taken, then you have just incredible compassion, and you feel like, good grief, how in the world were they managing even doing what they were doing?
+Oh no! I'm saying, who are we though to play God? You know, with anyone, and what because what happens is, Art. This, in all seriousness, this is something that's sort of very near and dear to my heart because I see so many people that come to us, and I feel tremendous compassion for them because when you realize what type of energies and entities and abuse that they've taken, then you have just incredible compassion, and you feel like, good grief, how in the world were they managing even doing what they were doing? And so I-
 
 [01:05:57] Art Bell:  
-And so I there are some people who do not deserve compassion. They're bugs.
+There are some people who do not deserve compassion. They're bugs.
 
 [01:06:01] Ginny Porter:  
 No, no.
 
 [01:06:02] Art Bell:  
-I mean, there are awful people. No, they. What? There are no awful people in the world.
+I mean, there are awful people.
+
+[01:06:03] Ginny Porter:  
+No, no, no.
+
+[01:06:03] Art Bell:  
+What? There are no awful people in the world?
 
 [01:06:05] Ginny Porter:  
 No, I don't really think there are any awful people. I think that there are people that you wouldn't want in your energy field. But everybody is doing all that they can at this moment with all that they have to work with. That's the way I feel.

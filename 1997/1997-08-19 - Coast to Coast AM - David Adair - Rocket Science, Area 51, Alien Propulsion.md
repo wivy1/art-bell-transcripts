@@ -2687,7 +2687,7 @@ Glad you're enjoying it.
 No, that's a whale of a comment because he's had some really heavy duty speakers on there.
 
 [02:58:17] Caller 11 (Terry):  
-Oh yeah, it's been a it's been quite a lineup. But I've got to say, your story has certainly caught my attention, and I sent artifacts requesting that you contact me about doing a movie deal, and in fact, I'd like to talk to you about doing the book deal as well. There's, I think we've got the best deal for authors going. So, if Art would pass that on to you, right?
+Oh yeah, it's been a it's been quite a lineup. But I've got to say, your story has certainly caught my attention, and I sent Art a fax requesting that you contact me about doing a movie deal, and in fact, I'd like to talk to you about doing the book deal as well. There's, I think we've got the best deal for authors going. So, if Art would pass that on to you, right?
 
 [02:58:47] David Adair:  
 I'm going to leave an address at some here in the program, Art, that where people can write to me.
