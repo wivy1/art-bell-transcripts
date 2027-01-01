@@ -2865,13 +2865,13 @@ Ah, I would like to say that I was born and raised in Oklahoma City. I mean, in 
 Of course not. Of course not.
 
 [02:45:58] Caller 45:  
-And I, I, my daughter went to school with. I'm sure most people remember the dog eat masker thing. My daughter went to school with one of the men that was killed there as a child. And I know how the little girl Norman feels when you're touched even that closely. And I still, I can't, I can't excuse what happened in Waco. Two wrongs don't make a right, and the second wrong doesn't justify the first one.
+And I, I, my daughter went to school with. I'm sure most people remember the Stockade massacre thing. My daughter went to school with one of the men that was killed there's children. And I know how the little girl Norman feels when you're touched even that closely. And I still, I can't, I can't excuse what happened in Waco. Two wrongs don't make a right, and the second wrong doesn't justify the first one.
 
 [02:46:45] Art Bell:  
 No, ma'am. And if we have enough more wrongs like these, we're not going to have a country.
 
 [02:46:48] Caller 45:  
-I'm afraid of that. I've been afraid of that for some time. Ah, you just can't excuse what happened in Waco. So that's I mean, making an excuse for the government saying they made a blunder or they made misjudgment. They planned every step, and the orders came from Clinton to Reno to Bob Reckson on down to the ones that executed it, and to make an excuse for him, it's like a husband beats his wife to death, and then says, "Well, she called me a dirty name."
+I'm afraid of that. I've been afraid of that for some time. Ah, you just can't excuse what happened in Waco. So that's I mean, making an excuse for the government saying they made a blunder or they made misjudgment. They planned every step, and the orders came from Clinton to Reno to Bob Ricks and on down to the ones that executed it, and to make an excuse for him, it's like a husband beats his wife to death, and then says, "Well, she called me a dirty name."
 
 [02:47:20] Art Bell:  
 Yeah,

@@ -140,7 +140,7 @@ Right.
 Something's going on.
 
 [00:12:54] Stephen Quayle:  
-Well, listen, and it's not only in the U.S. in the Australian animal health labs, which is basically a cover for their bioweapons development program. Today, we found another guy. His name was Set Van Nugen. He I take it he's Vietnamese, but a 15-year veteran microbiologist supposedly goes into a room filled with nitrogen gas, and they said you know it was just an accident. I don't think so, especially when you figure out the fact that Dr. Vladimir Pasechnik-that's the gentleman, the Russian I told you about, who figured out how to aerosolize this stuff-he was basically murdered on the 21st. I've got a who's when murdered when type thing. Okay.
+Well, listen, and it's not only in the U.S. in the Australian animal health labs, which is basically a cover for their bioweapons development program. Today, we found another guy. His name was Set Van Nguyen. He I take it he's Vietnamese, but a 15-year veteran microbiologist supposedly goes into a room filled with nitrogen gas, and they said you know it was just an accident. I don't think so, especially when you figure out the fact that Dr. Vladimir Pasechnik-that's the gentleman, the Russian I told you about, who figured out how to aerosolize this stuff-he was basically murdered on the 21st. I've got a who's when murdered when type thing. Okay.
 
 [00:13:34] Art Bell:  
 He was murdered on the 21st?
@@ -200,7 +200,7 @@ And listen to this. Here's a quote from the Republic of Congo health minister Le
 You'd go to where there's Ebola, and yeah, or grab somebody and just keep taking blood.
 
 [00:16:43] Stephen Quayle:  
-Right, and this, Art, she disappeared today. You see what I'm saying? Today she disappears. Robert Schwartz is murdered, and then this other guy, Seth Van Nune in Australia, is murdered, and then you've got this cellular biologist on the 23rd of November at the same time that within a week of Don Wiley, the man who's disappeared, and he's basically is beat up and he's in a coma in Florida. Something's very weird here, and I think that the listeners have got to realize something that when Walker makes the statement, it's amazing how quickly the pundits try and move in and discredit him. But when you take all of the evidence in stock, you've got to say something really of major proportion is up.
+Right, and this, Art, she disappeared today. You see what I'm saying? Today she disappears. Robert Schwartz is murdered, and then this other guy, Set Van Nguyen in Australia, is murdered, and then you've got this cellular biologist on the 23rd of November at the same time that within a week of Don Wiley, the man who's disappeared, and he's basically is beat up and he's in a coma in Florida. Something's very weird here, and I think that the listeners have got to realize something that when Walker makes the statement, it's amazing how quickly the pundits try and move in and discredit him. But when you take all of the evidence in stock, you've got to say something really of major proportion is up.
 
 [00:17:26] Art Bell:  
 Well, Walker, it seems to me would be in a position where - he is in a position where he's facing treason charges, along with others. But certainly treason, which is punishable by death, definitely right.
