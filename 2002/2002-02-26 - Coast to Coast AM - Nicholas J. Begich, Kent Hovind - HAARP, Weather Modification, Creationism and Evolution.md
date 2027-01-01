@@ -2429,7 +2429,7 @@ Which does not mean they're the different kind.
 That's one example.
 
 [02:08:53] Kent Hovind:  
-Okay, a horse and a zebra can breed.
+Okay, a horse and a zebra can breed. But they're a different species.
 
 [02:08:54] Caller 12:  
 That's two examples. You've got two. I'm talking about thousands of things.
