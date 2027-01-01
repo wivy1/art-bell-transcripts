@@ -780,7 +780,7 @@ Yeah, it's called the bumble plane theory. We didn't so much get into that. The 
 I hear you. The World Trade Center Building Seven. Now, that one seemed strange to me at the time a little bit. I didn't understand the whole thing either. I mean, the two buildings came down, and then later, another building came down that wasn't hit by an airplane. They make a big deal out of that, right?
 
 [01:42:28] Ben Chertoff:  
-Right, and that seems to be the one that at the end they'll say, "Well, okay, fine, all the other stuff, you know, whatever." But you have to admit that World Trade Center Seven was brought down with a controlled demolition. A lot of that stems from the FEMA report because the Federal Emergency Agency didn't have much time to spend on World Trade Center Seven, and they didn't do much investigating into it. Of course, National Institute of Standards and Technology is now working on that, and we were able to talk to their researchers about what they believe happened.
+Right, and that seems to be the one that at the end they'll say, "Well, okay, fine, all the other stuff, you know, whatever. But you have to admit that World Trade Center Seven was brought down with a controlled demolition." A lot of that stems from the FEMA report because the Federal Emergency Management Agency didn't have much time to spend on World Trade Center Seven, and they didn't do much investigating into it. Of course, National Institute of Standards and Technology is now working on that, and we were able to talk to their researchers about what they believe happened.
 
 [01:43:00] Art Bell:  
 And?

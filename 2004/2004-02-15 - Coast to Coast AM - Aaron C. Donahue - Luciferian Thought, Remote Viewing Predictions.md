@@ -1407,10 +1407,10 @@ Yes, warning everybody, there are some things I'm told on that website that Chri
 Yes, some might say that, but the opposite is true. That Lucifer is our only answer to the future. And by the way, all falsehood is reassuring, whereas truth is always disturbing, especially in these days. So if it is disturbing, you're probably within yourself, touching on some truth. But I'm not here to convert anyone. That's not my job. I can only live by example. And even then, I know that the vast majority of people. In fact, we do have a number: 5.3 billion are going to be dying soon.
 
 [01:46:48] Art Bell:  
-With respect to the new world order, the one-world government, and all the rest of that, I take it you regard it as inevitable. You welcome it in view of what is coming. Is that
+With respect to the new world order, the one-world government, and all the rest of that, I take it you regard it as inevitable. You welcome it in view of what is coming. Is that-
 
 [01:47:04] Aaron C. Donahue:  
-Enthusiastically?
+Enthusiastically.
 
 [01:47:05] Art Bell:  
 Enthusiastically.

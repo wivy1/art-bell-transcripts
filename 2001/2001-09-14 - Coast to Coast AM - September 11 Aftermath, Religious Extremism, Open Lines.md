@@ -584,7 +584,7 @@ Yeah, and you know, it's not Wag the Dog exactly, but like it, and I'm just surp
 Well, you know, I mean, what if they- you know, look, Bin Laden has been saying something big's coming your way pretty soon now.
 
 [00:32:05] Caller 9:  
-Oh, yeah, quite some time. Number one, number two, they replayed an interview with an Afghani official on 60 Minutes one and the guy two months ago said, "Oh, we you know the White House is very vulnerable. Two people could take it out." And the other guy said, "Really?"
+Oh, yeah, quite some time. Number one, number two, they replayed an interview with an Afghani official on 60 Minutes one and the guy two months ago said, "Oh, we you know the White House is very vulnerable. Two people could take it out." And the interviewer said, "Really?"
 
 [00:32:23] Art Bell:  
 There you are. So it may be that in some way, with statements like the ones he was making, he masked the information when it came. Has that ever occurred to you?
@@ -1359,7 +1359,7 @@ Okay, Art. I don't necessarily know that that's true. I know-
 No. It's true. It's true for white people too. It's true for all people. You earn it. Now it may be that some colors of people have to earn a little more. They have to go a little farther to get noticed. That's society's problem. It's got to get fixed. But-
 
 [01:20:50] Caller 20 (Dwayne):  
-Well, I know I don't have to get. I don't have to go far to get noticed. I'm black. I step out of the house. People see I'm black. They start walking in different directions. They start avoiding. They start punching their security buttons. Watch out for this guy. And I'm sitting here saying, "Wait a minute! I'm human. I served in the navy. I right now I'm sitting at home on house arrest because I had a security job. I was doing my job. I arrested a young lady. My supervisor gave me some misinformation. I released her from handcuffs. She came back the next day, had me charged with aggravated assault. Not been here on house arrest since March. Didn't have a lawyer to fight it.
+Well, I know I don't have to get. I don't have to go far to get noticed. I'm black. I step out of the house. People see I'm black. They start walking in different directions. They start avoiding. They start punching their security buttons. Watch out for this guy. And I'm sitting here saying, "Wait a minute! I'm human. I served in the navy. I right now I'm sitting at home on house arrest because I had a security job. I was doing my job. I arrested a young lady. My supervisor gave me some misinformation. I released her from handcuffs. She came back the next day, had me charged with aggravated assault. And I been here on house arrest since March. Didn't have a lawyer to fight it.
 
 [01:21:31] Art Bell:  
 Wait, hold on a minute here. Aggravated assault.
@@ -1793,7 +1793,7 @@ Well, well, it was like everybody else sitting in front of the TV and feeling th
 I understand.
 
 [01:48:48] Caller 27 (Robert):  
-So I was going to take the Red Cross across to Riverside to drive down to the site, and at the time it was closed because they were chasing somebody on Staten Island. That was one of the suspected rental cars.
+So I was going to take the bridge across, the Verrazano, to drive down to the site, and at the time it was closed because they were chasing somebody on Staten Island. That was one of the suspected rental cars.
 
 [01:49:02] Art Bell:  
 Uh huh.
@@ -2270,7 +2270,7 @@ Nothing.
 You know, and having almost the same effect. You know, they wouldn't even have to really crash into anything. You know, pull up, drop the trailer, take off, and you know, and then they're gone.
 
 [02:14:07] Art Bell:  
-Yeah, isn't that what recently occurred in Oklahoma?
+Yeah, isn't that what roughly occurred in Oklahoma?
 
 [02:14:11] Caller 34:  
 Yeah, with Timothy McVeigh. You know, but there you're looking at a U-Haul trailer,

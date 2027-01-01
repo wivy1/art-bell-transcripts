@@ -545,7 +545,13 @@ I saw it also, and I would just thought it might be the video because I looked a
 Yeah, but it was kind of like the middle of the elevator went into a special kind of darkening of its own, if you will. In other words, it didn't evenly darken when the door shut, which is what you would expect, I think. There was sort of a, I don't know how to describe it, a circular darkness that took over in the middle of the elevator.
 
 [00:51:16] Ronnie Rennae Foster:  
-There was definitely energy there. Again, I and I saw it because it's very visual, but I was just thinking that it might have something to do with the way the video was. But then again, when you're working with ghosts, the electromagnetic fields of everything, all electrical things, are really go haywire. Yeah, yeah. So that wouldn't be it. Wouldn't surprise me one bit.
+There was definitely energy there. Again, I and I saw it because it's very visual, but I was just thinking that it might have something to do with the way the video was. But then again, when you're working with ghosts, the electromagnetic fields of everything, all electrical things, are really affected.
+
+[00:51:37] Laura Lee Mistycah:  
+Go haywire, yeah.
+
+[00:51:38] Ronnie Rennae Foster:  
+Yeah. So that wouldn't be- wouldn't surprise me one bit.
 
 [00:51:41] Laura Lee Mistycah:  
 And we were detecting a portal in that hotel, but the portal was not in the elevator shaft. It was and it could move. It sometimes portals will phase in and phase out, but it wasn't. I don't feel that it was in the elevator per se, but I feel like what Ronnie said when you're dealing with all this very interesting electromagnetic energy, it can make real changes with video equipment. We know that.
@@ -1001,7 +1007,7 @@ Okay, so we get him to the hospital, and he was, you know, by the time I got the
 Well, once you've had an experience like this, it changes your life. There's no way it doesn't change your life. I'll give you that. I don't know the nature of this life that well, and I certainly don't know the nature of what comes after. But I guess your description is as good on one side as Matthew Alper's is on the other side. So who am I to disbelieve you? It's an amazing story, and so that began it. I mean, after that, you apparently were more sensitive to this whole thing.
 
 [01:22:26] Ronnie Rennae Foster:  
-Yeah, in fact, I took about a 180-degree turn of being an emergency medical technician, I went to go study with a, an Aztec medicine man who did psychic surgery. So like, complete opposite. And then it took about another 10 years before I had another encounter.
+Yeah, in fact, I took about a 180-degree turn. Instead of being an emergency medical technician, I went to go study with a, an Aztec medicine man who did psychic surgery. So like, complete opposite. And then it took about another 10 years before I had another encounter.
 
 [01:22:47] Art Bell:  
 Is there anything? Is there really anything to this psychic surgery? I mean, it's pretty wild stuff where they claim they're putting their hand into your body, that kind of thing, right?

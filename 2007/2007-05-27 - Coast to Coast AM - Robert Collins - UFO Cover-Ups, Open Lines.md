@@ -567,8 +567,14 @@ Yeah, radiation to see how the body parts respond to radiation.
 [00:47:20] Art Bell:  
 All right, so these were live apparent aliens or dead?
 
-[00:47:25] Robert Collins:  
-These were very dead aliens. Very dead. They were. I get one of the doctors. I think told Ernie they were these bodies were on loan or the body parts were on loan from Wright-Patterson at the time, and the doctor told Ernie the rest of the what they had was up at Wright-Patt.
+[00:47:24] Robert Collins:  
+No, these were very- these were very dead aliens.
+
+[00:47:27] Art Bell:  
+Very dead.
+
+[00:47:28] Robert Collins:  
+They were- one of the doctors, I think, told Ernie they were- these bodies were on loan or the body parts were on loan from Wright-Patterson at the time, and the doctor told Ernie the rest of the what they had was up at Wright-Patt.
 
 [00:47:42] Art Bell:  
 Holy smokes! All right, you're right. I mean, if somebody told you with a straight face these two stories, I can see how that would light a fire, get you going. Try to confirm the stories. After all, if true, this is the world's biggest story, isn't it?

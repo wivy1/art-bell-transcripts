@@ -2821,7 +2821,7 @@ Yeah.
 Oh, you should have been a pancake, sir.
 
 [02:35:12] Caller 34:  
-I felt like it there for a minute. The occasion was going through a major intersection, and I had the green light. And apparently, it got stuck on another vehicle's a '74 Delta 88 Oldsmobile. I was in a '78 Toyota Celica, and they hit me on the passenger side and drove me 216 feet down the road into a telephone pole on my side.
+I felt like it there for a minute. The other occasion was going through a major intersection, and I had the green light. And apparently, a throttle stuck on another vehicle's a '74 Delta 88 Oldsmobile. I was in a '78 Toyota Celica, and they hit me on the passenger side and drove me 216 feet down the road into a telephone pole on my side.
 
 [02:35:37] Art Bell:  
 Oh my God!

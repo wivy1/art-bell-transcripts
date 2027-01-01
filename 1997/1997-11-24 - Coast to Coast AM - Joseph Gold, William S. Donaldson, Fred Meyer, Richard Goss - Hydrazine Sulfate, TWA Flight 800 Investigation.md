@@ -878,10 +878,10 @@ Sure,
 Then there is a an agitated tank figure that drops the temperature about 50 degrees.
 
 [01:37:45] Art Bell:  
-But that would not be the case with a 747.
+But that would not be the case with a 747 simply climbing.
 
 [01:37:47] William S. Donaldson:  
-No, I've simply climbed. I've never been on a 747 when they pulled any loops or rolls.
+No, I've never been on a 747 when they pulled any loops or rolls.
 
 [01:37:52] Art Bell:  
 All right, all right, Bill, hold tight. We're at the bottom of the hour. Take a break, and we'll be right back. Listen carefully, folks. Listen very carefully tonight as you decide what really happened to Flight 800. I'm Art Bell, and from the High Desert, this is Coast to Coast AM.
@@ -991,7 +991,7 @@ Yes.
 That's a total fabrication. That nose section was blown to kingdom come, it came down not in one big piece, but it came down in groups of five. There were five sections of multiple pieces that hit the water. One of those pieces, a group of pieces like six or eight pieces of fuselage, landed way, way off to the right, like 2,000. I know again, 2,000 feet to the right of the track of the aircraft. Now you know they're telling you that this nose just kind of tumbled off and you know it sort of broke off and fell on the water.
 
 [01:51:21] Art Bell:  
-All right, for those who didn't see it, what I saw of this CIA cartoon or graphic representation of what occurred was the plane was going along that it showed a large explosion. The front portion of the aircraft fell forward intact, while the airplane itself actually rose in altitude in this cartoon, and then of course came down in the fireball. That could not have happened.
+All right, for those who didn't see it, what I saw of this CIA cartoon or graphic representation of what occurred was the plane was going along that it showed a large explosion. The front portion of the aircraft fell forward intact, while the airplane itself actually rose in altitude in this cartoon, and then of course came down in the fireball. That could not have happened?
 
 [01:51:47] William S. Donaldson:  
 No, the well, let me address the on the nose thing. What they're telling you, the reason they're saying that I think that it was intact and it just kind of fell on a hole there, is there's no way you can with the application of physics and science explain how the that whole big giant piece of nose was shattered into five major subcomponents, and that some of them were blown so far off the course of the aircraft. It takes a tremendous amount of energy to do that. That's why I keep going back to it's like a train wreck. It's like a freight train hit this thing from the left side. Okay, that's what the debris field's saying. Now the cartoon, the most absurd thing that I've ever seen in my life dealing with aviation was what the CIA put together there. That aircraft with the nose with all that gross tonnage of the nose coming off will pitch up all right. It'll pitch up instantly to a 90-degree pitch-up, and the airplane will immediately the flat bottom of the wing will hit the wind, and the rest of the airplane starts to break up, and it's over. It's not going to climb 200 feet, much less you know 3,000 feet. Remember, when the nose comes off, the throttle controls go with it. The all the hydraulic lines are severed. The electrical lines are severed. Everything that's the pilot has going back to the engines is cut.
@@ -1048,16 +1048,16 @@ Well, you know, I'm saying it was at 13,700 feet. I've watched the radar tape, a
 13.5. 13.5.
 
 [01:58:39] William S. Donaldson:  
-Yeah, 13.5.
+Yeah, 13.7.
 
 [01:58:40] Art Bell:  
 What kind of missile could do that?
 
 [01:58:45] William S. Donaldson:  
-In my last letter to Mr. Hall, I pointed out a scenario where I picked one, and that's really all it is. I don't have physical evidence of the missile.
+In my last letter to Mr. Hall, I pointed out a scenario where I picked one, and that's really all it is. I don't have physical evidence of the missile other than-
 
 [01:58:52] Art Bell:  
-Other that's fine. What did you pick?
+That's fine. What did you pick?
 
 [01:58:54] William S. Donaldson:  
 Okay, I picked the Iranian AIM-54A Phoenix. That missile is 985 pounds. It's got its own onboard terminal radar guidance system. In other words, once the missile's fired, it's totally all by itself.

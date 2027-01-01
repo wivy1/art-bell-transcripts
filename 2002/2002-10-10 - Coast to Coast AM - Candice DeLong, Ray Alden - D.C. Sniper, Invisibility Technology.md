@@ -572,7 +572,7 @@ Yeah.
 One of the reliable one of the ways investigators sort out the reliable from the unreliable or the helpful from the not helpful is if you have information that you may be helpful or you have a feeling, you know, you call the hotline and you give them your name, address, phone number, how they can get in touch with you, and what your information is. If you're not willing to do that, they're not going to be taking your call too seriously because they can't. They have to move on to reliable information.
 
 [00:36:40] Art Bell:  
-Okay, what I'm about to tell you may be now irrelevant because he's wide in the geographic circle so much, but a fellow called last night from Los Angeles, and he said, you know, down in South Central, the police have a really interesting deployment. They've got microphones placed around South Central, and when there's a shot, a gunshot, they're actually able to triangulate with sound.
+Okay, what I'm about to tell you may be now irrelevant because he's widened the geographic circle so much, but a fellow called last night from Los Angeles, and he said, you know, down in South Central, the police have a really interesting deployment. They've got microphones placed around South Central, and when there's a shot, a gunshot, they're actually able to triangulate with sound.
 
 [00:37:07] Candice DeLong:  
 That's interesting,

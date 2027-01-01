@@ -2441,13 +2441,13 @@ And I listen to your show, and I find it very interesting. In fact, I taught a c
 Really.
 
 [03:44:54] Caller 15 (Jerry):  
-And I picked you up on what used to be called KIOA, and now they changed their call letters from you familiar with them?
+And I picked you up on what used to be called KIOA, and now they changed their call letters from KXTA. Are you familiar with Des Moines?
 
 [03:45:02] Art Bell:  
-Changed from KIOA, or they are now KXTK?
+You changed from KXTA, or they are now KXTA?
 
 [03:45:05] Caller 15 (Jerry):  
-They used to be called KIOWA.
+They used to be called KIOA.
 
 [03:45:08] Art Bell:  
 Uh huh.

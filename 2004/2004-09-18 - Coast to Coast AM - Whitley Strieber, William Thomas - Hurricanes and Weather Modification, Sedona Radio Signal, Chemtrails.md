@@ -1213,7 +1213,7 @@ when I interviewed Mr. Eastlund, it was for a major article on HAARP, and I did 
 Sure, sure.
 
 [02:05:58] William Thomas:  
-And no, I'm not convinced that HAARP is a quote mind control weapon, and I'm not convinced that minds can be controlled to make us do specific things with something as big and random in its operation as HAARP. But I'm also convinced that HAARP can definitely interfere with our emotions and moods. Again, not precisely, but perhaps unintended, perhaps otherwise, simply because it entrains with human brainwaves at that same cyclic frequency, and it can. And Dr. Begich confirmed this: interfere with our emotions if this is important, if we're close enough to the transmitter. So I'm not sure of the range here.
+And no, I'm not convinced that HAARP is a quote mind control weapon, and I'm not convinced that minds can be controlled to make us do specific things with something as big and random in its operation as HAARP. But I'm also convinced that HAARP can definitely interfere with our emotions and moods. Again, not precisely, but perhaps unintended, perhaps otherwise, simply because it entrains with human brainwaves at that same cyclic frequency, and it can. And Dr. Begich confirmed this: interfere with our emotions if - this is important - if we're close enough to the transmitter. So I'm not sure of the range here.
 
 [02:06:44] Art Bell:  
 Well, to further enlighten you on HAARP a little bit, William, Doctor Begich would also tell you that one potential use of HAARP is to affect an entire army on the battlefield, an opposing army at thousands of miles of distance. So I don't know how close to the transmitter you really have to be.
@@ -1696,10 +1696,16 @@ Indeed, Coast to Coast AM. It's the only place you would actually want to accept
 All right, I'd like to have you all raise your hands out there. How many of you are comfortable with breathing what you see coming from our skies all the time? Well, look at that. I didn't see one hand. I just didn't see one hand out there. And see that provokes the question, William, about jet fuel that I want to ask. And that is, even if you exclude everything beyond regular old jet fuel, and I mean, God, we disperse a lot of jet fuel and its leavings into the air, zillions of flights all over the world every single day. That certainly does, or injects, or changes the atmosphere in some way or another. And I wonder if that's been measured. God, we're measuring the effects of cell phones on people. Why not inhaling the leavings of jet fuel? Or is it perfectly okay? I mean, sometimes they jump, they dump, they dump entire tanks of fuel into the ocean, right? When they have a problem.
 
 [02:35:07] William Thomas:  
-That's right. To lower their gross weight to landing weight, they can do an emergency dump.
+That's right. To lower their gross weight to landing weight, they can do an emergency-
 
 [02:35:13] Art Bell:  
-Dump of thousands of pounds, right?
+Dump.
+
+[02:35:13] William Thomas:  
+Dump of fuel.
+
+[02:35:14] Art Bell:  
+Thousands of pounds, right?
 
 [02:35:15] William Thomas:  
 Yes, Art. Exactly right. You've got a topic more taboo than cell phones. You have probably one of the most taboo topics going.

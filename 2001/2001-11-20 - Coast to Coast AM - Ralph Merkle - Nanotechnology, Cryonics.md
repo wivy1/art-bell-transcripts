@@ -145,7 +145,13 @@ But what if, but yes, sir. But what if man is proven to have been around long be
 Well, if it can be proven, then we'll deal with it then. But I don't think it's been proven yet. You know.
 
 [00:17:27] Art Bell:  
-If it were to be proven, just for the sake of inquiring of your mind, if it were to be proven, how would you... but if it were to be proven, sir, that's the question. You use the word proof yourself, so I'm just giving you a hypothetical. If it were to be proven, how would that affect what you think?
+If it were to be proven, just for the sake of inquiring of your mind-
+
+[00:17:32] Caller 2:  
+Straw man, though.
+
+[00:17:32] Art Bell:  
+If it were to be proven, how would you... but if it were to be proven, sir, that's the question. You use the word proof yourself, so I'm just giving you a hypothetical. If it were to be proven, how would that affect what you think?
 
 [00:17:46] Caller 2:  
 It wouldn't affect it at all. It would just show that the Book of Genesis is a mystery, you know. And you know, all truth is of God, you know. So,
@@ -898,7 +904,13 @@ Right.
 And if you've been clever, and chemists are amazing at this stuff, if you've been clever, then the atoms will arrange into molecules that you want. They'll arrange themselves into things that are useful and interesting.
 
 [00:48:28] Art Bell:  
-I know, but that's the old-fashioned. No hands. Yeah, but still, it's the old-fashioned. Pour this into this, and they mix, and interesting things happen. Fine, but I don't see how you get from there to actual manipulation of things that are that small to put them together. How could that? What would you need? What kind of tools would you need?
+I know, but that's the old-fashioned-
+
+[00:48:30] Ralph Merkle:  
+No hands.
+
+[00:48:31] Art Bell:  
+Yeah, but still, it's the old-fashioned. Pour this into this, and they mix, and interesting things happen. Fine, but I don't see how you get from there to actual manipulation of things that are that small to put them together. How could that? What would you need? What kind of tools would you need?
 
 [00:48:48] Ralph Merkle:  
 Really small hands.

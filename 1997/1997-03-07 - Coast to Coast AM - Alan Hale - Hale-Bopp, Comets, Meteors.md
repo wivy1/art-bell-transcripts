@@ -3099,7 +3099,7 @@ Just a second. Getting pinned.
 Okay.
 
 [02:45:55] Caller 24:  
-Oh, by the way, Whitley Strieber has copied the story to and a couple dozen organizations.
+Oh, by the way, Whitley Strieber has a copy of the story too, and a couple dozen organizations.
 
 [02:46:01] Art Bell:  
 Does he have the photo?

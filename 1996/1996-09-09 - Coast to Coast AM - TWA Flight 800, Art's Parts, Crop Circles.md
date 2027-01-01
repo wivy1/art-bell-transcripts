@@ -76,10 +76,10 @@ They did say that St. Croix was going to pass to the south of St. Croix, but it 
 Well, at 80 miles an hour, it is of course officially a hurricane. Though it's not right over you, so I feel so sorry for you folks. I mean, it's one after another.
 
 [00:23:31] Caller 1:  
-And you know, SBA has not been helping us much here. We're at the towers, the infamous towers that were really destroyed, and we haven't gotten the money yet, so we can't fix the roofs. And it's just continuous. So you gotta you gotta be
+And you know, SBA has not been helping us much here. We're at the towers, the infamous towers that were really destroyed, and we haven't gotten the money yet, so we can't fix the roofs. And it's just continuous. Every time it rains.
 
 [00:23:49] Art Bell:  
-You gotta be there with a bucket.
+So you gotta, you gotta be, you gotta be there with a bucket.
 
 [00:23:51] Caller 1:  
 No, not as buckets. Everybody's sweeping out water. Some people are just like I am in one room, and I'm just letting the rest of it get wet, and tomorrow I'll just sweep it out.
