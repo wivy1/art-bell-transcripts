@@ -89,6 +89,12 @@ Are you in fact Peter? Do you claim to be a time traveler?
 I wouldn't use those words, for the reason that the language doesn't really fit. That makes an assumption that time is a linear function, and in fact, time is a tapestry. And
 
 [00:20:35] Art Bell:  
+What do you mean-
+
+[00:20:36] Caller 2 (Peter):  
+We-
+
+[00:20:36] Art Bell:  
 What do you mean by a tapestry? I understand linear time. I sit here and I watch my clock tick off the seconds, and it does so in a perfectly linear fashion from day to day, and week to week, and month to month, and year to year. So, what do you mean when you say it is not linear?
 
 [00:20:55] Caller 2 (Peter):  
@@ -200,7 +206,13 @@ I uncovered quite a few of them, frankly. Not all of them were published by Tego
 Okay.
 
 [00:25:25] Caller 3:  
-In the course of it, I first heard about the Millennium Bug. Oh, about somewhere around 1992 or '93, right? And it caught my interest, and I've been spending the last four or five years, six years now, going on trying to get information on it that was trustworthy.
+In the course of it, I first heard about the Millennium Bug. Oh, about somewhere around 1992 or '93.
+
+[00:25:34] Art Bell:  
+Right.
+
+[00:25:34] Caller 3:  
+And it caught my interest, and I've been spending the last four or five years, six years now, going on trying to get information on it that was trustworthy.
 
 [00:25:47] Art Bell:  
 Well, if you have investigated for that long, what have you found?
@@ -926,7 +938,7 @@ We have a one world order, and we are here to make sure Bill Clinton is thrown o
 Then we should discuss perhaps the nature of time. You're suggesting you can come back here and affect things.
 
 [01:08:12] Caller 9 (Ed):  
-Our government's done that
+Yes, our- our government's done that
 
 [01:08:14] Art Bell:  
 By having Bill Clinton tossed out of office,
@@ -2234,10 +2246,10 @@ It is a lot better than it is right now. I mean, I volunteered to come down here
 Why? Why did you volunteer? Why would you volunteer to come to what must be, for you, such a barbaric time?
 
 [02:14:05] Caller 20 (Krista):  
-I thought I could help, but I get here and you see people, doing such terrible things to one another, and I never fathomed it could be like-
+I thought I could help, but I get here and you see people, doing such terrible things to one another, and I never fathomed it could be like this.
 
-[02:14:17] Art Bell:  
-Unfortunately, I'm right at a break. I want to hold you over, though. Can you hold on?
+[02:14:16] Art Bell:  
+Listen, unfortunately, I'm right at a break. I want to hold you over, though. Can you hold on?
 
 [02:14:21] Caller 20 (Krista):  
 Yes.
@@ -2486,10 +2498,16 @@ Atlanta. Yes, very good. I was just actually going to take a second aside from a
 Oh, you got my book. Good for you.
 
 [02:24:03] Caller 21 (Phil):  
-Yes, I did, and actually, I'm very pleasantly surprised. At first, I thought it was going to be a very opinionated book, but no, it actually turns out to be a very useful tool. It's full of very useful information.
+Yes, I did, and actually, I'm very pleasantly surprised. At first, I thought it was going to be a very opinionated book, but-
+
+[02:24:09] Art Bell:  
+No.
+
+[02:24:09] Caller 21 (Phil):  
+It actually turns out to be a very useful tool. It's full of very useful information.
 
 [02:24:13] Art Bell:  
-Thank you.
+Thank you. It is.
 
 [02:24:14] Caller 21 (Phil):  
 And you can make your own opinions. I'm enjoying it very much.
@@ -2531,7 +2549,13 @@ Okay, well I appreciate it, and please call me when you have finished the book.
 Oh, I will.
 
 [02:26:42] Art Bell:  
-All right. Thank you. And one more time, I'll say this one more time. Both of my books, for a very short period here, The Art of Talk, which is being reissued, will be in bookstores nationwide in August, is available to be shipped to you immediately. A signed copy. I will autograph it for you. And you can actually get both. You can get The Art of Talk, which is just a wonderful new book with all kinds of new stuff in it, new photographs, my history if you want to know about me. I'm pretty weird. And all the behind the scenes talk radio stuff. That's in The Art of Talk, brand new book. And of course The Quickening, which that caller mentioned. And if you buy both, I guess they give you know some kind of deal. But the autographed versions end. I think I'm going to end it after this weekend, and this is already, what, Thursday. So not much time. You should keep calling until you get through. The number is 1-800-864-7991. I'll give that one more time. 1-800-864-7991. On my international line, you're on the air,
+All right.
+
+[02:26:43] Caller 21 (Phil):  
+I definitely will. Thank you.
+
+[02:26:44] Art Bell:  
+And one more time, I'll say this one more time. Both of my books, for a very short period here, The Art of Talk, which is being reissued, will be in bookstores nationwide in August, is available to be shipped to you immediately. A signed copy. I will autograph it for you. And you can actually get both. You can get The Art of Talk, which is just a wonderful new book with all kinds of new stuff in it, new photographs, my history if you want to know about me. I'm pretty weird. And all the behind the scenes talk radio stuff. That's in The Art of Talk, brand new book. And of course The Quickening, which that caller mentioned. And if you buy both, I guess they give you know some kind of deal. But the autographed versions end. I think I'm going to end it after this weekend, and this is already, what, Thursday. So not much time. You should keep calling until you get through. The number is 1-800-864-7991. I'll give that one more time. 1-800-864-7991. On my international line, you're on the air,
 
 [02:28:20] Caller 22:  
 Mr. Bell.
@@ -2833,8 +2857,8 @@ I guess-
 [02:39:06] Art Bell:  
 Well, you know, I was in L.A. not very long ago at all, and it looked just as smoggy to me as ever.
 
-[02:39:14] Caller 25:  
-Yeah, but this stuff here is, you know, they're claiming, you know, they're trying to blame boats and jet skis and stuff.
+[02:39:13] Caller 25:  
+Mm-hmm. Yeah, but this, this stuff here is, you know, they're claiming, you know, they're trying to blame boats and jet skis and stuff.
 
 [02:39:21] Art Bell:  
 Yeah.
@@ -3800,7 +3824,7 @@ Well, I don't know. Your time travel line is kind of freaking me out tonight.
 Me too.
 
 [03:15:09] Caller 36 (Michael):  
-Yeah,
+Yeah, thanks a lot.
 
 [03:15:10] Art Bell:  
 Me too. All right, listen. You've got the honor, so you get to say good night.

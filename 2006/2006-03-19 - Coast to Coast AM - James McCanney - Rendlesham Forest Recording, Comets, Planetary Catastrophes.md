@@ -2177,13 +2177,22 @@ Well, that's a good question. I don't believe the lake is very deep, but certain
 Water is heavy.
 
 [01:59:59] James McCanney:  
-Yeah, the question is if you know could you induce the bulge to grow more by taking the water out? Well, there again you would have to look at the ah like maybe engineering of this.
+Yeah, the question is if you know could you induce the bulge to grow more by taking the water out? Well, there again you would have to look at the-
+
+[02:00:12] Art Bell:  
+Ah.
+
+[02:00:13] Caller 10 (Ken):  
+Like maybe cause-
+
+[02:00:14] James McCanney:  
+Engineering of this.
 
 [02:00:15] Caller 10 (Ken):  
-Cause it to blow sooner.
+Cause it to blow sooner if you took the water out.
 
 [02:00:16] James McCanney:  
-If you took. Well, I'm glad you brought that up. I mean, though, you know, that's the kind of thing I always thought, like on Star Trek, instead of having a commander that made all the decisions, sometimes the guy you know that maybe is closer to the action or whatever would have the best idea. So we have to. That's great to have input like this because -
+Well, I'm glad you brought that up. I mean, though, you know, that's the kind of thing I always thought, like on Star Trek, instead of having a commander that made all the decisions, sometimes the guy you know that maybe is closer to the action or whatever would have the best idea. So we have to. That's great to have input like this because -
 
 [02:00:37] Art Bell:  
 Very good caller, you've saved us.
@@ -2195,7 +2204,13 @@ And also the temperature, the water wouldn't that have a cooling effect on the m
 Another good point.
 
 [02:00:47] James McCanney:  
-Lava. Well, there again, but it's going in the wrong direction, and in both of these cases, the if the water is there when this thing breaks, we're in big trouble. Why?
+Right.
+
+[02:00:47] Caller 10 (Ken):  
+Magma?
+
+[02:00:48] James McCanney:  
+Well, there again, but it's going in the wrong direction, and in both of these cases, the if the water is there when this thing breaks, we're in big trouble. Why?
 
 [02:01:02] Caller 10 (Ken):  
 But if we cause it to break sooner, there would be less water to make it.
@@ -2264,7 +2279,7 @@ It's like a giant billiard table, isn't it?
 That's what it is. It's a it's giant billiard game out there, and we're just we're in a nice stable orbit, but we're the target
 
 [02:04:37] Art Bell:  
-East of the Rockies. You're on the air with James McCanney. Hello,
+Uh-huh. East of the Rockies. You're on the air with James McCanney. Hello,
 
 [02:04:41] Caller 12 (Jean):  
 Hi. This is Jean from Michigan.
@@ -2504,10 +2519,19 @@ I am calling you from Canton, Ohio. My name is Paula.
 Okay, Paula.
 
 [02:16:14] Caller 16 (Paula):  
-And it's a distinct pleasure to speak with both of you, James. Earlier in the show, you were talking about the fact that we have not been hit by anything in how many thousands of years. Is there a distinct possibility that there has been intervention from other sources that have kept us from being hit by a meteor or something else?
+And it's a distinct pleasure to speak with both of you, James. Earlier in the show, you were talking about the fact that we have not been hit by anything in how many thousands of years. Is there a distinct possibility that there has been intervention from other sources that have kept us from being hit
+
+[02:16:37] Art Bell:  
+Ho, ho, ho.
+
+[02:16:38] Caller 16 (Paula):  
+by a meteor or something else?
+
+[02:16:40] James McCanney:  
+Well-
 
 [02:16:40] Art Bell:  
-Well, extraterrestrial billiard players,
+Um, extraterrestrial billiard players.
 
 [02:16:43] Caller 16 (Paula):  
 Right?

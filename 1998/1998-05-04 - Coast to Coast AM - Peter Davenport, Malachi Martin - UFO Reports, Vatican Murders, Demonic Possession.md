@@ -665,10 +665,10 @@ Yes.
 and make certain conclusions about the changed thinking and the acceptance level of what once would have been thought of surely as evil behavior by the American people? I mean, the acceptance of it.
 
 [00:54:16] Malachi Martin:  
-Absolutely. But, Art, you more than me, more than most of us, would should be, would be, do I'm sure appreciate the fact that there is now a growing gap between what the spin doctors create as the public mentality and what people are really thinking. And only if we had, do you remember the what was it at the QUBE, Q-U-B-E? Remember that QUBE business, the instant reaction through the television.
+Absolutely. Absolutely. Absolutely. But, Art, you more than me, more than most of us, would should be, would be, do I'm sure appreciate the fact that there is now a growing gap between what the spin doctors create as the public mentality and what people are really thinking. And only if we had, do you remember the- what was it, Art? The QUBE, Q-U-B-E? Remember that QUBE business, the instant reaction through the television.
 
 [00:54:58] Art Bell:  
-I do, yes.
+I do. I do, yes.
 
 [00:55:00] Malachi Martin:  
 Remember that.
@@ -1193,7 +1193,7 @@ It would. But it- there's a- yeah, it seems to be highly improbable to me, but m
 Well, there may be surprises that lay ahead.
 
 [01:29:18] Malachi Martin:  
-There may well be. There may well be, and the churchmen have to face them, and that's why there's a general closure, or really lip sealing, lip zipping amongst responsible churchmen in Rome and elsewhere about transgalactic beings. But they won't take refuge in saying that it's demonic playthings. It's the devil playing with our senses to deceive us.
+There may well be. There may well be, and the church- churchmen have to face them, and that's why there's a general closure, or really lip sealing, lip zipping amongst responsible churchmen in Rome and elsewhere about transgalactic beings. But they won't take refuge in saying that it's demonic playthings. It's the devil playing with our senses to deceive us.
 
 [01:29:47] Art Bell:  
 Yes, they seem to be moving away from that.
@@ -1787,7 +1787,13 @@ Is coming,
 Is developing and coming. We don't know what it is. We're being sensible about it. You know, we're not getting hysterical. But there is something happening. There's no doubt about it.
 
 [01:50:25] Art Bell:  
-No, you live one day at a time. Of course, you do. And life goes on. But there is this building feeling of imminent change.
+No, you live one day at a time. Of course.
+
+[01:50:27] Malachi Martin:  
+You do. You-
+
+[01:50:28] Art Bell:  
+And life goes on. But there is this building feeling of imminent change.
 
 [01:50:34] Malachi Martin:  
 There's no doubt about it, and it's a malaise really deep down inside us. It's a malaise. It's an uneasy, queasy feeling that we're sensing something which we can't name, and we're undergoing a change, and we don't know into what. We know what we were, we don't know where we're going.
@@ -1850,9 +1856,15 @@ Oh yes, it's around the corner, Art.
 All right. This as well. Please ask the Father to tell us anything he can or he's willing to about the prophecy of Fatima.
 
 [01:54:09] Malachi Martin:  
-Well, the prophecy of Fatima, without going into my background in this matter, the prophecy of Fatima is not a pleasant document to read, and it's not pleasant news. It implies it doesn't make any sense unless we accept that there will be, or that there is in progress, a wholesale apostasy amongst clerics and laity in the Catholic Church. That the institutional organisation of the Roman Catholic Church-that is, the organisation of parishes, dioceses, archbishops and bishops and cardinals and the Roman bureaucracies and the chanceries throughout the world-unless that is totally disrupted and rendered null and void, the third secret makes no sense. And number two, the other salient characteristic about it is that it means intense suffering.
+Well, the prophecy of Fatima, without going into my background in this matter, the prophecy of Fatima is not a pleasant document to read, and it's not pleasant news. It implies it doesn't make any sense unless we accept that there will be, or that there is in progress, a wholesale apostasy amongst clerics and laity in the Catholic Church. That the institutional organisation of the Roman Catholic Church-that is, the organisation of parishes, dioceses, archbishops and bishops and cardinals and the Roman bureaucracies and the chanceries throughout the world-unless that is totally disrupted and rendered null and void, the third secret makes no sense. And number two, the other salient characteristic about it is that it means intense suffering-
 
 [01:55:26] Art Bell:  
+I don't know what the thir-
+
+[01:55:27] Malachi Martin:  
+of believers.
+
+[01:55:28] Art Bell:  
 I don't know what the third secret is, Father.
 
 [01:55:30] Malachi Martin:  
@@ -1862,7 +1874,7 @@ The third secret, Lucia, Sister Lucia, who's still alive, the only surviving chi
 And it remains so today.
 
 [01:57:52] Malachi Martin:  
-It remains so today, and it's Paul VI read it for Paul VI and did nothing about it. John Paul I read it and did nothing about it, but he only lived for 34 years as pope. And John Paul II read it twice and has done nothing about it. He has spoken about it in public, but he has done nothing about it, and that's the status of the secret today.
+It remains so today, and it's Paul VI read it, Pope Paul VI, and did nothing about it. John Paul I read it and did nothing about it, but he only lived for 34 years as pope. And John Paul II read it twice and has done nothing about it. He has spoken about it in public, but he has done nothing about it, and that's the status of the secret today.
 
 [01:58:18] Art Bell:  
 Do you know what it is?

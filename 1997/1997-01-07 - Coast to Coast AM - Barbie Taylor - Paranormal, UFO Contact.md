@@ -89,7 +89,13 @@ Right, right. And of course that's all come out since then.
 His monitor definitely was Ed Dames.
 
 [00:11:57] Barbie Taylor:  
-Right. Well, I happen to know that because of the things that I had known through the Bigelow Foundation, I also knew, and in fact I remember back when you were doing your show Area 2000. I remember you talking at the time. In fact, it was George Knapp was on your show one time, and he was talking about this is when Ed Dames was in the New Mexico area.
+Right. Well, I happen to know that because of the things that I had known through the Bigelow Foundation, I also knew, and in fact I remember back when you were doing your show Area 2000.
+
+[00:12:08] Art Bell:  
+Mm.
+
+[00:12:08] Barbie Taylor:  
+I remember you talking at the time. In fact, it was George Knapp was on your show one time, and he was talking about this is when Ed Dames was in the New Mexico area.
 
 [00:12:17] Art Bell:  
 Right.
@@ -278,7 +284,7 @@ Huh. You know that implies such a conscious remembrance of life, and that's very
 Well, even more than that, he was. My father was a physician, and he was saying, and she did not know that, but both she and George Anderson talked about him still being involved in healing and helping people. And then she kept seeing these books. She thought possibly he was a professor or something like that. It seems like it was philosophy or something to her. But then as she continued to talk, it was that he was very actively interested at that time in alternative medicine and Edgar Cayce, and that was not something that my dad talked that my father talked about when he was living. But apparently, in his role on the other side, he's very actively interested in this. And one of my fields of specialty is alternative medicine. So she said that you know he has a great deal of interest in this area, and is working with you in this regard. And it made me feel as though my father and I are even more connected now because we share this area of interest, and that in some way he is helping me and assisting me. I don't know exactly in what way that is, but it was just so interesting both what he picked up on and what Margaret Dent and what George Anderson picked up on, not knowing me at all, nor knowing anything about my father.
 
 [00:32:17] Art Bell:  
-Well, I assume you were, in effect, commissioned by Mr. Bigelow to go and do this, find the-
+Well, I assume you were, in effect, commissioned by Mr. Bigelow to go and do this, find the world's-
 
 [00:32:23] Barbie Taylor:  
 Yes, I was.
@@ -917,10 +923,10 @@ You know, this is going to sound far out, but let us imagine for a moment that t
 I remember hearing about.
 
 [01:16:11] Art Bell:  
-Yes, here in Nevada, and there was no question about it. It was close. It was silent. It was triangular. It had the lights. It didn't fly. It floated directly over both my wife and myself, and out across the valley. Other people here in the valley also saw it. So they exist.
+Yes, here in Pahrump, Nevada, and there was no question about it. It was close. It was silent. It was triangular. It had the lights. It didn't fly. It floated directly over both my wife and myself, and out across the valley. Other people here in the valley also saw it. So they exist.
 
 [01:16:31] Barbie Taylor:  
-Oh, there's no answer. There's no question about that.
+Oh, there's no a- There is no question about that.
 
 [01:16:34] Art Bell:  
 I wonder if people like Dr. Steven Greer, people like yourself, people like myself, and at that time I was doing Area 2000. You'll recall. I wonder if we're not toyed with. I've wondered about this more than once. If the people who are running these programs and these crafts, they know roughly where I would be. They know where Dr. Greer would be. It's pretty well advertised where he goes, and I just wonder if we're not toyed with. For example, earlier today, I had three A-10 aircraft fly about 100 feet over my house. It was quite an experience. I was- I stood out there and watched them. I mean, I could almost wave to the pilot, and I think they know that I'm located here, and I think they play with me.
@@ -1592,7 +1598,13 @@ And so of course I recognize him. And this is in the middle of the day, so there
 Uh huh.
 
 [02:06:05] Caller 15 (PJ):  
-And I say, "Hey, I love your show." And I introduced myself. And he said, "Oh, yeah, well, that's good." And I say, "I think your character is pretty interesting." And so we had a little conversation. Well, when I got into the locker room before that, I had my combo lock, and my combo lock is one that I program. Okay, so I set the numbers for it.
+And I say, "Hey, I love your show." And I introduced myself. And he said, "Oh, yeah, well, that's good." And I say, "I think your character is pretty interesting." And so we had a little conversation. Well, when I got into the locker room before that, I had my combo lock, and my combo lock is one that I program. Okay, so I set-
+
+[02:06:27] Art Bell:  
+Right.
+
+[02:06:28] Caller 15 (PJ):  
+I set the numbers for that.
 
 [02:06:29] Art Bell:  
 Right.
@@ -1874,7 +1886,13 @@ Yeah. I had one, but the radio wasn't on, and I you know I was pretty. I usually
 I was in your dream.
 
 [02:18:42] Caller 20 (Richard):  
-Well, you were included, and I didn't see you. But you were included in it.
+Well, you were included, and I didn't see you.
+
+[02:18:45] Art Bell:  
+Ah.
+
+[02:18:46] Caller 20 (Richard):  
+But you were included in it.
 
 [02:18:48] Art Bell:  
 Well, I'm not a dream interpreter, but-
