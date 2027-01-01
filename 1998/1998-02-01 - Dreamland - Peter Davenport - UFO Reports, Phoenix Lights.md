@@ -1159,10 +1159,10 @@ Will they send an interceptor? Listen carefully.
 It looks like they're half minutes around here. Let's see if we can dig up something.
 
 [00:57:55] Unknown Speaker 23 (recording):  
-And it's definitely changed its color from white to red, or white to green, and red.
+And it's definitely changed its color from white to red, or white to green, and red. Yeah, the red flash is strong enough to block out the rest of it to the naked eye, so it appears to be white, green to red.
 
-[00:58:01] Unknown Speaker 22 (recording):  
-Yeah, the red flash is strong enough to block out the rest of it to the naked eye, so it appears to be white, green to red. Can you get any form out of this thing, what it looks like?
+[00:58:10] Unknown Speaker 22 (recording):  
+Can you get any form out of this thing, what it looks like?
 
 [00:58:12] Unknown Speaker 23 (recording):  
 I haven't checked it. It appears to move a lot closer to us since I checked it with the glasses.

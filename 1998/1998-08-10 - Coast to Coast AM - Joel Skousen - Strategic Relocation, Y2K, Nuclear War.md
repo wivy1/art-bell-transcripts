@@ -614,10 +614,16 @@ That was clearly discussed in the December 10th reports and December 9th reports
 That seems insane.
 
 [00:55:06] Joel Skousen:  
-It's not insane. These people are too intelligent to do something, and they have a reason for doing what they're doing. And the reason is, I tell you, they are inviting a nuclear attack, and the bigger the better. There's no other reason, Art, for not launching on warning. That is the only deterrence. I mean, that was what was so laughable about this Robert Bell's pronouncement. He did it in the name of deterrence, but you can sit down face to face with him. He can't tell you how you can deter if you don't launch on warning. There is no deterrence without launch.
+It's not insane. These people are too intelligent to do something insane. They have a reason for doing what they're doing. And the reason is, I tell you, they are inviting a nuclear attack, and the bigger the better. There's no other reason, Art, for not launching on warning. That is the only deterrence. I mean, that was what was so laughable about this Robert Bell's pronouncement. He did it in the name of deterrence, but you can sit down face to face with him. He can't tell you how you can deter if you don't launch on warning. There is no deterrence without launch.
 
 [00:55:37] Art Bell:  
-Well, I absolutely agree with you. Of course, there. If you can't launch on notification that there's been a massive launch against you, I just I mean that's insanity. Insanity. And or it's criminal. Or it's even worse, yeah, criminal. Or it's.
+Well, I absolutely agree with you. Of course, there. If you can't launch on notification that there's been a massive launch against you, I just I mean that's insanity. Insanity. And-
+
+[00:55:53] Joel Skousen:  
+Or it's criminal.
+
+[00:55:55] Art Bell:  
+Or it's even worse, yeah, criminal. Or it's-
 
 [00:55:58] Joel Skousen:  
 That's what we're dealing with, Art. We're dealing with criminals who have decided to take down our sovereignty.

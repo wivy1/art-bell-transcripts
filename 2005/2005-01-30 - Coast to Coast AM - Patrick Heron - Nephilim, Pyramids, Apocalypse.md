@@ -1919,7 +1919,13 @@ Oh, He knows what He's doing. Killing 166- Letting your devil kill 166,000 peopl
 Well, he's the one with the power and authority over this world. I mean, they killed Jesus Christ, you know. Too.
 
 [02:51:28] Caller 18 (Leah):  
-Well, he must not have that much power. He must not have that much power if he's let. If the devil has must, it seems like he has more power than your Jesus.
+Well, he must not have that much power.
+
+[02:51:29] Patrick Heron:  
+And what harm did he do to anybody?
+
+[02:51:30] Caller 18 (Leah):  
+He must not have that much power if he's let. If the devil has must, it seems like he has more power than your Jesus.
 
 [02:51:37] Patrick Heron:  
 No, he doesn't. And when Jesus Christ comes back, the war is already over. You know that once Jesus Christ got up from the dead. It was a fait accompli. We're just going through the throes of other things, and maybe we need to see. Maybe we need to go and seek and find in order to find out this truth. And that's what I'm making available in this book, the Nephilim. I'm giving people enough evidence to convince them that this stuff is what's going down. And the next major thing that's going to happen in the world is what a lot of Christians call the rapture. And things are going to get worse before they get better.

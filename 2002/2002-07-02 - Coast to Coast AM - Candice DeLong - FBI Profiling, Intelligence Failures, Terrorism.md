@@ -374,7 +374,7 @@ A lot of the movies I've seen about women in the FBI, of course, they they you k
 In the beginning, in the I would I would say the first from 1980 to 1990, there was a lot of not a lot, but there was a certain amount of funny business. And when I first started, there were a number of male agents both at the FBI Academy and then in Chicago where I was assigned that just would not only not work with a woman agent, wouldn't even say good morning.
 
 [00:50:58] Art Bell:  
-Does it have to do? just with the fact. This is going to get real heavy, real fast. I can tell that you know just the fact that you're female, or does it have to do with the fact that there are men who believe that a woman without the same amount of upper body strength, without the same testosterone-driven instincts, you can yell at me when you're ready. That that a woman like that can't keep your back, you know, can't watch your back, and so therefore, as a partner, is more likely to get killed. I'm putting it bluntly.
+Does it have to do? just with the fact. This is going to get real heavy, real fast. I can tell that you know just the fact that you're female, or does it have to do with the fact that there are men who believe that a woman without the same amount of upper body strength, without the same testosterone-driven instincts, you can yell at me when you're ready. That that a woman like that can't keep your back, you know, can't watch your back, and so therefore, as a partner, is more likely to get you killed? I'm putting it bluntly.
 
 [00:51:36] Candice DeLong:  
 I think that's a stereotype that exists among some male law enforcement personnel. I've been on arrests with male agents that were not there to back me up.

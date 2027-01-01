@@ -1097,7 +1097,7 @@ You go to his place and you steal his, and you hope it's something big and heavy
 Yeah.
 
 [01:18:26] Bruce Moen:  
-Because you're then sitting in your own home waiting for this fellow to come in, and when he comes in, you flip on the lights and reveal that you know he's playing innocent sucker. He said then you beat him senseless with a candlestick, drag him out in the street and leave him there, so that he knows it'll leave you alone.
+Because you're then sitting in your own home waiting for this fellow to come in, and when he comes in, you flip on the lights and reveal that you know he's playing innocent sucker. He said then you beat him senseless with a candlestick, drag him out in the street and leave him there, so other thieves know to leave you alone.
 
 [01:18:40] Art Bell:  
 Well, but how do you kill someone who's already dead?

@@ -3161,10 +3161,10 @@ Art, I just wanted to say that I think that you did everything right in regard t
 Well, I tried to.
 
 [02:30:41] Caller 43 (Ed):  
-Yeah. You know, I think he owes a lot more responsibility to, you know, 10 million listeners and people who buy his books than he does to an astronomer that perpetrated a fraud upon him. You know, I think.
+Yeah. You know, I think he owes a lot more responsibility to, you know, 10 million listeners and people who buy his books than he does to an astronomer that perpetuated a fraud upon him. You know, I think.
 
 [02:30:59] Art Bell:  
-Well, first of all, we don't know that the astronomer perpetrated the fraud. That's trouble. We don't know who did it. He handed the photo apparently, according you know, according to Courtney or to Prudence, and they had hours and hours and hours of discussions about it all. So they had to be fairly satisfied that they had something good in their hands. At this point, without being able to follow the trail, and I'm utilizing what resources I have to try and follow the trail, the public is going to perceive just about what you're saying right now.
+Well, first of all, we don't know that the astronomer perpetuated the fraud. That's trouble. We don't know who did it. He handed the photo apparently, according you know, according to Courtney or to Prudence, and they had hours and hours and hours of discussions about it all. So they had to be fairly satisfied that they had something good in their hands. At this point, without being able to follow the trail, and I'm utilizing what resources I have to try and follow the trail, the public is going to perceive just about what you're saying right now.
 
 [02:31:38] Caller 43 (Ed):  
 Yeah.

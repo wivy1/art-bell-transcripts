@@ -2400,13 +2400,7 @@ You could have done it.
 Yes.
 
 [01:37:03] Art Bell:  
-Stupid DARPA.
-
-[01:37:05] Ron Fink:  
-Should have the gun.
-
-[01:37:06] Art Bell:  
-All right. Well, so are you going to go ahead and do it anyway?
+Stupid DARPA. Should have had the gun. All right. Well, so are you going to go ahead and do it anyway?
 
 [01:37:10] Ron Fink:  
 Yes, we are because we have to do it anyway for the IRRF race, which we think will be a better event anyway. It's far more media friendly.

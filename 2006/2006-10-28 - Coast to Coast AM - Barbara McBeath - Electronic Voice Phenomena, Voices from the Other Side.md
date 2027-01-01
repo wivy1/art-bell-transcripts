@@ -1136,6 +1136,9 @@ Oh, that is strange. And again, folks, listen to the way it comes down. The answ
 [01:38:28] Barbara McBeath (recording):  
 Can you tell me who you are? My name is Barbara, and this is Brendan.
 
+[01:38:35] Unknown Speaker 4 (recording):  
+Three.
+
 [01:38:37] Brendan Cook (recording):  
 How old are you?
 
@@ -1173,7 +1176,7 @@ And there's only so much time in the day.
 Fully understood. All right, on to number eleven. Still in the mortician's home.
 
 [01:41:07] Barbara McBeath:  
-On this is one of the incredible experiences that one of the members had. It was Brendan. He visually saw this child. He had walked into their living room area, their family room, and there was a large mirror hanging on the far wall, and it's a beautiful mirror. And he's standing there looking at it, and he says, "Is anyone here?" And right after he asks that, he sees this child running behind him across the kitchen, where he would have been running to would be into some cupboards, some kitchen cupboards and counter. And the child says, "It sounds like he says, 'I'm Gabe.' Some people hear, 'I'm Game,' but I believe it says, 'I'm Gabe.'" And then Brendan, seeing this child in the reflection of the mirror says no way, and then you hear this child laugh.
+On this is one of the incredible experiences that one of the members had. It was Brendan. He visually saw this child. He had walked into their living room area, their family room, and there was a large mirror hanging on the far wall, and it's a beautiful mirror. And he's standing there looking at it, and he says, "Is anyone here?" And right after he asks that, he sees this child running behind him across the kitchen, where he would have been running to would be into some cupboards, some kitchen cupboards and counter. And the child says- it sounds like he says, "I'm Gabe." Some people hear, "I'm Game," but I believe it says, "I'm Gabe." And then Brendan, seeing this child in the reflection of the mirror says no way, and then you hear this child laugh.
 
 [01:42:06] Art Bell:  
 Wow! All right, here we go.
@@ -1515,7 +1518,7 @@ I- You don't stop your cravings and things just because you're dead. You still h
 Well, they damn well better sell cigarettes up there then. Very funny. Number eighteen.
 
 [02:02:48] Barbara McBeath:  
-Okay, on this one, you're going to hear Brendan say, "Okay, this is our second recording from the building. We are now getting ready to leave, and this voice comes in and says, 'It's dead.'"
+Okay, on this one, you're going to hear Brendan say, "Okay, this is our second recording from the building. We are now getting ready to leave." And this voice comes in and says, "It's dead."
 
 [02:03:01] Art Bell:  
 Great. Here we go.

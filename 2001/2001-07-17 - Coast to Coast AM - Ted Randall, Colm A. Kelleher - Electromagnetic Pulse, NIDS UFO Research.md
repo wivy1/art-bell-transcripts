@@ -530,7 +530,7 @@ Now, are you sure this was radar coming from there?
 No, I'm not sure. As a matter of fact, I don't really know what it is. I can tell you that it's interference. Radar is very ambiguous anyway. Just because you see something on the radar screen does not mean it's exactly where it says it is, you know. And so, but anyway, the area where the interference was coming from was just like a beam. Every time the sweep would come around, there would be this like beam of interference that would be towards the nuclear plant. And I plotted it out right down to the foot, just about, and it's within the nuclear plant tower, you know, the actual stack. So there is some interference coming over there. I've noted that probably about a half a dozen times already. You know, within interference coming from that area.
 
 [00:35:44] Ted Randall (recording):  
-There's other radio towers that's right near the nuclear cooling plant.
+There's another radio tower that's right near the nuclear cooling plant tower.
 
 [00:35:48] Dave (recording):  
 Yeah, a couple thousand feet from there. It looks like an AM broadcast tower for some reason.

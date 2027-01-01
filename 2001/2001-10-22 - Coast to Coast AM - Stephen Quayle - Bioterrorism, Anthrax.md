@@ -1703,7 +1703,7 @@ I know, no, I know, I understand that. Okay, my question being this: What's comi
 Yes.
 
 [02:31:19] Caller 15:  
-And Mister and Doctor Coons, I think, was actually a guest on Art Bell, if I'm not mistaken. Have you seen what Hackworth has on his site regarding Kuntz, who tracked down one of the terrorists, was a painter, and he has this series of paintings that literally takes you almost step by step all the way down to what we're going to be facing next. And it's not really anthrax. I think the next thing is what you're talking about, Steve. And thank God you brought it up. Is that we're going to be hit by something? It might be children. Might be the target next. Have you seen that? Can you comment on that at all?
+And Mister and Doctor Coons, I think, was actually a guest on Art Bell, if I'm not mistaken. Have you seen what Hackworth has on his site regarding Kuntz, who tracked down one of the terrorists who was a painter, and he has this series of paintings that literally takes you almost step by step all the way down to what we're going to be facing next. And it's not really anthrax. I think the next thing is what you're talking about, Steve. And thank God you brought it up. Is that we're going to be hit by something. It might be- children might be the target next. Have you seen that? Can you comment on that at all?
 
 [02:32:01] Stephen Quayle:  
 I have- I have not seen it. I don't know what you're talking about.

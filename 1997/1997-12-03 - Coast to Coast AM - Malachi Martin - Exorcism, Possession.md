@@ -649,7 +649,7 @@ It's beyond hate. So sorry, Art, for conducting it. It's beyond hate, even. It's
 Right.
 
 [00:36:48] Malachi Martin:  
-But then, when you are in that, when it's certain that unless something happens, you are going to be killed, a strange calm comes over you. Because then it's sure. You can't do anything about it. You can't escape. You can't get out of it. And unless something happens, you're going to be killed, literally. No, you're not. You're going to die. You're going to be killed, and it's a strange calmness. It's cold reality, and it's beyond shivering cold. It's just that's the feeling you have you recognize them and they recognize you-you know-it's cold reality and it's beyond hate, totally alienation.
+But then, when you are in that, when it's certain that unless something happens, you are going to be killed, a strange calm comes over you. Because then it's sure. You can't do anything about it. You can't escape. You can't get out of it. And unless something happens, you're going to be killed, literally. No, you're not- not "you're going to die." It's "you're going to be killed," and it's a strange calmness. It's cold reality, and it's beyond shivering cold. It's just that's the feeling you have you recognize them and they recognize you-you know-it's cold reality and it's beyond hate, totally alienation.
 
 [00:37:39] Art Bell:  
 Okay, the perfectly possessed person-if I understood correctly your explanation before, is a person who, in fact, has made a pact with the devil.

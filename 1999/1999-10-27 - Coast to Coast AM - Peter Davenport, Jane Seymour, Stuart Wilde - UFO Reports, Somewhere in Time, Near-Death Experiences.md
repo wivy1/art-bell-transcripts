@@ -1517,7 +1517,7 @@ That you cannot talk about.
 No, I have not, and I'm not actually in touch with those people because I tend to keep well away. Partly because, Art, all the time that I've been working, I've been discovering on my own, you know, and I've discovered a certain amount, and so I'm a researcher into the etheric, into transdimensional states, and I don't want have anything to do with any of the governments. So if anybody knocked at my door, I just played dumb, you know.
 
 [02:07:24] Art Bell:  
-But I mean, government does mix in these things. I talked to Ingo Swann earlier today, and he's going to come on the air with me after 15 some time, and he's a father of remote viewing, and you know all of that also seems to mix to me. It mixes in the same plane, if not the same way, but in the same etheric plane. How else can a mind reach across the world and find a gas canister in Iraq or something and draw it and tell them where it is?
+But I mean, government does mix in these things. I talked to Ingo Swann earlier today, and he's going to come on the air with me after the 15th sometime, and he's a father of remote viewing, and you know all of that also seems to mix to me. It mixes in the same plane, if not the same way, but in the same etheric plane. How else can a mind reach across the world and find a gas canister in Iraq or something and draw it and tell them where it is?
 
 [02:07:57] Stuart Wilde:  
 Well, I mean, he was hired by the government, wasn't he, and worked for them for a while.

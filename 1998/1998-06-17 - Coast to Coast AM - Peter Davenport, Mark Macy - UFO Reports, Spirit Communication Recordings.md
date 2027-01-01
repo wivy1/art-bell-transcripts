@@ -755,7 +755,7 @@ I'm Joe Born. Tobacco control legislation appears to be dead for this session of
 Joe Camel wins. That's the way an angry Democrat, Tom Harkin, put it. Just as annoyed, Republican leader Trent Lott told his colleagues the original noble cause, in his words, of reducing teen smoking, had gotten lost as all sorts of other provisions were tacked on to the bill.
 
 [00:48:57] Joe Born:  
-ABC's Vic Ratner reacting at the White House, President Clinton said the senators should have voted as parents, not as politicians. Heavy smoke still hangs over wide areas of Florida, where tinder dry conditions continue to feed more than a dozen wildfires. One of the worst of the fires has forced the evacuation of many of the 1,100 residents of the farming town of Waldo near Gainesville. Alachua County Fire spokesman Alan Harris says the heat of the day is making conditions even worse.
+ABC's Vic Ratner. Reacting at the White House, President Clinton said the senators should have voted as parents, not as politicians. Heavy smoke still hangs over wide areas of Florida, where tinder dry conditions continue to feed more than a dozen wildfires. One of the worst of the fires has forced the evacuation of many of the 1,100 residents of the farming town of Waldo near Gainesville. Alachua County Fire spokesman Alan Harris says the heat of the day is making conditions even worse.
 
 [00:49:22] Alan Harris:  
 Being out in this hot blaze makes it very hard for the firefighters. Fatigue is evident. Heat exhaustion is a possibility, so that's all things that we have to be prepared to treat and hopefully to prevent.
@@ -2687,7 +2687,10 @@ KOMO News Time, 2:02. Good morning. I'm Eric Kirschner with this hour's top loca
 Some adult members in the house took the clip out of the gun, unloaded the clip, but failed to check the chamber. Gun was set down. It appears that a 15-year-old in the house picked it up, pulled the trigger, and accidentally shot the three-year-old.
 
 [03:42:41] Eric Kirschner:  
-The girl has been upgraded to serious condition at Mary Bridge Children's Hospital in Tacoma. Supporters of homosexuality here in our state are telling the Senate's most powerful member to get with the 90s. Senate Majority Leader Trent Lott says he believes homosexuality is a sin and that gays should get help in dealing with it, just like alcoholism or sex addiction. Lori Jenkins is a volunteer with Equality Washington.
+The girl has been upgraded to serious condition at Mary Bridge Children's Hospital in Tacoma. Supporters of homosexuality here in our state are telling the Senate's most powerful member to get with the 90s.
+
+[03:42:51] George Lynn:  
+Senate Majority Leader Trent Lott says he believes homosexuality is a sin and that gays should get help in dealing with it, just like alcoholism or sex addiction. Lori Jenkins is a volunteer with Equality Washington.
 
 [03:43:02] Lori Jenkins:  
 It is not an illness. It's just a sexual orientation, and it's as normal as heterosexuality. So, in the best of all possible worlds, it'd be great if Senator Lott would just come into the 1990s.

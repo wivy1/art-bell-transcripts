@@ -405,7 +405,13 @@ Altitude, right now, what's your altitude?
 2,300 feet.
 
 [00:22:13] Carol Van Deusen (recording):  
-2,300. 2,300. We now can see your clusters. We can't see you, but we see your clusters.
+2,300?
+
+[00:22:15] Larry Walters (recording):  
+2,300.
+
+[00:22:17] Carol Van Deusen (recording):  
+We can see your clusters. We can't see you, but we see your clusters.
 
 [00:22:24] Larry Walters (recording):  
 Okay. Notify. Is someone notify LAX? Notify LAX.
@@ -422,8 +428,8 @@ Hey, everybody down here says to cut it and get down now. Cut your doors and com
 [00:22:49] Larry Walters (recording):  
 It would be unsafe. There's houses. It's not safe. If I get to a safe terrain, yes.
 
-[00:22:55] Carol Van Deusen (recording):  
-Yes. He said if he gets to a safe terrain, he will, but now he's come down in front of the houses and needs a flat land. Okay, if there's any flat land, please tell us where you are and come down immediately. Please, can you hear me?
+[00:22:56] Carol Van Deusen (recording):  
+He said if he gets to a safe terrain, he will, but now he'd come down on top of houses and he needs a flat land. Okay, if there's any flat land, please tell us where you are and come down immediately. Please, can you hear me?
 
 [00:23:09] Larry Walters (recording):  
 Yes, I can read you, over.
@@ -459,7 +465,7 @@ Okay, you're over Palos Verdes. What direction are you heading right now?
 Let's see. I'm east of Palos Verdes. I'm almost just kind of right now. I'm just immobile. I'm kind of stabilized right here.
 
 [00:24:36] Carol Van Deusen (recording):  
-It's moving. You're just in one spot. You're right. You're over us. We can see you. So you got to be. You have to be kind of north. You're a little north of our house. Can you see anything besides just houses only?
+It's moving. You're just in one spot. You're right. You're over us. We can see you. So you got to be. You have to be kind of north. You're a little north of our house right here. Over- You're over Palos Verdes, north of our house. Can you see anything besides just houses only?
 
 [00:24:54] Larry Walters (recording):  
 Has the airport been notified, over?
@@ -642,7 +648,7 @@ I can make out a path. I can make out what appears to be a cluster of maybe abou
 Roger, sir, and what is the direction of your drift? North, east, south, west?
 
 [00:32:27] Larry Walters (recording):  
-Right now, I'm going approximately northwest.
+Right now, I'm going approximately west-northwest.
 
 [00:32:34] Unknown Speaker 1 (recording):  
 Roger, sir, that's northwest.
