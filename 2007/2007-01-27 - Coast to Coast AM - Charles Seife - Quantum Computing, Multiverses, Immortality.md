@@ -1043,7 +1043,13 @@ That's correct, and it is violating the laws of the universe that seem to preven
 Oh yes, yes, yes. I've been getting a lot of people emailing me about flashes on the moon. You know something about that?
 
 [01:48:34] Charles Seife:  
-I know a little bit about it, and I know that the Clementine satellite, I believe it was the Clementine satellite, which Department of Defense satellite that was orbiting the moon, caught one. Caught one. Caught saw a transient lunar phenomenon, and so, people don't know exactly what it is, and I think the speculation that it has to do with a geologically active moon are incorrect. But there's flashes there that could be caused by meteor strikes or something, but it's there.
+I know a little bit about it, and I know that the Clementine satellite, I believe it was the Clementine satellite, which Department of Defense satellite that was orbiting the moon, caught one.
+
+[01:48:43] Art Bell:  
+Caught one?
+
+[01:48:44] Charles Seife:  
+Caught one. Saw a transient lunar phenomenon, and so, people don't know exactly what it is, and I think the speculation that it has to do with a geologically active moon are incorrect. But there's flashes there that could be caused by meteor strikes or something, but it's there.
 
 [01:49:06] Art Bell:  
 Well, so people have been seeing it, and you know other people have been going poo-poo.

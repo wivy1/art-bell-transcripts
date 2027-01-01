@@ -1100,7 +1100,13 @@ No, that's quite true, and I can, yeah, you know that Father Martin said, and he
 Even if you were to take your imagination, the worst that it could be, or whatever movie, and multiply it exponentially, it still would not be as horrific as what we're going to go through.
 
 [00:55:21] Art Bell:  
-Now, as bad as the assassination of a pope is, it would not be described in that magnitude by Father Martin. Popes would not pass out when they read it. That sort of thing. They do so. It's just it's obvious that we didn't get the real McCoy.
+Now, as bad as the assassination of a pope is, it would not be described in that magnitude by Father Martin. Popes would not pass out when they read it. That sort of thing. They d-
+
+[00:55:34] Kathleen A. Keating:  
+No.
+
+[00:55:35] Art Bell:  
+So it's just it's obvious that we didn't get the real McCoy.
 
 [00:55:37] Kathleen A. Keating:  
 No, and nor would Father Martin have sworn an oath not to say something. He had very serious knowledge of what's coming, as you know, when he relayed things to you. So it's something that it's an anomaly that they've let out. It's a real paradox, but definitely designed to hurt us in the end, to keep us complacent and to think that we're okay.

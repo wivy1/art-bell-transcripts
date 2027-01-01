@@ -600,7 +600,7 @@ No, I'm talking about the local people, the food supplies of the local people th
 Okay, but let me back up again. You seemed to be suggesting when you made the original statement that weather, other than logistically and for battlefield planning, that weather actually has an effect on war or is a causative factor for war.
 
 [01:10:41] Micheal Sunanda:  
-Multiple causes. Multiple causes. And I, I don't believe in the one cause theory and thinking ever. I believe it's always multiple causes. So weather is one factor. In, but Mr. Fuller, who was my first teacher in the, and he learned about the World War game room, which they would put, you know, they call it the wall, the war board on the wall, this giant, huge, a map that's you know 50 feet across of war.
+Multiple causes. Multiple causes. And I, I don't believe in the one cause theory and thinking ever. I believe it's always multiple causes. So weather is one factor in- Buckminster Fuller, who was my first teacher in the, and he learned about the World War game room, which they would put, you know, they call it the wall, the war board on the wall, this giant, huge, a map that's you know 50 feet across of war.
 
 [01:11:09] Art Bell:  
 Yes.

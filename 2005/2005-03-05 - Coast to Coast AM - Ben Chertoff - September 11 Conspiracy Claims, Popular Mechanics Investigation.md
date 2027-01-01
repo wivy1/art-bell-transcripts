@@ -465,7 +465,13 @@ Understood.
 So you'd have to switch screens, and that led to an enormous amount of confusion. And of course, when you get out into over Ohio, and this was the issue later in the day with Flight 77 and then Flight 93, the primary radar coverage isn't that good because and it is not. I mean, the way the primary radar works is it's a stacked and sort of pancaked system. So you have certain air traffic control centers can see certain airspace, but they can't see below that. So the planes were not. I mean, nobody had thought that this would ever happen. It hadn't happened before. There hadn't been a case where a plane had lost a transponder and radio contact, and so to a certain extent, these guys were left to improvise and to find it as well as they could.
 
 [01:18:08] Art Bell:  
-But they did call NORAD. They did call NORAD several times.
+But they did call NORAD.
+
+[01:18:10] Ben Chertoff:  
+They did call NORAD for the first-
+
+[01:18:10] Art Bell:  
+Several times.
 
 [01:18:11] Ben Chertoff:  
 They did, and they called also for Flight 11. At one point, they thought it was going to Washington because they didn't know where it was headed. And then New York Center, which is New York Terminal Approach. I'm sorry, not New York Center, but New York Terminal Approach at JFK actually called NEADS, and this is outside of the chain of command. This is completely outside of the chain of command. They were just picking up the phone and dialing the number

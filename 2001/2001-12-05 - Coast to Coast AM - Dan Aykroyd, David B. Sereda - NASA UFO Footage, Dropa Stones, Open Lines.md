@@ -1657,7 +1657,7 @@ Yeah, they would.
 Yes, I know, but we have this evidence though of these craft traversing our atmosphere at you know 25,000 miles an hour, going across the Atlantic. There are some pretty impressive radar confirmations and visual confirmations and photographs and all the rest of it. So somebody there has to know something.
 
 [02:15:05] David B. Sereda:  
-Oh, I think they know, Art. I mean, again, people I know at NASA. There's a couple of physicists that I mentioned in my investigation who are absolutely baffled by these videotapes. Dr. Louis A. Frank was so baffled, and his research team was so baffled he couldn't even. He said, "We've seen the tape over and over several times, and I want to speak to you about it because it's basically he's saying he's mystified." And this is an national space act award winning astrophysicist admitting to me he can't explain what these things are.
+Oh, I think they know, Art. I mean, again, people I know at NASA. There's a couple of physicists that I mentioned in my investigation who are absolutely baffled by these videotapes. Dr. Louis A. Frank was so baffled, and his research team was so baffled he couldn't even- He said, "We've seen the tape over and over several times, and I want to speak to you about it because it's-" Basically he's saying he's mystified. And this is an national space act award winning astrophysicist admitting to me he can't explain what these things are.
 
 [02:15:34] Art Bell:  
 I understand, but again, playing the devil's advocate, this is what the NASA guys said on my program. They said we would at least announce something about this to get our budget cooking. So there's got to be some greater-
