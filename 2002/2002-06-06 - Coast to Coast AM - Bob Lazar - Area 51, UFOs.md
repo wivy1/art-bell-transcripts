@@ -2456,7 +2456,13 @@ This was something they had to slap in my face.
 Gee whiz, I wonder why they picked that moment to tell you.
 
 [01:59:09] Bob Lazar:  
-Well, who knows? But anyway, that's how the separation between us really came about. It was because of that, because of you know bringing my friends out there to see what was going on, and you know all the yeah. So that's really what set everything in motion.
+Well, who knows? But anyway, that's how the separation between us really came about. It was because of that, because of you know bringing my friends out there to see what was going on, and you know-
+
+[01:59:28] Art Bell:  
+Your wife.
+
+[01:59:29] Bob Lazar:  
+All the- yeah. So that's really what set everything in motion.
 
 [01:59:34] Art Bell:  
 All right. A lot of stories have flown around about what happened, Bob. After that, for example, you know we have the mutual friend of John Lear, who now, by the way, doesn't talk about any of this anymore. Doesn't want any publicity. You can't blame him. He's lost some jobs. He's back working. He's doing fine, and he just doesn't want to talk about this anymore. And I don't blame him. Do you?

@@ -840,7 +840,7 @@ Yeah, because I saw it. I saw it in a well, it was in a leaden container that wa
 Oh, oh, oh! I had no idea you'd seen it.
 
 [01:35:18] George Knapp:  
-Yeah. When Bob thought he was going to be-I probably shouldn't say this, but I'll go ahead. When Bob thought he was going to be taken out, he had this particle accelerator in his house, and he had this container of it with the 115 in it right in front of it, and he was ready to flip a switch and say goodbye to Las Vegas. I think I don't know if that was a dramatic gesture or what it was, but thank God he didn't do it. Now-
+Yeah. When Bob thought he was going to be-I probably shouldn't say this, but I'll go ahead. When Bob thought he was going to be taken out, he had this particle accelerator in his house, and he had this container of it with the 115 in it right in front of it, and he was ready to flip a switch and say goodbye to Las Vegas, I think. I don't know if that was a dramatic gesture or what it was, but thank God he didn't do it. Now-
 
 [01:35:42] Art Bell:  
 I have ne-I've never heard this.
