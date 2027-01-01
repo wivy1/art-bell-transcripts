@@ -1697,13 +1697,37 @@ How much does the president's announcement change the mission of the space stati
 Well, it changes it drastically. It finally gives it its proper focus. I mean, I mentioned Polyakov, 14 and a half months in space. What the Russians learned over time, and what we started to learn with Skylab but then dropped the ball, is that if you're going to travel long distances in space, you have to deal with the problems that weightlessness causes on the human body. Right. In addition, you have to learn the engineering involved for building the spaceship that'll get you there, and that just doesn't mean making the air system recyclable or the water recyclable. Both of which, by the way, the Russians have succeeded in doing. But you also have to learn how to make the space station, the space ship, repairable by the crew, and that the Russians also learned on Mir. They figured out how to do that. We also learned we're learning how to do that on Skylab. And well, the trouble with the International Space Station up to now is we haven't taken that point of view, and so the engineering of the International Space Station doesn't allow repair very easily by the crew.
 
 [01:38:47] Art Bell:  
-Well, in fact, it's dependent on the ground. What part of the president's articulated mission happens at the space station? What part does he want to play?
+Well, what-
+
+[01:38:47] Robert Zimmerman:  
+In fact, it's dependent on the ground.
+
+[01:38:49] Art Bell:  
+What part of the president's articulated mission happens at the space station? What part does it play?
 
 [01:38:55] Robert Zimmerman:  
-Start focusing on medical research, which I think is a smart move. The engineering aspect of building spaceships to go to Mars, unfortunately, the International Space Station can't really do that because it's been designed already and built, and so it's going to be what it is. And unfortunately, the American half of that station is not built with that engineering project in mind, so it doesn't create have closed systems of air and water. It doesn't really provide facilities for a crew to live on a station for a long time very well. The Russian half, though, does those things because it's basically that. The Russian half is essentially their Mir 2, what they were going to build after Mir, and they're basically putting that up now, and they're making it a closed system. And they're not making it independent. They could separate from their half. Their half would fall to the ocean.
+So he wants to start focusing on medical research, which I think is a smart move. The engineering aspect of building spaceships to go to Mars, unfortunately, the International Space Station can't really do that because it's been designed already and built, and so it's going to be what it is. And unfortunately, the American half of that station is not built with that engineering project in mind, so it doesn't create have closed systems of air and water. It doesn't really provide facilities for a crew to live on a station for a long time very well. The Russian half, though, does those things because it's basically that. The Russian half is essentially their Mir 2, what they were going to build after Mir, and they're basically putting that up now, and they're making it a closed system.
+
+[01:39:42] Art Bell:  
+And they're not, they're not-
+
+[01:39:42] Robert Zimmerman:  
+And they're actually making it independent. They could separate it from our half.
+
+[01:39:44] Art Bell:  
+Now they're not-
+
+[01:39:45] Robert Zimmerman:  
+Our half would fall to the ocean.
 
 [01:39:46] Art Bell:  
-Their half? Now that's something I didn't know. I really didn't know that. I mean, it's I have no idea. It's like there was a line drawn down the middle of the station. Their half, our half. That's really the way it is?
+Tell me.
+
+[01:39:46] Robert Zimmerman:  
+Their half would function.
+
+[01:39:47] Art Bell:  
+Now that's something I didn't know. I really didn't know that. I mean, it's I have no idea. It's like there was a line drawn down the middle of the station. Their half, our half. That's really the way it is?
 
 [01:39:59] Robert Zimmerman:  
 Yes.

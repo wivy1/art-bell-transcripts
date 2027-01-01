@@ -560,7 +560,7 @@ Possession of unauthorized access devices. So I had access codes to be able to d
 Well, that's fairly serious, actually.
 
 [00:36:42] Kevin Mitnick:  
-Anyway, there were serious charges, but so in any event, you know, later on, I you know, after about a year, I was able to get out of there because-
+Anyway, there were serious charges, but so in any event, you know, later on, I you know, after about a year, I was able to get out of there because I agreed to plead guilty.
 
 [00:36:51] Art Bell:  
 Before we even leave, before we even leave this, what's it like to spend a year in solitary?

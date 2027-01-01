@@ -1844,7 +1844,7 @@ A lot of people have holy pictures of Jesus and Mary and saints on their walls.
 Yes.
 
 [01:39:00] Kathleen A. Keating:  
-They may even have a picture of Grandma and Grandpa, and those pictures will start to talk in the end times. Von Busto, a prophet in the 15th century, mentioned that pictures would suddenly come alive, and especially like of Jesus and Mary, that you have to follow this Antichrist. I'm not the one. I came before him, but I'm not the one.
+They may even have a picture of Grandma and Grandpa, and those pictures will start to talk in the end times. Von Busto, a prophet in the 15th century, mentioned that pictures would suddenly come alive, and especially like of Jesus and Mary, that you have to follow this Antichrist. "I'm not the one. I came before him, but I'm not the one. He's the real-"
 
 [01:39:20] Art Bell:  
 Kathleen, if I had a picture of Christ on my wall,

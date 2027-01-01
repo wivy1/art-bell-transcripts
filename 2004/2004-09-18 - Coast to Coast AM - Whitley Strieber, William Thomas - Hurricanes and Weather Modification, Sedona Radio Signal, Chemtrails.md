@@ -1567,7 +1567,7 @@ You know, when I was growing up, I had the little smoking robot with the same to
 William.
 
 [02:23:39] William Thomas:  
-High Altitude Aurora Research Project. Aurora, because that's where your aurora borealis occurs, because your electromagnetics are coming down to each pole like a big dynamo. And that I think that's an outmoded designation, Art, actually, but I don't know the new term they've got for it now.
+High Altitude Auroral Research Project. Auroral, because that's where your aurora borealis occurs, because your electromagnetics are coming down to each pole like a big dynamo. And that I think that's an outmoded designation, Art, actually, but I don't know the new term they've got for it now.
 
 [02:24:01] Art Bell:  
 It seems as though HAARP is a project in sharp transition. It may well be that it began as one thing and then people began to see other possibilities in it. William.

@@ -914,7 +914,7 @@ Well, right. That's why I cannot tell you because they don't put times and dates
 But it doesn't say when, does it?
 
 [01:29:03] Michael Horn:  
-No. And see what they have said about
+No. And see what they have said about not giving dates-
 
 [01:29:07] George Noory:  
 That could be 50 years from now, 100 years from now.

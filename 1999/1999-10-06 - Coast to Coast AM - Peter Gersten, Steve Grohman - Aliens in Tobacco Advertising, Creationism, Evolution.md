@@ -1526,7 +1526,7 @@ Well, those who have not received Jesus Christ as their Savior will not go to he
 Will not go to heaven. Well, yeah, but that would be the majority of the people on Earth today.
 
 [01:33:10] Steve Grohman:  
-But isn't that amazing? You know, the Bible also describes that there is a narrow road that leads to have an eternity with God, and there's a broad path that leads into hell, into destruction, and that's exactly where we're at.
+But isn't that amazing? You know, the Bible also describes that there is a narrow road that leads to heaven, eternity with God, and there's a broad path that leads into hell, into destruction, and that's exactly where we're at.
 
 [01:33:22] Art Bell:  
 But why would a Buddhist who's never received the Word, who's never accepted Jesus as Savior, why would a Buddhist who has been a good person in every other way that we can measure on Earth, perhaps even better than a lot of the rest of these sinners out here, be taking that broad road down escalator hell? That's well. It's just not an acceptable way. I can't wrap my mind around that, Steve.

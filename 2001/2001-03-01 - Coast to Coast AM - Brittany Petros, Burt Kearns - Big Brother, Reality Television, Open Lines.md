@@ -2764,7 +2764,7 @@ Unbelievable! Geez, yeah, I've been doing this for a while too, and there's a lo
 Oh, sure.
 
 [02:34:30] Art Bell:  
-Really, really. I mean, there are things that you don't show. That's what I was asking at the in fact at the bottom of the hour that brings us back to that. That there was a moment when there was somebody who begged you not to show something. You had the story, you had the goods, but it would have destroyed them, and they begged you, and you did what?
+Really? Really? You mean there are things that you don't show? That's what I was asking at the in fact at the bottom of the hour that brings us back to that. That there was a moment when there was somebody who begged you not to show something. You had the story, you had the goods, but it would have destroyed them, and they begged you, and you did what?
 
 [02:34:51] Burt Kearns:  
 Well, in the I know for a fact in the case of the person from Ohio who had committed suicide after one of the shows ran, the tape our show was offered that, and we didn't want to air it because it was an example of making a victim out of the little guy, and you don't do that. It's different if you're celebrity who puts him, you know, who breaks the law, or embarrasses himself in a way that leads to criminal charges, as you know, as Rob Lowe did with the video he made with the underage girl at the Democratic convention, it's very different. You do take these on a case by case basis. Sometimes when you are in the heat of you know battle in a ratings period, you go too far, and that's well documented.

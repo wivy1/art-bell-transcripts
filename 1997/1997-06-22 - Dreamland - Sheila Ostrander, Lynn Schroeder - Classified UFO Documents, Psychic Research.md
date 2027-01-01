@@ -56,16 +56,13 @@ Well, we describe how the instruments are built, and also people can buy them to
 Well, what is it? I mean.
 
 [00:02:53] Lynn Schroeder:  
-Well, okay. Kirlian photography is named after Semyon Kirlian, who was sort of like the Curie in
+Well, okay. Kirlian photography is named after a husband-wife team who were sort of like the Curies in Russia.
 
 [00:02:59] Art Bell:  
-Russia.
-
-[00:02:59] Sheila Ostrander:  
 Right.
 
-[00:02:59] Lynn Schroeder:  
-Right? And we put in the book of inventors and all that sort of stuff. Very well known there, not so well known over here. This is a method of photography which is where you put your hand or a leaf or something on a metal plate and put high frequency electricity through, and you get an image. What it seems to show is a corona. Many people here would call that an aura around living objects. Okay, any living object probably would show that. Maybe it's just electricity.
+[00:03:00] Lynn Schroeder:  
+And were put in the book of inventors and all that sort of stuff. Very well known there, not so well known over here. This is a method of photography which is where you put your hand or a leaf or something on a metal plate and put high frequency electricity through, and you get an image. What it seems to show is a corona. Many people here would call that an aura around living objects. Okay, any living object probably would show that. Maybe it's just electricity.
 
 [00:03:27] Art Bell:  
 Even leaves and trees and so forth.
@@ -83,13 +80,13 @@ For diagnosis. Diagnosis.
 Quick question: When somebody dies and they do Kirlian photography, what do they see?
 
 [00:03:58] Lynn Schroeder:  
-They show the lights. They seem to see the lights going out slowly and some movement away from the body. Well, I don't know if Kirlian photography. I don't know if they ever had a camera where you could track it going off into the great beyond. I really don't know that, but you can certainly see it leave and things like that as it moves away. Now another thing that goes with this, let me just go back for just a second to Kafka because it's a very nice story of what his psychic saw. And this again, this is what the psychic saw. This is not necessarily proven scientifically, but they also saw reported back, and this is in the 1930s that the dead person then went through what they called quote a panoramic review of all their life. You know the idea of like flash before my eyes as I'm drowning.
+They show the lights. They seem to see the lights going out slowly and some movement away from the body. Well, I don't know if Kirlian photography. I don't know if they ever had a camera where you could track it going off into the great beyond. I really don't know that, but you can certainly see it in leaves and things like that as it moves away. Now another thing that goes with this, let me just go back for just a second to Kafka because it's a very nice story of what his psychic saw. And this again, this is what the psychic saw. This is not necessarily proven scientifically, but they also saw reported back, and this is in the 1930s that the dead person then went through what they called quote a panoramic review of all their life. You know the idea of like flash before my eyes as I'm drowning.
 
 [00:04:41] Art Bell:  
 Sure. Sure.
 
 [00:04:42] Lynn Schroeder:  
-Well, what's sort of extraordinary about this, and this they wrote this up for years and years in the '30s. This is exactly paralleled with the near death experiences reports now, and there're 18 million or so of those or something. And but in the '30s nobody was talking about near-death experiences. They weren't that many. There's probably a few, but they didn't have the instruments to see people alive, so they hadn't. So it's very interesting. It's kind of out of left field confirmation of what a lot of the near death experiences are now saying.
+Well, what's sort of extraordinary about this, and this they wrote this up for years and years in the '30s. This is exactly paralleled with the near death experiences reports now, and there're 18 million or so of those or something. And but in the '30s nobody was talking about near-death experiences. They weren't that many. There's probably a few, but they didn't have the instruments to keep people alive, so they had them. So it's very interesting. It's kind of out of left field confirmation of what a lot of the near death experiences are now saying.
 
 [00:05:13] Art Bell:  
 All right. There are so many areas for us to touch on. I want to ask you a little bit about. I cover a lot about UFOs, and boy, do we have a flap going on down in Phoenix. I'm sure you've seen all about it. And so, our astronaut reports of UFOs seem very restricted, shielded, protected, put under wraps. What do we know about what cosmonauts have seen?

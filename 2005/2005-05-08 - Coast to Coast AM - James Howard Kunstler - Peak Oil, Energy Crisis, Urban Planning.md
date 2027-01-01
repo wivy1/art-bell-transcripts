@@ -1332,10 +1332,10 @@ Well, for one thing, I think that you'll see in you know in the NASCAR belt, as 
 There is.
 
 [02:08:29] James Howard Kunstler:  
-And that- And this combines with a romance for firearms and violence, and the idea that firearms should be used liberally in defense of hyperindividualism. And I think that a lot of these things will combine to produce some very unfortunate politics in the South-a politics of grievance and resentment that is liable to boil over into violence, especially with the suburbs tanking and people losing their homes and their all of their investments and their livelihoods and
+And that- And this combines with a romance for firearms and violence, and the idea that firearms should be used liberally in defense of hyperindividualism. And I think that a lot of these things will combine to produce some very unfortunate politics in the South-a politics of grievance and resentment that is liable to boil over into violence, especially with the suburbs tanking and people losing their homes and their all of their investments and their livelihoods and I think we'll see-
 
-[02:09:03] Art Bell:  
-I think we'll see a new division between the North and South?
+[02:09:07] Art Bell:  
+A new division between the North and South?
 
 [02:09:09] James Howard Kunstler:  
 Well, I think we'll just see, for starters, a lot of conflict in the South between the people who are hanging on and the people who are doing very poorly. A lot of these, a lot of this conflict may arise around the issue of the reallocation of land because we're not going to be using it for suburbia anymore. We're probably going to have to return to local agriculture. You know, the hallmark of the period of the long emergency is that we're going to have to live profoundly and intensely local.

@@ -2212,13 +2212,16 @@ What was the question?
 He's wondering whether America is going to disarm.
 
 [02:00:32] Unknown Speaker 50:  
-Yes, but not for many many decades. Maybe five decades.
+Yes, but not for many many decades.
+
+[02:00:36] Unknown Speaker 49:  
+Maybe five decades.
 
 [02:00:39] Art Bell:  
 Five decades.
 
 [02:00:40] Unknown Speaker 50:  
-Six decades exactly.
+Five to six decades, exactly.
 
 [02:00:41] Art Bell:  
 So most of us will not see it in our lifetime.
@@ -2341,7 +2344,13 @@ Okay, just briefly. Talking, are you talking about natural disasters?
 Well, natural and unnatural.
 
 [02:04:00] Unknown Speaker 55:  
-And unnatural. Okay, yeah, we're seeing a lot of natural disasters in terms of earthquakes and hurricanes, blizzards and earthquakes coming up, especially within the next 10 to 12 years. A lot of activity like that because of the global warming. We are seeing various terrorist attacks on federal government, excuse me, federal buildings. Yeah, particularly South Carolina or Georgia,
+And unnatural. Okay.
+
+[02:04:02] Unknown Speaker 56:  
+Yeah, we're seeing a lot of natural disasters in terms of earthquakes and hurricanes, blizzards and earthquakes coming up, especially within the next 10 to 12 years. A lot of activity like that because of the global warming. We are seeing various terrorist attacks on federal government, excuse me, federal buildings.
+
+[02:04:27] Unknown Speaker 55:  
+Yeah, particularly South Carolina or Georgia,
 
 [02:04:30] Art Bell:  
 Really,
@@ -2353,7 +2362,10 @@ By July 2002, and also the New York Trade Center, the World Trade Center, in 200
 Really,
 
 [02:04:39] Unknown Speaker 55:  
-With something with a terrorist attack, and yeah, so that we've seen school shootings, December 99 in Washington, Detroit in May 2001, Texas in about six months, where six will die. Yeah. Also Houston, school shootings in Houston, Tennessee, Alabama, in 2002, Alabama, Boston, and Omaha. We're also seeing Nebraska, Nebraska in seven years. Sorry.
+With something with a terrorist attack, and yeah, so that's pretty much...
+
+[02:04:45] Unknown Speaker 56:  
+We're seeing school shootings, December 99 in Washington, Detroit in May 2001, Texas in about six months, where six will die. Yeah. Also Houston, school shootings in Houston, Tennessee, Alabama, in 2002, Alabama, Boston, and Omaha. We're also seeing Nebraska, Nebraska in seven years. Sorry.
 
 [02:05:11] Art Bell:  
 So you're seeing a lot of that, I'm afraid.
@@ -2365,7 +2377,10 @@ Yes.
 Yeah, yeah.
 
 [02:05:13] Unknown Speaker 56:  
-A tremendous amount of activity with the school shootings, school violence. There's an assassination attempt in 2004 or six, and again 2017 or '18. A very high likelihood of endangerment to the president, but I don't feel it'll be successful.
+A tremendous amount of activity with the school shootings, school violence.
+
+[02:05:19] Unknown Speaker 55:  
+There's an assassination attempt in 2004 or six, and again 2017 or '18. A very high likelihood of endangerment to the president, but I don't feel it'll be successful.
 
 [02:05:36] Art Bell:  
 Okay. You know, many times after something like this is said, I get a visit from the Secret Service, and I have to always go back and say, "Look, we were dealing with prophecy, somebody who had visions or whatever," and they go and they check it out and they say, "Thank you very much," but inevitably they get a visit.

@@ -2142,7 +2142,25 @@ Yeah, you know what, you're right. There are some bad things that happened all o
 So, do you if you believe in justice and you're not lying to yourself, you would say that giving Ariel Sharon money to murder innocent civilians would be wrong, unless you can defend it. You can't, and that's what I'm saying. That's clearly a crime of-
 
 [01:27:28] Caller 16 (Bill):  
-I don't think this has anything to do with that. Yes, there are a lot of things that went on before this happened, and yes, a lot of it can be pointed to our domestic policy and our foreign policy as far. But well, how about that's apples and oranges. How about we've had an act of war committed upon us. Now we have to take care of it. And we do need to look at some of our foreign policy. But I mean, I just think that it's too late for that now. It's way too late for that now.
+I don't think this has anything to do with that. Yes, there are a lot of things that went on before this happened, and yes, a lot of it can be pointed to our domestic policy and our foreign policy as far- But-
+
+[01:27:40] Caller 17 (John):  
+Well, how about-
+
+[01:27:40] Caller 16 (Bill):  
+That's apples and oranges. That's the past.
+
+[01:27:42] Caller 17 (John):  
+How about-
+
+[01:27:42] Caller 16 (Bill):  
+We've had an act of war committed upon us. Now we have to take care of it. And-
+
+[01:27:49] Caller 17 (John):  
+Well, how about Algeria? Are you familiar with Algeria?
+
+[01:27:49] Caller 16 (Bill):  
+Yes, maybe we do need to look at some of our foreign policy. But I mean, I just think that it's too late for that now. It's way too late for that now.
 
 [01:27:57] Caller 17 (John):  
 Are you familiar at all with Algeria? In Algeria, what, what, what, your foreign policy? These people who you want to keep hidden in the darkness. You know, light and truth will prevail. I'm sure. But these people who hide in the darkness in the corridors of Congress. I mean, they took out a democratically elected leader. I mean, that's you can't defend it, and that's the problem.

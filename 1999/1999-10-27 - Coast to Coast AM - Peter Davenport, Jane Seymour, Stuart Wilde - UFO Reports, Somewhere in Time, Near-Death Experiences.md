@@ -1064,7 +1064,7 @@ balances both sides of the brain and so on.
 Yes.
 
 [01:35:46] Stuart Wilde:  
-But by listening to a metronome, you can get your brain speed down very, very low, and I learned that. I did an out-of-body thing with Robert Monroe maybe 20 years ago, maybe, and went on from that, and once you can do it, what happens is eventually you will see the near-death tube without being in trauma surgery, because you will simulate death, but you're not actually dead. You're just lying in emotional state. You follow me?
+But by listening to a metronome, you can get your brain speed down very, very low, and I learned that. I did an out-of-body thing with Robert Monroe maybe 20 years ago, maybe, and went on from that, and once you can do it, what happens is eventually you will see the near-death tube without being in trauma surgery, because you will simulate death, but you're not actually dead. You're just lying in a motionless state. You follow me?
 
 [01:36:12] Art Bell:  
 I do, but isn't that kind of tickling the tail of the tiger?
@@ -1727,7 +1727,7 @@ Well, I'm afraid I believe that, and there are a lot of little people that get m
 Yeah. Hi, Stuart. I wanted to ask you what you think you may see for the future or the near future.
 
 [02:22:40] Stuart Wilde:  
-Well, I talk a lot about the death of the ego, and that's the death of this arrogant vision that says that we can expand and consume and pollute and control the planet. The planet has a mind. It has a feeling. You know, if you're familiar with the work of Lovelock, you know, it's Gaia. It has a feeling. It isn't going to allow us to carry on the way we're going. So at some point, I've got a feeling that the world will have to retract from this sort of massive hedonistic forward surging consumption come back to a more placid, you know, more organic, more natural way of living, so a correction's coming.
+Well, I talk a lot about the death of the ego, and that's the death of this arrogant vision that says that we can expand and consume and pollute and control the planet. The planet has a mind. It has a feeling. You know, if you're familiar with the work of Lovelock, you know, it's Gaia. It has a feeling. It isn't going to allow us to carry on the way we're going. So at some point, I've got a feeling that the world will have to retract from this sort of massive hedonistic forward surging consumption and to come back to a more placid, you know, more organic, more natural way of living. So I've got a feeling a correction's coming.
 
 [02:23:23] Caller 3:  
 I'll agree with you on that. If I may just ask one more quick question, you know, I've tried, I've read a lot of different things, and about this ancient technology. Do you see us discovering that, or do you think maybe like the Egyptian government will finally let us do something with discovering the pyramids and the pyramid technology? Art spoke about like the black box and all this kind of funny stuff. Do you have any comments on that?

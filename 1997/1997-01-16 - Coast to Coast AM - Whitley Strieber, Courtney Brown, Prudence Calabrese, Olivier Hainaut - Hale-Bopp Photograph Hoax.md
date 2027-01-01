@@ -1634,10 +1634,16 @@ Is not something I'm taking too seriously right now.
 We're not really talking about the release of the man's name at this point. If you're concerned about that, that's your privilege. Although, in from a personal standpoint, I can't see what there is to conceal. The only thing that you need to consider is giving that the negatives that, in other words, the rolls of film and the prints to the University of Hawaii for evaluation.
 
 [01:33:49] Courtney Brown:  
-Okay, now
+Okay, now-
 
 [01:33:49] Whitley Strieber:  
-We- In confidence, I mean, I know you don't make that judgment. You've already said that, but that seems to me like the minimum you must do to defend yourself and your reputation, a reputation which I value at least as much as you do. Believe me.
+In confidence. I mean, I-
+
+[01:33:51] Courtney Brown:  
+Okay, wait. You say "in confidence." You say "in confidence."
+
+[01:33:51] Whitley Strieber:  
+I know you don't make snap judgments. You've already said that, but that seems to me like the minimum you must do to defend yourself and your reputation, a reputation which I value at least as much as you do. Believe me.
 
 [01:34:06] Courtney Brown:  
 I understand

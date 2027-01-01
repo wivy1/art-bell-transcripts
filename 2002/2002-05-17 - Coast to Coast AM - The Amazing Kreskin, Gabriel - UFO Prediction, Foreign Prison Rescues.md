@@ -587,10 +587,16 @@ Well, not so much anymore because I, along, my hero, my start was a comic strip.
 What I was going to ask is, do you do magic?
 
 [00:41:12] The Amazing Kreskin:  
-No, very little, very little, very little. I do about four minutes in my program, but
+No, very little.
+
+[00:41:12] Art Bell:  
+Very little, but-
+
+[00:41:13] The Amazing Kreskin:  
+Very little. I do about four minutes in my program, but-
 
 [00:41:16] Art Bell:  
-And the rest is all-
+And the rest is all mental.
 
 [00:41:17] The Amazing Kreskin:  
 I'm dealing with the mind, the power of suggestion, thought reading. Now, Johnny Carson and the 88 shows I did with him, which is they tell me is a record of. Well, I just did a few weeks ago, my 108 show with Regis. But in the 88 shows, what people don't know is that Johnny, a Jack Pierce, bless his soul, it was a prop man, would rush on and put behind a prop on the set a deck of playing cards and hide it there. And Carson, I would go on, I would read the thoughts of some of the guests, what have you. But during the break, Johnny was a magician at one time.
@@ -2552,10 +2558,10 @@ You love the Chinese. All right. Well, anyway, they've got some pretty tough cus
 Yes.
 
 [01:59:49] Art Bell:  
-If American, you know, alphabet agencies are aware with a wink and a nod or whatever with some of the things you do, you've got to pass through customs and immigration? Usually, I would imagine, or at least in many cases, and the alphabet agencies in these other countries probably are going to be aware of you. How do you get through
+If American, you know, alphabet agencies are aware with a wink and a nod or whatever with some of the things you do, you've got to pass through customs and immigration? Usually, I would imagine, or at least in many cases, and the alphabet agencies in these other countries probably are going to be aware of you. How do you get through?
 
 [02:00:17] Gabriel:  
-Quickly, quietly with cover, concealment, camouflage? You go in under different pretenses. It's called a pretext. Private investigators use it in this country all the time. You're the pizza guy going to the door. You know what I mean? You're the guy that they would normally see. Who is that? American businessman. You get in that particular way. Get in however you can.
+Quickly, quietly with cover, concealment, camouflage. You go in under different pretenses. It's called a pretext. Private investigators use it in this country all the time. You're the pizza guy going to the door. You know what I mean? You're the guy that they would normally see. Who is that? American businessman. You get in that particular way. Get in however you can.
 
 [02:00:44] Art Bell:  
 Do you have to use subterfuge to get in beyond, you know, the American business? I mean, after all, your face, your identity, would be known to certain foreign agencies, right?

@@ -463,7 +463,19 @@ Well, if I had to give my own personal thesis of that is the term alien hunter o
 Derrel, why? Why do you think people are being abducted? Let's get right down to it. What is your view about the motivation for abduction?
 
 [01:10:44] Derrel Sims:  
-Well, I think it is. I think the best way for me to answer this is almost in reverse. People tell me what their ideas and their ideas that they're trying to help us and they're upgrading us and by breeding us this way and that way. And I, my point, my opinion is based on our research for 38 years. Is they have that is the very thing that frightens them, and the fact is, if there's any breeding going on, they're breeding it out. They're breeding certain things out of people, not in, but out. And I said, this thing, it is, it just absolutely. I said, this is just opinion. I mean, it's not gospel or anything, and it's nothing that nothing I want to get beat up over or flamed over. But basically, what we're finding in our research after 38 years is there's a problem, and I think it's a serious problem. I think we're in trouble, and I think Roswell was the first case that proved it. I mean, one day you have the government saying we found a flying saucer. The next day they're saying no, we didn't. I - that - well, I have a totally different take on Roswell than anybody out there, and I just I think it was set up for a long time ago. Even Roswell was one of the first setups.
+Well, I think it is. I think the best way for me to answer this is almost in reverse. People tell me what their ideas and their ideas that they're trying to help us and they're upgrading us and by breeding us this way and that way. And I, my point, my opinion is based on our research for 38 years. Is they have that is the very thing that frightens them, and the fact is, if there's any breeding going on, they're breeding it out. They're breeding certain things out of people, not in, but out. And I said, this thing, it is, it just absolutely. I said, this is just opinion. I mean, it's not gospel or anything, and it's nothing that nothing I want to get beat up over or flamed over. But basically, what we're finding in our research after 38 years is there's a problem, and I think it's a serious problem. I think we're in trouble, and I think Roswell was the first case that proved it. I mean, one day you have the government saying we found a flying saucer. The next day they're saying no, we didn't. I - that - well, I have a totally different take on Roswell than anybody out there, and I just, I think
+
+[01:11:54] Art Bell:  
+In what sense?
+
+[01:11:54] Derrel Sims:  
+we were set up for a long time ago.
+
+[01:11:56] Art Bell:  
+Set up.
+
+[01:11:56] Derrel Sims:  
+Even Roswell was one of the first setups.
 
 [01:11:58] Art Bell:  
 In set up in what sense? And nobody's really surprised that one day it was a flying saucer, and the very next day it was a you know a little bit of aluminum and a balloon. I mean that's typical military secrecy.

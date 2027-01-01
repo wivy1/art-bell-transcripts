@@ -80,7 +80,7 @@ And so as we as this event started to unfold, we set up shop down in Venice, Lou
 And so, and as you have said earlier, most of the oil has not come ashore. In fact, most of the oil has not been seen by most people because it's under the water. So there's a lot more oil out there. There's a lot more damage to be done, and I too fear the approaching storm because it could, in fact, push the oil into the marshes in a way that few could imagine.
 
 [00:19:17] Art Bell:  
-Larry, let's talk about under the water for a moment. BP initially said that there were not underwater plumes. BP said it just ain't so. Water and oil do not mix, and when they are together, oil will float to the surface, all of it. And there will not be, and there are not, you know, underwater plumes. And then a lot of industrial scientists, one lady in particular whose name doesn't come to mind, went out into the Gulf and found the plumes underwater all over the place.
+Larry, let's talk about under the water for a moment. BP initially said that there were not underwater plumes. BP said it just ain't so. Water and oil do not mix, and when they are together, oil will float to the surface, all of it. And there will not be, and there are not, you know, underwater plumes. And then a lot of industrious scientists, one lady in particular whose name doesn't come to mind, went out into the Gulf and found the plumes underwater all over the place.
 
 [00:19:57] Larry Schweiger:  
 Yeah, you know, BP has made a lot of statements, and that's certainly one that has been made that is just simply not true. They, you know, they have been injecting dispersants at the wellhead. You may, if you watch the video of the spewing oil, see.
@@ -721,7 +721,7 @@ Hello.
 Hello. Yes.
 
 [02:12:25] Caller 5:  
-Oh, hi. That's me. Yeah. So I mean I try to be optimistic in general, but it just seems so beyond hope. I mean, general common sense tells you that all of this oil being spewed into the ocean. I mean, until August?
+Oh, hi. That's me. Yeah. So I mean I try to be optimistic in general, but it just seems so beyond hope. I mean, general common sense tells you that all of this oil being spewed into the ocean. I mean, until August? If we're lucky?
 
 [02:12:50] Art Bell:  
 At the very- Actually, at the very least, it ought to be noted here that there's no guarantee that these relief wells are going to cure the problem. No guarantee at all.

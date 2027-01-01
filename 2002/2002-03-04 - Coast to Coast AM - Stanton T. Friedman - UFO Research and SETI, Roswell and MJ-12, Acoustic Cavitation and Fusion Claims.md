@@ -113,10 +113,16 @@ Not really. I worked on fission nuclear rockets and fission reactors for nuclear
 You know, a lot of people have been asking me. We've been talking about going to Mars. Everybody wants to go to Mars. They're finding all these really spiffy things on Mars, yeah. And a lot of people want to go to Mars. I'm one of those people. Now, one way to get Mars would be nuclear power, and would it or would it not, in your opinion, be safe to take the parts for a nuclear engine into space? You know, sort of a piece at a time, and essentially build it in orbit and then go.
 
 [00:17:03] Stanton T. Friedman:  
-Well, that was our plan when I worked on those systems in the '60s. The idea was to use this for an upper stage, a third stage. Hydrogen is the propellant. No oxygen, so you've got higher velocity coming out the back, and the specific sort of miles per gallon for a nuclear rocket is roughly twice that for a chemical rocket. So if you use it for an upper stage, and that was one of the thoughts, was to use it to get you to Mars quicker and better. And
+Well, that was our plan when I worked on those systems in the '60s. The idea was to use this for an upper stage, a third stage. Hydrogen is the propellant. No oxygen, so you've got higher velocity coming out the back, and the specific impulse, sort of miles per gallon for a nuclear rocket, is roughly twice that for a chemical rocket. So if you use it for an upper stage, and that was one of the thoughts, was to use it to get you to Mars quicker and better. And
 
 [00:17:33] Art Bell:  
-Yeah, but that would still be in a single launch, right? In other words, being the upper stage of a-
+Yeah, but that would still be in a single launch, right? In other words, it'd be-
+
+[00:17:36] Stanton T. Friedman:  
+No!
+
+[00:17:36] Art Bell:  
+the upper stage of a-
 
 [00:17:38] Stanton T. Friedman:  
 Well, you'd launch a big chemical rocket from down here, and your first and second and stages would take you into orbit, let's say, or third stage, and then you'd light up the nuclear rocket. In other words, it's not the big booster.

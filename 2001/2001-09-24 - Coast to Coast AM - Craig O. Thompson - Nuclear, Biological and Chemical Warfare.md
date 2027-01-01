@@ -1181,7 +1181,13 @@ Well, you're dealing with individuals that have obviously a great deal of hate. 
 No, wait a minute. They say they don't know where he is.
 
 [01:41:48] Craig O. Thompson:  
-Well, obviously he's still within the country. They've got his passport. The good part might be that our assets have already pulled him into a cave, and you know, and we've got him there under lock and key, but I doubt that's the case at this point. Here's a man who grows stronger, Art, with retaliation. He has a very strong appeal among young people that really grows stronger with every success he had, and certainly two weeks ago was a major success for him.
+Well, obviously he's still within the country.
+
+[01:41:52] Art Bell:  
+If they've got a passport.
+
+[01:41:54] Craig O. Thompson:  
+The good part might be that our assets have already pulled him into a cave, and you know, and we've got him there under lock and key, but I doubt that's the case at this point. Here's a man who grows stronger, Art, with retaliation. He has a very strong appeal among young people that really grows stronger with every success he had, and certainly two weeks ago was a major success for him.
 
 [01:42:16] Art Bell:  
 Okay, well, what's his motivation, Craig? What does he want?

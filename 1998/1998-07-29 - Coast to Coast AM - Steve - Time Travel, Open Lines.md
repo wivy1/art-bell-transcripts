@@ -854,7 +854,7 @@ To limit evolution so that the human race doesn't pose a threat to the other sen
 Oh my God! You're suggesting it's like a poison pill.
 
 [01:02:11] Caller 8 (Lento):  
-Oh no, not at all. There are what you'll come to find. There are two species. Isn't really the term that adequately works here. But throughout the universe, there are two basic forms of sentient life. On one hand, you have a group which, all for simplicity's purposes, we'll call the individualists, and the others are the collectivists. The individualists are well are humanoid type individuals, which that's what I am, and are it's a biological drive, psychological, biochemical drive for human to look out for number one, if you will, to turn a phrase. I believe it's still somewhat popular. Maybe it's not an anachronism yet. By what is it? What year have I hit again? Ninety-three, ninety.
+Oh no, not at all. There are what you'll come to find. There are two species. Isn't really the term that adequately works here. But throughout the universe, there are two basic forms of sentient life. On one hand, you have a group which, all for simplicity's purposes, we'll call the individuants, and the others are the collectivists. The individuants are well are humanoid type individuals, which that's what I am, and are it's a biological drive, psychological, biochemical drive for human to look out for number one, if you will, to turn a phrase. I believe it's still somewhat popular. Maybe it's not an anachronism yet. By what is it? What year have I hit again? Ninety-three, ninety.
 
 [01:03:09] Art Bell:  
 You mean where are you now?

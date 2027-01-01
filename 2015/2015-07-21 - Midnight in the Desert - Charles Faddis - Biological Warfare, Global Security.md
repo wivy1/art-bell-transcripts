@@ -1214,7 +1214,7 @@ But-
 Wise.
 
 [02:06:51] Charles Faddis:  
-I do, but I, you know, back to what you and I were talking about earlier. I do think that absolutely, people are frustrated, people are angry, people are the tired of politicians who don't seem to be able to even answer a direct question. A guy who will actually say what he thinks, give you a direct answer, whether you agree with it or not, you actually understood what the answer was, is refreshing. And I also think there's a an element of people expressing support for him as a mechanism for saying we're angry with the rest of you, we're tired of the status quo, CIA and CNN. No, the agency doesn't control CNN. And
+I do, but I, you know, back to what you and I were talking about earlier. I do think that absolutely, people are frustrated, people are angry, people are the tired of politicians who don't seem to be able to even answer a direct question. A guy who will actually say what he thinks, give you a direct answer, whether you agree with it or not, you actually understood what the answer was, is refreshing. And I also think there's a an element of people expressing support for him as a mechanism for saying, "We're angry with the rest of you, we're tired of the status quo." CIA and CNN. So no, the agency doesn't control CNN. And
 
 [02:07:35] Art Bell:  
 Although you know what, I would like to add that I recently learned that Anderson Cooper has something of a CIA connection background. Were you aware of that?

@@ -4087,7 +4087,7 @@ It is.
 Well, can I give you one, even though it's over?
 
 [02:28:53] Art Bell:  
-Oh, sure. It will be an official prediction.
+Oh, sure. It won't be an official prediction.
 
 [02:28:56] Caller 47 (David):  
 Okay. Oh, by the way, I'm David, Portland, Oregon.
@@ -4279,7 +4279,13 @@ Huh.
 That this was going to happen the first week of July.
 
 [02:34:46] Art Bell:  
-Usually, a seismologist. What that? Would a seismologist here would not predict something like that?
+Usually, a seismologist-
+
+[02:34:48] Caller 50 (John):  
+What's that?
+
+[02:34:49] Art Bell:  
+Wouldn- a seismologist, sir, would not predict something like that.
 
 [02:34:52] Caller 50 (John):  
 Oh, he did. He- this guy was out of San Jose, and supposedly he had made a prediction before, and he was working for some institute.
@@ -4399,10 +4405,10 @@ And I just think that I have a lot more faith in rainbows and Mother Nature and 
 Well, people, you know, people are always going to make those kind of predictions, and I think people take them in stride. I mean, people have been predicting California earthquakes for long as I've been alive.
 
 [02:41:04] Caller 52 (Mike):  
-But I have learned, as far as earthquakes are concerned, that there are actually two different types of earthquakes. There are those that go up and down, and back and forth.
+But I have learned, as far as earthquakes are concerned, that there are actually two different types of earthquakes. There are those that go up and down, and those-
 
 [02:41:14] Art Bell:  
-That's right.
+And back and forth. That's right.
 
 [02:41:15] Caller 52 (Mike):  
 And there, you know, and I think there's a. I don't know if we got hit by a jackhammer or what, but you know, it's kind of. I just have a lot of faith in rainbows because I mean-

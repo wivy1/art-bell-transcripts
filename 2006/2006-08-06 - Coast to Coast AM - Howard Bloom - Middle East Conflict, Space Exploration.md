@@ -728,7 +728,7 @@ Yes, absolutely true.
 So, a question to you would be-
 
 [00:48:22] Howard Bloom:  
-They've been making nuclear stuff for a long time.
+At Dimona they've been making nuclear stuff for a long time.
 
 [00:48:24] Art Bell:  
 That's right. So, my question to you would be: The Islamic bomb, aside for a moment, how far will Israel be pushed before they dredge one of these up and use it?

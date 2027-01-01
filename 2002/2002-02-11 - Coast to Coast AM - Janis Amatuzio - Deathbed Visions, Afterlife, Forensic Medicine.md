@@ -1480,7 +1480,7 @@ Oh yes.
 And a few years ago, I had a roommate, and we were outside. We were talking. It was late in the night, and he told this story about how he was he died, and at that time in his life there was a lot of bad things going on, and he was on a lot of drugs at the time, but he had an overdose and his heart stopped, and he said that he felt himself just sucked out of his body faster than anything he could describe, and that he ended up in this place, and the only way he could describe it was complete darkness forever, and that he was completely isolated, could communicate with nobody, but out inside of this darkness he could feel the presence of other souls out there, but no way to contact them. Just complete and utter desolation and isolation. And when he told me this story, it just it still brings chills down my spine. And so I just wanted to share that with you. I'm sure it's possible that you know you could say it was the drugs that did this, but I believe that he died and went to what he believes was hell.
 
 [02:10:16] Art Bell:  
-No, I'm not sure. I would apply the drug explanation more easily here than I would in the good stories that we get. But there you are, doctor. We do get these.
+No, I'm not sure I would apply the drug explanation any more easily here than I would in the good stories that we get. But there you are, doctor. We do get these.
 
 [02:10:26] Janis Amatuzio:  
 I understand. Did his life change at all after that experience,

@@ -410,13 +410,13 @@ I agree with 'em.
 Put that together with a lot of what I'm hearing underground, Don. I guess you know about the Linda Thompson business, don't you? What she said she was going to do September 19th and all the rest of it.
 
 [00:47:41] Don McAlvany:  
-That's a big mistake. I hope nobody goes back.
+That's a big mistake. I hope nobody goes back-
 
 [00:47:43] Art Bell:  
 I agree with you.
 
 [00:47:44] Don McAlvany:  
-Walk into Washington with arms. I mean-
+walk into Washington with arms. I mean-
 
 [00:47:45] Art Bell:  
 I agree with you, Don. But what's happening around the country? Here's what I want to finish up with. A lot of people are starting to talk about militias. A lot of people are beginning to talk about action and things that I would think would interest the ATF greatly. As they move one way, a lot of Americans are moving the other way, and there's going to be a clash.

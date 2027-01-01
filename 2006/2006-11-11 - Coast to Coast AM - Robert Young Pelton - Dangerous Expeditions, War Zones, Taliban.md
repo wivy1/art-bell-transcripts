@@ -213,7 +213,7 @@ Yeah.
 And what that is, though, a couple weeks ago, they had a guy on the show that postulated that the sun has calved off planets in pairs, and that's what's created Uranus-Neptune pair, Saturn, Jupiter pair, you know, Mars and Earth and Venus. So, but anyways, what we're seeing on those new systems that we're seeing, they were saying that they were finding these huge planets super close in. Well, what we're seeing is the formation of planetary systems. These are the Jupiter and Saturn planets popping right off.
 
 [00:17:45] Art Bell:  
-Yeah, maybe. I mean, we're seeing these big planets here because they're passing in front of the aforementioned stars, and so we're able now with the very best telescopes to see the sort of darkness or the little dark spot that's passing in front of these stars. Yeah, we're locating them.
+Yeah, maybe. I mean, we're seeing these big planets here because they're passing in front of the aforementioned stars, and so we're able now with the very best telescopes to see the sort of darkness or the little dark spot that's passing in front of these stars. That's how we're locating them.
 
 [00:18:04] Caller 2 (David):  
 Well, we're seeing the formation of planetary systems, as in our Jupiter and Saturn being cast off.
@@ -694,7 +694,7 @@ No, you're absolutely right. And don't forget that if people want to cut against
 That's all over.
 
 [01:10:47] Robert Young Pelton:  
-The single most dangerous experience we had, we were down there filming a show, and we had a driver who called himself Hardcore, and Hardcore made his money by pretending to be a cop and pulling people over with his forty five and then demanding money from them. And then what happened is he got cranked up one night and wanted to kill my film crew. It's one thing to deal with a terrorist, another deal a criminal. But if somebody is so hopped up that he can't even think straight, then you've got a problem. So I managed to negotiate the bullets out of his gun by paying for them, and then beat him on his way.
+The single most dangerous experience we had, we were down there filming a show, and we had a driver who called himself Hardcore, and Hardcore made his money by pretending to be a cop and pulling people over with his forty five and then demanding money from them. And then what happened is he got cranked up one night and wanted to kill my film crew. It's one thing to deal with a terrorist, another deal a criminal. But if somebody is so hopped up that he can't even think straight, then you've got a problem. So I managed to negotiate the bullets out of his gun by paying for them, and then speed him on his way.
 
 [01:11:25] Art Bell:  
 As a matter of fact, here in the Philippines, to get a driver's license, which I have, you are required to take a test, a drug test for meth. It's that much of a problem here.
@@ -778,7 +778,7 @@ And that cushioned our impact. And I remember sort of looking out the window, so
 Yeah.
 
 [01:15:43] Robert Young Pelton:  
-So, anyways, we had landed apparently on what was a soccer field or something, and one of the tribal chieftains came out was very angry at us because we didn't have permission to land there. He'd never seen a plane there, and he'd never seen one land. But we he tried to fire us, which I thought was really humorous. So we had to take canoes out of there. But never never rent a plane that doesn't have enough fuel. All I can say.
+So, anyways, we had landed apparently on what was a soccer field or something, and one of the tribal chieftains came out was very angry at us because we didn't have permission to land there. He'd never seen a plane there, and he'd never seen one land. But we he tried to fine us, which I thought was rather humorous. So we had to take canoes out of there. But never never rent a plane that doesn't have enough fuel. All I can say.
 
 [01:16:10] Art Bell:  
 Yeah, no kidding. What keeps you going through this danger? I mean, is it the adrenaline factor? Is that why you do it? Why do you do it? You must ask yourself this question: Why?
@@ -1524,7 +1524,7 @@ I went hunting pirates in Sierra Leone, and yes, in the Philippines they have pi
 Where did you find them here in the Philippines?
 
 [02:32:51] Robert Young Pelton:  
-If you go down to Tawi-Tawi, you go to the islands of Busaya for essentially pirates. There, they use boats to attack people, but piracy in the Sulu Archipelago is quite common.
+If you go down to Tawi-Tawi, you go to the islands. Abu Sayyaf are essentially pirates. There, they use boats to attack people, but piracy in the Sulu Archipelago is quite common.
 
 [02:33:05] Art Bell:  
 Okay, Kathy in Fresno, California, you're on with Robert Young Pelton.

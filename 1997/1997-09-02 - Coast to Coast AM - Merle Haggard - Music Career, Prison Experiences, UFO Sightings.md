@@ -188,7 +188,13 @@ Well, I tell you, I used to play twenty-one at Benny's place down there, and I'd
 Oh yeah.
 
 [00:20:46] Merle Haggard:  
-And I remember one incident where Elvis was in town, and so he'd invited me and my band to come out, and I'd had won $25,000 Benny had two guys following me all the time, making sure nobody robbed me, because he knew I'd been up a long time, and I went out to the international and wound up getting robbed anyway. But it was one of the strangest things you ever heard of. I had the money sitting in front of me on a table. I was eating a steak and had it in an envelope. Was going to put it in a in the case for the show, and this money was laying on this table. And I went in to shave and I turned my face to do the right side of my face, and in that period of time, the butler or the waiter came in and wheeled that table out, don't you see?
+And I remember one incident where Elvis was in town, and so he'd invited me and my band to come out, and I'd had won $25,000 at Benny's place.
+
+[00:21:00] Art Bell:  
+25K.
+
+[00:21:01] Merle Haggard:  
+And unbeknownst to me, Benny had two guys following me all the time, making sure nobody robbed me, because he knew I'd been up a long time, and I went out to the international and wound up getting robbed anyway. But it was one of the strangest things you ever heard of. I had the money sitting in front of me on a table. I was eating a steak and had it in an envelope. Was going to put it in a in the case for the show, and this money was laying on this table. And I went in to shave and I turned my face to do the right side of my face, and in that period of time, the butler or the waiter came in and wheeled that table out, don't you see?
 
 [00:21:52] Art Bell:  
 Wow.
