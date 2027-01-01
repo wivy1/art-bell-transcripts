@@ -597,7 +597,7 @@ Yeah, there are. But this is a minefield, really, and I think that
 Sure it is.
 
 [01:02:56] Larry Dossey:  
-You know, quackery is alive and well in this field as it is in every other area of medicine, I look forward to the day when we develop some practical ways of testing people's abilities. I'd even hypothesize that we might one day even have board-certified healers, just like we have board-certified radiologists or internists or surgeons. And I think that if we hold ourselves out to be a healer, we ought to be willing to put our talent on the line and prove it and put up or shut up. Because if people are sick, we owe them a lot. If we hold ourselves out as a healer, so I'm not opposed to developing some sort of requirement that tests people who call themselves healers.
+You know, quackery is alive and well in this field as it is in every other area of medicine, I look forward to the day when we develop some practical ways of testing people's abilities. I'd even hypothesize that we might one day even have board-certified healers, just like we have board-certified radiologists or internists or surgeons. And I think that if we hold ourselves out to be a healer, we ought to be willing to put our talent on the line and prove it and put up or shut up. Because if people are sick, we owe them a lot if we hold ourselves out as a healer. So I'm not opposed to developing some sort of requirement that tests people who call themselves healers.
 
 [01:03:45] Art Bell:  
 Well, if you can get the kind of results in double-blind tests that you have with prayer, for example, how is that morally withheld? How is that information morally withheld from being introduced into conventional medicine right away?
