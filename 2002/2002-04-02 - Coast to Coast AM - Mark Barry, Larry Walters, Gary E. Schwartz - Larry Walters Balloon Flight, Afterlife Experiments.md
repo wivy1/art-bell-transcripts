@@ -417,12 +417,15 @@ He says if he gets to safe terrain he will, but now he'd come down on top of hou
 Yes, I can read you. Over.
 
 [00:27:13] Carol Van Deusen (recording):  
-You have to keep talking. I mean, just constantly talk to me. When we stop - Larry, what's under you right now?
+You have to keep talking. I mean, just constantly talk to me. When we stop -
+
+[00:27:21] Unknown Speaker 1 (recording):  
+Larry, what's under you right now?
 
 [00:27:24] Larry Walters (recording):  
 Okay, I'm moving away from Marineland, from Palos Verdes or whatever. I'm moving away from the tower, and what's directly under me is fog. And I can see the ocean, but I am moving slightly away from it. So I'm picking up an easterly wind current. Over.
 
-[00:27:42] Ground crew (recording):  
+[00:27:42] Unknown Speaker 1 (recording):  
 Okay, as soon as you get over some level terrain, come around and start descending.
 
 [00:27:52] Carol Van Deusen (recording):  
@@ -526,31 +529,31 @@ Now, Carol, let's switch to channel 14. Over.
 [00:32:22] Carol Van Deusen (recording):  
 All righty.
 
-[00:32:25] Unknown Speaker 1 (recording):  
+[00:32:25] Santiago REACT Unit 66 (recording):  
 KLW-91602, this is Santiago REACT, KBW-8882, Unit 66. Sir, have you identified your location at this time?
 
 [00:32:35] Larry Walters (recording):  
 Uh, I can. From my altitude, which is approx- uh, 13,000 feet, I'm over an airport. I think it's Long Beach Airport. Over. They should have me on radar. Over.
 
-[00:32:47] Unknown Speaker 1 (recording):  
+[00:32:47] Santiago REACT Unit 66 (recording):  
 Roger. What kind of assistance can I obtain for you, sir? This station is equipped with VHF and also landline, ra- uh, telephone.
 
 [00:32:58] Larry Walters (recording):  
 Uh, I'm going into a gradual descent, and where I'm to descend, I don't know. And I can see a free- I believe I see the interchange of the - I can see the ports of Los Angeles. I can see a freeway, which is probably the 405, so that would make it the Long Beach Freeway. I mean the Long Beach Airport. Over.
 
-[00:33:28] Unknown Speaker 1 (recording):  
+[00:33:28] Santiago REACT Unit 66 (recording):  
 KLW-91602, say again your point of departure.
 
 [00:33:32] Larry Walters (recording):  
 My point of departure was 1633 West 7th Street, San Pedro.
 
-[00:33:41] Unknown Speaker 1 (recording):  
+[00:33:41] Santiago REACT Unit 66 (recording):  
 Sir, if you're at 13,000 feet in the air, what airport did you take off from?
 
 [00:33:49] Larry Walters (recording):  
 This is KLW-91602. I'm having difficulty picking up your signal. Over. Could you please repeat?
 
-[00:33:57] Unknown Speaker 1 (recording):  
+[00:33:57] Santiago REACT Unit 66 (recording):  
 KLW-91602, do you have sideband capability?
 
 [00:34:02] Larry Walters (recording):  
@@ -559,7 +562,7 @@ I'm talking with a five-watt portable CB handheld unit. Over.
 [00:34:09] Ron Richland (recording):  
 Breaking into conversation, this is KRR-91405, ground control of, [unclear: craft], of- Am I being copied? Over.
 
-[00:34:25] Unknown Speaker 1 (recording):  
+[00:34:25] Santiago REACT Unit 66 (recording):  
 What's the airport of your departure or the point that you launched from, sir?
 
 [00:34:27] Larry Walters (recording):  
@@ -616,13 +619,13 @@ Yeah, go ahead.
 [00:35:45] Mark Barry (recording):  
 Okay.
 
-[00:35:46] Unknown Speaker 1 (recording):  
+[00:35:46] Santiago REACT Unit 66 (recording):  
 Say again the name of the airport?
 
 [00:35:49] Larry Walters (recording):  
 Torrance. Torrance Airport.
 
-[00:35:51] Unknown Speaker 1 (recording):  
+[00:35:51] Santiago REACT Unit 66 (recording):  
 Roger, that's Torrance. Sir, can you give me the direction of your drift in the winds aloft? Over.
 
 [00:36:06] Larry Walters (recording):  
@@ -631,25 +634,25 @@ This is KLW-91602, [unclear].
 [00:36:09] Larry Walters (recording):  
 I can make out a path. I can make out what appears to be a cluster of maybe about twelve, maybe like oil storage tanks. Over.
 
-[00:36:21] Unknown Speaker 1 (recording):  
+[00:36:21] Santiago REACT Unit 66 (recording):  
 What is the direction of your drift? North, east, south, west?
 
 [00:36:27] Larry Walters (recording):  
 Right now I'm going approximately west-northwest.
 
-[00:36:34] Unknown Speaker 1 (recording):  
+[00:36:34] Santiago REACT Unit 66 (recording):  
 Roger, that's northwest.
 
 [00:36:36] Larry Walters (recording):  
 That's correct, northwest.
 
-[00:36:40] Unknown Speaker 1 (recording):  
+[00:36:40] Santiago REACT Unit 66 (recording):  
 I still have you on voice contact, sir. Do you have a crew on the ground that is prepared to assist you at this time?
 
 [00:36:46] Ron Richland (recording):  
 This is the ground crew. Can anybody copy? I am KRR-91405. Over.
 
-[00:36:54] Unknown Speaker 1 (recording):  
+[00:36:54] Larry Walters (recording):  
 Could you please repeat?
 
 [00:36:55] Ron Richland (recording):  
@@ -658,25 +661,25 @@ This is KRR-91405 on the ground at the launch point. Do you copy?
 [00:37:03] Larry Walters (recording):  
 Two, three, eight, four, four.
 
-[00:37:07] Unknown Speaker 1 (recording):  
+[00:37:07] Santiago REACT Unit 66 (recording):  
 Roger, sir. Is that a 213 area code?
 
 [00:37:10] Larry Walters (recording):  
 Yes, sir.
 
-[00:37:13] Unknown Speaker 1 (recording):  
+[00:37:13] Santiago REACT Unit 66 (recording):  
 What information can I disseminate to that telephone number at this time?
 
 [00:37:19] Larry Walters (recording):  
 Could you please repeat?
 
-[00:37:21] Unknown Speaker 1 (recording):  
+[00:37:21] Santiago REACT Unit 66 (recording):  
 What information do you wish me to tell them at this time as to your location and your difficulty?
 
 [00:37:28] Larry Walters (recording):  
 Well, the difficulty is, this is an unauthorized balloon launch, and I know I'm interfering with federal airspace, and I'm sure my ground crew has alerted the proper authority, but just to call them and tell them that I'm okay.
 
-[00:37:47] Unknown Speaker 1 (recording):  
+[00:37:47] Santiago REACT Unit 66 (recording):  
 Roger, that's affirmative. Stand by this frequency.
 
 [00:37:55] Larry Walters (recording):  
