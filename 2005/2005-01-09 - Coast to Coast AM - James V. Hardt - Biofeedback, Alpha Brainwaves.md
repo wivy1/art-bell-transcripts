@@ -551,7 +551,7 @@ I'm Sean. I'm listening to you on XM in Colorado.
 Ah, in Colorado, yes, sir.
 
 [00:33:08] Caller 9 (Sean):  
-Now, I don't know if you remember or ever heard a few months ago, Paul Harvey, and as far as I'm concerned, Paul Harvey says it. It's gospel.
+Now, I don't know if you remember or ever heard a few months ago, Paul Harvey, and as far as I'm concerned, if Paul Harvey says it, it's gospel.
 
 [00:33:17] Art Bell:  
 It's got to be true.
@@ -1865,7 +1865,7 @@ Okay. Well, whether they do it themselves, the process initiates that. Is that c
 Well, they're certainly illegal in this country.
 
 [01:35:50] Art Bell:  
-But that wasn't a question. Don't worry about that.
+But that wasn't the question. Don't worry about that.
 
 [01:35:52] James V. Hardt:  
 I would not recommend that.

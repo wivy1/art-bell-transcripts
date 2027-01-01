@@ -56,13 +56,13 @@ Well, I know that in terms of who to blame.
 Ah, forget blame. What's point of blame?
 
 [00:25:51] Caller 1 (Chris):  
-Well, but the point of blame is to further whatever agenda that they're looking to further. And it seems like to me, like they're always inevitably these reports point the blame to Western culture, which reads, of course, the United States. And I think we've done well.
+Well, but the point of blame is to further whatever agenda that they're looking to further. And it seems like to me, like they're always inevitably these reports point the blame to Western culture, which reads, of course, the United States. And I think we've done...
 
 [00:26:07] Art Bell:  
-We're the consumers. We are consumers. I mean, let's face it. Well,
+Well, we're the consumers. We are consumers. I mean, let's face it. We are.
 
 [00:26:09] Caller 1 (Chris):  
-But we're not consuming. We're not consuming. You know, gigantic trees from the Amazon rainforest, which is you know where much of the deforestation has come from.
+Well, but we're not consuming. We're not consuming. You know, gigantic trees from the Amazon rainforest, which is you know where much of the deforestation has come from.
 
 [00:26:19] Art Bell:  
 No, they're down there burning it up and using it as one time farmland, then moving on. I mean, it's insanity, but it is. You know, it's going on. I mean, it's going on.

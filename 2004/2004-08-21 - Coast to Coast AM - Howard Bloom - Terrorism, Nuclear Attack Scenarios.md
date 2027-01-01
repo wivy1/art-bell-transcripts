@@ -629,10 +629,10 @@ You don't like Satan, do you?
 No, I'm not particularly fond of Satan. But you know, I do like the ability to speak with you on a wide variety of topics, which is what we've always done. And I do like the fact that we've been able to talk. I mean, that you were able to talk to Patrick Robertson about the subs that Islam may have, and that you can talk to. I have information on subs, as you know too.
 
 [01:03:50] Art Bell:  
-Yeah, we're going to get to that. That's the book I mentioned earlier about
+Yeah, we're going to get to that. That's the book I mentioned earlier about Barracuda.
 
 [01:03:52] Howard Bloom:  
-Stuff we can talk about. He doesn't want us to talk about that. He says, look, God came here in 620 AD to this planet. He came here for the more than 1,200th time. He kept trying to get his laws through to humanity, and humanity kept getting it wrong. Humanity kept lying about the messages was given from God. Well, he came a final time in 620 AD, and he gave the laws, all the laws man would need to control any aspect of his life, including his government, and he gave them directly, directly to Muhammad.
+But see, that stuff we can talk about. He doesn't want us to talk about that. He says, look, God came here in 620 AD to this planet. He came here for the more than 1,200th time. He kept trying to get his laws through to humanity, and humanity kept getting it wrong. Humanity kept lying about the messages was given from God. Well, he came a final time in 620 AD, and he gave the laws, all the laws man would need to control any aspect of his life, including his government, and he gave them directly, directly to Muhammad.
 
 [01:04:27] Art Bell:  
 All right, hold it right there, and then of course, dispersed, read, and studied in the Quran. Coming up, more Howard Bloom. He's quite a guy. I'm Art Bell.
@@ -1265,7 +1265,7 @@ Yes.
 Let's get rid of them fast. Let's do a significant amount of damage to the shipyard and shipyard, rather, in Karachi that's capable of making more of them.
 
 [01:47:19] Art Bell:  
-So that's one group, I guess, whispering what in the presidency or something.
+So that's one group, I guess, whispering what in the president's ear or something?
 
 [01:47:24] Howard Bloom:  
 No, that's not a group at all. That's what I'm saying to you.
@@ -1736,7 +1736,7 @@ Yeah, that could easily be. But I would like to see. Well, you know, I was no. Y
 That's a fact. So, I mean, don't undersell it.
 
 [02:24:43] Howard Bloom:  
-Well, I wanted to oversell it by writing a book, but now I am being told write the book. It's called so far the secret of Osama, the naked things of Osama bin Laden, because even my friends who are supposed to be Middle Eastern experts, when I quote Osama to them, say, "Where did you get that? Do you understand Arabic?" No, I simply got it out of diligence and persistence. But apparently, I'm going to have to put these speeches of Osama together so other people can read them too.
+Well, I wanted to oversell it by writing a book, but now I am being told write the book. It's called so far The Secret Osama, the Naked Sayings of Osama bin Laden, because even my friends who are supposed to be Middle Eastern experts, when I quote Osama to them, say, "Where did you get that? Do you understand Arabic?" No, I simply got it out of diligence and persistence. But apparently, I'm going to have to put these speeches of Osama together so other people can read them too.
 
 [02:25:08] Art Bell:  
 Apparently. First-time caller line, you're on the air with Howard Bloom.

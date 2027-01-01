@@ -255,7 +255,13 @@ God, you know, I think a lot of people think you're cracked, and you. But you re
 Then you know damn well they're doing it here too, and it really bolsters your argument. Anyway, look, we've got something that we want to do right now. We've got another guest with us. In fact, let let me punch the button here. His name is Dave Peterson. Set it up for me, William. Who's Dave Peterson, and why are we bringing him on the air right now?
 
 [00:31:48] William Thomas:  
-Dave Peterson is a gentleman from Aspen, Colorado, who has taken it on himself to come front and center on the chemtrail issue, following very heavy spraying in Aspen, and he sponsored me into that city last summer during my speaking tour, and I did make a presentation there, chemtrails over America, and after that presentation, which was visited by at least one pilot, and now we're thinking maybe another. He came into possession of a fax sent to the editor of the Aspen Daily News, signed by someone calling himself a former NOAA pilot. That's NOAA, National Oceanic and Atmospheric Administration pilot. Right. I'll quickly note that NOAA and NASA have, in recent years, been very interested in and have been running intensive experiments with normal contrails and how they might affect the weather and climate. I wrote one of the first stories on this.
+Dave Peterson is a gentleman from Aspen, Colorado, who has taken it on himself to come front and center on the chemtrail issue, following very heavy spraying in Aspen, and he sponsored me into that city last summer during my speaking tour, and I did make a presentation there, chemtrails over America, and after that presentation, which was visited by at least one pilot, and now we're thinking maybe another. He came into possession of a fax sent to the editor of the Aspen Daily News, signed by someone calling himself a former NOAA pilot. That's NOAA, National Oceanographic and Atmospheric Administration.
+
+[00:32:40] Art Bell:  
+Pilot.
+
+[00:32:41] William Thomas:  
+Right. I'll quickly note that NOAA and NASA have, in recent years, been very interested in and have been running intensive experiments with normal contrails and how they might affect the weather and climate. I wrote one of the first stories on this.
 
 [00:32:57] Art Bell:  
 Yep, I'm certainly aware of that.
@@ -1606,10 +1612,10 @@ Yes, but Vietnam was in the jet age also. Yes, it was, and there was a lot of je
 Well, those are all very valid questions, sir, and I'm sure you agree, Will.
 
 [02:06:26] William Thomas:  
-I do, and it's a very important point. And I'm delighted that this has been brought up. It must be aired publicly. If we look at the mycoplasma fermentans going around with Gulf War illness now in the population, the new pneumonias, AIDS, chronic fatigue, respiratory distress, lupus, meningitis. These outbreaks are occurring in the wake of chemtrails and otherwise. And if we look behind them, we find in most cases mycoplasma. And we find U.S. Patent 5242820, awarded September 7, '93 to Dr. Lo, working for the U.S. military, by the way, linking all of these outbreaks and diseases with mycoplasma. If we look at mycoplasma experimentation in the Huntsville prison among the inmates there in 1968, we find more than 230 nearby residents living around the prison stricken with CFIDS, MS, lupus, fibromyalgia, cancers, meningitis, Epstein-Barr, exactly the diseases we are seeing, again, in the wake of the chemtrails. And all of them, all of them link to mycoplasma. Mycoplasma has been looked at and played with by the bioweaponers since the 1970s, since the Vietnam era. And I agree with the caller tonight. These are primarily escaped from labs, and they are escaped from vaccines, and they are in no way natural. Dr. Garth Nicolson agrees. They're
+I do, and it's a very important point. And I'm delighted that this has been brought up. It must be aired publicly. If we look at the mycoplasma fermentans going around with Gulf War illness now in the population, the new pneumonias, AIDS, chronic fatigue, respiratory distress, lupus, meningitis. These outbreaks are occurring in the wake of chemtrails and otherwise. And if we look behind them, we find in most cases mycoplasma. And we find U.S. Patent 5242820, awarded September 7, '93 to Dr. Lo, working for the U.S. military, by the way, linking all of these outbreaks and diseases with mycoplasma. If we look at mycoplasma experimentation in the Huntsville prison among the inmates there in 1968, we find more than 230 nearby residents living around the prison stricken with CFIDS, MS, lupus, fibromyalgia, cancers, meningitis, Epstein-Barr, exactly the diseases we are seeing, again, in the wake of the chemtrails. And all of them, all of them link to mycoplasma. Mycoplasma has been looked at and played with by the bioweaponers since the 1970s, since the Vietnam era. And I agree with the caller tonight. These are primarily escaped from labs, and they are escaped from vaccines, and they are in no way natural. Dr. Garth Nicolson agrees with this.
 
-[02:08:01] Art Bell:  
-Emerging from labs, not simply emerging.
+[02:07:59] Art Bell:  
+I think what he said was they're emerging from labs, not simply emerging.
 
 [02:08:05] William Thomas:  
 Correct. Correct. And Dr. Garth Nicolson, who along with his wife Nancy Nicolson discovered the mycoplasma in Gulf War illness, has agreed with me in correspondence that these outbreaks worldwide are not naturally occurring.

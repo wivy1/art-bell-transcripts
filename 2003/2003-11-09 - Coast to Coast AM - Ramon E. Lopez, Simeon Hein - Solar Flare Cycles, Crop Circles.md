@@ -1509,7 +1509,7 @@ Yeah, I mean there is something very strange going on in those fields. I haven't
 Oh,
 
 [01:52:48] Simeon Hein:  
-Yes, they didn't even seem to belong. He couldn't barely understand what they were saying. It seems all wrong, like something out of a totally different time period, like 1,000 years.
+Yes, they didn't even seem to belong. He couldn't barely understand what they were saying. It seems all wrong, like something out of a totally different time period, like 1,000 years ago.
 
 [01:52:57] Art Bell:  
 Like he went through another dimension,

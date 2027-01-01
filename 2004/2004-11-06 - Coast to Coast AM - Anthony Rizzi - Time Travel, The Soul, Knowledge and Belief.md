@@ -1943,7 +1943,7 @@ I mean, I think that you have to be very careful before you say that something i
 Well, I think quite clearly he said he saw what he interpreted to be a galaxy, a very small size that came through some sort of rip or tear or something in our current reality or dimension.
 
 [02:35:03] Anthony Rizzi:  
-He interpreted it as a-
+He interpreted it as a wormhole.
 
 [02:35:06] Art Bell:  
 That was his interpretation.

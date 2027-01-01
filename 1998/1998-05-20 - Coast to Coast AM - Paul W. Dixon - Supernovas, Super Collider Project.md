@@ -239,7 +239,7 @@ Remember the sounds from the gate from hell.
 Oh yes.
 
 [00:25:45] Caller 4 (Mark):  
-Okay. Here's the next question of the day. If you could get the guys who could build the tunnel, and they built you a nice elevator shaft,
+Okay. Here's the next question of the day. If you could get the guys who could build the Chunnel, and they built you a nice elevator shaft,
 
 [00:25:54] Art Bell:  
 Would I go down?
@@ -680,7 +680,7 @@ I don't think so.
 How close are they to beginning the level of experiments that would begin to enter this realm?
 
 [00:51:17] Paul W. Dixon:  
-Well, this again, this is my concern. We have all of the equations; they're very well known. The parameters are well known. So, my suggestion would be then that we take these equations and use computer simulations to look at the barrier between the space and our continuum. That's our space time. Look at these equations very, very carefully, and determine beforehand what the dangers are, rather than just blindly plunge ahead into the unknown.
+Well, this again, this is my concern. We have all of the equations; they're very well known. The parameters are well known. So, my suggestion would be then that we take these equations and use computer simulations to look at the barrier between de Sitter space and our continuum. That's our space time. Look at these equations very, very carefully, and determine beforehand what the dangers are, rather than just blindly plunge ahead into the unknown.
 
 [00:51:54] Art Bell:  
 Isn't that what we usually do? I mean, I recall back to the first detonation of an atomic bomb, and I think that a substantial number of the scientists involved in the project were concerned that there might be a chain reaction in our atmosphere, virtually burning us up.

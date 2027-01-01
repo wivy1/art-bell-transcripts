@@ -3456,7 +3456,13 @@ Wow!
 So it's not just a like an NASCAR event is really big, but it's covered typically by one channel, and there's a couple of news bites that that go to the rest of the places. This is going to be far larger coverage than that. This seems to have struck a nerve with people.
 
 [02:32:24] Art Bell:  
-I wonder. Yes, it certainly has struck a nerve in me, and I'm trying to figure out what nerve. In other words, what is it about this that's so completely intriguing? I wonder. Very cutting. You know, I wonder if I would like it. You know, having not just a smart car, but possibly a sentient car. That's amazing to even think about. All right, let's go to the phones. Wildcard line, you're on the air with Ron "Mad Max" Fink.
+I wonder. Yes, it certainly has struck a nerve in me, and I'm trying to figure out what nerve. In other words, what is it about this that's so completely intriguing? I wonder.
+
+[02:32:37] Ron Fink:  
+Very fascinating.
+
+[02:32:38] Art Bell:  
+You know, I wonder if I would like it. You know, having not just a smart car, but possibly a sentient car. That's amazing to even think about. All right, let's go to the phones. Wildcard line, you're on the air with Ron "Mad Max" Fink.
 
 [02:32:52] Caller 11 (Mike):  
 All right, thanks for taking my call. This is Mike, 1200 WOAI San Antonio.

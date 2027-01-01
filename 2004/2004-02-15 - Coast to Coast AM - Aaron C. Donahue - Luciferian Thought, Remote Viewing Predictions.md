@@ -1374,7 +1374,7 @@ Yeah, the angels have programmed people to think this.
 You know, maybe you can react to this for me. The most troublesome thing that anybody has ever said to me on this program was said by John Lear, who was actually quoting someone else, maybe Whitley, even. Anyway, it was the following: When you die, you know the natural your natural inclination is going to be go to go to the light. Don't do it. It's a trick. You go to the darkness, and if you don't go to the darkness, you're lost.
 
 [01:44:12] Aaron C. Donahue:  
-I've been dead, so I. And if anybody should burn in hell for eternity, it should have been me. I didn't have the devil blinking me in the rear end with a pitchfork or anything. There was no gates of fire or anything. There's nothing like that happening. It was just I'm going to tell you that no, you're right. You don't go to the light. Yeah, and you do eventually. But what's involved is when the brain stops functioning, and I know firsthand. I was in some 40-degree temperatures, so I was well preserved.
+I've been dead, so I. And if anybody should burn in hell for eternity, it should have been me. I didn't have the devil boinking me in the rear end with a pitchfork or anything. There was no gates of fire or anything. There's nothing like that happening. It was just I'm going to tell you that no, you're right. You don't go to the light. Yeah, and you do eventually. But what's involved is when the brain stops functioning, and I know firsthand. I was in some 40-degree temperatures, so I was well preserved.
 
 [01:44:46] Art Bell:  
 What happened? What happened to you?
@@ -1992,10 +1992,10 @@ Is the last human being that I see. Now that depends on choices that we make sta
 Okay,
 
 [02:24:59] Aaron C. Donahue:  
-That the last human being alive is exist in 2304.
+Then the last human being alive is... exist in two thousand...
 
-[02:25:03] Art Bell:  
-Okay, but a very important question would be Aaron, if things don't begin to turn around, when will present systems, economic and social systems, be so stressed and so broken down that we basically have a Mad Max scenario? Obviously, somewhere long before 2304, which is the last gasp, things will be untenable. When does that part begin?
+[02:25:02] Art Bell:  
+2304. Okay, but a very important question would be Aaron, if things don't begin to turn around, when will present systems, economic and social systems, be so stressed and so broken down that we basically have a Mad Max scenario? Obviously, somewhere long before 2304, which is the last gasp, things will be untenable. When does that part begin?
 
 [02:25:32] Aaron C. Donahue:  
 The economic slump will begin for the U.S. and will become noticeable in 2005. But the economy does not fail.

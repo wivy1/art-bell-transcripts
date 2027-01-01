@@ -176,7 +176,7 @@ Correct.
 Loss of appetite, swollen lymph nodes. All of these symptoms, it occurs to me, Joyce, are also found in AIDS, and with apparent opportunistic, a sort of disease hitting a lot of these Gulf War vets now, isn't it possible that we have some form of autoimmune deficiency here?
 
 [00:17:29] Joyce Riley:  
-I don't think it's possible. I think it is probable. I think that when we are looking at the Gulf War illness, what we are talking about, according to Dr. Garth Nicholson of the MD Anderson Cancer Center, is we are seeing a disease that mimics AIDS. It cannot be detected on the Western blot or the ELISA test. One does not seroconvert positive to AIDS. However, according to Dr. Nicholson, and he is a Nobel Prize nominee, I am not obviously, and I am referring to his science. He states that 40% of the HIV envelope gene has been inserted into the nucleus of the mycoplasma, thus giving us something called mycoplasma incognitus.
+I don't think it's possible. I think it is probable. I think that when we are looking at the Gulf War illness, what we are talking about, according to Dr. Garth Nicolson of the MD Anderson Cancer Center, is we are seeing a disease that mimics AIDS. It cannot be detected on the Western blot or the ELISA test. One does not seroconvert positive to AIDS. However, according to Dr. Nicolson, and he is a Nobel Prize nominee, I am not obviously, and I am referring to his science. He states that 40% of the HIV envelope gene has been inserted into the nucleus of the mycoplasma, thus giving us something called mycoplasma incognitus.
 
 [00:18:11] Art Bell:  
 Mm, God.
@@ -257,7 +257,7 @@ Yes.
 All right. Here's my question, Joyce. If we concocted something like this, knew that he had it, and knew that he would use it for us to sell it to him, is absolutely nothing short of suicidal. Why would we do that?
 
 [00:27:04] Joyce Riley:  
-Well, I think there is another term that applies here, and that is the term treason. I am very clear on what I am saying, and I am not afraid, nor do I hesitate in using the term treason. For whatever reason that we sold it to Saddam Hussein, and I cannot say why, but I will say this: we can only look at the facts. The facts are we sold it. The facts are we sent our troops into harm's way. They did not have appropriate chemical protection. The chemical alarms were denied. They were told they were malfunctions, and the troops were told do not go to MOP four. MOP four being the protective element, including helmet. They were told do not go to MOP four. Do not don your mask and your protective equipment. I cannot answer why. I've been told several reasons, but they were told essentially, "Don't do it." So we put our troops in harm's way. We had no biological monitoring systems, as we mentioned.
+Well, I think there is another term that applies here, and that is the term treason. I am very clear on what I am saying, and I am not afraid, nor do I hesitate in using the term treason. For whatever reason that we sold it to Saddam Hussein, and I cannot say why, but I will say this: we can only look at the facts. The facts are we sold it. The facts are we sent our troops into harm's way. They did not have appropriate chemical protection. The chemical alarms were denied. They were told they were malfunctions, and the troops were told do not go to MOPP four. MOPP four being the protective element, including helmet. They were told do not go to MOPP four. Do not don your mask and your protective equipment. I cannot answer why. I've been told several reasons, but they were told essentially, "Don't do it." So we put our troops in harm's way. We had no biological monitoring systems, as we mentioned.
 
 [00:27:58] Art Bell:  
 Why do you imagine they might have been? I'm curious. Why do you imagine they might have been told that?
@@ -299,7 +299,7 @@ The Czechs told the Americans. That is registered on the NBC logs, the nuclear, 
 I'm thinking.
 
 [00:31:28] Joyce Riley:  
-That just appeared in the New York Times. We're talking about men's lives. We're talking about their future. We're talking about the health now of a country, and we were told, "Don't worry about it. We don't want to scare you." So they didn't go to MOP four. Now the problem is we have Gulf War veterans that did don their MOP four gear and that didn't don their MOP four gear that are sick. But you see, they didn't realize they were exposed to biologicals. Now here's the problem: biologicals, when you take your suit off, they get all over you, but they stay alive.
+That just appeared in the New York Times. We're talking about men's lives. We're talking about their future. We're talking about the health now of a country, and we were told, "Don't worry about it. We don't want to scare you." So they didn't go to MOPP four. Now the problem is we have Gulf War veterans that did don their MOPP four gear and that didn't don their MOPP four gear that are sick. But you see, they didn't realize they were exposed to biologicals. Now here's the problem: biologicals, when you take your suit off, they get all over you, but they stay alive.
 
 [00:32:03] Art Bell:  
 Right.
@@ -323,7 +323,7 @@ Those troops are coming back, and they are now ill. They're sick. They have the 
 All right, Joyce. Here's a question for you: What about the indigenous population? If our troops are going over there and getting sick, then the indigenous population should be certainly getting sick. Full time exposure.
 
 [00:33:24] Joyce Riley:  
-Excellent point. According to Doctor Nicholson, and I have not personally talked to any of the emissaries from the countries, but Doctor Nicholson has, and he has found that in the Persian Gulf theater, and I say the theater of operations, meaning Saudi Arabia, Iran, Iraq, United Arab Emirates, Oman, every country over there surrounding the theater of operations, excluding Syria, we have no figures on Syria. He tells me that 20% of the people in the Persian Gulf area are now ill.
+Excellent point. According to Doctor Nicolson, and I have not personally talked to any of the emissaries from the countries, but Doctor Nicolson has, and he has found that in the Persian Gulf theater, and I say the theater of operations, meaning Saudi Arabia, Iran, Iraq, United Arab Emirates, Oman, every country over there surrounding the theater of operations, excluding Syria, we have no figures on Syria. He tells me that 20% of the people in the Persian Gulf area are now ill.
 
 [00:33:51] Art Bell:  
 Oh my God!
@@ -335,7 +335,7 @@ I have had no one that has been able to combat that or to deny that figure. I re
 Oh my God!
 
 [00:34:20] Joyce Riley:  
-So I have also been told by Doctor Nicholson that an emissary from Iraq has stated that 500,000 Iraqi individuals, citizens, have already died of the Gulf War illness, and another million are sick. I have no personal way of documenting that, other than the reporter from the Beirut Times did tell me that she believes that that is appropriate. So we're talking about a problem not just in the United States; we are talking about a global problem.
+So I have also been told by Doctor Nicolson that an emissary from Iraq has stated that 500,000 Iraqi individuals, citizens, have already died of the Gulf War illness, and another million are sick. I have no personal way of documenting that, other than the reporter from the Beirut Times did tell me that she believes that that is appropriate. So we're talking about a problem not just in the United States; we are talking about a global problem.
 
 [00:34:44] Art Bell:  
 Apparently, all right. Let me stop you there, and now ask you this: because there are going to be a lot of people sitting out there saying, "Well, yeah, I'm really sorry about all the Gulf War vets, but you know, it doesn't affect me." That's not necessarily true, is it? In other words, whatever it is, is back here now in nearly every part of our geography because the Gulf War vets came home and went home to all parts of the U.S., Canada, Hawaii, Alaska, everywhere. Right? And so, what evidence is there that whatever the hell this is, it is now beginning to spread here?
@@ -776,13 +776,13 @@ That's correct. That's what Nation Magazine says of the sick Gulf War veterans. 
 All right, all right. Stop for a second, Joyce. With AIDS, it requires blood to blood transfer. Usually, sexual prolonged contact. They're suggesting now many hundreds of contacts may produce infection, but not through the air, not through sweat, not through kissing, not through saliva, though they have detected it in saliva. The word always was there was insufficient quantities of the AIDS virus in saliva to affect a transmission of the disease. Now, what you're talking about either sounds like it's airborne, or it's saliva related, sweat related, that sort of thing. That would indicate a very, very high concentration of whatever it is to achieve infection in that manner, wouldn't it?
 
 [01:12:29] Joyce Riley:  
-Well, one would think so. Yes, Dr. Nicholson has told me that the disease is found in the dental floss test. So one would have to assume that it is transferred via saliva, kissing, whatever. I can't say that it is truly carried by kissing, but he now believes that it is airborne.
+Well, one would think so. Yes, Dr. Nicolson has told me that the disease is found in the dental floss test. So one would have to assume that it is transferred via saliva, kissing, whatever. I can't say that it is truly carried by kissing, but he now believes that it is airborne.
 
 [01:12:48] Art Bell:  
 Airborne,
 
 [01:12:49] Joyce Riley:  
-Yes. So we do have a disease that is transmitted in a different fashion that we're accustomed to via the perspiration. And also, one other thing I would admit to you is that we are finding a large group of the vets of the animals of the Gulf War veterans that are now becoming ill. We believe it crosses a species barrier. I have had calls from veterinarians that have asked me, "Is it possible that these animals could have gotten the disease from the Gulf War veterans?" We believe now that it is. Dr. Nicholson himself became ill with the disease after his stepdaughter returned from Iraq, serving in the 101st Airborne.
+Yes. So we do have a disease that is transmitted in a different fashion that we're accustomed to via the perspiration. And also, one other thing I would admit to you is that we are finding a large group of the vets of the animals of the Gulf War veterans that are now becoming ill. We believe it crosses a species barrier. I have had calls from veterinarians that have asked me, "Is it possible that these animals could have gotten the disease from the Gulf War veterans?" We believe now that it is. Dr. Nicolson himself became ill with the disease after his stepdaughter returned from Iraq, serving in the 101st Airborne.
 
 [01:13:27] Art Bell:  
 Are you, Joyce? How can you be sure that it's not a species jump going the other way?

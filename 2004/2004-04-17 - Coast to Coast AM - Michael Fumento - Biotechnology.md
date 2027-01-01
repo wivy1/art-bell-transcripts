@@ -2078,10 +2078,10 @@ Oh, the actual the name of the government project is called Project BioShield.
 There you are.
 
 [02:36:43] Michael Fumento:  
-Not my idea.
+Not my idea, theirs.
 
 [02:36:45] Caller 11:  
-There. Can I ask another question?
+Can I ask another question, please?
 
 [02:36:47] Art Bell:  
 Yeah, go ahead.

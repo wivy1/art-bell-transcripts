@@ -1130,19 +1130,19 @@ So, so I was talking about the oil money. The reason I'm talking about the oil m
 Yeah, sure. Always.
 
 [01:37:04] Craig Winn:  
-And if we were to immediately stop the billion dollars a day that funds these manufacturing facilities, we would starve the machine to death. And there's only one way to do that, and unfortunately has to be done militarily because we've made too many bad choices as a nation, and we don't have the 10 to 20 years that it's going to take to wean ourselves off this dependence, and so we have to recognize that in the 1960s, 100% of the oil facilities that exist in the Islamic world were stolen from American citizens. They were all public companies owned by Americans. They were stolen, and the American government did nothing. If we, as a nation, I know this doesn't sound nice, stolen as we as a nation don't don't take those facilities back.
+And if we were to immediately stop the billion dollars a day that funds these manufacturing facilities, we would starve the machine to death. And there's only one way to do that, and unfortunately has to be done militarily because we've made too many bad choices as a nation, and we don't have the 10 to 20 years that it's going to take to wean ourselves off this dependence, and so we have to recognize that in the 1960s, 100% of the oil facilities that exist in the Islamic world were stolen from American citizens. They were all public companies owned by Americans. They were stolen, and the American government did nothing. If we, as a nation, I know this doesn't sound nice-
+
+[01:37:47] Art Bell:  
+Stolen as in-
+
+[01:37:48] Craig Winn:  
+If we as a nation don't don't take those facilities back, and they-
 
 [01:37:51] Art Bell:  
-Yeah,
-
-[01:37:51] Craig Winn:  
-Stolen
-
-[01:37:52] Art Bell:  
-As in nationalized. Stolen is
+Yeah, stolen as in nationalized? That's-
 
 [01:37:53] Craig Winn:  
-Nationalized. They were they were taken from American shareholders without any compensation. By and when you say nationalized, it's a very different thing calling an Islamic country a nation versus calling France or England a nation. These are all countries that are the private property of the ruling thug. Whether they call themselves a prince or they call themselves president, they're all warlords that are over these lines that have been drawn in the sand by the Brits, by the way, following World War One, when the Muslims fought their brethren, the Turks, and the Brits promised that they would reward the warlords that fought on their side with fiefdoms, and that's essentially how we got these countries.
+Stolen as in nationalized. They were they were taken from American shareholders without any compensation. By and when you say nationalized, it's a very different thing calling an Islamic country a nation versus calling France or England a nation. These are all countries that are the private property of the ruling thug. Whether they call themselves a prince or they call themselves president, they're all warlords that are over these lines that have been drawn in the sand by the Brits, by the way, following World War One, when the Muslims fought their brethren, the Turks, and the Brits promised that they would reward the warlords that fought on their side with fiefdoms, and that's essentially how we got these countries.
 
 [01:38:38] Art Bell:  
 So then you would have our military take back the oil.

@@ -110,10 +110,16 @@ Do you want to talk about that for an hour?
 I'm going to lead you into a really interesting trap here, Wayne. Do you generally? I mean, in other words, would you do you endorse somebody who operates out of band?
 
 [00:06:04] Wayne Green:  
-Oh no, you know I'm not a big fan of out of band people doing that. No,
+Oh no. I'm not a big fan of-
 
-[00:06:10] Art Bell:  
-You think it's wrong.
+[00:06:07] Art Bell:  
+Out of band.
+
+[00:06:08] Wayne Green:  
+People doing that. No.
+
+[00:06:09] Art Bell:  
+Pirates. You think it's wrong.
 
 [00:06:11] Wayne Green:  
 We don't like the government the way it restricts us on things.
@@ -1072,10 +1078,10 @@ And put a couple of contacts on the legs, and then he put a switch in there to s
 Of course.
 
 [01:06:05] Wayne Green:  
-And here is something that costs maybe 25¢ per person to cure it, and that is just something that is not of great interest to the medical industry. A ham friend of mine who is the head of a research hospital in Canada is quite interested in developing and experimenting with this. And I went up there and visited him and saw his hospital, and it's a fabulous place, looks like a Hyatt Regency. And they, I believe, will be going ahead and doing some research on this. But they're not as controlled by the AMA and the pharmaceutical industry as the the FDA, as the American system is.
+And here is something that costs maybe 25¢ per person to cure it, and that is just something that is not of great interest to the medical industry. A ham friend of mine who is the head of a research hospital in Canada is quite interested in developing and experimenting with this. And I went up there and visited him and saw his hospital, and it's a fabulous place, looks like a Hyatt Regency. And they, I believe, will be going ahead and doing some research on this. But they're not as controlled by the AMA and the pharmaceutical industry as the... and the FDA, as the American system is.
 
 [01:06:48] Art Bell:  
-So then, what you're telling is, is this will be given a good test, and may or not, it is going to get a test.
+So then, what you're telling is, is this will be given a good test, AMA or not, it is going to get a test.
 
 [01:06:55] Wayne Green:  
 I believe so. Every time I mention this to any of the people involved with AIDS in this country, they get absolutely furious. They say it's impossible. It can't be. AIDS is incurable.
@@ -1171,7 +1177,7 @@ All right.
 But they didn't want to admit it because she was the most famous woman in the world.
 
 [01:12:21] Art Bell:  
-Right, I understand. All right, I have one quick technical question, and I don't want the audience to go away. It'll be very quick. Maybe you can answer this for me, Wayne. It's one I've somebody sent a fax, and I've never been able to answer this myself. I run, you know, I've got an SP 220, and I run full kill a lot here, and I'm on 75 meters a lot, Wayne. There have been times when I have been in, you know, talking to somebody, and I've released the microphone, and I actually hear either the last half or even an entire word of my own, plus the mic click, come back at me.
+Right, I understand. All right, I have one quick technical question, and I don't want the audience to go away. It'll be very quick. Maybe you can answer this for me, Wayne. It's one I've somebody sent a fax, and I've never been able to answer this myself. I run, you know, I've got an SB-220, and I run full kilowatt here, and I'm on 75 meters a lot, Wayne. There have been times when I have been in, you know, talking to somebody, and I've released the microphone, and I actually hear either the last half or even an entire word of my own, plus the mic click, come back at me.
 
 [01:13:04] Wayne Green:  
 Yep, I can explain that.
