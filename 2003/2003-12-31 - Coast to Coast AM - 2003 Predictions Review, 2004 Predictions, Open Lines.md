@@ -3760,7 +3760,7 @@ Okay, man. Hey, I got some topics for you for the next year. Maybe you can come 
 Well, no, no, no, wait.
 
 [02:35:32] Caller 59 (JC):  
-Telomeres.
+Telomerase.
 
 [02:35:33] Art Bell:  
 No, wait. No, no, wait. Wait, wait, wait. It's predictions that we want.
@@ -3778,7 +3778,7 @@ I'm not putting now. You use it later.
 Yeah.
 
 [02:35:47] Caller 59 (JC):  
-Okay. Telomeres. It's like the trip at the end of a human cell.
+Okay. Telomerase. It's like the trip at the end of a human cell.
 
 [02:35:53] Art Bell:  
 You mean that little...
@@ -3790,7 +3790,7 @@ Cancer has a way of replicating itself?
 That little a ticking time bomb that says how long we're going to live. Actually, telomeres.
 
 [02:36:01] Caller 59 (JC):  
-Yeah, I predict that they're going to find a way to take the cancer that has a knack of doing that. You know, it replicates its telomeres forever. Yes, they're going to put it and make longevity into the human being.
+Yeah, I predict that they're going to find a way to take the cancer that has a knack of doing that. You know, it replicates its telomerase forever. Yes, they're going to put it and make longevity into the human being.
 
 [02:36:16] Art Bell:  
 All right. Well, wild as what he just said sounds, it is possible that I suppose if they discover what sets the length of the telomeres, then and then they conquer cancer, that they will have conquered at least possibly the answer to human beings' ultimate longevity, maybe into living forever. That's where you'd be if you did that. First-time caller line, you're on the air. Hi.

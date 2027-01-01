@@ -989,7 +989,7 @@ Where this strange object-
 Maybe maybe maybe some of these things, Whitley, were not crashes. Maybe they were landings.
 
 [01:54:00] Whitley Strieber:  
-Well, I don't know about that. They could have been, I guess. Certainly not the thing that happened in New Jersey, but goodness only knows what happened in South Africa.
+Well, I don't know about that. They could have been, I guess. Certainly not the thing that happened in New Jersey, but goodness only knows what happened in South Africa. Or in Russia.
 
 [01:54:09] Art Bell:  
 Well, until you get to the smoking rock, you really can't call it a meteor.

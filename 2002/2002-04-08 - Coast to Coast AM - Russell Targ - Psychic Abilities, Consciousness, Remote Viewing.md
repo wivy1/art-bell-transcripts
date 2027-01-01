@@ -1526,10 +1526,10 @@ Than for putting out information.
 But is it-
 
 [02:23:11] Russell Targ:  
-Is poss- I mean, to the extent that I can visualize something here in front of me, and we've done this experiment. I can visualize something, and you will then tell me what it is. There is no doubt that I can put out a signal, and you can pick it up. Now, of course, you're able to do that because there's only one of us here, and there's no separation between us. So the model that I am broadcasting a psychic signal from here to your studio, that's not a good model because we know that the distance doesn't matter. But certainly, I can conjure up a picture, and you can describe that picture. That's like injecting it into the society, but you really have to be open and searching for that. It's not likely that I'm going to be able to cause you to do something that I would not otherwise have done.
+Is poss- I mean, to the extent that I can visualize something here in front of me, and we've done this experiment. I can visualize something, and you will then tell me what it is. There is no doubt that I can put out a signal, and you can pick it up. Now, of course, you're able to do that because there's only one of us here, and there's no separation between us. So the model that I am broadcasting a psychic signal from here to your studio, that's not a good model because we know that the distance doesn't matter. But certainly, I can conjure up a picture, and you can describe that picture. That's like injecting it into the society, but you really have to be open and searching for that. It's not likely that I'm going to be able to cause you to do something-
 
-[02:24:07] Art Bell:  
-All right, hold it right there. We're at the bottom of the hour. I have a question about the number of minds, whether it really matters or not.
+[02:24:05] Art Bell:  
+That I would not otherwise have done. All right, hold it right there. We're at the bottom of the hour. I have a question about the number of minds, whether it really matters or not.
 
 [02:25:57] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

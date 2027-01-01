@@ -958,10 +958,16 @@ He is not. I had the honor of interviewing him three times, and his story was ab
 You know, I read Corso, and it's I just don't know what how we're benefiting from it today. Certainly, there's no propulsion system evident in conventional aircraft that even mimics some of these interdimensional machines that wink in and out of our world, just like they're you know at the corner of Seventh and Forty Two. You know, there's no propulsion.
 
 [01:10:53] Art Bell:  
-He claims fiber optics, fiber optics, fiber optics.
+He claims fiber optics.
+
+[01:10:55] Dan Aykroyd:  
+Cloaking.
+
+[01:10:56] Art Bell:  
+Fiber optics, for example.
 
 [01:10:57] Dan Aykroyd:  
-Perhaps, perhaps, but you know the conventional science and you know the scientific community was thinking along these terms. You know, the studies and research into photonics has been going on for a long time.
+Fiber optics, perhaps, perhaps, but you know the conventional science and you know the scientific community was thinking along these terms. You know, the studies and research into photonics has been going on for a long time.
 
 [01:11:09] Art Bell:  
 Oh yes,
