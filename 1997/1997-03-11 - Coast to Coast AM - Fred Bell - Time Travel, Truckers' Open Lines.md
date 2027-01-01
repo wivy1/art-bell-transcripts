@@ -820,7 +820,7 @@ Okay. Well, what happened was when they were coming in from different areas in t
 In other words, if ships under any conditions became invisible to radar.
 
 [00:44:52] Fred Bell:  
-Well, yeah, that's stealth. That's the beginning of our
+Well, yeah, that's stealth. That's the beginning of our stealth technology.
 
 [00:44:54] Art Bell:  
 Stealth. Then they wanted to know why and how they could duplicate it for the war effort. Obviously,

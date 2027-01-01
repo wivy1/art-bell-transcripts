@@ -332,7 +332,13 @@ The answer is 0.43 psi, pounds per square inch. That's using a figure 10 times w
 So in other words, there is no way on God's green earth and above it apparently that an explosion from the center fuel tank could have caused this pressure reading on the external pressure sensor.
 
 [00:32:39] William S. Donaldson:  
-Right, and that and see, translated the center tank didn't do this. No, in fact, the point being that it's again another point of common sense. The only power that you get on the aircraft is through the generators that are out on the wings, on the engines, rather, on the wings.
+Right, and that and see...
+
+[00:32:41] Art Bell:  
+Translated, the center tank didn't do this.
+
+[00:32:44] William S. Donaldson:  
+No, in fact, the point being that it's again another point of common sense. The only power that you get on the aircraft is through the generators that are out on the wings, on the engines, rather, on the wings.
 
 [00:32:56] Art Bell:  
 Right. Right.

@@ -218,10 +218,16 @@ I never thought- I heard the phone ring. I never thought in my life that he woul
 Yes.
 
 [00:24:58] Caller 4:  
-And you sound exactly like you sound on the radio. I don't know what people are talking about. Glad to hear about the thing about Rush. You know, the experiment that you're going to be doing tomorrow.
+And you sound exactly like you sound on the radio. I don't know what people are talking about. Glad to hear about the thing about Rush. You know, the experiment that you're going to be doing tomorrow on Rush.
 
 [00:25:06] Art Bell:  
-Yes, sir. I was going to. I had scheduled to do that, but the next day my back went belly up. So.
+Yes, sir. I was going to.
+
+[00:25:07] Caller 4:  
+[inaudible] try and take part in it.
+
+[00:25:08] Art Bell:  
+I had scheduled to do that, but the next day my back went belly up. So.
 
 [00:25:12] Caller 4:  
 Oh yeah, and I'm glad to hear you're feeling better. You know, being a fellow back sufferer, I could kind of sympathize with what you don't.

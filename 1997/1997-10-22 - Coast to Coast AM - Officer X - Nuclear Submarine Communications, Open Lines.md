@@ -1525,7 +1525,7 @@ Ah, okay. We are out in the field. We are set up for nuclear training exercises 
 I beg your pardon?
 
 [01:58:28] Caller 9:  
-We sighted Denver.
+We sighted Denver, Colorado.
 
 [01:58:30] Art Bell:  
 In an exercise?

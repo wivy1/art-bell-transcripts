@@ -2339,7 +2339,7 @@ Yes.
 But you don't care.
 
 [02:06:32] Caller 23 (Mitch):  
-Well, it's not that I don't care. I mean, I am a caring individual. We're as Christians to love all men. Just hate the sin. No, I'm talking about things like you know anal sex for one thing. I'd be willing for there to be laws allowing insurance companies to deny policies to people who have been proven to practice anal sex, whether it be heterosexual or homosexual. But as, of course, as we well know, it's practiced far more frequently in the homosexual community. Yes, but it is a medically
+Well, it's not that I don't care. I mean, I am a caring individual. We're as Christians to love all men. Just hate the sin. No, I'm talking about things like you know anal sex for one thing. I'd be willing for there to be laws allowing insurance companies to deny policies to people who have been proven to practice anal sex, whether it be heterosexual or homosexual. But as, of course, as we well know, it's practiced far more frequently in the homosexual community. Yes, but it is a medically dangerous-
 
 [02:07:02] Art Bell:  
 Well. I would think that an insurance, yeah, an insurance company would be well within its rights to take that risk as it assesses other risks when it insures.

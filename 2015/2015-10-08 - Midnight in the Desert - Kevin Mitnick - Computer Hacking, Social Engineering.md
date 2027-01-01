@@ -398,7 +398,7 @@ Well, one of the guys that was kind of hacking with me got upset with me, and he
 You were ratted out.
 
 [00:32:43] Kevin Mitnick:  
-I was doing at the time, and so he acted as an informant and basically told them what you know told them what's going on.
+They didn't know what I was doing at the time, and so he acted as an informant and basically told them what you know told them what's going on.
 
 [00:32:50] Art Bell:  
 So you were ratted out.

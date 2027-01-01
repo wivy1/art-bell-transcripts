@@ -1316,7 +1316,7 @@ They wanted slaves. They didn't want equals. Now I don't. I think monsters is to
 From their point of view,
 
 [02:03:32] Lloyd Pye:  
-Equals.
+[inaudible] did not want equals.
 
 [02:03:33] Art Bell:  
 From their point of view. In other words, if we were today to design a slave, a perfect slave, we would put in all sorts of limitations, just as they did with us.

@@ -1474,7 +1474,7 @@ Well, the caller is actually calling about helium-3 fusion. It's not cold fusion
 Oh.
 
 [02:36:42] David B. Sereda:  
-Helium-3 is far more energetic than deuterium deuterium cold fusion, it produces 18 million electron volt energy charges per fusion, whereas cold fusion is producing 3.67.
+Helium-3 is far more energetic than deuterium deuterium cold fusion, it produces 18 million electron volt energy charges per fusion, whereas cold fusion is producing 3.67 MeV.
 
 [02:36:55] Art Bell:  
 Nevertheless, do you have any update on cold fusion?

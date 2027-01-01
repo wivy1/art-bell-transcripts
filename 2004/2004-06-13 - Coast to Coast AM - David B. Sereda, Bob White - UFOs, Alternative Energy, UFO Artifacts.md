@@ -164,7 +164,7 @@ Now. Because Los Alamos cut about 2 inches off of the big end.
 Oh.
 
 [00:10:27] Bob White:  
-And the New Mexico Tech, I cut an inch of that off the other end, the small end, myself.
+And NIDS, the New Mexico Tech, I cut an inch of that off the other end, the small end, myself.
 
 [00:10:36] Art Bell:  
 Wow. Okay.

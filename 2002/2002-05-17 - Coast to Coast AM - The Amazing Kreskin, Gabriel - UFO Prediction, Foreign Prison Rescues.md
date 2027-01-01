@@ -938,16 +938,10 @@ Mexico.
 Mexico is actually very easy. They have real serious,
 
 [00:57:27] Art Bell:  
-Yeah, but they got really stinking jails.
+Yeah, but they got really stinking jails. Bad jails in Mexico. Bad, bad, bad.
 
-[00:57:29] Gabriel:  
-Bad
-
-[00:57:31] Art Bell:  
-Jails in Mexico. Bad, bad, bad.
-
-[00:57:33] Gabriel:  
-Some of the ones in the country are.
+[00:57:32] Gabriel:  
+You'd be surprised. Some of the ones in the country are-
 
 [00:57:34] Art Bell:  
 Your bill of rights in Mexico is just not, you know, transferable. I mean, when you people a lot of people don't understand, you get arrested in a foreign country.
