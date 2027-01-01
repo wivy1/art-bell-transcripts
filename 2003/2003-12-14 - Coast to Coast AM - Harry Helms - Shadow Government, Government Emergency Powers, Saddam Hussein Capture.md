@@ -452,7 +452,13 @@ Yeah. Listening to Art Bell.
 No, no, no, no, sir. Come on, you're in Pahrump. What radio station?
 
 [00:25:14] Caller 10:  
-Oh, K. N. KNYE.
+Oh, K.
+
+[00:25:16] Art Bell:  
+N?
+
+[00:25:17] Caller 10:  
+KNYE.
 
 [00:25:18] Art Bell:  
 KNYE.
@@ -1361,16 +1367,16 @@ No great master switch, but they would send out orders and saying, "Here's where
 Just even just imagining such a world is outlandish, Harry.
 
 [01:19:32] Harry Helms:  
-Well,
+Well, I always like to-
 
 [01:19:32] Art Bell:  
-I own a little radio station here in Pahrump, right?
+I mean, I own a little radio station here in Pahrump, right?
 
 [01:19:35] Harry Helms:  
-Okay.
+Mm-hmm.
 
 [01:19:36] Art Bell:  
-And why? And to imagine that somebody would order me to take a certain feed or else is so far beyond what I know and feel as an American that I just can't even imagine it.
+KNYE, and to imagine that somebody would order me to take a certain feed or else is so far beyond what I know and feel as an American that I just can't even imagine it.
 
 [01:19:48] Harry Helms:  
 That's the main reaction when people have when the subject of shadow government comes up, because it sounds so inherently preposterous that you say this cannot be.
@@ -1919,13 +1925,13 @@ FEMA can declare martial law. If in the case of diseases, you know, like we're h
 Here's a good point. Yes.
 
 [02:02:30] Caller 24 (Carol):  
-And then I'm seeing where the you know HAARP is affecting the behavior from last night's show, and we have a humongous amount of people that are being put in prisons, like our drug companies are just overloading us with depression pills that literally drove my daughter almost to the point of suicide, those pills.
+And then I'm seeing where the you know HAARP is affecting the behavior from last night's show, and we have a humongous amount of people that are being put in prisons, like our drug companies are just overloading us with depression pills that literally, literally drove my daughter almost to the point of suicide, those pills.
 
 [02:02:54] Art Bell:  
 Okay.
 
 [02:02:54] Caller 24 (Carol):  
-I get her off of them, and we've got millions of people in prisons, and they're all-
+I had to get her off of them, and we've got millions of people in prisons, and they're all-
 
 [02:03:00] Unknown Speaker 1 (recording):  
 First-time callers, area code 775-727-1222.
@@ -2516,7 +2522,7 @@ No apparent reason, other than to forcibly remove me from my car, to forcibly se
 Were you on a military facility?
 
 [02:40:16] Caller 32 (John):  
-No, I was. These were public highways.
+No, I was- These were public highways. These were-
 
 [02:40:19] Art Bell:  
 So you're telling me that the military has public highways cordoned off, and they're stopping people and yanking them out of cars and searching the cars.
@@ -2549,7 +2555,10 @@ These are both county highways.
 County highways. Okay.
 
 [02:41:03] Caller 32 (John):  
-Both travel county highways.
+Well-traveled county highways.
+
+[02:41:06] Art Bell:  
+Harry?
 
 [02:41:06] Harry Helms:  
 That's quite new. I have not heard about this happening inland in the United States. Although my book does document several cases where the military have conducted roadblocks and searches on roads adjacent to the U.S.-Mexican border. But this is the first I've heard of it in an inland case.

@@ -20,7 +20,7 @@ Absolutely.
 Hi, Kevin. Are you there?
 
 [00:00:20] Kevin Randle:  
-I certainly am. Thank you.
+I certainly am. Thank you, Art.
 
 [00:00:21] Art Bell:  
 All right, excellent. Glad to have you both with us. René, you're not going to tell us what the top ten crashes are, are you?
@@ -802,7 +802,13 @@ Read several- Pardon?
 I appreciate that.
 
 [01:03:27] Caller 1 (Jean):  
-Okay. And I've read several other books more recently. And I have a sense with all the various books that I've read that obviously our government has known about. We'll something flying in our around our planet, which they probably felt for perhaps their own reasons that us people on the planet didn't need to know about it. But in the various cases where people have actually had contact, there seems they almost all allude to some type of human experimentation of which we are being used.
+Okay. And I've read several other books more recently. And I have a sense with all the various books that I've read that obviously our government has known about, we'll call, something flying in our- around our planet,
+
+[01:03:49] Art Bell:  
+Mm-hmm.
+
+[01:03:50] Caller 1 (Jean):  
+which they probably felt for perhaps their own reasons that us people on the planet didn't need to know about it. But in the various cases where people have actually had contact, there seems they almost all allude to some type of human experimentation of which we are being used.
 
 [01:04:15] Art Bell:  
 Yes.
@@ -823,7 +829,7 @@ Right.
 Now, one of the statements I read was that someone was told mankind's going to become sterile, so this is why we're doing this. But there always seems to be sometimes two varieties, perhaps seen together, one taller than the other, and yet different, as though one is a type of clone, maybe off of the human, and the other one is the actual, we'll call extraterrestrial entity.
 
 [01:05:07] Art Bell:  
-All right, ma'am, let me form that into a question for you, Kevin. She's right. When you look at contact the vast majority of them appear to include experimentation that has to do with reproduction or genetics. Is that a fair conclusion?
+All right, ma'am, let me form that into a question for you, Kevin. She's right. When you look at contact reports, the vast majority of them appear to include experimentation that has to do with reproduction or genetics. Is that a fair conclusion?
 
 [01:05:28] Kevin Randle:  
 I'm not sure that it's fair to say the vast majority of them. There is a majority of them that's when you collect the data from people who claim to have been abducted is suggestive of some kind of genetic manipulation and experimentation.
@@ -1092,8 +1098,8 @@ All right, I think that is a good question with regard to observatories. They wo
 [01:28:01] Kevin Randle:  
 We know that J. Allen Hynek at one time in the early '50s surveyed a bunch of astronomers about their beliefs in UFOs, and interestingly enough, Dr. Clyde Tombaugh, who had discovered the planet Pluto, had two UFO sightings himself. And of course, Menzel explained them away. And I believe Tombaugh, as opposed to Menzel, we do know that there have been some observations by observatories bizarre things on the moon, bizarre things on Mars, and suggestions of some kind of craft, but they've never been well documented. And I think we get back to the ridicule factor, which you don't mean you've seen seen little green men, do you? I talked to James A. Van Allen, a name I'm sure everybody recognizes, the man who discovered the radiation belts. I studied astronomy under him. I say astronomy. I studied astronomy. I took took one astronomy class, and he was the chairman of the department. But but he said he he and I discussed UFOs on a number of occasions, and he always seemed interested in what we were talking about, but never followed up on anything to any great great level, but he also suggested to me that an awful lot of the scientific community, his fellow astronomers who were not as well established as he was, would be very hesitant to suggest anything that they had seen anything anomalous because they would lose their stature as objective rational scientists.
 
-[01:29:34] Art Bell:  
-Fear. East of the Rockies, you're on the air with Kevin Randle. Hi.
+[01:29:33] Art Bell:  
+Mm-hmm. Fear. East of the Rockies, you're on the air with Kevin Randle. Hi.
 
 [01:29:39] Caller 5 (Craig):  
 Yes. Hello.
@@ -1216,7 +1222,7 @@ You know, I was born in Cheyenne, Wyoming.
 Oh, you were?
 
 [01:34:39] Kevin Randle:  
-Well, I figure when I visit there, I'm probably the only person in the town who was born in Cheyenne.
+Well, I figure when I visit there, I'm probably the only person in the town who was born in Cheyenne, but-
 
 [01:34:44] Caller 7 (William):  
 Yeah, my name's William.
@@ -1456,16 +1462,25 @@ Well, I think one of the things before I answer the question, we need to point o
 Well, they are a publicly funded agency. NASA is, and and so they do. When they begin to get enough faxes and enough feedback, they begin to care.
 
 [01:46:50] Kevin Randle:  
-And that's the point. We can force them to respond to us by keeping the pressure up. There seems as much documentation on the Bentwaters as there is Roswell.
+And that's the point. We can force them to respond to us by-
+
+[01:46:55] Caller 10:  
+There-
+
+[01:46:55] Kevin Randle:  
+by keeping the pressure up.
+
+[01:46:57] Caller 10:  
+There seems as much documentation on the Bentwaters as there is Roswell.
 
 [01:47:01] Art Bell:  
-All right, let's ask them.
+All right, let's ask him.
 
 [01:47:02] Kevin Randle:  
-It's really true.
+Well, Bentwaters-
 
-[01:47:03] Art Bell:  
-What about Bentwaters?
+[01:47:02] Art Bell:  
+It's, it's really true. What about Bentwaters, Kevin?
 
 [01:47:05] Kevin Randle:  
 Bentwaters, I think, is a very, very important case. We have an Air Force Lieutenant Colonel, for example, sending a letter to the Ministry of Defense in Great Britain talking about the events.

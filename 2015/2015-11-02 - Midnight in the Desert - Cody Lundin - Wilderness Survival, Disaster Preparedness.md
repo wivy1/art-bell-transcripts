@@ -317,16 +317,22 @@ I think you need to rethink it. Now you need to rethink it. Survivalist is not a
 I'm talking about the word survivalist. That's what we're talking about.
 
 [00:31:24] Art Bell:  
-Well, look, even if they were, yeah, but they didn't ruin the term survivalist. It's still a fascinating thing to be and be able to do. I don't feel like they ruined it. A lot of them.
+Well, I- look, even if they were sur-
+
+[00:31:25] Cody Lundin:  
+Here's another example. Okay.
+
+[00:31:26] Art Bell:  
+Yeah, but they- they didn't ruin the term survivalist. It's still a fascinating thing to be and be able to do. I don't feel like they ruined it. A lot of them are-
 
 [00:31:39] Cody Lundin:  
-Let me ask you this.
+Let me ask- let me ask you this.
 
 [00:31:40] Art Bell:  
 Yeah, go ahead.
 
 [00:31:41] Cody Lundin:  
-You're a survivalist.
+If you're a survivalist,
 
 [00:31:42] Art Bell:  
 Yeah.
@@ -1337,7 +1343,13 @@ Now, see, I'm not saying that would run an air conditioner forever because an ai
 Right.
 
 [01:37:12] Art Bell:  
-Although they are coming out with some new DC setups, Cody, that are pretty slick and don't use so much current. I'm looking into it. At any rate, that's the one thing I can't run, and you got to have it out here. I mean, I where I live, Cody, it can go to 116 degrees. You know, you've got to have air.
+Although they are coming out with some new DC setups, Cody, that are pretty slick and don't use so much current. I'm looking into it. At any rate, that's the one thing I can't run, and you got to have it out here. I mean, I where I live, Cody, it can go to 116 degrees. You know,
+
+[01:37:31] Cody Lundin:  
+Mm-hmm.
+
+[01:37:31] Art Bell:  
+You've got to have air.
 
 [01:37:33] Cody Lundin:  
 No, you don't. It depends.
@@ -1364,7 +1376,7 @@ Thank you.
 So, let me try a couple of the standard questions on you. For example, how many times have you ever faced a situation where you thought, you know what, I'm not going to make it out of this one really alive. This one's going to get me.
 
 [01:39:50] Cody Lundin:  
-Not me, but I've been in a compromised situation years ago. I think it was in '94. So, a bunch of students, we all got horribly sick on something we ate in the field. And I had, you know, this is-I say this story right before people want to sign up for my courses, right? This isn't exactly good marketing, but you asked, and so we got into something in the field that we shouldn't have. I think it was something I brought in. It was like an old squash because I've been growing native gardens for years. And I had students down on the ground, and they were vomiting and pooping their pants. They couldn't they didn't have the energy to pull down their pants. And you know, it was very, very scary. Of course, it was in the dead of night, and I had to hike out using the North Star to a ranch I knew about, and puking myself, I was sick too, and with a student of mine is a friend of mine to this day, for whatever reason, and that was scary. I thought I was going to lose some students in that course, and I had people hallucinating, seeing fairies, seeing all sorts of stuff, and I thought I might lose some because again, dehydration-the biggest cause of death on the planet-is lack of sanitation through diarrhea and dysentery. Kills hundreds of thousands of people every year right now, and I thought when I went to call and those helicopters came in, I didn't know if I was going to have some dead students at this college course, and if I had, I would have quit and I would have done something else...
+Not me, but I've been in a compromised situation years ago. I think it was in '94 or so, with a bunch of students. We all got horribly sick on something we ate in the field. And I had, you know, this is-I say this story right before people want to sign up for my courses, right? This isn't exactly good marketing, but you asked, and so we got into something in the field that we shouldn't have. I think it was something I brought in. It was like an old squash because I've been growing native gardens for years. And I had students down on the ground, and they were vomiting and pooping their pants. They couldn't they didn't have the energy to pull down their pants. And you know, it was very, very scary. Of course, it was in the dead of night, and I had to hike out using the North Star to a ranch I knew about, and puking myself, I was sick too, and with a student of mine is a friend of mine to this day, for whatever reason, and that was scary. I thought I was going to lose some students in that course, and I had people hallucinating, seeing fairies, seeing all sorts of stuff, and I thought I might lose some because again, dehydration-the biggest cause of death on the planet-is lack of sanitation through diarrhea and dysentery. Kills hundreds of thousands of people every year right now, and I thought when I went to call and those helicopters came in, I didn't know if I was going to have some dead students at this college course, and if I had, I would have quit and I would have done something else...
 
 [01:41:24] Art Bell:  
 So you-
@@ -1508,10 +1520,10 @@ Okay, so it does both. It does, and you know, it can get damn cold in your studi
 That's right.
 
 [01:47:56] Cody Lundin:  
-You know, because of lack of atmosphere, and the other is thermal mass, and that's where this concrete in my house comes into play, and that's where my flagstone floor comes into play, where the sunlight comes through my windows, hits the floor, soaks in, turns to longwave radiation because it was shortwave when it came from the sun, and it re-radiates back out and keeps my house warm when the sun goes away, and it's free. In ancient Rome, there was a sun law, you know, where if you built a building in my sun, I could sue you because the sun was free energy. The Roman baths were faced the right direction, otherwise, you know, they were all freezing their butts off. So insulation, orientation, and thermal mass, and I have thermal mass because I have a lot of earth over my house as well. You think like an animal. Animals aren't walking around like gringos and donkeys in the noonday sun. They're burrowing into a saguaro cactus or they're burrowing into the ground. Now that said, you don't need to have an earth home. Insulation is key, and windows are key. So if I was building a structure in the desert or the mountains, I'd want as much insulation in the walls as I could possibly afford. But also, if you insist on that view out the northern windows, that's why your heating bill is 500 bucks a month. You know, because you have to adapt to the environment. And this is this disconnect we have, where we're designing boxes called houses to fit into areas based on ego or the view or whatever it is. We're not paying attention to what the natural world is, and that's a mistake. And that's why we have these outrageous heating and cooling bills, and people are screwed if the grid goes down. If the grid goes down, I don't need the grid where I live. I don't need it. I'm my house thermoregulates.
+You know, because of lack of atmosphere, and the other is thermal mass, and that's where this concrete in my house comes into play, and that's where my flagstone floor comes into play, where the sunlight comes through my windows, hits the floor, soaks in, turns to longwave radiation because it was shortwave when it came from the sun, and it re-radiates back out and keeps my house warm when the sun goes away, and it's free. In ancient Rome, there was a sun law, you know, where if you built a building in my sun, I could sue you because the sun was free energy. The Roman baths were faced the right direction, otherwise, you know, they were all freezing their butts off. So insulation, orientation, and thermal mass, and I have thermal mass because I have a lot of earth over my house as well. You think like an animal. Animals aren't walking around like gringos and donkeys in the noonday sun. They're burrowing into a saguaro cactus or they're burrowing into the ground. Now that said, you don't need to have an earth home. Insulation is key, and windows are key. So if I was building a structure in the desert or the mountains, I'd want as much insulation in the walls as I could possibly afford. But also, if you insist on that view out the northern windows, that's why your heating bill is 500 bucks a month. You know, because you have to adapt to the environment. And this is this disconnect we have, where we're designing boxes called houses to fit into areas based on ego or the view or whatever it is. We're not paying attention to what the natural world is, and that's a mistake. And that's why we have these outrageous heating and cooling bills, and people are screwed if the grid goes down. If the grid goes down, I don't- I don't need the grid where I live. I don't need it. I'm- my house thermoregulates itself.
 
 [01:49:43] Art Bell:  
-No, but all right. But Cody, everybody knows that about you, right?
+No, but all right, all right. But Cody, everybody knows that about you, right?
 
 [01:49:48] Cody Lundin:  
 I don't know.

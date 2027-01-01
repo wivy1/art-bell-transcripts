@@ -255,7 +255,13 @@ Yes, Owlman is England's version of essentially England's version of the Mothman
 Wonderful.
 
 [00:42:10] Ken Gerhard:  
-But the descriptions are somewhat different. Owlman, which has been sighted primarily in the grounds and woods surrounding an old church in Cornwall, England, known as Mawnan Church. It's right there on the coast. And interestingly, the church is said to be built on an ancient earthwork. But the Owlman is described as essentially man-sized and winged, but with grizzled gray fur or feathers, pointy ears, a sneering, gaping black mouth, not a beak, and feet like pincers or crab claws, and what's interesting is that all of the encounters have been in the woods around this old church, and virtually all of the witnesses and the sightings began in 1976 in the spring and summer of 1976. That all of the witnesses have been essentially teenage girls and one adolescent male. Now, my colleague Jon Downes in England has written a seminal book on the Owlman, and what's interesting is that he believes that he's experienced a great deal of what we call psychic backlash while investigating this particular case. All kinds of unfortunate things that happened to him, and you know, very reminiscent of the Mothman, where you have allegations of this curse, this death curse, that people that are involved in the Mothman have been harassed by the Men in Black, or have met kind of mysterious, and untimely ends.
+But the descriptions are somewhat different. Owlman, which has been sighted primarily in the grounds and woods surrounding an old church in Cornwall, England, known as Mawnan Church. It's right there on the coast. And interestingly, the church is said to be built on an ancient earthwork. But the Owlman is described as essentially man-sized and winged, but with grizzled gray fur or feathers, pointy ears, a sneering, gaping black mouth, not a beak, and feet like pincers or crab claws, and what's interesting is that all of the encounters have been in the woods around this old church, and virtually all of the witnesses and the sightings began in 1976 in the spring and summer of 1976. That all of the witnesses have been essentially teenage girls and one adolescent male.
+
+[00:43:04] Art Bell:  
+Huh.
+
+[00:43:05] Ken Gerhard:  
+Now, my colleague Jon Downes in England has written a seminal book on the Owlman, and what's interesting is that he believes that he's experienced a great deal of what we call psychic backlash while investigating this particular case. All kinds of unfortunate things that happened to him, and you know, very reminiscent of the Mothman, where you have allegations of this curse, this death curse, that people that are involved in the Mothman have been harassed by the Men in Black, or have met kind of mysterious, and untimely ends.
 
 [00:43:36] Art Bell:  
 Really? Okay. So the implication of that would be that our own government, at some level, knows something about these things, and I can't imagine they wouldn't. I mean, if there are reliable reports of creatures that are able to fly, whether it's the American or British government, you would definitely think there would be an interest in finding out what they are. I mean, who knows? They could be weapons, right? Turned into weapons on the battlefield. So the U.S. government, British government, I would think, would have interest in them. Hence, the Men in Black.
@@ -912,7 +918,13 @@ All right. Well, then let's keep moving. Jeff, you're on the air with Ken. Hi.
 Yeah. Hey, Art. This fascinating show tonight. So, I had an experience with one of these flying humanoids once, and it was a pretty shocking experience. I was standing outside by my pool, and I had a light on the inside, just enough light to basically see out there. And all of a sudden, just out of nowhere, this flying, sort of like a chupacabra thing, flew down. I saw it as clear as day. Really. And the crazy thing was, it had sort of red eyes. It was and it was staring right at me. And a friend of mine was out there, and he made a big yell as well. And now is where I have to debunk myself because I kid you not, if there wouldn't have been someone else out there, I'd be telling you I'd put my hand on the Bible and say this thing was had a wingspan of 10, 15 feet. In reality, what it was, it was a bat, and this bat flew right in front of my face about 3 feet out and just hovered there. But because of the perception and the light and everything, I would have sworn the thing was 10 feet tall. So you know, I just wanted to share that for my story. I wish it was real, but it's a debunked thing. That thank God he was out there, and nevertheless, it was still pretty scary.
 
 [01:49:31] Art Bell:  
-Bats don't usually. I don't. I've never seen a bat hover.
+Bats don't usually-
+
+[01:49:32] Caller 8 (Jeff):  
+I just wanted to share that.
+
+[01:49:33] Art Bell:  
+I don't. I've never seen a bat hover.
 
 [01:49:35] Caller 8 (Jeff):  
 Yeah, it was right in front of me.
@@ -1206,7 +1218,7 @@ Yeah, I'm afraid I don't have anything on that one. But my first book is actuall
 Wow, that's kind of what the Aswang in the Philippines does. They're thought to be originally some sort of humans and some sort of witch or some sort of I don't know. Anyway, I don't know what I'm talking about except as my wife has told me. First-time caller line, you're on the air with Ken. Please go ahead.
 
 [02:10:25] Caller 12 (Kelly):  
-Yeah, Art. My name's Kelly. I'm from North Central Washington State, and I got a story for you guys.
+Yeah, Art. My name's Kelly. I'm from North Central Washington State, and have I got a story for you guys.
 
 [02:10:31] Art Bell:  
 Okay,
@@ -1268,8 +1280,8 @@ And it had like these very large yellow glowing eyes, and it had two things that
 [02:15:31] Art Bell:  
 Any comments?
 
-[02:15:33] Ken Gerhard:  
-That is pretty remarkable. Well, you know, the first thing that kind of springs to mind is, you know, you said you're in Pennsylvania, and of course they have the great legends and sightings of something known as the Jersey Devil, which is primarily reported down in southern New Jersey, but there are some crossover accounts from Pennsylvania. Now, did you say you said this creature also had wings? Did you say that?
+[02:15:31] Ken Gerhard:  
+Wow. That is pretty remarkable. Well, you know, the first thing that kind of springs to mind is, you know, you said you're in Pennsylvania, and of course they have the great legends and sightings of something known as the Jersey Devil, which is primarily reported down in southern New Jersey, but there are some crossover accounts from Pennsylvania. Now, did you say you said this creature also had wings? Did you say that?
 
 [02:15:57] Art Bell:  
 Actually, unless I'm mistaken, this caller is coming from Trenton, New Jersey, right?

@@ -875,10 +875,10 @@ All right.
 So what I found in my research was that I could not use cameras to, you know, there's this. What I found basically was that if you're going to invade somebody's privacy, there has to be a huge perceived benefit. There has to be you're really doing something that's crucial, because nobody wants to give up their privacy for nothing, you know. And I totally agree and understand that. That's why, you know, that's why these people let my mom come into their house and ask how they're doing.
 
 [01:17:43] Art Bell:  
-Maybe if you were bedridden, completely bedridden, I you might make that level of decision to bring in a-
+Maybe if you were bedridden, completely bedridden, I you might make that level of decision. Maybe.
 
-[01:17:52] Daniel H. Wilson:  
-Well, you know, I mean, there are a lot of ways I think to depersonalize it. You could make the robot stay in certain areas. It wouldn't probably be one person controlling the robot. They would probably trade off in shifts so that the robot could be active 24 hours a day.
+[01:17:51] Daniel H. Wilson:  
+To bring in a- Well, you know, I mean, there are a lot of ways I think to depersonalize it. You could make the robot stay in certain areas. It wouldn't probably be one person controlling the robot. They would probably trade off in shifts so that the robot could be active 24 hours a day.
 
 [01:18:06] Art Bell:  
 That doesn't help me.
@@ -1694,7 +1694,7 @@ The comment I wanted to make about a propulsion system: if you were to robotics 
 [02:15:24] Daniel H. Wilson:  
 And you'd have to structure the environment so that you have metal floors.
 
-[02:15:30] Caller 13 (Harry):  
+[02:15:30] Art Bell:  
 That's right, yes.
 
 [02:15:31] Daniel H. Wilson:  
@@ -1951,16 +1951,16 @@ But it'll be about?
 Oh, it's called "How to Build a Robot Army." So in this case, it's all about how to work with robots to defeat all the other pop culture menaces out there.
 
 [02:36:55] Art Bell:  
-That's DARPA stuff for sure.
-
-[02:36:56] Daniel H. Wilson:  
-All right.
-
-[02:36:57] Art Bell:  
-Doctor, we've got to go. We're out of time. Thank you so very much.
+That's DARPA stuff for sure. All right. Doctor, we've got to go. We're out of time. Thank you so very much.
 
 [02:37:00] Daniel H. Wilson:  
 Yeah, thanks for having me. It was great.
 
 [02:37:02] Art Bell:  
-Good night. All right, there you have it, folks. Doctor Daniel H. Wilson. I'm Art Bell. We'll do this again, once again, next weekend. For this one, though, night all.
+Good night.
+
+[02:37:03] Daniel H. Wilson:  
+Good night.
+
+[02:37:03] Art Bell:  
+All right, there you have it, folks. Doctor Daniel H. Wilson. I'm Art Bell. We'll do this again, once again, next weekend. For this one, though, night all.

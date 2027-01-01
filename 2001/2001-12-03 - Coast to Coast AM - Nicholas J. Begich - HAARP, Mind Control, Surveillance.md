@@ -128,7 +128,7 @@ How you doing?
 All right.
 
 [00:16:05] Caller 3 (Uncle Ken):  
-Art, I want you to investigate with people who've been having a lot of visions. I live in Vegas, and I went into several people that had the same vision I've had of seeing a nuclear explosion. I was that day when I started driving from the Summerlin Parkway. I made it all the way out to the spaghetti bowl. I did not know how I got there. The whole time, I envisioned a nuclear explosion happening over the Sunrise Mountain. You know, it's on the other side of Sunrise Mountain, so I don't want to say what it is.
+Art, I want you to investigate with people who've been having a lot of visions. I live in Vegas, and I went into several people that had the same vision I've had of seeing a nuclear explosion. I was that day when I started driving from the Summerlin Parkway. I made it all the way out to the spaghetti bowl. I did not know how I got there. The whole time, I envisioned a nuclear explosion happening over the Sunrise Mountain. You know what's on the other side of Sunrise Mountain, so I don't want to say what it is.
 
 [00:16:44] Art Bell:  
 Yes, I do, and we all.
@@ -374,7 +374,13 @@ Such a thing as anti-gravity, I don't know, but a thing that would do just that 
 Well, look, I've been interviewing Moller, and I need to interview him again on the flying car. Sure, there's all kinds of plans out there, but
 
 [00:28:16] Caller 7 (Gary):  
-But this was actually built. It was built by a guy named de Seversky, used to work with Curtis LeMay, that worked back at SAC, right? And he got this idea from seeing ionized smokestacks, and this thing would be like an electric helicopter. It's an ion stream, and they actually built it. They even had a patent, which is probably expired. And if someone like your friend Mr. Bigelow, that has millions, would invest one hundred, two hundred million in this thing, they could probably build them. And the great thing is, the bigger they get, they just work on an electronic downdraft. The bigger they get, the more efficient they are. They could probably go above 100,000 feet. And the bigger they would be, they could land directly in cities. This would probably transform cities more than yet. They could direct vertically land, lift freight, lift people. If you get small enough power sources, you could build them a block wide if you wanted to.
+But this was actually built. It was built by a guy named de Seversky, used to work with Curtis LeMay, that worked back at SAC.
+
+[00:28:22] Art Bell:  
+Right.
+
+[00:28:22] Caller 7 (Gary):  
+And he got this idea from seeing ionized smokestacks, and this thing would be like an electric helicopter. It's an ion stream, and they actually built it. They even had a patent, which is probably expired. And if someone like your friend Mr. Bigelow, that has millions, would invest one hundred, two hundred million in this thing, they could probably build them. And the great thing is, the bigger they get, they just work on an electronic downdraft. The bigger they get, the more efficient they are. They could probably go above 100,000 feet. And the bigger they would be, they could land directly in cities. This would probably transform cities more than IT. They could direct vertically land, lift freight, lift people. If you get small enough power sources, you could build them a block wide if you wanted to.
 
 [00:29:01] Art Bell:  
 Well, I agree. If that's true, I'd love to know more about that. IT, as far as IT is concerned, Dean Kamen's, it's interesting, but it's not the world modifying device that it was hyped to be. It's an interesting scooter. Although, from my personal point of view, I prefer a scooter you sit on. Standing, I don't know. Even though I understand the gyros keep you straight, and I understand you can zoom along and you can make tight little turns and everything. I don't know. I'd rather sit. And because it's just two wheels and you've got to stand, I just you know Americans are in love with their cars. They really are in love with their cars. Now, for a short jaunt, it makes sense. But so do other scooters. And I don't know. The hype was just way beyond the reality. First-time caller line, you are on the air. Hello.
@@ -742,10 +748,10 @@ I think actually people let it go pretty far. In fact, the this airport security
 That's right.
 
 [00:49:26] Nicholas J. Begich:  
-You know, at least seven or eight years,
+You know, at least seven or eight years, probably-
 
 [00:49:28] Art Bell:  
-Probably nowhere near the Israelis.
+No, nowhere near the Israelis.
 
 [00:49:30] Nicholas J. Begich:  
 Yeah, exactly. I mean, there's the security of the planet in terms of airports, but even you know, general European traffic is more well controlled. I mean, when you look out on the tarmac at Schiphol Airport in the Netherlands, and you see a truck pull up to an airplane, two people with you know automatic weapons meet them, and the people come off the truck, they're searched, their carts are searched, and then they load the food. You know, there's a lot more going on and has been overseas that you know I don't feel you know the first time I went through European customs, you know, where they actually do a personal interview with every single person getting on the plane. That's a pretty intense experience. You got a guy about 5 inches from your face asking you fifty questions, and if you're not expecting it, it's quite unnerving. But that's the level of security that's been there for some time, multiple security checks, personal interviews, and very stringent activity on the tarmac.
@@ -1622,7 +1628,13 @@ Well, here's one way to approach it. She mentioned electro shock therapy.
 Yeah,
 
 [02:13:46] Art Bell:  
-It's a sort of a last line psychiatric defense. That and other things that they try now at the very edge where they're dealing with people who are lost otherwise. They are doing two things. One, they're virtually experimenting medically on people.
+It's a sort of a last line psychiatric defense. That and other things that they try now at the very edge where they're dealing with people who are lost otherwise. They are doing two things. One, they're virtually experimenting-
+
+[02:14:05] Nicholas J. Begich:  
+Right.
+
+[02:14:05] Art Bell:  
+medically on people.
 
 [02:14:06] Nicholas J. Begich:  
 They are,

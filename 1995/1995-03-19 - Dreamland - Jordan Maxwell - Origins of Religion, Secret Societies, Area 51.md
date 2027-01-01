@@ -382,10 +382,10 @@ However, if you don't pay your income taxes, they will find why they allow murde
 Well, as a matter of fact, I think, Jordan, the statistics show that about 7% of the criminals commit some incredible percentage of the violent crime that goes on. In other words, it's a very small nucleus of very recidivistic criminals.
 
 [00:34:29] Jordan Maxwell:  
-Yes, yes, and if you were to take them out of society, and of course the powers that be-we're talking about law enforcement and government-pretty well know with the high technology we have today, they pretty well know who they are, and most usually know where they are. Now, if they wanted to take them out of society and therefore take out this threat of violence and rape
+Yes, yes, and if you were to take them out of society, and of course the powers that be-we're talking about law enforcement and government-pretty well know with the high technology we have today, they pretty well know who they are, and most usually know where they are. Now, if they wanted to take them out of society and therefore take out this threat of violence and rape and mayhem,
 
 [00:34:51] Art Bell:  
-And mayhem,
+Mm-hmm.
 
 [00:34:51] Jordan Maxwell:  
 They could do it. And this government is the most powerful entity on earth. And if they chose to take someone out of service, they could do it very easily. They got a hold of Adolf Hitler on the field of battle throughout the world 60 years ago when they were a lot less sophisticated than they are now. They were able to get a hold on the great evil empire of the Soviet Union. This country is able to get a hold on anybody at any time they please. They will send in the military and bring you back to this country any time they please. They are - this, this government that we live under is a very powerful entity.
@@ -838,10 +838,10 @@ All right. So let me give you a quote from somebody who just sent a fax in Charl
 First of all, I never said that the Pope was like Jim Jones, or that- There seems to be an awful lot of people putting words into my mouth that I didn't say.
 
 [01:00:54] Art Bell:  
-Well, that- This will give you an opportunity to unsay them or, or to make-
+Well, that- This will give you an opportunity to unsay them or, or to make clear-
 
 [01:00:57] Jordan Maxwell:  
-To clarify them.
+Yeah. To clarify them.
 
 [01:00:58] Art Bell:  
 Yeah, that's right.
@@ -849,10 +849,10 @@ Yeah, that's right.
 [01:00:59] Jordan Maxwell:  
 The fact of the matter is that the Catholic Church has been guilty of and is today guilty of intervening into political affairs, be it through- throughout the world. As I said, my mother had an uncle, and I used to sit and listen to him talk about the Vatican, the Jesuital assassinations, how Jesuits were used to assassinate people, how the assassins in the Middle East provided narcotics and drugs. It is a very well-known story that the Catholic Church has been involved in very powerful syndicates and underworld organizations, and one needs only to see movies like Godfather III, where it even talks about the P2 or Propaganda Due Lodge of Freemasonry operating in the Vatican.
 
-People need to get their heads out of the sand and find out that the Catholic Church is not the holy sanctimonious organization that they think it is. Religion, generally speaking, across the board-I don't care if it's Jewish, if it's Catholic, Protestant, or Islamic, or any other religious organizations-have been involved in political movements. And any time you get, but-
+People need to get their heads out of the sand and find out that the Catholic Church is not the holy sanctimonious organization that they think it is. Religion, generally speaking, across the board-I don't care if it's Jewish, if it's Catholic, Protestant, or Islamic, or any other religious organizations-have been involved in political movements. And any time you get-
 
 [01:02:12] Art Bell:  
-But but, Jordan, of course they have the Catholic- The bishops, I think, just made a statement about the Republican plan, saying more or less it's mean-spirited. They didn't use those words, but you know they said it'd produce more abortions and, and- Or whatever. In other words, whether it's Catholics or anybody else, of course religion is involved in politics. How could it not be?
+But but but, Jordan, of course they have. The Catholic Church- The bishops, I think, just made a statement about the Republican plan, saying more or less it's mean-spirited. They didn't use those words, but you know they said it'd produce more abortions and, and- Or whatever. In other words, whether it's Catholics or anybody else, of course religion is involved in politics. How could it not be?
 
 [01:02:35] Jordan Maxwell:  
 Absolutely, but I'm saying it is even involved on a far more esoteric level. It's a far more deeper level. Has the Vatican been involved in the politics of Europe? It has engaged itself in the murder and the violence in the Europe in revolutions. We know that the Jesuits are guilty of all sorts of intrigue and government. I am sure there's a lot of blood that has been shed during the Middle Ages, during the Reformation, the Inquisitions.
@@ -1226,7 +1226,19 @@ Yes, Art. Yes, it is my pleasure. I'm a longtime listener, first-time caller, an
 All right.
 
 [01:24:16] Caller 14:  
-Okay. I love the subject. I know this is a very volatile- you're striking a lot of nerves out there. I myself, and I'm a Freemason, and I'm a Scottish Rite Mason, and I'm third generation. But I just wanted to say, you know, there's a lot of good in Masonry, and I wanted to put the plug in for that.
+Okay. I love the subject. I know this is a very volatile- you're striking a lot of nerves out there.
+
+[01:24:23] Art Bell:  
+Mm.
+
+[01:24:24] Caller 14:  
+I myself, and I'm a Freemason.
+
+[01:24:26] Jordan Maxwell:  
+Mm-hmm.
+
+[01:24:27] Caller 14:  
+And I'm a Scottish Rite Mason, and I'm third generation. But I just wanted to say, you know, there's a lot of good in Masonry, and I wanted to put the plug in for that.
 
 [01:24:39] Art Bell:  
 You know what? Do you want to admit to all this?
@@ -1349,9 +1361,15 @@ But I'm drawing attention to the fact that behind government and great theologic
 And these secret societies and fraternal orders and special interests operating in this country need to be investigated and looked at. And I am totally convinced that if we don't do that soon, we're not going to be able to continue to be free in this country.
 
 [01:31:26] Art Bell:  
-Just idle curiosity, Jordan, but with what you're saying, if what you said were to be true and these organizations had the power that you're suggesting they're trying to gather, they'd kill you.
+Just idle curiosity, Jordan, but with what you're saying, if what you said were to be true and these organizations had the power that you're suggesting they're trying to gather,
 
-[01:31:41] Jordan Maxwell:  
+[01:31:39] Jordan Maxwell:  
+Mm-hmm.
+
+[01:31:41] Art Bell:  
+They'd kill you.
+
+[01:31:43] Jordan Maxwell:  
 They may yet. I'm just starting.
 
 [01:31:45] Art Bell:  

@@ -1316,7 +1316,13 @@ Sure. By all means, please do.
 Okay. Well, let me share with you one that I think is absolutely delightful.
 
 [01:34:16] Art Bell:  
-What I don't get is how you move from this very strong evidence that you have to scientific evidence. How you move it into the field of science?
+What I don't get is how you move from this very strong evidence that you have
+
+[01:34:21] Gary E. Schwartz:  
+Mm-hmm.
+
+[01:34:22] Art Bell:  
+to scientific evidence. How you move it into the field of science?
 
 [01:34:26] Gary E. Schwartz:  
 That's what I'm going to show you.
@@ -1409,13 +1415,31 @@ Here was the data, and then I'll give you the details about why it supports the 
 You were the control group, right?
 
 [01:39:42] Gary E. Schwartz:  
-Well, we well all of us actually. Well, yeah. Well, we were the control group, but when we all four of us were actually control when we were just using our guesses,
+Well, we-
+
+[01:39:43] Art Bell:  
+Essentially.
+
+[01:39:43] Gary E. Schwartz:  
+Well, all of us actually. Well, yeah. Well, we were the control group, but
+
+[01:39:46] Art Bell:  
+Sure.
+
+[01:39:46] Gary E. Schwartz:  
+when we, all four of us, were actually control when we were just using our guesses,
 
 [01:39:49] Art Bell:  
 Right?
 
 [01:39:50] Gary E. Schwartz:  
-Okay, as opposed to using what Laurie had received during the mediumship. So during these quote control guesses, our average estimate accuracy of guessing the pictures was 20%. I got 20%. I think Don Watson got 20%. Somebody else got 40%, and I think Linda got 0% or something like that. It averaged out to 40%. We have the numbers reported in a paper. However, when we used the color and form information that had been obtained when Laurie medium two was connecting with the deceased people, each of us independently got 100% accuracy.
+Okay, as opposed to using what Laurie had received during the mediumship.
+
+[01:39:53] Art Bell:  
+Right.
+
+[01:39:54] Gary E. Schwartz:  
+So during these quote control guesses, our average estimate accuracy of guessing the pictures was 20%. I got 20%. I think Don Watson got 20%. Somebody else got 40%, and I think Linda got 0% or something like that. It averaged out to 40%. We have the numbers reported in a paper. However, when we used the color and form information that had been obtained when Laurie medium two was connecting with the deceased people, each of us independently got 100% accuracy.
 
 [01:40:28] Art Bell:  
 Oh my!
@@ -1697,16 +1721,16 @@ Well, the dead information hypothesis has problems in dealing with certain kinds
 Right. Well, that's a big question.
 
 [02:13:16] Gary E. Schwartz:  
-It is a big question. If you don't have a caller yet, I could give you.
+It is a big question. If you don't have a caller yet, I could give you a-
 
 [02:13:20] Art Bell:  
-No, I've got all the callers lined up.
+No, I've got all the callers lined up. In fact-
 
 [02:13:22] Gary E. Schwartz:  
-You got all the callers lined up.
+You got all the callers lined up?
 
 [02:13:23] Art Bell:  
-Yeah, let's go. First-time caller line. You're on the air with Dr. Schwartz. Hi.
+Yeah, oh sure, yeah, let's go. First-time caller line. You're on the air with Dr. Schwartz. Hi.
 
 [02:13:28] Caller 1 (Ganesh):  
 Hello.
@@ -2414,7 +2438,13 @@ I feel much more comfortable about stealing and doing other kinds of things beca
 Well, now that one would depend on the nature of the afterlife. In other words, if there was a negative learned as well as a positive, it might straighten people out too.
 
 [02:49:07] Gary E. Schwartz:  
-It would, but I'm just trying to share with you what they said. Yeah, that's. Here's another one. Said he said I wouldn't you know I wouldn't I'd stop listening to my parents because I could make up with them later. So you can see that many people react to this differently.
+It would, but I'm just trying to share with you what they said. Yeah, that's. Here's another one. Said he said I wouldn't you know I wouldn't I'd stop listening to my parents because I could make up with them later. So you can see that many people
+
+[02:49:21] Art Bell:  
+Yes.
+
+[02:49:21] Gary E. Schwartz:  
+react to this differently.
 
 [02:49:23] Art Bell:  
 I can see that. All right, hold it right there, doctor. We'll do a final hour if you're up to it.

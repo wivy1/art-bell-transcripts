@@ -122,16 +122,16 @@ That I'm aware - I'm well aware of.
 Yeah, it shifted in 2001, and it will shift again in 2012, which is coincidentally the Mayan religion believed that the Earth would roll up as a scroll, and their calendar comes to an end in 2012.
 
 [00:12:44] Art Bell:  
-I am aware. Yes, I'm aware. And either somebody got sick of writing new calendars, or you know, maybe they just said 2012. I mean, what the hell? None of us are going to be alive. Let's stop making calendars. This is stupid.
+I am aware. Yes, I'm aware. And either somebody got sick of writing new calendars, or you know, maybe they just said 2012. I mean, what the hell? None of us are going to be alive. Let's stop making calendars. This is stupid. Or -
 
 [00:12:59] Lloyd Stewart Carpenter:  
-Earth is 23.5 degree. Pardon me, 23.5 degrees off of its axis. In effect, the other planets are in line with the elliptic of the sun, pole to pole to pole, right in line. But the Earth is 23.5 degrees tilted, unlike the other planets, and so it wobbles. There's something called the Chandler wobble.
+Earth is 23.5 degree. Pardon me, 23.5 degrees off of its axis. In effect, the other planets are in line with the elliptic of the sun, pole to pole to pole, right in line. But the Earth is 23.5 degrees tilted, unlike the other planets, and so it wobbles. There's something called the Chandler wobble, which is discovered -
 
 [00:13:20] Art Bell:  
-That's correct.
+That's correct, yes.
 
 [00:13:21] Lloyd Stewart Carpenter:  
-Yes. And startling news released just within the last two weeks: the Chandler wobble, for some reason - and that's got everybody really freaked out - stopped wobbling.
+And startling news released just within the last two weeks: the Chandler wobble, for some reason - and that's got everybody really freaked out - stopped wobbling.
 
 [00:13:33] Art Bell:  
 Holy crap!
@@ -251,7 +251,13 @@ Yes, it was. And the thing that is interesting about it is that the scientists t
 All right, I want to stop you right there and note that there have been two headlines given to us this half hour, both of which you're welcome to check out. You can think of them as crazy, or you can go find out for yourself. One, the sun's magnetic field has doubled. Two, the Chandler wobble, and I'm sure many of you have heard of that, has stopped. If at the bottom of the day here, the end of the day that Lloyd believes more strongly that this is about to occur from a scientific point of view, and he's laid a couple of big ones on us. The sun's magnetic field has doubled, and the Chandler wobble has stopped. Now some say that it does stop every now and then. I was not aware of that. We'll ask about that in a moment. I know he also has some religious conviction, or at least I believe he does, that this is going to occur. And I wonder which is the most influential. We'll ask in a moment. Think Gene, things are not changing. Matt Drudge tonight says that Phoenix, now Arizona, has gone 101 days without rain, that ties the all-time record for Phoenix. Northwest is getting drenched. The weather certainly is cattywampus. There's no question about that. Lloyd, let me ask you that. Now, there is a sort of a religious underpinning also to what you believe, isn't there?
 
 [00:21:41] Lloyd Stewart Carpenter:  
-Absolutely. The company that hired me to do this 13-city tour is called the Prophecy Club, and what they care about is what's called end times prophecy. If people want to see my schedule, they can go to `777news.com`. Is it okay if I say that, Art?
+Absolutely. The company that hired me to do this 13-city tour is called the Prophecy Club, and what they care about is what's called end times prophecy.
+
+[00:21:49] Art Bell:  
+Right.
+
+[00:21:49] Lloyd Stewart Carpenter:  
+If people want to see my schedule, they can go to `777news.com`. Is it okay if I say that, Art?
 
 [00:21:55] Art Bell:  
 Yes.
@@ -334,8 +340,8 @@ And I realized that. And after that, I got millions of years ahead of me because
 [00:26:27] Art Bell:  
 You have millions of years ahead of you because of your belief system. What is your belief system that tells you that?
 
-[00:26:34] Lloyd Stewart Carpenter:  
-I was on a show the other night, and I told the guy the million - I said one of my favorite songs is "A Million Years from Now," and he goes, "I never heard that song." And I said, "Yeah, million years from now, a million years from now, I'll be in my father's house. A million years from now."
+[00:26:33] Lloyd Stewart Carpenter:  
+My belief system - I was on a show the other night, and I told the guy the million - I said one of my favorite songs is "A Million Years from Now," and he goes, "I never heard that song." And I said, "Yeah, million years from now, a million years from now, I'll be in my father's house. A million years from now."
 
 [00:26:48] Art Bell:  
 Oh, okay, that kind of thing. So religious stuff.
@@ -461,7 +467,19 @@ They can see it by going to 777 News. I've made all the images free, available f
 All right, this face.
 
 [00:33:19] Lloyd Stewart Carpenter:  
-They get my book and a video there for on a special for Art Bell's people. They want to look at it for $35 plus $5 shipping and handling. But the images are free. They can see the huge face covers half of our planet, crystal clear eyeball, longitude 7, latitude 77 at his mouth. When the Los Angeles Times interviewed me, NBC News interviewed me about this. They asked what that meant. I told them that the number seven in the Bible, the Quran, the Bhagat, every great religion in the world is the number of God. So they printed that big headline: "Lloyd Carpenter sees the face of God." And I made speeches throughout the 13 Western states for six years while I was in college. Went on to win the national championships because of this. I found that our planet has five humongous images. The face on the Pacific Ocean floor is half of our planet. It's the entire Pacific Ocean. And doctors, medical doctors, have seen that eyeball is anatomically correct. They see that their teeth. You can see inside of his mouth when it's closed. You can see the pineal body. It is one of the most startling, shocking discoveries. I did so many shows. I got burnt out two years ago and stopped doing radio altogether until this new topic came up.
+They get my book and a video there for on a special for Art Bell's people. They want to look at it for $35 plus $5 shipping and handling. But the images are free. They can see the huge face covers half of our planet, crystal clear eyeball, longitude 7, latitude 77 at his mouth. When the Los Angeles Times interviewed me, NBC News interviewed me about this. They asked what that meant. I told them that the number seven in the Bible, the Quran, the Bhagat, every great religion in the world is the number of God. So they printed that big headline: "Lloyd Carpenter sees the face of God." And I made speeches throughout the 13 Western states for six years while I was in college. Went on to win the national championships because of this. I found that our planet has five humongous images. The face on the Pacific Ocean floor is half of our planet. It's the entire Pacific Ocean. And doctors, medical doctors, have seen that eyeball is anatomically correct. They see that their teeth. You can see inside of his mouth when it's closed. You can see the pineal body. It is one of the most startling, shocking discoveries. I did so many shows. I got burnt out two years ago and stopped doing radio and TV -
+
+[00:34:23] Art Bell:  
+Right.
+
+[00:34:23] Lloyd Stewart Carpenter:  
+Altogether -
+
+[00:34:24] Art Bell:  
+Lloyd -
+
+[00:34:24] Lloyd Stewart Carpenter:  
+Until this new topic came up.
 
 [00:34:25] Art Bell:  
 Lloyd, is it your position that our Creator put those faces there?
@@ -896,10 +914,10 @@ Well,
 I had to study my butt off when I was like a kid.
 
 [01:03:38] Art Bell:  
-There are many who feel that these standards have been lowered, and well, anyway, I'm getting into that right now, but I look at them like script kiddie people.
+There are many who feel that these standards have been lowered, and well, anyway, I won't get into that right now, but I look at them like script kiddie people, I guess -
 
 [01:03:48] Kevin Mitnick:  
-Yeah, I could equate amateur radio operators, people that were into ham radio, the tinkerers with you know electronics, building Heathkit radios.
+See, I could equate - I could equate amateur radio operators, people that were into ham radio, the tinkerers with you know electronics, building Heathkit radios.
 
 [01:03:56] Art Bell:  
 Oh yes,
@@ -1151,7 +1169,7 @@ You know, so a lot of times losses are put in you know through creative accounti
 Right, but on the other hand, Kevin, if it goes over a certain percentage, then you know the company itself becomes in trouble. It's not anywhere near that yet, is it? As we look across, you know, the various credit card companies and all the rest of it. I mean, are the losses getting so severe as to perhaps even put the company in trouble?
 
 [01:24:37] Kevin Mitnick:  
-I think so. Just recently, I don't know if you heard about this, but there was a company called Check Point, and what the what they did is they sold information about people, including social security numbers and addresses, telephone numbers. Basically, the dossier that you know that they've collected through data mining and purchasing information, and they sold this information to legitimate customers that had a need to know, maybe insurance underwriters, law enforcement, and so on and so forth. So what had happened is some individuals, a fraud ring, actually applied for a checkpoint. I'm sorry, it's ChoicePoint. Check Point is actually a firewall. Firewall.
+I think so. Just recently, I don't know if you heard about this, but there was a company called Check Point, and what the what they did is they sold information about people, including social security numbers and addresses, telephone numbers. Basically, the dossier that you know that they've collected through data mining and purchasing information, and they sold this information to legitimate customers that had a need to know, maybe insurance underwriters, law enforcement, and so on and so forth. So what had happened is some individuals, a fraud ring, actually applied for a checkpoint. I'm sorry, it's ChoicePoint. Check Point is actually a firewall - firewall company.
 
 [01:25:24] Art Bell:  
 Right.
@@ -2345,13 +2363,19 @@ Wow!
 The Federal Trade Commission website that the identity theft, in particular, cybercrime in general, had exceeded that profitability of the entire drug trade in the United States combined.
 
 [02:24:41] Art Bell:  
-Well, that's pretty stunning. Do you think it has a chance of being true, Kevin?
+Well, that's astounding, yeah.
+
+[02:24:42] Caller 6 (Gary):  
+That's a pretty scary statistic.
+
+[02:24:44] Art Bell:  
+Do you think it has a chance of being true, Kevin?
 
 [02:24:48] Kevin Mitnick:  
 I don't know. I mean, drug trade is-I mean-is extremely profitable.
 
-[02:24:52] Art Bell:  
-Oh, yeah.
+[02:24:51] Art Bell:  
+Yeah. Oh, yeah.
 
 [02:24:54] Kevin Mitnick:  
 I doubt it, but I believe that identity theft and computer crime are contributing to you know very large losses. But I don't think it's exceeded. But then again, I don't have the numbers. I'm just you know using gut instinct. But identity theft-you know-this is another. I mean, it's so easy because of the system here in America for people to steal identities. It's- it's not the- the consumer or- or you and I, Art, can't protect ourselves. How could- you know, our information is already out there on the internet and on databases just for the asking, and then people can go out and obtain certified copies of our birth certificate. They should,

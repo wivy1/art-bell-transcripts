@@ -176,10 +176,16 @@ These are people who have made pacts with the devil.
 That's right. They it's really the best, the more accurate way of describing would be that they have indulged themselves in the worship of the goat, of the prince, of the serpent, of Satan, of Lucifer, and they lead perfectly normal lives. They're jewel merchants. They travel. They're prominent in their own way, but they do have this indulgence.
 
 [00:14:17] Art Bell:  
-Father, here's a part of that I can never understand. That has never made sense to me, and that is, if somebody were to make a pact with the devil, then obviously the implication is, if the devil is there to make a pact with them, to make a deal, to make their life, this short mortal life on earth, pleasurable with money or women or travel or
+Father, here's a part of that I can never understand. That has never made sense to me, and that is, if somebody were to make a pact with the devil, then obviously the implication is, if the devil is there to make a pact with them, to make a deal, to make their life, this short mortal life on earth, pleasurable
+
+[00:14:41] Malachi Martin:  
+More interesting. Yes.
+
+[00:14:42] Art Bell:  
+With money or women or travel or
 
 [00:14:45] Malachi Martin:  
-More interesting,
+Far more interesting. More interesting.
 
 [00:14:46] Art Bell:  
 Or more interesting, whatever it is they want.
@@ -188,7 +194,13 @@ Or more interesting, whatever it is they want.
 Yes.
 
 [00:14:48] Art Bell:  
-Then they are aware of the presence of the devil, and they are obviously aware then. Oh yeah. Of the presence of God as well, and they nevertheless make a conscious, stupid, short-term, blind choice to take what they can get in this lifetime. And I just to embrace one, you must embrace the other. It's not like it's some wishy-washy person.
+Then they are aware of the presence of the devil, and they are obviously aware then
+
+[00:14:53] Malachi Martin:  
+Oh yeah.
+
+[00:14:54] Art Bell:  
+Of the presence of God as well, and they nevertheless make a conscious, stupid, short-term, blind choice to take what they can get in this lifetime. And I just to embrace one, you must embrace the other. It's not like it's some wishy-washy person.
 
 [00:15:11] Malachi Martin:  
 I know, I know. You do. It is very not easy to understand, except when you talk with them, when they let their hair down and peel grapes, as we say, and when they're on their way to being cured of what they, or healed is the proper word. You find that there's an exhilaration and a satisfaction, which is both sensual and sexual and mental, when they really indulge in Luciferian worship. There is a peculiar exhilaration.
@@ -980,16 +992,28 @@ They don't know anything about it. Supposing they don't, suppose have they got s
 Well, let me give you something that might fit right into that category. I interviewed a brilliant man.
 
 [01:19:08] Malachi Martin:  
-Oh,
+Mm-hmm.
 
 [01:19:09] Art Bell:  
-I don't know, a week ago I think, or two weeks ago, his name is Matthew Alper.
+Oh, I don't know, a week ago I think,
+
+[01:19:11] Malachi Martin:  
+Yes.
+
+[01:19:11] Art Bell:  
+Or two weeks ago, his name is Matthew Alper.
 
 [01:19:14] Malachi Martin:  
 Matthew Alper.
 
 [01:19:15] Art Bell:  
-Alper, A L P E R, and he wrote a book called "The God Part of the Brain," and it is his contention that mortal beings-we are here for 70, 80, 90, 100 years-not long-that in that our brain, in defense of the entire concept of death, the brain actually developed in its own defense what he calls the God part of the brain, which compels those who are very much afraid of death to believe in something, to believe in anything that that even when you go and you examine the tribes that have not been touched by humanity, if it isn't God, they do worship something, and it is his contention that it is a natural part of evolution.
+Alper, A L P E R,
+
+[01:19:17] Malachi Martin:  
+Uh-huh.
+
+[01:19:17] Art Bell:  
+And he wrote a book called "The God Part of the Brain," and it is his contention that mortal beings-we are here for 70, 80, 90, 100 years-not long-that in that our brain, in defense of the entire concept of death, the brain actually developed in its own defense what he calls the God part of the brain, which compels those who are very much afraid of death to believe in something, to believe in anything that that even when you go and you examine the tribes that have not been touched by humanity, if it isn't God, they do worship something, and it is his contention that it is a natural part of evolution.
 
 [01:20:15] Malachi Martin:  
 Uh-huh. Uh-huh. Uh-huh.
@@ -1322,13 +1346,19 @@ That's what I was for 25 years.
 And what order are you in now?
 
 [01:34:41] Malachi Martin:  
-I'm not in any order. I'm, I belong to a bishop, and I have, you know, I write books and go on radio and TV.
+I'm not in any order. I'm, I belong to a bishop, and I have, you know, I write books and
+
+[01:34:51] Caller 4 (Annie):  
+Right.
+
+[01:34:51] Malachi Martin:  
+Go on radio and TV.
 
 [01:34:52] Caller 4 (Annie):  
-Right. Okay. That's-
+Right. Okay.
 
-[01:34:54] Malachi Martin:  
-I'm 77, retired in that sense, but not retired in the active sense.
+[01:34:53] Malachi Martin:  
+And that's- I'm 77, retired in that sense, but not retired in the active sense.
 
 [01:34:59] Caller 4 (Annie):  
 Right, you're still a priest.
@@ -1358,7 +1388,7 @@ Below the Vatican?
 No, I'm talking about an underground city that is actually in place now for the new world order. Many of the Japanese and the Chinese and many of the European countries have started their- It's underground, and it's near Rome. But it's not-
 
 [01:35:49] Malachi Martin:  
-Annie, you have the advantage. I don't know anything about it.
+Annie, Annie, you have the advantage. I don't know anything about it.
 
 [01:35:52] Art Bell:  
 I don't know a thing about it either.

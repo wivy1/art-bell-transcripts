@@ -636,13 +636,19 @@ They moved up into Canada.
 Sir, it is a little flip in the sense that if something happens to the environment that is really serious. If you have a spacesuit, you have an extra few hours.
 
 [01:33:38] Caller 3:  
-Well, Art Bell said it might be a few days. Or not, Art Bell. I mean, Ed Dames. I'm sorry, Art. Ed said this might only last a few days, but the temperatures are going to go up drastically. I think our greatest threat is from the volcanology that's occurred in the past. Which, by the way, I'm pretty well read, and I've heard that some of the dinosaurs died mainly from those the Earth upheavals about 15 to 20,000 years ago, according to Cayce. That's something to think of too. I mean, you think it killed dinosaurs? Well, you know, there's been volcanic eruptions over in Africa that released cyanide gas, I believe, or certain sulfur dioxide gases.
+Well, Art Bell said it might be a few days. Or not, Art Bell. I mean, Ed Dames. I'm sorry, Art. Ed said this might only last a few days, but the temperatures are going to go up drastically. I think our greatest threat is from the volcanology that's occurred in the past. Which, by the way, I'm pretty well read, and I've heard that some of the dinosaurs died mainly from those the Earth upheavals about 15 to 20,000 years ago, according to Cayce. That's something to think of too. I mean, you think it killed dinosaurs? Well, you know, there's been volcanic eruptions over in Africa that released cyanide gas, I believe, or
+
+[01:34:13] Art Bell:  
+Mm. Mm.
+
+[01:34:13] Caller 3:  
+certain sulfur dioxide gases.
 
 [01:34:16] Kevin Ryerson:  
 Well, the, you know, the whole-
 
-[01:34:18] Caller 3:  
-You know, killed tens of thousands of people, you know.
+[01:34:16] Caller 3:  
+You know, killed twenties of thousands of people, you know.
 
 [01:34:18] Kevin Ryerson:  
 Yeah, the whole, you know, the whole issue of volcanology and the changes that are occurring. Although I think you said it with serious intent, you know one of the things we do have to point out is that because of the lowered human immunology, there are people who are living in spacesuits on a daily basis because they are so sensitive to these radical abuse of the ecology.
@@ -1328,13 +1334,16 @@ Yes.
 Your point is well taken. There is extremism on both sides. However, I think you are correct that it is arrogant of us to presume that we could destroy the world. We will not destroy the world. It was here long before we began to walk upon it. It will be here. Wait. It will be here long after we no longer walk upon it. What we can do, what humanity can do, is to ruin our chances to continue to walk on the Earth. After we're gone, it will continue to go around.
 
 [02:15:41] Caller 11:  
-Right. So basically, we're not the. I guess it's a terminology thing that kind of grates me a little bit because it plays on the fears that really.
+Right. So basically, we're not the. I guess it's a terminology thing that kind of grates me a little bit because it plays on the fears that really
 
 [02:15:52] Art Bell:  
 Yes, but
 
+[02:15:52] Caller 11:  
+shouldn't be played upon.
+
 [02:15:52] Kevin Ryerson:  
-I think your points are very legitimately taken, and believe me, I accept the arguments that you make, in particular about the need of humankind to be to show a little humility in relationship to the age of the planet. In the sense, you know, that we have been here maybe consciously, even by esoteric history, say about 1 million years, which is just a drop in the bucket. And I think that humanity needs to show some humility in relationship to the awesome responsibility of being here on the planet.
+Yeah, I think your points are very legitimately taken, and believe me, I accept the arguments that you make, in particular about the need of humankind to be to show a little humility in relationship to the age of the planet. In the sense, you know, that we have been here maybe consciously, even by esoteric history, say about 1 million years, which is just a drop in the bucket. And I think that humanity needs to show some humility in relationship to the awesome responsibility of being here on the planet.
 
 [02:16:23] Art Bell:  
 There you are. West of the Rockies. You're on the air with Kevin Ryerson. Hi.

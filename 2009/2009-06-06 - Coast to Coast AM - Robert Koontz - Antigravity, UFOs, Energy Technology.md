@@ -54,16 +54,16 @@ Right.
 But they can deny me entry. So there's been twice, and she's tried contacting congressmen and senators and state senators,
 
 [00:28:15] Art Bell:  
-Yes.
+Yes. I know.
 
 [00:28:16] Caller 1 (Alex):  
 And all the rest. And you get form letters back.
 
 [00:28:18] Art Bell:  
-I know, I know, I know.
+I know, I know, I know. They're-
 
 [00:28:19] Caller 1 (Alex):  
-They're contacting us.
+You know, "Thank you very much for contacting us."
 
 [00:28:20] Art Bell:  
 I know. They're like little gods.
@@ -340,10 +340,10 @@ I know you have, Art. I've listened to it many times, over and over again. I dis
 But it's still Bob, anecdotal. Maybe you can make the argument that collectively all of this eyewitness testimony adds up to a smoking gun, but not for the really hard-hearted.
 
 [00:55:35] Robert Koontz:  
-Okay, now there is the work of Dr. Roger Leir. He has removed presumptive implants from individuals, including one U.S. American scientist, and they analyzed these objects and they found they had non-terrestrial isotope ratios in the device, if you will.
+Okay, now there is the work of Dr. Roger Leir. He has removed presumptive implants from individuals, including one U.S. American scientist, and they analyzed these objects and they found they had non-terrestrial isotope ratios in the device, if you will, if I can use that term, "device."
 
 [00:55:58] Art Bell:  
-That's true. I know. I know.
+That's, that's true. I know. I know.
 
 [00:56:00] Robert Koontz:  
 Non-terrestrial isotope ratios. Now, how does a person, excuse me, get non-terrestrial isotopic materials in his body, his arm, his foot, his ear? How does that happen? Now, secondarily to that, Dr. Leir also indicates that these devices emit electromagnetic radiation that would be akin to radio waves in the region of 90 in the FM spectrum, maybe around 93 megahertz. I don't know exactly the frequency. Okay. Third, thirdly, these devices, when examined by scanning electron microscopes, show microstructure. That is to say, microscopic programming type things like integrated circuits, but maybe more sophisticated. Now, those are three things right there. There's non-terrestrial isotope ratios. There is the microstructure and the emission of electromagnetic radiation from these devices. Then there's additional testimony relating to other physical phenomena that occurs in association with those implants. So that's evidence. So that's right there is evidence. So it isn't as if there is no evidence.
@@ -1120,7 +1120,7 @@ Bill.
 Bill.
 
 [02:21:55] Caller 10 (Bill):  
-Yeah, I met him again in the middle '90s. He answered an advertisement because we were we're doing high voltage ignition systems for cars. And he came over and I said, if I asked him if he still remembered me, and yeah, he said yes. He was using at this time another car also powered by water, and he discussed the his design further. He said he's having problems with a high voltage source. He needed a high continuous high voltage source for the converter, and what he what I saw inside the suit was a very primitive high voltage.
+Yeah, I met him again in the middle '90s. He answered an advertisement because we were we're doing high voltage ignition systems for cars. And he came over and I said, if I asked him if he still remembered me, and yeah, he said yes. He was using at this time another car also powered by water, and he discussed the his design further. He said he's having problems with a high voltage source. He needed a high continuous high voltage source for the converter, and what he- what I saw inside his hood was a very primitive high voltage.
 
 [02:22:34] Art Bell:  
 Caller, let me interrupt and ask you a question. Since you know him, my presumption is that he's still here in Manila. Since I happen to be in Manila,

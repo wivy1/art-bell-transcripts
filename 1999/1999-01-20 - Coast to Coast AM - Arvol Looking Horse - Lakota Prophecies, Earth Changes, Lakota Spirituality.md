@@ -952,7 +952,25 @@ Because I know that had to be really difficult. And so I think you can be a good
 Yes, I do.
 
 [01:29:56] Caller 7 (Vicki):  
-He, my grandmother used to have a Dairy Queen Highway 18 in Gregory, and he used to paint the murals, and they were just beautiful. And her teepee on top of her Dairy Queen. Anyway, okay. And then I get homesick sometimes. One of my questions is, I have two questions. One is, how do we let go of? I've been working on my own spirituality for a couple years now, and how do we let go of? Sometimes I get just overwhelmed with feelings of fear about the future, and I wondered how can we let go of that? And then my second question is, how do we know where the sacred areas are?
+He, my grandmother used to have a Dairy Queen on Highway 18 in Gregory, and he used to paint the murals.
+
+[01:30:04] Arvol Looking Horse:  
+Uh-huh.
+
+[01:30:05] Caller 7 (Vicki):  
+And they were just beautiful. And her teepee on top of her Dairy Queen.
+
+[01:30:08] Arvol Looking Horse:  
+Mm-hmm.
+
+[01:30:09] Caller 7 (Vicki):  
+Anyway, okay. And then I get homesick sometimes.
+
+[01:30:13] Arvol Looking Horse:  
+Mm-hmm.
+
+[01:30:15] Caller 7 (Vicki):  
+One of my questions is, I have two questions. One is, how do we let go of? I've been working on my own spirituality for a couple years now, and how do we let go of? Sometimes I get just overwhelmed with feelings of fear about the future, and I wondered how can we let go of that? And then my second question is, how do we know where the sacred areas are?
 
 [01:30:37] Art Bell:  
 All right, both good questions. How do we let go of the fear? There is a lot of fear today. She's right.
@@ -1267,7 +1285,7 @@ Benefit concert.
 Benefit concert. All right.
 
 [01:56:00] Arvol Looking Horse:  
-Yeah, Willie Nelson and friends is.
+Yeah, Willie Nelson and friends is- will be
 
 [01:56:01] Art Bell:  
 Oh, is he?

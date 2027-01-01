@@ -534,10 +534,16 @@ Yes, and the moment when it happened was really the most startling thing that ha
 Well, okay. Where were you when it did happen?
 
 [00:52:50] Robert D. Miles:  
-Well, we were in the Hawaiian Islands and we were aboard that first vessel, and I had sailed around the islands with my partner for almost two years, and we had the boat moored in Ala Wai Yacht Harbor in Honolulu, and actually, Art, it might be hard to believe for a lot of people out there, but after living that way, you know, the surfing, the diving, the living on the boat, the hard life,
+Well, we were in the Hawaiian Islands and we were aboard that first vessel, and I had sailed around the islands with my partner for almost two years, and we had the boat moored in Ala Wai Yacht Harbor in Honolulu, and actually, Art, it might be hard to believe for a lot of people out there, but after living that way, you know, the surfing, the diving, the living on the boat, the lifestyle,
 
-[00:53:21] Art Bell:  
-The hard life. You were enduring, yes.
+[00:53:20] Art Bell:  
+The hard life, the hard life.
+
+[00:53:22] Robert D. Miles:  
+Yeah.
+
+[00:53:22] Art Bell:  
+You were enduring, yes.
 
 [00:53:23] Robert D. Miles:  
 Yeah, but it actually began to seem like there wasn't a lot to it, and I started asking myself the question: There's got to be more to life than this. There's got to be some greater meaning there. There has to be something. I just didn't seem to have a feeling that I wanted to make the trip to sail around the world.
@@ -840,7 +846,13 @@ What kind of sense? Now sensations can be described. I once had the honor of bei
 Well, it felt like a rush, you know. It just felt like I was just propelled, but it's so instantaneous. It was awesome.
 
 [01:09:35] Art Bell:  
-I know it's really hard to find words for this kind of thing, but a kind of a rush, as in, did you have a sensation of speed?
+I know it's really hard to find words for this kind of thing.
+
+[01:09:38] Robert D. Miles:  
+Yeah.
+
+[01:09:39] Art Bell:  
+But a kind of a rush, as in, did you have a sensation of speed?
 
 [01:09:45] Robert D. Miles:  
 I had a sensation of movement,
@@ -1680,7 +1692,13 @@ And how is this supposed to occur? How is this sudden agreement, where there's b
 Well, the amazing thing is is that we now have the digital network. We now have the internet. We now now have the ability, and it is happening tonight that the word can get out.
 
 [01:53:45] Art Bell:  
-What is the word, though? Just that we can agree. I mean, that's like Rodney King.
+What is the word, though? Just that we can agree?
+
+[01:53:48] Robert D. Miles:  
+No.
+
+[01:53:48] Art Bell:  
+I mean, that's like Rodney King.
 
 [01:53:50] Robert D. Miles:  
 No, the word is
@@ -2337,13 +2355,7 @@ Logically.
 All right.
 
 [02:35:48] Robert D. Miles:  
-That I, you know, it it lifted me right out of my logical mind,
-
-[02:35:52] Art Bell:  
-Right
-
-[02:35:52] Robert D. Miles:  
-Into a state of awe.
+That I, you know, it it lifted me right out of my logical mind, right into a state of awe.
 
 [02:35:55] Art Bell:  
 All right.

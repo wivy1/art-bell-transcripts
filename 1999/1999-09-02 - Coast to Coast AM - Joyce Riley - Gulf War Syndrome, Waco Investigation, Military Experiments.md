@@ -320,7 +320,19 @@ Okay. Well, I've been in the nuclear power business for 14 years, and I've done 
 Well, let's say you lost coolant. How quickly could you scram a reactor?
 
 [00:36:53] Caller 4 (Bart):  
-It'll shut down automatically immediately. The control rod drive mechanisms are operated by electromagnetic coils, and if the electricity is cut off to those coils, it's like holding a magnet up with a magnet. You take the magnet away, and the other magnet drops. In other words, the
+It'll shut down automatically immediately. The control rod drive mechanisms are operated by electromagnetic coils, and if the electricity is cut off to those coils, it's like holding a magnet up with a magnet.
+
+[00:37:10] Art Bell:  
+Mm-hmm.
+
+[00:37:10] Caller 4 (Bart):  
+You take the magnet away, and the other magnet drops.
+
+[00:37:14] Art Bell:  
+Mm-hmm.
+
+[00:37:14] Caller 4 (Bart):  
+In other words, the
 
 [00:37:15] Art Bell:  
 I've got you.
@@ -858,7 +870,13 @@ Well, I think that's the prevailing information they want you to believe. I thin
 And people always want to classify you one way or the other based on what you say about something or another, and
 
 [01:45:36] Joyce Riley:  
-So that you can victimize them, so you can dismiss their message.
+So that you can victimize them, so you can
+
+[01:45:38] Art Bell:  
+Yeah.
+
+[01:45:38] Joyce Riley:  
+dismiss their message.
 
 [01:45:38] Art Bell:  
 Yeah, of course.
@@ -1368,7 +1386,13 @@ I'm kind of curious. Are you in Columbus right now?
 No, I am leaving, and I'm going to get up in two hours to go.
 
 [02:25:47] Caller 10:  
-Oh no. Where's that meeting or that rally going to be at?
+Boy.
+
+[02:25:47] Art Bell:  
+Oh no.
+
+[02:25:48] Caller 10:  
+Where's that meeting or that rally going to be at?
 
 [02:25:51] Joyce Riley:  
 The rally is going to be at the courthouse in Columbus. It's going to be at the state house.

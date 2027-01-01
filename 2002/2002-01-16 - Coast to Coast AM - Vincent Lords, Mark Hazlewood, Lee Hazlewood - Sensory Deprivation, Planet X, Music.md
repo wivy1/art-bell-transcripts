@@ -41,7 +41,19 @@ Okay, so that was the mental preparation and physical. But I mean, did you? How 
 Gentleman by the name of Doctor Silkeni was my mentor through this, to assist me in this, making the coffin, the preparations, the.
 
 [00:09:54] Art Bell:  
-Oh, again, you're going to have to get close to the phone and stay there. If your lips are touching the phone, then you're in the right place. Okay. Okay. So a doctor helped you, and you said coffin.
+Oh, again, you're going to have to get close to the phone and stay there. If your lips are touching the phone, then you're in the right place, okay?
+
+[00:10:01] Vincent Lords:  
+Right.
+
+[00:10:01] Art Bell:  
+Okay. So a doctor helped you-
+
+[00:10:03] Vincent Lords:  
+Right.
+
+[00:10:04] Art Bell:  
+And you said coffin?
 
 [00:10:06] Vincent Lords:  
 Yeah, I had to build a special coffin that would hold the weight of the earth and risk not having it collapsed in on me.
@@ -173,13 +185,25 @@ Okay, somehow I missed it on CNN. I'll be darned. Well, anyway, so you obviously
 Right,
 
 [00:14:10] Art Bell:  
-Some other reality took over, and that's what we call, I think, hallucinations, right?
+Some other reality took over, and-
+
+[00:14:13] Vincent Lords:  
+Absolutely.
+
+[00:14:14] Art Bell:  
+That's what we call, I think, hallucinations, right?
 
 [00:14:15] Vincent Lords:  
-Right. Only. Only.
+Right.
 
-[00:14:20] Art Bell:  
-Now that you're out.
+[00:14:17] Art Bell:  
+Only-
+
+[00:14:17] Vincent Lords:  
+That was my experience of it.
+
+[00:14:18] Art Bell:  
+Only, now that you're out.
 
 [00:14:21] Vincent Lords:  
 Right.
@@ -1070,13 +1094,13 @@ It's supposed to be eerie. I think the arrangement helps it, and of course Nancy
 Well, maybe we're going to talk to her. I'll ask her, and I guess that's the answer I'm going to get, huh?
 
 [01:00:50] Lee Hazlewood:  
-No, that's it.
+No, that's it on Phaedra. By the way, Phaedra is something else special to me. Phaedra is my youngest daughter's. My she's my granddaughter. Phaedra Dawn Stewart is her name, and-
 
-[01:00:51] Art Bell:  
-On Phaedra.
+[01:01:05] Art Bell:  
+You're kidding.
 
-[01:00:52] Lee Hazlewood:  
-By the way, Phaedra is something else special to me. Phaedra is my youngest daughter's. My she's my granddaughter. Phaedra Dawn Stewart is her name, and oh yeah, and she lives in Phoenix, and she's one of the loves of my life.
+[01:01:06] Lee Hazlewood:  
+Oh yeah, and she lives in Phoenix, and she's one of the loves of my life.
 
 [01:01:12] Art Bell:  
 Wow. You named your-
@@ -1313,7 +1337,13 @@ Well, just three months. I mean, just in the last three months, all these people
 Okay, here's my question for you. Where are you now physically? Where are you, Mark?
 
 [01:20:32] Mark Hazlewood:  
-Future ocean bottom. It's well, yeah. Orlando, Florida.
+Future ocean bottom. It's-
+
+[01:20:35] Art Bell:  
+No, well, yeah.
+
+[01:20:37] Mark Hazlewood:  
+Orlando, Florida.
 
 [01:20:38] Art Bell:  
 Orlando. So, an obvious question for you is, what are you planning on doing about this personally, and when?
@@ -1475,13 +1505,25 @@ Okay. You've been doing that for quite some time. Father,
 Father Malachi Martin.
 
 [01:33:08] Mark Hazlewood:  
-Exactly. You've been talking this in for quite some time. The format of your show.
+Exactly.
+
+[01:33:09] Art Bell:  
+Yeah.
+
+[01:33:09] Mark Hazlewood:  
+You've been talking this in for quite some time. The format of your show.
 
 [01:33:15] Art Bell:  
 Yeah, that might be one way of looking at it. I suppose. Yeah, I suppose. I suppose I can think of it that way. That I've been doing this for some years now, and.
 
 [01:33:27] Mark Hazlewood:  
-I mean, a lot of the people, the listeners of your show, that they're rare. They probably have 50% of what is to be known to realize this. 50 plus percent, some have a hundred.
+I mean, a lot of the people, the listeners of your show, that they're rare.
+
+[01:33:32] Art Bell:  
+Yes.
+
+[01:33:32] Mark Hazlewood:  
+They probably have 50% of what is to be known to realize this. 50 plus percent, some have a hundred.
 
 [01:33:40] Art Bell:  
 All right.
@@ -2279,13 +2321,25 @@ Well, I've done some research down Homestead, Florida, and found out that thousa
 Well, something of this magnitude that would so change the world forevermore, and perhaps just begin a new civilization. Yeah, I don't know if it's. I mean, I think it's debatable whether the big powers that be really should say something. Debately, debatable. It'd be a legitimate debate to have back and forth whether or not to actually reveal it.
 
 [02:24:57] Mark Hazlewood:  
-Well, like I said, even I, early in the program, you heard me say I'd go back and forth on the issue. I mean, I felt the need once I reached this level of clarity. I thought, hold it, this is not being presented correctly. I could do this and put it in you know one quick read to bring someone just that doesn't have any knowledge up to speed to the reality, and you know that bothered me that I had that clarity and I thought I had that ability, but I understood that even that goes so far, and you know, yeah,
+Well, like I said, even I, early in the program, you heard me say I'd go back and forth on the issue. I mean, I felt the need once I reached this level of clarity. I thought, hold it, this is not being presented correctly. I could do this and put it in you know one quick read to bring someone just that doesn't have any knowledge up to speed to the reality, and you know that bothered me that I had that clarity and I thought I had that ability, but I understood that even that goes so far, and you know-
 
 [02:25:35] Art Bell:  
-Isn't there something?
+Yeah, isn't there something-
 
 [02:25:35] Mark Hazlewood:  
-If I were them, okay, if I were the guys that were managing this, yes, you know, the powers that be. If you were, I might not do anything different than what they already have. I might agree wholeheartedly with it, but I'm not one of those people. So you know, I.
+If I were them, okay, if I were the guys that were managing this-
+
+[02:25:41] Art Bell:  
+Yes.
+
+[02:25:41] Mark Hazlewood:  
+You know, the powers that be.
+
+[02:25:43] Art Bell:  
+If you were-
+
+[02:25:43] Mark Hazlewood:  
+I might not do anything different than what they already have. I might agree wholeheartedly with it, but I'm not one of those people. So you know, I.
 
 [02:25:54] Art Bell:  
 That's fair. I mean, that's absolutely fair. But yes, their position might be the correct one and the logical one and the proper one to take when you considered everything. At least it's a legit argument.
@@ -2479,8 +2533,14 @@ I sure did.
 [02:36:33] Mark Hazlewood:  
 No, I'm not unfamiliar with it.
 
+[02:36:34] Caller 14 (John):  
+Yeah.
+
 [02:36:35] Art Bell:  
-Oh. What's that about?
+Oh.
+
+[02:36:37] Mark Hazlewood:  
+What's that about?
 
 [02:36:38] Caller 14 (John):  
 Well, there your theory parallels some of what I read in his book about a very old and very collapsed star that our solar system passes nearby, approximately every 33,000 years, compared to what you were saying about 36,000 years.

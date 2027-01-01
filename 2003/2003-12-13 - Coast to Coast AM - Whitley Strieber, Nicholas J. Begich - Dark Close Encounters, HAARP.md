@@ -419,7 +419,13 @@ And another question for you is: Are we getting better? I don't think so.
 I don't think so either. I think we're. I think you know. I think I read a long book a couple of years ago by a scientist who was talking about how as societies became more technologically advanced they must also become more ethically advanced and I was thinking to myself is he nuts? Didn't he notice the Nazis and the Communists who used technology like gas chambers and the communications that we had back then as a means of propaganda and all railroad trains, airplanes, all kinds of modern technology to create evil. I don't think societies get less evil as they get more technologically advanced.
 
 [00:35:11] Art Bell:  
-Do you know what I think, Whitley? It might be the opposite. I think there are—this may be the wrong way to put it—but cycles of evil. The time of Hitler was certainly a cycle of evil, and then there are kind of rest periods in between. And right now, you can feel it. The word you used earlier was palpable. It's palpable. You can feel in society a societal change. People are more on edge. People are, frankly, weirded out more.
+Do you know what I think, Whitley? It might be the opposite. I think there are—this may be the wrong way to put it—but cycles of evil. The time of Hitler was certainly a cycle of evil, and then there are kind of rest periods in between. And right now, you can feel it. The word you used earlier was palpable. It's palpable. You can feel in society a societal change. People are more on edge. People are-
+
+[00:35:37] Whitley Strieber:  
+Yep.
+
+[00:35:39] Art Bell:  
+Frankly, weirded out more.
 
 [00:35:42] Whitley Strieber:  
 They are, and well, I you know I'm noticing it in the letters I get on my website.
@@ -634,8 +640,14 @@ And I just saw some recent headlines indicating that there had been some funding
 [00:55:24] Nick Begich:  
 Yeah, they're going from 48 antenna to 180, and eventually the goal was 360. And the idea is to create a 1 gigawatt or 1 billion watts of effective radiated power, and that. And the important thing to remember here, and this is where we get into the debate with these guys, they're the ones who publish that information, and then they want to play games with what that means. And so what they've argued with us about is they talk about the input power, and we're not talking about the input power when we're talking effective radiated power. We're talking about the effect of that power at the point in which they're trying to create a reaction, which is the ionosphere.
 
-[00:56:00] Art Bell:  
-That's right. This let's explain the difference. Effective radiated power is the totality of the actual power you have with the gain of your antennas. Right. So you start off with a certain amount of power, but if you have enough of an antenna, you begin to effectively get more and more and more, and you can continue to double the amount of power. So they can talk about anything they want, but the ERP or effective radiated power is really what we have to talk about because that's reality. That's what's really going to hit the ionosphere.
+[00:55:59] Art Bell:  
+That's right. That's right. This- let's explain the difference. Effective radiated power is the totality of the actual power you have with the gain of your antennas.
+
+[00:56:11] Nick Begich:  
+Right.
+
+[00:56:12] Art Bell:  
+So you start off with a certain amount of power, but if you have enough of an antenna, you begin to effectively get more and more and more, and you can continue to double the amount of power. So they can talk about anything they want, but the ERP or effective radiated power is really what we have to talk about because that's reality. That's what's really going to hit the ionosphere.
 
 [00:56:34] Nick Begich:  
 Right, and this is you know this is where the action is. And when you think about the ionosphere, there's some other things that were discovered sort of along the way before HAARP was fully engaged. And one of those things was that if you pump energy into the ionosphere in just the right way at the right frequency, that it actually acts as a catalyst, actually drawing energy or causing energy to be released that's naturally available. In any case, in this case, they were using VLF, a very low frequency signal, and they found out that when it hit the upper reaches of the ionosphere, just below the next layer of the magnetosphere, it actually amplified by up to 1,000 times. And that was not energy coming off the ground; it was more like energy, like what would be the equation of the primer on a bullet. You know, it's not the primer that does all of the action; it's the gunpowder that the primer triggers. And the same thing was being discovered was that you could send energy up in very specific window frequencies and trigger releases of natural energy that was available, causing a much, much greater effect. So you have this huge transmitter on the ground that's very versatile, and then you have the ability then, if you know what these instabilities are, where you can trigger these events, then you have something that's even much, much more powerful and profound in terms of a technology.
@@ -1235,7 +1247,13 @@ Serious energy.
 Serious energy.
 
 [01:57:22] Art Bell:  
-You know, this is perhaps related or unrelated. Actually, I think it's related, Doctor. As a ham operator, I now have up this incredible antenna. I put up this two-wire, 1,000-foot loop, and I put a grounding system all the way under it. You know, welded wire mesh wire, 4 feet wide, all the way under it, and the loop itself's up at fed at 100 feet, and then at 75 feet and 68 feet, all the way around an acre and a quarter I have here, and I began getting almost 400 volts on a clear, cloudless, windless day off that antenna. So bad that I had to come up with a device to ground the voltage so that it wouldn't damage my equipment. Now where the hell was that coming from? It had AC and DC components to it. I'm going to experiment more with it. As a matter of fact, by the way, Doctor, I'm I just acquired some property, and I'm going to double the size of my loop. It's going to be going soon around 5 acres in another month or so. Big project ahead, but I'm telling you, my friend, there's power coming from somewhere.
+You know, this is perhaps related or unrelated. Actually, I think it's related, Doctor. As a ham operator, I now have up this incredible antenna. I put up this two-wire, 1,000-foot loop, and I put a grounding system all the way under it. You know, welded wire mesh wire, 4 feet wide, all the way under it, and the loop itself's up at fed at 100 feet, and then at 75 feet and 68 feet, all the way around an acre and a quarter I have here, and I began getting almost 400 volts on a clear, cloudless, windless day off that antenna. So bad that I had to come up with a device to ground the voltage so that it wouldn't damage my equipment. Now where the hell was that coming from? It had AC and DC components to it. I'm going to experiment more with it. As a matter of fact-
+
+[01:58:15] Nick Begich:  
+Called free energy.
+
+[01:58:16] Art Bell:  
+That's- by the way, Doctor, I'm I just acquired some property, and I'm going to double the size of my loop. It's going to be going soon around 5 acres in another month or so. Big project ahead, but I'm telling you, my friend, there's power coming from somewhere.
 
 [01:58:33] Nick Begich:  
 Well, you know, there's a good friend of mine did an experiment where he took he didn't explain exactly what kind of coils he used, but he took two conductive copper wire and ran it from about a 1,000-foot elevation down to about a 500-foot elevation.
@@ -1292,7 +1310,7 @@ Ah, it's interesting. I mean, I think this is again goes back to you know some o
 Well, how- you see, huh, here we go. So we know science is doing this, and we know that they're way out there somewhere. But how do you get oversight on a project that is by its very nature so secret it's probably violating treaties? How do you get oversight on something like that? Because the answer has to be, oh, we're not doing that.
 
 [02:02:14] Nick Begich:  
-Well, and that's been the standard story. They've gotten caught a few times along the way, so they've been a little bit less willing to talk to media because they've gotten caught in their own trap. The other thing that's happening now, and the effort that we put forward was predominantly to let European parliamentarians, our traditional allies, know what was happening here on this project. And as they got involved, you know, the European Parliament did finally take an action. That was the beginning step. You know, after that, there was a major study done by STOA, which is a group within the European Parliament that does technical and scientific research for the Parliament. And they analyzed all the literature dealing with everything from the electromagnetic effects of toaster ovens all the way to these large weapon systems, and their conclusions were that there were significant risks. Now, since that study has been completed, I'm not sure how much progress they have made. Our guys that we worked most closely with in the European Parliament are no longer in that position where they can help us there. But we did see the resolution passed. The Russians acting recently, that group of Russian parliamentarians that acted actually heard one of my presentations in 1997 in Brussels when I was speaking to a group called GLOBE, which represents legislators from 40 countries dealing with primarily environmental issues. And at that conference, there were 12 members of the Russian Duma that heard my presentation, which was dealing with Arctic issues. In my section dealt with HAARP. That is what started their look at it, and what took so long was their scientists were reluctant to come forward. But once they came forward and explained how these technologies worked and the fact that they could work, that's when that resolution finally passed. Now the effect of it, we have not seen much. I mean, we see it now starting to surface in some of the discussions around the world. So obviously, people have taken notice in other legislatures or parliaments within Europe, and I think that's ultimately the only way that accountability will be forced.
+Well, and that's been the standard story. They've gotten caught a few times along the way, so they've been a little bit less willing to talk to media because they've gotten caught in their own trap. The other thing that's happening now, and the effort that we put forward was predominantly to let European parliamentarians, our traditional allies, know what was happening here on this project. And as they got involved, you know, the European Parliament did finally take an action. That was the beginning step. You know, after that, there was a major study done by STOA, which is a group within the European Parliament that does technical and scientific research for the Parliament. And they analyzed all the literature dealing with everything from the electromagnetic effects of toaster ovens all the way to these large weapon systems, and their conclusions were that there were significant risks. Now, since that study has been completed, I'm not sure how much progress they have made. Our guys that we worked most closely with in the European Parliament are no longer in that position where they can help us there. But we did see the resolution passed. The Russians acting recently, that group of Russian parliamentarians that acted actually heard one of my presentations in 1997 in Brussels when I was speaking to a group called GLOBE, which represents legislators from 40 countries dealing with primarily environmental issues. And at that conference, there were 12 members of the Russian Duma that heard my presentation, which was dealing with Arctic issues. In my section dealt with HAARP. That is what started their look at it, and what took so long was their scientists were reluctant to come forward. But once they came forward and explained how these technologies worked and the fact that they could work, that's when that resolution finally passed. Now the effect of it, we have not seen much. I mean, we see it now starting to surface in some of the discussions around the world. So obviously, people have taken notice in other legislatures or parliaments within Europe, and I think that's ultimately the only way that accountability will be forced on this project.
 
 [02:04:19] Art Bell:  
 Okay, back for a second to the tether. Now, the tether was a real scientific surprise. Now, I have not seen or read any follow-up to the tether experiment. Obviously, science had to be so shocked, pardon the pun, with that result that you would think that there would be immediate proposals for experiments to find out what they really encountered when they let that thing loose, how much they really encountered, because certainly they couldn't measure it. They could make guesses, but they couldn't measure it. They couldn't know how sustained it was. It could be something very important for humanity as a power source. I mean, I'm sort of fishing around here, but in other words, where is the follow-up?
@@ -1751,13 +1769,19 @@ Okay, that's interesting.
 You know, the idea that the Earth reverses its poles periodically is pretty well known. What's maybe a little lesser known is that there's sort of intermediate shifts that occur where the pole changes its location dramatically. Now, the question is, is it fast or is it slow? And these happen in relatively short intervals. A gentleman by the name of Hapgood, who was a scientist in New England, actually brought this thing forward. And what he said was that ten, twelve thousand years ago, the polar location was right at the bottom of Hudson Bay. Now think about that relative to the ice sheet moving through the Midwest. It makes a lot more sense.
 
 [02:43:41] Art Bell:  
-I have in front of me an Associated Press story, dateline San Francisco. It says, "Report: Earth's magnetic field fading, slight chance of flipping magnetic poles."
+I have in front of me an Associated Press story, dateline San Francisco. It says, "Report, colon, Earth's magnetic field fading."
+
+[02:43:50] Nick Begich:  
+Yep.
+
+[02:43:50] Art Bell:  
+"Slight chance of flipping magnetic poles."
 
 [02:43:54] Nick Begich:  
-Yep,
+Yep. And this-
 
 [02:43:55] Art Bell:  
-And I've got the whole story here, and I'll hold it for next couple of days for the audience. But I mean, here they are beginning to consider this, doctor.
+That's- I've got the whole story here, and I'll hold it for next couple of days for the audience. But I mean, here they are beginning to consider this, doctor.
 
 [02:44:03] Nick Begich:  
 Yep, and the polar vortices, which a report came out in Alaskan story in the north, is actually slowing down. The circular motion is slowing down, which indicates again a dramatic change is about to take place. What is that change, and how fast is it? You know, there's this big controversy in sciences that say all these cataclysms, you know, they're not cataclysms. They happen over thousands and thousands or millions of years. Well, the fact is, polar shifts have happened at 10,000 years ago, 50,000 years ago, 80,000 years ago. That's pretty recent.

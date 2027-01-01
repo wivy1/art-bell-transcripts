@@ -1849,7 +1849,13 @@ Okay. I have a question. I'm 20 years old. Okay, I'm a young kid. I really don't
 Okay.
 
 [02:22:28] Caller 13 (Albert):  
-I believe that the soul. I mean, I don't believe in reincarnation, but I'm a Christian, and like the Bible says, the moment of conception, you are given individual immortal soul, and an individual. And then I'm guessing that the Bible talks specifically about different things like man being created in God's image. So what I think is being reincarnated defeats the whole purpose of salvation, just like purgatory. And what that's basically I mean, because Christ died for us once to have one chance and a life, not to have us.
+I believe that the soul. I mean, I don't believe in reincarnation, but I'm a Christian, and like the Bible says, the moment of conception, you are given individual con- uh, immortal soul,
+
+[02:22:40] Art Bell:  
+Mm-hmm.
+
+[02:22:40] Caller 13 (Albert):  
+And, uh, an indi- let me see, soul. And then I'm, I'm guessing that the Bible talks specifically about different things like man being created in God's image. So what I think is being reincarnated defeats the whole purpose of salvation, just like purgatory. And what that's basically I mean, because Christ died for us once to have one chance and a life, not to have us.
 
 [02:23:06] Art Bell:  
 All right.

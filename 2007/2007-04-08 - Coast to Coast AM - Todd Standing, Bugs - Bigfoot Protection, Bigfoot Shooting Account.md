@@ -265,7 +265,7 @@ Well, because they sometimes sting.
 No, they don't sting.
 
 [00:25:10] Art Bell:  
-Well, they do
+Well, they do. They're bees.
 
 [00:25:11] Caller 5 (Donna):  
 Because they know they can sense. I think just like if you approach a dog that you love, he can sense what you're about. You know.
@@ -424,10 +424,16 @@ You know this may be time to resurrect some of these wild-haired thoughts, and y
 It may be with the bees going wherever they're going away, and with as much trouble as we are having with the world's oceans-in other words, no fish left in 50 years if nothing changes. I mean that's most of the world's food supply, isn't it? That which is pollinated on land, and then of course we've got the sea, or do we?
 
 [00:31:20] Caller 7:  
-Yeah, that definitely is a major problem. I live not too far from the Gulf Coast here. I live in Louisiana, so I'm about 60 miles from the coast, and I've watched this happen through our marshes and everything. I do a lot of fishing, and
+Yeah, that definitely is a major problem. I live not too far from the Gulf Coast here. I live in Louisiana, so I'm about 60 miles from the coast, and I've watched this happen through our marshes and everything. I do a lot of fishing, and-
 
 [00:31:34] Art Bell:  
-Now let me ask you: if you go fishing and catch a bunch of fish, are you comfortable, completely comfortable, bringing them home and then eating them, or do you worry a little?
+Now, I was gonna ask you that.
+
+[00:31:35] Caller 7:  
+The food chain-
+
+[00:31:36] Art Bell:  
+If you go fishing and catch a bunch of fish, are you comfortable, completely comfortable, bringing them home and then eating them, or do you worry a little?
 
 [00:31:45] Caller 7:  
 Oh no, actually, I feel fairly comfortable. There have been certain areas that had been restricted in the past, like around in the Calcasieu area around Lake Charles. Right below there, they had a lot of mercury contamination, so crabs, shellfish, oysters. They monitored that quite close, and they would put alerts out. You know, they kept that up there, but it's really cleared up tremendously. But there have been other problems too. Of course, after Katrina, everybody was worried about the contamination in the marsh due to the oil and other chemicals that were dumped in there. As to wondering how, you know, how long that was going to take it before it started dispersing to be to safe levels, but I haven't heard anything back that would say anything that was, you know, prohibitive.
@@ -868,13 +874,25 @@ Absolutely. Well, I can get within 50 yards of one of these animals, absolutely.
 Well, I would think that clear daytime high definition video would be better than anything in the thermal realm you could possibly get, wouldn't it?
 
 [00:57:17] Todd Standing:  
-Absolutely. But I mean, for our own analysis and our own understanding of the species, thermal gear would help us understand what they're doing at night and if they are actually coming around and how they are manipulating and doing things. But the HD would absolutely be, and I wouldn't come back unless I had that. So and I absolutely need that evidence. And I
+Absolutely. But I mean, for our own analysis and our own understanding of the species, thermal gear would help us understand what they're doing at night and if they are actually coming around and how they are manipulating and doing things. But the HD would absolutely be, and I wouldn't come back unless I had that. So and I absolutely need that evidence. And I understand that-
 
 [00:57:37] Art Bell:  
 And you absolutely know how to go back and get it.
 
 [00:57:40] Todd Standing:  
-Absolutely. Well, right now the domicile that I had, the Sylvanic region, has been infiltrated. Bigfoot-kill-crazy people have discovered it. They've gone in with guns.
+Absolutely. Well, right now the domicile that I had, the Sylvanic region, has been infiltrated.
+
+[00:57:44] Art Bell:  
+Yes.
+
+[00:57:45] Todd Standing:  
+Bigfoot-kill-crazy
+
+[00:57:46] Art Bell:  
+Oh.
+
+[00:57:47] Todd Standing:  
+people have discovered it. They've gone in with guns.
 
 [00:57:49] Art Bell:  
 Oh,
@@ -1189,7 +1207,13 @@ Hi.
 I've been a big fan of the show, and I remember a previous show, Mr. Art, where you brought in a guest who spoke of the Nephilim. And putting it together, it seems to me as though these creatures are intelligent and have the almost supernatural ability to detect humans before we detect them and to disappear from us. And I'm wondering if these could be some kind of a branch of the Nephilim. We know we've found skeletons in various places of creatures that are massive, and also in Wyoming, I've seen medicine wheels. Which I spoke to some Indians there, and they told me that those wheels have been there before their people even got to the land. And so there's all kinds of signs of intelligence. And I'm just wondering how you'd respond if this could be a branch of the Nephilim or something like this.
 
 [01:41:40] Todd Standing:  
-Well, I have to look more into the Nephilim. I really don't have any knowledge of that. But what I can tell you to answer part of your question is, when I shot video three, the animal that I was shooting didn't want to be shot. He didn't want to be on film. He was going to do whatever he could to evade me. He was hiding behind just a small little tree. And what he did is he had to run away. If he could have disappeared, if he could have went into another dimension, he would have done that. But he couldn't. So what he did is he had to run away, and that's how I caught him on film. And there are other times, or even video two. If that animal, he did-I'm telling you-that animal did not want to be filmed. He was doing everything he could to evade me. And even as he evaded me, I could see him. So there was no dimensional travel or anything like that. It was these flesh and blood, just an animal that's actually real. But
+Well, I have to look more into the Nephilim. I really don't have any knowledge of that. But what I can tell you to answer part of your question is, when I shot video three, the animal that I was shooting didn't want to be shot. He didn't want to be on film. He was going to do whatever he could to evade me. He was hiding behind just a small little tree. And what he did is he had to run away. If he could have disappeared, if he could have went into another dimension, he would have done that. But he couldn't. So what he did is he had to run away, and that's how I caught him on film. And there are other times, or even video two. If that animal, he did-I'm telling you-that animal did not want to be filmed. He was doing everything he could to evade me. And even as he evaded me, I could see him. So there was no dimensional travel or anything like that. It was these flesh and blood, just an animal that's actually real.
+
+[01:42:24] Caller 12 (Billy):  
+Yes.
+
+[01:42:25] Todd Standing:  
+But-
 
 [01:42:25] Art Bell:  
 When he speaks of Nephilim, he's speaking of beings that are the product of angels mating with human beings, right, caller?
@@ -1291,13 +1315,25 @@ No, never. I would never do that.
 He wanted to tranquilize one. He had a buddy with a tranquilizer ready to go out and dart one.
 
 [01:47:29] Todd Standing:  
-And that was a mistake. And I've learned from that. And that's. I tell people not to do that. Don't tranquilize them.
+And that was a mistake. And I've learned from that. And that's. I tell people not to do that now.
+
+[01:47:33] Caller 14 (Steve):  
+Hey, you have any experience?
+
+[01:47:34] Todd Standing:  
+Don't tranquilize them.
 
 [01:47:34] Caller 14 (Steve):  
 Do you have any experience darting animal?
 
 [01:47:37] Todd Standing:  
-No, but the tranquilizer gun expert that I had, he'd been doing it for 20 years. Everything.
+No, but the
+
+[01:47:38] Caller 14 (Steve):  
+I do.
+
+[01:47:38] Todd Standing:  
+tranquilizer gun expert that I had, he'd been doing it for 20 years. Everything.
 
 [01:47:41] Caller 14 (Steve):  
 Right, but you've never darted one of these animals. I have darted animals, and I've seen the reactions they can have when they come out of it. And if you're dealing with an unknown physiology, and you inject drugs into them, you don't know how you could actually kill one of these things.
@@ -1342,7 +1378,16 @@ But there's a reason. There's a reason they haven't exposed themselves to us, ob
 And that they've evaded us entirely. And I talked about that earlier with Art. The way we just eradicated, you know, we're basically serial killers on this continent from where we came. So,
 
 [01:49:58] Caller 14 (Steve):  
-Maybe that's a hint. Maybe that's a hint you should take from these beings.
+Well, then maybe that's a hint.
+
+[01:49:59] Todd Standing:  
+I think, I think-
+
+[01:50:00] Caller 14 (Steve):  
+Maybe that's a hint you should take from these beings.
+
+[01:50:02] Todd Standing:  
+Absolutely, and-
 
 [01:50:02] Art Bell:  
 Well, maybe, but I mean, look, what's the value in any discovery? You don't know until you make the discovery. You simply don't know. It's like space. What's the value of going to space? We,
@@ -1470,13 +1515,13 @@ Yes, sir.
 Okay. I believe this is either December '76 or January '77. Me and a couple buddies of mine, by the name of Bird Dog and Jim, were out hunting. Back and during that period of time, these varmints, coyotes, bobcats, coons, boy, they bring a lot of money. There was a lot of nights we'd go out and hunt all night, come home with $2,000. So this particular night, we was back up north and we were making our run toward the house, and it's probably 4:30, 5 o'clock in the morning.
 
 [02:00:01] Art Bell:  
-And by the way, this is in Texas.
+And by the way, this is in Texas, Todd.
 
 [02:00:03] Bugs:  
 It is in Texas,
 
 [02:00:04] Art Bell:  
-Panhandle of Texas. I guess we can identify that.
+Panhandle of Texas. I guess we can identify that far.
 
 [02:00:07] Bugs:  
 That is correct.
@@ -1751,19 +1796,19 @@ All right, right, that works for me. Bugs, sit on everything. Don't make any cha
 I appreciate it, and you know, when I heard him say these were primates, that's why I sent you a Fast Blast, because I wanted to know.
 
 [02:17:15] Art Bell:  
-Got it. All right,
+Got it. All right, Bugs.
 
 [02:17:16] Bugs:  
-Thank you, Art.
+All right. Thank you, Art.
 
 [02:17:17] Art Bell:  
 Good night, my friend.
 
 [02:17:18] Bugs:  
-Bye.
+All right. Bye-bye.
 
 [02:17:18] Art Bell:  
-Bye. That's the incredible Bugs. Todd Standing is my guest. We've got one more segment. We'll take your calls. The subject is Bigfoot. From the high desert and the great American Southwest, I'm Art Bell. Here I am. Well, there you have it. That's the Bugs story, as it were, and I believe every word of it hasn't changed over the years. Bugs a little older, aren't we all? But the story has remained the same. I believed it then. I believe it now. Todd is going to take a while, without question, to absorb all of this, and we may have something on our hands here. At any rate, we'll go back to Todd Standing and your calls in a moment. You know, I've received a number of very judgmental Fast Blasts from people hearing out of the blue the Bugs story that was just recited on the radio. And I know it's very easy to be judgmental when you hear something like that. You're listening to a farmer, an older fellow now who was a hunter, a serious hunter in Texas back in the '70s. And you've got to keep it in perspective. Todd, welcome back.
+That's the incredible Bugs. Todd Standing is my guest. We've got one more segment. We'll take your calls. The subject is Bigfoot. From the high desert and the great American Southwest, I'm Art Bell. Here I am. Well, there you have it. That's the Bugs story, as it were, and I believe every word of it hasn't changed over the years. Bugs a little older, aren't we all? But the story has remained the same. I believed it then. I believe it now. Todd is going to take a while, without question, to absorb all of this, and we may have something on our hands here. At any rate, we'll go back to Todd Standing and your calls in a moment. You know, I've received a number of very judgmental Fast Blasts from people hearing out of the blue the Bugs story that was just recited on the radio. And I know it's very easy to be judgmental when you hear something like that. You're listening to a farmer, an older fellow now who was a hunter, a serious hunter in Texas back in the '70s. And you've got to keep it in perspective. Todd, welcome back.
 
 [02:18:34] Todd Standing:  
 Thank you.

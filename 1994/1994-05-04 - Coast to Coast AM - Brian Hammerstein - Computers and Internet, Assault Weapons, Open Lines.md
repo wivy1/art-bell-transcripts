@@ -1133,7 +1133,7 @@ Well, I do know there's a lot of difference between Los Angeles, East LA, and Gr
 Oh yes, and believe it or not, I worked out in the West Coast for several years, and I know they have a problem. But I know that I know also this is not going to solve that problem.
 
 [01:15:00] Art Bell:  
-It is not.
+No, it is not.
 
 [01:15:01] Caller 12:  
 No,
@@ -2054,7 +2054,13 @@ I went to the doctor on Thursday, and your father came with me. The doctor put a
 
 It only rained twice last week, first for three days and then four days. Monday it was so windy that one of our chickens laid the same egg four times.
 
-On the wild card line, you're on the air. Hello. Hello, hello. Turn your radio off.
+On the wild card line, you're on the air. Hello. Hello.
+
+[01:52:54] Caller 22 (Lazy Mountain Jim):  
+Hello.
+
+[01:52:55] Art Bell:  
+Hello. Turn your radio off.
 
 [01:52:57] Caller 22 (Lazy Mountain Jim):  
 Oh, sorry. Yeah, this is Lazy Mountain Jim calling from KENI here in your five by in Alaska.
@@ -3377,10 +3383,10 @@ All right. Well, thanks for thanks for taking my call.
 I thanks for making it, sir. I really appreciate it. So it's all pretty obvious, at least to us. But to 7 out of 10 Americans, those guns have got to go. And on our toll-free line, you're on the air.
 
 [02:41:37] Caller 43:  
-Yes, I'm calling from Hawaii.
+Yes, I'm calling from Kauai.
 
 [02:41:40] Art Bell:  
-Hawaii, Hawaii, huh?
+Kauai, Hawaii, huh?
 
 [02:41:42] Caller 43:  
 Yeah. I just wanted a view on this gun control thing. Basically, how I look at it is the government is the one who's putting these guns on the street and letting everybody kill everybody, or whether it's over the drugs.
@@ -3413,10 +3419,10 @@ Well, you can go down the street right now and buy a gun for 50 bucks, and turn 
 Yeah.
 
 [02:42:35] Caller 43:  
-Okay. Well, drugs have a lot to do with this, and they're making it look bad to all the people. Okay. And what they're doing is in the perfect American's eyes, they're making it look real bad, and then the guy that sits home and watches television every night and sees how bad the system really is is is the one who's going to vote against this, and they're they're just that's how they're doing it. I mean,
+Okay. Well, drugs have a lot to do with this, and they're making it look bad to all the people. Okay. And what they're doing is in the perfect American's eyes, they're making it look real bad, and then the guy that sits home and watches television every night and sees how bad the system really is is is the one who's going to vote against this, and they're they're just that's how they're doing it. I mean, they're the ones-
 
 [02:43:10] Art Bell:  
-All right, sir, I don't quite read it the same way. Hawaii, Hawaii, beautiful place. I don't read it the same way at all. I don't see the government as putting the guns out there for the people. As I was being a little facetious, of course, but if that's what they were doing, then I really missed the boat because I had to pay good hard-earned money for mine. On the toll-free line, you're on the air.
+All right, sir, I don't quite read it the same way. Kauai, Hawaii, beautiful place. I don't read it the same way at all. I don't see the government as putting the guns out there for the people. As I was being a little facetious, of course, but if that's what they were doing, then I really missed the boat because I had to pay good hard-earned money for mine. On the toll-free line, you're on the air.
 
 [02:43:35] Caller 44 (Bill):  
 Hi, Art. This is Bill. Listen to KPNW.
@@ -3693,7 +3699,13 @@ I should tell you, I've got none other than His Highness, who got booted off las
 Now, let's go find somebody who can take Charlie on. Let's see. On our a wild card line, you're on the air.
 
 [02:56:53] Caller 49:  
-Hello. I just wanted to say that you have to think of the consequences of any action that's taken, yes. And whenever a bill is introduced, it then it becomes the law of the land. It's awful hard to get it back off the books.
+Hello. I just wanted to say that you have to think of the consequences of any action that's taken.
+
+[02:57:01] Art Bell:  
+Yes.
+
+[02:57:01] Caller 49:  
+And whenever a bill is introduced, it then it becomes the law of the land. It's awful hard to get it back off the books.
 
 [02:57:10] Art Bell:  
 Well, this one, according to Ms. Feinstein, has a sunset clause in it. After 10 years, and she said, "We'll see how we're doing." Well, you know, sunset clauses and Santa Claus.

@@ -47,7 +47,13 @@ Okay, well, I generally would prefer that people do not give out websites on the
 Hi, Art. I'm so glad to get to talk to you. I've been listening to you for almost 11 years, and I've enjoyed every moment of it. I had just moved to a little small town where I didn't know anyone. My health was degenerating, and you and Ramona became my very best friends. And then when you lost Ramona, I could hear your brokenness in your heart and your soul, and I'm sure others did too. And I began to pray for you, day and night, hours and hours and hours during the day. I prayed for you. I know other people. I'm sure Father Malachi Martin would has told you how powerful prayer is.
 
 [00:24:27] Art Bell:  
-I'm listen. Something must have worked because I was in the worst condition a human being can be in.
+I'm listen. Something must have worked because-
+
+[00:24:30] Caller 2 (Barbara):  
+Well, I say that it wasn't luck.
+
+[00:24:30] Art Bell:  
+I was in the worst condition a human being can be in.
 
 [00:24:33] Caller 2 (Barbara):  
 I say it wasn't luck. I do not believe that your finding Airyn was luck at all. I think she's the perfect person for you because so many of us, you ask for us to call or to write to you and email you, and I didn't have anything that could fix it, but I knew Jesus did. And I.
@@ -130,10 +136,10 @@ Hi, Art. Happy holidays.
 Very same to you.
 
 [00:30:33] Caller 4 (Mike):  
-Hi. I wanted to ask if you had a chance to see Apocalypto yet, and if you
+Hi. I wanted to ask if you had a chance to see Apocalypto yet, and if you have, what did-
 
 [00:30:37] Art Bell:  
-No, no, no, no, no. We don't listen. Movies don't open here. I'll tell you a little bit about movies here, Mike. Of course, when they have you know openings in the U.S., they're not going to reach here for a little while yet. I can tell you all a lot about movies here in the Philippines. It's pretty interesting the way it works. Now you can go to a mall or a store here, and you can buy DVDs. Of course, although they generally have kind of an old older selection of DVDs, what they do have here in the Philippines are something called VCDs, and I guess what was happening was that so many movies here in the Philippines were being pirated, and the VCDs, of course, are not such good quality. They're not bad, but they're not really good. Excellent. I, you know, I'm a really picky video person, so they have VCDs here, and that means a movie on a CD. It generally takes two CDs to put a movie on, and so many were being pirated that what happened is they decided to come up with a kind of an unusual licensing procedure in the Philippines, whereby you can go to a mall here and legally, absolutely legally, buy a very recent motion picture on VCD for about 75 pesos. No, exactly 75 pesos is the price, and so that you might understand, we have an exchange rate of about 50 pesos to the dollar right now, so for 75 pesos, you know, around a buck and a half or so, you can buy any fairly recent motion picture. But it will take a while for Apocalypto or any other new movie to get over here. Not that long, but a little while, and it will show up inevitably on a VCD. And that's primarily what we've been watching. Wildcard Line Three, Sean in Elkmont, Alabama.
+No, no, no, no, no. We don't- Listen, movies don't open here. I'll tell you a little bit about movies here, Mike. Of course, when they have you know openings in the U.S., they're not going to reach here for a little while yet. I can tell you all a lot about movies here in the Philippines. It's pretty interesting the way it works. Now you can go to a mall or a store here, and you can buy DVDs. Of course, although they generally have kind of an old older selection of DVDs, what they do have here in the Philippines are something called VCDs, and I guess what was happening was that so many movies here in the Philippines were being pirated, and the VCDs, of course, are not such good quality. They're not bad, but they're not really good. Excellent. I, you know, I'm a really picky video person, so they have VCDs here, and that means a movie on a CD. It generally takes two CDs to put a movie on, and so many were being pirated that what happened is they decided to come up with a kind of an unusual licensing procedure in the Philippines, whereby you can go to a mall here and legally, absolutely legally, buy a very recent motion picture on VCD for about 75 pesos. No, exactly 75 pesos is the price, and so that you might understand, we have an exchange rate of about 50 pesos to the dollar right now, so for 75 pesos, you know, around a buck and a half or so, you can buy any fairly recent motion picture. But it will take a while for Apocalypto or any other new movie to get over here. Not that long, but a little while, and it will show up inevitably on a VCD. And that's primarily what we've been watching. Wildcard Line Three, Sean in Elkmont, Alabama.
 
 [00:32:43] Caller 5 (Sean):  
 Hey, Art, how's it going?
@@ -292,7 +298,13 @@ They'd never show up on the radio.
 Yeah. So then, when well, that's right. But when did the axe come down? Roughly?
 
 [00:57:04] Nicholas J. Begich:  
-Well, 2003 is when it's when it switched from the Air Force and Navy over to DARPA. But I think before then, what we started to see, Spiegel came over. Spiegel, Der Spiegel came over to interview us, and Spiegel Television came over to take a look at the thing, and they refused to even grant them interviews. And that began around 2003. It really went dark at that point. University of Alaska Geophysical Institute gets a lot of money, military money. It's over a $1 billion budget now. I mean, this is a University of Alaska. This is a very small university, but we have a very powerful U.S. senator that's able to do that, and because of its location for studying the ionosphere, Alaska does, in fact, have the best location within the continental United States. So it's important from a research perspective. What we're concerned about is the dark nature and misapplication of technologies. I mean, we support a strong military and defense system, but let's make sure that it serves our interests.
+Well, 2003 is when it's when it switched from the Air Force and Navy over to DARPA. But I think before then, what we started to see, Spiegel came over. Spiegel, Der Spiegel came over to interview us, and Spiegel Television came over to take a look at the thing, and they refused to even grant them interviews. And that began around 2003. It really went dark at that point. University of Alaska Geophysical Institute gets a lot of money, military money. It's over a $1 billion budget now. I mean, this is a University of Alaska. This is a very small university, but we have a very powerful U.S. senator that's able to do that, and because of its location for studying the ionosphere, Alaska does, in fact, have the best location within the continental United States. So it's important from a research perspective. What we're concerned about is the dark nature and misapplication of technologies. I mean, we support a strong military and defense system-
+
+[00:58:03] Art Bell:  
+Of course.
+
+[00:58:03] Nicholas J. Begich:  
+But let's make sure that it serves our interests.
 
 [00:58:05] Art Bell:  
 Of course, and let's have some oversight with regard to how the testing is done. Do you know what kind of oversight has, if any at all, been in place with regard to what HAARP is doing?
@@ -655,10 +667,16 @@ All right. Third wild card line. It's Anita in New York City for Doctor Begich.
 Yes. Hey, Art. Excellent, excellent program. And Nick, I just have to say to you, please stay on this very brave new world. I have a two-part question. First, I yesterday or today, the TV news reported that when Diana was going through the tunnel, that the U.S. Secret Service was listening to her cell phone. So I'd like to find out first, and I'll listen over the air if he heard that news report, and how does he figure that in in terms of you know exactly what they were doing since you were talking about it earlier? The second part of it concerns. I was. I'm wondering if you're familiar with Sherman Skolnick. I had Googled him. He recently passed, but he had done some pieces on scalar technology and Hurricane Katrina. And when I got back to look at his articles, I didn't pull up those, but I got another one through Cloak and Dagger called Hurricane Katrina: Weather Warfare Conspiracy by Stefan Grossman. And I'd like him to tell us whether he's familiar with that and the Woodpecker Effect, the Soviet Woodpecker Effect, and he explains how EM transmitting could have created that that storm. They certainly left those people abandoned, you know, without help, and even refused to let the Red Cross and others help. And I'll listen to your response. I love both of you.
 
 [02:12:12] Art Bell:  
-Okay, thank you.
+Okay, thank you, Anita.
 
 [02:12:13] Nicholas J. Begich:  
-That was a lot of questions in one. Let me try and get these organized. In terms of Katrina, I've seen some of those reports and I've looked at that. The idea of manipulating a storm system that large with the experts that I've talked to, I really haven't seen the the what I would call the evidence of that. You know, and again, I don't see everything. There's a lot of other researchers looking at some of these issues. In terms of Princess Di, I have not seen those reports.
+Thanks. That was a lot of questions in one.
+
+[02:12:15] Art Bell:  
+Yeah. Yeah.
+
+[02:12:16] Nicholas J. Begich:  
+Let me try and get these organized. In terms of Katrina, I've seen some of those reports and I've looked at that. The idea of manipulating a storm system that large with the experts that I've talked to, I really haven't seen the the what I would call the evidence of that. You know, and again, I don't see everything. There's a lot of other researchers looking at some of these issues. In terms of Princess Di, I have not seen those reports.
 
 [02:12:42] Art Bell:  
 I have. In fact, they admitted that, in indeed, they were listening to her cell phone conversations. That was made public, doctor.

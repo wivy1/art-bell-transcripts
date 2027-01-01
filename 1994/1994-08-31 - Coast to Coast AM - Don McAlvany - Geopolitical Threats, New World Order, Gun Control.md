@@ -300,7 +300,7 @@ Yeah, let me tell you about these expos. These expos are really pretty cool. A g
 Survivalist sort of stuff.
 
 [00:34:49] Don McAlvany:  
-Yeah, I would say an awful lot of them are survivalist-type people. A guy named Ed McCabe will be speaking on AIDS and ozone therapy and alternate medicine. Nancy Lord is an attorney who's just won some really good cases against the FDA. Larry Pratt, who is in my opinion one of the great American heroes, he's the head of Gun Owners of America, who almost single-handedly stopped the crime control bill while the NRA laid down, rolled over, played dead, and didn't even have a any kind of grassroots lobbying. But Gun Owners of America, with 125,000 members, launched hundreds of thousands of phone calls, faxes, and so forth against the House and Senate. Stopped it in the House, and then they came back and stole the fetus anyway. Larry Pratt, yeah, the pit bulldog of the pro-gun movement, will be a speaker.
+Yeah, I would say an awful lot of them are survivalist-type people. A guy named Ed McCabe will be speaking on AIDS and ozone therapy and alternate medicine. Nancy Lord is an attorney who's just won some really good cases against the FDA. Larry Pratt, who is in my opinion one of the great American heroes, he's the head of Gun Owners of America, who almost single-handedly stopped the crime control bill while the NRA laid down, rolled over, played dead, and didn't even have a any kind of grassroots lobbying. But Gun Owners of America, with 125,000 members, launched hundreds of thousands of phone calls, faxes, and so forth against the House and Senate. Stopped it in the House, and then they came back and still defeated us. Anyway, Larry Pratt, yeah, the pit bulldog of the pro-gun movement, will be a speaker.
 
 Jack McLamb, a highly decorated police officer from Arizona, will be one of the speakers. Jack has a newsletter called Aid & Abet, and Jack is trying to wake up police officers all over the country as to how they are being pulled in under the new world order and under under Clinton's national police force and are to be used by the federal government. So he'll be speaking.
 
@@ -1027,7 +1027,7 @@ I think that we are involved in a spiritual battle as well as a political battle
 I'm writing a book on the coming persecution of the Christian Church and the traditionalists in America, and I'm going to have several chapters that parallel us with Nazi Germany. And the thing that most people missed is that the dynamic behind the Nazi Third Reich was not purely or even primarily political; it was supernatural. And so, I do believe that we're looking at a supernatural battle between good and evil, between the forces of God and Satan.
 
 [01:46:12] Art Bell:  
-Well, I certainly feel we have to depend on God's help through all this, but I am also a believer in the fact that you know that old saying that Mom said: God helps those who help themselves. And so we've got to be alert.
+Well, I certainly feel we ought to depend on God's help through all this, but I am also a believer in the fact that you know that old saying that Mom said: God helps those who help themselves. And so we've got to be alert.
 
 [01:46:26] Don McAlvany:  
 I think Christians. I'm a Christian. Okay, no apologies for that. Most of the Christians I know are bloody idiots. Okay, they some some understand the Bible. A lot don't. The Christian Church in America is fat, dumb, and lazy, apathetic, complacent, and ruined by 50 years of prosperity since the end of World War II. And that describes the average American.

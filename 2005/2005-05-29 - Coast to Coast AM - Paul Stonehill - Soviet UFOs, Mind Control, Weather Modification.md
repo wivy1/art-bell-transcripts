@@ -120,7 +120,7 @@ One of those bright ones.
 Yeah, and of course I'd like to reiterate my prediction I made of number 68 about this is a bad thing to do on your New Year's Eve program.
 
 [00:28:12] Art Bell:  
-Yes, I join you in that view. Just somehow or another, maybe I've read too much science fiction, but doggone it, always after something like this, then the scientists, you know, everybody's going, oh, oh, and then some guy over in the corner is doing a little calculation. Wait a minute, Manhattan.
+Yes, I join you in that view. Just somehow or another, maybe I've read too much science fiction, but doggone it, always after something like this, then the scientists, you know, everybody's going, oh, oh, and then some guy over in the corner is doing a little calculation. Wait a minute. Look, Manhattan!
 
 [00:28:32] Caller 2 (Blair):  
 Well, yeah, there's some folks that believe it's by design, a part of the electrical circuitry of our solar system, like a nerve synapse. And energetically, it could be devastating. It's like a resonance or bouncing ball effect. Besides fires, there could be financial disruptions, various diseases. I don't mean to be doom and gloom, but come on, folks, let's not shoot first and ask questions later.
@@ -426,7 +426,13 @@ Well, Colm Kelleher reported quite extensively on this phenomenon, and you know 
 Huh.
 
 [00:41:41] Art Bell:  
-These black triangles actually haunt the interstates, and if it really was U.S. experimental military stuff that they didn't want seen, the last place they'd fly them would be over the interstates of this country to be seen by everybody, and you know, so that none of this makes any sense at all. I give it a fifty-fifty probability that it's U.S. experimental secret aircraft, but-
+These black triangles actually haunt the interstates, and if it really was U.S. experimental military stuff that they didn't want seen, the last damn place they'd fly them would be over the interstates of this country
+
+[00:41:56] Caller 10 (Terry):  
+Right.
+
+[00:41:56] Art Bell:  
+To be seen by everybody, and you know, so that none of this makes any sense at all. I give it a fifty-fifty probability that it's U.S. experimental secret aircraft, but-
 
 [00:42:08] Caller 10 (Terry):  
 I was near Shaw Air Force Base.
@@ -711,10 +717,10 @@ No, UFO USSR. That was my first book.
 They should have put that down here. UFO USSR.
 
 [01:19:09] Paul Stonehill:  
-Yes. Thank you. And now you know. I'll let people know maybe later again, but now you can ask me whatever you want because I just wanted to. I want to let you know that there is so much information. Military reports, intelligence reports, Soviet space, Soviet cosmonaut reports about
+Yes. Thank you. And now you know. I'll let people know maybe later again, but now you can ask me whatever you want because I just wanted to. I want to let you know that there is so much information. Military reports, intelligence reports, Soviet space, Soviet cosmonaut reports about UFOs.
 
 [01:19:29] Art Bell:  
-Based on what little I know of Tunguska, it's so interesting. None of it, none of it adds up to a meteorite, which would normally be nickel and iron and some other things, and it certainly wouldn't produce, it would not produce magnetic disturbances. I would not think normally. It certainly would not produce radiation, like mutations of humans and plants and animals.
+But based on what little I know of Tunguska, it's so interesting. None of it, none of it adds up to a meteorite, which would normally be nickel and iron and some other things, and it certainly wouldn't produce, it would not produce magnetic disturbances. I would not think normally. It certainly would not produce radiation, like mutations of humans and plants and animals.
 
 [01:19:55] Paul Stonehill:  
 Art, absolutely.

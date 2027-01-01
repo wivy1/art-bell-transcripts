@@ -187,7 +187,7 @@ Well, yes. But we've also seen a UFO in 1977 right over us. We were sleeping out
 Well, in some ways, that really honestly doesn't compare to raining rocks. Three days of raining rocks. I'm going to have to think about this. That's the first report I've ever heard of that. I'm Art Bell.
 
 [00:21:24] Art Bell:  
-Good morning everybody. I'm Art Bell and it's open lines absolutely open lines except for that one entity attack line all night long Friday night Saturday morning and now our first plunge to attack line. Only those attacked physically by entities may call this line. And on that line, you are on the air. Good morning.
+Good morning everybody. I'm Art Bell and it's open lines absolutely open lines except for that one entity attack line all night long Friday night Saturday morning and now our first plunge to the entity attack line. Only those attacked physically by entities may call this line. And on that line, you are on the air. Good morning.
 
 [00:21:55] Caller 2:  
 Good morning, Mr. Bell.
@@ -229,10 +229,16 @@ Well, that's what the brain does. It tries to protect itself. So, sure, you actu
 Yeah, but one morning, it was probably about four o'clock in the morning. I knew I was very sick at the time, going on probably you know probably third or fourth without any sleep. Without any sleep, and I was lying in bed and I saw, well, since I've only listened to your show for a little bit, but I guess it would be described as a shadow person, a dark entity came into my room. I used to see this dark entity quite a bit. Would sit in a chair and watch me.
 
 [00:23:46] Art Bell:  
-Oh, oh, you saw it. You saw it full on. Oh, see, a lot of these so-called shadow people are just seen, you know, from the corner of the eye. But you saw this full on sitting there.
+Oh, oh, you saw it. You saw it full on.
+
+[00:23:49] Caller 2:  
+Oh, absolutely.
+
+[00:23:51] Art Bell:  
+See, a lot of these so-called shadow people are just seen, you know, from the corner of the eye. But you saw this full on sitting there.
 
 [00:23:57] Caller 2:  
-Well, I mean, I saw it full on. I don't know if it's a shadow person. I don't know what I saw.
+Well, I mean, I saw it full on. I don't know if it's a shadow person. I don't know what I saw. He'd sit in a chair and watch me.
 
 [00:24:03] Art Bell:  
 Well, was it somewhere between solid and some degree of translucence? Was it solid black? What?
@@ -1162,7 +1168,7 @@ And I did, so they all started praying for me, and it's gotten better. But I sti
 But they did.
 
 [01:05:32] Caller 11:  
-Oh yeah.
+Oh yeah. For years.
 
 [01:05:32] Art Bell:  
 How bad? How bad did? What was the worst of it?
@@ -1390,7 +1396,13 @@ I was pressed into my bed.
 You mean a scream? A scream turned into a- nothing more than a gurgle?
 
 [01:12:24] Caller 12:  
-I could- I couldn't even get a breath out. It was so intense, and I couldn't believe this was happening to me. Instantly, like the last caller who said that he prayed to Jesus and he tried to get something, nothing happened. Well, that wasn't the case for me. I prayed to Jesus and I prayed to the Lord and I asked them to cast whatever it was out of my room, and it took no longer than ten. It felt like an hour, and it smelled. It smelled really bad. Like rotten eggs.
+I could- I couldn't even get a breath out. It was so intense, and I couldn't believe this was happening to me. Instantly, like the last caller who said that he prayed to Jesus and he tried to get something, nothing happened. Well, that wasn't the case for me. I prayed to Jesus and I prayed to the Lord and I asked them to cast whatever it was out of my room, and it took no longer than ten. It felt like an hour.
+
+[01:12:51] Art Bell:  
+And it smelled- it smelled really bad.
+
+[01:12:53] Caller 12:  
+Like rotten eggs. Like rotten eggs.
 
 [01:12:53] Art Bell:  
 Like rotten eggs. Okay, well, we're going to dub that one the Mister Hinky Monster. It hovered over him, and it was foul. That's actually scary stuff, you know. I mean, it's really scary stuff. What are these things? What are these things? West of the Rockies, you're on the air. Hello.
@@ -2731,10 +2743,10 @@ And I ran. I wouldn't look to the right. I ran. My bedroom was to the left, and 
 Yes.
 
 [02:08:53] Caller 24 (David):  
-And there seemed there was a pause. Something grabbed me by the neck, jerked me straight up.
+And there seemed there was a pause. Something grabbed me by the neck, jerked me straight up in the bed.
 
 [02:08:59] Art Bell:  
-Oh yes,
+Oh my. Yes?
 
 [02:09:00] Caller 24 (David):  
 It wasn't choking me, and there was no pressure or anything like that. But it physically pulled me straight up in the bed, and I couldn't scream because I was too scared, not because I was choking. And when I finally let go, it was one of those blood curdling. You know, when a male is really scared, it's very different when they scream than a female.
@@ -3298,7 +3310,7 @@ And she said, "Just please open the door. We're on our way down." So when they g
 And they had both seen this then.
 
 [02:32:29] Caller 29 (Connie):  
-Also, my sister didn't, but only he did. And he it was coming up the stairs towards him, and she asked him. She goes, I said, what was that thing I just seen? She goes, wait a minute, don't say nothing, because she wanted to verify it. So she you know asked him what he saw, and then he got quiet, where I couldn't hear it, and then she asked me what I saw, and she just almost literally fainted. She said, Oh my God, because they were
+Also, my sister didn't, but only he did. And he it was coming up the stairs towards him, and she asked him. She goes, I said, what was that thing I just seen? She goes, wait a minute, don't say nothing, because she wanted to verify it. So she you know asked him what he saw, and then he got quiet, where I couldn't hear it, and then she asked me what I saw, and she just almost literally fainted. She said, Oh my God, because when they were upstairs-
 
 [02:32:58] Art Bell:  
 Separate parts of the house, both saw the same thing. She sat there and realized it was the truth.

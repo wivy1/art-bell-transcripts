@@ -11,10 +11,10 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 I wonder which seven horses he's singing about. Seven horses seem to be on the mark. Wonder if they'd be night riders. Good morning, everybody. Coming up in a moment, Stanton Friedman. Actually, Doctor Stanton Friedman, nuclear physicist, born in New Jersey, July 29, 1934, named valedictorian of his 1951 Linden, New Jersey high school class. You know that figures, and spent 2 years at Rutgers University in New Brunswick, New Jersey, before switching to the University of Chicago in '53. Received his B.S. and M.S. degrees in physics from U.C. in 1955 and '56, where Carl Sagan was a classmate. He worked for 14 years as a nuclear physicist for such companies as GE, General Motors, Westinghouse, TRW, Aerojet General Nucleonics, McDonnell Douglas, on such advanced, highly classified, eventually canceled projects as nuclear aircraft, fission, and fusion rockets, and nuclear power plants for space. Since 1967, he's lectured on the topic, "Flying Saucers Are Real," at more than 600 colleges and over 100 professional groups in 50 states, nine Canadian provinces, England, Italy, Germany, Holland, France, Finland, Brazil, Australia, Korea, Mexico, Turkey, Argentina, and Israel. Published more than 70 papers on UFOs, besides his dozens of conventional articles, has appeared on hundreds of radio and TV shows. They include the TNT Larry King UFO special in October 1st, out in the middle of nowhere. Remember that one? '94. Nightline, Sally Jessy Raphael, Unsolved Mysteries, Entertainment Tonight, Leeza, Sightings, and you know, just on and on. All of them. Stan is the original civilian investigator of the Roswell incident, who co-authored Crash at Corona, and instigated the Unsolved Mysteries Roswell program. Was heavily involved in both the '79 documentary UFOs Are Real, and the '93 and '96 videos, Flying Saucers Are Real. His new interactive CD-ROM UFOs: The Real Story was published in 1996. Top Secret/MAJIC, Marlowe and Company, New York, 1996, his explosive book about the Majestic 12 group, established in 1947 by President Truman to deal with crashed saucers, includes classified documents never before published. It's already in its sixth printing, so that would be the shadow of the shadow government, eh? Stan anchored the affirmative team in October of 1995 debate at Oxford University. This House believes that intelligent alien life has visited planet Earth, garnering 60%. That's pretty good, of the member vote. Now I know Stan would really like to debate one of my other guests. That would be Seth Shostak of SETI, and he calls it a "Silly Effort To Investigate". So we're going to talk with Stan about all of this and a new discovery. I've got a breaking news story from Reuters, which we will ask Stan a little bit about, and so much more as the night progresses, which it is about to do. Well, first of all, I would like to welcome Stanton Friedman to the program. Stanton, welcome. Good to hear you again.
 
 [00:08:46] Stanton T. Friedman:  
-Glad to be back again.
+Glad to be back again, Art.
 
 [00:08:47] Art Bell:  
-Are you? You are, as usual, probably at home, way up north in New Brunswick, Canada. That's now that's four time zones away or something.
+You are, as usual, probably at home, way up north in New Brunswick, Canada. That's now that's four time zones away or something, isn't it?
 
 [00:08:56] Stanton T. Friedman:  
 That's four time zones indeed. And your music at the beginning just couldn't help but wake me up at three o'clock in the morning.
@@ -239,7 +239,13 @@ We show overwhelming evidence. Proof is appropriate when you're doing something 
 Right.
 
 [00:28:02] Stanton T. Friedman:  
-But when you're dealing with behavior involving intelligence and where you can't control much of anything, you have to apply the scientific method. But it's in a different set of circumstances. There are four kinds of science, Art. The first is the reproducible nice experiment that people love to have because you publish it, somebody else can do the same thing, everybody's happy. Sometimes it doesn't work out, and then they're not so happy. Right. The second kind is where you can't control, but you can predict an eclipse, for example. I mean, I can tell you, look. Sometimes the moon comes between the Earth and the Sun, and you say, "Tomorrow morning at ten o'clock, I want you to prove it to me." And I say, "I can't control the motion of any of those bodies."
+But when you're dealing with behavior involving intelligence and where you can't control much of anything, you have to apply the scientific method. But it's in a different set of circumstances. There are four kinds of science, Art. The first is the reproducible nice experiment that people love to have because you publish it, somebody else can do the same thing, everybody's happy. Sometimes it doesn't work out, and then they're not so happy. But
+
+[00:28:30] Art Bell:  
+Right.
+
+[00:28:31] Stanton T. Friedman:  
+the second kind is where you can't control, but you can predict an eclipse, for example. I mean, I can tell you, look. Sometimes the moon comes between the Earth and the Sun, and you say, "Tomorrow morning at ten o'clock, I want you to prove it to me." And I say, "I can't control the motion of any of those bodies."
 
 [00:28:49] Art Bell:  
 Right.
@@ -502,11 +508,11 @@ Yeah, and land,
 [00:39:34] Art Bell:  
 And land, and reportedly crash and all kinds of things,
 
-[00:39:39] Stanton T. Friedman:  
-Pick up specimens once in a while.
+[00:39:38] Stanton T. Friedman:  
+Yeah. Pick up specimens once in a while. Yeah.
 
 [00:39:42] Art Bell:  
-Yeah, yeah. I just explain to me, what you think their motivation could be with regard to their behavior. Now I know that obviously you can say, "well, we don't think alike, so I can't possibly understand that." But take your best shot at what their motivation might be for what we have observed.
+Yeah. I just explain to me, what you think their motivation could be with regard to their behavior. Now I know that obviously you can say, "well, we don't think alike, so I can't possibly understand that." But take your best shot at what their motivation might be for what we have observed.
 
 [00:39:59] Stanton T. Friedman:  
 Okay. My view is that a there may be many different reasons for coming here. I have one paper that has 26 listed. Silly ones like their graduate students doing their thesis work on the development of a primitive society. Their broadcasters are the weekly show, idiocy, and the boondocks.
@@ -881,7 +887,13 @@ Well, it's funny. I knew one of the astronauts, Bill Anders. I'll use his name. 
 Yes, sir.
 
 [01:05:38] Stanton T. Friedman:  
-We both had been involved in nuclear reactor development, and we met at a. We got together again at a meeting the American Nuclear Society in San Diego way back, still in the '60s, and we each chaired a session, different ones, and we got to talking, and we spent two hours talking about flying saucers. And I mentioned that there were rumors about the astronauts having had sightings, which came out later in the Condon report. Right. And Bill answered in such a way that I felt he was sort of being evasive. Well, he didn't think there was anything that couldn't be explained, but he-it was all a one-way street. He bought copies of all the stuff I happened because I was going to do something else on the trip. Everything I had about UFOs, he bought copies of. And I have an associate. Well, we've had him on the show, Dr. Robert Wood.
+We both had been involved in nuclear reactor development, and we met at a. We got together again at a meeting the American Nuclear Society in San Diego way back, still in the '60s, and we each chaired a session, different ones, and we got to talking, and we spent two hours talking about flying saucers. And I mentioned that there were rumors about the astronauts having had sightings, which came out later in the Condon report.
+
+[01:06:06] Art Bell:  
+Right.
+
+[01:06:07] Stanton T. Friedman:  
+And Bill answered in such a way that I felt he was sort of being evasive. Well, he didn't think there was anything that couldn't be explained, but he-it was all a one-way street. He bought copies of all the stuff I happened because I was going to do something else on the trip. Everything I had about UFOs, he bought copies of. And I have an associate. Well, we've had him on the show, Dr. Robert Wood.
 
 [01:06:32] Art Bell:  
 Sure.
