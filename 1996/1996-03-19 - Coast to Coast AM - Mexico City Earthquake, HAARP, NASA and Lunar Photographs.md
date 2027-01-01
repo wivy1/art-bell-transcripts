@@ -1966,19 +1966,7 @@ Yeah.
 Okay. That's what I was kind of debating on throwing around. I know that I'm going to. I'm weighing towards the Republican side, but I just don't know quite about Dole yet. You know, I haven't heard enough on him other than what he's done in the Senate and stuff like that.
 
 [01:55:43] Art Bell:  
-So, well, that makes two of us. The campaign will tell us. Now, here's another very good question for you. I believe Bob Dole avoided debates toward the latter part of the primaries for many good reasons. One, he did not need to debate. People were generally afraid of Pat Buchanan. The others were beginning to stumble, and his numbers continually were growing. He was really the beneficiary, in my opinion, of the fact that people were afraid of Pat Buchanan. So he's going to be the nominee.
-
-[01:56:29] Caller 30:  
-He's definitely going to be the nominee.
-
-[01:56:31] Art Bell:  
-But what happens when he's got to debate Clinton? Does he refuse to debate? If he does, Clinton will shred him for it. If he debates Bill Clinton, he may get shredded. He is not a good debater. Bob Dole is not a good debater. He's best when he's being interviewed, for example, on Meet the Press, and you can hear his wit and his humor. He's got a lot of wit and humor, but somehow he does not translate that into a debate. And so I don't. I think if I was Bob Dole's advi, I don't know what I'd advise him. Practice debating. How do you go after Bill Clinton? The character, character issue.
-
-[01:57:27] Caller 30:  
-I suppose.
-
-[01:57:29] Art Bell:  
-I don't know. I'm kind of in my own mind, slowly beginning to put together how the Dole campaign should be run. Not that I'm running it, mind you, but if you're going to go, if you're Dole and you're going to go after Clinton, how do you do it? Do you debate him? Well, I think you do so at your own risk. That's what I think. East of the Rockies, you're on the air.
+So, well, that makes two of us. The campaign will tell us. Now, here's another very good question for you. I believe Bob Dole avoided debates toward the latter part of the primaries for many good reasons. One, he did not need to debate. People were generally afraid of Pat Buchanan. The others were beginning to stumble, and his numbers continually were growing. He was really the beneficiary, in my opinion, of the fact that people were afraid of Pat Buchanan. So he's going to be the nominee. He's definitely going to be the nominee. But what happens when he's got to debate Clinton? Does he refuse to debate? If he does, Clinton will shred him for it. If he debates Bill Clinton, he may get shredded. He is not a good debater. Bob Dole is not a good debater. He's best when he's being interviewed, for example, on Meet the Press, and you can hear his wit and his humor. He's got a lot of wit and humor, but somehow he does not translate that into a debate. And so I don't. I think if I was Bob Dole's advi, I don't know what I'd advise him. Practice debating. How do you go after Bill Clinton? The character, character issue, I suppose. I don't know. I'm kind of in my own mind, slowly beginning to put together how the Dole campaign should be run. Not that I'm running it, mind you, but if you're going to go, if you're Dole and you're going to go after Clinton, how do you do it? Do you debate him? Well, I think you do so at your own risk. That's what I think. East of the Rockies, you're on the air.
 
 [01:58:15] Caller 31 (Leonard):  
 Good morning, Mr. Bell.

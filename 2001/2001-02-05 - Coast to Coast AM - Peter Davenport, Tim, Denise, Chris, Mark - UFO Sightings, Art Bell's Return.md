@@ -716,7 +716,7 @@ So I said, "You come right back there. I'm right over the overpass at the pizza 
 Well, you just described what you saw, Denise. What do you think you saw?
 
 [01:17:46] Denise:  
-I know what I saw. I saw a spacecraft. It was like nothing that I had ever seen before. It had no exhaust, it had no propellers, it had no wings, it had no- energy coming out of the back of it. It was something like I had never seen before, and nothing can take off from a dead... hanging in the air, because you can't even see it go.
+I know what I saw. I saw a spacecraft. It was like nothing that I had ever seen before. It had no exhaust, it had no propellers, it had no wings, it had no- The energy coming out of the back of it was something like I had never seen before, and nothing can take off from a dead... hanging in the air, because you can't even see it go.
 
 [01:18:11] Art Bell:  
 And both of you would say there's no way on God's green earth it could have been a Halloween prank by anybody.

@@ -536,10 +536,10 @@ Well, it was quite a story. We could spend a lot of time telling all the details
 Everything is ironic these days, isn't it?
 
 [00:54:30] Eugene Mallove:  
-Yeah, that's the honest truth. Basically, doctors Pons and Fleischmann. Pons was the head of the chemistry department at the University of Utah. Martin Fleischmann was a professor from University of Southampton in England, world famous electrochemist. They basically said, "Look, at this press conference held at the University of Utah, we have a cell that includes water, a special kind of water called heavy water."
+Yeah, that's the honest truth. Basically, doctors Pons and Fleischmann. Pons was the head of the chemistry department at the University of Utah. Martin Fleischmann was a professor from University of Southampton in England, world famous electrochemist. They basically said, "Look, at this press conference held at the University of Utah, we have a cell that includes water, a special kind of water called heavy water." It's in all water.
 
 [00:55:06] George Noory:  
-It's not the kind I'm drinking out of a bottle or anything like that.
+Not the kind I'm drinking out of a bottle or anything like that.
 
 [00:55:09] Eugene Mallove:  
 No, it was a special kind of cell that they were using, like a thermos cell, actually transparent, and this heavy water in it with a little salt, so to speak. And they had two pieces of metal, one palladium and the other platinum, and they ran a current through it. They measured very carefully the current because that's what electrochemists do. It splits the water, and certain interesting reactions were happening in the palladium. But the bottom line-that is, one of the electrodes in the system-they said they had studied this system very carefully over a number of years. They self-funded their research, paid about $100,000 to do that of their own money, and they said, you know, we're getting more energy out than we're putting in by the electricity.

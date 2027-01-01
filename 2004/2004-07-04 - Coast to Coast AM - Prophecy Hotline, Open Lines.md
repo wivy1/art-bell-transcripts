@@ -982,7 +982,13 @@ Go towards the light. That's where the transformation happens.
 Are you absolutely certain about that?
 
 [01:03:44] Caller 12:  
-Oh, I'm absolutely certain. That's angel's word. Angel's word. Pass through the veil.
+Oh, I'm absolutely certain. That's- Pass through the veil.
+
+[01:03:45] Art Bell:  
+Angel's word?
+
+[01:03:47] Caller 12:  
+Angel's word. Pass through the veil.
 
 [01:03:49] Art Bell:  
 All right. I had to know. I've been asking myself that ever since John Lear. So there you have it officially. Even though John says - he quotes Whitley, I think, as saying, "No, it's the dark." The angel says, "No, it's the light."

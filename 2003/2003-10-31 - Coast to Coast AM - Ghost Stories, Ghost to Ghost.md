@@ -1789,7 +1789,7 @@ I want to see what's going on here.
 Sure.
 
 [01:30:05] Caller 14 (Bill):  
-Well, there's nothing wrong with it, and it kept doing it till about four thirty in the morning. One time we had an aide, brand new aide, come in, and the elevator at 1 o'clock by the stroke of the hour, moving up and down. She sees what's going on. She says, "Someone coming up to the floor." Says, "No, that's George."
+Well, there's nothing wrong with it, and it kept doing it till about four thirty in the morning. One time we had an aide, brand new aide, come in, and the elevator at 1 o'clock by the stroke of the hour, moving up and down. She says, "What's going on?" She says, "Someone coming up to the floor?" Says, "No, that's George."
 
 [01:30:25] Art Bell:  
 By now you're the one.

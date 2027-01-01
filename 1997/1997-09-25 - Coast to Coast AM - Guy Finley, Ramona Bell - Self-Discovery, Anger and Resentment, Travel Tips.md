@@ -832,7 +832,7 @@ Yes, you are. And let me read you a couple of faxes that have come in, and you c
 All right.
 
 [01:00:02] Art Bell:  
-This goes back to something we first said, Guy. Art, the killing of a rapist is not only revenge. It is necessary to eliminate individuals who have no respect for the lives of other people. True justice, in my opinion, is for the rapist or whatever to be killed at the hand of the intended victim at the time of the attack. Rational anger is an evolutionary survival factor necessary for the continued development of the species. Call it dynamic evolution. Your guest seems to be promoting the same kind of thinking that says that the criminals are considered the victims. That's from Bob in Moxee, Washington.
+This goes back to something we first said. "Hi, Art. The killing of a rapist is not only revenge. It is necessary to eliminate individuals who have no respect for the lives of other people. True justice, in my opinion, is for the rapist or whatever to be killed at the hand of the intended victim at the time of the attack. Rational anger is an evolutionary survival factor necessary for the continued development of the species. Call it dynamic evolution. Your guest seems to be promoting the same kind of thinking that says that the criminals are considered the victims." That's from Bob in Moxee, Washington.
 
 [01:00:44] Guy Finley:  
 Yes. Now, shall I respond?

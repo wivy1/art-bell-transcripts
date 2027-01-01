@@ -287,7 +287,7 @@ Now, so I don't, I, you know, that you gave me an instance. I don't know if that
 Well, that was the top ten oil, top ten oil. Like I said, go to New York Times, 2004. I can, you know, dig up the article for you here again. This is all on the site, so people can confirm all this stuff for themselves. I don't ask them to take my word or anything. Top ten oil groups spent $8 billion combined on exploration. They only led to commercial discoveries with a net value of slightly less than $4 billion.
 
 [00:28:17] Art Bell:  
-No company is going to do that very long.
+No company is going to do that very long. They'll simply stop looking.
 
 [00:28:20] Matt Savinar:  
 And I've got articles linked up on today's news page that they're not able to replace their reserves, so they're finding they're not finding enough to replace what they're selling to us.

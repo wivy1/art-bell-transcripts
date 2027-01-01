@@ -1379,7 +1379,13 @@ I suppose so. And I guess if you buy part A, you got to buy part B. They wouldn'
 Well, to connect the dots for me, when I went into the Central Intelligence Agency during the Vietnam War, one of the things I found out in my training-of course, I didn't sit there and tell them that you know I was a previously an abductee or anything like that-but one of the things I noticed about our training and the things that we did in the company was we did two things primarily. One is to we lied and we lied consistently about everything.
 
 [01:27:36] Art Bell:  
-And so you began on the right lying foot, and you didn't tell them about your abduction experience. Now, see, when you apply to the CIA, it's bad form to do that.
+And so you began on the right lying foot, and you didn't tell them about your abduction experience.
+
+[01:27:41] Derrel Sims:  
+I sure didn't.
+
+[01:27:42] Art Bell:  
+Now, see, when you apply to the CIA, it's bad form to do that.
 
 [01:27:44] Derrel Sims:  
 Would not be hired probably or taken into the company under that range. So I found out that the based on our training, everything we were doing, the entities had been doing the same thing in my life and in the lives of other people, doing the same thing. To me, it looked like an intelligence project.

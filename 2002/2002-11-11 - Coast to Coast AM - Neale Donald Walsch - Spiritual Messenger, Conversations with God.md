@@ -436,7 +436,7 @@ And it's raining here. Oh.
 Yeah.
 
 [00:44:20] Caller 6 (Michael):  
-Anyway, what I wanted to tell you is I had a couple of weird things happen to me when I was in the military in 1970. One of them concerned the UFOs, but I'll get to the first little story right first. I was at Fort Polk in 1970, going through training, and we'd just about finished our training. Everybody, you know, was just about headed for Vietnam. They took us at 3 o'clock in the morning out in the woods with all half sleep, and they had us sit on these bleachers, and they had a podium there, you know, with the sergeants, some officers, and they was telling us don't trust, you know, anything you see or hear.
+Anyway, what I wanted to tell you is I had a couple of weird things happen to me when I was in the military in 1970. One of them concerned the UFO, but I'll get to the first little story right first. I was at Fort Polk in 1970, going through training, and we'd just about finished our training. Everybody, you know, was just about headed for Vietnam. They took us at 3 o'clock in the morning out in the woods with all half sleep, and they had us sit on these bleachers, and they had a podium there, you know, with the sergeants, some officers, and they was telling us don't trust, you know, anything you see or hear.
 
 And they had a North Vietnamese soldier come out in the middle there, you know, between the bleachers, and was talking and stuff. And the sergeant walked up to him, waved his hand to him, and he disappeared.
 
