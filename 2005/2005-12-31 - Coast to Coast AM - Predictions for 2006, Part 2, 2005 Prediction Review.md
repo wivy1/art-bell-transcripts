@@ -161,7 +161,7 @@ A spaceship that can travel the whole universe.
 And uses what impulse?
 
 [00:11:27] Caller 3:  
-It uses electrical impulse, and its electrical impulses come from the Earth. It's natural, and you don't need any moving parts. But that's how the spaceships work.
+It uses electrical impulse, and its electrical impulses come from the Earth. It's natural, and you don't need many moving parts. But that's how the spaceships work.
 
 [00:11:43] Art Bell:  
 Got it. All right. So NASA essentially locks on to what he feels ETs are using some kind of electrical impulse drive. Got it down number 69. And west of the Rockies, you're on the air.

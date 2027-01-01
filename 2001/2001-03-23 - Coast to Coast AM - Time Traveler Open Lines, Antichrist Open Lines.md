@@ -406,7 +406,7 @@ Well, I guess we could be thankful for that.
 Yeah. Well, I was just wondering if anyone else has experienced this. You know.
 
 [00:36:44] Art Bell:  
-Boy, sure never have. I mean, you never know what's going to be out there in terms of people who have experienced many glowing clouds. We'll ask.
+Boy, sure never have. I mean, you never know what's going to be out there in terms of people who have experienced mini glowing clouds. We'll ask.
 
 [00:36:53] Caller 4:  
 And that's not all of it either. They also come through the wall.
