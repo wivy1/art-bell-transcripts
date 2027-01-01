@@ -1027,7 +1027,7 @@ Which has been an expensive and devastating event for him. And the last one, the
 Oh, that's-
 
 [01:27:44] John Altshuler:  
-And they had seen the coyotes, and you see him come up and then stop, and not go any closer. Why? I don't know. But that's been an observation by folks who told me about it, and I think he's really honest. I think he knows. Don't the man's been doing quite well.
+And they had seen the coyotes, and you see him come up and then stop, and not go any closer. Why? I don't know. But that's been an observation by folks who told me about it, and I think he's really honest. I think he knows - knows the ranchers [inaudible] quite well.
 
 [01:28:01] Art Bell:  
 Well, that's really bizarre and deserves more investigation. No question about that. Good evening on the first-time caller line. You're on the air with Dr. Altshuler.

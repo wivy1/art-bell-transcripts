@@ -3673,7 +3673,7 @@ In a passive takeover.
 Wants U.S. South. Boy, I'll tell you that'll be something. All right, all right. So you believe Castro will die? You believe the parties taking over will align themselves with Mexico and then demand some U.S. territory as theirs?
 
 [02:26:47] Caller 65:  
-Well, I don't know whether you could say demand. They'll just declare they have enough people there. They'll just declare that it is theirs. I have enough people in place, and there, they'll just say, "Hey, you're part of us now."
+Well, I don't know whether you could say demand. They'll just declare they have enough people there. They'll just declare that it is theirs. They have enough people in place, and there, they'll just say, "Hey, you're part of us now."
 
 [02:27:04] Art Bell:  
 All right, sir.

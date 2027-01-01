@@ -3170,7 +3170,7 @@ The commercial sectors are working. That's an excellent book. There's another ol
 Future of Energy?
 
 [03:19:30] David Adair:  
-Yeah, the future of energy, and in that book, it was printed way back in 1971, but they may have a copy of it. But excuse me, it's printed 73, and the date is significant because about third way through that book, guess what, Art? He got a diagram of my engine.
+Yeah, the future of energy, and in that book, it was printed way back in 1971, but they may have a copy of it. But excuse me, it's printed 73, and the date is significant because about third way through that book, guess what, Art? They got a diagram of my engine.
 
 [03:19:47] Art Bell:  
 Really?

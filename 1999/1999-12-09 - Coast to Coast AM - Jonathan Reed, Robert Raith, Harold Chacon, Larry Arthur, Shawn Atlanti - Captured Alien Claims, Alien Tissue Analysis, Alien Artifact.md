@@ -1372,7 +1372,7 @@ Now, so we have two different colors of the alien here, and it changed, you know
 That's right.
 
 [01:46:28] Shawn Atlanti:  
-So, and when you switch to the garage, then I saw the examination. So you see the alien laying on the floor, and he, you know, he, you know, you see him open the mouth and he moves the neck.
+So, and when you switch to the garage, then I- you saw the examination. So you see the alien laying on the floor, and he, you know, he, you know, you see him open the mouth and he moves the neck.
 
 [01:46:42] Art Bell:  
 That's right.

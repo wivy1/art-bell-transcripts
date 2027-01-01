@@ -290,7 +290,7 @@ No, no.
 Well, now see that right there is something interesting. You've never officially been in jail.
 
 [00:18:46] Amarillo Slim:  
-That's right. I've got a call over from the little old town over in Arkansas from the sheriff, and he said he had a, I was a big drug lord, in his jail, and he had an awful lot of money on deposit, and he wanted me to come over there and see if I couldn't find some way to beat him. So we agreed to cut it like a watermelon. You know how you cut a watermelon, don't you? I do. Right down the middle.
+That's right. I've got a call over from the little old town over in Arkansas from the sheriff, and he said he had a, well, he's a big drug lord, in his jail, and he had an awful lot of money on deposit, and he wanted me to come over there and see if I couldn't find some way to beat him. So we agreed to cut it like a watermelon. You know how you cut a watermelon, don't you? I do. Right down the middle.
 
 [00:19:11] Art Bell:  
 Well.

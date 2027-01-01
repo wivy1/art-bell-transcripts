@@ -284,7 +284,7 @@ In black.
 Did he pass on what they had said or instructed? I mean, did they say like, hey, you're not going to be talking about this?
 
 [00:11:06] Caller 1 (Thomas):  
-Give me, Art, but this story is all secondhand, and so I'm just trying to relate to you what I heard about what happened, the pilot apparently has taken another about a half a dozen more shots of the craft, and he has him in his possession.
+Give me, Art, but this story is all secondhand, and so I'm just trying to relate to you what I heard about what happened, the pilot apparently has taken another about a half a dozen more shots of the craft, and he has 'em in his possession.
 
 [00:11:26] Art Bell:  
 How close is this to Sedona proper? Any idea?
