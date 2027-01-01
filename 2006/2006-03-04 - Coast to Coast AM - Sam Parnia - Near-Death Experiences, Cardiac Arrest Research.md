@@ -1154,7 +1154,7 @@ Got it.
 Not a very vague sort of terminology.
 
 [01:31:55] Art Bell:  
-Yes, but doctor, if you think the normal, pleasant NDE is underreported, and we both agree on that, trust me when I tell you that the hey mom, I had a near death experience and I saw the devil and I saw people screaming and I saw the most hellish vision in my whole life. Now, now you're talking about an under-reported thing, Doctor.
+Yes, but doctor, if you think the normal, pleasant NDE is underreported, and we both agree on that, trust me when I tell you that the "Hey Mom, I had a near death experience and I saw the devil and I saw people screaming and I saw the most hellish vision in my whole life." Now, now you're talking about an under-reported thing, Doctor.
 
 [01:32:22] Sam Parnia:  
 Well, the difficulty I have, I have to just point this out again: is there have been four studies carried out in cardiac arrest patients. So, in other words, when people have reached a point of death, and although obviously these are relatively small studies, nobody has come back in those groups and described these negative type of experiences.
