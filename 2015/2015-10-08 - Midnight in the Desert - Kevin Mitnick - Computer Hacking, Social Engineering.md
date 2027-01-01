@@ -98,7 +98,7 @@ That's the hotel I'm in. I'm sorry.
 That's all right. I just thought I'd let you know.
 
 [00:13:49] Kevin Mitnick:  
-Or somebody's hacking the connection. There you go. I'll speak slower. No, so so in any event, so Jobs had the idea. Hey, let's sell these at Berkeley's campus and you know make some money. And that was the actual initial funding for the Apple One board. So, kind of Apple computers started from this from dabbling in phone freaking, if you will. So it's quite an interesting story. In fact, there's going to be a new Steve Jobs movie. I think out Friday here-
+Or somebody's hacking the connection. There you go. I'll speak slower. No, so so in any event, so Jobs had the idea. Hey, let's sell these at Berkeley's campus and you know make some money. And that was the actual initial funding for the Apple One board. So, kind of Apple computers started from this from dabbling in phone phreaking, if you will. So it's quite an interesting story. In fact, there's going to be a new Steve Jobs movie. I think out Friday here-
 
 [00:14:15] Art Bell:  
 Right.

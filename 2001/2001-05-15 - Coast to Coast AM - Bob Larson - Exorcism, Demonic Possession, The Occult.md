@@ -1097,10 +1097,10 @@ This took place in Flagstaff, Arizona, in a conference. Mary was just seated in 
 Sweet lady, all right. Here is Mary.
 
 [01:30:28] Bob Larson (recording):  
-Go right there. Go right there. I confront the spirit of hate right there. I command that spirit. Face me, face me, Jesus. I don't want to run with you. You thought you'd ever, forever. Yeah, didn't you? Didn't you?
+Go right there. Go right there. I confront the spirit of hate right there. I command that spirit. Face me, face me in the name of Jesus. You thought you'd have her forever. Yeah, didn't you? Didn't you?
 
 [01:30:44] Mary (recording):  
-Yes. Yes, yes, yes! I honor.
+Yes. Yes, yes, yes! I had her!
 
 [01:30:47] Bob Larson (recording):  
 Is that how you got this? With the hatred.
@@ -1190,7 +1190,7 @@ No? We just happen to, I think, to have chosen these examples because men, the d
 Huh. Ah, okay. One more time, folks, with Mary. She's the only example of a woman we have tonight.
 
 [01:34:30] Bob Larson (recording):  
-I confront the spirit of hate right there. I command that spirit. Face me, face me under Jesus. You thought you'd have her forever, didn't you? Didn't you?
+I confront the spirit of hate right there. I command that spirit. Face me, face me in the name of Jesus. You thought you'd have her forever, didn't you? Didn't you?
 
 [01:34:46] Mary (recording):  
 Yes, yes, yes, yes, I had her.

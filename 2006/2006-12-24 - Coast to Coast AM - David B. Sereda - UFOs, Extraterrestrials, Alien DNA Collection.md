@@ -1133,10 +1133,13 @@ Yeah,
 Saucer shape, and it's not getting fired upon on a military base, and it takes off, and he develops the film, he analyzes the film and can clearly identify it as a flying saucer. He was familiar with these things because in Germany post World War II, he actually chased UFOs in his F-86 fighter jet.
 
 [02:04:30] Art Bell:  
-Of that is true. I've heard it from him.
+All of that is true. I've heard it from him.
 
-[02:04:32] Art Bell:  
-Well, here's what I know is true. Everything that happened over Los Angeles, all of that's true. It even happened over Washington D.C.
+[02:04:32] David B. Sereda:  
+Well, here's what's-
+
+[02:04:33] Art Bell:  
+So I know it's true. Everything that happened over Los Angeles, all of that's true. It even happened over Washington D.C.
 
 [02:04:39] David B. Sereda:  
 Right now, now here's what's interesting about Edwards Air Force Base is they're not encountering enemy enemy fire. They're not we're not firing on these things. So why the question is what did Cooper see? Did he see a reverse engineered craft that was being tested at the base? And does that mean that we really do have this technology? Referring to the last email you just got, and that the government is withholding it. I mean, if we've reverse engineered the ET craft with zero point energy and anti-gravity, then yes, we do have the technology to save the planet, and we are withholding it. And then you go from Cooper from '58 to my sighting at Berkeley in 1968, another decade later, near the Lawrence Berkeley National Lab, once again, there were no military craft in the air for a full 20 minutes. I watched this saucer with 50 people on the street pounding on the neighbors' doors. Everyone was looking at it, and then in 20 minutes, it went invisible right in front of our eyes.
