@@ -79,16 +79,16 @@ I don't have a problem with that because it seems that Japan is the most protect
 For the moment.
 
 [00:27:57] Caller 1 (Tony):  
-Well,
+Well, yeah.
 
 [00:27:57] Art Bell:  
-Yeah, no, and I really mean that for the moment. China is going to make minced meat out. I guarantee you, sir, China will do to Japan in a bigger way and a more damaging way what Japan has done to us. Guaranteed.
+For the mo- No, and I really mean that for the moment. China is going to make mincemeat out of- I guarantee you, sir, China will do to Japan in a bigger way and a more damaging way what Japan has done to us. Guaranteed.
 
 [00:28:12] Caller 1 (Tony):  
-You think we should be more open and in the same way that China is open?
+So you- You think we should be more open and in the same way that China is open?
 
 [00:28:16] Art Bell:  
-No, no. I think that we should act in a protectionist way, and here's where my position delineates from Pat's. I want us to act in a protectionist way in order to force markets open, their markets, Japan has been screwing with us for years, and I thought the president was going to get tough and really do something about it, and he wimped out.
+No. No, no. I think that we should act in a protectionist way, and here's where my position delineates from Pat's. I want us to act in a protectionist way in order to force markets open, their markets, Japan has been screwing with us for years, and I thought the president was going to get tough and really do something about it, and he wimped out.
 
 [00:28:42] Caller 1 (Tony):  
 Right.
@@ -635,7 +635,7 @@ It's off.
 No, it's not.
 
 [01:17:26] Caller 9:  
-Actually, it is. My TV's on. No, that's off.
+Actually, it is. My TV's on. Now that's off.
 
 [01:17:29] Art Bell:  
 Okay, good. Where are you?
@@ -866,10 +866,10 @@ I don't think it's going to end. I think you appreciate the psychological advant
 Oh.
 
 [01:22:52] Caller 10 (Elizabeth):  
-But I'd like to have you respond to that. I mean, what do you think? What do you think we're going?
+But I mean, I'd like to have you respond to that. I mean, what do you think? What do you think we're going-
 
 [01:22:56] Art Bell:  
-Well, I think yes, they would deal with it
+Well, I think yes, they would deal with it, uh-
 
 [01:22:58] Caller 10 (Elizabeth):  
 Pragmatically.
@@ -1217,7 +1217,7 @@ I know. I know, and-
 Can't stand it.
 
 [01:34:07] Caller 14:  
-And it was quite a compliment to be flirted at. And it's too bad that we've lost that.
+And it was quite a, a compliment to be flirted at. And I- it's too bad that we've lost that.
 
 [01:34:16] Art Bell:  
 We have lost that, and that's why you and I are going to die, and leave the planet to the people who will sue each other for even staring at one another.
@@ -1948,7 +1948,7 @@ Good. You know, we got a couple things, but the comet. I keep hearing you guys t
 Right.
 
 [02:06:19] Caller 24:  
-I read a book. It's out. No, you can find it in a Catholic bookstore. It's called The Three Days of Darkness. It's written by a priest.
+I read a book. It's out now. You could find it in a Catholic bookstore. It's called The Three Days of Darkness. It's written by a priest.
 
 [02:06:28] Art Bell:  
 Yes.
@@ -2712,7 +2712,7 @@ Do the wild thing. It's 702-727-1295.
 You said something. I heard. I just thought-
 
 [02:35:26] Art Bell:  
-No, you heard incorrectly, sir.
+No, you, you, you heard incorrectly, sir.
 
 [02:35:28] Caller 34 (Alan):  
 Okay, so there's no danger to you.
@@ -2925,10 +2925,10 @@ Well, when he played the piano and they were on the table away from the piano, t
 In that case, Darwin probably should have concluded they were reacting to the vibration and not the actual sound.
 
 [02:43:43] Caller 36:  
-Well, that's what the that's what they said on the program. And then, well,
+Well, that's what the that's what they said on the program. And then-
 
 [02:43:48] Art Bell:  
-See, there you are. I knew that, and I didn't even have to watch the show.
+Well, see, there you are. I knew that, and I didn't even have to watch the show.
 
 [02:43:51] Caller 36:  
 Well, they have some other interesting stories about a factor that the body produces that may actually help AIDS patients live with the virus for the rest of their life.

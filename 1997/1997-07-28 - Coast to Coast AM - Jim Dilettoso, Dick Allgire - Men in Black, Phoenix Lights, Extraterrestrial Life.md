@@ -86,7 +86,7 @@ Oh, sure. You know what it said?
 Yes, sir.
 
 [00:27:57] Art Bell:  
-Alien toys. I'm just kidding. No, I have no idea. Thank you very much. Consider if those were the toys of alien children. Consider what the grownups might have been using. Western the Rockies, you're on the air. Hello.
+Alien toys. I'm just kidding. No, I have no idea. Thank you very much. Consider if those were the toys of alien children. Consider what the grownups might have been using. West of the Rockies, you're on the air. Hello.
 
 [00:28:13] Caller 2 (Dave):  
 Hi, Art. This is Dave from Las Vegas, Nevada.
@@ -185,10 +185,22 @@ Something interesting going to happen.
 Yes.
 
 [00:30:42] Caller 3 (Richard):  
-Father Malachi Martin's birthday was July the 23rd. Malachi Martin, Father Malachi.
+Father Mordecai Martin's birthday was July the 23rd.
+
+[00:30:45] Art Bell:  
+Malachi Martin. Well, that-
+
+[00:30:46] Caller 3 (Richard):  
+Father Malachi.
 
 [00:30:47] Art Bell:  
-That that was predictable. I think he meant something else. Yes. Yes, coincidence.
+That that was predictable. I think he meant something else.
+
+[00:30:49] Caller 3 (Richard):  
+Coincidence?
+
+[00:30:50] Art Bell:  
+Yes. Uh-huh. Yes, coincidence.
 
 [00:30:52] Caller 3 (Richard):  
 Actually, and you were your last listener wanted to know about the Holy Grail and the Ark. I'm certain Father Martin would probably know someone.
@@ -452,7 +464,7 @@ Ah, ah, ah! I guess once you get them going.
 Pardon me.
 
 [00:37:39] Art Bell:  
-I say I once you get them going. I guess.
+I say I- once you get- once you get them going, I guess.
 
 [00:37:41] Caller 6 (Karen):  
 Yeah, when you get one going, they all start.
@@ -710,13 +722,19 @@ You know, I thought that we're just about at the release or past the release dat
 Okay.
 
 [00:51:24] Art Bell:  
-So I have no updates yet, but we can certainly get one easily enough. Okay. All right.
+So I- I have no updates yet, but we can certainly get one easily enough.
+
+[00:51:29] Caller 10 (Bart):  
+Okay.
+
+[00:51:29] Art Bell:  
+All right?
 
 [00:51:30] Caller 10 (Bart):  
 Okay. Thank you very much, Art.
 
 [00:51:31] Art Bell:  
-Thank you, and I'll let you know when we know. I don't know. It's supposed to be out in video. Art, with regard to the 6 foot 4 inch robot that weighs 460 pounds, I understand the Green Bay Packers have already made him an offer. Yeah, the Packers. Wonder how they're going to do this year. They've had some injury early on in preseason, but I'm a big Packer backer. West of the Rockies, you're on the air. Hi.
+Right. Thank you, and I'll let you know when we know. I don't know. It's supposed to be out in video. Art, with regard to the 6 foot 4 inch robot that weighs 460 pounds, I understand the Green Bay Packers have already made him an offer. Yeah, the Packers. Wonder how they're going to do this year. They've had some injury early on in preseason, but I'm a big Packer backer. West of the Rockies, you're on the air. Hi.
 
 [00:52:01] Caller 11 (Kenneth):  
 Yeah. Hi, Art. This is Kenneth. This is Kenneth, Las Vegas.
@@ -1940,7 +1958,13 @@ Yes, and I have a very good rapport, a very good dialogue and discussion with he
 Which indeed is exactly what has occurred. I've heard it from Phoenix again and again. I've been I got calls from the Arizona Republic the other day. Yes, and I said for God's sake, don't yeah, that's right. Don't let this be the explanation that goes out to the world because I know it's going to happen. I said the same thing to him.
 
 [01:38:55] Jim Dilettoso:  
-I had him over here on Saturday, and Discovery Channel was here for four days.
+I had him over here on Saturday.
+
+[01:38:57] Art Bell:  
+And?
+
+[01:38:57] Jim Dilettoso:  
+Discovery Channel was here for four days.
 
 [01:38:59] Art Bell:  
 Right?
@@ -2396,10 +2420,10 @@ You sound like Richard Hoagland,
 Huh?
 
 [02:08:46] Art Bell:  
-I said you sound like Richard Hoagland. Oh, for goodness' sake!
+I said you sound like Richard Hoagland.
 
-[02:08:50] Caller 29 (Mike):  
-With all those connections, everybody's saying, "Well, what's the big thing? What's the big event?" I go, "Hey, just putting all those connections together is a big event to me." You know, that's a phenomenal combination of things that he put together there,
+[02:08:48] Caller 29 (Mike):  
+Oh, for goodness' sake! With all those connections, everybody's saying, "Well, what's the big thing? What's the big event?" I go, "Hey, just putting all those connections together is a big event to me." You know, that's a phenomenal combination of things that he put together there,
 
 [02:09:03] Art Bell:  
 And you have a radio on, don't you?
@@ -3078,7 +3102,13 @@ All right for you.
 And I was wondering, do you listen to these guys out on 75 meters on 3894.5?
 
 [02:47:16] Art Bell:  
-3894.5. Oh, there's a bunch of them down there. 3894.5.
+3894.5.
+
+[02:47:19] Caller 35 (John):  
+Four five. Oh, there's a bunch of them down there.
+
+[02:47:22] Art Bell:  
+3894.5?
 
 [02:47:24] Caller 35 (John):  
 Yeah.
@@ -3126,7 +3156,13 @@ Well, when you get it, be sure and send it along to me. I'm not aware of anythin
 Good morning, Art. The president was to make his announcement. The only way for it to be truly effective is if he stood beside Tom Brokaw and had Tom Brokaw make it for him. Just that's a little suggestion this morning for you, Art.
 
 [02:49:59] Art Bell:  
-All right. Thank you. You too. Wildcard line. You're on the air. Good morning.
+All right.
+
+[02:49:59] Caller 37:  
+Have a great day.
+
+[02:50:00] Art Bell:  
+Thank you. You too. Wildcard line. You're on the air. Good morning.
 
 [02:50:03] Caller 38:  
 Good morning, Art. And enjoy the program very much. I wanted to just put out a general inquiry as well as to put it in the form of a question to yourself. If anybody out there has ever had a similar sighting to what myself and the family had on a vacation in North Lake Tahoe about 22 years ago, we were all out on the porch of a cabin that my parents had rented, and since there aren't a lot of lights in that North Tahoe, there was not a lot of glare, and you could see a blank, nice blanket of stars, very clear view.

@@ -368,7 +368,13 @@ Mm-hmm.
 But I guess we're apparently we're not telling the people of North Carolina anything. Is there a campaign going on in North Carolina, in some agencies, in your opinion, to keep this story minimized?
 
 [00:31:44] Rodney Barker:  
-Well, you have a tough situation there because I mean, tourism is a big industry, of course, and so is the fishing industry, and then and they depend upon a clean and healthy environment. And while they privately have acknowledged to me, yeah, we got a problem, and we should never have been in this situation. On the other hand, they don't want their immediate industry to be impacted.
+Well, you have a tough situation there because I mean, tourism is a big industry.
+
+[00:31:49] Art Bell:  
+Of course.
+
+[00:31:50] Rodney Barker:  
+And so is the fishing industry, and then and they depend upon a clean and healthy environment. And while they privately have acknowledged to me, yeah, we got a problem, and we should never have been in this situation. On the other hand, they don't want their immediate industry to be impacted.
 
 [00:32:07] Art Bell:  
 Of course not.
@@ -428,7 +434,7 @@ Yeah, but there it's clear that there are probably similar species lurking in th
 It's kind of like a bomb set to go off when it gets the right signal.
 
 [00:34:18] Rodney Barker:  
-Certainly, it's a ticking time bomb. And I mean, third world countries that are that don't have the kind of environmental controls that even we do are seeing these kinds of problems too. I mean, it's a- I mean, it's a global issue.
+It certainly is. It's a ticking time bomb. And I mean, third world countries that are that don't have the kind of environmental controls that even we do are seeing these kinds of problems too. I mean, it's a- I mean, it's a global issue.
 
 [00:34:32] Art Bell:  
 What has happened to this very brave biologist?
@@ -761,10 +767,16 @@ Is well documented. Now, how do I guess people are going to want to read your bo
 Well, the book is available around the country. There was a big ad in the New York Times book review this weekend, and I mean, is widely distributed. But let me say, Art, you know, one of the things that we have to be careful about is just overwhelming people with bad news, and I think that really what I tried to do in this book too is to present it in a somewhat inspiring context, and that is the struggle. And I can't say victory yet; that would be maybe the epilogue for the paperback of this female scientist to get authorities to be responsible to it, in which she goes through and the sort of the struggle still is inspiring in a way that I hope can galvanize people and rather than just depress them.
 
 [00:59:43] Art Bell:  
-Well, I'm sitting here feeling sorry for the people of North Carolina because I realize the impact it's going to have.
+Well, I'm sitting here feeling sorry for the people of North Carolina
+
+[00:59:46] Rodney Barker:  
+Yeah.
+
+[00:59:46] Art Bell:  
+because I realize the impact it's going to have on-
 
 [00:59:48] Rodney Barker:  
-They deserve better, and that's what I said there, and that's why I went there expecting a lot of hostility and antagonism, and I was continually wherever I went, I was thanked by people that made me feel like I was speaking for a lot of the citizens in that state who are being unnecessarily victimized.
+They deserve better, and I- that's what I said there, and that's why I went there expecting a lot of hostility and antagonism, and I was continually wherever I went, I was thanked by people that made me feel like I was speaking for a lot of the citizens in that state who are being unnecessarily victimized.
 
 [01:00:05] Art Bell:  
 Let me tell you why that is, Rodney. It's because everybody knows it's true.
@@ -863,7 +875,7 @@ Well, how I wanted to relate that was with this being from our own area. I mean,
 Yeah. Oh, I see. That's a very good question, Rodney. What about the fish that are caught in North Carolina and sent all over the place for one reason or another?
 
 [01:04:24] Rodney Barker:  
-Well, I met on Saturday night. I went down to Morehead City to meet with the North Carolina Fisheries Association, who were upset at the negative publicity that was coming out and the idea that it might have impacted their industry. And I have to say, I said to them, "Fellas, you should never have been put in a situation when this organism was first identified and linked to fish kills in 1993. You should have demanded right there and then from your state tests to determine what toxin it releases and is that toxin in the fish flesh? Is it in the seafood there that you're exporting to other states? If not, you're putting yourself in a legally precarious position. They have basically not had those studies done, so they do not have the scientific data to reassure people. Now, let me say, cooking fish for the most part neutralizes toxins, but not always. And the possibility that on microscopic levels, these toxins are harbored in those fish flesh and are going out-if those studies come out later on and confirm that presence-I mean, there are going to be major lawsuits. And so they-they mean they are-they should have moved this a long time ago, and that's not my fault, and that's really not their fault either. That's the state bureaucracies that should be making those tests.
+Mm. Well, I met on Saturday night. I went down to Morehead City to meet with the North Carolina Fisheries Association, who were upset at the negative publicity that was coming out and the idea that it might have impacted their industry. And I have to say, I said to them, "Fellas, you should never have been put in a situation when this organism was first identified and linked to fish kills in 1993. You should have demanded right there and then from your state tests to determine what toxin it releases and is that toxin in the fish flesh? Is it in the seafood there that you're exporting to other states? If not, you're putting yourself in a legally precarious position. They have basically not had those studies done, so they do not have the scientific data to reassure people. Now, let me say, cooking fish for the most part neutralizes toxins, but not always. And the possibility that on microscopic levels, these toxins are harbored in those fish flesh and are going out-if those studies come out later on and confirm that presence-I mean, there are going to be major lawsuits. And so they-they mean they are-they should have moved this a long time ago, and that's not my fault, and that's really not their fault either. That's the state bureaucracies that should be making those tests.
 
 [01:05:38] Art Bell:  
 All right. Part of the book that I just wrote has to do with the weather changes. Let me read you what I just got, Art. As I sit here in Minneapolis and St. Paul, Minnesota, with the worst flooding in recent memory, a month and a half early, with a blizzard raging on at 30 degrees below zero wind chill in April, winds up to 60 miles per hour, with floodwaters, freezing cars, houses, and everything else that moves flat in its tracks. I can only come to the conclusion that it is the beginning of the geographic changes that so many guests have predicted. Now, will man be able to adapt and cope with these changes, or is it also the beginning of the life changes that are to come to bear? Is this the weather change that Ed Dames remotely viewed? What next-a volcano in Kansas or an earthquake in South Dakota? So we have been-you know-we've had a year of this or more now. Rodney, the weather is clearly, clearly changing.

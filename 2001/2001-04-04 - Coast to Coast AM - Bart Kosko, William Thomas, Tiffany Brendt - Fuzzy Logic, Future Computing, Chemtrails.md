@@ -1859,7 +1859,13 @@ Correct. You ask what's next in the biggest picture. If you think about the end 
 I rather fancied at the end of the book that he, in essence, became a god. I guess that'd be another way to put it.
 
 [01:47:33] Bart Kosko:  
-To... in terms of how we would define a god, I think that's absolutely right.
+To... in terms of how we would define a god,
+
+[01:47:34] Art Bell:  
+Yes.
+
+[01:47:35] Bart Kosko:  
+I think that's absolutely right.
 
 [01:47:36] Art Bell:  
 Yes.
@@ -2051,7 +2057,7 @@ Infinite's a tricky mathematical term, as you know. But practically speaking, hu
 Would a separated intellect miss the physical body? Would we suffer the at first at least, or and for a while, the missing limb syndrome?
 
 [02:01:14] Bart Kosko:  
-Could be. Yeah. Would you miss those toothaches and those pains? And I think you know, you would number one have the ability to continue the illusion, the illusion of the body. Remember, the brain sits up there, and all these signals come up an imperfect pipe from the spine. Fed in, we can replicate that if you want. Or I would suspect if you want to go the old-fashioned way, maybe again for entertainment's sake, you could go back and I'll slow me time and slog around under gravity as this big lumbering reproducing machine. But that again should be something of pure choice.
+Could be. Yeah. Would you miss those toothaches and those pains? And I think, you know, Art, you would number one have the ability to continue the illusion, the illusion of the body. Remember, the brain sits up there, and all these signals come up an imperfect pipe from the spine. Fed in, we can replicate that if you want. Or I would suspect if you want to go the old-fashioned way, maybe again for entertainment's sake, you could go back and I'll slow me time and slog around under gravity as this big lumbering reproducing machine. But that again should be something of pure choice.
 
 [02:01:44] Art Bell:  
 All right. Let me quickly. We're going to go to calls here shortly. I just want to grab one on our international line. Where are you calling from, please?

@@ -314,7 +314,13 @@ Sure.
 This means that the faster that you were going, the less that you aged compared to everyone else. So, in a sense, you were able to go into the future compared to everyone else who was stationary. So, traveling on a rocket would take you into the future. But if you wanted to have a device that was stationary, you could actually do it by using gravity. Turns out that-
 
 [00:47:43] Art Bell:  
-Here's an off the wall question, Professor. What about pilots who, pilots and aircrew who, on a regularly scheduled basis, traverse the Earth? You know, make flights from the U.S. to, for example, where I am here in the Philippines. In other words, the other side of the world, and back and forth, back and forth. They're doing this all the time. Is there any collective effect on people like that?
+Here - here's an off the wall question, Professor.
+
+[00:47:45] Ronald Mallett:  
+Mm-hmm.
+
+[00:47:47] Art Bell:  
+What about pilots who, pilots and aircrew who, on a regularly scheduled basis, traverse the Earth? You know, make flights from the U.S. to, for example, where I am here in the Philippines. In other words, the other side of the world, and back and forth, back and forth. They're doing this all the time. Is there any collective effect on people like that?
 
 [00:48:09] Ronald Mallett:  
 Oh, it is. Yes. The thing is, is that, however, the collective effect is still very, very small. I mean, since we're talking about you know fractions of a second, it would not be noticeable. But it is there, in fact, and it is a cumulative effect. For example, the astronauts who were circling the Earth at very high speeds for very long periods of time-they are, in a sense, the first time travelers-and the cumulative effect is there. So yes, that happens. But as I said, since the speeds, even going in a rocket, if you're going you know 25,000 miles per hour, which is very, very fast. The effect is still only fractions of a second. You would have to go quite fast in order to see it in a very noticeable amount. But yes, you might say that they're time traveling every time they get into one of their jets.
@@ -390,7 +396,7 @@ Exactly, and in fact, this has extremely important practical consequences becaus
 Now, here we come back to the notion of a machine. Now, if you're in a gravitational field, that means that if you can somehow make a stronger gravitational field locally, that will slow time down without motion. You just need to make gravity stronger. The question is how can you do that? Well, one way of doing it would be to go to a place where gravity is much stronger than it is here on the surface of the Earth. By going to another planet, for example, like Jupiter, where gravity is much greater, clocks would slow down more. The extreme case of a gravitating body that would slow time down would be a black hole. A black hole is just to you know remind you is a star that has collapsed to a point where all the light that tries to come from the star, since the gravity is so strong as the star collapses, all of the light that tries to leave the star gets pulled back to the star because gravity is pulling it back. And if you're standing outside, since all the light is being pulled back to the star, you see nothing. That's what you mean by a black hole. If you can't see anything, then it's a black hole there. Now, it turns out that, as I pointed out, since gravity can slow time down, if you were to take a clock or yourself close to a black hole, time would slow down so much that you could be near the black hole for, let's say, just a few hours, but yet hundreds of years could be passing everywhere else. So, if you left, if you didn't go too close to the black hole, if you got near it but didn't go inside of it, you could come back away from the black hole and find out that you had only aged maybe hours, a few hours, but yet 100 years had passed everywhere else.
 
 [00:58:27] Art Bell:  
-Is that survivable?
+Is that - is that survivable?
 
 [00:58:30] Ronald Mallett:  
 If you - it's survivable if you don't cross the-
@@ -900,7 +906,13 @@ Oh, yeah. I actually mentioned that in the book. That yes, and it's been an unco
 How hard did you have to think about that offer before you said no?
 
 [01:59:33] Ronald Mallett:  
-I a fraction of a second, not even that. But the thing is that it's hard because the thing is that you know one would think
+I - a fraction of a second, not even that. But the thing is, is that it's hard
+
+[01:59:39] Art Bell:  
+Easy.
+
+[01:59:40] Ronald Mallett:  
+Because the thing is, is that, you know, one would think-
 
 [01:59:42] Art Bell:  
 It's money.
@@ -948,13 +960,19 @@ Yes, my question. You mentioned the black hole and how the gravity, you know, fo
 Yeah, very interesting question.
 
 [02:08:36] Ronald Mallett:  
-Right. The problem is that the notion of being able to create these. I mean, that is very. If you could theoretically create them and can control them, and you could get down to that region, and you point it out, and it's a very important point that they would have to also be rotating black holes in order to do that. Then you might be able to do that. The question is that would you be able to create them? We don't know that they're being actually created in the upper atmosphere. We don't. We haven't seen any evidence of them being created anywhere at this point. But the thing is that if one could create them and one could harness them, then one might be able to use them for that particular purpose. But you have to realize that these black holes, these so-called mini black holes that you're talking about, are they were predicted by Stephen Hawking. They radiate, so they're not stable. They actually evaporate. So you would have to find a way of actually stabilizing them, and that, according to Hawking's theory, that by their very nature, they don't want to be stable. They actually want to disintegrate. So,
+Right. The problem is that the notion of being able to create these. I mean, that is very. If you could theoretically create them and can control them, and you could get down to that region, and you point it out, and it's a very important point that they would have to also be rotating black holes in order to do that. Then you might be able to do that. The question is that would you be able to create them? We don't know that they're being actually created in the upper atmosphere. We don't. We haven't seen any evidence of them being created anywhere at this point. But the thing is that if one could create them and one could harness them, then one might be able to use them for that particular purpose. But you have to realize that these black holes, these so-called mini black holes that you're talking about, are they were predicted by Stephen Hawking. They radiate, so they're not stable. They actually evaporate. So you would have to find a way of actually stabilizing them, and that, according to Hawking's theory, that by their very nature, they don't want to be stable. They actually want to disintegrate. So that would be a problem.
 
 [02:09:42] Art Bell:  
 Professor, this is a good question for you. They are on the verge, I think, perhaps at CERN of creating a black hole. Now, how much, if any, danger is there in the creation of a black hole?
 
 [02:09:58] Ronald Mallett:  
-There's a lot of danger. I mean, for one thing, if you create a black hole, a black hole wants to pull things into it. Now, the type of black hole they're talking about presumably would be one of these Hawking microscopic black holes, which radiate energy out. And once you create them, the question is that what they would they explode and what type of you know radiation you would get out of them? That's something that we really don't know at all, and that's not even something that's predicted accurately by Hawking's theory. So it's not clear exactly what would happen if one were able to create it in a laboratory situation.
+There's a lot of danger. I mean,
+
+[02:10:01] Art Bell:  
+Aha!
+
+[02:10:01] Ronald Mallett:  
+For - for one thing, if you create a black hole, a black hole wants to pull things into it. Now, the type of black hole they're talking about presumably would be one of these Hawking microscopic black holes, which radiate energy out. And once you create them, the question is that what they would they explode and what type of you know radiation you would get out of them? That's something that we really don't know at all, and that's not even something that's predicted accurately by Hawking's theory. So it's not clear exactly what would happen if one were able to create it in a laboratory situation.
 
 [02:10:41] Art Bell:  
 But there is a fair amount of danger.
@@ -1200,7 +1218,7 @@ But if you have two universes, don't you have double the mass, or is that-
 You have double, but not in the same universe. You see what I'm getting at? In other words, what you're saying is so. If you were creating this universe in the other universe, but you're not. These are two separate universes, and they have their own energy conservation associated with each other, and they're not overlapping with each other. If they were in the same universe, then when you created the new universe, you would in fact be creating additional energy, but you're not.
 
 [02:30:47] Caller 16 (Vic):  
-In theory, could you go back to the age of dinosaurs, or is it all? You know, how far back in time could you go?
+Now, in - in theory, could you go back to the age of dinosaurs, or is it all? You know, how far back in time could you go?
 
 [02:30:53] Ronald Mallett:  
 You can only go back to the time that you turned the machine. That the machine was turned on. In other words, if it's turned on today, and you leave it on for 100 years, you could come back 50 years, 25, all the way back up to this point. But you could not go earlier than that.

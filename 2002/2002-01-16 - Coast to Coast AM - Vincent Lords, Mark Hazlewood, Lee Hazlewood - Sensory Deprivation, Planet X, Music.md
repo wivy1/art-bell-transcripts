@@ -962,10 +962,10 @@ Well, it's the magnetism that it that result in the greatest earth changes, and 
 Yes.
 
 [00:52:04] Mark Hazlewood:  
-as the liquid iron or core, and if it was passing closer, both would align in unison. But if it passes close enough for the iron or core to align, but not close enough for the crust to align with it, that's the worst case scenario. That's when the crust will resist aligning with the core, and a crustal displacement or a pole shift will result, and that's possibly what we're looking at now. That's what's expected. That's the speculation from you know a whisper from an insider in NASA that's what NASA is speculating will happen. They know
+as the liquid iron or core, and if it was passing closer, both would align in unison. But if it passes close enough for the iron or core to align, but not close enough for the crust to align with it, that's the worst case scenario. That's when the crust will resist aligning with the core, and a crustal displacement or a pole shift will result, and that's possibly what we're looking at now. That's what's expected. That's the speculation from you know a whisper from an insider in NASA that's what NASA is speculating will happen. They know-
 
 [00:52:45] Art Bell:  
-You've heard this from NASA?
+You've- oh, you've heard this from- from NASA?
 
 [00:52:49] Mark Hazlewood:  
 No, I have heard from someone else. It's simply hearsay that has spoken to someone who was in NASA that they said they know about it absolutely. Two things they know for sure: it's inbound, it's going to pass late May, early June. That's absolutely what they know. What they're speculating is that it will cause a pole shift this time, and if that happens, there's speculation is two thirds of the population will perish within that hour of the shift. Other than
@@ -2495,7 +2495,7 @@ Yeah, yeah, 3,600 actually.
 That's very Sitchin-like. I'm sorry. So anyway, the granite starship part of it. You want to explain that?
 
 [02:37:17] Caller 14 (John):  
-Well, I guess it's conversations with aliens concerning the natures of the secrets of the universe. It has to do with this guy Daniel Hammer that gets abducted by aliens and they give him all this knowledge
+Well, I guess it's conversations with aliens concerning the natures of the secrets of the universe. It has to do with this guy Daniel Hammer that gets abducted by aliens and they give him all this knowledge, and-
 
 [02:37:46] Art Bell:  
 About building a granite starship.

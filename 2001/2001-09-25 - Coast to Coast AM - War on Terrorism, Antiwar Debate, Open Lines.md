@@ -1612,10 +1612,16 @@ What are we winning? What are we winning? Let me ask you: What will we win by th
 We have to destroy their capability to get to our shores.
 
 [01:07:12] Caller 11 (Tony):  
-What would we win? Not what we have to do. What would we win?
+So what would we win? Not what do we have to do. What would we win?
 
 [01:07:14] Art Bell:  
-Well, even wait a minute, caller. He's giving you the answer. We have to destroy. He said we have to destroy their capability to do what they did.
+Well, he- no, wait a minute, caller. He's giving you the answer.
+
+[01:07:16] Caller 11 (Tony):  
+I'm sorry.
+
+[01:07:16] Art Bell:  
+We have to destroy- He said you- we have to destroy their capability to do what they did.
 
 [01:07:21] Caller 11 (Tony):  
 Okay, and I've heard this compared to they're like a mafia. You know, have we ever been able to eliminate the organized crime?
@@ -1914,13 +1920,19 @@ Ooh. Sounds good. I know what that means. But when they crash those two airplane
 I understand.
 
 [01:20:21] Caller 15 (Shirley):  
-Because that is exactly how I feel about it. It's a direct- That was an impact on me personally.
+Because that is exactly how I feel about it.
+
+[01:20:24] Art Bell:  
+It's a direct-
+
+[01:20:24] Caller 15 (Shirley):  
+That was an attack on me personally.
 
 [01:20:26] Art Bell:  
 Yes. Yes, that's exactly what it is.
 
-[01:20:29] Caller 15 (Shirley):  
-You know, I just hate to hear someone like the guy before talking about. Well, he doesn't know. You know, we should go over and do that or not. Well, hello.
+[01:20:28] Caller 15 (Shirley):  
+And I think I- You know, I just hate to hear someone like the guy before talking about. Well, he doesn't know. You know, we should go over and do that or not. Well, hello.
 
 [01:20:38] Art Bell:  
 Are you surprised that there's beginning to be quite a few voices like that out there? I sure am.
@@ -2492,10 +2504,10 @@ And peace and love and sound mind is that going to protect us from a biological 
 You guys don't really understand, do you?
 
 [01:45:42] Caller 21 (Lauren):  
-Do you? Do you recall the old?
+Do you- do you recall the old-
 
-[01:45:44] Caller 20 (Dirk):  
-He is not the absolute only one,
+[01:45:43] Caller 20 (Dirk):  
+He's not- He is not the absolute only one.
 
 [01:45:49] Caller 21 (Lauren):  
 Dirk. What kind of spirit did God give Moses when he killed 3,000 people when he found them all partying and disobeying God's laws when he came down from Mount Sinai?
@@ -2617,8 +2629,8 @@ All right, now my point is reversing this over to war on terrorism. Now they're 
 [01:48:54] Art Bell:  
 All right, all right. I think I understand his point now. He's saying that the war on terrorism is going to end up being a war on freedom, which he could have said in a very short way. But anyway,
 
-[01:49:05] Caller 20 (Dirk):  
-Tried to give some kind of a scenario there for somebody.
+[01:49:04] Caller 20 (Dirk):  
+Well, tried to give some kind of a scenario there so somebody could understand.
 
 [01:49:08] Art Bell:  
 Okay, so there you are. Anyway, any response to that?
@@ -3031,20 +3043,20 @@ This is a little bit different than organized crime here. This is a religion tha
 [02:02:02] Caller 25 (Brad):  
 Organized crime and terrorists are the same thing. Same kind of network. Same kind of underground shenanigans. You got to get in there and you got to fight them one war at a time. You take one guy down, then another, then another. You get a cell here, you get a cell there, and you start cracking down on them. That's the only way you're going to stop them.
 
-[02:02:20] Caller 24 (Tim):  
-How many of our kids are we going to kill in this effort, huh?
+[02:02:18] Caller 24 (Tim):  
+And you never get them all. How many of- how many of our kids are we going to kill in this effort, huh?
 
 [02:02:22] Caller 25 (Brad):  
 Whatever it takes to defend the country.
 
 [02:02:23] Caller 24 (Tim):  
-How many civilians are we losing in the bombings of this effort, huh?
+How many civilians will we lose in the bombings of this effort, huh?
 
 [02:02:25] Caller 25 (Brad):  
 It's good. Whatever it takes to protect the country.
 
 [02:02:27] Caller 24 (Tim):  
-Whatever it takes, it don't matter to you as long as we get these guys in the end. We're the good guys, huh? It's not going to work that way.
+Whatever it takes, it don't matter to you as long as- as long as we get these guys in the end. We're the good guys, huh? It's not going to work that way.
 
 [02:02:33] Caller 25 (Brad):  
 Well, it's a question of protecting our soil, our sovereignty. If we relax and let them come in and have their way in this country, how long are people going to tolerate that? You realize if they hit us six or seven more times, you're going to have former Marines jumping on pleasure craft with their rifles headed for the Middle East. People will take this into their own hands if the government does nothing about it. People are not going to sit down.
@@ -3331,8 +3343,11 @@ That's BS. I understand more than that. I think I'm a man. I think any man would
 [02:10:16] Caller 25 (Brad):  
 Well, I'll tell you, you and Ted Kennedy and Dianne Feinstein-you all fly over to the Middle East and you try to straighten it out with them. You will all come home in body bags. They don't want to hear your liberal ideological nonsense. They could care less. They could care less.
 
+[02:10:33] Art Bell:  
+All right.
+
 [02:10:33] Caller 24 (Tim):  
-All right. What are you going to accomplish, my friend?
+So what are you going to accomplish, my friend?
 
 [02:10:35] Art Bell:  
 All right. Listen, you two. Let's hold it there. This was a really good one. I want to thank you both.
@@ -3341,10 +3356,10 @@ All right. Listen, you two. Let's hold it there. This was a really good one. I w
 Sure thing.
 
 [02:10:39] Art Bell:  
-All right. Good night. Thank you.
+All right. Good night.
 
 [02:10:40] Caller 24 (Tim):  
-Oh, hey, Art.
+Thank you, Art. Oh, hey, Art.
 
 [02:10:41] Art Bell:  
 Yes.
@@ -3731,7 +3746,13 @@ Yes, I do, for proselytizing.
 Well, yeah. I'm here. We're visiting some people over there that, you know, were Christians and were trying to get people to, you know,
 
 [02:31:36] Art Bell:  
-Listen to the word of God, our God, right? And they, you know, that may bring the death sentence.
+Listen to the word of God, our, our God.
+
+[02:31:37] Caller 30 (Shirley):  
+To- Right.
+
+[02:31:38] Art Bell:  
+Mm-hmm. And they, they, you know, that may bring the death sentence.
 
 [02:31:41] Caller 30 (Shirley):  
 Yes, that's true. And I'll tell you, all these people, and this lady that just got off the phone, I was really impressed with what she had to say. And most of them is all, you know, stowing my thunder. There is a movie out right now that everyone can go and see, and it is on Revelation, and it's playing in the regular theaters. It's called Megiddo.

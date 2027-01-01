@@ -1027,7 +1027,7 @@ Really?
 And he takes it with a lot more aplomb than one of Raymond Chandler's characters would.
 
 [00:48:39] David Brin:  
-I'm able to follow the conventions of the murder mystery a little more rigorously instead of the character being beaten up several times, he's killed several times.
+I'm able- I'm able to follow the conventions of the murder mystery a little more rigorously. Instead of- instead of the character being beaten up several times, he's killed several times.
 
 [00:48:52] Art Bell:  
 This is set then in a time where creating Kiln People is a regular thing.
@@ -1099,7 +1099,7 @@ Same same thing. I saw the internet because I was a scientist, so I saw it early
 Why aren't you rich? And also, why didn't you bitch at Al Gore?
 
 [00:51:43] David Brin:  
-Hey, invented it. No, the web pages in Earth, not one of them had a banner ad because it just never occurred to me.
+Hey, I invented it. No, the web pages in Earth, not one of them had a banner ad because it just never occurred to me.
 
 [00:51:52] Art Bell:  
 No banner ads.
@@ -1731,10 +1731,10 @@ That's exactly my point.
 Well, no,
 
 [01:35:33] David Brin:  
-But it isn't.
+It's exactly my point.
 
 [01:35:33] Art Bell:  
-I mean, you're trying to taunt them in here, disregarding the Prime Directive, screwing us up.
+But it isn't. I mean, you're- you're trying to taunt them in here, disregarding the Prime Directive, screwing us up.
 
 [01:35:38] David Brin:  
 The Prime Directive is an example of how mature we're trying to become.
@@ -2133,7 +2133,13 @@ Well, there would also there'll be another group they'd have to be protected aga
 Some would
 
 [01:55:06] Art Bell:  
-Lucifer, and they would think that it would be their duty to eradicate these little guys. And I've always had the theory before he could ever get to the bottom of the ramp, he'd be full of so much lead, he'd just he'd never make it to the bottom of the ramp. I
+Lucifer, and-
+
+[01:55:07] David Brin:  
+Some- some would.
+
+[01:55:08] Art Bell:  
+And, and they would think that it would be their duty to eradicate these little guys. And I've always had the theory before he could ever get to the bottom of the ramp, he'd be full of so much lead, he'd just he'd never make it to the bottom of the ramp. I
 
 [01:55:21] David Brin:  
 I have more faith in my fellow Americans.
@@ -2289,10 +2295,10 @@ Well-
 No, no, maybe they don't think of it that way. I'm perfectly willing to admit that one of the great advances of our culture has been to accept the possibility of cultural differences. That's why Star Trek has been preaching the politically correct stuff that it's been preaching. Unlike all the previous science fiction, we're working our way towards trying to figure out a more empathic, a more listening to the points of view of others way of looking at things. That's part of what I'm talking about in my nonfiction book, The Transparent Society, and it's also why I do thought experiments like like in my new novel, Kiln People. The point is, though, that I have yet to see anybody come up with a reasonable reason why UFOs should be forgiven if they are behaving that way, because they behave like jerks.
 
 [02:06:17] Art Bell:  
-Well, I mean, there's there's an there are many stories of apparent genetic interest based on the kind of experiments that are reportedly done on abductees and that sort of thing. Well, that's
+Well, I mean, there's there's an there are many stories of apparent genetic interest based on the kind of experiments that are reportedly done on abductees and that sort of thing.
 
 [02:06:30] David Brin:  
-Unfriendly.
+Well, that's unfriendly. I-
 
 [02:06:31] Art Bell:  
 Well, listen, whoever said that they're going to be friendly? There have been lots of people who have written that you know all of that is silly myth itself, and it's silly supposition that they would be friendly. After all, we're not friendly to a lot of remote societies that we encounter.
@@ -2742,7 +2748,13 @@ Oh, you know, it's a sliding scale. One goes into the other. You know, I knew wh
 Well, again, though the question was, what percentage would you guess would be in the thrilled category?
 
 [02:37:34] David Brin:  
-I would say that at least half of all the scientists in the world and engineers would at least feel some thrill. Okay. And I'd say that the the top 20% would then heaven and earth to meet an alien.
+I would say that at least half of all the scientists in the world and engineers would at least feel some thrill.
+
+[02:37:42] Art Bell:  
+Okay.
+
+[02:37:43] David Brin:  
+And I'd say that the the top 20% would bend heaven and earth to meet an alien.
 
 [02:37:48] Art Bell:  
 Oh, okay. Let's see. Wildcard line. You're on the air with David Brin. Hello. Where are you, please?

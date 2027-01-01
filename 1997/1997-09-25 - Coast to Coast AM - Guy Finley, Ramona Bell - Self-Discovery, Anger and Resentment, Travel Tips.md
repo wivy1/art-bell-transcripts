@@ -1493,16 +1493,16 @@ And I'm just saying that part of what's wrong with all of us today, and I'm plea
 Caller.
 
 [01:38:36] Caller 3 (Dorn):  
-All right.
+All right. What- all right. What you're saying- you're- all right. What I'm saying is, you want to think before you react, and you. What you are implying is, you are just reacting. And-
 
-[01:38:37] Guy Finley:  
-What?
+[01:38:55] Guy Finley:  
+No.
 
-[01:38:37] Caller 3 (Dorn):  
-All right. What you're saying. You're. All right. What I'm saying is, you want to think before you react, and you. What you are implying is, you are just reacting. And your reaction.
+[01:38:55] Caller 3 (Dorn):  
+Your reaction-
 
-[01:38:56] Guy Finley:  
-I'm saying, sir, that thinking is a form of reacting, and that we have a part of ourself called awareness, that is higher than thinking, because it doesn't have self-interest. It's able to see what is good, and what is bad without a past doing that kind of measuring. So that when we can come aware of ourselves at any given moment, it's the same as inviting into what may be good. You know, we sometimes we have good thoughts. Sometimes we do the right thing. Sometimes we do the wrong thing. But regardless of the particular action, we have a part of our nature that is sound asleep that we're not using. That's able to see in a much broader, healthier, holistic way what we're doing to ourselves at the moment, and in that awareness, find something that will not hurt itself once it becomes aware of what it's doing. That's all I'm saying.
+[01:38:55] Guy Finley:  
+I'm say- I'm saying, sir, that thinking is a form of reacting, and that we have a part of ourself called awareness, that is higher than thinking, because it doesn't have self-interest. It's able to see what is good, and what is bad without a past doing that kind of measuring. So that when we can come aware of ourselves at any given moment, it's the same as inviting into what may be good. You know, we sometimes we have good thoughts. Sometimes we do the right thing. Sometimes we do the wrong thing. But regardless of the particular action, we have a part of our nature that is sound asleep that we're not using. That's able to see in a much broader, healthier, holistic way what we're doing to ourselves at the moment, and in that awareness, find something that will not hurt itself once it becomes aware of what it's doing. That's all I'm saying.
 
 [01:39:56] Caller 3 (Dorn):  
 Like a knee-jerk reaction with the police officer that was on the line.
@@ -1543,8 +1543,11 @@ Sure. Well, that that wasn't thinking. That was your momentary awareness that re
 [01:41:20] Caller 3 (Dorn):  
 That's correct.
 
+[01:41:21] Guy Finley:  
+See?
+
 [01:41:21] Art Bell:  
-See, actually, that's not quite true. The reason I let up on the accelerator is because I think I'm going to get a ticket if I don't.
+Actually, that's not quite true. The reason I let up on the accelerator is because I think I'm going to get a ticket if I don't.
 
 [01:41:29] Guy Finley:  
 Yes, Art, that may be, but before you could let up and be aware of the fact that you might get a ticket, you had to wake up to the fact that you were breaking the law.
@@ -1556,7 +1559,7 @@ Right.
 All I'm saying is that there's something in us, a true intelligence, that is capable of catching us breaking the law all the time.
 
 [01:41:46] Art Bell:  
-Right. Well, right. But you set that up as though we're slowing down to save our own bananas. In other words, for safety reasons. And I'm telling you, the honest truth is, slow down.
+Right. Well, right. But you set that up as though we're slowing down to save our own bananas. In other words, for safety reasons. And I'm telling you, the honest truth is, I slow down and-
 
 [01:41:57] Guy Finley:  
 Look, Art, in your case, maybe that's so. But that's you know we all are different, and the gentleman and I know I've caught myself speeding and not for fear of a ticket, but because I realized you know what I was asleep, I was going over that conversation I had yesterday, or I was worrying about tomorrow's radio interview, and I started thinking, and as I thought faster, my foot got heavier, and thank God something in me that wasn't connected to that whole process, suddenly realized whoa slow down here, which wasn't me thinking, but actually came to me outside of my thoughts.
@@ -1757,13 +1760,19 @@ Yeah, that's what I'm talking about. I'm saying to you that I absolutely, unequi
 Okay.
 
 [01:50:22] Guy Finley:  
-Aren't you the one? I know that you understand that we are not intended to be victims in this life, and I'm saying to you that we are victims of our own unconscious nature. What is?
+Aren't you the one? I know that you understand that we are not intended to be victims in this life, and I'm saying to you that we are victims of our own unconscious nature.
+
+[01:50:34] Art Bell:  
+Mm.
+
+[01:50:34] Guy Finley:  
+What is-
 
 [01:50:35] Art Bell:  
-No, I follow what you're saying.
+No, I- I follow what you're saying.
 
 [01:50:37] Guy Finley:  
-I'll say it to you this way: what is unwanted by us at any given moment in our life is intimately connected to what is going on unseen within us. So that the relationship between having a completely wanted life is connected to seeing all of these parts of ourselves that are selling us down the river for the wrong reasons.
+See, I'll say it to you this way: what is unwanted by us at any given moment in our life is intimately connected to what is going on unseen within us. So that the relationship between having a completely wanted life is connected to seeing all of these parts of ourselves that are selling us down the river for the wrong reasons.
 
 [01:51:01] Art Bell:  
 All right. Where is your current book available, Guy?

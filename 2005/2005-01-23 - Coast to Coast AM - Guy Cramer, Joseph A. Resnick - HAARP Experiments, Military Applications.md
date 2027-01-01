@@ -633,8 +633,8 @@ The chicken's cooking.
 [00:53:34] Art Bell:  
 The bird flu.
 
-[00:53:36] Joseph A. Resnick:  
-Okay, it has to do with the bird flu. What I asked Guy to do is to post the email that I sent to you, actually sent to Lisa earlier today, right? With regard to your discussion and your concerns, because I share your concerns, and a lot of people with whom I'm affiliated also share your concerns. Believe me, this is a real issue with people. In fact, I've been invited to, actually, through Mister Cramer to consult with the folks over in Singapore. Now, Guy and I were going to go over there a few weeks ago, but we had to put that off due to these meetings that I referenced. But in the interim, I've got the green light. Go ahead and do that. In the interim, I've sent you an email and mentioned some names in there. Everything that I've mentioned to you is not classified at the present time. Let's get right to the meat of the avian flu.
+[00:53:35] Joseph A. Resnick:  
+Okay. Okay, it has to do with the bird flu. What I asked Guy to do is to post the email that I sent to you, actually sent to Lisa earlier today, right? With regard to your discussion and your concerns, because I share your concerns, and a lot of people with whom I'm affiliated also share your concerns. Believe me, this is a real issue with people. In fact, I've been invited to, actually, through Mister Cramer to consult with the folks over in Singapore. Now, Guy and I were going to go over there a few weeks ago, but we had to put that off due to these meetings that I referenced. But in the interim, I've got the green light. Go ahead and do that. In the interim, I've sent you an email and mentioned some names in there. Everything that I've mentioned to you is not classified at the present time. Let's get right to the meat of the avian flu.
 
 [00:54:31] Art Bell:  
 Yes.
@@ -871,10 +871,16 @@ And -
 That's exactly, by the way, surprisingly how we designed the show to be somewhat outlandish. But then again, to every now and then get to some gigantic truth.
 
 [01:01:51] Joseph A. Resnick:  
-Exactly.
+Exactly. Exactly.
 
 [01:01:52] Art Bell:  
-Exactly. Well, we do. We do.
+And we do.
+
+[01:01:52] Joseph A. Resnick:  
+Well, there -
+
+[01:01:53] Art Bell:  
+We do.
 
 [01:01:53] Joseph A. Resnick:  
 The people that I work with and people that I'm affiliated with recognize that, and that's good. They like you.
@@ -1075,7 +1081,13 @@ Well, I'm not aware of any triangulation stations or anything out that way.
 All right, so -
 
 [01:17:16] Joseph A. Resnick:  
-If there were, I would know about it. I think I would know about it.
+If there were, I would know about it.
+
+[01:17:18] Art Bell:  
+Oh yes.
+
+[01:17:18] Joseph A. Resnick:  
+I think I would know about it.
 
 [01:17:20] Art Bell:  
 Uh huh. So, what -
@@ -2719,10 +2731,13 @@ Then I'll discount it.
 Okay, one discount, one non discount, and one international line on the air.
 
 [02:30:41] Joseph A. Resnick:  
-Guy, then let me offer touché because I've discounted you a few times.
+Guy, then let me offer touché because I've discounted you a few times. Yeah.
+
+[02:30:48] Art Bell:  
+All right.
 
 [02:30:48] Guy Cramer:  
-Israeli connection, I had I'd heard in the grapevine that Israel had a heater array, secret heater array, but I've heard no follow-up, no confirmation on that, and I have no knowledge that HAARP is any in any way, shape, or form being used or run by the Israelis.
+On the, on the Israeli connection, I had I'd heard in the grapevine that Israel had a heater array, secret heater array, but I've heard no follow-up, no confirmation on that, and I have no knowledge that HAARP is any in any way, shape, or form being used or run by the Israelis.
 
 [02:31:06] Art Bell:  
 All right, very quickly, international line, you're on the air.
@@ -2866,7 +2881,7 @@ Now, actually, the way a phased array antenna system works, the gentleman that c
 And you mentioned it takes three of these large arrays.
 
 [02:39:18] Joseph A. Resnick:  
-I mentioned that.
+Guy mentioned that.
 
 [02:39:19] Guy Cramer:  
 Yeah, I should add to that that when HAARP is active in certain modes, you will find two other signals in that narrow area that are operating on the same frequency. Those are two different antennas. That's not all coming from HAARP.

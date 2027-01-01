@@ -487,8 +487,14 @@ Does she even snap her jaws unusually?
 [00:37:38] Caller 7 (Fiona):  
 She has huge jaws and a big mouth.
 
-[00:37:41] Art Bell:  
-And a big mouth. Well, that cinches it.
+[00:37:40] Art Bell:  
+Ah! And a big mouth.
+
+[00:37:43] Caller 7 (Fiona):  
+Like-
+
+[00:37:43] Art Bell:  
+Well, that cinches it.
 
 [00:37:45] Caller 7 (Fiona):  
 To what?
@@ -578,7 +584,13 @@ You've got it there.
 Yes,
 
 [00:40:52] Art Bell:  
-The brass casing from the gunman who nobody could find on the grassy knoll. Well, I don't know.
+The brass casing from the, the, the gunman who nobody could find on the grassy knoll.
+
+[00:40:57] Caller 8 (Scott):  
+Well, I don't know.
+
+[00:40:57] Art Bell:  
+And you've got-
 
 [00:40:58] Caller 8 (Scott):  
 You have to understand. It's very possible that when the shell fired off, because this was right at that spot.
@@ -700,7 +712,13 @@ Going to their listening posts. So they crossed both locations. Now I went in th
 Okay, okay, but for the most part, if somebody does a professional tap on your phone, and unless that level of screw up occurs, you're not going to hear clicks and crunches and people breathing.
 
 [00:52:39] Roger Tolces:  
-Yeah, if it's a competent job with enough with a high impedance bridging tap, yeah, you're not-
+Yeah, if it's a competent job with enough- with a high impedance bridging tap-
+
+[00:52:42] Art Bell:  
+Yeah.
+
+[00:52:43] Roger Tolces:  
+You're not-
 
 [00:52:43] Art Bell:  
 Right.
@@ -874,16 +892,22 @@ Yeah, it's unlawful to do that in America. In other words, they passed the 1968 
 That's interesting.
 
 [01:02:42] Roger Tolces:  
-Have you heard?
+Have you heard about that?
 
 [01:02:42] Art Bell:  
-So, if you had done anything of that sort, you wouldn't be able to speak of.
+So, if, if you, if you had done anything of that sort, you wouldn't be able to speak of.
 
 [01:02:46] Roger Tolces:  
 Of course not.
 
 [01:02:47] Art Bell:  
-Uh huh. Of course not.
+Uh huh.
+
+[01:02:47] Roger Tolces:  
+Of course not.
+
+[01:02:48] Art Bell:  
+Um-
 
 [01:02:48] Roger Tolces:  
 But it goes on. I mean, I know plenty of instances where I've been able to detect these things in people's locations, and they do a tremendous amount of damage.
@@ -1354,7 +1378,13 @@ Yes.
 Fascinating.
 
 [01:37:42] Art Bell:  
-Oh yes, indeed. Fascinating.
+Oh yes, indeed.
+
+[01:37:43] Roger Tolces:  
+Fascinating.
+
+[01:37:43] Art Bell:  
+Very fascinating.
 
 [01:37:43] Roger Tolces:  
 Talking about that interface.
@@ -1552,7 +1582,7 @@ No, indeed not. Absolutely not. But again, I think that certain people must make
 Yes.
 
 [01:46:11] Art Bell:  
-Have reached out and.
+Have reached out and, uh, just-
 
 [01:46:13] Roger Tolces:  
 Don't kid yourself. The wealthiest people are the ones that want to make sure they've got the privacy. You know, they may put money to make sure that your privacy gets legislated out of the way. But take it from me, these people that are in the top that are pulling the strings.
@@ -1845,10 +1875,16 @@ The databases are frightening.
 Well, they are, and when you look at TV commercials now, there's one about identity theft that's kind of cute, where this old lady's laughing about this wonderful car she got because she stole somebody's identity. And I mean, once you've got a person's social security number, and maybe then you get their credit card number, their date of birth. I mean, how much do you need before you can steal a person's life?
 
 [02:05:49] Roger Tolces:  
-Not much, not much, and I know the and it's a horrible, crushing thing to happen to people. It really talk about a major headache and a paper blizzard that's necessary repair it is terrible,
+Not much, not much, and I know the and it's a horrible, crushing thing to happen to people. It really- Talk about a major headache and a- and a paper blizzard that's necessary-
+
+[02:05:59] Art Bell:  
+Oh.
+
+[02:06:00] Roger Tolces:  
+To repair it. It's- it's terrible.
 
 [02:06:01] Art Bell:  
-Yeah, and it sounds just like a cooked up excuse, you know. Somebody's stolen my identity. They've stolen my money. They've stolen my life.
+Oh. Yeah, and, uh, and it sounds just like a cooked up excuse, you know. Somebody's stolen my identity. They've stolen my money. They've stolen my life.
 
 [02:06:10] Roger Tolces:  
 And then you'll be looked at like you're a criminal.

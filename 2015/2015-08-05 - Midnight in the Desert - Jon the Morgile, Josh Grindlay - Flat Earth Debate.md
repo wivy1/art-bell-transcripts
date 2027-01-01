@@ -292,16 +292,16 @@ Okay. So what happens? What happens to that object when it gets beyond the vanis
 There's no vanishing point. If you had, you have to understand some physics here, Jon. It doesn't just vanish. Objects will get smaller and smaller, as you just said. They'll become very very small, but then you don't resolve them any longer because something called diffraction prevents you from resolving them.
 
 [00:20:10] Jon the Morgile:  
-Doctor, with all due respect,
+Doctor, with all due respect, I would- I-
 
 [00:20:12] Josh Grindlay:  
 Your eyes or with the telescope.
 
 [00:20:13] Jon the Morgile:  
-With all due respect,
+With all due respect, I would-
 
 [00:20:14] Art Bell:  
-Jon. Jon, with all due respect, we've got only so much time. Here's another point.
+Okay. Jon. Jon, with all due respect, we've got only so much time. Here's another point.
 
 [00:20:19] Josh Grindlay:  
 I think we're getting off the subject here.
@@ -488,22 +488,34 @@ Well, it's not that elaborate.
 Doctor, doctor, doctor. Let me ask Jon. Let me ask the doctor a question. Look, Jon is a bright guy.
 
 [00:35:16] Josh Grindlay:  
-I'm sure he is. Yeah, but that's why I'm really surprised that you can just get so far down the wrong track, Jon, in thinking about simple geometric concepts. Let's go back to the sun because I think this is fascinating what you're suggesting. If the sun were 3,000 miles away, have you worked out the power that the sun would have to have this magnetic anomaly? What produces light and something that is only 3,000 miles away to illuminate the whole Earth and produce our climate? I assume you're not questioning that the distance from New York to L.A. is 3,000 miles. So, so you've got the sun about as far away from you wherever you are right now. I don't know where you are. It doesn't matter as New York and L.A. are. So so.
+I'm sure he is. Yeah, but that's why I'm really surprised that you can just get so far down the wrong track, Jon, in thinking about simple geometric concepts. Let's go back to the sun because I think this is fascinating what you're suggesting. If the sun were 3,000 miles away, have you worked out the power that the sun would have to have this magnetic anomaly? What produces light and something that is only 3,000 miles away to illuminate the whole Earth and produce our climate? I assume you're not questioning that the distance from New York to L.A. is 3,000 miles. So, so you've got the sun about as far away from you wherever you are right now. I don't know where you are. It doesn't matter-
+
+[00:35:58] Jon the Morgile:  
+South Car- South Carolina.
+
+[00:35:58] Josh Grindlay:  
+as New York and L.A. are. So so. This is-
 
 [00:36:01] Art Bell:  
-Surely you can't believe that, Jon.
+Surely you can't believe that, Jon. Do you?
 
 [00:36:02] Josh Grindlay:  
-This is amazing. How do you?
+This is amazing. How do- how do you get-
 
 [00:36:04] Jon the Morgile:  
-No, it's actually. I mean, it's mathematically proved. I mean, if you would have let me finish, the standard experiment that's done by you know colleges all over the world, the default answer will always be 3,000 miles away to the sun using that Euclidean geometry.
+Oh no, it's actually, it's actually, I mean, it's mathematically proved. I mean, if you would have let me finish, the standard experiment that's done by you know colleges all over the world,
+
+[00:36:13] Art Bell:  
+Mm-hmm.
+
+[00:36:14] Jon the Morgile:  
+the default answer will always be 3,000 miles away to the sun using that Euclidean geometry. Now-
 
 [00:36:19] Josh Grindlay:  
-Okay.
+Okay. So-
 
 [00:36:20] Jon the Morgile:  
-So only by adding a layer of complexity into the equation and assuming that we live on a sphere with a circumference of 25,000 miles, then do you get the nonsensical answer of 93 million miles away?
+Only by adding a layer of complexity into the equation and assuming that we live on a sphere with a circumference of 25,000 miles, then do you get the nonsensical answer of 93 million miles away?
 
 [00:36:34] Josh Grindlay:  
 So, Jon, let's pursue the 3,000 miles because this is really interesting. If it were 3,000 miles, it has to be above us to cast light down onto us. How do I get you know daylight in Chicago and San Francisco and New York all at the same time? If the sun were only 3,000 miles up, there would be a much larger diurnal effect.
@@ -1103,7 +1115,25 @@ Gravity is supposedly due to the mass of the Earth warping space-time.
 No, no, no, no, Jon, no, no, no, no. You're getting confused. You're jumping ahead to Einstein. Warping space-time has nothing whatsoever to do with the Earth's gravity. It's a very teeny, teeny, tiny effect, barely measurable. Measurable. It's been measured. It's not that tiny, but Newton of course had no conception of this. It was 300 years until Einstein told us and instructed us in his brilliant way about the warping of space and time. But that we haven't talked about. If we were talking black holes, which is what I normally like to think about, we'd be having fun discussing warped space time. But gravity on the Earth, no need for any of that. The apple falls from the tree. That's you know what Newton observed and said. My God, how could this happen?
 
 [01:00:07] Jon the Morgile:  
-Because the apple is denser than the air above it, and it's not as dense as the ground below it. So that's where it finds its way to, just like everything else. It's natural. No more things.
+Because the apple is denser than the air above it, and it's not as dense as the ground below it. So that's where it-
+
+[01:00:13] Josh Grindlay:  
+No.
+
+[01:00:14] Jon the Morgile:  
+That's where it finds its way to, just like everything else.
+
+[01:00:15] Josh Grindlay:  
+No.
+
+[01:00:16] Jon the Morgile:  
+It's natural.
+
+[01:00:16] Josh Grindlay:  
+No, no, no.
+
+[01:00:17] Jon the Morgile:  
+It's the natural order of things.
 
 [01:00:19] Josh Grindlay:  
 No, then if that were true, Jon, then we would have everything. If everything were density dependent, all of our laws of motion would be totally different. Airplanes wouldn't fly. Motors wouldn't work. You're defying everything that's around you.
@@ -1208,7 +1238,7 @@ Basic understanding of motion.
 Yeah, I mean, I agree. There are laws like what goes up must come down. I agree, that's a law of physics. But I disagreed that gravity was a simply a theory.
 
 [01:03:56] Josh Grindlay:  
-And what the source of acceleration is, which is gravity, in the case that we're talking about here. Well, so what I'm trying to convince you of is that there is a reasoned approach which has been worked out with great minds, the real heroes of science, people like Newton and then Einstein, much, much later. And you can't deny these guys. They weren't. It had nothing to do with the Earth being round. Of course, the Earth being a globe, as we know it is, allowed many other things to be explained by the same basic laws of motion, and allowed us to get to the moon and to get a spacecraft out to the planet Pluto. All of that wouldn't have been possible without the physics that has been developed and understood over the last 350 years.
+And what the source of acceleration is, which is gravity, in the case that we're talking about here. Well, so what I'm trying to convince you of is that there is a reasoned approach which has been worked out with great minds, the real heroes of science, people like Newton and then Einstein, much, much later. And you can't deny these guys. They weren't. It had nothing to do with the Earth being round. Of course, the Earth being a globe, as we know it is, allowed many other things to be explained by the same basic laws of motion, and allowed us to get to the moon and to get a spacecraft out to the planet Pluto. All of that wouldn't have been possible without the physics that has been developed and understood over the last 350 years. So-
 
 [01:04:44] Art Bell:  
 Well, he thinks all Pluto mission was, you know, fake anyway. So
@@ -1526,10 +1556,10 @@ Yes.
 But not describe very accurately, even his theory. Although I think I see the broad picture of it, it's I think just very unfortunate that one can come to such a limited view and perspective of what the real world is.
 
 [01:16:38] Jon the Morgile:  
-The irony that statement is now.
+The irony of that statement is astound-
 
-[01:16:40] Josh Grindlay:  
-When one has the natural beauty of what the real world is, to understand it right at your fingertips. It's what all of science is all about. You can't just throw it out the window.
+[01:16:38] Josh Grindlay:  
+When one has, when one has the natural beauty of what the real world is, to understand it right at your fingertips. It's what all of science is all about. You can't just throw it out the window.
 
 [01:16:53] Jon the Morgile:  
 No.

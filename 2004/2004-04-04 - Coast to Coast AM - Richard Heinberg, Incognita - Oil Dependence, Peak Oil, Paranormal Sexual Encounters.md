@@ -32,13 +32,25 @@ Yes.
 Everywhere. In other words, in the paranormal or in I don't know, in the whole paranormal world, why wouldn't it be? Well, I guess the answer to that might be, well, because you don't have a body, and so you wouldn't think that sex without the body, without the physical aspect of everything, would play much of a part. But wrong, I guess.
 
 [00:08:36] Dr. Incognita:  
-Well, the way I look at it, the sexual energy is creative energy, and the first creative energy came in when the physical universe started, which was the Big Bang, and that energy is orgasmic energy, and so the spirits that then were formed, because spirit is light, and that is when light started. Was when the starting of the spiritual creation came. Energy first, and with that, the explosive energy. There was a sensation there that was more than just a sensation. It was a oneness of spirit. And so then- excuse me.
+Well, the way I look at it, the sexual energy is creative energy, and the first creative energy came in when the physical universe started, which was the Big Bang, and that energy is orgasmic energy, and so the spirits that then were formed, because spirit is light, and that is when light started. Was when the starting of the spiritual creation came. Energy first, and with that, the explosive energy. There was a sensation there that was more than just a sensation. It was a oneness of spirit.
+
+[00:09:18] Art Bell:  
+And so then-
+
+[00:09:18] Dr. Incognita:  
+Without- excuse me.
 
 [00:09:19] Art Bell:  
 I'm sorry, I didn't mean to interrupt. So the fact they call it the Big Bang is simply coincidental.
 
 [00:09:24] Dr. Incognita:  
-Yes, but you know what? There are many coincidences. We say, oh, they carry the weight of the world on their shoulders, and it's true. If your shoulders are hurting you, you are overburdened with certain things. So we often pick words that are very descriptive of what's going on. And so I find that the energy that's there, we all crave to be one. So we might crave to be one in a physical union, whether it be heterosexual or homosexual or bisexual. It is still a craving to be one, and it replicates then, and that orgasmic energy or reproduces that energy at the beginning when everyone was one without all these divisions and differences that cause us to fight one another with the physical.
+Yes, but you know what?
+
+[00:09:25] Art Bell:  
+Yeah.
+
+[00:09:26] Dr. Incognita:  
+There are many coincidences. We say, oh, they carry the weight of the world on their shoulders, and it's true. If your shoulders are hurting you, you are overburdened with certain things. So we often pick words that are very descriptive of what's going on. And so I find that the energy that's there, we all crave to be one. So we might crave to be one in a physical union, whether it be heterosexual or homosexual or bisexual. It is still a craving to be one, and it replicates then, and that orgasmic energy or reproduces that energy at the beginning when everyone was one without all these divisions and differences that cause us to fight one another with the physical.
 
 [00:10:12] Art Bell:  
 Well, in what way? I mean, I interview people who talk about out-of-body experiences and other aspects of the paranormal. Is that one way that these sexual encounters are occurring? Is it people having out-of-body experiences or what?
@@ -1526,10 +1538,10 @@ Well, in terms of normal life as we're used to it-
 Yes.
 
 [02:07:45] Richard Heinberg:  
-Probably not that much longer, because the natural gas crisis is beating down the door right now. We've only averted a, like a really serious, in-your-face natural gas crisis in the last-
+Probably not that much longer, because the natural gas crisis is beating down the door right now. We've only averted a, like a really serious, in-your-face natural gas crisis in the last year.
 
 [02:07:58] Art Bell:  
-10 years, 15 years, 20 years?
+10 years, 15 years, 20 years? Give me a num-
 
 [02:08:01] Richard Heinberg:  
 Oh, no, no, no, no. We're talking about within the next two or three years with natural gas.
