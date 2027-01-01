@@ -1018,7 +1018,7 @@ But I mean, I understand. And all I'm trying to say is, American foreign policy.
 Yes.
 
 [00:48:46] Caller 8 (Kurt):  
-We hit pharmaceutical factories and hospitals. We know that nobody cares. It happens. People just kind of turn on the news and see it for a few minutes, and they flip to Seinfeld or something. They don't care. Those people are getting revenge against us.
+We hit pharmaceutical factories and hospitals. We know that. Nobody cares. It happens. People just kind of turn on the news and see it for a few minutes, and they flip to Seinfeld or something. They don't care. Those people are getting revenge against us.
 
 [00:48:58] Art Bell:  
 All right. So what was done then, in some ways, from some points of view, was justified? You're saying by what we have done?
