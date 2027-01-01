@@ -584,7 +584,7 @@ I beg your pardon.
 Why do you think he thought he couldn't do it, or said he couldn't do it?
 
 [00:36:03] Gordon Lightfoot:  
-Maybe it was the way the melody moved me. You know, maybe it was the key. I don't know. Maybe he just didn't feel comfortable with it.
+Maybe it was the way the melody moves. You know, maybe it was the key. I don't know. Maybe he just didn't feel comfortable with it.
 
 [00:36:13] Art Bell:  
 And I always thought he could have done anything.

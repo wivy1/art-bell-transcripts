@@ -29,7 +29,7 @@ So did I. Thanks a lot.
 And we just all fell in love. I had Lee Hazlewood on.
 
 [00:08:29] Nancy Sinatra:  
-I heard that. I wish that I was laughing when I was listening to the song just now. That he must be thrilled because I know that he's getting royalties every time you play that song.
+I heard that. I wish that- I was laughing when I was listening to the song just now about- he must be thrilled because I know that he's getting royalties every time you play that song.
 
 [00:08:41] Art Bell:  
 I'm certain he is. Yes.

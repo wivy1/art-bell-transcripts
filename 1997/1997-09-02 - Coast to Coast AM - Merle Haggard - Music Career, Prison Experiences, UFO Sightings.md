@@ -32,7 +32,7 @@ I've been in situations similar to that, where be with people that were bigger s
 Yeah, actually, you're a big enough star as it is. What do you do about that when you have people chasing you? It happens.
 
 [00:05:58] Merle Haggard:  
-It happens, and it's an individual, a brand new deal every time. I just got back from shooting a little game of pool here in the hotel, and the guy grabbed my hand and like broke my hand.
+It happens, and it's an individual, a brand new deal every time. I just got back from shooting a little game of pool here in the hotel, and the guy grabbed my hand and like to broke my hand.
 
 [00:06:11] Art Bell:  
 Really?
@@ -134,7 +134,7 @@ And but when I woke up in the hole and realized where I was at, I made a turnaro
 And you could have been. You probably could have been in another timeline. You could have been. You know, some other. I believe there may be different timelines, and if there are, you could have made a different decision, go a whole different way.
 
 [00:16:44] Merle Haggard:  
-That's right. And I did make a decision to come out and do everything I could. I never was afraid of work. I came out and went to work as an electrician for my brother. I was 22 years old, and I started playing four nights a week in a little bar in Bakersfield. And for $10 a night, and that was 1960. And then one thing led to another. By 1962, I was in Las Vegas working the best country band on the West Coast, Wynn Stewart. I worked there on East Fremont back in Las Vegas, which is a little town.
+That's right. And I did make a decision to come out and do everything I could. I never was afraid of work. I came out and went to work as an electrician for my brother. I was 22 years old, and I started playing four nights a week in a little bar in Bakersfield. And for $10 a night, and that was 1960. And then one thing led to another. By 1962, I was in Las Vegas working the best country band on the West Coast, Wynn Stewart. I worked there on East Fremont back when Las Vegas was just a little town.
 
 [00:17:23] Art Bell:  
 Yeah, that's when I lived there. It was about 150,000. It's 1 million people.
@@ -614,13 +614,13 @@ Here's the real world.
 Here's how nature actually works. Yeah, and I've wondered about same thing myself because they promise one thing, of course, and they always do another.
 
 [00:53:44] Merle Haggard:  
-They said, you know, like President Carter. I think I heard this on your show. Said that if he was elected president, one of the things he would level with the public about would be UFOs.
+They said, you know, like President Carter. I think I heard this on your show. Said that if he was elected president, one of the things he would level with the public about would be-
 
 [00:54:00] Art Bell:  
-The UFOs.
+UFOs.
 
 [00:54:00] Merle Haggard:  
-And then when he was asked about that after he was in office, he looked and tears came in his eyes.
+The UFOs. And then when he was asked about that after he was in office, he looked and tears came in his eyes.
 
 [00:54:08] Art Bell:  
 Yeah, now somebody went to one of his book signings, and tears. That's right. The guy made contact with the president and asked him why he never followed through, and he just stopped dead, and tears came to his eyes. He's that kind of guy. So you know that you might be right. They might sort of lay down the rules of the road for a president once he gets into office. I don't know, but I do know this: what's going on back in Washington right now? I used to talk a lot about politics years and years and years ago, but what they're doing back there right now is not particularly relevant to our lives. I mean, the arguments they're having aren't real arguments. The games are-
