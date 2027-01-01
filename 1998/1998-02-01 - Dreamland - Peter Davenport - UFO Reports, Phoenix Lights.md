@@ -1423,8 +1423,8 @@ Mm-hmm.
 [01:19:02] Art Bell:  
 And I filled out a MUFON report and sent it in, and never heard another word. Now, you're very public. You're on my program. You're on-I presume-other programs from time to time, and you willingly tape and put out over the air exactly what you get. Generally, when you file a report with MUFON, it's my experience that it kind of disappears into a black hole, and the public really never hears about it.
 
-[01:19:33] Peter Davenport:  
-I have heard these comments, but I must say that I'm really not comfortable in discussing what other people or other organizations do in this field. The field is rife with these internecine battles that take place between personalities. And I, first of all, I choose to avoid it. It drains my energy and wastes my time. Number two, I feel this is not perhaps not the proper venue for airing dirty laundry, if there would be any in this case.
+[01:19:32] Peter Davenport:  
+Mm-hmm. I have heard these comments, but I must say, Art, that I'm really not comfortable in discussing what other people or other organizations do in this field. The field is rife with these internecine battles that take place between personalities. And I, first of all, I choose to avoid it. It drains my energy and wastes my time. Number two, I feel this is not perhaps not the proper venue for airing dirty laundry, if there would be any in this case.
 
 [01:20:05] Art Bell:  
 It may be just a matter of bureaucracy, Peter. In other words, your organization is small, fast, reactive.
@@ -1451,10 +1451,10 @@ Wouldn't you imagine that the people who came to see you would have gone to see 
 He may have. They may have. I don't know. I presume MUFON would be as discreet as we try to be. In which case, we would have heard nothing from them. We would expect to hear nothing from them under any circumstance if they made a pledge to honor that anonymity of the people who came to us.
 
 [01:21:02] Art Bell:  
-Okay.
+Okay. If you-
 
 [01:21:03] Peter Davenport:  
-They may have gone to other people.
+They may have gone to other people as well.
 
 [01:21:04] Art Bell:  
 All right. If you have any other tapes you'd like to share with the audience, let us do that now. At the bottom of the hour, coming out of that, we'll take some phone calls.
@@ -1499,7 +1499,7 @@ That is correct from the standpoint of independence, and it's terribly kind of y
 Sure, go ahead.
 
 [01:24:49] Peter Davenport:  
-It's the National UFO Reporting Center, PO Box 45623. Next line is University Station. That's a post office in Seattle, and it's Seattle, Washington, and the zip code is 98145. And I am terribly grateful to not only you but to those many people who have now sent very modest contributions to us. That's going to allow us to do a great deal more.
+It's the National UFO Reporting Center, PO Box 45623. Next line is University Station. That's a post office in Seattle, and it's Seattle, Washington, and the zip code is 98145. And I am terribly grateful to not only you but to those many people who have now sent very modest contributions to us. That's going to allow us to do a great deal more work.
 
 [01:25:14] Art Bell:  
 I understand. Once again, the National UFO Reporting Center, PO Box 45623, University Station, Seattle, Washington. And what's the zip code, please?
