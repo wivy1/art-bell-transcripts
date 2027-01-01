@@ -712,7 +712,7 @@ Yes.
 And then there've been other studies where, at the University of Wisconsin, where the Dalai Lama has flown in a bunch of his chief and experienced monks, and they've been they've wired them up with EEG machines, you know, studying their brainwaves to see what happens. And those are the studies that showed they go into a gamma state, and it even surprised the researchers because they also thought the brain slows down during meditation. Well, for these intention masters, it doesn't; it speeds up.
 
 [01:07:24] Art Bell:  
-Okay. All right. So we can measure the fact that the brains are going into this gamma state, we can measure that something unusual is happening with their brains. We can even verify that it really works, but we don't. I think we do not understand how it works. Do we?
+Okay. All right. So we can measure the fact that the brains are going into this gamma state, we can measure that something unusual is happening with their brains. We can even verify that it really works, but we don't- I think we do not understand how it works. Do we?
 
 [01:07:46] Lynne McTaggart:  
 How how what works? How intention works?

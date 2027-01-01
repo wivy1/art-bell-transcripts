@@ -1235,7 +1235,7 @@ I'm not. I'm not going to be able to defend a thing, Art. I'm defending with all
 Well, what it's going to require is the kind of understanding we were talking about a few moments ago. Reading the Koran, for example, understanding our enemy is key to acting appropriately.
 
 [01:21:12] Howard Bloom:  
-And you know, there are books coming out right now. Don't read Peter Bergen's book about Osama because Peter Bergen, unfortunately, who is one of the experts on Osama and should know better, doesn't seem to have a clue. He does. He has not studied Islamic history at all. He's ignorant. But there are authors right now who are bringing out books of Osama speeches. Now, this is the problem with Osama speeches. They, in the same way that if I were to say to you, I believe in- or, Art, certainly you believe in the Constitution and in the principles of Thomas Jefferson, don't you?
+And you know, there are books coming out right now. Don't read Peter Bergen's book about Osama because Peter Bergen, unfortunately, who is one of the experts on Osama and should know better, doesn't seem to have a clue. He does- he has not studied Islamic history at all. He's ignorant. But there are authors right now who are bringing out books of Osama speeches. Now, this is the problem with Osama speeches. They, in the same way that if I were to say to you, I believe in- or, Art, certainly you believe in the Constitution and in the principles of Thomas Jefferson, don't you?
 
 [01:21:50] Art Bell:  
 Can you give me a rundown? He says, averting that one. Can you give me a rundown of Osama's last two delivered speeches?

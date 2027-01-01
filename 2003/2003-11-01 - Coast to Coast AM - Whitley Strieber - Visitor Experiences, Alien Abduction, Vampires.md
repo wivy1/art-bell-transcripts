@@ -716,7 +716,7 @@ Yeah, changes polarization.
 That's right. That's a normal process.
 
 [00:50:05] Whitley Strieber:  
-Absolutely. Except what's not normal is it didn't finish. It did. It's not on the same plane as it normally is. It's about halfway there, so the solar's magnetic, the sun's magnetic field is not in a normal state, and in addition, in last August, some scientists announced that cosmic dust was beginning to enter our solar system because the sun's magnetic field is not keeping it out any longer. Now, this is very important. There's a sort of a maverick scientist called Paul LaViolette. He may have been on your show. I don't know. You might know him.
+Absolutely. Except what's not normal is it didn't finish. It did- it's not on the same plane as it normally is. It's about halfway there, so the solar's magnetic, the sun's magnetic field is not in a normal state, and in addition, in last August, some scientists announced that cosmic dust was beginning to enter our solar system because the sun's magnetic field is not keeping it out any longer. Now, this is very important. There's a sort of a maverick scientist called Paul LaViolette. He may have been on your show. I don't know. You might know him.
 
 [00:50:47] Art Bell:  
 Yes.

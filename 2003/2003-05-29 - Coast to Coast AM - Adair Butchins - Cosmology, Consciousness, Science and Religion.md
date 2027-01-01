@@ -715,7 +715,7 @@ Well, my own theory, my own condition is, I think there's definitely a system at
 Okay. Honest.
 
 [01:10:36] Adair Butchins:  
-I do believe that the laws of physics are paramount and they cannot be changed. And I do not. I believe the universe is orderly. I don't think that suddenly gravity will be reversed and we'll all fly off the world, or that the speed of light will change or anything like that. We can't prove it won't.
+I do believe that the laws of physics are paramount and they cannot be changed. And I do not- I believe the universe is orderly. I don't think that suddenly gravity will be reversed and we'll all fly off the world, or that the speed of light will change or anything like that. We can't prove it won't.
 
 [01:11:02] Art Bell:  
 Oh well, let's see. There is one condition that could begin to do that sort of thing. If the ever expanding universe instead began to snap back like a rubber band, then you would be rather surprised at the backwards things that would begin to occur. People would be falling up, and all kinds of water would be coming out of glasses, and it'd be a terrible world.
