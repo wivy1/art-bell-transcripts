@@ -1025,13 +1025,13 @@ And then there's that nasty timeline thing, right?
 That's right. And you know, if there's no feedback, then you can't know that. But now that we're in the computer age, you can keep a track record on known targets and find out over hundreds and hundreds of sessions how good you are, and how accurate you are on questions of, let's say, the color of an object, or the size, or the shape, or something like that. Then, when you do one of these, what's called esoteric targets, then you can look back at your track record and say, well, I can't prove it, but I can prove that I'm right 90% of the time.
 
 [01:06:25] Art Bell:  
-All right, Mark in Tucson, fast blast me a computer question. I can get these questions while we're on the air. It's pretty cool. He says, and I don't know if this is true. Aaron Donahue, a remote viewer of some renown, readily says remote viewing is occult in nature. Fallen angels, demons have the answers. Many deceptive and misleading, others true and based on their immense knowledge, that's pretty heavy duty. Do you know if Aaron has that view that it's somewhat occult in nature?
+All right, Mark in Tucson, fast blast me a computer question. I can get these questions while we're on the air. It's pretty cool. He says, and I don't know if this is true, "Aaron Donahue, a remote viewer of some renown, readily says remote viewing is occult in nature. Fallen angels, demons have the answers. Many deceptive and misleading, others true and based on their immense knowledge." That's pretty heavy duty. Do you know if Aaron has that view that it's somewhat occult in nature?
 
 [01:06:57] Lyn Buchanan:  
-There, I think he has that view. He does.
+There, I think he has that view.
 
 [01:07:00] Art Bell:  
-Okay.
+He does. Okay.
 
 [01:07:00] Lyn Buchanan:  
 I think also from what I've seen on the internet, his name is mainly bandied around by him. But from what I've seen on the internet, he holds that, and he is trying to come up with something that is better than remote viewing and will outmode it. And you know, I wish him success.

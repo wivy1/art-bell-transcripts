@@ -1211,7 +1211,7 @@ I'm getting a lot of requests via Fast Blast. You know, I have the computer thin
 I don't do that anymore. But hey, I actually get paid to hack these days. So now I, you know, what I used to do illegally for the intellectual challenge and pursuit of knowledge and thrill. Now I actually it's a business because companies hire me to test for their security failures. You know, banks and even even some U.S. government agencies. So it's quite interesting that you can take a skill for which you can get into trouble and now actually do something that that benefits the community and also is as challenging and making living from it.
 
 [01:30:57] Art Bell:  
-Okay, we'll get back to social engineering in a second. I do want to ask, sort of as we go along. I mean, this is a very relevant question. Hydro zero five zero three from Portland, Oregon, wants to know: Ask Kevin Art, would you please about Wi-Fi hacking and war driving and accessing unsecured networks? Very popular these days. I must tell you, Kevin, I have friends who war drive. So-
+Okay, we'll get back to social engineering in a second. I do want to ask, sort of as we go along. I mean, this is a very relevant question. Hydro zero five zero three from Portland, Oregon, wants to know: "Ask Kevin, Art, would you please, about Wi-Fi hacking and war driving and accessing unsecured networks?" Very popular these days. I must tell you, Kevin, I have friends who war drive. So-
 
 [01:31:28] Kevin Mitnick:  
 All those amateur radio operators.

@@ -255,13 +255,16 @@ Yeah, we went to Northridge, and then now we're going to go to Mount Shasta. We'
 Really?
 
 [00:14:39] Caller 5 (Ronald):  
-So we're going to go up to Mount Shasta and wait it out. Then after that, if Florida's still there, we're headed Florida.
+So we're going to go up to Mount Shasta and wait it out. Then after that, if Florida's still there, we're headed-
 
-[00:14:46] Caller 6 (Mike):  
-Can I ask a question? Just clarify this thing that's going to hit us. How can you possibly know where it's going to hit?
+[00:14:46] Art Bell:  
+Florida? Can I ask a question, just to clarify? This thing that's going to hit us, how can you possibly know where it's going to hit?
 
-[00:14:54] Art Bell:  
-That was exactly my question. It was going to come out. Thank you, Mike.
+[00:14:54] Caller 6 (Mike):  
+That was exactly my question. It was going to come out.
+
+[00:14:57] Art Bell:  
+Thank you, Mike.
 
 [00:14:59] Caller 5 (Ronald):  
 Well, I've been watching a lot of documentaries and videos on YouTube and reading a lot of different information that say that most of it agrees that the area that it's going to hit is going to be Puerto Rico on the 23rd, and it's supposed to split the United States in half. Some conspiracy theorists think that it might be a Tesla ray that's going to strike instead as part of a government, you know, whatever the global military-industrial complex is doing. But I think it's going to be an asteroid. So does my wife, because one hit Russia in 2014 or '13, or last year-

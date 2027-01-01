@@ -2497,7 +2497,7 @@ All right. I think this is a war that will take time. I like your idea, but I ju
 We don't care if it's absurd. We want ideas. This is a thinking out of the box exercise for everybody. I'm Art Bell.
 
 [01:52:29] Art Bell:  
-Well, let's see. Gary in Oceanside, California. Fast blast to me, Art. Send in massive amounts of hookers to overcome these sexually repressed morons. Wild card line? No, first-time caller line. You're on the air.
+Well, let's see. Gary in Oceanside, California, fast blasts to me, "Art, send in massive amounts of hookers to overcome these sexually repressed morons." Wild card line? No, first-time caller line. You're on the air.
 
 [01:52:54] Caller 32 (Doug):  
 Good evening, Art.

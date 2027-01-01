@@ -1606,7 +1606,7 @@ You're evading the question.
 Oh, what's that? Oh, what they would say? I, I agree with-
 
 [02:10:43] Art Bell:  
-You know, we're talking about the religious view versus perhaps the legal view. Legally, abortion is perfectly all right in America, and as the facts are here said, conservative and liberal courts have both alike ruled that it shall remain legal. And if a woman has a right to choose whether or not to kill a fetus, why shouldn't she be able to choose her partner in marriage?
+You know, we're talking about the religious view versus perhaps the legal view. Legally, abortion is perfectly all right in America, and as the faxer here said, conservative and liberal courts have both alike ruled that it shall remain legal. And if a woman has a right to choose whether or not to kill a fetus, why shouldn't she be able to choose her partner in marriage?
 
 [02:11:09] Caller 20 (Joseph):  
 Well, oh, partner in marriage. Well, it just goes back to nature. You have to look at nature, and you know animals don't really kill their offspring.
@@ -2302,7 +2302,7 @@ Well, it's not normal for me to be pleased seeing Nazis marching down the street
 That's true. That's true. Okay, that's all I wanted to say.
 
 [02:47:36] Art Bell:  
-I appreciate your saying it. Thank you. I appreciate you saying it. I've got a lot of good faxes here. "Art, constitutionally speaking, you're absolutely right. What froths me are policies held by some firms allowing benefits to be shared among cohabitating gay partners, but not so for heterosexuals." Aha! "Given this, plus the practical considerations, or lack thereof, having been there myself, maybe all marriage should be illegal." Greg in Los Angeles. Yeah, I know a number of people who would probably express that opinion. Just do away with marriage altogether. Everybody be will be equal. Society is not ready for that either. Greg, wild card line, you're on the air. Hello.
+I appreciate your saying it. Thank you. I appreciate you saying it. I've got a lot of good faxes here. "Art, constitutionally speaking, you're absolutely right. What froths me are policies held by some firms allowing benefits to be shared among cohabitating gay partners, but not so for heterosexuals." Aha! "Given this, plus the practical considerations, or lack thereof, having been there myself, maybe all marriage should be illegal." Greg in Los Angeles. Yeah, I know a number of people who would probably express that opinion. Just do away with marriage altogether. Everybody be will be equal. Society is not ready for that either, Greg. Wild card line, you're on the air. Hello.
 
 [02:48:32] Caller 29 (Bruce):  
 Hi, Art. This is Bruce from Tempe, Arizona.

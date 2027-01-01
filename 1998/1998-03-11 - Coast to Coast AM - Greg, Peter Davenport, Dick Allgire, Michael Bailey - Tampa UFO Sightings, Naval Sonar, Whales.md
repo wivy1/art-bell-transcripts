@@ -290,7 +290,7 @@ All right. In my yard, and as I stepped outside, I could see coming towards us. 
 Mm-hmm.
 
 [00:29:54] Danny Oakes (recording):  
-And they go immediately straight up, and then I mean they just disappear. They disappear. It was absolutely astonishing. I've been flying for 30 years. I've seen every kind of rocket, every kind of missile, tied air-to-air, ground-to-air, air-to-ground. I've seen it explode. This was not any kind of aircraft in this world. I've never seen anything like it. They recorded anything on radar? And the man explained to me, he said, well, son, you don't really have to be worried about this. This was airplanes shooting flares out of Patrick Air Force Base. And I'm thinking, this is totally ridiculous. What I saw happen was no way a flare.
+And they go immediately straight up, and then I mean they just disappear. They disappear. It was absolutely astonishing. I've been flying for 30 years. I've seen every kind of rocket, every kind of missile, tied air-to-air, ground-to-air, air-to-ground. I've seen it explode. This was not any kind of aircraft from this world. I've never seen anything like it. They recorded anything on radar? And the man explained to me, he said, well, son, you don't really have to be worried about this. This was airplanes shooting flares out of Patrick Air Force Base. And I'm thinking, this is totally ridiculous. What I saw happen was no way a flare.
 
 [00:30:31] Peter Davenport:  
 Mm-hmm.

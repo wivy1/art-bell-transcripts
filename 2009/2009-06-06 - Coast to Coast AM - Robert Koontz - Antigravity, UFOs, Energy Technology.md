@@ -715,7 +715,7 @@ Okay, I haven't seen the photograph yet, but I'm compelled to ask: How do you kn
 Well, the choices are not that many. Basically, the electromagnetic interaction is the interaction we have engineering capability over. We can't really engineer gravity very much. We can move dirt around, but it's pretty hard to make waves in the sky moving dirt around. The nuclear interaction is short range, and this effect that I'm seeing in the sky over California, the pic in the picture of Dr. Bearden, apparently is the result of the electrom of a long range force, and presumably the electromagnetic interaction is involved. But I know of no way that the electromagnetic ordinary electromagnetic interaction would produce those waves. So I conclude that it is possibly scalar radiation from a-
 
 [01:41:11] Art Bell:  
-Okay, Richard in Wisconsin writes to me or fast blast me when two photons disappear. The energy he says converts to element 116, which is very unstable.
+Okay, Richard in Wisconsin writes to me or fast blast me: "When two photons disappear, the energy," he says, "converts to element 116, which is very unstable."
 
 [01:41:20] Robert Koontz:  
 I, well, no comment.

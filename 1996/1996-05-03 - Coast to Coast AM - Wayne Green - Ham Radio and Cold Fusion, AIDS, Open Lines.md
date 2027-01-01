@@ -4630,7 +4630,7 @@ Sure.
 I haven't heard you say anything tonight.
 
 [03:01:31] Art Bell:  
-Oh, I read. What do you mean? I didn't say anything. I read the facts from him when I came on the air.
+Oh, I read. What do you mean I didn't say anything? I read the fax from him when I came on the air.
 
 [03:01:37] Caller 32 (Rick):  
 Oh, I missed. I missed. I was listening on and off through the night.
