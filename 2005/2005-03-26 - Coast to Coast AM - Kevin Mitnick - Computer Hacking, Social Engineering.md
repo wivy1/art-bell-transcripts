@@ -563,7 +563,7 @@ For about three years.
 Three years.
 
 [00:54:37] Kevin Mitnick:  
-And the time I was a fugitive, I adopted new identities, and I
+And the time I was a fugitive, I adopted new identities, and I worked-
 
 [00:54:40] Art Bell:  
 Holy mackerel!
@@ -605,7 +605,7 @@ And I moved to Raleigh, North Carolina. And, uh, uh-
 What's it like, uh, being I mean, knowing the FBI is after you, knowing that you blow your cover and you're going to prison, and for three years like that, what's that like?
 
 [00:55:29] Kevin Mitnick:  
-Well, I treated it as that as I was running from the law. I I had a in my mindset in my mind. I treated it as if I was living an adventure, or as if I was just like an undercover covert type agent, you know, living living a cover under a cover identity.
+Well, I treated it as that as I was running from the law. I I had a in my mindset, in my mind's eye, I treated it as if I was- as if I was living an adventure, or as if I was just like an undercover covert type agent, you know, living living a cover under a cover identity.
 
 [00:55:48] Art Bell:  
 And how old were you at the time?
@@ -668,7 +668,7 @@ Sure.
 Is a lot of the source code, except for like Microsoft Windows, which I wasn't interested in at the time. You know, it's pretty much one open source. So now anybody can get the source for free.
 
 [00:57:08] Art Bell:  
-Well, there's so many holes in a lot of what Microsoft, of course, they've been. My God, I think I have actually more patches for my operating system than I do megabytes of operating system. Well, I'm serious. You got to see the patch. You know, when you do a defrag, you can see it. You can see all the patches down there. My God, it's bigger than the operating system. So there must be a lot of holes in Microsoft stuff. Has that code ever, ever been stolen? Or I mean, has anybody? Otherwise, how do they know about all these codes or backdoors and you know secret ways to get in?
+Well, there's so many holes in a lot of what Microsoft, of course, they've been. My God, I think I have actually more patches for my operating system than I do megabytes of operating system. Well, I'm serious. You ought to see the patch. You know, when you do a defrag, you can see it. You can see all the patches down there. My God, it's bigger than the operating system. So there must be a lot of holes in Microsoft stuff. Has that code ever, ever been stolen? Or I mean, has anybody? Otherwise, how do they know about all these codes or backdoors and you know secret ways to get in?
 
 [00:57:42] Kevin Mitnick:  
 Oh yeah, Microsoft. In fact, you know, several months ago, some of their source code was released onto the internet.
@@ -1274,7 +1274,7 @@ No, because of the implementation of the protocol because of a flaw in the imple
 Yes.
 
 [01:33:47] Kevin Mitnick:  
-Then you could take the output from this program and run it through another program called WebCrack, and basically derive the Web key. And so, for any companies that are running, you know, with Web enabled, those are also easily hacked.
+Then you could take the output from this program and run it through another program called WEPCrack, and basically derive the WEP key. And so, for any companies that are running, you know, with WEP enabled, those are also easily hacked.
 
 [01:34:02] Art Bell:  
 Yes.

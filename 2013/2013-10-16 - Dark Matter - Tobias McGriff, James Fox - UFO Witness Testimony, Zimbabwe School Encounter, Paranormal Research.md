@@ -1280,13 +1280,13 @@ Yeah, I was. Yeah, it's so funny you should say that. Yeah. Well, one of my part
 No question about it.
 
 [02:48:18] James Fox:  
-Yeah, yeah. I mean, they all passed lie detector tests, and
+Yeah, yeah. I mean, they all passed lie detector tests, and it's a really solid case.
 
 [02:48:21] Art Bell:  
 You know, I think the inside of the craft story was absolutely terrifying. Really terrifying.
 
 [02:48:27] James Fox:  
-Oh my gosh! Yeah, I mean, he just he I just heard him tell it three days ago. Funny enough, and then it's kind of funny your listener called that one in. Yeah, when he came to, and yeah, how aggressive he was, and one of the things I remember just now the details of when he was trying to when he came to and he woke up on the table, he thought he was in a hospital, but then his eyes were slightly blurred and he slowly started to get his vision back, and he realized there were no doctors that he'd ever seen before. And of course, once again, he described the smaller beings, but he said he was so weak that he was trying to hit them away from him, but he was swinging in slow motion, and his arm slowly.
+Oh my gosh! Yeah, I mean, he just he I just heard him tell it three days ago. Funny enough, and then it's kind of funny your listener called that one in. Yeah, when he came to, and yeah, how aggressive he was, and one of the things I remember just now the details of when he was trying to when he came to and he woke up on the table, he thought he was in a hospital, but then his eyes were slightly blurred and he slowly started to get his vision back, and he realized there were no doctors that he'd ever seen before. And of course, once again, he described the smaller beings, but he said he was so weak that he was trying to hit them away from him, but he was swinging in slow motion, and his arms felt really heavy.
 
 [02:49:05] Art Bell:  
 Well, I probably, you know, it's been a long time. I should probably get Travis back on the program. Pittsburgh, Pennsylvania brings Dane. Hello, Dane.
@@ -1658,7 +1658,13 @@ I know he's an alien. He's an alien contactee, right? I'm not familiar with his 
 I, I'm. You know, I've got to be honest with you, gentlemen. I can't hear very well. It's a lot of background noise.
 
 [03:06:33] Art Bell:  
-There is, and I just cut some of it out. Riley Martin is who he was talking about. He's apparently a talk show host and contactee somewhere here on Sirius on this show.
+There is, and I just cut some of it out.
+
+[03:06:35] Tobias McGriff:  
+I hear that as well.
+
+[03:06:36] Art Bell:  
+Riley Martin is who he was talking about. He's apparently a talk show host and contactee somewhere here on Sirius on this show.
 
 [03:06:43] James Fox:  
 Okay, so yeah, no, I don't know anything about him. I'm sorry.
@@ -1709,9 +1715,15 @@ That's great. I had a kind of like a thought there. Like I don't know, are these
 I wouldn't be surprised, Bob. I wouldn't be surprised at all. That has happened to me any number of times.
 
 [03:09:42] Caller 15 (Bob):  
-Right. And then wouldn't it be kind of cool that you'd have firsthand information and be able to come down and you know see it for yourself? You know, that would kind of.
+Right. And then wouldn't it be kind of cool that you'd have firsthand information and be able to come down and you know see it for yourself? You know, that would kind of-
 
 [03:09:55] James Fox:  
+Can I-
+
+[03:09:57] Art Bell:  
+Yeah, go ahead.
+
+[03:09:57] James Fox:  
 Can I take this opportunity to mention this because exactly, sir, what you just said. One of our benefactors for the 701 is very very successful businessman Larry Frisella out of Philadelphia, and he'd heard all these different stories about these military guys that had you know evidence, photographic evidence, or documentation, or pieces of a alleged crash site or something like this. You know, there's been many, many tales over the decades of these bits of evidence that have been swept away, or swept under the carpet, or sent off to D.C. and never to be seen or heard from ever again. And Larry said, you know, he's a very wealthy guy. He said, well, why don't we put up an award reward? And he's very serious about this, for *701*, of $100,000 for anyone who can produce such evidence. And I can vouch for the guy; he could easily cover this kind of reward. So we did, and we announced it actually a couple of months back. Lee Speigel and Open Minds actually jointly wrote an article about it, and you know we got some pretty good response initially, and then I got a couple of emails and phone messages from people that said, "Well, we're going to need a lot more to come forward with the stuff we've got,"
 
 and I'd like to make the announcement today that if anybody out there, we have an active $100,000 reward for evidence photographic. You know, it's obviously one says, "Well, what defines clear evidence?" You know, anything official, it's photographic or video filmed would be considered very good evidence. If there's any particular smoking gun document or a piece of an alleged crash from a crash site, we consider that to be evidence. And if anyone out there listening is in possession of such evidence, they'd like to come forward, they feel like they're going to jeopardize possibly their pension or anything else. We could generate a lot more than $100,000. You've got my word on that. To go out to `701themovie.com` and please, pretty pleased with sugar on top. Get in touch with us if they want to speak face to face. We can make arrangements to do that as well. But I did want to take the opportunity, Art Bell. I hope you don't mind.

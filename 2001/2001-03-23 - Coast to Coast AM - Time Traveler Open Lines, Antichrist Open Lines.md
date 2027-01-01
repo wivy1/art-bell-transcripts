@@ -883,7 +883,7 @@ If they're in us, that's what I call it.
 That's what I call it too. They possess us.
 
 [00:51:29] Art Bell:  
-You know what? If this were real, now here's the only problem I've got: if what you're telling me would be real, I mean, I've seen Star Trek. I've seen Kirk get thrown on the floor, tortured when he would do the kind of thing that you and I are doing right now. If aliens were actually in each one of us, then my talking about this on the air openly with you would cause me to go thrashing around on the floor in pain, holding my head, screaming, and or saying for you.
+You know what? If this were real, now here's the only problem I've got: if what you're telling me would be real, I mean, I've seen Star Trek. I've seen Kirk get thrown on the floor, tortured when he would do the kind of thing that you and I are doing right now. If aliens were actually in each one of us, then my talking about this on the air openly with you would cause me to go thrashing around on the floor in pain, holding my head, screaming, and/or same for you.
 
 [00:51:59] Caller 6:  
 Yes, it's not something that we notice though. It's- they don't have physical form. They are some kind of something else, but they don't have physical form, and they possess us this way. Right now in the world today, nobody is aware of it. I am aware of it because I have a computer in my brain. The computer was put in my brain in 1992 through an MRI scan.
@@ -2368,7 +2368,13 @@ And at the same time, I felt this sensation. You know, whenever you've been on a
 Oh yes.
 
 [01:40:02] Caller 15:  
-I felt that sensation. It wasn't unpleasant, but I also felt that something was happening, and I remember thinking at the time, not out loud. My friend, he was, he did have some CIA type work. He suffered one head wound too many. A nice guy, but I mean, not particularly sharp. And I was thinking of all the people I have with me at this time. I've got him with. Anyway, what happened was the car stops? I estimate I maybe proceeded about 6 inches. Net distance gained. I try to start it. The car would not start. So this, to make a long story short, it went on for hours. The car did not stop. Finally, I was going to roll the turn the car around, roll it down the hill to Tecopa Hot Springs where I had a base.
+I felt that sensation. It wasn't unpleasant, but I also felt that something was happening, and I remember thinking at the time, not out loud. My friend, he was, he did have some CIA type work. He suffered one head wound too many. A nice guy, but I mean, not particularly sharp. And I was thinking of all the people I have with me at this time. I've got him with. Anyway, what happened was the car stops? I estimate I maybe proceeded about 6 inches. Net distance gained. I try to start it. The car would not start. So this, to make a long story short-
+
+[01:40:45] Art Bell:  
+Thank you.
+
+[01:40:45] Caller 15:  
+It went on for hours. The car did not stop. Finally, I was going to roll the turn the car around, roll it down the hill to Tecopa Hot Springs where I had a base.
 
 [01:40:55] Art Bell:  
 Yeah.
@@ -3103,13 +3109,19 @@ She's crying. Like the last.
 She's crying.
 
 [02:06:11] Caller 19:  
-The last one I had.
+The last one I had, I was standing-
 
 [02:06:13] Art Bell:  
-That's not good. That's not good.
+That's not good.
+
+[02:06:14] Caller 19:  
+Sorry.
+
+[02:06:14] Art Bell:  
+That's not good.
 
 [02:06:15] Caller 19:  
-I know. I was the last one I had. I was standing in the middle of a street. There was like violence.
+I know. I was- the last one I had, I was standing in the middle of a street. There was like violence.
 
 [02:06:23] Art Bell:  
 Yes.
@@ -3547,7 +3559,13 @@ He doesn't want you to think there's anything on the other side to hope for and 
 No. He just wants you to give everything up to him.
 
 [02:20:38] Art Bell:  
-Live and be on his side. Live for the moment and pleasure. Isn't that what he said?
+Live for the-
+
+[02:20:38] Caller 22:  
+And be on- and be on his side.
+
+[02:20:40] Art Bell:  
+Live for the moment and pleasure. Isn't that what he said?
 
 [02:20:43] Caller 22:  
 That's it, sir.
@@ -4309,7 +4327,7 @@ I hope not, too.
 I don't know either. Also, a thought came to me. This may also. I remember on the Phil Donahue show the last time they had another scare about meat.
 
 [02:43:48] Art Bell:  
-And probably half of them would have had fries with it.
+And fully half of them would have had fries with it.
 
 [02:43:50] Caller 28 (Esther):  
 Yeah, but somebody asked on the Phil Donahue show that I don't remember what type of meat scare that was, but they said would kosher meat be all right? And the answer was, well, kosher meat drains the blood, and therefore it takes not only the bad stuff but the vitamins out.
@@ -5287,7 +5305,13 @@ Because I told people that I believed I was dead at first.
 Oh. Well, see, people don't take that well.
 
 [03:08:29] Caller 37:  
-No, not in the future either. And so I'm pretty much now-I don't know-it's just I'm pretty much now just sitting back and waiting to see if these things formulate. Unfortunately, I've got to wait a long time to see if it all formulates. I can say one thing: there's a tree that's cut down that should never have been cut down. It's not good. There was a tree that got cut down. They got cut down.
+No, not in the future either. And so I'm pretty much now-I don't know-it's just I'm pretty much now just sitting back and waiting to see if these things formulate. Unfortunately, I've got to wait a long time-
+
+[03:08:42] Art Bell:  
+To see if it all comes true.
+
+[03:08:43] Caller 37:  
+I can say one thing: there's a tree that's cut down that should never have been cut down. It's not good. There was a tree that got cut down. They got cut down.
 
 [03:08:51] Art Bell:  
 Of all the trees that we've cut down, there was one special tree that we should not have.
@@ -5857,7 +5881,7 @@ Well, I'm trying to tell you.
 Okay.
 
 [03:28:20] Caller 40:  
-All right. So he was Jesus Christ of the Latter-day Saints. He come over from South America. He used to be Jesus or Jesus.
+All right. So he was Jesus Christ of the Latter-day Saints. He come over from South America. He used to be Jesus or Jesús.
 
 [03:28:28] Art Bell:  
 You come up from South America, not over. You come over from Europe.

@@ -658,7 +658,7 @@ No. No. Probably the one that could be most related, probably in some ways, not 
 Reptile. Reptilian,
 
 [01:08:02] Harold Chacon:  
-But not completely.
+Could be a reptile, but not completely. Not completely.
 
 [01:08:03] Art Bell:  
 But but enough difference so it definitely was not earthly reptilian.
@@ -1388,9 +1388,6 @@ And that is through the skin you can see the sections of the skull or the plates
 
 [01:47:02] Art Bell:  
 All right, all right. Hold it right there for a second. We've got a break. We'll be right back. We're at the bottom of the hour. I'm Art Bell. This is Coast to Coast AM.
-
-[01:47:15] Ross Mitchell:  
-We'll be right back. When
 
 [01:48:14] Ross Mitchell (recording):  
 Art Bell is taking your calls from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. This is Coast to Coast AM with Art Bell. Now here again is Art.
@@ -3608,7 +3605,7 @@ He knows intimately now about the Freemasons.
 [03:35:32] Art Bell:  
 All right. Appreciate the call. There you are, gentlemen. Listen, we're out of time. I want to give you one more opportunity. You've got a book. Finally, it's taken a long time. And again, the name of your book is
 
-[03:35:46] Robert Raith:  
+[03:35:46] Jonathan Reed:  
 Link: An Extraterrestrial Odyssey.
 
 [03:35:50] Art Bell:  

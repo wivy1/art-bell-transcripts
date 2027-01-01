@@ -587,7 +587,7 @@ Yeah.
 Better your phone than you. So anyway, if you were on the line when Mount Hood went, it would be very cool to listen. So try to get through if it seems to be going.
 
 [00:42:57] Caller 9 (Tim):  
-Yeah, actually, I don't know if you hear anything because when Mount St Helens blew up,
+Yeah, actually, I don't know if you'd hear anything because when Mount St Helens blew up,
 
 [00:43:00] Art Bell:  
 Yeah,
@@ -1912,13 +1912,7 @@ You know, in Las Vegas, we have something called the blacklist. That's a list of
 Well, I'm allowed because I don't take that much out.
 
 [01:59:47] Art Bell:  
-No.
-
-[01:59:47] Joseph DeLouise:  
-So
-
-[01:59:47] Art Bell:  
-I was wondering if you'd been blacklisted. No, huh?
+No. So I was wondering if you'd been blacklisted. No, huh?
 
 [01:59:50] Joseph DeLouise:  
 No, not yet, and I'll never be blacklisted because I don't gamble that much. I have a little fun. 15, 20, 25 minutes, a half hour at most. As soon as the dice gets cold, forget it. Goodbye.

@@ -674,10 +674,10 @@ I don't know. Not sure what the symptoms are.
 Anyway, what's the deal?
 
 [00:37:46] Caller 10 (James):  
-Ah, no. I was. You played this commercial, this ongoing thing for a while, and I drive a-
+Ah, no. I was. You played this commercial, this ongoing thing for a while, and I drive a- You there?
 
 [00:37:57] Art Bell:  
-You there? You said I drive it, and then you blanked out. I mean, this telephone connection sucks. Hello? Now he's gone altogether. You see, that's what I mean. Why do people use telephone? And why do people even sell telephones like that? They call that telephone communication. You just heard it, just as I did. Totally next to useless. What a giant step behind for mankind. West of the Rockies, you're on the air.
+You said "I drive a," and then you blanked out. I mean, this telephone connection sucks. Hello? Now he's gone altogether. You see, that's what I mean. Why do people use telephone? And why do people even sell telephones like that? They call that telephone communication. You just heard it, just as I did. Totally next to useless. What a giant step behind for mankind. West of the Rockies, you're on the air.
 
 [00:38:28] Caller 11:  
 Hi, how are you doing?
@@ -1229,7 +1229,13 @@ There is a duality on all levels.
 For example, I wouldn't want to be anywhere near the energy field of say Charlie Manson. You think he's possessed?
 
 [01:07:22] Ginny Porter:  
-I think he definitely is. He is. He definitely is. In fact, I think many of the people multiple.
+I think he definitely is.
+
+[01:07:24] Art Bell:  
+He is.
+
+[01:07:24] Ginny Porter:  
+He definitely is. In fact, I think many of the people multiple.
 
 [01:07:29] Art Bell:  
 How about a little pro bono work? I mean, now you could really prove to the world if two or three days from now, or a week from now, Charlie's weaving baskets in his cell.
@@ -1394,13 +1400,13 @@ No, that's I don't really think I could explain it either because I know it's ta
 Sure, sure.
 
 [01:14:45] Diana Burney:  
-And it's taken me quite a while to get the confidence and the clarity to do that. So-
+And it's taken me quite a while to get the confidence and the clarity to do that. So that's a good question.
 
 [01:14:50] Art Bell:  
-Do you think it's a talent inherent in all human beings at some level or another?
+Do you think this is- do you think it's a talent inherent in all human beings at some level or another?
 
 [01:14:57] Ginny Porter:  
-I don't think I'll answer that, Art. And I actually do not think that's necessarily true. I think that everyone actually has psychic gifts, and it's a matter of exploring those. But psychic gifts is like the whole football field, and you can choose different ones. And but as far as let's say using dowsing as an example, I've tried dowsing, and I actually it's very, very difficult for me because it's just something that I've realized it's not appropriate for me, and I get information in different ways. So I think that it's a matter of determining or figuring out what it is that you do best, and then doing that, and really putting your energy behind that.
+I don't think- I'll answer that, Art. And I actually do not think that's necessarily true. I think that everyone actually has psychic gifts, and it's a matter of exploring those. But psychic gifts is like the whole football field, and you can choose different ones. And but as far as let's say using dowsing as an example, I've tried dowsing, and I actually it's very, very difficult for me because it's just something that I've realized it's not appropriate for me, and I get information in different ways. So I think that it's a matter of determining or figuring out what it is that you do best, and then doing that, and really putting your energy behind that.
 
 [01:15:44] Art Bell:  
 And what is it you do best?
@@ -1559,7 +1565,7 @@ Then there is a in a number of states they require if somebody has passed away i
 How did you get involved? How did they come? Why were you part of this story?
 
 [01:21:58] Diana Burney:  
-Oh well, we worked. We were asked to clear the Versace mansion.
+Oh well, we were- we were asked to clear the Versace mansion.
 
 [01:22:02] Art Bell:  
 Versace.
@@ -2738,10 +2744,16 @@ The anomaly was a thing that you announced from a fax from a couple of gentlemen
 You know, I don't remember that.
 
 [02:22:11] Caller 16:  
-Well, it's it. Well, it was on the air. You announced it,
+Well, it's it. Well, it was on the air. You announced it, and-
 
 [02:22:16] Art Bell:  
-And that's entirely possible. It's closing in on me, sir. I'm forgetting things.
+Yeah, that's entirely possible.
+
+[02:22:19] Caller 16:  
+And I-
+
+[02:22:19] Art Bell:  
+It's closing in on me, sir. I'm forgetting things.
 
 [02:22:22] Caller 16:  
 Well, I do have photographs of that, and in the meantime, I have contacted pretty much every credible scientist on the face of this earth that can so far not tell me what I have here.

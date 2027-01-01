@@ -1676,7 +1676,7 @@ Oh, how interesting!
 I wondered what comments he had on that.
 
 [01:41:11] Rama P. Coomaraswamy:  
-Well, I think that that's a good point.
+Well, if it's- I think that that's a good point.
 
 [01:41:18] Art Bell:  
 Is it a good point? In other words, if there was love in the traditional way that we understand love, you know, which itself is an intangible, but there wasn't sexual consummation, you're saying then you would think of it, it it would not be evil?
@@ -2581,10 +2581,7 @@ Well, it's very hard to say because there are disturbed people, and you know, on
 Right. No, I just simply asked if if such things have been recorded. If if if in fact you believe that there have been attacks by demons of that sort.
 
 [02:23:37] Rama P. Coomaraswamy:  
-Well, yes, I think that there have been,
-
-[02:23:40] Rama P. Coomaraswamy:  
-But I'm very hesitant to be specific about that. However, I think she is quite right to be fearful of this person and to take every precaution to avoid him.
+Well, yes, I think that there have been, but I'm very hesitant to be specific about that. However, I think she is quite right to be fearful of this person and to take every precaution to avoid him.
 
 [02:23:56] Art Bell:  
 Okay. East of the Rockies, you're on the air with Father Coomaraswamy. Hi.

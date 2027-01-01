@@ -134,7 +134,7 @@ Yeah.
 "Dead Like Me", I guess, is being carried on the Sci-Fi Channel. Is that correct?
 
 [00:17:19] Caller 2:  
-Yes.
+Yes. It's a pretty good show.
 
 [00:17:20] Art Bell:  
 Yeah. So those who missed it originally can now catch it.
@@ -367,7 +367,13 @@ Oh, good Lord.
 It is J.C. Webster the Third, God's ten star general in the war against media pornography, and I'm calling tonight to I don't know why you are not defending the bravest man in Hollywood tonight, who is taking a stand for Christians everywhere and is being persecuted because he is a Christian, Mel Gibson. They are they framed him. They're persecuting him because he made the most beautiful movie ever, The Passion of the Christ.
 
 [00:32:32] Art Bell:  
-Well, The Passion of the Christ was indeed a beautiful movie. They're not persecuting him because of that.
+Well, The Passion of the Christ was indeed a beautiful movie.
+
+[00:32:34] Caller 8 (J.C. Webster III):  
+It was beautiful!
+
+[00:32:34] Art Bell:  
+They're not, they're not, they're not persecuting him because of that.
 
 [00:32:38] Caller 8 (J.C. Webster III):  
 Yes, they are.
@@ -1403,7 +1409,7 @@ No. You're absolutely correct. I just can't figure out how we fire the American 
 Well, my wife likes to say that when China gets there, we'll want to get there too, and China and India are working on it. In fact, China and India are negotiating with some of the space solar power people that I've been spending my time with over the last few weeks.
 
 [02:00:23] Art Bell:  
-But there has got to be a better reason to go to space than to beat the other guy, and that's the only thing that really got us there before.
+But there has got to be a better reason to go to space than to beat the other guy, and that's the only thing that really got us there before, frankly.
 
 [02:00:30] Howard Bloom:  
 Well, that got us there before. "We're not doing this because it's easy. We're doing it because it's hard," said John F. Kennedy, and what he didn't put in is, "We're doing it to beat the Russians."
@@ -2046,10 +2052,10 @@ Okay, Howard, quickly, very quickly, because we're about out of time. Plug your 
 Oh, the books. Okay, *The Lucifer Principle: A Scientific Expedition into the Forces of History*, which will describe to you an awful lot of the mechanisms behind the kinds of wars, hatreds, and even J.C., the caller we were talking about, and *Global Brain: The Evolution of Mass Mind from the Big Bang to the 21st Century*.
 
 [02:40:21] Art Bell:  
-Anything that can explain J.C. has got to be read. All right, my friend.
+Anything that can explain J.C. has got to be read. All right, my friend. Listen, you have a great night.
 
 [02:40:25] Howard Bloom:  
-Listen, you have a great day.
+Well, you've got it in Lucifer Principle.
 
 [02:40:27] Art Bell:  
 You take care.

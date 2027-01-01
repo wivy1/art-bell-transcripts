@@ -1193,7 +1193,7 @@ Okay.
 Okay, that is a I take it a daytime during the week answered number or what?
 
 [02:23:42] Douglas G. Richards:  
-As far as I know, probably at twenty five in the morning there won't be anybody there.
+As far as I know, probably at twenty of five in the morning there won't be anybody there.
 
 [02:23:48] Art Bell:  
 1-800-333-4499. Is that correct?
@@ -1301,7 +1301,7 @@ In Hebrew, the only way that the Jews could represent the both male and female o
 I see.
 
 [02:29:09] Caller 2 (Richard):  
-When it was translated, the Greek said, "Oh, this must be a mistake," and made it male, and it's just
+When it was translated, the Greek said, "Oh, this must be a mistake," and made it male, and it's just been-
 
 [02:29:16] Art Bell:  
 So that's how it happened.
@@ -1682,7 +1682,7 @@ Right.
 Sure.
 
 [02:57:41] Caller 6 (Rhonda):  
-But I was wondering because you were saying something about who have had really bad experiences in their life, oftentimes have the bad NED or NDE.
+But I was wondering because you were saying something about people who have had really bad experiences in their life, oftentimes have the bad NED or NDE.
 
 [02:57:55] Art Bell:  
 Yes.

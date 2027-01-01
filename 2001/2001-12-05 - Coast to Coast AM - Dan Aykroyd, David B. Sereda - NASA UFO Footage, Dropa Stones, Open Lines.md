@@ -1003,7 +1003,7 @@ What do you believe, David?
 Well, I think Catholics you know believe that conception is when the you know when the being comes into and.
 
 [01:13:56] David B. Sereda:  
-Yeah, at the moment of oh, you mean at the moment? Sorry.
+Yeah, at the moment of- Oh, you mean at the moment? Sorry, at the moment of birth or the-
 
 [01:13:59] Dan Aykroyd:  
 At the moment of conception, I think is mostly. I mean, that seems to be the Catholic and good Christian.
@@ -1481,10 +1481,16 @@ Actually, I thought Einstein suggested that if you did achieve the speed of ligh
 That's exactly, and you're right. That's the next evolution of it. If you did achieve the speed of light, you would literally have to transform into light. So if you look at why a photon can do the speed of light, it's because it has no mass. It basically is called a massless particle. So again, where is this going? Dr. Earl Van Landingham, director of propulsion, power, and energy at NASA, told me again the energy part of the equation, and that when you consider that the great amounts of energy that it takes for a spacecraft to do the speed of light, he said we would detect a signal well advanced in the arrival of the spacecraft. Well, where do we detect high energy signals? When we look at how we actually observe phenomena as humans, we observe things in light speed time, and we actually look at things in regards to light. How do we actually make high energy observations? Well, in the electromagnetic spectrum, at the bottom of the spectrum, you have radio and TV waves. Higher in frequency than that, you have microwaves, then you have infrared. All of these spectrum are invisible but detectable to humans at this point with our current technology. Right, and as you go higher into the spectrum, you're what you're actually observing is higher and higher levels of energy. So, in regards to Van Landingham's statement, where we should be looking to see greater energy signaled is not down in radio where SETI is looking, but rather up into the visible and the near ultraviolet, the far ultraviolet, the extreme ultraviolet, and even higher into X-ray and gamma ray waves. And that's exactly where NASA is looking.
 
 [01:51:36] Art Bell:  
-And by the way, where Frank was looking.
+And by the way, SET-
+
+[01:51:37] Dan Aykroyd:  
+Where Frank was looking.
+
+[01:51:37] Art Bell:  
+Yes. SETI, SETI-
 
 [01:51:37] David B. Sereda:  
-Yes, and that's exactly where Frank was looking.
+And that's exactly where Frank was looking.
 
 [01:51:39] Art Bell:  
 SETI is also moving in that direction.
@@ -1891,10 +1897,10 @@ It was beautiful. It was just vivid and wonderful. And you know, it's that type.
 Oh yes, the Marfa.
 
 [02:38:02] Dan Aykroyd:  
-Go to Alpine and go 30 miles west of Alpine and park your car at the state certified paranormal mystery parking lot because the state of Texas has right there Marfa Mystery Lights, and gives you a little table and a chair and a place to pull your RV over and watch those lights. And they appear every night between dusk and dawn, and they hop around, they change colors. I've sighted them with an infrared viewer. I've seen them with the naked eye. I've had people with me. The thing is, there's nothing out there to produce them. There's no gas. There's no. It's not a car. It's not a generator. But
+Go to Alpine and go 30 miles west of Alpine and park your car at the state certified paranormal mystery parking lot because the state of Texas has right there Marfa Mystery Lights, and gives you a little table and a chair and a place to pull your RV over and watch those lights. And they appear every night between dusk and dawn, and they hop around, they change colors. I've sighted them with an infrared viewer. I've seen them with the naked eye. I've had people with me. The thing is, there's nothing out there to produce them. There's no gas. There's no. It's not a car. It's not a generator.
 
 [02:38:40] Art Bell:  
-They're there.
+It- but they're there.
 
 [02:38:41] Dan Aykroyd:  
 They're there, and that is a true paranormal mystery and one recognized by the state of Texas.

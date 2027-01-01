@@ -1034,7 +1034,7 @@ Yes,
 Which are date sensitive and in some cases at least.
 
 [00:54:00] Stuart H. Rodman:  
-Correct. In some cases, that's true. In some cases, not, and that's kind of why there's a debate going on somewhere or some confusion about the information that's been coming out of NERC lately as it's been delivered to the U.S. Department of Energy because there are automated parts that do not have date sensitivity and so therefore are not Y2K vulnerable. But what I'm going to be speaking about are the parts that NERC has positively, absolutely identified with any, without any doubt, as being date sensitive.
+Correct. In some cases, that's true. In some cases, not, and that's kind of why there's a debate going on somewhat or some confusion about the information that's been coming out of NERC lately as it's been delivered to the U.S. Department of Energy because there are automated parts that do not have date sensitivity and so therefore are not Y2K vulnerable. But what I'm going to be speaking about are the parts that NERC has positively, absolutely identified with any, without any doubt, as being date sensitive.
 
 [00:54:31] Art Bell:  
 Okay.
@@ -2243,7 +2243,7 @@ All right,
 It'll be necessary.
 
 [01:56:11] Art Bell:  
-I understand, and I appreciate the input. So there's a fellow who says that's exactly what they're planning. Obviously, someone signed on to this NERC plan.
+I understand, and I appreciate the heads-up. So there's a fellow who says that's exactly what they're planning. Obviously, someone signed on to this NERC plan.
 
 [01:56:22] Stuart H. Rodman:  
 Yes, and people that want to know more about the NERC plan can reach NERC on the web at `www.nerc.com`, or they can go to my website and there is a link.

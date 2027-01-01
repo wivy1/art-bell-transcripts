@@ -440,13 +440,13 @@ I put it back on my chest. I didn't put it back in my chest.
 Oh,
 
 [00:40:35] Caller 6 (Terry):  
-When it was in a test tube.
+When it was in a test tube. And it turned back to a solid again.
 
 [00:40:37] Art Bell:  
-So you mean, kind of like a baby that has been birthed. You put it on your chest and sort of let it gurgle.
+So you mean, kind of like a baby that has been birthed. You put it on your chest and sort of let it gurgle?
 
 [00:40:45] Caller 6 (Terry):  
-It was a solid, but when we removed it, it turned to a liquid. And then when I put it back on my chest, when it was in a test tube, it turned back to a solid again.
+Yeah, basically. It was a solid, but when we removed it, it turned to a liquid. And then when I put it back on my chest, when it was in a test tube, it turned back to a solid again.
 
 [00:40:59] Art Bell:  
 You are indeed. Hi everybody. Okay, here we go. We tried to do this last week, and we couldn't get hold of Professor Bell in New York City of all places. Not only did his hotel room phone not work, but he went to the business center of the hotel, and that didn't work either.
@@ -579,7 +579,7 @@ Anybody making guesses about how long ago the water was, as you described, it mi
 Well, one thing that the rovers can't do is tell us the age of the rocks. I mean, if you were a geologist on the Earth, you'd go out to the field, pick up some rocks, you'd bring them back to your laboratory, and there's all kinds of equipment that can do radioactive age dating on rocks, and it'll tell you how old these things are. Right now, that equipment takes up you know giant university laboratories, and no one has yet figured out how to miniaturize that to be the size of a laptop computer or something that you can stick on a spacecraft, a rover, or a lander. So we don't have the capability to do that kind of age dating on other planets yet, and unlike the situation with the moon rocks from the astronauts, we haven't brought any rocks back from Mars from the surface of Mars yet.
 
 [00:57:56] Art Bell:  
-No, but we do have rocks. I think that we believe have come from Mars.
+No, but we do have rocks, I think, that we believe have come from Mars, don't we?
 
 [00:58:00] Jim Bell:  
 That's correct. We have some meteorites. About 20 meteorites have come from Mars, believed to have come from Mars. We don't know where on Mars they came from, and they seem to have come from not the uppermost surface, but from beneath the surface, ejected off the planet in a giant asteroid or comet crash or many giant asteroid and comet crashes. So those aren't you know the best kind of samples because we don't know where they came from, and we can't tie that place to a specific, specific age. So the rovers can't tell us in detail how old these places are.
@@ -668,7 +668,7 @@ Is there any indication from either one of these now aged machines that there wa
 No, nothing, nothing that I could point to, nothing that I've ever seen presented that's unambiguous. Partly, it's a limitation of the rovers. We don't have organic chemistry laboratories on board, so if there were some sort of microscopic bacterial life form on the surface, which is unlikely, and we can come back and talk about why. If there were something that was microscopic instead of macroscopic, we don't have a very good way of detecting it with these rovers. They're rock thumpers. They're geologists. They have cameras. We can take beautiful pictures, and if a little green man got up and walked in front of the camera, we'd see that. Or
 
 [01:07:08] Art Bell:  
-Well, what about a cockroach?
+Well, what about a cockroach or something?
 
 [01:07:10] Jim Bell:  
 A cockroach, we would see. Yes, we would see that too. We would see any kind of insects, and we've certainly taken more than 160,000 pictures now, looking for any kind of evidence, even fossils. No, no unambiguous evidence that I've seen presented. We haven't seen anything Bizarre or you know lifelike in terms of the chemistry or the mineralogy, but the rovers aren't really optimized to do that kind of a life detection experiment. That was attempted back in the '70s. You probably remember the Viking landers that were sent in the '70s, and there were life detection experiments there. And for the most part, they came up pretty negative. And it's you know it's a harsh environment on the surface. There's no ozone layer like we have to protect the surface from ultraviolet radiation. It's extremely cold, very, very dry. So it's a very hostile environment.

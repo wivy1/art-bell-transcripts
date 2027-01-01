@@ -2333,7 +2333,7 @@ Jonathan just called me on my cell phone and said for you to try calling him aga
 All right, I'll try that in a few moments. We're coming up to a break. I want to finish with Dan, so we'll pick it all back up and put it back together. I hope at the bottom of the hour. So, Dan, may I ask you this? Beyond any shadow of a doubt, how convinced are you that all of this is absolutely real, Dan?
 
 [02:56:40] Dan Iaria:  
-I am absolutely 100% convinced that it's real. I have no doubt at all. It's disturbing and it's hard to wrap your mind around because it doesn't really fit in the life that we've grown up with. But unfortunately, or fortunately, depending on how you look at it is 100% true.
+I am absolutely 100% convinced that it's real. I have no doubt at all. It's disturbing and it's hard to wrap your mind around because it doesn't really fit in the life that we've grown up with. But unfortunately, or fortunately, depending on how you're looking at it, it is 100% true.
 
 [02:56:58] Art Bell:  
 Are there any holes in the story? I mean, you must have questioned things yourself. People ask a million questions. I'll never be able to satisfy them all. And ask, you know, on our Fast Blast here or on the phones or whatever. People will ask a million questions. I will never do them all. Service. You must have asked a million questions. Did you always get good answers?
@@ -2381,7 +2381,13 @@ Yeah, the marker tree that you see near the obelisk is pretty telling. If you se
 Well, Dan, I really want to thank you for coming on the air tonight. I really do, and I'm sure that by now we've got the link up there, right? And so everybody can go take a look. Thank you, Dan.
 
 [02:59:09] Dan Iaria:  
-Can I mention one other thing? Very quick, really quickly. We're going to be in San Diego on May 6th, and we're going to be in Philadelphia on March 25th presenting. So, wanted to get that information out.
+Can I mention one other thing?
+
+[02:59:10] Art Bell:  
+Very quickly.
+
+[02:59:11] Dan Iaria:  
+Real quickly. We're going to be in San Diego on May 6th, and we're going to be in Philadelphia on March 25th presenting. So, wanted to get that information out.
 
 [02:59:19] Art Bell:  
 Is that on your website?

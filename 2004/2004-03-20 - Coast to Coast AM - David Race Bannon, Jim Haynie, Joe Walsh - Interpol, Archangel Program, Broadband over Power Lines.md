@@ -1040,7 +1040,7 @@ Well, I, you know what, I understand. I, God, I hate to say it, but I understand
 I have not come to that conclusion.
 
 [01:47:10] Art Bell:  
-I did. It didn't sound like that.
+I di- It didn't sound like that.
 
 [01:47:11] David Race Bannon:  
 Yeah, my feelings are very mixed on the issue.

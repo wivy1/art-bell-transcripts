@@ -829,7 +829,7 @@ Well, I know him, and I've been to his lab.
 Oh, I see.
 
 [00:47:35] Claude Swanson:  
-And he, you know, he is one of the pioneers in demonstrating that our science, the laws of our science, really can be changed by consciousness.
+And he, you know, he is one of the pioneers in demonstrating that our science, the laws of our science, really can be changed by conscious-
 
 [00:47:49] Art Bell:  
 By - did we just lose you?
@@ -838,7 +838,7 @@ By - did we just lose you?
 No, I'm still here. I don't know what that was.
 
 [00:47:53] Art Bell:  
-Okay, by conscious-
+Okay, by conscious something.
 
 [00:47:54] Claude Swanson:  
 Well, by consciousness and by energy forces, basically.
@@ -1648,7 +1648,7 @@ Yeah.
 Then it backs it up. I mean, it does say, well, we can make these kinds of changes. How much have you observed? And there's been a lot of proof offered out there of you know people with, I don't know, cancers and X-rays both before and after that kind of thing. Have you looked into all of that enough so that it you know you say, oh yeah, it's real?
 
 [01:43:10] Claude Swanson:  
-I've done. I've read enough of the reports in the literature, scientific literature, from people who study these things to be convinced that there are people who really can do this, and that there's a real effect going on there. And certainly, I would also, if I were sick, probably look to.
+I've done. I've read enough of the reports in the literature, scientific literature, from people who study these things to be convinced that there are people who really can do this, and that there's a real effect going on there. And certainly, I would also, if I were sick, probably look to those-
 
 [01:43:28] Art Bell:  
 It's going to be my next question. In other words, you researched it enough to really, honestly, if you got sick with some sort of terminal something, what would you do? Would you go to a regular doctor and do that, or would you forget the regular doctor and do that?

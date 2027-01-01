@@ -572,7 +572,13 @@ Okay.
 And that will lead us hopefully to the major predictions for these times that he has put and that are in the book as well.
 
 [00:48:48] Art Bell:  
-Okay. All right. Well, I guess first you've got to lay as much as you can about the credibility of the Meier case itself, because any predictions that would be forthcoming would they have to rest on something? Reflect back on whatever credibility we can establish for what happened to Billy Meier.
+Okay. All right. Well, I guess first you've got to lay as much as you can about the credibility of the Meier case itself, because any predictions that would be forthcoming would-
+
+[00:49:01] Michael Horn:  
+They have to rest on something.
+
+[00:49:02] Art Bell:  
+Reflect back on whatever credibility we can establish for what happened to Billy Meier.
 
 [00:49:07] Michael Horn:  
 Exactly. If I may start just to say a little bit about the scientific evaluations that had been done on the physical evidence that Meier presented, that he accumulated between '75 and '78. Most people do not know that there was a fair amount of scrutiny. You mentioned sound recording that you have the WAV file that was sent to you.
@@ -1719,13 +1725,19 @@ That would have been there. It would have gone.
 There it would have gone. Maybe.
 
 [02:06:39] Michael Horn:  
-Well, they continue on about this war because they're quite specific about consequences of it, that it would last for as long as it would. They said the northern hemisphere will be largely destroyed by nuclear fires and radioactive, you know, radiation. It would annihilate virtually the entire animal and plant world as well. But the that would
+Well, they continue on about this war because they're quite specific about consequences of it, that it would last for as long as it would. They said the northern hemisphere will be largely destroyed by nuclear fires and radioactive, you know, radiation. It would annihilate virtually the entire animal and plant world as well. But the-
 
 [02:06:59] Art Bell:  
-That would be us, folks.
+That would, that would be us, folks.
 
 [02:07:00] Michael Horn:  
-That would be us. That would be us. And I think you know, if we, I'm not, I don't want to sensationalize this. I'm a reporter. This is what's in there. We can argue with...
+That would be us.
+
+[02:07:00] Art Bell:  
+Northern hemisphere.
+
+[02:07:01] Michael Horn:  
+That would be us. And I think you know, if we, I'm not, I don't want to sensationalize this. I'm a reporter. This is what's in there. We can argue with...
 
 [02:07:08] Art Bell:  
 No, that's fine. You just tell me what's in there.

@@ -623,7 +623,7 @@ Right. I believe in existence of God, but I deny Him in my life, and I deny Him 
 I have never met or talked with anybody who said what you just said. I've never. You're the first one, Harlot. Do you think there are many people like yourself?
 
 [00:55:10] Harlot the Witch:  
-Art, I know dozens. They are secretly motivating. We are a movement, and it is not just here; is nationwide, worldwide. We proclaim and uphold all evil. We uphold Satan. We are children of the devil, and I want to touch on something here in a moment because I know what kind of reaction that just caused in peoples out there, Dwight America, and other places.
+Art, I know dozens. They are secretly motivating. We are a movement, and it is not just here; is nationwide, worldwide. We proclaim and uphold all evil. We uphold Satan. We are children of the devil, and I want to touch on something here in a moment because I know what kind of reaction that just caused in peoples out there throughout America and other places.
 
 [00:55:36] Art Bell:  
 Oh yes,
@@ -1633,14 +1633,17 @@ And because it is my mission to do so, I do pray for you.
 [02:18:42] Harlot the Witch:  
 Hello.
 
+[02:18:43] Art Bell:  
+Did you-
+
 [02:18:43] Caller 12:  
-Did you?
+I'm here.
 
 [02:18:44] Art Bell:  
 Yeah. Do you hear him?
 
 [02:18:45] Harlot the Witch:  
-He said, "Pray well."
+He said, "Pray what?"
 
 [02:18:46] Caller 12:  
 I said, "Because it is my mission to do so, I do pray for you, regardless of what you want."
@@ -1907,10 +1910,10 @@ Yeah, she did. I've never been there yet, but I will be there soon. One of these
 I'm gonna be out here right now. Anyways, what I was gonna ask you is, so I mean, like we practice like ancient Egyptian high magic, and I do believe that you know the order tends to think that you know they're on like a godly path and everything.
 
 [02:36:10] Harlot the Witch:  
-Oh,
+Oh, you're-
 
 [02:36:11] Caller 14 (Soror S.D.):  
-You're. But to me, I know that you know because I mean we're not supposed to. We're taught like different in each grade. You progress. You're taught different things, different of the Western mysteries, different rituals and so on, and it's just like I've done evil things to people. I've almost killed someone before who's hurt me very badly, and you know what? It's you know I just felt that this person deserved what they got. You know.
+But to me, I know that you know because I mean we're not supposed to. We're taught like different in each grade. You progress. You're taught different things, different of the Western mysteries, different rituals and so on, and it's just like I've done evil things to people. I've almost killed someone before who's hurt me very badly, and you know what? It's you know I just felt that this person deserved what they got. You know.
 
 [02:36:37] Harlot the Witch:  
 That's right.
@@ -2132,10 +2135,16 @@ Did she have justification in that beating?
 No. Me and my sister learned to walk on eggshells at a very early age.
 
 [02:48:10] Harlot the Witch:  
-Okay. Well, a lot of that, hon. There are people in this world. I have known people with a godly faith that have went overboard with abuse. Okay. But, ma'am, if you're the type of person,
+Okay. Well, a lot of that, hon. There are people in this world. I have known people with a godly faith that have went overboard with abuse.
 
-[02:48:24] Caller 15 (Naomi):  
-You would love that.
+[02:48:22] Caller 15 (Naomi):  
+Okay. But you seem like
+
+[02:48:22] Harlot the Witch:  
+And ma'am, if there's-
+
+[02:48:23] Caller 15 (Naomi):  
+you're the type of person, you would love that.
 
 [02:48:25] Harlot the Witch:  
 Ma'am,

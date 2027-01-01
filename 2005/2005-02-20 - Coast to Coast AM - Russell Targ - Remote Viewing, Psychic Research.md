@@ -1186,10 +1186,10 @@ Well, I was going to ask, has it been going on long enough to establish any sort
 What we find is that in applied remote viewing, we're right about two-thirds of the time, whether we're forecasting the market or looking for missing heiress.
 
 [01:54:01] Art Bell:  
-All right. Well, my question-
+All right. Well, my question, though -
 
 [01:54:02] Russell Targ:  
-I want to just very briefly invite experienced, trained remote viewers to send me an email if they would like to work with us on changing the paradigm.
+So I want to just very briefly invite experienced, trained remote viewers to send me an email if they would like to work with us on changing the paradigm.
 
 [01:54:13] Art Bell:  
 By all means, I'm sure you'll get plenty of response. But my question was about a cosmic ethical barrier. In other words, is there any? Is there no limit to what can be done, both on the positive end, the negative side? What some people might consider the negative side-personal gain-some people might consider that sort of a beyond some sort of ethical line for all of this. But apparently, there is no such line. Is that right?
@@ -1276,7 +1276,7 @@ Not when she's behind the wheel. No.
 So there's a whole literature of people talking about sex on the astral plane, and that's not what we did at SRI, because we were always concerned that we didn't want someone to have a bad experience. But there is no doubt that as you move your awareness into space time, that you can have a strong interaction with a distant person.
 
 [01:59:12] Art Bell:  
-Well -
+Well, as -
 
 [01:59:12] Russell Targ:  
 And there's a significant literature about that.

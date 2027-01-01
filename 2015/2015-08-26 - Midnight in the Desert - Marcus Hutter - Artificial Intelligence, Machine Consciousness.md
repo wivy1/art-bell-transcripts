@@ -43,7 +43,7 @@ So that's an interesting question.
 Hmm.
 
 [00:05:48] Marcus Hutter:  
-So the interesting thing is that many things we believed to be very hard to achieve in AI, so things we thought you know, require a lot of intelligence and therefore should be hard to solve, turned out to be rather easy. I don't want to oversimplify, but one of the first big successes was Deep Blue, playing chess on a grandmaster level. And I mean, chess was the Drosophila par excellence for intelligence. And so this problem has been solved only 20 years ago. On the other hand, simple things like speech recognition, right? Every child with you know five years of age or so can understand speech. Took much longer to solve or get algorithms which work reasonably well. And so your question was how complicated this algorithm is. Yeah, it's hard to put a number on it. But so it turns out that the good old-fashioned approach to AI, where you design a system particularly to solve a certain problem, has limitations. I can come to the details later. And the more modern approach, which is called the machine learning approach, where you design actually in a sense a very dumb system, like a baby, and then you train it to learn or acquire a certain skill. So that this approach is much more flexible.
+So the interesting thing is that many things we believed to be very hard to achieve in AI, so things we thought you know, require a lot of intelligence and therefore should be hard to solve, turned out to be rather easy. I don't want to oversimplify, but one of the first big successes was Deep Blue, playing chess on a grandmaster level. And I mean, chess was the Drosophila par excellence for intelligence. And so this problem has been solved only 20 years ago. On the other hand, simple things like speech recognition, right? Every child with you know five years of age or so can understand speech. Took much longer to solve or get algorithms which work reasonably well. And so your question was how complicated this algorithm is. Yeah, it's hard to put a number on it. But so it turns out that the good old-fashioned approach to AI, where you design a system particularly to solve a certain problem, has limitations. I can come to the details later. And the more modern approach, which is called the machine learning approach, where you design actually in a sense a very dumb system, like a baby, and then you train it to learn or acquire a certain skill. So that this approach is much more flexible. And it works much better.
 
 [00:07:09] Art Bell:  
 Is that really the- is that the right word, Professor? "Train it." That implies the learning process.
@@ -661,10 +661,10 @@ Okay. Well, what specifically do you think Hawking is concerned about?
 Look, Hawking is not an expert in artificial intelligence, and that's often the problem if people who are very famous in one field start to talk about a different field. So, I think he doesn't have any more credibility in having fear than many others. And there is a valid risk, and we have to be careful, like with all technological developments. But there is also a chance, and this depends on society, on political structures, and so on, that we can get it right.
 
 [01:06:05] Art Bell:  
-All right, now let me try this one out on you. Again,
+All right, now let me try this one out on you. Again, I'm gonna have-
 
 [01:06:09] Marcus Hutter:  
-I'm so sorry. Before you can continue, can I add one more thing?
+So sorry. Before you can continue, can I add one more thing?
 
 [01:06:13] Art Bell:  
 Sure.

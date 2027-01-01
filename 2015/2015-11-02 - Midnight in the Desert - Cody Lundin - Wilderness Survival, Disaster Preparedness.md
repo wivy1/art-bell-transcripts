@@ -548,7 +548,13 @@ Really? Tell me about all this training.
 You know, he was in the military. One guy in the military, special forces, and-
 
 [00:45:20] Cody Lundin:  
-Sure, we can talk about that later too about being in the military.
+Sure, we can talk about that later too
+
+[00:45:23] Art Bell:  
+Some-
+
+[00:45:23] Cody Lundin:  
+About being in the military.
 
 [00:45:24] Art Bell:  
 And usually, the girl was in at least the Girl Scouts. You know.
@@ -1676,10 +1682,10 @@ You're absolutely right, and that's why I love to read survival stories. People 
 Right, right.
 
 [01:53:19] Cody Lundin:  
-You know, so I understand about uncomfortable people. I've been doing it for a long time in real wilderness with people who are just like my God, I paid for this on some of the more aggressive courses, and that's really scary. But at the same time, it can really be a rallying experience where the tribe comes out and everyone pulls together. You know, like Katrina, like Hurricane Katrina. You know, it was a government failure. But if you read all those news releases, a lot of these quote unquote poor neighborhoods, because they were used to doing something called talking to each other every day, they pulled together and they found out why Mrs. Withers wasn't on her porch in her rocking chair, and they totally took care of their own. And that's what can happen. Survival situations can bring out the beast in people, or
+You know, so I understand about uncomfortable people. I've been doing it for a long time in real wilderness with people who are just like my God, I paid for this on some of the more aggressive courses, and that's really scary. But at the same time, it can really be a rallying experience where the tribe comes out and everyone pulls together. You know, like Katrina, like Hurricane Katrina. You know, it was a government failure. But if you read all those news releases, a lot of these quote unquote poor neighborhoods, because they were used to doing something called talking to each other every day, they pulled together and they found out why Mrs. Withers wasn't on her porch in her rocking chair, and they totally took care of their own. And that's what can happen. Survival situations can bring out the beast in people.
 
 [01:54:08] Art Bell:  
-The best.
+Or the best.
 
 [01:54:09] Cody Lundin:  
 Exactly, and that's one of the reasons I love my profession is because there's a lot of head games going on. There's a lot of psychology involved, and to be a good leader, like Sir Ernest Shackleton, someone like him that kept all his men alive in Arctic conditions, it's really inspiring. And that's what I'm trying to instill in people: is you know, is party on, man. You know, you can do this, and if you can't do this, die with your damn boots on. That's kind of a bad metaphor for me, but you know what I mean.
@@ -1826,10 +1832,10 @@ It was living in small communities where you knew everybody, just like Cody was 
 You got it.
 
 [02:02:34] Caller 1 (James):  
-And come to your aid.
+And would come to your aid.
 
 [02:02:34] Art Bell:  
-You got it.
+You got it. I thi-
 
 [02:02:36] Caller 1 (James):  
 And so that's the whole thing. I think Cody is breaking it down nicely. I'm glad he's on your program, Art. And I'll let you go. But much love to you guys.

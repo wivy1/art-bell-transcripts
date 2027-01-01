@@ -1298,7 +1298,7 @@ Well, this was today when she called the lab.
 Uh-huh.
 
 [01:15:56] Jim Dilettoso:  
-This discussion with Richard is about a call maybe a month ago. When-
+This discussion with Richard is about a call maybe a month ago. When she-
 
 [01:16:00] Caller 1 (Richard Motzer):  
 I think that's fairly close. Let me try to remember.
