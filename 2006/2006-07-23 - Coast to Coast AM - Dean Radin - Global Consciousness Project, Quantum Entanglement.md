@@ -881,7 +881,7 @@ Right, but what? Let's move back to mainstream science. You're saying that some 
 No, I'm not. I'm not sure it's that. I mean, I think someone can certainly be agnostic or an atheist and accept that there's something yet to be learned about consciousness that doesn't necessarily have anything to do with God. I expect, for example, that if you simply traced the meaning of spirituality over time, you would find that the originally it was elemental spirits, you know, and other kinds of concepts that we someday may be able to actually figure out what they are in a scientific way. The whole history of science has been taking superstitions and ideas that are considered metaphysical or occult and slowly beginning to piece together a rational framework for understanding these things.
 
 [01:45:23] Art Bell:  
-That's right, isn't it? Almost the ultimate goal of science, one would think, to either prove or disprove what most people take as a matter of faith.
+That's right. Isn't it almost the ultimate goal of science, one would think, to either prove or disprove what most people take as a matter of faith?
 
 [01:45:31] Dean Radin:  
 I'm not sure I'd put it in that way. I would say more that the goal of science is to increase our knowledge about who and what we are and the world that we live in.

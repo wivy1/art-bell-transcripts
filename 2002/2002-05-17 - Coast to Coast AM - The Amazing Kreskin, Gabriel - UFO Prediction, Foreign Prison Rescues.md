@@ -212,13 +212,13 @@ Oh come on now, wait! Panic! Panic! More, please. There is more to this than the
 There's a message to the world.
 
 [00:15:22] Art Bell:  
-And then, and then, and then you say something about not wanting to create panic. All right, now that carries with it the weight of contact. Yes.
+And then, and then, and then you say something about not wanting to create panic. All right, now that carries with it the weight of contact. Yes?
 
 [00:15:34] The Amazing Kreskin:  
 No.
 
 [00:15:35] Art Bell:  
-No, not contact.
+No, not contact?
 
 [00:15:37] The Amazing Kreskin:  
 I've never, and I and by the way, before people start misinterpreting me, I, as I said every night, not only here at the Silverton but in concerts around the country since March, I am long convinced that there is intelligence beyond this earth here, and God forbid, Art, we're the only intelligence. God, heaven forbid, that we're the only intelligence on Earth. I just can't conceive. At the furthermore, I've spent too much time. It will be in about three months. It has been estimated by the airline people that I will have flown 3 million miles, which is more than any commercial pilot in this country or Canada.
