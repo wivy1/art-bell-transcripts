@@ -503,7 +503,7 @@ Huh. These sorts of treaties, we've either always had workarounds, or you know, 
 Exactly. I mean, if you think about- on this planet, any given time there are roughly 2,000 thunderstorms taking place. So the power is already there, and a tropical storm can really be the size. I mean, the power that thing packs is, you know, equivalent to, you know, an atom bomb or any kind of nuclear weapon. It's right there if you can harness it or steer it to the target you want it to hit.
 
 [00:55:08] Art Bell:  
-No, such an ability to control the weather, either to cause a cyclone or a tropical storm or a hurricane, would probably include the ability to alter the course of one, or might include that ability certainly. But if the military had the ability to control the weather now, they probably wouldn't tip their hand by at least publicly doing anything at all, would they?
+Now, such an ability to control the weather, either to cause a cyclone or a tropical storm or a hurricane, would probably include the ability to alter the course of one, or might include that ability certainly. But if the military had the ability to control the weather now, they probably wouldn't tip their hand by at least publicly doing anything at all, would they?
 
 [00:55:37] Jim Larranaga:  
 No, I don't think so. I think if you look at insurance companies that have hands in, like the example I gave you, where I walk out in my car now has $4,500 of the damage, and you multiply that by hundreds of thousands of people, if suddenly acts of God are acts of governments, you've got lawsuits all over the place.

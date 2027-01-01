@@ -2659,7 +2659,7 @@ No, it doesn't. But you know, I think there's a spark of intelligence there, and
 Well, they might. Yeah, yeah, I'm with you. I'll be interested to see how he does. Now he's it's a kind expedition he's going to be on. He says he's not going to shoot at any of them other than with.
 
 [03:00:20] Caller 14 (Trucker Tom):  
-No, he's taking a tranquilizer gun. That was what got me. I'm going, oh my God, he's going to break up a family unit and take this thing off Princeton or someplace and wind up studying it.
+No, he's taking a tranquilizer gun. That was what got me. I'm going, oh my God, he's going to break up a family unit and take this thing off Princeton or someplace and wind up studying it, probably mess up the whole ecology.
 
 [03:00:33] Art Bell:  
 Yeah, well, just miscalculate a little bit on the amount of tranquilizer, and it could go the other way.

@@ -5437,10 +5437,10 @@ Yeah. Some of them.
 Two tails?
 
 [03:14:10] Caller 37:  
-Yes, they had two tails. They're literally, like I said, worse than a bear. Kill a lot of children, lost to them.
+Yes, they had two tails. They're literally, like I said, worse than a bear. Kill a lot of children, lost to them. Lots of them.
 
 [03:14:21] Art Bell:  
-Lots of children eaters.
+Children eaters.
 
 [03:14:23] Caller 37:  
 Yeah, they're everywhere too. That's the problem.

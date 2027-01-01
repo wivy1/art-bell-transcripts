@@ -1640,7 +1640,7 @@ Would hold up.
 Would withstand.
 
 [02:18:00] Art Bell:  
-Well, that may be the answer, then. You know, when 9/11 occurred, doctor, it was said that the terrorists actually flew over a couple of nuclear power plants to get planes down to New York into the Pentagon, and that may be the answer to why they didn't do what people wondered why they didn't do. In other words, they could they knew they could not have done it.
+Well, that may be the answer, then. You know, when 9/11 occurred, doctor, it was said that the terrorists actually flew over a couple of nuclear power plants to get planes down to New York and to the Pentagon, and that may be the answer to why they didn't do what people wondered why they didn't do. In other words, they could they knew they could not have done it.
 
 [02:18:25] Charles Till:  
 Well, I think they're far better off for the effect that they're wanting to achieve. Hitting it's a not a very pleasant thing to say, but hitting the large buildings, they're a big target. One thing, and secondly, they're simply not protected like the cores of nuclear reactors.

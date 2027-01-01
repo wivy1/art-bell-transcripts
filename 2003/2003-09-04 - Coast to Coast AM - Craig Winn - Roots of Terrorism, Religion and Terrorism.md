@@ -2366,7 +2366,7 @@ The Bible itself says that there's going to be a false prophet in the end days. 
 There are many who could compare some general principles and morals dispensed in the Bible and the Quran and find similarities, aren't there?
 
 [02:41:39] Craig Winn:  
-Actually, what happens is that the that about two thirds of the Quran is based upon a twisted version of the Talmud, particularly the Talmud as it does a commentary on the Torah, and Muhammad had these scriptures read to him. The Quran says, "By Jews, he paid the Jews for them. He twisted them to serve his interests, and so many of the stories, although they're twisted, are common. Although beyond the fact that there's common characters, there is nothing in terms of the moral lessons. There is nothing in common. The God of the Quran and the God of the Bible are polar opposites.
+Actually, what happens is that the that about two thirds of the Quran is based upon a twisted version of the Talmud, particularly the Talmud as it does a commentary on the Torah, and Muhammad had these scriptures read to him, the Quran says, by Jews. He paid the Jews for them. He twisted them to serve his interests, and so many of the stories, although they're twisted, are common. Although beyond the fact that there's common characters, there is nothing in terms of the moral lessons. There is nothing in common. The God of the Quran and the God of the Bible are polar opposites.
 
 [02:42:15] Art Bell:  
 So you don't you're not you're no friend of religion, huh?

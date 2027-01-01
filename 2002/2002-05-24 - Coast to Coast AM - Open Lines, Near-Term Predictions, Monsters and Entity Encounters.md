@@ -214,7 +214,7 @@ Yeah, there's actually two things that occur. Thank you for the call.
 Oh, thank you.
 
 [00:33:54] Art Bell:  
-The first is there is a mortal moment, and hunters will tell you because they know there's an instant, or sometimes more than an instant, that we share this with animals to some degree now, and human beings. It's largely blotted out by contemporary environment and experience and all the rest of it. But it is not gone. It's in us as much as it's in animals. The animals just pay attention to it. We don't. There's this mortal moment when you know, even though you may not know what it is that's about, a predator is after you, and you can feel it. And it may occur an instant before death or a minute before death. Animals know it when a hunter's got a bead on them; they just know it for an instant before that bullet goes. Animals that are being stalked by others suddenly know it at frequently too late, but there is that mortal instant, and that's certainly what she experienced when it was hit the dirt time. And then, of course, she perhaps saved her own life by thinking as she did and virtually making herself invisible. What a program last night, huh? East of the Rockies, you're on the air. Hello.
+The first is there is a mortal moment, and hunters will tell you because they know there's an instant, or sometimes more than an instant, that we share this with animals to some degree. Now, in human beings, it's largely blotted out by contemporary environment and experience and all the rest of it. But it is not gone. It's in us as much as it's in animals. The animals just pay attention to it. We don't. There's this mortal moment when you know, even though you may not know what it is that's about, a predator is after you, and you can feel it. And it may occur an instant before death or a minute before death. Animals know it when a hunter's got a bead on them; they just know it for an instant before that bullet goes. Animals that are being stalked by others suddenly know it at frequently too late, but there is that mortal instant, and that's certainly what she experienced when it was hit the dirt time. And then, of course, she perhaps saved her own life by thinking as she did and virtually making herself invisible. What a program last night, huh? East of the Rockies, you're on the air. Hello.
 
 [00:35:21] Caller 3 (Mark):  
 Yes, hi. My name is Mark, and I'm calling from Bradley, Illinois. I'm listening to you through 890 AM WLS in Chicago.
@@ -487,7 +487,7 @@ Okay, I didn't realize that. I thought I could just send it in the mail.
 All right. Now you've had UFO experiences as well.
 
 [00:47:28] Caller 5 (Terry):  
-Oh yes. Some of the video footage that I have, well, it's exciting, and you'll truly want to see it. And okay. So anyway, but some of the encounters and some of the memories I've had have been taken. Like I say, I'm not in that case, and this is very real.
+Oh yes. Some of the video footage that I have, well, it's exciting, and you'll truly want to see it. And okay. So anyway, but some of the encounters and some of the memories I've had of being taken. Like I say, I'm not a nutcase, and this is very real.
 
 [00:47:50] Art Bell:  
 Are any of these sexual in nature?

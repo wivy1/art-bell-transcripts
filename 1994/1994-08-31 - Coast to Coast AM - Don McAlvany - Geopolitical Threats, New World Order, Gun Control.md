@@ -472,7 +472,7 @@ What happens if he's found guilty?
 Yep.
 
 [00:51:41] Don McAlvany:  
-And I don't want to comment on the details of the case. You know, there's overkill, and you probably know more about that than I do. But let's say that he's found guilty and given life in prison, or or a or the death penalty, and you've got people stirring the blacks and various neighborhoods across the country that this is just a racist thing. The whites have got him. Let me tell you something. There's about 55%, 56% of the blacks believe that, according to some polls.
+And I don't want to comment on the details of the case. You know, there's overkill, and you probably know more about that than I do. But let's say that he's found guilty and given life in prison, or or a or the death penalty, and you've got people stirring the blacks in various neighborhoods across the country that this is just a racist thing. The whites have got him. Let me tell you something. There's about 55%, 56% of the blacks believe that, according to some polls.
 
 Well, it could be riots from the O.J. Simpson case. It could be something that stirred up. It could be a financial crisis. But some excuse is used to trigger a state of national emergency. We go to martial law. Suddenly, you begin to realize why these black helicopters and these in these detention centers and these foreign troops and U.N., you know, vehicles and Russian vehicles and so forth were here, and we suddenly find ourselves with a state of national emergency.
 
