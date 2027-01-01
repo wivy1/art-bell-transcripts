@@ -2528,7 +2528,7 @@ I think a lot of people are overreaching the boundaries.
 All right, listen, you two. Hold it, hold it, Dirk, Dirk, Dirk, Dirk. Hold on, one at a time. Try and do it one at a time, gentlemen.
 
 [01:43:51] Caller 21 (Lauren):  
-Okay, you say I'm overstating the boundaries by suggesting what several other people, including a commission about six months, two years ago, suggested that the United States could be subject to a terrorist nuclear attack. How about okay, Dirk? Well, I'll even withdraw that nuclear question. Let's say there's a biological attack on the United States, and let's say you're dying of anthrax. You still going to be worrying about abortion, Dirk? That's still going to be the thing that's topmost on your mind, there.
+Okay, you say I'm overstating the boundaries by suggesting what several other people, including a commission about six months to a year ago, suggested that the United States could be subject to a terrorist nuclear attack. How about okay, Dirk? Well, I'll even withdraw that nuclear question. Let's say there's a biological attack on the United States, and let's say you're dying of anthrax. You still going to be worrying about abortion, Dirk? That's still going to be the thing that's topmost on your mind, there.
 
 [01:44:20] Caller 20 (Dirk):  
 No, I don't suppose at that point I probably would be.

@@ -1567,10 +1567,10 @@ He's great.
 And in fact, I was once a question on Who Wants to Be a Millionaire, which caught me by surprise.
 
 [01:30:12] Burt Kearns:  
-What was the value?
+What was the value? Million?
 
-[01:30:14] Art Bell:  
-Between myself and oh no, no, no, no. Actually, it may have been a $125,000 question.
+[01:30:15] Art Bell:  
+Between myself and- Oh no, no, no, no. Actually, it may have been a $125,000 question.
 
 [01:30:22] Burt Kearns:  
 Wow, that's great. Did the person get it?
