@@ -728,7 +728,7 @@ There's some things going on up there around Merle's house too. He lives up arou
 Oh, near the Redding Ripple, I call it.
 
 [00:54:22] Caller 6:  
-Oh boy, and he, Merle, had told me yesterday that he has seen a lot of things. Merle's a pilot, and he's seen some things as well as from his home up near Redding. He lives in Palo Cedro, California. He's seen some things himself, but his wife tells incredible stories. It really, really bothered him for a while, but she accepted it.
+Oh boy, and he, Merle, had told me yesterday that he has seen a lot of things. Merle's a pilot, and he's seen some things as well as from his home up near Redding. He lives in Palo Cedro, California. He's seen some things himself, but his wife tells incredible stories. It really, really bothered her for a while, but she accepted it.
 
 [00:54:43] Art Bell:  
 Well, Merle, if you're listening, I've got your number. We're going to be setting you up for an interview, and I'm telling you that right now. Also, sir, trust me, it's coming.
@@ -1685,7 +1685,7 @@ No, and I think you're absolutely right about this. However, let me conditionali
 It's happening.
 
 [01:43:34] Charles Ostman:  
-It's happening now, and when you have the telcos big time financing, and NTT is only one of others, let's say who have some weirdness. The idea that the virtual asset-based commodity systems, I.e., as opposed to the what I call the hard asset-based commodity systems of today, where the real resources by which valuation is established are not things like solid objects like gold or mark values or whatever, it's going to be information space, knowledge volume, access to the telecommunications system in general, synthetic functions as a resource, etc. These are things that are going to have real tangible value, and this is nothing more, in my belief, than a kind of a training mechanism, an introductory step towards the nanotech world, where physical things have essentially no value.
+It's happening now, and when you have the telcos big time financing, and NTT is only one of others, let's say who have some weirdness. The idea that the virtual asset-based commodity systems, I.e., as opposed to the what I call the hard asset-based commodity systems of today, where the real resources by which valuation is established are not things like solid objects like gold or pork bellies or whatever, it's going to be information space, knowledge volume, access to the telecommunications system in general, synthetic functions as a resource, etc. These are things that are going to have real tangible value, and this is nothing more, in my belief, than a kind of a training mechanism, an introductory step towards the nanotech world, where physical things have essentially no value.
 
 [01:44:20] Art Bell:  
 All right, Charles, hold on. We'll do a little more. We've got a break coming up. Can you hold on a little bit?
@@ -1838,7 +1838,7 @@ In a sense, yes. There is a coding scheme involved, a base four coding scheme. A
 I know what that is. Yes. Yeah,
 
 [01:57:42] Charles Ostman:  
-Exactly. This is what the NSA has proved essentially as being the de facto standard for all encryption,
+Exactly. This is what the NSA has approved essentially as being the de facto standard for all encryption,
 
 [01:57:46] Art Bell:  
 Unbreakable, basically.
@@ -2393,7 +2393,7 @@ Who wants to go see rocks? But if they show up a picture of a, you know, somethi
 Well, remember, at one time, sir, Mars was covered with water, virtually a water world.
 
 [02:26:46] Art Bell:  
-Hi Art, well the thing that just awakened already has the potential of sight. I mean, think of all the quick cams and other video links like the Studio Cam that watches you all night, that see the world and its comings and goings. What about all those cameras mounted in cities? What about all those cameras on highways and byways in America? Huh? You might have read the book by David Gerrold called When HARLIE Was One. HARLIE was an advanced computer that constructed his own replacement, one that would be as far beyond him as he was beyond a pocket calculator. HARLIE called the creation a Graphic Omniscient Device. G O D. I wonder, will it need worship?
+Hi Art, well the thing that just awakened already has the potential of sight. I mean, think of all the quick cams and other video links like the Studio Cam that watches you all night, that see the world and its comings and goings. What about all those cameras mounted in cities? What about all those cameras on highways and byways in America? Huh? You might have read the book by David Gerrold called When HARLIE Was One. HARLIE was an advanced computer that constructed his own replacement, one that would be as far beyond him as he was beyond a pocket calculator. HARLIE called the creation a Graphical Omniscient Device. G O D. I wonder, will it need worship?
 
 [02:28:06] Art Bell:  
 Somebody writes here. Who is this, Chris? I have to highly recommend the Family Radio Service radios that you've been touting. We just advertise those tonight from C. Crane. He said one correction. They don't operate the 450 megahertz band, but rather 462 to 468. Well, my reference to 450 was a general one. When I say 450, I mean that range, but you are technically correct. It is in there. The properties of handheld radios at that frequency are rather unique, in that they penetrate where other VHF radios just don't penetrate, and because it is a shorter bandwidth frequency, it will penetrate, for example, inside an automobile very readily, and in places where normal VHF radios and CB, of course, gets left far in the dust. Don't go; these family radios do go. They're quite remarkable, actually. All right, east of the Rockies, you are on the air. Hi.

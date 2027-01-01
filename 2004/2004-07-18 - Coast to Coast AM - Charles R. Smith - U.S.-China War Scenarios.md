@@ -1496,7 +1496,7 @@ Well, the person who would be forking out the millions and millions to buy somet
 You would think, but they may not. Oh, we can buy one off the shelf, and then all we have to do is roll it in the truck and set it off. And then when they get a hold of it, they discover, lo and behold, it ain't going to work. Now, a chemical weapon, as we have found, that's much more like a can of Raid. You can put it on the shelf for 40 years, pull it off, and it's almost as potent as the day it was made. It doesn't take a lot of expertise to use it. It doesn't take a lot of expertise to maintain it. You don't necessarily have to know anything about the weapon. All you have to know is essentially how to detonate it or set it off correctly. In you know the case of the terrorist in Iraq with the sarin gas shell, they didn't know how to set it off right. So there is some expertise required, but it's not nearly as formidable as a nuclear weapon. And for every one potentially loose nuke in the former Soviet Union, there are probably a hundred chemical weapons that could be easily smuggled out or bought. That will work, like VX or VR, or some even worse aspects. Remember, the Soviets were very good with nerve gas. And I think that that's one of the things that.
 
 [02:07:45] Art Bell:  
-So you think there may be nukes out there, but they may be duds if they are possessed by OK.
+So you think there may be nukes out there, but they may be duds if they are possessed by Al Qaeda.
 
 [02:07:50] Charles R. Smith:  
 If they don't use them quickly, they will become duds.
@@ -1610,7 +1610,7 @@ You know, the flip side of that is that in the case of an attack against the U.S
 Charles, we've covered a lot of territory tonight, but I really have not asked you about how you feel about the Iraq War, what we have done, what we are doing, and where we are going with it from here. How do you view it at this point? The polls, you know, taken of the American people now, are beginning to turn, albeit by a percentage point or two, to the negative. In other words, you know, just 49, 48% or less supporting what's going on. How about you?
 
 [02:21:46] Charles R. Smith:  
-Well, actually, where we are, I figured is about where we would be. Actually, the Bush administration is kind of taking a Afghanistan tactic to turn over the sovereignty. We're not necessarily giving it to people that we agree with politically or socially. In some cases, maybe even militarily, like you know, leaving al Qaeda alone. Okay, leaving him for the Iraqis to deal with. The you know, speaking in terms military terms, I believe it was the right thing to do simply because we were pinning down a good one-third of our armed forces due to Saddam Hussein and the threat.
+Well, actually, where we are, I figured is about where we would be. Actually, the Bush administration is kind of taking a Afghanistan tactic to turn over the sovereignty. We're not necessarily giving it to people that we agree with politically or socially. In some cases, maybe even militarily, like you know, leaving al-Sadr alone. Okay, leaving him for the Iraqis to deal with. The you know, speaking in terms military terms, I believe it was the right thing to do simply because we were pinning down a good one-third of our armed forces due to Saddam Hussein and the threat.
 
 [02:22:39] Art Bell:  
 So, in other words, your attitude was go ahead and get it over with.
@@ -1634,7 +1634,7 @@ No, the U.S. military is thoroughly and 100% opposed to a draft. A draft army is
 Well, I was going to say, what about the sheer numbers required? If we really are that thin, Charles, then we've got to have a way of increasing the numbers. If not the draft, then something else.
 
 [02:24:46] Charles R. Smith:  
-The army has had a great deal of difficulty dealing with this, and that's because they've had to dedicate so many troops. But then again, we've got so many commitments that we need to get out of, like NATO in Europe. But we're protect- we've got thousands of troops in Germany. What are they doing? They're drinking beer. What are they protecting?
+The army has had a great deal of difficulty dealing with this, and that's because they've had to dedicate so many troops. But then again, we've got so many commitments that we need to get out of, like NATO in Europe. But we're protect- we've got thousands of troops in Germany. What are they doing? They're drinking beer. What are they protecting? Nothing.
 
 [02:25:07] Art Bell:  
 Good German beer, too.

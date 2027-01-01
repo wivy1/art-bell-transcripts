@@ -4059,10 +4059,10 @@ Sure. The sun is a ongoing thermonuclear explosion, controlled. Actually, it's a
 I have no idea what I would do with a nuclear bomb. Although I could put one of those stickers on my door. This house protected by Smith and Wesson.
 
 [02:26:59] Art Bell:  
-Protected by big fat nukes.
+Protected by...
 
 [02:27:01] Danielle:  
-Don't rob me. You know, you know what next month is? It's been years since I smoked cigarettes. You know why I quit smoking cigarettes?
+Big fat nukes. Don't rob me. You know, you know what next month is? It's been years since I smoked cigarettes. You know why I quit smoking cigarettes?
 
 [02:27:11] Art Bell:  
 I have no idea.

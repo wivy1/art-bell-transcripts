@@ -875,7 +875,7 @@ And it's got side. But and I could not believe I've used the transoceanic zenith
 Oh yes.
 
 [01:12:18] Caller 5 (Mark):  
-I went down to St. Louis and MF Jake had a active antenna. It is great. You could not believe the tone on this thing.
+I went down to St. Louis and MFJ had a active antenna. It is great. You could not believe the tone on this thing.
 
 [01:12:26] Art Bell:  
 Well, you've got the best of all worlds, then.

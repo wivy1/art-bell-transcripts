@@ -979,7 +979,13 @@ I used to live in Tacoma.
 You did then, so you know, yeah, that that would be that. You know, it's the closest thing on Earth to a nuclear detonation that we have without having one.
 
 [01:05:07] Caller 9:  
-Well, see, actually, it's probably more powerful even. But the way the jet stream comes across there, it'll pull the ash across the United States.
+Well, see, the-
+
+[01:05:08] Art Bell:  
+Actually, it's probably more powerful even.
+
+[01:05:10] Caller 9:  
+But the way the jet stream comes across there, it'll pull the ash across the United States.
 
 [01:05:14] Art Bell:  
 It certainly well, actually it might be second time around the jet stream certainly would grab it, it might keep it up there and then we might get dumped on as it comes back around. But it's a lot of times and we might not even be safe from that because a lot of times the jet stream, especially in late years, has been taking this real weird twist where it goes right over Seattle and then curves around right back out into the Pacific and then almost right over our heads here in southern Nevada it does some really weird stuff.

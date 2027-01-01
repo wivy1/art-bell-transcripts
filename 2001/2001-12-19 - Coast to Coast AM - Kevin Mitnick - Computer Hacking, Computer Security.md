@@ -1832,7 +1832,7 @@ Um.
 Hi.
 
 [02:12:13] Caller 8:  
-I was wondering if you could elaborate at all on if you think that the government gave you a hard time in this case. Due more to the fact of what you found, maybe about what the government was doing, as opposed to some of the amount of money that they say that you.
+I was wondering if you could elaborate at all on if you think that the government gave you a hard time in this case. Due more to the fact of what you found, maybe about what the government was doing, as opposed to some of the amount of money that they say that you have hacked into?
 
 [02:12:34] Kevin Mitnick:  
 I think it was a mix. I think the government fully well knew that the damages didn't really get anywhere near you know the $300 million, or in my plea agreement, I had agreed that the damages were between 5 and 10 million. But that was really, I just agreed to the number to settle the case. That happens consistently. But I also do believe that the government came down pretty hard on me because of the potential I had, and also because of some information that I'm not, you know, I'm not really at liberty to discuss, especially on a radio show.
@@ -2411,10 +2411,10 @@ Probably a lot of the decisions that I've exercised extremely bad judgment in my
 And swimming in money and women and God knows what all.
 
 [02:37:01] Kevin Mitnick:  
-Fast computers, you're right. Women, you're right.
+Fast computers and fast women, right?
 
 [02:37:03] Art Bell:  
-It could have gone. You could have gone either way. There's no question about it. What do you think of Microsoft?
+You're right. You're right. It could have gone. You could have gone either way. There's no question about it. What do you think of Microsoft?
 
 [02:37:11] Kevin Mitnick:  
 I think they have a lot of security issues that they really need to take a hard look at. And I know that for companies to be profitable, they need to rush to market. They need you know they're really Microsoft products are really heavy on interoperability and functionality, and you know I think they're looking more at you know the security issues involving their products because I think what it really is is you know industry response. For instance, the Gartner Group recently has come out and made a public statement. An analyst with Gartner that no one should use Microsoft Internet Information Service or server until Microsoft does a complete rewrite of the code. So when you have a when you have an organization such as Gartner making such a strong statement, Microsoft has to react. They have to-

@@ -1351,10 +1351,10 @@ Yes, I did.
 That was very interesting because, of course, it involved a rotating RF and magnetic fields, which is not exactly, of course, what you're doing, but there is a certain, I don't know, a certain relationship with the technologies.
 
 [01:31:42] Ray Alden:  
-Well, I think the objective is a shared objective, but the technology that they employed is a little different.
+Well, I think the objective is a shared objective, but the technology that they employed is far different.
 
-[01:31:49] Art Bell:  
-Yeah, they were perhaps actually doing what you were talking about earlier, and that is the warping of time and space.
+[01:31:47] Art Bell:  
+A little different. Yeah, they were perhaps actually doing what you were talking about earlier, and that is the warping of time and space.
 
 [01:31:57] Ray Alden:  
 Right. I can only bend light. I can't warp time and space.

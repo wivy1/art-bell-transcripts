@@ -749,7 +749,13 @@ Well, we did after we found Earth.
 Are you going to remain here for the rest of your days, or?
 
 [00:48:28] Caller 9:  
-Not really. I'm right here on a mission. I'm sent here to gather up artifacts.
+Not really. I'm-
+
+[00:48:30] Art Bell:  
+Going home?
+
+[00:48:30] Caller 9:  
+Right here on a mission. I'm sent here to gather up artifacts.
 
 [00:48:36] Art Bell:  
 Artifacts. Now,
@@ -3683,7 +3689,7 @@ Yeah. Could I comment on the alien who mentioned you not punishing criminals her
 Yes.
 
 [02:37:40] Caller 40:  
-Our solution to every social problem we ever had was mandatory sterilization. We sterilized every person we felt whose genes not be passed on, and now we have no crime, no disease, and no child abuse. In fact, children are so rare on our planet that they are worshipped almost like gods. But of course, you people on Earth do not need to worry about either of these solutions. The coming changes will take care of your problems.
+Our solution to every social problem we ever had was mandatory sterilization. We sterilized every person we felt whose genes should not be passed on, and now we have no crime, no disease, and no child abuse. In fact, children are so rare on our planet that they are worshipped almost like gods. But of course, you people on Earth do not need to worry about either of these solutions. The coming changes will take care of your problems.
 
 [02:38:13] Art Bell:  
 Well, thank you. That was kind of sobering, wasn't it? She sounded pretty sure of herself. Well, 48 hours, huh? Montserrat may go up in that time. 48 hours. Well, we'll all be watching.

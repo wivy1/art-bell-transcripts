@@ -1490,7 +1490,31 @@ The devil went down to Georgia. He was looking for a soul to steal. He was in a 
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:10:06] Art Bell:  
-Once again, here I am, and we really are going to begin taking your calls here in a moment for the Exorcist, Father Malachi Martin. There's really nobody else that I know of like him anywhere. Did you know that in America, 20 to 30% of all the people who would want a cell phone can't get one because they don't have. You need to make the right decision. And here in a moment. And here in a moment. Human power, you turn it for thirty seconds faster than they can be produced. So there's going to be a shortage shortly. The number to call in the morning at nine o'clock to order one or seven thirty Monday morning is one eight. And by the way, that includes delivery to your house. 1-800-522-8863. There really are some things, you know, that you ought not put off any longer. If you follow me, that's 1-800-522-8863. The C. Crane Company. Now, to Father Malachi Martin, Father, I have a very specific question for you. I suppose it's going to end up sounding like a book plug, but I've written a book that's going to be coming out Monday. Oh, lovely! Tell me the name of it. It's called *The Quickening*. The Quickening. Tell me about it. Quickening. All right, I shall. Here, here we go. This is sort of a culmination. It's something that poured out of me, or had to come out of me. I've been a talk show host doing this radio show in its present incarnation for about 13 years, and I have found that in every every single human area of endeavor, socially, economically, politically, the weather, earth changes, our ecology, which is going absolutely crackers. In every area of human endeavor, things are moving faster exponentially. That's right. And I began to talk about it on the radio, and finally I gave it a name, and I called it the quickening. And everybody was asking me, "Well, what do you mean? What do you mean, the quickening?" Yes, yes. And I've answered it a million times. Finally, I sat down and I wrote a book, Father. I'm just a talk show host. I documented what I mean by the quickening. I think rather well in this book that's coming out. Don't call yet, folks. It's not here yet. And by the way, who's the publisher? Paper Chase Press. Paper Chase Press. I'll get you a copy.
+Once again, here I am, and we really are going to begin taking your calls here in a moment for the Exorcist, Father Malachi Martin. There's really nobody else that I know of like him anywhere. Did you know that in America, 20 to 30% of all the people who would want a cell phone can't get one because they don't have. You need to make the right decision. And here in a moment. And here in a moment. Human power, you turn it for thirty seconds faster than they can be produced. So there's going to be a shortage shortly. The number to call in the morning at nine o'clock to order one or seven thirty Monday morning is one eight. And by the way, that includes delivery to your house. 1-800-522-8863. There really are some things, you know, that you ought not put off any longer. If you follow me, that's 1-800-522-8863. The C. Crane Company. Now, to Father Malachi Martin, Father, I have a very specific question for you. I suppose it's going to end up sounding like a book plug, but I've written a book that's going to be coming out Monday.
+
+[02:11:33] Malachi Martin:  
+Oh, lovely! Tell me the name of it.
+
+[02:11:35] Art Bell:  
+It's called *The Quickening*.
+
+[02:11:37] Malachi Martin:  
+The Quickening. Tell me about it, briefly.
+
+[02:11:39] Art Bell:  
+Quickening. All right, I shall. Here, here we go. This is sort of a culmination. It's something that poured out of me, or had to come out of me. I've been a talk show host doing this radio show in its present incarnation for about 13 years, and I have found that in every every single human area of endeavor, socially, economically, politically, the weather, earth changes, our ecology, which is going absolutely crackers. In every area of human endeavor, things are moving faster exponentially. That's right. And I began to talk about it on the radio, and finally I gave it a name, and I called it the quickening. And everybody was asking me, "Well, what do you mean? What do you mean, the quickening?" Yes, yes. And I've answered it a million times. Finally, I sat down and I wrote a book, Father. I'm just a talk show host. I documented what I mean by the quickening. I think rather well in this book that's coming out. Don't call yet, folks. It's not here yet.
+
+[02:12:45] Malachi Martin:  
+And by the way, who's the publisher?
+
+[02:12:48] Art Bell:  
+Paper Chase Press.
+
+[02:12:49] Malachi Martin:  
+Paper Chase Press.
+
+[02:12:50] Art Bell:  
+Paper Chase Press. I'll get you a copy.
 
 [02:12:52] Malachi Martin:  
 No, I want to buy it because I'm an author.
@@ -1508,10 +1532,10 @@ I don't want to give out. Father, I'll give it to you privately. I don't want to
 You're a prophet in your own right, without knowing it. Art. You are really because I have shared that view long before I ever got to know you at all, and I am convinced of it from the evidence emerging from exorcisms and from what the spirits are telling us. Demonic, demoniacal though they may be.
 
 [02:13:55] Art Bell:  
-Well, again, it said, "We shall. No man shall know the time." But, but I've got this feeling that it's coming nigh. I mean, I. It is coming nigh.
+Well, again, it said, "We shall. No man shall know the time." But, but I've got this feeling that it's coming nigh. I mean, I-
 
-[02:14:02] Malachi Martin:  
-There's no doubt about that. The quickening. I'm going to not steal, but adopt your phrase immediately. We're in the quickening. There's no doubt about that.
+[02:14:01] Malachi Martin:  
+It is coming nigh. There's no doubt about that. The quickening. I'm going to not steal, but adopt your phrase immediately. We're in the quickening. There's no doubt about that.
 
 [02:14:12] Art Bell:  
 All right, Father, I would like to open the lines and let you talk to some folks out there.
@@ -2885,7 +2909,7 @@ He's alive. Born is something else, but his parentage is such that he cannot but
 All right. Well, I feel a little bit better. I have people calling me up all the time, Father, telling me I'm the antichrist. I know about my mom and dad, so I guess I'm okay then.
 
 [03:06:43] Malachi Martin:  
-I'll expose them to me. I'll chat with them.
+Refer them to me, Art. I'll chat with them.
 
 [03:06:44] Art Bell:  
 All right, Father, stay right there. We'll be right back to you from the high desert. I'm Art Bell, and you're listening to Coast to Coast AM. Again, to get a copy of this program, 1-800-917-4278.

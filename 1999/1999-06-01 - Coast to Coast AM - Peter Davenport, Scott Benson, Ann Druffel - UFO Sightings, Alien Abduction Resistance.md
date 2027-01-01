@@ -609,7 +609,7 @@ Yes.
 That is what you're referring to?
 
 [00:46:44] Ann Druffel:  
-That is accurate.
+I tend to think that that is accurate.
 
 [00:46:45] Art Bell:  
 And that even a president might not be made aware of what's going on. Do you believe that?
@@ -1875,7 +1875,7 @@ Well, me too.
 I'm very skeptical about the stories that the entities give to the abductees.
 
 [01:51:00] Art Bell:  
-And what about the Billy Meier case? Perhaps one of the most famous involving the Pleiades.
+And what about the Billy Meier case? Perhaps one of the most famous involving the Pleiadians.
 
 [01:51:06] Ann Druffel:  
 Well, of course, Billy Meier's craft and creatures were supposed to be from the Pleiades.

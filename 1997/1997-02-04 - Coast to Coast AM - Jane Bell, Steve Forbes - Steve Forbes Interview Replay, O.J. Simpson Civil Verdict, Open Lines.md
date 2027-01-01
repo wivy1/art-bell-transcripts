@@ -715,13 +715,13 @@ O.J.
 See, here you go, adding on, piling on. All right.
 
 [00:58:19] Caller 9 (Jessie):  
-Oh well, it's just like a soap opera. I mean, my God, it's been on Canadian news for.
+Oh well, it's just like a soap opera. I mean, my God, it's been on Canadian news since-
 
 [00:58:23] Art Bell:  
-Oh,
+Oh, you mean-
 
 [00:58:24] Caller 9 (Jessie):  
-Okay.
+The Bronco chase.
 
 [00:58:24] Art Bell:  
 Oh, really? So the can- how much has there been in the news there in Canada about OJ?
@@ -1508,7 +1508,13 @@ Yes, yes, well, not constantly the way a lot of people did.
 I did constantly.
 
 [01:18:42] Jane Bell:  
-I know you did. I remember you talking about that for a while. But I did. I looked in on it and I caught the news at night and I was pretty much up to date.
+I know you did. I remember you talking about-
+
+[01:18:44] Art Bell:  
+Till I was ready to throw up.
+
+[01:18:47] Jane Bell:  
+But I did. I looked in on it and I caught the news at night and I was pretty much up to date.
 
 [01:18:53] Art Bell:  
 Okay. All right. West of the Rockies, you're on the air with Art Bell and Ma Bell. Hi.

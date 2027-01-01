@@ -87,7 +87,7 @@ Okay, what is it?
 [00:17:41] Caller 1:  
 I'm standing in front of my window. The drapes are open. Looming in the horizon is a large double plate, white plated flying saucer, going to parts unknown. Destination unknown. The drapes are closed. I know they're outside. I don't know what they want. I don't want anything to do with them. But they're still there. They won't go away. I know they won't go away. I'm outside. I'm with them. I have to go. There are five of them.
 
-They look like the grays, the communion.
+They look like the grays in Communion.
 
 [00:18:26] George Noory:  
 And how many times do you dream this?

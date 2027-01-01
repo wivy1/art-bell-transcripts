@@ -2195,7 +2195,7 @@ Well, next hour, I'm going to find out, and I hope you will too. A little bit mo
 Talk Radio 710 KCMO.
 
 [03:11:36] George Noory:  
-Absolutely, let's go for it. I'm George Noory. You're listening to Coast to Coast AM. I'm sitting in for Art Bell. I'll be here Tuesday and Wednesday as well as Art continues to nurse that sore back. And by the way, if you want any information about the Art Bell website, or if you want to email me, all you got to do is go to www.artbell.com. In my particular case, you can look under Program Menu, click that on, click on Past Programs because this will be easier for you. Scroll down and there I'll be. It's George at george nori.com. And if you find it, I don't have to spell it for you right now. We're going to continue our discussion with Dr.
+Absolutely, let's go for it. I'm George Noory. You're listening to Coast to Coast AM. I'm sitting in for Art Bell. I'll be here Tuesday and Wednesday as well as Art continues to nurse that sore back. And by the way, if you want any information about the Art Bell website, or if you want to email me, all you got to do is go to www.artbell.com. In my particular case, you can look under Program Menu, click that on, click on Past Programs because this will be easier for you. Scroll down and there I'll be. It's George at georgenoory.com. And if you find it, I don't have to spell it for you right now. We're going to continue our discussion with Dr.
 
 Eugene Mallove. We're going to talk about ether this time. And yes, we're still taking your phone calls, but I want to find out just what this all is. So stick around. Final hour, Coast to Coast AM.
 
@@ -2249,16 +2249,16 @@ Yeah.
 Imagine now that instead of space-time, which is what relativistic physics gives you, you have instead an infinite enduring universe filled with a primordial or enduring substance that's complex that has certain qualities to it that we must learn to understand.
 
 [03:18:51] George Noory:  
-Does it have order?
+Does it have order to-
 
 [03:18:52] Eugene Mallove:  
-This is called the ether.
+And this is called the ether. What?
 
 [03:18:53] George Noory:  
-Okay. Does it have order to it? Is that
+Okay. Does it have order to it? 'Cause that's important.
 
 [03:18:56] Eugene Mallove:  
-Yes? It appears to have order. It has motion. It is dynamic within itself, and above all, there are simple experiments. This is the most beautiful aspect about it, which is why I'm so excited about the website of the Correas-that is, the Etherometry website. It's exciting because there are actual experiments that can be done with rather simple apparatus, and they describe them very clearly with electroscopes, which you can find in physics laboratories. These are little things that have static charge that make the leaves, little gold leaves that they usually have, spread apart, or even things as simple as thermometers.
+Yes, it appears to have order. It has motion. It is dynamic within itself, and above all, there are simple experiments. This is the most beautiful aspect about it, which is why I'm so excited about the website of the Correas-that is, the Etherometry website. It's exciting because there are actual experiments that can be done with rather simple apparatus, and they describe them very clearly with electroscopes, which you can find in physics laboratories. These are little things that have static charge that make the leaves, little gold leaves that they usually have, spread apart, or even things as simple as thermometers.
 
 And I've done some of those experiments myself, where you can make measurements in your own laboratory. They need to be done carefully to convince you through a variety of experiments that there is an ether. Now, what really convinces me beyond a shadow of a doubt that there is an ether is that at the Correa's laboratory, I witnessed a small motor in the several watt range working with no input fuel. In other words, even a cold fusion reaction reactor would require some kind of fuel, right? Hydrogen. These devices appear, as I say, they do not appear to violate the conservation of energy. They don't. Okay, they are getting their energy from the ether, and the ether is not just a fluid, as the 19th century physicists thought.
 

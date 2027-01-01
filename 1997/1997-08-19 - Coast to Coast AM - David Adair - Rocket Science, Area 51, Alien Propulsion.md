@@ -56,7 +56,7 @@ So I'd work in the shops, and a shop of that nature is extremely close related t
 Oh boy.
 
 [00:13:03] David Adair:  
-You have all the instrumentation, calibrators, everything you need to. Because those shops are built for speed, and even the fuels are the same. For the drag racers, they would have methane, nitro,
+You have all the instrumentations, calorimeters, everything you need to. Because those shops are built for speed, and even the fuels are the same. For the drag racers, they would have methane, nitro,
 
 [00:13:15] Art Bell:  
 Ooh.
@@ -650,7 +650,7 @@ Right? Pressure is building. Well, you're not satisfied. I go, I'm doing the bes
 Sure.
 
 [00:47:20] David Adair:  
-Okay. So it's cranking up. Now they're really under pressure. They're moving further behind schedule. They're working faster and faster, and working those poor workers, which are some of the finest engineers on the planet, which is the workforce of NASA. And now that the poor workers down there has a bureaucratic cesspool on top of them, that's going nuts. Underneath them, they got a technological nightmare called a space shuttle. That O-ring is what we call a critical item. And when an A one critical item fails, you will lose ship and crew. Do you know how many A one critical items are on that thing? 250 items. Any one of them fails, and you'll lose ship and crew. I like playing Russian roulette in this game with two hundred and loaded cylinders.
+Okay. So it's cranking up. Now they're really under pressure. They're moving further behind schedule. They're working faster and faster, and working those poor workers, which are some of the finest engineers on the planet, which is the workforce of NASA. And now that the poor workers down there has a bureaucratic cesspool on top of them, that's going nuts. Underneath them, they got a technological nightmare called a space shuttle. That O-ring is what we call a critical item. And when an A one critical item fails, you will lose ship and crew. Do you know how many A one critical items are on that thing? 250 items. Any one of them fails, and you'll lose ship and crew. How you like playing Russian roulette in this game with two hundred and fifty loaded cylinders?
 
 [00:48:01] Art Bell:  
 Wow!
@@ -728,7 +728,7 @@ And it's not funny. I lost two friends on that thing I've known since I was 17 y
 Oh.
 
 [00:51:17] David Adair:  
-So I take this personally. Challenger was ten years and six months ago for y'all. Eight months, it's yesterday for me. So it just says, Nan, we never even got our say as to people that what really happened in the Challenger incident. And then NASA got the gall to come out with a film not too long ago. All the right things they did with Challenger. Hell, they murdered seven people and got away with it. This NASA, and yes, they never a straight answer.
+So I take this personally. Challenger was ten years and six months ago for y'all. Eight months, it's yesterday for me. So it just says, Nan, we never even got our say as to people that what really happened in the Challenger incident. And then NASA got the gall to come out with a film not too long ago. All the right things they did with Challenger. Hell, they murdered seven people and got away with it. This NASA, N-A-S-A, never a straight answer.
 
 [00:51:46] Art Bell:  
 So you and Richard Hoagland.
@@ -1442,7 +1442,7 @@ I was getting down off the engine, and this time when I put my hands on the pane
 Well, I guess that was part of it, though. Was it at that point usable knowledge?
 
 [01:42:48] David Adair:  
-I don't care if it's sitting there broken; it's still an amazing thing to look at, and it validates we're not alone. And here they're lying, so I'm just really disappointed. You know, it really was led the country and the people. Boy, I'm not happy with the government at this moment. So, getting down off the engine, I'm really upset. And when I put my hands back in the same area where the nice little swirls were,
+I don't care if it's sitting there broken; it's still an amazing thing to look at, and it validates we're not alone. And here they're lying, so I'm just really disappointed. You know, it really was- love the country and the people. Boy, I'm not happy with the government at this moment. So, getting down off the engine, I'm really upset. And when I put my hands back in the same area where the nice little swirls were,
 
 [01:43:14] Art Bell:  
 Yeah,
@@ -2594,7 +2594,13 @@ And I couldn't believe it. I was sitting there watching the film that he filmed 
 Now it's very interesting. I understand they backed some funding away at the last minute.
 
 [02:53:34] David Adair:  
-Yeah, they did, and I haven't quite figured out what occurred there yet. He was laughing, and I've got his card, and I've talked to him a couple times, but he was in Korea demonstrating that, and since then I've got him connected with some significant people funding over in oh gosh, it was the people of ESA, the European Space Agency. And they were highly interested in, and he's now talking to them. But that was really fascinating. I mean, that it looked like he had it because the way the thing was run, they cranked up a lot of heat and power out.
+Yeah, they did, and-
+
+[02:53:35] Art Bell:  
+And I haven't quite figured out what occurred there yet.
+
+[02:53:37] David Adair:  
+He was left hanging, and I've got his card, and I've talked to him a couple times, but he was in Korea demonstrating that, and since then I've got him connected with some significant people funding over in oh gosh, it was the people of ESA, the European Space Agency. And they were highly interested in, and he's now talking to them. But that was really fascinating. I mean, that it looked like he had it because the way the thing was run, they cranked up a lot of heat and power out.
 
 [02:54:13] Art Bell:  
 All right, east of the Rockies, you're on the air with David Adair. Good morning.
@@ -3203,7 +3209,7 @@ Yeah. Go ahead.
 Now, can you throttle that, or is it just basically one force?
 
 [03:20:31] David Adair:  
-Sounds like a mechanic to me. Yes, you can, and the way you do that is the way you increase, decrease speed of a rocket engine is by opening, closing an orifice called specific impulse. In this particular case, in the liquid fuel configurations, even the solid propellants, they can do that by a mechanical device called a jet evader, where they can. It works like an iris of a camera. In this particular case, I used a plasma charge beam, an ion beam that opened the field up at the end, and by dilating that thing, I can increase or decrease, or if you say throttle, the engine.
+Sounds like a mechanic to me. Yes, you can, and the way you do that is the way you increase, decrease speed of a rocket engine is by opening, closing an orifice called specific impulse. In this particular case, in the liquid fuel configurations, even the solid propellants, they can do that by a mechanical device called a jetavator, where they can. It works like an iris of a camera. In this particular case, I used a plasma charge beam, an ion beam that opened the field up at the end, and by dilating that thing, I can increase or decrease, or if you say throttle, the engine.
 
 [03:21:12] Art Bell:  
 Okay, so you're just basically you're changing the shape of the magnetic cone at the end.

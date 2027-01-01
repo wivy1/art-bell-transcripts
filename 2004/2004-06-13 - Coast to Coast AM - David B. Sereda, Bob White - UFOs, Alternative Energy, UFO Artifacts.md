@@ -323,7 +323,7 @@ Oh, it was hot when you found it.
 Oh yeah.
 
 [00:14:32] Art Bell:  
-Okay, so you what did you do? I mean, once the craft had finally disappeared and this thing was hot, you didn't know exactly where it was. What did you do? Grab a flashlight or?
+Okay, so you what did you do? I mean, once the craft had finally disappeared and this thing was fired, you didn't know exactly where it was. What did you do? Grab a flashlight or?
 
 [00:14:39] Bob White:  
 No, you could see. I could see perfectly.

@@ -1579,7 +1579,7 @@ We probably need more eggs in order to get a better topological map, but we did 
 Right.
 
 [01:38:48] Dean Radin:  
-And the strongest effect occurred in the northeast of the United States. That's where the Global Consciousness Project.
+And the strongest effect occurred in the northeast of the United States. That's for the Global Consciousness Project.
 
 [01:38:55] Art Bell:  
 Boy, did I ask the right question.

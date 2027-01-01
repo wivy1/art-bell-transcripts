@@ -1499,7 +1499,7 @@ Yeah.
 Possibilities.
 
 [01:36:35] Whitley Strieber:  
-You know, we talk about the dark side of it, and I'll tell you another experience. And this happened not very long. It happened about a year after the close encounter. I've written about it. I think I wrote about it in my second book, Transformation. Probably. I woke up just at the crack of dawn, early on a cold winter's morning, with an awareness that I needed to go down to the place where I had been meditating at night. I can't believe it. I mean, that I actually, after this happened to me, I kept going out into the woods in the night. I was so, you know, what I was like. I was like a mouse fascinated by a snake. I couldn't get away from it.
+You know, we talk about the dark side of it, and I'll tell you another experience. And this happened not very long. It happened about a year after the close encounter. I've written about it. I think I wrote about it in my second book, Transformation. Probably. I woke up just at the crack of dawn, early on a cold winter's morning, with an awareness that I needed to go down to the place where I had been meditating at night. I can't believe it. I mean, that I actually, after this happened to me, I kept going out into the woods in the night. I was so, you know, what I was like. I was like a mouse fascinated by a snake. I couldn't stay away from it.
 
 [01:37:25] Art Bell:  
 Did you? Did you want? Did were you searching for another experience? In other words, were you?
@@ -2282,7 +2282,7 @@ Steve Schiff, yeah. Steve Schiff comes along and he gets a GAO investigation goi
 Are missing. Yeah, they really did say that, folks. That was, yeah, that's right, the totality of their explanation: they're inexplicably missing, and that's it.
 
 [02:26:46] Whitley Strieber:  
-Whereas Congressman Schiff, I said, "What does that mean to you?" And he says it means that there's a cover-up and it's real.
+I asked Congressman Schiff, I said, "What does that mean to you?" And he says it means that there's a cover-up and it's real.
 
 [02:26:53] Art Bell:  
 Yes.
