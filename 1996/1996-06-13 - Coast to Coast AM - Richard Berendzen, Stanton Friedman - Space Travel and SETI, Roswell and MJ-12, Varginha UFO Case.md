@@ -1825,7 +1825,7 @@ That would give me the inside story. Now it turns out that in the interval from 
 I know him,
 
 [02:41:14] Stanton Friedman:  
-Who was in charge of abductions research for the Mutual UFO Network, has worked with 150 abductees, and I've known John for a number of years, and Graham Birdsall, who publishes *UFO Magazine* in England, which has a worldwide circulation of about 50,000, which for a UFO magazine is quite something special. They were both there, and we were able to meet with a man, one of a team of people, gave to our paper there. This man has money enough, and I bring that up because it's hard to do the research without money.
+Who was in charge of abductions research for the Mutual UFO Network, has worked with 150 abductees, and I've known John for a number of years, and Graham Birdsall, who publishes *UFO Magazine* in England, which has a worldwide circulation of about 50,000, which for a UFO magazine is quite something special. They were both there, and we were able to meet with a man, one of a team of people who gave a two-hour paper there. This man has money enough, and I bring that up because it's hard to do the research without money.
 
 [02:41:49] Art Bell:  
 We know

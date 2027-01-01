@@ -1846,7 +1846,7 @@ No, not Canada and America. No, I just said race wars. I said there'll be wars, 
 Well, you're right.
 
 [01:20:46] Caller 33 (Keith):  
-You know, not two.
+Neo-Nazis, Toledo.
 
 [01:20:47] Art Bell:  
 But I did. Last time I wrote down Canada slash America. I must have done that because you said something.

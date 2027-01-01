@@ -457,7 +457,7 @@ Well, she was asking this question to me whenever I started explaining this to h
 And by the way, I really enjoy Dr. David Jacobs. He's one of my favorite people because he's one of the very few people in all of ufology that actually, more than likely, thinks that these creatures may not be all that interested in our welfare.
 
 [01:09:51] Derrel Sims:  
-Well, if I had to give my own personal thesis of that is the term alien hunter ought to answer just about all of it. They hunted us, me first of all when I was four, and then later I could have lived with that after I was 17. I could have lived with that until one day my two-year-old son, and that's not true. He was six at the time, six-year-old son. They came and got him one night, and that my whole disposition are changed completely. It went from just angered and frustrated to mess with my children, I'm coming after you.
+Well, if I had to give my own personal thesis of that is the term alien hunter ought to answer just about all of it. They hunted us, me first of all when I was four, and then later I could have lived with that after I was 17. I could have lived with that until one day my two-year-old son, and that's not true. He was six at the time, six-year-old son. They came and got him one night, and that my whole disposition, Art, changed completely. It went from just angered and frustrated to "You mess with my children, I'm coming after you."
 
 [01:10:32] Art Bell:  
 Derrel, why? Why do you think people are being abducted? Let's get right down to it. What is your view about the motivation for abduction?

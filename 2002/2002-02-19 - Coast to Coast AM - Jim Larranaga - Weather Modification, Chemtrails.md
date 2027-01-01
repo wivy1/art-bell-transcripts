@@ -1806,8 +1806,8 @@ I am calling because of the latest tragedy. I just cried when what was a 250 mil
 [02:20:35] Art Bell:  
 Yeah, I heard Barbara Simpson, I think it was over the weekend, make a little error there. She said 250,000. It was actually 250 million monarch butterflies.
 
-[02:20:45] Caller 17:  
-They were picking them up by handfuls.
+[02:20:44] Caller 17:  
+They were like a foot deep. They were picking them up by handfuls.
 
 [02:20:47] Art Bell:  
 I know. It was horrible. I know.

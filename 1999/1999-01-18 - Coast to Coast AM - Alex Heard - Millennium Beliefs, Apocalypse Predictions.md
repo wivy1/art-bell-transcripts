@@ -418,7 +418,7 @@ Oh no, you're exactly right. Stay right there. That's right. That there is scien
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:20:31] Art Bell:  
-Isn't that pretty? All right, back now to Alex Heard of Wired Magazine, and just prior to that, the New York Times Magazine, and here's a fax for you. Says Hi, Art. Over the weekend, I linked from your website and visited the Apocalypse Pretty Soon site. I immediately laughed at the name, but my mood went from wired to tired. The popular print and broadcast media has been much too eager to broadly label anyone who predicts problems within the next few years, including Y2K, as millennial loonies. So, you might want to comment on that. Is now 60 Minutes did a big piece on Y2K, and I thought it was quite serious. Just you saw that?
+Isn't that pretty? All right, back now to Alex Heard of Wired Magazine, and just prior to that, the New York Times Magazine, and here's a fax for you. Says, "Hi, Art. Over the weekend, I linked from your website and visited the Apocalypse Pretty Soon site. I immediately laughed at the name, but my mood went from wired to tired. The popular print and broadcast media has been much too eager to broadly label anyone who predicts problems within the next few years, including Y2K, as millennial loonies." So, you might want to comment on that. Is there- Now 60 Minutes did a big piece on Y2K, and I thought it was quite serious. Did you see- You saw that?
 
 [00:21:27] Alex Heard:  
 No, I didn't, but I heard about it.
@@ -433,7 +433,7 @@ I didn't label anyone millennial loonies.
 No.
 
 [00:21:33] Alex Heard:  
-You must be talking generally.
+He must be talking generally.
 
 [00:21:36] Art Bell:  
 Perhaps. There are probably millennial loonies out there. I'm certain of it.
