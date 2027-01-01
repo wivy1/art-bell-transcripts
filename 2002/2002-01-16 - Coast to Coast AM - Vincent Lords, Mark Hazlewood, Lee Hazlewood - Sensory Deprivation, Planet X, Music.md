@@ -878,10 +878,16 @@ Well, this dark star would be the twin of our sun. The majority of solar systems
 All right. How far in astronomical units is this? Do you know? In other words, one astronomical unit would be the measure between the Earth and the Sun, right?
 
 [00:44:41] Mark Hazlewood:  
-Yes. Let's say twenty.
+Yes. Let's say twenty, or thereabouts.
 
-[00:44:44] Art Bell:  
-Are there about twenty times farther away than our Sun? Our the Sun was astronomical. All useful units. Yeah. Yeah. Okay. That's quite a ways out. All right, and seeing a planet would be a kind of a difficult task at that distance.
+[00:44:46] Art Bell:  
+About twenty times farther away than our Sun? The Sun we're all used to looking at.
+
+[00:44:51] Mark Hazlewood:  
+Astronomical units.
+
+[00:44:52] Art Bell:  
+Yeah. Yeah. Okay. That's quite a ways out. All right, and seeing a planet would be a kind of a difficult task at that distance.
 
 [00:45:01] Mark Hazlewood:  
 Well, no, I wasn't talking about the planet. I was talking about the other star.

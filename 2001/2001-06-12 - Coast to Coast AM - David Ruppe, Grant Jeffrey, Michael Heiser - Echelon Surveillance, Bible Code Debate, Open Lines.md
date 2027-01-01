@@ -1123,7 +1123,13 @@ We're not talking about different text families. We're not talking about word di
 Is your contention that in the Torah that it's also that you've got a hopeless degree of variance between the Dead Sea Scrolls and the Masoretic in the Torah?
 
 [01:41:36] Michael Heiser:  
-Yeah, they use the same spelling conventions. It's not we're not talking about hopeless errors. Okay, we're talking about spelling. Again, color versus, you know, O-R versus O-U-R. It's just a fact. But the fact that the Bible code occurred. Hold on one second.
+Yeah, they use the same spelling conventions. It's not we're not talking about hopeless errors. Okay, we're talking about spelling. Again, color versus, you know, O-R versus O-U-R. It's just a fact.
+
+[01:41:49] Grant Jeffrey:  
+But the fact that the Bible code occurs-
+
+[01:41:51] Michael Heiser:  
+Hold on one second.
 
 [01:41:53] Art Bell:  
 No, no. Let me interject something. If you took a British book, a contemporary British book, and its American equivalent, and throughout the book, or in special places at least, there was a code, is it not probable that there would be enough similar letters, or the similarities would be so much greater than the disparities, that if there was a code, you would see signs of the code. You could begin to verify signs of the code, despite the errors.

@@ -442,7 +442,7 @@ No, I mean certainly it can be used in that way, and certainly it is used in tha
 All right. Talk to me, doctor, about RFID tags specifically. When I walk out of a store with a shirt with an RFID tag, what can that RFID tag? Is it an active transmitter? No, it isn't. Is it?
 
 [01:25:16] Nicholas J. Begich:  
-You have to be close to a system that can read it, and that's where the Bluetooth and some of these other technologies that are emerging that are basically proliferating everywhere. I mean, they're going to be every place. So as you pass these various positions, that can then send the signal to activate the tag and read it. Because a lot of the corporations now are cross-linked. In other words, they share their data, they share their information. The more they gather, the better the profile, the better the marketing, and the easier it is to target the marketing. And it's about marketing, not just about security.
+No. You have to be close to a system that can read it, and that's where the Bluetooth and some of these other technologies that are emerging that are basically proliferating everywhere. I mean, they're going to be every place. So as you pass these various positions, that can then send the signal to activate the tag and read it. Because a lot of the corporations now are cross-linked. In other words, they share their data, they share their information. The more they gather, the better the profile, the better the marketing, and the easier it is to target the marketing. And it's about marketing, not just about security.
 
 [01:25:51] Art Bell:  
 All right, all right. So, how do I? I still don't get how RFID tags and cell phones go together.

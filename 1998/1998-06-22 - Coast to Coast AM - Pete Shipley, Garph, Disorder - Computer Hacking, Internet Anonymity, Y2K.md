@@ -4426,14 +4426,29 @@ Don't use Microsoft. Don't use a Microsoft operating system. That is the pretty 
 [03:43:34] Pete Shipley:  
 I think we're pounding Microsoft a little bit too much here. I mean, there's a lot worse things on the internet. For example, Carolyn Meinel. Oh yeah. At least talk about her a little bit.
 
-[03:43:45] Disorder:  
-Oh, let's talk about her. What about her? She is sort of the `www.sekurity.org` slash tilde shame.
+[03:43:45] Garph:  
+Let's talk about her, please.
+
+[03:43:46] Art Bell:  
+What about her?
+
+[03:43:47] Garph:  
+She is sort of the-
+
+[03:43:50] Disorder:  
+`www.sekurity.org` slash tilde shame.
 
 [03:43:54] Pete Shipley:  
 How do you spell security?
 
 [03:43:55] Disorder:  
-S-E-K-U-R-I-T-Y. Sekurity with shame.
+S-E-K-U-R-I-T-Y.
+
+[03:43:59] Garph:  
+Security with a K instead of a C.
+
+[03:43:59] Disorder:  
+Tilde shame.
 
 [03:44:00] Pete Shipley:  
 Okay, Art.

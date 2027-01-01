@@ -734,7 +734,7 @@ Yeah, but they planted guns?
 Oh, absolutely. I mean, I have all of my-
 
 [00:50:51] Art Bell:  
-They claim to be some police authority of some kind.
+They claim to be some police authority of some kind, is that right?
 
 [00:50:54] Gabriel:  
 Yes, there was some sort of United States law enforcement. Now there, I'm sure there was a conglomeration of-

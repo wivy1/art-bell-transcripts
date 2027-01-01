@@ -697,7 +697,13 @@ All of this, so long BC Now, you say here that these appear to have been used, o
 Yes,
 
 [00:45:03] Art Bell:  
-Near Portsmouth, seems to- Portsmouth. Yeah, seems to have been used as a portal, you said to heaven and hell.
+Near Portsmouth, seems to-
+
+[00:45:05] Gregory Little:  
+Well, there's one in Portsmouth, right.
+
+[00:45:05] Art Bell:  
+Yeah, seems to have been used as a portal, you said to heaven and hell.
 
 [00:45:08] Gregory Little:  
 Yes, heaven and hell.
