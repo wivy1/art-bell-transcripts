@@ -551,7 +551,7 @@ Yes.
 Do you have any specific questions or disagreements with Jim on what he has said?
 
 [00:45:06] Caller 1 (Richard Motzer):  
-Yes, I have very many. One of the things he just mentioned here was he made a statement. I'm going to paraphrase it here: As people in South Phoenix looked up and saw the lights over the Estrellas, you cannot see the Estrellas if you're in South Phoenix. You can take Central Avenue, which splits Phoenix from the east and west, and it drives straight into South Mountain. Even over in Ahwatukee, where Tom King took his video from the porch of the gentleman's home that they were at, you cannot see the Australias either. And so that footage that you see on CNN, and I talked to another outlet and they said that it looks like it's the Mister Christian's footage, the big arc. That they are at an altitude 8,900 feet and way behind the Estrella Mountains. And here's the key point, and he hit it right on the head. The witnesses are the key thing. 95% of the witnesses never saw the footage that you see on TV because if you're at ground level, you can't. You're blocked by South Mountain and you're blocked by the Estrellas. However, in Alatuki, you have a sight through the draw which allows you to see some of the lights. There's approximately seven videos that I have, and they're all of the same ten o'clock event, and they all look different because all but one are at high altitudes. But you have to realize that the scallops of the mountains clip off some of the lights, and so that was one of the key things in breaking the case.
+Yes, I have very many. One of the things he just mentioned here was he made a statement. I'm going to paraphrase it here: As people in South Phoenix looked up and saw the lights over the Estrellas, you cannot see the Estrellas if you're in South Phoenix. You can take Central Avenue, which splits Phoenix from the east and west, and it drives straight into South Mountain. Even over in Ahwatukee, where Tom King took his video from the porch of the gentleman's home that they were at, you cannot see the Estrellas either. And so that footage that you see on CNN, and I talked to another outlet and they said that it looks like it's the Mister Christian's footage, the big arc. That they are at an altitude 8,900 feet and way behind the Estrella Mountains. And here's the key point, and he hit it right on the head. The witnesses are the key thing. 95% of the witnesses never saw the footage that you see on TV because if you're at ground level, you can't. You're blocked by South Mountain and you're blocked by the Estrellas. However, in Ahwatukee, you have a sight through the draw which allows you to see some of the lights. There's approximately seven videos that I have, and they're all of the same ten o'clock event, and they all look different because all but one are at high altitudes. But you have to realize that the scallops of the mountains clip off some of the lights, and so that was one of the key things in breaking the case.
 
 [00:46:41] Art Bell:  
 All right, I need to be clear here, Jim. What's being shown on the networks and on CNN?
@@ -683,7 +683,25 @@ Okay. Anyway, let's go to the simple test. We picked three of the clips that wer
 Okay.
 
 [00:51:33] Caller 1 (Richard Motzer):  
-We then marked the artificial horizon, which would be a row of Phoenix lights, and then we marked where each one of these lights extinguished. And then we ran the tape backwards, and they all rise and move to the right, meaning that actually when they were deployed with a easterly or south easterly motion, either by helicopter C-130 or a launch rack, and they all move together. They all move together exactly same and they timed out at three minutes, approximately three minutes each, which is the exact parameter for the Mark 45 flare, which puts out 840 watt seconds reflected into a 16-foot parachute reflector. The descent rate is 5 to 7 feet per second at ignition, then it stabilizes, and then the burn time for that flare is three minutes plus or minus. Of course, there's always a parameter there. A perfect match with a 10 p.m. event. Then I took all the rest of the videos that were not stable, as far as being held, and it took a longer time, and everything was the same. Now I have the gentleman who shot the V formation at 56th Street and Carefree Highway do the same analysis on his footage because he's been filming this for months. This is not a single event; it happened once. These flares have been going on for months. We have three months of footage just from this one person. He did the same test. He says they drop exactly the same way. There's no difference.
+We then marked the artificial horizon, which would be a row of Phoenix lights, and then we marked where each one of these lights extinguished. And then we ran the tape backwards, and they all rise and move to the right, meaning that actually when they were deployed with a easterly or south easterly motion, either by helicopter C-130 or a launch rack.
+
+[00:51:58] Jim Dilettoso:  
+And they all moved together in sequence?
+
+[00:51:59] Caller 1 (Richard Motzer):  
+They all moved together exactly the same,
+
+[00:52:01] Jim Dilettoso:  
+How?
+
+[00:52:01] Caller 1 (Richard Motzer):  
+and they timed out at
+
+[00:52:03] Jim Dilettoso:  
+How?
+
+[00:52:03] Caller 1 (Richard Motzer):  
+three minutes, approximately three minutes each, which is the exact parameter for the Mark 45 flare, which puts out 840 watt seconds reflected into a 16-foot parachute reflector. The descent rate is 5 to 7 feet per second at ignition, then it stabilizes, and then the burn time for that flare is three minutes plus or minus. Of course, there's always a parameter there. A perfect match with a 10 p.m. event. Then I took all the rest of the videos that were not stable, as far as being held, and it took a longer time, and everything was the same. Now I have the gentleman who shot the V formation at 56th Street and Carefree Highway do the same analysis on his footage because he's been filming this for months. This is not a single event that happened once. These flares have been going on for months. We have three months of footage just from this one person. He did the same test. He says they drop exactly the same way. There's no difference.
 
 [00:53:06] Jim Dilettoso:  
 I disagree with this because in our motion studies, there is no movement of the flares. The optical characteristics of them to the manufacturers of flares and to the computer are not flares, and this is
@@ -947,10 +965,16 @@ You know, it was not compatible. It was not compatible.
 We have absolute top of the line, latest digital video recording equipment that would not lock to Richard's deck.
 
 [01:04:37] Caller 1 (Richard Motzer):  
-And but you know we produced all the video for Strange Universe off of my deck. It's strange, isn't it? But anyway, it was just a matter that all the equipment without a house he had to change my motivation.
+And but you know we produced all the video for Strange Universe off of my deck. It's strange, isn't it? But anyway, it was just a matter that all the equipment was out of house, that he had to have the transfer that day.
+
+[01:04:47] Jim Dilettoso:  
+Let's stick to the point about this movie and my motivation.
 
 [01:04:49] Art Bell:  
-Gentlemen, this is deteriorating to something really silly.
+Gentlemen, we-
+
+[01:04:51] Jim Dilettoso:  
+This is deteriorating into something really silly.
 
 [01:04:54] Caller 1 (Richard Motzer):  
 No, it's getting an honesty in what the real agenda is.
@@ -968,7 +992,13 @@ So we can stop this.
 All right, good.
 
 [01:05:00] Jim Dilettoso:  
-I have never done this for money, ever. I have never taken money for any television program or anything, any research I have ever done. When someone comes to me and proposes that a movie can be made, and I listen and I sit there and listen because that's part of what we do. Is we are very involved in major Hollywood projects, and everyone knows that. There's a parade to my office every day. I sit and listen. That does not mean that I am participating or have any designs or any reason to make a movie. If I wanted to make a movie, I just say I would have gotten involved with something, anything, with the Billy Meier case or any other case. This is not even remotely close to why I would be involved with this. And anyone that's close to this and knows me knows this for a fact. It's not why I do it.
+I have never done this for money, ever. I have never taken money for any television program or anything, any research I have ever done. When someone comes to me and proposes that a movie can be made, and I listen and I sit there and listen because that's part of what we do. Is we are very involved in major Hollywood projects, and everyone knows that. There's a parade to my office every day. I sit and listen. That does not mean that I am participating or have any designs or any reason to make a movie. If I wanted to make a movie,
+
+[01:05:38] Caller 1 (Richard Motzer):  
+I didn't say you make a movie.
+
+[01:05:39] Jim Dilettoso:  
+I would have gotten involved with something, anything, with the Billy Meier case or any other case. This is not even remotely close to why I would be involved with this. And anyone that's close to this and knows me knows this for a fact. It's not why I do it.
 
 [01:05:55] Art Bell:  
 Richard's allegation is that you are making the ten o'clock footage UFO footage, so that you can make a movie deal.

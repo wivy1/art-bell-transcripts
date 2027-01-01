@@ -1604,10 +1604,10 @@ There you go.
 It happens, and you know, there's nothing you can do about it.
 
 [01:54:00] Kevin Mitnick:  
-No, no, nothing I can do about it. But I'm, you know, in today's world, I'm working diligently at rehabilitating my reputation and doing good services for my clients, and, and you know, writing, you know, co-authoring these books. I do have a co-author that's a he's a best-selling author, and we've you know collaborated on these developments, and we work very well together, and and but we're doing
+No, no, nothing I can do about it. But I'm, you know, in today's world, I'm working diligently at rehabilitating my reputation and doing good services for my clients, and, and you know, writing, you know, co-authoring these books. I do have a co-author that's a he's a best-selling author, and we've you know collaborated on these developments, and we work very well together, and and we're doing really good work.
 
 [01:54:28] Art Bell:  
-Really good work. You cannot be good at what you do without studying the dark side.
+But you cannot be good at what you do without studying the dark side.
 
 [01:54:36] Kevin Mitnick:  
 Exactly. You know, well, there's well, I look at it this way. You could be, you, you can, you can, you can go to university and you can take acting school and you could be a darn good actor and actress, or you could have the naturally, you know, or you could have the talent. You could be naturally gifted in that area. I think for myself, I was naturally gifted in technology, and in this area because since I was a very young boy, when I got involved in amateur radio when I was 12 and graduated into telephones and then into computers, I just had this knack for technology. It was just a real strong passion. And then as a kid in that young age, I was a real you know you know prankster. So I mixed the two, and you know, at first I would use my knowledge of computers and telephones to pull pranks on friends that shared similar interests. For example, I remember this guy Steve that lived in Pasadena, and he was a phone phreaker as well. And I remember getting into the it was Pacific Bell at the time, or Pacific Telephone actually. And I remember getting into the switch electronically and changing his home phone number to the line class code or line or the service of a payphone. So whenever he tried to make a call,
@@ -2165,10 +2165,16 @@ Oh man!
 And fortunately, I don't check any sensitive or business accounts, you know, over any wireless network. This is like, like a
 
 [02:18:21] Art Bell:  
-Yeah. I guess we got to tell the public, Kevin. Starbucks provides something like a T-Mobile.
+Yeah. I guess we got to tell the public, Kevin. Starbucks provides something like a T1.
 
-[02:18:27] Kevin Mitnick:  
-Yeah, they provide T-Mobile, which is you know wireless wireless internet for a fee. You can pay a daily fee or a monthly fee.
+[02:18:26] Kevin Mitnick:  
+T-Mob- Yeah, they provide T-Mobile, which is you know
+
+[02:18:30] Art Bell:  
+High speed.
+
+[02:18:30] Kevin Mitnick:  
+Wireless wireless internet for a fee. You can pay a daily fee or a monthly fee.
 
 [02:18:34] Art Bell:  
 Right.

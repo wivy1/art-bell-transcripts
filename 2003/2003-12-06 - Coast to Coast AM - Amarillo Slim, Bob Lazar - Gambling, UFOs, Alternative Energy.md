@@ -194,7 +194,7 @@ I know an attorney in Austin that bet a big figure that he could, and he didn't 
 And couldn't do it.
 
 [00:14:11] Amarillo Slim:  
-So a friend of ours bought the Holiday Inn Casino in Reno, and a bunch of the bosses, and then some of us peons, too. We went to Reno to welcome him to Nevada, and he said, "Slim, get us something unusual for dinner." So I sent to back home and got some turkey fries. None of these guys are there eating turkey fries. So one night then I got some calf fries, and I sent to Louisiana and got some frog legs. You know, a bunch of old spoiled millionaires sitting around there. And finally, I he said, "Don't you have some quail?" I said, "Yeah." So I got some mess of quail. So he volunteered it. It all come up on the natural, and when it comes up natural, it's always a certainty to become a reality. You know what I'm saying?
+So a friend of ours bought the Holiday Inn Casino in Reno, and a bunch of the bosses, and then some of us peons, too. We went to Reno to welcome him to Nevada, and he said, "Slim, get us something unusual for dinner." So I sent to back home and got some turkey fries. None of these guys had ever eaten turkey fries. So one night then I got some calf fries, and I sent to Louisiana and got some frog legs. You know, a bunch of old spoiled millionaires sitting around there. And finally, I he said, "Don't you have some quail?" I said, "Yeah." So I got some mess of quail. So he volunteered it. It all come up on the natural, and when it comes up natural, it's always a certainty to become a reality. You know what I'm saying?
 
 [00:14:58] Art Bell:  
 I well, I think I do.
@@ -236,7 +236,7 @@ This is a good story about this quail.
 Yeah.
 
 [00:16:05] Amarillo Slim:  
-So anyway, that night where we went up, we had adjoining suites, and about 2 o'clock in the morning, Benny come in. He said, "Slim, you awake?" I said, "The hell, no." Going back and go to bed. Let's get some sleep. He says, "I got a chore for you." I said, "What's that?" He said, "You got to find a way where a man can eat a quail a day for 30 days." I said, "Benny, you can't do it." I said, "I know a lot of people have tried." He said, "I've heard that all my life." But he said, "Now you will find some way for a man to eat a quail a day." I said, "I don't know." He said, "Well, I'm designating you a job to find a way to do it." So about four or five months later, by sheer accident, I was in Roswell, New Mexico, trying out a new cutting horse. I had him in a round pen there, and I told the cowboy that brought the horse over there. I said, "Open that gate there, farmer, and let me show him a little bit of country." He said, "Well, Slim, just go down when you get out the gate, turn to the right there in that pasture, and said, 'You're going into about a three-section pasture.'" I said, "I'll see you later." So I loped down at the end of that lane, started to step off of the horse to get open the gate, and this guy said, "Oh, Mr. Slim, let me get that gate for you." So this guy opens the gate, where I go out in that big pasture, and I said, "How in the hell did you beat me down here?" He says, "What are you talking about?" I said, "Well, you just let me out of that round pen down there about a quarter of a mile." Or he says, "That's my twin brother, identical twin." I said, "Lordy, Lordy, Lordy, look here."
+So anyway, that night where we went up, we had adjoining suites, and about 2 o'clock in the morning, Benny come in. He said, "Slim, you awake?" I said, "The hell, no." Going back and go to bed. Let's get some sleep. He says, "I got a chore for you." I said, "What's that?" He said, "You got to find a way where a man can eat a quail a day for 30 days." I said, "Benny, you can't do it." I said, "I know a lot of people have tried." He said, "I've heard that all my life." But he said, "Now you will find some way for a man to eat a quail a day." I said, "I don't know." He said, "Well, I'm designating you a job to find a way to do it." So about four or five months later, by sheer accident, I was in Roswell, New Mexico, trying out a new cutting horse. I had him in a round pen there, and I told the cowboy that brought the horse over there. I said, "Open that gate there for me and let me show him a little bit of country." He said, "Well, Slim, just go down when you get out the gate, turn to the right there in that pasture, and said, 'You're going into about a three-section pasture.'" I said, "I'll see you later." So I loped down at the end of that lane, started to step off of the horse to get open the gate, and this guy said, "Oh, Mr. Slim, let me get that gate for you." So this guy opens the gate, where I go out in that big pasture, and I said, "How in the hell did you beat me down here?" He says, "What are you talking about?" I said, "Well, you just let me out of that round pen down there about a quarter of a mile." Or he says, "That's my twin brother, identical twin." I said, "Lordy, Lordy, Lordy, look here."
 
 [00:17:36] Art Bell:  
 Now I see.
@@ -356,7 +356,7 @@ And he said, "What? What do you mean?" I said, "Well, you see those flies." I sa
 Yeah.
 
 [00:24:03] Amarillo Slim:  
-He said, "Well, you've got it." I said, "Well, not even money. There's five of them. Even money would be four to one, but I'll take seven to two." I knew he'd budge. You know, he wasn't the best at it, which is three and a half to one. So he didn't disappoint me. He said, "Nope, no, no, I'm not going to lay three and a half to one. I'll lay you three to one." I said, "Well, you got anything? Of course, I already knew he had." So he said, "Yeah, I'll lay it for what I've got on deposit." I said, "Well, you haven't got glass pockets. Let me see a receipt where I tell what you got on deposit." Of course, I already knew. So I designated the cube it would land on, and we wagered.
+He said, "Well, you've got it." I said, "Well, not even money. There's five of them. Even money would be four to one, but I'll take seven to two." I knew he'd budge. You know, he wasn't the best at it, which is three and a half to one. So he didn't disappoint me. He said, "Nope, no, no, I'm not going to lay three and a half to one. I'll lay you three to one." I said, "Well, you got anything?" Of course, I already knew he had. So he said, "Yeah, I'll lay it for what I've got on deposit." I said, "Well, you haven't got glass pockets. Let me see a receipt where I tell what you got on deposit." Of course, I already knew. So I designated the cube it would land on, and we wagered.
 
 [00:24:39] Art Bell:  
 Yeah.
@@ -1550,7 +1550,13 @@ Right. Well, you can use these things, and their car of the future has fuel cell
 All right. Let's get back to refuting this. In other words, no matter how it works, Bob, and it sounds like you're almost more on the negative than the positive side of this. But I mean, no matter how it works, aren't conventional fuels going to have to be used in copious amounts to produce these cylinders of hydrogen?
 
 [01:41:36] Bob Lazar:  
-No, I don't. The system that I came up with first of all converts a conventional car to burn hydrogen conventionally, no fuel.
+No, I don't.
+
+[01:41:38] Art Bell:  
+How do you figure?
+
+[01:41:38] Bob Lazar:  
+The system that I came up with first of all converts a conventional car to burn hydrogen conventionally, no fuel.
 
 [01:41:44] Art Bell:  
 With how much cost?
@@ -1805,7 +1811,13 @@ No, but you know, we still we do still have a Saturn V sitting there.
 A Saturn V could do it.
 
 [01:57:03] Bob Lazar:  
-Well, it was designed to do it with a lunar module and everything. It's sitting there in Florida, just you know, cut the thing off and launch it because they stopped the program right. You know,
+Well, it was designed to do it
+
+[01:57:05] Art Bell:  
+It hasn't rusted?
+
+[01:57:05] Bob Lazar:  
+With a lunar module and everything. It's sitting there in Florida, just you know, dust the thing off and launch it because they stopped the program right. You know,
 
 [01:57:13] Art Bell:  
 You think it'd be all right? Not like old ammunition. I mean, it's pretty old now.
@@ -1814,7 +1826,7 @@ You think it'd be all right? Not like old ammunition. I mean, it's pretty old no
 Well, you know, it's for the most part, you know, it's metal and components just sit there with something you know that works. Don't do what the United States typically does and reinvent the wheel constantly. That got us to the moon many times. It worked. Just update it with some modern materials, electronics, and components, and use it since it's there. And stop spending huge amounts of money doing nothing.
 
 [01:57:43] Art Bell:  
-What can you imagine our motivation would be for going back to the moon? I mean, we did go. Most people believe. Something actually, I don't think we even went. But we, I believe, we went, and we got rocks, and we didn't get very many surprises. And so, what could we do on the moon today that we didn't do then?
+What can you imagine our motivation would be for going back to the moon? I mean, we did go. Most people believe. Some actually don't think we even went. But we, I believe we went, and we got rocks, and we didn't get very many surprises. And so, what could we do on the moon today that we didn't do then?
 
 [01:58:03] Bob Lazar:  
 That always seemed more sensible to me, to make a small moon base as opposed to a space station.
@@ -2521,8 +2533,8 @@ Yeah, and something of this magnitude. Exactly. So, so I guess I would answer th
 [02:35:52] Caller 3 (Alan):  
 Okay, the next question is: Are there not simpler ways to create gravitational propulsion effects? You know, like with scalar waves, possible. I mean, we're talking element 115. This whole procedure seems so exotic and so advanced. Can we not work with what we have now?
 
-[02:36:15] Bob Lazar:  
-There have not been gravitational waves produced in any other method, and there are claims as such all over the place. And people say you can do it with these mercury engines. I've heard scalar waves. I've seen you know all of that data. The bottom line is, it's not real.
+[02:36:13] Bob Lazar:  
+We cannot. There have not been gravitational waves produced in any other method, and there are claims as such all over the place. And people say you can do it with these mercury engines. I've heard scalar waves. I've seen you know all of that data. The bottom line is, it's not real.
 
 [02:36:33] Art Bell:  
 Next.

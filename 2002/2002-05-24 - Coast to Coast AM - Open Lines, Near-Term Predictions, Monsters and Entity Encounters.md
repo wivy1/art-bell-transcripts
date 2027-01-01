@@ -61,7 +61,7 @@ Right. You know what's happening right now is that it's really crazy. I've been 
 Yeah.
 
 [00:25:37] Caller 1 (Bob):  
-I've been watching these people and being following them really close, standing next to them. And what he said about all these terrorist attacks, like people blowing up malls and stuff like that, it's given these people ideas. And I think somebody, these people, I've watched a few of them. And it may sound crazy. These people, I've been hired by private investigative agencies for working comp work and stuff. So I'm really good at being invisible, like when your shows were. And I stand right behind these people. I follow them around to libraries or wherever they go. And one person, I'm really scared that may be going to do something. It's a female.
+I've been watching these people and being following them really close, standing next to them. And what he said about all these terrorist attacks, like people blowing up malls and stuff like that, it's given these people ideas. And I think somebody, these people, I've watched a few of them. And it may sound crazy. These people, I've been hired by private investigative agencies for workman's comp work and stuff. So I'm really good at being invisible, like when your shows were. And I stand right behind these people. I follow them around to libraries or wherever they go. And one person, I'm really scared that may be going to do something. It's a female.
 
 [00:26:11] Art Bell:  
 Well, and listen, sir, if you really believe that, then you need to go to the FBI right away.
@@ -1063,7 +1063,7 @@ It's a really popular one. I forget the author's name.
 Yes. Doesn't matter.
 
 [01:08:51] Caller 10:  
-He explained how he didn't experiment while he was out of his body, and he went and spied on one of his friends and pinched her. And the next day, you know, while he did that, she actually jumped, you know, and the next day he went to her and told her that he did that, and she lifted up her shirt and had a bruise where that had happened.
+He explained how he did an experiment while he was out of his body, and he went and spied on one of his friends and pinched her. And the next day, you know, while he did that, she actually jumped, you know, and the next day he went to her and told her that he did that, and she lifted up her shirt and had a bruise where that had happened.
 
 [01:09:11] Art Bell:  
 Well, okay, I see exactly, of course, where you're going. Now we know that the world is full of all kinds of different people, and if astral projection is real, which I believe it to be, I've interviewed many people on the subject.
@@ -1699,7 +1699,7 @@ And but yet he was skinny and not formed, but he wasn't you know really anyway. 
 Yes.
 
 [01:39:00] Caller 14:  
-Okay, and he was dark, and he said, "Oh well, okay, I can't exactly remember what his words were, so I won't repeat it." So then, the young man that I'd been seeing in my visions appeared, and then the young boy comes out of the corner, and they start going in a circle, and they consume each other-the feet in the mouth of the other-and and they start spinning wildly, and then the man threw me over on my all fours, gave it to me in my back.
+Okay, and he was dark, and he said- Oh well, okay, I can't exactly remember what his words were, so I won't repeat it. So then, the young man that I'd been seeing in my visions appeared, and then the young boy comes out of the corner, and they start going in a circle, and they consume each other-the feet in the mouth of the other-and and they start spinning wildly, and then the man threw me over on my all fours, gave it to me in my back.
 
 [01:39:39] Art Bell:  
 I got it. Do you know?
@@ -1897,10 +1897,10 @@ So you're serious. You're really going to try this?
 Oh God, Art. Of course.
 
 [01:49:12] Art Bell:  
-Well,
+Well, somebody out there is in for it.
 
 [01:49:12] Caller 16 (Diane):  
-I mean, somebody out there is in for it. I can't have contact with this man. I have to have a moral. I'm in a position where I can't have sex with my coworkers, Art, because I'm morally bound not to do that. But in my dreams, now that's another story.
+I mean, it's a work situation. I can't have contact with this man. I have to have a moral. I'm in a position where I can't have sex with my coworkers, Art, because I'm morally bound not to do that. But in my dreams, now that's another story.
 
 [01:49:27] Art Bell:  
 In your wildest dreams, huh?

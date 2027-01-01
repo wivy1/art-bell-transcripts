@@ -1902,10 +1902,10 @@ Well, you know that's a safe bet.
 I'm also hoping we can talk a little bit about the economy and the stock market and
 
 [01:47:25] Art Bell:  
-My favorite stuff
+We will.
 
-[01:47:27] Benjamin Baruch:  
-Because I'm prepared to educate your listening audience.
+[01:47:26] Benjamin Baruch:  
+My favorite stuff, because I'm prepared to educate your listening audience.
 
 [01:47:30] Art Bell:  
 All right, all right. Well, hey, we're here to be educated. That's what it's all about. So we'll talk about. Sure, why not? We'll talk about his views on the economy, where America is right now, what's happening with all the jobs that really aren't happening. Have you seen the numbers? They're pretty depressing. From the high desert, middle of the night. This is Coast to Coast AM, and I'm Art Bell. It's one whale of a night.
@@ -2240,7 +2240,13 @@ Well, what's up with the fact that, as far as I know, even through the best of t
 Well, the United States saved on average 8% of its national income 30 years ago.
 
 [02:07:56] Art Bell:  
-No, I'm talking about yeah. I'm not talking about 30 years ago. I'm talking about today.
+No, I'm talking about-
+
+[02:07:57] Benjamin Baruch:  
+But that's gone.
+
+[02:07:58] Art Bell:  
+Yeah. I'm not talking about 30 years ago. I'm talking about today.
 
 [02:08:01] Benjamin Baruch:  
 Well, and the reason

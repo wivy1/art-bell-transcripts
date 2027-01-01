@@ -197,7 +197,7 @@ And Dr. Olson. I think I had given you the first news of that, and I'll bet lots
 Since, but you were the first. You were the first to tell me about it. And I my eyes popped out of the place when I saw it.
 
 [00:09:03] Art Bell:  
-All right, to give everybody some sort of background, this is with regard to a 60 Minutes story about a lady with multiple personality disorder, a Wisconsin woman who went to a doctor, and the doctor said she had 126 different personalities, distinct and different personalities. Over many years, he treated her, Dr. Kenneth Olson, and the allegation is that he hypnotized her and that he actually put these personalities into her, including the Bride of Satan, teenage boys, you name it. She added, it cost hundreds of thousands of dollars in insurance money, hypnosis, again and again and again over years and years and years, and then finally culminating in this psychiatrist performing an exorcism.
+All right, to give everybody some sort of background, this is with regard to a 60 Minutes story about a lady with multiple personality disorder, a Wisconsin woman who went to a doctor, and the doctor said she had 126 different personalities, distinct and different personalities. Over many years, he treated her, Dr. Kenneth Olson, and the allegation is that he hypnotized her and that he actually put these personalities into her, including the Bride of Satan, teenage boys, you name it, she had it. It cost hundreds of thousands of dollars in insurance money, hypnosis, again and again and again over years and years and years, and then finally culminating in this psychiatrist performing an exorcism.
 
 [00:09:55] Malachi Martin:  
 I know, I know.
@@ -643,7 +643,7 @@ No, it's one thing you can't put words to, to it, but it's the unseen signals. I
 So you definitely
 
 [00:35:58] Malachi Martin:  
-It's beyond hate. So sorry, Art, for conducting it. It's beyond hate, even. It's total alien, nothing in common at all, and it's not a teeth-gripping, shivering thing. No, it's not. It's. I don't know if ever in your life, Art, you were in imminent danger of being killed, not of dying. A lot of people have, like myself, with a heart attack, two two heart attacks, etc. That's of dying, but of being killed. There was there were only twice, two times in my life, which we can talk about some other time, and not to be divergent the conversation too much. When could have been killed, literally.
+It's beyond hate. So sorry, Art, for conducting it. It's beyond hate, even. It's total alien, nothing in common at all, and it's not a teeth-gripping, shivering thing. No, it's not. It's. I don't know if ever in your life, Art, you were in imminent danger of being killed, not of dying. A lot of people have, like myself, with a heart attack, two two heart attacks, etc. That's of dying, but of being killed. There was there were only twice, two times in my life, which we can talk about some other time, and not to be divergent the conversation too much, when I could have been killed, literally.
 
 [00:36:47] Art Bell:  
 Right.
@@ -733,7 +733,7 @@ Yes, no, actually, you see, there's no doubt about it that evil, the evil around
 Oh no, no. I think it's you struggle. You know, a lot of people are just hearing this show and me for the first time, think, huh, an overnight success. Well, I'm an overnight success. It's been at it for about 30 years. Of overnight. Of overnight. Nevertheless, though the real success did come recently in the last couple of years, and it has been absolutely astounding. And I really, really have been worried.
 
 [00:43:04] Malachi Martin:  
-Well, that is, I mean, look from my vantage point, looking on the outside in at you, it seems to be the logical progression of a very devoted and intelligent career in radio, and you've reached a culmination. Now, now, there's this part about nobody achieves the amount of affiliates, associates that you have, and the name you've got, nobody reaches that without a special destiny from Christ, because not everybody does it. And you have a profound influence on billions, millions, and that means that you, from this point of view, as a radio man, that you are working on universal lines that affect the macro government of people's souls, and that's a responsibility. It really is.
+Well, that is, I mean, look from my vantage point, looking on the outside in at you, it seems to be the logical progression of a very devoted and intelligent career in radio, and you've reached a culmination. Now, now, there's this part about nobody achieves the amount of affiliates, associates that you have, and the name you've got, nobody reaches that without a special destiny from Christ, because not everybody does it. And you have a profound influence on millions, millions, and that means that you, from this point of view, as a radio man, that you are working on universal lines that affect the macro government of people's souls, and that's a responsibility. It really is.
 
 [00:44:12] Art Bell:  
 I know.
@@ -1168,7 +1168,7 @@ No.
 Not for a mortal man. Not even.
 
 [01:10:43] Malachi Martin:  
-No, it's not. Not, and it's by the way, it's not a sudden thing. It's a thing developed over a lifetime. To make it a joyous thing, and not that you are spoiled, spoiled around with a beauteous smile. No, it's not that. It's a different thing.
+No, it's not. Not, and it's by the way, it's not a sudden thing. It's a thing developed over a lifetime. To make it a joyous thing, and not that you're a spoilsport and go around with a beatific smile. No, it's not that. It's a different thing.
 
 [01:11:00] Art Bell:  
 Father, Father, we've done it again. We're at the top of the hour. We'll be right back. Take so to take a break. We'll be right back. This is Coast to Coast. All right, back to Father Malachi Martin. Father, a couple of quick fast questions, and then we'll go to the phones.
@@ -1264,7 +1264,7 @@ And he keeps on saying, "No, I'm despite all these prophecies because he hears t
 Well, if he's determined, then he may well make it.
 
 [01:16:08] Malachi Martin:  
-He may well make it. Always take into account the will of God. We do. I do not know. Frankly, I, in spite of my name, which is biblical for a prophet Malachi, I have no gift of prophecy at so I don't know. I have a great confidence that God, who so loved the world that He sent His only begotten Son to give us light and light, will take care of us. But I don't think it's going to be easy. I think miseries are going to start.
+He may well make it. Always take into account the will of God. We do. I do not know. Frankly, I, in spite of my name, which is biblical for a prophet Malachi, I have no gift of prophecy at so I don't know. I have a great confidence that God, who so loved the world that He sent His only begotten Son to give us light and life, will take care of us. But I don't think it's going to be easy. I think miseries are going to start.
 
 [01:16:41] Art Bell:  
 Father, you predicted that there would be an event in the spring. That there would be an event.
@@ -1630,7 +1630,7 @@ Good morning. It's an honor to talk to Father Martin. He's my favorite guest.
 Hi, Bruce.
 
 [01:31:35] Caller 2 (Bruce):  
-My question was along the lines of what you were just talking about-the last moments, Father Martin's last appearance on the program. He talked about, or Art brought up the lights in Phoenix, and Father said that if that in fact was the case, something awesome and most fearful would be happening. And the time frame I interpreted from that was somewhere out to spring of '98. And I wonder if he could specifically elaborate on the time frame. If he can't, feel any details.
+My question was along the lines of what you were just talking about-the last moments, Father Martin's last appearance on the program. He talked about, or Art brought up the lights in Phoenix, and Father said that if that in fact was the case, something awesome and most fearful would be happening. And the time frame I interpreted from that was somewhere out to spring of '98. And I wonder if he could specifically elaborate on the time frame if he can't go into detail.
 
 [01:32:10] Malachi Martin:  
 Well, Bruce, actually, I don't feel happy at all about '98. The moment we leave winter and start into spring, I don't feel happy at all about it.

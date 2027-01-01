@@ -1718,7 +1718,13 @@ And they just followed the sound
 And followed the sound. But a lot of times, sometimes they'd follow the sound and they'd just be cut off. They couldn't get.
 
 [02:00:35] Art Bell:  
-And they were crawling over debris. Crawling over debris, crawling over debris to try and get to you, and it took them that long.
+And they were crawling over debris.
+
+[02:00:38] Richard Picciotto:  
+Crawling over debris.
+
+[02:00:38] Art Bell:  
+Crawling over debris, crawling over debris to try and get to you, and it took them that long.
 
 [02:00:43] Richard Picciotto:  
 Right, and so you know, and then something you know, they just couldn't leave because it would be a sheer wall of debris, so they would have to backtrack and you know go through another building to try to come through you know from a different area.

@@ -237,7 +237,7 @@ Good morning, Mr. Bell.
 Good morning.
 
 [00:34:49] Caller 6 (Paul):  
-My name is Paul, calling out of Columbus, Ohio, and I have a question about, or actually, just seeking information about Zecharia Sitchin, the Earth, Moon, and the Mars Moon.
+My name is Paul, calling out of Columbus, Ohio, and I have a question about, or actually, just seeking information about Zecharia Sitchin, the Earth, Moon, and the Mars moon Phobos.
 
 [00:34:58] Art Bell:  
 What about that?
@@ -416,7 +416,7 @@ Well, the idea of it was is that they were trying to show that there was somethi
 You're referring. You're referring to the power of prayer, so the audience understands you're talking about praying.
 
 [00:54:16] Bill Sweet:  
-I am talking about praying, and so what they wanted to do was find a way to isolate certain characteristics of prayer, so that in a scientific context, you could show that there is something going on other than chance, other than belief, and show that there is something going on at a distance, what we call paranormal. That the consciousness is affecting something at the distance. And so what they did was is that they set up some experiments, not dealing with people because people were too complex to deal with at first, to deal with plant systems, and they would, for instance, they would set up things that were naturally happening in nature. For like soybean seeds, for instance, they would take them, and they'd have people pray for the soybean seeds that were under some kind of stress. Like the stress might be that they were over-soaked; they had too much moisture, and so these young seedlings could not prosper because they had too much water. So a person would pray, and they would find that the result of the prayer would be that they would the soybean seeds would give off water and move to more to a normal state. And that would be compared to a control group of soybeans that was not prayed for, that was not recovering as quickly. And over time, you accumulate the results. Your control soybeans happening there.
+I am talking about praying, and so what they wanted to do was find a way to isolate certain characteristics of prayer, so that in a scientific context, you could show that there is something going on other than chance, other than belief, and show that there is something going on at a distance, what we call paranormal. That the consciousness is affecting something at the distance. And so what they did was is that they set up some experiments, not dealing with people because people were too complex to deal with at first, to deal with plant systems, and they would, for instance, they would set up things that were naturally happening in nature. For like soybean seeds, for instance, they would take them, and they'd have people pray for the soybean seeds that were under some kind of stress. Like the stress might be that they were over-soaked; they had too much moisture, and so these young seedlings could not prosper because they had too much water. So a person would pray, and they would find that the result of the prayer would be that they would the soybean seeds would give off water and move to more to a normal state. And that would be compared to a control group of soybeans that was not prayed for, that was not recovering as quickly. And over time, you accumulate the results. You can show something's happening there.
 
 [00:55:30] Art Bell:  
 Do you know how complex the experiments were? For example, how many people were in the groups during the prayer? Any idea?

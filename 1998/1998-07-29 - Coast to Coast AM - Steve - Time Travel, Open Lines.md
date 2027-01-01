@@ -230,7 +230,7 @@ It is the most severe disaster that this country, in fact, the world has ever se
 Oh.
 
 [00:26:25] Caller 3:  
-Attention, American! I got a flyer that I just sent a copy to The Economics Today. That it's a flyer says, "Attention, Americans! The Millennium Bug is now unstoppable."
+Attention, American! I got a flyer that I just sent a copy to Tegonomics today. That it's a flyer says, "Attention, Americans! The Millennium Bug is now unstoppable."
 
 [00:26:39] Art Bell:  
 Well, that's what others are saying. That you know, at this juncture, no matter how many programmers you could muster, there is no way to do it in time, and it's going to happen. Period.
@@ -668,13 +668,13 @@ Ah, so you know the inventor of the robot. My goodness, it's raining where I am 
 Well, once again, what we want to know is what lies ahead for us.
 
 [00:53:03] Caller 7 (Nightcloud):  
-Well, I don't want to be crafty with you.
+Well, I don't want to be crass with you.
 
 [00:53:07] Art Bell:  
-Go ahead, be crafty.
+Go ahead, be crass. You can be crass.
 
 [00:53:09] Caller 7 (Nightcloud):  
-But we're you are headed for some major changes, and there have been several changes. Kind of getting back to that whole Gantenbrink idea. A wonderful book, by the way, written by von Däniken, is the Eyes of the Sphinx, and I would recommend highly you looking through that particular book. It's, I believe, it's his most recent. In fact, he appeared at Roswell.
+But we're- You, Art, are headed for some major changes, and there have been several changes. Kind of getting back to that whole Gantenbrink idea. A wonderful book, by the way, written by von Däniken, is the Eyes of the Sphinx, and I would recommend highly you looking through that particular book. It's, I believe, it's his most recent. In fact, he appeared at Roswell.
 
 [00:53:39] Art Bell:  
 Well, I had to press you here, but we really would like to know some details of what is coming.
@@ -890,7 +890,7 @@ Will be a seminal experiment. The results will astound the world. That it will, 
 Well, that readjustment is underway in our age now. Oh, listen, I'm very limited on time here. Is there anything that you really want to tell the people of 1998? Important to tell them.
 
 [01:06:05] Caller 8 (Lento):  
-There are no major wars. Regional conflicts will continue to be a problem. Surprisingly, the which I will not now, but in your time, I guess the Chinese, I believe that the China was the nation, I believe, will lead the movement towards kind of a unification, not just of world government. I think in your time, one of the greatest fears is one world government, as it implies some type of puritanization, some type of inhuman authoritarianism.
+There are no major wars. Regional conflicts will continue to be a problem. Surprisingly, the which I will not now, but in your time, I guess the Chinese, I believe that the China was the nation, I believe, will lead the movement towards kind of a unification, not just of world government. I think in your time, one of the greatest fears is one world government, as it implies some type of tyrannization, some type of inhuman authoritarianism.
 
 [01:06:45] Art Bell:  
 Well, listen. I'm going to have to leave the line at this point. Thank you for the very long-distance call, and call us again.
