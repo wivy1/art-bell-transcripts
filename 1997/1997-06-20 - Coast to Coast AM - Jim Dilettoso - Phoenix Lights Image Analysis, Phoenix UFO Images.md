@@ -1007,7 +1007,13 @@ Richard's allegation is that you are making the ten o'clock footage UFO footage,
 And what would the movie be about?
 
 [01:06:09] Caller 1 (Richard Motzer):  
-What do you think? Now, also the Dr. L tried to change her timestamp on her video and told me that she couldn't have possibly filmed anything past eight thirty that night. But she forgot that she dates the time at ten o'clock p.m. Not once, but twice. And her husband says it's three or it's March 13th, 1997. Don't con me, Jim.
+What do you think? Now, also the Dr. L-
+
+[01:06:11] Jim Dilettoso:  
+That isn't an answer. What do I think?
+
+[01:06:11] Caller 1 (Richard Motzer):  
+tried to change her timestamp on her video and told me that she couldn't have possibly filmed anything past eight thirty that night. But she forgot that she dates the time at ten o'clock p.m. Not once, but twice. And her husband says it's three or it's March 13th, 1997. Don't con me, Jim.
 
 [01:06:30] Jim Dilettoso:  
 Con you about what?
@@ -1169,7 +1175,10 @@ You've been caught.
 Oh, you've been caught. He said. Richard said.
 
 [01:12:06] Jim Dilettoso:  
-Well, I haven't been caught. Caught in what way, Richard?
+Well, I haven't been caught.
+
+[01:12:09] Art Bell:  
+Caught in what way, Richard?
 
 [01:12:10] Caller 1 (Richard Motzer):  
 Well, let's go back to the little press release. I still have the recording off of my answering machine that Jim had called and says I stand corrected on this matter of the flares and that this woman has lied to us at the Air National Guard.
@@ -1259,7 +1268,13 @@ Well, I left a couple of messages for Richard in the duration of time when he ha
 A helicopter pilot reported to her.
 
 [01:14:24] Jim Dilettoso:  
-Yes, and I called Richard up directly to her. One person, I know. And when you read the report, you see that she is not admitting that they officially ever said it. So I called up and, in my amusement, said something like "Good work." And I certainly would not say anything derogatory about Captain Bienz, particularly to Richard.
+Yes, and I called Richard up.
+
+[01:14:26] Caller 1 (Richard Motzer):  
+Reported directly to her. One person.
+
+[01:14:28] Jim Dilettoso:  
+I know. And when you read the report, you see that she is not admitting that they officially ever said it. So I called up and, in my amusement, said something like "Good work." And I certainly would not say anything derogatory about Captain Bienz, particularly to Richard.
 
 [01:14:44] Caller 1 (Richard Motzer):  
 Well, give me enough time here, Art, so I can go and try to find that.

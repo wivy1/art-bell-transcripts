@@ -144,7 +144,7 @@ Although a lot of these physicists will not accept the idea that there are paral
 What was the mission of the Montauk Project? What was the what were they trying to do? Accomplish? What was the central theme?
 
 [00:09:12] Preston Nichols:  
-Well, after the stealth technology was developed, it was suggested that this is the first time we have definite evidence that the mind of man is under the electromagnetic field. Let's research this further and develop the population control. We can weaponize this thing as to make the enemy surrender. And you know, I'm sure the possibilities are mind boggling at this point.
+Well, after the stealth technology was developed, it was suggested that this is the first time we have definite evidence that the mind of man is sensitive to electromagnetic fields. Let's research this further and develop the population control. We can weaponize this thing as to make the enemy surrender. And you know, I'm sure the possibilities are mind boggling at this point.
 
 Congress said, "No, we don't want this. This is mind control. This is too politically active." They were setting up to research literally mind control technologies.
 
@@ -370,7 +370,7 @@ Okay. Now, the newer quantum theories, even those theories appearing in Scientif
 Exactly.
 
 [00:20:22] Preston Nichols:  
-If you can travel into the future, to me it means that we're already predestined as to what's going to happen. I believe if you make a time move from point A to point B, you just predestined between point A and point B.
+If you can travel into the future, to me it means that we're already predestined as to what's going to happen. I believe if you make a time loop from point A to point B, you just predestined between point A and point B.
 
 [00:20:34] Art Bell:  
 All right, Preston Nichols is my guest. He was involved in the Montauk Project, and apparently there's more going on with it than I thought there was. All right, we're going to take our break here at the bottom of the hour. Come back, and we'll get some phone lines open shortly. If you have questions, time travel, mind control, the Montauk Project.
@@ -2999,7 +2999,7 @@ and we weren't going to back down, they wouldn't call our bluff because they kno
 Why don't you be a politician? You don't answer the question.
 
 [02:21:45] Caller 31:  
-Well, I do what? No, I wouldn't trade. I mean, the question is, I'd say, no, we're not- you cut out these violations. You guys want to go to war? We got the military might. We got the power. You just come on and get it, because we'd have the respect. People would know that that's what goes with being the most powerful military and the most powerful economic country in the world. We can fight. We can back people down.
+Well, I do what? No, I wouldn't trade. I mean, the question is, I'd say, no, we're not- you cut out these violations. You guys want to go to war? We got the military might. We got the power. You just come on and get it, because we'd have the respect. People would know that that's what goes with being the most powerful military and the most powerful economic country in the world. We can back people down.
 
 [02:22:09] Art Bell:  
 All right, Mr. President. So it is to war we go with the Chinese. And how many Americans, Mr. President, do you suppose are going to die for your principle, for your upholding the principle with regard to human rights? How many Americans are going to die, Mr. President? Well, you're not going to be in office very long. I'll tell you that.

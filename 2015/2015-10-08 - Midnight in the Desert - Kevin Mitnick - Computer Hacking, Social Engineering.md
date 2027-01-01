@@ -1736,7 +1736,7 @@ Attack. I haven't tried attacking it as part of like a security test.
 I see.
 
 [01:41:52] Kevin Mitnick:  
-So I'm not sure personally whether or not you know of any vulnerabilities in Apple Pay today.
+So I'm not sure personally whether or not, you know, of any vulnerabilities in Apple Pay to date.
 
 [01:42:00] Art Bell:  
 Okay. You do good work for companies, right? That is what you do, and I want to give you a chance to, you know, promote that. You have this ghost team, right? That claims have a 100% success rate of being able to penetrate any system using technology and any social engineering. You can use technology and social engineering. You can get into any system out there. How can it be 100%?
@@ -2417,7 +2417,13 @@ What software?
 Snort. Snort software.
 
 [02:19:07] Kevin Mitnick:  
-Well, I can't walk you through how to installing Snort is actually quite easy. I mean, if you're running a Linux based operating system, you could just well depending on which one you could use apt aptitude or yum right to install it. But then you have to configure it, and you have to configure the different rule sets to detect certain attack signatures that might end up you know being used over your network.
+Well, I can't walk you through how to installing Snort is actually quite easy. I mean, if you're running a Linux based operating system, you could just well depending on which one you could use apt aptitude or yum-
+
+[02:19:18] Caller 10 (Stan):  
+Well, I'm Windows 10.
+
+[02:19:19] Kevin Mitnick:  
+right, to install it. But then you have to configure it, and you have to configure the different rule sets to detect certain attack signatures that might end up you know being used over your network.
 
 [02:19:27] Art Bell:  
 Either that, or get a razor blade, lay it out. Use a $100 bill.

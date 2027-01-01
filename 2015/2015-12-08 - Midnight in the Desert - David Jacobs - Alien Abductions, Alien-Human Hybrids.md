@@ -1124,7 +1124,7 @@ Well, to me, my mind goes straight to you know, like vampirism or you know somet
 Well, I think, Doctor. Thank you. Doctor Jacobs does not think that they have good intentions toward us. Now, what they will do with us and the world after the change comes, so-called change, we have no way of knowing, right, Doctor?
 
 [01:54:41] David Jacobs:  
-That's exactly right. They don't tell abductees, and therefore we don't know. Abductees, I mean, hybrids who live here don't know any of this stuff either. All they know is that their task is to live here. They're concentrated on being human, on living here, on meeting people of the opposite sex of this and that. They're humans for all intents and purposes. And but why they're here is is that's their task.
+That's exactly right. They don't tell abductees, and therefore we don't know. Abductees, I mean, hubrids who live here don't know any of this stuff either. All they know is that their task is to live here. They're concentrated on being human, on living here, on meeting people of the opposite sex of this and that. They're humans for all intents and purposes. And but why they're here is is that's their task.
 
 [01:55:13] Art Bell:  
 All right. Here is a big one for you. So let's assume an integrated hubrid, right?

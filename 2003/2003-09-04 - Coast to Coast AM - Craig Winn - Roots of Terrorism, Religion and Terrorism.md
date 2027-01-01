@@ -1802,7 +1802,13 @@ Yes, yes.
 Which when you do that, you always lose the high moral ground, and you manufacture your next enemy. And so, yes, we have done some terrible things as it relates to the Mujahideen that became Al Qaeda in Afghanistan when we thought they were fighting the Russians, and we didn't like the Russians at that time. But to suggest that the United States is somehow involved in fundamentalist Islamic terror, so that we train people to scream "Allahu akbar" and fly planes into our buildings is utter nonsense.
 
 [02:16:36] Art Bell:  
-Well, I mean, there are not their motivation, but there are many people who believe that the government manufactures this in order to take away our precious freedoms, and you believe that basically is utter nonsense.
+Well, I mean, there are a lot of peo-
+
+[02:16:37] Craig Winn:  
+That's not their motivation.
+
+[02:16:38] Art Bell:  
+But there are many people who believe that the government manufactures this in order to take away our precious freedoms, and you believe that basically is utter nonsense.
 
 [02:16:49] Craig Winn:  
 No, I've asked the terrorists themselves why they kill us, and I've spent 10,000 hours researching the scriptures that motivate them to kill, and no place do they say we follow the orders of the American CIA.

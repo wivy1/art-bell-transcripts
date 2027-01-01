@@ -434,12 +434,12 @@ Not the pictures I've seen in the Project Mogul balloons, and certainly not the 
 Not much, right? Because they're carried by a balloon, so they'd more or less bounce on the ground and smash up, right? But they wouldn't impact the ground to the distance we're talking about here, a couple feet.
 
 [00:38:16] William H. Doleman:  
-Not to my knowledge, I'm way not an expert in weather balloons, Project Mogul, the various research institutions, including the military and White Sands and
+Not to my knowledge, I'm way not an expert in weather balloons, Project Mogul, the various research institutions, including the military and White Sands and Sandia Labs.
 
-[00:38:29] Art Bell:  
-Sandia Labs.
+[00:38:30] Art Bell:  
+Or cut a swath.
 
-[00:38:29] William H. Doleman:  
+[00:38:31] William H. Doleman:  
 They all launch experiments that are airborne by balloons, and the way they work is the balloon goes up, and the higher it gets, the more it expands until it exceeds its elastic limit and then explodes.
 
 [00:38:41] Art Bell:  
@@ -1928,7 +1928,7 @@ I think that our own people are far more twisted than many of these species that
 That could be
 
 [02:18:22] William McDonald:  
-Because I think that there's far more casualties from them than there is from you know the alien presence here on Earth. I find that you know the way this Earth hypothesis, all of these multiple species factions have demonstrated one thing, and it's something that every smart cattle rancher knows.
+Because I think that there's far more casualties from them than there is from you know the alien presence here on Earth. I find that you know the Oasis Earth hypothesis, all of these multiple species factions have demonstrated one thing, and it's something that every smart cattle rancher knows.
 
 [02:18:43] Art Bell:  
 And that would be

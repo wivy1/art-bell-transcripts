@@ -908,7 +908,7 @@ Oh, I agree completely with that. All right, hold on. Well, folks, I think you'v
 With Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at 702-727-1222, and you may call Art on the Wild Card Line at 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:12:01] Art Bell:  
-All right. I've got a fax here. I sent a fax, not an email, from Stan Deyo down in Australia. So important he faxed me. Gotta look that line. Anyway, we are going to do a commercial break, but I want to ask you several direct questions that simply require yes or no. Joel, Stan writes from Australia. Art, is your guest a relative of Cleon Skousen?
+All right. I've got a fax here. I said a fax, not an email, from Stan Deyo down in Australia. So important he faxed me. Gotta look that line. Anyway, we are going to do a commercial break, but I want to ask you several direct questions that simply require yes or no. Joel, Stan writes from Australia. Art, is your guest a relative of Cleon Skousen?
 
 [01:12:46] Joel Skousen:  
 Yes, he's my uncle.
@@ -1103,7 +1103,7 @@ If this is, I want to make this clear to myself. Is this the new world order? Th
 Yes, I'm saying that they cannot get rid of people's innate desire for to maintain national sovereignties without a war so horrendous that they will force people to accept a world government as the so-called solution to the problems of international warfare.
 
 [01:25:09] Caller 6 (Chad):  
-Well, the only problem I have with that is what's to gain when you irradiate half the world with nuclear weapons? That's the only. That's the part. Well, call me too rational. I guess. I guess we're dealing with insane people, but what's what?
+Well, the only problem I have with that is what's to gain when you irradiate half the world with nuclear weapons? That's the only. That's the part. Well, call me too rational. I guess. I guess we're dealing with insane people, but what's- what- what can you achieve?
 
 [01:25:26] Joel Skousen:  
 We're dealing with first of all,

@@ -2585,7 +2585,7 @@ Yikes! All right, well, I don't know what to say about that.
 One other thing, Art. I also wrote a letter to Father Malachi Martin about 15 years ago and asked him why I could find no references to the United States in biblical prophecy, and I proffered such a situation. Mentioning,
 
 [02:42:23] Art Bell:  
-I think there is, in fact, a deficit of any mention in the Bible with people trying to find American. They never have been able to, but that's straying way down a whole different path. The one, what he gave us there, this military roadblock, that's something else. You have you haven't even heard the rumors, huh, Harry?
+I think there is, in fact, a deficit of any mention in the Bible with- People've tried to find America, and they never have been able to, but that's straying way down a whole different path. The one, what he gave us there, this military roadblock, that's something else. You have you haven't even heard the rumors, huh, Harry?
 
 [02:42:45] Harry Helms:  
 That's new. I mean, there have been several incidents along the border, and

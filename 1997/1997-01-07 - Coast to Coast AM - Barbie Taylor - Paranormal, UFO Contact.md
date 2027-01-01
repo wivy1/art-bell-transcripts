@@ -1166,7 +1166,7 @@ But anyway, my question is this: I have a friend who asked me what I knew about 
 All right, maybe the doctor can, Doctor. Can you give a relatively short, succinct explanation of what the remote viewing discipline is?
 
 [01:43:25] Barbie Taylor:  
-Well, let me define that. It's a type of a discipline where you're using very specific protocols to tune into a location that I believe they frequently do now, just as sort of a random number or
+Well, let me define that. It's a type of a discipline where you're using very specific protocols to tune into a location that I believe they frequently give now, just as sort of a random number or
 
 [01:43:41] Art Bell:  
 A target.

@@ -1709,10 +1709,10 @@ Wow!
 And I think you could not have been more right in saying that. So I wanted to let everyone else know this is a man who understands so succinctly our past and where we're going, and I was just-I've always been floored by that. Looking back now and seeing where the country has gone, he's absolutely right.
 
 [02:04:21] Art Bell:  
-That's incredible. So, professor, you remember that moment as she described,
+That's incredible. So, professor, you remember that moment as she describes?
 
 [02:04:26] William R. Forstchen:  
-And you're putting a lump in my throat. And would you do me a favor? Would you drop me a note to `montreat.edu`? Just put bforstchen, `montreat.edu`. I'd love to be back in touch with you.
+Yeah. And you're putting a lump in my throat. And would you do me a favor? Would you drop me a note to `montreat.edu`? Just put bforstchen, `montreat.edu`. I'd love to be back in touch with you.
 
 [02:04:37] Caller 5 (Michelle):  
 I would love to too. I actually had a different name and a different gender at the time. And the other thing I was going to tell you was, you, I had to leave the college because of a depression and gender issues. And you sat me down in your office before I left, and you told me that whatever I do, go back to college because the most brilliant minds you've ever met in your life, many of them were working at gas stations. And I, because you told me that, several years later, I went back to college, and now I've gotten through college, and I'm teaching in Japan, which has always been my dream job.
@@ -2009,10 +2009,10 @@ Do they know what? With the kind of yields you were talking about earlier, would
 I don't have the answer for that. And
 
 [02:16:18] Art Bell:  
-Maybe the Soviets, excuse me, the Russians.
+Maybe the Soviets, excuse me, the Russians do.
 
 [02:16:20] William R. Forstchen:  
-Well, do I don't see conspiracy in this at all. Just coincidence that we and the Soviets in the early '60s started detonating weapons in space, became aware of the potential of EMP, but then only a year or two later, we had the Test Ban Treaty of 1963, which prevented that. So we're just working off computer simulation models since. So we're not sure.
+Well, I don't see conspiracy in this at all. Just coincidence that we and the Soviets in the early '60s started detonating weapons in space, became aware of the potential of EMP, but then only a year or two later, we had the Test Ban Treaty of 1963, which prevented that. So we're just working off computer simulation models since. So we're not sure.
 
 [02:16:45] Art Bell:  
 An interesting open question, to be sure. Boy, there are so many threats, aren't there, Professor? In the world. Listen, I don't know how to thank you for being here. Your latest book is Pillar to the Sky, and your other books are called One Second After, and then I believe we didn't even get to it.

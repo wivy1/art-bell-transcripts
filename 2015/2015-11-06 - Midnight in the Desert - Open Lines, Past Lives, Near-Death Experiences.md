@@ -1281,7 +1281,7 @@ Oh, I can tell you that he was in the chair, and they put him into the bed, and 
 Okay.
 
 [01:07:43] Caller 18 (David):  
-He had a do not resuscitate order.
+He had a do not resuscitate order. That was why.
 
 [01:07:45] Art Bell:  
 Okay. Okay. That answers it. Thank you.

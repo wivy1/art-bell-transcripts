@@ -2039,13 +2039,13 @@ Where's the heat going to go?
 Where's the heat going to go? You're saying it will not.
 
 [02:25:57] Caller 15:  
-The stars, the shadows, and all of this.
+Aside from the pictures, no stars, the shadows, and all of this.
 
 [02:26:00] Art Bell:  
-But wouldn't the temperature differential affect that mass?
+But wouldn't the temperature differential affect that mass nevertheless?
 
-[02:26:06] Caller 15:  
-Nevertheless, the temperature of what? A vacuum has no temperature, and a vacuum will not conduct heat,
+[02:26:08] Caller 15:  
+The temperature of what? A vacuum has no temperature, and a vacuum will not conduct heat,
 
 [02:26:13] Art Bell:  
 Professor?

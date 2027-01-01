@@ -193,7 +193,7 @@ It's far too easy to see.
 Yeah, but one presumes that or would hope that parents or teachers would guide the children with regard to where they go on the internet. I mean, you know, parental control here, folks.
 
 [00:19:37] Caller 4 (Mike):  
-Right. Well, you know, we've been here at our school, and we've gone to them and talked to them, and they have said that there's no control over that stuff, and what they're going to do is they're going to trust the children, because the children have responsibility, embedded in them.
+Right. Well, you know, we've been here at our school, and we've gone to them and talked to them, and they have said that there's no control over that stuff, and what they're going to do is they're going to trust the children, because the children have responsibility inbred in them, they say.
 
 [00:19:56] Art Bell:  
 Oh please, oh please. All right, my friend. Thank you very much.

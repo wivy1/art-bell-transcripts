@@ -1910,7 +1910,10 @@ Oh, Mr. Bell will be able to tell you that's one of the difficulties of radio, t
 That's right. If you have a globe, it's a lot easier, and you can see that the line would come just south of Alaska, across Charleston, South Carolina, and then hit out in the ocean where you'll see.
 
 [02:23:14] Art Bell:  
-And was moving roughly south. Is it closer to the North North America? Is it closer to Europe? Is it?
+And was moving roughly southeast.
+
+[02:23:15] Caller 14:  
+Is it closer to North America? Is it closer to Europe? Is it -
 
 [02:23:20] John Cogan:  
 No, it's really just kind of off. Let's just say it's east of Cuba, and it goes out into the ocean about a third of the way toward the far side.

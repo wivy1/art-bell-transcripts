@@ -358,7 +358,7 @@ Because my commanding officer was friends with Yeager, and Yeager came to interv
 Ah, come on.
 
 [00:26:53] Caller 5 (Robert):  
-This is about the time of the comet. This is about time of the comet in 1973, and about the time Colonel Fox of-
+This is about the time of the comet. This is about time of the comet in 1973, and about the time Colonel Fox of Keesler Air Force Base-
 
 [00:27:00] Art Bell:  
 It never, it never got that weird, sir. Never. Chuck Yeager had a lot of things to do with his time, but interviewing people who had donned cheerleading uniforms in basic training, while getting fondled- that would not have been high on his list. I don't buy it, Bonk. East of the Rockies, you're on the air.

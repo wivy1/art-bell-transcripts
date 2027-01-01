@@ -698,7 +698,7 @@ Oh, absolutely not. The U.S. is from now on the only way the U.S. can cease to b
 Huh, fat chance.
 
 [01:00:11] Richard Heinberg:  
-Well, ultimately, I think that's what will happen. Well, ultimately, that certainly is what happened. What will happen? But whether it's by choice or by necessity, that's the real question.
+Well, ultimately, I think that's what will happen. Well, ultimately, that certainly is what happened- what will happen, but whether it's by choice or by necessity, that's the real question.
 
 [01:00:21] Art Bell:  
 When the oil runs out, essentially, what happens to the United States? I mean, when you look ahead as a futurist and you see us beginning to run out of oil, do we make some magical change? Is there anything in the wind, or are we just going to run out of oil?

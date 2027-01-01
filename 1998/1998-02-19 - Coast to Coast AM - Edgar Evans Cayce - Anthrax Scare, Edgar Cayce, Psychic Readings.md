@@ -229,7 +229,7 @@ That's right.
 And since Plato's story, there have been oh thousands of books and pamphlets written about it. Some of them trying to amass evidence that Plato was right, and some of them trying to prove he was wrong, and some of them try to rationalize the story by moving it to a different location or changing the date. And the thing that convinced me about it was the fact that Dad said that people had incarnations there, and he was so accurate in his physical readings, and he was so accurate in many of his other life readings, describing the characteristics of persons and the kind of occupation that we in the problems they were having with the family. I mean, the other readings had been accurate. The things he said in the other readings about geological and archaeological events of the past
 
 [00:21:16] Art Bell:  
-That kind of came later, didn't it?
+That kind of came later, didn't it? A lot of the Earth predictions.
 
 [00:21:18] Edgar Evans Cayce:  
 Came later, right? But he they've been so accurate in that. Why you know maybe there's some truth in this Atlantis story.

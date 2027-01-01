@@ -1016,7 +1016,13 @@ Yeah, I've noticed those contrails that Art was talking about, and I looked on t
 You saw the photograph I took.
 
 [01:38:16] Caller 2:  
-Yeah, of Art, but I've also seen them here, like that. We live between two military bases.
+Yeah, of Art, but I've also seen them here.
+
+[01:38:19] Art Bell:  
+Like that?
+
+[01:38:20] Caller 2:  
+We live between two military bases.
 
 [01:38:22] Art Bell:  
 You've seen them like that.

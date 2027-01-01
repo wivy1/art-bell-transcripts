@@ -966,7 +966,7 @@ We'll be able to apply that to these very powerful computers.
 That there could be something that I could be interviewing, just the way I'm interviewing you right now, getting the kinds of responses, or even better than you're giving me right now from a machine, and I wouldn't know the difference. The voice would be -
 
 [01:25:55] Ray Kurzweil:  
-Right. I mean that is in fact a classical test for how to determine human-level intelligence in a machine. That's what Alan Turing came up with in 19-
+Right. I mean that is in fact a classical test for how to determine human-level intelligence in a machine. That's what Alan Turing came up with in 1950.
 
 [01:26:03] Art Bell:  
 And I'm sorry, what year would that be by again?

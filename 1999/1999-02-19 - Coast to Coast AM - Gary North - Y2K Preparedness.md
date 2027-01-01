@@ -176,10 +176,16 @@ Yeah. So they're not thinking in those categories. But more to the point, their 
 Well, I know that to be true.
 
 [00:18:26] Gary North:  
-And so, what in America, of course, is the same problem that the computer nerds did not begin to tell their staffs.
+And so, what in America, of course, is the same problem that the computer nerds did not begin to tell their staffs-
 
 [00:18:34] Art Bell:  
-Well, here we're more concerned. Yeah, we're more concerned with saving our retirements here.
+Well, here we're more concerned.
+
+[00:18:35] Gary North:  
+Till '95.
+
+[00:18:36] Art Bell:  
+Yeah, we're more concerned with saving our retirements here.
 
 [00:18:38] Gary North:  
 Yes, and so we began. Our guys at the senior level began informing senior management probably in '94 and '95.
@@ -1719,7 +1725,7 @@ Yeah, it is.
 We're going to see power plants blowing up because there's no way to shut down or to safely operate a power plant with embedded chips that are unreliable.
 
 [02:25:51] Art Bell:  
-Gary, what about that? If it begins to be judged that there is a serious danger of that kind of thing, explosion at our regular plants, but forget about our new plants. Will they begin to shut them down, and you know, sort of start going through them piece by piece, or what do you think will happen?
+Gary, what about that? If it begins to be judged that there is a serious danger of that kind of thing, explosion at our regular plants, but forget about our nuke plants. Will they begin to shut them down, and you know, sort of start going through them piece by piece, or what do you think will happen?
 
 [02:26:16] Gary North:  
 Certainly no plant wants to go through the kind of agony that that would the Bhopal plant in India did. The enormous money that has been paid out by Union Carbide. Nobody wants to go through that again. My assessment is it's going to be fix on failure in almost every field, including legal. And if people think they are really at risk in going to work, which surely you would be if it's going to blow up, you're going to have tremendous recruiting problems to keep your workforce. But when it comes to electrical power, that really is the rock and the hard place. Should that kind of an event take place? Now, I'm not going to get on board on that one. Maybe in chemical plants, it is possible; those could be shut down and would be. But the question is on electrical power generation. A community comes to a grinding halt, and I think they would probably have to go on maybe part power rationing or low power or something to keep the system going because of the devastation that a complete shutdown would cause. But again, I don't. This the answer to the question is I don't know because I have not heard of any kind of relationship between embedded chips and power plants that that blow up, shutting down. I can see, but blowing up, I have no idea.

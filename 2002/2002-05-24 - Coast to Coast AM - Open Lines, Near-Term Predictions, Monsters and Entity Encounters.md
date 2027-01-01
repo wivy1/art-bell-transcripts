@@ -724,7 +724,13 @@ Okay. Well, Antarctica is covered by about 4 or 5 miles of ice in thickness, and
 Linda Moulton Howe.
 
 [00:55:00] Caller 7 (Jim):  
-Oh, excuse me. Yeah, it'd be the Ross Ice Shelf mainly. But anyway, with all of this ice breaking off, there's so much ice on this continent that the mountains that are 17, 19 thousand feet, the continent is depressed by the ice. And if there was no ice, the mountains would be higher than the Himalayas.
+Oh, excuse me.
+
+[00:55:01] Art Bell:  
+Yeah, it'd be the Ross Ice Shelf mainly.
+
+[00:55:04] Caller 7 (Jim):  
+But anyway, with all of this ice breaking off, there's so much ice on this continent that the mountains that are 17, 19 thousand feet, the continent is depressed by the ice. And if there was no ice, the mountains would be higher than the Himalayas, than Mount Everest.
 
 [00:55:26] Art Bell:  
 Right. Well, anyway, so what is your prediction, sir?

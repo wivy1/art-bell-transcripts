@@ -2407,13 +2407,7 @@ Well, you know that area has received so much attention this past couple of year
 Sure.
 
 [03:13:57] Stanton Friedman:  
-There was a Cold War on. We didn't want spies copying our goodies, and so you know, stealth and the U-2 and the SR-71 and maybe Aurora and all these things, and especially interesting the remotely piloted vehicles and I love this name uninhabited aerial
-
-[03:14:18] Art Bell:  
-Vehicle. These things
-
-[03:14:20] Stanton Friedman:  
-Look sort of like saucers. They're very lightweight, using very sophisticated electronics. They can stay on site, so to speak, for hours, observe an enemy from a short distance, and send back real time data for targeting missiles and all that sort of thing. And naturally, they're being tested out there. And naturally, people, because there's so many spectators around, have seen them.
+There was a Cold War on. We didn't want spies copying our goodies, and so you know, stealth and the U-2 and the SR-71 and maybe Aurora and all these things, and especially interesting the remotely piloted vehicles and I love this name uninhabited aerial vehicle. These things look sort of like saucers. They're very lightweight, using very sophisticated electronics. They can stay on site, so to speak, for hours, observe an enemy from a short distance, and send back real time data for targeting missiles and all that sort of thing. And naturally, they're being tested out there. And naturally, people, because there's so many spectators around, have seen them.
 
 [03:14:44] Art Bell:  
 Sure,

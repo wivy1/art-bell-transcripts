@@ -1515,7 +1515,7 @@ Even a wonderfully optimistic person like Dr. Michio Kaku, who I frequently inte
 Actually take a somewhat more optimistic view on that, although we can't really predict it, and that has to do with the fact that the nuclear age arrived at about the same time as the space age, meaning that we have the ability to put people on another planet, a planetary body, Mars, for example, with a base that can sustain itself in the not too distant future, in a few decades perhaps, a biosphere type of environment on Mars, and so pretty soon we're going to be able to spread ourselves out, and so that will protect us from a possible self-destruction on the Earth from a nuclear war, so to speak. And
 
 [01:53:12] Art Bell:  
-Well, wouldn't that in a twisted way though, Professor, would not perhaps make nuclear war more probable than it is now. In other words, now, I suppose the leadership of any given country, considering it, would say, "Well, it would be the end of humans."
+Well, wouldn't that in a twisted way though, Professor, wouldn't that perhaps make nuclear war more probable than it is now? In other words, now, I suppose the leadership of any given country, considering it, would say, "Well, it would be the end of humans."
 
 [01:53:29] Guillermo Gonzalez:  
 Yeah.

@@ -884,7 +884,7 @@ Yes.
 So what's going on? Do you know? Do you keep up on?
 
 [01:02:42] Charles Till:  
-I haven't you know the I haven't really followed it in recent years. My guess is, for what it's worth, is that efforts still continue to make sure that the sarcophagus, as it's called, stable, and that the other reactors on the site are operated to provide the power that they that is needed in that area. My guess is that's where it is. But
+I haven't you know the I haven't really followed it in recent years. My guess is, for what it's worth, is that efforts still continue to make sure that the sarcophagus, as it's called, is stable, and that the other reactor or reactors on the site are operated to provide the power that they that is needed in that area. My guess is that's where it is. But I don't really know.
 
 [01:03:18] Art Bell:  
 I had heard. I think I saw a 60 Minutes piece in which they said the sarcophagus is not at all stable.
@@ -971,7 +971,7 @@ Yes. How did the price per kilowatt hour, for example, of nuclear power compare 
 Well, it had to compete, and it did. But that brings me to the next period, which really was from '74 onward, when there were no more orders because the organized opposition to nuclear simply became too strong, and they, the opponents were able to through lawsuits and other stratagems to drive the price of particularly the building of a nuclear plant high enough that no utility would gamble on it because
 
 [01:14:36] Art Bell:  
-It was not a good economic bet any longer.
+Was not a good economic bet any longer, huh?
 
 [01:14:39] Charles Till:  
 Well, it wasn't because the construction was never able to proceed without being held up by suits and so on. The reactors that were built, however, were economical, produced power economically. As I say, those 100 of them, and today, of course, because the cost of the building of them has all been amortized, and it's only the operation and the cost of the fuel which is small. I mean, they're tremendous cash generators today.

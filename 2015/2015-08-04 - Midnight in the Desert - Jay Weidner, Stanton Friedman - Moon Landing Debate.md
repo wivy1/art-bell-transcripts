@@ -1822,7 +1822,7 @@ Yeah, I can, and I'm also certified in metallurgy and aluminum non-ferrous alloy
 Yeah, and I don't get it. Everybody's talking about the sun. The sun is now going quiet. We're coming out of the sun cycle. You have to look really hard to see any sunspots at all, much less major eruptions. But
 
 [02:31:07] Caller 14 (Ken):  
-Well, the point is, what we're looking at here with this reduction in the magnetic fields of the Earth is a potential for a magnetic flip, and I think that those vortices were placed there intentionally,
+Well, the point is, what we're looking at here with this reduction in the magnetic fields of the Earth is a potential for a magnetic flip, and I think that those Vile Vortices were placed there intentionally,
 
 [02:31:19] Art Bell:  
 Okay.
@@ -1840,7 +1840,7 @@ I worry about things like that, like CMEs and so forth, and also the fact that w
 Could be.
 
 [02:32:38] Stanton Friedman:  
-I don't. I can't find another good reason for us to be so nasty. So I think we've got a lot to learn, and you know, many of things that we accept today were rejected for a long time, not because they were wrong, but because people thought, "Well, I'm so smart. If that were true, I would know about it." And I don't. Kathleen Marden and I did a book on Science Was Wrong, 14 chapters, each one stimulated by some smart guy saying something stupid, like man will never fly. Said a great astronomer that was two months before the Wright brothers' first flight. The English astronomer Royal said space travel is utter bilge, a year before Sputnik. The vaccination would never do anything about smallpox. You know there are a whole bunch of these. The original title was supposed to be it's impossible, isn't it?
+I don't. I can't find another good reason for us to be so nasty. So I think we've got a lot to learn, and you know, many of things that we accept today were rejected for a long time, not because they were wrong, but because people thought, "Well, I'm so smart. If that were true, I would know about it, and I don't." Kathleen Marden and I did a book on Science Was Wrong, 14 chapters, each one stimulated by some smart guy saying something stupid, like man will never fly. Said a great astronomer that was two months before the Wright brothers' first flight. The English astronomer Royal said space travel is utter bilge, a year before Sputnik. The vaccination would never do anything about smallpox. You know there are a whole bunch of these. The original title was supposed to be it's impossible, isn't it?
 
 [02:33:35] Art Bell:  
 Well, tonight's show has been more like man didn't fly.

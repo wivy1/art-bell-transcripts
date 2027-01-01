@@ -1909,13 +1909,13 @@ Yeah, that's
 Along with the Anunnaki in the ship hovering over you. And where were you when this occurred, please?
 
 [01:36:45] Caller 5 (Jason):  
-Canyon Lake. It's 50 miles east of Phoenix,
+Canyon Lake. It's 50 miles east of Phoenix, Arizona.
 
 [01:36:48] Art Bell:  
-Arizona. And what were you doing out there?
+And what were you doing out there? Or where are you now?
 
-[01:36:51] Caller 5 (Jason):  
-Where are you now? Right now, I'm in Syracuse, New York.
+[01:36:52] Caller 5 (Jason):  
+Right now, I'm in Syracuse, New York.
 
 [01:36:54] Art Bell:  
 Syracuse. So you were out there on vacation or something, or what?
