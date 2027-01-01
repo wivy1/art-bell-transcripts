@@ -2665,7 +2665,13 @@ My first response would be ever's a long time. Presently, I see no, no problem. 
 And at these power levels, at three, they're really at. You know for sure they're at the 3 billion watt level?
 
 [02:28:55] Guy Cramer:  
-No, we don't know that for certain. But I had heard that they were up to or getting very close to full capacity.
+No, we don't know that for certain.
+
+[02:28:56] Joseph A. Resnick:  
+No, we don't know that.
+
+[02:28:57] Guy Cramer:  
+But I had heard that they were up to or getting very close to full capacity.
 
 [02:29:00] Art Bell:  
 Huh.
