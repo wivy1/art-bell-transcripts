@@ -34,7 +34,13 @@ Yes.
 Well, right after he said that today, here we're in my neighborhood in here in L.A. In the Valley, one blew up.
 
 [00:24:42] Art Bell:  
-A gigantic explosion, and they're suggesting that it perhaps was a natural gas explosion. Yeah, you know that's like saying, sir, that when something falls from our atmosphere, it is a meteorite. They don't have the slightest damn idea at this point.
+A gigantic explosion, and they're suggesting that it perhaps was a natural gas explosion.
+
+[00:24:48] Caller 1 (Bob):  
+Yeah. Not at all. I have-I'm a ham-
+
+[00:24:49] Art Bell:  
+You know that's like saying, sir, that when something falls from our atmosphere, it is a meteorite. They don't have the slightest damn idea at this point.
 
 [00:24:56] Caller 1 (Bob):  
 I have a ham radio. I'm ham radio operator, and I listen to all the frequencies. I listen to the fire department. Okay, and what's sort of funny is that James Hahn was there. Okay, our mayor. What was he doing at a fire? Okay, and it's funny. He's telling the media, oh, it's a gas leak, and then are invest, and then they're talking to the fire chief, and they're going, we don't know what it is.
@@ -2263,7 +2269,7 @@ This is a person. This person is real. He's a real person.
 Yeah, but I'm saying, have you had actual physical face-to-face contact with this person in real life as well as astrally?
 
 [02:10:47] Caller 19:  
-Yes, yes. I mean, this is someone I see on a very regular basis, and I also see him on the astral. And I feel like he's a very negative force on this earth, and I feel like we're almost at warfare in a sense. And I felt like I was under psychic attack in a way. I felt like that my life has been endangered by this individual. He thinks that he's a reincarnation of Aleister Crowley.
+Yes, yes. I mean, this is someone I see on a very regular basis, and I also see him on the astral. And I feel like he's a very negative force on this earth, and I feel like we're almost at warfare in a sense. And I felt like before I was under psychic attack in a way. I felt like that my life has been endangered by this individual. He thinks that he's a reincarnation of Aleister Crowley.
 
 [02:11:11] Art Bell:  
 Oh my God!

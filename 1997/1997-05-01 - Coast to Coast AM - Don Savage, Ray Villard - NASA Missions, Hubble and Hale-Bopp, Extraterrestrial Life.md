@@ -1097,7 +1097,7 @@ Hi. I was just sitting here thinking with what happened up in Yuba City.
 Yes.
 
 [02:17:28] Caller 4 (Dan):  
-And I was just thinking that with all these bands and firearms and stuff, you know, some of those people out there with guns don't scare me as much as the people with explosives, because they're the ones that are, you know, really way out there. They're going to be in possession of something like that.
+And I was just thinking that with all these bands and firearms and stuff, you know, some of those people out there with guns don't scare me as much as the people with explosives, because they're the ones that are, you know, really way out there if they're going to be in possession of something like that.
 
 [02:17:47] Art Bell:  
 I hear you. I can't think of anything that more concerns me right now. Thank you. And I guess I'll roll over this again with respect to what's going on down in Texas. With respect to the now, I guess, more than rumor that militias are headed in that direction. With all of the explosives being found, we are entering a very, very dangerous time in this country, and everything is at risk.

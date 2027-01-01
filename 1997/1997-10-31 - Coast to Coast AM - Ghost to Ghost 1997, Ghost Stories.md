@@ -643,7 +643,7 @@ Okay, this happened back in 1980. I was dating this really neat city councilman,
 Oh yes,
 
 [01:07:45] Caller 6 (Sherry):  
-So I'm not. Now, up until then, I never believed in this stuff. So he was asleep one night, and I hadn't been, but I fell asleep, and a knocking woke me up. Didn't stir him at all. So I kind of opened my eyes and was looking, you know, and I looked over at the closet, and out popped this head down to the shoulders.
+So am I. Now, up until then, I never believed in this stuff. So he was asleep one night, and I hadn't been, but I fell asleep, and a knocking woke me up. Didn't stir him at all. So I kind of opened my eyes and was looking, you know, and I looked over at the closet, and out popped this head down to the shoulders.
 
 [01:08:11] Art Bell:  
 Oh Lord! A head out of the closet to the shoulders.

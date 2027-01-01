@@ -1400,7 +1400,7 @@ Well, that's interesting. I think that when they're in that dimension, they cert
 Exactly. So that is possible.
 
 [01:56:37] Barbie Taylor:  
-But I think frequently when people are having some sort of a problem with entity attachment, it is more like what we would call a discarnate entity that is somehow still attached to the Earth plane. That for some reason they haven't moved on in their own particular spiritual growth, and they're still attached to the third-dimensional reality, which sometimes are relatively benign, and other times are benevolent, and other times are malevolent. So that you know, I think that there can be a wide variety of experiences that people may have with these beings.
+But I think frequently when people are having some sort of a problem with entity detachment, it is more like what we would call a discarnate entity that is somehow still attached to the Earth plane. That for some reason they haven't moved on in their own particular spiritual growth, and they're still attached to the third-dimensional reality, which sometimes are relatively benign, and other times are benevolent, and other times are malevolent. So that you know, I think that there can be a wide variety of experiences that people may have with these beings.
 
 [01:57:10] Art Bell:  
 All right, first-time caller line. You're on the air with Dr. Barbie. Hi.

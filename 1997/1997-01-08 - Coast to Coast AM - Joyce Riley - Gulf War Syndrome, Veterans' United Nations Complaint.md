@@ -633,7 +633,7 @@ At Missouri.
 All right.
 
 [01:18:41] Caller 3:  
-But it strikes me that these people are have virtually nowhere to turn. I have a couple thoughts. I'm not a cellular biologist either, but maybe Joyce can answer this. I heard somewhere where Saddam Hussein had hired scientists from a Western country to help develop some biological warfare that that would come in a way that had long-term and large population effects later on. And perhaps mycoplasma is really a fairly common and easily transmissible bacteria. And to have mixed it with this, or to have this mutant hybrid germ now with this AIDS envelope in it, perhaps that was his way of sending this back to us. And maybe that' why the government is so hesitant to admit what's going on because they're afraid of the widespread panic and, quite frankly, don't know how to handle it.
+But it strikes me that these people are have virtually nowhere to turn. I have a couple thoughts. I'm not a cellular biologist either, but maybe Joyce can answer this. I heard somewhere where Saddam Hussein had hired a scientist from a Western country to help develop some biological warfare that that would come in a way that had long-term and large population effects later on. And perhaps mycoplasma is really a fairly common and easily transmissible bacteria. And to have mixed it with this, or to have this mutant hybrid germ now with this AIDS envelope in it, perhaps that was his way of sending this back to us. And maybe that' why the government is so hesitant to admit what's going on because they're afraid of the widespread panic and, quite frankly, don't know how to handle it.
 
 [01:19:38] Art Bell:  
 There certainly would be widespread panic, wouldn't there?
