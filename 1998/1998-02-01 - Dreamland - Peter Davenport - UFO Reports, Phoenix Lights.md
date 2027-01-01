@@ -487,19 +487,19 @@ You guys busy?
 A little bit.
 
 [00:30:24] Unknown Speaker 6 (recording):  
-This call's not really an emergency. We just called them off the field. They're out there. They ain't airplanes.
+This call's not really an emergency. We just called about them UFOs. They're out there. They ain't airplanes.
 
 [00:30:30] Unknown Speaker 4 (recording):  
 Yeah, we've got a car on the way over there. Let's see, right now. I got a couple other calls.
 
 [00:30:36] Unknown Speaker 6 (recording):  
-Really, I see them too.
+Really? They see them too?
 
 [00:30:39] Unknown Speaker 4 (recording):  
 Where are they now? I mean, are they-
 
 [00:30:40] Unknown Speaker 6 (recording):  
-They're just kind of hanging there. They came up as a group and they kind of split. I bet some kind of hot air balloon. Yeah, yeah, buddy.
+They're just kind of hanging there. They came up as a group and they kind of split. I bet some kind of hot air balloon or a helium balloon with lights on them.
 
 [00:30:48] Unknown Speaker 6 (recording):  
 They ain't airplanes.

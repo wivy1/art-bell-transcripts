@@ -294,7 +294,7 @@ All right, he did. He did a little error on his calculations, but for the most p
 All right, so okay, folks, here we go.
 
 [00:23:52] Larry Walters (recording):  
-Do you read me, anyone? Ron, the center inspection reads me over.
+Do you read me, anyone? Ron, this is Inspiration. You read me? Over.
 
 [00:24:01] Carol Van Deusen (recording):  
 Right now I can hear you!
@@ -303,7 +303,7 @@ Right now I can hear you!
 Okay, evidently I lost my glasses.
 
 [00:24:07] Carol Van Deusen (recording):  
-Ron, cut! They cut him down. You gotta come down if you can't see. Cut him down.
+Ron, cut - Larry, cut 'em down! You gotta come down if you can't see. Cut 'em down!
 
 [00:24:14] Larry Walters (recording):  
 I've got my other glasses. I can see perfectly. Don't worry.
