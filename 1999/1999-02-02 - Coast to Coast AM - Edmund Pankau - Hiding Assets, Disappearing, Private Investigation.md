@@ -949,7 +949,7 @@ Ed, okay. Ed is much easier. Good, Ed. Ed, if let's say I came to you and I said
 Well, I could give them advice of places to go. I could not specifically say, "Tonight you go get this ticket in this name and do this and do that and everything else." But in a way, it's just like this book, Hit Man, that Paladin Press did. You know, they can write a book about how something's done, but if you choose to do it a certain way, that's your choice, not mine.
 
 [00:58:51] Art Bell:  
-So in other words, your even giving them even limited advice would not be considered wouldn't risk you getting charged as an accessory.
+So in other words, your even giving them even limited advice would not be considered- wouldn't risk you getting charged as an accessory?
 
 [00:59:01] Edmund Pankau:  
 No, because I wouldn't be giving them specific advice, and usually, you know, I don't do it for somebody like that. And you know, I've never really had that circumstance. What I get is the poor schmuck that gets caught up in a lawsuit, like the McDonald's coffee case,
