@@ -728,7 +728,7 @@ And it's not funny. I lost two friends on that thing I've known since I was 17 y
 Oh.
 
 [00:51:17] David Adair:  
-So I take this personally. Challenger was ten years and six months ago for y'all. Eight months, it's yesterday for me. So it just says, Nan, we never even got our say as to people that what really happened in the Challenger incident. And then NASA got the gall to come out with a film not too long ago. All the right things they did with Challenger. Hell, they murdered seven people and got away with it. This NASA, N-A-S-A, never a straight answer.
+So I take this personally. Challenger was ten years and six months ago for y'all. Eight months, it's yesterday for me. So it just doesn't end. We never even got our say as to people that what really happened in the Challenger incident. And then NASA got the gall to come out with a film not too long ago. All the right things they did with Challenger. Hell, they murdered seven people and got away with it. This NASA, N-A-S-A, never a straight answer.
 
 [00:51:46] Art Bell:  
 So you and Richard Hoagland.
