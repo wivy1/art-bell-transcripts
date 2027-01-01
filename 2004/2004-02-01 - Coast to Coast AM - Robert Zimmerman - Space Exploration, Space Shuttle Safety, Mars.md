@@ -1526,7 +1526,13 @@ I wrote that book because I felt that that mission, which had become forgotten i
 Why?
 
 [01:19:38] Robert Zimmerman:  
-It was the mission that actually did win the race to the moon because the Soviets were trying to get to the moon up until that mission, and as soon as that mission happened, they canceled all plans. So we won the race with that mission. It happened at the end of 1968, which in many ways was one of the more significant historical years in the United States for the last half of the 20th century. That was the year of Martin Luther King's death, Kennedy's death, riots. You had the Democratic Convention riots. It was a very significant year. The entire world, the whole world,
+It was the mission that actually did win the race to the moon because the Soviets were trying to get to the moon up until that mission, and as soon as that mission happened, they canceled all plans. So we won the race with that mission. It happened at the end of 1968, which in many ways was one of the more significant historical years in the United States for the last half of the 20th century. That was the year of Martin Luther King's death, Kennedy's death, riots. You had the Democratic Convention riots. It was a very significant year historically.
+
+[01:20:09] Art Bell:  
+The entire world, the whole world...
+
+[01:20:09] Robert Zimmerman:  
+The Tet Offensive was that year.
 
 [01:20:10] Art Bell:  
 A whole world changed in that year.

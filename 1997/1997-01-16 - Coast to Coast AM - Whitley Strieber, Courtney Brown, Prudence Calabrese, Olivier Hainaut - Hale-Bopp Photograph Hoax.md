@@ -926,7 +926,7 @@ I accept that responsibility.
 You supplied that.
 
 [01:02:55] Courtney Brown:  
-My career-
+And if it does damage my career, so be it.
 
 [01:02:56] Art Bell:  
 You supplied that.
