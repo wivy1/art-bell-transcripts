@@ -1363,7 +1363,7 @@ Right,
 [02:23:34] Caller 12 (Steve):  
 And he was telling me he was on vacation in 1972, just after some open heart surgery, and he was in kind of a lucid moment one morning, and he was talking about a number of things, and he was involved also in the Roswell, New Mexico, crash in the security some security aspects of it, and in part of his military career was also during World War II. He was in charge of Coast of the Pacific Coast troops out of Laytonville, retrieving weather balloons. And but anyway, Jesse just said there were a number of things that he could talk about. He loved to talk about in regards to UFOs, but he couldn't because of his secrecy oath. And but he would admit to believing in UFOs and ETs. And you know, being the caliber of his security clearances and you know his life, I was always impressed with that statement.
 
-[02:24:34] Art Bell:  
+[02:24:34] Ryan S. Wood:  
 Is he still alive today?
 
 [02:24:35] Caller 12 (Steve):  

@@ -482,10 +482,10 @@ Yeah. Wait until these next two witnesses come on the air. I guess we have a bre
 We do.
 
 [01:01:27] Peter Davenport:  
-They too saw something on an October evening, although 64 years after Mr. Berg's sighting, last Halloween night they saw something extraordinary, and I'm looking forward very much to having these two guests on. I think in response to your question, Art, that the events over Phoenix on the 13th of March, 1997, came very close to what you describe, and I think what the police officers from Western Illinois saw and reported on the 5th of January last year came very close to being unambiguous, undeniable, despite what Phil Klass and the Skeptical Inquirer.
+They too saw something on an October evening, although 64 years after Mr. Berg's sighting, last Halloween night they saw something extraordinary, and I'm looking forward very much to having these two guests on. I think in response to your question, Art, that the events over Phoenix on the 13th of March, 1997, came very close to what you describe, and I think what the police officers from Western Illinois saw and reported on the 5th of January last year came very close to being unambiguous, undeniable, despite what Phil Klass and the Skeptical Inquirer had to report.
 
 [01:02:04] Art Bell:  
-Oh, I know, but you and I certainly I felt that way, and I know you felt that way. But Peter, I don't think you know, short of a creature that you could trot out, and I'm not even sure about that one.
+Oh, Phil Klass. I know, but you and I certainly I felt that way, and I know you felt that way. But Peter, I don't think you know, short of a creature that you could trot out, and I'm not even sure about that one.
 
 [01:02:17] Peter Davenport:  
 Yeah,
