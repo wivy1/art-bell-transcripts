@@ -747,7 +747,7 @@ Maybe it was. God help us.
 But you know, colonels and generals at Fort Hood don't just say, "Hey, let's send an Apache helicopter, fully armed with Hellfire, Spitfire missiles, 122 millimeter rockets."
 
 [01:33:50] Art Bell:  
-You know, here's something that I, to this day, Joyce, do not understand. I watched the FBI briefings daily, as did so many Americans, and inevitably, the FBI spokesman, you know, knowing there were women, children in there, said, "If necessary, we'll wait until hell freezes over. Whatever it was, we won't go in violently. We won't end this violently. We will respond, but we will not end it violently. We will wait them out." And then something changed.
+You know, here's something that I, to this day, Joyce, do not understand. I watched the FBI briefings daily, as did so many Americans, and inevitably, the FBI spokesman, you know, knowing there were women, children in there, said, "If necessary, we'll wait until hell freezes over," whatever it was. "We won't go in violently. We won't end this violently. We will respond, but we will not end it violently. We will wait them out." And then something changed.
 
 [01:34:24] Joyce Riley:  
 Well, the stage had to be set to try and put the burden on them for having started their own fire, they had to set the stage that we're not going to do anything. So if anything happens here, it will have been the Branch Davidians. Well, you know there were holes in the top of that church.

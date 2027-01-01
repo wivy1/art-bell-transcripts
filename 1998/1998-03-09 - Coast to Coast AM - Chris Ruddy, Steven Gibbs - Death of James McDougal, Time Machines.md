@@ -428,7 +428,7 @@ Well, I don't. I maybe you are, but the problem is that you have 20 hours of her
 Yeah, but if I was the president's lawyer, if I was the president's lawyer, I'd say, come on, listen to the whole tape, especially the part where she says she embellishes. Now, now, now you can disregard this entire thing.
 
 [00:23:22] Chris Ruddy:  
-Well, yeah, you can, but then you have the problem of the of quoting the New York Times. Betty Currie, the president's own secretary, has cooperated with Starr and said that he was instructed her and coached her what to say to investigators. That is criminal.
+Well, yeah, you can, but then you have the problem of the of quoting the New York Times. Betty Currie, the president's own secretary, has cooperated with Starr and said that he was- instructed her and coached her what to say to investigators. That is criminal.
 
 [00:23:48] Art Bell:  
 Well, that, that-

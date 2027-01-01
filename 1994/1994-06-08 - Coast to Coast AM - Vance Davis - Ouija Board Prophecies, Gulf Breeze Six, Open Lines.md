@@ -3348,7 +3348,7 @@ So, you know, and it's all coming together. It's just, you know, first going to 
 [02:08:29] Art Bell:  
 Well, I also heard another couple of things. One, they've interdicted some guns that were on the way to Haiti, and they've arrested the people who were trying to get them there. And I don't understand that at all. Not wanting to give the Haitians arms to help themselves, but yet we can send our young men over to do it.
 
-Ditto in Bosnia. I don't know if you heard that story, but our president has said why for a long time. I thought we had to arm the Bosnians. What a pile of absolute dog poop! He doesn't want that at all. He's got his aides up there fighting this vote that they're about to have in Congress that would force the president to adopt a policy to arm the Bosnians. He's such a liar.
+Ditto in Bosnia. I don't know if you heard that story, but our president has said, "Why, for a long time I thought we had to arm the Bosnians." What a pile of absolute dog poop! He doesn't want that at all. He's got his aides up there fighting this vote that they're about to have in Congress that would force the president to adopt a policy to arm the Bosnians. He's such a liar.
 
 [02:09:12] Caller 24:  
 Now, Art, I'm going to tell you something that's going to blow your socks off.
