@@ -344,13 +344,19 @@ I was living on a farm as well at the time, and every night there was a glorious
 Huh? Do you ever wonder, Gordon, where it comes from?
 
 [00:25:26] Gordon Lightfoot:  
-It, you know, I all I know is I wrote the first one at seventeen in grade twelve in high school, and I kept writing them from that point on. I was a singer. I was wise enough to realize that if I wrote my own songs, I'd be in much better shape all around, and I seem to have the capability of doing it. So I
+It, you know, I all I know is I wrote the first one at seventeen in grade twelve in high school, and I kept writing them from that point on. I was a singer. I was wise enough to realize that if I wrote my own songs, I'd be in much better shape all around, and I seem to have the capability of doing it. So I-
 
 [00:25:50] Art Bell:  
-You do, but I mean, you did it.
+You do, but I mean, do you-
+
+[00:25:51] Gordon Lightfoot:  
+Pursued it-
+
+[00:25:52] Art Bell:  
+But again, the talent-
 
 [00:25:53] Gordon Lightfoot:  
-But again, diligently for about 10 years before anything really took place.
+Diligently for about 10 years before anything really took place.
 
 [00:25:59] Art Bell:  
 Still, in all though, here you are today, top of the heap, and so when I say, you ever wonder where it comes from? I mean, the talent, the inherent ability, the God's gift, whatever it is you call it. You ever wonder?

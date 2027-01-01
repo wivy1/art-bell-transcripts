@@ -1745,7 +1745,7 @@ And I have talked to Secret Service agents who worked for our banks. It's all th
 Are you treated well by the Secret Service people and those sorts?
 
 [01:47:55] Disorder:  
-The Secret Service. If they talk to Disorder, they probably hate me if the Secret Service talk to me by real name by my when I do a contract.
+The Secret Service. If they talk to Disorder, they probably hate me. If the Secret Service talk to me by real name, by my- when I do a contract-
 
 [01:48:06] Art Bell:  
 Yes.
