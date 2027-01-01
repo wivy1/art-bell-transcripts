@@ -158,10 +158,10 @@ He does not really think that he is God in terms of he is not delusional. He is 
 Oh, really?
 
 [00:10:37] Candice DeLong:  
-No, I do not think so at all. Which would people sometimes actually believe that they are God, or that God is talking to them and God is telling them to kill people?
+No, I do not think so at all. Which would- people sometimes actually believe that they are God, or that God is talking to them and God is telling them to kill people.
 
 [00:10:47] Art Bell:  
-Then you perhaps must mean. Let me guess that with respect to the police and his abilities to elude them and to continue doing what he is doing, he is God.
+Then you perhaps must mean, let me guess, that with respect to the police and his abilities to elude them and to continue doing what he is doing, he is God?
 
 [00:10:58] Candice DeLong:  
 He is. Yes, he is acting as God. He is acting in a God. He is involved in godlike behavior. He is deciding who lives and who dies, and he is in charge. And that's how I took his statement to mean: I am God. I'm in charge. I'm the one taking life or allowing someone to live, it's me, not you, and you can't stop me. That's how I took the tarot card message. I could be wrong. That's just simply my impression. But I was a psychiatric nurse for 10 years. I work with people that do suffer from that did suffer from mental illness, and sometimes people would claim that they or believe that God was talking to them. It's extremely rare, extremely rare. I mean, I was in the field for 10 years in maximum security, never came across anyone that actually believed that they really were God. And here's the deal, Art: when someone is severely mentally ill, and that is a severe mental illness, to actually believe that you are God or that you are hearing voices,

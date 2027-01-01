@@ -1486,8 +1486,8 @@ It was sent to me by a friend who is a writer at CNN, and I wrote him immediatel
 [01:32:39] Art Bell:  
 Why we were so embarrassed? Why the British were so embarrassed? Why there was so much bad information?
 
-[01:32:46] Howard Bloom:  
-Yeah, I mean, the other, the only other explanation is that Iraq was the weakest point, and the easiest thing to pick on. But if we, Tony Blair is not a man who lies. I cannot say that about George Bush. If George Bush says he's about to go big time on a program. That means that tomorrow he's going to pull the budget from that program. He's not an honest man, but Tony Blair is a man of integrity, or that's my impression. And Tony Blair literally went in front of Parliament saying, "I have documents that prove that Iraq could be hitting us with weapons of mass destruction
+[01:32:44] Howard Bloom:  
+Why did we pick Iraq, of all things? Yeah, I mean, the other, the only other explanation is that Iraq was the weakest point, and the easiest thing to pick on. But if we, Tony Blair is not a man who lies. I cannot say that about George Bush. If George Bush says he's about to go big time on a program. That means that tomorrow he's going to pull the budget from that program. He's not an honest man, but Tony Blair is a man of integrity, or that's my impression. And Tony Blair literally went in front of Parliament saying, "I have documents that prove that Iraq could be hitting us with weapons of mass destruction
 
 [01:33:22] Art Bell:  
 Yes.

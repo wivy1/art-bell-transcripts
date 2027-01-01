@@ -353,10 +353,10 @@ Well, first of all, of course, we have to look at a Senate document, one hundred
 Wow!
 
 [00:36:11] Joyce Riley:  
-It is now spreading. The wives by the hundreds are calling. The children of the Gulf War veterans. I talked to several veterans today. One who had one son that had the disease. He had already lost one son to the disease, and his wife was sick. And he said, "I cannot tell you how angry it makes me feel to know that my country has abandoned me." They tell me this is all in my head. I am just imagining it. America, this is what we've done to our military, and it is a tragedy.
+It is now spreading. The wives by the hundreds are calling. The children of the Gulf War veterans. I talked to several veterans today. One who had one son that had the disease. He had already lost one son to the disease, and his wife was sick. And he said, "I cannot tell you how angry it makes me feel to know that my country has abandoned me. They tell me this is all in my head. I am just imagining it." America, this is what we've done to our military, and it is a tragedy.
 
 [00:36:42] Art Bell:  
-Do we know anything about how it spread?
+Do we know anything about how it is spread?
 
 [00:36:45] Joyce Riley:  
 Yes, we do, and we have asked that the American Association of Blood Banks stop taking donations of blood from Gulf War veterans. However, they have not done this. After the war, there was a brief moratorium on the taking of Gulf War veterans' blood.

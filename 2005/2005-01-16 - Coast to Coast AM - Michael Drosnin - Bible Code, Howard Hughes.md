@@ -493,7 +493,7 @@ Is there any relationship yet that's been discovered between the content of the 
 It's a very interesting question, Art, and I don't have an answer for sure. The scientist who discovered the code is not only a mathematical genius, but also a deeply religious man, and he believes that since the Bible itself comes from God, because he believes what the Bible itself says that God gave Moses the first five books in the Bible on Mount Sinai, that the code, since it's inherent in the text of the Bible, must also come from God. He is certain of it. I can't share his certainty because I'm not religious. I, in fact, don't even believe in God. I believe the code is real for the very simple reason that it keeps coming true. But there is-it's a reporter's reason. Okay, there's no leap of faith involved.
 
 [00:52:55] Art Bell:  
-Do we know who wrote the Bible?
+Do we know who wrote the Bible? Who actually wrote it? We don't know.
 
 [00:52:57] Michael Drosnin:  
 I don't know who wrote the Bible. All religious people believe that the Bible was dictated by God to Moses. The first five books, and that all of it was inspired by God. Now, I can't say that's not so. I have no proof one way or the other.
@@ -658,7 +658,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is indeed. I'll tell you what we'll spend the next segment also on the Bible Code, but then we're going to spend the final two hours on Howard Hughes. I live in the desert. That man had a profound influence on this part of the desert where I live, and in fact the whole world-absolutely incredible stuff. Michael Drosnin is my guest, and he'll be right back. Once again, Michael Drosnin. Michael, you put a lot more emphasis, I believe, on the longer codes. There are some short codes, short messages, and then some incredibly long ones. And you really emphasize the long ones. Why?
 
 [01:08:11] Michael Drosnin:  
-I don't know. I would say long codes versus short codes on codes that are mathematically significant. The Bible code is a mathematical code. It was, as I said, discovered by a great mathematician. You can go on the internet and find all kinds of silly things that people say about the code, either believing in it or not believing in it, but without substance in either case, because they don't pay attention to the math. When it is statistically way against the odds that a combination of words will appear together, and it consistently happens way against the odds that accurate information about events that happen long after the Bible was written appear together. You have something very interesting. Otherwise, you're playing tennis without a net on a court with no boundaries.
+I don't know if I would say long codes versus short codes on codes that are mathematically significant. The Bible code is a mathematical code. It was, as I said, discovered by a great mathematician. You can go on the internet and find all kinds of silly things that people say about the code, either believing in it or not believing in it, but without substance in either case, because they don't pay attention to the math. When it is statistically way against the odds that a combination of words will appear together, and it consistently happens way against the odds that accurate information about events that happen long after the Bible was written appear together. You have something very interesting. Otherwise, you're playing tennis without a net on a court with no boundaries.
 
 [01:09:26] Art Bell:  
 But when it's statistically punching you in the jaw, you almost don't have any choice, and that comes in the longer codes, where it's just mathematically almost-
@@ -2201,7 +2201,7 @@ And Howard said, "I want it done now."
 Well, he had written maybe a bit premature, I believe, right?
 
 [02:46:50] Michael Drosnin:  
-I want it done now. Also, Maheu at first, Howard was trying to make an alliance with the Kennedy group, and Howard wrote a very sharp memo back to him saying, "Bob, you've misunderstood. I don't want an alliance with the Kennedy group. I want to put them on the payroll." You see, he was very direct. Always.
+"I want it done now." Also, Maheu at first thought Howard was trying to make an alliance with the Kennedy group, and Howard wrote a very sharp memo back to him saying, "Bob, you've misunderstood. I don't want an alliance with the Kennedy group. I want to put them on the payroll." You see, he was very direct. Always.
 
 [02:47:15] Art Bell:  
 That's really direct. Yes, I can only imagine those moments when he was -

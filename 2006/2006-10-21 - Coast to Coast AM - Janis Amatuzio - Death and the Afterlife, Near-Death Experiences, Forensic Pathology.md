@@ -1075,7 +1075,7 @@ So very appropriate, right? No point in fearing the reaper; he's going to come v
 Oh, you know, I just don't condone suffering at all, and I see no point in suffering for suffering's sake. I would say, with good hospice care, with good medical care, I would say that I would do everything possible to keep somebody who's dying from a devastating disease comfortable. I mean, that's what we're supposed to do, you know, is to care for our patients.
 
 [02:01:28] Art Bell:  
-Okay. Well, does that sometimes mean giving on the part of a physician. I think this goes on in America, around the world, more times than not, or at least many times, giving a dose of something that the physician knows, probably in his or her heart, has some possibility of being lethal. As you're trying to prevent pain, you're eventually going to get to that threshold, aren't you?
+Okay. Well, does that sometimes mean giving on the part of a physician - I think this goes on in America, around the world, more times than not, or at least many times - giving a dose of something that the physician knows, probably in his or her heart, has some possibility of being lethal? As you're trying to prevent pain, you're eventually going to get to that threshold, aren't you?
 
 [02:02:00] Janis Amatuzio:  
 Yes, you do. Now, understand that I don't treat the living.

@@ -2048,7 +2048,7 @@ Well, that was what I understood. That was the thought that they figured his peo
 Yeah. Well, we know.
 
 [02:22:53] Caller 20:  
-I think it's going to happen.
+I don't think it's going to happen.
 
 [02:22:54] Art Bell:  
 No, that's pretty obvious by now.

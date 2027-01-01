@@ -1495,10 +1495,10 @@ Okay.
 I don't believe I've ever heard of that. What you call him? What was his name?
 
 [01:50:56] Art Bell:  
-Well, Steve is the fellow who was calling in. I'm
+Well, Steve is the fellow who was calling in. I'm sorry.
 
 [01:51:00] Ron Morehead:  
-Did it have a name?
+I mean the Bigfoot. Did it have a name?
 
 [01:51:02] Art Bell:  
 He's apparently gone now, so he was depending on you for an answer. Steve, you're not still there, are you? No, I don't think so. Sorry about that. I guess we're not going anywhere with that. You weren't familiar with it. So I'll tell you what. Let's try another, and it'll be Max this time. On with Ron and Scott.

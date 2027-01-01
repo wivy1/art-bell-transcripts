@@ -104,10 +104,10 @@ It doesn't make sense. It's like duh. Okay, even if the court were to accept pla
 Which is to say they don't, they do not accept that fact.
 
 [00:09:19] Peter Gersten:  
-No, actually, he has to accept that fact.
+No, actually, he has to accept that fact as true.
 
 [00:09:21] Art Bell:  
-No, but he said even if.
+No, but he said "even if."
 
 [00:09:23] Peter Gersten:  
 Even if they accept that, even if the court believes that this object exists,

@@ -1003,7 +1003,13 @@ So the general contention of the book was that we're hit, we get hit, and hit pr
 No, I still don't think it would be. I think the areas of devastation would be very isolated. They would be very really restricted, really to the Northern Hemisphere. I think the amount of damage, especially in Russia, the I mean that the targets are so concentrated in one specific area. If you're talking about the population areas, and then going after ICBM sites, that they're very scattered across a very large continent. So I don't, I really don't think even if it was all-out nuclear war, it would- Now there would be a lot of devastation for many years or even many decades after that. But I don't believe would be the end of the world.
 
 [01:06:12] Art Bell:  
-You wouldn't have a scenario where the radiation poisoning would virtually, you'll remember this movie, wipe out North America and then circulate to the Southern Hemisphere eventually, ultimately killing everybody. You don't believe that at all?
+You wouldn't have a scenario where the radiation poisoning would virtually, you'll remember this movie, wipe out North America and then circulate to the Southern Hemisphere eventually, ultimately killing everybody?
+
+[01:06:25] Dale Brown:  
+No, I don't believe that at all.
+
+[01:06:27] Art Bell:  
+You don't believe that at all?
 
 [01:06:28] Dale Brown:  
 No, no.
@@ -1582,7 +1588,7 @@ Yes, yeah. It's well, it's not exactly test flight. It's some regime between the
 I see. There have been rumors, nothing more really. Well, maybe more of things out at Dreamland that might even be extraterrestrial in origin. That attempts at back engineering and even flight have been attempted out there. Certainly, weird things have been observed in that area over the years. Flying, very weird things.
 
 [01:48:51] Dale Brown:  
-See, I've worked around that whole area for years. I've you know flown out of Red Flag. You know, had short assignments to Nellis.
+See, I've worked around that whole area for years. I've you know flown out at Red Flag. You know, had short assignments to Nellis.
 
 [01:48:59] Art Bell:  
 Yes.

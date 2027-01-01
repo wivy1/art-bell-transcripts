@@ -2204,7 +2204,7 @@ Well, I can't say that the particular ones who are visiting us right now. I've h
 All right. Well, while we're on that subject, the premise proffered in Taken, that series on TV, and not just born there, but really taken from ufology, is that there is a tampering with our genetic structure going on, perhaps for their benefit, or if you are the half full glass of water kind of guy, then for our benefit, or maybe mutual benefit, or God knows what else. I mean, all kinds of possibilities. But they are tampering with, or changing everything's oriented toward reproduction. All the stories, reproduction, and genetic works. Now, where do you, what do you believe in that area?
 
 [02:04:07] David B. Sereda:  
-Well, okay. Let me just put myself in the perspective of the creator. If I don't mean the supreme creator of the universe, I mean perhaps those who biologically engineered us, or co-engineered us.
+Well, okay. Let me just put myself in the perspective of the creator. If- I don't mean the supreme creator of the universe. I mean perhaps those who biologically engineered us, or co-engineered us.
 
 [02:04:18] Art Bell:  
 Yes.

@@ -426,7 +426,7 @@ Lord, hold on, Doctor. I don't know where that hour went.
 So my guest is Doctor David Jacobs. He's back again. We're talking about abductions. We're talking about humans who have been taken and sexual things have been done to them. Not sexual in the terms of sexy, sexual- sperm taken from men, ova from women, eggs, and they're doing something with them. They're creating hybrids, and some of those hybrids are being returned to Earth. The ones that look human, the ones that you wouldn't even blink an eye at, are returned to Earth. The others, well, we don't know, right, Professor?
 
 [00:47:35] David Jacobs:  
-That's right. Although there's pretty good evidence that they simply become members of the workforce.
+That's right. Although there's pretty good evidence that they simply become members of their workforce.
 
 [00:47:42] Art Bell:  
 Wonderful.

@@ -1970,7 +1970,7 @@ Yes, I did speak of that, but that is a supposition, ma'am. We have Dyn-O-Gel do
 Mm-hmm.
 
 [02:44:49] William Thomas:  
-Again, I don't have proof, but the observational data fits precisely with what we have.
+Again, I don't have proof, but the observational data fits precisely with what we have documented.
 
 [02:44:55] Art Bell:  
 All right, let's ask you this: Can you go now back to the company in question? And there's never any follow-up to this kind of thing. I mean, can you go back to the company and talk to them again and say, "Look, do you feel you had an effect on the hurricane? And if so, what was it?"
