@@ -791,7 +791,7 @@ It's usually not predicted.
 Yes.
 
 [00:57:22] Sam Parnia:  
-And then the main priority, of course, of all the teams, are to try and resuscitate the person back to life, and so it is very difficult to sort of start to do very invasive tests on people at that time. The best that we can do is to study this process in people who happen to have had a brain monitor attached to themselves, what we call an EEG device, and then who happen to have a cardiac arrest?
+And then the main priority, of course, of all the teams, are to try and resuscitate the person back to life, and so it is very difficult to sort of start to do very invasive tests on people at that time. The best that we can do is to study this process in people who happen to have had a brain monitor attached to themselves, what we call an EEG device, and then who happen to have a cardiac arrest.
 
 [00:57:46] Art Bell:  
 Very rare, but I'm sure it happens. Have we learned anything from that?

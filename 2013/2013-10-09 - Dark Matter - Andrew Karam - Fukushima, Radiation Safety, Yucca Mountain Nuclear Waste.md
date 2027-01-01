@@ -2139,7 +2139,7 @@ Oh yeah. All right. Well, have a good one. Thanks.
 Thank you. That was well said. I too have lived in Japan for many, many years, Andy, and he could not be more correct. For the Japanese to ask for outside assistance is almost unheard of. They just don't do that unless they're at the total end of their rope, radioactive rope.
 
 [02:36:09] Andrew Karam:  
-Yeah, and that's one of the things that really surprised me about being invited to go there to help out. Was it just floored me that they were asking for outside help?
+Yeah, and that's one of the things that really surprised me about being invited to go there to help out, was it just floored me that they were asking for outside help.
 
 [02:36:19] Art Bell:  
 Well, I guess that that sort of gives you an idea of how desperate they feel the situation might be.

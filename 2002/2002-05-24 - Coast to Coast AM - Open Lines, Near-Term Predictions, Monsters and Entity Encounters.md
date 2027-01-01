@@ -154,7 +154,7 @@ Okay, it's a 9/11 photograph.
 Okay.
 
 [00:30:28] Art Bell:  
-And it shows this. It's a pterodactyl that is near a building, and it's absolutely monstrous. It occurs was photographed during the 9/11 event, and it looks exactly like what you're talking about?
+And it shows this. It's a pterodactyl that is near a building, and it's absolutely monstrous. It occurs was photographed during the 9/11 event, and it looks exactly like what you're talking about.
 
 [00:30:45] Caller 2:  
 Oh, so creepy! From watching this thing, and it goes. The movement is so soft. It's not using its wings to fly. It's almost like they're being used to direct it. And it slowly lifts up in the air. Like I said, comes back down, and it does this twice before it gets to the person. Again, this person is about halfway between me and this thing.

@@ -1434,7 +1434,7 @@ They saw out coming from the orange cloud, something like a cloud, where angelic
 Now wait a minute. There are not clouds in space, right?
 
 [02:04:05] Paul Stonehill:  
-Absolutely. So you know that's another phenomena, and they looked at it in wonderment. Of course, you know they did not kneel down to pray. They just wondered, what is it? Maybe even what the hell is it? I don't know. To be you know, but this was something unusual. By you know, by no means the only observation that was ever received by Soviet cosmonauts?
+Absolutely. So you know that's another phenomena, and they looked at it in wonderment. Of course, you know they did not kneel down to pray. They just wondered, what is it? Maybe even what the hell is it? I don't know. To be you know, but this was something unusual, by you know, by no means the only observation that was ever received by Soviet cosmonauts.
 
 [02:04:32] Art Bell:  
 And I'm sure the ground crew probably said they've been up there too long or something. You know, dismissed the report.

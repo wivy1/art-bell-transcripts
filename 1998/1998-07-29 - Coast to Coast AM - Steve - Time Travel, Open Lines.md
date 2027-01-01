@@ -1160,7 +1160,7 @@ The chapter called "Nations Are Out of Date." The nations would become like stat
 What would the nature of this government be? You say one world, one control.
 
 [01:13:58] Caller 10 (Jerry):  
-Well, actually, it would be kind of like the state governments are now. The real creative force on the planet would be a global science center made of all of the greatest scientists on the planet who are now prevented from talking to each other because of all of this?
+Well, actually, it would be kind of like the state governments are now. The real creative force on the planet would be a global science center made of all of the greatest scientists on the planet who are now prevented from talking to each other because of all of this-
 
 [01:14:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
