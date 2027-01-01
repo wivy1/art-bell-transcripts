@@ -2024,7 +2024,7 @@ Yes. Yes.
 Would you care to comment?
 
 [02:01:07] Malachi Martin:  
-Well, you have sort of listed a series of deficiencies of Vatican officials in the last 30, 40, 50 years. Although I would not characterize the relationship between Mussolini and the Vatican as in any terms loving, they hated each other. But they both profited. Mussolini wanted the support of the Vatican. He was afraid the people would revolt against him. He wanted its approval, and the Vatican wanted to break out of its closure and get its own sovereign state, which it got in 1929 only through Mussolini. So, but about that restriction, though, sure, there were churchmen who provided the ratlines for the escaping Nazis. There's no doubt about that.
+Well, you have sort of listed a series of deficiencies of Vatican officials in the last 30, 40, 50 years. Although I would not characterize the relationship between Mussolini and the Vatican as in any terms loving, they hated each other. But they both profited. Mussolini wanted the support of the Vatican. He was afraid the people would revolt against him. He wanted its approval, and the Vatican wanted to break out of its closure and get its own sovereign state, which it got in 1929 only through Mussolini. So, but with that restriction, though, sure, there were churchmen who provided the ratlines for the escaping Nazis. There's no doubt about that.
 
 [02:01:53] Art Bell:  
 How could that possibly have been justified?

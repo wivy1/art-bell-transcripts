@@ -1046,7 +1046,7 @@ Even if five failed to go off, it wouldn't have mattered.
 All right. Yes. This is their known history. So yes.
 
 [01:34:20] Howard Bloom:  
-So you use redundancy. Okay. I'm going to give you the choice. Do you want to knock over Pervez Musharraf now when you've only got two submarines with a total of 32 each with a ballistic, each with an atomic tip, or do you want to wait until submarine number three comes rolling out of the shipyards and you've got 48 nuclear missiles?
+So you use redundancy. Okay. I'm going to give you the choice. Do you want to knock over Pervez Musharraf now when you've only got two submarines with a total of 32 missiles, each with a ballistic, each with an atomic tip, or do you want to wait until submarine number three comes rolling out of the shipyards and you've got 48 nuclear missiles?
 
 [01:34:40] Art Bell:  
 Well, you wait. You wait. But do they actually have the assets to achieve that?
