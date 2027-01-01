@@ -140,7 +140,7 @@ You mean like Armageddon in another dimension?
 No, just a very strong present conflict between what whatever it is that creates evil now on Earth and our Creator. It seems like there's a war going on, and I sometimes think the dark forces are winning.
 
 [00:14:46] Elizabeth Clare Prophet:  
-Well, the war has been going on a long time. Aliens arrived on planet Earth, according to Zechariah's vision, about half a million years ago. And there's a certain group of people in this world who will never say die? They will always be engaged in some type of war, and also in the desire to amass wealth and territory.
+Well, the war has been going on a long time. Aliens arrived on planet Earth, according to Zecharia Sitchin, about half a million years ago. And there's a certain group of people in this world who will never say die? They will always be engaged in some type of war, and also in the desire to amass wealth and territory.
 
 [00:15:08] Art Bell:  
 Mm-hmm.

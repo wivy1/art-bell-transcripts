@@ -3766,7 +3766,7 @@ It's an exceptionally interesting book, and she studied the Dead Sea Scrolls, th
 What is it?
 
 [04:46:29] Caller 24 (Ray):  
-Well, it's a secret technique of writing, and it actually is an underlying way of writing, so the Romans would not know what they were talking to themselves about. The Nazis were being put out, especially in the gospel era, the good news era, which is what gospel means. And I just think if I get a chance, I'll call you back about this again and give you a little bit more information. But I'm just not prepared to do that at the time.
+Well, it's a secret technique of writing, and it actually is an underlying way of writing, so the Romans would not know what they were talking to themselves about. The message were being put out, especially in the gospel era, the good news era, which is what gospel means. And I just think if I get a chance, I'll call you back about this again and give you a little bit more information. But I'm just not prepared to do that at the time.
 
 [04:46:59] Art Bell:  
 All right, no, that's fine. By all means, gather together and hit me again.
