@@ -1913,10 +1913,10 @@ Absolutely, absolutely. I don't care what spacecraft they've come up with; in my
 Yes.
 
 [02:02:11] Bob Lazar:  
-But it's- it is, it's archaic technology, and we do have something that operates differently. However, it has limited fuel, a limited lifespan, and we don't want to lose it. So, it and as far as I knew at the time, we couldn't even come close to duplicating even the most basic parts of the device. So it, you know, what are you left with? You're left with your own archaic method of transportation to other planets, and you can only investigate what's going on around you.
+But it's- it is, it's archaic technology, and we do have something that operates differently. However, it has limited fuel, a limited lifespan, and we don't want to lose it. So, it and as far as I knew at the time, we couldn't even come close to duplicating even the most basic parts of the device. So it, you know, what are you left with? You're left with your own archaic method of transportation to other planets, and you can only investigate what's going on around you, and we're stuck.
 
 [02:02:46] Art Bell:  
-So then, Bob, we have been unable to decipher the manner in which or duplicate the manner in which gravity is manipulated by devices on the craft that you saw. Obviously, we failed, or what? In other words, otherwise we'd be using this technology. So we failed.
+So then, Bob, we have been unable to decipher the manner in which or duplicate the manner in which gravity is manipulated by devices on the craft that you saw. Obviously, we failed, or what? In other words, otherwise we'd be using this technology. So we failed?
 
 [02:03:05] Bob Lazar:  
 Well, quite possibly. Now again, I hesitate because I'm talking about my knowledge from the early '90s and late '80s. I don't know what's happened up till today. But as far as I knew back then, yeah, we failed. That's the bottom line. We're not going to be duplicating that.

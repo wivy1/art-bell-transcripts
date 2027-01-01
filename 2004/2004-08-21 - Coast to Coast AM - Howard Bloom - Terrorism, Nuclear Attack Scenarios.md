@@ -734,7 +734,7 @@ Wasn't crippling, and it was crippling. Here's how it was crippling. A friend of
 Yes,
 
 [01:13:08] Howard Bloom:  
-They are saying hit them like George Bush. That means that George Bush, who's a candidate I don't personally support, but George Bush is winning not just respect in the Islamic community. He's driving a message home that he can win, and Osama may not be able to win. That's been tremendously effective.
+they are saying, 'Hit them like George Bush.'" That means that George Bush, who's a candidate I don't personally support, but George Bush is winning not just respect in the Islamic community. He's driving a message home that he can win, and Osama may not be able to win. That's been tremendously effective.
 
 [01:13:29] Art Bell:  
 Is there any other language they understand? I mean, if we're not going to convert, and quite clearly we are not going to convert, then we have to be exterminated. And so, if George Bush, you believe obviously that George Bush understands what you have just explained, and the moment you understand that, then there's only one conclusion you can come to, and that's that you must exterminate your enemy before they exterminate you. The good old classic self-defense posture, and that's what we're doing, isn't it?

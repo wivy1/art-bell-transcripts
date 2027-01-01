@@ -484,7 +484,7 @@ Really.
 Yeah. He. You know. He. Everything I read about him in the file. Now I did get a file on him. It was about 8 inches thick, and they did a huge investigation on him, and there were allegations at the beginning that it was a voluntary disappearance. And like I said, this is the case where they refused to give his widow any benefits at all. She had to get an attorney and sue him in federal court, and finally to make him pay. It was unbelievable when you read the story. But no, he's never been found.
 
 [00:46:31] Art Bell:  
-Not not anything at all. Not an article of clothing. Not bones. Not anything.
+Not not anything at all? Not an article of clothing? Not bones? Not anything?
 
 [00:46:38] David Paulides:  
 Nothing.

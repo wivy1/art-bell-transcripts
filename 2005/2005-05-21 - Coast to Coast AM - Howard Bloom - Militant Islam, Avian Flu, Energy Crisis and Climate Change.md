@@ -1539,7 +1539,7 @@ Yeah, there's a growing number of people out there. I don't know if you heard th
 Well, my wife is one of those people, and I come up against those people all the time. But remember, back in the days of Leninism and Stalinism, Lenin was trying to eradicate every Marxist who was a social democrat around, and the social democratic Marxists were as atheistic as he is. So even though that is, they were as atheist as Lenin. So humans are going to find a way of squabbling whether we have religion or not.
 
 [02:16:29] Caller 11 (Carl):  
-But I think it's coming down to that with the stem cell research and all the terrorism we have that religion is being blamed as the root of the problem.
+But I think it's coming down to that with the stem cell research and all the terrorism we have that religion is being blamed as the root of the problem of terrorism.
 
 [02:16:39] Howard Bloom:  
 Religion's not the root of the problem. It's just another way of distinguishing between the way I wear my clothing and you wear your clothing. Because we could get into a spat about that when Gulliver's Travels was being written. The big disagreement that separated the two islands of the Lilliputians in Gulliver's Travels was a difference over whether you should take your boiled egg and have the pointy end up in the cup or you should have the more shallow end up in the cup. And I think that the book accurately characterized human nature. We will fight about just about anything.

@@ -944,7 +944,7 @@ And I said, you know what? This calls for a celebration. I'm going out to get a 
 I have some remarkable stories.
 
 [01:11:01] Paul Pearsall:  
-I know you have, and here I am dying, and I can tell you this as fact, and now as scientist, I could feel the hearts of those around me bringing me back. Hearts connect to other hearts. I hate to just bring the scientist out in me again on this, but there was a study done at the Sanborn Medical Research Institute. They did a treadmill study, interesting study. They took a group of biopsied heart cells.
+I know you have, and here I am dying, and I can tell you this as fact, and now as scientist, I could feel the hearts of those around me bringing me back. Hearts connect to other hearts. I hate to just bring the scientist out in me again on this, but there was a study done at the Sansum Medical Research Institute. They did a treadmill study, interesting study. They took a group of biopsied heart cells.
 
 [01:11:28] Art Bell:  
 Right.

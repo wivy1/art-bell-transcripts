@@ -3227,7 +3227,13 @@ Yes, yes, yes.
 Is it going to resurge again?
 
 [03:14:26] Malachi Martin:  
-Yes, at a later time, in another form. At all, at a later time, in another form, and more strong than ever. Shane, here's the point: we have outwaited everybody who came to destroy us.
+Yes, at a later time,
+
+[03:14:28] Caller 13 (Shane):  
+From that part of the world, that is.
+
+[03:14:29] Malachi Martin:  
+In another form. At a later time, in another form, and more strong than ever. Shane, here's the point: we have outwaited everybody who came to destroy us.
 
 [03:14:43] Caller 13 (Shane):  
 Yeah,

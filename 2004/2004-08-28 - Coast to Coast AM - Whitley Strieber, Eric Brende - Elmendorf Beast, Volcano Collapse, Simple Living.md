@@ -1595,13 +1595,13 @@ Yeah, and I thought that the main drawback with the manifesto was that it was wr
 Yes.
 
 [02:08:45] Eric Brende:  
-But if it had been written by somebody like Calvin Trillin, it could have been a very good book. By the way, one of the victims of the Unabomber, wrote one of the blurbs for my book jacket. His name is David Gelernter. He's a-
+But if it had been written by somebody like Calvin Trillin, it could have been a very good book. By the way, one of the victims of the Unabomber, wrote one of the blurbs for my book jacket. His name is David Gelernter. He's a computer scientist-
 
 [02:09:05] Art Bell:  
 No kidding.
 
 [02:09:06] Eric Brende:  
-Yale. Yeah, he loved the book.
+At Yale. Yeah, he loved the book.
 
 [02:09:08] Art Bell:  
 All right. Well, you know what? I think I'm going to love it too. Is just and maybe that'll lead to more of an understanding that I've been able to wrap my intellectual tentacles around tonight. I'm Art Bell, and in the nighttime, this of course is Coast to Coast AM. We're going to turn it over to all of you in a moment.

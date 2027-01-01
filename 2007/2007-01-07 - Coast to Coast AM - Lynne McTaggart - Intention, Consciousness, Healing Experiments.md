@@ -550,7 +550,7 @@ Have you actually followed it up, Lynne, with medical? For example, let's say so
 Yes.
 
 [00:47:30] Art Bell:  
-And the person in California, I'm healed. Then do you follow it up to the extent that you get medical evidence that proves that it? You know, they were really healed.
+And the person in California, "I'm healed." Then do you follow it up to the extent that you get medical evidence that proves that it- you know, they were really healed?
 
 [00:47:40] Lynne McTaggart:  
 I only look at published studies. I don't look at sort of far-fetched views. For this book, I actually did talk to a lot of healing masters and I interviewed them, but I did it in a scientific way. I did that. I did it through what they call phenomenological questionnaires, because again, I didn't want this to be just what you know the skeptics call woo-woo stuff. I wanted this to be solid science because I felt that's what was really necessary. This is what people want. They want an underpinning of science. So these were all published studies that had been looked at by peer-reviewed journals, and so it means that a group of people skeptically look at all this data and have to look at the medical evidence, have to look at all the evidence. So it's all there. It's all been demonstrated, or it wouldn't have been published.

@@ -605,7 +605,7 @@ That's accurate.
 Yes.
 
 [00:47:02] Art Bell:  
-All right, then this is a good place to stop. Hold it right there. Hi again, everybody. Bill Birnes and Jim Sanders are my guests, and we're discussing the downing of TWA Flight 800. I've got a bunch of messages here, and I want you guys to hear these. I'm going to read a few. Kingslayer says absolutely chilling stuff. I remember being young, too young, worth mentioning, and listening to your original broadcast of the disaster and feeling absolutely betrayed. That was my first brush with cynicism. It's been a long road. Me too.
+All right, then this is a good place to stop. Hold it right there. Hi again, everybody. Bill Birnes and Jim Sanders are my guests, and we're discussing the downing of TWA Flight 800. I've got a bunch of messages here, and I want you guys to hear these. I'm going to read a few. Kingslayer says, "Absolutely chilling stuff. I remember being young, too young, worth mentioning, and listening to your original broadcast of the disaster and feeling absolutely betrayed. That was my first brush with cynicism. It's been a long road." Me too.
 
 [00:47:41] Jim Sanders:  
 Yes.

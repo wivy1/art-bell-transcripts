@@ -168,7 +168,7 @@ Well, he was the leading figure in parapsychology in that era, I don't know, abo
 Oh yes, I'm familiar with that.
 
 [00:16:51] Robert Monroe:  
-Yeah. Anyway, so I left, and as I was going out the door, this research assistant, Dr. Lyons, opening the door to get me out, says, "Mr. Monroe," I says, "What?" He says, "Don't worry about it." I says, "What? Why?" He says, "I do it too." That was the first person I ever heard who had ever done anything like it. And then, following up that, mind you, now the fear had faded away, and I was trying to do something about it. It was another question.
+Yeah. Anyway, so I left, and as I was going out the door, this research assistant of Dr. Rhine's, opening the door to get me out, says, "Mr. Monroe," I says, "What?" He says, "Don't worry about it." I says, "What? Why?" He says, "I do it too." That was the first person I ever heard who had ever done anything like it. And then, following up that, mind you, now the fear had faded away, and I was trying to do something about it. It was another question.
 
 So I had another friend, a psychologist, named Foster Bradshaw, and I finally got the courage to talk to him about it. And he says, "Oh, that's nothing new." I says, "Well, I'm glad to hear that." He says, "There's a very easy way to handle it." I says, "What do you mean?" He says, "It's all you go over to India, that's it, and live with a in a ashram with a guru for about some time, and he'll tell you all to get it all fixed up in your mind."
 

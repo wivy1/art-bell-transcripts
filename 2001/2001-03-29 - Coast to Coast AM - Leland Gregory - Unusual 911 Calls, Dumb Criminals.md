@@ -4571,10 +4571,13 @@ Walnut?
 Orange?
 
 [02:06:06] Unknown Speaker 8 (recording):  
-Yeah, Almond.
+No, Almond.
 
 [02:06:07] Unknown Speaker 7 (recording):  
 Olive?
+
+[02:06:08] Unknown Speaker 8 (recording):  
+No.
 
 [02:06:08] Unknown Speaker 9 (recording):  
 Olive.

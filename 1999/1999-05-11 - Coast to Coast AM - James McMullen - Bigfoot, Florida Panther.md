@@ -727,7 +727,7 @@ Mm-hmm.
 There was a story, Associated Press, just the other day that indicated a new fungus that had previously killed up to one-third of all the crops in Africa.
 
 [00:30:15] Caller 12:  
-Right. Was that the spore that was-
+Right. Was that the spore attack?
 
 [00:30:17] Art Bell:  
 Was back again. Only it was a modified spore now. You know, you hadn't heard that?
@@ -742,7 +742,13 @@ Well, if you listen carefully to Ed Dames, he said the timeline of the kill shot
 Did he say that when he made the prediction?
 
 [00:30:45] Art Bell:  
-He said that before. He actually said that before April arrived.
+He said that before.
+
+[00:30:46] Caller 12:  
+Or after the fact, when it didn't happen?
+
+[00:30:47] Art Bell:  
+He actually said that before April arrived.
 
 [00:30:50] Caller 12:  
 Well, what about the North Korean nuclear attack that never happened?

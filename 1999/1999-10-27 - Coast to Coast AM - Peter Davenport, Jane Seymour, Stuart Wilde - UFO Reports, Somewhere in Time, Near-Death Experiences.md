@@ -1544,7 +1544,7 @@ No, I'm sure they are doing it. I'm sure also they have the ability to sort of, 
 Right.
 
 [02:08:40] Stuart Wilde:  
-And they may have all sorts of equipment that can make things slightly unsolid. So they're already beginning to like be able to look through walls and so on. So they're already moving into that transdimensional place, you know. So surveillance-you know-they can fire a beam in your house and figure out which room you're in. You know.
+And they may have all sorts of equipment that can make things slightly unsolid. So they're already beginning to like be able to look through walls and so on. So they're already moving into that transdimensional place, you know. So a surveillance unit can fire a beam in your house and figure out which room you're in. You know.
 
 [02:08:57] Art Bell:  
 That's right.
@@ -1712,7 +1712,7 @@ I don't know what your answer is, but you know I'm not saying there are only 26 
 Well, once we imagine the dimensions beyond which we can move, then we can imagine if we can imagine one, we can imagine 26 or 600, I suppose.
 
 [02:20:42] Stuart Wilde:  
-Yes, definitely. I mean we're not big enough to figure it out, and I don't know how Castaneda said there were 600. I'm not saying he's wrong or that he was wrong, but I mean maybe that's as far as his perception went, and there's actually 612 or whatever he knows, you know.
+Yes, definitely. I mean we're not big enough to figure it out, and I don't know how Castaneda said there were 600. I'm not saying he's wrong or that he was wrong, but I mean maybe that's as far as his perception went, and there's actually 612 or whatever. Who knows, you know?
 
 [02:20:57] Art Bell:  
 Now somebody writes and asks you to explain your statement that it is military strength, political power, financial clout, both corporate and private. Please, as Mr. Wilde, comment on these issues in reference to the IMF's current leading accounting methods and relief of the Asian crisis. And some people think the engineered market, not crash exactly. Sort of, it's been a pretty bad market lately. Do you have comments on the world financial situation?

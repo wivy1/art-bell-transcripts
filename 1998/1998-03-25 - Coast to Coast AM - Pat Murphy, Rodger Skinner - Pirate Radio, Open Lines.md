@@ -751,10 +751,10 @@ Oh, that's right. That's right. It acts as an antenna.
 Right. So when I built my first little, probably two three watt transmitter, I got the same idea. Well, why not try that? And I found out that I could go and trace the wires underground for miles, or at least 2 miles, probably something like that. You'd find spots you couldn't hear it, and then closer you held the radio to the ground, you would be able to hear. You know, I was playing music and stuff like that.
 
 [00:31:58] Art Bell:  
-Well, that's underground lines. Now it's really effective in above ground.
+Well, that's underground lines. Now it's really effective in above ground, from what I hear.
 
 [00:32:04] Caller 4 (John):  
-Yeah, some of those lines, no doubt, are going we're going into people's homes also.
+Yeah, some of those lines, no doubt, are going, were going into people's homes also.
 
 [00:32:08] Art Bell:  
 Oh, absolutely.

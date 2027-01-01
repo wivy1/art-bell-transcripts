@@ -2219,7 +2219,13 @@ All right, Derrel, I bet you've heard a million stories like that, right?
 I'm sitting here giggling because abductees are instructed to destroy or get rid of evidence to make sure things disappear.
 
 [02:09:35] Art Bell:  
-So you're telling me she probably got rid of it. So she got rid of it herself.
+So you're telling me she probably got rid of-
+
+[02:09:35] Derrel Sims:  
+Whether it's an alien does it or they do it.
+
+[02:09:38] Art Bell:  
+So she got rid of it herself?
 
 [02:09:39] Derrel Sims:  
 She could have, and not even known what she did. I know one man that had an object that attached to his back, he pulled it off. It was metallic. He was freaked out about it. Threw it in the commode. Flushed the commode. He said, "What in the world have I done?" And he actually jumped in the commode with both hands and tried to get it and retrieve it and lost it. But he said, "I couldn't believe I destroyed my own evidence. Why would I do that?" And I said, "I don't know. Why don't you ask your captors?"

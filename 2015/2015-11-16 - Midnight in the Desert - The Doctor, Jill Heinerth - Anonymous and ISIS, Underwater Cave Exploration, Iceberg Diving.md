@@ -19,7 +19,7 @@ So, yeah, there's the audio, and that if that's not enough, trust me, you need t
 Ah, you may as well use my handle. Call me the Doctor.
 
 [00:07:48] Art Bell:  
-Okay, the Doctor. All right, good. All right. So you heard that, and I'm sure that's not the first time you heard it. It would seem on the face of it that Facebook is abridging the First Amendment right of Anonymous to do what? To expose ISIS, and that's bad.
+Okay, the Doctor. All right, good. All right. So you heard that, and I'm sure that's not the first time you heard it. It would seem on the face of it that Facebook is abridging the First Amendment right of Anonymous to do what? To expose ISIS? And that's bad?
 
 [00:08:14] The Doctor:  
 I do think it's problematic. I also think it's incredibly strange because, from what I've observed, Anonymous in general and Red Cult in particular have had varying success with having the accounts of ISIS recruiters taken offline. But they seem to be getting hit. But Anonymous seems to periodically get its own presence knocked offline and then brought back with no explanation. The OpISIS page being taken offline just hours before the massacre in Paris began is extremely strange.
