@@ -1835,7 +1835,7 @@ Right. People have had. In fact, a visionary had me run their name in the code, 
 You are now speaking to the people in New York City, along with the rest of the known world here. But surely the people in New York City have been through a lot. What is ahead for the people in New York?
 
 [01:30:21] Kathleen Keating:  
-Much rougher times, and without the help and with prayer, it's going to get really rough. And I'm sad to say that Father Martin talked about it for a long time, and I haven't been able to find anything that would change my mind that something horrible is going to keep happening to New York until it's finally decimated. I do believe, though, with all my heart and with all of my research, that we can stop it. We can pray. We can just stop it, if we would only do that.
+Much rougher times, and without the help and with prayer, it's going to get really rough. And I'm sad to say that. Father Martin talked about it for a long time, and I haven't been able to find anything that would change my mind that something horrible is going to keep happening to New York until it's finally decimated. I do believe, though, with all my heart and with all of my research, that we can stop it. We can pray. We can just stop it, if we would only do that.
 
 [01:31:00] Art Bell:  
 Do you think that so much is available in the Bible code, meaning so many people's names and so much information, almost all information? Perhaps if you knew how to look for it, would be in there, Book of Knowledge. That was the whole intent, the whole time that the Bible, as it's literally written, is one thing to be studied, revered, and prayed about, perhaps. But that the rest of all the knowledge would seem to be in that code in the Bible. I mean,
