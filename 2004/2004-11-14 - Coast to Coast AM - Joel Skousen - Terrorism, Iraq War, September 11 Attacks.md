@@ -751,7 +751,7 @@ I don't either. I certainly don't either. The Cold War is over. The Russians are
 Well, that's the problem: is that my information indicates the Russians are still the worst proliferators of weapons of mass destruction. They are the most voluminous builders of weapons of mass destruction as we speak, and yet we make mountains out of molehills about Iraq. Russia and China, in my estimation, are the real axis of evil.
 
 [00:58:10] Art Bell:  
-Iran, Russia, and China.
+Iran, Russia, and China?
 
 [00:58:12] Joel Skousen:  
 Well, Iran is a surrogate of both Russia and China.

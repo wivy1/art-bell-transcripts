@@ -860,7 +860,7 @@ Okay.
 And that bullet goes through that suspect and three other civilians. His intent can't be transferred. In other words, he's not liable for those people because he acted in good faith in the scope of his duties. Because once he takes action, even off duty, he becomes on duty.
 
 [01:32:12] Art Bell:  
-The city would not be liable civilly.
+The city would not be liable civilly?
 
 [01:32:15] Mark Fuhrman:  
 Oh maybe civilly, but we're talking criminal.
