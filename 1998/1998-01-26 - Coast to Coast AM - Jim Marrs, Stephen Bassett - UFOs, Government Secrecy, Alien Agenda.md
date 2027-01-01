@@ -1013,13 +1013,13 @@ It's in my book, Alien Agenda. Yes, sir. I got a little section called JFK, Mari
 So he knew a lot.
 
 [01:47:15] Jim Marrs:  
-He knew a lot. I also quote in there a man by the name of Bill Holden, who was a steward aboard Air Force One, and he quotes Kennedy as saying, "In the summer of 1963, they were in Europe. You know, remember when he made his trip over there and made the famous 'Ich bin ein Berliner' speech?
+He knew a lot. I also quote in there a man by the name of Bill Holden, who was a steward aboard Air Force One, and he quotes Kennedy as saying- In the summer of 1963, they were in Europe. You know, remember when he made his trip over there and made the famous 'Ich bin ein Berliner' speech?
 
 [01:47:35] Art Bell:  
 Of course.
 
 [01:47:36] Jim Marrs:  
-And they said there was a UFO conference taking place in Bonn, Germany, and so there was something about it in the newspapers. And he said Kennedy was pretty approachable, and he said, 'Mr. President,' he said, 'Yeah, what do you think about UFOs?' Something to that effect. And he said Kennedy got serious, thought a minute, and said, and this was his quote, and this is intriguing to me, and I'm sure it will be to you. Kennedy said, 'I would like to tell the people about the alien situation, but my hands are tied.'"
+And they said there was a UFO conference taking place in Bonn, Germany, and so there was something about it in the newspapers. And he said Kennedy was pretty approachable, and he said, 'Mr. President,' he said, 'Yeah, what do you think about UFOs?' Something to that effect. And he said Kennedy got serious, thought a minute, and said, and this was his quote, and this is intriguing to me, and I'm sure it will be to you. He said Kennedy said, "I would like to tell the people about the alien situation, but my hands are tied."
 
 [01:48:06] Art Bell:  
 Let me tell you a little story about Jimmy Carter. I had a call from you know just a regular listener, Jim, who said that he went to a book signing of Jimmy Carter's, and of course, Jimmy Carter, in his campaign, had said that he would reveal what he could find out about UFOs if he got into office. Right. Well, this fellow went up to Jimmy Carter, who was keeping his head down, you know the way you are at a book signing, just signing one after another, and managed to capture his eye attention and asked Jimmy Carter, "Mr. President, what can you tell us about UFOs now that you're actually out of office?" And the president looked up with actually a tear in his eye and made no comment at all, but was obviously very moved and knew something.
