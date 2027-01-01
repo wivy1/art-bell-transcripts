@@ -1646,7 +1646,7 @@ Yeah, and I.
 There goes my Marconi Award again.
 
 [01:27:49] Harold Ort:  
-Yeah, you were right. You were right. You know, and I and it's so very it's sad because it just it's that big business again. You know, and again, you a lot of folks, a lot of my readers would love to operate legally, of course, their own LPFM station. Roger Skinner, a friend of mine, was doing articles on it. He was at the forefront. He had one of the first petitions in on it with Uncle.
+Yeah, you were right. You were right. You know, and I and it's so very it's sad because it just it's that big business again. You know, and again, you a lot of folks, a lot of my readers would love to operate legally, of course, their own LPFM station. Rodger Skinner, a friend of mine, was doing articles on it. He was at the forefront. He had one of the first petitions in on it with Uncle.
 
 [01:28:13] Art Bell:  
 You know, I honestly believe that legit broadcasters could have lived with that.

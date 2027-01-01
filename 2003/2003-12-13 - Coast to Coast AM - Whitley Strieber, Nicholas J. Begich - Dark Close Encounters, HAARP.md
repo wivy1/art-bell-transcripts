@@ -1571,7 +1571,7 @@ To talk with Art Bell. Call the Wildcard Line at area code 775-727-1295. The fir
 This really something to think about, isn't it? That they could be affecting our entire environment with scientific experiments and even weapons that we don't even begin to understand. But maybe Tesla did. From the high desert, coast to coast, underway once again with Dr. Nick Begich. In a moment. You know, if you can affect people's behavior, then here's a really good question for well, kind of a politician, Dr. Begich. Do you suppose that something like HAARP, if sufficiently developed, could be used to influence the outcome of a national election?
 
 [02:32:19] Nick Begich:  
-Great question. In fact, if you go back to a book called Between Two Ages, written by Zbigniew Brzezinski in the early 1970s, when he was at Columbia University before he became National Security Advisor to President Jimmy Carter, in that book, I think it's around page 55 or 56, you'll see a quote, which is a quote from J.F. Gordon McDonald about electronically stroking the ionosphere to modify the behavior of people over large geographic areas.
+Great question. In fact, if you go back to a book called Between Two Ages, written by Zbigniew Brzezinski in the early 1970s, when he was at Columbia University before he became National Security Advisor to President Jimmy Carter, in that book, I think it's around page 55 or 56, you'll see a quote, which is a quote from J.F. Gordon MacDonald about electronically stroking the ionosphere to modify the behavior of people over large geographic areas.
 
 [02:32:48] Art Bell:  
 Yes.

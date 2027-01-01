@@ -558,13 +558,13 @@ Well, with my experience in working with many of the top nuclear scientists in t
 Right,
 
 [00:48:54] David B. Sereda:  
-And that was my job. So after tracking down the man, Martin Stubbs, who started all this stuff, and-
+And that was my job. So after tracking down the man, Martyn Stubbs, who started all this stuff, and-
 
 [00:49:02] Art Bell:  
-Who was Martin Stubbs?
+Who was Martyn Stubbs?
 
 [00:49:03] David B. Sereda:  
-Martin Stubbs is a program manager of a cable TV station in Vancouver, Canada, who was recording over 400 hours of live broadcasts of NASA space shuttle missions.
+Martyn Stubbs is a program manager of a cable TV station in Vancouver, Canada, who was recording over 400 hours of live broadcasts of NASA space shuttle missions.
 
 [00:49:14] Art Bell:  
 Oh, and the NASA Select Channel, probably.
@@ -582,7 +582,7 @@ And he had access to a huge you know a huge-
 Library, I guess. Yeah,
 
 [00:49:25] David B. Sereda:  
-Library of footage that he actually downloaded with you know with the satellite at the station and phenomenal, a phenomenal collection. And finally, after talking to Martin Stubbs, he wasn't so open to me right away. He was a little worried that I might be, you know, a man in black or someone working in Department of Defense who was spying on him. He wasn't just, you know, here's the footage and glad to meet you. I had to really talk to him, and Mike did too. And it was a lot of hard work. And Martin finally opened up to us when he realized our intentions were the same as his to investigate a potential UFO phenomenon. And so finally, Martin gave us the tape, and I started. I decided to start my investigation at NASA by talking to the head of astrochemistry, Dr. Joseph Nuth III. And what I ended up doing was starting a game called Process Elimination. We would look at the footage on the video and basically go through every known phenomenon in the solar system and find out if we could eliminate the phenomenon or if it would survive the investigation and become classified as unidentified.
+Library of footage that he actually downloaded with you know with the satellite at the station and phenomenal, a phenomenal collection. And finally, after talking to Martyn Stubbs, he wasn't so open to me right away. He was a little worried that I might be, you know, a man in black or someone working in Department of Defense who was spying on him. He wasn't just, you know, here's the footage and glad to meet you. I had to really talk to him, and Mike did too. And it was a lot of hard work. And Martyn finally opened up to us when he realized our intentions were the same as his to investigate a potential UFO phenomenon. And so finally, Martyn gave us the tape, and I started. I decided to start my investigation at NASA by talking to the head of astrochemistry, Dr. Joseph Nuth III. And what I ended up doing was starting a game called Process Elimination. We would look at the footage on the video and basically go through every known phenomenon in the solar system and find out if we could eliminate the phenomenon or if it would survive the investigation and become classified as unidentified.
 
 [00:50:33] Art Bell:  
 Mm-hmm.
@@ -786,7 +786,7 @@ Has a ring shape around that black hole, and has what the woman who videotaped i
 I see it.
 
 [01:06:24] David B. Sereda:  
-And she actually described later that she saw lights flashing inside of that bite, and that the also that the disc that she saw was pulsing. Now the UFO that passed on the tether on STS-75 was pulsing. It is round, mostly light, has a black hole in the center, and it was when I freeze framed the pulses on a very good VCR in a large TV screen with an extremely good quality copy of the tether directly from Martin Stubbs. I got three distinct phases in this pulse. One, the first phase is a spiraling wave radiating out from the center of the hole, which looks like a perfect spiral. The second phase is a ring shape around the nucleus, and this is happening very fast. So if you saw it actually going by, it would look like a ring around the black hole in the center, which is identical to the UFO in England, and also that the tether UFO has a square notch cut out of the side.
+And she actually described later that she saw lights flashing inside of that bite, and that the also that the disc that she saw was pulsing. Now the UFO that passed on the tether on STS-75 was pulsing. It is round, mostly light, has a black hole in the center, and it was when I freeze framed the pulses on a very good VCR in a large TV screen with an extremely good quality copy of the tether directly from Martyn Stubbs. I got three distinct phases in this pulse. One, the first phase is a spiraling wave radiating out from the center of the hole, which looks like a perfect spiral. The second phase is a ring shape around the nucleus, and this is happening very fast. So if you saw it actually going by, it would look like a ring around the black hole in the center, which is identical to the UFO in England, and also that the tether UFO has a square notch cut out of the side.
 
 [01:07:22] Art Bell:  
 I'll give you that. I think this is identical to the one in England. Very, very.
@@ -1052,7 +1052,7 @@ Exactly.
 I think I've got it.
 
 [01:29:11] David B. Sereda:  
-They wanted a controlled experiment. Once that public perception had gotten out from Jack Kasher's STS-48, they were worried, and Jack Kasher just had a little ball of something that zipped out into space, and the Martin Stubbs collection has footage making high speed 45-degree turns. There are some footage of an... I have footage of an object moving over the curvature of the Earth and disappearing on the horizon, confirming it couldn't be dust near the camera lens because of disappearing on the horizon and moving over the curvature. And this one little ball, which I don't know if you've seen this footage, moves over a conservative 1,000 miles of Earth space distance in four seconds, and when you do some math on that, that comes to 0.88 million miles per hour. A meteorites and shooting stars top at about 45,000 miles an hour.
+They wanted a controlled experiment. Once that public perception had gotten out from Jack Kasher's STS-48, they were worried, and Jack Kasher just had a little ball of something that zipped out into space, and the Martyn Stubbs collection has footage making high speed 45-degree turns. There are some footage of an... I have footage of an object moving over the curvature of the Earth and disappearing on the horizon, confirming it couldn't be dust near the camera lens because of disappearing on the horizon and moving over the curvature. And this one little ball, which I don't know if you've seen this footage, moves over a conservative 1,000 miles of Earth space distance in four seconds, and when you do some math on that, that comes to 0.88 million miles per hour. A meteorites and shooting stars top at about 45,000 miles an hour.
 
 [01:30:02] Art Bell:  
 Right.
