@@ -3211,17 +3211,17 @@ Now, can you throttle that, or is it just basically one force?
 [03:20:31] David Adair:  
 Sounds like a mechanic to me. Yes, you can, and the way you do that is the way you increase, decrease speed of a rocket engine is by opening, closing an orifice called specific impulse. In this particular case, in the liquid fuel configurations, even the solid propellants, they can do that by a mechanical device called a jetavator, where they can. It works like an iris of a camera. In this particular case, I used a plasma charge beam, an ion beam that opened the field up at the end, and by dilating that thing, I can increase or decrease, or if you say throttle, the engine.
 
-[03:21:12] Art Bell:  
-Okay, so you're just basically you're changing the shape of the magnetic cone at the end.
+[03:21:12] Caller 17 (Wade):  
+Okay, so you're just basically you're changing the shape of the magnetic cone at the end. Right?
 
 [03:21:17] David Adair:  
-Damn, what smart toys you got, Art. Yeah.
+Damn, what smart callers you got, Art. Yeah.
 
 [03:21:20] Art Bell:  
 All right.
 
 [03:21:21] David Adair:  
-God, can we?
+God, I can't believe it.
 
 [03:21:23] Caller 17 (Wade):  
 Well, thank you, Art.

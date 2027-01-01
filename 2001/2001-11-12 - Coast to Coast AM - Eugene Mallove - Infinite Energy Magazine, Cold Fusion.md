@@ -1548,12 +1548,18 @@ You see, and by listening to you, I could see it's real. Now, one or two questio
 Well, thank you, Michael, for praising...
 
 [02:34:54] Caller 20 (Mike):  
-And it is it's it makes me very excited, and I just hope that we as soon as we can get these things running, it's better for us in any form or shape we can imagine. Now, my question is: companies like Japan and Israel and China, these countries really they need energy. They definitely need energy. So I'm just curious why these people do not. Means they should be working on this. Ideal.
+And it is it's it makes me very excited, and I just hope that we as soon as we can get these things running, it's better for us in any form or shape we can imagine. Now, my question is: companies like Japan and Israel and China, these countries really they need energy.
+
+[02:35:18] Eugene Mallove:  
+They desperately need energy.
+
+[02:35:20] Caller 20 (Mike):  
+So I'm just curious why these people do not- means they should be working on this idea.
 
 [02:35:30] Eugene Mallove:  
 And let me say this. First of all, Japan is working on it. They're not putting as much money into it as they should be, but they definitely have companies like Mitsubishi. We've had some of their work featured in our magazine. Mitsubishi Heavy Industries, their Advanced Technology Laboratory, is working on it. Many of the university professors have funds that they can use to work on it. Honda is working on it, So they are working on it now in China. Doctor X Z Lee, who's on our sort of advisory board of our magazine, he's a physicist at Tsinghua University in Beijing. He has organized the ninth international cold fusion conference, which is going to occur in May.
 
-And I'm sure the Chinese officials and the Chinese scientists, both in and not so in the cold fusion field, will be there listening. Let's talk about Israel. Israel has several scientists in various universities who do subscribe to our magazine, Infinite Energy. I don't know exactly what they're doing. Another very interesting Israel connection, I would say, is with ether energy. In other words, there was a time when Mr. Uri Soudak, who used to be the chief technology officer of Israel Aircraft Industries, he recommended to Israel Aircraft Industries that they further investigate the work of the Canadian group that I referred to earlier, Paulo and Alexander Correa.
+And I'm sure the Chinese officials and the Chinese scientists, both in and not so in the cold fusion field, will be there listening. Let's talk about Israel. Israel has several scientists in various universities who do subscribe to our magazine, Infinite Energy. I don't know exactly what they're doing. Another very interesting Israel connection, I would say, is with ether energy. In other words, there was a time when Mr. Uri Soudak, who used to be the chief technology officer of Israel Aircraft Industries, he recommended to Israel Aircraft Industries that they further investigate the work of the Canadian group that I referred to earlier, Paulo and Alexandra Correa.
 
 And if you read his letter of support on their website, aetherometry.com, that's A E T H E R O M E T R Y, you will see that he advised them to take it seriously. They didn't. They preferred, at the time, early '90s, I believe it was, to put their resources elsewhere. Of all countries that should have taken this very seriously, it wasn't a government policy issue. It was simply a bureaucratic mistake that they preferred to put their money in research in another area. And so, Mr. Soudak left Israel Aircraft Industries for that and other reasons. Now finds himself in the United States, and he is working with the Correas to see how this technology might go forward.
 

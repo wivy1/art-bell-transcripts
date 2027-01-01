@@ -561,7 +561,7 @@ Did you? Was you?
 Yes, I worked. I worked for. Well, I was there originally in the Air Force.
 
 [01:09:46] Caller 12 (Jeff):  
-Oh,
+Oh, at Kadena?
 
 [01:09:46] Art Bell:  
 At Kadena Air Force Base, yes. And then I turned right around, went back to Okinawa, and went to work for KSBK, which was in Naha, Okinawa. You remember KSBK?

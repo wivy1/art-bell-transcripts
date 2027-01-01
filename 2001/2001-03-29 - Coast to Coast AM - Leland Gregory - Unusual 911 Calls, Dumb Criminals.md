@@ -875,7 +875,7 @@ But if you listen to it over and over again, you can hear him say, "I'm a victim
 All right. We've got so many to go through. Here we go.
 
 [00:34:12] Unknown Speaker 10 (recording):  
-Hi. Can I help you?
+911, can I help you?
 
 [00:34:13] Unknown Speaker 11 (recording):  
 I hope so. This is the third night in a row we've had to report the crime of disturbing the peace against the same person at the same address. It's one-

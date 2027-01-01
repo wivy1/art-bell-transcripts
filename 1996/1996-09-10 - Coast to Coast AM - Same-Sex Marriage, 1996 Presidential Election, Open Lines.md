@@ -1657,13 +1657,13 @@ Yes, sir. You got a real tough issue here.
 I know.
 
 [02:12:40] Caller 21:  
-I was born Catholic, and now my oldest thirteen kids.
+I was born Catholic, and I'm the oldest of thirteen kids.
 
 [02:12:46] Art Bell:  
 You've got thirteen kids.
 
 [02:12:47] Caller 21:  
-No, I'm the oldest of.
+No, I'm the oldest of thirteen.
 
 [02:12:48] Art Bell:  
 Oh, you're the oldest of thirteen. All right. Well, then you know better than to have thirteen kids.

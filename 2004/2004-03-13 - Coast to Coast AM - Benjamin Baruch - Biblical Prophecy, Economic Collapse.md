@@ -2039,10 +2039,19 @@ In the mid-1990s, we began to change the way we calculated our economic data for
 From 2002, the first quarter, until third quarter of 2003, the official data for computer production in this country showed an increase of $128 billion, or roughly 49, 50% increase. This number went into our GDP and our national productivity and our national income data. The vast majority of that $128 billion, the true increase in real dollars was only $16 billion. The imaginary increase was $112 billion, and that's because, Art, the computers were faster. Therefore, even though we only sold $12 billion more in computers, because the computers are faster, we're going to count it as $128 billion. Well, that so-called gimmickry is going into all of our economic data.
 
 [02:00:10] Art Bell:  
-I think most people believe that our government feeds us a bunch of absolute trash when it comes to statistics, like unemployment doesn't include those who have just you know been unemployed so long that they gave up. They gave up and there are no jobs.
+I think most people believe that our government feeds us a bunch of absolute trash when it comes to statistics, like unemployment doesn't include those who have just you know been unemployed so long they just-
+
+[02:00:21] Benjamin Baruch:  
+People that gave up.
+
+[02:00:22] Art Bell:  
+They gave up and went-
+
+[02:00:23] Benjamin Baruch:  
+'Cause there are no jobs.
 
 [02:00:23] Art Bell:  
-Hell with this, I'm never going to get a job. I'll stay home.
+"Hell with this, I'm never going to get a job. I'll stay home."
 
 [02:00:26] Benjamin Baruch:  
 Right. That means you're no longer unemployed. Congratulations.
