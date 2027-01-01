@@ -633,7 +633,7 @@ It's extraordinary. I mean, it's a complete failure by the regulators. I mean, c
 Well, it seems now as though the market is moving not as it normally does. You know, whether a business, the earnings of a business, one way or the other. Now the market seems to be moving on whatever Washington says today.
 
 [01:18:34] Michael J. Panzner:  
-Yeah, I don't exactly say that. Call that a vote of confidence. Let's put it that way. But again, here another example of sort of unintended consequence because everybody becomes so dependent, they can't think about getting you know past it, and I think that's an issue to be addressed.
+Yeah, I don't exactly say that - call that a vote of confidence. Let's put it that way. But again, here another example of sort of unintended consequence because everybody becomes so dependent, they can't think about getting you know past it, and I think that's an issue to be addressed.
 
 [01:18:51] Art Bell:  
 Okay, and address it we will. We'll talk about that, and we'll talk about when we come back the bailouts. The just about every weekend for a while it was a new bank or a new business or whatever bailouts, bailouts, bailouts. How in the world we got from a time when President Ronald Reagan turned and said, "Mr. Gorbachev, tear down that wall," and we ruled the world to this day, when not only do we just barely rule the world, if at all, any more. But the future looks as though, well, the future doesn't look very bright at the moment, and our financial system appears to be in collapse. My guest is Michael J. Panzner. He's written a book called "When Giants Fall." Guess who the giant is? We'll be right back.

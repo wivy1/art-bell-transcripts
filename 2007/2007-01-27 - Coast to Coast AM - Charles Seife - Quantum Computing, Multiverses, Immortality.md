@@ -498,10 +498,10 @@ Yeah.
 As- it- a lot of scientists are just completely rejected outright. But the idea is that even though we're not able to send messages back and forth, we're able to tap the resource. So we can use it as a resource, but we cannot kind of send messages.
 
 [00:58:19] Art Bell:  
-So for example, we could make an inquiry about the conditions inside a black hole, and we might get an answer, but we wouldn't know where it came from.
+So for example, we could make an inquiry about the conditions inside a black hole, and we might get an answer, but we wouldn't know where it came from?
 
 [00:58:31] Charles Seife:  
-We wouldn't know. We would have an answer, but we wouldn't know it's the right one. Perhaps, and that's even more complicated.
+We wouldn't know - we would have an answer, but we wouldn't know it's the right one, perhaps. And that's even more complicated.
 
 [00:58:38] Art Bell:  
 It is. All right. All right. Charles Seife, stand by. A lot of ground to cover. He's quite a guy. Charles Seife. I'm Art Bell from the High Desert. Charles Seife thinks information virtually does not die. It may scatter. It may do a lot of things, but it doesn't die. He thinks it virtually turns biology on its head. That it's all about information, and the only way that information actually could be destroyed would be to encounter a black hole that would, I guess, take information the way it takes light and simply absorb it. In a moment, much more from Charles Seife.
