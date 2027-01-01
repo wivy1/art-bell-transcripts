@@ -718,7 +718,7 @@ I don't know. But it was pretty big. Wait a minute. What that was. Yeah, a bunch
 Really strange.
 
 [00:36:27] Jack Bushong (recording):  
-Yeah. If I can find the right overlay. Shoot. It's moving. I can see it moving, and it's just moved about, um, well, let me, uh, get the range. It looks like it's around 82 kilometers from me. It puts it down about, yeah, right down at the, right down near South Haven.
+Yeah. If I can find the right overlay, I can tell you exactly where I'm seeing it. I can't find it. Shoot. It's moving. I can see it moving, and it's just moved about, um, well, let me, uh, get the range. It looks like it's around 82 kilometers from me. It puts it down about, yeah, right down at the, right down near South Haven.
 
 [00:37:22] Unknown Speaker 4 (recording):  
 Okay, this would be north of that, and right at the Allegan-Ottawa County line.
