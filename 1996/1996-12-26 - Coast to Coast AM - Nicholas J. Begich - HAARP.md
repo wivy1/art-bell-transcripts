@@ -983,7 +983,7 @@ Yeah, this is Jim from Fort Myers, Florida.
 Hi, Jim.
 
 [02:16:16] Caller 7 (Jim):  
-I have a question. I was the other day actually. I was looking through in this computer system, and I was talking about high frequencies before, and it said something about it was a 24.5862 gigahertz, and I was wondering if that had anything to do with the HAARP thing.
+I have a question. I was the other day actually. I was looking through in this computer system, and I heard you talking about high frequencies before, and it said something about it was a 24.5862 gigahertz, and I was wondering if that had anything to do with the HAARP thing.
 
 [02:16:32] Nicholas J. Begich:  
 Their primary broadcast frequency is 2.8 to 10 megahertz, but the actual range of frequency they can affect, either with primary or secondary frequencies created with the system, run from ultra-low frequency to visible light, which is a really broad chunk of spectrum. And that that came out of a 1995 executive summary prepared for the Congress by the HAARP planners out of one of the Maryland universities. I can't remember the name.

@@ -98,8 +98,8 @@ Well, I've had an event. I tell them. One of them has their arms over me, crissc
 [00:19:07] George Noory:  
 Do you go voluntarily, or does he slide you in with his tentacles?
 
-[00:19:11] Caller 1:  
-At this point, no. I'm voluntarily. Even though my lower legs are restrained, I'm still free. I start to feel empowered.
+[00:19:09] Caller 1:  
+I go voluntarily. At this point, no. I'm voluntarily. Even though my lower legs are restrained, I'm still free. I start to feel empowered.
 
 [00:19:20] George Noory:  
 Sounds more like a nightmare, doesn't it?

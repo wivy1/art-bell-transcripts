@@ -1169,16 +1169,10 @@ Well, there, I suppose there is. I suppose.
 Yeah, there is. No, there is. Especially on something like this. I mean
 
 [01:30:54] Scott Stevens:  
-You know what's encouraging, Art, is that people are the ones emailing their local weathermen. They're the ones trying to get us to pay attention, and they're not. They're not, and that has to change. They need to realize it. Okay, something isn't amiss, or something is amiss. I'm not as accurate as I'd like to be. Storms are not behaving. We're getting additional lift, or we're getting three tornadoes out of one storm. That we're having, you know, extra strong this, or too many those, or the drought is not right, or you know, clouds are moving the wrong direction. The wind field is not matching with cloud movement. There are so many things that are signs that are red flags.
+You know what's encouraging, Art, is that people are the ones emailing their local weathermen. They're the ones trying to get us to pay attention, and they're not. They're not, and that has to change. They need to realize it. Okay, something isn't amiss, or something is amiss. I'm not as accurate as I'd like to be. Storms are not behaving. We're getting additional lift, or we're getting three tornadoes out of one storm. That we're having, you know, extra strong this, or too many those, or the drought is not right, or you know, clouds are moving the wrong direction. The wind field is not matching with cloud movement. There are so many things that are signs that are red flags that should have these people's attention.
 
 [01:31:39] Art Bell:  
-Okay, let's talk about those a little bit.
-
-[01:31:41] Scott Stevens:  
-Fine.
-
-[01:31:41] Art Bell:  
-Let's talk about them a little bit. Clouds, you said, for example, that do not move with the wind patterns. Now that seems impossible.
+Okay, let's talk about those a little bit. Fine. Let's talk about them a little bit. Clouds, you said, for example, that do not move with the wind patterns. Now that seems impossible.
 
 [01:31:49] Scott Stevens:  
 It put up time lapse. Put up time lapse and take. You could do. You could verify it two ways. We call it a VAD profile. You take the Doppler radar that scans the sky in the area and it'll give you wind movements as it detects particles, we moisture or birds or dust or something reflective in the atmosphere, and then you can get a good idea of which direction the winds are moving over a certain period of time. Put a camera up and look at the same area and watch the clouds grow.

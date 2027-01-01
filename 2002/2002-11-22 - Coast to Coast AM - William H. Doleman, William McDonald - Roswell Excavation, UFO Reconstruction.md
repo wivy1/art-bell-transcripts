@@ -2000,7 +2000,7 @@ You better believe it. I've got it all in my timeline. It's all there.
 Can you tell the audience what happened in Russia as much as you know of it?
 
 [02:22:04] William McDonald:  
-It's the same thing that happened at Malmstrom Air Force Base, and what happened at Loring Air Force Base, and there was another Air Force Base also that this happened to in the United States in the 1960s and in the 1970s. Kapustin Yar, it happened in both 1986 and in 1989, which incidentally is at the exact same time that we had these vast UFO sightings over Belgium. And Belgium is another subject for another night.
+It's the same thing that happened at Malmstrom Air Force Base, and what happened at Loring Air Force Base, and there was another Air Force Base also that this happened to in the United States in the 1960s and in the 1970s. Kapustin Yar, it happened in both 1986 and in 1989, which incidentally is at the exact same time that we had these vast UFO sightings over Belgium. And Belgium is another subject for another night, 'cause I've got a case-
 
 [02:22:28] Art Bell:  
 Oh yeah, indeed. But what did happen in Russia exactly?

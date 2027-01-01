@@ -2117,7 +2117,7 @@ They're moving in a formation that looks like Big Dipper, but there's one after 
 At what apparent speed?
 
 [02:02:40] Caller 1 (Thomas):  
-Let's see. They're crossing from about from our northern view to our southern view about of about seven minutes. So more.
+Let's see. They're crossing from about from our northern view to our southern view about of about seven minutes. So, more or less.
 
 [02:02:51] Art Bell:  
 So they're moving south then.

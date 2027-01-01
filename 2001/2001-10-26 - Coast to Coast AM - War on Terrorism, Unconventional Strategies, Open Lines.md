@@ -3028,7 +3028,13 @@ And all you need: turbine generators, fuel supply, oscillator, and power amplifi
 Yes.
 
 [02:08:57] Caller 39:  
-The oscillator is tuned in at about 57 cycles, 56 to 57 cycles. A real irritating. The human body resonates at that frequency.
+The oscillator is tuned in at about 57 cycles, 56 to 57 cycles.
+
+[02:09:05] Art Bell:  
+A real irritating frequency.
+
+[02:09:07] Caller 39:  
+The human body resonates at that frequency.
 
 [02:09:10] Art Bell:  
 Yes.

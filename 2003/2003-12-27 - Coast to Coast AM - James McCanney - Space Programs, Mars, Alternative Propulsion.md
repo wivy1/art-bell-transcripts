@@ -1100,7 +1100,7 @@ That's to spread the effect of this rapidly changing voltage out to a broad area
 All right. I also see just below the top what appear to be. I can. I think I can make out two parts of two very large coils just below the tower.
 
 [01:21:11] James McCanney:  
-Right, and that is the top end of the transformer. Now, what this does is it takes a tremendous amount of power once this thing gets going. So you are oscillating a voltage, let's say, to a quarter million volts plus and a quarter million volts minus 40 times a second.
+Right, and that is the top end of the transformer. Now, what this does is it takes a tremendous amount of power once this thing gets going. So you are oscillating a voltage, let's say, to a quarter million volts plus and a quarter million volts minus, 40 times a second.
 
 [01:21:34] Art Bell:  
 Right.

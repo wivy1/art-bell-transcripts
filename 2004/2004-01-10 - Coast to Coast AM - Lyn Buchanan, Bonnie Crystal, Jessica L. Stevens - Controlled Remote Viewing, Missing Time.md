@@ -2033,7 +2033,7 @@ I don't believe it is. I think that was more of a natural thing, but we haven't 
 Well, I mean, it's such a the atmosphere was virtually stripped away. The water, such as it was above the planet, if it's there, it's still there, it's below the planet, or whatever. I mean, that's extremely radical, and there's no large life walking around anymore, so something pretty traumatic had to have happened, I guess.
 
 [02:07:34] Lyn Buchanan:  
-It could have been the same thing that happened, you know, when they think the planet Venus is what stopped the Earth's rotation that one day in biblical history, and that may have stripped an atmosphere away. I don't think there's a way to know scientifically.
+It could have been the same thing that happened, you know, when they think the planet Venus is what stopped the Earth's rotation that one day in biblical history, and that may have stripped an atmosphere away. I don't think there's a way to know scientifically through remote viewing.
 
 [02:07:55] Art Bell:  
 How do you feel about the Bible and then what you have remote viewed in the past? Have you ever tried to verify through remote viewing anything that the Bible tells us happened?
