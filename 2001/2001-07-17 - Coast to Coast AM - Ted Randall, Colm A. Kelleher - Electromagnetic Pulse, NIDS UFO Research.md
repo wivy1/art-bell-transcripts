@@ -1860,7 +1860,7 @@ All right, thank you, and take care. Program. Thank you. All right, I'm going to
 Wanna take a ride? This is Coast to Coast AM with Art Bell.
 
 [02:32:48] Art Bell:  
-So, what do you think? Can Russian satellites monitor what we think? That's what they're claiming. If prompted, they're claiming they can actually read our minds from satellite. All right, Leonid, read this. Yeah, and your mother too. All right, back into the nighttime with all of you and open lines. Anything you want to talk about is absolutely fair game. Let's go west of the Rockies. You're on the air. Good morning.
+So, what do you think? Can Russian satellites monitor what we think? That's what they're claiming. In Pravda, they're claiming they can actually read our minds from satellite. All right, Leonid, read this. Yeah, and your mother too. All right, back into the nighttime with all of you and open lines. Anything you want to talk about is absolutely fair game. Let's go west of the Rockies. You're on the air. Good morning.
 
 [02:33:17] Caller 7:  
 Hello.

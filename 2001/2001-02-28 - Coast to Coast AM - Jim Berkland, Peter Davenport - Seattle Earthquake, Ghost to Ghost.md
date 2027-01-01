@@ -26,7 +26,7 @@ They're talking 1 billion, and I could believe it.
 $1 billion.
 
 [00:02:26] Jim Berkland:  
-Yeah, and as you remember, they said there were only a few injured. Now it's up to 250 injured and one death. A lot more facts will come out as people see them.
+Yeah, and as you remember, they said there were only a few injured. Now it's up to 250 injured and one death. A lot more facts will come out if people see them.
 
 [00:02:35] Art Bell:  
 Why was this so damaging?

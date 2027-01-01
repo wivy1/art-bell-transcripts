@@ -854,7 +854,7 @@ Okay, she was this blind woman. She predicted a bunch of things. Again, like I o
 All right, what did she predict?
 
 [01:21:30] Caller 6 (Stephen):  
-She predicted she was a little off in her years, like in her like time frame, but something she's apparently been right about. She predicted that Europe would be attacked by the Muslims or by rather Muslims, and they would attack it with chemical weapons, and Europe would be basically decimated. The United States would be mostly fine. Eventually, in like over the course of like eighty, like something like, I think in like 80 years, like after like that course of events, a revolution would start basically in France, and that would pretty much start the end of like the reign of the Muslims, like in Europe.
+She predicted- she was a little off in her years, like in her like time frame, but some things she's apparently been right about. She predicted that Europe would be attacked by the Muslims or by rather Muslims, and they would attack it with chemical weapons, and Europe would be basically decimated. The United States would be mostly fine. Eventually, in like over the course of like eighty, like something like, I think in like 80 years, like after like that course of events, a revolution would start basically in France, and that would pretty much start the end of like the reign of the Muslims, like in Europe.
 
 [01:22:08] Art Bell:  
 Okay.

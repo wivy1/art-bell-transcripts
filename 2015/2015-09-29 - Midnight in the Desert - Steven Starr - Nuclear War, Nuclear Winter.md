@@ -392,7 +392,7 @@ Right.
 All right, Professor, hold tight right there. We'll come back to my Ohio example if we can in a moment. Here I come again, Professor. I'm in Ohio And Pakistan decides to decapitate the other side, and so they get into a full-fledged war. I'm going to probably be able to survive if I'm a prepper. If I've got food, it's going to get cold, and I know that people who speak, people like you who speak in front of whoever it would be, don't even like to talk about nuclear exchanges that would be survivable because you don't want them at all, right?
 
 [00:47:51] Steven Starr:  
-Well, you know, there's a lot of truth in that. Yeah, part of it is because you know I have a habit of trying not to make predictions if I'm not, you know, it's scientific approach. For you don't say what you can't prove. But I think your description of what the post-war scenario is like is accurate. And I mean, I think it would be a nightmare. It would be really cold, and it wouldn't just be for a year. It would be like 10 years without summer. Almost, you know, it'd be colder than it's been in the last 1,000 years.
+Well, you know, there's a lot of truth in that. Yeah, part of it is because you know I have a habit of trying not to make predictions if I'm not, you know, it's scientific approach. For you don't say what you can't prove. But I think your description of what the post-war scenario is like is accurate. And I mean, I think it would be a nightmare. It would be really cold, and it wouldn't just be for a year. It would be like 10 years without summer, almost. You know, it'd be colder than it's been in the last 1,000 years.
 
 [00:48:22] Art Bell:  
 And now, this is only India and Pakistan, right?
