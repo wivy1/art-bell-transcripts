@@ -1697,13 +1697,16 @@ That's the question. Yes.
 Well, well, yes, yes, it would, because I mean, after all, look, look at the huge.
 
 [01:15:37] Art Bell:  
-It really goes right to the.
+It really goes right to the-
 
 [01:15:40] Caller 20 (Gary):  
-Look at the huge volunteer sector we have in this country.
+Volunteer- look at the huge volunteer sector we have in this country.
+
+[01:15:43] Art Bell:  
+It, it is certain-
 
 [01:15:43] Caller 20 (Gary):  
-It is certain. Unpaid work.
+Look at all the unpaid work.
 
 [01:15:44] Art Bell:  
 Yep.
@@ -2120,7 +2123,7 @@ Well, there was a trailer fire, I believe, in Canada. I heard about, and they, y
 Well, I think they did, didn't they, say that it was a meteorite.
 
 [01:35:42] Caller 24 (Kim):  
-Well, they questioned it. They, you know, the news that I saw, anyways, they said they couldn't prove that it was. But the way the trailer like burned.
+Well, they questioned it. They, you know, the news that I saw, anyways, they said they couldn't prove that it was. But the way the trailer like burned, I guess.
 
 [01:35:50] Art Bell:  
 Well, I'll tell you this. All I know is to be lying in a trailer and having a meteorite hit it
@@ -3150,7 +3153,19 @@ All right. Whenever folks have gotten close to UFOs and they notice that in the 
 Okay, mine did was not like skin, and mine I know for the state that the United States government have it. I landed mine in Montana near the Black Hills, and I've seen many of my kind be murdered by those who came and take my craft.
 
 [02:10:04] Art Bell:  
-But you are not responding to the question she asked about seamless construction of your craft.
+But you are not responding to the question she asked about-
+
+[02:10:06] Caller 34:  
+Well-
+
+[02:10:07] Art Bell:  
+The seamless-
+
+[02:10:07] Caller 34:  
+I-
+
+[02:10:08] Art Bell:  
+Construction of, of your craft.
 
 [02:10:11] Caller 34:  
 Well, my craft wasn't a skin, but it had no seam. It had just the entrance of the door, in which I travel in and out of.
@@ -3159,7 +3174,7 @@ Well, my craft wasn't a skin, but it had no seam. It had just the entrance of th
 All right, is this a product of nano?
 
 [02:10:23] Caller 34:  
-You couldn't have a seam because if you were to travel through time and space with a seam, it would cause an eruption.
+You couldn't have a seam because if you was to travel through time and space with a seam, it would cause an eruption.
 
 [02:10:27] Art Bell:  
 Mm-hmm.
@@ -3210,7 +3225,7 @@ I'm here waiting for the coming of God. That is the reason why I come here. The 
 Different reasons for different visitations, is that it?
 
 [02:11:53] Caller 34:  
-But I am in definite fear. For here upon this earth, I have five of my own children and two grandchildren. And I watch and I learn of them, and I wonder: should I tell them of who they is? And so I tell of my children what they are and who they be.
+But- but I am in definite fear. For here upon this earth, I have five of my own children and two grandchildren. And I watch and I learn of them, and I wonder: should I tell them of who they is? And so I tell of my children what they are and who they be. But I don't know.
 
 [02:12:09] Art Bell:  
 Well, I like that honesty. Thank you both, and we'll be right back.
@@ -3775,10 +3790,16 @@ Take care. I really would like to interview Anne Rice. Now, on the first-time ca
 Wow, Art. Hi. How you doing? It's like hitting the lotteries.
 
 [02:42:46] Art Bell:  
-Yeah.
+Yep.
 
 [02:42:46] Caller 42 (Bill):  
-Bill calling. Good morning, America. Gotta- it's been a long time since I talked to you. It's wonderful.
+Bill calling.
+
+[02:42:47] Art Bell:  
+Yes.
+
+[02:42:47] Caller 42 (Bill):  
+Good morning, America. Gotta- it's been a long time since I talked to you. It's wonderful.
 
 [02:42:52] Art Bell:  
 Well, I'm glad you're here. What's on your mind?

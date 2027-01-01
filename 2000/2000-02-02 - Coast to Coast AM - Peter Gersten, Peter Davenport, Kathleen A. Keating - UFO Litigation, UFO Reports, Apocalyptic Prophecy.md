@@ -295,13 +295,7 @@ This is a group, ABBA, that you know I love. There is news about ABBA tonight. Y
 By the way, for those of you wanting in the press, wanting to contact Peter Gersten, I know there's going to be a lot of press activity about this. I use that same number, but between nine and five, please. That same phone number to get hold of Peter Gersten: 480, 480-609-9120. During business hours, please. So we're just breaking the ice all over the place. Sorry for the pun, but that's it. Peter Gersten with his foot through the door in the courtroom against the feds versus the feds, and now Peter Davenport with the ice in Missouri. That, well, we don't know. That's just it. We don't know. We don't know what happened. Peter, there's more. I got a report and I said I should fax this to you, and you already knew about it. You were a step ahead of me, but it looked like an important report to me. Something about a triangle and a couple little girls. Do you know anything about that?
 
 [00:20:33] Peter Davenport:  
-Yeah,
-
-[00:20:33] Art Bell:  
-Yeah,
-
-[00:20:33] Peter Davenport:  
-Up in Canada, and in fact they made the news up there. Art, apparently, a somewhat serious-minded program or coverage, news coverage of these. I think it was two young girls.
+Yeah, yeah, up in Canada, and in fact they made the news up there. Art, apparently, a somewhat serious-minded program or coverage, news coverage of these. I think it was two young girls.
 
 [00:20:46] Art Bell:  
 Yes.
@@ -998,10 +992,10 @@ And one morning, my dog woke me up rather strangely, early, early, early in the 
 Right.
 
 [01:02:28] Kathleen A. Keating:  
-She couldn't bark. She froze with one leg up in the air, and she tried to move. You could tell she was trying to move, but she couldn't move. And this man, it was just. And
+She couldn't bark. She froze with one leg up in the air, and she tried to move. You could tell she was trying to move, but she couldn't move. And this man, it was just bizarre.
 
 [01:02:39] Art Bell:  
-You were you were behind her.
+And you were, you were behind her?
 
 [01:02:41] Kathleen A. Keating:  
 I was on the just had opened the door and saw the guy.
@@ -1073,10 +1067,10 @@ Fenced in backyard. So here's a guy on your property. He shouldn't be certainly 
 Not dressed like that. I mean that was an anomaly in itself.
 
 [01:04:15] Art Bell:  
-You know I've got you. And
+You know I've got you.
 
-[01:04:17] Kathleen A. Keating:  
-And I you know I keep a cross crucifix on the doors, and I stepped behind the door not not even thinking that it was there and I watched him and he watched me for a minute he walked back and forth.
+[01:04:16] Kathleen A. Keating:  
+And- and I, you know, I, I keep a cross crucifix on the doors, and I stepped behind the door not not even thinking that it was there and I watched him and he watched me for a minute he walked back and forth.
 
 [01:04:30] Art Bell:  
 Yeah.
@@ -1551,10 +1545,10 @@ Yeah, really. This guy was sent to seminary so that he would become a priest and
 The man talked about the changes in the church, taking the tabernacles out of the sacristy and moving them to a less known place, the destruction of the altar, is moving another altar in that looks more like a table, telling people they don't need to go to confession, they don't need the sacraments. That you know, God understands. And what they were doing, he and the communists that were involved in this, was to take the holiness and the reverence for God out, so that it was more like, do what you want to do. If you don't want to go to mass on Sunday, pick another day of the week. It's good to be out in the country on Sunday doing other things.
 
 [01:30:45] Art Bell:  
-Know, Father Martin feared he might be killed.
+You know, Father Martin feared he might be killed.
 
 [01:30:47] Kathleen A. Keating:  
-Yes. Did you know that it has been said that he said one of his last words was that he was pushed when he was dying in the hospital?
+Yes. Did you know that it has been said that he said one of his last words was that he was pushed when he was dying in the hospital? He, he-
 
 [01:30:59] Art Bell:  
 No, ma'am, I had not heard that.
@@ -1640,7 +1634,7 @@ A time when every soul will be shown exactly how they have offended God and to w
 Mm-hmm.
 
 [01:34:36] Art Bell:  
-That is that consistent with what you have heard with regard to warnings of this?
+Is that, is that consistent with what you have heard with regard to warnings of this?
 
 [01:34:41] Kathleen A. Keating:  
 It's exactly correct. In fact, that's you took the words right out of my mouth. This warning that was told to the girls at Garabandal that would come upon us, which is due any time now, is going to be a time that's not just a spiritual awakening. It's been said through prophecy that we will see God as God will see, we will see how God sees us, which may not be a very pretty picture. We will see all of our sins, and we will know during the warning if we were to die at that instant whether we'd go to heaven or hell. We would see the reward for our life.
@@ -1727,7 +1721,19 @@ That's right.
 Yeah, the earthquake is closer, and that's going to be the same thing. And the main thing that we need to do, and the comet is going to be approaching at the same time. And this is and before.
 
 [01:39:01] Art Bell:  
-Well, I'll tell you, I, you know, that's very clear. I mean, if small animals en masse began began to disappear, if a cross appeared in the sky to the entire world, it would definitely have my attention. It would. It would have everybody's attention.
+Boy, I- I'll tell you, I, you know, that's very clear. I mean, if small animals en masse
+
+[01:39:06] Kathleen A. Keating:  
+Uh-huh.
+
+[01:39:06] Art Bell:  
+Begin- began to disappear, if a cross appeared in the sky to the entire world, it would definitely have my attention.
+
+[01:39:17] Kathleen A. Keating:  
+It would.
+
+[01:39:17] Art Bell:  
+And it would have everybody's attention.
 
 [01:39:20] Kathleen A. Keating:  
 It would, and we're going to feel a sense at that time, Art, in that week beforehand, that something spiritual is really going to take place. Something like what you're anticipating, that major event. This is going to be it. It's going to be at a time that the day of the warning. It'll happen about dawn.
@@ -2571,7 +2577,13 @@ Well,
 How about that one?
 
 [02:24:36] Caller 8:  
-That's a stumper there, but well, just well, just to just continue, what I believe is I believe is that, I believe the Native American people hit the nail on the head when they said, you know, we are basically all interconnected. We are all part of one, and I think that's what we need to realize. And personally, I believe, well, well, your experiments even are you prove that if everybody concentrates on something hard enough, we'll make it come to be.
+That's a stumper there, Art. But, well, just- well, just to just continue, um,
+
+[02:24:42] Art Bell:  
+Sure.
+
+[02:24:42] Caller 8:  
+What- what I believe is that, I believe the Native American people hit the nail on the head when they said, you know, we are basically all interconnected. We are all part of one, and I think that's what we need to realize. And personally, I believe, well, well, your experiments even are you prove that if everybody concentrates on something hard enough, we'll make it come to be.
 
 [02:25:06] Art Bell:  
 I've proven something.
@@ -2833,10 +2845,10 @@ Yeah, but if you hadn't gone under the covers, you might have a totally differen
 But I brought the covers back over my head and opened my eyes, and witnessed the pink light, and a peace came over me, and I saw the pink light. At this point, was pink. It went out of the house.
 
 [02:38:37] Art Bell:  
-Okay, and then later a healing,
+Okay, and then later a heal- a healing with white- with white light.
 
 [02:38:39] Caller 9 (Julia):  
-With white. There was a miraculous healing.
+Later there was a miraculous healing.
 
 [02:38:41] Art Bell:  
 All right,
@@ -3380,10 +3392,10 @@ It is. It is. I don't think that this Pope is the Antichrist at all, but I do th
 You sound so much like Father Malachi.
 
 [03:00:36] Kathleen A. Keating:  
-We agreed on this particular subject.
+We agreed on this particular subject, Art.
 
 [03:00:40] Art Bell:  
-Obviously, obviously, first time calling a line. You're on the air with Kathleen Keating. Hi.
+Obviously, obviously. First-time caller line. You're on the air with Kathleen Keating. Hi.
 
 [03:00:43] Caller 17 (Nancy):  
 Yes, I would. I'm Nancy calling from Portland.

@@ -106,7 +106,7 @@ Okay, my prediction is that sometime in the first half of 2005, a hostile act in
 Oh my God. And you believe this will be in the Persian Gulf?
 
 [00:14:12] Caller 2 (Wade):  
-Yeah, I even may even go as far as to name ship.
+Yeah, I even may even go as far as to name the- which ship.
 
 [00:14:15] Art Bell:  
 No, don't do that.
@@ -395,10 +395,10 @@ I appreciate the call, sir, and the prediction, number 62.
 62\.
 
 [00:29:43] Art Bell:  
-Right. All right. Thank you.
+Right. All right.
 
 [00:29:44] Caller 5:  
-All right.
+Thank you. All right.
 
 [00:29:45] Art Bell:  
 Take care. So there you have it. Yeah, it's a pretty close call under any circumstances, whether or not they're going to be able to pull off these elections, and if they do, how much they mean. Because of course there is still part of Iraq that's held by the insurgents, and the insurgents certainly, even in land that we officially control, have so much influence with the terror that they've been visiting upon the Iraqi people that they might not be held, and if they are, they might be sort of a sham. I don't know. Doesn't look like they're ready for it, but they keep saying they're on schedule. Wildcard line, you are on the air. Good morning.
@@ -939,13 +939,19 @@ Yeah.
 But and you're thinking then that, what, changes the orbit of the comet and it smacks into Earth, or what?
 
 [00:53:01] Caller 12 (Blair):  
-Not necessarily. Just the fragments will come raining down on back on the planet. And amateur astronomers are supposed to be able to see this around the 4th of July, I believe. It's supposed to be launched either January 12th. I think the window is January 12th to the 28th of 2005. Take six months, 83 million.
+Not necessarily. Just the fragments will come raining down on back on the planet. And amateur astronomers are supposed to be able to see this around the 4th of July, I believe. It's supposed to be launched either January 12th. I think the window is January 12th to the 28th of 2005. Take six months, 83 million miles.
 
 [00:53:19] Art Bell:  
-Right, but I don't think that their plan is to have anything like that happen.
+Right, but I don't think that their plan is to have anything like that happen, right?
 
 [00:53:24] Caller 12 (Blair):  
-Right, of course not. That's why I'm making this prediction.
+Of course not.
+
+[00:53:25] Art Bell:  
+Yeah.
+
+[00:53:25] Caller 12 (Blair):  
+That's why I'm making this prediction.
 
 [00:53:27] Art Bell:  
 Okay, okay. Exploding pieces rain down on the planet. Well, that would be a big one if you got it.
@@ -3201,10 +3207,16 @@ That's right.
 Where is Roger Hedgecock?
 
 [02:42:13] Art Bell:  
-Well, you'll have to look up the name. Anyway, all this comes from a gray, and-
+Well, you'll have to look up the name. Anyway,
+
+[02:42:15] Caller 48 (Laura):  
+Okay, okay.
+
+[02:42:15] Art Bell:  
+all this comes from a gray, and-
 
 [02:42:17] Caller 48 (Laura):  
-Comes from a gray, and he said it was around the area of Las Vegas, July 13th. I asked him, "What is it?" He said, "I can't tell you." I said, "Is it an asteroid?" I'm assuming it's a natural event. I got a message right before that from God saying there were going to be earth changes, so I'm assuming it's a natural-
+It comes from a gray, and he said it was around the area of Las Vegas, July 13th. I asked him, "What is it?" He said, "I can't tell you." I said, "Is it an asteroid?" I'm assuming it's a natural event. I got a message right before that from God saying there were going to be earth changes, so I'm assuming it's a natural-
 
 [02:42:43] Art Bell:  
 Okay.
@@ -3282,10 +3294,16 @@ Yeah, hi, Art. Mike trucking across Idaho.
 Yeah. Way to go, Mike.
 
 [02:44:44] Caller 50 (Mike):  
-Okay. Hey, I got doom and gloom for you.
+Okay. Hey, I got doom and gloom for you. Sorry about that.
 
 [02:44:47] Art Bell:  
-Okay. Well, hey, this is the home of. And then there's Doctor Doom tomorrow night. It's a theme.
+Okay. Well, hey, this is the home of.
+
+[02:44:51] Caller 50 (Mike):  
+Well, I get-
+
+[02:44:51] Art Bell:  
+And then there's Doctor Doom tomorrow night. It's a theme.
 
 [02:44:54] Caller 50 (Mike):  
 Sure. Well, I get most of my information off of Coast to Coast with you and George, so it's your fault.

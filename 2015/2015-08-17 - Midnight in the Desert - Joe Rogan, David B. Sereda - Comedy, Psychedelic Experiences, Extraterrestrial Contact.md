@@ -146,13 +146,19 @@ Well, I do a little, but you know, quite honestly, the game is so rigged. It's s
 Well, it normally is. The and the only thing I want to ask you is your view, your view on Trump.
 
 [00:08:41] Joe Rogan:  
-Well, I like people that stir things up. I loved Ross Perot back when he was running for president because there was a guy that had a ton of money and really didn't need the establishment anymore. And I think there's in some ways you get that with Trump, and you get a guy who's going to be brutally honest about things, but you also get a guy talking about Mexicans being rapists and a lot of crazy stuff that people like. Well, he's in many ways like a lot of really wealthy, successful people. He's a buffoon because he's this guy with this tremendous ego because he's accomplished so much. And one of the ways he's accomplished it is by having this sort of bulldog determination and plow through no matter what. And that leads him to think that he can be the king of the world, and that's where he's at right now, pushing forward and trying to become president. And he's ahead in all the polls by a large margin,
+Well, I like people that stir things up. I loved Ross Perot back when he was running for president because there was a guy that had a ton of money and really didn't need the establishment anymore. And I think there's in some ways you get that with Trump, and you get a guy who's going to be brutally honest about things, but you also get a guy talking about Mexicans being rapists and a lot of crazy stuff that people like. Well, he's in many ways like a lot of really wealthy, successful people. He's a buffoon because he's this guy with this tremendous ego because he's accomplished so much. And one of the ways he's accomplished it is by having this sort of bulldog determination and plow through no matter what. And that leads him to think that he can be the king of the world, and that's where he's at right now, pushing forward and trying to become president. And he's ahead in all the polls
+
+[00:09:32] Art Bell:  
+Yeah, like-
+
+[00:09:32] Joe Rogan:  
+By a large margin.
 
 [00:09:33] Art Bell:  
-Right. Like over double, I think. The next guy. So yeah,
+Right. Like over double, I think. The next guy. So yeah. Oh.
 
 [00:09:38] Joe Rogan:  
-Oh, it's early. It's an early game, and we all know that sometimes it's not. It's like running a marathon. You know, you see a guy sprint right out the gate, running full blast.
+It's early. It's an early game, and we all know that sometimes it's not. It's like running a marathon. You know, you see a guy sprint right out the gate, running full blast.
 
 [00:09:45] Art Bell:  
 Sure,
@@ -361,10 +367,10 @@ I've done a few in the early days by myself, but I either do them with just a bu
 You really need somebody. If you're going to do comedy, you really need somebody there, don't you?
 
 [00:29:17] Joe Rogan:  
-Yeah, but they're not always comedy. See, my podcast is very confusing. Like, it's in the comedy section, but sometimes I'm talking to professors. Tomorrow, I'm talking to Jeff Novitzky, who is the guy who busted Lance Armstrong, and he's gonna- We're going to talk all about the different performance-enhancing drugs they use in the Tour de France and how they avoid getting caught and what's going on right now in professional sports where they test and how they get around these things. He's the guy that was hired by the UFC recently to clean up the sport. The UFC has quite an image issue when it comes to performance-enhancing drugs. Mixed martial arts in general does. There's just so much on the line for these guys that a lot of them are willing to take chances with illegal substances, and we're going to discuss that tomorrow.
+Yeah, but they're not always comedy. See, my podcast is very confusing. Like, it's in the comedy section, but sometimes I'm talking to professors. Tomorrow, I'm talking to Jeff Novitzky, who is the guy who busted Lance Armstrong, and he's gonna- We're going to talk all about the different performance-enhancing drugs they use in the Tour de France and how they avoid getting caught and what's going on right now in professional sports where they test and how they get around these things. He's the guy that was hired by the UFC recently to clean up the sport. The UFC has quite an image issue when it comes to performance-enhancing drugs. Mixed martial arts in general does. There's just so much on the line for these guys that a lot of them are willing to take chances with illegal substances, and we're going to discuss that tomorrow. So it's not always comedy.
 
 [00:29:59] Art Bell:  
-So is the UFC real?
+Is, is the UFC- is, is the UFC real?
 
 [00:30:03] Joe Rogan:  
 Oh, it's 100% real. Yeah,
@@ -885,7 +891,7 @@ Uh-huh. Well, look, I-
 And with great success.
 
 [00:58:37] Art Bell:  
-Here's the deal. Here's the deal. If we are ever going to get to another star system, we're going to have to figure out how this communication works and either use it to communicate or use it in some way to travel. Because oh, I don't know, this recent Earth two they found it's 1,000 light years away. 1,000 light years. So we're not
+Here's the deal. Here's the deal. If we are ever going to get to another star system, we're going to have to figure out how this communication works and either use it to communicate or use it in some way to travel. Because oh, I don't know, this recent Earth two they found it's 1,000 light years away. 1,000 light years. So we're not get-
 
 [00:59:03] David B. Sereda:  
 Not very far, actually.
@@ -1385,10 +1391,16 @@ Spica is in Virgo.
 Okay, let's do that one and then we'll talk about it. Here it is, I think. That one's a little annoying. Anyway,
 
 [01:38:36] David B. Sereda:  
-When you those radio astronomers when they're listening to some of the pulsars and different sounds coming out of the stars, I mean, it's definitely enough to rattle your brain. When I do this, I don't listen to the sounds. I induct my nervous system with a coil, so I don't hear anything because I magnetically transfer the frequency.
+Well, you know, if- when you- those radio astronomers when they're listening to some of the pulsars and different sounds coming out of the stars, I mean, it's definitely enough to rattle your brain. When I do this, I don't listen to the sounds. I induct my nervous system with a coil, so I don't hear anything because I magnetically transfer the frequency.
 
 [01:38:57] Art Bell:  
-All right, but here's what I don't get, David. Here's what I don't get. All right, I get how you came up the sounds, but you seem to be inferring that if you have this sound and you inductively couple it or whatever you do to get it into your body, and then Vega or whatever you're playing at that moment is also, of course, emanating that sound. You seem to be implying that there's a communication.
+All right, but here's what I don't get, David. Here's what I don't get.
+
+[01:39:00] David B. Sereda:  
+Mm-hmm.
+
+[01:39:01] Art Bell:  
+All right, I get how you came up the sounds, but you seem to be inferring that if you have this sound and you inductively couple it or whatever you do to get it into your body, and then Vega or whatever you're playing at that moment is also, of course, emanating that sound. You seem to be implying that there's a communication.
 
 [01:39:25] David B. Sereda:  
 Well, see, that's how radio works. Whenever you have two distant frequencies that are identical from an oscillator, a crystal oscillator, you set up the communication, and the transistors amplify that, and then you hear it in the speakers. That's, but then you have to modulate the, you know, your voice or your music or your pictures onto the radio wave or the microwave, so that's how we do it today. But that's too slow. So what we're saying is that there's a faster component in the quantum, you know, function of the atom that sends the signal faster than light because those stars are too far away. Now you're only hearing a tiny part of the frequency of Vega. You're only hearing the part that your speakers can play.
@@ -1841,7 +1853,10 @@ I'm not following. I'm sorry.
 Sorry.
 
 [02:12:01] Art Bell:  
-Breaking down in tears? Don't panic.
+Breaking down in tears?
+
+[02:12:02] Caller 10 (Nick):  
+I- I just don't- don't panic.
 
 [02:12:04] David B. Sereda:  
 Well, yeah, what I'm saying about dolphins is that they're tonally far more advanced than us. I mean, they can sing in tone far higher frequency than humans. I mean, beyond 100,000 hertz, and also very, very low frequencies. But so we don't really have a lot of range. I mean, I have this online course where I teach people how to tone all these tones from the Great Pyramid scale and expand their brainwave range and their consciousness range. But dolphins clearly exhibit a far greater, far more harmonized magnetic field than humans. And what I'm saying in these studies is, with children and even autistic children is the dolphins clearly exhibit a more superior, more desirable, peaceful brainwave state, and they can transpose it onto a human so they can experience it, and that's a form of biological.
@@ -1882,7 +1897,10 @@ Horse on a starship.
 Oh, wonderful! Wonderful.
 
 [02:15:18] Caller 11:  
-Yeah,
+Yeah.
+
+[02:15:18] Art Bell:  
+Wonderful?
 
 [02:15:19] David B. Sereda:  
 Sounds like a fantastic experience to me.

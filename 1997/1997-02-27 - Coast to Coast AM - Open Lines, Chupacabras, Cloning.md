@@ -3151,7 +3151,13 @@ Cool.
 And then...
 
 [02:41:51] Art Bell:  
-We know who you are. We have your number. We know you by your number.
+We know who you are.
+
+[02:41:52] Caller 65 (Craig):  
+I would move into the temple...
+
+[02:41:54] Art Bell:  
+We have your number. We know you by your number.
 
 [02:41:58] Caller 65 (Craig):  
 I would then move into the temple in Jerusalem and proclaim myself God and start killing off Christians.
@@ -3388,7 +3394,7 @@ You don't know, but JC told you all about it, and that's one thing I you know, i
 Really, that is a insidious, insidious plan.
 
 [02:49:40] Caller 69:  
-And you know, you should have asked Mel if he ever shoved a '52 Chevy down a hole of his.
+And you know, you should have asked Mel if he ever shoved the '52 Chevy down that hole of his.
 
 [02:49:46] Art Bell:  
 I know. I've had a lot of faxes about that.
@@ -3406,7 +3412,13 @@ They really rushed into it, and I thought, "Where are they going? Where are they
 I thought the same thing, and the second half was such a crushing disappointment. I got to where I hated that kid, that stupid little kid. His grandfather falls into the pit, right? And so what does he do? He heads straight to Ground Zero, so that by the very end of the movie, he's hanging by his little hands, ready to fall into the very center of Ground Zero and burn to a crisp. And if I'd been there, I swear I'd have stepped on his hands.
 
 [02:50:33] Caller 69:  
-Well, what I was disappointed with is that I thought they had an opportunity, rather than making a soap opera out of it, to make it into a ah I like a somewhat of a nuclear devastation film. I've seen the movies called Threads. Have you ever seen that?
+Well, what I was disappointed with is that I thought they had an opportunity, rather than making a soap opera out of it, to make it into a ah I like a somewhat of a nuclear devastation film. I've seen the movie
+
+[02:50:50] Art Bell:  
+Yes.
+
+[02:50:51] Caller 69:  
+called Threads. Have you ever seen that?
 
 [02:50:53] Art Bell:  
 Oh, that look, you can't sit down and watch that very frequently, or you, you know-
@@ -4373,7 +4385,7 @@ It was the Upuaut number 1 and 2. The little computerized camera.
 Yeah. I say again, wow. Well, I wish I... I've got to see that.
 
 [03:24:37] Caller 85:  
-No, it was really incredible. Really incredible. Yeah, it was last night. If I was a dictator...
+No, it was really incredible. Really incredible. Yeah, it was last night. If, uh, if, if I was a dictator...
 
 [03:24:46] Art Bell:  
 Yes.
@@ -4766,13 +4778,25 @@ Yeah, it's just about here.
 This is the beginning. This is the beginning. I think you'll find tomorrow night very interesting. Dr. Kevin FitzGerald, can you imagine a geneticist, a Jesuit priest, and a bioethicist all in one guy?
 
 [03:37:25] Caller 87 (Tim):  
-Do you know the first geneticist was a German monk named Mendel? He was the first person to experiment with genetics and traits that are passed on from parents to offspring.
+Do you know the first geneticist was a German monk named Mendel? He was the first person to experiment with genetics and
+
+[03:37:35] Art Bell:  
+Well...
+
+[03:37:35] Caller 87 (Tim):  
+traits that are passed on from parents to, uh,
+
+[03:37:37] Art Bell:  
+Yep.
+
+[03:37:38] Caller 87 (Tim):  
+to offspring.
 
 [03:37:38] Art Bell:  
-Well, he sure won't be the last. Okay,
+Well, he sure won't be the last.
 
 [03:37:42] Caller 87 (Tim):  
-Art.
+Okay, Art.
 
 [03:37:42] Art Bell:  
 It's quite a world. Thank you very much for the call. Wildcard line, you're on the air. Hi.

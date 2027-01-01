@@ -205,7 +205,13 @@ And he told me that his name was Michael.
 Oh.
 
 [00:12:15] Caller 1 (Virginia):  
-And I said, well, you know who, what happened, and you know who were you with, where were you, because I don't think the state park's right. And he gave me two other names. And the next day, he didn't leave. The next day, he was back and told me to look on a map and showed me the next sort of subdivision down west on the beach.
+And I said, well, you know who, what happened, and you know who were you with?
+
+[00:12:23] Art Bell:  
+Yeah.
+
+[00:12:24] Caller 1 (Virginia):  
+Where were you, because I don't think the state park's right. And he gave me two other names. And the next day, he didn't leave. The next day, he was back and told me to look on a map and showed me the next sort of subdivision down west on the beach.
 
 [00:12:45] Art Bell:  
 Well, what had happened to Michael?
@@ -502,7 +508,7 @@ Take care. All right. Well, you see, what is it that animals know that we don't?
 Hello.
 
 [00:25:46] Art Bell:  
-Yes, sir.
+Yes, sir. Hi.
 
 [00:25:47] Caller 3 (Rob):  
 Hi. How you doing, Art?
@@ -2386,10 +2392,10 @@ And when my dad had been in the hospital, he was in a coma for about a week. I k
 Just out of the blue, he said that.
 
 [02:05:54] Caller 21 (Tim):  
-Just out of the blue, yeah. And so I, you know, this was in the middle of the night. I was about half asleep, so I didn't really think a whole lot about it. And as I got back to the car, I told the steward in the car I was riding in about it. Said, "You know, there's a elderly gentleman back there who seems a bit confused. Can you go back and check on him?" And so the
+Just out of the blue, yeah. And so I, you know, this was in the middle of the night. I was about half asleep, so I didn't really think a whole lot about it. And as I got back to the car, I told the steward in the car I was riding in about it. Said, "You know, there's a elderly gentleman back there who seems a bit confused. Can you go back and check on him?" And so the steward goes back-
 
 [02:06:23] Art Bell:  
-We've got less than a minute here.
+Less than- we've got less than a minute here.
 
 [02:06:25] Caller 21 (Tim):  
 Okay, the steward goes back there and comes back up a couple minutes later by himself, just looking at me like, "What are you talking about?"

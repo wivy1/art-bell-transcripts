@@ -200,7 +200,25 @@ Okay.
 On the flyby though, I don't think we really. I mean, NASA is saying the likelihood of a flyby accident is 1 in 1 million. This is what they claim.
 
 [00:26:49] Art Bell:  
-Yeah, but they're going to be they're going to aim this thing straight back roughly at Earth. I mean, when you're talking about the distances involved, coming within even 500 miles, the outside limit of Earth, is, I mean, just a hair miss, right?
+Yeah, but they're going to be they're going to aim this thing straight back roughly at Earth.
+
+[00:26:54] Karl Grossman:  
+Mm.
+
+[00:26:54] Art Bell:  
+I mean, when you're talking about the distances involved, coming within even 500 miles, the outside limit-
+
+[00:27:00] Karl Grossman:  
+Mm.
+
+[00:27:00] Art Bell:  
+of Earth, is, I mean, just a hair miss.
+
+[00:27:05] Karl Grossman:  
+Mm.
+
+[00:27:06] Art Bell:  
+Right?
 
 [00:27:06] Karl Grossman:  
 Well, I agree. I think this is kind of like, frankly, three stooges go to space.
@@ -299,7 +317,7 @@ Well, money and lives.
 Oh, by the way, no matter where it comes down, whether it comes down here or in another foreign country, Paris you mentioned, London, whatever, we, the American taxpayer, will pay for it. No doubt relocating now. If it comes down on London, we're really in trouble because we're going to end up with London relocating to somewhere here. The whole thing is, look, is there another way to do it? You say that this mission is going to take how long? Four years?
 
 [00:33:53] Karl Grossman:  
-Well, ultimately, if to reach Saturn in the year 2004, so to be launched in October, we're talking about seven or eight year mission. Then we're going to go around the moons, Titan and so forth. No, but 8-year mission.
+Well, ultimately, it's to reach Saturn in the year 2004, so to be launched in October, we're talking about seven or eight year mission. Then we're going to go around the moons, Titan and so forth. No, but 8-year mission.
 
 [00:34:04] Art Bell:  
 8-year mission total. Is there another way we could be doing this? How much power is this thing generating?
@@ -1103,10 +1121,10 @@ Yeah, sure.
 Yeah, yeah, we did a lot of neat stuff. He's quite a guy. So you have another convert, and I'm really thrilled with the way the audience is growing and the stations and everything. You know, I've been listening ever since you came on KVI, and it's just the shows keep getting better and better.
 
 [01:33:44] Art Bell:  
-Well, stranger and stranger. Yeah,
+Well, stranger and stranger.
 
 [01:33:47] Caller 7 (Dan):  
-I know it's getting exciting.
+Yeah. I know, it's, it's getting- it's getting exciting.
 
 [01:33:51] Art Bell:  
 All right, my friend.
@@ -1235,13 +1253,19 @@ No kidding.
 No.
 
 [01:36:58] Art Bell:  
-I swear I have it. Okay.
+I, I, I, I swear I have it.
 
-[01:37:01] Caller 10 (Tim):  
-Sorry.
+[01:37:00] Caller 10 (Tim):  
+Okay. Uh, sorry.
 
 [01:37:03] Art Bell:  
-Sorry about that. I could read it.
+Um-
+
+[01:37:04] Caller 10 (Tim):  
+Sorry about that.
+
+[01:37:05] Art Bell:  
+I could read it.
 
 [01:37:06] Caller 10 (Tim):  
 Oh, that's okay. That's fine.
@@ -1250,7 +1274,7 @@ Oh, that's okay. That's fine.
 Did you send that?
 
 [01:37:08] Caller 10 (Tim):  
-I sent eight faxes, but I'm not sure that's the proper one that you should have.
+I sent a fax, but I'm, I'm not sure that's the proper one that you should have.
 
 [01:37:16] Art Bell:  
 Who'd you send it to?
@@ -1286,7 +1310,13 @@ Right?
 And of course, we have a live toll-free line for them, so it would really be an adventure in radio, wouldn't it, to get on the air in Britain?
 
 [01:38:25] Caller 10 (Tim):  
-Oh, it would be wonderful. Yeah, wonderful, especially if you know if it was beside something other than the internet. But anyway, I want to remind folks we've got chapters in Phoenix, Portland, Houston, Santa Fe, Oakland, San Francisco, Los Angeles, Las Vegas, Sarasota, San Antonio, Austin, and in Denver. Eleven total, with three or four more on the way very soon.
+Oh, it would be wonderful.
+
+[01:38:26] Art Bell:  
+Yeah.
+
+[01:38:27] Caller 10 (Tim):  
+Wonderful, especially if you know if it was beside something other than the internet. But anyway, I want to remind folks we've got chapters in Phoenix, Portland, Houston, Santa Fe, Oakland, San Francisco, Los Angeles, Las Vegas, Sarasota, San Antonio, Austin, and in Denver. Eleven total, with three or four more on the way very soon.
 
 [01:38:47] Art Bell:  
 That's great.
@@ -2423,10 +2453,16 @@ Really?
 We're talking major studio heads, major corporate executives.
 
 [02:21:22] Art Bell:  
-So there are more vampires by percentage in Hollywood than, for example, than there are elsewhere. Say in St. Louis.
+So there are more vampires by percentage in Hollywood than-
+
+[02:21:27] Caller 20:  
+Everywhere.
+
+[02:21:27] Art Bell:  
+for example, than, than there are elsewhere. Say in St. Louis.
 
 [02:21:34] Caller 20:  
-Well, actually, if you look towards a city like Chicago, the birthplace of Walt Disney was a vampire, Mr. Bell.
+Well, actually, if you look towards a city like Chicago, the birthplace of Walt Disney. Walt Disney was a vampire, Mr. Bell.
 
 [02:21:44] Art Bell:  
 Was he really?
@@ -2672,7 +2708,13 @@ Uh huh.
 And Skip, who called in earlier, I'm surprised he didn't say more because he gained the confidence of the farmer early. But after Skip, this is what I understand: after Skip took the samples and whatever, he told the farmer that he was fairly convinced that it wasn't a real crop circle. And Skip belongs to MUFON and so forth. But I don't know how many crop circles he's actually seen. Probably about as many as I have, which is like now we're counting one. You know.
 
 [02:33:41] Art Bell:  
-Yeah. And I've never seen one in person.
+Yeah.
+
+[02:33:42] Caller 21 (Marianne Koch):  
+And, uh-
+
+[02:33:42] Art Bell:  
+I've never seen one in person.
 
 [02:33:44] Caller 21 (Marianne Koch):  
 Yeah. Well, the sheer sign of it is, I've been trained in remote viewing, and so I didn't want to go in the crop circle because I just didn't feel right since I didn't have permission. And but I figured I could remote view it. Well, I happened to sit down do my remote viewing about the time they were taking samples. I didn't really know that, but when I got there, I found them taking samples. And what I found out too was that after they left there, they didn't feel very well, which is I think normal after you get in a crop circle. There's a lot of electromagnetic-

@@ -269,22 +269,28 @@ He was good, wasn't he?
 Well, I'd love to hear him again, and I'm going to try to pick his book up. Of the radical, I think Radical Evolution, right?
 
 [00:33:35] Art Bell:  
-Anybody, yes, anybody who does an interview like that is bound to have written a really good, understandable, fun to read book.
+Anybody, yes, anybody who does an interview like that is bound to have written a really good, understandable, fun to read book. So I agree with that.
 
 [00:33:44] Caller 4 (Stephen):  
-So he must really been prepared for your show last night too.
+And he must've really been prepared for your show last night too.
 
 [00:33:47] Art Bell:  
-I'll say, I'll say he was an excellent guest.
+I'll say.
+
+[00:33:49] Caller 4 (Stephen):  
+So-
+
+[00:33:49] Art Bell:  
+I'll say he was an excellent guest.
 
 [00:33:50] Caller 4 (Stephen):  
 I love to hear him again.
 
 [00:33:52] Art Bell:  
-Okay, buddy.
+Okay, buddy. Thank you.
 
 [00:33:52] Caller 4 (Stephen):  
-Thank you. Take care of yourself and take care of that wonderful lady and Happy holidays to you.
+Art, you take care of yourself and take care of that wonderful lady and Happy holidays to you.
 
 [00:33:56] Art Bell:  
 Very same to you. Take care. She is a wonderful lady. Her name is Airyn. I call her Erin. It's actually Irene. She to give you a an idea of the difference in cultures, something that I'm working very hard on. Yesterday during the program, she went to a family picnic here in Manila. She has quite a couple of brothers here in Manila, and she asked me, "Could I go?" And I said, "Of course you can go." And she here in the Philippines, we all communicate by text. We don't call each other. It's all Text back and forth, and she sent me a text during the show yesterday, and said, "Thank you for allowing me to go." And I went, "Oh, there now, there is the difference in culture for you." And I went, "Oh my God!" And I texted her back, and I said, "Hun, don't even say anything like that. You are my wife, not my employee, not I'm not your boss. Don't ever say anything like that to me again. You can do whatever you want to do. You are woman."

@@ -101,22 +101,22 @@ All right. Well, you know, it's actually easier for me to believe what you're sa
 Uh huh.
 
 [00:08:01] Art Bell:  
-So there has to be something special about you. And there is.
+So there has to be something special about you. And there it - there it is.
 
 [00:08:05] James Gilliland:  
-We've got over 3,000 witnesses up here.
+Well, we've had - we've had over 3,000 witnesses up here.
 
 [00:08:07] Art Bell:  
 Yeah, that's the thing.
 
 [00:08:08] James Gilliland:  
-A lot of top physicists have been up here, and.
+A lot of top physicists have been up here, and - and, uh -
 
 [00:08:11] Art Bell:  
-And what do they do? Do they walk away shaking their heads, going, "Well, Yeah, I saw it"?
+And what do they do? Did they walk away shaking their heads, going, "Well, Yeah, I saw it"?
 
 [00:08:16] James Gilliland:  
-It really changes them. It's enough to just think about it and say it's possible. But when it's in your face and you see it...
+It - it really changes them. It's - it's enough to just think about it and say it's possible. But when it's in your face and you see it...
 
 [00:08:24] Art Bell:  
 It does change you, yes.
@@ -734,16 +734,34 @@ You know, Art, I like I always used to joke about this because even in the 60 Mi
 Okay, let me say this:
 
 [00:46:57] Robert Zimmerman:  
-It's not analyzing why maybe the Bush administration doesn't want to sign Kyoto, not because it's going to solve global warming, but because it's a flawed treaty and doesn't really attack the problem.
+Because it's not analyzing why maybe the Bush administration doesn't want to sign Kyoto, not because it's going to solve global warming -
+
+[00:47:04] Art Bell:  
+Mm, right.
+
+[00:47:04] Robert Zimmerman:  
+But because it's a flawed treaty -
+
+[00:47:05] Art Bell:  
+Okay.
+
+[00:47:05] Robert Zimmerman:  
+And doesn't really attack the problem.
 
 [00:47:07] Art Bell:  
-All right. Well -
+All right. Well, one of the things -
 
 [00:47:07] Robert Zimmerman:  
-One of the things that's an argument that the Republicans make.
+That's an argument that the Republicans make.
 
 [00:47:09] Art Bell:  
-One of the things. It's a reasonable argument. One of the things they said on 60 Minutes, Robert, was that the Bush administration is spending $5 billion a year on, you know, on climate. What's going on?
+One of the things -
+
+[00:47:09] Robert Zimmerman:  
+And it's a reasonable argument.
+
+[00:47:11] Art Bell:  
+One of the things they said on 60 Minutes, Robert, was that the Bush administration is spending $5 billion a year on, you know, on climate. What's going on?
 
 [00:47:22] Robert Zimmerman:  
 Yes, they are spending a lot of money. It's ongoing.
@@ -1558,10 +1576,22 @@ It's so. What do you think of that idea? You thought then it was solid.
 Well, I see. I'm not an engineer. I've said this many times before. If a company wants to do it, the one thing NASA shouldn't do is stand in the way. Now, whether NASA should finance it is a different, is a separate story. You could argue one way or the other, but absolutely, and unfortunately, our government has stood in the way. They have blocked any effort to do such things.
 
 [01:51:21] Art Bell:  
-Have you ever wondered? Have you ever wondered why that is?
+Have you ever wondered -
 
-[01:51:24] Robert Zimmerman:  
-Oh, I don't wonder. I know some of the reasons why. I mean, in the '80s, when it was first proposed to use the external tank to make a cheap, quick space station, NASA opposed it because they were trying to get funding to build the International Space Station at the time. It was Freedom, but they were trying to build a space station, and they didn't want a competitor.
+[01:51:21] Robert Zimmerman:  
+Wha-
+
+[01:51:22] Caller 4 (Doc):  
+For sure. Did -
+
+[01:51:22] Art Bell:  
+Have you ever wondered why that is?
+
+[01:51:22] Caller 4 (Doc):  
+Did -
+
+[01:51:23] Robert Zimmerman:  
+Yes. Oh, I don't wonder. I know some of the reasons why. I mean, in the '80s, when it was first proposed to use the external tank to make a cheap, quick space station, NASA opposed it because they were trying to get funding to build the International Space Station at the time. It was Freedom, but they were trying to build a space station, and they didn't want a competitor.
 
 [01:51:39] Art Bell:  
 All right, caller, quick.
@@ -1978,7 +2008,13 @@ And they themselves in the report say that the models are not only not quite mat
 Okay, all right.
 
 [02:15:27] Robert Zimmerman:  
-They say that themselves, so I don't dispute this report. And I have, you know what? I haven't been saying, "No global warming. There's no global warming." I haven't said that at any point in this. I haven't denied global warming. I'm saying I want more data, and so do the scientists.
+They say that themselves, so I don't dispute this report. And I have, you know what? I haven't been saying, "No global warming. There's no global -" I haven't said that at any point in this. I haven't denied global warming. I'm saying I want more data.
+
+[02:15:41] Art Bell:  
+Mm-hmm.
+
+[02:15:41] Robert Zimmerman:  
+And so do the scientists.
 
 [02:15:42] Art Bell:  
 All right, first-time caller line. You're on the air with Robert Zimmerman. Hello?

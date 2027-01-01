@@ -440,7 +440,13 @@ Correct.
 How did that happen, and when?
 
 [00:26:48] Matthew Moneymaker:  
-Well, I founded the organization back in 1995, and pulled in the best and most active field researchers and scientists who are concerned with this subject and concerned that it's not being documented adequately, so we set up an organization to do that and to coordinate field activities where there seem to be good potential to get documentation.
+Well, I founded the organization
+
+[00:26:50] Art Bell:  
+Okay.
+
+[00:26:50] Matthew Moneymaker:  
+back in 1995, and pulled in the best and most active field researchers and scientists who are concerned with this subject and concerned that it's not being documented adequately, so we set up an organization to do that and to coordinate field activities where there seem to be good potential to get documentation.
 
 [00:27:15] Art Bell:  
 Have you seen a Bigfoot yourself?
@@ -824,7 +830,7 @@ No, she was a U.S. citizen. Her parents had come in, as I understand it, you kno
 Holy mackerel!
 
 [00:57:33] Lloyd Pye:  
-Then they went back.
+They became legal, then they went back.
 
 [00:57:35] Art Bell:  
 The first problem I have with this is that if you had a bag of bones, in other words, an entire human being's bones, say in a basket,
@@ -1868,10 +1874,10 @@ Well, I did ask that.
 I do wish I knew the answer. I don't know the answer. I do know that I don't particularly trust them, and I do know that I'm not real. I'm not one of those people that, and no, most Indian people that I know are not. We don't go around courting them and trying to get them to come talk to us because they are very different. It's like courting a bear.
 
 [02:08:04] Art Bell:  
-But so many of the abductions that we've heard about have not been exactly voluntary. And
+But so many of the abductions that we've heard about have not been exactly voluntary.
 
 [02:08:10] Paula Gunn Allen:  
-I don't know what that's about. I honestly don't. Unless they're trying to defend themselves against humans, which is a real possibility when you think about it. Because when they abducted people before, they usually left them with the kids. The kids grew up and did wonderful things, and everybody was thriving and prospering. That's almost always the case, by the way. So I can't think why they would be doing the kind of really ugly stuff they're doing, and it's only one group, and it's not ritual. There's nothing. There's nothing sacred about it. It's just ugly. I don't know why they're doing it.
+And I don't know what that's about. I honestly don't. Unless they're trying to defend themselves against humans, which is a real possibility when you think about it. Because when they abducted people before, they usually left them with the kids. The kids grew up and did wonderful things, and everybody was thriving and prospering. That's almost always the case, by the way. So I can't think why they would be doing the kind of really ugly stuff they're doing, and it's only one group, and it's not ritual. There's nothing. There's nothing sacred about it. It's just ugly. I don't know why they're doing it.
 
 [02:08:50] Art Bell:  
 What would be the motivation in mating with human beings to produce Creatures that are part human and part something else.
@@ -2233,7 +2239,13 @@ Yes,
 You do.
 
 [02:38:13] Lloyd Pye:  
-Well, the human skull. Now, whether that's the mother or not, but yeah, we have the oh, that's right website. There are plenty of shots of that as well.
+Well, the human skull.
+
+[02:38:15] Art Bell:  
+The human skull.
+
+[02:38:15] Lloyd Pye:  
+Now, whether that's the mother or not, but yeah, we have the oh, that's right website. There are plenty of shots of that as well.
 
 [02:38:21] Art Bell:  
 Have there been any determinations made about that skull? I mean, do we know whether it was male or female?

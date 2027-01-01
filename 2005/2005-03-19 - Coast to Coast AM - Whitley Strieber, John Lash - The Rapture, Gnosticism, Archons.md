@@ -215,13 +215,13 @@ So the water, whether it's seawater or even not, absorbs methane and holds it. I
 Yeah. Well, the it's held in soils underneath the water. It absorbs it and is held in soils, and then it can be. And then, when the soils are heated, it's released. And this has happened before. It happened, I think, 7,000 years ago. There was a big methane spike, and 15,000 years ago, a methane spike ended the last ice age. The temperature at the Arctic, at the North Pole, at one point went up to 85 degrees, and one fine day, all hell broke loose. This gigantic storm occurred, and the world was plunged back into ice age-like conditions for about 1,000 years, but not enough to make a permanent ice age.
 
 [00:20:58] Art Bell:  
-All right, Whitley, hold it right there. We're at a break point at the bottom of the hour. So the Earth, in effect, would have a, I don't know, a giant gaseous incident, and we might be the victims.
+All right, Whitley, hold it right there. We're at a break point at the bottom of the hour. So the Earth, in effect, would have a, I don't know, a giant gaseous incident, and we might be the victims. Hmm.
 
-[00:21:13] Unknown Speaker 1:  
+[00:21:15] Unknown Speaker 1 (recording):  
 Boom
 
 [00:21:17] Art Bell:  
-Ba is right. Good morning, everybody. I'm Art Bell. This is Coast to Coast AM.
+Boom ba is right. Good morning, everybody. I'm Art Bell. This is Coast to Coast AM.
 
 [00:21:46] Métisse (recording):  
 Know that behind all this warmth lies a deep desire? I'm in love.
@@ -1639,7 +1639,7 @@ Listeners.
 Of delight and fear, and that is the year 1947. We all know that that was a very, very big year in terms of the UFO phenomenon, wasn't that?
 
 [02:21:41] Art Bell:  
-Yes, absolutely.
+That's- yes, absolutely.
 
 [02:21:42] John Lash:  
 It so happens now. This is a remarkable coincidence, Arthur. I don't know if you'd apply the word coincidence to this. Although the Nag Hammadi texts were discovered in the first week of December 1945 in a jar in Egypt, the significance of them was not recognized until the summer of 1947. July of 1947. Does that ring a bell?
@@ -2040,17 +2040,26 @@ Hello.
 [02:43:13] John Lash:  
 Hello.
 
-[02:43:13] Caller 8:  
-Yes.
-
-[02:43:16] Art Bell:  
-Go ahead, caller.
+[02:43:13] Art Bell:  
+Yes. Go ahead, caller.
 
 [02:43:18] Caller 8:  
 Hello.
 
 [02:43:18] Art Bell:  
-Yes. Hello has been established. Now, now go ahead.
+Yes. Hello-
+
+[02:43:19] John Lash:  
+Yes.
+
+[02:43:19] Art Bell:  
+Hello has been established.
+
+[02:43:20] Caller 8:  
+I'm sorry.
+
+[02:43:20] Art Bell:  
+Now, now go ahead.
 
 [02:43:22] Caller 8:  
 Hi. I have a question. Could religion be a part of the Archon alien agenda to control humanity, and my other question is, could Jesus be the result of who, by the way, Elaine Pagels that he, in another Harvard scholar, said that he worshipped Sophia. But could Jesus himself be a result of interbreeding, like Noah was supposed to have been? So there's like two questions really. Religion being used by the arch-
@@ -2077,13 +2086,19 @@ I'll answer both of them specifically and as concisely as I can. The first quest
 And this is not your interpretation, but -
 
 [02:45:57] John Lash:  
-Not at all. No, the Mesotes is an actual term from Gnostic texts, which means something like autopilot, self-guiding function.
+Not at all. No, the Mesotes is an actual term from Gnostic texts, which means something like autopilot-
+
+[02:46:04] Art Bell:  
+Hmm.
+
+[02:46:04] John Lash:  
+Self-guiding function.
 
 [02:46:08] Art Bell:  
 All right.
 
 [02:46:08] John Lash:  
-Yeah.
+And that- yeah.
 
 [02:46:09] Art Bell:  
 All right, no, I think that's clear. East of the Rockies.

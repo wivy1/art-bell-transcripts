@@ -430,13 +430,7 @@ Right. Exactly. Until the whole human the bulk of humanity creates it. And the s
 Why why have you not tried to go to the past?
 
 [00:24:31] Fred Bell:  
-Because I haven't had the first device I built was here in Laguna Beach in the back. I constructed a big like a almost like a building, you know, looked like a octahedral shape, and I had it
-
-[00:24:44] Art Bell:  
-And
-
-[00:24:44] Fred Bell:  
-And caused a lot of problems with the city of Laguna Beach.
+Because I haven't had the first device I built was here in Laguna Beach in the back. I constructed a big like a almost like a building, you know, looked like a octahedral shape, and I had it, and, and, and, and it caused a lot of problems with the city of Laguna Beach.
 
 [00:24:48] Art Bell:  
 Oh,
@@ -754,7 +748,7 @@ Right,
 It is legend or it is said that people were affected very much in the same way, or even more so, or even at the extreme, ended up in the middle of metal in a ship. Oh, it was horrible.
 
 [00:38:39] Fred Bell:  
-Right, right. Well, the for example, if in this type of pie machine, I plan to build another one one of these days, the next one will actually fly because you would have to lift if you were going to go back into the path. For example, you might end up inside of a mountain if you don't get get some altitude above the surface of the earth. And the Philadelphia Experiment, they weren't really knowing what they were doing. It started out as radar invisibility.
+Right, right. Well, the for example, if in this type of time machine, I plan to build another one one of these days, the next one will actually fly because you would have to lift if you were going to go back into the path. For example, you might end up inside of a mountain if you don't get get some altitude above the surface of the earth. And the Philadelphia Experiment, they weren't really knowing what they were doing. It started out as radar invisibility.
 
 [00:39:03] Art Bell:  
 Well, it sounds a lot like your experiment, even though fairly sophisticated, was still kind of a blunderbuss approach compared to, perhaps, what it ought to be.
@@ -1519,7 +1513,7 @@ Yeah.
 Wildcard Line One. You're on the air.
 
 [01:16:42] Caller 6:  
-Yes. Am I three?
+Yes, this... Am I three?
 
 [01:16:44] Art Bell:  
 The first-time caller line, actually. Yep.
@@ -2164,13 +2158,13 @@ I'm calling from Montgomery, Alabama.
 All right.
 
 [01:44:55] Caller 10:  
-You know, one thing you've got to say about people like him, those who are exceptionally genius do seem to be a little more on the eccentric side.
+You know, one thing you've got to say about people like him, those who are exceptionally genius do seem to be a little more on the eccentric side. And...
 
 [01:45:06] Art Bell:  
 Eccentric, yes. He's definitely eccentric.
 
 [01:45:10] Caller 10:  
-Now you know, I think I just like to use that word because I'd like to be polite as the only thing he's touched.
+Now you know, I think I just like to use that word because I'd like to be polite as opposed to saying he was touched.
 
 [01:45:17] Art Bell:  
 Well, yeah, maybe, maybe. But you know, the people that are touched a bit are the ones, as Darrell said, who tend to make the breakthroughs because they refuse to recognize the impossible.
@@ -3547,7 +3541,13 @@ Oh, Art.
 Hi.
 
 [02:36:50] Caller 34 (Nick):  
-Hi, from a fellow ham and a trucker. All right. I just want to let you know, me and a bunch of other trucker type hams, I'm in Loudon, Tennessee. My name is Nick, and I run Virginia and Carolina to Tennessee.
+Hi, from a fellow ham and a trucker.
+
+[02:36:52] Art Bell:  
+All right.
+
+[02:36:53] Caller 34 (Nick):  
+I just want to let you know, me and a bunch of other trucker type hams, I-I'm in Loudon, Tennessee. Name is Nick, and I run Virginia and the Carolinas to Tennessee.
 
 [02:37:01] Art Bell:  
 Yes, sir.
@@ -4420,7 +4420,13 @@ Listen, I'm at the bottom of the hour, and I've got to scoot.
 Tell her to drink coffee.
 
 [03:04:28] Art Bell:  
-Oh, oh, I know. Thank you, dear. All right. right, take care. We'll be right back. This is CBC.
+All r- Oh, I know. Thank you, dear.
+
+[03:04:29] Caller 51:  
+When she gets her attacks.
+
+[03:04:30] Art Bell:  
+All right, take care. We'll be right back. This is CBC.
 
 [03:05:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -4992,16 +4998,28 @@ But let me tell you one thing. I'll give you my opinion about Mister Bell. I thi
 I am still considering Doctor Bell. I thought he was fascinating, and so I'm sorry I can't be. You know, I'm thinking it over, so I can't be pinned down more than that right now. But I will render up to you my opinion. I am very thoughtful about Doctor Bell, and I do not dismiss him easily. And we may have him back. You know, it's one of those things that you listen and you digest and you try and decide not easily. West of the Rockies, you're on the air. Hi.
 
 [03:24:20] Caller 61 (Italian Stallion):  
-Hi. This is the Italian Stallion.
+Hi, Art. This is the Italian Stallion.
 
 [03:24:22] Art Bell:  
 Yes, sir.
 
 [03:24:22] Caller 61 (Italian Stallion):  
-I just want to compliment you on that rerun show, John Zajac. On Sunday, yes. He was right on with a lot of stuff, but I think a real interesting show would be on insects because insects will be here when we all die, and they'll be here long after the world has come to an end. They tell us when.
+I just want to compliment you on that rerun show, John Zajac.
+
+[03:24:26] Art Bell:  
+On Sunday, yes.
+
+[03:24:27] Caller 61 (Italian Stallion):  
+You, you... He was right on with a lot of stuff, but I think a real interesting show would be on insects because insects will be here when we all die, and they'll be here long after the world has come to an end. They tell us when...
 
 [03:24:42] Art Bell:  
-Well, you know something. Just thinking, just thinking about that is a good reason to step on a couple today. First-time caller line, you're on the air. Hello.
+Well, you know something.
+
+[03:24:43] Caller 61 (Italian Stallion):  
+How long people have been dead.
+
+[03:24:44] Art Bell:  
+Just thinking, just thinking about that is a good reason to step on a couple today. First-time caller line, you're on the air. Hello.
 
 [03:24:50] Caller 62:  
 Hey, Art, how you doing?

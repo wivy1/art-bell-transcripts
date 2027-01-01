@@ -550,13 +550,13 @@ I don't think that we understand, or at least the general public, a great deal a
 Well, sometimes it's an absolute conversation stopper. And of course, though there's this incredible fascination with death, and what we do is so public that many times people say, "Oh, so you handled such and such a case," and I'll say, "Yes, I did," but you know, I can't really talk about it-not the specifics of it. But the comment I get most frequently is, "How do you do that work? How do you do that work and not get depressed about it?"
 
 [00:47:40] Art Bell:  
-Okay, can I ask that?
+Well, okay, can I ask that?
 
 [00:47:41] Janis Amatuzio:  
-Yeah.
+And- yeah.
 
 [00:47:41] Art Bell:  
-How?
+How? How?
 
 [00:47:42] Janis Amatuzio:  
 Well, for one thing, you really feel like you're making a difference. In order for people to get on with living, they have to grieve, and in order to grieve, they have to have answers. And what we can do is to go in dispassionately and examine some very tragic and horrible circumstances, make sense of them, put them together, give people answers, and give people a chance to go on living.
@@ -840,7 +840,7 @@ So you wrote down even this sort of thing. I mean, you would think this would be
 You know, I it probably is rather unofficial, but I just you know practice a habit of always writing down my conversations because I never know when it's going to be important. I'm not writing this one down, Art.
 
 [01:15:31] Art Bell:  
-Feel free. That's quite all right. There's plenty people transcribing it out there. Believe me.
+Feel free. That's quite all right. There's plenty people transcribing it out of- out there. Believe me.
 
 [01:15:36] Janis Amatuzio:  
 Let me tell you the rest of this. She says she was overwhelmed, and she said, you know, my husband and I always slept together like spoons, and I knew immediately what she meant.

@@ -671,7 +671,7 @@ You don't have to answer any of these. I'm just I'm trying to get to the bottom 
 Right. Well, I started getting really frustrated about it. Is how I was ended up reacting, which is it's kind of weird because since we've gotten out of there and we've been sitting there talking about it, it's like you know I knew what was going on, but something wasn't letting me deal with it the way that I should have.
 
 [00:37:05] Art Bell:  
-Huh.
+Uh huh.
 
 [00:37:06] Ken:  
 You know, it was like there was some whatever it is that's there. It has an agenda. It's got a plan of something that it wants to happen.
@@ -746,7 +746,7 @@ That would be the morning that I seen it.
 It, this dark, small, whatever.
 
 [00:39:16] Ken:  
-Yes, it's a week's time, but that is this built up into this chaotic frenzy of us bailing in a very rapid fashion.
+Yes, um, this- it's a week's time, but that is this built up into this chaotic frenzy of us bailing in a very rapid fashion.
 
 [00:39:26] Art Bell:  
 When you left the house, right?
@@ -1250,7 +1250,13 @@ Yeah.
 You know, guess what? And but that's the last thing that's happened here. It's really odd. And yeah, we've been going to church every week, and you know, it's-
 
 [01:02:56] Art Bell:  
-I this is one last question I want to ask, and again, you don't have to answer it. But have either one of you considered the possibility that whatever this is is coming from one of you?
+I- this is one last question I want to ask.
+
+[01:02:59] Ken:  
+Okay.
+
+[01:02:59] Art Bell:  
+And again, you don't have to answer it. But have either one of you considered the possibility that whatever this is is coming from one of you?
 
 [01:03:09] Ken:  
 You know, we were thinking about that, but neither one of us ever had any experiences like this until being in that house ever.
@@ -1858,7 +1864,7 @@ No, I'm Pacific.
 Pacific. That would be 6:57 p.m.
 
 [01:34:28] Art Bell:  
-6:57.
+6:57 p.m.
 
 [01:34:30] Caller 4 (Dan):  
 That's when it crosses the equator.
@@ -1930,13 +1936,13 @@ Oh yes,
 Really cool,
 
 [01:37:14] Caller 5 (Jason):  
-Beautiful. Yes. But as they were above us, our minds were enlisted to where we could understand what they were saying, and I could read my friend's mind, and they gave us assignments to complete on Earth.
+Beautiful. Yes. But as they were above us, our minds were enlisted to where we could understand what they were saying, and I could read my friends' minds, and they gave us assignments to complete on Earth. In-
 
 [01:37:28] Art Bell:  
 Like what?
 
 [01:37:29] Caller 5 (Jason):  
-In the year-that's what I'm about to get to-in the year and a half since our first encounter with them, I've somehow been able to channel this great galactic music force, and so far I've completed 83 galactic songs. And they also let me know that once I was done, to get a hold of you because...
+In, in the year-that's what I'm about to get to-in the year and a half since our first encounter with them, I've somehow been able to channel this great galactic music force, and so far I've completed 83 galactic songs. And they also let me know that once I was done, to get a hold of you because...
 
 [01:37:48] Art Bell:  
 This is beginning to sound like a galactic promo.

@@ -677,13 +677,16 @@ Just like that, just like that.
 Okay, all right.
 
 [00:59:21] Laura Lee Mistycah:  
-So I instinctively, and I didn't know you could do this, but this ghost was just like getting really out of hand. So I put him in a Kryahgenetics Egg. I threw the egg around him, and he was just floored. He could not believe that anyone or anything could contain him. So he starts pounding on the shell and yelling and screaming and stinking. All of a sudden, we smell this horrible, horrible stench out there, like
+So I instinctively, and I didn't know you could do this, but this ghost was just like getting really out of hand. So I put him in a Kryahgenetics Egg. I threw the egg around him, and he was just floored. He could not believe that anyone or anything could contain him. So he starts pounding on the shell and yelling and screaming and stinking. All of a sudden, we smell this horrible, horrible stench out there.
 
-[00:59:53] Ronnie Rennae Foster:  
-Rotten eggs.
+[00:59:52] Ronnie Rennae Foster:  
+Like rotten eggs.
+
+[00:59:53] Art Bell:  
+Really?
 
 [00:59:53] Laura Lee Mistycah:  
-Really, it was real, and we all smelled it. It's not just like something one of us smelled. So I put my hand toward where this was and kind of lowered it and said, "Night, night. You're going to sleep." And he was ranting and raving, and then pretty soon he was like anesthetized, and the smell went away. And so he's like falling asleep on the floor of this egg. And now this is all etheric, right? We don't have like an actual egg out there, but it's all etheric. And so he's like asleep, so that we can start doing our work.
+It was real, and we all smelled it. It's not just like something one of us smelled. So I put my hand toward where this was and kind of lowered it and said, "Night, night. You're going to sleep." And he was ranting and raving, and then pretty soon he was like anesthetized, and the smell went away. And so he's like falling asleep on the floor of this egg. And now this is all etheric, right? We don't have like an actual egg out there, but it's all etheric. And so he's like asleep, so that we can start doing our work.
 
 [01:00:27] Art Bell:  
 Yes, but not everything that you experienced was etheric. In other words, when you actually have smells and you have tangible evidence,
@@ -2306,16 +2309,22 @@ No, no, you're, you're not a little. Listen, sir, you're all right. Ladies, I wa
 It is real, and I know I've seen them too. I call them my guides and my angels. The angels. Sometimes we have angels around us all the time. We are never ever alone. They're supporting us. They're helping us. We also have guides. Guides are people that have been physical. That's the difference between a guide and an angel. A guide has had a physical life on this planet, and now has chosen to not become physical, but to support the people here. And we, I see them all the time. You know, sometimes it's a little sparkle, sometimes it's that movement. But we're supported at all times. The other thing it can also be.
 
 [02:40:59] Art Bell:  
-What I, I'm sorry. What I see is dark. I don't. I wouldn't call them angels for a second. They're dark moving things in my peripheral vision. And if you want to call them angels, fine. But and maybe you're right. You're more into this than I am. But. That I don't see them as angels.
+What I, I'm sorry. What I see is dark. I don't. I wouldn't call them angels for a second. They're dark moving things in my peripheral vision. And if you want to call them angels, fine. But and maybe you're right. You're more into this than I am. But. That I don't see them as angels, I'm saying.
 
 [02:41:17] Laura Lee Mistycah:  
-Well, there's interdimensional beings. Is that where you're going to go with this, Ronnie?
+Well, there's interdimensional
+
+[02:41:19] Ronnie Rennae Foster:  
+Yeah.
+
+[02:41:19] Laura Lee Mistycah:  
+beings. Is that where you're going to go with this, Ronnie?
 
 [02:41:22] Ronnie Rennae Foster:  
-Right.
+Mm-hmm.
 
 [02:41:22] Laura Lee Mistycah:  
-What you might be seeing is beings that can go back and forth into dimensions, and you're just catching them while they're moving.
+Right. What you might be seeing is beings that can go back and forth into dimensions, and you're just catching them while they're moving.
 
 [02:41:32] Art Bell:  
 I would more easily buy that.

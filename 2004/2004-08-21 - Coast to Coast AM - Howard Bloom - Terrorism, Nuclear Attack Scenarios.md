@@ -554,10 +554,22 @@ Right. They're kidnapped for all practical purposes. They're perceptually kidnap
 Yeah.
 
 [00:59:47] Howard Bloom:  
-That the person who's doing the manipulation will never have to say it himself, and they are told so many of those lies that it defies belief. They are kept basically locked up in a hotel room. They are told that if you go out in public, this is something Michael believes, and it's quite true. Michael told me, "Look, the crowds out there-" We were about to go to an NAACP event that I had set up. We were traveling in the van. There was a huge crowd waiting outside. Michael said, "The crowd out there doesn't understand something. They don't understand that they love me, and because they love me, they would like to touch me, and I would like them to touch me and be able to touch every single one of them because I love them too." But a human being is no stronger than a strand of spaghetti that's been vastly overcooked. And when a number- and when a lot of people go snatching for you simultaneously, they can literally tear you apart. Absolutely, that's an accurate perception.
+That the person who's doing the manipulation will never have to say it himself, and they are told so many of those lies that it defies belief. They are kept basically locked up in a hotel room. They are told that if you go out in public, this is something Michael believes, and it's quite true. Michael told me, "Look, the crowds out there-" We were about to go to an NAACP event that I had set up. We were traveling in the van. There was a huge crowd waiting outside. Michael said, "The crowd out there doesn't understand something. They don't understand that they love me, and because they love me, they would like to touch me, and I would like them to touch me and be able to touch every single one of them because I love them too." But a human being is no stronger than a strand of spaghetti that's been vastly overcooked. And when a number- and when a lot of people go snatching for you simultaneously, they can literally tear you apart.
+
+[01:00:37] Art Bell:  
+Absolutely.
+
+[01:00:37] Howard Bloom:  
+Now that- that's an accurate perception.
 
 [01:00:39] Art Bell:  
-Oh, of course. Another, I tell you, I tell you, Howard, people who think that they want to be really famous ought to think 25 times and know the real truth of the life of people like Michael Jackson and anybody else in that class of fame. You're a prisoner of your own fame. It's something you really don't- I wouldn't wish it on anybody.
+Oh, of course.
+
+[01:00:40] Howard Bloom:  
+But the-
+
+[01:00:41] Art Bell:  
+Another, I tell you, I tell you, Howard, people who think that they want to be really famous ought to think 25 times and know the real truth of the life of people like Michael Jackson and anybody else in that class of fame. You're a prisoner of your own fame. It's something you really don't- I wouldn't wish it on anybody.
 
 [01:01:04] Howard Bloom:  
 Well, Michael appreciates it because he feels he's been given a gift by God, and that he's been given that gift so that he can give that gift in turn to everybody else who ever sees him. Everybody else he can ever touch. But the difficulty, as you just said, is that a manipulator will take advantage of the fact that he's a prisoner and will use that fact to totally separate Michael from any sort of reality, to take any tendencies in other people's cases, the managers who do this would get you involved with heroin. They would get you involved with cocaine. They would make sure that the most attractive women you've ever seen come marching into your hotel room day after day, and that there are security guards outside your hotel room to make sure that you don't go out, and that you are told that those security guards are there to protect you.
@@ -782,13 +794,13 @@ You know that they have been training in the use of nuclear weapons, of chemical
 Yes,
 
 [01:18:06] Howard Bloom:  
-And they're practicing how to make moves on machines that don't exist. Then he built the steel mill. Well, guess what happened with his steel mills? What he put the American steel industry out of business. At that point, the Japanese were looking as if they might put the American steel makers out of business, and he, for all practical purposes, put the Japanese out of business. In other words, practice counts. If practice demonstrates what your intentions are, take those intentions really seriously, because this was an economic war, and we didn't lose lives to Park Chung Hee. We did. We did not lose lives to South Korea, but the folks of Al Qaeda under Osama bin Laden, have been practicing to exterminate us using nuclear, chemical, and biological weapons. Take that practice very seriously. Then add to it, if you'd like, the following little grain of salt: 350,000 tons of Soviet nuclear materials alone have not been secured. There is no count on how much nuclear material is missing. There is no way of knowing how much of that nuclear material is in Osama's hands. But there is something we do know about.
+And they're practicing how to make moves on machines that don't exist. Then he built the steel mill. Well, guess what happened with his steel mills? What he put the American steel industry out of business. At that point, the Japanese were looking as if they might put the American steel makers out of business, and he, for all practical purposes, put the Japanese out of business. In other words, practice counts. If practice demonstrates what your intentions are, take those intentions really seriously, because this was an economic war, and we didn't lose lives to Park Chung Hee. We did. We did not lose lives to South Korea, but the folks of Al Qaeda under Osama bin Laden, have been practicing to exterminate us using nuclear, chemical, and biological weapons. Take that practice very seriously. Then add to it, if you'd like, the following little grain of salt: 350,000 tons of Soviet nuclear materials alone have not been secured. There is no count on how much nuclear material is missing. There is no way of knowing how much of that nuclear material is in Osama's hands. But there is something we do know about, and that-
 
 [01:19:23] Art Bell:  
 Are you aware of whether there are actually those famed or infamous suitcase bombs out there?
 
 [01:19:31] Howard Bloom:  
-Yes, I've followed it. It's a very confusing trail. There are many seemingly valid claims that there are suitcase bombs out there, and one of the editors of a Pakistani newspaper, who has allegedly interviewed Osama, quite a few times, had a long conversation with Ayman Zawahiri, with Osama's lieutenant, his right-hand man.
+There's- yes, I've followed it. It's a very confusing trail. There are many seemingly valid claims that there are suitcase bombs out there, and one of the editors of a Pakistani newspaper, who has allegedly interviewed Osama, quite a few times, had a long conversation with Ayman Zawahiri, with Osama's lieutenant, his right-hand man.
 
 [01:20:01] Art Bell:  
 Yes,
@@ -1763,7 +1775,7 @@ Yes, well, it's quite an understanding to have, and you know, when you draw the 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:52] Art Bell:  
-Man, there's a lot of ways to have the hell scared out of you, and tonight's show is definitely one of them. Howard Bloom will be right back. This is an awfully good question, Stephen in, I think it's Wellfleet, Massachusetts, asks: Please ask Howard Bloom, where is Osama bin Laden? Oh well, what a good question. I think he was wasn't he thought to be hanging around the Pakistani border? I mean, isn't that conventional wisdom?
+Man, there's a lot of ways to have the hell scared out of you, and tonight's show is definitely one of them. Howard Bloom will be right back. This is an awfully good question, Stephen in, I think it's Wellfleet, Massachusetts, asks: Please ask Howard Bloom, where is Osama bin Laden? Oh well, what a good question. I think he was wasn't he thought to be hanging around the Pakistani border? I mean, isn't that conventional wisdom about-
 
 [02:33:38] Howard Bloom:  
 Well, conventional wisdom is the Pakistani-Afghan border.

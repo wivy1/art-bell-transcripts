@@ -635,13 +635,13 @@ Oh.
 Number two, we are all aware of it in our fables and-
 
 [00:47:58] Art Bell:  
-That's true.
+Well, that's true.
 
 [00:47:59] Red Elk:  
-Tales like fairies and gnomes.
+Old tales like fairies and gnomes.
 
-[00:48:02] Art Bell:  
-Oh no, that's right. There are many, many fables that support what you're saying. That's true, and there have been many stories, science fiction and otherwise, about worlds below our world. And frankly, I guess we have only gone so deep. But you're telling me, I guess, that there are tunnels that go where, virtually, to the middle of the earth, to the center of the earth. Where?
+[00:48:01] Art Bell:  
+That's right. Oh no, that's right. There are many, many fables that support what you're saying. That's true, and there have been many stories, science fiction and otherwise, about worlds below our world. And frankly, I guess we have only gone so deep. But you're telling me, I guess, that there are tunnels that go where, virtually, to the middle of the earth, to the center of the earth. Where?
 
 [00:48:27] Red Elk:  
 Well, the center of the earth, my friend, is a ball of fire. There's no one that dwells within or on as us.
@@ -1583,10 +1583,10 @@ Really?
 Oh yes, yes. And she's a full blood. We adopted her.
 
 [01:51:48] Art Bell:  
-So then she doubts you in many ways, and yet runs to you when she needs.
+So then she doubts you in many ways, and yet runs to you when she has needs.
 
 [01:51:53] Red Elk:  
-Yes, yes, yes, yes. Yet, but yeah, that's a way of life, you know. Whereas my grandchildren, they have no doubt at all. I taught my oldest grandchild how to fly, you know, and how to teleport.
+Oh yes, yes, yes, yes. Yet, but yeah, that's a way of life, you know. Whereas my grandchildren, they have no doubt at all. I taught my oldest grandchild how to fly, you know, and how to teleport.
 
 [01:52:07] Art Bell:  
 Wait, wait, wait, wait. You taught your oldest grandchild how to fly.
