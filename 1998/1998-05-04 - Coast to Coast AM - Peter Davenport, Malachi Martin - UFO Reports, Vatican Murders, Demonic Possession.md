@@ -278,7 +278,7 @@ That's right.
 This is from what I would consider to be a soulless being. Either that, or otherwise, you covered the ground, television, the rest of it. So then, why? What's happening?
 
 [00:21:53] Malachi Martin:  
-Well, those of us who are engaged in the field of demonology always find, finally, the footprint of the goat, the footprint of Lucifer, and that is a very distinctive thing. Very distinctive thing, and what is disturbing is that many times young persons of this ilk are very brilliant mentally. They're not. They're not stupid. They're not dull. They're not yokels. They're not. You know. They're not stupid. On the contrary, they're quite intelligent. Outstrip their peers.
+Well, those of us who are engaged in the field of demonology always find, finally, the footprint of the goat, the footprint of Lucifer, and that is a very distinctive thing. Very distinctive thing, and what is disturbing is that many times young persons of this ilk are very brilliant mentally. They're not - they're not stupid. They're not dull. They're not yokels. They're not. You know. They're not stupid. On the contrary, they're quite intelligent. Outstrip their peers.
 
 [00:22:42] Art Bell:  
 Well, in an academic sense, yes.

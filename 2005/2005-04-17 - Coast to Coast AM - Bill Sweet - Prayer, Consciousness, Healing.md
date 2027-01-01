@@ -1497,7 +1497,7 @@ Well, that might be one possibility. The thing is, is that we don't want to anti
 And that was?
 
 [02:19:22] Bill Sweet:  
-If you were an agent for the United States government, a secret agent, CIA agent, you had vital national security information, and you were caught, and they were going to pound it out at you. It would be better to kill yourself to save the people from that being revealed. So, I mean, that was one. If you knew something, well, and maybe even relates. Maybe we can even tie into this. I don't know how, but anyway, the point is, if you know something that would do more damage than good, it might be do good to.
+If you were an agent for the United States government, a secret agent, CIA agent, you had vital national security information, and you were caught, and they were going to pound it out of you, it would be better to kill yourself to save the people from that being revealed. So, I mean, that was one. If you knew something, well, and maybe even relates. Maybe we can even tie into this. I don't know how, but anyway, the point is, if you know something that would do more damage than good, it might be do good to.
 
 [02:19:53] Art Bell:  
 Could they have stumbled into something in their research, Bill? Could they have stumbled into something of that magnitude?

@@ -479,7 +479,7 @@ Something like that. Yes.
 Yeah, short of an invasion, but a blockade, for example, which would be a general violation of international law. I'm sure that we'd see an American task force in the form of one or two, or perhaps up to five or six carrier battle groups move into the area. It would be one of those let's draw the line in the sand sort of thing.
 
 [00:55:09] Art Bell:  
-The let me play devil's advocate with you a little bit. The United States has a long reach. We control outside of Cuba, and that's by prior agreement. We pretty much control all within our sphere of influence. I mean, wouldn't you agree? Outside of Cuba,
+The let me play devil's advocate with you a little bit. The United States has a long reach. We control - outside of Cuba, and that's by prior agreement - we pretty much control all within our sphere of influence. I mean, wouldn't you agree? Outside of Cuba,
 
 [00:55:33] Charles R. Smith:  
 Well, vis-a-vis Cuba, we could easily shut it off if we wish. But we don't want to.
