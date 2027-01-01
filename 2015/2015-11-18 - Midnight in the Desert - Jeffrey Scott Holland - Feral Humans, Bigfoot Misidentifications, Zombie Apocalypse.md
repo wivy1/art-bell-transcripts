@@ -293,7 +293,7 @@ All right, once again, Jeffrey Scott Holland is here and we are discussing feral
 Fair enough.
 
 [00:28:13] Art Bell:  
-But you can't tell me in what way they. I mean,
+But you can't tell me in what way they- I mean, since-
 
 [00:28:18] Jeffrey Scott Holland:  
 The reasons are the cofactors are many. I mean, I don't claim to know what drives people to madness in general. I mean, even with or without the feral humans concept, we know that people have a tendency more and more these days to just go insane and snap.
@@ -752,7 +752,7 @@ Yeah, I can't argue with that.
 Country going crazy.
 
 [01:01:03] Art Bell:  
-No argument for me. All of that, I think, is probably true. But you're the first person that I've ever heard really assign it to the possibility of zombies,
+No argument from me. All of that, I think, is probably true. But you're the first person that I've ever heard really assign it to the possibility of zombies,
 
 [01:01:14] Jeffrey Scott Holland:  
 For lack of a better term. A lot of people, especially Walking Dead fans, I think there's this unconscious, unspoken, maybe not so unspoken, sense of us and them, where increasingly we think of everybody else, we put them in that box, and it isn't fair, but it is sort of the way the mentality is going of distrust because there's just so much crime and violence and strangeness going on, especially here in Florida. Florida is everything that everyone says it is.
@@ -1013,10 +1013,10 @@ You know, I have no idea what you're hearing.
 Oh, you were talking about as far as ratings, and I really did catch it at the end.
 
 [01:12:56] Art Bell:  
-Honestly, I wasn't talking about that.
+No, honestly, I wasn't talking about that. Now-
 
 [01:13:01] Caller 5:  
-Now I really don't know because I caught it at the end.
+I really don't know because I caught it at the end.
 
 [01:13:03] Art Bell:  
 Uh huh. I have no idea what you're hearing. Let me ask you a couple questions. All right, where are you calling from?

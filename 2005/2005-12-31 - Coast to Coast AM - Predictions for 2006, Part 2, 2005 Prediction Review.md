@@ -1208,8 +1208,8 @@ Well, I have started by speaking to people publicly already.
 [00:53:20] Art Bell:  
 Well, I mean, there's a number of individuals that I'm really wanting to become moral and good, and so I'd like to know when it's going to happen. And because I want to -
 
-[00:53:31] Caller 19 (Galactra):  
-I'm sorry, please go ahead.
+[00:53:30] Caller 19 (Galactra):  
+It's going to happen. I'm sorry, please go ahead.
 
 [00:53:32] Art Bell:  
 I want to observe the change washing over them, as it were.
@@ -1596,7 +1596,13 @@ Right.
 And I would say the death. I've got a feeling it's actually going to be Prince Philip around about maybe July, August of this year.
 
 [01:06:15] Art Bell:  
-Okay. Well, I'm sorry to hear that. Hope it doesn't happen. And appreciate the prediction. It is number 90, and we'll see. So a royal family member passes away. Now we've really run the gauntlet on these predictions. I'm telling you, we have had some wild ones. First-time caller line, you're on the air. Hi. Hello. Hello.
+Okay. Well, I'm sorry to hear that. Hope it doesn't happen. And appreciate the prediction. It is number 90, and we'll see. So a royal family member passes away. Now we've really run the gauntlet on these predictions. I'm telling you, we have had some wild ones. First-time caller line, you're on the air. Hi. Hello.
+
+[01:06:39] Caller 27 (Cat):  
+Hello?
+
+[01:06:40] Art Bell:  
+Hello?
 
 [01:06:41] Caller 27 (Cat):  
 Hi.
@@ -1662,10 +1668,10 @@ Right. Right. I would imagine a lot of people have given this question a lot of 
 Well, thanks for listening, and I really hope I'm wrong about this.
 
 [01:09:57] Art Bell:  
-I hope you're wrong.
+I hope you're wrong too.
 
 [01:09:58] Caller 27 (Cat):  
-It's only happened twice in my life, and you know this is the second time. So
+But it's only happened twice in my life, and you know this is the second time. So
 
 [01:10:01] Art Bell:  
 Got you. Thank you.
@@ -2403,10 +2409,10 @@ I'm from Calgary, Alberta.
 Okay, turn your radio off, please.
 
 [01:41:38] Caller 43 (Brenda):  
-Yes, I just did. Thank you, Dorie.
+Yes, I just did. Thank you. Sorry.
 
 [01:41:39] Art Bell:  
-And your name?
+Okay. And your name?
 
 [01:41:40] Caller 43 (Brenda):  
 It's Brenda.
@@ -2505,10 +2511,10 @@ Yes, it won't be the big one, but it will be one of them.
 All right. All right. If you do it again, we'll have to do a full interview with you, all right?
 
 [01:43:49] Caller 43 (Brenda):  
-Oh, that would be cool. All right.
+Oh, that would be cool.
 
 [01:43:50] Art Bell:  
-Thank you very much for the call and take care. So once you begin to get a record, build a record like this. If we get a super drought, food prices skyrocket, and a Coral Castle secret is revealed, she is an absolute candidate for what I've been talking about. Interviewing somebody who just keeps getting them right. First-time caller line, you're on the air. Hi.
+All right. Thank you very much for the call and take care. So once you begin to get a record, build a record like this. If we get a super drought, food prices skyrocket, and a Coral Castle secret is revealed, she is an absolute candidate for what I've been talking about. Interviewing somebody who just keeps getting them right. First-time caller line, you're on the air. Hi.
 
 [01:44:12] Caller 44:  
 Hello, Art.
@@ -2775,7 +2781,7 @@ Bye bye.
 International line, you're on the air. Hello. Hello there.
 
 [01:52:26] Caller 49 (Andy):  
-Hello.
+Hello? Art?
 
 [01:52:26] Art Bell:  
 Yes, yes, indeed. Where are you calling from?

@@ -149,10 +149,10 @@ Well, legally, they didn't have that right.
 Yeah, and I think that he done something to her to put her in that position.
 
 [00:17:46] Art Bell:  
-Well, here's what I think. Why didn't he divorce her and allow the parents to have legal custody? Because he could have, and that's what I wondered about all along. Could there been another issue about why he didn't do that? Well, maybe, huh? I mean, he had a wife and a couple of children beyond Terri. So I don't know. You know, that's one of those things that we're not going to be done with for a very long time. For those who think the Schiavo thing is over, wrong. It's going to shape American law, no matter what they say about how this was just one specific law for one specific case. Believe me, this has affected the entire country. International line, you're on the air. Hello. Sorry, now you're on the air. Hi.
+Well, here's what I think. Why didn't he divorce her and allow the parents to have legal custody? Because he could have, and that's what I wondered about all along. Could there been another issue about why he didn't do that? Well, maybe, huh? I mean, he had a wife and a couple of children beyond Terri. So I don't know. You know, that's one of those things that we're not going to be done with for a very long time. For those who think the Schiavo thing is over, wrong. It's going to shape American law, no matter what they say about how this was just one specific law for one specific case. Believe me, this has affected the entire country. International line, you're on the air. Hello. Sorry, now you're on the air. Hi. Hello.
 
 [00:18:35] Caller 4 (Andy):  
-Hello. It's Andy calling from the Great White North.
+It's Andy calling from the Great White North.
 
 [00:18:37] Art Bell:  
 Yes, sir.
@@ -260,10 +260,10 @@ He's call - he was calling and saying that he was a devil and he was possessed i
 Well -
 
 [00:26:05] Caller 5 (Alan):  
-But anyway -
+But anyway, keep up -
 
 [00:26:06] Art Bell:  
-Maybe the devil is pathetic, sir. Think of it that way. Perhaps he is. Perhaps he's got no sophisticated sense of humor whatsoever. Perhaps actually the devil is a simpleton, doing really evil stuff. Wildcard line, you're on the air. Hello.
+Maybe, maybe the devil is pathetic, sir. Think of it that way. Perhaps he is. Perhaps he's got no sophisticated sense of humor whatsoever. Perhaps actually the devil is a simpleton, doing really evil stuff. Wildcard line, you're on the air. Hello.
 
 [00:26:26] Caller 6:  
 Well, good morning, Mr. Bell. How are you doing?

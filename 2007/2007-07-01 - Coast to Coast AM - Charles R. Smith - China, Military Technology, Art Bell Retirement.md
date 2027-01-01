@@ -623,10 +623,10 @@ Well, treasury bills, notwithstanding, I mean they wouldn't want to escalate pas
 Well, once again, you have to keep in mind one of the reasons why we got involved in the Korean War was because of a misperception on both parts. We did not anticipate that the Chinese would have the capability of flying the MiG-15, then the most sophisticated aircraft in the world, and it came as a rude shock that they were quite capable of dealing at a high tech level. Do not, under any circumstances, underestimate their capabilities or a determination. They would quite willingly sacrifice at a nine or ten to one ratio if they could bring, say, fifty to a hundred thousand casualties. They do not, and this is right out of the OCMC-that's the Office of Military Command in PLA headquarters doctrine, they do not believe that we have the guts to take that kind of loss and walk without walking away. They've witnessed us more than once do that. So, do you think we would absorb 50,000 casualties, especially in say a three to six month period?
 
 [01:08:34] Art Bell:  
-Well, I think that the ten or twenty to one or a hundred to one ratio that you say they can absorb, they would be absorbing that and more if they let it escalate too far. You know, I'm pointing out that they're you know in an end game, there there are no competition.
+Well, I think that the ten or twenty to one or a hundred to one ratio that you say they can absorb, they would be absorbing that and more if they let it escalate too far. You know, I'm pointing out that they're you know in an end game, they're, they're no competition.
 
 [01:08:54] Charles R. Smith:  
-This is where again we have to be very careful about what is their capabilities. Keep in mind, the Chinese are fielding the DF-31, which is a road mobile intercontinental ballistic missile. We also have the wonderful event that followed 1996, where General Zong Gang Kai, then the number two commander of the PLA, said basically, you would not want to lose Los Angeles if you get with get into a scrap with us over-
+This is where again we have to be very careful about what is their capabilities. Keep in mind, the Chinese are fielding the DF-31, which is a road mobile intercontinental ballistic missile. We also have the wonderful event that followed 1996, where General Xiong Guangkai, then the number two commander of the PLA, said basically, you would not want to lose Los Angeles if you get with get into a scrap with us over Taiwan.
 
 [01:09:25] Art Bell:  
 Yeah, I remember that.
@@ -686,7 +686,7 @@ I like to refer to him as still crazy after all these years. The Chinese do worr
 That's right, I guess. Sure.
 
 [01:12:36] Charles R. Smith:  
-Bankrupt, trying to reformat it.
+They were gonna go bankrupt trying to reformat it.
 
 [01:12:38] Art Bell:  
 Sure.
@@ -1376,7 +1376,7 @@ The airborne laser, which I'm pretty much the only journalist that's ever been a
 Okay, Mark, do you have a question for Charles?
 
 [02:13:11] Caller 14 (Mark):  
-Yeah, I was just to come back and just let you know that we got 20 interceptors in the ground up here now in Alaska, each with single kill vehicles for intercepting reentry vehicles in space, and we got four in California. But the question to Charles is that you should go to China. I've written several stories that the Chinese military never did like, and then was able to work things out to go there. And I've had some quite interesting and deep access with the Chinese military. And our military is working directly with the Chinese military in hotlines and visits. They just had the first visit of a Chinese naval vessel into Tokyo Bay. So there's some very interesting things that are going on. And as a journalist and a guy who likes to keep on on China, I would really like to question to you to go to consider to go to China.
+Yeah, I was just to come back and just let you know that we got 20 interceptors in the ground up here now in Alaska, each with single kill vehicles for intercepting reentry vehicles in space, and we got four in California. But the question to Charles is that you should go to China. I've written several stories that the Chinese military never did like, and then was able to work things out to go there. And I've had some quite interesting and deep access with the Chinese military. And our military is working directly with the Chinese military in hotlines and visits. They just had the first visit of a Chinese naval vessel into Tokyo Bay. So there's some very interesting things that are going on. And as a journalist and a guy who likes to keep on on China, I would really like to question to you to go to consider to go to China at some-
 
 [02:14:11] Art Bell:  
 So you think he would be safe?
@@ -1625,7 +1625,7 @@ Okay, to Joey in Houston, Texas. You're on with Charles.
 Yes, I just wanted to ask, what is their submarine technology like? Is it pretty advanced?
 
 [02:31:38] Charles R. Smith:  
-They're currently fielding two fairly advanced submarines: the Type 93 and the Type 94. 93 is an attack submarine, basic equivalent to the early L.A. class, mainly Russian technology from the Victor III and the Charlie class attack subs. Their Type 94, the Jin, which is a ballistic missile sub, think of that as kind of an upgraded version of the Russian Delta class. They have two boats in the water. They can carry 16 ballistic missiles that can reach any city in the United States.
+They're currently fielding two fairly advanced submarines: the Type 93 and the Type 94. 93 is an attack submarine, basic equivalent to the early L.A. class, mainly Russian technology from the Victor III and the Charlie class attack subs. Their Type 94, the Jin, which is a ballistic missile sub, think of that as kind of an uprated version of the Russian Delta class. They have two boats in the water. They can carry 16 ballistic missiles that can reach any city in the United States.
 
 [02:32:20] Art Bell:  
 Okay. To Stephen in New Jersey, you're on with Charles Smith.

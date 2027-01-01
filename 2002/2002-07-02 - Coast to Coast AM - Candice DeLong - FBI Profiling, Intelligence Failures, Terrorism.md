@@ -323,10 +323,10 @@ I think that the Verdens made a mistake with the people they originally selected
 The ambassadors, you mean?
 
 [00:40:15] Caller 7:  
-Yeah,
+Yeah, yeah.
 
 [00:40:15] Art Bell:  
-Yeah. Yeah.
+Yeah.
 
 [00:40:16] Caller 7:  
 Those are the way I look at it. Someone who's a successful product of a collapsing civilization is kind of like a tyrannosaurus at the end of the dinosaur age.
@@ -533,10 +533,10 @@ That's what this story sounds like, though.
 Well,
 
 [00:57:39] Art Bell:  
-Now, how would you? I mean, if let's just what if? What if the story is true? If it's true, would that give you pause? In other words, I understand we're in a war, and it's going to be hard to know when we've gone too far, when we have begun to destroy the very things we say we're fighting to protect. Right,
+Now, how would you? I mean, if let's just what if? What if the story is true? If it's true, would that give you pause? In other words, I understand we're in a war, and it's going to be hard to know when we've gone too far, when we have begun to destroy the very things we say we're fighting to protect.
 
 [00:58:02] Candice DeLong:  
-Right. I you know, what I'm thinking is that, and this I'm just this is a guesstimate here, based on 20 years with the bureau and having been involved in library projects myself.
+Right, right. I you know, what I'm thinking is that, and this I'm just this is a guesstimate here, based on 20 years with the bureau and having been involved in library projects myself.
 
 [00:58:13] Art Bell:  
 Right.
@@ -1269,7 +1269,7 @@ Well, that's a very specific question. I let me answer what I was going to say b
 That's right.
 
 [01:53:06] Candice DeLong:  
-Couldn't say.
+Couldn't say. Just couldn't say.
 
 [01:53:07] Art Bell:  
 The use it or lose it thing, or would. Well, of course, there's no way of knowing, but it is similar in some ways to the Unabomber.
@@ -1989,10 +1989,16 @@ And I don't think we're going to be hit hard again until around December sometim
 They weren't afraid to awaken the sleeping giant on 9/11, and you know, I mean, it didn't stop them. The fact that we would get angry, the fact that we would get conservative, the fact that we would get tough, that didn't scare them. They did it anyway, right?
 
 [02:44:11] Caller 11:  
-Well, right, but they had to pick a moment. I mean, they weren't going to do it. You know, they're thinking now. I think at this point, it would be suicide for them to hit us again hard because the backlash would be just so. You know, the borders would close up, student visas would end overnight. You know, all the things that are important to them would dry up immediately. All right.
+Well, right, but they had to pick a moment. I mean, they weren't going to do it. You know, they're thinking now. I think at this point, it would be suicide for them to hit us again hard because the backlash would be just so. You know, the borders would close up, student visas would end overnight. You know, all the things that are important to them would dry up immediately. So-
 
 [02:44:35] Art Bell:  
-Well, it's a good question, Candice. Would they, if they hit us again, would they be going too far with all those repercussions that would close their opportunity for warfare down? Would that stop them from hitting us again?
+All right. Well, it's a good question, Candice. Would they, if they hit us again, would they be going too far with all those repercussions that would close their opportunity for warfare down?
+
+[02:44:46] Candice DeLong:  
+I think-
+
+[02:44:46] Art Bell:  
+Would that stop them from hitting us again?
 
 [02:44:48] Candice DeLong:  
 I don't. I think that this gentleman has thought of some things that perhaps the terrorists haven't. You know, you're right. It's not in the terrorist's best interest to hit us hard again. However, let's not forget that when Congress voted whether or not to go to war, every single one of them-liberal and conservative, Democrat and Republican-with the exception of one lone dissenting vote-voted to go get them. And there was no ifs, ands, or buts. I don't really think the terrorists have thought all of these things through. And if we stop all student visas and kick everybody out of the country that we think doesn't belong here, they're still going to find that's not going to bother them. They're still going to find another way to infiltrate and to get in. Look at this, Jose Padilla. I hate to you know beat a drum here, but here's an American, born and bred in America, raised on the streets of Chicago, and he was recruited. That's how they'll do it.

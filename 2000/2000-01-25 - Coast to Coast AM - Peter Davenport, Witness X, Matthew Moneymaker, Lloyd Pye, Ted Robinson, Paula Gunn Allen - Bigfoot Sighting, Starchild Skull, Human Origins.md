@@ -1472,10 +1472,10 @@ Well, there are two possibilities here. I don't want to speculate, although I, y
 Boy, it sure is.
 
 [01:38:46] Ted Robinson:  
-The if you look at the skull from the top, and I don't know if you can do that, but the skull is very broad across from one side to the other. There is what I would call an enormous temporal bossing, which would suggest to me that this was a highly intelligent creature. I don't know if you noticed the article, but there's a Canadian pathologist that still has the brain of Einstein, and there was a report recently. I guess it's still being studied because what they found is that the temporal region is missing a fissure. The fissure is filled in with brain tissue, and the cerebral cortex of Einstein was 15% larger than the average human. And they well,
+The if you look at the skull from the top, and I don't know if you can do that, but the skull is very broad across from one side to the other. There is what I would call an enormous temporal bossing, which would suggest to me that this was a highly intelligent creature. I don't know if you noticed the article, but there's a Canadian pathologist that still has the brain of Einstein, and there was a report recently. I guess it's still being studied because what they found is that the temporal region is missing a fissure. The fissure is filled in with brain tissue, and the cerebral cortex of Einstein was 15% larger than the average human. And they think that-
 
 [01:39:33] Art Bell:  
-I didn't know that.
+Well, I didn't know that.
 
 [01:39:34] Ted Robinson:  
 Yeah, they think that this may be why he was so intelligent when it came to mathematics and spatial concepts. And this particular skull, even though it is apparently the skull of a five-year-old, had huge temporal bossing. It's also very unusually short from front to back. One of the most striking things is the flattening. Now, this is not cradle boarding. There is flattening at an angle, which runs down from the top of the skull towards the foramen magnum, which is where the spinal cord comes through. And it it practically, it's interesting. I belong to a surgical journal club, and I there was a neurosurgeon giving a talk one night, so I just thought I'd throw a little bit of a curveball at him, and I took the CT scans with me, and he was struck by how unusual the CT scans were. And I said to him, Andrew, I said, you know, is there room in this skull for a cerebellum? And he agreed that there didn't appear to be it. I mean, it would seem that this brain must have been wired very differently from a human brain.
@@ -2030,10 +2030,16 @@ Okay, and
 That's the newest book.
 
 [02:22:54] Art Bell:  
-All right. Is that a separate from your website, or
+All right. Is that a separate from your website, or-
 
 [02:22:59] Paula Gunn Allen:  
-No? They're listed on my website, or they can all be gotten at Amazon dot com or whatever.
+No. They're listed on my website,
+
+[02:23:01] Art Bell:  
+They're both- All right. All right.
+
+[02:23:01] Paula Gunn Allen:  
+Or they can all be gotten at Amazon dot com or whatever.
 
 [02:23:03] Art Bell:  
 All right, Doctor. Thank you so very, very much for coming on tonight and passing all this on to us.
@@ -2368,7 +2374,7 @@ Okay. I just find it amazing that with all the things that are going on, the mos
 Well, not not not here. You don't hear me chatting much about that.
 
 [02:43:15] Caller 2 (John):  
-No, of course not. You've written your book, which is just astounding.
+No, fortunately you've written your book, which is just astounding.
 
 [02:43:18] Art Bell:  
 Not oh, you my book?

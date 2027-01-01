@@ -336,7 +336,13 @@ Sometimes, but sometimes not. I mean, I've seen these National Geographic progra
 Oh Well, we've all seen those. Yeah, that's true. All right, listen, bud, I've got to take off. We're at the top of the hour.
 
 [00:39:50] Caller 7 (Richard):  
-Try and get her back on again, Art. She was great.
+Okay. Try and-
+
+[00:39:51] Art Bell:  
+Thank you-
+
+[00:39:51] Caller 7 (Richard):  
+get her back on again, Art. She was great.
 
 [00:39:53] Art Bell:  
 Oh, she was great. No question about it. Yes, clothing, why? Is it just modesty? Is that the only reason we wear clothes? I'm Art Bell. Oh, I'll tell you, folks, if you can see me, you really can see for kilometers. See, I'm converting. Good morning, I'm Art Bell and this is Coast to Coast AM. Coming up in a moment, this is going to be a challenge, I think, for Stephan Schwartz. Stephan Schwartz, research associate of Cognitive Sciences Laboratory of the Laboratories for Fundamental Research, is one of the world's leading experts on practical applications of remote viewing, as well as other aspects of extraordinary human functioning. For almost 20 years, he was the research director and chairman of the Mobius Society. The laboratory carried out research into remote viewing, creativity, therapeutic intent, and other areas of human performance. He is the co-author of over 30 technical papers, four books, numerous magazine pieces. Stephan is editor of the SchwartzReport, an international daily web publication. He is a former special assistant for research and analysis to the chief of naval operations, editor of Sea Power magazine, and staffer of National Geographic Society. He's founder of the Society for Anthropology of Consciousness, the International Remote Viewing Association, and the International Society for the Study of Subtle Energies and Energy Medicine, and is a member of the Parapsychology Association. Now, having studied human abilities, perhaps he'd be one to comment on this young Russian gal we talked about a little while ago. In a moment, Stephan Schwartz.

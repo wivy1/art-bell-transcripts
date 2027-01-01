@@ -745,7 +745,13 @@ George Noory, back with you on Coast to Coast AM with my guest, Dr. Eugene Mallo
 Well, when it becomes practical is the issue, not if. It's going to become practical, whether or not there's an official support.
 
 [01:16:01] George Noory:  
-And speak up in that. Speak up in that telephone if you can, J—
+And speak up in that-
+
+[01:16:01] Eugene Mallove:  
+There are private companies work-
+
+[01:16:02] George Noory:  
+Speak up in that telephone if you can, J—
 
 [01:16:03] Eugene Mallove:  
 Yeah, there are plenty of companies working. Is that loud enough?
@@ -1506,13 +1512,19 @@ It remains to be seen whether he will produce a demonstration device or a real u
 All right, let's go to some of the calls. Okay, as we promised, wildcard caller out there in New York, New York. I feel for you today, Mike. Welcome to Coast to Coast. Hi, Michael.
 
 [02:34:12] Caller 20 (Mike):  
-Hi, how are you? I am really very much interested listening to you, and what I hear is really fascinating. I just hope that this one day we could get this going because it really saves saves the humanity. Yes,
+Hi, how are you? I am really very much interested listening to you, and what I hear is really fascinating. I just hope that this one day we could get this going because it really saves saves the humanity.
 
 [02:34:33] Eugene Mallove:  
-I would agree with that.
+Yes, I would agree with that.
 
 [02:34:34] Caller 20 (Mike):  
-It's me too. Me too. It is a dream. It is it's a dream that I pray to God it could be real.
+It's-
+
+[02:34:35] George Noory:  
+Me too. Throw me in there too.
+
+[02:34:37] Caller 20 (Mike):  
+It is a dream. It is it's a dream that I pray to God it could be real.
 
 [02:34:41] Eugene Mallove:  
 It is real.
@@ -1800,10 +1812,10 @@ So, in the future, we're going to have free energy where the cost of energy is v
 I was going to hit you up for about fifty bucks tonight. After
 
 [02:56:45] Eugene Mallove:  
-Yeah, but you know, the thing we're more concerned about is the hazard of fuel, of the hazard of depending on Saudi Arabia, as an example, for or the Gulf region of the world as our main source of energy here in the United States, that's the scary thing, and the pollution of the environment. Okay, whether or not there is a global warming or a threat of global warming, there will be no global threat of warming if we have fuels that do not liberate carbon.
+Yeah, but you know, the thing we're more concerned about is the hazard of fuel, of the hazard of depending on Saudi Arabia, as an example, for or the Gulf region of the world as our main source of energy here in the United States, that's the scary thing, and the pollution of the environment. Okay, whether or not there is a global warming or a threat of global warming, there will be no global threat of warming if we have fuels that do not liberate carbon dioxide into the atmosphere.
 
 [02:57:22] George Noory:  
-I agree with. I just just hope that somebody's got the guts to do this. Let's go to the wild card caller, British Columbia, Claudia. Welcome to Coast to Coast. Hello, Claudia.
+Well, I agree with- I just just hope that somebody's got the guts to do this. Let's go to the wild card caller, British Columbia, Claudia. Welcome to Coast to Coast. Hello, Claudia.
 
 [02:57:33] Caller 23 (Claudia):  
 Good morning, George. Good morning, Dr. Mallove. Dr. Mallove.
@@ -2090,7 +2102,7 @@ But anyway, yeah, you're right. The thing is, you go up to Ketchikan, you're 18 
 Oh yes,
 
 [03:06:03] Caller 25 (Jack):  
-Yeah, Wayne. Wayne, I talked to him personally.
+Yeah, Wayne. Wayne, I talked to him personally a couple times.
 
 [03:06:06] George Noory:  
 He's got some interesting theories.
@@ -2460,7 +2472,13 @@ Okay. In which it was called the Urey-Miller experiment. In which Urey-Miller ex
 But let us see. Let's take a wait and see attitude about that particular matter.
 
 [03:29:12] George Noory:  
-Okay. Well, thank you very much. All right. Thank you, Bill. Appreciate you being on the program. You know, the theory that you subscribe to about the ether, the ether, right? How old is the theory, or did it just come about during, let's say, the Einsteinian period?
+Okay. Well, thank you very much. All right. Thank you, Bill. Appreciate you being on the program. You know, the theory that you subscribe to about the ether.
+
+[03:29:21] Eugene Mallove:  
+The ether, right.
+
+[03:29:24] George Noory:  
+How old is the theory, or did it just come about during, let's say, the Einsteinian period?
 
 [03:29:32] Eugene Mallove:  
 It came about actually in ancient Greek times.

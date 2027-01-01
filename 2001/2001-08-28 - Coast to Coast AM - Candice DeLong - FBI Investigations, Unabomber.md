@@ -1196,7 +1196,13 @@ Good morning, everybody. Candice DeLong, 20 years in the FBI, is my guest, and w
 Mm-hmm.
 
 [01:04:54] Art Bell:  
-And what I had no doubt. I mean, what you? Well, okay. What did you do all that time, all those weeks that you were there? What was a day like? I mean, did you follow him around? Was that it?
+And what-
+
+[01:04:56] Candice DeLong:  
+I had no doubt.
+
+[01:04:57] Art Bell:  
+I mean, what'd you- Well, okay. What did you do all that time, all those weeks that you were there? What was a day like? I mean, did you follow him around? Was that it?
 
 [01:05:05] Candice DeLong:  
 No. The first three weeks we were there, we were stationed out of Helena, which is 60 miles from Lincoln, and we were running around all over Montana, following leads. We had to establish a lot of things. We had to figure out how was he getting from Lincoln, Montana, to San Francisco, or any of these other places. Was he renting a car? Was he taking the bus? Was he hitching? How was he doing that?
@@ -1268,7 +1274,7 @@ Misguided for sure. But then finally, the judge signs, and you and I suppose a w
 Not exactly. What I left out here was after three weeks of my partners and I running around Montana, trying to establish probable cause, and we were able to determine that he had been taking the local bus system or the interstate bus system to get from here to there. After we were able to establish that, then my partner and I went undercover up in Lincoln, posing as the National Geographic. Right. Right. And at that point, we rented a motel room that gave us a good vantage point. We call that a perch in law enforcement, and where we were able to look at the intersection of Stemple Pass Road, and where he would have had to his cabin was up Stemple Pass Road a few miles. Had he come down off Stemple Pass Road to mail a bomb, we would have seen him.
 
 [01:11:14] Art Bell:  
-So, in other words, you were prepared if you thought, in other words, if you saw him with a package and on his way to mail something, what would you have done? Would you have allowed?
+So, in other words, you were prepared if you thought, in other words, if you saw him with a package and on his way to mail something, what would you have done? Would you have allowed him-
 
 [01:11:23] Candice DeLong:  
 Well, that actually happened a couple of times.
@@ -1277,7 +1283,7 @@ Well, that actually happened a couple of times.
 Really? I mean, what do you do?
 
 [01:11:28] Candice DeLong:  
-All right, it's in chapter 15.
+Art, it's in chapter 15.
 
 [01:11:30] Art Bell:  
 Okay.
@@ -2534,7 +2540,7 @@ Ruby Ridge was going to be the next one. I was going to ask you.
 Yeah, when actually most people don't realize this, but Ruby Ridge was before Waco happened.
 
 [02:17:15] Art Bell:  
-Some pretty rough stuff at Ruby Ridge. Once again, the FBI called in absolutely. I know, but you correct me if I'm wrong here. Didn't this begin over a gun barrel that was maybe a quarter or half an inch or something too much sawed off, but a tiny amount, relatively?
+Some pretty rough stuff at Ruby Ridge. Once again, the FBI called in absolutely. I know, but you correct me if I'm wrong here. Didn't this begin over a gun barrel that was maybe a quarter or half an inch or something too much sawed off, but a tiny amount, relatively. Isn't that what-
 
 [02:17:33] Candice DeLong:  
 Well, I don't know the exact details. All I know is that it was another federal agency had him on a some kind of weapons charge, and sent up the U.S. marshals to get him, and things went from bad to worse. I can tell you that when I was in Montana on the Kaczynski situation, we had many, many long hours and many discussions about how to arrest Kaczynski, and we felt that as very strongly as a result of what happened at Ruby Ridge and Waco, that the best way to get Kaczynski and to not and to avoid another Ruby Ridge or Waco, lure him out and mug him when he comes to town, you know, scoop him, lure him out, grab him. There's no reason for a Cecil B. DeMille production here. The guy's going to come out of his cabin. If he doesn't come out, we'll lure him out. We grab him, put him in cuffs.
@@ -2597,7 +2603,7 @@ Except 12-year-old girls don't have heart attacks.
 Right.
 
 [02:20:55] Candice DeLong:  
-And so they made the connection, and pretty soon it was verified that it was Tylenol tainted? Tylenol, and the race was on. And one week after all these people died, extortion note was received by the makers of Tylenol, saying, "For $1 million, I'll stop the killing. Deposit $1 million in this account," and he gave an account number.
+And so they made the connection, and pretty soon it was verified that it was Tylenol, tainted Tylenol, and the race was on. And one week after all these people died, extortion note was received by the makers of Tylenol, saying, "For $1 million, I'll stop the killing. Deposit $1 million in this account," and he gave an account number.
 
 [02:21:17] Art Bell:  
 Did they want to pay?
@@ -2861,7 +2867,7 @@ Psychics are the second wave of predators.
 Ooh.
 
 [02:37:51] Candice DeLong:  
-This is what I have to say to psychics because I worked cases. The vast majority of cases that I worked as a profiler had to do with missing people and murdered people, women and children. And psychics come out of, and they all say the same thing. I see water. I see fence. You know, and this is what I have to say to them: hand them a shovel and say, "Really, you know what the you know what the victim is here. Show me where you are going to dig." I have never known, ever, in my 20 years as an agent of a psychic to be accurate. Never.
+This is what I have to say to psychics because I worked cases. The vast majority of cases that I worked as a profiler had to do with missing people and murdered people, women and children. And psychics come out of, and they all say the same thing. I see water. I see fence. You know, and this is what I have to say to them: hand them a shovel and say, "Really, you know where the- you know where the victim is? Here. Show me where you are going to dig." I have never known, ever, in my 20 years as an agent of a psychic to be accurate. Never.
 
 [02:38:28] Art Bell:  
 Never.
@@ -2873,7 +2879,7 @@ Never. If they were that good, and if there were so many of them that are that g
 Actually, let me turn it on you. How many missing people do we have in unsolved murders?
 
 [02:38:48] Candice DeLong:  
-Goodness, I-I annually.
+Goodness, I-I- Annually?
 
 [02:38:51] Art Bell:  
 No, I mean, well, I okay, annually, I guess.

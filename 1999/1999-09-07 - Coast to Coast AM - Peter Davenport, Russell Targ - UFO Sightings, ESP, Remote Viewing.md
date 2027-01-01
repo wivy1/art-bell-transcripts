@@ -1396,7 +1396,13 @@ And then report back what you experience. And historically, over thousands of ye
 No, no, it's not, Russell. I've felt it. I felt it. I had this. You know, I've done a million programs on out-of-body experiences. And in Paris, France, when I was on vacation, I had one. It was instant. It was unwelcome. It was un- Oh, I don't know about unwelcome. It was. I had no precursor. It just flat happened, and I was suddenly up above Paris, not particularly paying attention to it at all, in this state of ecstasy that it's. I can't even describe it. Words would never describe it, and it so shocked me and surprised me that I popped right back in, and I felt it for that moment. But Russell, I don't know that that incredible thing that happened to me to be anything that is not a function of a living human mind.
 
 [02:34:25] Russell Targ:  
-The oceanic. Well, it is a function of a living human mind. But what you experience is an oceanic feeling of connection with one another.
+The oceanic. Well, it is a function of a living human mind.
+
+[02:34:28] Art Bell:  
+Living human mind. Yeah.
+
+[02:34:30] Russell Targ:  
+But what you experience is an oceanic feeling of connection with one another.
 
 [02:34:36] Art Bell:  
 Yes,

@@ -134,7 +134,7 @@ Yeah. Well.
 Yes, there are, sir.
 
 [00:24:22] Caller 2:  
-I'm tired of picking up and moving. Yeah. There's three in the country.
+Outside of picking up and moving, yeah. There's three in the country.
 
 [00:24:26] Art Bell:  
 Well, I mean, yeah, but there are other schools for gifted children. They're not. They're a rarity, but they're not that rare.
@@ -308,7 +308,7 @@ And I was kind of glad I was on the phone with a friend of mine when all this wa
 The entity passed through you.
 
 [00:30:52] Caller 4:  
-I tried calling you, and you had your special line about people being attacked.
+I tried calling you when you had your special line about people being attacked.
 
 [00:30:54] Art Bell:  
 Right, I understand. Very busy. What did it feel like when this happened?
@@ -1334,7 +1334,13 @@ Oh, somebody attacking a phone company switch in Pahrump.
 I don't know what happened. Anyway, maybe we touched on something. They didn't. Here was my little speech. It's Christmas time. Every, you know, it's almost Christmas, and people are sick of malls. I wasn't born to shop at all. I was born to tinker and play, and that's what I do. I don't shop. I avoid it like plague. And so everybody's doing their shopping, or a lot of people are on the internet. You go to these websites to order something for somebody. It's so easy. It's so easy to shop on the internet, and you get this little lock symbol when you get into the portion where you're buying, actually buying something, and that indicates you're on a secure server. And so you give out your credit card information and God knows what all your information. And people are under the impression that that information is secure and safe. Once they see that little lock symbol, true or false?
 
 [01:48:23] Kevin Mitnick:  
-Well, it depends. What that little lock symbol really indicates is when you're sending your financial information, such as your credit card number, to a website. Right. While that information is being transmitted, it's encrypted. It's scrambled. So somebody that's monitoring any type of communications going between those two points will just see gibberish. Now, the problem is most of these websites out there-it really depends who the e-commerce site belongs to-is that they store this financial information in the clear. So what happens is when computer intruders are able to break into these companies, like I think CD Universe was one, Egghead, what happens is they get access to the entire store. So in other words, credit card numbers.
+Well, it depends. What that little lock symbol really indicates is when you're sending your financial information, such as your credit card number, to a website. Right. While that information is being transmitted, it's encrypted. It's scrambled. So somebody that's monitoring any type of communications going between those two points will just see gibberish. Now, the problem is most of these websites out there-it really depends who the e-commerce site belongs to-is that they store this financial information in the clear. So what happens is when computer intruders are able to break into these companies, like I think CD Universe was one, Egghead, what happens is they get access to the entire store.
+
+[01:49:11] Art Bell:  
+So in other words, they-
+
+[01:49:11] Kevin Mitnick:  
+Credit card numbers.
 
 [01:49:12] Art Bell:  
 Yeah, they're not actually getting the information as you're transmitting it; they're getting it where it's being stored.
@@ -2360,7 +2366,13 @@ Well, yes, you're natural, but you've been away from it so long.
 Oh, but I've been keeping up. I've.
 
 [02:34:32] Caller 13:  
-How do you keep up without reading? Reading. That's a lab experience. That's what I mean.
+How do you keep up without-
+
+[02:34:33] Kevin Mitnick:  
+Reading, reading and reading.
+
+[02:34:35] Caller 13:  
+You have no lab experience. That's what I mean.
 
 [02:34:37] Kevin Mitnick:  
 A lot of reading, reading, and reading, and a lot of things in information security doesn't change. The applications, the OSes change. The some of the you know and vulnerabilities associated with the applications and OS changes, but there's other vulnerabilities that never seem to change, and that really has to do with a book I'm writing on social engineering.

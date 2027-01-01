@@ -37,7 +37,7 @@ Well, fascinating. So, in other words, you don't know if they reported you for s
 It's possible. It's possible that some number of people in ISIS had reported that page and asked it to be taken down. And because Facebook is somewhat notorious for its real name policy, and by real name policy, I mean if they if you get out of bed with your right foot on first instead of your left foot, they may freeze your account.
 
 [00:09:45] Art Bell:  
-That's right. That's right. I may freeze. I've been frozen three times.
+That's right. That's right. I'm a freezee. I've been frozen three times.
 
 [00:09:52] The Doctor:  
 Yeah. So it's possible that some ISIS recruiters had the page frozen. They unfreeze it. It's possible that Facebook, for whatever reason, got a hair up its nose and froze it and then unfroze it. It's possible that someone told them to temporarily suspend the OpISIS account. I don't know. It's-

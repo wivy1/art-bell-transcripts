@@ -896,7 +896,13 @@ Because you don't really become happy by virtue of death. You you pretty much ta
 So, you feel that pain?
 
 [01:03:58] Unknown Speaker 2:  
-Yes, we do. We do feel it somatically, very much so. Yeah. Which is part of the reason this work is so difficult.
+Yes, we do. We do feel it somatically.
+
+[01:04:02] Jamison twin:  
+Very much so, yeah.
+
+[01:04:03] Unknown Speaker 2:  
+Which is part of the reason this work is so difficult.
 
 [01:04:05] Art Bell:  
 Yeah, I was going to say that's kind of good and bad. I mean, don't you come out of that sort of drained?
@@ -3526,10 +3532,10 @@ Right. I was running a store. I was helping people build a business up.
 Yes.
 
 [02:53:15] Caller 43:  
-And the store got busted into around 2 in the morning or so. I figure. Anyway, the people didn't wake me up when they broke into the store. I constantly told the owners to come at night time, take the money, and put it in the night deposit. Either that or make arrangements with the local police department. So
+And the store got busted into around 2 in the morning or so. I figure. Anyway, the people didn't wake me up when they broke into the store. I constantly told the owners to come at night time, take the money, and put it in the night deposit. Either that or make arrangements with the local police department.
 
 [02:53:39] Art Bell:  
-They tried to hang this on you.
+So they tried to hang this on you.
 
 [02:53:41] Caller 43:  
 Right.
@@ -3598,7 +3604,7 @@ Yes.
 I can only imagine what-
 
 [02:55:18] Caller 43:  
-The United Press International wire service.
+Check the United Press International wire service.
 
 [02:55:20] Art Bell:  
 I can only imagine what Judge Judy would say about that.

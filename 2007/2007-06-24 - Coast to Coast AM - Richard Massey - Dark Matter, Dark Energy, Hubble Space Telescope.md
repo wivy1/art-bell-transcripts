@@ -293,7 +293,7 @@ That's exactly right.
 I looking back at the Virginia Tech shooting that happened a while back, I wonder how closely that person followed the news that that campus had banned all weapons from their campus less than a year before. I think that he probably factored that into his plans.
 
 [00:36:02] Art Bell:  
-Hundreds and thousands were killed with machetes in Africa. Look, people will find a way.
+Tens, hundreds of thousands were killed with machetes in Africa. Look, people will find a way.
 
 [00:36:07] Caller 5 (Mike):  
 Exactly.

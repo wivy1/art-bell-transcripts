@@ -409,10 +409,13 @@ Yeah, that's a prescription for you, Art. You know, pre-HU and call us in the mo
 Pre-HU and call us in the morning. That's great. So you really believe that electromagnetic fields influence and or drive holes into your aura?
 
 [00:49:22] Nicole Sebastian:  
-Absolutely, and cause great disease. You know, the word disease is actually stems from dis-ease, and once again, we're responsible, you know, for the things that occur in our world and our state of consciousness. And yeah, even narcotics, drugs, alcohol, cigarettes-all those things influence, weaken the auric field. And well,
+Absolutely, and cause great disease. You know, the word disease is actually stems from dis-ease, and once again, we're responsible, you know, for the things that occur in our world and our state of consciousness. And yeah, even narcotics, drugs, alcohol, cigarettes-all those things influence, weaken the auric field. And-
+
+[00:49:47] Michael Sebastian:  
+Put holes-
 
 [00:49:47] Art Bell:  
-Listen, I've switched. I've switched to the new e-cigarette. Does that is that a problem too?
+Well, listen, I've switched. I've switched to the new e-cigarette. Does that is that a problem too?
 
 [00:49:55] Michael Sebastian:  
 That's a thought.

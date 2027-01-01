@@ -937,10 +937,10 @@ When I was doing research for my dissertation in Jim and Coral Lorenzen's APRO h
 So yeah, I get it. So you're still guessing around the '20s or the '30s, early 1900s.
 
 [01:46:39] David Jacobs:  
-And well, this event took place in 1917, and the guy who wrote just said he just thought that they'd like to know this was in the early 1900s.
+And well, this letter took- This event took place in 1917, and the guy who wrote just said he just thought that they'd like to know this was in the early 1900s.
 
 [01:46:47] Art Bell:  
-Early 1900s.
+Okay. Early 1900s. Early 1900s.
 
 [01:46:50] David Jacobs:  
 And then I met people who had a family history. Three generations of abductees were standing in front of me, is what it boiled down to, at a conference I was at, and they talked about their great-grandfather who had this unusual experience. It was a family story. He in some way found himself in a dark area, a cave. They thought, and so he ran out, and then he quote fainted in a field, and when he woke up, there was a giant rabbit staring into his eyes. And this is a family story. And then there was the 1896, 1897 mystery airship wave, which is so much correlated to that too. So that's why I say with not much certainty, but a little bit, we could say it might go back to the late 19th century, last quarter of the 19th century, and with more certainty to the teens, and with a lot more certainty to the '20s and '30s, and obviously to the '40s when everybody was starting to see UFOs all over the place. But and you have to remember though that the UFOs are basically their workshops; they're carrying aliens who are doing their work. It's- We used to think that they're visiting, that they're.
@@ -1339,7 +1339,7 @@ I tried this once early on. Early on, what I did was I had a person draw dots on
 What is that called, Professor? A posthypnotic suggestion?
 
 [02:11:20] David Jacobs:  
-No, because it was the dots on his chest.
+No, because it was- The dots were on his chest.
 
 [02:11:25] Art Bell:  
 Yes, I understand that, but the fact that he is reminded of that in a posthypnotic state-that.
@@ -1351,7 +1351,7 @@ Well, well, yes. I didn't order him. I just said that this would probably. Let's
 Right.
 
 [02:11:39] David Jacobs:  
-I wasn't giving him any posthypnotic suggestions. Lasts about 15 minutes at most. But-
+I wasn't giving him any posthyp- Posthypnotic suggestions last about 15 minutes at most. But-
 
 [02:11:46] Art Bell:  
 It was the best I could do. I don't know what it's called. That's why I asked.

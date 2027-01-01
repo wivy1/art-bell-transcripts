@@ -209,7 +209,7 @@ No, I- all of this is sadly true, and all the gazillions of reports of contrails
 It's very hard journalistically to report on this story. For one thing, I don't have a single verified lab report of this substance that could tell me what the heck this stuff is. In fact, the cobwebby material been draped over power lines and trees and people's banisters and ships disappears soon after contact with the ground and almost immediately after contact with human hands. So again, no verifiable lab tests of a substance that seems to disappear very quickly indeed.
 
 [00:23:37] Art Bell:  
-No, I guess I'd say this: if you were going to do something nefarious, you would certainly try and ensure that, kind of like the old remember the old invisible ink you could write a message and then about an hour later it would disappear on the paper. You would do that. I mean, you would use something that could not be verified. No, that would make Otherwise, you're going to get your butt's going to get caught.
+No, I guess I'd say this: if you were going to do something nefarious, you would certainly try and ensure that, kind of like the old remember the old invisible ink you could write a message and then about an hour later it would disappear on the paper. You would do that. I mean, you would use something that could not be verified. You know, that would make sense. Otherwise, you're going to get your butt's going to get caught.
 
 [00:24:05] William Thomas:  
 That's quite right. We might take another quick tack here, maybe not so quick, Art. But Bernard Eastlund, the original patent holder for HAARP, who I interviewed for an extensive story on HAARP on my website, Bernard Eastlund just emailed ENS to say that the experiments described by myself in the series of articles I did seem, he said, technically feasible. Now this is interesting. Eastlund went on to say that recent work on polymeric additives for microwave absorption has been done for commercial curing applications, so the polymer fibers are available. These are fibers that, unlike aluminum chaff that some people are suggesting-
@@ -1240,7 +1240,7 @@ Yeah, yeah, they'll find it if they're looking for it. Yeah, William, I got a co
 No, I'd be very interested in that.
 
 [01:51:13] Caller 12:  
-Well, the reason why I never thought of that correlation before, but now that you brought up what you some people are calling the spider web, the polymer that they're using, they call it smart plastic because it assembles itself. You don't have to do anything; it just assembles itself. And it was kind of ironic because one of the structures they talked about is a 20-sided isosceles structure of plastics, and that's exactly what a virus is. It will assemble itself in that 20-sided, kind of like a ball, icosahedral structure automatically with rivet in place as it. So I thought it would be possible to really create a virus just from aerosol plastics.
+Well, the reason why I never thought of that correlation before, but now that you brought up what you some people are calling the spider web, the polymer that they're using, they call it smart plastic because it assembles itself. You don't have to do anything; it just assembles itself. And it was kind of ironic because one of the structures they talked about is a 20-sided icosahedral structure of plastics, and that's exactly what a virus is. It will assemble itself in that 20-sided, kind of like a ball, icosahedral structure automatically with rivet in place as it. So I thought it would be possible to really create a virus just from aerosol plastics.
 
 [01:52:00] William Thomas:  
 That's fascinating, and I would really appreciate any documentation you could send to my email on that.
@@ -1306,7 +1306,13 @@ And there was two huge X's up in the sky, and I had even remarked to my son, you
 Mm-hmm.
 
 [01:53:53] Caller 13 (Debbie):  
-And it wasn't more than maybe 20 minutes to a half hour, a half an hour later, I started to get kind of tired, and you know I have not been sick in years. And it turned out where I ended up with a 103 temperature, shortness of breath, really glassy eyes, extremely weak muscles, and this was after I had walked through a cobweb, walking by the lake. In this park, there was no trees above us.
+And it wasn't more than maybe 20 minutes to a half hour, a half an hour later, I started to get kind of tired, and you know I have not been sick in years. And it turned out where I ended up with a 103 temperature, shortness of breath, really glassy eyes, extremely weak muscles, and this was after I had walked through a cobweb, walking by the lake.
+
+[01:54:25] Art Bell:  
+Oh, brother.
+
+[01:54:25] Caller 13 (Debbie):  
+In this park, there were no trees above us or anything.
 
 [01:54:26] Art Bell:  
 Young lady, can you hold on through the newscast?
@@ -1332,10 +1338,10 @@ Hello.
 Hi.
 
 [01:56:11] Caller 13 (Debbie):  
-Yeah, another strange thing about this cob, these cobweb things is that when I went to wipe them off my face, normal cobwebs you can kind of stretch them and play with them a little bit, and this just kind of disintegrated in my hand. And I made a comment to my son. I said that is so weird. Whatever this stuff was, it just disappeared. And we had went home, and of course I gave my grandmother a hug and kissed goodbye. And my grandmother came down with the same symptoms that I had. And we have been sick ever since Friday. And we have bronchial problems. We have it feels like pneumonia down in our chest. Have just never been so sick in my entire life.
+Yeah, another strange thing about this cob, these cobweb things is that when I went to wipe them off my face, normal cobwebs you can kind of stretch them and play with them a little bit, and this just kind of disintegrated in my hand. And I made a comment to my son. I said that is so weird. Whatever this stuff was, it just disappeared. And we had went home, and of course I gave my grandmother a hug and kissed goodbye. And my grandmother came down with the same symptoms that I had. And we have been sick ever since Friday. And we have bronchial problems. We have it feels like pneumonia down in our chest. I have just never been so sick in my entire life.
 
 [01:57:03] Art Bell:  
-Well, it's just coming and coming and coming. Thank you very much, and please contact William. Here's another one, Art. I'm your age, nearly 52, nearly 53. I've never, in caps, never had sinus infections since January of '98. I've had a series of chronic sinus infections. Went to the doc almost monthly to try to get another antibiotic. I finally got them under control instead with a natural combination. He mentioned what it is. I won't mention it on the air. When I feel the pressure build and headaches begin, I begin taking the natural products. Antibiotics are simply not working. People at my work are all sick again today. A vice president told me he'd been in for a CAT scan for his sinus problems. Many thanks for being brave enough to report these things. I was thrown off in MSNBC three times for political questions last week. Anyway, it's just it's flowing in. It's just coming in waves, William. The reports.
+Well, it's just coming and coming and coming. Thank you very much, and please contact William. Here's another one, Art. I'm your age, nearly 52, nearly 53. I've never, in caps, never had sinus infections. Since January of '98 I've had a series of chronic sinus infections. Went to the doc almost monthly to try to get another antibiotic. I finally got them under control instead with a natural combination. He mentioned what it is. I won't mention it on the air. When I feel the pressure build and headaches begin, I begin taking the natural products. Antibiotics are simply not working. People at my work are all sick again today. A vice president told me he'd been in for a CAT scan for his sinus problems. Many thanks for being brave enough to report these things. I was thrown off in MSNBC three times for political questions last week. Anyway, it's just it's flowing in. It's just coming in waves, William. The reports.
 
 [01:58:05] William Thomas:  
 I know. No offense to tigers, Art, but we've got one by the tail. You know, I have a feeling that this story could blow the lid off corruption, unimaginable corruption, and evil doing in very high places.

@@ -239,7 +239,13 @@ Well, actually, basically it's very simple. All you have to do is just be there 
 Right. The one thing that I would be concerned about, Norio, if I were organizing this sort of event, even though I'm sure that you plan for it to be non-confrontational, there will be some people who will show up who will be looking for confrontation.
 
 [00:21:34] Norio Hayakawa:  
-Ah, that's very possible, Art. There could be some agitators, but I think that there will be enough protection because I'm sure that the sheriff will be there to make sure everything is smoothly conducted. But anyway, Art, those who would like to participate can actually the best way to get more information is to go to the internet, and there is a lot of information on that, and a lot of information will be posted in the coming month.
+Ah, that's very possible, Art. There could be some agitators, but I think that there will be enough protection because I'm sure that the county sheriff will be there to make sure-
+
+[00:21:47] Art Bell:  
+Oh, I'm sure.
+
+[00:21:47] Norio Hayakawa:  
+Everything is smoothly conducted. But anyway, Art, those who would like to participate can actually the best way to get more information is to go to the internet, and there is a lot of information on that, and a lot of information will be posted in the coming month.
 
 [00:22:07] Art Bell:  
 Is that on your new website, Norio?

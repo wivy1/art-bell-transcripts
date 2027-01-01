@@ -771,10 +771,10 @@ The entire system of predators.
 Predators and parasites. Yes, why? Why, if he creates an animal, would he also create an animal to destroy that animal, or be a parasite to that animal?
 
 [01:27:59] Hugh Ross:  
-Well, keep in mind that God is creating a planet. His purpose is to maximize the biomass and biodiversity. The planet, so when we human beings come along, we have the maximum wealth at our disposal, the maximum biodeposits, and to make that work, a system of predators and parasites really is the ideal way to go. Now, keep in mind that this is not God's ultimate plan.
+Well, keep in mind that God is creating a planet. His purpose is to maximize the biomass and biodiversity. The planet, so when we human beings come along, we have the maximum wealth at our disposal, the maximum biodeposits, and to make that work, a system of predators and parasites really is the ideal way to go. Now, keep in mind that this is not God's ultimate plan. He-
 
 [01:28:28] Caller 1 (Mark):  
-I can't I mean, it just doesn't make sense to, at least to my mind, anyway. Why, on one hand, he would create one animal, and then on the other hand, create other animals that would prey upon the lesser of the animals, destroying its life and-
+Well, I can't understa- I mean, it just doesn't make sense to, at least to my mind, anyway. Why, on one hand, he would create one animal, and then on the other hand, create other animals that would prey upon the lesser of the animals, destroying its life and-
 
 [01:28:50] Hugh Ross:  
 Yeah, I get the point.
@@ -943,7 +943,7 @@ Or one year old.
 [01:45:54] Hugh Ross:  
 And then what it tells us in the next verse is that God knows the future of that individual, and if He sees in that future a lot of torment, He says, "You know what? This person's already proven himself or herself. I will deliver that person from this future torment, so they won't have to face all that."
 
-There's an interesting story in the Bible about a wicked king, and he had a large family, and God came to him and said, "Because of your wickedness, everyone in your family will live on and see torment, but your little he was probably only about six years old. He said he will die in the next few days on his bed because he's the only good one in your whole family. I will take him and deliver him from the torment that you and the rest of your family will face. And the whole point is that little boy went on to a heavenly reward. And as Paul points out in his writings, no matter how good it is here on planet Earth, it's far better in the kingdom of heaven. And so he says, for that reason, I would desire that my creator take me right now. But I also realize he's got a job for me to do here on Earth. He's got training he wants me to go through. And so he says I will stay here as long as he wants me to stay here. but when he says his time up, I'm ready to go. I'm raring to go.
+There's an interesting story in the Bible about a wicked king, and he had a large family, and God came to him and said, "Because of your wickedness, everyone in your family will live on and see torment, but your little boy-" He was probably only about six years old. He said, "He will die in the next few days on his bed because he's the only good one in your whole family. I will take him and deliver him from the torment that you and the rest of your family will face." And the whole point is that little boy went on to a heavenly reward. And as Paul points out in his writings, no matter how good it is here on planet Earth, it's far better in the kingdom of heaven. And so he says, for that reason, I would desire that my creator take me right now. But I also realize he's got a job for me to do here on Earth. He's got training he wants me to go through. And so he says I will stay here as long as he wants me to stay here. but when he says his time up, I'm ready to go. I'm raring to go.
 
 [01:47:19] Art Bell:  
 Well, that's a very different answer than I've heard ever before to that question. First-time caller line, you're on the air with Dr. Hugh Ross and Dr. Fuz Rana. Hi.
@@ -1214,7 +1214,7 @@ Yes.
 [02:10:37] Hugh Ross:  
 But one of the things we follow in our church is kind of a 10-80-10 rule. Maybe 10% of these reports we get in our church really are from God. Another 10% may be from the dark side, from Satan or one of his demons. The other 80% are psychologically induced, or chemically induced, or whatever.
 
-And so we train our elders to be skeptical, to be investigative. Tells us in the Bible where to test the spirits to see where they're from. It could be the individual's spirit. It could be the spirit of a demon. It could be the spirit of God We are held responsible to very carefully investigate each situation and test to see where it's coming from. But personally, the first thing I look for is psychological or chemical inducement.
+And so we train our elders to be skeptical, to be investigative. Tells us in the Bible where to test the spirits to see where they're from. It could be the individual's spirit. It could be the spirit of a demon. It could be the spirit of God himself. We are held responsible to very carefully investigate each situation and test to see where it's coming from. But personally, the first thing I look for is psychological or chemical inducement.
 
 [02:11:28] Art Bell:  
 Most likely,
@@ -1368,7 +1368,7 @@ Ah, yes, could be. It doesn't mean he necessarily is. I mean, a careful reading 
 There's also a statement in Ezekiel to the effect that Israel would gain some kind of control over the ancient lands of Edom, Ammon, and Moab, which is now structured in the nation of Jordan. If none of that has happened yet, I don't think the antichrist is here. So I'm not going to be too concerned about these things until I see a total disarmament taking place in the land of Israel.
 
 [02:29:41] Art Bell:  
-I have frequently, as I told you, this program talks of all sorts of paranormal things and things that I'm sure you think are probably evil-based. And so it has long been my contention that if extraterrestrial would arrive, and a little green guy would walk down the plank. He would be so full of lead before he got to the bottom of the steps that nobody'd be able to pick him up. In other words, the fundamentalists out there would regard any such creature as evil and fill him full of lead. That far off the mark?
+I have frequently, as I told you, this program talks of all sorts of paranormal things and things that I'm sure you think are probably evil-based. And so it has long been my contention that if extraterrestrial life would arrive, and a little green guy would walk down the plank. He would be so full of lead before he got to the bottom of the steps that nobody'd be able to pick him up. In other words, the fundamentalists out there would regard any such creature as evil and fill him full of lead. That far off the mark?
 
 [02:30:26] Hugh Ross:  
 Well, there are fundamentalists of a variety of different stripes, and yeah, I think you're pretty close to the mark. If some creature were to come like that, they'd go after him. I mean, all you got to do is use a tribal example you picked up. You know, when people from the West first got into these stone age tribes in the jungle, a lot of the tribes reacted by killing them.

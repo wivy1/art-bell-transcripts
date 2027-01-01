@@ -1885,7 +1885,13 @@ Yeah, yeah. Again, even if America got boots on the ground in the Middle East, I
 Well, you know, until some political person gives instructions to the generals, nothing at all will happen.
 
 [02:17:15] Caller 24 (Jack):  
-Yeah, it'll take some pretty big moves from some major powers for much to change in that region of the world. Sadly, which-
+Yeah, it'll take some pretty big moves from some major powers for much to change in that region of the world.
+
+[02:17:23] Art Bell:  
+Yes, sir.
+
+[02:17:23] Caller 24 (Jack):  
+Sadly, which-
 
 [02:17:24] Art Bell:  
 I got- I've got to run. Somebody earlier said that history has a way of having the right guys step up at the right time. Actually, I think that it was a John Batchelor in the earlier interview, and he's right about that. But boy, it's going to be a close, very close call. Burlington, Vermont. Am I right?

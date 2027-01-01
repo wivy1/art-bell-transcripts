@@ -200,7 +200,7 @@ Prevalent? Did we lose your audio? I'm not hearing you now. That's not good. Hel
 Yes.
 
 [00:20:21] Art Bell:  
-I'm not sure.
+I'm not sure what happened.
 
 [00:20:22] Jack Ashcraft:  
 I could hear you the whole time. It just wasn't allowing me to speak.
@@ -1160,10 +1160,10 @@ I do. I do.
 That's what I thought all the way along.
 
 [01:47:25] Art Bell:  
-No,
+No, he-
 
 [01:47:25] Caller 4:  
-When people tell me,
+'Cause when people tell me-
 
 [01:47:27] Art Bell:  
 Yeah, he endorses Fatima as the church does.
@@ -1497,7 +1497,7 @@ Several. Mainly my opinion about the Vatican.
 Huh. Well, certainly, Father Martin held a very similar opinion, and I guess we can imagine what might have happened to him. So, I do understand. Trust me, I do understand.
 
 [02:04:23] Art Bell:  
-Kurt on Skype. You're on the air with Father. Hello.
+Kurt on Skype. You're on the air with Father. Hello? Kurt?
 
 [02:04:29] Caller 10 (Kurt):  
 Oh, my mute button on again.
@@ -1526,7 +1526,7 @@ Well, I wish he was here to answer. He has blinked out on us again. Yeah, blinke
 [02:04:58] Jack Ashcraft:  
 Are gay people going to hell?
 
-[02:04:59] Caller 10 (Kurt):  
+[02:04:59] Art Bell:  
 That's the question.
 
 [02:05:01] Jack Ashcraft:  

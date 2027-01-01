@@ -1037,7 +1037,13 @@ They had a program that that they built their own space shuttle, and that really
 Well, to be fair, now there were some rather secret shuttle missions.
 
 [00:51:38] James Oberg:  
-Yes, yes, there were, and they were, and we can talk on those because they were long ago. Most of the data has come out, but there were some scary things. This even before those missions took place. The plan, the idea that there were going to be missions like that, was advertised, and the Russians were convinced they'd be testing laser guidance pointing devices, and they had to build their own shuttle too. So they built a shuttle, and they flew it. Actually, flew it in space on one auto unmanned with an autopilot, and it made it was a terrific. It was the pinnacle of their program. It was the greatest space feat that ever made. It bankrupted their program and turned out to be utterly useless. Why? And they grounded it. Well, because it was so expensive. They had other rockets for carrying payloads into space and back, and they were using them as well.
+Yes, yes, there were, and they were, and we can talk on those because they were long ago. Most of the data has come out, but there were some scary things. This even before those missions took place. The plan, the idea that there were going to be missions like that, was advertised, and the Russians were convinced they'd be testing laser guidance pointing devices, and they had to build their own shuttle too. So they built a shuttle, and they flew it. Actually, flew it in space on one auto unmanned with an autopilot, and it made it was a terrific. It was the pinnacle of their program. It was the greatest space feat that ever made. It bankrupted their program and turned out to be utterly useless.
+
+[00:52:19] Art Bell:  
+Why?
+
+[00:52:20] James Oberg:  
+And they grounded it. Well, because it was so expensive. They had other rockets for carrying payloads into space and back, and they were using them as well.
 
 [00:52:27] Art Bell:  
 I know they were big on big boosters, lots of power.
@@ -1955,7 +1961,7 @@ I think there's serious proposals, and I think we should be doing more experimen
 That whole tether thing that we did was pretty weird.
 
 [02:35:07] James Oberg:  
-It was weird, and unfortunately, it seems to have because there ain't no problems, which is wonderful because it shows you didn't fully understand it.
+It was weird, and unfortunately, it seems to have- because they ran into problems, which is wonderful because it shows you didn't fully understand it.
 
 [02:35:16] Art Bell:  
 That's right.

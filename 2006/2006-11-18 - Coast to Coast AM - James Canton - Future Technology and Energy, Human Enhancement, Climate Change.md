@@ -247,7 +247,7 @@ Hi, Art. I'm from another dimension. I thought I'd peek in for a bit. I wanted t
 Having interviewed almost all of the remote viewers, I could get comfortable with that notion, at least the first part of it. Yes,
 
 [00:32:18] Caller 5 (Linda):  
-Isn't that? Does that? Are they ahead of us in that way, or?
+Isn't that? Does that? Are they ahead of us in that way, or? I hope not.
 
 [00:32:24] Art Bell:  
 I don't know. You know, it goes back to a caller we had a little while ago, Linda.
@@ -354,8 +354,8 @@ I don't know. It's something I haven't really thought about a lot.
 [00:37:53] Art Bell:  
 All right, you give it some thought.
 
-[00:37:54] Caller 7 (Linda):  
-I'm sure I could come up with something good.
+[00:37:53] Caller 7 (Linda):  
+But I'm sure I could come- I'm sure I could come up with something good.
 
 [00:37:56] Art Bell:  
 I'm sure. I'm sure you could. All right. Next time you call, you let me know what you would do. We did a whole night on that once. If you were invisible. From Manila in the Philippines. I'm Art Bell. You are indeed, and we're about to take a trip into the future. Very interesting guest, Dr. James Canton, Ph.D., is a renowned global futurist, social scientist, author, and sought-after business advisor. For the past 25 years, he has been insightfully forecasting the impact of future trends and innovations on business, customers, and society. He is the chairman and CEO of the Institute for Global Futures, which is an internationally recognized San Francisco think tank, which he founded in 1990 to help clients better anticipate the future. Dr. Canton advises Fortune 1,000 corporations and governments worldwide. Dr. Canton advises the National Science Foundation. He is a senior fellow at the Center for Research in Technology and Innovation at Northwestern University's Kellogg School of Management. He also served as an advisor to the White House Office of Science and Technology, Motorola, and MIT's Media Lab Europe. His newest book is entitled "The Extreme Future." In a moment, Dr. Canton. All right. Just before getting to Dr. Canton, Chuck K. Well, actually, I shouldn't give his call letters. In Sedona, Arizona, a friend of mine actually cleared, perhaps, cleared this up for me regarding 20 meters and why it opens at night. He says, "Art, in equatorial regions, that would be here, a significant amount of ionization remains after dark, and daytime ionization makes for a really absorptive D layer. What you're seeing is rather normal for this time of year in that part of the sunspot cycle where you are," meaning here near the equator. And speaking of the equator, just back from also near the equator is Dr. James Canton. Doctor, welcome to the program.
@@ -782,7 +782,7 @@ Birth control. I mean, the carrying capacity of the Philippines. I mean, you can
 That's true.
 
 [01:54:19] James Canton:  
-The ability to be able to try to deal with creating prosperity is their way of kind of saying, look, if we can grow the prosperity of this economy, you know, it's growing at 12 to 14% on a GDP. You know, if they can grow that prosperity, they got a better chance at managing healthcare, which is what this is about, right? And keeping people mobile and keeping people in jobs. Their biggest concerns are actually keeping that prosperity moving, so people have jobs and have an enhanced quality.
+The ability to be able to try to deal with creating prosperity is their way of kind of saying, look, if we can grow the prosperity of this economy, you know, it's growing at 12 to 14% on a GDP. You know, if they can grow that prosperity, they got a better chance at managing healthcare, which is what this is about, right? And keeping people mobile and keeping people in jobs. Their biggest concerns are actually keeping that prosperity moving, so people have jobs and have an enhanced quality of life.
 
 [01:54:50] Art Bell:  
 Well, I certainly agree with that, but carrying, getting, you know, it does come back to carrying capacity, and carrying capacity is related to how governments lay down the law in terms of how many children we can have, and you know, so most of the world is not going to be able to do what China has attempted to do, and they've been at least partially successful
@@ -898,13 +898,7 @@ Well, I don't know that that's entirely. That's my opinion is a bit different. I
 By what method?
 
 [02:03:32] Caller 9 (Sean):  
-By what method?
-
-[02:03:33] Art Bell:  
-Yes,
-
-[02:03:33] Caller 9 (Sean):  
-The method would involve the oceans. As you know, the oceans are saline bodies of water. They contain salt, and as you may know, that if you've ever been seen in a high school chemistry class, for example, when ice, when a piece of ice is put in a beaker full of fresh water and a beaker full of salt water, the ice in the salt water will evaporate quicker than it will in the fresh. My point is that it could be possible to construct evaporation fields in places like the Great Sonora Desert, perhaps, and in perhaps Saudi Arabia, wherein relatively large quantities of seawater would be pumped in during the summer and spring and fall months when it's always very, very hot to evaporate that seawater on a daily basis during the day, and then at night, the salt would be collected by trucks, let's say, and gathered up and compressed, for example, into little blocks, which would then be sheathed in, let's say, quarter-inch plexiglass, and then those blocks could be used in construction projects to build boats for various and sundry different purposes, somewhat like the glass blocks. If you've ever seen glass blocks in buildings in construction projects.
+By what method? Yes. The method would involve the oceans. As you know, the oceans are saline bodies of water. They contain salt, and as you may know, that if you've ever been seen in a high school chemistry class, for example, when ice, when a piece of ice is put in a beaker full of fresh water and a beaker full of salt water, the ice in the salt water will evaporate quicker than it will in the fresh. My point is that it could be possible to construct evaporation fields in places like the Great Sonora Desert, perhaps, and in perhaps Saudi Arabia, wherein relatively large quantities of seawater would be pumped in during the summer and spring and fall months when it's always very, very hot to evaporate that seawater on a daily basis during the day, and then at night, the salt would be collected by trucks, let's say, and gathered up and compressed, for example, into little blocks, which would then be sheathed in, let's say, quarter-inch plexiglass, and then those blocks could be used in construction projects to build boats for various and sundry different purposes, somewhat like the glass blocks. If you've ever seen glass blocks in buildings in construction projects.
 
 [02:05:01] Art Bell:  
 Yes, I'm trying to picture though how this changes the global climate.
@@ -1160,7 +1154,7 @@ Have you ever released that?
 The story. The story that I got, Jim, was that Father Martin fell down some fell down a step stairway, and then was in the hospital for a period of time, and then passed. So he fell down some steps. There are rumors, of course, that there was something else involved, but I don't feel qualified or have the information to comment on them.
 
 [02:25:44] Caller 16 (Jim):  
-Well, I did hear. I believe it was the second really long interview that you did. I want to say it was before George took over, like in '99 or 2000.
+Well, I did hear. I believe it was the second really long interview that you did. I want to say it was before George took over, like in '99 or 2000, where he had mentioned-
 
 [02:25:55] Art Bell:  
 Oh, it would have been long, long before. Yes,

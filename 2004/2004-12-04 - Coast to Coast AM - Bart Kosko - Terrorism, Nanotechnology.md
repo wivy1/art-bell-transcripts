@@ -726,7 +726,13 @@ All right.
 Let me just one more example. If you look at the kind of controls on the Patriot Act-
 
 [01:04:31] Art Bell:  
-Hold on. We're at the bottom of the hour, so hold tight, and we'll pick right back up on that. I know the Patriot Act, and a lot of things we're doing are pretty extreme in the fight we're fighting. But then, listening to the professor, it is likely that something is going to happen. I guess that would be, despite our best efforts, there's nothing we can do about it, it's going to happen. I don't know. That's a very good question, isn't it? In the middle of the night, in the dark, I'm Art Bell. This is Coast to Coast AM.
+Hold on. We're at the bottom-
+
+[01:04:31] Bart Kosko:  
+You can work around it.
+
+[01:04:32] Art Bell:  
+We're at the bottom of the hour, so hold tight, and we'll pick right back up on that. I know the Patriot Act, and a lot of things we're doing are pretty extreme in the fight we're fighting. But then, listening to the professor, it is likely that something is going to happen. I guess that would be, despite our best efforts, there's nothing we can do about it, it's going to happen. I don't know. That's a very good question, isn't it? In the middle of the night, in the dark, I'm Art Bell. This is Coast to Coast AM.
 
 [01:06:09] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1164,7 +1170,7 @@ Doing that now, and a variety of other things. So the actual device that will be
 How much of a- if we manage to develop nanotechnology and put it into computer application, can you project for us how big a leap that would be? Can you give conceptualize for us somehow or another in words as compared to today's top line computer where we'd be?
 
 [01:38:40] Bart Kosko:  
-Here's the way I might think about it: Where might Africa be as a beneficiary of all this research in the developed world? How long will it take the average sub-Saharan African country I don't mean South Africa here to be comparable to our economy? If it went at this current pace, I think quite a while would be the answer, and not in our lifetimes. But the potential of nanotechnology to give extraordinary economies of scale, of reducing costs of many manufacturing processes and other things by orders of magnitude, and the like, hopefully within our lifetime, the kind of worst off on the planet will be like those of us now, or best off.
+Here's the way I might think about it: Where might Africa be as a beneficiary of all this research in the developed world? How long will it take the average sub-Saharan African country I don't mean South Africa here to be comparable to our economy? If it went at this current pace, I think quite a while would be the answer, and not in our lifetimes. But the potential of nanotechnology to give extraordinary economies of scale, of reducing costs of many manufacturing processes and other things by orders of magnitude, and the like, hopefully within our lifetime, the kind of worse off on the planet will be like those of us now who're best off.
 
 [01:39:20] Art Bell:  
 Well, but what I'm asking though is, describe for me the abilities of a computer that would be based on nanotechnology. What would that computer be able to do? Potentially, how do you see it integrated in our society? How would we encounter it in our daily lives? In all the things we use, all the electronics that we use, how would it fit in? How much? Describe the kind of life we'd have.
@@ -1533,7 +1539,7 @@ Of course, of course, you are. Or even on the other side. I mean, if something t
 That's true, and this would tend to make you the ultimate couch potato. On the other hand, though, Art, I think you could argue that we are, as a society, addicted to television. We watch several hours a day.
 
 [02:05:39] Art Bell:  
-Well, yeah, but imagine if you could live somebody else's life, a virtual heaven, if you will, then that's a million times more addictive than the best TV we've ever seen, because you'd be living it. You it would be your reality. It would be a and after all, isn't that what drugs do? They alter reality. Well, this would be a complete switch of reality. This would be submerged in an entirely new, pleasurable, heavenly world that could not possibly be legal.
+Well, yeah, but imagine if you could live somebody else's life, a virtual heaven, if you will, then that's a million times more addictive than the best TV we've ever seen, because you'd be living it. You it would be your reality. It would be a and after all, isn't that what drugs do? They alter reality. Well, this would be a complete switch of reality. This would be submersed in an entirely new, pleasurable, heavenly world that could not possibly be legal.
 
 [02:06:14] Bart Kosko:  
 Yeah, I think that would. It would be difficult. I think that the arguments against it would be ones based on security, based on the consequences, the third parties if you did this. And you're right; it would be like combining the best movies many times over with the best drugs many times over, and the like.
@@ -1560,7 +1566,13 @@ Yeah, but the drugs aren't that good. I mean, for example, some countries you kn
 Well, imagine the demand for heaven, huh?
 
 [02:07:16] Bart Kosko:  
-Yeah. It would undercut the tax base if we didn't go out and work.
+Yeah. It would-
+
+[02:07:16] Art Bell:  
+That'd be-
+
+[02:07:17] Bart Kosko:  
+It would undercut the tax base if we didn't go out and work.
 
 [02:07:21] Art Bell:  
 It would. I mean, people would turn away entirely from many of them anyway. From the physical, the real world, they would take the world of their own choosing, their own heaven. It would be different for everybody, and no doubt because of supply and demand, certainly supplied by somebody. That's going to be a weird world.
@@ -1688,8 +1700,8 @@ Yep.
 [02:17:37] Bart Kosko:  
 And so, if there are genes to obey authority, it's quite naturally projected up to the full extent, and I think that makes all too much sense. I don't think that eliminates the notion of God.
 
-[02:17:46] Art Bell:  
-It's just an authority part of the brain, not a God part of the brain.
+[02:17:44] Art Bell:  
+Oh, so you think it's- it's just an authority part of the brain, not a God part of the brain?
 
 [02:17:51] Bart Kosko:  
 I don't think it's a part, but there's that genetic.

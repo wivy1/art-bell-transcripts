@@ -143,7 +143,7 @@ Oh, the guns.
 Yes, I think it's very foolish of them to take them away from the public. What if you're in an area like? Okay, well, I live in Memphis, and Memphis is an extremely crime-involved city for one of its size, and everywhere you look, there's crime and everything. So, what happens if, say, you're in your house by yourself and somebody kicks in the door, and if you don't have a gun, what are you going to do?
 
 [00:28:44] Art Bell:  
-Well, right, duh. In other words, don't take guns away from the people that look. The statistics show it again and again and again and again that crimes are not committed ever by people who have, for example, carry permits. These are people that have been checked out by the local police and the FBI and the authorities, and they're given permits to carry weapons. These people are not committing crimes. The ones that are doing it are the criminals. And they have the guns, and they're not going to turn them in. So, this is like gun one hundred and one. I guess mine is the mentality of most Americans. We believe very strongly, and I think this evidence from Australia, you know, how many times can you underscore something? This one just nails it right to the wall. West of the Rockies, you're on the air. Hi.
+Well, right, duh. In other words, don't take guns away from the people that - Look, the statistics show it again and again and again and again that crimes are not committed ever by people who have, for example, carry permits. These are people that have been checked out by the local police and the FBI and the authorities, and they're given permits to carry weapons. These people are not committing crimes. The ones that are doing it are the criminals. And they have the guns, and they're not going to turn them in. So, this is like gun one hundred and one. I guess mine is the mentality of most Americans. We believe very strongly, and I think this evidence from Australia, you know, how many times can you underscore something? This one just nails it right to the wall. West of the Rockies, you're on the air. Hi.
 
 [00:29:44] Caller 4 (Blair):  
 Hi, Art. This is Blair in Sedona, Arizona.
@@ -713,7 +713,7 @@ Yeah, that's right. We are, but all of a sudden, like a ton of bricks, it fell o
 Oh, good.
 
 [01:26:54] Art Bell:  
-So wonderful. Hold it right there, Doctor Moody. As a matter of fact, in that case, one like it was on 60 Minutes. It's a remarkable story. Doctor Raymond Moody is my guest.
+So wonderful. Hold it right there, Doctor Moody. As a matter of fact, either that case, one like it was on 60 Minutes. It's a remarkable story. Doctor Raymond Moody is my guest.
 
 [01:27:08] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.

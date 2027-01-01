@@ -1052,13 +1052,28 @@ All right. Well, I've got one for y'all right now.
 Okay.
 
 [01:18:43] Art Bell:  
-I know because I have friends that there are rooms and places where you can go where virtually any piece of commercial software that is out right now is available for free because the security code in it has been hacked and almost everything that somebody spends years producing, is available to be taken free.
+I know because I have friends that there are rooms and places where you can go where virtually any piece of commercial software that is out right now is available for free because the security code in it has been hacked and almost everything that somebody spends years producing, is available to be-
+
+[01:19:06] Disorder:  
+Art?
+
+[01:19:07] Art Bell:  
+Taken free.
 
 [01:19:08] Disorder:  
-Let's not go there. That's considered.
+Art?
+
+[01:19:08] Pete Shipley:  
+Art?
+
+[01:19:08] Art Bell:  
+Yes, sir.
+
+[01:19:08] Disorder:  
+Let's not go there. That's considered about-
 
 [01:19:11] Pete Shipley:  
-These are warez sites.
+These are warez kiddies.
 
 [01:19:12] Disorder:  
 Yeah, that's the bottom of the bottom step on the ladder.
@@ -1067,7 +1082,10 @@ Yeah, that's the bottom of the bottom step on the ladder.
 Ah, you mean ethically?
 
 [01:19:18] Disorder:  
-Just in general, ethically and knowledge wise.
+Just in general. It's warez.
+
+[01:19:19] Pete Shipley:  
+Ethically and knowledge wise.
 
 [01:19:20] Art Bell:  
 But it is true.
@@ -1445,13 +1463,13 @@ All right, let me ask you a little bit about you. You were talking earlier about
 Yes and no. A lot of these hackers are what we call script kiddies.
 
 [01:40:06] Disorder:  
-Script kiddies. And the other thing is, real quick, before Garph goes into more, it's not a whole lot. It's really probably only a dozen or so that are doing a lot of the sites under different names for obscurity. Hey, Garph.
+Script kiddies. And the other thing is, real quick, before Garph goes into more, it's not a whole lot. It's really probably only a dozen or so that are doing a lot of the sites under different names for obscurity. Go ahead, Garph.
 
 [01:40:17] Art Bell:  
 What are script kiddies?
 
 [01:40:19] Garph:  
-The script kiddie is okay. Let me.
+The script kiddie is- Okay, let me explain a script.
 
 [01:40:22] Art Bell:  
 You guys speak a whole other language here.
@@ -1631,25 +1649,37 @@ Yes. And Microsoft's response was, "There's a bug in your client. Your client sh
 Really?
 
 [01:45:42] Pete Shipley:  
-I'm not kidding. I can forward you the quotes
+I'm not kidding. I can forward you the quotes and the email.
 
 [01:45:44] Disorder:  
-Microsoft wasn't just told about this. They were told about it repeatedly from about 50 different sources.
+Art, Art, Microsoft wasn't just told about this. They were told about it repeatedly from about 50 different sources.
 
 [01:45:51] Pete Shipley:  
-And their comment was, "Is it bugging your software because the software should know better than to ask?"
+And their comment was, "It's a bug in your software because the software should know better than to ask."
 
 [01:45:57] Art Bell:  
 That's incredible.
 
-[01:45:58] Pete Shipley:  
-This should know better. It's like he walks into a bank and saying, "Give me all of Art's money."
+[01:45:58] Garph:  
+This "should know better" business is a cause of a lot of problems.
+
+[01:46:01] Pete Shipley:  
+It's like me walking into a bank and saying, "Give me all of Art's money."
 
 [01:46:04] Art Bell:  
 Yeah.
 
 [01:46:04] Pete Shipley:  
-And they go, "We should know better. Don't ask." Because Shipley shouldn't ask for Art's money, but since Shipley would never do anything incorrectly, he must be allowed to have all of Art's money.
+And they go, "Okay."
+
+[01:46:05] Garph:  
+Hopefully.
+
+[01:46:05] Disorder:  
+You should know better. Don't ask.
+
+[01:46:05] Pete Shipley:  
+Because, well, Shipley shouldn't ask for Art's money, but since Shipley would never do anything incorrectly, he must be allowed to have all of Art's money.
 
 [01:46:14] Art Bell:  
 Look, instead of asking you guys what you have done, I won't do that. I would rather ask you what is possible. You just brought up the subject of money. Boy, are we in ever in the world of electronic transfer of money? Banks have computers. Banks use computers. Automatic teller machines, blah blah blah blah. On down the line, is it actually possible to get to somebody's money?
@@ -3506,7 +3536,10 @@ Oh, that's a really good question. People who now this is asking hackers about h
 Sure. That didn't come through, Pete. Well, yes, there is a threat. That remains to be seen whether anyone will take advantage of it or knows how to.
 
 [03:10:11] Art Bell:  
-Is there any way to prevent it? In other words, you guys
+Is there any way to prevent it? In other words, you guys-
+
+[03:10:14] Disorder:  
+No.
 
 [03:10:14] Pete Shipley:  
 Hire people who know what they're doing with the military. I know somebody who has done quite a bit of wardialing in the area. Actually, why don't you talk about this, Dis?

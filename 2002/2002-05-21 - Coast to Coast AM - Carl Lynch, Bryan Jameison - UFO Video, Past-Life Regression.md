@@ -356,10 +356,16 @@ Yeah. Well, he's going to be on top of a building. Then I think it's going to so
 He's going to be on top of a building, and what?
 
 [00:36:06] Caller 2 (Maureen):  
-Oh, he's standing on this little thing they showed in the commercial, and I guess he's going to be standing up there for a long. Oh, I don't know. He's going to be standing up there for a long time, and somebody's going to drop down the building. He's going to fall off. No net or anything. He's going to.
+Oh, he's standing on this little thing they showed in the commercial, and I guess he's going to be standing up there for a long. Oh, I don't know. He's going to be standing up there for a long time, and somebody's going to drop down the building. He's going to fall off.
+
+[00:36:20] Art Bell:  
+He's going to-
+
+[00:36:20] Caller 2 (Maureen):  
+With no net or anything.
 
 [00:36:22] Art Bell:  
-How big a building?
+He's going to- How big a building?
 
 [00:36:26] Caller 2 (Maureen):  
 I don't know. It's like an ordinary office building.
@@ -734,7 +740,13 @@ And so the current life experience just triggers a past life fear that gets blow
 Well, you know, I can understand how all this would affect somebody's subconscious and therefore their present behavior from a past life. What I have never understood about the process of reincarnation, and you probably don't know the answer to it, or maybe you do have some guesses, and that is what good is reincarnation unless the consciousness that we have now is carried forth into the next incarnation. In other words, it seems like the past life is pushed back so far that you've got to go after it either with your method or hypnotic regression or whatever. It's hidden. It's not consciousness as we understand it. So what good is reincarnation unless your consciousness is carried forward?
 
 [00:52:12] Bryan Jameison:  
-Well, in a way, it is carried forward, but it's carried forward in what way? Well, it's carried forward at a subconscious level. Is all I can say. And you know, these, well, at soul level, these things are carried forward and they manifest, and that goes for talents as well as problems.
+Well, in a way, it is carried forward, but it's carried forward-
+
+[00:52:16] Art Bell:  
+In what way?
+
+[00:52:17] Bryan Jameison:  
+Well, it's carried forward at a subconscious level. Is all I can say. And you know, these, well, at soul level, these things are carried forward and they manifest, and that goes for talents as well as problems.
 
 [00:52:31] Art Bell:  
 Do you think perhaps we are not meant? The reason that it's not with us consciously is because it's not meant to be. It's not supposed to be. We're not supposed to remember what happened to us in a previous life. Maybe that's the way it all works.
@@ -1724,7 +1736,7 @@ Sure, it could be. Anything could be true. I mean, I'm not going to, you know, s
 Would those be post-Council Nicaea Bibles?
 
 [01:44:37] Bryan Jameison:  
-Maybe.
+Pardon me?
 
 [01:44:37] Art Bell:  
 Those would be post-Council Nicaea Bibles?
@@ -1763,10 +1775,16 @@ Paul in Florida speaks for many when he says reincarnation is a satanic lie, acc
 Really?
 
 [01:46:24] Art Bell:  
-Yeah. He got a Hebrews 10:27, 28.
+Yeah, he-
+
+[01:46:25] Bryan Jameison:  
+I got a few here.
+
+[01:46:26] Art Bell:  
+Hebrews 10:27, 28.
 
 [01:46:28] Bryan Jameison:  
-You want me to read some Bible scripture?
+You want me to read some Bible scriptures?
 
 [01:46:29] Art Bell:  
 No, no, no. Please don't. I mean, but he expresses the view of many Christians that you know that the whole thing is satanic and a lie and baloney because Christians think that you're either heaven bound or hell bound, and you know that's just the way it is.
@@ -2246,7 +2264,7 @@ Oh, that's good. I'm Elijah.
 You poor man.
 
 [02:05:02] Caller 5:  
-Yeah, I know. That's the last.
+Yeah, I know. That's a laugh.
 
 [02:05:03] Bryan Jameison:  
 And Jesus has got to be right behind you here.
@@ -2264,9 +2282,15 @@ Yeah.
 So if you're Elijah, I think we better all start looking up.
 
 [02:05:12] Caller 5:  
-Well, yeah, but, you know.
+Well, yeah, but, you know, but I-
 
 [02:05:17] Bryan Jameison:  
+No, I- No, that's-
+
+[02:05:18] Caller 5:  
+Pardon?
+
+[02:05:19] Bryan Jameison:  
 That's more common. That experience is much more common than you might think.
 
 [02:05:23] Art Bell:  

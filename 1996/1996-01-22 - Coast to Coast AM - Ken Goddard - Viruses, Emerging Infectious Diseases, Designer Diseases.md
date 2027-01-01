@@ -478,7 +478,13 @@ Yes.
 You are dead meat.
 
 [00:16:45] Ken Goddard:  
-That gets back to privacy issues we were talking about before. We've got to work these things out at a social level. How do we deal with all this information? And there is going to be a whole lot more available. Scientists are picking us apart.
+That gets back to privacy issues we were talking about before. We've got to work these things out at a social level. How do we deal with all this information? And there is going to be a whole lot more available.
+
+[00:16:55] Art Bell:  
+Science is-
+
+[00:16:55] Ken Goddard:  
+Scientists are picking us apart.
 
 [00:16:56] Art Bell:  
 Yeah, science is getting ahead of our social and political ability to deal with this stuff, isn't it?
@@ -1951,10 +1957,16 @@ I don't know why that guy asked about the MHC complex, but if that really has to
 This sounds like a biochemist here. We need to get him on here. My brain's just trying to unravel. Anyway,
 
 [01:15:09] Caller 17 (David):  
-No, but yeah, what I wanted to ask you about the for the retrovirus like AIDS, AZT is reverse transcriptase drug. Now I don't. You know more about how it targets the polymerase. No, I wouldn't.
+No, but yeah, what I wanted to ask you about the for the retrovirus like AIDS, AZT is reverse transcriptase drug. Now I don't- You'd know more about how it targets the polymerase.
 
 [01:15:30] Ken Goddard:  
-I'm like I'm a forensic scientist who only you know. I'm like Art. I read a bunch of stuff. I don't necessarily understand all I read.
+No, I wouldn't.
+
+[01:15:31] Art Bell:  
+No, this sounds like-
+
+[01:15:31] Ken Goddard:  
+Keep in mind I'm a forensic scientist who only you know. I'm like Art. I read a bunch of stuff. I don't necessarily understand all I read.
 
 [01:15:38] Art Bell:  
 Yeah, I think you're trying to ask a question that would require a doctor, physician, scientist here.

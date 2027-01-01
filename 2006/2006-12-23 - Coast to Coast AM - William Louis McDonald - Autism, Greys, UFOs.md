@@ -576,10 +576,10 @@ That's wonderful news, Art, because I haven't been in the Far East since 1994. S
 Absolutely. Moving back though to the abductees, how did you put all that together? I mean, how did you get from these alarming numbers with autism to the greys? I mean, I can see how you got there. I just kind of want you to explain to the audience.
 
 [01:24:40] William Louis McDonald:  
-Well, I've interviewed probably over 1,200 people since 1991 who claim to be abducted, and out of those, 248 were stories by people whose stories you couldn't break. People who had a military or an intelligence community pedigree, people who were just down home, honest, like Whitley Strieber and Anne Strieber, people who were trustworthy, and people who clearly were not the victims of child sexual abuse, persons who were not psychotic to some degree, people who weren't struggling with combinations of neurosis and depression, and as a result, you know, I then looked at their stories and I compared them to other people's stories, and it was that those 248 stories that then coalesced and you know conformed into patterns and trends, which ended up in the illustrations that I produced over the last 12 to 14 years. And so it was a gradual process. Art. I didn't just wake up and one morning and decide this stuff. This has been going on since 1992. That I've started to see patterns and things that were developing. But when you become the parent of a child who has pervasive developmental disorder and autism spectrum disorder, then these patterns that you've worked with in the UFO community for years suddenly scream at you because you're staring it in the face. It's right there in front of you, in your own
+Well, I've interviewed probably over 1,200 people since 1991 who claim to be abducted, and out of those, 248 were stories by people whose stories you couldn't break. People who had a military or an intelligence community pedigree, people who were just down home, honest, like Whitley Strieber and Anne Strieber, people who were trustworthy, and people who clearly were not the victims of child sexual abuse, persons who were not psychotic to some degree, people who weren't struggling with combinations of neurosis and depression, and as a result, you know, I then looked at their stories and I compared them to other people's stories, and it was that those 248 stories that then coalesced and you know conformed into patterns and trends, which ended up in the illustrations that I produced over the last 12 to 14 years. And so it was a gradual process. Art. I didn't just wake up and one morning and decide this stuff. This has been going on since 1992. That I've started to see patterns and things that were developing. But when you become the parent of a child who has pervasive developmental disorder and autism spectrum disorder, then these patterns that you've worked with in the UFO community for years suddenly scream at you because you're staring it in the face. It's right there in front of you, in your own damn home.
 
 [01:26:21] Art Bell:  
-Why I hear, I really hear that. Bill, that That would that would lead one toward believing that the human race is moving very quickly, alarmingly fast, toward a disastrous situation.
+Boy, I hear - I really hear that, Bill. That, that would - that would lead one toward believing that the human race is moving very quickly, alarmingly fast, toward a disastrous situation.
 
 [01:26:37] William Louis McDonald:  
 Well, one wing of it is, and another wing of it's going to end up in you know the human version of purgatory, which is what I think the Greys are, and another version of it, if we're lucky, a small wing of it will end up like Uri Geller and my wife, and they will end up evolving the way Arthur Clarke had expressed his hopes for at least some of us to, you know, transcend from the ape to the angel, and I believe in all of those possible patterns, and I think that specific populations, you know, have the opportunity to go in those multiple directions, and I think that there will end up being multiple species of humanity again, the way there were in the past until our particular subspecies wiped out all the others. Just you know, in the last 30,000 years.
@@ -726,7 +726,7 @@ Derrel Sims did an interview, and I don't remember if it was with you or George,
 Well, that's fine, but whether it's you or it's Derrel, it's not the New York Times front page. It's not the CBS Evening News lead story.
 
 [01:50:15] William Louis McDonald:  
-Why isn't Katie Couric doing something with this? She has a free speech segment. I'll be happy to, you know, sit there and talk about this for, you know, 40 seconds. I would love to do the free speech segment, you know, on Katie Couric's broadcast.
+Why isn't Katie Couric doing something with this? She has a free speech segment. I'll be happy to, you know, sit there and talk about this for, you know, 40 seconds. I would love to do the free speech segment, you know, on Katie Couric's broadcast. Well, why won't they do it?
 
 [01:50:30] Art Bell:  
 I mean, when it gets down to 1 in 166 births, it's a change in all of humanity, Bill. That requires more than just Bill McDonald or anybody else you've named. It requires international attention.
@@ -1162,7 +1162,7 @@ Oh right right right. I've got a ton of emails on that.
 It's apparently it was introduced at the same time when this dramatic change in the onset of autism happened.
 
 [02:30:14] William Louis McDonald:  
-Well, again, autism has been around since the Victorian age when England converted from an agrarian society to an industrial.
+Well, again, autism has been around since the Victorian age when England converted from an agrarian society to an industrial factory society.
 
 [02:30:24] Art Bell:  
 But not in these, not in these, anywhere near these numbers, though, Bill.

@@ -377,16 +377,28 @@ I have two points that have been very important points. So,
 In other words, you're just making a claim to the source of the information up there, right?
 
 [00:24:43] Caller 7:  
-No, well, your people are listeners are wondering where this information came from, what's being told, what happened, why is this warning, where is it coming from?
+No, well, your people are listeners are wondering where this information came from, what's being told, what happened, why is this
+
+[00:24:50] Art Bell:  
+Do you, sir-
+
+[00:24:50] Caller 7:  
+warning, where is it coming from?
 
 [00:24:51] Art Bell:  
 Do you know any more?
 
 [00:24:52] Caller 7:  
-Yes, I do. And this, and one other point I want to bring up.
+Yes, I do. And
+
+[00:24:53] Art Bell:  
+Speak.
+
+[00:24:54] Caller 7:  
+this, and one other point I want to bring up.
 
 [00:24:55] Art Bell:  
-Well, tell me more. No, no, no, no, no. You know more about this, the warning, if you do.
+Well, tell me more. No, no, no, no, no. You know more about this, the warning, if you do, tell me.
 
 [00:24:59] Caller 7:  
 The warning it came in a news break here, just prior to your show on our local radio station, that the Canadian intelligence agency was monitoring telephone communications overseas and particularly to Afghanistan. Were
@@ -2324,7 +2336,7 @@ Yes, sir.
 Hey, I'd like you to try one thing with Kathleen on the line.
 
 [01:53:22] Art Bell:  
-She's here listening to you.
+She's here listening to you. You try-
 
 [01:53:23] Caller 20 (Don):  
 Okay. Type on your computer Q33 NY, and then convert it to Wingdings.
@@ -2603,7 +2615,7 @@ Hi there. My name is Damon.
 Yes, sir.
 
 [02:02:56] Caller 25 (Damon):  
-Calling from Hornby Island, out on the west coast here, Canada.
+I'm calling from Hornby Island, out on the west coast here, Canada.
 
 [02:02:59] Art Bell:  
 Yes, indeed.

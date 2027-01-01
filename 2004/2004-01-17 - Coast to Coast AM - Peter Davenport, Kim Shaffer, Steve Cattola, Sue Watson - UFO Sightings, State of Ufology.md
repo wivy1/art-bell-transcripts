@@ -1797,6 +1797,9 @@ Yeah. And then also, you're gonna have to help me out here. Is it the stealth bo
 [02:25:56] Art Bell:  
 Yes. What about it?
 
+[02:25:57] Peter Davenport:  
+B-2 bomber, yeah.
+
 [02:25:58] Caller 4 (Fred):  
 And the other one that looks that has it, it's just that one wing type of an airplane. Well, I remember that they kept that secret for like 12 to 15 years before they unveiled it to the public.
 

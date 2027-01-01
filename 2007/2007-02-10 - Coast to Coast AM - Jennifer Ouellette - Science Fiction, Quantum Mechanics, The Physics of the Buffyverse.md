@@ -2062,7 +2062,7 @@ Not really. No,
 It's an ionospheric heater that has the potential to actually reflect so much energy back to Earth, that it could map underground tunnels and bunkers. Jennifer,
 
 [02:23:19] Jennifer Ouellette:  
-Oh no,
+Oh, nice.
 
 [02:23:20] Art Bell:  
 And well, that energy though, in order to penetrate Earth, has to penetrate all the biological things walking around on it.

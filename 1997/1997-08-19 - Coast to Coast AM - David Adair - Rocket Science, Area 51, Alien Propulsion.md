@@ -179,10 +179,10 @@ Well, it was a good idea.
 Yeah, was.
 
 [00:18:04] Art Bell:  
-Except that it was unfortunately it was a bomb, instead. And when it blew up, it blew the entire tree limb off. Oh God!
+Except that it was unfortunately it was a bomb, instead. And when it blew up, it blew the entire tree limb off.
 
-[00:18:14] David Adair:  
-See the way you're packing those little match heads. You're packing sulfur, nitrate, and carb, and with the sulfur, it's a very uneven burn on the BTUs.
+[00:18:13] David Adair:  
+Oh God! See the way you're packing those little match heads. You're packing sulfur, nitrate, and carb, and with the sulfur, it's a very uneven burn on the BTUs.
 
 [00:18:24] Art Bell:  
 Yep.
@@ -1406,7 +1406,7 @@ That's almost like a baby twin of it.
 A baby twin, and so they, I now understand why you were at Area 51.
 
 [01:35:33] David Adair:  
-Now you know why they routed my rocket there. Because now they have my rocket and me on that base, and it's not good for the camper right now, because I'm crawled up on top of the thing, and I see what the problem is. Once I get up on top, the engines start walking down it. Which I mean, it's a rush. I mean, you build something that's almost like it, but it's only size of a football. Now you're walking on this, on the same design. Yeah, yes, I mean you just had to be there to appreciate this. But right in the center, see our power flows run like an infinity circle. We build the power flows in an infinity design. That's how I can get a graviton field to stabilize and then hold the containment field. Right where the figure eight crosses each other in the center. A good description somebody once said it's like the eye of the hurricane, and it is. That's where the main core drives are, and this thing had a core breach. It dropped its field, and the alloy of this engine is now exposed to 100 million degrees centigrade. It vaporizes everything. The blast is going outward, but the fail system of this design is when that thing field goes down, it shuts its own power off in a nanosecond in a billionth of a second. So imagine an explosion starting, but it implodes on itself to snuff itself out.
+Now you know why they routed my rocket there. Because now they have my rocket and me on that base, and it's not good for the camper right now, because I'm crawled up on top of the thing, and I see what the problem is. Once I get up on top, the engines start walking down it. Which I mean, it's a rush. I mean, you build something that's almost like it, but it's only size of a football. Now you're walking on this, on the same design. Yeah, yes, I mean you just had to be there to appreciate this. But right in the center, see our power flows run like an infinity circle. We build the power flows in an infinity design. That's how I can get a graviton field to stabilize and then hold the containment field. Right where the figure eight crosses each other in the center. A good description somebody once said it's like the eye of the hurricane, and it is. That's where the main core drives are, and this thing had a core breach. It dropped its field, and the alloy of this engine is now exposed to 100 million degrees centigrade. It vaporizes everything. The blast is going outward, but the fail-safe system of this design is when that thing field goes down, it shuts its own power off in a nanosecond in a billionth of a second. So imagine an explosion starting, but it implodes on itself to snuff itself out.
 
 [01:36:56] Art Bell:  
 So it's like a pulse.
@@ -1736,7 +1736,7 @@ And I wish he'd become a teacher. He is a good one. But no, I would lead to beli
 So you think there is an entirely second level space program, all black.
 
 [01:59:49] David Adair:  
-You know that's really difficult for me to buy. But then I look back and want to stumble across, and I don't know what to think anymore. In order for them to do that, they can't use any conventional engines. You can't be using liquid fuel, solid. You see these things; my guy, you know, two states away, you can see a plume of these rockets taking off out of the cape. So if they are going to come in and go in, they got to be having an entirely different type of technology. It's very possible they back engineered this thing. I looked at it long enough. You understand? They've had 27 years to work on it. They could very well have developed engines like that. And boy, that really hurts. If it's like I'm working with sticks and stones out here, and you got a big state-of-the-art machine shop, you know that's the way would be happening. The rest of us are fumbling around with liquid fuel technology engines, and here they've got stuff light speed capable engines. I mean, that's really not right.
+You know that's really difficult for me to buy. But then I look back at what I stumbled across, and I don't know what to think anymore. In order for them to do that, they can't use any conventional engines. You can't be using liquid fuel, solid. You see these things; my God, you know, two states away, you can see a plume of these rockets taking off out of the cape. So if they are going to come in and go in, they got to be having an entirely different type of technology. It's very possible they back engineered this thing. I looked at it long enough. You understand? They've had 27 years to work on it. They could very well have developed engines like that. And boy, that really hurts. If it's like I'm working with sticks and stones out here, and you got a big state-of-the-art machine shop, you know that's the way would be happening. The rest of us are fumbling around with liquid fuel technology engines, and here they've got stuff light speed capable engines. I mean, that's really not right.
 
 [02:00:44] Art Bell:  
 All right, David. We're at the top of the hour. When we come back, I would love to let the audience ask you some questions.
@@ -2414,7 +2414,13 @@ Okay, the shadows were ships that attacked them that looked like they were alive
 Yeah, they control the thing. They stuck their arms in the walls or something.
 
 [02:38:05] Caller 7:  
-Yes. Let me ask you something, David. Let's say that you had gone ahead and just gone with the program back there at 51 Area 51. Where do you think you would have gone with this? You know, would your technology have grown? You know, your mind was young. I tell you what. You were just, you know, really sharp.
+Yes. Let me ask you something, David. Let's say that you had gone ahead and just gone with the program back there at 51 Area 51. Where do you think you would have gone with this? You know, would your technology have grown? You know, your mind was young.
+
+[02:38:20] David Adair:  
+I tell you what-
+
+[02:38:20] Caller 7:  
+You were just, you know, really sharp.
 
 [02:38:22] David Adair:  
 It's like a kind of like a delayed action stress syndrome for a Vietnam veteran. It's like there's not a day that goes by I don't think about what if.

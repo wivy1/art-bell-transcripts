@@ -1272,16 +1272,22 @@ In other words, we're all products of- Yeah.
 [01:30:47] David B. Sereda:  
 We don't dream in delta. We dream in theta. The frequency of Earth and there's a huge bandwidth there. It's not one frequency like a lot of people think. 7.83. There's bandwidth. You know, Jupiter and Saturn are deep delta planets. Mars is alpha. Alpha beta. Mercury is like just under 20 hertz, where we allegedly start hearing. Although I can hear much lower frequencies than that.
 
-And when I take NASA's radius, so here's how you do the frequency at the equator. You just take NASA's radius, which is exact on the nine planets, and you go times two to get the diameter of the planet. Times pi to get the distance around the planet. Now you take the speed of light divided by that, and that's the resonant frequency of the standing wave at the equator, but because it scales, the you know the distance around the Earth gets smaller as you get near the poles. You get this huge range of blending, pulsing frequencies. So that's what I did for Pleiades. I did it for Sirius A and B. Yeah,
+And when I take NASA's radius, so here's how you do the frequency at the equator. You just take NASA's radius, which is exact on the nine planets, and you go times two to get the diameter of the planet. Times pi to get the distance around the planet. Now you take the speed of light divided by that, and that's the resonant frequency of the standing wave at the equator, but because it scales, the you know the distance around the Earth gets smaller as you get near the poles. You get this huge range of blending, pulsing frequencies. So that's what I did for Pleiades. I did it for Sirius A and B, and-
 
 [01:31:47] Art Bell:  
-I've got Sirius A and B here. Is it long? Do I have time?
+Yeah, I've got Sirius A and B here. Is it long? Do I have time to do-
 
 [01:31:49] David B. Sereda:  
 No, it's very short. Very short.
 
 [01:31:51] Art Bell:  
-Very short. All right, it's a sample. Yeah, let's do it. Here it comes. This will be...
+Very short. All right.
+
+[01:31:51] David B. Sereda:  
+It's a sample, yeah.
+
+[01:31:52] Art Bell:  
+Let's do it. Here it comes. This will be...
 
 [01:32:06] Art Bell:  
 Okay, so that's Sirius A and B. Is that correct?

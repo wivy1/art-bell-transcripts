@@ -506,7 +506,13 @@ Now I saw Cujo, but that was rabies.
 Yeah, rabid behavior is you. You can't. You can't.
 
 [00:32:59] Art Bell:  
-That's not what you're talking about here. What you're talking about here is a normal, a normal behavior, a normal domestic pet that suddenly goes on vacation.
+That's not what you're talking about here. What you're talking about here is a normal-
+
+[00:33:01] Don Zaidle:  
+No, no, no. I'm talking about perfectly normal behavior.
+
+[00:33:04] Art Bell:  
+A normal domestic pet that suddenly goes on vacation.
 
 [00:33:07] Don Zaidle:  
 Yes. Dogs in the United States alone, by the way, dogs are the most dangerous large animal in the world.
@@ -828,7 +834,13 @@ Precisely.
 Oh, believe me, it's just about one nice meal.
 
 [00:53:32] Don Zaidle:  
-Let me give you a tale. Let's start with something very very recent here. 17 February 1997. Three-year-old Lauren Bridges was playing outside her family's rented vacation condominium at Lake Tahoe. From inside the house, her father Steve heard her shouting "Get away, get away!" and thought she was in some sort of dispute with a sibling or something. Then the shouts changed to a primal scream of terror! Once Steve bolted outside, saw his daughter on the ground being, quote, "shaken like a doll," quote, "by the neck," in the jaws of a coyote.
+Let me give you a tale. Let's start with something very very recent here. 17 February 1997. Three-year-old Lauren Bridges was playing outside her family's rented vacation condominium at Lake Tahoe. From inside the house, her father Steve heard her shouting "Get away, get away!" and thought she was in some sort of dispute with a sibling or something. Then the shouts changed to a primal scream of terror!
+
+[00:54:01] Art Bell:  
+What?
+
+[00:54:01] Don Zaidle:  
+Steve bolted outside, saw his daughter on the ground being, quote, "shaken like a doll," end of quote, by the neck, in the jaws of a coyote.
 
 [00:54:08] Art Bell:  
 Oh my God!
@@ -1205,8 +1217,11 @@ I'm in Montana.
 [01:10:16] Art Bell:  
 All right, well, welcome.
 
+[01:10:17] Don Zaidle:  
+Grizzly country.
+
 [01:10:17] Caller 2:  
-Grizzly country here. Don, you seem to have a real bad attitude towards animals. You say that they're just nothing but blind, raging instinct. I have a elk hunting story for you. I'm not a hunter myself, but I like to go on the trips. There was just a huge bull elk, and I don't know if it was a 30-30 or a 30-06. It was a big gun, but right in the head, and that took two steps back and shook its head. And her husband jumped up and shot it through the neck. This thing was just bleeding all over the place, and it ran up over this little hill here. And there's a little bit of snow on the ground yet, and there's some bushes in there. And we tracked it, and all of a sudden the tracks just stopped. And I thought, oh, where's Art Bell? An alien got him. But
+Hey, Don, you seem to have a real bad attitude towards animals. You say that they're just nothing but blind, raging instinct. I have a elk hunting story for you. I'm not a hunter myself, but I like to go on the trips. There was just a huge bull elk, and I don't know if it was a 30-30 or a 30-06. It was a big gun, but right in the head, and that took two steps back and shook its head. And her husband jumped up and shot it through the neck. This thing was just bleeding all over the place, and it ran up over this little hill here. And there's a little bit of snow on the ground yet, and there's some bushes in there. And we tracked it, and all of a sudden the tracks just stopped. And I thought, oh, where's Art Bell? An alien got him. But
 
 [01:11:10] Art Bell:  
 Well, what's the end of the story? I mean, where the hell was it?
@@ -1796,7 +1811,13 @@ Oh, they, oh, you know, they just thought they could wrestle it down the ground 
 Oh, absolutely.
 
 [01:45:48] Caller 6 (Ben):  
-And that thing just tore him to shreds in quicker than they could. All his friends were laughing and everything, and I had about 16 stitches. And I see in the book that a white-tailed doe is capable of a most convincing Lizzie Borden impersonation, giving you a lot more than forty whacks with those axe-edged hooves. And that's only with the front. That's only with the front two. Yeah, exactly. He didn't use horns or nothing. That was just his feet. But I wonder if you ever heard this kind of on a different edge in the sense that there aren't predators, but because we feed them, they get too used to it. But over in San Francisco, I think it was about five years ago, at the zoo, of course, which I don't really like the idea of zoos, and on that same subject, the last caller, the animal trainer, you know, she seems to have some kind of problem with you know what you're saying, and everything sounds like you're just making factual accounts of things that are happening. You know, which is great.
+And that thing just tore him to shreds in quicker than they could-
+
+[01:45:52] Don Zaidle:  
+I say in the book-
+
+[01:45:52] Caller 6 (Ben):  
+And all his friends were laughing and everything, and I had about 16 stitches. And I see in the book that a white-tailed doe is capable of a most convincing Lizzie Borden impersonation, giving you a lot more than forty whacks with those axe-edged hooves. And that's only with the front. That's only with the front two. Yeah, exactly. He didn't use horns or nothing. That was just his feet. But I wonder if you ever heard this kind of on a different edge in the sense that there aren't predators, but because we feed them, they get too used to it. But over in San Francisco, I think it was about five years ago, at the zoo, of course, which I don't really like the idea of zoos, and on that same subject, the last caller, the animal trainer, you know, she seems to have some kind of problem with you know what you're saying, and everything sounds like you're just making factual accounts of things that are happening. You know, which is great.
 
 [01:46:44] Don Zaidle:  
 I don't make this stuff up.

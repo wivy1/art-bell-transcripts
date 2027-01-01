@@ -275,7 +275,7 @@ But it's possible; it could be done. I'll grant you that.
 In other words, the same double-blind testing that that's being used now to achieve the results you just talked about could, in fact, be confined to one specific religion, and then another, and then another, and then another, and my bet would be that you would get results in every case, and I don't know what that would say. I don't know what that would say to the groups. Do you?
 
 [00:36:12] Larry Dossey:  
-Well, let me just sort of suggest how complicated this really is. Back in 1988, the first published prayer study, which used utilized a double-blind controlled methodology, was published out of San Francisco General Hospital and the University of California, San Francisco School of Medicine by a researcher named Dr. Randolph Byrd. Dr. Byrd was a born-again Christian, and he selected and solicited prayer only from born-again Christians in this infamous study,
+Well, let me just sort of suggest how complicated this really is. Back in 1988, the first published prayer study, which used utilized a double-blind controlled methodology, was published out of San Francisco General Hospital and the University of California, San Francisco School of Medicine by a researcher named Dr. Randolph Byrd. Dr. Byrd was a born-again Christian, and he selected and solicited prayer only from born-again Christians in this famous study,
 
 [00:36:46] Art Bell:  
 Right.
@@ -523,7 +523,7 @@ Not many.
 That's right.
 
 [00:55:51] Larry Dossey:  
-Because I think that we have stigmatized this art, and we said that you know this is a silly, irrational way to run your life. And look at the downside for the patient. In those fifth parents, in every case, they were ridiculed by their physician. So, you know, the survey showed that 75% of patients who merely use alternative therapies refuse to tell their patients they're doing so because they don't want to be hassled.
+Because I think that we have stigmatized this art, and we said that you know this is a silly, irrational way to run your life. And look at the downside for the patient. In those SIDS parents, in every case, they were ridiculed by their physician. So, you know, the survey showed that 75% of patients who merely use alternative therapies refuse to tell their patients they're doing so because they don't want to be hassled.
 
 [00:56:21] Art Bell:  
 Wow!
@@ -635,7 +635,13 @@ This has been called the broken heart syndrome. There is some fabulous research 
 That's right.
 
 [01:07:26] Larry Dossey:  
-And you know, you know who I'm thinking about here? Charles Schulz, who died just hours before the last Peanuts cartoon ran.
+And you know, you know who I'm thinking about here? Charles Schulz, who died just hours before the last
+
+[01:07:33] Art Bell:  
+I know.
+
+[01:07:34] Larry Dossey:  
+Peanuts cartoon ran.
 
 [01:07:35] Art Bell:  
 I know.
@@ -883,7 +889,7 @@ Yeah, and it doesn't work.
 There's no way.
 
 [01:24:56] Larry Dossey:  
-No, no. Plus, even if you said that there was some sort of subtle signal that was so subtle we just haven't been able to detect it yet, that still wouldn't help us understand how you're going to have time displacement. So, and plus, there are other possible signals also. For example, there's no diminution in the strength of telepathy with distance. It doesn't matter if you're at one inch or on the other side of the earth from somebody. So, all sorts of energetic signals fall off according to the inverse square law in physics. They get weaker the farther you get from the source. Telepathy doesn't behave like that. There's no evidence that it does. So we're beyond energy for another reason. We're beyond energy and energetic signals for yet another reason. You can't shield this stuff.
+No, no. Plus, even if you said that there was some sort of subtle signal that was so subtle we just haven't been able to detect it yet, that still wouldn't help us understand how you're going to have time displacement. So, and plus, there are other, other problems with signals also. For example, there's no diminution in the strength of telepathy with distance. It doesn't matter if you're at one inch or on the other side of the earth from somebody. So, all sorts of energetic signals fall off according to the inverse square law in physics. They get weaker the farther you get from the source. Telepathy doesn't behave like that. There's no evidence that it does. So we're beyond energy for another reason. We're beyond energy and energetic signals for yet another reason. You can't shield this stuff.
 
 [01:25:42] Larry Dossey:  
 You can put the recipient or the sender in a Faraday cage, a lead-lined box that blocks for all intents and purposes electromagnetic signals of all sorts. But the signal of the telepathy gets through just as if the box wasn't there. So for many lines of reasoning, I think that we're going to have to go beyond this idea that there's any specific sort of energetic signal connecting distant individuals when they have telepathic or clairvoyant communications.

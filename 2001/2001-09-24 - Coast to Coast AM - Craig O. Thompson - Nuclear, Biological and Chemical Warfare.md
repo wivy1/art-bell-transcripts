@@ -254,7 +254,13 @@ Thank you.
 Something that I've thought about this whole last week or so. Ed Dames has talked so often about the fact that this was a the remote viewing was a viable program and there's another gentleman that you have on frequently who does that whose name I cannot remember.
 
 [00:28:39] Art Bell:  
-It's not just Ed Dames. It's a whole litany of people who were involved in the military remote viewing program. Right, and sure, it's real.
+It's not just Ed Dames. It's a whole litany of people who were involved in the military remote viewing program.
+
+[00:28:44] Caller 5:  
+Right, and-
+
+[00:28:44] Art Bell:  
+Sure, it's real.
 
 [00:28:45] Caller 5:  
 And Ed said that the Russians had had some success with that too, and Putin has committed to assisting the United States. Is it a real possibility that that group of people could be tapped to go into some sort of a joint venture where they could remote view some of these terrorist cells?
@@ -971,10 +977,16 @@ They gave up. They ran into so many problems in carrying it out, and it started 
 Already dead.
 
 [01:19:09] Craig O. Thompson:  
-Well, they would be very shortly or within a period of time. The point is that in a medical emergency, you have to have in this type
+Well, they would be very shortly or within a period of time. The point is that-
+
+[01:19:13] Art Bell:  
+So you would have to use-
+
+[01:19:13] Craig O. Thompson:  
+in a medical emergency, you have to have in this type-
 
 [01:19:16] Art Bell:  
-Triage,
+Triage.
 
 [01:19:17] Craig O. Thompson:  
 Triage, but and you bring up a very good point, reverse triage. In other words, those that you would typically help if it were a fire, an explosion, an attack of some other point, you look at the various levels and then decide you know who goes where and how they're tagged. In reverse triage, you have to let everyone infected essentially fend for themselves initially until you have everything else under control, and that means protecting the greater number and the greater good.
@@ -1865,7 +1877,7 @@ Sorry. Jupiter, 1290 WJNO.
 Ah, yes, ma'am.
 
 [02:38:00] Caller 24:  
-A couple questions, a journal for you and your guest, and a statement. Statement, I guess, is your guest doesn't sound like you know some of the journal fanatics you get in. Not you. I mean, I've been listening for a long time. I'm just saying, you know, the people. You can tell by the people, you know, what they're talking about and how they're saying is more important of what they're saying. And, in this country, we have a problem because we go about our daily lives and you know do what we do and expect everything else to go like it's supposed to go, you know, without interrupting us or keeping us from getting milk every day or, you know, getting to our pumps or whatever. You know, or everybody's healthy and as long as that's going on, we're okay. And we start running into problems with other people coming in and they have a problem with us, so they want to do something and then we start, you know, thinking of nukes and biologicals and we're not geared for that because we don't think that way. You know, everybody's you know wondering about. Well, gee, you know, I get a gas mask and you know.
+A couple questions, a general for you and your guest, and a statement. Statement, I guess, is your guest doesn't sound like you know some of the general fanatics you get in. Not you. I mean, I've been listening for a long time. I'm just saying, you know, the people. You can tell by the people, you know, what they're talking about and how they're saying is more important of what they're saying. And, in this country, we have a problem because we go about our daily lives and you know do what we do and expect everything else to go like it's supposed to go, you know, without interrupting us or keeping us from getting milk every day or, you know, getting to our pumps or whatever. You know, or everybody's healthy and as long as that's going on, we're okay. And we start running into problems with other people coming in and they have a problem with us, so they want to do something and then we start, you know, thinking of nukes and biologicals and we're not geared for that because we don't think that way. You know, everybody's you know wondering about. Well, gee, you know, I get a gas mask and you know.
 
 [02:39:04] Art Bell:  
 Okay, does all this come-

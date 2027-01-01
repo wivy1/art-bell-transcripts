@@ -444,10 +444,10 @@ Oh yeah.
 And I had my back trunk full of stuff. Anyway, I'm going down the hill, and for some reason, I'm picking up speed. And I just like, why am I picking up speed? I'm tapping on my brakes. I'm not really slowing down. And then this voice says, "You have to slow down. Put your hands on the steering wheel and put your feet on the brakes and slow down." It didn't help. Not at all. But I started going down the hill faster. I'm getting really, really scared. And then the voice
 
 [00:55:20] Art Bell:  
-Your your your brakes were having no effect at all.
+Your your your brakes were having no effect at all?
 
 [00:55:23] Caller 9:  
-No, no. You'll hear why in a little bit.
+None! None! You'll hear why in a little bit.
 
 [00:55:27] Art Bell:  
 Okay.
@@ -565,10 +565,10 @@ Right.
 [01:07:20] Caller 11 (Linda):  
 And he said you'll never be anything unless you sing. Okay. Well, this lasted for quite a while, even as a young child, so emotionally abusive he was. Anyway, I was working for him in his store, and I drove to work one day. And every day, in front of everybody, he would put me down. I obviously had lost my sense of self because of all the-I don't know-the bad, bad things they would say to me. Anyway, I went to work. My father again started telling me terrible things, embarrassing me in front of everyone. And all right at that point, I said, "This is it." I said I quit, and I said everything I wanted to say to him that I needed to say that I did deserve, and I was good, and I walked out of the store. I drove home. I came home so angry, and I was breaking dishes. But I was telling myself all the good things. I love you. Nobody's going to ever treat you like this. I mean, I broke my whole set of dishes. But then, about a half hour later, a feeling came over my body. It was like a heat, like an energy that started through my whole body, especially through my heart. It came out. It was like warm and wonderful, and it lasted for about three days. And people were drawn to me. Children.
 
-And I'm telling you, I have looked for this feeling, and it went away just the way it came, but it lasted for three days. And
+And I'm telling you, I have looked for this feeling, and it went away just the way it came, but it lasted for three days. And that-
 
 [01:09:12] Art Bell:  
-That's odd. It's perhaps very much like the other caller, the caller who called a little while ago. Our brains, in response to some great trauma, and certainly what you described would be great trauma. My God, you know what our parents tell us? Parents need to be more sensitive. The things that our fathers and our mothers tell us when we're young, to a large degree, shape who we are for the rest of our lives. Now, my father, of course, you know I'm older. I'm 61 years old now, and when I was young, I chose instead of finishing college right away to go into the Air Force. And my dad, God rest his soul, he's gone now, told me that I would never be anything, and that I had to go to college. These were days when if you did not go to college, you were considered to have virtually no future in your life. You would be nothing, and he's he absolutely told me that all the time. And I think that that is what in part drove me to succeed in the business that I chose to go into. Now, going into radio is a big gamble. It's not a small gamble. It's a giant gamble, and the majority of people in the radio business end up starving to death. Trust me, or just barely making ends meet and traveling from radio station to radio station, state to state. It's a very gypsy-like existence, and indeed, I was doing that for well many, many, many years. Now, my father did live long enough to see me succeed in a pretty big way, and I think it surprised him. And the things our parents say to us stay with us all our lives. I recall my dad telling me that, and he was a very successful man after the Marine Corps. He became vice president of Blue Cross Blue Shield. You know that big insurance company, and I recall his saying, and will never forget, Trey. That was my nickname, Trey. You know, I paid more tax this year than you made all year. In fact, it was two or three times as much as I had made in that year, and that made me feel terribly small. And it just drove me, and drove me, and drove me. And so, perhaps in a kind of a strange way, it was a good thing because it did drive me so hard. And then I can recall something I should not have done, and still kind of feel sorry about. Later in life, there was a year when I said to my dad, "Hey, Dad, look, I paid more tax than you made last year," Which was a pretty ugly thing to say, but the things we say to our children resonate and stay with us all our lives. Remember that if you're a parent, be very, very careful what you say to your child because it will shape, perhaps drive them or hurt them psychologically. So be very, very careful if you're a parent. Wildcard line, Jay in Los Angeles. You're on the air.
+Well, that's odd. It's perhaps very much like the other caller, the caller who called a little while ago. Our brains, in response to some great trauma, and certainly what you described would be great trauma. My God, you know what our parents tell us? Parents need to be more sensitive. The things that our fathers and our mothers tell us when we're young, to a large degree, shape who we are for the rest of our lives. Now, my father, of course, you know I'm older. I'm 61 years old now, and when I was young, I chose instead of finishing college right away to go into the Air Force. And my dad, God rest his soul, he's gone now, told me that I would never be anything, and that I had to go to college. These were days when if you did not go to college, you were considered to have virtually no future in your life. You would be nothing, and he's he absolutely told me that all the time. And I think that that is what in part drove me to succeed in the business that I chose to go into. Now, going into radio is a big gamble. It's not a small gamble. It's a giant gamble, and the majority of people in the radio business end up starving to death. Trust me, or just barely making ends meet and traveling from radio station to radio station, state to state. It's a very gypsy-like existence, and indeed, I was doing that for well many, many, many years. Now, my father did live long enough to see me succeed in a pretty big way, and I think it surprised him. And the things our parents say to us stay with us all our lives. I recall my dad telling me that, and he was a very successful man after the Marine Corps. He became vice president of Blue Cross Blue Shield. You know that big insurance company, and I recall his saying, and will never forget, Trey. That was my nickname, Trey. You know, I paid more tax this year than you made all year. In fact, it was two or three times as much as I had made in that year, and that made me feel terribly small. And it just drove me, and drove me, and drove me. And so, perhaps in a kind of a strange way, it was a good thing because it did drive me so hard. And then I can recall something I should not have done, and still kind of feel sorry about. Later in life, there was a year when I said to my dad, "Hey, Dad, look, I paid more tax than you made last year," Which was a pretty ugly thing to say, but the things we say to our children resonate and stay with us all our lives. Remember that if you're a parent, be very, very careful what you say to your child because it will shape, perhaps drive them or hurt them psychologically. So be very, very careful if you're a parent. Wildcard line, Jay in Los Angeles. You're on the air.
 
 [01:12:28] Caller 12 (Jay):  
 Hi there, Art. How you doing?
@@ -673,10 +673,10 @@ Indeed, Ed in Laredo, Texas, fast blasts me that, "Hey Art, ham radio is also re
 Well, all right. We're in open lines. Means anything you want to talk about. We are a little bit working on best and worst days of your life, inspired by the Dean Koontz book called Life Expectancy. Back now to Terry in Ohio. Terry, proceed.
 
 [01:22:50] Caller 14 (Terry):  
-Should I pick up where I left off, or
+Should I pick up where I left off, or start over?
 
 [01:22:52] Art Bell:  
-Recap if you wish?
+Recap if you wish.
 
 [01:22:56] Caller 14 (Terry):  
 I met my soulmate about four years ago, and we parted in ways about a year and a half ago. And this past August, I found out that he had cancer. We had still stayed in contact with each other, but we considered we were trying to work things out, and I hadn't heard from him. This was three Fridays before Thanksgiving. I hadn't heard from him for like four days, and I was starting to get worried. I went to bed that morning, or that Saturday morning, and I had an amazing dream. And he was there, and he, you know, we were able to say our goodbyes to each other. And when I woke up, I just, I knew, I knew something had happened. I just had this weird feeling. Went on to work that day. I was working an odd shift. When I got home from work that night, there was a message that his daughter had called, and he had passed on Friday night.
@@ -868,10 +868,10 @@ Oh my god!
 Use her AAA card to get my car back down to Portland, and she had to see what had happened about an hour earlier.
 
 [01:44:37] Art Bell:  
-I think I would have kept on driving. I don't know what I would have done
+I think I would have kept on driving. I don't know what I would have done.
 
 [01:44:44] Caller 17 (Sean):  
-If I could have, I would have pushed the car the five the five hours back south to Boston. That was,
+I would have- If I could have, I would have pushed the car the five the five hours back south to Boston. That was,
 
 [01:44:49] Art Bell:  
 Yeah, buddy, I hear you.
@@ -1272,10 +1272,16 @@ They used on the airplanes, and I was disabled by it. And in the last 11 years, 
 Well, it's odd that you and your dog wouldn't have the same sensitivity.
 
 [02:26:16] Caller 28 (Julie):  
-Yeah, and to bring you up to the best day is after almost five months of not being able to find a place, I finally found a place that I could rent. That I was non-toxic, and they hadn't sprayed pesticides, and it didn't have new paint, and it worked for me. It was just a huge miracle. And Cush needed to go in to get her surgery for the cataracts, which I guess on dogs they actually have to replace the lenses. And the eye doctor had said, you know, we were really running out of time, but we couldn't do the surgery while I was homeless. So last week we went in to do the surgery, and it turned out that we'd waited perhaps a little bit too long, and there were some difficulties in the surgery. And he, I think, he almost lost her under the anesthesia. He pulled her out of it, and he had been able to work on one eye. And he said she might have partial vision in this one eye. And when she started recovering from the surgery, they say the dogs don't have the vision right away, but she had it right away. And it was the coolest thing. She looked at me, and her eyes just opened, and she realized that she could see me. And I don't have kids, so that must be like what it's like when someone sees their newborn baby and it looks at them the first time. And she looked at me, and she put her nose in my face and gave me a kiss. And it just, you know, it made all of the stuff just melt away. And it's just like, oh my gosh,
+Yeah, and to bring you up to the best day is after almost five months of not being able to find a place, I finally found a place that I could rent. That I was non-toxic, and they hadn't sprayed pesticides, and it didn't have new paint, and it worked for me. It was just a huge miracle. And Cush needed to go in to get her surgery for the cataracts, which I guess on dogs they actually have to replace the lenses. And the eye doctor had said, you know, we were really running out of time, but we couldn't do the surgery while I was homeless. So last week we went in to do the surgery, and it turned out that we'd waited perhaps a little bit too long, and there were some difficulties in the surgery. And he, I think, he almost lost her under the anesthesia. He pulled her out of it, and he had been able to work on one eye. And he said she might have partial vision in this one eye. And when she started recovering from the surgery, they say the dogs don't have the vision right away, but she had it right away. And it was the coolest thing. She looked at me, and her eyes just opened, and she realized that she could see me. And I don't have kids, so that must be like what it's like when someone sees their newborn baby and it looks at them the first time. And she looked at me, and she put her nose in my face and gave me a kiss. And it just, you know, it made all of the stuff just melt away. And it's just like, oh my gosh.
 
 [02:27:44] Art Bell:  
-No animals. Animals give you unconditional love, and that's a great thing about animals. They don't ask anything back; they just give you unconditional love. I've heard of that before. I've heard of people who develop extreme sensitivities to anything, even things that wouldn't even bother the rest of us-the smell of a perfume or the spray of something or another-and just get extreme sensitivity to these toxic things in the air. West of the Rockies, Dan, you're on the air.
+No, animals-
+
+[02:27:44] Caller 28 (Julie):  
+...thing in the world.
+
+[02:27:46] Art Bell:  
+Animals give you unconditional love, and that's a great thing about animals. They don't ask anything back; they just give you unconditional love. I've heard of that before. I've heard of people who develop extreme sensitivities to anything, even things that wouldn't even bother the rest of us-the smell of a perfume or the spray of something or another-and just get extreme sensitivity to these toxic things in the air. West of the Rockies, Dan, you're on the air.
 
 [02:28:19] Caller 29 (Dan):  
 Yeah. How are you today, Art?

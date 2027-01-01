@@ -3182,13 +3182,19 @@ How do I go about doing that? Do I have to tell them something else is wrong? I 
 Yes, they will. You might have to be a little careful about, you know, how you explain it to the doctor. You might just say, "Look, I feel like there might be a foreign object in there. I don't know how it happened. It might have happened when I was sleeping." Don't tell them the whole story. I wouldn't do that.
 
 [03:12:42] Caller 9:  
-You can feel. You can feel. You can feel a little lump in there, about the size of half a half the pin.
+You can feel. You can feel.
+
+[03:12:44] Art Bell:  
+You can feel it?
+
+[03:12:44] Caller 9:  
+A little lump in there, about the size of half a half the pin.
 
 [03:12:48] Art Bell:  
 Oh man, I'll tell you, I'd get an X-ray. Go to a doctor.
 
 [03:12:51] Caller 9:  
-And then a matter of scars have got lumps in them. You can feel something underneath the scar.
+And none of my other scars have got lumps under them. You can feel something underneath this scar.
 
 [03:12:55] Art Bell:  
 Well, that's enough for me. I would go and I would go to a doctor. Get an X-ray.

@@ -229,13 +229,7 @@ Mm-hmm.
 and nothing happened. The bee was very much alive when it stung me, and absolutely nothing happened, Art, and we heard nothing about it on the news here in L.A. Nothing was reported locally. Nothing was put in the beach reports. Nothing, and I mean thousands, thousands and thousands of bees washing out of the ocean just in the surf. So anyway, nothing, no questions really. I just want to put that out there, and I'll listen to you on the radio. Thank you.
 
 [00:35:56] Art Bell:  
-All right.
-
-[00:35:56] Caller 6 (Joe):  
-All right.
-
-[00:35:57] Art Bell:  
-Thank you very much for the call. I have no idea what to say about this whole bee matter, except I suspect Einstein was correct, and they better find an answer pretty soon. I don't think that I really don't think that I've ever seen a mystery of this magnitude drag on this long. We don't really have the answers yet. Many think they might have this answer or that answer, but we still don't know, do we? And one would think, with all the little bee autopsies that are going on, and all of the intense science being trained on this problem, that we would have some sort of answer by now, but we don't. And I guess we better find out pretty quickly, or we're in deep doo-doo. Wildcard line, you're on the air.
+All right. All right. Thank you very much for the call. I have no idea what to say about this whole bee matter, except I suspect Einstein was correct, and they better find an answer pretty soon. I don't think that I really don't think that I've ever seen a mystery of this magnitude drag on this long. We don't really have the answers yet. Many think they might have this answer or that answer, but we still don't know, do we? And one would think, with all the little bee autopsies that are going on, and all of the intense science being trained on this problem, that we would have some sort of answer by now, but we don't. And I guess we better find out pretty quickly, or we're in deep doo-doo. Wildcard line, you're on the air.
 
 [00:36:47] Caller 7:  
 Hi, Art. What an honor it is to speak with you, sir.
@@ -1228,7 +1222,7 @@ Yes, yes.
 Yeah, I said if you use this stuff, it would dampen the G forces on the pilots because I said they're having problems with whiplash with breaking a pilot's neck at the G forces. I said fill up the area of the cabin with this same material, add this slime stuff. I don't know the exact makeup of it, and then they and they said, yeah, I said okay, yeah, we'll work on that. And apparently, according to your last caller, they actually did what I actually told them to do.
 
 [02:07:59] Art Bell:  
-So, John, is that why you were calling?
+Apparently so. John, is that why you were calling?
 
 [02:08:03] Caller 9 (John):  
 No, no, no, that wasn't original reasons because I've worked with defense and myself and people that we work with. We get I don't know if it relates to the alien thing. I don't know, but we do get kidnapped and then hypnotized to forget things because I have to go to college every three years. I absolutely cannot even write my own name after this happens to us. We systematically get kidnapped and then we're hypnotized or done something where we forget almost everything. And after a few years, it does come back, and then we're grabbed again, and it's a nightmare. Some of the guys have killed themselves already over this.
@@ -1430,7 +1424,7 @@ When did this occur, Jim?
 This was about three months ago.
 
 [02:29:14] Art Bell:  
-Huh. And how did it end? What's the end of the story? I mean, you've got pieces of glass floating along the -
+Huh. And how did it end? What's the end of the story? I mean, you've got pieces of glass floating along the patio.
 
 [02:29:21] Caller 14 (Jim):  
 And a couple of more came. You know, minutes later, you know, one at a time, just zip by at a fairly low rate of speed. I would say you know half of walking speed. The most interesting part is that after a while, I stepped out of the room. I came back, and the two pieces of glass that I had set in front of me were gone.
