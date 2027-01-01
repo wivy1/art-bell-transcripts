@@ -1247,7 +1247,7 @@ Oh, yeah.
 That's what Roswell: Case Closed.
 
 [02:46:18] James Fox:  
-They called it Roswell: Case Closed. Like you know what? We'd really like to close this thing. We should stop making inquiries. You're killing us.
+They called it Roswell: Case Closed. Like, "You know what? We'd really like to close this thing. Would you stop making inquiries? You're killing us."
 
 [02:46:29] Art Bell:  
 Yeah, this is the last of it. All the way to Texas and Lance. Lance, you are on the air.
