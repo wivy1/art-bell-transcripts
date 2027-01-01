@@ -1211,7 +1211,7 @@ He was employed there wearing his ankle bracelet while the court saw fit to keep
 Just listen to "some degree." How-
 
 [01:35:15] Scott Portzline:  
-Well, they do catch some people every now and then. There's a report of drug use, there's alcohol use every week. There's been murder committed at nuclear plants, suicide, reactor engineers have sabotaged fuel in 40 days, exactly 40 days after the Three Mile Island accident. Reactor operators at Surrey, Virginia, sabotage new fuel assemblies by dumping something like draino into the water.
+Well, they do catch some people every now and then. There's a report of drug use, there's alcohol use every week. There's been murder committed at nuclear plants, suicide, reactor engineers have sabotaged fuel. In- 40 days, exactly 40 days after the Three Mile Island accident, reactor operators at Surry, Virginia, sabotage new fuel assemblies by dumping something like draino into the water.
 
 [01:35:40] Art Bell:  
 Great.
