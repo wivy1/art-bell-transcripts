@@ -1024,7 +1024,7 @@ We hit pharmaceutical factories and hospitals. We know that nobody cares. It hap
 All right. So what was done then, in some ways, from some points of view, was justified? You're saying by what we have done?
 
 [00:49:05] Caller 8 (Kurt):  
-No, I'm not saying any death is justified. But I'm saying what they did, it wasn't an act of terrorism.
+No, I'm not saying any death is justified. But I'm saying what they did, it wasn't an act of terrorism to them.
 
 [00:49:11] Art Bell:  
 That is what you're saying, though.
@@ -1036,7 +1036,7 @@ It wasn't an act of terrorism to them what they were doing.
 I understand.
 
 [00:49:15] Caller 8 (Kurt):  
-It was justice and revenge, just like we said. No, it's justice and revenge. It's going to keep going on and on. Which came first, the chicken or the egg? What they did was in a response to what they seen as us. We have military troops all over the Middle East.
+It was justice and revenge, just like we said. No, it's justice and revenge. It's going to keep going on and on. Which came first, the chicken or the egg? What they did was in a response to what they seen as us. We have military troops all over the Middle East, their holy land, Saudi Arabia.
 
 [00:49:27] Art Bell:  
 No, I hear your argument. I hear your argument very clearly. Thank you.
@@ -1741,7 +1741,7 @@ Okay,
 As an American.
 
 [01:10:37] Art Bell:  
-Okay, Melody, got the message. Thank you. Are you surprised by hearing all of this tonight? I guess I am. I thought there was almost universal backing of what we obviously, in my mind, anyway, have got to go do. We have got to remove these people from life with prejudice, so they cannot do this to us again. To me, that seems so basic and so clear. And what was done is so clearly an act of war. And if you do not go to war over something like this, or at the very least, remove and extract from life those who have done this to us. Then we will face much more of it. To say that if we go and rattle their cages now, understatement, there will be more of it, and they will kill a hundred for every one we kill of them, and so forth and so on, is a position of, I don't know, it's giving up. In my opinion, it's saying, we've got it good, we've got it cozy. I don't want that to change. I don't want to contemplate the possibility of World War III. Nobody does. You'd have to be insane to want to contemplate the possibility of another world war, and that is not probable, but possible. It could spread. It could become something that would get out of control. But to not do anything, how can you possibly count? It's not doing anything. So many of you out there, wildcard line, you're on the air. Hello.
+Okay, Melody, got the message. Thank you. Are you surprised by hearing all of this tonight? I guess I am. I thought there was almost universal backing of what we obviously, in my mind, anyway, have got to go do. We have got to remove these people from life with prejudice, so they cannot do this to us again. To me, that seems so basic and so clear. And what was done is so clearly an act of war. And if you do not go to war over something like this, or at the very least, remove and extract from life those who have done this to us. Then we will face much more of it. To say that if we go and rattle their cages now, understatement, there will be more of it, and they will kill a hundred for every one we kill of them, and so forth and so on, is a position of, I don't know, it's giving up. In my opinion, it's saying, "We've got it good, we've got it cozy. I don't want that to change. I don't want to contemplate the possibility of World War III." Nobody does. You'd have to be insane to want to contemplate the possibility of another world war, and that is not probable, but possible. It could spread. It could become something that would get out of control. But to not do anything, how can you possibly countenance not doing anything? So many of you out there, wildcard line, you're on the air. Hello.
 
 [01:12:08] Caller 13 (John):  
 Hi, Art.
@@ -2193,7 +2193,7 @@ No, no, no. No, no, no. You there's criminals in any nation. If you have one per
 Hold on, hold on, one at a time.
 
 [01:28:56] Caller 17 (John):  
-Okay, so I just say like it's being brave and strong and true to protect the principles inside of America itself. Most Americans are beautiful people, you know, just like the people all over the world are beautiful. Most people don't want to die, you know, don't want to be murdered. Most people want to, you know, try to find a way to have a good time with their lives, you know. But it's you know if we don't address reality and protect freedom and justice for everyone, justice for all, you know, in all countries, and look at them as our brothers. If we don't address that honestly and face our fears, I mean, this continual cycle of mindless violence will continue, and who will die? You know, just like you say, you go and attack Afghanistan, a whole bunch of innocent people are going to die. Somebody's brother is going to go. Why? What did I do to America? You know, I didn't do nothing to America. And all of a sudden, you've blown up my house. You've spread toxic waste all around the countryside. I can't farm no more. You know, you got to look at those kind of issues. Like often, America will say, well, we're just going to hit some chemical factories and some drug factories, and you know, we're going to pollute the countryside. I mean, you do it in your own nation as well.
+Okay, so I just say like it's being brave and strong and true to protect the principles inside of America itself. Most Americans are beautiful people, you know, just like the people all over the world are beautiful. Most people don't want to die, you know, don't want to be murdered. Most people want to, you know, try to find a way to have a good time with their lives, you know. But it's you know if we don't address reality and protect freedom and justice for everyone, justice for all, you know, in all countries, and look at them as our brothers. If we don't address that honestly and face our fears, I mean, this continual cycle of mindless violence will continue, and who will die? You know, just like you say, you go and attack Afghanistan, a whole bunch of innocent people are going to die. Somebody's brother is going to go, "Why? What did I do to America? You know, I didn't do nothing to America. And all of a sudden, you've blown up my house. You've spread toxic waste all around the countryside. I can't farm no more." You know, you got to look at those kind of issues. Like often, America will say, well, we're just going to hit some chemical factories and some drug factories, and you know, we're going to pollute the countryside. I mean, you do it in your own nation as well.
 
 [01:29:53] Art Bell:  
 All right.

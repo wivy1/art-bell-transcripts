@@ -2488,7 +2488,7 @@ Take them out and-
 Right.
 
 [02:45:23] Art Bell:  
-Don't bring them back unnecessarily for court. If this is war, then as they killed so many of us, I have no compunction about going over there and shooting them dead, deader than doornails, and then take out the infrastructure of the country that's been harboring them. I have no problem with that. The only time and moment I have a problem is people who keep saying we need another Nagasaki or Hiroshima. In other words, bombing civilian population. We don't need to do that.
+Don't bring them back unnecessarily for court. If this is war, then as they killed so many of us, I have no compunction about going over there and shooting them dead, deader than doornails, and then take out the infrastructure of the country that's been harboring them. I have no problem with that. The only time and moment I have a problem is people who keep saying, "We need another Nagasaki or Hiroshima." In other words, bombing civilian population. We don't need to do that.
 
 [02:45:51] Caller 47 (Raymond):  
 I can't support that. Yeah, I can't support that either. I think you're 100% right.

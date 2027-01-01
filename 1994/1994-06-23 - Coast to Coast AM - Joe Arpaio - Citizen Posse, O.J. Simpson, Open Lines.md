@@ -187,7 +187,7 @@ I made a mistake when I ran for office. I said the sheriff should be an appointe
 Uh-huh. So you're very pleased that you're an elected official, and what about running again, Sheriff?
 
 [00:12:50] Joe Arpaio:  
-I'm going to. I plan on running in, what, two and a half years. People say I'm campaigning. I'm politic, and I just got elected. And I put up 1,000 people in tents right down the street from here. I did away with smoking, movies, television. Everybody gets a haircut. They go to work. No more coffee. I can go on and on.
+I'm going to. I plan on running in, what, two and a half years. People say I'm campaigning, I'm politicking. I just got elected. And I put up 1,000 people in tents right down the street from here. I did away with smoking, movies, television. Everybody gets a haircut. They go to work. No more coffee. I can go on and on.
 
 [00:13:10] Art Bell:  
 Yeah, what is it? What is this, Sheriff, about the tents that you've got set up out there in 110-degree weather? I know it's very hot. We're in Nevada. It's about 110, 115 here every day now, too. What have you got out in the desert? What have you done?

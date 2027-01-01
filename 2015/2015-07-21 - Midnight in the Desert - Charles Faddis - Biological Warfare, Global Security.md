@@ -479,7 +479,7 @@ Should be and are people who tell presidents all the time the reality of world s
 Kind of like there is weapons of mass destruction in Iraq and intel like that.
 
 [00:49:52] Charles Faddis:  
-Yeah, kind of like that, you know. I mean, I you mentioned that I took the first team into Iraq. We were in Iraq for close to a year before the invasion. We reported on a lot of things. We were actually the only people in the country. We never sent intelligence reports Washington saying we found weapons of mass destruction.
+Yeah, kind of like that, you know. I mean, I you mentioned that I took the first team into Iraq. We were in Iraq for close to a year before the invasion. We reported on a lot of things. We were actually the only people in the country. We never sent intelligence reports to Washington saying, "We found weapons of mass destruction."
 
 [00:50:18] Art Bell:  
 What?
@@ -488,7 +488,7 @@ What?
 You know, so-
 
 [00:50:20] Art Bell:  
-What? Wait a minute. Wait a minute. You didn't send those reports.
+What? Wait a minute. Wait a minute. You didn't send those reports?
 
 [00:50:24] Charles Faddis:  
 No, we never reported to Washington that we had found weapons of mass destruction. But you know that's I mean I know
@@ -668,7 +668,7 @@ Okay, all right, hold it right there. Kind of I don't know, kind of depressing b
 Said in the dark stays in the dark. Call Midnight in the Desert at 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:12:05] Art Bell:  
-Again, note those numbers, but don't call them just quite yet. Charles Faddis is my guest. We're talking about well, we've been talking about ISIS, and I'm going to move it away from ISIS a little bit, I think, because it's sort of depressing, in a way, because I just don't see our way clear to a victory. Hopefully that'll happen. We just concluded an agreement with Iran, and apparently they're saying we promise not to make a nuclear weapon, and in return for that, we're going to give them. Money, I guess. Allow them trade, selling oil, all kinds of goodies, go their way in return for we promise we won't make a nuke. Number one, in your position as a not an analyst, but if you were an analyst, have we made a good deal or have we made a bad deal?
+Again, note those numbers, but don't call them just quite yet. Charles Faddis is my guest. We're talking about well, we've been talking about ISIS, and I'm going to move it away from ISIS a little bit, I think, because it's sort of depressing, in a way, because I just don't see our way clear to a victory. Hopefully that'll happen. We just concluded an agreement with Iran, and apparently they're saying, "We promise not to make a nuclear weapon," and in return for that, we're going to give them money, I guess. Allow them trade, selling oil, all kinds of goodies go their way in return for "We promise we won't make a nuke." Number one, in your position as a not an analyst, but if you were an analyst, have we made a good deal or have we made a bad deal?
 
 [01:13:10] Charles Faddis:  
 So you left ISIS because it was too depressing. You sure you want to talk about this topic? Or maybe we should talk about puppies and rainbows or something like that.

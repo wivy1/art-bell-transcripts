@@ -1658,7 +1658,7 @@ The data is mostly shared. Yes, you pretty much can find out what they learned. 
 So then we've only become partners until it gets to the dollar.
 
 [01:32:43] Robert Zimmerman:  
-Oh, without question, we want them to be communists and give us everything for free because we're all in this cooperative socialist endeavor. They, however, are capitalists. This is very perverse in my mind. It's like we've traded places. They say no, give us the bucks and give us the bucks, and we'll provide you the stuff. We'll sell our services, and I think actually they're right.
+Oh, without question, we want them to be communists and give us everything for free because we're all in this cooperative socialist endeavor. They, however, are capitalists. This is very perverse in my mind. It's like we've traded places. They say, "No, give us the bucks and give us the bucks, and we'll provide you the stuff. We'll sell our services." And I think actually they're right.
 
 [01:33:04] Art Bell:  
 Well, I certainly recall when somebody bid to get on, and the Russians sold a seat on the at the International Space Station. The United States got all out of joint. NASA got out of joint. Everybody got out of joint.

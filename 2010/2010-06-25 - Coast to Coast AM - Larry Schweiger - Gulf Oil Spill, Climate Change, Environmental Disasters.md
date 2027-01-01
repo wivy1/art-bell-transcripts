@@ -275,10 +275,10 @@ When they say it doesn't matter, Larry, what do they mean?
 Well-
 
 [00:55:58] Art Bell:  
-It doesn't matter.
+"It doesn't matter."
 
 [00:55:59] Larry Schweiger:  
-They- You know, early on they kept saying, well, it doesn't matter. We're just trying to get it shut off, and you know, and trying to you know really discourage people from speculating on how much oil. And we've seen a number of estimates, and you know, I think we're still waiting for the official, you know, firm numbers from the federal government, and I think we ought to demand that the federal government put a hard number on this because in fact that will ultimately determine how much they're liable for in terms of the Clean Water Act penalties, and it also matters a great deal because when we start trying to figure out how much oil is still out there and what it may do to Florida, what it may do to the Gulf Stream, and what it may do to others, it matters greatly. I think.
+They- You know, early on they kept saying, "Well, it doesn't matter. We're just trying to get it shut off," and you know, and trying to you know really discourage people from speculating on how much oil. And we've seen a number of estimates, and you know, I think we're still waiting for the official, you know, firm numbers from the federal government, and I think we ought to demand that the federal government put a hard number on this because in fact that will ultimately determine how much they're liable for in terms of the Clean Water Act penalties, and it also matters a great deal because when we start trying to figure out how much oil is still out there and what it may do to Florida, what it may do to the Gulf Stream, and what it may do to others, it matters greatly. I think.
 
 [00:56:55] Art Bell:  
 Well, I've heard estimates. I mean, BP at first said what 1,000 barrels a day, or something of that nature, I believe, and then I began hearing 5,000, 10,000, 20,000, 30,000, 40,000, 50,000, some up to 100,000 barrels a day.

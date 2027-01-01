@@ -181,7 +181,7 @@ Well, I mean, not legally, of course. They again. I'm not charged with anything 
 I'm sure you did.
 
 [00:18:14] John McAfee:  
-And there's no reason for America to do anything. Belize is not going to charge me with anything. They have no evidence, and the police continue to say we have no evidence linking McAfee to the murder. We merely want to question him.
+And there's no reason for America to do anything. Belize is not going to charge me with anything. They have no evidence, and the police continue to say, "We have no evidence linking McAfee to the murder. We merely want to question him."
 
 [00:18:28] Art Bell:  
 All right. Do you have any idea? I'm sorry. Do you have any idea who killed your neighbor, John?
