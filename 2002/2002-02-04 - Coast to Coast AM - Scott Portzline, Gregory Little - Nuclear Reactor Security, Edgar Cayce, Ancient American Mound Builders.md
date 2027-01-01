@@ -155,13 +155,13 @@ Like what?
 Well, almost everything. These dates Cayce's given now. I mean, there's a tremendous amount of information in DNA analysis, and I can explain that pretty simply. I don't think you have enough time for that before your break. But DNA analysis has essentially shown that all of Cayce's migration patterns are true. Secondly, we have new digs that have occurred where archaeologists have gone beneath the Clovis layer, and that's kind of interesting that when the Clovis barrier was broken, archaeologists went back to the sites where they had found Clovis and dug deeper and found more and more layers.
 
 [00:08:33] Art Bell:  
-Again, so that everybody understands Clovis, the Clovis layer represents the 9,000-year-old level. If you were to dig down, you're going to get to 9,000 years. Well, 9,000 BC, right?
+Again, so that everybody understands Clovis, the Clovis layer represents the 9,000-year-old level. If you were to dig down, you're going to get to 9,000 years pretty soon, right?
 
-[00:08:46] Gregory Little:  
-Right.
+[00:08:44] Gregory Little:  
+Well, 9,000 BC, right.
 
-[00:08:47] Art Bell:  
-And that so everybody understands what we're talking about. That's Clovis, and that's what modern archaeology pins everything on, or did.
+[00:08:46] Art Bell:  
+Right. And that so everybody understands what we're talking about. That's Clovis, and that's what modern archaeology pins everything on, or did.
 
 [00:08:55] Gregory Little:  
 That's right. And the thing is, there's quotes from archaeologists. They say when we hit Clovis, we didn't go any lower because we knew there couldn't be anything there. Why waste your time?
@@ -964,7 +964,7 @@ I think well, it's a- it's a- I'm not sure what you're visualizing. They're like
 Yeah, that's right, demons.
 
 [01:01:15] Gregory Little:  
-Yeah, I thought that was it.
+Yeah, I thought so. That was a joke.
 
 [01:01:17] Art Bell:  
 God, the devil, Lucifer, whatever you know, rulers of kingdom up there, kingdom down there.

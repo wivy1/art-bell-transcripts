@@ -442,7 +442,7 @@ There's doubt in my mind, and but not so much about the fact that remote viewing
 Right.
 
 [00:43:17] Art Bell:  
-But here's a question you can try and answer for me. I interviewed, by the way, Mr. Smith, and along with the others, and nearly every one of them, Dr. Nadel, says, "Yes, oh yes, it absolutely works. There's no question about it." But we're not doing it now. Now, the United States was attacked 9/11. We probably have as dangerous or more of a dangerous world than we had then. Now, and if we could uncover where the terrorists are, what they're doing, where their nasty instruments are, any of that, we would be using remote viewing. Now, every remote viewer says, "Oh no, program was closed. It was embarrassing, so they closed it." I didn't buy it then. I don't buy that now. How about you?
+But here's a question you can try and answer for me. I interviewed, by the way, Mr. Smith, and along with the others, and nearly every one of them, Dr. Nadel, says, "Yes, oh yes, it absolutely works. There's no question about it. But we're not doing it now." Now, the United States was attacked 9/11. We probably have as dangerous or more of a dangerous world than we had then. Now, and if we could uncover where the terrorists are, what they're doing, where their nasty instruments are, any of that, we would be using remote viewing. Now, every remote viewer says, "Oh no, program was closed. It was embarrassing, so they closed it." I didn't buy it then. I don't buy that now. How about you?
 
 [00:44:17] Laurie Nadel:  
 I've heard different reports. I think officially, what we hear is that it doesn't exist. And what I've heard from different individuals is that there have been consultants hired from time to time to work on tasking projects since September 11th. But I don't have any confirmation of that in terms of the actual agencies involved.
@@ -764,7 +764,7 @@ Well, I can't for one second imagine that any human being would want to have thi
 No one wants it all the time.
 
 [01:29:44] Art Bell:  
-No, I just can't. I can't imagine that it would be so life-altering. It would completely sort of screw up your life. So there is a downside to all of this, doctor. And I wonder, certainly some types of personalities would be ruined by such an ability washing over them all the time, wouldn't they?
+No, I just can't. I can't imagine that. It would be so life-altering. It would completely sort of screw up your life. So there is a downside to all of this, doctor. And I wonder, certainly some types of personalities would be ruined by such an ability washing over them all the time, wouldn't they?
 
 [01:30:09] Laurie Nadel:  
 Oh, I think that the key word is balance. And when we, when you speak to people, and I don't know if this is true for people who've trained themselves in remote viewing, but certainly, people who are professional psychics or readers or mediums, people who lecture, very often describe this phenomena that you experienced as something that happened so, so, so strongly and so frequently that they couldn't turn it off at the beginning. They could not turn it off, and it completely interrupted their life until they learned how to control it and when to turn it off and when to turn it on, because unless you can learn how to do that, of course, it can drive you mad.
@@ -824,7 +824,7 @@ I've seen orbs, and I've we excuse me. There were actually orbs visible at dusk 
 What do you think they are?
 
 [01:41:45] Laurie Nadel:  
-I think their presences of I think that they are nonphysical, energetic presences that are again signs or communications or contact that are not of the physical world. I've read interpretations that say that they are made out of plasma gases, but I don't know that anybody. I think that that's a theory. I don't know that anyone's actually you know taken an orb to a laboratory.
+I think their presences of I think that they are nonphysical, energetic presences that are again signs or communications or contact that are not of the physical world. I've read interpretations that say that they are made out of plasma gases, but I don't know that anybody. I think that that's a theory. I don't know that anyone's actually you know taken an orb to a laboratory and analyzed it.
 
 [01:42:21] Art Bell:  
 The temptation, of course, is to say you know I've heard people say, well they are the souls

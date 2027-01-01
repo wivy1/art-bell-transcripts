@@ -2534,7 +2534,13 @@ I don't know about that.
 Yeah, I think so too. I've seen the movies. As I said earlier, you know, people like Kathleen end up with two-by-fours through them usually, or giant church steeple things falling on them and piercing them into the ground.
 
 [02:11:29] Caller 6 (Marble):  
-Yeah. Anyway, my question is: is the Antichrist obviously is out for Christians and Jews? Don't forget the Jews. Right. Well, yeah. Okay, but my thing is: is how could he trap a Christian? You know, what's a good miracle he could pull off?
+Yeah. Anyway, my question is: is the Antichrist obviously is out for Christians.
+
+[02:11:36] Kathleen A. Keating:  
+And Jews. Don't forget the Jews.
+
+[02:11:38] Caller 6 (Marble):  
+Right. Well, yeah. Okay, but my thing is: is how could he trap a Christian? You know, what's a good miracle he could pull off?
 
 [02:11:51] Kathleen A. Keating:  
 Well, we're they're all looking for Jesus' second coming, and I guess by having this person show up, coming out of thin air at church meetings and religious or groups and stuff, healing the sick and doing all sorts of wonderful miracles. People might tend to believe he is the Messiah. He certainly has the capability of doing that. He's already healed thousands of people.

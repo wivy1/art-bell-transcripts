@@ -55,7 +55,7 @@ The pipe was like passed down through generations, and in our way, we believe in
 So you received that pipe because of her vision, her dream.
 
 [00:06:42] Arvol Looking Horse:  
-Yes. It's based in the bloodline. It stays in the bloodline and goes with our, the dreams that it goes with our ways.
+Yes. It stays in the bloodline. It stays in the bloodline and goes with our, the dreams that it goes with our ways.
 
 [00:06:58] Art Bell:  
 I talked to you just about an hour before we went on the air, and one of my best friends just died. I mean, minutes before I went on the air. What do people of your nation believe, Chief, about people who pass on, who die? What is your spiritual belief about us as spiritual beings? What do you think happens to us?

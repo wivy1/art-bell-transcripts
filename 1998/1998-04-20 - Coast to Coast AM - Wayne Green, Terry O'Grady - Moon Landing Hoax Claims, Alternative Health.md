@@ -638,7 +638,7 @@ That is true. That really is true. And when you ask them in person about the moo
 Right. Yeah, I heard that.
 
 [00:30:27] Art Bell:  
-You heard it, and Ed Mitchell actually got to the point where he said he had an open mind with regard to the things that Richard said were on the moon. Now, that really blew me away because if you were there and you had looked all around the horizon and you had looked and you didn't see glass structures rising into the sky, there would be no doubt about it. You wouldn't end up saying, "Well, I'll keep an open mind on the subject." You'd say, "Hey, you're full of you know what." I was there, buddy, and there was no such thing.
+You heard it, and Ed Mitchell actually got to the point where he said he had an open mind with regard to the things that Richard said were on the moon. Now, that really blew me away because if you were there and you had looked all around the horizon and you had looked and you didn't see glass structures rising into the sky, there would be no doubt about it. You wouldn't end up saying, "Well, I'll keep an open mind on the subject." You'd say, "Hey, you're full of you know what. I was there, buddy, and there was no such thing."
 
 [00:31:05] Wayne Green:  
 Sure,
@@ -3545,7 +3545,7 @@ I had terrible back trouble. As a matter of fact, it got so bad that I couldn't 
 [02:24:19] Caller 9 (Debbie):  
 Right. Well, I will not sleep east west.
 
-[02:24:20] Art Bell:  
+[02:24:20] Wayne Green:  
 Just certainly, just a coincidence, no doubt.
 
 [02:24:23] Caller 9 (Debbie):  

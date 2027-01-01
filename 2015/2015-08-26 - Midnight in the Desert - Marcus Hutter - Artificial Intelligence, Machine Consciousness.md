@@ -571,7 +571,7 @@ Yeah, look, you have to look at these systems and how well they work. I mean, if
 Sure.
 
 [00:57:35] Marcus Hutter:  
-Your 30,000 deaths per year autonomous car driving. Maybe we reduce it to 10,000 just to pick out some number, right? And if that's the case, although now we have sort of machines killing 10,000 people per year, it's the rational thing to do. It's still better than humans killing 30,000 people per year in car accidents, right?
+You have 30,000 deaths per year. Autonomous car driving, maybe we reduce it to 10,000 just to pick out some number, right? And if that's the case, although now we have sort of machines killing 10,000 people per year, it's the rational thing to do. It's still better than humans killing 30,000 people per year in car accidents, right?
 
 [00:57:56] Art Bell:  
 Sure, sure. Well, all right.
@@ -706,7 +706,7 @@ And to a large degree, it was nicely made. Yeah, and that's another possibility 
 Oh yes, yes, of course, yes.
 
 [01:08:21] Marcus Hutter:  
-Implanted into robots, and then you have these fights just to have-
+Brain gets implanted into robots, and then you have these fights just to have some action in the movie.
 
 [01:08:23] Art Bell:  
 Yes but you said consciousness will transfer. You believe?

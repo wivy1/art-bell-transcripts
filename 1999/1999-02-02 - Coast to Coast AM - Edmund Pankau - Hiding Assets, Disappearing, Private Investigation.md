@@ -26,7 +26,7 @@ I hear, though, that they have for the PLA, they have like a really heavy, exten
 There, well, yeah, I can even tell you that there was a U.S. aircraft that was purportedly, as a matter of fact, the co-pilot and the pilot both had some damage to their retinas as a result of not the Chinese but the Russians doing that kind of a test. So yeah,
 
 [00:16:55] Caller 1:  
-Because I hear the Israelis they might have something to do. They had the technology before that, but what I hear is they got a 4.3-meter mirror that they're putting in one of their so-called observatories or whatever, and supposedly they're going to use this as not only an offensive but like a defensive type thing too. This can like they can shoot it at one of our satellites or anything, and it can like totally, or even one of our missiles. I guess it like it malfunctions.
+Because I hear the Israelis they might have something to do. They had the technology before that, but what I hear is they got a 4.3-meter mirror that they're putting in one of their so-called observatories or whatever, and supposedly they're going to use this as not only an offensive but like a defensive type thing too. This can like they can shoot it at one of our satellites or anything, and it can like totally, or even one of our missiles. I guess it like it malfunctions the system.
 
 [00:17:20] Art Bell:  
 Well, look, that's out on the edge. We, I saw one test in which the U.S. with a laser destroyed a missile in flight, but it was all planned and it was a close-in shot. Now, lasers degrade in the atmosphere the way anything else would do. So, I'm not sure I'm prepared to believe that we've got something that can destroy a satellite of that sort from the ground, or worse yet, the other way around. If you could imagine something from space zapping Earth, although I have at times wondered if, and you've got to think about it, crop circles could be created by an experimental weapon of that exact kind. You've got to imagine it would be possible. Would they do it? Well, not America. America would never do that kind of thing, would it? Would it? That was the America that fed plutonium to children, right? According to government officials recently revealing secrets. Nevertheless, it's still our America. Good morning, everybody from the high desert. I'm Art Bell, and this is Coast to Coast AM. Guy's name is Neil Diamond.
@@ -2070,7 +2070,7 @@ All right.
 But you know, just about every war this country fought, we wound up with the people that you know vanished without a trace. You know, a lot of it's not recovered or whatever. But I'm not worried about all the wars. Just World War Vietnam, my big one. You know. I'm wondering if Ed knows of any MIA's that are listed on the wall in Washington that are still alive.
 
 [01:43:39] Edmund Pankau:  
-Well, personally, I don't know, and it's something that you know. I know people, and I know people that work on trying to find them. And at this point, my personal opinion is there's not any of them left. There's been a very strong effort on the part both of our government and a lot of the private agencies that have you know family members to document this, to find them, and everything else. And I think they're doing a pretty good job. I can't find any evidence today that there's, you know, some of these people out there that are still being held against.
+Well, personally, I don't know, and it's something that you know. I know people, and I know people that work on trying to find them. And at this point, my personal opinion is there's not any of them left. There's been a very strong effort on the part both of our government and a lot of the private agencies that have you know family members to document this, to find them, and everything else. And I think they're doing a pretty good job. I can't find any evidence today that there's, you know, some of these people out there that are still being held against their will.
 
 [01:44:22] Art Bell:  
 Boy, I don't know, Ed. I could imagine somebody in Nam Vietnam, for example, going AWOL.
@@ -3272,7 +3272,7 @@ WLS.
 Of course.
 
 [02:31:51] Caller 25 (Dick):  
-I have a question. I have a collecting agency coming after me for something that I did. I rented a vehicle. It was a U-Haul for a friend of mine, and by accident we hit a viaduct, and that caused.
+I have a question. I have a collecting agency coming after me for something that I did. I rented a vehicle. It was a U-Haul for a friend of mine, and by accident we hit a viaduct, and that caused damage.
 
 [02:32:10] Art Bell:  
 Well, this is really an interesting. Listen, caller, we're coming on the top of the hour, and I like your story already. So can you hold on?

@@ -1337,7 +1337,7 @@ I don't-
 And I think it's the same story.
 
 [01:22:37] Art Bell:  
-I don't blame him. I don't blame him. People have called me and said, "Thank you. Why don't you run? Want to run? Don't want to be a politician. Wouldn't want to have to do what they do. Couldn't do what they do. And I'm far happier doing what I do."
+I don't blame him. I don't blame him. People have called me and said, "Thank you. Why don't you run?" Want to run? Don't want to be a politician. Wouldn't want to have to do what they do. Couldn't do what they do. And I'm far happier doing what I do.
 
 [01:23:35] Art Bell:  
 And I bid you a very good morning. I'm Art Bell, and this is Coast to Coast AM. We are talking of many things. Actually, in a way, politics once again, but from a different slant. I'm kind of just all disgusted with everybody politically today. I watched the hearings yesterday, such as they were, in and out, preempted consistently on CNN by scenes of the president repeating again and again and again and again, saying, "When you attack one American, you attack them all." While true, didn't need to be said that many times. Didn't need to interrupt the hearing that many times. I saw that crater in Saudi Arabia about 25 times during the time I should have been able to see the hearings. And what I did see of the hearings, I thought was ridiculous, ridiculous. I never did really find out, and I've had a lot of different stories on who did hire Mr. Livingstone, who yesterday, right in the middle of hearings, resigned from his White House position, followed by a statement of surprise, possibly even shock, from the White House.

@@ -2510,7 +2510,7 @@ Well, and by that I mean by hackers and by not only by hackers and how that migh
 All right. Well, we're all over the place. Let's go back to where you began. Could we get something from nanotechnology that would be, I don't know, like a, I don't know, a housefly, something as small as a housefly?
 
 [02:30:42] Charles Ostman:  
-Art, I'm not making this up. I swear this is true. There actually is a product RoboFly. I'm not kidding.
+Art, I'm not making this up. I swear this is true. There actually is a project called RoboFly. I'm not kidding.
 
 [02:30:46] Art Bell:  
 RoboFly.

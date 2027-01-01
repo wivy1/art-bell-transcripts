@@ -1274,7 +1274,13 @@ Yes. And and she said no, and we had hours of very serious conversation about th
 She is very godly.
 
 [01:40:01] Art Bell:  
-My wife is a Catholic, Father. She's very godly, and she finally convinced me of this. But I have a duality, a kind of schizoid view on suicide, and it is as follows: In other words, I would not. I believe her, and I believe that is correct. That we should play out this hand we're dealt. But, but, my political view, Father, is that of a libertarian. In other words, it seems to me that the government, the church aside for a second, the government has no right to make laws that would get between a person and their decision about their own life. Hard question. Do you have an answer?
+My wife is a Catholic, Father.
+
+[01:40:03] Malachi Martin:  
+She's very godly.
+
+[01:40:05] Art Bell:  
+And she finally convinced me of this. But I have a duality, a kind of schizoid view on suicide, and it is as follows: In other words, I would not. I believe her, and I believe that is correct. That we should play out this hand we're dealt. But, but, my political view, Father, is that of a libertarian. In other words, it seems to me that the government, the church aside for a second, the government has no right to make laws that would get between a person and their decision about their own life. Hard question. Do you have an answer?
 
 [01:40:43] Malachi Martin:  
 Yes, I have the answer. I also share this view. I do not believe that human governments have anything to say to the inner decisions of a man or woman. Those decisions must be made in the light of their religious education,

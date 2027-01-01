@@ -844,7 +844,7 @@ Art. You know, we've been talking about a lot of positive things about Satanism,
 Okay, let's.
 
 [01:26:06] Caller 4:  
-In the '80s, especially, there was a lot of cases dealing. You know, we mentioned the government-related daycares and the military bases daycares. There was a lot of children that came out there with STDs, and we were talking about the military, and you know, while we're talking about Satanism, while we're talking about the military, let's bring up, you know,
+In the '80s, especially, there was a lot of cases dealing. You know, we mentioned the government-related daycares and the military bases daycares. There was a lot of children that came out of there with STDs, and we were talking about the military, and you know, while we're talking about Satanism, while we're talking about the military, let's bring up, you know,
 
 [01:26:32] Art Bell:  
 Well, all right, let's deal with one at a time. One at a time, all right?

@@ -1670,7 +1670,7 @@ Reconnaissance. Well, now let's think for a second. What would be worth a reconn
 Think of a big boom.
 
 [01:59:57] Art Bell:  
-509 Bomb Group. Let's see, what were they doing? Gee, they were the people who dropped the first atomic bomb. Now, would an alien race be interested in who dropped the first atomic bomb? Yeah, no, they just might.
+509th Bomb Group. Let's see, what were they doing? Gee, they were the people who dropped the first atomic bomb. Now, would an alien race be interested in who dropped the first atomic bomb? You know, they just might.
 
 [02:00:14] William McDonald:  
 I'm thinking interstellar smoke signals.
@@ -1745,7 +1745,7 @@ It's possible, but you know the witnesses, the lightning storm. I think it was a
 Make it an electromagnetic disturbance, very large one to get hit by lightning, huh?
 
 [02:03:22] William McDonald:  
-Well, you have to remember this ship was built in layers that was like living tissues, and for that upper left hand dorsal side to shatter into that gas shape in the layers that it did,
+Well, you have to remember this ship was built in layers that was like living tissues, and for that upper left hand dorsal side to shatter into that gash shape in the layers that it did,
 
 [02:03:35] Art Bell:  
 Yes.
@@ -1973,7 +1973,7 @@ Well, interestingly, though, we are, Bill, beginning to poison ourselves. We are
 If we destroy ourselves, we take them with us, and I think they know that.
 
 [02:21:04] Art Bell:  
-So then, do you think they would intervene, perhaps as they were trying to find out what was going on near the five hundred nines?
+So then, do you think they would intervene, perhaps as they were trying to find out what was going on near the 509th?
 
 [02:21:16] William McDonald:  
 Subtly, they would intervene even today with some of the different types of UFO abductions that people are having. But then we got our own guys abducting people that have already been abducted, just in order to figure out what the hell these other guys are doing.
