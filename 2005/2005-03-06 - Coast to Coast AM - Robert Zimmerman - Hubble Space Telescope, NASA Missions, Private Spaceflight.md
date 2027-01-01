@@ -1529,7 +1529,13 @@ There's not that much volcanic action on Mars.
 That's right. Which means that's why a lot of these scientists say, "Well, the only thing that could do it is biological activity."
 
 [01:54:59] Art Bell:  
-Is there any active volcanic activity on Mars? So they don't know of any.
+Is there any active volcanic activity on Mars that they -
+
+[01:55:03] Robert Zimmerman:  
+Not they know of. No, none.
+
+[01:55:04] Art Bell:  
+So they don't know of any.
 
 [01:55:05] Robert Zimmerman:  
 They don't know of any. There is no evidence of you know they've now had several years of photographs of its surface and even comparing those photographs with early Mariner and Viking photographs. There is no evidence of any significant change. Any no evidence of dust changes. You know, dust devils and things that wind dust storms cause slight changes to the visual surface, but no evidence of any kind of volcanic.

@@ -1180,7 +1180,7 @@ Yeah, yeah, that's exactly what she's been talking about.
 Right?
 
 [02:25:38] Caller 8 (Tracy):  
-Yeah, the guy who was shot and killed he's alive now, and the guy who shot him and killed him is not walking around free.
+Yeah, the guy who was shot and killed he's alive now, and the guy who shot him and killed him is out walking around free.
 
 [02:25:46] Art Bell:  
 Well, if that isn't right down the alley of what you've been saying, Starfire.

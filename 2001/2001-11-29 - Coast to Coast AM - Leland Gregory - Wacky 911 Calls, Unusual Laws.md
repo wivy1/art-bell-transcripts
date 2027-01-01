@@ -383,10 +383,10 @@ Sure, my answer is sure.
 But do you think that they're not called the Illuminati any longer?
 
 [00:22:25] Art Bell:  
-I don't.
+I don't know.
 
 [00:22:26] Caller 4:  
-I mean, it's been popularized in a Tomb Raider movie with that girl, is it a real thing?
+I mean, it's been popularized in a Tombstone movie with that girl, is it a real thing?
 
 [00:22:31] Art Bell:  
 If I knew the answer to this question that you're asking, now I'd probably you know be on a hit list or something.
@@ -1190,10 +1190,10 @@ And someone ran into the makeup room and said, "Turn the channel." And they turn
 Yeah, sure.
 
 [00:52:12] Leland Gregory:  
-You know, because that was when the first everybody thought,
+You know, because that was when the first plane hit.
 
 [00:52:14] Art Bell:  
-Yep, yep.
+What everybody thought. Yep, yep.
 
 [00:52:15] Leland Gregory:  
 And you know, of course, no one found any footage. And since I was in New York, about maybe thirty blocks away, every lot of people in the studio knew someone in the tower, and of course, pandemonium started breaking out. People were like crying. And then we just sat in awe. As everyone knows, 18 minutes later, the second plane hit, and it just the place went crazy. I mean, they went into news mode, and you know, and I was right at the center. I was in 30 Rock, so or actually, I was in the studio next door, so I was right in the center of this huge news organization.

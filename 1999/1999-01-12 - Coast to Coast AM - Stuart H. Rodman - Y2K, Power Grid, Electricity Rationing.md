@@ -1910,19 +1910,13 @@ Place.
 Sure.
 
 [01:40:45] Stuart H. Rodman:  
-Well, it hit 17 degrees, and people reacted, and because of at that time some bad luck and maybe some complacency, the electric companies here at that time, at any rate, did not even have their normal capacity available, and they had two major power stations down offline by design for maintenance purposes because they figured this would be a period here where it's unlikely that it would be needed, and in the unlikely event that it would, we would so
+Well, it hit 17 degrees, and people reacted, and because of at that time some bad luck and maybe some complacency, the electric companies here at that time, at any rate, did not even have their normal capacity available, and they had two major power stations down offline by design for maintenance purposes because they figured this would be a period here where it's unlikely that it would be needed, and in the unlikely event that it would, we would get it.
 
 [01:41:15] Art Bell:  
-They weren't ready for that kind of weather. In other words,
+So they weren't ready for that kind of weather, in other words. Yeah.
 
-[01:41:18] Stuart H. Rodman:  
-Yeah.
-
-[01:41:20] Art Bell:  
-All right.
-
-[01:41:20] Stuart H. Rodman:  
-And because of the fact that the excess capacity around the nation was already accounted for by other cities that had made previous commitments to take it,
+[01:41:17] Stuart H. Rodman:  
+Weren't ready. Weren't ready. And because of the fact that the excess capacity around the nation was already accounted for by other cities that had made previous commitments to take it,
 
 [01:41:33] Art Bell:  
 You couldn't get

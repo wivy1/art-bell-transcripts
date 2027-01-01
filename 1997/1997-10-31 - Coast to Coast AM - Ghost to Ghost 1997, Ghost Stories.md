@@ -3112,7 +3112,13 @@ Maybe.
 Yeah.
 
 [04:40:26] Art Bell:  
-And the other thing you've got to consider is the possibility that had you remained, you would have gotten worse. Yeah, and you might have ended up.
+And the other thing you've got to consider is the possibility that had you remained, you would have-
+
+[04:40:31] Caller 35 (Ron):  
+Might have gotten worse.
+
+[04:40:32] Art Bell:  
+Yeah, and you might have ended-
 
 [04:40:34] Caller 35 (Ron):  
 Maybe he was upset that we were living together out of marriage or something. You know, who knows?

@@ -1792,7 +1792,7 @@ Things happen like that.
 And you know how most people would rationalize that. Tell me if I'm wrong. You would figure, well, it all evens out. In other words, I'll bet you, I've been cheated out of that kind of money before, and so this is just a way of my getting even.
 
 [01:50:52] Caller 24 (Mike):  
-Yeah, I disagree with that.
+Yeah, I have to agree with that.
 
 [01:50:54] Art Bell:  
 Karma.

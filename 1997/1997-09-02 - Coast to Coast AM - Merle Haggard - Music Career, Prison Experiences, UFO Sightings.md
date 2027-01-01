@@ -584,7 +584,7 @@ Oh, absolutely. It's the most ridiculous thing on earth. And it's because of a l
 Including a lot for farmers.
 
 [00:52:25] Merle Haggard:  
-Oh my God! Put this country back to work. We could grow our own fuel. It makes material that we can tap paper without cutting the trees.
+Oh my God! Put this country back to work. We could grow our own fuel. It makes material that we can- we could have paper without cutting the trees.
 
 [00:52:38] Art Bell:  
 Well, I always thought, Merle, that the first time a Democrat achieved office, whoever it was, you know, after the Reagan years and so forth and so on, Bush, when a Democrat finally got to office, they'd probably legalize pot or at least decriminalize it. But here came this President Clinton who got himself in a political jam over you know well I took a mouthful or a pot or something and never inhaled. Somehow got himself in trouble over that to the point where he couldn't do anything.
@@ -1712,7 +1712,7 @@ Well, I think you've answered the reason to why is there's not as much success i
 Well, country music was always, at least it was always my understanding that it was about the real basics of life, and, uh, if you've never really experienced the real basics of life, if you're a pretty shallow person, how do you write about it?
 
 [02:18:55] Merle Haggard:  
-Yeah, it's like a trip that you know the Mark Twain, legendary Mark Twain. He traveled everywhere, and the stories were about what he saw and what he lived. My father passed away, and it was devastating to me. That I think that's why the Princess Diana thing was personal to me, is because my father was the hero of my life, and he died when I was nine, and. Uh I thought about those boys and uh you know and take all the royalties strip them from everything and just make them human beings they lost their murders and I identified with that. And I cried a tear or two.
+Yeah, it's like a trip that you know the Mark Twain, legendary Mark Twain. He traveled everywhere, and the stories were about what he saw and what he lived. My father passed away, and it was devastating to me. That I think that's why the Princess Diana thing was personal to me, is because my father was the hero of my life, and he died when I was nine, and. Uh I thought about those boys and uh you know and take all the royalty, strip them from everything and just make them human beings. They lost their mother, and I identified with that. And I cried a tear or two.
 
 [02:19:50] Art Bell:  
 Yes, it's just we were talking about it earlier. I, it's happening to most Americans, and I can't account for it fully. And I'm going to give it some thought. But this, she was more important to us than we possibly knew. Didn't realize it. It didn't realize it until she was gone, huh?

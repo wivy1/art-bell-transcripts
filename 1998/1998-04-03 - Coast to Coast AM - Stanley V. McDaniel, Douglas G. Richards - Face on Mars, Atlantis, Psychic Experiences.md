@@ -275,7 +275,7 @@ No, and neither does Glenn Cunningham. He estimated the odds now at 30 to 50% fo
 Is there any danger at all for the spacecraft in maneuvering to take these pictures?
 
 [00:28:12] Stanley V. McDaniel:  
-Well, I mean, there's always danger, of course, in a mission like this, but not the kind of danger that was associated with the arrow breaking and the damaged solar panel. Because if I understand it correctly, the solar panels are retracted, and it's in an instrument configuration. The momentum wheels are electrically driven, I believe, and don't use thruster fuel. Although I'm not sure, I think they may use some thruster to help point. But it isn't a sort of situation like with the Mars Observer, where they're going to do something radical and maybe knock the thing out.
+Well, I mean, there's always danger, of course, in a mission like this, but not the kind of danger that was associated with the aerobraking and the damaged solar panel. Because if I understand it correctly, the solar panels are retracted, and it's in an instrument configuration. The momentum wheels are electrically driven, I believe, and don't use thruster fuel. Although I'm not sure, I think they may use some thruster to help point. But it isn't a sort of situation like with the Mars Observer, where they're going to do something radical and maybe knock the thing out.
 
 [00:28:49] Art Bell:  
 Do you think that at some point, Dr. Malin was essentially taken aside and instructed in the newer facts of life?

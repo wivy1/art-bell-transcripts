@@ -16,9 +16,7 @@ I can't say I found more than I wanted to find. I simply would put it another wa
 That's probably one of the first examined animal mutilation cases in the country, and that's why I wanted to talk to you a little bit about that. And I'm glad I did. That's a remarkable thing to have done, Doctor. And so now I guess we can move forward a little bit. When did you come back to this whole? In other words, a number of years obviously elapsed when you not only didn't think about it, but actively blocked it out. And then at some point you came back to it again. How did that happen?
 
 [00:02:05] John Altshuler:  
-The period of time from that early situation to my getting back into investigational work was a period of 22 years, and during that period of time, I would vehemently deny or refuse to accept the notion that there was anything peculiar or possibly involved in extraterrestrial behavior that could account for anything that had happened on the earth.
-
-I thought I was involved. I just would say, "Hey, this is crazy."
+The period of time from that early situation to my getting back into investigational work was a period of 22 years, and during that period of time, I would vehemently deny or refuse to accept the notion that there was anything peculiar or possibly involved in extraterrestrial behavior that could account for anything that had happened on the earth or that I was involved in. I just would say, "Hey, this is crazy."
 
 [00:02:47] Art Bell:  
 22 years brings us to about 1989, and I think the beginning of your relationship with Linda Howe. Doctor, I must ID the radio station. So stand by, just one moment. We'll be right back to you. You're listening to Dr. Altshuler, who, by the way, is with us from his home in Englewood, Colorado, and we'll be right back to him.
@@ -184,7 +182,7 @@ Chest, doesn't really matter.
 All right, but...
 
 [00:19:41] John Altshuler:  
-These particular areas, I don't know. I one of the things that has been published, and I assure you, not with my name on, has been that the dissection has been so accurate that it's been able to dissect between individual cells. I have never seen any evidence for this. I've never seen it. I don't know how. If it were to be done, it'd be great. It'd be a very interesting thing for me to see. I've never seen it, and I think the people that have propagated this unusual, bizarre capability Looking for a very easy way to explain whether it's clearly being done by alien technology. We don't have a technology to do it. True, we don't have a technology to do it to dissect between individual cells. But I've never seen that.
+These particular areas, I don't know. I one of the things that has been published, and I assure you, not with my name on, has been that the dissection has been so accurate that it's been able to dissect between individual cells. I have never seen any evidence for this. I've never seen it. I don't know how. If it were to be done, it'd be great. It'd be a very interesting thing for me to see. I've never seen it, and I think the people that have propagated this unusual, bizarre capability are looking for a very easy way to explain, "Well, this clearly is being done by alien technology. We don't have a technology to do it." True, we don't have a technology to do it to dissect between individual cells. But I've never seen that.
 
 Why specific organs are taken around the anogenital area, tongue, and the eye and so on? Why these? I don't really know. The question can come up over and over and over again. Why is this going on?
 
@@ -507,7 +505,7 @@ Let me tell you what has been reported, and I haven't been at these areas long e
 Oh, that's odd.
 
 [00:51:16] John Altshuler:  
-And that is unusual. They don't go and attack and eat the remains. They stay away, even though the entire may be infested with coyotes and so on. Another typical predator is they don't go near the animal.
+And that is unusual. They don't go and attack and eat the remains. They stay away, even though the entire may be infested with coyotes and so on and other typical predators, they don't go near the animal.
 
 [00:51:30] Art Bell:  
 Oh, that's downright bizarre.
@@ -563,9 +561,9 @@ Well, I have to behave as a creature of logic. I think you would be the one that
 
 I will tell you frankly that that if you look at the facts that we know, not that we speculate about, then one can come to a reasonable conclusion. And the facts are, first of all, that unmarked helicopters seem to predominate around these animal deaths for some unknown reason.
 
-Secondly, are these simply a figment of the imagination of subjects, or are these in fact reality? And if the airport or the government or something of that type, because all aircraft in the United States have an N number that identifies them. And if they're unmarked, why they're they're marked without marks? They have no N number to identify them. And if so, what are they doing there? Are they investigating the mutilations that are being done, or are they in fact with them?
+Secondly, are these simply a figment of the imagination of subjects, or are these in fact reality? And if the airport or the government or something of that type, because all aircraft in the United States have an N number that identifies them. And if they're unmarked, why they're they're marked without marks? They have no N number to identify them. And if so, what are they doing there? Are they investigating the mutilations that are being done, or are they in fact doing them?
 
-I spoke to an investigator just within the last two days or three days that told me that again, there's been a tremendous number of sightings of helicopters. But in only one instance does he know that he's been involved in a lot of them. In only one instance does he know about helicopters arriving. to the time of the mutilation, they all occur afterwards, and I, you know, I can't explain that either.
+I spoke to an investigator just within the last two days or three days that told me that again, there's been a tremendous number of sightings of helicopters. But in only one instance does he know that he's been involved in a lot of them. In only one instance does he know about helicopters arriving prior to the time of the mutilation. They all seem to occur afterwards, and I, you know, I can't explain that either.
 
 The question that you have alluded to is: Are these helicopters in fact part of a military plot or governmental behavior to do these mutilations? And if so, why are they doing them?
 

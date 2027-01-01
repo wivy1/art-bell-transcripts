@@ -44,19 +44,19 @@ You know exactly what it is, and it has to tie in with the fact of what you're d
 Well, you know what? You know what? I think that maybe you do have somebody out there who is your close, close to your brother?
 
 [00:01:30] J. C.:  
-No, no, no! Because what he was saying was wrong. He was trying to mix truth with lies and saying that the Hale-Bopp comet, the wrath of the Lord is not going to come down in comet. It's going to be the hand of God. It's going to come down and smite them and smite you for what you have done. This fornication against my name will not stand. And it was an impugnation.
+No, no, no! Because what he was saying was wrong. He was trying to mix truth with lies and saying that the Hale-Bopp comet, the wrath of the Lord is not going to come down in comet. It's going to be the hand of God. It's going to come down and smite them and smite you for what you have done. This fornication against my name will not stand. And it was an impostulation.
 
 [00:01:46] Art Bell:  
-An impugnation?
+An impostulation?
 
 [00:01:47] J. C.:  
-Yes, it was. It was. It was. It was wrong of you to do that. And the fact that you're trying to discredit me and tie my name into that comet business-that you went out of your way to fake the photographs so you could just tie my name to it. This entire conspiracy that you've been-
+Yes, it was. It was. It was. It was wrong of you to do that. And the fact that you're trying to discredit me and tie my name into that comet business-that you went out of your way to fake the photographs so you could just tie my name to it. This entire conspiracy that you've been brewing-
 
 [00:02:02] Art Bell:  
 You know what I'm going to do for you?
 
 [00:02:03] J. C.:  
-Come on.
+For months.
 
 [00:02:03] Art Bell:  
 You know what I'm going to do for you?
@@ -149,7 +149,16 @@ No, let me talk. You bring forward all these new age ideas and you subvert Chris
 But listen, all that aside, otherwise though I'm a cool guy.
 
 [00:05:15] J. C.:  
-Not going to be very cool when you're burning in hell. Burning, I tell you that much. Burning, burning, burning.
+You're not going to be very cool when you're burning in hell.
+
+[00:05:18] Art Bell:  
+Burning in hell.
+
+[00:05:19] J. C.:  
+I tell you that much.
+
+[00:05:19] Art Bell:  
+Burning, burning, burning.
 
 [00:05:21] Art Bell:  
 All right, look. I promise the audience. I always get a chance to talk to you. They never get a chance to talk to you. So I'm going to let the audience talk to you. West of the Rockies, you're on the air with J. C.
@@ -602,7 +611,13 @@ Rainbow Church of Eden. Well, hallelujah! You know what? I think I'm just gonna 
 [00:14:36] Caller 4 (Bishop Adam):  
 Please, please. We would enjoy your discussion.
 
-Don't get ugly. We are dedicated to the true Christian way, as spoken in the Essene Christian way, *The Essene Gospel of Peace*, translated as one of the Dead Sea Scrolls. Tell us about what the real Jesus was like.
+Don't get ugly. We are dedicated to the true Christian way, as spoken in the Essene-
+
+[00:14:47] J. C.:  
+And what is the true Christian way?
+
+[00:14:49] Caller 4 (Bishop Adam):  
+*The Essene Gospel of Peace*, translated as one of the Dead Sea Scrolls. Tell us about what the real Jesus was like.
 
 [00:14:54] J. C.:  
 Oh, the Dead Sea Scrolls are the worst hoax in the world.

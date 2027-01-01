@@ -2922,7 +2922,7 @@ I ought to be able to debate Harry Browne then.
 Why?
 
 [02:25:28] Caller 32 (Socialist from Kansas City):  
-Well, I got. got. I'm running.
+Well, I got... I'm running for president.
 
 [02:25:30] Art Bell:  
 How many state? How many states are you? Are you up in?

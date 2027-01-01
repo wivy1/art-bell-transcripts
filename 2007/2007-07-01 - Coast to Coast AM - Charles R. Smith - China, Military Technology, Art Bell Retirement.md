@@ -800,10 +800,10 @@ Let's go back through this. Once again, when you're talking about a totalitarian
 Yeah, well, we would take out their leadership. We'd take out their government, their infrastructure, and obviously many of their cities. So
 
 [01:18:30] Charles R. Smith:  
-We wouldn't need to do that. But the problem is,
+We wouldn't need to do that. But the problem is, what-
 
 [01:18:34] Art Bell:  
-What, politically we would?
+Politically we would.
 
 [01:18:36] Charles R. Smith:  
 No, we wouldn't. We would not need to kill 500 million Chinese.
@@ -1262,19 +1262,19 @@ When you talk about freedom, just three months ago, we had a Tibetan nun fleeing
 Yeah, horrible.
 
 [02:03:42] Charles R. Smith:  
-Did they prosecute? No. What are we doing today with Iraq? We just heard today that there were three guys who have been who are under prosecution for murder, and the reason is that when we have the evidence, you will prosecute. In the case of the PLA, that soldier was probably given a medal for shooting because he was able to pick someone off in the snow at 100 yards.
+Did they prosecute? No. What are we doing today with Iraq? We just heard today that there were three guys who have been who are under prosecution for murder, and the reason is that when we have the evidence, you will prosecute. In the case of the PLA, that soldier was probably given a medal for shooting because he was able to pick someone off in the snow at 100 yards. That is not freedom.
 
 [02:04:13] Art Bell:  
-Yeah, I'm not. I'm not. Look, I'm not defending the Chinese military or the Chinese government. I well know what they are. The argument was whether or not we are or are not having engagement actually having an effect,
+Yeah, I'm not. I'm not. Look, I'm not defending the Chinese military or the Chinese government. I well know what they are. The argument was whether or not we are or are not having engagement actually having an effect. And he was saying-
 
-[02:04:28] Charles R. Smith:  
-And he was shooting some an innocent woman.
+[02:04:30] Charles R. Smith:  
+Is shooting some- an innocent woman in the back,
 
 [02:04:32] Art Bell:  
 Yeah, I heard you. I heard you.
 
 [02:04:34] Charles R. Smith:  
-Engagement or murder?
+Is that engagement or murder?
 
 [02:04:37] Art Bell:  
 Okay. Well, we can only have one conversation at a time, and engagement is one thing. Individual things like you're talking about right now, I don't think we can mix the two.

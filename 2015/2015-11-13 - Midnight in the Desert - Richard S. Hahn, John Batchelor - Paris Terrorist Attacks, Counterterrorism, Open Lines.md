@@ -143,7 +143,7 @@ At the moment, perhaps that national security is threatened.
 No, at that point it may be too late. For example, if for example we did not have the infrastructure in the National Security Agency to do the things that that were going on when Edward Snowden outed the agency. After the fact, you can't go back and recapture those messages if they haven't been archived in some way. So, you know that's the other side of the coin. On the one hand, we all want to say, well, we're sure that the government isn't somehow surveilling us twenty four seven. And on the other hand, something like this happens in France, and you know France is a country the size of Texas, roughly. And the communications in and out of there, and I would suspect that much like Mumbai, that the actors, the terrorists that have been carrying out these actions in France have been in communication with some sort of leadership or with one another, and that sort of thing. If we haven't been capturing it as it goes along in terms of that communication, then we're not going to be able to figure out exactly who these people are. I mean, they throw away their you know when they're done, they throw away their weapons, they throw away their explosives, they change clothes, and they're just somebody else walking around somewhere in France.
 
 [00:21:30] Art Bell:  
-Right, with a lot of gunpowder residue on them at least.
+Right, with a lot of gunpowder residue on them at least for a while.
 
 [00:21:34] Richard S. Hahn:  
 Well, again, if they change clothes, they're not going to have that problem either.
@@ -344,7 +344,7 @@ Much worse. We're trying to pick a bottom, and you know you can't do that.
 No, you can't.
 
 [00:40:46] John Batchelor:  
-You know it when you're there, but you can't pick it.
+You know it when you're there, but you can't pick it. And we're not there.
 
 [00:40:50] Art Bell:  
 I'm hesitant to use the word beaten. I think we're. I'm. I think we're lazy.
