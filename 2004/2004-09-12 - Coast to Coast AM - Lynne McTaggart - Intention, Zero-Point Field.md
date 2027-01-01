@@ -976,7 +976,7 @@ Frequencies, all the you know quantum frequencies exist forever and can hold uni
 Mm-hmm. That makes sense. How much has science actually proven so far? In other words, what can you tell us about experiments that have been done? I know something about Princeton and some other things, but how much is absolute truth? I mean, proven science.
 
 [01:13:05] Lynne McTaggart:  
-Proven science that remote viewing works,
+Proven science that remote viewing works?
 
 [01:13:07] Art Bell:  
 Or any other area that's sort of over the edge of, for example, human intent and influence on something physical or even non-physical, another human being, anything that shows us that working through that field actually does happen.
