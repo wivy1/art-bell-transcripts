@@ -2490,7 +2490,7 @@ Not necessarily.
 Yeah, there's no comment necessary.
 
 [02:00:35] Art Bell:  
-I probably yeah I probably wouldn't even comment on the thing myself. I don't know what to say except in such a situation, if it was required, I wouldn't sleep. Get my drift? They're anonymous. In other words, there's more than one person here, and they're well qualified. Long ago, my wife and I got concealed weapon permits, and you have to go through, of course, a very rigorous course. Get my drift, anonymous. So nobody, God help us, Lia, if it comes to that. Just that's all I'll say is God help us.
+I probably yeah I probably wouldn't even comment on the thing myself. I don't know what to say except in such a situation, if it was required, I wouldn't sleep. Get my drift there, anonymous? In other words, there's more than one person here, and they're well qualified. Long ago, my wife and I got concealed weapon permits, and you have to go through, of course, a very rigorous course. Get my drift, anonymous. So nobody, God help us, Lia, if it comes to that. Just that's all I'll say is God help us.
 
 [02:01:17] Lia Marie Danks:  
 Well, I think the only real answer that we have to something like that is to talk about it ahead of time to organize

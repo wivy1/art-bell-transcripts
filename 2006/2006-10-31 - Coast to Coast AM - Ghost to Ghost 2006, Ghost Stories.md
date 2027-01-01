@@ -1185,7 +1185,7 @@ I pulled over and walked around my truck for a long, long time before I got back
 But I hear you. Chris, thank you very, very much for the story. That is actually that's kind of a heartwarming story. Not all ghost stories are scary, although I suppose no matter what, they're scary at the time. But in reflection, obviously, he had done something that she very much appreciated, and she somehow made it back to say so. That was quite something. Wildcard line, Sandra in Canada, you're on the air.
 
 [02:26:26] Caller 29 (Sandra):  
-Ah, yes. My boyfriend and I were asked by friends of ours who own a fly-in fishing lodge. Now, this is about 600, 700 miles north of Manitoba, like in Manitoba, from Winnipeg, just outside the Manitoba border in Ontario. I won't name the lodge. There's a half a dozen, like, they're log cabin style with bunks, like for the lodging for the people that come—
+Ah, yes. My boyfriend and I were asked by friends of ours who own a fly-in fishing lodge. Now, this is about 600, 700 miles north of Manit- like in Manitoba, from Winnipeg, just outside the Manitoba border in Ontario. I won't name the lodge. There's a half a dozen, like, they're log cabin style with bunks, like for the lodging for the people that come—
 
 [02:27:01] Art Bell:  
 Mm-hmm.

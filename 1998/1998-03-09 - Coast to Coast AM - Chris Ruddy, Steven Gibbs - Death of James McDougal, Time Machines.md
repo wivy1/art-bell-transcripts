@@ -983,7 +983,7 @@ Yeah.
 And you're applying 117 volts, or actually more, I guess.
 
 [00:57:15] Steven Gibbs:  
-Well, yeah, the dial step it up a little bit.
+Well, yeah, the diodes step it up a little bit.
 
 [00:57:18] Art Bell:  
 Yeah, to this electromagnet, and that will produce a hell of a magnetic field. There's no question about it. A serious magnetic field.
