@@ -1010,7 +1010,7 @@ Well, I wouldn't say full knowledge.
 No, I didn't. I didn't say that. No, no, no. Listen, I said if. If. If even if they had full knowledge of the damage that had occurred to Columbia, could they have done anything about it?
 
 [00:50:37] Robert Zimmerman:  
-Oh, I'll tell you that this no, no, and that and the orbit that Columbia was in, and that's one of the other things they're addressing with the shuttle program to try to avoid this accident from occurring again. It is very unlikely. It's almost impossible they could have done anything about it had they known it was almost impossible. Which is one of the reasons I think they took a nonchalant attitude towards it. They didn't at that time have any real solution to this, so what's the point of pursuing it very aggressively? That happened. We can't solve it.
+Oh, I'll tell you that this no, no, and that and the orbit that Columbia was in, and that's one of the other things they're addressing with the shuttle program to try to avoid this accident from occurring again. It is very unlikely. It's almost impossible they could have done anything about it. Had they known, it was almost impossible, which is one of the reasons I think they took a nonchalant attitude towards it. They didn't at that time have any real solution to this, so what's the point of pursuing it very aggressively? That happened. We can't solve it.
 
 [00:51:07] Art Bell:  
 Had there been communication between the spacecraft and ground about this potential problem?
