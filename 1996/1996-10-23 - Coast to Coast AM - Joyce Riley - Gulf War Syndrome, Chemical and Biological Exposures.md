@@ -485,10 +485,10 @@ Yes, absolutely. And the hemorrhagic disorders are something that we are seeing 
 Prozac?
 
 [00:49:37] Joyce Riley:  
-Halcyon. Yes sir, Prozac, Halcyon, Busbar, Zoloft, Ativan, and Paxil.
+Halcion. Yes sir, Prozac, Halcion, Busbar, Zoloft, Ativan, and Paxil.
 
 [00:49:44] Art Bell:  
-Okay, Prozac and Halcyon; these are psycho
+Okay, Prozac and Halcion; these are psycho
 
 [00:49:51] Joyce Riley:  
 Psychotropic drugs, yes sir.

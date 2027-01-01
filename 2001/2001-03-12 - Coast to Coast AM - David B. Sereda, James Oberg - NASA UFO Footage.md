@@ -1774,7 +1774,10 @@ He's. I'm quoting. He's in charge of the plasma instrumentation on the-
 Oh no! No, you said he was in charge of the spacecraft.
 
 [02:09:34] David B. Sereda:  
-No, I said he was in charge of the plas. You must have misheard me, or I said the word too quickly. He's in charge of. No, no, no.
+No, I said he was in charge of the plas. You must have misheard me, or I said the word too quickly. He's in charge of the plasma instrumentation.
+
+[02:09:39] James Oberg:  
+No, no, no. You said clearly... in charge of several spacecraft.
 
 [02:09:39] Art Bell:  
 Let's not. Hold it! Hold it! Hold it! Hold it! Hold it! Let's not get hung up in semantics. If he is -

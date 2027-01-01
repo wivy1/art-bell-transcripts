@@ -4727,7 +4727,13 @@ Oh yeah.
 And you're not going to believe this, and one never knows. We'll see what we have here, but believe it or not, I have the man who claims that he's the dispatcher who took that call? Let's see if he really is. Hello there.
 
 [02:08:19] Caller 1 (Don):  
-Hello and good evening. This is Don. Don from Houston, Texas.
+Hello and good evening.
+
+[02:08:21] Art Bell:  
+This is Don?
+
+[02:08:23] Caller 1 (Don):  
+Don from Houston, Texas.
 
 [02:08:24] Leland Gregory:  
 It was from Houston then?
