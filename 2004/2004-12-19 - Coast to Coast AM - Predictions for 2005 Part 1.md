@@ -2064,7 +2064,13 @@ Yes, sir.
 My prediction for 2005 is going to be that the International Space Station is going to be abandoned due to three things: the age of our shuttle fleet, the many, many problems of maintenance in the actual space station, and the lack of money of the Russians to put more aircraft in the air.
 
 [01:40:55] Art Bell:  
-Well, we've certainly been picking up a lot of the cost that the Russians have not been able to bear, a disproportionate amount of the so-called International Space Station cost. You're right about that, but we have been propping it up. What do you think would change our minds with regard to supporting it?
+Well, we've certainly-
+
+[01:40:56] Caller 36 (Fred):  
+Or in space.
+
+[01:40:57] Art Bell:  
+We've certainly been picking up a lot of the cost that the Russians have not been able to bear, a disproportionate amount of the so-called International Space Station cost. You're right about that, but we have been propping it up. What do you think would change our minds with regard to supporting it?
 
 [01:41:16] Caller 36 (Fred):  
 Well, the lack of the other countries that are supposed to be providing modules to that space station - they're so far behind schedule that I don't foresee them ever getting them up there.

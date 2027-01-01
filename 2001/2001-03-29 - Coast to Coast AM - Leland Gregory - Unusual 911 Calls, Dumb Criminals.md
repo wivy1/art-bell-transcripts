@@ -257,7 +257,7 @@ Oh yeah, just playing around. Or they leave their mic open while they're orderin
 You know.
 
 [00:15:22] Leland Gregory:  
-So I've got. I mean, of course, I'm not going to release any of that stuff. And my objective is not to embarrass anybody. In fact, on the CD Wacky 911, we eliminated. We beeped out everybody's name, city, address, phone number.
+So I've got. I mean, of course, I'm not going to release any of that stuff. And my objective is not to embarrass anybody. In fact, on the CD Wacky 911, we eliminated. We beeped out everybody's name, city, address, phone number, operator number.
 
 [00:15:36] Art Bell:  
 Yeah, now that must have been a real job. I know what's in some of these 911 calls, and it must have been quite a job to bleep them out just right so you can almost understand what the person is saying, but it doesn't quite get you kicked off the air.

@@ -1850,7 +1850,13 @@ I am in Las Vegas, Nevada.
 Yes, sir.
 
 [02:26:55] Caller 11:  
-Okay, I just have a question. I've been involved in this since I was about eight years old. Various aspects of parapsychology, so forth. Started yoga when I was eight, and one thing kind of led to another. And I just wanted to share some of my own personal research with Mike, Mark. I'm sorry, Mark. I was. I had designed a couple of circuits built around George Meek's work. We're on around the Spiricom exactly, and he wrote about that in the book. Goes to 29 megacycles way back, and studied Rada's work and other folks around the world. And one thing you mentioned that I thought was very interesting, and one of the keys that I found in my own personal research was the bioenergy of the person is key to making the effect work. Brown was one of my contacts that I contacted with my research.
+Okay, I just have a question. I've been involved in this since I was about eight years old. Various aspects of parapsychology, so forth. Started yoga when I was eight, and one thing kind of led to another. And I just wanted to share some of my own personal research with Mike, Mark. I'm sorry, Mark. I was. I had designed a couple of circuits built around George Meek's work.
+
+[02:27:22] Mark Macy:  
+Spiricom.
+
+[02:27:23] Caller 11:  
+Around the Spiricom, exactly, and he wrote about that in the book Ghost of 29 Megacycles way back, and studied Raudive's work and other folks around the world. And one thing you mentioned that I thought was very interesting, and one of the keys that I found in my own personal research was the bioenergy of the person is key to making the effect work. Ruth Drown was one of my contacts that I contacted with my research.
 
 [02:27:54] Art Bell:  
 Caller, are you convinced the phenomenon is real?
@@ -1862,7 +1868,7 @@ Oh yeah, absolutely.
 You are.
 
 [02:27:58] Caller 11:  
-Yeah, it's international phenomenon. You can find web pages about it today. And I did research and not in Holland, but Holland researchers who and I was I want to tell you I was about 15 years old when I was doing this. I'm very intensely involved in it at that time, and I built some of the rod of circuits. But we used short wave receivers at the time. But the point I wanted to make was photographic evidence is also possible with those some of those circuits. Ruth Drown was a researcher who designed a radionic camera. Radionics is a whole other ball of wax. But you mentioned other researchers. Whatever they use tends to work for the person. And she is. She had a way of getting an actual photograph of energy fields and things. Beings. When you.
+Yeah, it's international phenomenon. You can find web pages about it today. And I did research and not in Holland, but Holland researchers who and I was I want to tell you I was about 15 years old when I was doing this. I'm very intensely involved in it at that time, and I built some of the Raudive circuits. But we used short wave receivers at the time. But the point I wanted to make was photographic evidence is also possible with those some of those circuits. Ruth Drown was a researcher who designed a radionic camera. Radionics is a whole other ball of wax. But you mentioned other researchers. Whatever they use tends to work for the person. And she is. She had a way of getting an actual photograph of energy fields and things. Beings. When you.
 
 [02:28:54] Art Bell:  
 No, no. What you have just said. Boy, have we got echo? Let me get rid of the echo here. Hold on. I don't know why we have that echo. Let's see if we've got rid of it. I think we do. What you have just said. Echoes. Sorry for the pun. What Mark said earlier, and that is that he set up a VLF converter to shortwave on instructions to receive this sort of thing, but found that the messages were coming in through all kinds of modes, which would indicate to me that Mark is the excuse the word channel for this, or providing the psychic opening for this, and it doesn't really matter what you've got sent up; it's going to record it.

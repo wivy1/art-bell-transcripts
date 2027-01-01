@@ -1984,7 +1984,7 @@ It is
 If you have if you're sitting back watching TV and there's no real threat, then you know it's a big question about why are we doing this?
 
 [02:17:23] Art Bell:  
-Okay, well then, gee, Ray, let me put you on the political spot for a moment with respect to what we're obviously about to engage in, and that is we're about to butt heads with Iraq, which is not exactly technologically limp. They're not on our par with us, but they're certainly not bereft of technology either. Do you think that the kill or be killed, a case has been made by our president sufficient to sustain effort against Iraq, even with casualties? I'm sure you didn't expect that question. I don't.
+Okay, well then, gee, Ray, let me put you on the political spot for a moment with respect to what we're obviously about to engage in, and that is we're about to butt heads with Iraq, which is not exactly technologically limp. They're not on our par with us, but they're certainly not bereft of technology either. Do you think that the kill or be killed, a case has been made by our president sufficient to sustain effort against Iraq, even with casualties? I'm sure you didn't expect that question.
 
 [02:18:09] Ray Alden:  
 Well, it's not really my specialty, but I believe that politically at this point, I think the consensus is, and it's not unanimous, is that the answer to that question is yes.

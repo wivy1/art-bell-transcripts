@@ -1031,13 +1031,7 @@ Right. But see, you have to ask yourself: Well, where, where, where? What is the
 Right.
 
 [01:49:28] Jim Marrs:  
-Well, you know, I had to ask. I said, you know, why? You know, what made you think these aliens are enemies and are terrible? And you know the response. And this is typical Cold War mentality. Well, they flew over our prohibited airspace, and they hovered over our military installations, and they wouldn't
-
-[01:49:50] Art Bell:  
-Stop when we said stop.
-
-[01:49:51] Jim Marrs:  
-That makes them our enemy.
+Well, you know, I had to ask. I said, you know, why? You know, what made you think these aliens are enemies and are terrible? And you know the response. And this is typical Cold War mentality. Well, they flew over our prohibited airspace, and they hovered over our military installations, and they wouldn't stop when we said stop. That makes them our enemy.
 
 [01:49:52] Art Bell:  
 It does. All right. East of the Rockies, you're on the air with Jim Marrs. Hi.

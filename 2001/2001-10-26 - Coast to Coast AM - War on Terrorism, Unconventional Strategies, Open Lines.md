@@ -3124,7 +3124,7 @@ The thing that I was thinking is the simplest thing has been overlooked. I belie
 You know, here's something for sure. We know that the Taliban, the top leaders, Al Qaeda, probably even Bin Laden is with the people. They're mixing in the cities with people, and that's going to mean urban warfare. That's going to be one bad fight. If you got to go in and go house to house and dig these people out, you're going to lose a lot of men.
 
 [02:16:47] Caller 40:  
-Very true. But at the same time, the most the thing that worries me the most is the message that we're sending children, and the message that you send the world. It's unfortunate what has happened. I believe that we've gotten to a point where we have to say this is what we believe. We feel not only do we feel that we're right, but we're willing to put our lives on the line to show that we're there are right.
+Very true. But at the same time, the most the thing that worries me the most is the message that we're sending children, and the message that you send the world. It's unfortunate what has happened. I believe that we've gotten to a point where we have to say this is what we believe. We feel not only do we feel that we're right, but we're willing to put our lives on the line to show that we're- they were right.
 
 [02:17:09] Art Bell:  
 Well, I think that is exactly what our president said, and in fact, I think that's what we're doing.

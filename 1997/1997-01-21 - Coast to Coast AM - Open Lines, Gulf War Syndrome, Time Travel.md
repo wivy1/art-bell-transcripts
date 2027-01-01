@@ -52,7 +52,7 @@ $300,000.
 Oh, they should make sure that it comes out of his own personal funds.
 
 [00:10:54] Art Bell:  
-He said he had to pay it himself.
+You think he ought to pay it himself?
 
 [00:10:55] Caller 2:  
 Yep. Oh, because you know he's getting fined, not his campaign fund. So it should come out of his own personal fund, and somehow make sure that his campaign fund doesn't get that.

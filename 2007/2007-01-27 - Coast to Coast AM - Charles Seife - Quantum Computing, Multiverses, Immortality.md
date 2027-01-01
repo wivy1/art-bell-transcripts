@@ -1277,16 +1277,16 @@ Can you prove it?
 No.
 
 [02:09:43] Art Bell:  
+Until you can -
+
+[02:09:43] Caller 9 (Julia):  
+It has to be believed.
+
+[02:09:45] Art Bell:  
 Until you can, Julia, people like Charles aren't going to believe it.
 
 [02:09:49] Caller 9 (Julia):  
-And also the theory of walk-ins.
-
-[02:09:51] Art Bell:  
-And what's that?
-
-[02:09:52] Caller 9 (Julia):  
-We're supposed to be in a walk-in.
+And also the theory of walk-ins. Anwar Sadat was supposed to've been a walk-in.
 
 [02:09:54] Art Bell:  
 Same deal. I appreciate your call, but with all of these things, these things we discuss, and so many of us know are true, science is just not going to buy it until they can repeat it on a regularly scheduled basis.

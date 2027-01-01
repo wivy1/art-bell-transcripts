@@ -1223,16 +1223,22 @@ I know.
 So you know, and the stories are very human. You know, they have written all over them the culture of the times. I mean, the laws of Deuteronomy and Leviticus, for example, are absurd. I mean, you know that adulterous women should be put to death. But gee, that's not something we would obey today. Disobedient children should be stoned to death. Come on, you know, and about not wearing certain clothing fabrics together, not eating certain kinds of foods. These were rules written for people 4,000 years ago.
 
 [01:14:11] Art Bell:  
-I'm not in favor of any of that in a very different context. But I don't know that that invalidates the whole Bible and the you know the fact that I mean you obviously then don't embrace the concept that Jesus walked on Earth as a man, huh?
+I'm not in favor of any of that.
+
+[01:14:13] Michael Shermer:  
+In a very different context.
+
+[01:14:15] Art Bell:  
+But I don't know that that invalidates the whole Bible and the you know the fact that I mean you obviously then don't embrace the concept that Jesus walked on Earth as a man, huh?
 
 [01:14:26] Michael Shermer:  
 I think there probably was a man named Jesus who definitely was a man who walked on Earth. What I cannot make the leap of faith, and that's really what it has to be.
 
 [01:14:36] Art Bell:  
-Is that he was God?
+Is that he was the Son of God?
 
-[01:14:38] Michael Shermer:  
-Yeah, that he was reincarnated. That essentially he was brought back from the dead. That I think is not a provable tenet. That is an article of faith. You either take the leap of faith and believe it, or you don't. And if you don't believe it, there's no point in being a Christian. You should be a Jew or something else.
+[01:14:37] Michael Shermer:  
+Is that he was God. Yeah, that he was reincarnated. That essentially he was brought back from the dead. That I think is not a provable tenet. That is an article of faith. You either take the leap of faith and believe it, or you don't. And if you don't believe it, there's no point in being a Christian. You should be a Jew or something else.
 
 [01:14:55] Art Bell:  
 Well,

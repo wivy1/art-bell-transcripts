@@ -845,7 +845,7 @@ So, the ta-
 Thank you, Art.
 
 [01:39:23] David Jacobs:  
-The ones who are the insectalins, the praying mantises, are probably the tallest, and the shortest are the short aliens at probably about three and a half feet tall. The taller aliens would maybe be four and a half to five feet tall, maybe a little bit more. The hybrids, the ones who are moving in, are I think around 5'9", right at the average.
+The ones who are the insectalins, the praying mantises, are probably the tallest, and the shortest are the short aliens at probably about three and a half feet tall. The taller aliens would maybe be four and a half to five feet tall, maybe a little bit more. The hubrids, the ones who are moving in, are I think around 5'9", right at the average.
 
 [01:39:53] Art Bell:  
 Right at the average. Caller, anything else?

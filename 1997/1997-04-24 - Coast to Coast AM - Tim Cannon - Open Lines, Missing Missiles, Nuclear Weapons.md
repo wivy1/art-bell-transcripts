@@ -3817,7 +3817,7 @@ Well, that's very sad because that means he's a deader than a doornail, railgunn
 [02:19:04] Art Bell:  
 Do you know what the biggest secret in talk radio today is? It is why when the most interesting parts of the program come on, the signal fades out, and yet when the commercials come on, the station comes through clear as a bell. You know what I mean, right? That's the biggest secret in talk radio, and I have the answer, but I'm not allowed to give it. I just thought I'd let you know that I know the answer. Naturally, I can't divulge it, but I do know that secret. I mean, I have achieved that level to where they have actually now told me that. 
 
-Mr. Bell, if I had a nuclear weapon in all the codes and could threaten to use it, here's what I demand. Nothing big at first. I want one an MMX computer system with 64MB of RAM, top of the line, continuously upgradable, unlimited access software on demand, no charge. That's one.
+Mr. Bell, if I had a nuclear weapon and all the codes and could threaten to use it, here's what I'd demand. Nothing big at first. I want: one, an MMX computer system with 64MB of RAM, top of the line, continuously upgradable, unlimited access software on demand, no charge. That's one.
 
 Two, that all politicians who cannot pass a lie detector test on campaign promises be made to appear for one whole month in the Canadian House of Commons or the American Congress in a diaper, with a rattle in one hand and a baby soother in the other, and who are not allowed to say anything other than Mama, Goo Goo, and Dada.
 

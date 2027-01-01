@@ -858,7 +858,7 @@ What you're saying is quite profound. So much so that I have so much to say, and
 You can send us email.
 
 [01:29:46] Caller 2 (Rita):  
-One, I agree with you about symbolism. In fact, I thought about that the other day. I says, I know this book is saying something. You know, in terms of the Bible. Also, I study Thoreau, and I use the Kabbalah system for Tarot, and it's very profound with reading cards for people. People such as Paul Foster Case and Aleister Crowley and different people like that who've written using that system. So you know, the Tree of Life and the Paths, the Tree of Paths. What did you say?
+One, I agree with you about symbolism. In fact, I thought about that the other day. I says, I know this book is saying something. You know, in terms of the Bible. Also, I study Tarot, and I use the Kabbalah system for Tarot, and it's very profound with reading cards for people. People such as Paul Foster Case and Aleister Crowley and different people like that who've written using that system. So you know, the Tree of Life and the Paths, the Tree of Paths. What did you say?
 
 [01:30:19] Stan Tenen:  
 Very evocative. If you're a talented person, these are good tools.
@@ -876,13 +876,13 @@ Yes, and the last thing, I agree that the Western religions, the major Western r
 And well, that's- Agree with you. These what I'm saying with regard to the three Western faiths is also true with regard to the relationship of all the faiths. That we're all part, all vital organs of the body politic.
 
 [01:32:04] Art Bell:  
-Here's I think an important question, Stan. Let's see how you deal with it. As a student of physics, this comes from Steve in Omaha. I'm quite familiar with statistical methods. They show up in thermodynamics and quantum theory. These biblical skip patterns found by algorithms in computers would be much more statistically convincing if the same computer algorithms had been applied to War and Peace, the New York Times.
+Here's I think an important question, Stan. Let's see how you deal with it. "As a student of physics," this comes from Steve in Omaha, "I'm quite familiar with statistical methods. They show up in thermodynamics and quantum theory. These biblical skip patterns found by algorithms in computers would be much more statistically convincing if the same computer algorithms had been applied to War and Peace, the New York Times."
 
 [01:32:33] Stan Tenen:  
 That's been done.
 
 [01:32:34] Art Bell:  
-The New York Times, or more appropriately, ancient Hebrew texts other than the Bible.
+"The New York Times, or more appropriately, ancient Hebrew texts other than the Bible."
 
 [01:32:38] Stan Tenen:  
 This has all been done before. It would before Statistical Science allowed it to be published and insisted on this.

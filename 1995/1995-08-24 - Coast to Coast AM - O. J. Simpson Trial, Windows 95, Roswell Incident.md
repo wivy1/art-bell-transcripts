@@ -1438,7 +1438,19 @@ What Republi- the Republicans-
 Disproven, discredited.
 
 [01:44:36] Caller 17 (Charlie):  
-Let's look at what the Republicans have done. All they do is they are against stuff. They're not for anything. They are against environmental protection. They are against health care. They are against providing grants for kids.
+Let's look at what the Republicans have done. All they do is they are against stuff. They're not for anything. They are against environmental protection. They are against health care.
+
+[01:44:46] Art Bell:  
+You're wrong.
+
+[01:44:47] Caller 17 (Charlie):  
+They are against -
+
+[01:44:47] Art Bell:  
+You're wrong.
+
+[01:44:48] Caller 17 (Charlie):  
+providing grants for kids.
 
 [01:44:50] Art Bell:  
 No, no, no, no, no, no, no. They're just against your concept of those things.

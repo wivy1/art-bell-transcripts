@@ -380,10 +380,10 @@ I hope so, but I didn't see it listed on your website.
 Let me. Well, that doesn't mean it isn't there.
 
 [00:31:07] William Thomas:  
-Okay. Late in the day.
+Okay. Can we give it over the air?
 
 [00:31:08] Art Bell:  
-No, hold on. Let me see if there's a link there. I'm going to find out as we speak.
+Late in the day. No, hold on. Let me see if there's a link there. I'm going to find out as we speak.
 
 [00:31:14] William Thomas:  
 Thank you.

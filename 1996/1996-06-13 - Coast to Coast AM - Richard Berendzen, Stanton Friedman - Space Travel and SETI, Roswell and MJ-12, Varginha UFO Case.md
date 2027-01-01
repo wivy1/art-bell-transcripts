@@ -116,7 +116,7 @@ Exactly. And there was intelligence all over Earth, but they didn't have radio t
 Obviously, most of the important work in this area then is going to go on with radio telescopes as opposed to the optical, even the Hubble. Oh
 
 [00:19:48] Richard Berendzen:  
-Yes, absolutely. The problem with optical light is that you cannot transmit it over vast distances of the galaxy. It's blocked too easily by gas and dust, and the galactic plane, whereas radio is not. You also have all kinds of problems about keeping a collimated beam. Radio is really advantageous over all of those. It's so easy to transmit.
+Yes, absolutely. The problem with optical light is that you cannot transmit it over vast distances of the galaxy. It's blocked too easily by gas and dust, and the galactic plane, whereas radio is not. You also have all kinds of problems about keeping a collimated beam. Radio is really advantageous over all of those. It's so easy to transmit, so easy to receive.
 
 [00:20:10] Art Bell:  
 Yes, Doctor, I've got a question with regard to possible radio reception. When we get back in just a moment. This is CBC.

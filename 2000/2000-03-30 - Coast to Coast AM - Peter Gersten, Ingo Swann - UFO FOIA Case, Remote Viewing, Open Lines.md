@@ -1253,7 +1253,7 @@ Yeah.
 So we couldn't have an end to secrets, at least not and survive it. Secrets, deceit, and lies.
 
 [01:27:44] Ingo Swann:  
-The we could have secrets, but it simply means that they become accessible and could be used for proprietary access to formulas and places and what people are actually doing. You know what people are actually doing at the top of these power structures has nothing to do with what the other people down below think is going on.
+No, we could have secrets, but it simply means that they'd become accessible and could be used for proprietary access to formulas and places and what people are actually doing. You know what people are actually doing at the top of these power structures has nothing to do with what the other people down below think is going on.
 
 [01:28:11] Art Bell:  
 Do you still have to eat lunch alone a lot now?

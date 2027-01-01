@@ -57,7 +57,7 @@ I say that it is time that we recognize the fact that this is a facade that we'r
 Joyce, I'm very confused. One day we hear it is stress, but three or four days ago, I heard that that disease that you've talked about and what is the name again, please?
 
 [00:08:30] Joyce Riley:  
-Mycoplasma incognita.
+Mycoplasma incognitus.
 
 [00:08:32] Art Bell:  
 Thank you very much. Has been recognized and in fact is going to be treated. Another official pronouncement. So, damn it all! Which is it? Is there something real, or is it stress in their mind? And why are we hearing one thing one day and something else the next? And as a matter of fact, you'll like this, Joyce, or maybe you won't. Not only Tuesday did they say that, that? But there is a counter study saying the mysterious Gulf War syndrome may have been caused by exposure to low-level chemical war gas, pesticides, and other agents. The study of the Navy Seabee combat construction units apparently shows they came home and they were sicker than others. So within one paragraph, I've got two different views. What is it?

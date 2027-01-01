@@ -512,7 +512,13 @@ He did this at. He was solicited by NASA to do this.
 Yep. To send them 800 pounds of rocks.
 
 [00:25:09] Art Bell:  
-Why would they go to a ham? Why wouldn't they go to? I think that was just simplicity. NSA, CIA, whatever. Why wouldn't they go to a super secret agency who would go get the rocks and have them flown back secretly?
+Why would they go to a ham? Why wouldn't they go to-
+
+[00:25:13] Wayne Green:  
+I think that was just serendipity.
+
+[00:25:14] Art Bell:  
+I don't know, NSA, CIA, whatever. Why wouldn't they go to a super secret agency who would go get the rocks and have them flown back secretly?
 
 [00:25:23] Wayne Green:  
 I don't know, but that's what he said he did, and he didn't know what it was for. And until you know, I started writing about this in my editorials. It didn't connect for him. Another thing, we've watched the videos, and there are several videos. Sherry's doing a little project on this, and there are several videos that show both astronauts on the moon at the same time.
@@ -3312,7 +3318,7 @@ All right, stand by. I'll hold you right there, and Wayne will be right back. An
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:14:54] Art Bell:  
-You know it is kind of ironic, and maybe a little embarrassing. That I had, I couldn't remember who I was quoting when I talked about the entity or that was which was before time blowing itself up. I just got a fax that said, "Art, you know, you just quoted Courtney Brown from one of his remote viewing sessions with Ed Dames as a guide. It was in his book, great book. Too bad about him. I think he was politically assassinated." Chris in Beaverton, Oregon. Well, Chris, it's still just as good a quote. And what I would say regarding the political assassination part is no, Chris, it was political suicide, actually, political suicide. Anyway, whoever said it, and it was Courtney. It was good. And then one more little item here, Art. I'll send you a free energy toy. You can consider this a contract. If you do not have a free energy device in hand in one month, I'll send you a $100 bill in its place. To be perfectly explicit, this device will sit on your desk and perform work without any mechanical, electrical, or chemical connections. It will have no batteries, no gears or levers. It will need no winding up or shocking or effort on your part to work. It will have observable continuous movement to give evidence of energy being expended. The shelf life will be 100 years plus. Okay. All right. Back now to Wayne Green in New Hampshire, the Live Free or Die state. How come you're not dead yet?
+You know it is kind of ironic, and maybe a little embarrassing. That I had, I couldn't remember who I was quoting when I talked about the entity or that was which was before time blowing itself up. I just got a fax that said, "Art, you know, you just quoted Courtney Brown from one of his remote viewing sessions with Ed Dames as a guide. It was in his book, great book. Too bad about him. I think he was politically assassinated." Chris in Beaverton, Oregon. Well, Chris, it's still just as good a quote. And what I would say regarding the political assassination part is no, Chris, it was political suicide, actually, political suicide. Anyway, whoever said it, and it was Courtney. It was good. And then one more little item here. "Art, I'll send you a free energy toy. You can consider this a contract. If you do not have a free energy device in hand in one month, I'll send you a $100 bill in its place. To be perfectly explicit, this device will sit on your desk and perform work without any mechanical, electrical, or chemical connections. It will have no batteries, no gears or levers. It will need no winding up or shocking or effort on your part to work. It will have observable continuous movement to give evidence of energy being expended. The shelf life will be 100 years plus." Okay. All right. Back now to Wayne Green in New Hampshire, the Live Free or Die state. How come you're not dead yet?
 
 [02:16:48] Wayne Green:  
 Just obstinate. By the way, on that gadget that the fellow promised.

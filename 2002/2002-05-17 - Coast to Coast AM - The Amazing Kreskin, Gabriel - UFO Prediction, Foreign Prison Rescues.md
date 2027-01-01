@@ -1415,7 +1415,7 @@ Whoops.
 Well,
 
 [01:12:37] Gabriel:  
-I don't feel bad about that. I guess that's it.
+I don't feel bad about that. I guess I'm sick.
 
 [01:12:42] Art Bell:  
 That's an interesting question, all itself.
@@ -1427,7 +1427,7 @@ Why don't I feel bad about that?
 Yeah, well, no, I've never killed. I've never killed.
 
 [01:12:53] Gabriel:  
-And you weren't.
+And you were in the service.
 
 [01:12:53] Art Bell:  
 I'm like everybody else. In- I was a medic in the Air Force.
@@ -3299,13 +3299,7 @@ No, no, no. I understand your observation, but I mean, why do you think evil is 
 You know, well, let me see if I can answer it for you. You know how you talk about the quickening and how things are coming to a more interconnected end.
 
 [02:28:40] Art Bell:  
-Yeah, well, everything is quickening.
-
-[02:28:42] Gabriel:  
-I don't.
-
-[02:28:43] Art Bell:  
-The argument on that one's over.
+Yeah, well, everything is quickening. I don't - the argument on that one's over.
 
 [02:28:45] Gabriel:  
 How can you have events quickening without things like good and evil quickening and increasing?

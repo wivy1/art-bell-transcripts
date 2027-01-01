@@ -2487,7 +2487,7 @@ Well, now you-you sound. You sound hesitant.
 Because it's a really strange experience, and no one, people don't usually believe this sort of thing.
 
 [01:49:04] Art Bell:  
-Okay, I'm over time for a break. Hold on, I'll bring you back. I am Art Bell, and this is Midnight in the Desert. Now check this out before I go back to April. From John, it says Art, the lady in Japan was incorrect. If she was, she's going to be twice embarrassed. The Tony Hawk hoverboard thing was later acknowledged as a hoax. The Lexus hoverboard is real. It uses magnets and requires a metallic surface. Oh no! Could she have been wrong twice? Could the time traveler have been right?
+Okay, I'm over time for a break. Hold on, I'll bring you back. I am Art Bell, and this is Midnight in the Desert. Now check this out before I go back to April. From John, it says, "Art, the lady in Japan was incorrect." If she was, she's going to be twice embarrassed. "The Tony Hawk hoverboard thing was later acknowledged as a hoax. The Lexus hoverboard is real. It uses magnets and requires a metallic surface." Oh no! Could she have been wrong twice? Could the time traveler have been right?
 
 [01:49:42] Art Bell:  
 Speaking of which, April claims to be a time traveler. April, you're back on.
