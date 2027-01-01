@@ -500,7 +500,13 @@ Well, why not?
 Or does he quit and turn his evidence over to some sort of congressional committee?
 
 [00:28:45] Chris Ruddy:  
-Well, he would literally have to close his investigation down. The grand juries would all have to issue reports. I don't know if he could do that at this point. What he would, because there are several cases ongoing, and the Arkansas, the Tucker thing, cooperation period is ongoing. What he would do is go back to the court and have a successor independent counsel appointed, and that's been done before with different independent counsels, and that would not be that unusual. So he could do that, and there wouldn't be any problem, and the new independent counsel could be up and running. There's no reason. He was the Whitewater independent counsel, and we've already discussed in this program. He never bothered, apparently, according to McDougal, even looking at connections between Foster and Whitewater. That's crazy. And but you know, and you pointed out you couldn't believe that. Well, we have all the documents, for example, from the Fiske investigation, and McDougal wasn't even interviewed for the Fiske investigation when that's by the FBI.
+Well, he would literally have to close his investigation down. The grand juries would all have to issue reports. I don't know if he could do that at this point. What he would, because there are several cases ongoing, and the Arkansas, the Tucker thing, cooperation period is ongoing. What he would do is go back to the court and have a successor independent counsel appointed, and that's been done before with different independent counsels, and that would not be that unusual. So he could do that, and there wouldn't be any problem, and the new independent counsel could be up and running. There's no reason. He was the Whitewater independent counsel, and we've already discussed in this program. He never bothered, apparently, according to McDougal, even looking at connections between Foster and Whitewater.
+
+[00:29:30] Art Bell:  
+That's crazy.
+
+[00:29:31] Chris Ruddy:  
+And but you know, and you pointed out you couldn't believe that. Well, we have all the documents, for example, from the Fiske investigation, and McDougal wasn't even interviewed for the Fiske investigation when that's by the FBI.
 
 [00:29:44] Art Bell:  
 That's really weird.

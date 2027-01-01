@@ -357,7 +357,13 @@ But we didn't kill ourselves.
 Well, Timothy McVeigh didn't kill himself either.
 
 [00:25:03] Caller 3 (Taylor):  
-You don't go around and kill yourself. Kill your own people. Apparently, Janet Reno doesn't agree with you. That's why the government- There's ways to change it. It's called the voting booth. You get out there and vote.
+You don't go around and kill yourself. Kill your own people 'cause you're mad at your own government.
+
+[00:25:06] Douglas Palaschak:  
+Apparently, Janet Reno doesn't agree with you. That's what she did.
+
+[00:25:08] Caller 3 (Taylor):  
+You don't like the government, there's ways to change it. It's called the voting booth. You get out there and vote.
 
 You don't go out and kill people. There is no excuse in the world to justify the killing of 200 Americans by Americans, and the fact that that there's people out there who want to defend this guy, who justify that makes me sick, and it scares the hell out of me too, to be perfectly honest with you.
 

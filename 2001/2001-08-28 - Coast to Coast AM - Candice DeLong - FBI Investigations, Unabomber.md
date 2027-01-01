@@ -2834,7 +2834,7 @@ Yes, Sam.
 I have a question. Is there a department such as the X-Files?
 
 [02:37:08] Art Bell:  
-Well, we already asked that one. Actually, though you said you never saw it, you sort of did say there wasn't X-Files, or were you just joking?
+Well, we already asked that one. Actually, though you said you never saw it, you sort of did say there was an X-Files, or were you just joking?
 
 [02:37:19] Candice DeLong:  
 I was joking. I think you know if you're talking about investigation of UFOs.

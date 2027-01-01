@@ -1105,9 +1105,9 @@ I think medical science honestly thought they were going to vanquish plagues fro
 So in other words, it's- it is like I said last hour. I think it was last hour. The bugs are smarter than we are.
 
 [01:50:10] Lindsey Williams:  
-Well, yes, definitely. And suppose this new strain of TB. It used to be March of Dimes for TB, but it's not anymore. Why? Because we vanquished that particular plague just a few drugs of a certain kind, and it's all taken care of. Until two years ago, the bugs that we're going to change. Same symptoms, same name, TB, but resistant. Now, New York City and many others have an epidemic in the inner city of this new strain of TB.
+Well, yes, definitely. And suppose this new strain of TB. It used to be March of Dimes for TB, but it's not anymore. Why? Because we vanquished that particular plague. Just a few drugs of a certain kind, and it's all taken care of until two years ago. The bugs said, "We're going to change." Same symptoms, same name, TB, but resistant. Now, New York City and many others have an epidemic in the inner city of this new strain of TB.
 
-So, yes, we vanquished the plague for a particular period of time in history. Now we have created something that doctors don't even know where to begin. We have a medical nightmare out here on our hands of AIDS, TB, Four Corners mystery illness, hantavirus, flesh-eating disease.
+So, yes, we vanquished the plague for a particular period of time in history. Now we have created something that doctors don't even know where to begin. We have a medical nightmare out here on our hands of AIDS, TB, Four Corners mystery illness, hantavirus, flesh-eating disease, strep A.
 
 [01:51:04] Art Bell:  
 Yeah, bad as all of those are that you're listing, though, Ebola really makes them pale by comparison.

@@ -1808,7 +1808,7 @@ All right, by fax: "Art, I've got a couple of quick questions for Mr. Pye. One, 
 I don't think that will lead to divinity in the sense that the Anunnaki themselves did not believe themselves to be divine in the way that their creator was, their God with a big G. I don't think they viewed themselves as divine relative to us, of course, as we would if we had created a slave the way they did. But I don't think that perfect knowledge leads to divinity. I think that's that spiritual aspect of it, if in fact it exists and is real, will remain always.
 
 [02:43:12] Art Bell:  
-All right. Part two. Does Lloyd feel that the ancients, this is really interesting, left out certain texts or myths that could, in effect, inform us of when we were getting close to the meeting with our creators, I.e., the Book of Revelations, holy prophecies, and so forth are, and
+All right. Part two. Does Lloyd feel that the ancients, this is really interesting, left us certain texts or myths that could, in effect, inform us of when we were getting close to the meeting with our creators, I.e., the Book of Revelations, Hopi prophecies, and so forth are, and
 
 [02:43:30] Lloyd Pye:  
 I think we could add to that the Bible Code.

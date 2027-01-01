@@ -1790,7 +1790,7 @@ Yes. Yes, I think. Well, I couldn't give you an actual percentage, but the major
 And you get up there and say, "My God, it's Aunt well, Aunt Doris."
 
 [02:19:58] Sam Parnia:  
-Yeah, the people say that. You know, I saw my aunt who died, you know, 30 years ago, and she was there. And you know, they've described that absolutely.
+Yeah, the people say that. You know, "I saw my aunt who died, you know, 30 years ago, and she was there." And you know, they've described that absolutely.
 
 [02:20:06] Art Bell:  
 That also is very interesting because it would mean you were having an experience that there was no immediate frame of reference for you might expect to meet mom or dad, but not sort of a further away relative. So that's fascinating. A wild card line: you're on the air with Dr. Parnia. Hello.

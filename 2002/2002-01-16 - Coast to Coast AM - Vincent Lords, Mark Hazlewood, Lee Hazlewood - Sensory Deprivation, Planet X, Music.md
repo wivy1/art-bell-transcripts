@@ -2213,7 +2213,13 @@ So you think the Vatican really knows?
 Oh, absolutely. And they're not the only one. I mean, I'm not pointing towards them exclusively.
 
 [02:10:23] Art Bell:  
-Well, I always rather thought they did not reveal the entire third secret of Fatima. It sort of struck me as Well, if you listen to Father Malachi Martin, who knew the Third Secret of Fatima, and then you listen to the revelation as it came and was supposedly in its wholeness, these were not the same things at all. What Father Malachi Martin said would stand the hair on the back of your head up for sure, and your neck and all other parts of your body simultaneously. You know, he said things like, "Well, if you can imagine the worst you can imagine, if you close your eyes and you imagine the worst thing you could for planet Earth, it's worse than that." Pole shift. And that's what he said. And then, of course, Third Secret of Fatima came out, and it was about an attempted assassination of a pope, so not the same things at all. Anyway, listen, hold on, Mark. We're at the bottom of the hour. It's a-comin', I guess. So when it does, just rock me gently. I'm Art Bell.
+Well, I always rather thought they did not reveal the entire third secret of Fatima. It sort of struck me as Well, if you listen to Father Malachi Martin, who knew the Third Secret of Fatima, and then you listen to the revelation as it came and was supposedly in its wholeness, these were not the same things at all. What Father Malachi Martin said would stand the hair on the back of your head up for sure, and your neck and all other parts of your body simultaneously. You know, he said things like, "Well, if you can imagine the worst you can imagine, if you close your eyes and you imagine the worst thing you could for planet Earth, it's worse than that."
+
+[02:11:06] Mark Hazlewood:  
+Pole shift.
+
+[02:11:07] Art Bell:  
+And that's what he said. And then, of course, Third Secret of Fatima came out, and it was about an attempted assassination of a pope, so not the same things at all. Anyway, listen, hold on, Mark. We're at the bottom of the hour. It's a-comin', I guess. So when it does, just rock me gently. I'm Art Bell.
 
 [02:12:00] Unknown Speaker 1:  
 News Talk Radio 630 WPRO Providence Southern New England depends on WPRO's exclusive AccuWeather forecast.
