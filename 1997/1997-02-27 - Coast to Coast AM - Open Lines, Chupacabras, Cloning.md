@@ -2245,45 +2245,39 @@ Are you on the Big Island?
 No.
 
 [02:06:00] Art Bell:  
-No. You see, people do not follow instructions. This is why teachers are so frustrated. "Write your name on the top line," they will say. 30% of the people do it. The other 70% do something entirely different or nothing at all. What a frustrating life it must be. West of the Rockies, on the Big Island line, you're on the air. Hello. Are you there?
+No. You see, people do not follow instructions. This is why teachers are so frustrated. "Write your name on the top line," they will say. 30% of the people do it. The other 70% do something entirely different or nothing at all. What a frustrating life it must be. West of the Rockies, on the Big Island line, you're on the air. Hello. Are you there? No. See, somebody else. Nothing better to do. All right. East of the Rockies, you're on the air. Hi.
 
-[02:06:32] Caller 51:  
-No.
-
-[02:06:32] Art Bell:  
-See, somebody else. Nothing better to do. All right. East of the Rockies, you're on the air. Hi.
-
-[02:06:37] Caller 52:  
+[02:06:37] Caller 51:  
 Hi, Art. If I were a dictator, I would make the actor Jason Scott Lee be my undying love slave, and when I died, you would be my successor. And if you were a dictator, you would have anyone who calls and leaves their radio on automatically electrocuted.
 
 [02:06:54] Art Bell:  
 Wow. I've been... All right. Thank you. I've been telling this audience that women make better natural dictators than men. This is a fact that the world is... Most of the dictators in the world, of course, have been men. But I believe in the quickening world in the future, they will be women, and they will make the great dictators of our time look like pussycats. When women really come to power, they will be so brutal. They will redefine the word brutal. West of the Rockies, no, Big Island line, you're on the air. Hello.
 
-[02:07:30] Caller 53:  
+[02:07:30] Caller 52:  
 Yes. Hilo.
 
 [02:07:32] Art Bell:  
 Ah, you're in Hilo.
 
-[02:07:33] Caller 53:  
+[02:07:33] Caller 52:  
 Yes.
 
 [02:07:33] Art Bell:  
 You're really in Hilo, Hawaii?
 
-[02:07:35] Caller 53:  
+[02:07:35] Caller 52:  
 Yes.
 
 [02:07:36] Art Bell:  
 Tell me something about Hilo.
 
-[02:07:38] Caller 53:  
+[02:07:38] Caller 52:  
 Lots of wind, lots of rain.
 
 [02:07:40] Art Bell:  
 This is quick. Another, another total fabrication job. Only from the Big Island, west of the Rockies at 1-800-618-8255. And we're listening carefully to your voice so that, you know, when you tell your fib, we'll all know. We'll remember your voice. West of the Rockies on my Big Island line. You're on the air. Hello.
 
-[02:08:07] Caller 54:  
+[02:08:07] Caller 53:  
 Hello.
 
 [02:08:07] Art Bell:  
@@ -2292,73 +2286,73 @@ Yes.
 [02:08:09] Art Bell:  
 Hello?
 
-[02:08:10] Caller 54:  
+[02:08:10] Caller 53:  
 Oh, I'm sorry.
 
 [02:08:11] Art Bell:  
 Ah, you are sorry. Very one of the sorriest callers I've had. Wild card line, you're on the air.
 
-[02:08:17] Caller 55:  
+[02:08:17] Caller 54:  
 Hello, down from Fargo.
 
 [02:08:18] Art Bell:  
 How you doing?
 
-[02:08:19] Caller 55:  
+[02:08:19] Caller 54:  
 Oh, fine. You know all the cloning stuff. I enjoy the jokes, but I think some people seem to forget something pretty obvious. We have natural clones among us, tens of thousands. So, like when the fellow was talking about putting to death someone's clone, that'd be like killing an identical twin. Identical twins are natural, you know, the same, same genetics.
 
 [02:08:42] Art Bell:  
 Well, boy, I'm tired. No, it would be. It would be like putting to death an identical twin. Absolutely true.
 
-[02:08:49] Caller 55:  
+[02:08:49] Caller 54:  
 Yeah, yeah, it's kind of funny people forget. I know it's like they think of them as sort of robots or something, but they wouldn't be. They'd be.
 
 [02:08:57] Art Bell:  
 Well, there there is a question though. There there really is a question, and that is, and I'm sincere when I ask this: if, if you were to say, if we cloned you,
 
-[02:09:06] Caller 55:  
+[02:09:06] Caller 54:  
 Yeah,
 
 [02:09:07] Art Bell:  
 All right, from a little bit of your skin or a little bit of your blood or whatever, yielded up the DNA that we needed, and we had an identical you, in every sense, every way, would you have a separate soul? Would your clone have a separate soul?
 
-[02:09:28] Caller 55:  
+[02:09:28] Caller 54:  
 Yeah, I would say yes, in the same way identical twins do, because again, an identical twin is just that it was done.
 
 [02:09:35] Art Bell:  
 Yeah, but an identical twin is an act of God.
 
-[02:09:38] Caller 55:  
+[02:09:38] Caller 54:  
 Okay.
 
 [02:09:39] Art Bell:  
 A clone is an act of man.
 
-[02:09:41] Caller 55:  
+[02:09:41] Caller 54:  
 True, but I don't think the person, if it was a person, be a person, whether it was,
 
 [02:09:47] Art Bell:  
 Well, but, but, last I heard, man is not the issuer of souls.
 
-[02:09:56] Caller 55:  
+[02:09:56] Caller 54:  
 Well, I still think that lamb is a lamb. I mean, the one that was created. I mean, whatever person, what soul an animal has, it.
 
 [02:10:04] Art Bell:  
 Well, if an animal has a soul, that's why when you see the surveys, the national surveys, people are not very disturbed about the cloning of animals. They say that's okay, but like 87% or something like that are really freaked out over the cloning of humans, and it's because most people, most religious folk don't really believe that animals have souls.
 
-[02:10:30] Caller 55:  
+[02:10:30] Caller 54:  
 Well, just going back to the cloning of a person, obviously it was not. It was done later in a person's life. Obviously, when nature clones, if you will, you know, they create an identical twin done at the same time. If you cloned yourself, the person would be starting off x number of years behind you. You know,
 
 [02:10:49] Art Bell:  
 Well, that's correct.
 
-[02:10:50] Caller 55:  
+[02:10:50] Caller 54:  
 And the other thing too is to remember is they've done extensive studies on identical twins, and even though they are the same genetic material, and in most cases it's been a few ways separated, and they've studied both, even the ones that grew up in the same household, they sometimes grow up with slightly different attitudes. You know,
 
 [02:11:07] Art Bell:  
 You know-
 
-[02:11:07] Caller 55:  
+[02:11:07] Caller 54:  
 They sometimes have slightly different preferences. Yes, they're so much the same, but they still have separate identities. A clone would still be a separate person, a separate soul, a separate identity.
 
 [02:11:20] Art Bell:  
@@ -2366,37 +2360,37 @@ Well, that remains to be seen when we begin cloning human beings. I'm not. I. I.
 
 Well, let me try my Big Island line again. I'm trying to get a call from the Big Island of Hawaii, and I'm asking everybody else not to call. And of course, nobody's paying any attention to that. The number is 1-800-618-8255. Only if you're from the Big Island of Hawaii. Otherwise, don't call. Let them get through. I want to talk to somebody on the Big Island west of the Rockies. The Big Island line. You're on the air.
 
-[02:12:33] Caller 56:  
+[02:12:33] Caller 55:  
 Hello. Have you ever heard of the Shroud of Turin?
 
 [02:12:36] Art Bell:  
 Ah, yes, I yes, of course I have. But I can't discuss it with you if you're not on the Big Island of Hawaii. You're not, are you?
 
-[02:12:43] Caller 56:  
+[02:12:43] Caller 55:  
 No, I'm not.
 
 [02:12:44] Art Bell:  
 Well, see, this is a total, a total misbehavior on your part.
 
-[02:12:49] Caller 56:  
+[02:12:49] Caller 55:  
 Don't you think we should clone Christ, though?
 
 [02:12:52] Art Bell:  
 Well, who's to say there's DNA from Christ on the? Look, get off my line. Who's to say there is any DNA on the Shroud of Turin? Anyway, it's very controversial. Anyhow, anyway, you shouldn't be on my line unless you're on Hawaii. Hello.
 
-[02:13:08] Caller 57:  
+[02:13:08] Caller 56:  
 Are you still taking calls from Hawaii?
 
 [02:13:09] Art Bell:  
 I'm trying to take calls from Hawaii. Yeah.
 
-[02:13:11] Caller 57:  
+[02:13:11] Caller 56:  
 All right, I'm from Kona.
 
 [02:13:12] Art Bell:  
 You're in Kona, Hawaii.
 
-[02:13:14] Caller 57:  
+[02:13:14] Caller 56:  
 Kona, Kona.
 
 [02:13:15] Art Bell:  
@@ -2405,79 +2399,79 @@ Kona goes. Finally.
 [02:13:17] Art Bell:  
 It only took me, like, what, 25 minutes?
 
-[02:13:20] Caller 57:  
+[02:13:20] Caller 56:  
 I turned the radio off. I was trying to get through, and it kept being busy.
 
 [02:13:23] Art Bell:  
 Oh well, that's because there were all these clones calling from all over the place, lying and trying to say they're from Hawaii. So you you you are from Kona.
 
-[02:13:32] Caller 57:  
+[02:13:32] Caller 56:  
 Yeah.
 
 [02:13:32] Art Bell:  
 All right. Well, we've had a lot of news reports about high winds and then hail in Hawaii.
 
-[02:13:38] Caller 57:  
+[02:13:38] Caller 56:  
 Well, you know it snows here, right?
 
 [02:13:41] Art Bell:  
 I suppose up on the mountains.
 
-[02:13:43] Caller 57:  
+[02:13:43] Caller 56:  
 Yeah.
 
 [02:13:44] Art Bell:  
 But what's it with this 100 mile an hour wind stuff?
 
-[02:13:50] Caller 57:  
+[02:13:50] Caller 56:  
 This is natural Pacific wind, man.
 
 [02:13:53] Art Bell:  
 What Pacific winds? I always heard Hawaii had gentle trade winds.
 
-[02:13:59] Caller 57:  
+[02:13:59] Caller 56:  
 Depending on where you live on each island, or where you go, like at the big vacation spots, there are generally trade winds and everything.
 
 [02:14:07] Art Bell:  
 Yeah.
 
-[02:14:07] Caller 57:  
+[02:14:07] Caller 56:  
 And there's on each island there's a desert spot, a garden spot for the tourists.
 
 [02:14:15] Art Bell:  
 Where the weather is really nice.
 
-[02:14:17] Caller 57:  
+[02:14:17] Caller 56:  
 Yeah.
 
 [02:14:18] Art Bell:  
 But then there's secret spots.
 
-[02:14:19] Caller 57:  
+[02:14:19] Caller 56:  
 Okay, let's say, like a real popular spot in Maui is Pāʻia.
 
 [02:14:26] Art Bell:  
 Uh huh.
 
-[02:14:26] Caller 57:  
+[02:14:26] Caller 56:  
 And it's generally a wind surfing spot.
 
 [02:14:30] Art Bell:  
 But on the other hand, if you're sitting up on top of Haleakalā,
 
-[02:14:33] Caller 57:  
+[02:14:33] Caller 56:  
 Yeah.
 
 [02:14:34] Art Bell:  
 It's going to be some pretty wild weather, huh?
 
-[02:14:36] Caller 57:  
+[02:14:36] Caller 56:  
 Yeah, it's very very cold up there.
 
 [02:14:38] Art Bell:  
 I've got you. Yeah, I've been up on Haleakalā. It's really a neat place. All right, well listen, great hearing from you. Thank you for making my night.
 
-[02:14:46] Caller 57:  
+[02:14:46] Caller 56:  
 Welcome.
 
 [02:14:46] Art Bell:  
@@ -2497,241 +2491,241 @@ Oh, I'll tell you if I could play the piano like that, I wouldn't be talking. I 
 
 Under the category of it figures, here we go. Art. I wanted to let you know that in this week's Variety, here in Hollywood, Hollywood, if she could. Anyway, in Hollywood, they published the year's filming calendar, and one of the films to begin shooting in September is Chupacabra. Avalon Systems, film location San Juan, Puerto Rico. Executive producer, blah blah blah blah. Thought you'd find it interesting, Mark. Mark sent that to me. So there you are. It figured a movie called Chupacabra, filmed in San Juan. It absolutely figured that should be something. West of the Rockies, you're on the air. Good morning.
 
-[02:18:58] Caller 58:  
+[02:18:58] Caller 57:  
 Yeah.
 
 [02:18:59] Art Bell:  
 Hello.
 
-[02:18:59] Caller 58:  
+[02:18:59] Caller 57:  
 This is KXLE. Ellensburg.
 
 [02:19:04] Art Bell:  
 Now you've got your radio on, don't you?
 
-[02:19:07] Caller 58:  
+[02:19:07] Caller 57:  
 Oh, yeah.
 
 [02:19:07] Art Bell:  
 That's an absolute no-no. I thought you knew that. Got to turn your radio off.
 
-[02:19:15] Caller 58:  
+[02:19:15] Caller 57:  
 Is that better?
 
 [02:19:16] Art Bell:  
 Well, it's off. That's always better, yeah.
 
-[02:19:19] Caller 58:  
+[02:19:19] Caller 57:  
 Yeah, I was going to tell you about that Mel's Hole.
 
 [02:19:23] Art Bell:  
 What about it?
 
-[02:19:26] Caller 58:  
+[02:19:26] Caller 57:  
 Well, they're just training, training for the black, the black hole.
 
 [02:19:41] Art Bell:  
 You okay, sir? No, I don't think he's... I don't think he's all right at all. I don't think he knew what he wanted to say or how to say it, or if he did, he was incapable of it. East of the Rockies, you're on the air. Hello.
 
-[02:19:57] Caller 59 (Tom):  
+[02:19:57] Caller 58 (Tom):  
 Art, it's an honor.
 
 [02:19:58] Art Bell:  
 Well, hi.
 
-[02:19:59] Caller 59 (Tom):  
+[02:19:59] Caller 58 (Tom):  
 It's Tom from Elgin, Illinois.
 
 [02:20:02] Art Bell:  
 Elgin, Illinois.
 
-[02:20:04] Caller 59 (Tom):  
+[02:20:04] Caller 58 (Tom):  
 Just on the outskirts of Chicago.
 
 [02:20:06] Art Bell:  
 Well, all right.
 
-[02:20:07] Caller 59 (Tom):  
+[02:20:07] Caller 58 (Tom):  
 I always enjoy your show.
 
 [02:20:09] Art Bell:  
 WLS.
 
-[02:20:10] Caller 59 (Tom):  
+[02:20:10] Caller 58 (Tom):  
 Art, I tell you, I want to tell you two quick things.
 
 [02:20:14] Art Bell:  
 Okay.
 
-[02:20:16] Caller 59 (Tom):  
+[02:20:16] Caller 58 (Tom):  
 Michael Eisner and Ted Turner are trying to buy up the world.
 
 [02:20:21] Art Bell:  
 Well, more power to them.
 
-[02:20:24] Caller 59 (Tom):  
+[02:20:24] Caller 58 (Tom):  
 And if the Chicago Tribune doesn't start spending more money on their baseball team, I'm ready to end my subscription to them.
 
 [02:20:34] Art Bell:  
 Really?
 
-[02:20:35] Caller 59 (Tom):  
+[02:20:35] Caller 58 (Tom):  
 Yeah.
 
 [02:20:35] Art Bell:  
 You feel that strongly about baseball?
 
-[02:20:38] Caller 59 (Tom):  
+[02:20:38] Caller 58 (Tom):  
 Absolutely. I am a Cubs fan. I am a diehard Cubs fan, and God knows we've been dying for the last 25 years. I'm only 35 years old,
 
 [02:20:52] Art Bell:  
 Mm-hmm.
 
-[02:20:53] Caller 59 (Tom):  
+[02:20:53] Caller 58 (Tom):  
 Art, and I'm still waiting for a winner on the north side of Chicago. You know what I'm saying?
 
 [02:20:58] Art Bell:  
 Well, I hope that before your life ends, there is some pleasure for you.
 
-[02:21:03] Caller 59 (Tom):  
+[02:21:03] Caller 58 (Tom):  
 Now I hear the L.A. Dodgers are for sale. Do you think Walt Disney will buy them up too?
 
 [02:21:09] Art Bell:  
 Maybe Ted Turner will.
 
-[02:21:12] Caller 59 (Tom):  
+[02:21:12] Caller 58 (Tom):  
 Well, he already owns the Braves. I don't think so.
 
 [02:21:14] Art Bell:  
 Well, you just finished saying that he wants to own the world.
 
-[02:21:19] Caller 59 (Tom):  
+[02:21:19] Caller 58 (Tom):  
 Yeah, him and Michael Eisner.
 
 [02:21:21] Art Bell:  
 You know what? You know what Ted Turner once said?
 
-[02:21:24] Caller 59 (Tom):  
+[02:21:24] Caller 58 (Tom):  
 What?
 
 [02:21:24] Art Bell:  
 And I've always reflected on this. He said that having everything you want, having all the money you want, everything you want, is kind of an empty bag. In other words, when you really get so rich that you could have anything in the world...
 
-[02:21:40] Caller 59 (Tom):  
+[02:21:40] Caller 58 (Tom):  
 Yeah.
 
 [02:21:40] Art Bell:  
 It's kind of boring.
 
-[02:21:43] Caller 59 (Tom):  
+[02:21:43] Caller 58 (Tom):  
 Yeah, it must be up in his stratosphere.
 
 [02:21:47] Art Bell:  
 And I think he said that to make all of us feel better, and it does make me feel better.
 
-[02:21:52] Caller 59 (Tom):  
+[02:21:52] Caller 58 (Tom):  
 I wonder how much he paid to stay in the Lincoln Bedroom. I mean, him and 900 other people.
 
 [02:22:00] Art Bell:  
 I know. There is all kinds of stories now going around about that. Thank you. That the president and first lady were well aware all that was going on. You know that the Lincoln Bedroom was renting out like Motel 6, and when there were people staying there they didn't want to see, they would avoid them by scheduling something else. You know, even though they're staying in the White House, they would avoid them. So I was thinking of taking, starting a bidding war on somebody staying in my uplink room. That's what we call it, the uplink room. It's adjacent to where I am right now. It's a bedroom, but it has uplink machinery in it. You know, satellite uplink machinery. And right now, there are a lot of people that can claim they've stayed in the White House, but there's nobody, save my mom, who can claim they've spent a night in the uplink room. And we wouldn't even avoid you. Wild card line, you're on the air. Hello.
 
-[02:23:12] Caller 60 (Annie):  
+[02:23:12] Caller 59 (Annie):  
 Hi, Art. This is Annie in Seattle.
 
 [02:23:14] Art Bell:  
 Hello, Annie.
 
-[02:23:15] Caller 60 (Annie):  
+[02:23:15] Caller 59 (Annie):  
 Hey, I was wondering, all those times you're talking about the sleep paralysis.
 
 [02:23:21] Art Bell:  
 Yes.
 
-[02:23:21] Caller 60 (Annie):  
+[02:23:21] Caller 59 (Annie):  
 What was the summation of that? A supernatural thing?
 
 [02:23:26] Art Bell:  
 Well, well, sleep paralysis is the first step, if you let it go, toward an out-of-body experience.
 
-[02:23:36] Caller 60 (Annie):  
+[02:23:36] Caller 59 (Annie):  
 Okay, because I was... I've heard a lot lately that when people wake up and they think it, something's wrong with them. They're saying that everybody's body does get paralyzed so that you don't act out your dreams. And that there's like different parts of your brain while you're asleep, and one part might wake up and you're paralyzed, or the other part of your brain might stay asleep, and then you have sleepwalking.
 
 [02:24:03] Art Bell:  
 I know a lot of people have that condition when fully awake.
 
-[02:24:06] Caller 60 (Annie):  
+[02:24:06] Caller 59 (Annie):  
 Yeah. Oh.
 
 [02:24:07] Art Bell:  
 I do.
 
-[02:24:09] Caller 60 (Annie):  
+[02:24:09] Caller 59 (Annie):  
 Yeah.
 
 [02:24:10] Art Bell:  
 Many of them call me. One did just a few minutes ago.
 
-[02:24:13] Caller 60 (Annie):  
+[02:24:13] Caller 59 (Annie):  
 Yeah, I heard that one.
 
 [02:24:14] Art Bell:  
 Okay.
 
-[02:24:15] Caller 60 (Annie):  
+[02:24:15] Caller 59 (Annie):  
 Well, thanks a lot.
 
 [02:24:15] Art Bell:  
 All right. Thank you very much for the call. But anyway, that's it. Sleep paralysis followed, they say, by an out-of-body experience. West of the Rockies, you're on the air. Hi.
 
-[02:24:24] Caller 61 (Sherry):  
+[02:24:24] Caller 60 (Sherry):  
 Hello. I'm Sherry from the Roseburg, Oregon area.
 
 [02:24:27] Art Bell:  
 Hi, Sherry.
 
-[02:24:28] Caller 61 (Sherry):  
+[02:24:28] Caller 60 (Sherry):  
 Hi. I never called before.
 
 [02:24:30] Art Bell:  
 Well, that's all right. Getting on this line. It's allowable.
 
-[02:24:34] Caller 61 (Sherry):  
+[02:24:34] Caller 60 (Sherry):  
 Had some good stuff I just started listening to you not too long ago.
 
 [02:24:37] Art Bell:  
 Pretty weird, huh?
 
-[02:24:38] Caller 61 (Sherry):  
+[02:24:38] Caller 60 (Sherry):  
 Yeah, but it's fun.
 
 [02:24:40] Art Bell:  
 That's right.
 
-[02:24:41] Caller 61 (Sherry):  
+[02:24:41] Caller 60 (Sherry):  
 I really agreed with the guy a while ago that was talking about the crime situation, and that would get rid a lot of the population problem too.
 
 [02:24:52] Art Bell:  
 Are you talking about the guy who said one felony and you get five years, and two felonies and you're dead?
 
-[02:24:58] Caller 61 (Sherry):  
+[02:24:58] Caller 60 (Sherry):  
 If I was a dictator, there's about three things I do,
 
 [02:25:01] Art Bell:  
 And that'd be one of them.
 
-[02:25:03] Caller 61 (Sherry):  
+[02:25:03] Caller 60 (Sherry):  
 That'd be one of them.
 
 [02:25:04] Art Bell:  
 I wonder how long, theoretically, it would take for the crime situation in America to completely reverse. In other words, if people weren't paying attention, why it would take quite a while because you'd have to be disposing of a lot of people. But eventually, it would be cured, or people would recognize that you're really deadly serious, and they would stop committing crimes.
 
-[02:25:28] Caller 61 (Sherry):  
+[02:25:28] Caller 60 (Sherry):  
 Right.
 
 [02:25:28] Art Bell:  
 And it would be fixed right away.
 
-[02:25:30] Caller 61 (Sherry):  
+[02:25:30] Caller 60 (Sherry):  
 The next thing I would do is I wouldn't let scientists handle cloning that didn't even figure out what to do with nuclear waste before they used it. If they're that dumb that they don't think ahead that far, they shouldn't be messing around with cloning.
 
 [02:25:45] Art Bell:  
@@ -2740,13 +2734,13 @@ Well, who would be allowed to mess with cloning?
 [02:25:47] Art Bell:  
 Nobody?
 
-[02:25:49] Caller 61 (Sherry):  
+[02:25:49] Caller 60 (Sherry):  
 I don't think so.
 
 [02:25:51] Art Bell:  
 Okay.
 
-[02:25:51] Caller 61 (Sherry):  
+[02:25:51] Caller 60 (Sherry):  
 I, in fact, listening to your callers, I couldn't believe between the animals, you know, and the lack of caring about life. Period. You know.
 
 [02:26:03] Art Bell:  
@@ -2754,277 +2748,277 @@ I'm not sure.
 
 I really, I think that's right. I don't think that as a race we are ready for cloning.
 
-[02:26:12] Caller 61 (Sherry):  
+[02:26:12] Caller 60 (Sherry):  
 Not at all.
 
 [02:26:13] Art Bell:  
 But it's here.
 
-[02:26:13] Caller 61 (Sherry):  
+[02:26:13] Caller 60 (Sherry):  
 There's so much evil with people. You know.
 
 [02:26:14] Art Bell:  
 Yep.
 
-[02:26:15] Caller 61 (Sherry):  
+[02:26:15] Caller 60 (Sherry):  
 There's evil dictators.
 
 [02:26:17] Art Bell:  
 You know. Yep, yep. But it's here, and the genie's out of the bottle here, and we're going to have to somehow we're going to have to handle it.
 
-[02:26:25] Caller 61 (Sherry):  
+[02:26:25] Caller 60 (Sherry):  
 Well, the next thing I do before giving up my dictatorship is I would return the country to the constitution and become a republic. Then I'd be giving up my dictatorship.
 
 [02:26:35] Art Bell:  
 I see. Well, so you'd be fairly benign. Thank you. I have found over the years of doing talk radio and doing these sorts of topics that women are incredibly more brutal than men, and I am firmly convinced that when women reach their full potential politically, power-wise, and we finally do get some serious women dictators. You know they'll make dictators like Lenin look like pussycats. I guarantee you. I guarantee you. First-time caller line, you're on the air. Hi.
 
-[02:27:12] Caller 62:  
+[02:27:12] Caller 61:  
 Art, great to talk to you.
 
 [02:27:14] Art Bell:  
 Yes, good to ha-
 
-[02:27:14] Caller 62:  
+[02:27:14] Caller 61:  
 ...time caller, and I'm calling from the Big Island.
 
 [02:27:17] Art Bell:  
 Oh, you are?
 
-[02:27:18] Caller 62:  
+[02:27:18] Caller 61:  
 I'm calling from Kealakekua.
 
 [02:27:21] Art Bell:  
 Oh, that... I couldn't say that quickly. Say it again.
 
-[02:27:24] Caller 62:  
+[02:27:24] Caller 61:  
 Kealakekua.
 
 [02:27:25] Art Bell:  
 All right. Where is that?
 
-[02:27:27] Caller 62:  
+[02:27:27] Caller 61:  
 This is on the Kona side.
 
 [02:27:29] Art Bell:  
 Okay.
 
-[02:27:30] Caller 62:  
+[02:27:30] Caller 61:  
 And what's been happening here is the storm. We had heat lightning.
 
 [02:27:38] Art Bell:  
 Sheet lightning?
 
-[02:27:40] Caller 62:  
+[02:27:40] Caller 61:  
 All last night.
 
 [02:27:40] Art Bell:  
 Boy, that is scary stuff.
 
-[02:27:43] Caller 62:  
+[02:27:43] Caller 61:  
 It was ongoing for a period of at least most of the night, and we had hail. Hail. We had hail. Quarter-inch hail is what the news said from South Point to Pahala up on the...
 
 [02:28:04] Art Bell:  
 Wow.
 
-[02:28:05] Caller 62:  
+[02:28:05] Caller 61:  
 On the south side of the island.
 
 [02:28:06] Art Bell:  
 And then, I guess, several days ago, there were big winds?
 
-[02:28:11] Caller 62:  
+[02:28:11] Caller 61:  
 Ah, there was winds on the summit. I heard gusts up to 120.
 
 [02:28:17] Art Bell:  
 Really?
 
-[02:28:19] Caller 62:  
+[02:28:19] Caller 61:  
 Kona didn't get it too bad. We got a few gusts of maybe 30 or 40, but nothing real big.
 
 [02:28:25] Art Bell:  
 Boy, I'll tell you, the weather is getting strange.
 
-[02:28:28] Caller 62:  
+[02:28:28] Caller 61:  
 Yeah. Hey, Art. I love your show. I discovered it about three months ago
 
 [02:28:34] Art Bell:  
 Mm-hmm.
 
-[02:28:34] Caller 62:  
+[02:28:34] Caller 61:  
 around the Courtney Brown.
 
 [02:28:35] Art Bell:  
 Oh yeah,
 
-[02:28:36] Caller 62:  
+[02:28:36] Caller 61:  
 So
 
 [02:28:36] Art Bell:  
 The great Courtney Brown episode.
 
-[02:28:38] Caller 62:  
+[02:28:38] Caller 61:  
 I hurt my shoulder. I couldn't sleep, and I'm listening on KHVH from Honolulu because KKON in Kona goes in and out, and they don't carry the full five hours.
 
 [02:28:48] Art Bell:  
 I see.
 
-[02:28:49] Caller 62:  
+[02:28:49] Caller 61:  
 But there's something wrong with the antenna over there, over here. But I do love your show, and I'm real honored to talk to you.
 
 [02:28:57] Art Bell:  
 Well, I'm glad you called, sir. Thank you very much from the Big Island. East of the Rockies, you're on the air. Good morning.
 
-[02:29:08] Caller 63 (Roger):  
+[02:29:08] Caller 62 (Roger):  
 Yes, my name is Roger. I'm from San Antonio.
 
 [02:29:10] Art Bell:  
 Hello, Roger.
 
-[02:29:12] Caller 63 (Roger):  
+[02:29:12] Caller 62 (Roger):  
 And well, I guess you heard about all that chupacabra stuff.
 
 [02:29:15] Art Bell:  
 Oh, I know. Listen, I've got a videotape on the way.
 
-[02:29:18] Caller 63 (Roger):  
+[02:29:18] Caller 62 (Roger):  
 Well, I can't wait to see that.
 
 [02:29:20] Art Bell:  
 Well, I will ensure that you do.
 
-[02:29:22] Caller 63 (Roger):  
+[02:29:22] Caller 62 (Roger):  
 Oh, I got the newscast of it today at six. I tape-recorded that, but it didn't really give you any information. You know, being a former journalist in college, you know, it didn't really dig deep at all. It just was really vague. But I'm really from El Paso, Texas, and I was really wanting to know if you know anything about the Marfa Lights. If you've heard anything about the Marfa Lights out of Marfa, Texas?
 
 [02:29:48] Art Bell:  
 Yeah, sure I have.
 
-[02:29:49] Caller 63 (Roger):  
+[02:29:49] Caller 62 (Roger):  
 I was wondering if you, what did you know, or what have you heard anything about that? I've been... I've grown up with that my whole life, and I've driven by them many times.
 
 [02:29:57] Art Bell:  
 Well, I have seen them, you know, on video, but I've never seen them in person, and I've known about them for years. I have no idea, like everybody else, I have no idea what they are.
 
-[02:30:10] Caller 63 (Roger):  
+[02:30:10] Caller 62 (Roger):  
 Well, neither is many. I mean, they've had people like chase them all the way down to the border to Mexico, which is approximately anywhere from about 50 to 100 miles. I don't know exactly the distance.
 
 [02:30:24] Art Bell:  
 So they're crossing the border illegally?
 
-[02:30:27] Caller 63 (Roger):  
+[02:30:27] Caller 62 (Roger):  
 No, no, the lights. They don't know what they are. They're just...
 
 [02:30:30] Art Bell:  
 I was joking.
 
-[02:30:31] Caller 63 (Roger):  
+[02:30:31] Caller 62 (Roger):  
 Oh well, yeah, of course. You know, everything out there, probably drug runners. You know, you never know what's going on out there. Having grown up there all my life, I've heard a lot of stories about it. Supposedly, there was an air force base out there that they. that that closed down after the '40s, and my father remembers this. And but they say that supposedly Hitler looking for something around there.
 
 [02:30:56] Art Bell:  
 Well, that's just a rumor.
 
-[02:30:58] Caller 63 (Roger):  
+[02:30:58] Caller 62 (Roger):  
 Yeah.
 
 [02:30:58] Art Bell:  
 That sounds like kind of a stretch.
 
-[02:31:00] Caller 63 (Roger):  
+[02:31:00] Caller 62 (Roger):  
 Yeah, that is a very big stretch. You know, but you know you hear from one thing to the next, but there's no explanation for it at all. And I've never really heard an explanation of it. And it just looks like there's an airport way out in the middle of nowhere that just has a beacon out there. But I just never... I mean, of course you've seen it, but for listeners who haven't...
 
 [02:31:24] Art Bell:  
 It's just one of those things that happens because it's Texas.
 
-[02:31:29] Caller 63 (Roger):  
+[02:31:29] Caller 62 (Roger):  
 You know, you got an Olmos Basin, and you got Secret School, and my daughter kind of like wanted to be looking for actually to kind of see that area, but you know, it's just really interesting to see the Marfa Lights, but it's just... it's a mystery. I mean...
 
 [02:31:46] Art Bell:  
 There are... It is a mystery, sir. You're right. Thank you. There are many, many, many mysteries and things that perhaps there will never ever be answers for. But those lights have been consistently appearing for as long as I can recall. I read about them, and finally I saw them. They're remarkable. What are they? Nobody really knows. Nobody knows. East of the Rockies, you're on the air. Hi.
 
-[02:32:16] Caller 64 (JJ):  
+[02:32:16] Caller 63 (JJ):  
 Yeah, we just had a caller from San Antonio.
 
 [02:32:19] Art Bell:  
 Yes.
 
-[02:32:19] Caller 64 (JJ):  
+[02:32:19] Caller 63 (JJ):  
 Who saw this newscast? I guess. I'm in Austin, Texas. This is JJ from Austin.
 
 [02:32:27] Art Bell:  
 You know the story, JJ, is that the chupacabra, whatever it is, has been taken to Austin for examination.
 
-[02:32:34] Caller 64 (JJ):  
+[02:32:34] Caller 63 (JJ):  
 Yeah. As a matter of fact, when you reported that last night, I was one of the good people that did not call up and harass. I'm sorry.
 
 [02:32:46] Art Bell:  
 I did not give those call letters on the air. I promised the guy they went nuts all.
 
-[02:32:50] Caller 64 (JJ):  
+[02:32:50] Caller 63 (JJ):  
 I'm sorry. I'm sure you pushed the button on that.
 
 [02:32:52] Art Bell:  
 No, I just went. Yeah.
 
-[02:32:55] Caller 64 (JJ):  
+[02:32:55] Caller 63 (JJ):  
 Okay. Good. Sorry about that.
 
 [02:32:56] Art Bell:  
 You was one of the good people who didn't promise. That's
 
-[02:33:01] Caller 64 (JJ):  
+[02:33:01] Caller 63 (JJ):  
 But I immediately, beginning at 6 a.m. when your show ends here, began an investigation of my own, and from the looks of it, I'm guessing that this is probably going to become a buried story. It's going to be forgotten by the by, you know, by the media.
 
 [02:33:20] Art Bell:  
 I shall not let that happen because I talk. I've got a friend there who is a reporter at blah blah blah blah TV station, and he's sending me a videotape, and I'm going to take a still from it, put it up on the website.
 
-[02:33:31] Caller 64 (JJ):  
+[02:33:31] Caller 63 (JJ):  
 I'm curious. What kind of videotape is this?
 
 [02:33:35] Art Bell:  
 VHS.
 
-[02:33:36] Caller 64 (JJ):  
+[02:33:36] Caller 63 (JJ):  
 I mean no, I mean like, is it a videotape of the corpse?
 
 [02:33:40] Art Bell:  
 Yep.
 
-[02:33:41] Caller 64 (JJ):  
+[02:33:41] Caller 63 (JJ):  
 Okay, that's that explains a little bit. What I did today is I got up and I assumed that they would take it to the University of Texas for study, and I immediately began combing, beginning at the biology lab, and began asking questions,
 
 [02:33:59] Art Bell:  
 Right,
 
-[02:33:59] Caller 64 (JJ):  
+[02:33:59] Caller 63 (JJ):  
 And raising a lot of interest around the campus.
 
 [02:34:02] Art Bell:  
 Oh, bet, yeah,
 
-[02:34:03] Caller 64 (JJ):  
+[02:34:03] Caller 63 (JJ):  
 And even and nobody had heard anything. Nobody had a clue as really what I was talking about. A couple people knew what I was referring to, but they didn't really. They hadn't heard anything about this, and they were sincere about it. They convinced me,
 
 [02:34:20] Art Bell:  
 Right,
 
-[02:34:20] Caller 64 (JJ):  
+[02:34:20] Caller 63 (JJ):  
 And then I went to. I ended up going to Animal Resources Center, which is extremely heavily secured. This is where they do all the animal experimentations. It's secured for protest reasons, you know, activist, animal rights activist. And I thought that would probably be the place that they would take it to, but it's a very disease control environment. I don't know if they would want to bring something unknown there.
 
 [02:34:49] Art Bell:  
 Well, plus if they did, they probably wouldn't tell you.
 
-[02:34:51] Caller 64 (JJ):  
+[02:34:51] Caller 63 (JJ):  
 Now I realize that, and I got snubbed at the door. I'll have to know.
 
 [02:34:55] Art Bell:  
 Oh, you you did?
 
-[02:34:56] Caller 64 (JJ):  
+[02:34:56] Caller 63 (JJ):  
 Yeah. So I and I did a little bit of asking around, like students and all that stuff coming in and out of the building, just asking.
 
 [02:35:05] Art Bell:  
 Can you hold during our break?
 
-[02:35:07] Caller 64 (JJ):  
+[02:35:07] Caller 63 (JJ):  
 Sure. Sure.
 
 [02:35:08] Art Bell:  
@@ -3039,610 +3033,610 @@ Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1
 [02:37:12] Art Bell:  
 Once again, here I am. Top of the morning, everybody. Back now to Austin, Texas, and I just got another fax from Austin. It's from Ken and Susan in Austin. Today, go home. And it says, "Dear Art, fire ants, killer bees, and now chupacabras. What's next?" Have you had fire ants and killer bees down there?
 
-[02:37:35] Caller 64 (JJ):  
+[02:37:35] Caller 63 (JJ):  
 I have never seen any myself. Of course, I'm kind of new to the area.
 
 [02:37:40] Art Bell:  
 Ah.
 
-[02:37:40] Caller 64 (JJ):  
+[02:37:40] Caller 63 (JJ):  
 I come originally from Wichita, Kansas.
 
 [02:37:43] Art Bell:  
 Okay.
 
-[02:37:44] Caller 64 (JJ):  
+[02:37:44] Caller 63 (JJ):  
 And basically, since I've been down here, I've discovered you and all kinds of cool information. What I was doing this morning, I was trying to track down where they might have taken this thing in Austin. And as I was saying earlier, I was combing the university, and I, as the university ended up, I got snubbed at the ARC building. So I got on the phone with the Department of Health. I thought they might possibly take it to the State Department of Health. This is the Texas Capitol,
 
 [02:38:21] Art Bell:  
 Right?
 
-[02:38:22] Caller 64 (JJ):  
+[02:38:22] Caller 63 (JJ):  
 So they've got like the labs for where they take rabid dogs that are found, that test and experiment on, or whatever they need to do. I figured that would be possibly where they would have taken this. And I called up the lab and spoke with somebody in the lab, and it was kind of an odd phone call, but I don't think that it was there either. They ended up, you know, denying any knowledge of it. They got as much information as I had to give them, just from the report I got from your show last night.
 
 [02:38:56] Art Bell:  
 Mm-hmm.
 
-[02:38:58] Caller 64 (JJ):  
+[02:38:58] Caller 63 (JJ):  
 And I was referred to the Southern Texas Parks and Wildlife Services, and that kind of made some sense too. But that wasn't located in Austin; that was located in San Antonio. If you know, if that was the department that had it, why would they have brought it from San Antonio to Austin? So, I'm pretty sure that if it came to Austin, it went to one of the two places that I was checking out today.
 
 [02:39:22] Art Bell:  
 You know, one thing you can't be sure of.
 
-[02:39:24] Caller 64 (JJ):  
+[02:39:24] Caller 63 (JJ):  
 What's that?
 
 [02:39:25] Art Bell:  
 That it's dead.
 
-[02:39:27] Caller 64 (JJ):  
+[02:39:27] Caller 63 (JJ):  
 Well, I don't think that thought has crossed my mind either.
 
 [02:39:31] Art Bell:  
 Well, there you are. I mean, the Austin streets tonight. Well, I tell you, I'd want to be with a friend.
 
-[02:39:38] Caller 64 (JJ):  
+[02:39:38] Caller 63 (JJ):  
 Well, you know, and you know that brings up something very, very cool that I would really like to share on your show. One last thing. I've noticed people's response to this. I've been noticing like people that I have personally told this news to, and it's like the fear is just... you can see it and you can cut it with a knife, you know. And it's coming out in...
 
 [02:40:02] Art Bell:  
 So Austin is not the same kind of place tonight?
 
-[02:40:05] Caller 64 (JJ):  
+[02:40:05] Caller 63 (JJ):  
 No, no, I don't think so. But the fear is like...
 
 [02:40:09] Art Bell:  
 I mean, I can close my eyes and I can like see this thing on a table, you know, to be dissected or examined.
 
-[02:40:15] Caller 64 (JJ):  
+[02:40:15] Caller 63 (JJ):  
 Uh huh.
 
 [02:40:16] Art Bell:  
 And then, like, about this time in the morning, because that's when these kinds of things happen.
 
-[02:40:21] Caller 64 (JJ):  
+[02:40:21] Caller 63 (JJ):  
 Exactly.
 
 [02:40:22] Art Bell:  
 If you close your eyes, you can see the scaly back on it. You can see it beginning to twitch. You know, one of the eyes beginning. And you can take it from there. I listen. I've got to run.
 
-[02:40:33] Caller 64 (JJ):  
+[02:40:33] Caller 63 (JJ):  
 Okay, thanks.
 
 [02:40:34] Art Bell:  
 Thank you very much for the call. By the way, I'm in my own... I'm on my own website right now, and I'm in one of... I'm in something called the Sneaker Chat Room, if anybody wants to come in. The Sneaker Chat Room. It's on my website, `www.artbell.com`. First time I've ever been in this particular chat room, the Sneaker Chat Room. First-time caller line, you're on the air. Hi.
 
-[02:41:08] Caller 65 (Craig):  
+[02:41:08] Caller 64 (Craig):  
 Hello, Art.
 
 [02:41:09] Art Bell:  
 Hello there.
 
-[02:41:10] Caller 65 (Craig):  
+[02:41:10] Caller 64 (Craig):  
 Yes, this is Craig from Syracuse, New York.
 
 [02:41:13] Art Bell:  
 Hello, Craig.
 
-[02:41:14] Caller 65 (Craig):  
+[02:41:14] Caller 64 (Craig):  
 Yes, if I were a dictator, what I would do first off, I would use HAARP to manipulate and control all the people in the world.
 
 [02:41:27] Art Bell:  
 What makes you think that our elected dictators, I mean representatives, are not already doing that now?
 
-[02:41:35] Caller 65 (Craig):  
+[02:41:35] Caller 64 (Craig):  
 They may be, but if I were to do it...
 
 [02:41:38] Art Bell:  
 Yes.
 
-[02:41:38] Caller 65 (Craig):  
+[02:41:38] Caller 64 (Craig):  
 I would eliminate the cash and cause everyone to receive a computerized implant in their hand...
 
 [02:41:48] Art Bell:  
 Cool.
 
-[02:41:48] Caller 65 (Craig):  
+[02:41:48] Caller 64 (Craig):  
 In their forehead...
 
 [02:41:49] Art Bell:  
 Cool.
 
-[02:41:49] Caller 65 (Craig):  
+[02:41:49] Caller 64 (Craig):  
 And then...
 
 [02:41:51] Art Bell:  
 We know who you are.
 
-[02:41:52] Caller 65 (Craig):  
+[02:41:52] Caller 64 (Craig):  
 I would move into the temple...
 
 [02:41:54] Art Bell:  
 We have your number. We know you by your number.
 
-[02:41:58] Caller 65 (Craig):  
+[02:41:58] Caller 64 (Craig):  
 I would then move into the temple in Jerusalem and proclaim myself God and start killing off Christians.
 
 [02:42:07] Art Bell:  
 It really is you, isn't it?
 
-[02:42:11] Caller 65 (Craig):  
+[02:42:11] Caller 64 (Craig):  
 He's coming.
 
 [02:42:13] Art Bell:  
 Yeah.
 
-[02:42:14] Caller 65 (Craig):  
+[02:42:14] Caller 64 (Craig):  
 Beware.
 
 [02:42:15] Art Bell:  
 All right, thank you. It was him. From Ser... So now we know where he is. Syracuse, New York. Syracuse, New York. That's where he is. And you could tell he was on the move, probably using cellular. West of the Rockies, you're on the air. Hello.
 
-[02:42:35] Caller 66:  
+[02:42:35] Caller 65:  
 Yes, Art?
 
 [02:42:36] Art Bell:  
 Yes.
 
-[02:42:37] Caller 66:  
+[02:42:37] Caller 65:  
 Yes.
 
 [02:42:37] Art Bell:  
 Extinguish your radio for me, please.
 
-[02:42:40] Caller 66:  
+[02:42:40] Caller 65:  
 Okay. Hold on.
 
 [02:42:43] Art Bell:  
 Holding.
 
-[02:42:43] Caller 66:  
+[02:42:43] Caller 65:  
 Okay, I'm calling from Mexicali, Mexico.
 
 [02:42:44] Art Bell:  
 All right.
 
-[02:42:45] Caller 66:  
+[02:42:45] Caller 65:  
 Yeah, I was trying to get to your show about a year. I couldn't get on the line, so I just wanted to congratulate you about your show. Tell you everybody here in Mexicali hears your show.
 
 [02:42:58] Art Bell:  
 Well, it's nice. I know that you guys listen down there, but it's a problem because I know it's hard to call.
 
-[02:43:03] Caller 66:  
+[02:43:03] Caller 65:  
 Yeah, it's hard to call, and also the... we get the Las Vegas station here down here.
 
 [02:43:10] Art Bell:  
 Oh.
 
-[02:43:11] Caller 66:  
+[02:43:11] Caller 65:  
 And you can't hear it very well, so you gotta have like a real good radio.
 
 [02:43:17] Art Bell:  
 A good radio.
 
-[02:43:18] Caller 66:  
+[02:43:18] Caller 65:  
 Yeah, to have... to get your show. So, well...
 
 [02:43:22] Art Bell:  
 There might be. You know what you might try in Mexicali?
 
-[02:43:26] Caller 66:  
+[02:43:26] Caller 65:  
 Yes.
 
 [02:43:27] Art Bell:  
 760, I would think, would come in very well from San Diego. 50,000 watts from San Diego.
 
-[02:43:34] Caller 66:  
+[02:43:34] Caller 65:  
 Oh, I try that because I used to live in San Diego.
 
 [02:43:37] Art Bell:  
 Yep.
 
-[02:43:37] Caller 66:  
+[02:43:37] Caller 65:  
 And when I came down here, so it doesn't work.
 
 [02:43:42] Art Bell:  
 Might have a local interference.
 
-[02:43:44] Caller 66:  
+[02:43:44] Caller 65:  
 Yeah. Well, keep up the good work.
 
 [02:43:47] Art Bell:  
 All right. Thank you, my friend. That's Mexico. Yeah, you can hear us pretty much all over Mexico, but it's very hard to call from Mexico. It really is. It's very hard. I think that Mexico should be added to the international line. And I, by the way, I never give out the number. What's the matter with me? If you're out there internationally, internationally, let me give you the number. Here's how you would call us. You dial... Well, you call the AT&T operator, or you get the country code of the AT&T USA Direct country code, and then dial 800-893-0903. Try right now. It's free from anywhere in the world. Anywhere, Europe, Asia, South America, Greenland, anywhere. It's free, free, free, free, free. Get the AT&T operator on the line and have her call 800-893-0903, and I'll try and watch that line. First-time caller line on the air. Hi.
 
-[02:45:09] Caller 67:  
+[02:45:09] Caller 66:  
 Hey, Art?
 
 [02:45:10] Art Bell:  
 Yes, hello.
 
-[02:45:11] Caller 67:  
+[02:45:11] Caller 66:  
 Yes, sir. I'm calling from Minneapolis.
 
 [02:45:13] Art Bell:  
 All right.
 
-[02:45:14] Caller 67:  
+[02:45:14] Caller 66:  
 I'd like to answer your question, as a dictator?
 
 [02:45:18] Art Bell:  
 Yes.
 
-[02:45:19] Caller 67:  
+[02:45:19] Caller 66:  
 If you know the origin of the word dictator.
 
 [02:45:22] Art Bell:  
 Um, not exactly.
 
-[02:45:26] Caller 67:  
+[02:45:26] Caller 66:  
 I was-
 
 [02:45:26] Unknown Speaker 3 (recording):  
 Do the wild thing. It's 702-727-1295.
 
-[02:45:32] Caller 67:  
+[02:45:32] Caller 66:  
 Here.
 
 [02:45:32] Art Bell:  
 Yeah. Well, no, thank you. See, I've heard that before. You know, he was just calling up to say something foul, and it didn't get on the air, and you wasted your call. Plus, you're a jerk. And now I know your voice. So it's too bad. People like that. Wild card line, you're on the air. Hi.
 
-[02:45:56] Caller 68 (Christine):  
+[02:45:56] Caller 67 (Christine):  
 Hi. Good morning, Art.
 
 [02:45:58] Art Bell:  
 Good morning to you.
 
-[02:45:59] Caller 68 (Christine):  
+[02:45:59] Caller 67 (Christine):  
 This is Christine from Honolulu.
 
 [02:46:01] Art Bell:  
 Hi, Christine.
 
-[02:46:03] Caller 68 (Christine):  
+[02:46:03] Caller 67 (Christine):  
 I'm on Oahu, and it's been a little windy here, but not like the Big Island.
 
 [02:46:08] Art Bell:  
 Pretty weird news out of the Big Island, huh?
 
-[02:46:11] Caller 68 (Christine):  
+[02:46:11] Caller 67 (Christine):  
 Yes, I've had lots of raking to do, though, with all the branches and tree limbs that've blown in the backyard. Can I do a dictator thing on this line?
 
 [02:46:22] Art Bell:  
 Yes, you may. If you were a dictator from beautiful Oahu, what would you do?
 
-[02:46:29] Caller 68 (Christine):  
+[02:46:29] Caller 67 (Christine):  
 Art, if I were a dictator, I would make some wage changes. I would give teachers more money, and have athletes and actors and nurses and ambulance drivers earn what teachers earn, actually more than that because
 
 [02:46:49] Art Bell:  
 Mm-hmm.
 
-[02:46:50] Caller 68 (Christine):  
+[02:46:50] Caller 67 (Christine):  
 There's probably...
 
 [02:46:51] Art Bell:  
 How much would you... Well, how much would you pay them?
 
-[02:46:54] Caller 68 (Christine):  
+[02:46:54] Caller 67 (Christine):  
 Much less, but enough where they could protect themselves from crazy fans.
 
 [02:47:01] Art Bell:  
 Right.
 
-[02:47:02] Caller 68 (Christine):  
+[02:47:02] Caller 67 (Christine):  
 And I would go back to the chain gang in every state, and I would enforce a marriage test. You have to take a test to get married, pass or fail.
 
 [02:47:15] Art Bell:  
 What would... Give me an example of what kind of test. What would be in the test?
 
-[02:47:21] Caller 68 (Christine):  
+[02:47:21] Caller 67 (Christine):  
 I think you'd have to maybe know the person for a certain amount of time.
 
 [02:47:26] Art Bell:  
 Well, now that's... No, that's a requirement. That's not a test. I mean, you're talking about a test for marriage here.
 
-[02:47:31] Caller 68 (Christine):  
+[02:47:31] Caller 67 (Christine):  
 A test.
 
 [02:47:32] Art Bell:  
 Yeah.
 
-[02:47:33] Caller 68 (Christine):  
+[02:47:33] Caller 67 (Christine):  
 I'd have to think on that some more.
 
 [02:47:36] Art Bell:  
 Well, there'd be probably something about toilet seats.
 
-[02:47:38] Caller 68 (Christine):  
+[02:47:38] Caller 67 (Christine):  
 Right?
 
 [02:47:40] Art Bell:  
 Toothbrushes.
 
-[02:47:44] Caller 68 (Christine):  
+[02:47:44] Caller 67 (Christine):  
 A couple things bother me, such as like stoplights and turning signals. I would enforce those. I think a person should get a couple warnings and possibly lose their driving privilege if they... People, I feel, do not respect stop signs.
 
 [02:48:01] Art Bell:  
 It's true, and it's got to stop.
 
-[02:48:04] Caller 68 (Christine):  
+[02:48:04] Caller 67 (Christine):  
 And I would give Art Bell a raise. I don't know how that works.
 
 [02:48:10] Art Bell:  
 All right, all right.
 
-[02:48:12] Caller 68 (Christine):  
+[02:48:12] Caller 67 (Christine):  
 Don't know how that works.
 
 [02:48:13] Art Bell:  
 Well, we'll make you a dictator. That was all you needed to say right there. Now there's a pretty good project for somebody out there to come up with a marriage test. You'd probably have to have one for men and one for women, and depending on your score, you'd be allowed to get married or not. Boy, there's a lot of people in the sneaker room all of a sudden. Really, something else. So you know, if you're out there and on the net right now, pop over to my website `www.artbell.com` and come into the sneaker room, and you will find me in there. Not saying a lot because I'm on the air, but I'm watching what people are saying. Okay, to my international line, you're on the air. Good morning.
 
-[02:49:06] Caller 69:  
+[02:49:06] Caller 68:  
 Good morning. I'm calling from Fritid Fuggy Edmonton, Edmonton, Alberta, Canada.
 
 [02:49:12] Art Bell:  
 Yes, sir.
 
-[02:49:13] Caller 69:  
+[02:49:13] Caller 68:  
 Ah well, I have three things I'd like to talk about. I think generally Canadians are too laid back to be dictators, but there's a secret plan in that, though.
 
 [02:49:23] Art Bell:  
 Well,
 
-[02:49:24] Caller 69:  
+[02:49:24] Caller 68:  
 You don't know, but JC told you all about it, and that's one thing I you know, if I were dictator, I'd clone JC. One in each one. One of your cities.
 
 [02:49:34] Art Bell:  
 Really, that is a insidious, insidious plan.
 
-[02:49:40] Caller 69:  
+[02:49:40] Caller 68:  
 And you know, you should have asked Mel if he ever shoved the '52 Chevy down that hole of his.
 
 [02:49:46] Art Bell:  
 I know. I've had a lot of faxes about that.
 
-[02:49:48] Caller 69:  
+[02:49:48] Caller 68:  
 But one thing I've been thinking about is that movie Asteroid. I was actually disappointed throughout. After about first 10 minutes of the show.
 
 [02:49:57] Art Bell:  
 Oh, the first part of it was great.
 
-[02:49:59] Caller 69:  
+[02:49:59] Caller 68:  
 They really rushed into it, and I thought, "Where are they going? Where are they? They're making this happen too fast."
 
 [02:50:04] Art Bell:  
 I thought the same thing, and the second half was such a crushing disappointment. I got to where I hated that kid, that stupid little kid. His grandfather falls into the pit, right? And so what does he do? He heads straight to Ground Zero, so that by the very end of the movie, he's hanging by his little hands, ready to fall into the very center of Ground Zero and burn to a crisp. And if I'd been there, I swear I'd have stepped on his hands.
 
-[02:50:33] Caller 69:  
+[02:50:33] Caller 68:  
 Well, what I was disappointed with is that I thought they had an opportunity, rather than making a soap opera out of it, to make it into a ah I like a somewhat of a nuclear devastation film. I've seen the movie
 
 [02:50:50] Art Bell:  
 Yes.
 
-[02:50:51] Caller 69:  
+[02:50:51] Caller 68:  
 called Threads. Have you ever seen that?
 
 [02:50:53] Art Bell:  
 Oh, that look, you can't sit down and watch that very frequently, or you, you know-
 
-[02:50:57] Caller 69:  
+[02:50:57] Caller 68:  
 Oh, no, no, no, no, no, no, no, no.
 
 [02:50:58] Art Bell:  
 That's a very serious movie.
 
-[02:50:59] Caller 69:  
+[02:50:59] Caller 68:  
 Don't have any sharp objects around, I'll tell you.
 
 [02:51:00] Art Bell:  
 That's right.
 
-[02:51:01] Caller 69:  
+[02:51:01] Caller 68:  
 No, I thought it was going to really be based on here's an asteroid smashing into Earth and completely wiping out the planet, except for remnants of civilizations and how people regrouped, got together, and they could have done that really, really well.
 
 [02:51:19] Art Bell:  
 I could not agree with you more, sir. Thank you for the call. That's Edmonton, Alberta, on the international line. Somehow, even though we didn't include Canada in the international line, they missed Alberta. I don't know how that happened, but people in Alberta are able to get through on the international line. But he's right. He's really right about that movie. My gosh, I was angry about that movie. The first part was so good, and the second part with the kid-how could they have done that? I understand that you need the human element, but as the caller just said, it could have been done so much better. Most of civilization would have been gone, as the caller said, but a remnant which would have pulled itself up by its bootstraps and begun anew, or even have all of civilization wiped out-you know-and we'd be nothing but future fossil fuel or something. Anything but the little kid wandering toward the center of the pit. I just couldn't believe it that they would do that. Wildcard line, you're on the air. Hi. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.
 
-[02:52:35] Caller 70 (Steve):  
+[02:52:35] Caller 69 (Steve):  
 Hi, Art. Steve from South Dakota.
 
 [02:52:37] Art Bell:  
 Hey, Steve.
 
-[02:52:37] Caller 70 (Steve):  
+[02:52:37] Caller 69 (Steve):  
 Haven't talked to you for a while.
 
 [02:52:38] Art Bell:  
 Yeah, it's been a while.
 
-[02:52:39] Caller 70 (Steve):  
+[02:52:39] Caller 69 (Steve):  
 Did you get my fax the other night that I sent you on the Mars face?
 
 [02:52:45] Art Bell:  
 Mmm. I don't remember it.
 
-[02:52:47] Caller 70 (Steve):  
+[02:52:47] Caller 69 (Steve):  
 I sent you a page from the recent issue of Astronomy Magazine.
 
 [02:52:51] Art Bell:  
 Mm-hmm.
 
-[02:52:53] Caller 70 (Steve):  
+[02:52:53] Caller 69 (Steve):  
 And it says that you know NASA will post on Surveyor's website as soon as the pictures are received from Mars, so that everybody can see what the face looks like.
 
 [02:53:06] Art Bell:  
 Well, I don't believe it.
 
-[02:53:08] Caller 70 (Steve):  
+[02:53:08] Caller 69 (Steve):  
 I don't know if they'll do that or not.
 
 [02:53:10] Art Bell:  
 Well, I just plain don't believe it. I don't believe it. I mean, we already know there are contractual things where they've got the photographs for so long before they have to release them. All right.
 
-[02:53:20] Caller 70 (Steve):  
+[02:53:20] Caller 69 (Steve):  
 Well, that's what they stated here in the magazine. And by the way, the high-resolution, you know, the high-resolution shots are expected to show details as small as 10 feet across, which are, which is supposed to be 10 times better than the best Viking images that were taken in the mid-'70s.
 
 [02:53:38] Art Bell:  
 Well, that ought to be good enough to see plaque on the teeth.
 
-[02:53:40] Caller 70 (Steve):  
+[02:53:40] Caller 69 (Steve):  
 Exactly. Thank you, Art.
 
 [02:53:42] Art Bell:  
 Ah, you're welcome. See you later. Wildcard line, you're on the air. Hi.
 
-[02:53:46] Caller 71:  
+[02:53:46] Caller 70:  
 KQMS, Redding, California.
 
 [02:53:47] Art Bell:  
 Well, there you are.
 
-[02:53:49] Caller 71:  
+[02:53:49] Caller 70:  
 There I am.
 
 [02:53:49] Art Bell:  
 You know, I have people that are begging me, begging me to put them in touch with you.
 
-[02:53:57] Caller 71:  
+[02:53:57] Caller 70:  
 Why?
 
 [02:53:59] Art Bell:  
 I don't know. I think they're fantasizing about your voice. In fact, well, I don't think that. I know that because that's what they write.
 
-[02:54:05] Caller 71:  
+[02:54:05] Caller 70:  
 Well, well, well. Hey, you know what?
 
 [02:54:08] Art Bell:  
 What?
 
-[02:54:08] Caller 71:  
+[02:54:08] Caller 70:  
 You're my favorite alien.
 
 [02:54:11] Art Bell:  
 Thank you.
 
-[02:54:11] Caller 71:  
+[02:54:11] Caller 70:  
 That's why I say that because I want you to know that I don't think you're dead. I don't even think you're lukewarm. So, hey, you know how when you feed your fish, and you go over and like you tap on the
 
 [02:54:24] Art Bell:  
 I don't have any fish. I'm not-
 
-[02:54:26] Caller 71:  
+[02:54:26] Caller 70:  
 Well, me neither.
 
 [02:54:26] Art Bell:  
 I'm not a fish kind of person. I but I did. I'll tell you. I saw the funniest cartoon I've ever seen in my whole life the other day.
 
-[02:54:33] Caller 71:  
+[02:54:33] Caller 70:  
 Huh.
 
 [02:54:33] Art Bell:  
 And you know what it showed?
 
-[02:54:34] Caller 71:  
+[02:54:34] Caller 70:  
 What?
 
 [02:54:35] Art Bell:  
 It was just a scene of a living room, and it showed a little fish bowl, with a single piranha in the fish bowl.
 
-[02:54:44] Caller 71:  
+[02:54:44] Caller 70:  
 Mm-hmm.
 
 [02:54:45] Art Bell:  
 And then sitting in the background, there was this cat, and both of his front legs were in splints.
 
-[02:54:52] Caller 71:  
+[02:54:52] Caller 70:  
 That is funny.
 
-[02:54:54] Caller 71:  
+[02:54:54] Caller 70:  
 That's very funny. So the Antichrist drives a semi.
 
 [02:54:59] Art Bell:  
 Ah, was he? He didn't say he was driving a semi, did he?
 
-[02:55:02] Caller 71:  
+[02:55:02] Caller 70:  
 Well, he sounded like one.
 
 [02:55:03] Art Bell:  
 Well, he was-he was definitely on cellular, but it makes sense that the Antichrist would use a cellular phone. To me, anyway.
 
-[02:55:11] Caller 71:  
+[02:55:11] Caller 70:  
 Yeah, you know, I hate to admit this, but I was thinking about your lips the other day.
 
 [02:55:15] Art Bell:  
 Well, I have a not fully healed lip.
 
-[02:55:20] Caller 71:  
+[02:55:20] Caller 70:  
 Oh God, it's hard not to laugh. But you know, I was thinking-I was praying. Gosh, I hope it glues back. And I-wouldn't it be?
 
 [02:55:25] Art Bell:  
 I'm not sure about lips. I'm really not. That's what worried me. I-most other things, you know, heal and regrow, but I'm not sure about lips.
 
-[02:55:35] Caller 71:  
+[02:55:35] Caller 70:  
 I don't know, but I was imagining how funny it would be if our body parts did grow back when they got chopped off. You know, we'd have like little teeny tiny baby arms hanging out.
 
 [02:55:45] Art Bell:  
 Like little lizards.
 
-[02:55:46] Caller 71:  
+[02:55:46] Caller 70:  
 Yeah, or we'd have a little baby head if our head got chopped off, on top of an adult body.
 
 [02:55:51] Art Bell:  
 And it would take a while for it to grow back to adult size.
 
-[02:55:54] Caller 71:  
+[02:55:54] Caller 70:  
 God, that would look horrible. What a life.
 
 [02:55:58] Art Bell:  
 Yeah, what a pinhead. I mean, imagine the little teeny brain that the little teeny head would have.
 
-[02:56:04] Caller 71:  
+[02:56:04] Caller 70:  
 It would look like a cabbage or something on there.
 
 [02:56:06] Art Bell:  
 Okay.
 
-[02:56:07] Caller 71:  
+[02:56:07] Caller 70:  
 You know what? I hate to admit this, but I snore.
 
 [02:56:11] Art Bell:  
 You do.
 
-[02:56:12] Caller 71:  
+[02:56:12] Caller 70:  
 Isn't that awful? But
 
 [02:56:13] Art Bell:  
 It is because it's hard to imagine when one listens to your voice. In fact, you're probably really ruining a lot of fantasies out there.
 
-[02:56:21] Caller 71:  
+[02:56:21] Caller 70:  
 I know, but this is very interesting. I can be awake and asleep at the same time because you know what? I wake up and I hear myself snore, and I go, Oh my god, listen to that! Listen to you snore.
 
 [02:56:32] Art Bell:  
 That is horrible.
 
-[02:56:33] Caller 71:  
+[02:56:33] Caller 70:  
 It is so weird.
 
 [02:56:33] Art Bell:  
 Isn't it? Isn't it-
 
-[02:56:34] Caller 71:  
+[02:56:34] Caller 70:  
 Yeah.
 
 [02:56:34] Art Bell:  
 To wake yourself up?
 
-[02:56:35] Caller 71:  
+[02:56:35] Caller 70:  
 I can't wake up. I'm like, wake up, stupid! Like you can't stand this. You know, if anybody hears you, you'll be so embarrassed.
 
 [02:56:40] Art Bell:  
 Listen, what's left of my lips has got to take a break here.
 
-[02:56:43] Caller 71:  
+[02:56:43] Caller 70:  
 Okay.
 
 [02:56:44] Art Bell:  
 All right.
 
-[02:56:44] Caller 71:  
+[02:56:44] Caller 70:  
 Love you.
 
 [02:56:45] Art Bell:  
@@ -3657,31 +3651,31 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. 
 [02:58:52] Art Bell:  
 None other. Glad to be here in this all night slot. Wouldn't want be anywhere else. Wouldn't know how to be anywhere else actually. I've turned into a bat. All right, look out! Here we go again. Open lines through the end of the program. West of the Rockies, you're on the air. Hi.
 
-[02:59:08] Caller 72 (Matt):  
+[02:59:08] Caller 71 (Matt):  
 Hey, Art. How's it going?
 
 [02:59:11] Art Bell:  
 All right.
 
-[02:59:12] Caller 72 (Matt):  
+[02:59:12] Caller 71 (Matt):  
 Is Matt from Idaho Falls?
 
 [02:59:13] Art Bell:  
 Yes, sir.
 
-[02:59:14] Caller 72 (Matt):  
+[02:59:14] Caller 71 (Matt):  
 Hey, if I was a dictator,
 
 [02:59:16] Art Bell:  
 Yes,
 
-[02:59:17] Caller 72 (Matt):  
+[02:59:17] Caller 71 (Matt):  
 I would make Miss Idaho Supreme Queen dictator. Then I would clone her.
 
 [02:59:23] Art Bell:  
 You mean Linda Moulton Howe?
 
-[02:59:26] Caller 72 (Matt):  
+[02:59:26] Caller 71 (Matt):  
 No, the new, the new one.
 
 [02:59:29] Art Bell:  
@@ -3689,181 +3683,181 @@ Oh, the new one.
 
 Did you know that Linda Moulton Howe was Miss Idaho?
 
-[02:59:33] Caller 72 (Matt):  
+[02:59:33] Caller 71 (Matt):  
 I didn't know that.
 
 [02:59:34] Art Bell:  
 She was. I I didn't know it either. I've known her all these years, and two weeks ago I found out she was Miss Idaho once.
 
-[02:59:41] Caller 72 (Matt):  
+[02:59:41] Caller 71 (Matt):  
 I did not know that.
 
 [02:59:42] Art Bell:  
 And I'm pressuring her to send a photograph of when she was Miss Idaho, and she's stalling. She's stalling. Yeah, that's right. So everybody should fax Linda Moulton Howe at area code 215-491-9842,
 
-[03:00:04] Caller 72 (Matt):  
+[03:00:04] Caller 71 (Matt):  
 All right.
 
 [03:00:04] Art Bell:  
 And tell her to turn that photograph over.
 
-[03:00:07] Caller 72 (Matt):  
+[03:00:07] Caller 71 (Matt):  
 Well, have you seen the new Miss Idaho?
 
 [03:00:10] Art Bell:  
 Ah, no, but I would like to.
 
-[03:00:12] Caller 72 (Matt):  
+[03:00:12] Caller 71 (Matt):  
 Ooh, man! Well, she won first runner-up in the Miss USA pageant.
 
 [03:00:14] Art Bell:  
 Really?
 
-[03:00:15] Caller 72 (Matt):  
+[03:00:15] Caller 71 (Matt):  
 Last month, that we're all really happy for her. She is one beautiful lady and just really nice. Just a wonderful person.
 
 [03:00:25] Art Bell:  
 Well, I am an appreciator of the female species.
 
-[03:00:29] Caller 72 (Matt):  
+[03:00:29] Caller 71 (Matt):  
 Yeah, might have to see if I could get a photo for you.
 
 [03:00:33] Art Bell:  
 Okey-dokey.
 
-[03:00:34] Caller 72 (Matt):  
+[03:00:34] Caller 71 (Matt):  
 But no, I guess what somebody supposedly called a choopy.
 
 [03:00:40] Art Bell:  
 Well, yes. Now all I know, and there's somebody in the chat room, you know, trying to tell me that it's a hoax, and he, of course, hasn't seen the video. I haven't seen it yet either, so I don't know how he can conclude it's a hoax. The word we have is that a television station got a video of it, and that video is on the way to me, thanks to a very good reporter. And we'll pull a still and take a look and see what we think.
 
-[03:01:05] Caller 72 (Matt):  
+[03:01:05] Caller 71 (Matt):  
 Wow. Well, that'd be cool.
 
 [03:01:08] Art Bell:  
 Well, maybe. Maybe it's in Austin, waking up as we speak, ready to prowl the streets. All right, thank you very much for the call. And eat Austonians. Could you call people from Austin, Austonians? Probably not. East of the Rockies, you're on the air. Good morning.
 
-[03:01:31] Caller 73 (Chris):  
+[03:01:31] Caller 72 (Chris):  
 Hi, this is Chris in Minnesota.
 
 [03:01:33] Art Bell:  
 Hi, Chris.
 
-[03:01:34] Caller 73 (Chris):  
+[03:01:34] Caller 72 (Chris):  
 Was that actually J.C. that I heard on the line there?
 
 [03:01:37] Art Bell:  
 No.
 
-[03:01:38] Caller 73 (Chris):  
+[03:01:38] Caller 72 (Chris):  
 That wasn't him, really?
 
 [03:01:39] Art Bell:  
 No, not to my knowledge. J.C. is very distinctive. You'll know when he's on.
 
-[03:01:43] Caller 73 (Chris):  
+[03:01:43] Caller 72 (Chris):  
 Oh, okay. That's who I thought you were talking about. Quick question for you, right?
 
 [03:01:47] Art Bell:  
 Yeah.
 
-[03:01:47] Caller 73 (Chris):  
+[03:01:47] Caller 72 (Chris):  
 Do you believe... When are you going to be doing another program on OBEs?
 
 [03:01:53] Art Bell:  
 I don't know. When the mood strikes, I guess.
 
-[03:01:57] Caller 73 (Chris):  
+[03:01:57] Caller 72 (Chris):  
 Okay. I had an experience that I thought maybe was an OBE. I was able actually to tell when my... the actual date that my wife got pregnant. And...
 
 [03:02:06] Art Bell:  
 Well, actually, you can probably usually sense that when you're in your body. Even though you're having at the moment a surreal experience of some sort.
 
-[03:02:16] Caller 73 (Chris):  
+[03:02:16] Caller 72 (Chris):  
 Oh, okay. Do you have any way that I can find more information on it?
 
 [03:02:21] Art Bell:  
 None whatsoever. None whatsoever.
 
-[03:02:23] Caller 73 (Chris):  
+[03:02:23] Caller 72 (Chris):  
 Yeah, I wasn't sure whether there was a publication or some sort of thing.
 
 [03:02:30] Art Bell:  
 Let me say this about that. I too think that I know the precise instant, and I mean instant, that my son was conceived. I've always thought I knew that. Any of the rest of you have that experience? Talking to parents now. I mean, you just know. It's one of those things that you know. It's like this article from the scientists about intuition. It's in the Washington Post today. If you can probably browse their website and find it, it's about intuition. Scientists actually are beginning to study intuition now, and the article is funny. The title is something like "Scientists Have Hunch Intuitions for Real" or something like that. West of the Rockies, you're on the air. Hello, hello, goodbye. East of the Rockies, you're on the air.
 
-[03:03:27] Caller 74:  
+[03:03:27] Caller 73:  
 Hi.
 
 [03:03:28] Art Bell:  
 Hi.
 
-[03:03:28] Caller 74:  
+[03:03:28] Caller 73:  
 Actually, I'm east of the Rockies.
 
 [03:03:30] Art Bell:  
 Actually, yes, you are. Where are you?
 
-[03:03:34] Caller 74:  
+[03:03:34] Caller 73:  
 I'm in Austin, Texas. And there's one thing I forgot to ask earlier.
 
 [03:03:37] Art Bell:  
 Oh no, you're not allowed to call back. That's absolutely against... The one way you can lose all rights to call this program is to call twice in one night. Don't ever do that. Never, never, never, never. Wild card line, you're on the air. Hi.
 
-[03:03:51] Caller 75:  
+[03:03:51] Caller 74:  
 Oh.
 
 [03:03:52] Art Bell:  
 No, would have been first-time caller line. You're on the air.
 
-[03:03:55] Caller 76:  
+[03:03:55] Caller 75:  
 Hi, if I was dictator.
 
 [03:03:58] Art Bell:  
 Yes.
 
-[03:03:59] Caller 76:  
+[03:03:59] Caller 75:  
 I think I would take Dick Marcinko's book, The Road Rogue Warrior. I take him putting back in charge of SEAL Team Six.
 
 [03:04:08] Art Bell:  
 Really.
 
-[03:04:08] Caller 76:  
+[03:04:08] Caller 75:  
 Came over and have him eliminate Saddam Hussein there with extreme prejudice, and I put his head on display at the state capital.
 
 [03:04:18] Art Bell:  
 Really.
 
-[03:04:18] Caller 76:  
+[03:04:18] Caller 75:  
 Yes, sir. I think I would.
 
 [03:04:21] Art Bell:  
 Well, that's easy to say from a cell phone in a vehicle.
 
-[03:04:24] Caller 76:  
+[03:04:24] Caller 75:  
 Well, you know that's you know that's that's true, but.
 
 [03:04:29] Art Bell:  
 All right, sir.
 
-[03:04:29] Caller 76:  
+[03:04:29] Caller 75:  
 Of course, I could do it myself.
 
 [03:04:31] Art Bell:  
 Ah, okay.
 
-[03:04:31] Caller 76:  
+[03:04:31] Caller 75:  
 There would well, I'll amend that. I'll just have a have a take me over there, and I guess I could do it. I don't know.
 
 [03:04:38] Art Bell:  
 All right. I see.
 
-[03:04:39] Caller 76:  
+[03:04:39] Caller 75:  
 If you're a finger eye for an eye, that'd be just the start, though. I didn't think we'd close the American borders to all these illegal immigrants, and we start cracking down. And
 
 [03:04:49] Art Bell:  
 Americans are actually given the opportunity to be dictatorial, quite brutal.
 
-[03:04:55] Caller 76:  
+[03:04:55] Caller 75:  
 Yeah, I, I, I just, you know, I think we're just kind of stepping up and stop being Mister Nice Guy and kind of let people know that America, you know, needs to protect our own.
 
 [03:05:06] Art Bell:  
@@ -3872,175 +3866,175 @@ Oh, I, I, I sense that. Yes, thank you. Look, what I'm, what I guess we have pro
 [03:05:47] Art Bell:  
 Hi.
 
-[03:05:48] Caller 77 (Madonna):  
+[03:05:48] Caller 76 (Madonna):  
 Hi, I'm calling from Summit City, California. This is Madonna.
 
 [03:05:52] Art Bell:  
 Madonna, not the Madonna.
 
-[03:05:54] Caller 77 (Madonna):  
+[03:05:54] Caller 76 (Madonna):  
 No, no, no. But I am a nanny. If I were a dictator, I would ban all testing on lab animals, and I would turn the prisons into the lab testing.
 
 [03:06:10] Art Bell:  
 So, what's now being done to lab animals, you would begin doing to prisoners?
 
-[03:06:14] Caller 77 (Madonna):  
+[03:06:14] Caller 76 (Madonna):  
 Yes.
 
 [03:06:17] Art Bell:  
 Well, if it is cruel to do to animals, why would you do it? I mean, some guy who you know was desperate, he needed money for his family, so he knocked over a Seven Eleven, and he's in jail, and you're going to start cutting him up, huh?
 
-[03:06:33] Caller 77 (Madonna):  
+[03:06:33] Caller 76 (Madonna):  
 Well, no, not not to those. I'm talking to child molesters, rapists,
 
 [03:06:38] Art Bell:  
 Murderers,
 
-[03:06:41] Caller 77 (Madonna):  
+[03:06:41] Caller 76 (Madonna):  
 The hardcore,
 
 [03:06:42] Art Bell:  
 Only hardcore,
 
-[03:06:43] Caller 77 (Madonna):  
+[03:06:43] Caller 76 (Madonna):  
 Death row,
 
 [03:06:43] Art Bell:  
 And you would decide that.
 
-[03:06:45] Caller 77 (Madonna):  
+[03:06:45] Caller 76 (Madonna):  
 Yeah.
 
 [03:06:45] Art Bell:  
 Okay.
 
-[03:06:46] Caller 77 (Madonna):  
+[03:06:46] Caller 76 (Madonna):  
 I would.
 
 [03:06:46] Art Bell:  
 All right. I think I've got it. Thank you, Madonna. See, I'm telling you, these women, women are naturally a notch or two or three more cruel than men. This is something I found out doing talk radio over the years. You know, every now and then somebody will commit a horrible crime, and I remember over the years there would be a show where, well, what do you think the punishment ought to be? Inevitably, the women calling in would be far more creative with the cruellest possible punishment and intimate descriptions of how they would disassemble the person. If you follow me, wild card line, you're on the air. Hi.
 
-[03:07:36] Caller 78 (Nick):  
+[03:07:36] Caller 77 (Nick):  
 Hi, Art. This is Nick in Seattle.
 
 [03:07:38] Art Bell:  
 Yes, sir.
 
-[03:07:39] Caller 78 (Nick):  
+[03:07:39] Caller 77 (Nick):  
 I've got a dictator thing for you.
 
 [03:07:41] Art Bell:  
 All right.
 
-[03:07:41] Caller 78 (Nick):  
+[03:07:41] Caller 77 (Nick):  
 And considering what you were saying earlier, I wouldn't change anything except one thing.
 
 [03:07:47] Art Bell:  
 What?
 
-[03:07:47] Caller 78 (Nick):  
+[03:07:47] Caller 77 (Nick):  
 There would be a TV station devoted solely to the MCI girl, 24 hours, day and night.
 
 [03:07:55] Art Bell:  
 Oh, she is so cute, isn't she?
 
-[03:07:58] Caller 78 (Nick):  
+[03:07:58] Caller 77 (Nick):  
 Oh, yeah. Have you seen Mr. Holland's Opus?
 
 [03:08:02] Art Bell:  
 Yes.
 
-[03:08:03] Caller 78 (Nick):  
+[03:08:03] Caller 77 (Nick):  
 Okay.
 
 [03:08:03] Art Bell:  
 Everybody, I got 10,000 emails on that. But she is just... I mean, she is-
 
-[03:08:11] Caller 78 (Nick):  
+[03:08:11] Caller 77 (Nick):  
 Yeah.
 
 [03:08:11] Art Bell:  
 Incredibly cute.
 
-[03:08:12] Caller 78 (Nick):  
+[03:08:12] Caller 77 (Nick):  
 I know. I can't even watch that movie anymore. It hurts too bad.
 
 [03:08:15] Art Bell:  
 Yeah, I do understand.
 
-[03:08:19] Caller 78 (Nick):  
+[03:08:19] Caller 77 (Nick):  
 You should take her on the show.
 
 [03:08:21] Art Bell:  
 I'd love to. I mean, if she'd like to come on the program, I... But I mean, this is radio, and there are a few, a very few times when nothing but television will do.
 
-[03:08:34] Caller 78 (Nick):  
+[03:08:34] Caller 77 (Nick):  
 True.
 
 [03:08:36] Art Bell:  
 That's one of them.
 
-[03:08:38] Caller 78 (Nick):  
+[03:08:38] Caller 77 (Nick):  
 Yeah, I think you've got a point there.
 
 [03:08:39] Art Bell:  
 All right, thank you very much. She really is cute. East of the Rockies, you are on the air. Hi.
 
-[03:08:46] Caller 79 (Tim):  
+[03:08:46] Caller 78 (Tim):  
 Hi, this is Tim from Casper, Wyoming.
 
 [03:08:48] Art Bell:  
 Hi, Tim.
 
-[03:08:50] Caller 79 (Tim):  
+[03:08:50] Caller 78 (Tim):  
 I just wanted to say, if I was a dictator, Tiffani Amber Thiessen would be mine.
 
 [03:08:56] Art Bell:  
 Who?
 
-[03:08:57] Caller 79 (Tim):  
+[03:08:57] Caller 78 (Tim):  
 Tiffani Amber Thiessen.
 
 [03:08:58] Art Bell:  
 Oh yeah, she also is very cute. Yes, she is. That would be, though. I mean, wouldn't you do something larger for society?
 
-[03:09:10] Caller 79 (Tim):  
+[03:09:10] Caller 78 (Tim):  
 Save the world.
 
 [03:09:12] Art Bell:  
 Save the world?
 
-[03:09:13] Caller 79 (Tim):  
+[03:09:13] Caller 78 (Tim):  
 Yeah.
 
 [03:09:13] Art Bell:  
 After Tiffani.
 
-[03:09:14] Caller 79 (Tim):  
+[03:09:14] Caller 78 (Tim):  
 Uh-huh. That would be... come first.
 
 [03:09:17] Art Bell:  
 I think I understand where you're coming from. Thank you very much. Wild card line, you're on the air. Good morning.
 
-[03:09:29] Caller 80 (Bob):  
+[03:09:29] Caller 79 (Bob):  
 Good morning, Art. It's been a long time, Bob in Vegas.
 
 [03:09:31] Art Bell:  
 Hello, Bob in Vegas.
 
-[03:09:32] Caller 80 (Bob):  
+[03:09:32] Caller 79 (Bob):  
 Now we reached the Hall of Fame, Art.
 
 [03:09:34] Art Bell:  
 I'm sorry?
 
-[03:09:35] Caller 80 (Bob):  
+[03:09:35] Caller 79 (Bob):  
 You reached the Hall of Fame because they pronounced you dead. Well, you know, remember Mark Twain, Art? Mark Twain, some paper published that he was dead.
 
 [03:09:45] Art Bell:  
 Oh really?
 
-[03:09:45] Caller 80 (Bob):  
+[03:09:45] Caller 79 (Bob):  
 Yeah, and I remember that. And also in 1978, I remember the John Birch Society. They had a paper out. John Birch Society, a very right-wing outfit. They tried to get my wife to join them. She wouldn't. But they published that she was dead.
 
 My wife was Taylor Caldwell, and of course she called them up and raised the dickens.
@@ -4048,205 +4042,205 @@ My wife was Taylor Caldwell, and of course she called them up and raised the dic
 [03:10:04] Art Bell:  
 Well, at least your wife, Taylor Caldwell, had the opportunity, Bob, to face her, accuser is not the right word, but the author of her memorial announcement, pronouncement. Well, I'm afraid that I've killed the chat room. I guess I guess I just can't do that. I announce that I'm in a chat room, and so many people come into it that apparently the server dies. Something I don't know. It just stops working. Anyway, it was fun while it lasted. I was in the sneaker room on my website, and maybe I could try reconnecting or something. But it's like everything froze up; everything stopped. Yeah. Be darned! I think we killed another server. West of the Rockies, you're on the air. Hello.
 
-[03:11:12] Caller 81:  
+[03:11:12] Caller 80:  
 Yes. Hey, how you doing tonight?
 
 [03:11:14] Art Bell:  
 I'm doing all right, sir.
 
-[03:11:15] Caller 81:  
+[03:11:15] Caller 80:  
 Hey, on this Mel deal.
 
 [03:11:17] Art Bell:  
 Yeah.
 
-[03:11:18] Caller 81:  
+[03:11:18] Caller 80:  
 How do you know that it actually did get a fax from him?
 
 [03:11:24] Art Bell:  
 Well, because I recognized every aspect about the fax header, the return telephone number, and I know for certain that they were faxes from Mel.
 
-[03:11:37] Caller 81:  
+[03:11:37] Caller 80:  
 But couldn't it been the government or whoever was there?
 
 [03:11:40] Art Bell:  
 Oh well, of course, yes, of course. I mean, the whole thing could have been a hoax. I have no way of knowing because I just put them on the air. I do that all the time with all kinds of things. I just, you know, put people on the air. But your first question was, "How do I know it was the same person?"
 
-[03:11:58] Caller 81:  
+[03:11:58] Caller 80:  
 Right.
 
 [03:11:59] Art Bell:  
 I definitely knew that.
 
-[03:12:00] Caller 81:  
+[03:12:00] Caller 80:  
 Oh okay, okay. Second question. I sent you a fax of a newspaper clipping I got out of the Enterprise-Record here in Chico about cattle mutilation and red blood. Did you ever get that?
 
 [03:12:13] Art Bell:  
 I believe I saw it. Yes.
 
-[03:12:15] Caller 81:  
+[03:12:15] Caller 80:  
 Oh okay. Great. That's all I need to know.
 
 [03:12:18] Art Bell:  
 What do you think cattle mutilations are?
 
-[03:12:20] Caller 81:  
+[03:12:20] Caller 80:  
 Well, in this particular instance, it was kind of eerie because the surgically... seemed to be surgically removed on the one half, and in terms of the article, then on the other half of the article, they said, "No, that's just the way it is when, you know, wild things start picking at it."
 
 [03:12:40] Art Bell:  
 Huh.
 
-[03:12:41] Caller 81:  
+[03:12:41] Caller 80:  
 And I thought, well, that's kind of odd because anytime I've had any dead animal out where other animals have been eaten, it's not like it's surgically, you know, cut up.
 
 [03:12:53] Art Bell:  
 What I've heard about these mutilations is that no animals will go near them. No predators, natural predators, will go anywhere near the mutilated animal.
 
-[03:13:07] Caller 81:  
+[03:13:07] Caller 80:  
 And that was true in this case as well.
 
 [03:13:09] Art Bell:  
 Uh huh. It's true in most cases of mutilation, and that's so unnatural... that's... and animals have a good sense about that kind of thing. So I have not ruled out, thank you, the possibility that these mutilations really are something very different. Not all of them. I'm sure there are some that are deeds of sick people, but there's something really, really wrong too. And anyway, first-time caller line, you're on the air. Hi.
 
-[03:13:42] Caller 82 (Shannon):  
+[03:13:42] Caller 81 (Shannon):  
 Hi.
 
 [03:13:43] Art Bell:  
 Well, I can't hear you. I can't hear you.
 
-[03:13:45] Caller 82 (Shannon):  
+[03:13:45] Caller 81 (Shannon):  
 I'm sorry.
 
 [03:13:47] Art Bell:  
 What is your name?
 
-[03:13:48] Caller 82 (Shannon):  
+[03:13:48] Caller 81 (Shannon):  
 Shannon.
 
 [03:13:49] Art Bell:  
 Shannon.
 
-[03:13:50] Caller 82 (Shannon):  
+[03:13:50] Caller 81 (Shannon):  
 Yes.
 
 [03:13:50] Art Bell:  
 Shannon.
 
-[03:13:51] Caller 82 (Shannon):  
+[03:13:51] Caller 81 (Shannon):  
 Yes.
 
 [03:13:52] Art Bell:  
 What is? Well, I can't ask your last name. You're not the Shannon, though.
 
-[03:13:57] Caller 82 (Shannon):  
+[03:13:57] Caller 81 (Shannon):  
 No, I'm a brand-new caller.
 
 [03:13:59] Art Bell:  
 Okay.
 
-[03:14:01] Caller 82 (Shannon):  
+[03:14:01] Caller 81 (Shannon):  
 I'm from Woodland, California.
 
 [03:14:03] Art Bell:  
 You are?
 
-[03:14:04] Caller 82 (Shannon):  
+[03:14:04] Caller 81 (Shannon):  
 Yeah.
 
 [03:14:04] Art Bell:  
 All right.
 
-[03:14:06] Caller 82 (Shannon):  
+[03:14:06] Caller 81 (Shannon):  
 I'm a high school speaker. I wouldn't be a high school speaker. I'm a speaker for the public.
 
 [03:14:12] Art Bell:  
 A speaker for the public. All right, Shannon. Thank you. You're going to have to be a stronger speaker, Shannon, because for some reason, it's like you almost didn't have any audio. Almost no audio, just barely there, Shannon. West of the Rockies, you're on the air.
 
-[03:14:28] Caller 83:  
+[03:14:28] Caller 82:  
 All right. Good evening.
 
 [03:14:29] Art Bell:  
 Hello.
 
-[03:14:30] Caller 83:  
+[03:14:30] Caller 82:  
 Yes, sir. Kind of caught in the crossfire because I was listening to show on delay. I'm an airline pilot, and I'm kind of taken aback because of the Ed Dames show of 30th of January. do you? I don't know. Excuse me, for you caught me completely off guard. I thought I had a lot more time. But in any case, what I'm wondering is, has Ed been on his thirtieth?
 
 [03:15:07] Art Bell:  
 Yes.
 
-[03:15:07] Caller 83:  
+[03:15:07] Caller 82:  
 Oh, he has. When?
 
 [03:15:10] Art Bell:  
 I don't remember the date. It was not that long ago. Why?
 
-[03:15:13] Caller 83:  
+[03:15:13] Caller 82:  
 Oh, okay. Because just having listened, I always thought of myself as rather a logical thinker, being in the business that I'm in, and having listened to that particular program, it did upset me to a point. And I'm just wondering what your take on Ed is, vis-a-vis when he was talking about the guy who did fake alien autopsy. He said this guy was probably P. T. Barnum. Ah, do you feel that way about Ed at all, or do you?
 
 [03:15:58] Art Bell:  
 That you mean that Ed's like P. T. Barnum?
 
-[03:16:00] Caller 83:  
+[03:16:00] Caller 82:  
 Yeah.
 
 [03:16:01] Art Bell:  
 No.
 
-[03:16:03] Caller 83:  
+[03:16:03] Caller 82:  
 You think he's legitimate in his claims?
 
 [03:16:07] Art Bell:  
 I don't know. But I don't think he's like P. T. Barnum.
 
-[03:16:11] Caller 83:  
+[03:16:11] Caller 82:  
 Oh well, I suppose that.
 
 [03:16:14] Art Bell:  
 You know, everybody to their own. This is the kind of thing you listen to and make your own decision about. Like most stuff I do on the air, sir.
 
-[03:16:20] Caller 83:  
+[03:16:20] Caller 82:  
 Oh, okay. That's that makes sense.
 
 [03:16:22] Art Bell:  
 You are you are capable. I mean, as an airline pilot, you make decisions all the time.
 
-[03:16:27] Caller 83:  
+[03:16:27] Caller 82:  
 Quite a few.
 
 [03:16:28] Art Bell:  
 See, so that's the same with my program. When you hear something, you've got to make a decision in your own mind about the way you feel about it. And it was the way I feel about it doesn't matter.
 
-[03:16:39] Caller 83:  
+[03:16:39] Caller 82:  
 Oh no, I was just curious as to your personal view.
 
 [03:16:43] Art Bell:  
 Irrelevant.
 
-[03:16:44] Caller 83:  
+[03:16:44] Caller 82:  
 Irrelevant.
 
 [03:16:45] Art Bell:  
 Absolutely.
 
-[03:16:47] Caller 83:  
+[03:16:47] Caller 82:  
 Well, okay. The very last thing earlier when you were talking about the religious aspect of souls, and you know the guy was talking about the lamb,
 
 [03:17:02] Art Bell:  
 Yeah.
 
-[03:17:02] Caller 83:  
+[03:17:02] Caller 82:  
 Or the
 
 [03:17:03] Art Bell:  
 Cloning.
 
-[03:17:04] Caller 83:  
+[03:17:04] Caller 82:  
 Right. Regarding that, you're talking about who hands out souls, if or or I should say on the portion of Christianity, but when you say with the majority of the populace,
 
 [03:17:22] Art Bell:  
 You're beginning to drift on me, sir.
 
-[03:17:24] Caller 83:  
+[03:17:24] Caller 82:  
 Yeah, I am. I was completely caught off guard.
 
 [03:17:27] Art Bell:  
@@ -4285,322 +4279,322 @@ And finally, five, your wife wants to go to the opera. You want to go to a tract
 
 Score zero points for each A answer, ten points for each B, and twenty points for each C. If you received zero, you are a woman who took the wrong test. If you scored ten to fifty, you're a typical man. Good luck. Any fifty-plus scores suggest that unless you are Andrew Dice Clay, you are a pig. Expect death threats from Gloria Steinem. And that, ladies and gentlemen, is the marriage test for men. Somebody with talent did that. That's Chris in Shelbyville, Tennessee. Ask and ye shall receive. Thank you very much, Chris. West of the Rockies, you're on the air. Good morning.
 
-[03:22:41] Caller 84:  
+[03:22:41] Caller 83:  
 I'm glad I got you, Art.
 
 [03:22:43] Art Bell:  
 Me too, sir.
 
-[03:22:44] Caller 84:  
+[03:22:44] Caller 83:  
 I got a couple of things. First thing, I've been listening the last half hour. I'm looking at the comet right now. It's just... yeah, it's amazing.
 
 [03:22:52] Art Bell:  
 Well, I'm going to go out once again after the program and try and find it myself. I have just not had luck. It's either been cloudy or I have forgotten. So this morning, I'm... it's clear. It's blown out. The clouds are gone, and I'm going to give it a shot.
 
-[03:23:07] Caller 84:  
+[03:23:07] Caller 83:  
 Has anybody else called in on it tonight?
 
 [03:23:09] Art Bell:  
 No, but it absolutely is visible, and I'll tell you, there is a chance over the next few days that we will have Alan Hale on, and he will instruct us all in the ways of the comet.
 
-[03:23:22] Caller 84:  
+[03:23:22] Caller 83:  
 Well, you don't have to look for it to see it. I mean, I was just driving along, and boom, there it is.
 
 [03:23:26] Art Bell:  
 There it is.
 
-[03:23:27] Caller 84:  
+[03:23:27] Caller 83:  
 Yeah, I got one more thing for you. Whatever happened with the Kramer case? Yeah.
 
 [03:23:33] Art Bell:  
 We're going to have Kathy Kramer and Ed Dames on together March 6.
 
-[03:23:38] Caller 84:  
+[03:23:38] Caller 83:  
 March 6?
 
 [03:23:39] Art Bell:  
 Yes, sir.
 
-[03:23:40] Caller 84:  
+[03:23:40] Caller 83:  
 Okay, that's what I was talking about. Okay, well, thanks a lot, Art.
 
-[03:23:41] Caller 84:  
+[03:23:41] Caller 83:  
 Just wanted to know about that comet.
 
 [03:23:43] Art Bell:  
 Thank you, take care. Yes, I have heard it's kind of jumping out at you now. East of the Rockies, you're on the air. Hi.
 
-[03:23:49] Caller 85:  
+[03:23:49] Caller 84:  
 Hi, Art. How are you?
 
 [03:23:51] Art Bell:  
 Okay.
 
-[03:23:51] Caller 85:  
+[03:23:51] Caller 84:  
 That's good. Actually, I've been trying to get you since the beginning of the show.
 
 [03:23:55] Art Bell:  
 That's a lot of dialing.
 
-[03:23:57] Caller 85:  
+[03:23:57] Caller 84:  
 My arm is hurting.
 
 [03:23:59] Art Bell:  
 Where are you?
 
-[03:24:00] Caller 85:  
+[03:24:00] Caller 84:  
 I'm in Fort Lauderdale, Florida.
 
 [03:24:01] Art Bell:  
 All right.
 
-[03:24:02] Caller 85:  
+[03:24:02] Caller 84:  
 First Florida call tonight.
 
 [03:24:03] Art Bell:  
 Yeah.
 
-[03:24:04] Caller 85:  
+[03:24:04] Caller 84:  
 I don't know if you knew or not. The unexplained-they had Gantenbrink with the pyramid, the chambers.
 
 [03:24:14] Art Bell:  
 Yes.
 
-[03:24:14] Caller 85:  
+[03:24:14] Caller 84:  
 And they actually went up the south chamber first time in 42,000 years.
 
 [03:24:20] Art Bell:  
 No kidding.
 
-[03:24:21] Caller 85:  
+[03:24:21] Caller 84:  
 Yes, it was incredible. 200 feet.
 
 [03:24:24] Art Bell:  
 Wow.
 
-[03:24:25] Caller 85:  
+[03:24:25] Caller 84:  
 It was the Upuaut number 1 and 2. The little computerized camera.
 
 [03:24:33] Art Bell:  
 Yeah. I say again, wow. Well, I wish I... I've got to see that.
 
-[03:24:37] Caller 85:  
+[03:24:37] Caller 84:  
 No, it was really incredible. Really incredible. Yeah, it was last night. If, uh, if, if I was a dictator...
 
 [03:24:46] Art Bell:  
 Yes.
 
-[03:24:47] Caller 85:  
+[03:24:47] Caller 84:  
 Okay, well, I'd release the Hall of Records and make that the constitutional amendment for everybody.
 
 [03:24:57] Art Bell:  
 In other words, the law.
 
-[03:24:59] Caller 85:  
+[03:24:59] Caller 84:  
 The law, the actual law. Number two, and I would make the overseers to be Forbes, Father Malachi, David Brinkley.
 
 [03:25:10] Art Bell:  
 Dannion, Dannion Brinkley.
 
-[03:25:12] Caller 85:  
+[03:25:12] Caller 84:  
 Dannion.
 
 [03:25:13] Art Bell:  
 David Brinkley is a news guy.
 
-[03:25:14] Caller 85:  
+[03:25:14] Caller 84:  
 Okay, two and three is for kids. The equivalent to math and English would be remote viewing and Egyptian yoga.
 
 [03:25:26] Art Bell:  
 Wow.
 
-[03:25:27] Caller 85:  
+[03:25:27] Caller 84:  
 Incredible.
 
 [03:25:28] Art Bell:  
 It would be a very different world.
 
-[03:25:30] Caller 85:  
+[03:25:30] Caller 84:  
 It would be no more fat kids, no more fat people. Everyone's healthy. And this lady called earlier about castrating or criminals or using them for donating their bodies.
 
 [03:25:45] Art Bell:  
 Yeah.
 
-[03:25:45] Caller 85:  
+[03:25:45] Caller 84:  
 I would think more of them donating for living organs. However,
 
 [03:25:52] Art Bell:  
 In other words, remove the organs one at a time until finally you remove something critical, and then sentence has been carried out.
 
-[03:26:00] Caller 85:  
+[03:26:00] Caller 84:  
 After yeah, but not for not for like gamblers, prostitutes, or drug offenders. Not for addicts. Only for hard criminals after they're hypnotized and castrated.
 
 [03:26:10] Art Bell:  
 The piece-them-out punishment.
 
-[03:26:12] Caller 85:  
+[03:26:12] Caller 84:  
 Very much so.
 
 [03:26:14] Art Bell:  
 All right. Thank you very much for the call. And once again, you have proven that women are crueler than men. I am, I'm going to have to save this marriage test for men forever. I now need its counterpart, a marriage test for women, which I suppose, in its own way, could be just as cruel. First-time caller line, you're on the air. Hi.
 
-[03:26:40] Caller 86:  
+[03:26:40] Caller 85:  
 Well, wonderful. Good morning, Mr. Art Bell.
 
 [03:26:42] Art Bell:  
 Good morning to you.
 
-[03:26:44] Caller 86:  
+[03:26:44] Caller 85:  
 This will probably be my last call because I'm returning to England soon. I'm calling from Alberta.
 
 [03:26:49] Art Bell:  
 Alberta.
 
-[03:26:51] Caller 86:  
+[03:26:51] Caller 85:  
 In Canada.
 
 [03:26:52] Art Bell:  
 Ah, so one of these days you're going to be hearing us soon in jolly old.
 
-[03:26:59] Caller 86:  
+[03:26:59] Caller 85:  
 Is that right?
 
 [03:27:00] Art Bell:  
 Yeah, that is right.
 
-[03:27:02] Caller 86:  
+[03:27:02] Caller 85:  
 Oh, I will be so thrilled. I'll still.
 
 [03:27:05] Art Bell:  
 I wonder, you know, I kind of wonder. I've been thinking about that since I found out about it, and I wonder what the English are going to think of me.
 
-[03:27:12] Caller 86:  
+[03:27:12] Caller 85:  
 I think they'll be fascinated. Fascinated.
 
 [03:27:17] Art Bell:  
 Well?
 
-[03:27:18] Caller 86:  
+[03:27:18] Caller 85:  
 Because he's got me hooked, and if he can get me hooked, he can get them hooked.
 
 [03:27:21] Art Bell:  
 Well, maybe you're a good example test case then.
 
-[03:27:25] Caller 86:  
+[03:27:25] Caller 85:  
 Well, I need some very pertinent information because if I'm not going to be hearing you for a while, I need to know how I can get your book when it comes out. Is it going to be available worldwide?
 
 [03:27:40] Art Bell:  
 Well, it will be. Yes, after a period of time, the first thing that's going to happen is it's going to come out in hardback.
 
-[03:27:50] Caller 86:  
+[03:27:50] Caller 85:  
 Okay.
 
 [03:27:51] Art Bell:  
 Now I'll tell you what I'll do. I will give you the phone number that you can call from anywhere in the world to order it.
 
-[03:27:59] Caller 86:  
+[03:27:59] Caller 85:  
 All right on.
 
 [03:28:00] Art Bell:  
 Don't try to call until about, let's say to be careful, mid-April, about tax time. Okay.
 
-[03:28:09] Caller 86:  
+[03:28:09] Caller 85:  
 Okay.
 
 [03:28:10] Art Bell:  
 The number is 1-800-
 
-[03:28:12] Caller 86:  
+[03:28:12] Caller 85:  
 Mm-hmm.
 
 [03:28:13] Art Bell:  
 864-
 
-[03:28:15] Caller 86:  
+[03:28:15] Caller 85:  
 Mm-hmm.
 
 [03:28:15] Art Bell:  
 7991.
 
-[03:28:18] Caller 86:  
+[03:28:18] Caller 85:  
 Okay. Perfect. And one more thing.
 
 [03:28:22] Art Bell:  
 Yes.
 
-[03:28:23] Caller 86:  
+[03:28:23] Caller 85:  
 I heard you one night talking about when a person is asleep and they have these weird things happen to them.
 
 [03:28:32] Art Bell:  
 Yes.
 
-[03:28:33] Caller 86:  
+[03:28:33] Caller 85:  
 Now that happens to me very regularly. Where can I get more information on that? Is there a book I can buy?
 
 [03:28:44] Art Bell:  
 There is, but I can't give you the number off the top of my head. We've had a number of guests who have given us a lot of information. When did you say you're leaving?
 
-[03:28:55] Caller 86:  
+[03:28:55] Caller 85:  
 In March.
 
 [03:28:56] Art Bell:  
 In March.
 
-[03:28:57] Caller 86:  
+[03:28:57] Caller 85:  
 Mid-March, yes.
 
 [03:28:58] Art Bell:  
 Mid-March. All right. There's plenty of time then, and I will get that information for you.
 
-[03:29:02] Caller 86:  
+[03:29:02] Caller 85:  
 Okay.
 
 [03:29:03] Art Bell:  
 All right?
 
-[03:29:04] Caller 86:  
+[03:29:04] Caller 85:  
 Is there a particular name of a book, or what is this thing called that happens?
 
 [03:29:11] Art Bell:  
 It's an out-of-body experience. In other words, a body... a person first will experience a kind of... that you'll feel paralyzed...
 
-[03:29:22] Caller 86:  
+[03:29:22] Caller 85:  
 Right?
 
 [03:29:23] Art Bell:  
 And sort of in between sleep and wakefulness, and paralyzed.
 
-[03:29:28] Caller 86:  
+[03:29:28] Caller 85:  
 Right.
 
 [03:29:28] Art Bell:  
 And I'm told that if you allow that to continue and go with the feeling instead of being frightened by it...
 
-[03:29:34] Caller 86:  
+[03:29:34] Caller 85:  
 Instead of fighting it.
 
 [03:29:35] Art Bell:  
 That's right. That you can then go out of body. I've always fought it myself.
 
-[03:29:41] Caller 86:  
+[03:29:41] Caller 85:  
 Yeah, I did it first. It has managed to get past me quite a few times, but I'm getting better with it. I'm doing that, you know, talking to myself. "It's okay. It'll be okay."
 
 [03:29:55] Art Bell:  
 That's what you've got to do. All right.
 
-[03:29:57] Caller 86:  
+[03:29:57] Caller 85:  
 Yeah. Yeah.
 
 [03:29:57] Art Bell:  
 All right. Well, listen, I've got to go. When you get back, tell everybody about us.
 
-[03:30:01] Caller 86:  
+[03:30:01] Caller 85:  
 I will, for sure.
 
 [03:30:03] Art Bell:  
 And
 
-[03:30:03] Caller 86:  
+[03:30:03] Caller 85:  
 I hope I'm going to be able to get you. That's for sure.
 
 [03:30:05] Art Bell:  
@@ -4609,247 +4603,247 @@ All right. Thank you. Take care. Very nice. Yes, we're going to be... We've got 
 [03:32:15] Art Bell:  
 By about mid-April, my new book, *The Quickening*, will be out. All right. Let's see. West of the Rockies, you're on the air. Hi.
 
-[03:33:09] Caller 87 (Tim):  
+[03:33:09] Caller 86 (Tim):  
 Hi, Art. This is Tim in San Diego.
 
 [03:33:10] Art Bell:  
 Hi, Tim.
 
-[03:33:11] Caller 87 (Tim):  
+[03:33:11] Caller 86 (Tim):  
 I feel really compelled to clear up a couple of misconceptions about cloning.
 
 [03:33:15] Art Bell:  
 Okay.
 
-[03:33:16] Caller 87 (Tim):  
+[03:33:16] Caller 86 (Tim):  
 What the scientists did was not create life. They took a zygote that was already created by a male and female sheep, and they just swapped out the DNA. So they didn't create the life itself. That was already created by whatever you believe creates life. They merely took the life that was already created.
 
 [03:33:37] Art Bell:  
 No, that can easily be argued. When you're doing in vitro in vitro fertilization, then you could argue, as you are now arguing, when you're able to actually take the DNA strands and put them in a blank slate, essentially, and clone, then you are creating life because-
 
-[03:34:05] Caller 87 (Tim):  
+[03:34:05] Caller 86 (Tim):  
 It wasn't a blank slate.
 
 [03:34:07] Art Bell:  
 Yeah, wait, wait, wait, wait! Yes, it was.
 
-[03:34:08] Caller 87 (Tim):  
+[03:34:08] Caller 86 (Tim):  
 No, it wasn't.
 
 [03:34:09] Art Bell:  
 It is essentially a blank slate. Yes.
 
-[03:34:12] Caller 87 (Tim):  
+[03:34:12] Caller 86 (Tim):  
 No, a zygote is formed when a male and female sex cells join
 
 [03:34:15] Art Bell:  
 Yes.
 
-[03:34:16] Caller 87 (Tim):  
+[03:34:16] Caller 86 (Tim):  
 together into one cell.
 
 [03:34:17] Art Bell:  
 But it was emptied.
 
-[03:34:19] Caller 87 (Tim):  
+[03:34:19] Caller 86 (Tim):  
 It was emptied by the scientists. They removed.
 
 [03:34:21] Art Bell:  
 That's correct.
 
-[03:34:22] Caller 87 (Tim):  
+[03:34:22] Caller 86 (Tim):  
 They removed the DNA that was there.
 
 [03:34:24] Art Bell:  
 That's right.
 
-[03:34:25] Caller 87 (Tim):  
+[03:34:25] Caller 86 (Tim):  
 Created naturally.
 
 [03:34:26] Art Bell:  
 That's right.
 
-[03:34:26] Caller 87 (Tim):  
+[03:34:26] Caller 86 (Tim):  
 And they put new DNA in.
 
 [03:34:28] Art Bell:  
 That's right.
 
-[03:34:29] Caller 87 (Tim):  
+[03:34:29] Caller 86 (Tim):  
 The life was already created before the scientists ever.
 
 [03:34:32] Art Bell:  
 Yes, but once you're able to do that, then you can manipulate the DNA. It's one little tiny jump to manipulate the DNA.
 
-[03:34:41] Caller 87 (Tim):  
+[03:34:41] Caller 86 (Tim):  
 Sure, you can manipulate the DNA, but that still-
 
 [03:34:43] Art Bell:  
 And then what?
 
-[03:34:44] Caller 87 (Tim):  
+[03:34:44] Caller 86 (Tim):  
 You have not created life. The DNA is not the life. The DNA is merely the blueprint.
 
 [03:34:49] Art Bell:  
 Well, I guess you would argue then that until they can create the DNA, they are not creating life. Would that be your argument?
 
-[03:34:57] Caller 87 (Tim):  
+[03:34:57] Caller 86 (Tim):  
 No, no, no. The DNA, you can take the DNA out of the living cell. The cell is still alive.
 
 [03:35:03] Art Bell:  
 Yep.
 
-[03:35:04] Caller 87 (Tim):  
+[03:35:04] Caller 86 (Tim):  
 That's what I'm saying. The DNA is separate from the living.
 
 [03:35:08] Art Bell:  
 Well, we're just arguing words here. They have cloned exactly.
 
-[03:35:13] Caller 87 (Tim):  
+[03:35:13] Caller 86 (Tim):  
 But that's just the physical characteristics. They have not. Scientists may never, ever, be able to create life.
 
 [03:35:20] Art Bell:  
 You're not. You're not going to know that until we get the first human clone.
 
-[03:35:25] Caller 87 (Tim):  
+[03:35:25] Caller 86 (Tim):  
 Well, and like a lot of people have been trying to tell you, a human clone is nothing more than a twin. It's. It's. That's all it is.
 
 [03:35:34] Art Bell:  
 Right. We have endless and endless number potentially an endless number of twins.
 
-[03:35:39] Caller 87 (Tim):  
+[03:35:39] Caller 86 (Tim):  
 Yeah, but they're all people, just like all of us are people.
 
 [03:35:42] Art Bell:  
 Well,
 
-[03:35:43] Caller 87 (Tim):  
+[03:35:43] Caller 86 (Tim):  
 They're no different.
 
 [03:35:43] Art Bell:  
 Now, now look, you're getting into
 
-[03:35:45] Caller 87 (Tim):  
+[03:35:45] Caller 86 (Tim):  
 What makes people automatically want to
 
 [03:35:47] Art Bell:  
 Sir.
 
-[03:35:47] Caller 87 (Tim):  
+[03:35:47] Caller 86 (Tim):  
 Treat clones differently?
 
 [03:35:48] Art Bell:  
 Sir, you're get- Sir,
 
-[03:35:49] Caller 87 (Tim):  
+[03:35:49] Caller 86 (Tim):  
 Okay.
 
 [03:35:50] Art Bell:  
 You're getting into religious and philosophical areas that you're not qualified to be in now.
 
-[03:35:54] Caller 87 (Tim):  
+[03:35:54] Caller 86 (Tim):  
 No, no, I'm talking about something that's just a basic idea: is that you don't walk down the street and start treating people as slaves. Why would a clone be any different? It's a normal person. It just happens to look like somebody else. It just happens to look and be an identical twin to somebody else. It doesn't make that clone any less of a person with any less rights.
 
 [03:36:15] Art Bell:  
 With one little manipulation of DNA, you can create something that would essentially be a slave. Yes, you can.
 
-[03:36:22] Caller 87 (Tim):  
+[03:36:22] Caller 86 (Tim):  
 How? What would you manipulate the DNA to produce?
 
 [03:36:25] Art Bell:  
 Well, you'd manipulate the DNA to produce something with a very almost non-functional brain.
 
-[03:36:35] Caller 87 (Tim):  
+[03:36:35] Caller 86 (Tim):  
 Yeah, I can see that as a possibility. And that's something else again. You don't even have to have cloning. You could just take a zygote, a human zygote. You could manipulate the DNA. It wouldn't be anybody's twin, but you could do that now. You could start taking.
 
 [03:36:50] Art Bell:  
 Yeah, you could. But once we have started down this road, I guarantee you, all these things are open to be done, even if people won't talk about it.
 
-[03:37:01] Caller 87 (Tim):  
+[03:37:01] Caller 86 (Tim):  
 Well, Aldous Huxley wrote about it in a book called Brave New World many, many years ago.
 
 [03:37:06] Art Bell:  
 Sure. The only the only difference is that now, is here.
 
-[03:37:11] Caller 87 (Tim):  
+[03:37:11] Caller 86 (Tim):  
 Yeah, it's just about here.
 
 [03:37:12] Art Bell:  
 This is the beginning. This is the beginning. I think you'll find tomorrow night very interesting. Dr. Kevin FitzGerald, can you imagine a geneticist, a Jesuit priest, and a bioethicist all in one guy?
 
-[03:37:25] Caller 87 (Tim):  
+[03:37:25] Caller 86 (Tim):  
 Do you know the first geneticist was a German monk named Mendel? He was the first person to experiment with genetics and
 
 [03:37:35] Art Bell:  
 Well...
 
-[03:37:35] Caller 87 (Tim):  
+[03:37:35] Caller 86 (Tim):  
 traits that are passed on from parents to, uh,
 
 [03:37:37] Art Bell:  
 Yep.
 
-[03:37:38] Caller 87 (Tim):  
+[03:37:38] Caller 86 (Tim):  
 to offspring.
 
 [03:37:38] Art Bell:  
 Well, he sure won't be the last.
 
-[03:37:42] Caller 87 (Tim):  
+[03:37:42] Caller 86 (Tim):  
 Okay, Art.
 
 [03:37:42] Art Bell:  
 It's quite a world. Thank you very much for the call. Wildcard line, you're on the air. Hi.
 
-[03:37:47] Caller 88 (Jesse):  
+[03:37:47] Caller 87 (Jesse):  
 Oh, good morning, Mr. Bell.
 
 [03:37:48] Art Bell:  
 Good morning.
 
-[03:37:50] Caller 88 (Jesse):  
+[03:37:50] Caller 87 (Jesse):  
 I wanted to give you an update about the comet.
 
 [03:37:52] Art Bell:  
 Okay.
 
-[03:37:53] Caller 88 (Jesse):  
+[03:37:53] Caller 87 (Jesse):  
 I seen it Tuesday morning, and through the telescope, it appeared like a cobra. It had two tails, one extended up and behind it, and the other one appeared.
 
 [03:38:02] Art Bell:  
 Well, you know what? That's very interesting because one of the astronauts supposedly said while they were up in the shuttle that they too saw the comet and it appeared to have two tails.
 
-[03:38:18] Caller 88 (Jesse):  
+[03:38:18] Caller 87 (Jesse):  
 Absolutely, it does.
 
 [03:38:20] Art Bell:  
 That is bizarre, and I cannot imagine. I can't even imagine. I, in other words, when you get a close shot from a telescope, I can understand the spiral effect that you get, depending on how it's outgassing. But I can't imagine what could produce from one comet head two distinctively viewed tails from this far away. Can you?
 
-[03:38:46] Caller 88 (Jesse):  
+[03:38:46] Caller 87 (Jesse):  
 Actually, I can.
 
 [03:38:47] Art Bell:  
 What?
 
-[03:38:49] Caller 88 (Jesse):  
+[03:38:49] Caller 87 (Jesse):  
 I predicted that. I painted a picture. It's called *Nine of the Comets*, a swarm of comets, and on that I included a comet that had two tails on it. And...
 
 [03:39:00] Art Bell:  
 The only way I can see that it would happen is if two...
 
-[03:39:04] Caller 88 (Jesse):  
+[03:39:04] Caller 87 (Jesse):  
 Gas jets.
 
 [03:39:06] Art Bell:  
 Well, suppose that something had broken off the comet, and suppose the orbit was beginning to differ from the comet itself. You know what I mean, don't you? All right, listen, we're out of time. My program is over, and you know how to do the honors, don't you?
 
-[03:39:28] Caller 88 (Jesse):  
+[03:39:28] Caller 87 (Jesse):  
 Yes, I do.
 
 [03:39:29] Art Bell:  
 Do it.
 
-[03:39:29] Caller 88 (Jesse):  
+[03:39:29] Caller 87 (Jesse):  
 From San Diego, this is Jesse saying good night, America.
 
 [03:39:33] Art Bell:  
