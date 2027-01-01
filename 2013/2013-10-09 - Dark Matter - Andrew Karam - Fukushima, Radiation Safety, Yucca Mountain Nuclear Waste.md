@@ -1899,7 +1899,7 @@ Well, good evening, and thank you for taking my call, Doctor Karam. What kind of
 Well, but they are. I mean, that's what they're doing every day. They're pouring water on it.
 
 [02:23:13] Caller 16 (Clark):  
-Well, as the water is being poured on and drained into the ocean, or they have some?
+Well, is the water just being poured on and drained into the ocean, or they have some?
 
 [02:23:17] Art Bell:  
 I mean, they're storing the water in these big tanks. It's my understanding. Is that correct, Doctor?

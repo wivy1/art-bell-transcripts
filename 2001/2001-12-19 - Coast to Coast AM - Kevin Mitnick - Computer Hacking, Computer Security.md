@@ -446,7 +446,7 @@ I'm interested with your soul situation. I have an operation coming up, which I 
 What kind of entities?
 
 [00:36:18] Caller 6 (Richard):  
-Well, I actually was at a person's house. I've done some studying, you might say, from people, and I was at a person's house who was dying, and they had people visit. They had nurses there taking care of them, and I saw someone dancing in the other room, and I heard her say, "Please make the people who are in that room not be in my living room because I'm waiting for him to die so he could join me." So I don't know where it is that they're going or what's going on, but I actually have no fear of dying because of that particular instance. Have I had a couple of instances?
+Well, I actually was at a person's house. I've done some studying, you might say, from people, and I was at a person's house who was dying, and they had people visit. They had nurses there taking care of them, and I saw someone dancing in the other room, and I heard her say, "Please make the people who are in that room not be in my living room because I'm waiting for him to die so he could join me." So I don't know where it is that they're going or what's going on, but I actually have no fear of dying because of that particular instance. I've had a couple of instances.
 
 [00:37:01] Art Bell:  
 Well, your stories are not so unusual. People who are around the dying, you know, and various organizations that take care of people who are terminal, you will hear a million stories like this. Just a million stories like this. Something apparently happens unless you're hit by a Mack truck and you don't know you're going.
