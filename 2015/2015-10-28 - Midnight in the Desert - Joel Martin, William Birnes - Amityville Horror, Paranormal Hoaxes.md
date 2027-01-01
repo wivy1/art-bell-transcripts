@@ -1070,7 +1070,7 @@ Right.
 That person's a listening post.
 
 [01:13:44] Art Bell:  
-Oh, I know. Here's what I will say that will support a little bit what you're saying. Generally, I do know for a fact that scholars, people who lecture internationally, high, highly placed individuals in private society, are indeed frequently approached by the CIA to do little jobs for them. If somebody's going into Burma, they might want to know the condition of an airport or you know, or runway, or some sort of infrastructure information. I know that these contacts are made by the CIA, and these people are used in this way. So, to that degree, I can verify that goes on. And but that it went on with Malachi Martin, Father Malachi Martin.
+Oh, I know. Here's what I will say that will support a little bit what you're saying. Generally, I do know for a fact that scholars, people who lecture internationally, high, highly placed individuals in private society, are indeed frequently approached by the CIA to do little jobs for them. If somebody's going into Burma, they might want to know the condition of an airport or you know, or runway, or some sort of infrastructure information. I know that these contacts are made by the CIA, and these people are used in this way. So, to that degree, I can verify that goes on. And but that it went on with Malachi Martin, Father Malachi Martin?
 
 [01:14:34] William Birnes:  
 Well, look at Valerie Plame's husband, who was an ambassador in Niger. I mean, here's a guy who was not in the CIA; he was in the State Department, literally tasked by the CIA. Go to Niger, find out if Saddam Hussein is buying yellowcake to make nuclear weapons.
@@ -2127,7 +2127,7 @@ With a friend of his who was a lady. So,
 Right, and the phone call he made was to my friend from the apartment.
 
 [02:21:19] Art Bell:  
-I see, and that was after he fell.
+I see, and that was after he fell?
 
 [02:21:23] Caller 11:  
 Right, that's the story I have.

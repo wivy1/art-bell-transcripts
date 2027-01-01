@@ -915,7 +915,7 @@ Both.
 Both. What we're going to see soon, I truly believe, from what prophecy has said, and from what I found out as far as the governments are concerned, we're going to see a comet that's going to appear as though there's another sun in the sky. And the problem with this, and this is why the observatory is there in Arizona, is the fact that scientists have underestimated the speed of this comet that's barreling down on us. They know it's there. They're not releasing it, but it's headed this way.
 
 [00:59:07] Art Bell:  
-How do you know? They know.
+How do you know they know?
 
 [00:59:09] Kathleen A. Keating:  
 The evidence is there.

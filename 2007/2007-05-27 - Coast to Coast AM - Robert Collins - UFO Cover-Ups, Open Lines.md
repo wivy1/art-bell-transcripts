@@ -1324,10 +1324,10 @@ All right. Kit Green. Who's that?
 He's up at Wayne State University. He's again, again, he's covered in the book. He's a good friend of Hal Puthoff.
 
 [01:27:44] Art Bell:  
-And the FBI went to him about you,
+And the FBI went to him about you?
 
 [01:27:46] Robert Collins:  
-Right. He tells me that they wanted the FBI that the FBI wanted him to spy on me, so he wasn't willing to do that. So he told me about it.
+Right. He tells me that they wanted the FBI- that the FBI wanted him to spy on me, so he wasn't willing to do that. So he told me about it.
 
 [01:27:58] Art Bell:  
 And what exactly did they want him to-

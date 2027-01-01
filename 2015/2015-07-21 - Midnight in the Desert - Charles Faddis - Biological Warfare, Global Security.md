@@ -548,7 +548,7 @@ Okay, operations officer. Doesn't sound as cool as spy, but
 Doesn't sound cool at all.
 
 [00:55:11] Art Bell:  
-All right, so circling back, Saddam bad, ISIS worse.
+All right, so circling back, Saddam bad, ISIS worse?
 
 [00:55:17] Charles Faddis:  
 Yeah, I don't know. I'm not downplaying the danger of ISIS at all. I'm the guy that just finished saying that if we're not careful, we're going to have a permanent terrorist state in the Middle East.

@@ -398,7 +398,7 @@ Yeah.
 Well, you know, it kind of depends on what's done. I suppose you're wanting to suggest the military-industrial complex.
 
 [00:24:41] Caller 7:  
-No, I'm looking for Zionists. Is that correct?
+No, I'm looking for Zionists as the correct answer.
 
 [00:24:43] Art Bell:  
 Oh, you're at Zionists.
