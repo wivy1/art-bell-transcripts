@@ -1810,7 +1810,13 @@ Well, no, I was born in 1945, but I know that the regulation was begun because t
 Actually, by the '30s, much like our experience in the '80s, the history of drugs in this country, the rampant use occurred at the turn of the century, in what they called the Gay Nineties, and the first decade of this century, by the '30s, drug use had had curtailed to back to the period of you know the 1870s, 1880s.
 
 [02:12:15] Art Bell:  
-Look, wherever you look in the world, not just this country, look at China's experiment, look at other countries that have allowed drug use. Inevitably, in every single case, they've had to turn around and go the other way and become terribly harsh, turn into a virtual police state with terrible penalties in order to get control of it again. Name one place where it's worked. Holland. What works in Holland?
+Look, wherever you look in the world, not just this country, look at China's experiment, look at other countries that have allowed drug use. Inevitably, in every single case, they've had to turn around and go the other way and become terribly harsh, turn into a virtual police state with terrible penalties in order to get control of it again. Name one place where it's worked.
+
+[02:12:41] Caller 24 (BJ):  
+Holland.
+
+[02:12:44] Art Bell:  
+What works in Holland?
 
 [02:12:45] Caller 24 (BJ):  
 In fact, they're liberalizing their drug laws.

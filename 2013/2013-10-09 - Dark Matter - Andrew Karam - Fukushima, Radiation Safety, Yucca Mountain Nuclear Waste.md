@@ -240,7 +240,7 @@ Couple of centuries.
 Yeah, so longer than I can wait.
 
 [00:29:06] Art Bell:  
-All right. So a lot of this 137 I hear is in the water, the water that they're continually dumping on these reactors and trying somewhat unsuccessfully to store, and they've got them now in these gigantic, monstrous containers, Andy. And one wonders what's going to happen if a pretty good sized typhoon hits the area. And all of that 137 water is going to go into the ocean. In fact, a lot of it's already gone into the ocean. So, how serious is that? I mean, there are fish there.
+All right. So a lot of this 137 I hear is in the water, the water that they're continually dumping on these reactors and trying somewhat unsuccessfully to store, and they've got them now in these gigantic, monstrous containers, Andy. And one wonders what's going to happen if a pretty good sized typhoon hits the area. An awful lot of that 137 water is going to go into the ocean. In fact, a lot of it's already gone into the ocean. So, how serious is that? I mean, there are fish there.
 
 [00:29:43] Andrew Karam:  
 Yeah, and interestingly, there have been a couple reports over the last few years of tuna being caught in various parts of the Pacific that had detectable cesium-137 in them. And one of the things that I did, I contacted the scientist who made these measurements just to get copies of his data. I looked, read through copies of the scientific papers that were written, and I was doing some of my own calculations just to kind of satisfy my own curiosity about it. Yeah, I guess it's kind of like the same thing Reagan said during the arms reduction talks: trust but verify.

@@ -548,7 +548,7 @@ Well, I suppose that's a bit of a climate story too, because I guess climate cha
 Oh.
 
 [00:40:41] Jill Heinerth:  
-Yeah. So we went to Antarctica, made a crazy journey-you know, 12 days from New Zealand.
+Yeah. So we went to Antarctica, made a crazy journey-you know, 12 days from New Zealand to Ross Sea.
 
 [00:40:50] Art Bell:  
 Now, now, you didn't have permission for the rebreather, right?

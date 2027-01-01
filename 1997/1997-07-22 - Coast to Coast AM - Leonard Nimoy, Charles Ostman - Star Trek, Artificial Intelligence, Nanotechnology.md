@@ -2564,7 +2564,7 @@ If only UPS did the voting.
 Oh man! Now, like I said, you know we.
 
 [02:39:55] Art Bell:  
-I think you're right, though. I think I owe that man an apology. I think you're absolutely right. He said, "Gay people." I could sworn he said, "Gay people," and I thought, "Oh, great! You know, there's some real help."
+I think you're right, though. I think I owe that man an apology. I think you're absolutely right. He said, "Day people." I could've sworn he said, "Gay people," and I thought, "Oh, great! You know, there's some real help."
 
 [02:40:07] Caller 19 (Roger):  
 No, but I believe you know I believe that the how do you say the radio management know that the that there's a pretty good listening crowd out there at night now.

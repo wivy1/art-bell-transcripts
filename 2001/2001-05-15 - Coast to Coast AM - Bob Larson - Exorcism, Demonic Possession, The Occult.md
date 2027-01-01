@@ -773,7 +773,7 @@ A cutter. A cutter. And I run into many, many cutters. These are people who self
 Oh.
 
 [01:05:42] Bob Larson:  
-And they, you know, they will come to our conferences, and their arms will be just be slashed. With sometimes hundreds of slashes of scar tissue, where they have burned, hacked, picked away at themselves. Their arms, their legs, sometimes their whole body. And very violent young man. If it's the young man I'm thinking, I've had a history of crime and was facing some other very serious consequences of very serious demons.
+And they, you know, they will come to our conferences, and their arms will be just be slashed. With sometimes hundreds of slashes of scar tissue, where they have burned, hacked, picked away at themselves. Their arms, their legs, sometimes their whole body. And very violent young man. If it's the young man I'm thinking of, had a history of crime and was facing some other very serious consequences of very serious demons.
 
 [01:06:16] Art Bell:  
 I have known young people who have done this, Reverend. I've seen it myself.

@@ -1760,10 +1760,16 @@ I've- I got a question. It's kind of deep. I hope you can bear with me, but I pr
 Caller, are you? Are you? Caller.
 
 [02:25:58] Caller 8:  
-Of Daniel.
+In the Book of Daniel-
 
 [02:25:59] Art Bell:  
-Caller. Caller. Hello. Stop. Stop. Talking about the end. Caller. Caller. He can't hear me.
+Caller. Caller. Hello. Stop. Stop.
+
+[02:26:02] Caller 8:  
+Talking about the end.
+
+[02:26:02] Art Bell:  
+Caller. Caller. He can't hear me.
 
 [02:26:05] Caller 8:  
 Gabriel says to Daniel. He says, "Let's see here."

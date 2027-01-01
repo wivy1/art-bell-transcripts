@@ -1558,7 +1558,25 @@ It was interfered with.
 Now I don't know if that means that
 
 [01:49:29] Art Bell:  
-No, whether or not the government had been officially contacted, believe me, if a test of that magnitude was screwed with by others, that would be that would get a clue. More than a clue, they would absolutely have confirmation that what they're doing is being observed. And now, there's been intervention. So, you've contradicted yourself. On the one hand, you said earlier they would do nothing to interfere with our own destruction. Well, this clearly falls under that category.
+No, whether or not the government had been officially contacted, believe me, if a test of that magnitude was screwed with by others, that would be, that would -
+
+[01:49:41] Michael Horn:  
+Somebody would get a clue.
+
+[01:49:44] Art Bell:  
+More than a clue, they would absolutely have confirmation that what they're doing is being observed. And now, there's been intervention. So, you've contradicted yourself. On the one hand, you said earlier -
+
+[01:49:57] Michael Horn:  
+I'll tell you why.
+
+[01:49:57] Art Bell:  
+They would do nothing to -
+
+[01:49:59] Michael Horn:  
+Us.
+
+[01:50:00] Art Bell:  
+Interfere with our own destruction. Well, this clearly falls under that category.
 
 [01:50:03] Michael Horn:  
 Different category. They won't allow the physical planet itself to be destroyed because of the consequences that are implicit in the destruction of a planet. If a planet explodes, it can have consequences that even go beyond its solar system, and they so they're very clear about that. They said, "Look, if you folks want to kill yourselves off in a third world war and all the rest of the stuff that I'll get to, we're not interfering, but we will stop the destruction of the planet because it has consequences far beyond."

@@ -1703,10 +1703,10 @@ That's good.
 And then, moreover, if it turns out that the Taliban has been helping, which they have and supporting him in every way, then we're going to have to take out their military infrastructure and probably their civilian infrastructure as well. That's what. That's probably what I do. How about you?
 
 [01:41:49] Caller 26 (John):  
-Well, what I'm thinking is my first reaction, like every American, is you know to go get at least the big strike and get Bin Laden and just take him out. That's my first.
+Well, what I'm thinking is my first reaction, like every American, is you know to go get at least the big strike and get Bin Laden and just take him out. That's my first- I think the American-
 
-[01:42:01] Art Bell:  
-And I think we have done that now, going after so many dictators. You know, we've gone in and had a strike and missed them almost every time. They're really good at ducking their heads. The only way you can be sure to get someone is to, by God, go in on the ground and get them.
+[01:42:02] Art Bell:  
+We have done that now, going after so many dictators. You know, we've gone in and had a strike and missed them almost every time. They're really good at ducking their heads. The only way you can be sure to get someone is to, by God, go in on the ground and get them.
 
 [01:42:18] Caller 26 (John):  
 Well, that's true. But what I'm hoping happens is that we count to ten and wait back just a little bit here, and use intelligence to find out exactly where he is, and then once we find out, don't do anything quite yet.
@@ -1943,7 +1943,7 @@ Art, there is a weapon that you have, and said, I'm so happy to get through. I p
 You got it.
 
 [01:55:50] Caller 29:  
-Now, there's one thing, Art Bell, that you are the master of, and ingenious of, and I know that you can contribute to this, and that is these guests that you have had over the years, the remote viewers, the psychics, the prophets, the prognosticators, and the futurists. Art, we need to have these people on. I without naming the specific ones, but the top ones that you have, and they need to pull out all the stops for us. They need to predict, and they need to go into all their research and their abilities to tell us what's coming. I believe these people. I know, in fact, there's one guest, and we know who was called for what was what did happen in a general way.
+Now, there's one thing, Art Bell, that you are the master of, and ingenious of, and I know that you can contribute to this, and that is these guests that you have had over the years, the remote viewers, the psychics, the prophets, the prognosticators, and the futurists. Art, we need to have these people on. I without naming the specific ones, but the top ones that you have, and they need to pull out all the stops for us. They need to predict, and they need to go into all their research and their abilities to tell us what's coming. I believe these people. I know, in fact, there's one guest, and we know who, who's called for what was- what did happen in a general way.
 
 [01:56:35] Art Bell:  
 Yeah, I know.

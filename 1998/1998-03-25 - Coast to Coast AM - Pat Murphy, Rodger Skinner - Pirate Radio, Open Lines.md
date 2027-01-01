@@ -2742,13 +2742,13 @@ Now, what kind of stuff is in the bulletin? I mean, do you report on people who 
 [02:01:54] Pat Murphy:  
 Sure. Well, the very first part of our bulletin is called Dialogs, and it is a logging much like a military log of stations that are heard, the frequency they are heard on, the strength that they're heard, programming content. In this month's bulletin, for instance, we've got close to two hundred simply short wave broadcast that were done in the past month by pirates.
 
-Then we have a section. Pirates have a, I think maybe even a bad habit of what they call QSLing. Hams are familiar with the term. Where if you hear a pirate, you can write to them to a PO box.
+Then we have a section. Pirates have a, I think maybe even a bad habit of what they call QSLing. Hams are familiar with the term. Where if you hear a pirate, you can write to them to a...
 
-[02:02:35] Art Bell:  
-Yes,
+[02:02:34] Art Bell:  
+PO box?
 
-[02:02:36] Pat Murphy:  
-But it's a PO box that's run by what they call a drop operator who will forward that information. It's not illegal to run a drop box, but it's illegal to do the broadcast. So that's the way they get around that. And the pirate will send a QSL card to you.
+[02:02:35] Pat Murphy:  
+Yes! But it's a PO box that's run by what they call a drop operator who will forward that information. It's not illegal to run a drop box, but it's illegal to do the broadcast. So that's the way they get around that. And the pirate will send a QSL card to you.
 
 [02:02:51] Art Bell:  
 Confirming.

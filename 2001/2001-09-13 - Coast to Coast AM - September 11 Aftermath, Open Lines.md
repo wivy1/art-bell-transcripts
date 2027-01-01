@@ -1220,7 +1220,7 @@ I believe there's a bigger, bigger picture here to- we need to concentrate our f
 Yes.
 
 [01:15:49] Caller 22:  
-The next attack. And you say to yourself, "You don't believe this is over."
+The next attack. And you say yourself you don't believe this is over.
 
 [01:15:53] Art Bell:  
 No, I don't.

@@ -2000,7 +2000,7 @@ What I found most ironic about the story is this hammer and sickle.
 Yes.
 
 [01:53:28] Robert Zimmerman:  
-Three weeks later is the fall of the Soviet Union. That was the last hammer and sickle to fly anywhere. It stood up there for another year before they finally got.
+Three weeks later is the fall of the Soviet Union. That was the last hammer and sickle to fly anywhere. It stood up there for another year before they finally got a crew up there to take it down.
 
 [01:53:35] Art Bell:  
 That's incredible. Where did you get this story?
@@ -2009,10 +2009,16 @@ That's incredible. Where did you get this story?
 Oh, I got this story from the horse's mouth. I interviewed both cosmonauts, Artsebarsky, I spent, and Sergei Krikalev. Krikalev was the last Soviet citizen on that same mission. He was the guy that got stuck up there when the Soviet Union fell for an extra six months. And I interviewed him for like three days. He's very fluent in English because he was the first Russian to fly on the shuttle.
 
 [01:54:00] Art Bell:  
-How much was there that you asked him about in that interview that he couldn't or wouldn't talk about
+How much was there that you asked him about in that interview that he couldn't or wouldn't talk about?
 
 [01:54:07] Robert Zimmerman:  
-Nothing, nothing, nothing he wouldn't talk. Nothing. Any question I asked him, they would talk, and he talked to me for hours. We spent about three days together. In fact, I can't- I'll tell you what I did find. The- You got to understand the way the Russian society is. They're still somewhat closed, but not anywhere like they used to be. They really want people to hear this story. And some of them, like any normal human beings, some of them are a little more suspicious than others. Some of them are more old-school, but they also want to tell their story.
+Nothing.
+
+[01:54:08] Art Bell:  
+Nothing at all?
+
+[01:54:08] Robert Zimmerman:  
+I didn't come across anything he wouldn't talk- Nothing. Any question I asked him, they would talk, and he talked to me for hours. We spent about three days together. In fact, I can't- I'll tell you what I did find. The- You got to understand the way the Russian society is. They're still somewhat closed, but not anywhere like they used to be. They really want people to hear this story. And some of them, like any normal human beings, some of them are a little more suspicious than others. Some of them are more old-school, but they also want to tell their story.
 
 [01:54:35] Art Bell:  
 There's also- there's an awful lot of death involved in the Russian space program that the world doesn't know about.

@@ -848,7 +848,7 @@ Yeah, I, Bryce, I saw the real deal.
 Okay,
 
 [00:54:45] Art Bell:  
-That close, 150 feet above my head. When I was 48 years old, I'd never seen another thing like you. Some lights in the skies, maybe a few green fireballs, meteors, whatever. But Bryce, I saw something that came directly over my head, and my wife was there as well, and we pondered for some time after we saw it, and I dragged her on the air, right, with me, and made her validate what I was saying. It was a close call, and I didn't know whether I ought to go on the air and tell everybody what I saw or not. But it changed my life.
+That close, 150 feet above my head. When I was 48 years old, I'd never seen another thing. Like you, some lights in the skies, maybe a few green fireballs, meteors, whatever. But Bryce, I saw something that came directly over my head, and my wife was there as well, and we pondered for some time after we saw it, and I dragged her on the air, right, with me, and made her validate what I was saying. It was a close call, and I didn't know whether I ought to go on the air and tell everybody what I saw or not. But it changed my life.
 
 [00:55:19] Bryce Zabel:  
 Well, how could it not change your life? You see something like that, and you say, "No one's telling us about these things," and there it is. And I, let's face it, you may not trust my account of something, but you trust your own account and you trust your own eyes.

@@ -637,10 +637,16 @@ Really.
 Yeah. And.
 
 [00:37:17] Art Bell:  
-You know, second caller in a row. What are the odds for that? He had a. He's been appointed as a. A watcher slash.
+You know, second caller in a row. What are the odds for that? He had a. He's been appointed as a. A watcher slash-
+
+[00:37:23] Caller 9:  
+Well, I don't think I-
+
+[00:37:25] Art Bell:  
+Warner.
 
 [00:37:25] Caller 9:  
-I was. I'm not appointed as anything, but it was just kind of, you know, at the time I was using, you know, I was using drugs and I cleaned up. But I think at the time I overdosed and that was God bringing me back to life, you know. And you know, that was a - it was a vision that I had. It was so real, and you know it was so gentle and kind and loving, you know, and I just wanted to share that with you.
+I was- I'm not appointed as anything, but it was just kind of, you know, at the time I was using, you know, I was using drugs and I cleaned up. But I think at the time I overdosed and that was God bringing me back to life, you know. And you know, that was a - it was a vision that I had. It was so real, and you know it was so gentle and kind and loving, you know, and I just wanted to share that with you.
 
 [00:37:52] Art Bell:  
 Well, you know, most people, of course, are going to interpret that as a side effect of the drugs you were taking.

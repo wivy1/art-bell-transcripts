@@ -275,16 +275,22 @@ And roughly speaking, if you look at the correlations of like the last three sun
 Okay, well, yeah,
 
 [00:19:33] David Wilcock:  
-I don't really know the answer, Art. You know, I look at this stuff and I try to pay attention to see the patterns. All I can say is that prior to 1960,
+I don't really know the answer, Art. You know, I look at this stuff and I try to pay attention to see the patterns. All I can say is that-
 
-[00:19:43] Art Bell:  
-How strong is the pattern?
+[00:19:42] Art Bell:  
+Prior to 1960, how strong is the pattern?
 
 [00:19:46] David Wilcock:  
 Everybody can see it in the book called *The End of Our Century*. That's on my website.
 
 [00:19:49] Art Bell:  
-Just give me an idea. Vocally, give me an idea. We don't have a graph, so-
+Just give me an idea.
+
+[00:19:50] David Wilcock:  
+There's a graph right there.
+
+[00:19:51] Art Bell:  
+Vocally, give me an idea. We don't have a graph, so-
 
 [00:19:54] David Wilcock:  
 Sure,

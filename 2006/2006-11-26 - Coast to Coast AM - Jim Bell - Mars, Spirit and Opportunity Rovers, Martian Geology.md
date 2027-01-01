@@ -1131,7 +1131,7 @@ It's enough. It's enough wind to lift these smoke-sized particles off the solar 
 Okay, let's go to the wildcard line, Jeff in Mountain View, California. You're on with Professor Bell.
 
 [02:13:30] Caller 8 (Jeff):  
-Good afternoon, Art. Good morning, Professor. Hey, listen, I need to redirect your attention to that skull. If you bear with me, Art, I sent you over a couple of fast blasts that actually pulls that image down from the marsrovers.jpl.nasa.gov site.
+Good afternoon, Art. Good morning, Professor. Hey, listen, I need to redirect your attention to that skull. If you bear with me, Art, I sent you over a couple of fast blasts that actually pulls that image down from the marsrover.jpl.nasa.gov site.
 
 [02:13:48] Jim Bell:  
 I'm just going by Art put it on his website, and it says there's a caption there that says it was taken on the Apollo 17 mission in December 1972. So

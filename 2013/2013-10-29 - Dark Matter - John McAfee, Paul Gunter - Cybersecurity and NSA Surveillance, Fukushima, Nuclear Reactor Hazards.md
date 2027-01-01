@@ -737,7 +737,7 @@ So-
 I had not heard that.
 
 [01:23:47] Paul Gunter:  
-They- yep, they have been sending very innovative robotic machinery sensors in there to get a picture, to get a reading, and these things don't return. I mean, we have opened a door to hell that cannot be easily closed, if ever. And this is, you know, so we've got those three cores that are melting. They could be somewhere in the concrete basement, burning their way through. They could have already burned through and entered into the ground. They, you know, they hopefully have formed a huge solid elephant foot of highly radioactive material that's cooled down in there. But we don't know.
+They- yep, they have been sending very innovative robotic machinery sensors in there to get a picture, to get a reading, and these things don't return. I mean, we have opened a door to hell that cannot be easily closed, if ever. And this is, you know, so we've got those three cores that are melting. They could be somewhere in the concrete basemat, burning their way through. They could have already burned through and entered into the ground. They, you know, they hopefully have formed a huge solid elephant foot of highly radioactive material that's cooled down in there. But we don't know.
 
 [01:24:39] Art Bell:  
 So you mean, Paul? I'm sorry to interrupt. You mean that even with robotic help, they don't know where the cores are?

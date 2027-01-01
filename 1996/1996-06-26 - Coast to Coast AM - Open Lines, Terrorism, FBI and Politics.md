@@ -2632,7 +2632,7 @@ It supposedly happened in a southern southwestern state, and somebody found a ch
 Yes.
 
 [02:37:23] Caller 37 (Mark):  
-It went after it with a 12-gauge shot- double-barrel shotgun.
+He went after it with a 12-gauge shot- double-barrel shotgun.
 
 [02:37:26] Art Bell:  
 That would explode one, all right.
