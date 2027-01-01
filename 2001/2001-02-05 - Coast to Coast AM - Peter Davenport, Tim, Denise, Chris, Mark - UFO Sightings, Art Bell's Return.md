@@ -641,16 +641,16 @@ A semi and a half.
 Long.
 
 [01:13:50] Art Bell:  
-A semi with a cab.
+A semi and a half long.
 
 [01:13:51] Denise:  
-Yeah.
+With a cab. Yeah.
 
 [01:13:52] Art Bell:  
-Oh man, that's big.
+Oh man, that's big. And-
 
 [01:13:53] Denise:  
-And that's relatively large, but it was low. I mean, it came out from the trees.
+That's relatively large, but it was low. I mean, it came out from the trees.
 
 [01:13:58] Art Bell:  
 Well, a semi and -

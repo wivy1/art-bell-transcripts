@@ -576,7 +576,7 @@ Oh, definitely volcanic.
 That's a new one. I hadn't heard that.
 
 [01:09:18] Caller 7 (Storm):  
-Well, that's because unlike the Ring of Fire, right, where the majority of the Earth volcanoes reside on the planet, right, those are all on fault lines. The volcanoes formed here is due to a thin spot in the crust as each landmass slides across it. Volcanoes
+Well, that's because unlike the Ring of Fire, right, where the majority of the Earth volcanoes reside on the planet, right, those are all on fault lines. The volcanoes formed here is due to a thin spot in the crust as each landmass slides across it. Volcanoes will form.
 
 [01:09:38] Art Bell:  
 Again. That's my point. If it's a thin spot and it's because of the weight, now where can I find out? It's documented that it was volcanic in nature.
@@ -995,10 +995,10 @@ Because they rampage across America and they hate men. Now let me tell you, lesb
 No, wait a minute. Wait a minute, J.C. It's not necessarily true. It might be, but it's not necessarily true. Robin, do you hate men?
 
 [01:28:31] Caller 12 (Robin):  
-Oh no!
+Oh no! And by the way, my cat is straight!
 
 [01:28:32] J.C.:  
-And by the way, my, if you haven't been in a fist fight with a lesbian, let me tell you, they'll take you to task.
+Well, have you ever been in a fist fight with a lesbian? Let me tell you, they'll take you to task.
 
 [01:28:38] Art Bell:  
 I'm sure. I'm sure that if she could have a shot at you right now, she'd - How about that, Robin?
@@ -1013,7 +1013,13 @@ What drove you away from men?
 I'm kind of a mouse. I don't. I don't do much rampage.
 
 [01:28:52] J.C.:  
-Oh, you're right. That's a lie. How many girls have you tried to steal away from men? How many married women have you tried to seduce in your time? With a Tupperware party, come on over for Tupperware.
+Oh, you're right. That's a lie.
+
+[01:28:54] Caller 12 (Robin):  
+I might have done some rampaging when I was young.
+
+[01:28:54] J.C.:  
+How many- how many girls have you tried to steal away from men? How many married women have you tried to seduce in your time? With a Tupperware party, come on over for Tupperware.
 
 [01:29:03] Caller 12 (Robin):  
 That's not too awful many. I'm kind of old for that now.

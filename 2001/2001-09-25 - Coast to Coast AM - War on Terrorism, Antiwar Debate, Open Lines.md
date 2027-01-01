@@ -2094,7 +2094,25 @@ Right. So, what would you say to the argument that you would go against the perp
 Hey, hold on, hold on. Just pause. So, we should go to war against corporate America. Do you get that, caller?
 
 [01:25:24] Caller 16 (Bill):  
-I don't know. He's got so many metaphors: car parking violations and free information. I mean, what we're talking about is a basic, simple thing. There is an act of war, and his argument is inherently flawed because he's talking about justice, like you know, if you write a ticket, you got a car. This is an act of war. There isn't any rule of law, and you know, we're going to go to court and all this stuff. They basically declared war on us. They bombed our people, our citizens. I mean, some of my friends have lived through World War II, and they are telling me that this is worse than Pearl Harbor was in any way. I don't see how anyone can compare this to, I don't know, any type of little type of argument about car parking violations, or I mean, this is totally out of the realm of possibilities.
+I don't know.
+
+[01:25:25] Caller 17 (John):  
+Justice.
+
+[01:25:25] Caller 16 (Bill):  
+He's got so many metaphors: car parking violations and
+
+[01:25:29] Caller 17 (John):  
+Law.
+
+[01:25:30] Caller 16 (Bill):  
+free information.
+
+[01:25:31] Caller 17 (John):  
+Function of law.
+
+[01:25:31] Caller 16 (Bill):  
+I mean, what we're talking about is a basic, simple thing. There is an act of war, and his argument is inherently flawed because he's talking about justice, like you know, if you write a ticket, you got a car. This is an act of war. There isn't any rule of law, and you know, we're going to go to court and all this stuff. They basically declared war on us. They bombed our people, our citizens. I mean, some of my friends have lived through World War II, and they are telling me that this is worse than Pearl Harbor was in any way. I don't see how anyone can compare this to, I don't know, any type of little type of argument about car parking violations, or I mean, this is totally out of the realm of possibilities.
 
 [01:26:20] Caller 17 (John):  
 Well, it's the function of law is what I was getting at. Nobody should kill an innocent civilian, no matter what. That's a fact.

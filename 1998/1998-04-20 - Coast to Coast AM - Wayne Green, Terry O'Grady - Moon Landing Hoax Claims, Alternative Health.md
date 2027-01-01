@@ -1767,7 +1767,13 @@ Make sense?
 Maybe, but I'm not. I'm not convinced there will not eventually be a sentience. Because I don't know what consciousness really is. We can say things like self-awareness, but we don't know what adds up to self-awareness, do we?
 
 [01:16:19] Wayne Green:  
-We don't really know. We don't know what consciousness is. We have just barely begun to investigate it, and regular, you know, I should say the regular scientists do everything they can to prevent that and not fund it. So and ridicule people that do that. So it's been a very difficult thing for. But as you learn more and more about what is known about consciousness, it is amazing. And of course, I've had experiences myself of telepathy and clairvoyance, and enough to convince me so that no skeptic can ever, you know, turn my belief in that. You know, when I had a problem with my first wife who wanted to commit suicide, my mother called up and said, "What's wrong? I know something's terribly wrong."
+No, of course we don't.
+
+[01:16:20] Art Bell:  
+We don't really know.
+
+[01:16:21] Wayne Green:  
+We don't know what consciousness is. We have just barely begun to investigate it, and regular, you know, I should say the regular scientists do everything they can to prevent that and not fund it. So and ridicule people that do that. So it's been a very difficult thing for. But as you learn more and more about what is known about consciousness, it is amazing. And of course, I've had experiences myself of telepathy and clairvoyance, and enough to convince me so that no skeptic can ever, you know, turn my belief in that. You know, when I had a problem with my first wife who wanted to commit suicide, my mother called up and said, "What's wrong? I know something's terribly wrong."
 
 [01:17:13] Art Bell:  
 Oh, I hear a million stories like that, Wayne.

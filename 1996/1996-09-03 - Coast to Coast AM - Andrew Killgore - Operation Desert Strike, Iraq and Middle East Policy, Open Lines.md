@@ -1382,10 +1382,10 @@ Well, we can rat-
 Un- un- unimpeded by our action.
 
 [01:48:44] Caller 12:  
-Well, we can ratchet the action up. In other words, we can show him that we're serious, and then we can slowly ratchet it up, and then eventually he'll get the message. In other words, if we did it all at one time, then there'd be people criticizing us for just you know butchering a lot of troops and innocent people. But this way, we can knock out his installations first. If that doesn't do it, we can ratchet the action up. We don't have to do it in a week. Okay,
+Well, we can ratchet the action up. In other words, we can show him that we're serious, and then we can slowly ratchet it up, and then eventually he'll get the message. In other words, if we did it all at one time, then there'd be people criticizing us for just you know butchering a lot of troops and innocent people. But this way, we can knock out his installations first. If that doesn't do it, we can ratchet the action up. We don't have to do it in a week or a month.
 
 [01:49:07] Art Bell:  
-Let me put you then in that position. I you know it's an interesting scenario you're laying out. If you are the president, and you do what the president has done to date, the two attacks, and Saddam responds by actively going after every aircraft that he can that goes over, shooting at him with whatever he's got left.
+Okay, well, let me put you then in that position. I you know it's an interesting scenario you're laying out. If you are the president, and you do what the president has done to date, the two attacks, and Saddam responds by actively going after every aircraft that he can that goes over, shooting at him with whatever he's got left.
 
 [01:49:29] Caller 12:  
 Mm-hmm.

@@ -1333,10 +1333,10 @@ No, but the
 I do.
 
 [01:47:38] Todd Standing:  
-tranquilizer gun expert that I had, he'd been doing it for 20 years. Everything.
+tranquilizer gun expert that I had, he'd been doing it for 20 years. Everything, tranquilizing deer.
 
 [01:47:41] Caller 14 (Steve):  
-Right, but you've never darted one of these animals. I have darted animals, and I've seen the reactions they can have when they come out of it. And if you're dealing with an unknown physiology, and you inject drugs into them, you don't know how you could actually kill one of these things.
+Right, but you've never darted one of these animals. I have darted animals, and I've seen the reactions they can have when they come out of it. And if you're dealing with an unknown physiology, and you inject drugs into them, you don't know how- You could actually kill one of these things.
 
 [01:47:52] Todd Standing:  
 That is absolutely correct, and that's what a zoologist and veterinarians have been telling me. And that's another reason why you know when you tranquilize one of these animals without knowing about their metabolism, you-I mean-you probably would kill them. It's most likely because we just know nothing about the species. So you're absolutely right, and I am strongly against capturing them or tranquilizing them in any way. But your question-you were getting onto something really good there. And oh, if we could just backpedal for a second, you.

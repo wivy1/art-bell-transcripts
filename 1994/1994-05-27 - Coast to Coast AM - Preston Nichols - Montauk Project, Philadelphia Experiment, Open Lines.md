@@ -3646,10 +3646,16 @@ What I'm saying is that-
 Use it throughout. Be consistent, sir.
 
 [02:45:46] Caller 38 (Charlie, Big C):  
-What I'm saying is that you guys do not understand the Second Amendment. That's all I'm saying. And we in the courts, the courts have said it.
+What I'm saying is that you guys do not understand the Second Amendment. That's all I'm saying. And we- and the courts, and the courts have said it, and that's fine.
 
-[02:45:54] Caller 41:  
-The right of the citizens are the militia as a whole. The right of the individual private citizen. If you look over in the legal definitions of the militia, the militia is any able-bodied male between the ages of 17 and 45 who is not an elected official or a member of the military.
+[02:45:53] Caller 41:  
+The right- the citizens are the militia as a whole.
+
+[02:45:57] Caller 38 (Charlie, Big C):  
+The right to the-
+
+[02:45:57] Caller 41:  
+It's the individual private citizen. If you look over in the dic- if you look over in the legal definitions of the militia, the militia is any able-bodied male between the ages of 17 and 45 who is not an elected official or a member of the military.
 
 [02:46:15] Caller 38 (Charlie, Big C):  
 When Oswald took that gun and pointed it at John Kennedy's head, was he part of the militia?

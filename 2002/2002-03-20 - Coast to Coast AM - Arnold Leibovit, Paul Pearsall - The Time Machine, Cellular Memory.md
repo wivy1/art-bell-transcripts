@@ -1222,13 +1222,13 @@ Again, these two stories, and we'll talk more about them tonight. These are repo
 You have personally.
 
 [01:22:49] Paul Pearsall:  
-The ones I caught, but I want. I thought those were just.
+The ones I caught, but I want. I thought those were just
 
 [01:22:52] Art Bell:  
 Oh, they are.
 
 [01:22:53] Paul Pearsall:  
-Stories.
+stunning stories.
 
 [01:22:55] Art Bell:  
 They are, and you know, is there? I mean, what do you? Are you then allowed to go back and say, "Guess what? I did a little checking," or you were unable?

@@ -2949,10 +2949,13 @@ No, I've been in technology all my life,
 So you don't have a problem with technology.
 
 [02:32:59] Caller 31 (Nate):  
-Oh no. The faster, the better.
+Oh no.
+
+[02:33:00] Art Bell:  
+The faster, the better.
 
 [02:33:01] Caller 31 (Nate):  
-Well, I don't know.
+Well, I don't know about- I think-
 
 [02:33:03] Art Bell:  
 Listen, NR. Listen, we gotta go. Say good night, America. Good night, America. From the high desert. Good night, America.

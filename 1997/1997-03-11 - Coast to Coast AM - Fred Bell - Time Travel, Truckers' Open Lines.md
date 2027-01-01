@@ -4986,7 +4986,7 @@ But you know, remember that guest you had on in January, Steve Gibbs.
 Yes.
 
 [03:22:40] Caller 60:  
-You remember he said you could specify putting in the date and.
+You remember he said you could specify punching in the date and year.
 
 [03:22:43] Art Bell:  
 Oh, I remember. Yes, of course.

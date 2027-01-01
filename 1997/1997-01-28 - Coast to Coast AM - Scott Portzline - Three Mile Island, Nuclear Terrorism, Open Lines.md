@@ -857,7 +857,7 @@ Right.
 Do you disagree with the...
 
 [01:15:59] Caller 6 (Lenny):  
-Well, I can tell you, I saw the films of what happened, and we had. In fact, I met the guy that did it. The...
+Well, I can tell you, I saw the films of what happened, and we had. In fact, I met the guy that did it. The operator that did-
 
 [01:16:08] Art Bell:  
 All right. You didn't let me finish my question.

@@ -654,10 +654,10 @@ No, well, you know, people thought I was running for governor. I'm not running f
 All right, thank you, and thank you, caller. Well, have they tried to do that, Sheriff? Are they liable to try to do that? Fire you?
 
 [00:38:22] Joe Arpaio:  
-Well, what I see, no, they can't fire. Well-
+Well, what I see, no, they can't fire me.
 
 [00:38:25] Art Bell:  
-They really can't fire.
+Well, they- they really can't fire you, that's true.
 
 [00:38:26] Joe Arpaio:  
 I mean, when election time comes, if they don't like me, I- I call it fire- Don't vote for me, in the sense they're firing me, so-

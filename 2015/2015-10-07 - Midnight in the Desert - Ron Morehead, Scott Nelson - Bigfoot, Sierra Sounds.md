@@ -1876,7 +1876,7 @@ For a long time I just threw those accounts out.
 And you've never seen that?
 
 [02:10:37] Ron Morehead:  
-I've never seen them disappear. Well, I thought, no, I Scott and I found some tracks that disappeared. Couldn't figure out where they went.
+I've never seen them dis- well, not that I know of. Scott and I found some tracks that disappeared. Couldn't figure out where they went.
 
 [02:10:44] Art Bell:  
 All right. Well, that's pretty good, actually. They just suddenly end.

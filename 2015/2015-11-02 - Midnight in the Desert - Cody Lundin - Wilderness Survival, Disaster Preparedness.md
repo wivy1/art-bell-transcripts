@@ -1358,7 +1358,7 @@ Mm-hmm.
 You've got to have air.
 
 [01:37:33] Cody Lundin:  
-No, you don't. It depends.
+No, you don't. It depends what you utilize.
 
 [01:37:35] Art Bell:  
 You got to have air, Cody. I got to have air.

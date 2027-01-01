@@ -1751,13 +1751,7 @@ Yes.
 How do we know that they're using all of their brains? Is it not equally possible they're simply using-
 
 [02:39:22] Lloyd Pye:  
-Oh no, no, no. They're not. They're not at all. Don't- I thought I made it clear. And let me reiterate. They're only using a narrow finger of ability. They, in other words, they have. If you imagine the partition is just a screen, there's a little tear, like a hole in it, where they can reach in and do these phenomenal things in math, in music, whatever.
-
-[02:39:43] Art Bell:  
-But they're not accessing the whole 90%?
-
-[02:39:45] Lloyd Pye:  
-No, no, just a narrow finger of light shining through the hole. They can go in there and see to that extent, but to us, it's blindingly phenomenal what they can do. Their abilities so much outstrip our normal geniuses.
+Oh no, no, no. They're not. They're not at all. Don't- I thought I made it clear. And let me reiterate. They're only using a narrow finger of ability. They, in other words, they have. If you imagine the partition is just a screen, there's a little tear, like a hole in it, where they can reach in and do these phenomenal things in math, in music, whatever. But they're not accessing the whole 90%. No, no, just a narrow finger of light shining through the hole. They can go in there and see to that extent, but to us, it's blindingly phenomenal what they can do. Their abilities so much outstrip our normal geniuses.
 
 [02:39:59] Art Bell:  
 Yep.

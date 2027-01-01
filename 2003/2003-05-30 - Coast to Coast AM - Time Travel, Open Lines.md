@@ -452,7 +452,10 @@ Okay. There was a report on television. Some meteorologists did a study with dus
 Mm-hmm.
 
 [00:35:03] Caller 3 (Dave):  
-Now, when the bacterium that was brought to the stratosphere would drop down through the precipitation, then that bacteria would be accountable for disease.
+Now, when the bacterium that was brought to the stratosphere would drop down through the precipitation, then that bacteria would be accountable-
+
+[00:35:17] Art Bell:  
+For disease.
 
 [00:35:18] Caller 3 (Dave):  
 Yes, sir.

@@ -199,19 +199,25 @@ I am familiar with all that's going on. I've researched this topic for years. I 
 Are you in broadcasting now?
 
 [00:09:30] Rodger Skinner:  
-Yes, I own a low power television station here in Fort Lauderdale that is going to be knocked off the air because it's a secondary service, and that's another thing I'd like to bring into this discussion. There are many needs here that we're talking about and trying to serve with this petition, the so-called hobby broadcasters or pirate radio operators that we've been talking about tonight. Yes, a lot of these have something to say. A lot of these are worthwhile and can serve their community and have been.
+Yes, I own a low power television station here in Fort Lauderdale that is going to be knocked off the air because it's a secondary service, and that's another thing I'd like to bring into this discussion. There are many needs here that we're talking about and trying to serve with this petition, the so-called hobby broadcasters or pirate radio operators that we've been talking about tonight. Yes, a lot of these have something to say. A lot of these are worthwhile and can serve their community and have been around the country.
 
 [00:09:59] Art Bell:  
-Even if it's nothing but a bark between records, that's a little you know.
+Even if it's nothing but a bark between records.
 
-[00:10:04] Rodger Skinner:  
-Well, no, no, see, you can't really.
+[00:10:02] Rodger Skinner:  
+That's a little, you know.
 
-[00:10:06] Art Bell:  
-I mean, if somebody wants to bark between records, I mean, fine.
+[00:10:04] Art Bell:  
+Well, no, no, see, you can't really-
 
-[00:10:08] Rodger Skinner:  
-I don't have to be open. In my petition, I don't say what you have to broadcast. I don't say that you have to be non-commercial or that you have to be commercial. But what I'm saying is, give you an example. I sunk my life savings into this television station here, this low-power TV station.
+[00:10:06] Rodger Skinner:  
+Well, I mean, if somebody wants to bark between records, I mean, fine. I have no-
+
+[00:10:09] Art Bell:  
+Then they ought to be able to do it.
+
+[00:10:10] Rodger Skinner:  
+In my petition, I don't say what you have to broadcast. I don't say that you have to be non-commercial or that you have to be commercial. But what I'm saying is, give you an example. I sunk my life savings into this television station here, this low-power TV station.
 
 [00:10:23] Art Bell:  
 Yeah.

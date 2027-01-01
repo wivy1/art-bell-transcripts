@@ -2341,8 +2341,8 @@ There'll be -
 [02:52:18] Michael Drosnin:  
 Definitely. And I feel so fortunate. I have always done exactly what I've wanted to, and somehow managed to make it work. And it's been a life of one adventure after another, none of which were intended. I did not start out to write a book about Howard Hughes. I was investigating a CIA clandestine project, and it led me to this break-in.
 
-[02:53:00] Art Bell:  
-All right, my friend, we gotta go.
+[02:52:59] Art Bell:  
+To Howard Hughes. All right, my friend, we gotta go.
 
 [02:53:01] Michael Drosnin:  
 I did not start to find the Bible Code. I stumbled over it by accident.
