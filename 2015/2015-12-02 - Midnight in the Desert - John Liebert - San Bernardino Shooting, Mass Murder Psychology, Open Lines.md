@@ -281,7 +281,7 @@ It's true.
 I work with two Marines who actually strongly advocate that young men, unfortunately, do not join the service at this very moment, due to the fact that their services may be needed here in the United States to defend the homeland, other than go overseas and fight. And I think that's a it's a terrible way of looking at the world, but unfortunately, I am personally sick and tired of these cowardly acts and what is going on in the world. And I, for one, would strongly advocate that citizens who, you know, want to be in a world where they don't have to worry about walking in the street would take care of themselves in a responsible fashion.
 
 [00:35:44] Art Bell:  
-All right, sir. Thank you very much for the call. I'm I am pro gun. All right. In other words, I think if you look, it's the Second Amendment. It's your right to have a gun, carry gun. If you pass, you know, for example, I have a carry permit. My wife has a carry permit. I went to school. Actually, I've been to school many times, and you find out, you know, when it's legal to shoot, when it's not legal to shoot. You find out how to safely use the weapon. You find out how to efficiently use the weapon. You know, you have to fire, so you have to go through some preparation to get a carry permit. And I wouldn't. I don't want to get into that argument tonight about guns, one way or the other. I simply believe that we should be allowed to have weapons if we can demonstrate that we are responsible. The guy who called up and repeated what the president said is right. You know, if you are on a no-fly list, well, probably you shouldn't be. You know, able to buy a gun. That's reasonable, but it's the small picture. The big picture is: what are we going to do about this? It's here now. I think in spades. Maybe I'm wrong, and I hope that I'm proven to be wrong. But I'd be just willing to bet you this is international terrorism on our porch. Hello there, Paul. You're on the air.
+All right, sir. Thank you very much for the call. I'm I am pro gun. All right. In other words, I think if you look, it's the Second Amendment. It's your right to have a gun, carry gun. If you pass, you know, for example, I have a carry permit. My wife has a carry permit. I went to school. Actually, I've been to school many times, and you find out, you know, when it's legal to shoot, when it's not legal to shoot. You find out how to safely use the weapon. You find out how to efficiently use the weapon. You know, you have to fire, so you have to go through some preparation to get a carry permit. And I wouldn't. I don't want to get into that argument tonight about guns, one way or the other. I simply believe that we should be allowed to have weapons if we can demonstrate that we are responsible. The guy who called up and repeated what the president said is right. You know, if you are on a no-fly list, well, probably you shouldn't be, you know, able to buy a gun. That's reasonable, but it's the small picture. The big picture is: what are we going to do about this? It's here now. I think in spades. Maybe I'm wrong, and I hope that I'm proven to be wrong. But I'd be just willing to bet you this is international terrorism on our porch. Hello there, Paul. You're on the air.
 
 [00:37:20] Caller 4 (Paul):  
 Hello, Art. Oh, hello, sir. How are you?
@@ -1643,7 +1643,13 @@ Okay, what they want to do is spread Islam across the entire planet, and while u
 Oh, but anybody can quote from anything. The fact of the matter is that is what they want. They have made their own interpretation that includes bringing about the end of days.
 
 [02:00:26] Caller 14:  
-There's nothing in anything that I know. Al Baghdadi said. I know you. You will not read it. States that there's nothing in any of their literature which states that, and it's it. I don't. I don't think that's what they're going for. I just wanted. I wanted to clear that that they want to spread Islam as far and wide as they possibly can around the world.
+There's nothing in anything that
+
+[02:00:29] Art Bell:  
+I know. I know, you will not read it.
+
+[02:00:29] Caller 14:  
+Al Baghdadi has said that states that. There's nothing in any of their literature which states that, and it's it. I don't. I don't think that's what they're going for. I just wanted. I wanted to clear that that they want to spread Islam as far and wide as they possibly can around the world.
 
 [02:00:44] Art Bell:  
 Well, certainly they do have had the attitude that either you convert or you die, right? They've had that attitude,

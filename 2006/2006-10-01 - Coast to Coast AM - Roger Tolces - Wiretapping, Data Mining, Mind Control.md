@@ -710,7 +710,7 @@ Okay. Well, how would you? How would we ever know that investigations like that 
 Well, that's illegal.
 
 [01:14:03] Roger Tolces:  
-Well, yeah, eventually the whole thing got busted. But the question is, is that when you allow unlimited wiretapping without warrants, without judicial surveillance, is this the normal corruption that follows, where information is gathered and dossiers are gathered about people, and these things sit there to the appropriate time when the government decides, well, this is somebody we need to take out. We'll just say that we had informants, and these, you know, we don't want to disclose the informants because they're undercover,
+Well, yeah, eventually the whole thing got busted. But the question is, is that when you allow unlimited wiretapping without warrants, without judicial surveillance, is this the normal corruption that follows, where information is gathered and dossiers are gathered about people, and these things sit there to the appropriate time when the government decides, "Well, this is somebody we need to take out. We'll just say that we had informants, and these, you know, we don't want to disclose the informants because they're undercover."
 
 [01:14:34] Art Bell:  
 Mm-hmm.

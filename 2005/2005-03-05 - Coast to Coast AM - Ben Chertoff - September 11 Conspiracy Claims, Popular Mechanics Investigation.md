@@ -702,7 +702,13 @@ Out of the windows.
 Yes.
 
 [01:36:57] Ben Chertoff:  
-I mean, it literally are the windows breaking, and that has led to the idea that those are explosions, demolition squibs. Those are controlled demolitions.
+I mean, it literally are the windows breaking, and that has led to the idea that those are-
+
+[01:37:03] Art Bell:  
+Explosions.
+
+[01:37:03] Ben Chertoff:  
+Demolition squibs. "Those are controlled demolitions."
 
 [01:37:06] Art Bell:  
 But in fact, they were what?

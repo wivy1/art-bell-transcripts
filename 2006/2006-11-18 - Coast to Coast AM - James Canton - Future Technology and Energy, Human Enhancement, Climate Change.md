@@ -118,7 +118,7 @@ McMoneagle. Yes.
 Yeah, and I have kind of a question. I kind of really never had an opinion either way on it, but after reading this, I'm currently in the military. Do you think they're still recruiting that type of way? I mean, just coming into you.
 
 [00:22:42] Art Bell:  
-I do. Yeah, yeah. The answer is I do. Now, every single one of the remote viewers says that there is no current program, but I'm suspicious of that for a whole lot of reasons. One, it's only the current or the you know the past remote viewers, the ones that we knew were remote viewers in the CIA program. They are the only ones who are saying we don't have a program now. Everybody else suspects, including me, that we do. If you know what they say doesn't make sense. They say on the one hand it worked, we could find gas canisters and all that kind of terrible stuff on the other side of the world. Boy, if it worked, then we would still be using it, wouldn't we?
+I do. Yeah, yeah. The answer is I do. Now, every single one of the remote viewers says that there is no current program, but I'm suspicious of that for a whole lot of reasons. One, it's only the current or the you know the past remote viewers, the ones that we knew were remote viewers in the CIA program. They are the only ones who are saying, "We don't have a program now." Everybody else suspects, including me, that we do. If... You know, what they say doesn't make sense. They say on the one hand, "It worked. We could find gas canisters and all that kind of terrible stuff on the other side of the world." Boy, if it worked, then we would still be using it, wouldn't we?
 
 [00:23:28] Caller 2 (Brian):  
 That's my point. That's what I was kind of confused on.

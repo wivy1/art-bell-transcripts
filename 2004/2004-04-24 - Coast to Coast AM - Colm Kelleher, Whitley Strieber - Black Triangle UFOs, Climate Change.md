@@ -216,10 +216,10 @@ Yeah, and that's exactly the kind of thing we absolutely do not need, because th
 Well, here's the part I don't get with the barrage of mainstream scientific recent alerts that have been issued Woods Hole and such. Why parallel with that would the administration be so solidly still on this "it's not happening" thing?
 
 [00:29:31] Whitley Strieber:  
-This is an administration like a few others. Like it's a lot like oddly enough the last Texas administration, the Johnson administration, in this respect, has a tremendous amount of trouble changing its direction. They really have trouble saying we want to do this another way now. This is not working right.
+This is an administration like a few others. Like it's a lot like oddly enough the last Texas administration, the Johnson administration, in this respect, has a tremendous amount of trouble changing its direction. They really have trouble saying, "We want to do this another way now. This is not working right."
 
 [00:29:58] Art Bell:  
-Or even we could have been wrong, and the science is now here.
+Or even, "We could have been wrong, and the science is now here."
 
 [00:30:02] Whitley Strieber:  
 God forbid we were wrong. I mean, Lyndon Johnson couldn't do that, and George. Maybe it's something in the culture of Texas that makes it hard for people to do that.

@@ -2295,10 +2295,16 @@ Yeah, I'm completely amazed. The fact is, people have to wake up. There's no deb
 Well, that's my thing too. But as you listen tonight, it's obvious to me that the more time that goes by, the more of this we're going to be getting. So I think the window for action might be closing.
 
 [01:34:04] Caller 19 (Dave):  
-Exactly. People have to wake up. A man has walked into your home, walked through your yard, smashed down your door, killed your women and children. There's no alternative. And if you're a true American, New York is part of your backyard, your community, your town, your state. It's so easy to say, well, that's that happened down there. I don't know anybody down there. It's easy to turn my back on it, and I think a lot of people are questioning their own true colors. I agree with you. There's a really I have to. You know what?
+Exactly. People have to wake up. A man has walked into your home, walked through your yard, smashed down your door, killed your women and children. There's no alternative. And if you're a true American, New York is part of your backyard, your community, your town, your state. It's so easy to say, well, that's that happened down there. I don't know anybody down there. It's easy to turn my back on it, and I think a lot of people are questioning their own true colors.
+
+[01:34:38] Art Bell:  
+I agree with you.
+
+[01:34:39] Caller 19 (Dave):  
+There's a really- and I have to admit to-
 
 [01:34:41] Art Bell:  
-Some of it, sir, is fear. I think just outright fear.
+You know what? Some of it, sir, is fear. I think just outright fear.
 
 [01:34:45] Caller 19 (Dave):  
 Well, and I have to ask myself if I- I'm handicapped, but if I was able to, would I go and die for my country right now? And I, you know, everybody. I think there's a lot of people asking themselves, you know, how much I can understand the anti-sentimism. Is you know, you look back at the fact that we kept a president in office who just cheated on his vows before God, cheated on his wife and his daughter, and we kept him in office. I never-that was a shock to me back then. And I don't know if anyone's aware of it, but as of a little past ten o'clock Sunday night, the big name in the news before we this happened, the September 11th, was Gary Condit.
