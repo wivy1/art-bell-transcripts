@@ -251,8 +251,8 @@ Nothing. I mean, if this thing passes and you've got less than 3 ounces of marij
 [00:27:08] Art Bell:  
 All right. Here's somebody in Lawrence, Kansas who fast blast me. It's like they say the difference between a drunk driver and a stoned driver is that a drunk driver will run a stop sign while the stoned driver waits for it to turn green. But you know nobody is suggesting that anybody ought to be out driving under the influence of marijuana, are they?
 
-[00:27:27] Billy Rogers:  
-Absolutely. And this initiative bans driving under the influence of marijuana.
+[00:27:26] Billy Rogers:  
+No. Absolutely. And this initiative bans driving under the influence of marijuana.
 
 [00:27:31] Art Bell:  
 As it should.

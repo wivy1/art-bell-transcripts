@@ -1694,7 +1694,13 @@ Pretty good.
 And then one of the one of my girls and I went to meet him at a place of his choice, and he brought along several of his buddies, and I gave him $800 back for my camera equipment and told him he could have the girl that was with me for the night. I mean, young woman. And in a matter of no time, the big arrest went down in a Chinese restaurant in Chinatown in Chicago. It was a lot of fun. Guns were flying. It was great fun. We arrested five or six guys and turned out they were an Asian burglary ring. And we when we went to their homes, we were able to recover a tremendous amount of stolen goods.
 
 [01:31:57] Art Bell:  
-I don't suppose you have any tapes that they let you keep of that radio time. No, that'd make great radio. That I'm telling you, make great radio.
+I don't suppose you have any tapes that they let you keep of that radio time?
+
+[01:32:03] Candice DeLong:  
+No.
+
+[01:32:04] Art Bell:  
+That'd make great radio. That I'm telling you, make great radio.
 
 [01:32:07] Candice DeLong:  
 I tell you, the next day in one of the papers in Chicago, I went in the office and somebody held it up and they said, "Hey, DeLong, check this out." And they held up this newspaper and front page headline: "FBI uses hooker scam to bust Asian burglary ring." It was a lot of fun.
