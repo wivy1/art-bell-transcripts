@@ -1315,10 +1315,10 @@ And the rope broke.
 The rope breaks.
 
 [01:07:19] Art Bell:  
-That's really, really depressing. So, no doubt, you probably there's no other way to kill yourself. Stepping in front of an eighteen wheeler, fire, all the usual things.
+That's really, really depressing. So, no doubt, you probably there's no other way to kill yourself. Stepping in front of an eighteen wheeler, fire, all the usual things that might get you.
 
 [01:07:30] Caller 9:  
-I must be killed. So one of you.
+I must be killed by one of you.
 
 [01:07:33] Art Bell:  
 By a human.
@@ -4555,10 +4555,10 @@ That is true.
 You know, I would like to know first of all. Maybe you can tell me why so few females travel in time. I've hardly had any. You're like one of the first.
 
 [02:51:14] Caller 30 (Rachel):  
-You know, I think the biggest reason for that is because they can see everything.
+You know, I think the biggest reason for that is because they can see everything. No, they can't read-
 
 [02:51:20] Art Bell:  
-No, they can't read. Is there some sort of estrogen blocking?
+Is there some sort of estrogen block in the ether?
 
 [02:51:23] Caller 30 (Rachel):  
 No, there's no estrogen block. They feel you know, and as most people know, women feel a lot, and it has nothing to do with estrogen. They feel more, and it's hard. They can't read your thoughts or anything like that. It has nothing to do with that.

@@ -283,7 +283,7 @@ Well, you never know.
 [00:33:14] Andrew Karam:  
 Yeah, but I was logged onto that before or before going on the air, and one of the people there said that it sounded as though one of the key terms was trained professionals, and I pointed out or I replied that yeah, that is one of the key things. But then I also pointed out that we rely on trained professionals everywhere. Yeah, and the example I use is I wouldn't want my son to cut my hair. Yeah, obviously running a nuclear reactor takes a lot more training than cutting hair. But the thing is that pretty much every place we look, we're relying on trained professionals to do a good job, and in some cases to keep us safe.
 
-One of the other things that we rely on, and I know that this kind of verges into politics, and I apologize for that. But we also need to have the trained regulators to make sure just to keep everybody on their toes. Kind of like in the navy, we had inspections from time to time. You know, the captain didn't really care if my shoes were brightly shined, but he realized that if he checked out my uniform from time to time, it at least made or he was at least satisfied that I had all the uniform pieces and that they were you know the right materials and everything. And what I mean by that is that during a fire, if you're wearing say all-polyester shoes or pants or whatever those can melt to your skin, and that's not good. So by having these inspections from time to time, we just make sure that we were doing everything appropriately.
+One of the other things that we rely on, and I know that this kind of verges into politics, and I apologize for that. But we also need to have the trained regulators to make sure just to keep everybody on their toes. Kind of like in the navy, we had inspections from time to time. You know, the captain didn't really care if my shoes were brightly shined, but he realized that if he checked out my uniform from time to time, it at least made or he was at least satisfied that I had all the uniform pieces and that they were you know the right materials and everything. And what I mean by that is that during a fire, if you're wearing say all-polyester shoes or pants or whatever those can melt to your skin, and that's not good. So by having these inspections from time to time, he just made sure that we were doing everything appropriately.
 
 [00:34:39] Art Bell:  
 Okay, Andy, I you know the trained professionals part of it. I'm with you there. Now, if we're depending on our Congress, our senators to implement the right kind of checks and be sure that regulation is as it should be, I'm not with you at all, Andy. I mean, look what happened with the banks in 2008. These are the guys we're going to depend on to oversee any future nuclear plants that might be built or you know the regulation of the ones that exist right now. If that's the case, I'm not with you at all.
@@ -505,7 +505,7 @@ No, that's a very real concern.
 Uh huh.
 
 [00:51:23] Andrew Karam:  
-I do not know what it is that they're doing about that, but yeah, the way that something like that could happen would be if it were to collapse, lose its cooling water, and before they could start to cool it again, if the temperature increased to the point where the spent fuel were to melt, yeah, and then you could start releasing some of the more volatile radionuclides like the cesium-137 into the air by now. Yeah, by now pretty much all the iodines decayed away. But that's a plausible scenario.
+I do not know what it is that they're doing about that, but yeah, the way that something like that could happen would be if it were to collapse, lose its cooling water, and before they could start to cool it again, if the temperature increased to the point where the spent fuel were to melt, yeah, and then you could start releasing some of the more volatile radionuclides like the cesium-137 into the air. By now- Yeah, by now pretty much all the iodines decayed away. But that's a plausible scenario.
 
 [00:51:54] Art Bell:  
 I'm sorry to hear that.
@@ -2412,7 +2412,7 @@ Oh no! When Chernobyl happened, I was at his house, and he got woke up by MPs an
 Well, a lot of people got up in the middle of the night for that one, I'm sure.
 
 [02:51:52] Andrew Karam:  
-And when Chernobyl went off, I was on my very first time at sea. It was for a 10 week at sea period off the coast of the Soviet Union, and what we heard, we were near Vladivostok, and they just said, okay, anytime you guys come up to satellite, pull an air sample and see how much radioactivity is there because there were some problems with the Soviet reactor. So we detected fallout even in or near Vladivostok from the Chernobyl accident.
+And when Chernobyl went off, I was on my very first time at sea. It was for a 10 week at sea period off the coast of the Soviet Union, and what we heard, we were near Vladivostok, and they just said, okay, anytime you guys come up to ventilate, pull an air sample and see how much radioactivity is there because there were some problems with the Soviet reactor. So we detected fallout even in or near Vladivostok from the Chernobyl accident.
 
 [02:52:17] Art Bell:  
 Wow, that's a long way away.

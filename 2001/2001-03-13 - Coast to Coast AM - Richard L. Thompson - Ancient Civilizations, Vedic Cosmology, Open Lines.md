@@ -1278,7 +1278,7 @@ Oh, okay. Very interesting. Okay. Have you found that you find yourself making c
 Yes, there's some common cause there.
 
 [01:48:46] Caller 3 (Mike):  
-Okay. I had the pleasure of recently attending one such, and they were pointing out things like what they call interstratate fossils, in other words, where one fossil goes across what's supposedly several million years of strata in geological time, and that sort of thing.
+Okay. I had the pleasure of recently attending one such, and they were pointing out things like what they call interstriate fossils, in other words, where one fossil goes across what's supposedly several million years of strata in geological time, and that sort of thing.
 
 [01:49:01] Richard L. Thompson:  
 Well, of course, the one school of Christian creationism wants to make everything very young.
@@ -1750,7 +1750,7 @@ This is Nick of Mar Vista.
 Hi, Nick,
 
 [02:16:33] Caller 8 (Nick):  
-And I want to mention a metal alloy. It's actually a carbon alloy that could revolutionize the world. It's been quietly entering our products, and it is not as much publicized as you would think it would be. And I want to bring it to his awareness because I mentioned that super alloy that was in the Shastra book.
+And I want to mention a metal alloy. It's actually a carbon alloy that could revolutionize the world. It's been quietly entering our products, and it is not as much publicized as you would think it would be. And I want to bring it to his awareness because they mentioned that super alloy that was in the Shastra book.
 
 [02:16:48] Art Bell:  
 Yes, what alloy are you talking about?

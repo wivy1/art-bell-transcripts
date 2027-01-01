@@ -3255,7 +3255,13 @@ I know, and the minute he made it, I knew I wanted that debate. Now I can't find
 Yeah, well, you know, that's symptomatic of what's going on in the country. Everybody should get a pardon because everybody else did something and made him do it.
 
 [03:02:28] Art Bell:  
-I thought you were going to say it's symptomatic of liberals in general. Well, and of the phone company that I lost him. We broke the up the phone company, and now look what happens.
+I thought you were going to say it's symptomatic of-
+
+[03:02:31] Caller 46 (Don):  
+Liberals in general.
+
+[03:02:33] Art Bell:  
+Well, and of the phone company that I lost him. We broke the up the phone company, and now look what happens.
 
 [03:02:38] Caller 46 (Don):  
 Well, I'm sure it's a conspiracy.

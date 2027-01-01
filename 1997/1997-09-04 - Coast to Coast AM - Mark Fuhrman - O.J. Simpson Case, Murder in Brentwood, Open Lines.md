@@ -767,7 +767,7 @@ But once they realized this is probably Nicole Brown Simpson, I knew it. This is
 Did you have any particular emotions when you heard that Vannatter and Lange were getting the case? In other words, did you have any knowledge about Vannatter and Lange from all the previous years that worried you when you heard they got they were getting the case?
 
 [01:27:41] Mark Fuhrman:  
-No, I didn't. I didn't even know them, and I, you know, I think there's another little thing about not knowing a detective. They've been on that long, and they're working robbery homicide. I knew quite a few people at robbery homicide, but their name had never come up, and my name was well known down there. I had been on twenty, I think almost two years before, because I was one of the people that really understood and was very successful in investigating carjackings. So my reputation, robbery homicide, was already well thought of, but their reputation didn't precede them, which in hindsight is kind of odd.
+No, I didn't. I didn't even know them, and I, you know, I think there's another little thing about not knowing a detective. They've been on that long, and they're working robbery homicide. I knew quite a few people at robbery homicide, but their name had never come up, and my name was well known down there. I had been on 20/20, I think almost two years before, because I was one of the people that really understood and was very successful in investigating carjackings. So my reputation, robbery homicide, was already well thought of, but their reputation didn't precede them, which in hindsight is kind of odd.
 
 [01:28:28] Art Bell:  
 This is totally off subject, but you said you used to train people how to shoot, how to use a gun.
@@ -905,7 +905,7 @@ I would say that's true. But I think there's just a little bit of respect for pr
 Sure.
 
 [01:42:44] Mark Fuhrman:  
-They're hiding in the bushes in the middle of the Bahamas or in Monaco. Aren't we going just a little bit too far there? Are we creating a paranoia about private moments? And when you really want to make them private, you have to go to the extremes of trying to have a completely armored car, tinted windows, a bodyguard driver, and you want to evade these people that continually probe and prod at every movement you make. I don't know. It's a big mess, and I don't think anybody's going to solve it by law, and nobody's going to solve it by guilt. It happened, and I hope some people realize that they can probably get what they want if they just are a little more patient and a little more respectable.
+They're hiding in the bushes in the middle of the Bahamas or in Monte Carlo. Aren't we going just a little bit too far there? Are we creating a paranoia about private moments? And when you really want to make them private, you have to go to the extremes of trying to have a completely armored car, tinted windows, a bodyguard driver, and you want to evade these people that continually probe and prod at every movement you make. I don't know. It's a big mess, and I don't think anybody's going to solve it by law, and nobody's going to solve it by guilt. It happened, and I hope some people realize that they can probably get what they want if they just are a little more patient and a little more respectable.
 
 [01:43:33] Art Bell:  
 All right. So, it's just a tragedy. I mean, we've got a drunk driver. The level at which they declare you legally drunk in Britain is a little different than it is here. How much? I think it was 0.175 or something like that.
@@ -1955,10 +1955,10 @@ Hi. Two things, real quick. I want to recommend a book to you about time travel.
 Okay.
 
 [03:20:58] Caller 11 (Nancy):  
-It's an excellent one, the best one I've ever read. It's by a man named Patrick O'Leary called Door Number Three.
+It's an excellent one, the best one I've ever read. It's by a man named Patrick O'Leary called Door Number Three. Fabulous read.
 
-[03:21:05] Art Bell:  
-Fabulous read. I like the title already. Door.
+[03:21:06] Art Bell:  
+I like the title already. Door.
 
 [03:21:08] Caller 11 (Nancy):  
 It's an incredible read. Also, I want to say to you that you know it has been prophesized that at this time when the major earth changes start and we go through this period, that a lot of people will be leaving the planet in different ways. Especially a lot of people in the light.
@@ -2048,7 +2048,7 @@ Yeah, I re-
 What came out was terrible.
 
 [03:25:03] Art Bell:  
-Yeah, I vaguely remember. I vaguely remember something about that. But anyway, whether or not he did use the word, it's obvious he did. Technically or really, he lied. You really don't know if a person is truly a racist person or not. And I, you know, I talked to him about that. This thin blue line. In other words, if you're pleasing in a community, that's mainly black, I think he said he was in Watts, right?
+Yeah, I vaguely remember. I vaguely remember something about that. But anyway, whether or not he did use the word, it's obvious he did. Technically or really, he lied. You really don't know if a person is truly a racist person or not. And I, you know, I talked to him about that. This thin blue line. In other words, if you're policing in a community, that's mainly black, I think he said he was in Watts, right?
 
 [03:25:33] Caller 12 (Dave):  
 Mm-hmm.

@@ -637,13 +637,7 @@ I think it's exactly like any other creative ability because it is one of the cr
 Does it relate to IQ?
 
 [00:59:56] Stephan A. Schwartz:  
-No.
-
-[00:59:56] Art Bell:  
-No, it's not.
-
-[00:59:58] Stephan A. Schwartz:  
-It does not relate to IQ.
+No. No, it specifically does not relate to IQ.
 
 [00:59:59] Art Bell:  
 Isn't that interesting? And the reason that's interesting is because you may recall in school there were those kids who got straight A's. Oh, I remember those kids, straight A's, and they didn't even have to really try. And yet, a lot of those kids are not the ones who went on to manage and become CEOs of large corporations and become very successful. Many of them languished in academia or just didn't do well in life at all.
@@ -679,7 +673,7 @@ Brahms says that he was in a kind of an exalted. He calls it an exalted trance s
 Well, then should we revere him for the wonderful talent and ability, musical ability that he had, or should we imagine that his psi ability was simply incredible, and that he may have in effect remote viewed and plucked this from nonlocal consciousness, and really isn't due that sort of credit at all?
 
 [01:02:36] Stephan A. Schwartz:  
-No, no, no, no, no, no, not over the top there.
+No, no, no, no, no, no, you went over the top there.
 
 [01:02:39] Art Bell:  
 I know.
@@ -903,8 +897,8 @@ Yeah. Well, no, the great danger I'm worried about is climate change.
 [01:22:44] Art Bell:  
 Yes, I know.
 
-[01:22:45] Stephan A. Schwartz:  
-But other than yes, well, you know, the Middle East. The problem is that we aren't honest with ourselves. Nobody's honest with themselves in the whole deal. We who support democracy don't support democracy because we have a drug addiction as a culture. We, I mean, you know, you can really see history as a series of addictions, and the problem with the Middle East is that the United States is a junkie, and our dealer is a corrupt, non democratic, but always willing to deal supplier.
+[01:22:44] Stephan A. Schwartz:  
+That's the big one. But other than yes, well, you know, the Middle East. The problem is that we aren't honest with ourselves. Nobody's honest with themselves in the whole deal. We who support democracy don't support democracy because we have a drug addiction as a culture. We, I mean, you know, you can really see history as a series of addictions, and the problem with the Middle East is that the United States is a junkie, and our dealer is a corrupt, non democratic, but always willing to deal supplier.
 
 [01:23:19] Art Bell:  
 Yes.

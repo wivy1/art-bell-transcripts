@@ -771,7 +771,7 @@ None of it does.
 And you've really documented the fact that more a very large number of geniuses were born in that area following that explosion.
 
 [01:22:58] Paul Stonehill:  
-There is more. There is more. And once and we get into the area of the intelligence, foreign intelligence interest in the area, you will read about the MI5 and one scandalous story. We also get somehow to the SDI research and scientists who had disappeared in England, a number of scientists who had studied UFOs. Now the British will-I'm sorry-SDI research, not UFOs. The British were very much interested in what was going on in Antarctica and in the so-called Kama weapons. True or not, I don't know. But I have to present information available to us, and it all ties in. And at the same time, it still is one of the biggest mysteries there can be.
+There is more. There is more. And once and we get into the area of the intelligence, foreign intelligence interest in the area, you will read about the MI5 and one scandalous story. We also get somehow to the SDI research and scientists who had disappeared in England, a number of scientists who had studied UFOs. Now the British will-I'm sorry-SDI research, not UFOs. The British were very much interested in what was going on in Tunguska and in the so-called comet weapons. True or not, I don't know. But I have to present information available to us, and it all ties in. And at the same time, it still is one of the biggest mysteries there can be.
 
 [01:23:46] Art Bell:  
 So anyway, your conclusion is that two actual ships collided, producing some sort of radioactive explosion.

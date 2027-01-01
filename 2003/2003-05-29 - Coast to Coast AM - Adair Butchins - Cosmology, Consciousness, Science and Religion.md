@@ -68,13 +68,7 @@ Here's what I can tell you. Here's what I've done so far. You see, actually, ini
 I can understand that, and you don't want to fry your equipment either.
 
 [00:29:05] Art Bell:  
-Yeah, that's right. So here's what I can tell you. You could take either one of the legs coming in on the 450 ohm twin lead and hit ground with it, and you'd see a good spark, and then if you would measure it, you know, to keep a probe from voltmeter on it the whole time while you hit ground and let loose, there was no detectable rise time. In other words, that voltage was bang
-
-[00:29:28] Caller 1:  
-Right there,
-
-[00:29:28] Art Bell:  
-Right back there as soon as the short was lifted. Yeah, I know.
+Yeah, that's right. So here's what I can tell you. You could take either one of the legs coming in on the 450 ohm twin lead and hit ground with it, and you'd see a good spark, and then if you would measure it, you know, to keep a probe from volt-ohmmeter on it the whole time while you hit ground and let loose, there was no detectable rise time. In other words, that voltage was bang right there, right back there as soon as the short was lifted. Yeah, I know.
 
 [00:29:35] Caller 1:  
 So, does it then dissipate completely, or does there continue to be a residual voltage once you put it to ground? In other words, if you

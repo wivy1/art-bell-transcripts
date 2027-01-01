@@ -1083,7 +1083,7 @@ I have a question for Derrel and an offer, I suppose. It seems to me that throug
 Well, here's the thing, caller. That's very interesting, and I'd love to talk with you further about that. But why would you be willing to write a six figure check, without high six-figure. I think you said, without having an awful lot of details, if not most of the details of what you would be investigating?
 
 [02:15:11] Caller 12 (Stephen):  
-Well, that is why I would I place the castle there of being able to be at his side.
+Well, that is why I would I place the codicil there of being able to be at his side.
 
 [02:15:19] Art Bell:  
 Yeah, but you wouldn't write the check until you knew, right?
@@ -1202,8 +1202,8 @@ But it seems to me a little bit like you have some idea set in your mind that yo
 [02:23:45] Derrel Sims:  
 Well, I have my own ideas.
 
-[02:23:47] Caller 14 (Myra):  
-It might not hard to take a little bit. It's almost like a politician talking a little bit was the impression, and I don't mean it in any disrespect to you. I'm just telling you my first time kind of impression of hearing you speak. There was a little bit of that kind of you know politician talk almost going on of like not really answering questions, and it's just as a listener who's trying to just you know listen to something objectively. It's a little hard for me to take you seriously sometimes, and I'm just wondering if you have like a reason that you've gotten to that point where you speak that way, or what you know what's your perspective on that?
+[02:23:46] Caller 14 (Myra):  
+And I find that hard to take a little bit. It's almost like a politician talking a little bit was the impression, and I don't mean it in any disrespect to you. I'm just telling you my first time kind of impression of hearing you speak. There was a little bit of that kind of you know politician talk almost going on of like not really answering questions, and it's just as a listener who's trying to just you know listen to something objectively. It's a little hard for me to take you seriously sometimes, and I'm just wondering if you have like a reason that you've gotten to that point where you speak that way, or what you know what's your perspective on that?
 
 [02:24:19] Derrel Sims:  
 Well, my perspective, from where my point of view is, generally speaking, right brain dominant people tend to tell stories, and they tend to lean upon illustration, metaphor, and this sort of thing. Whereas primarily a left brain dominant, they're interested in extreme specifics, and they want details that are that collate their experience. There are something that they can relate to in a in the same fashion. The problem in the UFO world is that there is not a lot of physical evidence that's out there, and most of the evidence that we do find is already tainted. The forensic labs and others that we've talked to and professors want this evidence in pristine form. They would prefer that you bring people in with fluorescence on them from alleged alien contact. They would prefer that you just bring them into the university, just fly them in there, and they'll take the evidence themselves. Well, that's really expensive to do, and most people are not going to fly all over the country to get some material removed from them that they feel like was part of their experience. So we're at a we're in a catch-22.

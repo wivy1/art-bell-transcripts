@@ -593,7 +593,19 @@ There you are. So it may be that in some way, with statements like the ones he w
 Absolutely.
 
 [00:32:35] Art Bell:  
-I mean, they go, they sit in their offices, go, "Oh yeah, Bin Laden." He's been saying that for a long time. Put that aside, right? But to imagine that U.S. intelligence community knowingly, anybody under the president, knowingly rejected absolute information that this was coming, I don't buy it.
+I mean, they go, they sit in their offices, go, "Oh yeah, Bin Laden." He's been saying that for a long time. Put that aside, right?
+
+[00:32:41] Caller 9:  
+That's a possibility.
+
+[00:32:41] Art Bell:  
+But to imagine that U.S. intelligence community knowingly, anybody under the president, knowingly rejected absolute information that this was coming-
+
+[00:32:48] Caller 9:  
+No, there is somebody under the president. Not the president. Not the president.
+
+[00:32:52] Art Bell:  
+I don't buy it.
 
 [00:32:53] Caller 9:  
 Well, maybe not. I just want to say that you're an icon like Arthur Godfrey and Long John Nebel and all the greats. I think you're terrific. It's been a pleasure talking to you.

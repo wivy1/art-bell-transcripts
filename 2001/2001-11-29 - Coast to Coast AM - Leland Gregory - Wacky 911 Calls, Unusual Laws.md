@@ -2510,10 +2510,16 @@ Yeah, it was several phone calls, right? And right, she finally laid into him.
 Mm-hmm. And see, and that's one thing I want people to know is please don't crank 911, especially now, I mean, with everything that's going on, you should never do it to begin with. But if you do decide to be clever and think you're going to wind up on the next CD, remember that there is now enhanced 911.
 
 [01:30:12] Art Bell:  
-Where they get you? They have a- Where they get you immediately?
+Where they get you? They have your address.
 
-[01:30:14] Leland Gregory:  
-Well, there's an payphone or a cell phone.
+[01:30:13] Leland Gregory:  
+Where they get you immediately,
+
+[01:30:14] Art Bell:  
+Well, there's-
+
+[01:30:15] Leland Gregory:  
+even at a payphone or a cell phone.
 
 [01:30:16] Art Bell:  
 Also, a lot of people that decided to get real pranky with white powder, and most of those people are now contemplating their act in jail.
@@ -4743,7 +4749,7 @@ Take care. It is. And as my guest the other night said, and as I've been telling
 Hello, Art. Art, I've got two words that will make a lot of the cloning opponents think twice, and a second two words that could even make Ashcroft think twice. And the first two words, well, they're self-explanatory because I'm talking about creativity and spirituality unparalleled. And the first two words are George Harrison, and that wouldn't convince Ashcroft, but I've got something for him too. And those two words are national security.
 
 [02:27:54] Art Bell:  
-Yeah, well, even the words George Harrison don't convince me. I don't know. Listen, I'm thinking really hard about this. I think this cloning issue is so serious, and I know that it would make sense to be able to bring somebody like George back, to have another George Harrison or another John Lennon or another. Oh, there are so many great minds and talents that we could imagine calling back to Earth through cloning. But no, I feel it's wrong. I think cloning is wrong. I see where it can go. I see where it will inevitably go. I don't know that my feelings are going to stop it. Probably nothing is going to stop it, but we are going to make a terrible, terrible mistake if we proceed. It's never stopped us before, has it? We built the bomb. We used the bomb. We have stockpiles of the bomb. We've not blown ourselves yet off the face of the earth, but it's still possible. And they went ahead. And cloning might be in that category. If cloning gets out of control, no matter how well to bring back the George Harrisons and maybe the Kennedys and all the rest of it? Not worth it. Not worth it, and not right. And there's just something wrong with it. And maybe that's my age showing, but I don't think so. Mark my words. West of the Rockies, you're on the air.
+Yeah, well, even the words George Harrison don't convince me. I don't know. Listen, I'm thinking really hard about this. I think this cloning issue is so serious, and I know that it would make sense to be able to bring somebody like George back, to have another George Harrison or another John Lennon or another. Oh, there are so many great minds and talents that we could imagine calling back to Earth through cloning. But no, I feel it's wrong. I think cloning is wrong. I see where it can go. I see where it will inevitably go. I don't know that my feelings are going to stop it. Probably nothing is going to stop it, but we are going to make a terrible, terrible mistake if we proceed. It's never stopped us before, has it? We built the bomb. We used the bomb. We have stockpiles of the bomb. We've not blown ourselves yet off the face of the earth, but it's still possible. And they went ahead. And cloning might be in that category. If cloning gets out of control, no matter how well intentioned to bring back the George Harrisons and maybe the Kennedys and all the rest of it? Not worth it. Not worth it, and not right. And there's just something wrong with it. And maybe that's my age showing, but I don't think so. Mark my words. West of the Rockies, you're on the air.
 
 [02:29:35] Caller 16 (Lady of Knik):  
 Well, hello, Art. Long time.

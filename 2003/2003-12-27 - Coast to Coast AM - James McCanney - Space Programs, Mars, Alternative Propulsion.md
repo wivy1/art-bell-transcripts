@@ -608,7 +608,13 @@ Yes, John Denver. Not many people know. Back in the '90s, had already begun to w
 Now I remember when Dennis Tito went. There was blood in the water. I mean, NASA was just furious, furious at the Russians for agreeing to take Dennis Tito. I mean, they really just went berserk over that in at NASA in Washington. Why?
 
 [00:50:02] James McCanney:  
-Well, my read on it is, and has been all along, that was the open sign of what really has been the policy all along, and that is to keep civilians out of space. Why? I don't know. I would think that ultimately, if you know, it only makes sense that if you're going to have a manned space program where eventually you would have lots of people in space, you have to get lots of people in space to learn how to do it. You can't send up five people and then extrapolate that to 1,000 people in space. It just does not work. So the programs that we've seen, let's look at it this way: the U.S. has had less than 300 people in space in our 30, what, 42 years of manned space program. The Russians, conversely, have had I would say 20 to 30 thousand people in space. Not many people realize that back in the '60s, Russia had a small space plane called Cosmos. They had 1,600 flights of that between 1962 and 1977.
+Well, my read on it is, and has been all along, that was the open sign of what really has been the policy all along, and that is to keep civilians out of space.
+
+[00:50:15] Art Bell:  
+Why?
+
+[00:50:16] James McCanney:  
+I don't know. I would think that ultimately, if you know, it only makes sense that if you're going to have a manned space program where eventually you would have lots of people in space, you have to get lots of people in space to learn how to do it. You can't send up five people and then extrapolate that to 1,000 people in space. It just does not work. So the programs that we've seen, let's look at it this way: the U.S. has had less than 300 people in space in our 30, what, 42 years of manned space program. The Russians, conversely, have had I would say 20 to 30 thousand people in space. Not many people realize that back in the '60s, Russia had a small space plane called Cosmos. They had 1,600 flights of that between 1962 and 1977.
 
 [00:51:21] Art Bell:  
 No, I'm one of the people who didn't know. And what did Cosmos do?
@@ -2294,7 +2300,7 @@ Well, if you followed the politics lately, they've pretty much done away with th
 Oh yeah.
 
 [02:41:41] James McCanney:  
-But then the question is, do those people have the ability to live up there for 200 years till Earth becomes habitable again? You know, I don't know if that's an immediate conclusion.
+But then the question is, do those people have the ability to live up there for 200 years till Earth becomes habitable again? You know, I don't know if that's an immediate conclusion. Maybe long, long term.
 
 [02:41:54] Art Bell:  
 Well, you said they would be learning to live in space, right?

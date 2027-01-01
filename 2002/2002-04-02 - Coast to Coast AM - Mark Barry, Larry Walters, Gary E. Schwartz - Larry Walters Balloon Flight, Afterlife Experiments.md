@@ -339,7 +339,13 @@ I don't want you to get over the fog. And if you're heading towards the ocean, a
 I'll land. Don't worry.
 
 [00:25:11] Carol Van Deusen (recording):  
-Don't land. Let us know, and so we can come pick you up. Where are you? Exactly where you are. We'll be over. Larry? Keep talking.
+Don't land. Let us know, and so we can come pick you up. Where are you? Exactly where you are.
+
+[00:25:17] Larry Walters (recording):  
+Will do, over.
+
+[00:25:23] Carol Van Deusen (recording):  
+Larry? Keep talking.
 
 [00:25:25] Larry Walters (recording):  
 Yeah, I'm okay. Everything's fine.
@@ -416,8 +422,11 @@ You have to keep talking. I mean, just constantly talk to me. When we stop - Lar
 [00:27:24] Larry Walters (recording):  
 Okay, I'm moving away from Marineland, from Palos Verdes or whatever. I'm moving away from the tower, and what's directly under me is fog. And I can see the ocean, but I am moving slightly away from it. So I'm picking up an easterly wind current. Over.
 
-[00:27:42] Carol Van Deusen (recording):  
-Okay, as soon as you get over some level terrain, come on and start descending. What directions are you headed right now? We're on the airport right now.
+[00:27:42] Ground crew (recording):  
+Okay, as soon as you get over some level terrain, come around and start descending.
+
+[00:27:52] Carol Van Deusen (recording):  
+Larry, what directions are you headed right now? We're on the airport right now.
 
 [00:27:56] Larry Walters (recording):  
 I am headed north, north, slightly east.
@@ -435,10 +444,10 @@ Okay, you're looking over Palos Verdes. What directions are you heading right no
 Let's see. I'm east of Palos Verdes. I'm more west - I'm more or less just kind of, right now, I'm just immobile. I'm kind of stabilized right here.
 
 [00:28:36] Carol Van Deusen (recording):  
-You're moving? You're just in one spot. You're right. You're over us. We can see you. So you got to be. You have to be kind of north. You're a little north of our house right here. Over. You're over house 30s. North of our house. Can you see anything besides just houses? Only the north. No.
+You're moving? You're just in one spot. You're right. You're over us. We can see you. So you got to be. You have to be kind of north. You're a little north of our house right here. Over. You're over Palos Verdes, north of our house. Can you see anything besides just houses? Only the north.
 
 [00:28:54] Larry Walters (recording):  
-Has the airport been notified? Over.
+No. Has the airport been notified? Over.
 
 [00:28:57] Carol Van Deusen (recording):  
 No, they still are. They need a lot of questions. Hey, just keep throwing up your directions and you're moving. After you're turned, or every time you change.

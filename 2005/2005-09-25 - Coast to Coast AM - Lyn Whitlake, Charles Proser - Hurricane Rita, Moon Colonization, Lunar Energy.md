@@ -1391,13 +1391,19 @@ Yes.
 We're spending apparently now $200 million and more this year on building back up what the climate change.
 
 [01:41:30] Art Bell:  
-Oh no, that'd be billions, billions, sorry.
+Oh no, that'd be billions.
+
+[01:41:31] Charles Proser:  
+Billions, sorry.
+
+[01:41:31] Art Bell:  
+Two hundred billion.
 
 [01:41:32] Charles Proser:  
 Billions.
 
 [01:41:32] Art Bell:  
-Billions.
+Billion. Big difference.
 
 [01:41:33] Charles Proser:  
 You know, so look, project that out in the future and see what you're going to be spending. Look at the going to the moon and bringing back helium-3, projecting back, microwaving back clean solar power everywhere. Now the problems with the power is you can't store it, you can't transmit it without a cost. But if you microwave it back from the moon or from orbit, it's on time, on target. In other words, you could have a rectenna field in a small village in Africa. You don't need a grid. You don't need anything. You need rectennas, and it's power right there when you need it. And you can bounce it off reflectors and get it to anywhere on Earth at any time. And you don't have to store it, which is the big problem.
@@ -1526,13 +1532,7 @@ I'm not saying that's optimum. I'm saying that's what probably we'll have to hav
 And I'm saying, look, why isn't profit enough of a motive by itself? Why do we have to find ourselves in an adversarial position to accomplish as we did with the Soviet Union? We went to the moon and we accomplished only because we were in a damn race.
 
 [01:51:46] Charles Proser:  
-Right. You're right. Profit is the motivation. I'm wondering why the giant energy companies, knowing that they're going to run out of product, aren't the ones leading the charge. Why isn't Bechtel? Why isn't Halliburton? Why isn't these people who have such a bad rap now,
-
-[01:52:05] Art Bell:  
-Exxon.
-
-[01:52:06] Charles Proser:  
-And so forth? Why aren't they looking for alternate energy, and why aren't they going there and doing this?
+Right. You're right. Profit is the motivation. I'm wondering why the giant energy companies, knowing that they're going to run out of product, aren't the ones leading the charge. Why isn't Bechtel? Why isn't Halliburton? Why isn't these people who have such a bad rap now, Exxon and so forth? Why aren't they looking for alternate energy, and why aren't they going there and doing this?
 
 [01:52:13] Art Bell:  
 Good question. Once again, Chip Proser, and he certainly has vision. He certainly has an idea for a world that needs one, and he's also got a video. And Chip, again, I want to give you a chance to promote this. It's the name of your video. It's a DVD, right?

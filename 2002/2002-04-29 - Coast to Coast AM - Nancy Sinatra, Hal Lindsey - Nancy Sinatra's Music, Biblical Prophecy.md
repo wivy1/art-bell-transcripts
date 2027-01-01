@@ -1268,7 +1268,13 @@ That's right.
 I mean, you know, you just begin to see how all of this has changed. And today, with the advent of computers, they say the entire base of Western knowledge doubles every six months.
 
 [02:16:18] Art Bell:  
-Well, I know processor speed. I think is 6 months or 18 months or something. And anyway, Hal, look. I just listened to the last newscast. I'm sure you heard part of it. I mean, yes, I going to obviously invade Iraq with a massive force. I mean, they're getting the public ready for it. You can hear it, and you could imagine that in any massive invasion of Iraq, there will be thrown at Israel, probably Jerusalem, weapons of some sort of mass destruction. I mean, it happened last time. It'll happen again.
+Well, I know processor speed. I think is 6 months or 18 months or something. And anyway, Hal, look. I just listened to the last newscast. I'm sure you heard part of it. I mean-
+
+[02:16:29] Hal Lindsey:  
+Yes, I did.
+
+[02:16:31] Art Bell:  
+We're going to obviously invade Iraq with a massive force. I mean, they're getting the public ready for it. You can hear it, and you could imagine that in any massive invasion of Iraq, there will be thrown at Israel, probably Jerusalem, weapons of some sort of mass destruction. I mean, it happened last time. It'll happen again.
 
 [02:16:53] Hal Lindsey:  
 Here's what I think is going to happen. I don't think this is the end, but I think it's what I would call a mini Armageddon. In other words, the stage of prophetic fulfillment hasn't quite reached the stage where the last events will take place.
@@ -1499,7 +1505,13 @@ September 11. Oh my! Everybody has the feeling, you know. I guess we've rampaged
 No, it's kind of like you know when the clouds are gathering static electricity just before an electric storm and a thunderbolt bursts loose. That's what I see it as right now. I see these Islamic fundamentalists gathering power quietly, like static electricity being gathered in a cloud, a thundercloud, and all of a sudden, without warning, there's a massive thunderbolt. And I believe that's about the way it's going to happen. I really do believe. First of all, in a democracy that treasures freedom like we do. It's virtually impossible to protect ourselves against a determined enemy that is willing to give his life to hit us, and there just happens to be hundreds of thousands of people like that that are trained, dedicated, and ready to give their life to do significant damage to us. And I think it's only a matter of time.
 
 [02:40:10] Art Bell:  
-So then, all of that before they use a nuclear device on us. Apparently, so. Yes, a lot of rumors about that, and about the fact that they may have nuclear devices of one sort or another-dirty bombs, whatever. It's all over the news.
+So then, all of that-
+
+[02:40:11] Hal Lindsey:  
+Before they use a nuclear device on us.
+
+[02:40:13] Art Bell:  
+Apparently so. Yes, a lot of rumors about that, and about the fact that they may have nuclear devices of one sort or another-dirty bombs, whatever. It's all over the news.
 
 [02:40:23] Hal Lindsey:  
 Yeah.
@@ -1658,7 +1670,7 @@ The city of Jacksonville was affected by this power outage, close to 1 million p
 Devastation widespread in southern Maryland following Sunday's twister. Tornado cut a path 24 miles long, leaving three people dead, scores injured, more than 100 homes and businesses damaged or destroyed. In Los Angeles, thousands gathering to mark a key anniversary in that city's history. It's been 10 years now since the riots began that eventually killed 54 people and injured more than 2,000. This is USA Radio News. Los Angeles Cardinal Roger Mahony listed in good condition after being hospitalized for a blood clot in the lungs. Doctor Lee Parson says Mahony recently had prostate surgery.
 
 [02:58:11] Lee Parson:  
-It's not uncommon after prostate surgery to have a blood clot, which is what we diagnosed. And then he was on the flight from the Vatican. He spent approximately 12 hours on a plane, and it may or may not know this, but it's not uncommon to have a deep vein thrombosis or a clot in and it can go to the lungs.
+It's not uncommon after prostate surgery to have a blood clot, which is what we diagnosed. And then he was on the flight from the Vatican. He spent approximately 12 hours on a plane, and it may or may not know this, but it's not uncommon to have a deep vein thrombosis or a clot in a leg, and it can go to the lungs.
 
 [02:58:32] Jason Walker:  
 Two people have died in separate incidents at Walt Disney World in Florida in the last few days. One victim, a visitor, who drowned in the Seven Seas Lagoon. The other, a park employee. Officials say he committed suicide. On Wall Street Monday, the Dow lost another 91 points. The Nasdaq was down seven. Jason Walker with news on the USA Radio Network.

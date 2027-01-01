@@ -798,7 +798,7 @@ You know, messages are sent back and forth. No atoms are touching. No, no matter
 And do you think that this? Do you think this pre-matter that you're talking about, Neal, is in fact what theoretical physicists are calling dark matter?
 
 [01:38:37] Neal Adams:  
-I don't know. I mean, one of the things that I say an awful lot is I don't know. I - it's awfully - it sounds awfully guilty.
+I don't know. I mean, one of the things that I say an awful lot is I don't know. I - it's awfully - it sounds awfully guilty. Dark matter sounds an awful lot like pre-matter.
 
 [01:38:47] Art Bell:  
 No, no, no, no. That's quite all right because we don't know. The truth is we don't know. But as you talk about it, you know, dark matter kept popping into my mind. This pre-matter -
@@ -899,13 +899,13 @@ I do.
 That's crystals, and you cut it in half, and they seem to be growing outward. A meteorite is like a geode, okay, and it grows outward. So it's growing outward, being fed by the sun. At a certain point, it gets to a certain size, and if it gets on an electromagnetic line, let's say around the planet or a planet around the sun, it sets up a spin, starts to spin. You notice meteorites generally don't spin, but moons and planets generally spin. If they spin, and you have in the center an empty space with plasma or gas or hydrogen, that stuff creates a field. That field generates energy. That energy splits pre-matter particles, and those pre-matter particles attach to the inside of the globe, the ball, and it grows. So at a certain point, the feed the feeding from the sun feeds certain things, and it continues to feed them. But then they start growing by themselves. It's sort of like I hate to put it this way, like children, you know, they start to grow themselves, and that's how when you were in school, they taught you this theory. Okay, it's a theory that's 150 years old. There were about five guys who coalesced this theory, and they said what they said was that all this stuff collected in this one area of space, right? And along comes gravity and kind of grabs this stuff and spins it around and turns it into your solar system. You get the sun, you get the planets, you get the moons. That's fine for children 150 years ago, not for today. That doesn't make sense. If our universe is 13 billion years old, 13 to 15 billion years old, there has to be, and our solar system started 4.5 billion years or 5 billion years ago. It was a very primitive universe at that time, so it can't have been that there were big chunks of stuff floating around waiting for gravity to come along. It had to be much more primitive than that.
 
 [01:54:54] Art Bell:  
-And by the way, science just recently, Neal, decided that it was 15 billion years as opposed to 13 billion years.
+And by the way, science just recently, Neal, decided that it was 15 billion years as opposed to 13 billion years. That's a pretty significant error.
 
 [01:55:00] Neal Adams:  
-Oh yeah, there you go. You know, next year it's going to be 60 billion years.
+Oh yeah, there you go. You know, next year it's going to be 60 billion years. I don't know.
 
 [01:55:04] Art Bell:  
-I don't know. Here's another question for you. With this continuous creation process, obviously, our climate is changing. Now we argue about man's hand and we argue about natural cycles. Would the process of continuous creation account for the changes that we're beginning to notice accelerating, Neal, in our climate?
+Here's another question for you. With this continuous creation process, obviously, our climate is changing. Now we argue about man's hand and we argue about natural cycles. Would the process of continuous creation account for the changes that we're beginning to notice accelerating, Neal, in our climate?
 
 [01:55:29] Neal Adams:  
 Art, you're talking to me like I'm an expert. I really don't know. From what I've been able to see, we're messing up our climate pretty good. And if we would start using hydrogen to fuel our cars and to fuel our factories and fuel our planes, fewer people would die and more people would live and half the cancers would go away, and we can solve the problems of the earth and not mess up our environment. We don't seem to be willing to do that. So maybe some bad stuff is going to have to happen to us. And I don't know that it's all that reversible. I really don't know. I've put everything that I know and understand into those couple of sentences there. Beyond that, it's all a mystery to me. I really only like to talk about stuff that I know. I'm a you know if you and I are sitting over a cup of coffee, you know. I'll whine about the you know the air and all the rest of it, but honestly, I don't know. I really don't know. I hope that it's not as bad as some folks say, because if it is, we're in trouble.
@@ -1145,7 +1145,7 @@ Okay, exactly.
 And it's very - and it's easy to under - It's not easy to understand, but the formula is quite straightforward, and that's what you're saying here. You're saying that the energy is being created to matter, and the gamma rays are being created to - being switched to hydrogen in the center of the Earth. Now -
 
 [02:15:35] Neal Adams:  
-Well, not exactly that, but you're getting there, and I want to get into the particle physics of it because you know people just fall asleep.
+Well, not exactly that, but you're getting there, and I don't want to get into the particle physics of it because you know people just fall asleep.
 
 [02:15:41] Caller 10 (Jim):  
 No, I know. But basically, you're postulating an energy conversion to matter.
