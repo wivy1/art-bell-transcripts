@@ -1220,10 +1220,16 @@ Yes, it is fair.
 Richard, hold it, hold it, hold it, hold it, hold it, hold it, everybody. Richard, Richard, are you there?
 
 [01:12:56] Caller 1 (Richard Motzer):  
-Let me do this, Art. I will include that with the package I'm sending you.
+Let me do this, Art. I will include that with the package I'm sending you, okay?
 
 [01:12:59] Art Bell:  
-Okay, look, that's fair enough. Look, look, we've got a break coming up. We've got literally 8 minutes at the top of the hour.
+Look-
+
+[01:13:00] Caller 1 (Richard Motzer):  
+Is that fair enough?
+
+[01:13:00] Art Bell:  
+Look, look, we've got a break coming up. We've got literally 8 minutes at the top of the hour.
 
 [01:13:04] Caller 1 (Richard Motzer):  
 Art, let me see if I can do it. It's on a camcorder, okay?

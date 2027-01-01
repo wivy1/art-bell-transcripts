@@ -1153,7 +1153,7 @@ Mm-hmm.
 Just over the mountain from me here. And I'd be very interested in how much you know about Area 51. How compartmentalized the whole thing is.
 
 [01:14:16] Robert Collins:  
-All I know about Area 51 is what's what the sources report, what's in the book, what Kit Green has told me. Kit Green said he was out there, but he never saw any UFOs. Gene Lakes was the chief of security there up to 1996, and he knows Kit Green. But Kit didn't have the access to go to the places that this stuff was kept. And even if you work at Area 51, you're extremely compartmentalized. They wear color-coded badges, and they're separated by containment areas. So unless you have the access, you won't see anything that's out of the unusual.
+All I know about Area 51 is what's what the sources report, what's in the book, what Kit Green has told me. Kit Green said he was out there, but he never saw any UFOs. Gene Lakes was the chief of security there up to 1996, and he knows Kit Green. But Kit didn't have the access to go to the places that this stuff was kept. And even if you work at Area 51, you're extremely compartmentalized. They wear color-coded badges, and they're separated by cantonment areas. So unless you have the access, you won't see anything that's out of the unusual.
 
 [01:14:59] Art Bell:  
 Mm-hmm. Then how do you know anything out of the unusual is there?

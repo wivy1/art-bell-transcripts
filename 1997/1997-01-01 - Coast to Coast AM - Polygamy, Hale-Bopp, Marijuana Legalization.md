@@ -4042,10 +4042,10 @@ What is that?
 Exactly.
 
 [02:23:50] Art Bell:  
-So is it going to be the end?
+Is it going to be the end? Is it going to be like in Independence Day when they get to zero? What's going to happen?
 
 [02:23:51] Caller 46:  
-Is it going to be like in the end of the world? They get to zero. What's going to happen?
+That's what we thought. We were like, what is it, the end of the world?
 
 [02:23:56] Art Bell:  
 So earlier tonight, I read the fax, and somebody said that's what it was. Is from Hail Mary, so.
