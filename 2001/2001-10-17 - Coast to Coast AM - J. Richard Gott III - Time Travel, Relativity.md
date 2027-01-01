@@ -1195,7 +1195,7 @@ And so now the two mouths are desynchronized, you see, because you've moved one 
 Right, I understand.
 
 [01:17:46] J. Richard Gott III:  
-So now you're on the year 3000 and six months, and you it's four light years back to Earth. You just travel the ordinary way back through at nearly the speed of light. You arrive a little more than four years later, and so now it's 3004 and six months, and you've arrived back home before you started. So it was these. What built the time machine was desynchronizing those wormhole mouths, and that was something you did in the year of 3000. And so prior to that,
+So now you're on the year 3000 and six months, and you it's four light years back to Earth. You just travel the ordinary way back through at nearly the speed of light. You arrive a little more than four years later, and so now it's 3004 and six months, and you've arrived back home before you started. So it was these. What built the time machine was desynchronizing those wormhole mouths, and that was something you did in the year of 3000. And so prior to that, you couldn't use it.
 
 [01:18:23] Art Bell:  
 Professor, professor, hold on, we'll be right back. This is Coast to Coast AM, top of the hour, coming up.
