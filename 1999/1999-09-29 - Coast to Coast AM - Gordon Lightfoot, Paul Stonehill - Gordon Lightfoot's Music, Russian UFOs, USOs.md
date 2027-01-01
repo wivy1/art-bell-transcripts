@@ -1206,7 +1206,7 @@ Oh,
 It's just one of the more fascinating information, and we do know that under in 1949, under this Beria expedition, you had KGB people who, among them, geologists too, who were actually flown in to the site of the Farrington Mountain and took to collect what was there. And my God, they did collect a lot of information. But what's fascinating is that they knew back in 1949 that it was a nuclear explosion over Siberia.
 
 [01:44:15] Art Bell:  
-Nuclear explosion. What is your best guess about what it was? A nuclear device exploded. To I have heard theories that space travel could be accomplished with a series of nuclear explosions. People have talked about that kind of thing to use literally as a drive, or it could have been a crash. What do you think?
+Nuclear explosion. What is your best guess about what it was? A nuclear device exploded to- I have heard theories that space travel could be accomplished with a series of nuclear explosions. People have talked about that kind of thing to use literally as a drive, or it could have been a crash. What do you think?
 
 [01:44:43] Paul Stonehill:  
 My opinion is very close to this one of Professor Zolotov, who was murdered in 1995. And this is it: is that the Tunguska explosion was actually it was an object of artificial origin, and it was actually, it might have been a UFO bomb with a power of 40 megatons, which was exploded by an alien race to attract mankind's attention. Some kind of a sort of a signal from another world. But the aliens chose to explode it in a faraway wilderness so as to minimize the harm. So somebody or something was trying to call attention of at least some of the humans, maybe those up in the government, to something that they wanted to inform.
@@ -1395,10 +1395,10 @@ Yes, that's what I'm asking.
 All right. Well, that would dismiss the Genesis account as I believe it personally.
 
 [02:01:23] Art Bell:  
-So it would crush your faith as you presently hold to it.
+So it would crush your faith as you presently hold it, wouldn't-
 
 [02:01:26] Caller 1 (Paul):  
-Well, not. Well, it would crush my current belief system, yes, but my belief in the true God would not change.
+Well, not- Well, it would crush my current belief system, yes, but my belief in the true God would not change.
 
 [02:01:33] Art Bell:  
 I understand. All right. I thank you. Well, you see, Paul, there is an example, and I am sure that even in Russia, where there is quite a bit of religion, still, always has been. In fact, when I was there, I never saw so many places of worship in my whole life. Many of them. But if somebody's beliefs were to be challenged, they would pretty much come apart. And I guess that's one reason why a lot of Americans think we are not told about these things. Would that be the case there too in Russia?

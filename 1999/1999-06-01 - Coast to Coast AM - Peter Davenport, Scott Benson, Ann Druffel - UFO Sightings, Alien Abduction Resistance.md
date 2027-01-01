@@ -1323,7 +1323,7 @@ Then support from family members. It's important that the people in your househo
 Okay.
 
 [01:23:00] Ann Druffel:  
-There are metaphysical methods such as intuition, white light, something called internal sound, and there's a very interesting case of a girl from Tujunga Canyon, in fact, who broke a scenario, an abduction scenario, in midway. She was already aboard the ship and on the table when she decided she didn't like this. She used internal sound, which is a yogic type of technique that can be learned.
+There are metaphysical methods such as intuition, white light, something called internal sound, and there's a very interesting case of a girl from Tujunga Canyons, in fact, who broke a scenario, an abduction scenario, in midway. She was already aboard the ship and on the table when she decided she didn't like this. She used internal sound, which is a yogic type of technique that can be learned.
 
 [01:23:36] Art Bell:  
 All of these things that you're describing seem to be ways of breaking an altered state.

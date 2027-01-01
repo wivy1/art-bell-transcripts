@@ -1673,7 +1673,7 @@ It's true.
 They want your power on the airwaves.
 
 [01:27:25] Art Bell:  
-It's true. That person was promised to me as a guest. They would not unveil this person to the world on my program. They had promised that elsewhere, but right after that, they were going to allow me to have this person as a guest. And you're telling me this person. We both know who we're talking about now is the Antichrist.
+It's true. That person was promised to me as a guest. They would not unveil this person to the world on my program. They had promised that elsewhere, but right after that, they were going to allow me to have this person as a guest. And you're telling me this person (we both know who we're talking about now) is the Antichrist?
 
 [01:27:41] Kathleen A. Keating:  
 Yes, but he wasn't going to be unveiled on your show that way. He was going to be the savior.

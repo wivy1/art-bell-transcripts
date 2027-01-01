@@ -909,7 +909,13 @@ I know how long it would take for radio to get there at current speeds,
 Yeah, but you know, so I'll tell you how the quantum function works and how we can use it, and why this Russian billionaire Yuri is wasting- Yuri Milner is wasting his money looking at radio waves.
 
 [00:59:30] Art Bell:  
-All right, wait, hold on, hold on. We've got we have to do a break. Hold on, we have to do a break. You're going exactly where I want you to go. And you know, just a few nights ago, not very many nights ago, we had Seth Shostak here. Seth is, of course, the head of SETI, and he would be, I'm sure, distressed to hear what David is about to say. As would the Russian billionaire, I guess. He's given a lot of money so they can keep searching for radio signals from elsewhere, right? And actually, you'd think it's a big waste of money or rubles, whatever.
+All right, wait, hold on, hold on.
+
+[00:59:31] David B. Sereda:  
+And I even think that Seth Shostak over there at SETI-
+
+[00:59:32] Art Bell:  
+We've got- we have to do a break. Hold on, we have to do a break. You're going exactly where I want you to go. And you know, just a few nights ago, not very many nights ago, we had Seth Shostak here. Seth is, of course, the head of SETI, and he would be, I'm sure, distressed to hear what David is about to say. As would the Russian billionaire, I guess. He's given a lot of money so they can keep searching for radio signals from elsewhere, right? And actually, you'd think it's a big waste of money or rubles, whatever.
 
 [01:00:09] David B. Sereda:  
 Rubles, money, time, and I think even Seth knows that they're just you know so bored over there, probably far more bored than the beginning of the movie Contact. You know, kind of actually that book, the book Contact is phenomenal.

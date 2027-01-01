@@ -338,7 +338,13 @@ And they did that to prove a theory archaeologists have had for many years, and 
 Huh. Which they couldn't. They didn't find X in Siberia.
 
 [00:19:49] Gregory Little:  
-Well, in 2001, actually, about two weeks before our book went to the printer, haplogroup X was found in the north in the southern Altai Mountains, which is in the northern Gobi Desert. And it was found in a very unique group there, and we did make that in the book. But basically, if you take Edgar Cayce's predictions, it would be found in that area, the Gobi Desert, because Cayce said a group migrated there in 10,000 BC, and it would also be found in the Basque areas. Haplogroup X would be there, and it would be found in Israel. Some of it would be found in parts of Egypt, particularly ancient Egyptians, and Cayce would also say that it would be found in the ancient Iroquois, because we've come to the conclusion that haplogroup X is Atlantean mitochondria. Atlantis comes from Atlantis. The dates on haplogroup X always seem to go back to 10,000 BC when they left wherever their main group was.
+Well, in 2001, actually, about two weeks before our book went to the printer, haplogroup X was found in the north- in the southern Altaic Mountains, which is in the northern Gobi Desert. And it was found in a very unique group there, and we did make that in the book. But basically, if you take Edgar Cayce's predictions, it would be found in that area, the Gobi Desert, because Cayce said a group migrated there in 10,000 BC, and it would also be found in the Basque areas. Haplogroup X would be there, and it would be found in Israel. Some of it would be found in parts of Egypt, particularly ancient Egyptians, and Cayce would also say that it would be found in the ancient Iroquois, because we've come to the conclusion that haplogroup X is Atlantean mitochondria. It comes-
+
+[00:20:45] Art Bell:  
+Atlantean, huh?
+
+[00:20:47] Gregory Little:  
+Comes from Atlantis. The dates on haplogroup X always seem to go back to 10,000 BC when they left wherever their main group was.
 
 [00:20:56] Art Bell:  
 All right, you do a lot on mounds. I know.

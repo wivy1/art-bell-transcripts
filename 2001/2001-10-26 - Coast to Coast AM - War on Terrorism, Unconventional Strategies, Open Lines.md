@@ -3052,7 +3052,13 @@ Well, lesser setting, you'd probably go up there and find them staring at the st
 Now, basically, you're suggesting that we microwave people.
 
 [02:09:55] Caller 39:  
-No, no, I mean it is that. I mean it's a sound deal. Now, I know they've experimented with it. The human body resonates at 57 to 56 cycles, and that's the sound that you put out.
+No, no-
+
+[02:09:56] Art Bell:  
+Well, I mean, it is that. I mean, it-
+
+[02:09:57] Caller 39:  
+No, it's a sound deal. Now, I know they've experimented with it. The human body resonates at 57 to 56 cycles, and that's the sound that you put out.
 
 [02:10:07] Art Bell:  
 I've heard that that would actually cause people to get in fights, cause people to socially disintegrate, all that kind of thing.

@@ -80,7 +80,7 @@ Well, I had been making some beer, and we got caught making beer in the yard at 
 Let me back up a little bit. This you roll through an awful lot of stuff awful quickly. There, what did you do again to get thrown in San Quentin?
 
 [00:11:12] Merle Haggard:  
-Well, it took seven years. It wasn't something. It wasn't really anything that I'm ashamed to talk about. I was. I grew up a poor boy, and I learned how to work early on in life. I started working in the potato sheds in California. I'm from California. It's happened to be in Tennessee tonight, but I. They had a real strict truancy law in California, and I wanted to work, and they didn't want me to work under sixteen.
+Well, it took seven years. It wasn't something. It wasn't really anything that I'm ashamed to talk about. I was. I grew up a poor boy, and I learned how to work early on in life. I started working in the potato sheds in California. I'm from California and just happen to be in Tennessee tonight, but I. They had a real strict truancy law in California, and I wanted to work, and they didn't want me to work under sixteen.
 
 [00:11:48] Art Bell:  
 Right.
@@ -128,7 +128,7 @@ Yeah, well, it was kind of-it's kind of an un-you can't really plan anything whe
 That's for sure.
 
 [00:16:07] Merle Haggard:  
-And but when I woke up in the hole and realized what was that, I made a turnaround in my life on the shelf there in North Block, San Quentin. I just said, "Hey, you know, this is not what I had in mind. I don't want to be Clyde Barrow,
+And but when I woke up in the hole and realized where I was at, I made a turnaround in my life on the shelf there in North Block, San Quentin. I just said, "Hey, you know, this is not what I had in mind. I don't want to be Clyde Barrow,
 
 [00:16:33] Art Bell:  
 And you could have been. You probably could have been in another timeline. You could have been. You know, some other. I believe there may be different timelines, and if there are, you could have made a different decision, go a whole different way.
@@ -398,7 +398,7 @@ Oh, he never admitted the crime to anybody. He wrote two books while he was ther
 Huh.
 
 [00:33:21] Merle Haggard:  
-So he was a very bright man, and just, you know, he- all he- he became an attorney while he was there. He was on death row, I think, for 12 years, and he educated himself, self-educated himself, and defended himself, and he hired attorneys to represent him outside. He wrote two books while he was there. And when I got to talk to him, you know, my questions were simple to him. He had like three or four weeks before he was to be executed. And, of course, I heard him talking over there and I hollered over to the vet and I said, "My name is Haggard. I'm up in the yard doing seven days for drunk." And I said, "What's your chances?" And he said, "Oh, no problem." He said, "I'm going to make the stay." And he did. He made that stay. He got a 60-day stay, and then he died. I think one more 60-day stay after I talked to him, like 120 days after meeting him. Well, they went 10:30 one morning. They shot the gas to him. And, you know, that's quite an experience to be among someone and having haven't spoken to someone who actually was exterminated.
+So he was a very bright man, and just, you know, he- all he- he became an attorney while he was there. He was on death row, I think, for 12 years, and he educated himself, self-educated himself, and defended himself, and he hired attorneys to represent him outside. He wrote two books while he was there. And when I got to talk to him, you know, my questions were simple to him. He had like three or four weeks before he was to be executed. And, of course, I heard him talking over there and I hollered over through the vent and I said, "My name's Haggard." I said, "I'm up from the yard doing seven days for drunk." And I said, "What's your chances?" And he said, "Oh, no problem." He said, "I'm going to make the stay." And he did. He made that stay. He got a 60-day stay, and then he died. I think one more 60-day stay after I talked to him, like 120 days after meeting him. Well, they went 10:30 one morning. They shot the gas to him. And, you know, that's quite an experience to be among someone and having haven't spoken to someone who actually was exterminated.
 
 [00:34:56] Art Bell:  
 Exterminated, yeah. What do you feel about the death penalty?

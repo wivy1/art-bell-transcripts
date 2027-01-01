@@ -1610,7 +1610,7 @@ Okay. Do you also believe that there are generalities used in the Bible? Not spe
 Sure. Sure.
 
 [01:37:49] Caller 2:  
-Okay. Let me just cite one real quick example. Back in Genesis five, it says when Noah was five hundred years old, he bore three sons. In Genesis six, it says that one year after the flood, which we know was a hundred years old, a hundred years long, Japheth Had his hundredth birthday. Therefore, Jebediah was born in year Noah 502, correct? So when the Bible says that when Noah was 500 years old, he bore three sons, it was a generality. Are you with me?
+Okay. Let me just cite one real quick example. Back in Genesis five, it says when Noah was five hundred years old, he bore three sons. In Genesis six, it says that one year after the flood, which we know was a hundred years old, a hundred years long, Japheth had his hundredth birthday. Therefore, Japheth was born in year Noah 502, correct? So when the Bible says that when Noah was 500 years old, he bore three sons, it was a generality. Are you with me?
 
 [01:38:34] Steve Grohman:  
 Okay. Yeah, I think I understand where you're going. Yes.

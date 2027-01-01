@@ -157,7 +157,7 @@ Yeah.
 So.
 
 [00:26:46] Arvol Looking Horse:  
-Yeah, these are good signs. In our way, we believe that these signs is sent by Wakan Tanka, the Great Spirit, and whatever the Great Spirit showed us these signs, well, complicated. The Great Spirit made everything upon Mother Earth, so that's why you know everything is good. But we as individual, it's up to us to really get that good feeling and understand Mother Nature and have that belief, or we can push that aside. And that's what's happening today.
+Yeah, these are good signs. In our way, we believe that these signs is sent by Wakan Tanka, the Great Spirit, and whatever the Great Spirit showed us these signs, Wakan Tanka, the Great Spirit, made everything upon Mother Earth, so that's why you know everything is good. But we as individual, it's up to us to really get that good feeling and understand Mother Nature and have that belief, or we can push that aside. And that's what's happening today.
 
 [00:27:34] Art Bell:  
 Is we are pushing it aside.

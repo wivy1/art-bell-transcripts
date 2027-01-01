@@ -700,7 +700,7 @@ Yes.
 Let me just throw them out real quick. A: Is it possible that Atlantis itself is buried beneath the sand at Giza, hence the pyramids, the Sphinx, and so on, are actually the remnants above what may be the city beneath? Secondly,
 
 [00:57:56] Edgar Evans Cayce:  
-I don't. I don't think so. He didn't say that. He said that Atlantis was located in the South Atlantic. That there were records of Atlantis buried in Egypt. In fact, he said there were some buried in three places in the world: some in South America, Yucatan, and Egypt, and some under the ocean.
+I don't. I don't think so. He didn't say that. He said that Atlantis was located in the South Atlantic. That there were records of Atlantis buried in Egypt. In fact, he said there were some buried in three places in the world: some in South America, Yucatan, and some in Egypt, and some under the ocean.
 
 [00:58:11] Caller 2:  
 Well, with regards to his Ra Ta previous life,
