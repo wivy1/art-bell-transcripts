@@ -1727,13 +1727,13 @@ Look at his bones sticking out here.
 I know.
 
 [02:29:26] Caller 20:  
-You know, I said, "Do you want me to call 911 or what?" And I was just laughing at him. It was horrible. I felt so guilty.
+You know, I said, "Do you want me to call 911 or what?" And I was just laughing at him. It was horrible. I felt so guilty. So if he's listening, I'm-
 
 [02:29:33] Art Bell:  
-So he's listening, and, well, but you know, being on the receiving end of that, I mean, when I did glue my lips shut, it wasn't funny.
+Well, but you know, being on the receiving end of that, I mean, when I did glue my lips shut, it wasn't funny.
 
 [02:29:41] Caller 20:  
-It was hard too. It was funny.
+I laughed hard too. It was funny.
 
 [02:29:47] Art Bell:  
 It wasn't. It was not funny.
@@ -1847,10 +1847,10 @@ That would settle that thing with Mel and Courtney Brown and some of the others.
 It would, but you know what? Nobody would ever be willing to come on.
 
 [02:39:53] Caller 21 (Arnie):  
-Yeah, it's true. But the world.
+Yeah, it's true, but you'd-
 
 [02:39:55] Art Bell:  
-Suppose we had a world where you could not tell a lie.
+The world- suppose we had a world where you could not tell a lie.
 
 [02:40:01] Caller 21 (Arnie):  
 Take a lot of the fun out of it, wouldn't it?
@@ -1919,7 +1919,7 @@ I think it's fine. I don't doubt that at all.
 All right, I appreciate the call. You know, I've been having a lot of dreams lately, in which I, which I've been remembering, and I don't know if that's good or bad. I've had a lot of dream analysts on here, and you know, they all want to analyze your dreams. And I've said to a lot of them that I don't necessarily like to dream, even though the dreams I've been having lately have not been bad. They've been pretty good ones, actually, not nightmares, but fairly enjoyable dreams. It still seems to me like it's work to dream. Do you do you follow me? It's work. In other words, when I go to sleep, I want it to be the little slice of death that it's advertised to be. I want to just go away and come back later refreshed. And if you have a dream, it's like work. I mean, you've got to you're going through it's like life. You're going through step by step every day. Not that I don't enjoy life because I do, but when I go to sleep, you know, I want my little advertised slice of death. First-time caller line, you are upon the air. Good morning.
 
 [02:43:25] Caller 23:  
-Line of lucid work. Human DNA cloning sprouted to rim.
+Line of lucid work. Human DNA cloning. Shroud of Turin.
 
 [02:43:31] Art Bell:  
 Yeah, you know, big deal, sir. It's like you, you know, you're thinking of something new. Yeah, we all know the shroud of Turin. Yeah, they might get a little DNA sample and then bring Jesus back, clone Jesus. That's what he's talking about. You don't have to come at it with some mousy little voice like you're the first one who thought about it because you're not. West of the Rockies, you're on the air. Hello.

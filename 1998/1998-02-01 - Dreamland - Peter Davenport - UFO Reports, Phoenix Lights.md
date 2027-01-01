@@ -418,7 +418,7 @@ You're going to hear a lot of this in between calls. Just random tape noise. You
 Yeah. Is this the police?
 
 [00:28:41] Unknown Speaker 4 (recording):  
-We do the dispatching phone service.
+We do the dispatching for 'em, sir. This is Central-
 
 [00:28:43] Troy Prince (recording):  
 Okay. I don't know if you guys do anything on UFOs at all. I got real.
@@ -634,7 +634,7 @@ Hi, Muskegon. This is Ottawa County 911 calling.
 Yeah, how you doing?
 
 [00:33:45] Unknown Speaker 4 (recording):  
-Guys have access to a radar there, don't you?
+Good. You guys have access to a radar there, don't you?
 
 [00:33:47] Jack Bushong (recording):  
 Yes, we do.
@@ -661,7 +661,13 @@ Okay. The reason I ask is we're getting a whole bunch of calls of some strange l
 Strange light?
 
 [00:34:30] Unknown Speaker 4 (recording):  
-Yeah. Okay, we get we had about 60 UFO calls.
+Yeah.
+
+[00:34:31] Jack Bushong (recording):  
+Okay.
+
+[00:34:31] Unknown Speaker 4 (recording):  
+We get- We've had about 60 UFO calls.
 
 [00:34:34] Jack Bushong (recording):  
 Okay.
@@ -736,10 +742,10 @@ Let me go to another, let's see. It looks like it's fizzled out, oh wait a minut
 Huh?
 
 [00:38:20] Jack Bushong (recording):  
-And unless that was a really seeing it. Okay. And I can't. It disappears. It's moving because one.
+And unless that was a really seeing it. Okay. And I can't. It disappears. It's moving because-
 
-[00:38:30] Unknown Speaker 4 (recording):  
-One pass it's here, the next pass it's gone?
+[00:38:34] Unknown Speaker 4 (recording):  
+One- one pass it's here, the next pass it's gone?
 
 [00:38:36] Jack Bushong (recording):  
 Yeah. Well, I'm I got it on manual now. I'm just kind of I'm continuously radiating on it, and looks like it's steady right now. Let's see. It's gone up. I'm getting it now at about 12,000 feet. Oh, this is weird. It's a pretty strong return.
@@ -841,7 +847,7 @@ Listen carefully.
 I wonder if that's our southwest from 16th and Ashokan area.
 
 [00:47:43] Unknown Speaker 4 (recording):  
-Yeah. Yeah, he says they're southwest of Holland City, so that could be. It could be that one by Benton Harbor, if it's up that high. This is really weird.
+10-4. Yeah, he says they're southwest of Holland City, so that could be. It could be that one by Benton Harbor, if it's up that high. This is really weird.
 
 [00:47:59] Jack Bushong (recording):  
 Yeah, I'm getting, I was getting four. Okay, now they've moved position again. And I'm sweeping it back and forth, kind of like a triangle, just back and forth from where the beam is spotted towards Chicago. Then I sweep it back toward maybe Fort Wayne. And each sweep, they, they'll be in the same position, and then all of a sudden they'll pop up somewhere else. So it's instantaneously moving, and I'm getting about between three and four returns. And they look like sweeping in the vertical. They look like very strong spikes. I'm getting, um, it's really weird. So I don't know if I'm, these are bigger than planes. Usually a plane will pick up as a, um, as a little pinpoint, but these are about- On my radar scope, these are about the size of maybe looks like a half centimeter across.
@@ -886,7 +892,7 @@ Bye bye.
 All right. Now you've got a situation where the man at the National Weather Center doesn't believe that he's been talking to the people at the 911 service.
 
 [00:50:13] Unknown Speaker 13 (recording):  
-Kent County have reached an automated attendant. Our offices are currently closed.
+Calling Kent County Department of Aeronautics. You have reached our automated attendant. Our offices are currently closed.
 
 [00:50:20] Art Bell:  
 That was attempt number one. Now, listen carefully.
@@ -901,10 +907,10 @@ Yeah, this is the National Weather Service in Muskegon. I was calling to make su
 He was one of our dispatchers.
 
 [00:50:34] Jack Bushong (recording):  
-Oh, okay. Calling about the.
+Oh, okay. Calling about the-
 
 [00:50:36] Unknown Speaker 14 (recording):  
-We've been chasing them all over down that way.
+Right. We've been chasing them all over down that way.
 
 [00:50:38] Jack Bushong (recording):  
 Pardon?
@@ -916,7 +922,7 @@ We've been chasing lights down all over down that way.
 So, so what really is going on?
 
 [00:50:45] Unknown Speaker 14 (recording):  
-No, no, I still got a car out in the area.
+We don't know. We- I still got a car out in the area.
 
 [00:50:46] Jack Bushong (recording):  
 Can you hold on for a second?

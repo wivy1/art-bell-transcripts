@@ -514,13 +514,7 @@ Yes, I'm right by the Redding Ripple, and this is the first time I've ever got t
 Good. Why?
 
 [00:37:03] Caller 9 (Pat):  
-Well, Jesus said, out of the hardness of their hearts, Moses let them have more than one wife, but it wasn't so from the beginning, because in the beginning, remember, remember, Adam only had one wife, and now you guys, because you're not hard-hearted, you don't get more than one wife.
-
-[00:37:23] Art Bell:  
-And?
-
-[00:37:24] Caller 9 (Pat):  
-What else? Oh, you know, I saw Fire in the Sky tonight, the first time.
+Well, Jesus said, out of the hardness of their hearts, Moses let them have more than one wife, but it wasn't so from the beginning, because in the beginning, remember, remember, Adam only had one wife, and now you guys, because you're not hard-hearted, you don't get more than one wife. And what else? Oh, you know, I saw Fire in the Sky tonight, the first time.
 
 [00:37:28] Art Bell:  
 Really?
@@ -595,7 +589,19 @@ Hey, listen, can you hold on through the news?
 Sure.
 
 [00:39:22] Art Bell:  
-We have news coming up here at the top of the hour. That's big news, so I need to hold you over. Okay. Stay right there, please. And this is for the people in all the flooded out areas.
+We have news coming up-
+
+[00:39:24] Caller 10 (Donald):  
+Yeah.
+
+[00:39:25] Art Bell:  
+here at the top of the hour. That's big news, so I need to hold you over. Okay?
+
+[00:39:29] Caller 10 (Donald):  
+Okay.
+
+[00:39:30] Art Bell:  
+Stay right there, please. And this is for the people in all the flooded out areas.
 
 [00:39:48] Art Bell:  
 Pass the sandbags.
@@ -982,13 +988,13 @@ So, is are there any stations that I could get you any better here?
 Well, are you anywhere near Monroe, Baton Rouge, or New Orleans?
 
 [01:04:23] Caller 16:  
-No, I'm in a drive pocket.
+No, I'm in a dry pocket.
 
 [01:04:27] Art Bell:  
-I would -
+I would-
 
 [01:04:28] Caller 16:  
-150 miles from Monroe.
+I'm about 150 miles from Monroe, but-
 
 [01:04:29] Art Bell:  
 All right. I would say try 1200 on the dial, which is the mighty San Antonio WOAI.
@@ -2875,7 +2881,19 @@ Well, yeah. Prove it.
 Prove it?
 
 [01:53:50] Art Bell:  
-Yeah. I don't know. Can you gamble in Gillette? Do you not legally? You don't have not legally.
+Yeah.
+
+[01:53:51] Caller 38 (Wayne):  
+I don't know.
+
+[01:53:53] Art Bell:  
+Can you gamble in Gillette? Do you have-
+
+[01:53:55] Caller 38 (Wayne):  
+Not legally.
+
+[01:53:56] Art Bell:  
+You don't have- not legally?
 
 [01:53:57] Caller 38 (Wayne):  
 Well, no.
@@ -4300,7 +4318,13 @@ Yes, 1,000 comets. Yeah.
 God, what a great title for a book, Night of a Thousand Comets.
 
 [02:37:13] Caller 51:  
-We have been sending letters for over 10 years to media personnel and government officials. Copies of which I'd be happy to send to you to post on your web page concerning such an event, such an eventuality, because it's not enough to depend upon a government that's able to act only after the fact with emergency funds. We need to embark upon a more preventive measure, and this people themselves will have to initiate.
+We have been sending letters
+
+[02:37:14] Art Bell:  
+Ah, cool.
+
+[02:37:15] Caller 51:  
+for over 10 years to media personnel and government officials. Copies of which I'd be happy to send to you to post on your web page concerning such an event, such an eventuality, because it's not enough to depend upon a government that's able to act only after the fact with emergency funds. We need to embark upon a more preventive measure, and this people themselves will have to initiate.
 
 [02:37:42] Art Bell:  
 Sir, I guarantee you, if 1,000 comets hit the earth, FEMA couldn't help at all.

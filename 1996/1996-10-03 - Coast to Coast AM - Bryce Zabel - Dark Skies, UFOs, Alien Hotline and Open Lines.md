@@ -956,7 +956,7 @@ What about mini skirts?
 I don't know if they're related to the hive or not, but we plan to have them on the series.
 
 [01:00:52] Art Bell:  
-Yeah, I would imagine so. That
+Yeah, I would imagine so. That was-
 
 [01:00:54] Bryce Zabel:  
 I'm no fool. I've got to get ratings.
@@ -1964,10 +1964,10 @@ Oh okay, and the two comments were well. I don't mean to sound like a bad guy he
 I believe we said it was a 707.
 
 [01:49:05] Caller 15 (Al):  
-Oh, I might be wrong, but
+Oh, I might be wrong, but I-
 
 [01:49:07] Bryce Zabel:  
-I so and I was led to believe that's accurate. I think that is accurate.
+So, and I was led to believe that's accurate. I think that is accurate.
 
 [01:49:12] Art Bell:  
 707.
@@ -3059,10 +3059,10 @@ Yes,
 And we were so scared. What would happen was this: as we were staring at it for about a half a minute, it all of a sudden, like off of gravity, just just it didn't even leave a streak or nothing. It just took off to the right of us so quick that as if it were going off of gravity.
 
 [02:30:35] Art Bell:  
-All right, sir. Well, I do appreciate the story, but there's nowhere we can go with that. I've almost stopped taking I saw UFO story back in the 70s. Now, when you're working on something that is current, like tonight's story, that's one thing. When you know there's a million UFO stories. I mean, literally millions, actually. And short of photographic evidence, which even then you've got to wonder about, physical evidence, which is great, abduction accounts. I don't know where you go just by taking. I saw a UFO kind of story. I so many people. I in fact, you know, I'd be willing to bet a third of the people in this country have seen a UFO. That's just a wag. A wild kind of guess. So lights in the sky, I don't know. You take the reports. Where do you go with them? Collectively, it means something. Collectively, it's important. Ah, individually, it's more stories about lights. It's zoomed about very quickly. East of the Rockies, you're on the air. Hi,
+All right, sir. Well, I do appreciate the story, but there's nowhere we can go with that. I've almost stopped taking I saw UFO story back in the 70s. Now, when you're working on something that is current, like tonight's story, that's one thing. When you know there's a million UFO stories. I mean, literally millions, actually. And short of photographic evidence, which even then you've got to wonder about, physical evidence, which is great, abduction accounts. I don't know where you go just by taking. I saw a UFO kind of story. I so many people. I in fact, you know, I'd be willing to bet a third of the people in this country have seen a UFO. That's just a wag. A wild kind of guess. So lights in the sky, I don't know. You take the reports. Where do you go with them? Collectively, it means something. Collectively, it's important. Ah, individually, it's more stories about lights. It's zoomed about very quickly. East of the Rockies, you're on the air. Hi.
 
 [02:31:53] Caller 30 (Tim):  
-Mr. Bell.
+Mr. Bell, good morning.
 
 [02:31:54] Art Bell:  
 Mr. Caller, turn your radio off, please.
@@ -4013,7 +4013,7 @@ Well, if you had said Integratron, Integratron, I would have known what you were
 Oh, okay, okay, yeah, I think it's Giant Rock. I'm not even sure if it's listed as a community, you know. But we used I used to go out there running around on motorcycles quite a bit and looked the area over and stuff. But anyway, that's all I wanted to say.
 
 [03:01:21] Art Bell:  
-All right, take care of there in your big truck in Texas. On my alien line, you're on the air.
+All right, take care there in your big truck in Texas. On my alien line, you're on the air.
 
 [03:01:28] Caller 47 (Purvis):  
 Hello.

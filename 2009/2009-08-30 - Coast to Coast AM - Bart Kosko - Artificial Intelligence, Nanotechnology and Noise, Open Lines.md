@@ -1147,7 +1147,13 @@ Yeah, one neat idea I think in the book we call a chip head terrorist that you t
 So once you've got somebody willing to give their life to take yours and many others, it depends, I guess, on how much technology they can get their hands on, and if they get their hands on something that'll end it all, it'll all end.
 
 [02:35:29] Bart Kosko:  
-That's right, and here also, even if someone's not willing to give up their life, they're forcibly used as a tool, is a concern. It creates a kind of espionage.
+That's right, and here also, even if someone's not willing to give up their life, they're forcibly used as a tool, is a concern. It creates a
+
+[02:35:36] Art Bell:  
+Yes, indeed.
+
+[02:35:37] Bart Kosko:  
+kind of espionage.
 
 [02:35:39] Art Bell:  
 All right, listen, I don't know what happens to the time. I do these shows, and it just it goes. It has been such a pleasure having you on the air, Professor. Your book is your latest book is Noise, and I'm obviously going to have to read it, so I'm going to have to find a way to lay my hands on it over here. It will eventually make it, but I don't know that I can wait. It has been, as I said, a pleasure having you on the air with me, and I hope you will come back and do it again.

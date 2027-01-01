@@ -29,7 +29,7 @@ Okay.
 And I don't know if I go quite so far as to say it's communism, but I'm very disappointed that the World Wildlife Fund would come out with such a report that's so clearly to me biased towards you know their own agenda.
 
 [00:24:27] Art Bell:  
-All right. Instead of you know going at it that way, they named a whole lot of facts in here. You know, they rattled off a bunch of facts about species and about abuse of current a deterioration in our you know our ecology and all the rest of it. I mean, they have a lot of facts in here, so you might want to take those on and tell me where they're wrong here.
+All right. Instead of you know going at it that way, they named a whole lot of facts in here. You know, they rattled off a bunch of facts about species and about abuse of current a deterioration in our you know our ecology and all the rest of it. I mean, they have a lot of facts in here, so you might want to take those on and tell me if they're- where they're wrong here.
 
 [00:24:51] Caller 1 (Chris):  
 Well, I think that the facts that they're citing are so they're saying that they're facts, and they're such that.
@@ -200,7 +200,7 @@ Hi, how you doing?
 Okay, sir.
 
 [00:33:58] Caller 4 (Jacob):  
-This is Jacob from Indianapolis, and I'm. I'm going to switch gears a bit. I'm. I'm out of prison, and I'm. I'm calling as a representative of all your large fans in prison.
+This is Jacob from Indianapolis, and I'm. I'm going to switch gears a bit. I just got out of prison, and I'm calling as a representative of all your large fans in prison.
 
 [00:34:06] Art Bell:  
 Huh. So they sent you out to send some word, huh?
@@ -362,10 +362,16 @@ Well, yeah, I do. You bet I do. Sure, I do. A war will definitely do some cullin
 Yeah, I'm just wondering why all these stories are finding a dovetail here lately.
 
 [00:40:45] Art Bell:  
-I don't know. And birds are falling out of the sky and things like that.
+I don't know.
 
-[00:40:48] Caller 5:  
+[00:40:46] Caller 5:  
 Okay.
+
+[00:40:46] Art Bell:  
+And birds are falling out of the sky.
+
+[00:40:47] Caller 5:  
+And things like that. Okay.
 
 [00:40:49] Art Bell:  
 Appreciate the call, sir.
@@ -374,7 +380,7 @@ Appreciate the call, sir.
 Thank you.
 
 [00:40:50] Art Bell:  
-West of the Rockies, you're on the air. Good morning.
+Thank you. West of the Rockies, you're on the air. Good morning.
 
 [00:40:53] Caller 6:  
 Hello there.

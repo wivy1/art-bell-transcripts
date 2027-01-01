@@ -898,10 +898,22 @@ Yes, that's what it is. It sounds like the cold death.
 Yeah, why not the cold death?
 
 [01:21:57] Adair Butchins:  
-Because I don't know why I haven't christened it the cold. That's what I would christen it, but it seems to be that it's referred to as the universal heat death, or I would say the universal lack of heat death.
+Because I don't know why I haven't christened it the cold. That's what I would christen it, but it seems to be that it's referred to as the universal heat death,
+
+[01:22:06] Art Bell:  
+Huh.
+
+[01:22:07] Adair Butchins:  
+or I would say the universal lack of heat death.
 
 [01:22:09] Art Bell:  
-Comes up with this stuff. Not sure if indeed we are going to be all alone. No stars. Virtually the stars disappearing in the sky, and Earth here, but all alone and cold. Heat death. I mean, where'd that come from?
+Who comes up with this stuff?
+
+[01:22:11] Adair Butchins:  
+I'm not sure.
+
+[01:22:11] Art Bell:  
+I mean, if indeed we are going to be all alone. No stars. Virtually the stars disappearing in the sky, and Earth here, but all alone and cold. Heat death. I mean, where'd that come from?
 
 [01:22:25] Adair Butchins:  
 I'm not sure who christened it. I think what it meant was the lack of heat death, but that is basically what the idea is. This will happen to the universe.
@@ -1322,7 +1334,13 @@ Well, I'm not saying it's impossible, right?
 Okay.
 
 [02:00:04] Adair Butchins:  
-I'm saying it is possible, but I would have thought it was extremely unlikely because the sparseness of intelligent life in the universe. But of course, there's nothing to say that. Rotations. Now, I've got the paper here. In my book, I've mentioned the paper submitted to the Observatory. Now, that's the Journal of the Royal Astronomical Society in 1991 by someone called Duncan Steel. It described a 10-metre object, designated 1991 VG, on a heliocentric orbit, an orbit round the Sun, that made its closest approach to Earth in December 1991. Jim Scotti discovered it with the Spacewatch telescope at Kitt Peak on the 6th of November 1991. Its very Earth-like orbit and rapid brightness fluctuations argued for it being an artificial body rather than an asteroid. None of the handful of man-made rocket bodies left in heliocentric orbits during the space age had purely gravitational orbits, returning to Earth at that time. In addition, the close distance observed may be interpreted as a controlled, rather than a random encounter with Earth. It could therefore be argued that 1991 VG is a candidate for an alien probe observed in the vicinity of our planet.
+I'm saying it is possible, but I would have thought it was extremely unlikely because the sparseness of intelligent life in the universe. But of course, there's nothing to say that. Rotatings. Now, I've got the paper here.
+
+[02:00:32] Art Bell:  
+Uh-huh.
+
+[02:00:34] Adair Butchins:  
+In my book, I've mentioned the paper submitted to the Observatory. Now, that's the Journal of the Royal Astronomical Society in 1991 by someone called Duncan Steel. It described a 10-metre object, designated 1991 VG, on a heliocentric orbit, an orbit round the Sun, that made its closest approach to Earth in December 1991. Jim Scotti discovered it with the Spacewatch telescope at Kitt Peak on the 6th of November 1991. Its very Earth-like orbit and rapid brightness fluctuations argued for it being an artificial body rather than an asteroid. None of the handful of man-made rocket bodies left in heliocentric orbits during the space age had purely gravitational orbits, returning to Earth at that time. In addition, the close distance observed may be interpreted as a controlled, rather than a random encounter with Earth. It could therefore be argued that 1991 VG is a candidate for an alien probe observed in the vicinity of our planet.
 
 [02:01:48] Art Bell:  
 And when was this?

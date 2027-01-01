@@ -1005,7 +1005,13 @@ Yeah. In other words, is it that bad out here that so many people are turning to
 Apparently it is because there are so many people using drugs that we have to fight this big war on drugs and ruin people's lives on a daily basis. But the most important thing that this has really, really bothered me is that it's infinitely easier for me to believe that aliens gave us religion to guide us and possibly more than to believe in God as men in the Bible. And really, as an added bonus, how easy is it to conquer a world that believes in seeing angels, holographic projections maybe, to make Christians kill non-Christians, thus leaving only faithful slaves? Pretty cunning plan. I can believe that, and I can believe in aliens a lot more than I can believe in the concept of a God as in the Bible. And
 
 [00:44:48] Art Bell:  
-All right, all right. Well, that makes sense to me. That's clear. All right. Thank you. I don't agree with you. I think there is substantial reason to believe in the God of the Bible. I don't think that I necessarily believe every word in the Bible is absolutely as we as was originally said that it was recorded totally faithfully. I don't believe that, but I believe there is substantial reason to believe in the God of the Bible, as much reason or more than there is to believe that a flying saucer crashed at Roswell. I don't dismiss either possibility, and I am suspicious of people who do. There is good reason to believe the God of the Bible. Good reason, documentation. records, lots of them. More frankly than we have to sub- I'll say it substantiate an alien crash at Roswell. First-time caller line, you're on the air.
+All right, all right. Well, I-
+
+[00:44:49] Caller 10:  
+Makes sense to me.
+
+[00:44:50] Art Bell:  
+That's clear. All right. Thank you. I don't agree with you. I think there is substantial reason to believe in the God of the Bible. I don't think that I necessarily believe every word in the Bible is absolutely as we as was originally said that it was recorded totally faithfully. I don't believe that, but I believe there is substantial reason to believe in the God of the Bible, as much reason or more than there is to believe that a flying saucer crashed at Roswell. I don't dismiss either possibility, and I am suspicious of people who do. There is good reason to believe the God of the Bible. Good reason, documentation. records, lots of them. More frankly than we have to sub- I'll say it substantiate an alien crash at Roswell. First-time caller line, you're on the air.
 
 [00:46:01] Caller 11 (Doug):  
 Yes.
@@ -1878,7 +1884,7 @@ Oh yeah, that's true. Yeah, real low on the horizon, but you can see it going th
 Well, I'm not sure we're done with wars. As a matter of fact, that's what we need-is another good war. Who do you think it would be reasonable to go to declare war against?
 
 [01:35:31] Caller 27 (Carl):  
-Well, I mean, let's come up with a good thing, but you know, probably the hottest area in the world, by no least, with you know, Israel and Palestine and all that. So
+Well, I mean, let's come up with a good thing, but you know, probably the hottest area in the world, probably Middle East, with you know, Israel and Palestine and all that. So
 
 [01:35:41] Art Bell:  
 I don't think we want to declare war on Israel, and the Israelis are already at war with the Palestinians, more or less. But there ought to be some country out there that we could declare war against. You hate to see all this military hardware just sitting around rusting. East of the Rockies, you're on the air, hi.
@@ -5057,7 +5063,13 @@ They are.
 Okay. Well, I guess that's all I had.
 
 [03:03:23] Art Bell:  
-All right. You call. I'll give you the number and ask for the Zecharia Sitchin programs. Okay. Take care. If you want to get a copy of a program we have done the past, the number is 1-800-917-4278. And to get a special Discount price. Say, hail one world order when you call. Kidding. The number is 1-800-917-4278. East of the Rockies, you're on the air. Hello.
+All right. You call. I'll give you the number and ask for the
+
+[03:03:26] Caller 66 (Steven):  
+Okay.
+
+[03:03:26] Art Bell:  
+Zecharia Sitchin programs. Okay. Take care. If you want to get a copy of a program we have done the past, the number is 1-800-917-4278. And to get a special Discount price. Say, hail one world order when you call. Kidding. The number is 1-800-917-4278. East of the Rockies, you're on the air. Hello.
 
 [03:03:57] Caller 67:  
 Good morning, Art, from freezing North Dakota. Ah,

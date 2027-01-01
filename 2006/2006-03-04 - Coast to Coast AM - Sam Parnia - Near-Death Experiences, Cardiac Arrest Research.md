@@ -611,7 +611,7 @@ Is he able to watch us? Is he able to hear us? And I'd heard of people who'd cla
 All right. You did mention the paddles, and I'm, you know, very curious. When these paddles are used on patients, Doctor, is there any way to attach a percentage of the time that you're actually able to restart a heart?
 
 [00:42:51] Sam Parnia:  
-Do you mean how often we can?
+Do you mean how often we can get-
 
 [00:42:53] Art Bell:  
 Yeah, yeah. How often you're able? You know, if you have somebody right there, how often you're able to restart a heart versus how often you call the time of death?
@@ -1385,7 +1385,13 @@ They become more altruistic. They become less materialistic. They become much mo
 Once again, the fascinating Dr. Sam Parnia, Doctor, welcome back. Just before we get to the phones, we are going to go to the phones. I want to let people ask questions, but this one came in by email. I'm actually monitoring my emails as we go along. Is there any actual scientific evidence that consciousness is contained inside the brain in the same sense that, say, a liquid or gas can be contained inside of a physical container?
 
 [01:52:59] Sam Parnia:  
-There isn't. No. I mean, the biggest mystery we currently face in science is actually understanding how our thoughts, our consciousness, comes to arise from the brain, if at all, from the brain. In simple terms, if you think about it, if you were to look at a brain cell, a neuron, down a microscope, and I were to say to you, "Well, this cell is now thinking, you know, I'm hungry, or gosh, this guy talks so much," then you'd say, "Well, it's impossible because it's just a cell, and these cells can't think."
+There isn't. No. I mean, the biggest mystery we currently face in science
+
+[01:53:04] Art Bell:  
+Yes.
+
+[01:53:05] Sam Parnia:  
+is actually understanding how our thoughts, our consciousness, comes to arise from the brain, if at all, from the brain. In simple terms, if you think about it, if you were to look at a brain cell, a neuron, down a microscope, and I were to say to you, "Well, this cell is now thinking, you know, I'm hungry, or gosh, this guy talks so much," then you'd say, "Well, it's impossible because it's just a cell, and these cells can't think."
 
 [01:53:27] Art Bell:  
 Right.
@@ -1421,10 +1427,16 @@ Well, yes, of course. If brain cells can generate thoughts, and if it's simply a
 Right?
 
 [01:56:37] Sam Parnia:  
-Then, of course, we will simply manufacture a very complex machine.
+Then, of course, we will simply manufacture a very complex, a computer.
 
-[01:56:43] Art Bell:  
-Yeah, exactly, exactly. And that that would, I guess, prove your point. So, science someday, science someday may be able to actually establish that what we call consciousness. And by the way, do you find define consciousness as more than awareness of self?
+[01:56:42] Art Bell:  
+Machine. Yeah, exactly.
+
+[01:56:43] Sam Parnia:  
+Machine, exactly.
+
+[01:56:44] Art Bell:  
+Exactly. And that that would, I guess, prove your point. So, science someday, science someday may be able to actually establish that what we call consciousness. And by the way, do you find define consciousness as more than awareness of self?
 
 [01:57:03] Sam Parnia:  
 Yes, I describe it really as everything that we experience-the whole subjective world that we experience within ourselves. So our thoughts, feelings, emotions, everything that we have that makes us unique as individuals and gives us life and personality.

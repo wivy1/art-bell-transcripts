@@ -1739,10 +1739,16 @@ All right, what are we hearing now that the internet is doubling in size every f
 Oh yeah, I mean I don't know what the exact numbers are, but that sounds about right.
 
 [01:51:19] Art Bell:  
-Something incredible. And so the response of the average Joe on the street is all right. So a sentient becomes aware and begins taking control. So you know all we do is pull the plug, no big deal. Well, you can't pull the plug.
+Something incredible. And so the response of the average Joe on the street is all right. So a sentient becomes aware and begins taking control. So you know all we do is pull the plug, no big deal. Well-
 
-[01:51:35] Charles Ostman:  
-No, you can't pull the plug. Sorry, there is no one single plug to pull anywhere. That's the whole point.
+[01:51:34] Charles Ostman:  
+No, you can't pull the plug.
+
+[01:51:36] Art Bell:  
+No, you can't pull the plug. That's-
+
+[01:51:37] Charles Ostman:  
+I'm sorry, there is no one single plug to pull anywhere. That's the whole point.
 
 [01:51:40] Art Bell:  
 That's right.

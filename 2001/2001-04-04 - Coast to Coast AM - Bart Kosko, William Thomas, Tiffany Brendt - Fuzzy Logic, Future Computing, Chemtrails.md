@@ -1106,10 +1106,10 @@ Welcome. Good to be here.
 We have a little bit of a hum on this phone line, it sounds like. Are you… do you have a light on, perhaps, or something nearby your phone that would be causing it to hum a little?
 
 [00:49:24] Bart Kosko:  
-I can't locate it.
+I can't locate it, Art.
 
 [00:49:25] Art Bell:  
-All right. Okay. Well, we can live with it. It's very low level. I don't even know where to start with you. There is so much here. I guess, Heaven in a Chip. There are a lot of things I want to talk to you about, but Heaven in a Chip. And well, no, let's start here. Would you explain to the audience so that they can understand it? Is it possible? What is fuzzy logic?
+Okay. Well, we can live with it. It's very low level. I don't even know where to start with you. There is so much here. I guess, Heaven in a Chip. There are a lot of things I want to talk to you about, but Heaven in a Chip. And well, no, let's start here. Would you explain to the audience so that they can understand it? Is it possible? What is fuzzy logic?
 
 [00:49:50] Bart Kosko:  
 Fuzzy logic is reasoning with shades of gray. So, for example, you were talking earlier about the airspace. Just where does the sky end and space begin? That's not at all clear. Where does life begin and end? And a non-fuzzy example, something that's artificially black and white, is when you suddenly become an adult at the first second of your 18th birthday. And what you find is the minute you get outside of mathematics or politics, where people, in effect, artificially draw lines, everything's fuzzy. All air is cool and not cool to some degree. It's everything is gray to that extent. And what we've tried to do is to endow computers with that same property. A lot of what makes us intelligent is our ability to work with constant uncertainty and imperfect situations and understandings. And we've been packing that bit by bit into computer chips and putting those chips initially into gadgets. And most people listening are using fuzzy logic in their car. A typical car has over 100 computer chips. It's very easy, or to program some of those chips to an automatic transmission to help with the process, especially shifting while going downhill, changing gears, or the control of the carburetor, or if you have a camcorder, there's a fuzzy, smart little device in there that's taken a lot of experts from experts… expertise from experts in Japan and packed that into the chip so that it adjusts the autofocus for you, or your microwave oven, or hundreds of other gadgets from washing machines.
@@ -1496,13 +1496,13 @@ Hi, yeah, yeah, doctor. I guess I ought to ask. You don't have to answer about y
 But why is that, Art? They go to sleep at night.
 
 [01:20:25] Art Bell:  
-Well, because in their opinion, when they die, they have something called a soul, which goes then through a natural transition to possibly another dimension to somewhere else where consciousness continues. To which-
+Well, because in their opinion, when they die, they have something called a soul, which goes then through a natural transition to possibly another dimension to somewhere else where consciousness continues. To which you-
 
 [01:20:41] Bart Kosko:  
-Art, when they go to-
+But Art, when they go to sleep-
 
 [01:20:41] Art Bell:  
-Which you say what?
+To which you say what?
 
 [01:20:42] Bart Kosko:  
 When they go to sleep, where does that soul go?
@@ -1694,7 +1694,7 @@ Correct.
 They actually believe that it's going to be possible and soon to clone, and then use the process you're talking about to replace the brain of the clone with the present brain of the needy person. We'll put it that way.
 
 [01:32:53] Bart Kosko:  
-I think they've got some pretty good odds on the first act and very bad odds on the second. And I would point out though, what they're really talking about is just another form of reproduction. You know, people have all kinds of silly ideas about sex as it is. This is really no different than that, and I think the argument for having children to replace to give children to infertile couples, you know, is a compelling one. And you'll see that being the innering edge of the wedge here.
+I think they've got some pretty good odds on the first act and very bad odds on the second. And I would point out though, what they're really talking about is just another form of reproduction. You know, people have all kinds of silly ideas about sex as it is. This is really no different than that, and I think the argument for having children to replace to give children to infertile couples, you know, is a compelling one. And you'll see that being the entering edge of the wedge here.
 
 [01:33:15] Art Bell:  
 Definitely not going to be as much fun. Well, I mean, that is saying something. But I suppose you would separate sex and reproduction totally.
@@ -1949,7 +1949,13 @@ But when the ship is going in a certain direction, like the ship of state has be
 But you're not dying off. You're going to freeze yourself.
 
 [01:53:39] Bart Kosko:  
-I am going to right. But I'm talking about the current power structures. And I want to stress also for the listener, Art, how easy it is to do this, and how only 1,000 people have done this. This is not a big deal financially if you amortize it out, paying a little bit each month for an insurance contract. How big a deal is that as a kind of backup?
+I am going to, right. But I'm talking about the current power structures.
+
+[01:53:43] Art Bell:  
+Yeah, well-
+
+[01:53:43] Bart Kosko:  
+And I want to stress also for the listener, Art, how easy it is to do this, and how only 1,000 people have done this. This is not a big deal financially if you amortize it out, paying a little bit each month for an insurance contract. How big a deal is that as a kind of backup?
 
 [01:53:57] Art Bell:  
 Now let's try a little. Let me ask you a question about this. All right, let us say in the next oh 30 or 40 years, you're close to death and you're frozen. You manage to get by the barriers and you're frozen pretty instantly, and you've got good prospects of being revived. As you look technologically into the future, one when do you think, professor, that you will likely wake up?
@@ -1982,10 +1988,10 @@ Uh huh. How about the prospect of you? Because after all, you are thinking about
 I think we call this the tears of the Buddha. It'll be so sad that all my friends and non-friends and strangers I would like to have met simply didn't take that simple precautionary step. They were grasshoppers, not ants, and they weren't backed up. That'll be sad, but I suspect, Art, There'll be so many distractions and entertainments of the day. And my question is, will my PhD still be good? I don't know. I'll be happy to get another one. But I think it'll be a lot of fun. Just imagine again, if it were a thousand or hundred years ago, or a thousand years ago, if you were a Viking somehow frozen and revived now, you'd miss the old days to be sure. But I think you'd fit right in and you'd be watching Survivor after a week.
 
 [01:56:52] Art Bell:  
-So in other words, we're-
+So in other words-
 
 [01:56:54] Bart Kosko:  
-Adaptable.
+We're adaptable.
 
 [01:56:55] Art Bell:  
 Now we sit at a computer. Oops, there is the blue screen of death. Oh, we try to reboot. Oh, it won't boot. Oh, it says there's not even a hard drive there. You put your head in your hands. That's death. All right, and you're imagining that before that moment we simply copied the hard drive, and so we-
@@ -2135,7 +2141,7 @@ Thank you very much.
 Take care. How about that, professor? Gee, we speak.
 
 [02:03:16] Bart Kosko:  
-I'm not out my window. I'm in L.A. I don't see it.
+I'm looking out my window. I'm in L.A. I don't see it.
 
 [02:03:19] Art Bell:  
 Well, I'm sure the light pollution there in L.A. is going to stop you. Yeah, I didn't even know you were in L.A. That's where you are, huh?
@@ -2213,7 +2219,13 @@ Yes.
 You're waiting for the operation. Next thing you know, you're waking up in pain. You never experience the absence of sensation.
 
 [02:09:39] Art Bell:  
-Well, people standing around. No, no, no. There's no, no. There's a little fuzzy logic here. In other words, the process of death is not instant, is it? In some cases, I mean, you could be hit by a truck or something. But aside from that, a lot of deaths are not instantaneous. They are perhaps even agonizing. We don't know past a certain point what somebody experiences, right?
+Well-
+
+[02:09:41] Bart Kosko:  
+People standing around.
+
+[02:09:41] Art Bell:  
+No, no, no. There's no, no. A little fuzzy logic applies here. In other words, the process of death is not instant, is it? In some cases, I mean, you could be hit by a truck or something. But aside from that, a lot of deaths are not instantaneous. They are perhaps even agonizing. We don't know past a certain point what somebody experiences, right?
 
 [02:10:06] Bart Kosko:  
 We can make some educated guesses, but you're right. There's often a flickering light there at the end.
@@ -2327,10 +2339,22 @@ Letting people with spinal damage walk. There's a lot of work being done on that
 Well, I don't know. We're at kind of a fuzzy junction right now with cloning, for example, cloning is suddenly upon us as a society.
 
 [02:16:34] Bart Kosko:  
-In the animal kingdom. We've been in the plant kingdom for a long time.
+You mean in the animal kingdom. We've been in the plant kingdom for a long time.
 
 [02:16:36] Art Bell:  
-Yes, but we're getting close. As a matter of fact, the Raelians that I told you about that are going to clone-they were sitting in front of Congress the other day, trying to explain why government should not make any regulation with regard to cloning. Would you support that?
+Yes, but we're getting close. As a matter of fact, the Raelians that I told you about
+
+[02:16:40] Bart Kosko:  
+Yep.
+
+[02:16:40] Art Bell:  
+that are going to clone-they were sitting in front of Congress the other day,
+
+[02:16:43] Bart Kosko:  
+Mm-hmm.
+
+[02:16:43] Art Bell:  
+trying to explain why government should not make any regulation with regard to cloning. Would you support that?
 
 [02:16:50] Bart Kosko:  
 It's a tricky question. I mean, there's always the issue of external effects and liability.
@@ -2495,13 +2519,13 @@ Yes, hello.
 Hi, I had a question for Doctor Kosko. What is your opinion of the concept of the brain as a receiver, as a quantum receiver for mind? And I had a comment after that, if that's okay.
 
 [02:30:49] Bart Kosko:  
-Brain as a quantum receiver?
+Brain as a quantum receiver? Well, my-
 
 [02:30:50] Caller 4:  
-Well, as presented by Roger Penrose.
+As presented by Doctor- by Roger Penrose.
 
 [02:30:54] Bart Kosko:  
-Ah, different story. Let me comment general than specific.
+Ah, different story. But let me comment in general, then in specific.
 
 [02:30:58] Caller 4:  
 Okay,

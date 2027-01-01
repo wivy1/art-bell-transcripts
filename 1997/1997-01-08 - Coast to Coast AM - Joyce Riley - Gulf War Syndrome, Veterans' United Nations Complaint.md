@@ -549,7 +549,7 @@ Hi, Art.
 Yes, sir.
 
 [01:13:32] Caller 1:  
-Hi. Yeah, I was just wanting to bring up there. I was in the Marine Corps back in the Gulf War there, and when we deployed to Saudi, then when we went up into the ground offensive into Kuwait, there we would wear our chemical suits, whatever you want to call them, MOPP suits, and we would wrap tape like a strip of tape on your arm and your leg. And when we were going into Kuwait, there we got a you know the signal for gas attack, so we were suiting up there, and I happened to glance down at my chem tape, and it was turning pink, and I looked over at my buddies there, and I was like, hey, look at this, you know, and everybody's like, oh man, you know, I guess they're doing it, and then going on and farther, and we stopped on the outskirts of Kuwait City there. And when we were stopped there after about a couple weeks or so, that's when, you know, we set up in a big perimeter there. And all down the line, you know, guys would start getting sick real bad and all. And at the time, I didn't pay much attention to it. I thought it was just because the conditions we were living in, I guess. But then when we got back to the United States, I started talking with guys from an infantry unit farther down from us, and they were talking about, you know, some of their experiences. And they were talking about coming up on Iraqi bunkers and out of the artillery shells, they were leaking out like a paint gel or whatever it was, and they were telling me about an Iraqi captain that came up to him with his hands up in the air, and he was screaming. And they asked the guy, "What's wrong with you?" And he said that they had tried to fire off some of their chemical rounds, and I guess they misjudged the wind, or the wind changed on them, and it blew it right back into them. And then by coincidence, I read in an article a few months back here that in the combat operations log for Second Marine Division that they had actually had it logged in where they had taken casualties from chemical weapons, I believe, though. But it just amazes me, you know, all that evidence right there. All they'd have to do is interview some of those people, and they're going to try to deny it. Still, you know.
+Hi. Yeah, I was just wanting to bring up there. I was in the Marine Corps back in the Gulf War there, and when we deployed to Saudi, then when we went up into the ground offensive into Kuwait, there we would wear our chemical suits, whatever you want to call them, MOPP suits, and we would wrap tape like a strip of tape on your arm and your leg. And when we were going into Kuwait, there we got a you know the signal for gas attack, so we were suiting up there, and I happened to glance down at my chem tape, and it was turning pink, and I looked over at my buddies there, and I was like, hey, look at this, you know, and everybody's like, oh man, you know, I guess they're doing it, and then we kept going on and farther, and we stopped on the outskirts of Kuwait City there. And when we were stopped there after about a couple weeks or so, that's when, you know, we set up in a big perimeter there. And all down the line, you know, guys would start getting sick real bad and all. And at the time, I didn't pay much attention to it. I thought it was just because the conditions we were living in, I guess. But then when we got back to the United States, I started talking with guys from an infantry unit farther down from us, and they were talking about, you know, some of their experiences. And they were talking about coming up on Iraqi bunkers and out of the artillery shells, they were leaking out like a paint gel or whatever it was, and they were telling me about an Iraqi captain that came up to him with his hands up in the air, and he was screaming. And they asked the guy, "What's wrong with you?" And he said that they had tried to fire off some of their chemical rounds, and I guess they misjudged the wind, or the wind changed on them, and it blew it right back into them. And then by coincidence, I read in an article a few months back here that in the combat operations log for Second Marine Division that they had actually had it logged in where they had taken casualties from chemical weapons, I believe, though. But it just amazes me, you know, all that evidence right there. All they'd have to do is interview some of those people, and they're going to try to deny it. Still, you know.
 
 [01:15:45] Art Bell:  
 Sounds to me like Joyce should be interviewing you.
@@ -978,7 +978,7 @@ Because they voted.
 Yes.
 
 [01:38:47] Caller 9:  
-You know, and brought up you know a bunch of stuff about it, and I mean they were saying that it's just wrong, and it's not just wrong. I mean, people voted it in, and if I mean, your most fundamental right in this country is to vote. And if they just come in, and they say, well, we're the government, and we can pretty much do whatever we want, and we can just you know come in and say, well, it's a law, it's a federal law, and you can't do it. But these people, these people in Carol, Arizona.
+You know, and brought up you know a bunch of stuff about it, and I mean they were saying that it's just wrong, and it's not just wrong. I mean, people voted it in, and if I mean, your most fundamental right in this country is to vote. And if they just come in, and they say, well, we're the government, and we can pretty much do whatever we want, and we can just you know come in and say, well, it's a law, it's a federal law, and you can't do it. But these people, these people in Caro- er, in California-
 
 [01:39:27] Art Bell:  
 What they said was, what they said was, sir, that the people in California and Arizona, when they voted for this medicinal marijuana use, were asleep at the switch. It is arrogant. It's hypocritical, and it is a shame that the government did not sit back for a little while, think about this, and perhaps use that as a way to begin to consider a change nationally in the way we treat marijuana with respect to other illicit drugs. No, no, they're not going to do that. They're going to take the McCaffrey hardline military position that we got to get them. Not only do they have to say no, but if they don't, they're going to jail. West of the Rockies, you're on the air. Hi.
@@ -1170,7 +1170,7 @@ And I have a hunch that just maybe that fossil was so well preserved that it con
 Possible.
 
 [01:50:51] Caller 14 (Stu):  
-Such as the theory that they all got wiped out 65 million years ago. I've disagreed with that for a number of years. I think remnants actually survived until the Middle Ages, when they were killed off for sport. The stories about knights slaying dragons; these legends are usually based in fact.
+Such as the theory that they all got wiped out 65 million years ago. I've disagreed with that for a number of years. I think small remnants actually survived until the Middle Ages, when they were killed off for sport. The stories about knights slaying dragons; these legends are usually based in fact.
 
 [01:51:11] Art Bell:  
 Well, Michael Crichton thinks they might still be around down in Central America, off the coast of Central America or South America, someplace.
@@ -1859,8 +1859,8 @@ Well, I feel that if there was more love in this world, you can actually you can
 [02:16:33] Art Bell:  
 Okay, but sometimes unconditional love actually creates the need for rules. And look at the family unit. When you have a spoiled child, for example, you love that child. You give that child everything that child wants, and sometimes that child does not turn out so well because it got too much too easy.
 
-[02:16:59] Caller 24:  
-Well, if you can spoil a child by giving them too many material things, but I don't think you can spoil anything or anybody with too much love.
+[02:16:58] Caller 24:  
+Mm-hmm. Well, if you- you can spoil a child by giving them too many material things, but I don't think you can spoil anything or anybody with too much love.
 
 [02:17:06] Art Bell:  
 That I agree with. But sometimes love has got to be tempered with inculcating responsibility and those kinds of ideas as well, and that's part of love.
@@ -2363,7 +2363,7 @@ Nuts, yeah.
 But he doesn't listen. He doesn't. I'm surprised they don't have real talks. You know, he had a-
 
 [02:42:34] Art Bell:  
-Well, there's a good reason for that. A lot of them think I'm nuts or say I'm nuts, and it's because they don't understand what I'm doing. They don't understand why it's popular, and therefore it is to them threatening. So, you know, I've given up a long time ago on the people taking potshots at me. Let them take potshots. Who cares?
+Well, there's a good reason for that. A lot of them think I'm nuts or say I'm nuts, and it's because they don't understand what I'm doing. They don't understand why it's popular, and therefore it is to them threatening. So, you know, I've given up a long time ago on the people taking potshots at me. Let them take potshots. Who cares? I just- I don't-
 
 [02:42:58] Caller 33 (Eric):  
 Do you remember a fellow from Colorado that called you with a strange name of Zuhair?

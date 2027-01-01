@@ -1075,7 +1075,13 @@ That's right.
 Well, at that point, you know, they were so high up; it wasn't as if they were disturbing air traffic, and they weren't a threat; they weren't a harm. Also.
 
 [01:20:43] Art Bell:  
-Oh no! I just meant going to the public in whatever venue and admitting that you have seen something that is.
+Oh no! I just meant going to the public in whatever venue and admitting
+
+[01:20:48] Dan Aykroyd:  
+Oh yeah.
+
+[01:20:48] Art Bell:  
+that you have seen something that is, you know.
 
 [01:20:50] Dan Aykroyd:  
 Well, probably at that time, I didn't really have an arena to do it. I didn't really have a voice. I should have called your show and gone on. I guess I just didn't have an outlet to really discuss it, but of course, I've talked about it with many people. I have a friend who I should have on you should have on your show, and I shouldn't mention his name on the air. But afterwards, I'll give it to you, and you can contact him.
@@ -1455,7 +1461,7 @@ Well, it has to be that NASA knows these things are there, right? So that means 
 Yes. Okay. That's where we left off.
 
 [01:46:08] Dan Aykroyd:  
-David, you were in correspondence with this Dr. Nuth. Now, how did you find out about the NASA research, which was revealing knowledge of these huge balls of water coming into the atmosphere and avoiding satellites and avoiding shuttles and somehow, seemingly being directed? What was the origin of the NASA study? Maybe
+David, you were in correspondence with this Dr. Nuth. Now, how did you find out about the NASA research, which was revealing knowledge of these huge balls of water coming into the atmosphere and avoiding satellites and avoiding shuttles and somehow, seemingly being directed? What was the origin of the NASA study? Maybe we can start there.
 
 [01:46:36] David B. Sereda:  
 Well, basically, in about 1985, a scientist named Dr. Louis A. Frank, who was operating satellites that could see into the ultraviolet light spectrum. Incidentally, the ultraviolet light spectrum is the spectrum of light that we can't see as humans, but because it's too high in energy for us to see, they had developed cameras that were looking into these upper spectra of light, and Frank started to detect these moving objects that were quite large and moving and entering our atmosphere, and they were only showing up in these ultraviolet light spectrum, something that no one in the history of space science had ever as ever observed before. Normally, when you take a picture of an object, if I have any gas, liquid, or solid object in space, I can take a picture of it in infrared, which is heat, a spectrum of light that's lower than the human eye can see, and then you could also take a picture of it in the visible spectrum, which we can see with our eyes. But this was something completely different. NASA was looking at something that was only showing up into the near and far ultraviolet. That immediately cued my attention for a particular reason. I'll have to backtrack a little bit.
@@ -1514,7 +1520,7 @@ Every living thing is made of water, and then the other part of the problem was 
 Yes, but NASA then is well aware of this, and all of the other NASA footage that I'm sure Dan has seen a lot of. I've seen it too. You can't watch this footage without your mind getting blown, and you're saying to yourself, well, then we're being lied to.
 
 [01:56:36] Dan Aykroyd:  
-I think that the rank and file of NASA, I think that there are many there who are big fans of this footage. It's known that many were big fans of the Mission to Mars movie, which laid out and postulated the seeding scenario, and that I think that your public relations mechanism at NASA has is just operating under this. Is it the Space Act of 1958,
+I think that the rank and file of NASA, I think that there are many there who are big fans of this footage. It's known that many were big fans of the Mission to Mars movie, which laid out and postulated the seeding scenario, and that I think that your public relations mechanism at NASA has is just operating under this. Is it the Space Act of 1958, David?
 
 [01:57:00] David B. Sereda:  
 Yeah, exactly. It was the Space Act of 1958.
@@ -1761,8 +1767,8 @@ But they should be. And I think that's what these UFOs. Again, another benevolen
 [02:24:32] Art Bell:  
 Well, I think we're on to this technology to some degree. I just think that it's being suppressed for obvious reasons.
 
-[02:24:40] David B. Sereda:  
-Hutchison has had McDonnell Douglas, Lockheed Martin, all of the defense contractors come up and try to study his technology and try to duplicate it, and I think they're on to him, and I think we're heading in the right direction, but again, we're very slow. We're very, very slow.
+[02:24:39] David B. Sereda:  
+It is. Hutchison has had McDonnell Douglas, Lockheed Martin, all of the defense contractors come up and try to study his technology and try to duplicate it, and I think they're on to him, and I think we're heading in the right direction, but again, we're very slow. We're very, very slow.
 
 [02:24:57] Art Bell:  
 All right, you two, hold on. We'll be right back. I'm Art Bell. Dan Aykroyd and David Sereda are here. This is Coast to Coast AM, roaring through the nighttime like a freight train. Stay right there.
@@ -1957,7 +1963,25 @@ Only, well, the ones that David writes about the Sirian theory. Those are benevo
 Doctor Greer thinks we're crazy to be developing space-based weapons systems, and he thinks we've been shooting at these things.
 
 [02:43:32] Dan Aykroyd:  
-Well, there is that footage, David, that you showed me of some kind of a high-speed craft coming towards Earth, and then a beam comes up from the plant from Earth, and it misses it, and then the thing makes a right angle turn and kind of
+Well, there is that footage, David, that you showed me of
+
+[02:43:37] David B. Sereda:  
+Mm-hmm.
+
+[02:43:39] Dan Aykroyd:  
+some kind of a high-speed craft coming towards Earth,
+
+[02:43:44] David B. Sereda:  
+Mm-hmm.
+
+[02:43:44] Dan Aykroyd:  
+and then a beam comes up from the plant from Earth,
+
+[02:43:49] David B. Sereda:  
+Mm-hmm.
+
+[02:43:50] Dan Aykroyd:  
+and it misses it, and then the thing makes a right angle turn and kind of flies away.
 
 [02:43:53] David B. Sereda:  
 Yeah, I actually have a lot of research, and I didn't go into it into this investigation of what are known as ultraviolet light weapons, which would attack them in their frequency. But the Undersecretary of Defense for Acquisition and Technology, a wealth of information in that agency as to the most advanced defense capabilities we have, I'm very well aware of

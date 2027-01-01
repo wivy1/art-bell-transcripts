@@ -263,7 +263,13 @@ Well, I think there is another term that applies here, and that is the term trea
 Why do you imagine they might have been? I'm curious. Why do you imagine they might have been told that?
 
 [00:28:03] Joyce Riley:  
-I don't know. I honestly, I do not know the answer to that question. It is beyond me. It is beyond any training. It is beyond any healthcare information or education I could possibly have consumed in my past that I could even project the reason why. But here is what I have a problem with: we brought these troops back here, and even before they came back, they were complaining of symptoms of gastrointestinal problems, severe problems. I'm not talking about just throwing up once in a while. I'm talking about severe problems. Many of them were air evacuated to Rheinmain, Germany, and they were not treated. They were given Pepto Bismol-like drugs. They were given Motrin for the joint pain. They were not treated. They were brought back to the United States, and now, Art, at least, according to the people that I have talked with, 90% of our military has now been given a psychiatric diagnosis, a diagnosis of some type of mental disorder that is putting them out of the category of a physical illness, so that the VA can say, "Gee, we don't see any Gulf War illness." 80% of the British Gulf War veterans, because we had coalition troops that served, 80% of the British Gulf War veterans have been labeled psychiatric problems, and 90% recently in the New York Times just this week of the Czech troops have been given a diagnosis of a psychiatric problem.
+I don't know. I honestly, I do not know the answer to that question. It is beyond me. It is beyond any training. It is beyond any healthcare information or education I could possibly have consumed in my past that I could even project the reason why. But here is what I have a problem with: we brought these troops back here, and even before they came back, they were complaining of symptoms of gastrointestinal problems, severe problems. I'm not talking about just throwing up once in a while. I'm talking about severe problems. Many of them were aerovac'd out to Rhein-Main, Germany,
+
+[00:28:36] Art Bell:  
+Mm-hmm.
+
+[00:28:37] Joyce Riley:  
+and they were not treated. They were given Pepto Bismol-like drugs. They were given Motrin for the joint pain. They were not treated. They were brought back to the United States, and now, Art, at least, according to the people that I have talked with, 90% of our military has now been given a psychiatric diagnosis, a diagnosis of some type of mental disorder that is putting them out of the category of a physical illness, so that the VA can say, "Gee, we don't see any Gulf War illness." 80% of the British Gulf War veterans, because we had coalition troops that served, 80% of the British Gulf War veterans have been labeled psychiatric problems, and 90% recently in the New York Times just this week of the Czech troops have been given a diagnosis of a psychiatric problem.
 
 [00:29:31] Art Bell:  
 Recent news on the Czechs was the Czechs did don the gear, according to the sixty minutes piece, correct? That we did not don.
@@ -323,7 +329,7 @@ Excellent point. According to Doctor Nicholson, and I have not personally talked
 Oh my God!
 
 [00:33:52] Joyce Riley:  
-I have had no one that has been able to come back that or to deny that figure. I received a call from the Beirut Times who attended one of the programs that I did, showing the documentation, who agreed with this. I have even so much as gone to taxi drivers in New York and asked them, those from Iran and Iraq, what are you seeing over there? It has been verified again. In fact, I have been told that in Iran there are more babies being born deformed than there are being born normal.
+I have had no one that has been able to combat that or to deny that figure. I received a call from the Beirut Times who attended one of the programs that I did, showing the documentation, who agreed with this. I have even so much as gone to taxi drivers in New York and asked them, those from Iran and Iraq, what are you seeing over there? It has been verified again. In fact, I have been told that in Iran there are more babies being born deformed than there are being born normal.
 
 [00:34:19] Art Bell:  
 Oh my God!
@@ -506,7 +512,7 @@ All right, Doctor Stephen Joseph, I didn't get to see Nightline. It just went of
 Doctor Stephen Joseph came on to tell America that we are treating all the symptoms of the Gulf War veterans. Now, understand what he just said. He told you the truth. They are they are treating symptoms. They are not treating diseases.
 
 [00:51:29] Art Bell:  
-Prozac, calcium.
+Prozac, Halcion.
 
 [00:51:30] Joyce Riley:  
 Exactly.
@@ -731,7 +737,7 @@ I'm in La Grande, Oregon.
 Yes.
 
 [01:05:54] Caller 2:  
-A couple years ago, we had a weird disease that's pretty much like what Joyce Riley is describing. A lot of us got really sick and we weren't exposed in any way to the Gulf War except that my best friend was inoculated with the typhoid vaccine because she was in the National Guard. Our doctors didn't know what to do about it and they treated us with tranquilizers and so forth. Some of us didn't get completely well. I still have MS type symptoms. I'm functional. It was about a year after, a year after receiving amoxicillin and Paxil and clonidine that I stopped being dizzy all the time and falling over and having some other problems. And now I've got the MS symptoms back again. What is going on?
+A couple years ago, we had a weird disease that's pretty much like what Joyce Riley is describing. A lot of us got really sick and we weren't exposed in any way to the Gulf War except that my best friend was inoculated with the typhoid vaccine because she was in the National Guard. Our doctors didn't know what to do about it and they treated us with tranquilizers and so forth. Some of us didn't get completely well. I still have MS type symptoms. I'm functional. It was about a year after, a year after receiving amoxicillin and Paxil and Klonopin that I stopped being dizzy all the time and falling over and having some other problems. And now I've got the MS symptoms back again. What is going on?
 
 [01:06:47] Joyce Riley:  
 Well, caller, I have to tell you that what you're experiencing is what we are getting tremendous numbers of reports from both National Guard reservists and active duty individuals. Is that there is some reason, and I cannot say why it is, but these vaccinations and immunizations are creating problems that are very similar to MS. Now, again, I am not giving medical advice, but I am seeing large numbers of these individuals, and I don't know why. But you see, the drug I mentioned earlier, the drug Paxil, and you're being treated with Paxil. They are finding that they are chronic fatigue-like symptoms that go into MS symptoms. Yes, I believe there's a corollary, and I think it is time that the CDC investigate this and find out why, because there are innocent people all over the country that are being affected with this disease. And I applaud you for your stamina to keep after this. And I can only hope that this will help to bring it out as to what is really going on.
@@ -1355,7 +1361,13 @@ Hi, this is Joel from Minneapolis, Minnesota.
 Yes, sir.
 
 [01:41:40] Caller 10 (Joel):  
-I just have a couple of questions. She seemed, or she claimed that we engineered this bacteria, and then we sold it to Hussein. And I just have a comment. I'm a pre med student, and right now I've got a microbiology class and one of the things that we're going over right now is how it's pretty easy to genetically engineer different types of bacteria using the just basics. You know, Bacillus, Staph, you know, Strept, and then you know, E. coli is like a lab rat that we work on everything. And we've even engineered E. coli to produce human insulin. And he said that our professor told us that that they've got grad students now who at the university who will who will make these things on their own, or not on their own, but they'd know how to make them. And what I'm wondering is if you know, and they can get get the raw products from the same you know from a company. And I'm wondering, couldn't Hussein have just made it himself, and then-
+I just have a couple of questions. She seemed, or she claimed that we engineered this bacteria, and then we sold it to Hussein. And I just have a comment. I'm a pre med student, and right now I've got a microbiology class and one of the things that we're going over right now is how it's pretty easy to genetically engineer different types of bacteria using
+
+[01:42:09] Art Bell:  
+Mm-hmm.
+
+[01:42:10] Caller 10 (Joel):  
+the just basics. You know, Bacillus, Staph, you know, Strept, and then you know, E. coli is like a lab rat that we work on everything. And we've even engineered E. coli to produce human insulin. And he said that our professor told us that that they've got grad students now who at the university who will who will make these things on their own, or not on their own, but they'd know how to make them. And what I'm wondering is if you know, and they can get get the raw products from the same you know from a company. And I'm wondering, couldn't Hussein have just made it himself, and then-
 
 [01:42:45] Art Bell:  
 It's a reasonable question. Yeah, sure, it's a reasonable question. We know he was trying to. Joyce?

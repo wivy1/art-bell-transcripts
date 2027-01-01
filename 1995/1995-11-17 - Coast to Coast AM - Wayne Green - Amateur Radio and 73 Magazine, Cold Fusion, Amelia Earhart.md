@@ -548,7 +548,13 @@ And so forth. So I fought that for a long time, and but we opened up. We made it
 Right?
 
 [00:32:13] Wayne Green:  
-And so forth and so on. By the way, you were mentioning things about bad operating and so forth, and I just started to talk about the Japanese. About 90% of their licensees over there are no code licensees, and they're allowed on all bands with 10 watts of power.
+And so forth and so on. By the way, you were mentioning things about bad operating and so forth, and I just started to talk about the Japanese. About 90% of their licensees over there are no code licensees,
+
+[00:32:27] Art Bell:  
+Mm-hmm.
+
+[00:32:27] Wayne Green:  
+and they're allowed on all bands with 10 watts of power.
 
 [00:32:31] Art Bell:  
 Right.

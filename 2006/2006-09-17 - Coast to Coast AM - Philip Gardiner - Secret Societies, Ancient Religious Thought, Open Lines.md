@@ -685,7 +685,13 @@ What kind of snake? Any kind of snake?
 Oh well, no, there are different kinds of snake because the there's the hemotoxic snakes, obviously, which can cause coagulation of the blood or anticoagulants, which makes the blood flow more, and there's the neurotoxic snakes, which affect the nervous system. Both kinds of venom have got different elements of protein in them, and we tested the anticoagulant versions of the snake venom, which were found to be hugely beneficial when orally taken in specific mixes, and we don't.
 
 [01:04:45] Art Bell:  
-Can you tell me? Don't try this at home, of course, folks. But what kind of snake?
+Can you tell me? Don't try this at home, of course, folks.
+
+[01:04:47] Philip Gardiner:  
+We didn't -
+
+[01:04:48] Art Bell:  
+But what kind of snake?
 
 [01:04:48] Philip Gardiner:  
 I was just going to say we didn't put in the book what kind of snake or what mixes because I'm personally, and I'm an animal lover, and I don't want any animals harming. And secondly, I don't want people to go and start messing about with snake venom, and suing me basically for you know getting themselves in trouble. These things were mixed with quite specific mixed quantities of blood or alcohol, and in fact, the whole part of the snake, all parts of the snake, were used and are still are used for various healing things, such as, you know, the skin is used to heal dermatological problems and that sort of thing. So, you know, it's just it's a very ancient thing, the worship of the snake and the use of the snake physically for healing parts of the body. But there are many reasons why the snake seems to have been worshipped, not least of which being an internal mental process.
@@ -1630,7 +1636,13 @@ Yeah, the hag, and it's a very ancient experience. It's been happening throughou
 Well, I sure as heck wouldn't be sleeping real well after that either.
 
 [02:25:34] Caller 20 (Betty):  
-Okay. Well, if he asks for spiritual protection, he should be okay. And what it is is thought forms, and which is materialized negative energy, and it can happen to people who have dabbled in the occult. So if he's done that or knows someone who practices occult practices,
+Okay. Well, if he asks for spiritual protection, he should be okay. And what it is is thought forms, and which is materialized negative energy, and it can happen to people who have dabbled in the occult. So if he's done that or knows someone who practices occult
+
+[02:26:04] Art Bell:  
+Mm-hmm.
+
+[02:26:05] Caller 20 (Betty):  
+practices,
 
 [02:26:05] Art Bell:  
 I didn't. I didn't have the opportunity to ask him that. But what I'll go ahead and dispense your advice: ask for spiritual help, sir, and have a good night's sleep. First-time caller line, you're on the air.

@@ -1280,13 +1280,19 @@ Yes, I'm getting a sense, Doctor, that there's quite a bit that you know that yo
 Well, this is research in progress that involves the cooperation of any people who have to go out and do the field studies, the field research, and of course, because the whole concept here flies in the face of normal logic, people who have a background extensively in musicology and other areas of work may be reluctant to be on the page at this time, but we are working, for example, with the raw material RA and through a colleague in the American Southwest. That I think will be of help to you and to the caller. And we are working. Wes, his name is Wes Bateman, was working with a whole new mathematics and a whole new music paradigm here that I think is really going to be useful in cracking the code. We are working also with a plethora of projects from Japan to the Yucatan to the Near East of looking at the musical ranges of using very sensitive sounds inside the temples and pyramids. In fact, if you are interested in speaking of the audience and you, Art, we have through the academy a tape entitled "The Living Capstone" that actually is the recording that we made inside the Great Pyramid, and you can hear certain sounds that are very, very powerful. As well as you will see on the cover of the DVD, the actual picture of a light event where what we will call a light happening took place when we reach certain acoustical levels.
 
 [02:27:40] Art Bell:  
-All right. Well, you promoted this. How did they get it?
+All right. Well, you've promo'd this. How do they get it?
 
 [02:27:43] J. J. Hurtak:  
-It was done By just the opportunity of being in an acoustical chamber, a sound chamber where the energy doesn't go to such a high range,
+It was done By just the opportunity of being in an acoustical chamber, a sound chamber where the energy-
+
+[02:27:51] Art Bell:  
+No, no, no, no, no.
+
+[02:27:51] J. J. Hurtak:  
+levels go to such a high range that suddenly light appeared.
 
 [02:27:52] Art Bell:  
-No, no, doctor. Doctor, I mean, how did the listeners get it?
+No, no, doctor, I mean- Doctor, I mean, how do the listeners get it?
 
 [02:27:56] J. J. Hurtak:  
 Oh, they can go to our website under music `keysofenoch.org`. Then under music, they can call up and listen at that to that offering that's there.

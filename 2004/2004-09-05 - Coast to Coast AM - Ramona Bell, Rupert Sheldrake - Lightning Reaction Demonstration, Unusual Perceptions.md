@@ -58,7 +58,7 @@ I don't have any strong views on the war in Iraq and Afghanistan, but I did hear
 Some people think of Mister Buchanan as that right-wing extremism you were talking about, though.
 
 [00:24:46] Caller 1:  
-Yeah, that's true on some issues, but I don't think he was like that on this issue.
+Yeah, that's true on some issues, but I don't think he was like that on this issue. Pretty common sense on that issue.
 
 [00:24:52] Art Bell:  
 No, I mean, what was the common sense that he spouted?
@@ -805,7 +805,13 @@ Yes.
 I mean, it's an ingenious idea. I wanted Berkland's theory to be true and to be generally applicable, but we couldn't really confirm it. I think in one case it worked, but it's not a very reliable method. A much more reliable method for California would be to have a free phone number, say a one-eight-hundred number, one-eight-hundred Pet Quake, and have people ring in if they notice unusual behavior in their pets. You could do it with an internet site as well. So it would be quite possible, and by involving large numbers of people, to get a very good tracking of animal behavior on an ongoing basis. It wouldn't cost much, and I think it could be really effective.
 
 [01:20:17] Art Bell:  
-What a very interesting idea! Very interesting idea. One eight hundred. My pet's nervous, or something. Petquake! Yeah, petquake. There you go.
+What a very interesting idea! Very interesting idea. One eight hundred. My pet's nervous, or something.
+
+[01:20:25] Rupert Sheldrake:  
+Petquake! Doesn't exist yet, but-
+
+[01:20:27] Art Bell:  
+Petquake! Yeah, petquake. There you go.
 
 [01:20:29] Rupert Sheldrake:  
 But I think it would. It would if it worked. If it worked in California, then people could do it in Greece and Turkey and Japan, all sorts of earthquake-prone areas. But the reason I got onto this is because I think premonitions, precognitions, or however the earthquake thing works, it's paralleled in animals with avalanche warnings in the Alps. It's paralleled by dogs and cats anticipating air raids during the Second World War in both Britain and Germany. It's not just physical things that could possibly have a physical explanation, and I think that when you have major catastrophes like 9/11, the possibility of there being precognition is definitely there. And in fact, soon after the 9/11 disaster, I ran a series of ads in New York, in Union Square, and in the Village Voice newspaper to find out if people had had precognitive dreams about it because it's such a dramatic event. If precognition is going to work for anything, it should work for that. And I've got dozens and dozens of these. I summarise them in my book, The Sense of Being Stared At.

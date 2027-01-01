@@ -1064,7 +1064,13 @@ Oh, absolutely.
 That we're being visited and is not admitting to this. Why?
 
 [00:37:17] Bob White:  
-Well, common sense. And I found that most scientists, except exception here, that scientists don't use common sense. If it hasn't isn't in the textbook, it hasn't happened, and it will never happen. But common sense tells me. Look, we're the most powerful nation in the world, right?
+Well, common sense. And I found that most scientists, except exception here, that scientists don't use common sense. If it hasn't isn't in the textbook, it hasn't happened, and it will never happen.
+
+[00:37:30] Art Bell:  
+Hmm.
+
+[00:37:31] Bob White:  
+But common sense tells me. Look, we're the most powerful nation in the world, right?
 
 [00:37:36] Art Bell:  
 Yes, we are.
@@ -1397,10 +1403,22 @@ Of course.
 They're nowhere near that. They're in the 100-megawatt range. You know, down in that range right now. So a gigawatt is a dream. And further, Van Landingham said that you could use the reactor and you could open a iris, open and closing iris at the back of the reactor, and he said, "18 MeV protons-that's 18 million electron volt protons-could, as an antiproton propulsion system, could send spacecraft up to one tenth the speed of light, which is 67 million miles an hour. And today we can only do the space shuttle does 18,000 miles an hour.
 
 [00:58:51] Art Bell:  
-So now you're telling me we've got a energy source and a propulsion.
+So now you're telling me we've got a energy source-
+
+[00:58:54] David B. Sereda:  
+Yeah.
+
+[00:58:54] Art Bell:  
+And a propulsion system.
 
 [00:58:56] David B. Sereda:  
-That's what Dr. Van Landingham told me. So he said the studies were being done at the University of Wisconsin Madison into ion to antiproton propulsion systems, and based on the two criteria that NASA needed propulsion and an energy source, James Fletcher approaches Congress. This is late '80s. Ask for the funding to complete the reactor. They turn them down. In ni-
+That's what Dr. Van Landingham told me. So-
+
+[00:58:59] Art Bell:  
+Oh, all right.
+
+[00:58:59] David B. Sereda:  
+He said the studies were being done at the University of Wisconsin at Madison into ion to antiproton propulsion systems, and based on the two criteria that NASA needed propulsion and an energy source, James Fletcher approaches Congress. This is late '80s. Ask for the funding to complete the reactor. They turn them down. In ni-
 
 [00:59:24] Art Bell:  
 Why?
@@ -1796,7 +1814,13 @@ Dan and Peter Aykroyd are both disturbed to this day. I think I told Dan I think
 Well, describe for everybody what happened in Mexico.
 
 [01:32:51] David B. Sereda:  
-Okay, in Mexico, what happens? I got a call from a friend of mine named David Sadler, who ran for Congress in Illinois, and he tipped me off to Jaime Maussan doing this huge press conference in the early part of the month of May, and I notified Bob Tarlau, who's senior producer at Fox News. Tarlau gets the tape and puts it on Fox National within six hours. I mean, it was on National Fox. That footage was everywhere, and then all of a sudden, all the other stations followed pursuit, and I went on with George Noory that night to talk about it. Now, what is peculiar about the Mexico case and why it's so relevant to my work with the NASA UFOs is once again we have 11 UFOs confirmed on forward-looking infrared cameras that were, and three were detected on radar. The remaining eight were not, and they surrounded their aircraft, intimidating the pilots. And so, with look at, I have a whole, a very deep investigation into the Mexico case.
+Okay, in Mexico, what happens? I got a call from a friend of mine named David Sadler, who ran for Congress in Illinois, and he tipped me off to Jaime Maussan doing this huge press conference in the early part of the month of May, and I notified Bob Tarlau, who's senior producer at Fox News. Tarlau gets the tape and puts it on Fox National within six hours. I mean, it was on National Fox. That footage was everywhere, and then all of a sudden, all the other stations followed pursuit, and I went on with George Noory that night to talk about it. Now, what is peculiar about the Mexico case and why it's so relevant to my work with the NASA UFOs is once again we have 11 UFOs confirmed on forward-looking infrared cameras that were, and three were detected on radar. The remaining eight were not.
+
+[01:33:44] Art Bell:  
+Mm-hmm.
+
+[01:33:44] David B. Sereda:  
+And they surrounded their aircraft, intimidating the pilots. And so, let's look at- I have a whole, a very deep investigation into the Mexico case.
 
 [01:33:52] Art Bell:  
 This really seems like almost a smoking gun kind of case.
@@ -1850,10 +1874,10 @@ Okay. 1976, he publishes his book. Trevor Constable is a retired British naval o
 That would get your attention.
 
 [01:38:27] David B. Sereda:  
-That would get your attention, and of course we couldn't do 700 miles an hour in World War II because that's just beyond the sound barrier, and we didn't break it yet. So we thought the Russians or the Germans were going to collaborate. So we launched our fighters up on a clear day, very good visibility. Nothing is there yet. Radar on the ship is saying we have confirmation. You're right on top of it. Nothing there. Now those ghosts would show up on radar from time to time. So Trevor Constable goes out with a 35-millimeter camera, and he decides he's going to start taking pictures in the invisible using high-speed infrared film without red filter. You get near UV sensitivity plus infrared.
+That would get your attention, and of course we couldn't do 700 miles an hour in World War II because that's just beyond the sound barrier, and we didn't break it yet. So we thought the Russians or the Germans were going to clobber us. So we launched our fighters up on a clear day, very good visibility. Nothing is there yet. Radar on the ship is saying we have confirmation. You're right on top of it. Nothing there. Now those ghosts would show up on radar from time to time. So Trevor Constable goes out with a 35-millimeter camera, and he decides he's going to start taking pictures in the invisible using high-speed infrared film without red filter. You get near UV sensitivity plus infrared.
 
-[01:39:09] Art Bell:  
-Sure.
+[01:39:08] Art Bell:  
+Uh-huh. Sure.
 
 [01:39:10] David B. Sereda:  
 He goes out in 1958 where a man named George Van Tassel is allegedly psychically channeling extraterrestrials, and I know that sounds kind of hokey, but he took pictures all around Van Tassel, and he had a large audience. And UFOs, translucent large discs of light, oriented at steep angles away from the camera with black holes in the center, identical to the UFOs in the STS-75 missions, show up on his film, and that's why he got a hold of me. I mean, through my friend Luke Gatto, Luke Gatto introduced me to Constable and said, "You have to read his book," and I'm like, oh, it's so old, I don't want to read it. And I finally read it, and Trevor Constable sees my video and says, we have to get together. When I saw his photos, I was just like, oh my god, I've got NASA checkmate. I mean, these are the argument at NASA on the STS-75 was we're looking at out-of-focus Airy disc, which when a near field piece of dust floats close to the camera, it produces this blob of out of focus light around it. Well, and out an Airy disc cannot turn on a steep angle away from the camera like you'll see in Constable's photos, but they still have the black holes in the center, just like the ones that I cited in STS-75 and the other missions. So it looks like we have double confirmation of the same phenomena, and some of the objects that showed up on Constable's photography, he believes, are biological organisms.
@@ -2333,7 +2357,13 @@ Five and a half years, David. This is a very unusual opportunity. I mean, what w
 Well, I try to be 100% open-minded. I would ask him. I'd ask you that: Have you seen the craft do anything, or is it dismantled? Does it activate in any kind of a state? Has it anyone done studies onto it into its energy and propulsion system?
 
 [02:18:09] Caller 1 (John Doe):  
-As far as I can tell from the propulsion systems, I'm no expert, but from the scientists that I've seen studying it, if you will, they tell me that the propulsion system is dead. That apparently, when it crashed, it was on its last legs, if you will, and it was more or less. I guess when it entered our atmosphere, it was more or less on its last legs, and it. What they from what I've heard, they said that it was basically a trinium and hydrogen combination that powered it. I've no scientists, but that's what I overheard them say.
+As far as I can tell from the propulsion systems, I'm no expert, but from the scientists that I've seen studying it, if you will, they tell me that the propulsion system is dead. That apparently, when it crashed, it was on its last legs, if you will, and it was more or less. I guess when it entered our atmosphere, it was more or less on its last legs, and-
+
+[02:18:43] Art Bell:  
+Hmm.
+
+[02:18:44] Caller 1 (John Doe):  
+It- from what they- from what I've heard, they said that it was basically a trinium and hydrogen combination that powered it. I've no scientists, but that's what I overheard them say.
 
 [02:18:57] David B. Sereda:  
 Yeah, that would be very quite radioactive. So, is there any presence of radioactivity, or is there any
@@ -2543,7 +2573,7 @@ There have been four crop circles right in my area, and you can really definitel
 All right. Well, David, let me ask you: crop circles, animal mutilations, the stories we've had of cattle being taken up in beams, all the rest of it-these inexplicable things, particularly crop circles and the mutilations. Do you are you convinced they're connected to alien presence?
 
 [02:29:14] David B. Sereda:  
-Oh, absolutely. I think reading the wave formations in the crop circles. If you look at the spiraling wave and weave of the grass, and you look at the spiraling wave strobing out of the NASA UFO photos, you'll see a resemblance, a remarkable resemblance in the wave patterns in these crop propulsion systems.
+Oh, absolutely. I think reading the wave formations in the crop circles. If you look at the spiraling wave and weave of the grass, and you look at the spiraling wave strobing out of the NASA UFO photos, you'll see a resemblance, a remarkable resemblance in the wave patterns in these craft's propulsion systems.
 
 [02:29:32] Art Bell:  
 And do you believe them to be communicative or what?
@@ -2642,13 +2672,19 @@ Oh, why does everything spin? I thought you said why does everything thin?
 No, spin.
 
 [02:37:09] David B. Sereda:  
-Well, that's you know again. Everything has a different spin speed. Everything is in a wave particle relationship in our universe. The brain is a wave particle machine. The planet is a particle that is spinning around a wave around the solar system. The solar system is a collection of wave particles that spins around the galactic core every 250 million years. Everything is spinning, which is particles and waves, and those particle-relay relationships have frequency, meaning how frequently they make a revolution. So when you study the wave-particle relationship of matter, and you study the wave-particle relationship of light, you start to get your answer on how you go from mass into light states. Okay. Yes, everything's spinning.
+Well, that's you know again. Everything has a different spin speed. Everything is in a wave particle relationship in our universe. The brain is a wave particle machine. The planet is a particle that is spinning around a wave around the solar system. The solar system is a collection of wave particles that spins around the galactic core every 250 million years. Everything is spinning, which is particles and waves, and those particle-relay relationships have frequency, meaning how frequently they make a revolution. So when you study the wave-particle relationship of matter, and you study the wave-particle relationship of light, you start to get your answer on how you go from mass into light states.
+
+[02:37:50] Caller 3 (Tammy):  
+Okay.
+
+[02:37:50] David B. Sereda:  
+So yes, everything's spinning.
 
 [02:37:52] Art Bell:  
 Okay.
 
 [02:37:53] Caller 3 (Tammy):  
-All right. Last Saturday, it was actually Saturday morning into Sunday. It was like 1:30 in the morning. I, oh God, this was this is amazing. I've been trying all week to get through on this. It was a meteorite. It was approximately 500 feet. I would say, actually, by size, by like two palm trees high and two palm trees distance from me. I just got a glance of it as it was just coming down to the earth. It was huge, and it was very, very hot. It got my right cheek was just really, really hot. And it land. It seemed to me like it landed maybe about 2 or 3 miles away. It made no. It had no sound effects whatsoever, and it had a tail on it, 12 to 14 feet. It was a ball of fire. Within three hours, there's a glade of fire going on, which actually burnt, and it shut down lanes of Highway 101. It burnt 6,000 acres. They really never mentioned anything about it other than it burnt 6,000 acres.
+All right. Last Saturday, it was actually Saturday morning into Sunday. It was like 1:30 in the morning. I, oh God, this was this is amazing. I've been trying all week to get through on this. It was a meteorite. It was approximately 500 feet. I would say, actually, by size, by like two palm trees high and two palm trees distance from me. I just got a glance of it as it was just coming down to the earth. It was huge, and it was very, very hot. It got my right cheek was just really, really hot. And it land. It seemed to me like it landed maybe about 2 or 3 miles away. It made no. It had no sound effects whatsoever, and it had a tail on it, 12 to 14 feet. It was a ball of fire. Within three hours, there's a Goleta fire going on, which actually burnt, and it shut down lanes of Highway 101. It burnt 6,000 acres. They really never mentioned anything about it other than it burnt 6,000 acres.
 
 [02:39:12] Art Bell:  
 You're convinced that started the fire?

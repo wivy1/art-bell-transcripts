@@ -873,7 +873,13 @@ The author was a German, Walter Ernsting, is his name.
 All right, we're going to have to hold it right there, caller. Hold on. If you have some follow-up you want to do, it's going to have to be after the break. It's the bottom of the hour already. Time does fly. This is Coast to Coast AM. My guest is Erich von Däniken, and back to him we go. He's in New Hampshire, where it's very late, going on, I suppose, four o'clock in the morning now. Erich, I believe it is Sitchin who has said that he thinks that they came to make us into worker bees or worker ants, if you would like, to mine gold and to mine minerals for them. Do you subscribe to that?
 
 [00:58:26] Erich von Däniken:  
-Well, I know this story, and I don't agree here with Zecharia Sitchin. Although, according to the Book of Enoch. Again, Book of Enoch was written before the Great Flood. It is not part of the Bible. It is part of the apocryphal text. And according to the Book of Enoch, there was something like a mutiny under the crew of the extraterrestrials, and one part of the crew disappeared again into the sky, and the other part stayed on Earth. Now it is possible that this part, who stayed on Earth, had such silly things like slaves and so on. But this is not more than a speculation.
+Well, I know this story, and I don't agree here with Zecharia Sitchin. Although, according to the Book of Enoch. Again, Book of Enoch was written before the Great Flood. It is not part of the Bible. It is part of the apocryphal text. And according to the Book of Enoch, there was something like a mutiny under the crew of the extraterrestrials, and one part of the crew disappeared again into the sky, and the other part stayed on Earth. Now it is possible that this part, who stayed on Earth, had such silly things like slaves and so on.
+
+[00:59:06] Art Bell:  
+Mm-hmm.
+
+[00:59:07] Erich von Däniken:  
+But this is not more than a speculation.
 
 [00:59:09] Art Bell:  
 Well, it certainly is true that we have a special place in our hearts for gold, and there is something very special to us still today. Very special about gold, that it's hard to describe. But when you hold it and you feel it and you see it, and you feel the weight of gold and its color, there is something special to human beings about gold.

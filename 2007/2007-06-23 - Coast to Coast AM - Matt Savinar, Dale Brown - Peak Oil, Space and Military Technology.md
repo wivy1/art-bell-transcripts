@@ -113,7 +113,7 @@ All right, let's leave that one alone. I think it's just fantasy. But getting be
 Well, the really oil discovery peaked in 1961, so there's virtually there. It is now costing the big oil companies more money to go look for oil than that what they find from all. So they'll spend say $10 billion looking for oil, and they only find $8 billion worth.
 
 [00:10:58] Art Bell:  
-Ah, that's interesting.
+Uh-huh. That's, that's-
 
 [00:10:59] Matt Savinar:  
 So they really aren't there. I mean, there we may find an occasional field, but it's pretty slim pickings at this point. We I'll put it this way: there was the Jack #2 find, which everybody got all hyped up about about a year ago, and you saw all over the media, people are like, oh, this means peak oil is not a problem. Well, hold on a minute. It was only 15 billion barrels, which would put we consume 30 billion barrels a year. The peak occurs at the halfway point. So, if the 15 billion barrel estimate was the most optimistic estimate, that puts the peak off by 7.5 billion barrels, which means which buys us maybe an extra four months. To make matters worse, the oil is 5 miles below the ocean. We the companies would not be looking for oil 5 miles below the ocean if there was oil anywhere else left to be found.
@@ -176,7 +176,7 @@ Well, we what would happen if we made that a significant switch over to nuclear 
 And do what, Matt?
 
 [00:15:50] Matt Savinar:  
-And well, like the bicycle and mass transit and good.
+And well, like the bicycle and mass transit and good old-
 
 [00:15:55] Art Bell:  
 Come on, let's be realistic. Forget the bicycle. People are not going to take up bicycles. It's just not going to happen. Some people will, but realistically, Matt.
@@ -680,7 +680,19 @@ That goal. And the United States, even even in past administrations, the United 
 So inevitable, somewhere between one one and five years.
 
 [01:02:43] Dale Brown:  
-Yes, yes, within one to five years, I believe active planning. You know, there was a few news reports back a few months ago saying, "Well, the United States has an attack plan against Iran." Well, when I was in the Air Force back 20 years ago, we had bags ready with B-52 strike missions against countries like Iran. We were I mean when the hostage crisis erupted in Iran, we had strike missions planned against Tehran. There was no doubt about it. We had we have ongoing active active reconnaissance and intelligence gathering going on, and I think a confrontation because Iran refuses to back down. I I see I see some promise now with the back channel negotiations now going more more more more overt rather than all back channel negotiations, we actually have State Department level officials meeting with Iranian officials, and I see that as a positive step. But but the but the to but the total thrust of the Iranian government and the theocratic regime tells me that they have no desire to change because they see an opportunity to take a leadership position in the Middle East.
+Yes, yes, within one to five years, I believe active planning. You know, there was a few news reports back a few months ago saying, "Well, the United States has an attack plan against Iran." Well, when I was in the Air Force back 20 years ago, we had bags ready with B-52 strike missions against countries like Iran. We were I mean when the hostage crisis erupted in Iran, we had strike missions planned against Tehran. There was no doubt about it. We had we have ongoing active active reconnaissance and intelligence gathering going on, and I think a confrontation because Iran refuses to back down. I I see I see some promise now with the back channel negotiations now going more more more more overt rather than all back channel negotiations, we actually have State Department level officials meeting with-
+
+[01:03:53] Art Bell:  
+Mm.
+
+[01:03:53] Dale Brown:  
+With Iranian officials, and I see that as a positive step. But but the but the to but the total thrust of the Iranian government and the theocratic regime tells me that they have no desire to change-
+
+[01:04:07] Art Bell:  
+Right.
+
+[01:04:07] Dale Brown:  
+Because they see an opportunity to take a leadership position in the Middle East.
 
 [01:04:13] Art Bell:  
 All right, Dale, let me ask you this: If we hit Iran, which I agree with you, I think it's inevitable. Do you believe that it would be a series of surgical kind of strikes to take and knock knock their nuclear capability back years and years, or would we be after regime change?

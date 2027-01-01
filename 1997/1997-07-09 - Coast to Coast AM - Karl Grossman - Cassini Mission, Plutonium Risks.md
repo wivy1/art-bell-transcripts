@@ -266,16 +266,28 @@ Now, everything is dependent on those burns being accurate, because if they did 
 Once it's, I mean, if it's coming in too low, they can try to do corrections. But I mean, accidents do happen. In fact, the current issue of Space News talks about the this current Mars mission, and then goes on about this is towards the end of the editorial. Space exploration is inherently a risky business. Things go wrong, as it did with Mars Observer. So things could go wrong on the Cassini mission on that flyby. They could easily go wrong.
 
 [00:29:39] Art Bell:  
-All right, I accept that. But generally, when we talk about that, we're talking about the lives of astronauts or cosmonauts, or even a possible explosion at the Cape at a launch. You know, these sorts of risks is in my thinking, remembrance, is what we're discussing. Things go wrong. I agree. It's not a perfect science, but here we're talking about not the lives of seven astronauts. We're talking about millions of people on Earth.
+All right, I accept that. But generally, when we talk about that, we're talking about the lives of astronauts or cosmonauts, or even a possible explosion at the Cape at a launch. You know, these sorts of risks is in my thinking, remembrance, is what we're discussing. Things go wrong. I agree. It's not a perfect science, but here we're talking about not the lives of seven astronauts.
+
+[00:30:07] Karl Grossman:  
+Mm.
+
+[00:30:08] Art Bell:  
+We're talking about millions of people on Earth.
 
 [00:30:11] Karl Grossman:  
-Yes. Well, that that that to me. I mean, we're not all voluntary. I give it to the astronauts. What brave people! But here the here's the population of the Earth, and we shouldn't be anthropomorphic. It isn't just people. For example, here is a page from. Again, I love documents because there you get often the unvarnished information. This is from the NASA Environmental Impact Statement Cassini page 4-72 range of decontamination methods, and they talk about if the plutonium comes down on natural vegetation. So they say remove and dispose topsoil, relocate animals. Now, how is NASA going to run around after the chipmunks and the raccoons and relocate them? Or here, if it's agriculture, and Florida, of course, with all those citrus groves around the launch site, has to worry. Ban future agricultural land uses, says NASA, if the plutonium is spread all around. Destroy citrus and other perennial growing stocks. Or here, if the plutonium ended up coming down on Los Angeles, or here in New York, or Paris, or what have you, NASA says demolish some or all structures.
+Yes. Well, that that that to me. I mean, we're not all voluntary. I give it to the astronauts. What brave people! But here the here's the population of the Earth, and we shouldn't be anthropomorphic. It isn't just people. For example, here is a page from. Again, I love documents because there you get often the unvarnished information. This is from the NASA Environmental Impact Statement Cassini page 4-72 range of decontamination methods, and they talk about if the plutonium comes down on natural vegetation. So they say remove and dispose topsoil, relocate animals. Now, how is NASA going to run around after the chipmunks and the raccoons and relocate them? Or here, if it's agriculture, and Florida, of course, with all those citrus groves around the launch site, has to worry. Ban future agricultural land uses, says NASA, if the plutonium is spread all around. Destroy citrus and other perennial growing stocks. Or here, if the plutonium ended up coming down on Los Angeles, or here in New York, or Paris, or what have you,
+
+[00:31:26] Art Bell:  
+Yes.
+
+[00:31:26] Karl Grossman:  
+NASA says demolish some or all structures.
 
 [00:31:29] Art Bell:  
 What?
 
 [00:31:30] Karl Grossman:  
-Some or all structures
+Demolish some or all structures.
 
 [00:31:32] Art Bell:  
 In New York or L.A.
@@ -386,7 +398,13 @@ And it's not exactly your mom and pop store. And in fact, two years ago, I was o
 Yes,
 
 [00:45:28] Karl Grossman:  
-And just on the basis of cost. Said, "I mean, this is billions of dollars." And I thought, well, that's the end of Cassini, and it's interesting how the end came over dollars, not safety. Well, but the time I got back to New York two days later, things had changed. I called the full House Appropriations Committee, asked for the staff people who handle reporters, and said, "Well, what's happened now with Cassini?" And the Lapolla said, and I quote this in my book, "The Wrong Stuff." He says, "You wouldn't believe what happened. That that that subcommittee zeroed out Cassini, and well, we landed on by Lockheed Martin, and boom, it was all back. So we know how the Congress of the United States seems to work, and the paperwork seems to be mostly green that propels the Congress. So you have Lockheed Martin. Then you have, or and prior to Lockheed Martin, incidentally, for decades, these RTGs, these plutonium systems, were made by General Electric, and I don't know about them bringing good things to life, but they certainly have impacted very heavily on our political scene for many years, pushing what GE, Westinghouse, the Coke and Pepsi of nuclear power worldwide. The very, very formidable corporations. Then you have the national nuclear laboratories like Los Alamos and Oak Ridge and Brookhaven National Laboratory and so forth. They're all involved in the fabrication of these plutonium systems, and particularly in a post Cold War era, they want to keep busy. I mean, they can't just be building nuclear weapons like they did before. So this other use, nuclear in space, represents things for those government bureaucrats and scientists at these national laboratories get something to do.
+And just on the basis of cost. Said, "I mean, this is billions of dollars." And I thought, well, that's the end of Cassini, and it's interesting how the end came over dollars, not safety. Well, but the time I got back to New York two days later, things had changed. I called the full House Appropriations Committee, asked for the staff people who handle reporters, and said, "Well, what's happened now with Cassini?" And the Lapolla said, and I quote this in my book, "The Wrong Stuff." He says, "You wouldn't believe what happened. That that that subcommittee zeroed out Cassini, and were we landed on by Lockheed Martin, and boom, it was all back." So we know how the Congress of the United States seems to work, and the paperwork seems to be mostly green that propels the Congress. So you have Lockheed Martin. Then you have, or and prior to Lockheed Martin, incidentally, for decades, these RTGs, these plutonium systems, were made by General Electric, and I don't know about them bringing good things to life, but they certainly have impacted very heavily on our political scene for many years, pushing what GE, Westinghouse, the Coke and Pepsi of nuclear power worldwide. The very, very formidable corporations. Then you have the national nuclear laboratories like Los Alamos and Oak Ridge and Brookhaven National Laboratory and so forth. They're all involved in the fabrication of these plutonium systems, and particularly in a post Cold War era, they want to keep busy. I mean, they can't just be building nuclear weapons like they did before. So this other use, nuclear in space, represents
+
+[00:47:13] Art Bell:  
+Peaceful.
+
+[00:47:13] Karl Grossman:  
+things for those government bureaucrats and scientists at these national laboratories get something to do.
 
 [00:47:20] Art Bell:  
 All right. Well, let me understand how you got to where you are with regard to the information you have. Now, surely you did not get this from the PR guys at NASA.
@@ -479,10 +497,10 @@ Originally, they said that was going to come down in Western Australia, and that
 Well, it's you're playing with like a game of billiard with the planet Earth when you throw these things up and they start coming to you. You don't know exactly what hole they'll end up in. And in fact, the book The Wrong Stuff begins with President Clinton. This is the first chapter, and I get into all the documentation I was able to gather with President Clinton calling the Prime Minister of Australia, John Howard.
 
 [00:57:44] Art Bell:  
-I remember.
+I remember that.
 
 [00:57:44] Karl Grossman:  
-This is November 17th, and warning him. Turns out that Clinton was going to go to Australia the next day on a state visit. So Clinton had a Christmas. But warning him that his Russian Mars space probe with a half a pound of plutonium. And this doesn't sound like much, you know, a half a pound. But this plutonium 238 is, as I say, 280 times more radioactive than 239. I mean, that's why they use it. It has a shorter half life. Instead of 24,500 years, which is what 239 has, this stuff is 87.8. And because it has a shorter half life, its decay rate. That means that the decay rate is much more rapid. It's hot. And what they do is they couple the heat in these radioisotope thermoelectric generators, and produce electricity in that way. So when you're talking about a half a pound, you're talking about the equivalent of well, the arithmetic is pretty stark. You're talking about the equivalent of hundreds of 140 pounds of plutonium 239. Though I should note too that in the plutonium oxide mix is a little bit of plutonium 239. About 10% is plutonium 239 too. In any case, there was this thing coming down, and the U.S. Space Command, which is very involved in tracking space objects, advised Clinton that it looked like the thing was coming down in Australia.
+This is November 17th, and warning him. Turns out that Clinton was going to go to Australia the next day on a state visit. So Clinton had a personal stake. But warning him that his Russian Mars space probe with a half a pound of plutonium. And this doesn't sound like much, you know, a half a pound. But this plutonium 238 is, as I say, 280 times more radioactive than 239. I mean, that's why they use it. It has a shorter half life. Instead of 24,500 years, which is what 239 has, this stuff is 87.8. And because it has a shorter half life, its decay rate. That means that the decay rate is much more rapid. It's hot. And what they do is they couple the heat in these radioisotope thermoelectric generators, and produce electricity in that way. So when you're talking about a half a pound, you're talking about the equivalent of well, the arithmetic is pretty stark. You're talking about the equivalent of hundreds of 140 pounds of plutonium 239. Though I should note too that in the plutonium oxide mix is a little bit of plutonium 239. About 10% is plutonium 239 too. In any case, there was this thing coming down, and the U.S. Space Command, which is very involved in tracking space objects, advised Clinton that it looked like the thing was coming down in Australia.
 
 [00:59:13] Art Bell:  
 I remember that very specifically in Western Australia. Karl, hold on, we'll be right back to you. My guest is Karl Grossman. I'm Art Bell.
@@ -2858,10 +2876,10 @@ How you doing, Jeff?
 Pretty good. I want to talk to that guy who said he was a vampire.
 
 [02:39:01] Art Bell:  
-Well, he's already gone, unfortunately. Yeah,
+Well, he's already gone, unfortunately.
 
 [02:39:03] Caller 23 (Jeff):  
-Just.
+Yeah, just-
 
 [02:39:04] Art Bell:  
 But I have a feeling that he was serious.
@@ -2879,10 +2897,10 @@ I guess he doesn't like nuclear power either.
 That's a question. I wonder how they feel about nuclear power. It's not exactly the same as sunlight.
 
 [02:39:23] Caller 23 (Jeff):  
-Ah, it's pretty much. I mean, can you imagine what would happen if the Reagan administration invented the sun? Imagine a giant, continuously exploding hydrogen bomb with no shielding. Good God! Your first guess had blown a blood vessel.
+Ah, it's pretty much. I mean, can you imagine what would happen if the Reagan administration invented the sun? Imagine a giant, continuously exploding hydrogen bomb with no shielding. Good God! Your first guest had blown a blood vessel.
 
 [02:39:35] Art Bell:  
-Yeah, you probably would.
+Yeah, he probably would.
 
 [02:39:37] Caller 23 (Jeff):  
 I mean, it's okay. I mean, it's okay that we can put a little bit of a you know 72 pounds of plutonium like there's not more uranium than that up under the ground, leaking radon gas all over the place. We don't have anything to do with now. If we want to get rid of it, shoot out into space where it doesn't hurt anybody.
