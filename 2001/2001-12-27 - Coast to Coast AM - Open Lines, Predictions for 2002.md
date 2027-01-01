@@ -2842,7 +2842,7 @@ I know.
 It's kind of like they're hiding him.
 
 [02:36:41] Caller 37 (Illy):  
-I know. I mean, I know why they do it because of what happened, and I'm with John F. Kennedy and all that. But it's like we don't hear about what he's doing. We don't see him on TV.
+I know. I mean, I know why they do it because of what happened and, um, with John F. Kennedy and all that. But it's like we don't hear about what he's doing. We don't see him on TV much.
 
 [02:36:52] Art Bell:  
 Yeah, oh, I know the normal vice president job is really bad anyway. You know, I mean, what does the vice president get to do? But in this case, man, they probably got him locked away reading books somewhere.

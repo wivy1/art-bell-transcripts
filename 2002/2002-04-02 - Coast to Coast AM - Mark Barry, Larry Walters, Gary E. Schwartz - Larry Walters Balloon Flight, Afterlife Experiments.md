@@ -2312,7 +2312,13 @@ Why?
 Well, it's unclear. But yet, he was actually saying that there was no science.
 
 [02:15:14] Art Bell:  
-Larry is a pretty good guy. You know, I've been on his program. I spent a whole hour on his program, and he's a pretty genuine guy. He may have never even seen the book.
+Larry is a pretty good guy. You know, I've been on his program. I spent a whole hour on his program, and-
+
+[02:15:20] Gary E. Schwartz:  
+Oh, I believe he is a good guy.
+
+[02:15:20] Art Bell:  
+He's a pretty genuine guy. He may have never even seen the book.
 
 [02:15:24] Gary E. Schwartz:  
 It's very possible. So here's what happened-
