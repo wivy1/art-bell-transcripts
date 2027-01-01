@@ -3191,10 +3191,10 @@ Helping in soup lines and all that kind of stuff. The golden rule, I think we've
 Okay. Okay. Okay. Do you believe in a purely hedonist point of view, to where you just want to achieve pleasure in life?
 
 [02:04:36] Caller 15 (Matt):  
-Well, I mean, pleasure,
+Well, I mean, pleasure, pleasure by what? Like-
 
-[02:04:37] Caller 30:  
-Pleasure by what, like such as a service to greater humanity or a greater goal, such as serving the world, making a better place.
+[02:04:36] Caller 30:  
+Or is there some greater goal, such as a service to greater humanity or a greater goal, such as serving the world, making a better place?
 
 [02:04:47] Caller 15 (Matt):  
 If you listen, if you listen, I'm sorry, I don't mean to interrupt you, but if you listen to the prior calls of that, I said that I donated a year of my life to AmeriCorps, and I actually worked in providing for people, you know, who did that. If you want to get even deeper in my life, I used to be a union representative in the United Auto Workers, and I actually fought for those who couldn't fight for themselves. So I just think that you would take on these things just as a person, as a person that actually has compassion and sympathy, and that doesn't come from religion. That just comes from you would want the same to be done for you. I mean, if you're a person who's not a sociopath or really greedy, I mean, you don't have to necessarily be a sociopath. Just to be a real greedy jerk.

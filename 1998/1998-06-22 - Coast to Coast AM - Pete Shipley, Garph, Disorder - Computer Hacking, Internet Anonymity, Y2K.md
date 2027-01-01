@@ -4019,10 +4019,10 @@ No, I'm not disagreeing with you, but I mean Macintosh is at least more common t
 And the other thing is, you said eight entire things.
 
 [03:21:41] Caller 22 (Ralph):  
-Well, I mean we're talking relative, right? I mean it's an expression.
+Well, I mean we're talking relative, right? I mean it's an expression. We're talking about- You sound like you're on an Apple IIe, for crying out loud.
 
 [03:21:44] Disorder:  
-We're talking machine in half, and then my lemon spot can do sixteen.
+Well, cut your machine in half, and then my Linux box can do sixteen.
 
 [03:21:48] Caller 22 (Ralph):  
 Huh?

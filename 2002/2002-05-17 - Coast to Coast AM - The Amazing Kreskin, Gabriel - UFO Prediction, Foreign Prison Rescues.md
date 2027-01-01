@@ -3920,13 +3920,28 @@ Yeah, yeah, I heard about that. Anyway, what I simply really wanted to say, and 
 Well, let me go so far as to say that he knows a lot about sniping. That's great. I'm happy for him.
 
 [02:50:38] Caller 10:  
-Yeah, and the first, but the first thing you said, of course, was that that was not what you did. Your favorite.
+Yeah, and the first, but the first thing you said, of course, was that that was not what you did. Your favorite being hand-to-hand.
+
+[02:50:43] Gabriel:  
+No.
 
 [02:50:43] Art Bell:  
-No, no, he has done it. You laid that down very early in the show.
+No, and he-
+
+[02:50:45] Gabriel:  
+I have done it.
+
+[02:50:45] Art Bell:  
+You laid that down very early in the show, actually.
 
 [02:50:47] Caller 10:  
-Actually, yeah, exactly. So anyway, I didn't want to hear. He was in Texas. But I personally wanted to say that you know, with our other dangers that are going on, with that the government are trying to hide from us with this terrorism stuff and the shadow government doing what they think. I suppose I would like to think you know is best for us and all this other stuff we don't know that's going on. But some of us that do and have connections to the underground and know what's up, and you know, it's really the people like you. And for all the skeptics out there, people that you know are like you, if they don't think it's you, which is fine that you know it you know you guys are the protectors. You're the other heroes of America. I know you guys are the fighters, the ultimate fighters of freedom. You put yourselves- you put your lives on the line, you know, and you had to do what's necessary, and what you do is no different from what our own government does.
+Yeah, exactly. So anyway-
+
+[02:50:49] Gabriel:  
+I didn't want to hear he was in Texas.
+
+[02:50:50] Caller 10:  
+But I personally wanted to say that you know, with our other dangers that are going on, with that the government are trying to hide from us with this terrorism stuff and the shadow government doing what they think. I suppose I would like to think you know is best for us and all this other stuff we don't know that's going on. But some of us that do and have connections to the underground and know what's up, and you know, it's really the people like you. And for all the skeptics out there, people that you know are like you, if they don't think it's you, which is fine that you know it you know you guys are the protectors. You're the other heroes of America. I know you guys are the fighters, the ultimate fighters of freedom. You put yourselves- you put your lives on the line, you know, and you had to do what's necessary, and what you do is no different from what our own government does.
 
 [02:51:44] Art Bell:  
 Yeah well that's sure probably true. All right, listen, ma'am, I've got to run. We're almost out of time. Thank you very much for the call. Let's try one more. Wildcard line, you're on the air with Gabriel. Hello.

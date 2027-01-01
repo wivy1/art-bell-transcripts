@@ -1853,10 +1853,10 @@ Great. That brings up a you a couple of great questions. One, I was wondering ho
 Well, with a transformer,
 
 [01:37:20] Caller 1:  
-Just a plain old transformer from AC to DC. Well, you want to rectify
+Just a plain old transformer from AC to DC?
 
-[01:37:25] Wayne Green:  
-It too. The transformer works on AC, and then you have a rectifier which changes it into DC, and any power there are any number of power supplies on the market, hundreds of them.
+[01:37:23] Wayne Green:  
+Well, you want to rectify it, too. The transformer works on AC, and then you have a rectifier which changes it into DC, and any power there are any number of power supplies on the market, hundreds of them.
 
 [01:37:35] Art Bell:  
 One would think you could even use batteries.

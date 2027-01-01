@@ -26,13 +26,7 @@ It was something that it's the devil's doppelganger or something that he has set
 Right? All right. No. That's cool. Look, are you sure this is not your calmer younger brother?
 
 [00:00:44] J. C.:  
-No, this is not this. You know,
-
-[00:00:46] Art Bell:  
-I wanted you
-
-[00:00:47] J. C.:  
-Set that up with the Canadians just so that you could discredit me and-
+No, this is not. This, you know, I believe you set that up with the Canadians just so that you could discredit me and-
 
 [00:00:51] Art Bell:  
 Canadians?

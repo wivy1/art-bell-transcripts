@@ -755,7 +755,13 @@ Well, have you a guy named Matt Boylan was actually a subcontractor for NASA. He
 Oh my goodness, Jon. That is really sad to hear you say that.
 
 [00:43:35] Art Bell:  
-So are you suggesting the Hubble? Are you saying the Hubble? Hold it, Jon.
+So are you suggesting the Hubble? Are you saying the Hubble?
+
+[00:43:38] Jon the Morgile:  
+So whistleblowers are sad now?
+
+[00:43:39] Art Bell:  
+Hold it, Jon.
 
 [00:43:40] Josh Grindlay:  
 This is such a beautiful picture. Beautiful pictures of the universe, and you're saying, and this guy, this space artist. I like space art, by the way. I'm a science fiction fan. But-
@@ -1019,7 +1025,13 @@ Are you familiar with Nikola Tesla's towers that he invented? I think it was lik
 Jon, you're doing it again. A question.
 
 [00:52:15] Josh Grindlay:  
-That's where radio communication began. That's precisely what's used to triangulation. Yes, I know.
+That's where radio communication began. That's precisely what's used to-
+
+[00:52:20] Jon the Morgile:  
+Triangulation.
+
+[00:52:21] Josh Grindlay:  
+Yes, I know.
 
 [00:52:23] Jon the Morgile:  
 Cell phone towers.

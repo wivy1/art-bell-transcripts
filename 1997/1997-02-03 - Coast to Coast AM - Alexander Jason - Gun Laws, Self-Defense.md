@@ -1448,7 +1448,13 @@ That's not true.
 Not true. This record of stops. Look, if you shoot somebody, let me give you an example. Here in San Francisco, some guy came out right at noon on Market Street with a gun and was waving it around and screaming, so the police were called and they surrounded him and told him to drop the weapon. And he didn't. And they fired one shot, and the guy just just flew backwards, gun went flying all over. So some fools in the gun business or the ammunition business would say, "Hey, what kind of gun was that? What kind of bullet was that? I want to get that kind of bullet." So you write down what that was, a super-duper bullet that- whatever did that. Well, the fact is the bullet just grazed the person's skin, didn't even penetrate. It just grazed and gave him a little scratch or like a little abrasion. He just reacted that way. And if I fired a blank at you, you'd probably jump over backwards. It just it's not the force of the bullet or the-
 
 [01:48:42] Caller 7 (Kevin):  
-Well, I'm talking about autopsies here. I'm sure you're familiar with Evan Marshall and the fraud I U. These are actual shootings. These are, you know, they're doing autopsies.
+Well, I'm talking about autopsies here. I'm sure you're familiar with Evan Marshall and the-
+
+[01:48:45] Alexander Jason:  
+Fraud.
+
+[01:48:45] Caller 7 (Kevin):  
+I U. These are actual shootings. These are, you know, they're doing autopsies.
 
 [01:48:48] Alexander Jason:  
 No, no, they're not. No, I'm very familiar. Evan Marshall is a fraud. This complete hoax. He doesn't have any data on this stuff. So what I'm saying is, if you shoot somebody, if I could give you a couple of cases and said, "And this- with this bullet, this guy fell over immediately. With this bullet, this guy continued for 10 minutes." The important thing is where did it hit him?

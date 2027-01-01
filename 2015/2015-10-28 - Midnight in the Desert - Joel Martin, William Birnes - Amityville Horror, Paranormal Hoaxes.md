@@ -1315,6 +1315,9 @@ He didn't- The Lutzes didn't.
 [01:40:40] Art Bell:  
 Well, you would never have a contract outlining a fraud.
 
+[01:40:41] Caller 3:  
+It was a proposal.
+
 [01:40:43] Joel Martin:  
 No, it's word of mouth.
 

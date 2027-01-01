@@ -382,8 +382,14 @@ The reaction in Laughlin was one of complete shock, and you have to understand t
 [00:24:59] Art Bell:  
 Well, sure.
 
-[00:24:59] Jonathan Reed:  
-And I saw it. It was like experiencing it all over again.
+[00:24:59] Robert Raith:  
+When I saw it.
+
+[00:25:00] Jonathan Reed:  
+It was like experiencing it all over again.
+
+[00:25:01] Robert Raith:  
+Absolutely amazing.
 
 [00:25:03] Art Bell:  
 Yeah, but it's consistent with the rest of the story. I mean, the creature was not dead. Period.

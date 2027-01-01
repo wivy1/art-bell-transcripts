@@ -1508,10 +1508,10 @@ Well, I'm assuming a valve.
 You're assuming, right? You said a lot of things. You've been assuming to make a better story. But you're not reading your source materials very well, and you're not communicating very accurately. Very accurately. You're just making a better story with all these extra details you're making up.
 
 [01:57:02] David B. Sereda:  
-This is right out of this. Not mind you, the press could be a little off. I am not.
+This is right out of this. Now mind you, the press could be a little off. I am not -
 
 [01:57:09] James Oberg:  
-No, you said knobs are turned, and now that's not even a story.
+No, you said knobs were turned, and now that's not even in the story.
 
 [01:57:12] David B. Sereda:  
 I know. Just by the tone of the letters you've sent to me, in comparison to Lou Frank and Joe Nuth and other people at NASA I've talked to who are very open and technical with me, you tend to try to come out and just kind of slam everything, kind of like a boxer. But you don't seem to get into it.
@@ -1750,22 +1750,34 @@ Go,
 Dear David. I have received your second video and letter dated the 2nd of December, 1999. I find the contents of both videos fascinating. There are several objects which may be small comets, which are the water balls in the videos. Other phenomena regarding the tether being recorded in the videos are not easily explained. Several of us have examined the videos many times. I am very interested in speaking with you on the phone concerning the contents of the videos. This is Lou Frank, who is the principal investigator with the plasma instrumentation on the Galileo mission to Jupiter. Several of our spacecraft that are roaming the solar system right now, Lou Frank is in charge of. He's a brilliant astrophysicist who, many times, which I have read in his data, has had to eliminate the hypothesis that debris are in front of the camera lens, and he does it brilliantly. And he actually eliminates that in his own investigation into these new phenomena that he's discovering.
 
 [02:09:20] Art Bell:  
-Well, all right then, James. If somebody at that level... David, which spacecraft is he in charge of?
+Well, all right then, James. If somebody at that level...
+
+[02:09:24] James Oberg:  
+David, which spacecraft is he in charge of?
 
 [02:09:26] David B. Sereda:  
-He's. I'm quoting. He's in charge of the plasma instrumentation on the. Oh no!
+He's. I'm quoting. He's in charge of the plasma instrumentation on the-
 
 [02:09:32] James Oberg:  
-No, you said he was in charge of the spacecraft.
+Oh no! No, you said he was in charge of the spacecraft.
 
 [02:09:34] David B. Sereda:  
 No, I said he was in charge of the plas. You must have misheard me, or I said the word too quickly. He's in charge of. No, no, no.
 
 [02:09:39] Art Bell:  
-Let's not. Hold it! Hold it! Hold it! Hold it! Hold it! Let's not get hung up in semantics. Yeah, or accuracy. This, but all right, for accuracy, fine. But this is obviously somebody a pretty big heavyweight who is agreeing. This certainly is extremely anomalous. You wouldn't even go that far, James.
+Let's not. Hold it! Hold it! Hold it! Hold it! Hold it! Let's not get hung up in semantics. If he is -
 
-[02:10:00] James Oberg:  
-Why? Why would pictures are pretty extraordinary. But you have to know about the space shuttle and the space shuttle cameras to understand what they're probably being caused by. And frankly, Frank didn't work with the space shuttle, so he's certainly understandable why he'd be puzzled, like everyone else is puzzled, because they are extraordinary pictures. They are very, very impressive visual images.
+[02:09:48] James Oberg:  
+Or accuracy.
+
+[02:09:49] Art Bell:  
+This - but all right, for accuracy, fine. But this is obviously somebody a pretty big heavyweight who is agreeing. This certainly is extremely anomalous. You wouldn't even go that far, James.
+
+[02:10:00] David B. Sereda:  
+Why? Why would-
+
+[02:10:01] James Oberg:  
+Pictures are pretty extraordinary. But you have to know about the space shuttle and the space shuttle cameras to understand what they're probably being caused by. And frankly, Frank didn't work with the space shuttle, so he's certainly understandable why he'd be puzzled, like everyone else is puzzled, because they are extraordinary pictures. They are very, very impressive visual images.
 
 [02:10:22] Art Bell:  
 Well, then why don't you allow for the possibility that they might be something other than what you're proffering here?
@@ -2350,7 +2362,7 @@ Didn't -
 David, you can't get anything straight.
 
 [02:39:44] David B. Sereda:  
-I got emails from you, James. I got about probably 20 or 30 emails from you, somewhere around there. Maybe, maybe two.
+I got emails from you, James. I got about probably 20 or 30 emails from you, somewhere around there. Maybe, maybe 20.
 
 [02:39:50] James Oberg:  
 That's right. So you have an excuse to make things up and misunderstand things.

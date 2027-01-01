@@ -1079,7 +1079,7 @@ Not quite literal.
 Well, do you believe that actual out-of-body experiences are possible?
 
 [01:34:20] Lauri Quinn Loewenberg:  
-Well, Cox is pretty good at answering that kind of question.
+Well, Katia's pretty good at answering that kind of question.
 
 [01:34:24] Katia Romanoff:  
 He's asking, "What do you believe?" I've never had an out-of-body experience. I think I may have had a small one. I have a hard time dealing with the whole silver cord thing-that you're still attached by this silver cord, and you can float up to the moon and then come back. But I don't have a hard time with the one in an operating room in a hospital situation, in any kind of anxiety or stress that you're above your body, you're floating in the room above, and you're observing events. That's okay, but some of the other stuff, I get a little skeptical. It's just like reincarnation, you know, all these past life memories and past life recall. Many people try to use dream research to prove that past lives exist, and you,

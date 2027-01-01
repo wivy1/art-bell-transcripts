@@ -848,7 +848,19 @@ Yeah. How much vodka have you drank tonight, you Russian Rooskie communist?
 Well, I'm French, actually.
 
 [01:25:24] J.C.:  
-Oh, that's the worst. He's French. Who dares? I am speaking out by saying I'm French freak?
+Oh, that's even worse!
+
+[01:25:25] Art Bell:  
+Did you hear that, J.C.? He's French.
+
+[01:25:26] J.C.:  
+How dare he try to fake it out by saying, "I'm French"?
+
+[01:25:27] Art Bell:  
+That's even worse. It's even worse.
+
+[01:25:31] J.C.:  
+You French freak!
 
 [01:25:34] Art Bell:  
 J.C., be nice.

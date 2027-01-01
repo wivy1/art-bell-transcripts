@@ -3306,7 +3306,7 @@ See, this is a simplistic thing. It started with Reagan. Well, I earn my money. 
 All right, listen.
 
 [02:40:37] Caller 33 (Ben):  
-Support myself.
+Support myself. I don't want anybody supporting me.
 
 [02:40:38] Art Bell:  
 All right, listen, you two. We're gonna we're gonna have to hold it right there. And I I do want you to hear this. Appreciate the debate, but listen to her words. Very informative. If we ever get to it.

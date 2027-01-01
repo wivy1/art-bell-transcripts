@@ -1309,7 +1309,7 @@ Job title.
 That's right. They do lie to us. I mean, just face up to it, folks. I too used to believe that every word from the FBI, every word from our president, was like 24 karat gold descending on us, the absolute unadulterated truth. Well, the only part of that that I believe in now is the adulterated part. So yes, they lie to us, and they probably almost definitely lie about what we have in our skies, which means they know a whole lot more about it than we do. How much do you think they actually know, Peter? Do you think, for example, they've met with alien races?
 
 [01:44:54] Peter Davenport:  
-I can only but conjecture, Art. My suspicion is they have, but it's only a suspicion. When we sat down for this meeting that I've been describing here the last several minutes, they said, "Peter, and our listeners who remember my first broadcast on this point can go back to the original program and see how accurate I am."
+I can only but conjecture, Art. My suspicion is they have, but it's only a suspicion. When we sat down for this meeting that I've been describing here the last several minutes, they said, "Peter-" and our listeners who remember my first broadcast on this point can go back to the original program and see how accurate I am.
 
 [01:45:17] Art Bell:  
 They identified themselves, Peter?

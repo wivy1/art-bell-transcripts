@@ -2011,7 +2011,13 @@ All right, caller, thank you. Robert?
 You know, once again, the report that he the quote he just gave us was talking about what the models say, and if you look at the report, those are models, those are predictions. I'll quote: because of the large and still uncertain level of natural variability inherent in the climate record and the uncertainties in the time histories of the various forcing agents, and particularly aerosols that has to do with carbon, a causal linkage between the buildup of greenhouse gases in the atmosphere and the observed climate changes during the twentieth century cannot be unequivocally established. That's in the quote. That's in the report. They're talking about how they don't, they cannot yet say those models are right. So the caller just quoted the report talking about how the models say it'll be devastating.
 
 [02:15:04] Art Bell:  
-I think he said those models are correct predictions. I think he said the most conservative models.
+I think he said-
+
+[02:15:05] Robert Zimmerman:  
+We don't yet know if those models are correct predictions.
+
+[02:15:07] Art Bell:  
+I think he said the most conservative models.
 
 [02:15:09] Robert Zimmerman:  
 But those are still models.

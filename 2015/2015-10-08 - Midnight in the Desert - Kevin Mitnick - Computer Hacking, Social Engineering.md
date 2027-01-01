@@ -632,13 +632,13 @@ And so imagine I'm in solitary confinement, and at the time I was married, and I
 Yeah,
 
 [00:39:24] Kevin Mitnick:  
-So that that was pretty funny. But in any event, so when they would allow me to make a phone call, it was always during the day. So the guard would shackle my hands, shackle my feet, walk me over to this room that had three payphones, and the payphones had their the handset cords were quite long, and then the guard would take out this logbook. He'd say, "Who do you want to call?" And tell me who I want to call. He would dial the number with a zero in front of it because it always had to be collect. And he'd hand me the phone, and he'd sit in the chair watching every move I made. Waiting,
+So that that was pretty funny. But in any event, so when they would allow me to make a phone call, it was always during the day. So the guard would shackle my hands, shackle my feet, walk me over to this room that had three payphones, and the payphones had their the handset cords were quite long, and then the guard would take out this logbook. He'd say, "Who do you want to call?" And I'd tell him who I'd want to call. He would dial the number with a zero in front of it because it always had to be collect. And he'd hand me the phone, and he'd sit in the chair watching every move I made. Waiting,
 
 [00:39:58] Art Bell:  
 Just waiting for you to whistle.
 
 [00:40:00] Kevin Mitnick:  
-No, no, no. Well, maybe. But you know, it got even better than this because I figured I had nothing to lose. What else could they do to me? I'm in solitary confinement in a federal prison. There's, and I can't get any worse. So I figured, okay, I'm going to try to beat their system. So what I did is I would, you know, I paced back and forth when I was on the phone. I'd be scratching my back. I'd be rubbing my back against the payphone. You know, facing the guard. And then I thought, okay, I'm going to give this a shot. I really wanted to talk to my wife at the time, who was actually at work, and I and her number wasn't on the list. The work number wasn't on there. So, so basically, I put my hand behind the back, my back, and I hung up the switch hook, and I knew. Then I put my hand in front of me and just acted like I was rubbing my back against the phone again, and I knew I had 18 seconds before it would start going to what they call a reorder, like a fast busy tone, and I would hear it.
+No, no, no. Well, maybe. But you know, it got even better than this because I figured I had nothing to lose. What else could they do to me? I'm in solitary confinement in a federal prison. There's, and I can't get any worse. So I figured, okay, I'm going to try to beat their system. So what I did is I would, you know, I paced back and forth when I was on the phone. I'd be scratching my back. I'd be rubbing my back against the payphone. You know, facing the guard. And then I thought, okay, I'm going to give this a shot. I really wanted to talk to my wife at the time, who was actually at work, and I and her number wasn't on the list. The work number wasn't on there. So, so basically, I put my hand behind the back, my back, and I hung up the switch hook, and I knew. Then I put my hand in front of me and just acted like I was rubbing my back against the phone again, and I knew I had 18 seconds before it would start going to what they call a reorder, like a fast busy tone, and he would hear it.
 
 [00:40:53] Art Bell:  
 Right.
@@ -1178,7 +1178,7 @@ Oh yeah, well, every time you hear about a hack on a national security issue, it
 Well, they probably wouldn't give it out.
 
 [01:10:17] Kevin Mitnick:  
-Well, yeah. Why not? I mean, if they have evidence that it was them, why not?
+Well, yeah. Why not? I mean, if they have evidence that it was them, why not expose-
 
 [01:10:21] Art Bell:  
 Well, because you know even that might show their capabilities. So at least that's what they can claim.
