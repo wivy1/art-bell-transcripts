@@ -584,7 +584,7 @@ Yeah. We now think that maybe in the early days of the universe there was just o
 Right.
 
 [01:11:40] Jeanne Cavelos:  
-And so the forces, this one force, broke into four different pieces. If we started contracting and we went backwards through those phase changes, the forces might reunite into a single super force that we can't really understand.
+And so the forces, this one force, broke into four different pieces. If we started contracting and we went backwards through those phase changes, the forces might reunite into a single super force that we can't really understand at this point.
 
 [01:12:01] Art Bell:  
 Is that the creation force?

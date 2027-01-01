@@ -962,7 +962,7 @@ I don't know.
 Yeah, it's better. Is there any indication that they are getting either closer to contact with humans or moving away from it more and more?
 
 [01:10:28] Ron Morehead:  
-They're multiplying. I'm quite sure of that. They don't need protection like a lot of people think. We've got to kill ones so you can protect them. That's ridiculous. If anything, we need protection. But they are multiplying. There are small ones being seen. What they are and why they're here? Because they still stay hidden from man. They don't come out and expose themselves to humans unless it's by accident.
+They're multiplying. I'm quite sure of that. They don't need protection like a lot of people think. "We've got to kill one so you can protect them." That's ridiculous. If anything, we need protection. But they are multiplying. There are small ones being seen. What they are and why they're here? Because they still stay hidden from man. They don't come out and expose themselves to humans unless it's by accident.
 
 [01:10:56] Art Bell:  
 Right.

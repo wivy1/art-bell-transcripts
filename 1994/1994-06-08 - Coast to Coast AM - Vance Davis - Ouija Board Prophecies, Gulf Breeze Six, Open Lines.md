@@ -1704,7 +1704,7 @@ Yes.
 I would look at it logically. Most people know the government probably uses this stuff. Anybody intelligent knows because some of it may be true, some of it may not be true.
 
 [01:03:43] Art Bell:  
-Well, if they haven't experimented with advanced, they're derelict.
+Well, if they haven't experimented with it, Vance, they're derelict.
 
 [01:03:48] Vance Davis:  
 Exactly, and Russia does it openly. We just don't do it openly because, quote, the normal public doesn't necessarily believe in a lot of this.
@@ -2245,7 +2245,7 @@ What would the local time in Bolivia have been when this earthquake occurred, wr
 On the toll-free line, you're on the air. Hello.
 
 [01:26:33] Caller 12 (Theodore):  
-Hello, Art. This is Theodore, KBI.
+Hello, Art. This is Theodore, KVI.
 
 [01:26:36] Art Bell:  
 Hello, Theodore.

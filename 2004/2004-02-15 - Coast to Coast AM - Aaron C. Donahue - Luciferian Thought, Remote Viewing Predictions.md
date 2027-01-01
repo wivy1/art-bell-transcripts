@@ -1800,7 +1800,7 @@ No one will be tortured. No one will be killed.
 I'm sorry. Let me drop the torture part.
 
 [02:15:46] Aaron C. Donahue:  
-Yeah, yeah. They think they're we're going to send them off into the lion’s den.
+Yeah, yeah. They think they're we're going to send them off into the lion’s den, just the way the Romans did.
 
 [02:15:50] Art Bell:  
 Well, starving them to death though is fairly radical.
@@ -2004,7 +2004,7 @@ The economic slump will begin for the U.S. and will become noticeable in 2005. B
 All right, got that. I remember.
 
 [02:25:41] Aaron C. Donahue:  
-Because we have specific people that are trained to look for order within the chaos of markets, and we keep the markets alive, and we gear the markets towards a European market. So many of us are working in Europe, who I've trained, who F.M. Bonsoil is trained as well. This is what we see when you view it in the future.
+Because we have specific people that are trained to look for order within the chaos of markets, and we keep the markets alive, and we gear the markets towards a European market. So many of us are working in Europe, who I've trained, who F. M. Bonsall's trained as well. This is what we see when you view it in the future.
 
 [02:26:00] Art Bell:  
 Yes, but surely before the last human dies, there's going to be a period of time that's just not going to be real sociable.

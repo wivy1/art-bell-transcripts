@@ -919,7 +919,7 @@ Right,
 The same coast we've seen the gel washing up repeatedly. Silence ensued.
 
 [01:41:25] Art Bell:  
-Huh. Is this all then? At this point, you're convinced that answer was straightforward. It's private money doing this.
+Huh. Is this all then? At this point, you're convinced that answer was straightforward - it's private money doing this?
 
 [01:41:33] William Thomas:  
 I'm not sure of your question. I think it would take the U.S. Air Force. NOAA, by the way, ran these computer simulations. He sent them a jar of his product. They got excited. They checked it out.

@@ -282,7 +282,7 @@ I am here.
 Okay, so this where we hear this tape begin is when?
 
 [00:22:56] Mark Barry (recording):  
-Well, what you're about to hear is the actual conversations between Larry Walters, his ground crew, and the local and federal authorities. And the tape begins right after liftoff. Now, keep in mind, he had tied his lawn chair to the bumper of his Jeep, and there was a picture taken right before he took off, but what happened was he took off prematurely. The lines broke, and so your first thing you're going to hear is is that he lost his glasses, and his girlfriend Carol is freaking out. Everything started off really bad, and so that's where you're going to that's where we're going to start the tape, and it's going to go about 12, 14.
+Well, what you're about to hear is the actual conversations between Larry Walters, his ground crew, and the local and federal authorities. And the tape begins right after liftoff. Now, keep in mind, he had tied his lawn chair to the bumper of his Jeep, and there was a picture taken right before he took off, but what happened was he took off prematurely. The lines broke, and so your first thing you're going to hear is is that he lost his glasses, and his girlfriend Carol is freaking out. Everything started off really bad, and so that's where you're going to that's where we're going to start the tape, and it's going to go about 12, 14 minutes or so.
 
 [00:23:37] Art Bell (recording):  
 All right, sounds like he had about 20 balloons too many, and he took off like a rocket.
@@ -2240,13 +2240,13 @@ Yes.
 and I wonder what it is.
 
 [02:10:56] Gary E. Schwartz:  
-Okay. Well, first of all, the experiment that Randi described on the Larry King Show, if I could be so blunt as to say this, is one of the poorest designed and most inadequate experiments that one could design to test the hypothesis, because although most of the most readers would remember this, and they are also not scientists, you know, most people watch the program. What James Randi was proposing was that a single sitter be read by Sylvia Browne, and then the single sitter would make a single rating, just an overall global rating, about how this information related to them. And then, in addition, this information would be given to other people to rate on some simple, single, global measure, and based on that one reading, and that one global measure, they would conclude whether she was a good medium or not. That's tantamount to asking Michael Jordan to shoot one basket and then making a decision about whether he's a superstar or not.
+Okay. Well, first of all, the experiment that Randi described on the Larry King Show, if I could be so blunt as to say this, is one of the poorest designed and most inadequate experiments that one could design to test the hypothesis, because although most of the most readers wouldn't remember this, and they are also not scientists, you know, most people who watch the program. What James Randi was proposing was that a single sitter be read by Sylvia Browne, and then the single sitter would make a single rating, just an overall global rating, about how this information related to them. And then, in addition, this information would be given to other people to rate on some simple, single, global measure, and based on that one reading, and that one global measure, they would conclude whether she was a good medium or not. That's tantamount to asking Michael Jordan to shoot one basket and then making a decision about whether he's a superstar or not. I mean, it's so ridiculous.
 
 [02:12:20] Art Bell:  
 Do you recall? Do you recall?
 
 [02:12:22] Gary E. Schwartz:  
-So embarrassing! What?
+It's so embarrassing! What?
 
 [02:12:23] Art Bell:  
 Do you recall how the experiment came out?
@@ -2279,7 +2279,7 @@ Maybe you should be on Larry King.
 Well, it's very interesting about that, because you know Larry King a year ago had a program where he had a group of mediums, which included John Edward, James Van Praagh, and Sylvia Browne, and some skeptics, including Leon Jaroff, and he had written an article in New York in Time magazine, essentially accusing John Edward of being a fraud. And John Edward, on this program, I was not on the program. They, by the way, just conveniently didn't have any scientists on the program. John Edward pointed out that he could not have been engaged in fraud. In fact, that he had conducted three experiments at that time at the University of Arizona. And Leon Jaroff made the following comment on national television,
 
 [02:13:30] Art Bell:  
-Referring to your experience?
+Referring to your experiments, obviously.
 
 [02:13:31] Gary E. Schwartz:  
 Referring to me personally.

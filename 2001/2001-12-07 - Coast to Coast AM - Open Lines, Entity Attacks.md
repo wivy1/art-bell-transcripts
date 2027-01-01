@@ -1255,10 +1255,16 @@ Bill from Hartford. He's an atheist.
 Oh,
 
 [01:07:08] Art Bell:  
-He says he is, anyway, although he sounded really frantic tonight.
+He says he is, anyway.
+
+[01:07:09] Caller 11:  
+I don't listen to your show, so I-
+
+[01:07:09] Art Bell:  
+Although he sounded really frantic tonight.
 
 [01:07:12] Caller 11:  
-I'm not sure. I wasn't. I just listened the last like five minutes. My friend just called me.
+I'm not sure. I wasn't. I just listened the last like five minutes. My friend just called me, said, "You gotta listen to this."
 
 [01:07:16] Art Bell:  
 Only five minutes' experience with the program.

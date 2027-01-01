@@ -553,10 +553,10 @@ Yes,
 And generational Luciferians-that is, the one in the family-who they tried to do the same to their children and failed. Some children accepted, some didn't.
 
 [00:31:15] Art Bell:  
-Well, that would imply an age of understanding, but yes,
+Well, that would imply an age of understanding, but-
 
 [00:31:18] Malachi Martin:  
-It's extraordinary-the understanding they have or have. It's frightening. At the age of three and a half, four. It's astounding in certain cases. In other cases, no, they're dull, They're like little children, which they are, and they-they don't. There's no harm done. But there are cases,
+Yes, it's extraordinary-the understanding they have, though, Art. It's frightening. At the age of three and a half, four. It's astounding in certain cases. In other cases, no, they're dull, They're like little children, which they are, and they-they don't. There's no harm done. But there are cases,
 
 [00:31:37] Art Bell:  
 And there's some part of me, Father, that just can't grasp this-that an innocent child could be literally taken to hell by the mother in this case.
@@ -1054,7 +1054,7 @@ And I know, and I have come across ladies of the night.
 Yes.
 
 [01:05:14] Malachi Martin:  
-In the We had number one, which I'll never forget, being confronted in New York. I'll tell you about if you want to. And I've known a few people from the Mafia who certainly you know, were rough diamonds and were used for as soldiers, but they were just plain naughty people. They weren't possessed.
+In the street. I remember once, which I'll never forget, being confronted in New York. I'll tell you about if you want to. And I've known a few people from the Mafia who certainly you know, were rough diamonds and were used for as soldiers, but they were just plain naughty people. They weren't possessed.
 
 [01:05:38] Art Bell:  
 Big difference.
@@ -1186,10 +1186,16 @@ Listen, it may sound like a trite remark on my part. That is a very interesting 
 Right, right.
 
 [01:12:30] Malachi Martin:  
-There is the supernatural reality of God, and there is the middle plateau, whereon the demons exercise their gifts, and whereon those with psychic gifts have perceptions that battle the rest of us,
+There is the supernatural reality of God, and there is the middle plateau, whereon the demons exercise their gifts, and whereon those with psychic gifts have perceptions that baffle the rest of us.
 
 [01:12:51] Art Bell:  
-And where they are able to move, where they are able to move. I remember Ed, Major Ed Dames, this remote viewer that I have on from time to time, came on the program with you.
+And where they are able to move.
+
+[01:12:53] Malachi Martin:  
+And where they're able to move.
+
+[01:12:54] Art Bell:  
+I remember Ed, Major Ed Dames, this remote viewer that I have on from time to time, came on the program with you.
 
 [01:13:00] Malachi Martin:  
 That's right, and it's a very dangerous plateau because it is very fascinating to move on that plateau, and it can involve you with demonic activity and become fascinating. Now, people with natural gifts of psychic perception, people that know things from afar, people that know your past life, people that can enjoy telekinesis. Telekinesis, can do that sort of thing.
@@ -1300,7 +1306,7 @@ He said it baffled us all why they were talking like that. There is a general fe
 I have a whole stack of faxes here asking me to ask you about that, and you obviously cannot speak of that.
 
 [01:18:23] Malachi Martin:  
-Not factually, not word for word. I can't. I took a note, but it ain't pleasant. The less you know about it, the better. Except that there is going to be a reckoning, and that nobody existing on the face of this earth will be exempt from knowing the power from on high. They will interpret it in different ways, according to reason, according to their
+Not factually, not word for word. I can't. I took an oath, but it ain't pleasant. The less you know about it, the better. Except that there is going to be a reckoning, and that nobody existing on the face of this earth will be exempt from knowing the power from on high. They will interpret it in different ways, according to reason, according to their
 
 [01:18:58] Art Bell:  
 According to their beliefs,
