@@ -529,7 +529,7 @@ All right. Once again, Bob Koontz. Bob,
 Yeah,
 
 [01:19:34] Art Bell:  
-You mentioned somebody, Stan Meyer, who before he passed did demonstrate, I guess, successfully a patent. Is that correct? Demonstrating that you can run a car on hydrogen on water.
+You mentioned somebody, Stan Meyer, who before he passed did demonstrate, I guess, successfully a patent. Is that correct? Demonstrating that you can run a car on hydrogen? On water?
 
 [01:19:46] Robert Koontz:  
 Yes, Stan Meyer. I have seven of his patents on my website. Okay. Now he demonstrated at least one of them. I'm not sure, maybe more, to the patent examining board that he could make hydrogen at a very fast rate, so fast that he could power a car with it. Now, let me stop here and say that most scientists would say that's impossible because they would say that it takes more energy to do this than you get out. The law of energy conservation.
