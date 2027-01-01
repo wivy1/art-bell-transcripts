@@ -1169,7 +1169,7 @@ And so that must get reflected in the readings you do for people in that situati
 Oh, absolutely. Yeah. Yes, it does. Also, there's so many breakthroughs in medical technology. It's harder and harder to see people dying of certain things because by certain periods, because people are living longer. They are. We actually project a time when people will be living to 150 years old within the next 75 years.
 
 [01:20:04] Art Bell:  
-With a quality of life that is good.
+With a quality of life that is good?
 
 [01:20:06] Unknown Speaker 2:  
 That remains to be seen. I think there will be increasing, obviously, quality of life as the millennia goes on, but I think it's interesting. We are seeing all kinds of things in terms of cures for MS and cerebral palsy and muscular dystrophy and things that used to have no cure. Spinal cord injuries,
