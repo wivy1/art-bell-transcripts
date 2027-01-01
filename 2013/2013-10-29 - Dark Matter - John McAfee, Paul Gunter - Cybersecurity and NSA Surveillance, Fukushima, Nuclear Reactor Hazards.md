@@ -343,7 +343,7 @@ Well, I think only once, and that was with the drugs and alcohol back in 1980-
 Well, what about Belize? That that would have to be bottom too.
 
 [00:29:33] John McAfee:  
-I don't think that was hitting bottom. I was perfectly confident and in my right body and mind the whole time. I basically lost everything. You know, I had a clash with a world government, and came out alive. So, you know, I don't call that hitting bottom. I think that's success on some measure.
+I don't think that was hitting bottom. I was perfectly competent and in my right body and mind the whole time. I basically lost everything. You know, I had a clash with a world government, and came out alive. So, you know, I don't call that hitting bottom. I think that's success on some measure.
 
 [00:29:56] Art Bell:  
 Okay, well, you're right. What I meant to say is that you've lost every. You said you lost a wife and so forth and so on. And I guess you hit bottom with drugs,

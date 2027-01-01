@@ -443,7 +443,7 @@ That's the second book. The first one was The Art of Deception.
 Yeah, I was reading the back here where it talks about the art. Actually, you talk a lot about the art of deception. We're going to talk about that tonight, right? The art of deception.
 
 [00:48:45] Kevin Mitnick:  
-Sure, sure, absolutely. The reason that I chose the title, "The Art of," is really paying tribute to the book, "The Art of War," one of my favorites by Sun Tzu.
+Sure, sure, absolutely. The reason that I chose the titles, "The Art of," is really paying tribute to the book, "The Art of War," one of my favorites by Sun Tzu.
 
 [00:48:56] Art Bell:  
 Okay. All right. Listen, I promised a caller that I would ask you something. The caller said that when you were arrested, you made some statement, kind of like, "No, no matter what happens, have it be remembered that I'm a patriot." Did you say that when you were arrested?
@@ -1628,7 +1628,7 @@ Yeah, yeah, yeah. Like electronically, he had the eight digits. Deposit
 A dime.
 
 [01:56:00] Kevin Mitnick:  
-Yeah, please deposit a dime. Right.
+Yeah, please deposit a dime. Right. So he couldn't make a call, right?
 
 [01:56:01] Art Bell:  
 That must have been a pretty old phone. Yeah, that was an old phone.

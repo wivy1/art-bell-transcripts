@@ -488,7 +488,7 @@ Well, that was later. So I was basically I was okay. So
 So this was your first this
 
 [00:34:26] Kevin Mitnick:  
-Story. So I was arrested.
+The whistling story. So I was arrested.
 
 [00:34:27] Art Bell:  
 All right. So this was your first brush with the FBI.
