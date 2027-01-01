@@ -1505,7 +1505,7 @@ Exactly. The rods that you know you see out of the corner of your eye.
 Okay, rods are not so much seen in the corner of your eye. Rods are actually able to be photographed.
 
 [02:03:48] Caller 5:  
-Yeah, I'm sorry. I'm sorry, Art. You're right. No, actually, I'm thinking about was the shadow
+Yeah, I'm sorry. I'm sorry, Art. You're right. No, actually what I'm thinking about was the shadow people.
 
 [02:03:55] Art Bell:  
 Shadow people. Yes, they come to the corner of your eye. Rods, yeah,
@@ -1565,7 +1565,7 @@ I used to when I was a kid. I was pretty skeptical about this kind of stuff. You
 Sure.
 
 [02:13:10] Caller 6:  
-And we then we seen this big blue thing. One one second it's a dark sky. Next second here's this big blue thing just sitting in front of us. Yeah, I'd stay there all less than a minute, and I mean, all of a sudden it was just gone.
+And we then we seen this big blue thing. One one second it's a dark sky. Next second here's this big blue thing just sitting in front of us. Yeah, it stayed there, oh, less than a minute, and I mean, all of a sudden it was just gone.
 
 [02:13:25] Art Bell:  
 When you say right in front of you mean really close or what?
@@ -1790,10 +1790,22 @@ Yes.
 I blew up my trailer, literally.
 
 [02:25:34] Art Bell:  
-My God!
+Mm-hmm. My gosh!
 
 [02:25:35] Caller 9:  
-And as I was being shoved to the floor from the pressure of the trailer exploding, this black figure appeared beside me, picked me literally off the floor, said, "It is not your time to die," and threw me through the wall. Wow! I think, and believe that shadow people are here to be our guardians.
+And as I was being shoved to the floor from the pressure of the trailer exploding, this black figure appeared beside me, picked me literally off the floor, said, "It is not your time to die,"
+
+[02:25:49] Art Bell:  
+Really?
+
+[02:25:49] Caller 9:  
+and threw me through the wall.
+
+[02:25:51] Art Bell:  
+Wow!
+
+[02:25:51] Caller 9:  
+I think, and believe that shadow people are here to be our guardians.
 
 [02:25:59] Art Bell:  
 Well, that one was there for you. That's for sure. I don't know if they're all like that. Thank you very much for the call.
@@ -1976,10 +1988,10 @@ No, I kind of. I don't know. They just they're crazy things. I don't know, but
 Yeah,
 
 [02:41:03] Caller 13 (Patrick):  
-Yeah, I don't know. I was just well.
+Yeah, I don't know. I was just-
 
 [02:41:05] Art Bell:  
-Let's try this. Are you a furry?
+Well, let's try this. Are you a furry?
 
 [02:41:09] Caller 13 (Patrick):  
 Well, well, I don't know.
@@ -2438,10 +2450,22 @@ Something that, given the opportunity, would grab your neck and rip it out.
 Oh my God! I got the cat here to save me.
 
 [03:02:42] Art Bell:  
-Or maybe just a bug going across. Yeah,
+Or maybe just a bug going across.
 
 [03:02:44] Caller 19 (Mike):  
-Yeah. I look for insects, but there's none there. I got another question for you. I was looking at the crane advertisement, and I noticed you're standing next to a King Air three hundred and fifty. Are you a pilot? And is that your airplane?
+Yeah. Yeah. I look for insects, but there's none there. I got another question for you. I was looking at the
+
+[03:02:51] Art Bell:  
+Yes, yes.
+
+[03:02:52] Caller 19 (Mike):  
+C. Crane advertisement,
+
+[03:02:56] Art Bell:  
+Yes.
+
+[03:02:56] Caller 19 (Mike):  
+and I noticed you're standing next to a King Air three fifty. Are you a pilot? And is that your airplane?
 
 [03:03:02] Art Bell:  
 Not even a little bit of a pilot. My big experience in the air, sir, was crashing in a hang glider, breaking my arm.
@@ -2456,7 +2480,19 @@ Compound fracture, actually, up in Alaska.
 Holy cow!
 
 [03:03:18] Art Bell:  
-All right, well, listen, thank you. Right, thank you very much, and I'll briefly tell you the story. I was working for KENI Radio up in Anchorage, and the radio station folks convinced me that it'd be a cool idea to promote the radio station by having me, who did their morning show, go off into the wilderness in Alaska, kind of into the wilderness, as far as I was concerned, anyway, down near Palmer, Alaska, and hang glide. And for that purpose, they had found the owner of a hang gliding company, right? And he came along for my safety. And we were running. We were supposed to run along with this hang glider off a small cliff or hill, I guess would be more like it, and take flight, and then land. And that was going to be the that that was it. They said, "Art, nothing can go wrong. The wind is perfect. No problems. Guarantee you, you'll be fine." So, yes, I was in the air. My God, I had taken flight. The air was under me, the sky above, the ground below, and I think that I was probably airborne for about 10 seconds, maybe 12, and then that which could not happen occurred. As I was lying on the ground with my bones sticking out, the guy said, "You know, I'm really sorry." He said, "I'm sorry, Art. That wind came out of nowhere. That crosswind came out of nowhere." And I looked up at him and I said-and I was kind of numb-I said, "You said it couldn't happen." I don't remember what was said after that. And on the way to the hospital, everybody donated their drugs to me. And so, by the time I got to the hospital to get the arm set, the doctor looked at me and said, "He's had enough."
+Mm-hmm.
+
+[03:03:19] Caller 19 (Mike):  
+Oh, I just-
+
+[03:03:20] Art Bell:  
+All right, thank- Well, listen, thank-
+
+[03:03:21] Caller 19 (Mike):  
+Well, thank you.
+
+[03:03:22] Art Bell:  
+Right, thank you very much, and I'll briefly tell you the story. I was working for KENI Radio up in Anchorage, and the radio station folks convinced me that it'd be a cool idea to promote the radio station by having me, who did their morning show, go off into the wilderness in Alaska, kind of into the wilderness, as far as I was concerned, anyway, down near Palmer, Alaska, and hang glide. And for that purpose, they had found the owner of a hang gliding company, right? And he came along for my safety. And we were running. We were supposed to run along with this hang glider off a small cliff or hill, I guess would be more like it, and take flight, and then land. And that was going to be the that that was it. They said, "Art, nothing can go wrong. The wind is perfect. No problems. Guarantee you, you'll be fine." So, yes, I was in the air. My God, I had taken flight. The air was under me, the sky above, the ground below, and I think that I was probably airborne for about 10 seconds, maybe 12, and then that which could not happen occurred. As I was lying on the ground with my bones sticking out, the guy said, "You know, I'm really sorry." He said, "I'm sorry, Art. That wind came out of nowhere. That crosswind came out of nowhere." And I looked up at him and I said-and I was kind of numb-I said, "You said it couldn't happen." I don't remember what was said after that. And on the way to the hospital, everybody donated their drugs to me. And so, by the time I got to the hospital to get the arm set, the doctor looked at me and said, "He's had enough."
 
 [03:05:36] Art Bell:  
 Dark Matter, you're on the air.
@@ -2561,7 +2597,7 @@ And I got up early that morning, and was telling them about somebody had died, a
 Right. Right.
 
 [03:12:52] Caller 21:  
-And I don't even remember who it was that died. It was a senator or something. And they, you know, as they were watching the news, hear it come on, and they started showing them all the events that I just told them about. And they, I remember them looking at each other and just in you know like, what do we probably
+And I don't even remember who it was that died. It was a senator or something. And they, you know, as they were watching the news, hear it come on, and they started showing them all the events that I just told them about. And they, I remember them looking at each other and just in, you know, like, what do we say?
 
 [03:13:14] Art Bell:  
 Probably saying something like, is that really our seed?
@@ -2615,7 +2651,13 @@ Well, when I walked in, I barely knew how to get to the cemetery, so I got there
 Guided, yeah, maybe you were guided.
 
 [03:16:27] Caller 22:  
-Well, and see, that's not the only experience of a psychic, I guess, nature that I've had in the mid '80s. I studied with a psychic, and the very first day of class, there were about a dozen people in the class, none of whom I met, I had ever known before. And the first exercise that we did was to hold an object owned by somebody else. Okay, I held this woman's ring. I guess it was or a bracelet, and picked up vibes or impressions of her home.
+Well, and see, that's not the only experience of a psychic, I guess, nature that I've had in the mid '80s. I studied with a psychic, and the very first day of class, there were about a dozen people in the class, none of whom I met, I had ever known before. And the first exercise that we did was to hold an object owned by somebody else.
+
+[03:16:53] Art Bell:  
+Mm-hmm.
+
+[03:16:53] Caller 22:  
+Okay, I held this woman's ring. I guess it was or a bracelet, and picked up vibes or impressions of her home.
 
 [03:17:03] Art Bell:  
 I believe it.
@@ -2774,13 +2816,31 @@ Oh! Oh, cool.
 I used to eat strawberries in the strawberry field under the high tension lines coming up out of the plant.
 
 [03:26:07] Caller 25:  
-Oh,
+Oh, it's an amaz-
 
 [03:26:07] Art Bell:  
 Half million volt!
 
 [03:26:09] Caller 25:  
-Fantastic strawberries there, but we had a spyglass, and so we started looking at it through the spyglass. Yes, it raised up. It went across the bay over to Moss Landing because we were in Capitola at that point. So you know, there's a few miles between those, and it hovered in front of the Moss Landing plant for about 30 minutes, and we were looking at it through the spyglass, all three of us. I called the cops. They said you're seeing a fishing boat. Like fishing boats don't float in the air, and they're not green
+Fantastic strawberries there, but
+
+[03:26:11] Art Bell:  
+Yeah.
+
+[03:26:11] Caller 25:  
+we had a spyglass, and so we started looking at it through the spyglass.
+
+[03:26:17] Art Bell:  
+Yes.
+
+[03:26:18] Caller 25:  
+It raised up. It went across the bay over to Moss Landing because we were in Capitola at that point. So you know,
+
+[03:26:25] Art Bell:  
+Right.
+
+[03:26:25] Caller 25:  
+there's a few miles between those, and it hovered in front of the Moss Landing plant for about 30 minutes, and we were looking at it through the spyglass, all three of us. I called the cops. They said you're seeing a fishing boat. Like fishing boats don't float in the air, and they're not green
 
 [03:26:47] Art Bell:  
 Covered. No, they're not.

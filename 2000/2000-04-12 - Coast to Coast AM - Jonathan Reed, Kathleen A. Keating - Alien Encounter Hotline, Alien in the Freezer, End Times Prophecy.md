@@ -491,10 +491,10 @@ And there are situations that are happening in this world that we're led to beli
 That's right.
 
 [00:24:43] Jonathan Reed:  
-But you know it a it's a crazy world we live in, and I have learned to take it one day at a time, one step at a time. And with your help, Art, you have enlightened the world to open their eyes and see beyond the end of their nose. And just like everybody,
+But you know it a it's a crazy world we live in, and I have learned to take it one day at a time, one step at a time. And with your help, Art, you have enlightened the world to open their eyes and see beyond the end of their nose. And just like everybody-
 
 [00:25:02] Art Bell:  
-Doctor, let me ask you a question.
+Doc- Doctor, let me ask you a question.
 
 [00:25:04] Jonathan Reed:  
 Yes.
@@ -767,7 +767,19 @@ Yeah, they were a sort of a flat kind of flat sort of, you know, metal and- but 
 Flat black, they call it.
 
 [00:34:58] Caller 3:  
-Not black, but a dark gray, flat color. And they were very thin on the outer edges, you know, real saucer-shaped and very aerodynamic. And they had like on each side it was hard to tell because they would I don't know if they were spinning you know. Sometimes, but they would have like three. I could see on each side three lights. One was yellow, one was blue, and one was violet. And I can still sometimes I can look up in the sky and see those light those colors.
+Not black, but a dark gray, flat-
+
+[00:35:01] Art Bell:  
+All right.
+
+[00:35:01] Caller 3:  
+Color. And they were very thin on the outer edges, you know, real saucer-shaped and very aerodynamic. And they had like on each side it was hard to tell because they would- I don't know if they were spinning, you know, sometimes-
+
+[00:35:16] Art Bell:  
+Yeah.
+
+[00:35:16] Caller 3:  
+Or what, but they would have like three. I could see on each side three lights. One was yellow, one was blue, and one was violet. And I can still sometimes I can look up in the sky and see those light those colors.
 
 [00:35:28] Art Bell:  
 What made you decide you were not going to do an interview?
@@ -809,13 +821,19 @@ And then it just faded away. It was gone. And so we figure it might have been he
 Well, then it's not over.
 
 [00:37:06] Caller 3:  
-I hope not.
+I hope not. I hope-
 
 [00:37:07] Art Bell:  
-You hope not?
+You, you, you hope not?
 
 [00:37:08] Caller 3:  
-I hope not. See, I'd always wanted to experience that. My husband thought I was crazy.
+I hope not. See, I'd always wanted to experience that.
+
+[00:37:10] Art Bell:  
+Huh.
+
+[00:37:10] Caller 3:  
+My husband thought I was crazy.
 
 [00:37:12] Art Bell:  
 Well, listen. To some degree, I join him. You should be very careful what you wish for. I mean, you have no idea what was done to you for 45 minutes or an hour.
@@ -1277,13 +1295,31 @@ Yeah, yeah. You are going to pay for that, and we're going to see ourselves the 
 Well, you know, if we're accountable for everything we've ever thought, there's not enough money in the IMF to pay my bill.
 
 [01:07:29] Kathleen Keating:  
-Well, if you act upon those thoughts, Art, I think that would be more specific. Well, if you can, if you admire a pretty woman, yes. If you go as far as Jimmy Carter did, well, then he admitted he committed lust in his heart.
+Well, if you act upon those thoughts, Art, I think that would be more specific.
+
+[01:07:34] Art Bell:  
+Well-
+
+[01:07:34] Kathleen Keating:  
+If you can, if you admire a pretty woman-
+
+[01:07:37] Art Bell:  
+Yes.
+
+[01:07:37] Kathleen Keating:  
+But if you go as far as Jimmy Carter did, well, then he admitted he committed lust in his heart.
 
 [01:07:42] Art Bell:  
 Lust in his heart.
 
 [01:07:43] Kathleen Keating:  
-Well, you know, and I guess everybody has been in that particular situation, you know, growing up or whatever.
+Well-
+
+[01:07:44] Art Bell:  
+Well...
+
+[01:07:45] Kathleen Keating:  
+You know, and I guess everybody has been in that particular situation, you know, growing up or whatever.
 
 [01:07:53] Art Bell:  
 Listen, I've lusted in my heart enough times so that you know, if lust in your heart means, boy, I'd like to go to bed with that woman. Boy, I'd like to be in bed with that woman. However you want to put it, then I got a big bill, and I think a lot of us do. I mean-
@@ -2111,7 +2147,7 @@ I'm not so sure about the accuracy of that. I think what we have is that the par
 All right, caller.
 
 [01:55:01] Caller 5:  
-Yes, my question for Kathleen then is: I've been studying this while I'm in my 40s now, but since I was 16, and I'm very familiar with about everything we're talking about. My question is: I'm not familiar though with the Catholic Church's position on the rapture, whether it is pre-trib, mid, post, or.
+Yes, my question for Kathleen then is: I've been studying this- well, I'm in my 40s now, but since I was 16, and I'm very familiar with about everything we're talking about. My question is: I'm not familiar though with the Catholic Church's position on the rapture, whether it is pre-trib, mid, post, or.
 
 [01:55:19] Kathleen Keating:  
 That's a good question.

@@ -56,10 +56,10 @@ Well, I think it's a subtler deal. I think there has to be some way to compel th
 Yeah.
 
 [00:22:53] Caller 1 (Stephen):  
-So I why are you know somehow they got to get in the game and they got to lead this. It's got to be you know the regular. Okay.
+So I why are you know somehow they got to get in the game and they got to lead this. It's got to be, you know, the, the regular Sunni coun-
 
 [00:23:03] Art Bell:  
-Okay. Right. All right. Let me interrupt you just a little bit. I agree with you. Those countries need to be more involved in stopping ISIS. Okay, I'm with you all the way, but this is here, and once it gets here, on an increasingly frequent basis, people are not going to be patient.
+Okay. Okay. All right. All right. Let- let me interrupt you just a little bit. I agree with you. Those countries need to be more involved in stopping ISIS. Okay, I'm with you all the way, but this is here, and once it gets here, on an increasingly frequent basis, people are not going to be patient.
 
 [00:23:29] Caller 1 (Stephen):  
 Well, I agree with you. I think that's complicated. But attacking over there, that isn't going to make the people here easier to detect and prevent. I, so I don't
@@ -1178,7 +1178,7 @@ So generally, a single crazy person. This was at least two, possibly three. I'm 
 Two. The latest news is two.
 
 [01:31:49] Art Bell:  
-Two. Syed Farook, who is dead, and Tashfeen Malik, I believe it is, also dead.
+Two. Syed Farook, who is dead, and Rashid Malik, I believe it is, also dead.
 
 [01:31:55] John Liebert:  
 Correct.
@@ -1208,16 +1208,16 @@ Oh, could well be. Could well be. You're right. There was a woman involved in th
 She committed suicide too. I consider the suicidal mass murderer. These people could have easily gotten out of town. They had plenty of time. They were at the right place. I was really quite surprised that they hung. Around. They had to know that they were going to die.
 
 [01:33:52] Art Bell:  
-Do you think they did know they were going to die? And do you think there's a chance
+Do you think they did know they were going to die? And do you think there's a chance-
 
 [01:33:55] John Liebert:  
-They had to know they were going to die.
+I believe they- they had to know they were going to die.
 
 [01:33:57] Art Bell:  
-Chance they were going to try and commit another attack when they got.
+Chance they were going to try and commit another attack when they got inter-
 
 [01:34:01] John Liebert:  
-I think they. Oh, I think that they planned to have another attack, but I don't think that they plan to live. I mean, I don't think that they were. You know, I don't think that they were. You know, completing their had completed their mission. But if they really wanted to, do some national damage, make a footprint nationally. The intersection of two hundred and fifteen and Highway ten, and I was expecting to read about them passing through Phoenix on our evening news. That would have been just about the right time. It's not that hard to get from that intersection to Phoenix in that amount of time.
+I think they w- Oh, I think that they planned to have another attack, but I don't think that they plan to live. I mean, I don't think that they were. You know, I don't think that they were. You know, completing their had completed their mission. But if they really wanted to, do some national damage, make a footprint nationally. The intersection of two hundred and fifteen and Highway ten, and I was expecting to read about them passing through Phoenix on our evening news. That would have been just about the right time. It's not that hard to get from that intersection to Phoenix in that amount of time.
 
 [01:34:50] Art Bell:  
 They could have made it to where I am.
@@ -1241,7 +1241,7 @@ That does not appear to be correct,
 Doctor, you're an expert at this sort of thing, and the United States has a very large number of what you know what I call headshakers, mass murders, where generally the person committing is going to they know they're going to end up dead, and usually by their own hand. It's almost unique to America. It's mostly involving males, not so many females involved, so it is unusual from that point of view. Here's my question for you. I also, as an adult, have lived many years in the Philippines, where conditions are much worse economically than here, and when I say much worse, I mean people survive like on $2 a day, but they don't have mass murders other than military action once in a while. They don't have mass murderers, and there's some cultural difference between here and there that I would love to see examined.
 
 [01:36:23] John Liebert:  
-Is that true in the south?
+Is that true in- is that true in the south?
 
 [01:36:27] Art Bell:  
 Of the Philippines?
@@ -1250,7 +1250,13 @@ Of the Philippines?
 Mm-hmm.
 
 [01:36:30] Art Bell:  
-Yeah, you go down to the southern part of the Philippines, and Abu Sayyaf may well grab you and chop your head off. But what I'm, you know, that's a political, contentious, military kind of thing. What I'm talking about is people who just decide to go berserk and go out and kill as many people as they can before they are themselves killed.
+Yeah, you go down to the southern part of the Philippines, and Abu-
+
+[01:36:32] John Liebert:  
+In the Muslim area.
+
+[01:36:33] Art Bell:  
+Abu Sayyaf may well grab you and chop your head off. But what I'm, you know, that's a political, contentious, military kind of thing. What I'm talking about is people who just decide to go berserk and go out and kill as many people as they can before they are themselves killed.
 
 [01:36:49] John Liebert:  
 Yeah, right.
@@ -1280,7 +1286,7 @@ I'm on the line with Doctor John Liebert, who is an expert on this sort of thing
 Sure. Well, of course, this is you know theoretical. I've never thought of comparing the Philippines with the United States. However, I think that it's a valid comparison. And what you're saying could very well likely be true. I mean, well, I take your word for it. The Society Islands, when they were studied back in the days of Vietnam, another time, a period of history when we had riots on campus, Vietnam, et cetera, violence was a big issue in psychiatry, so we were studying it at that time, and now we're studying it again. But at that time, we were looking at the Society Islands. I believe it's French Polynesia now, and that was really basically before the tourist industry had moved in. It was a little bit more pure culture, and in comparing the United States society to the Society Islands at that time, there was close to zero in the way of assault, close to zero in the way of mental illness. It was they just simply did not have the problems we're talking about.
 
 [01:39:16] Art Bell:  
-I get it,
+I get it. Mm-hmm.
 
 [01:39:17] John Liebert:  
 And the theory being that there were three factors: symmetry, intensity, and competitiveness. The Society Islands, there was, I mean, people did not compete. I mean, there.
@@ -1403,10 +1409,10 @@ And we replaced it with a federal mental health system that that really did get 
 Well, all right, doctor, I'm so out of time. I've got to run, but I want to thank you for appearing on the program tonight, and we may well come back and consult you as we continue to discuss this. Thank you.
 
 [01:47:52] John Liebert:  
-Yeah, but there is it is true that our public psychiatric system is basically gone.
+Yeah, but there is- it is true that, that our public psychiatric system is basically gone.
 
 [01:47:57] Art Bell:  
-Yeah, I thank you, doctor. Trust me, I get that. Most of the mass murders are, well, frankly, done by very mentally ill individuals. So, there at the very last, he sort of got to the point I was trying to get to somewhat earlier. Hello, in Las Vegas, you're on the air.
+Yeah, I- thank you. Thank you, doctor. Trust me, I get that. Most of the mass murders are, well, frankly, done by very mentally ill individuals. So, there at the very last, he sort of got to the point I was trying to get to somewhat earlier. Hello, in Las Vegas, you're on the air.
 
 [01:48:27] Caller 11:  
 Art, good evening. How are you?

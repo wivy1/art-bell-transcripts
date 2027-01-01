@@ -761,10 +761,46 @@ Oh, I absolutely freely accept that fact, and I have no remorse in it, none what
 You describe hell as eternal damnation, how can you possibly? If I want to try to understand the thing, how can you possibly look forward to that?
 
 [01:06:55] Harlot the Witch:  
-Well, it's not like I sit here in my house and say, okay, I'm ready, let's go. It's not that I'm like, okay, I'm going to dive into it. We take it from this. I choose to live by my human nature, and if my human nature is an abomination unto God, if I choose to live what, in a biblical sense, would be termed sinful, and if I live a sinful life, then I go to hell. Well, I would rather go to hell with honor than go to hell out of ignorance. And I'm going to go straight to that bottomless pit. And when that key and what is done and what happens,
+Well, it's not like I sit here in my house and say, okay, I'm ready, let's go. It's not that I'm like, okay, I'm going to dive into it. We take it from this. I choose to live by my human nature, and if my human nature is an abomination unto God, if I choose to live what, in a biblical sense, would be termed sinful, and if I live a sinful life, then I go to hell. Well, I would rather go to hell with honor than go to hell out of ignorance. And I'm going to go straight to that bottomless pit. And when that key and what is done and what happens when he-
 
 [01:07:41] Art Bell:  
-But okay, Harlot, okay, go ahead. I'm not sure that people go to hell out of ignorance. In other words, if they commit a sin and they're ignorant of the fact that they're committing that sin, there's no intentional evil. Then, in my way of thinking about things, they wouldn't go to hell.
+I'm- but, but, but, okay, Harlot, I'm not-
+
+[01:07:42] Harlot the Witch:  
+Okay, go ahead.
+
+[01:07:43] Art Bell:  
+I'm not sure that people go to hell out of ignorance.
+
+[01:07:46] Harlot the Witch:  
+Oh, there's-
+
+[01:07:46] Art Bell:  
+In other words, if they, if they-
+
+[01:07:47] Harlot the Witch:  
+There's many.
+
+[01:07:48] Art Bell:  
+If they-
+
+[01:07:48] Harlot the Witch:  
+There's many- I mean-
+
+[01:07:49] Art Bell:  
+If, if they commit a sin,
+
+[01:07:51] Harlot the Witch:  
+Mm-hmm.
+
+[01:07:51] Art Bell:  
+And they're ignorant of the fact that they're committing that sin, there's no intentional evil.
+
+[01:07:56] Harlot the Witch:  
+Mm-hmm.
+
+[01:07:56] Art Bell:  
+Then, in, in my way of thinking about things, they wouldn't go to hell.
 
 [01:07:59] Harlot the Witch:  
 Well, the scripture, and I'm not going to start quoting, and I'm not going to do that, and I'm going to bring out how I use scripture and how this coven does in a little while. Ignorance, people will ignorantly go to hell. See, Satan, our wonderful master, is the prince of all evil, all trickery, deception. None greater. He will virtually make a person believe that they are worshiping God and living a right life, and in the essence, they never even know the eternal plan that God has laid out. That's one of our missions. See, we I take great joy when someone tells me that they believe in God, but they don't live a godly life. I take great joy in seeing people like that.
@@ -1529,25 +1565,37 @@ You're talking about the number.
 Right, the mark of the beast. There's going to be a lot of Christians, and I'm not calling you Christians. Please, I'm not directing you. Saying, okay, he's a Christian, and okay, I'm just saying a lot of people who believe in God will be put to the ultimate test in that day.
 
 [02:17:16] Caller 12:  
-Right, we will have to die for that belief. There's no ifs or buts about it.
+Right, we will have to die for that belief.
 
-[02:17:20] Harlot the Witch:  
+[02:17:19] Harlot the Witch:  
 Exactly.
 
+[02:17:19] Caller 12:  
+There's no ifs, ands, or buts about it.
+
+[02:17:20] Harlot the Witch:  
+Exactly. They-
+
 [02:17:21] Caller 12:  
-Just like you, this is you're talking to the light. I'm talking to the darkness. Okay.
+Just like you, this is, this is- you're talking to the light. I'm talking to the darkness. Okay.
 
 [02:17:25] Harlot the Witch:  
 And I welcome the conversation.
 
 [02:17:26] Caller 12:  
-There's no ifs or buts about it.
+There's no ifs, ands, or buts about it.
 
 [02:17:27] Harlot the Witch:  
 And I welcome to the conversation. I really do. This makes more relevant sense to me than talking to a Wiccan.
 
 [02:17:34] Art Bell:  
-All right. Well, you view her then as the real McCoy, sir?
+All right.
+
+[02:17:34] Caller 12:  
+Well, you know-
+
+[02:17:35] Art Bell:  
+Well, you, you view her then as the real McCoy, sir?
 
 [02:17:39] Caller 12:  
 Excuse me.
@@ -1718,7 +1766,19 @@ I am 21.
 Yes.
 
 [02:28:11] Harlot the Witch:  
-With all due respect, keep going that way, hon. I hope you keep believing it, and I hope that you never sway from your faith, because I will welcome your presence in that unholy cup of tea, if you will, that we will sip together, fire and brimstone, and let me, Tara. Let me finish, please. If you search your scripture, I can understand. We, the human race, has always ran. We're a race of runners, just as much as we are a race of barbarians. We run from reality. You sound like to me that you are running because you're not willing to walk out on a limb, and below that limb there is nothing, and to hang on it, and to believe that there is a one true God and a one true devil. Scripture says that anything, witchcraft, astrology, and so on and so on. It's in the New Testament, hon, is not of God.
+With all due respect, keep going that way, hon. I hope you keep believing it, and I hope that you never sway from your faith, because I will welcome your presence in that unholy cup of tea, if you will, that we will sip together, fire and brimstone, and let me tell you-
+
+[02:28:30] Caller 13 (Tara):  
+I-
+
+[02:28:31] Harlot the Witch:  
+Let me- Tara, let me finish, please.
+
+[02:28:32] Caller 13 (Tara):  
+Okay.
+
+[02:28:35] Harlot the Witch:  
+If you search your scripture, I can understand. We, the human race, has always ran. We're a race of runners, just as much as we are a race of barbarians. We run from reality. You sound like to me that you are running because you're not willing to walk out on a limb, and below that limb there is nothing, and to hang on it, and to believe that there is a one true God and a one true devil. Scripture says that anything, witchcraft, astrology, and so on and so on. It's in the New Testament, hon, is not of God.
 
 [02:29:13] Caller 13 (Tara):  
 What I am confused with is you. You say you. You sound like you believe that the Bible was written by God. Okay. And

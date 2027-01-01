@@ -38,7 +38,7 @@ We may well be. And I don't want to be cynical either, and that's why when I hav
 Uh huh. Well, when I said doomed, I mean I don't think that I've known a time in the world where there is less individual responsibility going on than today. And maybe that's just my aging.
 
 [00:08:44] Michael Horn:  
-No, you're right.
+No, you're right. And tha-
 
 [00:08:45] Art Bell:  
 But I think I'm right.
@@ -734,7 +734,7 @@ Okay, how would you imagine it could be done unnaturally? If you don't imagine a
 We have to begin to look at something a that's invisible. It has to be something invisible that can be displayed or put in the skies to provide these just unusual shapes. And my conclusion was that there was there had to be some kind of electromagnetics that was capable of imprinting itself on the skies.
 
 [01:00:06] Art Bell:  
-Oh boy!
+Oh boy, here we go.
 
 [01:00:06] Scott Stevens:  
 To end up with whatever intent was deemed.
@@ -1898,13 +1898,13 @@ Bad frames. It's what they are. And so you go through and pull it out, pull it o
 Can you delineate between bad frames and abnormal frames? In other words,
 
 [02:02:31] Scott Stevens:  
-You know, I've come to kind of believe that there are no bad frames. Information.
+You know, I've come to kind of believe that there are no bad frames. It's simply information
 
 [02:02:37] Art Bell:  
 Really?
 
 [02:02:38] Scott Stevens:  
-We don't know how to interpret, or are not given the tools to interpret. That's what it is. It's data, and we're not we're throwing it away rather than analyzing it.
+that we don't know how to interpret, or are not given the tools to interpret. That's what it is. It's data, and we're not we're throwing it away rather than analyzing it.
 
 [02:02:49] Art Bell:  
 And it's kind of like people who deal with photographs of Mars and elsewhere. They complain about bad parts of strip photography and bad frames and all the rest of that sort of thing. Sounds very much like that.
@@ -1946,7 +1946,13 @@ Everywhere. Everywhere. It's an all or nothing proposition. You can really tweak
 Well, if they had this ability. You probably, as a TV weatherman, be the last guy to know. In other words, there would be motivations that would be far far ahead of getting the weather right.
 
 [02:05:00] Scott Stevens:  
-We're at the bottom of the food chain. We're a user of the data. Oh, seriously, we're a user of the data. You know, and there are many other people that have far better data, far higher resolution, more frequency, or more spatial resolution where you can get time steps that are more than every 30 minutes or more than every 15 minutes. You know, we're an end user, and so we don't get the best stuff. And the stuff that I'm showing on the website, I even have to go out and buy and subscribe to a service to be able to inspect it.
+We're at the bottom of the food chain. We're a user of the data.
+
+[02:05:04] Art Bell:  
+Yeah.
+
+[02:05:04] Scott Stevens:  
+Oh, seriously, we're a user of the data. You know, and there are many other people that have far better data, far higher resolution, more frequency, or more spatial resolution where you can get time steps that are more than every 30 minutes or more than every 15 minutes. You know, we're an end user, and so we don't get the best stuff. And the stuff that I'm showing on the website, I even have to go out and buy and subscribe to a service to be able to inspect it.
 
 [02:05:34] Art Bell:  
 What about the management of your TV station, KPVI? Have they-
@@ -2264,7 +2270,13 @@ Oh!
 Remember that story?
 
 [02:24:18] Art Bell:  
-Of course. Well, that's still true. That wasn't some.
+Of course. Well, that's still true. That wasn't -
+
+[02:24:20] Caller 3 (Gary):  
+Right.
+
+[02:24:21] Art Bell:  
+some -
 
 [02:24:21] Caller 3 (Gary):  
 So I say that this electromagnetic problem is all related to those solar flares that we're getting off of the sun. That this planet that is so, you know, energy responsive is getting hit by those solar flares, and that's why we're getting all these anomalies.
@@ -2306,10 +2318,10 @@ Oh, and they started early, didn't they?
 They did.
 
 [02:26:22] Scott Stevens:  
-Early, they did.
+Early, early.
 
-[02:26:23] Caller 4:  
-Now let me throw this situation past you. If you recall, about four hours later during that day, excuse me, they had a very large drug bust in Pocatello that involved several federal agencies. And something that I found was quite strange was that they were going to charge these suspects $4 million.
+[02:26:22] Caller 4:  
+They did. Now let me throw this situation past you. If you recall, about four hours later during that day, excuse me, they had a very large drug bust in Pocatello that involved several federal agencies. And something that I found was quite strange was that they were going to charge these suspects $4 million.
 
 [02:26:47] Scott Stevens:  
 Oh, that was the potential penalty, wasn't it?

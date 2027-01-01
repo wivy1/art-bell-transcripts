@@ -108,13 +108,19 @@ I'd have to say, when I began to get into the ministering, I didn't go through t
 They had a course on ufology?
 
 [00:27:03] Caller 3:  
-Absolutely, absolutely.
+Absolutely, absolutely. And the reason is-
 
 [00:27:05] Art Bell:  
 And ghostology, what kind of church?
 
 [00:27:08] Caller 3:  
-It was a Baptist church, actually. I continued on into ghostology. It was the natural progression for me. Simultaneously, I began listening to your show, and so in my studies, what I found out, number one, there's always patterns, and I look for patterns in the scriptures. It constantly speaks about being happy. There's consequences to not being happy, and one of those consequences, I believe, is when you're constantly down. I guess countenance is down, depressed. It opens your life up to demonic oppression. If you study the stories on humans spontaneous human combustion, you'll usually see there's drinking involved, or some, or usually depression of some kind. And I believe this opens the door.
+It was a Baptist church, actually. I-
+
+[00:27:11] Art Bell:  
+Wow.
+
+[00:27:11] Caller 3:  
+I continued on into ghostology. It was the natural progression for me. Simultaneously, I began listening to your show, and so in my studies, what I found out, number one, there's always patterns, and I look for patterns in the scriptures. It constantly speaks about being happy. There's consequences to not being happy, and one of those consequences, I believe, is when you're constantly down. I guess countenance is down, depressed. It opens your life up to demonic oppression. If you study the stories on humans spontaneous human combustion, you'll usually see there's drinking involved, or some, or usually depression of some kind. And I believe this opens the door.
 
 [00:28:03] Art Bell:  
 You mean you could be- you could become so depressed you would burst into flames?
@@ -349,7 +355,13 @@ All right, during your time with the CIA, Derrel, how much did you learn about t
 No, I didn't. I did not. First of all, the place where we were at and what we were doing, there was a lot of stuff that we were privy to, but it was not in the UFO arena. And I was actually doing UFO abduction work there, not for them, but on the side on my own. And I didn't allow them to know about that, that I didn't want to create a conflict of interest or get bounced or anything else out of a remarkably interesting job. So I wanted to stay there. So that was my rationale for not making that public. Of course, I would have listened to anything. I did see some things that did shake my attention, but it did not prove to me that it was UFO related. But it's just these are things I can't talk about. But I did see some things that.
 
 [00:59:33] Art Bell:  
-Well, I want to get to things you can't talk about. Relax, Derrel. We're gonna take a break here. We'll be right back. This is Coast to Coast AM from Southeast Asia, Manila. I'm Art Bell, and we'll be right back.
+Well, I want to get to things you can't talk about. Relax, Derrel.
+
+[00:59:38] Derrel Sims:  
+You're good. You're really good.
+
+[00:59:39] Art Bell:  
+We're gonna, we're gonna, we're gonna take a break here. We'll be right back. This is Coast to Coast AM from Southeast Asia, Manila. I'm Art Bell, and we'll be right back.
 
 [00:59:51] Art Bell:  
 Yes, it is. My guest is Derrel Sims, and I have a feeling that we're having this discussion about clearance levels for a specific reason. I could be wrong, but the UFO community, on a regular basis, shreds itself. There is more infighting that goes on in ufology than any other field I can think of. I mean, they just rip each other to pieces, and it certainly is damaging to ufology. And I just have this feeling that Derrel opened up with a discussion of clearances because he's probably taking a little bit of heat about that. We'll find out in a moment. Nothing in the world rips itself up like the UFO community. Derrel, is that why we're talking about clearances? Have you been bitten by the group out there that bites?
@@ -376,10 +388,10 @@ Hm.
 I said, funny, I never was there. I said, a lot of FBI stuff goes on there, doesn't it? I said, there's other training that takes place there too, other agencies, but that's not what we did. I said, so where did you finally get sent to? Well, I was a spy.
 
 [01:02:11] Art Bell:  
-Okay, well, that's enough of that.
+Oh, okay, well, that's, that's enough of that. I, you know-
 
 [01:02:13] Derrel Sims:  
-I yeah, I mean, it's guys, anybody that makes these claims, all you have to do is pin them down, and if they can't tell you who their handler was, they can't tell you where they came from. And again, if it doesn't show up on a DD Form 214, it's because they didn't have the experience. It's just that simple. And if they do have it that on their form, and you know they're lying, I mean, you want to get somebody in a lot of trouble. That's the way to start.
+Yeah, I, I mean, it's guys, anybody that makes these claims, all you have to do is pin them down, and if they can't tell you who their handler was, they can't tell you where they came from. And again, if it doesn't show up on a DD Form 214, it's because they didn't have the experience. It's just that simple. And if they do have it that on their form, and you know they're lying, I mean, you want to get somebody in a lot of trouble. That's the way to start.
 
 [01:02:39] Art Bell:  
 All right. Well, anyway, it's mox nix because the UFO, a large part of the research you've done has come post clearances, post military. Anyway, so why don't we go on to that? I just had a feeling that we were kind of talking about that because you probably took some criticism. I know the UFO community just rips itself up, and they probably do themselves more damage than the most serious skeptics out there.
@@ -487,13 +499,13 @@ That just makes sense. So if my thesis is that we don't have a clue, and we stil
 Most of the abductees, and I've interviewed many, many over the years, have come back with the attitude that they're pretty warm and they're pretty fuzzy, and they're not other than the people that were just flat out terrified. They've come back with completely different attitudes, like they're here to help us. They're you know they're our friends.
 
 [01:15:34] Derrel Sims:  
-Well, I think the best illustration of your point there and mine too, at the same time, is the Charlie Hickson Calvin Parker case. Here, two police officers doing their job get abducted during the course of their police work. One of them comes off the craft. Calvin Parker comes off the craft with his stomach cut across, and his blood is literally soaked his jeans to the knees. And I interviewed both of them. I know them very well, for one of the best way. And here he is. He comes off the craft an abductee. Charlie Hickson comes off the craft as a quote unquote contactee. Now the contactee is being defined as someone who feels like those events, whether they were pleasant or not, they were for our best and highest good. And these entities probably know best what to do with us. And so basically, we should obey them and do whatever we're told to do. That would be a contactee. An abductee has had a different experience, and they probably remember a lot more of their event and their body. They pay attention to their body, which gives the feeling and the sensations of things that actually occurred. Now, here are two men on the same craft, the same time. One comes off an abductee, another one comes off a contactee. One of them's cut across the stomach, holding his stomach, bleeding all the way down to the knees. Which story do you think I'm going to buy first?
+Well, I think the best illustration of your point there and mine too, at the same time, is the Charlie Hickson Calvin Parker case. Here, two police officers doing their job get abducted during the course of their police work. One of them comes off the craft. Calvin Parker comes off the craft with his stomach cut across, and his blood is literally soaked his jeans to the knees. And I interviewed both of them. I know them very well, for one of the best way. And here he is. He comes off the craft an abductee. Charlie Hickson comes off the craft as a quote unquote contactee. Now the contactee is being defined as someone who feels like those events, whether they were pleasant or not, they were for our best and highest good. And these entities probably know best what to do with us. And so basically, we should obey them and do whatever we're told to do. That would be a contactee. An abductee has had a different experience, and they probably remember a lot more of their event and their body. They pay attention to their body, which gives the feeling and the sensations of things that actually occurred. Now, here are two men on the same craft, the same time. One comes off an abductee, another one comes off a contactee. One of them's cut across the stomach, holding his stomach, bleeding all the way down to the knees. Which story do you think I'm going to buy first? It sounds like to me one of them-
 
-[01:16:57] Art Bell:  
-It sounds like one with probably the one with physical evidence.
+[01:16:58] Art Bell:  
+The one with the- probably the one with physical evidence.
 
-[01:17:00] Derrel Sims:  
-One of them became, in my opinion, and it's something that we see often with this. And I discussed this with John Mack over in Istanbul, Turkey, as well when we spoke over there. He says, "Why do we? Why do I find a lot of these people that come up contactees, and you find a lot of them turn up to be abductees?" And I said, John, I said I respect you. I have a lot of respect for you. And I said this. We're just discussing. He said, That's all. He said, Fire away. And I said, Okay. I said, First of all, you're. He said, You realize these entities provide a screensaver memory for everyone that's there. They give a nonsensical memory, such as a three-foot owl with large black eyes, or whatever, something that would make you question your own event. I said, You're hypnotizing the screensaver memory, and that creates a system of a continuous system of subterfuge in that person's mind. And what you're getting is not true. It's not. It's not. It's not accurate information. And he just was stunned. And I said, "I said you're kind of a new kid on the block." I said, "You've got these wonderful credentials." I said, "But you're, you don't. I don't think you know the difference between memory and recall." I said, "It's not showing, in my opinion, based on what you're telling me." I said, "I said we have people that are contactees as well." I said, "But we're. It's not beyond our detection to see that these screensaver memories that these people have. It's like a computer. If you shake the, if the leave a computer alone, that screensaver comes up. Well, that's kind of what happens in our abduction experiences. But if you ever grab that abductee, so to speak, and shake them and get that screensaver off or remove it, you'll get back down to the hard drive and find out what's really in there."
+[01:16:59] Derrel Sims:  
+One of them's got the- one of them, one of them, one of them became, in my opinion, and it's something that we see often with this. And I discussed this with John Mack over in Istanbul, Turkey, as well when we spoke over there. He says, "Why do we? Why do I find a lot of these people that come up contactees, and you find a lot of them turn up to be abductees?" And I said, John, I said I respect you. I have a lot of respect for you. And I said this. We're just discussing. He said, That's all. He said, Fire away. And I said, Okay. I said, First of all, you're. He said, You realize these entities provide a screensaver memory for everyone that's there. They give a nonsensical memory, such as a three-foot owl with large black eyes, or whatever, something that would make you question your own event. I said, You're hypnotizing the screensaver memory, and that creates a system of a continuous system of subterfuge in that person's mind. And what you're getting is not true. It's not. It's not. It's not accurate information. And he just was stunned. And I said, "I said you're kind of a new kid on the block." I said, "You've got these wonderful credentials." I said, "But you're, you don't. I don't think you know the difference between memory and recall." I said, "It's not showing, in my opinion, based on what you're telling me." I said, "I said we have people that are contactees as well." I said, "But we're. It's not beyond our detection to see that these screensaver memories that these people have. It's like a computer. If you shake the, if the leave a computer alone, that screensaver comes up. Well, that's kind of what happens in our abduction experiences. But if you ever grab that abductee, so to speak, and shake them and get that screensaver off or remove it, you'll get back down to the hard drive and find out what's really in there."
 
 [01:18:45] Art Bell:  
 And in the cases where you've done that, Derrel, in the cases where you've gone past the screensaver, is there any common theme? In other words, are we talking about a negative experience?
@@ -956,8 +968,8 @@ I listen to you all the time. I was in the Navy like George, and my grandfather 
 [02:05:47] Art Bell:  
 Okay, the Raelians. That's a kind of an interesting place to go, I suppose. Derrel, you have any comments on that?
 
-[02:05:54] Derrel Sims:  
-The Raelians. Some of their people, in fact, as an MD and his wife came and spoke to the Houston UFO Network some time ago, and of course we like on the Art Bell program. You know, listen to anyone and let them give their spiel, and then we ask questions, of which I did at the end. And some were pretty tough. The aliens, in my opinion, are is nothing, in my opinion, more than a sex cult that are out on the ragged edge of sanity. But that's just my opinion, and I don't agree with the idea that the alien has come here and seeded the planet and done all this. Listen, people. Some of the latest medical research shows that 0.002% of your brain is all you actually use. That's two-thousandths of a percent. If that's true, do you suppose that somebody out there might be interested in using the other 99.98% of your brain? I mean, you're not using it anyway. I'm not using it. I mean, is there any possibility that we might not be the lab rats that we think we are? There may. There's an ancient saying that says you were created wonderfully, and we go at it from the other direction here. If that statement is true from the Bible that you were created wonderfully, one might wonder if we're the only ones that don't get it. Somebody out there apparently has come a long, long way to get whatever it is you have.
+[02:05:53] Derrel Sims:  
+Yes, sir. The Raelians. Some of their people, in fact, as an MD and his wife came and spoke to the Houston UFO Network some time ago, and of course we like on the Art Bell program. You know, listen to anyone and let them give their spiel, and then we ask questions, of which I did at the end. And some were pretty tough. The Raelians, in my opinion, are is nothing, in my opinion, more than a sex cult that are out on the ragged edge of sanity. But that's just my opinion, and I don't agree with the idea that the alien has come here and seeded the planet and done all this. Listen, people. Some of the latest medical research shows that 0.002% of your brain is all you actually use. That's two-thousandths of a percent. If that's true, do you suppose that somebody out there might be interested in using the other 99.98% of your brain? I mean, you're not using it anyway. I'm not using it. I mean, is there any possibility that we might not be the lab rats that we think we are? There may. There's an ancient saying that says you were created wonderfully, and we go at it from the other direction here. If that statement is true from the Bible that you were created wonderfully, one might wonder if we're the only ones that don't get it. Somebody out there apparently has come a long, long way to get whatever it is you have.
 
 [02:07:23] Art Bell:  
 Got it. All right. West of the Rockies, Mike in North Hollywood. You're on with Derrel Sims.
@@ -978,13 +990,10 @@ Yes, sir.
 I guess the basic question I have is, okay, Roswell is Roswell, Kecksburg is Kecksburg. What exactly is it that you're bringing to the table? I mean, I myself believe that there is other life out there. Okay, what we don't have per se is the smoking gun, the actual proof in your hand. Is that what you are giving us?
 
 [02:08:01] Derrel Sims:  
-Well, that's what I would like to provide the UFO community and people at large. We do have physical evidence. In fact, Dr. Karla Turner, as I mentioned just before she passed away, gave me physical evidence that was examined by a forensic lab, their response to that was that that compound cannot exist in this matrix. That's some of the scary stuff we've ever seen, and we don't want to examine it any further. We will not give you a report, and we don't want any contact with it. What I have found out about that particular information
+Well, that's what I would like to provide the UFO community and people at large. We do have physical evidence. In fact, Dr. Karla Turner, as I mentioned just before she passed away, gave me physical evidence that was examined by a forensic lab, their response to that was that that compound cannot exist in this matrix. That's some of the scary stuff we've ever seen, and we don't want to- we don't want to examine it any further. We will not give you a report, and we don't want any contact with it. What I have found out about that particular information
 
 [02:08:30] Art Bell:  
-Well, no, wait a minute.
-
-[02:08:32] Art Bell:  
-That's a very strange response.
+Well, no, wait a minute. That's, that's a very strange response.
 
 [02:08:34] Derrel Sims:  
 It was. It is.

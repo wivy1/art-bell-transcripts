@@ -299,10 +299,10 @@ Now, just working with round numbers, 100,000 barrels of oil. A lot of Americans
 Well, for every barrel of oil, you're talking about 42 gallons of oil. So, you know, just do the math, and you get this-you know-that's astronomical number of gallons of oil that are being, you know, spewed into the- to the Gulf each and every day.
 
 [00:59:00] Art Bell:  
-God. So that could be. That could be. Well, who knows? But 20, 30, 40 million gallons of oil. Is that right?
+God. So that could be. That could be. Well, who knows? But 20, 30, 40 million gallons of oil. Sound right?
 
 [00:59:09] Larry Schweiger:  
-It's hard. It's hard to say, and I don't want to, you know, call a number. But you know, I think clearly. You know, we're seeing extraordinarily high numbers of oil gallons of oil flowing into the Gulf, and you know, we should also remember that the this oil was destined to be burned, and if it were, it would be carbon dioxide going into the atmosphere. It would be invisible, but it nonetheless would be put into the sky.
+Yeah, it's hard. It's hard to say, and I don't want to, you know, call a number. But you know, I think clearly. You know, we're seeing extraordinarily high numbers of oil gallons of oil flowing into the Gulf, and you know, we should also remember that the this oil was destined to be burned, and if it were, it would be carbon dioxide going into the atmosphere. It would be invisible, but it nonetheless would be put into the sky.
 
 [00:59:37] Art Bell:  
 All right, Larry. I'm sorry. We're at another break. Stay right there, and we'll be right back from Manila, Philippines, other side of the world. I'm Art Bell.
@@ -405,7 +405,7 @@ Well, you know it's interesting because we you know we've been working you know 
 All right, Larry, hold it right there. These segments just disappear like the coastline in Louisiana and several other states. My God, it's running fast. Larry Schweiger is my guest. He's the chief executive officer of the National Wildlife Federation. From Manila in the Philippines, other side of the world, I'm Art Bell.
 
 [01:19:35] Art Bell:  
-Good morning from the other side of the world. It's a pretty rough topic we're on tonight. Incidentally, a little breaking news. I'm getting where there's been a 7.1 earthquake somewhere near the Solomon Islands, and we are getting a lot of earthquakes, folks. A lot of and we're getting quite a few eruptions of volcanoes. The Taal Volcano north of us here is in a severe warning stage, and so just all over the world, we're getting all sorts of things that are happening that are not good: earthquakes, extensive flooding, and in the middle of this, we're dealing with America's worst oil spill by a gigantic margin.
+Good morning from the other side of the world. It's a pretty rough topic we're on tonight. Incidentally, a little breaking news. I'm getting word there's been a 7.1 earthquake somewhere near the Solomon Islands, and we are getting a lot of earthquakes, folks. A lot of and we're getting quite a few eruptions of volcanoes. The Taal Volcano north of us here is in a severe warning stage, and so just all over the world, we're getting all sorts of things that are happening that are not good: earthquakes, extensive flooding, and in the middle of this, we're dealing with America's worst oil spill by a gigantic margin.
 
 There was one other, by the way, even worse, called the Ixtoc I, and we'll get to that. And that was also, I believe, in the Gulf, and so there may be some lessons from it, or not. I don't know, but something is going on with Mother Earth. You don't have to be a rocket scientist or a geologist to know that something unusual is going on all around us right now. A kind of a, if you'll excuse the phrase, a kind of a quickening in everything.
 
@@ -753,7 +753,13 @@ Hello.
 Yes, hello. Go ahead, sir.
 
 [02:16:29] Caller 6:  
-Okay. It's me. All right. Okay, Art. Well, I've been listening to you all night, and I disagree with most of the things you're saying, especially when you're slamming the Republicans. Now, I know when I make my statement, you're going to spin it in some way. So, what I'd like to do now is say, if anyone's really interested in this subject, that you get a book called Energy Victory by Robert Zubrin, Z-U-B-R-I-N. Read that book, and you'll see. It's called Energy Victory. You'll see that there's a very a solution to our environmental problems, our energy independence problems, our transportation problems, and it's American technology invented in the '70s. Brazil is using it to great success, but we are going. We're following all the failed models in the world. Cap and trade, all this baloney. All we have to do is legislate that every car sold in the United States is a flex fuel vehicle. That's a vehicle that runs either on gasoline, ethanol, or methanol, or any combination of the three.
+Okay. It's me. All right. Okay, Art. Well, I've been listening to you all night, and I disagree with most of the things you're saying, especially when you're slamming the Republicans. Now, I know when I make my statement, you're going to spin it in some way. So, what I'd like to do now is say, if anyone's really interested in this subject, that you get a book called Energy Victory by Robert Zubrin, Z-U-B-R-I-N. Read that book, and you'll see. It's called Energy Victory. You'll see that there's a very a solution to our environmental problems, our energy independence problems, our transportation problems, and it's American technology invented in the '70s. Brazil is using it to great success.
+
+[02:17:34] Art Bell:  
+Mm-hmm.
+
+[02:17:34] Caller 6:  
+But we are going. We're following all the failed models in the world. Cap and trade, all this baloney. All we have to do is legislate that every car sold in the United States is a flex fuel vehicle. That's a vehicle that runs either on gasoline, ethanol, or methanol, or any combination of the three.
 
 [02:18:01] Art Bell:  
 All right, we're woefully short on time. I guess it's one of those things where you've got to read the book, and so I allowed you to get that out there. And I guess it's fine that people would read it. And I don't know if we're slamming Republicans; they're a big part of this country. It's just that God, we're headed in the wrong direction. And in fact, the Republicans are, to some degree, blocking legislation that could begin to head us in the right direction. But I'm also complaining about a president who could seize on this terrible tragedy as an opportunity to sit down with the American people and say, "Look, either we do this now, or else truly or else." From Manila in the Philippines another break point already.

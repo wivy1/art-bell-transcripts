@@ -698,7 +698,13 @@ Now you think about that; it's amazing. It's absolutely amazing that it would be
 I'm giving Walmart points too, but remember, Walmart is one of the biggest consumers of Chinese manufactured items in the world.
 
 [01:17:59] Whitley Strieber:  
-This is true, and at the expense of maybe of American workers as well. I know that, but there's so it's there's a lot going on that's hopeful. But I'm not going to be a Pollyanna. I'm not going to, you know, when I agree with you. I think we're going to go through a lot of change, and we're going to have this experience,
+This is true, and at the expense of maybe of American workers as well. I know that, but there's so it's there's a lot going on that's hopeful. But I'm not going to be a Pollyanna. I'm not going to, you know, when I agree with you. I think we're going to go through a lot of change.
+
+[01:18:22] Art Bell:  
+I'll say.
+
+[01:18:22] Whitley Strieber:  
+And we're going to have this experience-
 
 [01:18:24] Art Bell:  
 And we're going to have a little bit of a rest. We're at the top of the hour. We'll be right back. Whitley Strieber is my guest. From the High Desert, I'm Art Bell.
@@ -1127,7 +1133,7 @@ Mm-hmm. Bob in Burbank, California. Your turn with Whitley.
 Ah, looks like I broke the cycle. All your calls were females up to now.
 
 [02:12:38] Art Bell:  
-You're right.
+Yeah, you're right.
 
 [02:12:38] Whitley Strieber:  
 I noticed that.
@@ -1382,7 +1388,7 @@ Finally got through, and Whitley, for sure. I got a couple of questions and a li
 You know that that's an interesting question because there is a lot of change in the radiant atmosphere around our planet taking place right now, and there is also change taking place within the core of the planet, and we just don't understand this at all. But it may very well relate, and it may explain, for example, why it is like off the coast of the Pacific Northwest, and this could be a reason why we were talking earlier about this El Niño ended up going backwards there, and it is that that there is a large area of the of the of of a land area beneath the ocean that is warm that is heating for some unknown reason. There's a hot spot near Santa Barbara in the mountains near Santa Barbara, California, too, where it's just there's a lot of heat coming up out of the ground, and we don't understand why.
 
 [02:36:27] Art Bell:  
-There's a volcano. That's right, Whitley. There's so much we don't understand. One thing is clear, though: we're out of time. I mean, we're just flat out of time. The latest-
+There's a volcano. That's right, Whitley. There's so much we don't understand. One thing is clear, though: we're out of time. I mean, we're just flat out of time. The latest book-
 
 [02:36:36] Whitley Strieber:  
 It's an exciting time to be alive, whether we're out of time or not.

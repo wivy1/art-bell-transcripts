@@ -1214,7 +1214,19 @@ Anchored to the air.
 Anchored to the air. Yeah, that's right. There's no question about that in the photograph. There is absolutely no question. Now,
 
 [01:41:11] Jonathan Reed:  
-I ran over to this thing and ran through the brush and up to it, and it was sitting in kind of a field of ferns, right above the ferns. Yep. And I could not judge the topography of the ground under the ferns, and I slipped and fell against this thing.
+I ran, I ran over to this thing and ran through the brush and up to it, and it was sitting in kind of a field of ferns, right above the ferns.
+
+[01:41:22] Art Bell:  
+Yep.
+
+[01:41:22] Jonathan Reed:  
+And I could not-
+
+[01:41:23] Art Bell:  
+I see 'em.
+
+[01:41:24] Jonathan Reed:  
+judge the topography of the ground under the ferns, and I slipped and fell against this thing.
 
 [01:41:29] Art Bell:  
 You fell against it.
@@ -1223,13 +1235,13 @@ You fell against it.
 And when I fell against it, I burned my hand, just like you would be touching dry ice. And it was cold, and it was hard like stone, like granite or marble. And I backed off of it, and I tried to get up. And again, I was sick and I was throwing up violently. And I pushed against this thing to stand up, and it would not move. It would not move a fraction of an inch. It wasn't just floating. It was cemented in place, like Robert said, anchored to the air, and there was nothing underneath it, there was nothing over it.
 
 [01:42:05] Art Bell:  
-So if you fell into it, it didn't budge when you fell into it? It stayed, right?
+So if you- if you fell into it, it didn't budge when you fell into it? It stayed right where-
 
 [01:42:09] Jonathan Reed:  
 It didn't move a fraction of an inch.
 
 [01:42:13] Art Bell:  
-So it was like hidden wall.
+So it was like hitting a wall.
 
 [01:42:14] Jonathan Reed:  
 Yes.

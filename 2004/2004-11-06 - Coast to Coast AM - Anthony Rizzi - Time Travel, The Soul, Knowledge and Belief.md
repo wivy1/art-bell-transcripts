@@ -125,13 +125,19 @@ Yes.
 But anyway, I called to inform your audience, which is a fantastic audience, and I believe that most of them would be hip to this idea of The Horror Channel, which should be launching just before Thanksgiving. But not a lot of cable companies are aware of this channel, and I think your audience should get a hold of the cable companies and say, "Hey-"
 
 [00:27:48] Art Bell:  
-Are you a representative?
+Are you a representative-
 
 [00:27:50] Caller 3:  
 No, I am not.
 
-[00:27:52] Art Bell:  
-No, you're not. You're just a horror fan.
+[00:27:51] Art Bell:  
+Horror Channel? No, you're-
+
+[00:27:52] Caller 3:  
+No, but I-
+
+[00:27:53] Art Bell:  
+You're just a hor- horror fan?
 
 [00:27:54] Caller 3:  
 I want to see this happen.
@@ -317,19 +323,19 @@ Now, so what's up?
 Well, I'd just like to maybe touch base with the theory of MKULTRA and who's running Washington, you know, and you know who's fiddling with the computers on the voting system, that kind of thing. There seems to be a lot of evidence that hopefully will be surfacing in the not too distant future.
 
 [00:39:09] Art Bell:  
-Well, wait a minute. If it's evidence and it has not yet surfaced, then you cannot call it evidence.
+Well, wait a minute. If it's evidence and it has not yet surfaced, then you cannot call it evidence. If it's-
 
 [00:39:16] Caller 8:  
-Okay, potential evidence.
+Okay, potential evidence. How's that? Or-
 
 [00:39:17] Art Bell:  
 I see.
 
 [00:39:18] Caller 8:  
-Or-
+Or, uh-
 
 [00:39:19] Art Bell:  
-You're thinking the election was rigged, huh?
+So you're thinking the election was rigged, huh?
 
 [00:39:22] Caller 8:  
 I'm pretty sure that when you've been cooking the pot for so many decades, it wouldn't be hard to do. And I believe that the president's brother has something to do with Diebold, the computer-
@@ -1190,7 +1196,7 @@ So when people say life cannot be destroyed because there are electrical impulse
 Well, we're saying immaterially because impulses, electrical impulses, are an aspect of material things. So when we're saying non-material, we're talking about something that has no parts outside of each other. So it's not electrical. It's not something physical. It's something non-material, and that's the part that has to live because you can't destroy it, because it has no parts outside of each other. The reason physical things are destroyed is because they have one part outside the other, and another part comes and intrudes, and breaks it apart. But you can't have that once you have something that has no parts outside of it.
 
 [01:37:29] Art Bell:  
-So then, describe to me the kind of immortality you're referring to. Are you suggesting then that we live on in the sense that our ideas live on?
+Mm-hmm. So then, describe to me the kind of immortality you're referring to. Are you suggesting then that we live on in the sense that our ideas live on?
 
 [01:37:40] Anthony Rizzi:  
 In the sense that we live on, as so, what happens then is that because the way we know is through our senses, that we wouldn't have anything in our minds if it wasn't for our senses. What we do is we abstract things from our senses. The first time we see a cat, we watch the cat and we get the idea of catness.
@@ -1646,7 +1652,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 It is. My guest, Professor Anthony Rizzi, and he's all yours in a moment. So, any questions you have, the time-that linear old thing we all have to live with-would be now. I am interested. Just before we go to the lines, Professor, how you think? With boy, with the abilities we have, with radiation, atomic weapons, the development of biological weapons, which are really hair-raising. The science we have now, working on the miniaturization of things to the point that we might get ourselves some gray goo or something. All I mean, something catastrophic from science. You're optimistic. Why?
 
 [02:10:56] Anthony Rizzi:  
-Well, just from the past, we've had opportunities to do this many times, and we haven't done it. And some of the things that you know, recently, a physicist from England, well known, I forget his name, mentioned that you know the collider that's getting ready to go online was going to be to test some of these predictions of some of these unified theories. He mentioned that there is a possibility that a little sort of mini explosion, mini in the sense of on the scale of the Big Bang, but sort of a little Big Bang that would wipe out half of the solar system might happen.
+Well, just from the past, we've had opportunities to do this many times, and we haven't done it. And some of the things that you know, recently, a physicist from England, well known, I forget his name, mentioned that the, you know, the, the react- the, um, collider that's getting ready to go online was going to be te- to test some of these predictions of some of these unified theories. He mentioned that there is a possibility that a little sort of mini explosion, mini in the sense of on the scale of the Big Bang, but sort of a little Big Bang that would wipe out half of the solar system might happen.
 
 [02:11:33] Art Bell:  
 Right.

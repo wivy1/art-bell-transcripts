@@ -511,10 +511,16 @@ This is Letty calling from Redmond, Washington.
 Hi, Letty.
 
 [00:45:26] Caller 4 (Letty):  
-Hey, we're listening to KOMO
+Hey, we're listening to K-O-M- KOMO.
 
 [00:45:29] Art Bell:  
-KOMO. KOMO, yes, indeed, 50,000 watts, right in the middle of the AM dial on 1000.
+KOMO.
+
+[00:45:30] Caller 4 (Letty):  
+Yeah.
+
+[00:45:30] Art Bell:  
+Yes, indeed, 50,000 watts, right in the middle of the AM dial on 1000.
 
 [00:45:34] Caller 4 (Letty):  
 That's right. Hey, had a story for you. My father was a victim of a homicide back in 1976. I was nine years old.
@@ -1975,7 +1981,13 @@ Oh, I don't know. If it ever happens again, I'm going to try it.
 Thank you so much for the call, hon.
 
 [01:41:56] Caller 14:  
-You're welcome. Thank you for letting us do this.
+You're welcome.
+
+[01:41:57] Art Bell:  
+You-
+
+[01:41:57] Caller 14:  
+Thank you for letting us do this.
 
 [01:41:58] Art Bell:  
 Yeah, you bet. Take care. Oh man. Oh man, and there was no arm in it. West of the Rockies, you're on the air without a lot of time here.
@@ -2005,7 +2017,13 @@ But only in a reflection, like if he looked out the window or didn't directly lo
 That's right.
 
 [01:42:35] Caller 15:  
-And he also said that if he was trying to see it, he wouldn't see it. Only if it caught him off guard. Right. And I would listen to him. You know, I didn't think really nothing about it, but he would always go home before dark. He was really strict with the Ouija board; he wouldn't play it or nothing. And one night we're getting hay for our teacher, and getting getting
+And he also said that if he was trying to see it, he wouldn't see it. Only if it caught him off guard.
+
+[01:42:42] Art Bell:  
+Right.
+
+[01:42:43] Caller 15:  
+And I would listen to him. You know, I didn't think really nothing about it, but he would always go home before dark. He was really strict with the Ouija board; he wouldn't play it or nothing. And one night we're getting hay for our teacher, and getting getting
 
 [01:43:02] Art Bell:  
 Hay for your teacher?
@@ -2176,7 +2194,7 @@ Absolutely not. I I could probably I emailed you before about this.
 Well, I'm sorry, I must have missed it because I- this is all new to me.
 
 [01:48:34] Caller 16:  
-I'm sure you get tons of emails, but I mean, I picked tonight because-
+Yeah, I'm sure you get tons of emails, but I mean, I- I'm- I picked tonight because-
 
 [01:48:39] Art Bell:  
 Yeah, obviously.
@@ -2218,10 +2236,16 @@ The computer's in storage. All I have is the printout of what what I have. Right
 You know, the sequel to what you just told me would be, you die.
 
 [01:49:34] Caller 16:  
-Oh no no no! I got
+Oh no no no! I got-
 
 [01:49:36] Art Bell:  
-I got you. No, listen to me now. The sequel is you die.
+Yeah.
+
+[01:49:36] Caller 16:  
+I got-
+
+[01:49:36] Art Bell:  
+You die. You- no, listen to me now. The sequel is you die.
 
 [01:49:39] Caller 16:  
 Yeah.
@@ -2299,10 +2323,10 @@ You're welcome.
 You take care.
 
 [01:53:14] Caller 17 (Valerie):  
-Uh huh. Bye
+Uh huh. Bye bye.
 
 [01:53:15] Art Bell:  
-Bye. Bye bye. All right. That's it. We'll do one more segment, and I don't think I could handle much more than that. I don't know about you. We're doing a show called Ghost to Ghost. That's with the G A M. Ghost stories all night long. We do that every now and then. I'm Art Bell. Stay right where you are.
+Bye bye. All right. That's it. We'll do one more segment, and I don't think I could handle much more than that. I don't know about you. We're doing a show called Ghost to Ghost. That's with the G A M. Ghost stories all night long. We do that every now and then. I'm Art Bell. Stay right where you are.
 
 [01:53:55] Art Bell:  
 Oh, obviously you weren't drinking it. Henry was.
@@ -2341,10 +2365,10 @@ Wait a minute. As much as I can.
 As much as I could give me a stack of Bibles, give me a stack of Torah.
 
 [01:55:34] Art Bell:  
-That's what I was after. Stack of Bibles, something.
+All right, all right. That's what I was after. Stack of Bibles, something.
 
 [01:55:36] Caller 18:  
-Stack of Bibles, Torahs on every on my on my grandmother's grave.
+Yeah. Stack of Bibles, Torahs on every on my on my grandmother's grave.
 
 [01:55:42] Art Bell:  
 Okay, okay, okay, okay.

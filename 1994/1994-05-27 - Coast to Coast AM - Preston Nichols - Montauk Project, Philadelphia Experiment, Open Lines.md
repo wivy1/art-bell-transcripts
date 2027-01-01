@@ -1538,10 +1538,16 @@ All right, so
 [01:10:40] Preston Nichols:  
 I thoroughly believe the mind control worked, and it's thoroughly possible.
 
-The only thing is, they could not at that time work on mass population using the particle beam system that interacts with the brain directly. You don't need a signature anymore. So the particle beam.
+The only thing is, they could not at that time work on mass population using the particle beam system that interacts with the brain directly. You don't need a signature anymore.
+
+[01:10:59] Art Bell:  
+So-
+
+[01:10:59] Preston Nichols:  
+Using the particle beam-
 
 [01:11:00] Art Bell:  
-So you're saying that mass mind control is not necessarily possible.
+So you're- you're saying that mass mind control is not necessarily possible.
 
 [01:11:05] Preston Nichols:  
 Today it is.
@@ -2326,10 +2332,10 @@ Okay, this is Phil from KEX Country.
 Yes.
 
 [01:46:20] Caller 20 (Phil):  
-What would be wrong with or how would that work to just warn the people over there around that plant in Korea and tell them you got 20 The bomb is on its way. We're going to erase it.
+What would be wrong with or how would that work to just warn the people over there around that plant in Korea and tell them you got 20 minutes. The bomb is on its way. We're going to erase it.
 
 [01:46:33] Art Bell:  
-Y'all, I'll tell you something. That you might take out the nuclear plant, you'd create an awful lot of radiation because there's a lot of plutonium sitting in there right now. We know that, so I'm not sure that that's feasible.
+Yeah, well, I'll tell you something. That- you might take out the nuclear plant, you'd create an awful lot of radiation because there's a lot of plutonium sitting in there right now. We know that, so I'm not sure that that's feasible.
 
 Number two, the areas where they're developing these nuclear weapons are widely thought to be underground, and inaccessible by air power.
 
@@ -2340,10 +2346,16 @@ Oh.
 So we got real trouble on this Korean business.
 
 [01:46:59] Caller 20 (Phil):  
-We just have to sit on the edge of our chair and just wait till they lob one a five or ten up at us.
+So we just have to sit on the edge of our chair and just wait till they lob one, or five or ten of them at us.
 
 [01:47:06] Art Bell:  
-Well, I don't know about us, but I would say if I were in Seoul, I'd be worried. Thank you very much for the. I'm very worried about this Korean thing. I've known all along that they weren't reaching any accommodation. I knew they weren't, and it was all sort of hopeful PR spin from the White House. And this situation in Korea is indeed very solemn, and something's going to happen. This is Coast to Coast AM. I'm Art Bell.
+Well, I don't know about us, but I would say if I were in Seoul, I'd be worried.
+
+[01:47:11] Caller 20 (Phil):  
+Yeah.
+
+[01:47:11] Art Bell:  
+Thank- thank you very much for the- I'm very worried about this Korean thing. I've known all along that they weren't reaching any accommodation. I knew they weren't, and it was all sort of hopeful PR spin from the White House. And this situation in Korea is indeed very solemn, and something's going to happen. This is Coast to Coast AM. I'm Art Bell.
 
 [01:49:13] Art Bell:  
 Good morning, everybody. It's good to be here. I wanted to get a couple of hours of talk radio in this morning, two-way talk, and that's what we're now doing. Lots to talk about. Grab a telephone. Feel free to join us.
@@ -2854,10 +2866,10 @@ Yes, it is. Yes, sir. No, sir. You're wrong. It is. It is.
 In 1945, who would have foreordained that Japan would have been the second economy in the world? I mean, it was possible, but you can't assume that.
 
 [02:13:22] Art Bell:  
-Well, you can project that any and just about any good economist and will project it. Believe me, China is inevitable. I suppose if we would have nothing to do with them, we might change the timeline a little bit, but not the final result. So, you know, if you're a hard-bitten realist and you know that that's true, then you're cutting off your own nose.
+Well, you can project that any and just about any good economist and will project it. Believe me, China is inevitable. I suppose if we would have nothing to do with them, we might change the timeline a little bit, but not the final result. So, you know, if you're a hard-bitten realist and you know that that's true, then you're cutting off your own nose economically.
 
 [02:13:47] Caller 30:  
-Okay, let me point out something I think you will agree with. We'll see that at least if he, I personally, I think that he should have held out for more human for some minimal human rights at least in Tibet.
+Okay, let me point out something I think you will agree with. We'll see. That at least if- if he- I personally, I think that he should have held out for more human for some minimal human rights at least in Tibet.
 
 But failing that, he could have at least gotten some concrete concessions, enforcing them to make the North Koreans allow total inspection of their country for nuclear material.
 
@@ -3348,7 +3360,13 @@ When I'm, you know, when I'm doing a show, when I'm really having fun, and that'
 First-time caller line, you're on the air.
 
 [02:37:08] Caller 37 (Leonard):  
-Good morning, Mr. Bell. It's Leonard in South Dakota. On the I would like to stand up for your guns.
+Good morning, Mr. Bell.
+
+[02:37:10] Art Bell:  
+It's Leonard in South Dakota. On the-
+
+[02:37:12] Caller 37 (Leonard):  
+I would like to stand up for your guns.
 
 [02:37:14] Art Bell:  
 I beg your pardon.
@@ -3375,7 +3393,7 @@ Hi there, you're on the air. Do you think the guns ought to be confiscated?
 Immediately.
 
 [02:38:06] Art Bell:  
-Oh Lordy. All right, hold on. All right, so there he is, the big C. Anybody want to argue against that position on the wild card line? You're on the air.
+Oh Lordy. All right, hold on. All right, so there he is, the big C. Anybody want to argue against that position? On the wild card line, you're on the air.
 
 [02:38:22] Caller 39 (Stan):  
 Good morning, Art. Stan out here in San Diego's Hot Talk. KOGO, KOGO.
@@ -3595,7 +3613,13 @@ No, no, it's not.
 You do not have a right there.
 
 [02:45:13] Caller 41:  
-The Supreme Court has upheld that the right of the individual is the same as when they are referring to the people. They're referring to the right of the individual. Well, we do. So that means the people. That means the corporations only have the right of free speech. The corporations only have the right of free worship.
+The Supreme Court has upheld that the right of the individual is the same as when they are referring to the people. They're referring to the right of the individual.
+
+[02:45:24] Caller 38 (Charlie, Big C):  
+Well, we do-
+
+[02:45:25] Caller 41:  
+So that means the people. That means the corporations only have the right of free speech. The corporations only have the right of free worship.
 
 [02:45:35] Caller 38 (Charlie, Big C):  
 Oh, that's fine.
@@ -3616,7 +3640,13 @@ What I'm saying.
 You're going to use the same analogy. You're going to use it throughout.
 
 [02:45:44] Caller 38 (Charlie, Big C):  
-What I'm saying is that what I'm saying is that you guys do not understand the Second Amendment. That's all I'm saying. And we in the courts, the courts have said it.
+What I'm saying is that-
+
+[02:45:45] Caller 41:  
+Use it throughout. Be consistent, sir.
+
+[02:45:46] Caller 38 (Charlie, Big C):  
+What I'm saying is that you guys do not understand the Second Amendment. That's all I'm saying. And we in the courts, the courts have said it.
 
 [02:45:54] Caller 41:  
 The right of the citizens are the militia as a whole. The right of the individual private citizen. If you look over in the legal definitions of the militia, the militia is any able-bodied male between the ages of 17 and 45 who is not an elected official or a member of the military.

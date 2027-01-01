@@ -124,7 +124,13 @@ That's really a very good question. I wish I could give you an answer. I can't. 
 Yes,
 
 [00:14:25] John Altshuler:  
-The part of the animal that had been denuded from tissue was in the neck and what we referred to as the mediastinum, a portion of the chest, and that clearly would cause an animal to die. But it was in a bloodless area, bloodless field, which is really, to me, remains probably the single most enigmatic aspect of the entire event. The fact that it just isn't blood, trackless. You can say, well, maybe somebody is very, very good, and can come up inside, exiting from the seat of the claw, so to speak. But how they take blood away is really enigmatic.
+The part of the animal that had been denuded from tissue was in the neck and what we referred to as the mediastinum, a portion of the chest, and that clearly would cause an animal to die. But it was in a bloodless area, bloodless field, which is really, to me, remains probably the single most enigmatic aspect of the entire event. The fact that it just isn't blood, trackless. You can say, well, maybe somebody is very, very good, and can cover up their tracks, exiting from the scene of the crime, so to speak. But how they take blood away
+
+[00:15:08] Art Bell:  
+Mm.
+
+[00:15:09] John Altshuler:  
+is really enigmatic.
 
 Another very unusual finding, and one that is consistent and seems to present itself many times, is the denudation of tissue from bone. In other words, the removal of tissue from part of the skeleton, leaving the skeleton white and clean.
 
@@ -415,7 +421,7 @@ Yeah.
 Yeah. Let me try this angle of attack. In the investigations that you've done of animal mutilations, how frequently have there been connected observations or reports of UFO activity?
 
 [00:42:13] John Altshuler:  
-I can't give you percentages, but out of the ones that have been currently unexplained, that have not been predator or surgical behavior or other natural causes, I would make a off-the-cuff guess probably somewhere around 50%.
+I can't give you percentages, but out of the ones that have been clearly unexplained, that have not been, uh, that have not been predator or surgical behavior or other natural causes, I would make a off-the-cuff guess probably somewhere around 50%.
 
 There have been a number of cases where there's not been anything identified or anything unusual, no unusual light, and other situations where there have been spotted unusual lights that are unexplained, the observation of unmarked helicopters and so on.
 
@@ -797,10 +803,10 @@ Right. My question has to do. He mentioned that the predators left the animals a
 That's a good question, actually. Yes, doctor. Thank you. Yes, what about that?
 
 [01:15:11] John Altshuler:  
-This is both specific about that. Nobody, no matter. I was born now. And I just want to say that there was not any specific investigation for any airline case until people started to respect us. Even after looking at a perfect newspaper, you know, like before. That is that the majority of the medical publications regarding by insects, not a large animal. There's a certain possibility of large animal predators, and just from the point of view, by the way, about the model I can't understand. So, I can't explain the latter. I've had a few attempts, and recently somebody suggested, and debating whether to really talk about mutilations of simple animals. I'm not really sure. I haven't come up with a pattern yet.
+This is both specific about that. Nobody, no matter. I was born now. And I just want to say that there was not any specific investigation for any airline case until people started to respect us. Even after looking at a perfect newspaper, you know, like before. That is that the majority of the medical publications regarding by insects, not a large animal. There's a certain possibility of large animal predators, and just from the point of view, by the way, about the model I can't understand. So, I can't explain the latter. I've had a few attempts, and recently somebody suggested, and debating whether to really talk about mutilations of simple animals. I'm not really sure. I haven't come up with a title yet.
 
 [01:16:22] Art Bell:  
-All right. Good evening, on the first-time caller line. You're on the air with Dr. Altshuler.
+Mm-hmm. All right. Good evening, on the first-time caller line. You're on the air with Dr. Altshuler.
 
 [01:16:29] Caller 3:  
 Yeah. Good evening.

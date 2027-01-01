@@ -574,7 +574,13 @@ No, a Lexus hoverboard.
 Lexus has released a hoverboard. It's it works now. They make their own parks.
 
 [00:37:30] Art Bell:  
-Wait, let's be clear. Is this happening now, or is this happening?
+Wait, let's be clear.
+
+[00:37:31] Caller 5:  
+And-
+
+[00:37:31] Art Bell:  
+Is this happening now, or is this happening in-
 
 [00:37:34] Caller 5:  
 This happens now. This happens now.
@@ -1902,13 +1908,25 @@ Well, you're welcome. I just I wanted to make a comment about Seth Shostak from 
 Fire away.
 
 [01:22:11] Caller 15 (Bob):  
-Okay. Well, the thing about Chef Shostak is,
+Okay. Well, the thing about Chef Shostak is, I really-
 
 [01:22:14] Art Bell:  
 By the way, it's Seth, S-E-T-H, Seth.
 
 [01:22:17] Caller 15 (Bob):  
-Okay, I'm sorry. Okay, you know, I really admire the work he's doing, and I'm I for one thing, I keep going back and forth as to whether I think there's a cover-up or, you know, he truly we truly haven't heard a single, you know, I don't know what to make of that. What I did want to say though is I get very frustrated by anyone, and I know he's a scientist and he wants, as he said, physical evidence would be the only way he would believe that UFOs are here on Earth. But what frustrates me is just how the readiness to discount any eyewitness testimony. You know, I mean, you take Travis Walton. You know, and I say to myself, you know, take his experience, or take your experiencing a UFO, or you know, it gets to the point where if you share so many eyewitness testimonies, and the scientists are quick-not just Seth, but scientists-discount all of that. It's almost as if, and I said your wormhole question about this yesterday. It's almost as if saying that, okay, does that mean that you would then, if you have such a belief, release every single criminal that's ever been convicted without physical evidence? I just get very frustrated.
+Seth.
+
+[01:22:17] Art Bell:  
+Yeah.
+
+[01:22:17] Caller 15 (Bob):  
+Okay, I'm sorry. Okay, you know, I really admire the work he's doing, and I'm I for one thing, I keep going back and forth as to whether I think there's a cover-up or, you know, he truly we truly haven't heard a single, you know, I don't know what to make of that. What I did want to say though is I get very frustrated by anyone, and I know he's a scientist and he wants, as he said, physical evidence would be the only way he would believe that UFOs are here on Earth. But what frustrates me is just how the readiness to discount any eyewitness testimony. You know, I mean, you take Travis Walton. You know, and I say to myself, you know, take his experience, or take your experiencing a UFO, or you know, it gets to the point where if you share so many eyewitness testimonies, and the scientists are quick-not just Seth, but scientists-discount all of that. It's almost as if, and I said your wormhole question about this yesterday. It's almost as if saying that, okay, does that mean that you would then, if you have such a belief, release every single criminal that's ever been convicted without physical evidence?
+
+[01:23:22] Art Bell:  
+Mm-hmm.
+
+[01:23:23] Caller 15 (Bob):  
+I mean, I just get very frustrated.
 
 [01:23:24] Art Bell:  
 Sure, I completely understand. So, I you know, I'm not sure myself about Seth. You know, I'm sure you can hear it in my voice when I talk to him. I'm sort of challenging a little bit, if you will, and you know he bounces back quickly, so I keep it up. But there is, I have some doubts, frankly.

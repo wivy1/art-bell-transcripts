@@ -64,8 +64,8 @@ By the way, well, my father smoked until he was about 65 and died 20 years later
 [00:07:33] Art Bell:  
 87. All right, that's a pretty damn good life.
 
-[00:07:35] Wayne Green:  
-The last 10 years, run an oxygen bottle.
+[00:07:34] Wayne Green:  
+But the last- The last 10 years were on an oxygen bottle.
 
 [00:07:38] Art Bell:  
 No, that's not so good.
@@ -653,7 +653,7 @@ Well, this
 Seem very insignificant by comparison.
 
 [00:31:34] Wayne Green:  
-The ET and the UFO thing, that's not very insignificant. And you have documented that up and down the kazoo.
+Come on. The-the ET and the UFO thing, that's not very insignificant. And you have documented that up and down the kazoo.
 
 [00:31:42] Art Bell:  
 I agree.
@@ -1458,7 +1458,7 @@ That if I were to read, say, two or three books that documented why we didn't go
 Mm-hmm.
 
 [01:03:26] Art Bell:  
-I would still be left with a terrible quandary because there are lots of good arguments about. You know, I could sit here and read you some facts as I receive. Look, here's one.
+I would still be left with a terrible quandary because there are lots of good arguments about. You know, I could sit here and read you some faxes I receive- Look, here's one.
 
 [01:03:35] Wayne Green:  
 Mm-hmm.
@@ -1671,10 +1671,16 @@ I have a video on the secret life of plants, and one of the things that they sho
 Say what?
 
 [01:13:05] Wayne Green:  
-Yes, teaching it to repeat sounds. Ohayo. And what they did is hooked a meter to the plant and had it drive an oscillator.
+Yes, teaching it to repeat sounds.
+
+[01:13:09] Art Bell:  
+Ohayo.
+
+[01:13:09] Wayne Green:  
+And what they did is hook-hook a meter to the plant and had it drive an oscillator.
 
 [01:13:17] Art Bell:  
-You're.
+You're kidding.
 
 [01:13:18] Wayne Green:  
 And then they would make a sound, and the plant would imitate it.
@@ -1689,7 +1695,7 @@ I've got it on video.
 Come on, Wayne!
 
 [01:13:25] Wayne Green:  
-It will broadcast over television.
+It was-it was broadcast over television.
 
 [01:13:26] Art Bell:  
 Really?
@@ -1962,7 +1968,7 @@ Hi.
 Hi. Where are you?
 
 [01:24:19] Caller 1:  
-I'm in Beulah, Ohio.
+I'm in Bucyrus, Ohio.
 
 [01:24:21] Art Bell:  
 Okay.
@@ -1973,17 +1979,23 @@ Listening 610 WTVN.
 [01:24:24] Art Bell:  
 Oh yes, indeed.
 
-[01:24:26] Caller 1:  
+[01:24:26] Wayne Green:  
 Yeah, I used to be an engineer out there at WXEL.
 
-[01:24:31] Art Bell:  
+[01:24:29] Caller 1:  
 I'm not familiar with that.
 
-[01:24:31] Caller 1:  
+[01:24:31] Wayne Green:  
 Well, that's channel nine in Cleveland.
 
 [01:24:35] Art Bell:  
-Okay. Sounds good. Do you have a question, sir?
+Okay.
+
+[01:24:35] Caller 1:  
+Okay. Sounds good.
+
+[01:24:37] Art Bell:  
+Do you have a question, sir?
 
 [01:24:39] Caller 1:  
 Yes, I'm listening off and on this morning, and you on reincarnation.
@@ -1992,7 +2004,13 @@ Yes, I'm listening off and on this morning, and you on reincarnation.
 Yep.
 
 [01:24:48] Caller 1:  
-So on and so forth, right? My first question is, sir, what is your religion?
+So on and so forth.
+
+[01:24:49] Art Bell:  
+Right.
+
+[01:24:51] Caller 1:  
+My first question is, sir, what is your religion?
 
 [01:24:58] Wayne Green:  
 I don't have a name for it. I certainly have a religion. I have beliefs that I have developed after doing a lot of reading and with an open mind. I'm a pragmatist. I'm not a Republican or a Democrat. I'm not a any of the commercial religions, but I'm a pragmatist. So I guess that's my religion.
@@ -2001,7 +2019,13 @@ I don't have a name for it. I certainly have a religion. I have beliefs that I h
 Does the Bible mean anything to you?
 
 [01:25:31] Wayne Green:  
-The Bible is a very good source of information about ancient history. Unfortunately, if you've read much about the Bible, you know that it has been revised and changed substantially, particularly in the early days. And it is, you know, the original Bible was. Do you know what language that was in? Greek and Hebrew, right? And mostly Greek.
+The Bible is a very good source of information about ancient history. Unfortunately, if you've read much about the Bible, you know that it has been revised and changed substantially, particularly in the early days. And it is, you know, the original Bible was. Do you know what language that was in?
+
+[01:25:55] Caller 1:  
+Greek and Hebrew.
+
+[01:25:56] Wayne Green:  
+Right. And mostly Greek.
 
 [01:25:59] Art Bell:  
 Was a lot of it was Sumerian text, wasn't it?
@@ -3021,10 +3045,10 @@ And it seemed like you were inferring, Mister Green, that the inspiration is not
 Well, then you have to define what God is, and I'm not sure that God isn't all of us put together. And I think Jesus said something like that too.
 
 [02:03:59] Caller 7:  
-Okay, I just wanted you to clarify your actual.
+Okay, I just wanted you to clarify your-your actual opinion on-
 
 [02:04:01] Wayne Green:  
-If we add all of the souls together,
+You know, if-if we add all of the souls together,
 
 [02:04:07] Caller 7:  
 Okay,
@@ -3393,13 +3417,19 @@ I said, well, even though I tried to pull you in on our Sangean radio, I could n
 I see.
 
 [02:22:12] Caller 9 (Debbie):  
-Anyway, on your time machine, why don't you tuck that thing away along with your Beethoven radio and your in your food and stuff? And then, if things get really bad, you've got to use it if you want to.
+Anyway, on your time machine, why don't you tuck that thing away along with your BayGen radio and your in your food and stuff? And then, if things get really bad, you've got to use it if you want to.
 
 [02:22:21] Art Bell:  
-I'm going back to fifty-seven. Fifty-eight.
+I'm going back to fifty-seven.
 
 [02:22:22] Caller 9 (Debbie):  
-See, I wouldn't even think about it until you absolutely had to, along with using your food.
+I wouldn't-
+
+[02:22:23] Art Bell:  
+Fifty-eight.
+
+[02:22:24] Caller 9 (Debbie):  
+See, but I wouldn't even think about it until you absolutely had to, along with using your food.
 
 [02:22:30] Art Bell:  
 By the way, the next time you go to Mexico,
