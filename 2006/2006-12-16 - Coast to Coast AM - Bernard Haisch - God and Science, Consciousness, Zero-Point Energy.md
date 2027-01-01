@@ -224,7 +224,7 @@ Sure.
 Yes.
 
 [00:38:26] Caller 6 (Joy):  
-But I mean, it does so very much, and it is also a teacher of peace, food, fuel, fiber, medicine, and
+But I mean, it does so very much, and it is also a teacher of peace, food, fuel, fiber, medicine, and forbidden.
 
 [00:38:34] Art Bell:  
 I know it was the Wall Street Journal that ran an article and said that if the United States allowed the sale of hemp in its various forms, including industrial and clothing and all the rest of it.

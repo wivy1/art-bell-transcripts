@@ -3220,7 +3220,19 @@ Fly.
 A fly?
 
 [01:57:23] Caller 41 (Steve):  
-Yeah, I, you know, I guess I grabbed a fly in midair while I was asleep. That's pretty good. That actually happened. I was with me when it happened. I like it. And the other thing.
+Yeah, I, you know, I guess I grabbed a fly in midair while I was asleep.
+
+[01:57:28] Art Bell:  
+That's pretty good.
+
+[01:57:29] Caller 41 (Steve):  
+That actually happened. My wife was with me when it happened.
+
+[01:57:32] Art Bell:  
+I like it.
+
+[01:57:33] Caller 41 (Steve):  
+And the other thing.
 
 [01:57:34] Art Bell:  
 Yes.

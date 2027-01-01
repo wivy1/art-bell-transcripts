@@ -4169,7 +4169,7 @@ No, I've been copyrighting my books for 20 years. I put all money into it, and I
 After you pass away.
 
 [03:06:31] Caller 48:  
-After I pass away, I don't know how to get back to my planet. Unless I pick Christianity, I'm going to give back my Christianity after I die.
+After I pass away, I don't know how to get back to my planet. So I pick Christianity. I'm going to get back by Christianity after I die.
 
 [03:06:39] Art Bell:  
 Oh, you mean, you'll make a dimensional hop when this tired old alien body of yours dries up.

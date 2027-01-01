@@ -743,7 +743,7 @@ You know how he feels about it.
 Yeah, I have a problem with Richard. I used to be a big fan of his, and I still am. But boy, he really pulled the plug on something. The man had NASA backed into the ropes better than any prizefighter could do, and I was going, "Yay, Richard!" Because in his first tape, he really had 'em on a spot. They were under pressure. I watched 'em sweat. That was so much fun. And then Richard kept going on and on with his theories and stuff. And what happened was, it started a discreditation in the 3D world, and he gave them an exit ramp which they took. And
 
 [00:52:27] Art Bell:  
-Well, yeah, sure they would look for any little thing to jump on.
+Well, yeah, sure they would look for any little thing to jump on Richard and discredit him.
 
 [00:52:31] David Adair:  
 Right, all they got. Well, see, he really pointed out the face on Mars. He pointed out the Cydonia region, and I'm telling you that was serious. And he really had him on the run. But when he kept going with the series, all they had to do was the Senate committee goes, look what else he's saying. You know, all the ancient civilizations, all stuff. And you know, right now in the 3D world, we haven't even proved there's micro life up there. They're now NASA's now recanting their story back on that.

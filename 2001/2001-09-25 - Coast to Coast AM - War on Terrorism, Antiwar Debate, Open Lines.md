@@ -3653,13 +3653,13 @@ This is Kevin in Rainier, Oregon.
 Yes, Kevin.
 
 [02:21:48] Caller 28 (Kevin):  
-Yeah, just it's amazing how many people are walking around out there without a spine. I like to give an analogy. It's one that we've all heard. Let's say you know you're a kid in high school, kind of a small kid. You walk down the hall, you got your books in your hand, and there's always this bigger kid. He walks by and he just hits you, knocks the books out of your hand. Everybody laughs. He shoves you up against the lockers, and you don't react, and you know he gets thrown out of that. Next day, same thing happens. I mean, same thing happens. The point is, if you don't react, I mean, if you finally just wallop that bully, you know he'll think twice.
+Yeah, just it's amazing how many people are walking around out there without a spine. I like to give an analogy. It's one that we've all heard. Let's say you know you're a kid in high school, kind of a small kid. You walk down the hall, you got your books in your hand, and there's always this bigger kid. He walks by and he just hits you, knocks the books out of your hand. Everybody laughs. He shoves you up against the lockers, and you don't react, and you know he gets thrown out of that. Next day, same thing happens. I mean, same thing happens. The point is, if you don't react, I mean, if you finally just wallop that bully, you know he'll think twice-
 
 [02:22:26] Art Bell:  
 That's right.
 
 [02:22:27] Caller 28 (Kevin):  
-We're doing it again.
+'fore doing it again.
 
 [02:22:27] Art Bell:  
 That's right.

@@ -801,7 +801,13 @@ Right. My question has to do. He mentioned that the predators left the animals a
 That's a good question, actually. Yes, doctor. Thank you. Yes, what about that?
 
 [01:15:11] John Altshuler:  
-This is both specific about that. Nobody, no matter. I was born now. And I just want to say that there was not any specific investigation for any airline case until people started to respect us. Even after looking at a perfect newspaper, you know, like before. That is that the majority of the medical publications regarding by insects, not a large animal. There's a certain possibility of large animal predators, and just from the point of view, by the way, about the model I can't understand. So, I can't explain the latter. I've had a few attempts, and recently somebody suggested, and debating whether to really talk about mutilations of simple animals. I'm not really sure. I haven't come up with a title yet.
+This is both specific about that. Nobody, no matter. I was born now. And I just want to say that there was not any specific investigation for any airline case until people started to respect us. Even after looking at a perfect newspaper, you know, like before. That is that the majority of the medical publications regarding by insects, not a large animal. There's a certain possibility of large animal predators, and this was a great surprise to me.
+
+[01:16:01] Art Bell:  
+By the way, Doctor, do you have a working title on your book?
+
+[01:16:05] John Altshuler:  
+Well, I've been toying with a lot of them. I've had a few attempts, and recently somebody suggested, and debating whether to really talk about mutilations of simple animals. I'm not really sure. I haven't come up with a title yet.
 
 [01:16:22] Art Bell:  
 Mm-hmm. All right. Good evening, on the first-time caller line. You're on the air with Dr. Altshuler.
