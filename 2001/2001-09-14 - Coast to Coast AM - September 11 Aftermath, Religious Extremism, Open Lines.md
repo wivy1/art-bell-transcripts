@@ -1700,10 +1700,16 @@ I hope it is too, John.
 I've got a similar problem. But the reason I'm calling, how do you think we should go after this guy Bin Laden? I mean, is that fair to ask you that kind of question?
 
 [01:41:06] Art Bell:  
-Sure. How do I think? I'll give you my opinion, but I wanted to ask you. Oh well, I think that we're going to get the missiles and the bombs first, and then we're going to have to follow it up with ground troops, and we are going to have to go and kill him, and then we are going to have to root out as many of his followers as we can and kill them.
+Sure. How do I think?
+
+[01:41:08] Caller 26 (John):  
+I'll give you my opinion, but I wanted to ask your-
+
+[01:41:11] Art Bell:  
+Oh well, I think that we're going to get the missiles and the bombs first, and then we're going to have to follow it up with ground troops, and we are going to have to go and kill him, and then we are going to have to root out as many of his followers as we can and kill them.
 
 [01:41:29] Caller 26 (John):  
-That's good.
+I've got-
 
 [01:41:30] Art Bell:  
 And then, moreover, if it turns out that the Taliban has been helping, which they have and supporting him in every way, then we're going to have to take out their military infrastructure and probably their civilian infrastructure as well. That's what. That's probably what I do. How about you?
