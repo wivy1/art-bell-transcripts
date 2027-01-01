@@ -1043,7 +1043,7 @@ Right.
 Why don't we talk about solar storms? A major CME has most likely caused you some interesting moments as a ham radio operator.
 
 [01:24:38] Art Bell:  
-It has mostly pain because the main effect, the negative effect of CMEs, is that the ionosphere becomes unusable for hams? Now, I've heard some interesting things that I'd like to run by you lately. Scientists have detected. Now, what protects us, Professor, against, let's say, a mega flare?
+It has. Mostly pain because the main effect, the negative effect of CMEs, is that the ionosphere becomes unusable for hams. Now, I've heard some interesting things that I'd like to run by you lately. Scientists have detected. Now, what protects us, Professor, against, let's say, a mega flare?
 
 [01:25:04] William R. Forstchen:  
 The magnetosphere.

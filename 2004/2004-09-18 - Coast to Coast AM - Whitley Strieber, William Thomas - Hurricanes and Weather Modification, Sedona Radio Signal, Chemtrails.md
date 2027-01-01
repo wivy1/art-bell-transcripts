@@ -757,7 +757,7 @@ Yes.
 Where presumably you're not going to make people sick. We can't say the same for the creatures down below. The bigger problem, Art, is that you might unbalance some very big circulatory systems in ways we cannot foresee. Now, Dyn-O-Mat insists when I call them, they said there's no downside to this, but in fact, my thought is, and I'm an ocean sailor. If you manage to take the energy out of the biggest energy system on the planet, it doesn't go away. It has to go somewhere else. So, what in the world are we going to cause if we start trying to and accomplishing snuffing hurricanes? Sometimes,
 
 [01:22:50] Art Bell:  
-Well, maybe nothing good. Will, hurricanes are the biggest heat exchangers the world has? That's what they do: is exchange heat. And if we didn't have them, then presumably something else would happen. Not good. They're sort of a part of the ecosystem on Earth. They perform a function, even though sometimes for us it's catastrophic. They do perform a function for Earth, right?
+Well, maybe nothing good. Will, hurricanes are the biggest heat exchangers the world has. That's what they do: is exchange heat. And if we didn't have them, then presumably something else would happen. Not good. They're sort of a part of the ecosystem on Earth. They perform a function, even though sometimes for us it's catastrophic. They do perform a function for Earth, right?
 
 [01:23:18] William Thomas:  
 Very right. They’re air conditioners, Art. Actually, they pull cold air from the poles down to the tropics. So you turn off the air conditioners, and we're going to heat up the tropics, and we're going to have even bigger superstorms. Some scientists feel.
