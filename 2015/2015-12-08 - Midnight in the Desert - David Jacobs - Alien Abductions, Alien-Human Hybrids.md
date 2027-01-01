@@ -474,7 +474,7 @@ I don't know if there are records of that. It'd be interesting to find out. I wo
 All right, let's move through a lot of things fast. How do the abductees describe the way these aliens look?
 
 [00:53:01] David Jacobs:  
-Well, there's a variety of different aliens on board. There's ones who look insect-like or insectalins, as I call them in my new book, and they are the ones who are in control. They are the commanders-in-chief. They give orders. Everybody else takes orders. They do not come down and do grunt work like taking abductees up to the UFO. They do specialized things. They do some procedures. They will, but they're the ones who everybody obeys. Apparently, off to the side, and I'm going to leave these off to the side. There's a small group of ones who look sort of reptile-like. Reptilians or reptalins, as I call them.
+Well, there's a variety of different aliens on board. There's ones who look insect-like or insectalins, as I call them in my new book, and they are the ones who are in control. They are the commanders-in-chief. They give orders. Everybody else takes orders. They do not come down and do grunt work like taking abductees up to the UFO. They do specialized things. They do some procedures. They will, but they're the ones who everybody obeys, apparently. Off to the side, and I'm going to leave these off to the side, there's a small group of ones who look sort of reptile-like. Reptilians or reptalins, as I call them.
 
 [00:53:53] Art Bell:  
 Right.
