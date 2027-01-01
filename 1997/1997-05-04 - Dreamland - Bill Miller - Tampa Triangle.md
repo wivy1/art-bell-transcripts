@@ -113,7 +113,7 @@ Right.
 The program content, people's names, names of songs, the times all this stuff happens. And when I couldn't find any mistakes in my logbook. Why I sent off for the QSL cards and they all came back.
 
 [00:03:52] Art Bell:  
-So you kept a very meticulous entry. There must have. So what happened in your logbook then? There was simply a final entry, and then it was three days from that date.
+So you kept a very meticulous entry. There must have. So what happened in your logbook then? There was simply a final entry, and then it was three days from that date?
 
 [00:04:04] Robert Bodell:  
 My final entry was coming to the dock in Long Island.

@@ -4073,7 +4073,7 @@ You lie.
 Nah.
 
 [03:18:25] Art Bell:  
-You're not lying. You're telling the truth.
+You're not lying? You're telling the truth?
 
 [03:18:27] Caller 18 (Don):  
 Telling the truth.
@@ -4082,7 +4082,7 @@ Telling the truth.
 That I'll tell you. That story is so good it would qualify for Truth or Trash at the end, and then you'd have to say it was true.
 
 [03:18:34] Caller 18 (Don):  
-It is definitely.
+And it is definitely true.
 
 [03:18:35] Art Bell:  
 And you actually passed older and older cars until finally, on this right-hand fork, you passed a horse and buggy.

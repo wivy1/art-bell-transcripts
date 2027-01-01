@@ -2048,7 +2048,7 @@ Hi.
 Hi, I'm Kurt from Tolleson, Arizona. I wanted to ask them, have they ever taken any pictures of them?
 
 [02:24:35] Art Bell:  
-Yes, a very, very, very good question, and the answer is no.
+Yes, a very, very, very good question, and the answer is no?
 
 [02:24:40] Ron Morehead:  
 No, we tried and tried. Never could get a picture. The only thing we could capture was their sounds, the vocalizations. They again, as I mentioned, your first hour, we underestimated what we're dealing with their intelligence level, their awareness, their intuitiveness. Underestimated it totally, and we never could snap a picture. We had three cameras thrown off a tree, broken open, with a thread, you know, to trigger them, six foot high, and right where they've been coming in after the food, and we couldn't capture it.

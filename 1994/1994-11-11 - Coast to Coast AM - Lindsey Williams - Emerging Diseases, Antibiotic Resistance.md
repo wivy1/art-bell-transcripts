@@ -455,7 +455,7 @@ Thirty- 30%, huh?
 Yes. The other day, I was with a medical professional in Mesa, Arizona. They said to me, "Chaplain Williams, have you heard about the new fungus that has emerged in the operating rooms of hospitals?" I said, "No." They said, "Doctors are talking very quietly. They're scared to death. It has spread to a number of operating rooms of hospitals across the country. There is no known disinfectant that will kill it. It is a microbial mutation." and something appeared about this in the Arizona Daily Sun just the other day. It says, "Fungus Emerges as a Major Health Hazard." That was on October the twentieth.
 
 [00:39:58] Art Bell:  
-And they cannot get rid of it in operating rooms.
+And they cannot get rid of it in operating rooms?
 
 [00:40:00] Lindsey Williams:  
 They say that there is no. Now, this medical professional told me they said there is no known disinfectant that will kill it, and doctors are worried.
