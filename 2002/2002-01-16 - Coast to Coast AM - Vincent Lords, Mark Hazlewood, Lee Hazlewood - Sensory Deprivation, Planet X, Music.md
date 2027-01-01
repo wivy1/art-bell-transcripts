@@ -713,9 +713,15 @@ The first week of February.
 The first week of February.
 
 [00:32:51] Vincent Lords:  
-Right, and I keep trying to meditate to see where this might happen. However, I will put my reputation, anything on the line?
+Right, and I keep trying to meditate to see where this might happen. However, I will put my reputation, anything on the line.
 
 [00:33:01] Art Bell:  
+When you say-
+
+[00:33:02] Vincent Lords:  
+Gonna happen. I guarantee it.
+
+[00:33:02] Art Bell:  
 When you say horrific earthquake, there was a horrific earthquake in Alaska. I saw the results of that one personally. I happened to be flying through Alaska. It was unbelievable what happened.
 
 [00:33:12] Vincent Lords:  

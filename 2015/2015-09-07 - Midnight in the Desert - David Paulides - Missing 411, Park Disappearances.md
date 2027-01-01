@@ -923,7 +923,7 @@ So, the Inspector General, to the best of my knowledge, plays no role in appeali
 All right, might as well give it a try. I mean, surely, as you have investigated these cases, tons more than we've discussed tonight thus far, you must have some personal. hunch is the right word, but I guess you probably don't want to take a shot, do you?
 
 [01:32:06] David Paulides:  
-So, as I stated earlier, what I may have thought at the end of the first book, we've run two marathons as we get to the fifth book now. So, and I have two or three spokes to the wheel. Do I have any any positive evidence, physical evidence of what's done? It no. Now, ladies and gentlemen, there's a group of people that are sitting on the periphery that are just waiting for me to say something so that they could pounce on and destroy the reputation of my organization.
+So, as I stated earlier, what I may have thought at the end of the first book, we've run two marathons as we get to the fifth book now. So, and I have two or three spokes to the wheel. Do I have any any positive evidence, physical evidence of what's done it? No. Now, ladies and gentlemen, there's a group of people that are sitting on the periphery that are just waiting for me to say something so that they could pounce on and destroy the reputation of my organization.
 
 [01:32:43] Art Bell:  
 Sure,
