@@ -1441,7 +1441,7 @@ Okay.
 And that's what I have. This is what I have dreamed.
 
 [01:30:51] Art Bell:  
-All right. Do your dreams frequently come true? Always come true? Once in a while come true?
+All right. Do your dreams frequently come true? Always come true? Once in a while come true? What?
 
 [01:30:57] Caller 20 (Kathy):  
 Almost always come true.
@@ -1483,7 +1483,7 @@ Bad dream. All right. Thank you.
 Okay.
 
 [01:31:59] Art Bell:  
-All right. Bad dream. Americans are just in a really dire mood, and that certainly is a possibility. You know, it may be that so many people thought that you know the kind of thing that happened on 9/11 never- not- could never really happen. I mean, even I thought that. Somewhere in my heart of hearts, I just I never imagined that the heart of New York City could be struck the way it was. That two great buildings that seemed unsinkable, you know, like the Titanic would be sunk. I mean, it's just beyond all imagination. You could not concoct a horror movie with greater special effects. Only it was real, and so maybe now that something of that magnitude has occurred, people suddenly feel free to let go what they've been thinking. I don't know, but I'm noticing a marked difference in the kind of predictions we're getting. First-time caller line, you're on the air.
+All right. Bad dream. Americans are just in a really dire mood, and that certainly is a possibility. You know, it may be that so many people thought that you know the kind of thing that happened on 9/11 never- not- could never really happen. I mean, even I thought that. Somewhere in my heart of hearts, I just I never imagined that the heart of New York City could be struck the way it was. That two great buildings that seemed sinkable, you know, like the Titanic would be sunk. I mean, it's just beyond all imagination. You could not concoct a horror movie with greater special effects. Only it was real, and so maybe now that something of that magnitude has occurred, people suddenly feel free to let go what they've been thinking. I don't know, but I'm noticing a marked difference in the kind of predictions we're getting. First-time caller line, you're on the air.
 
 [01:33:06] Caller 21 (Rob):  
 Hi, this is Rob, calling from KSFO in San Francisco.
@@ -2017,7 +2017,13 @@ As you know, well, I think people are entitled to believe in that as much as any
 I, you know, I agree with you there. Live and let live and all that. But at the same time, you know, we're talking about. I'm talking about you know human rights violations that are going to come to light. You know, and
 
 [02:04:08] Art Bell:  
-Oh, I've heard rumors about that, but I've never really seen. You know, there's no gigantic amount of evidence that about something like that. I've heard the rumors, and you hear that about every religion that has not quite made it up there with the Catholics and the Protestants. You know, and the big ones.
+Oh, I've heard rumors about that, but I've never really seen. You know, there's no gigantic amount of evidence that about something like that. I've heard the rumors, and you hear that about every religion that has not quite made it up there with the Catholics and the Protestants. You know, and-
+
+[02:04:26] Caller 28 (Mark):  
+Right, but, you know-
+
+[02:04:26] Art Bell:  
+The big ones.
 
 [02:04:27] Caller 28 (Mark):  
 Personally, I don't hear these rumors. You know, I tend to investigate them, and I really believe that you know the idea of religion for sale and using you know money that is tithe tax free to pay lawyers to harass people like me would get on the air and talk about it. That's not charitable. That's not.

@@ -29,7 +29,7 @@ Right.
 But it was a product of a prior event, which was probably about somewhere around a second, one second in time prior to the actual fuel tank exploding. There was a massive explosion outside the fuselage.
 
 [00:09:32] Art Bell:  
-Last time you were on, you were accompanied by two eyewitnesses, one in a Black Hawk helicopter, and the other who happened to be on Long Island. And I have some very interesting letters from pilots on the ground who saw some very unusual aircraft movement on Long Island just at about the time of this whole thing occurring. Ah, but still, Bill, we've got a long way to go to prove that what you're saying is true. And of course, I asked you bluntly, and you said they were lying. All right. The next question before we get into what you've got tonight is why, Bill, would they lie about this? Why would they lie if it was a terrorist action? Why lie?
+Last time you were on, you were accompanied by two eyewitnesses, one in a Black Hawk helicopter, and the other who happened to be on Long Island. And I have received some very interesting letters from pilots on the ground who saw some very unusual aircraft movement on Long Island just at about the time of this whole thing occurring. Ah, but still, Bill, we've got a long way to go to prove that what you're saying is true. And of course, I asked you bluntly, and you said they were lying. All right. The next question before we get into what you've got tonight is why, Bill, would they lie about this? Why would they lie if it was a terrorist action? Why lie?
 
 [00:10:26] William S. Donaldson:  
 Well, unfortunately, I think what- there's a pretty strong indication that we as a nation or as a government may have had tippers so to speak that something was going to happen, and I believe that like the various other terrorist acts that have occurred, particularly the trade center situation in New York. In this case, it happened to be Flight 800 was the victim, and I do believe that the FBI and some other parts of our government knew that there was a threat, and they may have even acted to intercept the threat. There's some indications of that, but they didn't make it. So, in fact, the aircraft was lost, and in that process, and because of the timing, you know, was right at the point of the Olympics. It was 15 weeks before the presidential election. This became an untenable. It would have been an untenable fact in the political climate, you know, for this administration. I mean, that's my guess. That's the guess for the motive of keeping the lid on this thing. And senior officials have were heard at the right after this accident. I think Mr. Kallstrom was overheard saying words to the effect White House is really embarrassed about this, and we're going to take control of it. That was on the first day on the job. I've had that relayed to me. So, and there's a lot of other indicators. We don't have time to get into that. But what I'm trying to do is get out the science, the hard facts.
@@ -92,7 +92,7 @@ Right.
 And you just told me they're still saying it may yet turn into a criminal investigation.
 
 [00:16:12] William S. Donaldson:  
-Right. I read Mr. Kallstrom's. It's a long letter that he wrote to Mr. Hall. Kallstrom is the recently retired assistant FBI director in New York. He lays out a very long letter in to Hall that protests, one, the release of any names, of any testimony from eyewitnesses. He wouldn't even allow the NTSB to replay the CIA tape that the FBI had produced. It was designed to explain away what these eyewitnesses saw. A whole series of things, and of course, Mr. Hall. Essentially, I mean, I went to the, I went to that, that public hearing, and there really wasn't a whole lot of public about it. I mean, you didn't even hear the word witness in five days. I mean, it was orchestrated totally to ignore the fact that almost 100 people are adamant about seeing something leave the surface and go up after that airplane.
+Right. I read Mr. Kallstrom's. It's a long letter that he wrote to Mr. Hall. Kallstrom is the recently retired assistant FBI director in New York. He lays out a very long letter in to Hall that protests several things. One, the release of any names, of any testimony from eyewitnesses. He wouldn't even allow the NTSB to replay the CIA tape that the FBI had produced. It was designed to explain away what these eyewitnesses saw. A whole series of things, and of course, Mr. Hall. Essentially, I mean, I went to the, I went to that, that public hearing, and there really wasn't a whole lot of public about it. I mean, you didn't even hear the word witness in five days. I mean, it was orchestrated totally to ignore the fact that almost 100 people are adamant about seeing something leave the surface and go up after that airplane.
 
 [00:17:15] Art Bell:  
 You actually said it was structured more like an old Soviet Union show trial. I remember those.
@@ -380,7 +380,7 @@ Okay, the other sensor is what's called the angle of attack system. Angle of att
 Ah.
 
 [00:34:21] William S. Donaldson:  
-Normally in flight, and this you see in the data that the airplane that in that condition climbing at that speed of attack was 3 degrees, almost directly on the nose. Just 3 degrees below the nose, the wind was striking the aircraft.
+Normally in flight, and this you see in the data that the airplane that in that condition climbing at that speed and so on, the angle of attack was 3 degrees, almost directly on the nose. Just 3 degrees below the nose, the wind was striking the aircraft.
 
 [00:34:38] Art Bell:  
 Right.
@@ -482,7 +482,7 @@ Well, that requires an invite. But I think what Accuracy in Media is going to do
 How can we help?
 
 [00:38:57] William S. Donaldson:  
-The simple way would be to drop a just a card, Chairman Jimmy Duncan. He's a congressman from Tennessee, but the way to say it is chairman of the aviation subcommittee, House of Representatives, Washington D.C. And they'll get it. Just we want the truth and the whole truth about Flight 800.
+The simple way would be to drop a just a card, a postcard to Chairman Jimmy Duncan. He's a congressman from Tennessee, but the way to say it is chairman of the aviation subcommittee, House of Representatives, Washington D.C. And they'll get it. Just we want the truth and the whole truth about Flight 800.
 
 [00:39:21] Art Bell:  
 Are there any fax numbers or any numbers or email addresses that anybody should be aware of?

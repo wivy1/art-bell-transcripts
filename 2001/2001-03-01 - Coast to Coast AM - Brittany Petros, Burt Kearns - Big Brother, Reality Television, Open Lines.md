@@ -511,7 +511,7 @@ Mm-hmm.
 The final final, right?
 
 [00:25:47] Brittany Petros:  
-Yeah, but it was kind of like icing on the cake, I think, because they had already liked me, they'd already taken me, they'd already seen me on camera in my interviews, and then that just shocked everybody because I don't come off as a stereotypical virgin in someone's head because I don't know.
+Yeah, but it was kind of like icing on the cake, I think, because they had already liked me, they'd already taken me, they'd already seen me on camera in my interviews, and then that just shocked everybody because I don't come off as a stereotypical virgin in someone's head because I don't- I'm pretty-
 
 [00:26:05] Art Bell:  
 I'm not exactly sure what a stereotypical virgin is, but-
@@ -2245,7 +2245,13 @@ I have number two. The 10th Victim was a movie, and it was a movie about a reali
 Probably by the year 2006. What do you think, Burt?
 
 [02:02:21] Burt Kearns:  
-I think probably tomorrow morning they'll be discussing them at Fox. Thirty-eight. You know there is. It's funny. There is a show in development.
+I think probably tomorrow morning they'll be discussing them at Fox.
+
+[02:02:27] Caller 5 (Lincoln):  
+Third item is-
+
+[02:02:27] Burt Kearns:  
+You know there is. It's funny. There is a show in development.
 
 [02:02:30] Art Bell:  
 No.
@@ -3231,13 +3237,7 @@ Oh, Art.
 Hello.
 
 [02:54:31] Caller 18:  
-Yeah, I tried to call you last night about-
-
-[02:54:33] Art Bell:  
-Your ghost story.
-
-[02:54:34] Caller 18:  
-Had a ghost story.
+Yeah, I tried to call you last night about your ghost story. Had a ghost story.
 
 [02:54:35] Art Bell:  
 Well, unfortunately, I know people are going to want to tell them tonight, but we're not doing ghost stories tonight.
@@ -3771,7 +3771,7 @@ I was watching the Japanese stock market, the overseas market.
 Yeah, really, really had a rough day in Japan, didn't they?
 
 [03:15:43] Caller 26:  
-Well, what happened is that two days ago, they have now lost all the assets that they've accrued during the 1980s are now all gone. And I just got off. Well, it just ended a couple hours ago. The latest session. These guys are down like the 1220 level. It's just incredible. So I was just kind of wondering if you obviously you just answered it. You said yeah,
+Well, what happened is that two days ago, they have now lost all the assets that they've accrued during the 1980s are now all gone. And I just got off. Well, it just ended a couple hours ago. The latest session. These guys are down like the 1220 level. It's just incredible. So I was just kind of wondering if you obviously you just answered it. You said yes, you do.
 
 [03:16:04] Art Bell:  
 Yeah, yeah. The answer is absolutely yes, and I'm following it very closely in our own Nasdaq. And-
@@ -3909,7 +3909,7 @@ Thanks, Art. All right. Good talk to you.
 Thank you, and take care. Yeah, I think a lot of people's images are going to be shattered of Shakespeare. Perhaps some of his creativity. You just never know, huh? West of the Rockies, you're on the air, hi.
 
 [03:21:52] Caller 29:  
-Hi, I'm going tonight, Art.
+Hi, how's it going tonight, Art?
 
 [03:21:54] Art Bell:  
 Going okay.
@@ -4017,7 +4017,7 @@ Well, it's because it's not quite out of your system. A lot of times, the whethe
 So it's getting released.
 
 [03:24:17] Caller 30:  
-Yeah, it's getting released. However,
+Yeah, it's getting released. However, what I-
 
 [03:24:18] Art Bell:  
 And then my other big question is: before you get to what you were going to talk about,

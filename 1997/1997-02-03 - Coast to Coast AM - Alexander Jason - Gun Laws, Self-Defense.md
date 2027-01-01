@@ -596,7 +596,7 @@ He made no statement, so the police didn't know whether he just grabbed this guy
 All right. Well, while we're on the subject, here's another one. Same thing, really. This is Pat from Minneapolis-St. Paul, Minnesota. As a police officer at the scene of a shooting, I will take down every word you say, quote, and hope I get it all right. End quote. Use it against you in any shooting situation that you're involved in. Shut your mouth. Wait for your attorney before you say a word. The police department is there for a prosecution, not for the defense. Quote. Just wait for your lawyer. End quote. And then there will be no chance your statement can be used against you.
 
 [00:53:13] Alexander Jason:  
-Well, that's probably good advice. And I guess I would amend my initial recommendation to say, if you are comfortable and you really understand the subject, and that's why I made this videotape called *Deadly Force: Firearms, Self-Defense, and the Law* to educate people on this. If you're really knowledgeable about it, you're comfortable, you know what happened. It was a clear case. Then you might want to talk. If there's any doubt in your mind, just say, "Look, I'm sorry. I just saw upset. I I just think I better talk to my attorney first. And you know, not the thing. I know my rights, and you can't make me talk. And I'm gonna just be be cooperative. I'm just so upset. I I just think I should talk to my attorney. That's the advice I was given. I just think I should do it. Something like that is probably the best approach.
+Well, that's probably good advice. And I guess I would amend my initial recommendation to say, if you are comfortable and you really understand the subject, and that's why I made this videotape called *Deadly Force: Firearms, Self-Defense, and the Law* to educate people on this. If you're really knowledgeable about it, you're comfortable, you know what happened. It was a clear case. Then you might want to talk. If there's any doubt in your mind, just say, "Look, I'm sorry. I just so upset. I I just think I better talk to my attorney first. And you know, not the thing. I know my rights, and you can't make me talk. And I'm gonna just be be cooperative. I'm just so upset. I I just think I should talk to my attorney. That's the advice I was given. I just think I should do it. Something like that is probably the best approach.
 
 [00:53:53] Art Bell:  
 All right. Here's my thinking. Now I may not be representative of the majority of the audience, but some of them at least. I live way out in the country. If somebody were to be coming after me, or intent on doing me harm, and I were to call the police, I'm afraid that if I didn't own a gun and I was not able to protect myself, they would be able to get there in time to draw a nice chalk line around my body on the floor. That's my attitude, so that's why I own guns.
@@ -620,13 +620,13 @@ That's what they told people in L.A. who called. They said, look, they're beatin
 Oh my God.
 
 [00:55:24] Alexander Jason:  
-That's what happened many times in that in the L.A. riots, which which was caused by. If you'd like to go off on a little tangent here. my opinion, by the police inaction, by the police failure to respond to the initial event, they could have quelled that thing and had a much less reaction. But pulling out that that idiotic, insane pacifistic approach just put these people. Hey, there's no police out here. Had nothing to do with Rodney King. I mean, a little bit. But if you tell anybody, go to any city and say there'll be no police from 12 o'clock to 6 o'clock, and you see what happens, no matter what political situation is going on, same thing will happen.
+That's what happened many times in that in the L.A. riots, which which was caused by. If you'd like to go off on a little tangent here. my opinion, by the police inaction, by the police failure to respond to the initial event, they could have quelled that thing and had a much less reaction. But pulling out that that idiotic, insane pacifistic approach just taught these people that, "Hey, there's no police out here." Had nothing to do with Rodney King. I mean, a little bit. But if you tell anybody, go to any city and say there'll be no police from 12 o'clock to 6 o'clock, and you see what happens, no matter what political situation is going on, same thing will happen.
 
 [00:56:02] Art Bell:  
 Are there areas in our major cities, Los Angeles, San Francisco, Chicago, and you're being heard in all of these and many more, where the police, for all practical purposes, will not go?
 
 [00:56:17] Alexander Jason:  
-No, not really. The police, most police are very dedicated, conscientious people, and you hear about that. Oh, police won't even go in there. Oh, they will. Sometimes they won't go in without a backup guy by themself. Won't go in, and that's just being prudent. But I don't think there's any place that police will definitely not go in. If it's that bad, then they'll get 40 guys together and go in there and straighten it out. So it isn't that bad. But that's generally a myth.
+No, not really. The police, most police are very dedicated, conscientious people, and you hear about that. Oh, police won't even go in there. Oh, they will. Sometimes they won't go in without a backup. A guy by thems-by himself won't go in, and that's just being prudent. But I don't think there's any place that police will definitely not go in. If it's that bad, then they'll get 40 guys together and go in there and straighten it out. So it isn't that bad. But that's generally a myth.
 
 [00:56:44] Art Bell:  
 Where gangs control turf absolutely in neighborhoods, that sort of thing.
@@ -722,7 +722,7 @@ Oh, yeah. The FBI uses them. The CIA bought four of each of these things, except
 All right, hold tight. We're at the bottom of the hour. We'll be right back. Alex Jason is my guest. He is an expert, a certified senior crime scene analyst, and he'll be right back.
 
 [01:04:12] Art Bell:  
-Alex Jason is my guest. Top of the morning, everybody. We will go to the line shortly. So if you have a question, and I know a lot of you do, feel free to begin calling now. All right, back now to Alex Jason in the San Francisco area. Alex, gazillion people here want to talk to you, and I have more questions. But let's quickly go to the phones and see what we've got. First-time caller line, you're on the air with Alex Jason. Hi.
+Alex Jason is my guest. Top of the morning, everybody. We will go to the line shortly. So if you have a question, and I know a lot of you do, feel free to begin coming now. All right, back now to Alex Jason in the San Francisco area. Alex, gazillion people here want to talk to you, and I have more questions. But let's quickly go to the phones and see what we've got. First-time caller line, you're on the air with Alex Jason. Hi.
 
 [01:04:46] Caller 1 (Chris):  
 Well.
@@ -1889,7 +1889,7 @@ He just did it.
 Yeah.
 
 [02:11:27] Alexander Jason:  
-No, I don't. There's not a question there. If you're not involved, then then it might be a question of whether you have a hazardous dog or not. But you're getting into real specific legal things that I'm not really qualified to answer. These kind of questions that lawyers should answer them. But I'll just tell you, my general opinion is that if someone jumps into your yard where the dog is, then that's you're not going to have a problem.
+No, I don't. There's not a question there. If you're not involved, then then it might be a question of whether you have a hazardous dog or not. But you're getting into real specific legal things that I'm not really qualified to answer. These kind of questions, a lawyer should answer them. But I'll just tell you, my general opinion is that if someone jumps into your yard where the dog is, then that's you're not going to have a problem.
 
 [02:11:47] Art Bell:  
 Generally tough luck, huh?
@@ -2261,7 +2261,7 @@ Okay.
 Let us finish after the break. Stay right where you are, both of you.
 
 [02:26:57] Art Bell:  
-It is indeed. In a moment, we will randomly into the waiting gene pool and see what's out there. From the high desert, talk radio all the evening long. Stay right there. Well, all right, back we go to Alex Jason, my guest, and our caller. Caller, sorry to hold you over, but you know the clock and all that. So go ahead.
+It is indeed. In a moment, we will randomly dip into the waiting gene pool and see what's out there. From the high desert, talk radio all the evening long. Stay right there. Well, all right, back we go to Alex Jason, my guest, and our caller. Caller, sorry to hold you over, but you know the clock and all that. So go ahead.
 
 [02:27:25] Caller 14 (Ron):  
 Are you there?
@@ -2393,7 +2393,7 @@ And as a former medic and also as a former army officer, I know a little bit abo
 And that was the idea because then it takes that guy out plus somebody else to carry him away.
 
 [02:35:52] Caller 17 (Tim):  
-Exactly.
+Exactly. You take maybe three or four-
 
 [02:35:53] Art Bell:  
 Yeah.

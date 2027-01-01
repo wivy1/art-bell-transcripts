@@ -671,7 +671,7 @@ So, you know, and then they talk about it afterwards.
 Really? Isn't that interesting? Well, I have, you know, I have an RV as you well know and I have a ham rig in there, but I also have a CB rig in there. I wouldn't be without it because when you're out on the road, and the truckers are your best friends, and they've all got CB, and most of them
 
 [01:01:37] Bonnie Crystal:  
-Most of the truckers talk to each other.
+All the truckers talk to each other.
 
 [01:01:38] Art Bell:  
 Yeah, that's right. I they have saved me more times than I can tell you.
@@ -1938,7 +1938,7 @@ And this, but this occurred on the millions of years ago when the Earth was, you
 Can I go back and ask something? Remember, I said it gets hotter when you go down, how many feet do you go down? When, in other words, first it gets colder, I would imagine, certainly than the surface for some period of time, and then you get to some sort of depth where that begins to change. Is that a varying depth, or is it always the same? And how far down is it you go when you start to transition to hotter?
 
 [02:19:51] Bonnie Crystal:  
-Well, the caves can go down maybe a mile down. You have other places like the deep mines. Like there's a copper mine up in Michigan that's very, very deep. There's other mines in other areas in South Africa that 9,000 feet deep. You start to get very hot as you get that deep, and it's ten foot.
+Well, the caves can go down maybe a mile down. You have other places like the deep mines. Like there's a copper mine up in Michigan that's very, very deep. There's other mines in other areas in South Africa that 9,000 feet deep. You start to get very hot as you get that deep, and it depends where you start.
 
 [02:20:15] Art Bell:  
 Well, my question was, where does that transition usually begin? Is it 100 feet, 200 feet, 500 feet, 1,000 feet? Where does it begin to get hotter than cooler?
@@ -1995,7 +1995,7 @@ Bonnie, have you ever underground run into anything that you shouldn't have? Lik
 Well, a friend of mine did run into such a thing, evidently a military project at one of the caves, and I was not on that trip with him. He was a very dear friend, and I did not go back to that cave because I didn't want to mess with anything there. But those places are there, and you know, people with guns protect them. You know, and it's not something I think I run at the shadow of the whip. You know.
 
 [02:23:48] Art Bell:  
-It. In other words, you really so he did run into something. So then it is possible that underground you could meet a guy with a gun. What a thing that would be! Break through something or another, and there's a guy with a submachine gun.
+It. In other words, you really so he did run into something. So then it is possible that underground you could meet a guy with a- God, what a thing that would be! Break through something or another, and there's a guy with a submachine gun.
 
 [02:24:01] Bonnie Crystal:  
 Yeah.

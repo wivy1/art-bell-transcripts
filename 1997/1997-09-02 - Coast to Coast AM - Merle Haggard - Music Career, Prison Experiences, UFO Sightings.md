@@ -788,13 +788,19 @@ I believe he's right.
 Yeah, I think he is too.
 
 [01:12:17] Merle Haggard:  
-Yeah, we're there. We haven't. We've discovered it just enough to destroy ourselves, and whether we handle it right, whether we don't, is is the question.
+Yeah, we're there. We haven't. We've discovered it just enough to destroy ourselves, and whether we handle it right, whether we don't, is is the question at the moment.
 
 [01:12:29] Art Bell:  
 Well, he said civilizations are measured by their ability to pass safely through the discovery and development of element ninety-two, and so we'll see. I don't know if I'll get around, be around long enough to see whether we make it or not, and I'm not sure whether we're going to make it. I hope so. It would be nice to know that we're more than just sort of an experiment that failed.
 
 [01:12:54] Merle Haggard:  
-You know, something caught my interest is you know you take these prophets, you know, Nostradamus, people like Nostradamus over the years that have made these prophecies. Edgar Cayce, these people that made the predictions that we've listened to and who had a great percentage of being right about certain things. I think Cayce claimed something would be discovered in the left-hand paw of the Sphinx this year.
+You know, something caught my interest is you know you take these prophets, you know, Nostradamus, people like Nostradamus over the years that have made these prophecies.
+
+[01:13:11] Art Bell:  
+Edgar Cayce?
+
+[01:13:12] Merle Haggard:  
+Edgar Cayce, these people that made the predictions that we've listened to and who had a great percentage of being right about certain things. I think Cayce claimed something would be discovered in the left-hand paw of the Sphinx this year.
 
 [01:13:27] Art Bell:  
 That's right.

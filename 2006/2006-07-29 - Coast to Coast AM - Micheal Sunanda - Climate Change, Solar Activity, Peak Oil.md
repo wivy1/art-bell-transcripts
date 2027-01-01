@@ -666,7 +666,19 @@ I agree, but I think that the rate of it and the direction. Now, there's somethi
 I have the reports. I've seen the footage, actually. There are some islands that shortly will actually disappear.
 
 [01:16:35] Micheal Sunanda:  
-Yeah, and the waters have been going up feet, not inches, there, and it's particularly in the high tides, and it's more ruins the agriculture that's in lowlands because the salt water comes in under the water table and it ruins it. So, no question about it. There's chaos in this water rising frontier around the world, particularly in the southern hemisphere near the you know near the Antarctic or the southern circle, the Arctic Circle there, and in the north, in the north Alaska and Siberia. We don't hear reports on Siberia because we don't get news from Russia. But it's been known for at least 10 years, maybe even 20 years that on the north shore of Alaska, villages have been getting swamped.
+Yeah, and the waters have been going up feet, not inches, there, and it's particularly in the high tides, and it's more ruins the agriculture that's in lowlands because the salt water comes in under the water table and it ruin-
+
+[01:16:50] Art Bell:  
+No question.
+
+[01:16:51] Micheal Sunanda:  
+It ruins it. So we're saying-
+
+[01:16:52] Art Bell:  
+Yeah, no question about it.
+
+[01:16:53] Micheal Sunanda:  
+There's chaos in this water rising frontier around the world, particularly in the southern hemisphere near the you know near the Antarctic or the southern circle, the Arctic Circle there, and in the north, in the north Alaska and Siberia. We don't hear reports on Siberia because we don't get news from Russia. But it's been known for at least 10 years, maybe even 20 years that on the north shore of Alaska, villages have been getting swamped.
 
 [01:17:22] Art Bell:  
 All right. Well, there's a gigantic controversy going on. I suppose it's still going on, although I think most scientists now, Micheal, agree that global warming is real. There's still a very great deal of disagreement about what's causing it. Some believe it is the hand of man. Some think it is natural cycles. I frequently thought both are possible. What's your view?
@@ -917,7 +929,7 @@ Thank you, sir. And the reason I'm calling is I heard Micheal say that you live 
 All right, the most livable areas, Micheal, you've already described the coasts as not particularly livable. What would be good?
 
 [01:44:49] Micheal Sunanda:  
-Well, in permaculture, we look at the fertility of the soil, so that would mean valleys with soil, valleys with good water, and if you live, you need to look at your watershed and see if it's sustainable. That and sustainable meaning not just 5 years or 10 years in the future, but a minimum of 20 to 100 years. And that's what sustainable is. Our vision of the future has become shrunk down to 5 or 10 years of future. So it's okay. Then the weather. Then where does the weather come from? Is it chaotic? What is the 100-year extremes in the area where you are? Now, in the last cataclysms, there was 750 BC, 1500 BC, and 10,000 BC, and those are documented, extremely documented. The high fertile valleys, and I say not extremely high, but you know, in some places in the Andes and in the Himalayas and in the Alps and places where people have been living in these high fertile valleys for many centuries, the same way, the same permaculture sustainable life. Well, I don't expect suburbs to become permaculture sustainable, but if you want to survive, then you learn how to grow food and you go to a place where the ground is fertile and you can share with your neighbors. So this may mean if there is a crash, and I don't know if there's going to be a crash because it's been predicted now, you know, on and off for the for 30 years, that the people who are cooperating, who are simple or natural, are living in balance with their bioregion are the ones that are going to enjoy the changes that are coming. Not just it's a complete reversal of attitude about nature.
+Well, in permaculture, we look at the fertility of the soil, so that would mean valleys with soil, valleys with good water, and if you're- wherever you live, you need to look at your watershed and see if it's sustainable. That and sustainable meaning not just 5 years or 10 years in the future, but a minimum of 20 to 100 years. And that's what sustainable is. Our vision of the future has become shrunk down to 5 or 10 years of future. So it's okay. Then the weather. Then where does the weather come from? Is it chaotic? What is the 100-year extremes in the area where you are? Now, in the last cataclysms, there was 750 BC, 1500 BC, and 10,000 BC, and those are documented, extremely documented. The high fertile valleys, and I say not extremely high, but you know, in some places in the Andes and in the Himalayas and in the Alps and places where people have been living in these high fertile valleys for many centuries, the same way, the same permaculture sustainable life. Well, I don't expect suburbs to become permaculture sustainable, but if you want to survive, then you learn how to grow food and you go to a place where the ground is fertile and you can share with your neighbors. So this may mean if there is a crash, and I don't know if there's going to be a crash because it's been predicted now, you know, on and off for the for 30 years, that the people who are cooperating, who are simple or natural, are living in balance with their bioregion are the ones that are going to enjoy the changes that are coming. Not just it's a complete reversal of attitude about nature.
 
 [01:46:28] Art Bell:  
 Okay, all right, all right. East of the Rockies, you're now on the air with Micheal Sunanda.
@@ -1140,7 +1152,13 @@ I'm doing well, indeed, sir.
 I'm Will, and I'm in Miami, and I'm very curious about that thing you were talking about earlier about Nelson Mandela. How you and very a bunch of your callers had thought that he had died. I'm curious because I the same thing happened to me with three other celebrities: Ricky Ricardo, Andrés Segovia, and George C. Scott. Now, I actually saw it on a news report on television. Is that how you guys saw it?
 
 [02:03:11] Art Bell:  
-I, you know what? I can't honestly tell you that I recall how I thought I knew that. It was probably from some report, or honest God, sir, I don't know. But here's what I think. I and this is a pretty wild stuff. But I think that occasionally there are little slips in time that as something becomes manipulated, and then people have vague memories of the way something was, except that it changed, and that's not a satisfactory way to answer your question. But something went back in time, or something affected the time stream, and something changed, and then people remember something that actually in the present timeline really did not happen. That's a confused way of trying to get it. Do you?
+I, you know what? I can't honestly tell you that I recall how I thought I knew that. It was probably from some report, or honest God, sir, I don't know. But here's what I think. I and this is a pretty wild stuff. But I think that occasionally there are little slips in time that as something becomes manipulated, and then people have vague memories of the way something was, except that it changed, and that's not a satisfactory way to answer your question. But something went back in time, or something affected the time stream, and something changed, and then people remember something that actually in the present timeline really did not happen.
+
+[02:03:55] Caller 15 (Will):  
+I know what you mean.
+
+[02:03:55] Art Bell:  
+That's a confused way of trying to get- Do you?
 
 [02:03:57] Caller 15 (Will):  
 Yeah, because I saw news reports on all those three people that I told you about, and then a year or two later, Andrés Segovia comes in concert to my town, and or I see another news report where the celebrity actually dies, and then it's confirmed. I'm talking about a span of like one or two years.

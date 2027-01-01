@@ -51,7 +51,13 @@ That's right. So, how many cases have you studied, Doctor, in which you know the
 None. There's no such thing as a message, in my opinion. Abduct- People don't come from a trillion zillion miles away to give somebody a message that they will immediately forget because that's what the abduction phenomenon is all about. Logically, see the message concept came from the contactees of the 1950s, who basically were charlatans. The major ones: George Adamski and Truman Bethurum, and people who the audience probably never heard of. But they were all the rage in the 1950s, and they got on flying saucers and they took trips to the various planets. One guy, Howard Menger, took a trip to the moon. He got out on the moon surface. The air there was just like the air you and I breathe. He had dinner with the king of the moon, you know, and other ones go to Venus, and it's wonderful. It's great. It's a paradise on Venus. Sort of forgetting to talk about the fact that it's 800 degrees on Venus. And there's, you know, this these, and they were always left with a message, and the message was, you know, we come in peace. It's great, and we all have to get together and stop atomic bombs and kill communists.
 
 [00:13:14] Art Bell:  
-Now, that might be one area where you're making a point that needs to be contested. We did have UFOs over missile silos, and they actually turned off the ability to launch. Yeah, that's pretty good evidence of that. And then the Russians had a very similar incident. And other than that, you're right. But I mean, those two are standouts.
+Now, that might be one area where you're making a point that needs to be contested. We did have UFOs over missile silos, and they actually turned off the ability to launch.
+
+[00:13:33] David Jacobs:  
+Yeah, that happened.
+
+[00:13:33] Art Bell:  
+That's pretty good evidence of that. And then the Russians had a very similar incident. And other than that, you're right. But I mean, those two are standouts.
 
 [00:13:44] David Jacobs:  
 Yeah, but those aren't necessarily messages. We don't know what happened there. It could be that their very presence in some way screwed up the electronics, like car stoppages, which for UFO sighters is just you know there's thousands of those. People say that their car will slow down and stop, and after when they see one, a UFO’s in its proximity.

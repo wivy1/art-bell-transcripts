@@ -1754,7 +1754,7 @@ Yes, I would say there's a difference. We call a possession, from our viewpoint,
 Yes.
 
 [01:37:28] Diana Burney:  
-And we find those many times when people have been in comas or nursing home situations where they're in vegetative states. We find them too when there's been a horrific auto accident, and part of the person left and another entity came in.
+And we find those many times when people have been in comas or nursing home situations where they're in vegetative states. We found them too when there's been a horrific auto accident, and part of the person left and another entity came in.
 
 [01:37:51] Art Bell:  
 Let me tell you something. Maybe this will resonate with you, and maybe not. But there's a great deal of current research to indicate it's not talked about a lot, but to indicate after somebody has undergone a very invasive procedure, for example, a heart bypass operation, that on the other side, once they've recovered and the blood is circulating around just fine. They're not the same. That their personality has materially altered. Are you familiar with that?
@@ -1850,13 +1850,13 @@ Well, I either get a yes or no. And see, we're working with the angelic realm, a
 How is that different from those old black balls that you used to turn upside down? You know, and you would ask it a question, and little thing would come up. How is that different?
 
 [01:42:41] Diana Burney:  
-Well, black balls have more answers than.
+Well, black balls have more answers than-
 
 [01:42:44] Art Bell:  
-Well, yeah, that's true.
+Well, yeah, that's true. They have-
 
 [01:42:45] Diana Burney:  
-The pendulum only has yes or no.
+The pendulum. The pendulum only has yes or no.
 
 [01:42:47] Art Bell:  
 I'm after the concept thing here. Flipping a coin. How's it different than flipping a coin?
@@ -1916,7 +1916,10 @@ Well, the other thing we do, Art, is before we even start, we always check to se
 Oh, you mean occasionally you too get fogged up?
 
 [01:47:22] Ginny Porter:  
-Well, yes, we have had problems that you know occasionally when we were doing work after the Dome of the Rock and we were working in Iraq. Even though we had a significant number of people working with us, the energy was so intense there until our guidance was that we had to stop because we were getting constantly attacked.
+Well, yes, we have had problems that you know occasionally when we were doing work after the Dome of the Rock and we were working in Iraq. Even though we had a significant number of people working with us, the energy was so intense there until our guidance was that we had to stop because we were getting constantly-
+
+[01:47:44] Art Bell:  
+Attacked?
 
 [01:47:44] Diana Burney:  
 Yeah,
@@ -1924,8 +1927,8 @@ Yeah,
 [01:47:45] Ginny Porter:  
 We didn't think very much.
 
-[01:47:47] Art Bell:  
-Somebody didn't like the work you were doing.
+[01:47:46] Art Bell:  
+In other words, somebody- somebody didn't like the work you were doing?
 
 [01:47:48] Ginny Porter:  
 Yeah, a lot of somebodies. Seriously, though,

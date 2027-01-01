@@ -74,7 +74,7 @@ Hi, Art. This is Dan. KFI 640 AM, Riverside.
 Yes, sir. Welcome.
 
 [00:25:01] Caller 2 (Dan):  
-Thank you. Another great show last night. I tried to get through. I was going to ask Benjamin if who the concentration camps were.
+Thank you. Another great show last night. I tried to get through. I was going to ask Benjamin if who the concentration camps were made for.
 
 [00:25:08] Art Bell:  
 Oh, I could tell you what his answer would probably be. Shall I?
@@ -813,7 +813,7 @@ And it's related to gravity. And we will in one second. There's one other thing 
 Yeah, this was an interesting story. It surfaced a few weeks ago. In essence, the government, the British government's chief scientific adviser, had stepped up and said exactly that: that in his view, the threat from fossil fuels to the environment was at least as bad, if not exceeded, the threat of global terrorism. Now, of course, that was a message that the government here did not want to see reflected, particularly by one who was aligned to the government in such a way. I mean, you know, the chief scientific advisor is the guy who gives the government and the prime minister serious scientific advice, and for him to be saying this, this was you know something that undermined the strength of the British-American special relationship. So yeah, he was effectively gagged.
 
 [01:11:03] Art Bell:  
-The Spanish-American relationship does seem to have an effect today in Spain, doesn't it? The Spanish government got tossed out on its ear in favor of labor, and you know the AP story that I'm reading on it suggests that the reason may be for you know Spain's support of America in the effort in Iraq.
+The Spanish-American relationship does seem to have an effect today in Spain, didn't it? The Spanish government got tossed out on its ear in favor of labor, and you know the AP story that I'm reading on it suggests that the reason may be for you know Spain's support of America in the effort in Iraq.
 
 [01:11:24] Nick Cook:  
 Well, yeah, absolutely. I mean, I as a defense journalist at Jane's, I've covered the UK-US special relationship in some depth, and I find it actually a very interesting subject because what it tells me is that whatever happens on the surface politically is just political froth. The real essence of these relationships between the US and other countries, and I can particularly speak for the US UK special relationship, is the relationship that happens at a much deeper level. You know, the level of exchange that takes place between the military intelligence and intelligence communities of the U.S. and the U.K. has been going on at this intensity since the Second World War, and whatever happens on the surface politically, it does not affect what happens-the exchange of information between officials at that deep U.S. that deep military and intelligence level-and that is what binds two nations together. So it doesn't really matter what happens on the surface; that relationship will persist. That may well be the case in Spain, I don't know, but it certainly is the case here in the U.K.

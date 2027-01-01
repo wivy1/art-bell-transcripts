@@ -84,10 +84,10 @@ Exactly. It is an outright from the beginning hoax.
 All right. So two people were murdered in that house, right? Or a family?
 
 [00:11:53] Joel Martin:  
-Six people.
+Six people. Six people.
 
 [00:11:54] Art Bell:  
-Six. Yeah, that's right. Shotgun.
+Six. Six, yeah, that's right. Shotgun.
 
 [00:11:57] Joel Martin:  
 The mother, the father, two boys, two girls. Six. Six members of the DeFeo family were murdered by the sole surviving son.
@@ -1968,7 +1968,13 @@ Oh, Joel, how did that happen? You were there.
 Well, there, yeah, I was there. There are several answers to that. For one thing, people in the neighborhood they did not hear a gunshot. Nobody did.
 
 [02:15:09] Art Bell:  
-You know, I'm talking about in the house.
+You know, I'm talking about-
+
+[02:15:09] Joel Martin:  
+They didn't hear-
+
+[02:15:10] Art Bell:  
+In the house.
 
 [02:15:11] Joel Martin:  
 No, in the house. No, the answer is that it been one of the great mysteries about the Amityville case has been why nobody woke up and why they were all tucked away for the night and nobody was able to get up. The only possible explanation is that maybe Ronnie did not act alone because there were tests done to see if there was poison, and there has been some supposition. There's one gentleman who's written extensively about the fact that maybe Ronnie had help from his sister, and his sister didn't think he would hurt her, but that she was the last one to be killed, and so that would be a possibility. She holds a gun on the others while Ronnie kills them. So there's any number of theories, but that's a very good question, and it remains probably one of the biggest mysteries of all.

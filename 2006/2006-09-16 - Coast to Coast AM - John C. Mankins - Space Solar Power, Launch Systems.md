@@ -77,7 +77,7 @@ It is indeed, sir.
 It's a pleasure to talk to you. I've heard you for years and years and years, even decades. First time I've gotten to you.
 
 [00:29:23] Art Bell:  
-God. Don't remind me. Everybody keeps saying that to me. Decades.
+Don't, don't remind me. Everybody keeps saying that to me. Decades.
 
 [00:29:27] Caller 2:  
 I heard -
@@ -491,10 +491,10 @@ Yeah, absolutely, and the these places where you got these volcanic vents along 
 Well, you know that's it's very interesting, John. But suppose we did manage to get to Europa, and brought back a sample of whatever the life forms are there. Would that be safe, or would that be as dangerous as bringing back plutonium?
 
 [01:09:11] John C. Mankins:  
-Yeah, that's a whole field in itself. There's a there's an entire discipline that's quite mature in which JPL is one of the leaders, called planetary protection, and the topic has a strong technical interest on both sides. One to avoid taking bugs from Earth out to other planets, so you don't contaminate these scientific areas. And the other,
+Yeah, that's a whole field in itself. There's a there's an entire discipline that's quite mature in which JPL is one of the leaders, called planetary protection, and the topic has a strong technical interest on both sides. One to avoid taking bugs from Earth out to other planets, so you don't contaminate these scientific areas. And the other, making sure -
 
 [01:09:39] Art Bell:  
-Haven't we already done that, John?
+And by the way, haven't we already done that, John?
 
 [01:09:41] John C. Mankins:  
 Well, there's some things that are probably, or were probably taken originally to the moon by the Apollo program, but for all of the robotic probes, they go through this really strenuous process of decontamination to try to make sure that nothing living could get from Earth to Mars or get from Earth to the outer planets. This whole process.
@@ -1289,7 +1289,13 @@ No, no, I've never heard of such a thing, but I have to say, I wasn't with NASA 
 No,
 
 [02:11:24] John C. Mankins:  
-It just - NASA wouldn't ordinarily do a program like that. It's just it's not like NASA. NASA would support other media activities, but
+It just - NASA wouldn't ordinarily do a program like that. It's just it's not like NASA.
+
+[02:11:31] Art Bell:  
+I would -
+
+[02:11:31] John C. Mankins:  
+NASA would support other media activities, but -
 
 [02:11:34] Art Bell:  
 I would have to agree with you. It doesn't sound like it would be NASA. West of the Rockies, you're on the air with John Mankins. Hello.

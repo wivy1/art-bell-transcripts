@@ -709,7 +709,7 @@ And this occurrence has only been oh in about the past year. And my you know it'
 So you might have a haunted house.
 
 [01:01:48] Caller 9 (Bruce):  
-I hope not. I don't know. Like I said, I always listen to your show.
+I hope not. I don't know. Like I said, I always listen to your show because it-
 
 [01:01:53] Art Bell:  
 Now I will say this: if I survived after death and I was here on Earth and I was a poltergeist or a ghost, you know, but a spirit, and I had the ability, I might sneak up on somebody and say, "Boo!" I mean, you know, playfully, and just watch them jump out of their skin.
@@ -1644,10 +1644,10 @@ Well, those are just words. But as a dictator, what would you actually do about 
 It's a difficult issue, and we need a lot of people working on it.
 
 [01:45:28] Art Bell:  
-Oh, come on. You sound like Bill Clinton.
+Oh, come on. You sound like- you sound like Bill Clinton.
 
-[01:45:31] Caller 29:  
-Deal with the issue.
+[01:45:29] Caller 29:  
+I don't have any answers, but we should deal with the issue.
 
 [01:45:32] Art Bell:  
 You sound like an elected Clinton. Give me a dictator's view of how you would handle population.
@@ -2809,7 +2809,7 @@ This is on the Kona side.
 Okay.
 
 [02:27:30] Caller 62:  
-And what's been happening here is the storm. We had sheet lightning.
+And what's been happening here is the storm. We had heat lightning.
 
 [02:27:38] Art Bell:  
 Sheet lightning?

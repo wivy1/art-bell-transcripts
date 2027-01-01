@@ -538,7 +538,13 @@ Well, you could be absolutely right, but I'll tell you something. I would not la
 And that's why I think the people who are going to be affected by whatever new revelation is coming is not going to be the people of faith or the religious. It's going to be the scientific community who thinks in this linear, step by step. We know it, and you know that egocentric, vassalist. Those people are going to be shocked, and will not be able to adapt.
 
 [00:31:09] Art Bell:  
-Hail, William Shatner! Bye bye. Take care. East of the Rockies, you're on the air. Good morning.
+Hail, William Shatner!
+
+[00:31:12] Caller 5:  
+Bye bye.
+
+[00:31:13] Art Bell:  
+Take care. East of the Rockies, you're on the air. Good morning.
 
 [00:31:17] Caller 6:  
 Hi, Art.
@@ -2197,7 +2203,7 @@ Well, there's something called the second law of thermodynamics.
 I know, but I don't think it counts on the nanoscopic level. Bar heat is irregular anyway; it doesn't have this mathematical uniformity.
 
 [02:13:41] Ralph Merkle:  
-Last I heard, it's still applied.
+Last I heard, it still applied.
 
 [02:13:43] Caller 11:  
 Well, has anybody made one of these nanoscale machines and explored that?

@@ -1145,7 +1145,7 @@ Hundreds of thousands of years?
 Yeah, I mean these things are very long-lived.
 
 [01:39:31] Art Bell:  
-What I was asking is-
+What I was going to ask is-
 
 [01:39:31] Charles Till:  
 My point is that they should not really be buried.

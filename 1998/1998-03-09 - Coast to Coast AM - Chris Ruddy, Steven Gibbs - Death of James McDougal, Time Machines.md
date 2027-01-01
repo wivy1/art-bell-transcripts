@@ -1247,7 +1247,13 @@ Yeah,
 They would postmark it March 9.
 
 [01:08:25] Steven Gibbs:  
-Yeah, the day I sent it would receive it. And but the most I can make out is a guy went was going into wait. Let's see, yeah, he was going into the ninth. Let's see, he'd have to go into the future, wouldn't he? I think so. I think he went into the future. No, he went into the past and sent it off so that a week behind, so that when I get when I got it, it'd be the same day that it was a postmark.
+Yeah, the day I-
+
+[01:08:27] Art Bell:  
+Sent it.
+
+[01:08:28] Steven Gibbs:  
+Would receive it. And but the most I can make out is a guy went was going into wait. Let's see, yeah, he was going into the ninth. Let's see, he'd have to go into the future, wouldn't he? I think so. I think he went into the future. No, he went into the past and sent it off so that a week behind, so that when I get when I got it, it'd be the same day that it was a postmark.
 
 [01:08:56] Art Bell:  
 You're saying you received the letter on the day you received the letter is the day it was postmarked.
@@ -1376,7 +1382,7 @@ Well, you probably emailed me or something.
 No. No. No, it was a real strange situation.
 
 [01:13:04] Art Bell:  
-I can't even remember how I found out about your first time. Beyond
+I can't even remember how I found out about you first time, be honest with you.
 
 [01:13:08] Steven Gibbs:  
 Well, you know, those are. That's what miracles are made of, I guess.
@@ -1433,7 +1439,7 @@ Yeah, yeah, that's correct. It's yeah, there get there exist, to my knowledge, s
 Right.
 
 [01:15:37] Steven Gibbs:  
-Negative grids will send you into Earth's past, and zero grids will send you into present parallel
+Negative grids will send you into Earth's past, and zero grids will send you into present parallel universes.
 
 [01:15:45] Art Bell:  
 Excellent. All right, Steven, hold on. We're going to take a break here at the top of the hour. And yes, we will. You can go take a look at the sketch on the website. It's only one page of his time travel catalog. We'll tell you how to get Steven's time travel catalog. Now, Steven is sending me a time machine. I'm going to have to think very hard about when I want to go. I've been waiting for this opportunity. This is Coast to Coast AM.
@@ -1502,7 +1508,13 @@ You strapped it on.
 Yeah.
 
 [01:24:11] Art Bell:  
-You wound the cords around your forehead as he suggests. Yeah, yeah, yeah. And then, just as he talked about on the radio, you put the magnet basically in your belly button area and activated tremendous current through it, huh?
+You wound the cords around your forehead as he suggests.
+
+[01:24:14] Augie Nost:  
+Yeah, yeah, yeah, I did.
+
+[01:24:15] Art Bell:  
+And then, just as he talked about on the radio, you put the magnet basically in your belly button area and activated tremendous current through it, huh?
 
 [01:24:25] Augie Nost:  
 Yeah, the I remember the time coil got hot.

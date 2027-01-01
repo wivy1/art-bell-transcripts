@@ -1102,7 +1102,7 @@ I have no illusions that Bill Clinton ordered any of those deaths. I don't think
 And but you don't have any information specifically about who they are, right?
 
 [01:31:27] Joel Skousen:  
-Well, I have some suspicions. I mean, example, I have a high-level contact that was in the Reagan administration that talked about high-level dinner in the White House, and David Rockefeller was sitting next to Robert McNamara, and he was sitting with his chair back to back to these guys and heard their conversation. He was high placed personnel director, and he said he overheard Rockefeller talking to McNamara about an upcoming economic meeting. McNamara used to be Secretary of Defense, then he was now chairman of the World Bank, and David Rockefeller turned over and said, "Now listen, Bob, in that meeting, don't commit to anything more or less than what I told you to." So here was David Rockefeller giving orders to the chairman of the World Bank to stand to certain things according to how they had met privately, and that indicates power structure above any elected officials. And those are the kinds of-
+Well, I have some suspicions. I mean, for example, I have a high-level contact that was in the Reagan administration that talked about high-level dinner in the White House, and David Rockefeller was sitting next to Robert McNamara, and he was sitting with his chair back to back to these guys and heard their conversation. He was highly placed personnel director, and he said he overheard Rockefeller talking to McNamara about an upcoming economic meeting. McNamara used to be Secretary of Defense, then he was now chairman of the World Bank, and David Rockefeller turned over and said, "Now listen, Bob, in that meeting, don't commit to anything more or less than what I told you to." So here was David Rockefeller giving orders to the chairman of the World Bank to stand to certain things according to how they had met privately, and that indicates power structure above any elected officials. And those are the kinds of-
 
 [01:32:27] Art Bell:  
 Does it indicate that, or does it just indicate sort of a piece of advice offered up? I mean, how could you know which?
@@ -1204,10 +1204,10 @@ You can when you don't know all the facts, though. What I'm saying is, we don't 
 You know, straight out, Joel. I mean, there's a lot of people who are saying not a lot, but there are people who are saying very loudly the United States did 9/11 to itself, ordered it, or either aided it, or abetted it, or made it happen. And you've really made a lot of suggestions tonight and said a lot of things that kind of lead in that direction. And that's something you just can't be a little pregnant on because if we're being lied to, if there were explosives or some sort of melting mechanism at the base of those buildings that really brought them down, then that's a monstrous lie, and it leads directly to full pregnancy.
 
 [01:42:03] Joel Skousen:  
-Well, you know, technically, you can construct a scenario where the terrorists got access to that building. It's a very, very problematic scenario because of the level of security.
+Well, you know, technically, you can construct a scenario where the terrorists got access to that building. It's a very, very problematic scenario because of the level of security in the World Trade Center.
 
 [01:42:13] Art Bell:  
-You could, but why not say it if that's what you got? If that's what forensics said, why hide that?
+You could, but why not say it if that's what you got? If that's what forensics said, why hide that fact?
 
 [01:42:20] Joel Skousen:  
 That's right. The government should be making the statement. Instead, the government has literally refused to address the issue of the molten pools of metal, which is the biggest evidence that the airplanes didn't bring the building down.
