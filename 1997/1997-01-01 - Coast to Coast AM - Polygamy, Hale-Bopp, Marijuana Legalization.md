@@ -4111,7 +4111,7 @@ Yeah.
 I don't know. He obviously isn't forced to. He wouldn't be forced to resign. He might have to.
 
 [02:29:22] Art Bell:  
-No, he wouldn't be forced to resign. But the question is, would he issue a pardon for his own wife? And if he did, well, I guess you know it's his final term anyway, so that would matter. But I mean, it would be political suicide.
+No, he wouldn't be forced to resign. But the question is, would he issue a pardon for his own wife? And if he did, well, I guess you know it's his final term anyway, so that wouldn't matter. But I mean, it would be political suicide.
 
 [02:29:44] Caller 47 (David):  
 He'd be in a tough spot.

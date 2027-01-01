@@ -1814,7 +1814,7 @@ Of course,
 But being there, it's just you know, words and film don't do it. The immenseness of it, it's just indescribable.
 
 [02:05:09] Art Bell:  
-That's what everybody said who's been there. That the words just and television doesn't do it either, right? To understand, yeah, just like a nuclear attack. Well, actually, it was in the kiloton, so it wasn't sort of a nuclear attack. And just crawling over that debris, that must been like crawling over a, I don't know, a destroyed world, a moonscape, or something.
+That's what everybody said who's been there. That the words just and television doesn't do it either, right? To understand, yeah, just like a nuclear attack. Well, actually, it was in the kiloton, so it was a sort of a nuclear attack. And just crawling over that debris, that must been like crawling over a, I don't know, a destroyed world, a moonscape, or something.
 
 [02:05:33] Richard Picciotto:  
 Yeah, and what was really amazing, well, to me, is other than steel, twisted steel, and just concrete dust, there was nothing recognizable. You know, you had office buildings, you had rugs, furniture, chairs, computers,
