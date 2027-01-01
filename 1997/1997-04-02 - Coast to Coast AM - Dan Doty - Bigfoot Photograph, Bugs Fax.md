@@ -284,7 +284,7 @@ He just basically said, "Come on, we're going in."
 We're going in.
 
 [00:10:07] Dan Doty:  
-Right. And we maybe got 15 feet down the path into the woods, and he just turns completely pale on me. And I just go, "Hey, you know what's wrong?" He just said, "I don't know. I just got the feeling like I walked over my own grave." And before I could say anything, we heard things rushing around the bushes. I put mine to the left. He put his to the right. I didn't see anything. Next thing you know, I hear a screaming Jesus Christ. He's as big as a house, and I wasn't going to go. Well, let me examine this closely. We both darted back out real quick.
+Right. And we maybe got 15 feet down the path into the woods, and he just turns completely pale on me. And I just go, "Ace, you know, what's wrong?" He just said, "I don't know. I just got the feeling like I walked over my own grave." And before I could say anything, we heard things rushing around the bushes. I put mine to the left. He put his to the right. I didn't see anything. Next thing you know, I hear Ace screaming, "Jesus Christ, he's as big as a house!" And I wasn't going to go, "Well, let me examine this closely." We both darted back out real quick.
 
 [00:10:47] Art Bell:  
 So that was encounter number one, huh?
@@ -440,7 +440,7 @@ Yeah. And after that, nobody saw anything. Nobody heard anything.
 So in other words, they virtually paved over the Bigfoot's habitat.
 
 [00:14:32] Dan Doty:  
-Basically, yeah. If there's somewhere else in the area, they're not around where they used to be because it's just like somebody did what we were doing and decided to fix the problem.
+Basically, yeah. If they're somewhere else in the area, they're not around where they used to be because it's just like somebody knew what we were doing and decided to fix the problem.
 
 [00:14:44] Art Bell:  
 Well, you may have heard early in the program there was a lady who called from Arnold, Missouri.

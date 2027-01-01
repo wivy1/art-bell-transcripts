@@ -1187,7 +1187,7 @@ You know, thank God, and I needed help big time because this was-I felt like I w
 Gotcha.
 
 [01:38:47] Jonathan Reed:  
-And this sound, I thought, well, it was-it's-it's a-it's a kind of a harmonic sound. I first thought, well, somebody's got their radio on or something, but it was a low Eb harmonic, and I kind of you know walked a few feet up the path and couldn't see anything and then I got this really strange feeling, like this wasn't right. Everything in this site wasn't right. Ever since I had hit this thing, there was no sound of any animals, there was no sound of any wind. Nothing was the way it should have been.
+And this sound, I thought, well, it was-it's-it's a-it's a kind of a harmonic sound. I first thought, well, somebody's got their radio on or something, but it was a low ebb harmonic, and I kind of you know walked a few feet up the path and couldn't see anything and then I got this really strange feeling, like this wasn't right. Everything in this site wasn't right. Ever since I had hit this thing, there was no sound of any animals, there was no sound of any wind. Nothing was the way it should have been.
 
 [01:39:22] Art Bell:  
 The entire atmosphere was wrong.
