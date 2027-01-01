@@ -926,7 +926,13 @@ Yes.
 That's correct. Yes.
 
 [01:04:53] Caller 12:  
-Okay, that's thread one. Thread two goes back to the plane crash back in this summer. I remember Courtney and Major Dames had two completely opposite reasons.
+Okay, that's thread one. Thread two goes back to the plane crash back in this summer. I remember Courtney and Major Dames had two-
+
+[01:05:05] Art Bell:  
+Opposite results.
+
+[01:05:06] Caller 12:  
+Completely opposite reasons.
 
 [01:05:07] Art Bell:  
 Correct.
@@ -974,7 +980,13 @@ Well, no, I understand that.
 No, no, sir. He called me. So if he had some idea that he was being set up, then he didn't have to call me to go on the air.
 
 [01:06:19] Caller 12:  
-No, no. What I'm saying is, say he got something right back there with the plane crash. He's onto something. We don't. We don't. How would you discredit him? Come up with something.
+No, no. What I'm saying is, say he got something right back there with the plane crash. He's onto something.
+
+[01:06:26] Art Bell:  
+We don't- we don't know.
+
+[01:06:27] Caller 12:  
+How would you discredit him? Come up with something.
 
 [01:06:29] Art Bell:  
 Oh, I see where you're going. All right, I've got it. In other words, that's conspiracy theory. That is your tapestry. You believe that Courtney had it right about Flight 800, and because of that, somebody went into an act of discrit, disinfo campaign against him, culminating in what happened with Hale-Bopp. Well, that's as good as anybody else's theory, but quite a reach. West of the Rockies, you're on the air. Hi.

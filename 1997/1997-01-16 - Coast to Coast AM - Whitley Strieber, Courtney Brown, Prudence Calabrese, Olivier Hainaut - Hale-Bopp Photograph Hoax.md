@@ -566,7 +566,7 @@ That's exactly how I felt about it.
 With reference to journalistic things,
 
 [00:51:25] Courtney Brown:  
-Things journalistic. That's exactly how I felt about it. And by the way, I want to say that I gave permission without remembering very well what I said. But after you had played it, I was fine with it. I was glad to put it on. It was okay. I didn't say anything I wouldn't- I didn't say anything I was ashamed of.
+Things journalistic. That's exactly how I felt about it. And by the way, I want to say that I gave permission without remembering very well what I said. But after you had played it, I was fine with it. I was glad you put it on. It was okay. I didn't say anything I wouldn't- I didn't say anything I was ashamed of.
 
 [00:51:40] Art Bell:  
 All right. Well, let me say this. In journalism, Doctor, if a reporter sits down and writes a false story, a fraudulent story, they lose their careers, and rightly so. And the way I see this absolute fraudulent photograph is no different. In other words, whoever did this deserves to lose their career.
@@ -647,7 +647,7 @@ because the person left a paper trail. They used FedEx. There's- they sent film 
 Innocently?
 
 [00:53:40] Whitley Strieber:  
-No-
+How, how could they have done it innocently, Courtney?
 
 [00:53:40] Courtney Brown:  
 Now let me finish, let me finish.
@@ -875,10 +875,10 @@ None whatsoever.
 [01:01:04] Art Bell:  
 Yeah, if you've got records of that coming to you, then you can give his name and people, the press, myself, others, Whitley, everybody can go to him and say, "Excuse me, professor, where'd you get that?"
 
-I mean,
+I mean, the impression was obviously-
 
 [01:01:19] Courtney Brown:  
-The impression was obvious when both of you, both of you, this is apparently beat-up-Courtney night, and that's okay.
+Look, listen, listen, both of you, both of you. This is apparently beat-up-Courtney night, and that's okay.
 
 [01:01:24] Art Bell:  
 Oh no, no, no! This is
