@@ -1334,7 +1334,7 @@ Nothing. A lot of chest thumping on all sides, but no action. Keep in mind, if y
 Okay, and if infiltration of terrorists and insurgents continues from Iran. You don't think into Iraq. You don't think we'll make any moves.
 
 [02:08:22] Charles R. Smith:  
-The reverse is already in the case for the Iranians, and we've even seen some protests just recently. The Iranians are on a short fuse internally, and the ruling mullahs know that because of the way that they've treated their economy. They're going to be going from an oil exporting nation to an oil importing nation, probably in the next four to five years.
+The reverse is already in the case for the Iranians, and we've even seen some protests just recently. The Iranians are on a short fuse internally, and the ruling mullahs know that. Because of the way that they've treated their economy, they're going to be going from an oil exporting nation to an oil importing nation, probably in the next four to five years.
 
 [02:08:47] Art Bell:  
 Yeah, I heard the price of oil just went up by 25% or something. Jeff in St. Louis, you are on with Charles.

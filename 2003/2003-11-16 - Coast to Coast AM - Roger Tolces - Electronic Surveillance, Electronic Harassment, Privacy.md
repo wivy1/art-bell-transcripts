@@ -1210,7 +1210,7 @@ And well, you of course have heard of HAARP, right?
 Of course,
 
 [01:23:01] Art Bell:  
-Huh. HAARP is said to have at a larger scale, Roger, similar characteristics. Possibly, they don't talk a lot about this aspect of it, but those who have studied HAARP believe that it could be used to confuse entire armies on the battlefield at a great distance.
+Huh. HAARP is said to have at a larger scale, Roger, similar characteristics, possibly. They don't talk a lot about this aspect of it, but those who have studied HAARP believe that it could be used to confuse entire armies on the battlefield at a great distance.
 
 [01:23:19] Roger Tolces:  
 Well, you know, if you go into this electronic harassment section on my website, maybe people should look at it while we're talking. It's you know `bugsweeps.com`. If you go to the front page, there's a vibrating box that says electronic harassment, and if you click on that,
