@@ -230,7 +230,7 @@ I was looking at him from the side.
 Was it fairly dark out?
 
 [00:12:16] Witness X:  
-The light shining through the window there put some light on the onto him and under my woodpile. There, it was nighttime. It was three thirty in the morning around there.
+The light shining through the window there put some light on the onto him and onto my woodpile. There, it was nighttime. It was three thirty in the morning around there.
 
 [00:12:29] Art Bell:  
 Did this creature make any? Did it startle when it realized you were looking at it, or-
@@ -272,10 +272,10 @@ I have two dogs, Art.
 Did you notice?
 
 [00:13:29] Witness X:  
-And they were laying there on the floor asleep.
+And they were laying there on the floor asleep. Now previous to this-
 
 [00:13:32] Art Bell:  
-Now previous to this, oh that's great for guard dog, huh?
+Oh that's great for guard dog, huh?
 
 [00:13:36] Witness X:  
 They lay by the wood stove, you know, and and previous to this three nights, three times the dogs, the one that don't bark and its hair stood up and it was pacing around, and the other one it barks and it got really ferocious and he'll do that when a skunk comes around, but he was worse, you know. I thought he was going to jump through the window, and I made him lay down and I'd go outside and look and I couldn't smell a skunk and I didn't see anything.
@@ -632,7 +632,13 @@ He walked into town. He's a public official.
 Okay.
 
 [00:40:04] Peter Davenport:  
-And I explained to him I was trying to reach our witness, and he knew him well, and said he could help, and was very helpful, in fact. But we talked about the witness, and he said the official reported to me this afternoon that he knew the moment he laid eyes on the witness yesterday morning after the incident that there was something wrong with him, something wrong in the sense that he had experienced a shock, trauma. Just looked different.
+And I explained to him I was trying to reach our witness, and he knew him well, and said he could help, and was very helpful, in fact. But we talked about the witness, and he said the official reported to me this afternoon that he knew the moment he laid eyes on the witness yesterday morning after the incident that there was something wrong with him, something wrong in the sense that he had experienced a shock.
+
+[00:40:30] Art Bell:  
+Trauma.
+
+[00:40:30] Peter Davenport:  
+Just looked different.
 
 [00:40:32] Art Bell:  
 Trauma.

@@ -688,7 +688,7 @@ Did they drift off separately?
 No, all together.
 
 [00:48:53] Unknown Speaker 2 (recording):  
-All together, they stayed in formation.
+All together, they stayed in formation?
 
 [00:48:54] Unknown Speaker 1 (recording):  
 Yeah, it looked like flares. You could actually see little pieces falling off. Actually, it looked like to me like a balloon or something with a flare on the bottom. But I never seen stayed in straight line.
