@@ -605,7 +605,13 @@ When I, I'm, I've spent my lifetime reading people's vibes. Okay.
 Yes.
 
 [00:41:48] Patch Adams:  
-And I am assured from watching him, the little I've seen on TV, this man is clearly without one iota of compassion. That he probably, I'm certainly couldn't spell the word, but as far as actually knowing what it means and having it, he doesn't have it, and well he dangerous
+And I am assured from watching him, the little I've seen on TV, this man is clearly without one iota of compassion. That he probably, I'm certainly couldn't spell the word, but as far as actually knowing what it means and having it, he doesn't have it, and-
+
+[00:42:11] Art Bell:  
+Well, he-
+
+[00:42:11] Patch Adams:  
+That's dangerous.
 
 [00:42:12] Art Bell:  
 He knows about oil.
@@ -3422,7 +3428,7 @@ Pool hall.
 Yeah, and I thought, well, you know, what kind of person would be locked in there if it was just a young person? The parents would miss it after a week or two, three weeks. They said this person was down there and abused and all this stuff, and just a rumor never really got in the media or anything. And then I connected it to the person that I had found. I say this like four years ago. Well, what kind of person lives like that?
 
 [03:17:06] Art Bell:  
-No, things like that do happen. Thank you, they do happen. And you have to wonder in modern America how somebody, a young person, would not be misreported, and sometimes they are, and still they are enslaved and abused and killed, and those things do go on. West of the Rockies, you are on the air. Good morning.
+No, things like that do happen. Thank you, they do happen. And you have to wonder in modern America how somebody, a young person, would not be missed or reported, and sometimes they are, and still they are enslaved and abused and killed, and those things do go on. West of the Rockies, you are on the air. Good morning.
 
 [03:17:31] Caller 32:  
 Good morning, Art.

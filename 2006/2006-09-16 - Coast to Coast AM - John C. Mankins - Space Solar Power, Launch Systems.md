@@ -800,7 +800,7 @@ You can drive at 2,000 rpm virtually forever. Well, similarly with rockets, as l
 All right. Well, is there a way of converting that economically to understand how much difference it would make if you had a large model of what you're talking about?
 
 [01:34:47] John C. Mankins:  
-Yeah. It's there were some nice studies done a number of years ago with existing rocket engines, just to give you a feeling. If you can improve the operational margin by say 10, so let's suppose you had margin of 5. So you're operating it at 95% of your redline. If you can improve that from 95 down to 85, so you increase your margin from 5% to 15%.
+Yeah. It's there were some nice studies done a number of years ago with existing rocket engines, just to give you a feeling. If you can improve the operational margin by say 10%, so let's suppose you had margin of 5%. So you're operating it at 95% of your redline. If you can improve that from 95 down to 85, so you increase your margin from 5% to 15%.
 
 [01:35:14] Art Bell:  
 Right?

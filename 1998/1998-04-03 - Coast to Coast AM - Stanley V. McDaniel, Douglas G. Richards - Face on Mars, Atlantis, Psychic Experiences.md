@@ -32,10 +32,10 @@ Yes, sir.
 And then that would be followed by a period of time, which could amount to weeks or even a few months, of analyzing the image, enhancing, and so on, until we've determined whether or not certain features exist that that might tilt the balance one way or the other.
 
 [00:03:39] Art Bell:  
-Would you like to venture a guess as to what would be the most likely?
+Would you like to venture a guess?
 
-[00:03:43] Stanley V. McDaniel:  
-I don't think they'll miss it because I think they're very motivated to get it, and they have three solid tries. Each time they try, they'll be refining the navigation, which at the beginning, by the way, is uncertain. They have to keep making checks to narrow that down.
+[00:03:41] Stanley V. McDaniel:  
+As to what would be the most likely? I don't think they'll miss it because I think they're very motivated to get it, and they have three solid tries. Each time they try, they'll be refining the navigation, which at the beginning, by the way, is uncertain. They have to keep making checks to narrow that down.
 
 [00:04:04] Art Bell:  
 So they're really serious about this. They really want that face.

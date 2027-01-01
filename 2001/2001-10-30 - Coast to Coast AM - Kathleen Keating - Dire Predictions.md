@@ -1892,7 +1892,7 @@ I'm sure. I'm sure he could.
 I'm sure he would.
 
 [01:33:52] Art Bell:  
-The healing frequencies are always open, but I've not had it yet. Have you ever had God talk directly to you?
+The hailing frequencies are always open, but I've not had it yet. Have you ever had God talk directly to you?
 
 [01:34:00] Kathleen Keating:  
 I can't say that I have. I can say that I feel that he talks to me. That I feel guided with the Bible code. It's almost as though there's a partnership there, and he has it with everybody. But a lot of people do hear from him now, and it's going to become more prevalent. Of course, you're also going to have more prevalence with the dark side trying to communicate. But he's there. He's waiting for us to say, okay, we can't do this. We can't face nuclear disasters without you. Just like we did when we all started using God in our vocabulary again after 9/11, and we did. I mean, it's remarkable. And then, of course, the fight comes with certain school districts that we can't have the Pledge of Allegiance. We can't have.
@@ -2279,7 +2279,7 @@ Good morning.
 Good morning.
 
 [01:51:05] Caller 19:  
-Yes, I'm calling to say that I think that this Bible code he's talking about is a lot of bunk.
+Yes, I'm calling to say that I think that this Bible code she's talking about is a lot of bunk.
 
 [01:51:13] Art Bell:  
 A lot of bunk.

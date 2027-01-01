@@ -1498,7 +1498,7 @@ Hi, Art. This is Eric from Potomac, listening on TNT, the nation's capital.
 Yes, WTNT.
 
 [01:12:25] Caller 21 (Eric):  
-And I think we should go ahead and diplomatically recognize Afghanistan as a new Palestinian state. Install Arafat. Let him go in there and build a talent band.
+And I think we should go ahead and diplomatically recognize Afghanistan as a new Palestinian state. Install Arafat. Let him go in there and deal with Taliban.
 
 [01:12:39] Art Bell:  
 In some ways, what you are suggesting is not so outrageous. After all, the Palestinians need a state. That's a state that, some ways, away, which the Israelis would like. The Taliban's probably their days are just about numbered anyway. Plus, on top of all that, they claim they want a homeland for the Palestinians. So why not there?
@@ -1906,19 +1906,13 @@ About an hour, yeah. Now you know how the government has is rumored to have airc
 Oh yes, I'm sure they do. Yes.
 
 [01:31:56] Caller 26 (James):  
-Well, it's a rumor.
-
-[01:31:57] Art Bell:  
-Oh, it's theoretically
-
-[01:31:59] Caller 26 (James):  
-Impossible.
+Well, it's a rumor. So this isn't theoretically impossible, what I'm going to say here.
 
 [01:31:59] Art Bell:  
-It's a safe bet,
+It's a safe bet, actually.
 
-[01:32:02] Caller 26 (James):  
-Actually. I'm just giving a kind of background for I'm going to say here.
+[01:32:03] Caller 26 (James):  
+I'm just giving a kind of background for I'm going to say here.
 
 [01:32:06] Art Bell:  
 Okay. Okay.

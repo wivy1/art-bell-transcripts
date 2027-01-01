@@ -443,10 +443,10 @@ And they shouldn't be picked on because I think that they're sincere.
 They are,
 
 [00:32:12] Lloyd Stewart Carpenter:  
-And I think that - and something like this scares the hell out of them.
+And I think that what happens is -
 
-[00:32:14] Art Bell:  
-It scares the hell out of them. Not you, because you're going to the great reward, and you firmly believe that, and that's your faith, and you're comfortable.
+[00:32:13] Art Bell:  
+And something like this scares the hell out of them. It scares the hell out of them. Not you, because you're going to the great reward, and you firmly believe that, and that's your faith, and you're comfortable.
 
 [00:32:24] Lloyd Stewart Carpenter:  
 Yeah.
@@ -710,10 +710,10 @@ That's the real test question, isn't it?
 Yeah, it is.
 
 [00:51:22] Art Bell:  
-And I actually, and people will be some will be appalled, but I think if I were the president and I was looking at this threat to the country that I had sworn to protect, I would do
+And I actually, and people will be some will be appalled, but I think if I were the president and I was looking at this threat to the country that I had sworn to protect, I -
 
 [00:51:37] Kevin Mitnick:  
-Whatever you could to protect it.
+You would do whatever you could to protect it.
 
 [00:51:38] Art Bell:  
 I think I'd sign it. Yeah, I do. I really do. We really are in a war, and I don't know of any other way around it. Honestly, I don't, and I understand that it trumps on the Constitution, but I don't know. I think what I think the war trumps it.

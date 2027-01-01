@@ -1711,7 +1711,7 @@ Well, one of them was about a water source. Our water supply is going to be cont
 What do you think would happen if a third of the world's water became contaminated?
 
 [01:57:31] Caller 13:  
-Oh, as I said, a third of the world's water could become contaminated. All life would die.
+Oh, as I said, a third of the world's water became contaminated, all life would die.
 
 [01:57:38] Art Bell:  
 And the other warning. And the other warning, sir.

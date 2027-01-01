@@ -482,7 +482,13 @@ While you have two factors governing the dynamics of the universe from the creat
 Right.
 
 [00:52:25] Hugh Ross:  
-And so gravity acts as a brake on the expansion of the universe. But what that article is referring to is a discovery made by 31 astronomers. They published their results last June, to the effect that there is a property of the space fabric of the universe. It's something that Einstein hypothesized decades ago, that the space fabric has within it energy to sustain self stretching of that space fabric. And what's unusual about this space energy is that the larger the space fabric of the universe becomes, the more energy it gains to sustain that self stretching. So what this means is that when the universe is much younger when it's smaller in size. Gravity will be the dominant aspect governing the dynamics of the universe. The second factor that they call the cosmological constant at that time would be quite weak because the smaller the universe is, the weaker that it expresses that self-stretching. But as the universe gets bigger and bigger, the effect of gravity becomes weaker and weaker because the different mass of bodies in the universe get farther and farther apart. But as the space fabric stretches more and more, it gains more and more energy to continue that self-stretching.
+And so gravity acts as a brake on the expansion of the universe. But what that article is referring to is a discovery made by 31 astronomers. They published their results last June, to the effect that there is a property of the space fabric of the universe. It's something that Einstein hypothesized decades ago, that the space fabric has within it energy to sustain self stretching of that space fabric. And what's unusual about this space energy is that the larger the space fabric of the universe becomes, the more energy it gains to sustain that self stretching. So what this means is that when the universe is much younger when it's smaller in size. Gravity will be the dominant aspect governing the dynamics of the universe. The second factor that they call the cosmological constant at that time would be quite weak because the smaller the universe is, the weaker that it expresses that self-stretching. But as the universe gets bigger and bigger, the effect of gravity becomes weaker and weaker because the different massive bodies in the universe-
+
+[00:53:44] Art Bell:  
+Are further apart.
+
+[00:53:45] Hugh Ross:  
+Get farther and farther apart. But as the space fabric stretches more and more, it gains more and more energy to continue that self-stretching.
 
 [00:53:55] Art Bell:  
 Well, that's one very logical explanation. The other, by these particular scientists is going on with the article, looking for a way out of this perplexity. Several cosmologists are now suggesting that the cosmic acceleration may be an effect from some other universe. Is that an equally plausible explanation?
@@ -1407,7 +1413,7 @@ Upstate New York.
 Definitely east.
 
 [02:31:15] Caller 9:  
-I got a few questions, but I'll try to stick to just a couple. I didn't get to hear the whole show, so I hope I'm not repeating any questions. I was wondering, do you go by the King James Version of the Bible or a different one?
+I got a few questions, but I'll try to stick to just a couple. I didn't get to hear the whole show, so I hope I'm not repeating any questions. I was wondering, did your guests go by the King James Version of the Bible or a different one?
 
 [02:31:34] Art Bell:  
 I don't think we've talked about that yet.

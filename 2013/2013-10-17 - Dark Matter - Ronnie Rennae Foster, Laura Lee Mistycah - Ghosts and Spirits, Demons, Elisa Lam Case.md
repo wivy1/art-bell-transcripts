@@ -184,7 +184,13 @@ Wow.
 Yeah.
 
 [00:24:12] Art Bell:  
-All right. Let me ask you about this part of it. Okay. So you're saying somebody in the hotel is what you suspect. But if you look at her behavior, she was obviously. Well, remember now they did an autopsy. No drugs or alcohol involved. None of that. And when you look at her, she appeared to be. I you know I hate to use the word possessed, but she was certainly. She definitely not acting normally, right?
+All right. Let me ask you about this part of it. Okay. So you're saying somebody in the hotel is what you suspect. But if you look at her behavior, she was obviously. Well, remember now they did an autopsy. No drugs or alcohol involved. None of that. And when you look at her, she appeared to be. I you know I hate to use the word possessed, but she was certainly-
+
+[00:24:38] Ronnie Rennae Foster:  
+Manipulated.
+
+[00:24:40] Art Bell:  
+She definitely not acting normally, right?
 
 [00:24:42] Ronnie Rennae Foster:  
 Yeah. We call it was she was manipulated. She was scared to death. You could see the fear.
@@ -340,7 +346,7 @@ Exactly.
 I think I've got it.
 
 [00:32:13] Ronnie Rennae Foster:  
-Yeah. And so what happens is they cross over, and we say cross over because there's a tunnel. There's a tunnel that forms when every single person, you know, makes their transition. And if they have that good life and they have good, they don't have any real unresolved issues. They've got love and compassion or peace. You know, if they're around in that, then they see that tunnel home, and they can have escorts. It could be the angels. It could be their loved ones that come to get them. It could be their paths, and it takes them to quote unquote the other side. Now, if a person dies with a lot of pain, extreme fear, in shock, in guilt, a lot of anger, a lot of resentment, unresolved issues-all that stuff, that lower vibrational stuff-they don't get to see the tunnel home, even though it's there. They're in so much fear that they just don't get to see it, and they get trapped between the worlds. Dannion calls it the blue-gray place. We just call it stuck between the worlds. And they become ghosts.
+Yeah. And so what happens is they cross over, and we say cross over because there's a tunnel. There's a tunnel that forms when every single person, you know, makes their transition. And if they have that good life and they have good, they don't have any real unresolved issues. They've got love and compassion or peace. You know, if they're around in that, then they see that tunnel home, and they can have escorts. It could be the angels. It could be their loved ones that come to get them. It could be their pets, and it takes them to quote unquote the other side. Now, if a person dies with a lot of pain, extreme fear, in shock, in guilt, a lot of anger, a lot of resentment, unresolved issues-all that stuff, that lower vibrational stuff-they don't get to see the tunnel home, even though it's there. They're in so much fear that they just don't get to see it, and they get trapped between the worlds. Dannion calls it the blue-gray place. We just call it stuck between the worlds. And they become ghosts.
 
 [00:33:24] Art Bell:  
 Well, all right, but they're not exactly stuck between the worlds in the sense that they're apparently still here on Earth, even if we can't see them.

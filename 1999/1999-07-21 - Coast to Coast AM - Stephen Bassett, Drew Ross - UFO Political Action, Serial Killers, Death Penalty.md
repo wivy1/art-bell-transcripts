@@ -425,7 +425,7 @@ Right, the parole board, or if they think that the psychiatrist or psychologist 
 Well, were you the psychiatrist that would sit down with these murderers at times and trying to determine if, in fact, they were truly repentant in some way, felt differently about everything, or masking it all so they can get out there and kill again?
 
 [00:52:48] Drew Ross:  
-Yeah, I was. I did both treatment and evaluation, and the evaluations were a whole array of evaluations, including evaluations for the insanity defense and evaluations related to sentencing, and also those that were related to whether someone who had been acquitted by reason of insanity and had been put in a secure hospital whether they were ready to be released to a lesser care setting. So the answer, simple answer to question is yes. I was a psychiatrist sitting with a person trying to make a report so that the court could make that decision.
+Yeah, I was. I did both treatment and evaluation, and the evaluations were a whole array of evaluations, including evaluations for the insanity defense and evaluations related to sentencing, and also those that were related to whether someone who had been acquitted by reason of insanity and had been put in a secure hospital whether they were ready to be released to a less secure setting. So the answer, simple answer to question is yes. I was a psychiatrist sitting with a person trying to make a report so that the court could make that decision.
 
 [00:53:29] Art Bell:  
 That is a responsibility that would keep even a professional up very late at night sometimes, I would imagine.

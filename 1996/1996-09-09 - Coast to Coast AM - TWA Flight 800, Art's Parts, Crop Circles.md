@@ -2475,10 +2475,10 @@ Yes.
 What do you think about that? Do you think there should be some kind of investigation, or do you think it's just conspiracy nonsense? The reason I ask.
 
 [02:10:52] Art Bell:  
-No, it's not all nonsense, but I think it's not what the conspiracy nonsense people think it is either. So you know, there's a germ of truth to it, certainly. But is the government massively dealing drugs?
+No, it's not all nonsense, but I think it's not what the conspiracy nonsense people think it is either. So you know, there's a germ of truth to it, certainly. But is the government massively dealing drugs? No.
 
-[02:11:03] Caller 28 (David):  
-No. I'm not so sure because Freeway Rick. I mean, I knew the guy.
+[02:11:05] Caller 28 (David):  
+I'm not so sure because Freeway Rick. I mean, I knew the guy.
 
 [02:11:09] Art Bell:  
 Who?
@@ -2514,7 +2514,7 @@ And he was in there saying that he dealt directly with intelligence agencies and
 Why would he ship drugs to the contras?
 
 [02:12:21] Caller 28 (David):  
-I I don't remember what I said about five years ago.
+I I don't remember what was said. It was about five years ago, but he said some-
 
 [02:12:25] Art Bell:  
 Well, you obviously don't, because there would be no reason. I appreciate you calling, sir, but there would be no reason to ship drugs to the contras. The contras are down. We're down in Nicaragua. The story, so that you have it straight, is that the guns were taken down to the contras, and then the drugs came back up. That's what people are saying, and that there, you know, certainly there was something to it. Certainly there have been various sting operations, even some dirty dealing, and no doubt some drug dealing. But as a general policy, I do not believe the U.S. government is pumping, as a matter of policy, all the drugs it can into America. No, I don't believe that. I never have bought into that. Here's another one, same category, Art. What do you know about U.S. Marines? 30,000 of them in Australia collecting weapons from the civilians. Heard about it on another talk show the other day. They didn't go into detail. Jerry in Ventura. Answer is nothing. It's baloney. There is a big gun controversy going on now in Australia. But where do these groups get this crap about Americans going down there and collect guns from Australians? That's bull, absolute, unmitigated bull. And there's just a lot of this kind of stuff floating around, and the people responsible for it ought to be hogtied, as far as I'm concerned, because they make such wild allegations that the people have become numb to what really is going on and what should be looked at. 30,000 Marines collecting guns from God. First-time caller line, you're on the air. Hello.
@@ -2880,10 +2880,16 @@ When that baby was cut out of that mother's womb, Gingrich said. "That's the tha
 The Democrats have had an attack out on Gingrich since day one. Who are you kidding?
 
 [02:24:12] Caller 32 (Socialist from Kansas City):  
-Gingrich deserves an attack. He's the lowest of the low, and he represents look. Clinton's the only thing saving us from these Republicans. Saving us?
+Gingrich deserves an attack. He's the lowest of the low, and he represents-
 
-[02:24:22] Art Bell:  
-Oh, please.
+[02:24:17] Art Bell:  
+Look, look.
+
+[02:24:18] Caller 32 (Socialist from Kansas City):  
+Clinton's the only thing saving us from these Republicans.
+
+[02:24:21] Art Bell:  
+Saving us? Oh, please.
 
 [02:24:24] Caller 32 (Socialist from Kansas City):  
 You know it's a truth. People aren't going to elect Dole just because they know somebody's got to protect us from Gingrich and those right-wing nuts. Oh my God. What I say is not true.

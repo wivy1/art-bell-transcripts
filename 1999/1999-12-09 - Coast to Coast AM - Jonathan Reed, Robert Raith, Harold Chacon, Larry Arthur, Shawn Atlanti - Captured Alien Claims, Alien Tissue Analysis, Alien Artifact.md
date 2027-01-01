@@ -1966,7 +1966,7 @@ Maybe I can hide it and semi-preserve it and bring somebody back here. And I was
 Were you thinking you might be charged with a crime?
 
 [02:26:03] Jonathan Reed:  
-That went through my mind during the hours of being sick at the site. I thought, you know, that I had maybe killed something that was maybe somebody's test, maybe somebody's experiment. My mind went in all directions, searching for some kind of logic, which I could find none.
+That went through my mind during the hours of being sick at the site. I thought, you know, that I had maybe killed something that was maybe somebody's pet, maybe somebody's experiment. My mind went in all directions, searching for some kind of logic, which I could find none.
 
 [02:26:24] Robert Raith:  
 You can imagine, Art, what happens to a person's mind when some event like this occurs.

@@ -1894,7 +1894,7 @@ Well, are you asking me?
 Yeah, I am.
 
 [01:32:07] Lia Marie Danks:  
-I'm not a financial expert, so don't take my word for it. But you know, gold usually goes opposite the stock market, and if up, the gold is down. So right now it's reasonably priced. But I think if we do have financial difficulties, to put it mildly, that of course gold will increase in value because it's always carried the value of money through hard times.
+I'm not a financial expert, so don't take my word for it. But you know, gold usually goes opposite the stock market, and it's up, the gold is down. So right now it's reasonably priced. But I think if we do have financial difficulties, to put it mildly, that of course gold will increase in value because it's always carried the value of money through hard times.
 
 [01:32:30] Art Bell:  
 Ever since there has been gold,

@@ -1277,10 +1277,10 @@ Yeah.
 You know.
 
 [00:55:25] Art Bell:  
-Yeah. Yeah. Everybody.
+Yeah. Yeah. Everybody was getting like that.
 
 [00:55:26] Leland Gregory:  
-Yeah. And I. He said. He said. I'm sorry. I'm just driving.
+Yeah. And I. He said. He said, "I'm sorry. I'm just driving."
 
 [00:55:30] Art Bell:  
 Yeah.

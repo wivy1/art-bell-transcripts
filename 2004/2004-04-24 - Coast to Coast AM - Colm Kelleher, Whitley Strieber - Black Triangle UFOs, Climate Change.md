@@ -676,7 +676,7 @@ Well, we're- yeah, we are an investigative organization. We're not a reporting c
 Right?
 
 [01:33:02] Colm Kelleher:  
-So, I mean, there's a fundamental difference between being a reporting center and an investigative. If we maintained at a very early stage that it was necessary to have sufficient scientific evidence before publishing, and many many many cases that we get, I would say the vast majority of cases do not meet that requirement. So, yes, I'm aware that we've been accused of hiding data and that kind of thing. But if we get any investigative results that meet the criterion of being substantiated in any way, we do publish them on our website.
+So, I mean, there's a fundamental difference between being a reporting center and an investigative. If- We maintained at a very early stage that it was necessary to have sufficient scientific evidence before publishing, and many many many cases that we get, I would say the vast majority of cases do not meet that requirement. So, yes, I'm aware that we've been accused of hiding data and that kind of thing. But if we get any investigative results that meet the criterion of being substantiated in any way, we do publish them on our website.
 
 [01:33:52] Art Bell:  
 Okay.

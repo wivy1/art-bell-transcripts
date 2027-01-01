@@ -1937,7 +1937,7 @@ Yeah, I do. I guarantee. I know what it says.
 What if it doesn't come out the way you want it to come out, though?
 
 [01:44:43] Caller 20 (Jerry):  
-Well, then we might as well burn the Constitution. I mean, that's the end of the line because once that Constitution is, you know,
+Well, then we might as well burn the Constitution. I mean, that's the end of the line because once that Constitution is, you know, adulterated.
 
 [01:44:51] Art Bell:  
 Well, I'll tell you, sir. I interviewed. Thank you very much for the call. I interviewed Judge Bork, somebody I respect, very conservative jurist. It was his view the Second Amendment is a states' rights issue. Now you think about that a little bit. A states' rights issue. In other words, states could say, "Uh-uh, no guns, not here."
@@ -3941,8 +3941,8 @@ So you made our point.
 [03:05:34] Caller 51 (Charlie):  
 I'm simply saying that that's not the primary issue here.
 
-[03:05:38] Caller 50 (Doctor Democrat):  
-The primary issue.
+[03:05:37] Caller 50 (Doctor Democrat):  
+Well, what's the primary issue?
 
 [03:05:38] Caller 51 (Charlie):  
 The primary issue is to finally draw a line, saying there's some weapons that certain people should not have. I think that we have to start drawing that line.

@@ -652,7 +652,7 @@ I know. I mean, I just, you know, the guy called me. Did you happen to hear the 
 No.
 
 [00:51:45] Art Bell:  
-Oh, you didn't hear the call. Okay, the guy called and said, "Art, you're not going to believe this. You know, I know you're going doing Ghost to Ghost tomorrow night, and I must be honest with you. I really didn't believe it. I mean, an evil entity between the two Democrat candidates in a debate-something that could be seen live on TV. I didn't believe it.
+Oh, you didn't hear the call. Okay, the guy called and said, "Art, you're not going to believe this. You know, I know you're going doing Ghost to Ghost tomorrow night." And I must be honest with you. I really didn't believe it. I mean, an evil entity between the two Democrat candidates in a debate-something that could be seen live on TV. I didn't believe it.
 
 [00:52:06] Caller 5 (George):  
 But none of the networks reported this, right?

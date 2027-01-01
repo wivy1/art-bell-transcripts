@@ -434,7 +434,13 @@ Oh, I'm not either.
 But I got on the other side of the coin a couple of years ago, and I say this now lightly, but it was a nightmare in my life. I will never, never do this again. I decided to take a shot at the elections, and of course it was President Bush and I was Gore and Bush, and they're running for office. And I went on a daytime show, controversial, but he's been very, very good to me. And that's Howard Stern, and I went on with a statement, and I didn't reveal it. We put it in a safe on the air with a check for a substantial amount of money. If I failed, now Stern, for rightly said, Kreskin, that's only a fifty-fifty shot. And I said, well, that's why I'm putting the money behind it. Now let me tell you the background. What nobody knew was the detective Otto, who came on with me. I did not know he was from a city in New Jersey. He had quietly read the prediction. He knew it. So the idea this was some magical trick, or as Stern and I agreed to play with it. Said, "Well, maybe there's two compartments in the safe and all this jazz." Furthermore, I had sent copies of the prediction to five people, two writers, a very famous psychiatrist, the president, one of the president of Gett newspaper, all who told, "Don't open it until the day." We were waiting, and Art, forgive me, but I do have fun. We were waiting for some skeptics to come out of the rapture and say, "Well, this is some gimmick," because I could not sue them for money, but they would have been in trouble. Now, New Year, election eve, I come back from a show in Pennsylvania. It was a corporate affair, and I'm needless to say glued to the TV set. And if you remember that evening, it finally was decided that President Bush had won. I called 32 or 22 people. I said, "Oh, don't worry, my attorney, who said you're insane, putting this money at my account. I said it's safe. Then, Art, I went through 38 of the most harrowing days of my life.
 
 [00:31:38] Art Bell:  
-We all did. But I had the body. It seemed like the most harrowing thing of the time.
+We all did.
+
+[00:31:40] The Amazing Kreskin:  
+But I had this money!
+
+[00:31:41] Art Bell:  
+Seemed like the most harrowing thing at the time.
 
 [00:31:42] The Amazing Kreskin:  
 Finally, finally, what a cape! By the way, during that October, I was performing three shows a night at Busch Gardens, and I talked to hundreds and hundreds of people from Florida. And I'm still convinced that had the count been more accurate and thorough, that I would have been wrong, and that Gore would have won. Well, that's only history now; it's gone. So finally, when it was all over, and Stern opened the safe, and I had predicted Bush, but I also said, with the disclaimer that this does not involve the money, I also said that Bush would carry 31 states, and if I was wrong, it would be by one. And he carried 30 states. But, Art, hear this: never again will I get involved in a political thing like this. Why? Because look at the nightmare of 38 days. No more.
@@ -3122,7 +3128,13 @@ So how would you get a girl out?
 You strike hard, you strike fast, and you strike at night.
 
 [02:23:46] Art Bell:  
-Hard, fast, and at night, and you just take out whoever's in your way to get everybody to get to her, and that's it. You take it out, take out everybody in the path,
+Hard, fast, and at night, and you just take out whoever's in your way to get to-
+
+[02:23:50] Gabriel:  
+Everybody.
+
+[02:23:52] Art Bell:  
+To get to her, and that's it. You take it out, take out everybody in the path,
 
 [02:23:57] Gabriel:  
 Everybody that you can. I mean, there's no reason to leave somebody behind if you can't, but you can't take everybody. It's just, it's an impossibility. I wish I could. I mean,

@@ -2611,7 +2611,7 @@ Who do I go to? How do you mean by that question?
 Well, I mean, who do you go to? You've got. You just said I've got documents and proof and all this.
 
 [02:17:37] Caller 33:  
-Department of Justice was the first department of interest that even half listened to me, but they say they get so many calls concerning terrorists. I also called the SEC on tap phones. My servers have been hacked. My email has been taken out. That's where FCC came in. Also,
+Department of Justice was the first department of interest that even half listened to me, but they say they get so many calls concerning terrorists. I also called the FCC on tap phones. My servers have been hacked. My email has been taken out. That's where FCC came in. Also,
 
 [02:18:02] Art Bell:  
 All right. So you think the government is basically invading your entire life?
@@ -3307,7 +3307,7 @@ I'm convinced of it. I think it's inevitable.
 It's hard to. I mean, how could the United States allow Saddam to get back in any position of power ever again? How could we?
 
 [02:43:54] Caller 43:  
-Well, it wouldn't be a malice on our part. I mean, I've been watching him on TV. The man is brilliant strategically. I mean, he's, "Well, I'm the president of Iraq. Who are you?" He, you know, he's practically running the proceedings, and I really think it's going to be a travesty, quote unquote, of justice, and before anything can be resolved, there's one behind the coup, and he's going to regain power.
+Well, it wouldn't be a malice on our part. I mean, I've been watching him on TV. The man is brilliant strategically. I mean, he's, "Well, I'm the president of Iraq. Who are you?" He, you know, he's practically running the proceedings, and I really think it's going to be a travesty, quote unquote, of justice, and before anything can be resolved, there's going to be a coup, and he's going to regain power.
 
 [02:44:23] Art Bell:  
 Well,

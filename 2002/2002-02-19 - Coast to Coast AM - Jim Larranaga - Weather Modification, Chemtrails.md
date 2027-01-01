@@ -1345,13 +1345,19 @@ So the same way that they're holding information about Mars from us, they held t
 Yeah, sure.
 
 [01:52:03] Caller 9 (Brad):  
-About the hole in the ozone over Antarctica is like the largest active volcano in the world, Mount Erebus, is there, and so they never tell you about that and spewing sulfur up there all the time, which could really help in making a big hole in the ozone. And then in 1958, that was the U.S. geophysical year, and in the in 1958 they shot about 10 nukes up into the atmosphere and up as high as the Van Allen belt too, I think, and you can get that information, and it shows that they were experimenting with the Van Allen belt, and they may have caused it to be become belts by nuking it at various altitudes, and one last thing, they've never really told us the climatic effects of nuclear testing in the atmosphere,
+About the hole in the ozone over Antarctica is like the largest active volcano in the world, Mount Erebus, is there, and so they never tell you about that and spewing sulfur up there all the time, which could really help in making a big hole in the ozone. And then in 1958, that was the U.S. geophysical year, and in the in 1958 they shot about 10 nukes up into the atmosphere and up as high as the Van Allen belt too, I think, and you can get that information, and it shows that they were experimenting with the Van Allen belt, and they may have caused it to be become belts by nuking it at various altitudes, and one last thing -
 
-[01:52:57] Art Bell:  
-And as you point out, in space there was a short period where they were blowing them up. They were just going wild back left and right,
+[01:52:49] Art Bell:  
+They've never really told us the climatic effects of nuclear testing in the atmosphere, and as you point out, in space. There was a short period where they were blowing them up.
 
-[01:53:03] Caller 9 (Brad):  
-Yeah, yeah, and the last thing is the Tesla technology, which was it may have had to do with HAARP, but the main thing that I've been researching was the Schumann cavity, which I don't know if you know about that, but it's from the surface of the earth to 50 miles up, and it was an area that Tesla discovered you could charge it with electricity by driving electricity into it from a from an energy source like a nuclear reactor, for instance, and then you can draw it out anywhere on the world at any amperage with a tuned coil.
+[01:53:02] Caller 9 (Brad):  
+They were just going wild back -
+
+[01:53:03] Jim Larranaga:  
+Left and right, yeah.
+
+[01:53:04] Caller 9 (Brad):  
+Yeah, and the last thing is the Tesla technology, which was it may have had to do with HAARP, but the main thing that I've been researching was the Schumann cavity, which I don't know if you know about that, but it's from the surface of the earth to 50 miles up, and it was an area that Tesla discovered you could charge it with electricity by driving electricity into it from a from an energy source like a nuclear reactor, for instance, and then you can draw it out anywhere on the world at any amperage with a tuned coil.
 
 [01:53:34] Art Bell:  
 Right.

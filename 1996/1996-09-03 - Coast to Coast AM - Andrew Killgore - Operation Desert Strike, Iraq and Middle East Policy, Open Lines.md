@@ -401,7 +401,7 @@ Well, they are. They have a big army and a pretty good army in Iraq. I don't kno
 Well,
 
 [00:44:42] Andrew Killgore:  
-But I I don't I don't well I put it this way, I would be very reluctant to see Iraq destroyed militarily. They they need there need needs to be some sort of a balance in the whole Arab-Iranian context, and without the Iraqi army there and the Iraqi military, then you'd have to get the Egyptians and everyone else. Someone would show up that line so that the Iranians would not be able to push into Iraq or into Kuwait. So there, there is a balance along there that I would be afraid to see overthrown.
+But I I don't I don't well I put it this way, I would be very reluctant to see Iraq destroyed militarily. They they need there need needs to be some sort of a balance in the whole Arab-Iranian context, and without the Iraqi army there and the Iraqi military, then you'd have to get the Egyptians and everyone else. Someone would shore up that line so that the Iranians would not be able to push into Iraq or into Kuwait. So there, there is a balance along there that I would be afraid to see overthrown.
 
 [00:45:31] Art Bell:  
 Having said-
@@ -629,7 +629,7 @@ I think I agree with you, Art. As the caller said, they are a sort of a uniquely
 Well, I would say that the Syrians will have had the Golan Heights back for years and years, if not generations, before the Kurds get their homeland.
 
 [00:58:19] Andrew Killgore:  
-Yes, I think that's right too. I think sort of a political settlement to the Arab-Israel issue is certainly forced. I think coming in the foreseeable future and and the Kurdish thing. No, I don't know. I just the caller. He is exactly as it is. It's a sad show.
+Yes, I think that's right too. I think sort of a political settlement to the Arab-Israel issue is certainly forced. I think coming in the foreseeable future and and the Kurdish thing. No, I don't know. I just- the caller hit it exactly as it is. It's a sad show.
 
 [00:58:40] Art Bell:  
 All right. Listen, I we're coming to the end of the half hour, and you've done a yeoman's job of being up very late back there. You tell us about my audience. You know, they're like everybody else, Mister Ambassador. Do they like free offers? Your publication.
@@ -794,7 +794,13 @@ What is the mission here?
 The mission is to keep him to let to send a message that his aggression will not stand. Any time he even takes one inch of aggression anywhere in that region, because that region is important to us. Oil is economy.
 
 [01:08:59] Art Bell:  
-Now, now, now, wait a minute, Doc. Have we stopped him from his aggression above the thirty-sixth parallel with regard to the Kurds?
+Now, now, now, wait a minute, Doc.
+
+[01:09:01] Caller 4 (Doc Democrat):  
+We have to stop him.
+
+[01:09:02] Art Bell:  
+Have we stopped him from his aggression above the thirty-sixth parallel with regard to the Kurds?
 
 [01:09:09] Caller 4 (Doc Democrat):  
 No, because we don't want to get involved in that civil war.

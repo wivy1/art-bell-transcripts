@@ -1471,7 +1471,7 @@ Very, very good. Now, my experience - I had an experience a couple weeks ago. It
 Well, what happened? I mean, obviously, your girlfriend was there while this choking thing was going on. Did she wake up and notice?
 
 [02:12:58] Caller 15:  
-I was physically being choked, and I thought it was over for me, Art.
+I was physically being choked, and I thought it was over for me, Art. My heart was racing.
 
 [02:13:03] Art Bell:  
 I understand. I'm asking you whether your girlfriend, sleeping next to you, noticed all this commotion.

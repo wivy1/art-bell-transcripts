@@ -1594,7 +1594,7 @@ Really?
 Because some people are more cardio sensitive, more they tune into this. But I interviewed a man the other day that said a heart is a pump. I'm a used-car salesman, and a pump is a pump, and a generator is a generator. That's all it is. And then I had one of the.
 
 [01:43:27] Art Bell:  
-Well, that's a protective reaction. You see, and the people who are getting hurt, who get angry about it, are really protecting themselves because they don't want to believe this because of the implications of it. Obviously,
+Well, that's a protective reaction. You see, and the people who are getting hearts, who get angry about it, are really protecting themselves because they don't want to believe this because of the implications of it. Obviously,
 
 [01:43:39] Paul Pearsall:  
 And I and I understand it and defend it absolutely, totally. But the problem that we're that we're and I think you're dancing around this when you talk about consciousness. The one thing that's coming out in every kind of show you're doing, all these issues that are sort of out of the box things that scientists are looking at, is this extension of consciousness beyond this limited view we have.
@@ -2093,7 +2093,7 @@ It might surprise you, but maybe not all that significant. For this reason, don'
 Oh, well, you bet I have.
 
 [02:23:04] Paul Pearsall:  
-Where they have done, boy, you want to talk about a program that's also had to struggle against. Oh, what are you guys doing? You know that in a very subtle way that people are able to alter solid objects, aren't they? Are they're able to make changes on computer screens? They're able to move pendulums by intent.
+Where they have done, boy, you want to talk about a program that's also had to struggle against. Oh, what are you guys doing? You know that in a very subtle way that people are able to alter solid objects, aren't they, Art? They're able to make changes on computer screens. They're able to move pendulums by intent.
 
 [02:23:22] Art Bell:  
 Yes, I know that.

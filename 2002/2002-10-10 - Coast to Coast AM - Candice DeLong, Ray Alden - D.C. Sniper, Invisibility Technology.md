@@ -344,7 +344,7 @@ Well,
 Of a personal nature.
 
 [00:23:04] Art Bell:  
-Maybe the government yesterday, somebody made an inquiry of somebody high up. Are they sure this is not a foreign terrorist action, and they said, "Well, no, we're not sure. Are you?"
+Maybe the government yesterday, somebody made an inquiry of somebody high up. Are they sure this is not a foreign terrorist action, and they said, "Well, no, we're not sure." Are you?
 
 [00:23:20] Candice DeLong:  
 Well, I'm not sure, but that would surprise me. And if it is, I think it would turn out to be some lone wolf kind of renegade guy doing it. Let me tell you why I say that.
@@ -2233,7 +2233,13 @@ That would be the preferable mode. There's a lot of work being done in that area
 If you got to an advanced use of this device and you achieved essentially real three-dimensional invisibility, this Paul in Mesa, Arizona, asks an interesting question. What about the object casting a shadow? What about shadows?
 
 [02:33:03] Ray Alden:  
-There would be no shadow because a shadow is the reason. What's that?
+There would be no shadow because a shadow is the reas-
+
+[02:33:07] Art Bell:  
+How could that be?
+
+[02:33:08] Ray Alden:  
+What's that?
 
 [02:33:09] Art Bell:  
 How could that be?

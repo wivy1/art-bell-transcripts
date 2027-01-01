@@ -139,7 +139,7 @@ I got this thing down here by a thousand. I've been planning this thing now. I'm
 I wouldn't be surprised. You're making a mistake.
 
 [00:06:24] Caller 1 (Jimmy Joe):  
-No, I'm seeing somebody down there. He's got the afterburners on because I can see him. He's about 5 miles out. That old boy is crankin'.
+Hey, they're scrambling somebody down there. He's got the afterburners on because I can see him. He's about 5 miles out. That old boy is crankin'.
 
 [00:06:33] Art Bell:  
 Oh-

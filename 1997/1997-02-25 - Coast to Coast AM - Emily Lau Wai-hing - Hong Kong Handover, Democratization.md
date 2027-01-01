@@ -980,7 +980,7 @@ Okay, and also that this cloning thing.
 Yes.
 
 [01:53:07] Caller 9 (Steve):  
-Does it mean if you made a duplicate copy of somebody, does it mean that the duplicate copy definitely would have a brain, but would have the other organs?
+Does it mean if you made a duplicate copy of somebody, does it mean that the duplicate copy definitely wouldn't have a brain, but would have the other organs?
 
 [01:53:15] Art Bell:  
 No. A very simple manipulation of the genetic structure could ensure there would not be a brain in the clone being. So, so in other words, you could literally breed a being for the organs only, without the ethical problem of dealing with a human or a soul. If a clone would have a soul, even.
@@ -1463,10 +1463,10 @@ And take his property.
 Take his hole, yeah.
 
 [02:22:00] Caller 16:  
-Right, because now everybody's doubting. Now it's government hole. There's nothing that can be done.
+Right, because now everybody's doubting.
 
-[02:22:05] Art Bell:  
-Oh, I see what you're saying. Without the support of people believing his story, the government's going to have their hole.
+[02:22:03] Art Bell:  
+Now it's government hole. There's nothing that can be done. Oh, I see what you're saying. Without the support of people believing his story, the government's going to have their hole.
 
 [02:22:12] Caller 16:  
 Correct. They're gonna. They've got their end then.

@@ -560,7 +560,7 @@ Yeah, I had a lot of respect for Bill, and he was talking about his trip to Irel
 Uh huh.
 
 [00:43:53] Bryan Jameison:  
-And I thought, my God, if reincarnation exists, then maybe that would be the answer. So I called him when he got off the air and asked him if he knew anybody in Denver that did regressions, and he didn't, or he had stopped doing that, Morey Bernstein. And so I decided to find somebody to do a regression. And about a week later, I was at an agency party. I was in broadcasting at that time, and I met a lady by the name of Anne Spalding from California. And somehow the subject of reincarnation came up in the course of the evening, and she said, "Well, if you're really interested," she said, "I can regress you." So we made a date. About a week later, she regressed myself and a friend of mine from Canada into two of the most boring lifetimes any two people could experience
+And I thought, my God, if reincarnation exists, then maybe that would be the answer. So I called him when he got off the air and asked him if he knew anybody in Denver that did regressions, and he didn't. Morey had stopped doing that, Morey Bernstein. And so I decided to find somebody to do a regression. And about a week later, I was at an agency party. I was in broadcasting at that time, and I met a lady by the name of Anne Spalding from California. And somehow the subject of reincarnation came up in the course of the evening, and she said, "Well, if you're really interested," she said, "I can regress you." So we made a date. About a week later, she regressed myself and a friend of mine from Canada into two of the most boring lifetimes any two people could experience
 
 [00:44:37] Art Bell:  
 Using hypnotic regression?
@@ -752,7 +752,7 @@ Well, it's carried forward at a subconscious level. Is all I can say. And you kn
 Do you think perhaps we are not meant? The reason that it's not with us consciously is because it's not meant to be. It's not supposed to be. We're not supposed to remember what happened to us in a previous life. Maybe that's the way it all works.
 
 [00:52:46] Bryan Jameison:  
-Well, there are a lot of people that believe that. As a matter of fact, there are some Buddhists that believe if you explore a past life, you shorten this one.
+Well, there are a lot of people that believe that. As a matter of fact, there are some Buddhist sects that believe if you explore a past life, you shorten this one.
 
 [00:52:52] Art Bell:  
 Oh really?
@@ -2612,7 +2612,7 @@ And every lifetime, there's an issue there, and for me, in this lifetime, it com
 Okay, so has all this helped you?
 
 [02:24:18] Caller 9 (Richard):  
-Oh yes, very much so. As well. Ah, it's like peeling an onion. Every time I go, there's just something, and I can't tell you. As a matter of fact, I just went this morning to a session, and another life, another issue come up, and it was just incredible the healing power it has done for me. No, that's why I go. The healing is not to go to find out.
+Oh yes, very much so. As well. Ah, it's like peeling an onion. Every time I go, there's just something, and I can't tell you. As a matter of fact, I just went this morning to a session, and another life, another issue come up, and it was just incredible the healing power it has done for me. And that's why I go. It's a healing. It's not to go to find out-
 
 [02:24:41] Art Bell:  
 No, actually, caller and Bryan, I should be telling the audience that you know we've ignored. I'm so fascinated, I guess, with the mechanics of reincarnation that we've largely ignored the healing aspects of it, and that's the primary, the true primary reason you go back and you do this and look at past lives is for healing in this life.

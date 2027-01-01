@@ -887,7 +887,7 @@ Do they make you like wear a little bracelet around your ankle or something?
 No, no, that's what they call home supervision. I'm basically it's kind of very similar to probation.
 
 [01:11:44] Art Bell:  
-Okay, so you hadn't been released with these special conditions, not allowing you near nearly anything electronic. How long would you then have remained incarcerated?
+Okay, if you hadn't been released with these special conditions, not allowing you near nearly anything electronic, how long would you then have remained incarcerated?
 
 [01:11:54] Kevin Mitnick:  
 Oh, I did my full time in the federal system. You they don't they have a thing called good time, but you could earn up to 54 days a year maximum, unless you cooperate with the government and become an informant. And they usually.

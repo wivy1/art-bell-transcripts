@@ -124,7 +124,13 @@ Well, if you went down to South Texas, you'd find out why. First of all, the fir
 Your brother did this?
 
 [00:12:15] Whitley Strieber:  
-My brother did. And went down all right. He lives in San Antonio, and he's quite capable and has access to all of the right kinds of scientists who would be able to go down there and gather samples properly for at a scientific level of recovery.
+My brother did. Absolutely.
+
+[00:12:16] Art Bell:  
+And went down? All right.
+
+[00:12:18] Whitley Strieber:  
+He lives in San Antonio, and he's quite capable and has access to all of the right kinds of scientists who would be able to go down there and gather samples properly for at a scientific level of recovery.
 
 [00:12:30] Art Bell:  
 Way to go!

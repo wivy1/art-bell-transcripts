@@ -1064,7 +1064,7 @@ I assume at this point it began to not vibrate so much.
 Well, it fell back and fell about 4 feet from where it was standing. I almost missed it.
 
 [01:34:23] Art Bell:  
-So you missed it. You whacked it 4 feet away.
+So you hit- you whacked it 4 feet away.
 
 [01:34:24] Jonathan Reed:  
 Yeah, but I almost missed it.

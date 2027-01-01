@@ -3295,7 +3295,7 @@ Yes, I'm aware of that. They had a report that was there for a while, saying the
 Yeah, I thought it was weird that they were denying that, and I thought, plus they only found one body. Maybe they offloaded everybody there and sent an empty plane to New York, and then on.
 
 [02:43:00] Art Bell:  
-I rather doubt that. Again, I think the Occam's Razor principle is operative here. Early in the day, I posted a Chicago Tribune story that I thought was right on the money, on my website, and then I thought that was rather confirmed by the CNN story indicating that there was a thrust reversal right up, and it was disabled. They said in Los Angeles. Now, you never know about these stories, but It would seem to me if the thrust reverser were deployed in mid-flight, it is one thing that could do exactly what occurred, and that is take an airplane at 33,000 feet, moving 550 miles an hour or so, and send it straight down to the sea in 36 seconds. It would do that, but not too many other things in the world would. East of the Rockies, you're on the air. Hello.
+I rather doubt that. Again, I think the Occam's Razor principle is operative here. Early in the day, I posted a Chicago Tribune story that I thought was right on the money, on my website, and then I thought that was rather confirmed by the CNN story indicating that there was a thrust reversal write-up, and it was disabled, they said, in Los Angeles. Now, you never know about these stories, but It would seem to me if the thrust reverser were deployed in mid-flight, it is one thing that could do exactly what occurred, and that is take an airplane at 33,000 feet, moving 550 miles an hour or so, and send it straight down to the sea in 36 seconds. It would do that, but not too many other things in the world would. East of the Rockies, you're on the air. Hello.
 
 [02:44:00] Caller 41 (Brian):  
 Hello?
@@ -3469,10 +3469,10 @@ You think so?
 Well, yeah. United Nations peacekeeping soldiers from Germany and Russia are already in place in some of the closed military bases.
 
 [02:49:12] Art Bell:  
-Yeah, but here's the problem. We're not going to really have a Y2K problem compared to, for example, Russia, which is going to be a complete disaster. So, if UN troops are going to be anywhere, they have to be in Russia, not here.
+Yeah, but here's the problem. We're not going to really have a Y2K problem compared to, for example, Russia, which is going to be a complete disaster. So, if UN troops are going to be anywhere, they ought to be in Russia, not here.
 
 [02:49:27] Caller 42 (Olin):  
-Well, they should be, but the new world order is going to get started, this crisis for the Y2K might be the perfect opportunity to get people to give in with the idea that it's a computer failure instead of a deliberate takeover by turning off the power plants and blocking the highways in and out of main cities.
+Well, they should be, but if the new world order is going to get started, this crisis for the Y2K might be the perfect opportunity to get people to give in with the idea that it's a computer failure instead of a deliberate takeover by turning off the power plants and blocking the highways in and out of main cities.
 
 [02:49:52] Art Bell:  
 So you really believe that will occur?

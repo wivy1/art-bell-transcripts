@@ -556,10 +556,10 @@ No, in fact, it wasn't dramatically more in the sense that it wasn't like thousa
 Yeah,
 
 [00:56:40] Eugene Mallove:  
-That was wasn't anything but radioactive. But going back to the original story, they did very careful bookkeeping on this heat process, and they found out that the amount of energy coming out was so large relative to the what could possibly be Explained by any kind of ordinary chemical reaction, they said, "You know, this has to be nuclear." In fact, we think it's related to fusion. We don't know exactly what kind of fusion it is.
+That was wasn't anything but radioactive. But going back to the original story, they did very careful bookkeeping on this heat process, and they found out that the amount of energy coming out was so large relative to the what could possibly be Explained by any kind of ordinary chemical reaction, they said, "You know, this has to be nuclear. In fact, we think it's related to fusion. We don't know exactly what kind of fusion it is."
 
 [00:57:09] George Noory:  
-Well, I was going to say they were not sure what they had there.
+Well, I was going to say they were not sure what they had there?
 
 [00:57:12] Eugene Mallove:  
 They weren't absolutely sure, and they made that clear in their paper that came out. It was a complicated story how this all came about. There was another university, Brigham Young, that was 45 miles away, and due to some unfortunate aspects of how they when they sought some funding from the Department of Energy, there was a review process, and the two groups got to know each other. There was jealousy involved, and there were suspicions involved. Professor Stephen Jones at Brigham Young University wanted to go out and disclose this whole discovery and his work, which was similar but not related to the heat that they were getting out, and it was a bad scene.

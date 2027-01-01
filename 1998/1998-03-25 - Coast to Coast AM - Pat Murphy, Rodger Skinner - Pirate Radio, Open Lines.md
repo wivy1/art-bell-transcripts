@@ -360,7 +360,13 @@ Right,
 and three channels down the other way. Well, under my proposal, due to the fact that these rules were created thirty forty years ago, receiver designs have improved with sawtooth filters, etc., to where the second and third adjacent channel restrictions today are superfluous.
 
 [00:17:40] Art Bell:  
-You're correct; they're not needed. Yes, you're right,
+You're correct.
+
+[00:17:41] Rodger Skinner:  
+They're not needed.
+
+[00:17:42] Art Bell:  
+Yes, you're right.
 
 [00:17:43] Rodger Skinner:  
 And this was proven as I point out in my petition. I took the time to do my homework, and I quoted from the short space grandfathered FM station proceeding of a couple years ago, whereby one engineering firm after another stated the same thing that these rules are superfluous. In fact, you've had hundreds of full power stations operating for years nationwide on second and third adjacent channels that are currently taboo to a new station.

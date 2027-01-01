@@ -325,13 +325,13 @@ That's the problem. No one was able to figure it out, and finally just became a 
 A red rain?
 
 [00:29:08] Whitley Strieber:  
-Red rain. The theory it was not just red; it's described as scarlet in color, like blood, and of course, where do you remember that from?
+Red rain. The theory it was not just red; it's described as scarlet in color, like blood, and of course, where do you remember that from? The Bible.
 
 [00:29:20] Art Bell:  
-The Bible.
+The Bible, sure.
 
 [00:29:21] Whitley Strieber:  
-The Bible, sure. The plague, but also, it's reported in the sixth century A.D. in England, and it was in the sixth century A.D. And again, this story is on Unknown Country. In sixth century A.D., there was a worldwide catastrophe that involved some sort of strange dust coming down from the sky, and this is probably what brought the Roman Empire to an end, among other things.
+Biblical plague, but also, it's reported in the sixth century A.D. in England, and it was in the sixth century A.D. And again, this story is on Unknown Country. In sixth century A.D., there was a worldwide catastrophe that involved some sort of strange dust coming down from the sky, and this is probably what brought the Roman Empire to an end, among other things.
 
 [00:29:49] Art Bell:  
 So you're saying that some of the great civilizations that have come and gone really have gone, in your opinion, because of weather related catastrophes.

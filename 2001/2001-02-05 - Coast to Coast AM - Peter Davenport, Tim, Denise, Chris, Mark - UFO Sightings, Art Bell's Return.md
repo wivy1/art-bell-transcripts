@@ -371,7 +371,7 @@ However, we were 6 miles at least away from the camp. We saw this light, and we 
 Uh huh.
 
 [00:54:25] Holger Berg (recording):  
-When it got to the mountain, this thing went over the top and down the other side, and we said that does it. We're going back. We don't know what it was, but we thought it was something secret the government was doing. It was. It looked like it was cigar shaped. However, as it got away from us, it looked more like a iron.
+When it got to the mountain, this thing went over the top and down the other side, and we said that does it. We're going back. We don't know what it was, but we thought it was something secret the government was doing. It was. It looked like it was cigar shaped. However, as it got away from us, it looked more like a flatiron.
 
 [00:54:46] Peter Davenport (recording):  
 Uh huh.

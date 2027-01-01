@@ -1669,7 +1669,7 @@ Yes, hi. My name is Joe. I'm calling from Fairbanks, Alaska.
 Yes, sir.
 
 [02:52:32] Caller 9 (Joe):  
-On June 1997, I received a newsletter from James Bogue Wright that he said, drawing upon his 30 years plus experience in the military, he said that the U.S. Navy and Army were conducting a final acceptance test of an AGCC system in that area, and they did launch an inert Navy anti-missile missile, which brought down that aircraft.
+On June 1997, I received a newsletter from James "Bo" Gritz that he said, drawing upon his 30 years plus experience in the military, he said that the U.S. Navy and Army were conducting a final acceptance test of an AGCC system in that area, and they did launch an inert Navy anti-missile missile, which brought down that aircraft.
 
 [02:52:56] William S. Donaldson:  
 Yeah, that's basically the storyline that...

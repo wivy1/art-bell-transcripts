@@ -1317,7 +1317,7 @@ I try to stay grounded with all this, but I have words like that coming into my 
 Yeah, I have no idea. You know, I that was out of the blue. I decided to ask him to say something, and you know, obviously, he was prepared, and it came out sounding not like any language I know, but sounding very specific and wow!
 
 [02:06:51] James Gilliland:  
-You know, most people just categorize this, you know, in the nutcase category. But you know, unless you're sensitive and you have the inner sensitivity to spiritually discern, you know, some of these things, and I'm one of them. You know, people do stuff like this to me all the time. I go, well, that's really nice. Have a great day. But you know, I definitely felt an energy and a connection with that, and sometimes I hear that, but mostly my communication is thought to thought, and it you know I get the information very clearly, but there is this strange language, very very similar to what he was.
+You know, most people just categorize this, you know, in the nutcase category. But you know, unless you're sensitive and you have the inner sensitivity to spiritually discern, you know, some of these things, and I'm one of them. You know, people do stuff like this to me all the time. I go, well, that's really nice. Have a great day. But you know, I definitely felt an energy and a connection with that, and sometimes I hear that, but mostly my communication is thought to thought, and it you know I get the information very clearly, but there is this strange language, very very similar to what he was talking about.
 
 [02:07:31] Art Bell:  
 Whatever he did, it was impressive, James. All right, William in Kansas City, you're on the air with James.

@@ -1746,7 +1746,13 @@ And the thing is, if you've got an ID, you've got to live it.
 You've got to know it. You've got to do
 
 [01:30:02] Edmund Pankau:  
-Exactly. This guy never would have had a problem except he forgot. Remember the birth date on his that particular phony passport.
+Exactly. This guy never would have had a problem except-
+
+[01:30:05] Art Bell:  
+He forgot.
+
+[01:30:06] Edmund Pankau:  
+couldn't remember the birth date on his that particular phony passport, or that passport of that country.
 
 [01:30:12] Art Bell:  
 All right. So would you ever go so far as to sit somebody down for several days on end and literally make them live and memorize their new life?
@@ -2741,7 +2747,7 @@ Okay, my wife and I are both disabled. We're both on Social Security. Today is c
 Yeah. In other words, how much sacrifice do you make in going to Belize? Could you live reasonably comfortably by our standards?
 
 [02:15:36] Edmund Pankau:  
-You would live very much by our standards. First off, a satellite dish solves all the television problems. You get you know all 110 channels. The hospitals. It's really interesting. Medical care in these countries is very, very inexpensive because these countries run huge medical schools, and many of our American doctors don't go to Harvard or Johns Hopkins. They go to Belize U or Honduras U and get their medical degrees and come back here. So these countries have very good medical facilities on all but the most technical things, and it's either free or you know.
+You would live very much by our standards. First off, a satellite dish solves all the television problems. You get you know all 110 channels. The hospitals. It's really interesting. Medical care in these countries is very, very inexpensive because these countries run huge medical schools, and many of our American doctors don't go to Harvard or Johns Hopkins. They go to Belize U or Honduras U and get their medical degrees and come back here. So these countries have very good medical facilities on all but the most technical things, and it's either free or, you know, ten or twenty dollars a month.
 
 [02:16:18] Art Bell:  
 And so for somebody like this man, and for somebody like this man and his wife, making you mind saying, sir, about what a month?
@@ -2750,7 +2756,7 @@ And so for somebody like this man, and for somebody like this man and his wife, 
 The two of us together get about $1,200.
 
 [02:16:29] Art Bell:  
-About hundred. He could go to Belize on $1,200 a month and live reasonably.
+About $1,200. He could go to Belize on $1,200 a month and live reasonably?
 
 [02:16:35] Edmund Pankau:  
 You could. You could. You could live there, live comfortably. The you know depending on their type of disability, their they may have some problems. They'd have to look at it and anticipate it. But one of the things I would tell them to do is to go to one of the offshore Usenet bases and find somebody that's already there, get themselves an internet buddy to help give them some ideas.
@@ -3825,7 +3831,7 @@ So I know where it is, and I know that sort of thing. I've gotten birth certific
 Right. So what you just want to do is go back and retake your birth name.
 
 [02:56:32] Caller 29 (Tim):  
-Well, if I was well, I was thinking this would be a way to avoid any question of fraud or anything if I went to establish a new
+Well, if I was well, I was thinking this would be a way to avoid any question of fraud or anything if I went to establish a new Social Security number.
 
 [02:56:41] Edmund Pankau:  
 Yeah. If you just go to the courthouse and file an assumed name certificate for the new name, then poof, you legally have right to use that name.
