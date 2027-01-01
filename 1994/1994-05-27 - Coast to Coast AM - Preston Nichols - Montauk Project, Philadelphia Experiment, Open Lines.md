@@ -845,7 +845,7 @@ And we all agreed, yes, yes, yes. What do we do? Well, we got to bring this thin
 Fascinating, and it worked.
 
 [00:42:04] Preston Nichols:  
-Yes, it worked very well. All I did was drive them underground, just shut them down for a while. They're still doing it. Exactly what they're doing, we don't know. We're still researching that.
+Yes, it worked very well. All it did was drive them underground, just shut them down for a while. They're still doing it. Exactly what they're doing, we don't know. We're still researching that.
 
 [00:42:14] Art Bell:  
 All right, Preston, hang in there. You've got a bit of a rest here at the top of the hour, and we'll be back to you.

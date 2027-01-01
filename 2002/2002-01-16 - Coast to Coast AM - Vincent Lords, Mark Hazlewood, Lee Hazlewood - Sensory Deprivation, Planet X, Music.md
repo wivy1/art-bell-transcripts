@@ -1004,7 +1004,7 @@ as the liquid iron or core, and if it was passing closer, both would align in un
 You've- oh, you've heard this from- from NASA?
 
 [00:52:49] Mark Hazlewood:  
-No, I have heard from someone else. It's simply hearsay that has spoken to someone who was in NASA that they said they know about it absolutely. Two things they know for sure: it's inbound, it's going to pass late May, early June. That's absolutely what they know. What they're speculating is that it will cause a pole shift this time, and if that happens, there's speculation is two thirds of the population will perish within that hour of the shift. Other than
+No, I have heard from someone else. It's simply hearsay that has spoken to someone who was in NASA that they said they know about it absolutely. Two things they know for sure: it's inbound, it's going to pass late May, early June. That's absolutely what they know. What they're speculating is that it will cause a pole shift this time, and if that happens, their speculation is two thirds of the population will perish within that hour of the shift. Other than
 
 [00:53:23] Art Bell:  
 Within- within one hour?

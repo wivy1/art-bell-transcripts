@@ -1001,7 +1001,7 @@ We couldn't tell.
 Yeah. So what did the lights do, and how did they act when you saw them?
 
 [01:14:38] Unknown Speaker 6 (recording):  
-We, when we were driving down the road, we there was this little ravine that just drops down like a big drop off, and we just seen all these lights. Just there was just a big glow, and then finally when they started to break up, you could tell that there were single lights. You could tell that there was just like more than one light, wasn't just one big light. And two, I don't know if there was two or three. We couldn't tell from the glare of my windshield. Just went to the west, like over truck, went down a hill, and then one just shot and did like a U-turn type thing over the hill.
+We, when we were driving down the road, we there was this little ravine that just drops down like a big drop off, and we just seen all these lights. Just there was just a big glow, and then finally when they started to break up, you could tell that there were single lights. You could tell that there was just like more than one light, wasn't just one big light. And two, I don't know if there was two or three. We couldn't tell from the glare of my windshield. Just went to the west, like over our truck, went down a hill, and then one just shot and did like a U-turn type thing over the hill.
 
 [01:15:07] Art Bell:  
 A U-turn.
