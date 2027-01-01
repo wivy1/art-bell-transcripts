@@ -1661,7 +1661,7 @@ It's not documentation. It's just, it's, it's, it's just hearsay.
 No, no, sir, it is not. They are quotes from physicians, Time magazine articles, all the rest of it. You have not been listening to be able to, to be able to say that.
 
 [02:01:07] Caller 16 (Craig):  
-No, actually, you believe everything you read.
+No, actually, do you believe everything you read?
 
 [02:01:11] Art Bell:  
 No.

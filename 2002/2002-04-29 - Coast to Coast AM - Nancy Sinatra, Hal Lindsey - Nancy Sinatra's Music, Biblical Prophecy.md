@@ -1622,7 +1622,7 @@ Some of the worst things in history happened with people that had crosses on the
 Absolutely. I mean, we all go and we kill with God's name or Buddha's name or Allah's name. That's what they yell out just before the bombs go off. And
 
 [02:49:44] Hal Lindsey:  
-But if you follow what Jesus said, that doesn't fit at all, because Jesus didn't teach to go out and try to convert people by the sword or by pressure. He simply says, "Tell them the message of my love, and if they receive it, then wonderful. If they don't, that's their choice. But you don't have to make them do that. Should never try. Nor should we ever, you know, in anywhere hurt somebody because they reject it.
+But if you follow what Jesus said, that doesn't fit at all, because Jesus didn't teach to go out and try to convert people by the sword or by pressure. He simply says, "Tell them the message of my love, and if they receive it, then wonderful. If they don't, that's their choice." But you don't have to make them do that. Should never try. Nor should we ever, you know, in anywhere hurt somebody because they reject it.
 
 [02:50:17] Art Bell:  
 There was still this eye for an eye thing, and when you take two big buildings down in New York City and hit our Pentagon and try to hit our White House, probably there's a lot of eye to eye stuff, eye for an eye stuff here, and we get involved anyway. So

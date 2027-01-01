@@ -1094,10 +1094,10 @@ Richard, Richard, you yeah. Let's center on the ten o'clock event. All right, Ri
 Yes, I am.
 
 [01:08:29] Art Bell:  
-But you have not offered proof.
+But you have not offered proof, in my opinion.
 
-[01:08:31] Caller 1 (Richard Motzer):  
-In my opinion, you will be getting stuff in the mail as I talked to you this afternoon about.
+[01:08:33] Caller 1 (Richard Motzer):  
+You will be getting stuff in the mail as I talked to you this afternoon about.
 
 [01:08:36] Art Bell:  
 Yeah, but what we need is somebody from the National Guard, if that's what you're claiming-

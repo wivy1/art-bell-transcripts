@@ -17,7 +17,7 @@ So you do kind of work both sides, defense and prosecution. You are an expert fo
 I am an expert for hire. That is, I'm available for hiring. My opinion cannot be hired, other than I will give you my opinion.
 
 [00:04:35] Art Bell:  
-I was, you know, I always wondered about that. In other words, the guy who signs the check, no influence whatsoever.
+I was, you know, I always wondered about that. In other words, the guy who signs the check, no influence whatsoever?
 
 [00:04:45] Alexander Jason:  
 Not in terms of my analysis or my conclusions. Now, what will happen is often they'll come to me with a case and say, we think. Sometimes, generally, they won't be this blatant about it, but they'll say, we want to get this guy off, and we think that there could be a case here for self-defense that he was shot at first. I say, well, let me look at the physical evidence, whatever, whatever is available, and I'll give you my opinion. So they'll send me a generally a big box full of stuff, and I'll go through and I'll call up and I'll say, I don't see anything here that's consistent with his version of the event that it was self-defense. There's nothing in here, and they'll say something. Well, you sure? There's no. I said no. There's nothing in here to substantiate what he says. And they'll say, well, thank you very much, and that's the end of it.
@@ -770,10 +770,10 @@ Yeah.
 When people talk about training, they always say, "Oh, you need training." You know, you can hurt yourself. Well, yeah, training in how to handle the gun, how to shoot it, and how to safeguard it is important. But the thing that's never mentioned is when you can use it and when you cannot use it. That's just a strangely taboo subject. But that's what I'm really interested in. But I think the other side is important, as the officer said.
 
 [01:07:18] Art Bell:  
-No, I think it's a very good point. Art, please ask your guest about using a baseball bat on an intruder in your home. Also, I once heard an expert on self defense recommend using an oven cleaner spray as on an intruder's face. In other words, I guess a baseball bat can be, if it kills, a deadly weapon as can a gun. But is there a distinction?
+No, I think it's a very good point. "Art, please ask your guest about using a baseball bat on an intruder in your home. Also, I once heard an expert on self defense recommend using an oven cleaner spray on an intruder's face." In other words, I guess a baseball bat can be, if it kills, a deadly weapon as can a gun. But is there a distinction?
 
 [01:07:43] Alexander Jason:  
-Well, is a distinction in terms of legal use. You really shouldn't count on things like that if you're serious about defending yourself. If someone breaks in, that's always handy. Fine, but you have to understand. I could face him with a baseball bat, but all you do is rush the person. You have to get to use a baseball bat. You have to get within three feet, your arm's length from the tip of the bat. So you're placing yourself in quite a danger. And in a house, you can't swing it very well. You may get one swing, which may hit the guy's shoulder, and he's on top of you, and he's got the baseball bat. So I don't think that's a really great effective tool.
+Well, is a distinction in terms of legal use. You really shouldn't count on things like that if you're serious about defending yourself. If someone breaks in, that's all's handy, fine, but you have to understand. I could face him with a baseball bat, but all you do is rush the person. You have to get to use a baseball bat. You have to get within three feet, your arm's length from the tip of the bat. So you're placing yourself in quite a danger. And in a house, you can't swing it very well. You may get one swing, which may hit the guy's shoulder, and he's on top of you, and he's got the baseball bat. So I don't think that's a really great effective tool.
 
 [01:08:17] Art Bell:  
 You'd rather have a gun.

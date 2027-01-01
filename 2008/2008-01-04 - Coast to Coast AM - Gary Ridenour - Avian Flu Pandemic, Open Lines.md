@@ -1478,10 +1478,16 @@ Yeah, and I'm going like, Oh my God! They went up and got. That's where they got
 Alive after all that time? Just in other words, frozen and
 
 [01:56:26] Gary C. Ridenour:  
-Happy. They just stay. Yeah, they'll stay frozen. And that's what the German researchers said. They said, "We went, my God, freezing doesn't kill this stuff because the theory was that you know you cold your chickens and then maybe you could freeze them right away and it would get rid of the virus. Well, it doesn't. You know, you have to destroy the chickens.
+Happy. They just stay. Yeah, they'll stay frozen. And that's what the German researchers said. They said, "We went, my God, freezing doesn't kill this stuff" because the theory was that you know you cold your chickens and then maybe you could freeze them right away and it would get rid of the virus. Well, it doesn't. You know, you have to destroy the chickens.
 
 [01:56:48] Art Bell:  
-So the chances this year of it going human to human are roughly one in three, and that would stand for next year and the year after that as well.
+So the chances this year of it going human to human are roughly one in three,
+
+[01:56:53] Gary C. Ridenour:  
+One in three.
+
+[01:56:53] Art Bell:  
+and that would stand for next year and the year after that as well.
 
 [01:56:56] Gary C. Ridenour:  
 It is, and while we're waiting for someone to come up with a virus, but or a vaccine, then the vaccine will require 12 times the amount of vaccine that we currently can produce, and will have to be available in two shots, and we'll only have to order 6 billion doses.
