@@ -80,7 +80,7 @@ And they're going to follow orders. And if you remember, we had Mr. Goss on who 
 Do we know who these agents are by name?
 
 [00:15:02] William S. Donaldson:  
-I don't know. Richard Goss may know. I didn't. I didn't bother trying to track down the individual guy. But I can tell you this: the FBI has 96 eyewitnesses that literally saw something leave the surface, climb up, track outbound, and intercept Flight 800. And they will not allow the American people to know what the names of those 96 people are. And that's extremely unusual. Their excuse is that this may still yet become a criminal investigation. And if we let any of this information loose to the public, then it'll jeopardize a prosecution. Even though we're not actively on the case, it's a ludicrous point of view to take, considering the seriousness of this mishap.
+I don't know. Richard Goss may know. I didn't. I didn't bother trying to track down the individual guy. But I can tell you this: the FBI has 96 eyewitnesses that literally saw something leave the surface, climb up, track outbound, and intercept Flight 800. And they will not allow the American people to know what the names of those 96 people are. And that's extremely unusual. Their excuse is that this may still yet become a criminal investigation. And if we let any of this information loose to the public, then it'll jeopardize a prosecution, even though we're not actively on the case. It's a ludicrous point of view to take, considering the seriousness of this mishap.
 
 [00:15:55] Art Bell:  
 Well, their official statement says that it was not a criminal act. That's their official statement.

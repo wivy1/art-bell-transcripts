@@ -1133,7 +1133,13 @@ Well, you wouldn't.
 We're just a prototype spaceship, and we only lose 2%.
 
 [01:21:40] Art Bell:  
-It's a great safety record. You wouldn't expect this kind of sentiment from NASA. I mean, its leader. I mean, NASA, after all, is a space agency. Who would better understand the risks and be prepared and willing to take them than all the people with the right stuff, you know?
+It's a great safety record. You wouldn't expect this kind of sentiment from NASA. I mean, its leader. I mean, NASA, after all, is a space agency. Who would better understand the risks and be prepared and willing to take them -
+
+[01:21:56] Robert Zimmerman:  
+They understand risks.
+
+[01:21:56] Art Bell:  
+Than all the people with the right stuff, you know?
 
 [01:21:58] Robert Zimmerman:  
 No, they don't have the right stuff. They're no. It's one thing. It's a government agency. The prob the biggest problem NASA has right now, and this has to do with the CEV and Bush's proposal, is they it often strikes me that they don't have the right stuff. That they are timid. That they are fearful. That they want to try to cover their behinds in every way possible to try to avoid anything going wrong. Now, granted, you do want to do that on this stuff. It's dangerous stuff, and you want to try to do as best as possible. But they sometimes take an attitude that prevents them from accomplishing anything, and this attitude in terms of Hubble is an example of that. Because if you're going to go to the moon, back to the moon, how can you convince anyone that you're going to do it, including Congress, where they need the money, if you're afraid to send humans to Hubble? The risk is infinitely not infinitely. I'm sorry.

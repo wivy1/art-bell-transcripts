@@ -482,7 +482,7 @@ Ray and I. We- it's definitely not something that that is in the area of space s
 All right, Don. I'm glad you mentioned that because I would like to ask you what you know, if anything, about the present status of Mir. And the American public has been very hearing very little about Mir. And I'm hearing behind the scenes that Mir has been very close to evacuation. That Mir is suffering all kinds of leaks, and I guess is aging, and that may yet have to be evacuated. Do you have any news on that?
 
 [00:58:09] Don Savage:  
-Well, the latest I heard, we have a mission, a space shuttle mission that will be going to Mir. And let me look up the date here. May 15th, we plan to dock with Mir, and we'll conduct five days of joint operations with the crew of Mir, astronaut Jerry Linenger, who's on board, Mir will he will then get on the space shuttle when they return.
+Well, the latest I heard, we have a mission, a space shuttle mission that will be going to Mir. And let me look up the date here. May 15th, we plan to dock with Mir, and we'll conduct five days of joint operations with the crew of Mir. Astronaut Jerry Linenger, who's on board Mir, will- he will then get on the space shuttle when they return.
 
 [00:58:40] Art Bell:  
 Right.
