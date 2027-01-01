@@ -1790,7 +1790,13 @@ Oh boy, is that better?
 Better.
 
 [01:27:59] Caller 2 (Michelle):  
-Oh, okay. I have, yeah, I do have a. Have to say, I love your show, Art. I'm ever so slightly addicted, and Alex, I really enjoy your magazine. And I was wondering regarding the oceans. This is one thing I learned ages ago when I was taking oceanography and marine biology, that most of the air we in fact breathe comes from the ocean, and
+Oh, okay. I have, yeah, I do have a. Have to say, I love your show, Art. I'm ever so slightly addicted, and Alex, I really enjoy your magazine. And I was wondering regarding the oceans. This is one thing I learned ages ago when I was taking oceanography and marine biology, that most of the air we in fact breathe comes from the ocean,
+
+[01:28:20] Alex Heard:  
+Mm-hmm.
+
+[01:28:20] Caller 2 (Michelle):  
+and
 
 [01:28:21] Art Bell:  
 That's true.
@@ -2960,7 +2966,13 @@ Mm-hmm.
 Yeah, Lancaster County.
 
 [02:14:55] Art Bell:  
-That's right. And they wouldn't notice until everybody began to come, and take from them what they have, and then they'd notice.
+That's right. And they wouldn't notice until everybody began to come, and take from them
+
+[02:15:02] Caller 10 (John):  
+Yeah.
+
+[02:15:02] Art Bell:  
+what they have, and then they'd notice.
 
 [02:15:05] Caller 10 (John):  
 Exactly. Okay. The question for your guest is that have I'm a telemarketer, which means I call all across the country every day for a living, and I've been getting these for a year now. Actually, it's nothing new. I try to call certain area codes, and I keep getting recording that says all circuits are busy.
@@ -3464,7 +3476,13 @@ Well, yes, there's a water vapor, a little bit of water vapor,
 A bit of water, and cold to the touch,
 
 [02:35:41] Caller 13:  
-Cold to the touch. And he says it uses implosion. It's a relatively simple device.
+Cold to the touch.
+
+[02:35:43] Art Bell:  
+Uh-huh.
+
+[02:35:43] Caller 13:  
+And he says it uses implosion. It's a relatively simple device.
 
 [02:35:48] Art Bell:  
 Implosion.

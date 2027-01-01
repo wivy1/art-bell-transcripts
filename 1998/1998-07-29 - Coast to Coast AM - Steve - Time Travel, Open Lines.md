@@ -902,7 +902,13 @@ You bet.
 All right. Take care. Now that sounded very much like the other caller, didn't it? With regard to what we have to look forward to politically. Well, I must say we're getting a new twist tonight. This is the first time that I have ever actually received calls from the future. This is a new one. All right. Once again, to my time traveler line, you're on the air. Hello.
 
 [01:07:20] Caller 9 (Ed):  
-Yeah. This is Ed, and I'm from the year- Excuse me.
+Yeah. This is Ed, and I'm from the year-
+
+[01:07:22] Art Bell:  
+Ed?
+
+[01:07:23] Caller 9 (Ed):  
+Excuse me?
 
 [01:07:24] Art Bell:  
 Your name is Ed.
@@ -1664,19 +1670,19 @@ All right. All right. So we'll leave the timeline open. The timeline is area cod
 Hi, Art.
 
 [01:44:23] Art Bell:  
-Hello. How are you?
+Hello.
 
-[01:44:24] Caller 15:  
-I'm fine.
+[01:44:23] Caller 15:  
+How are you?
 
-[01:44:25] Art Bell:  
-Tell us when you are from.
+[01:44:24] Art Bell:  
+I'm fine. Tell us when you are from.
 
 [01:44:27] Caller 15:  
 I am from 1998, but I have been shown 2013.
 
 [01:44:34] Art Bell:  
-You have been shown 2013. Have you traveled?
+You have been shown two thousand thir- Have you traveled to two thousand-
 
 [01:44:38] Caller 15:  
 I have been taken there.
@@ -3566,7 +3572,13 @@ Mm-hmm. And I came back. In fact, I came back four days from now, and I heard th
 You would have known, of course.
 
 [03:08:19] Caller 33 (USA 37 million):  
-Yes, in fact, I can even give you something that you can find out before your next program. All right. Excusing that, what not your next program because your next program is Thursday night, Friday morning.
+Yes, in fact, I can even give you something that you can find out before your next program.
+
+[03:08:24] Art Bell:  
+All right.
+
+[03:08:26] Caller 33 (USA 37 million):  
+Excuse me. Well, not your next program because your next program is Thursday night, Friday morning.
 
 [03:08:29] Art Bell:  
 Right.

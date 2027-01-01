@@ -642,10 +642,10 @@ Well, start feeding.
 Start feeding.
 
 [00:31:49] Art Bell:  
-Yeah, go ahead. What do you need?
+Yeah, go ahead.
 
 [00:31:50] Caller 12:  
-What do you need?
+What do you need? What do you need?
 
 [00:31:53] Art Bell:  
 You. You called me.
@@ -1391,7 +1391,13 @@ We were talking about this just a, I don't know, about a week ago, and she said 
 Ghost of a fat person.
 
 [00:48:18] Caller 19:  
-Yeah, it was. Yeah, chunkier. It was. It was like a steam or a mist. Huh. It was just, well, mischievous. Heck, we all liked it. We nicknamed it Sam for lack of a better name. And it did its practical jokes and stuff, and we kind of all accepted it and loved it. Then a few years later, we moved, and it moved with us.
+Yeah, it was. Yeah, chunkier. It was. It was like a steam or a mist.
+
+[00:48:22] Art Bell:  
+Uh-huh.
+
+[00:48:23] Caller 19:  
+It was just, well, mischievous. Heck, we all liked it. We nicknamed it Sam for lack of a better name. And it did its practical jokes and stuff, and we kind of all accepted it and loved it. Then a few years later, we moved, and it moved with us.
 
 [00:48:40] Art Bell:  
 Well, all I can say is that I hope that if I die and I remain here as a spirit or a poltergeist, then I am not reduced to an eternity of at best playing practical jokes on people. Much as I may enjoy them in this life, doing it for eternity, plugging in coffee pots in the middle of the night or something, for grins for eternity is not my idea of real fun. But of course, maybe that's the ultimate punishment for a practical joker in this life. Cosmic justice. East of the Rockies, you're on the air. Hi.
@@ -1592,10 +1598,16 @@ Well, he doesn't get ratings.
 Well, okay, fine, but when you talk about your viewing audience, has to go through a processing of this.
 
 [00:54:04] Art Bell:  
-I have a listening audience.
+I have a listening audience, sir.
 
 [00:54:06] Caller 21:  
-A listening audience. Right. I believe I have, and I believe that Courtney Brown is disingenuous. That's all. And I think that when you get close to this kind of stuff that you're getting into, you're playing with a power that is beyond our belief system. And people get kind of funny when they get around this kind of information. And you have to be a certain type of person to be able to receive this kind of information and not allow it to change you or entice you into other things. And it's very, very difficult. You're dealing with highly spiritual matters, you're trying to-
+A listening audience.
+
+[00:54:07] Art Bell:  
+Right.
+
+[00:54:09] Caller 21:  
+I believe I have, and I believe that Courtney Brown is disingenuous. That's all. And I think that when you get close to this kind of stuff that you're getting into, you're playing with a power that is beyond our belief system. And people get kind of funny when they get around this kind of information. And you have to be a certain type of person to be able to receive this kind of information and not allow it to change you or entice you into other things. And it's very, very difficult. You're dealing with highly spiritual matters, you're trying to-
 
 [00:54:48] Art Bell:  
 Not not not in this case.
@@ -1958,7 +1970,13 @@ And what channel would that be?
 KLIF. K-L-I-F in Dallas. I'm taking a second here to look and find out. Let me see, KLIF in Dallas would be 570 on the AM dial.
 
 [01:09:13] Caller 25:  
-570\. Okay. All right. The thing about him, Steven Gibbs, I was- remember he was saying to get it. Now, this before I ask the question, now it's not battery operated, the time machine, right?
+570\. Okay.
+
+[01:09:14] Art Bell:  
+All right?
+
+[01:09:16] Caller 25:  
+The thing about him, Steven Gibbs, I was- remember he was saying to get it. Now, this before I ask the question, now it's not battery operated, the time machine, right?
 
 [01:09:28] Art Bell:  
 No.
@@ -4597,10 +4615,16 @@ The fringe, right?
 The gold fringe.
 
 [02:50:46] Art Bell:  
-Gold fringe.
+Gold fringe. All right, I-
 
-[02:50:46] Caller 61 (Thor):  
-All right. That gold fringe is illegal according to Title 4 of the United States Code.
+[02:50:47] Caller 61 (Thor):  
+That gold fringe is illegal according to
+
+[02:50:48] Art Bell:  
+Right.
+
+[02:50:48] Caller 61 (Thor):  
+Title 4 of the United States Code.
 
 [02:50:50] Art Bell:  
 All right. I appreciate your call, and I'm very very very familiar with all of your arguments. But in reality, the other rights that you suggest you are not able to be part of right now, you are part of. So it's like you answered yes to that. "Well, it would appear so," and just sort of kept on going. Why didn't that stop your argument? First-time caller line. You're on the air. Hi.

@@ -742,7 +742,13 @@ Do you think our official policy, James, is to fire at these craft?
 I do believe it is. It may be changing because of a lot of the work with the exopolitics groups and it depends on which base commander is involved. Some of them say just observe it, you know, don't fire on it, just observe it, and others, you know, might say go ahead and fire on it. And I don't know what the exact official policy is, but it is to greet them with aggression.
 
 [01:09:00] Art Bell:  
-Well, since you get to speak with them or communicate with them, James, what is their official reaction to being shot at?
+Well, since you get to speak with them or communicate with them, James,
+
+[01:09:04] James Gilliland:  
+Mm-hmm.
+
+[01:09:05] Art Bell:  
+What is their official reaction to being shot at?
 
 [01:09:09] James Gilliland:  
 Ah, they just said we'll come back again. You know,
@@ -1257,9 +1263,15 @@ But we've got some really good footage of these ships, and people are trying to 
 Yeah, they tried to tell me it was swamp gas, but
 
 [02:03:14] James Gilliland:  
-Yeah, that was J. Allen Hynek's favorite. Yep.
+Yeah, that was J. Allen Hynek's favorite-
 
-[02:03:17] Art Bell:  
+[02:03:17] Caller 9 (Kent):  
+Yep.
+
+[02:03:18] James Gilliland:  
+Favorite-
+
+[02:03:18] Art Bell:  
 Okay, Kent, thank you very much. Listen, John and Lisa, and they give their last name in Saylorsburg, Pennsylvania, say, my wife and I are regular listeners. We took part in your experiment. We went outside, and we saw two lights in the sky. Just incredible. These are big white lights. Glad to be a part of this. Now, these are beginning to flood in, and I only, of course, you know, I only get samples, but I wonder what we've done here. Interesting. All right, I believe it's Solomon in Vancouver, BC. Oh, Vancouver, you're on with James.
 
 [02:03:56] Caller 10 (Solomon):  
@@ -1567,13 +1579,13 @@ You're absolutely right.
 So you got a picture of a light.
 
 [02:22:18] Caller 15 (Robert):  
-The only thing that I could say to that, Art, is that I don't care what anybody thinks. It was
+The only thing that I could say to that, Art, is that I don't care what anybody thinks. It was the experience that-
 
 [02:22:24] Art Bell:  
 I hear you.
 
-[02:22:24] Caller 15 (Robert):  
-That it was the experience that I took home. That I felt that something connected with me. It felt my intention, and it tried to communicate back with me. And people can nay say all they want. I have that for my own, and my wife saw it herself with her very eyes. And if I can't recommend this ranch more, James was a wonderful host. This was a great place to stay. If people are in doubt, they need to go visit. Take the opportunity, you know, Seth Shostak from SETI. Go, go to the ranch. Have a look for yourself. If you devote your life to researching UFOs, this should be the first place you should go.
+[02:22:25] Caller 15 (Robert):  
+It was the experience that I took home. That I felt that something connected with me. It felt my intention, and it tried to communicate back with me. And people can nay say all they want. I have that for my own, and my wife saw it herself with her very eyes. And if I can't recommend this ranch more, James was a wonderful host. This was a great place to stay. If people are in doubt, they need to go visit. Take the opportunity, you know, Seth Shostak from SETI. Go, go to the ranch. Have a look for yourself. If you devote your life to researching UFOs, this should be the first place you should go.
 
 [02:23:03] Art Bell:  
 I, Robert, I would love nothing more than to send Seth to the ranch, but probably have to take him shackled. He doesn't really want to look into that sort of thing, and that's why. Yes, this experiment makes sense to me. After all, all the experiments I did way back when were intent involved before it became fashionable to do so. And so, so many people like James tell me over and over and over again that it is intent. And even when you go out with a flashlight or a laser or something else and shine it back at these things, and then they react in some way, that too is intent. It's just a little more active. That's all. So we're not done yet. At the end of the program, I'm going to ask everybody to once again spend several minutes in intense concentration trying to get something to appear in our skies.

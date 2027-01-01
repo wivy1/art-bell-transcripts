@@ -41,7 +41,13 @@ No.
 No, huh? And that's India's bitching about that, and I suppose in a sense we are too. What What do you really think that the U.S. position in all this is? I had Richard C. Hoagland on the other night. You know what he said? He said that we have the technology to actually blast those things in the lift phase and prevent that war essentially from occurring. We we we do you think we do?
 
 [00:06:37] Stephen Quayle:  
-Yes, I do. But I think what Richard C. Hoagland's missing is the fact that you can have low low very low technology delivery systems. You know, we're talking about missiles. In an intercontinental ballistic missile... We have our different space-based weapons platforms that are operational. But when you're talking about some of the really short-range ballistic missiles, I don't think that we have the time because again, seven minutes. Now, if we wanted to facilitate and basically target each and every launcher, and my question is, could we find them all? We couldn't seemingly find all the scuds during Desert Storm. You remember when Saddam Hussein was moving them around the desert? I would just say this: I find it highly unlikely because pretty much Pakistan's going to be using F-16 aircraft. They're going to be using aircraft, you know, nuclear bombs in addition to their missiles, and I can tell you this: no one ever tells the truth. You can bet your bottom dollar when they're saying they have this many, they probably have more. So, you know, really trying to focus in on who's got what is almost maybe it's counterproductive. The point is, is that these guys, both these countries, have to understand that this isn't just you know throwing sticks and stones with a bigger stick and a bigger stone. That the ramifications are going to be awesome. Getting back to your question, could it be used as let's just call it this: a guinea pig type exchange to bring about a you know a change in world perspective?
+Yes, I do. But I think what Richard C. Hoagland's missing is the fact that you can have low low very low technology delivery systems. You know, we're talking about missiles. In an intercontinental ballistic missile... We have our different space-based weapons platforms that are operational.
+
+[00:06:55] Art Bell:  
+Right.
+
+[00:06:55] Stephen Quayle:  
+But when you're talking about some of the really short-range ballistic missiles, Art, I don't think that we have the time because again, seven minutes. Now, if we wanted to facilitate and basically target each and every launcher, and my question is, could we find them all? We couldn't seemingly find all the scuds during Desert Storm. You remember when Saddam Hussein was moving them around the desert? I would just say this: I find it highly unlikely because pretty much Pakistan's going to be using F-16 aircraft. They're going to be using aircraft, you know, nuclear bombs in addition to their missiles, and I can tell you this: no one ever tells the truth. You can bet your bottom dollar when they're saying they have this many, they probably have more. So, you know, really trying to focus in on who's got what is almost maybe it's counterproductive. The point is, is that these guys, both these countries, have to understand that this isn't just you know throwing sticks and stones with a bigger stick and a bigger stone. That the ramifications are going to be awesome. Getting back to your question, could it be used as let's just call it this: a guinea pig type exchange to bring about a you know a change in world perspective?
 
 [00:08:05] Art Bell:  
 It's a real macabre way to look at all this for sure.
@@ -1682,7 +1688,13 @@ I 16 months ago discovered Bruce Moen's website and began reading his first book
 Right.
 
 [01:59:17] Caller 1 (Jenny):  
-October of last year, I attended his workshop. But long before I got to his workshop, I had been very interested in wanting to know why I was here, what this was all about. I felt I had the right to not only ask those questions, but to get proof that there is life beyond what we call death from my own direct experience. Why couldn't I go and find out for myself?
+October of last year, I attended his workshop. But long before I got to his workshop, I had been very interested in wanting to know why I was here, what this was all about. I felt I had the right to not only ask those questions, but to get proof that there is life beyond what we call death from my own direct experience.
+
+[01:59:41] Art Bell:  
+Sure.
+
+[01:59:41] Caller 1 (Jenny):  
+Why couldn't I go and find out for myself?
 
 [01:59:43] Art Bell:  
 Right. Exactly. That's what this program is all about.
@@ -2054,7 +2066,7 @@ Yes, in fact, in my third book, Voyages into the Afterlife, there's quite a bit 
 Would you go as far as say, like a hive mentality?
 
 [02:22:40] Bruce Moen:  
-Yes, and I would say that that my understanding of what telepathic meant was very, very thin and watery compared to what it's really like. These individuals essentially, because of the evolutionary path of consciousness they chose, essentially all used and had access to the same mind, and it required that their existence be a very cooperative existence in which none of them expressed strong individual thoughts or experiences, they disturb that that mind they all shared. So hive mentality, as long as we keep the Borg out of it, yeah, it's similar.
+Yes, and I would say that that my understanding of what telepathic meant was very, very thin and watery compared to what it's really like. These individuals essentially, because of the evolutionary path of consciousness they chose, essentially all used and had access to the same mind, and it required that their existence be a very cooperative existence in which none of them expressed strong individual thoughts or experiences, lest they disturb that that mind they all shared. So hive mentality, as long as we keep the Borg out of it, yeah, it's similar.
 
 [02:23:26] Art Bell:  
 There are going to be a lot of people, Bruce, who are going to want to know more about what you do. We have an obvious link on our website to your website. That would be a beginning point. You have books. We also have a link that would take people to like `amazon.com` or whatever, and they can get your books. Or do you have an email address that you would care to give out? Think hard before you do that.

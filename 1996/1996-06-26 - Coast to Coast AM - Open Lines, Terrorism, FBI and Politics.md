@@ -837,7 +837,25 @@ Well, in the '20s, there seemed to be a parallel with now times. Now, a bunch of
 The rich have always become richer.
 
 [01:01:46] Caller 13:  
-Wait, but they had the laissez-faire trickle-down policies. They know they know how to make money. And they had groups called conservative naturalists who were like the Christian Right. They had a guy named Evans who was against immigration and of people of you know say dark skin, but they liked it when white Europeans came over, and the same as the racism of the KKK. They had the flappers, who didn't represent the majority of people at the time.
+Wait, but they had the laissez-faire trickle-down policies.
+
+[01:01:49] Art Bell:  
+They know they know how to make money.
+
+[01:01:51] Caller 13:  
+And they had groups called conservative naturalists who were like the Christian Right. They had a guy named Evans who was against immigration and of people of you know say dark skin, but they liked it when white Europeans came over,
+
+[01:02:09] Art Bell:  
+Mm-hmm.
+
+[01:02:09] Caller 13:  
+and the same as the racism of the KKK. They had the flappers,
+
+[01:02:15] Art Bell:  
+All right.
+
+[01:02:15] Caller 13:  
+who didn't represent the majority of people at the time.
 
 [01:02:18] Art Bell:  
 Right, you are. Listen, I've got to run, dear. I still maintain the racism today, such as it is, is more like a blind hatred. It's not at all what it was when it was mainly segregationist. We'll be right back.
@@ -2281,7 +2299,7 @@ Okay, let me turn it off. My name is Rex, and I'm from San Diego, California, No
 Hi, Rex. Glad to have you.
 
 [02:22:18] Caller 31 (Rex):  
-Oh, great, great. Now, I just want to-I have a little, a few philosophies I'd like to express, and well, when was 25 years ago, when I got met my wife, I told her, "Well, maybe someday I'm going to rule the world." But times change, and I came up with an organization back in the '70s. I called Upbase. It stood for United United Peace Foundation and Cultural Exchange. That did that went nowhere. Then I came up with another idea called Ideas, which stood for International Democratization and Equality for All.
+Oh, great, great. Now, I just want to-I have a little, a few philosophies I'd like to express, and well, when was 25 years ago, when I got met my wife, I told her, "Well, maybe someday I'm going to rule the world." But times change, and I came up with an organization back in the '70s. I called UPFACE. It stood for United United Peace Foundation and Cultural Exchange. That did that went nowhere. Then I came up with another idea called Ideas, which stood for International Democratization and Equality for All.
 
 [02:23:02] Art Bell:  
 Too too long an acronym. There's a problem with it right there.

@@ -1468,7 +1468,7 @@ How could I find maybe a hypnotherapist or regression therapist that's legitimat
 Well, there's only a handful of us around. There's Yvonne Smith in Los Angeles, there's me in the East Coast. There's Jed Turnbull in New York, and a couple of other people. A lot of people have agendas. You have to be very careful. They think that these beings are here to help us, to save us, to heal us, to heal the earth, to heal everything, and they're just wonderful, and they're light beams, and they dance with them, and this and that. And that is just not what people tell me, and or my colleague Budd Hopkins, who when he was doing this, were at work.
 
 [02:20:54] Caller 12 (Mark):  
-Okay, well I just I'm in Northern California, and I just if there is any way I can try to find someone that's legitimate, I don't know how. That's what I'm worried about.
+Okay, well I just I'm in Northern California, and I just if there is any way I can try to find someone that's legitimate, I don't know how. That's what I'm worried about, the people who want to scam-
 
 [02:21:02] David Jacobs:  
 Somebody in- yeah, there used to be somebody in San Francisco, but I think that she sort of gave up on it, so I there used to be more people who did this work. I had a whole long list of people, and now there's very few people left. And

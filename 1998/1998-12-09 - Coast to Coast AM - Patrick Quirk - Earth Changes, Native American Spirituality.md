@@ -739,7 +739,13 @@ Yes.
 As a matter of fact, I have six new ones, and I have been in front of the computer for the last year and a half for about 18 hours a day. They are, you can look at them. Go to Art's website and then tap on the `energymedicineassn.com`. There's treatments and synopses in them. Right now, we're working with some Hollywood producers that are interested, and we're talking back and forth. We're still in a talking state. For all six books, to do movies and TV series on them.
 
 [01:01:16] Caller 1 (Waldo):  
-Well, I got chills, man. I'm so happy for you.
+Well,
+
+[01:01:16] Patrick Quirk:  
+And-
+
+[01:01:16] Caller 1 (Waldo):  
+I got chills, man. I'm so happy for you.
 
 [01:01:19] Patrick Quirk:  
 It's wonderful.
@@ -1857,7 +1863,13 @@ Yes.
 I went out snowshoeing the other day, and I walked by this little runoff. It's like a tiny, tiny little creek, and I was really shocked to see that it was still running because it's been, you know, 20-degree, 15-degree weather, and the thing is that the top is frozen, but the water underneath is running, and I've never seen that before.
 
 [01:58:47] Art Bell:  
-Yeah, yeah. Oh, there's no question about it. The permafrost is in fact melting.
+Yeah, yeah. Oh, there's no question about it.
+
+[01:58:49] Caller 12 (Lynn):  
+Yeah, there's something going on.
+
+[01:58:49] Art Bell:  
+The permafrost is in fact melting.
 
 [01:58:52] Caller 12 (Lynn):  
 Yeah.

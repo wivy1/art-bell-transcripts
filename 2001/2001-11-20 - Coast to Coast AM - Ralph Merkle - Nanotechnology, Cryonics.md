@@ -349,7 +349,7 @@ But sex should be accomplished. Listen. Okay, the act of reproduction can be acc
 Good Lord.
 
 [00:24:45] Caller 3 (J.C.):  
-I'm so righteous. I am I'm done and won.
+I'm so righteous. I am I'm done in one.
 
 [00:24:48] Art Bell:  
 JC, you know something? I've never asked you that. I'd like to ask. Are you married?
@@ -1522,16 +1522,34 @@ No heroics.
 No heroics. Even if it could revive me for a little bit, I don't want that. Now, when we think about where medical technology is going in the future, 100 years from now, I think we'll have a very different definition of death.
 
 [01:36:58] Art Bell:  
-May I ask you a hard question? You're good. You're good at evading them. So let's see how you do with this one. If you had the ability to instruct your physicians that you wished, at your command, to be cryogenically separated from your yes, yes, have your head separated and cryogenically preserved prior to clinical death, if you were legally able to instruct them in that manner? Would you do so?
+May I ask you a hard question?
+
+[01:37:00] Ralph Merkle:  
+Sure.
+
+[01:37:00] Art Bell:  
+You're good. You're good at evading them. So let's see how you do with this one. If you had the ability to instruct your physicians that you wished, at your command, to be cryogenically separated from your-
+
+[01:37:19] Ralph Merkle:  
+Cryonically.
+
+[01:37:19] Art Bell:  
+Yes, yes, have your head separated and cryonically preserved prior to clinical death, if you were legally able to instruct them in that manner? Would you do so?
 
 [01:37:31] Ralph Merkle:  
 Well, that would depend on the circumstances. Obviously, if I'm terminally ill,
 
 [01:37:36] Art Bell:  
-Yes, and
+Yes.
 
 [01:37:36] Ralph Merkle:  
-I have no other alternatives available,
+And I have
+
+[01:37:37] Art Bell:  
+Right.
+
+[01:37:37] Ralph Merkle:  
+no other alternatives available,
 
 [01:37:39] Art Bell:  
 You're terminally ill,
@@ -2326,7 +2344,13 @@ In suspended animation as well. You got to wonder. You put someone to sleep for 
 Right.
 
 [02:22:30] Caller 14:  
-My second question on the subject of nanotechnology, I did read somewhere recently, and I can't quote exactly where, that it is possible that these nanobots would be powered by artificial intelligence that comes from quantum computers or quantum technology. Does that sound familiar to you?
+My second question on the subject of nanotechnology, I did read somewhere recently, and I can't quote exactly where, that it is possible that these nanobots would be powered by artificial intelligence that comes from quantum computers or quantum technology.
+
+[02:22:53] Art Bell:  
+Mm-hmm.
+
+[02:22:53] Caller 14:  
+Does that sound familiar to you?
 
 [02:22:55] Ralph Merkle:  
 Well, that's a mix. There are such things as quantum computers. Right now, they're in their infancy. The last time I heard, they only had a few qubits. Quantum computers have qubits, and normal computers have bits. Quantum computers have been the object of a lot of research. If you want to have a intelligent computer, then you're going to need a lot of computational power. It's probably going to be a little bit bigger physically than something you'd pack into a device, a small device that was floating around inside the body. But a slightly larger device might have a fair amount of computational power in it.
@@ -2473,7 +2497,7 @@ Yes, and so then why are you not concerned, doctor, that this would also fall in
 Well, I think about this way. I mean, we need to ensure that this technology is developed and deployed and used by responsible parties, and so we have to do our best to move things in that direction. Obviously, if you look at the future and you say, here is a new technology, what are the possible scenarios? There are a whole range of scenarios, and what we want to do is say, you know, some of those scenarios we don't want to have happen, and other scenarios look pretty good. Let's try and move things towards the scenarios that look pretty good and away from the scenarios that look pretty bad, and that means helping and encouraging the good guys to develop new technology and make sure we understand it. Now, I think we all understand that if we have good advances in technology, if we have the technological edge, then that helps us when things become a little bit confused and problems occur.
 
 [02:34:28] Art Bell:  
-Okay, wild line, you're on the air with Dr. Ralph Merkle. Hi.
+Okay, wildcard line, you're on the air with Dr. Ralph Merkle. Hi.
 
 [02:34:32] Caller 19 (Brad):  
 Hi, Dr. Ralph Merkle. This is Brad in Poulsbo, Washington. I'm listening to you guys on.

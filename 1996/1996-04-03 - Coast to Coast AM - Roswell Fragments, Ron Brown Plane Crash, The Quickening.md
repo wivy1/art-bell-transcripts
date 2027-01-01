@@ -544,7 +544,13 @@ Why is that?
 In fact, those are a lot of the jobs that Americans will not repeat, will not take,
 
 [00:43:24] Caller 10:  
-Because they pay 50¢ an hour. No, let's arrest these people, put them in jail if they aren't going to pay minimum wage. In fact, we ought to give our people healthcare. Everybody ought to have healthcare if they're willing to work for a living.
+Because they pay 50¢ an hour.
+
+[00:43:27] Art Bell:  
+No.
+
+[00:43:27] Caller 10:  
+Let's arrest these people, put them in jail if they aren't going to pay minimum wage. In fact, we ought to give our people healthcare. Everybody ought to have healthcare if they're willing to work for a living.
 
 [00:43:37] Art Bell:  
 Well,
@@ -553,13 +559,13 @@ Well,
 You know, as long as you, as long as, and these people are all getting rich out there. These small businessmen and these ranchers-they're all getting rich. They're using this illegal. Let's put them in jail. It'd dry up the immigration problem.
 
 [00:43:50] Art Bell:  
-Thanks, sir.
+Think so, eh?
 
 [00:43:51] Caller 10:  
-They don't want to. See, people are making money off these illegal aliens coming in here.
+But they don't want to. See, people are making money off these illegal aliens coming in here.
 
 [00:43:57] Art Bell:  
-Well,
+Well, there's nothing-
 
 [00:43:57] Caller 10:  
 You know, the taxpayer might be taking it.
@@ -1902,16 +1908,16 @@ This is Mike from Encinitas.
 Yes, Mike.
 
 [02:11:15] Caller 23 (Mike):  
-I first of all want to say your international line is very entertaining. I think it's excellent.
+I first of all want to say your international line is very entertaining. I think it's excellent, man.
 
 [02:11:20] Art Bell:  
 It is, isn't it?
 
 [02:11:21] Caller 23 (Mike):  
-Yeah, it's really neat. And like the people that are coming through are like it's something else. First, maybe, maybe,
+Yeah, it's really neat. And like the people that are coming through are like it's something else. First, I was going to tell you-
 
-[02:11:27] Art Bell:  
-Maybe, maybe I'm going to jab everybody and I'm going to call it One World Radio.
+[02:11:26] Art Bell:  
+Maybe, maybe, maybe, maybe I'm going to jab everybody and I'm going to call it One World Radio. Oh, yeah.
 
 [02:11:31] Caller 23 (Mike):  
 Well, you know, you deserve it. I'll tell you that definitely.
@@ -2628,10 +2634,16 @@ Yes, it was beautiful on the evening news. The top nine-tenths of the moon was g
 I recall
 
 [02:43:26] Caller 16 (Bowman):  
-About aliens, and I hope you misspoke when you said we need illegal aliens, and you were referring.
+About aliens, and I hope you misspoke when you said we need illegal aliens, and you were referring to farm workers.
 
 [02:43:34] Art Bell:  
-I did. I of course I did. I got a quick fax from Doc Barry that I didn't even respond to. On that, there's something wrong with your phone.
+I did. I of course I did. I got a quick fax from Doc Barry that I didn't even respond to on that.
+
+[02:43:38] Caller 16 (Bowman):  
+Oh.
+
+[02:43:39] Art Bell:  
+There's something wrong with your phone.
 
 [02:43:41] Caller 16 (Bowman):  
 Well, very possible. Yeah, I'm out here delivering my papers.

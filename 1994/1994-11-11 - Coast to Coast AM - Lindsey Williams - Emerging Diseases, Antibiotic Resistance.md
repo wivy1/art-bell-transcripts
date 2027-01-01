@@ -681,7 +681,13 @@ All right. This- the first newspaper was dated August the 31st, and the second o
 Of this year?
 
 [01:02:14] Lindsey Williams:  
-1993, and the second one is dated October the 27th, 1993. Just a two-month period, and it's spreading in the schools. Of course, you probably noticed in- let me dig it out here right quick- in, what was it? Time magazine. In their article, they talked about the outbreak of tuberculosis in a certain area of California. Let me read this one. Newspaper accounts publicized a startling flare-up of tuberculosis that was first detected last year in a high school in Westminster, California. Now, this is right out of the Newsweek or Time magazine.
+1993.
+
+[01:02:15] Art Bell:  
+Mm-hmm.
+
+[01:02:16] Lindsey Williams:  
+And the second one is dated October the 27th, 1993. Just a two-month period, and it's spreading in the schools. Of course, you probably noticed in- let me dig it out here right quick- in, what was it? Time magazine. In their article, they talked about the outbreak of tuberculosis in a certain area of California. Let me read this one. Newspaper accounts publicized a startling flare-up of tuberculosis that was first detected last year in a high school in Westminster, California. Now, this is right out of the Newsweek or Time magazine.
 
 [01:02:53] Art Bell:  
 All right, Lindsey. At that point, I've got to hold you up for a moment. Relax. We'll be back to you after the bottom out of the hour break. Lindsey Williams, my guest. His book is "You Can Live!" He talks about new diseases, and we're going to continue doing that. Is this appropriate bumper music or what? We're coming back from the break, and we'll open the telephone lines. Stay right where you are. You're listening to the CBC Radio Network.
@@ -1222,7 +1228,7 @@ It definitely worked.
 Lindsey, why would we not think that it would be a sort of psychological placebo? Depression is a mental condition, and he thought it was caused by that. Had it removed, and how can we not know that it's just a placebo?
 
 [01:36:51] Caller 8 (Ron):  
-Well, I think we each individual is their own best doctor by knowing yourself and knowing your, you know,
+Well, I think we each individual is their own best doctor by knowing yourself and knowing your, you know, the person.
 
 [01:36:56] Art Bell:  
 Right. That's okay, sir. That's a fair question, Lindsey. The question goes to you, though.

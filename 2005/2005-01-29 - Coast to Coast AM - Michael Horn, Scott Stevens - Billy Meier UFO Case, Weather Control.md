@@ -1187,7 +1187,7 @@ It put up time lapse. Put up time lapse and take. You could do. You could verify
 All right.
 
 [01:32:21] Scott Stevens:  
-And they don't match, or they just -
+And they don't match, Art. They just don't match.
 
 [01:32:23] Art Bell:  
 They don't match. Which means there has to be manipulation. There's no other.
@@ -1415,7 +1415,7 @@ God, I see it.
 Oh, oh, I see it so clearly. I see it, and it's taken what should have been. Well, that's really odd. I must admit, that's really, really odd.
 
 [01:41:24] Scott Stevens:  
-Yep. And see, that should have been a continuous band of showers, and that was a Sunday afternoon where I had expected a quarter to a third of an inch worth.
+Yep. And see, that should have been a continuous band of showers, and that was a Sunday afternoon where I had expected a quarter to a third of an inch worth of rainfall.
 
 [01:41:33] Art Bell:  
 Okay, I want the audience really to get here, so let's explain once again, please. We're at something called visible satellite imagery. You go down the left-hand side of the page until you get to phenomena, and then is that correct? And then visible satellite imagery.
@@ -1883,7 +1883,13 @@ Of what?
 I guess an electrified cube, because what I've come to basically just by inferring from radar and satellite information that there's this matrix, there's the whole Earth's weather has been digitized, and we find these little squares overlaid planet wide of various depths, of various widths. It's all programmable. It'll do what you need it to do.
 
 [02:01:57] Art Bell:  
-Let me ask you this: NEXRAD, the NEXRAD radar system. There's been a lot of controversy about that. A lot of people claim to have seen abnormal things in the NEXRAD images, right?
+Let me ask you this: NEXRAD.
+
+[02:02:00] Scott Stevens:  
+Mm-hmm.
+
+[02:02:00] Art Bell:  
+The NEXRAD radar system. There's been a lot of controversy about that. A lot of people claim to have seen abnormal things in the NEXRAD images, right?
 
 [02:02:11] Scott Stevens:  
 I've seen them. I've seen them. And you have to go through. And when we're presenting those radar animations to the public, you go through and delete what we call bad frames.
@@ -1982,13 +1988,7 @@ Whether you believe it or not is irrelevant.
 When you really lay this on somebody, it's pretty seriously convincing. Let me put it that way. I hope a lot of the audience that's going to call in in the next hour has had an opportunity to look at these websites or this website and these photographs. Really, it's odd.
 
 [02:06:33] Scott Stevens:  
-And what took me so long to come out is that when you visit the other weather modification sites and with the anomalies, there just isn't the understanding of the meteorology, those processes, meteorology behind it, so the terminology is bad, the assumptions are bad, and that's probably what took me the two or three years to say-
-
-[02:06:53] Art Bell:  
-All right, Scott, let's bring it all together.
-
-[02:06:56] Scott Stevens:  
-And then that just happened this fall and over the winter. But once it's laid out in front of you, we're beyond a reasonable doubt. You're beyond a reasonable doubt.
+And what took me so long to come out is that when you visit the other weather modification sites and with the anomalies, there just isn't the understanding of the meteorology, those processes, meteorology behind it, so the terminology is bad, the assumptions are bad, and that's probably what took me the two or three years to - "All right, Scott, let's bring it all together." And then that just happened this fall and over the winter. But once it's laid out in front of you, we're beyond a reasonable doubt. You're beyond a reasonable doubt.
 
 [02:07:07] Art Bell:  
 How should we proceed? Do you suppose, Scott? Do we want to discover who is doing this, why they're doing it, in how do you go from where you are now, knowing it is so, to finding out who's doing it and why?

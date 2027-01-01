@@ -168,7 +168,7 @@ That said, you know she caught hell for her comments.
 That's right.
 
 [00:23:29] Caller 4 (Andy):  
-But what actually happened was the reason for this was that she was actually bringing up comments about censoring other scientists that did not necessarily agree with her viewpoint that man is causing this. She was stating that anyone who would believe that man has no influence in the global warming proceed or process that's going on should be censored, and that's why she was getting it because I mean it's got to raise an eyebrow when you have a scientist not wanting, you know, commentary or inquiry on all different aspects of what could be causing it. And
+But what actually happened was the reason for this was that she was actually bringing up comments about censoring other scientists that did not necessarily agree with her viewpoint that man is causing this. She was stating that anyone who would believe that man has no influence in the global warming proceed or process that's going on should be censored, and that's why she was getting it because I mean it's got to raise an eyebrow when you have a scientist not wanting, you know, commentary or inquiry on all different aspects of what could be causing it. And that's why she was-
 
 [00:24:10] Art Bell:  
 What raises my eyebrows is when you know the scientists are welcome to have whatever view they want, but when our government begins to censor the scientists, then I get scared.
@@ -390,7 +390,7 @@ Absolutely, Art. Absolutely.
 All right, my friend. Thank you very much for the call. I suppose that's all it takes-is one absolutely convincing experience. West of the Rockies, in Indio, California. You're on the air, Michael.
 
 [00:38:08] Caller 7 (Michael):  
-Art. Welcome back to America. And
+Hello, Art. Welcome back to America. And-
 
 [00:38:10] Art Bell:  
 Thank you. Not a lot of time here.

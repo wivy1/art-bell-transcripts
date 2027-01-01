@@ -38,7 +38,13 @@ Ah, yes, indeed.
 Came through for you just like the problems kind of were helped along the way.
 
 [00:35:48] Art Bell:  
-Yeah, that's right. I think the Lord or the Force or you know whatever operates everything around here would be the one to thank.
+Yeah, that's right. I think the Lord or the Force or you know whatever
+
+[00:35:55] Caller 1 (Sunshine):  
+Whomever.
+
+[00:35:55] Art Bell:  
+operates everything around here would be the one to thank.
 
 [00:35:57] Caller 1 (Sunshine):  
 Right. Well, we're sure glad to have you. And that voice, it never changes. We don't care if you miss a few buttons. That voice will never change.
@@ -46,8 +52,11 @@ Right. Well, we're sure glad to have you. And that voice, it never changes. We d
 [00:36:05] Art Bell:  
 Well, I am liable to miss a few buttons, actually.
 
-[00:36:08] Art Bell:  
-I don't. I don't even remember where they all are, frankly.
+[00:36:09] Caller 1 (Sunshine):  
+I don't -
+
+[00:36:10] Art Bell:  
+I don't even remember where they all are, frankly.
 
 [00:36:13] Caller 1 (Sunshine):  
 Well, you'll have fun learning.
@@ -455,7 +464,13 @@ Yeah, that was a dramatic case, and really kicked off the year 2000. Wait until 
 What do you think 2001 is going to be like, and where are we headed from here? I know that's an impossible thing to ask, but you know I ask impossible things. So where do you think we're headed?
 
 [01:00:36] Peter Davenport:  
-I am one of the few UFO investigators who apparently cannot see future events clearly. So I try to avoid like that, I just don't know where we're going. But given the number of camcorders that are out there and the number of people who are now alert to this phenomenon, I can't help but believe that we're going to start getting some really good, unambiguous video footage of UFOs in the very near future. How near, I don't know.
+I am one of the few UFO investigators who apparently cannot see future events clearly. So I try to avoid statements like that.
+
+[01:00:45] Art Bell:  
+I had to ask. Yeah.
+
+[01:00:46] Peter Davenport:  
+I just don't know where we're going. But given the number of camcorders that are out there and the number of people who are now alert to this phenomenon, I can't help but believe that we're going to start getting some really good, unambiguous video footage of UFOs in the very near future. How near, I don't know.
 
 [01:01:05] Art Bell:  
 Do you think, Peter, that we could get a photograph or a testimonial or a combination thereof that would be so unambiguous that everybody would buy it? I see. I don't think we could.
@@ -638,10 +653,10 @@ Oh man, that's big.
 And that's relatively large, but it was low. I mean, it came out from the trees.
 
 [01:13:58] Art Bell:  
-Well, a semi and
+Well, a semi and -
 
 [01:13:59] Denise:  
-I was a little bit of elevated, so I was looking like right at it.
+And I was a little bit of elevated, so I was looking like right at it.
 
 [01:14:03] Art Bell:  
 Well, a semi and a half low is big.
@@ -977,7 +992,7 @@ Well, let me continue on. We decided the night that we got home that we would ke
 Of course,
 
 [01:33:47] Tim:  
-Just to give ourselves, I guess, some balance. And so, the first night back on November 1st, I'm downstairs and I'm watching TV and I hear a mumbling voice right outside the window. Well, I thought it was an overactive imagination. You know, I'm not going to put any credence into that, and so I ignored it. I heard it again. I said, "Well, it's probably the TV." So I walked over and I shut off the TV, and the whole room was quiet. And I heard it again. Well, needless to say, it was a rough night sleeping. The next day, my friend came over and we had our little notebooks, our pieces of paper, and said, "Hey, well, anything? You think of anything?" He's like, "Well, something really weird happened." He said, "My dad and I were in the living room last night, around one o'clock in the morning. We heard voices outside." I said, "Really?" He said, "Yeah." I said, "Did they happen to sound like this?" And the noise. I know this is going to sound ridiculous, but please bear with me. The noise sounded something like this. Binary sounding stuff, and so I made the noise for Jim. His eyes almost fell out of his head. He turned white, and you know, he just didn't want to talk about it anymore. He really just flipped out. Well, I handed him the sheet. I said I heard the same thing. He was like, "No way, no way." I said, "Yeah." So the next night, he and his girlfriend heard the same thing, but I didn't hear anything. The third night, on November the 3rd, 3:30 a.m., I woke up screaming at the top of my lungs, running through the house. I have no idea why. I was terrified. My heart was beating extremely fast, and I woke up pretty much every occupant in the house. And what's going on? What's going on? I have no idea. It felt like someone had touched me, and I woke up and I was screaming. And so I laid back down to sleep, and I looked over at the clock, and it was around about that time. It was around 3:32, 3:33, and I got that headache back again. And usually, what I'll do is, if I get a headache, I'll just try to breathe and relax, and you know, count to ten. Just try to do anything just to relax myself. And so I closed my eyes and I counted to ten, and I opened my eyes, and 15 minutes had passed, and I could not sleep. And I have to say, since then, every time I stay at anywhere, the clocks are always off by 15 minutes to 2 hours.
+Just to give ourselves, I guess, some balance. And so, the first night back on November 1st, I'm downstairs and I'm watching TV and I hear a mumbling voice right outside the window. Well, I thought it was an overactive imagination. You know, I'm not going to put any credence into that, and so I ignored it. I heard it again. I said, "Well, it's probably the TV." So I walked over and I shut off the TV, and the whole room was quiet. And I heard it again. Well, needless to say, it was a rough night sleeping. The next day, my friend came over and we had our little notebooks, our pieces of paper, and said, "Hey, well, anything? You think of anything?" He's like, "Well, something really weird happened." He said, "My dad and I were in the living room last night, around one o'clock in the morning. We heard voices outside." I said, "Really?" He said, "Yeah." I said, "Did they happen to sound like this?" And the noise. I know this is going to sound ridiculous, but please bear with me. The noise sounded something like this. Binary sounding stuff, and so I made the noise for Jim. His eyes almost fell out of his head. He turned white, and you know, he just didn't want to talk about it anymore. He really just flipped out. Well, I handed him the sheet. I said I heard the same thing. He was like, "No way, no way." I said, "Yeah." So the next night, he and his girlfriend heard the same thing, but I didn't hear anything. The third night, on November the 3rd, 3:30 a.m., I woke up screaming at the top of my lungs, running through the house. I have no idea why. I was terrified. My heart was beating extremely fast, and I woke up pretty much every occupant in the house. And "What's going on? What's going on?" I said, "I have no idea." It felt like someone had touched me, and I woke up and I was screaming. And so I laid back down to sleep, and I looked over at the clock, and it was around about that time. It was around 3:32, 3:33, and I got that headache back again. And usually, what I'll do is, if I get a headache, I'll just try to breathe and relax, and you know, count to ten. Just try to do anything just to relax myself. And so I closed my eyes and I counted to ten, and I opened my eyes, and 15 minutes had passed, and I could not sleep. And I have to say, since then, every time I stay at anywhere, the clocks are always off by 15 minutes to 2 hours.
 
 [01:36:37] Art Bell:  
 Well, these are all classic signs of abduction, right, Peter?

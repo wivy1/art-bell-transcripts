@@ -381,7 +381,7 @@ Well, this could be an extinction level event if it kicks up enough dust into th
 Well, what is Jade Helm going to do about an asteroid? I'm other than shoot some giant laser at it or something. I mean, the mobilizing, you know, doing drills with EMPs and mobilizing forces and all that stuff isn't going to do doodly squat for an asteroid, is it? So how would that be related?
 
 [00:20:47] Caller 5 (Ronald):  
-Well, Jade Helm is a military exercise that's been going on since July 15th out of Northern Command. I don't know if you've ever heard of Northern Command. Northern Command is
+No, but- Well, Jade Helm is a military exercise that's been going on since July 15th out of Northern Command. I don't know if you've ever heard of Northern Command. Northern Command is
 
 [00:20:56] Caller 7 (Michelle):  
 Yeah, but it's civilians. It's managing civilians. It's managing you know on the ground threats. It's not. I mean, it's you know you could make an argument that it's you know revolutionary takeover kind of stuff, but it's not something that's going to affect an asteroid. If an asteroid hits, it doesn't matter what kind of tanks or military or what you've got on the ground. It's gone, right? So how does that affect?
@@ -1395,16 +1395,22 @@ No, it's fine. It's fine. I'll let him languish there until I find the right per
 Well, I'd like to talk a little bit more about the 923 thing.
 
 [00:58:25] Art Bell:  
-Okay.
+Okay. Oh.
 
 [00:58:25] Caller 16 (Johnny):  
-Oh, are you familiar with the name Jonathan Jonathan Cahn?
+Are you familiar with the name Jonathan Jonathan Cahn?
 
 [00:58:29] Art Bell:  
 No.
 
 [00:58:31] Caller 16 (Johnny):  
-Okay, Jonathan Cahn is an author. He's a messianic Jew out of New York, and he is a very, very intelligent man. He's written two books. One called *The Harbinger*, which talks about the relationship between Isaiah 9:10 and what happened on 9/11, 2001. Okay. The second book is called *The Shemitah*, and we are in a year where the Shemitah becomes very, very important.
+Okay, Jonathan Cahn is an author. He's a messianic Jew out of New York, and he is a very, very intelligent man. He's written two books. One called *The Harbinger*, which talks about the relationship between Isaiah 9:10 and what happened on 9/11, 2001.
+
+[00:58:45] Art Bell:  
+Okay.
+
+[00:58:46] Caller 16 (Johnny):  
+The second book is called *The Shemitah*, and we are in a year where the Shemitah becomes very, very important.
 
 [00:58:53] Art Bell:  
 Okay.
@@ -1518,10 +1524,16 @@ Yeah, they definitely exist. I don't know. I don't see anybody. I don't see them
 Where are the FEMA camps?
 
 [01:03:47] Caller 16 (Johnny):  
-I don't know. You'd have to do the research on it. But you do. This is that sort of Alex Jones thing. There's a lot of Alex Jones references if you need the camps.
+I don't know. You'd have to do the research on it. But-
 
-[01:03:56] Art Bell:  
-All right, I appreciate your call, sir, and I take note and I'll try to look for a manhole cover, but we don't have many of those here in Pahrump. Jade Helm. All right, so I'm still searching for somebody who wants to debate my atheist, but we're in open lines, and so you're on the air.
+[01:03:50] Art Bell:  
+YouTube, for sure.
+
+[01:03:51] Caller 16 (Johnny):  
+This is that sort of Alex Jones thing. There's a lot of Alex Jones references to FEMA camps.
+
+[01:03:54] Art Bell:  
+I know. I know. All right, I appreciate your call, sir, and I take note and I'll try to look for a manhole cover, but we don't have many of those here in Pahrump. Jade Helm. All right, so I'm still searching for somebody who wants to debate my atheist, but we're in open lines, and so you're on the air.
 
 [01:04:21] Caller 17:  
 Hi, Art. I'm just don't have the heart to try to debate an atheist. That's just kind of pointless in my book. What I would like to talk about is some methods to get to Mars very quickly. And I did call at the end of the show last night and talk for a minute with
@@ -1680,14 +1692,54 @@ This is Nathan from Nashville.
 Yes.
 
 [01:10:34] Caller 19 (Nathan):  
-Yeah. I. I mean. I guess. I. I could. I'm the son of a Quaker clerk. I grew up in the. I mean, I would have some questions for your atheist. I'm not necessarily sure I could debate with him, but I mean tonight's been quite an interesting show with, you know, you got a bunch of people on here stating their best evidence is YouTube and stuff. It's really I haven't really heard.
+Yeah. I. I mean. I guess. I. I could. I'm the son of a Quaker clerk. I grew up in the. I mean, I would have some questions for your atheist. I'm not necessarily sure I could debate with him, but I mean tonight's been quite an interesting show with, you know, you got a bunch of people on here stating their best evidence is YouTube and stuff. It's really- I haven't really heard anybody-
 
 [01:11:00] Art Bell:  
-Well, when it actually comes right down to it, Nathan, that's about all they've got is YouTube. Now, now they might say they have their own inner inner feeling, feeling, you know, yeah, that feeling. I mean, look at Ronald. So much gut feeling that he's packing up the car, taking the wife running.
+Well, when it actually comes right down to it, Nathan,
+
+[01:11:04] Caller 19 (Nathan):  
+Yeah.
+
+[01:11:04] Art Bell:  
+That's about all they've got is YouTube. Now,
+
+[01:11:06] Caller 19 (Nathan):  
+Right.
+
+[01:11:07] Art Bell:  
+Now they might say they have their own inner inner feeling.
+
+[01:11:12] Caller 19 (Nathan):  
+Gut feeling.
+
+[01:11:12] Art Bell:  
+You know,
+
+[01:11:13] Caller 19 (Nathan):  
+Yeah.
+
+[01:11:13] Art Bell:  
+Yeah,
+
+[01:11:13] Caller 19 (Nathan):  
+Yeah.
+
+[01:11:14] Art Bell:  
+That feeling. I mean, look at Ronald.
+
+[01:11:15] Caller 19 (Nathan):  
+Except for the atheist.
+
+[01:11:16] Art Bell:  
+So much gut feeling that he's packing up the car, taking the wife running.
 
 [01:11:20] Caller 19 (Nathan):  
-Right, right, running for running for who knows where up north.
+Right, right, running for running for who knows where.
 
+[01:11:25] Art Bell:  
+Up north.
+
+[01:11:25] Caller 19 (Nathan):  
 Well, I mean, you know, I kind of tend to think sometimes the benefit of all this apocalyptic obsession may make people actually live like a more focused life if they think that maybe they only have a week to live. Maybe they'll actually get up and do something.
 
 [01:11:43] Art Bell:  
@@ -2671,7 +2723,7 @@ Mm-hmm.
 And he heard it walk away, and he waited like 15 minutes and went running back inside the house, and this was like at the time when I talked to him, he was. This was like 30 years before. I mean, 30 years ago, and he said from that point on, he's never been out camping ever since.
 
 [01:43:05] Art Bell:  
-I see. Well, you know, I think that that Bigfoot is reduced to that, and if it is, there needs to be some sort of government program to help him out in some way. I mean, Bigfoot dumpster diving? Oh, please. Let's go on the phone to Texas. Hello.
+I see. Well, you know, I hate to think that that Bigfoot is reduced to that, and if it is, there needs to be some sort of government program to help him out in some way. I mean, Bigfoot dumpster diving? Oh, please. Let's go on the phone to Texas. Hello.
 
 [01:43:23] Caller 26 (Don):  
 Hello.

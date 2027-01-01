@@ -71,10 +71,16 @@ Oh no, that's much better, Father. Please, Father, if you wouldn't mind,
 Yes,
 
 [00:08:46] Art Bell:  
-Describe a little bit of your history. I obviously you've been doing exorcisms for 30 years. I know you've advised two popes. Yes, but your history in the church generally.
+Describe a little bit of your history. I obviously you've been doing exorcisms for 30 years. I know you've advised two popes.
+
+[00:08:54] Malachi Martin:  
+Yes.
+
+[00:08:54] Art Bell:  
+But your history in the church generally.
 
 [00:08:56] Malachi Martin:  
-Well, my history in the church generally was that I became at 18. I entered a religious order called the Jesuits in Ireland. The war had just broken out. It was 8th of September 1939, and I went through the basic training of two years. And believe me, it was a basic training. They shaved your head, and took away your nice clean clothes, and gave you old patched clean clothes, and took away your oil cream, and you were old to Kilkenny, and they put you to bed at about a quarter to ten, and got you up at a quarter to five, and fed you like a gamecock, and you didn't study one book for two years. They concentrated on training your will and analysing it, and they cut your will down. They dissected it into its component parts and examined it, and found out if they could live with it, and could you conform to the rules, and if so, then they sort of fused those parts together with an ideology and then shot you out like a missile to study and to labor and to work.
+Well, my history in the church generally was that I became at 18. I entered a religious order called the Jesuits in Ireland. The war had just broken out. It was 8th of September 1939, and I went through the basic training of two years. And believe me, it was a basic training. They shaved your head, and took away your nice clean clothes, and gave you old patched clean clothes, and took away your Brylcreem, and your eau de Cologne, and they put you to bed at about a quarter to ten, and got you up at a quarter to five, and fed you like a gamecock, and you didn't study one book for two years. They concentrated on training your will and analysing it, and they cut your will down. They dissected it into its component parts and examined it, and found out if they could live with it, and could you conform to the rules, and if so, then they sort of fused those parts together with an ideology and then shot you out like a missile to study and to labor and to work.
 
 [00:10:00] Art Bell:  
 Father, that's very interesting. What you have just described, I'm sure, is was even tougher than certainly what I went through. I was in the Air Force and I went through basic training at Lackland, and their job was to almost try and break you. Maybe that's the wrong way to put it. In other words, they would instill in you discipline, and if you could not conform, you were out of there.
@@ -419,7 +425,7 @@ You've got, you've got the picture.
 I picture a war underway, one that at least at present we don't seem to be winning.
 
 [00:36:50] Malachi Martin:  
-That is about the lugubrious. The way you should state this very lugubrious fact: there is an intense war, and we are losing battle after battle. Now, we have a promise from Christ that ultimately we will win the war, or He will win it. But we're losing battle after battle, and it's obvious in everyday happenings, and it's obvious in the way our prelates and some of our priests are behaving, and in the dissolution of what was once a monolithic institution, an organization. Now, all the while I'm talking about the organization, not just the actual organization.
+That is about the lugubrious. The way you should state this very lugubrious fact: there is an intense war, and we are losing battle after battle. Now, we have a promise from Christ that ultimately we will win the war, or He will win it. But we're losing battle after battle, and it's obvious in everyday happenings, and it's obvious in the way our prelates and some of our priests are behaving, and in the dissolution of what was once a monolithic institution, an organization. Now, all the while I'm talking about the organization, Art, it's the actual organization.
 
 [00:37:30] Art Bell:  
 Yes.
@@ -830,13 +836,13 @@ They're all gone. Complete. The demon has departed. And the psychologist we've h
 All right, Father, let us move then to the why. I'm sure that any person so possessed, at some point, would ask you or the exorcist, "Why me?"
 
 [01:08:36] Malachi Martin:  
-Well, "Why me?" is one question. "Why ever anybody at all?" is something else. And why? What did the demon get out of it? And why do they want to leave once they're there? First of all, "Why me?" We tried our, we did our best over a period of years, and with all the data at our disposal, we had a very good database, as we say nowadays in our computer language, to create a profile of the possessable person.
+Well, "Why me?" is one question. "Why ever anybody at all?" is something else. And why? What did the demon get out of it? And why do they not want to leave once they're there? First of all, "Why me?" We tried our, we did our best over a period of years, and with all the data at our disposal, we had a very good database, as we say nowadays in our computer language, to create a profile of the possessable person.
 
 [01:09:04] Art Bell:  
-Ah. I mean,
+Ah.
 
-[01:09:05] Malachi Martin:  
-Yeah, we said about recording age, education, economic condition, father and mother, siblings, location, where were they born, where they go to school, kindergarten, what is their history, and usually you get all their history from their parents or their friends or their wife or their husband. You assemble all that, and you try and create a profile. Their language, what languages do they know, and where have they travelled, and who are their companions, and what habits have they got, or have they dabbled in the occult, or what? You assemble all that, and you know what we found. What? Over with about why case seven hundred cases where we profile them. There is no rule. There is no rule. It's completely random. Princess, tell me. I must confess to you. Art. I know very naughty people. I know murderers, and they've stopped their murdering. Most of them. I know mafia people, and I know prostitutes, and I know men who are profligate in their sexuality, and I know men who are who who who have sliced up other men in their onward conquest of a particular type of business.
+[01:09:04] Malachi Martin:  
+I mean, yeah, we set about recording age, education, economic condition, father and mother, siblings, location, where were they born, where they go to school, kindergarten, what is their history, and usually you get all their history from their parents or their friends or their wife or their husband. You assemble all that, and you try and create a profile. Their language, what languages do they know, and where have they travelled, and who are their companions, and what habits have they got, or have they dabbled in the occult, or what? You assemble all that, and you know what we found. What? Over with about why case seven hundred cases where we profile them. There is no rule. There is no rule. It's completely random. Princess, tell me. I must confess to you. Art. I know very naughty people. I know murderers, and they've stopped their murdering. Most of them. I know mafia people, and I know prostitutes, and I know men who are profligate in their sexuality, and I know men who are who who who have sliced up other men in their onward conquest of a particular type of business.
 
 [01:10:20] Art Bell:  
 Yes.
@@ -854,7 +860,13 @@ No profile at all.
 The richer the richer person.
 
 [01:10:45] Malachi Martin:  
-No, no, no, no, rich or poor it doesn't matter. Doesn't matter. Between you and me and and the Holy Spirit as we say, most of the big big exorcisms we've done are very well off, well healed people, well educated people.
+No, no, no, no, rich or poor it doesn't matter.
+
+[01:10:48] Art Bell:  
+Doesn't matter.
+
+[01:10:48] Malachi Martin:  
+In fact, between you and me and and the Holy Spirit as we say, most of the big big exorcisms we've done are very well off, well-heeled people, well educated people.
 
 [01:11:02] Art Bell:  
 But that begins to suggest there is a profile. Or does it mean that the poor cannot afford?
@@ -884,7 +896,7 @@ He said, "You said yes to me, and now you want to reneg on that yes." and she ne
 Sure.
 
 [01:13:38] Malachi Martin:  
-To illicit love, to licit love. We say yes in various ways. You haven't got to say "yes," you know. It's very easy. So, same way, I find, for instance, that if I get using a Ouija board, I get answers, and I follow those answers and I profit by it. It helps me. Or I find that if I have a say answers certain people in a coven, and they don't call it a coven, but they're very nice people, and but they do consult the spirits, and I find I get consolation from it and encouragement, and and I slowly enter into a compact. I never say I will make a pact with you, but de facto I do. I come to depend on it. I am saying yes all the time.
+To illicit love, to licit love. We say yes in various ways. You haven't got to say "yes," you know. It's very easy. So, same way, I find, for instance, that if I get using a Ouija board, I get answers, and I follow those answers and I profit by it. It helps me. Or I find that if I have a séance with certain people in a coven, and they don't call it a coven, but they're very nice people, and but they do consult the spirits, and I find I get consolation from it and encouragement, and and I slowly enter into a compact. I never say I will make a pact with you, but de facto I do. I come to depend on it. I am saying yes all the time.
 
 [01:14:24] Art Bell:  
 Father, may I ask you about this? If you were not a Catholic priest,
@@ -974,7 +986,13 @@ Sure, they know it. Then you see, odd, the terrible thing about it, that if you 
 Well, Father, there's a lot of people out there right now who are probably quaking as they listen to this because they're doing well one way or the other, and I'm sure at some point in their life they've said to themselves they thought, you know, I'd just about do anything to have the following.
 
 [01:20:30] Malachi Martin:  
-That's right, that's right, and they did, and they got it, and now they are. And by the way, there are degrees of that too, but we call that perfect possession. You see, the normal person that comes to us, or the person that comes to us normally, is somebody tortured, and his psychologist or his psychiatrist or his parents or somebody says, look, you better go and consult a priest about this because it's something to do with medicine, and he does, and he is imperfectly possessed. He or she is imperfectly possessed, but the perfectly possessed person is utterly calm. They are very confident. They eschew all reference to being helped. They don't want help. They're quite happy. And you learn to recognize them, and when you recognize them, you run like a rabbit.
+That's right, that's right, and they did, and they got it, and now they are. And by the way, there are degrees of that too, but we call that perfect possession. You see, the normal person that comes to us, or the person that comes to us normally, is somebody tortured, and his psychologist or his psychiatrist or his parents or somebody says, look, you better go and consult a priest about this because it's something to do with medicine,
+
+[01:20:50] Art Bell:  
+Right.
+
+[01:20:51] Malachi Martin:  
+And he does, and he is imperfectly possessed. He or she is imperfectly possessed, but the perfectly possessed person is utterly calm. They are very confident. They eschew all reference to being helped. They don't want help. They're quite happy. And you learn to recognize them, and when you recognize them, you run like a rabbit.
 
 [01:21:16] Art Bell:  
 You see, I take it you see them in Manhattan all the time.
@@ -1145,10 +1163,22 @@ There would be then no mistaking the sign.
 No mistaking whatever. You won't necessarily begin to believe in God on this account. You won't necessarily go to run to the nearest church or temple, or mosque. You won't automatically make up for your enemies having been their enemy for a long time. You won't make restitution for your sins. So not necessarily that, but you will know that a power which exceeds all other power is speaking to you directly.
 
 [01:32:48] Art Bell:  
-Would this be an event, Father, that the scientists would be able to explain for the spiritually nervous? Explain away. They would say, well, yes,
+Would this be an event, Father, that the scientists would be able to explain for the spiritually nervous?
 
-[01:32:59] Malachi Martin:  
-They will. Like in 1938. There was this peculiar display of lights, which we now know was not. At that time, the scientist said, "Oh, this is Aurora Borealis," and of course, we now know it wasn't Aurora Borealis. And by the way, that night, that night in August 1938, Hitler, Adolf Hitler himself, was in the Wolf's Lair at Bertha's Garden, this secret hideaway he had. He was there with his chief people, Göring and Goebbels, and Himmler, and their aides, and they watched this phenomenon of lights, brilliant lights. And you know what Hitler said? He said, "Gentlemen, this means we now go to bloodshed." Hitherto, by that time, by the way, he had taken Czechoslovakia and Austria, and the Sudetenland, and he was well on his way to be a powerful figure. And he hadn't shed really blood; no German blood had been really shed. But this time, looking at this, this man instinctually, who was possessed, by the way, he said, "Now, this is the time that we have to shed blood, gentlemen."
+[01:32:56] Malachi Martin:  
+Yes.
+
+[01:32:56] Art Bell:  
+Explain away.
+
+[01:32:57] Malachi Martin:  
+Yes.
+
+[01:32:57] Art Bell:  
+They would say, well,
+
+[01:32:58] Malachi Martin:  
+Yes. They will. Like in 1938. There was this peculiar display of lights, which we now know was not. At that time, the scientist said, "Oh, this is Aurora Borealis," and of course, we now know it wasn't Aurora Borealis. And by the way, that night, that night in August 1938, Hitler, Adolf Hitler himself, was in the Wolf's Lair at Berchtesgaden, this secret hideaway he had. He was there with his chief people, Göring and Goebbels, and Himmler, and their aides, and they watched this phenomenon of lights, brilliant lights. And you know what Hitler said? He said, "Gentlemen, this means we now go to bloodshed." Hitherto, by that time, by the way, he had taken Czechoslovakia and Austria, and the Sudetenland, and he was well on his way to be a powerful figure. And he hadn't shed really blood; no German blood had been really shed. But this time, looking at this, this man instinctually, who was possessed, by the way, he said, "Now, this is the time that we have to shed blood, gentlemen."
 
 [01:34:13] Art Bell:  
 Was that a sign of the beginning of the final solution?
@@ -1295,7 +1325,7 @@ Or in the private life of individuals.
 All right. Is that a view that if you were to express it now at the Vatican would be frowned upon?
 
 [01:43:44] Malachi Martin:  
-By some, yes, but not by, not by the significant people. Thank God. On that point, the significant people would say, yes, that is the ideal. Whether people achieve that is something. But I'll tell you this much: Christ must abhor. He abhors a lot of things, I think, that are bad. But one thing he must abhor are is politicking clergy, a politicking priest. He was put to death by them, and he died. He paid the price for that. And politicsing clergy, politicsing prelates, have been the cause of so much misery for Christians, for Catholics,
+By some, yes, but not by, not by the significant people. Thank God. On that point, the significant people would say, yes, that is the ideal. Whether people achieve that is something. But I'll tell you this much: Christ must abhor. He abhors a lot of things, I think, that are bad. But one thing he must abhor are is politicking clergy, a politicking priest. He was put to death by them, and he died. He paid the price for that. And politicking clergy, politicking prelates, have been the cause of so much misery for Christians, for Catholics,
 
 [01:44:26] Art Bell:  
 Yes,

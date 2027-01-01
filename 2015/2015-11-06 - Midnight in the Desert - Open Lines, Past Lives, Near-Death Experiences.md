@@ -924,7 +924,7 @@ Yeah,
 Yeah, yeah, yeah. Look, if bread with copious amounts of peanut butter on it will not bring a mouse to nibble, it can't be done. This mouse obviously came from outside and returned to the outside.
 
 [00:51:48] Caller 12:  
-The peanut butter that they're selling today, they don't like it anymore.
+The peanut butter that they're selling today, they don't like it anymore. They're boycotting it.
 
 [00:51:52] Art Bell:  
 Oh, Come on,
@@ -2200,7 +2200,13 @@ Bliss. Yeah.
 You're referring to another incarnation,
 
 [01:52:05] Caller 31 (Sharon):  
-Right? I mean, if I was to return to a maybe if I go into another past life where there's extreme poverty or something like that, right? Which I'm not obviously going through right now, but maybe if I had to, if I do reincarnate in that type of circumstance, I guess that would be a big learning experience as well. I guess, but I just wanted to call and share that,
+Right? I mean, if I was to return to a maybe if I go into another past life where there's extreme poverty or something like that, right? Which I'm not obviously going through right now, but maybe if I had to, if I do reincarnate in that type of circumstance, I guess that would be a big learning experience as well, I guess.
+
+[01:52:28] Art Bell:  
+Mm-hmm.
+
+[01:52:29] Caller 31 (Sharon):  
+But I just wanted to call and share that.
 
 [01:52:31] Art Bell:  
 All righty. Well, thank you very much. I don't know. I don't know what the rules of reincarnation are, or are not. Let's go to Skype and Sharky. Is that right?

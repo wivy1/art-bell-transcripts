@@ -41,13 +41,7 @@ Well, I do not expect that this PAC is going to do much of giving of money to ca
 Or X-PPAC,
 
 [00:10:00] Stephen Bassett:  
-Or X-PPAC.
-
-[00:10:01] Art Bell:  
-Okay.
-
-[00:10:01] Stephen Bassett:  
-In this case, it's X-PPAC. As it happens, there is another X-PAC, X hyphen P A C.
+Or X-PPAC. In this case, it's X hyphen P P A C. As it happens, there is another X-PAC, X hyphen P A C.
 
 [00:10:12] Art Bell:  
 I see.
@@ -554,13 +548,19 @@ Too rough for you?
 Well, you know, as a psychiatrist, I can't say I counsel anybody to commit suicide. But I want to be clear that when I'm talking about these causes,
 
 [01:03:13] Art Bell:  
-Oh no, no, no.
+Oh, not- no, no, no, no. Not, not suicide. I'm talking about the-
 
 [01:03:13] Drew Ross:  
-I'm not meaning to say that the person doesn't bear a responsibility for their behavior.
+I'm not meaning to say that that means the person doesn't bear a responsibility for their behavior.
 
 [01:03:18] Art Bell:  
-I'm talking about the gas chamber, not suicide.
+Doctor, I'm talking about the gas chamber.
+
+[01:03:20] Drew Ross:  
+Mm-hmm.
+
+[01:03:20] Art Bell:  
+Uh-huh. Not suicide.
 
 [01:03:22] Drew Ross:  
 Right. Well, I got to tell you that I'm not. You know, I'm not for the death penalty.
@@ -1019,7 +1019,7 @@ That said, the definitions use words that can be very difficult for those of us 
 It is, yeah, it does sound murky to me, and to me, it's far simpler. To me, it's why doesn't society owe the husband of that woman, the family of that woman, justice, which I consider in this case to be an eye for an eye? That is very straightforward, and how is it defeated by your murky argument?
 
 [01:46:34] Drew Ross:  
-Well, the issue is that you're using a different using example. The question is if you get something in which the illness is more obvious, in which you have somebody who has had a psychotic illness for years, has been hearing voices and is paranoid by virtue of this illness, and whose relative, whose uncle has been beating this person for years, and the person comes to believe by virtue of their illness that these beatings are part of a conspiracy that this uncle was part of to do harm to other members of the family, and that this uncle is going to kill the rest of the family, and the only choice that this person has to save the family is to kill the uncle. And so the question then is: Is the family owed for that person who has this psychotic illness to be killed?
+Well, the issue is that you're using a different using example. The question is if you get something in which the illness is more obvious, in which you have somebody who has had a psychotic illness for years, has been hearing voices and is paranoid by virtue of this illness, and whose relative, whose uncle has been beating this person for years, and the person comes to believe by virtue of their illness that these beatings are part of a conspiracy that this uncle was part of to do harm to other members of the family, and that this uncle is going to kill the rest of the family, and the only choice that this person has to save the family is to kill the uncle. And so the question then is: Do you- is the family owed for that person who has this psychotic illness to be killed?
 
 [01:47:32] Art Bell:  
 I agree, there are degrees of homicide, and that's why we have degrees of homicide. But when you get down to premeditated murder in the first degree, that's where I think you and I go down different paths.
@@ -1333,8 +1333,8 @@ All right. Once again, the good doctor is back. And is there anything else you w
 [02:14:59] Drew Ross:  
 I just want to say the title of the book is "Looking into the Eyes of a Killer," and that the book covers more than the issue of punishment. It is really my journey into working with people that have been violent, trying to explain and understand different forms of violence. And there's a couple chapters about people who are sociopaths or psychopaths, other types of people who have been violent, the issue of remorse, the issue of abuse as a thing that leads to violence. A lot of the person the reader following me as I interview people who have been violent and try to figure out what went on with them and try to understand the system as it deals with them and understand why I was doing that kind of work, and then it kind of concludes with my struggles with the system and the issue of punishment. But I wanted to let people know it's not all just about the punishment issue.
 
-[02:15:54] Art Bell:  
-Talk a little bit about a different kind of crime, or maybe it's not a different kind of crime. Maybe you're the one to tell me. A couple of white guys take a black guy and tie him to a fence, pour gasoline over him, and burn him alive. Okay? That's a hate crime. That's what we call a hate crime.
+[02:15:52] Art Bell:  
+Talk a little- Okay. Talk a little bit about a different kind of crime, or maybe it's not a different kind of crime. Maybe you're the one to tell me. A couple of white guys take a black guy and tie him to a fence, pour gasoline over him, and burn him alive. Okay? That's a hate crime. That's what we call a hate crime.
 
 [02:16:17] Drew Ross:  
 Yeah.
@@ -1550,7 +1550,7 @@ I strain to imagine a situation with seven offenses and three murders. I only th
 If it was found that a certain type of brain surgery, let's not talk about frontal lobotomies for a moment, but something a little more surgical, like a surgical strike, the military would call it, was an effective means of changing behavior, would you say that that would be a reasonable alternative to long incarceration or execution?
 
 [02:31:38] Drew Ross:  
-Well, again, you're going to look at efficacy, you're going to look at side effects, et cetera, et cetera, and it's certainly something that would be worth considering. And it may be something where, again, if you have a system in which the convict bears some of the cost in terms of workload, in which this person might be able to even have a choice that they could accept this surgery and get out sooner, or not accept the surgery and be in longer and be working during that time. Obviously, if the costs are entirely borne by the state, then the issue of whether that person should have a choice becomes more complicated. But certainly, it's going to be something that we're going to be looking into if we find a surgery that has that degree of efficacy. Again, that's putting a lot of pressure on our surgeons to be able to deliver a surgery of that level of accuracy and efficacy. I mean, if you look at medical procedures and medical effectiveness, we generally are not at quite that level of-
+Well, again, you're going to look at efficacy, you're going to look at side effects, et cetera, et cetera, and it's certainly something that would be worth considering. And it may be something where, again, if you have a system in which the convict bears some of the cost in terms of workload, in which this person might be able to even have a choice that they could accept this surgery and get out sooner, or not accept the surgery and be in longer and be working during that time. Obviously, if it's the state's costs are entirely- if the costs are entirely borne by the state, then the issue of whether that person should have a choice becomes more complicated. But certainly, it's going to be something that we're going to be looking into if we find a surgery that has that degree of efficacy. Again, that's putting a lot of pressure on our surgeons to be able to deliver a surgery of that level of accuracy and efficacy. I mean, if you look at medical procedures and medical effectiveness, we generally are not at quite that level of-
 
 [02:32:46] Art Bell:  
 No, we're not there yet. We're not there yet, but we may well get there, and then that will be a well-argued question, I'm sure. All right, hold on, Doctor. Bottom of the hour once again, Doctor Drew Ross is my guest, Looking into the Eyes of a Killer is his book. You can get it. We'll be back.

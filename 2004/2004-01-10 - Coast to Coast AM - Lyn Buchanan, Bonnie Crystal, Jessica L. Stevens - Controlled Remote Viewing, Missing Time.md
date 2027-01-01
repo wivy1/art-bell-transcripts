@@ -668,7 +668,13 @@ And I, and I had one here the other day that was just, you know, like I said, I'
 All right, what was it?
 
 [00:38:52] Caller 10 (Brad):  
-It was now I can't really go into it a great deal because it was on the job, but basically, I was at a location. You know, the dream when I had it was nothing significant. It's nothing that I remembered. You know, I had very lucid dreams. Right. It was nothing significant. But when the day came and it happened, it was literally like two images coming into perfect crystal clear focus. Everything made sense. I recognized the individual I was speaking with, the truck. I had a book, a log book on the truck. I mean, I recognized the location, which is a very unique location. It's a secure location. I mean, it's just it was absolutely amazing. And it's like, am I losing my mind here? Is this something that I could learn to control?
+It was now I can't really go into it a great deal because it was on the job, but basically, I was at a location. You know, the dream when I had it was nothing significant. It's nothing that I remembered. You know, I had very lucid dreams.
+
+[00:39:09] Art Bell:  
+Right.
+
+[00:39:10] Caller 10 (Brad):  
+It was nothing significant. But when the day came and it happened, it was literally like two images coming into perfect crystal clear focus. Everything made sense. I recognized the individual I was speaking with, the truck. I had a book, a log book on the truck. I mean, I recognized the location, which is a very unique location. It's a secure location. I mean, it's just it was absolutely amazing. And it's like, am I losing my mind here? Is this something that I could learn to control?
 
 [00:39:42] Art Bell:  
 Do you talk to your partner? Have you mentioned this to your partner, to others in the department?
@@ -2609,7 +2615,7 @@ That's right. It's on Amazon, and it's on our website as well.
 All right, so either way, we're out of time, Lyn. It was a blast.
 
 [02:43:36] Lyn Buchanan:  
-Thank you very much.
+Thank you very much for having me.
 
 [02:43:37] Art Bell:  
 It really was. Oh, you're a great guest. Thank you, Lyn, and good night.

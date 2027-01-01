@@ -1098,10 +1098,10 @@ It's hard to even imagine. I mean, at that time when we actually are at that poi
 Well, it's going to still be fundamentally a human society, and even the non-biological portion, in my view, is going to be human because it's going to be based on the reverse engineering of human brains. It's going to be patterned on human intelligence. It's going to be an extension of our human civilization and an expansion of it. And we've already expanded our human civilization through our technology.
 
 [01:35:57] Art Bell:  
-Well, you're almost calling it a natural - or evolution? You're almost calling this evolution, aren't you? You're saying it will be human. It will be part of the -
+Well, you're almost calling it a natural - or evolution? You're almost calling this evolution, aren't you? You're saying it will be human. It will be part of the human -
 
 [01:36:06] Ray Kurzweil:  
-Oh, this is interesting. We actually, we talk about this in Fantastic Voyage, how our technology actually is a continuation of the evolutionary process that led to the technology creating species in the first place.
+Oh, it is interesting. We actually, we talk about this in Fantastic Voyage, how our technology actually is a continuation of the evolutionary process that led to the technology creating species in the first place.
 
 [01:36:20] Art Bell:  
 Well, that's almost like a religion, then, or it could be. And by the way, we haven't even really -

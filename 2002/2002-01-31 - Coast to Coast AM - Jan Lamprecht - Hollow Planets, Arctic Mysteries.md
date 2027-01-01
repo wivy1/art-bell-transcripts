@@ -494,13 +494,31 @@ That's a really nice quote. I like that. Listen, also on the front part of your 
 In Arctic. Okay, this goes back to the old hollow Earth stuff with Sir Edmund Halley. Edmund Halley looked at the aurora, and he looked and he came up with the idea that maybe the aurora is some kind of reflection from some kind of light inside the earth, and so this was where ideas came up that there might be some kind of sun inside the earth and all sorts of things, and all these hollow earthers talk about this hole that might exist in the earth. Now Halley, 300 years ago, was the first guy to study the earth's magnetic field, and it was the motion of the earth's magnetic field that made him think that there is this polar hole, and so he came up with the idea that in the Arctic, the top of the earth is sort of chopped off and there's a gigantic hole 2,000 miles across, and of course and even now, you still get people producing NASA photographs and saying, "Oh goodness, this must be it. This must be it." Cover up and that.
 
 [00:46:36] Art Bell:  
-Well, there are a lot of legends. We all know about a polar hole. As a matter of fact, there are legends about the Nazis and a polar hole. There are legends about Admiral Byrd. Right. And now, legends sometimes, of course, are blown up and outrageous and totally have no relationship to the truth. But more times than not, there's something that started them. There's some kernel of truth somewhere down there that supports all of this all this time, or they die out. So could there be some truth to this?
+Well, there are a lot of legends. We all know about a polar hole. As a matter of fact, there are legends about the Nazis and -
+
+[00:46:47] Jan Lamprecht:  
+Yes.
+
+[00:46:48] Art Bell:  
+A polar hole. There are legends about Admiral Byrd.
+
+[00:46:52] Jan Lamprecht:  
+That's right.
+
+[00:46:52] Art Bell:  
+And now, legends sometimes, of course, are blown up and outrageous and totally have no relationship to the truth. But more times than not, there's something that started them. There's some kernel of truth somewhere down there that supports all of this all this time, or they die out. So could there be some truth to this?
 
 [00:47:17] Jan Lamprecht:  
-What I was looking at was, as I said here at the beginning, I was open to the idea of conspiracy theories.
+Right. What I was looking at was, as I said here at the beginning, I was open to the idea of conspiracy theories.
 
 [00:47:22] Art Bell:  
-Yeah. Yeah.
+Yeah.
+
+[00:47:23] Jan Lamprecht:  
+Okay.
+
+[00:47:23] Art Bell:  
+Yes.
 
 [00:47:24] Jan Lamprecht:  
 And so, one of the things, one of the reasons why I tackled this problem originally, was because I began to wonder if all this weirdness that we love so much, with UFOs and God knows all these different things, okay, I wondered if a lot of these things had a common origin, and I began, and that also added to this thinking of the Hollow Earth. I wondered if the weirdness wasn't so much out there as under here, and I began thinking of subterranean things and that sort of thing, and I even wondered, for example, take for example UFOs. People say, "well, if we're being visited by aliens, why doesn't the government just tell us?" And I used to wonder to myself, could it be that if you knew the truth, the truth would be so freaky that you would understand why they're covering it up to begin with? And I wondered, for example, you know, could be, could it be that UFOs actually come from the Earth, as bizarre as that sounds? You know, imagine-
@@ -714,7 +732,19 @@ And it raises the temperature of Iceland 30 degrees above what it should be, som
 That would be absolutely true, wouldn't it? Because of the heat, there would be nothing but fog, so you would never see it.
 
 [01:16:50] Jan Lamprecht:  
-You'd never see it except when the wind blows in the right direction. If the wind blows onto the island and blows some of the fog away, then you would see it. And if the wind were to go in the other direction, or there'd be no wind at all, you might not see the island at all. So what this does is, just shortly thereafter, they sent an airship from Alaska to the North Pole and back, and that airship never saw anything, but this was one of the things I was thinking about. Was could it be that you have this fog covered island, and that flying over it isn't going to be enough? Okay, you have to get onto ground level. Sure. And look at this thing from ground level. So that was why my Crocker Land island idea was based on two things. Number one, do an expedition to go and see it and film it and see if you can actually see it on a clear day. Yeah. If you can do that, you come back with the film footage. You say to people, "Look at this. This is what I saw." Maybe get somebody to analyze the footage or something. Then you say, "Okay, if we've seen this, let us now try and actually get there." And the way we get there is we drop off somebody back at the same vantage point, and that person sits there with binoculars and he looks at this thing, and then we have an aircraft that flies overhead, and the guy directs the aircraft, and he says, "Go to the left, go to the right, go a bit low, go here, there." Maybe then you will find this thing, because to travel across the ice physically is so difficult.
+You'd never see it except when the wind blows in the right direction. If the wind blows onto the island and blows some of the fog away, then you would see it. And if the wind were to go in the other direction, or there'd be no wind at all, you might not see the island at all. So what this does is, just shortly thereafter, they sent an airship from Alaska to the North Pole and back, and that airship never saw anything, but this was one of the things I was thinking about. Was could it be that you have this fog covered island, and that flying over it isn't going to be enough? Okay, you have to get onto ground level.
+
+[01:17:33] Art Bell:  
+Sure.
+
+[01:17:34] Jan Lamprecht:  
+And look at this thing from ground level. So that was why my Crocker Land island idea was based on two things. Number one, do an expedition to go and see it and film it and see if you can actually see it on a clear day.
+
+[01:17:45] Art Bell:  
+Yeah.
+
+[01:17:46] Jan Lamprecht:  
+If you can do that, you come back with the film footage. You say to people, "Look at this. This is what I saw." Maybe get somebody to analyze the footage or something. Then you say, "Okay, if we've seen this, let us now try and actually get there." And the way we get there is we drop off somebody back at the same vantage point, and that person sits there with binoculars and he looks at this thing, and then we have an aircraft that flies overhead, and the guy directs the aircraft, and he says, "Go to the left, go to the right, go a bit low, go here, there." Maybe then you will find this thing, because to travel across the ice physically is so difficult.
 
 [01:18:21] Art Bell:  
 Ah, yes, of course.

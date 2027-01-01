@@ -794,7 +794,7 @@ Yeah, I don't think that that's the kind of intelligence that would have prevent
 Well, now you're making a different argument. You're saying that they're not what would be the right word. They're just not using the information that they're getting.
 
 [01:24:27] Roger Tolces:  
-I think. Well, my point being is, I think they're going to get 99% of the information they're going to get is about is just going to be honest United States citizens that aren't doing anything other than normal.
+I think. Well, my point being is, I think they're going to get 99% of the information they're going to get is about is just going to be honest United States citizens that aren't doing anything other than normal day-to-day stuff.
 
 [01:24:37] Art Bell:  
 Oh, that's absolutely correct, Roger. Boy, are you right on with that one. 99% certainly is going to be innocent U.S. citizens doing this or that that gets flagged. You're absolutely correct, Roger. It's that 1% that we're all worried about.
@@ -842,7 +842,13 @@ If it would have that end result, it would be worth it, I guess. But to me, you 
 Well, I don't argue with that. I think we should have secure borders as well.
 
 [01:29:12] Roger Tolces:  
-I have no problem with that. That's where I think we're going to make headway. You can spend billions on supercomputers, data mining, but I think all you're going to do is have monstrous surveillance.
+But I mean-
+
+[01:29:12] Art Bell:  
+I have no problem with that.
+
+[01:29:13] Roger Tolces:  
+That's where I think we're going to make headway. You can spend billions on supercomputers, data mining, but I think all you're going to do is have monstrous surveillance.
 
 [01:29:22] Art Bell:  
 No, no, no, no. Wait a minute, Roger. You said you were for secure borders, right?
@@ -1325,7 +1331,7 @@ No, I couldn't agree more. We've got to keep an absolute eye on our government a
 Right. So it's the my fear is the overzealous pursuit, justified but at times overzealous pursuit of information could lead to perfectly, you know, legitimate American citizens being thrown into a Guantanamo prison sort of situation, and I just think that we offer murderers more of a chance to prove their innocence and to beat the death penalty if they're convicted than the current laws allow in terms of rights individual American citizens should they be suspect of being a terrorist, and that's where I think that it's all the things I said the mistrust misuse of information the overzealous pursuit of information that I think is cause for worry.
 
 [02:08:55] Art Bell:  
-All right, thank you very much. Any comment, Roger?
+Mm-hmm. All right, thank you very much. Any comment, Roger?
 
 [02:08:58] Roger Tolces:  
 Well, I think that the point he made about, or that you made, is that oh, we'll have to keep an eye on them. But I think once you've relinquished the situation where the people that are supposed to be keeping the eye on them, the judiciary, relating to giving authorizations and warrants, that you're past the point of you know we can keep an eye on them, but you know we gave up the ability for there to be any lawful action in stopping it. So once you abrogate the judicial oversight, then the and the executive branch has become kings, able to do what they want to do. Then you know we keep our eye on, on everything, but it isn't-doesn't mean we're going to have any ability to stop the abuse.

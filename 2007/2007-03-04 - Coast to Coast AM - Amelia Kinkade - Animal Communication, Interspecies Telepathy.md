@@ -150,10 +150,22 @@ I've seen something like that one time before. If I could- could I relate to you
 Try me.
 
 [00:24:26] Caller 2 (Harry):  
-In '78, I was leaving my apartment and I heard a whooshing sound in the air. I was walking under the oak trees when I got to the clearing in the parking lot. I looked up, and directly above me was a large ring. At the time, I called it a ring of fire, but it really wasn't like fire because the outer edges were perfectly smooth, and it was like a neon blue, dark blue glowing. Now we use the term plasma a lot, so now I'd say that's the best description. But what was really odd, it was directly over me, and at first I wanted to go get somebody to witness it with me, but I was overwhelmed with this feeling. Hey, I'm going to stay here and witness this, and right. And frankly, I got this feeling if I'm going to go someplace, I'm ready to go. Anyway, I stood there for a while. It hovered over me. You could see the stars inside the ring of plasma, and there was nothing there. It was, and it you know you can't really judge height, but I'd say probably about 800 feet in the air, and probably about the size of an aircraft carrier.
+In '78, I was leaving my apartment and I heard a whooshing sound in the air. I was walking under the oak trees when I got to the clearing in the parking lot. I looked up, and directly above me was a large ring. At the time, I called it a ring of fire, but it really wasn't like fire because the outer edges were perfectly smooth, and it was like a neon blue, dark blue glowing. Now we use the term plasma a lot, so now I'd say that's the best description. But what was really odd, it was directly over me, and at first I wanted to go get somebody to witness it with me, but I was overwhelmed with this feeling. Hey, I'm going to stay here and witness this, and-
+
+[00:25:07] Art Bell:  
+Right.
+
+[00:25:07] Caller 2 (Harry):  
+And frankly, I got this feeling if I'm going to go someplace, I'm ready to go. Anyway, I stood there for a while. It hovered over me. You could see the stars inside the ring of plasma, and there was nothing there. It was, and it you know you can't really judge height, but I'd say probably about 800 feet in the air, and probably about the size of an aircraft carrier.
 
 [00:25:30] Art Bell:  
-Okay, let me stop you there, Harry, and let me ask you a question.
+Okay, let me stop you there, Harry,
+
+[00:25:31] Caller 2 (Harry):  
+I could see several stars.
+
+[00:25:31] Art Bell:  
+And let me ask you a question.
 
 [00:25:32] Caller 2 (Harry):  
 Yes.
@@ -1209,8 +1221,18 @@ And sometimes you'll say, well, my cat all of a sudden started doing something t
 Exactly, he did that.
 
 [02:08:56] Amelia Kinkade:  
-Okay, this is no different from a person who can channel angels or entities. The cat can channel the other cat. The other cat can visit you through the body of your new cat.
+Okay, this is no different from a person who can channel angels or entities. The cat can channel the other cat.
 
+[02:09:03] Caller 10 (Margie):  
+Uh-huh.
+
+[02:09:04] Amelia Kinkade:  
+The other cat can visit you through the body of your new cat.
+
+[02:09:07] Caller 10 (Margie):  
+Uh-huh.
+
+[02:09:08] Amelia Kinkade:  
 And yes, they can do a walk-in process where one spirit actually leaves the body and another spirit comes in.
 
 [02:09:14] Caller 10 (Margie):  
@@ -1220,7 +1242,7 @@ Oh,
 But I feel like in your specific instance, I think that your other one is sharing space and visiting you.
 
 [02:09:24] Caller 10 (Margie):  
-Huh.
+Uh-huh.
 
 [02:09:24] Amelia Kinkade:  
 Mine do it all the time.
@@ -1415,6 +1437,9 @@ Joan in New York, you're on with Amelia.
 Hi, Art and Amelia. Thank you so much for taking my call, and good morning.
 
 [02:20:51] Amelia Kinkade:  
+Good morning.
+
+[02:20:52] Art Bell:  
 Good morning.
 
 [02:20:52] Caller 13 (Joan):  
@@ -1641,10 +1666,10 @@ It varies. I've known cats that had feline leukemia that lived out their entire 
 Okay, all right, Ashley in Michigan, you're on with Amelia Kinkade. Hello.
 
 [02:34:31] Caller 18 (Ashley):  
-Hi. I always wanted a dog, and but unfortunately, we live close to a highway, so we always have chosen against that. Well, I ended up getting a kitten, and she's about a year old now, and she plays fetch, and she-
+Hi. I always wanted a dog, and but unfortunately, we live close to a highway, so we always have chosen against that. Well, I ended up getting a kitten, and she's about a year old now, and she plays fetch, and she- Yeah.
 
 [02:34:49] Amelia Kinkade:  
-Yeah, I love that.
+I love that.
 
 [02:34:50] Caller 18 (Ashley):  
 Literally brings you know those little milk cap rings that the rings when you untwist the milk jug.
@@ -1686,7 +1711,13 @@ Oh, gosh. Well, enjoy her.
 I will. Thank you.
 
 [02:35:44] Art Bell:  
-Okay, is there anything that we haven't covered in the interview? There's just so many people that want to talk to you, but we're coming to the end of it. Amelia, is there anything that we should have covered that we haven't?
+Okay, is there anything that we haven't covered in the interview? There's just so many people that want to talk to you, but we're coming to the end of it.
+
+[02:35:52] Amelia Kinkade:  
+Yeah.
+
+[02:35:52] Art Bell:  
+Amelia, is there anything that we should have covered that we haven't?
 
 [02:35:56] Amelia Kinkade:  
 Well, we could do about another 426 hours. I think this went by quicker than any interview I've ever given in my life.

@@ -284,10 +284,28 @@ What would you do, J.C.? If you had the whole program, what would you do?
 Well, first I would start an "I agree with J.C." line and tell people to email me at boilingpitsofsewage.com.
 
 [00:26:49] Art Bell:  
-The "I agree." "I agree with J.C." line. J.C., even I don't have a line like that. I don't. I'd rather have somebody disagree with me than agree with me. And you would have an "I agree with J.C." line.
+The "I agree." "I agree with J.C." line. J.C.,
+
+[00:26:52] Caller 5 (J.C.):  
+Yes.
+
+[00:26:52] Art Bell:  
+even I don't have a line like that. I don't. I'd rather have somebody disagree with me than agree with me. And you would have an "I agree with J.C." line.
 
 [00:27:01] Caller 5 (J.C.):  
-Yes, and we have people who call to disagree with me as well, so that I can tell them how wrong they are. Everybody's entitled to their opinion, and even if it is wrong.
+Yes, and we have people who call to disagree with me as well, so that I can tell them how wrong they are.
+
+[00:27:06] Art Bell:  
+I see.
+
+[00:27:06] Caller 5 (J.C.):  
+Everybody's entitled to their opinion,
+
+[00:27:08] Art Bell:  
+Yeah, they are, but-
+
+[00:27:08] Caller 5 (J.C.):  
+and even if it is wrong.
 
 [00:27:09] Art Bell:  
 Isn't that a little self-serving? "I agree with J.C." line?

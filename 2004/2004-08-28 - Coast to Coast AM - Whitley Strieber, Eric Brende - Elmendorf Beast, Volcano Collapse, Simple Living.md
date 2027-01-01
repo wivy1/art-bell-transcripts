@@ -61,7 +61,13 @@ I know, and Whitley, the Bush administration, as of today, actually has acknowle
 Right. You go to Unknown Country, and the mystery of the Elmendorf Beast is the lead story. There are some great pictures there of- but let me back up a little bit and tell you the story of the Elmendorf Beast.
 
 [00:07:18] Art Bell:  
-Yeah, back up all the way, would you? Because this is the very beginning. Thank you.
+Yeah, back up all the way, would you? Because this is not my-
+
+[00:07:21] Whitley Strieber:  
+To the very beginning.
+
+[00:07:22] Art Bell:  
+Thank you.
 
 [00:07:22] Whitley Strieber:  
 A rancher down in South Texas began to notice that his chickens were being attacked by something, and he began looking for it, and soon began to see around his ranch a rather strange animal. It was hairless, had a long tail, had very exaggerated rear haunches, shorter front legs, and a coyote-like head, but with very big canines, very fang-like teeth. He got a shot at this animal, and it fell over, and he thought that the creature had was playing possum, as there's any number of different animals which shocked like that will just literally fall over.
@@ -73,10 +79,16 @@ Sure.
 So he walked up on it, closer, shot it three more times, and then left the area to do other things on his ranch. And I might say, just at the outset, we have been encouraging ranchers in the area not to shoot these animals, but rather to try to trap one. And there's a lot of concern down there because other people are finding goats and chickens and so forth are being destroyed. And these fellows are not, you know, they're not animal rights activists. They're going to shoot it if it eats their animals, their farm animals. So, in any case, we're hoping to stop the shooting. But to go back to the story. He couldn't find any later. A friend of his said, "Well, if he described what he'd shot, and he said, she said, no one's going to believe you. You better go back and take pictures." So he went back and he took pictures of it, and he was surprised to see there was no bullet holes in it. And he eventually went back and buried it.
 
 [00:09:32] Art Bell:  
-Wait a minute. The guy shot it four total times. Four times.
+Wait a minute. The guy shot it four total times.
+
+[00:09:36] Whitley Strieber:  
+Four times.
+
+[00:09:37] Art Bell:  
+Right? Four times.
 
 [00:09:37] Whitley Strieber:  
-Four times. Yeah, that's right.
+Yeah, that's right.
 
 [00:09:37] Art Bell:  
 No bullet holes.
