@@ -241,7 +241,7 @@ Okay. Common sense would say that, other than preventing 9/11, which I think was
 Barbara?
 
 [00:32:17] Caller 5:  
-Barbara interviewed a guy who made a very smart comment. I think he said he thought that the reason that Bush didn't catch Osama bin Laden is that if he had, the American public would never have allowed him to invade Iraq, which is what he always wanted to do. It was much more important to him than catching Osama bin Laden. He's even said that. So I can't, you know, and I couldn't believe it when it was realized that the sealed depot that the international atomic energy people had sealed that had been telling us over and over again to keep watch over it that it had been plundered and it has- it had triggering chemicals for nuclear weapons in there. Meanwhile, we haven't done anything meaningful about North Korea, which may have already started selling weapons.
+Barbara interviewed a guy who made a very smart comment, I think. He said he thought that the reason that Bush didn't catch Osama bin Laden is that if he had, the American public would never have allowed him to invade Iraq, which is what he always wanted to do. It was much more important to him than catching Osama bin Laden. He's even said that. So I can't, you know, and I couldn't believe it when it was realized that the sealed depot that the international atomic energy people had sealed that had been telling us over and over again to keep watch over it that it had been plundered and it has- it had triggering chemicals for nuclear weapons in there. Meanwhile, we haven't done anything meaningful about North Korea, which may have already started selling weapons.
 
 [00:33:14] Art Bell:  
 Yes.

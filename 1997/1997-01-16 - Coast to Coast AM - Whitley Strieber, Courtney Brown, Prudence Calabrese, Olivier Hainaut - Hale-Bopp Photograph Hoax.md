@@ -714,19 +714,19 @@ Okay. In my opinion, what we have is the fact that it was sent to us by FedEx, a
 
 But there's one more thing as well. What if the person actually? What if we misunderstood when he was talking about the various data that was being sent to him from his other colleagues? And what if we misunderstood?
 
-[00:56:02] Whitley Strieber:  
+[00:56:02] Art Bell:  
 What? How? All right.
 
 [00:56:03] Courtney Brown:  
 Wait a second. Let me say it first.
 
-[00:56:05] Whitley Strieber:  
-All right, but Courtney.
+[00:56:05] Art Bell:  
+All right, but Courtney-
 
 [00:56:06] Courtney Brown:  
-No, all right. Let me finish a sentence.
+No, Art, let me finish a sentence.
 
-[00:56:07] Whitley Strieber:  
+[00:56:07] Art Bell:  
 Go ahead, finish.
 
 [00:56:09] Courtney Brown:  
@@ -2044,7 +2044,7 @@ Well, a lot of the audience, Whitley, thinks or thought, I guess I should say, t
 Well,
 
 [01:57:26] Art Bell:  
-I mean, I've heard a rumor of what university it might be, but I don't know that's true.
+I mean, I've heard a rumor of what university it might be, but I don't know that's true. Do you?
 
 [01:57:30] Whitley Strieber:  
 Same here, and I followed that rumor up, and I actually did narrow it down to a single individual. But given what has happened here, I'm-I am truly in no position to mention his name because it's my guess is that this is not the right person. I mean, I would be surprised if it was at this point, and there's nothing I can do about it. I think that it's- I mean, I don't know whether the what if the university's name that was said is not the real one, and so on and so forth. There are just too many questions for me because I'm different from Prudence and Courtney. I've never had any direct contact with this individual, and my identification of him is essentially guesswork.

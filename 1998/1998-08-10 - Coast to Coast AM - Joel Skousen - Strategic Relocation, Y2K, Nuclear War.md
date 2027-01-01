@@ -119,7 +119,7 @@ See, that's the key. What I'm saying, Art, is that there are workarounds, but mo
 Well, you know, when I had Gary North on, a lot of people went, "Boy, what a bunch of scary BS!" But now suddenly, boy, there's been programs on it. C-SPAN has done a big program on it. Suddenly, everybody's on Y2K, and frankly, a lot of people are agreeing with Gary North. Now, you're partially disagreeing with him. In what areas do you agree with him? What do you think is going to happen on that horrid little day?
 
 [00:12:23] Joel Skousen:  
-Well, in the first place, I think that the power companies are going to separate the grid, so that I don't think the grid will go down in one fell swoop. I think there will be power outages and power and short supply, and a lot of that depends on what government does with the NRC, the Nuclear Regulatory Commission. If they tell them to loosen up the rules a little bit and allow those plants to operate because they can operate, you know, without the regulatory software, right? Being operational, then there's not going to be, you know, any major power failures.
+Well, in the first place, I think that the power companies are going to separate the grid, so that I don't think the grid will go down in one fell swoop. I think there will be power outages and power in short supply, and a lot of that depends on what government does with the NRC, the Nuclear Regulatory Commission. If they tell them to loosen up the rules a little bit and allow those plants to operate because they can operate, you know, without the regulatory software, right? Being operational, then there's not going to be, you know, any major power failures.
 
 [00:12:54] Art Bell:  
 Is the regulatory software going to be fixed in time?
@@ -845,10 +845,10 @@ Okay, great. Hey, thanks for the time.
 All right, thank you for the call. Do you know I actually have a Geiger counter, and I'm glad I've got it. Would a Geiger counter be something that would be good to have?
 
 [01:06:49] Joel Skousen:  
-It is. It needs to make sure that it reads up into the range of 300 plus rads per hour, though. A lot of the counters are reading very, very small rads.
+It is. It needs to make sure that it reads up into the range of 300 plus rems per hour, though. A lot of the counters are reading very, very small rems.
 
 [01:07:01] Art Bell:  
-If you're getting 300 rads an hour, you're a dead person real quick.
+If you're getting 300 rems an hour, you're a dead person real quick.
 
 [01:07:08] Joel Skousen:  
 That's right. You know, death occurs from slowly from 3 to 500, and very rapidly from 500 to 1,000, and over 1,000 it's just a matter of-
@@ -1130,7 +1130,13 @@ That who's a pawn?
 That Russia is a pawn in this.
 
 [01:26:24] Joel Skousen:  
-No, I'm not saying that at all. I'm saying they're one of the instigators. I'm saying they have their own desire to establish a new world order with them as the power force, and the Chinese have their own separate plan.
+No, I'm not saying that at all. I'm saying they-
+
+[01:26:25] Caller 6 (Chad):  
+They're one of the instigators?
+
+[01:26:27] Joel Skousen:  
+I'm saying they have their own desire to establish a new world order with them as the power force, and the Chinese have their own separate plan.
 
 [01:26:37] Caller 6 (Chad):  
 Yeah.
@@ -2027,7 +2033,7 @@ I wondered what that is like in terms of a safe area. And also, I have a basemen
 All right. Well, that's a pretty good question. First of all, the general situation in Minneapolis.
 
 [02:21:50] Joel Skousen:  
-Actually, the northern plain states of Minnesota and Wisconsin have some of the nicest retreat areas that I found. Minneapolis itself has a potential social unrest problem because of the high population density, and I don't know exactly if you're near the edge of the suburbs or right downtown, which would be a problem. But if you can survive the social unrest problems that will occur, the basement will serve you well. For people, for example, who have a basement and they have very light fallout, as would be expected in the Minneapolis area, there would be no heavy military targets nearby that would directly threaten it. You can get down low in the corner of a basement and void and cut your fallout by about 60 or 70%, which is significant.
+Actually, the northern plain states of Minneapolis and Wisconsin have some of the nicest retreat areas that I found. Minneapolis itself has a potential social unrest problem because of the high population density, and I don't know exactly if you're near the edge of the suburbs or right downtown, which would be a problem. But if you can survive the social unrest problems that will occur, the basement will serve you well. For people, for example, who have a basement and they have very light fallout, as would be expected in the Minneapolis area, there would be no heavy military targets nearby that would directly threaten it. You can get down low in the corner of a basement and void and cut your fallout by about 60 or 70%, which is significant.
 
 [02:22:37] Art Bell:  
 And you need to be prepared to be there for about two weeks.

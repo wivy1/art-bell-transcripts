@@ -399,7 +399,7 @@ Right. I'm not talking so much about the theories. I'm talking about the news re
 Yes, I recall the news reports, and I think there was an explanation that they were there for training, or they were there. I can't exactly recall, but it did sort of drop off. Then there were people who said that well, there were two explosions, not one, and they attempted to produce seismic records that indicated that was so, and you know, and on and on. And then, of course, John Doe number two. We could go on and on about the sort of urban myths, maybe some of them not myths that have grown out of this.
 
 [00:44:05] William Pierce:  
-Right. Well, I, you know, as I said, I was following all this, and it was a while before the conclusion was reached by the based on their investigation, that in fact this had been a truck bomb using ammonium nitrate fertilizer.
+Right. Well, I, you know, as I said, I was following all this, and it was a while before the conclusion was reached by the authorities, based on their investigation, that in fact this had been a truck bomb using ammonium nitrate fertilizer.
 
 [00:44:22] Art Bell:  
 Exactly.

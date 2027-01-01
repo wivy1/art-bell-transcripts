@@ -41,10 +41,10 @@ So in other words, what we perceive as contrails, you're saying these are not co
 Mostly correct. Art, I've been a pilot. I've got 60 hours as a student pilot. I've been in the military. Like most of your listeners tonight, we do know what a contrail looks like, and we know that it's actually formed by water vapor being exhausted by engines, particularly jet engines, at high altitudes when temperatures are very, very cold-minus 38 degrees or colder. These water droplets come through the engines and also whirl off the wingtips, and they freeze within seconds into multiple white streamers that we all recognize as contrails.
 
 [00:05:35] Art Bell:  
-All right, but what you're describing is-well, I'm not sure what you're describing. You're saying that something is being dumped on us, enough to end or over 80 metropolitan areas. What the hell?
+All right, but what you're describing is-well, I'm not sure what you're describing. You're saying that something is being dumped on us, in up to and/or over 80 metropolitan areas. What the hell?
 
 [00:05:50] William Thomas:  
-I'm saying that the contrails coming from these multi-engine aircraft forming X's in the sky and sometimes deltas and ends, Roman numeral twelve, in these back and forth patterns that continue for hours.
+I'm saying that the contrails coming from these multi-engine aircraft forming X's in the sky and sometimes deltas and N's, Roman numeral twelve, in these back and forth patterns that continue for hours.
 
 [00:06:09] Art Bell:  
 Yes.
@@ -134,7 +134,7 @@ I go with Dr. Garth Nicolson and Nancy Nicolson's findings of the mycoplasma in 
 I know about it.
 
 [00:12:38] William Thomas:  
-And many of those people are never left the United States. They were mobilized but never deployed to the Gulf, and yet they got this Gulf War illness, this contagion. The anthrax vaccine, of course, is 22 years old. It comes from only one place in Michigan, and as you're quite well aware, vaccines are often contaminated deliberately or accidentally in the making.
+And many of those people are never left the United States. They were mobilized but never deployed to the Gulf, and yet they got this Gulf War illness, this contagion. The anthrax vaccine, of course, is some 22 years old. It comes from only one place in Michigan, and as you're quite well aware, vaccines are often contaminated deliberately or accidentally in the making.
 
 [00:13:06] Art Bell:  
 You don't want to make a statement about what you believe in that with regard to whether it was deliberate or accidental.
@@ -509,7 +509,7 @@ Oh, it was insane in Alamogordo when the scientists speculated that if they let 
 I've said it myself. I've cited that same example myself, William. So, so you've already shocked me. There is no question about it. You're sure now that what is on your website with regard to the patent originally issued for HAARP,
 
 [00:42:48] William Thomas:  
-I have a copy of the patent in hand. I have a copy of the original patent. You have a box that's on the website. Notes from Jeane Manning and Dr. Nick Begich, including the patent. And as I read it over the air, that is verbatim. I'll give you something else here: an interview that I did with Dr. Bernard Eastlund, and he said to me during the interview, "I'll quote that interview:" I had looked at using this intense beam, which can be angled, to do some experiments in terms of guiding the jet stream, moving it from one spot to another.
+I have a copy of the patent in hand. I have a copy of the original patent. You have a box that's on the website. Notes from Jeane Manning and Dr. Nick Begich, including the patent. And as I read it over the air, that is verbatim. I'll give you something else here: an interview that I did with Dr. Bernard Eastlund, and he said to me during the interview - I'll quote that interview - "I had looked at using this intense beam, which can be angled, to do some experiments in terms of guiding the jet stream, moving it from one spot to another."
 
 [00:43:23] Art Bell:  
 What?
@@ -521,7 +521,7 @@ When you move the jet stream, you move the weather.
 Absolutely.
 
 [00:43:28] William Thomas:  
-Now, the Air Force's own report, "Owning the Weather," talks about researchers are already attempting to influence the weather, quote, "by adding small amounts of energy at just the right time and space." How do you do that with HAARP? Now, this might all sound, I know it's, I know what it sounds like, but it's documented. And the problem with my work, including Bringing the War Home, is that most of my research is taken from the source, taken from U.S. government and military sources. But this is what cinched it for me, Art. This is what has convinced me that I am on to something very big here, as well as other researchers now jumping into this story. Environment News Service has told me in the last few days that their subscribers signups have nearly doubled since my spraying stories appeared. Okay, you're saying so what? Well, managing editor Jim Crabtree has called to tell me that, in his words, some of the newbie subscribers include creepy crawlies from the FAA, Air Force, and the Pentagon, National Security Agency, Center for Disease Control, and suspicious ops type addresses with gov and mil subdomain names.
+Now, the Air Force's own report, "Owning the Weather," talks about researchers are already attempting to influence the weather, quote, "by adding small amounts of energy at just the right time and space." How do you do that? With HAARP. Now, this might all sound, I know it's, I know what it sounds like, but it's documented. And the problem with my work, including Bringing the War Home, is that most of my research is taken from the source, taken from U.S. government and military sources. But this is what cinched it for me, Art. This is what has convinced me that I am on to something very big here, as well as other researchers now jumping into this story. Environment News Service has told me in the last few days that their subscribers signups have nearly doubled since my spraying stories appeared. Okay, you're saying so what? Well, managing editor Jim Crabtree has called to tell me that, in his words, some of the newbie subscribers include creepy crawlies from the FAA, Air Force, and the Pentagon, National Security Agency, Center for Disease Control, and suspicious ops type addresses with gov and mil subdomain names.
 
 [00:44:52] Art Bell:  
 For non-computer types, that means the accessing parties are from secret government agencies. That's what that means. Basically.

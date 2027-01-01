@@ -1468,13 +1468,16 @@ I'm missing something. Roll that by me again.
 You wait till the cores get like 5,000 to 7,000 feet deep.
 
 [02:46:09] Paul Gunter:  
-Oh, into the ground.
+Oh, into the ground?
+
+[02:46:11] Caller 8 (Mike):  
+Into the ground.
 
 [02:46:11] Art Bell:  
-No, he's thinking they're headed for well. What is China Syndrome? It's in Japan, so it's probably headed for I don't know South America or something.
+No, he's thinking they're headed for, well, it wouldn't be China Syndrome. It's in Japan, so it's probably headed for I don't know South America or something.
 
 [02:46:20] Caller 8 (Mike):  
-So yeah, well no, 7,000 feet, not that deep. And then you just go a neutron bomb a large bunker buster and just dig a canal right over the top of it.
+So yeah, well no, 7,000 feet, not that deep. And then you just go a neutron bomb a large bunker buster and just dig a canal right over the top of it of ocean water.
 
 [02:46:32] Art Bell:  
 Okay, I've got it now. This guy likes bombs.
@@ -1486,7 +1489,7 @@ Yeah, well, we're sitting on one.
 He really likes bombs, and I probably shouldn't have laughed off his nuclear explosion idea. But another thing to think about is Japan is a very highly populated place. Any nuclear bomb going off is going to have particularly scattering all this radioactivity.
 
 [02:47:01] Paul Gunter:  
-I mean, that's a big concern, Art, today. That any of these, you know, nuclear power plants we've got them all around Washington D.C. These are pre-deployed radiological weapons of mass destruction. If you have an insider, if you've got a dedicated team that's willing to die for their cause, let me remind the listeners that the 9/11 Commission that looked at the Al Qaeda plan for the United States originally was to hijack 10 aircraft and to direct two of those aircraft into nuclear power plants. Mohammed Atta, when he was doing his flight training to take over a U.S. commercial airliner to deliver a strike on the World Towers, there, the his flight pattern took him over to survey the Indian Point nuclear power plant, which is 25 miles from New York, and so delivering an aircraft into a nuclear power plant, we've got some national. We've got a National Academy of Sciences study that looks at what would be the concern if you flew an aircraft into one of these General Electric Mark One boiling water reactors that's got all the nuclear waste up on the roof in the attic. You know, in the United States, you know, we're certainly concerned about Fukushima there with 400 megatons.
+I mean, that's a big concern, Art, today. That any of these, you know, nuclear power plants we've got them all around Washington D.C. These are pre-deployed radiological weapons of mass destruction. If you have an insider, if you've got a dedicated team that's willing to die for their cause, let me remind the listeners that the 9/11 Commission that looked at the Al Qaeda plan for the United States originally was to hijack 10 aircraft and to direct two of those aircraft into nuclear power plants. Mohammed Atta, when he was doing his flight training to take over a U.S. commercial airliner to deliver a strike on the World Towers, there, the his flight pattern took him over to survey the Indian Point nuclear power plant, which is 25 miles from New York, and so delivering an aircraft into a nuclear power plant, we've got some national. We've got a National Academy of Sciences study that looks at what would be the concern if you flew an aircraft into one of these General Electric Mark One boiling water reactors that's got all the nuclear waste up on the roof in the attic. You know, in the United States, you know, we're certainly concerned about Fukushima there with 400 met- tons.
 
 [02:49:14] Art Bell:  
 Paul, let me stop you and ask you directly: What would happen if an aircraft of that size hit that reactor? What would happen?

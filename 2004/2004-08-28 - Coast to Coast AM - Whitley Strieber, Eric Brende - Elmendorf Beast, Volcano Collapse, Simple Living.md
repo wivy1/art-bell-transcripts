@@ -1610,7 +1610,13 @@ But would your position be that the fact of the matter is, people don't have to 
 Well, I mean, I think that's the short, practical answer. But I mean, if I really wanted to address what he's getting at, is you know, if we have to live in a place that is very inhospitable to human anatomy, and we have no other option, then of course, bring in the technology that'll make it habitable. If we ever have to colonize other planets, if we run out of room here, I'm sure we're going to have to make technological adaptations. So
 
 [02:15:05] Art Bell:  
-Yes, indeed, we would have to, wouldn't we? But so I'm not. But in the meantime, though, the minimal position would be: don't live in those places.
+Yes, indeed, we would have to, wouldn't we? But -
+
+[02:15:09] Eric Brende:  
+So I'm not -
+
+[02:15:09] Art Bell:  
+But in the meantime, though, the Minimite position would be: don't live in those places.
 
 [02:15:17] Eric Brende:  
 Sure, and but you know, let me address too the issue of air conditioning, if I might.

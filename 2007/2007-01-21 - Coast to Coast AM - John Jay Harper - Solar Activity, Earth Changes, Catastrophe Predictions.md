@@ -718,7 +718,7 @@ Yes, sir.
 Okay, you're preparing for what you consider to be the worst for a coming cataclysm, and that's a reasonable position to take. Food, all of the other essentials for life that one might need for you and your family. Here's the question I have, John. Let's assume the worst occurs. Let's assume that you and your family manage to find a reasonably safe place with a store of food and the ability to maintain life at some reasonably comfortable level. When there are millions of others who did not prepare and come to forcibly take what is yours, what are you prepared to do about that, if anything?
 
 [01:30:19] John Jay Harper:  
-You know that's an outstanding insight because that's where I feel I'm at right now. I'm in a large, well, medium-sized city environment, a very wonderful place to live, by the way. And one of my concerns is I will not use. I would not use any type of force personally. Not that I'm a pacifist. I would defend myself if that was necessary or my family. But I mean, you know, I'm the type of person. If I have something, I'll share half of it with you. And the point is, I want to circumvent that scenario, Art. And so, the area that I'm talking about, and I don't want to release. I'm not trying to sound mystical, but I'm not going to identify this evening an area that very a lot of very professional people are investing a lot of money in terms of land.
+You know that's an outstanding insight because that's where I feel I'm at right now. I'm in a large, well, medium-sized city environment, a very wonderful place to live, by the way. And one of my concerns is I will not use. I would not use any type of force personally. Not that I'm a pacifist. I would defend myself if that was necessary or my family. But I mean, you know, I'm the type of person. If I have something, I'll share half of it with you. And the point is, I want to circumvent that scenario, Art. And so, the area that I'm talking about, and I don't want to release. I'm not trying to sound mystical, but I'm not going to identify this evening an area that very a lot of very professional people are investing a lot of money in securing large tracts of land.
 
 [01:31:06] Art Bell:  
 I don't blame you, John. I don't blame you.
@@ -727,7 +727,13 @@ I don't blame you, John. I don't blame you.
 Okay,
 
 [01:31:09] Art Bell:  
-But I, without any shadow of a doubt, and I would like to believe that we could prepare sufficient numbers of people so that that would not come to pass. But John, that's not the way the world works. And if you have something, and there's truly a cataclysm going on, well, gee, with Katrina we saw it, and with other disasters we've seen it. It quickly all goes wrong, John. And they try and take from those who have. Those who do not have will come to take what you have. And you say you're not-you know-you would share half of what you've got, right? You said that, but how many? How many times?
+But I, without any shadow of a doubt, and I would like to believe that we could prepare sufficient numbers of people so that that would not come to pass. But John, that's not the way the world works. And if you have something, and there's truly a cataclysm going on, well, gee, with Katrina we saw it, and with other disasters we've seen it. It quickly all goes wrong, John. And they try and take from those who have. Those who do not have will come to take what you have.
+
+[01:31:40] John Jay Harper:  
+That's true if they have access to you.
+
+[01:31:40] Art Bell:  
+And you say you're not-you know-you would share half of what you've got, right? You said that, but how many? How many times?
 
 [01:31:46] John Jay Harper:  
 Yeah, what you have to do, Art, I think, is-you know-you have to find areas that are so isolated at the moment that may seem even undesirable to a lot of people. I'm talking about-you know-having a perimeter of-you know-almost like you do with Death Valley. I mean, that's just-you know-that's just a natural buffer. That's what I'm talking about. I'm not talking about perimeter fences. I'm talking about a natural landscape that would be so rustic and so rugged. And if you put yourself in the middle of it, and you could sustain yourself, you know, that would be, in my opinion, the ideal situation where you're living in an environment that you love anyway, and you're doing more. You might say what the Native American community does on reservations today in remote parts of this country, in the you know, in the Southwest, for example, or in the Northwest.

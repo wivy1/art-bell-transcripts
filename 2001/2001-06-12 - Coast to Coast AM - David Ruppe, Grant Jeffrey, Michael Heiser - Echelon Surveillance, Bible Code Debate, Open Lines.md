@@ -3145,7 +3145,7 @@ No, no, no, no.
 I'm sorry. A New World Order minute. You confused.
 
 [04:16:51] Caller 15:  
-New World. You know, one world government, which is the New World Order. Here, interchangeable. And I think you know if you had a special line of some kind for that, it would be. Oh, it would be very fascinating. All right. And I think what we will lose by that is our freedom. All right. We'll lose our Constitution. And boy.
+New World. You know, one world government, which is the New World Order. Here, interchangeable. And I think you know if you had a special line of some kind for that, it would be. Oh, it would be very fascinating. All right. And I think what we will lose by that is our freedom because we'll lose our Constitution. And boy.
 
 [04:17:11] Art Bell:  
 Well, all right, but you know, here's what I say to all the New World Orderlies all the time. Suppose the New World Order embraced our constitution.

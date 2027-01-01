@@ -2716,7 +2716,7 @@ Is taking over your channel in Rochester.
 Uh huh. Yeah, we're on a bunch of Jacor stations all over the country.
 
 [02:09:59] Caller 16:  
-Well, rumor had it at one time that they were going to put on a different show on that 50,000 watt station. You mean the rumor that reached me?
+Well, rumor had it at one time that they were going to put on a different show on that 50,000 watt station. That's the rumor that reached me.
 
 [02:10:08] Art Bell:  
 You mean an all night show?
@@ -2734,7 +2734,7 @@ Well, that you know,
 You know, I've got the survey for Rochester, and we've been number one for a long time.
 
 [02:10:23] Caller 16:  
-Yeah, with the stuff you do, I don't know what I would want to change up there.
+Yeah, with the stuff you do, I don't know why they would want to change up there.
 
 [02:10:27] Art Bell:  
 Well, I can tell you about the truckers, and I will. You know, I don't mind discussing this. There are a number of truckers' networks out there, and what the truckers do. First of all, let me tell you about my show. We do not charge radio stations for this program. It's what's called a barter basis, okay?

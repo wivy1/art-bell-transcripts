@@ -761,7 +761,7 @@ And I would like to talk about the Trojan nuclear power plant here that has been
 Ah, Pete, you're a real old hand at this. Turn your radio off, please.
 
 [01:10:59] Caller 4 (Pete):  
-Yeah, I'm sorry, my remote decided to die. The Trojan nuclear power plant was decommissioned a few years ago because of cracks in their fueling tubes, and they're now planning on taking the whole reactor, filling it with foam concrete and then shipping it by barge up to Hanford. Well, what I'm worried about is the fact that there's still almost certainly spent fuel rods in a cooling pool at the Trojan site that are ostensibly going to stay there because there's no site yet selected to ship any fuel rods to.
+Yeah, I'm sorry, my remote decided to die. The Trojan nuclear power plant was decommissioned a few years ago because of cracked secondary fueling tubes, and they're now planning on taking the whole reactor, filling it with foam concrete and then shipping it by barge up to Hanford. Well, what I'm worried about is the fact that there's still almost certainly spent fuel rods in a cooling pool at the Trojan site that are ostensibly going to stay there because there's no site yet selected to ship any fuel rods to.
 
 [01:11:35] Art Bell:  
 Do you know what he's talking about?

@@ -421,7 +421,7 @@ Uh huh.
 I think they almost have to.
 
 [00:40:13] Art Bell:  
-You know, it's really, really interesting. You would suggest that my family doctor is doing that all the time. He's saying, "Look here, here is this or that, or give it a try."
+You know, it's really, really interesting you would suggest that. My family doctor is doing that all the time. He's saying, "Look here, here is this or that, or give it a try."
 
 [00:40:30] Caller 6 (Suzanne):  
 Yeah, I work with all that stuff, so it's the only ones who really seem interested right now are chiropractors because they align the back, but then you have to finish the homework if you know what I mean.
@@ -784,7 +784,13 @@ And that would be Father Benedict Groeschel. Now he has written many books, and
 Just email me how to get hold of him. And you think he would be a really interesting guest?
 
 [01:00:11] Caller 12:  
-Oh, he absolutely would be. Why? Oh, he's written so many books, and many, in fact, more books than Father Malachi Martin. And he's also very ecumenical.
+Oh, he absolutely would be.
+
+[01:00:13] Art Bell:  
+Why?
+
+[01:00:15] Caller 12:  
+Oh, he's written so many books, and many, in fact, more books than Father Malachi Martin. And he's also very ecumenical.
 
 [01:00:23] Art Bell:  
 What is happening now with the Catholic Church? Is it in a resurgence? Are all churches now in a resurgence?

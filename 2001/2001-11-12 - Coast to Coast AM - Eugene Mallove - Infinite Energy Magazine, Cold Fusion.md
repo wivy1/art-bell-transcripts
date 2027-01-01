@@ -1458,10 +1458,16 @@ Well, count me out on that part.
 [02:28:59] Eugene Mallove:  
 Right. That's one way. That's a possible way. Okay. I don't think that's going to happen. Okay. Some of the best benefactors are really good people, and they've already given a lot of money. But the field, let's face it, needs a lot more resources than it's probably going to get that way. So the next best way is for something, the equivalent of the demonstration personal computer route, when you trigger the field with excitement more than it's got now. Right now we have lots of paper studies and lectures and videotapes and scientific papers and conferences, but we don't have something that you can physically hand somebody and prove to them that it's working.
 
-Now our laboratory is an example. I'll toot our horn a little bit. We've worked with a scientist on the West Coast, Silicon Valley area. His name is Roger Stringham, and he developed a acoustic reactor that is something that has heavy water in it, but it's the excess energy is triggered by high frequency sound beaming against a metal target. There are many ways, as I've said, to generate cold fusion.
+Now our laboratory is an example. I'll toot our horn a little bit. We've worked with a scientist on the West Coast, Silicon Valley area. His name is Roger Stringham, and he developed a acoustic reactor that is something that has heavy water in it, but it's the excess energy is triggered by high frequency sound beaming against a metal target. There are many ways, as I've said, to generate cold fusion. Now he has-
 
 [02:30:23] George Noory:  
-Now, how high is the frequency? I mean, 40,000 cycles. Can a human being hear that?
+How high is the frequency? I mean, can-
+
+[02:30:25] Eugene Mallove:  
+40,000 cycles.
+
+[02:30:26] George Noory:  
+Can a human being hear that?
 
 [02:30:27] Eugene Mallove:  
 No.

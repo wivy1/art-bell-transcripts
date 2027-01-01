@@ -645,7 +645,7 @@ He's still trained to go one thing at a time. See, the human being has to create
 And so, you're saying an individual using this process with that equipment could create anything from a material object to a being, or an entity, or a monster.
 
 [00:33:31] Preston Nichols:  
-Well, we know that they could create objects. When they want to try to create living beings, they have trouble creating living beings because now you need a much higher degree of information fidelity.
+Well, we know that they could create objects. When they went to try to create living beings, they had trouble creating living beings because now you need a much higher degree of information fidelity.
 
 [00:33:43] Art Bell:  
 I'm sure you do.
@@ -2981,19 +2981,25 @@ You try and cite now. Now a politician has to be reelected. That's why it's real
 All right, all right, fine, fine. So we've got you, Mr. President, and we realize you're a hell of a guy, and you don't care about your reelection. You're going to do what's right for America. So now we need your decision, Mr. President. We gave you the factors. What do you say?
 
 [02:21:15] Caller 31:  
-Well, I like the way back down, Saddam Hussein, with our military. If Clinton hadn't cut our military, if we were a powerful nation again, you know, I mean, we're with Desert Storm.
+Well, I like the way back down, Saddam Hussein, with our military. If Clinton hadn't cut our military, if we were a powerful nation again, you know, like we were with Desert Storm.
 
 [02:21:29] Art Bell:  
 Mr. President, Mr. President,
 
 [02:21:30] Caller 31:  
-If my president's words stood for something, if people knew that the United States stand for something, I mean, we're not going to back down. They wouldn't call our bluff because they know that we meant business.
+If my president's words stood for something, if people knew that the United States stand for something,
+
+[02:21:34] Art Bell:  
+If, if, if. You're iffing me!
+
+[02:21:36] Caller 31:  
+and we weren't going to back down, they wouldn't call our bluff because they know that we meant business.
 
 [02:21:41] Art Bell:  
 Why don't you be a politician? You don't answer the question.
 
 [02:21:45] Caller 31:  
-Well, I do what? No, I wouldn't. I mean, the question is, I'd say, no, we're not going to call out these violations. You guys want to go to war? We got the military, but we got the power. You just come on and get it, because we'd have the respect. People would know that that's what goes with being the most powerful military and the most powerful economic country in the world. We can fight. We can back people down.
+Well, I do what? No, I wouldn't trade. I mean, the question is, I'd say, no, we're not going to call out these violations. You guys want to go to war? We got the military, but we got the power. You just come on and get it, because we'd have the respect. People would know that that's what goes with being the most powerful military and the most powerful economic country in the world. We can fight. We can back people down.
 
 [02:22:09] Art Bell:  
 All right, Mr. President. So it is to war we go with the Chinese. And how many Americans, Mr. President, do you suppose are going to die for your principle, for your upholding the principle with regard to human rights? How many Americans are going to die, Mr. President? Well, you're not going to be in office very long. I'll tell you that.

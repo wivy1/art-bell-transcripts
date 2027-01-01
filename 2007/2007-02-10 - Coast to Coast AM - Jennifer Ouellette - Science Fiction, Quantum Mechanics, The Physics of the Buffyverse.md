@@ -1798,7 +1798,7 @@ And you might be able to research this. Also, I'd like to ask you if you have do
 I have not. I'm not quite sure what you're referring to in that last bit. I would love to see that infrasound movie. I think that's an awesome idea. You do have to amplify it, but it sounds really creepy and amazing. The clips I heard, and I can only imagine what it must sound like in a theater.
 
 [02:08:23] Caller 11 (Jim):  
-Yeah, well, you'd have to have specially. You'd have to be able to get a hold of one of these special designed Altec 817s. But as far as the Navy is concerned, they pretty much pioneered extreme low frequency and was able to use it for submarine communications. They can actually go through the entire. I think they actually go into the Earth's crust or something, and they put a wider frequency within those frequencies.
+Yeah, well, you'd have to have specially. You'd have to be able to get a hold of one of these special designed Altec 817s. But as far as the Navy is concerned, they pretty much pioneered extreme low frequency and was able to use it for submarine communications. They can actually go through the entire. I think they actually go into the Earth's crust or something, and they put a rider frequency within those frequencies.
 
 [02:09:00] Art Bell:  
 Yeah, no, he's right. They are using extreme low frequencies to communicate.
@@ -1993,7 +1993,7 @@ Tess T. E. S. S. Gerritsen.
 Okay, I'll take a look at that.
 
 [02:18:47] Art Bell:  
-It's called.
+It's called Gravity.
 
 [02:18:47] Jennifer Ouellette:  
 Always looking for new science fiction, so.
