@@ -3909,10 +3909,16 @@ I have no problem with that, but the fact is we have thousands of people being k
 Exactly. Now you made my point.
 
 [03:04:44] Caller 51 (Charlie):  
-But but this is not about that. What it is about is the American people finally turning their mentality about guns around, saying there are certain guns.
+But but this is not about that. What it is about is the American people finally turning their mentality about guns around, saying there are certain guns,
 
 [03:04:53] Caller 50 (Doctor Democrat):  
-Wait a minute, Charlie. Your liberal friends, Charlie. Charlie, you're wrong. Your liberal friends like Dianne Feinstein say that this is going to have an effect on slowing down crime.
+Wait a minute, Charlie. Your liberal friends-
+
+[03:04:54] Caller 51 (Charlie):  
+certain weapons that some people should not own.
+
+[03:04:55] Caller 50 (Doctor Democrat):  
+Charlie. Charlie, you're wrong. Your liberal friends like Dianne Feinstein say that this is going to have an effect on slowing down crime.
 
 [03:05:02] Caller 51 (Charlie):  
 Is Ronald Reagan? Is Ronald Reagan one of my liberal friends? I hate Ronald Reagan. The man endorsed the Brady Bill, which again the extremist gun nuts were against. The man endorsed this bill. When are you gonna? When are you guys gonna get it through your thick skulls that this is not a big liberal thing that the majority of Americans have looked at this and decided that you guys

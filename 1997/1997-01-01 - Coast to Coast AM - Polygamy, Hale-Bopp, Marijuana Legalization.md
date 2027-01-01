@@ -2350,7 +2350,7 @@ Yeah, yeah. The other thing I was going to mention, you were talking about the m
 Yes.
 
 [01:40:38] Caller 32 (Frank):  
-And they had the reason that law came into effect in the United States was because of the Mormons. Back in the 1800s, when they first started up, they were taking multiple wives, and until that time, there was-
+And they had the reason that law came into effect in the United States was because of the Mormons. Back in the 1800s, when they first started up, they were taking multiple wives, and until that time, there was not a law.
 
 [01:40:54] Art Bell:  
 Nobody seems to really have it straight because some other guy called and said, "No, it's banks."
@@ -3220,7 +3220,7 @@ Well, that's true. Because what is it-a 200-mile limit around whatever the state
 I'm not sure whether we've increased our limit to 200 miles or not.
 
 [02:02:25] Caller 41 (Carrie):  
-Oh, okay. Because I thought it was international waters were like 200 miles off of it.
+Oh, okay. Because I thought it was international waters were like 200 miles off of any coastline.
 
 [02:02:30] Art Bell:  
 Well, I know a lot of countries claim 200. I think I think we still claim just 12. I'm not sure.

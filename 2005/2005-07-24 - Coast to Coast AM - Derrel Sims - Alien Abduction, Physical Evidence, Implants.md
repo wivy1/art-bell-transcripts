@@ -1163,7 +1163,7 @@ Got it.
 So she, I came back about 11 o'clock, and lovely lady was standing there with her little forms, about 20-page forms, all filled out, sitting there in the middle of the night. I'm leaving the next morning, and
 
 [01:19:10] Art Bell:  
-What are these standard abduction?
+What are these, standard abductee forms?
 
 [01:19:12] Derrel Sims:  
 They're abduction forms that we put together Dale Musser and myself in 1992. We had them finalized, and they have become a standard in some circles. Quite effective for eliciting information. So we went to my room and we sat down and talked. She says, "I am a retired surgical nurse," and she says, "So I have, I know a lot about what I'm going to be telling you about." And I said, "Very good." I said, "I prefer professional if I can get that."

@@ -1070,7 +1070,7 @@ A lot of times, you'll see objects on the tape that are streaking over huge dist
 Sure. Sure.
 
 [01:30:34] David B. Sereda:  
-The other thing Nuth reveals to me, he gives me so much information. He says unless a meteorite was massive, meaning like the meteorite that struck Russia and created the Tunguska event. It would disappear in a matter of a few kilometers and burn up. So when you see something that's streaking over 1,000 miles of Earth-based distance and not burning up, it's either a mass of meteorites, which you can deduct it wasn't because we didn't have an explosion on the Earth or an impact, or it's some unknown object. And again, based on the speed of this one particular object that I'm talking about, the only thing that could come close to that kind of a speed, going back to my conversation with Earl Van Landingham at NASA, he said that utilizing deuterium helium three fusion in a miniature reactor, you could produce 18 antiprotons. 18 MeV means protons charged at 18 million electron volts. You could build propulsion devices to go one tenth the speed of light. One tenth the speed of light is sixty comes to about 67 million miles per hour. So nuclear propulsion systems are capable of producing the kind of velocities of the object in question that I saw down on the earth. And I don't know if you got the fax I sent you, but in regards to Area 51 in Nevada, EG&G, which is one of the largest defense contractors in the United States, it has bases in Nevada near Area 51.
+The other thing Nuth reveals to me, he gives me so much information. He says unless a meteorite was massive, meaning like the meteorite that struck Russia and created the Tunguska event. It would disappear in a matter of a few kilometers and burn up. So when you see something that's streaking over 1,000 miles of Earth-based distance and not burning up, it's either a mass of meteorites, which you can deduct it wasn't because we didn't have an explosion on the Earth or an impact, or it's some unknown object. And again, based on the speed of this one particular object that I'm talking about, the only thing that could come close to that kind of a speed, going back to my conversation with Earl Van Landingham at NASA, he said that utilizing deuterium helium three fusion in a miniature reactor, you could produce 18 MeV antiprotons. 18 MeV means protons charged at 18 million electron volts. You could build propulsion devices to go one tenth the speed of light. One tenth the speed of light is sixty comes to about 67 million miles per hour. So nuclear propulsion systems are capable of producing the kind of velocities of the object in question that I saw down on the earth. And I don't know if you got the fax I sent you, but in regards to Area 51 in Nevada, EG&G, which is one of the largest defense contractors in the United States, it has bases in Nevada near Area 51.
 
 [01:32:06] Art Bell:  
 I'm very well aware.
@@ -1382,10 +1382,13 @@ I don't believe it.
 Well, I'll send it to you, James. I'll send you exactly where it is, right off there.
 
 [01:52:50] James Oberg:  
-I don't believe it, David, because I never found you understand anything else.
+I don't believe it, David, because I never found you understand anything else about physics.
 
 [01:52:53] David B. Sereda:  
-I have it. I have it, and I'm not going to get any more on.
+I have it. I have it, and I'm not going to argue with you any more on-
+
+[01:52:54] James Oberg:  
+Do you know why Dr. Nuth was assigned-
 
 [01:52:55] Art Bell:  
 Okay, hold it, hold it, hold it, everybody. Try one at a time, otherwise we can't hear you.
@@ -1397,7 +1400,7 @@ All right.
 Best you can.
 
 [01:53:02] James Oberg:  
-You know, Doctor Nuth is a very kind man there, and he's assigned your letters. You said so yourself. He's the guy that gave the flat earth people to, and he would send polite letters to people and talk to them, and they sent you to him too.
+You know, Doctor Nuth is a very kind man there, and he's assigned- he was assigned your letters. You said so yourself. He's the guy they gave the flat earth people to, and he would send polite letters to people and talk to them, and they sent you to him too.
 
 [01:53:15] David B. Sereda:  
 Joe Nuth confirmed with me that the black and white cameras on the shuttle look into the near ultraviolet spectrum. And I actually found from Department of Defense. I was a defense contractor myself, so I know how to research on defense. The company that makes the sensor that allows the shuttle camera, the black and white camera, to see into the near ultraviolet and the infrared spectrum, as well as the visible. They sometimes retrofit black and white cameras to see infrared. Sometimes into the near ultraviolet, and the sensors allow them not to see into X-rays and gamma rays, but are sensitive to X-rays and gamma ray energy with special sensors.
@@ -2431,7 +2434,13 @@ Yes, they are. I've quoted you verbatim. Now everybody gets their say.
 A urine dump on the Glenn flight?
 
 [02:43:31] David B. Sereda:  
-Whatever you emailed me, James, I just paste it. I don't edit it. It's there. I didn't say it. So whatever you said, now it's a fair investigation.
+Whatever you emailed me, James, I just paste it. I don't edit it. It's there.
+
+[02:43:35] James Oberg:  
+I didn't say it.
+
+[02:43:35] David B. Sereda:  
+So whatever you said, now it's a fair- it's a fair investigation.
 
 [02:43:39] Art Bell:  
 Well, James, James, you wrote it. What did you say?

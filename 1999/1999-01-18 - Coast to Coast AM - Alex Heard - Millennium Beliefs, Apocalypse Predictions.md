@@ -2915,7 +2915,7 @@ Not enough info for me to draw any conclusions. Certainly interesting.
 It certainly is.
 
 [02:13:40] Alex Heard:  
-You know, I mean, those stories are all there are. A lot of stories like that, and they're usually beyond the reach of anyone to understand them. That's how that'll end up, I imagine.
+But you know, I mean, those stories are all- there are a lot of stories like that, and they're usually beyond the reach of anyone to understand them. That's how that'll end up, I imagine.
 
 [02:13:55] Art Bell:  
 Well, NORAD, and there's somebody who claims. I guess he was trying to tell us, without telling us, that he works in Nor with NORAD.

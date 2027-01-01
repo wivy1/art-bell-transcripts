@@ -1090,13 +1090,13 @@ Yeah, it was a big joke to the people in Britain. He thought he was buying the b
 And it wasn't.
 
 [00:58:54] Fred Bell:  
-No, it wasn't. It was that was that was on the Thames River. It was down the road a little bit further. The tower.
+No, it wasn't. It was that was that was on the Thames River. It was down the road a little bit further. The Tower Bridge.
 
 [00:59:00] Art Bell:  
 Wouldn't that be awfully disappointing after spending nearly $500,000 to move a bridge brick by brick?
 
 [00:59:06] Fred Bell:  
-Yeah, I thought so. I mean, McCawley, I knew him quite well. He was a funny guy, you know. He had a lot of money, you know. He was the sixth richest man in the U.S. in 1954. You know, he died broke. But I mean, this guy he didn't really care. Oh, go get the London Bridge. Write somebody a check, and off they go. You know, my dad had to number everything, and you know, all the bricks got numbered, the stones.
+Yeah, I thought so. I mean, McCulloch, I knew him quite well. He was a funny guy, you know. He had a lot of money, you know. He was the sixth richest man in the U.S. in 1954. You know, he died broke. But I mean, this guy he didn't really care. Oh, go get the London Bridge. Write somebody a check, and off they go. You know, my dad had to number everything, and you know, all the bricks got numbered, the stones.
 
 [00:59:29] Art Bell:  
 Oh yeah, I remember the story on it.
@@ -1699,7 +1699,7 @@ As I remember it, it had a picture of him and a close associate of his, who's su
 Yeah, I'm sitting here still, not exactly sure what to make of him.
 
 [01:31:38] Caller 7:  
-He was working in some kind of workshop, and it showed a picture of an anti-gravity device that he had been given by the same people he mentioned, the Plutians. He seems, from what I have read, to be the second most important person around, as far as officially elected representatives of the ETs to Earth. The first being Billy Meier over in Switzerland with his contact, Semjase, the woman who appears as a beautiful blonde, and then this man Fred Bell, who appears to be the one who gave us the anti-gravity devices, thanks to the Pleiadians.
+He was working in some kind of workshop, and it showed a picture of an anti-gravity device that he had been given by the same people he mentioned, the Pleiadians. He seems, from what I have read, to be the second most important person around, as far as officially elected representatives of the ETs to Earth. The first being Billy Meier over in Switzerland with his contact, Semjase, the woman who appears as a beautiful blonde, and then this man Fred Bell, who appears to be the one who gave us the anti-gravity devices, thanks to the Pleiadians.
 
 [01:32:21] Art Bell:  
 So, you kind of connected.
@@ -2752,16 +2752,28 @@ Mm-hmm.
 The majority of syndicated radio programs are marketed that way. The truckers' networks, because of the nature of their programming, which is not necessarily all that popular to the average person, is not of interest to these radio stations, except for one thing. They pay up to up to $1 million a year. So obviously, if a radio station gets offered $1 million a year versus a barter show, there's no contest. And if they don't care about their ratings, then they grab the million and run, and I really can't blame them.
 
 [02:11:47] Caller 16:  
-Well, the story on this one is that the Jacor flagship station here in Cincinnati carries it. I think they would like to establish a network and would like to hook on to a couple of fifty thousand waters, and they've got, they have, or it's pending. You know, beginning of WHAM in Rochester,
+Well, the story on this one is that the Jacor flagship station here in Cincinnati carries it. I think they would like to establish a network and would like to hook on to a couple of fifty-thousand-watters, and they've got, they have, or it's pending. You know, the getting of WHAM in Rochester,
 
 [02:12:10] Art Bell:  
 Right?
 
 [02:12:10] Caller 16:  
-And it might, it might not. Rumor was that it was going to go on there, and perhaps I'm telling things out of school that no, no, they don't want let out yet. You know,
+And-
+
+[02:12:14] Art Bell:  
+It might, it might happen.
+
+[02:12:14] Caller 16:  
+Rumor was that it was going to go on there, and perhaps I'm telling things out of school that-
+
+[02:12:19] Art Bell:  
+No, no, it's cool.
+
+[02:12:19] Caller 16:  
+they don't want let out yet. You know,
 
 [02:12:21] Art Bell:  
-No, it's cool, it's cool. Look, if JCore does that, it's what they do. We're on a lot of JCore stations around the country, but as I said to you, it's really hard to fight somebody who walks in and plunks down 1 million bucks.
+No, it's cool, it's cool. Look, if Jacor does that, it's what they do. We're on a lot of Jacor stations around the country, but as I said to you, it's really hard to fight somebody who walks in and plunks down 1 million bucks.
 
 [02:12:36] Caller 16:  
 Yeah, or if the company owns it, and they say we want to establish our own network.
@@ -4015,7 +4027,7 @@ Okay. Took me a while to get to a phone. First-time caller. For me, myself, I do
 Well, I was simply trying to prove a point that these truckers' networks that that are popping up here and there across the country are not necessarily an automatic listen for truckers.
 
 [02:55:05] Caller 45 (Benson):  
-I agree. You know, there is one old trucker's network, I guess you would say, that I was born in that city. So every now and then I catch to see what the weather's like or whatever if I'm on that side or whatever. But if I'm going down the road and everything and I want to listen to something besides the clock box, I turn that sucker off and listen to you. If it's daytime, you know, I listen to some doctor shows or whatever, but I'm not really into music that much.
+I agree. You know, there is one old trucker's network, I guess you would say, that I was born in that city. So every now and then I catch to see what the weather's like or whatever if I'm on that side or whatever. But if I'm going down the road and everything and I want to listen to something besides the squawk box, I turn that sucker off and listen to you. If it's daytime, you know, I listen to some doctor shows or whatever, but I'm not really into music that much.
 
 [02:55:32] Art Bell:  
 I hear you. I hear you. Thank you very much for the call and the support. Look, music is all right, and you know me-I love music, but it's only good for a while, and it kind of wears on you after a while. And what will really pass the hours is talk radio. So you know, after you've musicked out, and that doesn't take very long, then you're ready for something a little more stimulating that keeps your mind going instead of just going thump thump thump. First-time caller line, you're on the air. Hi.

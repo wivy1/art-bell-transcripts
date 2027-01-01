@@ -1592,10 +1592,22 @@ No, I have no problem with that. The problem is, is that that doesn't prove that
 Well, I don't know that we prove anything at the end of the day, but to allow the same kind of examination would seem fair.
 
 [02:02:04] Caller 1 (Vaughn):  
-And okay, well, we have asked him to submit the Meier's original negatives also. Yeah. So we can look at them, and I think that's fair too. I think it's fair.
+And okay, well, we have asked him to submit the Meier's original negatives also.
 
-[02:02:13] Michael Horn:  
-So do I. That'd be great if I had them, but I've got something better, and I've repeatedly offered it to you. The sound recordings are physical evidence, and you can download them, Vaughn, and go outside with a cassette machine and get 15 people around and record those sounds from a rotating device, and have them put them through the same analysis that Meier’s were and give us the same results.
+[02:02:10] Michael Horn:  
+Yeah, thirty years la-
+
+[02:02:10] Caller 1 (Vaughn):  
+So we can look at them, and I think that's fair too.
+
+[02:02:12] Michael Horn:  
+I think it's fair.
+
+[02:02:13] Art Bell:  
+So do I.
+
+[02:02:14] Michael Horn:  
+That'd be great if I had them, but I've got something better, and I've repeatedly offered it to you. The sound recordings are physical evidence, and you can download them, Vaughn, and go outside with a cassette machine and get 15 people around and record those sounds from a rotating device, and have them put them through the same analysis that Meier’s were and give us the same results.
 
 [02:02:32] Caller 1 (Vaughn):  
 Well, you know,

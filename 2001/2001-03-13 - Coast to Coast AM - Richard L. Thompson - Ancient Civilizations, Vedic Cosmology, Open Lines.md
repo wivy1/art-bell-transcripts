@@ -1100,7 +1100,7 @@ Might. Do you have a question for my guest?
 [01:35:36] Caller 2 (Eric):  
 Yes, I do. Absolutely. Doctor Richard, I have a question regarding this. First of all, the Sphinx and the predating of Old Kingdom Egypt. Frankly, funny thing is, is that you had an earlier caller, which, Art, I think is a very good colleague of yours, Richard C. Hoagland, that made quite a few references to backdating Old Kingdom Egypt and the Sphinx as well to prior to the flood, which was according to carbon dating, which carbon dating is not really a good theory for basis of anything anymore. But quite frankly, that the erosion of the Sphinx had to have come from water that had settled within the region that couldn't happen anywhere before the flood, which would make the Sphinx far more backdated than 3000 BC.
 
-Secondly, quite frankly, in relation to cultures visiting this Earth, we'd have to look to Cydonia and kind of wondering, maybe is it pre-planetary, planetary visitors from Cydonia that actually came to this Earth? Simply put, were we simply spawns of Martian civilization?
+Secondly, quite frankly, in relation to cultures visiting this Earth, we'd have to look to Cydonia and kind of wondering, maybe is it pre- planetor- planetoid visitors from Cydonia that actually came to this Earth? Simply put, were we simply spawns of Martian civilization?
 
 [01:37:33] Art Bell:  
 All right. I don't know. Were we spawns of Martian civilization or of some other alien civilization? It's one possibility, right, Doctor?

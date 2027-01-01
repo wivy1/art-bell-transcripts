@@ -408,7 +408,7 @@ But the precession. What do you mean by that?
 Well, if you, it's really one of the things that makes an argument for esoteric civilizations such as Atlantis, for instance, the Sphinx, where Cayce refers to as the Hall of Records, being which he sees as a hope for humanity to be able to cope with these radical evolutionary changes that are occurring on the planet. The paws of the Sphinx are positioned exactly in alignment as to where the spring equinox would have occurred approximately 15,000 years ago.
 
 [01:18:27] Art Bell:  
-See, not just 4,000 years ago. Did you happen to see the special on Fox with the opening of the tombs with Zahi Hawass? Doctor Hawass.
+Gee, not just- not just 4,000 years ago? Did you happen to see the special on Fox with the opening of the tombs with Zahi Hawass? Doctor Hawass.
 
 [01:18:40] Kevin Ryerson:  
 Yes, yes.

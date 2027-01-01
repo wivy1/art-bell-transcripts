@@ -1106,7 +1106,13 @@ Which is in itself an emanation of God.
 Yes.
 
 [02:22:01] Charles Seife:  
-So, well, Yahweh. Yeah. I mean, in some sense, central to the Kabbalah is that the universe is this information which is passed down.
+So, the-
+
+[02:22:01] Caller 10 (Ann):  
+Well, Yahweh.
+
+[02:22:02] Charles Seife:  
+I mean, in some sense, central to the Kabbalah is that the universe is this information which is passed down.
 
 [02:22:09] Caller 10 (Ann):  
 Yes, but I don't. I don't follow Kabbalah. I follow Scripture, and the Tetragrammaton is YHWH. He raises his name, and it's Yahweh. And it's an amazing. I'm telling you, the truths are just amazing. And what you're touching on is you're examining his manifestations.

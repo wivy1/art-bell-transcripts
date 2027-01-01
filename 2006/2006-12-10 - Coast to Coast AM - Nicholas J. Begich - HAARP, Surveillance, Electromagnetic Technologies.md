@@ -904,7 +904,7 @@ I guess we've got a two-way radio going on in the background there.
 It's off. Had to respond to your talk about the founders when they were faced with the threat from pirates. They sent our marines over to the shores of Tripoli, and I believe they would be totally in favor of defending our country against terrorism the way it's being done.
 
 [02:34:12] Nicholas J. Begich:  
-Well, it's interesting. I mean, I don't agree with that. I think I think we've gone too far. Every time that we get a revelation about what is being done, people do get upset about it. I mean, there is a balancing act, and that balancing act, I think, has gone the wrong direction too far. The threat is a real threat. If we're going to attack that threat in a credible way, let's not give up our democracy to do it. If we have to do that, then we lost this war. And we,
+Well, it's interesting. I mean, I don't agree with that. I think I think we've gone too far. Every time that we get a revelation about what is being done, people do get upset about it. I mean, there is a balancing act, and that balancing act, I think, has gone the wrong direction too far. The threat is a real threat. If we're going to attack that threat in a credible way, let's not give up our democracy to do it. If we have to do that, then we lost this war. And we, if we lose our freedoms, then there's nothing left to defend.
 
 [02:34:39] Art Bell:  
 Yeah, there are two ways to lose, and one one one of them, Dr. Begich, is just directly losing by some horrible terrorist act, and the other, of course, is reacting overreacting to terrorism in such a way that we destroy that which we were trying to protect.

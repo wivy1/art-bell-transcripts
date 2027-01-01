@@ -1322,7 +1322,7 @@ Oh my God! So it's like you're
 We were entombed.
 
 [01:38:34] Art Bell:  
-Yeah, entombed. Not like you were entombed.
+Yeah, entombed. Not "like." You were entombed.
 
 [01:38:40] Richard Picciotto:  
 And you know, then we started calling for help on the radios. But and then again, I'm the chief, and you know, we're all professional firemen. So I, after we realized what we had, what we didn't have, what resources we had, I was telling the guys, turn off your radios, turn off your flashlights. You know, we- it's long-term survival. We have to save the batteries we have.
@@ -1559,10 +1559,10 @@ Yeah, it's just you know, it wasn't pleasant. It was one of the things I talk ab
 You didn't get one.
 
 [01:54:17] Richard Picciotto:  
-I didn't get one. So, you know, it's as you know, to my way of thinking, it's one of the worst ways. You know, being buried alive, or you know, yeah, that's got to be
+I didn't get one. So, you know, it's as you know, to my way of thinking, it's one of the worst ways. You know, being buried alive, or you know, entombed like that -
 
 [01:54:29] Art Bell:  
-That's got to be one of the worst ways.
+Yeah, that's got to be - that's got to be one of the worst ways.
 
 [01:54:31] Richard Picciotto:  
 Is not a pleasant thought.
@@ -2180,10 +2180,10 @@ Yeah, I mean, you know, if you say that, it's going to be escalating. That's wha
 So that's what it's really going to be.
 
 [02:34:58] Richard Picciotto:  
-Hopefully, we'll prevail, and hopefully nature of this country will realize that
+Hopefully, we'll prevail, and hopefully people in this country will realize that.
 
-[02:35:02] Art Bell:  
-They're calling the nature of the war. They're the ones calling it. They're saying they just want us dead. So yes, I guess we have to look at it that way.
+[02:35:00] Art Bell:  
+They're calling the nature of it. They're calling the nature of the war. They're the ones calling it. They're saying they just want us dead. So yes, I guess we have to look at it that way.
 
 [02:35:09] Richard Picciotto:  
 If they want to crawl away into a hole in a mountain and stay there, fine, stay there. But don't keep on making threats.

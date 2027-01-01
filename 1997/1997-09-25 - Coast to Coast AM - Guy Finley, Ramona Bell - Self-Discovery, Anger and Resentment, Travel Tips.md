@@ -1886,7 +1886,19 @@ I'm calling from Albany, New York. Guy doesn't really like to deal with hypothet
 Well, that's your perception now.
 
 [01:52:19] Caller 5:  
-No, I mean, I just, I, if he was to feel like this program went over as like a lead balloon, then how would he deal with it? How would he deal with it on a personal level to justify, or I'm trying to find an example that's happening right now. She doesn't really want to deal with any hypothetical examples. I'm trying to find an example like right now.
+No, I mean, I just, I, if he was to feel like this program went over as like a-
+
+[01:52:25] Art Bell:  
+Like a lead balloon.
+
+[01:52:25] Caller 5:  
+Not go over well at all. How-
+
+[01:52:26] Art Bell:  
+Then how would he deal with it?
+
+[01:52:28] Caller 5:  
+How would he deal with it on a personal level to justify, or I'm trying to find an example that's happening right now. She doesn't really want to deal with any hypothetical examples. I'm trying to find an example like right now.
 
 [01:52:40] Guy Finley:  
 All right, here's a an exact answer for you. What I'm talking about, these principles that I write about, are about learning to use every split moment of our life, every split second. So, sir, if I'm sitting here and I'm thinking, or I have a feeling go through me, that this program isn't going well, and I feel pain because of that thought or feeling, that's the proof that I am wrongly identified with myself as being a teacher or a philosopher or someone who should be recognized as anything-that is not my position. And when I catch those things, I realize that I'm on the wrong side. See, this is what is we can't somehow seem to convey. Look, if you, sir, if you picked up a skillet with your hand and it was hot, do you need to tell yourself to put the skillet down?

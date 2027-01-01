@@ -2148,8 +2148,8 @@ Yeah, I have a. It's kind of crazy calling in, actually, just because I never-I 
 [01:44:26] Art Bell:  
 Sure.
 
-[01:44:29] Caller 7 (Doug):  
-I'm knocking at the rear glass door, and I'm actually a police officer, so.
+[01:44:27] Caller 7 (Doug):  
+And a knocking at the rear glass door, and I'm actually a police officer, so.
 
 [01:44:36] Art Bell:  
 Oh, you are.
@@ -3170,7 +3170,13 @@ No.
 I couldn't either.
 
 [02:35:14] Art Bell:  
-And you saw this with your own eyes, and then this car in front of you would have hit them had they remained where they were.
+And you saw this with your own eyes-
+
+[02:35:16] Caller 14:  
+I saw it, and it-
+
+[02:35:16] Art Bell:  
+And then, and then this car in front of you would have hit them had they remained where they were.
 
 [02:35:20] Caller 14:  
 They would have definitely been left with stumps if they were even alive. I mean, it was going to be a horrible thing. The car, you know, veered towards them and paralleled the car that they ended up on top of that they were standing in front of. Probably missed it by oh inches, and then continued on down the road. And these two just looked at each other. They were just stunned, and they just started laughing.

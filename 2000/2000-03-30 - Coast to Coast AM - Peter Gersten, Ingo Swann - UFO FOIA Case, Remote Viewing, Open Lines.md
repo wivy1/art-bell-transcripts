@@ -431,7 +431,7 @@ Well, my point is that I want them to expand the purview. I wanted them to
 Unless it's set up the way Keith just said, and then they have added those to ensure that nothing's going to come. You're not going to get a return.
 
 [00:28:44] Peter Gersten:  
-Well, you have to remember. You have to take a step back and remember one thing: the judge in a summary judgment motion must view the affidavits that I submitted, the 33 affidavits, in the light most favorable to the plaintiff, to me, to cause. And once he does that, he could find the affidavits establish the existence of the object, and basically that's what he said.
+Well, you have to remember. You have to take a step back and remember one thing: the judge in a summary judgment motion must view the affidavits that I submitted, the 33 affidavits, in the light most favorable to the plaintiff, to me, to CAUS. And once he does that, he could find the affidavits establish the existence of the object, and basically that's what he said.
 
 [00:29:07] Art Bell:  
 Well, not quite. He said-
@@ -1367,7 +1367,13 @@ I've told Pat Price. I don't think you should tell anybody about this.
 Do you know where I live?
 
 [01:35:27] Ingo Swann:  
-But Pat Price was yes, I know where you live. You know where I live. Stubborn too, you know, and he went ahead and talked about those things, even unofficially, you know, and he had a good reputation, you know, he was a police officer.
+But Pat Price was- Yes, I know where you live.
+
+[01:35:29] Art Bell:  
+You know where I live.
+
+[01:35:30] Ingo Swann:  
+Pat Price was stubborn too, you know, and he went ahead and talked about those things, even unofficially, you know, and he had a good reputation, you know, he was a police officer.
 
 [01:35:41] Art Bell:  
 Would I? Would I regard that location as a neighbor?
@@ -1961,7 +1967,13 @@ Wanna take a ride?
 You already did. The moment comes after this. All right, a quick note: a very important program tomorrow night, and I will be here live tomorrow night, Friday night, Saturday morning. I will be here, so you might want to just sort of make a mental note of that. That's a program you don't want to miss tomorrow night. Now, Ingo Swann has a couple of books that you really should read, and I mean you really should read these books. To order them, you can do that right now. Actually, at this moment, the lines are staffed to take your orders, and the phone numbers I am going to give you now. So you should be writing one of them down or calling. Actually, it's good time now to call. I don't know how much trouble you're going to have getting through, but give it a shot. Here they come. 1-888. These are both toll-free numbers. 453-4046. That's 888-453-4046. If that one is busy, try 877-565-8391. That's 877-565-8391. If you want to read more about what you're hearing about, obviously, this is the way to proceed. Now, Ingo, you specified when we talked before the show that you didn't want to talk about any other remote viewers specifically, and I respect that and I understand that. But I do want to ask this: there is an incredible amount of dissension, backbiting, angst, difficulty between many of the remote viewers. To what do you attribute that to?
 
 [02:20:46] Ingo Swann:  
-Well, it's an extension of what goes on in parapsychology itself. If you think there's dissension somewhere, you should get into the middle of parapsychology. And I've discussed this with Dr. Charles Tart, for instance, who is a well-known parapsychologist and everything. I mean, why is there this dissension? Why is there this dissension?
+Well, it's an extension of what goes on in parapsychology itself. If you think there's dissension somewhere, you should get into the middle of parapsychology. And I've discussed this with Dr. Charles Tart, for instance, who is a well-known parapsychologist and everything. I mean,
+
+[02:21:07] Art Bell:  
+I know him.
+
+[02:21:07] Ingo Swann:  
+Why is there this dissension? Why is there this dissension?
 
 [02:21:11] Art Bell:  
 Yes.

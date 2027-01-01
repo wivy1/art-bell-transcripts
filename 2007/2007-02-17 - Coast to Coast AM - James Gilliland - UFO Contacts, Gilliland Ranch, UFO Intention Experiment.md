@@ -559,7 +559,7 @@ Yeah, we have. We had last time we had some engineers here, some aerospace engin
 Right,
 
 [00:58:20] James Gilliland:  
-And he came on the show, and I remember right in the middle of the show, one of the big ships flew in, and I guess you heard everybody screaming out in the field, and you said, "Can you bring them on? Can you bring them on so they?"
+And he came on the show, and I remember right in the middle of the show, one of the big ships flew in, and I guess you heard everybody screaming out in the field, and you said, "Can you bring them on? Can you bring them on?" So they did.
 
 [00:58:31] Art Bell:  
 That's right.
@@ -1138,7 +1138,7 @@ Yeah, yeah, unfortunately, but you know, hopefully, we've evolved far enough to 
 All right, I might give this a try, James. I'm going to allow a little time to pass, a day or so. I want to get some emails. I want some. There's a lot of good intellects out there, and it's been a long time since I've done one of these experiments. And if it could go wrong, I want to know how before I do it. So, folks, I am actively considering this. I really am because not only James but Steven Greer, others who have had frequent contacts with UFOs, who have actually almost produced UFOs on demand for witnesses, good, reliable witnesses. It's all in intent, and what are our experiments if not intent? So I would like to know anybody willing to email me on the downside of this and the reason why I ought not do it. Do it now or forever hold your peace. I'm Art Bell at `mindspring.com` or Art Bell at `aol.com`. So James, I may give this a shot, and I don't do it lightly. So we'll see what happens. I'm going to want to report from you, and of course, reports from everybody else as well. But if they're really out there in force, and I guess you're convinced there are many, many craft. Is that correct?
 
 [01:48:09] James Gilliland:  
-Oh, there's flotillas out there. You know, they've seen thousands of craft in the air in Mexico, all in one sighting. So, I mean, they're actually jockeying for parking space right now. So, you know, there's quite a few.
+Oh, there's flotillas out there. You know, they've seen thousands of craft in the air in Mexico, all in one sighting. So, I mean, they're actually jockeying for parking space right now. So, you know, there's quite a few. They're gearing up for a major event here.
 
 [01:48:25] Art Bell:  
 Jockeying for parking space. All right, are we able to detect them as our radar? We have these screens. We can track nuts and bolts in orbit around the Earth. That kind of thing. Our governments are well aware of all this, or they escape. They are invisible to that technology, or what?
@@ -1747,7 +1747,7 @@ I don't know if you're still with me. Yeah, it was just very unusual because wit
 Yeah, there have been a lot of cloud type sightings that are pretty weird, and I've seen some pretty strange clouds myself. You had a couple of questions.
 
 [02:33:50] Caller 19 (Mary):  
-Oh yeah, yeah. Well, just quickly, if these aliens are you know so benevolent, and if they're able to intervene, and you know, you think they would prevent a nuclear exchange, why have they let so many nuclear experiments go on, so that you know these missile silos are even developed? You know, if they can intervene to dismantle them, why do they even let the test and that's that kind of thing go on in the first place? And you know, I'm kind of lost in that that train of thought. If they're so now benevolent, why are they screwed up?
+Oh yeah, yeah. Well, just quickly, if these aliens are you know so benevolent, and if they're able to intervene, and you know, you think they would prevent a nuclear exchange, why have they let so many nuclear experiments go on, so that you know these missile silos are even developed? You know, if they can intervene to dismantle them, why do they even let the test and that's that kind of thing go on in the first place? And you know, I'm kind of lost in that that train of thought. If they're so benevolent, why are things so screwed up?
 
 [02:34:22] Art Bell:  
 Yeah, in other words, why let it get this far? They've had lots of years to intervene.

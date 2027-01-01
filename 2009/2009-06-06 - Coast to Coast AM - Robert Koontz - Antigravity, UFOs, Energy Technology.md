@@ -451,7 +451,7 @@ Well, that's conventional physics. There, that's the levitation of an object wit
 Okay.
 
 [01:09:50] Robert Koontz:  
-Okay. Now, but many people get this confused. Let me just say again, it's not.
+Okay. Now, but many people get this confused. Let me just say again, it's not ion wind.
 
 [01:09:55] Art Bell:  
 I guess I'm one of them. I guess I'm one of them. I thought you were referring to essentially the same experiment. I guess not.
@@ -661,10 +661,10 @@ No?
 No. In fact, no. And so I would say it's possible, Art. I think the Russians have developed scalar electric or did develop scalar electromagnetic weapons, and I've seen an instant. I've seen evidence that they have used them in the territorial United States over the skies as a weather modification, a form of weather modification. But I don't have any more evidence than that. Dr. Tom Bearden is the man who is an expert in that area. Dr. Bearden was one of the persons who influenced me early on in this area. I don't know if I agree with everything Dr. Bearden says. Some of the things that he says, I don't understand. I've studied them for hours and hours and hours, and I have my computer read to me his articles again and again, and I listen and I don't understand them. Now, maybe he's ri- I'm not going to say he's not- uh, it's nonsense because I don't understand it. It could be very much that he's right, but I don't understand it all, and I can't say whether it's right or wrong. But he was a colonel. He's a retired colonel from the army, and apparently he was somehow gained classified or gained information about these scalar electromagnetic weapons that the Soviets then the Soviets now plus would be the Russians developed and used and modified the clouds over the skies of the United States. I've seen grid patterns that are very, very hard to explain in any conventional way. So I would say-
 
 [01:35:48] Art Bell:  
-A lot of people call those chemtrails. You mentioned chemtrails earlier. Chemtrails.
+A lot of people call those chemtrails. You mentioned chemtrails earlier. Chemtrails. Chemtrails.
 
-[01:35:55] Robert Koontz:  
-Chemtrails would be like imagine peaks and valleys and lines in the sky. I can send you an email with it, but this is definitely not a natural phenomena, and it appears to be some sort of technology. Dr. Bearden says that it's scalar electromagnetic weaponry from the Soviet from then that would be the Soviets, and now would be the Russians.
+[01:35:54] Robert Koontz:  
+No, no, no, this is something different. This would be like imagine peaks and valleys and lines in the sky. I can send you an email with it, but this is definitely not a natural phenomena, and it appears to be some sort of technology. Dr. Bearden says that it's scalar electromagnetic weaponry from the Soviet from then that would be the Soviets, and now would be the Russians.
 
 [01:36:20] Art Bell:  
 Could be. The Russians at one point back when they were indeed the Soviets offered to create a typhoon here in the Pacific in order to relieve some areas that were in very great danger as a result of not having any rain. The governments involved didn't take them up on it, but they claimed that from satellite they could create a typhoon and offered to do so for x number of dollars.
@@ -769,7 +769,7 @@ On a clear day, Bob, with no clouds, no wind, nothing going on, I can consistent
 Well, Art, you've got a very interesting question there. Now, this goes back. First, let me say that I don't think it's lightning, my, and I don't think it has anything to do with the Earth's rotation. It goes back to Nikola Tesla in about 19, I don't know, oh five, ten, you know, somewhere in that region. Nikola Tesla got a patent for a radiant energy device that did work, that ran a machine, and he had an antenna and a mica capacitor. Very important that it's mica because well, but anyhow, mica capacitor. Then he had a discharge system, a spark gap. So he hooked his antenna to this special capacitor. The capacitor would charge up to high voltage. It would jump over the spark gap. It would do some work with the machine. And so he was running. He was using that antenna voltage to do work, to as a source of energy, and they call that energy radiant energy, and have ever since. Now, maybe somebody did it before Nikola Tesla did it, but I don't know of it. So anyhow,
 
 [01:48:59] Art Bell:  
-I believe that Tesla was suggesting that we didn't need to carry electricity in wires that could be transmitted through the air. No, that was what he said, wasn't it?
+I believe that Tesla was suggesting that we didn't need to carry electricity in wires, that it could be transmitted through the air. Now, that was what he said, wasn't it?
 
 [01:49:09] Robert Koontz:  
 That's true, and that that is not consistent with most of what modern physics says either. Most physicists would say that's impossible. Now, let me just pause here for a minute. I'll get back to the antenna voltage. But Nikola Tesla was one of the greatest engineers that ever lived. When he did something, it worked. Very, very seldom, though. I think he built something that didn't work, he was an extremely careful scientist. He went out to Colorado Springs and did experiments out there with this transmission of power through the air. Now I don't think that's quite right to say that he's transmitting power, but let's use that terminology for now. So basically, he did many tests to verify that his ideas were correct. Then he came back to the United States to Wardenclyffe in Shoreham, Long Island, and started to build a magnifying transmitter for which he was going to provide power for the whole Earth. Now Nikola Tesla was not a crackpot. No matter what anybody says, we are we should be thanking our lucky stars that Nikola Tesla lived, because we have 60-cycle, because of Nikola Tesla, we have the AC induction motor. You know, my refrigerator is running right now. What does it run? It has a 60-cycle AC induction motor in it. Nikola Tesla had almost 1,000 patents. He was a brilliant man. He did not do things that were dumb, and so he was going to produce power to supply the whole world, and that violates many ideas of modern physics. But Nikola Tesla was not using the same laws of physics that we are using in America today.

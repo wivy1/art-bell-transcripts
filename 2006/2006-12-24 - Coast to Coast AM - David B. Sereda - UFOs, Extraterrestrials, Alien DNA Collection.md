@@ -946,7 +946,13 @@ Well, at this point, what do you think you do know specifically?
 Well, what I think I do know, like for example, when you look, this is one of the things that Paul Dirac found is that when an electron-antielectron pair, which normally travel in orbits around the proton in an atom, when they're stripped off of a proton, they spiral into smaller and smaller orbits. And when they do that, the higher the frequency the orbit they go into, the more of their mass energy they give up. And Dirac actually calculates the moment that they give up all of their mass energy equivalent and they attain zero mass, which means now they're free to-they don't weigh anything anymore. They don't.
 
 [01:49:51] Art Bell:  
-I have no idea what you're saying right now, David. I'm asking what what is the message.
+I have no idea what you're saying right now, David.
+
+[01:49:54] David B. Sereda:  
+I know, it's - you need diagrams.
+
+[01:49:55] Art Bell:  
+I'm asking what - what is the message?
 
 [01:49:56] David B. Sereda:  
 You need diagrams to actually look at this. You need to look at paper.
@@ -1085,13 +1091,19 @@ Oh, very, very deeply. I mean, I've spent time in Phoenix. I've seen the Phoenix
 Do you have any idea why it's a hot spot?
 
 [01:57:51] David B. Sereda:  
-I think that they pick certain areas where you know why. Here's why. I mean, go go back to I go back to my sighting in Berkeley in 1968. Lawrence Berkeley National Lab is right there on the hill, looking right. I mean, clear view of these things. Lockheed Martin is right there underneath the Phoenix lights, right there. Why you know Roswell is close enough to you know Los Alamos and also to where the Trinity Site was. But
+I think that they pick certain areas where you know why. Here's why. I mean, go go back to I go back to my sighting in Berkeley in 1968. Lawrence Berkeley National Lab is right there on the hill, looking right. I mean, clear view of these things. Lockheed Martin is right there underneath the Phoenix lights, right there. Why you know Roswell is close enough to you know Los Alamos and also to where the Trinity Site was. There were -
 
 [01:58:24] Art Bell:  
 But all of that indicates government involvement.
 
 [01:58:27] David B. Sereda:  
-I know either that or there or there, you know, scrutiny or, you know, watching our government or progress in the nuclear field? It's hard to tell which one it is. I can't believe that Lockheed has a mile-wide triangular craft, but I can believe that extraterrestrials would be interested and have absolutely no fear of our greatest defense contractors.
+I know!
+
+[01:58:28] Art Bell:  
+Or implies.
+
+[01:58:28] David B. Sereda:  
+Either that or their - or their, you know, scrutiny or, you know, watching our government, our progress in the nuclear field? It's hard to tell which one it is. I can't believe that Lockheed has a mile-wide triangular craft, but I can believe that extraterrestrials would be interested and have absolutely no fear of our greatest defense contractors.
 
 [01:58:50] Art Bell:  
 Well, certainly it's worth noting that the whole thing virtually began. Yes, you can look back and see pictures on rocks and all the rest of it, but the whole thing really began when we detonated the first atomic weapon.
@@ -1378,7 +1390,7 @@ Did you see the mothership? I mean, what did the mothership look like? Did you s
 Yes, I could see it. It was. It appeared to be round. I could not see from one end to the other. I could only see the part that was directly above me. And it had geometrical shapes on the bottom of it. I couldn't see like one direct port or anything, but it looked like almost like there were buildings coming down off of the bottom.
 
 [02:26:10] David B. Sereda:  
-10 miles long. 10 miles away.
+10 miles long? 10 miles what?
 
 [02:26:13] Caller 16 (April):  
 Ten. It was. It was circular, and it was probably at least 10 miles, because they flew it over before the sun came up. Because had the sun been up, it would have cast such a monstrous shadow that everybody would have known what was going on. But it flew over right before the sun came up, and then right after it took the water out of the mountains, it flew away, and then the sun came up, and it was just gone. I mean, it headed in the direction of Las Vegas, and I mean, it was absolutely unbelievable to me.
@@ -1390,10 +1402,10 @@ Oh my God!
 All right, April, I appreciate it. I've heard so many like that, and that that one was interesting. The water angle was particularly interesting.
 
 [02:26:59] David B. Sereda:  
-I've heard that before about water, and I've heard other stories from people about motherships, people seeing them. But I'm always amazed that something that size would not be, you know, spotted by the military, and there would be jets all over the place. I mean, but
+I've heard that before about water, and I've heard other stories from people about motherships, people seeing them. But I'm always amazed that something that size would not be, you know, spotted by the military, and there would be jets all over the place. I mean, but I believe her.
 
 [02:27:14] Art Bell:  
-I believe unless they know about it, let's go not just a little, but a lot west of the Rockies, all the way to the Hawaiian Islands. Justin, you're on the air with David.
+Unless they know about it. Let's go not just a little, but a lot west of the Rockies, all the way to the Hawaiian Islands. Justin, you're on the air with David.
 
 [02:27:23] Caller 17 (Justin):  
 Yes, I, David and George, Merry Christmas, and I just like to give thanks to the Most High for the opportunity. And I might say that I checked into the program just when you were mentioning global warming and reforestation and the effect of destroying the rainforest, and that piqued my interest, and I dialed my phone immediately. But then I realized what the program is really about. And so while I was waiting, I realized that I have one thing that I could tell you that you might find of interest about, I guess so-called UFOs. Well, UFOs. I was staying out at a beach here, right near a very substantial but primarily unknown military base. And my friend went out on the dune that overlooked the water to relieve himself, and he disappeared for about an hour and a half. And I thought, geez, where'd my friend go? My wife and I were actually there, and he came back a while later, and he was just out of breath and kind of like shook him. And I I said, what's what's going on? And he told me that he had gone out on the dune, and he heard when he got out there to relieve himself, It's very very quiet there. It's like a desert there. So there's not even any animals at Niter Sound. Just the surf. And he heard, in what he identified at that point, the four corners of the sky. He heard helicopters, and then there was another helicopter right over the point. It's over the military base there. And then he noticed above the military base suddenly a small orange ball, or what was small in his eye. He couldn't really tell how far away it was, and the ball started to kind of get brighter and brighter and brighter, and then it started to move around a little in a small shape, kind of. And as it moved around, it appeared one bright red, or rather, orange yellow triangle, right? And so then, and mind you, the helicopters are in the four corners of the sky, and there's one near to this object now. And now, as the triangle appeared, the ball started to intensify its motion, and all of a sudden, he said it would shoot through the sky so fast he couldn't see it. He would just see a little blur when it started to move, and then he would see in the periphery of his vision another little blur, and boom! All of a sudden, it would be fixed there. And so he became very astonished and sat down. And my friend is a lifelong yogi and spiritual worker and studier, and has had mystifying experiences his whole life. And he sat down and just kind of let all this dawn on him. And as it dawned on him, he described to me that a profound kind of realizational force descent and then ascent through his body, and just as it ascended through his body, and he kind of cognized everything and put it all together, all of a sudden the helicopter that was hanging out over the point seemed to start to approach him. It was several miles away at that point, but he said all of a sudden it reared up and started to move and seemed to be coming towards him. Now all the time on this beach, at least since 2001 now and priorly, in some circumstances they would have beach patrolmen in military jeeps, kind of cruising along the shore, cruising along the bottom of the dunes. The shore is a couple hundred yards from the bottom of the dunes, and lo and behold, just as the helicopter turns to him, or seems to turn to him, the lights turn to him, it fires up and starts moving. And just as that happens, all of a sudden, all those guys in the jeeps around fire up their lights and they're starting to scan the beach and search around, and before he knows it, it really seems like they're fixing on him, and he's diving back into the bushes and running through the back of the dunes and hiding out.
