@@ -938,7 +938,7 @@ Oh, there's no a- There is no question about that.
 I wonder if people like Dr. Steven Greer, people like yourself, people like myself, and at that time I was doing Area 2000. You'll recall. I wonder if we're not toyed with. I've wondered about this more than once. If the people who are running these programs and these crafts, they know roughly where I would be. They know where Dr. Greer would be. It's pretty well advertised where he goes, and I just wonder if we're not toyed with. For example, earlier today, I had three A-10 aircraft fly about 100 feet over my house. It was quite an experience. I was- I stood out there and watched them. I mean, I could almost wave to the pilot, and I think they know that I'm located here, and I think they play with me.
 
 [01:17:33] Barbie Taylor:  
-I think there's a number of different things going on. I think that one of the things we have to recognize is when we talk about extraterrestrials, we're not talking about just one group of beings. That there are extraterrestrials that come from a variety of different places, and they have their own particular agendas for why they might be here. I personally believe, with a lot of evidence to support this belief, that there is a group of extraterrestrials that interact with our inner government or whatever you want to call that aspect of our government that, you know, that they've been working on these black projects. And I think that especially where you are out in Tucson and here near Las Vegas, that there definitely are things going on that relate more to some of our technology. I don't believe that's what was going on down in Mexico when we were down there. The reason that we had gone down and had that particular research trip in the first place is because ever since I believe it was July 11th of 1991, when they had the solar eclipse in Mexico City, they began having all of these multiple sightings. They had a UFO flap, a very involved flap down in Mexico City, the largest city in the world.
+I think there's a number of different things going on. I think that one of the things we have to recognize is when we talk about extraterrestrials, we're not talking about just one group of beings. That there are extraterrestrials that come from a variety of different places, and they have their own particular agendas for why they might be here. I personally believe, with a lot of evidence to support this belief, that there is a group of extraterrestrials that interact with our inner government or whatever you want to call that aspect of our government that, you know, that they've been working on these black projects. And I think that especially where you are out in Pahrump and here near Las Vegas, that there definitely are things going on that relate more to some of our technology. I don't believe that's what was going on down in Mexico when we were down there. The reason that we had gone down and had that particular research trip in the first place is because ever since I believe it was July 11th of 1991, when they had the solar eclipse in Mexico City, they began having all of these multiple sightings. They had a UFO flap, a very involved flap down in Mexico City, the largest city in the world.
 
 [01:18:48] Art Bell:  
 So much so that I understand that the people of Mexico City are almost now regarding the sighting of these objects with what's the right word?
@@ -3373,7 +3373,13 @@ All right. There's my radio. So did you know what happened with the Mansons? The
 Were they?
 
 [03:21:19] Caller 46 (J.C.):  
-Today's marijuana is worse. It's high potent. It's like crap. It's even worse because it introduces and sucks the teenagers and the people in. The devil. And you're sitting here promoting it. The devil's drug. That people should go out and try it. How dare you?
+Today's marijuana is worse. It's high potent. It's like crap. It's even worse because it introduces and sucks the teenagers and the people in. And you're sitting here promoting it.
+
+[03:21:29] Art Bell:  
+The devil's drug.
+
+[03:21:29] Caller 46 (J.C.):  
+You're saying that people should go out and try it. How dare you?
 
 [03:21:32] Art Bell:  
 I didn't.
@@ -3385,10 +3391,10 @@ Yes, you did.
 No, I didn't.
 
 [03:21:34] Caller 46 (J.C.):  
-You said that they. And the fact that you want people to have more than one wife, coal free, low population.
+You said that they. And the fact that you want people to have more than one wife, co- free love and fornication.
 
-[03:21:40] Art Bell:  
-I didn't smoke that either.
+[03:21:39] Art Bell:  
+I didn't promote that either.
 
 [03:21:42] Caller 46 (J.C.):  
 And that's what this is all about. And the fact that you mock the new revelation. It's disgusting what you're doing with the airways.

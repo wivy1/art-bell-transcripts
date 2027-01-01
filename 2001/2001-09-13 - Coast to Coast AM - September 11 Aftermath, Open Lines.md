@@ -1787,10 +1787,10 @@ I'm not suggesting we do that.
 Right. Right. Well, I guess each situation has its own action, and if you can pinpoint the exact people, then that would be a benefit. But if you go to war against an innocent populace, you'll still have like.
 
 [01:55:05] Art Bell:  
-Not going to go to war. We're not going to go to war against an innocent.
+Not going to go to war. We're not going to go to war against an innocent populace.
 
 [01:55:07] Caller 34 (Johnny):  
-No, no, I know. But like, all I'm trying to get at is that there's a segment of society in any country that you could term irrational. Like you could say, "We want to nuke." You know, we've had maybe a couple of them in America, as they do exist in every country in Palestine and Israel. They'll say, "Nuke them all," you know, and but they don't recognize that it's irrational, that it's actually condoning the crime that took place, because just as the terrorist says, he doesn't have his voice heard in America, and America doesn't talk about the foreign policy like it's a hush hush. You can't talk about why you would deprive you know 300,000 children of medicine and food, but give Saddam Hussein billions of dollars for oil like this year, like you'll starve the poorest of the poor.
+No, no, I know. But like, all I'm trying to get at is that there's a segment of society in any country that you could term irrational. Like you could say, "We want to nuke." You know, we've had maybe a couple of them in America, as they do exist in every country, in Palestine and Israel, that'll say, "Nuke them all," you know, and but they don't recognize that it's irrational, that it's actually condoning the crime that took place, because just as the terrorist says, he doesn't have his voice heard in America, and America doesn't talk about the foreign policy like it's a hush hush. You can't talk about why you would deprive you know 300,000 children of medicine and food, but give Saddam Hussein billions of dollars for oil like this year, like you'll starve the poorest of the poor.
 
 [01:55:47] Art Bell:  
 Well, now-

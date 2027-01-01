@@ -5148,7 +5148,7 @@ Yes. I guess my comment is this. I believe that Ed Dames is absolutely correct w
 So do I.
 
 [03:13:57] Caller 76:  
-My God, we have 12,000 cheetahs left in the wild. We have the rhino on the verge of extinction. They say that it used to be one species every 500 years going extinct. Now it's about 500 a year. Most of them in the rainforest. My fear is that this man is profiteering off of something that, when one year comes and goes, a lot of people are going to say, "Oh well, we're going to tie into the environmental movement. It's all hope, I'm not going to believe any of it anymore."
+My God, we have 12,000 cheetahs left in the wild. We have the rhino on the verge of extinction. They say that it used to be one species every 500 years going extinct. Now it's about 500 a year. Most of them in the rainforest. My fear is that this man is profiteering off of something that, when one year comes and goes, a lot of people are going to say, "Oh well, we're going to tie into the environmental movement. It's all hoax. I'm not going to believe any of it anymore."
 
 [03:14:29] Art Bell:  
 Yeah, I know.

@@ -2214,10 +2214,10 @@ Well, I think when you use the word war in this case, you're essentially saying 
 Exactly.
 
 [01:31:25] Art Bell:  
-You're not going to haul them back and have a trial. I don't think you're probably going to go kill them.
+You're not going to haul them back and have a trial, I don't think. You're probably going to go kill them.
 
 [01:31:31] Caller 18 (Eric):  
-Exactly, and you have you had a lady call in, call an American stupid, which just killed me. It takes her out of the loop right there because she's putting down other people, and it's just closing down the borders of the U.S. That's not we are all live in one world, and eventually, if we evolve the way we should, we will all be one group living peacefully together. And in order to obtain that, we have to go through these hardships, and they have bestowed this hardship on us, and we must seek justice. And that's just plain and simple. It's not about backing Israel or some Republican that gives the president of Israel money to you know do whatever. I mean, saying they're a criminal that's ludicrous because they don't give them money. Say, okay, go kill a Palestinian police officer. That's just silly.
+Exactly, and you have you had a lady call in, call an American stupid, which just killed me. It takes her out of the loop right there because she's putting down other people, and it's just closing down the borders of the U.S. That's not we are all live in one world, and eventually, if we evolve the way we should, we will all be one group living peacefully together. And in order to obtain that, we have to go through these hardships, and they have bestowed this hardship on us, and we must seek justice. And that's just plain and simple. It's not about backing Israel or some Republican that gives the president of Israel money to you know do whatever. I mean, saying they're a criminal that's ludicrous because they don't give him the money, say, "Okay, go kill a Palestinian police officer." That's just silly.
 
 [01:32:19] Art Bell:  
 Well, there's plenty of killing in and around Israel on both sides.

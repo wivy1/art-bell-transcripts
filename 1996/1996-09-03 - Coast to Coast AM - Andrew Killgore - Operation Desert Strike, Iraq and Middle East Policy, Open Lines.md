@@ -2975,7 +2975,7 @@ Because you're taking out the SAM sites.
 Yep.
 
 [03:07:44] Caller 33:  
-And I, I just don't, I don't believe we've gone beyond our bounds. There's no longer the United States. You know, I wanted my son to be a Marine Corps pilot, even though I flew for the Air Force because I was enlisted in the Marine Corps. But I don't know if I wanted to be flying underneath the blue helmets. You know, we're, you know, just it. We, where is our interest over there?
+And I, I just don't, I don't believe we've gone beyond our bounds. There's no longer the United States. You know, I wanted my son to be a Marine Corps pilot, even though I flew for the Air Force because I was enlisted in the Marine Corps. But I don't know if I want him to be flying underneath blue helmets. You know, we're, you know, just it. We, where is our interest over there?
 
 [03:08:11] Art Bell:  
 Well, first of all, you're picking the wrong moment to proffer that argument because at the moment we're acting independently. We're not acting under the auspices of the UN at this moment. We're acting unilaterally.

@@ -2580,7 +2580,7 @@ All right. See, I had another question. We never talk about your boy very much. 
 15.
 
 [02:15:02] Caller 29 (Steve):  
-15. How old for Mona? Can that be revealed?
+15. How old's Ramona? Can that be revealed or not?
 
 [02:15:05] Art Bell:  
 Well, I would I would want to ask her before I, you know, I don't think that'd be cool. She'd probably she might not like that, and I wouldn't want to find out about that tomorrow. Well, I'm just curious. For one thing, she opens my mail.

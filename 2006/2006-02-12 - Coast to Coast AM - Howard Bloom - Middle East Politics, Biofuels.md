@@ -1217,7 +1217,7 @@ Go read The Lucifer Principle. It'll give you a lot of clues. It'll give you a l
 Yeah, that's where I wanted you to go. I noticed you got your book in there first ahead of the Koran.
 
 [01:19:30] Howard Bloom:  
-Right. Well, you know the Koran's a better seller than mine. It doesn't need the help. But literally, you can get the Koran in English translation all over the internet. So please, just sit down and read the Koran, or do something better. Do a search for the word fire. My Islamic, one of my Islamic friends came over here one night, and he had been having a fight with another friend who obviously doesn't read the Koran but listens to his Imam every Friday, and said that his friend said that fire never appears in the Koran, while fire appears over and over again, and it's fire that is so premonitory, it's so prescient about nuclear fire that it's ridiculous. Fire is the ultimate punishment, the ultimate punishment.
+Right. Well, you know the Koran's a better seller than mine. It doesn't need the help. But literally, you can get the Koran in English translation all over the internet. So please, just sit down and read the Koran, or do something better. Do a search for the word fire. My Islamic, one of my Islamic friends came over here one night, and he had been having a fight with another friend who obviously doesn't read the Koran but listens to his Imam every Friday, and said that his friend said that fire never appears in the Koran. Well, fire appears over and over again, and it's fire that is so premonitory, it's so prescient about nuclear fire that it's ridiculous. Fire is the ultimate punishment, the ultimate punishment.
 
 [01:20:16] Art Bell:  
 What are you doing in New York, anyway?

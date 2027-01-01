@@ -2515,6 +2515,9 @@ You're not his nephew or relative or anything.
 [03:14:48] Daniel McEvoy:  
 No, I never met either of them prior to Laughlin.
 
+[03:14:50] Robert Raith:  
+I think it'd be important for Dan to give his full military background.
+
 [03:14:50] Art Bell:  
 Hold on, hold on. We got two people trying to talk at once here.
 

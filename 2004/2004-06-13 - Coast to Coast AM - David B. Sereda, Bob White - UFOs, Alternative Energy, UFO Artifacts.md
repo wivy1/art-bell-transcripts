@@ -1493,7 +1493,13 @@ Well, we're not sure what happened in the murder of Dr. Mallove. We don't know.
 We really don't know, but it is whether I often think it was if it was an accident or coincidence. Is it a psychic level that he was being attacked, where you know physical beings intervened on the dark side, or was it a real hit job where the CIA or whoever?
 
 [01:02:42] Art Bell:  
-We don't know, but we sure know it was a murder.
+We don't know, but we-
+
+[01:02:42] David B. Sereda:  
+We don't know.
+
+[01:02:43] Art Bell:  
+We sure know it was a murder.
 
 [01:02:44] David B. Sereda:  
 But it's one thing I'll tell you about cold fusion, and this is a concern for national security. And Hoagland brought the point up, but didn't finish it. And that is that cold fusion, deuterium-deuterium is 3.67 MeV, but 33% radioactive neutrons, and when you have a new a radioactive neutron source, you can use it to potentially breed plutonium from uranium. But I don't know if the neutrons are strong enough in cold fusion. 3.67 MeV. It would take an awfully long time, but you could probably do it, and that would mean it would pose a security threat for terrorism. You wouldn't want a rogue nation learning how to build one of these and having their own neutron source. But with helium-3, there are no neutrons. There's no gamma rays. There's no X-rays. There's nothing other than pure energy.

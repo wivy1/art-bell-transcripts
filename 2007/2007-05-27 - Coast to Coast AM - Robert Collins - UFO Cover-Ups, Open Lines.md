@@ -1183,7 +1183,7 @@ But friends of mine have. I haven't spoken to him. But Rick Doty's the drawings 
 All right, you claim to know, apparently, from one of the questions here, how the anti-grav systems, anti-gravity systems, work on reverse-engineered UFOs, which you believe, I guess, were flying, right?
 
 [01:16:06] Robert Collins:  
-They again back to what the sources say. They had they've been flying these since what the early '60s, and according to what the sources say, they've crashed a lot in the Gulf of Mexico. The Cash-Landrum case was an example of that, where in that case that object Texas got in trouble and is surrounded by helicopters. And of course, Betty and Betty and
+They again back to what the sources say. They had they've been flying these since what the early '60s, and according to what the sources say, they've crashed a lot in the Gulf of Mexico. The Cash-Landrum case was an example of that, where in that case that object over Texas got in trouble and is surrounded by helicopters. And of course, Betty and Betty and
 
 [01:16:36] Art Bell:  
 Barney Hill.

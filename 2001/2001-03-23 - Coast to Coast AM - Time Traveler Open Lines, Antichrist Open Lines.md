@@ -2731,16 +2731,22 @@ Disrupted.
 All of that's true.
 
 [01:54:26] Caller 17:  
-And it is time for the U.S. to destroy Iraq and stop the destruction of the covenant under Jerusalem. There has been destruction to the Christians and the Jews.
+And it is time for the U.S. to destroy Iraq and stop the destruction of the covenant under Jerusalem. There has been destruction to the Christians and the Jews. There's a war going on.
 
 [01:54:39] Art Bell:  
 And if we don't destroy Iraq, then the prions of death get us, right?
 
 [01:54:45] Caller 17:  
-We must destroy Iraq. The prions were released, which will be found out later. This has been started with anthrax when the alarms in Saudi Arabia. This started, sir.
+No. We must destroy Iraq. The prions were released, which will be found out later. This has been started with anthrax when the alarms went off in Saudi Arabia.
+
+[01:54:57] Art Bell:  
+Actually, foot-
+
+[01:54:59] Caller 17:  
+This was started.
 
 [01:55:00] Art Bell:  
-Foot and mouth disease is really anthrax, right?
+Sir, foot and mouth disease is really anthrax, right?
 
 [01:55:04] Caller 17:  
 No, anthrax is a second disease. In my last life, I was a medical doctor.

@@ -164,7 +164,7 @@ With everything I have seen, unless people go to natural substances to put that 
 Well, I believe with AZT, the patient generally gets a temporary lift in T cell count, and then it quickly, following that, takes a very steep dive. He attributes the lift in the T cell count to the immune system battling once very hard back, and that that lifts the number of T cells, and then the immune system begins quick death.
 
 [00:13:51] Lindsey Williams:  
-Oh, positively, because no drug, no what should we say, chemical substance falling to the body is going to build that immune system if it's an immune deficiency.
+Oh, positively, because no drug, no what should we say, chemical substance foreign to the body is going to build that immune system if it's an immune deficiency.
 
 But let's go back again to Time magazine. Time magazine in their article on September 12 of this year had a chart which I thought was very interesting. And AIDS is way down towards the bottom number of people that die every year.
 

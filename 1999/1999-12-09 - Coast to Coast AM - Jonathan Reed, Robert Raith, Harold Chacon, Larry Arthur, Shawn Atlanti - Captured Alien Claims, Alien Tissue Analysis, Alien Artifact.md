@@ -3484,7 +3484,7 @@ Gosh, I wish I could help, Art Bell. I have a question for you.
 Sure.
 
 [03:31:04] Caller 9:  
-I'm going to raise your right hand and swear that you will tell the truth. Have you been coerced, threatened, bought in any way to sort of discredit these guys?
+Want to raise your right hand and swear that you will tell the truth? Have you been coerced, threatened, bought in any way to sort of discredit these guys?
 
 [03:31:18] Art Bell:  
 No. Well, I have been. Yes, I have been threatened, not by official sources, but unofficially. I've been threatened for presenting the story on the air. Yeah, you bet.

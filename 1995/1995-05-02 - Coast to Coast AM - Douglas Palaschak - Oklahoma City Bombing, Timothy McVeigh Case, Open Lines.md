@@ -62,7 +62,7 @@ Well, the motion they did was only- the brief they did was only five pages long.
 Was there not also something after the traffic stop about Mr. McVeigh being in possession of a gun and a knife?
 
 [00:08:42] Douglas Palaschak:  
-Exactly. I think that's true. And that doesn't mean he should have been taken to court and promptly been taken before a magistrate. The magistrate would have determined whether there was probable cause to hold him, and if there was, he should have been entitled to bail, and he should have been able to post bail. I understand he had enough cash with him that would have been more than enough for the required bail.
+Exactly. I think that's true. And be that as it may, he should have been taken to court and promptly been taken before a magistrate. The magistrate would have determined whether there was probable cause to hold him, and if there was, he should have been entitled to bail, and he should have been able to post bail. I understand he had enough cash with him that would have been more than enough for the required bail.
 
 [00:09:04] Art Bell:  
 Are you serious? Well, actually, I- well, with regard to the earlier charges, perhaps as a matter of fact, they were saying he was within 5 or 10 minutes of being released.
@@ -2108,7 +2108,7 @@ Well, I don't know exactly which specific views you're talking about. If you say
 No, no, no, no, no, no, not getting away that easily, Douglas.
 
 [01:47:07] Douglas Palaschak:  
-If you're saying that I think people should go around blowing up buildings.
+If you're saying that I think people should go around blowing up buildings, no.
 
 [01:47:10] Art Bell:  
 No, I'm not saying that either, Douglas. I'm saying that you don't think the government has proper authority to tax citizens?

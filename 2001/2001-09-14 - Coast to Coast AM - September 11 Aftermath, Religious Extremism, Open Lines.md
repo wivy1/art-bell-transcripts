@@ -212,7 +212,7 @@ No, actually, I sort of thought they reminded me of big, expensive stereo speake
 Well, however you felt about them, now they're gone, and it doesn't feel good when you look at the skyline of New York City, does it?
 
 [00:11:08] Caller 3 (Francis):  
-Exactly, it doesn't. What I wanted to just say was basically, I remember Vietnam as if it were yesterday, and I just wanted to say this: that it's very easy to go to war; it's very difficult to get the peace table, and even more difficult to negotiate, adjust peace settlements. I just hope that if Bin Laden or whoever did this attack on the United States, I just hope that we confirm it, reconfirm it, and reconfirm it again before we send our troops in.
+Exactly, it doesn't. What I wanted to just say was basically, I remember Vietnam as if it were yesterday, and I just wanted to say this: that it's very easy to go to war; it's very difficult to get to the peace table, and even more difficult to negotiate a just peace settlement. I just hope that if Bin Laden or whoever did this attack on the United States, I just hope that we confirm it, reconfirm it, and reconfirm it again before we send our troops in.
 
 [00:11:41] Art Bell:  
 Well, I do wonder. I do wonder, sir, what kind of war it will be. These people do fight a vicious war. You know, we have fairly recent examples of that. They really fight a vicious war, and we're, you know, we're going to have to put people in on the ground.

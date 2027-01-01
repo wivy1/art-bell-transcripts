@@ -2363,7 +2363,13 @@ And at that time, there weren't any cases around that anybody knew of. They had 
 Did they actually say strep? Did they actually say streptococcus A?
 
 [01:31:07] Caller 13 (Mike):  
-Well, they had streptococcus, staphylococcus, and three others that I can't pronounce. Lots, lots of staphylococci. Five different bugs in me. So I was a little bit, a little bit strange in that respect. I'd never heard of five different ones like that. But it seems like this necrotizing fasciitis is a, is more of a condition than a disease of itself, it's like if you fall down on your motorcycle or you fall down on skis, you still wind up with a broken leg, but you get there through different methods.
+Well, they had streptococcus, staphylococcus, and three others that I can't pronounce.
+
+[01:31:13] Art Bell:  
+Lots, lots of coccuses.
+
+[01:31:13] Caller 13 (Mike):  
+I had a total of five different bugs in me. So I was a little bit, a little bit strange in that respect. They'd never heard of five different ones like that. But it seems like this necrotizing fasciitis is a, is more of a condition than a disease of itself, it's like if you fall down on your motorcycle or you fall down on skis, you still wind up with a broken leg, but you get there through different methods.
 
 [01:31:41] Art Bell:  
 I'm exercising a healthy amount of skepticism about their assurances. In other words,

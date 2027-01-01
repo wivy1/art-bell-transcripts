@@ -1025,7 +1025,7 @@ Very very interesting.
 So to me, you see, to let people rot away in jail, to finally, finally pass on in their late years, then finally get to be born again, you're talking about maybe 50 years of a person's life and of institutions having to support people, whereas these people are going nowhere and they get into a lot of troubles in jail. In any case,
 
 [01:28:14] Art Bell:  
-They absolutely do and learn to be better criminals in my cases.
+They absolutely do and learn to be better criminals in a lot of cases.
 
 [01:28:17] Elizabeth Clare Prophet:  
 I think that is a tremendous gift that God showed me many years ago: that it's better to move on when you make a major mistake. It's better that you take your punishment, come back, and try harder.

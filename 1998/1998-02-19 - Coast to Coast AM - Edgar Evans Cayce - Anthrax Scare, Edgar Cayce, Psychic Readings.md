@@ -50,7 +50,7 @@ He was a young- Excuse me.
 That's quite all right. He was. It's good close hearsay, the best we're going to get. So tell us what they told you.
 
 [00:05:42] Edgar Evans Cayce:  
-All right. When he was a child, he had some rather strange experiences. He, for example, he wasn't a very good student in school, and he was having trouble with his spelling lesson one night, and his grandfather kind of got impatient with him, and finally, father said, "If you just let me think about it, let me just study it a minute, and I think I'll know everything." And his father said, "All right." Very roughly, and he went out of the room. And about five minutes, he came back. Meanwhile, Edgar Cayce had laid down on his head on his spelling book and gone to sleep for five minutes. When he woke up, he knew every word in the book and what page it was on. And from then on, instead of a poor student, he became a very bright student.
+All right. When he was a child, he had some rather strange experiences. He, for example, he wasn't a very good student in school, and he was having trouble with his spelling lesson one night, and his grandfather kind of got impatient with him, and finally, my father said, "If you just let me think about it, let me just study it a minute, and I think I'll know everything." And his father said, "All right." Very roughly, and he went out of the room. And about five minutes, he came back. Meanwhile, Edgar Cayce had laid down on his head on his spelling book and gone to sleep for five minutes. When he woke up, he knew every word in the book and what page it was on. And from then on, instead of a poor student, he became a very bright student.
 
 [00:06:26] Art Bell:  
 That was at what age?

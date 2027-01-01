@@ -626,7 +626,7 @@ No. No. As of early 2004 in Mexico, many people began to witness and some film w
 All right, I'm getting a lot of messages. One's from Mark in Lake Worth, Florida. He says, "Look, I've seen the video for these images. Trust me, it's very good, extremely credible." So, the video is very good, but unfortunately, what you seem to have done is, I guess you've taken pictures from a television screen. So you took, in other words, you took a still photograph from a TV screen to create these.
 
 [01:06:03] Ed Sherwood:  
-I transferred the tape on onto VHS and then played it on TV and then photographed it.
+I transferred the Hi8 tape on onto VHS and then played it on TV and then photographed it.
 
 [01:06:09] Art Bell:  
 Yeah.

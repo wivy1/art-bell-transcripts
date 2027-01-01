@@ -1420,7 +1420,7 @@ And while we're you know the caves and stuff, get a start picking up the trace e
 Oh, all right. So, capture one of his offspring, do a DNA test, and then target a disease against a specific DNA trait. That is pretty cold stuff, sir.
 
 [01:09:12] Caller 19 (John):  
-Well, I mean, we got to do something. He's kind of cold dust.
+Well, I mean, we got to do something. He's kind of cold to us.
 
 [01:09:15] Art Bell:  
 I wonder. I wonder if DNA is in fact. I guess it is that discriminating because they can certainly decide who the parents are with DNA. So, brilliant, absolutely brilliant, my friend. Thank you.

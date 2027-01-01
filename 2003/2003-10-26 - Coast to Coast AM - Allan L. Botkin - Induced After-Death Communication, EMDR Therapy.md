@@ -2261,7 +2261,7 @@ Oh yes,
 I wasn't really convinced that the ADC resolved that for him.
 
 [02:33:14] Art Bell:  
-Well, I don't know. He seemed real.
+Well, I don't know. He seemed to feel-
 
 [02:33:17] Allan L. Botkin:  
 I don't know either, but you know, it sounded like he had some tears, and sometimes it's hard to tell if they're tears of sadness or tears of joy. Sometimes,

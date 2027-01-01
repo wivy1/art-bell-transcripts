@@ -1208,7 +1208,7 @@ And I notice that happens to me usually after a ritual. For about a week later, 
 You're exactly the kind of person that I wouldn't let anywhere near my room.
 
 [01:09:15] Caller 10 (Kimberly):  
-It doesn't happen very often. Just usually, and the effect goes away for a while until I, you know, happen to generate.
+It doesn't happen very often. Just usually, and the effect goes away for a while until I, you know, happen to generate enough energy, but-
 
 [01:09:24] Art Bell:  
 I know, but being at the wrong place, wrong time, you could destroy thousands, if not tens of thousands, of dollars of electronic equipment just like that.

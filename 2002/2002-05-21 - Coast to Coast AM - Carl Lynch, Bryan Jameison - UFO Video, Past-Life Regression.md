@@ -926,7 +926,13 @@ Now, but we're going back many, many hundreds of years here to get that kind of 
 Understood.
 
 [01:02:34] Bryan Jameison:  
-Now, I find that there we're popping back in. Most recent reincarnation I ever bumped into, person reincarnating, was about 15 minutes.
+Now, I find that there we're popping back in.
+
+[01:02:37] Art Bell:  
+More frequently?
+
+[01:02:38] Bryan Jameison:  
+The quickest reincarnation I ever bumped into, person reincarnating, was about 15 minutes.
 
 [01:02:42] Art Bell:  
 Wow.
@@ -1766,7 +1772,7 @@ No.
 I would think that ridding people of, you know, the practical side of this, and I know that really deserves a lot more talk than we've given it. You know, the phobias and all the rest of it. That would be a practical application that would be worth a lot of money.
 
 [01:45:32] Bryan Jameison:  
-Oh yeah, yeah. And there are people that charge a lot of money. I just don't have any one of them. I didn't get in this business to make a lot of money.
+Oh yeah, yeah. And there are people that charge a lot of money. I just don't happen to be one of them. I didn't get in this business to make a lot of money.
 
 [01:45:42] Art Bell:  
 Kathy in Columbus, Ohio, sends to me on computer. She says, "Bryan should not insinuate that your material wealth is indicative of your soul growth status," which he has done now twice tonight.

@@ -101,7 +101,7 @@ Well, I mean, it's very uncertain. I mean, he used to be a bit of a hardliner, b
 Are these pro-democracy factions that are opposed to him?
 
 [00:12:27] Emily Lau Wai-hing:  
-You've got to be kidding. Talking about reports, I mean there was another report by the State Department in your country recently about human rights in many countries, and one report was on China, and that report said very clearly that the Chinese government have succeeded in cracking down on the entire pro-democracy movement in the whole country, and hence there is not a single dissident at liberty. There has either been killed, or imprisoned, or are in exile.
+You've got to be kidding. Talking about reports, I mean there was another report by the State Department in your country recently about human rights in many countries, and one report was on China, and that report said very clearly that the Chinese government have succeeded in cracking down on the entire pro-democracy movement in the whole country, and hence there is not a single dissident at liberty. They have either been killed, or imprisoned, or are in exile.
 
 [00:13:00] Art Bell:  
 Oh my God! Hong Kong is full of lots of dissidents, lots of people who enjoy freedom and have had freedom for a very long time now, and I think they will not be easily conquered. Emily, what is your feeling?

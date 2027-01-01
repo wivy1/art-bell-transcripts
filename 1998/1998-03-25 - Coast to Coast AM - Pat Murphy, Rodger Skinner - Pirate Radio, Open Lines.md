@@ -2970,7 +2970,13 @@ The other class of station I call an LPFM-2, and this is my answer to the micro 
 Right.
 
 [02:12:33] Rodger Skinner:  
-These people, a lot want to operate non-commercial. Some want to have commercials. That's fine. We're proposing to give them from 1 up to 50 watts, and we're proposing to give them an antenna height up to 150 feet above average terrain. Now that would give them a coverage area of 3.6 miles to the one millivolt contour. That's the 60 dBu. That'd be out in even flat country. This is taken right from the FCC rule charts, the graphs that are part of the FCC rules.
+These people, a lot want to operate non-commercial. Some want to have commercials. That's fine. We're proposing to give them from 1 up to 50 watts, and we're proposing to give them an antenna height up to 150 feet above average terrain. Now that would give them a coverage area of 3.6 miles to the one millivolt contour. That's the 60 dBu.
+
+[02:13:02] Art Bell:  
+That'd be out in even flat country.
+
+[02:13:05] Rodger Skinner:  
+This is taken right from the FCC rule charts, the graphs that are part of the FCC rules.
 
 [02:13:10] Art Bell:  
 All right, that would be a Class Two station.
@@ -3163,7 +3169,7 @@ Exactly.
 All right. Here we go. Is there any law against a clandestine radio operator broadcasting off a ship just outside the territorial limits? They have, of course, been doing that kind of thing in Europe for some time. That's from David in Toronto. So could you get it? Could you get a ship and go in the international waters?
 
 [02:21:47] Pat Murphy:  
-Excellent question. Theoretically, yes. A fellow by the name of Alan Weiner, who had been a commercial broadcaster. In fact, you find a lot of people who are in commercial broadcasting, like Rodger, myself, this fellow Alan Weiner on a station up in Maine, took a ship and went off of the coast of the United States. Went out. In fact, he went out about 15 miles, and the Coast Guard and the FCC came in, busted him, took his equipment away, and shut him down.
+Excellent question. Theoretically, yes. A fellow by the name of Alan Weiner, who had been a commercial broadcaster. In fact, you find a lot of people who are in commercial broadcasting, like Rodger, myself. This fellow Alan Weiner owned a station up in Maine, took a ship and went off of the coast of the United States. Went out. In fact, he went out about 15 miles, and the Coast Guard and the FCC came in, busted him, took his equipment away, and shut him down.
 
 [02:22:11] Art Bell:  
 Now, how do they do that in international waters?

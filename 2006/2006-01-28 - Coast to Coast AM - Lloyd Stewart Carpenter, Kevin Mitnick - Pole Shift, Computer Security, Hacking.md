@@ -2246,7 +2246,7 @@ Right. But I would make it analogous to wireless networks. It's like with wirele
 Well, again, you're rushing into better technology. He was asking if the old style phone phreaking is making any kind of comeback. Whether you know anybody out there still doing it.
 
 [02:20:46] Kevin Mitnick:  
-Well, it's being done all the time, and that's usually the fraud companies by gaining access to their PBX and making fraudulent calls to you know to Afghanistan,
+Well, it's being done all the time, and that's usually to defraud companies by gaining access to their PBX and making fraudulent calls to you know to Afghanistan,
 
 [02:20:56] Art Bell:  
 Right,
