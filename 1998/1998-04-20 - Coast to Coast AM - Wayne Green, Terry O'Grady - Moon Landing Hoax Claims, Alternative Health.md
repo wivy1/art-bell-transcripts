@@ -56,13 +56,19 @@ There was one lady made it to about one twenty, I believe.
 One twenty-something, right? Yeah. But even she was poisoning herself. She smoked up until she was about a hundred.
 
 [00:07:21] Art Bell:  
-I know. I take great solace in that fact.
+I know. I take great solace in that fact, by the way.
 
 [00:07:24] Wayne Green:  
-By the way, well, my father smoked until he was about 65 and died 20 years later, at 85, at 87,
+Hey, well, my father smoked until he was about 65 and died 20 years later.
+
+[00:07:31] Art Bell:  
+At 85?
+
+[00:07:32] Wayne Green:  
+At 87.
 
 [00:07:33] Art Bell:  
-87. All right, that's a pretty damn good life.
+Oh, 87. All right, that's a pretty damn good life.
 
 [00:07:34] Wayne Green:  
 But the last- The last 10 years were on an oxygen bottle.

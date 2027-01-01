@@ -3044,7 +3044,25 @@ Can't, can you?
 Everything that the president is proposing. You tell them you cut off their funding. You try to catch them before they do it. How did the FBI stop the Italian Mafia? They put a severe crimp in them by cracking down on them, by monitoring phone calls, by following them, by checking them out, and they pretty much shut them down.
 
 [02:01:48] Caller 24 (Tim):  
-This is a little bit different than organized crime here. This is a religion that is based on thousands of years. Okay, we have followers going back thousands of years, and they're not going to just stop because of a little bit of pressure. Or the smallest terrorist, and they attack us anyway.
+This is a little bit different than organized crime here. This is a -
+
+[02:01:51] Caller 25 (Brad):  
+It's the same thing.
+
+[02:01:51] Caller 24 (Tim):  
+This is a religion that is based on thousands of years. Okay?
+
+[02:01:54] Caller 25 (Brad):  
+Look -
+
+[02:01:54] Caller 24 (Tim):  
+We have followers going back thousands of years, and they're not going to just stop because of a little bit of pressure.
+
+[02:01:58] Caller 25 (Brad):  
+Organized crime and terrorists -
+
+[02:01:59] Caller 24 (Tim):  
+They're the smallest right now, and we're the biggest, and they attack us anyway. They don't care about repercussions.
 
 [02:02:02] Caller 25 (Brad):  
 Organized crime and terrorists are the same thing. Same kind of network. Same kind of underground shenanigans. You got to get in there and you got to fight them one war at a time. You take one guy down, then another, then another. You get a cell here, you get a cell there, and you start cracking down on them. That's the only way you're going to stop them.

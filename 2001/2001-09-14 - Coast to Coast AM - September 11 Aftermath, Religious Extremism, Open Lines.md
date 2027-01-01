@@ -1077,10 +1077,10 @@ Ah, well, you can almost do the same, almost the same definition. What country t
 That's what I thought. Well, I just thought I'd get down, really find out what you thought.
 
 [01:07:26] Caller 16 (Bill):  
-Well, I don't really consider myself conservative, but I mean, I just make these mental somersaults.
+Well, I don't really consider myself conservative, but I mean, I just think these mental somersaults are ridiculous.
 
 [01:07:31] Art Bell:  
-Then what? Then you consider yourself a communist?
+Then what? What then? You consider yourself a communist?
 
 [01:07:34] Caller 16 (Bill):  
 Oh no!

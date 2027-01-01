@@ -2023,10 +2023,10 @@ And he also said that if he was trying to see it, he wouldn't see it. Only if it
 Right.
 
 [01:42:43] Caller 15:  
-And I would listen to him. You know, I didn't think really nothing about it, but he would always go home before dark. He was really strict with the Ouija board; he wouldn't play it or nothing. And one night we're getting hay for our teacher, and getting getting
+And I would listen to him. You know, I didn't think really nothing about it, but he would always go home before dark. He was really strict with the Ouija board; he wouldn't play it or nothing. And one night we're getting hay for our teacher, and we're just -
 
 [01:43:02] Art Bell:  
-Hay for your teacher?
+Wait, getting hay for your teacher?
 
 [01:43:04] Caller 15:  
 Yeah, he had a lot of horses.
@@ -2370,8 +2370,8 @@ All right, all right. That's what I was after. Stack of Bibles, something.
 [01:55:36] Caller 18:  
 Yeah. Stack of Bibles, Torahs on every on my on my grandmother's grave.
 
-[01:55:42] Art Bell:  
-Okay, okay, okay, okay.
+[01:55:41] Art Bell:  
+Okay, okay, okay, okay. That's enough.
 
 [01:55:42] Caller 18:  
 We go over.

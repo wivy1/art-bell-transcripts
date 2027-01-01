@@ -1910,10 +1910,10 @@ You know, I've come to kind of believe that there are no bad frames. It's simply
 Really?
 
 [02:02:38] Scott Stevens:  
-that we don't know how to interpret, or are not given the tools to interpret. That's what it is. It's data, and we're not we're throwing it away rather than analyzing it.
+that we don't know how to interpret, or are not given the tools to interpret. That's what it is. It's data, and we're not we're throwing it away rather than analyzing it. And -
 
 [02:02:49] Art Bell:  
-And it's kind of like people who deal with photographs of Mars and elsewhere. They complain about bad parts of strip photography and bad frames and all the rest of that sort of thing. Sounds very much like that.
+It's kind of like people who deal with photographs of Mars and elsewhere. They complain about bad parts of strip photography and bad frames and all the rest of that sort of thing. Sounds very much like that.
 
 [02:03:01] Scott Stevens:  
 So you throw out the baby in the bathtub with the picture. It's just all it's. We just don't even look at it, and that comes back to the animation thing. The best data, slow it down, look at it bit by bit by bit, and there's a whole different world there. It's a very different world, and I would love to be able to sit down and look at the satellite imagery like today. I would like to have seen pictures from south of Houston, outside and southeast of New Orleans. I would have liked to have seen in and around the Black Hills. The Black Hills, there's odd stuff that happens in and around there. It's like the clouds just are not allowed to form.
