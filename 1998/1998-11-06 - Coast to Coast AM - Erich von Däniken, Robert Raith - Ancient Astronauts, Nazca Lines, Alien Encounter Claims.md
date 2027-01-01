@@ -1074,7 +1074,7 @@ With great pleasure.
 But did you?
 
 [01:06:51] Erich von Däniken:  
-Look, there is one of the airstrips, the so-called airstrips, which is 3.2 kilometers long. And today's pilots who drive, who fly tourists over the plain of Nazca, they make a nearby landing over this line.
+Look, there is one of the airstrips, the so-called airstrips, which is three point kilometers long. And today's pilots who drive, who fly tourists over the plain of Nazca, they make a nearby landing over this line.
 
 [01:07:04] Caller 7 (Wes):  
 Right.
