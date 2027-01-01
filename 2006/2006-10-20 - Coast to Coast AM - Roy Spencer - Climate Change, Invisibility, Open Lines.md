@@ -1016,10 +1016,16 @@ I'm kind of a mouse. I don't. I don't do much rampage.
 Oh, you're right. That's a lie. How many girls have you tried to steal away from men? How many married women have you tried to seduce in your time? With a Tupperware party, come on over for Tupperware.
 
 [01:29:03] Caller 12 (Robin):  
-That's not too awful many.
+That's not too awful many. I'm kind of old for that now.
 
 [01:29:05] J.C.:  
-Bring your old for that now. Now I know what happens at lesbian Tupperware parties.
+Bring your vegetables.
+
+[01:29:09] Art Bell:  
+Tupperware parties.
+
+[01:29:09] J.C.:  
+Now I know what happens at lesbian Tupperware parties.
 
 [01:29:12] Art Bell:  
 Lesbian Tupperware parties?

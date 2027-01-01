@@ -375,7 +375,7 @@ Based on the research that I've been looking at, is that a large? There's a lot 
 So, okay, so let me then go on to this question. Then, I guess, is what is the damage? I mean, you said something about America being split in half. Is there any casualty estimates here? Are they saying you know millions and millions, or everyone on Earth is going to die, or what?
 
 [00:19:56] Caller 5 (Ronald):  
-Well, this could be an extinction level event if it kicks up enough dust into the air to cloud out the sun for to put us into a mini ice age, it could last up to two years, where we would have to go underground. The only people that are going to survive would be those in the deep underground military bunkers, like at Denver International Airport or Iron Mountain or Mount Weather, places like that. So I think that we are, and the government and military has been preparing for it for a while now. In fact, they just reopened NORAD, I think, and there are a lot of, and now Jade Helm is going on in the United States, and that's not due to end until September 15th. So I think.
+Well, this could be an extinction level event if it kicks up enough dust into the air to cloud out the sun for to put us into a mini ice age, it could last up to two years, where we would have to go underground. The only people that are going to survive would be those in the deep underground military bunkers, like at Denver International Airport or Iron Mountain or Mount Weather, places like that. So I think that we are, and the government and military has been preparing for it for a while now. In fact, they just reopened NORAD, I think, and there are a lot of, and now Jade Helm is going on in the United States, and that's not due to end until September 15th. So I think there's staging going on also.
 
 [00:20:31] Caller 7 (Michelle):  
 Well, what is Jade Helm going to do about an asteroid? I'm other than shoot some giant laser at it or something. I mean, the mobilizing, you know, doing drills with EMPs and mobilizing forces and all that stuff isn't going to do doodly squat for an asteroid, is it? So how would that be related?
@@ -1686,7 +1686,7 @@ There you go. Sorry. Hey, Art. Thanks for taking my call.
 Sure.
 
 [01:10:30] Caller 19 (Nathan):  
-This is Nathan from Nashville.
+This is Nathan from Asheville.
 
 [01:10:32] Art Bell:  
 Yes.

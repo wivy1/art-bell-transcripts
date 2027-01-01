@@ -1210,10 +1210,10 @@ I didn't get. I didn't obtain the recordings. What I did is, I got the radius on
 Okay.
 
 [01:26:40] David B. Sereda:  
-So I didn't.
+So I did it mathematically, and it's pretty accurate.
 
 [01:26:40] Art Bell:  
-All right. So then we've got the frequency according to you a Pleiades or it's Alcyone right?
+All right, all right. So then we've got, we've got the frequency according to you a Pleiades or it's Alcyone right?
 
 [01:26:48] David B. Sereda:  
 Yeah, it starts with Alcyone. You're going to hear five tones, right? And they're all different because each one of those Pleiadian stars are different sizes.

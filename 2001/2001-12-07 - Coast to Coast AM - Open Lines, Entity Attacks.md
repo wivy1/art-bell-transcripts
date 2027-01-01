@@ -3304,13 +3304,13 @@ And when that person moved in, these strange things started happening in this wh
 Right.
 
 [02:32:12] Caller 29 (Connie):  
-And she said, "Just please open the door. We're on our way down." So when they got down there, they ran in. I opened the door real fast. She was as white as a sheet. Her boyfriend was Puerto Rican, and I tell you, he looked like he was a albino.
+And she said, "Just please open the door. We're on our way down." So when they got down there, they ran in. I opened the door real fast. She was as white as a sheet. Her boyfriend was Puerto Rican, and I tell you, he looked like he was a albino. He- and-
 
 [02:32:26] Art Bell:  
-And they had both seen this then.
+They had both seen this then also?
 
 [02:32:29] Caller 29 (Connie):  
-Also, my sister didn't, but only he did. And he it was coming up the stairs towards him, and she asked him. She goes, I said, what was that thing I just seen? She goes, wait a minute, don't say nothing, because she wanted to verify it. So she you know asked him what he saw, and then he got quiet, where I couldn't hear it, and then she asked me what I saw, and she just almost literally fainted. She said, Oh my God, because when they were upstairs-
+My sister didn't, but only he did. And he it was coming up the stairs towards him, and she asked him. She goes, I said, what was that thing I just seen? She goes, wait a minute, don't say nothing, because she wanted to verify it. So she you know asked him what he saw, and then he got quiet, where I couldn't hear it, and then she asked me what I saw, and she just almost literally fainted. She said, Oh my God, because when they were upstairs-
 
 [02:32:58] Art Bell:  
 Separate parts of the house, both saw the same thing. She sat there and realized it was the truth.

@@ -1184,7 +1184,7 @@ Well, it is, yes. But anyway, for ten generations, our generations, and at that 
 Hit that again. To the lizards, we are or our women are sex toys or slaves.
 
 [01:14:35] Red Elk:  
-Just the women.
+Not just the women.
 
 [01:14:37] Art Bell:  
 Well, I well, I mean, they had great need. You're suggesting.
@@ -2702,7 +2702,7 @@ In a sense, they're one and the same, my friend. What has happened is a colony t
 Well, you can understand most people, Red Elk, don't want to believe they're lizards from another planet.
 
 [02:36:12] Red Elk:  
-Yes, and I tell you, this is a big problem. A lot of people come to me scared because they've had dreams or experiences, and I turn them away from the thought. I turn some away from total, very ugly witchcraft, and I turn them. I turn them to the greater source.
+Yes, and I tell you, this is a big problem. A lot of people come to me scared because they've had dreams or experiences, and I turn them away from the thought. I turn some away from total, very ugly witchcraft, and I turn them. I turn them to the greater source of love.
 
 [02:36:34] Art Bell:  
 You believe witchcraft is absolutely real?

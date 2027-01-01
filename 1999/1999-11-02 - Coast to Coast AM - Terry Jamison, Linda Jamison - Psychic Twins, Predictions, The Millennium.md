@@ -3097,10 +3097,10 @@ It's happened in California again and again and again, and it really kind of dis
 Exactly.
 
 [02:31:51] Art Bell:  
-Oh, it did.
+Uh, because-
 
 [02:31:51] Caller 36 (Craig):  
-And here, what's happened is we've gotten rid of some of those legislators now that that turned against the popular vote. So that's the only way to work within the system, on it, I guess, but-
+Well, it did. And here, what's happened is we've gotten rid of some of those legislators now that that turned against the popular vote. So that's the only way to work within the system, on it, I guess, but-
 
 [02:32:02] Art Bell:  
 Okay, I appreciate your call, sir.
