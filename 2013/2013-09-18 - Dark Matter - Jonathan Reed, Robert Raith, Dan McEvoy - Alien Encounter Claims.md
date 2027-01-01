@@ -661,7 +661,7 @@ I know, but they don't have very similar evidence.
 That's right. That's right. They either were smart enough not to bring it forward, or they just didn't have it. Look, I'm not, I was not experienced into this. I was never a believer or even a prescribed interest into this field. I didn't even like science fiction. I was a serious scientist, a doctor that works with logic. So this was totally out of my element, not even of my interest at the time. So my whole paradigm began to collapse because I could not find any logic.
 
 [00:59:33] Art Bell:  
-You realize, and I'm sure you've met with this, that these kinds of stories, Doctor, scare people, and when people get scared, they get defensive and they start screaming hoax and all the rest of it because it scares them. It really scares them, and I don't.
+You realize, and I'm sure you've met with this, that these kinds of stories, Doctor, scare people, and when people get scared, they get defensive and they start screaming hoax and all the rest of it because it scares them. It really scares them, and I don't blame them.
 
 [00:59:51] Jonathan Reed:  
 Well, like I said at the beginning, Art, if this hadn't happened to me, I wouldn't believe it either, except for the fact that there's a lot of physical evidence.

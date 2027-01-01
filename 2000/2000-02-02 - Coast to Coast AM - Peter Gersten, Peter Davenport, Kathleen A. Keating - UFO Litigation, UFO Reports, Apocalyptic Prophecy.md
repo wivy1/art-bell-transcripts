@@ -1133,7 +1133,7 @@ What did Father say?
 Well, he didn't disagree.
 
 [01:05:50] Art Bell:  
-Nothing more than a high.
+Nothing more than a "Hi."
 
 [01:05:52] Kathleen A. Keating:  
 No. And the reason that he didn't say anything else, I found out later from this woman who was referring to a writer in England who was writing on the same serious subject matter as I was, and at this particular venture, the man knocked on her door, and he was accompanied by a guy dressed in army fatigues. They had both gotten out of a beamer that was parked at her curb. I think she was in London, and she opened the door, and she was startled by the guy. And the army, the guy dressed in the fatigues, turned to this man who was dressed again in terrific clothing. Go ahead, the door is open, and the suave gentleman looked at the army guy and said, "I can't get in," and the guy said. course you can get in. The door is open. He said, No, I can't. And and then he turned to the woman and said, How would you like a better life? I would like to give you a much better life than you're used to.

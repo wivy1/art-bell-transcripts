@@ -3071,7 +3071,13 @@ So, Michelle, go ahead. Interview her. Let's find out about this.
 Okay. Well, you know, I so I grew up when I was a kid. I went to a Baptist school, and I'm very far from that now. But when I was a kid, even talking about that kind of stuff was a big no-no. I mean, we were it was drilled into our heads that we were going to go straight to hell. That something horrible was going to happen. So, did you? What did you think? I mean, did you think anything was going to happen? Did you have that in your mind at all?
 
 [01:51:07] Caller 31:  
-At the time, I thought it was possible. It was right after my dad passed away, and my mom moved out of the house, and so it was just me and my brother raising ourselves, and we were teenagers. Nothing to live for in a way, I guess. And basically, yeah. And actually, two years later, my mother ended up overdosing on medication and passing away as well.
+At the time, I thought it was possible. It was right after my dad passed away, and my mom moved out of the house, and so it was just me and my brother raising ourselves, and we were teenagers.
+
+[01:51:19] Caller 30 (Michelle):  
+Nothing to live for in a way, I guess.
+
+[01:51:19] Caller 31:  
+Real crazy party house, and basically, yeah. And actually, two years later, my mother ended up overdosing on medication and passing away as well.
 
 [01:51:28] Art Bell:  
 All right. Well, you know, you don't make a deal for nothing. So, I mean, what did you want in return for this?

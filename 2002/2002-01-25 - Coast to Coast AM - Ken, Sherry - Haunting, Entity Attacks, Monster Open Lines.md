@@ -3065,7 +3065,7 @@ Hello.
 Yes, hello.
 
 [02:28:52] Caller 14:  
-Yes, Art. I wanted to tell about something that I had seen from Inglewood, California. There's a street that goes east-west called Hyde Park Boulevard. Goes between Sentinel Boulevard and Marlboro.
+Yes, Art. I wanted to tell about something that I had seen from Inglewood, California. There's a street that goes east-west called Hyde Park Boulevard. Goes between Centinela Boulevard and Marlboro.
 
 [02:29:05] Art Bell:  
 Yes, ma'am.

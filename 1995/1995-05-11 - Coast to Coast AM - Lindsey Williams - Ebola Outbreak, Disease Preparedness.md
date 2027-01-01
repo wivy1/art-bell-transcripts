@@ -628,7 +628,7 @@ I mean, I just wonder how they came up with their 9 out of 10 figure. I mean, ho
 [01:02:44] Art Bell:  
 That's Ross Mitchell, KOH. Thank you, Ross. And this bumper music is called "Africa," and I thought it was perhaps appropriate. We're speaking with Lindsey Williams. The subject, a very difficult one, Ebola, and what is going on there that we're not being told about?
 
-I've got a fistful of faxes here, so let us begin. Lindsey, first of all, it was reported that Kikwit was a town of about 600,000. Jim in Salt Lake City, Utah, says a town of 6 million. Are you sure some reporter got some copy? Didn't get some copy with a misplaced decimal point. Now again, your information is that it's not just Kikwit anymore, so it's not a misplaced decimal at all. It is indeed an enlarged, a zone of protection. I don't know what kind of zone it is. I don't even know what it does. But you're saying that they've made the quarantine area larger?
+I've got a fistful of faxes here, so let us begin. Lindsey, first of all, it was reported that Kikwit was a town of about 600,000. Jim in Salt Lake City, Utah, says, "A town of 6 million? Are you sure some reporter got some copy- didn't get some copy with a misplaced decimal point?" Now again, your information is that it's not just Kikwit anymore, so it's not a misplaced decimal at all. It is indeed an enlarged, a zone of protection. I don't know what kind of zone it is. I don't even know what it does. But you're saying that they've made the quarantine area larger?
 
 [01:03:47] Lindsey Williams:  
 As of this afternoon, it has gone past the area of Kikwit, and now has been broadened out to an area of 6 million, not 600,000. No, the decimal points are not in the improper place. This happened only as of late this afternoon. It was reported on public television in Minneapolis, Minnesota, at the time that a documentary, which has just been done by the station on Ebola, and they announced that as of this afternoon, it has been broadened out to include an area of 6 million quarantined.
@@ -639,15 +639,15 @@ All right.
 [01:04:23] Lindsey Williams:  
 Now, there's something relates to this, Art, that I think the listening audience will especially know. A number of weeks ago, radio station WCCO in Minneapolis called me and they said, "We'd like you to be on the air tomorrow morning." And I said, "Why tomorrow morning? I'm not even in Minneapolis." They said, "Because a new strain of strep A, which is - last summer was known as a flesh-eating disease, has broken out up here, and four people have died in one week's time." I did some investigation, did the program the next morning with WCCO, and had an outstanding response.
 
-The strep A last summer was known as flesh-eating disease. It was a new mutation. Yes, strep A has been around for as long as medical science can remember, but not the new mutated form, which last summer was called flesh-eating disease and ate externally as fast as one inch per hour. This new flesh-eating disease that broke out in Minneapolis in a little town called Winnetka on the outskirts of Minneapolis a few weeks ago eats the internal muscle tissue. If not caught within three days, it begins to release toxins into the bloodstream that no known modern drug can stop. It - so four people died.
+The strep A last summer was known as flesh-eating disease. It was a new mutation. Yes, strep A has been around for as long as medical science can remember, but not the new mutated form, which last summer was called flesh-eating disease and ate externally as fast as one inch per hour. This new flesh-eating disease that broke out in Minneapolis in a little town called Wanamingo on the outskirts of Minneapolis a few weeks ago eats the internal muscle tissue. If not caught within three days, it begins to release toxins into the bloodstream that no known modern drug can stop. It - so four people died.
 
-The following week, I was on radio station KGNW in Seattle, Washington. The talk show host did as talk show hosts oftentimes like to do. They like wanted something phenomenal, and they said, "Now, while we're on the air, Lindsey, we're going to have our producer call Winnetka and find out really just what this thing is about." They did.
+The following week, I was on radio station KGNW in Seattle, Washington. The talk show host did as talk show hosts oftentimes like to do. They like wanted something phenomenal, and they said, "Now, while we're on the air, Lindsey, we're going to have our producer call Wanamingo and find out really just what this thing is about." They did.
 
 [01:05:56] Art Bell:  
 Right.
 
 [01:05:57] Lindsey Williams:  
-And Winnetka, the city, said contact the Cannon Falls Hospital at Cannon Falls, Minnesota. That's where the four people were taken.
+And Wanamingo, the city, said contact the Cannon Falls Hospital at Cannon Falls, Minnesota. That's where the four people were taken.
 
 [01:06:04] Art Bell:  
 Yes, sir.

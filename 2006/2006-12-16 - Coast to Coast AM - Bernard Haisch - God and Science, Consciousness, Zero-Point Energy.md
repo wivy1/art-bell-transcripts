@@ -227,10 +227,10 @@ Yes.
 But I mean, it does so very much, and it is also a teacher of peace, food, fuel, fiber, medicine, and
 
 [00:38:34] Art Bell:  
-I know it was the Wall Street Journal that ran an article and said that if the United States allowed the sale of hemp and its various forms, including industrial and clothing and all the rest, growing,
+I know it was the Wall Street Journal that ran an article and said that if the United States allowed the sale of hemp in its various forms, including industrial and clothing and all the rest of it.
 
-[00:38:45] Caller 6 (Joy):  
-Yes,
+[00:38:44] Caller 6 (Joy):  
+Not just sale, growing, yes.
 
 [00:38:45] Art Bell:  
 It would generate immediately $0.5 trillion. $0.5 trillion. That's $500 billion in revenue.

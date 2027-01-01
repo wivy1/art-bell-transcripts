@@ -3076,10 +3076,10 @@ Well, maybe if you've made your deal, so to speak, and the contract is signed, t
 Well, that's where I'm wondering. You know, maybe it's like, yeah, you know, if you sell your soul Satan himself.
 
 [02:20:17] Art Bell:  
-Then invoking the name of Jesus is not going to help you. Does you no good,
+Then invoking the name of Jesus is not going to help you.
 
 [02:20:21] Caller 26 (Rick):  
-You know? And I just wonder. I just wonder. As many people as you've had on here that have these attack stories of these entities or demons or shadow people or whatever you want to call them. How many? What percentage of those people believe in God?
+Does you no good, you know? And I just wonder. I just wonder. As many people as you've had on here that have these attack stories of these entities or demons or shadow people or whatever you want to call them. How many? What percentage of those people believe in God?
 
 [02:20:41] Art Bell:  
 I don't know. Does it surprise you though that we have had so many stories of physical attacks? Hardly anybody ever asked about that, so I thought I would because of a couple calls I got. But I mean, they're just flooding in, flooding in physical attacks. Does that surprise you?

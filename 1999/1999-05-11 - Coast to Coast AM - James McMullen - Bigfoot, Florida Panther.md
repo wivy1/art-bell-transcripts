@@ -898,7 +898,13 @@ Oh, okay. Well, then, sure, of course, you remember that. Now that was inflation
 That's true. It just seems like I was wondering what the relationship with, you know, with our economy right now is with 2000. I heard this said to me that 100 American dollars is worth one European dollar?
 
 [00:36:01] Art Bell:  
-Nah, I would. Nah, that's not true.
+Nah.
+
+[00:36:02] Caller 14:  
+Yeah, I wouldn't know.
+
+[00:36:03] Art Bell:  
+Nah, that's not true.
 
 [00:36:05] Caller 14:  
 You don't believe that?

@@ -1544,10 +1544,10 @@ What all right? What about?
 But anyway, the 98% dropped to about 70%.
 
 [01:50:46] Art Bell:  
-70 with those who were seeking.
+70 with those who were seeking the ADC.
 
 [01:50:49] Allan L. Botkin:  
-So, so people who seek it can you know the chances are about 70%, best I can figure, but that's considerably lower than the 98%.
+With those who were seeking it. So, so people who seek it can you know the chances are about 70%, best I can figure, but that's considerably lower than the 98%.
 
 [01:50:59] Art Bell:  
 You're right. These are surprises.

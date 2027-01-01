@@ -1729,7 +1729,7 @@ I'm sorry, sir?
 No, we've got a little delay here. Go ahead.
 
 [02:06:34] Caller 23 (Dave):  
-Yeah, I'm sorry. You know, I noticed reading Bill Gates's book, The Road Ahead. You know, he's mentioning or indicating in there that we're going to have cameras pretty soon under every streetlight, and here on some of our streets, Copalani Boulevard, Kalanihanioli. Some of these big streets, the Nemus Highway. We already have cameras, and a lot of the big businesses and new buildings that have gone up, big high rises. They have charge-coupled device cameras, very tiny cameras, the size of your fingernail that you can't see.
+Yeah, I'm sorry. You know, I noticed reading Bill Gates's book, The Road Ahead. You know, he's mentioning or indicating in there that we're going to have cameras pretty soon under every streetlight, and here on some of our streets, Kapiolani Boulevard, Kalanianaole. Some of these big streets, the Nimitz Highway. We already have cameras, and a lot of the big businesses and new buildings that have gone up, big high rises. They have charge-coupled device cameras, very tiny cameras, the size of your fingernail that you can't see.
 
 [02:07:02] Art Bell:  
 Sure.

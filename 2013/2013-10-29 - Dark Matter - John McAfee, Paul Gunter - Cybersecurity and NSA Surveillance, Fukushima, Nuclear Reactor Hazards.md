@@ -1525,13 +1525,13 @@ What media blackout? Is that true, Paul?
 There's been a problem with a lag of information. There's been problems with misinformation. I mean, we've been told that there are you know that the site is secure, that the Pacific Ocean is not a concern, and then months later, TEPCO admits that it's completely out of control. That they have no control over the radiological contamination that's going into the Pacific Ocean on a daily basis.
 
 [02:53:53] Art Bell:  
-Right, but Paul, the question is: Is there going to be a media blackout for this operation?
+Right, but Paul, the question is: Is there going to be a media blackout for this operation they're about to undertake?
 
 [02:53:58] Paul Gunter:  
-There, I'd say that there already we have a problem with how stories are being filtered. I mean, you know, blackout or-
+I'd say that there- that we're already- we have a problem with how stories are being filtered. I mean, you know, blackout or-
 
-[02:54:11] Art Bell:  
-Right, hold tight, Paul. We're at a break point. Paul Gunter is my guest, and we're discussing Fukushima, and things nuclear. What a joy! And by the way, thank you, Joy. I'm Art Bell.
+[02:54:09] Art Bell:  
+That's a careful answer. Right, hold tight, Paul. We're at a break point. Paul Gunter is my guest, and we're discussing Fukushima, and things nuclear. What a joy! And by the way, thank you, Joy. I'm Art Bell.
 
 [02:55:29] Ross Mitchell (recording):  
 The Prime Directive disallows Dark Matter contact with emerging AM world lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.

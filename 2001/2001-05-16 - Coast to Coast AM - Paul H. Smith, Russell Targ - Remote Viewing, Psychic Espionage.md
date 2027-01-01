@@ -573,13 +573,13 @@ Or you can find what stock to buy. You can also find a way to stop your mental c
 How are the two of you doing in the market?
 
 [00:54:10] Paul H. Smith:  
-Well, actually, I'm engaged in a preliminary, you know, the assessment valuation part of an experiment in stock picking using what we call associative remote viewing. Although we haven't put money on a stock yet, partly because it's been a down market. I've hit eight out, well, 80% essentially, 8 out of 10 tries.
+Well, actually, I'm engaged in a preliminary, you know, the assessment valuation part of an experiment in stock picking using what we call associative remote viewing. Although we haven't put money on a stock yet, partly because it's been a down market. I've hit eight out, well, 80% essentially, 8 out of 10 tries, I've
 
 [00:54:31] Art Bell:  
 Oh, really?
 
-[00:54:33] Paul H. Smith:  
-Prediction, yeah.
+[00:54:32] Paul H. Smith:  
+made the correct prediction, yeah.
 
 [00:54:33] Art Bell:  
 Oh, gee, I bet the brokerage houses just would love you.

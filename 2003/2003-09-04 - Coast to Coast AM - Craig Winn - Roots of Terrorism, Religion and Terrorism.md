@@ -1424,7 +1424,13 @@ Not this one.
 Well, we did spend a lot of money for defense, but unfortunately,
 
 [01:54:39] Craig Winn:  
-The reason why this one is not is that the nation now is is under the largest deficit spending in its entire history went from surpluses to huge deficits. We, while we can't ensure the power for 50 million Americans, we're spending $400 billion in Iraq. $400 billion in Iraq. That's a lot of infrastructure. I want to tell you that that's the size of the projected deficit. Spending money you don't have, or forcing the American taxpayers to spend money on a country that doesn't want us. I mean, they're marching in the streets at you know two and three and four hundred thousand at a time.
+The reason why this one is not is that the nation now is is under the largest deficit spending in its entire history went from surpluses to huge deficits. We, while we can't ensure the power for 50 million Americans, we're spending $400 billion in Iraq. $400 billion in Iraq to fix Iraq.
+
+[01:55:04] Art Bell:  
+That's a lot of infrastructure.
+
+[01:55:05] Craig Winn:  
+I want to tell you that that's the size of the projected deficit. Spending money you don't have, or forcing the American taxpayers to spend money on a country that doesn't want us. I mean, they're marching in the streets at you know two and three and four hundred thousand at a time.
 
 [01:55:22] Art Bell:  
 No, I mean, you're quite right.

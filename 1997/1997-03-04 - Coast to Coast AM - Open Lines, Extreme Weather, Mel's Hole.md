@@ -750,7 +750,13 @@ And it's the same sort of life forms they're finding on the black smokers in the
 And where is it you are?
 
 [00:34:02] Caller 8:  
-Well, I'm in Volcano. Which is where. The island itself is about 20 miles off the coast of the Big Island, so it'd be about 40 air miles from where I am.
+Well, I'm in Volcano.
+
+[00:34:04] Art Bell:  
+Which is where?
+
+[00:34:05] Caller 8:  
+The island itself is about 20 miles off the coast of the Big Island, so it'd be about 40 air miles from where I am.
 
 [00:34:13] Art Bell:  
 Now you know. I don't think that I've seen you on a map. I'm going to have to look you up. So in other words, your island is named Volcano.

@@ -945,7 +945,7 @@ Wichita, Kansas. All right.
 [01:27:58] Caller 6:  
 I wanted to tell a story about my mother. She had a premonition or a dream the night before my grandfather was in a mining accident. His men had gone down and set a charge the day before, and the charge didn't go off, so he went down to check it himself. Well, anyway, in her dream, she dreamed that he was in an explosion and that he was hurt badly. Well, she went to take his lunch to him and begged him to come home, and he wouldn't come home. She told him what you know she had dreamed, and he didn't come home. And they went on. She and my grandmother went to Pittsburg, Kansas, and they had to come find them because he had been blown up in an explosion in the mine. He lost his eyesight and his body was all blue where the shot went into his body, and he almost died. A little Catholic nun took care of him and kept him alive for six months.
 
-But then, when he was 81 years old, she told me I was pregnant with my son and had to go back to Wichita, and couldn't stay with her while she was taking care of him at home. And she said, "I had a dream that Grandpa was going to die on my birthday." And he died on her birthday.
+But then, when he was 81 years old, she told me - I was pregnant with my son and had to go back to Wichita, and couldn't stay with her while she was taking care of him at home - and she said, "I had a dream that Grandpa was going to die on my birthday." And he died on her birthday.
 
 [01:29:26] Art Bell:  
 Hmm.

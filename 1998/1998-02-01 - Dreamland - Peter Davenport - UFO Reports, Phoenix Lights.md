@@ -328,6 +328,9 @@ And it was just like going. It was very odd.
 [00:23:59] Peter Davenport (recording):  
 Okay.
 
+[00:24:01] Peter Davenport:  
+That was four nights ago.
+
 [00:24:01] Art Bell:  
 How old? How old was that young lady?
 
