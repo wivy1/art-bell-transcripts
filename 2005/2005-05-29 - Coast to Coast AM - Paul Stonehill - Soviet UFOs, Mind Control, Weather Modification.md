@@ -894,7 +894,13 @@ Cooperation. I have seen the photographs, and so I can understand why the Soviet
 Just, I think it was just registered. The object, the probe registered itself that it came back to life, and that's it. Of course, there might have been more. We just don't know enough. I go by available information. I don't have any, you know, secret contacts in the Soviet government or Russian government. I go by information that's available. We just know how to collect such information.
 
 [01:38:10] Art Bell:  
-All right. Well, based on what information you do have, I really am very interested, and I bet the audience is too. Yes, I've seen these photographs. I saw the object. And how much do you know about what kind of talk went on in the Soviet Union about what had just happened to their probe? They believed absolutely that it was some sort of alien intervention. Certainly, many people in this country.
+All right. Well, based on what information you do have, I really am very interested, and I bet the audience is too. Yes, I've seen these photographs. I saw the object. And how much do you know about what kind of talk went on in the Soviet Union about what had just happened to their probe? They believed absolutely that it was some sort of alien intervention?
+
+[01:38:33] Paul Stonehill:  
+No.
+
+[01:38:33] Art Bell:  
+Certainly, many people in this country -
 
 [01:38:35] Paul Stonehill:  
 No, not absolutely, but enough people of importance believed that an account has to be found over what happened. And even in the newspapers, they would say it looks like aliens did it. Some were laughing, and most people were not. And such important authority as Professor Burdakov came out and said he knew nothing what was happening in the West, but he was worried enough to say we sent a mission to Mars, and it was a mission to study and explore and take military tests. Whoever lives on Mars would not like it. And this guy is one of the smartest people there are. He says, "Why did we do it in such a stupid fashion?" He questioned. His reports were published. His questions were published. There were others. There was so much confusion, and as you can see, the Soviet Union fell apart in a year or two. Nobody talks about it anymore, except for a few people like us.

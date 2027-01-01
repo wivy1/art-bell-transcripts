@@ -2006,7 +2006,7 @@ In a tent.
 Uh huh. That's how it felt. In a dirty little tent. That's how it felt.
 
 [02:07:19] Art Bell:  
-Wow. You didn't have any thoughts, did you? That that our military or any earthly anything was part of this.
+Wow. You didn't have any thoughts, did you, that that our military or any earthly anything was part of this?
 
 [02:07:29] Whitley Strieber:  
 Art, that's a complicated question.
