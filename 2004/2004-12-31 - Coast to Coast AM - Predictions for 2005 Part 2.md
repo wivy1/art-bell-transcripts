@@ -2572,7 +2572,7 @@ Scandal in government. Well, that's almost-
 No. Because of cover-ups being revealed.
 
 [02:08:55] Art Bell:  
-Got it. All right. Got it. Like the 9/11 thing, right? Do you realize how big a deal that's becoming now? How big a conspiracy theory the whole 9/11 thing has become? It has grown to monstrous proportions, absolutely monstrous proportions. And I'm sure people are sighing out there and going, "Yeah, yeah, yeah, she's right," and that's what it's going to be. It's going to be that 9/11, the whole thing was covered up. We did it to ourselves. The president of the United States ordered 9/11. God, why, why are we going through this stuff? I'm sorry, I didn't buy it then. I don't buy it now. I'm unlikely to ever buy that. But people keep trying to sell. Boy, I'll tell you, it's like a religion. First-time caller line, you're on the air. Hello.
+Got it. All right. Got it. Like the 9/11 thing, right? Do you realize how big a deal that's becoming now? How big a conspiracy theory the whole 9/11 thing has become? It has grown to monstrous proportions, absolutely monstrous proportions. And I'm sure people are sighing out there and going, "Yeah, yeah, yeah, she's right, and that's what it's going to be. It's going to be that 9/11, the whole thing was covered up. We did it to ourselves. The president of the United States ordered 9/11." God, why, why are we going through this stuff? I'm sorry, I didn't buy it then. I don't buy it now. I'm unlikely to ever buy that. But people keep trying to sell. Boy, I'll tell you, it's like a religion. First-time caller line, you're on the air. Hello.
 
 [02:09:45] Caller 38 (Steve):  
 Hi.

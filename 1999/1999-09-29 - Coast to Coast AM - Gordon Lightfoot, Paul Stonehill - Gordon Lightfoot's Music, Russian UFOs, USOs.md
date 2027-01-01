@@ -1002,7 +1002,13 @@ We were not the only ones. The Chinese were quite interested, and CIA was intere
 How much do you think we really got out? In other words, our government, I presume, probably got some information that we don't know about that came out of Russia. Would that be reasonable to suspect?
 
 [01:15:22] Paul Stonehill:  
-I think they've got our government has got its hands on these on Stalin's Roswell files. I am positive about it because we, myself, and Dr. Haines of NASA tried to get information from Russia about Roswell files. Yes, what happened that in back in 1940s, early 1950s.
+I think they've got our government has got its hands on these on Stalin's Roswell files. I am positive about it because we, myself, and Dr. Haines of NASA tried to get information from Russia about-
+
+[01:15:43] Art Bell:  
+Roswell?
+
+[01:15:43] Paul Stonehill:  
+About such files. Yes, what happened that in back in 1940s, early 1950s.
 
 [01:15:48] Art Bell:  
 Ah, wait, wait, Paul. This is a perfect place to hang everybody up. We're up here at the top of the hour, so-
@@ -1890,7 +1896,13 @@ He could not contact his base. Remember this.
 I have never heard any of this before.
 
 [02:31:16] Paul Stonehill:  
-In my book, you will meet about you know that that cylindrical, gigantic cylindrical object had been seen. Back in '53 there was a very interesting case over Siberia, well reported. I even have drawings by a scientist, imprisoned scientist, who was a hell of a guy, you know, fearless, hated communists, and was one of their top scientists at the same time. Well, up over the tundra, he had observed this gigantic cylindrical-like object, and the KGB came over, actually rushed in to study it. But because of the effect, biological effect, you know, done by this object, they ran away. But they forced the scientist to stay on and study it. He almost died. And then the Soviets actually sent, I think, three aircraft against it. And although the order was don't shoot at such objects, they did shoot, and as a result, you know, they still don't know what happened to the planes. They disappeared. Yeah, absolutely. It's not the only time, but 1953. You know, this was quite an interesting year in ufology, and this happened again. The same cylindrical, gigantic cylindrical object. And I had other reports throughout, not only by military, but primarily I'm interested in military reports.
+In my book, you will meet about you know that that cylindrical, gigantic cylindrical object had been seen. Back in '53 there was a very interesting case over Siberia, well reported. I even have drawings by a scientist, imprisoned scientist, who was a hell of a guy, you know, fearless, hated communists, and was one of their top scientists at the same time. Well, up over the tundra, he had observed this gigantic cylindrical-like object, and the KGB came over, actually rushed in to study it. But because of the effect, biological effect, you know, done by this object, they ran away. But they forced the scientist to stay on and study it. He almost died. And then the Soviets actually sent, I think, three aircraft against it. And although the order was don't shoot at such objects, they did shoot, and as a result, you know, they still don't know what happened to the planes.
+
+[02:32:16] Art Bell:  
+They disappeared?
+
+[02:32:17] Paul Stonehill:  
+Yeah, absolutely. It's not the only time, but 1953. You know, this was quite an interesting year in ufology, and this happened again. The same cylindrical, gigantic cylindrical object. And I had other reports throughout, not only by military, but primarily I'm interested in military reports.
 
 [02:32:39] Art Bell:  
 Yes, of course, Paul. Just a quick question from the top of my head. Where were you during the Russian- during the Cuban missile crisis?

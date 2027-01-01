@@ -353,7 +353,13 @@ We've gotta hurry.
 Okay. They already forecast that if the U.S. launches these wars of aggression, we will get a third world war. It will be precipitated by the irrational policies that are running the country known as the U.S., Great Britain, and he has also talked about about fifteen others. So for those that want to say it's anti-American, it's anti-many people. But specifically, they have said, and this is the other part: September ninth, when they told him in advance, once again, George Bush will be re-elected fraudulently. There will be votes that have been kept back in computers in key states, 400,000 votes. There will be the death of Yasser Arafat before the end of November.
 
 [00:40:51] Art Bell:  
-We're going back to things that happened. I want to stick with things that are going to happen.
+You're going back to things that happened. I want to stick with -
+
+[00:40:54] Michael Horn:  
+So they are saying -
+
+[00:40:54] Art Bell:  
+things that are going to happen.
 
 [00:40:55] Michael Horn:  
 Right. If the policies do not change, and if we allow the current administration its agenda to launch worldwide wars, unprecedented destruction, devastation, and annihilation as never before experienced on the planet Earth will befall not only the planet but specifically the United States of America under the mad direction of the current policymakers.
