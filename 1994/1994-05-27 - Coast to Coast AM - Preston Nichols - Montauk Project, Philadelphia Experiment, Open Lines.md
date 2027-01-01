@@ -3705,7 +3705,10 @@ Oswald was not either.
 Why not?
 
 [02:46:39] Caller 41:  
-But I don't believe Oswald had taken back his American citizenship when he went to Russia.
+But I don't bel- When he renounced his American citizenship when he went to Russia.
+
+[02:46:40] Caller 38 (Charlie, Big C):  
+Oswald, he had taken back his American citizenship.
 
 [02:46:44] Caller 38 (Charlie, Big C):  
 Well, let me put it this way: Are gangbangers a part of the militia?

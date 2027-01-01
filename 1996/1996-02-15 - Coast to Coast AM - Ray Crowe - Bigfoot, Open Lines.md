@@ -1467,10 +1467,10 @@ No, I don't either. But so so we understand and accept that this is something th
 Yeah,
 
 [02:08:42] Caller 13 (Mark):  
-Yeah. So you know, I'm sure Larry Pratt. You know, I'm a member of his organization, and I think he's a fine guy, and I don't think I don't never seen or heard anything racist about him or anything like that coming from him. Not
+Yeah. So you know, I'm sure Larry Pratt. You know, I'm a member of his organization, and I think he's a fine guy, and I don't think I don't never seen or heard anything racist about him or anything like that coming from him.
 
 [02:08:53] Art Bell:  
-Normally.
+Nor have I.
 
 [02:08:54] Caller 13 (Mark):  
 But the fact is, you know, he's out there beating his drum, and there are some people who resonate with that. Whether he agrees with their positions, they certainly agree with his. And when you move around and amongst some of these groups and some of these organizations, it is just fodder for the press.
