@@ -1052,16 +1052,22 @@ And you think they're all fake? It's just this is just so discouraging.
 Well, everything that does seem to be proof, Doctor, you're right, seems to be then judged to be fake by Jon, and Jon sounds like such a bright guy that I just can't figure how he you know he obviously believes this.
 
 [00:55:53] Josh Grindlay:  
-That's why I was asking what happened six months ago. I mean, it's great to have a moment of truth and say, my God, what is the world I'm living in? That's fine. I'm all in favor of that, but to deny rational thinking and thousands of years, beginning with the Greeks, who I keep coming back to, they're so amazing what the Greeks did, but all of modern science, and you've got it all cooked up to be a giant hoax. It's just so you say.
+That's why I was asking what happened six months ago. I mean, it's great to have a moment of truth and say, my God, what is the world I'm living in? That's fine. I'm all in favor of that, but to deny rational thinking and thousands of years, beginning with the Greeks, who I keep coming back to, they're so amazing what the Greeks did, but all of modern science, and you've got it all cooked up to be a giant hoax. It's just-
 
-[00:56:19] Jon the Morgile:  
-So you say that it's the magic of gravity that keeps the atmosphere.
+[00:56:18] Jon the Morgile:  
+So you say, so you say that it's the magic of gravity that keeps the atmosphere-
 
 [00:56:23] Josh Grindlay:  
-It's not magic. There's no magic of gravity at all. Isaac Newton taught us what gravity is, and we now understand it.
+It's not magic. There's no magic of gravity at all.
+
+[00:56:25] Jon the Morgile:  
+From being-
+
+[00:56:25] Josh Grindlay:  
+Isaac Newton taught us what gravity is, and we now understand it in glorious detail.
 
 [00:56:28] Jon the Morgile:  
-Isaac Newton's theory. Okay, hold on. Now, first of all, gravity was theorized in order to account for the fact that we're not flung from the spinning Earth at 1,000 miles per hour towards the east near the equator. Okay, gravity is a theory to prove the globe model. Now you're also saying that.
+Isaac Newton theorized- Okay, hold on. Now, first of all, gravity was theorized in order to account for the fact that we're not flung from the spinning Earth at 1,000 miles per hour towards the east near the equator. Okay, gravity is a theory to prove the globe model. Now you're also saying that.
 
 [00:56:43] Josh Grindlay:  
 What do you suppose keeps you, you know, sitting in your chair instead of floating off if there's no gravity? I mean,

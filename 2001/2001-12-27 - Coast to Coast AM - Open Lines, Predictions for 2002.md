@@ -544,13 +544,7 @@ China and the United States will be in full-blown war.
 Oh, brother.
 
 [00:49:44] Caller 8:  
-By July the fourth.
-
-[00:49:46] Art Bell:  
-And what will kick it off?
-
-[00:49:49] Caller 8:  
-They will invade Taiwan.
+By July the fourth. And what will kick it off? They will invade Taiwan.
 
 [00:49:52] Art Bell:  
 Yeah, that would do it. July fourth.

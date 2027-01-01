@@ -758,7 +758,7 @@ Well, I had the opportunity to talk to Dick Cheney. I had been interested in who
 Right.
 
 [01:08:51] Grant Cameron:  
-I wrote a manuscript. The local publisher where I am said, "Mr. Cameron, you may believe in this kind of stuff. Count me among the unbelievers." I was no longer interested in sightings, couldn't care less. All I was interested in is who knew what I had seen. I so I went up the chain of command. I went to the Canadian government, then I went to the former president of Penn State University, Dr. Eric Walker, who indicated he knew what was going on. Then I went up to the president. I figured, well, the president must know what's going on. And it was at that point when I got the opportunity to talk on a radio talk show, ask a question of former Vice President Dick Cheney. What had happened was Bush was running for president with Cheney. He had come up against the guy named Charles Huffer, who had a tape recorder going, and said, "Mr. Bush, if you become president, are you going to release the UFO information?" Bush said, "Yes, I will." Cheney was standing right beside him, and he said, "This is Cheney. He's a very smart guy. He was Secretary of Defense. It'll be the first thing he does when he gets to the White House." So when he got to the White House in April of 2001, he was on a radio talk show, the Diane Rehm Show in Washington D.C. I got on the air and I asked him the question, which I say you have to ask any four-star general, vice president or president. You don't want to ask him, have you seen a UFO? Who cares? You don't want to know what you think about UFOs. Who cares? The only question you want to ask him is the briefing question.
+I wrote a manuscript. The local publisher where I am said, "Mr. Cameron, you may believe in this kind of stuff. Count me among the unbelievers." I was no longer interested in sightings, couldn't care less. All I was interested in is who knew what I had seen. I so I went up the chain of command. I went to the Canadian government, then I went to the former president of Penn State University, Dr. Eric Walker, who indicated he knew what was going on. Then I went up to the president. I figured, well, the president must know what's going on. And it was at that point when I got the opportunity to talk on a radio talk show, ask a question of former Vice President Dick Cheney. What had happened was Bush was running for president with Cheney. He had come up against the guy named Charles Huffer, who had a tape recorder going, and said, "Mr. Bush, if you become president, are you going to release the UFO information?" Bush said, "Yes, I will." Cheney was standing right beside him, and he said, "This is Cheney. He's a very smart guy. He was Secretary of Defense. It'll be the first thing he does when he gets to the White House." So when he got to the White House in April of 2001, he was on a radio talk show, the Diana Rehm Show in Washington D.C. I got on the air and I asked him the question, which I say you have to ask any four-star general, vice president or president. You don't want to ask him, have you seen a UFO? Who cares? You don't want to know what you think about UFOs. Who cares? The only question you want to ask him is the briefing question.
 
 [01:10:13] Art Bell:  
 Right.
@@ -782,7 +782,7 @@ Bush made the campaign promise, but it was Cheney that I asked the question, and
 I don't suppose you recorded that, did you?
 
 [01:11:16] Grant Cameron:  
-It's on. It's on. Sure, it's on the Diane Rehm website. We have it, yes.
+It's on. It's on. Sure, it's on the Diana Rehm website. We have it, yes.
 
 [01:11:21] Art Bell:  
 God, I would love to hear that. I would love to hear it.
@@ -806,7 +806,7 @@ Well, no, because they cut me off.
 Yeah, there you go.
 
 [01:11:37] Grant Cameron:  
-I didn't even hear the answer to the question. They cut me off immediately, and then what happened was Diane Rehm, who's running the show, said, "Mr. Cheney, have you had any meetings on UFOs since you got in the White House?" And at that point, he sort of caught his ground and he said, "No, we've had no UFO meetings since I got to the White House." And I don't think he ever went on a really radio talk show after that. I mean, because the next five questions after my question about the UFOs were all on Halliburton, how he was ripping people off with Halliburton, and he was furious by the end of that show.
+I didn't even hear the answer to the question. They cut me off immediately, and then what happened was Diana Rehm, who's running the show, said, "Mr. Cheney, have you had any meetings on UFOs since you got in the White House?" And at that point, he sort of caught his ground and he said, "No, we've had no UFO meetings since I got to the White House." And I don't think he ever went on a really radio talk show after that. I mean, because the next five questions after my question about the UFOs were all on Halliburton, how he was ripping people off with Halliburton, and he was furious by the end of that show.
 
 [01:12:08] Art Bell:  
 I bet he was.

@@ -1832,7 +1832,7 @@ Sure does seem like we are our own worst enemies sometimes, doesn't it? If IFR r
 And once again, Doctor Charles Till, and you were beginning to tell us about a reactor. I think close to you.
 
 [02:34:16] Charles Till:  
-Yeah, it was in Idaho in 1960. It was in fact happened just after I got back from England, and I was in Canada. It was announced by the Atomic Energy Commission that there had been a chemical explosion on the reactor site out here, for reasons that I still feel puzzled about, because what it was was a small army reactor that had exploded, killed four of the four workers. And at night, there was some evidence that, in fact, that two workers were deadly enemies, and one had used it as a method of, in essence, a murder suicide. But
+Yeah, it was in Idaho in 1960. It was in fact happened just after I got back from England, and I was in Canada. It was announced by the Atomic Energy Commission that there had been a chemical explosion on the reactor site out here, for reasons that I still feel puzzled about, because what it was was a small army reactor that had exploded, killed four of the four workers in at night. There was some evidence that, in fact, that two workers were deadly enemies, and one had used it as a method of, in essence, a murder suicide. But
 
 [02:35:01] Art Bell:  
 I see.

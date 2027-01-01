@@ -1156,7 +1156,7 @@ And whatever's left, you just bomb the whole rest of the just keep bombing the m
 Would you go for conventional carpet bombing or nuclear stuff?
 
 [00:57:23] Caller 16:  
-No carpet bombing.
+No, carpet bombing.
 
 [00:57:24] Art Bell:  
 Carpet bombing.

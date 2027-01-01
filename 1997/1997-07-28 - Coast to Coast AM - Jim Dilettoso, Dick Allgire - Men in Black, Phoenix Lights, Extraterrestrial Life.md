@@ -2090,7 +2090,7 @@ Yes. None of whom I knew.
 Dressed in what way? Announcing themselves in what fashion?
 
 [01:47:06] Jim Dilettoso:  
-They announced that they were looking for Jim Dilettoso and had some questions for me. They were on their lunch break. They were dressed like people who go to work at a number of the government facilities here in town, not in suits. When I discussed all of this with my friend Jim Schnaybelt of Fox Channel 10 here in town, who was really perturbed about the national press last week because he saw them himself, he was perturbed about the flare stories. He came over for a visit, and I recounted to him when I showed him this 25-page document that I have and gave him a copy of. We talked about whether or not it would go on the air. It was in his words that he used the Men in Black. To me, they were astute, forthright, precise, stern, firm, capable, and curious.
+They announced that they were looking for Jim Dilettoso and had some questions for me. They were on their lunch break. They were dressed like people who go to work at a number of the government facilities here in town, not in suits. When I discussed all of this with my friend Jim Schnebelt of Fox Channel 10 here in town, who was really perturbed about the national press last week because he saw them himself, he was perturbed about the flare stories. He came over for a visit, and I recounted to him when I showed him this 25-page document that I have and gave him a copy of. We talked about whether or not it would go on the air. It was in his words that he used the Men in Black. To me, they were astute, forthright, precise, stern, firm, capable, and curious.
 
 [01:48:15] Art Bell:  
 And curious.

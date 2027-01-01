@@ -782,13 +782,13 @@ What's going to happen?
 What will happen will be that the institutional organization of the church, as distinct from the people who live the life of the church, the supernatural of the church, that organization will cease to be the house of Christ.
 
 [01:01:59] Art Bell:  
-You know, that's a very dire prophecy.
+You know-
 
-[01:02:01] Malachi Martin:  
-Yes, it is.
+[01:02:00] Malachi Martin:  
+That's a very dire prophecy.
 
-[01:02:02] Art Bell:  
-You know, it sure is sounding like there are a lot of people who are worried about the year 2000, about the millennium.
+[01:02:01] Art Bell:  
+Yes, it is. You know, it sure is sounding like there are a lot of people who are worried about the year 2000, about the millennium.
 
 [01:02:10] Malachi Martin:  
 Sure, and not merely about the Y2K aspect.

@@ -305,7 +305,13 @@ That just appeared in the New York Times. We're talking about men's lives. We're
 Right.
 
 [00:32:03] Joyce Riley:  
-So just so you take your suit off and your mask off, doesn't mean the biologicals have gone away. They're in the equipment. They're in your tents. They were in the scud missiles, so they're exploded everywhere. They're in the sand, and we now know that the silica binds to the biologicals bind to the silica in the sand for at least 10 years. 10 years, and be up to 40 years.
+So just so you take your suit off and your mask off, doesn't mean the biologicals have gone away. They're in the equipment. They're in your tents. They were in the scud missiles, so they're exploded everywhere. They're in the sand, and we now know that the silica binds to the biologicals bind to the silica in the sand for at least 10 years.
+
+[00:32:26] Art Bell:  
+10 years.
+
+[00:32:26] Joyce Riley:  
+It may even be up to 40 years.
 
 [00:32:28] Art Bell:  
 Really?

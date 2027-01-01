@@ -537,7 +537,7 @@ Yes, I've heard that flights, flights of fancy, actually under hypnosis, or tell
 [00:53:35] John Altshuler:  
 Absolutely, and as a therapist, it takes some skill and training to be an effective and a good hypnotherapist to learn not to lead the subject and to avoid the pitfalls that would lead to confabulation.
 
-And these are not easy, but they're essential, especially when you get into reports of somebody under hypnosis saying, "I saw an animal that was raised up into a blue beam, 5,000 feet above the ground, and then suddenly dropped. You know, if you get that kind of information, one has to look at it with a bit of a John the scientist. You have to really consider that this may or may not be true.
+And these are not easy, but they're essential, especially when you get into reports of somebody under hypnosis saying, "I saw an animal that was raised up into a blue beam, 5,000 feet above the ground, and then suddenly dropped. You know, if you get that kind of information, one has to look at it with a bit of a jaundiced eye-ness there. You have to really consider that this may or may not be true.
 
 [00:54:20] Art Bell:  
 Well, have the animal carcasses in the cases where there was allegedly it was dropped, are they typically in a condition you would expect a carcass to be in that was dropped from say 5,000 feet?

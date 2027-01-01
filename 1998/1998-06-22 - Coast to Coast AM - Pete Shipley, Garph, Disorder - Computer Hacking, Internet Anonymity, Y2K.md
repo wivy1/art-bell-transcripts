@@ -2324,7 +2324,7 @@ That bad, huh?
 That bad.
 
 [02:18:49] Pete Shipley:  
-No, no. Last time my account got broken into was that way, where somebody basically stole this guy Stevens' password, and they basically used his account to log in.
+No, no. Last time my site got broken into was that way, where somebody basically stole this guy Stevens' password, and they basically used his account to log in.
 
 [02:19:01] Art Bell:  
 Oh, brother.
@@ -2833,8 +2833,11 @@ The bad guys are anyone who's in it for the wrong reasons. Okay. Generically,
 [02:42:12] Caller 12:  
 And also, I read a really bizarre article, and of all places, High Times magazine a while back. It was called Spook Wars in Cyberspace. Are you guys hip to that?
 
-[02:42:23] Disorder:  
-Who wrote it? I read that one a while back.
+[02:42:23] Pete Shipley:  
+Who wrote it?
+
+[02:42:24] Disorder:  
+I read that one a while back.
 
 [02:42:26] Caller 12:  
 Basically, it just was talking about this PROMIS software that had a backdoor that the CIA was using to access governmental files.
@@ -5021,13 +5024,13 @@ Yes, sir.
 Yeah. Like the I read that hackers were able to get the Dead Sea Scrolls, so they did a great service for society. Maybe they can dig up files about the UFOs from the Majestic 12 or something like that.
 
 [04:13:58] Art Bell:  
-Well, they did. I actually I asked them about that Roswell and all the rest of it, whether they could hack their way in and find out. And they said, "Wow, they're not doing it. There is a group doing that. A specific group doing exactly that. So I'll follow up on that and see what I.
+Well, they did. I actually I asked them about that Roswell and all the rest of it, whether they could hack their way in and find out. And they said while they're not doing it, there is a group doing that. A specific group doing exactly that. So I'll follow up on that and see what I-
 
 [04:14:13] Caller 39 (Howard):  
-You can interview that group
+You can interview that group then, yeah?
 
 [04:14:15] Art Bell:  
-See what I can figure out.
+I'll see what I can figure out.
 
 [04:14:16] Caller 39 (Howard):  
 Oh, great. Okay.

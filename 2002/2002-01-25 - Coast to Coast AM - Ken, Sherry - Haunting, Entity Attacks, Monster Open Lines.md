@@ -830,7 +830,7 @@ Yeah, the hole's filled in.
 How much of a hole had you dug?
 
 [00:41:57] Ken:  
-I dug it like it's 2.5 feet around by 3 feet
+I dug it like it's 2.5 feet around by 3 feet deep.
 
 [00:42:00] Art Bell:  
 That's a big hole.

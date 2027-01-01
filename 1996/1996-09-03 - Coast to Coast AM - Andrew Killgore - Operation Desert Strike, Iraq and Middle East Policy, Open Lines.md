@@ -2663,7 +2663,7 @@ Yes, sir.
 I wanted to take issue with you with regard. You said that a fellow before called, and you said that it was political paranoia. He said that it seems that you know he was watching the ET or one of those current affair, whatever, and they cut the thing off and-
 
 [02:53:23] Art Bell:  
-Did the bulletin on the second time?
+Did the bulletin on the second attack?
 
 [02:53:25] Caller 30 (Charlie):  
 Right, did the bulletin on the bombing over there, the missile strike.
