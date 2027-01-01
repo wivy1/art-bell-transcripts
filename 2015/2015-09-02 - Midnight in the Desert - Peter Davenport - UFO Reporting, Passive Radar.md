@@ -1007,7 +1007,7 @@ I have at least tacitly accused or suggested, that our government could be compl
 All right.
 
 [01:49:15] Peter Davenport:  
-And they would go to a government and say, "We would like such and such done, and if it isn't done, let us show you what we're prepared to do." Essentially blackmailing the government. We could, for example, make an airplane disappear mysteriously, or cause an earthquake at a pre-selected time, or something along those lines. I, my imagination is running wild here, but when I look at, for example, MH370 and its disappearance a year and a half ago, March of 2014, this has appeared on my radar. That plane simply disappeared, and this recent flaperon that they found in the Indian Ocean.
+And they would go to a government and say, "We would like such and such done, and if it isn't done, let us show you what we're prepared to do." Essentially blackmailing the government. "We could, for example, make an airplane disappear mysteriously, or cause an earthquake at a pre-selected time," or something along those lines. I, my imagination is running wild here, but when I look at, for example, MH370 and its disappearance a year and a half ago, March of 2014, this has appeared on my radar. That plane simply disappeared, and this recent flaperon that they found in the Indian Ocean.
 
 [01:50:07] Art Bell:  
 Can I just stop you right there? I mean, they found the flaperon, right? It went to, I believe, France. Now it was not reported by CNN directly, but if you're one of those people who watch the crawl down below where some of the real news is reported while they talk about other stuff, it was reported, Peter, that they are unable to identify that flapperon as coming from MH370. Had you heard that?

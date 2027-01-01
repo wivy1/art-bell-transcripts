@@ -1564,7 +1564,7 @@ Robert's name was given to me after a year I had been gone, and I sat in a basem
 Okay, we're way down line in the story now.
 
 [01:57:44] Jonathan Reed:  
-Well, not really. And now I called the number. The people told me, "We'll get you better." And maybe you're going to want to talk to somebody about this story someday. Maybe you're going to want to chronicle this. So they gave me the name of Robert, the freelance writer, and I called him and I talked to him and I said, "This is I've got a story, but I got to talk to you about it face to face."
+Well, not really. And now I called the number. The people told me, "We'll get you better. And maybe you're going to want to talk to somebody about this story someday. Maybe you're going to want to chronicle this." So they gave me the name of Robert, the freelance writer, and I called him and I talked to him and I said, "This is I've got a story, but I got to talk to you about it face to face."
 
 [01:58:09] Art Bell:  
 Right.
