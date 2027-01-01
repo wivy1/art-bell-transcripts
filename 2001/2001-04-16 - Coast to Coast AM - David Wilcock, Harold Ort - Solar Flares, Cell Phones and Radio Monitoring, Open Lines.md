@@ -1484,13 +1484,13 @@ And elsewhere. But-
 Yes, we do, and-
 
 [01:19:06] Harold Ort:  
-It isn't going to last forever. And I really don't understand the digging, if I may say, in the wilderness. I, you're right though. Short term, gotta have it.
+It isn't going to last forever. And I really don't understand the digging, if I may say, in the wilderness. I, you're right though. Short term,
 
 [01:19:16] Art Bell:  
-Need to do it.
+Gotta have it.
 
 [01:19:16] Harold Ort:  
-Gotta have it.
+We need to do it. Gotta have it.
 
 [01:19:17] Art Bell:  
 That's what our economy is based on. I- and I don't- You know, I'll go along with that. But I just- I want to begin to- Certainly, I don't want to cut the budget in half to look at alternative fuels. That's just- I don't know. It's insane.
