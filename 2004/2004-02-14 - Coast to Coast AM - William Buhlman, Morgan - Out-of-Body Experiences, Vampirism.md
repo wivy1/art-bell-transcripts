@@ -2456,7 +2456,7 @@ Oh, absolutely, because you're not looking at matter; you're looking at electron
 In fact, recently, I don't know, a year or two ago, there was some Japanese children, maybe even hundreds of them that were affected in some way by some TV cartoon they broadcast in Japan, it had some flicker rate or flash rate or whatever it was, but it it really got. So is that would that be a way to induce something like this?
 
 [01:32:30] William Buhlman:  
-Oh, absolutely. There's all kinds of modern methods to induce OBEs. One of them is with there's companies out there that are making devices that use flickering lights with brain synchronization music, isn't that induce altered states of consciousness?
+Oh, absolutely. There's all kinds of modern methods to induce OBEs. One of them is with there's companies out there that are making devices that use flickering lights with brain synchronization music to induce altered states of consciousness.
 
 [01:32:47] Art Bell:  
 Wouldn't that be along the lines of Doctor Monroe?
