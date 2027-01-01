@@ -317,7 +317,7 @@ True.
 That this truth was so terrible that to release it would do way more harm than good, in the sense that some people would panic. I mean, who knows what the nature of the news really is? Maybe John Lear knows. But suppose, just suppose, it was that bad. Wouldn't you have to weigh, you know, possibly costing a lot of lives against information which you couldn't do anything about?
 
 [00:38:36] Peter Davenport:  
-Certainly a plausible and reasonable argument, Art. But I'm opposed to it nevertheless. For the following reason: let's say it. They know the worst of the worst, namely, let's say that the planet is going to be destroyed on some date certain in the future.
+Certainly a plausible and reasonable argument, Art. But I'm opposed to it nevertheless. For the following reason: let's say it- they know the worst of the worst, namely, let's say that the planet is going to be destroyed on some date certain in the future.
 
 [00:38:54] Art Bell:  
 Ah.
@@ -449,7 +449,7 @@ Yes,
 And I think in our present state, with the folly that we seem to engage in as a people, at this current time in our history, we're sort of a soft population. But if we were confronted with a threat, I think we would rally as a people in a fashion that our nation and the world has never seen before.
 
 [01:01:17] Art Bell:  
-Well, we're pretty good when we understand the nature of the enemy. If it's Al Qaeda, okay, it's Al Qaeda, and away we go. But what if we didn't understand the nature of the threat? We just knew it was a horrible, human mutilating, animal mutilating threat by species that, and then along with that on the platter you announced that there really is no god that we were manufactured creatures, Peter. You'd have quite a time on your hands.
+Well, we're pretty good when we understand the nature of the enemy. If it's Al Qaeda, okay, it's Al Qaeda, and away we go. But what if we didn't understand the nature of the threat, we just know- knew it was a horrible, human mutilating, animal mutilating threat by species that- and then along with that on the platter you announced that there really is no god, that we were manufactured creatures? Peter, you'd have quite a time on your hands.
 
 [01:01:50] Peter Davenport:  
 Oh yeah, there would be a period of uncertainty and doubt and fright and so on and so forth. Interestingly, this scenario is not much unlike the situation that Orson Welles created in his great radio production of October 30th, 1938. I think it was in which the Martians were reported to have landed in New Jersey and were working their way north.

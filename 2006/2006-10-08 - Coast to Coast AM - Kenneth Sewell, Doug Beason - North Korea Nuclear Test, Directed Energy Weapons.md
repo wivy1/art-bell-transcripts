@@ -943,7 +943,7 @@ I'm sorry, I just can't speak on that.
 Right. What kind of actual hopes do you have, Doctor Beason, that we can succeed with non-proliferation? It's a bad day to be asking that, but what do you think?
 
 [02:18:13] Doug Beason:  
-Well, I think part of the message here is that simply treaties and things like that can't prevent proliferation. We've seen again. I'm speaking as a private citizen and not with my Los Alamos hat on. But from what I've seen, especially 10 years ago with the Pakistan and India nuclear test, where they circumvented the world proliferation constraints, we've seen now. If this is indeed a nuclear test. We've seen now North Korea, and there are other countries out there that people worry about as well. And so, I think that something that the nations have to step up to a more aggressive role in, rather than just relying on pure policy to prevent the proliferation of these type of weapons.
+Well, I think part of the message here is that simply treaties and things like that can't prevent proliferation. We've seen again. I'm speaking as a private citizen and not with my Los Alamos hat on. But from what I've seen, especially 10 years ago with the Pakistan and India nuclear test, where they circumvented the world proliferation constraints, we've seen now - if this is indeed a nuclear test - we've seen now North Korea, and there are other countries out there that people worry about as well. And so, I think that something that the nations have to step up to a more aggressive role in, rather than just relying on pure policy to prevent the proliferation of these type of weapons.
 
 [02:19:07] Art Bell:  
 Do you think,

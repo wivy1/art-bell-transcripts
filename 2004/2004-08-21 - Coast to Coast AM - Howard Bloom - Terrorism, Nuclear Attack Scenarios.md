@@ -1130,19 +1130,19 @@ The other reproductive strategy is have as few kids as you can and put as much i
 Right.
 
 [01:38:02] Howard Bloom:  
-These are called R and K strategies in population biology. Well, you were watching one of the great experiments in population biology unfold before your very eyes on this planet, because Osama says outright, "Here's why I can beat you. I can beat you because you turn your women into whores and prostitutes. You let them show their faces and their legs on the street. I know how to honor women. One honors women by keeping them at home. One honors women by keeping them pregnant. And I will have seven children per wife, and I can have four wives. And if I'm like my father, I can swap wives, so I can have between eleven and twenty wives. I can afford to have so many children that I can out-reproduce you to the nth degree. And you, because of the sinful way you treat women, because you use sex for pleasure, and I use sex for procreation.
+These are called R and K strategies in population biology. Well, you were watching one of the great experiments in population biology unfold before your very eyes on this planet, because Osama says outright, "Here's why I can beat you. I can beat you because you turn your women into whores and prostitutes. You let them show their faces and their legs on the street. I know how to honor women. One honors women by keeping them at home. One honors women by keeping them pregnant. And I will have seven children per wife, and I can have four wives. And if I'm like my father, I can swap wives, so I can have between eleven and twenty wives. I can afford to have so many children that I can out-reproduce you to the nth degree. And you, because of the sinful way you treat women, because you use sex for pleasure, and I use sex for procreation."
 
 [01:38:54] Art Bell:  
 So he says.
 
 [01:38:56] Howard Bloom:  
-Yeah. So you cannot afford to lose your kids? You are cowards. Look what happened to you in Somalia when just one body of one of your men was dragged through the streets. You are cowards, but we are not. I can afford to sacrifice seven of my kids, and in fact, I can celebrate it because those seven kids will be martyrs. This planet is but a speck of dust in the eye of God. He says, "Life on this planet is short, but life in heaven, life in paradise, or life in hell,
+Yeah. "So you cannot afford to lose your kids. You are cowards. Look what happened to you in Somalia when just one body of one of your men was dragged through the streets. You are cowards, but we are not. I can afford to sacrifice seven of my kids, and in fact, I can celebrate it because those seven kids will be martyrs. This planet is but a speck of dust in the eye of God." He says, "Life on this planet is short, but life in heaven, life in paradise, or life in hell,"
 
 [01:39:29] Art Bell:  
 Yes,
 
 [01:39:29] Howard Bloom:  
-That is eternal. I can afford to send seven of my kids to paradise as martyrs, and you cannot. For every one kid you can sacrifice, I can sacrifice seven. For every one hour you put into war, I can put in seven.
+"that is eternal. I can afford to send seven of my kids to paradise as martyrs, and you cannot. For every one kid you can sacrifice, I can sacrifice seven. For every one hour you put into war, I can put in seven."
 
 [01:39:45] Art Bell:  
 You know this to be his psychology. You know this.
@@ -1886,7 +1886,7 @@ Well, the international effort goes back to at least 1991. That's 13 years. That
 All right, Howard. How does the CIA, since we don't understand, if we do understand some of the structure, we don't understand the strength, the ability of our enemy. Is there some way the CIA can proceed to gather that information?
 
 [02:37:18] Howard Bloom:  
-I think it has to be gathered again. I am not an expert. I'm an expert in other cultures.
+I think it has to be gathered - again, I am not an expert. I'm an expert in other cultures.
 
 [02:37:25] Art Bell:  
 Right.

@@ -92,7 +92,7 @@ No, tear gas.
 It'll draw them all out.
 
 [00:07:00] Art Bell:  
-Well, it might, and it might come to that. I don't know. I just hope there is some peaceful resolution to it. I really do. We don't. Nobody should have any interest in seeing this end violently. I certainly don't.
+Well, it might, and it might come to that. I don't know. I just hope there is some peaceful resolution to it. I really do. We don't - nobody should have any interest in seeing this end violently. I certainly don't.
 
 [00:07:12] Caller 2:  
 Oh, I just think we got to do something about it before it gets too late.

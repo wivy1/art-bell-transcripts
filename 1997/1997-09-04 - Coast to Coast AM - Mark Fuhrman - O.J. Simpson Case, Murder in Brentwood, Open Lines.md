@@ -905,7 +905,7 @@ Not stop. So I think there's a whole combination of things that kind of went int
 Yep.
 
 [01:42:10] Mark Fuhrman:  
-I would say that's true. But I think there's just a little bit of respect for privacy. It's one thing if they're going out and announcing we are going to be here. I'll make a press conference. I'll be available for questions. There's a big difference between that and a private romantic dinner with somebody that you're dating. I think the same thing is is you know over the years we've seen Princess Di's photograph on vacation with her children, very fuzzy photographs taken with hundreds of millimeter lenses.
+I would say that's true. But I think there's just a little bit of respect for privacy. It's one thing if they're going out and announcing, "We are going to be here. I'll make a press conference. I'll be available for questions." There's a big difference between that and a private romantic dinner with somebody that you're dating. I think the same thing is is you know over the years we've seen Princess Di's photograph on vacation with her children, very fuzzy photographs taken with hundreds of millimeter lenses.
 
 [01:42:44] Art Bell:  
 Sure.

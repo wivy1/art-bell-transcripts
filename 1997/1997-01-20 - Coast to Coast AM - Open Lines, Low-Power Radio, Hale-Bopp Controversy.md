@@ -4565,10 +4565,10 @@ That's my point. We know, we say, oh come on, yes, sure, the government quit it 
 Yes.
 
 [03:22:38] Caller 61:  
-So my what if is if we take that as the government project is still going on, they never had the stoppage in their work, their research that the private sector had when they had to leave the project and start their own institutes and such. So the government continued with its research. So I'll assume that they're better at it than our private sector, all right? Meaning Ed Dames and Courtney Brown. Given that, isn't it possible that the government, being better at it, knowing that Brown and Dames and the others is a real threat to them, because no more secrets. Every other project that's clandestine with the government is going to be exposed. We've got to do something to stop it. So mind wise, thought wise, even though they talk about when someone else is remote viewing, they know it. What if the government has overcome that problem, and they're essentially jamming the circuits for the private remote viewers, so that they're getting false impressions and false readings? It would account for why we had the two remote viewers coming up with completely different answers. But it doesn't.
+So my what if is if we take that as the government project is still going on, they never had the stoppage in their work, their research that the private sector had when they had to leave the project and start their own institutes and such. So the government continued with its research. So I'll assume that they're better at it than our private sector, all right? Meaning Ed Dames and Courtney Brown. Given that, isn't it possible that the government, being better at it, knowing that Brown and Dames and the others is a real threat to them, because no more secrets. Every other project that's clandestine with the government is going to be exposed. We've got to do something to stop it. So mind wise, thought wise, even though they talk about when someone else is remote viewing, they know it. What if the government has overcome that problem, and they're essentially jamming the circuits for the private remote viewers, so that they're getting false impressions and false readings? It would account for why we had the two remote viewers coming up with completely different answers or scenarios.
 
-[03:23:41] Art Bell:  
-It doesn't account though for a fraudulent photograph.
+[03:23:40] Art Bell:  
+But it doesn't- it doesn't account though for a fraudulent photograph.
 
 [03:23:44] Caller 61:  
 No, no, no, no, absolutely not. When it comes to that, that's- I'm just posing that as a what if for us to think about when it comes to.

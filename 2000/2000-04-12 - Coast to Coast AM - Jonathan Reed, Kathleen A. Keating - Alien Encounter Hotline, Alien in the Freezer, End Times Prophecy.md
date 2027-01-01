@@ -2123,7 +2123,7 @@ And I'm holding in my hand a book entitled Adult Children of Alcoholics. I'm mar
 Yeah, I have a very hard time with that, Kathleen. That God would visit upon a sinner for three generations, in effect, punishment. I just, I don't understand that. Maybe you can explain it.
 
 [01:53:31] Kathleen Keating:  
-I'm not so sure. It's punishment as a cycle that needs to be broken by God. I think that's an instance where the person really has to turn everything over to God because it is generational. Sin is generational. The alcoholism that goes to the children, whether they become alcoholics themselves or they go through the memories of the torment that they had as kids with their parents.
+I'm not so sure it's punishment as a cycle that needs to be broken by God. I think that's an instance where the person really has to turn everything over to God because it is generational. Sin is generational. The alcoholism that goes to the children, whether they become alcoholics themselves or they go through the memories of the torment that they had as kids with their parents.
 
 [01:53:53] Art Bell:  
 God, Kathleen, I don't understand that generational. Why should sin be generational? When a new soul is inculcated, obviously, with your beliefs, you don't believe in reincarnation.

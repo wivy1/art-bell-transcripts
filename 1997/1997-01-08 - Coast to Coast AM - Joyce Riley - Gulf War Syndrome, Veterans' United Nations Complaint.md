@@ -1992,7 +1992,13 @@ Okay.
 That Bush knew this. That we were, in effect, poisoning our own troops for whatever crazy reason we'd want to do that.
 
 [02:22:29] Caller 27 (David):  
-Not necessarily poisoning our own troops, but that that it was an extremely risky thing.
+Not necessarily poisoning our own troops, but that -
+
+[02:22:31] Art Bell:  
+Net effect?
+
+[02:22:32] Caller 27 (David):  
+That it was an extremely risky thing.
 
 [02:22:34] Art Bell:  
 Net effect? All right, even risky. Terribly risky. George Bush may be a lot of things, but I don't think he would take unnecessary chances with our own people. But let's say he did. We have now had President Clinton for how long? Long time, huh?

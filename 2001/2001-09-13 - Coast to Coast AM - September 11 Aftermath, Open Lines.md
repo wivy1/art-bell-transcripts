@@ -1517,10 +1517,10 @@ That is correct.
 And also with the here, just right before they had this bombing.
 
 [01:36:35] Art Bell:  
-However, sir, that does not excuse the Taliban's harboring of the person who did this to us. If in fact that turns out to be the way it has occurred, and certainly looks that way. They're going to have to understand that we're going to take their infrastructure apart. We're going to take their military capability apart, and we're going to go in there and we're going to kill that son of a bitch.
+However, sir, that does not excuse the Taliban's harboring of the person who did this to us, if in fact that turns out to be the way it has occurred, and certainly looks that way. They're going to have to understand that we're going to take their infrastructure apart. We're going to take their military capability apart, and we're going to go in there and we're going to kill that son of a bitch.
 
 [01:36:58] Caller 29:  
-Yeah, right. But I still think, you know, the key to this thing could be with them four that they have in prison already. That you know, understand that there's got to be retaliation to something. But to those four that's in prison, that they might be able to negotiate something that with them to get this thing out on the front line to come to better, you know, something better than all-out war.
+Yeah, right. But I still think, you know, the key to this thing could be with them four that they have in prison already. That, you know, I understand that there's got to be retaliation to something. But to those four that's in prison, that they might be able to negotiate something that with them to get this thing out on the front line to come to better, you know, something better than all-out war.
 
 [01:37:30] Art Bell:  
 Well, I don't think that's going to happen. I don't think there's going to be any negotiating about this. Now, I'm very careful about the kind of response that we make, but make no mistake about it. I want these people dead. Once we have concrete proof of who did it, I'm really not interested in a trial at The Hague or anybody being dragged back here for court or any of the rest of it. This is war. War. And in war, you go to kill your enemy. As our enemy came to kill us, so we shall go to kill him. In that process, I don't condone, nor do I expect that we will go and intend to kill innocent civilians because that's not what we're about. You don't want us to be about that. You shouldn't. First-time caller line, you're on the air.

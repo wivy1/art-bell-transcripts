@@ -1741,7 +1741,13 @@ Ah, that here.
 Now we don't know. Now you raised a good point there. We don't know what happens at altitude with five a million flights a year, but the stuff has to come down.
 
 [02:37:04] Art Bell:  
-Five million. Well, what goes up? They say not always. I suppose it could stay up there and in some way affect the upper atmosphere. I really don't know. You're on the air with William Thomas. Hello.
+Five million. Well, what goes up-
+
+[02:37:07] William Thomas:  
+They say.
+
+[02:37:07] Art Bell:  
+Usually does. Not always, I suppose. It could stay up there and in some way affect the upper atmosphere. I really don't know. You're on the air with William Thomas. Hello.
 
 [02:37:16] Caller 10:  
 Hi.

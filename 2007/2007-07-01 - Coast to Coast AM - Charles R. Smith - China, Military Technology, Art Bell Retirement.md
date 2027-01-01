@@ -434,7 +434,7 @@ Oh yeah. So this is a pretty overt kind of action.
 I was going to say that's awfully overt, and it seems to me the Bush administration would be having cats and dogs.
 
 [00:48:25] Charles R. Smith:  
-Well, you would think, and the reality is, it's dead silence at Foggy Bottom. You won't hear any reaction out of the White House. There have been statements accusing the Iranians of supplying weapons, but when it came to talking about the Chinese, it was well. We're not sure, or we can't make any comment, or no, we're not aware of anything in particular.
+Well, you would think, and the reality is, it's dead silence at Foggy Bottom. You won't hear any reaction out of the White House. There have been statements accusing the Iranians of supplying weapons, but when it came to talking about the Chinese, it was "Well, we're not sure," or "We can't make any comment," or "No, we're not aware of anything in particular."
 
 [00:48:57] Art Bell:  
 Well, we're probably getting ready to face off with the Iranians anyway, so that that would make sense. But I don't think we're prepared to be facing off with the Chinese.
