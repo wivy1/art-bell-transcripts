@@ -2252,7 +2252,7 @@ I think about that a lot. I deal with the government every day. I deal with DARP
 Yep.
 
 [02:00:16] Jim Dilettoso:  
-And there are so many stratas and layers of the government, and when we would diagram those out, we would come to the conclusion that the octopus and the arm and the Council on Foreign Relations and the Trilateral Commission are themselves changing. At the same time, that all agencies of the government now have people who grew up in the '60s Who are in positions of authority?
+And there are so many stratas and layers of the government, and when we would diagram those out, we would come to the conclusion that the octopus and the arm and the Council on Foreign Relations and the Trilateral Commission are themselves changing at the same time that all agencies of the government now have people who grew up in the '60s who are in positions of authority.
 
 [02:00:48] Art Bell:  
 So you were dealing with somebody of a this group was representing some sort of official organization of some kind.

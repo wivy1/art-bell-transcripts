@@ -629,7 +629,7 @@ My God.
 Just like that.
 
 [00:41:50] Art Bell:  
-Your wife was dead.
+Your wife was dead?
 
 [00:41:52] Joel Martin:  
 She was killed that night, hit by a car.

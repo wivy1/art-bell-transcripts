@@ -2408,7 +2408,7 @@ What does it look like?
 It's kind of I wouldn't say a triangle. It's well, it's kind of like a triangle, but every corner, the three edges are rounded, and there's three big bulges below it on each corner, and a bunch of little bulges in between each corner, and that's the best way I have to describe it.
 
 [02:19:51] Art Bell:  
-How many people do you think have knowledge? Guards and scientists and others that you've seen have knowledge of the existence of this craft, where it is.
+How many people do you think have knowledge - guards and scientists and others that you've seen - have knowledge of the existence of this craft, where it is?
 
 [02:20:02] Caller 1 (John Doe):  
 I would say, like I said, I've been on this project for quite a while, and I would say that on any given day, I'll probably see two or three hundred people. My God, and I would say that there's probably at least a few thousand that know of its existence that I have seen personally.

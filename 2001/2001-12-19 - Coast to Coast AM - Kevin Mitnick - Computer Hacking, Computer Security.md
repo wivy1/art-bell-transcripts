@@ -1061,7 +1061,7 @@ Yeah.
 he- they- he was in trouble himself. And when they executed a search warrant, they seized the manuals which he needed to access the system to essentially conduct intercepts or wiretaps from a remote location, and what the FBI ended up doing was actually giving him the manuals back when he was working for their interest. So this informant was actually using SAS to monitor people and collect the information to pass to the FBI.
 
 [01:27:20] Art Bell:  
-And the FBI knew that.
+And the FBI knew that?
 
 [01:27:22] Kevin Mitnick:  
 Well, I guess what do they call plausible deniability? Of course they knew about it, but they don't know how the informant's getting the information. That's really you know kind of what they call turning a blind eye. So imagine just by having access to a computer and having a phone line that you can dial up into you know to the voice. Into the voice, you know, you have to have two phone lines. One is to actually dial into the computer system itself, and one is to actually monitor the conversation. So you have to be able to dial into the voice path, if you will.

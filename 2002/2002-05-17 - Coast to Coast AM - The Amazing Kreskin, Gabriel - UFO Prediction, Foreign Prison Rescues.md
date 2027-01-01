@@ -2180,7 +2180,7 @@ Yeah,
 Same thing.
 
 [01:41:51] Art Bell:  
-You were paid by the rebel to eliminate his own men.
+You were paid by the rebel to eliminate his own men?
 
 [01:41:56] Gabriel:  
 I was paid by the businessmen who are under attack from the threat of those rebels.

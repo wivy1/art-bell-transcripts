@@ -1213,7 +1213,7 @@ So, well, I don't want to name, but I mean, how did you finally find somebody?
 I did my research and read some books, and I finally found somebody by contacting the Huggins Institute in Colorado Springs, and they have a list of dentists that do not put mercury fillings in people's mouths.
 
 [01:36:16] Art Bell:  
-All right, and you sought to have these removed because you thought they were the causative agent of your allergies.
+All right, and you sought to have these removed because you thought they were the causative agent of your allergies?
 
 [01:36:21] Caller 8 (Ron):  
 Well, not necessarily that they were the cause of my allergies, but also had suffered from depression for a lot of years, and so I felt it was worth the try, and it was worth spending the money.
