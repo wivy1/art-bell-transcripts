@@ -2148,7 +2148,19 @@ Well, that's too late. It's done. They already did it.
 Yeah, no, I'm saying yeah. So if you stand strong and proud on that principle, justice should be served. Then aren't you suggesting that certain Republicans who fund Ariel Sharon would be convictable on accessories to first degree murders repeatedly? Police officers like these, they go after police officers. I mean, that's pretty evil. No, how do you defend that?
 
 [01:26:49] Caller 16 (Bill):  
-Yeah, you know what, you're right. There are some bad things that happened all over the world in the last 20, 30 years. So we shouldn't defend ourselves. We should just we shouldn't stand up for ourselves. We should just let them come. Actually, you know what we should do is we just we should send a shipment of lollipops to all of them and say, hey, we're not that bad. Here's some lollipops. Maybe you won't terrorize us anymore. Well, if you believe, I'm just really surprised that no one wants to do anything.
+Yeah, you know what, you're right. There are some bad things that happened all over the world in the last-
+
+[01:26:55] Caller 17 (John):  
+Today, man!
+
+[01:26:55] Caller 16 (Bill):  
+20, 30 years. So we shouldn't defend ourselves. We should just we shouldn't stand up for ourselves. We should just let them come. Actually, you know what we should do is we just we should send a shipment of lollipops to all of them and say, hey, we're not that bad. Here's some lollipops. Maybe you won't terrorize us anymore.
+
+[01:27:13] Caller 17 (John):  
+Well, if you believe in justice-
+
+[01:27:13] Caller 16 (Bill):  
+I'm just really surprised that no one wants to do anything.
 
 [01:27:15] Caller 17 (John):  
 So, do you if you believe in justice and you're not lying to yourself, you would say that giving Ariel Sharon money to murder innocent civilians would be wrong, unless you can defend it. You can't, and that's what I'm saying. That's clearly a crime of-
@@ -3425,7 +3437,13 @@ Okay, so to sit there and hold out this you know friendship ring and say, "Well,
 How do you know he's never tried?
 
 [02:09:48] Caller 25 (Brad):  
-Oh please, people have had peace talks left and right. North and South Korea-they've been talking peace for 20 years, and they're still at each other's throats. Yeah, don't you get it? It's beyond that. You have to take a stand against these guys, and do your best to keep them out of the country and to fight them where they live.
+Oh please, people have had peace talks left and right. North and South Korea-they've been talking peace for 20 years, and they're still at each other's throats.
+
+[02:09:57] Caller 24 (Tim):  
+Yeah, well, they had their fingers crossed behind their back.
+
+[02:09:57] Caller 25 (Brad):  
+Don't you get it? It's beyond that. You have to take a stand against these guys, and do your best to keep them out of the country and to fight them where they live.
 
 [02:10:06] Caller 24 (Tim):  
 And that will do what?

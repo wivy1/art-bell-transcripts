@@ -1037,16 +1037,16 @@ About everything you've been conning everybody else about.
 This is really an insult.
 
 [01:06:35] Caller 1 (Richard Motzer):  
-Let's drop all this and let's get the investigation going on the real thing because it has been going on.
+Let's drop all this and let's get the investigation going on the real thing because it's gonna happen.
 
-[01:06:41] Jim Dilettoso:  
-This is really unbelievable that this position is being taken on the
+[01:06:40] Jim Dilettoso:  
+It has been going on. This is really unbelievable that this position is being taken on the
 
 [01:06:46] Caller 1 (Richard Motzer):  
-The truth hurts sometimes.
+The truth hurts sometimes. There is-
 
-[01:06:48] Jim Dilettoso:  
-There is the truth of what you're saying.
+[01:06:49] Jim Dilettoso:  
+The truth of what you're saying?
 
 [01:06:51] Caller 1 (Richard Motzer):  
 The truth of evidence.

@@ -416,13 +416,19 @@ He does. It's true. Yes,
 Absolutely. And it's a shame that these people in Oklahoma had to be killed. But no matter how many people that he killed in Oklahoma, it's nothing worse than what the government did to those people in Waco.
 
 [00:27:30] Art Bell:  
-I keep hearing that again and again, as though one justifies the other. It doesn't justify it. Why do we still have to live in this? Then why do you say it? Either one of you.
+I keep hearing that again and again, as though one justifies the other.
+
+[00:27:34] Caller 4:  
+It doesn't justify it. We still have to look at this whole thing.
+
+[00:27:36] Art Bell:  
+Then why do you say it? Either one of you.
 
 [00:27:38] Douglas Palaschak:  
 They're just saying the law. Equity delights in justice and not in halves.
 
 [00:27:43] Caller 4:  
-Because the people in Oklahoma, number one, they cannot-they can't prosecute the federal government. The people-the people are on repossession; they can't even be touched. Those people cannot be prosecuted by a state government because they are federal employees. The same thing with the people up in North Dakota with Weaver; those people can't be touched because they're federal employees. Well, correct?
+Because the people in Oklahoma, number one, they cannot-they can't prosecute the federal government. The people-the people are unreproachable; they can't even be touched. Those people cannot be prosecuted by a state government because they are federal employees. The same thing with the people up in North Dakota with Weaver; those people can't be touched because they're federal employees. Well, correct?
 
 [00:28:06] Art Bell:  
 Actually, you're not correct.
@@ -663,7 +669,7 @@ Now, now it's okay to kill by association. Is that, is that what you're saying, 
 I believe that's what they did in Waco. The children certainly didn't order those weapons.
 
 [00:39:36] Caller 8 (Shelley):  
-That's true, but you said that these were the children of the ATF agents, also. Well, a lot of them were secretaries. You know, a lot of I knew people that worked around there. This this upset families. It upset all of Oklahoma, Waco. It was a terrible, terrible tragedy. I prayed for the families.
+That's true, but you said that these were the children of the ATF agents, also. Well, a lot of them were secretaries. You know, a lot of I knew people that worked around there. This this upset families. It upset all of Oklahoma. Waco, it was a terrible, terrible tragedy. I prayed for the families.
 
 [00:39:53] Art Bell:  
 All right, Douglas. So what do you say? Thank you, dear, for calling.

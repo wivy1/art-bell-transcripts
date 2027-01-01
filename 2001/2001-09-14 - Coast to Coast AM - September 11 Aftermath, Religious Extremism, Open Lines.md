@@ -1269,13 +1269,13 @@ Yeah, that's. I think a lot of police officers want to be on you know in the sit
 Well, that's odd. Maybe there's a public service kind of reason why they don't want it. You know, I mean, maybe there is. Maybe they figure with as much force as they've already lost in terms of firefighters and law enforcement, they can't afford to lose anymore right now. I don't know. I'm just guessing in the wild here. I wouldn't have any idea, but that's the only kind of reason that I could imagine.
 
 [01:16:02] Caller 19 (Joe):  
-Yeah, maybe that's the case. I know they have a lot of volunteers from other fire departments, other police departments, and you know, we're grateful for that. But you know, these are our guys that are buried under there, and you know, a lot of us.
+Yeah, maybe that's the case. I know they have a lot of volunteers from other fire departments, other police departments, and you know, we're grateful for that. But you know, these are our guys that are buried under there, and you know, a lot of us
 
 [01:16:17] Art Bell:  
 Oh no, I hear you.
 
 [01:16:18] Caller 19 (Joe):  
-I even have don't have the opportunity to help in the effort. I mean, there's hundreds and hundreds of New York City cops that are standing around. I mean, basically doing nothing. They have us on like security posts in the middle of nowhere.
+don't even have - don't have the opportunity to help in the effort. I mean, there's hundreds and hundreds of New York City cops that are standing around. I mean, basically doing nothing. They have us on like security posts in the middle of nowhere, on corners.
 
 [01:16:35] Art Bell:  
 Maybe they just absolutely have to have the manpower. But I mean, when it comes down to your off time, I can't imagine any reason other than the one that I threw out there. So let's try and garner some information on this from somebody else and find out why. I mean, I'm all with you. I would like to know why.

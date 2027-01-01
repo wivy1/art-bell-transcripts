@@ -430,7 +430,7 @@ Indeed, this terrorist attack is a tragedy, Art. But if we allow ourselves to be
 I don't know. Do you oppose the death penalty?
 
 [00:29:34] Caller 6:  
-I oppose it. There's a place for that.
+Am I opposed to- There's a place for that. There's a time for that.
 
 [00:29:38] Art Bell:  
 There is a place for the death penalty in your mind.

@@ -1037,7 +1037,7 @@ Because we came across a few things. I mean, I came across firemen that were rel
 People not wanting to go down without their
 
 [01:19:57] Richard Picciotto:  
-Right, you know, for whatever. And I just, you know, I wouldn't allow anyone. Everyone had to go down. You know, don't worry, your company's down. They are. They went down a different stairwell. You know, I was just forcing everyone down. I came across a few Port Authority cops who wanted to go further up. They had one of their officers of their, you know, in the Port Authority, which the World Trade Center. There is a Port Authority building, and they were trying to get one of their directors of the Port Authority up an upper floor. And I told them, "No, you know, this is a fire. I'm in charge here. You're going down. You're taking orders from me. You're leaving."
+Right, you know, for whatever. And I just, you know, I wouldn't allow anyone. Everyone had to go down. You know, don't worry, your company's down. They are. They went down a different stairwell. You know, I was just forcing everyone down. I came across a few Port Authority cops who wanted to go further up. They had one of their officers of their, you know, in the Port Authority, which the World Trade Center there is a Port Authority building, and they were trying to get one of their directors of the Port Authority on an upper floor. And I told them, "No, you know, this is a fire. I'm in charge here. You're going down. You're taking orders from me. You're leaving."
 
 [01:20:36] Art Bell:  
 In your mind at this point, had you made the assumption this building was going to come down?
