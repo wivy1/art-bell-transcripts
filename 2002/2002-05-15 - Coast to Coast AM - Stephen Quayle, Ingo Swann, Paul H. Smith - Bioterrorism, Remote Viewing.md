@@ -92,10 +92,10 @@ Well, first of all, cyanide, incredibly poisonous. I mean, that's the obvious th
 It certainly is.
 
 [00:28:41] Stephen Quayle:  
-The thing is, is that again, what most people don't understand is that the terrorists, you know, I mean, we were told Art that you know hijackings of trucks were a number one priority on the FBI's list. The point that people need to understand is if that gets into the water system, if it gets into a situation where a ventilation system, you know, cyanide basically is going to have to be put into some kind of a medium that they can disperse it. And I think the interesting thing here in dealing with the sodium cyanide story is the fact that it's already, in my opinion, probably been dispersed. When I say not set out into the public,
+The thing is, is that again, what most people don't understand is that the terrorists, you know, I mean, we were told Art that you know hijackings of trucks were a number one priority on the FBI's list. The point that people need to understand is if that gets into the water system, if it gets into a situation where a ventilation system, you know, cyanide basically is going to have to be put into some kind of a medium that they can disperse it. And I think the interesting thing here in dealing with the sodium cyanide story is the fact that it's already, in my opinion, probably been dispersed. When I say not set out into the public yet, but-
 
 [00:29:18] Art Bell:  
-What about food, Stephen?
+Well, what about food, Stephen?
 
 [00:29:20] Stephen Quayle:  
 Oh, absolutely. And let's talk about that because the most vulnerable area in the United States for a biological terrorist attack or an agricultural terrorist attack is the very food, the production capabilities. For instance, dairies, every place that food is handled, even supermarkets, Art, one guy with his death wish, you know, can basically go through and infect a whole supermarket. And if the stories in the press are openly saying, look, we've got a real problem here with the vulnerability of our food chain to terrorism, that was a big story last week, a really big story.
@@ -149,7 +149,13 @@ I view it that way.
 Yeah, and the thing that I think people need to recognize is is that you know each one of us can do the best we can with our health. Our body's a fantastic thing, you know.
 
 [00:33:52] Art Bell:  
-Understanding all of that, but Stephen, you still have to live your life every day. You come into contact with people. You walk around. You get in sandstorms, whatever it is, you know that you encounter. But you aren't warned. And so, if something is let loose, Stephen, there's not going to be really any defense.
+Understanding all of that, but Stephen, you still have to live your life every day. You come into contact with people. You walk around. You get in sandstorms, whatever it is, you know that you encounter.
+
+[00:34:02] Stephen Quayle:  
+Right. Oh, I understand that. But, you know, Art, what it-
+
+[00:34:04] Art Bell:  
+And so, if something is let loose, Stephen, there's not going to be really any defense.
 
 [00:34:13] Stephen Quayle:  
 Well, forgive me, and I would say this.
@@ -305,7 +311,7 @@ Well, the first thing to acknowledge is that it didn't work all the time, and th
 Oh, the drug war was really cranking.
 
 [00:49:27] Paul H. Smith:  
-It really was a lot of money going into it, and someone with a little imagination said, "Well, why don't we get these guys involved and see what they can do?" And in fact, during the trial period, which was basically calendar year 1990, we worked literally hundreds of projects against you know counter narcotics kinds of things. And of the project of the things that we worked that the Coast Guard and the local law enforcement could actually address, you know, we worked on many more things that they had the resources to. They didn't have enough cutters.
+It really was a lot of money going into it, and someone with a little imagination said, "Well, why don't we get these guys involved and see what they can do?" And in fact, during the trial period, which was basically calendar year 1990, we worked literally hundreds of projects against you know counter narcotics kinds of things. And of the project of the things that we worked that the Coast Guard and the local law enforcement could actually address, you know, we worked on many more things that they had the resources to send to. They didn't have enough cutters. They didn't have, et cetera, you know.
 
 [00:50:02] Art Bell:  
 Can you give me a specific example? I mean, for example, were you in a situation where you were telling them, "Look, there is a boat located approximately at the following coordinates or whatever, that's got a you know a load of cocaine or a plane coming in that's going to land. Here's where we think it's going to." What were you doing exactly?

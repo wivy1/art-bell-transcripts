@@ -338,10 +338,16 @@ And I think what happened was, just at the right time.
 One of them caught.
 
 [00:28:15] Caller 2 (Russ):  
-The peg must have caught in the road in the expansion slot, and it just wham me right out.
+The peg must have caught in the road in the expansion slot, and it just wham me right out of there.
 
 [00:28:19] Art Bell:  
-I got it, and that's what whipped you out of there. Well, a right miracle then is the right word. You're lucky to be alive.
+I got it, and that's what whipped you out of there.
+
+[00:28:21] Caller 2 (Russ):  
+Yeah.
+
+[00:28:21] Art Bell:  
+Well, a right miracle then is the right word. You're lucky to be alive.
 
 [00:28:25] Caller 2 (Russ):  
 I want to thank those truckers for knowing what they're doing because if he put his brakes on, I would have been squashed.
@@ -1342,7 +1348,7 @@ Yeah.
 campaign. Got psi.
 
 [01:29:25] Art Bell:  
-Got psi. GotPsi.
+Got psi. Got P S I.
 
 [01:29:27] Dean Radin:  
 This is hosted by the Boundary Institute, which I co-founded in 2000.

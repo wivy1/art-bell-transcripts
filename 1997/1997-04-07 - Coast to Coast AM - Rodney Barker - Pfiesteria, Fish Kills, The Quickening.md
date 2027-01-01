@@ -191,10 +191,16 @@ It gets airborne,
 And they were breathing it and didn't know it, and it was having those chronic effects on them.
 
 [00:18:27] Art Bell:  
-Of course, they were, I guess, investigating very concentrated. Not
+Of course, they were, I guess, investigating very concentrated, uh-
 
 [00:18:32] Rodney Barker:  
-Really. She was, and she was hit by these strong cultures, but he, over a period of time, he was more dilute cultures, and so there we have two examples where researchers, one exposed to it acutely, and then the other exposed to it over a period of time on more lower levels, both begin to exhibit these kinds of symptoms.
+Not really.
+
+[00:18:33] Art Bell:  
+No?
+
+[00:18:33] Rodney Barker:  
+She was, and she was hit by these strong cultures, but he, over a period of time, he was more dilute cultures, and so there we have two examples where researchers, one exposed to it acutely, and then the other exposed to it over a period of time on more lower levels, both begin to exhibit these kinds of symptoms.
 
 [00:18:54] Art Bell:  
 Ah, my! Now, I've heard a million stories around the country
@@ -290,10 +296,16 @@ Yeah, I know. For the most part, if you cook fish, it neutralizes toxins, but no
 Who knew about this agency-wise, and how long ago?
 
 [00:26:01] Rodney Barker:  
-Yeah, that's important because what the story chronicles, Art, is the discovery process by this very determined and brave young scientist, female scientist, and the struggles and frustrations she has as she tries to bring it to the attention of the environmental and health bureaucracies in North Carolina, who at first resisted her findings, I almost came to feel there's a scientific equation that discovery equals skepticism plus jealousy. I mean, they kept demanding more science, they kept more information. They didn't believe her. They put her off, and then when they finally were just compelled by the sheer amount of evidence to say there was a problem, they funded some money, and it became part of a scandal in terms of where the money went and who got it. And so we have very few answers now that we didn't have three years ago when the legislature there appropriated over $500,000. God,
+Yeah, that's important because what the story chronicles, Art, is the discovery process by this very determined and brave young scientist, female scientist, and the struggles and frustrations she has as she tries to bring it to the attention of the environmental and health bureaucracies in North Carolina, who at first resisted her findings, I almost came to feel there's a scientific equation that discovery equals skepticism plus jealousy. I mean, they kept demanding more science, they kept more information. They didn't believe her. They put her off, and then when they finally were just compelled by the sheer amount of evidence to say there was a problem, they funded some money, and it became part of a scandal in terms of where the money went and who got it. And so we have very few answers now that we didn't have three years ago when the legislature there appropriated over $500,000.
 
 [00:26:57] Art Bell:  
-We're idiots. We're such idiots. We are literally destroying our world, and we are protecting that destruction politically because of money.
+God, we're idiots.
+
+[00:26:58] Rodney Barker:  
+I know.
+
+[00:26:58] Art Bell:  
+We're such idiots. We are literally destroying our world, and we are protecting that destruction politically because of money.
 
 [00:27:09] Rodney Barker:  
 I think there's two things here. I think that our agencies, our health agencies, are crisis-driven. They wait until there is a clear health problem. People are actually just rolling over and dying before they'll respond. Sometimes I think
@@ -389,7 +401,19 @@ Is there any way to make a determination about the speed of the spread of this?
 I think we're gonna. It's gonna. You mean in North Carolina, up and down the coast, around the country?
 
 [00:32:40] Art Bell:  
-Well, or how it might spread, if it will spread, if it is spreading?
+Well, or, or how it might spread,
+
+[00:32:42] Rodney Barker:  
+Yeah.
+
+[00:32:42] Art Bell:  
+If it will spread,
+
+[00:32:43] Rodney Barker:  
+Yeah.
+
+[00:32:43] Art Bell:  
+If it is spreading?
 
 [00:32:44] Rodney Barker:  
 Well, let me say that we scientists have told us for quite some time that we can expect our coastal waters to be the breeding zones for these new and emerging harmful organisms if we continue to put population and pollution pressures on them, and if you look at our population migrations, are used to be from rural to urban. Now it's our coastal states that are increasing in population the most.

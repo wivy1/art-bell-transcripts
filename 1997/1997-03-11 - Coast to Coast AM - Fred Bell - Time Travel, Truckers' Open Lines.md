@@ -1120,13 +1120,13 @@ Yeah, he's my great uncle. I've got a picture of him hanging on the wall from my
 You're the Bell of Taco Bell?
 
 [01:00:03] Fred Bell:  
-No, my friend is Glenn. Glenn Bell. He's another. He's one of my cousins.
+No, my friend is Glenn. Glenn Bell. He's another. He's one of my cousins. Yeah.
 
 [01:00:07] Art Bell:  
-Yeah, friend of yours. Yeah,
+A friend of yours?
 
 [01:00:09] Fred Bell:  
-Cousin. I was. He has a big ranch down there in San Diego. He grows fruit and gives it away. You know, vegetables. He gives it away to charity. He's quite a humanitarian. He's retired, of course, with Taco Bell money. But you know, we're not a crazy family. Well, you're a Bell. You should know. Look at you.
+Yeah. Cousin. I was. He has a big ranch down there in San Diego. He grows fruit and gives it away. You know, vegetables. He gives it away to charity. He's quite a humanitarian. He's retired, of course, with Taco Bell money. But you know, we're not a crazy family. Well, you're a Bell. You should know. Look at you.
 
 [01:00:26] Art Bell:  
 Yeah, but I don't think we're related.
@@ -3994,7 +3994,13 @@ Oh, I know.
 And I always wanted to travel. Didn't want to join the military, so I drive a truck.
 
 [02:53:58] Art Bell:  
-Well, be all you can be, sir. Thank you. Yeah, you'll travel. I might have done that. I, I really, really, really have always enjoyed cross-country driving, particularly at night. I like night driving. Frankly, I think I've always thought night driving safer. I know that may sound crazy, and a lot of people don't like to drive at night, but I think it's safer. West of the Rockies, you're on the air.
+Well, be all you can be, sir.
+
+[02:54:02] Caller 44:  
+Bye-bye.
+
+[02:54:02] Art Bell:  
+Thank you. Yeah, you'll travel. I might have done that. I, I really, really, really have always enjoyed cross-country driving, particularly at night. I like night driving. Frankly, I think I've always thought night driving safer. I know that may sound crazy, and a lot of people don't like to drive at night, but I think it's safer. West of the Rockies, you're on the air.
 
 [02:54:27] Caller 45 (Benson):  
 Hi. I do. My name's Benson. I am calling from Tucson, Arizona. Are you still taking truckers' calls?
@@ -4983,7 +4989,7 @@ Not yet. Not yet. We are all awaiting the first delivery of the machines and peo
 Well, I know it's been since January, and I thought maybe a physicist at one of the colleges had took a thorough analysis and done a lot of diagnostic tests to see if this thing is really up to what he claims it is. And I got a suggestion. How about Mister Bell and Steve Gibbs being on the show together and comparing notes? What do you think of that idea?
 
 [03:23:22] Art Bell:  
-Well, maybe we'll have a sort of a, and then we could get Madman Marcum, get all our time people.
+Well, maybe we'll have a sort of a, and then we could get Madman Marcum, get all our time people together.
 
 [03:23:30] Caller 60:  
 Yeah, that would be interesting.

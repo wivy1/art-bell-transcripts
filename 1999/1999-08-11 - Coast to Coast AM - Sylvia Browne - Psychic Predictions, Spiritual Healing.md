@@ -347,7 +347,13 @@ A time when our government will revert.
 It'll be like a Greek Senate. Yeah.
 
 [00:33:09] Art Bell:  
-A Greek Senate. How far from that are we? Out of curiosity.
+A Greek Senate.
+
+[00:33:10] Sylvia Browne:  
+Mm-hmm.
+
+[00:33:11] Art Bell:  
+How far from that are we? Out of curiosity.
 
 [00:33:14] Sylvia Browne:  
 We are about, I'd say, at least 20, maybe 25 years from that.
@@ -407,7 +413,13 @@ and on-I mean, today the latest-the fellow was right here in Las Vegas, arrested
 Right.
 
 [00:37:38] Art Bell:  
-who did the shooting in L.A. And it's like almost every day now, lately, something. What's going on? I have no understanding, Sylvia. You know, I look at these killings, these random killings, these mass killings, and I cannot get my head around why anybody would do that. Say they were contemplating suicide. These days, people are taking their family out, then going down to work, killing everybody there, and then blowing-
+who did the shooting in L.A. And it's like almost every day now, lately, something. What's going on? I have no understanding, Sylvia. You know, I look at these killings, these random killings, these mass killings, and I cannot get my head around why anybody would do that. Say they were contemplating suicide. These days, people are taking their family out, then going down to work,
+
+[00:38:04] Sylvia Browne:  
+Mm-hmm.
+
+[00:38:04] Art Bell:  
+killing everybody there, and then blowing-
 
 [00:38:05] Sylvia Browne:  
 Taking everybody else out, and then going out.
@@ -632,7 +644,7 @@ A lot of people are faxing me, asking me to have you comment on the end of the M
 I think it could have been maybe the same as I am, you know, speaking from this point. Maybe they got to 2012 and said, "Hey, that's far enough," or maybe it just all went blank. I've never seen the end come that quick, but like I do believe, and even Christ said, "No man can really predict the end," and I do believe that. That, but it could have been just the fact that maybe they, their prophets or their seers or whoever it might have been, might have just gone blank at that point, instead because at one point they were quoting the Aztec calendar, Mayan calendar, to be 2002.
 
 [00:58:50] Art Bell:  
-Okay, but you said,
+Okay, but you said you-
 
 [00:58:50] Sylvia Browne:  
 And all of a sudden we heard it was 2012.
@@ -1028,7 +1040,13 @@ That's right.
 As far as phylums go, they're way up there.
 
 [01:26:03] Caller 4:  
-Okay. And my other question is, do you think that energy is, let's say, recorded in the environment and played back? Like, for example, seeing apparitions or deja vu. If you could elaborate on deja vu, or
+Okay. And my other question is, do you think that energy is, let's say, recorded in the environment and played back?
+
+[01:26:12] Sylvia Browne:  
+Absolutely.
+
+[01:26:13] Caller 4:  
+Like, for example, seeing apparitions or deja vu. If you could elaborate on deja vu, or
 
 [01:26:17] Sylvia Browne:  
 Yeah, well, everything in life contains energy, and I think that's what we feel. You know, take anybody in the listening audience, and I know that you can go into a house and you look at the outside and you think it's beautiful, and all of a sudden you go inside and you say, I don't know what it is, but I don't like it.

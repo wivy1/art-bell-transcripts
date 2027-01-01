@@ -760,7 +760,7 @@ Yes, absolutely, and he may not be the most radical person in today's Russia. Th
 And he, so so. In other words, it could be somebody even worse than Lebed.
 
 [00:51:53] Paul Stonehill:  
-Yes, by no means he is not the worst one. I.
+Yes. He is- by no means he is not the worst one. I, I-
 
 [00:51:56] Art Bell:  
 Oh, you know what? I don't think I meant Lebed. He's not the one that wants Alaska back.
@@ -1164,7 +1164,7 @@ To your book, and one more time, the name of the book, please.
 The Soviet UFO Files: Paranormal Encounters Behind the Iron Curtain
 
 [01:39:43] Art Bell:  
-By Paul Stonehill. All right. All right. Somebody writes, going back for a moment to Tunguska. Somebody asks about Tunguska. Ask Paul if he's aware of a report that gallium arsenide fragments were found in some of the trees at Tunguska. Of course, now is used for light-emitting diodes. But they found some gallium arsenide in the trees at Tunguska. Had you heard that?
+By Paul Stonehill. All right. Somebody writes, going back for a moment to Tunguska. Somebody asks about Tunguska. Ask Paul if he's aware of a report that gallium arsenide fragments were found in some of the trees at Tunguska. Of course, now is used for light-emitting diodes. But they found some gallium arsenide in the trees at Tunguska. Had you heard that?
 
 [01:40:15] Paul Stonehill:  
 I've heard about that. I also heard that they found so much, so many strange things back in the early 1920s that Stalin had to send an expedition, actually Beria. Like I said, secret expedition to bring back results. They knew it was a nuclear explosion. They actually thought it was a thermonuclear explosion, and they wanted to know the difference. And they sent a specialized team. This is fascinating stuff. I just got it from Russia, and I wish we knew more. But again, we don't know what happened to the files. You need to understand. We talked about something in the beginning, but today in Russia, people are scared to even talk about this such information. Going back to naval research, I asked you know Russian researchers through their website. I asked them if you know if anybody knows what had happened to the Soviet, to the files of the Soviet Navy, UFO research.
@@ -2525,13 +2525,13 @@ Well, then you're not a mainstream Christian.
 Well, okay.
 
 [03:05:15] Art Bell:  
-I'm sorry,
+I'm sorry, but-
 
 [03:05:16] Caller 18:  
-But okay, that's fine. I'll take that label. That's fine. Okay, all right.
+Okay, that's fine. I'll take that label. That's fine. But-
 
 [03:05:19] Art Bell:  
-As long as you accept that, then your view is fine. I mean,
+Okay, all right. As long as you accept that, then your view is fine. I mean,
 
 [03:05:22] Caller 18:  
 The thing that I wonder, you know, we have brothers and sisters. Why can't he? I know that our Bible teaches that there's one and only. But what if we went to another planet and we found a Bible there that had the Adam and Eve story that was similar?

@@ -113,7 +113,13 @@ This is about maybe about six months ago.
 Have you noticed any physiological changes occurring in you? I mean, has one arm begun to shrink a little bit, or
 
 [00:29:18] Caller 1 (Jay):  
-No, no, nothing to that effect. No, but I thought it was weird, and I thought that you know, since there's a lot of truck drivers that are out there, I'm sure that there are some military loads.
+No, no, nothing to that effect.
+
+[00:29:20] Art Bell:  
+No, huh?
+
+[00:29:20] Caller 1 (Jay):  
+But I thought it was weird, and I thought that you know, since there's a lot of truck drivers that are out there, I'm sure that there are some military loads that, you know-
 
 [00:29:28] Art Bell:  
 Others, yeah, well, probably others that have run in. All right, well, listen, thank you very much. Others may have run into the same thing. Sure, of course, they use regular trucks. There's really a whole hell of a lot more security in just mixing in plain sight, right? I wonder what was in that. What could have been in that? They would have need. Why? What could have been in there that would have required something the size? Well, maybe just hiding it in plain sight. Maybe that was it. Anyway, keep checking the mirror. East of the Rockies, you're on the air. Hello.
@@ -239,7 +245,13 @@ She was one because she took me to the hospital.
 Oh.
 
 [00:34:08] Caller 3 (Mary):  
-She took me way out of her way to the hospital, and you know, kind of like forced me in. This is fine, you know, and I was so scared, terrified. Believe me. Well, I didn't even argue.
+She took me way out of her way to the hospital, and you know, kind of like forced me in. This is fine, you know, and I was so scared, terrified. Believe me.
+
+[00:34:21] Art Bell:  
+Well, that's just a-
+
+[00:34:21] Caller 3 (Mary):  
+that I didn't even argue.
 
 [00:34:22] Art Bell:  
 That's just a good citizen. I don't know if it's an angelic like person, I guess, but it's not an angel, unless she suddenly disappeared or something, but there are still a-you know-it's not talked about very much. But there are still a lot of good people in the world. It's just that you don't hear about them. It's the nature of the media. I admit that. I mean, we read bad stories. That's what makes the media bad-scary, violent stories. That's what makes it, and the good stories don't make it. If somebody's helped across the street or carried to the hospital or whatever it is, that never makes the news. But there is still a lot of it that goes on, and to keep proper perspective as you listen to the news, you've got to know that, and you've got to fit that into the equation of what you're hearing. As you get more and more depressed about the stalking and the killing and the death and the rest of what comes on the news most of the time-you just got to remember the good news doesn't get there, and it's for a good reason. Because it's the norm, and we report on abnormal things. First-time caller line, you're on the air.
@@ -341,13 +353,25 @@ Yeah, well, I also run a crematory, so it's kind of a twist of occupations. I al
 You run a crematorium?
 
 [00:40:43] Caller 5 (Steve):  
-Yes, they do. Yes, they do.
+Yes, I do. Yes, I do.
 
 [00:40:45] Art Bell:  
-Man, I've never- Well, okay.
+Man, I've never-
+
+[00:40:47] Caller 5 (Steve):  
+Yeah.
+
+[00:40:47] Art Bell:  
+Well, okay.
 
 [00:40:48] Caller 5 (Steve):  
-That's definitely a twist of occupations from delivering papers to delivering bodies.
+That's definitely a twist of occupations from
+
+[00:40:52] Art Bell:  
+Yeah. Yeah.
+
+[00:40:52] Caller 5 (Steve):  
+delivering papers to delivering bodies.
 
 [00:40:54] Art Bell:  
 I guess.
@@ -365,7 +389,7 @@ Well, I also delivered caskets.
 Well, that figures.
 
 [00:41:08] Caller 5 (Steve):  
-Yeah, I would do that. We do coroner runs and quite a few other interesting things. I was on my way back from a run one day. Beautiful day, beautiful day. I just happened to hit this one open area. Beautiful blue sky. I looked up and you could see the chemtrails, the contrails. Yeah, we wonder, but you know they were in the set in the shape. And you know how your windshield wipers go back and forth and usually use that little streak. Oh, across your window.
+Yeah, I would do that. We do coroner runs and quite a few other interesting things. I was on my way back from a run one day. Beautiful day, beautiful day. I just happened to hit this one open area. Beautiful blue sky. I looked up and you could see the chemtr- or the contrails. Yeah, we wonder, but you know they were in the set in the shape. And you know how your windshield wipers go back and forth and usually use that little streak. Oh, across your window.
 
 [00:41:37] Art Bell:  
 Yes.
@@ -1130,7 +1154,7 @@ He's done it. His speeches are so overt.
 We never hear them. Oh, you're right. You know that was another important thing you said earlier that they virtually picked only one paragraph out of a couple of hours of what he said. You're absolutely correct about that. We don't have space in the American media for this, but even you know after you go, okay, fine, CNN and the networks don't report on the rest of the speech, so that we might understand where his head is.
 
 [01:40:14] Howard Bloom:  
-Well, what's really disturbing to me-
+Well, what's really disturbing to me is that his speeches-
 
 [01:40:16] Art Bell:  
 But why don't the magazines do it? Why aren't some of the magazines like Newsweek going into the psychology of this man?
@@ -1163,10 +1187,22 @@ Right.
 There is no way in hell I want to have anything to do with these crazies.
 
 [01:43:06] Art Bell:  
-All right. Well, I would think that the first priority of Osama would be to eliminate those infidels that he finds around him at home, wherever home happens. He's made that very obvious. Yes.
+All right. Well, I would think that the first priority of Osama would be to eliminate those infidels that he finds around him
+
+[01:43:19] Howard Bloom:  
+Yeah.
+
+[01:43:19] Art Bell:  
+at home, wherever home happens to be-
+
+[01:43:21] Howard Bloom:  
+He's made that very obvious.
+
+[01:43:22] Art Bell:  
+Yes.
 
 [01:43:22] Howard Bloom:  
-Said exactly that over and over again.
+Yeah, he said exactly that over and over again.
 
 [01:43:24] Art Bell:  
 Yes. So we'd be down the line somewhere compared to those that he would have to fight to say take Pakistan, just as an example.
@@ -1409,7 +1445,7 @@ Yes.
 And then when you need them, bring them out of hiding. You've still got an extra 30 days to go underwater without coming up for air.
 
 [02:05:02] Art Bell:  
-Yeah, I can't dispute that technically what you're suggesting could be done. However, again, it would mean real war. We would know who was behind it. There would be a- Do you doubt there would be a nuclear response?
+Yeah, I can't dispute that technically what you're suggesting could be done. However, again, it would mean real war. We would know who was behind it. There would be a- Do you doubt there would be a nuclear response against Pakistan?
 
 [02:05:20] Howard Bloom:  
 I don't know whether there would be a nuclear response, but it would certainly if we were talking about a nation that worked with the same kind of logic we do, like the Soviet Union. Then we would have deterrent capabilities. But if you're not deterred by losing a quarter of your population, there's no deterrence anymore. Remember, the Islamic community, according to our demographers, is 1.2 billion people. The Islamic community, according to Islamic demographers, is 2 billion people. Losing a quarter of your population would bring the Islamic population down to 1.5 billion people. Now, would anybody sane be willing to allow the deaths of 500 million people? No.
@@ -1574,7 +1610,7 @@ Hi. I sure hope Osama's not listening tonight.
 I do too.
 
 [02:18:53] Caller 6:  
-We don't want to give him any.
+We don't want to give him any extra information.
 
 [02:18:55] Howard Bloom:  
 No, that's a big problem with coming up with these concepts.

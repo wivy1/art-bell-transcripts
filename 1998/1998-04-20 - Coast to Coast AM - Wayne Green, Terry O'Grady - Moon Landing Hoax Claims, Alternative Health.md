@@ -1752,7 +1752,13 @@ Right. So it's not just a matter of the proper number of neural connections and 
 Well, of course, and with the brain, it is. We have not located any place in the brain where memories are stored. What we've located is switchboard that connects into things. Memories seem to be stored in some other medium, and since we carry these memories with us after death, whatever after death is, when you get rid of the concept of time. Is something that computers don't have and can't do.
 
 [01:15:56] Art Bell:  
-All right, makes sense. Maybe, but I'm not. I'm not convinced there will not eventually be a sentience. Because I don't know what consciousness really is. We can say things like self-awareness, but we don't know what adds up to self-awareness, do we?
+All right.
+
+[01:15:56] Wayne Green:  
+Make sense?
+
+[01:15:59] Art Bell:  
+Maybe, but I'm not. I'm not convinced there will not eventually be a sentience. Because I don't know what consciousness really is. We can say things like self-awareness, but we don't know what adds up to self-awareness, do we?
 
 [01:16:19] Wayne Green:  
 We don't really know. We don't know what consciousness is. We have just barely begun to investigate it, and regular, you know, I should say the regular scientists do everything they can to prevent that and not fund it. So and ridicule people that do that. So it's been a very difficult thing for. But as you learn more and more about what is known about consciousness, it is amazing. And of course, I've had experiences myself of telepathy and clairvoyance, and enough to convince me so that no skeptic can ever, you know, turn my belief in that. You know, when I had a problem with my first wife who wanted to commit suicide, my mother called up and said, "What's wrong? I know something's terribly wrong."
@@ -1794,7 +1800,13 @@ Oh yeah,
 It comes out transformed, transformed. And at any rate, Wayne, I want to expose you to the audience. Who knows what kind of questions we're going to get? It could range.
 
 [01:20:04] Wayne Green:  
-Can I get an address in there so the people can find out about all these books that I've been?
+Can I get an address in there so
+
+[01:20:06] Art Bell:  
+Oh, yes, yes, of course you can.
+
+[01:20:06] Wayne Green:  
+the people can find out about all these books that I've been?
 
 [01:20:09] Art Bell:  
 You have a list of books that you're absolutely crazy if you don't read, right?
@@ -2538,10 +2550,10 @@ So you agree?
 Oh yeah.
 
 [01:46:17] Caller 4 (Russ):  
-Well, all right, all right.
+Well, I guess that's all I need to say.
 
 [01:46:18] Art Bell:  
-Well, I didn't say I agreed, Wayne. Then what did people see who stood down at Cape Canaveral then and watched the Saturn V's lift off? What did they see?
+All right, all right. Well, I didn't say I agreed. Wayne, then what did people see who stood down at Cape Canaveral then and watched the Saturn V's lift off? What did they see?
 
 [01:46:34] Wayne Green:  
 They saw it going into low Earth orbit, and without the astronauts in it.

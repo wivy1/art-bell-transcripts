@@ -713,10 +713,10 @@ I wish there was some way that you could have him once a month. He fills a need 
 Well, I've had him on I think about four or five times. So
 
 [00:33:32] Caller 9:  
-I'd like to have him come on some night and talk about the ancient languages and what they call the apocalypse or the revelation, because there's some people say that that's going to happen, and others say that it was written for the time of the early Christians. And
+I'd like to have him come on some night and talk about the ancient languages and what they call the apocalypse or the revelation, because there's some people say that that's going to happen, and others say that it was written for the time of the early Christians. And that-
 
 [00:33:51] Art Bell:  
-Which group are you in?
+And which group are you in?
 
 [00:33:54] Caller 9:  
 I'm kind of in between.
@@ -725,10 +725,10 @@ I'm kind of in between.
 Now, how can you be in between on that?
 
 [00:34:00] Caller 9:  
-Okay.
+Okay. Well, let's-
 
 [00:34:00] Art Bell:  
-Either we're going to have an apocalypse or we're not.
+I mean, either we're going to have an apocalypse or we're not.
 
 [00:34:02] Caller 9:  
 Well, let's put it this way: some of it does point toward Nero and that era.
@@ -1154,7 +1154,13 @@ Yeah, I got a bunch of guys listening to you, talk about you all the time. Just 
 Are you? You're not at sea, are you?
 
 [00:57:38] Caller 15 (John):  
-Oh no. No. No, we're in the shipyard up here.
+Oh no.
+
+[00:57:39] Art Bell:  
+No.
+
+[00:57:39] Caller 15 (John):  
+No, we're in the shipyard up here.
 
 [00:57:40] Art Bell:  
 I see. Would you rather be in the shipyard or at sea?
@@ -3213,7 +3219,13 @@ Thank you.
 [02:02:29] Caller 42:  
 And I think I'm going to give up reading Stephen King's novels because some of the strangest things are talked about on your program. You mentioned a little while ago about what if the bombs that were on this truck had been really loaded and they were going someplace and they only thought they were unloaded or something like that. That actually happened one time during the war.
 
-I worked at the naval ammunition depot, and there was four of us on the night shift, and all of a sudden there was brass all over the place, and they, their faces were gray, and they were running around and looking at each other, scared, and I thought, gee, what's going on, you know? But we didn't dare ask because it was such a, it was a naval ammunition depot, and you know, you didn't ask anything about anything. Right. You kept your mouth shut, and so finally, it turned out that two trains had left someplace in the east, and one was going into Nevada for breakdown and overhaul, and the other was going to the South Pacific, and they were loading the-
+I worked at the naval ammunition depot, and there was four of us on the night shift, and all of a sudden there was brass all over the place, and they, their faces were gray, and they were running around and looking at each other, scared, and I thought, gee, what's going on, you know? But we didn't dare ask because it was such a, it was a naval ammunition depot, and you know, you didn't ask anything about anything.
+
+[02:03:24] Art Bell:  
+Right.
+
+[02:03:24] Caller 42:  
+You kept your mouth shut, and so finally, it turned out that two trains had left someplace in the east, and one was going into Nevada for breakdown and overhaul, and the other was going to the South Pacific, and they were loading the-
 
 [02:03:40] Art Bell:  
 Well, excuse me. How does a train go to the South Pacific?
@@ -3499,13 +3511,13 @@ No, the.
 Illuminati.
 
 [02:12:37] Caller 44 (Greg):  
-The Masons,
+The Masons. Freemasons.
 
 [02:12:38] Art Bell:  
-Freemasons. Masons, of course.
+Masons, of course. The Masons.
 
 [02:12:39] Caller 44 (Greg):  
-The Masons. Edgar Mitchell is on list. He's one of the Freemasons.
+He is. Edgar Mitchell is on list. He's one of the Freemasons.
 
 [02:12:43] Art Bell:  
 Edgar is.

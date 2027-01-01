@@ -205,7 +205,7 @@ Oh my!
 [00:22:56] Lindsey Williams:  
 I was sitting in the studio of KFYI this morning. We were halfway through the program with Barry Young. His producer walked in, handed him a piece of paper. He looked across from the microphone at me with rather a stare in his eyes as he said, "Lindsey, it's just been announced over our newsline here at KFYI that it has spread to an additional area in Zaire."
 
-Now, there was only one city as of yesterday, Kikwit. There was 100 people, they said, were dead. Then this morning, look at the progression: 170 people. So they said on Good Morning America, Morning Dean said this morning, 170 people. Now the progression and the rapidity of the multiplication of this thing, and then mid morning this morning, between 11 and 12 o'clock, this off of the newsline saying it had spread to another town. Now just this afternoon, late this afternoon, evening, public television Minneapolis says 6 million are quarantined. I would say this is a rapid spread.
+Now, there was only one city as of yesterday, Kikwit. There was 100 people, they said, were dead. Then this morning, look at the progression: 170 people. So they said on Good Morning America, Morton Dean said this morning, 170 people. Now the progression and the rapidity of the multiplication of this thing, and then mid morning this morning, between 11 and 12 o'clock, this off of the newsline saying it had spread to another town. Now just this afternoon, late this afternoon, evening, public television Minneapolis says 6 million are quarantined. I would say this is a rapid spread.
 
 [00:24:01] Art Bell:  
 All right, let's for the sake of- Lindsey, I'm, I'm, you know, you're pretty far out there with this airborne stuff, and I'm gonna- so I'm gonna walk the cautious route here. But you're scaring me a little because of this additional quarantine. If they really quarantine 6 million people, then there might be that problem. From a public health point of view, if you were in charge and the mission was stop this outbreak, what would you do?
@@ -608,7 +608,7 @@ That's what they said in today's USA Today.
 Now, that I don't really quite get that. Does that mean that, that of ten people, of ten people that get this disease, nine die, but one actually recovers from Ebola?
 
 [00:59:27] Lindsey Williams:  
-That is correct. And not only that, but that's the way it was with the Black Plague.
+That is correct. And not only that, but that's the way it was with the Black Plague in the 1800s.
 
 [00:59:31] Art Bell:  
 But I've never - but I have never seen anybody who had Ebola and recovered. And if there was such a person, they'd be really valuable. In other words, you would think the CDC would have them strapped down somewhere, taking their blood, and saying, "Now, how did this person live through this?" I mean, we're talking about a disease that literally explodes the cells, disintegrates internal organs, and so if you get it, how in the world can you not die from it? I wonder about their 90% figure.
@@ -994,7 +994,7 @@ It is vectored by aerosols. Vectors.
 Well, okay, that, that seems to me, though- Thank you for the vector by aerosols. I'm not sure that I'm able to discern the difference.
 
 [01:41:02] Lindsey Williams:  
-I think the best- this visual illustration of this, and I agree with the caller, is just a matter of terminology here. The best visual illustration of this was in the movie Outbreak, where a person was sitting, I believe, in a movie theater. They coughed, and it actually showed the particle.
+Art, I think the best visual illustration of this, and I agree with the caller, is just a matter of terminology here. The best visual illustration of this was in the movie Outbreak, where a person was sitting, I believe, in a movie theater. They coughed, and it actually showed the particle.
 
 [01:41:22] Art Bell:  
 It did, yes.
@@ -1247,7 +1247,7 @@ Mm-hmm.
 [02:01:10] Lindsey Williams:  
 Is excellent. I wouldn't be without it.
 
-And as far as the, I'm not going to mention a product name, but as far as the name of the substance that you just mentioned, I started taking something to do away with free radicals just recently myself, and there are some excellent products out there right now, and if we can help to give that body something to promote its own immune system with, there's some things in vital chemicals right now that are exciting.
+And as far as the, I'm not going to mention a product name, but as far as the name of the substance that you just mentioned, I started taking something to do away with free radicals just recently myself, and there are some excellent products out there right now, and if we can help to give that body something to promote its own immune system with, there's some things in phytochemicals right now that are exciting.
 
 [02:01:43] Art Bell:  
 You know, but still Ebola, Ebola. Now I heard a discourse, I think it was yesterday on CNN, and they were saying, well, why hasn't there been more study about Ebola? And the answer was, one, it's not that much of a problem, of course, until now. So we have, you know, spent the big bucks like cancer and AIDS and all the rest of it.
@@ -1505,7 +1505,7 @@ Please. Time is so late. This is such a drastic subject. I do not have time for 
 My book, You Can Live, 240 pages. I'd like to give it to you if you purchase the videotape, and the videotape's only $27. Please get it out to as many people as you can. Copy it every way you can. Send it to every person you can, and let's learn the total story of all of these microbial mutations so that we can take some action.
 
 [02:29:12] Art Bell:  
-Well, I'm impressed by that. I haven't run into many people who said I didn't copyright, couldn't copy, and give it to your friends. So that's, that is impressive.
+Well, I'm impressed by that. I haven't run into many people who said, "I didn't copyright. Go ahead and copy and give it to your friends." So that's, that is impressive.
 
 West of the Rockies, you're on the air with Lindsey Williams. Hello. Oh, I didn't push the button. West of the Rockies, you're on the air with Lindsey Williams. Hello.
 

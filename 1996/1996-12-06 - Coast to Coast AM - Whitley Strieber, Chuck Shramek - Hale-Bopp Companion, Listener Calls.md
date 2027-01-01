@@ -92,9 +92,19 @@ Well, great, because I can certainly arrange to have the. I know with that many 
 Okay.
 
 [00:03:46] Art Bell:  
-All right, Chuck. Let's clear something up for the audience too, because all of the publicity surrounding Hale-Bopp since your images, every story that has come out, literally in newspapers from Albuquerque to Phoenix to San Jose to you name it, an Associated Press story, MSNBC did a front page story on it, and so forth and so on. They all try to take it on by referring only to your photograph. The release one picture.
+All right, Chuck. Let's clear something up for the audience too, because all of the publicity surrounding Hale-Bopp since your images, every story that has come out, literally in newspapers from Albuquerque to Phoenix to San Jose to you name it, an Associated Press story, MSNBC did a front page story on it, and so forth and so on. They all try to take it on by referring only to your photograph. The release-
 
-That's the key. The one picture.
+[00:04:16] Chuck Shramek:  
+One picture.
+
+[00:04:17] Art Bell:  
+One-
+
+[00:04:17] Chuck Shramek:  
+That's the key.
+
+[00:04:18] Art Bell:  
+The one picture.
 
 [00:04:19] Chuck Shramek:  
 Right.
@@ -142,7 +152,7 @@ All right.
 Well, and and one thing the JPL says that CCDs are more sensitive to orange and the lower light waves, which is very true because this supposedly was an orange or a red star there, but what they never asked me, and what has never come out, is I shot that through a through two filters, a CCD filter and a green filter, so that star should have been very, very dim.
 
 [00:06:58] Art Bell:  
-And indeed, on re-imaging, it was right.
+And indeed, on re-imaging, it was, right?
 
 [00:07:00] Chuck Shramek:  
 I could hardly find it.
@@ -160,10 +170,10 @@ Have you tried to image it again?
 The comet?
 
 [00:07:33] Whitley Strieber:  
-Yeah. Oddly,
+Yeah.
 
 [00:07:35] Chuck Shramek:  
-That's another odd aspect of my story, Whitley. And I was so driven to get out there night after night after night. I mean, for months I was out there. And it's almost as if my job's over, and I haven't I have not gone back out and imaged the comet. Another factors is that where I live here, the comet window of opportunity was getting shorter and shorter and shorter.
+Oddly, that's another odd aspect of my story, Whitley and Art. I was so driven to get out there night after night after night. I mean, for months I was out there. And it's almost as if my job's over, and I haven't I have not gone back out and imaged the comet. Another factors is that where I live here, the comet window of opportunity was getting shorter and shorter and shorter.
 
 [00:08:00] Whitley Strieber:  
 That's right. I know that.
@@ -637,10 +647,16 @@ Anybody can see. It can't be hidden. And if they end up hiding their head in the
 Okay, Whitley, you were discussing biblical references to comets. That's certainly touching thing. Yeah, just didn't claim that Hale-Bopp is on a 3,000 to 4,000 year elliptical retrograde orbit.
 
 [00:32:11] Whitley Strieber:  
-Right, the same orbit that that the same timeline that Zecharia Sitchin's 12th Planet is on. It's Nibiru.
+Right, the same orbit that that the same timeline that Zecharia Sitchin's 12th Planet is on. It's-
 
-[00:32:19] Caller 4 (Mark):  
-Okay, now let's average that down to 35,000 years for the fun of it, and that would put its last appearance in the time frame of 1500 BC.
+[00:32:18] Caller 4 (Mark):  
+Nibiru. Okay.
+
+[00:32:20] Whitley Strieber:  
+Yeah.
+
+[00:32:20] Caller 4 (Mark):  
+Now let's average that down to 35,000 years for the fun of it, and that would put its last appearance in the time frame of 1500 BC.
 
 [00:32:31] Art Bell:  
 I think you mean 3,500 years.
@@ -712,7 +728,13 @@ Whitley, can you do one more hour, or are you tired?
 I'm. I'm not in the best shape, but I can keep going.
 
 [00:36:01] Art Bell:  
-You can keep going. All right, sure. Good. East of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
+You can keep going. All right.
+
+[00:36:03] Whitley Strieber:  
+Sure.
+
+[00:36:03] Art Bell:  
+Good. East of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [00:36:06] Caller 6 (Craig):  
 Hello, Art. It's great to talk to you and Whitley. My question is: This is Craig from Hickory, Kentucky, by the way.
@@ -838,7 +860,7 @@ Okay, Mr. Strieber, with your experiences of abduction and knowledge of ETs, if 
 It's going to be a very stressful experience, and it will be devised that way because, as I've said earlier, this experience is in its overall structure, it's evolutionary. I think we should be very cautious about the experience, just in general. I always advise that this is how it appears to me, but evolution-remember-to the creatures that are experiencing it-is is a difficulty. Is difficult. It's only afterwards when you look at the results that you think, "Oh, what a wonderful thing has happened!" But while it's happening, it isn't easy. When I saw Independence Day come out last summer, I thought to myself, "It's quite possible that the visitors are getting closer, and that this has something to do with it." The reason being that they come when they come into the individual's life, they come on a tide of fear. The first thing that that happens to you when when when they usually they're in your life when you're a child, and it's wonderful. Then they go away and they come back again when you're an adult, and it's terrible. And you are then in a position of you have to overcome your fear, and you do that not by convincing yourself that they're not dangerous because they won't let you do that. The more you try to convince yourself of that, as it happened to me and many other people, the more dangerous they seem. You have to just surrender to the situation completely. Okay, I think it's going to be tough, but I can guarantee you one thing: we'll get through it. The individual always gets through this thing. You don't. You just don't find people who are destroyed by the contact experience. A few probably, but the great majority of people who have it get through it. It seems impossible, but they do, and they grow from it. Most of them, I think, as a species and as a society, we certainly will.
 
 [00:46:41] Caller 7 (Doug):  
-Do you feel positive about this situation?
+Do you feel positive about this situation if it does happen?
 
 [00:46:46] Whitley Strieber:  
 Overall, yeah, a tough, difficult situation to handle, but one that, in the end, is going to have positive benefits for mankind. That's my feeling. I don't. There's certain things I don't buy into anymore. I used to. I used to really fear the idea that they were going to sort of take us over in some way. But there's no. It. It would have already happened. The problem is, if this is an invasion, they're not using the most valuable tool that they could possess, which would be surprise.
@@ -1015,10 +1037,10 @@ All right.
 All right. The one is obvious, and he can be reached in Ithaca, New York, at Cornell University, where he is a tenured professor of astronomy, Dr. Carl Sagan. He's in the phone book. The second name is less well known, but he's a world-famous science fiction writer and also a PhD in physics and astronomy. His name is Dr. Robert L. Forward. He can be reached at the Hughes Research Laboratories in Malibu, California. He's also in the Los Angeles phone directory. And the third name would be another world-famous science fiction writer and professor of physics, again at the University of California at Irvine, Dr. Gregory Benford. He lives in Laguna Beach and is in the phone book. And actually, I can also obtain the numbers of all of these people, if you would like me to get them for you, I have a phone book at home with their numbers.
 
 [00:56:19] Art Bell:  
-All right, and
+All right.
 
 [00:56:19] Caller 10:  
-I can also put you in contact with, excuse me, with Arthur C. Clarke through Telex. I have his Telex address and probably could find his phone number. Without going into too much detail, I have a lot of contacts in both the scientific world and the science fiction world.
+And I can also put you in contact with, excuse me, with Arthur C. Clarke through Telex. I have his Telex address and probably could find his phone number. Without going into too much detail, I have a lot of contacts in both the scientific world and the science fiction world.
 
 [00:56:36] Art Bell:  
 Believe me, we're happy to pursue any or all of those contacts.
@@ -1027,10 +1049,10 @@ Believe me, we're happy to pursue any or all of those contacts.
 Yeah. Now I am as open-minded as anyone. However, there's a famous saying, and I don't mean this pejoratively to anyone in particular, but it is possible to have a mind that is so open that the brains fall out. I try to maintain a certain amount of skepticism, and I keep coming back to the fact that there may well be something there, but we seem to be jumping to tremendous conclusions on very little evidence. There's nothing wrong with that, as long as you keep firmly in mind that we have very little evidence. All we have is evidence that there is something that is reflecting or emitting light, possibly, apparently in the same region of the sky as this comet.
 
 [00:57:18] Art Bell:  
-Yes. To,
+Yes.
 
 [00:57:19] Caller 10:  
-I mean, actually, postulate that it's coexisting in the same region of space as the comet, and not just apparently. Much less that it's anything other than a natural object. You know, you have to go for the simple explanation before you go for the more complex. That's Occam's razor.
+To, I mean, actually, postulate that it's coexisting in the same region of space as the comet, and not just apparently. Much less that it's anything other than a natural object. You know, you have to go for the simple explanation before you go for the more complex. That's Occam's razor.
 
 [00:57:37] Art Bell:  
 All right. What is- what is the simple explanation?

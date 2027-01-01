@@ -543,7 +543,13 @@ That our bodies dissipate into nothingness,
 Oh, okay.
 
 [01:29:36] Charles Seife:  
-But the information contained in our bodies actually, if we've had children, it's passed on. If we've interacted with the universe, it passes on, perhaps not in an accessible form, but that information is what makes us immortal. That in fact, it kind of changes the study of biology on its head if you look at it this way. Here, it's analogous. You know, in biology, we're taught that you know, an egg is something that's produced by chickens for making more chickens. But you can turn it on its head and think of a chicken as something that is produced by eggs in order to create more eggs. That's kind of the level of twist that we're talking about here. Now, you're taught in school the point of a gene is to be instructions for building an organism. That the organism is important. The instructions are for building organisms, and it's the organism that's the key. If you look at it in another way, an organism is really a vehicle for passing on information. Right. It's the information that's important, and the organism is just the vehicle for it. The organism is almost accidental. It's the genes and the DNA and the information contained in us that's important.
+But the information contained in our bodies actually, if we've had children, it's passed on. If we've interacted with the universe, it passes on, perhaps not in an accessible form, but that information is what makes us immortal. That in fact, it kind of changes the study of biology on its head if you look at it this way. Here, it's analogous. You know, in biology, we're taught that you know, an egg is something that's produced by chickens for making more chickens. But you can turn it on its head and think of a chicken as something that is produced by eggs in order to create more eggs. That's kind of the level of twist that we're talking about here. Now, you're taught in school the point of a gene is to be instructions for building an organism. That the organism is important. The instructions are for building organisms, and it's the organism that's the key. If you look at it in another way, an organism is really a vehicle for passing on information.
+
+[01:30:39] Art Bell:  
+Right.
+
+[01:30:39] Charles Seife:  
+It's the information that's important, and the organism is just the vehicle for it. The organism is almost accidental. It's the genes and the DNA and the information contained in us that's important.
 
 [01:30:52] Art Bell:  
 You, since we've only loosely and perhaps improperly described what consciousness is, we can't really say that it fully ends with physical death. Or do you believe it does?

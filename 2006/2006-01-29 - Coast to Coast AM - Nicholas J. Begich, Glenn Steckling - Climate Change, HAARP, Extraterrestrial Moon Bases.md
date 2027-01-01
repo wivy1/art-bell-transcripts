@@ -98,7 +98,13 @@ Cloud seeding is one thing. We're talking about huge implications.
 You can play games. Now let me push you a little bit and ask you to the best of your recollection, Doctor, how did he describe these risks?
 
 [00:11:53] Nicholas J. Begich:  
-You know, from a- I think the biggest concerns were triggering whatever runaway effects might be triggered in the upper atmosphere and in the ionosphere when you start to accelerate electrons, which is where the big action is, and as the system gets more powerful, you know you're literally coupling it to the magnetic field lines of the Earth in certain applications. Yes, you're really plugging into the dynamo of the planet. So when you start, it's just a high risk area. Now here's where his newest work has gone, and this is again why I think it needs to be out in the open. And he did a paper that was delivered at Penn State's Lehigh campus, and it was on the artificial generation of acoustic and gravitational waves in the atmosphere for weather modification applications is what this paper is about, and it uses from what he has learned in the interim in these interim years is that as much as 1,600 times less energy, perhaps, to create weather effects than what he originally anticipated. So when you start to think about it in those terms, then everyone needs to take a deep breath and a pause and say, "Wait a minute, let's."
+You know, from a- I think the biggest concerns were triggering whatever runaway effects might be triggered in the upper atmosphere and in the ionosphere when you start to accelerate electrons, which is where the big action is, and as the system gets more powerful, you know you're literally coupling it to the magnetic field lines of the Earth in certain applications.
+
+[00:12:18] Art Bell:  
+Yes.
+
+[00:12:18] Nicholas J. Begich:  
+You're really plugging into the dynamo of the planet. So when you start, it's just a high risk area. Now here's where his newest work has gone, and this is again why I think it needs to be out in the open. And he did a paper that was delivered at Penn State's Lehigh campus, and it was on the artificial generation of acoustic and gravitational waves in the atmosphere for weather modification applications is what this paper is about, and it uses from what he has learned in the interim in these interim years is that as much as 1,600 times less energy, perhaps, to create weather effects than what he originally anticipated. So when you start to think about it in those terms, then everyone needs to take a deep breath and a pause and say, "Wait a minute, let's."
 
 [00:13:07] Art Bell:  
 Doctor,
@@ -744,7 +750,13 @@ What, you know, what do people say it could be?
 Well, they don't give you any reasons for that. So and that I think is definitive of this entire subject. If you ask people, if somebody takes a picture of a UFO or takes a has a sighting or whatever, you get often for many years swamp gas, you know, temperature inversion, and so on and so forth. So you get the runaround. And at this particular stage of the game, nobody bothers to even address the situation.
 
 [01:10:17] Art Bell:  
-So you've got a high quality, high definition picture of the moon showing what appears to be something as bright as the sun emanating from it or reflecting from something, and NASA won't say. Well, yeah, this is interesting. I mean, they won't even comment that far.
+So you've got a high quality, high definition picture of the moon showing what appears to be something as bright as the sun emanating from it or reflecting from something,
+
+[01:10:26] Glenn Steckling:  
+Mm-hmm.
+
+[01:10:27] Art Bell:  
+and NASA won't say, "Well, yeah, this is interesting." I mean, they won't even comment that far?
 
 [01:10:34] Glenn Steckling:  
 Well, I believe that you know they are strapped for cash. They're not getting a whole lot of public support. Every time you look at their budget, it continues to be dwindled down, and their technical people and scientists and educators are thrown on the streets and so they're literally when you look at these catalogs, tens of not hundreds of thousands of pictures, this are sitting away in warehouses, and you don't find people going through that because they are too busy trying to maintain their jobs to work current projects. We kind of we don't give them the support they need. We don't give them the finance they need, and we certainly don't promote NASA as a space program, and it would help, of course, if it was inclusive.
@@ -993,7 +1005,7 @@ Many, many scientists believe that the moon very likely may have one of these, a
 It's possible. I can't say whether it would be or not. I mean, it's possible. Since we have no evidence of that, that's the best we can do. It leave it at that until we uncover it. Of course, it'll be difficult to uncover unless we really put together a united front and go back there and actually do something.
 
 [01:27:22] Art Bell:  
-Oh well, I'll see you're onto something. Let me ask you about this. It has been that long since we've been since man has been to the moon. We haven't been back. There are a group of people. John Lear might be one of them. Who believe, Glenn, that we were told not to come back. We were told to discontinue space travel, or we perhaps even were warned to discontinue space travel. And there are those who believe that's absolutely true. Do you?
+Oh well, now see, you're onto something. Let me ask you about this. It has been that long since we've been since man has been to the moon. We haven't been back. There are a group of people. John Lear might be one of them. Who believe, Glenn, that we were told not to come back. We were told to discontinue space travel, or we perhaps even were warned to discontinue space travel. And there are those who believe that's absolutely true. Do you?
 
 [01:28:02] Glenn Steckling:  
 I think the other way. I think that the exposure from space travel and the exposure to the possibilities out in space and the communications and what can be learned from that poses a change, a change to our way of thinking and a change to our way of life. And we are very resistant to that change. In '75, when the space program terminated, it terminated from lack of funds. It terminated from lack of interest, political will, etc., etc. But there's more to it than that's just that. Because when you get exposure, they bring about changes in the environment and in the patterns of how we conduct business on this planet. And I think we are more worried about that than the other way around.
@@ -1077,7 +1089,13 @@ Well, whatever else I think of Jimmy Carter, I think that if there had been free
 Well, and it's once again based upon what exactly is going on at the time. I mean, you know, we have political events, we have governments and wars and all sorts of things that are going on each and every day.
 
 [01:35:07] Art Bell:  
-Yes, we do. Earlier today, I think I saw it on CNN. So some of you probably will have seen this commercial, and that's what it is: is a commercial. It's sort of a proud commercial, and it's a Saudi Arabian conglomerate corporation that owns a big part of a lot of our corporations, you know. And they're proudly saying we own a whole lot of your life. We own part of this corporation, part of that corporation, part of this corporation. It is I forget what the name of it is, something like Kingdom Industries or something like that, and when I saw that, I thought, "Man, talk about shifting fortunes!" You know, they have taken obviously a great deal of their oil money, and they've invested it right back in into the U.S. in into companies in the U.S. mainly. And it was just you know kind of a shocking commercial to see in a lot of ways. So I, you know, I can buy what you're saying about oil, but it seems to me U.S. interests would be not in shifting our fortune in America to the countries that have what's left of the oil. But if we had free energy, it seems to me like we'd break that baby out and begin to use it, figure a way to charge for it. I don't know what they do, but something or another to prevent our fortune from going overseas. Now, so there's that, and then there's this, Glenn. What about? Yeah, we've been to the moon. Maybe we're keeping a big secret, but the Chinese right now, Glenn. Gee, they're getting ready to go to the moon. Absolutely. There's going to be other countries that are going to go to the moon, and well, the Chinese-they've got to just about buy all the oil they get. They get up to the moon and find there's something up there that will give us free energy. I doubt they're going to keep quiet about it.
+Yes, we do. Earlier today, I think I saw it on CNN. So some of you probably will have seen this commercial, and that's what it is: is a commercial. It's sort of a proud commercial, and it's a Saudi Arabian conglomerate corporation that owns a big part of a lot of our corporations, you know. And they're proudly saying we own a whole lot of your life. We own part of this corporation, part of that corporation, part of this corporation. It is I forget what the name of it is, something like Kingdom Industries or something like that, and when I saw that, I thought, "Man, talk about shifting fortunes!" You know, they have taken obviously a great deal of their oil money, and they've invested it right back in into the U.S. in into companies in the U.S. mainly. And it was just you know kind of a shocking commercial to see in a lot of ways. So I, you know, I can buy what you're saying about oil, but it seems to me U.S. interests would be not in shifting our fortune in America to the countries that have what's left of the oil. But if we had free energy, it seems to me like we'd break that baby out and begin to use it, figure a way to charge for it. I don't know what they do, but something or another to prevent our fortune from going overseas. Now, so there's that, and then there's this, Glenn. What about? Yeah, we've been to the moon. Maybe we're keeping a big secret, but the Chinese right now, Glenn. Gee, they're getting ready to go to the moon.
+
+[01:37:04] Glenn Steckling:  
+Absolutely.
+
+[01:37:04] Art Bell:  
+There's going to be other countries that are going to go to the moon, and well, the Chinese-they've got to just about buy all the oil they get. They get up to the moon and find there's something up there that will give us free energy. I doubt they're going to keep quiet about it.
 
 [01:37:21] Glenn Steckling:  
 Well, that's a distinct possibility. The Japanese also are very active, and they allocate a certain percentage of their budget, and they have over the last decade, have set up plans to put up a moon base with honeycomb type of construction and hotels. So there are other countries who are taking the exploration of space quite seriously and believe the benefits of it.
@@ -1245,7 +1263,13 @@ Oh yes,
 Over Rocky Mountain, the area as well in which we produce a lot of the plutonium and things like that, and over NORAD command and what have you, and so we have the very well documented incidents and in the United Kingdom and Britain as well. So, I think that as a wise precaution, of course, we talk about why observe us. I think that's a primary reason right there to keep an eye on exactly what we would do to ourselves and everybody else for the sheer sake of playing who's right and who's wrong.
 
 [01:52:21] Art Bell:  
-Well, you have to wonder how an alien race would react to the knowledge that we have these weapons, and then are beginning to test, enlarge them, and now, of course, what we can do makes Hiroshima look like a, you know, a little firecracker going off. Right. And so you have to wonder: is it your view that if something awful started, they would stop it?
+Well, you have to wonder how an alien race would react to the knowledge that we have these weapons, and then are beginning to test, enlarge them, and now, of course, what we can do makes Hiroshima look like a, you know, a little firecracker going off.
+
+[01:52:39] Glenn Steckling:  
+Right.
+
+[01:52:39] Art Bell:  
+And so you have to wonder: is it your view that if something awful started, they would stop it?
 
 [01:52:51] Glenn Steckling:  
 I have heard that they have intervened on three circumstances in the last 45 years.

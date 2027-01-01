@@ -1427,7 +1427,7 @@ Love the show.
 Thank you.
 
 [02:37:45] Caller 11:  
-Just had a quick question for the guy. I wanted to find out. This is more along the line of physics and you know what our capabilities are and as far as security these days. My question is relative to container inspection and radar. I mean, radiation detection and things along those lines. I wanted to ask, for instance, the way that we're you know having our ships come in these days and brought into the ports with our limited agents to do inspections on those containers and
+Just had a quick question for the guy. I wanted to find out. This is more along the line of physics and you know what our capabilities are and as far as security these days. My question is relative to container inspection and radar. I mean, radiation detection and things along those lines. I wanted to ask, for instance, the way that we're you know having our ships come in these days and brought into the ports with our limited agents to do inspections on those containers and things.
 
 [02:38:15] Art Bell:  
 Yes, sir.
@@ -1454,7 +1454,7 @@ And I was- that was going to be second.
 That is, it would be very, from a physics point of view, it would be very hard to tell whether somebody is shipping in 2 kilograms of plutonium in a lead-lined box using ordinary radiation detectors. On the other hand, a experienced remote viewer who's hired to scan cargo containers could just scan the cargo containers on the dock, and say I'd have a look at that one. That one looks like it has a problem. He may not know that it's a radiation source, but we've done experiments like that where we had said which of 10 filing cabinets contains the simulated bar, or in this case, was a revolver, or which box contains the-
 
 [02:40:09] Art Bell:  
-And with what kind of-
+And with what kind of hit-
 
 [02:40:10] Russell Targ:  
 Missile.
