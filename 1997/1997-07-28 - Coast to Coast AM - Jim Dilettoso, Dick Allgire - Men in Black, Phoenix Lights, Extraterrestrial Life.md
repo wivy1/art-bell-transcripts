@@ -1190,10 +1190,10 @@ You know it.
 Yep.
 
 [01:09:00] Caller 19:  
-I just want to commend you for the talk you did last year with Courtney Brown, Carson Ford.
+I just want to commend you for the talk you did last year with Courtney Brown, Cosmic Voyage.
 
 [01:09:08] Art Bell:  
-That was someone.
+That was something, wasn't it?
 
 [01:09:09] Caller 19:  
 Oh man, it was great. And I was listening to you last week when you had Dannion on the air.

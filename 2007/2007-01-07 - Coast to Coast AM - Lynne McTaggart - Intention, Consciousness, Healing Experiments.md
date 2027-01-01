@@ -397,7 +397,7 @@ Hi. I didn't identify myself the last time, but I'm the lady that had mentioned 
 Oh yes. Oh yes. Okay.
 
 [00:30:27] Caller 6 (Cat Lady):  
-Uh huh. And you had a good program. I thought the fellow was real interesting that you had on that night. What I wanted to discuss with you was, and you can stop me when I shouldn't mention something, but we had a here in Modesto a fellow that had a death experience. This was years ago, and if people would like to read about it, they can go on the computer to "Not Afraid to Die." And his name was Jim Sapulvira.
+Uh huh. And you had a good program. I thought the fellow was real interesting that you had on that night. What I wanted to discuss with you was, and you can stop me when I shouldn't mention something, but we had a here in Modesto a fellow that had a death experience. This was years ago, and if people would like to read about it, they can go on the computer to "Not Afraid to Die." And his name was Jim Sepulveda.
 
 [00:30:57] Art Bell:  
 Mm-hmm.

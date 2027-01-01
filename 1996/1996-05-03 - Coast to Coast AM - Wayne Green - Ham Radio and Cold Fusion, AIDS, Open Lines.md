@@ -2921,7 +2921,7 @@ Yeah, but you...
 Doctor Patterson has been very successful with his nickel coated and then palladium coated on top of that.
 
 [02:05:43] Art Bell:  
-Okay, but, Dwayne, you would solder the wire to the edge of the nickel and then just dip the nickel into the water?
+Okay, but, Wayne, you would solder the wire to the edge of the nickel and then just dip the nickel into the water?
 
 [02:05:50] Wayne Green:  
 That's correct.
