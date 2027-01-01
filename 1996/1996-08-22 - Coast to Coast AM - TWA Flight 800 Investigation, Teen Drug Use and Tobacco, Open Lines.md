@@ -1936,7 +1936,7 @@ Yeah, I work over there in Russia. I got a few points here about things we've ta
 Okay.
 
 [02:20:58] Caller 26 (Bob):  
-Okay. I work over in Nizhny Novgorod, just east of the Ob River. It's about halfway across Russia, and about six months ago, they stopped a truck out there. The police did. It was full of shoulder-fired Stinger missiles from Afghanistan on the way to Moscow.
+Okay. I work over in Nizhnevartovsk, just east of the Ob River. It's about halfway across Russia, and about six months ago, they stopped a truck out there. The police did. It was full of shoulder-fired Stinger missiles from Afghanistan on the way to Moscow.
 
 [02:21:11] Art Bell:  
 I'm not surprised.

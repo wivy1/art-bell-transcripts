@@ -542,7 +542,7 @@ Oh.
 It may be if the dog attacks, particularly when the dog attacks the young children, elderly people, or people who have an unusual gait, such as walking on a cane or they limp badly, or perhaps even locomotion in a wheelchair or even on a bicycle or roller skates.
 
 [00:35:05] Art Bell:  
-Now, is that because the animal somehow instinctually understands you are weaker than others and it's like calling out the herd?
+Now, is that because the animal somehow instinctually understands you are weaker than others and it's like culling out the herd?
 
 [00:35:17] Don Zaidle:  
 Yes, it elicits a predatory response.
@@ -1817,7 +1817,13 @@ And that thing just tore him to shreds in quicker than they could-
 I say in the book-
 
 [01:45:52] Caller 6 (Ben):  
-And all his friends were laughing and everything, and I had about 16 stitches. And I see in the book that a white-tailed doe is capable of a most convincing Lizzie Borden impersonation, giving you a lot more than forty whacks with those axe-edged hooves. And that's only with the front. That's only with the front two. Yeah, exactly. He didn't use horns or nothing. That was just his feet. But I wonder if you ever heard this kind of on a different edge in the sense that there aren't predators, but because we feed them, they get too used to it. But over in San Francisco, I think it was about five years ago, at the zoo, of course, which I don't really like the idea of zoos, and on that same subject, the last caller, the animal trainer, you know, she seems to have some kind of problem with you know what you're saying, and everything sounds like you're just making factual accounts of things that are happening. You know, which is great.
+And all his friends were laughing and everything, and he had about 16 stitches.
+
+[01:45:57] Don Zaidle:  
+I say in the book that a white-tailed doe is capable of a most convincing Lizzie Borden impersonation, giving you a lot more than forty whacks with those axe-edged hooves.
+
+[01:46:05] Caller 6 (Ben):  
+And that's only with the front. That's only with the front two. Yeah, exactly. He didn't use horns or nothing. That was just his feet. But I wonder if you ever heard this kind of on a different edge in the sense that there aren't predators, but because we feed them, they get too used to it. But over in San Francisco, I think it was about five years ago, at the zoo, of course, which I don't really like the idea of zoos, and on that same subject, the last caller, the animal trainer, you know, she seems to have some kind of problem with you know what you're saying, and everything sounds like you're just making factual accounts of things that are happening. You know, which is great.
 
 [01:46:44] Don Zaidle:  
 I don't make this stuff up.
