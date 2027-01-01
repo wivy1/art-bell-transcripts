@@ -1187,7 +1187,7 @@ Now, I've known Zahi a long time. I'm sure Zahi has a temper. We all do. So do I
 Well, when I talked to Doctor Hawass, he said, "You're an interesting man, Mr. Bell, and I hear every word you utter in Egypt."
 
 [01:51:44] Boris Said:  
-Well, I'm sure that I can tell you this about Zahi on a personal note. He got a girl a job working for my company when one of our employees had to go home early, and we were short a production assistant, and he sent a girl for an interview, and she's my wife today.
+Well, I'm sure of that. I can tell you this about Zahi on a personal note. He got a girl a job working for my company when one of our employees had to go home early, and we were short a production assistant, and he sent a girl for an interview, and she's my wife today.
 
 [01:52:05] Art Bell:  
 Oh, so Doctor Hawass introduced you to your wife, then.

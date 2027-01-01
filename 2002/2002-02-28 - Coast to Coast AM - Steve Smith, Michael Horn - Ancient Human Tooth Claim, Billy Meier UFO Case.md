@@ -1085,7 +1085,7 @@ Well, that's I would put that in the category of speculation, and I agree with y
 I would too, but
 
 [01:23:55] Michael Horn:  
-I agree. Let's hope that that the worst case, because I've been making noises here in L.A. about the chemtrails. I'm thinking of their hand. Gosh, you know, have they caught on to what's really going on and they're trying to remedy it by putting aluminum in the air? I mean, that's too depressing to think about. But if I can give you a couple more. Now he was told about the A-bomb testing. Was told about the damage to the ozone, the food chain, and all that. He's also told that bromine gases, not only CFCs, but bromine gases, were another contributing factor. Now, in the Los Angeles Times, February 24th, 1992, ozone hole damages food chain. 17 years after Meier published it, then in 1991, one year before,
+I agree. Let's hope that that the worst case, because I've been making noises here in L.A. about the chemtrails. I'm thinking of their hand. Gosh, you know, have they caught on to what's really going on and they're trying to remedy it by putting aluminum in the air? I mean, that's too depressing to think about. But if I can give you a couple more. Now he was told about the A-bomb testing. Was told about the damage to the ozone, the food chain, and all that. He's also told that bromine gases, not only CFCs, but bromine gases, were another contributing factor. Now, in the Los Angeles Times, February 24th, 1992, ozone hole damages food chain, 17 years after Meier published it. Then in 1991, one year before,
 
 [01:24:45] Art Bell:  
 Yes,

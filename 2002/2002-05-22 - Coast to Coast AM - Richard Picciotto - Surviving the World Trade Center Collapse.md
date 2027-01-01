@@ -1280,10 +1280,10 @@ You thought you were dead. Oh gee,
 I was black. I was basically covered. I had maybe 6 inches of debris, dust, and rubble on top of me, and I thought I was dead. They couldn't see anything, and again, the silence. You know, after this immense, tremendous noise, the loudest noise ever heard in my life. In eight seconds, it was over, and then it was like deathly silence. There was no after effect, no after noise. It was just deathly silent.
 
 [01:35:33] Art Bell:  
-You didn't hear anybody else moaning, crying, yelling.
+You didn't hear anybody else moaning, crying, yelling?
 
 [01:35:37] Richard Picciotto:  
-Nothing, nothing. You know, the 14 of us that were there actually, so you know, everyone was going through the same thing. They were all like semi buried, and stunned. And it was black. I had, you know, like I said, at first I thought I was dead, but then I realized that you know my body's still here, and relatively unscathed. I, my shoulder, like I tore my rotator cuff. I banged up my knee. I, my eyes were all scratched, but no life-threatening injuries. And even though it was dark, I felt that there were other people with me. Like you could be in a dark room and you feel a presence. You know, someone else is there.
+No. Nothing, nothing. You know, the 14 of us that were there actually, so you know, everyone was going through the same thing. They were all like semi buried, and stunned. And it was black. I had, you know, like I said, at first I thought I was dead, but then I realized that you know my body's still here, and relatively unscathed. I, my shoulder, like I tore my rotator cuff. I banged up my knee. I, my eyes were all scratched, but no life-threatening injuries. And even though it was dark, I felt that there were other people with me. Like you could be in a dark room and you feel a presence. You know, someone else is there.
 
 [01:36:19] Art Bell:  
 You weren't hearing it though.

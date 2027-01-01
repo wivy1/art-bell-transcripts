@@ -23,10 +23,10 @@ That's right. A lot of people didn't believe it, and I got the link and I put it
 Now, Art, Jane's Defence Weekly, the most prestigious publication in the world on all types of military issues, ran an article that's claimed that the thing is spreading. This outbreak, this what I would call pandemic, is spreading. They now have 140 quarantine bases in Iran, Pakistan, and Afghanistan. This is something the mainstream news is not paying any attention to.
 
 [00:04:26] Art Bell:  
-What did you say? 140 quarantine bases.
+What, did you say 140 quarantine bases?
 
 [00:04:29] Stephen Quayle:  
-Yes.
+Yes. Quarantine bases.
 
 [00:04:30] Art Bell:  
 Which means you collect people up and you put them what in some sort of a-

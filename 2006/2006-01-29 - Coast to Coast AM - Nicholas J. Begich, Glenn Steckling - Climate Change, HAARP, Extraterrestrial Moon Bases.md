@@ -1851,7 +1851,7 @@ I'm just curious about the possibility that soon this question may be answered s
 Well, we have multi-level corporations that are sending their satellites into space. To what I understand at this point, the construction of these particular vehicles is still done by the corporations such as TRW and the other ones for the Defense Department, and so they construct it, and then the corporations are buying space on the vehicles, whether it happens to be Ariane rockets or anything else, in order to launch it into orbit.
 
 [02:22:29] Caller 9 (Cole):  
-I'm really talking about the guys that are shooting up satellites and taking pictures of Area 51, and the DoD wouldn't be really happy about that. We're backing that move.
+I'm really talking about the guys that are shooting up satellites and taking pictures of Area 51, and the DoD wouldn't be really happy about that or backing that move.
 
 [02:22:39] Glenn Steckling:  
 Well, no, I agree with that. They wouldn't be too pleased with that. So it depends on what type of equipment is being launched and what type of equipment is being carried on those launches to see what they can take pictures of and what they can see.

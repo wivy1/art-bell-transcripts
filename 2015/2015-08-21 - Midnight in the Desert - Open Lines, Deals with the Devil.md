@@ -394,7 +394,7 @@ Seemingly.
 Yes, okay.
 
 [00:20:29] Caller 4 (Mike):  
-And it's seeming to be floating and hovering, going up and down a little bit. It's got a green light, and it's foggy. It's a foggy night, and the green is illuminating the ground. And occasionally, it has a red flash of light on it. So we watched it for quite some time. My parents got up; they watched, tried to take pictures. We looked at it. My grandfather, who lived about 15 minutes away, my dad called him and said, "You've got to come see this." We drove over, and then it we turned into. What do you do now? We see we're seeing this. What do we do with this? My grandfather had some friends that worked at the sheriff's department, and he decided that we needed to call the law. So they came out and got out there with a bullhorn and talked to it.
+And it's seeming to be floating and hovering, going up and down a little bit. It's got a green light, and it's foggy. It's a foggy night, and the green is illuminating the ground. And occasionally, it has a red flash of light on it. So we watched it for quite some time. My parents got up; they watched. I tried to take pictures. We looked at it. My grandfather, who lived about 15 minutes away, my dad called him and said, "You've got to come see this." We drove over, and then it we turned into. What do you do now? We see we're seeing this. What do we do with this? My grandfather had some friends that worked at the sheriff's department, and he decided that we needed to call the law. So they came out and got out there with a bullhorn and talked to it.
 
 [00:21:15] Art Bell:  
 So they're yelling up at a flying saucer with a bullhorn.

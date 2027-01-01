@@ -421,10 +421,10 @@ Yes.
 I lived in Indiana, and the farmers that were producing the corn for the methanol were beginning to lose their government subsidies because of producing the corn for the methanol.
 
 [00:34:27] Art Bell:  
-No kidding. In other words, because they no, let me get this straight. I want to be sure here. Normally, they would get subsidies, but because they were producing something for an alternative fuel, they would lose their subsidies.
+No kidding. In other words, because they no, let me get this straight. I want to be sure here. Normally, they would get subsidies, but because they were producing something for an alternative fuel, they would lose their subsidies?
 
 [00:34:44] Caller 7 (Larry):  
-Yes. Several farmers that I know of actually wound up going bankrupt because of it. So I'm just wondering if it'll be about the same thing with the biodiesel or the soybean diesel.
+Yes. Several farmers that I know up there actually wound up going bankrupt because of it. So I'm just wondering if it'll be about the same thing with the biodiesel or the soybean diesel.
 
 [00:34:57] Art Bell:  
 I don't know. I don't know, but at some point, the American people are going to get angry about this.

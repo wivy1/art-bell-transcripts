@@ -120,10 +120,16 @@ I was wanting to call and talk to you about the war in Iraq a little bit.
 All right.
 
 [00:16:46] Caller 2 (Chris):  
-I was in the Navy. I was a boatswain's mate. Served my four years and I got out. But it's basically dealing with things are going on now. All the criticism and everything against the war. It just kind of gets to me every now and then. I just wanted to say that first off is I hear a lot, you know, little comments here and there about George W. Bush going over to the war, starting everything, and it was all because of Saddam Hussein and putting a hit out on his father a number of years ago, and first off, I think that would justify reason in itself, not being that it's his father, but just for the fact that that is an American president and an evil dictator of another country that has, in the past, and everybody knows he has, used weapons of mass destruction to blame, kill, and he basically demoralize his own people.
+I was in the Navy. I was a boatswain's mate. Served my four years and I got out. But it's basically dealing with things are going on now. All the criticism and everything against the war. It just kind of gets to me every now and then. I just wanted to say that first off is I hear a lot, you know, little comments here and there about George W. Bush going over to the war, starting everything, and it was all because of Saddam Hussein and putting a hit out on his father a number of years ago, and first off, I think that would justify reason in itself, not being that it's his father, but just for the fact that that is an American president and an evil dictator of another country that has, in the past, and everybody knows he has, used weapons of mass destruction to maim, kill, and basically demoralize his own people, the people of Iraq.
 
 [00:17:46] Art Bell:  
-Well, if that were the reason, though, to go to war, you know, to put no, if that was a reason because of his brutality, then the United States should be closing in rapidly. Certainly, we should have fought our tail ends off in Cambodia because there was a mass slaughter, many more killed in Cambodia. The killing fields went on over there, and the brutal dictatorship in North Korea. You see, it just doesn't survive as a reason to go to war, and if it does, then we have lots of reasons to go to lots of different wars with different countries, don't we?
+Well, if that were the reason, though, to go to war, you know, to put-
+
+[00:17:51] Caller 2 (Chris):  
+No.
+
+[00:17:51] Art Bell:  
+No, if that was a reason because of his brutality, then the United States should be closing in rapidly. Certainly, we should have fought our tail ends off in Cambodia because there was a mass slaughter, many more killed in Cambodia. The killing fields went on over there, and the brutal dictatorship in North Korea. You see, it just doesn't survive as a reason to go to war, and if it does, then we have lots of reasons to go to lots of different wars with different countries, don't we?
 
 [00:18:18] Caller 2 (Chris):  
 Oh, I understand. My father was in Cambodia. You know, for years and years they said they weren't there, but my father served, and he was drafted and he went over, and he served in Cambodia. You know, another thing is.

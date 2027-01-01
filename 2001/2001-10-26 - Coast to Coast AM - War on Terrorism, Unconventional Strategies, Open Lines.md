@@ -3820,9 +3820,9 @@ Well, I know about that. But if you saw, if you remember on TV, and they showed 
 Yeah.
 
 [02:45:18] Caller 50 (Victor):  
-It's because they had a fuel-air bomb dropped on them, and if we could use that in the same way, we could carpet fuel-air bomb with. It's a lot of people call it the poor man's tactical nuke, and if we only had intelligence on you know a general area where these guys were, they don't stay in their caves all the time. I don't think.
+It's because they had a fuel-air bomb dropped on them, and if we could use that in the same way, we could carpet fuel-air bomb with. It's a lot of people call it the poor man's tactical nuke, and if we only had intelligence on you know a general area where these guys were, they don't stay in their caves all the time. They... come out.
 
-[02:45:43] Art Bell:  
+[02:45:42] Art Bell:  
 I don't think for one second it's not something we're actively considering. I'm sure it's on the table.
 
 [02:45:48] Caller 50 (Victor):  
