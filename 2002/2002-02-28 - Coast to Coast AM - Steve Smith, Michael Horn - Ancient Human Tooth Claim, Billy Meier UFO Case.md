@@ -426,7 +426,7 @@ Obviously.
 Oh my God. Can you document this?
 
 [00:34:32] Caller 1 (Sage):  
-Yeah, I yeah yeah it caused me my relationship and a lot of other things.
+Yeah, I yeah yeah it cost me my relationship and a lot of other things.
 
 [00:34:38] Art Bell:  
 But I mean, do you have medical records?

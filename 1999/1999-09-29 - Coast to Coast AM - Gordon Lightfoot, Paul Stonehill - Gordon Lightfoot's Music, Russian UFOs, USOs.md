@@ -1572,7 +1572,7 @@ Listen, I have a question for both of you. You know, I've been listening to you 
 Yes, sir.
 
 [02:08:25] Caller 4 (Dave):  
-And you know, this thing about the NASA and the security, I'm beginning to wonder if you are under direct orders of NASA to maintain security, and let's suppose that the top management in the government has got messages from these aliens to say, if you divulge this, we will do very damaging things.
+And you know, this thing about the NASA and the security, I'm beginning to wonder, if you were under direct orders of NASA to maintain security, and let's suppose that the top management in the government has got messages from these aliens to say, if you divulge this, we will do very damaging things.
 
 [02:08:43] Art Bell:  
 Yes.

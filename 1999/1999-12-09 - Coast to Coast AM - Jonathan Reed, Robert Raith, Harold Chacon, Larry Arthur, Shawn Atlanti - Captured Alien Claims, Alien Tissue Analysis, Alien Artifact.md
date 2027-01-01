@@ -3181,7 +3181,7 @@ I can only say that I had the support of a lot of good people who tried to take 
 That's right.
 
 [03:15:00] Jonathan Reed:  
-Will you damn well better believe that there's a rogue element that are keeping us all blind to the real truth that's going on? And I've held those people in front of me. I know they're real. This is not a fallacy. This is a reality. And you people out there, and a lot of you know. I mean, a lot of the people I've talked to, hundreds of people, they know the truth, but they're scared to death.
+Well, you damn well better believe that there's a rogue element that are keeping us all blind to the real truth that's going on. And I've held those people in front of me. I know they're real. This is not a fallacy. This is a reality. And you people out there, and a lot of you know. I mean, a lot of the people I've talked to, hundreds of people, they know the truth, but they're scared to death.
 
 [03:15:29] Art Bell:  
 All right, Doctor. Hold it there. We're at the bottom of the hour. I clearly understand what you're saying, and the odds of us ever going back to where we started from, I think, are slim and nil. I'm Art Bell. This is Coast to Coast AM.

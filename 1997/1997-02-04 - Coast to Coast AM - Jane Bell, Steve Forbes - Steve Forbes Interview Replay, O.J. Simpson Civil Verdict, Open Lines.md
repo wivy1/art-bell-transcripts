@@ -79,7 +79,7 @@ Well, I hope you get a chance to see it on your vacation.
 Maybe I will.
 
 [00:16:27] Caller 2 (Ed):  
-Everything's going fine down here. We haven't had any problems with the verdict. In fact, most people down in San Diego are saying, "Thank God it's over," and I just want to go on with my life.
+Everything's going fine down here. We haven't had many problems with the verdict. In fact, most people down in San Diego are saying, "Thank God it's over," and I just want to go on with my life.
 
 [00:16:36] Art Bell:  
 Well, I've been going on with mine anyway. How about you?

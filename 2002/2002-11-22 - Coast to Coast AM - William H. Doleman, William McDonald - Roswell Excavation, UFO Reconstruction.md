@@ -1982,7 +1982,7 @@ Subtly, they would intervene even today with some of the different types of UFO 
 Well, you know, there were some pretty interesting stories of UFOs. I mean, these are not just stories; these are confirmed matters that hovered over missile silos in the United States and began shutting them down. That's a fact. That happened.
 
 [02:21:47] William McDonald:  
-And they're doing it in Russia too.
+And they were doing it in Russia too.
 
 [02:21:49] Art Bell:  
 You're damn right. They did.

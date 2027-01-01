@@ -2092,7 +2092,13 @@ I mean, were their energies depleted? Were they psychically affected in some way
 They're sick. Records went up enormously after this gal showed up. It was almost as if I had an epidemic on my hands.
 
 [01:42:19] Art Bell:  
-Yeah, and your production numbers, no doubt, fell like a rock. Well, I don't know. I don't know what to say about that. Anyway, I guess the situation cleared, and it was okay after that.
+Yeah, and your production numbers, no doubt, fell.
+
+[01:42:22] Caller 6 (Cat):  
+Like a rock.
+
+[01:42:27] Art Bell:  
+Well, I don't know. I don't know what to say about that. Anyway, I guess the situation cleared, and it was okay after that.
 
 [01:42:38] Caller 6 (Cat):  
 Yeah, it was a new one on me. I'd never heard of it before. As a matter of fact, I'd never met a witch before in my life. So,
