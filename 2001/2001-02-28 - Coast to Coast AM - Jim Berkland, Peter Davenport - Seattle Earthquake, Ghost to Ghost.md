@@ -2343,10 +2343,22 @@ But that area has had a lot of activity, of different types of activity. You kno
 Come across with us.
 
 [02:22:15] Caller 15:  
-That was sort of like what it was. Only it was more metallic. Very scary.
+That was sort of like what it was. Only it was more metallic.
 
 [02:22:20] Art Bell:  
-Even more metallic. Come with us.
+More metallic.
+
+[02:22:20] Caller 15:  
+Very scary.
+
+[02:22:21] Art Bell:  
+Even more metallic.
+
+[02:22:23] Caller 15:  
+It was.
+
+[02:22:23] Art Bell:  
+Deep. Come with us.
 
 [02:22:25] Caller 15:  
 If you yeah, you got to change the pitch on that there, Art. Just kind of make it really metallic.

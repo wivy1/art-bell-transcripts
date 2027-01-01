@@ -723,7 +723,13 @@ You can imagine-you know-here we are, putzing along a little Volkswagen, and I j
 So you're thinking you got to drive back by this ghost?
 
 [00:55:42] Caller 5 (George):  
-Oh, geez, we were scared out of our wits. So, anyways, we got to this motel, and fortunately, the guy still had a room available. And as soon as we got in the room, we just locked the door and put chairs against the wall. And I was an experience.
+Oh, geez, we were scared out of our wits. So, anyways, we got to this motel, and fortunately, the guy still had a room available. And as soon as we got in the room, we just locked the door and put chairs against the wall.
+
+[00:55:58] Art Bell:  
+And I take it-
+
+[00:55:58] Caller 5 (George):  
+That was an experience.
 
 [00:55:59] Art Bell:  
 The rest of the night was uneventful.

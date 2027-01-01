@@ -941,13 +941,16 @@ Mm-hmm.
 And that period of the Cambrian era lasted only about 5 to 10 million years. That is the time period during which single-celled organisms, both plant and animal, just exploded into all the multicellular, diverse life forms that have grown up to what we now recognize as complex life here on the Earth. If you place into computer models all the genetic mutations, survival of the fittest-all that you know, complex detail that Darwin argued. If you place that into a computer model, what you find is there is no way that could have taken place over just 5 to 10 million years. In fact, the computer models spit out time periods on the order of hundreds of millions of years, not just 5 or 10 million years. So that is probably the greatest single argument against Darwinian evolution. And I would stress Darwinian evolution. I think there may well be other, perhaps modifications to this theory, accelerated forms of evolution, perhaps even evolution where life was seeded outside of our planet. You know, whether you want to argue Mars and the Martian meteorites, or even outside of our solar solar system, I think those are all possible. You know, candidate, excuse me, candidates, but Darwinian evolution just isn't compatible with the fossil record.
 
 [01:26:38] Art Bell:  
-You know, life was seeded, is what you said, right?
+You know, life was seeded, is what you said, right? As a possibility?
 
 [01:26:40] T. Lee Baumann:  
 Well, I'm just saying that's perhaps one possibility. We don't know.
 
+[01:26:45] Art Bell:  
+By-
+
 [01:26:45] T. Lee Baumann:  
-You know, the Martian meteorites found.
+You know, the Martian meteorites found-
 
 [01:26:48] Art Bell:  
 Oh, yes, yes, yes. But life was seeded. When you say that, that opens up all kinds of possibilities other than Adam and Eve.
@@ -1027,8 +1030,8 @@ Yes, I was surprised.
 [01:30:54] Art Bell:  
 So they were basically good people who shouldn't have been going.
 
-[01:30:58] T. Lee Baumann:  
-At least I thought they were good people.
+[01:30:57] T. Lee Baumann:  
+They were. At least I thought they were good people.
 
 [01:31:00] Art Bell:  
 I see. All right. Interesting. So you do have a few problems then with the whole evolution thing, and then what the Bible says.

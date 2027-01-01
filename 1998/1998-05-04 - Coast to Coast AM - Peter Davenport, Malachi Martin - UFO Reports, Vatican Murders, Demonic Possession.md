@@ -1085,7 +1085,7 @@ That's what the Catholic Church says. See, Michael, for Catholics, the Bible is 
 Tradition is a source of revelation.
 
 [01:24:30] Malachi Martin:  
-Yes, source of revelation. See, Catholics hold that every apostle, until the death of the last apostle, there was a continual revelation going on, which is not confined to books. It went into tradition, to actions, to customs started by the apostles, all over the then known world. And those, you see, the Bible nowhere says. The Bible nowhere says that the Bible is the only source of revelation. It's an extraordinary embarrassment thing to fling at non-Catholics. But the Bible nowhere says I am the sole source of revelation. Noah says it. It that was an assumption made by the Protestant revolt.
+Yes, source of revelation. See, Catholics hold that every apostle, until the death of the last apostle, there was a continual revelation going on, which is not confined to books. It went into tradition, to actions, to customs started by the apostles, all over the then known world. And those, you see, the Bible nowhere says. The Bible nowhere says that the Bible is the only source of revelation. It's an extraordinary embarrassment thing to fling at non-Catholics. But the Bible nowhere says I am the sole source of revelation. Nowhere says it. It that was an assumption made by the Protestant revolt.
 
 [01:25:12] Art Bell:  
 He's got a good point, doesn't he?

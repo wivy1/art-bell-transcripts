@@ -212,7 +212,19 @@ No matter what.
 Yeah, and we certainly did that back in August.
 
 [00:20:22] Art Bell:  
-Well, you did. 1996. Yeah, you did. I listen, guys. We're at the bottom of the hour, and I've got to break away. Networks demand exact clockwork, so we'll get back to this right after the break. Relax, everybody, and we will be back. Don Savage and Ray Villard, both NASA people, are my guests. There'll be more from the High Desert. This is CBC.
+Well, you did.
+
+[00:20:22] Don Savage:  
+1996.
+
+[00:20:23] Art Bell:  
+You did-
+
+[00:20:23] Don Savage:  
+We had-
+
+[00:20:24] Art Bell:  
+You did. I- listen, guys. We're at the bottom of the hour, and I've got to break away. Networks demand exact clockwork, so we'll get back to this right after the break. Relax, everybody, and we will be back. Don Savage and Ray Villard, both NASA people, are my guests. There'll be more from the High Desert. This is CBC.
 
 [00:20:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222.
@@ -335,10 +347,7 @@ But again, do you understand the public's suspicion when it's all public money i
 Art, let me jump in with a couple comments on this. A lot of the pictures and results we put out from Hubble, in fact, have come out before the end of this one-year proprietary period. Sometimes there are discoveries that are so exciting, we put them out even before a peer-reviewed paper has gone out. Another interesting thing with Hubble is that our institute director, in his wisdom, has used some of his time to make observations which are so important that they have been shared almost immediately with the public and the worldwide community. The biggest of those was the Hubble Deep Field. This was mankind's deepest look ever at the universe. This picture went out two weeks after the data were taken, and it was given to astronomers around the world and the public.
 
 [00:38:15] Art Bell:  
-I recall that. It was an incredible photograph.
-
-[00:38:17] Art Bell:  
-Absolutely incredible.
+I recall that. It was an incredible photograph. Absolutely incredible.
 
 [00:38:18] Ray Villard:  
 More recently, Hubble reacquired this very mysterious gamma ray burst. It found the optical counterpart. That data were taken and shared and given out to the worldwide astronomy community.
@@ -353,7 +362,7 @@ No, that's a different thing. Now this was a burst. We think from very far away,
 Yeah, and I might say too that in many cases we're talking about two different things. I think in general, the thing that public at large cares most about are the pictures that we get back. I don't. In my discussions with people on this subject, no one has really ever said that they, you know, they want to get all the raw data. They really want to know about the pictures and when they come back. And in most cases, as Ray says, we try to work with the astronomers to put out the pictures as soon as possible. And you know, this is not it's not a simple real time thing with most instruments now, as it used to be in the past. With the this the previous types of cameras we used to have were very similar to either a still photo type camera or a video camera that most people are quite familiar with. It's quite different now. It's digital formats, and the data coming back is not much different from data from any other instrument, and that has to go through algorithms to be interpreted and turned into pictures. It takes some time to do that. In some cases, you can get a very rough raw picture relatively quickly, but it takes a fair amount of days, weeks, and months, and in some cases, to pull the scientifically valuable information out of the picture. But we occasionally have been able to work with them, and in fact, during the Shoemaker-Levy bombardment of Jupiter, the comet that hit Jupiter, that was occurring in real time. We were getting pictures and from Hubble, in fact, within in some cases within minutes or hours of them acquiring it, because they realized that there was a great public interest and excitement about this, and they were turning the pictures around as quickly as they could and waiting on the scientific understanding to follow sometime down the road.
 
 [00:41:41] Art Bell:  
-All right, gentlemen, we're at the top of the hour and we're going to break. When we come back, what I would like to ask you about is Europa. There was a Nightline program not long ago in which several of your fellow NASA people were on Nightline, virtually jumping up and down about the possibility of life life on Europa, and now we find that there is not to be a mission. So we will ask you about that when we come back. Don Savage and Ray Villard from NASA are my guests. I'm Art Bell, and from the High Desert, this is CBZ. It doesn't.
+All right, gentlemen, we're at the top of the hour and we're going to break. When we come back, what I would like to ask you about is Europa. There was a Nightline program not long ago in which several of your fellow NASA people were on Nightline, virtually jumping up and down about the possibility of life life on Europa, and now we find that there is not to be a mission. So we will ask you about that when we come back. Don Savage and Ray Villard from NASA are my guests. I'm Art Bell, and from the High Desert, this is CBC. It doesn't.
 
 [00:42:27] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -1055,7 +1064,7 @@ Take care. That's Don Savage and Ray Villard, both from NASA. And I hope that so
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:11:21] Art Bell:  
-It absolutely is, and I've got a couple of announcements for you. One is tomorrow night, Henselin, Richard Hoagland, and the Doctor Van Flandern, who are going to be here, no doubt, with some comments on what was heard tonight. That's tomorrow night, right here, beginning of the program. Also, I am working on, presently working on. It's probably the better part of 30 days away, three weeks, four weeks, something like that. But the elusive Victor, who is the fellow who supplied the videotape of the alleged interview with an alien from Area 51. Victor has agreed apparently to appear on this program only for one hour. His voice will be masked, but he will appear and answer questions about that video. In addition, there will be another photograph supplied. This one showing, you may recall, the something or another coming from the alien's mouth and doctors in attendance. So, in addition to the photograph we've got on the website, for the very first time anywhere, you will see a photograph from later on in that video that has been revealed yet in no other place. So we will have an exclusive for that coming up. All right, we're going to go to open phone lines here in a moment, and I'm sure you've got comments of all sorts, and so you'll be able to make them unscreened, unexpected, strange, but wonderful talk radio just ahead.
+It absolutely is, and I've got a couple of announcements for you. One is tomorrow night, pencil in Richard Hoagland, and the Doctor Van Flandern, who are going to be here, no doubt, with some comments on what was heard tonight. That's tomorrow night, right here, beginning of the program. Also, I am working on, presently working on. It's probably the better part of 30 days away, three weeks, four weeks, something like that. But the elusive Victor, who is the fellow who supplied the videotape of the alleged interview with an alien from Area 51. Victor has agreed apparently to appear on this program only for one hour. His voice will be masked, but he will appear and answer questions about that video. In addition, there will be another photograph supplied. This one showing, you may recall, the something or another coming from the alien's mouth and doctors in attendance. So, in addition to the photograph we've got on the website, for the very first time anywhere, you will see a photograph from later on in that video that has been revealed yet in no other place. So we will have an exclusive for that coming up. All right, we're going to go to open phone lines here in a moment, and I'm sure you've got comments of all sorts, and so you'll be able to make them unscreened, unexpected, strange, but wonderful talk radio just ahead.
 
 [02:14:23] Art Bell:  
 As Peter, oh, that's one you can't miss coming up this Sunday on NBC, and I'll have my VCR set. I probably will be on the air with Dreamland, not probably, I will be, but my VCR will be running. You can depend on that. All right, very briefly in the news before I open the lines, Texas separatists holed up in a mountain hideout have broken two days of silence and reopened negotiations with police, raising modest hopes of a peaceful solution to the five-day standoff. Now, Richard McLaren apparently did after the police, the Texas Department of Public Safety cut off his communication to his website. At least the authorities believe that that is what caused the turnaround. As you know, I had a guest on from the Republic of Texas, the president, the other day, who believes this will not end peacefully. That Mr. McLaren will not come out peacefully, and we'll just have to wait and see. Meanwhile, California authorities have arrested six men, some suspected of links to anti-government groups. Here we go again. They have seized explosives powerful enough to quote have leveled three city blocks, unquote. Police say they seized 500 pounds of explosive at a home in Yuba City, 50 miles north of Sacramento. Police have no idea what they plan to do with the explosives, which officials believe were obtained illegally from a Montana mining company.
@@ -1322,10 +1331,16 @@ And I listened to the NASA interview, and I was on March 13th. Okay, the UFO act
 Right.
 
 [02:31:48] Caller 10 (Jeff):  
-I seen the footage that was on Incredible Universe tonight, and it was good footage. It was exactly what I seen. And strange universe. Yeah, strange universe.
+I seen the footage that was on Incredible Universe tonight, and it was good footage. It was exactly what I seen, and-
 
-[02:32:02] Art Bell:  
-Yes.
+[02:31:59] Art Bell:  
+Strange Universe?
+
+[02:32:01] Caller 10 (Jeff):  
+Yeah, Strange Universe. I'm sorry.
+
+[02:32:01] Art Bell:  
+Strange Universe, yes.
 
 [02:32:02] Caller 10 (Jeff):  
 I was watching it through 10 by 50 binoculars. It was obviously not anything from this world.
@@ -1361,7 +1376,13 @@ Hi, Jerry.
 Art, I have a question for you and the guy we're talking not too long ago about your flight where you got sick and you said something about you took some certain vitamins or something.
 
 [02:35:24] Art Bell:  
-No, I took colloidal silver. It's called and I took it for many weeks prior to the flight. I took it while I was in Mexico and I had been led to believe that I was more or less bulletproof from viruses.
+No, I took-
+
+[02:35:25] Caller 11 (Jerry):  
+Silver, or-
+
+[02:35:25] Art Bell:  
+Colloid- colloidal silver, it's called, and I took it for many weeks prior to the flight. I took it while I was in Mexico and I had been led to believe that I was more or less bulletproof from viruses.
 
 [02:35:39] Caller 11 (Jerry):  
 Okay, and can you give your address over the air before the beginning of the hour?
@@ -1508,7 +1529,7 @@ Well, I just figured it was a batter day April Fool's joke.
 It may have been. It may have been.
 
 [02:38:42] Caller 12 (Dennis):  
-All right. God bless you and God bless America.
+Art, God bless you and God bless America.
 
 [02:38:45] Art Bell:  
 Thank you very much for the call. East of the Rockies, you are upon the air. Good morning.
@@ -1741,7 +1762,7 @@ Mm-hmm. And-
 Doesn't mean it's real, but-
 
 [02:43:37] Caller 15 (Jess):  
-No. But but if if everybody could hear it, like we've probably heard it, they may change their ideas if they think it's they're convinced it's a hoax. I'm not convinced it's a hoax. the some of those engines, a split second before and after every word, quite a bit of credibility in my opinion, especially in surround.
+No. But but if if everybody could hear it, like we've probably heard it, they may change their ideas if they think it's they're convinced it's a hoax. I'm not convinced it's a hoax. The sound of those engines, a split second before and after every word, lends quite a bit of credibility in my opinion, especially in surround.
 
 [02:43:57] Art Bell:  
 Well, especially in surround, huh? All right, thank you very much. Of course, it would have to be. You wouldn't have real surround because we're not providing real stereo. You know, we could do that technically. We have the ability to transmit in stereo from here through the uplinks to the radio stations, and we have a significant number of FM stations out there. We may do that one day. I'm always trying to figure out what would be the point. Well, the bumper music would all come out in stereo, and you could always take callers and put them on one channel and the talk host on the other, or if you had a debate going, talk host in the middle, one caller on one side, the other caller on the other side, or maybe that's just a dumb fun idea. I don't know. West of the Rockies, you're on the air. Good morning.

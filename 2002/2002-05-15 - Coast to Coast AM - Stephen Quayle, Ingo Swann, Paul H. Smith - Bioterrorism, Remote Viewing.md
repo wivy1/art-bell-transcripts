@@ -946,7 +946,7 @@ Well, I'd approach this from a different aspect. If you don't believe things are
 [01:41:55] Paul H. Smith:  
 Yeah, you know, Art, I have a question here for Ingo, if I can, if I ask, if I can ask him,
 
-[01:41:59] Ingo Swann:  
+[01:41:59] Art Bell:  
 Fire away.
 
 [01:42:00] Paul H. Smith:  
@@ -1490,7 +1490,7 @@ But anyhow, it's an embarrassment that I, of all people, can't bend a fork.
 We have different connections, apparently. Now, that one is particularly interesting because anybody who could melt a fork could probably cause a burst artery or God knows what else in a human being, wouldn't you think?
 
 [02:31:56] Paul H. Smith:  
-I don't think necessarily. I mean, you're talking about different materials, and who knows how mental influence may affect different materials? We don't know the answer to that. It's possible, but I don't know. We know for sure.
+I don't think necessarily. I mean, you're talking about different materials, and who knows how mental influence may affect different materials? We don't know the answer to that. It's possible, but I don't know we know for sure.
 
 [02:32:08] Ingo Swann:  
 I know of a psychic in the early '70s who has said he could hold a rat that had cancer in his hands and he would heal it. So when the rat got in his hands, it promptly died. So anything is possible. Don't I don't particularly back away from the negative issues of all this, you know, and say they're just hypothetical. Maybe they go on all the time.

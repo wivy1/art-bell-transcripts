@@ -44,13 +44,13 @@ That's right. You know, with new modern-day technology like cell phones and atom
 No, I don't collect vintage clocks, sir. I have atomic clocks, and they all do a great job of resetting themselves, but they are by no means, not even close, to being a healthy percentage of the totality of the clocks that I have. I'm sick to death of it.
 
 [00:22:41] Caller 1:  
-It'll take time. It's really frustrating. Sixty clocks are God. How do you spend time for your show? You must be setting clocks all day.
+It'll take time. It's really frustrating. Sixty clocks, Art. God. How do you spend time for your show? You must be setting clocks all day.
 
 [00:22:48] Art Bell:  
 Yeah. Well, you see, I can't stand to see them wrong, so I am driven. I'm type A personality. You know, I'm driven to change them all. It's just the stupidity of it. I mean, give me one good reason why we're doing it.
 
 [00:23:00] Caller 1:  
-I don't know. You know, it's the military. You need to have somebody who will find class. You were called. Yep, we'll tell you to find detailed military reasons for it. But it was established by the military for some weird reason.
+I don't know. You know, it's the military. You need to have somebody who'll fast blast you or call you up, will tell you the fine detailed military reasons for it. But it was established by the military for some weird reason.
 
 [00:23:10] Art Bell:  
 Right. All right. Well, I appreciate the call, sir. Thank you. But if that was it, if we were, if it was established to confuse the military, then who are we trying to confuse now? Hijackers who are trying to catch airplanes? No. Listen to me. It's time to abolish this disaster, this national disaster we have twice a year called spring forward and fall back. To hell with it. I'm serious. Somebody better come up with a really good reason why we're doing this, or I'm spearheading. Every year I get more fed up and more fed up, and I will spearhead a drive to put a stake through its heart. We don't need to change times. We should all stay on the same time with the additional daylight all year long. Whatever I know, you know I know there's maybe some old farming stories, and everybody's going to have a million reasons why we did it. But I'm not buying into any of them. A wildcard line, you're on the air. Hello.
@@ -1181,7 +1181,7 @@ The very desirable thing to learn to do, and the extent that you can learn to re
 Oh,
 
 [01:51:31] Russell Targ:  
-But you can reside in a loving state where you feel the flow of loving awareness through you, independent of what you're doing. No, is not romantic love, but in the Christian tradition they teach that God is love. Now I, of course, grew up thinking that's something the Christians say just to annoy the nonbelievers because nobody ever explains what God is love could be. But as you read the mystic traditions, whether it's the Buddhists, the Hindus, the Kabbalistic Jews, the Gnostic Christians, the Sufis, all of them talk about finding a way to quiet your mind or do a meditative process that allows you to experience these oceanic connections out of your body, out of time, make a connection with God, or the universe, or the extended consciousness, and the reward for that is if you discover that that's who you are,
+But you can reside in a loving state where you feel the flow of loving awareness through you, independent of what you're doing. This is not, not romantic love, but in the Christian tradition they teach that God is love. Now I, of course, grew up thinking that's something the Christians say just to annoy the nonbelievers because nobody ever explains what God is love could be. But as you read the mystic traditions, whether it's the Buddhists, the Hindus, the Kabbalistic Jews, the Gnostic Christians, the Sufis, all of them talk about finding a way to quiet your mind or do a meditative process that allows you to experience these oceanic connections out of your body, out of time, make a connection with God, or the universe, or the extended consciousness, and the reward for that is if you discover that that's who you are,
 
 [01:52:40] Art Bell:  
 Doctor.
@@ -1493,10 +1493,10 @@ Yes, Phil.
 I wanted to ask Dr. Targ, and this is referencing the Holographic Universe by Michael Talbot, and also some of the experiments that you've done on your program. Art and I'm, I have no idea what kind of numbers of people you're dealing with, but it's got to do with large numbers of bits of consciousness, human consciousness, creating order out of randomness, and the possibility that what these numbers of people are actually doing are recreating the holograph that we call the universe and reality, and whether or not there's any validity or evidence, you know, basically what I'm talking about is like the hundredth monkey concept.
 
 [02:20:42] Russell Targ:  
-Well, I don't think that the people are redistributing the chaos. I think that the holographic model is a very good analogy. I don't think the world is actually a hologram. I think it looks like a hologram because it's the hologram is non-local, and we live in a non-local universe, but I don't think it's actually holographic because there's no coherence to make it holographic. But it's non-local.
+Well, I don't think that the people are redistributing the chaos. I think that the holographic model is a very good analogy. I don't think the world is actually a hologram. I think it looks like a hologram because it's the hologram is non-local, and we live in a non-local universe, but I don't think it's actually holographic because there's no coherence to make it holographic. But it's non-local. So that-
 
 [02:21:10] Caller 10 (Phil):  
-What, doctor? What if we're all in agreement on a subconscious level that reality is going to be such and such a way, and that between media and religion and other mass consciousness affecting institutions, actually keep it a certain way.
+What if- Doctor, what if we're all in agreement on a subconscious level that reality is going to be such and such a way, and that between media and religion and other mass consciousness affecting institutions, actually keep it a certain way.
 
 [02:21:30] Art Bell:  
 All right. Let's ask this, doctor. Do you believe it would be possible for a very talented person to inject a concept into non-locality into mass consciousness, whatever you want to call it, to actually inject a concept?
@@ -1763,13 +1763,16 @@ But the remote viewers in such a search for an individual would only be a portio
 That's right. You need to bring in many different. Remote viewing is a subset of psychic ability where you describe what's on your mental screen. There are many other things you can bring to bear.
 
 [02:42:17] Art Bell:  
-Otherwise, prayer. First-time caller line, you're on the air with Dr. Targ.
+Otherwise, prayer. First-time caller line, you're on the air with Dr. Targ. Hello.
 
-[02:42:21] Caller 15 (Bud):  
-Hello. You talking to me?
+[02:42:22] Caller 15 (Bud):  
+You talking to me?
 
 [02:42:23] Art Bell (recording):  
 East of the Rockies, call toll-free 1-800-825-5033.
+
+[02:42:29] Caller 15 (Bud):  
+Did you-
 
 [02:42:29] Art Bell:  
 No, I just had to... hold it, hold it. We're not allowed to give out last names on the air, so I had to-

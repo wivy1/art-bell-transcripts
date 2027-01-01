@@ -161,7 +161,13 @@ Well, hell, Whitley, what if this is really it?
 Well, it's if it's aliens, then it's a material change in two ways. First, we've never seen anything like this before, and second, these would be the clearest UFO pictures ever seen, and that's part of what I wrote about. Because if that's the case, then there are reasons. I wrote in on March the 30th an earlier journal after the United Airlines terminal and a number of other different extraordinary events that happened toward the end of last year. That you know we could be on a track here where things are going to be getting closer. We're going to get see more, and then and I said I had no idea what form it would take because you can never second guess this.
 
 [00:17:23] Art Bell:  
-Well, you know, I've been out of touch now for a couple of weeks. With what of other ufologists, for example, Stan Friedman has he chimed in?
+Well, you know, I've been out of touch now for a couple of weeks.
+
+[00:17:27] Whitley Strieber:  
+Why would that be, Art?
+
+[00:17:27] Art Bell:  
+With- what of other ufologists, for example, Stan Friedman has he chimed in?
 
 [00:17:32] Whitley Strieber:  
 No, he hasn't, to my knowledge. He may have, but I think that most of them are pretty much in the same position. We are sort of thinking, gee, if it's real, it's really a surprise and really strange, and sort of waiting for the other shoe to drop and for someone to say, come out and say, ha ha ha, it's all it's all based on our new movie, et cetera, and so forth, you know, viral marketing or something. But so far, nobody's come forward.
@@ -791,7 +797,13 @@ What?
 You haunt it. So I said, "I got to get to the bottom of this one. This is incredible." So they all got very nervous, and kind of the kids kind of pulled away, but not before they caught a name on the mailbox. So as luck would have it, my mother's family had had a summer home in the town near this one for over a century. So, needless to say, we knew people in the town. So I pulled a few strings, got a name, found out the address and all this stuff, phone number. Didn't dare call the guy. So I wrote a letter to this man. I told him that the girl had contacted me, and that all every reference I could think of, every professor I'd ever studied with, etc. Sent him the letter. In the meantime, a priest I know was able to pull a string or two, and we got this girl into the Institute of Living in Hartford, Connecticut, which is a, I guess today part of Hartford Hospital's mental health program, and she took the MMPI, the Minnesota Multiphasic Personality Inventory, okay, which is a pre-diagnostic tool that psychiatrists use to see if you need further treatment. So she's doing that. Meanwhile, I got three days later, I got a phone call from the man at this house in York, Maine, and his voice was still shaking. And he said, you know, we have to talk to somebody. We really checked you out, and he was afraid most of all that people would think they were crazy, naturally, and people would bring in perhaps the press. Up I went to Maine, and this is the story I heard. They had seen this girl in transparent form, coming down the stairs, looking out the front window, and doing all sorts of different things. They were so terrified of being in their own house that they wouldn't leave each other's side while they were inside the place. The girl, in the meantime, had said that she had had dreams of being in this house, coming down the stairs, looking out the front window, doing all the things these people said they had seen her doing in the house. So I said, "What the heck is this?" You know, I still hadn't. I was still confused from the Bridgeport case and all these other things. And I said, "What? This is not a spirit of the dead. It's not a demon or whatever. I mean, what is this?" So there we are, and it turns out the girl was not, you know, abnormally neurotic or anything in any way, and she was very. Well,
 
 [01:32:53] Art Bell:  
-I'm not clear. Had had the girl? Was she claiming that she had been there in some sort of previously, in some sort of spirit form, or in another incarnation, or what was she saying?
+I'm not clear. Had had the girl? Was she claiming that she had been there in some sort of previously, in some sort of spirit form, or in another incarnation, or-
+
+[01:33:04] Paul F. Eno:  
+Dreams.
+
+[01:33:04] Art Bell:  
+What was she saying?
 
 [01:33:06] Paul F. Eno:  
 She was saying that she had had dreams of doing all these things that people had never met before. Again, if I knew then what I believe I know now, I would say you have people experiencing the same parallel universes. Because interestingly, this girl said that she in these dreams had been a mother and that living in that house and that she had had children, and there were no children in the house when they got there in this reality. And as a matter of fact, she said when she came around that corner and first saw the place, that the question that involuntarily popped into her mind was, "Where are the toys in the yard?"

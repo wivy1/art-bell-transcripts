@@ -1527,7 +1527,7 @@ Than the drunken bum that I'm carrying right now. How about that?
 See, now there's a good question. Now, obviously, we hope that it can always mitigate the accident in such a way that nobody's lives are in danger.
 
 [01:02:55] Art Bell:  
-I'm sure that would be first on the list. But if it was the or me,
+I'm sure that would be first on the list. But if it was thee or me,
 
 [01:03:00] Ron Fink:  
 We don't have that answer yet. We're working on it.
@@ -3432,7 +3432,7 @@ Put the cops out of business.
 In fact, one of the things that both the DARPA race and the Open Challenge, the IRRF Open Challenge, do is they have speed limits on certain segments that you won't know about in advance until just before the race.
 
 [02:31:22] Art Bell:  
-So it's got to be observed. I'll be damned. So it's got to. Is somebody like the Discovery Channel going to cover this? It'd be perfect for them.
+So it's got to observe. I'll be damned. So it's got to. Is somebody like the Discovery Channel going to cover this? It'd be perfect for them.
 
 [02:31:32] Ron Fink:  
 They actually are planning to cover the DARPA race, and we're hoping that they'll also cover the International Robot Racing Federation race.

@@ -802,8 +802,8 @@ There have been, you know, periodically studies of leaders. But on Chapter 6 of 
 [01:36:18] Art Bell:  
 So you can actually sit down, quiet the mind, and attempt to explore these generally unexplored areas of your brain. How do you know when you're in the right part of the room, so to speak? Is there a way?
 
-[01:36:35] Laurie Nadel:  
-You know, they say, how do you get to Carnegie Hall?
+[01:36:33] Laurie Nadel:  
+Practice. You know, they say, how do you get to Carnegie Hall?
 
 [01:36:37] Art Bell:  
 Yeah.
@@ -1189,7 +1189,7 @@ From that experience. So I just wanted to tell you guys that quick story. It res
 Thank you, Nigel. That's exactly right. I mean, that's the way it is. It's very strong, very uncontrollable, and very unrepeatable, which is what makes it so tough, Doctor. If only we could learn to reliably repeat these things, we could just put quite an expression on a lot of scientists' faces.
 
 [02:21:31] Laurie Nadel:  
-This is true. But when a scientist has an experience like that, or someone like myself was a journalist who had experiences that I had no predisposition towards the experiences were so compelling that they caused me to want to investigate further and come up with some reasonable explanations. And I we were talking about trauma before, and we do know that when you have a near-death experience, when you witness death, especially your own death, even though there may be a peace that emerges as a result of having had a near-death experience, it does cause a traumatic impact in the brain and in the nervous system. And they there is plenty of anecdotal evidence that there is a relationship between the aftermath of trauma makes you more sensitive.
+This is true. But when a scientist has an experience like that, or someone like myself was a journalist who had experiences that I had no predisposition towards the experiences were so compelling that they caused me to want to investigate further and come up with some reasonable explanations. And I we were talking about trauma before, and we do know that when you have a near-death experience, when you witness death, especially your own death, even though there may be a peace that emerges as a result of having had a near-death experience, it does cause a traumatic impact in the brain and in the nervous system. And they there is plenty of anecdotal evidence that there is a relationship between the aftermath of trauma makes you more sensitive to intui-
 
 [02:22:33] Art Bell:  
 That's what I was about to ask. Yes, so it is true. It is true. If you have something of that magnitude happen, right? You then, I guess, as a result of belief, or the fact it was demonstrated to you, and just a simple act of now believing that it is so allows the door to be opened and more comes to you.

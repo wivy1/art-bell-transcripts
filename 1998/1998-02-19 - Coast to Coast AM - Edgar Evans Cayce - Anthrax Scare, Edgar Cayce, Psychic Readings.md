@@ -238,7 +238,7 @@ Came later, right? But he they've been so accurate in that. Why you know maybe t
 Oh, maybe there is. I think that your father suggested there would be something called the Hall of Records found beneath the left paw of the Sphinx. Is that correct?
 
 [00:21:39] Edgar Evans Cayce:  
-Mentioned in a reading, right?
+That was mentioned in a reading, right?
 
 [00:21:41] Art Bell:  
 When your father went under, he didn't really. He was called the sleeping prophet. But from what you've told me, it sounds more like he was the self-hypnotized prophet who would go into a sort of a hypnotic trance.

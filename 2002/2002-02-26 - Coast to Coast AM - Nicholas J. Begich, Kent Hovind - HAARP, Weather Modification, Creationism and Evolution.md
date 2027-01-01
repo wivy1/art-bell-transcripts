@@ -68,13 +68,13 @@ Yeah, I've heard a lot.
 Is there any reason to speculate that HAARP might attempt an interaction with chemicals in the atmosphere?
 
 [00:11:07] Nicholas J. Begich:  
-Yes. Well, it's okay. You can speculate on that, and many have. And the unfortunate thing is a you know I can tell you the reporting on that subject is very sloppy from my perspective in terms of how accurate a lot of the reports are and what they really say. There's very little.
+Yes. Well, it's okay. You can speculate on that, and many have. And the unfortunate thing is a you know I can tell you the reporting on that subject is very sloppy from my perspective in terms of how accurate a lot of the reports are and what they really say. There's very little doc-
 
 [00:11:23] Art Bell:  
-Yeah, I probably agree with that.
+Yeah, I probably agree with that, but the number of-
 
-[00:11:25] Nicholas J. Begich:  
-But the number of- is it possible? And the answer is yeah, it's possible because in the original HAARP patents, chemical interactions in the upper atmosphere are one of the features of the system.
+[00:11:26] Nicholas J. Begich:  
+But is it possible? And the answer is yeah, it's possible because in the original HAARP patents, chemical interactions in the upper atmosphere are one of the features of the system.
 
 [00:11:36] Art Bell:  
 Oh, is that so?
@@ -1004,7 +1004,7 @@ And four of them were eaten by this thing.
 Oh.
 
 [01:04:38] Kent Hovind:  
-There was one survivor who refuses to talk about it, but he at the time he wrote.
+There was one survivor who refuses to talk about it, but he- at the time he drove out there.
 
 [01:04:42] Art Bell:  
 Well, no, that's too bad because I would really, really, really like to interview that person. He still lives today?

@@ -164,7 +164,7 @@ And yes, oh, I think so. I think we need to sit down with Assad and with the his
 We sent over, I believe, 50 special forces guys here recently. Was that just the beginning of what's really to come?
 
 [00:23:18] Richard S. Hahn:  
-Oh, I think so. You know that if we want to resolve this problem, again, it has to be a coalition of various governments that have interest in this, including the Russians, and we have to send more than just advisors and trainers. I mean, the bottom line is we have to engage in more with those that are not willing to cooperate.
+Oh, I think so. You know that if we want to resolve this problem, again, it has to be a coalition of various governments that have interest in this, including the Russians, and we have to send more than just advisors and trainers. I mean, the bottom line is we have to engage in war with those that are not willing to cooperate.
 
 [00:23:43] Art Bell:  
 Is this going to begin to occur before the next president is in place?
@@ -902,7 +902,7 @@ Japan.
 Japan. Okay. Well, you're at the moment, I think, fairly safe with respect to geographically what's going on. The awful stuff.
 
 [01:24:41] Caller 7 (Sean):  
-Well, yes, Japan is an isolated nation and pretty nativist sense outlook and taking in immigrants and whatnot.
+Well, yes, Japan is an isolated nation and pretty nativist sense outlook and taking in immigrants and whatnot, but
 
 [01:24:49] Art Bell:  
 It sure is. Did you, by the way, did you feel the seven point earthquake that occurred off Okinawa earlier?
@@ -1558,7 +1558,7 @@ I think we have a perfect example from what's going on in Missouri right now. St
 Yes,
 
 [01:50:22] Caller 16 (Jeff):  
-There are students from Mizzou that are upset that the Paris story is taken from their little tensor tantrum they're having over there right now.
+There are students from Mizzou that are upset that the Paris story is taking from their little tensor tantrum they're having over there right now.
 
 [01:50:35] Art Bell:  
 Mm-hmm.

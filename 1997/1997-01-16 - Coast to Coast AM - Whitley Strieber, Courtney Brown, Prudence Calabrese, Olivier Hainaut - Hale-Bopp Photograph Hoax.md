@@ -492,7 +492,7 @@ But later, right after the show, we did what we always try to do. We tried to fi
 Oh, and indeed, in that program there is no question. If you listen to Prudence.
 
 [00:49:16] Courtney Brown:  
-Yeah, well, I understand Prudence is my employee.
+Yeah, well, understand Prudence is my employee.
 
 [00:49:18] Art Bell:  
 That's right.
@@ -1740,7 +1740,7 @@ Well, I want to say something too. Whatever else we've talked about tonight, wha
 Like a ton of bricks, yeah.
 
 [01:39:09] Art Bell:  
-I don't change my feelings about that reaction.
+I don't change my feelings about that reaction one bit.
 
 [01:39:13] Whitley Strieber:  
 Well, there's a wonderful web page, the defense of Chuck Shramek web page, which can be linked to through my web page, through the Hale-Bopp article on my web page. That it makes a fascinating case for the object. I must say that the University of Hawaii, to its credit, makes a very good case for the debunking of the object. But nevertheless, it's still a very live and very valid issue.
@@ -1772,7 +1772,7 @@ That must not be forgotten.
 Of course it is. But it is for me impossible to understand why at this point he will not release these rolls of film or seems hesitant to. And I don't know.
 
 [01:41:36] Whitley Strieber:  
-They should go to the University of Hawaii. That the rolls of film and the photo prints don't go to the University of Hawaii for further evaluation. I think there's a well, there's a problem.
+They should go to the University of Hawaii. If the rolls of film and the photo prints don't go to Hawaii, to the University of Hawaii for further evaluation, I think there's a- well, there's a problem.
 
 [01:41:46] Art Bell:  
 Or why you would protect ultimately? And I'm not accusing this unnamed professor of perpetrating a hoax or anybody else for that matter. All I want to do, and I'm sure all you want to do, is follow the trail to who did this.

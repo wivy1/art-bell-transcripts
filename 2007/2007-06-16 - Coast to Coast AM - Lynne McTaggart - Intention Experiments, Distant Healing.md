@@ -1885,7 +1885,7 @@ No, no. I mean, we know that intention has certain components in that we know in
 Okay,
 
 [02:34:29] Lynne McTaggart:  
-Not what kinds of effects we see.
+Not with the kinds of effects we see.
 
 [02:34:31] Art Bell:  
 Here is Mary in Canada. Mary, you're on the air.

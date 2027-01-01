@@ -151,7 +151,13 @@ That's good.
 But the general manager of our station, right after the storm, made it from the emergency operations center, which was quite the harrowing journey, as he related to us, with all the debris from the mobile homes littering the roads, getting here, what would have taken about 20 minutes ended up taking close to an hour, just to get to the station. They got us on the air and then proceeded to stay here about 18 hours straight with our news director, because none of the other staff could make it in at that time.
 
 [00:30:18] Art Bell:  
-Well, running a radio station is indeed, thank you, a very a demanding demanding would be the right word thing to do, and running it without a roof would be a worrisome thing to do. Can you imagine all that electronics suddenly exposed to the weather and the hurricane? Yikes! Have kind of an interesting story for you. Our main automation computer at KNYE here in Pahrump. We lost the disk drive Friday night at five o'clock. That was this last Friday night at five o'clock. And for those who know about such things, this drive was like on its last legs. I guess a bearing had gone or something, you know. The drive was dead, blue screen. The whole thing. I thought heart attack. And so what we did was we managed to ghost the what was on the one drive, nursed it out of there, and got it onto a new drive in I don't know about 10 hours, you know, from start to finish. But oh my God, what a job! And of course, had we not made it, that would have been an excruciating three to four days of reprogramming. So that's what I was doing Friday night, all the night long. West of the Rockies, you're on the air. Hello. Hello. Hello.
+Well, running a radio station is indeed, thank you, a very a demanding demanding would be the right word thing to do, and running it without a roof would be a worrisome thing to do. Can you imagine all that electronics suddenly exposed to the weather and the hurricane? Yikes! Have kind of an interesting story for you. Our main automation computer at KNYE here in Pahrump. We lost the disk drive Friday night at five o'clock. That was this last Friday night at five o'clock. And for those who know about such things, this drive was like on its last legs. I guess a bearing had gone or something, you know. The drive was dead, blue screen. The whole thing. I thought heart attack. And so what we did was we managed to ghost the what was on the one drive, nursed it out of there, and got it onto a new drive in I don't know about 10 hours, you know, from start to finish. But oh my God, what a job! And of course, had we not made it, that would have been an excruciating three to four days of reprogramming. So that's what I was doing Friday night, all the night long. West of the Rockies, you're on the air. Hello. Hello.
+
+[00:31:41] Caller 4:  
+Hello.
+
+[00:31:42] Art Bell:  
+Hello.
 
 [00:31:43] Caller 4:  
 Is this Art?

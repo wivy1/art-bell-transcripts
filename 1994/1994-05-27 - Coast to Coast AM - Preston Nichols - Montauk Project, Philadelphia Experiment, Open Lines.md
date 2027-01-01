@@ -458,7 +458,7 @@ Yes,
 But either one can be just as dangerous, especially when you're using pulsed magnetic fields, like they were using to bend space time to the point where they're just outside of our continuum. So the thing was somewhat invisible, either radar or fully invisible.
 
 [00:26:11] Art Bell:  
-So you could get different levels of stealth depending on
+So you could get different levels of stealth depending on how y-
 
 [00:26:15] Preston Nichols:  
 Yes, yes, you can.
@@ -2606,7 +2606,7 @@ Okay, what I wanted to say is that man's name is the McElhaney Report. I've hear
 I think there's a V in there, McAlvany.
 
 [02:00:30] Caller 25:  
-McElhaney or McAlvany?
+McElhaney or McAlvany? I don't-
 
 [02:00:32] Art Bell:  
 McAlvany, I think it is. McAlvany, yes.
@@ -3720,7 +3720,7 @@ You're correct. You're correct, Charlie. I'm the same that there are some evil, 
 [02:47:15] Caller 38 (Charlie, Big C):  
 Well, no, I think here's what's going to happen in the next 20 years. Because I don't think right now it'd be possible to confiscate guns.
 
-But I think in the next 20 years, because I, the way we're going to go about this, and I think this is the best way to do it, is that it's kind of like a landing on a beach. You first have to bombard, and after you bombard, then you can invade. And I think you guys are going to be in the next 20 years. You guys, the gun nuts like yourself, are going to be turned basically into pariahs in this country.
+But I think in the next 20 years, because I, the way we're going to go about this, and I think this is the best way to do it, is that it's kind of like a landing on a beach. You first have to bombard, and after you bombard, then you can invade. And I think you guys are going to be in the next 20 years. You guys, the gun nuts like yourself, are going to be turned basically into pariahs in this country. You're going to become more and more unpopular.
 
 [02:47:48] Caller 41:  
 I believe it's going to be the other way around, sir. You guys are going to be the ones that are going to be turned into the what you called pariahs.

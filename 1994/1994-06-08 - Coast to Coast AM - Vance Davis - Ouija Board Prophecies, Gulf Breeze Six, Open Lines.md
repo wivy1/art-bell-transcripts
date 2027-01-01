@@ -886,10 +886,10 @@ Majorca scuba diving.
 Yeah, I wasn't. I was over here in Atlanta. We were never checked, Art, never checked through customs.
 
 [00:34:32] Art Bell:  
-So you walked through.
+So you just-
 
 [00:34:33] Vance Davis:  
-Showed our green ID card, and that was it.
+Just walked through, showed our green ID card, and that was it.
 
 [00:34:36] Art Bell:  
 That was it. Got on an airplane and went to where Atlanta.
@@ -1942,10 +1942,13 @@ Mr. South Dakota.
 I'll be real pleased to talk with Vance Davis.
 
 [01:12:54] Art Bell:  
-All right, where you are?
+All right, well, you are.
 
-[01:12:55] Caller 7 (Leonard):  
-Right here. One of the real interesting things I heard you say that you're a born again Christian.
+[01:12:55] Vance Davis:  
+I'm right here.
+
+[01:12:58] Caller 7 (Leonard):  
+One of the real interesting things I heard you say that you're a born again Christian.
 
 [01:13:02] Vance Davis:  
 Well, I've always been a Christian. I was a Crip mate. I was baptized when I was 16 years old in the Church of Christ. So I never stopped being a Christian. I just kind of put it on hold during military service, in a way, if you might say that.

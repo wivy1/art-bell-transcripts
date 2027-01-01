@@ -336,13 +336,13 @@ Mm-hmm.
 They said this that, and this is really interesting. And they were they were much easier to communicate with than the Greys were. Difficult, but not impossible. Their concept of time was you looked at the future as water. The present was something that compressed water, and the past was ice, and that that you didn't look forward to the future, but rather the future was on your right, the present in the center, and the past on your left, and the real mystery was outside of all three of those things, and they had the idea that you could go back into the past and change the present to some extent, but not completely because obviously a lot of it's frozen. But nature being nature, there's always you know there's always a way out.
 
 [00:29:12] Art Bell:  
-Frozen. You remember? I'll bet you saw the movie Langoliers, didn't you?
+Frozen. You remember? I'll bet you saw the movie Langoliers, didn't you? Recall seeing-
 
-[00:29:16] Whitley Strieber:  
-No, I didn't.
+[00:29:19] Whitley Strieber:  
+No, I didn't. I'm sorry to say.
 
 [00:29:20] Art Bell:  
-The TV. Okay. Well, simply, it was a TV movie about an airplane, and all of a sudden, everybody except those who had been asleep on the airplane were gone. I mean, they were gone, and what had occurred, without dragging this out, is they had slipped in time back about I don't know only 15 minutes or whatever it was, but it was in a kind of a virtually frozen world where there wasn't activity and movement as we have it in you know as we go along the timeline. Everything's active. Everything there was sort of unreal and was slowly being destroyed, as in time not being forever. It is fascinating. Yeah, fascinating. If you get a chance to see The Langoliers, you ought to.
+The TV- Okay. Well, simply, it was a TV movie about an airplane, and all of a sudden, everybody except those who had been asleep on the airplane were gone. I mean, they were gone, and what had occurred, without dragging this out, is they had slipped in time back about I don't know only 15 minutes or whatever it was, but it was in a kind of a virtually frozen world where there wasn't activity and movement as we have it in you know as we go along the timeline. Everything's active. Everything there was sort of unreal and was slowly being destroyed, as in time not being forever. It is fascinating. Yeah, fascinating. If you get a chance to see The Langoliers, you ought to.
 
 [00:30:03] Whitley Strieber:  
 So, so anyway, what happened was this: I went forward in time a short distance, probably about twenty twenty five years, and saw myself and my wife in a garden picking. I mean, we were doing something fairly prosaic. We were picking pecans off the ground.
@@ -393,10 +393,10 @@ No.
 Many years ago, I saw when I was a child, and it was about an airplane. You go midway across the Pacific. Well, at that point, at that about halfway across the Pacific, the halfway point, a little red light came on. Point of no return. Now that means if something goes wrong, you go forward. You're certainly not going back to where you took off from. And I've been saying on the air, I think mankind's little red light came on not very long ago.
 
 [00:33:20] Whitley Strieber:  
-Sometime in the late '80s. I think. I think it did too. I think you're absolutely right. We're going.
+Sometime in the late '80s. I think. I think it did too. I think you're absolutely right. We're going. We're going-
 
 [00:33:27] Art Bell:  
-We're going to whatever is next.
+To whatever is next.
 
 [00:33:28] Whitley Strieber:  
 But here's the thing about time, and about it becoming hyperconscious and getting to the point where human the human mind exits time. Does that mean that we then go back across time and rebuild ourselves, and we learn how to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap.
@@ -815,7 +815,7 @@ Well, indeed, and I was also struck by it. I thought it was very strange that Wr
 Camp David's very secure too.
 
 [01:02:46] Whitley Strieber:  
-Not that secure. Not as secure as I asked about Camp David. I asked about T. Here is another real secure one. Oh, I split its name, split my mind. But T. Here is a another base that's got a lot of a lot of high-level security there at it too, but this is the most secure.
+Not that secure. Not as secure as I asked about Camp David. I asked about- there's another real secure one. Oh, I- slip- its name has slipped my mind. But there's a- another base that's got a lot of a lot of high-level security there at it too, but this is the most secure.
 
 [01:03:09] Art Bell:  
 All right. Well, we'll leave it there.
@@ -969,10 +969,10 @@ I had an experience when I was about 13. I was abducted, and as you know, you kn
 I went through a period of that years ago. Yeah, I looked into that some years ago to write a novel about it.
 
 [01:09:14] Caller 4 (John):  
-Right, and I found that it really enhanced the experience, and I was able to cut off.
+Right, and I found that it really enhanced the experience, and I was able to cut off-
 
 [01:09:20] Whitley Strieber:  
-What do you mean?
+Enhanced it? What do you mean?
 
 [01:09:21] Caller 4 (John):  
 Well, I was having communications with these things, and then I was told that I should stop this channeling I was doing and this communication because it was an abomination, and I was told religious things, and I have spoken to a major UFO organization, and they've wanted to meet me, and they told me not to tell anybody about this because it's because people aren't ready to hear it.

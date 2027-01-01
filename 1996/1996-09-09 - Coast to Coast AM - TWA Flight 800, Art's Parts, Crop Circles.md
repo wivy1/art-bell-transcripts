@@ -820,16 +820,16 @@ And he wasn't a vampire. He because he pegged three vampires that go to that sch
 Well, I guess that's lucky for you.
 
 [00:59:15] Caller 10 (Maja):  
-Actually, it scares me.
+Actually, it scares the crap out of me.
 
 [00:59:17] Art Bell:  
-How can you know that he won't go to the vampires and identify the werewolves?
+How can- now, how can you know that he won't go to the vampires and identify the werewolves?
 
 [00:59:24] Caller 10 (Maja):  
-That's what scares me. This guy was not a vampire, but he was able to pick us and some vampires, and it. Well,
+That's what scares me. This guy was not a vampire, but he was able to pick us and some vampires, and it-
 
 [00:59:31] Art Bell:  
-Think of his incredible bargaining position.
+Well, think of his incredible bargaining position.
 
 [00:59:34] Caller 10 (Maja):  
 Yeah, I have no idea what his game is.
@@ -1662,7 +1662,7 @@ Well a lot of people have run stories, sir, but I've seen no absolute evidence n
 No, and you're not going to see an admission of guilt.
 
 [01:36:57] Art Bell:  
-All right, well then I don't, you know, I don't mind, I guess discussing the possibility, but until there is evidence, to just call up and give that like a ball score is pretty flippant and not fair. And I wouldn't say the Navy or the Air Force or the Army or anybody else shot it down until I had some sort of evidence. I don't want to believe that. I'm not saying it can't be so. It could be that it was a mistake, but I'll tell you, if we shot that airliner down by mistake and we're now covering it all up, then God help us, as a nation. It'll tear this country apart. So I wouldn't be flipping about it, and I hope to hell it's not true. First-time caller line, you're on the air.
+All right, well then I don't, you know, I don't mind, I guess discussing the possibility, but until there is evidence, to just call up and give that like a ball score is pretty flippant and not fair. And I wouldn't say the Navy or the Air Force or the Army or anybody else shot it down until I had some sort of evidence. I don't want to believe that. I'm not saying it can't be so. It could be that it was a mistake, but I'll tell you, if we shot that airliner down by mistake and we're now covering it all up, then God help us, as a nation. It'll tear this country apart. So I wouldn't be flippant about it, and I hope to hell it's not true. First-time caller line, you're on the air.
 
 [01:37:45] Caller 20:  
 Art?
@@ -2862,13 +2862,25 @@ Good morning, Mr. Bell. This is a socialist from Kansas City.
 Mmm.
 
 [02:23:48] Caller 32 (Socialist from Kansas City):  
-That's a bunch of crap about Gingrich. They don't malign him. Gingrich comes out when Susan Smith kid's drug died. Of course they, of course they, the left. Of course they, when that baby was cut out of that mother's womb, Gingrich said. "That's the that's a the ideal of the New Deal." You know, he's a master at using words for manipulation.
+That's a bunch of crap about Gingrich. They don't malign him. Gingrich comes out when Susan Smith kids dr- died.
+
+[02:23:55] Art Bell:  
+Of course they- of course they-
+
+[02:23:56] Caller 32 (Socialist from Kansas City):  
+He blamed the left.
+
+[02:23:57] Art Bell:  
+Of course they malign him.
+
+[02:23:57] Caller 32 (Socialist from Kansas City):  
+When that baby was cut out of that mother's womb, Gingrich said. "That's the that's a the ideal of the New Deal." You know, he's a master at using words for manipulation.
 
 [02:24:08] Art Bell:  
-The Democrats have had an attack out on Gingrich since day one. Who you Gingrich
+The Democrats have had an attack out on Gingrich since day one. Who are you kidding?
 
-[02:24:13] Caller 32 (Socialist from Kansas City):  
-Deserves an attack. He's the lowest of the low, and he represents look. Clinton's the only thing saving us from these Republicans. Saving us?
+[02:24:12] Caller 32 (Socialist from Kansas City):  
+Gingrich deserves an attack. He's the lowest of the low, and he represents look. Clinton's the only thing saving us from these Republicans. Saving us?
 
 [02:24:22] Art Bell:  
 Oh, please.
@@ -3150,7 +3162,13 @@ If you- if you grow up someday to to make to be a millionaire, you're going to t
 Money comes from work. Period. If I do the work and I earn it, it's mine. There should be no reason why I should have to pay it. I'm not making it. You were born. You or other socialist people that believe that the government needs it. I don't think the government needs my wages and my money. Why should they? If people, if it weren't welfare, maybe there is a hard time. They could stand welfare for a couple years, but then they ought to get out and try to find a job and work. It's not that hard. There are jobs everywhere.
 
 [02:36:26] Caller 32 (Socialist from Kansas City):  
-What do you mean? Most of people. This is the hardest working country in the world. Most of these poor people out here working two jobs, sometimes three jobs, and they're doing it because the man, the man won't won't hire him part time. The man...
+What do you mean?
+
+[02:36:26] Caller 33 (Ben):  
+All over the place.
+
+[02:36:27] Caller 32 (Socialist from Kansas City):  
+Most of people. This is the hardest working country in the world. Most of these poor people out here working two jobs, sometimes three jobs, and they're doing it because the man, the man won't won't hire him part time. The man...
 
 [02:36:38] Caller 33 (Ben):  
 No, the reason why they have to work two and three jobs is because half their money goes to taxes.

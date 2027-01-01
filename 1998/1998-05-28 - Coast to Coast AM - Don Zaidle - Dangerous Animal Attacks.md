@@ -915,7 +915,7 @@ What is your view of PETA?
 My view of PETA, I think they are among the most despicable people on the face of the earth, and I'll tell you why.
 
 [00:57:38] Art Bell:  
-Now, no minced words.
+Now, don't mince words.
 
 [00:57:40] Don Zaidle:  
 Anybody who makes statements such as "meat is murder" are insulting every murder victim and that murder victim's family. They are denigrating the entire human race by equating the death of an animal with the murder of a human being, and in my opinion, are somewhere below the Nazis of World War II Germany.
@@ -1416,7 +1416,7 @@ It turned serious.
 It passed a certain point, and it got real serious. Yeah.
 
 [01:19:36] Don Zaidle:  
-Well, yeah, exactly. Well, see, you know, the roughhouse play basically simulates a real fight, whether it be fight over a female, would be fight over a territory, whatever the case may be, and it simulates that. Well, it's not that great a leap to go from simulation or play, as we or want to call it, to the real thing. And so, you know, it's kind of like, you know, I mean, hell, when I was a kid, we would, you know, rustle, wrestle, and tussle and roughhouse. But by golly, sometimes you'd reach a point where that same instinct that humans possess, it would kick in, and by golly, we were trying to reduce the other guy to nothing but hair, eyes, and teeth.
+Well, yeah, exactly. Well, see, you know, the roughhouse play basically simulates a real fight, whether it be fight over a female, would be fight over a territory, whatever the case may be, and it simulates that. Well, it's not that great a leap to go from simulation or play, as we are wont to call it, to the real thing. And so, you know, it's kind of like, you know, I mean, hell, when I was a kid, we would, you know, rustle, wrestle, and tussle and roughhouse. But by golly, sometimes you'd reach a point where that same instinct that humans possess, it would kick in, and by golly, we were trying to reduce the other guy to nothing but hair, eyes, and teeth.
 
 [01:20:24] Art Bell:  
 I did say earlier, and then I stopped you. Yeah, I have way at the bottom of my list in ways to go is to be eaten. I wouldn't want to be eaten. And you were trying to make some sort of response to that, and I stopped you.
@@ -1524,7 +1524,7 @@ Well, okay, that. That right there tells me that your view of animals is anthrop
 Oh, I don't.
 
 [01:28:38] Don Zaidle:  
-Yes, the fact of the matter is, anything will fight back when you attack it. I mean, hell, even a grapefruit will squirt you in the eye for all it's worth when you attack it with a spoon. But, to say that the majority of domestic animal attacks are a you know a defensive response to some sort of attack on the part of the owner, that's I'm sorry, that is just simply not the case. The it's not anybody's fault per se, except in the sense that people have a unrealistic rose-colored view of animals as they have been indoctrinated, and so it's not really there. But they've been indoctrinated with that,
+The fact- yes, the fact of the matter is, anything will fight back when you attack it. I mean, hell, even a grapefruit will squirt you in the eye for all it's worth when you attack it with a spoon. But, to say that the majority of domestic animal attacks are a you know a defensive response to some sort of attack on the part of the owner, that's I'm sorry, that is just simply not the case. The it's not anybody's fault per se, except in the sense that people have a unrealistic rose-colored view of animals as they have been indoctrinated, and so it's not really there. But they've been indoctrinated with that,
 
 [01:29:21] Art Bell:  
 Like me.
@@ -1982,7 +1982,7 @@ I don't skin cats. But I will certainly keep you on for another hour, Don. So st
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:01:52] Art Bell:  
-Once again, words of love with animals. Soft words of love seem to work. I have a feeling Don may argue with that. We'll talk about it. Good morning, everybody. Don Zaidle is my guest. American Man-Killer is his book, and we'll get back to him in a moment. From time to time, I have Native Americans on the program, and they have a different attitude about animals. And Don, here's what somebody writes. Elizabeth writes the following: "Aren't under what rock did you find this guy? Did your talk with the Ghost Children, representatives of the Great Elders, fall on deaf ears? Aren't you just a bit too polite? Mother Earth will be served well when some beautiful creature who has every right to be here finally sinks its teeth into this poor soul's red neck." Otherwise, it was a favorable fax.
+Once again, words of love with animals. Soft words of love seem to work. I have a feeling Don may argue with that. We'll talk about it. Good morning, everybody. Don Zaidle is my guest. American Man-Killer is his book, and we'll get back to him in a moment. From time to time, I have Native Americans on the program, and they have a different attitude about animals. And Don, here's what somebody writes. Elizabeth writes the following: "Art, under what rock did you find this guy? Did your talk with the Ghost Children, representatives of the Great Elders, fall on deaf ears? Aren't you just a bit too polite? Mother Earth will be served well when some beautiful creature who has every right to be here finally sinks its teeth into this poor soul's red neck." Otherwise, it was a favorable fax.
 
 [02:02:59] Don Zaidle:  
 Elizabeth, you're a very nice lady. First of all, when she says rights,
@@ -2732,7 +2732,7 @@ Way too loud.
 I see.
 
 [02:34:52] Caller 16 (Dagney):  
-I'll yell louder. I have two cases where I would like for your guest's opinion on how nuts the media is, and or how nuts I am. We had a case in Chicago, heavily reported about a year ago, a child and dog in the alley at their home. Child. Charles is four, fourish, no more than five. Speeding car comes down the alley. The kid is breaking in the path. The dog is reported to have jumped up, taking its front two paws, pushed the child out of the way, and got hit himself. The dog by the car and killed. When all local media wins, the child says he pushed me away. The parents said that dog saved my child's life.
+I'll yell louder. I have two cases where I would like for your guest's opinion on how nuts the media is, and or how nuts I am. We had a case in Chicago, heavily reported about a year ago, a child and dog in the alley at their home. Child- child is four, fourish, no more than five. Speeding car comes down the alley. The kid is breaking in the path. The dog is reported to have jumped up, taking its front two paws, pushed the child out of the way, and got hit himself. The dog by the car and killed. When all local media wins, the child says he pushed me away. The parents said that dog saved my child's life. How-
 
 [02:35:41] Don Zaidle:  
 Here is a scenario as I envision it. The child is in the path of the car. He sees the car. He screams or makes some other sort of vocalization. The dog hears this and either thinking, you know, one of my other pack members is in trouble, or thinking, okay? The other pack member wants me to come over and play. Whichever the case may be, the dog runs over. He jumps up and puts his paws on the child, as you know, dogs do. Dogs jump up and put their feet on you, and the child, being small, he goes off balance, falls out of the way. The dog has no idea the car is coming, and the car hits him. Now that's how I envision that scenario. Of course, not being there, that's strictly a hypothetical. But based on what I know, that's one possible scenario as to what could have happened.

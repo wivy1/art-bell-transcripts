@@ -212,7 +212,7 @@ Yes.
 And let me tell you something. We will be well under the EPA limits in all areas of CO, NOx, SO2, and the VOCs and the ash.
 
 [00:17:31] Art Bell:  
-Well, that's a lot more than most smokestacks can claim, right?
+Well, that's a hell of a lot more than most smokestacks can claim, right?
 
 [00:17:34] Stan Abrams:  
 Right, and for instance, if you take a coal burner of equivalent size, 27 megawatts, they would produce CO, which is the greenhouse gas.
@@ -1004,7 +1004,7 @@ It's very likely. This period of intensified El Niños of the 1990s is certainly
 Really? Because you know people tend to say, well, you know, it's just the media. I mean, the media suddenly is swinging around, wielding words like El Niño, and it was always there. You know, big deal. Now we just talk more about it. But you're saying really that's not so. That El Niño is in fact more frequent, so it's not just the media wielding the word more frequently.
 
 [01:21:49] Paul Mayewski:  
-Now, in the '90s, the El Niño was more frequent than it has been for the last 100 years.
+Now, in the last- in the '90s, the El Niño was more frequent than it has been for the last 100 years.
 
 [01:21:56] Art Bell:  
 Ah.

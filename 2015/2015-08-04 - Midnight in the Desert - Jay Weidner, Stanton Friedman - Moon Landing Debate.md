@@ -478,10 +478,13 @@ Let's not take on Mars yet.
 And built cities.
 
 [00:48:44] Art Bell:  
-But Jay is saying we may have gone to the moon, but we did it with electromagnetic.
+But Jay is saying we may have gone to the moon, but we did it with electromagnetic-
 
-[00:48:50] Stanton Friedman:  
-And I have Nazi technology. There's a difference between an artist concept and a real photograph. In some ways, I guess that's what we're talking about. Although I hadn't thought of it that way. And all kinds of proposals have been made for big money. And that's what they're looking at is artist concept, which is not the same as a photograph. And I feel that way about a lot of the so-called Nazi technology. They were looking at it. They were thinking about it. That doesn't mean they built it or were able to. There's a little thing called money in between and time. Well, maybe I should mention here that when I worked at a long time ago at General Electric Aircraft Nuclear Propulsion Department in Cincinnati in 1958, we spent $100 million, and that was a budget that year. And that was a lot of money in 1958. We employed 3,500 people, of whom 1,100 were engineers and scientists. Now we're not talking six professors and 20 grad students. So there are a lot of I'll call them huge programs that have gone on. The stealth aircraft we spent $10 billion over 10 years in secret, mind you, the ANP program, the data was secret, but the existence of the program wasn't. So there have been some huge programs out there, and as I say, there's a difference between what you're talking about doing. I can show you beautiful pictures of an aircraft nuclear propulsion system, but it's not real.
+[00:48:51] Jay Weidner:  
+And I would point out-
+
+[00:48:52] Stanton Friedman:  
+I have Nazi technology. There's a difference between an artist concept and a real photograph. In some ways, I guess that's what we're talking about. Although I hadn't thought of it that way. And all kinds of proposals have been made for big money. And that's what they're looking at is artist concept, which is not the same as a photograph. And I feel that way about a lot of the so-called Nazi technology. They were looking at it. They were thinking about it. That doesn't mean they built it or were able to. There's a little thing called money in between and time. Well, maybe I should mention here that when I worked at a long time ago at General Electric Aircraft Nuclear Propulsion Department in Cincinnati in 1958, we spent $100 million, and that was a budget that year. And that was a lot of money in 1958. We employed 3,500 people, of whom 1,100 were engineers and scientists. Now we're not talking six professors and 20 grad students. So there are a lot of I'll call them huge programs that have gone on. The stealth aircraft we spent $10 billion over 10 years in secret, mind you, the ANP program, the data was secret, but the existence of the program wasn't. So there have been some huge programs out there, and as I say, there's a difference between what you're talking about doing. I can show you beautiful pictures of an aircraft nuclear propulsion system, but it's not real.
 
 [00:50:35] Jay Weidner:  
 What's your reaction then to Ben Rich's statement that they're 70 years ahead of conventional technologies? Why would he lie like that?

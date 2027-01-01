@@ -1703,7 +1703,7 @@ My answer is a little mixed. I have a plasma TV, Michael. Being honest with you,
 Okay, well then we'll just speak for me.
 
 [02:16:18] Art Bell:  
-But on the other hand, Michael, I love McDonald's. I mean, give me a quarter pounder any day of the week. Just having fun. We're going to go to the phones, Michael. Oh wait, no, there is one more question that I want to plunder you with, if I can, or is it pummel? I this vaccine controversy you were mentioning yourself vaccines earlier as one great perhaps defense. There's a big controversy that's been going on. They had Marines that refused to take vaccinations, and I'll just ask you outright, Michael, do you think there's any reasonable basis on which these people are refusing to take these vaccines?
+But on the other hand, Michael, I love McDonald's. I mean, give me a quarter pounder any day of the week. Just having fun. We're going to go to the phones, Michael. Oh wait, no, there is one more question that I want to plunder you with, if I can, or is it pummel? I this vaccine controversy you were mentioning yourself vaccines earlier as one great perhaps defense. There's a big controversy that's been going on. Heck, they had Marines that refused to take vaccinations, and I'll just ask you outright, Michael, do you think there's any reasonable basis on which these people are refusing to take these vaccines?
 
 [02:17:04] Michael Fumento:  
 No, pure panic. I've written on this repeatedly. People can go to my website at `fumento.com` and just-
@@ -2411,10 +2411,16 @@ Is a human is more like a guinea pig, a hamster, or a bullfrog?
 I'm willing to believe what the AMS Research Center is using as one of the criteria for determining what is carcinogenic or not. I don't think you are qualified.
 
 [02:49:04] Michael Fumento:  
-To use an LD50 to determine
+And so you use an LD50 to determine carcinogenesis?
 
 [02:49:06] Caller 9 (Chris):  
-No, LD50. I agree with you that LD50 would be a totally- We're discussing things that are probably too scientific for the average audience, but LD50 would be totally inappropriate. But on vaccines, I will tell you that you should read against all evidence, which lists 900 medical references showing that vaccines have absolutely no effect on epidemics, and then look into the research on the toxicity of vaccines that show that they are extremely toxic, that destroy children's brains, and I think you should sift medical science in a different way. That you.
+No, LD50, LD50.
+
+[02:49:07] Michael Fumento:  
+Is that what you do?
+
+[02:49:08] Caller 9 (Chris):  
+I agree with you that LD50 would be a totally- We're discussing things that are probably too scientific for the average audience, but LD50 would be totally inappropriate. But on vaccines, I will tell you that you should read against all evidence, which lists 900 medical references showing that vaccines have absolutely no effect on epidemics, and then look into the research on the toxicity of vaccines that show that they are extremely toxic, that destroy children's brains, and I think you should sift medical science in a different way. That you.
 
 [02:49:37] Michael Fumento:  
 And does it talk about UFO abductions where the person is impregnated and then returned to Earth on demon children?

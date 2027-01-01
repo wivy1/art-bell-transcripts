@@ -257,10 +257,10 @@ What I can do is predict where it will happen and when it will happen, and if I'
 But there are so many things that drag on the whole UFO concept, and I'll just present them to you, and you knock them down as you will. One is, if they wanted contact, it would be easy. I mean, they could land. They don't have to land and talk to a Swiss farmer. I don't think they do. You know, or guys in Oklahoma, or even guys here in Nevada. They could just land on the White House lawn and or the UN or something or another and initiate contact, right?
 
 [00:30:33] Stanton T. Friedman:  
-No. I mean, they could, I suppose, if they wanted to, but I don't talk to the squirrels in my backyard. You see, one of the there are three areas where astronomers really go astray.
+No. I mean, they could, I suppose, if they wanted to, but I don't talk to the squirrels in my backyard. You see, one of the there are three areas where astronomers really go astray. One of them-
 
 [00:30:45] Art Bell:  
-One of them actually regard us as squirrels, or as we would regard squirrels.
+Think they actually regard us as squirrels? Or as we would regard squirrels?
 
 [00:30:51] Stanton T. Friedman:  
 Hey, I don't talk to the squirrels in my backyard. Their technology, if they're coming here, is far more advanced than ours. Their behavior, I think, has to be much more advanced. We're a primitive society whose major activity is tribal warfare. But that's true. Like the three areas that the SETI specialists does that sound better than cultists? All right, I'll be the guy.

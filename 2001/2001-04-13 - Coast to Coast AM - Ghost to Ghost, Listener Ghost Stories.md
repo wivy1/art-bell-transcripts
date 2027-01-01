@@ -19,7 +19,7 @@ Calling from Winnipeg, Manitoba, Canada.
 Canada, yes, sir.
 
 [00:09:01] Caller 1:  
-See you on CJOB here.
+See you're on CJOB here.
 
 [00:09:03] Art Bell:  
 Right.
@@ -142,7 +142,13 @@ I don't suppose when you sold that house that you disclosed to this happy little
 Well, at the time I wasn't old enough to have that kind of contact to give that information, but-
 
 [00:15:33] Art Bell:  
-You mean you didn't say, "Mommy, Daddy, you've got to tell them."
+You mean you didn't say, "Mommy, Daddy-"
+
+[00:15:35] Caller 3 (Frank):  
+No.
+
+[00:15:35] Art Bell:  
+"You've got to tell them."
 
 [00:15:36] Caller 3 (Frank):  
 Well, actually, I have a grandmother who was babysitting that evening, and she does remember me running out of my room screaming, but yeah.
@@ -268,10 +274,16 @@ Me and my friend, we practice coffee drinking at restaurants late at night, talk
 Yes.
 
 [00:23:14] Caller 4:  
-We like to talk about your show over coffee, but anyway, I told him about that experience one night. I told him, and he and I- he says, "Well, I had the same experience, the same thing." Yeah. And I said, "Did it have horns on its head?" He said, "Yeah." And I said, something similar to you said, and it backed down the hallway. I didn't tell him one point of this. I said, "Well, tell me what it looked like." He said, "Well, the horns weren't really horns; it was like a Viking cap." I looked at my friend and said, "I didn't tell- I did not tell you this part about it."
+We like to talk about your show over coffee, but anyway, I told him about that experience one night. I told him, and he and I- he says, "Well, I had the same experience, the same thing." Yeah. And I said, "Did it have horns on its head?" He said, "Yeah." And I said, something similar to you said, and it backed down the hallway. I didn't tell him one point of this. I said, "Well, tell me what it looked like." He said, "Well, the horns weren't really horns; it was like a Viking cap." I looked at my friend and said,
+
+[00:23:39] Art Bell:  
+Ah, the lineage.
+
+[00:23:39] Caller 4:  
+"I didn't tell- I did not tell you this part about it."
 
 [00:23:41] Art Bell:  
-Yeah, the lineage.
+Yeah, the lineage question.
 
 [00:23:42] Caller 4:  
 But that's what it was. It was a Viking cap. I didn't tell him that, but we both had the same experiences. He both said something similar, and his, instead of, you know, just out of the room, his was in the hallway, and it walked down the hallway and disappeared. But it was like a huge Viking.
@@ -1387,7 +1399,7 @@ I hit him.
 You hit them?
 
 [01:23:20] Caller 17:  
-I hit the ghost. Now, if you can imagine, I have two teenage girls.
+I hit the ghost. Now, if you can imagine, I have two teenage girls with me.
 
 [01:23:28] Art Bell:  
 Did you feel a thump?
@@ -1840,7 +1852,7 @@ Actually haunted.
 Oh yeah. Well, the whole thing was started by the local Jaycees, and they were just doing it as a fundraiser, and I got yanked in.
 
 [01:46:10] Art Bell:  
-Jaycees is usually pretty nice.
+Jaycees are usually pretty nice.
 
 [01:46:11] Caller 23 (Jim):  
 Oh yeah, yeah, yeah. Great bunch of people.

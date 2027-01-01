@@ -1447,7 +1447,7 @@ That's really something. That's really something. Well, all right. What we're go
 We can talk about that.
 
 [01:16:53] Art Bell:  
-All right, good. We will talk about that. Is about Papa. He's a Rolling Stone. It's gone.
+If you- All right, good. We will talk about that. Is about Papa. He's a Rolling Stone. It's gone.
 
 [01:18:40] Ross Mitchell:  
 Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
@@ -1506,7 +1506,10 @@ Okay.
 Either that, or just leave it blank, and you know they may never even ask him
 
 [01:22:31] Caller 9 (Joe):  
-Because I visited California this past summer and I talked to several people and they didn't even think it'd be a problem, but I just wanted your advice on it.
+Because I had visited California this past summer and I talked to several people and they didn't even think it'd be a problem, but I just wanted your advice on it.
+
+[01:22:39] Art Bell:  
+Caller, caller, I-
 
 [01:22:39] Edmund Pankau:  
 I don't think, especially from 10 years ago, that's not going to be in a computer system that's going to come up anywhere. Now, if there was a warrant for your arrest,
@@ -1707,10 +1710,10 @@ You can go to Honduras. You can go to Belize. You can go to most the islands of 
 Without a passport. How then? How do you come back?
 
 [01:28:51] Edmund Pankau:  
-Why come back?
+Why come back? Or if you do-
 
 [01:28:52] Art Bell:  
-Or in other words, you don't come back.
+In other words, you don't come back.
 
 [01:28:54] Edmund Pankau:  
 You get the new ID over there and come back as the new ID. You come back as
@@ -1863,7 +1866,7 @@ Oh, certainly. What you would do is set up a bank account in the U.S., a trust a
 Now, my question on that is, by all that's righteous with the government, you're supposed to inform them of your living address, and
 
 [01:33:42] Art Bell:  
-Yeah, well, obviously,
+Yeah, well, obviously you wouldn't-
 
 [01:33:44] Edmund Pankau:  
 Where does it say that?
@@ -3047,7 +3050,7 @@ Right?
 And I was wondering how does that happen? Do you know any of the mechanics of Social Security, or--
 
 [02:27:39] Edmund Pankau:  
-Well, there's no social security number given that's valid for employment or not. There's code in the Social Security number, and it goes like this: the first three digits of your Social Security number tell the state it was issued. So each state has a number of codes, and it tells the state. That's the first three digits.
+Well, there's no social security number given that's valid for employment or not. There's a code in the Social Security number, and it goes like this: the first three digits of your Social Security number tell the state it was issued. So each state has a number of codes, and it tells the state. That's the first three digits.
 
 [02:28:00] Art Bell:  
 Really.

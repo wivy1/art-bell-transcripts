@@ -1184,7 +1184,7 @@ I think that that probably was a way of controlling. You know, I've had people s
 Well, that's another thing too. I was going to ask if you've ever found for my friends or people, well, strangers even. I just I've only a few times have heard voices where I thought I was losing my mind. And as I've gotten older, I accept it more.
 
 [01:34:07] Sylvia Browne:  
-Like Art and I were talking about earlier, it's not the most pleasant thing to have happen to you in the world of which there seems to be the normality, whatever the hell that means, is that people just don't usually go around and hear voices and see things. But
+Well, it's not the most- like Art and I were talking about earlier, it's not the most pleasant thing to have happen to you in the world of which there seems to be the normality, whatever the hell that means, is that people just don't usually go around and hear voices and see things. But
 
 [01:34:22] Caller 5 (Jenny):  
 Right, yeah.

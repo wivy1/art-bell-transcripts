@@ -205,7 +205,7 @@ Obviously, they're going to see the mast first, Jon. Of course they are.
 The old wives' tale is that when a ship travels away from you as it goes beyond the horizon, you're supposed to be able to see the you know the bottom sort of travel away from you last. But if you actually look at a ship that travels beyond the horizon with a telescope, you'll see that it is actually just perfectly perpendicular to the horizon. It just sort of seems to go behind the horizon because that's how the laws of perspective work.
 
 [00:16:14] Josh Grindlay:  
-Jon, no, no, you see the mast disappear last.
+No, Jon. No, no, you see the mast disappear last.
 
 [00:16:18] Jon the Morgile:  
 Have you looked at the pictures or the videos, Doctor?
@@ -241,7 +241,13 @@ That's right.
 We don't see the bottom of the buildings, Doctor, but that's because of the laws of perspective.
 
 [00:17:31] Josh Grindlay:  
-The laws? What? Perspective has nothing to do with it.
+No, no, it's not.
+
+[00:17:32] Art Bell:  
+The laws? What?
+
+[00:17:33] Josh Grindlay:  
+Perspective has nothing to do with it.
 
 [00:17:36] Jon the Morgile:  
 Doctor, with all due respect, perspective has everything to do with it. The curvature of the Earth-you can measure it simply by its 8 inches times the mile squared-and that's how much drop should occur every mile away from the observer's eye. So it's 8 inches per mile squared. So if it's one mile, it's simply an 8-inch drop, and if it's 2 miles, the mile squared, so it's four times 8 inches, which is a 32-inch drop. At 3 miles, it's nine times eight, that's 72-inch drop. And when you get out to 50 miles, those buildings should be based a full quarter mile below the horizon, and they should be angled away from your perspective. But instead, we can see them perpendicular to the horizon, perfectly vertical, perfectly visible from well over 50 miles away.
@@ -442,7 +448,13 @@ That's remarkable because it's contradicting all the evidence we've just been ta
 Yeah, that's a good question. And until you know we fly up there and see, I don't think anybody really knows. Sure, we can look at the light and we can theorize that the sun is 93 million miles away. But really, the same mathematics that's used to prove the sun is 93 million miles away can actually be used to prove that the sun's about 3,000 miles away.
 
 [00:27:35] Art Bell:  
-Oh my goodness, Jon! All right, well you know that's a great place to break. No, we got a break. We got a break. We have to break here. Everybody hold it. We'll be right back.
+Oh my goodness, Jon! All right, well you know that's a great place to break.
+
+[00:27:38] Josh Grindlay:  
+Well, wait, let's just for a - what about the moon? Those Apollo astronauts -
+
+[00:27:39] Art Bell:  
+No, we got a break. We got a break. We have to break here. Everybody hold it. We'll be right back.
 
 [00:28:19] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Scientists are working on what might be considered the option of last resort for global warming. Researcher Sudanshu Jain said it's an insurance policy. It's called the Marine Cloud Brightening Project, and it's designed to fight global warming by making clouds over the ocean thicker and brighter, so they reflect more sunlight and cool the planet. The Sunnyvale team has reached a milestone with a high-pressure nozzle that uses salt water and looks like a normal water spray. But it took scientists a year to come up with the exact rate, flow and pressure, so that the water droplets come out to the perfect size. Robert Wood, one of the top atmospheric scientists in the world, says we owe it to the future generations to study it now.
@@ -743,7 +755,13 @@ A gazillion light years away, and
 That trumps the measurable fact that the Earth is flat and stationary. The pretty pictures.
 
 [00:44:05] Josh Grindlay:  
-Well, it doesn't trump anything, Jon. This is reality. This is the world we live in. It is the world that the Greeks understood 2,000 years ago. You're just
+Well, it doesn't trump anything, Jon. This is reality. This is the world we live in.
+
+[00:44:09] Jon the Morgile:  
+It is rea-
+
+[00:44:10] Josh Grindlay:  
+This is the world that the Greeks understood 2,000 years ago. You're just
 
 [00:44:14] Jon the Morgile:  
 Well, they theorized it 2,000 years ago.
@@ -1595,7 +1613,19 @@ Oh, this is what science is all about questioning, questioning.
 No, it isn't, sir. Because I've already proved to you in this conversation that the world is flat and stationary.
 
 [01:18:21] Josh Grindlay:  
-No, you have not. But then you think you have. But your proof is demonstrably wrong, and I'm not going to go back over it. I've pointed out to you. No, you've ways that your so-called proof is ridiculous. We can measure distances. Haven't even considered that we're living on a spherical surface. So we're not going to go back over this again. This is where we started an hour and a half ago. So again, the tragedy is you're just denying intellectual history and thinking. It has nothing to do with being led astray. It's the opposite. It's the exact opposite. What science does is to confront the very primitive ways we could only understand our world back in prehistoric times. What you're proposing is, of course, exactly what everybody thought more or less must be the case. We're on a flat earth. It began as a on the back of a turtle or God knows what. All of this has taken over tens of thousands of years, but really only over the last 500 years, 2,000 years. Again, going back to the Greeks, to finally be clarified, and there's no fakery or you know misleading thing going on, but which is of course what you require to make your theory stand up in light of all the evidence. And when you say that NASA is fake-
+No, you have not. But then you think you have. But your proof is demonstrably wrong, and I'm not going to go back over it. I've pointed out to you. No, you've ways that your so-called proof is ridiculous. We can measure distances.
+
+[01:18:35] Jon the Morgile:  
+You haven't even considered-
+
+[01:18:36] Josh Grindlay:  
+Can tell that we're living on a spherical surface. So-
+
+[01:18:40] Jon the Morgile:  
+We're not.
+
+[01:18:41] Josh Grindlay:  
+We're not going to go back over this again. This is where we started an hour and a half ago. So again, the tragedy is you're just denying intellectual history and thinking. It has nothing to do with being led astray. It's the opposite. It's the exact opposite. What science does is to confront the very primitive ways we could only understand our world back in prehistoric times. What you're proposing is, of course, exactly what everybody thought more or less must be the case. We're on a flat earth. It began as a on the back of a turtle or God knows what. All of this has taken over tens of thousands of years, but really only over the last 500 years, 2,000 years. Again, going back to the Greeks, to finally be clarified, and there's no fakery or you know misleading thing going on, but which is of course what you require to make your theory stand up in light of all the evidence. And when you say that NASA is fake-
 
 [01:19:44] Jon the Morgile:  
 Well, actually the simple verifiable truth

@@ -107,10 +107,16 @@ One down, one to go.
 That's right.
 
 [00:14:48] Peter Gersten:  
-Well, best of luck with that. But unfortunately, for several reasons, the statement isn't well. The statement could be considered defamatory, but it's not actionable. It might even be opinion, and opinion is not actionable. Right. No, they're probably going to get away with this, but I, you know, the question is why. Yeah. Doesn't make any sense. Why would they do that?
+Well, best of luck with that. But unfortunately, for several reasons, the statement isn't well. The statement could be considered defamatory, but it's not actionable. It might even be opinion, and opinion is not actionable.
 
-[00:15:13] Art Bell:  
-Now, the papers you mentioned would constitute, in my mind, a test market. In other words, they didn't do this fully nationally. So, if they only did it in three markets, they're testing it for some reason.
+[00:15:03] Art Bell:  
+Right. No, they're probably going to get away with this, but I, you know, the question is why?
+
+[00:15:10] Peter Gersten:  
+Yeah. Doesn't make any sense.
+
+[00:15:12] Art Bell:  
+Why would they do that? Now, the papers you mentioned would constitute, in my mind, a test market. In other words, they didn't do this fully nationally. So, if they only did it in three markets, they're testing it for some reason.
 
 [00:15:30] Peter Gersten:  
 I'm trying to find out how many markets had actually appeared, and I'm not sure. They probably are testing it for whatever reason. Alien abductions is becoming more in the public forum. Unfortunately, with this advertisement, it's not in a positive way; it's in a negative way. But I guess any kind of publicity, in a way, is good and you know, quote unquote, good.

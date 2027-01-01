@@ -1928,7 +1928,13 @@ As if that wasn't amazing. There is how am I going to describe this? There's a f
 Okay.
 
 [01:35:59] Bob Lazar:  
-This apparently, from what was described to me, is a tuned pipe, almost like waveguides are tuned for microwaves to pass through.
+This apparently, from what was described to me, is a tuned pipe, almost like-
+
+[01:36:05] Art Bell:  
+Resonant.
+
+[01:36:05] Bob Lazar:  
+Waveguides are tuned for microwaves to pass through.
 
 [01:36:09] Art Bell:  
 Would be resonant.
@@ -2858,7 +2864,7 @@ In Burbank?
 Yeah, Burbank, California. You worked in the '80s. What time do you work at Groom Lake facility?
 
 [02:26:56] Bob Lazar:  
-What time? The time is varied.
+What time? The times varied.
 
 [02:26:58] Caller 12:  
 No, I sorry. I mean the year.
