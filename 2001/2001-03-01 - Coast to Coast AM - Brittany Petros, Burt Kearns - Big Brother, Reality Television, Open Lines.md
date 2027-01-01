@@ -457,7 +457,7 @@ Yeah.
 Did you ever hear guys snore like that?
 
 [00:23:53] Brittany Petros:  
-They were bad. Burt was horrible. He was the loudest snorer.
+They were bad. Curtis was horrible. He was the loudest snorer.
 
 [00:23:58] Art Bell:  
 Yeah.

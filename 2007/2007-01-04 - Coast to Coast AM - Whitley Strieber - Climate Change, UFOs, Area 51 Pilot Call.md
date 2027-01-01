@@ -995,7 +995,7 @@ Well, I don't know about that. They could have been, I guess. Certainly not the 
 Well, until you get to the smoking rock, you really can't call it a meteor.
 
 [01:54:17] Whitley Strieber:  
-Well, the object that hit in initially, I mean, they're going to say it's a meteor and the thing that hit in Freehold Township. But depending on its composition, it could be. I mean, you didn't notice what it was. It's a very it was a very strange event, and what made it strange was that the object would be traveling at such a speed, such a velocity, that it would crash through a roof of a house and embed itself in a wall. It was going faster than it would have gone if it was simply falling. In other words, it was going much faster. It was it had velocity of its own, and yet it wasn't hot. showed no evidence. It shows no evidence, no obvious evidence of being scorched. What's going on there?
+Well, the object that hit in initially, I mean, they're going to say it's a meteor and the thing that hit in Freehold Township. But depending on its composition, it could be. I mean, who knows what it was? It's a very it was a very strange event, and what made it strange was that the object would be traveling at such a speed, such a velocity, that it would crash through a roof of a house and embed itself in a wall. It was going faster than it would have gone if it was simply falling. In other words, it was going much faster. It was it had velocity of its own, and yet it wasn't hot. showed no evidence. It shows no evidence, no obvious evidence of being scorched. What's going on there?
 
 [01:55:12] Art Bell:  
 I don't know. But when you add all this up, are we in the middle of or the beginning of another big UFO flap?

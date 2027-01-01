@@ -14,7 +14,7 @@ Well, Art, you tell you, I don't, you know, I don't know. I wish I had the answe
 Well, again, remember well, I don't know when you lose so much of the radio station, that's not going to slip by you.
 
 [00:10:18] Ted Randall:  
-Well, no, what I'm talking about is the other odd things. In other words, we could have been so absorbed in just replacing equipment. What kind of tipped me off is on my way in, our station secretary Jennifer told me she says, "Well, you know, we found a dead bird in the back, and then she said there was two dead birds, and there was three dead birds."
+Well, no, what I'm talking about is the other odd things. In other words, we could have been so absorbed in just replacing equipment. What kind of tipped me off is on my way in, our station secretary Jennifer told me she says, "Well, you know, we found a dead bird in the back," and then she said there was two dead birds, and there was three dead birds.
 
 [00:10:41] Art Bell:  
 And dead birds. Now these are, and I've got pictures of these birds on my website, folks. At least a couple of photos. You really ought to take a look at them. These are small birds. These are not birds that would have gone across any power lines. They could. They're not big enough to have gone across power lines, as you will see obviously when you look at the photos. These birds are fried. Fried. Is that an accurate description?

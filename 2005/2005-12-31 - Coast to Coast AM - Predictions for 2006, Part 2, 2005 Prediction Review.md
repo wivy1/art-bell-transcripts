@@ -1701,13 +1701,19 @@ Okay. This is Anthony from Florida.
 Yes.
 
 [01:10:33] Caller 28 (Anthony):  
-And I predict that sometime this year, probably around summer, that Florida or somewhere in the East Coast is going to be hit by a big tidal wave. And the reason why I say that, I had a dream that when I woke up, it was so so powerful. When I woke up, every stitch of clothing was soaking wet. But anyway, I forgot all about it until I went down to the library to do some research. And I was reading a book, and I happened to see this guy pass another guy a paper, look like a computer printout. And I asked him, I said, "Excuse me, could I see that?" I said, "It's a new storm coming." He said, "No." The guy that was sitting down, he was passing it to. He said, "No, this is a dream that he had." And when I saw the picture, it was a state of Florida being covered with Florida. I mean, water. Like, oh my God! I mean, the hair stood up on my arms when I saw it.
+And I predict that sometime this year, probably around summer, that Florida or somewhere in the East Coast is going to be hit by a big tidal wave. And the reason why I say that, I had a dream that when I woke up, it was so so powerful. When I woke up, every stitch of clothing was soaking wet. But anyway, I forgot all about it until I went down to the library to do some research. And I was reading a book, and I happened to see this guy pass another guy a paper, look like a computer printout. And I asked him, I said, "Excuse me, could I see that?" I said, "Is a new storm coming?" He said, "No." The guy that was sitting down, he was passing it to. He said, "No, this is a dream that he had." And when I saw the picture, it was a state of Florida being covered with Florida. I mean, water. Like, oh my God! I mean, the hair stood up on my arms when I saw it.
 
 [01:11:21] Art Bell:  
 Could it have been a hurricane?
 
 [01:11:23] Caller 28 (Anthony):  
-No, we both we became very good friends. This Jewish guy, and we both said, "Tidal wave." This was not it.
+No, we both we became very good friends. This Jewish guy, and we both said -
+
+[01:11:28] Art Bell:  
+Tidal wave.
+
+[01:11:29] Caller 28 (Anthony):  
+This was not it.
 
 [01:11:31] Art Bell:  
 Well, there are islands in the Atlantic, mid-Atlantic, that were they to have a major landslide collapse, could indeed cause the kind of tidal wave you're talking about that would hit the U.S. East Coast, and Florida could certainly be hit.

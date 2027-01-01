@@ -230,7 +230,7 @@ Now we're back to oil. I don't think that anything we would do in Afghanistan wo
 That's true. That's why it's even more senseless. And in one respect,
 
 [00:15:33] Art Bell:  
-Well, no, wait a minute. So you're saying that if we were going to war to keep oil coming, that'd be all right. But since we're not, it's not.
+Well, no, wait a minute. So you're saying that if we were going to war to keep oil coming, that'd be all right, but since we're not, it's not?
 
 [00:15:41] Caller 2 (Michael):  
 Well, having read Mr. bin Laden's papers and stuff and what have you on the net. He's pretty much pissed off at the Western world because we got our feet on their ground over there. And you know that aside, the reason we're there.

@@ -2131,7 +2131,7 @@ No.
 Just that he wasn't coordinated enough for the senior DI.
 
 [02:28:55] Art Bell:  
-So he got a knee operation.
+So he got a knee operation?
 
 [02:28:57] Caller 28:  
 No, he said, "No, you're not sick. Get out of the rack and give me ten." I mean, so I mean, it's a person's responsibility to take charge of themselves.

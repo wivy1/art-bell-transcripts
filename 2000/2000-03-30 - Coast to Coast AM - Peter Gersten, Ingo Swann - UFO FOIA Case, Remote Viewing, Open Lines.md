@@ -245,7 +245,7 @@ Well, probably not. But still, in all, they should have found something on flyin
 Well, that-that brings up a good point. Before we get into the judge's conclusion, let me just mention that what I am what I will be doing next week is calling the individuals within the Department of Defense that provided the affidavits. And now that the lawsuit is over, I can call them directly. I would be calling McBride and Dunn and asking them for the various responses to the 200 emails and to the search.
 
 [00:15:38] Art Bell:  
-Now, McBride and Dunn would be the law firm representing the DoD.
+Now, McBride and Dunn would be the law firm representing the DoD?
 
 [00:15:42] Peter Gersten:  
 No, McBride is, I believe, the in charge of the FOIA section within the Joint Chiefs of Staff, and Dunn is in charge of the DARPA section.
@@ -1310,7 +1310,13 @@ One would certainly think so. Yes.
 Oh no, no. One has to know that. I mean, people don't run around and pour money into something that doesn't work. I mean, that's our whole system.
 
 [01:31:40] Art Bell:  
-Are you making no? Wait a minute. Are you making that statement about our government? Anybody that they don't pour things, money into things that don't work.
+Are you making- No, wait a minute. Are you making that statement about our government?
+
+[01:31:44] Ingo Swann:  
+Anybody.
+
+[01:31:45] Art Bell:  
+That they don't pour things, money into things that don't work?
 
 [01:31:47] Ingo Swann:  
 Right. If they know it doesn't work, then they don't pour money into it.

@@ -974,7 +974,7 @@ And make the last floor on top, number seven, lower than the tube. There, put th
 Whatever.
 
 [01:05:04] Red Elk:  
-And it is what, how you've gone on this planet on our surface, how you've gone, where you go immediately, like the Christ, he went up to the Father. He went up to the seventh heaven. But people, the normal people who don't call themselves oh gee, many of them don't even call themselves a God believer, but they do good. They do nice things. They don't. They're not a pain in the neck, and they don't live for self. And you know they're not ego on two feet. They go. They get to go into number one heaven.
+And it is what, how you've grown on this planet on our surface, how you've grown, where you go immediately, like the Christ, he went up to the Father. He went up to the seventh heaven. But people, the normal people who don't call themselves oh gee, many of them don't even call themselves a God believer, but they do good. They do nice things. They don't. They're not a pain in the neck, and they don't live for self. And you know they're not ego on two feet. They go. They get to go into number one heaven.
 
 [01:05:42] Art Bell:  
 Uh-huh.

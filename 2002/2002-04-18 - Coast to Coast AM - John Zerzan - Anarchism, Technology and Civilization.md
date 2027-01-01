@@ -1847,7 +1847,7 @@ Well, no, that's it seems unlikely, but I don't yeah we don't really know everyt
 We don't, and it may well be that there were more chemicals in use, and that that made it an easier time. There are people who argue that you know.
 
 [02:47:48] John Zerzan:  
-Yeah, McKenna, a fellow named McKenna, argues that I think.
+Yeah, McKinnon, a fellow named McKinnon, argues that, I think.
 
 [02:47:51] Art Bell:  
 Yeah, yeah, yeah.

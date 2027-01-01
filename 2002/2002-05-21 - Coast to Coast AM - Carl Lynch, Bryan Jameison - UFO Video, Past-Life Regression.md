@@ -674,7 +674,7 @@ Well, they could come from a lot of different places. This would fall right into
 Yes, of course.
 
 [00:48:09] Bryan Jameison:  
-You're convinced. I'm sure that there is. And what I've done, not by design. I certainly wasn't planning on it, but from the very early days, because I went into it open ended. I didn't have any answers already that I wanted to get verified. I went into it cold turkey, and so we ended up regressing people into past lives that took place off planet, for that matter, out of this galaxy.
+And you're convinced, I'm sure, that there is. And what I've done, not by design. I certainly wasn't planning on it, but from the very early days, because I went into it open ended. I didn't have any answers already that I wanted to get verified. I went into it cold turkey, and so we ended up regressing people into past lives that took place off planet, for that matter, out of this galaxy.
 
 [00:48:34] Art Bell:  
 Okay.

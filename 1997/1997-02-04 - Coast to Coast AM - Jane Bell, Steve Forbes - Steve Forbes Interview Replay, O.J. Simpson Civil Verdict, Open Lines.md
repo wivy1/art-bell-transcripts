@@ -4308,7 +4308,13 @@ And what do you want? What do you want to know?
 I want to know. I'm sure you spoke of it before on your program, and I've just missed it. If maybe any of your remote viewers found or believe that it's legit.
 
 [02:45:10] Art Bell:  
-Never asked. Never asked. No.
+Never asked.
+
+[02:45:11] Caller 63:  
+Never asked?
+
+[02:45:12] Art Bell:  
+Nope.
 
 [02:45:12] Caller 63:  
 It was a curious book, and I just I didn't know whether or not to take it serious.

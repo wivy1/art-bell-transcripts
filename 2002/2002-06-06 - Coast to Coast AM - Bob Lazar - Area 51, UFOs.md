@@ -1340,7 +1340,7 @@ Yeah, identical. And anyway, I got to see the lecture, and you know, time passed
 People might not know EG&G is I think they're a contractor for Area 51 for the test site.
 
 [01:04:45] Bob Lazar:  
-For the test site, right? They their EG&G measurements. In fact, those are the guys that, in fact, Edgerton, who's the E in EG&G, is the guy I think that invented the flash, the xenon flash bulb or high speed flash photography, something like that. Because EG&G started out as the company that came up with a way to photograph the atomic tests, which was really difficult. And
+For the test site, right? They their EG&G measurements. In fact, those are the guys that, in fact, Edinger, who's the E in EG&G, is the guy I think that invented the flash, the xenon flash bulb or high speed flash photography, something like that. Because EG&G started out as the company that came up with a way to photograph the atomic tests, which was really difficult. And
 
 [01:05:15] Art Bell:  
 Yeah,

@@ -2819,7 +2819,7 @@ Oh, I'm sorry, Art. Very little time. This is Keith from Hamilton, Ontario.
 Yes, Keith.
 
 [02:41:19] Caller 41 (Keith):  
-Had a couple of questions for you, but two people stole my thunder about baseball and follow.
+Had a couple of questions for you, but two people stole my thunder about baseball and Falwell.
 
 [02:41:24] Art Bell:  
 Yes.

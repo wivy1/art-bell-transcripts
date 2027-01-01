@@ -2757,7 +2757,7 @@ And what would I discover?
 Well, I think you find that he is doing a lot like Hitler too. It's to emphasize points. He's trying to control what we feel, even though everything is going the wrong way. He's trying to take control of it, and it just across TV. It just irks me.
 
 [02:06:12] Art Bell:  
-So what we're viewing then is Bill Clinton's slow descent into psychosis.
+So what we're viewing then is Bill Clinton's slow descent into psychosis?
 
 [02:06:18] Caller 28 (Marie):  
 Well, I don't think it's into psychosis more than it's trying to take control.
@@ -3788,11 +3788,17 @@ They are afraid they will not get one again.
 [02:49:02] Caller 38 (Charlie, Big C):  
 The inevitable tide is turning. You don't. And I'm. You want to know something? I'm happy that you do not see that the tide is turning because when because by the time you realize that it's going to be too late for you. And I think that'll be and I think that'll be best for this country. You're going to wake up. You're going to wake up.
 
-[02:49:20] Caller 41:  
-That the militia as a whole will not tolerate that.
+[02:49:19] Caller 41:  
+If you do not understand that the militia as a whole will not tolerate that.
 
-[02:49:24] Caller 38 (Charlie, Big C):  
-The militia will be turned. Let me tell you something. All you guys are a bunch of hicks with some gun racks on the back of your trucks. You guys are in the minority. You guys are going to lose. That's the bottom line. You deserve to lose.
+[02:49:25] Caller 38 (Charlie, Big C):  
+The militia-
+
+[02:49:25] Caller 41:  
+The militia will be turned-
+
+[02:49:26] Caller 38 (Charlie, Big C):  
+Let me tell you something. All you guys are a bunch of hicks with some gun racks on the back of your trucks. You guys are in the minority. You guys are going to lose. That's the bottom line. You deserve to lose.
 
 [02:49:38] Caller 41:  
 And if you want to resort to name calling, you're the bureaucrat, not myself. You're the one.

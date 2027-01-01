@@ -2081,7 +2081,7 @@ Yeah.
 Ever since. I think it's important to interject here as well, Art. That Dolly is dead, and she was managing some of the evidence for Jonathan. And Gary, whom I've seen personally, has been beaten beyond belief.
 
 [02:42:14] Art Bell:  
-And so he won't say a word.
+And so he won't say a word?
 
 [02:42:16] Robert Raith:  
 Well, I don't know that he really could say a word, Art. He looked like a survivor of Auschwitz when I saw him.

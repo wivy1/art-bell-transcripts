@@ -266,7 +266,13 @@ I appreciate that, and I do too. So, I mean, right now they have found it almost
 All right, what are the human symptoms?
 
 [00:22:58] Rodney Barker:  
-Well, I'm glad you asked that because that goes back to answering in a roundabout way about the human blood. What they're finding is that there are four routes of exposure where you can be personally affected by this organism when it moves into its toxic stage and releases that toxin into the waters, it goes after fish, and it's clearly it's fish it's going after. That toxin, if you come into hand contact, dermal contact, not only can you develop the same kinds of sores that are turning up on the fish, but that toxin can into your get into your system. So if you go water skiing or you go swimming or you're a child going to one of the camps down there in North Carolina, you can be exposed to it in the waters by touching the water. The second way is is if you have a cut and it gets into your bloodstream. This thing has a voracious appetite for human blood. Now appetite appetite yeah. Now it does. The good news is that apparently it eats itself to death. That it will eat and eat until it dies, but that is another route of exposure. The third we talked about is aerosolization. They were-they're finding that there are people down in those coastal areas who are exhibiting the same kinds of symptoms that the researchers in the lab unknowingly exhibited.
+Well, I'm glad you asked that because that goes back to answering in a roundabout way about the human blood. What they're finding is that there are four routes of exposure where you can be personally affected by this organism when it moves into its toxic stage and releases that toxin into the waters, it goes after fish, and it's clearly it's fish it's going after. That toxin, if you come into hand contact, dermal contact, not only can you develop the same kinds of sores that are turning up on the fish, but that toxin can into your get into your system. So if you go water skiing or you go swimming or you're a child going to one of the camps down there in North Carolina, you can be exposed to it in the waters by touching the water. The second way is is if you have a cut and it gets into your bloodstream. This thing has a voracious appetite for human blood. Now-
+
+[00:23:51] Art Bell:  
+Appetite for human blood?
+
+[00:23:52] Rodney Barker:  
+Appetite. Yeah. Now it does. The good news is that apparently it eats itself to death. That it will eat and eat until it dies, but that is another route of exposure. The third we talked about is aerosolization. They were-they're finding that there are people down in those coastal areas who are exhibiting the same kinds of symptoms that the researchers in the lab unknowingly exhibited.
 
 [00:24:17] Art Bell:  
 All right, and again, I want to-I would like to make it clear you're talking about open sores that don't heal.

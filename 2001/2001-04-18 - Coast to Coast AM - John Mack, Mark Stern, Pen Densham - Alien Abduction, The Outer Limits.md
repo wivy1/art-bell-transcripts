@@ -278,7 +278,7 @@ It depends how you ask the questions. I mean, if you ask people, do they want to
 Hear, hear.
 
 [00:48:01] John Mack:  
-So, there is not any suggestion that these are the films like Independence Day. Notwithstanding, there is not a shred of evidence that these beings wish to do us harm. The worst that could be said is what Dave Jacobs said, which is that they are changing our nature in some way. That they are cohabitating with us in such a way that we are being transformed. But I, as far as I could tell, that could only be for the better.
+So, there is not any suggestion that these are- The films like Independence Day notwithstanding, there is not a shred of evidence that these beings wish to do us harm. The worst that could be said is what Dave Jacobs said, which is that they are changing our nature in some way, that they are cohabitating with us in such a way that we are being transformed. But I, as far as I could tell, that could only be for the better.
 
 [00:48:33] Art Bell:  
 Well, Doctor Jacobs did, however, allow for the fact they may not be friendly.

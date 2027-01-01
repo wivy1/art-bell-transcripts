@@ -2507,7 +2507,13 @@ If you were to call up particular law enforcement agencies and you had my real n
 So you just do that for- to keep the edge.
 
 [01:57:04] Gabriel:  
-Yes. When you spar somebody or you do some sort of point sparring or BS like that, that's kiddies' play. That's not real. That's a sheltered environment. Combat isn't a sheltered situation. It's balls out, 100%, and the likelihood of you dying is very good. Now, do you want to give yourself a false reality and say that no, I don't need that. I can do it. I can go into the real deal, 100%, all the time, and come out. Or do you think it would be a more intelligent, prudent choice to test yourself in conditions that you can somewhat control. You're not in a foreign country, or not. Sometimes maybe you are.
+Yes. When you spar somebody or you do some sort of point sparring or BS like that, that's kiddies' play. That's not real. That's a sheltered environment. Combat isn't a sheltered situation. It's balls out, 100%, and the likelihood of you dying is very good. Now, do you want to give yourself a false reality and say that, "No, I don't need that. I can do it. I can go into the real deal, 100%, all the time, and come out," or do you think it would be a more intelligent, prudent choice to test yourself in conditions that you can somewhat control? You're not in a foreign country.
+
+[01:57:52] Art Bell:  
+Or not.
+
+[01:57:52] Gabriel:  
+Or sometimes maybe you are.
 
 [01:57:54] Art Bell:  
 Yeah, I guess that makes sense. What about failed operations? Have you had any failed operations?
@@ -2660,7 +2666,7 @@ I beg your pardon.
 They would never survive.
 
 [02:03:35] Art Bell:  
-The Israeli would never survive.
+The Israeli would never survive?
 
 [02:03:37] Gabriel:  
 No, sadly enough, the Israelis are a marked people. You can pretty much tell an Israeli. I mean, if he's undercover, chances are he might be able to infiltrate somewhere in the Palestinian area. But that's still very close. The odds are you could not get an Israeli out; he'd be dead.
@@ -3704,7 +3710,7 @@ My normal zero, what yardage, sir?
 What? Why don't you tell me what do you zero it in for? You're sniper trained.
 
 [02:46:13] Gabriel:  
-I zero. I zero it in first at between 350 and five.
+I zero. I zero it in first at between 350 and five, and again at 800.
 
 [02:46:18] Caller 7 (Derek):  
 No, you don't. You don't zero a rifle in for a range. Any sniper trained person knows you zero a rifle at a specific distance.

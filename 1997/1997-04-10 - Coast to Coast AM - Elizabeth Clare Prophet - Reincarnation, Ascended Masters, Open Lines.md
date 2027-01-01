@@ -1253,7 +1253,7 @@ Donnie in Baton Rouge.
 Baton Rouge, Louisiana. Yes, sir.
 
 [01:41:59] Caller 7 (Donnie):  
-Okay. Mr. Bell and Miss Prophet. Okay, I've been listening tonight, and in the past I have had myself gone through with my family, my entire family, as a matter of fact, classes that we would talk spiritualism. I just, you know, for lack of a better way of putting it, astral projection and reincarnation and all these things. Okay, and you know, here in the past couple of years I have switched over to Catholicism. Okay, and you know, one of the questions- I really have two questions for Miss Prophet.
+Okay. Mr. Bell and Miss Prophet. Okay, I've been listening tonight, and in the past I have had myself gone through with my family, my entire family, as a matter of fact, classes that we were taught spiritualism, I guess, you know, for lack of a better way of putting it, astral projection and reincarnation and all these things. Okay, and you know, here in the past couple of years I have switched over to Catholicism. Okay, and you know, one of the questions- I really have two questions for Miss Prophet.
 
 [01:42:39] Art Bell:  
 Well, we've only got time for one quick one, sir. So give us your best shot.

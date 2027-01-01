@@ -4354,7 +4354,7 @@ Sure. I believe you've got an FM station in the Palm Springs area.
 Yeah.
 
 [02:51:18] Art Bell:  
-WZ, right?
+KNWZ, right?
 
 [02:51:20] Caller 28 (Ian):  
 Yeah.

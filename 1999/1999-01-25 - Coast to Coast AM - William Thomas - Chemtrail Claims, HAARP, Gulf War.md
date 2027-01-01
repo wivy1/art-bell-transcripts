@@ -413,7 +413,13 @@ About the original patent, Brandon Eastman is it?
 Eastlund.
 
 [00:32:01] Art Bell:  
-Eastlund. Bernard Eastlund. This was for the HAARP project.
+Eastlund.
+
+[00:32:02] William Thomas:  
+Bernard Eastlund.
+
+[00:32:03] Art Bell:  
+Bernard Eastlund. This was for the HAARP project.
 
 [00:32:08] William Thomas:  
 Yes. For his-

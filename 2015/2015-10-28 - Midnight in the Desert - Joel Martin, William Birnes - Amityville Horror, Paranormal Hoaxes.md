@@ -440,7 +440,7 @@ What you asked George Lutz, I'm sure you asked Lutz the question.
 No, I didn't. Not about the disbarment of Weber, no.
 
 [00:35:24] Joel Martin:  
-All right, I asked. I asked Bill Weber that, and he said, "Well, it was a chance I had to take." He said, "I didn't feel I did anything wrong," and he said, "I didn't fear that at all." And so I wanted what was mine, and what was mine was that he and I wrote a book. Well, actually, he wrote the book. I consulted on the book, is the way he worded.
+All right, I asked. I asked Bill Weber that, and he said, "Well, it was a chance I had to take." He said, "I didn't feel I did anything wrong," and he said, "I didn't fear that at all. And so I wanted what was mine, and what was mine was that he and I wrote a- Well, actually, he wrote the book. I consulted on the book," is the way he worded.
 
 [00:35:44] Art Bell:  
 That's like getting popped for an ounce of marijuana and going down to the police station to get it back.
