@@ -194,7 +194,7 @@ Now let me give you another thing to add to your scenario. One of the Ebola vict
 Oh.
 
 [00:16:15] Stephen Quayle:  
-And listen to this. Here's a quote from the Republic of Congo health minister Leon Opimbat. Okay, he said this: "We are very, very worried. If you wanted to get a new strain or a variant strain of Ebola, and you didn't want to go through all the hassle of trying to track it down through labs and go through all of the scrutiny. What you do is you grab somebody."
+And listen to this. Here's a quote from the Republic of Congo health minister Leon Opimbat. Okay, he said this: "We are very, very worried." If you wanted to get a new strain or a variant strain of Ebola, and you didn't want to go through all the hassle of trying to track it down through labs and go through all of the scrutiny. What you do is you grab somebody.
 
 [00:16:38] Art Bell:  
 You'd go to where there's Ebola, and yeah, or grab somebody and just keep taking blood.

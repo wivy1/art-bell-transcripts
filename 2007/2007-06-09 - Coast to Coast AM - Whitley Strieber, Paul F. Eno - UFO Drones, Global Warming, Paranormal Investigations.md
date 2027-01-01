@@ -614,7 +614,7 @@ Well, because the film The Exorcist had just come out.
 Oh, all right.
 
 [01:06:55] Paul F. Eno:  
-And you had a priest in there getting thrown through the window, and you had people outside this house. According to the police, there were up to 10,000 people gathered outside this house at the height of this, and they fully expected Father Charbonneau and me to come flying out this window. Oh, like the priest did in the movie. People are not generally in this realm deep thinkers. Okay, not to seem smug, but they just aren't. And
+And you had a priest in there getting thrown through the window, and you had people outside this house. According to the police, there were up to 10,000 people gathered outside this house at the height of this, and they fully expected Father Charbonneau or me to come flying out this window. Oh, like the priest did in the movie. People are not generally in this realm deep thinkers. Okay, not to seem smug, but they just aren't. And
 
 [01:07:19] Art Bell:  
 Yeah, but the exorcism ritual is an old, well entrenched, if not frequently used, a thing in the Catholic Church, right?

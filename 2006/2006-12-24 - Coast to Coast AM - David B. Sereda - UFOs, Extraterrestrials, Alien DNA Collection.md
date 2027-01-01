@@ -542,7 +542,7 @@ You see what I'm where I'm getting at here, and then the other photographs that 
 But it's not a clear signal. That's my problem.
 
 [01:11:23] David B. Sereda:  
-But right underneath, right underneath where the UFO stopped in Phoenix, guess who also was right underneath there, right at the edge of the Sierra Mountain Range, Lockheed Martin. And Lockheed Martin is famous also for building triangular F-wing fighters. You know the B-2 bomber and the F-117. And then you think, okay, if this is really Lockheed Martin, if the UFOs stop there, do they have mile wide triangular craft that can that are silent and anti-gravitic? And where would they hide a mile wide craft? Because most of the eyewitnesses in that case said that it wasn't a formation of triangular lights, it was blocking out the stars, you know, in the black area between all the lights.
+But right underneath, right underneath where the UFO stopped in Phoenix, guess who also was right underneath there, right at the edge of the Estrella Mountain Range, Lockheed Martin. And Lockheed Martin is famous also for building triangular F-wing fighters. You know the B-2 bomber and the F-117. And then you think, okay, if this is really Lockheed Martin, if the UFOs stop there, do they have mile wide triangular craft that can that are silent and anti-gravitic? And where would they hide a mile wide craft? Because most of the eyewitnesses in that case said that it wasn't a formation of triangular lights, it was blocking out the stars, you know, in the black area between all the lights.
 
 [01:12:08] Art Bell:  
 Yes, I talked to many witnesses who said exactly that.
@@ -1187,7 +1187,7 @@ And I have been in contact four different times in my life, and one of them, the
 Well, do you have any revelations for us on why they're here? What they're all about?
 
 [02:09:38] Caller 13 (William):  
-I have a lot of revelations on it. Those who see ships have an implant, which will be the ones that will be taken to the home world? When you look at Revelations, it said Joshua will return, the one you call Jesus, and pick up the one hundred and forty-four thousand.
+I have a lot of revelations on it. Those who see ships have an implant, which will be the ones that will be taken to the home world? When you look at Revelations, it said Yahshua will return, the one you call Jesus, and pick up the one hundred and forty-four thousand.
 
 [02:09:55] David B. Sereda:  
 I'm familiar with everything you're saying. Yeah.
@@ -1420,7 +1420,7 @@ Becoming terrified that he's going to lead them to our camp or something like th
 Which island are you on again when this happened?
 
 [02:31:42] Caller 17 (Justin):  
-This is on Hawaii. This is anyway. That was these cartridges were very old, and there was nothing fresh or new that looked like that at the time. So, anyway, my friend comes back to the camp, and he tells me this whole story, and I say to my wife, "Oh God, we got to go check it out, right?" So, my friend's like, "Boy, I don't know if you want to do that." So, we ran out there, and by the time we got out there, there was still the helicopters in the sky, and the fifth one was kind of cruising all around wildly, but there was no more glowing object and no more fancy stuff going on in the sky.
+This is on Kauai. This is anyway. That was these cartridges were very old, and there was nothing fresh or new that looked like that at the time. So, anyway, my friend comes back to the camp, and he tells me this whole story, and I say to my wife, "Oh God, we got to go check it out, right?" So, my friend's like, "Boy, I don't know if you want to do that." So, we ran out there, and by the time we got out there, there was still the helicopters in the sky, and the fifth one was kind of cruising all around wildly, but there was no more glowing object and no more fancy stuff going on in the sky.
 
 [02:32:16] Art Bell:  
 Okay, Justin, we're going to have to hold it there. We're so short on time, but you know, so many of these stories, David, seem to imply military involvement.

@@ -118,7 +118,7 @@ With a list that they don't have.
 Well, I'm asking him to do the job now.
 
 [00:13:14] Art Bell:  
-Well, he said we don't have a list. We don't keep lists, right?
+Well, he said, "We don't have a list. We don't keep lists," right?
 
 [00:13:17] David Paulides:  
 Right. So, about a month, month and a half later, I get another contact. This time from the regional coordinator out of Denver, and she tells me that, well, Dave, I was told by our administration that your books aren't in enough libraries to qualify for the exemption.

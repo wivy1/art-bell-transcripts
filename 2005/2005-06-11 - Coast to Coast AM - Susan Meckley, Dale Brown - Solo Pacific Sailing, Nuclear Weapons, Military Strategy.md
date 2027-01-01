@@ -206,7 +206,7 @@ You don't know what it's going to be until you get out there.
 Well, now you've experienced it. You found out what you did or didn't prepare for, and so what are you going to do now? Are you going to remain until August and then take off again, or are you going to make roots in Hawaii?
 
 [00:11:23] Susan Meckley:  
-Well, if I'm going to Pearl Harbor, the Navy has invited me to come into the marina there.
+Well, if there- I'm going to Pearl Harbor. The Navy has invited me to come into the marina there.
 
 [00:11:29] Art Bell:  
 No kidding.

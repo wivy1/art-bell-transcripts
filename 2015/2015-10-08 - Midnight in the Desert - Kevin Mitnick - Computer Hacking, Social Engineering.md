@@ -44,19 +44,19 @@ Oh wow! I didn't realize it's been that long. Great to be back on your show agai
 Thank you, and it's kind of nice because no matter where you are, whether you get a radio station locally or not, you can get us. You know we're on the internet worldwide. All right. So your infamous background, how you got started, how you got stopped. Well,
 
 [00:10:43] Kevin Mitnick:  
-Actually, like how I got started with computer hacking was for my love of magic. So when I was a young boy around 10 years old, I used to ride my bicycle over to the magic store, and I always wanted to know how the magicians, or actually, or there weren't magicians; they were kind of sales magicians, would actually do their magic tricks, right? And I just love doing this stuff and amazing my friends. And when I met when I went to when I was in high school, I met this other kid in high school who could actually work magic with a telephone, and he could do all these tricks, like he can get you know my unlisted number. He could add what they called custom calling features to my phone. And back in those days, it was like three-way calling, call waiting, call forwarding. He could just do anything, and I was just like, I was just you know wowed, and I just wanted to learn how I can do what he did because it was so cool at the time. And this was a this was what they called phone freaking.
+Actually, like how I got started with computer hacking was for my love of magic. So when I was a young boy around 10 years old, I used to ride my bicycle over to the magic store, and I always wanted to know how the magicians, or actually, or there weren't magicians; they were kind of sales magicians, would actually do their magic tricks, right? And I just love doing this stuff and amazing my friends. And when I met when I went to when I was in high school, I met this other kid in high school who could actually work magic with a telephone, and he could do all these tricks, like he can get you know my unlisted number. He could add what they called custom calling features to my phone. And back in those days, it was like three-way calling, call waiting, call forwarding. He could just do anything, and I was just like, I was just you know wowed, and I just wanted to learn how I can do what he did because it was so cool at the time. And this was a this was what they called phone phreaking.
 
 [00:11:38] Art Bell:  
 Right.
 
 [00:11:38] Kevin Mitnick:  
-And this is kind of the predecessor to hacking. And you know, not only was I involved in this, but if you recall, Steve Jobs and Steve Wozniak back in the mid '70s were also involved in phone freaking a little bit differently. They built these boxes called blue boxes. What blue boxes? It's a it's just a device that emits a certain frequency tones called multi-frequency, and in 2,600 hertz was you know the initial tone that you would use before you use the blue box. Actually,
+And this is kind of the predecessor to hacking. And you know, not only was I involved in this, but if you recall, Steve Jobs and Steve Wozniak back in the mid '70s were also involved in phone phreaking a little bit differently. They built these boxes called blue boxes. What blue boxes? It's a it's just a device that emits a certain frequency tones called multi-frequency, and in 2,600 hertz was you know the initial tone that you would use before you use the blue box. Actually,
 
 [00:12:07] Art Bell:  
 Officer, it's just a blue box, officer. That's all it is.
 
 [00:12:11] Kevin Mitnick:  
-Yeah. That's all it is. But maybe you could paint it a different color and then, you know, evade the cops. But anyway, so they- so Woz, you know, was the technical genius, and there was this article in the 1971 issue of Esquire magazine, and there was another gentleman named John Draper, who's known as Captain Crunch, was interviewed in this article, and then was read it, and you know, and he learned. I think it was called the Little Secrets of the Blue Box, and then and then they wanted to build one, right? Because it was so cool to be able. It wasn't making a free phone call that was so exciting. It was actually being able to manipulate Ma Bell and you know route a call, like for me to sit at a payphone in Los Angeles, call the time in Australia.
+Yeah. That's all it is. But maybe you could paint it a different color and then, you know, evade the cops. But anyway, so they- so Woz, you know, was the technical genius, and there was this article in the 1971 issue of Esquire magazine, and there was another gentleman named John Draper, who's known as Captain Crunch, was interviewed in this article, and then Woz read it, and you know, and he learned. I think it was called the Little Secrets of the Blue Box, and then and then they wanted to build one, right? Because it was so cool to be able. It wasn't making a free phone call that was so exciting. It was actually being able to manipulate Ma Bell and you know route a call, like for me to sit at a payphone in Los Angeles, call the time in Australia.
 
 [00:12:54] Art Bell:  
 Yeah, I've interviewed Draper a number of times, by the way.
@@ -128,7 +128,7 @@ Not really social engineering. Social engineering is kind of more manipulating a
 Oh man, you must have been king for a while.
 
 [00:15:23] Kevin Mitnick:  
-Yeah, yeah, for yeah, for quite some time. You know, I think at least over a decade. So in any event, so I was so amazed with this like phone freaking stuff that I just delved into this, even to the point where I would be staying up late, you know, talking to other people with similar interests, and I'd always be late for school,
+Yeah, yeah, for yeah, for quite some time. You know, I think at least over a decade. So in any event, so I was so amazed with this like phone phreaking stuff that I just delved into this, even to the point where I would be staying up late, you know, talking to other people with similar interests, and I'd always be late for school,
 
 [00:15:43] Art Bell:  
 Right?
@@ -347,7 +347,7 @@ And I also-
 And just doing this type of stuff.
 
 [00:30:51] Art Bell:  
-Seem to recall that phone freaks would get together on dead trunks and they would speak with each other. Now I only know these things, of course, because I've interviewed so many people like you. And please, folks, don't call yet. They're calling now, and I we're not ready for calls. But anyway, so there would be like party line conversations between phone freaks. All right.
+Seem to recall that phone phreaks would get together on dead trunks and they would speak with each other. Now I only know these things, of course, because I've interviewed so many people like you. And please, folks, don't call yet. They're calling now, and I we're not ready for calls. But anyway, so there would be like party line conversations between phone phreaks. All right.
 
 [00:31:14] Kevin Mitnick:  
 Yeah, I remember those days.

@@ -401,7 +401,7 @@ Is not going to kick up, and when you look at the movies; they're kicking up dus
 Well, they were, as I recall, they were hop skipping along too at a pretty good rate, weren't they?
 
 [00:18:56] Wayne Green:  
-Yes, but not at the rate, or not at the hopping that you would expect at one-sixth gravity. They have one place on the video where they are jumping up and down, and for some reason, that particular part of the video, the foreground is obscured by the limb, so that you can't see what they're jumping on. And it looks like they're jumping on a trampoline.
+Yes, but not at the rate, or not at the hopping that you would expect at one-sixth gravity. They have one place on the video where they are jumping up and down, and for some reason, that particular part of the video, the foreground is obscured by the LEM, so that you can't see what they're jumping on. And it looks like they're jumping on a trampoline.
 
 [00:19:22] Art Bell:  
 All right, all right, hold on, Wayne. We're at the bottom of the hour here. I don't know. I don't buy it. I think we did go to the moon. At least I think we did. And I'll listen to the rest of the evidence. It is one of the most controversial things Wayne Green talks about, so I thought we'd kick that one off right away. Did we, or did we not go to the moon? Wayne says no, and we'll hear the rest of the evidence. I'm Art Bell. This is Coast to Coast AM.
@@ -461,7 +461,7 @@ A ham friend of mine, who has written articles for me and I've known for many ye
 Yes.
 
 [00:23:48] Wayne Green:  
-And he said it was the complete Apollo 11 trip, all of the displays and so forth. He said I did a thesis on that at college, so I knew that trip very well, and he said the only problem with the tapes was that they were all, or the tape was that it was dated five months before the trip.
+And he said it was the complete Apollo 11 trip, all of the displays and so forth. He said, "I did a thesis on that at college, so I knew that trip very well," and he said the only problem with the tapes was that they were all, or the tape was that it was dated five months before the trip.
 
 [00:24:10] Art Bell:  
 Oops. Well, how about a simulator?

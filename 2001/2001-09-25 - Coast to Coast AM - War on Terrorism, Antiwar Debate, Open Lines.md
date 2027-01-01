@@ -362,7 +362,7 @@ Okay, so where I left it off was it basically, you know, if evil attacks, what d
 Well, I've been asking that myself, but the evil hasn't been saying.
 
 [00:21:01] Caller 2 (Michael):  
-They just wants chaos. It wants mayhem. It wants death. It wants destruction. Basically, any you know go through any religion or philosophy. Basically, all come to the same point.
+It wants chaos. It wants mayhem. It wants death. It wants destruction. Basically, any you know go through any religion or philosophy. Basically, all come to the same point.
 
 [00:21:12] Art Bell:  
 Okay. Well, we've got all those now.

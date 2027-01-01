@@ -430,7 +430,13 @@ I bet, I bet you're an iron.
 They dress the food up. They make it look so succulent and tempting, and inviting people to gorge themselves.
 
 [00:26:11] Art Bell:  
-Hey, JC, do you watch the Iron? Do you watch the Iron Chef?
+Hey, JC, do you watch the Iron...
+
+[00:26:11] Caller 3 (J.C.):  
+Pornography!
+
+[00:26:12] Art Bell:  
+Do you watch the Iron Chef?
 
 [00:26:14] Caller 3 (J.C.):  
 Yes, I did.

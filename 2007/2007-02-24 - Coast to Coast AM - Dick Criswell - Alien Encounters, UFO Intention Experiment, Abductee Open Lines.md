@@ -79,10 +79,10 @@ Can you hear me, Art?
 Sort of.
 
 [00:15:36] Caller 2 (Bob):  
-That's Bob. I'm calling from here in Texas. Last Saturday, my sister had a sighting before him over Charlotte, North Carolina.
+That's Bob. I'm calling from here in Texas. Last Saturday, my sister had a UFO sighting, well, four of them over Charlotte, North Carolina. And-
 
 [00:15:51] Art Bell:  
-And yes, sir. I'm going to hold it there because we've got a very bad connection. I appreciate the fact she had a sighting, a UFO sighting, one of thousands. I mean, just thousands. And again, I guess I'm not declaring it a unilateral, absolute, unambiguous success. However, I do have thousands of reports. So from that point of view, yes. But you've got to hold out for the what would you call it? The placebo effect. I don't know. I just know that every time we have tried an experiment, we've had success. That doesn't mean I'm going to run to do a million of them. It just means the batting average is damn good. East of the Rockies, you're on the air.
+Yes, sir? I'm going to hold it there because we've got a very bad connection. I appreciate the fact she had a sighting, a UFO sighting, one of thousands. I mean, just thousands. And again, I guess I'm not declaring it a unilateral, absolute, unambiguous success. However, I do have thousands of reports. So from that point of view, yes. But you've got to hold out for the what would you call it? The placebo effect. I don't know. I just know that every time we have tried an experiment, we've had success. That doesn't mean I'm going to run to do a million of them. It just means the batting average is damn good. East of the Rockies, you're on the air.
 
 [00:16:37] Caller 3:  
 Hi, Art Bell.

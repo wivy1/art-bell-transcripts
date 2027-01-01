@@ -280,7 +280,7 @@ Hi. My name is John from South Carolina.
 Yes, John.
 
 [00:33:43] Caller 5 (John):  
-Ah, have a recent sighting last week. I picked my daughter and two of her friends up from school about four o'clock in the afternoon. We're not too far from shore, north facing, south South Carolina. And one of the girls was in the back seat. She kind of had her head leaning over against the window, and she said, "There's holes in the cloud."
+Ah, have a recent sighting last week. I picked my daughter and two of her friends up from school about four o'clock in the afternoon. We're not too far from Shaw Air Force Base in Sumter, South Carolina. And one of the girls was in the back seat. She kind of had her head leaning over against the window, and she said, "There's holes in the cloud."
 
 [00:34:10] Art Bell:  
 I'm sorry. There's holes in what?

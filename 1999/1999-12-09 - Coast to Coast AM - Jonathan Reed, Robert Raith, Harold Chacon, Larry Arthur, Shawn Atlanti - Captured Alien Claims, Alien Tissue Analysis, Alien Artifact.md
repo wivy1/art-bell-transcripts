@@ -2953,7 +2953,13 @@ You know what that's like.
 I do indeed.
 
 [03:08:40] Robert Raith:  
-And that's exactly what we have here. Another case where, and people say, "Well, Art, and well, Doctor Reed, why don't you do this? Why don't you do that?" It's not that simple. It's never that simple. And in a case as serious as this one, it's impossible. One of the things help.
+And that's exactly what we have here. Another case where, and people say, "Well, Art, and well, Doctor Reed, why don't you do this? Why don't you do that?" It's not that simple. It's never that simple. And in a case as serious as this one, it's impossible...
+
+[03:08:58] Jonathan Reed:  
+One of the things...
+
+[03:08:58] Robert Raith:  
+...get that kind of help.
 
 [03:08:59] Art Bell:  
 Well, I think let me tell you two something. I think one of the reasons you get a very angry reaction to your story is because it's so well documented. In other words, most stories of this kind are just sort of told, and you you've got to believe this, you've got to believe a description, you've got to believe this or that. With your story, you've got photographs, you've got physical evidence, you've got witnesses, you've got a lot, and so it's such a strong story that for those who don't believe in this sort of thing, they get angry.

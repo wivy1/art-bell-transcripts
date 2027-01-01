@@ -1718,7 +1718,7 @@ United States, and still yet, it's pretty bad.
 Well, then, here comes part two. Is it not possible then that the present generation X, they call them, they haven't been through a big war. A lot of them are pretty well to do from well to do parents because America's been pretty well to do, and they haven't had the same kinds of strain and pain and trouble that a lot of people from earlier generations certainly have had. And if you don't have that kind of pain and trouble, maybe you can't write the kinds of songs that you've written
 
 [02:18:00] Merle Haggard:  
-Well, I think you've answered the reason to why is there's not as much success in my backyard right now is because a lot of these same people that you're talking about can't really sincerely identify with a guy like me. They've they say you know I you know it's been so good that I can't think about having to go to prison, you know, or in some way or another, it's. I don't think they identify with me right now.
+Well, I think you've answered the reason to why is there's not as much success in my backyard right now is because a lot of these same people that you're talking about can't really sincerely identify with a guy like me. They've they say, "You know, I, you know, it's been so good that I can't think about having to go to prison," you know, or in some way or another, it's. I don't think they identify with me right now.
 
 [02:18:39] Art Bell:  
 Well, country music was always, at least it was always my understanding that it was about the real basics of life, and, uh, if you've never really experienced the real basics of life, if you're a pretty shallow person, how do you write about it?
@@ -2132,7 +2132,13 @@ So it serves as a cleanser, and then the maple syrup, pure maple syrup, is a- is
 And it keeps you going.
 
 [02:38:37] Merle Haggard:  
-Right, and then and the cayenne pepper is a healer, and it's also loaded with vitamin C. And then you want to do like a spirulina plankton type laxative, something light that that takes the things that begin to jar loose from your Out takes it all out.
+Right, and then and the cayenne pepper is a healer, and it's also loaded with vitamin C. And then you want to do like a spirulina plankton type laxative, something light that that takes the things that begin to jar loose from your interior-
+
+[02:39:00] Art Bell:  
+Out.
+
+[02:39:00] Merle Haggard:  
+And takes it on out.
 
 [02:39:02] Art Bell:  
 Otherwise, you end up poisoning yourself.

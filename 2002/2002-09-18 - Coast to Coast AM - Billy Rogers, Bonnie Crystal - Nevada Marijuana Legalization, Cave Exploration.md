@@ -384,7 +384,7 @@ And you know, during the you know during the certainly the '70s and '80s, I thin
 Do you think there's a quite a bit of grassroots support at the street level with cops for what you're doing?
 
 [00:36:59] Billy Rogers:  
-I think there's some. I think the law enforcement community is divided, just like the state is divided on this issue. I mean, I've had a lot of cops tell me privately that they support this. We've had people going door to door. Obviously, we've been knocking on law enforcement officers' door. They say, you know, we're supporting it, but I can't sign your volunteer card. I can't sign your supporter card. I might get fired. You know, at the top, you know, and again, you have to look at law enforcement agencies, and you know, they make money off of this and you know and it justifies their budgets and so-
+I think there's some. I think the law enforcement community is divided, just like the state is divided on this issue. I mean, I've had a lot of cops tell me privately that they support this. We've had people going door to door. Obviously, we've been knocking on law enforcement officers' door. They say, you know, "We're supporting it, but I can't sign your volunteer card. I can't sign your supporter card. I might get fired." You know, at the top, you know, and again, you have to look at law enforcement agencies, and you know, they make money off of this and you know and it justifies their budgets and so-
 
 [00:37:36] Art Bell:  
 Yeah, but it's not like police are going to be out of jobs if marijuana laws change.

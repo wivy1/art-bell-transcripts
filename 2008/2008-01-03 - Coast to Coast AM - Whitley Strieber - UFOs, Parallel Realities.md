@@ -485,7 +485,7 @@ Yeah, it was like a field. Yeah, it was a dream that I had, and it was actually 
 And the people you've lost are all there?
 
 [00:38:06] Caller 7 (Marcella):  
-Yes, my sister, my grandmother, my grandfather, my boyfriend, and they've all died within the past 10 years.
+Yes, my sister, my grandmother, my grandfather, my ex-boyfriend, and they've all died within the past 10 years.
 
 [00:38:14] Art Bell:  
 Wow.

@@ -4118,7 +4118,7 @@ Yeah, they definitely can't. I guess really no question. I just I'd heard that, 
 Okay, that would have been from whatever station you were listening to. I didn't hear that.
 
 [03:15:42] Caller 25 (Michael):  
-Yeah, yeah, I'm not sure which one it was. I'd say a lot about Jews, but anyway, just even as the program's going on, different things I'm hearing, you know, in commercials and on the news. So I guess those are all my comments. Thank you. Art, glad we're back, and thanks for such a good show.
+Yeah, yeah, I'm not sure which one it was. Like I say, a lot of them I choose, but anyway, just even as the program's going on, different things I'm hearing, you know, in commercials and on the news. So I guess those are all my comments. Thank you. Art, glad we're back, and thanks for such a good show.
 
 [03:15:57] Art Bell:  
 All right. Thank you very much. Kathleen, here's an interesting question for you.

@@ -3069,7 +3069,7 @@ Yeah.
 Okay, thank you.
 
 [02:11:28] Art Bell:  
-Thank you, dear. See you later. Yeah, if you can't have fun in life, what's the point? And you know, I've got a serious side. You know, I do. I do serious programs. But then again, sometimes it's just it's better to have fun. More interesting to have fun. Apparently, Miss Beekman has no sense of humor. Ah well. I really should feed this. First-time caller line.
+Thank you, dear. See you later. Yeah, if you can't have fun in life, what's the point? And you know, I've got a serious side. You know, I do. I do serious programs. But then again, sometimes it's just it's better to have fun. More interesting to have fun. Apparently, Miss Bixman has no sense of humor. Ah well. I really should feed this. First-time caller line.
 
 [02:11:57] Unknown Speaker 2 (recording):  
 Call us toll free at 1-800-618-8255.

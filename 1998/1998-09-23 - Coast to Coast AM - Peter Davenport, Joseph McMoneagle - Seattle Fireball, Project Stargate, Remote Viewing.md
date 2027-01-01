@@ -1684,7 +1684,7 @@ Hi, Tom.
 Hey, Joe. I wanted to ask you - you or any of your team, ever done any remote viewing or and discovery of any catastrophic solar flares hitting the Earth? For instance, in April of '99?
 
 [02:24:59] Art Bell:  
-All right. Well, that's a good question because we've been having an unusual, strange amount of solar activity. Some pretty wild stuff. We have solar cycles; they're normal. Some of what's occurring seems abnormally normal.
+All right. Well, that's a good question because we've been having an unusual, strange amount of solar activity. Some pretty wild stuff. We have solar cycles; they're normal. Some of what's occurring seems Abby Normal.
 
 [02:25:14] Joseph McMoneagle:  
 One of the things that is really nice about living on the Earth instead of some other planet is that we do have a nice atmosphere that protects us from that sort of thing. There certainly is some degree of effect from some of the bursts of electromagnetics, you know, that are involved in a solar flare, they're most readily noticeable within certain frequencies of radio communication or broadcast communication. I don't know of any other effect that I would project that I know of, at least in terms of the past or the present or the future, that would indicate any kind of a dire outcome from a solar flare.

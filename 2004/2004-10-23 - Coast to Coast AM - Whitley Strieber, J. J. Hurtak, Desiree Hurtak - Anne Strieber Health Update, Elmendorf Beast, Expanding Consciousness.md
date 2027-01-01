@@ -325,7 +325,7 @@ The DNA is not really identifiable in detail, and because it has been exposed to
 Oh, that's really weird.
 
 [00:28:58] Whitley Strieber:  
-Really weird, and we don't know why that would be. In fact, the first the man in Elmendorf who shot the animal body hadn't hit it because the bullet just went in there was no blood at all. Now, within an hour, the veterinary worker got to the one in Lufkin within an hour and found that it was already its ears were friable. In other words, they were could crumble. They would crumble at touch.
+Really weird, and we don't know why that would be. In fact, the first the man in Elmendorf who shot the animal thought he hadn't hit it because the bullet just went in there was no blood at all. Now, within an hour, the veterinary worker got to the one in Lufkin within an hour and found that it was already its ears were friable. In other words, they were could crumble. They would crumble at touch.
 
 [00:29:28] Art Bell:  
 How could that possibly be?

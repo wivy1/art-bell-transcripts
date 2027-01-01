@@ -902,7 +902,13 @@ Well, then let me revise that, and let me say I was sent the software. I have th
 Yeah, well it should. I mean, you know, I don't know what the equipment was measuring, but if you build up, let's say, descriptively, if you build up a mental charge that's eventually becomes big enough to overwhelm what's going on in the physical universe, then what's going on in the physical universe has to change accordingly. So it was probably randomly presenting some kind of white noise type of thing, and the more you interacted with it, the more it became organized. And then if that was what was being measured, then it turned into the picture.
 
 [01:03:40] Art Bell:  
-Precisely. The software is called. It's called Shape Changer from Pair Inc., which came from
+Precisely. The software is called-
+
+[01:03:42] Ingo Swann:  
+It's like a psychic switch.
+
+[01:03:43] Art Bell:  
+It's called Shape Changer from Pair Inc., which came from
 
 [01:03:48] Ingo Swann:  
 Yes, those guys.

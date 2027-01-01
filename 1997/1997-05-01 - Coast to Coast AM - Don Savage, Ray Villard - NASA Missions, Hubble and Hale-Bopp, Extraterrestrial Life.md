@@ -1058,7 +1058,7 @@ Thank you, sir.
 Okay, thank you, Art.
 
 [02:04:35] Art Bell:  
-Take care. That's Don Savage and Ray Villard, both from NASA. And I hope that some of your questions, most of your questions, were answered. You know, I'm just a talk show host, so I came up with the ones that I thought you would be interested in. We will follow up and invite them back and ask them more questions. Perhaps have a debate. Stay tuned. I've got some news for you. Following the news, this is CBZ.
+Take care. That's Don Savage and Ray Villard, both from NASA. And I hope that some of your questions, most of your questions, were answered. You know, I'm just a talk show host, so I came up with the ones that I thought you would be interested in. We will follow up and invite them back and ask them more questions. Perhaps have a debate. Stay tuned. I've got some news for you. Following the news, this is CBC.
 
 [02:11:01] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.

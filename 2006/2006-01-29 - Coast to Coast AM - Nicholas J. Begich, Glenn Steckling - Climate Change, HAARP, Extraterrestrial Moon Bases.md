@@ -1830,7 +1830,7 @@ Yes.
 And, and so you can make the same kind of case that they can really, but, but not go any further.
 
 [02:20:34] Glenn Steckling:  
-Well, I like to think that the body of evidence, when you look at the photographs, and you look at the 20 by 15s, and you look at the microfilm and the microfiche, and you also look at the motion picture footage of you know the lunar orbiter and the limb and the topography and the changes that happen. When you look at that body of evidence, it moves it from the point of supposition or argumentative to a different level entirely. So everybody has to stand responsibly for what they represent, and I would hope that the people who wish to further that concept can produce the body of evidence that would help them do that. I am inclined differently in that particular matter.
+Well, I like to think that the body of evidence, when you look at the photographs, and you look at the 20 by 15s, and you look at the microfilm and the microfiche, and you also look at the motion picture footage of you know the lunar orbiter and the LEM and the topography and the changes that happen. When you look at that body of evidence, it moves it from the point of supposition or argumentative to a different level entirely. So everybody has to stand responsibly for what they represent, and I would hope that the people who wish to further that concept can produce the body of evidence that would help them do that. I am inclined differently in that particular matter.
 
 [02:21:21] Art Bell:  
 I understand. International line, you're on the air with Glenn Steckling. Good morning.

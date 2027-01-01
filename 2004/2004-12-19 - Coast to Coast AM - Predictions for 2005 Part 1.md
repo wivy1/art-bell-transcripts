@@ -2007,7 +2007,7 @@ Yes.
 Before it happened?
 
 [01:37:18] Caller 34 (Clark):  
-During, actually, I didn't hear it, but I had no way of knowing. But the night before, had a rather violent dream, and when they told us we had an assembly to go to in class, I learned the word terrorism.
+During, actually, I didn't hear it, but I had no way of knowing. But the night before, had a rather violent dream, and when they told us we had an assembly to go to in class, I blurted out the word terrorism.
 
 [01:37:33] Art Bell:  
 All right, I've written it down. Thank you. Active combat somewhere in North America, and you certainly can't rule out the possibility. Nearly anything could happen, couldn't it? You see, I do. Here's something I do believe, because I've had an experience, weird as it was, and I'm not going to drag you all through it. But I had a profound precognitive experience. Only one in my life, but it was real. It was absolute, and it's not even open for discussion. I had a precognitive experience. Well, that means that human beings, through whatever method it comes to us, occasionally have these precognitive experiences, whether they come through a dream or they just come to you, or however they come to you, it happens. Human beings do have occasionally this ability to tell what's going to happen in the future. So, I think what we're doing is very valid. First-time caller line, you are on the air. Hello.

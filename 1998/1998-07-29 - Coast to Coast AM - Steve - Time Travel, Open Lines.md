@@ -830,7 +830,13 @@ Oh, I couldn't tell you. Really, the what prompted me to call was to let you kno
 I mean, is an operator likely to pop in at any moment demanding you deposit another $1 million into the phone?
 
 [01:00:43] Caller 8 (Lento):  
-Well, this is rather illicit activity, and I don't tell everyone I do this. The other guy said, "There are people in our crowd."
+Well, this is rather illicit activity, and I don't tell everyone I do this.
+
+[01:00:49] Art Bell:  
+The other guy said.
+
+[01:00:50] Caller 8 (Lento):  
+There are people in our crowd-
 
 [01:00:52] Art Bell:  
 What can- Listen, what can you tell us about our future? It's an obvious, most important question.

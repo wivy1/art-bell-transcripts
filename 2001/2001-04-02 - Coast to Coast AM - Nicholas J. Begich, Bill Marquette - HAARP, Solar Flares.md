@@ -1343,7 +1343,7 @@ Yeah, and the skies just open up, and-
 Matt Lauer hasn't noticed, but everybody else.
 
 [02:17:33] Caller 8 (Rick):  
-Yeah, and then we've had a tremendous amount of aircraft activity, including the EP-3. I was a former aerospace engineer, but the EP-3. We've had C-5s, we had S-3As that are sub killers, flying up and down the coast all night long.
+Yeah, and then we've had a tremendous amount of aircraft activity, including the E-3, P-3. I was a former aerospace engineer, but the EP-3. We've had C-5s, we had S-3As that are sub killers, flying up and down the coast all night long.
 
 [02:17:56] Art Bell:  
 Now I wonder what they're up to.

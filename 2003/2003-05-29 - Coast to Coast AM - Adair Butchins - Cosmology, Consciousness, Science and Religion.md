@@ -251,7 +251,7 @@ I, you know, when I first moved to the area where I am now, which is fairly near
 Yeah, you think you have back pain now, huh?
 
 [00:35:47] Art Bell:  
-Yeah, that's right. It'd ruin your whole day, believe me. It cut through this house like a hot knife through butter.
+Yeah, that's right. It'd ruin your whole day, believe me. It'd cut through this house like a hot knife through butter.
 
 [00:35:51] Caller 2 (Heather):  
 Yes.

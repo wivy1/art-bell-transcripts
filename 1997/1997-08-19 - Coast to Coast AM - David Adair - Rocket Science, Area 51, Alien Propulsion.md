@@ -803,7 +803,7 @@ It's an area they say doesn't exist. Of course. Now, up the street from me, not 
 Okay.
 
 [00:54:01] Art Bell:  
-We've got a VFW, and every morning at about four thirty or five, they got about five or six buses sitting there at the VFW, and plastered all over the side of each one of them is Area 51. Says it right there, Area 51, and all the people, you know, a lot of the people live here in Durham, yeah. Work at Area 51.
+We've got a VFW, and every morning at about four thirty or five, they got about five or six buses sitting there at the VFW, and plastered all over the side of each one of them is Area 51. Says it right there, Area 51, and all the people, you know, a lot of the people live here in Pahrump that work at Area 51.
 
 [00:54:24] David Adair:  
 Oh goodness!

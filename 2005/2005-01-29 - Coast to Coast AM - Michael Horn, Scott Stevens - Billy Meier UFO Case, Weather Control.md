@@ -1613,7 +1613,7 @@ And this picture of Ivan is the last one on the second page.
 Okay. Down I go, and there it is.
 
 [01:46:50] Scott Stevens:  
-Titled 17 or September 17, ’04, 1515.
+Titled 17 or September 17, ’04, 1515 Zulu.
 
 [01:46:54] Art Bell:  
 Holy crap! I see it, folks. All right, he's got Ivan. This is as it was already on shore, right?

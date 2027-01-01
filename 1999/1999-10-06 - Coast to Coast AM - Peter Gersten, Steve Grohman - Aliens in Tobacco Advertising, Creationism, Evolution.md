@@ -2246,7 +2246,7 @@ Yeah. So maybe some of your back mails, and we look through it.
 Yeah.
 
 [02:06:14] Caller 8 (Dean):  
-And also, I was wondering, does any other states have this? Like Tampa has this again, like 20 miles away from the city. I can't get any of the stations AM around here. After the sun goes down, they have like some lawn. This day, we have to turn their power down real low.
+And also, I was wondering, does any other states have this? Like Tampa has this again, like 20 miles away from the city. I can't get any of the stations AM around here. After the sun goes down, they have like some law in this state, we have to turn their power down real low.
 
 [02:06:28] Art Bell:  
 I know. Well, actually, it's the other way around. They allow them to turn the power up, and that's all because of Cuba. If the stinking Bay of Pigs had succeeded, we wouldn't be having all this problem right now. This because the Cubans are transmitting hundreds of thousands of watts on our AM frequencies, and they can hear me down there in Cuba. You rotten socialist communist pigs, quit it, and let our Florida stations radiate.
@@ -2264,7 +2264,7 @@ And also another weird thing is like I don't really know Spanish too well, but I
 Yes.
 
 [02:07:05] Caller 8 (Dean):  
-If you go to like the 640 channel, you get this real fun. I'm pretty sure it's a Cuban channel because I hear Cuban.
+If you go to like the 640 channel, you get this real fun. I'm pretty sure it's a Cuban channel because I hear Cuba and Havana a lot on that channel.
 
 [02:07:11] Art Bell:  
 I know, I know, I know. I know. I appreciate your call, sir. I'm sorry, I don't know what to tell you. They really they have no regard whatsoever for broadcast regulation, international or otherwise, and they broadcast wherever they want with as much power as they want. And so the Federal Communication Commission, commiserating with the Florida stations actually allows them to run more power at night, so they can be heard over the communist voices emanating from the island. It's a lousy situation, and I don't know. He can't live forever. International line, you're on the air. Hello.

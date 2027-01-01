@@ -2136,16 +2136,28 @@ All right, go.
 Yeah, he claims that if you travel fast enough, like through Einstein's theory, that one can go back in time. However, I got a question for him. The fastest one could possibly travel between point A and B would be zero time, thus being in two places at one time. So you're essentially traveling from point A to point B in zero time. Right. Now, how is that going back in time? Time is relevant. Space and time are one, and time passes everywhere in space simultaneously. So, if you have like an alien on planet B, and you're on planet A, time passes simultaneously throughout the universe. So the time there is the same as here.
 
 [02:23:32] J. Richard Gott III:  
-Yes. What I'm talking about is the fact that if we have a planet A and a planet B, and they're separated by you know four light years or something like this, I can travel if I go around the cosmic string. So I'm taking a shortcut. So I'm getting there in less than four years, according to my time. There's some observer that's moving in a rocket ship at a speed less than the speed of light, and that observer, Einstein showed that simultaneity of distant events depends on observers. Observers will disagree over whether event and one event, two distant events, one whether one of them happened before or after the other one. So you can find an observer who will say that my I departed from planet A at noon on January 1st and I arrived on planet B at noon on January 1st. And then if I can do that trick once by taking a shortcut around one cosmic string, I can have a cosmic string moving in the opposite direction, where I could make a such a short cut and get back.
+Yes. What I'm talking about is the fact that if we have a planet A and a planet B, and they're separated by you know four light years or something like this, I can travel if I go around the cosmic string. So I'm taking a shortcut. So I'm getting there in less than four years, according to my time. There's some observer that's moving in a rocket ship at a speed less than the speed of light, and that observer, Einstein showed that simultaneity of distant events depends on observers. Observers will disagree over whether event and one event, two distant events, one whether one of them happened before or after the other one. So you can find an observer who will say that my I departed from planet A at noon on January 1st and I arrived on planet B at noon on January 1st. And then if I can do that trick once by taking a shortcut around one cosmic string, I can have a cosmic string moving in the opposite direction, where I could make another shortcut around and get back.
 
-[02:24:49] Caller 14:  
-Two points a straight line.
+[02:24:47] Caller 14:  
+But isn't the shortest distance between two points a straight line?
 
 [02:24:52] J. Richard Gott III:  
 It is in Euclidean geometry if space time is flat.
 
 [02:24:56] Caller 14:  
-So the distance between two points and is a finite definite distance that being a straight line. Now the distance between two objects in space can be however great a distance one can imagine. And this theory, as far as going back in time, is just ridiculous because. Or he agrees with you. Time is a measurement, and if the measurement's not taken, time in itself does not exist.
+So the distance between two points then-
+
+[02:24:57] J. Richard Gott III:  
+But in- space-time is curved.
+
+[02:24:59] Caller 14:  
+Then is a finite definite distance that being a straight line. Now the distance between two objects in space can be however great a distance one can imagine. And this theory, as far as going back in time, is just ridiculous because-
+
+[02:25:21] Art Bell:  
+Or he agrees with you.
+
+[02:25:21] Caller 14:  
+Time is a measurement, and if the measurement's not taken, time in itself does not exist.
 
 [02:25:28] J. Richard Gott III:  
 Well, these solutions are curved, and so again, it's like on the surface of the Earth. The if you imagine going around the equator of the Earth, and the equator was time, and the north and south direction was space. If you go around the equator, you would be going west all the time, and that would be like toward the future. And so a person would look at you, and you would look at yourself, and you'd say, "I'm going toward the future," but you'd continue on west around west west west around the Earth. You'd come back to the same place you were, so you would visit the same event twice. So you would arrive back and shake hands with yourself and say, "Have a nice journey." Starting off, so people differ in their measuring sticks and in their clocks. This could only occur if space and time were curved. And if you're used to thinking of space and time as being flat, like a sheet of paper, this is like someone saying, "Well, there's no way you could ever travel west steadily west and ever return to where you started. You'd always end up further west."

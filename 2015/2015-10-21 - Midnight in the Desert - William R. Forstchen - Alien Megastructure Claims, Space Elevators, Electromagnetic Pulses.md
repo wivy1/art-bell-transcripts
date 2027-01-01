@@ -1010,7 +1010,7 @@ Yeah. If you're doing a vertical launch, you're not achieving orbital velocity b
 All right, I'm getting messages here. Very dangerous person out there, I guess. So they could go off our coast. They could be in a sub. They could launch something that would get high enough to detonate. You mentioned a fusion bomb. One second after that thing went off, what would the effect be on the ground?
 
 [01:22:32] William R. Forstchen:  
-Everything was shut off. I remember last time you and I chatted, and you were describing your fascination with ham radio operation and the rig you have and everything else. So, you know the threat of a major static buildup hitting your antenna and feeding it to your radio system.
+Everything would shut off. I remember last time you and I chatted, and you were describing your fascination with ham radio operation and the rig you have and everything else. So, you know the threat of a major static buildup hitting your antenna and feeding it to your radio system.
 
 [01:22:51] Art Bell:  
 I don't mean to laugh, professor. Let me tell you how much I understand the threat of it. I have what's called a double loop antenna, which extends around five acres of five acres.

@@ -1520,7 +1520,7 @@ Genetic abnormality, or it could be some other species. It's not animal. I mean,
 Humanoid. Humanoid, but. on balance, so many differences as to not in your. If I'm reading carefully between the lines, and you have to be careful, I understand that. But you obviously are leaning toward the probability it's not human.
 
 [01:43:01] Ted Robinson:  
-Well, I think there's a possibility that it's not completely human. I'm sitting here looking at a text. It's called Pediatric Otolaryngology by Cummings and Friedrich, and there's a beautiful series of illustrations of skulls at different ages. One of them is a five-year-old skull, five to six-year-olds, and it just absolutely does not look anything like this skull.
+Well, I think there's a possibility that it's not completely human. I'm sitting here looking at a text. It's called Pediatric Otolaryngology by Cummings and Fredrickson. There's a beautiful series of illustrations of skulls at different ages. One of them is a five-year-old skull, five to six-year-olds, and it just absolutely does not look anything like this skull.
 
 [01:43:31] Art Bell:  
 Well, that's a very non-trivial thing to say. In other words, it's like being a-you can't be a little bit pregnant. If it's not quite human, if it's not human, then it's not human. That's all there is to it. In other words, not quite human is not human.

@@ -307,10 +307,10 @@ And there was a big change, Derrel, after 9/11. Really, the Department of Homela
 It did, and they. It's a very good idea. One of the well, 9/11 is the best example of what went wrong. And if I could comment about who, if there was a blame to lay, everyone has missed the real blame. It wasn't CIA for the most part, although everyone can share in this. I believe me, and it wasn't the FBI for the most part, the biggest problem is NSA. In fact, I wrote an article about this and put it on the internet, and they and a friend of mine told me they'd written a counter article. Now this is weird. Why would they be reading? Why would they put out a counter article that same week? But I flatly blame the NSA. No one knows more about this country than NSA. NSA is eight times the size of Central Intelligence Agency.
 
 [00:51:23] Art Bell:  
-Well, so basically, you said what about the NSA?
+Well, so basically, you said what about the NSA? In the article?
 
 [00:51:26] Derrel Sims:  
-I said there is fault for 9/11 occurring and for us not knowing that. Just to me, it was a great stretch of my imagination that NSA could not know, even if everybody else had screwed up. NSA has to know. I mean, these people are so massive in their ability, it is just - it's just phenomenal. I mean, they-
+I said they're at fault for 9/11 occurring and for us not knowing that. Just to me, it was a great stretch of my imagination that NSA could not know, even if everybody else had screwed up. NSA has to know. I mean, these people are so massive in their ability, it is just - it's just phenomenal. I mean, they-
 
 [00:51:48] Art Bell:  
 Well, it is phenomenal, but at that time we didn't have the kind of authority to wiretap and to do all the rest that they've got today. So how can you say they had to know? I mean, intelligence agencies are good, and frankly, they do it. It seems to me they don't get credit, of course, because we never know about the good things they do and they prevent. But how can you say they had to know?

@@ -1556,7 +1556,7 @@ Yes,
 Find anything. Steve is unfortunately deceased now.
 
 [01:47:21] Art Bell:  
-Yes, and I, as I recall, the records were all destroyed. They said,
+Yes, and I, as I recall, the records were all destroyed, they said.
 
 [01:47:26] Stanton T. Friedman:  
 Yeah, outgoing messages somehow didn't make it. But throughout the book, and this is a typical tactic. I mean, there are four basic rules for debunkers of anything, Art, and you can use this in any subject you want to debunk. First, you said it before. What, you know, don't bother me with the facts. My mind's made up. Second, what the public doesn't know, I'm not going to tell them. Third, if you can't attack the data, attack the people. It's a lot easier. And fourth, do your research by proclamation. Investigation is too much trouble. You can proclaim there is no evidence. Well, that's easy to say. You know that means you haven't been willing to look for or at the evidence. Anyway, in Karl's book, and we're both going to be at a symposium in the Aztec, New Mexico, March the that's coming right up pretty quick, 23rd, 24th, three hours out of Albuquerque, up in the near the Four Corners area there, New Mexico, and wherever there's a choice, he makes the wrong one. As far as I'm concerned, mostly on the basis of character assassination. As you know, you can't libel somebody who's dead. Nobody can sue you for defamation of a dead person. Right, you say whatever you want, you can get away with it. Two examples, maybe Colonel Blanchard was the base commander at Roswell. He's the one who directed that a press release be put out saying they'd recovered the wreckage of the flying-

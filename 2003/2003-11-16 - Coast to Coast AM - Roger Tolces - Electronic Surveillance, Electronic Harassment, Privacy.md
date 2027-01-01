@@ -1174,7 +1174,7 @@ Yes.
 And when you use a klystron tube in a microwave, it will resonate and cause the molecules to resonate at 2.4 gigahertz, and so when the food is hot, that heat coming off is a secondary emission of 2.4. And if you know tend to eat it, then you're subjecting your insides to 2.4 as well.
 
 [01:20:29] Art Bell:  
-Well, I'll tell you, I'm cooked anyway. I've all my life I've cooked myself with microwave. I worked and assembled a 13 gigahertz band microwave system, and worked around that stuff 20 you know well, eight hours a day and maybe a lot more, and actually assembled the microwave gear and all the rest of that. So I'm I mean, this was the kind of stuff where if by mistake you should happen to get your law your eye lined up with microwave emission, you're blind instantly. I mean, it was that serious.
+Well, I'll tell you, I'm cooked anyway. I've all my life I've cooked myself with microwave. I worked and assembled a 13 gig CARS band microwave system, and worked around that stuff 20 you know well, eight hours a day and maybe a lot more, and actually assembled the microwave gear and all the rest of that. So I'm I mean, this was the kind of stuff where if by mistake you should happen to get your law your eye lined up with microwave emission, you're blind instantly. I mean, it was that serious.
 
 [01:20:57] Roger Tolces:  
 Well, have you felt that you ever had negative effects from all that exposure?

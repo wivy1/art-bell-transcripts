@@ -2668,7 +2668,7 @@ Mm-hmm.
 Major. Major floods. It's going to be another bad year for weather.
 
 [01:50:15] Caller 47 (Jean):  
-That's what's making me think of it. Also, the Mississippi River Valley to do for it.
+That's what's making me think of it. Also, the Mississippi River Valley is due for it.
 
 [01:50:20] Art Bell:  
 I wonder when do you think that the larger percentage of the American public begins understanding the size of the change in the weather that we're getting?

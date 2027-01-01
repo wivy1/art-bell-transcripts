@@ -2844,7 +2844,7 @@ And that will be what?
 It'll be a four-day long event that can be translated not only into a big entertainment event, but a chance for the teams to showcase their technology and a place where people interested in talking to teams about purchasing their technology can go. It will be like a giant trade show and entertainment. It's Robot City. We're expecting 40,000 to 60,000 people.
 
 [02:00:42] Art Bell:  
-My goodness. All right, let's talk for a second about artificial intelligence. How far do you think we are, Ron? I'm hidden away, as are most people, from you know people like yourself that are doing work in AI. How good is it getting? How serious is the work being done in AI? When do you think we actually might have a sentient? Is an awfully strong word.
+My goodness. All right, let's talk for a second about artificial intelligence. How far do you think we are, Ron? I'm hidden away, as are most people, from you know people like yourself that are doing work in AI. How good is it getting? How serious is the work being done in AI? When do you think we actually might have a- "Sentient" is an awfully strong word.
 
 [02:01:11] Ron Fink:  
 Yes, it's a very strong.

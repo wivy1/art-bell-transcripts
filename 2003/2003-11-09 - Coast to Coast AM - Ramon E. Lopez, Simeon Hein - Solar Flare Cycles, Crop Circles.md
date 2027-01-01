@@ -708,7 +708,7 @@ You know, it depends who you are. It depends where you are in the system. Speaki
 No, you don't want to rock that boat.
 
 [00:55:29] Simeon Hein:  
-No, you don't want to rock that boat. But if you're one of the people that can see a better way, and you think you know we could actually have a better planet here, we don't need all of the particular problems that we have. As some of the guests have pointed out in the past, you know we don't need these combustion engines anymore. We have zero-point energy machines. But you know the real crux of the situation is, and a lot of the research in subtle energy points to this that our own belief systems affect the ability of these sorts of new technologies to work. If you can believe that.
+No, you don't want to rock that boat. But if you're one of the people that can see a better way, and you think you know we could actually have a better planet here, we don't need all of the particular problems that we have. As some of the guests have pointed out in the past, you know we don't need these combustion engines anymore if we have zero-point energy machines. But you know the real crux of the situation is, and a lot of the research in subtle energy points to this that our own belief systems affect the ability of these sorts of new technologies to work. If you can believe that.
 
 [00:55:59] Art Bell:  
 Are remote viewers using this subtle energy to glean the information they glean in the process of remote viewing?

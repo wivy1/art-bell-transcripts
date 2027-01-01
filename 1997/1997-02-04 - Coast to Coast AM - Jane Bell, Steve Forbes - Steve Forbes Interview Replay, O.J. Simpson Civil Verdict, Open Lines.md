@@ -2008,7 +2008,13 @@ Hi there, Art. I'm from Stockton.
 Yes, sir.
 
 [01:34:40] Caller 28:  
-And about a week ago, you talked about Hale-Bob and Hale-Bob. Bob. I'm sorry. And you said that. Well, people said that they were able to see it now.
+And about a week ago, you talked about Hale-Bob and-
+
+[01:34:45] Art Bell:  
+Hale-Bopp.
+
+[01:34:46] Caller 28:  
+Bopp. I'm sorry. And you said that. Well, people said that they were able to see it now.
 
 [01:34:52] Art Bell:  
 Yeah, sure. It's oh, I don't know, a little better than 10 degrees above the horizon, about an hour before sunrise in the morning, sir. So go out and take a look. Wild card line, you're on the air with Art Bell and Ma Bell. Hi.

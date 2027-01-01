@@ -456,7 +456,7 @@ Yep.
 In this case, they have said nothing. They have demanded nothing, and so you can only imagine that it is terror for the sake of terror.
 
 [00:30:45] Caller 9 (Mike):  
-Well, well, Dick. Well, if since we bombed the Pentagon, isn't that an act of war right off the bat, Art?
+Well, well, Dick. Well, if since we- they bombed the Pentagon, isn't that an act of war right off the bat, Art?
 
 [00:30:54] Art Bell:  
 Yes, it's an act of war.

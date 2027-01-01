@@ -98,7 +98,7 @@ Right, exactly. That's exactly right. Sperm is taken from men, eggs are taken fr
 Or altered human DNA.
 
 [00:22:20] David Jacobs:  
-Or it's an altering of human DNA, but then again, when the hybrids come out looking what I call early stage, they really look like gray aliens with some human features. So my guess is that there's actually something from the gray aliens that is put into the ovum the sperm that have been fertilized. But you have to understand that one of the things that astounded us when we first began to look at this subject was we understood that these beings were automatically and absolutely and positively and without question going to have extremely advanced technology.
+Or it's an altering of human DNA, but then again, when the hybrids come out looking what I call early stage, they really look like gray aliens with some human features. So my guess is that there's actually something from the gray aliens that is put into the ova and the sperm that have been fertilized. But you have to understand that one of the things that astounded us when we first began to look at this subject was we understood that these beings were automatically and absolutely and positively and without question going to have extremely advanced technology.
 
 [00:23:03] Art Bell:  
 Sure.

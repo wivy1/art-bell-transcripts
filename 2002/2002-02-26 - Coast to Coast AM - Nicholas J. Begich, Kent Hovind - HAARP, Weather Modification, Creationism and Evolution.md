@@ -728,7 +728,7 @@ If it weren't for the fact that you believe that it was all initiated and create
 Well, I taught science 15 years, and it's always confusing to me. I guess here we are teaching kids something for which we don't ever see what we're claiming happened, and then, of course, it's obvious that absolutely no fossil could possibly count as evidence for evolution in a court of law, because you couldn't prove that bone had any kids. You certainly couldn't prove it had kids that were different. You know, and why on earth would we think a bone we found in the dirt can do something that animals today cannot do, which is produce something you know, radically different? The Bible says they bring forth after their kind, not after their species. You know, a dog, a wolf, and a coyote are the same kind of creature.
 
 [00:49:19] Art Bell:  
-Oh, by the way, maybe you can clear something up for me. Somebody told me the other night that somewhere in the Bible it says something about a God telling Adam and Eve to replenish the earth. Use the word replenish.
+Oh, by the way, maybe you can clear something up for me. Somebody told me the other night that somewhere in the Bible it says something about a God telling Adam and Eve to replenish the earth. He used the word "replenish."
 
 [00:49:37] Kent Hovind:  
 Yes, sir. Genesis 1:28.
