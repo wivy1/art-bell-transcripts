@@ -1438,7 +1438,7 @@ How could you dare? How could you dare use the word sissy?
 Let me say lastly on the on the on this thing. It just goes down to this. Okay, we are against illegal drug use, and which is Bill Clinton, and unfortunately, Bob Dole is back down to the cigarette companies, which goes to show you that Bill Clinton is going to fight for young people in this country, as opposed to Bob Dole, who could care less. Of course, the conservatives are more interested in big bucks.
 
 [01:51:05] Art Bell:  
-Why? Why did Bill? Why did Bill Clinton speak about bucks? Why did Bill Clinton slash and burn the drug interdiction and so forth budget?
+Why? Why did Bill? Why did Bill Clinton- Speaking of bucks, why did Bill Clinton slash and burn the drug interdiction and so forth budget?
 
 [01:51:14] Caller 19 (Charlie):  
 Look, I happen to work at a drug interdiction facility, and I hate to bust your bubble on this, but we are interdicting just as much cocaine now under Bill Clinton using less funds, mind you, than we did under Ronald Reagan and George Bush. The whole thing is a big whitewash. We don't throw money at problems, but again, it's funny how conservatives, when they want to stand on something, they want to throw money at stuff and then turn around and when Democrats and liberals want to do it, they say, "Oh, you don't throw money at problems. That's not how you solve things."

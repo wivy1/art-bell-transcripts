@@ -1145,7 +1145,13 @@ Go ahead, Joel.
 Me? You want me to go ahead? Because they have been there for so long that you cannot call something anecdotal when it's been reported by millions of people. It fails the anecdotal test. I've had in all my life one experience with one apparition in Bonn, Germany, and anybody who says they see ghosts all the time makes me suspicious because the phenomena just doesn't work that way. The phenomena tends to be more selective. It tends to be rather discreet, and you tend to see not too many things. I saw an apparition of a nun in the basilica in Bonn, the church in Bonn, Germany. This is several years ago, but when you look at some place like the White House, which Bill and I have written about, the haunting of the White House, The Haunting of the Presidents, to be specific, the title of the book. You realize that these were men and women, the first families, who have no reason to lie. In fact, have more to lose than gain. So Harry Truman, who believed in none of this and called it bunk, has a page that Bill has from his diary, and the page says he hears something walking around at night on the second floor in the private quarters of the president, and it creeps him out, and he's disgusted with it, and he'll hear somebody banging on the door. He'll open the door, nobody will be there, and it goes on and on like that.
 
 [01:32:06] Art Bell:  
-Okay, okay, but you guys can't. But you can't use anecdotal, no matter how, in no matter in what quantity, to prove to a scientist, and if you have proven to a scientist, you might give me his name because they require repeatability, not anecdotally repeating stuff, but real repeating stuff that they can observe and test.
+Okay, okay, but you guys can't. But you can't use anecdotal, no matter how-
+
+[01:32:12] Joel Martin:  
+It's not anecdotal.
+
+[01:32:13] Art Bell:  
+In no matter in what quantity, to prove to a scientist, and if you have proven to a scientist, you might give me his name because they require repeatability, not anecdotally repeating stuff, but real repeating stuff that they can observe and test.
 
 [01:32:31] Joel Martin:  
 It stops being anecdotal when there are millions and millions of these cases, and we're talking in the millions. It's a good question that you ask, but it's not anecdotal when it happens so much that, for example, the near-death experience is an analogy. When you have so nobody considers the near-death experience anecdotal anymore.

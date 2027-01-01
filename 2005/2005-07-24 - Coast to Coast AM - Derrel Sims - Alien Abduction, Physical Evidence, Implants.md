@@ -2348,7 +2348,7 @@ They couldn't deal with it as a family. They split up and went in all directions
 Right.
 
 [02:16:44] Derrel Sims:  
-The lady finally came to me a year later and said, "I want you to work with me." I did, and she described basically a terrible molestation, and she thought it was her own actual doctor. But I, knowing that that wasn't her doctor, finally asked her, "Do you see him?" And she said, "No." And I said, "If you see any part of him, let me know." Well, at that point, she finally - I said - at that point, a short time later, she saw long white fingers moving toward her, and he molested her. And she says, "What?" She kept crying and crying, crying. But why would he do that to me? I don't. And she was very moral lady. And I said, "Think of him as a tape recorder."
+The lady finally came to me a year later and said, "I want you to work with me." I did, and she described basically a terrible molestation, and she thought it was her own actual doctor. But I, knowing that that wasn't her doctor, finally asked her, "Do you see him?" And she said, "No." And I said, "If you see any part of him, let me know." Well, at that point, she finally - I said - at that point, a short time later, she saw long white fingers moving toward her, and he molested her. And she says, "What?" She kept crying and crying, crying. "But why would he do that to me? I don't-" And she was very moral lady. And I said, "Think of him as a tape recorder."
 
 [02:17:24] Art Bell:  
 Now I can see how people would come up with that because it would - you know - the mind wants to jump at the most logical thing it can grasp. Something it knows it must have been the doctor. No, I can see how that would happen.

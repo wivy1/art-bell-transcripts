@@ -1064,7 +1064,7 @@ Yeah, whip inflation now, as though he didn't understand what it was, or as thou
 Well, there are many profound arguments about this, and I am not necessarily a detractor of the Fed. In other words, constitutionally, only Congress should be minting money and controlling the supply of money. But when you consider the alternative to the Fed, in other words, I'm kind of a supporter of the Fed, and that gets me in a lot of trouble. In the sense that if we were to go back to our constitutional way of doing things, putting the money supply, interest rate adjustment, all the rest of that that the Fed now does into the hands of the people who are doing the unrestrained spending would be would just simply hasten the end date, as far as I'm concerned.
 
 [01:39:02] Andrew Gause:  
-Actually, what it would do is it would force prudence on them because they would see the Fed enables the Congress to spend our children's money and our grandchildren's money. If Congress did not have the ability to issue bonds, but only had the ability to issue notes,
+Actually, what it would do is it would force prudence on them because they would- See, the Fed enables the Congress to spend our children's money and our grandchildren's money. If Congress did not have the ability to issue bonds, but only had the ability to issue notes,
 
 [01:39:21] Art Bell:  
 Ah,

@@ -1477,7 +1477,7 @@ And sir, if there's anybody that if there's anybody in any ideology that promote
 Well, I don't know about that.
 
 [01:45:38] Art Bell:  
-It even sends out checks to insurance.
+It even sends out checks to ensure it.
 
 [01:45:40] Caller 17 (Charlie):  
 No, no, no, no, no. You guys are the ones that want to give welfare to the cigarette companies. That want to give welfare. You you guys want to give welfare to the rich, and that's what it's all about.

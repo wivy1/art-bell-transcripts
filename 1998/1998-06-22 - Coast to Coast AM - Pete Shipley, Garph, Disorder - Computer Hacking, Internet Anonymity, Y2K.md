@@ -926,7 +926,7 @@ Yes.
 Despite what people say, they are the real thing. What they said is dead on.
 
 [01:13:19] Art Bell:  
-It is. It's true.
+It is? It's true?
 
 [01:13:20] Disorder:  
 Pete and I know most of those guys personally, and we can verify that yes, what they said is dead on real.
@@ -3356,7 +3356,7 @@ No. Pete and I both consult for agencies on a very, very limited basis, meaning 
 Right.
 
 [03:04:22] Disorder:  
-With that.
+If that.
 
 [03:04:23] Art Bell:  
 Right.
@@ -4417,7 +4417,7 @@ Pennsylvania, yes, sir.
 [03:43:16] Caller 29 (Matt):  
 And I have a question about when you're on IRC on the internet and being nuked. Is there any kind of firewall or protection that they'd recommend?
 
-[03:43:24] Disorder:  
+[03:43:24] Garph:  
 Don't use Microsoft. Don't use a Microsoft operating system. That is the pretty much the only way you can defend against that. Microsoft refuses to fix that hole.
 
 [03:43:34] Pete Shipley:  
@@ -4426,7 +4426,7 @@ I think we're pounding Microsoft a little bit too much here. I mean, there's a l
 [03:43:45] Disorder:  
 Oh, let's talk about her. What about her? She is sort of the `www.sekurity.org` slash tilde shame.
 
-[03:43:54] Art Bell:  
+[03:43:54] Pete Shipley:  
 How do you spell security?
 
 [03:43:55] Disorder:  

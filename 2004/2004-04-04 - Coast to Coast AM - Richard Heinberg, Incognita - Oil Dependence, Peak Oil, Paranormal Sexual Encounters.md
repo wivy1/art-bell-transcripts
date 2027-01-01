@@ -1616,7 +1616,7 @@ Uh-huh.
 Yeah, I've gotten some pretty nasty emails.
 
 [02:12:57] Art Bell:  
-I bet you have. Well, what's the matter with you? Don't you know there's more oil than man can ever use out there?
+I bet you have. "Well, what's the matter with you? Don't you know there's more oil than man can ever use out there?"
 
 [02:13:04] Richard Heinberg:  
 Yes, worse than that, actually.

@@ -671,10 +671,10 @@ All right, let's do it.
 All right. So there is a time coming. There are going to be two more popes after the death of this pope. Now the Plejaren said that their own calculations were inaccurate in terms of the probability of how long this pope would live. In a sense, it's a good thing. I mean, it's a good thing anyhow that man has a longer life. But they had foreseen him not living as long, and that's a crucial part of this because there'll be a pope after him, and they don't say how long that man will be there. Once what they call the final pope is in place, that is the time at which the following prophecies will begin to be fulfilled.
 
 [00:59:56] George Noory:  
-And what do they mean? What do they mean by, Michael, the final pope?
+And what do they mean? What do they mean by, Michael, the final pope? That's it?
 
 [00:59:59] Michael Horn:  
-That's it. Meaning, what they are literally saying that the Pope after the next one will be the last Pope, and they say I'll give it to you this way. They say that Europe is going to be the first place where there's going to be tremendous damage done, and that Christianity, the religion as we know it, is going to ultimately collapse with the churches and monasteries being attacked and ending up in ruin, and that there are going to be tremendous forces that are going to be released by the militaries, not just of America, but by armies, by terrorists, and this is going to have a lot to do with this type of destruction if this prophecy is not changed, if this prophecy is not changed through human action and consciousness.
+Meaning, what they are literally saying that the Pope after the next one will be the last Pope, and they say I'll give it to you this way. They say that Europe is going to be the first place where there's going to be tremendous damage done, and that Christianity, the religion as we know it, is going to ultimately collapse with the churches and monasteries being attacked and ending up in ruin, and that there are going to be tremendous forces that are going to be released by the militaries, not just of America, but by armies, by terrorists, and this is going to have a lot to do with this type of destruction if this prophecy is not changed, if this prophecy is not changed through human action and consciousness.
 
 [01:00:43] George Noory:  
 All right.

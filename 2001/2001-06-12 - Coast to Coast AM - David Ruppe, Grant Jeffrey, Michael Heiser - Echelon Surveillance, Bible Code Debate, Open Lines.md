@@ -1805,7 +1805,7 @@ How many of those? How many of those scholars would say that now?
 Well, I think that most would still say that the text we have is the inspired. And as Michael said, most of the differences are spelling differences. But because there are variants among the Dead Sea Scrolls themselves to the same passage, to take the kind of position as almost implied, but I don't think Michael would say this: that the particular Dead Sea Scroll variants or manuscripts-they're-they're the absolute perfect.
 
 [02:39:04] Michael Heiser:  
-No,
+No, I wouldn't say that.
 
 [02:39:04] Grant Jeffrey:  
 I don't think he would say that.

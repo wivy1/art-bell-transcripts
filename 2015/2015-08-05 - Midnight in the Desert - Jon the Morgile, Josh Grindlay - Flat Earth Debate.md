@@ -121,7 +121,13 @@ With the fisheye lens, right?
 No, no, it wasn't a fisheye lens. I know the-
 
 [00:12:37] Jon the Morgile:  
-No, actually, it was. It was a GoPro fisheye lens, which makes all straight lines appear curved. And you're in the if you're in the Concorde, I'm sorry to interrupt, but if you're in the Concorde and you see the totally flat horizon, which is an equidistant circle all around you, as altitude is gained, the horizon level never drops. So if we did live on a globe, the higher and higher you went in altitude, and the further and further your field of vision goes, you know your angle of attack on the horizon is going to get wider and wider as altitude is gained. But if we did live on a sphere, then it should drop lower and lower the further away you can look. And actually, that's measurable, and we can measure that.
+No, actually, it was. It was a GoPro fisheye lens, which makes all straight lines appear curved, and-
+
+[00:12:43] Josh Grindlay:  
+Well, I don't think it was, Jon.
+
+[00:12:44] Jon the Morgile:  
+If you're in the Concorde, I'm sorry to interrupt, but if you're in the Concorde and you see the totally flat horizon, which is an equidistant circle all around you, as altitude is gained, the horizon level never drops. So if we did live on a globe, the higher and higher you went in altitude, and the further and further your field of vision goes, you know your angle of attack on the horizon is going to get wider and wider as altitude is gained. But if we did live on a sphere, then it should drop lower and lower the further away you can look. And actually, that's measurable, and we can measure that.
 
 [00:13:24] Josh Grindlay:  
 Jon, that's exactly what was observed by the Apollo astronauts in 1969 as they left Earth. They saw the globe get smaller and smaller, drop farther and farther away below them. Are you going to respond to that, Jon?
@@ -142,7 +148,7 @@ It wasn't real. Is that it, Jon?
 What I'm telling you is, the Apollo missions were demonstrably false.
 
 [00:13:51] Josh Grindlay:  
-Oh, I see. Okay. All of the rocks were clearly manufactured in some.
+Oh, I see. Okay. All of the rocks were clearly manufactured in some movie lot somewhere.
 
 [00:13:58] Jon the Morgile:  
 Well, no. I mean, even by standard science. Okay, so you have these radiation barriers about what 1,000 or 3,000 miles above the surface, called the Van Allen radiation belts.
@@ -448,10 +454,10 @@ All right, hold on. Hold on, hold on, Jon.
 No, I'd love to hear more about your model for the sun. That's very interesting. So what? So the sun is this magical thing that is circling around the Earth. What powers this thing? It's not obviously something that we normally think of as the sun and a star.
 
 [00:26:14] Jon the Morgile:  
-That's a good question, but it's obviously so.
+That's a good question, but it's obviously-
 
 [00:26:16] Josh Grindlay:  
-Is this all some mysterious source of energy that can circle around the plane, the infinite plane that we're living on?
+So is this all some mysterious source of energy that can circle around the plane, the infinite plane that we're living on?
 
 [00:26:24] Jon the Morgile:  
 It's no more mysterious than gravity, but I believe it's some type of magnetic anomaly. There are lots of different theories, but I think a lot more study and scrutiny needs to go into it because, believe it or not, it has been irrefutably proved that our world is indeed flat and stationary, not a spinning globe.
