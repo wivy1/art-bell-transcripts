@@ -935,7 +935,7 @@ I'm saying-
 Who said that they are flares?
 
 [01:03:09] Caller 1 (Richard Motzer):  
-For three months, we have had this going on, and the big difference between all the other nights was that the altitude was extremely high for these. I want, I don't want to miss one point here. I want to get to the real agenda why Jim needs the ten o'clock footage to be UFOs, and that is because there is a possible movie deal with Dr. L, and they have to make that footage that they have.
+For three months, we have had this going on, and the big difference between all the other nights was that the altitude was extremely high for these. I want, I don't want to miss one point here. I want to get to the real agenda why Jim needs the ten o'clock footage to be UFOs, and that is because there is a possible movie deal with Dr. L, and they have to make that footage that they have match.
 
 [01:03:32] Jim Dilettoso:  
 There is no movie deal.

@@ -2293,7 +2293,13 @@ Well, for example, Edgar Mitchell being a proponent of UFO.
 Edgar Mitchell said he didn't see anything out there.
 
 [02:39:15] David B. Sereda:  
-No, and what?
+No, and-
+
+[02:39:16] James Oberg:  
+Strike one.
+
+[02:39:17] David B. Sereda:  
+What do you think-
 
 [02:39:17] James Oberg:  
 Edgar Mitchell said he did not see anything unusual on his space flights.

@@ -1537,7 +1537,7 @@ And isn't that what that does directly?
 I think it does directly. I recognize that there are those who would say, "Well, it's only animation or it's digital, etc." However, that technology can make things seem so real that an individual who may already be unbalanced can view that and desensitize their natural abhorrence of the act to the point where they may convince themselves to go outside and victimize a child.
 
 [02:28:19] Art Bell:  
-Yes. So, should this how should this be approached now? I mean, should there be should somebody be passing a law in Congress, for a constitution, should there be some sort of constitutional amendment? What has to happen to turn that around? In no way, it seems to me. Do you want to encourage pedophiles? Period.
+Yes. So, should this how should this be approached now? I mean, should there be should somebody be passing a law in Congress, for a constitution, should there be some sort of constitutional amendment? What has to happen to turn that around? In no way, it seems to me, do you want to encourage pedophiles. Period.
 
 [02:28:44] David Race Bannon:  
 Well, the laws that are in place against child pornography of real children are very stringent and not in question here. We're talking about those laws that only deal with animation or digital make believe.

@@ -2327,10 +2327,10 @@ Okay. Okay. And my question for the professor is, and I jumped in a little late,
 Brown dwarfs, for those who aren't sure, are a class of almost star. They're thought to be the sort of object which would be a star if only they weighed a bit more, but as they don't quite weigh that much, they can't turn on their internal fusion reactions to make energy, so they glow.
 
 [02:25:33] Art Bell:  
-They glow simply from their-
+So they're sort of simmering.
 
 [02:25:34] William R. Alschuler:  
-They're sitting there glowing from their own contraction, but that's it.
+They glow simply from their- They're sitting there glowing from their own contraction, but that's it.
 
 [02:25:38] Art Bell:  
 Simmering.

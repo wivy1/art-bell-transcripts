@@ -1657,7 +1657,7 @@ Well, they probably kill him then, right?
 Ah, just about.
 
 [01:22:01] Art Bell:  
-All right. Well, that's the story. He goes down with the carburetor that gets 100 miles to the gallon and all the rest of it. When people come up, cures and can't cure is why the AMA generally has them killed. When you come up with a carburetor that gets 100 miles per gallon, the Detroit people have those people killed and confiscate the carburetors. East of the Rockies, you're on the air with Art Bell and Ma Bell. Hi.
+All right. Well, that's the story. He goes down with the carburetor that gets 100 miles to the gallon and all the rest of it. When people come up with cures and cancer cures, why, the AMA generally has them killed. When you come up with a carburetor that gets 100 miles per gallon, the Detroit people have those people killed and confiscate the carburetors. East of the Rockies, you're on the air with Art Bell and Ma Bell. Hi.
 
 [01:22:25] Caller 22 (Don):  
 Hi. This is Don from Tennessee.
@@ -2817,7 +2817,7 @@ I've been getting these letters from various workers.
 Y'all?
 
 [01:56:49] Caller 41 (Donna):  
-For years, and they've been forgetting this for eons.
+For years, and they've been predicting this for eons.
 
 [01:56:53] Art Bell:  
 Well, I personally think that it's because of the NBC program coming up. I think it's in this month, February, called *Asteroid*.
@@ -3387,10 +3387,10 @@ Oh, I should turn it off. Okay. I just wanted to get your opinion on bullets, on
 Well, I don't know how bright an idea that is because if you had a notice on your car, wouldn't people then break into your car to get your gun when you were not not in the car?
 
 [02:17:24] Caller 50:  
-They might think twice. And then you know what would happen?
+They might think twice.
 
-[02:17:26] Art Bell:  
-Well, why? I mean, there wouldn't be anybody in the car, so they'd break in and steal the gun because they'd know there's a gun there.
+[02:17:25] Art Bell:  
+And then you know what would happen? Well, why? I mean, there wouldn't be anybody in the car, so they'd break in and steal the gun because they'd know there's a gun there.
 
 [02:17:32] Caller 50:  
 Well, it may be just a symbol of a permit to carry a weapon, whether it's you know, in the car or

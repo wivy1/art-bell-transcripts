@@ -533,7 +533,7 @@ Oh, I'm sorry. I'm sorry. Men in black. People in black suits. The agent calls, 
 Wait a minute. The men in black went where?
 
 [00:27:11] Vincent Lords:  
-To the crypt I was at after I had been on Rick's morning program.
+To the crypt I was at after I had been on Rick Dees' morning program.
 
 [00:27:15] Art Bell:  
 Really.
@@ -743,13 +743,13 @@ Absolutely.
 With mass destruction, well, that's not going to be hard to pinpoint. The first week of February. How do you, as a matter of interest, how are you pinning it down to the first week in February? What tells you that?
 
 [00:33:54] Vincent Lords:  
-I just I see February I see the calendar February and I see numbers flashing and the numbers usually go up to seven. It's like one, two, three, four, five, six, seven. It's kind of like a dream. I close my eyes, I see this, and I also see the number eleven thirty-eight. I don't know if that's a time. I don't know if that's a logic. I don't know what that number is.
+I just I see February I see the calendar February and I see numbers flashing and the numbers usually go up to seven. It's like one, two, three, four, five, six, seven. It's kind of like a dream. I close my eyes, I see this, and I also see the number eleven three eight. I don't know if that's a time. I don't know if that's a longitude. I don't know what that number is.
 
 [00:34:18] Art Bell:  
 What eleven thirty-eight?
 
 [00:34:20] Vincent Lords:  
-Right. However, it has something to do with that earthquake. I would hope that it's not an eleven thirty-eight. You know, on the Richter scale, I see that number, so I'm curious to find out how that number is going to play.
+Right. However, it has something to do with that earthquake. I would hope that it's not an eleven three eight. You know, on the Richter scale, I see that number, so I'm curious to find out how that number is going to play.
 
 [00:34:34] Art Bell:  
 Could easily be a time, AM or PM, I suppose.
@@ -773,7 +773,7 @@ Absolutely.
 Very quickly. I don't know what to tell you about all this. Are you going to seek professional assistance of some kind?
 
 [00:35:49] Vincent Lords:  
-I'm seeing my facilitator in hypnosis. However, I haven't told him I call the levitations. I mean, you're honestly the first person that I've really gone public with this.
+I'm seeing my facilitator in hypnosis. However, I haven't told him all the levitations. I mean, you're honestly the first person that I've really gone public with this.
 
 [00:35:59] Art Bell:  
 Well, now actually more know. So,
@@ -950,13 +950,13 @@ Well, you can't write a book about Planet X without referencing Zecharia.
 Right.
 
 [00:49:18] Mark Hazlewood:  
-He did a fabulous job of uncovering this ancient knowledge from ancient Sumeria, and the detail of the civilization is just unbelievable. I mean, they knew all about this our planets. This is thousands of years ago. All nine of them, plus they identified this tenth one. They called Nibiru, and the reason they named it that because that translates into planet of passing. It doesn't just you know orbit around like I said, one sun or the other. It comes on by. And excuse me. In addition to that, they identified how long the orbits of 3,600 years.
+He did a fabulous job of uncovering this ancient knowledge from ancient Sumeria, and the detail of the civilization is just unbelievable. I mean, they knew all about this our planets. This is thousands of years ago. All nine of them, plus they identified this tenth one. They called Nibiru, and the reason they named it that because that translates into planet of passing. It doesn't just you know orbit around like I said, one sun or the other. It comes on by. And excuse me. In addition to that, they identified how long the orbit took: 3,600 years.
 
 [00:50:01] Art Bell:  
-3,600 years, right?
+3,600 years, right. That's-
 
 [00:50:02] Mark Hazlewood:  
-That's 3,600. Probably it's closer to 3,650 years, but you know that's you know an average.
+3,600. Probably it's closer to 3,650 years, but you know that's you know an average.
 
 [00:50:08] Art Bell:  
 Now you maintain this planet is headed our way right now. When you say our way, how close does this planet come to Earth?

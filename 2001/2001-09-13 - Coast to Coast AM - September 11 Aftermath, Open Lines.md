@@ -2254,7 +2254,13 @@ After listening to the news all day today, is there any way at all that you beli
 Oh Lord, no! It's so scary. There is an easy way to make it end very quickly, and have peace in the world here, and that's by giving the Palestinians a place to live. Everybody is saying, "Why, why, why is this happening?" And it's as simple as, "Here, look at it this way."
 
 [02:38:22] Art Bell:  
-You know, if we somehow politically managed to pull that off, you know, there have been discussions about perhaps giving the Palestinians. Oh, listen to me, sir. Listen to me for a moment. There have been discussions about giving the Palestinians part of Jordan, for example.
+You know, if we somehow politically managed to pull that off, you know, there have been discussions about perhaps giving the Palestinians.
+
+[02:38:30] Caller 43:  
+Oh, what a wonderful opportunity.
+
+[02:38:31] Art Bell:  
+Oh, listen to me, sir. Listen to me for a moment. There have been discussions about giving the Palestinians part of Jordan, for example.
 
 [02:38:37] Caller 43:  
 Mm-hmm.
@@ -2275,7 +2281,7 @@ No, not at all.
 Oh no, I just I disagree totally with you.
 
 [02:39:01] Caller 43:  
-Yeah, the Lord, they've got 3,500-year history of not getting along with their neighbors, and it has to change.
+They have to learn. They've got 3,500-year history of not getting along with their neighbors, and it has to change.
 
 [02:39:06] Art Bell:  
 I say again, it's not going to change. And you just quoted the good reason why it hasn't been over Palestinians, my friend, for 3,500 years. It's a deep, abiding hatred, and they're going to want Israel to not exist until they get over that. Nothing's going to change. First-time caller line, you're on the air.

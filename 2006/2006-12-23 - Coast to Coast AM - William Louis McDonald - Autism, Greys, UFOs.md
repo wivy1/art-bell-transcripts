@@ -420,7 +420,13 @@ All right, Bill, hold it right there. We're here at the bottom of the hour. Auti
 Absolutely not.
 
 [01:03:12] Art Bell:  
-All of the pesticides on food, on and on and on. Well, I'm just telling you what I'm getting here.
+All of the pesticides on food,
+
+[01:03:13] William Louis McDonald:  
+Absolutely not.
+
+[01:03:14] Art Bell:  
+on and on and on. Well, I'm just telling you what I'm getting here.
 
 [01:03:17] William Louis McDonald:  
 Right. Let me let me let me correct that. That is a huge myth, and I need to stop that that now. That's something that has been just irritating hell out of me for the last four years. Children with autism have a number of biophysical issues that crop up as a result of their autism, and one is their they have a far less of an ability to metabolize heavy metal ions within their bodies than do normal children. It's not the mercury in the injections that is making these kids autistic. It is because of the autism that these kids are unable to get rid of the mercury that is, you know, used as a fixative in those very same injections. So the parents of autistic children need to say to themselves before they run out and get all the injections, how are we going to deal with, you know, any excess of metals in our child's body, and and how is that going to work? Because he will not be able to eliminate those contaminants to the same degree as other children. Children with autism are unable to eliminate as efficiently as children without autism. Generally speaking, they have digestive and bowel problems to a far greater degree. As also we have to deal with as parents. But that is just a huge mistake that a number of Coast guests and even more Coast listeners have made over the past four years. That I have been the parent and that I have been aware of the history of autism in my family. We didn't know until just a year ago last summer that that it wasn't just Michael who's autistic. I've been touched by it. How many times have I been on Coast? God only knows. But an autistic guy has been talking to you guys. I've been on over twenty times, and I've been autistic the whole time, and I didn't know. My father, one of the top eleven government scientists serving at Strategic Systems Division in East Anaheim, California, for all of the years of the Cold War, majorly autistic savant, probably in the Asperger's area of the spectrum. And his father, as a ship's engineer and as a train engineer, you know, the industrial age changed the environment, and people went from the farms to the cities, and this created changes in the environment, which accelerated with the information superhighway, with cable television, with you know every kind of radio broadcast there is electronic mass medium bombardment. Is a physiological effect. We all feel radio waves. We all feel electromagnetic waves going through us. That changes. That makes changes in the genome. And this is my opinion. I'm not a geneticist.

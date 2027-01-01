@@ -53,13 +53,25 @@ Yeah.
 Do the confession line first, but I thought it was a good idea.
 
 [00:16:03] Art Bell:  
-It is a good idea, but I'll bet you I would get a lot of people who would call and be, you know, Caesar. Well, certainly, you know that's the fun of it. King Tut. And it. All right, I'm writing it down again in case I lost my note. All right.
+It is a good idea, but I'll bet you I would get a lot of people who would call and be, you know, Caesar.
+
+[00:16:12] Caller 1:  
+Well, certainly, you know that's the fun of it.
+
+[00:16:14] Art Bell:  
+King Tut. And it might-
+
+[00:16:17] Caller 1:  
+Art Bell.
+
+[00:16:20] Art Bell:  
+All right, I'm writing it down again in case I lost my note. All right.
 
 [00:16:24] Caller 1:  
-Great, Art. Hey, I love your bumper music, and if you ever get a chance, go see Supertramp.
+Great, Art. Hey, I love your bumper music, and if you ever get a chance, go see Supertramp. They're great.
 
-[00:16:28] Art Bell:  
-They're great. I absolutely. Well, you know I would. I use their music all the time as bumper. We'll be right back. This is Coast to Coast AM.
+[00:16:29] Art Bell:  
+I absolutely. Well, you know I would. I use their music all the time as bumper. We'll be right back. This is Coast to Coast AM.
 
 [00:17:15] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
@@ -536,10 +548,10 @@ Oh, it doesn't. Well, then it could not have been a big deal. It is otherwise ca
 Oh, I think there was some sort of large conspiracy with computers, but it turned out to just be hype. But I don't remember exactly what it was. If it was that, I don't want to shoot anything down. But I remember some sort of. It might have. I think it was. It did have something to do with the year 2000.
 
 [00:45:28] Art Bell:  
-All right. What kind of government structure do you now have? If you don't have an effective Congress, well, and you don't have an elected.
+All right. What kind of government structure do you now have? If you don't have an effective Congress, and you don't have an elect-
 
 [00:45:36] Caller 6 (Jameson):  
-This is the longest thing that's ever existed, and it's. I wish so much that what we had today was more based on the fundamentals and the ethics that is in the United States itself.
+The United States is the longest thing that's ever existed, and it's. I wish so much that what we had today was more based on the fundamentals and the ethics that is in the United States itself.
 
 [00:45:49] Art Bell:  
 Well, listen, I sure do appreciate your call. It's talk about a long-distance call. This is a real winner.
@@ -1283,7 +1295,7 @@ Well, I can tell you everything, but I will also tell you that there are some as
 Really?
 
 [01:28:15] Caller 11 (Steve):  
-Yes, and the proof was that Robert McNamara he delivered the proof that unintentionally killed Kennedy because one day in 1963, Robert McNamara turned up in Oval Office. He was literally burned, and claimed Robert McNamara did. Walked in one day in '63 and claimed it. He had just got there from 1971, and there was then two McNamaras. And this 1971 McNamara claimed it was a nuclear war, and he had been sent back by the Pleiadians or somebody to try to stop it. And then this is when, of course, the Pleiadians Illuminati in 1963 said, "Well, we believe you. We'll take this serious." And at first they thought, "Well, this is alternate. It won't happen." But ultimately they realized that everything he said was true, and that's why Kennedy had to be killed. And it's very unfortunate. That's why they even arranged to have the killer to be In fact, it was not even Oswald. Oswald is, as a matter of fact, still alive and living in Australia today. The actual killer of Kennedy was Marilyn Monroe, who had the death.
+Yes, and the proof was that Robert McNamara he delivered the proof that unintentionally killed Kennedy because one day in 1963, Robert McNamara turned up in Oval Office. He was literally burned, and claimed Robert McNamara did. Walked in one day in '63 and claimed it. He had just got there from 1971, and there was then two McNamaras. And this 1971 McNamara claimed it was a nuclear war, and he had been sent back by the Pleiadians or somebody to try to stop it. And then this is when, of course, the Pleiadians Illuminati in 1963 said, "Well, we believe you. We'll take this serious." And at first they thought, "Well, this is alternate. It won't happen." But ultimately they realized that everything he said was true, and that's why Kennedy had to be killed. And it's very unfortunate. That's why they even arranged to have the killer to be elusive. In fact, it was not even Oswald. Oswald is, as a matter of fact, still alive and living in Australia today. The actual killer of Kennedy was Marilyn Monroe, who had the death.
 
 [01:29:29] Art Bell:  
 Marilyn Monroe?

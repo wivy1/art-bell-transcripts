@@ -1596,7 +1596,7 @@ Agoura Hills, California.
 All right.
 
 [01:19:37] Caller 23 (Jan):  
-My question is, I wondered if any of your listeners had ever seen a reported thing, anything that they thought was a UFO that was two parallel rows of lights that didn't move and there was no noise up in the sky, oh maybe quarter mile away.
+My question is, I wondered if any of your listeners had ever seen or reported seeing anything that they thought was a UFO that was two parallel rows of lights that didn't move and there was no noise up in the sky, oh maybe quarter mile away.
 
 [01:19:58] Art Bell:  
 Have you seen that?

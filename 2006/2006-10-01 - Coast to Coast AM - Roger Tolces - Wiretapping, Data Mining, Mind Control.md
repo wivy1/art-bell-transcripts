@@ -872,7 +872,7 @@ Yeah. Well, it sounds good.
 Well, I mean, I just used your own phrase. You said border protection. Well, ships and cargo containers are not the only things coming across the border.
 
 [01:30:04] Roger Tolces:  
-Well, I know, but to me, the real destructive materials are really what you need to stop. I mean, of course, you know the interesting part about is look at these. Look at this guy Malvo that had a sniper rifle over there in Washington. Now here's the guy that actually brought the whole economy to a screeching halt with two people with a sniper rifle that went out and shot people every couple of days, and nobody went out of their houses. They were able to halt the whole economy. So the interesting part of it is that sometimes you don't need a biological weapon or a bomb. You just need a sniper rifle and a couple of loony tunies, and you can take down the economy of a city. And just think what happens if you were to take you know twenty or thirty cities and do them simultaneously?
+Well, I know, but to me, the real destructive materials are really what you need to stop. I mean, of course, you know the interesting part about is look at these. Look at this guy Salvo that had a sniper rifle over there in Washington. Now here's the guy that actually brought the whole economy to a screeching halt with two people with a sniper rifle that went out and shot people every couple of days, and nobody went out of their houses. They were able to halt the whole economy. So the interesting part of it is that sometimes you don't need a biological weapon or a bomb. You just need a sniper rifle and a couple of loony tunies, and you can take down the economy of a city. And just think what happens if you were to take you know twenty or thirty cities and do them simultaneously?
 
 [01:30:49] Art Bell:  
 Well, that is my point, Roger. 9/11. Look what it did to the economy.
@@ -1106,7 +1106,7 @@ Hi. Excuse me. Besides wanting to talk about a news item that pertains to all of
 Well, your physical effects. There's a long list of physical effects that we can list here, but
 
 [01:52:02] Caller 10:  
-There isn't any kind of a meter.
+But there isn't any kind of a meter, or...?
 
 [01:52:04] Roger Tolces:  
 Well, the Gauss meters will be good up to 400 hertz, so they're really they're for electromagnetic fields from about DC up to 400 hertz. That's not much of the spectrum when you consider that your microwave energy can be anywhere from 600 megahertz out to anywhere towards maybe oh you know 40 gigahertz. So you would need some kind of microwave meter, and there's one called a TriField that covers quite a few of the ranges you can try, but you know the thing about these things is that that's about $75 worth of parts, and when we go to investigations, we use a $40,000 machine,

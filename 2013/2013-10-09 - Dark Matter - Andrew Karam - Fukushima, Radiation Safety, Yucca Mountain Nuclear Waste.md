@@ -1533,7 +1533,7 @@ Yeah, Art, Andy, I'm from Paducah, Kentucky, and they're shutting down the Paduc
 Okay.
 
 [02:00:25] Caller 10 (John):  
-That place is totally contaminated. I know people live around there. You know, they shut them off from their private wells. A new guy worked on a friend of mine that worked on X-ray equipment, hospitals, and he drove down the road and Geiger counter went off the charts. I mean, you know, how are they ever going to clean that place up? And why are they shutting it down?
+That place is totally contaminated. I know people live around there. You know, they shut them off from their private wells. I knew a guy worked on- a friend of mine that worked on X-ray equipment, hospitals, and he drove down the road and Geiger counter went off the charts. I mean, you know, how are they ever going to clean that place up? And why are they shutting it down?
 
 [02:00:54] Art Bell:  
 Okay,

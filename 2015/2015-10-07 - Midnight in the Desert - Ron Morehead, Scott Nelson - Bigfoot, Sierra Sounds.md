@@ -1696,7 +1696,7 @@ Do the- can your dogs track the smell and maybe find out if they live in a cave 
 Good point.
 
 [02:02:56] Ron Morehead:  
-Well, never see your dog again. No, I don't recommend people taking dogs if they're really wanting to research these things because the dog will go after them. You'll either lose your dog, or your dog will cower down. And on my second CD that I have, I got a recording of a man who lost his dog and he just called the sheriff's department after he's seen this Bigfoot. And it was quite compelling to listen to him because it was all real. And it was you hear the sheriff's department asking questions, and right when he's had the sighting, his dog had gotten killed. Big German Shepherd.
+Well, never see your dog again. No, I don't recommend people taking dogs if they're really wanting to research these things because the dog will go after them. You'll either lose your dog, or your dog will cower down. And on my second CD that I have, I got a recording of a man who lost his dog and he just called the sheriff's department after he's seen this Bigfoot. And it was quite compelling to listen to him because it was all real. And it was you hear the sheriff's department asking questions, and right when he's had the sighting, his dog had gotten killed. Big German Shepherd, tossed thirty-five feet.
 
 [02:03:30] Art Bell:  
 So, in what manner was it killed?
@@ -2012,10 +2012,10 @@ Hi.
 Hi. I have some questions for your guest. Ron has made several mentions of Bigfoot supposedly having an agenda. He knows why they're here. I would like to know why he thinks they're here, and also where he thinks they came from, and if there are any different species among the Bigfoot.
 
 [02:22:14] Art Bell:  
-All right, that's a lot of questions. Well, why are they here?
+All right, that's a lot of questions.
 
-[02:22:19] Ron Morehead:  
-I guess I mentioned last. I'm a Christian. I believe in there is end times coming for us. If you want to believe the Bible and believe some of the things it says, there's going to be alien intervention into our humanity, stronger than it was before in the days of Noah. That was the reason for the flood. I get into the spirituality of what these things could be, what we are as spiritual beings, or what we are as human beings. And basically, I think they could be entangled quantumly by their creator, whoever it is. And I think it could be aliens. And that sounds a little out there, but I said that 10 years ago. I've been probably locked in Looney Tunes, but I know aliens have been here. I've seen evidence of it. They could be here now. I think we need to watch for inundation of it because they are going to offer humanity advanced technology, that's what you got to watch for because that's what they gave us in the days of Noah.
+[02:22:18] Ron Morehead:  
+Well, why are they here? I guess I mentioned last. I'm a Christian. I believe in there is end times coming for us. If you want to believe the Bible and believe some of the things it says, there's going to be alien intervention into our humanity, stronger than it was before in the days of Noah. That was the reason for the flood. I get into the spirituality of what these things could be, what we are as spiritual beings, or what we are as human beings. And basically, I think they could be entangled quantumly by their creator, whoever it is. And I think it could be aliens. And that sounds a little out there, but I said that 10 years ago. I've been probably locked in Looney Tunes, but I know aliens have been here. I've seen evidence of it. They could be here now. I think we need to watch for inundation of it because they are going to offer humanity advanced technology, that's what you got to watch for because that's what they gave us in the days of Noah.
 
 [02:23:18] Art Bell:  
 Right? Do you believe there are different species?

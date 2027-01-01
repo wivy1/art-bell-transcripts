@@ -2400,7 +2400,13 @@ Well, I know, but you could have been gone for a while in the light, you know.
 Well, I never really quite thought about that.
 
 [02:50:12] Art Bell:  
-Anything happened to other people? Next time, I mean, you know, when you get up tomorrow morning, later this morning, take a good look at your children and be sure all the proper characteristics are there.
+Anything-
+
+[02:50:12] Caller 11:  
+Has that happened to other people?
+
+[02:50:15] Art Bell:  
+The next time, I mean, you know, when you get up tomorrow morning, later this morning, take a good look at your children and be sure all the proper characteristics are there.
 
 [02:50:24] Caller 11:  
 Seems like it.

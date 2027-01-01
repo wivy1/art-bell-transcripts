@@ -141,7 +141,7 @@ Uh-huh.
 And that's the reasoning behind what he's saying. What do you think about that?
 
 [00:14:37] Ray Crowe:  
-Well, we're talking to Doctor Krantz, of course, and he's very well known, and his opinions are very well known. We just think they're rather outdated. It all is all you know. Back in the 1930s and so forth, if you wanted to find a new panda or a new whatever, you always brought in a corpse and dissected it.
+Well, we're talking of Doctor Krantz, of course, and he's very well known, and his opinions are very well known. We just think they're rather outdated. It all is all you know. Back in the 1930s and so forth, if you wanted to find a new panda or a new whatever, you always brought in a corpse and dissected it.
 
 [00:14:56] Art Bell:  
 Sure.
@@ -282,7 +282,7 @@ And I think it really went over the head of most of the jury.
 Same, just like the OJ trial.
 
 [00:28:15] Ray Crowe:  
-And the other one came in and says, "Well, more or less, like with the OJ type thing, that hey, these tests were all proven to be invalid from that one place. Consequently, these are all in doubt too." Which completely threw our other prosecutor, or prosecutor for Luke. Speaking of which, she was a very attractive young lady that flew up from Los Angeles to be our prosecuting attorney.
+And the other one came in and says, "Well, more or less, like with the OJ type thing, that hey, these tests were all proven to be invalid from that one place. Consequently, these are all in doubt too." Which completely threw our other prosecutor, or prosecutor for a loop. Speaking of which, she was a very attractive young lady that flew up from Los Angeles to be our prosecuting attorney.
 
 [00:28:38] Art Bell:  
 Wasn't Marcia?

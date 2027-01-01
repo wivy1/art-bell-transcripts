@@ -890,7 +890,7 @@ Okay.
 Getting very excited. Okay.
 
 [00:53:52] Kevin Mitnick:  
-So I was living in Seattle and I was almost apprehended there, and I was able to get away before they knew that it was Kevin Mitnick, and that's again a longer story.
+So I was living in Seattle and I was almost apprehended there, and I was able to get away before they knew that it was Kevin Mitnick, and that's again a longer story. So I ended up in Raleigh.
 
 [00:54:02] Art Bell:  
 Well, wait, wait, wait, wait. Why were they after you? In other words, if they didn't arrest you back in the donut days, why are they now hunting you down like a dog?
@@ -1991,7 +1991,7 @@ Yes.
 Oh, I said VMS because that yeah that was my favorite system to hack back in the day, so it was kind of a joke.
 
 [01:55:19] Caller 3 (Carly):  
-I was like, okay. All right, and I, you mentioned PGP as being a secure way of actually communicating, and I was just curious as to why. Because in my like one-on-one classes, they were mentioning that was already hackable back in 2005.
+I was like, okay. All right, and I, you mentioned PGP as being a secure way of actually communicating, and I was just curious as to why. Because in my like 101 classes, they were mentioning that was already hackable back in 2005.
 
 [01:55:40] Kevin Mitnick:  
 Well, I don't know anybody that's broken RSA. You know, the I don't know anyone that's broken PGP. And I'd like, you know, if you could send me, it hasn't been done. Okay. No, PGP hasn't been broken.
@@ -2518,8 +2518,8 @@ Anyway. Anyway, when I was during my younger years, me and Burton used to go at 
 [02:22:32] Art Bell:  
 Yes, you know the FCC is beginning to shut down a bunch of field offices. A lot of people are not all that happy about that fact, and then of course there's others in Southern California that are happy.
 
-[02:22:42] Kevin Mitnick:  
-I remember I had to like do the code and everything, and now it's just so much easier. Surprising,
+[02:22:39] Kevin Mitnick:  
+And they made it so much easier to get a ham license these days. I remember I had to like do the code and everything, and now it's just so much easier. Surprising,
 
 [02:22:47] Art Bell:  
 I know it's too easy. Kevin, my friend, as always, thank you for being here. It has been a pleasure, and once again, you're going to have a new book, right?

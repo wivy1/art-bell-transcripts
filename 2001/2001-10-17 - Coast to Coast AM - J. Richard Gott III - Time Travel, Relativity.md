@@ -2328,7 +2328,13 @@ Hello, Professor. Hello, Art. How are you guys doing?
 Fine, sir.
 
 [02:34:16] Caller 17:  
-Okay, I got a couple of very quick questions. I'll try to make it very brief. I was just wondering. Okay, I myself personally, I do believe time travel, in fact, is going to be possible in a like, or I should say, at least I think it is possible. But I would just wonder, what do you think the intent of even searching out for it to be possible? What do you think that is? I mean, is it just to say that you could get the girl of your dreams that you missed the chance to in high school, or would you say it's to say that just that you can?
+Okay, I got a couple of very quick questions. I'll try to make it very brief. I was just wondering. Okay, I myself personally, I do believe time travel, in fact, is going to be possible in a-
+
+[02:34:30] Art Bell:  
+So do I.
+
+[02:34:31] Caller 17:  
+Like, or I should say, at least I think it is possible. But I would just wonder, what do you think the intent of even searching out for it to be possible? What do you think that is? I mean, is it just to say that you could get the girl of your dreams that you missed the chance to in high school, or would you say it's to say that just that you can?
 
 [02:34:52] Art Bell:  
 I think that would depend on the traveler, right? In other words, you might be after the girl. The professor might be after something entirely different.

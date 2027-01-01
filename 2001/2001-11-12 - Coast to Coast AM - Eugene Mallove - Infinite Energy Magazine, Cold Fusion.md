@@ -189,7 +189,7 @@ Hello. Your topic that's coming up. Yes. Real sure, I have an idea of what it's 
 Oh, sure, absolutely.
 
 [00:21:14] Caller 5 (Lee):  
-But these people disappear. What happens to them?
+But these people disappear. What happens to them? Are they bought off?
 
 [00:21:17] George Noory:  
 I saw, I saw a movie, Lee. I saw a movie when I was a kid, and I do not know the name of the movie. It was a black and white movie but they said it was based on someone's life he invented a pill that you could drop into water and turn it into fuel and somebody said he disappeared and nobody ever saw him again. So I don't know. I don't know. Well, let's go now east of the Rockies, Troy, New York. Don, welcome to Coast to Coast. Hi, Don.

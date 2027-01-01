@@ -992,13 +992,7 @@ They just don't, or they don't understand mine.
 Anyway, I heard you joking around nine nine nine.
 
 [01:06:31] Art Bell:  
-Yeah, that's right. I always thought it was a nine nine nine. Then I was saying I part my hair this way, and we got calls and calls. He's the antichrist! I knew it!
-
-[01:06:40] Caller 9:  
-I knew it!
-
-[01:06:42] Art Bell:  
-No sense of humor at all.
+Yeah, that's right. I always thought it was a nine nine nine. Then I was saying I part my hair this way, and we got calls and calls. He's the antichrist! I knew it! I knew it! No senses of humor at all out-
 
 [01:06:43] Caller 9:  
 I swear, I seven months. You threw something out at your audience about seven months ago, just to get their reaction on something.

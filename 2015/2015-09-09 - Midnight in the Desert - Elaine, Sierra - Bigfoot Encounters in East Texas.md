@@ -883,7 +883,7 @@ Right.
 All right. What I'd like to do is pause. When we come back, I want to open the lines for you, Elaine. I want people to be able to ask questions, and if that's okay with you. All right. Good. Good. Good. Good. Elaine and her son Sierra both have been dealing with this creature now for years. If you have questions, let's rock.
 
 [01:03:30] Asia Bell (recording):  
-Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you’re awake! So call my daddy because he's awake too. The number is 1-952-225-5278. That's one nine five two. Call us.
+Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you’re awake! So call my daddy because he's awake too. The number is 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:03:49] Art Bell:  
 That is my daughter, my eight-year-old daughter, Asia. And by the way, word of warning to everybody: It looks like the Bell household may be coming down with the cold. It begins with the little one and works its way up. I'm sure mom is next, and then comes me. So we'll see. Cross fingers, but she's got a big, deep cough and a temperature. So you know, when you're in the third grade, you bring home homework and viruses. Actually, all right.
@@ -1992,7 +1992,7 @@ Yeah, it's going to come. It may come off as a bit odd, but anything sexual?
 No, it's not an odd question at all. Actually, it's a good question. Elaine.
 
 [02:11:49] Elaine:  
-Yeah, it was in the beginning. I knew that he liked to look at my windows, and he got mad when I put up curtains, and he sang songs to me when I go outside and run back in. You know, it was. It's not anymore, but I think it was.
+Yeah, it was in the beginning. I knew that he liked to look in my windows, and he got mad when I put up curtains, and he sang songs to me when I go outside and run back in. You know, it was. It's not anymore, but I think it was.
 
 [02:12:08] Caller 17:  
 Elaine, what kind of songs did he sing to you?

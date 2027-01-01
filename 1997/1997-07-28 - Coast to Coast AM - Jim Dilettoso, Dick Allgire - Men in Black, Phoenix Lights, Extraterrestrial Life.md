@@ -1490,7 +1490,7 @@ Yeah, have you ever heard anything like that maybe before? It was just like a bl
 Were any of your camping mates devoured, eaten in any way?
 
 [01:17:58] Caller 23 (Tim):  
-No, there was, but the last two of us that we both seen it. There was no actual beam. It was just a blue, like almost like an explosion, and just lit up everything around us. It was like almost day, and that we lost about an hour's worth of time. It just well,
+No, there was, but there was two of us that we both seen it. There was no actual beam. It was just a blue, like almost like an explosion, and just lit up everything around us. It was like almost day, and that we lost about an hour's worth of time. It just well,
 
 [01:18:13] Art Bell:  
 I was about to say that I have heard of this blue flash before, and in every time that someone has described to me, there has been a time event. People have been blown backward or forward in time, so I've I can substantiate it that far.
@@ -2859,10 +2859,10 @@ And we're going to be celebrating here in the city.
 Do you dress up as Elvis? I mean, are you an Elvis? Elvi, one of the Elvi.
 
 [02:41:40] Caller 32 (Elvis Presley):  
-Same identical spelling as it is. Great diamond. Great diamond too, Mr. C L V I S W R O N T O R I S H
+Same identical spelling as it is at Graceland. Right on the tombstone. E L V I S, double A R O N, P R E S L E Y.
 
 [02:41:52] Art Bell:  
-E Y. Why do you do that? Just do you do that to just honor him or?
+Why do you do that? Just do you do that to just honor him or?
 
 [02:41:55] Caller 32 (Elvis Presley):  
 No, it's all on my birth certificates and everything.

@@ -1341,7 +1341,7 @@ Oh yes, yes, yes. Do you buy that, wholly? I mean, DARPA is a-
 Yes, they are. They are a war machine. I understand that, but they're also the people who brought the internet.
 
 [00:58:00] Art Bell:  
-War is on their mind, sir. Well, yes, perhaps they did bring us the internet. I don't know. I thought...
+War is on their mind, sir. Well, yes, perhaps they did bring us the internet. I don't know. I thought it was Al Gore...
 
 [00:58:05] Ron Fink:  
 Well, it used to be the ARPANET, and it was put into the public domain and became the internet.

@@ -728,7 +728,13 @@ From every country, except at our borders of Mexico. And if it takes 2,500 men o
 Don't you think that's almost exactly what Osama bin Laden wants?
 
 [00:37:27] Caller 6:  
-Osama bin Laden wants what I want. I want a job for Americans, not Mexicans. I don't want our government to have free trade and no tariffs coming across these borders by multinational corporations, who don't write into the salary that they give these poor people in foreign countries. They give them slave labor, and they don't write into product liability. Before American corporations used to hire a lot of people when we were a loved country, and they would write into the salary that they gave the worker product liability, his health insurance, and everything. It made him proud. He was a loyal worker for his company, and he was proud to turn out a wonderful product. Today, they have now with health and every facet of our culture, we've changed everything now, so that the cheapest bidder wins.
+Osama bin Laden wants what I want. I want a job
+
+[00:37:31] Art Bell:  
+Like what?
+
+[00:37:31] Caller 6:  
+for Americans, not Mexicans. I don't want our government to have free trade and no tariffs coming across these borders by multinational corporations, who don't write into the salary that they give these poor people in foreign countries. They give them slave labor, and they don't write into product liability. Before American corporations used to hire a lot of people when we were a loved country, and they would write into the salary that they gave the worker product liability, his health insurance, and everything. It made him proud. He was a loyal worker for his company, and he was proud to turn out a wonderful product. Today, they have now with health and every facet of our culture, we've changed everything now, so that the cheapest bidder wins.
 
 [00:38:20] Art Bell:  
 All right, so but boiled down, your response is you would not go to war. You would instead withdraw American presence in most every part of the world.
@@ -1381,7 +1387,13 @@ They have as much claim to the land as the others do. I mean, I wish that the wo
 But should we be promoting our point of view across the world? Is that our responsibility as Americans to promote our point of view?
 
 [01:01:11] Caller 10 (Brian):  
-Americans never really wanted to promote their point of view, other than to say that freedom is a basic human right that everyone is entitled to across the board
+Americans never really wanted to promote their point of view,
+
+[01:01:14] Caller 11 (Tony):  
+Oh, we do.
+
+[01:01:14] Caller 10 (Brian):  
+other than to say that freedom is a basic human right that everyone is entitled to across the board
 
 [01:01:18] Caller 11 (Tony):  
 And come to our country and enjoy our freedom.
@@ -1390,7 +1402,7 @@ And come to our country and enjoy our freedom.
 I'm sorry, come again.
 
 [01:01:22] Caller 11 (Tony):  
-And you're welcome to come to our country and enjoy.
+And you're welcome to come to our country and enjoy our freedom.
 
 [01:01:24] Caller 10 (Brian):  
 Well, no, that was we kind of bit off more than we can chew when we opened the floodgates to the melting pot, and the chickens are coming home to roost there. But if we're going to uphold the standards of freedom, that's the price we have to pay, and I think it's a worthwhile fight.

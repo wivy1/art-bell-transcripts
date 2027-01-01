@@ -1107,7 +1107,7 @@ Oh, it is interesting. We actually, we talk about this in Fantastic Voyage, how 
 Well, that's almost like a religion, then, or it could be. And by the way, we haven't even really -
 
 [01:36:25] Ray Kurzweil:  
-It's an observation about evolution. Evolution accelerates. The first step, the evolution of DNA, took billions of years, and it's the nature of evolution that it works through induction. It creates something, and then it uses that something to create the next stage.
+It's an observation about evolution. Evolution accelerates. The first step, the evolution of DNA, took billions of years, and it's the nature of evolution that it works through indirection. It creates something, and then it uses that something to create the next stage.
 
 [01:36:39] Art Bell:  
 Uh huh.
