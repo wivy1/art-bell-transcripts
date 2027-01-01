@@ -1469,7 +1469,7 @@ Well, the oil companies.
 Well, that too. But what would be the motivation for doing that? I don't think it's to help the oil companies.
 
 [01:53:39] Art Bell:  
-I tend to agree with you. I mean, it would. It wouldn't. It would be considered a sort of sidelight positive.
+I tend to agree with you. I mean, it would - it wouldn't - it would be considered a sort of sidelight positive.
 
 [01:53:45] Caller 13 (George):  
 Yeah, but look at it this way: if Bill Clinton is counting on being able to move militarily between now and the election, this might be his only chance. The Chinese might not move. The North Koreans might not move, but he's got a thing here. He can say we've got to move because people are being abused and denied their civil rights, and so are their neighbors. Well, that's so flimsy. It's unbelievable. If you recall, during the Bush days, he was given the restriction by our own Congress.
