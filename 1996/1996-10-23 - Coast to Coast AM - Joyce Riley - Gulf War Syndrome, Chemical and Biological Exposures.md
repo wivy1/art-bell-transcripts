@@ -149,7 +149,7 @@ Right.
 There were biologicals and chemicals that rained down on our troops. Now all I have to tell you, I even have the transfer information of the batch numbers that were shipped to Saddam Hussein, as well as the companies that provided the biologicals to Saddam Hussein. This information can be obtained. One can study it and determine it. But the problem is, the Pentagon has known this since 1991. This information has been available. It has been withheld from the American public.
 
 [00:16:06] Art Bell:  
-George Bush said, "If during the course of the Gulf War, and this was just prior to the beginning of it, they were to use biologicals or chemicals, we would respond with nuclear weapons." Do you recall that?
+George Bush said, "If during the course of the Gulf War," and this was just prior to the beginning of it, "they were to use biologicals or chemicals, we would respond with nuclear weapons." Do you recall that?
 
 [00:16:18] Joyce Riley:  
 I recall
@@ -1496,7 +1496,7 @@ Yes, I can.
 Because I can get it up on a web page and available to millions.
 
 [01:48:45] Joyce Riley:  
-Now, I don't have the full study. Representative Shays has been attempting to get it also, and the Pentagon has denied him three times. But we do have the figures showing the tumor death, the tumor rates in '91, '92, '93, and '94, which I can provide to you.
+Now, I don't have the full study. Representative Shays has been attempting to get it also, and the Pentagon has denied him three times. But we do have the figures showing the tumor death- the tumor rates in '91, '92, '93, and '94, which I can provide to you.
 
 [01:48:58] Art Bell:  
 You should do that then.

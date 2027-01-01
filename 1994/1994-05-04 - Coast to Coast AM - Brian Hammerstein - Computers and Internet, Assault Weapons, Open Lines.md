@@ -860,7 +860,7 @@ We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art
 Here again, I am. Good morning, everybody. You know they really are going to ban these assault weapons. That's going to force me to go out and try to buy another one before the ban goes into effect. I can't afford it. Every time they've got a new ban, I go out and buy a gun. That's my reaction. I'll probably do it again this time too. Huh? What a drag! Hi there. You're back on the air again, sir.
 
 [01:06:03] Caller 10:  
-Yes. As I was saying, two weeks ago this happened. It was a nice day. Our front door was open to our apartment, and when the lady came by, there was a few words exchanged over some problems that was going on. And she proceeded to come and she admitted to the police officers that came. She came into the house and beat on my fiancee and her daughter, a four-year-old, threw a bike and hit the four-year-old with it.
+Yes. As I was saying, two weeks ago this happened. It was a nice day. Our front door was open to our apartment, and when the lady came by, there was a few words exchanged over some problems that was going on. And she proceeded to come and she admitted to the police officers that came she came into the house and beat on my fiancee and her daughter, a four-year-old, threw a bike and hit the four-year-old with it.
 
 [01:06:26] Art Bell:  
 That's assault.
@@ -1470,9 +1470,9 @@ We're talking about all kinds of things, guns. The big vote is today, and we're 
 
 On health care, and I've got you know. Let me read this to you again. The way NBC aired it yesterday, President Clinton's health care program took a couple of big hits yesterday as two Democrats, Kerrey and Boren, signed on to the Republican alternative offered by John Chafee. And the way that was described is John Chafee's plan would require individuals to buy health care. Now, the key word there is require. You would be required to buy health care with subsidies for the poor. And I sat and I thought about that. That's the Republican alternative. That's not one that I agree with. Why should anybody be in modern America be required to buy health care? That's the pits. That's like car insurance. Going to be required to buy health care, health care that you must buy. They call it health care. Never can be taken away. It's health care can't be taken away because you're required to pay for it.
 
-Hello, Art. Before you start attacking the quote Republican plan end quote set forth by Senator John Chafee, you must tell everyone that Chafee is one of the most liberal Republicans in the Senate. Yeah, that's true. There are many health plans being talked about now on Capitol Hill, including some from conservative Republicans that are based on free market principles. Thank you, Matthew, the science political science major from Federal Way, Washington.
+"Hello, Art. Before you start attacking the quote Republican plan end quote set forth by Senator John Chafee, you must tell everyone that Chafee is one of the most liberal Republicans in the Senate." Yeah, that's true. "There are many health plans being talked about now on Capitol Hill, including some from conservative Republicans that are based on free market principles." Thank you, Matthew, the science political science major from Federal Way, Washington.
 
-P.S. Paula Jones is important because I believe Clinton was president-elect at the time. If she wasn't credible, the Washington Post wouldn't have used the whole front page today to talk about her allegations. Well, maybe, but if it was that recent that he was president-elect, why is the statute of limitations about to expire on it? That's longer than that, isn't it? So, but it would be more important certainly if he were president-elect, I suppose. Although I'm not even sure about that, frankly.
+"P.S. Paula Jones is important because I believe Clinton was president-elect at the time. If she wasn't credible, the Washington Post wouldn't have used the whole front page today to talk about her allegations." Well, maybe, but if it was that recent that he was president-elect, why is the statute of limitations about to expire on it? That's longer than that, isn't it? So, but it would be more important certainly if he were president-elect, I suppose. Although I'm not even sure about that, frankly.
 
 On the wild card line, you're on the air.
 
@@ -1946,11 +1946,11 @@ Well, I'll tell you, sir. I interviewed. Thank you very much for the call. I int
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:45:47] Art Bell:  
-Good morning. Good morning. Good morning. Here's a fax. This may help a lot of people out, dear Art. As you can see, I live in Las Vegas and enjoy listening to your show on KDWN. When I try to catch you on my Sangean 818CS on short wave 3857, it sounds all garbled.
+Good morning. Good morning. Good morning. Here's a fax. This may help a lot of people out. "Dear Art. As you can see, I live in Las Vegas and enjoy listening to your show on KDWN. When I try to catch you on my Sangean 818CS on short wave 3857, it sounds all garbled."
 
-Right, Mark. Well, what you've got to do is put on your beat frequency oscillator, your BFO, because I'm on single sideband and you've got that on your 818CS. You just have not thrown the switch, and you've got to be able to tune it. Art, I should be able to get you. Yes, indeed, you can get me. If you're hearing me garbled, if you throw the switch, then you'll hear me correctly.
+Right, Mark. Well, what you've got to do is put on your beat frequency oscillator, your BFO, because I'm on single sideband and you've got that on your 818CS. You just have not thrown the switch, and you've got to be able to tune it. "Art, I should be able to get you." Yes, indeed, you can get me. If you're hearing me garbled, if you throw the switch, then you'll hear me correctly.
 
-I have a little starter antenna kit hooked up. even the radio outside to see if I can get better reception. Everything else I'm able to pick up on the radio is a foreign language or also religious broadcast. And unfortunately, I'm monolingual. Find no solace in organized religion. Enjoy your show very much, and sorry I cannot pick up Dreamland. Knowing the way my taste runs, I was wondering if you might be able to jot down a few stations I should be able to pick up. Well, yes. If you have a starter kit, that means you've got the book, and that'll tell you exactly where the BBC, for example, is.
+"I have a little starter antenna kit hooked up. even the radio outside to see if I can get better reception. Everything else I'm able to pick up on the radio is a foreign language or else a religious broadcast. And unfortunately, I'm monolingual. Find no solace in organized religion. Enjoy your show very much, and sorry I cannot pick up Dreamland. Knowing the way my taste runs, I was wondering if you might be able to jot down a few stations I should be able to pick up." Well, yes. If you have a starter kit, that means you've got the book, and that'll tell you exactly where the BBC, for example, is.
 
 Would you give me the number to your BBS? Yes, it is area code 702-727-7091, 7091.
 
@@ -3365,7 +3365,7 @@ So what's the point of this whole thing? I just, I just am frustrated and had a 
 Well, I guess I'll tell you. There's a lot of pressure on those legislators to do something about crime. They don't have the money to build enough prisons and straighten out the justice system. That's too complicated. So they do.
 
 [02:40:55] Caller 42 (Al):  
-We're doing that. It's not they were putting 100,000 new police officers and building all sorts of new prisons out there.
+I thought they were doing that. I thought they were putting 100,000 new police officers and building all sorts of new prisons out there.
 
 [02:41:01] Art Bell:  
 That's what they say. But I mean, even that is the crime is so far out of control. It's not really going to affect it that much, in my opinion. So they do something that doesn't cost any money. You can ban something. It hardly costs anything. You know, unless unless you're the manufacturer of an assault rifle,

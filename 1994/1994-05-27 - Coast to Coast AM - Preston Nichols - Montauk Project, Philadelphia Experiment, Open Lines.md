@@ -785,7 +785,7 @@ You do about ten watt.
 Yeah, that's exactly right. So that seems like a good analogy to the beginning of the Philadelphia Experiment versus the refinements that occurred at Montauk.
 
 [00:39:08] Preston Nichols:  
-But still, at Montauk, they used tremendous amounts of power because they were trying to bend the space-time continuum, and it takes tremendous amounts of power. Any quantum physicists will tell you that it takes something like five and ten thousand ampere per meter magnetic fields.
+But still, at Montauk, they used tremendous amounts of power because they were trying to bend the space-time continuum, and it takes tremendous amounts of power. Any quantum physicists will tell you that. It takes something like five and ten thousand ampere per meter magnetic fields.
 
 [00:39:26] Art Bell:  
 Yes, but the original Philadelphia Experiment was, as you said, kind of a blunderbuss compared to what could be done today.

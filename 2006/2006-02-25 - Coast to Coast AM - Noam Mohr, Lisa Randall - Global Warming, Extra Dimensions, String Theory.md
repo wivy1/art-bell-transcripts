@@ -962,7 +962,7 @@ It's just the way it is. So there's not any sort of communication going on betwe
 Nope.
 
 [01:14:57] Art Bell:  
-It's just the way it is. All right, monitoring some of the questions coming in. Stephen in Oregon said, "Your guest seems to be summarily dismissing all of the people who have experienced things that she doesn't agree with, or agrees. I guess I would add, do not exist, or have not been proven to exist." And then Josh from Virginia says, "Hey, Art, I wonder how she would approach the God question." Good question, Josh. Let's find out. Did you see the movie Contact?
+It's just the way it is. All right, monitoring some of the questions coming in. Stephen in Oregon said, "Your guest seems to be summarily dismissing all of the people who have experienced things that she doesn't agree with." Or agrees, I guess I would add, do not exist, or have not been proven to exist. And then Josh from Virginia says, "Hey, Art, I wonder how she would approach the God question." Good question, Josh. Let's find out. Did you see the movie Contact?
 
 [01:15:41] Lisa Randall:  
 I did see the movie Contact.

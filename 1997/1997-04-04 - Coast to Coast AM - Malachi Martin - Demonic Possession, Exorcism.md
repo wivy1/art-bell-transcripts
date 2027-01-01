@@ -1760,7 +1760,7 @@ Well, they get very itchy and antsy about it, of course.
 Itchy and antsy.
 
 [02:24:06] Malachi Martin:  
-I get all sorts of complaints and statements, but when it comes down to brass tacks, across a table, they say, "Yeah, you're right. We we are in trouble. We are in trouble, and we don't know what to do. And only Christ Himself and the Blessed Virgin, His Mother, who has a function in all this, can save the organisation of the Holy Roman Catholic Church itself. The Church itself is again composed of people in the state of grace, and that's the Bride of Christ, the Mystical Body. But the organisation is in trouble, deep trouble.
+I get all sorts of complaints and statements, but when it comes down to brass tacks, across a table, they say, "Yeah, you're right. We we are in trouble. We are in trouble, and we don't know what to do." And only Christ Himself and the Blessed Virgin, His Mother, who has a function in all this, can save the organisation of the Holy Roman Catholic Church itself. The Church itself is again composed of people in the state of grace, and that's the Bride of Christ, the Mystical Body. But the organisation is in trouble, deep trouble.
 
 [02:24:44] Art Bell:  
 It makes me feel so powerless to hear that.

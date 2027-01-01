@@ -1264,8 +1264,11 @@ Yeah. In the very beginning, it was the Navy. Strange enough, in the '40s and '5
 [02:24:17] J. J. Hurtak:  
 So what we're saying is, in a practical way, there's been some independent work behind the scenes, where certain sound ranges, usually in the subharmonic areas, has been done to demodulate the signals. I'm not permitted to go into this extensively, other than the fact that we know through our personal research, the Argentinian military force did pick up musical signals coming from a craft that did come down in one location.
 
+[02:24:48] Art Bell:  
+There have been-
+
 [02:24:48] Desiree Hurtak:  
-There have been NSA and those type of agencies that have worked with these sound frequencies, also tapping into some of these vehicles.
+Going back into NSA and those type of agencies that have worked with these sound frequencies, also tapping into some of these vehicles.
 
 [02:24:56] Art Bell:  
 There's a lot of internet rumors right now that there are as many as 18 or 19 SETI signals that have been received and are in the process of being decoded. It's at the internet rumor level, I admit, but I am hearing it from a number of sources. Either one of you or any of you hear anything about that?

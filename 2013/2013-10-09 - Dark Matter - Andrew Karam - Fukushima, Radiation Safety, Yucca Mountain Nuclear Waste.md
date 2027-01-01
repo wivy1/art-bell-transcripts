@@ -1780,7 +1780,7 @@ So with nuclear power, they're correct in saying that there are risks associated
 Oh, you know that's a good idea. Let's talk about money for a second. When you talk about something like the Daiichi plant, what do you figure that cost to build?
 
 [02:14:57] Andrew Karam:  
-Probably in the billions of dollars, as far as how many, my guess would be at the time it was built, probably a couple billion dollars in today's money. It would probably be ten, you know, ten twenty somewhere in that range.
+Probably in the billions of dollars, as far as how many, my guess would be at the time it was built, probably a couple billion dollars. In today's money it would probably be ten, you know, ten, twenty, somewhere in that range.
 
 [02:15:10] Art Bell:  
 Wow, that's a lot of inflation. All right, so what do you think by the time all is said and done, it will have cost to clean up the mess there when it's done?

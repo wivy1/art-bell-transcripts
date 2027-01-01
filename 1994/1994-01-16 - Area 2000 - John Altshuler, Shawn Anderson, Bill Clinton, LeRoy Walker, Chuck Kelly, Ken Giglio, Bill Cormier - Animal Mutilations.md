@@ -354,7 +354,7 @@ Will there be a Beatles reunion? Yeah, yeah, yeah. Reports New Yorker magazine, 
 In pro football, the Dallas Cowboys advanced to the NFC Championship game with a playoff win over the Green Bay Packers. That story from Chuck Kelly.
 
 [00:36:19] Chuck Kelly:  
-Aikman threw three touchdown passes, and the Cowboys capitalized on a big turnover just before the half as Dallas beat Green Bay 27-17 at Texas Stadium. Leading 10-3, the Cowboys recovered a fumble kickoff two seconds before the break, and Aikman's six-yard touchdown pass to Jay Novacek made it 17-3 at intermission. Aikman's third touchdown pass of the day to Michael Irvin in the third quarter made it 24-3, and the Cowboys move on to meet San Francisco in the NFC title game, right back at Texas Stadium next week. Chuck Kelly, Irving, Texas.
+Aikman threw three touchdown passes, and the Cowboys capitalized on a big turnover just before the half as Dallas beat Green Bay 27-17 at Texas Stadium. Leading 10-3, the Cowboys recovered a fumble kickoff just seconds before the break, and Aikman's six-yard touchdown pass to Jay Novacek made it 17-3 at intermission. Aikman's third touchdown pass of the day to Michael Irvin in the third quarter made it 24-3, and the Cowboys move on to meet San Francisco in the NFC title game, right back at Texas Stadium next week. Chuck Kelly, Irving, Texas.
 
 [00:36:50] Shawn Anderson:  
 It'll be Kansas City and Buffalo in the AFC championship game. Quarterback Joe Montana drove the Kansas City Chiefs to three fourth-quarter touchdowns to give his team a 28-20 victory over the Houston Oilers.

@@ -1685,7 +1685,7 @@ Happy to have you.
 Mr. Thomas. Wasn't JP-8 the fuel originally formulated to power the SR-71?
 
 [02:26:16] William Thomas:  
-There you go, and thank you for that lead in. I guess it's late enough, Art. I can say this over the air, but the smell might be panther piss, and that is the nickname given by Air Force refueling people to the additive used with the SR-71 Blackbird, and they named it this because of the smell. It almost stank. It was a very strong odor, and this was added to the JP-8 in order to eliminate contrails, because you have an aircraft flying so high, so stealthily, you can't paint it with normal detection. But if it puts a bright white line across the sky, this Air Force refueler told me, you're going to lose your stealth and your aircraft. So they put this additive in. One problem: it's a very potent insecticide and carcinogen, and it too is a banned substance.
+There you go, and thank you for that lead in. I guess it's late enough, Art. I can say this over the air, but the smell might be panther piss, and that is the nickname given by Air Force refueling people to the additive used with the SR-71 Blackbird, and they named it this because of the smell. It almost stank. It was a very strong odor, and this was added to the JP-8 in order to eliminate contrails, because you have an aircraft flying so high, so stealthily, you can't paint it with normal detection. "But if it puts a bright white line across the sky," this Air Force refueler told me, "you're going to lose your stealth and your aircraft." So they put this additive in. One problem: it's a very potent insecticide and carcinogen, and it too is a banned substance.
 
 [02:27:20] Caller 12 (Tom):  
 Okay.

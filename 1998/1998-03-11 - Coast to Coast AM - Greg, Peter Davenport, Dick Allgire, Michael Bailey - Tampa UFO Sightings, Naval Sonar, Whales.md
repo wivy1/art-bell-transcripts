@@ -119,7 +119,7 @@ I got a blow, humpback, single whale.
 On board, U.S. Navy personnel keep a close watch for whales and other marine mammals. Down below in the high-tech operations center, they listen. Scientists on board are trying to find out if low-frequency sonar affects humpback whales. The final goal is to deploy a new sonar system to track submarines.
 
 [00:12:45] Joe Johnson (recording):  
-For the Navy, as far as the mission, is an anti-submarine warfare detection system. The idea here is we put out a signal, we process echoes back, and we can detect submarines at significantly long ranges.
+The motivation for the Navy, as far as the mission, is an anti-submarine warfare detection system. The idea here is we put out a signal, we process echoes back, and we can detect submarines at significantly long ranges.
 
 [00:12:56] Dick Allgire (recording):  
 Behind the ship, they tow several miles of underwater microphones. Directly beneath the ship, 300 feet down, the underwater speakers. This is what they look like. They put out up to 195 decibels of sound. Scientists say the sound dissipates rapidly in water and is only loud for less than a mile. They listen to whales and emit the sonar. The sonar is the low tone. The higher tones are the whales.
@@ -290,7 +290,7 @@ All right. In my yard, and as I stepped outside, I could see coming towards us. 
 Mm-hmm.
 
 [00:29:54] Danny Oakes (recording):  
-And they go immediately straight up, and then I mean they just disappear. They disappear. It was absolutely astonishing. I've been flying for 30 years. I've seen every kind of rocket, every kind of missile, tied air-to-air, ground-to-air, air-to-ground. I've seen it explode. This was not any kind of aircraft in this world. I've never seen anything like it. They recorded everything on radar, and the man explained to me, he said, well, son, you don't really have to be worried about this. This was airplanes shooting flares out of Patrick Air Force Base. And I'm thinking, this is totally ridiculous. What I saw happen was no way a flare.
+And they go immediately straight up, and then I mean they just disappear. They disappear. It was absolutely astonishing. I've been flying for 30 years. I've seen every kind of rocket, every kind of missile, tied air-to-air, ground-to-air, air-to-ground. I've seen it explode. This was not any kind of aircraft in this world. I've never seen anything like it. They recorded anything on radar? And the man explained to me, he said, well, son, you don't really have to be worried about this. This was airplanes shooting flares out of Patrick Air Force Base. And I'm thinking, this is totally ridiculous. What I saw happen was no way a flare.
 
 [00:30:31] Peter Davenport:  
 Mm-hmm.

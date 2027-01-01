@@ -1352,7 +1352,7 @@ But you're laying out diversity as really the basic problem.
 No, I don't think it's the basic problem. It's a cultural problem because you were referring to the Philippines.
 
 [01:43:12] Art Bell:  
-Okay, I you can drop the Philippines. Look, it's 94 or better, near 100 million people. They're about 90% Catholic, 86% something like that Catholic. Actually, that's why I compare the Philippines, and because I live there and I know it. So they just don't have these kind of mass murders. And I was just curious if you might have a thought about you know, they're pretty individual over there.
+Okay, I you can drop the Philippines. Look, it's 94 or better, near 100 million people. They're about 90% Catholic, 86% something like that Catholic. Actually, that's why I compare the Philippines, and because I lived there and I know it. So they just don't have these kind of mass murders. And I was just curious if you might have a thought about you know, they're pretty individual over there.
 
 [01:43:35] John Liebert:  
 I do think that the analogy to the Society Islands is a factor. The asymmetry, the synergy, the competitiveness, and the intensity of interpersonal relations that you have in the tropical areas that aren't too affected by modernism and tourism, you know, they have a lower incidence of this type of behavior.

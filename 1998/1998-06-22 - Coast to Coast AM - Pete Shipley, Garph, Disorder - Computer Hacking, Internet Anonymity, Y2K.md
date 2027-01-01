@@ -3317,7 +3317,7 @@ This fire has been burning since Friday. With the weather remaining hot and dry,
 There are fresh concerns about Iraq's ability to launch weapons of mass destruction. The Washington Post says the U.S. Army lab has detected a deadly nerve gas on fragments of Iraqi warheads recovered by U.N. weapons inspectors. This type of chemical is so potent, a few drops can kill a man within minutes. Six children in the Atlanta area are in the hospital suffering from E. coli infections. Four are suffering from life-threatening conditions that affect the kidneys. Two in critical condition. No word yet on how they got sick. The BBC interview with former au pair Louise Woodward is drawing fire from the family of the infant she was convicted of killing. Woodward said the child was always toppling over. The prosecutor who won Woodward's conviction finds that fishy.
 
 [02:55:49] Unknown Speaker 7 (recording):  
-It's a little different, isn't it, from what the defense was at trial? That somehow the baby had an accident, and this just came out of nowhere.
+It's a little different, isn't it, from what the defense was at trial - that somehow the baby had an accident, and this just came out of nowhere?
 
 [02:55:56] Claudia Marshall:  
 Woodward maintains her innocence and says her shortened sentence was still too much.

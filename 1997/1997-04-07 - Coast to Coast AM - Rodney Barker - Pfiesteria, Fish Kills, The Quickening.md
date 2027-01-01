@@ -344,7 +344,7 @@ Yeah, yeah.
 What was their side of it? What were they...
 
 [00:29:45] Rodney Barker:  
-Well, they came. They came on and said that I was exaggerating the fear and that it was not as pronounced as I made it the case to be. And I refuted them with a letter I'm looking at right now that they had not even been aware of, and that was, is that 110 physicians three weeks ago wrote to Vice President Al Gore, saying that these are physicians from the coastal counties of North Carolina, saying physicians are notoriously uninvolved politically. However, we are seeing medical syndromes we do not understand. We feel they are connected to the rivers and to this organism there, and they are asking on that national level, Al Gore, because he has a history of being interested in environmental issues-
+Well, they came. They came on and said that I was exaggerating the fear and that it was not as pronounced as I made it the case to be. And I refuted them with a letter I'm looking at right now that they had not even been aware of, and that was, is that 110 physicians three weeks ago wrote to Vice President Al Gore, saying that (these are physicians from the coastal counties of North Carolina), saying, "Physicians are notoriously uninvolved politically. However, we are seeing medical syndromes we do not understand. We feel they are connected to the rivers and to this organism there," and they are asking on that national level, Al Gore, because he has a history of being interested in environmental issues-
 
 [00:30:30] Art Bell:  
 Indeed.

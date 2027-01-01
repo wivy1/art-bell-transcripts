@@ -869,7 +869,7 @@ I thought it was something in my own building. I thought something was cascading
 Yeah, I can see how you'd think that.
 
 [01:09:44] Richard Picciotto:  
-But it was something more powerful than that. But that's you know that's all I could really think of. And I was calling. What was that? Something? And I was you know on the radio, I was saying something major just happened in this building. Does anyone know what it was? And one of the responses back, like I said, our radios were very sketchy. They don't work very well at all in high rise. But one of the responses back is that the tower fell. And when I heard that,
+But it was something more powerful than that. But that's you know that's all I could really think of. And I was calling, "What was that? Something-" And I was you know on the radio, I was saying, "Something major just happened in this building. Does anyone know what it was?" And one of the responses back, like I said, our radios were very sketchy. They don't work very well at all in high rise. But one of the responses back is that the tower fell. And when I heard that,
 
 [01:10:11] Art Bell:  
 Meaning the other tower.
