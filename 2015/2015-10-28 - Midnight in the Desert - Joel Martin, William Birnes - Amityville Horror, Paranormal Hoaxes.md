@@ -365,7 +365,13 @@ Two years. That's quite a long time. So
 It is. It is.
 
 [00:32:56] Art Bell:  
-So okay. So the book comes out, and the royalties- I'm trying to get this straight- the royalties from the book come in,
+So okay. So the book comes out, and the royalties from the-
+
+[00:32:59] Joel Martin:  
+'76, '77.
+
+[00:33:00] Art Bell:  
+And the royalties- I'm trying to get this straight- the royalties from the book come in,
 
 [00:33:05] Joel Martin:  
 Right.

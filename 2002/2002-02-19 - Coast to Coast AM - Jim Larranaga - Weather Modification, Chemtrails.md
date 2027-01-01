@@ -1729,10 +1729,16 @@ Hazlewood.
 Yes.
 
 [02:16:15] Caller 15:  
-Yeah. And so my correlation is I'm wondering if this weather control could be some sort of an attempt to keep people, you know, see apparently thinking, well, gee, the weather seems to be going fine, or you know, or maybe it's not so fine, but just to try and put a little bit of a control on it. Meanwhile, perhaps Nibiru, or maybe a dark star with you know planetary orbits.
+Yeah. And so my correlation is I'm wondering if this weather control could be some sort of an attempt to keep people, you know, see apparently thinking, well, gee, the weather seems to be going fine, or you know, or maybe it's not so fine, but just to try and put a little bit of a control on it. Meanwhile, perhaps Nibiru, or maybe a dark star with you know planetary orbits-
 
 [02:16:40] Art Bell:  
-Well, that's imagining for our vicinity. Yeah, so this is sort of a cover for that, is what you're saying.
+Well, that's imagining a lot-
+
+[02:16:41] Caller 15:  
+Are just coming into our vicinity.
+
+[02:16:42] Art Bell:  
+Yeah, so this is sort of a cover for that, is what you're saying.
 
 [02:16:45] Caller 15:  
 That well, I'm curious, or maybe if it's just some right some attempt to modify it so it doesn't come on so strongly. Maybe you know, maybe it could be a very benevolent and helpful effect that they're trying to create by you know manipulating the weather, well knowing that this you know very astrological as far as some ancient history seems to.

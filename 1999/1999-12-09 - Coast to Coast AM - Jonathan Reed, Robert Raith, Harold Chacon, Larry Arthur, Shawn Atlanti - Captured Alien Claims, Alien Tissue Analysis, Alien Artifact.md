@@ -694,7 +694,7 @@ This one didn't have that red red color. In closer examination, there was anothe
 Very similar to humans. So similar, it would be human.
 
 [01:09:30] Harold Chacon:  
-Well, not necessarily, no, no, because the samples get some situations that probably resemble human skin. I understand arrangements, but not completely.
+Well, not necessarily, no, no, because the samples get some situations that probably resemble human skin in some arrangements, but not completely.
 
 [01:09:43] Art Bell:  
 Well, I just want to be very clear for the audience that what we are describing here, the tissue, even the muscle sample, is close to in some respects, but different enough to be called absolutely non-human.

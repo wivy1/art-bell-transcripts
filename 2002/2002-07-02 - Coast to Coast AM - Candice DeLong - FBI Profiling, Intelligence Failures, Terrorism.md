@@ -191,10 +191,10 @@ Yeah, I was wondering if the time machine thing.
 Yes.
 
 [00:34:38] Caller 4 (Terry):  
-Have you ever watched the show on Van Damme?
+Have you ever watched the show, Van Damme, anytime, called Timecop?
 
-[00:34:44] Art Bell:  
-A term called Timecop. No, I have not.
+[00:34:45] Art Bell:  
+No, I have not.
 
 [00:34:46] Caller 4 (Terry):  
 Well, he's got a. You went back in time, and they say that if you go back to the time when you were still alive, in other words, you go back and you see yourself, they say that the same matter cannot occupy the same space.

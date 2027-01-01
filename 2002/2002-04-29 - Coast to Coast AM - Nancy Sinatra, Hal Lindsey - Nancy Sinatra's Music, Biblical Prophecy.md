@@ -1337,7 +1337,7 @@ Well, our fight against terrorism is doomed already. It was doomed the moment th
 You understand why, politically, why he said that?
 
 [02:19:58] Hal Lindsey:  
-Yeah, he didn't want to cut the ball valve off. I'm sure, sure. But the problem is this, and I'm sure there are some Muslims out there that don't want to go on a jihad. But if you look at the history of Islam,
+Yeah, he didn't want to cut the oil valve off. I'm sure, sure. But the problem is this, and I'm sure there are some Muslims out there that don't want to go on a jihad. But if you look at the history of Islam,
 
 [02:20:13] Art Bell:  
 Uh-huh.

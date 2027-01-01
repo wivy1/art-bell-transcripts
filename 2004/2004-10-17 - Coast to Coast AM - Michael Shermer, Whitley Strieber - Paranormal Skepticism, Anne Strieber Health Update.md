@@ -2182,10 +2182,10 @@ They don't bitch about it.
 Well, that I had bad thoughts. The family members think, oh, we didn't pray hard enough, or we didn't think positive enough thoughts. It's our fault he died because the doctor said if we thought positive thoughts or if he thought positive thoughts, cancer would go away, and it didn't. I mean, most
 
 [02:08:48] Art Bell:  
-Well, then there's God's will. I mean, that's most of these
+Well, then there's God's will. I mean, that's always what you say. It's God's will.
 
-[02:08:51] Michael Shermer:  
-Diagnosed terminal cancers. The patients die. We only hear about the miraculous recoveries because, well, they're so unusual. But in fact, most people that get these kinds of cancers, they just die. No matter what new therapies they're trying, whatever placebo effects, whatever positive thinking, none of that has any effect. They just die. We don't hear about them. But the family members who are told, "Well, you know, you should have done this or you should have done that,"
+[02:08:50] Michael Shermer:  
+Most of these diagnosed terminal cancers, the patients die. We only hear about the miraculous recoveries because, well, they're so unusual. But in fact, most people that get these kinds of cancers, they just die. No matter what new therapies they're trying, whatever placebo effects, whatever positive thinking, none of that has any effect. They just die. We don't hear about them. But the family members who are told, "Well, you know, you should have done this or you should have done that,"
 
 [02:09:14] Art Bell:  
 Maybe it works a little more on the margins, doctor. In other words, you're taking terminal cancer as your example. There's an awful lot more that's in between, that-

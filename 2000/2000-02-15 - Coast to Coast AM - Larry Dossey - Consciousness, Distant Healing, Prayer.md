@@ -2143,7 +2143,7 @@ Drano to cleaning out your sink vegetables, clean out your system to help your h
 Excuse me, you didn't say Drano, did you?
 
 [02:31:09] Caller 21:  
-Drano and your sink that cleans out the clogged vegetables.
+Drano in your sink that cleans out the clogs. Vegetables clean -
 
 [02:31:13] Art Bell:  
 Wait a minute, hold it, please. What? Stop. Hold it.

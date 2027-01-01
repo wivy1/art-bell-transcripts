@@ -266,7 +266,7 @@ So anyway, when I was playing with this McDonald's, you know, people would drive
 Right?
 
 [00:21:10] Kevin Mitnick:  
-And then he didn't see anything, right? So then his next move was to walk up to the drive-up window speaker, and he actually bends down to look inside, like somebody was like hiding inside. And of course, a key down the mic, a what the hell you looking at? And this guy flies back about 10 feet. I mean, hands down, I would say that was my favorite kind of radio trick. But I'm glad the FCC never knew about it.
+And then he didn't see anything, right? So then his next move was to walk up to the drive-up window speaker, and he actually bends down to look inside, like somebody was like hiding inside. And of course, I key down the mic, "What the hell you looking at?" And this guy flies back about 10 feet. I mean, hands down, I would say that was my favorite kind of radio trick. But I'm glad the FCC never knew about it.
 
 [00:21:35] Art Bell:  
 Moreover, it should be pointed out the statute of limitations has long run out on that.

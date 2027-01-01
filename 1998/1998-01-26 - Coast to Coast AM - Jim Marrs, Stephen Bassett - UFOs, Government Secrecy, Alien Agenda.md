@@ -164,13 +164,13 @@ Right. By the way, here's another. I hope this isn't off on too much of a tangen
 I did
 
 [00:18:12] Jim Marrs:  
-Talking about the reverse speech, and I know one of the callers just a little while ago said she would like to know what the reverse speech analysis would be on Clinton's deal on the pronouncement of innocence.
+Talking about the reverse speech, and I know one of the callers just a little while ago said she would like to know what the reverse speech analysis would be on Clinton's deal.
 
-[00:18:23] Art Bell:  
-Right.
+[00:18:21] Art Bell:  
+On the pronouncement of innocence?
 
-[00:18:24] Jim Marrs:  
-Well, let me tell you something. Here's a thought for you. Okay. I know y'all went on and on about when Clinton was previous speech, and the reverse speech analysis showed that what he was really saying was "to hell with the earth, the desert will answer."
+[00:18:23] Jim Marrs:  
+Right. Well, let me tell you something. Here's a thought for you. Okay. I know y'all went on and on about when Clinton was previous speech, and the reverse speech analysis showed that what he was really saying was "to hell with the earth, the desert will answer."
 
 [00:18:42] Art Bell:  
 That's right.

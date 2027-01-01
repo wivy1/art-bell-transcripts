@@ -1434,7 +1434,7 @@ Pardon me?
 That's very similar to what that community is like. They have a lot of co-op farming. They have a lot of everything is very locally controlled, locally oriented, and it's. I think it's something that's gone very far in helping insulate their community towards the effects of what we're going to see to come.
 
 [02:23:14] Art Bell:  
-So this so-called currency was an effort to sort of localize the economy.
+So this so-called currency was an effort to sort of localize the economy as much as possible.
 
 [02:23:18] Caller 10 (Jim):  
 Exactly. It's called the "Ithaca Hour."

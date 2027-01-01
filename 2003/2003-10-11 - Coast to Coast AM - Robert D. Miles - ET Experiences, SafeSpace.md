@@ -2343,7 +2343,13 @@ Okay, what?
 And that is human, the human basic need to be curious and to know about things around you. There was a flight attendant, an old man, and a child. I would have said, "Excuse me, can you tell me why we just left the Earth so quickly and I didn't feel it? Hey, who are these other people? Hey, what are you doing here?"
 
 [02:34:24] Art Bell:  
-Yeah, yeah, yeah. And none of that. All no, all of that. Just hold it right there. Your point is rock solid, really rock solid. He's right. I said the same kind of thing. I mean, I kept asking you if you were in your, you know, what you would consider to be a fully conscious condition, to which you many times replied, yes. A fully conscious condition would almost demand conversations and questions and intense curiosity and burning curiosity about what was happening to you.
+Yeah, yeah, yeah. None of that.
+
+[02:34:25] Caller 7 (Sean):  
+And none of that through the entire experience.
+
+[02:34:26] Art Bell:  
+All - no, all of that. Just hold it right there. Your point is rock solid, really rock solid. He's right. I said the same kind of thing. I mean, I kept asking you if you were in your, you know, what you would consider to be a fully conscious condition, to which you many times replied, yes. A fully conscious condition would almost demand conversations and questions and intense curiosity and burning curiosity about what was happening to you.
 
 [02:34:56] Robert D. Miles:  
 Well, there's certainly a valid position there, and I understand that. You know, sitting back here now after all these years, looking back on it. But what I would invite you to do is to have a similar experience, to be in the presence of this kind of energy and these kind of beings.

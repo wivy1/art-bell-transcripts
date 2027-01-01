@@ -1997,10 +1997,16 @@ I did, yes.
 Yeah. Now, what do you make of that?
 
 [01:47:58] Caller 10:  
-I think it's exactly what he thinks it is. I think that certainly, whatever event it was, some called the KT event that wiped out the dinosaurs. I see no reason why aquatic dinosaurs would have been included in that die-off. I think they stood the best chances of surviving. So it may be exactly what it looks like. Yeah, I do.
+I think it's exactly what he thinks it is. I think that certainly, whatever event it was, some called the KT event that wiped out the dinosaurs. I see no reason why aquatic dinosaurs would have been included in that die-off. I think they stood the best chances of surviving, and I do believe -
 
-[01:48:17] Kent Hovind:  
-Okay, right. Well, you've got a couple assumptions. The book is Buried Alive. And if you call our toll-free number, we'll send you a catalog. And also, we're offering just for the Art Bell listeners a special on our video series. You can get them a lot cheaper tonight if you call. And I think if you'll watch that, it'll get you converted over to the idea that Neanderthal was just a fully formed human who was probably living to greater age. Jack Cuozzo could answer the question of in the book "Buried Alive" about the occipital bun and the other differences, different bones resorb. I know the TM joint changes radically as a person grows. The bone thins out at the jaw. The skull thickens. He's documented that very thoroughly.
+[01:48:14] Art Bell:  
+So it may be exactly what it looks like.
+
+[01:48:17] Caller 10:  
+Yeah, I do. Quite right.
+
+[01:48:18] Kent Hovind:  
+Well, you've got a couple assumptions. The book is Buried Alive. And if you call our toll-free number, we'll send you a catalog. And also, we're offering just for the Art Bell listeners a special on our video series. You can get them a lot cheaper tonight if you call. And I think if you'll watch that, it'll get you converted over to the idea that Neanderthal was just a fully formed human who was probably living to greater age. Jack Cuozzo could answer the question of in the book "Buried Alive" about the occipital bun and the other differences, different bones resorb. I know the TM joint changes radically as a person grows. The bone thins out at the jaw. The skull thickens. He's documented that very thoroughly.
 
 [01:48:58] Caller 10:  
 Would you lose your forehead and your frontal lobe?

@@ -589,10 +589,22 @@ What if you went past 8,500 words? They wouldn't have looked at it, or what?
 Well, I don't know. 8,500 words is maybe a lot, but the executive summary of 500 words basically says, "Mr. President, you don't have to accept this or give funding for this or do anything, but to just just one thing: say you're interested in it and have it investigated." What happened in 1989 was a tragedy and a travesty. It was a kangaroo court. 22 so-called experts from academia were picked by the Department of Energy. This was during the first Bush administration, and the Clinton administration was no better, by the way.
 
 [01:00:51] George Noory:  
-All right. Well, let's not get into the politics. I want to get into the guts of this energy story.
+All right. Well, let's not get into the pol-
+
+[01:00:52] Eugene Mallove:  
+So they did nothing.
+
+[01:00:52] George Noory:  
+Let's not get into the politics. I want to get into the guts of this energy story.
 
 [01:00:55] Eugene Mallove:  
-Right. We're talking about 300 gallons of gasoline energy equivalent per gallon of water. Let that sink in. This is no joke.
+The story, right.
+
+[01:00:56] George Noory:  
+And how it works.
+
+[01:00:57] Eugene Mallove:  
+We're talking about 300 gallons of gasoline energy equivalent per gallon of water. Let that sink in. This is no joke.
 
 [01:01:08] George Noory:  
 300 gallons of what gasoline would be?

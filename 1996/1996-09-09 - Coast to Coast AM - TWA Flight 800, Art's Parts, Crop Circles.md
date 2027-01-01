@@ -3171,7 +3171,13 @@ Is it helping me out? No.
 If you- if you grow up someday to to make to be a millionaire, you're going to think, oh my god, I got all this money. I made it. I earn it. It's mine. I got news for you, buddy boy. You aren't you aren't conjuring up this money out of magic. You aren't making money. What you're doing is using the system. And by golly, if you make some money off the system, you deserve to pay some.
 
 [02:35:59] Caller 33 (Ben):  
-Money comes from work. Period. If I do the work and I earn it, it's mine. There should be no reason why I should have to pay it. I'm not making it. You were born. You or other socialist people that believe that the government needs it. I don't think the government needs my wages and my money. Why should they? If people, if it weren't welfare, maybe there is a hard time. They could stand welfare for a couple years, but then they ought to get out and try to find a job and work. It's not that hard. There are jobs everywhere.
+Money comes from work. Period. If I do the work and I earn it, it's mine. There should be no reason why I should have to pay it. I'm not making it. You were born. You or other socialist people that believe that the government needs it. I don't think the government needs my wages and my money. Why should they?
+
+[02:36:16] Caller 32 (Socialist from Kansas City):  
+To function as a society. You wouldn't be making that money if you weren't functioning as a society.
+
+[02:36:16] Caller 33 (Ben):  
+If people, if people are on welfare, maybe if they're in hard times, they can stay on welfare for a couple years, but then they ought to get out and try to find a job and work. It's not that hard. There are jobs everywhere.
 
 [02:36:26] Caller 32 (Socialist from Kansas City):  
 What do you mean?

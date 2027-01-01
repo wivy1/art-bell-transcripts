@@ -2371,10 +2371,16 @@ That's right.
 And I mean, is I don't look at it as coincidence because it was.
 
 [01:53:37] Malachi Martin:  
-Those all coincidence.
+No, it's not coincidence.
 
 [01:53:38] Caller 7:  
-Tell me, Father, it's not because they took away.
+Pardon me, Father? It's not?
+
+[01:53:41] Malachi Martin:  
+No.
+
+[01:53:41] Caller 7:  
+Because they took away-
 
 [01:53:42] Art Bell:  
 Father, you've got to stay good and close to the phone.

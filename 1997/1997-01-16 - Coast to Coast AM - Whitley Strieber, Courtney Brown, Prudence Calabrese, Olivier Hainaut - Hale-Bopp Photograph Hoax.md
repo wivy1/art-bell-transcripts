@@ -1344,7 +1344,7 @@ Well, yeah, if he hasn't called you back,
 So he should. He- I hope he helps you by coming forward because Courtney,
 
 [01:19:55] Courtney Brown:  
-But he may.
+But he may, but he may not.
 
 [01:19:55] Whitley Strieber:  
 But he's killing you now. I mean, this is not good.

@@ -1537,11 +1537,14 @@ Ideas. Right. Yeah. So we're naturally skeptical about ideas. You're right. It's
 [02:22:08] Caller 12 (Walt):  
 I agree with what you're saying, but it just seems to me that Arp may have found one out of a thousand examples that doesn't agree with the whole redshift thing, and it would be a red flag to me that we better explain. He has, I think, his best example was something called NGC 4319, and Markarian 205, a quasar, two quasars, I guess. That he says that the way you astronomers, I'm not an astronomer, obviously, calculate these things doesn't take into account an inherent shift in the red that's caused by some of these quasars. They have galaxies, and NASA. There are a couple of other examples where NASA wipes these connections between a quasar and a galaxy out of the photograph because they can't explain it, and that's what bothers me. You know what I'm talking about?
 
+[02:23:14] Caller 12 (Walt):  
+You don't, because-
+
 [02:23:15] Richard Massey:  
-I don't, because I don't know.
+I don't know about NASA-
 
 [02:23:15] Caller 12 (Walt):  
-Arp got totally thrown out of astronomy because.
+Arp got totally thrown out of astronomy because-
 
 [02:23:18] Art Bell:  
 All right, caller, let him respond. You said, "Do you, do you know what I'm talking about?"

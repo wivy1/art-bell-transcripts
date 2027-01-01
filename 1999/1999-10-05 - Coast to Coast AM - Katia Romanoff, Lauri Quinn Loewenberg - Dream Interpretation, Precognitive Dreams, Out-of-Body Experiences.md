@@ -264,10 +264,10 @@ Electromagnet. There is, is you take a as you well know, you take a rod or a pie
 Well, yeah, but I mean, in the sense of like you see in the junkyard, a big iron thing hanging. Only this thing was not suspended from anything. In other words, if you boiler plate construction like the Titanic hull type, the only in other words, this thing would not seem to me to be extraterrestrial in any way, except for the fact that it was moving. Well, say about 35 miles an hour.
 
 [00:36:51] Art Bell:  
-Yeah, that's what it was doing. No, absolutely nothing
+Yeah, that's what it was doing. Now, who knows what-
 
-[00:36:55] Caller 3:  
-Suspending it or anything.
+[00:36:53] Caller 3:  
+There's absolutely nothing suspending it or anything?
 
 [00:36:57] Art Bell:  
 No, sir. There was not some great god in the sky with fingers dangling this thing down above me. No, none of that. It was either floating, or it was defying gravity. And I would choose the latter. Despite some information, the U.S. is working on some sort of triangular blimp. There have been rumblings about that. But look, I tell I'll tell you again right now. As far as I am concerned, what I saw probably, or at least a good 50-50 chance. I can't say it's extraterrestrial. What I can say is that I think we are working on craft like this, and you should think that too. It's the most logical explanation for the next advancement in stealth technology. You want to be stealth in every way you can, not just to radar, but to the eye, as well, and the ear. What does stealth mean? It means that none of your senses detect the object is above you. That's stealthy. West of the Rockies, you're on the air. Hi. No, you're not. International line, you're on the air. Good morning.

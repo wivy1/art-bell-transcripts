@@ -2003,7 +2003,13 @@ So they tie in very well.
 Yeah. Why is it, Robert, that people don't recognize these things? They say, "Well, where are the benefits?" Benefits are exactly the kind of thing you just outlined, and there have been many of them in the space programs of old.
 
 [02:29:21] Robert Zimmerman:  
-Well, you know, the truth of the matter. This is once again getting back to what I said to you earlier. I think things are changing. I don't get that kind of question that often anymore. You get more questions like the caller just had, where they're asking about a disease. Now, I'm not familiar with this. I'm sorry, I am actually unfamiliar. It sounded like a bone. But it sounds interesting. Actually, to be used to maybe solve the bone density loss problem in space. If you can figure out what causes the density increase in the disease, you can maybe apply that to preventing density loss.
+Well, you know, the truth of the matter. This is once again getting back to what I said to you earlier. I think things are changing. I don't get that kind of question that often anymore. You get more questions like the caller just had, where they're asking about a disease. Now, I'm not familiar with this. I'm sorry, I am actually unfamiliar with the disease.
+
+[02:29:38] Art Bell:  
+Sounded like the bones were overly dense.
+
+[02:29:39] Robert Zimmerman:  
+But it sounds interesting in that it actually could be used to maybe solve the bone density loss problem in space. If you can figure out what causes the density increase in the disease, you can maybe apply that to preventing density loss.
 
 [02:29:50] Art Bell:  
 She might have been thinking space would be just a great place for her if she had overdense bones.

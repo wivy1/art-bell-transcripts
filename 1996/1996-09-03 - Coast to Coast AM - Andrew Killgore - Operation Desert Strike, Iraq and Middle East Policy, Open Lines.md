@@ -2588,7 +2588,13 @@ Do you think one day there'll be like an email in our national archive somewhere
 Sheesh.
 
 [02:48:05] Caller 28 (Tim):  
-Possibility. And getting to Clinton, I think it's an awful political gamble to get involved in this when his he's he's in double digits. I mean, you don't go head first into something that could possibly destroy you, you know, in polls if things did not work out when you're catching the lead. That's what his back was against the wall.
+Possibility. And getting to Clinton, I think it's an awful political gamble to get involved in this when his he's he's in double digits. I mean, you don't go head first into something that could possibly destroy you, you know, in polls if things did not work out when you've got such a lead.
+
+[02:48:23] Art Bell:  
+Well, I- That's what-
+
+[02:48:24] Caller 28 (Tim):  
+I think he- his back was against the wall.
 
 [02:48:26] Art Bell:  
 I've been looking at this all day. He had to do what he did, but it is incredibly risky because I think Saddam has got to respond, and we could be in a war before you know it.
