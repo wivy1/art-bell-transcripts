@@ -1551,7 +1551,7 @@ Then let's tell the FCC to shove it back into the district of criminals when it 
 Well, if you want to look, if you want to fight that fight, you go right ahead. I don't want to fight that fight because I happen to believe that without that regulation, we would, with regard to the FCC, we would live in a place where we couldn't understand anything, where commercial broadcasting is being clobbered, I'm not for that. I'm sorry, I'm not.
 
 [01:05:19] Caller 12 (Ken):  
-But why not let the states? Why not let the states license broadcast within the state?
+I disagree with you. Why not let the states? Why not let the states license broadcast within the state?
 
 [01:05:24] Art Bell:  
 Okay, fine. Okay, fine. Well, because broadcasting, by its very nature, goes over state lines. I don't want to get into this argument with you. I'm saying you have the ability to go fight that fight.

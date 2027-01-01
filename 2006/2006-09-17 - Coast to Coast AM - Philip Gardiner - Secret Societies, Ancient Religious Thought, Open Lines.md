@@ -199,7 +199,13 @@ Yes.
 So the Muslims are now rioting, burning churches. They kill the nun, demanding an apology from the Pope of calling some of their teachings violent and intolerant.
 
 [00:32:38] Art Bell:  
-You're absolutely right. I mean, that's violent and an intolerant, violent response. There's no question about it. So they're basically proving. I guess that's your point.
+You're absolutely right. I mean, that's violent and an intolerant, violent response. There's no question about it.
+
+[00:32:43] Caller 4 (Jeff):  
+So they're basically prov-
+
+[00:32:44] Art Bell:  
+I guess that's your point.
 
 [00:32:45] Caller 4 (Jeff):  
 Yeah, they're basically yeah they're proving his point for them right there.
