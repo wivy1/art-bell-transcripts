@@ -782,7 +782,7 @@ Oh well, I've never heard that in a news story. It's something that crossed my m
 Yeah,
 
 [00:50:07] Art Bell:  
-It's something in the back of your mind. I don't know that I don't know who could give an order to shoot down a civilian U.S. airliner.
+It's something in the back of your mind. I don't know that—I don't know who could give an order to shoot down a civilian U.S. airliner.
 
 [00:50:16] Caller 15:  
 That's true. I mean, you know, they have the airports here shut down as well. We've just received word that we're waiting for folks to pick up technical equipment that we need, and the Secret Service has informed us that we won't be able to get. They're going to be closing off the island once the president gets here, so we need to you know to change our staffing around.
