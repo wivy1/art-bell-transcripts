@@ -1649,10 +1649,22 @@ No, you'll get edge enhancement. You'll be able to find out-
 Well, edge enhancement we can do with Photoshop, and that's been done before. But it still does not prove that that item in the photo is what it's claimed to be. Because hoaxes of photos have been going on since the mid 90s or 18th century.
 
 [02:03:42] Michael Horn:  
-This is the hubcap argument over and over, and as if you will remember, what I also said to you, Vaughn, at the UFO conference was, "Listen, you go ahead and play with your photographs, but why don't you give me the prophetically accurate scientific information for 10 years hence?" Look, you guys have come up with nothing. The film that you said was easy to hoax, he simply scratched the negative.
+This is the hubcap argument over and over, and as if you will remember, what I also said to you, Vaughn, at the UFO conference was, "Listen, you go ahead and play with your photographs, but why don't you give me the prophetically accurate scientific information for 10 years hence?" Look, you guys have come up with nothing. The film that you said was easy to hoax, he simply scratched the negative with a pin.
 
 [02:04:03] Caller 1 (Vaughn):  
-We duplicated the effect of the film. That's what we agreed to do. No, you've claimed that you were entitled to win $1 million because we couldn't prove that Billy Meier's photos were a hoax.
+We duplicated the effect.
+
+[02:04:05] Michael Horn:  
+Of the film?
+
+[02:04:06] Caller 1 (Vaughn):  
+That's what we agreed to do.
+
+[02:04:07] Michael Horn:  
+No.
+
+[02:04:08] Caller 1 (Vaughn):  
+You've claimed that you were entitled to win $1 million because we couldn't prove that Billy Meier's photos were a hoax.
 
 [02:04:13] Michael Horn:  
 You people have claimed that he's a defamer and a he's a you've defamed him as a hoaxer, as a fraud.

@@ -2210,7 +2210,7 @@ Well, you know, Bob, some of what John says is pretty wild. I mean, there's no d
 Yes.
 
 [02:15:39] Art Bell:  
-Well, I mean, see, a lot of people would say flying saucers, we got them. You've seen them. Oh, come on, that's crazy.
+Well, I mean, see, a lot of people would say, "Flying saucers, we got them. You've seen them. Oh, come on, that's crazy."
 
 [02:15:48] Bob Lazar:  
 Right, that's I know that's crazy, and maybe it makes me a hypocrite for saying so. But that's look, I am the first one to admit that if somebody came forward to me with my identical story and laid everything in my lap, I'm not sure I'd buy it. So I can't expect anything else from anybody else. And in fact, I almost prefer people don't believe it because then I get hassled less about it.

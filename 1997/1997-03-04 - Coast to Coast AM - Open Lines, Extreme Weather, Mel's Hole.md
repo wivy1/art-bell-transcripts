@@ -4376,7 +4376,7 @@ You went inside one?
 Yes.
 
 [02:46:01] Art Bell:  
-This is an apparent endless hole.
+This is an apparent endless hole?
 
 [02:46:03] Caller 59 (Peerless):  
 Well, actually, we don't. We've never found a bottom, and this one's full of water. And it's next to a lake.

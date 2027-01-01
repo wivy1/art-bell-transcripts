@@ -74,10 +74,10 @@ Well, beyond any doubt, I've got my copyrights and WGA, that's Writers Guild of 
 If that's true, you should be able to go to a court and prove it.
 
 [00:04:59] Bruce Wallace:  
-Well, that's an option.
+Well, that's an option. I'm not really focus-
 
-[00:05:01] Art Bell:  
-On a war, I mean, it's an option. I mean, you said verbatim.
+[00:05:02] Art Bell:  
+What do you mean it's an option? I mean, you said verbatim.
 
 [00:05:05] Bruce Wallace:  
 Well, I know.
@@ -614,7 +614,13 @@ No. I don't. I just. I mean, maybe once a year.
 I would imagine a movie house would be a dangerous place for you.
 
 [00:33:01] Bruce Wallace:  
-Well, life is dangerous in general, but basically, I mean, the reason, like, you know, Colonel, you know, so and so Williams is dead now, as of two weeks ago, is because he went on videotape three years ago. He had just given me a sodium pentothal exam, documenting all this, and that he, someone came in, an investigative reporter came in, and I'll just call him Tony, and he videotaped Colonel so-and-so on videotape. You know, got him on videotapes, you know, saying that he's the inventor of MK Ultra. It was taken away from him by the CIA. So I tracked down this guy and got him to get me to where I could think straight about this whole thing. Now Danto's dead because two weeks ago I met with this investigative reporter again in a studio where we were finishing another video, and Tony, quote unquote, Tony pulled out a quote of Danto and he said Bruce is the real McCoy on this and. You know, this is who I am. I mean, said who he was.
+Well, life is dangerous in general, but basically, I mean, the reason, like, you know, Colonel, you know-
+
+[00:33:15] Art Bell:  
+So-and-so.
+
+[00:33:16] Bruce Wallace:  
+Williams is dead now, as of two weeks ago, is because he went on videotape three years ago. He had just given me a sodium pentothal exam, documenting all this, and that he, someone came in, an investigative reporter came in, and I'll just call him Tony, and he videotaped Colonel so-and-so on videotape. You know, got him on videotapes, you know, saying that he's the inventor of MK Ultra. It was taken away from him by the CIA. So I tracked down this guy and got him to get me to where I could think straight about this whole thing. Now Danto's dead because two weeks ago I met with this investigative reporter again in a studio where we were finishing another video, and Tony, quote unquote, Tony pulled out a quote of Danto and he said Bruce is the real McCoy on this and. You know, this is who I am. I mean, said who he was.
 
 [00:34:35] Art Bell:  
 And can you understand why people would doubt your story? Why people would think you're crazy for what you're saying?
@@ -638,7 +644,7 @@ Right, and-
 And you're suggesting that drugs are coming in on regular basis to U.S. Air Force bases and so forth, and distributed from there.
 
 [00:35:37] Bruce Wallace:  
-Attention for the Marine Corps, because they're the finest. Nobody will look at them, especially the ordinary units, as opposed to the special forces units.
+A penchant for the Marine Corps, because they're the finest. Nobody will look at them, especially the ordinary units, as opposed to the special forces units.
 
 [00:35:48] Art Bell:  
 If all you were saying, was true, then your life for doing what you're doing right now wouldn't be worth two cents.

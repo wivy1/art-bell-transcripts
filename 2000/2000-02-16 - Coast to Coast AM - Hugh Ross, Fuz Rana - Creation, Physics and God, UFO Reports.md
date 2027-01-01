@@ -637,7 +637,13 @@ All right. If he did, academically, for the sake of the discussion, would you ex
 [01:14:19] Hugh Ross:  
 The only thing the Bible rules out on that is God creating a spiritual, intelligent, physical species like our human species that has rebelled against God's authority and is in need of a redeemer. So, for example, the Bible leaves open the window that God made dolphins on another planet. He's left open the window that God may have created human type beings on another planet that remained in fellowship with Him rather than choosing to rebel against His plan and His system. So, from a Christian perspective, you have a lot of options.
 
-Now, I would want to make this point clear: the Bible is silent on the issue of extraterrestrial physical life in our universe. It says a lot about angels, but that's not physical life confined to our space-time continuum. So it could be, it could not be. But one thing the Bible is clear about: if it's out there, it didn't happen through Darwinian evolution or some primordial soup. It took place the same way it did here on Earth. Evolution. Miraculous intervention.
+Now, I would want to make this point clear: the Bible is silent on the issue of extraterrestrial physical life in our universe. It says a lot about angels, but that's not physical life confined to our space-time continuum. So it could be, it could not be. But one thing the Bible is clear about: if it's out there, it didn't happen through Darwinian evolution or some primordial soup. It took place the same way it did here on Earth.
+
+[01:15:28] Art Bell:  
+Evolution.
+
+[01:15:28] Hugh Ross:  
+By miraculous intervention.
 
 [01:15:30] Art Bell:  
 Miraculous intervention. So there's really there is no way for the two miraculous intervention and evolution to be compatible. They simply are not compatible, are they?

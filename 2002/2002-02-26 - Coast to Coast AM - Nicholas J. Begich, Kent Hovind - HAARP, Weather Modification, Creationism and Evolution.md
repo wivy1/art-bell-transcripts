@@ -2075,7 +2075,7 @@ You've had guests such as Michael Cremo. I've read his books. There's a lot of v
 All right, caller, good stuff. You know, he accuses you of being locked in an envelope, and you are pretty much as locked as a lot of the evolutionists. But you would probably agree with that, wouldn't you?
 
 [01:52:52] Kent Hovind:  
-Yeah, I would agree. I would say he's locked in an envelope, believing in what he's been taught in school. As far as Michael Cremo's excellent book, I've talked to Michael Cremo on the phone and read his book and recommended it to folks. But he comes to the totally wrong conclusion. They're finding out of place artifacts.
+Yeah, I would agree. I would say he's locked in an envelope, believing in what he's been taught in school. As far as Michael Cremo's excellent book, I've talked to Michael Cremo on the phone and read his book and recommended it to folks. But he comes to the totally wrong conclusion. They're finding out of place artifacts, OOPArt, they call it.
 
 [01:53:08] Art Bell:  
 Why do you recommend that to people if you feel he came to a totally wrong conclusion?

@@ -2332,7 +2332,7 @@ Right.
 Are you sure that you're not causing these things?
 
 [02:21:03] Joseph DeLouise:  
-I'm positive that I'm not causing it. I mean, I've gone through this so many times with people. You know, people calling me up, Joseph, you're causing these things. Oh, I'm saying, okay, so I make a prediction, nothing happens. What is proof? Proof's nothing. Or should I get on the phone? You know, when I predicted the Indianapolis plane crash, I was on television. I made a prediction. I predicted how many people would be on and what time of the day. Three weeks later, two planes crashed in Indianapolis. That never happened. So I caused it. Oh, that's pretty good. Next thing I'll be doing is walking across water.
+I'm positive that I'm not causing it. I mean, I've gone through this so many times with people. You know, people calling me up, Joseph, you're causing these things. Oh, I'm saying, okay, so I make a prediction, nothing happens. What does it prove? Proves nothing. Or should I get on the phone? You know, when I predicted the Indianapolis plane crash, I was on television. I made a prediction. I predicted how many people would be on and what time of the day. Three weeks later, two planes crashed in Indianapolis. That never happened. So I caused it? Oh, that's pretty good. Next thing I'll be doing is walking across water.
 
 [02:21:41] Art Bell:  
 Well, let me know about that. East of the Rockies, you're on the air with Joseph DeLouise. Hi, where are you, please?

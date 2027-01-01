@@ -266,7 +266,7 @@ It is possible.
 But apparently, very dangerous.
 
 [00:13:06] Malachi Martin:  
-It's very dangerous, and I don't know what with what authority they did it. I do know one Lutheran pastor, who has authority in his church, successfully exorcises. It is a very rare thing. You see, the only proof is that the person in question is completely healed, completely healed, and Art. Let me tell you, there is no healing more peaceful, more lovely, more joyous, more confident, more human than the healing of somebody by exorcism. It is so beautiful. It's like a sunrise on a calm upland meadow after a devastating hurricane.
+It's very dangerous, and I don't know what with what authority they did it. I do know one Lutheran pastor, who has authority from his church, successfully exorcises. It is a very rare thing. You see, the only proof is that the person in question is completely healed, completely healed, and Art. Let me tell you, there is no healing more peaceful, more lovely, more joyous, more confident, more human than the healing of somebody by exorcism. It is so beautiful. It's like a sunrise on a calm upland meadow after a devastating hurricane.
 
 [00:13:54] Art Bell:  
 Well, the people who would defend the doctor, I'm sure, would say that he did this as a final resort.

@@ -2408,7 +2408,7 @@ Do you? We have a lost generation people who are my age in their mid to late thi
 So you're trying to tell the American people there are many more vampires than they might imagine.
 
 [02:20:03] Caller 20:  
-Yes, and they're not the kids you see with the black makeup and the pale white skin and all this. They're the ones who are basically the stormtroopers. They're the ground troops. The people behind the media of promoting this, promoting bands like Marilyn Manson, promoting all these bands, and getting the youth involved in it, but not letting them up to the upper echelon to know what the plan is.
+Yes, and they're not the kids you see with the black makeup and the pale white skin and all this. They're the ones who are basically the stormtroopers. They're the ground troops. The people behind the media are promoting this, promoting bands like Marilyn Manson, promoting all these bands, and getting the youth involved in it, but not letting them up to the upper echelon to know what the plan is.
 
 [02:20:26] Art Bell:  
 What is the plan?

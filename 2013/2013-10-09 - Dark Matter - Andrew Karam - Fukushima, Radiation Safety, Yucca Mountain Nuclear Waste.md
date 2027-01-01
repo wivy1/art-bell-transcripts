@@ -519,7 +519,7 @@ Well, apparently the structure is not sound at all because they keep saying they
 And as far as typhoons are concerned, they definitely come along. So that's fairly plausible, actually. My opinion.
 
 [00:52:18] Andrew Karam:  
-Yeah, and I guess see, this is where my inner geek comes out, and I can say that it's plausible, but I wouldn't want to quote you on it.
+Yeah, and I guess see, this is where my inner geek comes out, and I can say that it's plausible, but I wouldn't want to quote you odds.
 
 [00:52:26] Art Bell:  
 Well, that's okay. You don't have to quote me on it. I just thinking, and I, you know, I'm kind of with you in one way. I understand where you're coming from. You're a proponent, and you said, "Well, we wouldn't produce 100% of our energy with nuclear power. If it were up to you, how much of our energy would we produce with nuclear power?"

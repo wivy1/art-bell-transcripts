@@ -293,7 +293,13 @@ That is correct.
 They sweep the country. In fact, the world. Linda Moulton Howe's traced this thing all over the world, where cats are mutilated, cut up, and generally thrown back in the general area where they were found, by something that seems to me might be happening. By the way, right now in Texas, I haven't been able to confirm this, but I was trying to just before I got on the air. But my brother told me that it's happening in North San Antonio. It happened about a year ago in Austin.
 
 [00:27:28] Art Bell:  
-Well, you know there are terrestrial explanations for this kind of thing. Well, I'll tell you something, Whitley. A lot of serial killers start as animal mutilators. Now I'm not suggesting that's what this is because I know it's happening en masse.
+Well, you know there are terrestrial explanations for this kind of thing.
+
+[00:27:33] Whitley Strieber:  
+Are there really?
+
+[00:27:34] Art Bell:  
+Well, I'll tell you something, Whitley. A lot of serial killers start as animal mutilators. Now I'm not suggesting that's what this is because I know it's happening en masse.
 
 [00:27:44] Whitley Strieber:  
 It's happening en masse, but the point, the problem with that theory is, it's like the cattle mutilations. There's too many similarities and strangeness in the way the animals are treated, and in addition to that, it's how could a serial killer be killing cats all over the world? I mean, it beggars the imagination.

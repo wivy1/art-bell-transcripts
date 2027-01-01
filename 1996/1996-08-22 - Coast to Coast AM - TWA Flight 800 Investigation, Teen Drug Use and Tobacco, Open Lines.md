@@ -412,7 +412,7 @@ Mm-hmm. Exactly what it sounded I'm former military myself, and I pretty well be
 You don't think he's up to it?
 
 [00:36:29] Caller 5:  
-No, not Brother Love's traveling freak show. Also tied in was the fact that when he moved into the White House, he took a bunch of people in that have been known to be on drugs, and they're still using them. He got rid of the people in the White House that would control that problem, but his own people in that would cover up that type of a problem. And then he promptly turned around and reduced the funding for the drug enforcement agencies by 80%.
+No, not Brother Love's traveling freak show. Also tied in was the fact that when he moved into the White House, he took a bunch of people in that have been known to be on drugs, and they're still using them. He got rid of the people in the White House that would control that problem, put his own people in that would cover up that type of a problem. And then he promptly turned around and reduced the funding for the drug enforcement agencies by 80%.
 
 [00:37:01] Art Bell:  
 That is correct.
@@ -793,7 +793,7 @@ John, Kansas City.
 Yes, sir.
 
 [01:09:42] Caller 11 (John):  
-I concur with the gentleman who the Russians have the good idea. I think Clinton ought to hire the KGB. The only way to control this is to take care of the families of those do it. Because if you take care of the ones who do it, they think it's a joy and they go to paradise.
+I concur with the gentleman who thinks the Russians have the good idea. I think Clinton ought to hire the KGB. The only way to control this is to take care of the families of those do it. Because if you take care of the ones who do it, they think it's a joy and they go to paradise.
 
 [01:09:57] Art Bell:  
 Well, we don't. Well, then I'm all for giving them their wish, but not with the KGB. We have our own. Look, this is America. America. America has the CIA. I assure you, sir, there's plenty of people in the CIA.

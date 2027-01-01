@@ -938,7 +938,7 @@ Yes.
 Sociologically, it doesn't appear to be doing anything positive in the U.S. What has happened is that more questions have been raised about exactly what is it that we are doing over there?
 
 [01:14:19] Art Bell:  
-Well, that's all I want to know. And I, by the way, I don't want this to be interpreted necessarily. That is my position. Questions as opposing action against Iraq. I, I personally, don't criticize yet what the president. I'm not criticizing what the president's doing. I, I simply don't understand it. I don't understand what the mission is.
+Well, that's all I want to know. And I, by the way, I don't want this to be interpreted necessarily - that is, my position, questions - as opposing action against Iraq. I, I personally, don't criticize yet what the president. I'm not criticizing what the president's doing. I, I simply don't understand it. I don't understand what the mission is.
 
 [01:14:42] Caller 6:  
 Right.

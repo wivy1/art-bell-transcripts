@@ -257,7 +257,7 @@ And he got the footage.
 Oh, this is very clear. I mean,
 
 [00:13:21] Amy Hebert:  
-But they said nothing about the bright object coming going up towards it. That's what I thought.
+But they said nothing about the bright object coming going up towards it. And that's when I started calling.
 
 [00:13:26] Art Bell:  
 How could they not? How could they miss that?
@@ -269,10 +269,10 @@ I don't know. I don't know. But I got on the internet and I started asking peopl
 Folks, you can see a portion of the city of Toronto very clearly.
 
 [00:13:43] Amy Hebert:  
-No, that's Windsor.
+No, that's Windsor, supposedly.
 
 [00:13:44] Art Bell:  
-I'm sorry, Windsor, but it's aired on Toronto. It's T O R O, whatever that is. It says T O T O R O four.
+I'm sorry, Windsor, but it's aired on Toronto? It's T O R O, whatever that is. It says T O T O R O four.
 
 [00:13:54] Amy Hebert:  
 Oh, that's what? That's the Citytv. Citytv is out of Toronto.
