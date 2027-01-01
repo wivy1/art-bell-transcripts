@@ -3386,13 +3386,13 @@ Okay. Now, usually, in a company, a barracks has usually 200 people, but we were
 Right.
 
 [02:44:49] Caller 33 (Deek Richards):  
-And a full-bird colonel, which I've never met before, came into the billets, and he had said, you know, he gave us the greeting and everything, and he told us. Well, he said, "Gentlemen," he said, "the events that you have witnessed in the last 72 hours is not to be discussed in any way, shape, fashion, or form. And to do so, UCMJ will certainly be involved." That is Uniform Code of Military Justice.
+And a full-bird colonel, which I've never met before, came into the billets, and he had said, you know, he gave us the greeting and everything, and he told us, quote, he said, "Gentlemen," he said, "the events that you have witnessed in the last 72 hours is not to be discussed in any way, shape, fashion, or form. And to do so, UCMJ will certainly be involved." That is Uniform Code of Military Justice.
 
 [02:45:24] Art Bell:  
 Yes.
 
 [02:45:25] Caller 33 (Deek Richards):  
-You will wind up 20 to 30 years in Fort Leavenworth, and there's no doubt in my mind that you certainly don't want to do that. And most of all, nobody on a need-to-know basis is to know this information. And believe me, there's nobody out there with a need-to-know basis. I have not spoken of this incident until now.
+"You will wind up 20 to 30 years in Fort Leavenworth, and there's no doubt in my mind that you certainly don't want to do that. And most of all, nobody on a need-to-know basis is to know this information. And believe me, there's nobody out there with a need-to-know basis." I have not spoken of this incident until now.
 
 [02:45:52] Art Bell:  
 All right, the obvious question now, Deek, is with such a threat laid down, even that long ago, why are you now speaking out?

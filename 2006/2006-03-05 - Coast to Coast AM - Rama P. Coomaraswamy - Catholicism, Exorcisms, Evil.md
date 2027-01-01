@@ -1100,7 +1100,7 @@ I think actually it's interesting. Max Mueller, who mistranslated a passage, tal
 Mm-hmm. Well, the last survivors, they say. So, when you write about something as, as controversial as The Destruction of the Christian Tradition, how do your colleagues respond? What kind of response have you had?
 
 [01:05:03] Rama P. Coomaraswamy:  
-Well, I can tell you that the first edition, which I put out, oh, must be twenty twenty five years ago. I was told by the bishop's associate that they were going to put me under interdict.
+Well, I can tell you that the first edition, which I put out, oh, must be twenty, twenty-five years ago. I was told by the bishop's associate that they were going to put me under interdict.
 
 [01:05:21] Art Bell:  
 What is that?
@@ -1784,7 +1784,19 @@ Oh my gosh!
 And he just retired a little while ago, but he's a former neurosurgeon. Do you know who that is?
 
 [01:48:22] Art Bell:  
-I, Father, do you know who this man is? He's a doctor who transferred. Now you stop me if I'm wrong, but go ahead. Actually, transferred heads on monkeys. On monkeys, yes. He actually, actually, I interviewed him.
+I, Father, do you know who this man is? He's a doctor who transferred. Now you stop me if I'm wrong, but-
+
+[01:48:33] Caller 15 (Michael):  
+Go ahead.
+
+[01:48:33] Art Bell:  
+Actually transferred heads-
+
+[01:48:36] Caller 15 (Michael):  
+On monkeys.
+
+[01:48:37] Art Bell:  
+On monkeys, yes. He actually, actually, I interviewed him.
 
 [01:48:42] Caller 15 (Michael):  
 Oh, did you?

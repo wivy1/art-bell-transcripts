@@ -2063,7 +2063,7 @@ Sure.
 Right.
 
 [01:52:51] Candice DeLong:  
-The killer was mom or dad or stepdad or a primary caretaker. 100% of the time, they looked at something like 200 cases.
+The killer was mom or dad or stepdad or a primary caretaker, 100% of the time. They looked at something like 200 cases.
 
 [01:53:01] Art Bell:  
 Oh, that's incredible.

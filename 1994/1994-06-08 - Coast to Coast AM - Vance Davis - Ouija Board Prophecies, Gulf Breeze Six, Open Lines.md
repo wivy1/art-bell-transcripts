@@ -1491,7 +1491,13 @@ I haven't been called. I haven't been approached. I know a lot of people out the
 No, I don't feel I'm in danger. In fact, I feel I'm a little safer in coming out and speaking with people.
 
 [00:57:18] Art Bell:  
-You probably are. There's been no contact by the military since your discharge or anybody, any official in Washington.
+You probably are. There's been no contact by the military since your discharge or-
+
+[00:57:24] Vance Davis:  
+No.
+
+[00:57:24] Art Bell:  
+Anybody, any official in Washington?
 
 [00:57:26] Vance Davis:  
 No, before at the end of the interrogation, I was told if we got any more information to contact them, and that was it.

@@ -1176,7 +1176,13 @@ I know. I two solid weeks before this, I said it again and again every single ni
 No, and I'm not either. And I don't want to sound crazy, but 5:40 Tuesday morning, I woke up. I could not sleep, and I always sleep. And I couldn't go back to sleep. Got up and do what I always do. Turned on MSNBC News. Was watching it. 6:40 our time. 8:40. All of a sudden, there it came. And I'm watching it, and I see the next plane come. I called my mom, Art, because I thought, Oh my God, this is it. It's here. It comes. You know, it's over. And I'm sitting here alone. I at least want to talk to someone.
 
 [01:10:24] Art Bell:  
-No, you'd have to reach out and talk to someone. Absolutely, because the media hadn't cranked up yet. It was just happening. What a horrible! It's like a scene out of Armageddon.
+No, you'd have to reach out and talk to someone. Absolutely, because the media hadn't cranked up yet. It was just happening.
+
+[01:10:30] Caller 17 (Sharon):  
+I was so frightened.
+
+[01:10:31] Art Bell:  
+What a horrible! It's like a scene out of Armageddon.
 
 [01:10:33] Caller 17 (Sharon):  
 Yeah, exactly.

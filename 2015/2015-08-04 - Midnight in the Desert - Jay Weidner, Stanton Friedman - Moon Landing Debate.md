@@ -755,6 +755,9 @@ Because you want everybody, you want your enemies to all think that that's what 
 [01:16:44] Stanton Friedman:  
 And maybe it's psychological too. Maybe you want the other guy to think you've got this technology, even though you don't. That's good psychology too.
 
+[01:16:52] Jay Weidner:  
+Well, I would agree with you-
+
 [01:16:55] Art Bell:  
 Remember Star Wars?
 
@@ -768,7 +771,7 @@ Well, now you're off into different territory. You're off into ufology, and I th
 Well, maybe. All I'm saying is that it's in the military's advantage to keep these things a secret. I think we can all agree on that. How advanced they are, I don't know. If Stanton, you are right-
 
 [01:17:38] Stanton Friedman:  
-I had a career for 14 years, and I have. There are some limits on what secrets you can keep, even though there are plenty of secrets that have been kept. One of them is to cover up the mistakes you make. I mean, you know. Well, isn't that true?
+I had a clearance for 14 years, and I have. There are some limits on what secrets you can keep, even though there are plenty of secrets that have been kept. One of them is to cover up the mistakes you make. I mean, you know. Well, isn't that true?
 
 [01:17:56] Jay Weidner:  
 Yep.
@@ -903,7 +906,7 @@ Well, there's another part of this too. I started to say before about when I spo
 No,
 
 [01:33:47] Stanton Friedman:  
-It's an incredible tale. He was an Air Force general, an engineer on the lunar excursion module. Jay, bear with me. I said lunar excursion module, and he wrote a. He was asked in 1969, after the Condon Committee people had recommended in early '69 that Project Blue Book be closed, he was asked. Had no previous connection with Blue Book, Air Force Project Blue Book. What should we do about Project Blue Book? And he wrote a memo which we didn't see until 10 years later, and I think then it was inadvertently released. On the surface, didn't look spectacular until you looked at what it said inside. In the memo, he said, and his memo resulted in the closure of Project Blue Book at the end of the year. He said reports of UFOs, which could affect national security, are made in accordance with JANAP, Joint Army Navy Air Force Publication 146, or Air Force Manual 55-11, and are not part of the Blue Book system. That's an extraordinary statement.
+It's an incredible tale. He was an Air Force general, an engineer on the lunar excursion module. Jay, bear with me. I said lunar excursion module, and he wrote a. He was asked in 1969, after the Condon Committee people had recommended in early '69 that Project Blue Book be closed, he was asked. Had no previous connection with Blue Book, Air Force Project Blue Book. What should we do about Project Blue Book? And he wrote a memo which we didn't see until 10 years later, and I think then it was inadvertently released. On the surface, didn't look spectacular until you looked at what it said inside. In the memo, he said, and his memo resulted in the closure of Project Blue Book at the end of the year. He said reports of UFOs which could affect national security are made in accordance with JANAP, Joint Army Navy Air Force Publication 146, or Air Force Manual 55-11, and are not part of the Blue Book system. That's an extraordinary statement.
 
 [01:35:00] Art Bell:  
 It is. It is.
