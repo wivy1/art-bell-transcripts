@@ -3484,7 +3484,7 @@ Mm-hmm.
 All right, Predicto. Do it.
 
 [02:25:25] Caller 51 (The Great Predicto):  
-I predict that evidence will appear that is so conclusive that it will force Richard C. Hoagland to abandon his theory regarding the age of civilization.
+I predict that evidence will appear that is so conclusive that it will force Richard C. Hoagland to abandon his theory regarding the ancient civilization on Mars.
 
 [02:25:34] Art Bell:  
 All right, all right. So incontrovertible evidence. How should I put this? That disproves Hoagland's theories. Okay. It could happen. The pictures that he wants could, I suppose, go the other way, and then his theory would be wrong. So he could be wrong. East of the Rockies, you're on the air. Hi. Hello.

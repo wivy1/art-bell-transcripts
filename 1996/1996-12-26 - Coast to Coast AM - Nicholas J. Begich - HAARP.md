@@ -221,7 +221,13 @@ Right. That's what's funded this year. It's the idea that it's under non-prolife
 Well, it's not hard to imagine that anything that would be strong enough to penetrate the ground. Do they know, by the way, to what level at the higher power levels they could penetrate the ground and look for underground stuff?
 
 [00:28:13] Nicholas J. Begich:  
-Yeah, they're speaking in terms of several kilometers or even kilometers. Several miles. We're talking, you know, some pretty great depths. I mean, deep enough to detect some of the deepest oil fields, for instance, like here in Alaska, that are around 16,000 feet.
+Yeah, they're speaking in terms of several kilometers or even
+
+[00:28:17] Art Bell:  
+Kilometers!
+
+[00:28:18] Nicholas J. Begich:  
+Several miles. We're talking, you know, some pretty great depths. I mean, deep enough to detect some of the deepest oil fields, for instance, like here in Alaska, that are around 16,000 feet.
 
 [00:28:27] Art Bell:  
 Holy moly! Right now, to achieve that sort of thing, they've got to drill down deep, I believe, and set explosive charges, don't they?

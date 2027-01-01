@@ -1416,7 +1416,7 @@ And they were actually not hundreds of thousands. I'm talking millions and milli
 Oh, yes.
 
 [00:45:49] Caller 10 (Mark):  
-In proportion that were doing severe damage... crops.
+In plague proportion that were doing severe damage... crops.
 
 [00:45:52] Art Bell:  
 Oh, there's no question about it. But if it can make it to 50 miles, then I speculated a mosquito can get on an airplane and make it here. Now, if all the rabbits here in the U.S. were to die, somebody might say, "Who cares?"

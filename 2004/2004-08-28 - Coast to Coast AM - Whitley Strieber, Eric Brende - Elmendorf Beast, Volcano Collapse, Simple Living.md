@@ -343,10 +343,16 @@ Maybe, maybe there's this Whitley. Maybe there's a sort of mentality out there t
 Well, the first thing we need to do is find out the degree of likelihood, and that we certainly can do. We can analyze the state of the cliff. We can look at the likelihood of. We can monitor the volcano. Very effective volcano monitoring these days. We can get it to the point where we have an idea of what's going to come down. Now, what if they find out the worst case scenario, and they figure out that the volcano could go off at any time, and when it does, it's going to cause essentially the destruction of the entire east coast of the United States. What are they going to say, then?
 
 [00:31:05] Art Bell:  
-You know, I think, Whitley, that I may have seen one, you know, like 60 Minutes or one of those programs did something on it a long time ago, and I sort of remember going, "Oh my God, how come none of us know about this?" And it hit me exactly the same way last week. How come we're not, I don't know, monitoring, testing, talking about it, making plans, something or another?
+You know, I think, Whitley, that I may have seen one, you know, like 60 Minutes or one of those programs did something on it a long time ago, and I sort of remember going, "Oh my God, how come none of us know about this?" And it hit me exactly the same way last week. How come we're not, I don't know, monitoring, testing, talking about it,
+
+[00:31:26] Whitley Strieber:  
+Well, that's what's worrying me.
+
+[00:31:26] Art Bell:  
+Making plans, something or another?
 
 [00:31:28] Whitley Strieber:  
-Maybe we are, you'd think that if that was true, the president would spend even more time in Crawford.
+Maybe we are. But you'd think that if that was true, the president would spend even more time in Crawford.
 
 [00:31:36] Art Bell:  
 Yeah. Well, I suppose the president with seven hours' notice, he'd be able to get out of the way no matter what.

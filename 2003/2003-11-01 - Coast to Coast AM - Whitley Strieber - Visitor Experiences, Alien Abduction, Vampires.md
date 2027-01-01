@@ -1235,7 +1235,7 @@ Right after I had my abduction about actually it was in March. The abduction occ
 Okay,
 
 [01:16:45] Whitley Strieber:  
-And he hypnotized me twice. And those hypnosis sessions, the second one was the transcription was in my book Communion, and this was the source of all of the what for me was very embarrassing, myths and jokes. I mean, you know, on every conceivable, even it was even on the Simpsons, I believe there were these rectal probe jokes and stuff.
+And he hypnotized me twice. And those hypnosis sessions, the second one was the transcription was in my book Communion, and this was the source of all of the what for me was very embarrassing, mirth and jokes. I mean, you know, on every conceivable, even it was even on the Simpsons, I believe there were these rectal probe jokes and stuff.
 
 [01:17:12] Art Bell:  
 Yeah, and it all came from that.

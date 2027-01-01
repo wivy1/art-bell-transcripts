@@ -427,7 +427,7 @@ Yes.
 That we talk of in various religions around the world. That is the soul.
 
 [00:37:10] Albert Taylor:  
-Yes, and it will go on and on and on. And that,
+Yes, and it will go on and on and on forever.
 
 [00:37:13] Art Bell:  
 And that is what leaves your body.

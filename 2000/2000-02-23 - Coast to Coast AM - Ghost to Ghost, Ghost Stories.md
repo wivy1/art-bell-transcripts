@@ -226,7 +226,7 @@ And I was waiting for the phone call, the doctor that scheduled the test.
 Right.
 
 [00:31:56] Caller 2 (Mary Ann):  
-And I didn't have an answering machine at the time, so I had to go out and I came home, and my phone rang, and the man on the phone said, "Your appointment is such and such," and I said, "Yes." He said, when I was called a little while ago. He says I talked to the gentleman, and I said, "Gentleman," I says, "I'm sorry, sir, I live alone."
+And I didn't have an answering machine at the time, so I had to go out and I came home, and my phone rang, and the man on the phone said, "Your appointment is such and such," and I said, "Yes." He said, "When I called a little while ago," he says, "I talked to the gentleman," and I said, "Gentleman," I says, "I'm sorry, sir, I live alone."
 
 [00:32:12] Art Bell:  
 Yes.

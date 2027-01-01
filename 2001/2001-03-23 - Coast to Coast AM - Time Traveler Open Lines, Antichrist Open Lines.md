@@ -2821,7 +2821,7 @@ I'll let you know. In well, it's 1990 is when it was actually first invented the
 You know, I have suspected that. I have suspected that time travel already exists right now, even in my year, much less 2050. I have thought this for a long time. 1990, huh?
 
 [01:57:02] Caller 18:  
-Well, see, you're actually a voyager in this whole scheme of things around. And everybody, right in your time area, is in for big surprises. And if they listen to it, actually, right tonight is one of the biggest spots in time because you will have a caller tonight, and he is the Antichrist. And believe it or not, he is stuck, doomed to earth. He cannot follow us to Iran.
+Well, see, you're actually a voyager in this whole scheme of things around. And everybody, right in your time area, is in for big surprises. And if they listen to it, actually, right tonight is one of the biggest spots in time because you will have a caller tonight, and he is the Antichrist. And believe it or not, he is stuck, doomed to earth. He cannot follow us to Iron.
 
 [01:57:35] Art Bell:  
 Okay, the problem here is that I hear that you're telling me I'll have a real Antichrist tonight, but I've answered so many that how am I to know when I've got the real McCoy on the line? Can you tell me that? Can you give me a little hint of some sort?
@@ -2911,7 +2911,7 @@ Well, he's with us. He's with us, actually.
 I knew it. I knew it. I knew it. I knew it. So you're saying he didn't turn himself to ash? He's actually all right for Madman.
 
 [02:00:43] Caller 18:  
-No, you know what they did in Kansas City there too?
+No, you know what they did in Kansas City there to cover it up?
 
 [02:00:45] Art Bell:  
 You know, sometimes you just assume the worst.

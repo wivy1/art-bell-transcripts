@@ -1645,7 +1645,7 @@ Well, Bruce, actually, I don't feel happy at all about '98. The moment we leave 
 Can you?
 
 [01:32:26] Malachi Martin:  
-I simply think that things are spiraling in such a way that we're going to undergo severe disturbances, to put it mildly, nationally and internationally. I think that if I were to speak off the record, I think a lot of people are going to die violently.
+I simply think that things are spiraling in such a way that we're going to undergo severe disturbances, to put it mildly, nationally and internationally. I think that if I were to be awfully frank, I think a lot of people are going to die violently.
 
 [01:32:50] Art Bell:  
 Oh boy!

@@ -95,7 +95,7 @@ First, I want to wish you and yours the very merriest of Christmases and a happy
 Thank you.
 
 [00:23:23] Caller 3 (David):  
-Then I want to tell you, I spent 30 years in the United States Air Force, two tours at Clark, and I listen to you regularly. And I think if you want to see something amazing, you need to go from Manila out to the area of Clark Air Base, which the bus takes you through the jungle. At 500 feet off of the roadway is a native village. At Baguio, the South China Seas are wonderful too.
+Then I want to tell you, I spent 30 years in the United States Air Force, two tours at Clark, and I listen to you regularly. And I think if you want to see something amazing, you need to go from Manila out to the area of Clark Air Base, which the bus takes you through the jungle. At 500 feet off of the roadway is a native village. And Baguio and the South China Seas are wonderful too.
 
 [00:23:53] Art Bell:  
 Been there, done that.

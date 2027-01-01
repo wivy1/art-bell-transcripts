@@ -144,7 +144,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Well, it certainly does sound like horses of some number thundering, doesn't it? Whitley Strieber is my guest, co-author of The Coming Global Superstorm. By the way, he's got a new book out. We'll tell you about that in a moment. However, the premise of that book appears to be coming true before our eyes. That is, if you have your eyes on nearly any British publication or European publication. Now maybe I'm wrong here, but I don't think so. We report on fingers that get found in chili and the mischief makers behind all that, and we report on so many things. But good God, you get a story like this, and just so that you understand the significance of it, let me read this one paragraph again from the Sunday Times in Britain, quite prestigious. Cambridge researchers have found that one of the engines driving the Gulf Stream (the sinking of supercooled water in the Greenland Sea) has weakened (now, right now, already) to less than one quarter of its former strength. Now I just got a fast blast from Anthony who says, "Isn't it sad that it is nowhere on CNN's website?" What a commentary on our newsroom's priorities, Whitley. As I mentioned, you know, we get fingers and chili stories and stuff like that, but here we've got something that's going to affect the weather of the whole world, could freeze all of Europe, and nary a mention. Hello, what's up here?
 
 [00:25:22] Whitley Strieber:  
-Anywhere. It's terrifying. No Fox News, no CNN, no Washington Post, the Washington Times.
+Anywhere. It's terrifying. No Fox News, no CNN, no Washington Post, no Washington Times.
 
 [00:25:32] Art Bell:  
 How can this be?

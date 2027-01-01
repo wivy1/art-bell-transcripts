@@ -136,7 +136,7 @@ Hi, Art. This is Bob in Portland, Oregon. How are you?
 I'm fine, Bob.
 
 [00:30:42] Caller 3 (Bob):  
-Good. Thanks for taking my call. Hey, I tried that star and then the pound sign, and then I hit send after I do that `*#06#`, and it says I can't complete the call and dial.
+Good. Thanks for taking my call. Hey, I tried that star and then the pound sign, and then I hit send after I do that `*#06#`, and it says I can't complete the call as dialed.
 
 [00:30:57] Art Bell:  
 Now wait a minute here. First of all, you don't. Wait a minute. Let me go to the one that you're talking about. You're talking about the code, right?
