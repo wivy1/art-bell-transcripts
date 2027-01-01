@@ -317,7 +317,7 @@ I said Bill Gates of Microsoft. There was a lot of controversy, remember, with t
 Oh yes,
 
 [00:20:21] The Amazing Kreskin:  
-I said in 11 days he would step down. Art, this is as an entertainer. I'm serious. It's one of my cherished moments. I was traveling. 12 days later, and CNN, of course, is international with their news. They interrupted one of their news pieces and said, "We want to announce just at this moment, Mr. Bill Gates has said to step down." Oh, thank you, Kreskin. I've never been thanked for a headline story in my life. So on and on it went, and then.
+I said in 11 days he would step down. Art, this is as an entertainer. I'm serious. It's one of my cherished moments. I was traveling. 12 days later, and CNN, of course, is international with their news. They interrupted one of their news pieces and said, "We want to announce just at this moment, Mr. Bill Gates has said to step down. Oh, thank you, Kreskin." I've never been thanked for a headline story in my life. So on and on it went, and then.
 
 [00:20:48] Art Bell:  
 Hold on, Kreskin. Sorry, and then we'll have to wait till after the break here at the bottom of the hour. My guest is the Amazing Kreskin, who's made a prediction about the skies above my head. From the desert, the high desert. This is Coast to Coast AM.

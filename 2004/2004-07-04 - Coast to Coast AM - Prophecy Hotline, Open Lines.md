@@ -1825,7 +1825,7 @@ Well, you know, he said that we wouldn't know for a few weeks, as far as Osama b
 Well, true and true enough.
 
 [01:45:08] Caller 23:  
-But about that earthquake.
+But we'll sure know about that earthquake.
 
 [01:45:09] Art Bell:  
 Well, yeah. If there's a 7.2 earthquake at 9 a.m. Eastern time, there, I'm going to begin looking back on this piece of paper real hard

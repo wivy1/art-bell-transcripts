@@ -2085,6 +2085,9 @@ Same thing with submarine crews.
 [02:04:57] Guy Cramer:  
 Yes. And every submarine since I think 1956 has had negative ion generators put on them, and every bridge of every U.S. Navy ship has negative ion generators put on there as well. And the reason for that is to keep the crews alert and awake at nighttime. The submarines are a little different story. In a closed environment, you have to have something like that to pull the oils out of the air.
 
+[02:05:17] Joseph A. Resnick:  
+Supplement with laminar airflows.
+
 [02:05:17] Art Bell:  
 Still, all in all, still all said, though, really, gentlemen, it's still a kind of marginal effect that you're talking about. Whereas when we're talking about the full effect of HAARP, there have some, you know, been some claims made that would extend way past a sort of marginal effect.
 

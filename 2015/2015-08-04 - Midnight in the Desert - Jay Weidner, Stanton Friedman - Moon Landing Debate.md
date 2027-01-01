@@ -879,7 +879,7 @@ The host is someplace else.
 Yes, yes.
 
 [01:30:10] Stanton Friedman:  
-Just like now. And I asked how he knew the date of July 6th. I asked, "did you have a diary or a notebook?" I was hoping he had something like that because that would be great. Well, I know when I was transferred there. That turns out that was in March or April. The date makes no sense. And like I say, I worked under security for 14 years, and the idea of a bowling buddy in the military letting you look in a crate that has an alien body in it that is sitting around unguarded, it just doesn't make any sense to me.
+Just like now. And I asked how he knew the date of July 6th. I asked, "did you have a diary or a notebook?" I was hoping he had something like that because that would be great. "Well, I know when I was transferred there." It turns out that was in March or April. The date makes no sense. And like I say, I worked under security for 14 years, and the idea of a bowling buddy in the military letting you look in a crate that has an alien body in it that is sitting around unguarded, it just doesn't make any sense to me.
 
 [01:30:45] Art Bell:  
 Okay, all right.

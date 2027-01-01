@@ -827,7 +827,7 @@ All right, we'll come back in a moment and talk with you both. I'm Art Bell, and
 Yes, I'm here.
 
 [00:57:55] Art Bell:  
-Okay. Jim, at 8:22 p.m. This basically comes from Richard Tetrahedral Hoagland. Mars was at 19.5, and Richard would like to know where this object was that appears to be a UFO. In your opinion, and in the opinion of Richard, where was the object roughly at 8:22? Could you tell me?
+Okay. Jim, at 8:22 p.m. (this basically comes from Richard Tetrahedral Hoagland) Mars was at 19.5, and Richard would like to know where this object was that appears to be a UFO in your opinion and in the opinion of Richard. Where was the object roughly at 8:22? Could you tell me?
 
 [00:58:21] Jim Dilettoso:  
 Well, it was over Central Phoenix at that point, and was in the position where the witnesses were saying that it was moving overhead.

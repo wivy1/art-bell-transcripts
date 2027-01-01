@@ -1264,10 +1264,10 @@ Shortly.
 Okay. Good.
 
 [01:40:31] Jonathan Reed:  
-Let me just say these people who came to my house were organized. They were professional. They were definitely stating facts that I didn't believe they could know. They were telling me in a very calm, professional manner, Doctor Reed. We know what you have. We know what you found, and if you don't give it to us, your whole life is going to change. And they started softly saying change. Then they started saying, your life will never be the same. Neither will it be for your family and your friends, the threats were apparent.
+Let me just say these people who came to my house were organized. They were professional. They were definitely stating facts that I didn't believe they could know. They were telling me in a very calm, professional manner, "Doctor Reed, we know what you have. We know what you found, and if you don't give it to us, your whole life is going to change." And they started softly saying "change." Then they started saying, "Your life will never be the same. Neither will it be for your family and your friends." The threats were apparent.
 
 [01:41:21] Art Bell:  
-That's almost like there's a bullet here with your name on it.
+That's almost like "there's a bullet here with your name on it." We were talking about that last night.
 
 [01:41:24] Jonathan Reed:  
 Well, essentially, a little bit less than that, but yes, definitely their intent.
@@ -1450,10 +1450,10 @@ And of course, he didn't believe me.
 Oh, really?
 
 [01:50:31] Jonathan Reed:  
-And I said, "You've got to come over here." And he went through the same process, the same idea. Well, Jonathan, you know, you're probably just stressed. You're probably still just sick.
+And I said, "You've got to come over here." And he went through the same process, the same idea. "Well, Jonathan, you know, you're probably just stressed. You're probably still just sick."
 
 [01:50:44] Art Bell:  
-And I was listening, and I'm stressed.
+I'm just listening, and I'm stressed.
 
 [01:50:46] Jonathan Reed:  
 And all I said was, "Come with me. I'm not going to say anything to you. Come with me." And we went in the garage, and of course, he was just you know perfectly fine until I opened the freezer, and it came out and started screaming at him. And I didn't think he was going to stop running because he ran out of that garage and just kept going. He couldn't even get to the door fast enough.

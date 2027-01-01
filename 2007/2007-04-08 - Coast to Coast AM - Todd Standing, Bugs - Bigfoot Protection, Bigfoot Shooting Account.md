@@ -1718,10 +1718,10 @@ And I fired a second time, and it took her down.
 I would say, even to be put on the spot with facing such a discovery of such magnitude at this point, that would really, if I'd really have to think about it and discuss it and take some time to really, because I mean, making this discovery at this point and having this much information, it's just, it's tremendous, and I don't know precisely what I'd have to think on it and whatnot. And I'll tell you what, Art. I'll get back to you in a few days with just a better deduction. I know we there's an archived. People have told me about the original when the archive of the radio show that you did on this, and I'll listen to it and I'll do a breakdown and I'll analyze it to the best of my ability and tell you what kind of conclusions I can.
 
 [02:13:06] Art Bell:  
-No, and I think that's a very good idea, and I think that I can serve as a perhaps a middle ground between the two of you, Bugs. I
+All right, I think that's a very good idea, and I think that I can serve as a perhaps a middle ground between the two of you, Bugs. I, you know-
 
 [02:13:16] Bugs:  
-You know, be fine. You got my information, Art.
+That'd be fine. You got my information, Art.
 
 [02:13:19] Art Bell:  
 That's right. The problem now is not really much different than it was then. Although-
