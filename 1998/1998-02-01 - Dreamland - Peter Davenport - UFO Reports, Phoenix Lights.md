@@ -1192,7 +1192,7 @@ I've got some objects painting over Edwards at 11-5. Edwards is observing them f
 50 west.
 
 [00:59:30] Unknown Speaker 24 (recording):  
-Yeah. Now, talk to the sergeant. The UFO people at Edwards. First place, I should tell you that Norton's UFO research back at Edwards is being very. The lieutenant is the UFO responsible officer in bed, three miles away. The sergeant doesn't have any authority except just to report to us. They haven't requested a scramble or anything. My question would be then: Do you want us to shake this lieutenant out of the pad and see if he wants to request? Edwards is saying he has no capability. Space ops going out and looking. We're painting lots there, and everybody's seeing. So, do you think we ought to shake this lieutenant out of the pad and see if he wants to request we go up, take a look?
+Yeah. Now, talk to the sergeant. The UFO people at Edwards. First place, I should tell you that Norton's UFO research back at Edwards is being very. The lieutenant is the UFO responsible officer in bed, three miles away. The sergeant doesn't have any authority except just to report to us. They haven't requested a scramble or anything. My question would be then: Do you want us to shake this lieutenant out of the pad and see if he wants to request- Edwards said they had no capability. Base ops going up and looking. We're painting lots there, and everybody's seeing. So, do you think we ought to shake this lieutenant out of the pad and see if he wants to request we go up, take a look?
 
 [01:00:27] Unknown Speaker 25 (recording):  
 It might be. Well, they haven't raised him yet, huh? They haven't called him?

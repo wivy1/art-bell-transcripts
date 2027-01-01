@@ -453,7 +453,16 @@ Just minor clicks.
 Minor clicks.
 
 [00:22:15] Rendlesham patrol recording:  
-You want me to go the left way after this? No. Reading impressions. There's one. Is that all the bigger they are? Well, there's one more well-defined. Security control. We're still getting clicks. Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three. Can we read that on the scale? Yes, sir, we're now on the .5 scale and we're reading about third, fourth increment. Over here we're still covered but it's safe here. Can you tell them to have a right-of-fall stance, ready? Getting security. Can you hear me? Sorry, just a little minor emergency. Have a right-of-fall? With care? Did he have station? Getting security. Nope. This one's dead. Let's go to the third one over here. Got it. I can hear them. Yes, now I'm getting some residual. I can read now. Yeah, the meter is definitely giving a little pulse. That's what I was going to say, let's go to the center of the area next and see what kind of reading we get out there. You're reading the clicks, I can't hear the clicks. Yes, sir.
+You want me to go the left way after this? No. Reading impressions. There's one. Is that all the bigger they are? Well, there's one more well-defined. Security control. We're still getting clicks. Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three. Can we read that on the scale? Yes, sir, we're now on the .5 scale and we're reading about third, fourth increment. Over here we're still covered but it's safe here. Can you tell them to have a right-of-fall stance, ready? Getting security. Can you hear me? Sorry, just a little minor emergency. Have a right-of-fall? With care? Did he have station? Getting security. Nope. This one's dead. Let's go to the third one over here. Got it. I can hear them.
+
+[00:23:13] Monroe Nevels (recording):  
+Yes, now I'm getting some residual.
+
+[00:23:15] Charles Halt (recording):  
+I can read now. The meter's definitely giving a little pulse. That's what I was going to say, let's go to the center of the area next and see what kind of reading we get out there. You're reading the clicks, I can't hear the clicks.
+
+[00:23:32] Monroe Nevels (recording):  
+Yes, sir.
 
 [00:23:33] Charles Halt (recording):  
 That about the center, Bruce?
@@ -564,7 +573,22 @@ Okay. Closest to the Woodbridge base. Point one. Point one. Let's go clockwise f
 Zero. That two other trees there with twenty. You find the movement. Tell them negative at this time.
 
 [00:28:18] Rendlesham patrol recording:  
-We'll tell them when they can come out here. We don't want them out here right now. The sample you're going to mark. This sample number one. Yes. Have them cut it off and include some of that sap and all. Is between indentation 2 and 3 on a pine tree about 5 feet away, about 3 1⁄2 feet off the ground. There's a round abrasion on the tree about 3 1⁄2, 4 inches in diameter. It looks like it might be old, but strange as a crystalline pine sap has come out that fast. There's other trees here that are damaged in a similar fashion. Your picture, and you got to be writing this down. It's going to be on the tape. You got a tape measure with you? This is the picture. Your first picture will be at the first tree, the one between mark two and three. Meantime, I'm going to look a couple of these trees over here.
+We'll tell them when they can come out here. We don't want them out here right now. The sample you're going to mark. This sample number one. Yes. Have them cut it off and include some of that sap and all. Is between indentation 2 and 3 on a pine tree about 5 feet away, about 3 1⁄2 feet off the ground. There's a round abrasion on the tree about 3 1⁄2, 4 inches in diameter. It looks like it might be old, but strange as a crystalline pine sap has come out that fast.
+
+[00:28:59] Charles Halt (recording):  
+There's other trees here that are damaged in a similar fashion.
+
+[00:29:01] Rendlesham patrol recording:  
+Yes, all facing in toward the center of the landing site.
+
+[00:29:04] Charles Halt (recording):  
+Okay, why don't you take a picture of that and remember your picture, and you got to be writing this down. It's going to be on the tape.
+
+[00:29:09] Rendlesham patrol recording:  
+You got a tape measure with you?
+
+[00:29:11] Charles Halt (recording):  
+This is the picture. Your first picture will be at the first tree, the one between mark two and three. Meantime, I'm going to look a couple of these trees over here.
 
 [00:29:20] Monroe Nevels (recording):  
 We are getting-

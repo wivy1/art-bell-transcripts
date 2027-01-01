@@ -2733,7 +2733,13 @@ Because I think America these days is not very normal.
 Well, I mean, normal for-
 
 [02:25:56] Art Bell:  
-For modern America, for 1994. Yeah. Yeah. All right. Thank you very much for the call.
+For modern America? For 1994?
+
+[02:25:57] Caller 36:  
+For the way it's been lately. Yeah.
+
+[02:26:00] Art Bell:  
+Yeah. All right. Thank you very much for the call.
 
 Normal. Senator Moynihan said it when he was talking about the O.J. thing this last weekend on Meet the Press. Was Meet the Press, wasn't it? He said, "You know, we're accepting far too much deviancy these days." He meant as normal, accepting it as normal. We are, aren't we? Wild card line, you are on the air. Good morning.
 
