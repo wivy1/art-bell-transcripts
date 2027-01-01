@@ -86,7 +86,7 @@ Exactly, precisely.
 All right. So if you know that you've got a group like that's going to say to you, "Convert or kill," well, we're not going to convert. And so, if kill is the only thing that's going to happen, and it sure looks like it's the only thing they did in Paris tonight, so. Ah, what about the idea of just absolutely eliminating them from the face of the earth, more or less?
 
 [00:13:20] Richard S. Hahn:  
-Well, that's that. That certainly is a perhaps a speculative dream, but I don't think that that would ever be possible? It's you know this is a system of beliefs, and it has recruited successfully recruited thousands of young people who perhaps did had had no other future in store for themselves, and they see themselves as brave heroic warriors, and it gives meaning to them. And I just this is the sort of thing that terrorism does. It just it provides a reason for being for a lot of young and energetic people.
+Well, that's that. That certainly is a perhaps a speculative dream, but I don't think that that would ever be possible. It's you know this is a system of beliefs, and it has recruited successfully recruited thousands of young people who perhaps did had had no other future in store for themselves, and they see themselves as brave heroic warriors, and it gives meaning to them. And I just this is the sort of thing that terrorism does. It just it provides a reason for being for a lot of young and energetic people.
 
 [00:14:07] Art Bell:  
 I get that.
@@ -1462,7 +1462,7 @@ I'm an ex-combat vet.
 Right.
 
 [01:46:57] Caller 15 (Spike):  
-And I'm tempered by war and disciplined by a hardened bittersweet. When I got out of the military, I commanded a 15-man fire team, and we guarded nuclear weapons, warheads, components. I even guarded the president of the United States. My call sign was Spike. S-P-I-K-E.
+And I'm tempered by war and disciplined by a hard and bitter peace. When I got out of the military, I commanded a 15-man fire team, and we guarded nuclear weapons, warheads, components. I even guarded the president of the United States. My call sign was Spike. S-P-I-K-E.
 
 [01:47:22] Art Bell:  
 I got it.

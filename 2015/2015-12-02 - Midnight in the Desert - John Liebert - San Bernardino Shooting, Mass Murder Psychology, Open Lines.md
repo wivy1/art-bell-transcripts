@@ -398,7 +398,7 @@ Or the police. Believe me, when I was at Ground Zero on nine eleven, I was up th
 Well, that's true. I, you know, do you have any thoughts on other than you know you mentioned military on our streets? A lot of people would object to that. In fact, once you start talking about that, there are going to be a lot of people that say, "Well, look at that-a false flag type deal done so that we can put military on the streets and control every movement of the American people." I guarantee you, there are people dialing to say that right now.
 
 [00:44:13] Caller 5:  
-I understand that. I mean, I. follow like some of the conspiracy theories out there and false flag ideas. You know, I did little studying on 9/11 because I was so close to it. But really, you can see a false flag in anything.
+I understand that. I mean, I. follow like some of the conspiracy theories out there and false flag ideas. You know, I did little studying on 9/11 because I was so close to it. But really, you can see a false flag in anything. And it really doesn't matter. Real lives are being lost.
 
 [00:44:28] Art Bell:  
 Yeah, that's right. You can. And they also think that Sandy Hook was false flag. I get that all the time.
@@ -830,7 +830,7 @@ Okay, the Obama administration, their narrative on Benghazi, right?
 Yes.
 
 [01:05:56] Caller 9 (Dutch):  
-Was - we all know that it was a lie, right? The right on the television on Sunday, and told a lie and sold us that narrative, and it's not true. So here's the thing: what right-minded thinking person on the planet is going to believe the narrative coming out of the administration right now? So we can't even trust the information coming from the national leadership. What we heard about Libya was...
+Was - we all know that it was a lie, right? Rice got on the television on Sunday, and told a lie and sold us that narrative, and it's not true. So here's the thing: what right-minded thinking person on the planet is going to believe the narrative coming out of the administration right now? So we can't even trust the information coming from the national leadership. What we heard about Libya wasn't true.
 
 [01:06:26] Art Bell:  
 Let's you and I go back to Benghazi for just a moment,
@@ -1505,10 +1505,10 @@ Yeah,
 I agree with you, 100%. You're not going to get any argument with me if somebody knows how to handle a gun, they've got a clean record. Let them carry a gun, and maybe they stop something like this. And now in San Bernardino, in California, probably nearly well, lots of cops, of course, we saw them all. But I mean, in terms of people in that area who might have had guns, almost zero.
 
 [01:54:28] Caller 12 (Dale):  
-Yeah. Yep. Yeah. There'll be weak spots, of course. And then I don't think we need the oil out of the Middle East anymore. I would try and gradually stop invading countries there and let the Russians run things. It's their backyard. Let's let them take a lead, and I'm sure Putin would jump at that if we went over. He has jumped
+Yeah. Yep. Yeah. There'll be weak spots, of course. And then I don't think we need the oil out of the Middle East anymore. I would try and gradually stop invading countries there and let the Russians run things. It's their backyard. Let's let them take a lead, and I'm sure Putin would jump at that if we went over there and asked him.
 
 [01:54:51] Art Bell:  
-At that. He has jumped at it, but he at the time he said, "Let the Russians go bomb the hell out of ISIS." Right?
+He has jumped at that. He has jumped at it, but he at the time he said, "Let the Russians go bomb the hell out of ISIS." Right?
 
 [01:55:00] Caller 12 (Dale):  
 Right.
@@ -1532,7 +1532,7 @@ All right. So now we've got Russia that has brought these horrid, hardly accurat
 All right.
 
 [01:55:44] Art Bell:  
-They got Hidjet Mach Five, and what happens if I don't know if they shoot down an American jet?
+They can hit you at Mach Five, and what happens if, I don't know, if they shoot down an American jet?
 
 [01:55:53] Caller 12 (Dale):  
 Then we say, "Say you're sorry," and we go on.
