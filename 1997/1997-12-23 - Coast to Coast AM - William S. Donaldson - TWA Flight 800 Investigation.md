@@ -161,10 +161,10 @@ Right.
 There's 17 degrees difference, and that airplane wasn't trying to cool a 90-degree fuselage with all that waste heat going up around the tank. So what I'm trying to tell you, TWA's tank at altitude was probably 25 degrees cooler than the test aircraft that barely made it into the flammable explosive zone.
 
 [00:23:52] Art Bell:  
-Gotcha. Okay, now let's go on to what you're saying is smoking gun,
+Gotcha.
 
-[00:23:56] William S. Donaldson:  
-And it is. It's a big one. When I got to the hearings, I went as a credentialed reporter for Accuracy in Media, and to classify the thing as a public hearing is really a misnomer. There were very few of the actual people off the street that were allowed into the place. Anyway, I get this mountain of paper. One of the most critical things on an air crash investigation, and particularly in civil aviation, where they have these flight data recorders, you have a voice recorder and you have a flight data recorder. They call them black boxes. They're really not black; they're orange, but-
+[00:23:53] William S. Donaldson:  
+Okay, now let's go on to what you're saying is smoking gun, and it is. It's a big one. When I got to the hearings, I went as a credentialed reporter for Accuracy in Media, and to classify the thing as a public hearing is really a misnomer. There were very few of the actual people off the street that were allowed into the place. Anyway, I get this mountain of paper. One of the most critical things on an air crash investigation, and particularly in civil aviation, where they have these flight data recorders, you have a voice recorder and you have a flight data recorder. They call them black boxes. They're really not black; they're orange, but-
 
 [00:24:32] Art Bell:  
 They're separate.

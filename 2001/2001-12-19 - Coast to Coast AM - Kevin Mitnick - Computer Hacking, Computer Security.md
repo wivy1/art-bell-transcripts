@@ -557,10 +557,10 @@ Did you ever consider breaking into NORAD?
 No, and I don't think it's possible because any type of government network, especially any type of computer systems that would control nuclear weapons, you would think that they would not be connected to any type of public network. At least I hope not. But no, I've never endeavored to break into any such systems. I just, it just seems like I've the myth of Kevin Mitnick and the reality of Kevin Mitnick has been so intertwined over the years, mostly at the hands of some irresponsible journalists, and it's created. There's a lot of stories about me that you know simply are not true.
 
 [00:50:18] Art Bell:  
-Yeah, but you know that's good and bad, right? In other words, in a sense, it adds to the myth and the legend, which is probably in a way a good thing in some ways, and then of course in others, I suppose.
+Yeah, but you know that's good and bad, right? In other words, in a sense, it adds to the myth and the legend, which is probably in a way a good thing in some ways, and then of course in others, I suppose not.
 
 [00:50:30] Kevin Mitnick:  
-Well, it's a bad thing, especially when you become a target of the federal government, and you know they use this myth, if you will, to you know treat you in an inappropriate manner. I recall a day in court when I was standing in front of a federal magistrate, and a prosecutor asked the magistrate to put a special condition on my phone usage when I was you know held in custody, and the reason for this restriction was the prosecutor claimed that I could merely whistle into a telephone and launch nuclear missiles. And of course, you know, I kind of looked at the prosecutor and I looked at the judge and I said the judge couldn't, you know, would never, you know, consider this to be true. And yet the judge, you know, found that I think the quote was when armed with a keyboard, I was a danger to the, you know, to national security or the world. And I ended up being held in a federal detention center for eight months. The solitary confinement.
+Well, it's a bad thing, especially when you become a target of the federal government, and you know they use this myth, if you will, to you know treat you in an inappropriate manner. I recall a day in court when I was standing in front of a federal magistrate, and a prosecutor asked the magistrate to put a special condition on my phone usage when I was you know held in custody, and the reason for this restriction was the prosecutor claimed that I could merely whistle into a telephone and launch nuclear missiles. And of course, you know, I kind of looked at the prosecutor and I looked at the judge and I said the judge couldn't, you know, would never, you know, consider this to be true. And yet the judge, you know, found that I think the quote was when armed with a keyboard, I was a danger to the, you know, to national security or the world. And I ended up being held in a federal detention center for eight months in solitary confinement.
 
 [00:51:33] Art Bell:  
 They didn't buy the part about the whistling.
@@ -1874,7 +1874,7 @@ Certainly. Over years, I did form friendships, but I don't associate with any of
 Not allowed to, huh?
 
 [02:15:08] Kevin Mitnick:  
-You're not allowed to associate. A standard condition of release is you can't associate with anyone that's been convicted of a felony. But the word "associate" is it's really difficult to define because again, there's cases where convicted felons are working with convicted felons. So are you calling that association, or are you calling it a work? You know,
+You're not allowed to associate. A standard condition of release is you can't associate with anyone that's been convicted of a felony. But the word "associate" is it's really difficult to define because again, there's cases where convicted felons are working with convicted felons. So are you calling that association, or are you calling it work, you know, working?
 
 [02:15:29] Art Bell:  
 Basically, if they want you, they'll they can get you.

@@ -3587,7 +3587,7 @@ And all of that. It's a shame-
 One of the things you could create would be a completely constructed nuclear bomb with weapons-grade plutonium in place. Think about that.
 
 [02:14:44] Caller 45 (Curtis):  
-I wouldn't have it. Wouldn't allow it. It would be negative, negative energy, negative meaning.
+I wouldn't have it. Wouldn't allow it. It would be negative, negative energy, negative meaning bad.
 
 [02:14:50] Art Bell:  
 Energy, sir, is just energy, and manipulation of molecules is simply that. It could be used for good or evil, like anything else.

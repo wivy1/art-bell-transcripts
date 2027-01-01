@@ -251,7 +251,7 @@ She stated that a sneeze or a cough, or maybe even talking rather loudly at time
 All right. Let's say it's as serious as this. Now, again, I'm going to come back to the question and press you on it, Lindsey. If you were going to try to stop this from a public health point of view, what do you do?
 
 [00:27:38] Lindsey Williams:  
-Well, I think you would do exactly what they did tonight. According to public television in Minneapolis, they have quarantined six million
+Well, I think you would do exactly what they did tonight. According to public television in Minneapolis, they have quarantined six million people.
 
 [00:27:45] Art Bell:  
 But, yeah, the quarantine, though, it's not a satisfactory thing for the quarantine to be continually expanding. That, that where they say there's a quarantine, if the disease doesn't stop there, then, then, you know, it's just like drawing a line in the sand and trying to stop an army of ants. It's not going to work.

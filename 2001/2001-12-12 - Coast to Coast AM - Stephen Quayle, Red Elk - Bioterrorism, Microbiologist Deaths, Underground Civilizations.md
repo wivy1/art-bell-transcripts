@@ -1274,16 +1274,28 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 My guest is Red Elk. We're talking about what's below our feet under the ground. My only experience as a talk show host with any previous under the ground thing. Well, there have been a couple actually, but the main one, of course, was Mel Waters, who told us about Mel's Hole. And in a moment, it's irresistible. I've gotta ask. One of the wildest stories that I've ever heard on this radio program includes that of Mel's Hole. Now, Mel's Hole was an interesting, a multi-part, multi-show story about a man who had a well in Washington, where Red Elk is, interestingly, and for years this well had been a depository for countless things, from refrigerators to dead cows to you name it. It just didn't matter whatever anybody had they didn't need or want anymore. They threw it down this well, and nobody ever heard a splash. They occasionally heard it hit the side of the well and continue going for as long as they could hear. So one day, Mel decided to lower fishing line into the well, and he put a weight on it and lowered fishing line thousands and thousands of feet into the well, and there was no bottom. Well, long story short, the military, it is said, was said by Mel, got hold of him and his unique hole in the ground, and bought him out, sent him off whizzing off to Australia. He's since returned, but whizzing off to Australia with money in his pocket, and they took over this hole in the ground for whatever reasons they had. That's a tragic shortening of a very interesting long story. But I tell it because I'm very interested in whether Red Elk heard the story, knows the story of Mel's Hole, knows what it is. What say you, sir?
 
 [01:23:26] Red Elk:  
-My brother, I've heard this story. I know the story. I've been there. You been the year '61. You been my father took me there.
+My brother, I've heard this story. I know the story. I've been there. In nineteen-
+
+[01:23:32] Art Bell:  
+You been-
+
+[01:23:32] Red Elk:  
+The year '61.
+
+[01:23:33] Art Bell:  
+You been-
+
+[01:23:34] Red Elk:  
+Yes, my father took me there.
 
 [01:23:35] Art Bell:  
 To Mel's Hole?
 
 [01:23:36] Red Elk:  
-To the hole. It wasn't called Mel's Hole. Whatever,
+To the hole. It wasn't called Mel's Hole.
 
 [01:23:38] Art Bell:  
-Just the hole.
+Whatever, just the hole.
 
 [01:23:40] Red Elk:  
 The hole, yes. The Chat Club from Seattle were right on top of it, and we spent some time digging down. Boy, I tell you, our military is so stupid. It makes me laugh. They have covered they've covered it. They had to have covered it with either metal or cement cap or some type, and put this huge pile of wood on it. And as a medicine man, I go into the woods a lot. I used to do a little logging in my life, and I spend many, many, many nights and days in the woods. And I know a logger's pile. When I see a logger's pile, this is no logger's pile. And I also know where flash floods come and deposit, you know, floating wood. Neither is this, and nor and at the same time, there's no reason for it too for the flash flood.
@@ -2519,10 +2531,10 @@ All right.
 Then, are you familiar then with Chief Looking Horse, Arvol Looking Horse of the Lakota?
 
 [02:29:48] Red Elk:  
-Yes,
+Yes, I'm familiar with him.
 
 [02:29:48] Caller 5:  
-Familiar with him?
+Carrier of the pipe.
 
 [02:29:49] Red Elk:  
 No, I've never met him.

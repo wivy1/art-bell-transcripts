@@ -1472,7 +1472,7 @@ Yes,
 No?
 
 [01:10:00] Stuart H. Rodman:  
-Yes, I think that's correct. They buy the power from a neighboring utility on the grid, or maybe from far away and have it.
+Yes, I think that's correct. They buy the power from a neighboring utility on the grid, or maybe from far away and have it delivered.
 
 [01:10:07] Art Bell:  
 So those would be the ones that might be in trouble if the sharing stopped.
@@ -1724,7 +1724,7 @@ That's a reference to the auspicious event I referred to at the beginning of our
 Uh huh.
 
 [01:22:58] Stuart H. Rodman:  
-They continued at the same time, though, under close reading, to say exactly the same things that I've been talking about, which I attribute to them. I'm not almost everything that I have said during the last 90 minutes or so comes directly from the pages of their own publications, and so you can see very easily that the concerns that I'm voicing sort of juxtaposed next to the idea that we have it under control seems to create a pretty clear disparity of views.
+They continued at the same time, though, under close reading, to say exactly the same things that I've been talking about, which I attribute to them. I'm not- Almost everything that I have said during the last 90 minutes or so comes directly from the pages of their own recent publications, and so you can see very easily that the concerns that I'm voicing sort of juxtaposed next to the idea that we have it under control seems to create a pretty clear disparity of views.
 
 [01:23:32] Art Bell:  
 Well, what you have told us is worrisome enough. Gary North, when he was on, went well beyond that, and he said, and I can summarize it very quickly, that if everything goes wrong as he imagines it might, a worst case scenario type deal, the power could go down, and for all practical purposes, not come back up again at all. Now he talks about lines of supply of fuel, and that sort of thing.
@@ -2288,7 +2288,7 @@ Now I want to talk to you a little bit about. A lot of people don't understand i
 Oh.
 
 [01:58:27] Caller 10:  
-And so here is another source. If we have extensive rains, we might not be able to even control the dams without going to a manual mode.
+And so here is another potential source. If we have extensive rains, we might not be able to even control the dams without going to a manual mode.
 
 [01:58:37] Art Bell:  
 Wow.

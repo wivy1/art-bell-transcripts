@@ -2999,7 +2999,7 @@ and we weren't going to back down, they wouldn't call our bluff because they kno
 Why don't you be a politician? You don't answer the question.
 
 [02:21:45] Caller 31:  
-Well, I do what? No, I wouldn't trade. I mean, the question is, I'd say, no, we're not going to call out these violations. You guys want to go to war? We got the military, but we got the power. You just come on and get it, because we'd have the respect. People would know that that's what goes with being the most powerful military and the most powerful economic country in the world. We can fight. We can back people down.
+Well, I do what? No, I wouldn't trade. I mean, the question is, I'd say, no, we're not- you cut out these violations. You guys want to go to war? We got the military might. We got the power. You just come on and get it, because we'd have the respect. People would know that that's what goes with being the most powerful military and the most powerful economic country in the world. We can fight. We can back people down.
 
 [02:22:09] Art Bell:  
 All right, Mr. President. So it is to war we go with the Chinese. And how many Americans, Mr. President, do you suppose are going to die for your principle, for your upholding the principle with regard to human rights? How many Americans are going to die, Mr. President? Well, you're not going to be in office very long. I'll tell you that.
@@ -3738,10 +3738,10 @@ But I think in the next 20 years, because I, the way we're going to go about thi
 I believe it's going to be the other way around, sir. You guys are going to be the ones that are going to be turned into the what you called pariahs.
 
 [02:47:55] Caller 38 (Charlie, Big C):  
-Obviously, you're sleeping, sir. Look at the numbers. Look at what's happening
+Obviously, you're sleeping, sir. Look at the numbers. Look at what's happening with the Brady Bill.
 
 [02:48:00] Caller 41:  
-The numbers.
+Look at the numbers?
 
 [02:48:01] Caller 38 (Charlie, Big C):  
 Look at what happened. Look at what happened with the ban on assault weapons. If I'd have said five years ago that we could get a ban on assault weapons, you'd have said I was crazy. And you know what? You'd have been right. But what's happening is as those numbers are slowly turning around, sir.

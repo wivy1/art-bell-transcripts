@@ -1063,10 +1063,10 @@ I don't believe so, and I don't think they probably could have seen it based on 
 All right, wildcard line. You're on the air with Dr. Hameroff. Hi.
 
 [02:16:53] Caller 14:  
-Yes. Hey, Art. Great program. PBS recently had a documentary on Einstein, and one of the pieces was on Mileva, which was his. I think her name was Mileva, his first wife, and they showed diaries and paper documentation that her name was on the original Draft of the what was his first theory, Stuart?
+Yes. Hey, Art. Great program. PBS recently had a documentary on Einstein, and one of the pieces was on Mileva, which was his. I think her name was Mileva, his first wife, and they showed diaries and paper documentation that her name was on the original Draft of the what was his first theory, Stuart? The special, the 1905-
 
-[02:17:18] Stuart Hameroff:  
-The special, the 1905. Special theory of relativity.
+[02:17:20] Stuart Hameroff:  
+Special theory of relativity?
 
 [02:17:22] Caller 14:  
 Yeah. Well. Well, yeah. But her name was on that, and in their diaries, it was her paper. Her name got taken off. So you know, nothing is what it seems to be. She was a physicist in her own right, and she very much seemed to have come up with those theories with him. But what I want to bring in terms of the main discussion is, Art. You know, a book such as Creative Visualization gives you an approach, and there are many others in terms of doing affirmations, where you actually do it in such a way where you refer it to the divine source or good ordered design or quantum leap, however you refer to, you know what some might call God, and that's a way where you don't have the unintended consequences. So I hope that you might consider getting back to that. But Stuart, I want you to I want to put on the table very briefly, and I'll listen over the air. I want to hear how you factor in déjà vu because that's such a bizarre feeling that you've lived through something, and how that factors into time. I want to hear if you've done any work around our health status and our consciousness, and also the new methods such as microwave and radio frequency, the patents of mind control and consciousness. And I appreciate your program, and I love you, Art, and I love you now, Stuart, and I listen over the air.

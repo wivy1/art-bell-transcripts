@@ -225,10 +225,10 @@ Yes, I saw one of the very early ones to be sure.
 Right.
 
 [00:31:11] Art Bell:  
-But since then there's just been nothing but a wave of all of that triangular stuff. In the meantime, these lights. What you're going to see tomorrow night, folks. I mean, Whitley, it is good, clear, unambiguous video, and it's shot at a high some high bit rate or something or another.
+But since then there's just been nothing but a wave of all of that triangular stuff. In the meantime, these lights. What you're going to see tomorrow night, folks. I mean, Whitley, it is good, clear, unambiguous video, and it's shot at a high some high bit rate or something or another. I don't know what the deal is.
 
-[00:31:29] Whitley Strieber:  
-I don't know what the deal is. It's a real good. He's used a very, very good video camera, so you'd be able to tell a lot about these lights, and you know they don't drop away like flares at all.
+[00:31:30] Whitley Strieber:  
+It's a real good. He's used a very, very good video camera, so you'd be able to tell a lot about these lights, and you know they don't drop away like flares at all.
 
 [00:31:40] Art Bell:  
 Oh no.
@@ -1501,7 +1501,7 @@ You can go on the website. There's the belief book. It says book site informatio
 Boy, you're not kidding.
 
 [02:53:24] Bruce Lipton:  
-Yeah, and we are on a destination. We are in fact leaving behind a reptilian society and acquiring a mammalian society, and that is the difference is, a reptilian society is run by dinosaurs, big corporations, with little awareness, and they think with a reptilian consciousness. So, like, reptilian people, they're there, not in reptile form. They're there in consciousness, meaning that they're doing things today without ever thinking about what this means to our planet tomorrow.
+Yeah, and we are on a destination. We are in fact leaving behind a reptilian society and acquiring a mammalian society, and that is the difference is, a reptilian society is run by dinosaurs, big corporations, with little awareness, and they think with a reptilian consciousness. So, like Icke's reptilian people, they're there, not in reptile form. They're there in consciousness, meaning that they're doing things today without ever thinking about what this means to our planet tomorrow.
 
 [02:53:57] Art Bell:  
 All right, and on that note, we've got to go. We're out of time.

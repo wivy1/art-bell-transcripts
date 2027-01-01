@@ -740,7 +740,7 @@ Oh no, we haven't. Well,
 Bush did a number on him.
 
 [01:07:02] Art Bell:  
-Look, if you want to weaken Saddam, you better talk about the 40,000 Republican Guard troops and the tanks and the armor and the artillery. You better talk about that, Doc, because you don't take out Saddam until you take out the Republican.
+Look, if you want to weaken Saddam, you better talk about the 40,000 Republican Guard troops and the tanks and the armor and the artillery. You better talk about that, Doc, because you don't take out Saddam until you take out the Republican Guard, sir.
 
 [01:07:17] Caller 4 (Doc Democrat):  
 Okay, my second point.
@@ -1622,10 +1622,10 @@ That's what I was saying. As far as possibly, that might be the means by which P
 That would require, of course, a Congress and the Senate, and a declaration of war.
 
 [02:03:56] Caller 15 (Dan):  
-Sure, if it was provoked by Hussein, though, I think don't you think that would be
+Sure, if it was provoked by Hussein, though, I think don't you think that would be easy for him to get?
 
 [02:04:02] Art Bell:  
-Well? Even even yeah, but look, when we had when when he invaded Kuwait and we went at him full tilt with a half million troops plus, even then we didn't declare war. So how are you going to get a declaration now? That seems unlikely.
+Well, even even yeah, but look, when we had when when he invaded Kuwait and we went at him full tilt with a half million troops plus, even then we didn't declare war. So how are you going to get a declaration now? That seems unlikely.
 
 [02:04:19] Caller 15 (Dan):  
 I guess you're right. I just thought I'd bring that point up.
@@ -2000,7 +2000,7 @@ Basically, the radar is the man's, is Saddam's eyesight. The aircraft is his nos
 I see. So all this was metaphoric.
 
 [02:18:25] Caller 19 (Doctor Independent):  
-This, yes, is prep work for if we're going to go after his guys up north. First of all, we're going to take out his radar and his aircraft.
+This, yes, is prep work for if we're going to go after his guys up north. First of all, we're going to take out his radar and his anti-aircraft equipment.
 
 [02:18:35] Art Bell:  
 All of-

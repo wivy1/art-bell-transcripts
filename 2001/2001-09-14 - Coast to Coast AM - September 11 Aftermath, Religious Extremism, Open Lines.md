@@ -2615,7 +2615,13 @@ And I believe that had the passengers on the third flight not received the infor
 Then would have gone the same way.
 
 [02:33:22] Caller 38 (Chris):  
-It would have gone the same way exactly. And I don't think we should denigrate the people on the first two flights as being cowards.
+It would have gone the same way exactly. And I don't think we should denigrate the people on the first two flights
+
+[02:33:28] Art Bell:  
+I don't.
+
+[02:33:28] Caller 38 (Chris):  
+as being cowards.
 
 [02:33:29] Art Bell:  
 Right.

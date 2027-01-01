@@ -442,6 +442,9 @@ I've some threats, but a lot of problems with any kind of communications that I 
 [00:29:12] Art Bell:  
 Maybe they think one of you has evidence that you have not yet talked about or turned over or made public.
 
+[00:29:18] Robert Raith:  
+That's quite possible.
+
 [00:29:18] Jonathan Reed:  
 Well, that is true. There is one piece of evidence that we haven't talked about tonight. I discovered at the scene in the woods a small metal object that I call the Link artifact.
 

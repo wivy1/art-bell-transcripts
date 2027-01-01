@@ -198,7 +198,7 @@ So I have heard. Hold on, right where you are, Jeffrey. It's going to be a long 
 Back to Jeffrey Nyquist. Jeffrey, you said 30 minutes. 30 minutes of confusion and radar confusion, and that's all they'd need. The mushroom clouds would be rising in 30 minutes because that is the rough travel time from there to here, right?
 
 [00:17:53] Jeffrey Nyquist:  
-Right, and of course, you know, William Lee, a former official with the Defense Intelligence wrote a book that came out last summer called The ABM Charade, and in that book he documents that Russia has 10,000 to 12,000 ABMs ringing the country with 18 battle management radars.
+Right, and of course, you know, William Lee, a former official with the Defense Intelligence Agency, wrote a book that came out last summer called The ABM Charade, and in that book he documents that Russia has 10,000 to 12,000 ABMs ringing the country with 18 battle management radars.
 
 [00:18:16] Art Bell:  
 I'm curious, what do we know about the probable effectiveness of their ABMs?
@@ -594,7 +594,7 @@ Well, there's this impeachment, which is of Yeltsin, which is coming up on April
 Yes, bad, bad timing for NATO to be hitting Yugoslavia.
 
 [00:45:17] Jeffrey Nyquist:  
-Right. When Yeltsin made a speech last week, earlier last week, saying that the Russians ought to cool it on their anti-Americanism and their war hysteria, Mr. Zyuganov, the head of the Communist Party in Russia, said, "Hey, Boris, you don't get it. You know, if you talk like this, we're just going to get rid of you on April 15th." And I'm not sure what the process is. It's not clear to me, but Yeltsin made a very tough speech on Friday, they're starting to say, "Okay, well, maybe we'll let Yeltsin stay, and we won't go after him on the 15th after all." So you see the kind of politics that's being played within Russia.
+Right. When Yeltsin made a speech last week, earlier last week, saying that the Russians ought to cool it on their anti-Americanism and their war hysteria, Mr. Zyuganov, the head of the Communist Party in Russia, said, "Hey, Boris, you don't get it. You know, if you talk like this, we're just going to get rid of you on April 15th." And I'm not sure what the process is. It's not clear to me, but since Yeltsin made a very tough speech on Friday, they're starting to say, "Okay, well, maybe we'll let Yeltsin stay, and we won't go after him on the 15th after all." So you see the kind of politics that's being played within Russia.
 
 [00:46:04] Art Bell:  
 What do you think really is happening? In other words, you could conclude that yes, Yeltsin has warded this off successfully, or that you could also conclude with the talk now of ground troops going into Yugoslavia that the communists are going to harden their position and maybe even try something drastic.
