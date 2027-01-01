@@ -1790,10 +1790,10 @@ Oh, absolutely. That's a horrible-
 And some of those emails are absolutely worrisome.
 
 [01:55:34] Charles Ostman:  
-Yes, I agree. Look, I, Art, I worked back in the mid '70s, back in Carter's time. I, right here at Lawrence Lab, we were trying to figure out then what to do with nuclear waste. We had, we didn't have an answer, by the way. I don't think.
+Yes, I agree. Look, I, Art, I worked back in the mid '70s, back in Carter's time. I, right here at Lawrence Lab, we were trying to figure out then what to do with nuclear waste. We had, we didn't have an answer, by the way.
 
 [01:55:47] Art Bell:  
-I think we still don't.
+I don't think - I think we still don't.
 
 [01:55:49] Charles Ostman:  
 I well, I agree with you, and I'm, you know, this is a very tricky thing to work with because in the pure ideological world, nuclear power is actually a good solution for anything. I fully understand. The problem is that a the plants are not that reliable, and b the waste is undisposable. So what do you do? I mean, that's a. I thoroughly agree, and I also got wind recently that there is some debate about some potential fake documents being produced in terms of Yucca Mountain.

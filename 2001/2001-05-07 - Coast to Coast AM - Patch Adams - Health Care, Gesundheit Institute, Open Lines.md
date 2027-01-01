@@ -1691,7 +1691,7 @@ Well, everyone would know me. All my patients would know me, but I am in the Mid
 Okay.
 
 [01:58:31] Caller 9:  
-And you know, I kind of, as I was listening to Patch Adams, I felt like he might have been a little bit too hard on some of the people in psychiatry, so that I annoyed.
+And you know, I kind of, as I was listening to Patch Adams, I felt like he might have been a little bit too hard on some of the people in psychiatry that I know are doing-
 
 [01:58:43] Art Bell:  
 He meant to be hard on them.

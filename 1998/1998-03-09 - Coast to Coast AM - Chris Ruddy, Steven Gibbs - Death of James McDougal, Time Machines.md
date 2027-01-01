@@ -536,7 +536,13 @@ Yeah, and they said that he clearly said he has to identify a reporter they hate
 I'm sure it's true.
 
 [00:31:38] Chris Ruddy:  
-What clearer sign? And Howard Kurtz of the Washington Post called me up and he said, "I never heard in all the time I've covered Washington, this White House or any White House actually name someone like a reporter being singled out." The White House for years have been encouraging the press to do stories on people they don't like, and I'm one of them. My publisher, the newspaper, the Western Journalism Center, and they turned over a congressional document, a 331-page document, the "Communication Stream of Conspiracy Commerce", and it was all about Vince Foster. They're very concerned about the Vince Foster case.
+What clearer sign? And Howard Kurtz of the Washington Post called me up and he said, "I never heard in all the time I've covered Washington, this White House or any White House-"
+
+[00:31:51] Art Bell:  
+Actually name someone like that.
+
+[00:31:52] Chris Ruddy:  
+"A reporter being singled out." The White House for years have been encouraging the press to do stories on people they don't like, and I'm one of them. My publisher, the newspaper, the Western Journalism Center, and they turned over a congressional document, a 331-page document, the "Communication Stream of Conspiracy Commerce", and it was all about Vince Foster. They're very concerned about the Vince Foster case.
 
 [00:32:27] Art Bell:  
 All right, listen, my friend, we're out of time. We're utterly out of time. So it's good to have you on the radio every now and then, so the rest of America knows that you are still breathing.
