@@ -585,7 +585,13 @@ Right. Okay, let's- I'll tell you as it gets louder. Then I can put the light on
 Flying. Put it on the ground every once in a while. This looks like an abrasion on the tree.
 
 [00:25:55] Rendlesham patrol recording:  
-Okay, we'll catch that one way back. It's going around. Hold on, hit it there. I got the interest right over here. It looks like an abrasion pointing into the center. It is. Landing area. It may be old though. There's sap marks or something on it. It's going back around. And... Yeah, this is an awkward thing to use, isn't it?
+Okay, we'll catch that on the way back. Let's go around. Hold on, hit it there. I got the interest right over here. It looks like an abrasion pointing into the center. It is. Landing area.
+
+[00:26:10] Charles Halt (recording):  
+It may be old though. There's sap marks or something on it. Let's go on back around.
+
+[00:26:20] Rendlesham patrol recording:  
+And... Yeah, this is an awkward thing to use, isn't it?
 
 [00:26:27] Monroe Nevels (recording):  
 ... See, I carry it on my ears, but this one broke.
@@ -678,7 +684,10 @@ Point two. So this tree is between point two and point three.
 ... and two other personnel requesting ... at your location.
 
 [00:28:19] Rendlesham patrol recording:  
-Tell them negative at this time. We'll tell them when they can come out here. We don't want them out here right now. The sample you're going to mark. This sample number one. Yes. Have them cut it off and include some of that sap and all. Is between indentation 2 and 3 on a pine tree about 5 feet away, about 3 1⁄2 feet off the ground. There's a round abrasion on the tree about 3 1⁄2, 4 inches in diameter. It looks like it might be old, but strange as a crystalline pine sap has come out that fast.
+Tell them negative at this time. We'll tell them when they can come out here. We don't want them out here right now. The sample you're going to mark. This sample number one. Yes. Have them cut it off and include some of that sap and all. Is between indentation 2 and 3 on a pine tree about 5 feet away, about 3 1⁄2 feet off the ground.
+
+[00:28:43] Charles Halt (recording):  
+There's a round abrasion on the tree about 3 1⁄2, 4 inches in diameter. It looks like it might be old, but strange as a crystalline pine sap has come out that fast.
 
 [00:28:59] Charles Halt (recording):  
 There's other trees here that are damaged in a similar fashion.
@@ -789,7 +798,10 @@ Why don't you do the pod spots?
 This is strange. Here, someone want to look at the spots in the ground? Oops. Watch you don't step-
 
 [00:31:23] Rendlesham patrol recording:  
-Don't walk all over the place, sir. Here's the line, step. Okay, let's step back and not walk all over. Come back here, let me put a beam on them. You got to be back ten or fifteen feet. See it? Okay, fine. Okay, lights off. He took this long to document. What do you think about the spot?
+Don't walk all over the place, sir. Here's the line, step. Okay, let's step back and not walk all over. Come back here, somebody put a beam on them. You got to be back ten or fifteen feet. See it? Okay, fine. Okay, lights off. He took this long to document.
+
+[00:31:45] Charles Halt (recording):  
+What do you think about the spot?
 
 [00:31:47] Rendlesham patrol recording:  
 Yeah. I see the first spot.
@@ -828,7 +840,19 @@ Try the center.
 The center spot. Well, it really isn't the center. It's slightly off center. It's right there.
 
 [00:33:05] Rendlesham patrol recording:  
-Okay. I'm going to get your reading on it right there. Okay. Tell me when you're ready. Okay, light's on. This is the center spot we're looking at now. We're almost to center. Slight increase there. This is slightly off center toward the one-two side. It's some type of an abrasion or something in the ground where the pine needles are all pushed back, and we get a high radiact or high reading about deflection of two to three, maybe four, depending on the point of it. Yes. You said there's a positive aftereffect? Yes, there is definitely. That's on the center spot. There is an aftereffect. What does that mean? Means when the lights are turned off, once we are focused in and allow time for the eyes to adjust, we are getting an indication of a heat source coming out of that center spot, as which will show up on the.
+Okay. I'm going to get your reading on it right there. Okay. Tell me when you're ready. Okay, light's on. This is the center spot we're looking at now. We're almost to center. Slight increase there. This is slightly off center toward the one-two side. It's some type of an abrasion or something in the ground where the pine needles are all pushed back, and we get a high radiact or high reading about deflection of two to three, maybe four, depending on the point of it. Yes.
+
+[00:33:41] Charles Halt (recording):  
+You said there's a positive aftereffect?
+
+[00:33:42] Bruce Englund (recording):  
+Yes, there is definitely. That's on the center spot. There is an aftereffect.
+
+[00:33:48] Monroe Nevels (recording):  
+What does that mean?
+
+[00:33:49] Bruce Englund (recording):  
+Means when the lights are turned off, once we are focused in and allow time for the eyes to adjust, we are getting an indication of a heat source coming out of that center spot, as which will show up on the-
 
 [00:34:02] Charles Halt (recording):  
 Heat or some form of energy. It's hardly heat at this stage of the game.
