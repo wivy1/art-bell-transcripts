@@ -1373,7 +1373,13 @@ Fascinating. Marie in San Francisco. You're on with George. Hi,
 Hello, George and Art. Question: I heard the year 40s, and I also heard Lake Mead. In 1943, I lived in a government facility between Lake Mead and the highway, close to BMI Basic Magnesium Incorporated, and my uncle was a guard there. I have his little books where he logged people in, and he also saw a crash, and he came home. And the next day, we moved. We went over the. Actually, it was at night. We went over the dam. We went into the desert. We went javelina hunting in the middle of nowhere, and we didn't surface again until around Christmas.
 
 [02:34:38] Art Bell:  
-All right, ma'am. We're so short. Hold on, hold on. We're so short on time here. The program is ending. But if you have anything in writing that is really important, do you?
+All right, ma'am. We're so short.
+
+[02:34:39] Caller 22 (Marie):  
+And I just thought it was an auto crash.
+
+[02:34:41] Art Bell:  
+Hold on, hold on. We're so short on time here. The program is ending. But if you have anything in writing that is really important, do you?
 
 [02:34:53] Caller 22 (Marie):  
 Yes.

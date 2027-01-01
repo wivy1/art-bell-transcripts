@@ -855,7 +855,7 @@ Okay, well, just before you go on, you wrote. I also want to point out the study
 That's correct.
 
 [01:07:07] Art Bell:  
-Okay, so some I still have in my possession to this day. You say, including a copy of the script from the episode that I was in with him.
+Okay, so "some I still have in my possession to this day," you say, including a copy of the script from the episode that I was in with him?
 
 [01:07:15] Caller 2 (Todd):  
 Dark Skies. Yeah.

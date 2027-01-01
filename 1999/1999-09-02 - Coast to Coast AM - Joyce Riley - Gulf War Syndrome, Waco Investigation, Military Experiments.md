@@ -77,7 +77,7 @@ Yes.
 Yeah.
 
 [00:26:16] Art Bell:  
-My wife called me outside prior to the show, and she said, "God, look at that! It was changing colors." And when I first looked at it, I said, "Aircraft! That's got to be an aircraft!" You know, with typical flashing lights.
+My wife called me outside prior to the show, and she said, "God, look at that!" It was changing colors. And when I first looked at it, I said, "Aircraft! That's got to be an aircraft!" You know, with typical flashing lights.
 
 [00:26:29] Caller 1:  
 Yeah, that's what I thought. Yeah.

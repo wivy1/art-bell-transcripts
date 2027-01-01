@@ -318,10 +318,16 @@ I saw it. I saw it because I called my husband, and this was about 3:30 in the m
 So you didn't like shout, honey, honey, a megastructure, come quick.
 
 [00:24:07] Caller 4 (Julie):  
-No, I didn't know how to describe it. I didn't know how to describe it, and it and I closed my eyes really tight and opened them again, and I'm just to make sure that I wasn't just.
+No, I didn't know how to describe it. I didn't know how to describe it, and it and I closed my eyes really tight and opened them again, and I'm just to make sure that I wasn't just-
 
 [00:24:18] Art Bell:  
-All right, hold on. We've done. We've got a break. We've got a break. Hold on.
+All right, hold on. We've done-
+
+[00:24:20] Caller 4 (Julie):  
+losing it.
+
+[00:24:21] Art Bell:  
+We've got a break. We've got a break. Hold on.
 
 [00:24:23] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. The Obama administration has rejected Canadian energy giant TransCanada's application to build the Keystone XL pipeline. The decision caps a seven-year saga that became one of the biggest environmental flashpoints of Barack Obama's presidency. The president explained in a White House press briefing Friday: "This morning, Secretary Kerry informed me that after extensive public outreach and consultation with other cabinet agencies, the State Department has decided that the Keystone XL pipeline would not serve the national interest of the United States. Let me briefly comment on some of the reasons why the State Department has rejected this pipeline. First, the pipeline would not make a meaningful long-term contribution to our economy. Second, the pipeline would not lower gas prices for American consumers. And third, shipping dirtier crude oil into our country would not increase America's energy security." Russia has called to halt all flights to and from Egypt pending new security protocols. A spokesman for Russia told press on Friday that the suspension will not wait until the results of the probe into Saturday's plane crash is complete. He says it will last as long as it takes Egyptian authorities to put a proper level of security into place. The spokesman also says that Russia's decision to suspend all Egyptian flights does not mean that Russia now views terrorism as a main theory behind the Metrojet plane crash. This will also affect tens of thousands of Russian tourists in Egypt. Meanwhile, Britain is only being allowed eight flights at a time to return British travelers. The airline Monarch sent five empty planes from Britain to the Red Sea resort, but said that only two would return on Friday. Two more were on the ground in Sharm El Sheikh, and the fifth was diverted to Cyprus. A Metrojet flight carrying mostly Russian tourists crashed over the Sinai Peninsula on October 1st, killing all 224 on board. Fossils of a tiny marine creature unearthed in Namibia suggest that the first animals to have complex skeletons might have existed about 550 million years ago. This find is the first to suggest that the earliest complex animals on Earth, which may be related to many of today's animal species, lived millions of years earlier than was previously thought. The study suggests that complex animals existed before a period known as the Cambrian explosion, during which most major animal groups evolved. Until now, the oldest evidence of complex animals, which succeeded more primitive creatures that often resembled sponges or coral, came from the Cambrian period, which began around 541 million years ago. Scientists had long suspected that complex animals had existed before then, but until now, they had no evidence. This has been Amy Martin for Dark Matter Network News.

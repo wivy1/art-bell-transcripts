@@ -1013,7 +1013,7 @@ Well, the see, I always we'll go back to the data that Ian Stevenson at Universi
 Yes,
 
 [01:34:03] Russell Targ:  
-And he has documented this very well, where a little child will wind up with knowledge of another language or calling for his wife in an earlier life.
+And he has documented this very well, where a little child will wind up with knowledge of another language or calling for his wife in an earlier life, or his sweetheart.
 
 [01:34:13] Art Bell:  
 No question about it. I'm not sure, though, that that exactly answers a question about consciousness. In other words, it could be, gosh, it could be a million things. It could be genetics. It could be genetic memory. It could be cellular memory, cellular transference memory from the mother to the child, and it could be a lot of things. I'm not sure that documents that the consciousness we're talking about, the individual awareness of the mass consciousness, if you will, survives death. What do you think?

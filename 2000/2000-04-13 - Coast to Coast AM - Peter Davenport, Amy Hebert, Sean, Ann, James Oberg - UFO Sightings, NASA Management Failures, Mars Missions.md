@@ -545,10 +545,10 @@ I wouldn't say a great deal of background, but yeah, I've got a wide and multipl
 Not a professor yet?
 
 [00:27:04] Sean:  
-No, no, not quite. Working on it.
+No, no, not quite there.
 
 [00:27:05] Art Bell:  
-All right. Anyway, so you at least you're grounded in the sciences and you should know what you're looking at.
+Working on it. All right. Anyway, so you at least you're grounded in the sciences and you should know what you're looking at.
 
 [00:27:13] Sean:  
 Yeah.

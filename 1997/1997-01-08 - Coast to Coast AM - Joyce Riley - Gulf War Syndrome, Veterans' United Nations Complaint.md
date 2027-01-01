@@ -1606,7 +1606,7 @@ You know, in your soul. To think that the United States government would turn th
 [02:09:24] Art Bell:  
 There was a day, sir, when I thought too it could not be true that the people that worked in our military, particularly with regard to those who were in the military service, they would be, if anything, extremely protective of them.
 
-By the way, this just in from Steve Art. what? There is a new Hale-Bopp photo now on the Vatican Observatory's image server, and he gives the address here. He says it does not show Hail Mary, but it is a nice picture of Hale-Bopp. Of course, the Vatican has absolutely no interest in this comet, do they? Really? This is from the Arizona Observatory. No kidding, Steve. I'll have to go take a look. First-time caller line, you're on the air. Hi.
+By the way, this just in from Steve: "Art, guess what? There is a new Hale-Bopp photo now on the Vatican Observatory's image server," and he gives the address here. He says it does not show Hail Mary, but it is a nice picture of Hale-Bopp. Of course, the Vatican has absolutely no interest in this comet, do they? Really? This is from the Arizona Observatory. No kidding, Steve. I'll have to go take a look. First-time caller line, you're on the air. Hi.
 
 [02:10:23] Caller 21 (Joe):  
 Oh. Hello.
