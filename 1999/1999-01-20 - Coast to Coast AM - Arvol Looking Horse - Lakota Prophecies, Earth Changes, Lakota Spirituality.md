@@ -409,7 +409,7 @@ That means we could not do ceremonies. Our ceremonies are outlawed, and we could
 Now I don't understand because the whole idea of reservations, good or bad, probably bad, was that your nation would be able to do, have autonomy, and do what it wanted to do within that reservation, within that area. I don't want to have the argument now about whether reservations were good or bad, but wasn't that the whole idea?
 
 [00:50:11] Arvol Looking Horse:  
-No, reservations are the first. There were concentration camps. At first, and they were outlawed not to have like at Wounded Knee. You know, they it was like the Ghost Dance, and the fear was there to that they were practicing ceremonies, and it was outlawed from that time on. So we could not hold ceremonies, and or like the kids were sent to boarding schools. So that whole time, from 1890 to 1990, that's what we were talking about.
+No, reservations are the first- they were concentration camps at first. And they were outlawed not to have like at Wounded Knee. You know, they it was like the Ghost Dance, and the fear was there to that they were practicing ceremonies, and it was outlawed from that time on. So we could not hold ceremonies, and or like the kids were sent to boarding schools. So that whole time, from 1890 to 1990, that's what we were talking about.
 
 [00:51:05] Art Bell:  
 Isn't that interesting? Because the white man in America believes that he fought a war to have independence for religious freedom, and then came across this nation and took away your religious freedom-the very thing we fought for.
