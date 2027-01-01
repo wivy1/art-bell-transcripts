@@ -1486,7 +1486,13 @@ It was founded by the military, so we got basically government factories here.
 Well, what do you think they will do with this tank?
 
 [01:32:44] Caller 18:  
-I really don't know. The people that I know in National Guard keep saying something about troop mobilization and that more information being pumped out about that. I don't understand exactly what they're saying.
+I really don't know. The people that I know in National Guard keep saying something about troop mobilization and that more information being pumped out about that.
+
+[01:32:57] Art Bell:  
+Mm-hmm.
+
+[01:32:57] Caller 18:  
+I don't understand exactly what they're saying.
 
 [01:32:59] Art Bell:  
 Well, I don't either. When and if you do, be sure and give us a call. I couldn't quite discern there whether he meant the police. I thought he meant the police got the tank. I'm a faithful viewer of Hill Street Blues, and I remember one episode where they got a tank too. Captain Furillo was not wild about it. That's a funny episode. Wild Card Line, you're on the air. Hello.
@@ -3125,7 +3131,13 @@ Well, this is what I'm saying, and yeah, or burned-
 Maybe even burned at the stake.
 
 [02:29:34] Caller 42:  
-If we could come back to Earth three or four, five thousand years from now, and find out that everything that we've believed up to this point was still absurd, because if it's true that God did, or God Robert A. Heinlein, were disintegrate himself and just spread himself all over the universe, quite simply, we could be, like I said, the actual creation of a very lonely devil.
+If we could come back to Earth three or four, five thousand years from now, and find out that everything that we've believed up to this point was still absurd, because if it's true that God did, to use our god Robert A. Heinlein's word, discorporate himself
+
+[02:29:49] Art Bell:  
+Mm-hmm.
+
+[02:29:50] Caller 42:  
+and just spread himself all over the universe, quite simply, we could be, like I said, the actual creation of a very lonely devil.
 
 [02:30:00] Art Bell:  
 Well, actually, in my view, if you could go ahead in time, you'd probably also be burned at the stake, because by then you would be challenging all the revisionist history that had taken place, and you would be virtually a heretic. So go forward or backward with present knowledge, and they'd burn you or shoot you or whatever the modern form of liquidation with prejudice would be. Wildcard line, you're on the air. Hi.
@@ -4071,10 +4083,10 @@ Yes, I understand that, and I understand your frustration and the listener's fru
 Well, he talks about believing that, as a matter of fact, he said it - that why we were told that we would be slammed with disinformation. He said that. Now, if he is aware that this is disinformation designed to discredit him, I cannot imagine a scenario where either publicly or privately he would not pursue clearing his name. Can you?
 
 [03:05:39] Caller 52 (Diana):  
-Well, like I say, I don't know. I'm not walking in his shoes. All I know is that I've met the man and talked with him, and I believe that he is a very high principled man. And if he is protecting somebody or not coming forth for a reason, he has his reasons, and I'm sure that they are good reasons, and I can't imagine what they could be either. And I understand why people are coming forth and saying this and that about him.
+Well, like I say, I don't know. I'm not walking in his shoes. All I know is that I've met the man and talked with him, and I believe that he is a very high principled man. And if he is protecting somebody or not coming forth for a reason, he has his reasons, and I'm sure that they are good reasons, and I can't imagine what they could be either. And I understand why people are coming forth and saying this and that about him that's nega-
 
 [03:06:07] Art Bell:  
-That's right. And look, the reason that I appeared so tough on him the other night was because I knew damn well the impression that was going to be left by his answers, and that's why I pressed as hard as I did. And I was right about that. I mean, if you listen to the phone calls and what's being said, that's exactly the impression that was left. And I'm not saying those people are wrong, having gathered that impression based on what they heard.
+Right. And look, the reason that I appeared so tough on him the other night was because I knew damn well the impression that was going to be left by his answers, and that's why I pressed as hard as I did. And I was right about that. I mean, if you listen to the phone calls and what's being said, that's exactly the impression that was left. And I'm not saying those people are wrong, having gathered that impression based on what they heard.
 
 [03:06:34] Caller 52 (Diana):  
 No, I understand that too, and I can understand that they are not aware the remote viewing does in fact work. I took the classes; it does work. That's all I can say. And him protecting this astronomer has nothing to do with remote viewing working. And that's what's really frustrating for me because it's being all put in one big ball of wax.

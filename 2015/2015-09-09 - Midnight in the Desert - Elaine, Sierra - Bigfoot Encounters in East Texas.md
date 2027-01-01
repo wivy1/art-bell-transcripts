@@ -1248,6 +1248,9 @@ No, you know, it's just like comparing any animal to a human. There's a distinct
 [01:27:32] Art Bell:  
 That must sound great.
 
+[01:27:33] Elaine:  
+Yeah. And he has claws.
+
 [01:27:34] Caller 6:  
 Yeah, I tell you, Art, this sounds a lot like the dog man that I spoke to Linda about.
 

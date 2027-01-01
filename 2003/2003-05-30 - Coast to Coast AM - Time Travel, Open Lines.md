@@ -448,7 +448,10 @@ Oh yes, yes.
 [00:34:46] Caller 3 (Dave):  
 Okay. There was a report on television. Some meteorologists did a study with dust storms in the Middle East being carried into the stratosphere and staying there until it precipitated.
 
-[00:35:02] Caller 3 (Dave):  
+[00:35:02] Art Bell:  
+Mm-hmm.
+
+[00:35:03] Caller 3 (Dave):  
 Now, when the bacterium that was brought to the stratosphere would drop down through the precipitation, then that bacteria would be accountable for disease.
 
 [00:35:18] Caller 3 (Dave):  
@@ -768,15 +771,48 @@ Yes, but I didn't quite understand him. So I was in my able in my ability to und
 Very standard, most to your surprise.
 
 [00:47:41] Caller 6 (Nunnehi):  
-I knew that my path was to walk out into the front yard. I got to the end of the driveway. We have chain link front fence. I live in Sacramento, California, and I put my hand on the chain link fence post, and I saw lines of people, and these were all the people who had ever lived. Lived, yes, everybody who has ever lived.
+I knew that my path was to walk out into the front yard.
+
+[00:47:46] Art Bell:  
+Hmm.
+
+[00:47:47] Caller 6 (Nunnehi):  
+I got to the end of the driveway. We have chain link front fence. I live in Sacramento, California.
+
+[00:47:55] Art Bell:  
+Mm-hmm.
+
+[00:47:56] Caller 6 (Nunnehi):  
+And I put my hand on the chain link fence post.
+
+[00:48:00] Art Bell:  
+Mm-hmm.
+
+[00:48:00] Caller 6 (Nunnehi):  
+And I saw lines of people, and these were all the people who had ever-
+
+[00:48:05] Art Bell:  
+Lived.
+
+[00:48:05] Caller 6 (Nunnehi):  
+Lived, yes, everybody who has ever lived.
 
 [00:48:09] Art Bell:  
 Did they seem happy?
 
 [00:48:12] Caller 6 (Nunnehi):  
-They did not seem happy or sad, either way.
+They did not seem happy or sad.
+
+[00:48:13] Art Bell:  
+They did- They didn't seem-
 
 [00:48:14] Caller 6 (Nunnehi):  
+Either way.
+
+[00:48:15] Art Bell:  
+Huh.
+
+[00:48:16] Caller 6 (Nunnehi):  
 And at the time, see, I was not; I hadn't yet been enlightened. At the end, I would start to understand. I thought they were just ghosts, so my attitude was very rude and disrespectful because I thought it was all very boring. I didn't realize what was taking place was real, and it was in the future. And I, when I, when you die,
 
 [00:48:42] Art Bell:  
@@ -1139,7 +1175,7 @@ Yes, I've been practicing Wicca for probably over five years now.
 Aha, Wicca.
 
 [01:07:56] Caller 10 (Kimberly):  
-Yes. The
+Yes. But-
 
 [01:07:57] Art Bell:  
 The white witchcraft, right?
@@ -1628,10 +1664,22 @@ It's moving right along, sir. Yes.
 And I think I would propose that we're all time travelers as we move along on the Earth.
 
 [01:35:07] Art Bell:  
-Well, in the broadest sense, we are. Yes. Yes, but I'm talking very specifically about the ability to actually traverse time forward or no?
+Well, in the broadest sense, we are. Yes.
+
+[01:35:08] Caller 16 (Ed):  
+Yes.
+
+[01:35:08] Art Bell:  
+Yes, but I'm talking very specifically about the ability to actually traverse time forward or-
 
 [01:35:16] Caller 16 (Ed):  
-I'm thinking. I'm thinking forward, maybe. As we, as humans on the Earth, move on the Earth, at times we're moving in opposition to all these natural movements in the universe. And I think there's a universal time, and as we move on the Earth in opposition to this natural movement, I think we get out of sync with time, and we have all experienced déjà vu. And I believe at some point we get to a point where we've moved enough in opposition that we're out of sync with that universal time, and therefore we experience déjà vu, and so we don't get all out of whack. At some point, we have to come back, and so we experience déjà vu, and we're back into whack with universal time. So I think we're all time travelers at one point or another.
+No, I'm thinking-
+
+[01:35:17] Art Bell:  
+Past.
+
+[01:35:17] Caller 16 (Ed):  
+I'm thinking forward, maybe. As we, as humans on the Earth, move on the Earth, at times we're moving in opposition to all these natural movements in the universe. And I think there's a universal time, and as we move on the Earth in opposition to this natural movement, I think we get out of sync with time, and we have all experienced déjà vu. And I believe at some point we get to a point where we've moved enough in opposition that we're out of sync with that universal time, and therefore we experience déjà vu, and so we don't get all out of whack. At some point, we have to come back, and so we experience déjà vu, and we're back into whack with universal time. So I think we're all time travelers at one point or another.
 
 [01:36:15] Art Bell:  
 All right. Well, I don't know if I agree with that. Déjà vu is just the sense that you have been somewhere or done something previously, right? And that's winding a pretty intricate theory around that feeling, which could come from anything. It could be very meaningful or not meaningful at all. It could be just our little neurons firing in a specific way, and you go, you know, like, wow, I've been in this room, or something. It could be simply a sort of a little misfire of a couple of neurons, or it could be something very profound. I don't, I don't know. But that's jumping to quite an elaborate theory regarding the déjà vu experience. West of the Rockies, you're on the air. Hello.
@@ -1781,16 +1829,16 @@ Our- the whole concept of a maker, the whole concept, or perhaps even the search
 It's fundamental research, fundamental research, basic research in science, and of course that gives insight, insight into the world, and insight into all of creation. That's really what they're up to. There's nothing hidden,
 
 [01:41:42] Art Bell:  
-No,
+No, huh?
 
 [01:41:43] Caller 17 (Joe):  
-I believe, and there's nothing that is. Oh,
+I believe, and there's nothing that is-
 
 [01:41:44] Art Bell:  
-I'm curious then. You know, have you ever heard of the catacombs?
+Oh, I'm curious then. You know, have you ever heard of the catacombs?
 
 [01:41:49] Caller 17 (Joe):  
-See, I've worked side by side.
+See, I've worked side by side with-
 
 [01:41:50] Art Bell:  
 Have you heard of the catacombs?
@@ -3106,6 +3154,9 @@ Any theories? Do you have any theories about it at all? Anything? Any thoughts a
 [02:36:47] Caller 26 (Kathleen):  
 I think somehow it is a time shift in some way, and of course, since the movies Matrix have come out, it kind of makes you wonder. But I just have to wonder if it's not a time shift of some sort, and every now and then I will also dream about something occurring a day or two before it actually occurs.
 
+[02:37:09] Art Bell:  
+Uh-huh.
+
 [02:37:09] Caller 26 (Kathleen):  
 So I think that somehow you know maybe we have perception of time.
 
@@ -3233,7 +3284,13 @@ Oh yes.
 He stumbled around and didn't give you an answer, and you said, "Is it conscious awareness?" And he stumbled around.
 
 [02:41:23] Art Bell:  
-Self-awareness. Self-awareness. Self-awareness. Yeah.
+Self-aware- Self-awareness.
+
+[02:41:24] Caller 28 (Jay):  
+Self-awareness, yeah.
+
+[02:41:25] Art Bell:  
+Yeah. Mm-hmm.
 
 [02:41:26] Caller 28 (Jay):  
 And I can give you the answer, I think, tonight.

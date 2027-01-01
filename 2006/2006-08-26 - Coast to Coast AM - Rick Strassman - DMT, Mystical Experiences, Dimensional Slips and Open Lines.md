@@ -1242,7 +1242,13 @@ No, no, no, no, no, no. I mean, it helped me understand why I don't have any chi
 That could be -
 
 [01:47:50] Caller 20 (Laura):  
-Because there was a deep, I don't know, loss somewhere in me from not being a mother.
+Because there was a deep -
+
+[01:47:53] Art Bell:  
+I see.
+
+[01:47:53] Caller 20 (Laura):  
+I don't know, loss somewhere in me from not being a mother.
 
 [01:47:57] Art Bell:  
 Right.
@@ -1284,13 +1290,19 @@ I'm just calling to relate an experience that I had with you. I'm 26 now, and wh
 You mean you could discern things that were going to happen?
 
 [01:50:21] Caller 21 (Kyle):  
-Yeah. For example, on one experience, I was in a great big shopping center, a big urban shopping mall, and walking through the mall under the influence of LSD, I could tell what people were going to before they would act on it. I could tell you.
+Yeah. For example, on one experience, I was in a great big shopping center, a big urban shopping mall, and walking through the mall under the influence of LSD, I could tell what people were going to before they would act on it. I could tell what they were going to do.
 
 [01:50:39] Art Bell:  
 You broke up a little there. You could tell what people were going to what?
 
 [01:50:42] Caller 21 (Kyle):  
-I could tell what people were thinking and what people were going to do. I could just look at people and tell that they were going to say, for example, stop and look at a certain article of clothing, or that a man and a woman that were walking along in the corridor were going to get into a fight or an argument or something of that nature.
+I could tell what people were thinking and what people were going to do.
+
+[01:50:46] Art Bell:  
+Uh-huh.
+
+[01:50:46] Caller 21 (Kyle):  
+I could just look at people and tell that they were going to say, for example, stop and look at a certain article of clothing, or that a man and a woman that were walking along in the corridor were going to get into a fight or an argument or something of that nature.
 
 [01:51:02] Art Bell:  
 Really?
@@ -1382,10 +1394,10 @@ I had a couple comments. First of all, on non-drug-related altered states of con
 You're talking about deprivation tanks, right?
 
 [02:02:38] Caller 24 (Joe):  
-Not just that. He - his later work with Echelon, not Echelon. The - sorry about that. The West Coast Big Sur people was in meditation. Was in getting your mind to break out of the loops that we are all programmed into daily, and how to achieve these altered states without utilizing drugs. And there are -
+Not just that. He - his later work with Echelon, not Echelon. The - sorry about that. The West Coast Big Sur people was in meditation. Was in getting your mind to break out of the loops that we are all programmed into daily, and how to achieve these altered states without utilizing drugs. And he's been there.
 
 [02:03:07] Art Bell:  
-There are a large number of ways to do it without utilizing drugs. I just have been making the point that they are a legitimate area of inquiry.
+There are - there are a large number of ways to do it without utilizing drugs. I just have been making the point that they are a legitimate area of inquiry.
 
 [02:03:15] Caller 24 (Joe):  
 Certainly are, and I would also personally I've experienced twice what's called a Zen state of satori, which is not traveling to another dimension or anything, but certainly an altered state of consciousness.
@@ -1460,7 +1472,7 @@ Good. Good. My name is Jason. I'm calling from Oakville, Ontario, and I got a qu
 Sure.
 
 [02:10:16] Caller 26 (Jason):  
-My quick question was like, David Icke. I haven't been listening to you much, and I was just wondering what your thoughts were on him. But before you tell me that, if so, like a couple of months ago, I did some mushrooms and I was outdoors and I had closed my eyes and I didn't think I had done so many and I had done them before, but this was the first time that I'd seen it.
+My quick question was like, David Icke. I haven't been listening to you much, and I was just wondering what your thoughts were on him. But before you tell me that, if so, like a couple of months ago, I did some mushrooms and I was outdoors and I had closed my eyes and I didn't think I had done so many and I had done them before, but this was the first time that I'd closed my -
 
 [02:10:38] Art Bell:  
 It wasn't a full dinner plate, was it?
@@ -1508,7 +1520,7 @@ And then he said, you know, that we were gonna - He had to prepare, you know, le
 Well, you must have been in some kind of altered state because whether your daughter was there or not, I mean, you've got to agree it would be unusual to agree to simply go with somebody in the middle of the night.
 
 [02:15:21] Caller 27 (Susan):  
-Oh no, he was very charismatic. I'll tell you what - if he came, I haven't seen him since. But if he came back tonight,
+Oh no, he was very charismatic. I'll tell you what - if he came, I haven't seen him since. But if he came back tonight, I'm gone.
 
 [02:15:27] Art Bell:  
 You'd go along tonight, huh?

@@ -117,7 +117,7 @@ The public.
 If we could force them into a disclosure, you mean?
 
 [00:21:23] Caller 2 (Tim):  
-Yeah, well, get.
+Yeah, well, get forced into-
 
 [00:21:24] Art Bell:  
 Hey, listen, buddy, we're at a break point. Can you hold on?
@@ -150,7 +150,19 @@ Some type of disclosure -
 Yes.
 
 [00:26:45] Caller 2 (Tim):  
-From the commercialization of space flight. You got like SpaceShipOne and the Space Island Group who have got plans to go up in the next few years. They've got to record the same things that've been recorded on the STS missions and ask questions.
+From the commercialization of space flight.
+
+[00:26:48] Art Bell:  
+Mm.
+
+[00:26:48] Caller 2 (Tim):  
+You got like SpaceShipOne and the Space Island Group who have got plans to go up in the next few years.
+
+[00:26:53] Art Bell:  
+Mm-hmm.
+
+[00:26:54] Caller 2 (Tim):  
+They've got to record the same things that've been recorded on the STS missions and ask questions.
 
 [00:26:59] Art Bell:  
 Well, yes. If those things are really going on, then we could expect, I would think, the truth from such a private mission. However, I don't know that you know. I mean, we're going to see things perhaps flitting about in orbit or just outside the orbit of the U.S. or the U.S. the world. But still, that's not the same as going to the moon or going elsewhere. I would like someth- a private - wouldn't you love to have a private spaceship go to the moon?
@@ -2070,7 +2082,7 @@ It's been certainly a lot of fun having you here tonight. These are really the b
 They're what keep physicists up at night, screaming.
 
 [02:36:16] Art Bell:  
-You mentioned somebody wrote a book called The End of Science. I guess that would be a point where what? Where we have learned literally everything there is to learn?
+Mm-hmm. You mentioned somebody wrote a book called The End of Science. I guess that would be a point where what? Where we have learned literally everything there is to learn?
 
 [02:36:29] Charles Seife:  
 Not so much that as there might be points which we can't probe. For example, string theory posits that atom that the fundamental particles, electrons, neutrinos, quarks, are all vibrating strings in 10 or 11 dimensions.

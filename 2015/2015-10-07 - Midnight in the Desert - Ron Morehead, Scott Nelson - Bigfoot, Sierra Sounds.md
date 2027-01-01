@@ -184,16 +184,16 @@ Could you? Would that give you the key you need, or the mass you need to deciphe
 It would help. Yes, we would hope that eventually we would be able to decipher. But our greatest hope would be to actually eventually sit down and have a conversation, because that's really the only way to truly verify the meaning of what we would call words, sentences, etc. Is to sit down with the speaker and to verify the meanings of each and every morpheme.
 
 [00:21:25] Art Bell:  
-All right. So
+All right.
 
-[00:21:26] Scott Nelson:  
-Yeah, we're way ahead of ourselves there.
+[00:21:25] Scott Nelson:  
+So, yeah, we're way ahead of ourselves there.
 
 [00:21:28] Art Bell:  
-I would assume eventually.
+I would assume you-
 
 [00:21:29] Scott Nelson:  
-Yes, you would have to. You would have.
+Eventually, yes, you would have to. You would have.
 
 [00:21:31] Art Bell:  
 You would need to, for example, observe a Bigfoot. Even if you didn't have a conversation with him, you would observe him doing something, and there would be a sound attached to that something, and you would slowly begin to put meanings together, or what?
@@ -1227,11 +1227,14 @@ I would assume that it was something like that. It's, I would assume it's someth
 [01:30:04] Art Bell:  
 Maybe location. All right.
 
-[01:30:06] Scott Nelson:  
+[01:30:19] Art Bell:  
+Huh.
+
+[01:30:20] Scott Nelson:  
 Almost sounds like sonar blips.
 
 [01:30:21] Art Bell:  
-It almost does, huh?
+It almost does, huh? That's-
 
 [01:30:23] Ron Morehead:  
 So it could have been trying to draw us out to the rocks, just to see what we're going to do. Because Bill and I, and my friend who was there with me, we just ridden in with our horses and started getting dark when all this started happening. And
@@ -1858,10 +1861,16 @@ I've been hearing a lot about hybrids lately. So
 I am a Christian. I believe in God, and I believe that we are made in the image of God. So we have unique abilities too, which we have not learned how to access totally. But these things they're made in the image of something else, and they have all the things that they have a lot of attributes.
 
 [02:10:28] Art Bell:  
-Right? Can they disappear?
+All right.
 
-[02:10:30] Ron Morehead:  
-I've interviewed people, Art, that have said these things have disappeared right from their eyes for a long time. I just threw those accounts out.
+[02:10:29] Ron Morehead:  
+Can they disappear? I've interviewed people, Art, that have said these things have disappeared right from their eyes.
+
+[02:10:33] Art Bell:  
+I know. I know.
+
+[02:10:34] Ron Morehead:  
+For a long time I just threw those accounts out.
 
 [02:10:36] Art Bell:  
 And you've never seen that?

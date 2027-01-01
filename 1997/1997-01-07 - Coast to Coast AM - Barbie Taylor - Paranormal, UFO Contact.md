@@ -461,7 +461,13 @@ Well, what do you remember of the other side, other than the truck?
 Crossing? You can be any age you want to be on the other side.
 
 [00:51:55] Art Bell:  
-I'm asking you, sir, what you remember.
+I'm asking you, sir, what-
+
+[00:51:56] Caller 1:  
+Yeah.
+
+[00:51:57] Art Bell:  
+you remember.
 
 [00:51:58] Caller 1:  
 Well, I remember I went through like a tunnel and there's all different colors all around me, all kinds of flashing type colored lights like
@@ -1703,7 +1709,7 @@ This is Stu in Fort Lauderdale.
 Yes, sir.
 
 [02:08:45] Caller 18 (Stu):  
-Did you have a facsimile about an article about you in the paper? Do you happen to get that, Mr. Chan?
+Sent you a fax yesterday about an article about you in the paper. Did you happen to get that, any chance?
 
 [02:08:50] Art Bell:  
 I think I did.
@@ -1743,6 +1749,9 @@ One other thing. What's a good power? You know, because I'm looking to get a tel
 
 [02:09:22] Art Bell:  
 Well, I'm not the good guy to ask.
+
+[02:09:24] Caller 18 (Stu):  
+You're not.
 
 [02:09:24] Art Bell:  
 I mean, I just got my first one. The one I haven't even used yet. I tell you what I did get for it.
@@ -3229,7 +3238,13 @@ Yes.
 Oh my God. Hey, I got to get on the level with you. I don't believe you're a gullible person, are you?
 
 [03:14:46] Art Bell:  
-Well, I don't know. I don't know what you mean by gullibility. Do I believe things that I sometimes cannot prove or touch? Is that what you're asking, or what do you? Then what do you mean?
+Well, I don't know. I don't know what you mean by gullibility. Do I believe things that I sometimes cannot prove or touch? Is that what you're asking, or what do you-
+
+[03:14:55] Caller 43 (Bob):  
+No, no, no, no, no. Not that.
+
+[03:14:57] Art Bell:  
+Then what do you mean?
 
 [03:14:58] Caller 43 (Bob):  
 Well, I listen to your tapes. Somebody handed me the tapes on Major Ed Dames.

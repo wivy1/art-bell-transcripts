@@ -173,7 +173,7 @@ Well, the bottom line is that when we wrote Superstorm, and then for me The Quic
 Well, well, yeah. Well, like for example, last week it was discovered that Mount Kilimanjaro is going to have a snowless peak.
 
 [00:17:56] Art Bell:  
-I saw -
+I saw the pictures. Yeah.
 
 [00:17:56] Whitley Strieber:  
 This year for the first time in 11,000 years. It had been predicted by scientists, but for 15 years from now, not this year.
@@ -197,7 +197,13 @@ Methane.
 Methane, and when the there's methane stored, so called frozen methane under the ocean, and is if the water gets too warm, that methane will rise, and nobody's really sure where the trigger point is there. But there are places in this world that are so extraordinarily endangered by this. If the methane should become gaseous, it's on a shelf off the coast of Norway in the North Sea. It will create a tsunami that will sweep across all of the eastern half of England, all of it.
 
 [00:19:42] Art Bell:  
-Can I stop you and ask you a question? I remember a couple of specials I saw, Whitley, about lakes that apparently stored methane gas, and then for some reason, I think it was volcanically related somehow or another, suddenly released the gas.
+Can I stop you and ask you a question? I remember a couple of specials I saw, Whitley, about lakes that apparently stored methane gas, and then for some reason, I think it was volcanically related somehow or another,
+
+[00:19:57] Whitley Strieber:  
+They were heated.
+
+[00:19:58] Art Bell:  
+suddenly released the gas.
 
 [00:20:00] Whitley Strieber:  
 There's a lake in Africa.
@@ -1132,10 +1138,10 @@ Yeah. Fear is their drug, human fear, and so the word terror, which I think was 
 And what do we have today? A war on what?
 
 [01:42:02] John Lash:  
-We have a war on terror that may be greatly an error.
+We have a war on terror that may be greatly in error.
 
 [01:42:07] Art Bell:  
-God, that was good, John. Okay, you want to take off with that one? A war on terror that may be greatly an error.
+God, that was good, John. Okay, you want to take off with that one? A war on terror that may be greatly in error.
 
 [01:42:20] John Lash:  
 Well, I'm going to take a little stretch here for a minute, just see if this extrapolation, you know, is valid for you. One of the things that we have observed. I'm just going to talk about something that we observe in our world today, okay?
@@ -1210,7 +1216,7 @@ Well -
 Because they can't succeed.
 
 [01:46:40] Art Bell:  
-But they're driven to be able to do it.
+But they're driven to keep trying.
 
 [01:46:41] John Lash:  
 But they're driven to do it anyway. For me, you know, one of the things that was most enlightening when I, after I made the Archon alien connection, and then I started to read a lot of Jacques Vallée, and at one point I think it's in Messengers of Deception, Jacques Vallée says, "The way to a man's belief is through absurdity," and that really struck me as a very revealing comment because, from what I can make out of the alien behavior, alien Archon behavior, it's really quite absurd, and I think that -
@@ -1492,10 +1498,10 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Indeed, so Bob in Nipomo in a moment in his fast blast definitely demonstrates the delusional influence the Archons are obviously having your dog, and now the example I spoke of from Bob in Nipomo. Bob says, "Oh, now, now I get it, Art. You put down Christianity because you want to convert people to Winka. That's W-I-N-K-A. Your wife's religion and your own question mark, and you attack your listeners like with me. You wanted me to date a woman, a Wicca, whose daughter looked just like her." You see, we have obvious archon influence there.
 
 [02:14:18] John Lash:  
-There's some archon interference is always with us.
+There's some archon interference is always with us. Yes.
 
 [02:14:23] Art Bell:  
-Yes. It says here that resistance to, and I thought this was interesting. ET slash archon intrusion was considered by Gnostics to depend on humanity's connection to the wisdom of Goddess Sophia or the Earth. Right.
+It says here that resistance to, and I thought this was interesting. ET slash archon intrusion was considered by Gnostics to depend on humanity's connection to the wisdom of Goddess Sophia or the Earth. Right.
 
 [02:14:38] John Lash:  
 That's right. That's exactly true. Yeah, they felt that as long as we have a biological, a real physical connection with the Earth, and as long as we are co-evolving with nature, that the archons have very little chance of intruding on us. You know, it's only when we allow ourselves to become dissociated from our bodies, that we become very, very vulnerable to intrusion.
@@ -1549,7 +1555,13 @@ Milwaukee.
 Right. It states in the Book of Enoch that there were watchers that came to Earth to overlook the human species, which God had put on Earth. The reason He put them on Earth because in the eon before this Earth, before he shook it, the great Catabo, that there was a war in heaven with the angels when Satan drew a third of the beings of God away, and there was a great war, and God, being a loving God, they were drawn away from Him, the shining Nagash, which had fallen because of pride. He was one of the covering cherubim of the Ark of the Mercy Seat of God. He was made the most beautiful, the shine. What happened was he drew them away, a third of the angels away, and rather than God wiping out a third of his created souls, what he did, he shook the earth, wiped out the beasts that were on the earth, because in our physical form we could not compete with dinosaurs or whatever, and he made us flesh and blood, and it grieved him that he had to make him flesh, us flesh and blood, and put us on earth. Then, what happened was that on the sixth day he made all the other races. On the seventh day he rested. On the seventh day he made. I will make a hod them, the Adam, and the Adam will be. We. I shall make them in our likeness.
 
 [02:18:47] Art Bell:  
-Okay, caller. The good angels. Slow up. Hold up. So you're saying this third that was cast down are probably the archons, is what you're saying, right?
+Okay, caller.
+
+[02:18:48] Caller 1 (Francis):  
+Of the good angels.
+
+[02:18:49] Art Bell:  
+Slow up. Hold up. So you're saying this third that was cast down are probably the archons, is what you're saying, right?
 
 [02:18:56] Caller 1 (Francis):  
 No, the minions. These are the cherubim. The minions. They're not. They're not souls like you and I are. They're lower beings, but they are the beings of the fallen angels. Which, if you remember,

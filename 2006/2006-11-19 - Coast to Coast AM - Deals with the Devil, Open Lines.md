@@ -514,7 +514,7 @@ Well, Chase, I guess they could, and I'm even suggesting it's one hell of a good
 Yes. Oh, yeah. I'm on them every day.
 
 [01:05:56] Art Bell:  
-Yeah, they're falling apart, and they're really cool California freeways that used to be so smooth and wonderful and new are now rutted, pitted, affected by the sun, just in terrible shape. And the same goes for our telecommunications; it's just not what it once was.
+Yeah, they're falling apart, and the really cool California freeways that used to be so smooth and wonderful and new are now rutted, pitted, affected by the sun, just in terrible shape. And the same goes for our telecommunications; it's just not what it once was.
 
 [01:06:21] Caller 11 (Chase):  
 But yeah, I mean, I think that if they would just start hiring people to fix all that stuff up, I just think that would help out our economy tremendously.
@@ -1601,7 +1601,13 @@ All right. All right. Hold on, Ray. Talking about people sold their soul, and th
 Alrighty then, back to Ray in South Dakota. Ray, you're back on the air again. You again. You almost sold your soul. How close did you get?
 
 [01:59:22] Caller 19 (Ray):  
-Well, what I did was, I just, as a joke, I told like a buddy of mine. I said, you know, I think I'm going to sell my soul to the devil. I basically really believe in God and the Creator and stuff. And it was, you know, what have you ever done for me? And then my friend, who's agnostic, you know, said, I'm right behind you, buddy. You go first. Okay. So you know, I sat there thinking about it for weeks until I realized that this was serious damn business. Excuse me.
+Well, what I did was, I just, as a joke, I told like a buddy of mine. I said, you know, I think I'm going to sell my soul to the devil. I basically really believe in God and the Creator and stuff. And it was, you know, what have you ever done for me? And then my friend, who's agnostic, you know, said, I'm right behind you, buddy. You go first. Okay.
+
+[01:59:49] Art Bell:  
+Mm-hmm.
+
+[01:59:49] Caller 19 (Ray):  
+So you know, I sat there thinking about it for weeks until I realized that this was serious damn business. Excuse me.
 
 [01:59:57] Art Bell:  
 Oh yeah.
@@ -2246,10 +2252,10 @@ I want a better life. I want a place to live. I want some money in the bank. I d
 Is this just now occurring to you, or have you been thinking about this for a long time?
 
 [02:27:00] Caller 24 (Vincent):  
-Have been thinking about it. I've been pondering it, and you know, it's
+I have been thinking about it. I've been pondering it, and you know, it's- it's something.
 
 [02:27:06] Art Bell:  
-It's not like buying a used car, Vince. I mean, you don't want to make a quick decision on something like this.
+Not like buying a used car, Vince. I mean, you don't want to make a quick decision on something like this.
 
 [02:27:11] Caller 24 (Vincent):  
 No, I understand that. I have been thinking about it for quite a while.

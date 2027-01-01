@@ -594,13 +594,13 @@ Oh, actually, that they're not admitting to that.
 Oh, I see.
 
 [01:10:03] Caller 7 (Storm):  
-You see, if you -
+You see, if you blame the volcano,
 
 [01:10:04] Art Bell:  
 So this is your theory?
 
 [01:10:06] Caller 7 (Storm):  
-You have a danger of hurting the tourist trade because then it would be a greater possibility of one happening again soon. Since we have the most active volcano on the planet,
+right, you have a danger of hurting the tourist trade because then it would be a greater possibility of one happening again soon. Since we have the most active volcano on the planet,
 
 [01:10:17] Art Bell:  
 Ah, people listen. People tend to forget about these things pretty quickly after they happen. For example, last night's earthquake here again. We're on the 19th floor, so you know you really feel it. These buildings are designed to sway and be earthquake resistant. I almost said earthquake proof, but nothing is that. So earthquake resistant would be the appropriate way to put it, I suppose. Let's go here and say hi to Chris in Los Angeles. Hello,
@@ -1001,12 +1001,12 @@ Oh no!
 And by the way, my, if you haven't been in a fist fight with a lesbian, let me tell you, they'll take you to task.
 
 [01:28:38] Art Bell:  
-I'm sure. I'm sure that if she could have a shot at you right now, she. How about that, Robin?
+I'm sure. I'm sure that if she could have a shot at you right now, she'd - How about that, Robin?
 
 [01:28:44] Caller 12 (Robin):  
-I'm kind of a -
+Well, I'm kind of a - sort of a mouse.
 
-[01:28:44] Art Bell:  
+[01:28:45] J.C.:  
 What drove you away from men?
 
 [01:28:47] Caller 12 (Robin):  

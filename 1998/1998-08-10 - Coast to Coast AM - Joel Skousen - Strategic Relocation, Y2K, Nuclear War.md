@@ -551,7 +551,7 @@ Yes.
 You don't share in totality Gary North's views on Y2K. I'm curious. Does Gary North share your view with respect to the one-world government and what's going on in Russia?
 
 [00:49:13] Joel Skousen:  
-Well, he used to more than he does now. Gary has a particular theology, Christian Reconstruction, which basically is looking for a way for any conspiracy new order to be taken down, and he believes that Y2K is going to do this so that the kingdom of God can be reestablished on Earth, and peace and prosperity can be reestablished before the second coming. That's kind of an oversimplification.
+Well, he used to more than he does now. Gary has a particular theology, Christian Reconstruction, which basically is looking for a way for any conspiracy New World Order to be taken down, and he believes that Y2K is going to do this so that the kingdom of God can be reestablished on Earth, and peace and prosperity can be reestablished before the second coming. That's kind of an oversimplification.
 
 [00:49:39] Art Bell:  
 Well, okay, but why wouldn't he embrace your scenario if that is the way he feels
@@ -797,7 +797,7 @@ You bet.
 Thank you. There's the first unsolicited call. That much I- whether I agree or disagree with you with respect to the new world order part of all this and President Clinton being part of it. And I'm just I'm not. I don't want to. I guess the American patriot left within side of me doesn't want to believe that any American president, any American president, would intentionally, in the name of some greater new world order, let ultimately 40% of the American people die. I think that's crazy, and I hope to hell it's wrong.
 
 [01:04:37] Joel Skousen:  
-Look what they did at Pearl Harbor. Look what they did at the end of World War II. How many millions did they let die over a new world order? Look what they did in China over a new world order. Look what they will do to Taiwan. You know, you've got to look at the evidence, Art.
+Look what they did at Pearl Harbor. Look what they did at the end of World War II. How many millions did they let die over a new world order? Look what they did in China over a new world order. Look what they will do to Taiwan someday. You know, you've got to look at the evidence, Art.
 
 [01:04:52] Art Bell:  
 Somewhere inside my heart, I guess there's some, there's just a place that doesn't want to allow me to believe this. Maybe that's really naive.
@@ -1544,7 +1544,7 @@ What do you think can be done about that?
 Yeah, I don't. That's a good question. What can be done? Listen, Keith has already done it, folks. So you know, I started out this evening thinking you were a right-wing alarmist, kind of crazy, Joel, and I'm ending the evening, sadly agreeing because the proof is in front of my eyes now. Look, folks, you go to my website right now. You go to my website without fail. Just click on Clinton Issues New Guidelines on U.S. Nuclear Weapons Doctrine, and print it out, and read the appropriate remarks by Bell, and pass it around, and be sure everybody knows about it. So, so Joel, you finally scared the hell out of me here.
 
 [01:50:30] Joel Skousen:  
-Well, I wish a lot of people could get scared because frankly, I'm really worried that we're falling asleep, and it doesn't help to have a Republican Congress controlled by a person who really
+Well, I wish a lot of people could get scared because frankly, I'm really worried, Art, that we're falling asleep, and it doesn't help to have a Republican minist- or Congress controlled by a person who really
 
 [01:50:43] Art Bell:  
 Is a plant.
@@ -1706,7 +1706,7 @@ And I just wanted to ask you a question. As a Canadian, we have a different sens
 Well, when you say that you have a different sense of patriotism in Canada, define what you mean.
 
 [02:04:18] Caller 13 (Stacey):  
-I love my country to death, and I would die for my country, and I would fight for my country. But I'm not ready to impose my country's beliefs on to the point where I'm ready to kill someone just because, you know, like in a Star Trek episode, their face is black on the wrong side. You know, I'm ready to share the world with other people, and I think more people should view themselves as Earthlings,
+I love my country to death, and I would die for my country, and I would fight for my country. But I'm not ready to impose my country's beliefs on another to the point where I'm ready to kill someone just because, you know, like in a Star Trek episode, their face is black on the wrong side. You know, I'm ready to share the world with other people, and I think more people should view themselves as Earthlings,
 
 [02:04:46] Art Bell:  
 World citizens.

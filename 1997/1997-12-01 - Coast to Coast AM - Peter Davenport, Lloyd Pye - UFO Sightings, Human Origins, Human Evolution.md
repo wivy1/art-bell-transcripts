@@ -842,13 +842,31 @@ Right.
 You're saying there's a third explanation.
 
 [01:05:52] Lloyd Pye:  
-I believe that there is a third fundamental explanation for all of it. Now, as far as what we're talking about now, the beginnings of life, that I don't have an answer for, frankly. I do not have that worked out. All I know is that what we're currently taught, and when-
+I believe that there is a third fundamental explanation for all of it. Now, as far as what we're talking about now, the beginnings of life, that I don't have an answer for, frankly. I do not have that worked out. All I know is that what we're currently taught, and the name of the book-
 
 [01:06:09] Art Bell:  
-When you say, well, okay, I'm sorry. When you say everything we know is wrong. When you say the beginnings of life, right? Do you mean human life, all life,
+When you say the- Well, okay, I'm sorry. When you say-
 
-[01:06:17] Lloyd Pye:  
-All life, all life? Human life we can talk about later. We were now we're talking about all life. When you look at all life, here is the history of life on Earth. At around 4 billion years ago, quite unexpectedly, at a time when the Earth was still very plasmic and was fundamentally nothing but a ball of lava, it had just begun to coalesce out of the primordial cloud.
+[01:06:10] Lloyd Pye:  
+Name of the book is Everything We Know Is Wrong.
+
+[01:06:12] Art Bell:  
+Yeah. When you say the beginnings of life-
+
+[01:06:14] Lloyd Pye:  
+Right.
+
+[01:06:15] Art Bell:  
+Do you mean human life?
+
+[01:06:16] Lloyd Pye:  
+All life.
+
+[01:06:17] Art Bell:  
+All life.
+
+[01:06:18] Lloyd Pye:  
+All life. Human life we can talk about later. We were now we're talking about all life. When you look at all life, here is the history of life on Earth. At around 4 billion years ago, quite unexpectedly, at a time when the Earth was still very plasmic and was fundamentally nothing but a ball of lava, it had just begun to coalesce out of the primordial cloud.
 
 [01:06:40] Art Bell:  
 Right.
@@ -1453,14 +1471,20 @@ Okay, that's okay. Well, basically, what he says is that there are five classifi
 [02:21:51] Art Bell:  
 Okay, you're talking about Dr. Michio Kaku and his theory regarding Type Zero, One, Two, and Three civilizations, correct?
 
-[02:22:02] Caller 9 (Cherry):  
-Uh-huh.
+[02:22:00] Caller 9 (Cherry):  
+Right. Uh-huh.
 
-[02:22:02] Art Bell:  
-Okay. Okay. And we are a zero,
+[02:22:01] Art Bell:  
+Okay.
+
+[02:22:02] Caller 9 (Cherry):  
+Okay.
+
+[02:22:03] Art Bell:  
+And we are a zero, yes.
 
 [02:22:05] Caller 9 (Cherry):  
-Yes. Okay, which made me feel kind of bad being a human being. My question is this: It's more of a spiritual nature. Do you? Is there anything after this life? Based on the little bit of the show that I did here, and I'm a first-time caller.
+Okay, which made me feel kind of bad being a human being. My question is this: It's more of a spiritual nature. Do you- Is there anything after this life? Based on the little bit of the show that I did hear, and I'm a first-time caller.
 
 [02:22:20] Art Bell:  
 All right. Well, that's the ultimate question. All right. What do you conclude, Lloyd, or do you stay away from it entirely?
@@ -1706,10 +1730,22 @@ So, all right. Here's one other for you that I want to ask. All right. Scientist
 Yes, it's programmed to do that. Right? That that it was built into us to worship them, and it's not impossible. Again, with the genetic engineering that they did, and what the gentleman said about our brains, the 10% and the 90%. I refer him again to the feats of idiot savants, and I think that speaks for itself. And as far as the 150,000 years versus the 250,000 years, it depends on which sample, in which test you've done? There've been a lot of tests done since. There've been a lot. They're being tests done now on male Y chromosomes, and they're coming up a little shorter than the original test did. It doesn't matter. Somewhere in there, we were genetically created, and we're a very young species.
 
 [02:39:14] Art Bell:  
-Lloyd, and younger than an idiot savant. How do we know that they're using all of their brains? Is it not equally possible they're simply using?
+Lloyd-
 
-[02:39:23] Lloyd Pye:  
-Oh no, no, no. They're not at all. Don't. I. I thought I made it clear. And let me reiterate. They're only using a narrow finger of ability. They, in other words, they have. If you imagine the partition is just a screen, there's a little tear, like a hole in it, where they can reach in and do these phenomenal things in math, in music, whatever.
+[02:39:15] Lloyd Pye:  
+And younger than, you know-
+
+[02:39:15] Art Bell:  
+An idiot savant.
+
+[02:39:18] Lloyd Pye:  
+Yes.
+
+[02:39:18] Art Bell:  
+How do we know that they're using all of their brains? Is it not equally possible they're simply using-
+
+[02:39:22] Lloyd Pye:  
+Oh no, no, no. They're not. They're not at all. Don't- I thought I made it clear. And let me reiterate. They're only using a narrow finger of ability. They, in other words, they have. If you imagine the partition is just a screen, there's a little tear, like a hole in it, where they can reach in and do these phenomenal things in math, in music, whatever.
 
 [02:39:43] Art Bell:  
 But they're not accessing the whole 90%?

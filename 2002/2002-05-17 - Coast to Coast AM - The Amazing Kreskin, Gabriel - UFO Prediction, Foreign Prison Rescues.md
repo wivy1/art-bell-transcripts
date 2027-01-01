@@ -281,7 +281,7 @@ The airlines are in great trouble today.
 Yes, I know.
 
 [00:16:48] The Amazing Kreskin:  
-Flights are filled because there's not as many flights. And folks listening in, I don't care what anybody says. This is the safest time to fly. You can't go on a plane with a pair of tweezers. I'm sick and tired of news broadcasts sensationalizing the exceptions. There's always exceptions in life. This is a wonderful. I will tell you, and I said this on CNN New Year's Day, why four airlines will go out of business, and already two have. And this well, American was brought in by TWA, and a Canadian company's already gone. Sadly enough, it's not going to be the vacationers. It's going to be the businessman who flies from Newark to Pittsburgh every day and flies home. He cannot every day go through the two hour security before the flight and the two hour coming home every day. So, like the replacement of the saddle with the car, the replacement of airlines will be video conferencing in offices. It's very sad because this is one of the great industries of our history, airline industry. But this is going to be the price.
+Flights are filled because there's not as many flights. And folks listening in, I don't care what anybody says. This is the safest time to fly. You can't go on a plane with a pair of tweezers. I'm sick and tired of news broadcasts sensationalizing the exceptions. There's always exceptions in life. This is a wonderful. I will tell you, and I said this on CNN New Year's Day, why four airlines will go out of business, and already two have. And this well, American was bought- brought in by TWA, and a Canadian company's already gone. Sadly enough, it's not going to be the vacationers. It's going to be the businessman who flies from Newark to Pittsburgh every day and flies home. He cannot every day go through the two hour security before the flight and the two hour coming home every day. So, like the replacement of the saddle with the car, the replacement of airlines will be video conferencing in offices. It's very sad because this is one of the great industries of our history, airline industry. But this is going to be the price.
 
 [00:17:45] Art Bell:  
 Yeah, I feel sorry for the airlines, Kreskin, and I feel sorry for the post office too.
@@ -1184,7 +1184,19 @@ Okay, stay right there, Gabriel. That's his. The name he's using is Gabriel. He 
 One thing's for sure: there are people out there who do what Gabriel does, or says he does. There's no question about that. There are people who do this. They, you know, they go into foreign countries and they get people out for a price, very big, big price, actually. Whether or not Gabriel is one of these people is for you to decide as you listen to him. This is very interesting stuff, and particularly appropriate, I must say, for a Friday night, Saturday morning, we'll be right back.
 
 [01:07:57] Art Bell:  
-Okay, once again, here's Gabriel. Now I understand, Gabriel, there are people who do the things that you're claiming that you do. I understand there are these people, and they're for real, and they're usually real quiet about what they do. Now, obviously, a lot of people's BS meter is going tick tick tick tick, and they're not. Why should we believe that you are one of these people?
+Okay, once again, here's Gabriel. Now I understand, Gabriel, there are people who do the things that you're claiming that you do. I understand there are these people, and they're for real,
+
+[01:08:10] Gabriel:  
+Mm-hmm.
+
+[01:08:10] Art Bell:  
+and they're usually real quiet about what they do. Now,
+
+[01:08:13] Gabriel:  
+Very, very.
+
+[01:08:13] Art Bell:  
+obviously, a lot of people's BS meter is going tick tick tick tick, and they're not. Why should we believe that you are one of these people?
 
 [01:08:22] Gabriel:  
 Actually, it's not for those people to believe. It's for the people that actually have the issue that I would be able to help them with. For the other people, that's of no consequence to me. I can keep on doing what I'm doing.
@@ -1622,7 +1634,7 @@ Yeah, sure. Well, I mean, you know, basically, as long as you're serving their p
 And I try my best to do that.
 
 [01:21:40] Art Bell:  
-But I mean, that really does bring us back to what just happened to you. You got tossed in, got shanked.
+But I mean, that really does bring us back to what just happened to you. You got tossed in jail, you got shanked.
 
 [01:21:47] Gabriel:  
 Yeah, I got stabbed pretty good. I got they. That was just that was the third attempt. What they do is when they send you in there, they give you a blanket and they give you a toothbrush and things like that. And they make the tooth they make knives or shanks out of toothbrushes.
@@ -3536,7 +3548,7 @@ Good morning.
 How are you, sir?
 
 [02:40:48] Caller 6:  
-Well, I'm pretty good for an old man. I've been living with distrust of our government in some ways. 58 years of my life. I'm one of those that know that there are extraterrestrials. I've seen flying saucers back in '47, and I'm recently in my investigations. I'm finding that there's a complete underground portion of our government, not even elected, and I don't know how to get the word out to people. I've got a monthly internet show that I started about six weeks ago, pertaining to what I know. I'm one of two people still alive here at Pendleton, Oregon, that's seen flying saucers in '47. I put a book out last year, which doesn't seem to be taking locally. So I got frustrated and went worldwide on the internet. I'm totally blind, and I'm 67 years old, and I'm very angry with the cover-up.
+Well, I'm pretty good for an old man. I've been living with distrust of our government in some ways. 58 years of my life. I'm one of those that know that there are extraterrestrials. I've seen flying saucers back in '47, and I'm recently in my investigations. I'm finding that there's a complete underground portion of our government, not even elected, and I don't know how to get the word out to people. I've got a month- or weekly internet show that I started about six weeks ago, pertaining to what I know. I'm one of two people still alive here at Pendleton, Oregon, that's seen flying saucers in '47. I put a book out last year, which doesn't seem to be taking locally. So I got frustrated and went worldwide on the internet. I'm totally blind, and I'm 67 years old, and I'm very angry with the cover-up.
 
 [02:41:40] Art Bell:  
 So, so really, your question involves the entire underground government.

@@ -163,10 +163,16 @@ Sure.
 And I couldn't see her, but I knew I was close, and I just ran over this little ridge and kind of jumped down through the underbrush, and all of a sudden I saw her engaged with what looked to me at the time like a small size dimension figure, very dark, almost black, and it was the size of a child. It was mostly the size of a child, but what I was seeing-
 
 [00:24:20] Art Bell:  
-God, my memory is awful-and you know, I don't remember this from the first story. You're saying you saw a dimensional, a small, small being, not fully. When you say dimensional, does that mean not solid? As
+God, my memory is awful-and you know, I don't remember this from the first story. You're saying you saw a dimensional, a small-
+
+[00:24:30] Jonathan Reed:  
+Small being. That was-
+
+[00:24:31] Art Bell:  
+Not fully. When you say dimensional, does that mean not solid? As in-
 
 [00:24:35] Jonathan Reed:  
-No, no, it was solid. It was solid, but the darkness of the area, and it and at the moment I saw it, it was shaking. It was vibrating like a paint shaker, so you could not really accurately see the outline, the exact outline.
+No, it- No, it was solid. It was solid, but the darkness of the area, and it and at the moment I saw it, it was shaking. It was vibrating like a paint shaker, so you could not really accurately see the outline, the exact outline.
 
 [00:24:54] Art Bell:  
 Now that that I remember, shaking like a paint shaker, kind of...
@@ -940,10 +946,22 @@ No, I was a mess. Art.
 I bet you were. I. And by the way, everybody, listen. If you want to see, by now I know you do. The associated photography, even though it's not the original best, it's up on the website `artbell.com`. Pictures of the creature, pictures of the obelisk we've talked about, pictures of all of this. So, go take a look, and I know people are doing this in incredible amounts because it's beginning to crash my ability to read questions.
 
 [01:21:53] Jonathan Reed:  
-Even our website has crashed twice since we've been on the air. So
+Even our website has crashed twice since we've been
+
+[01:21:56] Art Bell:  
+Yeah.
+
+[01:21:56] Jonathan Reed:  
+On the air. So
 
 [01:21:57] Art Bell:  
-Yeah, I'm sure Keith is doing backflips over there. But kudos to Keith. Well, he's just he's like I am, you know, sort of cranking up, getting going. So I understand. He's probably added another server or two by now. All right, so the thing's in the freezer. You're in the shower, and
+Yeah, I'm sure Keith is doing backflips over there. But that happens when you-
+
+[01:22:02] Jonathan Reed:  
+Kudos to Keith.
+
+[01:22:05] Art Bell:  
+Well, he's just he's like I am, you know, sort of cranking up, getting going. So I understand. He's probably added another server or two by now. All right, so the thing's in the freezer. You're in the shower, and
 
 [01:22:18] Jonathan Reed:  
 I get out. I try to calm down. I try to drink water. I try to sit down. I can't. I'm laying down. I'm thinking. I am just- I'm feeling a little better, maybe 10% better. So I'm not panicking, trying to think. Well, I've got to go to the emergency room. But I'm now thinking, this had to be trauma. This had to be trauma induced by the fact that my dog was killed in front of me by an animal, and that's what my mind wanted to believe. My mind started to create this scenario while I was in the house, while I was calming down, that this was the only logical answer. That this must have been an animal, and that killed my dog, and I just, for some reason, spaced out. I just lost
@@ -1132,7 +1150,13 @@ I literally wanted to be done with it. So when he started to tell me there are p
 That would have been good.
 
 [01:32:19] Jonathan Reed:  
-Anthropology people, you know, other medical doctors. We can all bring in. Well, we made a list. We started calling those people. Some of those people came to my house. Some of those people saw the body. Some of them didn't come.
+Anthropology people, you know,
+
+[01:32:21] Art Bell:  
+That would have been good, sure.
+
+[01:32:21] Jonathan Reed:  
+Other medical doctors. We can all bring in. Well, we made a list. We started calling those people. Some of those people came to my house. Some of those people saw the body. Some of them didn't come. And this was-
 
 [01:32:40] Art Bell:  
 How many saw it? How many doctors?
@@ -1873,10 +1897,10 @@ After your house had been ransacked,
 Right?
 
 [02:17:22] Art Bell:  
-Freddie was gone.
+Freddie was gone. So, Freddie-
 
 [02:17:25] Jonathan Reed:  
-So he walked out and went back to his own.
+He walked out and went back to his own, as far as I am concerned.
 
 [02:17:29] Art Bell:  
 And took the freezer with him?
@@ -2341,13 +2365,25 @@ Of course, Dark Matter. You're on the air with Dr. Reed. Hello.
 Hello. I encountered an alien, and with my time with the Air Force, it made those strange noises too, and I could see the membrane in its mouth moving around. And the closest thing that I've ever heard recorded. Unfortunately, that recording-it was really hard for us to hear. It made wind chime-like noises. That's the closest thing I've ever heard of was the demon-possessed children. Sometimes they'll make tones that sound like wind chimes that are just things that a human vocal cord couldn't make. I'm just wondering if you could tell us any more about the chimes and sounds.
 
 [02:43:51] Jonathan Reed:  
-He did make kind of a whistling, chiming sound sometimes, and I think it depended on his mood, his curiosity at the moment. He was extremely afraid, just like I was.
+He did make kind of a whistling, chiming sound sometimes, and I think it depended on his mood, his curiosity at the moment. He was extremely afraid, just like I was. He was-
 
 [02:44:07] Art Bell:  
-Well, you're right. He's right. That holding the phone up to that was insufficient. To me, it sounded like clicks, and I'm sure to the audience it did as well. It didn't go beyond that, but when you're trying to, you know, just hold a phone line, you're a player. It doesn't work that well. But
+Well, you're right. He's right. That holding the phone up to that was insufficient. To me, it sounded like clicks, and I'm sure to the audience it did as well. It didn't go beyond that, but when you're trying to, you know, just hold a phone line near a
+
+[02:44:19] Jonathan Reed:  
+Sure.
+
+[02:44:20] Art Bell:  
+Player.
+
+[02:44:20] Jonathan Reed:  
+Sure.
+
+[02:44:20] Art Bell:  
+It doesn't work that well.
 
 [02:44:22] Jonathan Reed:  
-Yes, he did make these kind of sounds. And to answer the previous caller, we believe that he's from either Orion or the Andromeda area of the sky.
+But, but yes, he did make these kind of sounds. And to answer the previous caller, we believe that he's from either Orion or the Andromeda area of the sky.
 
 [02:44:34] Art Bell:  
 How did he relate that information to you?
@@ -2394,7 +2430,7 @@ All right. Hello there. You're on the air on Dark Matter with Dr. Reed.
 [02:47:17] Caller 5 (Jake):  
 Hi, Art. Jake here. Thanks for taking my call, Dr. Reed.
 
-[02:47:20] Jonathan Reed:  
+[02:47:20] Art Bell:  
 You bet.
 
 [02:47:21] Caller 5 (Jake):  
@@ -2677,7 +2713,7 @@ And then I cut it again, and it sealed itself up again. And the third time, it w
 Really.
 
 [03:04:11] Jonathan Reed:  
-And what's interesting about that, Art, is-
+And what's interesting about that, Art, is, five-
 
 [03:04:14] Art Bell:  
 That's almost a learned behavior, right?

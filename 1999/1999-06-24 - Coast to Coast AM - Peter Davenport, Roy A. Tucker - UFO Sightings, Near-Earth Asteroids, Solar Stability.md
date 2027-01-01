@@ -84,13 +84,16 @@ Hi. Actually, Lava Hot Springs is in southeast Idaho.
 Southeast.
 
 [00:10:42] Peter Davenport:  
-I stand corrected. Thank you.
+I stand corrected. Thank you, Janice.
+
+[00:10:43] Art Bell:  
+All right.
 
 [00:10:44] Janice Price:  
 Uh-huh.
 
-[00:10:45] Art Bell:  
-Okay.
+[00:10:44] Art Bell:  
+Mm-hmm. Okay.
 
 [00:10:45] Janice Price:  
 And we were sitting on our porch, and it was very quiet and still that night. And we were just visiting, and all of a sudden, this light came through the woods up above our home, and we thought someone had a flashlight on the upper road. And we live in a vacation subdivision up in the hills, and there was no one up here, so we didn't, you know, that we knew of, and we listened, and there was no noise, and this bright flash came down, four separate instances, and it was just very unusual because we listened, and like I said, there were no noises, and you would normally hear something if someone was up there, and we just-
@@ -447,7 +450,13 @@ It could have been a disc, but if it was a disc, it would have been up on a shar
 Gotcha. In other words, it must be. It must have been a circle.
 
 [00:27:06] Owen Mitchell:  
-It was circular. Yeah, that's right.
+It was circular.
+
+[00:27:07] Art Bell:  
+Yeah.
+
+[00:27:07] Owen Mitchell:  
+That's right.
 
 [00:27:07] Art Bell:  
 Okay.
@@ -513,7 +522,13 @@ We weren't too encouraged to report it as an Air Force officer, we they didn't t
 It wasn't considered to be a career-enhancing move.
 
 [00:30:09] Owen Mitchell:  
-That's true, definitely.
+That's true.
+
+[00:30:09] Art Bell:  
+Mm-hmm.
+
+[00:30:10] Owen Mitchell:  
+Definitely.
 
 [00:30:11] Art Bell:  
 Peter?
@@ -642,7 +657,19 @@ Remarkable witness. Good night, sir.
 Good night. Thank you very much.
 
 [00:35:05] Art Bell:  
-Yeah, thank you. Remarkable witness. Remarkable, Peter.
+Yeah, thank you.
+
+[00:35:05] Peter Davenport:  
+Thank you, Owen.
+
+[00:35:07] Art Bell:  
+Remarkable witness.
+
+[00:35:07] Peter Davenport:  
+Excellent report. Yeah.
+
+[00:35:08] Art Bell:  
+Remarkable, Peter.
 
 [00:35:10] Peter Davenport:  
 Yeah, you can't get them any better than that.
@@ -2343,7 +2370,13 @@ But I will say, this thought fleetingly went through my mind: "Is this it?" It w
 If it should happen.
 
 [02:32:23] Roy A. Tucker:  
-In just an instant, Paris or New York or London should suddenly disappear in a cloud of vapor. The loss to humanity, well, the you know the financial consequences you describe in trillions of dollars or something like that. But think of the talent, the people, the artwork, all these parts of the heritage of humanity. The cost would be enormous.
+In just an instant,
+
+[02:32:25] Art Bell:  
+Yeah.
+
+[02:32:26] Roy A. Tucker:  
+Paris or New York or London should suddenly disappear in a cloud of vapor. The loss to humanity, well, the you know the financial consequences you describe in trillions of dollars or something like that. But think of the talent, the people, the artwork, all these parts of the heritage of humanity. The cost would be enormous.
 
 [02:32:50] Art Bell:  
 Well, as I've always thought about the- imagine the Senate hearings that would occur after something like that. I mean, the screeching and the crying that would be going on. You mean we only spent $3 million to possibly prevent an extinction event or losing one of our major cities or something like that? So shouldn't we be thinking about all of that now, much harder, rather than sort of you know pointing fingers after the fact?
@@ -2642,7 +2675,7 @@ So you might have had parts of a meteorite in the ejecta.
 [02:55:27] Roy A. Tucker:  
 Yeah, I actually did look through some of these to see if there were, like, little tiny particles or something like that, but they really- they're interesting objects. They-
 
-[02:55:31] Art Bell:  
+[02:55:36] Art Bell:  
 Roy, you're going to have to hold on.
 
 [02:55:37] Roy A. Tucker:  

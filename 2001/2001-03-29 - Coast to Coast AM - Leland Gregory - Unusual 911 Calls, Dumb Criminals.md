@@ -473,10 +473,22 @@ Yeah, but I'm the night clerk here.
 You're the night clerk. You can't keep laughing. Okay-
 
 [00:27:09] Art Bell:  
-We don't even have to talk about that one. It was all probably self-evident. Yeah, I might like to hear a follow-up to it. I wonder if the fellow had a long recovery or-
+We don't even have to talk about that one. It was all probably self-evident.
+
+[00:27:15] Leland Gregory:  
+Yeah.
+
+[00:27:16] Art Bell:  
+Might like to hear a follow-up to it. I wonder if the fellow had a long recovery or-
 
 [00:27:21] Leland Gregory:  
-Well, the follow-up that I know of is it the paramedics were dispatched, and it's a story that they now called Free Willy.
+Well, the follow-up that I know of is it-
+
+[00:27:24] Art Bell:  
+Oh, you know of a follow-up.
+
+[00:27:25] Leland Gregory:  
+The paramedics were dispatched, and it's a story that they now called Free Willy.
 
 [00:27:30] Art Bell:  
 Oh no!
@@ -866,7 +878,19 @@ All right. We've got so many to go through. Here we go.
 Hi. Can I help you?
 
 [00:34:13] Unknown Speaker 11 (recording):  
-I hope so. This is the third night in a row we've had to report the crime of disturbing the peace against the same person at the same address. Just one. Okay. And they have an alarm that keeps going off all night long, on and off, on and off. It's just driving us crazy. We can't sleep. Would you please put them under arrest? Please. Thank you.
+I hope so. This is the third night in a row we've had to report the crime of disturbing the peace against the same person at the same address. It's one-
+
+[00:34:21] Unknown Speaker 10 (recording):  
+Okay.
+
+[00:34:21] Unknown Speaker 11 (recording):  
+And they have an alarm that keeps going off all night long, on and off, on and off. It's just driving us crazy. We can't sleep. Would you please put them under arrest?
+
+[00:34:30] Unknown Speaker 10 (recording):  
+Hello?
+
+[00:34:30] Unknown Speaker 11 (recording):  
+Please. Thank you.
 
 [00:34:32] Unknown Speaker 10 (recording):  
 Hello.
@@ -2839,8 +2863,11 @@ You know what? It must have been hit when the dog stepped on it.
 [01:27:55] Unknown Speaker 43 (recording):  
 Okay, watch the phone, please.
 
-[01:27:59] Leland Gregory:  
-The dog stepped on it. The dog stepped on it. Right, and people have. We got. I actually have an entire tape of callbacks where the operator would call back and the person say, you know, no, I didn't call 911. It must have happened when I hit the brakes and the phone hit the floor. And then a lot of people start getting very mean about it. No, I didn't call 911. Why would I call 911? Well, your phone called us. No, it didn't. There's no way.
+[01:27:59] Art Bell:  
+The dog stepped on it.
+
+[01:28:00] Leland Gregory:  
+The dog stepped on it. Right, and people have. We got. I actually have an entire tape of callbacks where the operator would call back and the person say, you know, no, I didn't call 911. It must have happened when I hit the brakes and the phone hit the floor. And then a lot of people start getting very mean about it. No, I didn't call 911. Why would I call 911? Well, your phone called us. No, it didn't. There's no way.
 
 [01:28:25] Art Bell:  
 That's right.
@@ -3557,7 +3584,13 @@ There are, although that is slowly changing.
 Yeah, it is, and I mean, we're on a secured server, and-
 
 [01:46:31] Art Bell:  
-I order on the Internet. I do it. I order on the internet.
+I order on the-
+
+[01:46:31] Leland Gregory:  
+All that.
+
+[01:46:32] Art Bell:  
+I do it. I order on the internet.
 
 [01:46:33] Leland Gregory:  
 Oh, I do too. `amazon.com`. I order all the time from them.
@@ -5759,7 +5792,13 @@ Yeah, yeah, but to open a beer, that's going a notch, maybe two or three notches
 Yeah, that's taking it up. She must really enjoy her nightcap too, and must have empathized or something.
 
 [02:35:29] Art Bell:  
-Well, I guess if you saw the beers sitting there and you couldn't get them open, to you, that would be a personal emergency. Yeah, that's right.
+Well, I guess if you saw the beers sitting there and you couldn't get them open, to you, that would be a personal-
+
+[02:35:36] Caller 4 (Shane):  
+That's an emergency.
+
+[02:35:37] Art Bell:  
+Yeah, that's right.
 
 [02:35:38] Caller 4 (Shane):  
 Yeah, well, I guess I've been there in my younger days. I don't know. I was just very impressed with the fact that she kept herself very composed, and when she found out what the problem was, then well, she was obviously very nice to the woman, and she really wanted to help her out.

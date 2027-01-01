@@ -215,7 +215,13 @@ That's correct. Yes, and I feel very much in control of mine. And what I'm sayin
 No, I'm saying that I think that it's possible for a man to see that when he is in the grip of anger or any state like that, that it feels to him at the moment as though he's in control. But a little self-examination would show that it is the negative state that has the command at the moment, and so he's not really in charge of his life even though.
 
 [00:22:45] Art Bell:  
-Yes, but it's not. Yes, but Guy, it's not an unreal negative state that I'm in. In other words, if somebody has wronged me in some way, I don't like people who lie. I don't like people who steal. I don't like people who break faith with me. When they do,
+Yes, but it's not. Yes, but Guy, it's not an unreal negative state that I'm in. In other words, if somebody has wronged me in some way, I don't like people who lie. I don't like people who steal. I don't like people who break faith with me.
+
+[00:23:03] Guy Finley:  
+Agreed.
+
+[00:23:03] Art Bell:  
+When they do,
 
 [00:23:05] Guy Finley:  
 Agreed.
@@ -487,16 +493,16 @@ I contend there is a rational anger, and there is an irrational anger. I delinea
 Yes, I'm trying to look at this in a way that I want to take it out of the context of this particular event that we're describing, because when we talk about events like the one that happened, it seems all too logical for us to return in kind what was done to us. Instead, what I'm working here very hard to say is that what I think we really want, Art, and you may say no, that's not what I want. If it's not what you want, I think what we really want is to be free of this nature that can be.
 
 [00:42:05] Art Bell:  
-Well, I guess what I'm telling you is, when somebody has wronged me and I go back and I get them, I am free, Guy.
+Well, I guess what I'm telling you is, when somebody has wronged me
+
+[00:42:08] Guy Finley:  
+Yeah.
+
+[00:42:08] Art Bell:  
+and I go back and I get them, I am free, Guy.
 
 [00:42:12] Guy Finley:  
-Ah, all right, all right. Now, now you said,
-
-[00:42:14] Art Bell:  
-All right,
-
-[00:42:16] Guy Finley:  
-And I'm saying that you are free until the next event.
+Ah, all right, all right. Now, now you said- All right. And I'm saying that you are free until the next event.
 
 [00:42:20] Art Bell:  
 That's right.
@@ -586,16 +592,34 @@ Yes.
 how do you handle that, Guy?
 
 [00:47:06] Guy Finley:  
-All right. What I'm saying about being in relationship. Now, watch. Here are two completely different scenarios. Scenario one, and I have a feeling, Art, that this would we're describing what maybe what Art would do. I would get, my nose would get crooked, I'd start to fume, I would feel that an injustice had been done to me, I would go and I would tell other people what an idiot this guy is, what he just did. In short, I would do what I have always done in situations where I feel an injustice has been done to me, which is to lash out in one form or another towards what I think is causing me this pain. That's one way. At that moment that I'm doing those things, Art, look at what I'm in relationship with. Look at what my experience is. I am not only poisoning and punishing myself with these energies that I am accepting as mine and embracing, but anyone that runs into me, anybody that I talk to, I am throwing all this out at them in an effort to get rid of the pain. Now, the single point I want to make about that approach to life is that that keeps happening and happening and happening because the nature that meets those moments like that can't do anything different than that. That it's full arsenal.
+All right. What I'm saying about being in relationship. Now, watch. Here are two completely different scenarios. Scenario one, and I have a feeling, Art, that this would we're describing what maybe what Art would do. I would get, my nose would get crooked, I'd start to fume, I would feel that an injustice had been done to me, I would go and I would tell other people what an idiot this guy is, what he just did. In short, I would do what I have always done in situations where I feel an injustice has been done to me, which is to lash out in one form or another towards what I think is causing me this pain. That's one way. At that moment that I'm doing those things, Art, look at what I'm in relationship with. Look at what my experience is. I am not only poisoning and punishing myself with these energies that I am accepting as mine and embracing, but anyone that runs into me, anybody that I talk to, I am throwing all this out at them in an effort to get rid of the pain. Now, the single point I want to make about that approach to life is that that keeps happening and happening and happening because the nature that meets those moments like that can't do anything different than that.
+
+[00:48:27] Art Bell:  
+Right.
+
+[00:48:27] Guy Finley:  
+That's its full arsenal.
 
 [00:48:29] Art Bell:  
-Now let me tell you what Art Bell would do. Art Bell would go across the street, order the guy's competitor, or go into business for himself and drive the other guy into the ground. That's what Art Bell would do.
+Now let me tell you what Art Bell would do.
+
+[00:48:32] Guy Finley:  
+Okay.
+
+[00:48:32] Art Bell:  
+Art Bell would go across the street, or to the guy's competitor, or go into business for himself and drive the other guy into the ground. That's what Art Bell would do.
 
 [00:48:41] Guy Finley:  
-Okay. Now I'm with you until we get to the drive the other guy in the ground. Why? Because what you're saying is that
+Okay. Now I'm with you until we get to the drive the other guy in the ground.
+
+[00:48:46] Art Bell:  
+Why?
+
+[00:48:47] Guy Finley:  
+Because what you're saying is that-
 
 [00:48:49] Art Bell:  
-That's capitalism, Guy.
+That's capitalism, Guy. That's-
 
 [00:48:50] Guy Finley:  
 I know, I know. But what I'm saying here is spiritualism is much deeper than capitalism.
@@ -679,10 +703,16 @@ I have.
 If you were out in the middle of the ocean and you fell off of the boat, and you saw this huge fin arcing through the water towards you, and then you somehow heard that massive shark saying, "Good afternoon, Art. Can I give you a ride to shore?" Would you, a, get on that shark's back, or b, would you be the first radio personality to walk on water? You'd walk on water.
 
 [00:54:41] Art Bell:  
-Well, if I could, but I know better than that.
+Well, if I could,
 
-[00:54:46] Guy Finley:  
-You set the world's record for the breaststroke, okay?
+[00:54:44] Guy Finley:  
+Yeah.
+
+[00:54:44] Art Bell:  
+but I know better than that.
+
+[00:54:45] Guy Finley:  
+All right. You'd set the world's record for the breaststroke, okay?
 
 [00:54:49] Art Bell:  
 If a shark were coming after me and I had a way to defend myself, I'd put a knife in his little gullet.
@@ -826,10 +856,10 @@ Okay.
 What I'm saying is, and I've figured out a way to get this across. I think.
 
 [01:02:03] Art Bell:  
-Okay.
+Okay. Okay.
 
-[01:02:03] Guy Finley:  
-Okay. We cannot discuss these states like anger and fear and anxiety, these negative states, unless we put it in a context. I'm saying unequivocally that anger is a useless emotion, if we understand what it is that we're trying to do with our life. Now, this is it, Art. Everybody has different goals. We are all sown under this planet with different things that we're attempting to do. But if a person, if his or her intention is to develop a relationship with something eternal, to find this timeless nature that I believe is sown into us and that we're meant to know while we're alive here, then these negative states are useless to that individual. They are useful to someone whose interests don't go along those lines? You know, you told me you're going on a trip. You're taking 500 people, right?
+[01:02:04] Guy Finley:  
+We cannot discuss these states like anger and fear and anxiety, these negative states, unless we put it in a context. I'm saying unequivocally that anger is a useless emotion, if we understand what it is that we're trying to do with our life. Now, this is it, Art. Everybody has different goals. We are all sown under this planet with different things that we're attempting to do. But if a person, if his or her intention is to develop a relationship with something eternal, to find this timeless nature that I believe is sown into us and that we're meant to know while we're alive here, then these negative states are useless to that individual. They are useful to someone whose interests don't go along those lines? You know, you told me you're going on a trip. You're taking 500 people, right?
 
 [01:03:06] Art Bell:  
 Yes.
@@ -970,7 +1000,13 @@ Interesting. Again, going back to the situation of being fired because maybe it'
 Yes,
 
 [01:13:54] Art Bell:  
-That is not how I would react, Guy. Good. I would.
+That is not how I would react, Guy.
+
+[01:13:55] Guy Finley:  
+Good.
+
+[01:13:57] Art Bell:  
+I would-
 
 [01:13:57] Guy Finley:  
 That's certainly not the right response.
@@ -1337,7 +1373,7 @@ I think I'm in the middle of all that because I get mad, but yet I rationalize m
 [01:30:26] Guy Finley:  
 What good is it to run a race and cross the finish line and get ready to get your trophy and the starting and bang, the starting gun goes again? You have to go run the race again.
 
-[01:30:36] Art Bell:  
+[01:30:36] Caller 2:  
 Yeah, I hear that.
 
 [01:30:37] Guy Finley:  
@@ -1347,7 +1383,13 @@ Because what you're really trying,
 Yeah, but life, Guy, is full of races.
 
 [01:30:42] Guy Finley:  
-No, no, no, no. Listen, life, in fact, ah, there's a. I spent a dozen years with a man that I thought was just the greatest individual. His name was Vernon Howard. He is an author himself. He wrote over 20 books, and this is something he said. He said, "Life is not a race to win. It's a school for our higher education."
+No, no, no, no.
+
+[01:30:43] Caller 2:  
+True.
+
+[01:30:43] Guy Finley:  
+Listen, life, in fact, ah, there's a. I spent a dozen years with a man that I thought was just the greatest individual. His name was Vernon Howard. He is an author himself. He wrote over 20 books, and this is something he said. He said, "Life is not a race to win. It's a school for our higher education."
 
 [01:31:03] Art Bell:  
 Uh-huh.

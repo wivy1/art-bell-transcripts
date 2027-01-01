@@ -119,13 +119,13 @@ Is he still alive?
 No, Wolfman has passed on.
 
 [00:05:39] Caller 1 (Dave):  
-Oh, God! I was hoping he was. I loved him, heard him.
+Oh, God! I was hoping he was. I'd love to have heard him.
 
 [00:05:43] Art Bell:  
 Oh, he was. He was an incredible guy. And let me tell you something.
 
 [00:05:46] Caller 1 (Dave):  
-I'm never going to sleep at night listening to him.
+I remember going to sleep at night listening to him.
 
 [00:05:48] Art Bell:  
 He was. He was the same way in person as he was on the air.
@@ -148,16 +148,34 @@ All right, excellent. Anyway, listen, you have packaged all three of these possi
 Package. And the reason is they are all tied together. Let me start the little scenario here, if I may, for just a moment. Chairman, the new FCC chairman William Kennard is our first minority chairman. He is sensitive to minority ownership in broadcasting, which has decreased of late.
 
 [00:07:28] Art Bell:  
-Well, I shouldn't be surprised because they're throwing all the rules out. They're in the middle of doing that. You know how they're going to issue licenses now? They're going to auction,
+Well, I shouldn't be surprised because they're throwing all the rules out.
+
+[00:07:33] Rodger Skinner:  
+Okay.
+
+[00:07:33] Art Bell:  
+They're in the middle of doing that. You know how they're going to issue licenses now? They're going to-
+
+[00:07:37] Rodger Skinner:  
+Auction.
+
+[00:07:37] Art Bell:  
+Auction.
 
 [00:07:38] Rodger Skinner:  
 Right?
 
 [00:07:38] Art Bell:  
-Yeah, auction, highest bidder.
+Yeah, auction.
+
+[00:07:39] Rodger Skinner:  
+Yep.
+
+[00:07:40] Art Bell:  
+Highest bidder.
 
 [00:07:42] Rodger Skinner:  
-But you know that's a whole other story. Anyhow, we're looking at ways in my proposals, trying to give them a way to bring local owners, mom and pops, as I call them, individual entrepreneurs, those of limited financial means, minorities, women, etc., give them a voice in broadcasting. And to do that, we need to lower the barrier to entry. They can't afford to pay the millions and millions of dollars like the big corporations are doing to buy up these stations.
+But you know that's a whole other story. Anyhow, we're looking at ways, and my proposal's trying to give them a way to bring local owners, mom and pops, as I call them, individual entrepreneurs, those of limited financial means, minorities, women, etc., give them a voice in broadcasting. And to do that, we need to lower the barrier to entry. They can't afford to pay the millions and millions of dollars like the big corporations are doing to buy up these stations.
 
 [00:08:12] Art Bell:  
 Well, that's an interesting tack to take, but actually, you're fighting the current wave because the current wave is that to give preference to minorities, women, blah blah blah blah, is in itself discrimination. That's the current wave.
@@ -2524,7 +2542,7 @@ Now, this is just me speaking. I'm not speaking on behalf of any anyone other th
 Yeah, are you going to allow this without license?
 
 [01:52:18] Pat Murphy:  
-I think I think in order to make it, you're asking the guy who's the president of the Association, Clintus.
+I think I think in order to make it, you're asking the guy who's the president of the Association, Clandestine-
 
 [01:52:25] Art Bell:  
 That's right. I am.
@@ -2686,12 +2704,18 @@ Exactly. You didn't have a bean counter sitting there going, no, you know that t
 No, it's true, it's true. All right, listen. I promise to get your information out. So now, you're president of the Association of Clandestine Radio Enthusiasts. How do people get information on this association?
 
 [02:01:01] Pat Murphy:  
-Very easy. In fact, we publish a bulletin. It's about 25 pages every month that reports on pirate, clandestine, covert, and other unexplained broadcasts on all the spectrum. And if you'll send me two first class stamps, I'll be happy to send you a copy of the bulletin. And in fact, just send it to the ACE. We call ourselves the ACE to shorten up instead of doing the Association of Clandestine Radio to an A C E.
+Very easy. In fact, we publish a bulletin. It's about 25 pages every month that reports on pirate, clandestine, covert, and other unexplained broadcasts on all the spectrum. And if you'll send me two first class stamps, I'll be happy to send you a copy of the bulletin. And in fact, just send it to the ACE. We call ourselves the ACE to shorten up instead of doing the Association of Clandestine Radio Enthusiasts.
 
 [02:01:26] Art Bell:  
-I've got it.
+A C E. I've got it.
 
 [02:01:27] Pat Murphy:  
+Right.
+
+[02:01:28] Art Bell:  
+Mm-hmm.
+
+[02:01:28] Pat Murphy:  
 PO Box 12112, Norfolk, Virginia, 23541. That's PO Box 12112, Norfolk, Virginia, 23541. Send me two first class stamps and I'll be happy to send you a copy of the bulletin.
 
 [02:01:45] Art Bell:  
@@ -3062,7 +3086,13 @@ Sure.
 And it progressively gotten bigger and bigger until the bigness has now excluded the local broadcasters. We're now going full cycle back to the 10, 15, 20 watt stations to reach the local people. I don't think that the three kilowatt. Although you know the class A, he does have a good point. If it's considered a class A commercial, it may go through. It seems that from the top down at the FCC, because the new chairman Bill Kennard is in fact interested in establishing a low power radio service so that small business, churches, and community groups can use the airways to broadcast to their communities.
 
 [02:19:17] Art Bell:  
-Well, if it's from the top down, there's a good chance for it. Not for three kilowatts, there isn't. I'd lay a substantial amount of money.
+Well-
+
+[02:19:18] Pat Murphy:  
+If it's from the top down, there's a good chance for it.
+
+[02:19:21] Art Bell:  
+Not for three kilowatts, there isn't. I'd lay a substantial amount of money.
 
 [02:19:24] Pat Murphy:  
 I would say that would be the sticking point.
