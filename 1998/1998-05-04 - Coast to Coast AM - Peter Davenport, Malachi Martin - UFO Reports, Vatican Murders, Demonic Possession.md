@@ -980,7 +980,7 @@ Very close attention.
 Very close attention, and they are looking. I suspect for something other than the rings around-
 
 [01:15:27] Malachi Martin:  
-Yes. Look, Art, put it like this: If, perchance, I say now it's an if, it's a hypothesis. All right, Art? So- on this, because it's very, it's a very ominous statement. If the relevant governments-I stress this fact-the relevant governments were to submit to worldwide inspection and knowledge any facts proving the existence of rational beings, not necessarily humans, of rational beings outside our galaxy. This would be a crisis for the Roman Catholic Church, like no other crisis in its 2,000-year history.
+Saturn, yes. Look, Art, put it like this: If, perchance, I say now it's an if, it's a hypothesis. All right, Art? So- on this, because it's very, it's a very ominous statement. If the relevant governments-I stress this fact-the relevant governments were to submit to worldwide inspection and knowledge any facts proving the existence of rational beings, not necessarily humans, of rational beings outside our galaxy. This would be a crisis for the Roman Catholic Church, like no other crisis in its 2,000-year history.
 
 [01:16:24] Art Bell:  
 I have always presumed that myself, Father.

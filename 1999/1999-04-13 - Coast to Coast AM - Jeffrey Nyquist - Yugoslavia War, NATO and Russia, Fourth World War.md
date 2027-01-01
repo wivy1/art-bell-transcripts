@@ -285,7 +285,7 @@ Well, do you remember On the Beach?
 Yes.
 
 [00:21:41] Art Bell:  
-I just reread. It's funny you should mention. I just reread and of course, the contention was if there was a full nuclear exchange between North America and the Soviet Union, that Australia would for at least some period of time continue to exist. But slowly, the massive amount of radiation would be exchanged in the normal wind exchange between the northern and southern hemispheres, and eventually they would be poisoned and die too.
+I just reread. It's funny you should mention. I just reread On the Beach. And of course, the contention was if there was a full nuclear exchange between North America and the Soviet Union, that Australia would for at least some period of time continue to exist. But slowly, the massive amount of radiation would be exchanged in the normal wind exchange between the northern and southern hemispheres, and eventually they would be poisoned and die too.
 
 [00:22:13] Jeffrey Nyquist:  
 Yeah, well, thank goodness that's completely fiction. There is no scientific evidence for it. All the studies show that is untrue. You know it's funny. There- one of the studies that I read about this. It said that the amount of radioactive particles put out by a full-blown hydrogen bomb war in the northern hemisphere would be less than from the above-ground fission bomb tests in the '40s, '50s, and early '60s.

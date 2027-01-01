@@ -1331,7 +1331,7 @@ Billion degrees. All right.
 Which is ridiculous.
 
 [00:54:27] Art Bell:  
-Is there not, isn't there a problem in containing something that produces that kind of?
+Is there not, isn't there a problem in containing something that produces that kind of heat?
 
 [00:54:33] David B. Sereda:  
 That's the first reaction that everybody says. So, to give a comparative model, the government fusion reactor at Princeton, which is tokamak fusion, they fuse deuterium and tritium, and they get about 100 million degrees, and they have a lot of problems containing the temperature.

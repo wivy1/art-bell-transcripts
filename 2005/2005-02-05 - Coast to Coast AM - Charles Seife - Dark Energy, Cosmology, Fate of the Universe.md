@@ -582,7 +582,7 @@ Well, that's true.
 But-
 
 [00:42:25] Caller 7 (Jim):  
-Not in California. It's you know the law. They just put the new laws in.
+Not in California. It's you know the law. They just put the new laws in last year.
 
 [00:42:29] Art Bell:  
 All right. So all right. So is this going to be a medical bong hit?

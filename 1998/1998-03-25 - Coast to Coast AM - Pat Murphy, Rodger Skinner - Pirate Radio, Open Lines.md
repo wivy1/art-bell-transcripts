@@ -3275,7 +3275,7 @@ That's it. That's the subject of it. There's a station called Happy Hanukkah, wh
 Oh, no kidding.
 
 [02:27:04] Pat Murphy:  
-Station KOLD, which is an oldies kind of a station, a big band type thing. There's KNBS Cannabis Radio, which is put on by the California Cooperative of Growers that talks about the wonders of marijuana.
+Station KOLD, which is an oldies kind of a station, a big band type thing. There's KNBS Cannabis Radio, which is put on by the California Marijuana Cooperative of Growers that talks about the wonders of marijuana.
 
 [02:27:20] Art Bell:  
 Yes.

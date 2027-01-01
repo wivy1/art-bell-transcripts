@@ -1094,7 +1094,7 @@ Right.
 So how did you charm him into well moving to the dark side?
 
 [01:42:40] Caller 17 (Josie):  
-I just told him what I was, and then he asked me to explain it, so I explained it the best I could, and I said, "Well, here, look at this link; it'll tell you more than I know." Then he got interested and read more and more and liked it more and more, and we talked about it. Yeah, you know the whole we don't sacrifice kids, animals, drink blood-all the common.
+I just told him what I was, and then he asked me to explain it, so I explained it the best I could, and I said, "Well, here, look at this link; it'll tell you more than I know." Then he got interested and read more and more and liked it more and more, and we talked about it. Yeah, you know the whole we don't sacrifice kids, animals, drink blood-all the common misconceptions.
 
 [01:43:04] Art Bell:  
 Okay, those are things you don't do. What do you do?
