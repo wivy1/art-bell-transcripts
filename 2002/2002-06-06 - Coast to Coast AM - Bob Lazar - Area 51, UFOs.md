@@ -1445,10 +1445,10 @@ Sure, but they wanted to know about your demeanor for some reason.
 Right, and as it turned out, this all had to do with security, as I found out later. But I went home. I wasn't that thrilled about the interview, and it was several days later I got a call back, and they said, you know, as it turned out, we felt you were overqualified for the job we were offering, and we're pretty sure you would become bored with it after a while. However, there is something else that we have. It's at a. I'm trying to remember verbatim what they said. I believe it's at a remote site on the test site, so you will have to fly out there.
 
 [01:09:28] Art Bell:  
-And everybody should know that those flights leave every single day from Las Vegas and go up to the test site. Right. Yeah.
+And everybody should know that those flights leave every single day from Las Vegas and go up to the test site, right, Bob?
 
 [01:09:35] Bob Lazar:  
-At the time, they were called the Key flights because Key something airlines had the contract. They were.
+Yeah, at the time, they were called the Key flights because Key something airlines had the contract. They were.
 
 [01:09:40] Art Bell:  
 They still fly every day.

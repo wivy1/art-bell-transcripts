@@ -245,10 +245,10 @@ Yes.
 Displayed a lot of characteristics that I have never seen before or since.
 
 [00:13:13] Art Bell:  
-Would it be your guess that what you were seeing was extraterrestrial, or would you be inclined to say, well, maybe one of our military test, you know, vehicles of some sort or another? Or and also, do you think it's? I'm asking too many questions. Do you think it's connected to James in the way that he's described?
+Would it be your guess that what you were seeing was extraterrestrial, or would you be inclined to say, well, maybe one of our military test, you know, vehicles of some sort or another? Or and also, do you think it's? I'm asking too many questions. Do you think it's connected to James in the way that he's described it may be?
 
-[00:13:34] Russell:  
-It may be. I think James has provided explanations about how these things, you know, show up at in that area. That I agree with it. A lot of it might have to do with the mountain. There's lots of lava outcroppings everywhere, 15 to, you know, 20 miles away from the mountain. It is the most massive mountain in the Cascade chain. It's not as tall as Rainier, but it sits up on a huge plateau that would give it some magnetic properties that probably the surrounding areas of the other mountains wouldn't be able to equal.
+[00:13:36] Russell:  
+I think James has provided explanations about how these things, you know, show up at in that area. That I agree with it. A lot of it might have to do with the mountain. There's lots of lava outcroppings everywhere, 15 to, you know, 20 miles away from the mountain. It is the most massive mountain in the Cascade chain. It's not as tall as Rainier, but it sits up on a huge plateau that would give it some magnetic properties that probably the surrounding areas of the other mountains wouldn't be able to equal.
 
 [00:14:12] Art Bell:  
 Any supposition about why such an object would be interested in the largest mountain in the area, or something with a lot of magnetic anything around it?

@@ -403,7 +403,7 @@ I think they do, and my only reason of bringing this up is because the Gulf Bree
 I recall the story very well. I interviewed one of them.
 
 [01:03:36] Derrel Sims:  
-Yes, yes, I know him very well. And one of them came here to Houston visit me, and I just flat told him, I said, you know you do you don't quit telling people that you have contacts inside and that you're still doing all this stuff. You're not.
+Yes, yes, I know him very well. And one of them came here to Houston visit me, and I just flat told him, I said, "You know, you do- you don't- Quit telling people that you have contacts inside and that you're still doing all this stuff. You're not."
 
 [01:03:50] Art Bell:  
 Why don't you tell me why they did what they did?

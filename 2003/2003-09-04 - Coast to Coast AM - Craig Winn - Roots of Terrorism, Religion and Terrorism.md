@@ -524,7 +524,7 @@ That's right. They did not the way this was arranged. They did not know the loca
 I see.
 
 [00:57:42] Craig Winn:  
-What happened was that the Palestinian Authority introduced me to a member of Force Seventeen. Force Seventeen is like our Secret Service, except they work for Yasser Arafat. And the Force Seventeen member arranged a meeting in a bunker that all all the Mossad knew. Is they were going to take me to the border. I had to sign a piece of paper that said that what I was doing was crazy. That I would never see the light of day again. That the Israeli government could do nothing to save me. They did not know where they were taking me. All they were going to do is take me to the border and give me the passwords for the people I was going to meet with.
+What happened was that the Palestinian Authority introduced me to a member of Force Seventeen. Force Seventeen is like our Secret Service, except they work for Yasser Arafat. And the Force Seventeen member arranged a meeting in a bunker that all- All the Mossad knew is they were going to take me to the border. I had to sign a piece of paper that said that what I was doing was crazy, that I would never see the light of day again, that the Israeli government could do nothing to save me. They did not know where they were taking me. All they were going to do is take me to the border and give me the passwords for the people I was going to meet with.
 
 [00:58:16] Art Bell:  
 Well, now were you ostensibly part of the media, or I mean, how were you representing yourself?

@@ -1121,10 +1121,10 @@ Okay,
 And then you know, like that one, I don't include the stories of that and anymore because they're actually unfortunately so commonplace.
 
 [00:50:00] Art Bell:  
-Well, that wouldn't be so common. I mean, well, the skeleton wasn't.
+Well, that wouldn't be so common. I mean-
 
-[00:50:03] Leland Gregory:  
-That's why I considered including that one. But it, you know, I don't think after the events of late, death is not a very funny subject anymore. Anyway,
+[00:50:02] Leland Gregory:  
+Well, the skeleton wasn't. That's why I considered including that one. But it, you know, I don't think- after the events of late, death is not a very funny subject anymore. Anyway,
 
 [00:50:12] Art Bell:  
 No, no. And by the way, while we're on the subject, you know, I told my audience, look, even though there is no even close relationship between obviously what you're doing and what happened in New York, because it happened on 9/11, and because the title of your book includes 9/11, that's the only relationship. 911, actually.

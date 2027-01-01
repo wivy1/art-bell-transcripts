@@ -1094,7 +1094,7 @@ I don't know. I mean, I'm not sure what our national technical capability is, bu
 Right?
 
 [01:52:51] Steven Starr:  
-Just ground based. So they're putting it back up, I believe, but I don't know. You know, we the U.S. even though the military moans and groans about you know not having enough funds and everything, we've constantly modernized our arsenal, you know, and these weapons are if they were that dangerous or unsafe. We'd certainly they are. I don't think I don't see how a nuclear weapon can be considered safe in the first place. But in terms of military thinking, when they complain about a weapon being unreliable, what they're talking about is not whether or not it will detonate, but they're worried about the explosive power being within a few percent of what they want it to be, because that goes into the calculations for blasts and all that.
+Just ground based. So they're putting it back up, I believe, but I don't know. You know, we the U.S. even though the military moans and groans about you know not having enough funds and everything, we've constantly modernized our arsenal, you know, and these weapons are- if they were that dangerous or unsafe, we'd certainly- They are. I don't think- I don't see how a nuclear weapon can be considered safe in the first place. But in terms of military thinking, when they complain about a weapon being unreliable, what they're talking about is not whether or not it will detonate, but they're worried about the explosive power being within a few percent of what they want it to be, because that goes into the calculations for blasts and all that.
 
 [01:53:38] Art Bell:  
 Okay, Sergio on Skype, you're on the air.

@@ -509,7 +509,7 @@ And- well, it is now turned into a rather international incident.
 I would imagine.
 
 [00:32:07] Caller 8 (Jeff):  
-Because what has happened is that immediately, the damnedest thing is is that nobody was questioned. The first thing that happened, the blood stains and everything that were on the in the hallways, coming from the room, were cleaned up. And the federals immediately said that there is no way that it was done by any locals. That it must have been a professional hit. People who had been down in at this resort for a previous wedding a couple of days earlier, they had they left and flew back here to Canada. And now we've got these two single moms from a place called Thunder Bay who are now being fingered as the most likely perpetrators of this hit.
+Because what has happened is that immediately, the damnedest thing is is that nobody was questioned. The first thing that happened, the blood stains and everything that were on the in the hallways, coming from the room, were cleaned up. And the Federales immediately said that there is no way that it was done by any locals, that it must have been a professional hit. People who had been down in at this resort for a previous wedding a couple of days earlier, they had they left and flew back here to Canada. And now we've got these two single moms from a place called Thunder Bay who are now being fingered as the most likely perpetrators of this hit.
 
 [00:32:56] Art Bell:  
 All right. Well, I'm going to hold it right there because it's getting. sounds like a case that is still being, you know, in the investigation stage, and I'm not so sure that I want to proceed with that line of a discussion. I'm very sorry to hear about that, of course, and you know, you do take your chances when you go to a foreign country. Americans really have to remember that that other countries are a bit more dangerous than America is. Other countries don't have quite the same rights as we are used to here in America. I think a lot of Americans who have not traveled think or feel that these rights are kind of universal. Let me tell you, they're not. And you can get in an awful lot of trouble in a foreign country, without any recourse as you would have here in America. So check into the laws of wherever you go. It, it can be dangerous. West of the Rockies. You're on the air. Hi.
@@ -875,7 +875,7 @@ Yes.
 And so usually the bishop will appoint, under normal circumstances, a mature priest who is also holy. Now Malachi first was involved with exorcisms when he was in Cairo. An exorcism was being carried on by a priest, and his assistant had got sick, and this priest called Malachi up and said, "Would you mind assisting?"
 
 [00:51:03] Rama P. Coomaraswamy:  
-So Malachi did that, and shortly after that, he was back in Rome. And he told me, he said, "I knew nothing about this aspect of things. It was not taught to me in the seminary." And so I began to study it and investigate it with various exorcists in Rome.
+So Malachi did that, and shortly after that, he was back in Rome. And he told me, he said, "I knew nothing about this aspect of things. It was not taught to me in the seminary. And so I began to study it and investigate it with various exorcists in Rome."
 
 [00:51:25] Art Bell:  
 Now, that's if I may stop you. He said he was taught nothing about it in seminary. Would that be true of you also?

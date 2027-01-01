@@ -20,7 +20,7 @@ About 15 or 20 seconds, I'd say.
 Uh huh. And where were you at the time of the sighting, please?
 
 [00:00:49] Unknown Speaker 1 (recording):  
-I was on Interstate 95, right around Green Cove Springs, Florida, which is between Saint Augustine and Jacksonville. Headed southbound, came from the east and went west. It seemed as it spent most of the time above my car. Then went west, where I could actually see it. It was about maybe seventy five or a hundred feet in the air above the tree line there, and that's the last time I saw it. It was over like a park, forest, park field kind of thing. No no houses or any other things around. It was pretty much the middle of nowhere. Oh, and another thing I want to say when the light was shining on my car, it was so bright that I think it may have been like directly atop of my car because I could see it in all directions at the same intensity, and also I could barely see my dashboard. It was that. It was that bright. Yeah, and I almost crashed the car because I couldn't see the road at all. So by the time it had gone west, you know, I almost ran off the road. And while I was off the road, I almost ran into the guardrail.
+I was on Interstate 95, right around Green Cove Springs, Florida, which is between Saint Augustine and Jacksonville. Headed southbound, came from the east and went west. It seemed as it spent most of the time above my car. Then went west, where I could actually see it. It was about maybe seventy five or a hundred feet in the air above the tree line there, and that's the last time I saw it. It was over like a part forest, part field kind of thing. No no houses or any other things around. It was pretty much the middle of nowhere. Oh, and another thing I want to say when the light was shining on my car, it was so bright that I think it may have been like directly atop of my car because I could see it in all directions at the same intensity, and also I could barely see my dashboard. It was that. It was that bright. Yeah, and I almost crashed the car because I couldn't see the road at all. So by the time it had gone west, you know, I almost ran off the road. And while I was off the road, I almost ran into the guardrail.
 
 [00:01:48] Art Bell:  
 Wow.
@@ -562,10 +562,10 @@ Yeah, it's down in that area, Holland City.
 Pardon?
 
 [00:31:49] Unknown Speaker 4 (recording):  
-Right down, right Holland City.
+Right down by Holland City.
 
 [00:31:51] Unknown Speaker 7 (recording):  
-Okay, because you saw them heading southeast of the county line of Ottawa County. Probably right on the Kent County line, I would imagine.
+Okay, because you saw them heading southeast of the county line of Ottawa and Allegan. Probably right on the Kent County line, I would imagine.
 
 [00:32:00] Unknown Speaker 4 (recording):  
 Yeah, we've got them checking it out. They say it's something to do with radio towers down in the area.
@@ -1309,7 +1309,7 @@ They could cover tens of miles apparently in a very, very short period of time. 
 So they called the right people.
 
 [01:05:50] Peter Davenport:  
-Yeah, and that's part of the reason that people were alerted to this. Also, one thing I can add to that Michigan report four years ago is at about the same time that that was all occurring over Michigan, we had a dramatic sighting reported to me personally. The University District of Seattle. One of my very good friends from a coffee house where I am a frequent denizen called me over when I walked into the coffee house that Tuesday night, the 8th of March, 1994, and he said, Peter, have I got a story to tell for you? Tell to you. And he said, sit down here and listen to this. Just a few minutes prior, he and a girlfriend had been walking north on the University Avenue, in the University District of Seattle. They had had an object come from behind them, at altitude, directly overhead. He said it looked like burning magnesium, brighter than a flash bulb, that came from the south southeast, went right over their heads, headed north, and then it did a couple sudden, instant turns, left and right, left and right. Then it did a 180-degree turn, off to the southeast, and was streaking and disappeared behind buildings. And then-
+Yeah, and that's part of the reason that people were alerted to this. Also, one thing I can add to that Michigan report four years ago is at about the same time that that was all occurring over Michigan, we had a dramatic sighting reported to me personally over the University District of Seattle. One of my very good friends from a coffee house where I am a frequent denizen called me over when I walked into the coffee house that Tuesday night, the 8th of March, 1994, and he said, Peter, have I got a story to tell for you? Tell to you. And he said, sit down here and listen to this. Just a few minutes prior, he and a girlfriend had been walking north on the University Avenue, in the University District of Seattle. They had had an object come from behind them, at altitude, directly overhead. He said it looked like burning magnesium, brighter than a flash bulb, that came from the south southeast, went right over their heads, headed north, and then it did a couple sudden, instant turns, left and right, left and right. Then it did a 180-degree turn, off to the southeast, and was streaking and disappeared behind buildings. And then-
 
 [01:06:59] Art Bell:  
 Peter, uh, we've got to break off here. It's the top of the hour. We'll be back with Peter Davenport. More audio for you and your calls. This is Dreamland.

@@ -1181,7 +1181,7 @@ Now, for indeed, tell me, sweet little lies. If there's a headline that comes fr
 It's always an honor to talk to you any time, Mr. Bell.
 
 [02:08:29] Art Bell:  
-Oh, thank you. I've got a you know I get these email messages, these fast blast things by computer as we're doing the program. Teresa in Renton, I guess Washington, says, you know I'm a nurse, and I've had patients say I'm going to die, and absolutely then proceed to code and die. Anybody have any thoughts on that? Do people know frequently when they're going to die? I mean, she's saying they literally say I'm going to die now, and they die.
+Oh, thank you. I've got a you know I get these email messages, these fast blast things by computer as we're doing the program. Teresa in Renton, I guess Washington, says, "You know I'm a nurse, and I've had patients say 'I'm going to die,' and absolutely then proceed to code and die." Anybody have any thoughts on that? Do people know frequently when they're going to die? I mean, she's saying they literally say "I'm going to die now," and they die.
 
 [02:09:05] Paul H. Smith:  
 I think they probably do. Although I'm not sure it's always a knowledge; it may be a decision. Some people just decide that they're going to die at that point.

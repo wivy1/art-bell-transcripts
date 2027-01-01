@@ -740,7 +740,7 @@ Okay. Well, we'll do recent years.
 Yes.
 
 [01:09:42] Patty Doyle:  
-1993. They were cited for leaving 10 infected, dead lab birds outside of the exotic animal lab in the corridor in the open air, and it's interesting to note because during my interview with the Plum Island representatives, they said they do not have any lab birds. They don't work on birds. There's no bird lab, and yet here we have 10 dead lab birds. Okay, in 1994 they were cited for dumping waste into the sound. They were also cited for storing hazardous chemicals. 19 and Dennis Backo sued the federal government for Plum Island for illegal dumping into the sound. And-
+1993. They were cited for leaving 10 infected, dead lab birds outside of the exotic animal lab in the corridor in the open air, and it's interesting to note because during my interview with the Plum Island representatives, they said they do not have any lab birds, they don't work on birds, there's no bird lab. And yet here we have 10 dead lab birds. Okay, in 1994 they were cited for dumping waste into the sound. They were also cited for storing hazardous chemicals. 1998, Dennis Vacco sued the federal government for Plum Island for illegal dumping into the sound. And-
 
 [01:10:41] Art Bell:  
 Where, where, where is this information coming from, Patty?
@@ -887,7 +887,7 @@ Yes, this really seems to confirm my hypothesis of leased aircraft, but now we'r
 Shamrock.
 
 [01:20:25] William Thomas:  
-This shamrock apparently is from an air freight company's logo. These aircraft have also been seen, he says, further west. We are now trying to track that logo and identify the air freight company involved with these aircraft. Again, seeing spraying from lower altitudes than normal over Aspen today and in previous recent days.
+This shamrock apparently is from an air freight company's logo. These aircraft have also been seen, he says, further west. We are now trying to track that logo and identify the air freight company involved with these aircraft, again seen spraying from lower altitudes than normal over Aspen today and in previous recent days.
 
 [01:20:51] Art Bell:  
 Somebody out there will know what that logo means and get it to us.

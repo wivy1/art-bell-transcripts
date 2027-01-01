@@ -287,7 +287,7 @@ No, you don't.
 I don't.
 
 [00:41:05] Art Bell:  
-No, you don't, Professor. You are the only one I know who looks at things. I think realistically, everybody else is Kum Ba Ya City. That the aliens are here to help us. They'll prevent nuclear war. They'll make the crops grow better. Whatever, you know, they're here to help us, and you're the only one I know who isn't in that camp, frankly.
+No, you don't, Professor. You are the only one I know who looks at things, I think, realistically. Everybody else is Kum Ba Ya City: that the aliens are here to help us. They'll prevent nuclear war. They'll make the crops grow better. Whatever, you know, they're here to help us, and you're the only one I know who isn't in that camp, frankly.
 
 [00:41:26] David Jacobs:  
 And I don't, I just don't understand it. I just wish my dear friend Budd Hopkins was still alive, who was beginning to suspect that this was going on at the same time, and I would tell him about stuff, and he would he was hearing stuff also. But by 2009, and he had wound down considerably in doing abduction work because he was so ill, and of course he died in 2011.
@@ -685,7 +685,7 @@ Well, you know, I'm elderly now, as they say, and I'm retired, and my profession
 Well, look, I am personally beholden to you for coming out this way. I seriously mean that. I think it's a very brave thing for you to do. Very brave. And-
 
 [01:24:29] David Jacobs:  
-I don't know. Listen, the point was that when people tell me their story, they couldn't care less what I said. They just start telling me what's happening to them. Whether I said don't tell me anything that I don't want to hear anything like that. And I did that just as a test to see whether or not they would respond to something like that, and nobody responded to that. They just want they were getting to the bottom of what happened to them. They didn't care about me, you know. So-
+I don't know. Listen, the point was that when people tell me their story, they couldn't care less what I said. They just start telling me what's happening to them, whether I said, "Don't tell me anything that I don't want to hear," or anything like that. And I did that just as a test to see whether or not they would respond to something like that, and nobody responded to that. They just want they were getting to the bottom of what happened to them. They didn't care about me, you know. So-
 
 [01:24:58] Art Bell:  
 People are that way. All right, we got to do this, so let's do it.

@@ -1033,7 +1033,13 @@ Right, but you also don't think they're really going to use it. You think they'r
 Well, I really think that their goal is to accomplish what Muhammad accomplished with the destruction of Khaybar and then the taking of Mecca. It is said in the Hadith, and this may sound ridiculous, but this is the Hadith. First of all, God took the world, says Muhammad, and unrolled it to me like a scroll, and He brought its far ends together on either side, and He promised me all of this. That's one of the passages in the Hadith, and that shows up about six times in the Hadith. There's another one that says God promised me Constantinople and Rome, and it took 700 years of patient work for Islam to finally take Constantinople. It took it in 1453, 700 years after Muhammad's death. It never gave up on the project. It worked steadily on the project for 700 years, and eventually God rewarded Islam for its patience. Next comes Rome. That means Europe. That means Europe. And why is Oriana Fallaci living in New York City, not Italy? Because Italy is too cowardly to allow her to live there after she said some nasty but true things about the Muslims. The French also are kowtowing to Islam in many, many ways. Thank God for the headscarf thing at least.
 
 [01:16:43] Art Bell:  
-Yeah, well, I'm not surprised at anything the French do. You mentioned earlier that Condi Rice is apparently being quite successful in her talks with China, so far. And Russia. If we were privy right now to some of the diplomacy going on between the United States, Russia, and China about what's happening in the Middle East right now, what kind of talk would we be hearing?
+Yeah, well, I'm not surprised at anything the French do. You mentioned earlier that Condi Rice is apparently being quite successful in her talks with China-
+
+[01:16:56] Howard Bloom:  
+So far as we can tell at the moment.
+
+[01:16:56] Art Bell:  
+And Russia. If we were privy right now to some of the diplomacy going on between the United States, Russia, and China about what's happening in the Middle East right now, what kind of talk would we be hearing?
 
 [01:17:08] Howard Bloom:  
 You know, that's beyond my comprehension. I don't know what kind of deals they are making. I don't know what they're using. I mean, for one thing, there's an argument that you or I would use if we were in Condoleezza's position. Condoleezza Rice's position. Iran having a nuclear capability with missiles that right now have a 1,200-mile range and will very shortly have an 1,800-mile range. Do you know who that brings right into their target zone? Russia and China, much more rapidly than it brings in Western Europe. And that is something that I would bring up at length with the Russians and the Chinese.

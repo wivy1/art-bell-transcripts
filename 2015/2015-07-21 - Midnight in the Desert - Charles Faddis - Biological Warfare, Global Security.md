@@ -641,13 +641,13 @@ Yeah, well, and you're also going to have you're also going to face the fact aga
 Right.
 
 [01:05:36] Charles Faddis:  
-So maybe there was a strike and civilians were killed because there's no such thing as a war without unintended consequences, except in the movies, I guess. But maybe nobody was killed except militants, except targets that we knew were there. But by the time the ISIS or the Taliban is done portraying that strike, you know they're going to bill it as you just blew up a nursery school. You just killed a, you know, a family on their way to the mosque. They are going to absolutely sell it locally as oh my God, here's another example of American brutality.
+So maybe there was a strike and civilians were killed because there's no such thing as a war without unintended consequences, except in the movies, I guess. But maybe nobody was killed except militants, except targets that we knew were there. But by the time the ISIS or the Taliban is done portraying that strike, you know they're going to bill it as "You just blew up a nursery school. You just killed a, you know, a family on their way to the mosque." They are going to absolutely sell it locally as "Oh my God, here's another example of American brutality."
 
 [01:06:18] Art Bell:  
 Sure,
 
 [01:06:19] Charles Faddis:  
-All these people were just sitting around and doing nothing, and they never hurt anyone, and they were all murdered by the Americans. And that's you can't stop that. That's just going to happen every time you attack.
+"All these people were just sitting around and doing nothing, and they never hurt anyone, and they were all murdered by the Americans." And that's you can't stop that. That's just going to happen every time you attack.
 
 [01:06:31] Art Bell:  
 All right, if you were in a position and you could be the one advising the president, or even better yet, you could simply implement policies that would win policies that would get rid of eventually ISIS, what would you think we should be doing?

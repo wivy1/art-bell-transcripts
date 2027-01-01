@@ -484,7 +484,7 @@ I mean, people need to understand how important this is. For example, yourself, 
 Yes. I'm sure that you were sort of crushed, were you not, by the? I mean, we haven't talked since California.
 
 [00:26:14] Caller 2 (Jim):  
-Well, here's I mean the super quick summary is that most of the patients are following what our attorney general said. He said that the laws aren't changing. The Supreme Court doesn't affect the state law, but it really does. I'm not. I won't go into my long explanation here. But you know, for example, when I go into a planning department to try to open a dispensary, I used to be able to tell them that it's not totally against federal law because of this pending case. Now we can't use that argument.
+Well, here's I mean the super quick summary is that most of the patients are following what our attorney general said. He said that the laws aren't changing: the Supreme Court doesn't affect the state law. But it really does. I'm not. I won't go into my long explanation here. But you know, for example, when I go into a planning department to try to open a dispensary, I used to be able to tell them that it's not totally against federal law because of this pending case. Now we can't use that argument.
 
 [00:26:37] Art Bell:  
 Right.
