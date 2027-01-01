@@ -2281,7 +2281,7 @@ May I add something at this moment?
 Yeah, sure.
 
 [02:37:49] Jonathan Reed:  
-You know, Dan McEvoy is a great man. He is a great friend, and he has sacrificed a lot for me. And there are a lot of others who have sacrificed a lot, plus their lives. There are nine people who gave their life to help me, and other researchers who gave me support who are no longer with us. Also, some of these people were murdered, in my opinion, to keep this from coming out to the public. You know, these are people like Wendell Stevens and Donald Ware and John, Doctor John Mack and Zecharia Sitchin, Dan McEvoy, Dave Thomas, Zachariah Enoch. These are all people from all over the world who gave me their time and found out that what I was saying was true. And they gave their lives to protect me and to get this truth out. And I thank them forever.
+You know, Dan McEvoy is a great man. He is a great friend, and he has sacrificed a lot for me. And there are a lot of others who have sacrificed a lot, plus their lives. There are nine people who gave their life to help me, and other researchers who gave me support who are no longer with us. Also, some of these people were murdered, in my opinion, to keep this from coming out to the public. You know, these are people like Wendelle Stevens and Donald Ware and John, Doctor John Mack and Zecharia Sitchin, Dan McEvoy, Dave Thomas, Zachariah Enoch. These are all people from all over the world who gave me their time and found out that what I was saying was true. And they gave their lives to protect me and to get this truth out. And I thank them forever.
 
 [02:38:56] Art Bell:  
 There's been so much controversy around this case. All right, Doctor Reed, we're going to take some calls. If that's okay with you?
