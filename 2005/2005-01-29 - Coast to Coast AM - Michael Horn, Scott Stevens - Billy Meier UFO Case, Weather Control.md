@@ -1640,7 +1640,7 @@ You sure can.
 And that's these guys at work.
 
 [01:47:19] Art Bell:  
-And you think that's all right? What would you, assuming that with scalar technology of some sort, you could do what we see right here? What effect would that have on a hurricane onshore like that?
+And you think that's- All right. What would you- Assuming that with scalar technology of some sort, you could do what we see right here, what effect would that have on a hurricane onshore like that?
 
 [01:47:31] Scott Stevens:  
 Well, in this case, it was the function of weakening it. You're disturbing the airflow around the center to slow it down. You could have the opposite effect if you basically turned the mode around and you could stimulate the storm so it remained much stronger than it would be otherwise, because the energy is going to be dissipated within friction on the ground and the absence of its source, which is the warm ocean water. So you could replace that source of energy with this technology to keep the storm going longer than it would be otherwise, or you can do as what we see in this case, and begin to shoot holes into it.

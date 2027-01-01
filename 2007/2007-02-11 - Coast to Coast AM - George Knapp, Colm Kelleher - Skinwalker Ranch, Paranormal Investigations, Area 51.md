@@ -715,10 +715,10 @@ Yeah, I approach it the same way. Area 51. Is it still there?
 Well, of course it's there. It's still a vital base in our national security apparatus. It is still as busy as ever, contrary to some erroneous reports. The planes leave the Janet terminal every day and fly out there, and they fly back at night. The buses still go up that dirt road. There are thousands of people there. You can see from satellite photos that they've installed new facilities. They're expanding, building things underground.
 
 [01:23:00] Art Bell:  
-Yeah, there was this big story, George, as you know. There was a big story that oh no, what was going on at Area 51 had been moved to somewhere in Utah or somewhere in New Mexico or whatever. You're saying it's not true, right?
+Yeah, there was this big story, George, as you know. There was a big story that oh no, what was going on at Area 51 had been moved to somewhere in Utah or somewhere in New Mexico or whatever. You're saying it's not true.
 
 [01:23:14] George Knapp:  
-I think that guy from Popular Mechanics went up a wrong road, found nobody there, and concluded that Area 51 had somehow shut down. And boy, was he mistaken! I think perhaps the stuff we're talking about, if in fact there were ever any recovered alien vehicles out there, that they probably have been moved somewhere else or stuck in a closet somewhere, for the simple reason that so many people still go out there looking for it. So if you wanted to test fly that stuff, it would seem you'd have to find a place deeper in the test site or some other base without so much attention.
+Right. I think that guy from Popular Mechanics went up a wrong road, found nobody there, and concluded that Area 51 had somehow shut down. And boy, was he mistaken! I think perhaps the stuff we're talking about, if in fact there were ever any recovered alien vehicles out there, that they probably have been moved somewhere else or stuck in a closet somewhere, for the simple reason that so many people still go out there looking for it. So if you wanted to test fly that stuff, it would seem you'd have to find a place deeper in the test site or some other base without so much attention.
 
 [01:23:47] Art Bell:  
 From the investigation you did do way back when, is there any doubt in your mind that they were flying craft and testing craft that had been recovered or obtained one way or the other from elsewhere?

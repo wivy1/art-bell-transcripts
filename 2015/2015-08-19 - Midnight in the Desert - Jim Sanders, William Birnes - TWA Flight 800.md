@@ -458,7 +458,13 @@ Yes.
 And if they couldn't see those two words, then everything they did in seizing all the stuff-the my phone records and FedEx records and everything-that allowed them to find one of my most significant source. Every that would all been illegal, and they'd had to throw it out. But if they simply couldn't see those two words in that newspaper, we even took it into court, and my attorney takes it up to the judge and points us, see, Judge, right there. and the judge. So what? So that's the kind of stuff that we had to deal with, including the purging of the jury of anybody who was smart enough, which doesn't take a lot of brains to figure out that the government may cover up. And the judge intensely interviewed everybody, threw out more than half the juror on her own jury pool on her own because she only wanted jurors who believed that the government couldn't engage in a cover up. She said, "I will not have a jury in my room in which any juror believes that the government is capable of doing such a thing."
 
 [00:37:24] Art Bell:  
-You know, guys. Once I would say that. Hold on a second. I would say there was a day in my life, and I'm pretty old now, 70. There was a day in my life when I never, in a million years, would believe the government was capable of a cover-up. In fact, when the FBI would come out and you know do their little speech as they used to do in the older days about who they just caught, I bought every you know word, hook, line, and sinker. The government, I mean, this was America. There are government. They can't do any wrong. So there was a day like that in America for those of us who were old enough, and that day is not today.
+You know, guys, once I-
+
+[00:37:25] William Birnes:  
+That's prejudice. And that's prejudice.
+
+[00:37:26] Art Bell:  
+I would say that. Hold on a second. I would say there was a day in my life, and I'm pretty old now, 70. There was a day in my life when I never, in a million years, would believe the government was capable of a cover-up. In fact, when the FBI would come out and you know do their little speech as they used to do in the older days about who they just caught, I bought every you know word, hook, line, and sinker. The government, I mean, this was America. There are government. They can't do any wrong. So there was a day like that in America for those of us who were old enough, and that day is not today.
 
 [00:38:04] Jim Sanders:  
 Yeah, Bill and I are both your age, and I know for a fact that's exactly the way I well I was brought up to believe exactly what you're saying. And if I hadn't first gone through investigating an old cover-up from World War II, having to do with prisoners of war, and hadn't seen how they come after you, me as a journalist when you're doing something that old. Why would they do such a thing, you know? Type thing. If I hadn't had that in my background, I doubt that I would have been able to slog through this.

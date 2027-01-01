@@ -1588,7 +1588,7 @@ They're thinking that's more important than what's going on over there.
 Well, you can't control the headlines now, can you? And I'm sure that a lot of the presidential candidates are upset with it as well. It steals the news cycle for many days to come.
 
 [01:50:56] Caller 16 (Jeff):  
-Yeah, and I think what needs to happen is that they want to if they want a global caliphate fight. I can't pronounce that word. We need to have a global crusade, and we can't be afraid to say that word anymore. That's what it will take.
+Yeah, and I think what needs to happen is if they want a global caliphate- I can't pronounce that word- we need to have a global crusade, and we can't be afraid to say that word anymore. That's what it will take.
 
 [01:51:12] Art Bell:  
 Well, that's what they're doing against us right now. Essentially, is a crusade.

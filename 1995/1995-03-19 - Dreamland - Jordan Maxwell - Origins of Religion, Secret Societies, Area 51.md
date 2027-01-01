@@ -1305,9 +1305,21 @@ I'm fine. I can't believe I got through. My name is Randy in New Orleans.
 Yes, Randy.
 
 [01:27:37] Caller 16 (Randy):  
-The comment I'd like to make: Jordan was the first person I have heard that had the same concerns I've had. I've got a brother who's an assistant U.S. attorney, and I had an ex-stepbrother who was a federal judge.
+The comment I'd like to make: Jordan was the first person I have heard that had the same concerns I've had. I've got a brother who's an assistant U.S. attorney, and I had an ex-stepfather who was a federal judge.
 
-And the penal judicial system in America is such a disgrace. All the people that fill the prisons in America are basically there for drugs and for all these minor offenses and so forth. And the few few percentages of hard-core criminals that can't be, you know, conditioned with therapy and released into society, if they cleared out all the people that didn't belong, basically, there'd be so much room for people that do belong. Plus maybe white-collar crime to me, which is, you know, total total insanity. That's the first time I heard anyone else making those sort of comments. I agree with you 100%. And totally agree. Okay, you- it's funny. My stepfather, who was a federal judge, would go around, you know, putting drug dealers in jail for 30 years, and then come home and get drunk, you know. And I'd see this and go, it just doesn't make sense to me, you know.
+And the penal judicial system in America is such a disgrace. All the people that fill the prisons in America are basically there for drugs and for all these minor offenses and so forth. And the few few percentages of hard-core criminals that can't be, you know, conditioned with therapy and released into society, if they cleared out all the people that didn't belong, basically, there'd be so much room for people that do belong. Plus maybe white-collar crime to me, which is, you know, total total insanity. That's the first time I heard anyone else making those sort of comments.
+
+[01:28:27] Jordan Maxwell:  
+Well, I agree with you 100%.
+
+[01:28:28] Caller 16 (Randy):  
+And it's-
+
+[01:28:29] Jordan Maxwell:  
+Totally agree.
+
+[01:28:29] Caller 16 (Randy):  
+Okay, you- it's funny. My ex-stepfather, who was a federal judge, would go around, you know, putting drug dealers in jail for 30 years, and then come home and get drunk, you know. And I'd see this and go, it just doesn't make sense to me, you know.
 
 [01:28:41] Jordan Maxwell:  
 Oh, I know.

@@ -1873,8 +1873,11 @@ On everything that has ever happened,
 [02:20:16] Gary E. Schwartz:  
 With the following proviso. Whether or not we have the structure to resonate with it, will depend upon our capacity to connect with it. Well, that no, that's the crit. It's very important to understand. It's just like two tuning forks, and we use this very explained in detail in our book. Imagine, for example, you've got two tuning forks of the same physical structure. You strike one, the second one will resonate. But if you've got 10 other tuning forks that are of different shapes and sizes, only the one that is the selective one, that has the same structure, if you will, therefore quote the same systemic memory, will actually resonate with the information. The sound will get to all of the tuning forks, but whether or not a particular tuning fork resonates in response and then builds a selective memory is going to, in part, depend upon the processing of that signal.
 
-[02:21:15] Caller 3 (Michael):  
-All right, I'm with that. I'm sorry, but you're switching from oranges to apples.
+[02:21:15] Art Bell:  
+All right, I'm with that.
+
+[02:21:17] Caller 3 (Michael):  
+I'm sorry, but you're switching from oranges to apples.
 
 [02:21:20] Gary E. Schwartz:  
 No, no, no, no. On the contrary, the whole model.

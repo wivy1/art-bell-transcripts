@@ -997,7 +997,13 @@ Apparently, it's close enough to yours.
 I mean, are nobody's taking flights?
 
 [00:52:19] Art Bell:  
-So then you could, for example, personally give the order to nuke a new Kabul and any other city of size in Afghanistan, virtually wiping out the whole country.
+So then you could, for example, personally give the order to nuke Kabul and any other city of size in Afghanistan, virtually-
+
+[00:52:29] Caller 14 (Stu):  
+Without a doubt.
+
+[00:52:30] Art Bell:  
+Wiping out the whole country.
 
 [00:52:31] Caller 14 (Stu):  
 Yes.

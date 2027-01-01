@@ -1110,7 +1110,19 @@ They have to work with us to help us get the hearings so that we can be heard, s
 And even if that means violating their agreements,
 
 [01:29:07] George Zeiler:  
-Congress has the ability to give them immunity and waive the implications of those that is true agreements that is certainly true. That is why the congressional hearings and the method that Dr. Greer is going forward with is the correct way to do it. It's difficult. We have to get mainstream people to understand that we are doing the science. You see, the government controls the scientific community and that it funds the university projects. It funds the projects for the military. So if they step into areas that they don't want them to, they cut their funding off.
+Congress has the ability to give them immunity and waive the implications of those-
+
+[01:29:16] Art Bell:  
+That is true.
+
+[01:29:17] George Zeiler:  
+Agreements.
+
+[01:29:18] Art Bell:  
+That is certainly true.
+
+[01:29:19] George Zeiler:  
+That is why the congressional hearings and the method that Dr. Greer is going forward with is the correct way to do it. It's difficult. We have to get mainstream people to understand that we are doing the science. You see, the government controls the scientific community and that it funds the university projects. It funds the projects for the military. So if they step into areas that they don't want them to, they cut their funding off.
 
 [01:29:59] Art Bell:  
 Okay. Here is another angle, George. Here's another way of looking at it that might or might not be true. Our government is charged with protecting us against terrorists, other enemy nations, people who would wish us harm or dead, and we know there are plenty of those out there. That's our job to protect us with the military against threats of that sort. Now, with regard to UFOs, there are a lot of people who believe well the government knows about them, but cannot do a damn thing about them. In other words, the technology in use is so far beyond even their understanding that they are defenseless against them and what they wish to do. Whether it's picking up cows, shining lights or beams on people like Stan or whatever all else they do, our government can't do a damn thing about it. And because they are defenseless, they choose to ignore the fact of their existence publicly altogether because they can't do anything about it.

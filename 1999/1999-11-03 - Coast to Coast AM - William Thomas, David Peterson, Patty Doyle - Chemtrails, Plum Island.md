@@ -647,7 +647,10 @@ Oh yeah.
 And he outlined the fact there's a level five.
 
 [01:02:08] William Thomas:  
-Oh, he and the director, Mr. Torres, in another meeting, openly said, "Oh yes, this is a this is a level five facility." Patty, however, got a different response when she called Plum Island. What did you get, Patty?
+Oh, he and the director, Mr. Torres, in another meeting, openly said, "Oh yes, this is a this is a level five facility." Patty, however, got a different response when she called Plum Island.
+
+[01:02:23] Art Bell:  
+What did you get, Patty?
 
 [01:02:25] Patty Doyle:  
 Well, the representative said she never heard of level five, and she had to get back to me. She says, "We'll call you back," and she got in touch with Dr. Kiley. And when she called back, she said, "Oh, he was laughing. There's no level five. We're a level three facility." So then I told her about what I had heard at the meeting, and she said, "Well, you must have misunderstood." And they tried to just put it down.

@@ -349,7 +349,7 @@ Yes. Okay.
 HU, HU, HU.
 
 [00:44:09] Art Bell:  
-Mm. HU, HU, HU. All right. So, where do you want to go? There are so many places we can go from here. I think dream intrusion is a great place to go. Is it possible? And I know you're going to say yes that somebody can actually enter your dream. This is frightening, really. It is frightening. Enter your dream and influence you, or even worse, somebody with evil intentions can harm you in the dream state. That's going to take a lot of explaining.
+Mm. HU, HU, HU. All right. So, where do you want to go? There are so many places we can go from here. I think dream intrusion is a great place to go. Is it possible (and I know you're going to say yes) that somebody can actually enter your dream? This is frightening, really. It is frightening. Enter your dream and influence you, or even worse, somebody with evil intentions can harm you in the dream state? That's going to take a lot of explaining.
 
 [00:44:43] Nicole Sebastian:  
 Yes, yes, indeed. You know, dream intrusion, and it's real. It's easy to identify, actually, Art, when someone has a dream or nightmare. You know, let's just call it a dream, anyhow. When an individual has a dream and it's so out of character. That is how you know and identify dream intrusion. The dream you have is so out of character for you, your state of consciousness, your typical dreams. That's how you know. Maybe you know you're in the dream, and all of a sudden, you know you're having sex with your boss in the dream state, and it's something you know that would never enter your mind. It has never entered your mind, and it's something so out of character. That's how you know dream intrusion has occurred.

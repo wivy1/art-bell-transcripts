@@ -2128,7 +2128,13 @@ That's a good question, you know. And I would say that the majority of people pr
 Here's somebody with a physical malady. Al, about three years ago, went to my room, took a two-hour nap. When I woke up, my whole right side, the whole right side of my torso, was paralyzed. Doctors have no idea why. Today, I'm about 90% back to normal. Any thoughts?
 
 [02:34:44] Albert Taylor:  
-See, that to me doesn't sound like the paralysis that I'm talking about. This is a real physical malady because the paralysis that I'm talking about, all it takes is for someone to touch you, or a loud noise, or for you, like I said, to concentrate on moving a small part of your body to completely 100% reconnect. If you are awake and you've had the paralysis and you wake up and you're still partially paralyzed, I would say that's definitely or more of a medical problem.
+See, that to me doesn't sound like the paralysis that I'm talking about.
+
+[02:34:48] Art Bell:  
+This is a real physical malady.
+
+[02:34:48] Albert Taylor:  
+That sounds like something else because the paralysis that I'm talking about, all it takes is for someone to touch you, or a loud noise, or for you, like I said, to concentrate on moving a small part of your body to completely 100% reconnect. If you are awake and you've had the paralysis and you wake up and you're still partially paralyzed, I would say that's definitely or more of a medical problem.
 
 [02:35:12] Art Bell:  
 All right.

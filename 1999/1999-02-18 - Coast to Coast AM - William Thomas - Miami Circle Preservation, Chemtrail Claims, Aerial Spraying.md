@@ -719,7 +719,7 @@ Do they linger? Do they spread out and thicken rather than dissipate? It's very 
 Yep.
 
 [01:08:43] William Thomas:  
-And yet, people in the last two years have been looking up in the sky, grabbing their neighbors, pointing cameras and video cameras at something that they know are not contrails. And I guess the short answer is you'll know instinctively or in your gut that these are strange. These do not act like contrails. If they linger, if they spread out, well, you know, aircraft that you're observing lay down grid patterns over hours and X's in the sky. You know something extraordinary is taking place.
+And yet, people in the last two years have been looking up in the sky, grabbing their neighbors, pointing cameras and video cameras at something that they know are not contrails. And I guess the short answer is you'll know instinctively or in your gut that these are strange. These do not act like contrails. If they linger, if they spread out, if the aircraft that you're observing lay down grid patterns over hours and X's in the sky, you know something extraordinary is taking place.
 
 [01:09:21] Art Bell:  
 Well, all right. Could a person run inside and escape the effects, or is this one of those things where it falls on farmers' fields, it falls on the food that cows sit out there and munch on, and gets into the food chain, etc., etc., and so forth and so on. In other words, are you saving yourself from whatever might be in this horrid little witch's brew by going inside, or are you going to partake of it no matter what you do?

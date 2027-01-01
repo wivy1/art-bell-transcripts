@@ -1832,7 +1832,7 @@ Charlie, what are you doing?
 The policeman is helping me with my math.
 
 [00:59:34] Unknown Speaker 33 (recording):  
-What did I tell you about going on the phone?
+What did I tell you about playing on the phone?
 
 [00:59:37] Unknown Speaker 32 (recording):  
 It's the mother.
@@ -1850,7 +1850,7 @@ Another case of a very nice 911 dispatch.
 Oh, that was really nice.
 
 [00:59:52] Leland Gregory:  
-I just love the ending though. "Charlie, what are you doing?" "Nice policeman's helping me with my math."
+I just love the ending though. "Charlene, what are you doing?" "Nice policeman's helping me with my math."
 
 [00:59:59] Art Bell:  
 She was a cute little one, wasn't she?

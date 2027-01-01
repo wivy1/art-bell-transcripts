@@ -1102,7 +1102,7 @@ Yeah, that we were going to be released and sent to Fort Knox to the processing 
 And under what conditions were you discharged?
 
 [00:45:39] Vance Davis:  
-Well, this is the interesting part. They never charged us with AWOL. They charged us. They never charged us with failure to repair. In other words, failure to report to work. On my DD-214,
+Well, this is the interesting part. They never charged us with AWOL. They charged us-never, they never charged us with failure to repair. In other words, failure to report to work. On my DD-214,
 
 [00:45:53] Art Bell:  
 Yeah,

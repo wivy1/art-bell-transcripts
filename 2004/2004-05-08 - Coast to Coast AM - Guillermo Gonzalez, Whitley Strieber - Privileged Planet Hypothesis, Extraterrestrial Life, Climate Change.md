@@ -1890,7 +1890,7 @@ Mm-hmm. All right, fair enough.
 But so yeah, I'm not an expert in this area. But
 
 [02:17:10] Art Bell:  
-All right, there are a couple of things more than a little puzzling to the scientific community right now, and they would include animal mutilations that have gone on and crop circles. We well understand some were done by humans, and we also seem to understand that some were not formed by humans, without question. So, some kind of natural phenomena or something else, but not nothing that's been explained.
+All right, there are a couple of things more than a little puzzling to the scientific community right now, and they would include animal mutilations that have gone on and crop circles. We well understand some were done by humans, and we also seem to understand that some were not formed by humans, without question. So, some kind of natural phenomena or something else, but not- nothing that's been explained.
 
 [02:17:41] Guillermo Gonzalez:  
 I remain skeptical of those. I mean, I've heard of. I mean, I've certainly read about them and heard about cattle mutilations and crop circles. But again, I remain unconvinced.

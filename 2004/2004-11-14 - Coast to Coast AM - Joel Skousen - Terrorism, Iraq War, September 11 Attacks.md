@@ -2350,7 +2350,13 @@ Yeah, but what I'm saying is it's a natural skew as the votes come in from the n
 The exit pollings come in before those votes, and the difference was between the exit polling and those votes.
 
 [02:49:35] Art Bell:  
-Yeah, but there's no divergence. There's no guarantee with any poll, even an exit poll, that it's going to be like the final poll, the vote itself, right?
+Yeah, but there's no guaran-
+
+[02:49:36] Joel Skousen:  
+There was a divergence.
+
+[02:49:37] Art Bell:  
+There's no guarantee with any poll, even an exit poll, that it's going to be like the final poll, the vote itself, right?
 
 [02:49:45] Joel Skousen:  
 But it was within 1% in all the other states except the five, and that's what makes it suspicious.
