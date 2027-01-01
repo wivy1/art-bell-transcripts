@@ -772,7 +772,7 @@ Because personally, I have had some interesting experiences along those lines, l
 Wow, your mind is open to reincarnation. That's a path unto itself. All right, here's something Donnie sends on the computer. Donnie in Sedalia, ask your guest about Anton LaVey's deathbed confession and accepting Jesus Christ on his deathbed. It's all over YouTube and the internet. So if the Church of Satan, if this is true, the Church of Satan is bunk.
 
 [01:22:40] Blanche Barton:  
-Well, there you go. I am here to tell you that I was present in those final moments, and there was no deathbed confession. There was no hallelujah. I see. I see it all now. There was no. Oh my God! Please forgive me. He had become more determined and more committed to his philosophy as he grew older because he saw the way that the world was going, and he knew that he needed to be a voice for that.
+Well, there you go. I am here to tell you that I was present in those final moments, and there was no deathbed confession. There was no "Hallelujah. I see. I see it all now." There was no "Oh my God! Please forgive me." He had become more determined and more committed to his philosophy as he grew older because he saw the way that the world was going, and he knew that he needed to be a voice for that.
 
 [01:23:08] Art Bell:  
 Okay. Terry, somewhere out there, you're on the air with Blanche. Where are you?

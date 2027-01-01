@@ -578,7 +578,7 @@ Okay, what I'm about to tell you may be now irrelevant because he's widened the 
 That's interesting,
 
 [00:37:08] Art Bell:  
-Isn't it? On where the shot came from. Now, I got an email today that said, dear, a person calling in about the use of the technology to triangulate the sniper's position is right. The U.S. Army has, or maybe had, a mobile version of the system because we used it in Kosovo to locate sniper fire and call in artillery strikes on the sniper's position. Had you heard anything about this, or could this?
+Isn't it? On where the shot came from. Now, I got an email today that said, "Dear Art, person calling in about the use of the technology to triangulate the sniper's position is right. The U.S. Army has, or maybe had, a mobile version of the system because we used it in Kosovo to locate sniper fire and call in artillery strikes on the sniper's position." Had you heard anything about this, or could this?
 
 [00:37:33] Candice DeLong:  
 No, that's absolutely fascinating, and I know nothing about it, but I'm going to learn more.

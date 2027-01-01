@@ -2266,7 +2266,7 @@ All right. See you.
 Tonight's program may come under the category of be very, very careful what you ask for. I thought we'd talk just a little bit about monsters, but it's gotten way out of control. I mean, way out of control. This is freaky stuff, and we'll be right back.
 
 [01:51:04] Art Bell:  
-Next caller, I actually know the name of. He's Jay in Akron, Ohio, and he just fast blasted me. The following got a weird story for you. I hit a UFO with my car. If you'd like to chat with me about it, call so and so, and I've got the number. And actually, I've got Jay online. Hello there, Jay.
+Next caller, I actually know the name of. He's Jay in Akron, Ohio, and he just fast blasted me the following: "Got a weird story for you. I hit a UFO with my car. If you'd like to chat with me about it, call so and so," and I've got the number. And actually, I've got Jay online. Hello there, Jay.
 
 [01:51:23] Caller 8 (Jay):  
 Hi, Art.

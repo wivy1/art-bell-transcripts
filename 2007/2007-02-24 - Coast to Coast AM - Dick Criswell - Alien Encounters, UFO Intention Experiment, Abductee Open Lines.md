@@ -1868,7 +1868,7 @@ Well, I don't know what to say. Another weird one.
 That,
 
 [02:06:19] Art Bell:  
-Yeah, I appreciate the call, and I'm getting reports now. Yes, Art, it's true. Fox News did broadcast news of the event which transpired again over Chicago O'Hare Airport. Now, this surely cannot be the previous incident. If they're reporting this again tonight, apparently there's something else going on over O'Hare. Let's see. Confirming the Fox report, Art. This is DJ. It aired just before 8 p.m. Eastern. It was a story of the recent sightings. Overall, okay, maybe it was. The reporter covered both sides. Ended with the special effects of pretending that he was getting beamed up. Well, of course. Wildcard line, you're on the air.
+Yeah, I appreciate the call, and I'm getting reports now. "Yes, Art, it's true. Fox News did broadcast news of the event which transpired again over Chicago O'Hare Airport." Now, this surely cannot be the previous incident. If they're reporting this again tonight, apparently there's something else going on over O'Hare. Let's see. "Confirming the Fox report, Art. This is DJ. It aired just before 8 p.m. Eastern. It was a story of the recent sightings over O-" Okay, maybe it was. "The reporter covered both sides. Ended with the special effects of pretending that he was getting beamed up." Well, of course. Wildcard line, you're on the air.
 
 [02:07:06] Caller 28:  
 Is this Art?

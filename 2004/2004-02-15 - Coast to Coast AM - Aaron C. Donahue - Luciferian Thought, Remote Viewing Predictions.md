@@ -1299,7 +1299,7 @@ No Planet X.
 No Planet X whatsoever. I've looked at it from number of times. Does not exist. We're not going to tilt. We destroy ourselves. We go extinct because we do it to ourselves. Because we overpopulated the planet, we destroyed our ecosystem. Our eco balance is gone. It can't return.
 
 [01:36:13] Art Bell:  
-There are many who will Fast Blast an email. Oh, baloney! There's tons of empty space out there. This planet can it can support billions more people. Don't worry about it. A lot of those.
+There are many who will Fast Blast an email: "Oh, baloney! There's tons of empty space out there. This planet can - it can support billions more people. Don't worry about it." A lot of those.
 
 [01:36:26] Aaron C. Donahue:  
 It's amazing, isn't it? And I'm not trying to say that they're less anyway. What I'm trying to say is they need to study a little more. They need to study more about our ecosystem. I find it interesting that we're learning more about say Mars than we are about crustacean in the bottom of the ocean. And we need to, you know, we need to pay attention to our own planet because you know when this theater closes, there's no place left to go. You can't colonize Mars; it's got a different gravitational field. Sperm cannot-its motility cannot function properly in a different gravitational field. We've evolved to be here. We need to take care of our planet. We need to tend our garden now, and it's desperate. It's abs-it's an absolute desperate thing. It's a no-brainer.
