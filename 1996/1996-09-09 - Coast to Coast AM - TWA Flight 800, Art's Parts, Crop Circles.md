@@ -1755,7 +1755,13 @@ I mean, your premise here is that we would have no enemy, so they'd say goodbye.
 Yeah. Yeah.
 
 [01:41:52] Art Bell:  
-Uh, I I don't I don't necessarily buy all that, and Iran would still be there, and probably whoever would take over in Iraq would not necessarily ultimately be friendly to us, so I don't know. Look, I'm not saying we should have taken the army out totally, or totally disabled Iraq, but in terms of dusting Saddam, yes, sir, I think we had to do that. I mean, instead of planting all kinds of CIA guys and spending billions of dollars and all that baloney, yeah, if you're going to kill him, kill him.
+Uh, I I don't I don't necessarily buy all that, and Iran would still be there, and probably whoever would take over in Iraq would not necessarily ultimately be friendly to us, so I don't know. Look, I'm not saying we should have taken the army out totally, or totally disabled Iraq, but in terms of dusting Saddam, yes, sir, I think we had to do that. I mean, instead of planting all kinds of CIA guys and spending bazillions of dollars and all that baloney.
+
+[01:42:18] Caller 21:  
+Yeah, spending millions of dollars and then it being bungled.
+
+[01:42:21] Art Bell:  
+Yeah, if you're going to kill him, kill him.
 
 [01:42:23] Caller 21:  
 Yeah,

@@ -2294,10 +2294,22 @@ Yeah.
 Silly thing.
 
 [02:26:18] Whitley Strieber:  
-Steve Schiff, yeah. Steve Schiff comes along and he gets a GAO investigation going, and the GAO comes back and says all the records from the Roswell Army Airfield are missing from 1947 to 1952.
+Steve Schiff, yeah. Steve Schiff comes along and he gets a GAO investigation going, and the GAO comes back and says all the records from the Roswell Army Airfield-
+
+[02:26:30] Art Bell:  
+Are missing.
+
+[02:26:31] Whitley Strieber:  
+From 1947 to 1952 are m-
 
 [02:26:34] Art Bell:  
-Are missing. Yeah, they really did say that, folks. That was, yeah, that's right, the totality of their explanation: they're inexplicably missing, and that's it.
+Are missing. Yeah, they really did say that, folks. That was-
+
+[02:26:38] Whitley Strieber:  
+Yeah, that's right in the report.
+
+[02:26:38] Art Bell:  
+The totality of their explanation: they're inexplicably missing, and that's it.
 
 [02:26:46] Whitley Strieber:  
 I asked Congressman Schiff, I said, "What does that mean to you?" And he says it means that there's a cover-up and it's real.

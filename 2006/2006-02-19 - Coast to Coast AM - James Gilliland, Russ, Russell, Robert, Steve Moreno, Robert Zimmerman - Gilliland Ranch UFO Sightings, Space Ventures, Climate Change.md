@@ -821,10 +821,16 @@ Suppose the day comes when even Robert Zimmerman says, "All right, my back is br
 Well, it depends. You also have to then start analyzing what are the specific consequences of the global warming you have predicted is going to occur, and a lot of it is today is always addressed in doom and gloom. We're all going to die.
 
 [00:52:13] Art Bell:  
-Well, I don't know.
+I don't think-
 
 [00:52:14] Robert Zimmerman:  
-No, I will say this. I lived in Russia, for example.
+Well, you know, I will say this.
+
+[00:52:15] Art Bell:  
+I don't think anybody said that.
+
+[00:52:15] Robert Zimmerman:  
+If I lived in Russia, for example.
 
 [00:52:17] Art Bell:  
 Nobody said that.

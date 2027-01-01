@@ -198,7 +198,7 @@ Thirdly, could it be some form of investigation or research being carried on by 
 Well, I think you dismissed the predator theory pretty well. But
 
 [00:21:18] John Altshuler:  
-Not many cases. There are plenty of them that are in fact considered to be due to unknown causes, and therefore people conclude alien intervention that are in fact predator. There are a lot of them that are in fact predator. I went down to a few in Los Alamos. Clearly, there was there was odd.
+Not many cases. There are plenty of them that are in fact considered to be due to unknown causes, and therefore people conclude alien intervention that are in fact predator. There are a lot of them that are in fact predator. I went down to a case in Oklahoma and it was clearly predator. It was obvious.
 
 Then the one for cult behavior. I am continually in the process of trying to learn more about cults because I know precious little about them, and there isn't that much known about them except the fact that when cult sacrifices take place, they generally go for two areas. From what I've been able to learn, one of them is the heart, and the second are the sex organs, because it gives courage and special powers for the cultist to be able to be involved in eating or raising the blood of the animal that is being sacrificed.
 

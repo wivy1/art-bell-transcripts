@@ -809,10 +809,10 @@ No, because we don't want to get involved in that civil war.
 Well, then we haven't stopped any aggression, then.
 
 [01:09:13] Caller 4 (Doc Democrat):  
-Well, we cert we extended that thirty-third no-fly zone. We're just down in the south part, down
+Well, we cert we extended that thirty-third no-fly zone there, parallel.
 
-[01:09:19] Art Bell:  
-South part of the country, Doc. Has nothing to do with the Kurds.
+[01:09:18] Art Bell:  
+Well, it's down in the south part of the cou- down south part of the country, Doc. Has nothing to do with the Kurds.
 
 [01:09:21] Caller 4 (Doc Democrat):  
 It's going to make it harder for him to go into Saudi Arabia or Kuwait again or Jordan. And the thing of it is-

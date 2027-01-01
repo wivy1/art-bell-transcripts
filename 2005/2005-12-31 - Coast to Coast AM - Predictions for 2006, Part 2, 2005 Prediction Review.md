@@ -326,7 +326,7 @@ Wasn't 50. Was it 51? Let me see.
 Yeah, it was 51.
 
 [00:15:17] Art Bell:  
-Fifty-one. Yeah, that's. No, Pope passes away in May or June was fifty-one.
+Fifty-one. Yeah, that's. No, "Pope will pass away in May or June" was fifty-one.
 
 [00:15:24] Caller 5 (Erin):  
 Oh well, then fifty-two. About.

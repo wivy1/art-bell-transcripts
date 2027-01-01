@@ -305,7 +305,7 @@ I got this thing down here by 1,000 feet. I've been planning this thing now. I'm
 I wouldn't be surprised. You're making a mistake.
 
 [00:30:59] Caller 3 (Jimmy Joe) (recording):  
-Somebody down there. He's got some afterburners on because I can see him. He's about 5 miles out. That old boy's cranking. Yes, sir. And I see something opening up here on the ground. It's a. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the. With the ground and just they're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a- Hold on here, I got- I gotta make this turn.
+Scrambling somebody down there. He's got some afterburners on because I can see him. He's about 5 miles out. That old boy's cranking. Yes, sir. And I see something opening up here on the ground. It's a. I'm pretty low now. I'm starting to pick up all kind of buildings down here. I see something here is level with the. With the ground and just they're opening this thing up. There looks like something's coming up out of that. I can't tell you what it is. It must be on some kind of a- Hold on here, I got- I gotta make this turn.
 
 [00:31:34] Art Bell (recording):  
 All right.

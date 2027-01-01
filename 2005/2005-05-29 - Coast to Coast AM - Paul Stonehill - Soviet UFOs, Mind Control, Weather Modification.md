@@ -921,7 +921,7 @@ Yeah. Yeah. Yeah. It's Fate Magazine has my article back in 1994.
 Do you know the methods that were used?
 
 [01:41:55] Paul Stonehill:  
-Electromagnetic waves. I listed quite. I did good translation work. Believe me, it caused me a lot of headaches. But they do use a lot of electromagnetic waves and some other technologies. Crude. You know, there was no accountability, but at the same time, they wanted to keep it secret. My fear is that someone would get into private hands again as they as Russia fell out, and there were reports later in Russia, post communist Russia, that this politician or that politician was trying to use it. I think our people were also interested, and the United States government.
+Electromagnetic waves. I listed quite. I did good translation work. Believe me, it caused me a lot of headaches. But they do use a lot of electromagnetic waves and some other technologies. Crude. You know, there was no accountability, but at the same time, they wanted to keep it secret. My fear is that some of it got into private hands again as they as Russia fell out, and there were reports later in Russia, post communist Russia, that this politician or that politician was trying to use it. I think our people were also interested, and the United States government.
 
 [01:42:32] Art Bell:  
 Oh, I'm sure. I'm sure we were interested. Anything that could control minds. Do you have any idea how successful these efforts were?

@@ -96,7 +96,7 @@ Why not?
 Perhaps. You know, it's interesting. We don't take the Russians seriously. We think that because they need money, that they will- that they don't dare oppose us militarily. But last I checked, you can't kill someone with a billion dollars.
 
 [00:12:28] Art Bell:  
-A billion dollars? Well, depending on how you use it. Now, we have so far devoted about $500 million to the bombing campaign in Yugoslavia, and we have killed others successfully.
+A billion dollars? Well, depending on how you use it. Now, we have so far devoted about $500 million to the bombing campaign in Yugoslavia, and we have killed rather successfully.
 
 [00:12:39] Jeffrey Nyquist:  
 Well, you know what? It's interesting. We think in dollar terms.
