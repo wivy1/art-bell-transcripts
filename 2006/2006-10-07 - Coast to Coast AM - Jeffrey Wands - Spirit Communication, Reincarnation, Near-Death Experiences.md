@@ -873,7 +873,7 @@ Out of our time frame, so -
 Yeah, meaning in our lifetime.
 
 [01:18:08] Art Bell:  
-That's right. So it could be hundreds of years, thousands of years.
+That's right. So it could be hundreds of years, thousands of years?
 
 [01:18:13] Jeffrey Wands:  
 I would say probably the hundreds would be probably realistic.

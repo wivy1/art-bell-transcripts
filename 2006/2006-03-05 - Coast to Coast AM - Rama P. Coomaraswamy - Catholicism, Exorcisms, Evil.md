@@ -1430,7 +1430,7 @@ Okay. Again, coming back to the church's problem with pedophilia and priests, Fa
 Well, I think it's because they are not using the sacraments because they're incapable of, as we say, confecting the sacraments.
 
 [01:29:26] Art Bell:  
-So, so it's so far off course, Father, that in essence, the church and its representatives are are being disproportionately having this visited upon them in some sort of vengeful act.
+So, so it's so far off course, Father, that in essence, the church and its representatives are are being disproportionately having this visited upon them in some sort of vengeful act?
 
 [01:29:42] Rama P. Coomaraswamy:  
 Well, I think I don't know if it's being visited upon them, but I think they seem to certainly be involving themselves in these acts. These acts require the acquiescence of their will, so I don't think it's visited upon them so much as the fact that they wish to do these things.

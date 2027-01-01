@@ -1513,7 +1513,7 @@ Mm.
 were the portal to the underworld of Xibalba to the Mayans, and every you know detritus of their lives was you know thrown into this cenote, as well as you know ceremonial and sacrificial Acts, you know, committed around these locations, and so we find all kinds of things inside these caves.
 
 [01:33:54] Art Bell:  
-And human remains survive the test of salt water and whatever currents may or may not be inside a cave.
+And human remains survive the test of salt water and whatever currents may or may not be inside a cave?
 
 [01:34:04] Jill Heinerth:  
 Well, in many of these caves, the artifacts are actually in the best possible conservation environment they can be in because they're below a layer of water and in water that's anoxic, so there's no oxygen. So they're preserved and they don't decompose until we bring them out. So we try to leave artifacts always in place, untouched, undisturbed, until the right scientists and conservators can take charge and make a decision whether they want to bring something out.
