@@ -286,7 +286,13 @@ Aha. Weather?
 No, it's not. You know, a magnetic storm does not mean that we're going to have a hurricane.
 
 [00:29:28] Art Bell:  
-I'm sorry, I should have. I meant climate, so I should have really said that. But you're thinking yes. You're thinking yes, huh?
+I'm sorry, I should have. I meant climate, so I should have really said that.
+
+[00:29:32] Ramon E. Lopez:  
+But climate definitely.
+
+[00:29:32] Art Bell:  
+But you're thinking yes. You're thinking yes, huh?
 
 [00:29:35] Ramon E. Lopez:  
 There's evidence and there's also physical mechanisms. How would this work? That's plausible. That fits within physical laws. So yeah, there's a mechanism and there's some evidence that, yes, when the sun has greater magnetic activity, the Earth warms up. So global warming's a fact. It's been observed. Earth is getting warmer. The real question is how much was caused by humans, versus how much was being caused by the sun.

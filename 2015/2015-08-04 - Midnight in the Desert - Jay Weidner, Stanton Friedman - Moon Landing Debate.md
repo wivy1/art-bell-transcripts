@@ -1413,7 +1413,13 @@ Entirely different situation. The kind of radiation, the energy levels of the ra
 Of course, even then, even then, at Fukushima, there's a farmer that only lives 2 miles away. He's still there because he wanted to take care of his animals, and the animals are all still alive, and he's still alive. Just saying, you know, he's only 2 miles away.
 
 [02:00:57] Stanton Friedman:  
-You're right. It's not totally deadly because there's an accident and a large release of radiation. Doesn't mean everybody keels over. This is not Hiroshima or Nagasaki. Entirely different situation.
+You're right. It's not totally deadly because there's an accident and a large release of radiation. Doesn't mean everybody keels over.
+
+[02:01:04] Jay Weidner:  
+We're in total agreement.
+
+[02:01:06] Stanton Friedman:  
+This is not Hiroshima or Nagasaki. Entirely different situation.
 
 [02:01:10] Art Bell:  
 All right, you two.

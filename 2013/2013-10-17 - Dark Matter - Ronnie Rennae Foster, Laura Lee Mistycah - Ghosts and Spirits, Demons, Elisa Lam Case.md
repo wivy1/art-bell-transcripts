@@ -533,7 +533,13 @@ But you know what? We're on your show, and we're very, very happy. We're very ha
 And I'm happy to have you. All right. So now, I guess let's finish up on this. You know, I'm just having such a hard time understanding this. Okay, a guy in the hotel was taken over, and then help me understand. He then somehow took her over. I mean, because she wasn't acting rationally at all. I mean, people are saying things like they think she was trying to get to the emergency phone box. Whatever. She wasn't acting rationally in that video moments before she was before her life ended. I guess. So that means either he influenced her, he sent something to her, he was in some way controlling her, or I'm making too much out of it. I don't know which, but you tell me.
 
 [00:48:56] Ronnie Rennae Foster:  
-I don't think you're making too much out of it. But it wasn't the man himself; it was the entity, the puppet master, that took over through his eyes. It was almost was so weird because the vision I got was this regular guy who really was kind of a little creepy, anyway. But just still a human being was then taken over by this evil puppet master type crypto thing, and through his eyes, she- I saw her in the vision look at his eyes, and there was almost like a mesmerization that went on. And she saw the evil, she saw the dark black evilness, and she freaked. But he had that control. The minute she looked in his eyes, he then was able to do his little puppet master thing, and those hands started wringing and swaying and doing.
+I don't think you're making too much out of it. But it wasn't the man himself; it was the entity-
+
+[00:49:03] Laura Lee Mistycah:  
+The puppet master.
+
+[00:49:05] Ronnie Rennae Foster:  
+That took over through his eyes. It was almost was so weird because the vision I got was this regular guy who really was kind of a little creepy, anyway. But just still a human being was then taken over by this evil puppet master type crypto thing, and through his eyes, she- I saw her in the vision look at his eyes, and there was almost like a mesmerization that went on. And she saw the evil, she saw the dark black evilness, and she freaked. But he had that control. The minute she looked in his eyes, he then was able to do his little puppet master thing, and those hands started wringing and swaying and doing.
 
 [00:49:53] Art Bell:  
 Right, right.
