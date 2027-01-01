@@ -692,10 +692,10 @@ Mm-hmm.
 And upon close examination, found out, uh-oh, no gun, so he throws one down. Would your inclination at that point be to cover for him or to go to internal affairs?
 
 [01:18:09] Mark Fuhrman:  
-Well, I think it's a hard question.
+Well, I think-
 
-[01:18:12] Art Bell:  
-I know.
+[01:18:11] Art Bell:  
+It's a hard question, I know.
 
 [01:18:12] Mark Fuhrman:  
 Yeah, neither one. First thing is, is that type of shooting occurs in America quite often.

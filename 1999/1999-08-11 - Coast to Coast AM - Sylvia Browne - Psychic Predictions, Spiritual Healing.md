@@ -1154,7 +1154,7 @@ Well, that was my question because I have always believed that it was a gift fro
 Oh, of course it is.
 
 [01:32:37] Caller 5 (Jenny):  
-Because I've run across people that they think you're-I don't know if you have any ability, you're some evil, weird person.
+Because I've run across people that they think you're- I don't know- if you have any ability, you're some evil, weird person.
 
 [01:32:46] Sylvia Browne:  
 Well, you see, not to get-
