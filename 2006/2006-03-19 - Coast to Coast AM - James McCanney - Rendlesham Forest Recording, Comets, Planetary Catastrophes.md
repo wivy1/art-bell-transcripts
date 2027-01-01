@@ -440,8 +440,11 @@ And it just keeps welling and welling and welling into a planetary catastrophe, 
 [00:19:11] Art Bell:  
 I remember when I started doing a talk show long ago, and people used to make the kind of statements that you just made, and I would go, "Oh, come on! It's maybe a lot of things, but it's still America." Now, you know, now I don't know. Maybe that maybe that sentiment fits, and man, that's one sad thing to contemplate. That you know, it's not America, not the America we knew. This will chill you, I promise. Hold on, get close to the radio, turn the volume up a little bit, because coming up, I don't think you've ever, ever heard this. 26 years ago, you know, I take my own program seriously. Bentwaters occurred 26 years ago, 1980. and last night it was a kick butt show. I hope you got to hear it. If you didn't, go back and listen to the archives about Bentwaters. Now, listen to me carefully. What you're about to hear is Rendlesham. Now, this is a military unit that responded, and they're out in the forest in Rendlesham, and it's obviously a military unit. Now, after we talked about it on the show last night, I said, "My God, there's a tape of this," and he said, "Yes, oh yes." And so, as I say, I take my own show seriously. I went on the web immediately after the program and listened. I went, "Oh my God!" You know, it's like the audience has got to hear this. Now, the first part of it's going to be difficult to hear, but then it'll begin to sort of clear up, and you'll get used to listening to it after a moment. What I'd like you to do is kind of curl around your radio and listen very carefully, because again, you're going to hear a military unit responding to a UFO landing report, finding some physical evidence, and then oh my God, at the end they're going to actually see them themselves. You're also going to hear them taking a Geiger counter reading. So I mean, this is dramatic stuff. It's about 17 minutes. Here it is. 26 years ago, here's what happened.
 
-[00:21:40] Rendlesham patrol recording:  
-150 feet or more from the initial, I should say, suspected impact point. Having a little difficulty, we can't get the Light-all to work. There seems to be some kind of mechanical problem. I'm going to send back another light. Meantime we're gonna take some readings with the Geiger counter and, uh, chase around the area a little bit. Wait for the Light-all to come back in. Six. Standing up for the security distress. That's marked one of the clients.
+[00:21:40] Charles Halt (recording):  
+150 feet or more from the initial, I should say, suspected impact point. Having a little difficulty, we can't get the Light-all to work. There seems to be some kind of mechanical problem. Gonna send back, get another Light-all. Meantime we're gonna take some readings with the Geiger counter and, uh, chase around the area a little bit. Wait for another Light-all to come back in.
+
+[00:22:02] Rendlesham patrol recording:  
+Six. Standing up for the security distress. That's marked one of the clients.
 
 [00:22:08] Charles Halt (recording):  
 Okay, we're now approaching the area within about 25, 30 feet. What kind of readings do we get? Anything?
@@ -453,7 +456,28 @@ Just minor clicks.
 Minor clicks.
 
 [00:22:15] Rendlesham patrol recording:  
-You want me to go the left way after this? No. Reading impressions. There's one. Is that all the bigger they are? Well, there's one more well-defined. Security control. We're still getting clicks. Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three.
+You want me to go the left way after this? No.
+
+[00:22:17] Charles Halt (recording):  
+Where are the impressions?
+
+[00:22:18] Rendlesham patrol recording:  
+There's one.
+
+[00:22:19] Charles Halt (recording):  
+Is that all the bigger they are?
+
+[00:22:21] Bruce Englund (recording):  
+Well, there's one more well-defined.
+
+[00:22:23] Rendlesham patrol recording:  
+Security control.
+
+[00:22:25] Charles Halt (recording):  
+We're still getting clicks.
+
+[00:22:26] Rendlesham patrol recording:  
+Click. I'm trying to put these up. I can't. Okay. Thanks. All right. Thank you. six. Three.
 
 [00:22:35] Charles Halt (recording):  
 Can we read that on the scale?
@@ -461,8 +485,11 @@ Can we read that on the scale?
 [00:22:36] Monroe Nevels (recording):  
 Yes, sir, we're now on the five-tenths scale and we're reading about third, fourth increment.
 
-[00:22:46] Rendlesham patrol recording:  
-Okay, we're still comfortably safe here. Can you tell them to have a Light-all full of gas ready? Getting security. Can you hear me?
+[00:22:46] Charles Halt (recording):  
+Okay, we're still comfortably safe here.
+
+[00:22:48] Rendlesham patrol recording:  
+Can you tell them to have a Light-all full of gas ready? Getting security. Can you hear me?
 
 [00:22:57] Monroe Nevels (recording):  
 Sorry, just still minor readings on the second indentation.
@@ -504,19 +531,34 @@ That's the best deflection of the needle I've seen yet.
 Okay, can you give me an estimation? We're on the .5 scale. We're getting...
 
 [00:23:51] Rendlesham patrol recording:  
-At approximately 0125 hours, we're getting right at a half of a milli... this point. I haven't seen it go any higher. Let's go farther.
+At approximately 0125 hours...
+
+[00:23:57] Monroe Nevels (recording):  
+We're getting right at a half of a milli...
+
+[00:24:04] Charles Halt (recording):  
+... this point. I haven't seen it go any higher.
+
+[00:24:13] Rendlesham patrol recording:  
+Let's go farther.
 
 [00:24:14] Charles Halt (recording):  
 Okay, we'll go out toward the-
 
-[00:24:15] Rendlesham patrol recording:  
+[00:24:15] Monroe Nevels (recording):  
 Now it's picking up.
 
 [00:24:17] Charles Halt (recording):  
 This is out toward the number one indentation where we first got the strongest reading. Yeah, it's similar to what we got in the center.
 
-[00:24:29] Rendlesham patrol recording:  
-Cut it apart. This may be in the center. Looks like an area here. Possibly it could be a blast. The thinner sound. Here, you got to take it. My fingers, buddy. You too. Up to what? Seven. What? Just jumped up to- It jumped up to seven tenths here.
+[00:24:29] Monroe Nevels (recording):  
+Right in the pod. This may be in the center.
+
+[00:24:32] Bruce Englund (recording):  
+This looks like an area here. Possibly it could be a blast. It's in the center of the triangle.
+
+[00:24:37] Rendlesham patrol recording:  
+It's hard to tell. Here, you got to take it. My fingers, buddy. You too. Up to what? Seven. What? Just jumped up to- It jumped up to seven tenths here.
 
 [00:24:45] Charles Halt (recording):  
 Seven tenths, right here in the center?
@@ -527,20 +569,26 @@ Uh-huh.
 [00:24:48] Charles Halt (recording):  
 We found a small blast. What looks like a blasted or scruffed up area here. We get very positive readings. See, is that here in the center?
 
-[00:24:57] Rendlesham patrol recording:  
+[00:24:57] Bruce Englund (recording):  
 Yes, it is. This is what we would assume would be the dead center.
 
 [00:25:00] Monroe Nevels (recording):  
 Just picking up more as you go along the whole area here now.
 
-[00:25:06] Rendlesham patrol recording:  
-Up to seven tenths, or seven, seven units. It's called on the .5 scale. Okay, why don't we do this? Why don't we make a sweep? Here, I got the gloves on now. Let's make a sweep out around the whole area, about ten foot out. Make a perimeter run around it, starting right back here at the corner, back at the first corner where we came in. It's go right back here. Don't let depend on you counting the clicks. Right. Okay, let's. I'm positive it's getting out of. Then I put the light on it and sweep around it. It was
+[00:25:06] Charles Halt (recording):  
+Up to seven tenths, or seven, seven units, let's call it, on the .5 scale. Okay, why don't we do this? Why don't we make a sweep? Here, I got the gloves on now. Let's make a sweep out around the whole area, about ten foot out. Make a perimeter run around it, starting right back here at the corner, back at the same first corner where we came in. Let's go right back here. Gonna have to depend upon you counting the clicks.
+
+[00:25:39] Rendlesham patrol recording:  
+Right. Okay, let's- I'll tell you as it gets louder. Then I can put the light on it and sweep around it. It was
 
 [00:25:44] Rendlesham patrol recording:  
 Flying. Put it on the ground every once in a while. This looks like an abrasion on the tree.
 
 [00:25:55] Rendlesham patrol recording:  
-Okay, we'll catch that one way back. It's going around. Hold on, hit it there. I got the interest right over here. It looks like an abrasion pointing into the center. It is. Landing area. It may be old though. There's sap marks or something on it. It's going back around. And... Yeah, this is an awkward thing to use, isn't it? I don't want to see how carried I'm actually on my ears, but...
+Okay, we'll catch that one way back. It's going around. Hold on, hit it there. I got the interest right over here. It looks like an abrasion pointing into the center. It is. Landing area. It may be old though. There's sap marks or something on it. It's going back around. And... Yeah, this is an awkward thing to use, isn't it?
+
+[00:26:27] Monroe Nevels (recording):  
+... See, I carry it on my ears, but this one broke.
 
 [00:26:39] Charles Halt (recording):  
 Are we getting any further? I'm going to shut the recorder off until we find something.
@@ -578,8 +626,8 @@ Each one of these trees that face into the blast, what we assume is a landing si
 [00:27:24] Charles Halt (recording):  
 See anything? Let's go around the circle here. Turn it back down here.
 
-[00:27:30] Rendlesham patrol recording:  
-Pick it up.
+[00:27:30] Monroe Nevels (recording):  
+Picking up some.
 
 [00:27:32] Charles Halt (recording):  
 Let me see that. That's kind of funny. That's- you're right about the abrasion. I've never seen a tree that's- never seen a pine tree that's been damaged react that fast.
@@ -609,24 +657,39 @@ Okay, from now on, let's identify that as point number one. That stake there. So
 Yes, sir.
 
 [00:28:02] Rendlesham patrol recording:  
-Okay. Closest to the Woodbridge base. Point one. Point one. Let's go clockwise from there. Point two. Point two. So this tree is between point two and point three.
+Closest to the Woodbridge-
+
+[00:28:02] Charles Halt (recording):  
+Okay. Closest to the Woodbridge base.
+
+[00:28:05] Rendlesham patrol recording:  
+Be point one.
+
+[00:28:06] Charles Halt (recording):  
+Be point one. Let's go clockwise from there.
+
+[00:28:09] Rendlesham patrol recording:  
+Point two.
+
+[00:28:10] Charles Halt (recording):  
+Point two. So this tree is between point two and point three.
 
 [00:28:13] Rendlesham patrol recording:  
-Zero. That two other trees there with twenty. You find the movement. Tell them negative at this time.
+... and two other personnel requesting ... at your location.
 
-[00:28:18] Rendlesham patrol recording:  
-We'll tell them when they can come out here. We don't want them out here right now. The sample you're going to mark. This sample number one. Yes. Have them cut it off and include some of that sap and all. Is between indentation 2 and 3 on a pine tree about 5 feet away, about 3 1⁄2 feet off the ground. There's a round abrasion on the tree about 3 1⁄2, 4 inches in diameter. It looks like it might be old, but strange as a crystalline pine sap has come out that fast.
+[00:28:19] Rendlesham patrol recording:  
+Tell them negative at this time. We'll tell them when they can come out here. We don't want them out here right now. The sample you're going to mark. This sample number one. Yes. Have them cut it off and include some of that sap and all. Is between indentation 2 and 3 on a pine tree about 5 feet away, about 3 1⁄2 feet off the ground. There's a round abrasion on the tree about 3 1⁄2, 4 inches in diameter. It looks like it might be old, but strange as a crystalline pine sap has come out that fast.
 
 [00:28:59] Charles Halt (recording):  
 There's other trees here that are damaged in a similar fashion.
 
-[00:29:01] Rendlesham patrol recording:  
+[00:29:01] Bruce Englund (recording):  
 Yes, all facing in toward the center of the landing site.
 
 [00:29:04] Charles Halt (recording):  
 Okay, why don't you take a picture of that and remember your picture, and you got to be writing this down. It's going to be on the tape.
 
-[00:29:09] Rendlesham patrol recording:  
+[00:29:09] Bruce Englund (recording):  
 You got a tape measure with you?
 
 [00:29:11] Charles Halt (recording):  
@@ -662,8 +725,53 @@ Maybe one or two.
 [00:29:44] Charles Halt (recording):  
 Interesting.
 
-[00:29:46] Rendlesham patrol recording:  
-The indentations look like something twisted as it got, you know, as it sat down on them. Looks like someone took something and sat it down and twisted it from side to side. Very strange. We're looking at the same tree we took the sample off with this. What do you call it, star scope? Starlight. Get the definite heat reflection off the tree, about three to four feet off the ground. Yes. Where the spot is, same place. Same spot. We're getting the heat. Spot on the tree directly behind us. I picked up the same thing. One off to your right. All right. Look, three trees in the area, immediately adjacent to the site, within 10 feet of the suspected landing site. We're picking up heat reflection off the trees. Like five and up. What's that again? Well, shine the light on again, Bob. When you turn the light on, the spot, and then when you want them- Okay, turn the light off. You'll notice the white- You're right. There's a white streak on the tree. Indicates.
+[00:29:46] Charles Halt (recording):  
+The indentations look like something twisted as it got, you know, as it sat down on them. Looks like someone took something and sat it down and twisted it from side to side. Very strange. We're looking at the same tree we took the sample off with this. What do you call it, star scope?
+
+[00:29:59] Bruce Englund (recording):  
+Starlight.
+
+[00:30:00] Charles Halt (recording):  
+You're getting a definite heat reflection off the tree, about three to four feet off the ground?
+
+[00:30:05] Bruce Englund (recording):  
+Yes, where the spot is.
+
+[00:30:06] Charles Halt (recording):  
+Same place where the spot is, we're getting a heat-
+
+[00:30:08] Rendlesham patrol recording:  
+And the spot on the tree directly behind us, I picked up the same thing, and one off to your right. All right, let me-
+
+[00:30:14] Charles Halt (recording):  
+Three trees in the area, immediately adjacent to the site, within 10 feet of the suspected landing site. We're picking up heat reflection off the trees.
+
+[00:30:20] Bruce Englund (recording):  
+Give me light, Bob-
+
+[00:30:22] Charles Halt (recording):  
+What's that again?
+
+[00:30:25] Bruce Englund (recording):  
+Well, shine the light on again, Bob.
+
+[00:30:28] Charles Halt (recording):  
+What, you having trouble-
+
+[00:30:28] Bruce Englund (recording):  
+Colonel... Get... right on the spot, and then when you want them-
+
+[00:30:32] Charles Halt (recording):  
+Okay, turn the light off.
+
+[00:30:33] Bruce Englund (recording):  
+You'll notice the white-
+
+[00:30:44] Charles Halt (recording):  
+You're right. There's a white streak on the tree.
+
+[00:30:45] Rendlesham patrol recording:  
+Indicates.
 
 [00:30:46] Charles Halt (recording):  
 Let me turn around to this tree over here now. Just a second. Which direction? Tree. I can see it. Give me a little side light, so I can find the tree. Okay, off.
@@ -672,15 +780,16 @@ Let me turn around to this tree over here now. Just a second. Which direction? T
 Alpha 2 Security.
 
 [00:31:02] Charles Halt (recording):  
-I've lost the tree. Okay, stop,
+I've lost the tree. Okay, stop, stop. Light off. Hey, this is eerie.
 
-[00:31:03] Rendlesham patrol recording:  
-Stop. Light off. Hey, this is eerie. What's the?
+[00:31:15] Rendlesham patrol recording:  
+Why don't you do the pod spots?
 
-Odd spot.
+[00:31:18] Charles Halt (recording):  
+This is strange. Here, someone want to look at the spots in the ground? Oops. Watch you don't step-
 
-[00:31:13] Rendlesham patrol recording:  
-This is strange. Here, tell me one look at the spots in the ground. Oops. Watch your step. Don't walk all over the place, sir. Here's the line, step. Okay, let's step back and not walk all over. Come back here, let me put a beam on them. You got to be back ten or fifteen feet. See it? Okay, fine. Okay, lights off. He took this long to document. What do you think about the spot?
+[00:31:23] Rendlesham patrol recording:  
+Don't walk all over the place, sir. Here's the line, step. Okay, let's step back and not walk all over. Come back here, let me put a beam on them. You got to be back ten or fifteen feet. See it? Okay, fine. Okay, lights off. He took this long to document. What do you think about the spot?
 
 [00:31:47] Rendlesham patrol recording:  
 Yeah. I see the first spot.
@@ -703,35 +812,104 @@ Slight increase in light at spot number one. Let's go look at spot number two. S
 [00:32:38] Charles Halt (recording):  
 Okay, get focused on it. Tell me when. Okay.
 
-[00:32:43] Rendlesham patrol recording:  
-Lights on. Let's see if we get on it. Just a slight increase. Try to center. Center spot. Well, it really isn't centered. This is the center spot. It really isn't the center. It's slightly off center. It's right there. Okay. I'm going to get you reading on it right there. Okay. Tell me when you're ready. Okay, light's on. This is the center spot we're looking at now. We're almost to center. Slight increase there. This is slightly off center toward the one-two side. It's some type of an abrasion or something in the ground where the pine needles are all pushed back, and we get a high radiact or high reading about deflection of two to three, maybe four, depending on the point of it. Yes. You said there's a positive aftereffect? Yes, there is definitely. That's on the center spot. There is an aftereffect. What does that mean? Means when the lights are turned off, once we are focused in and allow time for the eyes to adjust, we are getting an indication of a heat source coming out of that center spot, as which will show up on the.
+[00:32:43] Charles Halt (recording):  
+Lights on. Let's see what we get on it.
+
+[00:32:52] Rendlesham patrol recording:  
+Slight increase.
+
+[00:32:53] Charles Halt (recording):  
+Just a slight increase?
+
+[00:32:56] Rendlesham patrol recording:  
+Try the center.
+
+[00:32:58] Charles Halt (recording):  
+The center spot. Well, it really isn't the center. It's slightly off center. It's right there.
+
+[00:33:05] Rendlesham patrol recording:  
+Okay. I'm going to get your reading on it right there. Okay. Tell me when you're ready. Okay, light's on. This is the center spot we're looking at now. We're almost to center. Slight increase there. This is slightly off center toward the one-two side. It's some type of an abrasion or something in the ground where the pine needles are all pushed back, and we get a high radiact or high reading about deflection of two to three, maybe four, depending on the point of it. Yes. You said there's a positive aftereffect? Yes, there is definitely. That's on the center spot. There is an aftereffect. What does that mean? Means when the lights are turned off, once we are focused in and allow time for the eyes to adjust, we are getting an indication of a heat source coming out of that center spot, as which will show up on the.
 
 [00:34:02] Charles Halt (recording):  
 Heat or some form of energy. It's hardly heat at this stage of the game.
 
 [00:34:07] Charles Halt (recording):  
-Looking directly overhead, one can see an opening in the trees, plus some freshly broken pine branches on the ground underneath. Looks like someone came off about 15 to 20 feet up. Some small branches, about an inch or less in diameter.
+Looking directly overhead, one can see an opening in the trees, plus some freshly broken pine branches on the ground underneath. Looks like some of 'em came off about 15 to 20 feet up. Some small branches, about an inch or less in diameter.
 
-[00:34:20] Rendlesham patrol recording:  
-Zero one forty-eight, we're hearing very strange sounds out of the farmer's barnyard. Animals. 1:48. Seven. Very, very active, making a awful lot of noise. It wasn't a figmentation. You just saw a light. Where? Right in this position here, straight ahead, in between. There it is again. Watch. Straight ahead off my flashlight right there. There it is. I see it too. What is it? We don't know, sir. Show you. Yeah, it's a strange, small red light. Looks to be maybe a quarter to half mile, maybe further out. And I switch off the light. The light is gone now. It was approximately 120 degrees from the site. Is it back again? Yes, sir. Oh, douse the flashlights then. Let's move out to the edge of the clearing so we can get a better look at it. See if we can get the star scope on it. The light's still there, and all the barnyard animals have gotten quiet now. Yeah,
+[00:34:20] Charles Halt (recording):  
+Zero one forty-eight, we're hearing very strange sounds out of the farmer's barnyard animals.
+
+[00:34:25] Rendlesham patrol recording:  
+1:48. Seven.
+
+[00:34:27] Charles Halt (recording):  
+Very, very active, making a awful lot of noise.
+
+[00:34:29] Bruce Englund (recording):  
+It wasn't a figmentation.
+
+[00:34:31] Charles Halt (recording):  
+You just saw a light. Where?
+
+[00:34:32] Bruce Englund (recording):  
+Yes, sir.
+
+[00:34:32] Charles Halt (recording):  
+Wait a minute. Slow down. Where?
+
+[00:34:34] Bruce Englund (recording):  
+Right in this position here, straight ahead, in between. There it is again. Watch. Straight ahead off my flashlight right there. There it is.
+
+[00:34:44] Charles Halt (recording):  
+I see it too. What is it?
+
+[00:34:46] Bruce Englund (recording):  
+We don't know, sir.
+
+[00:34:47] Rendlesham patrol recording:  
+Show you.
+
+[00:34:48] Charles Halt (recording):  
+Yeah, it's a strange, small red light. Looks to be maybe a quarter to half mile, maybe further out. And I switch off. The light is gone now. It was approximately 120 degrees from the site.
+
+[00:35:00] Bruce Englund (recording):  
+Back again.
+
+[00:35:00] Charles Halt (recording):  
+Is it back again?
+
+[00:35:01] Bruce Englund (recording):  
+Yes, sir.
+
+[00:35:02] Charles Halt (recording):  
+Oh, douse the flashlights then. Let's move out to the edge of the clearing so we can get a better look at it. See if you can get the star scope on it. The light's still there, and all the barnyard animals have gotten quiet now. Yeah,
 
 [00:35:13] Charles Halt (recording):  
 We're heading about 110 to 120 degrees from the site out through to the clearing now. Still getting a reading on the meter, about two clicks. Meter jumped three to four clicks, getting stronger.
 
-[00:35:24] Rendlesham patrol recording:  
+[00:35:24] Bruce Englund (recording):  
 Now it's stopped. Now it's coming up. Hold up, there we go. About approximately four foot off the ground, compass heading of 110 degrees.
 
 [00:35:34] Charles Halt (recording):  
-All right, just turn the meter off. Gotta say that again. About 4 feet off the ground, about 110 degrees, getting a reading of about four clicks.
+All right, just turn the meter off. Gotta say that again. About 4 feet off the ground, about 110 degrees, getting a reading of about four clicks?
 
-[00:35:43] Rendlesham patrol recording:  
-Yes, sir. Yeah, but.
+[00:35:43] Bruce Englund (recording):  
+Yes, sir.
+
+[00:35:44] Rendlesham patrol recording:  
+Yeah, but.
 
 [00:35:45] Rendlesham patrol recording:  
 'Scuse me.
 
 [00:35:46] Rendlesham patrol recording:  
-Now it's down. Now it's down. I think it's something other than the ground. I think it's something. Something very weird. We just found the first night bird we've seen. We're about 150 to 200 yards from the site. Everything else is just deathly calm.
+Now it's dying.
+
+[00:35:47] Charles Halt (recording):  
+Now it's dying. I think it's something other than the ground. I think it's something. Something very weird.
+
+[00:35:52] Charles Halt (recording):  
+We just found the first night bird we've seen. We're about 150 to 200 yards from the site. Everything else is just deathly calm.
 
 [00:35:59] Charles Halt (recording):  
 There is no doubt about it. There's some type of strange flashing red light ahead.
@@ -784,14 +962,20 @@ The beta shield has been removed.
 [00:36:39] Charles Halt (recording):  
 Okay. Pieces are falling off it again.
 
-[00:36:41] Rendlesham patrol recording:  
+[00:36:41] Bruce Englund (recording):  
 It just moved to the right.
 
 [00:36:42] Charles Halt (recording):  
 Yeah.
 
-[00:36:43] Rendlesham patrol recording:  
-Off to the right. Strange. I don't want to get left. Let's push to the edge of the woods up there. Can you undo a lot of lights? Let's do it carefully. Come on.
+[00:36:43] Bruce Englund (recording):  
+Off to the right.
+
+[00:36:44] Rendlesham patrol recording:  
+Strange. I don't want to get left.
+
+[00:36:49] Charles Halt (recording):  
+Let's push to the edge of the woods up there. You wanna do it without lights? Let's do it carefully. Come on.
 
 [00:36:54] Charles Halt (recording):  
 Okay, we're looking at the thing. We're probably about 200 to 300 yards away. It looks like an eye winking at you. Still moving from side to side. And when you put the Starscope on it, it sort of has a hollow center, a dark center... Yeah, like a pupil of an eye looking at you, winking. And the flash is so bright to the Starscope that it almost burns your eye.
@@ -803,7 +987,7 @@ We've passed the farmer's house and are crossing the next field. Now we have mul
 And we're getting what kind of readings? Getting three good clicks on the meter. We're seeing strange lights in the sky.
 
 [00:37:36] Charles Halt (recording):  
-At 2:44, we're at the far side of the farmer's, the second farmer's field, and made sighting again, about 110 degrees. This looks like it's clear off to the coast. It's right on the horizon. Moves about a bit and flashes from time to time. Still steady, red in color. Also, after negative readings in the farmer's field, we're picking up the slight readings, four or five clicks now on the meter. 3:05. We see strange strobe-like flashes to the- Rather sporadic, but there's definitely something there. Some kind of phenomenon. 3:05. At about 10 degrees, horizon directly north, we've got two strange objects, half-moon shape, dancing about with colored lights on them. Guess to be about five to ten miles out, maybe less. The half moons have now turned into full circles, as though there was an eclipse or something there for a minute or two.
+At 2:44, we're at the far side of the farmer's, the second farmer's field, and made sighting again, about 110 degrees. This looks like it's clear off to the coast. It's right on the horizon. Moves about a bit and flashes from time to time. Still steady, red in color. Also, after negative readings in the center of the field, we're picking up the slight readings, four or five clicks now on the meter. 3:05. We see strange strobe-like flashes to the- Rather sporadic, but there's definitely something there. Some kind of phenomenon. 3:05. At about 10 degrees, horizon directly north, we've got two strange objects, half-moon shape, dancing about with colored lights on them. Guess to be about five to ten miles out, maybe less. The half moons have now turned into full circles, as though there was an eclipse or something there for a minute or two.
 
 [00:38:38] Charles Halt (recording):  
 3:15. Now we've got an object about 10 degrees directly south, 10 degrees off the horizon. And the ones to the north are moving. One's moving away from us.
@@ -814,7 +998,7 @@ Moving out fast.
 [00:38:49] Rendlesham patrol recording:  
 This one on the right's heading away too.
 
-[00:38:53] Rendlesham patrol recording:  
+[00:38:53] Charles Halt (recording):  
 They're both heading north.
 
 [00:38:54] Art Bell:  
