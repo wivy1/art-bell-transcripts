@@ -77,7 +77,7 @@ I know about Travis Walton, but I don't know.
 Do you know about Travis? I interviewed extensively. I really interviewed him for a long time, and his boss. This is a really well documented story. They've done lie detectors. Oh, they've really been down the road. I'm convinced that was a real abduction.
 
 [00:08:11] The Amazing Kreskin:  
-I respect your thoughts, but by the way, listen. I have in my family over a dozen people in law enforcement. I have worked in 84 crime cases through the years. I have great respect for law enforcement, but I don't think the lie detector can tell if a person is telling the truth or not. If a person is morally strong or has great fear, they can use the lie detector as a focal point to break them in some way because of the fear of it. And I know polygraphing.
+I respect your thoughts, but by the way, listen. I have in my family over a dozen people in law enforcement. I have worked in 84 crime cases through the years. I have great respect for law enforcement, but I don't think the lie detector can tell if a person is telling the truth or not. If a person is morally strong or has great fear, they can use the lie detector as a focal point to break them in some way because of the fear of it. And I know polygraph experts.
 
 [00:08:42] Art Bell:  
 Can you fool a lie detector?

@@ -164,10 +164,10 @@ No, no big deal. You'll get no argument from me, sir. Not there. I just was thin
 Well, the word I got was they calmly went about after hitting them and shot each one.
 
 [00:19:54] Caller 3:  
-Oh, no kidding!
+Oh, no kidding! After the fact.
 
 [00:19:54] Art Bell:  
-After the fact, in the forehead, you know?
+In the forehead, you know?
 
 [00:19:57] Caller 3:  
 Wow. Well, I read you were going up here in KEX country or KXL, whatever, and yeah, nothing about that.

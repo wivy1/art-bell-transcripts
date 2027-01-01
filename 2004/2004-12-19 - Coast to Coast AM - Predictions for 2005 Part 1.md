@@ -1265,7 +1265,13 @@ It would just - it would crumble a lot of support.
 It sure would.
 
 [00:59:08] Art Bell:  
-I know that. Not wishful thinking. Tony Blair actually came out and apologized. The bad intelligence and bad information that caused the war. He actually came out and apologized, you know, in front of all those guys who go.
+I know that -
+
+[00:59:09] Caller 20 (Annie):  
+And it's not wishful thinking.
+
+[00:59:10] Art Bell:  
+Tony Blair actually came out and apologized. The bad intelligence and bad information that caused the war. He actually came out and apologized, you know, in front of all those guys who go.
 
 [00:59:24] Caller 20 (Annie):  
 Yes.
