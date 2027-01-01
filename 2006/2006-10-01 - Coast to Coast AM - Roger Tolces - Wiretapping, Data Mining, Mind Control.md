@@ -248,11 +248,11 @@ Now, this is a different type of war, of course. But if they were able to return
 [00:35:00] Art Bell:  
 Well, I tend to agree with you, certainly. But as far as giving the government the benefit of the doubt, I hesitate on that one.
 
-[00:35:08] Caller 5 (Jeff):  
-Yeah, yeah. Keep your eyes open.
+[00:35:07] Caller 5 (Jeff):  
+But keep your eyes open.
 
-[00:35:10] Art Bell:  
-That's right. Never. What is it? President Reagan said, "Trust but verify." And with respect to our own government, always, always keep your eye on them. Wildcard line, you're on the air. Hi.
+[00:35:09] Art Bell:  
+Yeah, yeah. Keep your eyes open. That's right. Never. What is it? President Reagan said, "Trust but verify." And with respect to our own government, always, always keep your eye on them. Wildcard line, you're on the air. Hi.
 
 [00:35:24] Caller 6 (Chris):  
 Hello.
