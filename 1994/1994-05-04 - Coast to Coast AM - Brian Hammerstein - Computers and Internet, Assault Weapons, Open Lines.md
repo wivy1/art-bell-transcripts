@@ -4361,10 +4361,10 @@ That's right.
 And it doesn't matter what type of action is behind the tube.
 
 [03:20:30] Art Bell:  
-Well, mortars are tubes, but we can't have those.
+Well, mortars are tubes, but we can't have those. How do you-
 
 [03:20:33] Caller 57 (Charles):  
-Only we certainly can have a mortar. That's not correct.
+No, we certainly can have a mortar. That's not correct.
 
 [03:20:36] Art Bell:  
 Really?

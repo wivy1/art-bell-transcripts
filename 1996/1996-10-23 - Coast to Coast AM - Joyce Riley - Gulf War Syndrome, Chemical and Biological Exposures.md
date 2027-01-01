@@ -929,7 +929,7 @@ Well, I think at this point I need to tell you something very important that pro
 Right.
 
 [01:21:29] Joyce Riley:  
-Western blot test to AIDS. They do not turn positive for AIDS. They get all the symptoms of AIDS.
+Western blot test to AIDS. They do not turn positive for AIDS. They get all the symptoms of AIDS, right to death.
 
 [01:21:35] Art Bell:  
 So the answer, the answer might be they just don't have the right test.

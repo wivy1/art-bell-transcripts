@@ -325,7 +325,7 @@ Yeah,
 Is problematic because it may actually precipitate what otherwise, you never know. There might be some miracle, and it might not be that bad until we make it that bad. It's a dilemma. What do we do?
 
 [00:33:03] Gary North:  
-Well, remember, the code really is broken. Now that the programmers admit, the specialists being paid to fix it are not naive. They're not fixing a fantasyland problem. They're fixing really broken code, and not just in this country, but all over the world. It's not just the U.S.
+Well, remember, the code really is broken. Now, that the programmers admit. The specialists being paid to fix it are not naive. They're not fixing a fantasyland problem. They're fixing really broken code, and not just in this country, but all over the world. It's not just the U.S.
 
 [00:33:20] Art Bell:  
 Right.

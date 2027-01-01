@@ -713,12 +713,15 @@ Or, or more recently the Mujahideen. Doesn't matter. We've done it historically.
 All, all through, all through time, the last 60 years, all we have is a history of manufacturing our next enemy.
 
 [01:11:52] Art Bell:  
-We are, after all, the world's biggest arms dealer. We are
+We are, after all, the world's biggest arms dealer.
 
 [01:11:56] Craig Winn:  
-Indeed.
+We are indeed.
 
 [01:11:56] Art Bell:  
+Distributor, seller.
+
+[01:11:57] Craig Winn:  
 Yeah, we have more weapons of mass destruction than anybody else on the planet.
 
 [01:11:59] Art Bell:  
