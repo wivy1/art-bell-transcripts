@@ -458,7 +458,7 @@ It's Steensen.
 Steensen. Steensen. Steensen.
 
 [00:56:30] Robert Steensen:  
-All right. Trust me, I had a heart problem when I was a kid. Don't worry. Had the hardest time. My I used to call myself Dean Dean when I was a little kid.
+All right. Trust me, I had a hard problem when I was a kid. Don't worry. Had the hardest time. My I used to call myself Dean Dean when I was a little kid.
 
 [00:56:37] Art Bell:  
 Dean Dean. Listen, just before we describe this again, your email address. A lot of people are going to want to talk to you, Robert. Believe me, a lot of people are going to want to talk to you. So what is your email address? How would people in the media get hold of you since you're the guy who broke this?

@@ -2004,7 +2004,7 @@ Well, I have an implant, and I wanted to stress the importance of to your guest 
 Whitley Strieber.
 
 [01:38:02] Caller 29 (Nancy):  
-Thank you. But he ought to keep hers.
+Thank you. That he ought to keep his.
 
 [01:38:06] Art Bell:  
 Well, he's yeah, he's thinking about having it removed. Where is yours?

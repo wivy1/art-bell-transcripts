@@ -359,10 +359,16 @@ Oh, you mean you think we might have gotten one of the doubles?
 Well, it could be you know it could be like the moon landing or something like you know it's just so close to Bush's re-election.
 
 [00:18:18] Art Bell:  
-Would the real Saddam be in a hole like that? I'm not sure that a lot of people. Or would you offer up a double in a hole like that?
+Would the real Saddam be in a hole like that?
+
+[00:18:22] Caller 8 (Jake):  
+I don't think so, Art.
+
+[00:18:22] Art Bell:  
+I'm not sure there are a lot of people- Or would you offer up a double in a hole like that?
 
 [00:18:27] Caller 8 (Jake):  
-Or would you say it, Saddam, just to give yourself some more clout? You know, just to say like, hey, look, we got Saddam.
+Or would you say it's Saddam, just to give yourself some more clout? You know, just to say like, hey, look, we got Saddam.
 
 [00:18:35] Art Bell:  
 Wait a minute. You know, you're not suggesting that we intentionally have.

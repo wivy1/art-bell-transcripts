@@ -2486,16 +2486,16 @@ And I want to know where she got the news. She was one of the most astute histor
 Probably just studied the Sumerians, frankly. I mean, the material's always there on the Sumerians, right? There, the material's always been there. It's just ignored, as I said earlier, because it's so foreign to the Darwinian paradigm of simplicity leading to ever more complexity that it's very hard for teachers to stand up before students and say, "Well, the reality of it is, is that the best culture walked right out of the Stone Age and we went on a gradual downhill slide into the Dark Ages and now we're coming back up again and we're, you know, trying to approach their level of awareness."
 
 [03:25:24] Caller 24:  
-Uh-huh. Well, I got into one heck of a fight with my biology teacher him I didn't spring from no damn monkey.
+Uh-huh. Well, I got into one heck of a fight with my biology teacher. I told him I didn't spring from no damn monkey.
 
 [03:25:32] Lloyd Pye:  
 Well, you're right in that regard.
 
 [03:25:34] Caller 24:  
-And Miss Camoan Camp called me crying out the hall. She said, "What's the matter with you?" I said, "Well, I'll tell you what. So and so said down the hall." And this is what she told me. And then we sprang into about a week and a half study of the Sumerians and how their culture came into Greek mythology and where the gods came from and how they were named and the whole thing. In other words, that that time I've heard you.
+And Miss Camoan Camp called me crying out the hall. She said, "What's the matter with you?" I said, "Well, I'll tell you what. So and so said down the hall." And this is what she told me. And then we sprang into about a week and a half study of the Sumerians and how their culture came into Greek mythology and where the gods came from and how they were named and the whole thing. And this is the first time I've heard this.
 
-[03:26:03] Art Bell:  
-Yep. In other words, that teacher went down exactly the same road that my guest has gone down. And I think that's a verification, at least, of the validity of the theory that two would track down the same road.
+[03:26:02] Art Bell:  
+In other words, that- Yep. In other words, that teacher went down exactly the same road that my guest has gone down. And I think that's a verification, at least, of the validity of the theory that two would track down the same road.
 
 [03:26:15] Lloyd Pye:  
 Well, I think we need to give credit where it's due, which is to Zecharia Sitchin in that regard. And I think what happened is your teacher went a little way down the road, and he went all the way to the end of the line. That's basically the difference.

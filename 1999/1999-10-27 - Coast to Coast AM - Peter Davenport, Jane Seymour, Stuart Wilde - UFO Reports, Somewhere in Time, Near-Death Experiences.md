@@ -122,10 +122,10 @@ It must have been. The interesting thing, this gentleman, I asked him whether, a
 Why, it's not that frequently you get two commercial crews reporting something as serious as that. People better sit back and think about what's going on here. I said this to you, I think, earlier today, and you said the amount of reports I'm getting. You said, Art, I think these may be the last days, is of what I think you said, Peter.
 
 [00:13:50] Peter Davenport:  
-That's the biblical interpretation, or what the Koran says. I hope I'm wrong, Art. I really do. But it's that.
+That's the biblical interpretation, or what the Koran says. I hope I'm wrong, Art. I really do. But-
 
 [00:13:58] Art Bell:  
-It's that serious. That busy.
+It's that-it's that serious? That busy?
 
 [00:13:59] Peter Davenport:  
 It's pretty busy. It fluctuates from day to day, of course, but yesterday was very busy. This is what our listeners have heard is only one report of the five reports we had. Five major reports, four of which were reporting triangular, very large triangular-shaped objects. We took also another report from the state of Mississippi. Very good report from a gentleman who is a commercial pilot. He's a ham radio operator. He and his sons were standing outside at 23:12 Central Daylight Time last night, Tuesday night, and they saw a very very large object come at them.

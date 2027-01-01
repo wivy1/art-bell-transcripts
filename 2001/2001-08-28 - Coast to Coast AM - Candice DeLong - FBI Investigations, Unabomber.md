@@ -2453,10 +2453,10 @@ Well, you know, the thing is, I get asked this all the time. Actually, we have. 
 Yeah, I understand.
 
 [02:12:49] Candice DeLong:  
-No,
+No, I never did.
 
 [02:12:49] Art Bell:  
-I still, I you never did, as the answer.
+I still, I— You never did, is the answer.
 
 [02:12:52] Candice DeLong:  
 No, and I think you know if there is anything like that, it. I have a feeling that would fall under the purview of the United States Air Force.

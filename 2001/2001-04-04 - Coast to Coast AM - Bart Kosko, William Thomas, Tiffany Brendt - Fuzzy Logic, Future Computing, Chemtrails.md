@@ -263,7 +263,13 @@ No one has, except for Will.
 Except for Will, right?
 
 [00:17:43] William Thomas:  
-We got together, Art, and you, and put together a list of questions, the two of us, to present to this person that would allow him to answer key and critical questions again without exposing himself.
+We got together, Art, on that one,
+
+[00:17:45] Tiffany Brendt:  
+And you.
+
+[00:17:46] William Thomas:  
+and put together a list of questions, the two of us, to present to this person that would allow him to answer key and critical questions again without exposing himself.
 
 [00:18:00] Art Bell:  
 Well, all right. Do either one of you think that what we're about to do tonight is going to be dangerous for either you or the gentleman who came to you, Tiffany?

@@ -2195,7 +2195,10 @@ Anyways, Art, great intro to the show with the Tommy Chong Easter egg exploit.
 Yes,
 
 [02:12:03] Caller 7 (Root User):  
-Had to remark about that. But anyways, I have a quick question for Mister Mitnick about a system I'm currently repairing, working on right now. It's a laptop, and it was injected and with probably a really, really technical source code. And I was wondering your thoughts. You when you try to what do you mean by technical source code?
+Had to remark about that. But anyways, I have a quick question for Mister Mitnick about a system I'm currently repairing, working on right now. It's a laptop, and it was injected and with probably a really, really technical source code. And I was wondering your thoughts. You - when you try to put in -
+
+[02:12:25] Kevin Mitnick:  
+What do you mean by technical source code?
 
 [02:12:27] Art Bell:  
 Yeah, apparently he's got something wrong. All right, you're going to have to send us $29.95, and we're going to fix you right up. And what's the problem actually?

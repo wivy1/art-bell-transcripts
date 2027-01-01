@@ -392,7 +392,7 @@ Okay.
 And ask if I don't, you say Malachi, attention, and I will immediately attend to.
 
 [00:34:47] Art Bell:  
-All right. At any rate, so they pick a young.
+All right. At any rate, so they pick a young priest?
 
 [00:34:51] Malachi Martin:  
 Yeah, they used to. Nowadays, it's much more haphazard, Art, because there is no continuing school of study of this. Many bishops do not believe in the devil. Many priests do not believe in the devil or in hell or in the demon or the demonic. They explain it away by, in terms of psychology, or in terms of disease.

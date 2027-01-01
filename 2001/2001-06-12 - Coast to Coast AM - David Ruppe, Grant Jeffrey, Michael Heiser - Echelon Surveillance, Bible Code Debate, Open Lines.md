@@ -1575,16 +1575,28 @@ Then you have a miracle.
 Then you've got a miracle. Now, what Bible code practitioners don't do is they don't tell us beforehand what they're going to get. They don't list the names beforehand that they're going to find. Not only that, but they don't decide on.
 
 [02:14:38] Art Bell:  
-But according to Grant, you would never know ahead of time. He made that case rather strongly that.
+But according to Grant, you would never know ahead of time. He made that case rather strongly that -
 
 [02:14:43] Michael Heiser:  
-But if you know the well, you in other words, I know who the disciples were.
+But if you know the - well, you know -
 
-[02:14:46] Art Bell:  
-In 1920, we would not have known the names.
+[02:14:45] Art Bell:  
+In other words, in other words -
+
+[02:14:46] Michael Heiser:  
+I know who the disciples were.
+
+[02:14:47] Art Bell:  
+In 1920, we would not have known the name Hitler.
 
 [02:14:49] Michael Heiser:  
-Right, but I know who the disciples were. Okay, I know who the disciples were. Hey, I can list the disciples' names, and I can give I can postulate you know the scientific method-a hypothesis. Here's the 12 disciples. Here's, you know, 20 other people associated with the life of Christ. Here's the way their names were spelled, and you got to pick your language. Okay, Grant doesn't do this in his book. He doesn't pick Hebrew or Aramaic, and Aramaic was, of course, the language that was spoken during Jesus' day. He also doesn't pick Greek, that was the language of the New Testament. You got to pick a language, and let's say it's Hebrew. The other problem is he doesn't. The Bible code practitioners will use modern Hebrew vocabulary and count something as a hit, and then they'll turn around and use ancient Hebrew vocabulary for a hit. You got to specify what the names are, how they're spelled, what language, what stage of the language, and then eliminate the accidental hits that Grant talked about earlier-the really short ones. You know, try to get something, you know five letters or above, and then you know finally, and here's where I come in. Get establish the right text, the right data set. If you can do all of that beforehand, and then out on the other end, you get what you hypothesized. That is significant. Okay, what we have is we have people feeding the Hebrew letter sequence into a computer, and then the computer spits out according to whatever you know parameters you put in, and then they go looking. They don't tell you beforehand what they're going to find, and how it's spelled and what language.
+Right, but I know who the disciples were.
+
+[02:14:50] Grant Jeffrey:  
+Not of things that are future. But of things that are past, you'd know.
+
+[02:14:52] Michael Heiser:  
+Okay, I know who the disciples were. Hey, I can list the disciples' names, and I can give I can postulate you know the scientific method-a hypothesis. Here's the 12 disciples. Here's, you know, 20 other people associated with the life of Christ. Here's the way their names were spelled, and you got to pick your language. Okay, Grant doesn't do this in his book. He doesn't pick Hebrew or Aramaic, and Aramaic was, of course, the language that was spoken during Jesus' day. He also doesn't pick Greek, that was the language of the New Testament. You got to pick a language, and let's say it's Hebrew. The other problem is he doesn't. The Bible code practitioners will use modern Hebrew vocabulary and count something as a hit, and then they'll turn around and use ancient Hebrew vocabulary for a hit. You got to specify what the names are, how they're spelled, what language, what stage of the language, and then eliminate the accidental hits that Grant talked about earlier-the really short ones. You know, try to get something, you know five letters or above, and then you know finally, and here's where I come in. Get establish the right text, the right data set. If you can do all of that beforehand, and then out on the other end, you get what you hypothesized. That is significant. Okay, what we have is we have people feeding the Hebrew letter sequence into a computer, and then the computer spits out according to whatever you know parameters you put in, and then they go looking. They don't tell you beforehand what they're going to find, and how it's spelled and what language.
 
 [02:16:19] Art Bell:  
 But Mike, even you, having said all that, looking at a sequence as relevant as the one that Grant read,

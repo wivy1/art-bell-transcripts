@@ -458,7 +458,7 @@ Yeah. Well, I'll tell you what it is. Now that everybody knows about it. Now.
 Okay.
 
 [00:31:47] Amarillo Slim:  
-When we sat down to play, she played me a $100,000 freezeout. We, you had to play with somebody who won or lost it. In other words, you couldn't get winner and go to dinner. You had to stay and play. You know what I'm saying?
+When we sat down to play, she played me a $100,000 freezeout. We, you had to play till somebody won or lost it. In other words, you couldn't get winner and go to dinner. You had to stay and play. You know what I'm saying?
 
 [00:31:58] Art Bell:  
 Sure.

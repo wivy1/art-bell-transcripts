@@ -230,7 +230,7 @@ And then what you got? You got Juan Carlos, the king of Spain.
 If I were to open a Bin Laden line, I would get, I'll bet you an entire string. If I had time tonight, I'd prove it to you. I'd get all kinds of Bin Ladens.
 
 [00:26:35] Caller 3:  
-Well, you know how Clinton had well, you know like the country ain't going to take him down because the economy's good. You know people ain't going to judge him. Well, I think Mr. Bin Laden's going to get judged.
+Well, you know how Clinton had well, you know like the country ain't going to take him down because the economy's good. You know people ain't going to judge him. Well, I think Mystery Babylon's going to get judged.
 
 [00:26:48] Art Bell:  
 All right. Well, I appreciate the call. Thank you. I don't know. It's not the country. It's not the people that want Bill Clinton taken down. It's the Republican majority in the Senate and the House. Whether you like it or not, I do believe the polls. I, you know, I hear people screeching on the air all the time. I don't believe the polls. I don't believe them. Well, they're generally right. About 75% of the people just want this over with, and they're going to drag it out for every, you know, I was going to say ounce of a political asset they can get, but I don't think they're getting much political asset from this. They think they are, apparently, but those who are out to get the president now, I don't think are gaining any political capital from the effort. So, so I don't know. West of the Rockies, you are on the air. Good morning.
@@ -4101,7 +4101,13 @@ Mm-hmm.
 And they said that she has to pay it back because it's a federal government school loan, I think. The government loan.
 
 [03:05:44] Edmund Pankau:  
-Well, the thing is, the if it's a federal government loan, that really doesn't make any difference from any other kind of loan. It's a debt, and number one, you pay those things when and if you can. The first thing you do is pay for your groceries, for you and this and take care of your kids. They can't put you in jail for this. This is not you know 16th century England. And if worst comes to worst, you know they can always restructure that debt. You can file bankruptcy and do a restructure, wipe it out if you have no other choice. Whatever. The credit bureaus, particularly in these collection agencies, use the guise of the federal government to try to collect debts and saying, well, it's the government, and it's no that kind of debt is really no different than any other kind of debt. It's just like a credit card debt.
+Well, the thing is, the if it's a federal government loan, that really doesn't make any difference from any other kind of loan. It's a debt, and number one, you pay those things when and if you can. The first thing you do is pay for your groceries, for you and this and take care of your kids. They can't put you in jail for this. This is not you know 16th century England. And if worst comes to worst, you know they can always restructure that debt. You can file bankruptcy and do a restructure,
+
+[03:06:18] Caller 33 (Dottie):  
+See, I did that-
+
+[03:06:18] Edmund Pankau:  
+wipe it out if you have no other choice. Whatever. The credit bureaus, particularly, and these collection agencies, use the guise of the federal government to try to collect debts and saying, well, it's the government, and it's no that kind of debt is really no different than any other kind of debt. It's just like a credit card debt.
 
 [03:06:39] Caller 33 (Dottie):  
 Okay.
