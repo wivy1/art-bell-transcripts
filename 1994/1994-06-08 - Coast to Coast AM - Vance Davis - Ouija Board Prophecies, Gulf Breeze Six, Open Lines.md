@@ -1447,7 +1447,7 @@ No, Art. I wondered. I'm not a big Pat Robertson fan. I did get the readout from
 Predictions on the computer. Yes,
 
 [00:55:47] Caller 3:  
-And he said June something or other 1995. And I just wanted maybe somebody who's trying to cash in on that. But six and a half hours ago, since South America is east of Eastern Standard Time, it could already have been June 9th. And I haven't heard of anything that big in the fact that it's 400 miles underground. Is
+And he said June something or other 1995. And I just wonder, maybe somebody's trying to cash in on that. But six and a half hours ago, since South America is east of Eastern Standard Time, it could already have been June 9th. And I haven't heard of anything that big in the fact that it's 400 miles underground. Is
 
 [00:56:07] Art Bell:  
 No, it is. It is not June 9th. There.

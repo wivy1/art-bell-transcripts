@@ -218,7 +218,7 @@ No, me and some security guards tore that room up.
 I'm sure.
 
 [00:22:44] Merle Haggard:  
-And we had everybody that knew Benny. At that time, you know, Mister Benny could make a phone call, and every cabbie and every limousine driver in town was like an arm, like a force for him. They would call, let him know. Like someone said, there was someone talking about stealing his dog or something out there in town one one night. And so there was two guys walked in with less than twenty minutes of beginning of the said, "You guys should change your subject." You know, wound up in the desert.
+And we had everybody that knew Benny. At that time, you know, Mister Binion could make a phone call, and every cabbie and every limousine driver in town was like an arm, like a force for him. They would call, let him know. Like someone said, there was someone talking about stealing his dog or something out there in town one one night. And so there was two guys walked in with less than twenty minutes of beginning of the subject, said, "You guys should change your subject." You know, you'll wind up in the desert.
 
 [00:23:21] Art Bell:  
 A lot of people wound up in the desert out here, and then you know. But I don't know how to make sense out of that. I mean, real law and order came, real rules. We started to get Disneyland over here, and now we've got gangs. We've got had race riots. We've had all the problems all the other big cities have, and the old good old days, the good old days of the bad old guys, are gone.

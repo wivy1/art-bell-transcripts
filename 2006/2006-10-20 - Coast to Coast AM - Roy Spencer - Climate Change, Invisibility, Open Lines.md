@@ -782,7 +782,13 @@ Yes, she did.
 And she was a supporter of yours, and I guess she just finally. No, well, she wasn't getting enough.
 
 [01:23:31] J.C.:  
-From God is to say that if anyone so righteous as to be in the service of God's ten star now recognized ten star general that I am can be dissuaded and deceived and pulled away into satanic service, then you know that you are in danger as well, and it's a wake-up call from God that he's going to he's listen. There's punishments coming, Mister Bell. You think these earthquakes aren't they're from God?
+From God is to say that if anyone so righteous as to be in the service of God's ten star now recognized ten star general that I am can be dissuaded and deceived and pulled away into satanic service, then you know that you are in danger as well, and it's a wake-up call from God that he's going to he's listen. There's punishments coming, Mister Bell. You think these earthquakes aren't-
+
+[01:23:57] Art Bell:  
+Like what? Like what?
+
+[01:23:58] J.C.:  
+They're from God!
 
 [01:24:00] Art Bell:  
 Like earthquakes from God?

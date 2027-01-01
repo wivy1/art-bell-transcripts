@@ -176,7 +176,7 @@ Right.
 I am curious and I've got to ask before we get onto the body of the story here. I was always captivated. I guess is the right word, by the amount of responsibility that somebody like yourself would have had down in a launch command center. And what were the psychological pressures like? Is it that you are so trained that you would just automatically do what you're supposed to do, or do you constantly, in your own mind, agonize over what you might have to do if your job description ever was called on?
 
 [00:06:38] Robert Salas:  
-Well, I don't think we constantly agonized about it. But it it it was a dire and we all understood what we had to do. In the event we were given the order to launch our missiles, because we understood why we had strategic weapons, we understood the necessity for them at the time, and so we wouldn't have hesitated to launch if ordered to. I don't believe there was a lot of stress involved with that.
+Well, I don't think we constantly agonized about it. But it it it was a dire responsibility and we all understood what we had to do. In the event we were given the order to launch our missiles, because we understood why we had strategic weapons, we understood the necessity for them at the time, and so we wouldn't have hesitated to launch if ordered to. I don't believe there was a lot of stress involved with that.
 
 [00:07:15] Art Bell:  
 Let me ask you a question, Robert. Are you on a portable phone?
@@ -733,7 +733,7 @@ Yes, it did.
 And what had? What were you told, or what were you doing? Where were you working when it occurred?
 
 [00:40:57] Robert Kaminski:  
-Well, it was my job to be one of the interface engineers with the Ogden Air Material Command of the Air Force, and we took engineering problems that they would have with the Minuteman sites, and then we would do investigations, do engineering, whatever is required to help them out of a particular problem they might have been having.
+Well, it was my job to be one of the interface engineers with the Ogden Air Materiel Command of the Air Force, and we took engineering problems that they would have with the Minuteman sites, and then we would do investigations, do engineering, whatever is required to help them out of a particular problem they might have been having.
 
 [00:41:18] Art Bell:  
 In other words, you were the techno geeks,

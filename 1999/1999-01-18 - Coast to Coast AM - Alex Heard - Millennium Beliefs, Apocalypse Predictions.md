@@ -3230,7 +3230,7 @@ No.
 No. They said, "Then let me fill you in a little bit." All right. Mike Wallace or whoever was went to a bank, and he said, "Look, is it possible that in 2000, because of the bug-" And the bank manager said, "Look, what can happen is you might put a deposit in your bank, and it will register as zero, and you'll write a check against it, and that check will bounce higher than a kite." He said, "Yeah, that's possible."
 
 [02:22:02] Caller 11 (Gina):  
-Well, you know what? There was a news story out here locally on one of the not one of the main networks, one of the you know Channel 9 or whatever it is, and they were talking to oh, it was network. I think it was Channel 2. They were doing a thing on banks, and they said that all of the banks they interviewed said they're all Y2K compliant so far, and one of the big ones they talked about was Sanwa, and they said that they you know, the guy says ATMs, yes, deposits, yes, everything, you know, and they said the majority of these banks are claiming now to be compliant.
+Well, you know what? There was a news story out here locally on one of the not one of the main networks, one of the you know Channel 9 or whatever it is, and they were talking to- Oh, it was network. I take that back. It was Channel 2. They were doing a thing on banks, and they said that all of the banks they interviewed said they're all Y2K compliant so far, and one of the big ones they talked about was Sanwa, and they said that they you know, the guy says ATMs, yes, deposits, yes, everything, you know, and they said the majority of these banks are claiming now to be compliant.
 
 [02:22:39] Art Bell:  
 Oh.

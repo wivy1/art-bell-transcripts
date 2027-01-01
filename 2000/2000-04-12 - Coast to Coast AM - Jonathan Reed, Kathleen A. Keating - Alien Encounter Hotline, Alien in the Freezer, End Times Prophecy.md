@@ -3113,13 +3113,19 @@ Yeah, maybe that way too.
 Yeah.
 
 [02:45:41] Art Bell:  
-All right. Well, again, your book is on sale for this program only. Normally, your book is $22.95,
+All right. Well, again, your book is on sale for this program only. Normally, your book is-
 
 [02:45:49] Kathleen Keating:  
-And it won't be in bookstores till August.
+$22.95. And it won't be in bookstores till August.
 
 [02:45:52] Art Bell:  
-Until August. Until August. Not only do you get it early, but you get it cheap: $10.95, $5.95 shipping and handling. That's it. The number to call is 1-877-620-2665. That's 1-877-620-2665. And you wanted also Kathleen to give out an address again, I believe.
+Until August.
+
+[02:45:54] Kathleen Keating:  
+Until August.
+
+[02:45:55] Art Bell:  
+Not only do you get it early, but you get it cheap: $10.95, $5.95 shipping and handling. That's it. The number to call is 1-877-620-2665. That's 1-877-620-2665. And you wanted also Kathleen to give out an address again, I believe.
 
 [02:46:18] Kathleen Keating:  
 It's for The Messenger. That's the monthly newsletter. It's Post Office Box 23856, Columbus, Ohio, 43222.

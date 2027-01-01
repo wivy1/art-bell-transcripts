@@ -340,7 +340,7 @@ Exactly.
 I think I've got it.
 
 [00:32:13] Ronnie Rennae Foster:  
-Yeah. And so what happens is they cross over, and we say cross over because there's a tunnel. There's a tunnel that forms when every single person, you know, makes their transition. And if they have that good life and they have good, they don't have any real unresolved issues. They've got love and compassion or peace. You know, if they're around in that, then they see that tunnel home, and they can have escorts. It could be the angels. It could be their loved ones that come to get them. It could be their paths, and it takes them to quote unquote the other side. Now, if a person dies with a lot of pain, extreme fear, in shock, in guilt, a lot of anger, a lot of resentment, unresolved issues-all that stuff, that lower vibrational stuff-they don't get to see the tunnel home, even though it's there. They're in so much fear that they just don't get to see it, and they get trapped between the worlds. Dannion calls it the blue-gray place. We just call it stuck between the worlds. And
+Yeah. And so what happens is they cross over, and we say cross over because there's a tunnel. There's a tunnel that forms when every single person, you know, makes their transition. And if they have that good life and they have good, they don't have any real unresolved issues. They've got love and compassion or peace. You know, if they're around in that, then they see that tunnel home, and they can have escorts. It could be the angels. It could be their loved ones that come to get them. It could be their paths, and it takes them to quote unquote the other side. Now, if a person dies with a lot of pain, extreme fear, in shock, in guilt, a lot of anger, a lot of resentment, unresolved issues-all that stuff, that lower vibrational stuff-they don't get to see the tunnel home, even though it's there. They're in so much fear that they just don't get to see it, and they get trapped between the worlds. Dannion calls it the blue-gray place. We just call it stuck between the worlds. And they become ghosts.
 
 [00:33:24] Art Bell:  
 Well, all right, but they're not exactly stuck between the worlds in the sense that they're apparently still here on Earth, even if we can't see them.
@@ -719,7 +719,7 @@ incidental things that you know. Hey, how are you doing? What's going on here? S
 So how many members of your group are there?
 
 [01:02:27] Laura Lee Mistycah:  
-Well, it seemed like there was 20 or 30, but there was only like six.
+Well, it seemed like there was 20 or 30, but there was only like six? Five?
 
 [01:02:32] Art Bell:  
 Okay,
@@ -2021,10 +2021,22 @@ Especially if they're a loser.
 Yeah, loser. Here's another one for you, ladies. I do a lot of shows on EVPs because I don't know they seem so real, and I really honestly believe a lot of them are real. But what I wanted to bring up is, in greatly disproportionate numbers, EVPs seem to be in child's voices. It's very disturbing. Can you help me at all?
 
 [02:20:18] Laura Lee Mistycah:  
-Well, now I know that when we did the Amargosa, Kathy's husband would go there and play the guitar to the ghosts, and he left his tape recorder on. And one of them at the end said, what did he say? "Thanks, y'all. Thanks, y'all. Love y'all." Really, just very clear. And so you know, all EVPs aren't child's voice, or child's voices,
+Well, now I know that when we did the Amargosa, Kathy's husband would go there and play the guitar to the ghosts, and he left his tape recorder on. And one of them at the end said, what did he say?
 
-[02:20:51] Ronnie Rennae Foster:  
-Right? It wasn't. And you know, the quick story about EVPs. We did the show Dead Famous. It's a TV show from the BBC. They actually came all the way over here from England, and they came to Spokane and they had a resident psychic doing their work. And so they took us on a tour of a very haunted place, the Bing Crosby Theater. And we went down in the basement, and we would point out where we felt that there were ghosts over here, not over here, over here, all through the place. And when we were done, they then told us that their host had taken his little EVP meter and found ghosts at the exact same place that we had pointed out. We just don't use that kind of a meter, but I don't think there were child voices on them, so that's all we have to say about that.
+[02:20:39] Ronnie Rennae Foster:  
+"Thanks, y'all."
+
+[02:20:40] Laura Lee Mistycah:  
+"Thanks, y'all. Love y'all." Really, just very clear. And so you know, all EVPs aren't-
+
+[02:20:48] Art Bell:  
+Child's voice?
+
+[02:20:49] Laura Lee Mistycah:  
+Distress or child's voices. Right.
+
+[02:20:50] Ronnie Rennae Foster:  
+It wasn't. No, it wasn't. And you know, the quick story about EVPs. We did the show Dead Famous. It's a TV show from the BBC. They actually came all the way over here from England, and they came to Spokane and they had a resident psychic doing their work. And so they took us on a tour of a very haunted place, the Bing Crosby Theater. And we went down in the basement, and we would point out where we felt that there were ghosts over here, not over here, over here, all through the place. And when we were done, they then told us that their host had taken his little EVP meter and found ghosts at the exact same place that we had pointed out. We just don't use that kind of a meter, but I don't think there were child voices on them, so that's all we have to say about that.
 
 [02:21:49] Art Bell:  
 Well, in so many of the ones I've heard the EVPs, it's disproportionately children, and it's I don't know, it's just very concerning. Let's go here to Rob in Florida. Hi, Rob.

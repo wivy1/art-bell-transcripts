@@ -2121,7 +2121,13 @@ Oh gosh.
 And but quite frankly, she really didn't need a will because it wasn't that complex. So they didn't really have to do an estate. I think they actually transferred the property by doing.
 
 [02:18:13] Art Bell:  
-Well, now I'm curious. Now the lady, the old lady who had appeared to you, sir, surely as time went on, you were able to get a description of this lady who had died.
+Well, now I'm curious. Now the lady-
+
+[02:18:17] Caller 11 (Bill):  
+But the will wasn't valid-
+
+[02:18:17] Art Bell:  
+The old lady who had appeared to you, sir, surely as time went on, you were able to get a description of this lady who had died.
 
 [02:18:24] Caller 11 (Bill):  
 Oh yeah, yeah, and it matches perfectly. Even the demeanor. I mean, you know, because I described how she acted, and they said, "Well, yeah, that sure seemed like her."

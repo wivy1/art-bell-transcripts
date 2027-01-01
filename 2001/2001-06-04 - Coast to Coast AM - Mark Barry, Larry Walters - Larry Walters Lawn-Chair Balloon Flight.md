@@ -681,7 +681,7 @@ Could you please repeat?
 What information do you wish me to tell them at this time as to your location and your difficulty?
 
 [00:33:28] Larry Walters (recording):  
-The difficulty is, this is an unauthorized balloon launch. And I'm sorry, I know I'm interfering with federal airspace, and I'm sure my ground crew has alerted the proper authority. But just to call them and tell them that I'm okay.
+The difficulty is, this is an unauthorized balloon launch. And I know I'm interfering with federal airspace, and I'm sure my ground crew has alerted the proper authority. But just to call them and tell them that I'm okay.
 
 [00:33:49] Unknown Speaker 1 (recording):  
 Roger, that's affirmative. Stand by this frequency.

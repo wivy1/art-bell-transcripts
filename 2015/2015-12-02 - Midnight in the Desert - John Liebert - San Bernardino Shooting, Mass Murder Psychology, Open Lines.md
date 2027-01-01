@@ -1217,7 +1217,7 @@ I believe they- they had to know they were going to die.
 Chance they were going to try and commit another attack when they got inter-
 
 [01:34:01] John Liebert:  
-I think they w- Oh, I think that they planned to have another attack, but I don't think that they plan to live. I mean, I don't think that they were. You know, I don't think that they were. You know, completing their had completed their mission. But if they really wanted to, do some national damage, make a footprint nationally. The intersection of two hundred and fifteen and Highway ten, and I was expecting to read about them passing through Phoenix on our evening news. That would have been just about the right time. It's not that hard to get from that intersection to Phoenix in that amount of time.
+I think they w- Oh, I think that they planned to have another attack, but I don't think that they plan to live. I mean, I don't think that they were. You know, I don't think that they were. You know, completing their had completed their mission. But if they really wanted to, do some national damage, make a footprint nationally, they hit the intersection of two hundred and fifteen and Highway ten, and I was expecting to read about them passing through Phoenix on our evening news. That would have been just about the right time. It's not that hard to get from that intersection to Phoenix in that amount of time.
 
 [01:34:50] Art Bell:  
 They could have made it to where I am.

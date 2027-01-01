@@ -1025,7 +1025,7 @@ Yeah, I understand. I just I wonder how that all came to be. I mean, you're sayi
 That's what I'm told. That's it's one explanation that this career path was developed for a method, you know, get these call. They call it getting your ticket punched. You know, and got to have a little bit of foreign counterintelligence in your background. You got to have a little bit of this, and so a lot of FBI management is musical chairs, and everybody's scrambling to get in that one chair, and you stay there for 18 to 24 months, and then it's up onto the next chair.
 
 [01:36:47] Art Bell:  
-Now you mentioned that there's a foreign terrorism office within the FBI.
+Now you mentioned that there's a foreign terrorism office within the FBI, desk, whatever.
 
 [01:36:53] Candice DeLong:  
 Well, there's two types of terrorism. When I left, two types of terrorism. There's domestic terrorism and international terrorism.

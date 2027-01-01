@@ -221,7 +221,7 @@ Well, yes, but our government, contrary to what some people say, they're not dum
 Exactly.
 
 [00:19:14] Art Bell:  
-Yeah, yeah, yeah. Exactly. All right, hold on. We're at the bottom of the hour. So somebody's aerosolized Ebola. 140 camps along the Pakistan-Afghan border. 140 camps full of Ebola victims. Gee, I wonder what we're not being told. From the high desert, this is Coast to Coast AM. All right, I've got a fast blaster here, who I think effectively sums up what should be a question, and that is, Stephen, with a story as big as the one you're breaking here tonight. 140 camps, for God's sake, with Ebola victims. That's a big story. And somebody asked me last how could the press, not you know the mainstream press, not be all over this?
+Yeah, yeah, yeah. Exactly. All right, hold on. We're at the bottom of the hour. So somebody's aerosolized Ebola. 140 camps along the Pakistan-Afghan border. 140 camps full of Ebola victims. Gee, I wonder what we're not being told. From the high desert, this is Coast to Coast AM. All right, I've got a fast blaster here, who I think effectively sums up what should be a question, and that is, Stephen, with a story as big as the one you're breaking here tonight. 140 camps, for God's sake, with Ebola victims. That's a big story. And somebody fast blasts, how could the press, not you know the mainstream press, not be all over this?
 
 [00:20:30] Stephen Quayle:  
 Well, first of all, they weren't over it. And if you remember when Keith put it, your webmaster put it up. He, you know, the sources that I got it from were right there.
@@ -260,7 +260,7 @@ Yes.
 Oh my God, that's the doomsday weapon.
 
 [00:22:24] Stephen Quayle:  
-What is a doomsday weapon? And you know it's interesting because even the British press, you know, and I mean, they have enough, let's just say, this stuff under their rug that if anybody stepped hard, you know, they would come up with the fact that the hoof and mouth and mad cow disease that was, you know, released over there. I mean, they even carried stories that it was released from stolen biological samples out of Porton Down, which was their bioweapons lab.
+It is a doomsday weapon. And you know it's interesting because even the British press, you know, and I mean, they have enough, let's just say, this stuff under their rug that if anybody stepped hard, you know, they would come up with the fact that the hoof and mouth and mad cow disease that was, you know, released over there. I mean, they even carried stories that it was released from stolen biological samples out of Porton Down, which was their bioweapons lab.
 
 [00:22:49] Art Bell:  
 Do you believe that?
@@ -1220,7 +1220,7 @@ Above us as well as below us, initiated me. It as witches, true witches, the bad
 Are there portals, openings through which these things come, and we meaning our military traverses tunnels back and forth?
 
 [01:16:44] Red Elk:  
-Portals, I assume, my friend, that you're speaking of some kind of a big four ring light or something, or are you?
+Portals, I assume, my friend, that you're speaking of some kind of a big twirling light or something, or are you?
 
 [01:16:54] Art Bell:  
 I don't know what I'm speaking about. Maybe tunnels that connect. I'm asking.
@@ -1796,7 +1796,7 @@ Not very many.
 That's what I thought.
 
 [02:04:54] Red Elk:  
-About as many as believe what I'm saying now. Over all, you're listening.
+About as many as believe what I'm saying now, over all your listeners.
 
 [02:04:58] Art Bell:  
 I know. I know how people are being right now, sitting out there. I know how they are.
