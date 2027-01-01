@@ -946,16 +946,16 @@ Don't worry, there'll be plenty of time to call. We'll get to that shortly. We'v
 Bingo. Bingo, bingo!
 
 [01:38:17] Art Bell:  
-Really? Bingo what? Bingo? Yes, there is, or no?
+Really? Bingo what? Bingo? Yes, there is, or-
 
 [01:38:22] Nicole Sebastian:  
-You're right. You nailed us.
+No, you're right. You nailed us.
 
 [01:38:24] Art Bell:  
-Oh, okay. You don't think there is one?
+I'm right. Oh, okay. But you don't think there is one? Good.
 
 [01:38:27] Nicole Sebastian:  
-Good. No, I mean, you know, I think that there's the physical plane, the astral plane, the causal, mental, soul. Planes of duality. The astral plane. There's a small segment of that that there's astral hell, and the most demented people go there for their karmic lessons after they translate.
+No, I mean, you know, I think that there's the physical plane, the astral plane, the causal, mental, soul. Planes of duality. The astral plane. There's a small segment of that that there's astral hell, and the most demented people go there for their karmic lessons after they translate.
 
 [01:38:46] Art Bell:  
 Astral hell? Did you say? Did you - wait, wait, wait. Astral hell?

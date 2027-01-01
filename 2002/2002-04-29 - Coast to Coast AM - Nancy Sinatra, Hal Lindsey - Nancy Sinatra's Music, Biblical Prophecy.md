@@ -1277,10 +1277,10 @@ Yes, I did.
 We're going to obviously invade Iraq with a massive force. I mean, they're getting the public ready for it. You can hear it, and you could imagine that in any massive invasion of Iraq, there will be thrown at Israel, probably Jerusalem, weapons of some sort of mass destruction. I mean, it happened last time. It'll happen again.
 
 [02:16:53] Hal Lindsey:  
-Here's what I think is going to happen. I don't think this is the end, but I think it's what I would call a mini Armageddon. In other words, the stage of prophetic fulfillment hasn't quite reached the stage where the last events will take place.
+Here's what I think is going to happen. I don't think this is the end, but I think it's what I would call a mini Armageddon. In other words, the stage of prophetic fulfillment hasn't quite reached the stage where the last events will take place. It's just before-
 
 [02:17:11] Art Bell:  
-That lady is humming.
+No, the fat lady is humming.
 
 [02:17:13] Hal Lindsey:  
 Yeah, and I think what's going to happen is we'll invade Iran. I mean Iraq, and by the way, Iran is much more dangerous than Iraq. But we'll invade Iraq, and what they're going to do is start. They will probably throw some weapons of mass destruction and missiles over on Israel.
