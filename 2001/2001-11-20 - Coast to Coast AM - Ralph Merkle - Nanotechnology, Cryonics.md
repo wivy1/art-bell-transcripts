@@ -265,10 +265,16 @@ You would. You would, because you're in league with the media pornographers.
 You don't love Captain Kirk and Spock.
 
 [00:22:40] Caller 3 (J.C.):  
-Captain Kirk. If you happen to know, Captain Kirk was who was he played by? A Canadian. So.
+Captain Kirk. If you happen to know, Captain Kirk was who was he played by? A Canadian!
 
 [00:22:46] Art Bell:  
-Canadian. So.
+So?
+
+[00:22:46] Caller 3 (J.C.):  
+A Canadian!
+
+[00:22:47] Art Bell:  
+So?
 
 [00:22:48] Caller 3 (J.C.):  
 William Shatner is a Canadian operative.

@@ -1015,7 +1015,7 @@ It would never be something you could discuss publicly, though, would it?
 Probably not.
 
 [01:34:06] Art Bell:  
-So it would be justifiably extremely classified, whether or not it violated treaties or anything else. Something on that scale would be justifiably classified and would be way beyond any treaties consideration or enforcement. Correctability, right?
+So it would be justifiably extremely classified, whether or not it violated treaties or anything else. Something on that scale would be justifiably classified and would be way beyond any treaties consideration or enforcement capability, right?
 
 [01:34:23] Jim Larranaga:  
 It would be. Yeah, they would say, "for the good of mankind, we need to look at this and start doing things."

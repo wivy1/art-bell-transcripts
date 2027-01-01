@@ -519,8 +519,8 @@ Well, they did actually. They were Pravda was constantly saying that the moon la
 [00:55:17] Art Bell:  
 No, no, no. Wait. Do you mean they were impressed? Do you mean they were impressed with our film capability, or they were impressed that we landed on the moon?
 
-[00:55:24] Jay Weidner:  
-They were. They were impressed that they thought it was faked, but they were impressed, and they weren't sure how we did it. None of the articles ever say how they faked it. They just say, "Oh, look at the shadows; they're uneven," and they point out all these other things. But nobody knew about the front screen projection until I uncovered it, only because I'm an expert in front screen projection, and that's when I found the tool that was used to create the fakery. And the lines are undoubt-there's no doubt-they're unmistakable. There's a line where the granularity of the ground actually changes along a straight line, and that is the telltale signal of front screen projection.
+[00:55:23] Jay Weidner:  
+No, no, no, no. They were- They were impressed that- they thought it was faked, but they were impressed, and they weren't sure how we did it. None of the articles ever say how they faked it. They just say, "Oh, look at the shadows; they're uneven," and they point out all these other things. But nobody knew about the front screen projection until I uncovered it, only because I'm an expert in front screen projection, and that's when I found the tool that was used to create the fakery. And the lines are undoubt-there's no doubt-they're unmistakable. There's a line where the granularity of the ground actually changes along a straight line, and that is the telltale signal of front screen projection.
 
 [00:56:07] Art Bell:  
 Well, this is okay. This is a little unfair to Stanton because he's not a film expert. If it gets right down to the technical aspects of the film, then we should have somebody on who could dispute that if you're wrong. But certainly I can't, and I don't think Stanton can.
