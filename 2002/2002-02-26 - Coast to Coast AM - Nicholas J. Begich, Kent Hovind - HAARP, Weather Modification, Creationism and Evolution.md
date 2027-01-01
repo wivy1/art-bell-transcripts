@@ -770,7 +770,19 @@ Well, if there's that much change in meaning and things, then how can you know t
 You mean the version of the creation or the version of the Bible?
 
 [00:50:50] Art Bell:  
-Well, the version of that you believe creation, obviously. If you admit flaws, plenish, replenish, the meaning then versus the meaning now, then wouldn't those same errors apply to probably what you believe?
+Well, the version of that you believe creation, obviously. If you admit flaws, plenish-
+
+[00:50:58] Kent Hovind:  
+No, no.
+
+[00:50:58] Art Bell:  
+Replenish-
+
+[00:51:00] Kent Hovind:  
+I'm not admitting flaws.
+
+[00:51:00] Art Bell:  
+The meaning then versus the meaning now, then wouldn't those same errors apply to probably what you believe?
 
 [00:51:07] Kent Hovind:  
 Well, no, I didn't. I didn't say there's any flaws. What's happened? The English language has changed. When I was a kid, the word "cool" meant not hot.

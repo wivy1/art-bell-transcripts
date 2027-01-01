@@ -2499,7 +2499,7 @@ For what?
 For selling dope, and then he says the government is gave him the drugs and gave him guns and all this stuff.
 
 [02:11:24] Art Bell:  
-The government gave him drugs and guns.
+The government gave him drugs and guns?
 
 [02:11:26] Caller 28 (David):  
 And guns. Let's see, they had guns that they were that the contras had that I guess they were selling in the inner city and that kind of stuff.

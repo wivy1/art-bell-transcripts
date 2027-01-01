@@ -897,7 +897,7 @@ He said, "You're wrong about that 10%," and I thought he was going to tell me it
 Okay, well, that's a opinion.
 
 [00:58:37] Howard Bloom:  
-That's one opinion from one friend in the Islamic community. I have another friend in the Islamic community who is an atheist and doesn't dare tell his family he is. I mean, you could die for being an atheist in Pakistan, and his impression is the same. Almost everybody he meets, including because he's from America, he's only spending a year in Pakistan with his family, and even here in the American community, that's his impression. My the friend, the first friend that I was talking about said, "You should have seen it in my community," meaning his Arab community, Islamic community, Islamic American community of upper middle class professionals. You should have seen it in my community the day after 9/11. He said, "People were rejoicing."
+That's one opinion from one friend in the Islamic community. I have another friend in the Islamic community who is an atheist and doesn't dare tell his family he is. I mean, you could die for being an atheist in Pakistan, and his impression is the same. Almost everybody he meets, including because he's from America, he's only spending a year in Pakistan with his family, and even here in the American community, that's his impression. My the friend, the first friend that I was talking about said, "You should have seen it in my community," meaning his Arab community, Islamic community, Islamic American community of upper middle class professionals. "You should have seen it in my community the day after 9/11," he said. "People were rejoicing."
 
 [00:59:28] Art Bell:  
 Yeah, I've heard these stories.

@@ -281,7 +281,7 @@ We're talking about what's going on in Montana, there have been there's been an 
 
 Same-sex marriages. There was a ceremony earlier in the day in San Francisco in which a number of same sex people were, well, San Francisco Mayor Willie Brown, joined by members of the city's governing board of supervisors, presided as about 175 gay and lesbian couples symbolically tied the knot at City Hall. Brown told the couples, "Quote, I now pronounce you domestic partners. You may consummate the relationship." End quote. San Francisco today became the first U.S. city to recognize gay partnerships with a civil ceremony. Now, Hawaii may be the first state to legitimize same-sex marriages. The Hawaiian Supreme Court has ordered the state to come up with some reason why they should not be ordered to do so. So far, they have not come up with any reason. A young lady called me last hour and said, "Art, it's a ceremony before God. That's the reason." But in fact, in many cases, as you know, marriage is a civil contract, a civil ceremony. So I would simply ask you what you would say. Why should it not be allowed? 
 
-Here is one entrant by fax. Art same-sex marriages give twice the chance to tap insurance on the job. Why stop with two of the same sex? Why not three or four? Why not polygamy? And I wonder how you would answer that. I wonder if that would constitute any sort of legal argument about why it should not be. Then this art is the anti-cigarette lobby filled with hypocrisy, or what? Pharmacies in the Kansas City area have removed all cigarettes off the shelves. In the event the FDA should declare cigarettes are a delivery system of a narcotic nicotine, the only way for anyone to legally purchase tobacco containing nicotine would be filled by that same pharmacy. Is that hypocrisy or what? That's from David, I guess, in Kansas City. So there you've got it. That's kind of in a nutshell what we're talking about. Lots and lots of things.
+Here is one entrant by fax: "Art, same-sex marriages give twice the chance to tap insurance on the job. Why stop with two of the same sex? Why not three or four? Why not polygamy?" And I wonder how you would answer that. I wonder if that would constitute any sort of legal argument about why it should not be. And then this: "Art, is the anti-cigarette lobby filled with hypocrisy, or what? Pharmacies in the Kansas City area have removed all cigarettes off the shelves. In the event the FDA should declare cigarettes are a delivery system of a narcotic nicotine, the only way for anyone to legally purchase tobacco containing nicotine would be filled by that same pharmacy. Is that hypocrisy or what?" That's from David, I guess, in Kansas City. So there you've got it. That's kind of in a nutshell what we're talking about. Lots and lots of things.
 
 In Britain, mad cow disease spreading. Two more human beings diagnosed with the human equivalent of mad cow disease. The British government, led by John Major, saying they are going to do nothing, and they want the ban on British beef removed. McDonald's serving no more hamburgers in Britain. The Labour Party is saying that all public trust in the British government has now evaporated. And I must tell you that if I were in Britain, I'll be damned if I'd eat a hamburger. So I'm not sure they're going to get away with this. Perception means a lot, and if the people perceive there that beef, ground beef particularly, is not safe, I, I, in the long run, I think they're going to have to eat their words, and they're going to have to do something major. If you follow me, John, we'll be right back. West of the Rockies, you're on the air. Good morning.
 
@@ -917,7 +917,7 @@ Yeah, as far as the destruction of a city because it started practicing a situat
 I believe there was other things going on there.
 
 [01:19:56] Caller 16 (John):  
-That's true. That's true.
+That's true. That's true. But that's one of the- that was one of the main practices.
 
 [01:19:57] Caller 15 (Ryan):  
 I believe there were many other elements taking place there. I believe that love is all you need. There's nothing you can sing that can't be sung.
@@ -935,7 +935,13 @@ I said, "How about an abomination in the eyes of the Lord?"
 There's no abomination being taking place here.
 
 [01:20:24] Caller 16 (John):  
-Well, as far as I can see, if you're saying that homosexuality is okay and you should be able to get married and be able to live that type of life, that's exactly what you're professing.
+Well, if you're-
+
+[01:20:24] Caller 15 (Ryan):  
+As far as I can see.
+
+[01:20:26] Caller 16 (John):  
+If you're saying that homosexuality is okay and you should be able to get married and be able to live that type of life, that's exactly what you're professing.
 
 [01:20:39] Caller 15 (Ryan):  
 I profess to be a Christian. I also profess that marriage is not solely a religious ceremony in this country. It is a legal thing, and the fact is that you can get as he said before, you can get married in a courthouse without any legal, without any religious ramifications. You know what I'm saying? And-
