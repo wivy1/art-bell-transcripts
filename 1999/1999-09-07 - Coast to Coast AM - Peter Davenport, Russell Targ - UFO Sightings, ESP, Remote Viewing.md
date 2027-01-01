@@ -630,7 +630,13 @@ That you are allowing the person to achieve a kind of resonance with the healer 
 Wow, wow! I say again. So-
 
 [01:26:09] Russell Targ:  
-That's a classy experiment. That's again healing at a distance, and she could not exactly bring them back to life, but keep them alive, even though they were suffering from penicillin.
+That's a classy experiment. That's again healing at a distance, and she could not exactly bring them back to life, but keep them alive-
+
+[01:26:17] Art Bell:  
+Longer.
+
+[01:26:18] Russell Targ:  
+Even though they were suffering from penicillin.
 
 [01:26:20] Art Bell:  
 I understand, and I can see how the control could easily be done on that. Wow! All right, then see what you think of this. I, for a while, I conducted a series of about seven experiments, Russell, mass experiments, in which I asked millions of people to concentrate for a protracted period of time on bringing area rain to an area that had no rain in the forecast and desperately needed it. And, Russell, it worked and worked again and again and again, and it actually got to the point where I was. I started having people asking me to have mass concentrations with regard to the course of a hurricane, and I started getting. I'm not afraid to tell you. I started getting scared because I started imagining, for example, if this is real, and it sure seems to be based on the experiments we have done, then I might stall a hurricane out over a sea where it would build into a Category 5 and then come smashing into land. In other words, I was in an area that I had no real idea of what I was doing and whether I might be able to do harm instead of good, and so I stopped.

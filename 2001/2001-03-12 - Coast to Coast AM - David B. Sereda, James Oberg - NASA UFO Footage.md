@@ -421,7 +421,7 @@ Yeah, of course.
 And they pulled us off the plane, blah blah blah. And-
 
 [00:34:49] Art Bell:  
-I tell you, he went because he was critically ill.
+I take it you went because he was critically ill?
 
 [00:34:52] Caller 5 (Jason):  
 Yeah, well, he was. He had his legs run over by a tank in World War I, and did some intelligence work during World War II.

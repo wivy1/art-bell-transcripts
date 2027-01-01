@@ -497,7 +497,7 @@ No, we never reported to Washington that we had found weapons of mass destructio
 That's okay. Gather your thoughts and go. No, that's
 
 [00:50:38] Charles Faddis:  
-I mean I was going to amplify, but quite frankly that that's plenty clear. We did not. We did. We most certainly did not. And I can remember my deputy and I sitting there, many, many, many months into that adventure, looking at each other and saying, you know, they keep talking about this stuff, and were talking about it before we ever got here, but there was nobody here then, and we haven't picked up any sources since we got here, and we are not telling them that. So where's this intelligence coming from?
+I mean I was going to amplify, but quite frankly that that's plenty clear. We did not. We did- we most certainly did not. And I can remember my deputy and I sitting there, many, many, many months into that adventure, looking at each other and saying, you know, they keep talking about this stuff, and were talking about it before we ever got here, but there was nobody here then, and we haven't picked up any sources since we got here, and we are not telling them that. So where's this intelligence coming from?
 
 [00:51:14] Art Bell:  
 Must have been a real puzzle for you.

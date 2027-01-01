@@ -1610,7 +1610,7 @@ Yeah, we're co-presenters at a meeting in Albuquerque.
 Uh-huh.
 
 [01:53:02] Joyce Hawkes:  
-And really interested in listening to his work yesterday.
+And really interested in listening to his work. Yes, I am.
 
 [01:53:05] Art Bell:  
 Yes, yes. Dean Radin helped conduct a very interesting experiment for this program some months ago, in which we were able. This audience was able massively to affect some graphs that Dean Radin provided.

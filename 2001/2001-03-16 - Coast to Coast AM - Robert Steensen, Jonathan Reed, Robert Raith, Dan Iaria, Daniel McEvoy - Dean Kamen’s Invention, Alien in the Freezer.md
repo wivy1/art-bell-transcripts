@@ -968,7 +968,13 @@ Sure. So you couldn't see her.
 I couldn't see her, and she started barking. And again, I wasn't too worried. You know, I figured something was out there. And I called a couple times, and she didn't come back. But all of a sudden, the barking changed. The tone of her barking changed from being just, you know, eager to find whatever she was after, to almost like she was being treed or mauled herself. And I ran up a little bit farther down the path toward her.
 
 [01:29:03] Art Bell:  
-Kind of like a frantic. You can tell when an animal's the whole tone of the bark changes to sort of a flight for life kind of bark, right, and a real yelp, yeah, versus just a bark. I know what you're talking about.
+Kind of like a frantic. You can tell when an animal's the whole tone of the bark changes to sort of a flight for life kind of bark.
+
+[01:29:15] Jonathan Reed:  
+Right, and a real yelp versus just a bark.
+
+[01:29:18] Art Bell:  
+I know what you're talking about.
 
 [01:29:19] Jonathan Reed:  
 And so I ran up closer to where she was, and still I couldn't see her. And I thought she might be engaged with a bear or a cat. We have some wild cats in the area. And so I dropped my pack and I grabbed a branch that was laying next to the path, a little bit larger than a baseball bat. And I thought maybe if I could find her, I could fend her off with this or something. And so I proceeded to run up to the edge of this rise and ran over the top of the rise. And as soon as I got over the rise, I saw my dog engaged with this creature.

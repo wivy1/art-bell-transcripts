@@ -157,7 +157,7 @@ Well, if we had no magnetic field on Earth, actually, know, the monster solar er
 Cancer rates.
 
 [00:18:30] Ramon E. Lopez:  
-Cancer rates would be a lot higher if we didn't have a magnetic field. And there's some question as to whether we'd even have an atmosphere, because to what extent would the solar wind have, as the solar wind is hitting the Earth's atmosphere directly over you know billions of years, how much of it would it have taken off the surface of the Earth, and that probably would happen to a large part of Mars's atmosphere. I mean, Mars is also smaller, so it didn't have as much gravity as the Earth to hold on to its atmosphere. But certainly, erosion by the solar wind contributed to the loss of the Martian atmosphere.
+Cancer rates would be a lot higher if we didn't have a magnetic field. And there's some question as to whether we'd even have an atmosphere, because to what extent would the solar wind have, as the solar wind is hitting the Earth's atmosphere directly over you know billions of years, how much of it would it have taken off the surface of the Earth, and that's probably what happened to a large part of Mars's atmosphere. I mean, Mars is also smaller, so it didn't have as much gravity as the Earth to hold on to its atmosphere. But certainly, erosion by the solar wind contributed to the loss of the Martian atmosphere.
 
 [00:19:05] Art Bell:  
 Really, and when solar flares hit Mars now,
@@ -319,7 +319,7 @@ That people think that this works in high-altitude clouds, so that when you've g
 Yes, there is, and there needs to be money made available. I mean, after all, we can ship $87 billion or whatever it is over to Iraq to rebuild that country and so forth and so on. So why aren't we spending money, you know, to look at our own very important environment? You said it yourself. I mean, we're filled with chips from end to end. They mean everything now in this country, and if we were to get hit really hard without warning, oh, that would be expensive, Professor. Very expensive.
 
 [00:31:39] Ramon E. Lopez:  
-It could be really bad. And so, actually, the sun did us a favor with these storms, you know, a couple of weeks ago, because those storms hit just at the time that Congress is talking about. Should we zero out the Space Environment Center?
+It could be really bad. And so, actually, the sun did us a favor with these storms, you know, a couple of weeks ago, because those storms hit just at the time that Congress is talking about: Should we zero out the Space Environment Center?
 
 [00:31:52] Art Bell:  
 You almost might call it a shot across the bow, huh?

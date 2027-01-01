@@ -1807,7 +1807,13 @@ The freezer, the whole freezer.
 The whole freezer was gone. Also, some other things that didn't make any sense. They had taken a whole cord of wood that was piled in the garage. Okay, they had taken.
 
 [02:10:39] Art Bell:  
-Well, you know what? If some government agency, whatever it would be, became aware that you had this, yeah, I understand. It would disappear. A lot of things in your home would disappear. Sure,
+Well, you know what? If some government agency, whatever it would be, became aware that you had this, yeah, I understand. It would disappear.
+
+[02:10:49] Jonathan Reed:  
+Oh, it did.
+
+[02:10:49] Art Bell:  
+A lot of things in your home would disappear. Sure,
 
 [02:10:52] Jonathan Reed:  
 But Art, What I found when I went to that garage, when I saw what I saw, there were small frost-looking, frosty, wet footprints going across the floor and to the wall, stopping like it walked through the wall. It didn't go to the door. It didn't go to the other big door, which had been pried out of the wall with pry bars, it just went to the wall, and I thought maybe he got away, maybe he actually got away.

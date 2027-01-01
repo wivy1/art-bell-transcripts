@@ -1079,10 +1079,16 @@ Oh, yeah. Lots of evidence. The first of all, the face on Mars is absolutely cen
 And yet, as Mr. Hoagland is quick to point out, NASA goes out of its way to avoid any further look at the Cydonia region.
 
 [01:19:01] Whitley Strieber:  
-There's only one explanation for that. You talk to people at JPL; anyone talking off the record will say the face has got to be studied further. The fact that they have not only have avoided studying it-it's-it's beyond belief. Two probes, I mean, three probes-the two Mars, the two Prometheus probes that Russia sent, and our the spacecraft, the recent orbiter that we sent-have all mysteriously been destroyed.
+There's only one explanation for that. You talk to people at JPL; anyone talking off the record will say the face has got to be studied further. The fact that they have not only have avoided studying it-
+
+[01:19:15] Art Bell:  
+It's-it's beyond belief.
+
+[01:19:17] Whitley Strieber:  
+Two probes, I mean, three probes-the two Mars, the two Prometheus probes that Russia sent, and our the spacecraft, the recent orbiter that we sent-have all mysteriously been destroyed.
 
 [01:19:29] Whitley Strieber:  
-You know, you talk about a civilization 500,000 years in the past. When I saw Dick a couple weeks ago, I said, "Hell, I think Mars is still alive." I mean, I'm serious about that. The Russians, that they have video of an object approaching their probe just before it disappeared, as it was on its way to analyze the moon probes.
+You know, you talk about a civilization 500,000 years in the past. When I saw Dick a couple weeks ago, I said, "Hell, I think Mars is still alive." I mean, I'm serious about that. The Russians, that they have video of an object approaching their probe just before it disappeared, as it was on its way to analyze the moon Phobos.
 
 [01:19:53] Art Bell:  
 I've heard that.

@@ -1461,7 +1461,13 @@ You think that a scientific realization, you know, being published and suddenly 
 Yeah, because people are afraid of a concept that is so different of what they believe. I mean, for years we've been told a certain religious belief that we came from a certain way and that things were a certain way, and when our mind is expanding and we're listening to other ways, people have a fear. It's all fear. People are afraid of believing something totally different.
 
 [02:16:41] Art Bell:  
-Yeah, I know you're right. You're right, but so uncomfortable. You believe, ma'am, that somebody would have so threatening to somebody's belief system that they would have killed these men.
+Yeah, I know you're right.
+
+[02:16:42] Caller 10:  
+It's not comfortable.
+
+[02:16:43] Art Bell:  
+You're right, but so uncomfortable, you believe, ma'am, that somebody would have- so threatening to somebody's belief system that they would have killed these men?
 
 [02:16:53] Caller 10:  
 Yes, it happens all the time. It happens. I mean, look at with abortion clinics. You know, somebody doesn't believe like them. They shoot people at abortion clinics. It happens. The Crusades with American Indians. The American Indians weren't allowed to practice their spiritual beliefs.

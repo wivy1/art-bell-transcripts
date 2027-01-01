@@ -337,7 +337,13 @@ Dead cheerleader, huh?
 Well, you see, I had met her 5 years previously, but I was haunted by her in 1973 when I was in the Air Force. I would be in formation. There'd be several thousand of us in formation going to tech school, and all of a sudden, the entire formation was called to a halt while all the big NCOs and officers came up to look at me, and I'm standing there wearing a cute little cheerleader outfit with pom-poms in my hand, and the airman behind me is rubbing my behind. And I, after that, my life was a living heck, and I couldn't understand it. Anyway,
 
 [00:25:57] Art Bell:  
-Well, I remember boot camp real well, and people like you, if you were really in that outfit, you know, it's like you went home the next day. You're that was a ticket home, so there can't possibly be more to this story. Oh, very funny. Well, there can't be, except to say, that in boot camp, a lot of us in our minds' eyes saw cheerleaders.
+Well, I remember boot camp real well, and people like you, if you were really in that outfit, you know, it's like you went home the next day. You're that was a ticket home, so there can't possibly be more to this story.
+
+[00:26:13] Caller 5 (Robert):  
+Oh, there's plenty.
+
+[00:26:14] Art Bell:  
+Well, there can't be, except to say, that in boot camp, a lot of us in our minds' eyes saw cheerleaders.
 
 [00:26:23] Caller 5 (Robert):  
 Mm-hmm.
@@ -1537,7 +1543,13 @@ Yes, it was just like I said. It was just a brief flash in my mind.
 Kind of like, listen very carefully. Maybe like a little piece of that, maybe.
 
 [01:30:27] Caller 19:  
-Oh, that brings chills to me because it was very similar to what I saw and heard and felt. Anyways, I kind of turned to my left and I saw something flash out of the corner of my eye, and you know that really frightened me. And I turned to the right and kind of swung my feet out of bed, and I saw a figure move from our bathroom into the doorway, and I turned immediately looked to the doorway and saw a figure move. Well, that frightened me. I jumped out of bed, stood in the doorway, and I saw a figure running down the hallway. And at first, I thought this was my wife's son, but like I said, I trust my senses. I knew something wasn't wrong- or wasn't right. So I go to my wife and push her off the bed and scream out, "There's somebody in the house! There's somebody in the house! Do something, honey!" I start running down the hallway, thinking that someone's trying to harm our children.
+Oh, that brings chills to me because it was very similar to what I saw and heard and felt. Anyways, I kind of turned to my left and I saw something flash out of the corner of my eye, and you know that really frightened me. And I turned to the right and kind of swung my feet out of bed, and I saw a figure move from our bathroom into the doorway, and I turned immediately looked to the doorway and saw a figure move. Well, that frightened me. I jumped out of bed, stood in the doorway, and I saw a figure running down the hallway. And at first, I thought this was my wife's son, but like I said, I trust my senses. I knew something wasn't wrong- or wasn't right. So I go to my wife and push her off the bed and scream out, "There's somebody in the house! There's somebody in the house!"
+
+[01:31:12] Art Bell:  
+Do something, honey!
+
+[01:31:14] Caller 19:  
+I start running down the hallway, thinking that someone's trying to harm our children.
 
 [01:31:17] Art Bell:  
 Sure.

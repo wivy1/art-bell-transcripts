@@ -1398,7 +1398,7 @@ Okay, I'm sorry you guys disagree. I think I've explained myself well, and I don
 Well, but the thing that's so distressing and upsetting to me is that what you have done is to create the impression that there isn't anything else, that this picture and you and Prudence are all that's there. Now, that may or may not be a true impression, but if it isn't a true impression, please, for the sake, for your own sake, help us to believe you. You've got to release the other pictures, and to go on and say it's a big can of worms and so forth is just ridiculous.
 
 [01:23:08] Courtney Brown:  
-It's not.
+It's not ridiculous.
 
 [01:23:09] Whitley Strieber:  
 Let it- let- if you don't want to release them, then give them to the University of Hawaii astronomers confidentially, and let us- let them give the public a verbal report on it. Why not do that? You can't lose that way. Hello?

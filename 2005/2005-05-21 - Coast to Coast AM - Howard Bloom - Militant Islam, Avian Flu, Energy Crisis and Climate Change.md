@@ -538,7 +538,7 @@ This is Alan from Las Vegas.
 Hello, Alan.
 
 [00:39:23] Caller 9 (Alan):  
-Hi. I was calling to verify this or confirm this deal. Bob Lazar was talking about one night. I was driving south from Tonopah, I know we know it's on 95 towards Las Vegas. I was coming down a hill, and I spotted those lights that Bob Lazar was talking about. Now, this is six or seven years ago, but they were there. I saw them, and I wish I could tell you I had a witness there with me or someone.
+Hi. I was calling to verify this or confirm this deal Bob Lazar was talking about. One night I was driving south from Tonopah, I know we know it's on 95 towards Las Vegas. I was coming down a hill, and I spotted those lights that Bob Lazar was talking about. Now, this is six or seven years ago, but they were there. I saw them, and I wish I could tell you I had a witness there with me or someone.
 
 [00:39:50] Art Bell:  
 Oh, there's absolutely no question about it, sir. We've seen all kinds of lights like that out here, out in this area. And if you're in Las Vegas and you know it's so, I there was a piece on the local news the other night about Bob Lazar. Did you happen to see it?
