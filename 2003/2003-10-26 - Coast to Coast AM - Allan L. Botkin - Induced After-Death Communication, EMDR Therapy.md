@@ -983,7 +983,7 @@ I completely stumbled into it. And when my first patient had one of these experi
 All right.
 
 [01:13:19] Allan L. Botkin:  
-So when that started happening, about 15% of the time, these guys left the office. These patients feeling way better than the guys who even fully processed their memory?
+So when that started happening, about 15% of the time, these guys left the office, these patients, feeling way better than the guys who even fully processed their memory.
 
 [01:13:32] Art Bell:  
 Go back to patient zero for you. What happened? I mean, what happened? Tell me about it.

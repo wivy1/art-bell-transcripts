@@ -1055,7 +1055,7 @@ Is he?
 And he's crazy in a very dangerous way. He's not irrational. He's just under the delusion that God wants him to rule the world, and he's really confused that not everybody else can understand that because I mean God wants it, and so he's out to follow God's plan.
 
 [01:08:36] Art Bell:  
-You know this of the mind of Saddam Hussein because of remote viewing.
+You know this of the mind of Saddam Hussein because of remote viewing?
 
 [01:08:41] Lyn Buchanan:  
 Been there, yeah.
