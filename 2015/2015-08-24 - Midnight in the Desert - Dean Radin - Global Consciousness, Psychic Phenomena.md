@@ -240,7 +240,7 @@ Yeah, we can talk about that.
 Really?
 
 [00:22:15] Dean Radin:  
-No, I don't have much to say on it because I'm the chair of our institutional review board, which is the ethics review on experiments, and even though there are some drugs now that you can get permission
+Yeah, I don't have much to say on it because I'm the chair of our institutional review board, which is the ethics review on experiments, and even though there are some drugs now that you can get permission
 
 [00:22:28] Art Bell:  
 Yes.

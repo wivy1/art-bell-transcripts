@@ -1460,7 +1460,7 @@ Well, I just oppose them. I mean, I oppose them vigorously. I think that we need
 18 votes.
 
 [02:22:05] Nick Begich:  
-And they used an AccuVote system, but unfortunately, there's also a ballot that goes with it, and they had to recount them. And in recounting them, the ballot, the difference was one vote. So in this case, AccuVote was accurate, but only because there was a hard copy ballot that was behind it that could also be counted.
+And they used an Accu-count system, but fortunately, there's also a ballot that goes with it, and they had to recount them. And in recounting them, the ballot, the difference was one vote. So in this case, AccuVote was accurate, but only because there was a hard copy ballot that was behind it that could also be counted.
 
 [02:22:25] Art Bell:  
 So let there be chads.

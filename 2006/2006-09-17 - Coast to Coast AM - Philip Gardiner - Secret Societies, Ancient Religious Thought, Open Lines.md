@@ -432,8 +432,8 @@ Vehm, V-E-H-M.
 [00:47:19] Art Bell:  
 V-E-H-M.
 
-[00:47:21] Philip Gardiner:  
-Vengeance.
+[00:47:20] Philip Gardiner:  
+It means vengeance.
 
 [00:47:21] Art Bell:  
 Okay.
@@ -1834,7 +1834,7 @@ I'm calling from Canada, Toronto actually, and I know you were saying it's on th
 Well, do you have these fibers that are described?
 
 [02:36:17] Caller 25 (Andy):  
-And I'm a professional. I'm an aircraft engineer, and I do have you know I do. I'm a picky guy, and you know inspections and stuff like this. So my eyes are really good, you know, and I do have microscopes and stuff like this that have specimens, and still they think I'm crazy. So what- What the hell do I do? I am in contact with the-
+I do, sir. And I'm a professional. I'm an aircraft engineer, and I do have you know I do. I'm a picky guy, and you know inspections and stuff like this. So my eyes are really good, you know, and I do have microscopes and stuff like this that have specimens, and still they think I'm crazy. So what- What the hell do I do? I am in contact with the-
 
 [02:36:35] Art Bell:  
 Well, perhaps the doctors in Canada are not all that experienced with this disease, and you need to go to somebody who knows about it.

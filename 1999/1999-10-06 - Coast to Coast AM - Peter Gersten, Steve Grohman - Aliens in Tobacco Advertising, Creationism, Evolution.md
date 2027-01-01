@@ -803,7 +803,7 @@ Oh absolutely, but that's just the that is the benefit of the technology and the
 Well when they unlock the genetic code, which they're well on the way to doing, and perhaps even before that, somewhere in the next 30 to 50 years, they are saying, look here, we're learning about telomeres. We're going to find the switch that stops cells from multiplying at a very early age when we begin to die, and we are going to become immortal. That's what science is now saying. Very very reputable scientists, and I guess you don't believe a word of it, huh?
 
 [00:51:00] Steve Grohman:  
-Well, we will not hear immortality. That's for sure.
+Well, we will not hit immortality. That's for sure.
 
 [00:51:03] Art Bell:  
 All right, minister, hold on. My guest is Steve Grohman, and he's a Southern Hellfire Baptist minister, and he's talking about creation. And we are going to have the phone lines open shortly. I'm, who am I? I'm Art Hendrie. From the high desert. This is Coast to Coast AM.
@@ -3161,7 +3161,7 @@ But you know, and like in terms of like an instant explosion of anger, if you're
 You might, you might, and let's face it, there are guns in Canada. You and I both know that.
 
 [02:30:50] Caller 15 (Bruce):  
-Yeah, but generally speaking, they're not as easy to come by. I mean, if you really want to get one, yeah, you can get one. But you know, you can't go and buy them just like that at a pawn shop or at a gun fair or you know whatever it is that like those kids in Columbine were usually able to get guns through.
+Yeah, but generally speaking, they're not as easy to come by. I mean, if you really want to get one, yeah, you can get one. But you know, you can't go and buy them just like that at a pawn shop or at a gun fair or you know whatever it is that like those kids in Columbine were easily able to get guns through.
 
 [02:31:09] Art Bell:  
 Now, are you honestly telling me that a kid in Toronto, a major Canadian city, couldn't go get a gun on the black market if he wanted one? Tell me that.

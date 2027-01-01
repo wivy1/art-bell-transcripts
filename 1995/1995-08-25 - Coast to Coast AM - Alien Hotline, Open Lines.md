@@ -3625,13 +3625,13 @@ Well, we are from Pleiades.
 Oh, the Pleiades.
 
 [02:35:59] Caller 40:  
-Yes, we not only come from another planet, but we come from another time. There are several air buses of tourists here to watch the excitement. Your people go to other countries for adventure. We go to times where major disasters have occurred. We go to watch. Our lives are very boring.
+Yes, we not only come from another planet, but we come from another time. There are several air buses of tourists here to watch the excitement. Your people go to other countries for adventure. We go to times where major disasters have occurred. We go to watch. Our lives are very boring, so we-
 
 [02:36:18] Art Bell:  
-You are. You are
+You are. You are-
 
 [02:36:19] Caller 40:  
-Disaster.
+Get a kick out of disaster.
 
 [02:36:20] Art Bell:  
 You are time tourists.

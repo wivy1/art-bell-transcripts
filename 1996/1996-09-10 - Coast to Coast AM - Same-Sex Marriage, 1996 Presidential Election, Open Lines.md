@@ -268,7 +268,7 @@ You were talking about the debates and so forth a few minutes ago. I'm a person 
 Right.
 
 [00:35:22] Caller 4:  
-And I'm an older older gentleman, and I voted for Eugene McCarthy in '68. And the thing I see about Mr. Brown is he's almost, in some ways, almost identical to McCarthy. If he got into debates, I don't think he will, unfortunately. But if he got into debates, there's no telling what the guy could do.
+And I'm an older older gentleman, and I voted for Eugene McCarthy in '68. And the thing I see about Mr. Browne is he's almost, in some ways, almost identical to McCarthy. If he got into debates, I don't think he will, unfortunately. But if he got into debates, there's no telling what the guy could do.
 
 [00:35:43] Art Bell:  
 Well, what I would like about it, look, I have no illusions. I don't think Harry Browne is the next president. All right,
@@ -292,7 +292,7 @@ Hi. How are you doing?
 Okay.
 
 [00:37:32] Caller 5:  
-I'm calling from Laredo, California.
+I'm calling from Redding, California.
 
 [00:37:34] Art Bell:  
 Okay.

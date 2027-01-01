@@ -982,7 +982,7 @@ Well, I don't know how to describe it. It certainly wasn't vandalism, but it loo
 Well, how would you describe the condition of the house? I mean, were drawers torn open and emptied? Were things smashed? Was it a search that had gone on in your opinion, or you know, what was the condition?
 
 [01:33:35] Larry Arthur:  
-Well, it was a mess inside. What was unusual to me was the house had access and it had a crawl space. Yet somebody had cut an access right through the floor. They had also cut an access through the ceiling in a couple of spots.
+Well, it was a mess inside. What was unusual to me was the house had attic access and it had a crawl space. Yet somebody had cut an access right through the floor. They had also cut an access through the ceiling in a couple of spots.
 
 [01:33:57] Art Bell:  
 Really?
@@ -2792,7 +2792,13 @@ Recovering, I guess.
 Yeah. And luckily, it didn't break any major artery. It didn't. A little bit lower, it would have went right through my collarbone. But
 
 [03:03:38] Art Bell:  
-So you've been on the run. Ever since this whole thing began, you've been on the run.
+So you've been on the run.
+
+[03:03:40] Jonathan Reed:  
+Yes, I have.
+
+[03:03:40] Art Bell:  
+Ever since this whole thing began, you've been on the run.
 
 [03:03:43] Jonathan Reed:  
 One way or another, yes.

@@ -1289,7 +1289,7 @@ Very, very interesting. You know, a lot of times people think that oh, if I'm go
 Here it is.
 
 [01:40:05] Bob Larson (recording):  
-Get the spirit of murder. You sneaked right in there, didn't you? When nobody was looking, you sneaked in, didn't you? Then you murder.
+Get the spirit of murder. You sneaked right in there, didn't you? When nobody was looking, you sneaked in, didn't you? Didn't you, Murder?
 
 [01:40:13] Tony (recording):  
 Yeah.

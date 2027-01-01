@@ -552,7 +552,7 @@ It's been well known actually all the way back into the empires forever that the
 I would certainly think so. The heat signature alone would certainly show up. And again, we've had guests that have measured increasing ocean temperatures and what are called hotspots, and from that predict weather patterns and all the rest of it. Because of course, as goes the ocean, so goes our weather.
 
 [01:06:08] Micheal Sunanda:  
-Yeah, and the currents of the ocean have been changing. And when they started telling us that they were changing in the '90s, they called it El Nino. Well, that was a cliche. That was a cliche, a catchword. More scientists, it's something you can measure. It's very big. It happens in cycles, but the cycles are getting all whacked out. They're going really chaotic, and this is a part of the geometry that I'll be getting into more. Is that the geometry of chaos is the spiral fractals?
+Yeah, and the currents of the ocean have been changing. And when they started telling us that they were changing in the '90s, they called it El Nino. Well, that was a cliche. That was a cliche, a catchword. More scientists, it's something you can measure. It's very big. It happens in cycles, but the cycles are getting all whacked out. They're going really chaotic, and this is a part of the geometry that I'll be getting into more, is that the geometry of chaos is the spiral fractals.
 
 [01:06:38] Art Bell:  
 But aren't weather systems, from our point of view, chaotic anyway?

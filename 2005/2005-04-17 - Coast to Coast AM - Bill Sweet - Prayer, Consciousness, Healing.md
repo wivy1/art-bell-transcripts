@@ -440,11 +440,11 @@ We were trying to show that there was a connection between the healer and the he
 Okay, here's here. Yeah, I hear you. Here's a bigger question, though. We don't know the effect of the field. In other words, you might be praying for one plant or even praying for two plants. But how do you know that plants 100 miles, 200 miles, the other side of the earth did not in also some way respond? Do we know the field of the effect of this, how direct it is?
 
 [00:57:33] Bill Sweet:  
-I suppose the butterfly effect applies to everything. You cannot isolate thought completely.
+No, I suppose the butterfly effect applies to everything. You cannot isolate thought completely.
 
 But we do have another experiment that was, in fact, a demonstration of how close you can get to isolating an effect, the Klingbeils took a mold and put it on a petri dish and put a string down the middle of it and rinsed it with alcohol, not enough to kill it but enough to hinder it.
 
-And there was a side A and a side B determined by the string, and a healer would determine which side they wanted to pray for. But let's say side A was the control group, but they decided to pray for side B, and they were able to show that the prayer enhanced and affirmed side B, and several more rings would grow on side B from the prayer, but side A did not grow anymore. So there is a degree to which you can isolate thought. You're not always that fortunate, but there's an experiment where you can. Now that wouldn't mean that on some minuscule level that something else, because of the butterfly effect, isn't being affected. There's a lot of interesting guesses about that.
+And there was a side A and a side B determined by the string, and a healer would determine which side they wanted to pray for. But let's say side A was the control group, but they decided to pray for side B, and they were able to show that the prayer enhanced and affirmed side B, and several more rings would grow on side B from the prayer, but side A did not grow anymore. So there is a degree to which you can isolate thought. You're not always that fortunate, but there's an experiment where you can. Now that wouldn't mean that on some minuscule level that something else, because of the butterfly effect, isn't being affected. There's a lot of interesting guesses about that. No thought is completely isolated.
 
 [00:58:44] Art Bell:  
 Well, you said that the butterfly effect that refers to a butterfly flapping its wings in South America causing a windstorm ultimately in Australia or something like that.
@@ -1008,7 +1008,7 @@ Sixty-five and thirty-five.
 Sixty-five and thirty-five. They were doing these extended experiments in prayer and its effect on different things, living things, flowers. Do you know?
 
 [01:42:24] Bill Sweet:  
-And the reason they thought this was important to do was is that they knew that there was going to be all this future interest in consciousness. They could just see it coming with the advancement of the computer and the advancement of quantum physics, and people actually starting to look into these things underneath, which didn't really happen underneath the surface. And so they wanted to be in there so that the spiritual point of view could be in there too. So Bruce Klingbeil had a great phrase. He said that you know if you're going to be in a circular firing squad, it's better to fire first. And so you want to get right out front there in the 1969 and 70s and start looking into these things. And of course, it backfired. I would say this: they were innocent about this. They thought there would be this great receptivity what they were doing. I never did. I thought they were naive. I think that I was brought up in a neighborhood where there was a lot of debating, a lot of skepticism, and I always knew that these things would backfire because I've been involved in other things that backfired. And I think that I think they were hurt by every time every time something went wrong. Whereas someone like myself, I just was sort of I sort of laughed at it because I said this is human behavior again.
+And the reason they thought this was important to do was is that they knew that there was going to be all this future interest in consciousness. They could just see it coming with the advancement of the computer and the advancement of quantum physics, and people actually starting to look into these things underneath, which didn't really happen underneath the surface. And so they wanted to be in there so that the spiritual point of view could be in there too. So Bruce Klingbeil had a great phrase. He said that you know if you're going to be in a circular firing squad, it's better to fire first. And so he wanted to get right out front there in the 1969 and 70s and start looking into these things. And of course, it backfired. I would say this: they were innocent about this. They thought there would be this great receptivity what they were doing. I never did. I thought they were naive. I think that I was brought up in a neighborhood where there was a lot of debating, a lot of skepticism, and I always knew that these things would backfire because I've been involved in other things that backfired. And I think that I think they were hurt by every time every time something went wrong. Whereas someone like myself, I just was sort of I sort of laughed at it because I said this is human behavior again.
 
 [01:43:31] Art Bell:  
 Well, Bill, is there any possibility that they were into perhaps a depth of some experiment that you were not aware of at the time they committed suicide?
@@ -1272,10 +1272,16 @@ How
 You know we have to?
 
 [02:02:32] Art Bell:  
-How I mean, despite the fact that they apparently left some brief final words, Bill. Yes. I've got a lot of people on this computer next to me who are able to fast blast me messages saying, "Look, how sure are you? They were not murdered."
+How I mean, despite the fact that they apparently left some brief final words, Bill. Yes. I've got a lot of people on this computer next to me who are able to fast blast me messages saying, "Look, how sure are you they were not murdered?"
 
 [02:02:47] Bill Sweet:  
-I'm not. I'm not sure, but I mean, everybody hasn't. I mean, how how suspicious? How do we know? And that could mean that. How were they murdered? Maybe it wouldn't be murder in the sense that you would think of it. Things could be manipulated. You know, maybe some people have the theory. Maybe somebody forced them to shoot themselves, or something like that, or had something on them, or something. You know, it's just it's it it it it's a it's bizarre, and it was uncharacteristic.
+I'm not. I'm not sure, but I mean, everybody hasn't. I mean-
+
+[02:02:52] Art Bell:  
+How suspicious?
+
+[02:02:52] Bill Sweet:  
+How do we know? And that could mean that. How were they murdered? Maybe it wouldn't be murder in the sense that you would think of it. Things could be manipulated. You know, maybe some people have the theory. Maybe somebody forced them to shoot themselves, or something like that, or had something on them, or something. You know, it's just it's it it it it's a it's bizarre, and it was uncharacteristic.
 
 [02:03:13] Art Bell:  
 Bill,
@@ -1553,7 +1559,7 @@ I'm a Reiki master, so I'm very familiar with energy healing and even long-dista
 Okay.
 
 [02:21:34] Caller 11:  
-In the concept of Reiki, there's a concept that you don't you step out of the way with your ego, and then you let your the higher power, God, your Oversoul, whatever you choose to call it, the greater consciousness of the universe, direct the healing where it is, where it will do the most good for the most number of people. In other words, if like given the cancer analogy, if someone has died in a cancer, there might be lessons, spiritual lessons, that the family members would have to learn. And so, the death may happen anyway, but there may be healing that takes place in that family because of the healing energy that is sent by a Reiki master. Now, my question is, how much research has that did Spindrift do into like non-goal-oriented prayer, and did they what kind of findings that they have on how it ultimately comes out for the higher good for all this all the people concerned?
+In the concept of Reiki, there's a concept that you don't you step out of the way with your ego, and then you let your the higher power, God, your Oversoul, whatever you choose to call it, the greater consciousness of the universe, direct the healing where it is, where it will do the most good for the most number of people. In other words, if like given the cancer analogy, if someone is dying of cancer, there might be lessons, spiritual lessons, that the family members would have to learn. And so, the death may happen anyway, but there may be healing that takes place in that family because of the healing energy that is sent by a Reiki master. Now, my question is, how much research has that did Spindrift do into like non-goal-oriented prayer, and did they what kind of findings that they have on how it ultimately comes out for the higher good for all this all the people concerned?
 
 [02:22:44] Bill Sweet:  
 One of the two major contributions the Spindrift we feel has been this distinction scientifically that it's made between goal-directed prayer and non-goal-directed prayer. Goal-directed prayers is asking prayer, like Jesus says, "Ask and you shall receive." The trouble is, most of the time, human beings ask for the wrong thing. We were able to show this: people ask for what they want. What they want isn't necessarily what they need.

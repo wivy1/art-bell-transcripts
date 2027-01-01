@@ -719,10 +719,10 @@ No, no, I was, I think whoever mentioned my name together with underwater cities
 All right, good. I thought you meant actually living underwater.
 
 [01:12:16] John Cogan:  
-Yeah, no, the kind of cities we're talking about now.
+Yeah, no.
 
-[01:12:20] Art Bell:  
-All right.
+[01:12:19] Art Bell:  
+The kind of cities we're talking about now. All right.
 
 [01:12:21] John Cogan:  
 Yeah.
@@ -1652,7 +1652,7 @@ Oh, those guys, I'd probably have to send it for free. I think, but that's all r
 Have you had any feedback from any geologists or oh, I don't know, any universities or anybody of substance, or do they just ignore you?
 
 [02:07:44] John Cogan:  
-You just said it. That's what they do. That's the way they win all their battles. They have academia sewed up tight, and basically they just ignore everybody else, and they get their government paychecks, you know, and everybody else has to foot their own bills, and so they really have the world by the tail. And if they just ignore people, they win and they go away. So the only hope we have is to get some exposure, as you're doing for me, Art. I certainly appreciate that. You see, because it helps get the word out that there's an alternative theory, and then hopefully the students will come to the rescue of knowledge and will say, "I don't believe this stuff anymore." I've read Cogan's book and I've read other books, and I believe that. And then all of a sudden, it's going to be like night and day. There isn't any way to put these together too readily. You've got to grab one theory or the other because they're quite far apart.
+You just said it. That's what they do. That's the way they win all their battles. They have academia sewed up tight, and basically they just ignore everybody else, and they get their government paychecks, you know, and everybody else has to foot their own bills, and so they really have the world by the tail. And if they just ignore people, they win and they go away. So the only hope we have is to get some exposure, as you're doing for me, Art. I certainly appreciate that. You see, because it helps get the word out that there's an alternative theory, and then hopefully the students will come to the rescue of knowledge and will say, "I don't believe this stuff anymore. I've read Cogan's book and I've read other books, and I believe that." And then all of a sudden, it's going to be like night and day. There isn't any way to put these together too readily. You've got to grab one theory or the other because they're quite far apart.
 
 [02:08:44] Art Bell:  
 Well, knowing as entrenched as they are, from a real honest practical point of view, do you expect that to happen?

@@ -1766,7 +1766,7 @@ Well, yeah, you are.
 How so?
 
 [01:03:08] Caller 23 (Dave):  
-Well, I guess the people that you bring into the- your radio show more or less try to boost you up and then knock you down. Kind of.
+Well, I guess the people that you bring into the- your radio show more or less try to boost you up and then knock you down, credibility-wise.
 
 [01:03:19] Art Bell:  
 Well, that's hey. Look, that's the way life goes. You're up and you're down.

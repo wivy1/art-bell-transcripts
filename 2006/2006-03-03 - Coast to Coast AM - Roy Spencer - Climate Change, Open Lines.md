@@ -1087,7 +1087,7 @@ Exactly, and from what I can see, I've been looking at maps for many years on th
 Yes.
 
 [01:28:13] Caller 3:  
-It's get it is so large right now. It is so huge. Ultraviolet radiation from the sun is what's melting the polar caps, and it is so large right now. It's declassified. They won't even let you see the new images of how large these holes are now.
+It's get it is so large right now. It is so huge. Ultraviolet radiation from the sun is what's melting the polar caps, and it is so large right now. It's deemed classified. They won't even let you see the new images of how large these holes are now.
 
 [01:28:29] Art Bell:  
 Yeah, I can tell you this, sir. I talk to people on a regular basis in New Zealand, and particularly in Australia. And there, you know, this is just not widely known by the American people. But there, by law, by law, the children have to wear things, you know, hats, something to cover their head. In other words, the radiation is so severe right now that by law they have to wear something to cover their heads, because that kind of unchecked radiation causes cancer. East of the Rockies, you're on the air. Good morning.

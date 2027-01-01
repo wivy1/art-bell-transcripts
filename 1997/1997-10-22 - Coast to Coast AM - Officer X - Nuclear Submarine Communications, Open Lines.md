@@ -1746,7 +1746,7 @@ Actually, it's a comment, maybe a possibility for an upcoming show or something.
 Oh, that's all right. My toes are mush anyway, so my guess.
 
 [02:10:52] Caller 12:  
-I've got some concerns and some questions about Masonic Lodge. There's, it never really concerned me a whole lot before, and I was in disarray myself. But a friend of mine brought a book to work one night, and in the book, it discussed several things about the Masonic Lodge, and I was just wondering, would you ever be doing a show on the Masonic Lodge or anything like that?
+I've got some concerns and some questions about Masonic Lodge. There's, it never really concerned me a whole lot before, and I was in DeMolay myself. But a friend of mine brought a book to work one night, and in the book, it discussed several things about the Masonic Lodge, and I was just wondering, would you ever be doing a show on the Masonic Lodge or anything like that?
 
 [02:11:26] Art Bell:  
 Well, I could.

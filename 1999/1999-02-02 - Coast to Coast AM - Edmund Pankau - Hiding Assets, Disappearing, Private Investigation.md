@@ -20,7 +20,7 @@ Yeah, yeah, the lasers that they have. I hear they have it on the open market no
 Well, you can buy lasers. Generally, yeah, a laser could do damage to you. You can buy one on the open market.
 
 [00:16:29] Caller 1:  
-I thought that they have for the PLA they have like a really heavy expensive one that they use. But not only that, they're selling one.
+I hear, though, that they have for the PLA, they have like a really heavy, extensive one that they use. But not only that, they're selling one.
 
 [00:16:37] Art Bell:  
 There, well, yeah, I can even tell you that there was a U.S. aircraft that was purportedly, as a matter of fact, the co-pilot and the pilot both had some damage to their retinas as a result of not the Chinese but the Russians doing that kind of a test. So yeah,
@@ -2696,10 +2696,10 @@ Okay, well, there are some very good private investigators in Mexico City, and i
 Boy, is that a fact? That's where I was going. I know Mexico pretty well. I love Mexico. I go down there a lot, and you're absolutely right. Alexander just moves mountains down there. In fact, hardly does a mountain ever move down there without.
 
 [02:11:58] Edmund Pankau:  
-Well, I was down there during Christmas and I had to get across Mexico City and there were these huge parades and nobody was nothing was moving, and I had a police sergeant that was standing out there directing traffic and I came up showed him what I wanted and I introduced him to Alexander. He pulled out his pistol, shot three shots in the air, and cleared a path for me.
+Well, I was down there during Christmas and I had to get across Mexico City and there were these huge parades and nobody was nothing was moving, and I had a police sergeant that was standing out there directing traffic and I came up showed him what I wanted and I introduced him to Alexander. He pulled out his pistol, shot three shots in the air, and cleared a path for me. Good man.
 
-[02:12:20] Art Bell:  
-Good man. Yeah, there's a lot of cars, by the way, that are down in Mexico too right now, new colors. Sometimes they don't even bother. We'll be right back.
+[02:12:22] Art Bell:  
+Yeah, there's a lot of cars, by the way, that are down in Mexico too right now, new colors. Sometimes they don't even bother. We'll be right back.
 
 [02:13:26] Art Bell:  
 Ed, welcome back.

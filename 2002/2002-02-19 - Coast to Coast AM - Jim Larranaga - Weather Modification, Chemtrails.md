@@ -222,7 +222,7 @@ People have sweaters on. It's crazy.
 Well, what else is happening, my friend?
 
 [00:33:38] Caller 3 (Steve):  
-Well, wanted to talk to you real quick about you know the possibility of doing another mind experiment. I know that you have. Off.
+Well, wanted to talk to you real quick about you know the possibility of doing another mind experiment. I know that you have held off-
 
 [00:33:46] Art Bell:  
 You're really a relentless person, aren't you?
@@ -1624,10 +1624,10 @@ So really, this is interesting. So I'll videotape it tonight on the 11 o'clock n
 Really?
 
 [02:12:26] Caller 14:  
-And this is a major television station in Toronto.
+And this is a major television station in Toronto, CTV.
 
-[02:12:29] Jim Larranaga:  
-It's getting hard to keep. So
+[02:12:28] Jim Larranaga:  
+Videotape isn't hard to keep, so-
 
 [02:12:30] Caller 14:  
 I beg your pardon.

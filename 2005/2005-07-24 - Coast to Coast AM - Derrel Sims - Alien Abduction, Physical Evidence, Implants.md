@@ -932,7 +932,7 @@ You-
 I guess I can see that, but again, going back to this doctor, he found he they did an MRI and they found this object. Was there any way to describe it? A bit you said a BB.
 
 [01:03:57] Derrel Sims:  
-It was a little ball like object in the individual's hand. And another thing he found was that there were certain times that many of the abductees. We correlated a lot of our information as well, and some of the things we came up with that the specific times, 3 o'clock in the morning and other times, specifically that abductees report most of their events occurring, not all of them certainly, because some of them are daylight events, as some of mine were when I was hunting, but some of these times, these people are extremely susceptible based on their sleep patterns. Of course, now your debunkers are going to come after that and say, "Well, it's because it's sleep paralysis." Well, anybody that has half a brain knows about sleep paralysis and can figure that out. In fact, one of the parts in our book, a surgical nurse is writing with me, and Pat goes into great detail since she's also a surgical patient of sleep paralysis and other altered states from various kinds of anesthesia drugs and so on, and what they do and what they produce. So it's going to be quite an interesting read from that point of view because she goes into every.
+It was a little ball like object in the individual's hand. And another thing he found was that there were certain times that many of the abductees. We correlated a lot of our information as well, and some of the things we came up with that the specific times, 3 o'clock in the morning and other times, specifically that abductees report most of their events occurring, not all of them certainly, because some of them are daylight events, as some of mine were when I was hunting, but some of these times, these people are extremely susceptible based on their sleep patterns. Of course, now your debunkers are going to come after that and say, "Well, it's because it's sleep paralysis." Well, anybody that has half a brain knows about sleep paralysis and can figure that out. In fact, one of the parts in our book, a surgical nurse is writing with me, and Pat goes into great detail since she's also a surgical patient of sleep paralysis and other altered states from various kinds of anesthesia drugs and so on, and what they do and what they produce. So it's going to be quite an interesting read from that point of view because she goes into every state.
 
 [01:05:13] Art Bell:  
 Well, look, the fact that there's an implant in somebody - that's about enough for me. I've had them described in various ways by a surgeon who's actually cut into them, and they're covered by some sort of web-like material that is really strange and resists even the very sharpest scalpels. And then, sort of, after a while, after it's out, if they can get it, disintegrates. And so, you know, I've heard a lot about this. I mean, there is something to it. Something is being put in people.
@@ -1034,7 +1034,7 @@ Well, we also thought. I also decided that there were other things we need to be
 I see. We're above them.
 
 [01:12:15] Derrel Sims:  
-I said, "Yes, ma'am. I understand the problem, but here you are, and here I am, and here you are with your therapist because you have severe headaches, so severe that they have to take you away in an ambulance when you start talking about this UFO thing. Why do you suppose that might be? Well, anyway, long story short is I pulled out a black light and said, 'Do you mind if I check you with this?'" And she said, "Of course." Had another investigator there and her psychotherapist, and she said, "Well, not at all. Go ahead." And I said I just want to look at your exposed skin.
+I said, "Yes, ma'am. I understand the problem, but here you are, and here I am, and here you are with your therapist because you have severe headaches, so severe that they have to take you away in an ambulance when you start talking about this UFO thing. Why do you suppose that might be?" Well, anyway, long story short is I pulled out a black light and said, "Do you mind if I check you with this?" And she said - of course had another investigator there and her psychotherapist - and she said, "Well, not at all. Go ahead." And I said I just want to look at your exposed skin.
 
 [01:12:47] Art Bell:  
 And what does a black light tell you?
@@ -2033,7 +2033,7 @@ Would you say you have contempt for these people?
 For the entities?
 
 [02:01:09] Art Bell:  
-No, no, no, no. For the people that are satisfied with their lot.
+No, no, no, no. For the people that are satisfied with their lot of being implanted.
 
 [02:01:14] Derrel Sims:  
 Not at all. I think they have.

@@ -244,16 +244,22 @@ Cool. Thanks.
 Stay right there. Damn near blew right through that break. All right, you're back on the air now. Propaganda. What do you mean by propaganda?
 
 [00:19:53] Caller 4:  
-Well, during most of your station breaks, you'll have a commercial from. Commercial for you know.
+Well, during most of your station breaks, you'll have-
+
+[00:19:56] Art Bell:  
+A commercial from-
+
+[00:19:57] Caller 4:  
+A commercial for, you know,
 
 [00:19:58] Art Bell:  
 I've heard them.
 
 [00:19:58] Caller 4:  
-Supported terrorism because I bought a joint for my friend and you know all this other happy hoopla. I personally, well,
+"I supported terrorism because I bought a joint for my friend," and you know all this other happy hoopla. I personally-
 
 [00:20:05] Art Bell:  
-That's not what I'm hearing at all. What I hear is when they run the commercials, they're saying, you know, I'm a hypocrite. Fine, I smoke pot, but I'm going to advise my child not to. What's wrong with that?
+Well, that's not what I'm hearing at all. What I hear is when they run the commercials, they're saying, you know, I'm a hypocrite. Fine, I smoke pot, but I'm going to advise my child not to. What's wrong with that?
 
 [00:20:17] Caller 4:  
 Well, see now, some of the older ads that happened right after nine eleven were, you know, oh, when I was buying a bag of marijuana, I didn't know I was killing a judge today.

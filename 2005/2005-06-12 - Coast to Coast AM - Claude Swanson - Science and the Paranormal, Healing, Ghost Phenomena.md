@@ -166,7 +166,7 @@ Yeah, I think it might get worse before it gets better.
 Yeah, and I don't know if you heard about this, but there was something on C-SPAN. I don't know if you saw it the other day, but I mean everybody's alarmed. They said they had a meeting up there with a committee about the Patriot Act and the civil liberties. And Amnesty was there, the Arab American Institute, and somebody else. Anyway, they said because of there is more reports coming out of abuses and deaths of these prisoners that we have all over the place. And they said the Arab countries are turning against us now. They said they even turn against the countries we're trying to bring democracy to because they're going along with us and because of what we've done. They said now we're in more danger.
 
 [00:21:27] Art Bell:  
-Well, it may well be, but you know, so be it. You know, I've been seeing these stories lately on some of the tactics we've been using on the prisoners that get all that kind of thing. I guess too quickly, you know, we forget that they drove airplanes into our buildings. They killed thousands of American citizens. They drove an airplane into the Pentagon. They did terrible things. So you know, if somebody's got something around their neck with naked women and they're forced to stand there, something like that, I don't know how much emotion I work up over that. If I bear in mind what brought it all on, so I guess I'm getting a little tired of some of these stories with regard to the treatment that these poor terrorists are getting. Wildcard line, you're on the air. Hello.
+Well, it may well be, but you know, so be it. You know, I've been seeing these stories lately on some of the tactics we've been using on the prisoners at Gitmo, that kind of thing. I guess too quickly, you know, we forget that they drove airplanes into our buildings. They killed thousands of American citizens. They drove an airplane into the Pentagon. They did terrible things. So you know, if somebody's got something around their neck with naked women and they're forced to stand there, something like that, I don't know how much emotion I work up over that. If I bear in mind what brought it all on, so I guess I'm getting a little tired of some of these stories with regard to the treatment that these poor terrorists are getting. Wildcard line, you're on the air. Hello.
 
 [00:22:25] Caller 5:  
 Hi.
@@ -295,7 +295,7 @@ Hello, Mr. Bell.
 Hello.
 
 [00:27:27] Caller 8:  
-Yeah. First of all, it's an honor to talk to you. I've been listening to you since the Hilltop days.
+Yeah. First of all, it's an honor to talk to you. I've been listening to you since the Hale-Bopp days.
 
 [00:27:33] Art Bell:  
 Long time ago.
