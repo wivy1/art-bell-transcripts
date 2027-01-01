@@ -935,7 +935,7 @@ It could very well dwarf Chernobyl because-
 Dwarf it?
 
 [01:51:18] Paul Gunter:  
-Dwarf it because it would involve multiple meltdowns and more particularly, you know, again, the scenario that we see and are concerned with is radioactive contamination that first precludes human intervention at Fukushima Daiichi, and then, you know, 30 miles down closer to Tokyo, you've got Fukushima Daini. And if the concentrations of fallout then spread down the coast to Fukushima Daini, then you have exclusion zones where human activity is restricted. And if the fallout, if the groundshine is high enough, if you're getting enough gamma radiation out of it that it would preclude human entry, you know. These, this is what, this is the domino theory that prompted Donal or Naoto Kan to begin thinking about evacuating 35 million people from Tokyo.
+Dwarf it because it would involve multiple meltdowns and more particularly, you know, again, the scenario that we see and are concerned with is radioactive contamination that first precludes human intervention at Fukushima Daiichi, and then, you know, 30 miles down closer to Tokyo, you've got Fukushima Daini. And if the concentrations of fallout then spread down the coast to Fukushima Daini, then you have exclusion zones where human activity is restricted. And if the fallout, if the groundshine is high enough, if you're getting enough gamma radiation out of it that it would preclude human entry, you know. These, this is what, this is the domino theory that prompted Edano or Naoto Kan to begin thinking about evacuating 35 million people from Tokyo.
 
 [01:52:51] Art Bell:  
 Unimaginable.

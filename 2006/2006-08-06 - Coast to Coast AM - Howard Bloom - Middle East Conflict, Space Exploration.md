@@ -1742,13 +1742,25 @@ Let's not go, let's not go way too far off course here. If you want to say
 No, I'm not going off course at all.
 
 [02:19:29] Caller 11 (Captain Jack):  
-No way. There's an war between the West going into
+No way.
+
+[02:19:30] Howard Bloom:  
+If you read Othello by Shakespeare -
+
+[02:19:31] Caller 11 (Captain Jack):  
+You could say there's been a war between the West going into -
 
 [02:19:33] Howard Bloom:  
 Stop talking for a minute and give me a chance to speak. Okay, I gave you that chance. Now, if you read Othello, you realize that one of the great preoccupations of this play is the fact that there is the continuous threat that the Turks, that means the Muslims, will overwhelm Europe and Christendom entirely. There was for a long, long period of time, roughly well until about 1630 or 1700, meaning for approximately 900 years, Islamic ships were raiding the coasts of Ireland, the coasts of England, and the coasts of France, and taking entire towns as slaves, and you don't know about it. It's not in your books because it's considered racist to put it in the books. But it's fact. This was a world war on a monumental scale. It's been going on for a long time. Israel was founded in 1948. That is a very small speck.
 
 [02:20:32] Art Bell:  
-All right, Howard, hold tight. Caller. You get the- caller. Hold on. You get the last word. A very few seconds. Go ahead.
+All right, Howard, hold tight.
+
+[02:20:34] Caller 11 (Captain Jack):  
+It's not a world war. The fact is -
+
+[02:20:35] Art Bell:  
+Caller. You get the- caller. Hold on. You get the last word. A very few seconds. Go ahead.
 
 [02:20:39] Caller 11 (Captain Jack):  
 Well, all right. The end of the war between the West and the Muslims. The rest has been you know skirmishing. Was when Charles Martel defeated the Muslims in 800.

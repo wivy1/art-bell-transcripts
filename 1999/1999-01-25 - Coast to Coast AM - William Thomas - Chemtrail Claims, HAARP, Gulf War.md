@@ -449,7 +449,7 @@ I know.
 Now the official Navy-
 
 [00:32:33] Art Bell:  
-I'm not the ultimate power level expected from HAARP.
+And that's the ultimate power level expected from HAARP.
 
 [00:32:37] William Thomas:  
 Well, yeah, but the U.S. Navy say, "No, no, no, no, no. We're going to do 3.6 million when this thing's up and really, really trucking." That's not quite true, because I happen to have a classified document in my hands called Technical Memorandum 195, issued October 1991. This is something that the HAARP-

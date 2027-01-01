@@ -1007,7 +1007,7 @@ Exactly. That's the point. I mean, you can't go by the maps that you're looking 
 Well, Jon, they can be confirmed by going out. If you wanted to go out with a ruler stick, you can measure what your map should be telling you. That's the way maps are constructed. You probably know all about GPS. I don't know if you have a cell phone, but that's what tells you where you are. Again, on the surface of a globe.
 
 [00:51:58] Jon the Morgile:  
-Are you familiar with Nikola?
+Are you familiar with Nikola- Are you familiar with Nikola Tesla's towers?
 
 [00:51:59] Josh Grindlay:  
 If your theory were right, if you're living on this distorted flat plane, GPS wouldn't work. Nothing would work.

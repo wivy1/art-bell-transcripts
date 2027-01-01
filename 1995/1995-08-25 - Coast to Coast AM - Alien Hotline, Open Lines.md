@@ -1477,7 +1477,7 @@ So do I.
 Power surge or something.
 
 [01:08:40] Art Bell:  
-That's right. It was never explained to this day. It has not been explained. I mean, I heard power company people, Adam, coming on the air saying, "Well, you know, the- this surge did that and this closed that down." But how it could go across the entire West with no protection, no isolation, and shut everything down? I don't buy it.
+That's right. It was never explained to this day. It has not been explained. I mean, I heard power company people. I had 'em coming on the air saying, "Well, you know, the- this surge did that and this closed that down." But how it could go across the entire West with no protection, no isolation, and shut everything down? I don't buy it.
 
 [01:09:03] Caller 17:  
 And this latest one was it last night? Or there was something on the news about something some seen in the sky last night?

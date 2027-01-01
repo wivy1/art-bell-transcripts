@@ -1622,7 +1622,7 @@ Absolutely.
 David, I'm curious. What kind of reaction did you get when you told this story?
 
 [01:55:00] David Adair:  
-Well, one of the senators came up to me and says, "In the name of God, which one of these things do we tackle first? Let's see. You're standing on top of an alien engine inside an Air Force base that doesn't exist, and with a twin engine that you built that matches the alien craft engine. I went, "Yeah, it's three different ones. Which one you want to pick and work on first, Val? You know, I personally don't care whether people believe me or not. I lived it. I know it. And the paper trail that satisfied Congress, and here I am.
+Well, one of the senators came up to me and says, "In the name of God, which one of these things do we tackle first? Let's see. You're standing on top of an alien engine inside an Air Force base that doesn't exist, and with a twin engine that you built that matches the alien craft engine." I went, "Yeah, it's three different ones. Which one you want to pick and work on first, pal?" You know, I personally don't care whether people believe me or not. I lived it. I know it. And the paper trail that satisfied Congress, and here I am.
 
 [01:55:31] Art Bell:  
 Well, the only thing I know for sure is they're lying their butts off about Area 51.

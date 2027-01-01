@@ -1071,7 +1071,7 @@ You know, it's a good theory.
 I think you know. I was just thinking of this as possible. Some people don't believe in the virgin birth and whatever, and says it's not possible. This does prove that it could be possible.
 
 [00:46:52] Art Bell:  
-You know that that is correct. Thank you very much for the call. It certainly would explain a virgin or an apparent virgin birth, wouldn't it? Tony, think about that. Wildcard line, you're on the air.
+You know that that is correct. Thank you very much for the call. It certainly would explain a virgin or an apparent virgin birth, wouldn't it? Cloning. Think about that. Wildcard line, you're on the air.
 
 [00:47:07] Caller 12:  
 Hi. Oh, yes. You said one time you saw a triangular ship.

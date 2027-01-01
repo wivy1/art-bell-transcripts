@@ -1443,7 +1443,7 @@ The Shemitah is a it's a rest year. Every seven years, the land's allowed to res
 Okay. Now, now let's bring this back to the 23rd.
 
 [00:59:02] Caller 16 (Johnny):  
-Yeah, 23rd of this year is Yom Kippur. This whole thing, if you if you, I've watched a lot of these YouTube videos on the woman named Siervana makes some Lee Lindley eyes, and the other woman's name is Renee M. There is a ton of pop culture references to this 923 date, very strange references. One is Back to the Future.
+Yeah, 23rd of this year is Yom Kippur. This whole thing, if you if you, I've watched a lot of these YouTube videos on the woman named C. Ervana makes some, Lee- Lyn Leahz, and the other woman's name is Renee M. There is a ton of pop culture references to this 923 date, very strange references. One is Back to the Future.
 
 [00:59:27] Art Bell:  
 Uh-huh.
