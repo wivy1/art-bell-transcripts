@@ -1328,7 +1328,7 @@ Right.
 So, but you're convinced it would be open.
 
 [01:15:51] William R. Alschuler:  
-I think it would. I wouldn't say I'm absolutely convinced, but I think the probability is it would be open. I think the interest of science and scientists would be so overwhelmingly in the direction of being open that would have a major influence. I've tried to think about what scenario would be that the Defense Department would really be interested in keeping this classified. I can't quite see why the mere fact of contact would be worth classified. If you think that perhaps schematics for some set of weapon systems, or I don't know, some amazing energy generation system appeared out of the ether, so to speak, that they might have an interest in classifying.
+I think it would. I wouldn't say I'm absolutely convinced, but I think the probability is it would be open. I think the interest of science and scientists would be so overwhelmingly in the direction of being open that would have a major influence. I've tried to think about what scenario would be that the Defense Department would really be interested in keeping this classified. I can't quite see why the mere fact of contact would be worth classifying. If you think that perhaps schematics for some set of weapon systems, or I don't know, some amazing energy generation system appeared out of the ether, so to speak, that they might have an interest in classifying.
 
 [01:16:32] Art Bell:  
 Well, so they would certainly conclude that any race of beings or aliens that would have technology that would get here would, at the very least, have, for example, a drive system of powering their craft that would be, you know, like a 747 compared to what the Wright brothers.
@@ -1658,7 +1658,7 @@ And what you would see, I think, is depending on what time of day or night it wa
 Well, gosh, I just can't tell you how many reports exactly like that we have had. I mean, exactly like that, Professor. No kidding. Of the UFO reports we get, so many include descriptions like you just gave. Gee, that's interesting, isn't it?
 
 [01:41:46] William R. Alschuler:  
-If we're coming towards us, I would expect to see something somewhat the opposite-that is, blue shift. And again, you'd see luminous ring, which got maybe a luminous dot to start with, which got brighter and the faster, the closer it got to us, for a bit the bluer it would get. Then it would slow down and would become everything would become normal. Oh, I haven't actually seen records of UFO reports that look like that. I have to say I've seen, as I said, lots of reports of ships which accelerate or decelerate extremely quickly, but not quite with what I've described.
+If we're coming towards us, I would expect to see something somewhat the opposite-that is, blue shift. And again, you'd see luminous ring, which got maybe a luminous dot to start with, which got brighter and the fast- the closer it got to us, for a bit the bluer it would get. Then it would slow down and would become everything would become normal. Oh, I haven't actually seen records of UFO reports that look like that. I have to say I've seen, as I said, lots of reports of ships which accelerate or decelerate extremely quickly, but not quite with what I've described.
 
 [01:42:23] Art Bell:  
 Oh well, I've heard a lot of reports of the distortion that you spoke of.
@@ -1980,7 +1980,7 @@ Really?
 Yep. But Halley's comet is largely ice, and the feeling is that while that would do damage, it wouldn't be as significant as if it were solid rock. Of course, there are some solid rocks around which are that big, and maybe some of them will eventually head our way. Though, as I think I said earlier, we don't know of any. A one-mile diameter item would be enough, probably, to completely blow away, say, the whole of Manhattan. The whole of Manhattan and some surroundings, also, and create significant firestorms in the forests of the Northeast.
 
 [02:02:53] Art Bell:  
-Now, then, of curiosity, should we? Let's say we detected something like this, and we said to ourselves, okay, next time around in three years next time around it's going to hit us. It would seem like a high probability. You know we can get the numbers crunch better when it gets closer, but a high probability it's going to hit us. And we had three years' warning. What could we do about it?
+As a matter of curiosity, should we? Let's say we detected something like this, and we said to ourselves, okay, next time around in three years next time around it's going to hit us. It would seem like a high probability. You know we can get the numbers crunch better when it gets closer, but a high probability it's going to hit us. And we had three years' warning. What could we do about it?
 
 [02:03:19] William R. Alschuler:  
 I think the best bet would probably be to try to divert it. There's an argument going on about this, but if we tried to blow it up, something that was say 10 miles in diameter disintegrated into things which were a mile in diameter, which sprayed us. That maybe some would miss us, but some would still hit.

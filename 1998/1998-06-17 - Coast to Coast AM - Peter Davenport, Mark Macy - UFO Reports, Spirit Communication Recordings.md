@@ -857,7 +857,7 @@ Was sent through a computer in Europe.
 Oh, really?
 
 [01:02:11] Mark Macy:  
-It contained three pieces of very personal information that George Meek, only he and his secretary knew about, lived in North Carolina.
+It contained three pieces of very personal information that George Meek, only he and his secretary knew about, and they lived in North Carolina.
 
 [01:02:21] Art Bell:  
 Mm-hmm.
@@ -1043,10 +1043,10 @@ Oh, sure. Let me.
 Really, really curious to hear this again.
 
 [01:15:08] Mark Macy:  
-Okay. Listen to the tone.
+Okay. Listen to the tone. Okay?
 
 [01:15:20] Art Bell:  
-Okay. Yes, okay. Remarkable. When you got this, what did you think?
+Yes, okay. Remarkable. When you got this, what did you think?
 
 [01:15:28] Mark Macy:  
 Well, I first thought it was probably. I didn't understand it when I first heard it. Well, I had to play it back a few times, and then. Was a couple of questions.
@@ -1310,10 +1310,10 @@ The first one being Atlantis. Right now we're in the seventh one, and
 We've got plenty of evidence of prior civilizations. Believe me, we were talking about that last night. Would you please not play it again? But repeat to me what it said. Actually, I agree with you. The voice I was no, I changed my mind. Play it again.
 
 [01:35:48] Mark Macy:  
-Okay, I'll have to rewind it.
+Okay, I'll have to rewind it here.
 
 [01:35:50] Art Bell:  
-Yeah, I understand. I'm trying to listen to the voice myself, and I can't quite determine the timbre of the boy voice whether it's male or female either.
+Rewind it. Yeah, I understand. I'm trying to listen to the voice myself, and I can't quite determine the timbre of the boy voice whether it's male or female either.
 
 [01:36:01] Mark Macy:  
 Yeah.
@@ -3353,10 +3353,16 @@ Yeah, I heard that. I was wondering, you know, if he thought these could come th
 Yeah, there's an evil little thought.
 
 [04:16:51] Caller 27 (Chris):  
-Well, I've had a lot of dreams lately. I have had a really, really. I took a nap in the middle of the day the other day, and I had just the most vivid, disturbing dream.
+Well, I'm just-
+
+[04:16:51] Art Bell:  
+I've had a lot of dreams lately.
+
+[04:16:53] Caller 27 (Chris):  
+I have had a really, really. I took a nap in the middle of the day the other day, and I had just the most vivid, disturbing dream.
 
 [04:17:01] Art Bell:  
-A real whiz bang, er, huh?
+A real whiz-banger, huh?
 
 [04:17:02] Caller 27 (Chris):  
 Oh yeah. It's bugging me, and I've looked through books on you know interpretation and stuff, trying to figure this thing out, and nothing, you know, matches up. Nothing even comes close. You know, I guess people aren't expected to have dreams like this, you know. You know, and it's just been bugging me to death.

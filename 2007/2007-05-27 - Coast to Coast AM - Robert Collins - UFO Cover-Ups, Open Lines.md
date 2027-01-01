@@ -1165,7 +1165,13 @@ And S-4 is the same way. The sources have said they've been there, described it,
 Have you spoken to Bob Lazar?
 
 [01:15:35] Robert Collins:  
-No, I haven't, but friends of mine have. I haven't spoken to anyone. But Rick Doty's the drawings in the book of the S-4 facility, which are in the book, Rick Doty says that's exactly the way it's laid out.
+No, I haven't.
+
+[01:15:36] Art Bell:  
+Go ahead.
+
+[01:15:37] Robert Collins:  
+But friends of mine have. I haven't spoken to him. But Rick Doty's the drawings in the book of the S-4 facility, which are in the book, Rick Doty says that's exactly the way it's laid out.
 
 [01:15:52] Art Bell:  
 All right, you claim to know, apparently, from one of the questions here, how the anti-grav systems, anti-gravity systems, work on reverse-engineered UFOs, which you believe, I guess, were flying, right?
@@ -1639,7 +1645,7 @@ We'll have more of them, and then divide the country into the three original pla
 Yeah.
 
 [01:45:09] Caller 18:  
-The Sunnis, the Shiites, and the Kurds-a three-country deal-had the these foreign who aren't Americans, particularly Arabs, the Arabs that can't find work, and the Lebanese and all those guys, had them keeping order, and until this government can be a police force for this government until they can get their act together, and we supervise them, or the UN supervise them if we could get them to.
+The Sunnis, the Shiites, and the Kurds-a three-country deal-have the these foreign who aren't Americans, and preferably Arabs, the Arabs that can't find work, and the Lebanese and all those guys, have them keeping order, and until this government can be a police force for this government until they can get their act together, and we supervise them, or the UN supervise them if we could get them to.
 
 [01:45:29] Art Bell:  
 If our objective was to get out, maybe your idea would be workable. But I don't think our objective is to get out, hon. I think our objective is to establish military bases and keep them in Iraq. We want a permanent presence in the Middle East, and that's it.

@@ -1043,7 +1043,7 @@ Yes.
 In Utah, and she wound up dying. Her lungs just fell out, and that was about seven years ago. They never did know what it was, and then my dad, he was in World War II, and back then they went through a lot of the jungles eating monkey meat to survive. And he said he's seen a lot of people die from like symptoms of AIDS. So I really believe that we've had it since then.
 
 [01:39:32] Art Bell:  
-Well, that's entirely possible. Gee, I got some just really sterling news earlier today. I was one of the original polio volunteer kids. I got one of the very first polio vaccines in America, and because I'm a B, we lined up alphabetically, and I was the first in my school to get the polio vaccine. And they just gave us some really interesting news about the polio vaccine earlier today. And of course, that is that some of the early testing, like was done on myself, is producing cancers and other terrible things. And so I've been considering that one all day. William, hold on. When we come back, we're really going to dive into the phones. All right?
+Well, that's entirely possible. Gee, I got some just really sterling news earlier today. I was one of the original polio volunteer kids. I got one of the very first polio vaccines in America, and because I'm a Bell, a B, we lined up alphabetically, and I was the first in my school to get the polio vaccine. And they just gave us some really interesting news about the polio vaccine earlier today. And of course, that is that some of the early testing, like was done on myself, is producing cancers and other terrible things. And so I've been considering that one all day. William, hold on. When we come back, we're really going to dive into the phones. All right?
 
 [01:40:21] William Thomas:  
 Great.
@@ -1406,7 +1406,7 @@ Most of the time contrails go away, but there are indeed times, weather conditio
 Have you guys- have you thought that it's possible that maybe they, you know, that the pharmaceutical companies could be involved in this as well, with the you know the government to, you know, help promote and push their line of product on people?
 
 [02:05:19] William Thomas:  
-Well, the pharmaceutical line of products are not working to alleviate this illness. And if I might carry on on that thought and introduce some good news into a rather heavy program tonight, there is one, two effective treatments for people who are listening, who are ill, and have family members who are ill. What I am told is that two things work: colloidal silver and ozone or oxygen treatment are very, very effective against the flu-like symptoms. I must say quickly that I hesitate recommending colloidal silver because it is a metal, and if we take ingest more than is needed to eliminate the stuff from our bodies, we could cause more harm by this metal than what we are dealing with. So I urge anyone interested in this treatment to seek professional advice and to use this very carefully. But again, it does work. Apparently, it's quite effective for the flu-like- Unfortunately, we have another problem associated, possibly associated with this spraying, that we'll get into in a moment here.
+Well, the pharmaceutical line of products are not working to alleviate this illness. And if I might carry on on that thought and introduce some good news into a rather heavy program tonight, there is one, two effective treatments for people who are listening, who are ill, and have family members who are ill. What I am told is that two things work: colloidal silver and ozone or oxygen treatment are very, very effective against the flu-like symptoms. I must say quickly that I hesitate recommending colloidal silver because it is a metal, and if we take ingest more than is needed to eliminate the stuff from our bodies, we could cause more harm by this metal than what we are dealing with. So I urge anyone interested in this treatment to seek professional advice and to use this very carefully. But again, it does work. Apparently, it's quite effective for the flu-like symptoms. Unfortunately, we have another problem associated, possibly associated with this spraying, that we'll get into in a moment here.
 
 [02:06:46] Art Bell:  
 All right.
@@ -1454,13 +1454,13 @@ And is there a test for this Pseudomonas aeruginosa or whatever it is?
 I'm sorry. The question?
 
 [02:09:08] Caller 8:  
-Is there a test? Some kind of blood?
+Is there a test? Some kind of blood
 
 [02:09:10] William Thomas:  
 Oh yes.
 
 [02:09:10] Caller 8:  
-Something.
+test or something?
 
 [02:09:11] William Thomas:  
 It's quite a simple blood test, and I will say very loudly that I've had one person who was very ill tested for this, and that person tested negative. We do need more tests, and I am very interested in hearing the results, positive or negative. I would like to eliminate this, but apparently it has been found in this spray, but yes, it's a fairly simple blood test. I will say, sir, that it's very common in hospitals. If people have been hospitalized, it's not a good indicator of this spray. But if people have been taken ill, have not been hospitalized, and are tested positive, I would certainly like to hear about it.
@@ -1550,7 +1550,7 @@ He says numerous local residents have lost livestock, and, Art, people have aske
 All right.
 
 [02:17:02] William Thomas:  
-Including the death of 17 horses, numerous wildlife in the immediate area. A federal task force has interrogated us, and there is a military presence throughout the area. The symptoms are always fatal to animals, I presume, and we have been told that this is caused by an unnatural toxin. Numerous residents have observed late night unmarked helicopters flying low over the area. Toxic waste disposal trucks being driven by uniformed military personnel have also been seen on rural residential streets. Now this is important. A fine mist-like hairspray substance was observed on the backs of many of the animals. One rancher has lost three horses to whatever this is. I read this, thought, "This is very strange." And then today I was going through these medical research studies, and this jumped out at me. Pseudomonas causes a disease in horses known as glanders. In other words, Pseudomonas kills horses. And I'll just put that out there.
+Including the death of 17 horses, numerous wildlife in the immediate area. A federal task force has interrogated us, and there is a military presence throughout the area. The symptoms are always fatal to animals, I presume, and we have been told that this is caused by an unnatural toxin. Numerous residents have observed late night unmarked helicopters flying low over the area. Toxic waste disposal trucks being driven by uniformed military personnel have also been seen on rural residential streets. Now this is important. A fine mist-like hairspray substance was observed on the backs of many of the animals. One rancher has lost three horses to whatever this is. I read this and thought, "Wow, this is very strange." And then today I was going through these medical research studies, and this jumped out at me. Pseudomonas causes a disease in horses known as glanders. In other words, Pseudomonas kills horses. And I'll just put that out there.
 
 [02:18:11] Art Bell:  
 All right. First-time caller line, you're on the air with William Thomas. Hi. Hello.

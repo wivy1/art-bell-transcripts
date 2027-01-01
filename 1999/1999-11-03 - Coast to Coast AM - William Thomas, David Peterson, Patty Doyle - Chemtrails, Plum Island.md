@@ -429,7 +429,7 @@ Yes, I've honored his request to go away and leave him alone.
 Did you try an appeal to his? I don't know, patriotic nature, I guess.
 
 [00:43:24] David Peterson:  
-Absolutely, I thought it was his duty to come forward with this information, and I politely requested him to do so. I am contemplating contacting him one last time, although that may happen through the local paper to see if.
+Absolutely, I thought it was his duty to come forward with this information, and I politely requested him to do so. I am contemplating contacting him one last time, although that may happen through the local paper to see if he will.
 
 [00:43:43] Art Bell:  
 I'll tell you that's the appeal I'd try. I mean, I know that you take a risk when you come forward with this kind of information, and that you might disappear. I mean, I'm realistic about these kinds of things, but you know the stakes here are so big that I don't. I mean, how can the guy sleep at night?
@@ -599,7 +599,7 @@ That's right.
 I didn't even know there was such a thing.
 
 [00:58:47] Patty Doyle:  
-There, we found there is a United Nations lab in Italy, which is interesting to note because not far from that place in '98, there was an outbreak of West Nile almost the same street, which was suspicious. And if according to protocol, what usually happens with Plum Island is pathogens from foreign countries are to Plum Island, so if there was an outbreak, samples of the pathogen would have gone to Plum Island.
+There, we found there is a United Nations lab in Italy, which is interesting to note because not far from that place in '98, there was an outbreak of West Nile almost the same strain, which was suspicious. And if according to protocol, what usually happens with Plum Island is pathogens from foreign countries are sent to Plum Island, so if there was an outbreak, samples of the pathogen would have gone to Plum Island.
 
 [00:59:23] Art Bell:  
 Well, I know that you're not an expert, Patty, but I've seen, you know, all the movies about bio level containment four cautions, you know, with the suits they wear and all the rest of that sort of thing. What does anybody know what happens when you go to containment level five, whatever in God's name that would be?
@@ -1480,7 +1480,7 @@ Yeah, then it's a. Any rate, I think you can skip publishing on the pilot and sa
 Doing what?
 
 [01:57:20] Caller 9 (Dave):  
-Spraying. And the day before, the night before, we got it too. I think you had a phone from a guy and basically he was right. And then we were up Santa Fe about three weeks before that and really got it good up there on holiday. And the only thing I wonder about is the motivation side of it.
+Spraying. And the day before, the night before, we got it too, I think. You had a poem from a guy and basically he was right. And then we were up Santa Fe about three weeks before that and really got it good up there on holiday. And the only thing I wonder about is the motivation side of it.
 
 [01:57:42] Art Bell:  
 In other words, why?

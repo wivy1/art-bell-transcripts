@@ -288,7 +288,7 @@ Well, there was a lot of finger pointing that went on, of course.
 Of course.
 
 [00:14:46] Bill Miller:  
-And and but eventually, everyone pretty much walked away without any blame or too much blame. You know, they said the Coast Guard guys weren't really paying attention, and they pretty much exonerated the guy on the tanker. But so
+And and but eventually, everyone pretty much walked away without any blame or too much blame. You know, they said the Coast Guard guys weren't really paying attention, and they pretty much exonerated the guy on the tanker. But-
 
 [00:15:00] Art Bell:  
 So they really had to find an official way to sort of spread the blame around and not clobber anybody. But the truth was they simply could not explain it.
@@ -480,10 +480,10 @@ And they talk about the this one fire captain said, well, you know, it's kind of
 Actually actually I think it's impossible. In other words, without there being something else at work here, I think it's just absolutely impossible. I what percentage of the human body is water?
 
 [00:31:15] Bill Miller:  
-Right.
+Right. I mean, just a whole bunch.
 
 [00:31:16] Art Bell:  
-I mean, tremendous. Most most of us we're made up of water.
+Tremendous. Most most of us we're made up of water.
 
 [00:31:21] Bill Miller:  
 Right.
@@ -1387,7 +1387,7 @@ Well, you can begin.
 Well.
 
 [01:16:51] Art Bell:  
-Give me an idea.
+In other words, give me an idea.
 
 [01:16:53] Caller 11:  
 Well, I was I stayed in a mobile in a trailer, and Mom and Dad lived in the house. The house is haunted. Okay? I won't stay there by myself.

@@ -2612,7 +2612,13 @@ Well, we've promoted ourselves as God, surely.
 We are not God. We are not God. We are part of a larger organism. That's I see it more of a scientific type thing. I believe we're all interconnected. Like, I mean, how many Catholic priests have said, you know, I I was out in the forest and I heard it speak to me, as compared to say a Native American shaman. I mean, I believe we got to get more spiritual and less less idolization. I mean, we're worshiping idols, and if personally the way I see it, if there truly was a God, he wouldn't care how we worshiped. He wouldn't care that we went to church every Sunday. I think he'd be more concerned with how we lead our lives and how we try and contribute to a greater good. I I just
 
 [02:26:28] Art Bell:  
-I I do agree with that. But I mean, very strict dogma says all kinds of things about what will happen to you if you're not baptized. What will happen to you if you don't believe specifically and you know accept Christ and all the rest of it? You know, you're not going there. You're going there.
+I I do agree with that. But I mean, very strict dogma says all kinds of things about what will happen to you if you're not baptized. What will happen to you if you don't believe specifically and you know-
+
+[02:26:42] Caller 8:  
+I believe-
+
+[02:26:42] Art Bell:  
+Accept Christ and all the rest of it? You know, you're not going there. You're going there.
 
 [02:26:47] Kathleen A. Keating:  
 Well, the best part is we're all going to find out soon, aren't we? Who's right?
@@ -3464,7 +3470,7 @@ That is Jesus.
 That's right.
 
 [03:02:28] Caller 17 (Nancy):  
-And that is just the point that I wanted to call. And
+And that is just the point that I wanted to call and make.
 
 [03:02:30] Art Bell:  
 That's going to leave an awful lot of people outside the door.

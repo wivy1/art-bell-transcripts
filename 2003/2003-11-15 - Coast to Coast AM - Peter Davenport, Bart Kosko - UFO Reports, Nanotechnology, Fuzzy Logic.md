@@ -1433,7 +1433,7 @@ Yes, this is Johnny from Seattle.
 Hello, Johnny.
 
 [02:35:54] Caller 4 (Johnny):  
-And my brother Joe and I have a question. Well, it's a two part. One, we're wondering, you know, if it will be possible in the timeline that that might concur and to make it feasible, is is it's to the point with nanotechnology that they can inject it into the human body, and these nanobots attack certain cancers or tumors or disease parts of the body and take care of it. Once they do, you know, of course, be drained through your system.
+And my brother Joe and I have a question. Well, it's a two part. One, we're wondering, you know, if it will be possible in the timeline that that might concur and to make it feasible, is is it gets to the point with nanotechnology that they can inject it into the human body, and these nanobots attack certain cancers or tumors or disease parts of the body and take care of it. Once they do, you know, of course, be drained through your system.
 
 [02:36:22] Bart Kosko:  
 Art, I'm afraid, I can't hear the speaker.

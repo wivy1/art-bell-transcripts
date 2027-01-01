@@ -2401,7 +2401,13 @@ Yes.
 Hi.
 
 [02:16:38] Caller 14 (Vince):  
-This is Vince from Denver, and my question is this: We, I've heard it said that there's more oil shale reserves in Colorado than there is oil reserves in Saudi Arabia. My question to you would be: If we could find a way to bring it out as cheaply as we could buy Middle East oil, would you, and thereby making the U.S. independent of foreign sources, well, would you still be against the use of oil?
+This is Vince from Denver, and my question is this: We, I've heard it said that there's more oil shale reserves in Colorado than there is oil reserves in Saudi Arabia. My question to you would be: If we could find a way to bring it out as cheaply as we could buy Middle East oil, would you, and thereby making the U.S.-
+
+[02:16:59] Howard Bloom:  
+I'd say-
+
+[02:17:00] Caller 14 (Vince):  
+independent of foreign sources of oil, would you still be against the use of oil?
 
 [02:17:03] Howard Bloom:  
 I'd say kick it out, forget it. What we have to get off oil, one way or the other, there are also vast oil shale fields in Canada. Forget it. Forget oil. It's time to get oil out of our system.

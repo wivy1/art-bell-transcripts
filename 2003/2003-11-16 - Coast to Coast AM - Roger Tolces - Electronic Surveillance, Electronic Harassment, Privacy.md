@@ -275,7 +275,13 @@ So, don't you think that all these weapons that Saddam has cached all over Iraq,
 It sure looks that way, sir. Yeah, it looks that way to me.
 
 [00:29:59] Caller 4:  
-And also, it seems to me also that Saddam is very popular, more popular than what the news media here in the United States is letting on. I mean, there's no way in the world that this guy could be hiding out for months if he wasn't, you know, very popular.
+And also, it seems to me also that Saddam is very popular, more popular than what the news media here in the United States is letting on. I mean, there's no way in the world that this guy could be hiding out for months-
+
+[00:30:10] Art Bell:  
+Yeah, I- I'm-
+
+[00:30:11] Caller 4:  
+if he wasn't, you know, very popular in that country.
 
 [00:30:12] Art Bell:  
 Well, but but but wait a minute. Your first statement might explain that. You said he was anticipating this kind of reaction to our invasion, should it happen. And I agreed with you there. But if he anticipated that that whole thing, then he would have certainly. We know how paranoid he is, with good cause. You know, been many assassination attempts, so that will make you paranoid. And so one would assume that since he knew we were about to invade, he would prepare adequately To be able to hide from us, and would probably have killed anybody who knew about his little secret locations and his little secret underground. Who knows what, right? So I think you were right about the first part, but I question, or rather, wrong about the first part with regard to our motivation. If we had that motivation, then we would have made it a loan, and could have made it a loan, just with a vote. But we decided not to. First-time caller line, you're on the air. Hello. Wait a minute here. Now you're on the air. Hi.
@@ -2346,7 +2352,7 @@ Hi. Hello, Roger and Art. Pleasure to chat with you too.
 Thank you.
 
 [02:33:38] Caller 13:  
-Listen, I'd like to ask Roger a question, but real briefly, I'd like to say first of all, Roger, I want to thank you for making the statement that you did regarding the evolution towards a one-world government, because I happen to share that view, and I'd like to bring to both your attention and ours, in case you're not already aware of the gentleman, a gentleman by the name of Gary Kah, last name is spelled K-A-H. He's a former trade specialist with the state of Indiana, and he has traveled all around the world. And through his career, he learned about organizations that are promoting exactly that. He's authored several books, and he's been speaking publicly about it for well over a decade.
+Listen, I'd like to ask Roger a question, but real briefly, I'd like to say first of all, Roger, I want to thank you for making the statement that you did regarding the evolution towards a one-world government, because I happen to share that view, and I'd like to bring to both your attention and Art's, in case you're not already aware of the gentleman, a gentleman by the name of Gary Kah, last name is spelled K-A-H. He's a former trade specialist with the state of Indiana, and he has traveled all around the world. And through his career, he learned about organizations that are promoting exactly that. He's authored several books, and he's been speaking publicly about it for well over a decade.
 
 [02:34:10] Art Bell:  
 Okay.

@@ -380,10 +380,10 @@ Exactly. Where is that story? Once the Pentagon's announcement and the Roswell t
 Yep.
 
 [00:38:06] Jim Marrs:  
-That's- there is, again, is the control over the distribution of the information. There's plenty of UFO stories going on. Mexico has been a hotbed of UFO activity for the last couple of years or more. You got things going on down in Brazil. You got all kinds of things happening. This the first of the last year. There was some major sightings in the Atlanta area, in the Dallas-Fort Worth area, and then the Phoenix thing, and then something up in I'm vague on this, but something happened up around Boston. Okay, and yet, and I'm aware of that because I was traveling, and when I was in those areas, the local media would have a little bit of coverage about this stuff that's going on, but it never went anywhere else. And the people in Atlanta didn't know about Texas. People in Texas didn't know about Boston, and nobody knew about Phoenix until USA Today finally broke the story in June, three months later.
+That's- there is, again, is the control over the distribution of the information. There's plenty of UFO stories going on. Mexico has been a hotbed of UFO activity for the last couple of years or more. You got things going on down in Brazil. You got all kinds of things happening. This the first of the last year. There was some major sightings in the Atlanta area, in the Dallas-Fort Worth area, and then the Phoenix thing, and then something up in I'm vague on this, but something happened up around Boston. Okay, and yet, and I'm aware of that because I was traveling, and when I was in those areas, the local media would have a little bit of coverage about this stuff that's going on, but it never went anywhere else. And the people in Atlanta didn't know about Texas. People in Texas didn't know about Boston, and nobody knew about Phoenix until USA Today finally broke the story in June, three months after it happened.
 
-[00:38:58] Art Bell:  
-Months later, unbelievable,
+[00:38:57] Art Bell:  
+Months later. Months later. Unbelievable. Absolutely unbelievable.
 
 [00:39:00] Jim Marrs:  
 Unbelievable! It's just unbelievable. There is no news media. I mean, I was taught basic journalism back in the '50s and '60s, and it was try to find the truth and present it to people. And that just seems to be by the boards today.

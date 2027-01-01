@@ -923,13 +923,13 @@ Let's see.
 Well, because of something else that happens, but that's another prediction, so I can't do that.
 
 [00:47:32] Art Bell:  
-No, you. Well, I can't. I won't call it a prediction, but I will listen to what you have to say because I'm interested. I mean, Canadians seem rather nationalistic, frankly.
+No, you. Well, I can't. I won't call it a prediction, but I will listen to what you have to say because I'm interested. I mean, Canadians seem rather nationalistic, frankly, and -
 
 [00:47:45] Caller 15 (Andy):  
-Yeah.
+Yeah, so it's strange.
 
-[00:47:45] Art Bell:  
-So it's strange to have them rising up to join the U.S. Is what? What would it take to do that?
+[00:47:46] Art Bell:  
+To have them rising up to join the U.S. Is what? What would it take to do that?
 
 [00:47:52] Caller 15 (Andy):  
 Well, I think each of us is going to be attacked, and the United States is pretty much going to help themselves, and we don't have any help for ourselves, so we're going to sort of feel like we need that big power.
@@ -2223,7 +2223,13 @@ That I can't specifically say, but there is.
 No, no, no, no, no, no, nobody's, nobody in, nobody that we've heard about in authority is talking about 12-year-olds being sent to Iraq.
 
 [01:52:14] Caller 38 (Lisa):  
-I have heard it. I have heard it, sir. I have heard this, and they're talking about 9 years old and so on and so forth.
+I have heard it. I have heard it, sir. I have heard this, and they're talking about 9 years old and
+
+[01:52:19] Art Bell:  
+9?
+
+[01:52:20] Caller 38 (Lisa):  
+So on and so forth.
 
 [01:52:21] Art Bell:  
 9 years old? They barely ride a bike.

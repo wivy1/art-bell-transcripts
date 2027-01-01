@@ -329,13 +329,13 @@ Okay.
 Yeah, it was just way too easy.
 
 [00:29:27] Art Bell:  
-All right. So at some point between the phone freaking and the hacking and high school, at some point there you turned the corner with computers. How did that happen?
+All right. So at some point between the phone phreaking and the hacking and high school, at some point there you turned the corner with computers. How did that happen?
 
 [00:29:40] Kevin Mitnick:  
 What do you mean by turn the corner? You mean-
 
 [00:29:42] Art Bell:  
-Turn the corner. In other words, from phone freaking and messing around in school, you somehow then graduated to I don't know bigger and more dangerous things.
+Turn the corner. In other words, from phone phreaking and messing around in school, you somehow then graduated to I don't know bigger and more dangerous things.
 
 [00:29:53] Kevin Mitnick:  
 Oh yeah. Well, you know, I start you know started more hacking into the phone company because at the time I was definitely interested in phone phreaking. Then I took the ability of learning about computer systems to breach Pacific Bell and General Telephones computer networks and gain control of you know what you know phone company switches, if you will. So basically, had the ability to do anything with anybody's phone service in you know in California at the time, California, Nevada, and that's kind of what. And we did it not really for any you know not any malicious purposes. It was more for pulling pranks, like changing what they call the line class code in a switch on a phone number. What that did is change the type of service. So you know we'd go in and change you know our friends' home phones to pay phones. Yeah. So every time they'd make a call, say please deposit you know 25¢ to the point of you know, changing their service to a prison phone, so they could only make collect calls.
@@ -896,10 +896,10 @@ So I was living in Seattle and I was almost apprehended there, and I was able to
 Well, wait, wait, wait, wait. Why were they after you? In other words, if they didn't arrest you back in the donut days, why are they now hunting you down like a dog?
 
 [00:54:13] Kevin Mitnick:  
-Oh, because at the time, you know, around the donut days, about a month later, they issued a warrant for my arrest for violating my probation. Because what they figured out that I had done is again, you know, this is a real long story, and I actually have a best-selling memoir out there called "Ghost in the Wires." All these stories are inside there. Okay,
+Oh, because at the time, you know, around the donut days, about a month later, they issued a warrant for my arrest for violating my probation. Because what they figured out that I had done is again, you know, this is a real long story, and I actually have a best-selling memoir out there called "Ghost in the Wires." All these stories are inside there, but-
 
 [00:54:32] Art Bell:  
-So what did you violate?
+Okay, so what did you violate?
 
 [00:54:35] Kevin Mitnick:  
 Well, what had happened is I routinely used to check to see if the if I was being wiretapped. Okay. If you'd believe it,
@@ -1811,10 +1811,16 @@ All right, I want to take a few calls here, if I can. If they want to get in tou
 They can go to our website. It's Mitnick Security. That's M I T N I C K Security dot com.
 
 [01:46:30] Art Bell:  
-Okay, all right. Let's go to a quick guy on Skype. Hello. Oh,
+Okay, all right. Let's go to-
+
+[01:46:32] Kevin Mitnick:  
+Really simple.
+
+[01:46:33] Art Bell:  
+quake guy on Skype. Hello.
 
 [01:46:36] Caller 1:  
-Hey there. How am I sounding?
+Oh, hey there, Art. How am I sounding?
 
 [01:46:37] Art Bell:  
 Ah, sounding all right.

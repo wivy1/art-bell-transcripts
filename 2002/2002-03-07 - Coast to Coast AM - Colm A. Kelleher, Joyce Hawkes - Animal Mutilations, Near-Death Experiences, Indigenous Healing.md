@@ -602,7 +602,13 @@ Ah, well, what did you do with the information about the effect on the cells, or
 Well, that's actually where the people did care. That was the research, the basic research piece that was so interesting that the effect on the cells was unexpected. We were able through biophysical principles to calculate a heating core around each little pigment granule, and I mean it all got very elegant and very nice. But the cool thing was that relates to human biology. There are microtubules inside these pigment cells, and the pigment granules roll along the microtubules.
 
 [00:53:08] Art Bell:  
-Wait, wait, you're getting ahead of me, and probably everybody else. I have one question. Oh, that's all right. I'm just going to have to stop you when you're going like crazy here now, how is it that you could affect cells beneath the epidermis without leaving any trace on the epidermis itself? What is it about a pulsed laser that could achieve that?
+Wait, wait, you're getting ahead of me, and probably everybody else. I have-
+
+[00:53:11] Joyce Hawkes:  
+Sorry.
+
+[00:53:11] Art Bell:  
+One question. Oh, that's all right. I'm just going to have to stop you when you're going like crazy here now, how is it that you could affect cells beneath the epidermis without leaving any trace on the epidermis itself? What is it about a pulsed laser that could achieve that?
 
 [00:53:29] Joyce Hawkes:  
 The pulse was so fast.
@@ -1340,7 +1346,7 @@ Right, right.
 So they have some anticipation about what's going to occur. There are those who would say it's the placebo effect. To which you would say what?
 
 [01:33:13] Joyce Hawkes:  
-Well, if placebo effects actually help their help and get somebody out of a wheelchair, then yay for placebo effects.
+Well, if placebo effects actually help their health and get somebody out of a wheelchair, then yay for placebo effects.
 
 [01:33:25] Art Bell:  
 Well, that's true. You know,

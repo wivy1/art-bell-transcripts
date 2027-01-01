@@ -782,7 +782,7 @@ Fire away.
 What kind of analysis do you think would be best suited towards determining if something was definitely not manufactured on this planet?
 
 [00:59:57] Art Bell:  
-Boy, are you asking the wrong person? But just like me, I think that you know when they break something down, and this I'm giving you a very non-scientific generality that I think I do know about. When they break something down chemically, something of this Earth has a certain atomic structure to each part of it, and I think that what they look for are atomic structures not common to Earth, and I you know that's what they kind of hunt for, and so if it gets you know if one of these pieces in one of these bags proves to be that interesting, and it turns out that you found it in that place, then the case, it seems to me, begins to build pretty heavily because I mean, what are the odds of finding something that basically doesn't look like it's of this Earth in that particular place? You know, the scientific method even would suggest that. Gee, if that turns out to be the case, we probably have something here, don't we? I don't know. That's just a talk show host, Doctor. What do I know? You're the archaeologist.
+Boy, are you asking the wrong person? But just like me, I think that you know when they break something down, and this I'm giving you a very non-scientific generality that I think I do know about. When they break something down chemically, something of this Earth has a certain atomic structure to each part of it, and I think that what they look for are atomic structures not common to Earth, and I you know that's what they kind of hunt for, and so if it gets you know if one of these pieces in one of these bags proves to be that interesting, and it turns out that you found it in that place, then the case, it seems to me, begins to build pretty heavily because I mean, what are the odds of finding something that basically doesn't look like it's of this Earth in that particular place? You know, the scientific method even would suggest that. Gee, if that turns out to be the case, we probably have something here, don't we? I don't know. That's- I'm just a talk show host, Doctor. What do I know? You're the archaeologist.
 
 [01:01:20] William H. Doleman:  
 Well, what do I know? Right. Anybody who's been to a gem and mineral shop has found that you know by parting with a few bucks, usually less than a hundred, and rarely more than about ten or fifty, something like that. Although you can't get into thousand, you buy a meteorite. All meteorites are not of this earth.
@@ -1277,7 +1277,7 @@ Right.
 But nobody had focused on the spacecraft and the bodies, with the exception of Len Stringfield. Nobody had done that. More importantly, nobody had surveyed all the witnesses that were still alive and able to talk to see if their descriptions of the vehicles that they claimed to see and their descriptions of the bodies, whether they would match or whether they would be in conflict.
 
 [01:34:22] Art Bell:  
-Now you told me earlier that you only saw the first I don't know three quarters of the program because you had to do some work. In fact, I'm yanking you out of your normal work time tonight to be here, right?
+Now you told me earlier that you only saw the first I don't know three quarters of the program because you had to do some work. In fact, I'm yanking you out of your normal work assignment tonight to be here, right?
 
 [01:34:33] William McDonald:  
 Oh yeah, I got yanked right off the job.
@@ -2009,10 +2009,10 @@ Oh yeah, indeed. But what did happen in Russia exactly?
 These UFOs come in either one or more than one, and they hover, and we call them fast walkers and slow walkers, depending on whether they're moving fast at high altitude or slow walkers, which means they're hovering near the ground. And these slow walkers come in and they hover near these missiles, and all of a sudden the programming on the missiles, the codes, the base codes, start to change and adjust through some kind of transmitted message. They go haywire, and sometimes the launch codes will trip, and the missile will start to fire itself up. So then they got to pull the plugs manually.
 
 [02:23:10] Art Bell:  
-That actually happened, didn't it, in Russia? In other words, in Russia
+That actually happened, didn't it, in Russia? In other words, the-
 
 [02:23:13] William McDonald:  
-And also in the United States.
+In Russia and also in the United States.
 
 [02:23:14] Art Bell:  
 They actually went into launch sequence in Russia is what I was told.
@@ -2192,10 +2192,16 @@ The idea is that when you ask yourself why are they forming hybrids, why are the
 Yes. Well, I believe it's to replace them because they're going extinct.
 
 [02:35:56] Caller 3 (Carla):  
-I understand that, but you just don't replace yourself with if you can build your own children, why not? I mean, well here's my theory. Okay, see what you can you know toss it around.
+I understand that, but you just don't replace yourself with a hybrid.
+
+[02:36:02] William McDonald:  
+If you can build your own children, why not? I mean, it's a very attractive concept.
+
+[02:36:05] Caller 3 (Carla):  
+Well, here's my theory. Okay, see what you can you know toss it around.
 
 [02:36:10] Art Bell:  
-Give it to us.
+Go ahead. Give it to us.
 
 [02:36:11] Caller 3 (Carla):  
 That is that they are creating bodies that they themselves can reincarnate in.

@@ -116,7 +116,13 @@ They have Romeos, about 22 or 24 Romeo class, which is about the same technology
 No, it's not the act of a sane man. And I suppose really what we should be talking about is how insane Kim is. In other words, there is insanity and causing trouble and destabilizing the region and worrying the hell out of your neighbors and even testing a bomb as they have done. And then there is suicidal insanity, which really means, of course, as you point out, for example, a one-way mission in a submarine with a nuclear device on board to take out a U.S. city. That would be suicidal madness, in my opinion. And are they that crazy?
 
 [00:19:56] Kenneth Sewell:  
-I don't think he's that crazy. I think he is crazy enough to throw his weight around. I think he's crazy enough to threaten neighbors in the United States. And I also think that one of the problems we have with a lot of our enemies out there is they have a tendency underestimate the United States, we're very quick to react. The people, Taliban in Afghanistan. I remember reading a report where one of the leaders said, "Our breath was taken away at how fast the United States was there and the attack and how you know and how forceful it was." These people are always underestimating us. I am actually just as afraid of this man miscalculating and basically causing us to.
+I don't think he's that crazy. I think he is crazy enough to throw his weight around. I think he's crazy enough to threaten neighbors in the United States. And I also think that one of the problems we have with a lot of our enemies out there is they have a tendency underestimate the United States, we're very quick to react. The people, Taliban in Afghanistan. I remember reading a report where one of the leaders said, "Our breath was taken away at how fast the United States was there and the attack and how you know and how forceful it was." These people are always underestimating us. I am actually just as afraid of this man miscalculating-
+
+[00:20:44] Art Bell:  
+Got it. Kenneth-
+
+[00:20:44] Kenneth Sewell:  
+And basically causing us to-
 
 [00:20:45] Art Bell:  
 Kenneth, hold tight. We're here at the bottom of the hour. North Korea has apparently just detonated a nuclear weapon. I'm Art Bell.
@@ -148,7 +154,7 @@ One of the things that a lot of people never realize is that a lot of Russian nu
 Well, I'm going to say if I was U.S. president and you had advised me of what you just advised me-the number of submarines they have and the fact they could get a nuclear weapon to the west coast of the U.S. or wherever else-I I don't think I could not order a blockade or something at least of that magnitude to protect the country because this guy is nuts.
 
 [00:26:07] Kenneth Sewell:  
-And Kim will try to break the blockade. He'll send a submarine out, and we should have a Los Angeles class boat there to put a torpedo in it. Minute it leaves a port. We just can't back down on this. We have to bottle this guy up. We have to keep him contained. And as I said, if he wants to export or he wants to get anything out of that country, he's going to have to go through China and Russia, and that puts the blame with them. Beyond them.
+And Kim will try to break the blockade. He'll send a submarine out, and we should have a Los Angeles class boat there to put a torpedo in it. Minute it leaves a port. We just can't back down on this. We have to bottle this guy up. We have to keep him contained. And as I said, if he wants to export or he wants to get anything out of that country, he's going to have to go through China and Russia, and that puts the blame-the blame would then be on them.
 
 [00:26:31] Art Bell:  
 And Kenneth, obviously, the first I would imagine the first attempt will be through the UN Security Council, and we'll see what China does. Hopefully, China will now turn around, but if they don't, that would make a blockade almost impossible, wouldn't it?
@@ -650,7 +656,7 @@ You know, I wouldn't even be asking these questions at all if we were, for examp
 Well.
 
 [01:36:45] Art Bell:  
-Other way to put it.
+No other way to put it.
 
 [01:36:46] Doug Beason:  
 Well, like we talked about before, though, there's a difference between showing that you have a capability of detonating a nuclear weapon and then versus actually delivering that. Big, big difference. I'm not trying to be flippant here. It's a concern we have to take. But even though this government is not quite on par with the stability, let's say, of other governments that we're used to dealing with, I think that the immediate danger to us is not as great as it is, say, to Japan, which of course is a lot closer.

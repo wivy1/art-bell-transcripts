@@ -3493,7 +3493,7 @@ I have a prediction that America will enter into a civil war in November of 2006
 Wow.
 
 [02:20:02] Caller 61 (Paul):  
-And that it will be mostly logistic, and that there will be a combination of the war in November 2008. And the troubling point to me is.
+And that it will be mostly logistic, and that there will be a culmination of the war in November 2008. And the troubling point to me is.
 
 [02:20:16] Art Bell:  
 Well, an American civil war is a very serious matter. What do you envision us being at war with ourselves about?

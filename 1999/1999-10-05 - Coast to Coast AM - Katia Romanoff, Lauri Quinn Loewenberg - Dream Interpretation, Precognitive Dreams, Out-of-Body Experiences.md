@@ -896,10 +896,10 @@ I don't know. Mental illness. Well, I don't know how they define it, frankly. So
 Yeah.
 
 [01:22:06] Art Bell:  
-Really,
+Really, what the-
 
 [01:22:06] Katia Romanoff:  
-It's always persona surface issues, psychiatry. That's why I left mainstream psychology because it's so shallow.
+Which is always persona surface issues, psychiatry. That's why I left mainstream psychology because it's so shallow.
 
 [01:22:15] Art Bell:  
 Oh, you were in it.
@@ -908,7 +908,7 @@ Oh, you were in it.
 Yeah, so I was studying mainstream psychology, and then I got into Jungian dream analysis. Which you know, Carl Jung was a very spiritual individual, and he pulled away from the Freudian sex, sex. All dreams are repressed sex.
 
 [01:22:31] Art Bell:  
-Well, we haven't talked about that.
+Well, we haven't talked about that yet.
 
 [01:22:32] Katia Romanoff:  
 All religion is repressed sex. All sex is repressed religion. And he pulled away from that, and it's a-
@@ -1019,7 +1019,13 @@ That hated sound again! I can't handle much more of that. If they make me keep p
 Religions.
 
 [01:31:45] Art Bell:  
-Religions. Well, I'm reading from your paper.
+Religions. Well,
+
+[01:31:46] Katia Romanoff:  
+Plural.
+
+[01:31:47] Art Bell:  
+I'm reading from your paper.
 
 [01:31:48] Lauri Quinn Loewenberg:  
 Oh, oh, that's my fault.

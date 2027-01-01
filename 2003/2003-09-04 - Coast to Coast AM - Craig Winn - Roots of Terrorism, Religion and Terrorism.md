@@ -1325,10 +1325,10 @@ The Sudan. In the last 13 years, that is the most traditional, the most fundamen
 Well, I'm not even sure that I agree with you on that last one. I it's debatable. I'm not sure that any number of foreign suffering folk justify American military movements in blood and coin, as you put it. I but but let me go ahead and accept that for the sake of the discussion here. Why, in fact, did we go to war with Iraq?
 
 [01:52:25] Craig Winn:  
-Just thought I understand in a situation where it reaches the Cambodian stage, and we're dealing with millions. Well,
+Just thought I understand in a situation where it reaches the Cambodian stage, and we're dealing with millions, Art.
 
 [01:52:32] Art Bell:  
-We didn't, though.
+Well, we didn't, though.
 
 [01:52:32] Craig Winn:  
 I know we didn't. But, but would I believe that when it gets to the point we're talking about millions, like it is in the Sudan, like it is, like it was in Cambodia, like it was in Nazi Germany, at that point, boy, it's awful hard to justify not doing anything allowing millions of people to die.
@@ -2330,10 +2330,10 @@ No, they don't. There's not a single one of Christ's teachings in the Quran. Not
 The Bible itself says that there's going to be a false prophet in the end days. It'll turn one third of the heads on the earth.
 
 [02:41:31] Art Bell:  
-There are many who could compare some general principles and morals dispensed in the Bible and the Quran and find similarities. Actually,
+There are many who could compare some general principles and morals dispensed in the Bible and the Quran and find similarities, aren't there?
 
 [02:41:39] Craig Winn:  
-What happens is that the that about two thirds of the Quran is based upon a twisted version of the Talmud, particularly the Talmud as it does a commentary on the Torah, and Muhammad had these scriptures read to him. The Quran says, "By Jews, he paid the Jews for them. He twisted them to serve his interests, and so many of the stories, although they're twisted, are common. Although beyond the fact that there's common characters, there is nothing in terms of the moral lessons. There is nothing in common. The God of the Quran and the God of the Bible are polar opposites.
+Actually, what happens is that the that about two thirds of the Quran is based upon a twisted version of the Talmud, particularly the Talmud as it does a commentary on the Torah, and Muhammad had these scriptures read to him. The Quran says, "By Jews, he paid the Jews for them. He twisted them to serve his interests, and so many of the stories, although they're twisted, are common. Although beyond the fact that there's common characters, there is nothing in terms of the moral lessons. There is nothing in common. The God of the Quran and the God of the Bible are polar opposites.
 
 [02:42:15] Art Bell:  
 So you don't you're not you're no friend of religion, huh?

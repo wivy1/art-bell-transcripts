@@ -2406,7 +2406,13 @@ Nothing a little alien?
 No, I don't think so. I would have been a little too young. I mean, I hadn't even got my first period yet.
 
 [02:50:31] Art Bell:  
-Ah, that's a good point. That's a good point. All right, thank you very much for calling. Thank you. Take care. From the islands, they are, you know, a magical place. The Hawaiian Islands. A lot of really strange things happen there. There are ghost stories connected to the Hawaiian Islands that are unlike any other, any place in the world. It's just a strange kind of magical place. Let's break here. We'll be right back.
+Ah, that's a good point. That's a good point. All right, thank you very much for calling.
+
+[02:50:35] Caller 11:  
+Thank you.
+
+[02:50:36] Art Bell:  
+Take care. From the islands, they are, you know, a magical place. The Hawaiian Islands. A lot of really strange things happen there. There are ghost stories connected to the Hawaiian Islands that are unlike any other, any place in the world. It's just a strange kind of magical place. Let's break here. We'll be right back.
 
 You know, reading from the Carteret incident, Carteret, New Jersey, occurred on July 17th this last weekend. One witness described it, the lights that is, as "a peaceful, easy feeling." "It's really amazing," said Veronica Bagley, whose family captured the lights on video. Paulette Holmes said whatever it was, she was unafraid. "I wasn't alarmed because it was peaceful," she said. Another witness took it a step further. Quote, "very peaceful, very serene, very beautiful," she said. "I think we witnessed some type of miracle." We do live in strange times, don't we? This is a program that documents all of that. It's called Coast to Coast AM, and we'll be right back.
 
