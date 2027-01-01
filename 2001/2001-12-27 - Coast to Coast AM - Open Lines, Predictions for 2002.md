@@ -2041,7 +2041,7 @@ I've read his book, and I think it's look. I think there are things about Scient
 Right. Well, you know, I that's my prediction. I think Scientology is going to go the way of Heaven's Gate.
 
 [02:05:31] Art Bell:  
-All right. Scientology. Let's see. Scientology. What declines? I'll be easy on you. I don't think so, though. You know, I've looked into Scientology, and as I told that man, there are good aspects of it, and in America, you're allowed to believe in whatever you want to believe in. And if Scientology is your thing, then I don't know. I don't have a problem with it. Whether they're persecuting him personally or not, maybe send me evidence, sir. I'll look at it. That's kind of hard to believe. They're probably ignoring him. Scientology is very, very, very interesting. First-time caller line, you're on the air. Hello.
+All right. Scientology. Let's see. Scientology. What declines? I'll be easy on you. I don't think so, though. You know, I've looked into Scientology, and as I told that man, there are good aspects of it, and in America, you're allowed to believe in whatever you want to believe in. And if Scientology is your thing, then I don't know. I don't have a problem with it. Whether they're persecuting him personally or not, maybe. Send me evidence, sir. I'll look at it. That's kind of hard to believe. They're probably ignoring him. Scientology is very, very, very interesting. First-time caller line, you're on the air. Hello.
 
 [02:06:19] Caller 29 (Sam):  
 Well, hi there, Art. This is Sam in Fallsville, Washington.
