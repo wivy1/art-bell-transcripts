@@ -731,13 +731,13 @@ Well, I guess the only way this is going to get done, boots on the ground, lots 
 You know what I'm worried about is I'm not thinking that New York would be the target next time. I'm thinking possibly it might be Las Vegas, just because of you know ISIS's beliefs and all that, and you know Las Vegas is gambling, sin, sex city, you know everything, you know. And I'm thinking that God, I hope I'm wrong, but I keep thinking maybe Vegas might be the next place they might hit.
 
 [01:12:18] Art Bell:  
-And then it's just a hop, skip, and a jump to Trump.
+And then it's just a hop, skip, and a jump to Pahrump.
 
 [01:12:23] Caller 5 (Crypto Lord):  
-Well, hopefully you and the family will be safe there, and Trump. I hope.
+Well, hopefully you and the family will be safe there in Pahrump. I hope.
 
 [01:12:28] Art Bell:  
-I don't want to have to be fighting off ISIS in Trump. Thank you very much. But you're right. Las Vegas is probably a relatively soft target. Although I'll bet you tonight that the big dam out there is being very, very heavily guarded.
+I don't want to have to be fighting off ISIS in Pahrump. Thank you very much. But you're right. Las Vegas is probably a relatively soft target. Although I'll bet you tonight that the big dam out there is being very, very heavily guarded.
 
 [01:12:45] Caller 5 (Crypto Lord):  
 Oh, I would bet. I bet they are. Yep.

@@ -665,7 +665,7 @@ Okay, now I really want to get this straight. The very center is fire, molten ev
 That you are aware, yes.
 
 [00:49:39] Art Bell:  
-Yes, that I'm aware of. You're not saying that there is not some kind of life there, just not as we know it.
+Yes, that I'm aware of. You're not saying that there is not some kind of life there, just not as we know it?
 
 [00:49:45] Red Elk:  
 I'm saying there is no life there, but there are other planets like that, whole planets.

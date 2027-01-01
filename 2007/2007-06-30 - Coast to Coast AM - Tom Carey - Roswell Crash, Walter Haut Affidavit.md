@@ -140,7 +140,7 @@ Something had landed, and then they seen us again, and they grabbed us. And ther
 They meaning the police.
 
 [00:28:27] Caller 3:  
-Yeah, the police officers and some guys in some suits, and they took us to the road, and they threatened us if we ever came, if they came back and called us again, they would take us to our parents. But I've seen it. I mean, I we actually seen it. These were some friends of mine.
+Yeah, the police officers and some guys in some suits, and they took us to the road, and they threatened us if we ever came, if they came back and caught us again, they would take us to our parents. But I've seen it. I mean, I we actually seen it. These were some friends of mine. I'm 54 now.
 
 [00:28:42] Art Bell:  
 You, what you saw was the area where it landed, right? You didn't actually see the craft.

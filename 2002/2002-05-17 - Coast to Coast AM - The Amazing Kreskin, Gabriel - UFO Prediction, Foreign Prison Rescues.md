@@ -1973,10 +1973,10 @@ Yeah, it's getting pretty warm, especially with the way things are going in the 
 Suppose some ultra right wing type came to you and said, "Look, here's X number of millions of dollars."
 
 [01:36:23] Gabriel:  
-Ultra right wing.
+Ultra right wing from where, sir?
 
 [01:36:24] Art Bell:  
-Kill. Well, just ultra right wing for America.
+Kill- Well, just ultra right wing for America.
 
 [01:36:29] Gabriel:  
 Okay, that's what I wanted to know.

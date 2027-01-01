@@ -1124,7 +1124,7 @@ Yeah, there's a difference. There always is. I mean, if you're a little 85-pound
 Even in the situation at home, for example, somebody is breaking into the home. A woman is home alone. They're going to look at her shooting somebody in a different way than they are a man, aren't they?
 
 [01:22:57] Alexander Jason:  
-Yes, not not legally, but not in terms of the statutes, but in terms of human nature, yes, they are. But remember, at home, a man and a woman, anybody, if you're in your home, you are a sacred person, and generally the law respects that. So if you're home, minding your own business, someone's breaking in, you're in very good grounds for using deadly force. If you can say that you, you can show that your life was threatened. You felt that your life was threatened. A person in your situation would have a reasonable fear. Like that.
+Yes, not not legally, but not in terms of the statutes, but in terms of human nature, yes, they are. But remember, at home, a man and a woman, anybody, if you're in your home, you are a sacred person, and generally the law respects that. So if you're home, minding your own business, someone's breaking in, you're in very good grounds for using deadly force if you can say that you- if you can show that your life was threatened, or you felt that your life was threatened, or that a person in your situation would have a reasonable fear. Like that.
 
 [01:23:29] Art Bell:  
 And once again, on your videotapes, you interview criminals who break into homes, and they say their greatest fear is somebody inside having a gun.
@@ -1235,7 +1235,7 @@ Yeah, Bernie Goetz.
 Thank you. The Goetz case. How did you look at that one? I mean, he was he claims he was threatened with whatever it was-a screwdriver, something or another, knife, whatever.
 
 [01:33:44] Alexander Jason:  
-Yes. Now here's a guy who really got himself into trouble by talking. Instead of just saying, "They threatened me. They came around me. They were surrounding me. They pulled a screwdriver, and and I knew they were going to stab me, and I shot them." He said he told the whole story. He was a man. He was fed up. He'd been beaten up before. He'd been threatened. He was fed up, and he told the police on videotape. And I saw some of that work. And I hated these guys. And after I shot the one guy, I said, "Oh, you need another one, buddy. And how about you? You don't look hurt that bad." Yeah. That's what really hurt him.
+Yes. Now here's a guy who really got himself into trouble by talking. Instead of just saying, "They threatened me. They came around me. They were surrounding me. They pulled a screwdriver, and and I knew they were going to stab me, and I shot them." He said he told the whole story. He was a man. He was fed up. He'd been beaten up before. He'd been threatened. He was fed up, and he told the police on videotape, and I saw some of this, where "And I hated these guys. And after I shot the one guy, I said, 'Oh, you need another one, buddy. And how about you? You don't look hurt that bad.'" Yeah. That's what really hurt him.
 
 [01:34:15] Art Bell:  
 Sunk his case.

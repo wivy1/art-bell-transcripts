@@ -1706,7 +1706,7 @@ And I've got a comment and a question to ask. Another comment, I should say.
 Yeah.
 
 [01:00:54] Caller 22 (Boyd):  
-Okay. On. Oh shit! The guy from the Farsight Institute. I- my mind just slipped. Okay. He- my opinion is that he, you know, he's under duress at some point. That's my feeling towards it.
+Okay. On. Oh shit! The guy from the Farsight Institute. I- my mind just slipped. Okay. He- my opinion is that he, you know, he's under duress of some kind. That's my feeling towards it.
 
 [01:01:18] Art Bell:  
 You're referring to Courtney Brown.

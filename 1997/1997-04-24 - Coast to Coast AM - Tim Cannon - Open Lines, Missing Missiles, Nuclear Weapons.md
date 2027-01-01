@@ -83,7 +83,7 @@ It is not unusual.
 Ah, yeah. Well, he, you know, of course, when you say that, people think, oh, well, he's just acting for Star Trek. But he, if I remember right, he his first experience was the great UFO air raid in Los Angeles in 1942. Have you heard about that?
 
 [00:16:27] Art Bell:  
-Well, no air raid.
+Well, no. Air raid?
 
 [00:16:28] Caller 1 (Ed):  
 Ah, well, there was.

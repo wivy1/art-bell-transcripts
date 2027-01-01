@@ -999,7 +999,13 @@ And especially if you're from PETA, should you fax me? You want a debate? Oh, we
 Thank you, Art.
 
 [01:04:17] Art Bell:  
-Listen, I. Yeah, it's a horror, and we'll get right back to that. Just before we do, though, I want to tell people how to get your book.
+Listen, I-
+
+[01:04:18] Don Zaidle:  
+You mentioned the horror of being eaten?
+
+[01:04:20] Art Bell:  
+Yeah, it's a horror, and we'll get right back to that. Just before we do, though, I want to tell people how to get your book.
 
 [01:04:25] Don Zaidle:  
 Ah, very well. There's any number of ways you can get it. The way that I would like for you to get it is from me, and if you get it directly from me, I'll even autograph it for you.

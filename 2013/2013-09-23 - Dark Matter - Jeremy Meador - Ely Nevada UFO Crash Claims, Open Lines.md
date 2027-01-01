@@ -416,7 +416,7 @@ Squaw Peak.
 And I'm trying to find the name of the specific area where that boulder is. I know I have it written it right here, but I guess she said the locals just call it Big Rock. This is what my notes say. It's called Big Rock. It's halfway up on Squaw Peak,
 
 [00:47:24] Art Bell:  
-And that's actually where the crash site is.
+And that's actually where the crash site is?
 
 [00:47:26] Jeremy Meador:  
 That's where they seen. That's where they have seen the aliens, the living alien creature I just told you about.

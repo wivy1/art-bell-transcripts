@@ -3884,10 +3884,10 @@ Some of the- back in my memory about some of the school textbooks-
 Yes.
 
 [03:09:25] Caller 16 (Jim):  
-Had written some of these types of- like with Mandela dying in prison was written in some of the textbooks. I've heard that kids-
+Had written some of these types of- like with Mandela dying in prison was written in some of the textbooks that you're giving the kids.
 
-[03:09:35] Art Bell:  
-I've heard that. So why wouldn't they think that? But it goes so much farther than Mandela. I've been getting-
+[03:09:34] Art Bell:  
+I've heard that. I've heard that. So why wouldn't they think that? But it goes so much farther than Mandela. I've been getting-
 
 [03:09:41] Caller 16 (Jim):  
 I agree with that too.

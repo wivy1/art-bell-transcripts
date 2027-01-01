@@ -617,7 +617,7 @@ But I've never - but I have never seen anybody who had Ebola and recovered. And 
 In other words, you indicating that you think there is a possibility that even that 10% is non-existent.
 
 [01:00:10] Art Bell:  
-Well, if they are, then why doesn't the CDC have all of their bodies doing lots of good experiments?
+Well, if they are, then why doesn't the CDC have hold of their bodies doing lots of good experiments?
 
 [01:00:16] Lindsey Williams:  
 Very true. And why not get one of them and start doing some experimentation on them immediately to find out why that 10% lived?
@@ -837,7 +837,7 @@ There is, according to NBC, which is sort of the official report to everybody, a
 
 NBC described Ebola as entering the body through membranes, throat, eye, nasal passages. It begins, they said, with a headache, high fever, then massive bleeding from every orifice of the body. As all, I'm quoting, as all internal organs literally disintegrate, 90% or nine out of ten of those infected die within three weeks. It's not slow.
 
-Official CDC word, WHO word, is expressed by somebody like Dr. Ralph Henderson, who said, "We're not expecting this epidemic to last very long, and thinks it'll be under control shortly." And end quote. Well, that wasn't really a quote. I shouldn't put quote marks. He said, "We're not expecting this epidemic to last very long." End quote. The obvious implication there that why not to worry? Dr. Jonathan Mann, on the other hand, quoted on NBC, a Harvard School of Public Health official said, "Quote: Health officials who play the role of downplaying the potential for health effects to cross our borders or borders are ignoring historical and scientific reality." End quote.
+Official CDC word, WHO word, is expressed by somebody like Dr. Ralph Henderson, who said, quote, "We're not expecting this epidemic to last very long," and thinks it'll be under control shortly. And end quote. Well, that wasn't really a quote. I shouldn't put quote marks. He said, quote, "We're not expecting this epidemic to last very long." End quote. The obvious implication there that why not to worry? Dr. Jonathan Mann, on the other hand, quoted on NBC, a Harvard School of Public Health official said, "Quote: Health officials who play the role of downplaying the potential for health effects to cross our borders or borders are ignoring historical and scientific reality." End quote.
 
 Now, we're talking to Lindsey Williams about it, and coming back in to the show now. And as so many of you are just coming, let me read you the official Reuters news story that just cleared minutes ago. All right. Zaire slapped a quarantine order on the town at the heart of an outbreak of the rare but deadly Ebola virus on Thursday, and the governor of Kinshasa closed the capital to anyone traveling from the area. Did you hear me? The governor of Kinshasa has closed the capital to anyone traveling in the area. This is Reuters.
 

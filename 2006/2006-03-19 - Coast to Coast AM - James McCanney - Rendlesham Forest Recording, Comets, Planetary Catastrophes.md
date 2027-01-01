@@ -619,8 +619,20 @@ This is strange. Here, tell me one look at the spots in the ground. Oops. Watch 
 [00:31:47] Rendlesham patrol recording:  
 Yeah. I see the first spot.
 
-[00:32:00] Rendlesham patrol recording:  
-Okay, that's what we call spot number three. Let's go to the back corner and get spot number one. Spot number one. Here's spot number one, right here. Spot number one, right here. You need some light? There it is, right there. Are you focused? Focused. Okay. ... spot number one through the starlight scope. Pick up a slight increase in light as I go over. Slight increase in light at spot number one. Let's go look at spot number two. Spot number two is right over here. Right here. See it?
+[00:32:01] Charles Halt (recording):  
+Okay, that's what we call spot number three. Let's go to the back corner and get spot number one. Spot number one. Here's spot number one, right here. Spot number one, right here. You need some light? There it is, right there. Are you focused?
+
+[00:32:20] Rendlesham patrol recording:  
+Focused.
+
+[00:32:21] Charles Halt (recording):  
+Okay. Looking now at spot number one through the starlight scope.
+
+[00:32:28] Rendlesham patrol recording:  
+Pick up a slight increase in light as I go over.
+
+[00:32:31] Charles Halt (recording):  
+Slight increase in light at spot number one. Let's go look at spot number two. Spot number two is right over here. Right here. See it?
 
 [00:32:38] Charles Halt (recording):  
 Okay, get focused on it. Tell me when. Okay.

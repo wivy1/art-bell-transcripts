@@ -574,7 +574,7 @@ The samples that were tested is what Gary had sent away. Otherwise, we wouldn't 
 I understand. All right, Doctor Chacon, again, you got the samples. You began the testing. What did you find?
 
 [01:02:05] Harold Chacon:  
-Okay, from the samples, first when we try to do the first one after unfreezing them, they came in this clothing Packaging, we have to freeze them. I'll freeze them. First sample number one apparently was skin tissue, very actually skin tissue and muscle tissue that was connected together naturally by means of growth, like would be normal in a human being that you have cutaneous and subcutaneous tissue and they all grow in a pattern and they grow attached together.
+Okay, from the samples, first when we try to do the first one after unfreezing them, they came in this clothing Packaging, we have to freeze them, unfreeze them. First sample number one apparently was skin tissue, very actually skin tissue and muscle tissue that was connected together naturally by means of growth, like would be normal in a human being that you have cutaneous and subcutaneous tissue and they all grow in a pattern and they grow attached together.
 
 [01:02:41] Art Bell:  
 Yes.

@@ -40,7 +40,7 @@ And this colleague has a radio telescope?
 That's correct.
 
 [00:08:17] Art Bell (recording):  
-This is not an amateur with a radio telescope. This is a professional.
+This is not an amateur with a radio telescope. This is a professional?
 
 [00:08:21] Prudence Calabrese (recording):  
 No, this is a professional, another PhD in astrophysics who does all sorts of radio astronomy.

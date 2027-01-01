@@ -730,7 +730,7 @@ Okay, well it is. Listen, okay, what we do now? The Islamic fundamentalists want
 Well, that would be certainly the result if we abandon Israel. They would attack.
 
 [00:39:30] Caller 11 (Derek):  
-Okay, so then let's back off and let's let the battle of Ezekiel 38 happen. We tell the Arabs we are going to back off and we let them and Russia, like it's predicted, let them go in there and let God take care of it.
+Okay, so then let's back off and let's let the battle of Ezekiel 38 happen. We tell the Arabs we are going to back off and we let them and Russia, like it's predicted, let them go in there and let God take care of 'em.
 
 [00:39:46] Art Bell:  
 Let God sort it out, huh?
@@ -2404,7 +2404,13 @@ Fanatics.
 Yes, yes, yes. Okay. So in other words, you just deepen the we're going to kill hundred of you for one of us.
 
 [01:46:33] Caller 31 (Eric):  
-Right. Well, that's on the one side, and on the other side, I also believe strongly that we don't win the war by being nice to them. I mean, that's obvious. They've already taken advantage of our vulnerability. So this is the idea. I think that what we have to do is to dismantle their cosmology, which leads them to do all kill with impunity.
+Right. Well, that's on the one side, and on the other side, I also believe strongly that we don't win the war by being nice to them. I mean, that's obvious. They've already taken advantage of our vulnerability. So this is the idea. I think that what we have to do is to dismantle their cosmology, which leads them to-
+
+[01:46:56] Art Bell:  
+To do all this.
+
+[01:46:57] Caller 31 (Eric):  
+Kill with impunity. Spiritual impunity.
 
 [01:46:58] Art Bell:  
 Well, in what way?

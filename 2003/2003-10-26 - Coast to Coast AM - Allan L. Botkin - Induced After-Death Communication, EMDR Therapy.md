@@ -155,7 +155,7 @@ Actually, does mommy see? Does mommy see like those, those Mass cards Daddy put 
 Yes, she sees it. I was sleeping, on I was like sleeping, on my bunk bed, and mommy just flew over there. I just saw I saw her, and she was going like this, trying to think. She was trying to think if I could see her or not. And she was and I was she went. I don't know why she couldn't talk, and but after she stopped going like this, my voice started get lower and lower, like very low, and I couldn't like talk even talk and talk because it was I don't know if mommy had magic, magic spells or nothing. Because I didn't even know. Because it's so hard for me to know about my mother. Because it's very hard.
 
 [00:18:13] Russ (recording):  
-Did mommy? Does mommy tell you why she wanted nobody to see her? But you?
+Did mommy? Does mommy tell you why she wanted nobody to see her but you?
 
 [00:18:20] Antoinette (recording):  
 Well, because she thought that she thought that she was going to tell everybody that I'm seeing spirits, and she trusts me that I won't tell nobody that I'm seeing spirits except the social worker. And she thinks that you're going to be telling the whole world or something.
