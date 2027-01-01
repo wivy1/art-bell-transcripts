@@ -2614,7 +2614,7 @@ Yeah.
 Oh.
 
 [01:55:24] Caller 33 (Michael):  
-And it would pretty much bring down their entire system. I think it could cause a massive collapse, and their propaganda machine would disappear. Their political machine. I don't know if we did this on a continual basis for a while. I don't see how they could mount an army.
+And it would pretty much bring down their entire system. I think it could cause a massive collapse, and their propaganda machine would disappear. Their political machine. I don't know. If we did this on a continual basis for a while, I don't see how they could mount an army.
 
 [01:55:46] Art Bell:  
 How would you be sure, though, that the right bad guys got the LSD versus the women and children that are starving over there now?
