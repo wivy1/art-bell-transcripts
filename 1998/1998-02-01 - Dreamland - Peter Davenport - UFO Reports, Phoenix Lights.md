@@ -628,7 +628,13 @@ Bye.
 Bye.
 
 [00:32:47] Art Bell:  
-All right. By now, the 911 dispatcher is getting very, very curious about what's going on. And again, he's about to start to try to make calls to figure out what is going on, and now that's what you're going to hear. He's now dialing up what he thinks is the weather service. All right, so he decides that that is not a good number, and so he's going to call a number where he can reach a human being. That's what you're listening to. 911 dispatcher. Here we go.
+All right. By now, the 911 dispatcher is getting very, very curious about what's going on. And again, he's about to start to try to make calls to figure out what is going on, and now that's what you're going to hear. He's now dialing up what he thinks is the weather service.
+
+[00:33:14] Unknown Speaker 9 (recording):  
+You have reached the National Weather Service office in Muskegon, Michigan. Phone calls are answered during normal business-
+
+[00:33:20] Art Bell:  
+All right, so he decides that that is not a good number, and so he's going to call a number where he can reach a human being. That's what you're listening to. 911 dispatcher. Here we go.
 
 [00:33:39] Jack Bushong (recording):  
 Weather Service, Muskegon.
@@ -654,7 +660,7 @@ Anything weird? Hold on for a second, okay?
 [00:33:55] Unknown Speaker 4 (recording):  
 Yeah.
 
-[00:34:03] Unknown Speaker 9 (recording):  
+[00:34:03] Unknown Speaker 10 (recording):  
 84th and Garfield, out of Chicago. What's that? Track radar.
 
 [00:34:14] Jack Bushong (recording):  
@@ -708,7 +714,7 @@ I mean, standing on one side of your house, you go to the other, yeah, they're g
 [00:35:20] Jack Bushong (recording):  
 I'm looking at it in a vertical now, and I'm not really. Let's see, wait a minute, something right there. Okay, let's see what that is. Looks like there's a large return down there. Let's see, that looks like it's up about maybe. Oh no, disappeared. But it was up about 6,000 feet in about.
 
-[00:35:47] Unknown Speaker 10 (recording):  
+[00:35:47] Unknown Speaker 11 (recording):  
 Could have been a plane.
 
 [00:35:49] Jack Bushong (recording):  
@@ -834,7 +840,7 @@ To find out exactly where he sees them once.
 [00:43:40] Jack Bushong (recording):  
 Yeah.
 
-[00:43:43] Unknown Speaker 11 (recording):  
+[00:43:43] Unknown Speaker 12 (recording):  
 Union two two, can you advise, uh, objects, are they south of you yet or right overhead?
 
 [00:43:56] Art Bell:  
@@ -843,13 +849,13 @@ All right, it gets a little difficult to hear here. We are going to pause, and I
 [00:46:54] Art Bell:  
 You're hearing Dreamland from the Kingdom of Nye with Art Bell. Good morning, everybody. If you would look at a map and reference the areas that this radar operator is talking about, you would find they're about 25 miles apart and form nearly a perfect triangle. We'll have the balance of this report in a moment. The real thing from Michigan.
 
-[00:47:27] Unknown Speaker 11 (recording):  
+[00:47:27] Unknown Speaker 12 (recording):  
 Right overhead?
 
 [00:47:34] Art Bell:  
 Listen carefully.
 
-[00:47:34] Unknown Speaker 12 (recording):  
+[00:47:34] Unknown Speaker 13 (recording):  
 I wonder if that's our southwest from 16th and Ashokan area.
 
 [00:47:43] Unknown Speaker 4 (recording):  
@@ -897,49 +903,49 @@ Bye bye.
 [00:50:04] Art Bell:  
 All right. Now you've got a situation where the man at the National Weather Center doesn't believe that he's been talking to the people at the 911 service.
 
-[00:50:13] Unknown Speaker 13 (recording):  
+[00:50:13] Unknown Speaker 14 (recording):  
 Calling Kent County Department of Aeronautics. You have reached our automated attendant. Our offices are currently closed.
 
 [00:50:20] Art Bell:  
 That was attempt number one. Now, listen carefully.
 
-[00:50:22] Unknown Speaker 14 (recording):  
+[00:50:22] Unknown Speaker 15 (recording):  
 Captain. Dispatch.
 
 [00:50:24] Jack Bushong (recording):  
 Yeah, this is the National Weather Service in Muskegon. I was calling to make sure that the person who called me was really a sheriff from out of Ottawa County and not a hoax.
 
-[00:50:33] Unknown Speaker 14 (recording):  
+[00:50:33] Unknown Speaker 15 (recording):  
 He was one of our dispatchers.
 
 [00:50:34] Jack Bushong (recording):  
 Oh, okay. Calling about the-
 
-[00:50:36] Unknown Speaker 14 (recording):  
+[00:50:36] Unknown Speaker 15 (recording):  
 Right. We've been chasing them all over down that way.
 
 [00:50:38] Jack Bushong (recording):  
 Pardon?
 
-[00:50:39] Unknown Speaker 14 (recording):  
+[00:50:39] Unknown Speaker 15 (recording):  
 We've been chasing lights down all over down that way.
 
 [00:50:42] Jack Bushong (recording):  
 So, so what really is going on?
 
-[00:50:45] Unknown Speaker 14 (recording):  
+[00:50:45] Unknown Speaker 15 (recording):  
 We don't know. We- I still got a car out in the area.
 
 [00:50:46] Jack Bushong (recording):  
 Can you hold on for a second?
 
-[00:50:48] Unknown Speaker 14 (recording):  
+[00:50:48] Unknown Speaker 15 (recording):  
 Sure.
 
 [00:50:48] Art Bell:  
 All of this has never been played on the air before.
 
-[00:50:59] Unknown Speaker 14 (recording):  
+[00:50:59] Unknown Speaker 15 (recording):  
 Jen fill you in on the weather service at all, Jim?
 
 [00:51:03] Jack Bushong (recording):  
@@ -1032,229 +1038,229 @@ All right. There you go, ladies and gentlemen. That has never been heard in tota
 [00:54:49] Edwards Tape (recording):  
 When you first set, I used to see a blue light.
 
-[00:54:54] Unknown Speaker 15 (recording):  
+[00:54:54] Unknown Speaker 16 (recording):  
 And are you coming from north to south?
 
-[00:54:57] Unknown Speaker 16 (recording):  
+[00:54:57] Unknown Speaker 17 (recording):  
 North to south?
 
-[00:54:58] Unknown Speaker 15 (recording):  
+[00:54:58] Unknown Speaker 16 (recording):  
 Right.
 
-[00:54:59] Unknown Speaker 16 (recording):  
+[00:54:59] Unknown Speaker 17 (recording):  
 North to south at this time from Edwards?
 
-[00:55:01] Unknown Speaker 15 (recording):  
+[00:55:01] Unknown Speaker 16 (recording):  
 Right.
 
-[00:55:01] Unknown Speaker 16 (recording):  
+[00:55:01] Unknown Speaker 17 (recording):  
 They blinking red?
 
-[00:55:04] Unknown Speaker 17 (recording):  
+[00:55:04] Unknown Speaker 18 (recording):  
 I have another red light and green light combination in sight, moving very rapidly over the- I see 'em this time. I'm going to check with my RAPCON to see if they have any movement in that area.
 
-[00:55:20] Unknown Speaker 18 (recording):  
+[00:55:20] Unknown Speaker 19 (recording):  
 Phoenix, sir.
 
-[00:55:21] Unknown Speaker 19 (recording):  
+[00:55:21] Unknown Speaker 20 (recording):  
 S R Lads here. Say, have you all had any reports of unknown flying objects over there?
 
-[00:55:28] Unknown Speaker 18 (recording):  
+[00:55:28] Unknown Speaker 19 (recording):  
 No, we haven't.
 
-[00:55:28] Unknown Speaker 19 (recording):  
+[00:55:28] Unknown Speaker 20 (recording):  
 Okay, I was wondering. We supposedly are having quite an invasion over here.
 
-[00:55:34] Unknown Speaker 18 (recording):  
+[00:55:34] Unknown Speaker 19 (recording):  
 What area? Our area?
 
-[00:55:35] Unknown Speaker 19 (recording):  
+[00:55:35] Unknown Speaker 20 (recording):  
 Ah, no, it's over around Victorville and Edwards there. I was wondering if any of your sites or any of your bunches over there called anything in.
 
-[00:55:44] Unknown Speaker 18 (recording):  
+[00:55:44] Unknown Speaker 19 (recording):  
 No. Uh-uh.
 
-[00:55:45] Unknown Speaker 19 (recording):  
+[00:55:45] Unknown Speaker 20 (recording):  
 Okay, fine. Thank you much.
-
-[00:55:47] Unknown Speaker 18 (recording):  
-Right.
 
 [00:55:47] Unknown Speaker 19 (recording):  
 Right.
 
-[00:55:49] Unknown Speaker 20 (recording):  
-Four of them at B.
-
-[00:55:51] Unknown Speaker 21 (recording):  
-Yes, sir.
-
-[00:55:52] Unknown Speaker 20 (recording):  
-Three on the bottom side, two up.
-
-[00:55:55] Unknown Speaker 21 (recording):  
-Yes, sir. Counting that, well, there's four all together.
-
-[00:55:58] Unknown Speaker 20 (recording):  
+[00:55:47] Unknown Speaker 20 (recording):  
 Right.
 
+[00:55:49] Unknown Speaker 21 (recording):  
+Four of them at B.
+
+[00:55:51] Unknown Speaker 22 (recording):  
+Yes, sir.
+
+[00:55:52] Unknown Speaker 21 (recording):  
+Three on the bottom side, two up.
+
+[00:55:55] Unknown Speaker 22 (recording):  
+Yes, sir. Counting that, well, there's four all together.
+
 [00:55:58] Unknown Speaker 21 (recording):  
+Right.
+
+[00:55:58] Unknown Speaker 22 (recording):  
 There's two in a line, and there's three in a line.
 
-[00:56:01] Unknown Speaker 20 (recording):  
+[00:56:01] Unknown Speaker 21 (recording):  
 Yeah.
 
-[00:56:01] Unknown Speaker 21 (recording):  
+[00:56:01] Unknown Speaker 22 (recording):  
 The three in a line would run westward.
 
-[00:56:05] Unknown Speaker 20 (recording):  
+[00:56:05] Unknown Speaker 21 (recording):  
 Uh-huh.
 
-[00:56:05] Unknown Speaker 21 (recording):  
+[00:56:05] Unknown Speaker 22 (recording):  
 And the other one would run
 
-[00:56:06] Unknown Speaker 20 (recording):  
+[00:56:06] Unknown Speaker 21 (recording):  
 Okay.
 
-[00:56:06] Unknown Speaker 21 (recording):  
+[00:56:06] Unknown Speaker 22 (recording):  
 almost up parallel with the bright one.
 
-[00:56:09] Unknown Speaker 20 (recording):  
+[00:56:09] Unknown Speaker 21 (recording):  
 Yeah.
 
-[00:56:09] Unknown Speaker 21 (recording):  
+[00:56:09] Unknown Speaker 22 (recording):  
 Right. Is that what you're seeing?
 
-[00:56:10] Unknown Speaker 20 (recording):  
+[00:56:10] Unknown Speaker 21 (recording):  
 Yeah, that's the ones I saw.
 
-[00:56:11] Unknown Speaker 21 (recording):  
+[00:56:11] Unknown Speaker 22 (recording):  
 Okay.
 
 [00:56:13] Edwards Tape (recording):  
 Will you do us a favor? Senior EOD, we're looking. For about seven UFOs. We're looking for about seven UFOs. I'm going here. Look. Did he come from the northeast? Yes. No, he came from the- Yes. Uh, northeast. He said it's at 8,000 feet. About 7 of them. They're red, white, and green flashing lights. They have been sighted visually. And they're climbing now. And we wonder if you're painting them. We're trying to get a cross-section. They're red. That's basically also the two towers, the George Towers. Section here. They're red, especially or a cross-section, also the two towers, the George tower, also, you know, Edwards tower, we wonder.
 
-[00:57:06] Unknown Speaker 22 (recording):  
+[00:57:06] Unknown Speaker 23 (recording):  
 Say, describe it for me.
 
-[00:57:07] Unknown Speaker 23 (recording):  
+[00:57:07] Unknown Speaker 24 (recording):  
 Yeah, okay. It appears, I looked at it through the glasses, and at first appearance it looked just like a star.
 
-[00:57:15] Unknown Speaker 22 (recording):  
+[00:57:15] Unknown Speaker 23 (recording):  
 Yeah.
 
-[00:57:16] Unknown Speaker 23 (recording):  
+[00:57:16] Unknown Speaker 24 (recording):  
 And then it started, it was white, white and green. It's flashing white and green. And on what appears might be the bottom, it's flashing red. I mean, it's not intermittent flashing. It's- appears to be fading.
 
-[00:57:32] Unknown Speaker 22 (recording):  
+[00:57:32] Unknown Speaker 23 (recording):  
 I see. In other words, the light fades in and out, huh, rather than an abrupt flash?
 
-[00:57:36] Unknown Speaker 23 (recording):  
+[00:57:36] Unknown Speaker 24 (recording):  
 It's just not flashing similar to what aircraft anti-collision lights do.
 
-[00:57:43] Unknown Speaker 22 (recording):  
+[00:57:43] Unknown Speaker 23 (recording):  
 Oh, yeah.
 
-[00:57:44] Unknown Speaker 23 (recording):  
+[00:57:44] Unknown Speaker 24 (recording):  
 It well, definitely isn't for me.
 
 [00:57:47] Art Bell:  
 Will they send an interceptor? Listen carefully.
 
-[00:57:51] Unknown Speaker 22 (recording):  
+[00:57:51] Unknown Speaker 23 (recording):  
 It looks like they're half minutes around here. Let's see if we can dig up something.
 
-[00:57:55] Unknown Speaker 23 (recording):  
+[00:57:55] Unknown Speaker 24 (recording):  
 And it's definitely changed its color from white to red, or white to green, and red. Yeah, the red flash is strong enough to block out the rest of it to the naked eye, so it appears to be white, green to red.
 
-[00:58:10] Unknown Speaker 22 (recording):  
+[00:58:10] Unknown Speaker 23 (recording):  
 Can you get any form out of this thing, what it looks like?
 
-[00:58:12] Unknown Speaker 23 (recording):  
+[00:58:12] Unknown Speaker 24 (recording):  
 I haven't checked it. It appears to move a lot closer to us since I checked it with the glasses.
 
-[00:58:19] Unknown Speaker 22 (recording):  
+[00:58:19] Unknown Speaker 23 (recording):  
 Is it getting brighter or dimmer or what?
 
-[00:58:20] Unknown Speaker 23 (recording):  
+[00:58:20] Unknown Speaker 24 (recording):  
 Pardon?
 
-[00:58:21] Unknown Speaker 22 (recording):  
+[00:58:21] Unknown Speaker 23 (recording):  
 Is it getting brighter?
 
-[00:58:22] Unknown Speaker 23 (recording):  
+[00:58:22] Unknown Speaker 24 (recording):  
 Well, it appears to be quite a bit brighter.
 
-[00:58:24] Unknown Speaker 22 (recording):  
+[00:58:24] Unknown Speaker 23 (recording):  
 Yeah.
 
-[00:58:25] Unknown Speaker 23 (recording):  
+[00:58:25] Unknown Speaker 24 (recording):  
 It's hard to tell sitting in a lighted room looking out a window at it.
 
-[00:58:39] Unknown Speaker 24 (recording):  
+[00:58:39] Unknown Speaker 25 (recording):  
 I've got some objects painting over Edwards at 11-5. Edwards is observing them from the ground. Two towers observing them and we're carrying them on height and radar. They're flashing white, green and red. And we have a track on them, Kilo One Five Seven. They're heading west. They're this time approximately twenty miles west of Edwards at eleven five. There was a. We talked to center. They didn't have anything on it, but heading west through at 14 grand, and he had no joy on them. Center queried the bird. Let's see, I'm holding him now with the bird that flew through the area 50 miles west of Edwards.
 
-[00:59:29] Unknown Speaker 25 (recording):  
+[00:59:29] Unknown Speaker 26 (recording):  
 50 west.
 
-[00:59:30] Unknown Speaker 24 (recording):  
+[00:59:30] Unknown Speaker 25 (recording):  
 Yeah. Now, talk to the sergeant. The UFO people at Edwards. First place, I should tell you that Norton's UFO referred this back to Edwards as being in their area. The lieutenant is the UFO responsible officer in bed, three miles away. The sergeant doesn't have any authority except just to report to us. They haven't requested a scramble or anything. My question would be then: Do you want us to shake this lieutenant out of the pad and see if he wants to request- Edwards said they had no capability. Base ops going up and looking. We're painting lots there, and everybody's seeing. So, do you think we ought to shake this lieutenant out of the pad and see if he wants to request we go up, take a look?
 
-[01:00:27] Unknown Speaker 25 (recording):  
+[01:00:27] Unknown Speaker 26 (recording):  
 It might be. Well, they haven't raised him yet, huh? They haven't called him?
 
-[01:00:32] Unknown Speaker 24 (recording):  
+[01:00:32] Unknown Speaker 25 (recording):  
 Well, I told them to hold off until I talk to you.
 
-[01:00:35] Unknown Speaker 25 (recording):  
+[01:00:35] Unknown Speaker 26 (recording):  
 Uh-huh.
 
-[01:00:36] Unknown Speaker 24 (recording):  
+[01:00:36] Unknown Speaker 25 (recording):  
 The sergeant's reluctant to call him until he feels like he needs to, because it'll be three o'clock in the morning.
 
-[01:00:42] Unknown Speaker 25 (recording):  
+[01:00:42] Unknown Speaker 26 (recording):  
 Yeah. If you have such a good paint and everything on them, I think it'd be worthwhile if you give him a call.
 
-[01:00:48] Unknown Speaker 24 (recording):  
+[01:00:48] Unknown Speaker 25 (recording):  
 Yeah, that's my feeling too.
 
-[01:00:49] Unknown Speaker 25 (recording):  
+[01:00:49] Unknown Speaker 26 (recording):  
 Right.
 
-[01:00:50] Unknown Speaker 24 (recording):  
+[01:00:50] Unknown Speaker 25 (recording):  
 And then if he
 
-[01:00:51] Unknown Speaker 25 (recording):  
+[01:00:51] Unknown Speaker 26 (recording):  
 Probably in that area, you know.
 
-[01:00:53] Unknown Speaker 24 (recording):  
+[01:00:53] Unknown Speaker 25 (recording):  
 If he should request a scramble, we'd probably take one of the guardbirds. I'll do this up, I think.
 
-[01:01:02] Unknown Speaker 25 (recording):  
+[01:01:02] Unknown Speaker 26 (recording):  
 Yeah, that should be okay.
 
-[01:01:03] Unknown Speaker 24 (recording):  
+[01:01:03] Unknown Speaker 25 (recording):  
 Yeah.
 
-[01:01:04] Unknown Speaker 25 (recording):  
+[01:01:04] Unknown Speaker 26 (recording):  
 Right.
 
-[01:01:04] Unknown Speaker 24 (recording):  
+[01:01:04] Unknown Speaker 25 (recording):  
 Okay.
 
 [01:01:06] Art Bell:  
 All right, there you are.
 
-[01:01:07] Unknown Speaker 26 (recording):  
+[01:01:07] Unknown Speaker 27 (recording):  
 All I'm giving you is special thirteen for an ace card.
 
-[01:01:13] Unknown Speaker 27 (recording):  
+[01:01:13] Unknown Speaker 28 (recording):  
 Okay, let's put special thirteen on one five seven. One five seven.
 
-[01:01:20] Unknown Speaker 26 (recording):  
+[01:01:20] Unknown Speaker 27 (recording):  
 Okay, sir.
 
-[01:01:21] Unknown Speaker 27 (recording):  
+[01:01:21] Unknown Speaker 28 (recording):  
 Right. Thank you.
 
 [01:01:24] Art Bell:  
@@ -1339,37 +1345,37 @@ Okay.
 [01:09:44] Peter Davenport (recording):  
 What'd you see?
 
-[01:09:45] Unknown Speaker 28 (recording):  
+[01:09:45] Unknown Speaker 29 (recording):  
 Well, we were between layers of clouds. There was a layer at about 3,500 feet, which pops and put any lights from any city.
 
 [01:09:59] Peter Davenport (recording):  
 Uh-huh.
 
-[01:10:00] Unknown Speaker 28 (recording):  
+[01:10:00] Unknown Speaker 29 (recording):  
 We went through Cleveland and Detroit. You couldn't see anything. We were in the clear at 16,000 feet. There was another layer, I'd say, about 20,000 feet above us. You couldn't see the moon. So we were definitely. You couldn't see any light. Nothing else. I'd say now Cleveland would have this better than I would. I'd reckon we were about ninety miles out of Saginaw, Michigan, and out of nowhere, it just appeared this big, bright white light right in front of us.
 
 [01:10:35] Peter Davenport (recording):  
 Uh huh.
 
-[01:10:35] Unknown Speaker 28 (recording):  
+[01:10:35] Unknown Speaker 29 (recording):  
 And you know, I was concerned that it was going to hit us. You know, I just figured it was another airplane, and we just- all of a sudden it turned its lights, and there it was. It was airborne because we asked for lower because I mean, this was at the same altitude as we were, so I wanted to get lower. So we started to go lower.
 
 [01:10:56] Peter Davenport (recording):  
 Uh huh.
 
-[01:10:57] Unknown Speaker 28 (recording):  
+[01:10:57] Unknown Speaker 29 (recording):  
 I descended through 9,500 feet, and I was looking at it, and it was above us. Cleveland was trying to get an altitude and location report, and I said, I believe something on the tape said I said it was about 10,000 feet, and I said I will guarantee you it is airborne.
 
 [01:11:13] Peter Davenport (recording):  
 Mm hmm.
 
-[01:11:14] Unknown Speaker 28 (recording):  
+[01:11:14] Unknown Speaker 29 (recording):  
 Well, we were cleared down to 4,000 feet at that time, and I started to level off, and I looked up and it was right in our window again. And when it would jump, it was a matter of less than a second. It was over there, but you could see like a I don't know flash. I don't it just a little trail of the path it took. That you know, if it was just myself and my first officer that saw it, to be honest with you, I probably wouldn't have said nothing. I told I probably would have told him to keep his mouth shut because I'm not getting into all this stuff. But other aircraft saw it at the same time. Like there was a Northwest commuter that saw and another fighter plane was a softball.
 
 [01:12:04] Peter Davenport (recording):  
 Uh-huh.
 
-[01:12:05] Unknown Speaker 28 (recording):  
+[01:12:05] Unknown Speaker 29 (recording):  
 And then around it, like the ring of. And the first officer I was flying with, we couldn't even depict the color. It was just fluorescent swirl of bright light, bright different light. It wasn't like a red or green, nothing.
 
 [01:12:29] Art Bell:  
@@ -1477,13 +1483,13 @@ Why don't I play a short one? A lot of people think that these UFOs do not appea
 [01:21:42] Art Bell:  
 All right.
 
-[01:21:43] Unknown Speaker 29 (recording):  
+[01:21:43] Unknown Speaker 30 (recording):  
 Okay, sure. I was on my roof with my telescope, looking at the moon, and I was just gazing up in the sky. And there was an airplane that was kind of crossing the moon, and of course I was just staring at it. And right across where the airplane was flying, of course the airplane was at a higher altitude than this object. And I'm staring in the sky, and it was this huge-looking, almost boomerang-looking shaped object with about I would say 50 to 70 lights.
 
 [01:22:14] Peter Davenport (recording):  
 Uh-huh.
 
-[01:22:14] Unknown Speaker 29 (recording):  
+[01:22:14] Unknown Speaker 30 (recording):  
 And they were dull lights. They were about maybe orange, yellow, but very dull, almost like a rust color. And they weren't flashing, and it was just kind of going, moving very slow across the sky. And it was going towards, I would say, maybe not east. Well, well, I would say east. It was just kind of moving really slow, and then it kind of went over this golf course that was just built around my area, and it's a really well, very illuminated golf course. And when it got to the lights, it just kind of disappeared. I couldn't see the lights anymore.
 
 [01:22:49] Peter Davenport:  
@@ -1551,151 +1557,151 @@ All right.
 [01:29:14] Peter Davenport (recording):  
 What happened?
 
-[01:29:16] Unknown Speaker 30 (recording):  
+[01:29:16] Unknown Speaker 31 (recording):  
 Well. Okay. Best I can describe it. I was driving my van east on route. I wrote it all down.
 
 [01:29:26] Peter Davenport (recording):  
 Mhm.
 
-[01:29:26] Unknown Speaker 30 (recording):  
+[01:29:26] Unknown Speaker 31 (recording):  
 I was driving my van east on route 313 in Bedminster Township, Pennsylvania.
 
 [01:29:32] Peter Davenport (recording):  
 Mhm. Where is that roughly, east or west?
 
-[01:29:35] Unknown Speaker 30 (recording):  
+[01:29:35] Unknown Speaker 31 (recording):  
 It's south, southeast Pennsylvania.
 
 [01:29:37] Peter Davenport (recording):  
 Okay.
 
-[01:29:38] Unknown Speaker 30 (recording):  
+[01:29:38] Unknown Speaker 31 (recording):  
 Doyle- It's near Doylestown, Pennsylvania.
 
 [01:29:40] Peter Davenport (recording):  
 Okay.
 
-[01:29:41] Unknown Speaker 30 (recording):  
+[01:29:41] Unknown Speaker 31 (recording):  
 And it was approximately 2:30 a.m.
 
 [01:29:45] Peter Davenport (recording):  
 Yeah.
 
-[01:29:46] Unknown Speaker 30 (recording):  
+[01:29:46] Unknown Speaker 31 (recording):  
 First thing I saw was three shooting stars. One right after the other. They were very very bright.
 
 [01:29:53] Peter Davenport (recording):  
 Mhm.
 
-[01:29:53] Unknown Speaker 30 (recording):  
+[01:29:53] Unknown Speaker 31 (recording):  
 Like the brightest I'd seen.
 
 [01:29:55] Peter Davenport (recording):  
 Mhm.
 
-[01:29:56] Unknown Speaker 30 (recording):  
+[01:29:56] Unknown Speaker 31 (recording):  
 They were right in front of me. They were off in the sky in the distance. So I just thought, cool, you know, shooting stars.
 
 [01:30:01] Peter Davenport (recording):  
 Yeah.
 
-[01:30:02] Unknown Speaker 30 (recording):  
+[01:30:02] Unknown Speaker 31 (recording):  
 Didn't think a whole lot of it.
 
 [01:30:03] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:30:06] Unknown Speaker 30 (recording):  
+[01:30:06] Unknown Speaker 31 (recording):  
 I was driving down the road. A couple, it was like two or three minutes after that, they were bluish green in color. I was driving my truck. When all of a sudden the engine of my truck turned off.
 
 [01:30:20] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:30:20] Unknown Speaker 30 (recording):  
+[01:30:20] Unknown Speaker 31 (recording):  
 The lights went out in my truck. I was going down a hill,
 
 [01:30:25] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:30:25] Unknown Speaker 30 (recording):  
+[01:30:25] Unknown Speaker 31 (recording):  
 A steep hill.
 
 [01:30:26] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:30:27] Unknown Speaker 30 (recording):  
+[01:30:27] Unknown Speaker 31 (recording):  
 And the truck stopped.
 
 [01:30:28] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:30:29] Unknown Speaker 30 (recording):  
+[01:30:29] Unknown Speaker 31 (recording):  
 It stopped kind of abruptly, but my body wasn't thrown forward into the windshield or anything. I, everything just stopped.
 
 [01:30:37] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:30:40] Unknown Speaker 30 (recording):  
+[01:30:40] Unknown Speaker 31 (recording):  
 I don't know how else to describe this except I felt something move through my truck.
 
 [01:30:46] Peter Davenport (recording):  
 Really?
 
-[01:30:46] Unknown Speaker 30 (recording):  
+[01:30:46] Unknown Speaker 31 (recording):  
 You ever go to a rock and roll concert?
 
 [01:30:50] Peter Davenport (recording):  
 Years ago, yes.
 
-[01:30:51] Unknown Speaker 30 (recording):  
+[01:30:51] Unknown Speaker 31 (recording):  
 Okay. You ever see one of these laser beams that shoot out across the?
 
 [01:30:57] Peter Davenport (recording):  
 Oh yeah, sure.
 
-[01:30:59] Unknown Speaker 30 (recording):  
+[01:30:59] Unknown Speaker 31 (recording):  
 Okay. It kind of it felt like that, but only it wasn't something. I may seem a little hysterical right now. Sorry.
 
 [01:31:07] Peter Davenport (recording):  
 I'm sure I know they're upsetting. It can be upsetting experiences.
 
-[01:31:11] Unknown Speaker 30 (recording):  
+[01:31:11] Unknown Speaker 31 (recording):  
 Well, what freaks me out was after that happened, after I felt something pass through the truck, I couldn't move my body.
 
 [01:31:19] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:31:20] Unknown Speaker 30 (recording):  
+[01:31:20] Unknown Speaker 31 (recording):  
 I went to turn my ignition. The first thing I thought was, "Oh man, my truck stalled," you know? And I- Or, first I reached up and I turned my ignition key and nothing happened.
 
 [01:31:30] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:31:31] Unknown Speaker 30 (recording):  
+[01:31:31] Unknown Speaker 31 (recording):  
 I mean, it didn't click, it didn't anything. The truck was on the hill. It was stopped dead.
 
 [01:31:34] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:31:35] Unknown Speaker 30 (recording):  
+[01:31:35] Unknown Speaker 31 (recording):  
 Then I felt this thing that I can only describe that way. There's no color to it. It just that's the only way I can describe it.
 
 [01:31:45] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:31:47] Unknown Speaker 30 (recording):  
+[01:31:47] Unknown Speaker 31 (recording):  
 And I couldn't move my hand. I went to turn the key, and I couldn't move my hand.
 
 [01:31:51] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:31:53] Unknown Speaker 30 (recording):  
+[01:31:53] Unknown Speaker 31 (recording):  
 I wasn't scared or anything at the time. I was perfectly calm.
 
 [01:31:56] Peter Davenport (recording):  
 Yeah.
 
-[01:31:58] Unknown Speaker 30 (recording):  
+[01:31:58] Unknown Speaker 31 (recording):  
 I don't know. I guess maybe I was in shock or something.
 
 [01:32:03] Peter Davenport:  
