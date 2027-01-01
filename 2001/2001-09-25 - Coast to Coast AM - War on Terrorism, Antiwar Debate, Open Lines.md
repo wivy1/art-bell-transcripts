@@ -107,13 +107,19 @@ Because we slaughtered thousands and thousands of Indians and then we covered up
 So, in other words, basically your position is then that we deserved it for what we've done before. Is that right?
 
 [00:12:48] Caller 1:  
-No, my point.
+No, my point is that-
 
 [00:12:49] Art Bell:  
 No, no, that is your point because I said, "What would you do?" And you, you'd said, you said that you'd talk about what we did to the Indians before and drop it.
 
 [00:12:58] Caller 1:  
-Well, hey, that's what we did. Nostradamus predicted this 400 years ago.
+Well, hey-
+
+[00:13:00] Art Bell:  
+That's what we did-
+
+[00:13:00] Caller 1:  
+Nostradamus predicted this 400 years ago.
 
 [00:13:03] Art Bell:  
 Forget, forget, forget Nostradamus.

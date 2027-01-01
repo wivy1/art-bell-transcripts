@@ -410,7 +410,7 @@ Well, first I'll say, of course Johnnie Cochran did it. He knows that Johnnie Co
 I wouldn't think so.
 
 [00:43:02] Mark Fuhrman:  
-So, I mean, I think that's well well placed theatrics on Johnnie's part. And as far as the incident, I don't know collectively enough about it to really make a real intelligent judgment. From what I know, it is one of the most unbelievable things I've ever heard. Not unbelievable; it didn't happen. Just I'm almost in shock at the allegations.
+So, I mean, I think that's well well placed theatrics on Johnnie's part. And as far as the incident, I don't know collectively enough about it to really make a real intelligent judgment. From what I know, it is one of the most unbelievable things I've ever heard. Not "unbelievable, it didn't happen" - just, I'm almost in shock at the allegations.
 
 [00:43:32] Art Bell:  
 So, yeah, without information, more information, it's hard to comment. But if it did happen as described, can you imagine that?
@@ -1043,7 +1043,7 @@ And yeah, good evening, Mark Fuhrman.
 Good evening.
 
 [01:50:56] Caller 3 (Jack):  
-I didn't think I'd ever talk to you for any reason, but since I'm able to, yeah. I thought that the Brentwood slasher's trial was pretty pathetic because I saw probably- I know I saw more than the jury did, but I looked at in fact I saw all of your testimony and I didn't see anything really wrong in your testimony at all. The one thing that that did bug me, the reason I did call, was the fact that they asked you a question having to do with your position. This is again racist to do with the fact that you felt that that blacks were well they implied low life anyway, and that did you ever at any time ever refer to them as niggers? Okay, and I think they came up with some kind of recording in court.
+I didn't think I'd ever talk to you for any reason, but since I'm able to, yeah. I thought that the Brentwood slasher's trial was pretty pathetic because I saw probably- I know I saw more than the jury did, but I looked at in fact I saw all of your testimony and I didn't see anything really wrong in your testimony at all. The one thing that that did bug me, the reason I did call, was the fact that they asked you a question having to do with your position. This is again racist to do with the fact that you felt that that blacks were- well, they implied low life, anyway. And that, "Did you ever at any time ever refer to them as niggers?" Okay, and I think they came up with some kind of recording in court.
 
 [01:51:47] Art Bell:  
 They came up with recordings of a screenplay.

@@ -194,7 +194,7 @@ I think a lot of scientists are atheists.
 I think they are too.
 
 [00:21:11] Jan Lamprecht:  
-And it's kind of almost like a bit of an intellectual arrogance, you know. Oh, you know, you are living in the past, so therefore you believe in a god. You know, we don't need one. You know, sort of thing.
+And it's kind of almost like a bit of an intellectual arrogance, you know. "Oh, you know, you are living in the past, so therefore you believe in a god. You know, we don't need one." You know, sort of thing.
 
 [00:21:23] Art Bell:  
 I guess science probably gets there, Jan, because they, you know, they're in this place where they have to prove everything, and if they can't prove it, then it can't be true.
