@@ -1790,7 +1790,7 @@ Yes,
 Luxembourg, and the English that you recorded, where was that recorded?
 
 [02:24:51] Mark Macy:  
-That was actually recorded in Luxembourg also, but it was recorded just before our meeting in Perrytown, New York. So they gave us the message in English because we're having our meeting in America.
+That was actually recorded in Luxembourg also, but it was recorded just before our meeting in Tarrytown, New York. So they gave us the message in English because we're having our meeting in America.
 
 [02:25:05] Art Bell:  
 Fascinating, two languages.
