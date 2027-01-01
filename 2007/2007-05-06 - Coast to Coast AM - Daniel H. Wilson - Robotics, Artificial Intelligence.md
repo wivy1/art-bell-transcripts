@@ -56,13 +56,13 @@ Hey, Robin Falkov's wonderful effort is apparently having tremendous impact. The
 All right, and we're urging them. Excuse me, we're urging them to do what?
 
 [00:17:04] Caller 3 (Stephen):  
-To not pass the Senate bill they're attempting to put through. For the exact number on the bill, I believe it's 1082, but I don't have that paper right in front of me. Just Google-
+To not pass the Senate bill they're attempting to put through. For the exact number on the bill, I believe it's 1082, but I don't have that paper right in front of me. Just Google up the site-
 
 [00:17:15] Art Bell:  
 Okay, the- Excuse me. Excuse me.
 
 [00:17:16] Caller 3 (Stephen):  
-For Robin Falkov, and you get the exact same thing.
+Or Robin Falkov, and you get the exact same thing.
 
 [00:17:18] Art Bell:  
 Excuse me. The Senate bill which would do what?
