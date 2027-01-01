@@ -1319,7 +1319,7 @@ Because they have failed to act spiritually. That's why, because they failed in 
 So the church then itself has become political.
 
 [01:42:44] Malachi Martin:  
-The churchmen have the churchmen, because I still believe that there is a mystical entity called the church, and it is what in Paul calls the body of Christ without spot or wrinkle, which he treats as his bride. It is served by men, men like me, men like you, and women like your wife. And but they are church people. We are church men. I think there's a failure of the organization of church men. There's the difficulty, and they have failed, and therefore they have resorted to other means, and it doesn't work because man is a free animal. And so I am with you there. I dislike any intrusion of the government in my private life,
+The churchmen have. The churchmen, because I still believe that there is a mystical entity called the church, and it is what St. Paul calls the body of Christ without spot or wrinkle, which he treats as his bride. It is served by men, men like me, men like you, and women like your wife. And but they are church people. We are church men. I think there's a failure of the organization of church men. There's the difficulty, and they have failed, and therefore they have resorted to other means, and it doesn't work because man is a free animal. And so I am with you there. I dislike any intrusion of the government in my private life,
 
 [01:43:30] Art Bell:  
 All right.

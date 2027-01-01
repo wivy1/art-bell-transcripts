@@ -428,13 +428,19 @@ Yeah, I've got that.
 And so, big deal. I mean, basically, I have the belief system that everybody in the life that's everybody on Earth that's born is born dead. I mean, you know, they're born dead because of you know the curse on the Earth. You know, the old story, the Bible story, and stuff like that. Well, the only way they get out of it get uncursed, and I believe that's true.
 
 [00:31:36] Art Bell:  
-Meaning to be dead. Well, I'm sure that that's a great comfort to you, Lloyd. There's no question about it. I can hear it in your voice that you believe it thoroughly, and it's a great comfort for many millions of people listening to this. It's not. I mean, you've got to understand. There are many agnostics. There are many people who simply don't believe. As a matter of fact, an awful lot of scientists and doctors and -
+Meaning to be dead. Well, I'm sure that that's a great comfort to you, Lloyd. There's no question about it. I can hear it in your voice that you believe it thoroughly, and it's a great comfort. For many millions of people listening to this, it's not. I mean, you've got to understand. There are many agnostics. There are many people who simply don't believe. As a matter of fact, an awful lot of scientists and doctors and -
 
 [00:32:02] Lloyd Stewart Carpenter:  
 Absolutely.
 
 [00:32:02] Art Bell:  
-People like that that I interview, when you push them right to the wall, Lloyd, they don't believe, and -
+People like that that I interview -
+
+[00:32:04] Lloyd Stewart Carpenter:  
+I was an agnostic for many years.
+
+[00:32:06] Art Bell:  
+When you push them right to the wall, Lloyd, they don't believe, and -
 
 [00:32:09] Lloyd Stewart Carpenter:  
 And they shouldn't be picked on because I think that they're sincere.

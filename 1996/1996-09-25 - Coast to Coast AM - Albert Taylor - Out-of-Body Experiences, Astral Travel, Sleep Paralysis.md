@@ -3619,7 +3619,13 @@ Mm hmm. Well, well, you know, sometimes, see, if you were to stay out of body fo
 Right.
 
 [03:47:49] Albert Taylor:  
-The only thing I can say is that try some of the techniques I put in my book. You know, they work to the point where you'll be out and you won't be in that dream state and you won't be tossing and turning, and do the relaxation, the visualization, and things may smooth out for you. Regarding the condemnation that you heard from other people, like I said, with this thing, I found that everybody is an expert, but few of them are really experiencers. So just take it with a grain of salt, and that's where they're coming from. It really has nothing to do with your experience. Think of it as your experiences are power are are powerful, and what your little girl said doesn't sound demonic. And if she has experience with Jesus, what could be demonic about that? That's why I thought it was hypocritical to say that it is. Well, don't worry about what they say. I have heard so many things. People have said so many fearful things about this, but none of them have had these experiences.
+The only thing I can say is that try some of the techniques I put in my book. You know, they work to the point where you'll be out and you won't be in that dream state and you won't be tossing and turning, and do the relaxation, the visualization, and things may smooth out for you. Regarding the condemnation that you heard from other people, like I said, with this thing, I found that everybody is an expert, but few of them are really experiencers. So just take it with a grain of salt, and that's where they're coming from. It really has nothing to do with your experience. Think of it as your experiences are power are are powerful, and what your little girl said doesn't sound demonic. And if she has experience with Jesus, what could be demonic about that?
+
+[03:48:35] Caller 15 (Mary):  
+I thought it was wonderful.
+
+[03:48:35] Albert Taylor:  
+That sounds almost hypocritical to say that it is. So don't worry about what they say. I have heard so many things. People have said so many fearful things about this, but none of them have had these experiences.
 
 [03:48:47] Art Bell:  
 The world is full of that.

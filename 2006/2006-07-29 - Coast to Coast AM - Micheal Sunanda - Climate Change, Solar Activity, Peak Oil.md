@@ -70,10 +70,10 @@ I'm 47.
 Okay. So you're 47. Right. You've obviously then had years and years of contact. We're on a phone call here, so we've got to boil it down to something fairly simple. Okay. What kind of message have you received? Do you know them to be good or bad or what?
 
 [00:24:01] Caller 1 (Dave):  
-Well, at one night there was three beings: one to my right, one at the foot of my bed, and one to the left of me. And I felt the one to my left was a female. I don't know why I felt that, but the being put its hand on my arm and said, "We've seen you before, and we're going to see you again." Fine. So adulthood. Here we go. At my dentist, got a full head X-ray. Dentist comes back and says, "Have you ever had brain surgery?" I said, "No." We said, "There's something in your nasal passage." So I saw the X-ray, and sure enough, there was something in my nasal passage.
+Well, at one night there was three beings: one to my right, one at the foot of my bed, and one to the left of me. And I felt the one to my left was a female. I don't know why I felt that, but the being put its hand on my arm and said, "We've seen you before, and we're going to see you again." Fine. So adulthood. Here we go. At my dentist, got a full head X-ray. Dentist comes back and says, "Have you ever had brain surgery?" I said, "No." Well, he said, "There's something in your nasal passage." So I saw the X-ray, and sure enough, there was something in my nasal passage.
 
 [00:24:31] Art Bell:  
-Something metallic.
+Something metallic?
 
 [00:24:33] Caller 1 (Dave):  
 Yes, it looked that way, but it was just an X-ray. It was like black and white, but it was definitely. It was about an inch, maybe less than an inch long.

@@ -1265,13 +1265,13 @@ But it is it stills.
 But that's just an inkling of what's coming. I mean, they're gonna they're going to control the world religion. It's just all going to go into one pot.
 
 [01:07:55] Art Bell:  
-Along with a new world order.
+Along with a new world order?
 
 [01:07:57] Kathleen Keating:  
-Right.
+Right. It's inevitable.
 
 [01:07:59] Art Bell:  
-It's inevitable. You really could not have a new world order, a real order, without having one economy and one religion, and then of course to follow and govern all that one government, right?
+I suppose you really could not have a new world order, a real order, without having one economy and one religion, and then of course to follow and govern all that one government, right?
 
 [01:08:13] Kathleen Keating:  
 Right. One leader.

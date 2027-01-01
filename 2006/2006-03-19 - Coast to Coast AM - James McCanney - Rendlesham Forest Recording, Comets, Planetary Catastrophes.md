@@ -763,6 +763,12 @@ At 2:44, we're at the far side of the farmer's, the second farmer's field, and m
 [00:38:47] Monroe Nevels (recording):  
 Moving out fast.
 
+[00:38:49] Rendlesham patrol recording:  
+This one on the right's heading away too.
+
+[00:38:53] Rendlesham patrol recording:  
+They're both heading north.
+
 [00:38:54] Art Bell:  
 Not a thing in the world I can add to that. As real as a heart attack. As real as a heart attack. That was from Lieutenant Colonel Charles Halt. Absolutely real. So if you know you want to deny it, then probably you ought to be like an editor at the White House or something. Incredible. Coming up, Professor James McCanney, M.S. is a physicist who has now spent decades promoting his theoretical work, showing that the solar system is ever changing and is electrically active. These theories have been confirmed with space probe data and prove that there are definite Earth effects resulting from our sun's electrical activity. He has openly opposed NASA's view That outer space is electrically neutral. McCanney was a faculty member of the physics and mathematics departments of Cornell University, Ithaca, New York. He has researched theoretical celestial mechanics and plasma physics for the layman. That would be studies of planetary motion and electrified gases in outer space, and has presented his theories at Los Alamos National Labs and the American Geophysical Union. That would certainly seem to qualify him, wouldn't it, James McCanney? In a moment.
 

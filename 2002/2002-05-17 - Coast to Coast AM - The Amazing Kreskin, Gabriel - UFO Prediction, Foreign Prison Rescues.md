@@ -1073,16 +1073,16 @@ Depends on where you're going, what you're doing, and how long you're going to b
 Yeah, odds of coming back always important.
 
 [01:01:30] Gabriel:  
-Yes, that's true. You're dealing with probably somewhere between $50,000 to $100,000 apiece if you're going anywhere outside of the Americas. You're going to be dealing with over $100,000 per man.
+Yes, that's true. You're dealing with probably somewhere between $50,000 to $100,000 apiece if you're going anywhere outside of the Americas. You're going to be dealing with over $100,000 per man, and that's not including equipment.
 
 [01:01:42] Art Bell:  
-Okay, so we're already up around $700,000, $750,000 or more.
+Okay, so we're already up around $700,000, three quarters of a million dollars or more.
 
-[01:01:47] Gabriel:  
-One point- 1.3 million.
+[01:01:46] Gabriel:  
+No. One point- 1.3 million. 1.3 million for the men.
 
-[01:01:49] Art Bell:  
-1.3 million for the men. For starters.
+[01:01:51] Art Bell:  
+For starters.
 
 [01:01:51] Gabriel:  
 Yes.

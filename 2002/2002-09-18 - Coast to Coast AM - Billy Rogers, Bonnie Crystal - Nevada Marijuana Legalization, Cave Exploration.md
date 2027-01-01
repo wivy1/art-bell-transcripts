@@ -330,7 +330,7 @@ Yeah, and you know so you know in terms of whether it would help or hurt tourism
 There could be a case made that it would help.
 
 [00:32:46] Billy Rogers:  
-I think it would. And you know whether you whether I was up in Vermont working on the medical marijuana issue earlier in the year, and whether you approve or disapprove of gay marriages, they have the civil union legislation up there, but what it has done is it has attracted tourism from all over the country, gay couples who come into Vermont to have a civil union. So, you know, I think on a you know, if Nevada is the first state that actually does this, I you know, I do think you'd have people who might take a trip to Las Vegas or Reno, you know, instead of just
+I think it would. And you know, whether you, whether- I was up in Vermont working on the medical marijuana issue earlier in the year, and whether you approve or disapprove of gay marriages, they have the civil union legislation up there, but what it has done is it has attracted tourism from all over the country, gay couples who come into Vermont to have a civil union. So, you know, I think on a you know, if Nevada is the first state that actually does this, I you know, I do think you'd have people who might take a trip to Las Vegas or Reno, you know, instead of just
 
 [00:33:25] Art Bell:  
 Just to experience doing it legally.
