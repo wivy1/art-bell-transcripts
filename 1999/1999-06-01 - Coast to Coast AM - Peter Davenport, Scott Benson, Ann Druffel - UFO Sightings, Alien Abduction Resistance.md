@@ -909,7 +909,7 @@ I think that maybe if the person wants to take a lie detector test, and they hav
 Absolutely.
 
 [01:05:02] Ann Druffel:  
-Now this may be one true case, you know, of an actual UFO abducting a human being, but also they did not see him taken aboard, and don't know what happened after this, but when he said he found himself aboard an apparent ship, he was able to resist initially the creatures who met the, you know, criteria of grays.
+Now this may be one true case, you know, of an actual UFO abducting a human being, but also they did not see him taken aboard, and I don't know what happened after this, but when he said he found himself aboard an apparent ship, he was able to resist initially the creatures who met the, you know, criteria of grays.
 
 [01:05:31] Art Bell:  
 That's right.

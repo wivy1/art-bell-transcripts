@@ -329,7 +329,7 @@ Being a good guy, he had a permit and a gun, and he ran after the purse snatcher
 That's right.
 
 [00:26:03] Alexander Jason:  
-And at any time, that guy could take the gun from you, and he probably wouldn't mind shooting it.
+And at any time, that guy could take the gun from you, and he probably wouldn't mind shooting you.
 
 [00:26:07] Art Bell:  
 Right.

@@ -827,7 +827,7 @@ Yes.
 There's something wrong with that story, Kathleen. I don't know what it is.
 
 [00:45:48] Kathleen Keating:  
-I think so too, and I'm wondering what terrorists were facing. You know, on the one hand, we have our government people that can make that kind of anthrax that have the sophistication, and Iraq and Russia can do it, but it's worrying me, and it certainly has anthrax has come up in the Bible code, meaning that we are being targeted by a lot of people, probably in connection with the Taliban. But what worries me is that maybe people inside this country are working with the terrorists. Are you getting that impression?
+I think so too, and I'm wondering what terrorists we're facing. You know, on the one hand, we have our government people that can make that kind of anthrax that have the sophistication, and Iraq and Russia can do it, but it's worrying me, and it certainly has anthrax has come up in the Bible code, meaning that we are being targeted by a lot of people, probably in connection with the Taliban. But what worries me is that maybe people inside this country are working with the terrorists. Are you getting that impression?
 
 [00:46:24] Art Bell:  
 Well, not necessarily. The late word is that this anthrax probably came from our own stock.
