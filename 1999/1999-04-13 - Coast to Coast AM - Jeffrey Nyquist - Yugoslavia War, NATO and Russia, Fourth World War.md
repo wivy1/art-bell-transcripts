@@ -366,7 +366,7 @@ Mm-hmm.
 So, that's what could happen.
 
 [00:27:31] Jeffrey Nyquist:  
-That's what easily could happen, and like I've been following this for many years, and they are preparing for this. It is not, in fact, J. Michael Waller, writing in the Washington Times on the 15th of December, if you go back and look, the first paragraph of his article says the most striking thing he says: Prime Minister Primakov of Russia and the other Russian leaders have been spending much of their time and energy getting Russia ready for, of all things, global nuclear war.
+That's what easily could happen, and like I've been following this for many years, and they are preparing for this. It is not- In fact, J. Michael Waller, writing in the Washington Times on the 15th of December, if you go back and look, the first paragraph of his article says the most striking thing he says: Prime Minister Primakov of Russia and the other Russian leaders have been spending much of their time and energy getting Russia ready for, of all things, global nuclear war.
 
 [00:28:08] Art Bell:  
 That is astonishing. So this then represents their capability, what they are capable of doing, and preparing to do, in fact.
