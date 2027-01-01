@@ -881,7 +881,7 @@ So he's a pretty trusted official in the CIA. Again, PhD in physics and astronom
 Broke off.
 
 [01:36:58] Peter Davenport:  
-The Barry M. Goldwater Gila Bend firing range. Captain Button's plane peeled off and disappeared, flying to the north. They believe, but I'm not sure we have any idea for sure what direction that plane was going. Did you realize, Art, that they have never found that plane? They've never found the bombs, full bomb load, live bombs on that plane, and they've never found the pilot. Just disappeared. This is about oh well, sounds like it's about two to three weeks after the Phoenix Lights event. Very close, in fact, in about the same airspace where those objects during the Phoenix Lights event were seen to fly.
+The Barry M. Goldwater Gila Bend firing range. Captain Button's plane peeled off and disappeared, flying to the north, they believe. But I'm not sure we have any idea for sure what direction that plane was going. Did you realize, Art, that they have never found that plane? They've never found the bombs, full bomb load, live bombs on that plane, and they've never found the pilot. Just disappeared. This is about oh well, sounds like it's about two to three weeks after the Phoenix Lights event. Very close, in fact, in about the same airspace where those objects during the Phoenix Lights event were seen to fly.
 
 [01:37:45] Art Bell:  
 I recall the incident. I recall the time. I recall everything about it, including the search that brought up nothing. And I think there was some loose talk about suicide, right?
