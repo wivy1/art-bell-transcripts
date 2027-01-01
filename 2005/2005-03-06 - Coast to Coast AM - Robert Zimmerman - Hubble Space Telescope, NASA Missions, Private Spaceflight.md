@@ -830,7 +830,7 @@ You mean his space habitat?
 Yes. Well, Bigelow Aerospace.
 
 [00:52:49] Robert Zimmerman:  
-Well, I mean he's got lots of stuff. He doesn't want to be the man to put people in orbit. I mean to launch them into orbit. He's looking for someone else to do that. But he absolutely wants to have hotels.
+Well, I mean he's got lots of stuff. He doesn't want to be the man to put people in orbit. I mean to launch them into orbit. He's looking for someone else to do that. But he absolutely wants to have hotels in space.
 
 [00:53:01] Art Bell:  
 Oh yes.

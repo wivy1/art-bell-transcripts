@@ -1238,7 +1238,7 @@ So we're relatively sure that we're not just taking the inexplicable, which is f
 Right. There are still a few sceptics, but they're having, and of course that's their right. That's the whole point of science: is that you question things. It's just that they're having a great deal of trouble now explaining all these different phenomena in a coherent way that explains all of them, and particularly in a simple way, that by doing things like altering the theory of gravity, they just don't get as good an explanation for all these things simultaneously as you do by adding dark matter.
 
 [01:58:01] Art Bell:  
-Is it possible, Professor? The accelerator will fire up, and disprove dark matter.
+Is it possible, Professor, the accelerator will fire up and disprove dark matter?
 
 [01:58:10] Richard Massey:  
 Yeah, who knows? I mean, it still. I'm pretty sure it will. It won't. In fact, even if it doesn't find dark matter, it might be just that some of the candidates are expected that they will be found by this new accelerator. Some of them won't. So even if it doesn't find it, in fact, it won't. Even if it doesn't find it, it might just be one of the other candidates that it can't quite rule out. But in fact, even this particle accelerator won't see it directly. It's still dark matter. It's still invisible. They have the same problem. They'll just see it again by the fact that something's missing by other by its effects on other things that we can see.

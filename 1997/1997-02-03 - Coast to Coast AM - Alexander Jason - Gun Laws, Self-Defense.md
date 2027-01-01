@@ -2557,7 +2557,7 @@ Oh yeah.
 You know what happens is if my husband is five foot nine and weighs 195 pounds, and this man is let's say five eight and weighs 150 pounds. He may not be justified, but I may be.
 
 [02:43:40] Alexander Jason:  
-He may be, but here's the question that they want to answer: Why did you shoot the guy? Now that's the key thing, and how you respond to that question is going to make the difference between your whether you're justified or not. And you know what happens is if you find out who this guy is, if he's the mayor's son, or if he's the guy who was chasing a basketball and you you missed the turf of the way he was doing, or or if he's a crazed maniac from the mental institution just got out and he got a big machete, then that's something else. But they're going to take a hard look at what happened here. Why did you shoot him? Why did you think you had to? Maybe you did have to, but they want to know that, so you have to be able to discuss that.
+He may be, but here's the question that they want answered: Why did you shoot the guy? Now that's the key thing, and how you respond to that question is going to make the difference between your whether you're justified or not. And you know what happens is if you find out who this guy is, if he's the mayor's son, or if he's the guy who was chasing a basketball and you you misinterpreted what he was doing, or or if he's a crazed maniac from the mental institution just got out and he got a big machete, then that's something else. But they're going to take a hard look at what happened here. Why did you shoot him? Why did you think you had to? Maybe you did have to, but they want to know that, so you have to be able to discuss that.
 
 [02:44:18] Caller 20 (Tina):  
 Okay.

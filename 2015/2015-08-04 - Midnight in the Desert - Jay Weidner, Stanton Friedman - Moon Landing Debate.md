@@ -680,8 +680,17 @@ I no, I didn't say that. Again, let me give you an example of something I did th
 
 A second in my book, there is a picture of me with my hand on the Apollo 12 command module. I spoke to the NASA people there in Southern California, and they took me on a tour and took my picture with the command module and stuff. Strangely enough, they didn't want the North American Rockwell people to come to the presentation; only the NASA people. Don't ask me to explain that because I don't have an explanation for it. But and the point was that I they were very interested on the one hand, and on the other hand, who knew what the real stuff going on was, and I didn't.
 
+[01:12:12] Jay Weidner:  
+That's what I'm say-
+
 [01:12:13] Art Bell:  
-Well, all right. Again, we're closer to it. We're agreeing in more agreement than disagreement. Do you both believe it is possible? This is a straight out question that from the crash at Roswell, we built something that could take us to the moon and back real quick, not using-
+Well, all right. Again, we're closer to it.
+
+[01:12:14] Stanton Friedman:  
+Well, I agree with that, but-
+
+[01:12:16] Art Bell:  
+We're agreeing in more agreement than disagreement. Do you both believe it is possible? This is a straight out question that from the crash at Roswell, we built something that could take us to the moon and back real quick, not using-
 
 [01:12:32] Stanton Friedman:  
 No, I don't believe that.

@@ -1628,7 +1628,13 @@ Oh, this is what science is all about questioning, questioning.
 No, it isn't, sir. Because I've already proved to you in this conversation that the world is flat and stationary.
 
 [01:18:21] Josh Grindlay:  
-No, you have not. But then you think you have. But your proof is demonstrably wrong, and I'm not going to go back over it. I've pointed out to you. No, you've ways that your so-called proof is ridiculous. We can measure distances.
+No, you have not, Jon.
+
+[01:18:22] Jon the Morgile:  
+But then you point to the pretty pictures of Hubble.
+
+[01:18:23] Josh Grindlay:  
+You may think you have. But your proof is demonstrably wrong, and I'm not going to go back over it. I've pointed out to you. No, you've ways that your so-called proof is ridiculous. We can measure distances.
 
 [01:18:35] Jon the Morgile:  
 You haven't even considered-
