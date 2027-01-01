@@ -428,7 +428,7 @@ No, I've been doing. Well, there's three levels that I've been making observatio
 Right.
 
 [00:53:04] Micheal Sunanda:  
-So this goes up and down. So it actually measures the vertical magnetic waves. Now, some the really hard scientists would say these waves are theoretical. We can't prove it. Well, this little compass proves it on a constant basis.
+So this goes up and down. So it actually measures the vertical magnetic waves. Now, some the really hard scientists would say, "These waves are theoretical. We can't prove it." Well, this little compass proves it on a constant basis.
 
 [00:53:16] Art Bell:  
 All right. Well, explain to me what you're getting. You say you have a compass which is three-dimensional. Now, again, folks, normally a compass just goes around. This one is capable of pointing up and pointing down at the same time. So, Micheal, what are you observing?
