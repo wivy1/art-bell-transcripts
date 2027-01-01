@@ -809,7 +809,13 @@ They're the rage. Now, fuel cells are nice because when you use a fuel cell in t
 And there's not even a water pollution coming out of it. All there is helium.
 
 [01:21:22] George Noory:  
-Well, let me ask you something on a set of scales. How would you categorize, in terms of as part of evolution, the use of fossil fuels? Would you say it's archaic? Would you say it's okay? You'd say that's archaic.
+Well, let me ask you something on a set of scales. How would you categorize, in terms of as part of evolution, the use of fossil fuels? Would you say it's archaic? Would you say it's mo-
+
+[01:21:34] Eugene Mallove:  
+Completely.
+
+[01:21:35] George Noory:  
+Okay. You'd say that's archaic.
 
 [01:21:36] Eugene Mallove:  
 It's completely archaic.

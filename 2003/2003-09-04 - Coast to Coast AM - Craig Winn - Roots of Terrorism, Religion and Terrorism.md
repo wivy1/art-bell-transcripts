@@ -1043,10 +1043,13 @@ Yeah.
 And stipulating that what you say is true, based on that, then what would you, as president, order to be done, either diplomatically or militarily? What would you order be done?
 
 [01:32:45] Craig Winn:  
-Yeah. Well, the first thing is to correctly identify the enemy. That is huge. The second thing that I would do is to recognize that the largest wealth transfer in the history of the world is going from the United States and other Western nations to the specific kingdoms that are manufacturing terrorists, we send a billion dollars and oil.
+Yeah. Well, the first thing is to correctly identify the enemy. That is huge. The second thing that I would do is to recognize that the largest wealth transfer in the history of the world is going from the United States and other Western nations to the specific kingdoms that are manufacturing terrorists. We send a billion dollars-
+
+[01:33:03] Art Bell:  
+In oil. I mean-
 
 [01:33:04] Craig Winn:  
-I mean, a billion dollars a day of black gold. That black gold is being spent to build mosques and schools and media outlets that literally teach what I have read. Because you can't teach a different form of Islam, because that's the only one that's in the Koran. That's the only one that's in the Hadith. That's what they're teaching. In fact, I'll read out of the Koran the definition of jihad, so that your audience is very clear.
+A billion dollars a day for black ooze. That black ooze is being spent to build mosques and schools and media outlets that literally teach what I have read. Because you can't teach a different form of Islam, because that's the only one that's in the Koran. That's the only one that's in the Hadith. That's what they're teaching. In fact, I'll read out of the Koran the definition of jihad, so that your audience is very clear.
 
 [01:33:28] Art Bell:  
 They hear the word jihad a lot.

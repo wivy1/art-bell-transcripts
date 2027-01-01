@@ -317,7 +317,13 @@ Well, I mean the figures are there. People debate five or more percent one way o
 All right. Let's talk about malpractice for a second. Let's say we want to get rid of the concept of malpractice. How do you get rid of then, or how do you address incompetence?
 
 [00:29:48] Patch Adams:  
-Well, you think slapping a lawsuit on somebody's going to get them to stop being incompetent? Well, it's such an absurdist thing. Most lawsuits have nothing to do with competence. It has to do with greed.
+Well, you think slapping a lawsuit on somebody's going to get them to stop being incompetent?
+
+[00:29:53] Art Bell:  
+Well, probably not.
+
+[00:29:53] Patch Adams:  
+I mean, it's such an absurdist thing. Most lawsuits have nothing to do with competence. It has to do with greed.
 
 [00:29:58] Art Bell:  
 No, but I mean, how do you root out truly incompetent doctors? What method do you use?

@@ -421,7 +421,7 @@ Well, listen, I've switched. I've switched to the new e-cigarette. Does that is 
 That's a thought.
 
 [00:49:57] Nicole Sebastian:  
-Well, it is a vapor.
+Well, it is a vapor. And smoke.
 
 [00:49:59] Art Bell:  
 That's all it is, though. It's just a vapor.

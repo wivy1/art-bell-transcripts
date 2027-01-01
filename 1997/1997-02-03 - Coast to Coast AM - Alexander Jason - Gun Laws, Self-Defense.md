@@ -1610,7 +1610,10 @@ Listen, this pelvic girdle is a nonsense thing. Some people are going around say
 Uh-huh.
 
 [01:56:12] Alexander Jason:  
-And the two shots may not be enough. I wouldn't. I just say you continue to shoot until the person is not doing. We teach them that, but initially the two-round tap, and then.
+And the two shots may not be enough. I wouldn't. I just say you continue to shoot until the person is not doing-
+
+[01:56:17] Caller 8:  
+We teach them that, but initially the two-round tap, and then-
 
 [01:56:21] Art Bell:  
 All right, so no hard and fast rule. Keep shooting until they're down. That-

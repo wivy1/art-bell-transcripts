@@ -1229,7 +1229,7 @@ It could be, or you can do a wavelength harmonic.
 That's correct.
 
 [01:32:21] Mark Macy:  
-About 20 feet vertical antenna. We're fine.
+About 20 feet vertical antenna, we found, works fine.
 
 [01:32:26] Art Bell:  
 You can, but I can tell you can increase the efficiency of that incredibly if you're out somewhere in the country where you can get a lot of wire up.
@@ -2563,8 +2563,11 @@ Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleag
 [03:30:08] Unknown Speaker 7 (recording):  
 Hello? Hello? Hello? Hello? Hello? Hello? I'm Mr. Chaplin. Tell me if you want to speak. Chaplin. Chaplin Scott. Hello? Chaplin. Yes, I can hear you. Okay. I'm Mr. Chaplin. I'm here with me. Hello, Mr. Chaplin. I'm here with me. Hello. Mr. Chaplin. Yes? We see...
 
-[03:30:32] Mark Macy:  
-He said something about St. Johanna Martin. St. Johanna Martin. St. Rookham. St. Johanna Martin. St. Rookham. And a bowler on his head. Um it was very difficult to understand what he was saying.
+[03:30:32] Unknown Speaker 8 (recording):  
+He said something about St. Johanna Martin. St. Johanna Martin. St. Rookham. St. Johanna Martin. St. Rookham. And a bowler on his head.
+
+[03:30:44] Mark Macy:  
+Um it was very difficult to understand what he was saying.
 
 [03:30:47] Art Bell:  
 That was weird.
@@ -3428,10 +3431,22 @@ But this has happened to everybody's crops.
 Oh, I know. No, I just thought maybe the wind was coming in from one particular direction.
 
 [04:20:53] Art Bell:  
-Ah, listen. There's always wind here. We've had several years of crops now in our garden, and there's always wind here. Wind is normal here. Yeah, but this drying effect that you're going through-never seen anything like it.
+Ah, listen. There's always wind here. We've had several years of crops now in our garden, and there's always wind here. Wind is normal here.
+
+[04:21:04] Caller 28 (Bob):  
+Yeah, but this drying effect that you're going through?
+
+[04:21:06] Art Bell:  
+Never seen anything like it.
 
 [04:21:08] Caller 28 (Bob):  
-I'm thinking if you could deflect the wind, and they were getting plenty of water. Ah, well, if you could deflect the wind, I was thinking it might not dry out so much.
+I'm thinking if you could deflect the wind-
+
+[04:21:09] Art Bell:  
+And they were getting plenty of water.
+
+[04:21:12] Caller 28 (Bob):  
+Ah, well, if you could deflect the wind, I was thinking it might not dry out so much.
 
 [04:21:15] Art Bell:  
 But what I'm trying to tell you is-

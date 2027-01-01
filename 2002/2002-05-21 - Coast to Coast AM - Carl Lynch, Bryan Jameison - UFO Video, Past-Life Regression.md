@@ -1358,13 +1358,13 @@ That was a very crucial question with me in the early days, so I spent a lot of 
 It's very crucial question for a lot of Americans that are tearing each other to pieces over the question of abortion right now. So yeah.
 
 [01:21:37] Bryan Jameison:  
-Well, what I found, okay, and that's based on my sampling. We're looking at a little over 10,000 people, and well over 25,000 regressions. And what I've done is ask them as they're making transition from body to body and jumping in new ones, at what point do you incarnate? And that goes with people incarnating in this life. At what point did you incarnate? And what I found is that I've never ever encountered anyone who incarnated prior to the end of the first trimester. So they wait until the first trimester is over before they incarnate at all. And then I've never had anybody that incarnated and then stayed incarnated throughout the entire pregnancy. They're in, they're out, they're you know going around playing with all their friends, whatever, dropping in for trial fittings. Contract doesn't seem to be really.
+Well, what I found, okay, and that's based on my sampling. We're looking at a little over 10,000 people, and well over 25,000 regressions. And what I've done is ask them as they're making transition from body to body and jumping in new ones, at what point do you incarnate? And that goes with people incarnating in this life. At what point did you incarnate? And what I found is that I've never ever encountered anyone who incarnated prior to the end of the first trimester. So they wait until the first trimester is over before they incarnate at all. And then I've never had anybody that incarnated and then stayed incarnated throughout the entire pregnancy. They're in, they're out, they're you know going around playing with all their friends, whatever, dropping in for trial fittings. Contract doesn't seem to be -
 
-[01:22:29] Art Bell:  
-In other words, the contract is not a valid operation until you get slapped on the rear end. Do you
+[01:22:28] Art Bell:  
+Really? In other words, the contract is not a valid operation until you get slapped on the rear end and you -
 
 [01:22:34] Bryan Jameison:  
-Take that first breath?
+You take that first breath.
 
 [01:22:38] Art Bell:  
 So incarnations begin to occur. You're saying, after the first trimester, and there can be some comings and goings during that time, and no sure bets until that moment.

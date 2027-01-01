@@ -2345,7 +2345,13 @@ That's not too big a reach, considering 50 people were just burned to death and 
 You talking about Nigeria? They killed over 150.
 
 [02:43:40] Art Bell:  
-Yeah, that's right, they did. And that's just over why my God might think this is all right, over a newspaper editorial. They're still dying over that, so that's not such a big reach, is it?
+Yeah, that's right, they did. And that's just over why my God might think this is all right, and they're still dying.
+
+[02:43:46] William McDonald:  
+Over a newspaper editorial.
+
+[02:43:48] Art Bell:  
+They're still dying over that, so that's not such a big reach, is it?
 
 [02:43:51] William McDonald:  
 It's a huge riot that the pageant's been taken away, and they're still rioting.

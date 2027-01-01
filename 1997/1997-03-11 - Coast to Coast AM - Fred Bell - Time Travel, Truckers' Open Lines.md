@@ -1060,7 +1060,7 @@ I didn't really know. I mean, I was young, and here I'm a young kid. I was a stu
 Wait a minute! Wait a minute! Your dad did that?
 
 [00:58:08] Fred Bell:  
-Yeah, yeah. Him and Stevie Woods and Bob McCulloch did that. Alan Bell is his name.
+Yeah, yeah. Him and C. V. Woods and Bob McCulloch did that. Alan Bell is his name.
 
 [00:58:13] Art Bell:  
 Why did he do that?
