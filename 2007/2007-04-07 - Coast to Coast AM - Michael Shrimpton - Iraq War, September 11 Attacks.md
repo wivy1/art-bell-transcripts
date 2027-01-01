@@ -410,7 +410,7 @@ Yeah. Exactly, yes.
 Sense.
 
 [01:17:21] Michael Shrimpton:  
-You've got huge problems with the intelligence community. If the administration had gone public with what it with what you guys knew about Iraq and 9/11, almost certainly the CIA would have been fighting a media war as they fought over the Valerie Plame case, briefing against the administration, making it almost impossible for the administration to get its case out. Practically, it would I think have been very, very difficult. Now I agree with you, Art. It had been me taking the decisions. I'd have said, guys, we go with the Iraq 9/11 link. We've got solid intelligence linking Iraq to 9/11. We've got solid intelligence linking Iraq to Al Qaeda. My advice would have been to declare war on Iraq, making the casus belli Iraq's involvement in 9/11
+You've got huge problems with the intelligence community. If the administration had gone public with what it with what you guys knew about Iraq and 9/11, almost certainly the CIA would have been fighting a media war as they fought over the Valerie Plame case, briefing against the administration, making it almost impossible for the administration to get its case out. Practically, it would I think have been very, very difficult. Now I agree with you, Art. Had it been me taking the decisions, I'd have said, guys, we go with the Iraq 9/11 link. We've got solid intelligence linking Iraq to 9/11. We've got solid intelligence linking Iraq to Al Qaeda. My advice would have been to declare war on Iraq, making the casus belli Iraq's involvement in 9/11
 
 [01:18:05] Art Bell:  
 Yes.
