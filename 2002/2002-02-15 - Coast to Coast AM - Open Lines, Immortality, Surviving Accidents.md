@@ -2071,7 +2071,7 @@ Yeah, my cap got stuck in there instead of slicing me up. I mean, it tore me up 
 Well, I guess you qualify.
 
 [01:54:28] Caller 23:  
-Well, yeah, I got about a half a dozen more. Isn't a Black Hawk crash?
+Well, yeah, I got about a half a dozen more. Was in a Black Hawk crash.
 
 [01:54:32] Art Bell:  
 A helicopter, a Black Hawk helicopter?

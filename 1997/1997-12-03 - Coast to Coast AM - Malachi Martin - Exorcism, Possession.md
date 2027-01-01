@@ -2620,7 +2620,7 @@ Oh yes, but this is. You have no idea how common this is.
 Well, that's what that was where I was going. In America, in Canada, in the Americas, even worldwide, Father, how much of that is really going on?
 
 [01:59:02] Malachi Martin:  
-I'll put it like this: It's going on. I don't know one country in which it is not going on. I don't know one because there's a very private Vatican report about this, which we divulge, but it has gives the indications that this there isn't one country in which this doesn't take place.
+I'll put it like this: It's going on. I don't know one country in which it is not going on. I don't know one because there's a very private Vatican report about this, which we don't divulge, but it has gives the indications that this there isn't one country in which this doesn't take place.
 
 [01:59:26] Art Bell:  
 Is there arguably more of it going on, or
