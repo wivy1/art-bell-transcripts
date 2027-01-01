@@ -709,7 +709,7 @@ It's a pleasure to have you. I, it's subject I really want to talk about. Before
 No, I was not.
 
 [00:41:33] Art Bell:  
-No, you weren't. All right. Well, what he said was he watched something apparently on your website, and he said, "Oh, it's going to be a fraud. It's going to be a big joke." Halfway through his video, it turns into something like the Blair Witch Project or something with people chasing through the jungle. And I haven't seen it, Todd. I couldn't get in. Your website was very busy, so I have no idea what he was talking about. Do you?
+No, you weren't. All right. Well, what he said was he watched something apparently on your website, and he said, "Oh, it's going to be a fraud. It's going to be a big joke. Halfway through his video, it turns into something like the Blair Witch Project or something with people chasing through the jungle." And I haven't seen it, Todd. I couldn't get in. Your website was very busy, so I have no idea what he was talking about. Do you?
 
 [00:41:59] Todd Standing:  
 No, perhaps if he came to the premiere that actually had the film in Edmonton. But if you saw something on my website, I don't really know the video two that's on my website is just simply it's entirely a Bigfoot video. It's a Bigfoot stands up and sits down is the video that's there to the public.
