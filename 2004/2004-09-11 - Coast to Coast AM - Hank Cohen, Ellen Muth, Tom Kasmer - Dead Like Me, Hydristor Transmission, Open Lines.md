@@ -1391,7 +1391,7 @@ Yeah.
 It's not every day men in black dig something up near you and take it away. Oh my God.
 
 [01:20:49] Caller 4 (Nancy):  
-No, no, it's not. And then the other instance was back probably in '75, I want to say, that there was a prototype system located in Burlington, Massachusetts.
+No, no, it's not. And then the other instance was back probably in '75, I want to say, that there was a prototype system located in Berlin, Massachusetts.
 
 [01:21:04] Art Bell:  
 Yes.

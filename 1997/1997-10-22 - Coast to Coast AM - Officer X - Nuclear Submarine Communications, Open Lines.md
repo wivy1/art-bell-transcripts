@@ -1644,7 +1644,7 @@ Well, you know, it's written that in them days which we're in now, it says that 
 Well, there's always going to be some sort of medium of exchange, whether it's food, or precious metals, or diamonds, and those methods of exchange are going to be around a lot longer than the paper dollar.
 
 [02:06:27] Caller 10:  
-Well, what if that cashless society comes to existence, like they're talking about? I mean, would you rather have something like you're talking about them radios and all that kind of things to put in back?
+Well, what if that cashless society comes to existence, like they're talking about? I mean, would you rather have something like you're talking about them radios and all that kind of food for putting back?
 
 [02:06:36] Art Bell:  
 Well, of course, but if a cashless society is coming about, then it's not going to make any difference whether you're talking about paper money or plastic money. But if you got something buried that's in your hand, it should be food. Did you hear what I said a little while ago about gold? When I did the ad, I said, "Look, a twenty-dollar gold piece in what, 1907, would buy you a good suit of clothes, you know, a fine suit of clothes for a man." Today, it will buy you the same thing.

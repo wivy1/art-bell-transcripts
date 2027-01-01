@@ -154,19 +154,34 @@ Yes, I'm very familiar with those, Jon.
 Okay. Yeah, they had just been discovered and they were still being sort of scrutinized and debated when the Apollo missions were launched. And so, you know, you could argue that it's irresponsible of NASA that they didn't include any sort of radiation shielding because Van Allen did warn them about the radiation.
 
 [00:14:31] Art Bell:  
-Okay, we're off on Apollo missions. Yeah, we're off on a tangent here a little bit.
+Okay, we're off on a-
+
+[00:14:31] Jon the Morgile:  
+However, the Apollo missions-
+
+[00:14:33] Art Bell:  
+Yeah, we're off on a tangent here a little bit.
 
 [00:14:35] Josh Grindlay:  
 We are. Yeah, but I think Jon is denying the physical evidence. Yeah, that's the trouble with his theory. It doesn't conform to fact.
 
-[00:14:43] Art Bell:  
+[00:14:43] Jon the Morgile:  
 No.
 
 [00:14:44] Josh Grindlay:  
-In other words, NASA. Then it becomes all you know gimmickry and fakery. And so there was no Apollo. It was all you know done in a movie lot. That Jon, that that scam has been proposed long ago, but it's a very rare group of people that still subscribe to it. I'm surprised that you do.
+So when facts don't fit,
+
+[00:14:44] Art Bell:  
+In other words-
+
+[00:14:45] Jon the Morgile:  
+NASA-
+
+[00:14:46] Josh Grindlay:  
+then it becomes all you know gimmickry and fakery. And so there was no Apollo. It was all you know done in a movie lot. That Jon, that that scam has been proposed long ago, but it's a very rare group of people that still subscribe to it. I'm surprised that you do.
 
 [00:15:03] Jon the Morgile:  
-NASA is a pack of liars that was founded by Freemasons.
+NASA is a pack of liars that was founded by Freemasons and Nazis.
 
 [00:15:08] Art Bell:  
 Oh, Freemasons!

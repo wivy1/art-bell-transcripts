@@ -1451,7 +1451,7 @@ Well, I mean, I think
 You did it, Bryce.
 
 [01:27:05] Bryce Zabel:  
-No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I saw that special and I never quite understood exactly why these effects people were saying, "Boy, that's just so good." I don't know how we would do it. I see things routinely that are more convincing.
+No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I saw that special and I never quite understood exactly why these effects people were saying, "Boy, that's just so good. I don't know how we would do it." I see things routinely that are more convincing.
 
 [01:27:40] Art Bell:  
 All right, first-time caller line. You're on the air with Bryce Zabel. Hi,
@@ -3608,13 +3608,7 @@ You lived on the other side of this planet, haven't you?
 I have, yes. Yeah,
 
 [02:51:46] Caller 39:  
-Did you ever see the green flash?
-
-[02:51:49] Art Bell:  
-You know what it is.
-
-[02:51:50] Caller 39:  
-At sundown.
+Did you ever see the green flash? Do you know what it is? At sundown.
 
 [02:51:51] Art Bell:  
 Yes, yes, yes. I do know what it is, and no, I have never seen it.

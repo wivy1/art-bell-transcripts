@@ -1342,7 +1342,7 @@ Right, but you've never darted one of these animals. I have darted animals, and 
 That is absolutely correct, and that's what a zoologist and veterinarians have been telling me. And that's another reason why you know when you tranquilize one of these animals without knowing about their metabolism, you-I mean-you probably would kill them. It's most likely because we just know nothing about the species. So you're absolutely right, and I am strongly against capturing them or tranquilizing them in any way. But your question-you were getting onto something really good there. And oh, if we could just backpedal for a second, you.
 
 [01:48:21] Caller 14 (Steve):  
-The fact that they can avoid.
+The fact that they can avoid detection.
 
 [01:48:22] Todd Standing:  
 No, no. Why? Why do I believe that a species that has survived for this long needs protection? Because I believe they need our help to survive. I believe that their habitat is virtually gone. I, you know what? And I also believe more truth about what's going on. I also believe that there's a strong possibility that the discovery has been made, and that the animals have a specialized sensory perception, and they'll be eradicated to ensure that that sensory perception remains in the hands of the people that have just made this discovery. So

@@ -418,7 +418,7 @@ Hi. Wow, I thought you were gone.
 No, I'm still here, and you're here just for a few seconds. We're at the top of the hour. What's up?
 
 [00:38:46] Caller 12:  
-Okay, real quickly, I found out that the U.S. government, in order to cover up the UFO phenomenon, they have a project where they actually, if there's a UFO video or photograph that too many people see, they'll actually get hired as a contractor to duplicate that exact same UFO manufacturer put it on the news and say it was them. They did it with the aluminum saucers with the Avrocar, which that project was never designed to fly. It was a media thing where they actually wanted it to hover, put it on TV, and say, "Hey, that's us with the saucers."
+Okay, real quickly, I found out that the U.S. government, in order to cover up the UFO phenomenon, they have a project where they actually, if there's a UFO video or photograph that too many people see, they'll actually get hired as a contract to duplicate that exact same UFO, manufacture it, put it on the news and say it was them. They did it with the aluminum saucers with the Avrocar, which that project was never designed to fly. It was a media thing where they actually wanted it to hover, put it on TV, and say, "Hey, that's us with the saucers."
 
 [00:39:13] Art Bell:  
 All right. If you've really got evidence of that, buddy, send it to me. I'm Art Bell at `aol.com` or Art Bell at `mindspring.com`. That's A-R-T-B-E-L-L at `aol.com` or better yet at `mindspring.com`. It's a larger mailbox. I get thousands of emails. All right. Coming up in a moment, Dr. Laurie Nadel, an expert on all kinds of PSI type things. I'm Art Bell.

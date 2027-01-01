@@ -1612,10 +1612,10 @@ But I was listening to your first two guests earlier, and I think the one thing 
 Oh, indeed not.
 
 [01:53:03] Caller 17 (Mark):  
-I came of age in the 1970s, so I remember that it was going on back then. I remember the Intifada. You know, these things were happening back then.
+I came of age in the 1970s, so I remember Arafat. It was going on back then. I remember the Entebbe raid. You know, these things were happening back then.
 
 [01:53:15] Art Bell:  
-Yes, sir. But what really lit the fuse on this was what happened in Iraq. What we did in Iraq. CNN is actually running a pretty good show right now called "Long Road to Hell," and it's about Iraq and what we did in Iraq.
+Yes, sir. But what really lit the fuse on this was what happened in Iraq. What we did in Iraq. CNN is actually running a pretty good show right now called "The Road to Hell," and it's about Iraq and what we did in Iraq.
 
 [01:53:32] Caller 17 (Mark):  
 Right, but we went into Iraq to a degree to clean up our own mess. Look at what Iraq was doing. You know, are you familiar with this with Project Babylon that was going on over there, where they were building an artillery piece capable of shelling Tel Aviv from Baghdad? And what went on with?

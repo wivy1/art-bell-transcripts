@@ -1609,6 +1609,12 @@ Ken, and your prediction, Ken?
 My prediction is that, and I'm a conservative Republican in the most Republican state. It's not wishful thinking. I just have this gnawing feeling that George Bush is going to resign under a cloud, facing impeachment.
 
 [01:12:34] Art Bell:  
+That sounds like -
+
+[01:12:35] Caller 29 (Ken):  
+In 2006.
+
+[01:12:36] Art Bell:  
 That sounds like wishful thinking.
 
 [01:12:38] Caller 29 (Ken):  
@@ -2806,7 +2812,7 @@ One of the British tabloids is going to do genetic testing on Prince Harry and p
 Oh no.
 
 [01:57:26] Caller 50 (Raul):  
-And it's going to cause great consternation in Great Britain because, as you know, they believe in a royal bloodline. That's how they -
+And it's going to cause great consternation in Great Britain because, as you know, they believe in a royal bloodline. That's how they ascend to the throne.
 
 [01:57:33] Art Bell:  
 Oh, it would be absolutely devastating.

@@ -1754,10 +1754,10 @@ He wasn't doing it with the sanction of the Congress and the judiciary.
 Well, I don't think. Wait, no. Wait a minute. Now, I don't think the Bush administration is spying on the Democrats with anybody's permission.
 
 [02:32:21] Roger Tolces:  
-Well, the point is, is they've got databases. That's what you were saying.
+Well, the point is they've got databases on everybody.
 
-[02:32:24] Art Bell:  
-Yeah. Okay. Well, let's see. Let's go to east of the Rockies and east of the Rockies. You're on the air.
+[02:32:23] Art Bell:  
+That's what you were saying. Yeah. Okay. Well, let's see. Let's go to east of the Rockies and east of the Rockies. You're on the air.
 
 [02:32:33] Caller 23 (Chris):  
 How are you doing this morning?

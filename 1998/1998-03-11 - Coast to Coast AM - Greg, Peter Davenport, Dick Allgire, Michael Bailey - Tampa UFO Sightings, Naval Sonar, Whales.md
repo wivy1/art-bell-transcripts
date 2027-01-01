@@ -329,7 +329,7 @@ Perhaps.
 Perhaps. All right, now, so it's flares to ICBMs. Now I had a submariner on here, a sonar fellow, who was on a nuclear fast attack sub. He said not a boomer, but he said they would not fire ICBMs from the east to the west over a continental landmass. That is not something you would do.
 
 [00:32:16] Peter Davenport:  
-Yeah, and the direction that these objects were going-if they were ICBMs-the direction that they were going is still unclear to me. For the following reason: yesterday afternoon, a newspaper in Bermuda, halfway across the Atlantic, almost published an article that they had been informed by some source that the U.S. Navy had had a double test firing-two rockets at the same time-of D-5 Trident missiles. These are the heavy missiles that are carried on boomers.
+Yeah, and the direction that these objects were going-if they were ICBMs-the direction that they were going is still unclear to me. For the following reason: yesterday afternoon, a newspaper in Bermuda, halfway across the Atlantic almost, published an article that they had been informed by some source that the U.S. Navy had had a double test firing-two rockets at the same time-of D-5 Trident missiles. These are the heavy missiles that are carried on boomers.
 
 [00:32:52] Art Bell:  
 Right.
@@ -629,7 +629,7 @@ Well, now I don't know what he's going to say, and I can't speak for him. But I'
 Yeah, one thing we know. I have read. I'm not a specialist in the field, but I've done a great deal of reading in it. We know that low-frequency sound can have some very unexpected and bizarre effects on the human organism.
 
 [00:54:59] Art Bell:  
-It's the worry of heart.
+It's the worry of HAARP.
 
 [00:55:02] Peter Davenport:  
 Yes, and there's no reason to believe. I agree with you entirely that if it has a biological effect on an animal our size, would not be a surprise if it would affect cetaceans in a similar fashion. I think it's a reasonable suspicion. Certainly, we should prove that it's not the case before we go booming the oceans.
@@ -1250,7 +1250,7 @@ I spoke last month on the program about the HAARP project up in Alaska.
 Yes, sir. You aware of that, Michael?
 
 [01:48:56] Michael Bailey:  
-Yes, we've been watching HAARP quite with quite a great amount of interest. It's my understanding, and I'm not by far an expert on HAARP. I've just seen some of the information. Because, and if you are an expert, I have a question. It's my understanding this is a an array, some sort of a array of transmitters up in the Arctic that's designed to blast holes into the ozone layer and perhaps even send fields of electricity arcing across the ionosphere. That's my impression of what this thing is. I'm not exactly sure. Some people say it is experiments upon how to change the weather patterns.
+Yes, we've been watching HAARP quite with quite a great amount of interest. It's my understanding, and I'm not by far an expert on HAARP. I've just seen some of the information. Because, and if you are an expert, I have a question. It's my understanding this is a an array, some sort of a array of transmitters up in the Arctic that's designed to blast holes into the ozone layer and perhaps even send fields of electricity arcing across the ionosphere. That's my impression of what this thing is. I'm not exactly sure. Some people say it is experiments upon how to change the weather patterns. I'm not sure.
 
 [01:49:32] Art Bell:  
 Well, some of it is communications, Michael. That they say they're testing for, and get this, the other mission of HAARP is to map underground bunkers and tunnels. So imagine the amount of energy they must have to reflect if they're going to reflect it to go underground and find bunkers and tunnels.

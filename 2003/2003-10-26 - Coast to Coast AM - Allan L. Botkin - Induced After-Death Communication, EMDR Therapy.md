@@ -569,13 +569,13 @@ I'm in Miamisburg, Ohio.
 Miamisburg, Ohio. All right. We've only got a moment here because we're coming to the top of the hour. So what's up?
 
 [00:41:16] Caller 8 (Faith):  
-Well, I just wondered if Moody wasn't right. I mean, about the terrorist.
+Well, I just wondered if Moody wasn't right. I mean, about the terrorist theory he has.
 
-[00:41:20] Art Bell:  
-Well, I don't know. Now be careful. Moody didn't say terrorist.
+[00:41:23] Art Bell:  
+Well, I don't know. Now be careful. Moody didn't say terrorist. I said that.
 
 [00:41:26] Caller 8 (Faith):  
-Okay. Well, you alluded to it.
+Okay. Well, you did. You alluded to it.
 
 [00:41:28] Art Bell:  
 I did. Yes, I did. What I actually said was that there are friends of mine who are beginning to say things like that. Whether there could be terrorist actions involved in something like this-that's not to say it's proven. Just that people are saying.
@@ -1067,7 +1067,7 @@ What's so therapeutic about the induced ADC is that those that positive experien
 Yes,
 
 [01:21:05] Allan L. Botkin:  
-Dad, you know I can't, you know, he said, you know, before it used to come to me every night and now it's like I have a hard time even you know bringing up that negative image.
+Dead, you know I can't, you know, he said, you know, before it used to come to me every night and now it's like I have a hard time even you know bringing up that negative image.
 
 [01:21:14] Art Bell:  
 It must change everything. I mean, if you honestly believe you just had an experience meeting with, interacting with a person who is dead, it would change your view not just about the incident, I would think, but about every aspect of life. I'm to understand that this life is not over when it's over. That there really is more.

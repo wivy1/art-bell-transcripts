@@ -805,7 +805,7 @@ He did post the document. They had to post it, which was calling for private com
 That would indeed. I was about to say, gee, you're not going to get a lot of sympathy on the IRS crashing. You're probably going to get a lot of guffawing out there. But I forgot about the people get refunds.
 
 [01:18:40] Gary North:  
-Yeah, it is because they overcharge you deliberately. They get your money interest free during the year, and it forces you to file. So they always, if you go by what you're supposed to report, you're overpaying the IRS, and they know that. Now, oh, music coming up. But the reality is, at this point, we may be seeing the breakdown of the tax collection system, and that means, how do you make the payments to the public? Millions of people who are completely dependent upon the public checks that the IRS goes down. How do you continue to send out the checks?
+Yeah, it is because they overcharge you deliberately. They get your money interest free during the year, and it forces you to file. So they always, if you go by what you're supposed to report, you're overpaying the IRS, and they know that. Now, oh, music coming up. But the reality is, at this point, we may be seeing the breakdown of the tax collection system, and that means, how do you make the payments to the public? Millions of people who are completely dependent upon the public checks. If the IRS goes down, how do you continue to send out the checks?
 
 [01:19:13] Art Bell:  
 All right, hold it right there. We'll be right back.

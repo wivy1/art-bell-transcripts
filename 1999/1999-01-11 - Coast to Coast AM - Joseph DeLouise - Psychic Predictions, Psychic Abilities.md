@@ -1217,7 +1217,7 @@ Three weeks later, when he asked me when is it going to happen, I says, "God, th
 Sure,
 
 [01:20:18] Joseph DeLouise:  
-I appeared all over the country. I had people flying in from Turkey to get a reading. I had three, what do we call it? Newspaper people coming from Turkey and starting.
+I appeared all over the country. I had people flying in from Turkey to get a reading. I had three, what do we call it? Newspaper people come in from Turkey and start asking questions.
 
 [01:20:30] Art Bell:  
 Is that what brought all the really heavy-duty interests of Johnny Carson's and Susskind's and Griffins and all that?
@@ -1732,7 +1732,7 @@ What would you say to people who want to do what you do? How would you advise th
 What I would advise them is that first thing they got to do what they do the best that they can do. This is what I can do. Never had a formal education. Academically, I don't know what I'm talking about, except that I've done these things. Spent a little time in the Navy, and of course, I attended a lot of seances, a lot of study groups. Became hypnotherapists about 25 years ago, using hypnosis to put me in that altered state of consciousness. And I tell people learn a little more about their minds, how it works, and get rid of the stress, and learn how to relax and meditate, and ask themselves to get answers from either a dead relative, a spirit, a guardian angel. And I swear, if you ask, you will receive, because you know the kingdom is from within.
 
 [01:53:54] Art Bell:  
-All right, then here's a pretty interesting specific question for you, Joseph. If you were to a specific incident occurring, oh, I don't know, somebody getting hit by an 18-wheeler doing 80 miles an hour and flattened like a pancake, and you were able to identify when, about when, and who it was. Look, the bottom line of my question is, can events be changed?
+All right, then here's a pretty interesting specific question for you, Joseph. If you were to see a specific incidence occurring, oh, I don't know, somebody getting hit by an 18-wheeler doing 80 miles an hour and flattened like a pancake, and you were able to identify when, about when, and who it was. Look, the bottom line of my question is, can events be changed?
 
 [01:54:22] Joseph DeLouise:  
 No. If events are changed, then everything I predict would never materialize. In other words, if I say like.

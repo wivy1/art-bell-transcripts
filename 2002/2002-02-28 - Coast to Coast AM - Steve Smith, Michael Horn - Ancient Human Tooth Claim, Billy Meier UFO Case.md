@@ -414,7 +414,13 @@ Yeah, I.
 You mean clinical?
 
 [00:33:56] Caller 1 (Sage):  
-Clinical death, like Leonardo going down, DiCaprio Titanic. When I came out, my spirit just kind of resurrected my body. But when I came out, I was already sick and I was dying of lymphatic cancer. And my spirit told me I had to fast and pray, which I did. I'm trying to make this quick for. Obviously. 33 days. I actually locked myself in a room for 30 days of that, and unfolded about 20 pounds of cancer into nothingness.
+Clinical death, like Leonardo going down, DiCaprio Titanic. When I came out, my spirit just kind of resurrected my body. But when I came out, I was already sick and I was dying of lymphatic cancer. And my spirit told me I had to fast and pray, which I did- I'm trying to make this quick- for-
+
+[00:34:19] Art Bell:  
+Obviously.
+
+[00:34:19] Caller 1 (Sage):  
+43 days. I actually locked myself in a room for 30 days of that, and unfolded about 20 pounds of cancer into nothingness.
 
 [00:34:28] Art Bell:  
 Oh my God. Can you document this?

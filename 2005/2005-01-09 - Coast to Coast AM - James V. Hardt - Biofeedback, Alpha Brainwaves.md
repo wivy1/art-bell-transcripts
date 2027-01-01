@@ -1991,7 +1991,7 @@ Really.
 Yeah.
 
 [01:42:31] Art Bell:  
-Remember, stay good and close to the phone for me. You think that that, for example, some of the experiences like out of body and seeing these. I don't know what we call them. We don't know. Angels.
+Remember, stay good and close to the phone for me. You think that that, for example, some of the experiences like out of body and seeing these. I don't know what we call them. We don't know. Angels, entities.
 
 [01:42:46] James V. Hardt:  
 Well, we know what the brainwave patterns of halos are.

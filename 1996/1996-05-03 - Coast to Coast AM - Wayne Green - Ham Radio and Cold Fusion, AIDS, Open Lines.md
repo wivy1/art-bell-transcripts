@@ -3679,12 +3679,12 @@ You bet, I've got a list available.
 Well, let me ask this: How much money would I need to send to cover it all?
 
 [02:29:23] Wayne Green:  
-Well, the list is free, and then from then on, you can pick and choose my World Two World War Two submarine adventures, my travels telling people how they can travel inexpensively all over the world. I have a book out on how to repair all of the major problems of the U.S. government, and oh gosh, I've got a list of books that you're crazy if you haven't read.
+Well, the list is free, and then from then on, you can pick and choose my World Two World War Two submarine adventures, my travels telling people how they can travel inexpensively all over the world. I have a book out on how to repair all of the major problems of the U.S. government, and oh gosh, I've got a list of books that you're crazy if you haven't read. I got a booklet out on AIDS and so forth.
 
 [02:29:48] Caller 18:  
-What's the name of the book that debunks the moon?
+What's the name of the book that debunks the moon mission?
 
-[02:29:50] Wayne Green:  
+[02:29:54] Wayne Green:  
 Oh, that's called NASA Mooned America. How appropriate! right? And the author is being very secretive. His name is Rene, and I have kind of an exclusive arrangement to sell these books for him.
 
 [02:30:11] Caller 18:  

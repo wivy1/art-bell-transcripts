@@ -155,7 +155,7 @@ That's right, but the scientific aspects is it kills microbes and stuff. But wha
 In California?
 
 [00:32:57] Caller 3:  
-That's right, and I'm going around the video camera and I'm going around taking pictures on rooftops and in streets. Birds are sick and cars are hitting them. It's horrible. It's not like they're all over the place, but I drive around quite often. I've seen a lot of dead.
+That's right, and I'm going around the video camera and I'm going around taking pictures on rooftops and in streets. Birds are sick and cars are hitting them. It's horrible. It's not like they're all over the place, but I drive around quite often. I've seen a lot of dead birds.
 
 [00:33:10] Art Bell:  
 And where exactly are you in California again?

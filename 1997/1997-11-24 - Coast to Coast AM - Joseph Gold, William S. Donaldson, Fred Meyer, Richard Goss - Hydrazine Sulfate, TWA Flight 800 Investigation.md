@@ -498,10 +498,10 @@ All right, Major, I think that we've got as much from you as we can have. Except
 Look, I just look back on 25 years' experience in the air, and that's I can say that you know just give it the duck test. My old buddy John Sununu. If it looks like a duck, it flies like a duck. It's probably a duck, and what I saw looked to me, for all the world, like an ordnance explosion. I don't know what else looks like that, and I might also comment that about a second and a half to two seconds after that ordnance explosion, there was a second high velocity explosion of brilliant white light, like nothing I had recall having seen before or since. And then, about two seconds or three seconds after that, there came the petrochemical explosion, which was the fuel burning,
 
 [01:05:43] Art Bell:  
-And that would have been a probably bright orange,
+And that would have been a probably bright orange type-
 
 [01:05:47] Fred Meyer:  
-Bright orange, mottled color, of black, a lot of mottled color, and grew to this huge fireball. But the point being, there were two high-velocity explosions before the fuel explosion.
+Red-orange, mottled color, a lot of black, a lot of mottled color, and grew to this huge fireball. But the point being, there were two high-velocity explosions before the fuel explosion.
 
 [01:06:01] Art Bell:  
 Very clear, Major. I want to thank you, Bill. Do you have anything else that we've missed that we should ask?
@@ -1012,7 +1012,7 @@ Right.
 Did Pierre Salinger have it wrong?
 
 [01:53:48] William S. Donaldson:  
-The short answer is yes, because what he did was he jumped to the conclusion that if it was a missile that shot it down, it had to have been a friendly fire incident. And the problem with that, and the problem with the book that was published along the same lines, stating the same thing, is that once the main media jumped on that and started trying to fact-check it, and there are no facts that support any military activity of any significance that you know that you could put your finger on. Now there were some submarines that were operating within that area, that but basically our submarines don't have those kind of weapons on board. And I mean I know from my own experience. I mean, I never seriously considered this once I talked to the chief of staff down at AIRLANT in Norfolk. I mean, I know the guy socially, and he said, "Hey, we had a cruiser about 130 miles out. They were coming home, and they were out of range. We just didn't have any assets in the area. It was a P-3 airborne in the area that shows up on the radar tapes and so on. But what I'm trying to say is, I mean, remember, I'm a naval officer. I mean, I'm in retirement as a regular officer. I could be recalled tomorrow if the commander in chief said he wanted to do that.
+The short answer is yes, because what he did was he jumped to the conclusion that if it was a missile that shot it down, it had to have been a friendly fire incident. And the problem with that, and the problem with the book that was published along the same lines, stating the same thing, is that once the main media jumped on that and started trying to fact-check it, and there are no facts that support any military activity of any significance that you know that you could put your finger on. Now there were some submarines that were operating within that area, that but basically our submarines don't have those kind of weapons on board. And I mean I know from my own experience. I mean, I never seriously considered this once I talked to the chief of staff down at AIRLANT in Norfolk. I mean, I know the guy socially, and he said, "Hey, we had a cruiser about 130 miles out. They were coming home, and they were out of range. We just didn't have any assets in the area." There was a P-3 airborne in the area that shows up on the radar tapes and so on. But what I'm trying to say is, I mean, remember, I'm a naval officer. I mean, I'm in retirement as a regular officer. I could be recalled tomorrow if the commander in chief said he wanted to do that.
 
 [01:55:14] Art Bell:  
 And after this show, you may be.

@@ -1347,7 +1347,7 @@ Well, there were, and they
 Leaving fuel burning. There's no fuel burns on that lawn except for about the first 25 feet from the building.
 
 [02:29:08] Ben Chertoff:  
-Right. Well, you have to realize that this stuff is moving at 580 miles an hour.
+Right. Well, you have to realize that this stuff is moving at 580 miles an hour, or 500 miles an hour.
 
 [02:29:12] Caller 7:  
 Yeah, but it's compressing against the wall of the building,

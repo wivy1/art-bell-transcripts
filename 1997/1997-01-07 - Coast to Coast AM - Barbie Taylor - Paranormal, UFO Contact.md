@@ -3065,7 +3065,7 @@ Yeah, and he called what you call out-of-body experience. He called astral trave
 Right.
 
 [03:00:00] Caller 41 (Bob):  
-And he says, well, he explained it when you leave your- when your astral body leaves your physical body, it's attached by like a invisible cord.
+And he says, well, he explained it when you leave your- when your astral body leaves your physical body, it's attached by like a invisible umbilical cord.
 
 [03:00:11] Art Bell:  
 Yes.

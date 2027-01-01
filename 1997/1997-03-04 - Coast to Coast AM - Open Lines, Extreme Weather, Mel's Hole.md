@@ -3492,7 +3492,7 @@ Yeah, out here in Calgary, we're affiliated with CHED up in Edmonton there.
 And they call it QR77.
 
 [02:20:50] Caller 46 (Tim):  
-Yeah.
+Yeah. CHQR.
 
 [02:20:50] Art Bell:  
 Which means which oh I see which means it's 770 on the dial, right?
@@ -3635,7 +3635,13 @@ Absolutely, but I think what would happen is, as soon as they clone a person and
 Well, that that is when we would begin to establish legal precedents, one way or the other, because that kind of thing would go straight up to the Supreme Court, and the question, of course, would be, is a clone a human being?
 
 [02:25:39] Caller 48:  
-Right. Well, I'm a twin, an identical twin, so I sort of feel like a clone because I'm Baby B. Well, you are a clone. You are a clone. Yeah, that's true. So I don't think I want to give up any parts of me for anyone else unless I choose to do so.
+Right. Well, I'm a twin, an identical twin, so I sort of feel like a clone because I'm Baby B.
+
+[02:25:45] Art Bell:  
+Well, you are a clone. You are a clone.
+
+[02:25:47] Caller 48:  
+Yeah, that's true. So I don't think I want to give up any parts of me for anyone else unless I choose to do so.
 
 [02:25:53] Art Bell:  
 You are an identical twin.
@@ -4022,7 +4028,7 @@ I guess that's what her topic was this time. But my real topic I wanted to talk 
 Yes.
 
 [02:38:04] Caller 54:  
-And I've only heard the show a few times mentioning it, and I'm not really familiar with it. And I just got the was it March issue of the New American, and they talk about an Archbishop Molengo, who is an exorcist in the Vatican, and how they will not let him practice in the church.
+And I've only heard the show a few times mentioning it, and I'm not really familiar with it. And I just got the was it March issue of the New American, and they talk about an Archbishop Milingo, who is an exorcist in the Vatican, and how they will not let him practice in the church.
 
 [02:38:25] Art Bell:  
 Why not?
@@ -4091,7 +4097,25 @@ So you're a god.
 I'm a son of God.
 
 [02:40:08] Art Bell:  
-You're this. You're the son of God. A son of God. A son of God. A god or the god. I think we all are. So God is within it all, and so your godliness is in that sense.
+You're the son of God.
+
+[02:40:11] Caller 55 (Whispers with Wind):  
+A son of God.
+
+[02:40:12] Art Bell:  
+A son of God. A god or the god?
+
+[02:40:15] Caller 55 (Whispers with Wind):  
+I think we all are.
+
+[02:40:17] Art Bell:  
+So God is within it all, and so your-
+
+[02:40:21] Caller 55 (Whispers with Wind):  
+We're all in God.
+
+[02:40:21] Art Bell:  
+Your godliness is in that sense.
 
 [02:40:24] Caller 55 (Whispers with Wind):  
 Sure.
@@ -5420,7 +5444,13 @@ That's interesting. Now, do you? Is there a way that you can scan these into a c
 I am very computer-oriented, and I don't have a scanner. I was hoping to maybe send them to you with a return address stamped envelope and everything to make sure that the postage was paid for coming back.
 
 [03:15:33] Art Bell:  
-The problem with that is that if something gets lost, I feel absolutely horrible about it, and I get so much mail that it can happen. So I'm with certified Larry, even with certified, you would think that would be all right. But you know, it's. I would hope it would be all right, and I could scan them. I certainly have that ability.
+The problem with that is that if something gets lost, I feel absolutely horrible about it, and I get so much mail that it can happen. So I'm very leery.
+
+[03:15:45] Caller 70 (Pat):  
+Even with certified mail? Even with certified?
+
+[03:15:48] Art Bell:  
+You would think that would be all right. But you know, it's. I would hope it would be all right, and I could scan them. I certainly have that ability.
 
 [03:15:56] Caller 70 (Pat):  
 Right, right, right. Yeah, if I had a friend that could do that, I would. I would search it out here, but unfortunately, I'm. I could go to the electronics store and buy one and take it back the next day. But my integrity is a little bit too hard for that.

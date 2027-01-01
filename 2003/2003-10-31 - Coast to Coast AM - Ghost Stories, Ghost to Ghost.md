@@ -877,10 +877,10 @@ Cindy. And I live in Dallas, Texas.
 Dallas. Oak Cliff. Okay.
 
 [00:44:12] Caller 6 (Cindy):  
-Well, I had emailed my story into you, and it's not that it's so scary, but I think it's a message from beyond.
+Well, I had emailed my story into you, and it's not that it's so scary, but I think it's a message from beyond, definitely.
 
-[00:44:19] Art Bell:  
-Definitely, that'll do.
+[00:44:20] Art Bell:  
+That'll do.
 
 [00:44:20] Caller 6 (Cindy):  
 Okay. Well, about 12 years ago, my father passed away unexpectedly. He had a heart attack, and so he wasn't able to say goodbye to my sister and myself. But what was interesting is that for 35 years he had worked for Oscar Mayer Company, and most of us know that's the manufacturing plant where they make the different lunch meats, hot dogs, etc.
@@ -2313,8 +2313,8 @@ I actually called a few minutes ago. I apologize about that mishap right there. 
 [02:01:47] Art Bell:  
 No, no, no, no, no. No. The reason that I didn't allow you on the air is because you used language that was inappropriate on the air.
 
-[02:01:55] Caller 18 (Brian):  
-I did.
+[02:01:53] Caller 18 (Brian):  
+I understand that.
 
 [02:01:56] Art Bell:  
 So one more chance. You do it again. You're out of here forever. Eternity. All right.

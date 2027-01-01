@@ -757,7 +757,7 @@ Yeah, obsessed in that good sense. Yeah, not even the Calvin Klein kind. Obsessi
 Yes, I could use a joke, huh?
 
 [00:45:16] Malachi Martin:  
-Yes. But I know it's a question of destiny. They factor your destiny before you were born, before you were conceived, before your parents were married, was such that you would achieve this eminence, and apparently it fits into God's plan.
+Yes. But I know it's a question of destiny. De facto, your destiny before you were born, before you were conceived, before your parents were married, was such that you would achieve this eminence, and apparently it fits into God's plan.
 
 [00:45:34] Art Bell:  
 Oh, I hope so.
@@ -1126,7 +1126,7 @@ Except the parishioner,
 Yes,
 
 [01:08:47] Malachi Martin:  
-And he's really faithful to it. And if he doesn't have a eunuch face, which I'll explain to you what I mean by that, then he becomes special. See, it's a funny thing about celibacy, Art. Let me give you one small word from a celibate. That I mean, either you break celibacy and it becomes a positive thing, or else you're like somebody who's wearing a chastity belt, and somebody's thrown away the key, and you're looking for the key. No, it's there is the eunuch face.
+And he's really faithful to it. And if he doesn't have a eunuch face, which I'll explain to you what I mean by that, then he becomes special. See, it's a funny thing about celibacy, Art. Let me give you one small word from a celibate. That I mean, either you practice celibacy and it becomes a positive thing, or else you're like somebody who's wearing a chastity belt, and somebody's thrown away the key, and you're looking for the key. No, it's there is the eunuch face.
 
 [01:09:21] Art Bell:  
 I wish I could say I relate, Father, but I'm the kind of guy who sits and thinks, how can it be heaven without sex?

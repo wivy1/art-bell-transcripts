@@ -2093,7 +2093,7 @@ Oh, great. Actually, I'm not really calling for that. I'm actually calling about
 Well, actually, we're not taking that. You mean right now?
 
 [02:02:08] Caller 1 (Thomas):  
-Right now.
+Right now. There's been 20 flights.
 
 [02:02:09] Art Bell:  
 Oh. Professor. Professor, hold on just a moment. What are you seeing, please?
@@ -2552,7 +2552,13 @@ Well, I think that I have a motto for this sort of thing: is that an infinitesim
 An old woman.
 
 [02:33:54] Caller 4:  
-An old woman who is basically our grandmother figure. There'll be about 40 people left on the planet. The whole planet is conscious. Everyone's uploaded. Only the whole planet is conscious with one intelligence, a vast, almost omniscient consciousness as far as the planet's concerned, and yet it was extremely sad because it knew something was missing. So that's all I have to say.
+An old woman who is basically our grandmother figure. There'll be about 40 people left on the planet. The whole planet is conscious.
+
+[02:34:03] Bart Kosko:  
+Everyone's uploaded?
+
+[02:34:04] Caller 4:  
+Only the whole planet is conscious with one intelligence, a vast, almost omniscient consciousness as far as the planet's concerned, and yet it was extremely sad because it knew something was missing. So that's all I have to say.
 
 [02:34:17] Art Bell:  
 All right. Well, I appreciate that, and I'm sure the old woman does too. Scientists are really lousy at selling books, so I'm going to take time here, and we're going to sell your book. It's Heaven in a Chip. Now, I presume it's available nationwide.

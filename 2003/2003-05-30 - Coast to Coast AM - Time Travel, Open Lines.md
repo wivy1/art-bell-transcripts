@@ -1020,7 +1020,7 @@ He alluded to that possibility of others having been our creators.
 Well, okay, but you have to go up the scale. So if we have superior beings with superior knowledge and wisdom to human beings, they would be a key. They would be the first step to take towards finding out more about God. We find out what those superior beings say.
 
 [00:59:05] Art Bell:  
-Now, well, that's great if we get a chance to do it, but you know, so far we haven't had any proof of contact with alien beings or spirit beings of any kind? Have we? Other than that, which is, for example, contained in the Bible. And if you want to look for places where God intervened, there's plenty of them described in the Bible. If you want to believe that that occurred, otherwise, you still really did not answer my question about the criterion of knowing when he put his hand here. West of the Rockies. You're on the air. Hello.
+Now, well, that's great if we get a chance to do it, but you know, so far we haven't had any proof of contact with alien beings or superior beings of any kind? Have we? Other than that, which is, for example, contained in the Bible. And if you want to look for places where God intervened, there's plenty of them described in the Bible. If you want to believe that that occurred, otherwise, you still really did not answer my question about the criterion of knowing when he put his hand here. West of the Rockies. You're on the air. Hello.
 
 [00:59:38] Caller 9 (Dave):  
 Hello, Art. This is Dave in Nevada City, California.
@@ -1337,7 +1337,13 @@ Isn't that interesting? Isn't that interesting? I actually remember those little
 Yeah, they were great. The thing is that I tried this again; it hasn't worked. And my theory is that the atmosphere, since this package has been closed for 20 years, the little puff of atmosphere of air in that may have just entered my nostrils. So I think that if you like go into an Egyptian tomb without the idea of getting treasure, but simply going back in time. If you collect the air from that, bring it back, and have somebody just breathe in that air.
 
 [01:15:07] Art Bell:  
-You really think that could do it, huh? I don't know. All right. Well, you know. All right. Thank you. That's a very, very interesting story. Now, I don't know about your theory of it being a little bit of trapped air from that time, but I think I would personally lean more toward the whole concept of you reeling that in front of your eyes-that old eight-millimeter stuff where you could look at it frame by frame and where you could produce a certain flicker rate. I'm not trying to dictate your experience. I'm just saying that as you unwound that and looked at it, you produced a certain flicker rate. So it could another good theory would be that when you reached a certain flicker rate, as you unfolded this film, something happened, and you were taken to that time. You were, in essence, actually there for a moment. You opened it up a little bit. That could be easiest. Your theory, anyway. Wildcard line, you're on the air. Hello.
+You really think that could do it, huh?
+
+[01:15:09] Caller 11:  
+I don't know.
+
+[01:15:10] Art Bell:  
+All right. Well, you know. All right. Thank you. That's a very, very interesting story. Now, I don't know about your theory of it being a little bit of trapped air from that time, but I think I would personally lean more toward the whole concept of you reeling that in front of your eyes-that old eight-millimeter stuff where you could look at it frame by frame and where you could produce a certain flicker rate. I'm not trying to dictate your experience. I'm just saying that as you unwound that and looked at it, you produced a certain flicker rate. So it could another good theory would be that when you reached a certain flicker rate, as you unfolded this film, something happened, and you were taken to that time. You were, in essence, actually there for a moment. You opened it up a little bit. That could be easiest. Your theory, anyway. Wildcard line, you're on the air. Hello.
 
 [01:16:10] Caller 12:  
 Hello. Is this a first-time caller?

@@ -672,10 +672,10 @@ How far have they come in the fidelity area?
 I don't know. Since '83, I have no knowledge.
 
 [00:34:04] Art Bell:  
-What part did Montauk play, or what part do you know that it played in the Philadelphia Experiment? As I recall, Al Bielek said, "
+What part did Montauk play, or what part do you know that it played in the Philadelphia Experiment? As I recall, Al Bielek said...
 
 [00:34:14] Preston Nichols:  
-Well, Montauk is the place where the two sailors came to."
+Well, Montauk is the place where the two sailors came to.
 
 [00:34:18] Art Bell:  
 Exactly.
@@ -922,7 +922,7 @@ We know there was a particle accelerator, and I believe it's active today becaus
 Well, I know I know this.
 
 [00:48:26] Preston Nichols:  
-Radiation sickness for a while.
+A touch of radiation sickness for a while.
 
 [00:48:28] Art Bell:  
 Preston, I know this that they have considered using nuclear explosions or controlled explosions in satellites to focus beams. Is that

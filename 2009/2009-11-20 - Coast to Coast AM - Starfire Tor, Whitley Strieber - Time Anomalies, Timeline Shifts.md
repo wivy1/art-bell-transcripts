@@ -38,7 +38,7 @@ It's a nickname and Americanization of my actual name, which is Astrid.
 Really? Okay.
 
 [00:12:48] Starfire Tor:  
-Astrid.
+Astrid Tor.
 
 [00:12:49] Art Bell:  
 You know, kind of exotic, anyway.

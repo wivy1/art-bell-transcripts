@@ -867,7 +867,7 @@ Ah, that's it. I have this feeling they're lying to us about this stuff. It just
 [01:12:17] Lindsey Williams:  
 Well, yes, and of course, let me read two articles that I just pulled out here, just briefly tell you what they said. The first article that ever came out on that was June the 10th, 1994, and it was oh, let's see, I guess it was a day prior to that. No, the New York Times first article ever came out with it, and they announced it on September the 8th, 1994, and they said that the flesh-eating disease virus. The very following day, or just a few days later, they came out with another report and said it's a bacteria. Then they came out later, after they had time to grow some cultures, and said that it's a bacteria that contains a virus.
 
-Now the truth of the matter is, it's a microbial mutation. It has been around. They're exactly right. It's been around for hundreds of years, known, but when it mutates from one form to another and becomes a literal new disease of which they've never grown a culture before, then they have to think up a new name for it. And in the case of the flesh-eating disease, they said, "Sure, antibiotics will cure it." And I immediately called a doctor friend of mine in Vero Beach, Florida, and I said, "Well, will antibiotics take care of it?" He said, "Sure." I said, "How long does it take an antibiotic to take effect?" Always said 24 to 48 hours. He said, "That's where the problem is." He said, "Within 12 hours, you can be dead with a flesh-eating disease because it eats one inch per hour." So, what good does the antibiotic do?
+Now the truth of the matter is, it's a microbial mutation. It has been around. They're exactly right. It's been around for hundreds of years, known, but when it mutates from one form to another and becomes a literal new disease of which they've never grown a culture before, then they have to think up a new name for it. And in the case of the flesh-eating disease, they said, "Sure, antibiotics will cure it." And I immediately called a doctor friend of mine in Vero Beach, Florida, and I said, "Well, will antibiotics take care of it?" He said, "Sure." I said, "How long does it take an antibiotic to take effect?" "Oh," he said, "24 to 48 hours." He said, "That's where the problem is." He said, "Within 12 hours, you can be dead with a flesh-eating disease because it eats one inch per hour." So, what good does the antibiotic do?
 
 [01:13:49] Art Bell:  
 Now, could that, whatever it is, mutate to the degree that an antibiotic would not be affected- effective in 24 hours or 100?
@@ -1326,7 +1326,7 @@ Oh, they call it the Alaska Bird. I lived there a number of years.
 Yes, so did I.
 
 [01:42:17] Lindsey Williams:  
-Hey, great! We'll have to talk about that. And there's a village down on Katmai Bay that I think something like 50 to 60% of the people are showing up HIV-positive now.
+Hey, great! We'll have to talk about that. And there's a village down on Kachemak Bay that I think something like 50 to 60% of the people are showing up HIV-positive now.
 
 [01:42:29] Art Bell:  
 You're being heard all over Alaska right now, Lindsey. Oh, Anchorage, Fairbanks, all the major, even minor cities in Alaska, so they can hear you up there.
