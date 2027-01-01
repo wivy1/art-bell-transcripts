@@ -5641,8 +5641,8 @@ And genuinely a nice person.
 [02:31:03] Art Bell:  
 Genuinely nice.
 
-[02:31:05] Leland Gregory:  
-The persona, he's a very nice man.
+[02:31:04] Leland Gregory:  
+Not just the persona. He's just a very nice man.
 
 [02:31:06] Art Bell:  
 Well, he's got a good sense of humor, anyway.

@@ -1030,7 +1030,7 @@ But we could see the cameras losing power because those red lights on the undern
 But there would be no way that a person who's doing this damage could have gone not seen.
 
 [02:03:42] Colm Kelleher:  
-Absolutely no way. These kind these telephone poles were located in on open ground, so it was not like they could. They were in the middle of trees or anything where people could hide. There was no way for a person even crawling along the ground that where they could not have been seen. It was just not a feasible operation. And we know that the cameras lost power at that time because of the timestamps.
+Absolutely no way. These kind these telephone poles were located in on open ground, so it was not like they could- they were in the middle of trees or anything where people could hide. There was no way for a person even crawling along the ground that where they could not have been seen. It was just not a feasible operation. And we know that the cameras lost power at that time because of the timestamps.
 
 [02:04:11] Art Bell:  
 So something that was invisible did this.

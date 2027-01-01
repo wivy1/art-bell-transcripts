@@ -1035,7 +1035,7 @@ And we'd like to have them caught.
 Yes, oh yes.
 
 [01:25:10] Howard Rheingold:  
-The question is, are we going to trust this government and all future governments to use that power wisely? Are we trading in a little security?
+The question is, are we going to trust this government and all future governments to use that power wisely? Are we trading in a little security for a lot of-
 
 [01:25:22] Art Bell:  
 Not only no, but hell no. Hell no. I mean, hell no. Of course, they're not going to use it wisely, and are they going to misuse it? Yes, inevitably.
