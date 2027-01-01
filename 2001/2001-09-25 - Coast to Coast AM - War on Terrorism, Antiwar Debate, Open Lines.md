@@ -446,7 +446,7 @@ And basically, two things bother me: the presence of so many foreign soldiers, a
 We have always had foreign military training with us. I was in the Air Force, and we always had people from the Far East, people from the Middle East, people from South America, all over the world.
 
 [00:24:13] Caller 3 (Al):  
-What are all these underground- What are all these underground bases? And what happens if they decide? Well, when our soldiers are over there, who knows? Maybe they get anthraxed, and maybe the mass working, maybe they won't. And they say, "Hey, we just happen to all be here training, and we're all United Nations, and we've kind of got United Nations legally kind of through the Bretton Woods Agreement Act has the final say on everything." Anyway, but here's another thing about something that happened to me. I was living with an Israeli Mossad officer for about seven years. I guess I was just an assignment. She had a doctorate in psychology.
+What are all these underground- What are all these underground bases? And what happens if they decide? Well, when our soldiers are over there, who knows? Maybe they get anthraxed, and maybe the masks work, and maybe they won't. And they say, "Hey, we just happen to all be here training, and we're all United Nations, and we've kind of got United Nations legally kind of through the Bretton Woods Agreement Act has the final say on everything." Anyway, but here's another thing about something that happened to me. I was living with an Israeli Mossad officer for about seven years. I guess I was just an assignment. She had a doctorate in psychology.
 
 [00:24:50] Art Bell:  
 You were an assignment?
@@ -3236,7 +3236,7 @@ Well, why don't we try to stop them in a different way instead of aggravating it
 They don't understand peace.
 
 [02:04:39] Caller 24 (Tim):  
-Yes, they do. They're perfectly intelligent people to come up with these huge plans. They have to have some kind of intelligence.
+Yes, they do. They're perfectly intelligent people to come up with these huge plans. They have to have some kind of intelligence. And you can reason with people.
 
 [02:04:45] Caller 25 (Brad):  
 They are not intelligent when they live in the hills and bathe once a week.
@@ -3563,7 +3563,7 @@ Oh, we're going to have to be in this for probably-I would say-at least 10 years
 Yeah.
 
 [02:14:32] Caller 26 (Brad):  
-And I mean full bore. And people are going to have to be behind the president, no matter who it is. And you're going to have to back this because, like I said, if you don't look at your wives, look at your-you know-look at your wife, look at your husband, look at your kids. Okay, look at your best friend. They're going to be the people that die. Now, any person-I heard this one guy, this last guy that they just had on-that was saying, "Give peace a chance." Any person, okay, that would not stand up to defend their neighbor under this kind of attack is just a flat coward. I'm not going to mince words. I'm not going to be nice. You're a coward, and you're not going to be the kind of people that solve this problem. So if you want to sit here and spout about all this stuff, go have peace rally somewhere. Keep it to yourself.
+And I mean full bore. And people are going to have to be behind the president, no matter who it is. And you're going to have to back this because, like I said, if you don't, look at your wives, look at your-you know-look at your wife, look at your husband, look at your kids. Okay, look at your best friend. They're going to be the people that die. Now, any person-I heard this one guy, this last guy that they just had on-that was saying, "Give peace a chance." Any person, okay, that would not stand up to defend their neighbor under this kind of attack is just a flat coward. I'm not going to mince words. I'm not going to be nice. You're a coward, and you're not going to be the kind of people that solve this problem. So if you want to sit here and spout about all this stuff, go have peace rally somewhere. Keep it to yourself.
 
 [02:15:12] Art Bell:  
 Well, you know that's not going to happen.

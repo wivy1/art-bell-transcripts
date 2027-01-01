@@ -764,7 +764,7 @@ Through a devastating day. I mean, it has been for those out there, the workers 
 Yes, my brother-in-law is on the fire department down there, and you know, like you said, you hear the stories, and then they go, and you find out that not even close to true.
 
 [00:48:42] Art Bell:  
-I couldn't believe it. I they give so many details inside a SUV. They said several of them able to walk. They said, and then the story is false. How does it get that far?
+I couldn't believe it. I they give so many details. "Inside a SUV," they said. "Several of them able to walk," they said. And then the story is false. How does it get that far?
 
 [00:48:53] Caller 15:  
 Right. One of the things I was wondering about is I was talking to a family member out in Washington, and they were talking about a story that they saw on TV about a plane in Canada, and I don't recall where, but it was a news story, a plane that was shot down on Tuesday, shortly after the bombing, after the crashes here.
@@ -1049,7 +1049,7 @@ Anyway, I was stunned by seeing that the very day that it happened, my mother ca
 You wouldn't imagine how many people just had their sets on in the background without sound, particularly going, and they saw it and they actually dismissed it because they thought it was a scene from a movie
 
 [01:06:54] Caller 19 (Mark):  
-Or a page out of one of Tom Clancy's books, too.
+Or a page out of one of Tom Clancy's books, too. Debt of Honor.
 
 [01:06:57] Art Bell:  
 Exactly. Early on, they had Clancy on there about every half hour. They thought the same thing too. Obvious.
