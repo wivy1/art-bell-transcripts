@@ -549,7 +549,7 @@ Thank you so much, Art, and our audience. We send also to Anne Strieber our cond
 Well, thank you. And Whitley and Anne are so close. We're so close with them. It hit us pretty hard. You know that maybe that's not a bad place to start. You know we've been tossing around this whole power of prayer business. Now, I had a skeptic on the program last week, and he scoffed at the reports of double-blind studies. You know, it's pretty good scientific stuff. They've done these incredible double-blind studies, where it is proven scientifically that prayer works. Now we don't know why exactly, and we don't know how certainly, but it does work. I'm satisfied scientifically that it works. Do you have any thoughts on all of that?
 
 [00:49:09] J. J. Hurtak:  
-Yes, I do. I want to say at the outset that I would like to dedicate our program tonight to my late colleague John Mack. And John Mack was really at the foreground of looking at distant mental influences and communication, and came to realize through his own unique experiences that the power of the mind has tremendous abilities, including distant healing. We worked on a project with the late Dr. Elizabeth Targ, who also, with her colleagues, showed tremendous contributions to science and human interactions through the power of prayer.
+Yes, I do. I want to say at the outset that I would like to dedicate our program tonight to my late colleague John Mack. And John Mack was really at the foreground of looking at distant mental influences and communication, and came to realize through his own unique experiences that the power of the mind has tremendous abilities, including distant healing. We worked on a project with the late Dr. Elisabeth Targ, who also, with her colleagues, showed tremendous contributions to science and human interactions through the power of prayer.
 
 [00:49:45] Art Bell:  
 What a loss, Dr. Mack. What a loss. So, how much have you proven to yourself, Doctor, about the reality of this prayer, this whole thing about prayer?
@@ -1385,7 +1385,7 @@ From South Australia.
 South Australia. All right. Very good. Welcome to the program. Do you have a question?
 
 [02:35:29] Caller 3 (Darren Curtis):  
-Yeah. Hi, Doctor Hurtak and Desiree. Darren Curtis here from South Australia. I'm a musician working with the science of acoustics, vibration, healing, and this question is addressed to either both of you. Why do some of these spiritual people, with all their prayers and use of key vibrations, still experience physical disease, and how can we, as individuals and collective humanity, understand the mystery of healing? For example, Elizabeth Targ and how she tried so hard to explain and explore.
+Yeah. Hi, Doctor Hurtak and Desiree. Darren Curtis here from South Australia. I'm a musician working with the science of acoustics, vibration, healing, and this question is addressed to either both of you. Why do some of these spiritual people, with all their prayers and use of key vibrations, still experience physical disease, and how can we, as individuals and collective humanity, understand the mystery of healing? For example, Elisabeth Targ and how she tried so hard to explain and explore.
 
 [02:35:57] J. J. Hurtak:  
 It's a very good question. Elizabeth Targ, who was very close to us, of course, received a $1 million grant from NIH to look at this whole new area that the mind does have enormous powers. In some instances, can change a state of serious illness into one of immediate recovery and change.

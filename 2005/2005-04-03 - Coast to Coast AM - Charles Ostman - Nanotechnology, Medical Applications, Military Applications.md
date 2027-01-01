@@ -2414,7 +2414,7 @@ that I'm personally fascinated by, and that is the use of consciousness as a ins
 Hmm.
 
 [02:28:10] Charles Ostman:  
-Elizabeth Targ, as you probably know, recently passed away, which is very sad. But she was a medical doctor and PhD who spent many years of her life researching this exact phenomenon in a very technical kind of way. She's the daughter of Russell Targ, who's quite well known as well.
+Elisabeth Targ, as you probably know, recently passed away, which is very sad. But she was a medical doctor and PhD who spent many years of her life researching this exact phenomenon in a very technical kind of way. She's the daughter of Russell Targ, who's quite well known as well.
 
 [02:28:22] Art Bell:  
 Of course.
