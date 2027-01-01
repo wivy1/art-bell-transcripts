@@ -1575,7 +1575,7 @@ Well, I'll tell you, this is outside of the scope of what we worked on specifica
 I remember some stories immediately, almost immediately after the event, indicating that there had been some stocks dumped. There was a big dump that went on, and that story was short-lived. Really, it sort of went away. You have anything on that at all?
 
 [02:45:35] Ben Chertoff:  
-Yeah, you know, we didn't really investigate that in depth at all, but we did. We did. I mean, it's certainly something that we came across, and that's been coming in in emails quite a bit. Yeah, the story there is that there were put options put on American Airlines and United Airlines stock before 9/11. The idea being that somebody profited from it, therefore somebody had to know. And I think the story puts it in the Chicago. I'm not exactly sure the specifics of the story, but
+Yeah, you know, we didn't really investigate that in depth at all, but we did- we did- I mean, it's certainly something that we came across, and that's been coming in in emails quite a bit. Yeah, the story there is that there were put options put on American Airlines and United Airlines stock before 9/11. The idea being that somebody profited from it, therefore somebody had to know. And I think the story puts it in the Chicago. I'm not exactly sure the specifics of the story, but
 
 [02:46:06] Art Bell:  
 I bet the SEC has looked into it.
