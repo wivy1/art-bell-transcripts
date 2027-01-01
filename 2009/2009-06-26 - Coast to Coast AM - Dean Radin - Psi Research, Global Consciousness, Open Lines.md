@@ -172,16 +172,22 @@ Oh no, no, no, George! Listen, you've got that wrong. You said you were unable t
 Let's try east of the Rockies, perhaps. Or do I have these? No, this is west of the Rockies. You're on the air. Good morning.
 
 [00:33:45] Caller 4 (Gabriel):  
-Yes, good morning, sir. My name is Gabriel. I'm calling from California, and I just like to raise awareness or some type of consciousness about these ghost cars or ghost vehicles. These are typically cars.
+Yes, good morning, sir. My name is Gabriel. I'm calling from California, and I just like to raise awareness or some type of consciousness about these ghost cars or ghost vehicles. These are typically cars that were-
+
+[00:33:57] Art Bell:  
+Wait, wait, wait, wait, wait, wait!
+
+[00:33:59] Caller 4 (Gabriel):  
+I-
 
 [00:33:59] Art Bell:  
-Wait, wait, wait, wait, wait, wait! Ghost vehicles?
+Ghost, ghost vehicles?
 
 [00:34:01] Caller 4 (Gabriel):  
-Yes, sir.
+Yes, sir. Well, I mean, dri-
 
-[00:34:02] Art Bell:  
-Well, I don't know. This may be something they were talking about on a prior show that I wasn't part of. I don't recall having talked about ghost cars.
+[00:34:03] Art Bell:  
+This- this may be something they were talking about on a prior show that I wasn't part of. I don't recall having talked about ghost cars.
 
 [00:34:10] Caller 4 (Gabriel):  
 Oh, I do apologize. I did. I thought this was wild card line or a wild card call.
@@ -369,7 +375,13 @@ The EGG is an acronym that stands for ElectroGaiaGram, which is a play on words.
 All right. Well, unless it's changed, these eggs, so-called, really were computers that were random number generators scattered around the world. Correct?
 
 [00:52:31] Dean Radin:  
-That's right. That's right. And it's the same idea. It's just a large network of these eggs or random number generators running all at once.
+That's right. That's right.
+
+[00:52:32] Art Bell:  
+Okay.
+
+[00:52:32] Dean Radin:  
+And it's the same idea. It's just a large network of these eggs or random number generators running all at once.
 
 [00:52:40] Art Bell:  
 All right, and the upshot is that when some big event in the world occurs, 9/11 is a perfect example. That all of a sudden these random number generators are affected in I guess in the sense that they become not as random suddenly, and it relates to the large event that occurred at 9/11 or whatever. And more interestingly, it seems to occur, perhaps not all the time, but frequently prior to the large, just prior to the large event occurring. Is that still part of the model?

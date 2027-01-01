@@ -683,10 +683,10 @@ In other words, there could be health consequences that go beyond that. But if t
 Oh, I don't think so. And again, I think, even if it got leaked out somehow, people wouldn't believe it. You'd always have people stand saying that can't be. They would never do that. But again, what they did back in the 1950s, where they were testing, you know, I think they were just flu germs, basically. They were not that serious. But I mean, people do die from the flu, and it could be serious if you're the right age. But what's to prevent them from doing something they consider not that harmful? Let's do a weather study and see if we can make it cloudy over this region of the country, and let's watch people's behaviors. We'll document. We'll just see if there's do suicide rates go up or you can do very simple things and just watch behavior patterns of populations.
 
 [01:09:05] Art Bell:  
-Sure, you can, and those stats are kept. And I'm sure that they watch them very carefully. And on cloudy, gloomy days, people have a different kind of attitude. There's no question about it. And
+Sure, you can, and those stats are kept. And I'm sure that they watch them very carefully. And on cloudy, gloomy days, people have a different kind of attitude. There's no question about it.
 
 [01:09:16] Jim Larranaga:  
-We all know, for example, when it's extremely hot in the summertime, crime goes up. Places like New York City, the crime rate goes up because correct people are hot in the collar and they just can't take anymore and they snap. And you know, these are the kinds of patterns that the governments and militaries, it's their job to watch crowd behavior. What do crowds do when they're hot? What do crowds do when they're cold? What do crowds do when it's cloudy? How do they react?
+And we all know, for example, when it's extremely hot in the summertime, crime goes up. Places like New York City, the crime rate goes up because correct people are hot in the collar and they just can't take anymore and they snap. And you know, these are the kinds of patterns that the governments and militaries, it's their job to watch crowd behavior. What do crowds do when they're hot? What do crowds do when they're cold? What do crowds do when it's cloudy? How do they react?
 
 [01:09:43] Art Bell:  
 That's a really, really good point. Behavior modification. So, so then the chemtrails could be one method. What is aerospace delivery? What's that all about? Aerospace delivery. What does that mean?
@@ -797,13 +797,13 @@ Okay.
 It says regarding owning the weather, this is a high risk, high reward endeavor. Weather modification offers a dilemma not unlike splitting the atom. While some segments of society will always be reluctant to examine controversial issues such as weather modification, the tremendous military capabilities that could result from this field of should it be ignored would be at our own peril. So I think they raise this issue right up front in the executive summary that if we don't look at this, somebody will.
 
 [01:17:30] Art Bell:  
-What was the beginning line? High risk, high
+What was the beginning line? High risk, high-
 
 [01:17:33] Jim Larranaga:  
 High reward endeavor.
 
 [01:17:35] Art Bell:  
-High risk, high reward endeavor.
+High re- high risk, high reward endeavor.
 
 [01:17:40] Jim Larranaga:  
 But you know that whole point of HAARP that I've talked other people about of mind control, you know, using the right frequency, could you wipe out an entire army or a battlefield? And I think that capability may be in there, and that does concern me. Can you using low frequencies impact people and suddenly have you know for example create a stroke in 10,000 people in their brain or what's capable by the force emitting from that?
@@ -994,7 +994,7 @@ Well, then I think I would probably backtrack what I said earlier and say I thin
 Right.
 
 [01:33:45] Jim Larranaga:  
-You know, if given, that's the evidence, and the geologists and everybody else come back and say, we think we have a way of slowing this thing down or even stopping it from happening. You know, then I.
+You know, if given, that's the evidence, and the geologists and everybody else come back and say, we think we have a way of slowing this thing down or even stopping it from happening. You know, then I would-
 
 [01:33:58] Art Bell:  
 Then you would probably give the okay to it.

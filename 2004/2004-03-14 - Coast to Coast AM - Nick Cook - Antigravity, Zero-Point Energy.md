@@ -514,13 +514,25 @@ Yes.
 When you originally called, the answering machine did pick up.
 
 [00:41:11] Caller 8:  
-It picked up, and I left the message.
+It picked up,
+
+[00:41:12] Art Bell:  
+And you did-
+
+[00:41:12] Caller 8:  
+and I left the message.
 
 [00:41:13] Art Bell:  
 And you left the message, and then you got home, and the same call came through again. Was the original message there first?
 
 [00:41:20] Caller 8:  
-No. I mean, me and my son are sitting there looking at each other, and I said, "That's me."
+No. I mean,
+
+[00:41:24] Art Bell:  
+Oh, now-
+
+[00:41:24] Caller 8:  
+me and my son are sitting there looking at each other, and I said, "That's me."
 
 [00:41:28] Art Bell:  
 You weren't dragging that 18-wheeler across some sort of fog in Antarctica, were you?
@@ -706,10 +718,28 @@ Absolutely. Now NASA tried to replicate that experiment and could not.
 Right.
 
 [00:56:42] Nick Cook:  
-Now, having said that, NASA funding was cut before it could complete its experimentations. But what interests me, and I pick up on what the science and technology community is saying, is that there is a lot of great faith amongst scientists and technologists, that there is real science underpinning this heretical physics, because at the moment it is heretical physics. There is it's new physics which don't have any adherents from the old physics community. The old physics community, steeped in the ways of Newton and Einstein, which is as it should be, are very sceptical that what we're seeing here is real, but I follow the community as a whole, and there is a lot of debate within the space, aerospace, defence communities, showing which shows me that they believe that there is real or there may be real science in what is happening here, and I follow that. You know, I would be foolish as a reporter, not to comment on that debate, and to my mind, at the end of The Hunt for Zero Point, I was satisfied that there was something real happening in the anti-gravitational field. Now, I don't think it's readily repeatable.
+Now, having said that, NASA funding was cut before it could complete its experimentations. But what interests me, and I pick up on what the science and technology community is saying, is that there is a lot of great faith amongst scientists and technologists, that there is real science underpinning this heretical physics, because at the moment it is heretical physics. There is it's new physics which don't have any adherents from the old physics community. The old physics community, steeped in the ways of Newton and Einstein, which is as it should be, are very sceptical that what we're seeing here is real, but I follow the community as a whole, and there is a lot of debate within the space, aerospace, defence communities, showing which shows me that they believe that there is real or there may be real science in what is happening here, and I follow that. You know, I would be foolish as a reporter, not to comment on that debate, and to my mind, at the end of The Hunt for Zero Point, I was satisfied that there was something real happening in the anti-gravitational field.
+
+[00:57:58] Art Bell:  
+Have you- Have you-
+
+[00:57:58] Nick Cook:  
+Now, I don't think it's readily repeatable.
 
 [00:58:00] Art Bell:  
-That's true. Have you taken any heat from your colleagues for even writing about this?
+Have you-
+
+[00:58:00] Nick Cook:  
+That is true.
+
+[00:58:01] Art Bell:  
+Have you taken an-
+
+[00:58:01] Nick Cook:  
+But it's real.
+
+[00:58:02] Art Bell:  
+Have you taken any heat from your colleagues for even writing about this?
 
 [00:58:07] Nick Cook:  
 Well, yeah, of course. When I wrote this 2 years ago, it was really out there. I mean, none of my colleagues were writing and reporting on this stuff.

@@ -20,7 +20,13 @@ Hi there. I didn't ask, so I'll ask now. Do you mind if people know your name?
 No, no problem.
 
 [00:03:41] Art Bell:  
-No problem. No problem. Okay, what's your name?
+No problem?
+
+[00:03:42] Grant Cameron:  
+No problem.
+
+[00:03:42] Art Bell:  
+Okay, what's your name?
 
 [00:03:43] Grant Cameron:  
 Grant Cameron.
@@ -2294,10 +2300,16 @@ And nothing was coming out, or actually, it kept coming back reject.
 Right.
 
 [02:07:36] Caller 11:  
-So I didn't think much of it, and I put my bag down from my right hand, used my right hand, and of course, everything worked out all fine. Then that same day, I had a radio, and it was not plugged in. There's no batteries in it, and I happened to lift it up with my left hand, and the radio went on. And I thought it was sort of odd. I thought there's batteries in there, but it felt too light because it takes four D batteries in there. So usually, you can tell the difference in weight. Put it down. Right. The radio goes off. Lift it back up. Radio goes on.
+So I didn't think much of it, and I put my bag down from my right hand, used my right hand, and of course, everything worked out all fine. Then that same day, I had a radio, and it was not plugged in. There's no batteries in it, and I happened to lift it up with my left hand, and the radio went on. And I thought it was sort of odd. I thought there's batteries in there, but it felt too light because it takes four D batteries in there. So usually, you can tell the difference in weight. Put it down.
+
+[02:08:08] Art Bell:  
+Right.
+
+[02:08:08] Caller 11:  
+The radio goes off. Lift it back up. Radio goes on.
 
 [02:08:13] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:08:14] Caller 11:  
 And I thought it was real odd. Anyhow, I once showed, you know, my brothers and sisters, you know what was happening.
@@ -3122,19 +3134,31 @@ And anyway, this UFO had crashed about 10 klicks from us. It made a very loud ra
 When you say a wrecker, what do you mean?
 
 [02:37:04] Caller 33 (Deek Richards):  
-I'm talking about the five-ton wrecker. Anybody that's ever served in the military knows about the five-ton wrecker. It recovers just about anything you want to recover, with exception of a tank. Any wheeled vehicle, it can recover.
+I'm talking about the five-ton wrecker. Anybody that's ever served in the military knows about the five-ton wrecker. It recovers just about anything you want to recover, with exception of a tank. Any, any wheeled vehicle-
+
+[02:37:17] Art Bell:  
+Right.
+
+[02:37:17] Caller 33 (Deek Richards):  
+it can recover.
 
 [02:37:18] Art Bell:  
 Yes, but you've got to remember-
 
 [02:37:18] Caller 33 (Deek Richards):  
-Very diversified.
+And it's very diversified.
 
 [02:37:19] Art Bell:  
 Yes, but Deek, you've got to remember, not everybody was in the military, so they're listening to your story.
 
 [02:37:24] Caller 33 (Deek Richards):  
-Okay, well this wrecker, this wrecker's got two winches. Well, actually three winches because it's got a winch for the boom, and it's got a 20-ton winch on the back and a 10-ton winch up front.
+Okay.
+
+[02:37:24] Art Bell:  
+Okay, go ahead.
+
+[02:37:25] Caller 33 (Deek Richards):  
+Well, this wrecker, this wrecker's got two winches. Well, actually three winches because it's got a winch for the boom, and it's got a 20-ton winch on the back and a 10-ton winch up front.
 
 [02:37:36] Art Bell:  
 Right.

@@ -308,7 +308,13 @@ We have some wonderful chaos algorithms that might help in that, with regard to 
 Well, all right, thank you very much, and take care. I still want to know why we have not heard from them. You would imagine there would be many civilizations behind us, perhaps just emerging, crawling up from the lightning-struck mud puddle, and then all the way to what we would consider gods and all those in between. Well, we should have caught a few of those in between by now. Of course, maybe we have. West of the Rockies, you're on the air. Hello.
 
 [00:33:23] Caller 4 (Nick):  
-Hi, Art. Hi. This is Nick from Oak Harbor, and I just wanted to comment about that very subject. I, and I'm sure you've heard this before, but I think people need to think about it. Perhaps we're spending too much time trying to apply our own standards and our own technologies to what some other civilizations might have, and so we're looking perhaps in the wrong places for the wrong thing.
+Hi, Art.
+
+[00:33:24] Art Bell:  
+Hi.
+
+[00:33:24] Caller 4 (Nick):  
+This is Nick from Oak Harbor, and I just wanted to comment about that very subject. I, and I'm sure you've heard this before, but I think people need to think about it. Perhaps we're spending too much time trying to apply our own standards and our own technologies to what some other civilizations might have, and so we're looking perhaps in the wrong places for the wrong thing.
 
 [00:33:46] Art Bell:  
 Well, if you could let your imagination run wild, Nick, and come up with a new way to look, I know they're switching, for example, over to light from radio to light. But how else would you look?
@@ -938,10 +944,10 @@ Well, it was negative. I mean, what I've more and more come to see as I've explo
 Oh no, you're absolutely correct to suggest that. I mean, face it, folks; these cultures, when you look at them, have gigantic traditions and religions built around this. So there is something to this. Do you think that DPT opened a door, Daniel, that remained open, allowing. Well, what spirits? Allowing what through?
 
 [01:20:28] Daniel Pinchbeck:  
-Well, you know, ultimately, I think it was kind of like a genie or something.
+Well, you know, ultimately, I think it was kind of like a genie or something. But, um-
 
-[01:20:31] Art Bell:  
-But a genie.
+[01:20:32] Art Bell:  
+A genie?
 
 [01:20:33] Daniel Pinchbeck:  
 The answer is yes.
@@ -1046,7 +1052,7 @@ Well, it's. I mean, from my perspective, I'm pretty sure that it's the case.
 Isn't that an awful lot of guilt to carry with you?
 
 [01:31:52] Daniel Pinchbeck:  
-Well, it's heavy duty, but I mean, I you know what I, you know, and you know perhaps, you know, I mean, how can I say this? I mean, what came, what I kind of ascertained from doing this book and then working on this book about prophecies is that in some sense, you know, I feel that I am a kind of messenger who's trying to bring in this kind of information that the culture is very you know resistant and reluctant to deal with, and we don't really have categories for it yet. And you know, it's in a way it's a kind of return. I mean, as you know, we cannot talk about an archaic revival, it's a return to very old kind of information. You know,
+Well, it's heavy duty, but I mean, I you know what I, you know, and you know perhaps, you know, I mean, how can I say this? I mean, what came, what I kind of ascertained from doing this book and then working on this book about prophecies is that in some sense, you know, I feel that I am a kind of messenger who's trying to bring in this kind of information that the culture is very you know resistant and reluctant to deal with, and we don't really have categories for it yet. And you know, it's in a way it's a kind of return. I mean, as you know, McKenna talks about an archaic revival, it's a return to very old kind of information. You know,
 
 [01:32:35] Art Bell:  
 I'll tell you right now what you've described over the last I don't know 30 or 40 minutes. That's enough to cause anybody to go keep it away from me. I don't want anything to do with it. Not if anything like that or any part of it would even happen.
@@ -1226,7 +1232,19 @@ Yes, definitely.
 Okay.
 
 [01:51:00] Daniel Pinchbeck:  
-How you know? It's basically all you can do because we don't have any real science on psychedelics because there's so much you know hysteria around the subject. Yes, yes. That all that the individual can do if they're interested in this area is to do the best they can to gather you know information. I mean, there's a website Erowid dot org.
+How you know? It's basically all you can do because we don't have any real science on psychedelics because there's so much you know hysteria around the subject,
+
+[01:51:12] Art Bell:  
+Yes, yes.
+
+[01:51:13] Daniel Pinchbeck:  
+negativity,
+
+[01:51:13] Art Bell:  
+Yes.
+
+[01:51:14] Daniel Pinchbeck:  
+that all that the individual can do if they're interested in this area is to do the best they can to gather you know information. I mean, there's a website Erowid dot org.
 
 [01:51:24] Art Bell:  
 Okay, but that's what I've got you here for. You've gathered the information, right? When I asked, are there people who end up in wards? The answer was yes. So tell me.
@@ -1253,10 +1271,10 @@ All right, all right. So here it is for you, Daniel. I went through the '60s lik
 I can't really know that. I mean, I'm not a scientist. I'm not a doctor. I'm not a psychologist.
 
 [01:53:32] Art Bell:  
-But you appear to be suggesting.
+But you appear to be suggesting-
 
-[01:53:33] Daniel Pinchbeck:  
-No, I mean, I have to go with my own subjective experience, which is that for me, and for some of the people that I know,
+[01:53:32] Daniel Pinchbeck:  
+You know, I mean, I have to go- No, no, I mean, I have to go with my own subjective experience, which is that for me, and for some of the people that I know,
 
 [01:53:40] Art Bell:  
 Yes,

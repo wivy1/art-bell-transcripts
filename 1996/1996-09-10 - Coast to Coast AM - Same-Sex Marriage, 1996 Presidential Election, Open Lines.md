@@ -478,13 +478,13 @@ So maybe it isn't my age. I don't know. Maybe it's just my background, my upbrin
 Yeah.
 
 [00:46:14] Art Bell:  
-But I just I don't regard somebody else. In effect, brought that up to me. You know, I'm yes, I'm in an interracial marriage, but I don't. You know, she's still a female.
+But I just I don't regard- somebody else in a fax brought that up to me. You know, I'm yes, I'm in an interracial marriage, but I don't. You know, she's still a female.
 
 [00:46:24] Caller 6 (Marianne):  
-Right.
+Right. Right.
 
 [00:46:26] Art Bell:  
-Right. So I'm not exactly sure they're the same things. I'm willing to consider the argument,
+So I'm not exactly sure they're the same things. I'm willing to consider the argument,
 
 [00:46:31] Caller 6 (Marianne):  
 And
@@ -994,19 +994,13 @@ I don't know. I, because they had, I guess, because they had their chance while 
 Yes.
 
 [01:16:51] Caller 14 (Misty):  
-But I was also wondering.
+But I was also wondering if-
 
 [01:16:53] Art Bell:  
 But but gee, if God allows us to bring them back,
 
 [01:16:57] Caller 14 (Misty):  
-Yeah, then it would be okay, I guess.
-
-[01:16:59] Art Bell:  
-But
-
-[01:17:00] Caller 14 (Misty):  
-I was wondering if that could have anything to do with the chupacabra.
+Yeah, then it would be okay, I guess. But I was wondering if that could have anything to do with the chupacabra.
 
 [01:17:05] Art Bell:  
 Chupacabra.
@@ -1165,13 +1159,19 @@ Yes, sir.
 And I was wondering-are there any nearer places than Cleveland or Detroit to pick up your show on the East Coast?
 
 [01:33:15] Art Bell:  
-You-you tempt me. I wish
+You-you tempt me. Yeah.
 
 [01:33:18] Caller 16:  
-There were.
+I wish there were.
 
 [01:33:19] Art Bell:  
-There are. There are things coming that you would be interested in, but that I can't talk about yet.
+There are. There are things coming that you would be interested in,
+
+[01:33:25] Caller 16:  
+Uh-huh.
+
+[01:33:25] Art Bell:  
+but that I can't talk about yet.
 
 [01:33:27] Caller 16:  
 I see. Well, that's good to know.
@@ -1213,7 +1213,10 @@ Yes.
 What is the percentage? Isn't it really low in the America? Isn't it like what of the American population? What is it? 3%.
 
 [01:36:21] Art Bell:  
-Well, they say two or three million gays.
+Well, they say-
+
+[01:36:22] Caller 17 (Italian Stallion):  
+Two or three million pe- gays?
 
 [01:36:23] Art Bell:  
 They say 10%. And
@@ -1414,19 +1417,37 @@ I appreciate that, yeah.
 That I really do, but I still believe that we still have a right to define what marriage is, because like the other, a caller back had mentioned. What about you know we had a similar type thing when years ago, when the Mormons said, "This is how we define marriage. We want this to be accepted." The society said no, and it seems bizarre. Oh well, yeah, you know, extra wives, extra husbands-that's accepted in other places. The individual society still has a right to define some things that say what that society is.
 
 [01:54:27] Caller 18 (Max):  
-But I think as long as you know, and surely you know, it's hard to guarantee that there's not going to be any adverse effects of you know, including homosexuals and giving warrant to their marriages. can't guarantee there's not going to be any adverse effects from that, but you know, as much as I can see, I can see that you know, including you know, saying that okay, a man and a man you know can get married, or a woman and a woman can get married. You know, I mean, how is that going to demean? You know, I mean, where where with the Mormons, it's a question of you know, there there there's there's inbreeding and there's you know, and that totally falls out. You know, just and from a health standpoint, well, you know, where where this you know is just is two people committing, and that's what it is. It's two people, whether it's a man and a man, or a woman and a woman, or a man and a woman. It's two people committing to each other, you know, saying that they wanted they want to experience life as one, and contribute to each other's lives and to society together as a couple, as you know, a family. You know,
+But I think as long as you know, and surely you know, it's hard to guarantee that there's not going to be any adverse effects of you know, including homosexuals and giving warrant to their marriages. can't guarantee there's not going to be any adverse effects from that, but you know, as much as I can see, I can see that you know, including you know, saying that okay, a man and a man you know can get married, or a woman and a woman can get married. You know, I mean, how is that going to demean? You know, I mean, where where with the Mormons, it's a question of you know, there there there's there's inbreeding and there's you know, and that totally falls out. You know, just and from a health standpoint, well, you know, where where this you know is just is two people committing, and that's what it is. It's two people, whether it's a man and a man, or a woman and a woman, or a man and a woman. It's two people committing to each other, you know, saying that they wanted they want to experience life as one, and contribute to each other's lives and to society together as a couple, as you know, a family.
+
+[01:55:50] Caller 19 (Cheryl):  
+Right.
+
+[01:55:51] Caller 18 (Max):  
+You know.
 
 [01:55:51] Caller 19 (Cheryl):  
-Well, and this is where the personal opinion and the whereas, like, all evening arts had a problem with his conviction because he feels like it's not really grounded in things. I have my reasons for my convictions, which I can share. You might not accept my reasons, right? But that doesn't make it any less real. I mean, I thought this out.
+Well, and this is where the- this is where the personal opinion and the- whereas, like, all evening Art's had a problem with his conviction because he feels like it's not really grounded in things. I have my reasons for my convictions, which I can share. You might not accept my reasons.
+
+[01:56:11] Caller 18 (Max):  
+Right. Right.
+
+[01:56:12] Caller 19 (Cheryl):  
+But that doesn't make it any less real. I mean, I thought this out.
 
 [01:56:15] Caller 18 (Max):  
-Sure,
+Sure, sure.
 
 [01:56:16] Caller 19 (Cheryl):  
-Sure. One thing I can say is, for you, I do believe it's natural to have the homosexual tendency. I believe, and I have to say, this is a change I've had in the last few years. But I have come to believe that this is, you know, something occurring within the individual, and it's not just a matter of environment, you know. But it's still not natural. It's not a natural occurrence. It is within the individual. It's like it's an abnormality. What makes something
+One thing I can say is, for you, I do believe it's natural to have the homosexual tendency. I believe, and I have to say, this is a change I've had in the last few years. But I have come to believe that this is, you know, something occurring within the individual, and it's not just a matter of environment, you know. But it's still not natural. It's not a natural occurrence. It is within the individual. It's like it's an abnormality.
 
-[01:56:47] Caller 18 (Max):  
-What makes something natural and unnatural? Okay, if if I, you know, as I think back as far as I can think, and I've always known, you know, that I was, you know, first of all, "quote unquote" different, and then, you know, and then, okay, I've been able to realize what that difference is, you know, and accept that difference.
+[01:56:44] Caller 18 (Max):  
+Well, what makes something-
+
+[01:56:46] Caller 19 (Cheryl):  
+In the physiology. Yeah.
+
+[01:56:46] Caller 18 (Max):  
+What makes something, I mean, natural and, and unnatural? Okay, if if I, you know, as I think back as far as I can think, and I've always known, you know, that I was, you know, first of all, "quote unquote" different, and then, you know, and then, okay, I've been able to realize what that difference is, you know, and accept that difference.
 
 [01:57:13] Art Bell:  
 I can tell you what contributes to the psychology of it a little bit. When you're talking about natural, talk about reproduction, the plumbing is obvious. Right. Physiology. Yeah, all of that is obvious. That's what seems the natural function. Religious convictions aside, just the plumbing alone tells you what seems to be natural.
@@ -1450,7 +1471,13 @@ Yeah, and I almost feel like you know that some of these things could be like yo
 Well, then we go, you know, we go back to what Art said. Art said that you know that that you know there are numbers of a large number of heterosexual people who are married who do choose not to procreate, you know, and so if you know if you're saying that that then the sole purpose of marriage is to procreate, you know, then I guess we no, we don't.
 
 [01:58:58] Caller 19 (Cheryl):  
-No, I don't believe that at all. I don't. I'm not married, and I don't have children. And if I get married, I don't. I'm no. Don't plan to have children.
+No, I don't believe that at all.
+
+[01:59:00] Caller 18 (Max):  
+Okay.
+
+[01:59:01] Caller 19 (Cheryl):  
+I don't ha- I'm not married, and I don't have children. And if I get married, I don't. I'm no. Don't plan to have children.
 
 [01:59:07] Caller 18 (Max):  
 Right.
@@ -1645,10 +1672,10 @@ Oh, you're the oldest of thirteen. All right. Well, then you know better than to
 Well, I wanted to have about half dozen, but my wife changed my mind on that.
 
 [02:12:57] Art Bell:  
-I see. But
+I see.
 
-[02:13:01] Caller 21:  
-This this is a real tough subject, far as going with the government wise. They want to make it legal and all that good stuff, but far as God's way, we wasn't meant to be down here.
+[02:12:59] Caller 21:  
+But this this is a real tough subject, far as going with the government wise. They want to make it legal and all that good stuff, but far as God's way, we wasn't meant to be down here.
 
 [02:13:14] Art Bell:  
 Depends on well, first of all, it depends on which branch of government you're talking about. The Senate just passed a measure the president will sign making against the law same-sex marriage. So, the government, at least that branch of it, legislatively, and the executive branch is ostensibly against it. I think the judicial branch is going to turn all that over, but that's just my opinion.
@@ -1666,7 +1693,7 @@ Hi, Art. This is Craig calling from Portland, Oregon.
 Yes, sir.
 
 [02:16:54] Caller 22 (Craig):  
-90 KEX.
+1190 KEX.
 
 [02:16:55] Art Bell:  
 Of course.

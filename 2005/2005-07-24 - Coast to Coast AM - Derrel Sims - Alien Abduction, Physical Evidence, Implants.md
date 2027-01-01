@@ -950,7 +950,13 @@ Bob Bigelow's outfit.
 Okay, so they-
 
 [01:06:07] Derrel Sims:  
-Jacques Vallée, and a number of other scientists were present during that meeting.
+Jacques Vallée, and a number of other scientists
+
+[01:06:09] Art Bell:  
+Oh, oh, oh.
+
+[01:06:10] Derrel Sims:  
+were present during the- during that meeting. They-
 
 [01:06:12] Art Bell:  
 Yes.

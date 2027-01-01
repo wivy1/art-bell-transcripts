@@ -2848,7 +2848,13 @@ Yeah, and Tony and I always talked about the hereafter and reincarnation. And
 Now Tony was, I take it, passed on at this point.
 
 [02:34:16] Caller 26 (Dwayne):  
-Yeah, Tony. Tony was always telling me he was going to stick around for a while and watch people.
+Yeah.
+
+[02:34:17] Art Bell:  
+Uh-huh.
+
+[02:34:17] Caller 26 (Dwayne):  
+Tony. Tony was always telling me he was going to stick around for a while and watch people.
 
 [02:34:24] Art Bell:  
 Yeah, I wonder if we have that choice. So there was Tony. Did he materialize completely, or what?

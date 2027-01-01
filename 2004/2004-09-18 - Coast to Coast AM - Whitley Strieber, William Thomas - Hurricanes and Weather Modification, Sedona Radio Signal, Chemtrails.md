@@ -1375,7 +1375,7 @@ Stacks of evidence. We could do a show on it.
 Well, we yes, we could. I mean, but give me some high points in the chain of evidence that proves cell phones are harmful to humans.
 
 [02:17:58] William Thomas:  
-Oh. Here's a quick one. Study after study after study, Washington Universes, universities, Washington State, other universities, showing negative effects to humans and animals. Without question, not one single study, not one showing that they're safe. That's the high. I think the high point right there.
+Oh. Here's a quick one. Study after study after study, Washington Univers-, universities, Washington State, other universities, showing negative effects to humans and animals. Without question, not one single study, not one showing that they're safe. That's the high. I think the high point right there.
 
 [02:18:26] Art Bell:  
 Do they?
@@ -1501,13 +1501,31 @@ My question to you is: Do we see UFOs around these big storms?
 Huh. More than you might know, Bob. That's actually a fairly interesting question. They do see UFOs around volcanoes, and I wonder if they see them around. Certainly, there have been a number of sightings around tornadoes, and it's probably out of your range of questions, William. No doubt, but
 
 [02:22:03] William Thomas:  
-But it's a question I gingerly approach for obvious reasons. Trying to sell chemtrails is harder. Is about the same trying to sell UFOs.
+But it's a question I gingerly approach for obvious reasons. Trying to sell chemtrails is harder. Is about the same
 
-[02:22:13] Art Bell:  
-I'm sure. I'm sure.
+[02:22:11] Art Bell:  
+It's hard enough.
+
+[02:22:11] William Thomas:  
+trying to sell UFOs.
+
+[02:22:12] Art Bell:  
+Yeah, I'm sure. I'm sure.
 
 [02:22:14] William Thomas:  
-However, however, having said that, I have some disturbing photographs and email reports of these darn hockey puck thingies.
+However,
+
+[02:22:15] Art Bell:  
+However.
+
+[02:22:15] William Thomas:  
+however, having said that,
+
+[02:22:17] Art Bell:  
+Yeah.
+
+[02:22:17] William Thomas:  
+I have some disturbing photographs and email reports of these darn hockey puck thingies.
 
 [02:22:24] Art Bell:  
 I knew it.
@@ -2006,7 +2024,7 @@ No,
 No, I can see that. All right, well, sorry.
 
 [02:49:37] William Thomas:  
-Let's take the big one. People are always asking me, "Is this a way to cull the population?" Quick answer: No, it's not. It's too random. And when you spray pathogens from a high altitude, the sun deteriorates them, the atmosphere gets at them, and it just isn't effective. They disperse over a wide area. If you want to cull a population, I say theoretically use the vaccines.
+Let's take the big one. People are always asking me, "Is this a way to cull the population?" Quick answer: No, it's not. It's too random. And when you spray pathogens from a high altitude, the sun deteriorates them, the atmosphere gets at them, and it just isn't effective. They disperse over a wide area. If you want to cull a population, I say theoretically use the vaccines. That's targeted.
 
 [02:50:01] Art Bell:  
 Well, there might be some terrorists out there, William, who would like to cull the population, and I wonder if our government has investigated the possibility of mass inoculations. And I know the last man could imagine anything like that, but I mean, let's assume a really bad flu.

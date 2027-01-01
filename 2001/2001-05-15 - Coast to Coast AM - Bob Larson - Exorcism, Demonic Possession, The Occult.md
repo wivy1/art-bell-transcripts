@@ -161,7 +161,13 @@ At that point, the animation of the will or the process of the moral defense of 
 So then, these guests that I've had, they're all. I've challenged them again and again and again on this point, and they always say, "No, no, it's safe." You're saying, "No, no, it is not safe."
 
 [00:14:28] Bob Larson:  
-Well, I remember one particular gentleman, you know, talking about the typical experience of floating above your body, seeing the cord. Sometimes they describe it as a silver cord or whatever attached. He's up there, and he saw this dark shadow moving toward his body, and he knew that he had to get back there quick, or that thing was going to get in, and it was a race for him to get back before this dark shadow came into it.
+Well, I remember one particular gentleman, you know, talking about the typical experience of floating above your body, seeing the cord. Sometimes they describe it as a silver cord or whatever attached.
+
+[00:14:38] Art Bell:  
+That's right.
+
+[00:14:38] Bob Larson:  
+He's up there, and he saw this dark shadow moving toward his body, and he knew that he had to get back there quick, or that thing was going to get in, and it was a race for him to get back before this dark shadow came into it.
 
 [00:14:55] Art Bell:  
 Strange, you would say, dark shadow. You know, that's something else that I've been really-I, you heard my first hour, I think, right?

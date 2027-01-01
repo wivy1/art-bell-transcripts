@@ -1243,7 +1243,13 @@ What could have fired a missile into the Pentagon? Not the commercial airliner.
 No, no, no. It would have had to be a small jet. In fact, here's an interesting detail I'll give you that I covered in the World Affairs Brief about this issue. When you look at the Pentagon video of the explosion and the going on, there's something very obvious about it. One, there's no large size aircraft crashing into the building. Now, granted, it's an edited piece of work. It doesn't show all the frames.
 
 [01:45:18] Art Bell:  
-All right. No, no. So you believe that no plane crashed into it?
+All right.
+
+[01:45:19] Joel Skousen:  
+But there's a -
+
+[01:45:19] Art Bell:  
+No, no. So you believe that no plane crashed into it?
 
 [01:45:22] Joel Skousen:  
 No, no, no. That's not what I'm saying.

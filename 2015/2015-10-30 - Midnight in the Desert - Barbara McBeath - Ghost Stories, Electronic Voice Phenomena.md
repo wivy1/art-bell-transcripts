@@ -311,7 +311,7 @@ Well, my partner goes, "Is that real?" I said, "I don't know." Well, by the time
 I take it though she was close enough, you got a good look.
 
 [00:30:17] Caller 1:  
-Oh, I could identify her in a lineup, and in fact, it was. And I'll tell you how busy we were. It was that happened, and we kind of just like, okay. I mean, it's Las Vegas, we deal with that kind of stuff. It's kind of weird.
+Oh, I could identify her in a lineup, and in fact, it was. And I'll tell you how busy we were. It was that happened, and we kind of just like, okay. I mean, it's Las Vegas, we deal with that kind of stuff. It's kind of weird. So -
 
 [00:30:32] Art Bell:  
 I don't want to think that, but okay.
@@ -389,13 +389,19 @@ Good to be talking to you again, sir. Okay. Well, my story takes place in the mi
 A what?
 
 [00:33:18] Caller 2 (Ed):  
-A coffin. A coffin.
+A coffin.
 
 [00:33:19] Art Bell:  
-A coffin. Oh my God!
+A coffin.
 
-[00:33:22] Caller 2 (Ed):  
-This was the you know inner city in New Jersey. Homes were from the mid to late 1800s, early 1900s. So you know there was a small backyard. So long story short, with that ended up being a toddler. They looked into it, the authorities. When it was done, back to 100 years, 100 or so years ago, it was done properly. Nobody knew it was there. Fast forward about six -
+[00:33:19] Caller 2 (Ed):  
+In the -
+
+[00:33:20] Art Bell:  
+A coffin. Oh God!
+
+[00:33:21] Caller 2 (Ed):  
+Now, this was - this was the you know inner city in New Jersey. Homes were from the mid to late 1800s, early 1900s. So you know there was a small backyard. So long story short, with that ended up being a toddler. They looked into it, the authorities. When it was done, back to 100 years, 100 or so years ago, it was done properly. Nobody knew it was there. Fast forward about six -
 
 [00:33:47] Art Bell:  
 Not what I want to find when I go digging in my backyard.
@@ -860,7 +866,13 @@ Whatever happened to me, I'm safe because my parents were in the hallway right a
 Hi. Wow. Okay. Well, I don't know what to say about that except you were one brave little seven-year-old.
 
 [00:57:26] Caller 4:  
-I'm much less brave now than then.
+I'm much less brave now -
+
+[00:57:28] Art Bell:  
+Hmm.
+
+[00:57:28] Caller 4:  
+Than then. Let me tell you.
 
 [00:57:29] Art Bell:  
 I take it. I take it that eventually this older black lady was just suddenly gone.
@@ -1662,7 +1674,13 @@ It went into the garbage can and came flying back out.
 Oh God! I take it that that kind of activity was not frequent, because you just couldn't keep doing this if it was.
 
 [01:40:02] Barbara McBeath:  
-We've had quite a bit of activity that we've witnessed. Yes.
+We've had quite a bit of activity -
+
+[01:40:05] Art Bell:  
+Really?
+
+[01:40:05] Barbara McBeath:  
+That we've witnessed. Yes.
 
 [01:40:07] Art Bell:  
 Well, then you guys had iron spines. That's all I can say. All right, let's do one more, and then we'll take a ghost story. So, number seventeen.

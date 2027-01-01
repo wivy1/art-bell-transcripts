@@ -1138,13 +1138,19 @@ Is it enough to keep you awake at times?
 It don't keep me awake, but we've had I've had you know neighbors and stuff you know down the road from me. They've moved out of town.
 
 [01:12:46] Art Bell:  
-Well,
+Well, the-
 
 [01:12:47] Caller 11 (Mark):  
 Abandoned their houses.
 
 [01:12:48] Art Bell:  
-Yep, the effects of low frequencies on the human psyche and brain are pretty well documented. And you get dizzy, you get nausea, you it disrupts you.
+Yep, the effects of low frequencies on, on the human psyche-
+
+[01:12:52] Caller 11 (Mark):  
+They've-
+
+[01:12:52] Art Bell:  
+And, and brain are pretty well documented. And you get dizzy, you get nausea, you it disrupts you.
 
 [01:12:59] Caller 11 (Mark):  
 But there's been, you know, people have, you know, their plaster crack in their house, and
@@ -1657,7 +1663,13 @@ Oh my gosh! Yes, and that happened within the past few years. I was okay. I was 
 Okay.
 
 [01:37:16] Caller 14:  
-And what had happened is, is this young man kept coming to me in a vision, kept asking me if I'd be his mother. And the boy was blonde and had pimples on his face and everything. And I, and after like the third time of him asking me this, I said, "Well, show me your father," you know. Oh, and in my vision, I saw a beautiful man with eyes that looked right through me.
+And what had happened is, is this young man kept coming to me in a vision, kept asking me if I'd be his mother. And the boy was blonde and had pimples on his face and everything. And I, and after like the third time of him asking me this, I said, "Well, show me your father," you know. Oh, and-
+
+[01:37:36] Art Bell:  
+Good point.
+
+[01:37:36] Caller 14:  
+And in my vision, I saw a beautiful man with eyes that looked right through me.
 
 [01:37:41] Art Bell:  
 Yes,
@@ -1966,7 +1978,7 @@ Off him. Yes. Yes, it did. So the last time when I look at the ceiling, I got so
 Yes.
 
 [01:53:14] Caller 17:  
-And I look at him, and the next thing I know,
+And I look at him, and the next thing I know, I was-
 
 [01:53:17] Art Bell:  
 Boom! You're back.
@@ -2071,13 +2083,13 @@ And it stuck straight out, kind of like
 Like you got an electric shock.
 
 [01:56:53] Caller 18:  
-Like an electric shock. I never thought of it that way.
+Like an electric shock. I never thought of it that way. You, you betcha.
 
-[01:56:56] Art Bell:  
-You betcha.
+[01:56:57] Art Bell:  
+Okay.
 
 [01:56:57] Caller 18:  
-Okay. That's it.
+That's it.
 
 [01:56:58] Art Bell:  
 All right.
@@ -2389,16 +2401,22 @@ We hear the whole damn thing.
 I wonder if anybody recorded it.
 
 [02:22:10] Caller 20:  
-I would hope not.
+I, I would hope not. I mean-
 
 [02:22:12] Art Bell:  
-I'm sure you would have not.
+I'm sure you would hope not.
 
 [02:22:13] Caller 20:  
-I'm humiliated, appalled,
+You know what? I'm humiliated and appalled, and-
 
 [02:22:15] Art Bell:  
-And that's an incredible story. And so then they're frightened. Well, then there really were witnesses. Then, in a way,
+That's an incredible story. And, and so then there-
+
+[02:22:17] Caller 20:  
+I'm frightened. Well, then-
+
+[02:22:19] Art Bell:  
+There really were witnesses then, in a way.
 
 [02:22:21] Caller 20:  
 Well, yeah. At one point, finally, I when I came back to myself, I had thrown my arm over and knocked the radio, the base unit, and it just he disappeared. And but the radio was still on. And of course, as soon as I could move and come into my senses, I took my finger off the key. And the next thing I heard were these two other folks. And first, it was real quiet, and it was a woman, an elderly woman. It sounded like she couldn't sleep either, and she says, "Well, I never." And then there was this older gent, and he says, "I've been listening to this here radio for 40 years, and I ain't never heard nothing like that."

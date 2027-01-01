@@ -189,7 +189,7 @@ All right, back now to our story. And a lot of you will not have heard the origi
 Now, Professor Courtney Brown from Emory University is on the line. And Professor, before we get going with our session, I want to ask you permission to be able to play. On that day, I, as a you know, courtesy, I called the professor and I said, "Look," on his answering machine, "we're going to release this tomorrow. I wanted you to know that." And he then made a return call to me. Courtney, I want permission, if you would give it, for me to replay that return call that you made to me.
 
 [00:24:46] Courtney Brown:  
-I don't remember exactly how I phrased that. I certainly didn't phrase it with the intention of it being broadcast. I don't remember anything.
+Art, I don't remember exactly how I phrased that. I certainly didn't phrase it with the intention of it being broadcast. I don't remember anything bad-
 
 [00:24:56] Art Bell:  
 No, I didn't- I didn't say I was going to broadcast it unless you give me permission. I just think that the people have the right to hear what it is you said to me on the day before I released the photograph. If you don't want me to play it, if you will,
@@ -321,10 +321,10 @@ Okay. As you see on that star, the- on that image, the stars are not trailed. Th
 A large university-sized telescope.
 
 [00:34:04] Olivier Hainaut:  
-Yes. Yes. Not a smaller telescope. A real big telescope.
+Yes. Yes. Not a- not a small amateur telescope. A real big telescope.
 
-[00:34:09] Art Bell:  
-What size is your telescope?
+[00:34:08] Art Bell:  
+What s- What size is your telescope?
 
 [00:34:12] Olivier Hainaut:  
 The one at University of Hawaii is 2.2 meters. That's 88 inch.
@@ -1113,7 +1113,13 @@ I am not an astronomer. I am saying that Nobel Prize winners have been known to 
 Either way, there's a thousand miles of difference between a mistake and fraud.
 
 [01:09:47] Courtney Brown:  
-Well, I agree with that. We apparently have found out it's not real. Now look, we have gone through this. We have a picture that's apparently fraud. You might as well assume that the other ones are. We have not done anything with the other ones.
+Well, I agree with that. We apparently have found out that the picture is fraud.
+
+[01:09:48] Whitley Strieber:  
+The picture is a construction. It's not real.
+
+[01:09:51] Courtney Brown:  
+Now look, we have gone through this. We have a picture that's apparently fraud. You might as well assume that the other ones are. We have not done anything with the other ones.
 
 [01:10:01] Whitley Strieber:  
 I think that the public has a right to see the other ones.
@@ -1130,13 +1136,16 @@ We're just saying we want to follow the trail, and if you won't let us follow th
 [01:10:22] Courtney Brown:  
 Finish the sentence. Art, you're then going to say, "Then the buck stops here," and you're going to accuse me of doing-
 
+[01:10:27] Whitley Strieber:  
+No, I- I-
+
 [01:10:27] Art Bell:  
-I'm not going to. No, I'm not.
+I'm not going to. No, I'm not. I'm- I'm going to-
 
 [01:10:29] Courtney Brown:  
 Or you're going to find, or somebody else will accuse me of doing the fraud.
 
-[01:10:32] Art Bell:  
+[01:10:32] Whitley Strieber:  
 No.
 
 [01:10:32] Courtney Brown:  
@@ -1227,7 +1236,13 @@ Either now or in the next life?
 Because I don't, I'm not going to go back to this guy.
 
 [01:15:58] Art Bell:  
-If this man embarrassed you, as you suggest, then it was an obvious disinformation attempt, something to either slam remote viewing, slam Courtney Brown. So why in the hell would you want to protect his name?
+If this man embarrassed you, as you suggest, then it was an obvious disinformation attempt, something to either slam remote viewing,
+
+[01:16:07] Courtney Brown:  
+On somebody's part, it was an-
+
+[01:16:08] Art Bell:  
+slam Courtney Brown. So why in the hell would you want to protect his name?
 
 [01:16:12] Courtney Brown:  
 Because I don't do what was done to me.
@@ -1309,10 +1324,10 @@ By not allowing us to follow the truth, you are going to make that true, Courtne
 I don't.
 
 [01:19:16] Whitley Strieber:  
-Yeah, you're hurting yourself by doing that, and I don't.
+You're- Yeah, you're hurting yourself by doing that, and I don't quite understand why.
 
 [01:19:18] Courtney Brown:  
-I am making them understand why. Because I view the future of releasing the rest of those photographs as just a nightmare. I don't see it as anything productive other than a witch hunt, and the thing is going to be ultimately futile.
+I am making that choice because I- because I view the future of releasing the rest of those photographs as just a nightmare. I don't see it as anything productive other than a witch hunt, and the thing is going to be ultimately futile.
 
 [01:19:31] Art Bell:  
 There on it.
@@ -1511,13 +1526,19 @@ If we were not sincere in that information that was given to us, put two and two
 I accept that.
 
 [01:29:42] Courtney Brown:  
-Yes. We have mud on our face now, but you know what? And you haven't said this in the whole show, but please, your listeners, understand this. Whoever did this was going after our remote viewing data on the Hale-Bopp, and there's a reason. I can't stand by this photograph. I don't know why someone did. I don't know why. Someone sent us some picture that the frauds and someone tried to give us this disinformation and associate us with it. But the reason was, they tied it to the Hale-Bopp remote viewing data. That data I will stand by. That's ours. That came out of our shop. That's good data. There was a ship out there.
+Yes. We have mud on our face now, but you know what? And you haven't said this in the whole show, but please, your listeners, understand this. Whoever did this was going after our remote viewing data on the Hale-Bopp, and there's a reason. I can't stand by this photograph. I don't know why someone did. I don't know why. Someone sent us some picture that the frauds and someone tried to give us this disinformation and associate us with it. But the reason was, they tied it to the Hale-Bopp remote viewing data. That data I will stand by. That's ours. That came out of our shop. That's good data.
+
+[01:30:17] Art Bell:  
+Well, that's-
+
+[01:30:17] Courtney Brown:  
+There was a ship out there, and that's the data.
 
 [01:30:18] Art Bell:  
 Okay, but that is- that has nothing to do with this, Courtney.
 
 [01:30:21] Courtney Brown:  
-It does. It's the motivation. It's the motive for why this was done.
+It does. It's the motivation. It's the motive for why this fraud was done.
 
 [01:30:24] Art Bell:  
 All right, then it ought- All right, fine. Then it ought to be the motive, Courtney, for you to straighten this out and let the public realize that it was not you, or it was not Prudence, or it was not somebody else that created this photograph. You say again and again and again this was sent to you by the astronomer.
@@ -1763,10 +1784,10 @@ Yes.
 And then when we do, we can probably find out why they did it.
 
 [01:42:09] Whitley Strieber:  
-Well, it's an enormous struggle to get to the truth with things like this always, and it seems to be made much harder in this case. And it's sad that that's the case that that's true. But I want to just to remind this particular listener that remote viewing, as I said earlier, is absolutely real, and we do not want the remote viewing process to be given a bad name because these other questions have arisen any more than we wanted to toss out the baby with the bathwater.
+Well, it's an enormous struggle to get to the truth with things like this always, and it seems to be made much harder in this case. And it's sad that that's the case that that's true. But I want to just to remind this particular listener that remote viewing, as I said earlier, is absolutely real, and we do not want the remote viewing process to be given a bad name because these other questions have arisen any more than we wanted to toss out the baby with the bathwater, which was-
 
 [01:42:41] Art Bell:  
-That's absolutely correct, but that's liable to be the net effect of this.
+That- That's absolutely correct, but that's liable to be the net effect of this.
 
 [01:42:44] Whitley Strieber:  
 That's what's worrying me. That it will. And after all, the Farsight Institute, as far as I know, is the only really large-scale organization teaching this. There are other people teaching it, but they do it on a much smaller scale. And I think it's unfortunate.

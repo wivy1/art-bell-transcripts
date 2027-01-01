@@ -334,7 +334,13 @@ You're talking about a great evil coming our way, and you go to me. Thanks.
 Sorry, man.
 
 [00:34:20] Caller 7 (Matt):  
-No, Art. First off, it's an honor and a privilege to be on with you once again. And if you and Airyn are ever in St. Pete, you have an open invitation to dinner.
+Oh, no, Art. First off, it's an honor and a privilege to be on with you once again.
+
+[00:34:24] Art Bell:  
+Thank you.
+
+[00:34:24] Caller 7 (Matt):  
+And if you and Airyn are ever in St. Pete, you have an open invitation to dinner.
 
 [00:34:28] Art Bell:  
 Well, you know, I'm going to have to bring her to Florida because the climate would remind her of the Philippines.
@@ -1533,7 +1539,7 @@ It makes you think, doesn't it?
 Yeah, it does.
 
 [02:29:28] Art Bell:  
-Okay, all right. Well, it does, and the whole concept of a longer time frame certainly fits in with this whole creation evolution business. And I've always thought, Doctor, that the fact that evolution is real and all this time really has passed does not does not preclude God's hand being still behind it all, right? And then what it comes down to?
+Okay, all right. Well, it does, and the whole concept of a longer time frame certainly fits in with this whole creation evolution business. And I've always thought, Doctor, that the fact that evolution is real and all this time really has passed does not does not preclude God's hand being still behind it all, right? Isn't that what it comes down to?
 
 [02:29:58] T. Lee Baumann:  
 Absolutely, I am in total agreement, Art.
