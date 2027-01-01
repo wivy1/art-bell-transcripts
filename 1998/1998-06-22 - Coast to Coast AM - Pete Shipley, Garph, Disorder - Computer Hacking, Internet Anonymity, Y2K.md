@@ -2053,8 +2053,11 @@ They flat out denied the second time that it happened, even though it did, becau
 [02:09:12] Art Bell:  
 Really?
 
-[02:09:13] Disorder:  
-There's a similar case in the hacking world that counts.
+[02:09:13] Pete Shipley:  
+There's a similar case...
+
+[02:09:14] Disorder:  
+In the hacking world, that counts.
 
 [02:09:16] Pete Shipley:  
 There's a similar case at a trade show about 12 years ago. I think it was maybe 15. At a trade show, these people set up a quote secure computer. They said, "If you can get in and obtain this secured file, you win a color TV."

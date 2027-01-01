@@ -44,7 +44,7 @@ I'm saying, how can you measure that unless you're using whatever kind of comput
 Okay. How about this? 1970 to 2002, 12% of the Earth's forest cover is gone since then.
 
 [00:25:34] Caller 1 (Chris):  
-Again-
+Again, computer models.
 
 [00:25:35] Art Bell:  
 No, no, no, no. This time, no, no, no. Oh no! This time, you have satellites, sir. Satellites look down, and they can precisely tell you how much forest is there.

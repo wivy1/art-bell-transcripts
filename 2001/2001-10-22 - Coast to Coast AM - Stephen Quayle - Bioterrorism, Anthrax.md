@@ -131,7 +131,7 @@ I'm sure they have, but that could explain some of the incidental incidents. I d
 You know, the whole thing just sort of feels wrong, doesn't it, to you?
 
 [00:21:01] Caller 3 (Mark):  
-I don't trust the thing that comes out of a Washington bill. That's for sure.
+I don't trust a thing that comes out of Washington's mouth. That's for sure.
 
 [00:21:06] Art Bell:  
 Yeah.

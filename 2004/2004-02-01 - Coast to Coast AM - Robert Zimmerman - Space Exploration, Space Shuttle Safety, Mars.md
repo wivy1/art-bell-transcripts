@@ -1808,7 +1808,13 @@ What?
 Fresh plants?
 
 [01:42:19] Robert Zimmerman:  
-Yes, yes, yes. It's a salad bowl. The Gail Bingham out of the Utah State University is one of the major space agricultural researchers in the world, and he's been trying for many years to do this kind of research with NASA, but the bureaucracy is too difficult. It takes 10 years to get a project going.
+Yes, yes, yes. It's a salad bowl. The Gail Bingham out of the Utah State University is one of the major space agricultural researchers in the world, and he's been trying for many years to do this kind of research with NASA, but the bureaucracy is too difficult. It takes forever.
+
+[01:42:33] Art Bell:  
+What the hell are they worried about?
+
+[01:42:34] Robert Zimmerman:  
+Might take 10 years to get a project going.
 
 [01:42:36] Art Bell:  
 What the hell are they worried about that something will mutate in the tomato grown?
