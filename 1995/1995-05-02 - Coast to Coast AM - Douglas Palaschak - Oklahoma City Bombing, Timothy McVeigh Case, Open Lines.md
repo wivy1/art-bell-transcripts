@@ -3505,7 +3505,7 @@ Hi, Art. This is Tony, the law student.
 Hello.
 
 [03:15:48] Caller 55 (Tony):  
-I hope I'm not disqualified by my earlier facts from speaking on your program.
+I hope I'm not disqualified by my earlier fax from speaking on your program.
 
 [03:15:52] Art Bell:  
 No, of course not.

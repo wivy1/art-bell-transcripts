@@ -1929,7 +1929,7 @@ She said, "Well, she said that it's like a little monkey and it eats cars and it
 Doesn't eat cars. It scratched up a car down in Florida.
 
 [01:46:58] Caller 22 (Cletus):  
-Okay. Well, she said it. I thought she read it in tabloids. I didn't listen to that part of your show. I never heard that.
+Okay. Well, she said it ate it. I thought she read it in tabloids. I didn't listen to that part of your show. I never heard that.
 
 [01:47:04] Art Bell:  
 Yeah. No, it didn't eat the car.
