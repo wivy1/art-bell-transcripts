@@ -275,13 +275,13 @@ In other words, the way he looked, the way he was-
 Yeah, he hasn't been running anything.
 
 [00:15:25] Art Bell:  
-The whole thing was pathetic. Yeah, I think there's so many terrorists streaming into Iraq right now that you're absolutely right, and most of them are motivated not for Saddam one way or the other, but against us. Against
+The whole thing was pathetic. Yeah, I think there's so many terrorists streaming into Iraq right now that you're absolutely right, and most of them are motivated not for Saddam one way or the other, but against us.
 
 [00:15:40] Caller 6:  
-Al Qaeda, you know.
+I think it's Al Qaeda, you know.
 
 [00:15:42] Art Bell:  
-Yeah, right on. I absolutely agree. Why they weren't there? Perhaps Al Qaeda was not, 9/11 was not all sprung from Iraq. But they're sure they are now because they've been streaming in.
+Yeah, right on. I absolutely agree. Why, they weren't there. Perhaps Al Qaeda was not- 9/11 was not all sprung from Iraq. But they're sure there now because they've been streaming in.
 
 [00:15:54] Caller 6:  
 I agree.
