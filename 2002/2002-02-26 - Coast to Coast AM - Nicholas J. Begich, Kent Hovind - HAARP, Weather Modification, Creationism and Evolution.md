@@ -998,7 +998,7 @@ Well, the people who examined it said it was a plesiosaurus, which is a swimming
 Oh my God! How big is this thing? I see the people in the background.
 
 [01:02:34] Kent Hovind:  
-Yeah, the neck.
+Yeah, the neck was twenty-
 
 [01:02:35] Art Bell:  
 So you've got a reference. My God, this thing is gigantic.

@@ -3375,7 +3375,7 @@ What- by the way,
 Yes.
 
 [02:18:09] Art Bell:  
-Our president, our president, has had a lot to say on cloning in the last few days, saying no government money and enjoining the private sector across three countries. Right? He's asking the private sector not to clone. What has your government in Canada had to say on the subject? Surely something.
+Our president, our president, has had a lot to say on cloning in the last few days, saying no government money and enjoining the private sector. 'Course we're free countries, right? He's asking the private sector not to clone. What has your government in Canada had to say on the subject? Surely something.
 
 [02:18:28] Caller 45:  
 Well, I think they're trying to get legislation to ban it altogether.
