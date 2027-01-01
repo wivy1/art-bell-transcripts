@@ -1552,7 +1552,7 @@ And very experienced, know what they're doing. With regard to aliens, Ingo Swann
 Okay, not related to, but not certainly. Your psychic abilities are not prohibited at looking at that subject.
 
 [02:27:06] Russell Targ:  
-Well, no, certainly not. That is part of the evidence that we are not a purely material entity. Is the fact that there is data for the survival of bodily death? As F.W. Myers' great book on Human Personality talks about his experiences with mediums getting very, very good information about people who have died, and Ian Stevenson has similar experience about children who remember past lives. The evidence that some aspect of our awareness survives is quite good.
+Well, no, certainly not. That is, part of the evidence that we are not a purely material entity is the fact that there is data for the survival of bodily death. As F.W. Myers' great book on Human Personality talks about his experiences with mediums getting very, very good information about people who have died, and Ian Stevenson has similar experience about children who remember past lives. The evidence that some aspect of our awareness survives is quite good.
 
 [02:27:47] Art Bell:  
 Is that a subject, Russell, that you've targeted yourself or had others target?

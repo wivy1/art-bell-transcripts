@@ -441,7 +441,7 @@ Oh, definitely, Art. And I do apologize that this is such a lengthy story.
 That's okay. Go, go right ahead.
 
 [00:46:27] Caller 1 (Kate):  
-A lot I'm leaving out, but just the gist of it is that was the last time I saw him. But in during the conversation on my lunch hour, I let him know that I knew his name was not Roger, and I said, "I know you feel that we're being watched, so why don't you just blink your eyes once for yes, twice for no." So the conversation was, "You were at Roswell." He blinked once for yes. I said, "The stories that we have heard over the forty some odd years, fifty some odd years, are they all true?" He blinked twice for no. I said, "Was there a crash of a UFO?" He blinked once. The gist of it was that a little less than a fourth of the information that's out there is correct? He said the rest of it is not correct.
+A lot I'm leaving out, but just the gist of it is that was the last time I saw him. But in during the conversation on my lunch hour, I let him know that I knew his name was not Roger, and I said, "I know you feel that we're being watched, so why don't you just blink your eyes once for yes, twice for no." So the conversation was, "You were at Roswell." He blinked once for yes. I said, "The stories that we have heard over the forty some odd years, fifty some odd years, are they all true?" He blinked twice for no. I said, "Was there a crash of a UFO?" He blinked once. The gist of it was that a little less than a fourth of the information that's out there is correct. He said the rest of it is not correct.
 
 [00:47:24] Art Bell:  
 Even a fourth ain't bad.

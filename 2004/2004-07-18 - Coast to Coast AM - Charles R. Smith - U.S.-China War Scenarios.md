@@ -965,7 +965,7 @@ One of the very first problems that we found was that our military commanders we
 Well, to that I would say good. I hope everybody is very nervous about the prospect of nuclear war.
 
 [01:12:57] Charles R. Smith:  
-Precisely. On the other hand, when you're looking at an opponent, in this case, like the Chinese General Xiong Guangkai, General Xiong was number two commander. Is the number two commander in the Chinese military? He made a very open statement that if we got in their way over Taiwan, that they would be perfectly willing to vaporize Los Angeles.
+Precisely. On the other hand, when you're looking at an opponent, in this case, like the Chinese General Xiong Guangkai, General Xiong was number two commander - is the number two commander in the Chinese military. He made a very open statement that if we got in their way over Taiwan, that they would be perfectly willing to vaporize Los Angeles.
 
 [01:13:22] Art Bell:  
 I recall that.
