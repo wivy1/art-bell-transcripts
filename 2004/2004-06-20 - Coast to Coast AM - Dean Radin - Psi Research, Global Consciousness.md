@@ -858,7 +858,7 @@ One of the things that he was looking into, and I have to preface this by saying
 Oh yes, indeed.
 
 [00:58:20] Dean Radin:  
-Okay, so he was on a number of quick reaction responses to calls for something as funny happening with the cattle?
+Okay, so he was on a number of quick reaction responses to calls for "Something is funny happening with the cattle."
 
 [00:58:30] Art Bell:  
 Yes.

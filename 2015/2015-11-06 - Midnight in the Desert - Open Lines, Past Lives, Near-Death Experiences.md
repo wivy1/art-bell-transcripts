@@ -1362,7 +1362,7 @@ Well, certainly it'd be a test of faith, yes.
 Yeah, sure would. Well, it's nice talking to you. First time I've ever called.
 
 [01:10:15] Art Bell:  
-Okay. Well, thank you, and please call again. Yes, I would call that a test of faith, not the right kind, but definitely a test of faith. Oh, I believe in reincarnation, really. Well, under those circumstances, what are you doing here? You should be offing yourself, right, and trying to find out if it's a real or not, and have your do-over. Why don't people do it? Well, because you can't quite always be sure. All right, let's go to Gloucester, I believe it is. Where's that? Vermont?
+Okay. Well, thank you, and please call again. Yes, I would call that a test of faith, not the right kind, but definitely a test of faith. "Oh, I believe in reincarnation." Really? Well, under those circumstances, what are you doing here? You should be offing yourself, right, and trying to find out if it's a real or not, and have your do-over. Why don't people do it? Well, because you can't quite always be sure. All right, let's go to Gloucester, I believe it is. Where's that? Vermont?
 
 [01:10:50] Caller 20:  
 Oh, it's in Virginia, Art.
