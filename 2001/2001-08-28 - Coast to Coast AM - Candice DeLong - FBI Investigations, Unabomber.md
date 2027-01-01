@@ -422,7 +422,7 @@ Well, you have to be intuitive. I don't know when I, you know, I don't want to. 
 This fellow we've got him on TV down here now, John Edwards.
 
 [00:28:30] Art Bell:  
-Oh yes, of course. John started off on the Science Fiction Channel, and now he's in syndication, and apparently has reached all the way to Australia. John Edwards says he talks to the other side. You know, I don't know. I think there is another side. I think I'm pretty well convinced of that. I doubt that our energy ceases, so I really tend to believe, you know, there is a place where we go, or a time, or maybe it's no time and no place, but a place where our consciousness resides after physical death. I'm more cautious about those who claim to speak to that side. But maybe. Wildcard line, you're on the air. Hello.
+Oh yes. Oh yes, of course. John started off on the Science Fiction Channel, and now he's in syndication, and apparently has reached all the way to Australia. John Edwards says he talks to the other side. You know, I don't know. I think there is another side. I think I'm pretty well convinced of that. I doubt that our energy ceases, so I really tend to believe, you know, there is a place where we go, or a time, or maybe it's no time and no place, but a place where our consciousness resides after physical death. I'm more cautious about those who claim to speak to that side. But maybe. Wildcard line, you're on the air. Hello.
 
 [00:29:24] Caller 6 (John):  
 Yes. Good evening, Art. It's John in Scottsdale.
@@ -1424,7 +1424,7 @@ You didn't do that, huh?
 No, no. Despite what Hollywood would have you think about cops and agents slapping people around and using.
 
 [01:20:45] Art Bell:  
-Wait a minute! You don't slap people?
+Wait a minute! You don't slap people around?
 
 [01:20:47] Candice DeLong:  
 Not my professional life, no.
@@ -2345,7 +2345,13 @@ You know, or say, "Hey, buddy, have you got a? You know, can you spare a dime? C
 Okay.
 
 [02:03:23] Candice DeLong:  
-I believe she, from everything I read, seriously mentally ill, psychotically depressed. Does she try to hide it? No. Does she go on the lam? No. She kills her children one by one. Hey, I'm a mother. I can't. I can understand kept being angry, but come on. And then calls her husband, and then calls the police, and tells them what she did. She had a history of mental illness. She was on a major antipsychotic medication, Haldol, and now people are calling for her to be hung and executed because of what she did. I'll tell you who I tell you. Not everybody associated with that horrible crime is in jail. The husband and the doctor should be in the jail.
+I believe she, from everything I read, seriously mentally ill, psychotically depressed. Does she try to hide it? No. Does she go on the lam? No. She kills her children one by one. Hey, I'm a mother. I can't. I can understand kept being angry, but come on. And then calls her husband, and then calls the police, and tells them what she did.
+
+[02:03:43] Art Bell:  
+Mm-hmm.
+
+[02:03:44] Candice DeLong:  
+She had a history of mental illness. She was on a major antipsychotic medication, Haldol, and now people are calling for her to be hung and executed because of what she did. I'll tell you who I tell you. Not everybody associated with that horrible crime is in jail. The husband and the doctor should be in the jail.
 
 [02:04:04] Art Bell:  
 Well, it's it is a very fine line. I mean, really, in a way, what Bundy did and what she did both could be classified one way or the other as so deviant from normal as to be dubbed mental illness.

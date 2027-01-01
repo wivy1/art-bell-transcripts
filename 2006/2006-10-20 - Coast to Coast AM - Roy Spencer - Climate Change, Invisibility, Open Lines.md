@@ -249,10 +249,10 @@ And you saved my life by giving me something to listen to.
 Well, how did I save your life? You were ill at the time, or what?
 
 [00:48:24] Caller 1:  
-Yeah, I had heart problems and things.
+Yeah, I had heart - heart problems and things. But, um, I -
 
-[00:48:29] Art Bell:  
-But talk radio is absolutely wonderful. I mean, it just it passes the hours on the highway. It gets you through an illness. Instead of dwelling on what's wrong with you, you can sink your mind into what we're talking about. It's all true.
+[00:48:31] Art Bell:  
+Talk radio is absolutely wonderful. I mean, it just it passes the hours on the highway. It gets you through an illness. Instead of dwelling on what's wrong with you, you can sink your mind into what we're talking about. It's all true.
 
 [00:48:44] Caller 1:  
 Yep. You pulled me out of some of the worst depression that a man could sink into. But one of the things I want to talk about is this global warming thing.
@@ -468,7 +468,7 @@ Hello, Art.
 Yes. Hi.
 
 [01:03:39] Caller 6 (Mister Bill):  
-Hi, Mister Bill. Calling from -
+Hi, Mister Bill. Calling from Tuc-
 
 [01:03:41] Art Bell:  
 Mr. - Mr. Bill?
@@ -1040,10 +1040,10 @@ No, no, no, no, no. Listen.
 A very capitalistic idea. A lesbian Tupperware party.
 
 [01:29:43] Caller 12 (Robin):  
-I bet I could get rich.
+I bet I could - I bet I could get rich and meet the ladies at the -
 
 [01:29:44] J.C.:  
-And look at how this is why you are so deceptive, Mister Bell, because you could turn the Lord's words around and turn them into satanic propaganda. You truly are the devil's mouthpiece. This is an example right here of why you are so evil. And Missy, look. What you need to do is take off the flannel shirt, get into a church, and find a man. All you need is the right man that will change you back, turn you into a-
+Look at how - this is why you are so deceptive, Mister Bell, because you could turn the Lord's words around and turn them into satanic propaganda. You truly are the devil's mouthpiece. This is an example right here of why you are so evil. And Missy, look. What you need to do is take off the flannel shirt, get into a church, and find a man. All you need is the right man that will change you back, turn you into a-
 
 [01:30:11] Art Bell:  
 I'm sure that Robin would say that lesbianism is simply as natural to her as heterosexuality. Well, I won't say is to you because you don't want anything to do with sex, but to most other people, J.C.
@@ -1301,7 +1301,13 @@ Are you gonna? Are you gonna have relations with that there goat first?
 Probably.
 
 [01:35:56] J.C.:  
-I knew it. That's how they do it in Los Angeles.
+I knew it.
+
+[01:35:57] Caller 14 (Patrick):  
+I'll send you the pictures.
+
+[01:35:58] J.C.:  
+That's how they do it in Los Angeles.
 
 [01:35:59] Art Bell:  
 Goat aside for a moment. The goat aside for a moment. This might interest you, J.C. Invisibility just around the corner. Caller, what would you do if you could become invisible?
@@ -1487,10 +1493,10 @@ Oh yes, you're right on because, I mean, I think that that was actually probably
 Well, at least he's equally disrespectful to all. Listen, if you had an opportunity to be invisible, dear, what would you do with it? Now, say you were invisible for a day.
 
 [01:43:08] Caller 16 (Sage):  
-Oh my goodness! Wow, I would.
+Oh my goodness! Wow, I would - I guess I -
 
 [01:43:12] Art Bell:  
-I guess what we're after here is the naked truth. In other words, what you really would do? Would you?
+What - what we're after here is the naked truth. In other words, what you really would do. Would you - I mean -
 
 [01:43:19] Caller 16 (Sage):  
 Well, I really liked that Vegas idea. That sounded fabulous because I definitely am a gambler, gambling addict.
@@ -1973,13 +1979,13 @@ Yeah, they're just coming every three or four, every few seconds. It's unbelieva
 I don't think we're going to ever get past lesbian Tupperware parties. But that's just me.
 
 [02:06:07] Caller 23 (Greg):  
-That was funny. Oh, and we know he's listening right now, right?
+That was funny. Oh, and we know he's listening right now, right? So I could -
 
 [02:06:11] Art Bell:  
 Of course.
 
 [02:06:12] Caller 23 (Greg):  
-So I could tell him that. Don't judge. Lest you be judged, and he'll be punished seven times for it. Right?
+So I could tell him that. Don't judge, lest ye be judged, and he'll be punished seven times for it. Right?
 
 [02:06:19] Art Bell:  
 Well, that'll get him dialing.
@@ -2357,22 +2363,22 @@ And that laugh too - that you'd have to bring that laugh.
 Yeah, that'd be a good one. But I wanted to point out that, in a sense, we also we already have invisibility with people who practice astral projection and remote viewing and things like that.
 
 [02:34:12] Art Bell:  
-That may well be so, but the difference here is that you know, with astral projection, you can't seem to do any material things. With the kind of invisibility they're talking about here, you know, you could take the piece of Tupperware and float it by J.C.'s nose.
+That may well be so, but the difference here is that you know, with astral projection, you can't seem to do any material things.
 
-[02:34:28] Caller 30 (Beatrice):  
-Yes, that's right.
+[02:34:23] Caller 30 (Beatrice):  
+That's -
+
+[02:34:23] Art Bell:  
+With the kind of invisibility they're talking about here, you know, you could take the piece of Tupperware and float it by J.C.'s nose.
+
+[02:34:26] Caller 30 (Beatrice):  
+Uh-huh. Yes. Yes, that's right.
 
 [02:34:29] Art Bell:  
 That would be the difference.
 
 [02:34:31] Caller 30 (Beatrice):  
-Yes.
-
-[02:34:32] Art Bell:  
-Huh.
-
-[02:34:32] Caller 30 (Beatrice):  
-Okay.
+Yes. Uh-huh. Okay.
 
 [02:34:32] Art Bell:  
 All right. Thank you very much for the call, and you have a good night. East of the Rockies, you're on the air.

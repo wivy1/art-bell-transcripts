@@ -53,7 +53,7 @@ All right, this is going to seem like a rude question, Mary, but I'm going to as
 Because you know what it felt like? It felt like my body was just overstuffed, and plus I had all this energy just flowing through my body.
 
 [00:13:35] Art Bell:  
-I know I've got all that. I mean, how do you know that it was sourced out? How do you know that it really was aliens? Now you say you saw Greys, and so again-
+I know I've got all that. But I mean, how do you know that it was sourced out? How do you know that it really was aliens? Now you say you saw Greys, and so again-
 
 [00:13:45] Caller 1 (Mary):  
 If I had not saw them, yeah, had I not seen them, I would have thought maybe it was just some bizarre episode. But I don't know how else to explain it.
@@ -1685,7 +1685,19 @@ Yes. They found out he was immortal.
 They found out Yushchenko was immortal?
 
 [01:35:42] Caller 14 (Monty):  
-Yes. It's a conspiracy by the European Union to weed out all of us mortals.
+Yes.
+
+[01:35:45] Art Bell:  
+And-
+
+[01:35:46] Caller 14 (Monty):  
+It's a conspiracy by the European Union
+
+[01:35:48] Art Bell:  
+Huh.
+
+[01:35:48] Caller 14 (Monty):  
+To weed out all of us mortals.
 
 [01:35:52] Art Bell:  
 You're immortal?
@@ -2129,10 +2141,16 @@ Yes.
 It was a whole different subject. I was listening to this lady. She was talking about these aliens' eyes. They actually come from a very bright place. That's why their eyes are so dark.
 
 [01:59:13] Art Bell:  
-Oh. You- How do you know this?
+Oh. You, you-
+
+[01:59:16] Caller 17 (Al):  
+Yep.
+
+[01:59:16] Art Bell:  
+How do you know this?
 
 [01:59:19] Caller 17 (Al):  
-Well, actually, I studied astral projection. I kind of got went back into the past. You know, traveling back through past lives, past time. I, in doing so, I ended up realizing that I come from another planet. I had went back throughout times in my life to the point to where I got back to where I wasn't here. I was someplace else. Actually, I believe I come from a planet called Carolan.
+Well, actually, I've studied astral projection. I kind of got- went back into the past. You know, traveling back through past lives, past time. I, in doing so, I ended up realizing that I come from another planet. I had went back throughout times in my life to the point to where I got back to where I wasn't here. I was someplace else. Actually, I believe I come from a planet called Carolan.
 
 [01:59:54] Art Bell:  
 So you're telling me all okay. We'll get to the name. You're telling me that you figured all this out from doing regressive therapy, going back to prior lives.
@@ -2261,10 +2279,16 @@ So you're telling me-
 I couldn't tell how it was held together, nothing, you know.
 
 [02:04:30] Art Bell:  
-You're telling me there's a device that you can put in vehicles or other things that will stabilize them at high speed.
+You're telling me there's a device that you can put in vehicles or other things that will
+
+[02:04:35] Caller 18 (Dale):  
+They use- Right.
+
+[02:04:35] Art Bell:  
+Stabilize them at high speed.
 
 [02:04:36] Caller 18 (Dale):  
-No power supply or nothing.
+No power supply or nothing. I mean-
 
 [02:04:38] Art Bell:  
 Make turns more possible than they were. This is a technology I've never heard of.

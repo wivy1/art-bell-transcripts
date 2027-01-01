@@ -631,10 +631,16 @@ What do you mean by hot fusion?
 All right, for 50 years.
 
 [01:03:11] George Noory:  
-And don't get too technical. All right,
+And don't get too technical.
 
-[01:03:13] Eugene Mallove:  
-This country has been working. A simple person. All right, this country has been working on a major project to tame what were thought to be the central reactions that are occurring in the core of stars, our sun, for example. And it's the same kind of reaction, generally speaking, that's in the hydrogen bomb, which of course is very powerful weapon. That's fusion, where you take light elements like hydrogen, use them together, and produce a heavier element such as helium, and they haven't succeeded. Of course, the hydrogen bomb is a success; it works. But taming it so that you can capture that kind of multi-million degree heat, a multi-million degree reaction in hot plasmas at hundreds of millions of degrees, and putting it in magnetic fields and so forth and so on, or shooting lasers at the various ways that they've tried in this high energy approach, that has never produced a practical reactor.
+[01:03:12] Eugene Mallove:  
+All right, this country has been working.
+
+[01:03:13] George Noory:  
+I'm a simple person.
+
+[01:03:14] Eugene Mallove:  
+All right, this country has been working on a major project to tame what were thought to be the central reactions that are occurring in the core of stars, our sun, for example. And it's the same kind of reaction, generally speaking, that's in the hydrogen bomb, which of course is very powerful weapon. That's fusion, where you take light elements like hydrogen, fuse them together, and produce a heavier element such as helium, and they haven't succeeded. Of course, the hydrogen bomb is a success; it works. But taming it so that you can capture that kind of multi-million degree heat, a multi-million degree reaction in hot plasmas at hundreds of millions of degrees, and putting it in magnetic fields and so forth and so on, or shooting lasers at the various ways that they've tried in this high energy approach, that has never produced a practical reactor.
 
 It has produced lots of academic research, lots of billions of dollars of tax money, and it got nowhere and is getting nowhere. And as they say in a joke, hot fusion is the energy of the future and always will be. Okay.
 
@@ -966,10 +972,40 @@ The pipes… they're there… you don't need… Yeah, everything's there. Okay, 
 How much do you think the generator would cost?
 
 [01:33:18] Eugene Mallove:  
-I think in the beginning they would cost less than 10,000, and I think eventually they would cost probably less than or approximately what a current heating system.
+I think in the beginning they would cost less than 10,000, and I think eventually they would cost probably less than or approximately what a current heating system would co-
 
 [01:33:36] George Noory:  
-Well, here's the thing, though. Americans might say, "Well, it's him spending one hundred and fifty dollars a month for electricity. I'm spending about one hundred and twenty dollars a month for natural gas. That's two hundred and seventy. So I'm spending about three grand for, and you're not talking about your car yet. So, spending about three grand a year for utilities in my house. Do I want to spend ten grand, which is three and a half years? Da da da." I guess in the long run, you'd save money, right?
+Well, here's, here's the thing, though. Americans might say, "Well, it's him spending one hundred and fifty dollars a month for electricity."
+
+[01:33:43] Eugene Mallove:  
+Right.
+
+[01:33:43] George Noory:  
+"I'm spending about one hundred and twenty dollars a month for natural gas."
+
+[01:33:47] Eugene Mallove:  
+Right.
+
+[01:33:47] George Noory:  
+"That's two hundred and seventy."
+
+[01:33:49] Eugene Mallove:  
+Mm-hmm.
+
+[01:33:49] George Noory:  
+"So I'm spending about three grand for, and you're not talking about your car yet."
+
+[01:33:54] Eugene Mallove:  
+Mm-hmm.
+
+[01:33:54] George Noory:  
+"So, spending about three grand a year for utilities in my house."
+
+[01:33:58] Eugene Mallove:  
+Mm-hmm.
+
+[01:33:58] George Noory:  
+"Do I want to spend ten grand, which is three and a half years? Da da da." I guess in the long run, you'd save money, right?
 
 [01:34:06] Eugene Mallove:  
 Oh, without question. No question at all. And not only that, you'd feel so good about it because you wouldn't have. We would. We would be energy independent of foreign sources.
@@ -1216,15 +1252,21 @@ The UFO, UFO area.
 Mm-hmm.
 
 [02:09:24] Eugene Mallove:  
-I'm very interested in it. I'm a good friend of Steve Greer, and my view is that the scientific establishment again has pulled off a gigantic hoax on reality by ignoring the fact that there are interesting residues of UFO phenomena. I mean, not every light in the sky that you can't explain is possibly an extraterrestrial craft, but it certainly certainly should be studied and not ridiculed. And frankly, I am completely convinced that advanced civilizations using technologies that work on the ether, okay, as opposed to our conventional blindered physics, could come here very rapidly if they wish to, and could flit around and come in and out.
+I'm very interested in it. I'm a good friend of Steve Greer, and my view is that the scientific establishment again has pulled off a gigantic hoax on reality by ignoring the fact that there are interesting residues of UFO phenomena. I mean, not every light in the sky that you can't explain is
+
+[02:09:57] Caller 16 (Alien Harvester):  
+An alien...
+
+[02:09:57] Eugene Mallove:  
+possibly an extraterrestrial craft, but it certainly certainly should be studied and not ridiculed. And frankly, I am completely convinced that advanced civilizations using technologies that work on the ether, okay, as opposed to our conventional blindered physics, could come here very rapidly if they wish to, and could flit around and come in and out.
 
 And so, I see no no problem in the possibility that some part of the UFO phenomenon is indeed alien civilizations. Why not?
 
 [02:10:38] Caller 16 (Alien Harvester):  
-Do you think that like plasma technology is part of that? I mean...
+Do you think that like plasma technology is, is part of that? I mean...
 
 [02:10:42] Eugene Mallove:  
-Well, you're throwing around some terms here. Plasma technology. Plasma technology can be used in cold fusion. Plasma technology can be used in hot fusion.
+Well, you're throwing around some terms here. Plasma technology. Plasma technology can be used in cold fusion. Plasma technology can be used in hot fusion. Plasma-
 
 [02:10:51] Caller 16 (Alien Harvester):  
 Because that's what I was heard they was using. They was using plasma.
@@ -2270,7 +2312,7 @@ They cannot be explained by normal understanding of physics, and I think the eth
 Okay, we'll pick it up. We'll go to the wildcard caller first of all, Lucas Valley, California. Rick, good morning. You are now on Coast to Coast AM. Hello, Rick.
 
 [03:22:44] Caller 26 (Rick):  
-Good morning, George. I have an answer to a puzzlement you seem to have come up against. This shyster, huckster, he purported this hoax on people, and he would go from town to town, dropping the little white tablets and putting gas water from a simple gardener was into his gas tank.
+Good morning, George. I have an answer to a puzzlement you seem to have come up against. This shyster, huckster, he purported this hoax on people, and he would go from town to town, dropping the little white tablets and putting gas, uh, w- uh, water from a simple garden hose into his gas tank.
 
 [03:23:11] George Noory:  
 This was that movie I was talking about, right?

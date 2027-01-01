@@ -110,13 +110,19 @@ The snake looks at me. It doesn't scurry off, as you would expect normally snake
 You think it looked at you in a knowing, malevolent way?
 
 [00:14:47] Caller 2:  
-No, no, it doesn't look at me in a malevolent way.
+No, no, it doesn't look at me in a malevolent way, but it does-
 
 [00:14:51] Art Bell:  
 Do its little snake eyes glow red or anything?
 
 [00:14:55] Caller 2:  
-No, it picks itself up. It lifts its head off the ground and looks at me.
+No.
+
+[00:14:55] Art Bell:  
+Okay.
+
+[00:14:55] Caller 2:  
+It picks itself up. It lifts its head off the ground and looks at me.
 
 [00:15:01] Art Bell:  
 Yes.
@@ -2300,7 +2306,13 @@ Through subliminal messages or satellite frequencies or whatever.
 Could there be a negative side to this? The clear answer to that has to be, I think, yes. This is just a field or a force or a natural fact, and so if it can be manipulated, then it can be manipulated, probably as any other force, good or bad. Dean?
 
 [02:19:23] Dean Radin:  
-Yeah, I think a lot part of the idea of the sinister side of all of this stuff comes about because of our natural fear of the unknown. I don't really think. I mean, I know that in principle, people could use these abilities either in a positive or negative way. But as we said before, positive and negative are relative. So it's not clear to me that it's so easy to always know, and the fear element of it is always there. I mean, it's true that within the government there are folks who would have to face the giggle factor, but there's also a fear factor, and so that's just part of the unknown. It's not just this area; it's any area where there are things that are unknown.
+Yeah, I think a lot part of the idea of the sinister side of all of this stuff comes about because of our natural fear of the unknown. I don't really think. I mean, I know that in principle, people could use these abilities either in a positive or negative way. But as we said before, positive and negative are relative.
+
+[02:19:46] Art Bell:  
+Mm-hmm.
+
+[02:19:47] Dean Radin:  
+So it- it's not clear to me that it- it's so easy to always know, and the fear element of it is always there. I mean, it's true that within the government there are folks who would have to face the giggle factor, but there's also a fear factor, and so that's just part of the unknown. It's not just this area; it's any area where there are things that are unknown.
 
 [02:20:12] Art Bell:  
 How critically important to the success of these kind of experiments is intent? How big a part is intent?
@@ -2309,7 +2321,7 @@ How critically important to the success of these kind of experiments is intent? 
 Factors like intention, novelty, motivation are all extremely important. It's probably the most important factors are motivation and intent.
 
 [02:20:39] Art Bell:  
-Worrisome. The people who wish us dead have extreme motivation, extreme, extremely strong intent, just enormously so, to the very core of their being, and I hope we're as passionate about our freedom as they are about removing it.
+Hmm. Worrisome. The people who wish us dead have extreme motivation, extreme, extremely strong intent, just enormously so, to the very core of their being, and I hope we're as passionate about our freedom as they are about removing it.
 
 [02:21:07] Dean Radin:  
 So do I.

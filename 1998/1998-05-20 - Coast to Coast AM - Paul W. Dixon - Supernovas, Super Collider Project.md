@@ -1196,7 +1196,13 @@ That's correct. That's correct. Uh huh.
 So would it change? Possibly would it not be a bad thing? It would be more like primal energy, which where the galaxy is always moving. It would just be more energy that perhaps we'd be saturated with, like magnetic energy.
 
 [01:50:40] Paul W. Dixon:  
-Yeah, I think that's how the physicists actually conceive of the supernova theners. What do they call them? The supernova then are fertilizers. They're sort of bringing in they're bringing in then the very heavy elements. Those I think beyond iron. Okay. And so this is from the point of view of the constituents of life. We would have to say that our planet itself is a second or third generation entity in the sense that we have heavy elements like uranium and things beyond iron. And so, in a general sense, we could then say the supernovae are beneficial. As if we don't, I don't think one our own supernova at this very moment.
+Yeah, I think that's how the physicists actually conceive of the supernova then are- What do they call them? The supernova then are fertilizers. They're sort of bringing in they're bringing in then the very heavy elements. Those, I think,
+
+[01:50:58] Caller 11:  
+Okay.
+
+[01:50:58] Paul W. Dixon:  
+beyond iron. And so this is from the point of view of the constituents of life. We would have to say that our planet itself is a second or third generation entity in the sense that we have heavy elements like uranium and things beyond iron. And so, in a general sense, we could then say the supernovae are beneficial. As if we don't, I don't think, want our own supernova at this very moment.
 
 [01:51:29] Caller 11:  
 Okay, I understand that. So, is it possible that it wouldn't be bad that we wouldn't be destroyed? Like, I'm not sure. I don't mean to bring in another subject, but I've read about ancient Sumer and they speak of a planet called Nibiru that was self-heats itself, and perhaps in that sense, would it just
@@ -1346,7 +1352,13 @@ They were then criticized in the scientific literature for holding it back by 10
 Okay. Well, when I said debate, I was considering getting somebody from Fermilab in view of the fact that they seem to be pressing ahead, and getting them on there at some point with you.
 
 [01:58:58] Paul W. Dixon:  
-Well, I'd like to debate this with Doctor John Peoples. I have a great deal of respect for him. He's now the director of Fermilab, so he would be my choice. Okay. He's a very serious man, and I think he understands the kinds of dimensional physics that I'm talking about.
+Well, I'd like to debate this with Doctor John Peoples. I have a great deal of respect for him. He's now the director of Fermilab, so he would be my choice.
+
+[01:59:09] Art Bell:  
+Okay.
+
+[01:59:10] Paul W. Dixon:  
+He's a very serious man, and I think he understands the kinds of dimensional physics that I'm talking about.
 
 [01:59:18] Art Bell:  
 All right, I will indeed make an attempt to get Dr. John Peoples get hold of him and see if he would be interested in doing exactly that.

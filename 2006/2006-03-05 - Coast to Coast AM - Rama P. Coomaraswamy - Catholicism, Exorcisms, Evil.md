@@ -512,7 +512,7 @@ I would imagine.
 Because what has happened is that immediately, the damnedest thing is is that nobody was questioned. The first thing that happened, the blood stains and everything that were on the in the hallways, coming from the room, were cleaned up. And the federals immediately said that there is no way that it was done by any locals. That it must have been a professional hit. People who had been down in at this resort for a previous wedding a couple of days earlier, they had they left and flew back here to Canada. And now we've got these two single moms from a place called Thunder Bay who are now being fingered as the most likely perpetrators of this hit.
 
 [00:32:56] Art Bell:  
-All right. Well, I'm going to hold it right there because it's getting. sounds like a case that is still being, you know, in the investigation stage, and I'm not so sure that I want to proceed with that line of a discussion. I'm very sorry to hear about that, of course, and you know, you do take your chances when you go to a foreign country. Americans really have to remember that that other countries are a bit more dangerous than America is. Other countries don't have quite the same rights as we are used to here in America. I think a lot of Americans who have not traveled think or feel that these rights are kind of universal. Let me tell you, they're not. And you can get in an awful lot of trouble in a foreign country, without any recourse as you would have here in America. So check into the laws of wherever you go. It can be dangerous. Welcome to the Rockies. You're on the air. Hi.
+All right. Well, I'm going to hold it right there because it's getting. sounds like a case that is still being, you know, in the investigation stage, and I'm not so sure that I want to proceed with that line of a discussion. I'm very sorry to hear about that, of course, and you know, you do take your chances when you go to a foreign country. Americans really have to remember that that other countries are a bit more dangerous than America is. Other countries don't have quite the same rights as we are used to here in America. I think a lot of Americans who have not traveled think or feel that these rights are kind of universal. Let me tell you, they're not. And you can get in an awful lot of trouble in a foreign country, without any recourse as you would have here in America. So check into the laws of wherever you go. It, it can be dangerous. West of the Rockies. You're on the air. Hi.
 
 [00:34:04] Caller 9 (Thomas):  
 Good morning, Art. Or, well, actually, it's not morning there, is it yet?
@@ -2330,7 +2330,13 @@ No, same response. Nothing.
 Nothing.
 
 [02:09:13] Caller 22:  
-And I'm saying, oh no, I'm in for it. So the you know, and there's the thing about three times. Well, the third time, third time, he looked at me very seriously, very calmly, and he said, "I don't know if I am." I will never forget that. And so then I propositioned him, like, let's see if we can do something about it, you know. And so then when I called him and I said, I don't, you know, how do I know what to do? So I said, "Would - can you pray and say, you know, to the Jesus and say, 'Lord Jesus, help me get rid of this evil spirit.'" Well, then it happened.
+And I'm saying, oh no, I'm in for it. So the you know, and there's the thing about three times. Well, the third time, third time, he looked at me very seriously, very calmly, and he said, "I don't know if I am." I will never forget that. And so then I propositioned him, like, let's see if we can do something about it, you know. And so then when I called him and I said, I don't, you know, how do I know what to do? So I said, "Would - can you pray and say, you know, to the Jesus and say, 'Lord Jesus, help me get rid of this evil spirit.'"
+
+[02:09:48] Art Bell:  
+Uh-huh.
+
+[02:09:48] Caller 22:  
+Well, then it happened.
 
 [02:09:50] Art Bell:  
 What?

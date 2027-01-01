@@ -764,7 +764,7 @@ You have swamp gas out there in the desert.
 You think that's swamp gas?
 
 [00:33:33] Caller 5 (Adam):  
-Well, you know when you
+Well, you know, when you look-
 
 [00:33:34] Art Bell:  
 Why would there be heat tiles on swamp gas?
@@ -1500,7 +1500,13 @@ We actually have a. All of our people are on this particular committee. We have 
 Oh, so these kinds of questions
 
 [01:02:19] Ron Fink:  
-Are raised, discussed.
+Are raised,
+
+[01:02:21] Art Bell:  
+Yes.
+
+[01:02:21] Ron Fink:  
+discussed.
 
 [01:02:22] Art Bell:  
 Uh-huh.
@@ -3612,7 +3618,13 @@ You're telling me now. Come on now. We're talking a war here. You kill the enemy
 I don't want to put a gun on that thing.
 
 [02:40:32] Art Bell:  
-But you see, you'd have to put a gun on. I would. In that situation, you'd have to put a gun on.
+But you see, you'd have to put a gun on.
+
+[02:40:34] Ron Fink:  
+I w-
+
+[02:40:34] Art Bell:  
+In that situation, you'd have to put a gun on.
 
 [02:40:37] Ron Fink:  
 You know, DARPA may buy the technology from somebody, and they may put a gun on it. But they have stated that their purpose is for supply line vehicles and for the delivery of supplies and medicines. And I have to go with that. And at this point, I think anybody in their right mind would not want to put guns on that, unless there were some very compelling reasons, and they would have to be

@@ -712,7 +712,7 @@ Bulletproof.
 Yeah.
 
 [00:45:10] Art Bell:  
-Here's one that says, "Art, Lia was talking about water filters. Would you ask her about salt water, please? What would you say to somebody about?"
+Here's one that says, "Art, Lia was talking about water filters. Would you ask her about salt water, please?" What would you say to somebody about salt-
 
 [00:45:17] Lia Marie Danks:  
 There actually is a salt water filter that can be used on boats.
@@ -1282,10 +1282,16 @@ Well, I don't know exactly who. I don't want to, you know, go on record as sayin
 In other words, you would want. I'm just going to say what I feel, you know, and I may be out of line, but it seems to me that a broad spectrum antibiotic would be, you know, as valuable as gold if you needed it.
 
 [01:08:01] Lia Marie Danks:  
-Yeah. Yeah, I would think so. But the problem with antibiotics, Art, is they're perishable, and they don't last that long. And so, you know, you can't just stock up today for the next two years. Problem.
+Yeah. Yeah, I would think so. But the problem with antibiotics, Art, is they're perishable, and they don't last that long. And so, you know, you can't just stock up today for the next two years. That's a problem.
 
 [01:08:16] Art Bell:  
-Well, if you were to get a broad-spectrum antibiotic, you know, in a capsule form, for example, how long might it be good for?
+Well, if you were to get a broad-spectrum antibiotic, you know, in a capsule form, for example,
+
+[01:08:21] Lia Marie Danks:  
+Yeah. Mm-hmm.
+
+[01:08:22] Art Bell:  
+How long might it be good for? If you- if you- if-
 
 [01:08:24] Lia Marie Danks:  
 Well, usually a year is the longest.
@@ -2427,10 +2433,16 @@ Okay.
 Okay. So this.
 
 [01:54:57] Lia Marie Danks:  
-Well, there are some great mixes out there, and
+Well, there are some great mixes out there, and I certainly-
 
 [01:54:59] Caller 8 (Kathy):  
-Out there and they're low salt and they're okay for grandma.
+Yes, there are, and they're low salt
+
+[01:55:01] Lia Marie Danks:  
+Yeah.
+
+[01:55:01] Caller 8 (Kathy):  
+And they're okay for grandma.
 
 [01:55:02] Lia Marie Danks:  
 And those are going to definitely be the answer for a lot of people, if they'll stock them. You know, there are other people like me who like to play with their food, and I enjoy putting up food and drying food, and you know, all that whole process. So I have the time and I have the luxury of doing that. But people who don't, yeah, mixes work. Sure, they're not as high nutrition as some of the more you know organically grown products, but in a pinch they'll keep you alive.
@@ -2685,7 +2697,13 @@ But it doesn't work without electricity.
 Huh.
 
 [02:09:18] Art Bell:  
-And a lot of people don't think about that. They think, oh gee, I've got gas. Well, your gas heater isn't going to work real well if there is no electricity.
+And a lot of people don't think about that. They think, oh gee, I've got gas.
+
+[02:09:21] Lia Marie Danks:  
+Uh-huh.
+
+[02:09:21] Art Bell:  
+Well, your gas heater isn't going to work real well if there is no electricity.
 
 [02:09:27] Lia Marie Danks:  
 Right.

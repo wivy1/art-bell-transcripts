@@ -157,7 +157,13 @@ All right, and so that's a good thing to be donating to. And if you want to give
 Well, I, I don't have it here at the Fish Wildlife Foundation, Washington D.C. That would get there, but I'll mail you an address once I get back to work.
 
 [00:08:34] Art Bell:  
-All right. The Fish Wildlife Foundation. All right, good enough. Let's take a few calls. Out east of the Rockies we go. You're on the air with Ken. Hi.
+All right.
+
+[00:08:35] Ken Goddard:  
+For the Fish Wildlife Foundation.
+
+[00:08:36] Art Bell:  
+All right, good enough. Let's take a few calls. Out east of the Rockies we go. You're on the air with Ken. Hi.
 
 [00:08:42] Caller 1:  
 Good morning, Art.
@@ -166,7 +172,16 @@ Good morning, Art.
 Good morning to you. Where are you, sir?
 
 [00:08:45] Caller 1:  
-And Ken, I'm in the Detroit area. Good morning. Listening to WJR, but for the first time since you came on here October 30th, Art, they've taken you off the air after the four o'clock news.
+And Ken, I'm in the Detroit area.
+
+[00:08:48] Art Bell:  
+Yep.
+
+[00:08:48] Ken Goddard:  
+Good morning.
+
+[00:08:49] Caller 1:  
+Listening to WJR, but for the first time since you came on here October 30th, Art, they've taken you off the air after the four o'clock news.
 
 [00:08:57] Art Bell:  
 After the four o'clock news, yeah, I know they made a shift there, and hopefully it'll shift back. But it's just a one-hour shift.

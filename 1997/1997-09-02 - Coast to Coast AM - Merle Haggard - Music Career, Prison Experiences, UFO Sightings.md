@@ -803,7 +803,7 @@ That's right.
 And I believe that they have through sonar somewhere or another proven that there is a chamber there, and as to what or not they what they found there, I haven't heard yet. Are you up on that story?
 
 [01:13:44] Art Bell:  
-I'll tell you where I am with that story. I'm going to Egypt, October 4th. I'll be at the pyramids, and I had a scheduled interview with a fellow named Zahi Hawass, who is the antiquities director. In other words, he's the guy in charge up at Giza of, you know, the whole affair there, all the pyramids and the Sphinx and all the rest of it. And he called me. He's a very unusual fella. He called me the other day and said, "Art, I'll tell you what. Let's put this interview off. You come to Giza. I'm going to personally take you into all of the new digs." And he admits there are new digs. You can see for yourself, and then interview me, and it's going to be a very dramatic program.
+I'll tell you where I am with that story. I'm going to Egypt, October 4th. I'll be at the pyramids, and I had a scheduled interview with a fellow named Zahi Hawass, who is the antiquities director. In other words, he's the guy in charge up at Giza of, you know, the whole affair there, all the pyramids and the Sphinx and all the rest of it. And he called me. He's a very unusual fella. He called me the other day and said, "Art, I'll tell you what. Let's put this interview off. You come to Giza. I'm going to personally take you into all of the new digs." And he admits there are new digs. You can see for yourself, and then interview me, and it's going to be a very dramatic program. Now-
 
 [01:14:35] Merle Haggard:  
 Oh boy, that's got spine tingling.
@@ -1280,10 +1280,10 @@ That's the moment you're just about to go under. He woke me up. Out in the bus, 
 That is an incredible story.
 
 [01:53:49] Merle Haggard:  
-It was something. I wasn't even fully awake. I mean, it was totally all Willie's find. I mean, it's just finding a good song is almost like writing a good song, you know, it's the next thing to it, and he found that great song, and it was written by. I'm trying to think of the kid's name. Can you think of his name?
+It was something. I wasn't even fully awake. I mean, it was totally all Willie's find. I mean, it's just finding a good song is almost like writing a good song, you know, it's the next thing to it, and he found that great song, and it was written by. I'm trying to think of the kid's name. Can't think of his name.
 
 [01:54:11] Art Bell:  
-Well, anyway, it's a grand.
+Well, anyway, it's a grand song.
 
 [01:54:13] Merle Haggard:  
 Townes Van Zandt. Townes Van Zandt wrote the song. Huh. And incredible song. I mean, it sold a million quick. You know, it was one of those instant hits.
@@ -1817,10 +1817,16 @@ Wow.
 Yeah, it's pretty cool.
 
 [02:22:30] Art Bell:  
-All right, you're gonna have to speak up good and loud because you're not loud. Get into the phone and yell at us a little. All right, is that any better?
+All right, you're gonna have to speak up good and loud because you're not too loud. Get into the phone and yell at us a little.
 
 [02:22:35] Caller 4:  
-Yeah, it is. Okay, well, I'm from the generation X, and I have to say that I actually like your music, Mr. Haggard.
+All right, is that any better?
+
+[02:22:36] Art Bell:  
+Yeah, it is.
+
+[02:22:36] Caller 4:  
+Okay, well, I'm from the generation X, and I have to say that I actually like your music, Mr. Haggard.
 
 [02:22:44] Merle Haggard:  
 God, I'm glad you do.
@@ -2231,10 +2237,10 @@ I hope it's heavy, but you'll like it. But one question for Merle is, what do yo
 All right. Well, yeah, I don't think he's had a chance to read my book yet.
 
 [02:44:48] Merle Haggard:  
-I haven't had a chance to read it, but I have a feeling that I know what is going to. Well, a lot of it is about referring to the weather and the El Nino, I have a feeling that he's hit it right on the money
+I haven't had a chance to read it, but I have a feeling that I know what is going to. Well, a lot of it is about referring to the weather and the El Nino, I have a feeling that he's hit it right on the money, if he's predicted it to be.
 
 [02:45:06] Art Bell:  
-If he's predicting it to be. It's that, but it's much more than that. It's it has to do with our social behavior changes, our economics, our government, our. It really touches on every aspect of human life, and I came up with this theory that things are moving faster and faster, exponentially faster, and people began to say to me, "No, it's not true. What you're observing is our increased amount of communication. In other words, we hear about things faster and more than we used to, and so I felt that I needed to prove my case, and that's why I wrote the book because I wanted to prove that no, it's not just communication. Social behavior is changing, and it's not just that we're hearing about it more. We've got gangs. We've got people killing each other. We've got children killing each other. We've got. This is one of my favorite examples of a change in human behavior. There, and you'll relate to this. There was. I've said this on the air many times. There was a time in this country when, if you were down and out, and you were going to go rob a Seven Eleven or whatever, you'd walk into the store with a gun and say, "Give me your money," and the guy would give you the money, and you'd back out the door and take off in a car. Today, it's a little different. More times not. The guy goes in with a gun, says, "Give me your money." The guy gives him the money, and as an afterthought, he puts a bullet through the guy's head and then takes off. Human life has cheapened.
+It's that, but it's much more than that. It's it has to do with our social behavior changes, our economics, our government, our. It really touches on every aspect of human life, and I came up with this theory that things are moving faster and faster, exponentially faster, and people began to say to me, "No, it's not true. What you're observing is our increased amount of communication. In other words, we hear about things faster and more than we used to, and so I felt that I needed to prove my case, and that's why I wrote the book because I wanted to prove that no, it's not just communication. Social behavior is changing, and it's not just that we're hearing about it more. We've got gangs. We've got people killing each other. We've got children killing each other. We've got. This is one of my favorite examples of a change in human behavior. There, and you'll relate to this. There was. I've said this on the air many times. There was a time in this country when, if you were down and out, and you were going to go rob a Seven Eleven or whatever, you'd walk into the store with a gun and say, "Give me your money," and the guy would give you the money, and you'd back out the door and take off in a car. Today, it's a little different. More times not. The guy goes in with a gun, says, "Give me your money." The guy gives him the money, and as an afterthought, he puts a bullet through the guy's head and then takes off. Human life has cheapened.
 
 [02:46:41] Merle Haggard:  
 Yeah, you know, so that's certainly true.

@@ -476,8 +476,14 @@ This is John from San Diego. I'm actually on my way home from the Conscious Life
 [00:36:33] Art Bell:  
 Oh, no kidding!
 
+[00:36:34] Caller 9 (John):  
+Yeah.
+
+[00:36:35] Art Bell:  
+No-
+
 [00:36:35] Caller 9 (John):  
-Yeah, he gave a speak. I saw Dannion Brinkley today, and Sean David Morton.
+Yeah, he gave a speak. I saw Dannion Brinkley today, and Sean David Morton, and-
 
 [00:36:40] Art Bell:  
 Okay, well, anyway, what is it you wanted to mention? We don't have a lot of time coming to the end.
@@ -1229,10 +1235,16 @@ I'm not. I'm not going to be able to defend a thing, Art. I'm defending with all
 Well, what it's going to require is the kind of understanding we were talking about a few moments ago. Reading the Koran, for example, understanding our enemy is key to acting appropriately.
 
 [01:21:12] Howard Bloom:  
-And you know, there are books coming out right now. Don't read Peter Bergen's book about Osama because Peter Bergen, unfortunately, who is one of the experts on Osama and should know better, doesn't seem to have a clue. He does. He has not studied Islamic history at all. He's ignorant. But there are authors right now who are bringing out books of Osama speeches. Now, this is the problem with Osama speeches. They, in the same way that if I were to say to you, I believe in or are certainly you believe in the Constitution and in the principles of Thomas Jefferson, don't you?
+And you know, there are books coming out right now. Don't read Peter Bergen's book about Osama because Peter Bergen, unfortunately, who is one of the experts on Osama and should know better, doesn't seem to have a clue. He does. He has not studied Islamic history at all. He's ignorant. But there are authors right now who are bringing out books of Osama speeches. Now, this is the problem with Osama speeches. They, in the same way that if I were to say to you, I believe in- or, Art, certainly you believe in the Constitution and in the principles of Thomas Jefferson, don't you?
 
 [01:21:50] Art Bell:  
-Can you give me a rundown? He says, averting that one. Can you give me a rundown of Osama's last two delivered speeches? What essentially he said? I mean, they're very recent.
+Can you give me a rundown? He says, averting that one. Can you give me a rundown of Osama's last two delivered speeches?
+
+[01:22:02] Howard Bloom:  
+Well-
+
+[01:22:02] Art Bell:  
+What essentially he said? I mean, they're very recent.
 
 [01:22:04] Howard Bloom:  
 Well, okay, the most recent because the second most recent gets mixed in with all the others in my mind. But the most recent, he said, we're not finished with you yet. We have more attacks coming. You just haven't seen them. They're in preparation stages. However, we're offering you a truce. If you stop fighting us and pull all of your troops out of the Middle East, we'll stop fighting you.

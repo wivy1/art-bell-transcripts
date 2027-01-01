@@ -1061,7 +1061,13 @@ All right, I'd appreciate anything in the field. I had no idea that was going on
 Yeah, it is working.
 
 [01:59:05] Art Bell:  
-That's something that our intelligence agencies certainly would be all over. If you can imagine communication with no key whatsoever, no possibility of interception, no possibility of decryption. Oh, that's just mind blowing.
+That's something that our intelligence agencies certainly would be all over. If you can imagine communication with no key whatsoever, no possibility of interception, no possibility of decryption.
+
+[01:59:16] Dean Radin:  
+Oh.
+
+[01:59:16] Art Bell:  
+That's just mind blowing.
 
 [01:59:17] Dean Radin:  
 They are the main funders of this research. Yep.

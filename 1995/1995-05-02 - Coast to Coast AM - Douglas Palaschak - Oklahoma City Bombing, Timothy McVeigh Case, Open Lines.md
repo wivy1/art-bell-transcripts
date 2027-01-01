@@ -544,7 +544,7 @@ Those people probably didn't even know that the DEA was in there!
 I'm sorry. Would you... Are you going to give me a chance to answer the question, or you want to just go ahead?
 
 [00:32:13] Caller 6 (Kathy):  
-Well, I'm. I yes, sir. I go ahead.
+Well, I'm- I- yes, sir, I- Go ahead.
 
 [00:32:18] Douglas Palaschak:  
 Maybe city codes should be drawn up so that innocent civilians are have a warning, see a warning at the front of building. Warning: This building is occupied by people who are in a war with the Patriots. You enter so if you enter this building, you could be killed in an explosion. That's my answer.
@@ -898,7 +898,13 @@ On gut, mental instinct,
 And a feeling of patriotism, perhaps.
 
 [00:50:38] Caller 11 (Brad):  
-Now, I have to- I don't agree with the overall method that he did, but I have to agree that there is somewhat of a civil war going on in the country when the government stopped asking us what we wanted and started telling us what we were going to get.
+Yeah. Now, I have to some-
+
+[00:50:40] Art Bell:  
+Incredible.
+
+[00:50:40] Caller 11 (Brad):  
+I, I don't agree with the overall method that he did, but I have to agree that there is somewhat of a civil war going on in the country when the government stopped asking us what we wanted and started telling us what we were going to get.
 
 [00:50:54] Douglas Palaschak:  
 I believe you hit the nail right on the head.
@@ -990,7 +996,7 @@ So you think that Janet Reno was protecting us when she went in there and destro
 No, but look, if the DEA, Douglas, busts somebody carrying or bringing in a lot of cocaine or heroin, then I think it is the government's proper charge to bust that person and stop that shipment.
 
 [00:55:15] Douglas Palaschak:  
-Why? Why? Aren't there some demand for that stuff in the United States?
+Why? Why? Art, there's a demand for that stuff in the United States.
 
 [00:55:17] Art Bell:  
 Oh, my God!
@@ -1197,8 +1203,11 @@ I certainly wouldn't do that.
 
 East of the Rockies, you're on the air with Douglas. Hello.
 
+[01:05:38] Douglas Palaschak:  
+Hi.
+
 [01:05:39] Caller 17:  
-Hi, Mr. Davis.
+Mis- Mr. Davis.
 
 [01:05:40] Art Bell:  
 Douglas.

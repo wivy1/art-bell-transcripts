@@ -1273,7 +1273,19 @@ It was hanging there, looking at me, watching me. I felt this.
 Like a human or what? What is the face?
 
 [01:52:00] Caller 13:  
-Yes, it was. Yes, it was a an old man. An old man, and his neck was stretched out. Yes, and I mean, I like looked at him and I said, you know, I don't mind hanging around or with you or whatever, but you know what? It's your pad. Just leave me alone, and you can hang around all you want.
+Yes, it was. Yes, it was a an old man.
+
+[01:52:03] Art Bell:  
+An old man, and his-
+
+[01:52:04] Caller 13:  
+Yes.
+
+[01:52:04] Art Bell:  
+Neck was stretched out.
+
+[01:52:06] Caller 13:  
+Yes, and I mean, I like looked at him and I said, you know, I don't mind hanging around or with you or whatever, but you know what? It's your pad. Just leave me alone, and you can hang around all you want.
 
 [01:52:18] Art Bell:  
 All right. Well, I find that as hard to believe. There's a guy who went to sleep with the something or another in his water bed, grabbing his ankle. If I saw a man's head stretched out, old man's head stretched out in front of me, hanging in midair. I'm out of there. From the high desert, this is Ghost to Ghost AM.

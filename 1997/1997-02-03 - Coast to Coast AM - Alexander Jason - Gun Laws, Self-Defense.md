@@ -113,7 +113,13 @@ Mm-hmm.
 Naturally, he didn't freeze. The shot was fired, and the student died. Now, as far as I know, that fellow walked.
 
 [00:11:41] Alexander Jason:  
-Yeah, I I didn't wasn't involved in the case. I'm not sure. I think there was two trials or something, and I think he walked initially. Then he got he was found civilly liable or something like that.
+Yeah, I I didn't wasn't involved in the case. I'm not sure. I think there was two trials or something, and I think he walked initially. Then he got he was found civilly liable or, or-
+
+[00:11:50] Art Bell:  
+That's correct.
+
+[00:11:50] Alexander Jason:  
+Something like that.
 
 [00:11:51] Art Bell:  
 That's right.

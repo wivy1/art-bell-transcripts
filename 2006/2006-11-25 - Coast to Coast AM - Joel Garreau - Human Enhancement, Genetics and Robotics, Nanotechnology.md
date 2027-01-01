@@ -887,7 +887,13 @@ All right. So, and the hardback, how long ago?
 A year ago.
 
 [02:20:42] Art Bell:  
-A year ago. What kind of reviews have you received? And you know, I'm sure that other people in your in the publishing business have taken a look-see at it.
+A year ago.
+
+[02:20:43] Joel Garreau:  
+Mm-hmm.
+
+[02:20:44] Art Bell:  
+What kind of reviews have you received? And you know, I'm sure that other people in your in the publishing business have taken a look-see at it.
 
 [02:20:53] Joel Garreau:  
 Yeah, sure. Well, let's see. You're giving me the chance to do the plug here. The-

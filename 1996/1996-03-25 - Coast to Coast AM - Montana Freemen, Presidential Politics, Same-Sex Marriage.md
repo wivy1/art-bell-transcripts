@@ -1316,16 +1316,34 @@ And yes, in the Bible.
 Did God write the Bible, ma'am?
 
 [01:32:14] Caller 18 (Alice):  
-No, he did not. He gave it to prophets here on this planet.
+Um...
+
+[01:32:15] Caller 17 (Ansyn):  
+No, he did not.
+
+[01:32:16] Caller 18 (Alice):  
+He gave it to prophets here on this planet.
 
 [01:32:18] Caller 17 (Ansyn):  
-You're just gonna it's been it's been recycled.
+Gave it to them. You're just gonna- It's been, it's been recycled and recy-
 
 [01:32:21] Caller 18 (Alice):  
-And he gave it to Jesus, the word to Jesus, and he's in the Bible, right? I mean, it's his life, the second half of the Bible.
+And he gave it to Jesus, the word to Jesus,
+
+[01:32:24] Caller 17 (Ansyn):  
+Mm-hmm.
+
+[01:32:25] Caller 18 (Alice):  
+and he's in the Bible, right?
+
+[01:32:26] Caller 17 (Ansyn):  
+Right. Sure, sure.
+
+[01:32:27] Caller 18 (Alice):  
+I mean, it's his life, the second half of the Bible.
 
 [01:32:29] Caller 17 (Ansyn):  
-Yeah, sure.
+Yes, sure.
 
 [01:32:30] Caller 18 (Alice):  
 Okay,

@@ -1261,7 +1261,7 @@ Yes.
 My witnesses state unequivocally, and these are people that don't even know each other, that President Nixon found a way to divorce this Operation Majestic. It wasn't called MJ-12 anymore at that point. It's collectively known to the witnesses as Operation Majestic. It was transferred away from constitutional control or oversight by Congress or the Pentagon or the intelligence agencies. Nixon found a way to turn it into an international corporate private corporate conglomerate with the kind of money that a Microsoft would have, but with less than 250 people involved total.
 
 [01:47:09] Art Bell:  
-And this was accomplished by President Nixon with-
+And this was accomplished by President Nixon with- by execut-
 
 [01:47:12] William Louis McDonald:  
 By President Nixon.
@@ -1300,10 +1300,10 @@ Ladies and gentlemen, once again, Bill McDonald. Bill, have you written a book, 
 Yes, sir. I've got three manuscripts in various stages completion. The first one is The Spacecraft and Flight Crew Recovered at Roswell. The second is my overview and 2004 situation report of the alien presence on Earth, and that is the Oasis Earth Hypothesis, which covers most of what we were talking about tonight, but in extreme detail. It's a 63-page treatment right now. I am looking for a publisher, and I really need to say this. I've been talking to a number of people, including Hal Puthoff, and of course Steve Bassett from the X-Conference, and everybody's rooting for me to find a publisher right now to get this Oasis Earth Hypothesis material that we're talking about out to the public, along with the illustrations that make the read a whole lot more fun. And the third one is going to be called the Four Horsemen of the Aviation Apocalypse, and that's going to require me to take the resources from the first two books and spend it researching the third. Those four horsemen are Kelly Johnson, Ben Rich, Dr. Robert I. Sarbacher, and John Andrews of the Testor Corporation. I've got some correspondence between Ben Rich and Andrews, which also refers to Sarbacher, which is published on my website at `alienufoart.com`, which you know discusses Ben Rich's acknowledgment of UFO craft, and he also acknowledged the technologies to go to the stars. That means to make the jump to hyperspace. To my friend Jan Harzan, who is head of MUFON Orange County out in Southern California, which is frankly where I belong, even though I'm in exile here in Arizona. And Ben Rich knew all about UFOs-the ones that we made and the ones that they made, and I believe that Bob Bigelow knows about UFOs, and it has a little taste of the knowledge that Ben Rich had, and I believe that there's a lot of people in both government and in the private sector, especially the private sector, that know a lot, who are keeping their mouths shut, Art.
 
 [01:53:35] Art Bell:  
-Well, I know-
+Well, I- I know-
 
 [01:53:36] William Louis McDonald:  
-It's profitable to do so.
+Because it's profitable to do so.
 
 [01:53:37] Art Bell:  
 I know Bob Bigelow quite well. We've been friends for a number of years, but I can also tell you that he is a very mysterious man who keeps a lot of things very close. There's absolutely no question about that. I know him that well, Bill.
@@ -2017,7 +2017,13 @@ Well, let me tell you what Hal Puthoff and I noticed. In all three cases, whethe
 But you're saying collectively-
 
 [02:49:23] William Louis McDonald:  
-Collectively, the stories are the same, but I don't see how these guys knew each other or got each other's stories. So until I can find proof that these guys coordinated their stories in some way, we have to take a second look. It's just like we have to take a second look at Frank Kaufmann because he's describing the same spacecraft that the Skunk Works CEOs are describing, even though it's years apart.
+Collectively, the stories are the same-
+
+[02:49:26] Art Bell:  
+Mm-hmm.
+
+[02:49:26] William Louis McDonald:  
+But I don't see how these guys knew each other or got each other's stories. So until I can find proof that these guys coordinated their stories in some way, we have to take a second look. It's just like we have to take a second look at Frank Kaufmann because he's describing the same spacecraft that the Skunk Works CEOs are describing, even though it's years apart.
 
 [02:49:50] Art Bell:  
 All right. Not much time. International line, you're on the air with Bill McDonald. Hello.

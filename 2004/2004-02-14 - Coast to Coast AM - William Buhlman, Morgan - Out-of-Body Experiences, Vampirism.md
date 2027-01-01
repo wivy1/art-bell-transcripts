@@ -252,7 +252,13 @@ Before someone is invited into our circle, they are screened and their blood is 
 Really?
 
 [00:10:02] Morgan:  
-We make sure that our feeding circle stays pure. Mmm. That's very important for us to do.
+Make- we make sure that our feeding circle stays pure.
+
+[00:10:06] Art Bell:  
+Mmm.
+
+[00:10:07] Morgan:  
+And that's very important for us to do.
 
 [00:10:08] Art Bell:  
 Safe vampirism.
@@ -429,10 +435,16 @@ Yeah, you're making that very clear.
 I mean, there's no way around that. You desire blood.
 
 [00:14:11] Art Bell:  
-No, it just literally stands the hairs on the back of my neck up. I mean, thinking of you with your canine teeth and your look, I just.
+No, it just literally stands the hairs on the back of my neck up. I mean, thinking of you with your canine teeth and your look,
+
+[00:14:18] Morgan:  
+Mm-hmm.
+
+[00:14:18] Art Bell:  
+I, I just-
 
 [00:14:20] Morgan:  
-But we harm no one. No, a young.
+But we harm no one. Now, a young-
 
 [00:14:23] Art Bell:  
 Well, now how can you say that? You're putting big old, you know, puncture marks somewhere.
@@ -1374,16 +1386,16 @@ Yes. Turn - Kevin, yes. So you know Morgan, huh?
 Yes, I'm. I know both of his sons, and I can verify he is a vampire. I have seen the coffins, I have seen the fangs, and all that stuff.
 
 [00:35:06] Art Bell:  
-How do you're not a vampire though?
+How do y- You're not a vampire though?
 
 [00:35:08] Caller 6 (Jason):  
-No, no,
+No, no.
 
 [00:35:09] Art Bell:  
-No,
+No.
 
 [00:35:09] Caller 6 (Jason):  
-Vampire.
+Not a vampire.
 
 [00:35:10] Art Bell:  
 Okay, so you know Morgan. You know Morgan. Do you recognize this person?
@@ -1742,10 +1754,16 @@ Hello, Art. It's a pleasure to talk to you again.
 It's nice to have you back. Did you? Can you imagine in your wildest dreams that across the country there are thousands and thousands of vampires and werewolves and the things that we think are, you know, myth and movie, right? But really, these people who think they're vampires and all the rest of it, all across America, do you think that could be true?
 
 [00:47:44] William Buhlman:  
-I don't doubt anything.
+I, I don't doubt anything.
 
 [00:47:47] Art Bell:  
-Yeah, I've come to the same point. Yeah, I've come to the same point where like nothing shocks me anymore.
+Yeah, I, I've come to the same point.
+
+[00:47:47] William Buhlman:  
+At this point in my life.
+
+[00:47:48] Art Bell:  
+Yeah, I've come to the same point where like nothing shocks me anymore.
 
 [00:47:51] William Buhlman:  
 Yeah, that's how I feel.
@@ -2078,7 +2096,7 @@ And I've had oh geez, hundreds and hundreds of people have written to me about t
 The you could say precursor.
 
 [01:03:18] William Buhlman:  
-Yeah, all of especially paralysis and buzzing, humming sounds and high energy.
+Yeah, yeah, all of- especially paralysis and buzzing, humming sounds and high energy.
 
 [01:03:22] Art Bell:  
 But the great majority of the time, these things, even though a lot of us have experienced them, they don't progress into a real, full-fledged OBE, do they?
@@ -2300,10 +2318,22 @@ Got to use a word.
 It's the astral. What people perceive or the astral plane, which is the next major dimension parallel to the physical. Now there's also there's what I call the parallel world, which is a small realm. But most people will end up in the astral dimension, living lives in many respects like they've done in the physical. They will still have form. They will still have a body. It will just be made of a different kind of matter, different kinds of vibrations. But it will still, to them, feel. Remember, reality is relative to the observer.
 
 [01:22:24] Art Bell:  
-If
+Mm-hmm.
 
 [01:22:25] William Buhlman:  
-If all if you and I were vibrating 100 times faster, and we couldn't tell the difference from you know just like two jet planes going Mach three next to one another or standing still. The same applies here. Everybody continues, and the vast majority, because of their evolution, will continue on different aspects of the astral plane.
+If, if all- if you and I were vibrating 100 times faster,
+
+[01:22:29] Art Bell:  
+Mm-hmm.
+
+[01:22:30] William Buhlman:  
+And we couldn't tell the difference from you know just like two jet planes going Mach three next to one another or standing still.
+
+[01:22:37] Art Bell:  
+Mm-hmm.
+
+[01:22:38] William Buhlman:  
+The same applies in here. Everybody continues, and the vast majority, because of their evolution, will continue on different aspects of the astral plane.
 
 [01:22:50] Art Bell:  
 But still, I'm sorry to keep coming back to this question. I only have this frame of reference. I can see things about me. I know I am. I know how I trot through linear measured time, and I can't even reference a self-awareness. A continuance would have to include some continuation of identity, if not ego, certain identity, the self-awareness, right?
@@ -2716,7 +2746,7 @@ And it was only- And he was- He observed the entire thing, and then he observed 
 So many things.
 
 [01:52:00] William Buhlman:  
-And that was just kind of an example of the kind of things generally that a lot of times they would observe the physical events that were happening around them.
+And that- that was just kind of an example of the kind of things generally that a lot of times they would observe the physical events that were happening around them.
 
 [01:52:09] Art Bell:  
 All right, let's pull back from that. Although recognizing it does occur, and if you were to give somebody right now a quick little 101, if you want to have an OBE, and you want it to be successful, how do I do it?
@@ -2854,7 +2884,19 @@ But again, and there's also sinking. A lot of people. I've had an experience on 
 I don't think I'd like that as much as floating.
 
 [01:58:15] William Buhlman:  
-People for some reason don't they? You know, but yet in shamanic cultures, that's the norm. It depends. In our culture, people want to go upward. They want to be like the you know like the Tinker Bell thing.
+I know. People-
+
+[01:58:16] Art Bell:  
+I, I have a-
+
+[01:58:16] William Buhlman:  
+People for some reason don't. They, you know, but yet in shamanic cultures, that's the norm. It depends. In our culture, people want to go upward.
+
+[01:58:25] Art Bell:  
+It's true.
+
+[01:58:25] William Buhlman:  
+They want to be like the you know like the Tinker Bell thing.
 
 [01:58:29] Art Bell:  
 Well, well, besides, the sensation of floating or even flying is superb.

@@ -425,10 +425,10 @@ Well, let's go back to November 19. I told you that Jonathan and Robert, the ali
 Yeah, I remember you told me that.
 
 [00:38:56] Caller 8 (Fritz):  
-And I also told you there would be a national television exposure,
+And I also told you there would be a national television exposure, right?
 
-[00:38:59] Art Bell:  
-You of course are referring to the Fox Hoax program.
+[00:39:00] Art Bell:  
+So you of course are referring to, uh, the Ho- the Fox Hoax program.
 
 [00:39:06] Caller 8 (Fritz):  
 I would say
@@ -1094,16 +1094,10 @@ That's right
 On the expressway.
 
 [01:14:26] Art Bell:  
-That's right.
+That's right. That's right.
 
 [01:14:27] Joseph DeLouise:  
-If it wasn't for you, they would have nobody to talk to.
-
-[01:14:30] Art Bell:  
-I remember.
-
-[01:14:31] Joseph DeLouise:  
-Well, there's been disasters all over.
+And if it wasn't for you, they would have nobody to talk to. I remember. Well, there's been disasters all over.
 
 [01:14:35] Art Bell:  
 So preparing, whether
@@ -1115,7 +1109,13 @@ Preparing, there's nothing wrong with preparing.
 Yeah, smart idea, no matter what.
 
 [01:14:40] Joseph DeLouise:  
-Right. Why? As far as the stock market, my feeling is okay. It's gonna. It really is gonna go down. I see it going down. It's taking a hit. But then I'm feeling there's billions waiting out there to get back in. The big problem can come when we're competing against Europe investing, and then people should start investing in the European stocks.
+Right.
+
+[01:14:41] Art Bell:  
+Um, why'd you-
+
+[01:14:42] Joseph DeLouise:  
+As far as the stock market, my feeling is okay. It's gonna. It really is gonna go down. I see it going down. It's taking a hit. But then I'm feeling there's billions waiting out there to get back in. The big problem can come when we're competing against Europe investing, and then people should start investing in the European stocks.
 
 [01:15:04] Art Bell:  
 Buy the euro dollar, maybe.
@@ -1208,7 +1208,7 @@ So in other words, all of this was actually documented on the air.
 Oh yeah, I still got the tape. I can't believe it.
 
 [01:19:55] Art Bell:  
-And then the Ohio River Bridge collapsed, killed 57.
+And then the Ohio River Bridge killed, uh, collapsed, killed 57.
 
 [01:19:58] Joseph DeLouise:  
 Three weeks later, when he asked me when is it going to happen, I says, "God, the license plates are all 1967, so it's happening this year." He says, "Oh my God!" He says, "You're going to be famous if this happens. You're going to be famous." Well, three weeks later, it happened after Thanksgiving. The bridge went down. Newspapers picked up the article.
@@ -2041,7 +2041,13 @@ But you got to remember, the light could be a chemical reaction in your own brai
 I ah ah. You believe that?
 
 [02:07:19] Joseph DeLouise:  
-Yeah. You know what? I've been enlightened a couple of times.
+Yeah.
+
+[02:07:20] Art Bell:  
+You know what? I, I do too.
+
+[02:07:20] Joseph DeLouise:  
+I've been through the light a couple of times.
 
 [02:07:22] Art Bell:  
 I not only that, but I think that an out-of-body experience could also be the product of an active human living brain.
@@ -2080,7 +2086,7 @@ And that only certain people can see it because they're wired to see it.
 Right. And the other thing, you know, when you have a dog and you're a couple of blocks away and you're coming home, the dog starts wagging his tail.
 
 [02:08:13] Art Bell:  
-Oh, they've done TV shows on that, yes.
+Oh, they've done TV shows on that, yes indeed.
 
 [02:08:15] Joseph DeLouise:  
 You know what? What the dog is picking up?
@@ -2095,7 +2101,7 @@ The commutator of your car.
 The what?
 
 [02:08:21] Joseph DeLouise:  
-Transmitting. The commutator, the generator.
+It's transmitting. The commutator, the generator.
 
 [02:08:26] Art Bell:  
 The generator of your car.
@@ -2449,13 +2455,19 @@ Well, in this one case, I felt something great was going to happen. I got a work
 Okay. You know why? You're probably going to get something better. I remember a couple of years ago I did a show in Pasadena, and actually we had a big auditorium. Hundreds of people showed up with their own booths, and we had not nobody come in. I had two ladies come in that I gave a reading, and both of these ladies were interested some type of oil stock or getting rid of the oil stock. Well, the point is, I turned around, gave the ladies the name of this lawyer that I knew that was in there, and I made a commission. I made more than everybody made there, but something, not something bad, something that didn't happen, turned out weeks later, for you know, benefited me.
 
 [02:25:48] Caller 13:  
-Right, but these feelings
+Right, but these feelings-
 
 [02:25:49] Joseph DeLouise:  
-We don't know. It's growth too.
+You don't know.
 
-[02:25:52] Caller 13:  
-I had a synchronicity thing happen to me today again, Art. I heard some pounding upstairs in a upstairs apartment. I thought it was vacant, so I kind of looked out the window and said, "What are they doing? Building a new house?" And I went to the mailbox and saw the name of the there. It was being occupied. People's last name were Newhouse.
+[02:25:50] Caller 13:  
+Yeah.
+
+[02:25:50] Joseph DeLouise:  
+It's growth too.
+
+[02:25:51] Caller 13:  
+Mm-hmm. I had a synchronicity thing happen to me today again, Art. I heard some pounding upstairs in a upstairs apartment. I thought it was vacant, so I kind of looked out the window and said, "What are they doing? Building a new house?" And I went to the mailbox and saw the name of the there. It was being occupied. People's last name were Newhouse.
 
 [02:26:12] Joseph DeLouise:  
 Oh yeah.
@@ -3046,7 +3058,7 @@ She can read you.
 So it's not really me then?
 
 [02:47:57] Joseph DeLouise:  
-You were transmitting.
+You were transmitting stuff.
 
 [02:47:58] Caller 19:  
 It's her?

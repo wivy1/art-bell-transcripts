@@ -706,7 +706,7 @@ Another, what would you blow? How could you blow up something big enough in the 
 I think that's a bit farfetched. But the Air Force tried to float another explanation. Art, when this stuff appeared over Las Vegas last year, they said, "Oh, that's jet fuel." Sorry about that. Our planes were dumping it during a refueling. People have been suggesting to me that it's perhaps it's JP-8. This is a very toxic, even carcinogenic fuel, according to the Air Force itself, it's got something in it called ethylene dibromide, which irritates the eyes and skins, messes up the liver, lungs, and kidneys. It's very well documented. However, when jet fuel is sprayed at altitude, usually to lower landing weights for aircraft or in an emergency situation, it immediately atomizes to invisible mist at jet aircraft speeds and at high altitudes. So it is extremely unlikely that any jet fuel sprayed at altitude would reach the Earth in the manner being reported tonight.
 
 [00:59:54] Art Bell:  
-All right, here's an interesting comment. Art, enjoying the show. Scary. Maybe the contrails should be called chemtrails.
+All right. All right, here's an interesting comment. Art, enjoying the show. Scary. Maybe the contrails should be called chemtrails.
 
 [01:00:03] William Thomas:  
 Ah, yes.
@@ -1174,16 +1174,10 @@ It sounds like the Pfiesteria, if I'm pronouncing that right, a story that I've 
 Oh yes, Pfiesteria, of course.
 
 [01:45:17] William Thomas:  
-Certainly haven't heard it on the west coast, though, Art. That's worrisome.
+Certainly haven't heard it on the west coast, though, Art. That's worrisome. Maybe it's heading north with the rapidly warming waters.
 
-[01:45:23] Art Bell:  
-Maybe it's heading north with the rapidly warming waters.
-
-[01:45:26] William Thomas:  
-Maybe it is.
-
-[01:45:28] Art Bell:  
-East of the Rockies, you're on the air with William Thomas. Hi.
+[01:45:26] Art Bell:  
+Maybe it is. East of the Rockies, you're on the air with William Thomas. Hi.
 
 [01:45:31] Caller 11:  
 Hi, Art. Hi, Will.
@@ -1276,13 +1270,13 @@ Alrighty.
 Okay, that's all one word: `islandnet.com`. `wilco@islandnet.com`.
 
 [01:52:33] Caller 12:  
-Yeah, well, I'll forward the two articles to you. And the smart plastic is something that when you brought that up with polymers, it just kind of sunk in. I thought, well, that could happen. They could use an aerosol spray and the plastic would assemble itself, just like a virus, like RNA.
+Yeah, William, I'll, I'll forward the two articles to you. And the smart plastic is something that when you brought that up with polymers, it just kind of sunk in. I thought, well, that could happen. They could use an aerosol spray and the plastic would assemble itself.
 
-[01:52:49] William Thomas:  
-Yeah, yeah.
+[01:52:47] William Thomas:  
+Just like a virus, like RNA.
 
 [01:52:49] Caller 12:  
-Because when I took my virology class, one of the first things we learned was that was the strongest structure that you could make, and it happens automatically. It 20-sided. It looks like a ball. In fact, they used to make geodesic houses. The same structure that, and they got that idea from that.
+Yeah, yeah, because when I took my virology class, one of the first things we learned was that was the strongest structure that you could make, and it happens automatically. It 20-sided. It looks like a ball. In fact, they used to make geodesic houses. The same structure that, and they got that idea from that.
 
 [01:53:05] Art Bell:  
 We just lost power here. It just went away and came back. Now I don't know if that indicates it was just a local problem or whether there's a bigger problem going on somewhere, but I thought I would pass that on, caller. Thank you very much, and please forward that material if you would.

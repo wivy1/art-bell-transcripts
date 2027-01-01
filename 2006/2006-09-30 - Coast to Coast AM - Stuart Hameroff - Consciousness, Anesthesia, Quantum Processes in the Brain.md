@@ -487,7 +487,7 @@ What do you mean by quantum forces?
 Well, the anesthetic gases are basically inert. In fact, xenon, the inert gas, is a good anesthetic. There's no charge on them, so there's no electrons to donate or to even share. But they do have a very funny type of interaction between two molecules. It's kind of like each one is a dipole, is a little magnet. Okay, they're called dipoles. And as they get close to each other, the electrons in the cloud that make up one molecule push away the electrons in the cloud of the other, so that they have like two little, they become like two little bar magnets, pointing in the same direction. They start out, so they form these very weak quantum magnetic forces, if you will, that actually oscillate back and forth, so that they can be pointing in both directions at the same time because that's a fundamental quantum property of superposition, but that gets into the quantum world, which is a very interesting area.
 
 [00:58:39] Art Bell:  
-Boy, it certainly is. Dipole, of course. You mean as in when you say dipole, I'm a ham radio operator. I think of a dipole antenna, and I suppose it's somewhat similar. But you're saying this dipole is like a
+Boy, it certainly is. Dipole, of course. You mean as in when you say dipole, I'm a ham radio operator. I think of a dipole antenna, and I suppose it's somewhat similar. But you're saying this dipole is like a magnet.
 
 [00:58:55] Stuart Hameroff:  
 These are very tiny little tiny dipoles within a certain part of a molecule, like within a receptor, within a protein in what's called a hydrophobic pocket, little greasy fatty areas within a more watery polar type of medium. It goes back to basically oil on water. You know, you have oily material doesn't mix with water, and the oily material is made up of structures that have a lot of electron resonance. The electrons can move around over big areas, and those lead to quantum interactions because electrons are quantum particles. So, it's probably best to think about you know the whole quantum world and how it's distinguished from our classical world.
@@ -1305,7 +1305,10 @@ But go ahead.
 [02:36:55] Caller 20 (Greg):  
 Okay, then I'll put it to in that hypothesis that if it continues on, and they indeed show up that way, I wanted to know if either one of you had happened to see the what I consider proof on that show, Ghost Hunters on the Sci Fi Channel, that has gotten two or three really good video clips of shadow people. So they must be something.
 
-[02:37:21] Stuart Hameroff:  
+[02:37:22] Art Bell:  
+Mm-hmm.
+
+[02:37:24] Stuart Hameroff:  
 I don't know. I haven't seen it.
 
 [02:37:25] Art Bell:  

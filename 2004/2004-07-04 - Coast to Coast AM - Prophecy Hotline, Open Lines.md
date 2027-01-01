@@ -151,13 +151,13 @@ I, he was obviously concerned. All right. Anyway, you have a vision of some sort
 Yes, it's one of those visions that comes flooding over to you when you're doing a mundane job, and this ironically happened on November 11th, 1995.
 
 [00:25:34] Art Bell:  
-Well, no, wait a minute. Excuse me. We need them for the future.
+Well, no, wait a minute. Excuse me. We need them for the fu- future.
 
 [00:25:36] Caller 2:  
-Yes, yes, getting very close.
+Yes, yes, it's getting very close.
 
 [00:25:38] Art Bell:  
-Oh, I see.
+Oh, I see. All right.
 
 [00:25:39] Caller 2:  
 Yes.
@@ -1264,10 +1264,10 @@ In Anchorage,
 Yes.
 
 [01:19:00] Art Bell:  
-So did you do you conclude that, sir, because you had the vision in Anchorage, or
+So did you do you conclude that, sir, because you had the vision in Anchorage, or because-
 
 [01:19:05] Caller 16 (Alex):  
-Because yes, because yeah, I had the vision in Anchorage, which I think you know I haven't had a flash like that before, you know, around home or other places where I travel on business.
+Yes, because I- yeah, I had the vision in Anchorage, which I think you know I haven't had a flash like that before, you know, around home or other places where I travel on business.
 
 [01:19:17] Art Bell:  
 But I mean, how do you absolutely connect it to Anchorage? It- you had the vision in Anchorage, but couldn't it be somewhere else?
@@ -2623,16 +2623,31 @@ This was pronounced to me as being the Holy House of Trinity, and that I was bei
 Who are they?
 
 [02:18:31] Caller 33:  
-Where I was arrested and put 20 feet underground with 50 other inmates.
+Where I was arrested and put 20 feet underground
+
+[02:18:35] Art Bell:  
+Oh.
+
+[02:18:35] Caller 33:  
+With 50, 50 other inmates
 
 [02:18:37] Art Bell:  
-So some of them,
+So some of them-
+
+[02:18:38] Caller 33:  
+With me.
 
 [02:18:39] Caller 33:  
-The operators of this particular dormitory, correctional officers.
+The operators of this particular dormitory,
+
+[02:18:44] Art Bell:  
+Ah.
+
+[02:18:44] Caller 33:  
+Correctional officers.
 
 [02:18:45] Art Bell:  
-I see. So the correctional officers clued you in on all this?
+Dormitory. Ah, I see. Oh, so, so the correctional officers clued you in on all this?
 
 [02:18:51] Caller 33:  
 They did not clue me in on it, but they gave me hints along with the medical staff. Now I'm going to mention some keywords here.
@@ -2959,13 +2974,13 @@ But okay, so my prediction.
 Yes.
 
 [02:35:26] Caller 38:  
-I would say I see a yellow bus involved. Whether it's one of those orange yellow school buses or whatever, it's going to be a story that has to do with one of these buses, and we'll have people scratching their heads say, "Oh, why didn't we catch that?"
+I would say I see a yellow bus involved. Whether it's one of those orange yellow school buses or whatever, it's going to be a story that has to do with one of these buses, and we'll have people scratching their heads say, "Oh, why didn't we catch that?" So-
 
 [02:35:45] Art Bell:  
-So some sort of horrible accident, or well,
+Some sort of horrible accident, or, or some-
 
 [02:35:49] Caller 38:  
-Some invasion with it. Like if somebody drives one into something, or the people involved in it are from another place, or
+Well, some invasion with it. Like if somebody drives one into something, or the people involved in it are from another place, or
 
 [02:35:59] Art Bell:  
 All right, but something gigantic happens with a yellow bus.

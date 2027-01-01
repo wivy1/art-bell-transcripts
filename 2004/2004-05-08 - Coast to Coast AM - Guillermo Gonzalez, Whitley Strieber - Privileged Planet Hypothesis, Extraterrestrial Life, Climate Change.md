@@ -227,7 +227,13 @@ Still is.
 Still is.
 
 [00:15:07] Whitley Strieber:  
-Still is. And counting, the counting the years the same way you count rings in a plant, I mean in a tree. Tree. Counting down the years, what you find is that this happened 5,200 years ago. Now this happened in Peru. Something else happened 5,200 years ago in the Alps, and that was, of course, the freezing of the famous Iceman, who just was recovered after having thawed out recently.
+Still is. And counting, the counting the years the same way you count rings in a plant, I mean in a tree.
+
+[00:15:17] Art Bell:  
+Tree, right.
+
+[00:15:18] Whitley Strieber:  
+Counting down the years, what you find is that this happened 5,200 years ago. Now this happened in Peru. Something else happened 5,200 years ago in the Alps, and that was, of course, the freezing of the famous Iceman, who just was recovered after having thawed out recently.
 
 [00:15:40] Art Bell:  
 Yes.
@@ -1362,7 +1368,7 @@ Especially the atheists,
 Especially
 
 [01:40:56] Guillermo Gonzalez:  
-I would say Peter Ward, my colleague, has a very strong atheistic bias. But the best we could do as human beings is acknowledge our biases, put them on the table, and just present the evidence and hope that you're not fooling yourself and fooling others, and so we do note, for example, that there are some other scientists who have hinted at parts of our argument, and so that makes it more likely that we haven't just kind of invented it out of thin air and kind of fooled ourselves, and that other people have seen bits and pieces of it before us.
+Yeah, I would say Peter Ward, my colleague, has a very strong atheistic bias. But the best we could do as human beings is acknowledge our biases, put them on the table, and just present the evidence and hope that you're not fooling yourself and fooling others, and so we do note, for example, that there are some other scientists who have hinted at parts of our argument, and so that makes it more likely that we haven't just kind of invented it out of thin air and kind of fooled ourselves, and that other people have seen bits and pieces of it before us.
 
 [01:41:36] Art Bell:  
 Mm-hmm.
@@ -1659,7 +1665,13 @@ All right, caller.
 Okay. And the quick question is: Is it how come is it? Isn't it the word scientist supposed to mean someone who is open-minded into research, into things which they have no answer to? And how come is it that the scientific community tends to be biased in the sense that for some reason once they become scientists they stop believing everything? They just go into this direct line as if their way and their way only, and there's no other explanation. Is it because they're afraid to lose credibility, or because of the doctrine which they've been taught over the years? It's passed down for so long that they don't bother to revise the new theories.
 
 [01:59:26] Art Bell:  
-Well, I think in a way we just answered that the career question, but.
+Well, I think we- in a way we just answered that-
+
+[01:59:28] Guillermo Gonzalez:  
+Yeah, we covered that a bit.
+
+[01:59:28] Art Bell:  
+The career question, but-
 
 [01:59:30] Guillermo Gonzalez:  
 But actually, I should say that I'm being rather unorthodox in writing this book, and I am taking some flack from my colleagues. So I should say that.
@@ -1866,7 +1878,7 @@ There you go, professor.
 Yeah, I mean, I don't have anything to say because I haven't personally experienced it, and you know, I just don't find personally the testimony is convincing enough for me to believe that there are extraterrestrials who are doing this. Now, again, I'm not an expert on this, so I don't feel qualified to discuss it. Certainly not the level you discuss it on your show.
 
 [02:17:07] Art Bell:  
-All right, fair enough.
+Mm-hmm. All right, fair enough.
 
 [02:17:08] Guillermo Gonzalez:  
 But so yeah, I'm not an expert in this area. But
@@ -2334,10 +2346,34 @@ Yes.
 Do you, if you were in a position, as I put you in with SETI, to vote for funding or not, would you vote to continue to produce new nuclear power plants, or do you, are you against that?
 
 [02:40:00] Guillermo Gonzalez:  
-I'm actually in favor of building new plants. There's been much new technology that's been developed over the last 20 years, isn't it? And we haven't built anything. We're trying to keep the very old plants alive and maintained and working. There are more, there are safer designs in the books.
+I'm actually in favor of building new plants.
+
+[02:40:03] Art Bell:  
+You- you are?
+
+[02:40:03] Guillermo Gonzalez:  
+There's been much new technology that's been developed
+
+[02:40:05] Art Bell:  
+Mm-hmm.
+
+[02:40:05] Guillermo Gonzalez:  
+Over the last 20 years, isn't it? And we haven't built anything.
+
+[02:40:08] Art Bell:  
+Mm-hmm.
+
+[02:40:08] Guillermo Gonzalez:  
+We're trying to keep the very old plants alive and maintained and working. There are more, there are safer designs in the books. And-
 
 [02:40:17] Art Bell:  
-But that sticky question of the waste. Do you yeah. Do you believe, professor, that mankind is sufficiently socially evolved to be the guardians of this poison for tens of thousands or hundreds of thousands of years, or whatever- a long time?
+But that, that, that sticky question of the waste. Do you-
+
+[02:40:21] Guillermo Gonzalez:  
+Yeah.
+
+[02:40:21] Art Bell:  
+You- do you believe, professor, that mankind is sufficiently socially evolved to be the guardians of this poison for tens of thousands or hundreds of thousands of years, or whatever- a long time?
 
 [02:40:32] Guillermo Gonzalez:  
 Well, I don't- I can't answer that question. The only answer I can give is that we have to.
@@ -2367,7 +2403,13 @@ Okay, east of the Rockies, you're on the air.
 Do the wild thing at 775-727-1295.
 
 [02:41:15] Art Bell:  
-Paul, we. Paul. We'll stop. I've got to stop you there. We don't allow last names on the air, so I'm gonna. We're gonna start fresh here. Your name is Paul only, and you're where in Maryland?
+Paul, we-
+
+[02:41:16] Caller 9 (Paul):  
+Long-time listener.
+
+[02:41:16] Art Bell:  
+Paul. We'll stop. I've got to stop you there. We don't allow last names on the air, so I'm gonna. We're gonna start fresh here. Your name is Paul only, and you're where in Maryland?
 
 [02:41:25] Caller 9 (Paul):  
 Gaithersburg, Maryland.

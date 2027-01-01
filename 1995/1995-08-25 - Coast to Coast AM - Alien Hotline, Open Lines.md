@@ -1718,7 +1718,7 @@ That goes into maintaining the work, the fabric of society. Just because you wou
 Well, it goes to the very heart of the whole idea of capitalism, the investment and use of capital, and maybe even directly to the heart of it. In other words, Mexicans, Central Americans, South Americans, we could have factories, we could have production, we could have workers, and we could have basically American ownership. And there could indeed be a lot of people ending up just making a lot of money off the sweat of the brow of other people elsewhere.
 
 [01:16:35] Caller 20 (Gary):  
-I would prefer they earn their money off the sweat of the brow of the machines. That, that, that's- is precisely what I'm talking about.
+I, I would prefer they, they earn their money off the sweat of the brow of the machine. That, that, that's- is precisely what I'm talking about.
 
 [01:16:42] Art Bell:  
 Well, you could argue this would enrich other nations, ultimately, and be to their benefit, or you could argue that we would, as capitalists, be lousy enslavers of other people, and there would be plenty of people who would argue exactly that.
@@ -2610,7 +2610,7 @@ We made that comment too. Well, why don't you just go to the other side and dril
 Well, maybe maybe it's the different way that aliens approach things. You know, Dumb and Dumber.
 
 [01:50:08] Caller 27:  
-I guess. Have you ever talked to somebody that can explain an- Nazca Lines?
+I guess. Have you ever talked to somebody that can explain the Nazca Lines?
 
 [01:50:13] Art Bell:  
 No.
@@ -3339,7 +3339,7 @@ Yes, there is. Anyway, that-
 You know, I think a lot of people believe in your theory because I remember driving around when I was a kid, and a lot of people had concrete boats in their front yards. Remember that?
 
 [02:21:08] Caller 36 (Mickey):  
-Oh yes, yes. I used to know someone who had.
+Oh yes, yes. I, I used to know someone who had one.
 
 [02:21:12] Art Bell:  
 I have never known one person. They, they- all these people built these concrete boats, and I never heard of anybody launching one.

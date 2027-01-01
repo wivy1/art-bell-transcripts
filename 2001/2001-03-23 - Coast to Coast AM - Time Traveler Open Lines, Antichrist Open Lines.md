@@ -4363,25 +4363,25 @@ The joke. I need some good news tonight. Something to laugh.
 Well, hopefully the detox formula and the kosher meat were good. We're good news. I'm trying very hard.
 
 [02:45:03] Art Bell:  
-All right. Well, yeah, but a joke. That's got to be fun.
+All right. Well, yeah, but a joke. That's got to be funny, so-
 
 [02:45:05] Caller 28 (Esther):  
 The joke is this is kind of sick, but-
 
 [02:45:08] Art Bell:  
-No, we get-
+Now we get to the j-
 
 [02:45:09] Caller 28 (Esther):  
-It's clean, but it's sick.
+It's clean, it's clean, but it's sick.
 
 [02:45:10] Art Bell:  
 We get to the joke and it's-
 
 [02:45:11] Caller 28 (Esther):  
-Mad cow disease is because the cows are angry and now they're getting their revenge.
+Mad cow disease is because the cows are angry and now they're getting their revenge. No, it's not true, but that's-
 
-[02:45:18] Art Bell:  
-No, it's not true. But you were absolutely right about the sick part. I appreciate your call. Oh, let's see. On the time traveler's line, you're on the air. Hello.
+[02:45:20] Art Bell:  
+You were, you were absolutely right about the sick part. I appreciate your call. Oh, let's see. On the time traveler's line, you're on the air. Hello.
 
 [02:45:31] Caller 29:  
 Hi. How are you doing, Art?

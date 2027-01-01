@@ -435,7 +435,7 @@ So the answer is yes and no. In other words, yes, eventually adult stem cells wi
 Well, in the-
 
 [01:18:13] Art Bell:  
-Um, I'm not sure how to phrase this. Haven't been what the adult stem cells are not yet quite as useful as the embryonic ones.
+Um, I'm not sure how to phrase this. Haven't been, um, what? Uh, the adult stem cells are not yet quite as useful as, as the embryonic ones?
 
 [01:18:24] Robert Lanza:  
 Yeah, so again, in the scientific community, in the stem cell field, what we call an adult stem cell is a cell that you get from the body, and it's normally in all your tissues. So, for instance, your skin, you have stem cells, and in your brain, you have stem cells that can make the various brain cells. And those cells are very limited in that state. For instance, a brain or a nerve cell can only make other kinds of nerve cells. So we're now learning how to turn those cells in so they can do everything. So, in that-
@@ -660,7 +660,13 @@ I'll go along with that. I don't think it does either. I think that,
 But it seeks form, you see?
 
 [01:47:19] Art Bell:  
-See, I can jump. I can jump further off the cliff than he did. I did experiments. I think consciousness has a power that eventually may be realized to be a power greater than the splitting of the atom.
+See, I can jump. I can jump further off the cliff-
+
+[01:47:22] Caller 4:  
+Mm-hmm.
+
+[01:47:22] Art Bell:  
+Than he did. I did experiments. I think consciousness has a power that eventually may be realized to be a power greater than the splitting of the atom.
 
 [01:47:32] Caller 4:  
 Yes, but it seeks form. So wherever it can jump into form, perhaps that's what is happening. So-
@@ -675,7 +681,7 @@ All these thoughts and all these questions bring up so much, but I don't want to
 Oh,
 
 [01:47:54] Caller 4:  
-And what is it?
+And what is it? A new-
 
 [01:47:56] Art Bell:  
 I don't have the list in front of me. What was your prediction?
@@ -687,7 +693,7 @@ New species will be realized.
 Oh, that's right. Well,
 
 [01:48:03] Caller 4:  
-So the species now-what could that be? Are we going to have a clone come forward? Is that the new species? Wouldn't that be just too awesome? And what about the chimeras? And more and more are born. You know that are male and female. Perhaps like God, he was both, and he was made in our image, both male and female. And perhaps his sperm just went inside his body and created either or both. You know, wouldn't you go there first to clone someone? Wouldn't you go to a chimera?
+Uh-huh. So the species now-what could that be? Are we going to have a clone come forward? Is that the new species? Wouldn't that be just too awesome? And what about the chimeras? And more and more are born. You know that are male and female. Perhaps like God, he was both, and he was made in our image, both male and female. And perhaps his sperm just went inside his body and created either or both. You know, wouldn't you go there first to clone someone? Wouldn't you go to a chimera?
 
 [01:48:44] Art Bell:  
 Let's clarify your prediction a little bit. When you said a new species, do you mean? I mean, there are new species, of course, discovered all the time. Do you mean a major new species?

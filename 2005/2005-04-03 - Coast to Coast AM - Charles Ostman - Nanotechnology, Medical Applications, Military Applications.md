@@ -1379,7 +1379,7 @@ Are you saying that an aircraft could just basically eat itself up, vaporize?
 Maybe not the whole aircraft, but certain key components. If you knew what chemistries you're looking for, exactly.
 
 [01:34:39] Art Bell:  
-Well, it wouldn't take many key components to.
+Well, it would- wouldn't take many key components to-
 
 [01:34:42] Charles Ostman:  
 That's exactly right. The more complex system, the more fragile it becomes. That's exactly right. And so imagine now, especially organic materials, the rubbers and the plastics and all these special materials for the gaskets and all that kind of thing.
@@ -1577,10 +1577,10 @@ Right?
 That specifically matches because of the RNA structure involved with the exact kind of cell that you're looking for. Now, the reason this is interesting is because in medicine, for instance, the real problem with today's medicine, for the most part, is that you have to put into the bloodstream or put into the body, a compound that hopefully will correct some kind of physiological problem. Usually, though, the end result of it is it causes other problems. They either have to correct for it with more drugs to counteract the results of the first drugs, and so on. With proteomic targeting, you could very precisely say just go to that one kind of cell,
 
 [01:43:04] Art Bell:  
-And
+Yeah.
 
 [01:43:05] Charles Ostman:  
-In fact go into that cell and only affect one part of the cell, and then do something that's interesting. This is a huge medical breakthrough. This could completely revolutionize healthcare as we know it to be.
+And in fact go into that cell and only affect one part of the cell, and then do something that's interesting. This is a huge medical breakthrough. This could completely revolutionize healthcare as we know it to be.
 
 [01:43:14] Art Bell:  
 All right, weaponize.
@@ -2869,10 +2869,10 @@ On one of these little nanobytes, because I understand that it's going to take m
 Well, let me see if I can try to clear it up. Nanotechnology is not about little machines. Little machines are like one very small, sorry for the choice of words, very narrow aspect of a much wider technical domain of what falls into the category of sort of nanosciences. So I think a lot of people read the book *Prey* and kind of think it's a bunch of nanites running around causing harm. Well, it's not that at all. Yes, there will be, I think, a segment of the nano research community who will be looking into controllable nano devices to manufacture certain kinds of materials and that sort of thing. But this is actually a very small minority of the entire genre of applied nanotechnology. In fact, I'm glad the caller called because I think this is a concern a lot of people have. The vast majority of nanotechnology related companies and projects have nothing to do at all with nanites or anything like this at all. It's just a very small segment of the larger population.
 
 [02:48:16] Art Bell:  
-When how much chance is there, Charles, that even unintentionally something's going to get out of control? And
+When how much chance is there, Charles, that even unintentionally something's going to get out of control? And, and-
 
 [02:48:26] Charles Ostman:  
-Yeah, no, I understand. And I think, as I was saying earlier, my biggest fear would be in this sort of combined arena of either proteomic targeting and or some kind of selective disassembly experiment that you know wasn't meant to get out, but somehow it does or gets smuggled out or something. That you know that in my mind would be the worst of all possibilities.
+Mine- yeah, no, I understand. And I th- I, as I was saying earlier, my biggest fear would be in this sort of combined arena of either proteomic targeting and or some kind of selective disassembly experiment that you know wasn't meant to get out, but somehow it does or gets smuggled out or something. That you know that in my mind would be the worst of all possibilities.
 
 [02:48:43] Art Bell:  
 East of the Rockies, you're on the air with Charles Ostman. Good morning.

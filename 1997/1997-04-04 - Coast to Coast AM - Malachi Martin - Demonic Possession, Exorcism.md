@@ -1739,10 +1739,7 @@ Yes, I am.
 Do you think it's authentic?
 
 [02:26:53] Malachi Martin:  
-I think it's authentic, but it doesn't belong to the canon of the Bible.
-
-[02:26:56] Malachi Martin:  
-Do you understand what I'm talking about?
+I think it's authentic, but it doesn't belong to the canon of the Bible. Do you understand what I'm talking about?
 
 [02:26:58] Caller 3:  
 Right.

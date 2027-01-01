@@ -14,10 +14,16 @@ Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midni
 And let me add this: There's also big news on the show front. I can't talk about it. It's killing me. It's absolutely killing me. I, you know me, I blurt out everything, whatever it is. But I can't blurt this out. I can only tell you: Well, it's big news, but not tonight. All right. Well, so be it. I've eaten up most of the poor professor's first few minutes here, so we'll just say hello to him. Hi, Professor. Welcome to the show.
 
 [00:20:48] William R. Forstchen:  
-All right, it's a pleasure to be with you. And can we run with your opening story for a few more minutes?
+All right, it's a pleasure to be with you. And can we run with your opening story for a few more minutes? Because-
 
-[00:20:54] Art Bell:  
-Because I don't see how we can't.
+[00:20:56] Art Bell:  
+I don't see how-
+
+[00:20:56] William R. Forstchen:  
+It's a-
+
+[00:20:57] Art Bell:  
+I don't see how we can't.
 
 [00:20:59] William R. Forstchen:  
 Well, the last time you and I chatted was several years back, and between then and now, I wrote a book in cooperation with NASA called Pillar to the Sky, which was about building the first space elevator.
@@ -1099,8 +1105,14 @@ You okay?
 [01:28:37] Art Bell:  
 I'm all right. I'm very well armed here. I just wanted to take a look around real quick. Yeah, yeah, yeah. I assume by now, I'm sure the cops are all over the place out there. So, I'm sure all will be well. Anyway, Professor, when you say it would fry everything, that a an EMP of this sort with something, what you said, 60 to 80 megatons, I think, didn't you? Or was it kilotons?
 
-[01:29:14] William R. Forstchen:  
-Kilo. It's a fission weapon. God, that's very on by modern standards, a very unsophisticated fission versus a hydrogen bomb, a fusion weapon, which neither North Korea or Iran, or even remotely near creating yet.
+[01:29:13] William R. Forstchen:  
+It's- Kilo. It's a fission weapon.
+
+[01:29:16] Art Bell:  
+Oh God, that's-
+
+[01:29:17] William R. Forstchen:  
+A very uns- by modern standards, a very unsophisticated fission versus a hydrogen bomb, a fusion weapon, which neither North Korea or Iran, or even remotely near creating yet.
 
 [01:29:33] Art Bell:  
 Okay. Well, as you remember, I mentioned earlier in the show that it seems to me that such a deed, whether it be one or three weapons ignited, as set off as you said, would it seems to me that it would produce World War III so quickly that it would gee, I don't know, almost be academic in some senses. Yeah, it would go off, and yeah, it would be crippling to the United States, no question about it. However, we would respond, certainly in kind. Now, if it were the North Koreans, I think that quickly the mix would escalate to the Russians, the Chinese. I just think it would be all over quite quickly. Your thoughts on that?
@@ -1297,11 +1309,23 @@ Isn't that weird?
 [01:42:13] Art Bell:  
 Yeah, we-
 
+[01:42:13] William R. Forstchen:  
+You miss-
+
+[01:42:14] Art Bell:  
+We- that's-
+
 [01:42:14] William R. Forstchen:  
-You missed MAD.
+You miss MAD.
 
 [01:42:15] Art Bell:  
-Yes, and I do, because it was mutual assured destruction. It kept it from happening. But now we have these guys dressed in black over there that actually, you know, the center of their ideology, professor, is to precipitate to bring about Armageddon.
+That's-
+
+[01:42:15] William R. Forstchen:  
+Yes.
+
+[01:42:15] Art Bell:  
+And I do, because it was mutual assured destruction. It kept it from happening. But now we have these guys dressed in black over there that actually, you know, the center of their ideology, professor, is to precipitate to bring about Armageddon.
 
 [01:42:33] William R. Forstchen:  
 Yes,
@@ -1559,10 +1583,13 @@ Okay,
 That's my question.
 
 [01:55:10] Art Bell:  
-All right, hold on. Don't go anywhere, Professor.
+All right, hold on. Don't go anywhere. Professor?
+
+[01:55:13] Caller 3 (Howard):  
+Okay.
 
 [01:55:14] William R. Forstchen:  
-Excellent point on the structural design. We have the cable going at the geosynchronous orbit, but eventually you would also extend the cable an extra 10,000 to 15,000 kilometers beyond that with a counterweight at the end to provide the centrifugal force necessary to keep the cable rigid, and you would of course have to be balancing your cable cars, shall we call them, which are most likely magnetic lev lift systems, that would have to be carefully balanced as well, going up and down. As you beef the system up, it can handle more and more traffic going up and down the system. But yes, you really hit it. You do have to go beyond geosync and place a counterweight out there to keep the system perfectly rigid.
+Ex- excellent point on the structural design. We have the cable going at the geosynchronous orbit, but eventually you would also extend the cable an extra 10,000 to 15,000 kilometers beyond that with a counterweight at the end to provide the centrifugal force necessary to keep the cable rigid, and you would of course have to be balancing your cable cars, shall we call them, which are most likely magnetic lev lift systems, that would have to be carefully balanced as well, going up and down. As you beef the system up, it can handle more and more traffic going up and down the system. But yes, you really hit it. You do have to go beyond geosync and place a counterweight out there to keep the system perfectly rigid.
 
 [01:56:02] Caller 3 (Howard):  
 Okay, that makes sense. Okay, well, thank you very much.
@@ -1790,7 +1817,13 @@ Well, and that's kind of my other question. I assume that you'd be able to stop 
 You can join a 500 mile club.
 
 [02:07:43] Caller 6 (George):  
-And then get off and get on a spaceship or a shuttle or.
+And then, and then get off and, and get on a-
+
+[02:07:45] William R. Forstchen:  
+Yeah.
+
+[02:07:46] Caller 6 (George):  
+Spaceship or a shuttle or-
 
 [02:07:49] Art Bell:  
 Yeah, did you catch some remark about the 500 mile club? Oh well, yeah. What an amazing concept! I-
