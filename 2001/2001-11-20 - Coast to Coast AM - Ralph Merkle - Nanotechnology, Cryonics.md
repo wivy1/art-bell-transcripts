@@ -2200,10 +2200,10 @@ It sounds pretty good to me.
 Cures coming down the line. You know, even I think even the death penalty is a problem that we should address today. You know, when you're sanctioning death penalty, you're saying it doesn't matter. This person might have 100,000 years of life available to them in 10 years.
 
 [02:12:24] Art Bell:  
-No, you're saying we don't care. We want them to die now. I don't care whether they have a year or a hundred thousand.
+No, you're saying we don't care. We want them to die now. I don't care whether they have a year or a hundred thousand. That's it, right now.
 
 [02:12:29] Caller 10:  
-That's it, right now. If the state unsanctions the death penalty for this reason, then it will send a clear, an unambiguous message to everybody.
+Well, if the state - if the state unsanctions the death penalty for this reason, then it will send a clear, an unambiguous message to everybody.
 
 [02:12:41] Art Bell:  
 Well, maybe I don't know. The death penalty doesn't seem to have sent enough of an unambiguous message so that it stopped people from bringing it forth with their acts so far. So I don't know. That's a great separate argument. West of the Rockies, you're on the air with Dr. Ralph Merkle. Hi.

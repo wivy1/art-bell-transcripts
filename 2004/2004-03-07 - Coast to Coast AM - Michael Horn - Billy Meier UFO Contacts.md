@@ -1097,7 +1097,7 @@ I agree.
 So what is it? Is it the Plejarens? Is that-
 
 [01:30:44] Michael Horn:  
-Plejaren, yeah, they actually called you know they keep correcting us that they're something called the Plejaren, as in like the Plejaren people. Without an S, it's not going to kill it to say the Plejarens. I was calling them the Plejarens, and they got a letter from one of the people in Switzerland. Well, technically, it's the Plejaren. You know, okay, fine, all right, whatever. But what I wanted to say about this because we're going to lay out the stuff that you're just you know kind of announcing. Prophecy and prediction are two separate things by definition here, and prophecy, as far as they're concerned, relates or refers rather to events, negative events, because usually you don't have to be warned about positive things, but negative events that will occur if we don't alter thoughts, actions.
+Plejaren, yeah, they actually called you know they keep correcting us that they're something called the Plejaren, as in like the Plejaren people. Without an S, it's not going to kill it to say the Plejarens. I was calling them the Plejarens, and they- I got a letter from one of the people in Switzerland. "Well, technically, it's the Plejaren." You know, okay, fine, all right, whatever. But what I wanted to say about this because we're going to lay out the stuff that you're just you know kind of announcing. Prophecy and prediction are two separate things by definition here, and prophecy, as far as they're concerned, relates or refers rather to events, negative events, because usually you don't have to be warned about positive things, but negative events that will occur if we don't alter thoughts, actions.
 
 [01:31:31] Art Bell:  
 Yes.

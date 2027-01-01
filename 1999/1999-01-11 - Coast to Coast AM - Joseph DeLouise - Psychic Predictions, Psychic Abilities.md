@@ -320,7 +320,7 @@ But the main reason I had him on the air was because of HAARP.
 And he's up in Alaska, isn't he?
 
 [00:34:15] Art Bell:  
-He wrote yes, he wrote a book called "Angels Don't Play This HAARP."
+He wrote yes, he wrote a book called "Angels Don't Play That HAARP."
 
 [00:34:18] Caller 6:  
 That's who wrote that book.

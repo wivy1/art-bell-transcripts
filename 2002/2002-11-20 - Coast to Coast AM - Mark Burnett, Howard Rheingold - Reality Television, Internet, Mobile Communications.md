@@ -77,7 +77,7 @@ Far more than Survivor.
 Absolutely.
 
 [00:09:44] Mark Burnett:  
-Survivor is a very controlled environment. Survivor is a game of politics, where making them very uncomfortable is necessary to break down the fake veneer of their social structure. But it's uncomfortable, not really dangerous. Not really surviving.
+Survivor is a very controlled environment. Survivor is a game of politics, where making them very uncomfortable is necessary to break down the fake veneer of their social structure. But it's uncomfortable, not really dangerous. Not really surviving. Apart from each other.
 
 [00:10:01] Art Bell:  
 No, but there are psychological dangers.

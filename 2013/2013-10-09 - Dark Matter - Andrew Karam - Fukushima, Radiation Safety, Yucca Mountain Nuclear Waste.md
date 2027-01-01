@@ -533,7 +533,7 @@ So to me, it's a matter of basically balancing all these risks: the short-term r
 Okay, 50%, Andy. What do we currently have worldwide? If you look at the power produced, what percentage, or do you want to just talk about the U.S.?
 
 [00:54:28] Andrew Karam:  
-Now, in the U.S., it's about 20% worldwide.
+Now, in the U.S., it's about 20%. Worldwide-
 
 [00:54:31] Art Bell:  
 20% now.

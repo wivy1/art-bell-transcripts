@@ -2741,7 +2741,13 @@ All right.
 Is the Sphinx classified as possibly being a tomb?
 
 [03:04:56] Boris Said:  
-No, it's not. I've never heard of it being a tomb. I've heard that it was a. I think the accepted Egyptological view is that it was a monument to glorify the name and memory of the Pharaoh Khafra or of the of Pharaoh Chephren or Khafra.
+No.
+
+[03:04:57] Caller 22:  
+It's not?
+
+[03:04:58] Boris Said:  
+I've never heard of it being a tomb. I've heard that it was a. I think the accepted Egyptological view is that it was a monument to glorify the name and memory of the Pharaoh Khafra or of the of Pharaoh Chephren or Khafra.
 
 [03:05:15] Caller 22:  
 But if this was if the Sphinx was made before the flood, you say it was underwater at one time. What would happen if you possibly got down in the below the Sphinx somewhere and you come across a large giant size skeleton?

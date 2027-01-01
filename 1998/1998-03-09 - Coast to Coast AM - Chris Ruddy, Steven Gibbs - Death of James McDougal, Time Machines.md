@@ -242,7 +242,13 @@ He was never questioned about Foster, and he was absolutely shocked.
 What?
 
 [00:13:46] Chris Ruddy:  
-Starr. Starr would never ask him about his relationship with Foster.
+Starr-
+
+[00:13:47] Art Bell:  
+Starr wouldn't-
+
+[00:13:48] Chris Ruddy:  
+Never asked him about his relationship with Foster.
 
 [00:13:51] Art Bell:  
 That's hard to believe.

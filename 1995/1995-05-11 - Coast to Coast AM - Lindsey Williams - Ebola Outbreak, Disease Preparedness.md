@@ -1338,10 +1338,16 @@ And yet, Lindsey, room after room after room started coming down with Ebola. Now
 And after the whole thing was said and done, they fumigated that building, and I understand that until today, nobody has been willing to rent it.
 
 [02:12:26] Art Bell:  
-I believe that is correct. I mean, they peeled the walls down. They, but but my point. But they can't rent the building. My point was pretty good one. Now it may be just that particular strain of Ebola that was airborne in that fashion, but I think there was pretty good documentation that it infected those monkeys from room to room, and the only common thing was the air service, air handling system.
+I believe that is correct. I mean, they peeled the walls down. They, but but my point-
+
+[02:12:32] Lindsey Williams:  
+But they can't rent the building.
+
+[02:12:33] Art Bell:  
+My point was pretty good one. Now it may be just that particular strain of Ebola that was airborne in that fashion, but I think there was pretty good documentation that it infected those monkeys from room to room, and the only common thing was the air service.
 
 [02:12:49] Lindsey Williams:  
-And a very similar case took place with the new strain of tuberculosis that is drug resistant. And this, of course, was a story in Time magazine of twelve, September the 12th, '94. It talks about this upper-class community of Westminster, California, right outside of outskirts of LA. 16-year-old Vietnamese immigrant did not know that she had the new drug-resistant strain of TB. Entered the school, 400 young people, 30% of the student body. The whole story is right here in Time Magazine. 30% of the student body finally tested positive for TB, and twelve tested as having the new strain of drug-resistant TB.
+Air handling system. And a very similar case took place with the new strain of tuberculosis that is drug resistant. And this, of course, was a story in Time magazine of twelve, September the 12th, '94. It talks about this upper-class community of Westminster, California, right outside of outskirts of LA. 16-year-old Vietnamese immigrant did not know that she had the new drug-resistant strain of TB. Entered the school, 400 young people, 30% of the student body. The whole story is right here in Time Magazine. 30% of the student body finally tested positive for TB, and twelve tested as having the new strain of drug-resistant TB.
 
 It's the same as flying on an airliner, and 80% of the air is recirculated. A person coughs that hasn't been diagnosed yet as being positive with this new strain of TB.
 

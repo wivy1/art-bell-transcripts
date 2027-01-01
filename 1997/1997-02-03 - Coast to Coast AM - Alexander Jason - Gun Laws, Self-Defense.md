@@ -1190,7 +1190,7 @@ Yeah.
 Essentially, and well, that is that. There's really there's no legal difference in shooting to wound or shooting to kill. Using deadly force is using deadly force, whether you shot him the kneecap or you shot him in the head or you shot him in the hand. difference legally as far as whether you're allowed to use the gun. So it's not a situation to say, well, I know I wasn't allowed to use deadly force because my life wasn't threatened, so I just shot him in the knee. That that won't work.
 
 [01:30:12] Caller 5 (Ethan):  
-Okay, so but you, if you are threatened, you can't shoot them in the kneecap. And I know in some cases if you shoot them in the kneecap, they'll lose their leg from the knee down.
+Okay, so but you, if you are threatened, you can shoot them in the kneecap. And I know in some cases if you shoot them in the kneecap, they'll lose their leg from the knee down.
 
 [01:30:24] Alexander Jason:  
 Well, here's the problem with what you're saying. There's a lot of talk like that at the gun range, and people are always coming up with strategies like that. But the problem is, first of all, if you do that and you the police arrive, you say, well, you know, I I I shot him in the kneecap because I knew I would stop him and I wouldn't kill him or. If you have that presence of mind to think about what you're doing and to carefully aim and hit a narrow little thing like a kneecap, then they're going to question whether or not you really need to shoot this guy. Was this such an extreme, sudden event that with your life in imminent danger, and you said, "I think I'll shoot him in the kneecap"? It's not going to look good.
@@ -1574,7 +1574,7 @@ Uh-huh. Well, the- first of all, as you say, police and your people, you're not 
 Take away his capacity to do you great bodily injury.
 
 [01:54:02] Alexander Jason:  
-Yes, or to a hostage or whatever else. So let's put that aside. Now, the reason why you shoot someone is to stop them from doing whatever they're doing or about to do, and you should continue to shoot until the person is clearly not able to do what he's planning to do. And if that takes two shots or three shots or five shots or 14 shots, that's what you do, and that's the current doctrine that's been adopted by I don't know most police departments, many of them, the FBI. I don't know. Lately, they used to have that policy. It used to be that well, you fire one shot and you wait to see what happened, or you fire two shots. Now you continue to fire until the person is clearly no longer a threat, and that's justified.
+Yes, or to a hostage or whatever else. So let's put that aside. Now, the reason why you shoot someone is to stop them from doing whatever they're doing or about to do, and you should continue to shoot until the person is clearly not able to do what he's planning to do. And if that takes two shots or three shots or five shots or 14 shots, that's what you do, and that's the current doctrine that's been adopted by I don't know most police departments, many of them. The FBI, I don't know lately. They used to have that policy. It used to be that well, you fire one shot and you wait to see what happened, or you fire two shots. Now you continue to fire until the person is clearly no longer a threat, and that's justified.
 
 [01:54:43] Caller 8:  
 Mm-hmm.

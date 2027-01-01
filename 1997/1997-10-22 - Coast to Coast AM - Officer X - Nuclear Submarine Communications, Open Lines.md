@@ -431,13 +431,19 @@ When this was over, there was- I'm sorry.
 I said, "My God, that's a scary scenario."
 
 [00:37:11] Officer X:  
-It was extremely scary. But there was a board of inquiry, and you can imagine it was kind of a big deal that all this had transpired. And eventually, the navigation officer resigned from the Navy. And I recall that after that action happened, that I approached the executive officer and I said something like, "You know, I'm really glad that Commander. So much I was leaving, and you know, I don't think that a man like that needs to be around nuclear weapons." And his statement at the time was, "The navigator was doing his duty. The navigator was saying what he believed to be right with all of his heart and his conviction, and his actions were motivated by the desire to do his duty." And he addressed me and basically said, "I believe your actions were motivated primarily by fear." And you know, the navigator was prepared to do his duty.
+It was extremely scary. But there was a board of inquiry, and you can imagine it was kind of a big deal that all this had transpired. And eventually, the navigation officer resigned from the Navy. And I recall that after that action happened, that I approached the executive officer and I said something like, "You know, I'm really glad that Commander So-and-so is leaving, and you know, I don't think that a man like that needs to be around nuclear weapons." And his statement at the time was, "The navigator was doing his duty. The navigator was saying what he believed to be right with all of his heart and his conviction, and his actions were motivated by the desire to do his duty." And he addressed me and basically said, "I believe your actions were motivated primarily by fear." And you know, the navigator was prepared to do his duty.
 
 [00:38:08] Art Bell:  
-Which would have been what, to release nuclear weapons?
+Which would have been what?
+
+[00:38:09] Officer X:  
+To release nuclear weapons.
+
+[00:38:11] Art Bell:  
+To release nuclear weapons.
 
 [00:38:12] Officer X:  
-To release nuclear weapons, correct. And he addressed me directly and said, "You know, were you prepared to do your duty?" And you know, and I didn't say anything for a moment. And then he said, "You know, Lieutenant Commander, or excuse me, Lieutenant Junior Grade, so and so, do you believe in the mission of the Nuclear Navy?"
+Correct. And he addressed me directly and said, "You know, were you prepared to do your duty?" And you know, and I didn't say anything for a moment. And then he said, "You know, Lieutenant Commander, or excuse me, Lieutenant Junior Grade, so and so, do you believe in the mission of the Nuclear Navy?"
 
 [00:38:32] Art Bell:  
 Uh-huh.
