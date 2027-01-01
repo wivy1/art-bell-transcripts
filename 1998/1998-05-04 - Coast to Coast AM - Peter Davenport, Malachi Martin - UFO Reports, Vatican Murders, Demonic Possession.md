@@ -59,7 +59,7 @@ These things do because about 300 year, 200 years ago, they stopped doing exorci
 Well, you have told me many times since you have done so many exorcisms that there is real, very serious, very real danger. Is it not possible? It's got to be possible that that in his work, in some way, in the middle of some exorcism or as part of one an ongoing one, or you know, who knows?
 
 [00:06:16] Malachi Martin:  
-I have no doubt about the answer to your question. I foresee and interpret is no doubt about it. The death was not random. Was not an act of personal vengeance. Somebody who got annoyed at him for some particular thing. It was in connection with his work as a priest and in the area of demonic possession.
+I have no doubt about the answer to your question. I foresee and interpret is no doubt about it. The death was not random. It was not an act of personal vengeance - somebody who got annoyed at him for some particular thing. It was in connection with his work as a priest and in the area of demonic possession.
 
 [00:06:39] Art Bell:  
 Father, have you ever been concerned at that level? Have you ever, without being specific, because I know you can't, about specific exorcisms? But have you ever been concerned for yourself in the very same way?
