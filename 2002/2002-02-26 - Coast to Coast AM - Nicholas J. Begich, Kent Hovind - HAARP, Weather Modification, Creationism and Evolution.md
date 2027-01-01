@@ -734,7 +734,7 @@ Oh, by the way, maybe you can clear something up for me. Somebody told me the ot
 Yes, sir. Genesis 1:28.
 
 [00:49:38] Art Bell:  
-So that is probably right, huh? Okay, here's the thinking on that. How can you go to replenish something that has not been previously replenished?
+So that is probably right, huh? Okay, here's the thinking on that. How can you go to replenish something that has not been previously plenished?
 
 [00:49:53] Kent Hovind:  
 Oh, I understand. Here's the problem.
@@ -875,7 +875,7 @@ Well, there's quite a controversy about where it is, and even among creationists
 What is your view?
 
 [00:57:04] Kent Hovind:  
-I think it's down in the valley, about 17 miles away from Mount Ararat, but I don't know. I know a lot of people who think it's up on Mount Ararat. I know I'm good friends with the folks at Institute for Creation Research and Answers Institute.
+I think it's down in the valley, about 17 miles away from Mount Ararat, but I don't know. I know a lot of people who think it's up on Mount Ararat. I know I'm good friends with the folks at Institute for Creation Research and Answers in Genesis.
 
 [00:57:15] Art Bell:  
 Yeah, I've seen the photographs. They're fairly compelling, aren't they?
@@ -2021,7 +2021,13 @@ Well, I don't deny their humanity, but they're very different than we are.
 Well, I think they're just very old. Yeah, and as far as the KT event, it didn't happen. Okay, you assume the dinosaurs went extinct, except for the aquatic ones. I would argue they didn't go extinct.
 
 [01:50:23] Art Bell:  
-Well, with regard to the KT event that didn't happen, what about the geologic records that would seem to substantiate that didn't happen either? KT event.
+Well, with regard to the KT event that didn't happen, what about the geologic records that would seem to substantiate-
+
+[01:50:30] Caller 10:  
+That didn't happen either.
+
+[01:50:32] Art Bell:  
+KT event?
 
 [01:50:33] Kent Hovind:  
 As far as the, if you look on my website, there's quite a few pictures of petrified trees that are standing up, running through multiple layers. Here we are teaching the kids in school, and I taught earth science for years. You know, we're teaching them that the geologic column is a record of the Earth's history. When it's not, all of those layers had to be deposited very quickly, within a few months or maybe a year of each other, because you have petrified trees that are connecting them. There's no such thing as a Jurassic period. It didn't happen. You can take a jar of dirt and put some water in it and shake it up. It'll settle into layers for you in a few seconds in your hand. The layers form rapidly with hydrologic sorting. The geologic column is a hoax invented by Charles Lyell.

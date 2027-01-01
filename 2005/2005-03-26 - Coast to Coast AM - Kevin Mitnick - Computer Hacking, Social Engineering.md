@@ -1484,7 +1484,7 @@ Yeah. Well, now and in retaliation for that, there was a group of Chinese hacker
 How good are we? How good is the United States? Do you know?
 
 [01:45:51] Kevin Mitnick:  
-No, I don't know. I don't have that information because I don't know who's on these teams. I don't know what incidents have been investigated, and that's probably extremely confidential. I do know that, and we spoke about we spoke to it in the book. As they had certain public operations, I think it was Operation God. I'll get for you in a moment, but it was a particular operation. I'm trying to think of the code name. And this operation is where certain government red teams were under instructions that if they use that they could only use off the shelf, off the shelf software, public internet sites that had exploit code. You know, exploit code is programs that exploit vulnerabilities.
+No, I don't know. I don't have that information because I don't know who's on these teams. I don't know what incidents have been investigated, and that's probably extremely confidential. I do know that, and we spoke about we spoke to it in the book. As they had certain public operations, I think it was Operation- God, I'll get it for you in a moment, but it was a particular operation. I'm trying to think of the code name. And this operation is where certain government red teams were under instructions that if they use that they could only use off the shelf, off the shelf software, public internet sites that had exploit code. You know, exploit code is programs that exploit vulnerabilities.
 
 [01:46:39] Art Bell:  
 Right.

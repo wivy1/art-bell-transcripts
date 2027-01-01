@@ -1748,7 +1748,7 @@ Yeah, and then you keep going.
 Yeah, that's right. We've always kept going, but we have come to that question. And so when a remote viewer gets to that point, you would think, voila, you'd be right on it. But no, huh?
 
 [01:47:41] Lyn Buchanan:  
-Well, no. The in fact, it's actually part of our training. We basically did not do remote viewing until we were tasked. And so you know, people ask me, well, well, have you done such and such? You know, and have you done the JonBenet Ramsey? Well, no. Nobody asked me to. At the same time that the JonBenet Ramsey case was there, by the way, there was another case almost exactly like it. All of the psychics in the nation were scrambling to get some publicity by, you know, solving that case. And this other police department down in the south, there was a young colored girl who had been killed about the same way, and that police department was begging for some help. And we helped them, and that case got solved.
+Well, no. The in fact, it's actually part of our training. We basically did not do remote viewing until we were tasked. And so you know, people ask me, well, well, have you done such and such? You know, and have you done the JonBenet Ramsey? Well, no. Nobody tasked me to. At the same time that the JonBenet Ramsey case was there, by the way, there was another case almost exactly like it. All of the psychics in the nation were scrambling to get some publicity by, you know, solving that case. And this other police department down in the south, there was a young colored girl who had been killed about the same way, and that police department was begging for some help. And we helped them, and that case got solved.
 
 [01:48:40] Art Bell:  
 Well, all right. I'd like to understand how the 9/11 event was missed by the world's greatest psychics and remote viewers. I really would like to understand that. You would think such an event would stand out in the immediate future of humanity like a gigantic sore thumb. I mean, the event.
@@ -2030,10 +2030,10 @@ Those are the relevant phone numbers, and shortly we're going to begin taking ca
 I don't believe it is. I think that was more of a natural thing, but we haven't we really didn't look into causes to find that out.
 
 [02:07:14] Art Bell:  
-Well, I mean, it's such a the atmosphere was virtually stripped away. The water, such as it was above the planet, if it's there, it's still there, it's below the planet, or whatever. I mean, that's extremely radical, and there's no large life walking around anymore, so something pretty traumatic had to have happened.
+Well, I mean, it's such a the atmosphere was virtually stripped away. The water, such as it was above the planet, if it's there, it's still there, it's below the planet, or whatever. I mean, that's extremely radical, and there's no large life walking around anymore, so something pretty traumatic had to have happened, I guess.
 
 [02:07:34] Lyn Buchanan:  
-I guess it could have been the same thing that happened, you know, when they think the planet Venus is what stopped the Earth's rotation that one day in biblical history, and that may have stripped an atmosphere away. I don't think there's a way to know scientifically.
+It could have been the same thing that happened, you know, when they think the planet Venus is what stopped the Earth's rotation that one day in biblical history, and that may have stripped an atmosphere away. I don't think there's a way to know scientifically.
 
 [02:07:55] Art Bell:  
 How do you feel about the Bible and then what you have remote viewed in the past? Have you ever tried to verify through remote viewing anything that the Bible tells us happened?

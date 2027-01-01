@@ -955,7 +955,7 @@ If I can't see you in the visible spectrum, you can't shoot me down with a rifle
 That's true.
 
 [01:08:31] Ray Alden:  
-If you're using emitters, unless you have some emitters that are not known to me, you can only emit and select wavelengths. So all I need to do is I need to have a infrared headgear or infrared observation system that enables me to see any wavelength that you're not emitting, or enables me to see only wavelengths that you're-
+If you're using emitters, unless you have some emitters that are not known to me, you can only emit in select wavelengths. So all I need to do is I need to have a infrared headgear or infrared observation system that enables me to see any wavelength that you're not emitting, or enables me to see only wavelengths that you're emitting.
 
 [01:08:52] Art Bell:  
 Or put another way, you can emit in any wavelength that a person could choose to try to see you in.

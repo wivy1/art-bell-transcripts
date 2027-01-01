@@ -765,7 +765,7 @@ Right. And by the time we explain to the U.S. and world public that it's not a n
 Oh yes.
 
 [01:08:33] Bart Kosko:  
-But the other one is the bigger issue. Could somebody get in some real weapons-grade plutonium or other elements through our fairly porous border in the south, or on a container ship? Possibly, Art. But the only good thing about that is we do have we and the Russians fairly good, not total, but fairly good control over that. That may not always be that way. Pakistan's a wild card, and we're finding out more and more how Pakistan's Doctor Khan worked with Libya, perhaps North Korea, and other countries. And Iran is busily beavering away.
+But the other one is the bigger issue. Could somebody get in some real weapons-grade plutonium or other elements through our fairly porous border in the south, or on a container ship? Possibly, Art. But the only good thing about that is we do have we and the Russians fairly good, not total, but fairly good control over that. That may not always be that way. Pakistan's a wild card, and we're finding out more and more how Pakistan's Doctor Khan worked with Libya, perhaps North Korea, and other countries. And Iran is busily beavering away, trying to come up with their own.
 
 [01:09:07] Art Bell:  
 They are, and then there's North Korea.
@@ -852,7 +852,7 @@ Now something's going to happen to you. Well, you know that's what the Russians 
 I don't either at this point. But should we get the kind of hits that so many fear? I don't think it's likely. But should there be a lot of bombings going off, if we suffered anything, Art, like the Israelis suffer from the suicide bombers, unfortunately, you would see that. I think.
 
 [01:14:07] Art Bell:  
-I wonder. I wonder. Maybe I don't think we'd ever say it, though. I don't think we'd say, "Look, we're going to take out two groups that we don't like, whether or not they're responsible for what happened." It just doesn't seem like something we might do it, but-
+I wonder. I wonder. Maybe I don't think we'd ever say it, though. I don't think we'd say, "Look, we're going to take out two groups that we don't like, whether or not they're responsible for what happened." It just doesn't seem like something- We might do it, but-
 
 [01:14:22] Bart Kosko:  
 It seems like an awfully good place to start when you're undertaking the redress of a problem like that. Again, what you're essentially saying is the cost of striking us, on average,

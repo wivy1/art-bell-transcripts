@@ -311,7 +311,7 @@ Yes, I have. Did occur there. In fact, that exorcism was the landmark exorcism i
 Yes,
 
 [00:28:11] Malachi Martin:  
-Or over, these two Jesuit priests, unknown to their confreres, their brethren in the same house, had to pursue this gruesome and awesome task of liberating a young man who was liberated completely, and they brethren, their colleagues, never knew anything about it. They just knew these two men were on special assignment. And the only sign the community had was at the very end, when it was all over. Jesuits at that time used to recite prayers at night, mainly the litany of the saints. And that night, when they finally staggered home for the night prayers and it was all over, inside in the chapel, the community chapel, where they were praying, there was a sudden, light, sudden vision of Michael the Archangel in triumph. Momentary, everybody saw it, and the actual authors, the people who participated in that exodus said that their colleagues were all philosophers, men plunged in philosophic thought and scientific research. Looked up and saw this magnificent spectacle and couldn't make out what it all meant because they had you know nothing about they had known nothing about what was going on.
+Or over, these two Jesuit priests, unknown to their confreres, their brethren in the same house, had to pursue this gruesome and awesome task of liberating a young man who was liberated completely, and they brethren, their colleagues, never knew anything about it. They just knew these two men were on special assignment. And the only sign the community had was at the very end, when it was all over. Jesuits at that time used to recite prayers at night, mainly the litany of the saints. And that night, when they finally staggered home for the night prayers and it was all over, inside in the chapel, the community chapel, where they were praying, there was a sudden, light, sudden vision of Michael the Archangel in triumph. Momentary, everybody saw it, and the actual authors, the people who participated in that exorcism said that their colleagues were all philosophers, men plunged in philosophic thought and scientific research. Looked up and saw this magnificent spectacle and couldn't make out what it all meant because they had you know nothing about they had known nothing about what was going on.
 
 [00:29:34] Art Bell:  
 In you know the movie I saw the movie, of course, like everybody else did.
@@ -950,7 +950,7 @@ Yeah, I'm firmly-I cannot deny that.
 In other words, you've got to make it fit.
 
 [01:16:15] Malachi Martin:  
-That's right. I've got to make it fit. I know a Baptist minister. He's an old man now, but I mean, he has done Trojan work in this matter. I cannot imagine that any demon would obey him unless Jesus gave this man the power and that was the grace of my Lord Jesus Christ that has helped him do that. And these are people who have nothing to do with Catholicism, or with some of them Christianity. But it has worked. But I have that experience, and I can't deny it. And actually, there's an old principle in Catholic theology which says there is no nallegapa sacramentis in Latin, which means that God is not bound by sacraments as such when He wants to be free of them. Normally, He does use them. He does use his priests, but He can use His powers wherever He wants to. And I've seen that power used for good, and I must conclude that it is the grace of my Lord Jesus.
+That's right. I've got to make it fit. I know a Baptist minister. He's an old man now, but I mean, he has done Trojan work in this matter. I cannot imagine that any demon would obey him unless Jesus gave this man the power and that was the grace of my Lord Jesus Christ that has helped him do that. And these are people who have nothing to do with Catholicism, or with some of them Christianity. But it has worked. But I have that experience, and I can't deny it. And actually, there's an old principle in Catholic theology which says "Deus non alligatur sacramentis" in Latin, which means that God is not bound by sacraments as such when He wants to be free of them. Normally, He does use them. He does use his priests, but He can use His powers wherever He wants to. And I've seen that power used for good, and I must conclude that it is the grace of my Lord Jesus.
 
 [01:17:13] Art Bell:  
 So there may be many channels to the same source.
@@ -1577,7 +1577,7 @@ And I wanted to know what you thought about that.
 All right, all right. What is that, Father?
 
 [02:15:00] Malachi Martin:  
-Well, I'll tell you. Here's the difficulty, my friends. I want to explain three levels to you. Three levels of existence. Listen, I'm sitting at a table here. I have a telephone in my hand. An artist sitting where he's sitting, and this lady is sitting where she's sitting, or lying in bed wherever it is. And we have the physical all around us, the dimensional. You know, I mean, the world, the earth, material things.
+Well, I'll tell you. Here's the difficulty, my friends. I want to explain three levels to you. Three levels of existence. Listen, I'm sitting at a table here. I have a telephone in my hand. And Art is sitting where he's sitting, and this lady is sitting where she's sitting, or lying in bed wherever it is. And we have the physical all around us, the dimensional. You know, I mean, the world, the earth, material things.
 
 [02:15:26] Art Bell:  
 Sure.
@@ -2519,7 +2519,7 @@ She asked if they would please melt it down for the precious metals to give to t
 Mm-hmm.
 
 [02:55:07] Caller 9 (Robert):  
-And if people want to look to see what good is in her, she is such a beloved child of God.
+And if people want to look to see what good is on earth, she is such a beloved child of God.
 
 [02:55:15] Malachi Martin:  
 She does represent the good.

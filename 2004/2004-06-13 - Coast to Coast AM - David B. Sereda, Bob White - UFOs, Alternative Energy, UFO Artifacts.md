@@ -206,13 +206,13 @@ They agree on that.
 They do.
 
 [00:11:15] Bob White:  
-Yes. They also agree that it is something that is not organic from anywhere on Earth or outside of Earth's atmosphere and that is manufactured by intelligence.
+Yes. They also agree that it is something that is not organic from anywhere on Earth or outside of Earth's atmosphere and that is manufactured by intelligence. But where-
 
 [00:11:25] Art Bell:  
-Well, that's a gigantic claim, and not of Earth.
+Well, that's a gigantic claim. And not of Earth?
 
 [00:11:29] Bob White:  
-Well, they see only one scientist told me that, and then he later denied that he said it. I was very naive. I when he told me that he was very excited, and so was I.
+Well, they- See, only one scientist told me that, and then he later denied that he said it. I was very naive. I when he told me that he was very excited, and so was I.
 
 [00:11:40] Art Bell:  
 Why do you think he would say it and then retract it?
@@ -1373,10 +1373,16 @@ So you're saying there is no heat cycle.
 There's no heat cycle.
 
 [00:56:51] Art Bell:  
-No heat cycle. And he had this. He had working.
+No heat cycle. And he had this-
+
+[00:56:54] David B. Sereda:  
+He had-
+
+[00:56:54] Art Bell:  
+Working?
 
 [00:56:55] David B. Sereda:  
-He had four three models developed working, and then the Air Force at Kirtland did tests for the final model on Super Cray-2s to simulate the reaction.
+He had four- three models developed working, and then the Air Force at Kirtland did tests for the final model on Super Cray-2s to simulate the reaction.
 
 [00:57:05] Art Bell:  
 Yes.
@@ -2387,7 +2393,7 @@ I would say, like I said, I've been on this project for quite a while, and I wou
 That you're making this call itself doesn't seem logical. In other words, it's obviously a very secret thing, and here you are, a guard having talked to his commander, calling a national talk show. How did that come about?
 
 [02:20:41] Caller 1 (John Doe):  
-We're pretty-I wouldn't say pretty big fans. We listen to the radio quite a lot here, well, and a lot of times we listen to this show late at night. It's the only thing interesting on. My CO he agreed with me, and he said, "Hey, other people believe we need to let these people know that there's something out here. This crashed a long time ago. From what I've heard, it crashed in 1958.
+We're pretty-I wouldn't say pretty big fans. We listen to the radio quite a lot here, well, and a lot of times we listen to this show late at night. It's the only thing interesting on. My CO he agreed with me, and he said, "Hey, other people believe we need to let these people know that there's something out here." This crashed a long time ago. From what I've heard, it crashed in 1958.
 
 [02:21:08] Art Bell:  
 Are you and your CO willing to go any further?

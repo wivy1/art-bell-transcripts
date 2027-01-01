@@ -1761,12 +1761,16 @@ It's the nanotubes. It's carbon nanotubes. It's harder, more heat resistant, mor
 So the most fascinating thing is that it eliminates copper wiring. You're getting the first start of electronic effect that's based on light or quantum mechanical effects, rather than conduct actual conduction, it's actually parts of our transistors are already using the effect, and it's not being publicized. They still call them transistors, but they're really a totally new principle. Emits pure electrons, just like lasers emit light.
 
 [02:18:15] Art Bell:  
-Who's doing most of the work with it now?
+Who's doing most of the work with it now? The Japanese?
 
 [02:18:18] Caller 8 (Nick):  
-The Japanese.
+Stanford is doing a lot of the work.
 
-Stanford is doing a lot of the work. Stanford, Georgia Institute of Technology, Samsung is putting out products very similar to way GE put out incandescent lights, you know, 75 years ago.
+[02:18:20] Art Bell:  
+Stanford?
+
+[02:18:21] Caller 8 (Nick):  
+Georgia Institute of Technology, Samsung is putting out products very similar to way GE put out incandescent lights, you know, 75 years ago.
 
 [02:18:31] Art Bell:  
 So this has no relationship to, for example, the Philips bulbs that last thousands of hours.
@@ -2153,12 +2157,8 @@ Yeah, it's interesting. It is. Well, God, so many questions. A little time. God,
 I understand. All right. Well, think it. I'll tell you a good thing to do when you think you might get through is just make a little, you know, two or three notes on a piece of paper. And so when you get through, you're not blown away, and you can remember what you wanted to say.
 
 [02:35:18] Caller 15 (Tim):  
-How close do you think we are to-
+How close do you think we are to Armageddon?
 
-[02:35:23] Art Bell:  
-Armageddon?
-
-[02:35:25] Caller 15 (Tim):  
 In your personal, like your personal feelings, if you will, how close do you think we are to the edge?
 
 [02:35:31] Art Bell:  

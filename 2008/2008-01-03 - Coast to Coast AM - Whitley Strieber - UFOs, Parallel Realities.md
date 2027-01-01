@@ -1389,10 +1389,10 @@ I'll give you that. All right, to the lines we go. West of the Rockies, you are 
 Hi, Art. Hi, Whitley. Thank you for doing this show. Whitley, I have a question for you. I've been listening to Coast to Coast for a couple of years, and I haven't heard anything like this. But I'm wondering if maybe just hearing about alien abductions has induced one, or not? Perhaps a you know an experience, but a dream or something. But I did have an extremely vivid dream or experience. The Thanksgiving weekend, when I had friends visiting, I was sleeping in my living room so they could use my bedroom, and I woke up to being in my living room with a bright light. This everything lit, and then I was just aware of being surrounded on well, someone on my right, someone on my left, and someone at my feet. And always in the past, I've always thought these experiences sounded kind of cool. I was so frightened. It was so real, and there was no way out. And they had complete, absolute control over my body. And I knew I could open my eyes, but I was petrified beyond anything I've ever experienced before. And they were manipulating my body with light and sound. And I'm wondering if you've ever heard of anything like that, or if this was just a dream from listening to too much Coast to Coast?
 
 [02:04:34] Whitley Strieber:  
-Well, obviously that could be the case. It could easily be a dream from listening to too much Coast to Coast. I think if you had never listened to Coast to Coast before, or never thought about this before, and this had happened, I'd be inclined to say, well, you know, maybe it has some reference to reality. Now that said, it's very familiar. The-
+Well, obviously that could be the case. It could easily be a dream from listening to too much Coast to Coast. I think if you had never listened to Coast to Coast before, or never thought about this before, and this had happened, I'd be inclined to say, well, you know, maybe it has some reference to reality. Now that said, it's very familiar. The- I have-
 
 [02:04:57] Caller 8:  
-I have the light and sound part.
+The light and sound part?
 
 [02:05:00] Whitley Strieber:  
 Oh yeah, absolutely. The light part, especially, not necessarily the sound part, but the light part. The sound part, I'm sure I could find cases where that had happened, because it doesn't. It rings a vague bell with me, but they're not frequent. The light part is just endemic to the experiences. I've experienced that myself,

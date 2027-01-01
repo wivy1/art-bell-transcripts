@@ -1073,7 +1073,7 @@ I was denied that case. The special agent handling the case said it hasn't been 
 Yeah, why?
 
 [01:47:37] David Paulides:  
-He said, "You will. You will never see it." So I filed an FOIA. I was denied. I appealed it. I was denied. I spent a week doing a formal presentation and documentation to my congressman. I was denied, and the congressman came back and said, "Don't don't touch it. You'll never get it." We were we approached the Park Service about it, and they told us we'll never see it. I said, "They told you the same thing." Yep.
+He said, "You will. You will never see it." So I filed an FOIA. I was denied. I appealed it. I was denied. I spent a week doing a formal presentation and documentation to my congressman. I was denied, and the congressman came back and said, "Don't don't touch it. You'll never get it. We were-we approached the Park Service about it, and they told us we'll never see it." I said, "They told you the same thing?" "Yep."
 
 [01:48:07] Art Bell:  
 And nobody ever expanded on, "Don't touch it. You won't see it. You'll never see it." That was it.

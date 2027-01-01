@@ -589,10 +589,16 @@ It is.
 It is.
 
 [00:45:09] Art Bell:  
+Because I care about -
+
+[00:45:09] Caller 10:  
+You know the Contract with America.
+
+[00:45:10] Art Bell:  
 Because I care about the environment. That's disgusting, huh?
 
 [00:45:13] Caller 10:  
-The Republicans have a Contract, Contract on America that you support, and they call for dismantling these environmental laws. See, see, you say, "Well, I'm an environment."
+The Republicans have a Contract, Contract on America that you support, and they call for dismantling these environmental laws. See, see, you say, "Well, I'm an environmentalist."
 
 [00:45:25] Art Bell:  
 No, they, they call, they call for a reasonable approach to environmental laws. Thank you very much for the call, and see you later. On my international line, you're on the air. Hello.

@@ -125,13 +125,13 @@ Well.
 The pool.
 
 [00:18:55] Art Bell:  
-Right.
+Hurt?
 
 [00:18:55] Caller 1 (Michael):  
-He's right.
+If at the last minute-
 
 [00:18:56] Art Bell:  
-They're already wounded beyond redemption.
+He's right. They're already wounded beyond redemption.
 
 [00:18:59] Caller 1 (Michael):  
 That's right. But if it if he's not really in it for to be in it.
@@ -1034,7 +1034,7 @@ Oh.
 Okay. But no, wait. I don't know that to be true, Charles.
 
 [01:53:44] Charles Faddis:  
-Yeah. Well, I don't I'm not sure I can pull off the top of my head the exact count of American nuclear weapons, but obviously the two leading arsenals in the world are the Russians and the Americans, and they number easily into the thousands of warheads, and after that, the Chinese countries, Britain, France, obviously have nuclear weapons. Israel's presumed to have nuclear weapons. India has nuclear weapons. The North Koreans at least have some capability. Probably, out of all of these countries, the arsenal that most people are really worried about, if you're talking about danger, is Pakistan. We haven't talked about because they are furiously building more nuclear weapons all the time, and obviously, you know, Pakistan has a lot of issues with stability and with violence and insurgency, and people really worry about Pakistan and the possibility of a nuclear warhead falling into the wrong hands.
+Yeah. Well, I don't I'm not sure I can pull off the top of my head the exact count of American nuclear weapons, but obviously the two leading arsenals in the world are the Russians and the Americans, and they number easily into the thousands of warheads, and after that, the Chinese. Countries, Britain, France, obviously have nuclear weapons. Israel's presumed to have nuclear weapons. India has nuclear weapons. The North Koreans at least have some capability. Probably, out of all of these countries, the arsenal that most people are really worried about, if you're talking about danger, is Pakistan. We haven't talked about because they are furiously building more nuclear weapons all the time, and obviously, you know, Pakistan has a lot of issues with stability and with violence and insurgency, and people really worry about Pakistan and the possibility of a nuclear warhead falling into the wrong hands.
 
 [01:54:47] Art Bell:  
 I sure do. All right, thank you very much for the call, and let me ask this as a follow-up: How likely is it that they will end up giving a nuclear weapon to the wrong group?

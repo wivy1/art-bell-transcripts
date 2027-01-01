@@ -746,13 +746,13 @@ Yeah, but the people can affect supply and demand.
 We are the number one- as of today, we're the number one conservation state in the nation. I don't know what else we can do.
 
 [00:40:23] Art Bell:  
-Well, we can begin generating power. That's what we can do. We can begin talking to people. This is something people can do.
+Well, we can begin generating power. That's what we can do. We can begin talking to people. This is something people can do. I mean, forget-
 
 [00:40:29] Caller 11:  
-Sell your-
+Well, don't sell your power plants.
 
-[00:40:29] Art Bell:  
-I mean, forget writing to your congressman or writing to the president. We know what they're all about. Just start doing it yourself.
+[00:40:30] Art Bell:  
+Forget writing to your congressman or writing to the president. We know what they're all about. Just start doing it yourself.
 
 [00:40:35] Caller 11:  
 My only advice is, whatever you do, don't sell your power plants if they're municipally owned. Don't sell them to anybody.
@@ -1664,7 +1664,13 @@ Right, and like in the case of the sub, the Soviet sub that went down.
 Yes.
 
 [01:30:46] Ginny Porter:  
-When we checked on that one, I know I you know at the time there were over 100 sailors talking about the cursed sub. But when we checked it, as far as to see you know if there were any discarnates trapped on it.
+When we checked on that one, I know I you know at the time there were over 100 sailors-
+
+[01:30:53] Art Bell:  
+Talking about the Kursk.
+
+[01:30:54] Ginny Porter:  
+On that sub. But when we checked it, as far as to see you know if there were any discarnates trapped on it.
 
 [01:31:01] Art Bell:  
 Yes.
@@ -2729,7 +2735,13 @@ Yes, sir.
 Okay, I've sent you a couple of pictures, some facts, some information about an anomaly that I have found over east of Dayton, Ohio. And you gave me your home address where I sent pictures to. And last time I talked to you, you said you did not receive them.
 
 [02:21:24] Art Bell:  
-No, and but however, we've gone through the mail. I now have a mountain of mail in my living room to go through. Literally, literally a mountain of mail. So it's in there. Well, actually, this was probably last July. Oh God, that was in that case. You're right. I don't have it.
+No, and but however, we've gone through the mail. I now have a mountain of mail in my living room to go through. Literally, literally a mountain of mail. So it's in there.
+
+[02:21:35] Caller 16:  
+Well, actually, this was probably last July.
+
+[02:21:38] Art Bell:  
+Oh God. In that case, you're right. I don't have it.
 
 [02:21:40] Caller 16:  
 That was delivered supposedly by FedEx overnight.
