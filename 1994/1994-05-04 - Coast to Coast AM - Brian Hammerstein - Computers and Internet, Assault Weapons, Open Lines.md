@@ -3614,11 +3614,11 @@ On this show, I have, as far as the health plan, I have not heard the single pay
 [02:52:29] Art Bell:  
 Well, that's all right. Thank you. That's because of what it would cost. That's because the single payer plan is roughly what Canada has, and if you look to the north right now, Canada's in a whole lot of trouble with it.
 
-Art, the sale of KVI to KOMO means KVI is now an ABC affiliate. The ABC News Department is now being run by the former campaign manager of our esteemed President Bill Clinton. I hope this does not mean a change in the accuracy or possible slant of the news we receive on KVI because the talk show segments, nor the loss of any of our great conservative talk show hosts. The former news director of KVI, Mr. Brian Jennings, is now gone due to the sale and realignment.
+"Art, the sale of KVI to KOMO means KVI is now an ABC affiliate. The ABC News Department is now being run by the former campaign manager of our esteemed President Bill Clinton. I hope this does not mean a change in the accuracy or possible slant of the news we receive on KVI because the talk show segments, nor the loss of any of our great conservative talk show hosts. The former news director of KVI, Mr. Brian Jennings, is now gone due to the sale and realignment.
 
-The assault weapon ban is too close to tell. If it passes by virtue of one or two votes, be assured there will be a nationwide movement to recall the persons in Congress who have violated their oath to preserve and defend the Constitution, and be sure that there will be lawsuits to challenge this infringement. I'll assure Mac and others.
+The assault weapon ban is too close to tell. If it passes by virtue of one or two votes, be assured there will be a nationwide movement to recall the persons in Congress who have violated their oath to preserve and defend the Constitution, and be sure that there will be lawsuits to challenge this infringement, a la Sheriff Mack and others."
 
-Now, Bill, you're right on Remerton. That's the way to do it, and you're exactly right. And I will join that. Moves to recall those who vote for it, put me down. I'll join, and moves to take the whole thing to court. Yes, put me down. I'll join that one too, and that is the way to go after what's wrong right now? They're doing an idiotic thing, and in the long term, in America, long term, I say most idiotic things go away. They last for a while, though.
+Now, Bill, you're right on. Bremerton. That's the way to do it, and you're exactly right. And I will join that. Moves to recall those who vote for it, put me down. I'll join, and moves to take the whole thing to court. Yes, put me down. I'll join that one too, and that is the way to go after what's wrong right now? They're doing an idiotic thing, and in the long term, in America, long term, I say most idiotic things go away. They last for a while, though.
 
 On the toll-free line, you're on the air.
 

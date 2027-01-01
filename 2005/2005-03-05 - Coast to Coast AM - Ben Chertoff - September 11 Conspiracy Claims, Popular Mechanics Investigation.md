@@ -1077,7 +1077,7 @@ I-
 The eyewitnesses. What about all that?
 
 [02:06:58] Caller 3 (Mark):  
-To be honest, I mean, you look at the record of this government. I don't think we can believe anything.
+To be honest, I mean, you look at the record of this government. I don't think we can believe anything the government tells us.
 
 [02:07:03] Art Bell:  
 You're not answering my question. Don't talk about the record of the government. Talk about the pieces of the plane, sir. The you know eyewitnesses and the burning bodies and all that. Eyewitnesses to all of that.

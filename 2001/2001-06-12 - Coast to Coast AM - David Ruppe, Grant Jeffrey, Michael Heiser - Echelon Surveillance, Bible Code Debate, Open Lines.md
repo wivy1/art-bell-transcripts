@@ -1674,7 +1674,7 @@ Oh sure.
 Yes? Oh yes?
 
 [02:20:08] Michael Heiser:  
-Yeah, and in the back of my book, I have an appendix where mathematicians have done this. You know. Again, the and it does include phrases, and it does include letters. You know, this from a statistical point of view, again. And Randall Ingermanson's book is the book for this. If you're a techie, okay, if you're a number cruncher kind of person, he says, and he should know. He's the computational physicist that the hits that people are getting, okay, including this, because the letters in here are so small, and you get to divide them up. You know how you won all that stuff, but most of them are so small that that the hits are not beyond chance.
+Yeah, and in the back of my book, I have an appendix where mathematicians have done this. You know. Again, the and it does include phrases, and it does include letters. You know, this from a statistical point of view, again. And Randall Ingermanson's book is the book for this. If you're a techie, okay, if you're a number cruncher kind of person, he says, and he should know. He's the computational physicist that the hits that people are getting, okay, including this, because the letters in here are so small, and you get to divide them up, you know, how you want and all that stuff, but most of them are so small that that the hits are not beyond chance.
 
 [02:20:52] Art Bell:  
 Well, couldn't that be established by looking at another book or a series of books?

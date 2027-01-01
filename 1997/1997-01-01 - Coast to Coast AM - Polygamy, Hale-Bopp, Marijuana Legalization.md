@@ -610,7 +610,7 @@ Pass the sandbags.
 Asteroid update right after the news break.
 
 [00:41:33] Art Bell:  
-It's great to be here. I'm Art Bell, and we're doing anything you want to do all night long. Open line talk radio. Hey Art, in addition to federal action taken to nullify the effect of medical marijuana initiatives, over the weekend Clinton also proposed all teenagers seeking their first driver's license have got to pass a drug test in order to qualify for it. Clinton has instructed his minions to find a way to force this new policy on the 50 states, and of course, they have a way to do that. You just hold up highway funds. That's the usual trick. East of the Rockies, with asteroid news, you're back on the air. Now, let's get this straight. You said CBS, what, radio?
+It's great to be here. I'm Art Bell, and we're doing anything you want to do all night long. Open line talk radio. "Hey Art, in addition to federal action taken to nullify the effect of medical marijuana initiatives, over the weekend Clinton also proposed all teenagers seeking their first driver's license have got to pass a drug test in order to qualify for it. Clinton has instructed his minions to find a way to force this new policy on the 50 states." And of course, they have a way to do that. You just hold up highway funds. That's the usual trick. East of the Rockies, with asteroid news, you're back on the air. Now, let's get this straight. You said CBS, what, radio?
 
 [00:42:20] Caller 10 (Donald):  
 Yeah, CBS Radio. We took a break. Of course, we take a break every top of the hour, and this was at the midnight hour Central Time.

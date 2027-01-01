@@ -2471,7 +2471,7 @@ And, of course, our nuclear station is an older station, so a lot of the equipme
 Right.
 
 [02:05:32] Caller 12:  
-So now, here in the last year and a half, they've been changing a lot of the older equipment to upgrading the electronics in it to make it comply with what, you know, what we've been talk- what y'all been talking about. Now, as a company as a whole, we have our company actually sends out a newsletter, comes out maybe once every two or three months on what the situation is with Y2000 is concerned,
+So now, here in the last year and a half, they've been changing a lot of the older equipment to upgrading the electronics in it to make it comply with what, you know, what we've been talk- what y'all been talking about. Now, as a company as a whole, we have our company actually sends out a newsletter, comes out maybe once every two or three months on what the situation is with YK2000 as far as the company's concerned.
 
 [02:06:00] Art Bell:  
 Yes, sir.

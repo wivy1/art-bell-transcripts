@@ -2161,13 +2161,13 @@ Here's an article somebody sent me that I thought you ought to hear. It was faxe
 
 and while I'm on the subject of plugs, I've got a gun store in Las Vegas that was a sponsor for me on the, or is a sponsor for me, I should say, on the local program in Las Vegas, and it is Swift out on Blue Diamond Road. So if you're in the local area, you might take a ride down there.
 
-And the reason I say this is because I'm beginning to get upset, very upset again, about the level of gun control going on, and it is my view that purchasing a gun is a damned good way to object to gun control. And I'll tell you right now, I went out yesterday and bought myself a couple of SKSs, and I'm glad I did. I did. I wrote. I'll tell you when I heard about this latest gun ban. I didn't swallow it. I didn't even believe it at first, and I got angry, red faced, angry. And so my reaction was, as it has been in the past, to go out and buy a gun. In this case, a couple AKS's. I couldn't resist. And it's a good way to protest.
+And the reason I say this is because I'm beginning to get upset, very upset again, about the level of gun control going on, and it is my view that purchasing a gun is a damned good way to object to gun control. And I'll tell you right now, I went out yesterday and bought myself a couple of SKSs, and I'm glad I did. I did. I wrote. I'll tell you when I heard about this latest gun ban. I didn't swallow it. I didn't even believe it at first, and I got angry, red faced, angry. And so my reaction was, as it has been in the past, to go out and buy a gun. In this case, a couple SKSs. I couldn't resist. And it's a good way to protest.
 
-Anyway, listen to this. Clinton has man arrested for unfriendly question. Bill Kelly, a Chicago conservative activist, attended Bill Clinton's town hall meeting on 7/26 of 93. He asked Clinton from the floor during the question and answer session, why he insisted upon blaming Republicans for gridlock and his proposed tax hikes, when he clearly had a Democratic majority in both houses of Congress, while Clinton didn't like the unfriendly question, and had the Secret Service agents arrest Kelly at his home later that evening, and charge Kelly with quote willfully and knowingly entering and remaining in a cordoned off and restricted area of a building where the President of the U.S. was temporarily visiting end quote.
+Anyway, listen to this. "Clinton has man arrested for unfriendly question. Bill Kelly, a Chicago conservative activist, attended Bill Clinton's town hall meeting on 7/26 of 93. He asked Clinton from the floor during the question and answer session, why he insisted upon blaming Republicans for gridlock and his proposed tax hikes, when he clearly had a Democratic majority in both houses of Congress. Well, Clinton didn't like the unfriendly question, and had the Secret Service agents arrest Kelly at his home later that evening, and charge Kelly with quote willfully and knowingly entering and remaining in a cordoned off and restricted area of a building where the President of the U.S. was temporarily visiting end quote.
 
 Kelly, who had no previous police record, was kept for two days in a holding pen secured with leg shackles and handcuffs. A federal indictment is asking for a six-month prison term.
 
-Editor's note: The moral to this story is that anyone can be arrested, indicted, and declared a criminal for anything in the USA today. And the lesson Kelly learned is not to cross Bill Clinton behind his surface charm. He can indeed play hardball, and I thought that was an incredible record.
+Editor's note: The moral to this story is that anyone can be arrested, indicted, and declared a criminal for anything in the USA today. And the lesson Kelly learned is not to cross Bill Clinton. Behind his surface charm, he can indeed play hardball." And I thought that was an incredible record.
 
 The source is the McAlvany M C A L V A N Y intelligence advisor. So all I can do on that one is give you my source. I can't vouch for the story. That's a damn incredible story, isn't it? It is indeed not beyond belief.
 
@@ -2182,7 +2182,7 @@ Radio Free America.
 Hello.
 
 [01:42:24] Caller 18:  
-That story about Kelly and change?
+That story about Kelly in chains?
 
 [01:42:27] Art Bell:  
 Yeah.

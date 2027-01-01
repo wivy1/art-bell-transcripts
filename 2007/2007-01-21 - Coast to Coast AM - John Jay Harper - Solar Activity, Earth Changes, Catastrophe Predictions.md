@@ -1373,16 +1373,10 @@ Well, I'm also aware of it, but I'm not necessarily aware of what the specific d
 Yes, John. I just was interested in the fact that the Chinese the rocket that took out the satellites were the low orbit satellites, right at 500 would be the military and the GPS.
 
 [02:32:20] John Jay Harper:  
-Right,
-
-[02:32:20] Caller 22 (Bob):  
-They took out their own old weather satellite.
-
-[02:32:22] John Jay Harper:  
-In other words,
+Right, they took out their own weath- an old weather satellite, in other words.
 
 [02:32:23] Caller 22 (Bob):  
-Right, and the communication satellites you're talking about are in the Clarke belt at 23,000, right?
+Right, and the communication satellites you're talking about are in the Clarke belt at twenty-three thou- twenty-three hundred, right?
 
 [02:32:30] John Jay Harper:  
 Right.

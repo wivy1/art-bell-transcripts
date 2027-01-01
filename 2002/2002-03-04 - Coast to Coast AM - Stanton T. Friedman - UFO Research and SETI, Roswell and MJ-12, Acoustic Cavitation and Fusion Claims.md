@@ -977,7 +977,7 @@ So they could you know back engineer and all that sort of thing.
 I know they lied about a lot of stuff. Yuri Gagarin was the one who lived through it that we got told about. There were a bunch that died before Gagarin.
 
 [01:09:09] Stanton T. Friedman:  
-Yeah, and so you know it's just like and people say why wouldn't the U.S. government say well a it would tell somebody how we knew but oftentimes both governments knew something and didn't say anything. Flights of U-2 aircraft over the Soviet Union went on for years. The Russians knew we were flying over. They couldn't do anything about it, so they weren't going to admit that they were powerless.
+Yeah, and so you know it's just like and people say, "Why wouldn't the U.S. government say?" Well, A, it would tell somebody how we knew, but oftentimes both governments knew something and didn't say anything. Flights of U-2 aircraft over the Soviet Union went on for years. The Russians knew we were flying over. They couldn't do anything about it, so they weren't going to admit that they were powerless.
 
 [01:09:36] Art Bell:  
 Right.

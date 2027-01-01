@@ -448,7 +448,7 @@ I don't have any psychic ability, Art. The only thing I can remember, I had a dr
 What has it been like? You're now 80. What has it been like, sir, living with what your father was all these years? It surely has changed your life and shaped and affected your life completely.
 
 [00:37:33] Edgar Evans Cayce:  
-Well, I think it does. I mean, he suggested, for example, where I should go to school. He even said, you know, you could get a scholarship. Said go to Duke and study engineering. He said, now I graduated from a little high school that had 28 people in its graduating class in Virginia Beach, and the chance of getting a scholarship from a small school looked like but chances of a snowball in hell. But I was valedictorian of the class, but I was still that's a small school, and I put in for a scholarship and I got it. So he was right about that.
+Well, I think it does. I mean, he suggested, for example, where I should go to school. He even said, you know, you could get a scholarship. Said, "Go to Duke and study engineering," he said. Now, I graduated from a little high school that had 28 people in its graduating class in Virginia Beach, and the chance of getting a scholarship from a small school looked like but chances of a snowball in hell. But I was valedictorian of the class, but I was still that's a small school, and I put in for a scholarship and I got it. So he was right about that.
 
 [00:38:07] Art Bell:  
 And then you proceeded.

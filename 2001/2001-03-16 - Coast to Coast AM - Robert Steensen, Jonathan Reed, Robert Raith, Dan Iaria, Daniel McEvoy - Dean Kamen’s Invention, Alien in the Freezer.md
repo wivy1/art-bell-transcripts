@@ -1376,10 +1376,10 @@ Yes, it is.
 Well, I guess it can't be real then.
 
 [01:54:27] Art Bell:  
-Yeah, I know. Well, there's two problems with ufology. One is when pictures are too fuzzy, then they're not real. When they're too good, they're not real. So I don't know how you get a real picture of an alien or of. And by the way, the obelisk was not a craft. It wouldn't have been large enough, we think, for this creature to have come in it.
+Yeah, I know. Well, there's two problems with ufology. One is when pictures are too fuzzy, then they're not real. When they're too good, they're not real. So I don't know how you get a real picture of an alien or of. And by the way, the obelisk was not a craft. It wouldn't have been large enough, we think, for this creature to have come in it, right?
 
-[01:54:49] Jonathan Reed:  
-Right. That is my perception, and since living with this nightmare for the last four years, I've come to believe that it was much more than a ship or a craft, more like a doorway, a portal.
+[01:54:50] Jonathan Reed:  
+That is my perception, and since living with this nightmare for the last four years, I've come to believe that it was much more than a ship or a craft, more like a doorway, a portal.
 
 [01:55:07] Robert Raith:  
 It's believed that it's anchored in two places at one time. It's basic the target spot, which at this point would have been Earth, and wherever the entity was coming from.

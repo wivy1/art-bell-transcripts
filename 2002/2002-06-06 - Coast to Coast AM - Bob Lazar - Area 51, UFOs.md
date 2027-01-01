@@ -2366,7 +2366,13 @@ Away from the area.
 Away from the area.
 
 [01:54:41] Bob Lazar:  
-You know, out into the desert, and so they saw there were three or four people there, and then when we got back up to the road, and the sheriff came out from there. I think his name was La Moreau, who's still around there. And that's when I reemerged, and he said, "Wait, we've got a discrepancy. There's an extra person here." Well, what's his name? And he took my license, read it into the base, and you know, he said, "Okay, well, everybody can go." And the following day, I was called for debriefing down at Indian Springs Air Force Base, which I had never been to before.
+You know, out into the desert, and-
+
+[01:54:43] Art Bell:  
+Just trying to get away.
+
+[01:54:44] Bob Lazar:  
+So they saw there were three or four people there, and then when we got back up to the road, and the sheriff came out from there. I think his name was La Moreau, who's still around there. And that's when I reemerged, and he said, "Wait, we've got a discrepancy. There's an extra person here." Well, what's his name? And he took my license, read it into the base, and you know, he said, "Okay, well, everybody can go." And the following day, I was called for debriefing down at Indian Springs Air Force Base, which I had never been to before.
 
 [01:55:14] Art Bell:  
 They didn't. Well, that's very interesting. They didn't throw you in jail. A lot of people.
