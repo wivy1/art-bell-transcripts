@@ -664,7 +664,7 @@ And the first time we turned this thing on and collapsed the field, it was real 
 Sure.
 
 [00:34:59] Fred Bell:  
-Because we're they on a hill.
+Because we live on a hill.
 
 [00:35:01] Art Bell:  
 Sure.

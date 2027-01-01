@@ -1446,7 +1446,7 @@ I don't know. I see a lot of things coming. I see the financial collapse as a po
 I haven't seen - from Alex Jones. I haven't seen any of the elite disappear. Save Rick Perry, who just bailed out today. I mean, the rest of them are prepared to go on CNN here in a few days, right? Have a big debate. So they're still there.
 
 [01:00:28] Caller 16 (Johnny):  
-Yeah, the whole thing seems to kick off really on the 13th. It's a 13th is the beginning of Rosh Hashanah. It's Rosh Hashanah, and it's also a partial solar eclipse. And then it goes to like the 28th, but the real person who kicked all this off was Jonathan Cahn, and he would be a great guest with you. I mean, he's just his stuff is very prophetic in nature. He's basically saying we are under judgment, and that's where I think Ron he's worried about like one video that says we're going to get hit by a meteor.
+Yeah, the whole thing seems to kick off really on the 13th. It's a 13th is the beginning of Rosh Hashanah. It's Erev Rosh Hashanah, and it's also a partial solar eclipse. And then it goes to like the 28th, but the real person who kicked all this off was Jonathan Cahn, and he would be a great guest with you. I mean, he's just his stuff is very prophetic in nature. He's basically saying we are under judgment, and that's where I think Ron he's worried about like one video that says we're going to get hit by a meteor.
 
 [01:01:06] Art Bell:  
 Wait a minute! This would be God's judgment?
@@ -1826,7 +1826,7 @@ Right.
 That'll get you rolling.
 
 [01:17:41] Caller 19 (Nathan):  
-Right. I mean, that kind of stuff is terrifying enough, you know. And we have enough to be. I mean, I don't. I also was interested to hear what the whole Planet X thing is about. Because I mean, I've heard it mentioned, and I mean, to be honest, I haven't given it too.
+Right. I mean, that kind of stuff is terrifying enough, you know. And we have enough to be. I mean, I don't. I also was interested to hear what the whole Planet X thing is about. Because I mean, I've heard it mentioned, and I mean, to be honest, I haven't given it too much serious consideration.
 
 [01:17:55] Art Bell:  
 Well, it's Planet X coming and coming and coming. For all my adult years, I've been hearing about it, but Planet X looming out there never, ever gets us.

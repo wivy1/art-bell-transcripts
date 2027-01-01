@@ -800,10 +800,10 @@ And doctor, what about the operators of HAARP? I mean, here are people that are 
 And once they get there, it's going to certainly have the effect. But the other thing people need to recognize is the way the contracts were drawn on design. This can be operated remotely from any location in the world.
 
 [01:59:48] Art Bell:  
-Yeah,
+Yeah. Well, they may want to get down to Anchorage.
 
 [01:59:49] Nicholas J. Begich:  
-Well, they may want to be there.
+The technician doesn't have to be there.
 
 [01:59:51] Art Bell:  
 Yeah, I see.

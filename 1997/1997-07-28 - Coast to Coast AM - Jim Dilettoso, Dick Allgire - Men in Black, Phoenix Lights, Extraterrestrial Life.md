@@ -1940,10 +1940,10 @@ That much difference.
 So it is not ambiguous.
 
 [01:37:52] Jim Dilettoso:  
-No,
+No. Absolutely not.
 
 [01:37:52] Art Bell:  
-Absolutely not. Simply, were not flares.
+These simply were not flares.
 
 [01:37:55] Jim Dilettoso:  
 They simply were not.

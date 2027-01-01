@@ -770,7 +770,7 @@ And I have no reason not to believe them. Two-man mission for at least five days
 Why do a flyby of Mars? I mean, it's going to take a long time and a lot of resources to get to Mars. Arguably, in a flyby, they're not going to gather any more information certainly than our photographic robots and or our little creepy crawlies have gathered by flying by Mars. So -
 
 [00:48:43] Robert Zimmerman:  
-You see, you have to distinguish between two forms of knowledge, the robots and a landing. If your goal is just scientific knowledge, then you're right; they won't be gaining much knowledge. But if your goal is the engineering knowledge necessary to learn how to settle the solar system, travel to other planets, then the flyby is priceless because it teaches you how to live in space long enough to get from one point to another. Not just how to live there, but how to build a vessel that can keep you...
+You see, you have to distinguish between two forms of knowledge, the robots and a landing. If your goal is just scientific knowledge, then you're right; they won't be gaining much knowledge. But if your goal is the engineering knowledge necessary to learn how to settle the solar system, travel to other planets, then the flyby is priceless because it teaches you how to live in space long enough to get from one point to another. Not just how to live there, but how to build a vessel that can keep you alive.
 
 [00:49:11] Art Bell:  
 Do you think that the Russians and previously the Soviets had learned so much about how to keep people in orbit in weightlessness for extended periods of time that they're ready to get away with it?

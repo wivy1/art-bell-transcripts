@@ -662,7 +662,7 @@ Run over, hit by a car.
 Wow.
 
 [00:43:37] Joel Martin:  
-The guy driving was probably stoned. The police thought, but there was very little that could be done. And when she didn't come back to bring ice cream to my daughter, which is where she had gone, my daughter got concerned, went downstairs, and saw her glasses and shoes and jewelry in the street. That's where the NYPD left. That's where the city police left.
+The guy driving was probably stoned, the police thought, but there was very little that could be done. And when she didn't come back to bring ice cream to my daughter, which is where she had gone, my daughter got concerned, went downstairs, and saw her glasses and shoes and jewelry in the street. That's where the NYPD left. That's where the city police left.
 
 [00:44:00] Art Bell:  
 Oh no.
@@ -1962,7 +1962,7 @@ Okay. Sorry, I heard echo. Okay, so I saw this documentary, and basically, so th
 Yes.
 
 [02:14:08] Caller 9 (Al):  
-And now, if that's the case, one would think that maybe they were drugged. And certainly, after the first shot went off, you know there would have been panic. When the coroner did their analysis, they didn't find anything in their systems in the bodies, and also in the neighborhood, not one neighbor heard the shotgun going off multiple times, and it's just really weird.
+And now, if that's the case, one would think that maybe they were drugged. And certainly, after the first shot went off, you know there would have been panic. When the coroner did their analysis, they didn't find anything in their systems in the bodies, and also in the neighborhood, not one neighbor heard the shotgun going off multiple times, and it's just really weird. And it's unexplainable.
 
 [02:14:39] Art Bell:  
 Okay, let's see what Bill has to say. He was actually there. It does not make sense that you could take a shotgun into room after room after room, firing without the you know the rest of the family getting involved and I don't know hiding, running, something, right, Bill?

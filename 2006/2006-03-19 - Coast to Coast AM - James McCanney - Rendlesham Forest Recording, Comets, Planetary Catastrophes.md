@@ -2006,7 +2006,7 @@ Yeah, and I'm trying to think, but it was basically we don't want to release thi
 Did they really say that?
 
 [01:51:53] James McCanney:  
-I'm just trying to think exactly what it said. So, but that was the what I read into it. I guess. But there was actually -
+I'm just trying to think exactly what it said. So, but that was the what I read into it. I guess. But there was actually a statement.
 
 [01:52:05] Art Bell:  
 So they actually didn't quite say that.

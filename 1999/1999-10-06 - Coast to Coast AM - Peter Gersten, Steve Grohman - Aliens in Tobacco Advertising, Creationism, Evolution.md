@@ -2027,10 +2027,10 @@ Exactly, that's the problem. And there's also another lizard in Australia. You m
 Well, I'm going to have tomorrow night. I'm going to have Stan and Holly Deyo on from Australia. How about if I ask them?
 
 [01:55:44] Caller 6:  
-I would love to get in because they have a lizard there that has developed a light-sensitive organ under a scale in the top of its head, that's like a primitive third eye that's sensitive to light and color. And they also the evolution or the creationists also always say you can't invent an eye out of nothing because there was no need for it. Well, there's a lizard in Australia that seems to be evolving a third eye for some reason. So that's it. Three of my favorite things in the world: your show, the best bumper music and talk radio, and the creation evolutionary flap. I just want.
+I would love to get in because they have a lizard there that has developed a light-sensitive organ under a scale in the top of its head, that's like a primitive third eye that's sensitive to light and color. And they also the evolution or the creationists also always say you can't invent an eye out of nothing because there was no need for it. Well, there's a lizard in Australia that seems to be evolving a third eye for some reason. So that's it. Three of my favorite things in the world: your show, the best bumper music in talk radio, and the creation evolutionary flap. I just want to tell-
 
 [01:56:17] Art Bell:  
-Oh, my favorite music is evolving.
+Well, my bumper music is evolving.
 
 [01:56:20] Caller 6:  
 It's but it hasn't. It keeps its character, and we have similar taste. I won $1,000 from a friend of mine last week on Ramapithecus, the fossil.

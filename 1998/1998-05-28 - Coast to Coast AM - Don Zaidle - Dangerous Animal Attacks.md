@@ -1154,13 +1154,13 @@ How do you get to weigh 250 eating vegetables?
 [01:07:39] Caller 1:  
 Well, I do eat dairy products and occasionally have eggs, but I eat no meat or fish all these years.
 
-[01:07:45] Art Bell:  
+[01:07:45] Don Zaidle:  
 You mean you eat those unborn chickens?
 
 [01:07:48] Caller 1:  
 Yes, I do. I don't have a problem with it.
 
-[01:07:49] Art Bell:  
+[01:07:49] Don Zaidle:  
 Oh God, that's abortion.
 
 [01:07:51] Caller 1:  

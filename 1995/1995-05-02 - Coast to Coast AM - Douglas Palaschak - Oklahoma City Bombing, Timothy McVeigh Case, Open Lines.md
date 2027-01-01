@@ -1340,7 +1340,13 @@ What makes you think that he would think that the war is over just because he's 
 No, I think if the president properly dealt with the situation and fired Janet Reno and accelerated the investigation of Waco, but the news that Art just told us really is flabbergasting to me. I think we see what side the president is on now. He's trying to cover this thing up as much as possible.
 
 [01:12:39] Caller 20:  
-But it seems it would take a lot more than just McVeigh being let go for the war to be over. I mean, it would take the end of the drug war, like you were saying. It would take the end of the war on guns. It would take the end of a whole lot of things, which are well. The least is unlikely. The end is McVeigh being let go.
+But it seems it would take a lot more than just McVeigh being let go for the war to be over. I mean, it would take the end of the drug war, like you were saying. It would take the end of the war on guns. It would take the end of a whole lot of things, which are-
+
+[01:12:53] Douglas Palaschak:  
+Well, we're not going to-
+
+[01:12:53] Caller 20:  
+at least as unlikely to end as McVeigh being let go.
 
 [01:12:55] Douglas Palaschak:  
 We're speaking in metaphorical terms here. I don't think that we have to deal with the drug situation to solve the Waco situation.

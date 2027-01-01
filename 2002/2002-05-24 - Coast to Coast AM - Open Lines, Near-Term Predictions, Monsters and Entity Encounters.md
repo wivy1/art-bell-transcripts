@@ -2305,13 +2305,7 @@ Yeah, I did. And you know, I want to say a word of caution to anyone who is seek
 So some of the words you might say: astral sex is not necessarily safe sex.
 
 [02:13:25] Caller 19:  
-No, it's not necessarily safe sex.
-
-[02:13:27] Art Bell:  
-You may be opening yourself.
-
-[02:13:28] Caller 19:  
-You may be opening your channel to something very negative, and you might not even know it.
+No, it's not necessarily safe sex. You may be opening yourself- You may be opening your channel to something very negative, and you might not even know it.
 
 [02:13:32] Art Bell:  
 I appreciate the call.

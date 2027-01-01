@@ -1388,7 +1388,7 @@ Yes, sir. As far as what would happen, there was a family in Canada back in the 
 Right.
 
 [01:23:19] Kent Hovind:  
-And they developed very slowly. When they're 18 years old, they still look like they're nine or ten. Otherwise, extremely intelligent, just very slow maturation. Somebody just sent me the book here a couple weeks ago, and I read through it. It's amazing. They're called the Attic Children from Toronto area. So I suspect before the flood came, this canopy of ice or water, whatever was up there, would cause them to mature much more slowly. And that's why, if you read through the scriptures, they didn't even have kids till they're you know they're 100. Jack Cuozzo, the dentist in New Jersey, has spent 30 years studying the growth of the human face. He says your face bones never stop growing, and the people before the flood, or even shortly after the flood, were still living to be four hundred. That's probably where the Neanderthals come in. These are people who are living to be 400 years old, and the eyebrow ridge grows continually. People really do get thick-headed in old age, and they would have these huge eye sockets or eyebrow ridges. Their brains the same size as actually Neanderthals' brains are bigger than ours, 13% bigger on average.
+And they developed very slowly. When they're 18 years old, they still look like they're nine or ten. Otherwise, extremely intelligent, just very slow maturation. Somebody just sent me the book here a couple weeks ago, and I read through it. It's amazing. They're called the Attic Children from Toronto area. So I suspect before the flood came, this canopy of ice or water, whatever was up there, would cause them to mature much more slowly. And that's why, if you read through the scriptures, they didn't even have kids till they're you know they're 100. Jack Cuozzo, the dentist in New Jersey, has spent 30 years studying the growth of the human face. He says your face bones never stop growing, and the people before the flood, or even shortly after the flood, were still living to be four hundred. That's probably where the Neanderthals come in. These are people who are living to be 400 years old, and the eyebrow ridge grows continually. People really do get thick-headed in old age, and they would have these huge eye sockets or eyebrow ridges. Their brain's the same size as- Actually, Neanderthals' brains are bigger than ours, 13% bigger on average.
 
 [01:24:31] Art Bell:  
 Yeah, you're right about the bones in the face continuing to grow. They do seem to do that. You're right.
@@ -2459,10 +2459,13 @@ But 8,000 species in that size, that just doesn't work.
 That's getting tight. Plus all the food. You got to bring all the food to keep them alive.
 
 [02:09:45] Art Bell:  
-No, no, just go by the size. I mean, understand?
+No, no, just go by the pure math of the size. I mean-
 
-[02:09:49] Kent Hovind:  
-Okay. This is assuming numerous different things. Okay, he's taking today's number of species. Of course, if you look at the evolutionist, he'll say every species in the world came from a rock 4.6 billion years ago.
+[02:09:46] Caller 12:  
+I think it's bogus.
+
+[02:09:48] Kent Hovind:  
+Understand. Okay. This is assuming numerous different things. Okay, he's taking today's number of species. Of course, if you look at the evolutionist, he'll say every species in the world came from a rock 4.6 billion years ago.
 
 [02:10:02] Caller 12:  
 You can't get new species without evolution.

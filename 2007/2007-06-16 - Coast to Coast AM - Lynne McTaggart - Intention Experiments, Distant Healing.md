@@ -1193,7 +1193,7 @@ In my sense, I'm talking about a something originating from man. And what I woul
 Maybe I can mitigate this for you by simply saying God helps those who help themselves.
 
 [01:47:05] Lynne McTaggart:  
-That could well be it, and so that maybe the people who were the powerful healers, if they also prayed to God, as most healers do, they say this isn't just with me. I have all this mindset. I use all of that. I do all of my intention, and then I put it out. Then I move aside, and I put my intention out to a greater force, and that greater force takes over. So maybe this is two sides of the same coin.
+That could well be it, and so that maybe the people who were the powerful healers, if they also prayed to God, as most healers do, they say, "This isn't just with me. I have all this mindset. I use all of that. I do all of my intention, and then I put it out. Then I move aside, and I put my intention out to a greater force, and that greater force takes over." So maybe this is two sides of the same coin.
 
 [01:47:32] Art Bell:  
 Maybe, maybe. Where are you going? Other than the experiment that you might do with me, where do you go from here?
