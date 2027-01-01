@@ -201,7 +201,7 @@ How you doing?
 I'm doing well, thanks.
 
 [00:21:46] Caller 6 (Don):  
-Good. A little bit of news that I happened to hear, my ear to the ground today, was that Fox News picked up a story out of down south in either Mississippi or somewhere that there was more sprangings of tugboats, and this story just never flew because of what happened.
+Good. A little bit of news that I happened to hear, my ear to the ground today, was that Fox News picked up a story out of down south in either Mississippi or somewhere that there was more sprayings of tugboats, and this story just never flew because of what happened.
 
 [00:22:06] George Noory:  
 Well, that occurred here in the St. Louis area too.

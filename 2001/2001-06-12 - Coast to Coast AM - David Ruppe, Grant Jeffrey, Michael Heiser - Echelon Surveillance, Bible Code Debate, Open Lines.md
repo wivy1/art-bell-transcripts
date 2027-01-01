@@ -1351,10 +1351,10 @@ That's incredible. Right, gentlemen. Listen, we're at a break. When we come back
 CBS News. I'm Jim Chenevey. President Bush en route to Brussels and a gathering of NATO ministers. CBS News correspondent Mark Knoller reports.
 
 [01:53:45] Mark Knoller:  
-Though he may not change any minds, the president says he's looking forward to arguing his case for a missile defense program to the leaders of the 18 other member nations of the NATO alliance. In his view, a missile defense shield can protect the U.S. and its allies from the post-Cold War threat of rogue nations and terrorist groups with missiles, the president on a six-day five-nation tour of Europe.
+Though he may not change any minds, the president says he's looking forward to arguing his case for a missile defense program to the leaders of the 18 other member nations of the NATO alliance. In his view, a missile defense shield can protect the U.S. and its allies from the post-Cold War threat of rogue nations and terrorist groups with missiles.
 
-[01:54:06] Jim Chenevey:  
-Palestinian leaders have now joined Israeli officials in agreeing to a ceasefire plan brokered by CIA director George Tenet. Charles Wolfson reports.
+[01:54:03] Jim Chenevey:  
+The president on a six-day five-nation tour of Europe. Palestinian leaders have now joined Israeli officials in agreeing to a ceasefire plan brokered by CIA director George Tenet. Charles Wolfson reports.
 
 [01:54:14] Charles Wolfson:  
 A senior State Department official says the deal Tenet has brokered calls for Israelis and Palestinians to resume cooperation on security-related issues, a big first step needed to end more than eight months of violence. The senior officials say Tenet will stay in Israel overnight and plans to hold a meeting with both Israeli and Palestinian security officials tomorrow before ending his week-long diplomatic mission. Charles Wolfson, CBS News, the State Department.
@@ -2740,16 +2740,16 @@ No. No, I didn't. You weren't listening. See, you heard what you wanted to hear.
 CBS News. This is Frank Settipani. Score one for Central Intelligence Director George Tenet. Both sides have signed on to Tenet's plan for a ceasefire aimed at ending nine months of Palestinian Israeli bloodshed. Even though both sides say they doubt the plan will work, Israeli Cabinet Member Limor Livnat says it all depends on Yasser Arafat's willingness to crack down on Palestinian extremists.
 
 [03:53:55] Limor Livnat:  
-We will see in the next few days, next few hours, next few days up to his promises or not.
+We will see in the next few days, next few hours, next few days if he lives up to his promises or not.
 
 [03:54:02] Frank Settipani:  
-Hamas spokesman Ismail Haniyeh accuses the U.S. and Israel of ganging up on Arafat.
+Hamas spokesman Ismail Abu Shanab accuses the U.S. and Israel of ganging up on Arafat.
 
-[03:54:11] Ismail Haniyeh:  
+[03:54:08] Ismail Abu Shanab:  
 We understand the enormous pressure against Arafat and the Palestinian Authority. This pressure is not solving the real problem.
 
 [03:54:19] Frank Settipani:  
-The Palestinians objected to a proposed buffer zone between Israel and the West Bank. They apparently failed to get a timetable for an Israeli troop pullback to positions they held before the trouble broke out. CBS News has learned that a federal grand jury is set to return indictments in the 1995 bombing in Saudi Arabia that killed 19 American airmen. 13 suspects are to be named, but the indictments will not name any Iranian government officials, CBS News correspondent David Martin says that all that rules out military action against Iran.
+The Palestinians objected to a proposed buffer zone between Israel and the West Bank. They apparently failed to get a timetable for an Israeli troop pullback to positions they held before the trouble broke out. CBS News has learned that a federal grand jury is set to return indictments in the 1995 bombing in Saudi Arabia that killed 19 American airmen. 13 suspects are to be named, but the indictments will not name any Iranian government officials. CBS News correspondent David Martin says that all but rules out military action against Iran.
 
 [03:54:50] David Martin:  
 If you launch a military strike in retaliation for Iran's alleged role in the Khobar Towers bombing, the question is who are you hurting more: the terrorist faction in Iran, or are you hurting the moderate faction's attempts to develop better relations with the U.S.?

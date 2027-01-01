@@ -1321,13 +1321,13 @@ Yes,
 I think what we're going to use is the heat sensitive and infrared technology that we have. And
 
 [01:02:11] Art Bell:  
-Oh, listen, you're right. I heard it. General on CNN,
+Oh, listen, you're right. I heard a general on CNN-
 
-[01:02:14] Caller 18 (Ron):  
-Knock them off
+[01:02:13] Caller 18 (Ron):  
+And I think we're just gonna knock them off like light bulbs.
 
-[01:02:14] Art Bell:  
-Like they were saying, well, winter's coming and you can't really conduct operations. The general said, au contraire, and one of the things that he pointed out was exactly what you just said-that they can use all of their heat sensing equipment in the winter, and it's incredibly effective then.
+[01:02:15] Art Bell:  
+Sir, a general, you know, they were saying, well, winter's coming and you can't really conduct operations. The general said, au contraire, and one of the things that he pointed out was exactly what you just said-that they can use all of their heat sensing equipment in the winter, and it's incredibly effective then.
 
 [01:02:32] Caller 18 (Ron):  
 Well, I think that's the way it's going to go down, and this is a real war, and we've got billions of dollars' worth of technology over there, and this is for real. And I think, you know, all the other ideas are, you know, sort of not really with it, and this is the way it's going to go down.

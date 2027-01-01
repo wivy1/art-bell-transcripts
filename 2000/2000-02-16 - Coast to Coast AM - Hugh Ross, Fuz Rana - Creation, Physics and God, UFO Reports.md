@@ -548,7 +548,7 @@ Well, I have to know such things as the date, time, and place that you saw the t
 [01:04:48] Art Bell:  
 Well, let me help you out there. Yes, my wife and I saw that. We reported it on the radio. It was a number of years ago now. It was seen by many, many people in the same valley where I am located.
 
-A week later, a newspaper article appeared, and in fact, the newspaper had contacted Nellis Air Force Base. We're out here in the desert and asked for an explanation. Nellis's explanation was that yes, indeed, on that on the evening in question, there had been a secret mission which may have overflown the Pahrump Valley. That's where I live, and that the aircraft in question was a C-130. Now, I was in the Air Force and I flew in C-130s, and I can assure you that that was no C-130. A C-130 at 150 feet above your head would have rattled your teeth.
+A week later, a newspaper article appeared, and in fact, the newspaper had contacted Nellis Air Force Base (we're out here in the desert) and asked for an explanation. Nellis's explanation was that yes, indeed, on that on the evening in question, there had been a secret mission which may have overflown the Pahrump Valley. That's where I live, and that the aircraft in question was a C-130. Now, I was in the Air Force and I flew in C-130s, and I can assure you that that was no C-130. A C-130 at 150 feet above your head would have rattled your teeth.
 
 [01:05:46] Hugh Ross:  
 Yes.
