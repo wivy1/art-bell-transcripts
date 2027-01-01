@@ -1922,7 +1922,7 @@ All right, hold on, we're the bottom of the hour, Daniel. Yeah, y'all, great. Ju
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:31] Art Bell:  
-From Phaedra, Sausalito, California. Hi, Art. Please ask your guest about the government's recent crackdown on ephedra and M-A-H-U-A-N-G. Ma huang, is it? I and many friends have long been fans of ephedra tea. Ephedra tea, or is that ephedra tea? The whole herb over coffee, and I've noticed it's very strong psychedelic effects. Signed, Phaedra. Sorry, couldn't resist. All right, what was the name of the book that your next book, Daniel?
+From Phaedra, Sausalito, California. Hi, Art. Please ask your guest about the government's recent crackdown on ephedra and M-A-H-U-A-N-G. Ma huang, is it? "I and many friends have long been fans of ephedra tea." Ephedra tea, or is that ephedra tea? "The whole herb over coffee, and I've noticed its very strong psychedelic effects." Signed, Phaedra. Sorry, couldn't resist. All right, what was the name of the book that your next book, Daniel?
 
 [02:33:22] Daniel Pinchbeck:  
 2012: The Return of Quetzalcoatl.

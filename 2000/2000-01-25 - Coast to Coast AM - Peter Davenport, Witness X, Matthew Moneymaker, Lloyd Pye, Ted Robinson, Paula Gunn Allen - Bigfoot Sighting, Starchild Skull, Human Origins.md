@@ -1835,7 +1835,7 @@ Both the myths, which are sacred stories, and the dances, which I guess you call
 Can you give me a quick 101?
 
 [02:05:02] Paula Gunn Allen:  
-Yeah, the quick 101 is we coexist peacefully. We don't bug each other. We treat them with very real respect, and we all coexist. It's that old Lakota saying: "All my relatives, everybody's related to everybody, and one of the main reasons we think that is because we know about these beings. And if you start getting disrespectful, they start getting uppity, and pretty soon you've got serious problems that you can't do anything about, like droughts, horrible weather conditions, all the things that you've been talking about and writing about. And we think those come as a direct consequence of really, really annoying and disrespecting these beings, because they are real people. They're not human beings, but they're real.
+Yeah, the quick 101 is we coexist peacefully. We don't bug each other. We treat them with very real respect, and we all coexist. It's that old Lakota saying: "All my relatives." Everybody's related to everybody, and one of the main reasons we think that is because we know about these beings. And if you start getting disrespectful, they start getting uppity, and pretty soon you've got serious problems that you can't do anything about, like droughts, horrible weather conditions, all the things that you've been talking about and writing about. And we think those come as a direct consequence of really, really annoying and disrespecting these beings, because they are real people. They're not human beings, but they're real.
 
 [02:05:44] Art Bell:  
 And they're here.

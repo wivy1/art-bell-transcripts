@@ -2723,7 +2723,7 @@ Yeah.
 I realize that. But I just think that it's rather odd, you know, that that should happen. Perhaps maybe the people at the local radio station here just-
 
 [02:54:32] Art Bell:  
-Well, let's take it a step further then. Let's. Why don't we take it a step further? See, the Clinton administration knew that Hard Copy was going to be running that story about Morris at the very moment that they ran it. I mean, they've got a TV guy. They know when it's going to run, right?
+Well, let's take it a step further then. Let's. Why don't we take it a step further? See, the Clinton administration knew that Hard Copy was going to be running that story about Morris at the very moment that they ran it. I mean, they've got a TV Guide. They know when it's going to run, right?
 
 [02:54:48] Caller 30 (Charlie):  
 Right.

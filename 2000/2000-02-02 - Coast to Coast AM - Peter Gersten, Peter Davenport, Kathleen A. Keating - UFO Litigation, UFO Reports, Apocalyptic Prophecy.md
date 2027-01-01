@@ -3581,7 +3581,7 @@ I'm hoping I can. Okay. I'm sure you've heard the phrase "History is written by 
 You have Lucifer's side of the story. You've got Lucifer's side here on Earth. You can see the way it's going.
 
 [03:05:32] Caller 19:  
-Okay, I can sort of see where you're going with that, but that sort of goes towards what people will often say when they're trying to dismiss that. When someone says, "Well, wait a minute, we don't know if he really was have our best does have our best interests in heart. How do we know that the person who won, who we know is God, is the one who was truly looking for our best interests in that?
+Okay, I can sort of see where you're going with that, but that sort of goes towards what people will often say when they're trying to dismiss that. When someone says, "Well, wait a minute, we don't know if he really was have our best does have our best interests in heart." How do we know that the person who won, who we know is God, is the one who was truly looking for our best interests in that?
 
 [03:05:52] Kathleen A. Keating:  
 Well, if you don't believe it now, I think you will believe it when in the warning because God's going to make it abundantly clear, and again in the miracle as to who is who and why and why, and so that there will be no doubts. In fact, there will be many, many healings that will occur with the miracle, so that people that have been sick all their lives do not make a choice for God or the Antichrist because they're encumbered with an illness. For instance, it's all going to become very apparent.

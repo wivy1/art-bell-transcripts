@@ -3244,11 +3244,11 @@ It is. The news is kind of like the president's on vacation. He went to a pictur
 
 Hi, Art. It's been a long time since I've been able to tune in. Sure is nice to catch you again. But what happened to Charlie? He sounded rather moderate tonight. Concerning life on other planets, while I feel certain there is other life out there, I'm also certain some are advanced enough to look for other intelligent life. What I'm not certain of is whether or not they would bother stopping here if intelligent life is what they are seeking. Later, Kevin, KFYI Phoenix. You really know how to make a race feel bad, Kevin.
 
-Art, with the sightings of the meteor recently in the news, I recall a story of a woman in the U.S. that was supposed to be the only person to ever have been hit by an object that fell from space. To put it in a nutshell, she survived and was hit in a leg, which only caused a bruise. Do you know of anyone else that's been hit by such an object, Jim in Portland? No, Jim. I do not. I know people that are affected as though they've been hit by something like that, but not specifically.
+"Art, with the sightings of the meteor recently in the news, I recall a story of a woman in the U.S. that was supposed to be the only person to ever have been hit by an object that fell from space. To put it in a nutshell, she survived and was hit in a leg, which only caused a bruise. Do you know of anyone else that's been hit by such an object? Jim in Portland." No, Jim. I do not. I know people that are affected as though they've been hit by something like that, but not specifically.
 
 And from Steve, dear Art, the top ten drawbacks to corporate sponsorship of the shuttle program. Ten. Nintendo brand telemetry systems. Nine. Science experiments limited to Pepsi taste tests. Eight. Space suits that look like NASCAR drivers. Seven. Bill Gates always buying a seat on every flight just because he can. Six. Just another place to paint the Wheel of Fortune. Ha ha ha ha ha ha. Five. Ziploc brand O-rings. Four. Having landings become part of Super Bowl halftime highlights. Ha ha ha ha. Three. Embarrassing mousiers on space helmets, paid for by Disney. Two, Mission Control doubles as Circuit City store, and one, pay-per-view launches. Ha ha! Have a good weekend.
 
-And Steve is probably right, dear Art. About the Ark, what if it turns out to be a spaceship? Now I hadn't thought about that.
+And Steve is probably right. "Dear Art, about the Ark, what if it turns out to be a spaceship?" Now I hadn't thought about that.
 
 Oh, west of the Rockies, you're on the air. Hello.
 

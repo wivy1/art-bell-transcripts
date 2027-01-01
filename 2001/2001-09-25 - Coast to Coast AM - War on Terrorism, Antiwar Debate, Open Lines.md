@@ -916,13 +916,13 @@ Oh, sure.
 Isn't that a rather important distinction?
 
 [00:45:52] Caller 8 (Kurt):  
-Sure, I do. But you know that Ronald Reagan himself called Osama bin Laden a freedom fighter during the Afghan War.
+Sure, I do. But do you know that Ronald Reagan himself called Osama bin Laden a freedom fighter during the Afghan War?
 
 [00:45:59] Art Bell:  
 That's true.
 
 [00:45:59] Caller 8 (Kurt):  
-You know that?
+Did you know that?
 
 [00:45:59] Art Bell:  
 That's true.
