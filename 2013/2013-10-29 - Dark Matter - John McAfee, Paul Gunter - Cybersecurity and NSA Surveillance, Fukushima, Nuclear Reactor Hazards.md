@@ -175,7 +175,7 @@ But here's something I truly believe. I think that that money is fairly easy to 
 There is no possibility Belize can come and get you somehow, right?
 
 [00:17:58] John McAfee:  
-Well, I mean, not legally, of course. They again. I'm not charged with anything in America. I've, you know, I'm a good tax paying citizen. In fact, I paid way more taxes than most people. I'm afraid.
+Well, I mean, not legally, of course. They- again, I'm not charged with anything. In America, I've, you know, I'm a good tax paying citizen. In fact, I paid way more taxes than most people. I'm afraid.
 
 [00:18:13] Art Bell:  
 I'm sure you did.
@@ -313,7 +313,7 @@ And it says specifically, we do not have to tell you when we're doing it.
 Oh God, and you know everybody's first response is, "Look, I'm not doing anything wrong. If the NSA wants to read my boring crap, well, have at it. Or for that matter, my picture of the Bank of America is welcome to it." But that's not really a good response, is it?
 
 [00:27:30] John McAfee:  
-Well, no, of course not. It's not that we have things to hide. It's that we still need privacy. You don't want people sitting in your bedroom while you're making love to your wife or your spouse. You don't want people watching when you're giving very heartfelt advice to one of your children about some deep issue in life, I mean, good Lord, we have to have privacy, and it doesn't matter if we have nothing to hide. Believe me, the people who say that they're lying to themselves, everybody has something to hide. They really do, not because it's illegal or bad, but because it just shouldn't be shared with the world. So there you are. I'm sorry, I have to disagree with that.
+Well, no, of course not. It's not that we have things to hide. It's that we still need privacy. You don't want people sitting in your bedroom while you're making love to your wife or your spouse. You don't want people watching when you're giving very heartfelt advice to one of your children about some deep issue in life, I mean, good Lord, we have to have privacy, and it doesn't matter if we have nothing to hide. Believe me, the people who say that, they're lying to themselves. Everybody has something to hide. They really do, not because it's illegal or bad, but because it just shouldn't be shared with the world. So there you are. I'm sorry, I have to disagree with that.
 
 [00:28:11] Art Bell:  
 Right. Okay. You had something to hide. Now you're not hiding it any longer. I guess when you were younger, you were writing software like crazy and dealing drugs, right?

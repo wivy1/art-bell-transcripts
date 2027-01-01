@@ -652,7 +652,7 @@ It's very dangerous. Two things blew me away about the Philippines. One was how 
 I'm sure.
 
 [01:06:04] Robert Young Pelton:  
-And so I was disturbed by that. But then, as I moved around the countryside and I saw how many weapons were in the possession, how many different groups, and how many people, and how many sort of ad hoc policemen there were that also operated as guerrillas, I almost thought it was humorous that everybody was involved in some kind of violent occupation on the side.
+And so I was disturbed by that. But then, as I moved around the countryside and I saw how many weapons were in the possession of how many different groups, and how many people, and how many sort of ad hoc policemen there were that also operated as guerrillas, I almost thought it was humorous that everybody was involved in some kind of violent occupation on the side.
 
 [01:06:23] Art Bell:  
 Oh, weapons are everywhere here.

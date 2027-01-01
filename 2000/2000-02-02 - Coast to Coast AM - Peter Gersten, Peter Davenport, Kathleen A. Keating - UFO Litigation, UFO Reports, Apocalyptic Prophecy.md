@@ -2201,7 +2201,7 @@ What an excellent question. I think it's going to be
 Yeah, it is.
 
 [02:05:02] Kathleen A. Keating:  
-a spiritual thing and a physical thing, and I think that you're going to know about it. A lot of the visionaries now will notify people, and I, you know, I certainly will notify Art when I know that it's coming, so that he can get the word out, so that everybody will not miss it. That he'll have that.
+a spiritual thing and a physical thing, and I think that you're going to know about it. A lot of the visionaries now will notify people, and I, you know, I certainly will notify Art when I know that it's coming, so that he can get the word out, so that everybody will not miss it. That you'll have that week.
 
 [02:05:20] Art Bell:  
 So, in other words, you will see it as clearly as the sighted.

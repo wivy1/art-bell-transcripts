@@ -769,7 +769,7 @@ Yeah, but you know it's sad because you think about these beings that are very, 
 So you think yeah, there's that danger of it being turned into a religion. You think they've virtually then given up on governments?
 
 [01:10:26] James Gilliland:  
-It seems that way. I know there are some still working with governments, and there are some governments that are actually being contacted. We're not hearing about it yet, but a lot of governments are actually blowing the lid off. But I think France is releasing a lot of their information. Brazil, Mexico, definitely. It seems a lot of the other countries are saying, "Okay, enough of the cover up. You know, we have to start bringing this information out." And you know, even people within the Black Project are starting to release a lot of information, and they're kind of you know shooting it out through different avenues.
+It seems that way. I know there are some still working with governments, and there are some governments that are actually being contacted. We're not hearing about it yet, but a lot of governments are actually blowing the lid off. But I think France is releasing a lot of their information. Brazil, Mexico, definitely. It seems a lot of the other countries are saying, "Okay, enough of the cover up. You know, we have to start bringing this information out." And you know, even people within the Black Projects are starting to release a lot of information, and they're kind of you know shooting it out through different avenues.
 
 [01:11:07] Art Bell:  
 Even the skeptics, it seems to me, James, have got to wonder. I mean, the most dramatic encounters, the most dramatic landings or shootdowns, including Roswell.

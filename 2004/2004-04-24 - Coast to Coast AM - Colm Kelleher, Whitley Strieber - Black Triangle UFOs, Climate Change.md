@@ -135,7 +135,13 @@ Yeah.
 Simply to say to this young man and to give him hope, and it was extraordinary. Now I tell this story on purpose now, because we're in the middle of a battle, and the president has been. It's hard for an administration to change its position on something, but I think they will change their position on this. I think they have to.
 
 [00:19:06] Art Bell:  
-Well, I'm not anti-Bush. Period. In fact, I'm sort of apolitical. I look at situations not. Not I'm not full of political frothing ideology at all, but with regard to what's going on right now with the climate. I guess there is no choice. You're going to bump into the politicians when you begin talking about something of this magnitude.
+Well, I'm not anti-Bush. Period. In fact, I'm sort of apolitical.
+
+[00:19:12] Whitley Strieber:  
+Me too!
+
+[00:19:12] Art Bell:  
+I look at situations not. Not I'm not full of political frothing ideology at all, but with regard to what's going on right now with the climate. I guess there is no choice. You're going to bump into the politicians when you begin talking about something of this magnitude.
 
 [00:19:33] Whitley Strieber:  
 Well, you are especially in the case with an administration who has taken, which has said there is no such thing as global warming, and has even gone so far as to send a memo to Congress to supportive congressmen saying that you know how to kind of spin this during the course of the campaign, and unfortunately, I think that they need to change their position on this. That this is something that we need to address and something we can do something about, probably.

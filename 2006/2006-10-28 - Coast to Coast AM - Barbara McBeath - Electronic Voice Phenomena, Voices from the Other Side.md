@@ -325,10 +325,16 @@ Electronic voice phenomena is a voice that you do not hear at the time being rec
 All right, and so that the audience understands the protocol you use is very stringent. You only if you're using tape, I know that you only use tape that has never been recorded on before. Correct?
 
 [00:41:02] Barbara McBeath:  
-That's correct. It's too easy for the voices to bleed into each other, and so we always use new tapes. Although now I have graduated to a microcassette recorder, but digital.
+That's correct. It's too easy for the voices to bleed into each other, and so we always use new tapes. Although now I have graduated to a microcassette recorder, but -
 
 [00:41:17] Art Bell:  
-Or digital. Oh, congratulations! You finally made the jump, huh?
+Digital or -
+
+[00:41:18] Barbara McBeath:  
+A digital.
+
+[00:41:19] Art Bell:  
+Oh, congratulations! You finally made the jump, huh?
 
 [00:41:22] Barbara McBeath:  
 Well, only because I can't find a good microcassette.

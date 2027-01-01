@@ -1766,7 +1766,13 @@ Yes. We and there's a massive amount of medical literature out there that is rep
 So you're saying Agent Orange is safe?
 
 [02:19:04] Michael Fumento:  
-Not if you're a tree or if you're a bush, but if you're a human being, we know that the people with the most massive exposures-people from chemical who were at chemical plants that literally exploded, one in Italy, one in Germany-the people who actually sprayed Agent Orange in Vietnam, the Operation Ranch Handers, these people-we can measure the dioxin in their blood to this day, even though they were exposed decades ago. And these people, time and again, turn out to have no more cancers or-you name it-than anybody else. Than the average person.
+Not if you're a tree or if you're a bush, but if you're a human being, we know that the people with the most massive exposures-people from chemical who were at chemical plants that literally exploded, one in Italy, one in Germany-the people who actually sprayed Agent Orange in Vietnam, the Operation Ranch Handers, these people-we can measure the dioxin in their blood to this day, even though they were exposed decades ago. And these people, time and again, turn out to have no more cancers or-you name it -
+
+[02:19:41] Art Bell:  
+Than anybody else.
+
+[02:19:41] Michael Fumento:  
+Than the average person.
 
 [02:19:45] Art Bell:  
 Ah, that's a pretty controversial position.

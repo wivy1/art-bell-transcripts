@@ -1762,7 +1762,7 @@ Right.
 Toward this area, and I guess they can- sonic boom leaves a sort of a trail that one can somewhat discern, doesn't it?
 
 [01:51:02] William R. Alschuler:  
-Right. And that, I think, allowed someone to suggest that they were seen an aircraft that was traveling at much higher speeds than the announced aircraft that have entered Jane's catalogs and things like that. But beyond that, I haven't seen any reports of it recently. If you,
+Right. And that, I think, allowed someone to suggest that they were seen an aircraft that was traveling at much higher speeds than the announced aircraft that have entered Jane's catalogs and things like that. But beyond that, I haven't seen any reports of it recently. Have you?
 
 [01:51:22] Art Bell:  
 No, no, which would indicate to me that perhaps they either solved that problem or they've, you know, they're just on to yet the next generation. I mean, who knows? But surely they are doing things that we don't know about, and so we have to imagine puzzle out some number of these UFO contacts to the possibility that it's our own secret projects.

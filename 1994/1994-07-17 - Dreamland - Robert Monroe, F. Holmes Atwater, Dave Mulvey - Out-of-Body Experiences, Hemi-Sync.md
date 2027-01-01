@@ -1274,7 +1274,13 @@ Hi, Henry.
 This is fantastic. I wanted to ask a question about the vibration you felt, sir. Originally, was is that like an inner electrical, like a finer electrical feeling than you would get from household current?
 
 [01:30:24] Robert Monroe:  
-Yeah, it did, and quite exhilarating. Yeah, it did. That it felt that way to me initially, and I since long since discovered that it was not electrical at all, because I even had a test at that time to see what it was, and it was not even showing as a mechanical vibration neither that nor an electrical one. So what else was it? You see, our science could not measure it.
+Yeah, it did.
+
+[01:30:25] Caller 9 (Henry):  
+And quite exhilarating?
+
+[01:30:27] Robert Monroe:  
+Yeah, it did. That it felt that way to me initially, and I since long since discovered that it was not electrical at all, because I even had a test at that time to see what it was, and it was not even showing as a mechanical vibration neither that nor an electrical one. So what else was it? You see, our science could not measure it.
 
 [01:30:50] Art Bell:  
 So, Mr. Monroe, you would tell people do not fear death.

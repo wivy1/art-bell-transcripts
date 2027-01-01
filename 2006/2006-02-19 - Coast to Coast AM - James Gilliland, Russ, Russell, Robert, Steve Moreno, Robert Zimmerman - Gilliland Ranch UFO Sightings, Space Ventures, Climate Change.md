@@ -1156,7 +1156,7 @@ Yeah, we have three shuttles left, and as per President Bush's space vision, he 
 And replaced by?
 
 [01:18:23] Robert Zimmerman:  
-Well, that's another question. We won't get into that, but let's talk specifically about the shuttle, and then we can talk about what they're replaced by. We don't know yet. We'll see what they're replaced by. I really don't know. That's one of the issues that the new administrator Michael Griffin has aggressively attacked. That wasn't being done very well by the previous administrator. They wasted a lot of time under the previous administrator with a lot of bureaucratic silliness that didn't accomplish anything. And Griffin has aggressively tried to get things moving. Whether he's going to get something built in to replace the shuttle is still an open question. They might end up just simply contracting with Space Adventures or with Virgin. You know, that's what I hope. Actually -
+Well, that's another question. We won't get into that, but let's talk specifically about the shuttle, and then we can talk about what they're replaced by. We don't know yet. We'll see what they're replaced by. I really don't know. That's one of the issues that the new administrator Michael Griffin has aggressively attacked. That wasn't being done very well by the previous administrator. They wasted a lot of time under the previous administrator with a lot of bureaucratic silliness that didn't accomplish anything. And Griffin has aggressively tried to get things moving. Whether he's going to get something built in to replace the shuttle is still an open question. They might end up just simply contracting with Space Adventures or with Burt Rutan. You know, that's what I hope. Actually -
 
 [01:19:04] Art Bell:  
 Well, that'd be the collapse of NASA.
@@ -1645,7 +1645,13 @@ Well, Venus has runaway global warming, Robert.
 You know, I don't dispute what you say at all. I mean, one of the arguments for global warming is that, and this is without question, there has been an increase in the carbon dioxide in the atmosphere over the last 50 years, and the cause of that is generally ascribed to vehicles, the car emissions, fossil fuels. I shouldn't just say car emissions; I should say fossil fuel. The burning of fossil fuels produces carbon dioxide as a consequence of that. I don't argue that at all. I do point out that you talk to enough scientists who are doing, once again, the hard work, and they're frustrated. Many of them are frustrated at finding a direct connection. There is a correlation. There is a concern because it's theoretically, it makes sense that you put enough carbon dioxide in the atmosphere, it holds the heat that comes from the sun.
 
 [01:55:11] Art Bell:  
-Do you remember how many? Do you remember how many years, Robert, it took to form a stated direct connection between smoking and I don't know, heart disease, lung cancer, and so forth?
+Do you remember how many?
+
+[01:55:12] Robert Zimmerman:  
+Venus is a proof of that.
+
+[01:55:13] Art Bell:  
+Do you remember how many years, Robert, it took to form a stated direct connection between smoking and I don't know, heart disease, lung cancer, and so forth?
 
 [01:55:23] Robert Zimmerman:  
 I'm not sure they actually, even to this day, have been able to pinpoint the exact connection. I'm not disputing the connection when I say that, but I'm not even sure, even to this day, they understand the process of how the nicotines in cigarettes causes the problems. That's. I'm not disputing the connection. I'm just saying I'm not sure they understand the connection even now. So this applies just as well to global warming and carbon dioxide. Well, now down the road, if we start to see clear evidence of the of global warming, yes, you know, and I say to you, you know, given another 10 more years, I said 15 years, five years ago, I think the evidence - and, you know, I'm beginning, you know, five years have passed. I'm beginning to see, you know, we're not getting anything to say otherwise, but it's still unclear. Causes, you know, there's once again those cycles. The Earth goes. The Sun. The Sun is a variable star.
@@ -2074,10 +2080,10 @@ That's I grant that, and in fact, that's what the models are for. That's trying 
 Well, actually, if you watch 60 Minutes last night, they referred to the models, and actually they said so far they've been frankly spot on, and in fact it may be a little ahead of some of the models.
 
 [02:18:45] Robert Zimmerman:  
-Well, what I have seen is some models seem to work better than others, but they have not matched dead on.
+Well, what I have seen is some models seem to work better than others, but they have not matched dead on. Not at all.
 
 [02:18:50] Art Bell:  
-Not at all. All right, wildcard line, you're on the air with Robert Zimmerman. Good morning.
+All right, wildcard line, you're on the air with Robert Zimmerman. Good morning.
 
 [02:18:54] Caller 11:  
 Hi, Art.

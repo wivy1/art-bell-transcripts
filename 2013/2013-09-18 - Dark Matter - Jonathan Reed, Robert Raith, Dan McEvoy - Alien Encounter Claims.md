@@ -1954,13 +1954,13 @@ And the duct tape was in the garage.
 Maybe being in the freezer had a healing effect.
 
 [02:19:02] Jonathan Reed:  
-Well, as far as what everybody has told me in years since, it must have. We know that there are some creatures, even on Earth here, that have brains that are kind of split in half in a way that they can pretty much function even on just half a brain. That their motor functions can still and we even know with humans.
+Well, as far as what everybody has told me in years since, it must have. We know that there are some creatures, even on Earth here, that have brains that are kind of split in half in a way that they can pretty much function even on just half a brain. That their motor functions can still and we even know with humans
 
 [02:19:29] Art Bell:  
-No,
+No, it's true.
 
 [02:19:29] Jonathan Reed:  
-It's true. In extreme brain injury, our brains have the amazing ability to reconnect to different parts of our own brain.
+that in extreme brain injury, our brains have the amazing ability to reconnect to different parts of our own brain.
 
 [02:19:40] Art Bell:  
 You're absolutely correct. I know. I've heard of cases: people with half their brain destroyed are still able to articulate. It's amazing.

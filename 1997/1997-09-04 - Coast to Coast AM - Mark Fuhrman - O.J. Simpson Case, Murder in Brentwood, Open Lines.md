@@ -1853,7 +1853,7 @@ And I take exception to what he said. A lot of things he said.
 What? Specifically.
 
 [03:02:28] Caller 10:  
-First of all, he lied to the jury, and he more or less said the reason he lied is having you.
+First of all, he lied to the jury, and he more or less said the reason he lied is, jury was black.
 
 [03:02:38] Art Bell:  
 Are you referring to the use of the N word?

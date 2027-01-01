@@ -1531,7 +1531,7 @@ Yes.
 Pieces of the crash craft, and so forth. One piece in particular was given to the Roswell Museum, and so we have that to talk about. And then I- what do you make of that? If I can get your assessment first, what do you know, and what do you make of it?
 
 [02:17:30] Stanton Friedman:  
-Well, okay. The story is Party A gives it to who was supposedly there at the recovery site. Gives it to Party B, who is very fearful and he'll be killed if he says who he is. Who gives it to Party C, who goes to the museum in Roswell? The thing was in a frame, literally a picture frame. It's several inches long,
+Well, okay. The story is Party A gives it to who was supposedly there at the recovery site. Gives it to Party B, who is very fearful that he'll be killed if he says who he is. Who gives it to Party C, who goes to the museum in Roswell? The thing was in a frame, literally a picture frame. It's several inches long,
 
 [02:17:51] Art Bell:  
 Right?

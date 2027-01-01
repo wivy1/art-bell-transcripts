@@ -1938,13 +1938,19 @@ Sure.
 You're going to begin to integrate with the genetic structure, or the cellular intelligence is going to become expressed, and eventually, in time, you're going to be able to think thoughts that you haven't had before.
 
 [02:22:57] Art Bell:  
-That's true. That's absolutely true. I, you know, I've interviewed a number of I've interviewed quite a number of transplant folks, heart lungs. I mean, really serious transplants, and it's true. They take on the characteristics of the person who donated those organs? The wants, the likes, the dislikes, the tastes-they develop all these things of you know the person who gave. It's incredible. So it's true. There must be some sort of cellular transmission of information when such organ transplants occur.
+That's true. That's absolutely true. I, you know, I've interviewed
+
+[02:23:00] Aaron C. Donahue:  
+That's reincarnation.
+
+[02:23:01] Art Bell:  
+a number of I've interviewed quite a number of transplant folks, heart lungs. I mean, really serious transplants, and it's true. They take on the characteristics of the person who donated those organs? The wants, the likes, the dislikes, the tastes-they develop all these things of you know the person who gave. It's incredible. So it's true. There must be some sort of cellular transmission of information when such organ transplants occur.
 
 [02:23:36] Aaron C. Donahue:  
-We are all systems of information, and we share information. That's our job.
+We are all systems of information, and we share information. That's our job. That's what mankind is.
 
-[02:23:39] Art Bell:  
-That's what mankind is. Yeah, that makes sense. International line, you're on the air with Aaron Donahue. Hello.
+[02:23:40] Art Bell:  
+Yeah, that makes sense. International line, you're on the air with Aaron Donahue. Hello.
 
 [02:23:44] Caller 15 (Sally):  
 Yes. Good morning, Art and Aaron.

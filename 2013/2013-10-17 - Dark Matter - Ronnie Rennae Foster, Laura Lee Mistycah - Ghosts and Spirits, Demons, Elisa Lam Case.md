@@ -397,10 +397,10 @@ Please, yes.
 This was a man that worked at the hotel. He was a big physical man. He was not very bright. He liked to visit prostitutes himself. So there's like a connection with this prostitute energy, and he got taken over By this serial killer who I guess killed prostitutes, and he scared the heck out of poor Elisa. She was absolutely scared, and I believe that he somehow rendered her unconscious. He carried her up to the top of that building. He unlocked all the locks because he worked there, and it's how he manipulated the elevator. I believe he put his key in and wouldn't allow the elevator door to close. Carries her up there, takes her clothes off, and the vision is so nauseating. I'm so sorry because I get so physically ill sometimes when I see this. But he took her clothes off, and he grabbed her by the wrists and lowered her into that water container, that tower.
 
 [00:36:09] Art Bell:  
-This was after he killed her.
+This was after he killed her?
 
 [00:36:11] Ronnie Rennae Foster:  
-Yeah, no, she was alive.
+No, she was alive.
 
 [00:36:13] Art Bell:  
 Oh my God!

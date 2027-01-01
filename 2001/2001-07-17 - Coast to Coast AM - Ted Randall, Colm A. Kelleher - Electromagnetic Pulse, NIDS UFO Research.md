@@ -864,7 +864,7 @@ The FAA?
 The pilots.
 
 [01:02:16] Colm A. Kelleher:  
-Well, the pilots are really looking for a safe haven in order to report these things. That's one. That's been one of the problems. Now, with this mechanism, the NIDS FAA relationship, there is a safe haven because there's a guarantee of anonymity, there's a guarantee of confidentiality, so that the pilots will have a mechanism for transferring the reports without going through huge amounts of paperwork, filling out the forms. And I'm not sure how it will affect the psychological exams because some airline companies deem it necessary to put pilots through psychological exams, and obviously military pilots have to go through psychology exams too. If they report,
+Well, the pilots are really looking for a safe haven in order to report these things. That's one. That's been one of the problems. Now, with this mechanism, the NIDS FAA relationship, there is a safe haven because there's a guarantee of anonymity, there's a guarantee of confidentiality, so that the pilots will have a mechanism for transferring the reports without going through huge amounts of paperwork, filling out the forms. And I'm not sure how it will affect the psychological exams because some airline companies deem it necessary to put pilots through psychological exams, and obviously military pilots have to go through psychology exams too. If they report UFOs.
 
 [01:03:06] Art Bell:  
 So in other words, there still might be a stigma attached with reporting one of those things.
@@ -1536,7 +1536,19 @@ Stay in touch, please. There's obviously going to be a lot of investigation goin
 I've got the hotline for that. I'm going to call these people, and I'm going to email you also a video that I took while this was in progress. Now it's not a very good video, but like you said many times on your program, it's either too good, it's too good, or it's not good enough.
 
 [02:20:11] Art Bell:  
-That's right. All right. No, by all means, email it to me, and I'll get it up on the website. I'll sure do it. All right, thank you very much. Thank you very much for the call. Okay, take care. It was you that made the call, but thank you. Well, whatever happened to radio station WJKM in Hartsville, and the newspaper, and about a quarter mile radius, is not easily explained. Birds were destroyed. They were, in fact, if you look at the photographs on my website and the way I guess I had to tell you how to get there, just in case you couldn't find them. If you go to program and tonight's guest info, and you just go down to Ted Randall's name, and you click on there's photo number 1 and photo number 2, they're both birds. Click on photo number 2, and God, you know, here's a small bird. Its legs fully intact. Its wings burned from its body. Its wings burned from its body. And these birds, according Ted, came out of midair. They were fried like this in midair, along with everything that happened to the newspaper, the radio station, the incredible amount of damage. These birds were plucked out of midair, and burned. And nobody has even the slightest idea what could cause this. It was some kind of energy pulse, an EMP pulse, a HAARP-type pulse. Who knows? But somebody out there is quite obviously doing it, or somebodies, or our government, or maybe the Russian government. You heard what I just read you, right? So, what the hell? Wildcard line, you're on the air. Hello. Going once.
+That's right. All right. No, by all means, email it to me, and I'll get it up on the website.
+
+[02:20:15] Caller 2:  
+I'll sure do it.
+
+[02:20:16] Art Bell:  
+All right, thank you very much.
+
+[02:20:17] Caller 2:  
+And I thank you very much for the call.
+
+[02:20:18] Art Bell:  
+Okay, take care. It was you that made the call, but thank you. Well, whatever happened to radio station WJKM in Hartsville, and the newspaper, and about a quarter mile radius, is not easily explained. Birds were destroyed. They were, in fact, if you look at the photographs on my website and the way I guess I had to tell you how to get there, just in case you couldn't find them. If you go to program and tonight's guest info, and you just go down to Ted Randall's name, and you click on there's photo number 1 and photo number 2, they're both birds. Click on photo number 2, and God, you know, here's a small bird. Its legs fully intact. Its wings burned from its body. Its wings burned from its body. And these birds, according Ted, came out of midair. They were fried like this in midair, along with everything that happened to the newspaper, the radio station, the incredible amount of damage. These birds were plucked out of midair, and burned. And nobody has even the slightest idea what could cause this. It was some kind of energy pulse, an EMP pulse, a HAARP-type pulse. Who knows? But somebody out there is quite obviously doing it, or somebodies, or our government, or maybe the Russian government. You heard what I just read you, right? So, what the hell? Wildcard line, you're on the air. Hello. Going once.
 
 [02:22:05] Caller 3 (Mark):  
 Hello.

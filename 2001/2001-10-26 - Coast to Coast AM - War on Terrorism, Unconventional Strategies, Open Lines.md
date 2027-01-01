@@ -667,7 +667,7 @@ Okay, but how does that help us? That's good for defense, but how does that help
 Well, we got to first protect our own people first. Maybe by shutting down the borders, starting to protect our waterways, protect our airports, protect our electrical grids, everything that's in place. We need to start really concentrating on protecting our own people, and then leave the war that's outside of our country go on, and we go over there and we do what we have to. But institute the draft only for civil defense. Okay, get people more involved in their own country,
 
 [00:36:41] Art Bell:  
-So nobody fights that doesn't want to overseas.
+So nobody fights that doesn't want to overseas. Is that right?
 
 [00:36:45] Caller 9 (Tom):  
 Right, right. But I think if we keep concentrating over there, just like what they're doing with anthrax, there, you know, if it's terrorism, it's doing the anthrax and they're shutting down postal services and things like that. We need to really start looking at concentrating on protecting our people because we'll lose the war by trying to win the war over there.

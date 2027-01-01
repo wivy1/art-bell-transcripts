@@ -824,7 +824,7 @@ Now, is there any evidence of any explosion that we have seen or witnessed astro
 Well, the Type 1A supernova then have one of the very curious kinds of things associated with them. You have the very famous scientist, Subrahmanyan Chandrasekhar, who is a very well-known physicist, received the Nobel Prize in Physics, and he demonstrated then that in order for a sun to implode, that is, to make a kind of explosion or the beginnings of an explosion, it had to reach 1.4 solar masses. That is about one and a half times the mass of our sun. And some of these Type 1A supernovas are at the level of 0.7. That would be about half of the mass needed to reach the Chandrasekhar limit. So this is very troublesome then to the physicists. But again, I had a very dear friend who was a physicist, and I explained to him how I had been instrumental in stopping the development at the superconducting supercollider in Texas, and he was very angered by this because he felt then that no matter what the dangers were,
 
 [01:15:07] Art Bell:  
-You had a lot to do with stopping that.
+You had a lot to do with stopping that?
 
 [01:15:09] Paul W. Dixon:  
 I had submitted my papers then to members of Congress.
@@ -1352,7 +1352,7 @@ Well, they again, I would say that they did buy them. There was again a accordin
 Which they could have and did not because of your urging.
 
 [01:58:24] Paul W. Dixon:  
-They were then criticized in the scientific literature for holding it back by 10%. So I do feel though that again, following your point, there's a kind of pressure, international pressure, to go ahead, and it's maybe not possible to hold it back unless you have the public questioning this and looking at it very, very, very carefully.
+And did not do so. So they were then criticized in the scientific literature for holding it back by 10%. So I do feel though that again, following your point, there's a kind of pressure, international pressure, to go ahead, and it's maybe not possible to hold it back unless you have the public questioning this and looking at it very, very, very carefully.
 
 [01:58:47] Art Bell:  
 Okay. Well, when I said debate, I was considering getting somebody from Fermilab in view of the fact that they seem to be pressing ahead, and getting them on there at some point with you.

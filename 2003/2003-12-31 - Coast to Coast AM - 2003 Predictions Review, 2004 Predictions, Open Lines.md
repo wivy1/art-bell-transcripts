@@ -3139,7 +3139,7 @@ Okay, Joel. The mighty KFI, of course.
 Yeah, there we go. There we go. Best station there. I wanted to give you my prediction. It's sort of something that has, you know, I've seen for quite a while. You know, but I feel that the American government already knows where Bin Laden is and weapons of mass destruction. I believe that later on this year, these things will be found. You know, and it's sort of like it makes me feel like this stuff is going to be found just before the election, and on both counts, on both those counts.
 
 [02:12:33] Art Bell:  
-Well, both Bin Laden and weapons of mass destruction found that really would be something. But you do you honestly believe that the A know where Bin Laden is, know where the WMDs are, and will actually hold this information, and then have a sort of a pseudo discovery right before the election. You are that cynical.
+Well, both Bin Laden and weapons of mass destruction found that really would be something. But you do you honestly believe that they, A, know where Bin Laden is, know where the WMDs are, and will actually hold this information, and then have a sort of a pseudo discovery right before the election. You are that cynical.
 
 [02:12:58] Caller 44 (Joel):  
 Yes. Yeah.

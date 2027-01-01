@@ -565,7 +565,7 @@ Cool. All right. Well, I seem to possess this strong life force that has enabled
 Right.
 
 [00:52:27] Caller 7 (Anne):  
-When I got into the Corvette, the fastened seatbelt light came on, and an internal voice said, "Do not fasten the belt." So I didn't fasten the belt. I didn't know he'd been drinking. We got on the Skelly Bypass in Tulsa, and proceeded. He proceeded to drive 115 miles per hour.
+When I got into the Corvette, the "Fasten Seatbelt" light came on, and an internal voice said, "Do not fasten the belt." So I didn't fasten the belt. I didn't know he'd been drinking. We got on the Skelly Bypass in Tulsa, and proceeded. He proceeded to drive 115 miles per hour.
 
 [00:52:43] Art Bell:  
 Oh my God.

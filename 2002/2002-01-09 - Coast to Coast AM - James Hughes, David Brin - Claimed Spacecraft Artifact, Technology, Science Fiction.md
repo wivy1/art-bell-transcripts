@@ -2244,7 +2244,7 @@ Because every culture believed it, and every culture wasn't visited. Every cultu
 That's because they're good.
 
 [02:02:55] David Brin:  
-Well, if they're good, fine. Then leave us alone is what I say. And people who go to `davidbrin.com` can see something else very interesting. This guy named Allen Tough at the University of Toronto figured out that there was one kind of study that hadn't been tried, and that is the notion that they or their machine emissaries might already be in the solar system, lurking and reading our internet right now.
+Well, if they're good, fine. Then leave us alone is what I say. And people who go to `davidbrin.com` can see something else very interesting. This guy named Allen Tough at the University of Toronto figured out that there was one kind of SETI that hadn't been tried, and that is the notion that they or their machine emissaries might already be in the solar system, lurking and reading our internet right now.
 
 [02:03:21] Art Bell:  
 Absolutely.

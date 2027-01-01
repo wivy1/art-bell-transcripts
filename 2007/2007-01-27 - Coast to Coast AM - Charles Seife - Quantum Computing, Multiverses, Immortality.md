@@ -1397,7 +1397,7 @@ It's a really good point, and this is why I think that saying I believe in multi
 Fair enough. You did say you're just leaning toward it. You didn't say you believe in it.
 
 [02:16:38] Charles Seife:  
-And even if I can say I believe in it on some level, and it is not a scientific belief at this point. I think that it explains a lot, but it is something that without a quantum suicide experiment, I'd never be able to know. So it is a leap of faith. And if I were to say I think this is the way, it is. That is a leap of faith, and just you have to be able to say that this is a leap of faith, and this is not scientific.
+And even if I can say I believe in it on some level, and it is not a scientific belief at this point. I think that it explains a lot, but it is something that without a quantum suicide experiment, I'd never be able to know. So it is a leap of faith. And if I were to say, "I think this is the way it is," that is a leap of faith, and just you have to be able to say that this is a leap of faith, and this is not scientific.
 
 [02:17:11] Art Bell:  
 One of my favorite movies was Contact. Is your mom still alive?

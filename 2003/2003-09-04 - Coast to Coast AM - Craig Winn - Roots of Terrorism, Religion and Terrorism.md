@@ -1034,7 +1034,7 @@ And let me give you a great example. In 1924, Adolf Hitler wrote *Mein Kampf*.
 Yes.
 
 [01:31:25] Craig Winn:  
-He in *Mein Kampf*, he said, "I am establishing a religion." Most people don't know that, but *Mein Kampf* was written as a religion. Hitler was very upfront about it, and I'm going to use this religion to control my people and motivate them to martyrdom, so that they might terrorize all who oppose me, and that I might conquer the world. Took him a thousand pages to say it, but that's what he says over and over and over again in *Mein Kampf*. And yet, even though he wrote it in 1924, we appeased him all the way through 1938, giving him Czechoslovakia. Six months after we traded him land for peace, he started a war that led to the deaths of 55 million people.
+He in *Mein Kampf*, he said, "I am establishing a religion." Most people don't know that, but *Mein Kampf* was written as a religion. Hitler was very upfront about it. "And I'm going to use this religion to control my people and motivate them to martyrdom, so that they might terrorize all who oppose me, and that I might conquer the world." Took him a thousand pages to say it, but that's what he says over and over and over again in *Mein Kampf*. And yet, even though he wrote it in 1924, we appeased him all the way through 1938, giving him Czechoslovakia. Six months after we traded him land for peace, he started a war that led to the deaths of 55 million people.
 
 [01:32:06] Art Bell:  
 Indeed.
