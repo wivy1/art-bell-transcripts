@@ -2477,7 +2477,13 @@ Well, I thought it was a very. It was a 51-day fugitive standoff.
 Mm-hmm.
 
 [02:13:21] Candice DeLong:  
-I wondered why, when we had snipers on numerous occasions, FBI snipers had David Koresh's head in the crosshairs of their scopes. Why they didn't take him out? I think we all wrong or right. I believe that oftentimes when you know you cut off the head, the rest of the snake will die. It was horrible that those children died. The FBI, I believe, was not responsible for that. We did not set fires. We, you know, it had a horrible ending. However, I know there's been on videos made. There's a lot of the conspiracy theorists, you know, "The FBI started the fire," and for it- That didn't happen. You know, and there's been a tremendous amount of taxpayers' money spent on proving that it didn't happen.
+I wondered why, when we had snipers on numerous occasions, FBI snipers had David Koresh's head in the crosshairs of their scopes. Why they didn't take him out?
+
+[02:13:37] Art Bell:  
+I think we all-
+
+[02:13:38] Candice DeLong:  
+Wrong or right, I believe that oftentimes when you know you cut off the head, the rest of the snake will die. It was horrible that those children died. The FBI, I believe, was not responsible for that. We did not set fires. We, you know, it had a horrible ending. However, I know there's been on videos made. There's a lot of the conspiracy theorists, you know, "The FBI started the fire," and for it- That didn't happen. You know, and there's been a tremendous amount of taxpayers' money spent on proving that it didn't happen.
 
 [02:14:17] Art Bell:  
 But couldn't David Koresh have been taken, if not out, into custody, without having it turn into this godforsaken standoff that it did?

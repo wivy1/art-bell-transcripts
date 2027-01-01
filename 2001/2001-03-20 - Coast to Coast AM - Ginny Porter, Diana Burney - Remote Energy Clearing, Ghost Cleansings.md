@@ -497,7 +497,7 @@ Well, I'm sure there are many, many, many tortured souls. South Africa is really
 Did you have any problems when you were there?
 
 [00:33:36] Art Bell:  
-Automatic weapons better. I know because I didn't. I didn't go into the cities, but I read their newspapers while I was there, and to them, a crime is the norm now, the norm in the cities. In fact, I saw people in any number of South African cities that you know how they you know how here in America you'll see people the sign says I'll work for food, right?
+Automatic weapons better. No, because I didn't. I didn't go into the cities, but I read their newspapers while I was there, and to them, a crime is the norm now, the norm in the cities. In fact, I saw people in any number of South African cities that you know how they you know how here in America you'll see people the sign says I'll work for food, right?
 
 [00:34:06] Caller 7 (Dave):  
 Right.

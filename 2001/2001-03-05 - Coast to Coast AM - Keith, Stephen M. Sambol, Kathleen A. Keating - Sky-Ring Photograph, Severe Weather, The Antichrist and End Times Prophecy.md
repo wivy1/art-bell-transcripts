@@ -128,7 +128,13 @@ Okay.
 That, from some, diesel truck. They make those kind of rings.
 
 [00:06:17] Keith:  
-Well, I'll tell you, Art. I've been driving trucks for, 22 years. Now you drive January. I've never seen anything like that. Now I have seen a diesel blow a smoke ring, but this smoke ring, if that's what it was, was probably 3 miles to the north of me, and I could have drove four semis through it, if not more, side by side.
+Well, I'll tell you, Art. I've been driving trucks for 22 years this past January.
+
+[00:06:22] Art Bell:  
+Now you drive-
+
+[00:06:23] Keith:  
+I've never seen anything like that. Now I have seen a diesel blow a smoke ring, but this smoke ring, if that's what it was, was probably 3 miles to the north of me, and I could have drove four semis through it, if not more, side by side.
 
 [00:06:39] Art Bell:  
 How, high in the air do you think it was? I mean, it's framed against the cloud.
@@ -2414,10 +2420,22 @@ You may recall, sir, that Father Martin said there was actual, real evil within 
 Yeah. Yes, and I can, you know, I don't like that because Malachi treats it as fiction. He writes a book and veils what appear to be atrocities involving possibly the sacrifice of infants.
 
 [02:05:11] Art Bell:  
-Yeah, and do you know why he wrote it that way? Because he was convinced that he would be killed if he didn't. And you know what? It may be that he was killed. Has that occurred to you?
+Yeah, and do you know why he wrote it that way? Because he was convinced that he would be killed if he didn't.
+
+[02:05:17] Caller 5:  
+Malarkey.
+
+[02:05:17] Art Bell:  
+And you know what? It may be that he was killed. Has that occurred to you?
 
 [02:05:25] Caller 5:  
-No, no. He passed away peacefully, as far as I was, I can tell.
+No.
+
+[02:05:26] Art Bell:  
+No.
+
+[02:05:26] Caller 5:  
+He passed away peacefully, as far as I was, I can tell.
 
 [02:05:30] Art Bell:  
 As far as you were told. All right. Thank you very much. We've got a break here at the top of the hour. I'm Art Bell, and this is Coast to Coast AM.

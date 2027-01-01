@@ -694,7 +694,7 @@ Have you ever had thoughts of murder?
 No, I haven't. That's and he was. He still is a good friend of mine, and I never had any negative thoughts about him at all throughout my whole life.
 
 [00:35:15] Art Bell:  
-But he saw you with that butcher knife in both hands, and he found the butcher knife in your bed.
+But he saw you with that butcher knife in both hands, and you found the butcher knife in your bed.
 
 [00:35:21] Caller 4 (Jerry):  
 And the butcher knife ended up my bed.

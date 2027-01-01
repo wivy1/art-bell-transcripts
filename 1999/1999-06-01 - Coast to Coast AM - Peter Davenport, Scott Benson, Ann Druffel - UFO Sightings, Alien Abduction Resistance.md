@@ -288,7 +288,7 @@ Do we have anything to do with it? Are we meaning the secret government? So thes
 But I mean, did you have any sort of post-traumatic stress that came from it, where you sort of self-examined every little aspect of it and thought about it again and again and again? Did I really see this? Could I have been wrong?
 
 [00:18:21] Scott Benson:  
-I found myself. I've made a large entry in my journal describing it today. I did the further calculations about the various distances and reflecting on the likelihood that it was self-luminescent because of the lack of shadows on it.
+I found myself. I've made a large entry in my journal describing it. And today I did the further calculations about the various distances and reflecting on the likelihood that it was self-luminescent because of the lack of shadows on it.
 
 [00:18:40] Art Bell:  
 Well, you know, Scott, all I can say is welcome to the club.

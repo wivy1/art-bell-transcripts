@@ -775,7 +775,7 @@ In the army.
 All right. Why did you guys and a gal go to Georgia? First of all, I mean, why?
 
 [00:31:39] Vance Davis:  
-Oh, that was when we were arrested.
+Oh, that was when we were arrested. They talked to us in the cell.
 
 [00:31:41] Art Bell:  
 I beg your pardon.

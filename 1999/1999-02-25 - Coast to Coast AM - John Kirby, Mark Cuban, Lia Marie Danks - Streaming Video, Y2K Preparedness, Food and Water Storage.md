@@ -829,7 +829,7 @@ Yeah.
 What do we know about GPS?
 
 [00:50:21] Lia Marie Danks:  
-Well, I think it's way on up there in the sky, and we can't easily get up there to fix it. And it is running on embedded chips. And so basically, the best thing I've been able to figure out and find out is that nobody really knows what's going to happen. The global positioning system, as I understand it, was due for a shift and a check, and I'm not real up on all of the details of it. In August, and it's that multi-satellite system that controls the reception of all navigation information.
+Well, I think it's way on up there in the sky, and we can't easily get up there to fix it. And it is running on embedded chips. And so basically, the best thing I've been able to figure out and find out is that nobody really knows what's going to happen. The global positioning system, as I understand it, was due for a shift and a check - and I'm not real up on all of the details of it - in August. And it's that multi-satellite system that controls the reception of all navigation information.
 
 [00:50:49] Art Bell:  
 I can tell you this, and this is a fact, because I know.

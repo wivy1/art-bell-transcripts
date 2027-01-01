@@ -1875,7 +1875,7 @@ Well, not at that time, but I relate the story to the guys I work with the next 
 Yes.
 
 [01:56:09] Caller 9:  
-Anyway, that was Thursday. That was late. That was a late Wednesday night. The next day, I relate the story. Friday morning, I get a call from my wife saying I have some bad news. That my niece has died. She committed suicide. Well, I find out, and I didn't connect it at the time. But I'm thinking, and I tell the guys this. Well, maybe that was my niece that came to the room. So I go back to Montana for the funeral. I'm the one of the last persons to view my niece before the funeral, and it was that face that I saw. I didn't recognize it at first. I thought maybe it was my sister. But then, as I see my niece at the viewing, it was her face, and that's what I saw. She had come to the room when I was in Oklahoma City.
+Anyway, that was Thurs- that was late- that was a late Wednesday night. The next day, I relate the story. Friday morning, I get a call from my wife saying I have some bad news. That my niece has died. She committed suicide. Well, I find out, and I didn't connect it at the time. But I'm thinking, and I tell the guys this. Well, maybe that was my niece that came to the room. So I go back to Montana for the funeral. I'm the one of the last persons to view my niece before the funeral, and it was that face that I saw. I didn't recognize it at first. I thought maybe it was my sister. But then, as I see my niece at the viewing, it was her face, and that's what I saw. She had come to the room when I was in Oklahoma City.
 
 [01:56:55] Art Bell:  
 Well, you had quite an encounter, didn't you?

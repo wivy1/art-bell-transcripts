@@ -346,7 +346,7 @@ That's right. Of course, you would only know in that case what that other person
 Mr. Cayce, there are many who might suggest what your father did is the ancient equivalent of what's now known as remote viewing.
 
 [00:31:01] Edgar Evans Cayce:  
-Well, that's another source that would be that clairvoyance, that is seeing things at a distance. Not in every reading, but in some readings, he would say, "Well, there's a beautiful rooster standing, a beautiful rooster in the yard," or he's looking at a rose bush, or he's arguing with his wife.
+Well, that's another source that would be that clairvoyance, that is seeing things at a distance. Not in every reading, but in some readings, he would say, "Well, there's a beautiful roos- this man had a beautiful rooster in his yard," or he's looking at a rose bush, or he's arguing with his wife.
 
 [00:31:20] Art Bell:  
 That's very.

@@ -496,7 +496,7 @@ But only in the localized area. In other words,
 Absolutely only in the localized area.
 
 [00:50:40] Art Bell:  
-What about other things at the site where the animals are found? Have you noted any other unusual occurrences or changes or things in the area where the animals found anything other than the changes in the animal itself?
+What about other things at the site where the animals are found? Have you noted any other unusual occurrences or changes or things in the area where the animal's found? Anything other than the changes in the animal itself?
 
 [00:50:58] John Altshuler:  
 Let me tell you what has been reported, and I haven't been at these areas long enough to witness this on my own. But reported has been the fact that animals that would normally be predators do not go anywhere near the carcasses of the animals that have been killed.

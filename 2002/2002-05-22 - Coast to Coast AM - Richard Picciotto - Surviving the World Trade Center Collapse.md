@@ -902,10 +902,10 @@ Right.
 But in high-rise buildings, with all that steel and electrical equipment, a lot of times, you know, you just can't transmit to the lobby or outside. Sometimes you can. Sometimes you pick up transmission. Sometimes you don't.
 
 [01:11:19] Art Bell:  
-So you were really blind, right?
+So you were really blind.
 
 [01:11:21] Richard Picciotto:  
-So I we did finally pick up a transmission that the tower came down, that the whole building came down. So at that point, I a few things flashed through my mind. The first thing is I realized that there were hundreds of firemen in that South Tower, and I lost, you know, I immediately lost a lot of friends, a lot of people who I know, along with a lot of civilians died. Then my,
+Right. So I we did finally pick up a transmission that the tower came down, that the whole building came down. So at that point, I a few things flashed through my mind. The first thing is I realized that there were hundreds of firemen in that South Tower, and I lost, you know, I immediately lost a lot of friends, a lot of people who I know, along with a lot of civilians died. Then my,
 
 [01:11:49] Art Bell:  
 Yeah, because they really there was that word about don't evacuate. I suppose the psychology was that you know like the Titanic, it just can't happen. This building is not going. These buildings are not going to come down.

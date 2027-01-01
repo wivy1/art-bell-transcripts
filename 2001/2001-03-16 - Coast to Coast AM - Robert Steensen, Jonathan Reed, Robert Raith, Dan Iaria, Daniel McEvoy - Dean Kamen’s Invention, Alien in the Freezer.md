@@ -854,7 +854,13 @@ Yeah, actually, for a while you were living in your car, weren't you?
 For almost a year.
 
 [01:13:26] Art Bell:  
-Assaulted, attempted murder, all kinds of things, and it has continued. And let's talk for a second, Robert Raith. Are you there?
+Assaulted, attempted murder, all kinds of things.
+
+[01:13:30] Jonathan Reed:  
+And it has continued.
+
+[01:13:32] Art Bell:  
+And let's talk for a second, Robert Raith. Are you there?
 
 [01:13:37] Robert Raith:  
 Yes, I am, Art. How are you?

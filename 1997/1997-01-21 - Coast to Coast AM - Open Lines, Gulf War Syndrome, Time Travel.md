@@ -3544,7 +3544,7 @@ I'm sure he is. I hate that whole scenario, but yeah, he probably is.
 And other critical things, the president's inaugural address would strike me as another that would be worth some investigation. I would think.
 
 [02:11:37] Caller 48 (Dana):  
-That would be a good one. I was just hoping you might have because he's gotten a lot of new affiliates since the last time he was on, so a lot of people haven't gotten to hear him.
+That would be a good one. I was just hoping you might have because you've gotten a lot of new affiliates since the last time he was on, so a lot of people haven't gotten to hear him.
 
 [02:11:45] Art Bell:  
 It is true. It is true. Yeah, we'll have him on again.

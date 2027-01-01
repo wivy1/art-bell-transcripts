@@ -363,7 +363,7 @@ And I noticed that we had the Secret Service, either CIA, sitting in the uptown 
 How would you know they were CIA? They usually don't, you know, have like CIA on the back of their jacket.
 
 [00:30:50] Caller 6:  
-They were like SUVs, dressed in suits, and they also had the earpiece in ear.
+They were black SUVs, dressed in suits, and they also had the earpiece in ear.
 
 [00:30:58] Art Bell:  
 Well, sounds like Secret Service, maybe.

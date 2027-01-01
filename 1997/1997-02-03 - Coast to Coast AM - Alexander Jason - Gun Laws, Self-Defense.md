@@ -743,7 +743,7 @@ I just, I don't want to have a question, I have a comment, and I want to say I t
 Yes.
 
 [01:05:07] Caller 1 (Chris):  
-And in an incident that we do use a gun, we're trained in that, and the people shouldn't just go out and buy a gun and buy this video and say, "Okay, this guy's breaking into my house. I should use a gun because people don't know how to use guns, and they're gonna hurt themselves or their family members." And I just-it was just a safety factor.
+And in an incident that we do use a gun, we're trained in that, and the people shouldn't just go out and buy a gun and buy this video and say, "Okay, this guy's breaking into my house. I should use a gun," because people don't know how to use guns, and they're gonna hurt themselves or their family members. And I just-it was just a safety factor.
 
 [01:05:28] Art Bell:  
 All right, I take it you're not an advocate then of the general public owning guns.
