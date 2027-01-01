@@ -1307,7 +1307,7 @@ I sure did. And there's more data on my homepage, `jamesoberg.com`. Hi, David, a
 All right, even just before we get into that, you were a NASA Mission Control veteran. Right. You were for NASA. How long?
 
 [01:47:37] James Oberg:  
-I was as a contractor. I was working there from '75 through about '97, 22 years. I was working there on the first shuttle flights. Did orbital rendezvous work? Picked up that satellite, the LDEF satellite, with all the tomato seeds in it, and then helped design the initial orbits for the space station.
+I was as a contractor. I was working there from '75 through about '97, 22 years. I was working there on the first shuttle flights, did orbital rendezvous work, picked up that satellite, the LDEF satellite, with all the tomato seeds in it, and then helped design the initial orbits for the space station.
 
 [01:47:57] Art Bell:  
 All right. Well, I'm looking at the photographs on my website that David provided, NASA's UFOs, he calls them, and I think that's where we ought to start. I mean, there is the there's a picture of the tether, and behind it is this 1 to 2 mile or larger spacecraft that David says the black and white cameras on the shuttle captured. What if we're not seeing that? What are we seeing, James?

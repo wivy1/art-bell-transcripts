@@ -381,7 +381,7 @@ Well, basically, if you look at society as a whole, and you look at how the gove
 So they become self-fulfilling prophecies.
 
 [00:35:44] Caller 6:  
-Basically, and if you really apply that to society as a whole, I mean, you know, like the senators and everything passing the Homeland Security Act and none of them read it, or the Patriot Act and none of them read it.
+Basically, and if you really apply that to society as a whole, I mean, you know, like the senators and everything passing the Homeland Security Act and none of them read it, or the Patriot Act and none of them read it. Why?
 
 [00:35:57] Art Bell:  
 You know, I understand why you're upset with all of these things. And I don't think any of us accept them without being somewhat nervous. But if you were a senator or you were the president and you had to react to what happened on 9/11 and the ongoing terrorism threat that we face, what would you-

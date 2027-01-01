@@ -983,13 +983,13 @@ What would they do?
 This is the roadmap of what the government does. This isn't a unique experience.
 
 [01:08:54] Art Bell:  
-Got it. Got it. Again, though, what would the public do? Assuming they look at your video and say, "Oh my God, it really is a shoot down." Yeah, part
+Got it. Got it. Again, though, what would the public do? Assuming they look at your video and say, "Oh my God, it really is a shoot down."
 
 [01:09:04] William Birnes:  
-Of the major part of the major media picks it up.
+If part of the major- if part of the major media picks it up.
 
-[01:09:06] Jim Sanders:  
-Direction. That's all I can tell you right now.
+[01:09:04] Jim Sanders:  
+We're gonna have to get... try to give it some direction. That's all I can tell you right now.
 
 [01:09:09] William Birnes:  
 Well, if part of the major media picks it up and the book is published and the pictures are in the book, and let's just say that the New York Times, somebody at the New York Times reads this and says, "Okay, I'm going to take this seriously." They open an investigation. The Washington Post looks at this and says - and I know people at both of these papers because they cover my books. So, and I intend to write to them. So, let's say that a Howard Fineman at Huffington Post or a Jonathan Capehart at the Washington Post picks this up, basically says, "Well, I'm going to make an inquiry," and they get stonewalled, but they actually have the physical photos, and they begin writing. Well, that's going to create some kind of a stir in the media. So there are two things that are going to happen. One, since this is falsification of evidence and obstruction of justice, somebody has to account for that. So they're going to look at the people where this whole cover-up started. Then this is going to be 2016. So who are they going to look at? Who's the president who's sitting in the White House when all this thing is going on? Well, it's obviously Bill Clinton. So is this going to be an issue in the 2016 campaign? Because this is a perfect issue for anybody who's running against Hillary. Hey, look what you guys did. Is this true? Is it false? Is this another mail server? Is this Benghazi? What is this? So those are the questions that are going to be raised. Where will it go? I think somebody's going to have to be accountable. Whether it's Louis Freeh at the FBI or somebody else, accountable for who ran this cover-up and why.
