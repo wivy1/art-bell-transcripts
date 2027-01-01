@@ -424,7 +424,13 @@ Well, if yeah, if there were if there was a lot of static in the air generated b
 What about if you had a flare, the size of the one we had a couple of years ago? Now that one you'll recall actually exceeded the measurement capabilities of the specific satellite designed to watch the sun.
 
 [00:37:19] Whitley Strieber:  
-It was by far the largest solar flare ever recorded, and if a flare of that, it wouldn't really take a flare that big. We'd be in danger from even an R class solar flare if or a coronal mass ejection if it was directed at the Earth without when we didn't have a magnetic field.
+It was by far the largest solar flare ever recorded, and if a flare of that, it wouldn't really take a flare that big. We'd be in danger from even an R class solar flare if- or a-
+
+[00:37:34] Art Bell:  
+M class?
+
+[00:37:34] Whitley Strieber:  
+Coronal mass ejection if it was directed at the Earth without when we didn't have a magnetic field.
 
 [00:37:40] Art Bell:  
 Huh?

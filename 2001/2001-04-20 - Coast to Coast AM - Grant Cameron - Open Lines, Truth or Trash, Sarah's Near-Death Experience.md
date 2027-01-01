@@ -107,10 +107,10 @@ And I think it's basically, as far as I know, I've done a lot of study on the pr
 Oh, I see.
 
 [00:05:59] Grant Cameron:  
-A lot of them have before. Like Carter was faced with a question before he was president, and after the presidency, Ford faced it after the presidency. But as for inside the White House, Truman was- faced it right at the Roswell case.
+A lot of them have before. Like Carter was faced with a question before he was president, and after the presidency, Ford faced it after the presidency. But as for inside the White House, Truman was- faced it right at the Roswell case. Eisenhower faced-
 
-[00:06:15] Art Bell:  
-Eyes and are quite. You're quite a historian on this issue. I can see.
+[00:06:16] Art Bell:  
+You're quite a historian on this issue. I can see.
 
 [00:06:19] Grant Cameron:  
 Right, I'm fairly interested in the- you know, instead of going to people in the Air Force or something, to me it made sense to somebody go after the chief executive officer. The whole thing.

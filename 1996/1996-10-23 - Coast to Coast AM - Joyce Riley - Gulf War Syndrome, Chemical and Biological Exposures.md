@@ -134,7 +134,7 @@ No. In fact, my diagnosis from discharge from the hospital is multifocal central
 Got you.
 
 [00:14:10] Joyce Riley:  
-Now, right now, we are seeing incredible numbers of multiple sclerosis diagnoses among 27, 29, 31-year-old young men and women. I just last week I got three letters from Gulf War veterans who have been diagnosed with MS. There are many others that are being diagnosed with Guillain-Barré and ALS, amyotrophic sclerosis, which is Lou Gehrig's disease.
+Now, right now, we are seeing incredible numbers of multiple sclerosis diagnoses among 27, 29 to 31-year-old young men and women. I just last week I got three letters from Gulf War veterans who have been diagnosed with MS. There are many others that are being diagnosed with Guillain-Barré and ALS, amyolateral sclerosis, which is Lou Gehrig's disease.
 
 [00:14:35] Art Bell:  
 This almost sounds opportunistic. I mean, there are so many diseases that it's leading to.
@@ -575,7 +575,7 @@ First of all, there is an antibiotic that has been proven effective. It is calle
 All right, Joyce. Let Let me stop you because I need to understand something here. Doxycycline, an antibiotic, I could understand that could be used to treat symptoms of some sort of chemical agent, but it would not be used to treat a virus, would it?
 
 [00:55:01] Joyce Riley:  
-Well, it treats the biological agent. In effect, it is it will treat the Mycoplasma incognita. Now, the Mycoplasma incognita we find to be the biggest offender. Is it the cure-all? No. Is it a treatment for everything? Absolutely no. But it appears that about 65% of all Gulf War veterans are positive for Mycoplasma incognitus, which, by the way, the test can only be done outside the DoD facilities, they are not allowing that test to be done. So we are finding Gulf War veterans that are positive for Mycoplasma incognitus that could have been treated by doxycycline. I just learned tonight in talking with a sergeant from Phoenix that they are now allowing Gulf War veterans to be treated with doxycycline if they demand it. And I've been getting out a lot of information. We've been passing out from the American Gulf War Veterans Association the information on the treatment of the disease to where Gulf War veterans all over the country are demanding this antibiotic be given.
+Well, it treats the biological agent. In effect, it is it will treat the Mycoplasma incognitus. Now, the Mycoplasma incognitus we find to be the biggest offender. Is it the cure-all? No. Is it a treatment for everything? Absolutely no. But it appears that about 65% of all Gulf War veterans are positive for Mycoplasma incognitus, which, by the way, the test can only be done outside the DoD facilities, they are not allowing that test to be done. So we are finding Gulf War veterans that are positive for Mycoplasma incognitus that could have been treated by doxycycline. I just learned tonight in talking with a sergeant from Phoenix that they are now allowing Gulf War veterans to be treated with doxycycline if they demand it. And I've been getting out a lot of information. We've been passing out from the American Gulf War Veterans Association the information on the treatment of the disease to where Gulf War veterans all over the country are demanding this antibiotic be given.
 
 [00:56:01] Art Bell:  
 How late is too late?
@@ -1181,13 +1181,13 @@ Yeah, this is Joe calling you from East Los Angeles from KABC AM Radio.
 Yes, hi, Joe.
 
 [01:33:29] Caller 7 (Joe):  
-Yes, hi there, Riley. I'm kind of shaken up, so please forgive my- my voice here. But could you please give us more information on Peter Kowaja's investigation update on Ishan Barduti International with the joint venture with the U with with the United States of America? Could you please give us an update on that, Mr.
+Yes, hi there, Riley. I'm kind of shaken up, so please forgive my- my voice here. But could you please give us more information on Peter Kawaja's investigation update on Ishan Barduti International with the joint venture with the U with with the United States of America? Could you please give us an update on that, Mr.
 
 [01:33:51] Art Bell:  
 Do you know what he's talking about, Joyce?
 
 [01:33:52] Joyce Riley:  
-I know what he's talking about. Dr. Ishaan Barbuti is the primary supplier of chemical weapons to Saddam Hussein. Dr. Ishaan Barbuti hails from Boca Raton, Florida. He is an Iraqi national. However, he started the Pharma One Fifty plant in Rabta, Libya, for Moammar Gadhafi. That plant, that chemical warfare plant, was then cloned in the United States in Boca Raton, Florida. There were chemicals that were provided to Saddam Hussein with full recognition of the U.S. government. I have a newspaper article right here that appeared in the Houston Chronicle, in which George Bush was asked to come forward for a deposition to be questioned about his involvement, George Bush's involvement with Dr. Ishaan Barbuti. This was in 1993. The Department of Justice stepped in and said he would not need to testify. But yes, Dr. Ishaan Barbuti unfortunately has died. He supposedly died in 1990. This is the second time he has died, and he is believed to be alive. His son Hider Barbuti lives in Houston, and there is much information.
+I know what he's talking about. Dr. Ihsan Barbouti is the primary supplier of chemical weapons to Saddam Hussein. Dr. Ihsan Barbouti hails from Boca Raton, Florida. He is an Iraqi national. However, he started the Pharma One Fifty plant in Rabta, Libya, for Moammar Gadhafi. That plant, that chemical warfare plant, was then cloned in the United States in Boca Raton, Florida. There were chemicals that were provided to Saddam Hussein with full recognition of the U.S. government. I have a newspaper article right here that appeared in the Houston Chronicle, in which George Bush was asked to come forward for a deposition to be questioned about his involvement, George Bush's involvement with Dr. Ihsan Barbouti. This was in 1993. The Department of Justice stepped in and said he would not need to testify. But yes, Dr. Ihsan Barbouti unfortunately has died. He supposedly died in 1990. This is the second time he has died, and he is believed to be alive. His son Haidar Barbouti lives in Houston, and there is much information.
 
 [01:35:01] Art Bell:  
 Wait, wait, wait, wait! The second time he died?
@@ -1205,7 +1205,7 @@ Well, he seems to die whenever there is a lot of heat on him.
 I see.
 
 [01:35:09] Joyce Riley:  
-And he has died under eight feet of concrete right now in London for burial for religious purposes, so it is said. However, there are reports of him being spotted throughout the world. But I will say that this is a very important part of this whole story, which we haven't gotten into, because the chemicals are a very real issue, as well as the fact that Ishan Barbuti and the United States government had full knowledge of all of this, and much more about this is going to be coming out in the near future.
+And he has died under eight feet of concrete right now in London for burial for religious purposes, so it is said. However, there are reports of him being spotted throughout the world. But I will say that this is a very important part of this whole story, which we haven't gotten into, because the chemicals are a very real issue, as well as the fact that Ihsan Barbouti and the United States government had full knowledge of all of this, and much more about this is going to be coming out in the near future.
 
 [01:35:38] Art Bell:  
 Joyce, how could it be held secret or away from the mainstream press that 67% of the sick Gulf War veterans have are beginning to have children with severe deformities? How could that be hidden?

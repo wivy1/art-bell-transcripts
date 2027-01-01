@@ -474,7 +474,7 @@ Yeah, right.
 All right.
 
 [00:46:05] Caller 6 (Michael):  
-That's what I was thinking, and you know, that's the only conclusion I could come to years later. Of course, I was young then; didn't know. None of us did. And you know, they was going on about don't trust anything you see, and only have what you know you hear there. Don't believe anything you hear, and have what.
+That's what I was thinking, and you know, that's the only conclusion I could come to years later. Of course, I was young then; didn't know. None of us did. And you know, they was going on about don't trust anything you see, and only half what, you know, you hear there. Don't believe anything you hear, and half of what you see.
 
 [00:46:21] George Noory:  
 Were they trying to scare you, or initiate you into something?

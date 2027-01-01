@@ -1113,7 +1113,7 @@ Underwater.
 Underwater.
 
 [01:31:38] Art Bell:  
-I've heard many stories of very large things moving very fast underwater, detected by, you know, our sonars and our submarines and so forth and so on. You've heard that too.
+I've heard many stories of very large things moving very fast underwater, detected by, you know, our SOSUS and our submarines and so forth and so on. You've heard that too.
 
 [01:31:48] Paul Stonehill:  
 Well, absolutely. I published it again. It's in my book and also other articles I published. Number of I can tell you names. I can tell you dates. What I find interesting is towards the end of 1970s, the intelligence service of the counterintelligence service of the Soviet naval forces had collected so much, so many reports, you know, that they had to actually spend a lot of money just to study the reports and to send operatives into field, and I mean a field, I mean underwater, actual study. Look, Azhazha, one of the most famous Soviet ufologists, was burned because he talked too much about UFOs. So he was, you know, threatened and thrown out from his very nice positions as a researcher. So who gave him? Who helped him? He was a submariner before during the war. So the naval intelligence gave him a very cozy position and told him, "You write monographs for us. You have to help us study UFOs." And because of that, some of his naval buddies, like, you know, General, Counter Admiral Ivanov, let him see some of the reports they have and some of the research. What I find interesting is the presence throughout Soviet history of gigantic cylinders that emit lesser-sized UFOs.

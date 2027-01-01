@@ -194,10 +194,10 @@ All right. I have actually two questions. One about John Lear, but about what yo
 Sure.
 
 [00:27:33] Caller 2 (James):  
-There is a movie out there, and it's still available, called *The Entity*, starring Barbara Hershey. I believe it was done in the late '70s or early.
+There is a movie out there, and it's still available, called *The Entity*, starring Barbara Hershey. I believe it was done in the late '70s or early '80s.
 
 [00:27:41] Art Bell:  
-Seen it quite a number of times. Yeah, that-that's a that was very serious, very serious topic.
+Seen it quite a number of times. Yeah, that-that's a that was very serious, very serious attack.
 
 [00:27:45] Caller 2 (James):  
 Yeah, it was very creepy, and I was wondering if you had never seen it. I wanted to throw it at you because it did delve into that subject.

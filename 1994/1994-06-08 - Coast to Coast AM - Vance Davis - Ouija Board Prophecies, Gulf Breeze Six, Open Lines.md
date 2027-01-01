@@ -2108,7 +2108,7 @@ Well, I just feel that that's going to happen myself.
 Okay,
 
 [01:19:14] Vance Davis:  
-I feel. I mean, I know a lot of people that voted for him. He was a very respected man in the military.
+I feel. I mean, I know a lot of people that'd vote for him. He was a very respected man in the military.
 
 [01:19:18] Art Bell:  
 Well, that's for sure.

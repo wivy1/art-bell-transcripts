@@ -297,8 +297,8 @@ Art, I've been waiting to call you for a long time. Finally got through. I've he
 [00:35:57] Art Bell:  
 Somewhere in there. Long time ago.
 
-[00:36:00] Caller 6:  
-We remember seeing these little darting. Back then, it was impossible for anything to go that fast. I was only about six, seven, eight years old, and these things would go close to it. Then they dart away real fast in a different direction. Even my dad said nothing. Nothing we had could go that fast then.
+[00:35:59] Caller 6:  
+'55, yeah. We remember seeing these little darting. Back then, it was impossible for anything to go that fast. I was only about six, seven, eight years old, and these things would go close to it. Then they dart away real fast in a different direction. Even my dad said nothing. Nothing we had could go that fast then.
 
 [00:36:23] Art Bell:  
 That's right. It wasn't Sputnik. Sputnik would have taken a very to the eye slow and steady straight course across the sky, cutting across the sky at whatever angle it was cutting across. So whatever you were seeing while looking for Sputnik, obviously was not ours. We to this very day don't have things that can turn at right angles or any angles at all abruptly. If there were human occupants of such a craft at those speeds, you'd be jelly. West of the Rockies, you're on the air.

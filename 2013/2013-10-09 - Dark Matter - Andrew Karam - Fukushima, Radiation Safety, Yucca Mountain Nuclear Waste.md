@@ -579,7 +579,7 @@ Oh, okay. I see what you mean.
 You- politically, I mean, in terms of what people would say. Let's say they announced a new nuclear plant. I don't know, somewhere near New York City, let's say, or safely away from New York City, but still close. There's no way, Andy. There's no way.
 
 [00:57:05] Andrew Karam:  
-Yeah, it would be a difficult sell, and now the nuclear power industry was really getting excited about the fact that you know even a lot of prominent environmentalists were starting to support nuclear power or at least to test at least.
+Yeah, it would be a difficult sell, and now the nuclear power industry was really getting excited about the fact that you know even a lot of prominent environmentalists were starting to support nuclear power or at least to detest it less.
 
 [00:57:23] Art Bell:  
 I was, Andy. I was. I you know I had sort of gotten over Chernobyl and bought into the as I said you know the fact that single containment and no we can do it right and so forth and so on and then Fukushima. So I think politically there's no chance, none.

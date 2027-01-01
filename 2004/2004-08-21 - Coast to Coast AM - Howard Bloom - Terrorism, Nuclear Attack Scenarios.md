@@ -1700,10 +1700,16 @@ Hello.
 Yes, hi. I have a question. He mentioned this has pretty much become a numbers war-one versus seven-and you know, is the government developing, or actually, do they have in mind of using any weapons, whether they are biological weapons to counteract this numbers war? Because essentially, it's become you know a war of culture, especially with a almost zero growth among Christians in Europe and a growth of Islam in Europe. This may become a numbers war, almost like you're battling locusts, and even and one of those weapons being developed is possible. There's a cultural weapon being developed to counter this move, and almost like a new crusade. Somebody that the West is going to prepare for this war.
 
 [02:22:32] Howard Bloom:  
-I agree with the cultural weapons argument tremendously. I think that you do. Art mentioned before. I hope I haven't cut you off because the sound is cutting in and out, or was cutting in and out. But Art mentioned before are battling back like a tiger, which is what England did when it fought Germany, and it's what we did when we fought Japan.
+I agree with the cultural weapons argument tremendously. I think that's-
 
-[02:22:55] Art Bell:  
-I mean, look at Pearl Harbor. Pearl Harbor actually is kind of like 9/11 in a way.
+[02:22:37] Art Bell:  
+You do?
+
+[02:22:38] Howard Bloom:  
+Art mentioned before. I hope I haven't cut you off because the sound is cutting in and out, or was cutting in and out. But Art mentioned before our battling back like a tiger, which is what England did when it fought Germany in World War II. Why wouldn't we do that?
+
+[02:22:54] Art Bell:  
+And it's what we did when we fought Japan. I mean, look at Pearl Harbor. Pearl Harbor actually is kind of like 9/11 in a way.
 
 [02:23:02] Howard Bloom:  
 Well, we have been told for the last 20 or 30 years that we are nothing but a consumer culture; that we are mere puppets manipulated by clever marketing men who are forcing all kinds of excess consumer goods down our throat in order to turn us into puppets of giant international corporations.
@@ -1868,7 +1874,7 @@ Al Qaeda has done an awful lot more than recruit Chechens into its fold. Al Qaed
 Howard, is there anything you can tell us about how Al Qaeda is structured? Is it a cellular type of thing? Is it set up in cells? Are there sleepers? Has it been going on for a very long time? Again, a reach trying to understand capability, and I understand.
 
 [02:36:02] Howard Bloom:  
-Well, the international effort goes back to at least 1991. That's 13 years. That's a long time. Are there sleeper cells? Yes, there are sleeper cells. We learned that from 9/11. It took at least five years to put 9/11 together. Is there superb coordination? Yes, absolutely. There's no way that 9/11 could have been pulled off without superb coordination. And again, Osama was not thinking in terms of exit strategies and quarterly profits. He was thinking in terms of a five-year plan that was part of a multi-generational plan. Does Osama also operate by putting information out publicly so that as many groups as possible who are independent of Al Qaeda can nonetheless participate in helping Al Qaeda achieve its goals. Yes, absolutely. That's why this information on sonar is out there in a very public website. That's why a great deal more information is public. That's why a person like me can find Osama's speeches, even if it wasn't intended.
+Well, the international effort goes back to at least 1991. That's 13 years. That's a long time. Are there sleeper cells? Yes, there are sleeper cells. We learned that from 9/11. It took at least five years to put 9/11 together. Is there superb coordination? Yes, absolutely. There's no way that 9/11 could have been pulled off without superb coordination. And again, Osama was not thinking in terms of exit strategies and quarterly profits. He was thinking in terms of a five-year plan that was part of a multi-generational plan. Does Osama also operate by putting information out publicly so that as many groups as possible who are independent of Al Qaeda can nonetheless participate in helping Al Qaeda achieve its goals. Yes, absolutely. That's why this information on sonar is out there in a very public website. That's why a great deal more information is public. That's why a person like me can find Osama's speeches, even if it wasn't intended for my eyes.
 
 [02:37:02] Art Bell:  
 All right, Howard. How does the CIA, since we don't understand, if we do understand some of the structure, we don't understand the strength, the ability of our enemy. Is there some way the CIA can proceed to gather that information?

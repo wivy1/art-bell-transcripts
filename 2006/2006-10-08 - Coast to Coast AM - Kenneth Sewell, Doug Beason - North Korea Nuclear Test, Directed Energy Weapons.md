@@ -1026,13 +1026,13 @@ No, I just don't I just can't imagine when, and it's not because I don't. It's m
 Okay, let's go West of the Rockies to Lynn in Washington.
 
 [02:25:43] Caller 5 (Lynn):  
-Hello, I'm calling from an island near Seattle, so I guess I must be calling in from Ground Zero tonight, according to the news. I always get so plugged in by this conversation. It really gets me mad because it seems so hypocritical when we talk. We do this hand wringing about other countries having a nuclear weapon because here we sit, armed to the eyeballs, with nukes pointed in every which way, and yet earlier tonight the guest was real. There was a lot of concern about if North Korea could reach the West Coast. Well, how many places can we reach? And
+Hello, I'm calling from an island near Seattle, so I guess I must be calling in from Ground Zero tonight, according to the news. I always get so plugged in by this conversation. It really gets me mad because it seems so hypocritical when we talk. We do this hand wringing about other countries having a nuclear weapon because here we sit, armed to the eyeballs, with nukes pointed in every which way, and yet earlier tonight the guest was real. There was a lot of concern about if North Korea could reach the West Coast. Well, how many places can we reach? And how many tests do we do?
 
 [02:26:22] Art Bell:  
 Almost well, not almost. We can reach them all, dear. You're absolutely right about that. But there is a qualitative difference.
 
 [02:26:28] Caller 5 (Lynn):  
-Please put me down.
+Please point it out.
 
 [02:26:30] Art Bell:  
 In North Korea, in the United States, or even India and Pakistan. North Korea, obviously, we all know, is a very different kind of situation, and surely you understand that.

@@ -2108,7 +2108,7 @@ Oh, no kidding.
 Yeah, that's how we met. Yeah, we teamed up and decided we needed to spread dream awareness.
 
 [02:16:55] Art Bell:  
-I see. All right. Well, I've got a kind of disturbing fax here from somebody calling himself Han, and he says my dream involves a kidnapping of random people, taking them home, killing them, chopping them up, wrapping them in individual packages, and putting them in my refrigerator, and then eating them.
+I see. All right. Well, I've got a kind of disturbing fax here from somebody calling himself Han, and he says, "My dream involves a kidnapping of random people, taking them home, killing them, chopping them up, wrapping them in individual packages, and putting them in my refrigerator, and then eating them."
 
 [02:17:23] Katia Romanoff:  
 Oh my!

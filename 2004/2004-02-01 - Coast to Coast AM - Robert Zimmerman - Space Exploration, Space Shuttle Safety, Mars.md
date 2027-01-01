@@ -2999,7 +2999,13 @@ Yes.
 Fired them, but they keep the $12 billion, and you offer it as a prize to the first private company that can build a vessel that can take crews back and forth of the International Space Station. That's cheap access to orbit. You'd have a dozen companies formed by those same NASA unemployed engineers who have the reputation and can raise capital. They build it, and you have dozen companies building it very fast.
 
 [02:50:02] Art Bell:  
-Well, there are some aerospace efforts underway privately in the U.S. You know about them?
+Well, there are-
+
+[02:50:03] Robert Zimmerman:  
+It would be cheap.
+
+[02:50:03] Art Bell:  
+There are some aerospace efforts underway privately in the U.S. You know about them?
 
 [02:50:09] Robert Zimmerman:  
 Oh yeah, there's the X Prize. This is my that's my inspiration for this idea. The X Prize is doing the same kind of thing, but it's a low orbit. It's a suborbital, hundred kilometers, bring people up to a hundred kilometers, bring them back, and then repeat the thing with the same vessel three weeks later. If you do that, you win. I think it's $8 million, and it's privately raised. And Burt Rutan's company, the guy is the first guy to fly a plane around the world nonstop. He's very close. He's done to winning that prize. He's done drop tests with crews on it, piloted, and he's very close to winning. And my idea is that the government could. We need, unfortunately, some government subsidy to get this business started. But the government should get out of it as quick as possible. So if we just reserve $12 billion to award the company that can succeed at doing it, then the government's out of the business because at that point you'd have competition. You'd have many private companies with vessels selling tourism to the.

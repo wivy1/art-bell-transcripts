@@ -864,10 +864,10 @@ That's right. I remember an advertiser that I had years ago, Stephan, and it was
 Well, there are a number of see. That's the thing about water. It's so labile. It's so susceptible to change at so many levels, not just chemically, but as we've been saying from therapeutic intention or just intention in general. That and it's in homeopathic preparations, for instance, all those kinds of things. Water clearly has maybe because a majority of our body is made up of water. That may be part of it, but water has some capacity to operate with these linkages that we've been describing. And exactly how this works is not clear, but that it does work can be experimentally demonstrated.
 
 [01:46:45] Art Bell:  
-You're damn right, Stephan. Going back to one of the crazy experiments that I did with my audience years ago, we created rain in areas where there was absolutely no forecast for rain. In fact, there had been drought, unrelenting, horrible drought. And I had my audience, for long periods of time, millions of people, literally, concentrate on creating moisture. Concentrate on trying to create clouds, moisture, clouds, rain. It worked. I don't know.
+You're damn right, Stephan. Going back to one of the crazy experiments that I did with my audience years ago, we created rain in areas where there was absolutely no forecast for rain. In fact, there had been drought, unrelenting, horrible drought. And I had my audience, for long periods of time, millions of people, literally, concentrate on creating moisture. Concentrate on trying to create clouds, moisture, clouds, rain. It worked. I don't know if you were-
 
 [01:47:22] Stephan A. Schwartz:  
-I don't know if you remember Wilhelm Reich.
+You remember Wilhelm Reich and the cloudbusters.
 
 [01:47:24] Art Bell:  
 Do you? Do you recall those experiments? Did you hear about them?

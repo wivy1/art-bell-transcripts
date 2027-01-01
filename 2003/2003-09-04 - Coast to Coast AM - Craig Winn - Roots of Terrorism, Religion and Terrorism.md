@@ -1421,10 +1421,10 @@ Well, we did spend a lot of money for defense, but unfortunately,
 The reason why this one is not is that the nation now is is under the largest deficit spending in its entire history went from surpluses to huge deficits. We, while we can't ensure the power for 50 million Americans, we're spending $400 billion in Iraq. $400 billion in Iraq. That's a lot of infrastructure. I want to tell you that that's the size of the projected deficit. Spending money you don't have, or forcing the American taxpayers to spend money on a country that doesn't want us. I mean, they're marching in the streets at you know two and three and four hundred thousand at a time.
 
 [01:55:22] Art Bell:  
-No, I mean the point.
+No, I mean, you're quite right.
 
-[01:55:24] Craig Winn:  
-They don't want us there. Why are we spending?
+[01:55:23] Craig Winn:  
+Yelling for us to get out. They don't want us there. Why are we spending $400 billion?
 
 [01:55:25] Art Bell:  
 I definitely don't feel welcome there, and I don't think most of the listeners think that we're welcome there. We're not welcome there. It's obvious.

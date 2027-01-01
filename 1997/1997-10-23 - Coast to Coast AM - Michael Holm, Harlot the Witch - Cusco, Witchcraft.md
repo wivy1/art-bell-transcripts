@@ -1970,7 +1970,7 @@ I understand. I understand.
 I just to myself, hey, if something gets me mad, then I have to take care of it. Then I got to do it.
 
 [02:38:41] Harlot the Witch:  
-You got all the natural ability there, hon. You got a you're on the right track. And you know, all I'm saying to you is that one day in your life, give it a shot. If you do, fine. If you don't, well, I'll see you. World.
+You got all the natural ability there, hon. You got a you're on the right track. And you know, all I'm saying to you is that one day in your life, give it a shot. If you do, fine. If you don't, well, I'll see you where I'm going.
 
 [02:38:54] Caller 14 (Soror S.D.):  
 Well, I have looked into it, and you know, I just you know, over I was I actually I was trying to get into the OTO order, which is when Aleister Crowley had orig- well he first started the Golden Dawn and he broke off into the OTO.

@@ -1525,7 +1525,7 @@ Cleveland, Ohio.
 Okay. Fire away.
 
 [02:07:28] Caller 11 (William):  
-All right, I'd like to ask- My- I became aware of Coast to Coast. Geauga County Sheriff told me I should get my story on the air. I'm the youngest of nine children. My father was involved in intelligence. My oldest brother disappeared after he involved with the drug trade, which traced back to MKUltra. And my second oldest brother was involved in experimentation with LSD for MKUltra.
+All right, I'd like to ask- My- I became aware of Coast to Coast. Geauga County Sheriff told me I should get my story on the air. I'm the youngest of nine children. My father was involved in intelligence. My oldest brother disappeared after he involved with the drug trade, which I traced back to MKUltra. And my second oldest brother was involved in experimentation with LSD for MKUltra.
 
 [02:07:57] Art Bell:  
 All right, we don't have a lot of time here.

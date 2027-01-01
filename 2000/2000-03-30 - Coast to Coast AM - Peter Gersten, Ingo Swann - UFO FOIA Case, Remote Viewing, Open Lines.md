@@ -3212,7 +3212,7 @@ And none of my other scars have got lumps under them. You can feel something und
 Well, that's enough for me. I would go and I would go to a doctor. Get an X-ray.
 
 [03:13:00] Caller 9:  
-I'm just kind of tripping on this because I've had periods where I've sat on my bed. I just thought I'd been having seizures, you know, kind of all seizures. I don't have epilepsy, but I have, I think I have the past three years because I'll be sitting on the edge of my bed and I'll come out of it 10 hours later, sitting in the same spot without have gone to sleep or anything. Just like I don't remember anything.
+I'm just kind of tripping on this because I've had periods where I've sat on my bed. I just thought I'd been having seizures, you know, petit mal seizures. I don't have epilepsy, but I have, I think I have the past three years because I'll be sitting on the edge of my bed and I'll come out of it 10 hours later, sitting in the same spot without have gone to sleep or anything. Just like I don't remember anything.
 
 [03:13:24] Art Bell:  
 All right, well-

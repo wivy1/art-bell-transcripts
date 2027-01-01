@@ -187,7 +187,7 @@ The American Observer.
 Yes, I keep an eye out on the American landscape to see what's going on. Anyway, I think the American people aren't being given enough credit for realizing that in the great scheme of crooked political dealings, the so-called Filegate scandal isn't that serious. Republicans and Democrats.
 
 [00:28:22] Art Bell:  
-Now wait, un momento. The American people, almost 7 out of 10, said yes. We think Clinton has done this to get political dirt on his enemies. That's the NBC Wall Street Journal survey last night, sir. So, I don't know what kind of credit you're giving it.
+Now wait, un momento. The American people, almost 7 out of 10, said, "Yes, we think Clinton has done this to get political dirt on his enemies." That's the NBC Wall Street Journal survey last night, sir. So, I don't know what kind of credit you're giving it.
 
 [00:28:39] Caller 3 (American Observer):  
 What was the conclusion of the other?

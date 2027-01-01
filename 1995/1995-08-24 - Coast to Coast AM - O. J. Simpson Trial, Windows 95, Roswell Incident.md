@@ -2619,7 +2619,7 @@ Yeah. But anyway, it was in the newspaper here in Denver.
 Uh huh.
 
 [02:30:59] Caller 33:  
-And it's pretty nice article. But seems like White Sands Missile Range ordered four caskets, and who they found those people on, whoever they were.
+And it's pretty nice article. But seems like White Sands Missile Range ordered four caskets, and soon as they found those people, or whoever they were.
 
 [02:31:10] Art Bell:  
 Well, that's what the story is,

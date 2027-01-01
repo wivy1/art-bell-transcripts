@@ -805,7 +805,7 @@ All they did was just generate tons of power, put it out in the ether, and by go
 What did you actually do? What did you work on?
 
 [00:40:03] Preston Nichols:  
-I was started out as a technician, graduated up to an engineer. My responsibility was to modify the old SAGE radar transmitter. I was to follow that, set up the pulse modulation schemes, the synchrodyne modulation schemes, and set up the frequency hopping. I had to work on the coherent synthesized local oscillators that we used in the transmitter.
+I was started out as a technician, graduated up to an engineer. My responsibility was to modify the old SAGE radar transmitter. I was the fellow that set up the pulse modulation schemes, the synchrodyne modulation schemes, and set up the frequency hopping. I had to work on the COHO, the synthesized local oscillators that we used in the transmitter.
 
 [00:40:28] Art Bell:  
 What did they tell you you were working on?

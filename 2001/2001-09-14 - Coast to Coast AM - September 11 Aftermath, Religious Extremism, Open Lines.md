@@ -2117,7 +2117,7 @@ Well, if I remember right, within the last year or so, there was some company th
 Yes, yes, that's right. Then they were going to crash them back to Earth. Then somebody came along and had an idea and saved them. They're orbiting satellites. They're called polar orbiters, and it was for a telephone system. You're right. I don't know. That might be an idea. I would think that or geosynchronous. It's all a good thought. I mean, you're exactly right. Could be done.
 
 [02:03:40] Caller 31 (Mike):  
-And the thing I really wanted your opinion on is has to do with big business and fundamentally, I feel that big business does what Osama bin Laden has done. When they have their number, countries tell them, "Well, it'll cost us $250 million." Say, you know, as an example, to fix a certain problem, but you know, we can, but it'll only cost us say $200 million to pay off for the people that are killed because of defects in our cars or in our plants, like the one in India that killed 38,000 people or 36,000 people.
+And the thing I really wanted your opinion on is has to do with big business and fundamentally, I feel that big business does what Osama bin Laden has done. When they have their number crunchers tell them, "Well, it'll cost us $250 million." Say, you know, as an example, to fix a certain problem, but you know, we can, but it'll only cost us say $200 million to pay off for the people that are killed because of defects in our cars or in our plants, like the one in India that killed 38,000 people or 36,000 people.
 
 [02:04:15] Art Bell:  
 Well, I see how you're making the moral case.

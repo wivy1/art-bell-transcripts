@@ -185,10 +185,10 @@ So these guys could be totally above board, legit. They could simply be a threat
 It's not good at all, and you know, as people start to realize that you don't get a clustering of events that become totally random and non-related, especially since we're talking about one of the most heinous and horrendously deadly viruses in the world.
 
 [00:15:59] Art Bell:  
-Yeah, you bleed out. I mean, every organ is now.
+Yeah, you bleed out. I mean, every orifice-
 
 [00:16:01] Stephen Quayle:  
-Let me give you another thing to add to your scenario. One of the Ebola victims who is suffering, actively suffering from Ebola, has suddenly disappeared from a village in Gabon in Libreville.
+Now let me give you another thing to add to your scenario. One of the Ebola victims who is suffering, actively suffering from Ebola, has suddenly disappeared from a village in Gabon in Libreville.
 
 [00:16:14] Art Bell:  
 Oh.

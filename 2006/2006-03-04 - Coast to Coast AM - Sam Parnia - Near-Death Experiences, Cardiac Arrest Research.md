@@ -863,7 +863,7 @@ Yes, absolutely.
 Wow. So so then you're telling me that the percentage must be very, very high for a healthy person. If you induce it to stop, then the possibility of restarting it is 70%, 80%, 90.
 
 [01:02:18] Sam Parnia:  
-I mean, those people obviously it's 100% in those people. Nobody would want to go for a test to have a device inserted if they thought they had a 20% risk of dying.
+No. I mean, in those people obviously it's 100% in those people. Nobody would want to go for a test to have a device inserted if they thought they had a 20% risk of dying.
 
 [01:02:27] Art Bell:  
 That's a good point.

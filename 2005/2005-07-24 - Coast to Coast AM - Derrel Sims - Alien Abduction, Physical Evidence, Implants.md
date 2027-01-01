@@ -1199,7 +1199,13 @@ So that's the part I don't get. She divorced him, or he divorced her?
 She divorced him.
 
 [01:22:37] Art Bell:  
-She divorced him. But yet she's aware that she has to be aware if there's two other people in the room, that it just wasn't hubby in a bad dream.
+She divorced him.
+
+[01:22:39] Derrel Sims:  
+She wanted out.
+
+[01:22:39] Art Bell:  
+But yet she's aware that she has to be aware if there's two other people in the room, that it just wasn't hubby in a bad dream.
 
 [01:22:46] Derrel Sims:  
 Well, it she couldn't put together the idea. First of all, there anything? These are normal people. There aren't any aliens. I mean, normal people don't have these type things, and this can't happen.

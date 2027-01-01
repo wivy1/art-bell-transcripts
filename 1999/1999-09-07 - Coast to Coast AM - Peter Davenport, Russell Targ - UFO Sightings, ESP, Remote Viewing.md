@@ -462,13 +462,13 @@ Well, we had the inspiration of Ingo Swann, who taught us all how to do remote v
 Right.
 
 [01:07:12] Russell Targ:  
-And we saw him do that, and we also saw Pat Price do it. Both of these men were a gift to the field. They were both incredible. Ingo, of course, is still alive. Pat is deceased, but both of these people were psychic superstars who showed us what remote viewing looks like. The next person that I worked with was Hella Hammid. The CIA wanted us to bring in a control person. They said we've seen what Ingo and Pat Price can do.
+And we saw him do that, and we also saw Pat Price do it. Both of these men were a gift to the field. They were both incredible. Ingo, of course, is still alive. Pat is deceased, but both of these people were psychic superstars who showed us what remote viewing looks like. The next person that I worked with was Hella Hammid. The CIA wanted us to bring in a control person. They said, "We've seen what Ingo and Pat Price can do."
 
 [01:07:45] Art Bell:  
 Yes.
 
 [01:07:45] Russell Targ:  
-They can create architecturally accurate drawings of distant places. But these men are experienced psychics that use ESP in their lives. We want to see what an ordinary person does. And I chose Hella Hammid, who is a lifelong friend of mine, Life magazine photographer, and she promised me that she had not done any psychic stuff before.
+"They can create architecturally accurate drawings of distant places. But these men are experienced psychics that use ESP in their lives. We want to see what an ordinary person does." And I chose Hella Hammid, who is a lifelong friend of mine, Life magazine photographer, and she promised me that she had not done any psychic stuff before.
 
 [01:08:10] Art Bell:  
 Right.

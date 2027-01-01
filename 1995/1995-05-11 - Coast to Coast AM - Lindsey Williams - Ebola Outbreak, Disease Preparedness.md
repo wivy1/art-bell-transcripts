@@ -556,7 +556,7 @@ Yes, very definitely so. Now let me go back and explain why I speak with some au
 Sure.
 
 [00:53:11] Lindsey Williams:  
-The file started growing about this new strain of TB, about strep and on and on, a flesh-eating disease. And I decided at that point that I would make this my expertise, and two years ago, begun lecturing on the subject of deadly new diseases. Because of this, I've followed them very carefully, and in my travels extensively across the country, I pick up things in different cities that you might not see on the national network or would hit the major press. But locally, the newspapers would tell what's happening in that particular area.
+The file started growing about this new strain of TB, about strep A and on and on, a flesh-eating disease. And I decided at that point that I would make this my expertise, and two years ago, begun lecturing on the subject of deadly new diseases. Because of this, I've followed them very carefully, and in my travels extensively across the country, I pick up things in different cities that you might not see on the national network or would hit the major press. But locally, the newspapers would tell what's happening in that particular area.
 
 And when a person travels this much, they pick up the fact that these things are mutating, that they are dangerous. And I expected something like this to break out, and had been predicting for about the past six months that people must be on the outlook. They must be ready because some particular virus, bacteria, fungus will break out that will sweep the population because of modern-day travel and weakened immune systems.
 
