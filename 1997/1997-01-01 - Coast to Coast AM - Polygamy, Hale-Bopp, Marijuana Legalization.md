@@ -691,7 +691,7 @@ Yeah, that's true. That's true.
 Somebody, for example, arrested for bigamy, could challenge it.
 
 [00:48:09] Caller 11 (Robert):  
-Yeah, I would assume so. I mean, it is a federal law. It was used by Congress, like I said, too. It was used as a ploy when the Mormon Church announced the the and quit using the system of plural marriage. It was within a couple of years after that they were allowed statehood and allowed to continue on with their religion. They were actually the reason why they were there. And you might have somebody from Missouri check on this, but I believe up until 1976, it was legal to shoot Mormons on sight in that state. They were actually chased out to Utah.
+Yeah, I would assume so. I mean, it is a federal law. It was used by Congress, like I said, too. It was used as a ploy when the Mormon Church denounced the the and quit using the system of plural marriage. It was within a couple of years after that they were allowed statehood and allowed to continue on with their religion. They were actually the reason why they were there. And you might have somebody from Missouri check on this, but I believe up until 1976, it was legal to shoot Mormons on sight in that state. They were actually chased out to Utah.
 
 [00:48:37] Art Bell:  
 Really? Really?

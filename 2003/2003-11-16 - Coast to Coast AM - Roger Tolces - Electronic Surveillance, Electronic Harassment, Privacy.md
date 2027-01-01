@@ -144,7 +144,7 @@ What should we do now?
 Yeah, yeah, that's right. We're just sort of moving targets for the terrorists. The way it is right now, we've got to change the dynamic going on over there.
 
 [00:18:51] Caller 2 (Chris):  
-Well, we've been moving targets for the targets for years. That was stated back when Carter's administration was in office, dealing with the hijackings and things like that. The fact of the matter is, nor Carter, even Reagan, or Bush Senior, have ever really done anything. They never quelled. They never quelled it when it first started. September 11th is a great tragedy.
+Well, we've been moving terrorists for the targets for years. That was stated back when Carter's administration was in office, dealing with the hijackings and things like that. The fact of the matter is, nor Carter, even Reagan, or Bush Senior, have ever really done anything. They never quelled. They never quelled it when it first started. September 11th is a great tragedy.
 
 [00:19:16] Art Bell:  
 Well, you're still talking to me about history, though. We're there now.
