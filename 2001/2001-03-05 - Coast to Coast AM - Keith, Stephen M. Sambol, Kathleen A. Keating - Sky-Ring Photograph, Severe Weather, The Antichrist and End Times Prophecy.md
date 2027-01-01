@@ -11,13 +11,13 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Hello, Art.
 
 [00:02:00] Art Bell:  
-Hi. Boy, am I glad you sent me this email and said I'm the trucker who took them.
+Hi. Boy, am I glad you sent me this email and said, "I'm the trucker who took them."
 
 [00:02:05] Keith:  
 Yeah.
 
 [00:02:07] Art Bell:  
-Because I, you know, I got him and I went, whoa! This is really weird. I've never seen anything like it, and I put him right up on the website, and I can't tell you. Well, I will tell you about some of the responses I've had. But what I'd like to know from you is, Keith, where were you? How did you come to take the photographs? That kind of thing.
+Because I, you know, I got them and I went, whoa! This is really weird. I've never seen anything like it, and I put them right up on the website, and I can't tell you. Well, I will tell you about some of the responses I've had. But what I'd like to know from you is, Keith, where were you? How did you come to take the photographs? That kind of thing.
 
 [00:02:27] Keith:  
 Well, I was just, you know, I do a lot of local deliveries here in the Utah area. We pull trailers out of the intermodal railroad ramp in Salt Lake. I was heading to take a trailer into the rail ramp, and I, you know, as I, you scan your mirrors a lot when you're pulling a trailer behind you because you got to know what's to the sides of you.

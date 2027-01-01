@@ -1111,13 +1111,13 @@ All right, end of that story. Second point was, are you sure the air compressor,
 Well, I guess the straight answer to that is no. I don't think anybody could say that. Some of those packs were just about intact when they found them, and I have a very strong suspicion that if the NTSB could even pin, you know, could find anything that would support that idea, that it would be made known immediately.
 
 [02:02:31] Art Bell:  
-You bet. The following from a pilot. The CIA tape shows the 747's nose breaking loose, yet the fuselage falls nose downward. As a pilot for 35 years, it seems more likely it would have been instantly tail-heavy due to a major shift in the aircraft, um-
+You bet. The following from a pilot: "The CIA tape shows the 747's nose breaking loose, yet the fuselage falls nose downward. As a pilot for 35 years, it seems more likely it would have been instantly tail-heavy due to a major shift in the aircraft, um-"
 
 [02:02:51] William S. Donaldson:  
 Center of gravity.
 
 [02:02:52] Art Bell:  
-Center of gravity. It's what he says here. Another CIA, FBI lie.
+"Center of gravity." It's what he says here. "Another CIA, FBI lie."
 
 [02:02:57] William S. Donaldson:  
 That's true.
@@ -1534,7 +1534,7 @@ All right, back now to Bill Donaldson. And, Bill, I'm glad you've stayed with us
 That's true. And let me explain something about the... The average person doesn't realize the effect the NTSB has, or the authority that they have by law to do these investigations. The worst thing that can happen to Boeing or to TWA is to make a public statement that is divisive or not totally supportive of the NTSB, because if they do that, the NTSB has the authority to sever them from the investigation, and that means that their investigators, the corporate investigators, are no longer privy to the inside information. Now, that's assuming that they really are to begin with, but it leaves them very vulnerable. So you're not going to hear anything that's negative come from either Boeing or TWA until there's a final resolution on this, and then they have to worry about the next accident and whether there's any paybacks. So I hate to be so brutally blunt about this, but it's a typical question. Why doesn't Boeing stand up to them? Why doesn't TWA? Well, they really can't, because they have a fiduciary duty to their stockholders, and the government's got the ultimate big hammer.
 
 [02:40:27] Art Bell:  
-All right, and this. Art, as I recall, Flight 800 took the place of another 747 that was delayed, and I often wondered who or what the other passenger list, the other plane, was. Do you know anything about that?
+All right, and this: "Art, as I recall, Flight 800 took the place of another 747 that was delayed, and I often wondered who or what the other passenger list, the other plane, was." Do you know anything about that?
 
 [02:40:45] William S. Donaldson:  
 Well, I think there's some truth to the fact that El Al, that was reported pretty quickly, that they were in the same block time and they slid for maintenance reasons or some other reason for at least 30 minutes. And then there was immediate supposition that maybe Netanyahu or one of the Israeli officials was on board. In fact, I thought that was a possibility for quite a while, until I finally was able to track down where Netanyahu was. And he was in the, in fact, I think he was in Tel Aviv the day before, and he was in Egypt the day after. But it's not unusual for Israeli government officials to travel El Al without announcing their travel plans. That would have been obviously sort of a double hit if you're looking at it from the terrorist point of view.

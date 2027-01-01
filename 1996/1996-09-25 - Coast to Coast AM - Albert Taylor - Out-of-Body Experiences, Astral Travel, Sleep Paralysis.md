@@ -769,25 +769,25 @@ Here it comes. It's might as well dispense with it right now.
 Mm-hmm.
 
 [01:07:47] Art Bell:  
-Hi, Art. Can Albert Taylor tell the difference of between good and bad guides? Sounds like he
+"Hi, Art. Can Albert Taylor tell the difference of between good and bad guides? Sounds like he"
 
 [01:07:53] Albert Taylor:  
 Hmm.
 
 [01:07:53] Art Bell:  
-has- No, let me finish. Sounds like he's bought into the OBE so much he's no longer an objective observer or a researcher.
+"has-" No, let me finish. "Sounds like he's bought into the OBE so much he's no longer an objective observer or a researcher."
 
 [01:08:01] Albert Taylor:  
 Hmm.
 
 [01:08:02] Art Bell:  
-Guides, helpers, watchers, or whatever you call them, could be part of the end time deception. Sounds like
+"Guides, helpers, watchers, or whatever you call them, could be part of the end time deception. Sounds like"
 
 [01:08:09] Albert Taylor:  
 Hmm.
 
 [01:08:09] Art Bell:  
-he no longer can tell the difference. Signed, Bob. And this, of course, is the religious angle,
+"he no longer can tell the difference." Signed, Bob. And this, of course, is the religious angle,
 
 [01:08:15] Albert Taylor:  
 Ah.

@@ -823,7 +823,7 @@ Well, the track record of assessing the communist threat in the old Soviet Union
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:16] Art Bell:  
-It is indeed. My guest is Joel Skousen, and I have a feeling that Thomas from Vancouver, Canada, who fast blasts the following, agrees with him. I think the government is lying about Osama, terrorist threats, nukes, 9/11, the whole thing, because they need something that people will fear, and fear is a powerful tool to control citizens. Before it was Russia, now it's terror. I would think that Joel probably agrees with that assessment. We'll be right back. That's actually perfect, Joel. Welcome back to the program.
+It is indeed. My guest is Joel Skousen, and I have a feeling that Thomas from Vancouver, Canada, who fast blasts the following, agrees with him. "I think the government is lying about Osama, terrorist threats, nukes, 9/11, the whole thing, because they need something that people will fear, and fear is a powerful tool to control citizens. Before it was Russia, now it's terror." I would think that Joel probably agrees with that assessment. We'll be right back. That's actually perfect, Joel. Welcome back to the program.
 
 [01:06:58] Joel Skousen:  
 Thanks, Art.

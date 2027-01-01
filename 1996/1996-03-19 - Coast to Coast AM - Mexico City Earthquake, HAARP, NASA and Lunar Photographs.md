@@ -79,7 +79,7 @@ All right, well listen, thank you.
 Thank you, and somebody took my name. I was going to tell you to call him Cosmo. I think that's perfect.
 
 [00:25:44] Art Bell:  
-Cosmo. All right, thank you. It's so sixtyish though. But yeah, it is certainly cosmic. Cosmic. Hey Art, with tensions rising steadily every day with China, where is this country's civil defense? You know the civil defense we used to have. It has been at least 10 years since I've been a designated. I've seen any sort of designated fallout shelter. It's true, huh? If the country at this time is that ill-equipped to deal with this kind of national emergency, even if the country doesn't take a direct nuclear strike, dozens of nuclear warheads detonated surely could spread radiation over the jet stream. You know that's true. When was the last time anybody saw a designated shelter? Maybe they're just politically incorrect. West of the Rockies, you're on the air. Hi.
+Cosmo. All right, thank you. It's so sixtyish though. But yeah, it is certainly cosmic. Cosmic. "Hey Art, with tensions rising steadily every day with China, where is this country's civil defense? You know the civil defense we used to have. It has been at least 10 years since I've been a designated- I've seen any sort of designated fallout shelter." It's true, huh? "If the country at this time is that ill-equipped to deal with this kind of national emergency, even if the country doesn't take a direct nuclear strike, dozens of nuclear warheads detonated surely could spread radiation over the jet stream." You know that's true. When was the last time anybody saw a designated shelter? Maybe they're just politically incorrect. West of the Rockies, you're on the air. Hi.
 
 [00:26:48] Caller 2:  
 How are you, sir?

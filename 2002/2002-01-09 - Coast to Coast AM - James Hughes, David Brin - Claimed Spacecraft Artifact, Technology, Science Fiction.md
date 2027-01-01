@@ -283,7 +283,7 @@ Well, I mean, you said you got two reports of it being. Listen, hold on. We're a
 Hi.
 
 [00:19:34] Art Bell:  
-Hi. Okay. So, by the way, somebody writes to me. Mark in Phoenix sends me on the computer. Art, pure antimony is very rare on Earth. It must be extracted from an ore. So, antimony would be very rare, huh?
+Hi. Okay. So, by the way, somebody writes to me. Mark in Phoenix sends me on the computer: "Art, pure antimony is very rare on Earth. It must be extracted from an ore." So, antimony would be very rare, huh?
 
 [00:19:52] James Hughes:  
 Well, I really don't know how rare it is. We were studying it, studying some of its properties, but the commonality of it, the percentage of it, I'm not, I don't know.
