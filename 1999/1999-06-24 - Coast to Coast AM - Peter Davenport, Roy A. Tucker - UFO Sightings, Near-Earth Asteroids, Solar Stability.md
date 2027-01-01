@@ -492,7 +492,7 @@ But the size of it was slightly larger than- The best I could describe it is if 
 That's pretty good. Pretty good size.
 
 [00:28:13] Owen Mitchell:  
-It was definitely a big, large size, and like I said, I would estimate it was about half a mile away. Based mainly on what we'd heard from people that had seen it from down on the canyon on the opposite side of the hill. They were looking up to the east from their place, and their place is about three quarters of a mile from my place as a crow flies. They were looking up and to the east, and they said they thought they saw lightning, steady flashes of lightning. And if they live three quarters of a mile, and I thought between here and there, so that's why I would say it was about a half a mile away.
+It was definitely a big, large size, and like I said, I would estimate it was about half a mile away. Based mainly on what we'd heard from people that had seen it from down on the canyon on the opposite side of the hill. They were looking up to the east from their place, and their place is about three quarters of a mile from my place as a crow flies. They were looking up and to the east, and they said they thought they saw lightning, steady flashes of lightning. And if they live three quarters of a mile, and I saw it between here and there, so that's why I would say it was about a half a mile away.
 
 [00:28:59] Art Bell:  
 Could it have been lightning?
